@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS)"
 short: "VTS"
 lang: "de"
-version: "2023-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20230715/de/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20230715-de-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20240401/de/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20240401-de-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die technischen Anforderungen <br>an Strassenfahrzeuge
 
 (VTS)
 
-vom 19. Juni 1995 (Stand am 15. Juli 2023)
+vom 19. Juni 1995 (Stand am 1. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -86,43 +86,43 @@ Es werden folgende Abkürzungen für Erlasse verwendet:[^21]
 - b. SVG für das Strassenverkehrsgesetz vom 19. Dezember 1958;
 - c.[^23] TSchV für die Tierschutzverordnung vom 23. April 2008[^24];
 - d.[^25] VMSV für die Verordnung vom 11. Februar 2004[^26] über den militärischen Strassenverkehr;
-- e.[^27] …
-- f.[^28] NEV für die Verordnung vom 25. November 2015[^29] über elektrische Niederspannungserzeugnisse;
-- g. VRV für die Verkehrsregelnverordnung vom 13. November 1962[^30];
-- h. SSV für die Signalisationsverordnung vom 5. September 1979[^31];
-- i. VVV für die Verkehrsversicherungsverordnung vom 20. November 1959[^32];
-- k. TAFV 1 für die Verordnung vom 19. Juni 1995[^33] über technische Anforderungen an Transportmotorwagen und deren Anhänger;
-- l.[^34] TAFV 2 für die Verordnung vom 16. November 2016[^35] über technische Anforderungen an Traktoren und deren Anhänger;
-- m. FAV 1 für die Verordnung vom 22. Oktober 1986[^36] über die Abgasemissionen leichter Motorwagen;
-- n.[^37] …
-- o. FAV 4 für die Verordnung vom 22. Oktober 1986[^38] über die Abgasemissionen von Motorfahrrädern;
-- p. TGV für die Verordnung vom 19. Juni 1995[^39] über die Typengenehmigung von Strassenfahrzeugen;
-- q. VZV für die Verordnung vom 27. Oktober 1976[^40] über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr;
-- r.[^41] SDR für die Verordnung vom 29. November 2002[^42] über die Beförderung gefährlicher Güter auf der Strasse;
-- s. LRV für die Luftreinhalte-Verordnung vom 16. Dezember 1985[^43];
-- t. ARV 1 für die Verordnung vom 19. Juni 1995[^44] über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und ‑führerinnen;
-- u.[^45] ARV 2 für die Verordnung vom 6. Mai 1981[^46] über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen.
-- v.[^47] TAFV 3 für die Verordnung vom 16. November 2016[^48] über die Anerkennung von EU-Genehmigungen und über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeugesowie Motorfahrräder;
-- w.[^49] …
-- x.[^50] EN für Europäische Norm des Europäischen Komitees für Normen (CEN).
+- e.[^27] NSV für die Nationalstrassenverordnung vom 7. November 2007[^28];
+- f.[^29] NEV für die Verordnung vom 25. November 2015[^30] über elektrische Niederspannungserzeugnisse;
+- g. VRV für die Verkehrsregelnverordnung vom 13. November 1962[^31];
+- h. SSV für die Signalisationsverordnung vom 5. September 1979[^32];
+- i. VVV für die Verkehrsversicherungsverordnung vom 20. November 1959[^33];
+- k. TAFV 1 für die Verordnung vom 19. Juni 1995[^34] über technische Anforderungen an Transportmotorwagen und deren Anhänger;
+- l.[^35] TAFV 2 für die Verordnung vom 16. November 2016[^36] über technische Anforderungen an Traktoren und deren Anhänger;
+- m. FAV 1 für die Verordnung vom 22. Oktober 1986[^37] über die Abgasemissionen leichter Motorwagen;
+- n.[^38] PrSV für die Verordnung vom 19. Mai 2010[^39] über die Produktesicherheit;
+- o. FAV 4 für die Verordnung vom 22. Oktober 1986[^40] über die Abgasemissionen von Motorfahrrädern;
+- p. TGV für die Verordnung vom 19. Juni 1995[^41] über die Typengenehmigung von Strassenfahrzeugen;
+- q. VZV für die Verordnung vom 27. Oktober 1976[^42] über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr;
+- r.[^43] SDR für die Verordnung vom 29. November 2002[^44] über die Beförderung gefährlicher Güter auf der Strasse;
+- s. LRV für die Luftreinhalte-Verordnung vom 16. Dezember 1985[^45];
+- t. ARV 1 für die Verordnung vom 19. Juni 1995[^46] über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und ‑führerinnen;
+- u.[^47] ARV 2 für die Verordnung vom 6. Mai 1981[^48] über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen.
+- v.[^49] TAFV 3 für die Verordnung vom 16. November 2016[^50] über die Anerkennung von EU-Genehmigungen und über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeugesowie Motorfahrräder;
+- w.[^51] …
+- x.[^52] EN für Europäische Norm des Europäischen Komitees für Normen (CEN).
 
-<sup>4</sup> und <sup>5</sup> …[^51]
+<sup>4</sup> und <sup>5</sup> …[^53]
 
-###### Art. 3a[^52] Internationale Regelungen
+###### Art. 3a[^54] Internationale Regelungen
 
-<sup>1</sup> Die EU-Richtlinien, EU-Verordnungen und UNECE-Reglemente[^53] gelten in der nach Anhang 2 jeweils verbindlichen Fassung.
+<sup>1</sup> Die EU-Richtlinien, EU-Verordnungen und UNECE-Reglemente[^55] gelten in der nach Anhang 2 jeweils verbindlichen Fassung.
 
-<sup>2</sup> Die Texte der zitierten UNECE-Reglemente und der Normen der OECD, ETRTO, ISO, IEC, des CEN, DIN und ETSI sind weder in der Amtlichen Sammlung (AS) noch in der Systematischen Sammlung (SR) des Bundesrechtes veröffentlicht. Sie können beim ASTRA eingesehen werden. Textausgaben der Normen können bei der jeweiligen Organisation und Textausgaben der UNECE-Reglemente beim Bundesamt für Strassen, 3003 Bern, gegen Bezahlung bezogen werden.[^54]
+<sup>2</sup> Die Texte der zitierten UNECE-Reglemente und der Normen der OECD, ETRTO, ISO, IEC, des CEN, DIN und ETSI sind weder in der Amtlichen Sammlung (AS) noch in der Systematischen Sammlung (SR) des Bundesrechtes veröffentlicht. Sie können beim ASTRA eingesehen werden. Textausgaben der Normen können bei der jeweiligen Organisation und Textausgaben der UNECE-Reglemente beim Bundesamt für Strassen, 3003 Bern, gegen Bezahlung bezogen werden.[^56]
 
-###### Art. 3b[^55] Übergangsbestimmungen internationaler Regelungen
+###### Art. 3b[^57] Übergangsbestimmungen internationaler Regelungen
 
 <sup>1</sup> Für die Anwendung der in Anhang 2 aufgeführten internationalen Regelungen gelten, soweit in den Übergangsbestimmungen dieser Verordnung keine anderen Fristen vorgesehen sind, die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
 
 <sup>2</sup> Wo in UNECE-Reglementen abweichende Anforderungen oder Übergangsfristen vorgesehen sind, gelten die Anforderungen oder die Übergangsfristen der entsprechenden EU-Richtlinien beziehungsweise EU-Verordnungen.
 
-###### Art. 4[^56] Anwendbares Recht bei Änderungen dieser Verordnung
+###### Art. 4[^58] Anwendbares Recht bei Änderungen dieser Verordnung
 
-<sup>1</sup> Fahrzeuge, die bei Inkrafttreten einer Änderung dieser Verordnung schon im Verkehr stehen, müssen mindestens den Anforderungen entsprechen, die zum Zeitpunkt ihrer ersten Inverkehrsetzung galten. Vorbehalten bleiben Übergangsbestimmungen, die eine Nachrüstungspflicht vorsehen.
+<sup>1</sup> Fahrzeuge, die bei Inkrafttreten einer Änderung dieser Verordnung schon im Verkehr stehen, müssen mindestens den Anforderungen entsprechen, die in der Schweiz zum Zeitpunkt ihrer ersten Inverkehrsetzung für sie massgebend waren. Vorbehalten bleiben Übergangsbestimmungen, die eine Nachrüstungspflicht vorsehen.[^59]
 
 <sup>2</sup> Nachträglich eingeführte Erleichterungen können in Anspruch genommen werden, wenn die damit verbundenen Bedingungen und Auflagen eingehalten sind.
 
@@ -133,13 +133,22 @@ Werden an bereits im Verkehr stehenden Fahrzeugen tiefgreifende Änderungen vorg
 - a. Änderungen, die das Konzept des Fahrzeugs verändern, wie der Austausch ganzer Karosserien oder der Einbau von Antriebseinheiten, die nicht aus der Epoche des Fahrzeugs stammen;
 - b. Änderungen, die die Verkehrssicherheit beeinträchtigen, wie das nachträgliche Anbringen von gefährlichen aerodynamischen Anbauteilen.
 
+<sup>4</sup> Wird bei einem bereits in Verkehr stehenden Fahrzeug eine Antriebseinheit mit Fremdzündungsmotor eingebaut, die nicht aus der Epoche des Fahrzeugs stammt, so müssen betreffend Abgasemissionen mindestens die Anforderungen eingehalten werden, die ab dem 1. Oktober 1996 für die entsprechende Fahrzeugart in der Schweiz massgebend waren oder, für Fahrzeuge mit Inverkehrsetzung nach diesem Datum, die bei der ersten Inverkehrsetzung massgebend waren.[^60]
+
+<sup>5</sup>
+
+Wird bei einem bereits in Verkehr stehenden Fahrzeug eine elektrische Antriebseinheit eingebaut und werden Komponenten verwendet, die bezüglich elektrischer Sicherheit nach dem Stand des UNECE-Reglements Nr. 100, abweichend von Artikel 3*a* Absatz 1 in der Fassung der Änderungsserie 02 oder einer nachfolgenden Änderungsserie, genehmigt sind, so kann:
+
+- a. bei der Prüfung der elektrischen Sicherheit des Einbaus der Komponenten und bei der Prüfung der elektromagnetischen Verträglichkeit (Art. 80 Abs. 3) durch die anerkannten Prüfstellen (Art. 17 TGV[^61]) von den in den massgebenden UNECE-Reglementen vorgeschriebenen Prüfverfahren abgewichen werden, wenn bei der Prüfung auf ein gleichwertiges Schutzniveau abgestellt wird;
+- b. die Prüfung der elektrischen Sicherheit des Einbaus der Komponenten nach den Anforderungen des UNECE-Reglements Nr. 100, abweichend von Artikel 3*a* Absatz 1 in der Fassung der Änderungsserie 01, erfolgen, sofern die Prüfung der Festigkeit des Einbaus der Batterien sinngemäss nach Anhang 5 des UNECE-Reglements Nr. 115, abweichend von Artikel 3*a* Absatz 1 in der ursprünglichen Fassung, Ergänzung 5, erfolgt, wobei für die ohne Schaden zu absorbierenden Verzögerungswerte auf Ziffer 17.4.6 des UNECE-Reglements Nr. 67, abweichend von Artikel 3*a* Absatz 1 in der Fassung der Änderungsserie 01, Ergänzung 10, abgestellt wird.[^62]
+
 ###### Art. 5 Verbindlicherklärung internationaler Vorschriften durch das UVEK
 
 <sup>1</sup>
 
 Das UVEK wird ermächtigt:
 
-- a.[^57] Änderungen technischer Einzelheiten der in Anhang 2 aufgeführten internationalen Vorschriften nachzuführen;
+- a.[^63] Änderungen technischer Einzelheiten der in Anhang 2 aufgeführten internationalen Vorschriften nachzuführen;
 - b. neue internationale Bau- und Ausrüstungsvorschriften, die technische Einzelheiten von untergeordneter Bedeutung betreffen, in der Schweiz verbindlich zu erklären.
 
 <sup>2</sup> Die mitinteressierten Behörden sind anzuhören. Bei Meinungsverschiedenheiten zwischen Bundesbehörden entscheidet der Bundesrat.
@@ -156,7 +165,7 @@ Das UVEK wird ermächtigt:
 
 <sup>3</sup> «Spurweite» ist der Abstand zwischen den Laufbandmitten der Räder einer Achse, gemessen am Berührungspunkt der Reifen mit dem Boden; bei Doppelbereifung ist die Mitte des Reifenzwischenraumes massgebend, bei unterschiedlich breiten Reifen die Mitte der Laufbandmitten.
 
-<sup>4</sup> Alle Messungen werden am unbeladenen Fahrzeug (Art. 7 Abs. 1) durchgeführt mit Ausnahme der Messung des Achsabstandes bei Fahrzeugen der Klassen M, N und O.[^58] Dieser wird am bis zum Garantiegewicht[^59] beladenen Fahrzeug gemessen.
+<sup>4</sup> Alle Messungen werden am unbeladenen Fahrzeug (Art. 7 Abs. 1) durchgeführt mit Ausnahme der Messung des Achsabstandes bei Fahrzeugen der Klassen M, N und O.[^64] Dieser wird am bis zum Garantiegewicht[^65] beladenen Fahrzeug gemessen.
 
 ###### Art. 7 Gewichte
 
@@ -166,31 +175,31 @@ Das UVEK wird ermächtigt:
 
 - a. der eventuell vorhandenen Zusatzausrüstung wie Ersatzrad, Anhängerkupplung und Werkzeug;
 - b. des eventuell vorhandenen Sonderzubehörs;
-- c. des Führers oder der Führerin, dessen oder deren Gewicht mit 75 kg angenommen wird.[^60]
+- c. des Führers oder der Führerin, dessen oder deren Gewicht mit 75 kg angenommen wird.[^66]
 
-<sup>1bis</sup> Bei Fahrzeugen mit Wechselaufbauten (Art. 66 Abs. 1) wird der Aufbau bei der Bestimmung des Leergewichtes nicht berücksichtigt.[^61]
+<sup>1bis</sup> Bei Fahrzeugen mit Wechselaufbauten (Art. 66 Abs. 1) wird der Aufbau bei der Bestimmung des Leergewichtes nicht berücksichtigt.[^67]
 
-<sup>2</sup> «Betriebsgewicht» ist das jeweilige tatsächliche Gewicht des Fahrzeuges und beinhaltet namentlich auch das Gewicht der Fahrzeuginsassen, der Ladung und bei Zugfahrzeugen die Stütz- bzw. Sattellast eines angekuppelten Anhängers.[^62]
+<sup>2</sup> «Betriebsgewicht» ist das jeweilige tatsächliche Gewicht des Fahrzeuges und beinhaltet namentlich auch das Gewicht der Fahrzeuginsassen, der Ladung und bei Zugfahrzeugen die Stütz- bzw. Sattellast eines angekuppelten Anhängers.[^68]
 
-<sup>3</sup> «Garantiegewicht» (technisch zulässiges Höchstgewicht) ist das vom Hersteller oder von der Herstellerin höchstens zugelassene Gewicht. Das Garantiegewicht entspricht der «Gesamtmasse» der EU-Terminologie.[^63]
+<sup>3</sup> «Garantiegewicht» (technisch zulässiges Höchstgewicht) ist das vom Hersteller oder von der Herstellerin höchstens zugelassene Gewicht. Das Garantiegewicht entspricht der «Gesamtmasse» der EU-Terminologie.[^69]
 
-<sup>4</sup> «Gesamtgewicht» ist das für die Zulassung massgebende Gewicht (Art. 9 Abs. 3<sup>bis</sup> SVG). Es ist das höchste Gewicht, mit dem das Fahrzeug verkehren darf.[^64]
+<sup>4</sup> «Gesamtgewicht» ist das für die Zulassung massgebende Gewicht (Art. 9 Abs. 3<sup>bis</sup> SVG). Es ist das höchste Gewicht, mit dem das Fahrzeug verkehren darf.[^70]
 
-<sup>5</sup> «Nutzlast» ist, unter Vorbehalt von Absatz 7, die Differenz zwischen Gesamtgewicht und Leergewicht.
+<sup>5</sup> «Nutzlast» ist die Differenz zwischen Gesamtgewicht und Leergewicht.[^71]
 
 <sup>6</sup> «Gesamtzugsgewicht» (Gewicht der Fahrzeugkombination) ist das Gesamtgewicht einer Kombination, bestehend aus Zugfahrzeug und Anhänger.
 
-<sup>7</sup> Bei elektrisch angetriebenen Motorrädern, Leicht‑, Klein- und dreirädrigen Motorfahrzeugen bleibt das Gewicht der Batterien bei der Berechnung des Leergewichtes und der Nutzlast unberücksichtigt.[^65] Das Gesamtgewicht dieser Fahrzeuge ist die Summe des Leergewichts, der Nutzlast und des Batteriegewichtes.
+<sup>7</sup> …[^72]
 
 ###### Art. 8 Lasten
 
-<sup>1</sup> «Stützlast» (Deichsellast) ist die Last, die über die Zugvorrichtung (Anhängerdeichsel) auf die Verbindungseinrichtung (Anhängerkupplung) übertragen wird. …[^66]
+<sup>1</sup> «Stützlast» (Deichsellast) ist die Last, die über die Zugvorrichtung (Anhängerdeichsel) auf die Verbindungseinrichtung (Anhängerkupplung) übertragen wird. …[^73]
 
-<sup>2</sup> «Sattellast» ist der Gewichtsanteil, der vom Sattelanhänger auf den Sattelschlepper übertragen wird.[^67]
+<sup>2</sup> «Sattellast» ist der Gewichtsanteil, der vom Sattelanhänger auf den Sattelschlepper übertragen wird.[^74]
 
 <sup>3</sup> «Anhängelast» ist das Betriebsgewicht von Anhängern, die an einem Zugfahrzeug mitgeführt werden. Die zulässige Anhängelast bzw. das Gesamtzugsgewicht ist im Fahrzeugausweis des Zugfahrzeugs vermerkt.
 
-<sup>4</sup> «Achslast» ist das von den Rädern einer Einzelachse oder einer Achsgruppe auf die Fahrbahn übertragene Gewicht.[^68]
+<sup>4</sup> «Achslast» ist das von den Rädern einer Einzelachse oder einer Achsgruppe auf die Fahrbahn übertragene Gewicht.[^75]
 
 <sup>5</sup> «Adhäsionsgewicht» ist das Gewicht auf der oder den Antriebsachsen eines Fahrzeugs oder einer Fahrzeugkombination.
 
@@ -198,15 +207,15 @@ Das UVEK wird ermächtigt:
 
 <sup>1</sup> «Fahrzeuge» im Sinne dieser Verordnung sind alle nachstehend definierten Motorfahrzeuge und motorlosen Fahrzeuge.
 
-<sup>2</sup> «Klimatisierte Fahrzeuge» sind Fahrzeuge, deren feste oder abnehmbare Aufbauten besonders für die Beförderung von Gütern in temperaturgeführtem Zustand ausgerüstet sind und deren Seitenwände einschliesslich der Wärmedämmung mindestens 45 mm dick sind.[^69]
+<sup>2</sup> «Klimatisierte Fahrzeuge» sind Fahrzeuge, deren feste oder abnehmbare Aufbauten besonders für die Beförderung von Gütern in temperaturgeführtem Zustand ausgerüstet sind und deren Seitenwände einschliesslich der Wärmedämmung mindestens 45 mm dick sind.[^76]
 
-<sup>3</sup> «Raupenfahrzeuge» sind Fahrzeuge, die sich mittels Raupen fortbewegen.[^70]
+<sup>3</sup> «Raupenfahrzeuge» sind Fahrzeuge, die sich mittels Raupen fortbewegen.[^77]
 
-<sup>4</sup> Fahrzeuge, die sowohl zum Personen- als auch zum Sachentransport bestimmt sind, werden nach den überwiegenden Merkmalen eingeteilt.[^71]
+<sup>4</sup> Fahrzeuge, die sowohl zum Personen- als auch zum Sachentransport bestimmt sind, werden nach den überwiegenden Merkmalen eingeteilt.[^78]
 
-<sup>5</sup> «Land- und forstwirtschaftliche Fahrzeuge» sind Traktoren, Motorkarren, Arbeitskarren, Motoreinachser und Anhänger, die nur im Zusammenhang mit der Bewirtschaftung eines Land- oder Forstwirtschaftsbetriebs oder eines gleichgestellten Betriebs (Art. 86 VRV[^72]) verwendet werden und die für die Einteilung massgebenden Geschwindigkeiten nach Artikel 161 für Motorfahrzeuge und nach Artikel 207 für Anhänger nicht überschreiten.[^73]
+<sup>5</sup> «Land- und forstwirtschaftliche Fahrzeuge» sind Traktoren, Motorkarren, Arbeitskarren, Motoreinachser und Anhänger, die nur im Zusammenhang mit der Bewirtschaftung eines Land- oder Forstwirtschaftsbetriebs oder eines gleichgestellten Betriebs (Art. 86 VRV[^79]) verwendet werden und die für die Einteilung massgebenden Geschwindigkeiten nach Artikel 161 für Motorfahrzeuge und nach Artikel 207 für Anhänger nicht überschreiten.[^80]
 
-###### Art. 9a[^74] Fahrzeuge mit alternativem Antrieb und mit emissionsfreiem Antrieb
+###### Art. 9a[^81] Fahrzeuge mit alternativem Antrieb und mit emissionsfreiem Antrieb
 
 <sup>1</sup>
 
@@ -230,39 +239,39 @@ Das UVEK wird ermächtigt:
 
 - a. Motorfahrzeuge (Art. 7 SVG) mit mindestens vier Rädern, ausgenommen Leicht- und Kleinmotorfahrzeuge (Art. 15 Abs. 2 und 3) und Motorhandwagen (Art. 17 Abs. 2);
 - b. Motorfahrzeuge mit drei Rädern, die das Gewicht zur Einteilung als dreirädriges Motorfahrzeug (Art. 15 Abs. 1) übersteigen;
-- c. Raupenfahrzeuge, die keine Motorschlitten, Leicht- oder Kleinmotorfahrzeuge oder Motorhandwagen sind.[^75]
+- c. Raupenfahrzeuge, die keine Motorschlitten, Leicht- oder Kleinmotorfahrzeuge oder Motorhandwagen sind.[^82]
 
 <sup>2</sup> Motorwagen bis zu 3500 kg Gesamtgewicht sind «leichte Motorwagen»; die übrigen sind «schwere Motorwagen».
 
 ###### Art. 11 Transportmotorwagen nach schweizerischem Recht
 
-<sup>1</sup> «Transportmotorwagen» sind Motorwagen zum Personen- oder Sachentransport sowie Motorwagen zum Ziehen von Anhängern. Motorwagen, deren Aufbau als Nutzraum (Werkstatt, Verkaufsladen, Ausstellungslokal, Büro, Laboratorium usw.) dient, sind den Sachentransportmotorwagen gleichgestellt. Motorwagen, bei denen mindestens drei Viertel des zur Verfügung stehenden Volumens (inkl. Führer- und Gepäckraum) als Wohnraum und zum Personentransport eingerichtet ist, sind den Personentransportmotorwagen gleichgestellt und gelten mit bis zu neun Sitzplätzen (einschliesslich Führer und Führerin) als Wohnmotorwagen.[^76]
+<sup>1</sup> «Transportmotorwagen» sind Motorwagen zum Personen- oder Sachentransport sowie Motorwagen zum Ziehen von Anhängern. Motorwagen, deren Aufbau als Nutzraum (Werkstatt, Verkaufsladen, Küche, Ausstellungslokal, Büro, Laboratorium, Kontrollraum usw.) dient, sind den Sachentransportmotorwagen gleichgestellt. Motorwagen, bei denen mindestens drei Viertel des zur Verfügung stehenden Volumens (inkl. Führer- und Gepäckraum) als Wohnraum und zum Personentransport eingerichtet ist, sind den Personentransportmotorwagen gleichgestellt und gelten mit bis zu neun Sitzplätzen (einschliesslich Führer und Führerin) als Wohnmotorwagen.[^83]
 
 <sup>2</sup>
 
-Es werden die nachstehenden Arten von Transportmotorwagen unterschieden:[^77]
+Es werden die nachstehenden Arten von Transportmotorwagen unterschieden:[^84]
 
 - a. «Personenwagen» sind leichte Motorwagen zum Personentransport mit höchstens neun Sitzplätzen einschliesslich Führer oder Führerin (Klasse M<sub>1</sub> bis 3,50 t);
 - b. «Schwere Personenwagen» sind schwere Motorwagen zum Personentransport mit höchstens neun Sitzplätzen einschliesslich Führer oder Führerin (Klasse M<sub>1</sub> über 3,50 t);
 - c. «Kleinbusse» sind leichte Motorwagen zum Personentransport mit mehr als neun Sitzplätzen einschliesslich Führer oder Führerin (Klasse M<sub>2</sub> bis 3,50 t);
 - d. «Gesellschaftswagen» sind schwere Motorwagen zum Personentransport mit mehr als neun Sitzplätzen einschliesslich Führer oder Führerin (Klasse M<sub>2</sub> über 3,50 t oder M<sub>3</sub>);
-- e.[^78] «Lieferwagen» sind leichte Motorwagen zum Sachentransport (Klasse N<sub>1</sub>), einschliesslich solcher mit zusätzlichen wegklappbaren Sitzen im Laderaum zum gelegentlichen und nicht berufsmässigen Personentransport, wenn insgesamt höchstens 9 Sitzplätze einschliesslich Führer oder Führerin vorhanden sind;
-- f.[^79] «Lastwagen» sind schwere Motorwagen zum Sachentransport (Klassen N<sub>2</sub> oder N<sub>3</sub>) mit höchstens neun Sitzplätzen einschliesslich Führer oder Führerin;
-- g.[^80] «Motorkarren» sind Motorwagen mit einer Höchstgeschwindigkeit bis 30 km/h (Messtoleranz 10 Prozent), die nicht für den Personentransport gebaut sind;
-- h.[^81] «Traktoren» sind zum Ziehen von Anhängern und zum Betreiben von auswechselbaren Geräten gebaute Motorwagen mit höchstens einem geringen eigenen Tragraum;
+- e.[^85] «Lieferwagen» sind leichte Motorwagen zum Sachentransport (Klasse N<sub>1</sub>), einschliesslich solcher mit zusätzlichen wegklappbaren Sitzen im Laderaum zum gelegentlichen und nicht berufsmässigen Personentransport, wenn insgesamt höchstens 9 Sitzplätze einschliesslich Führer oder Führerin vorhanden sind;
+- f.[^86] «Lastwagen» sind schwere Motorwagen zum Sachentransport (Klassen N<sub>2</sub> oder N<sub>3</sub>) mit höchstens neun Sitzplätzen einschliesslich Führer oder Führerin;
+- g.[^87] «Motorkarren» sind Motorwagen mit einer Höchstgeschwindigkeit bis 30 km/h (Messtoleranz 10 Prozent), die nicht für den Personentransport gebaut sind;
+- h.[^88] «Traktoren» sind zum Ziehen von Anhängern und zum Betreiben von auswechselbaren Geräten gebaute Motorwagen mit höchstens einem geringen eigenen Tragraum;
 - i. «Sattelschlepper» sind die zum Ziehen von Sattelanhängern gebauten Motorwagen (Klasse N). Sie können einen eigenen Tragraum haben. «Sattelmotorfahrzeug» ist die Kombination eines Sattelschleppers mit einem Sattelanhänger. Für die Einteilung als schwere oder leichte Fahrzeuge ist nur das Gesamtgewicht des Sattelschleppers massgebend;
-- k.[^82] «Gelenkbusse» sind Gesellschaftswagen, die mit gelenkigen, fest verbundenen Nachlaufteilen einen durchgehenden Fahrgastraum aufweisen (Klassen M<sub>2</sub> über 3,50 t oder M<sub>3</sub>);
-- l.[^83] «Trolleybusse» (Art. 7 Abs. 2 SVG) sind Gesellschaftswagen, welche die zur normalen Fortbewegung benötigte elektrische Energie ausschliesslich einer Fahrleitung entnehmen, ohne an Schienen gebunden zu sein.
+- k.[^89] «Gelenkbusse» sind Gesellschaftswagen, die mit gelenkigen, fest verbundenen Nachlaufteilen einen durchgehenden Fahrgastraum aufweisen (Klassen M<sub>2</sub> über 3,50 t oder M<sub>3</sub>);
+- l.[^90] «Trolleybusse» (Art. 7 Abs. 2 SVG) sind Gesellschaftswagen, welche die zur normalen Fortbewegung benötigte elektrische Energie ausschliesslich einer Fahrleitung entnehmen, ohne an Schienen gebunden zu sein.
 
-<sup>3</sup> Wohnmotorwagen und Fahrzeuge mit aufgebautem Nutzraum (Art. 11 Abs. 1) werden im Fahrzeugausweis lediglich als leichte oder schwere Motorwagen bezeichnet und nach ihrer Zweckbestimmung umschrieben. Dient ein Fahrzeug dem Personen- und Sachentransport, so sind Platzzahl und Nutzlast im Fahrzeugausweis einzutragen. Die kantonale Zulassungsbehörde kann ein Fahrzeug, das durch Austausch wesentlicher Teile seine Art wechselt, zwei Fahrzeugarten zuordnen.[^84]
+<sup>3</sup> Wohnmotorwagen und Fahrzeuge mit aufgebautem Nutzraum (Art. 11 Abs. 1) werden im Fahrzeugausweis lediglich als leichte oder schwere Motorwagen bezeichnet und nach ihrer Zweckbestimmung umschrieben. Dient ein Fahrzeug dem Personen- und Sachentransport, so sind Platzzahl und Nutzlast im Fahrzeugausweis einzutragen. Die kantonale Zulassungsbehörde kann ein Fahrzeug, das durch Austausch wesentlicher Teile seine Art wechselt, zwei Fahrzeugarten zuordnen.[^91]
 
-<sup>4</sup> …[^85]
+<sup>4</sup> …[^92]
 
-###### Art. 12[^86] Klasseneinteilung nach EU-Recht
+###### Art. 12[^93] Klasseneinteilung nach EU-Recht
 
 <sup>1</sup>
 
-Transportmotorwagen nach der Verordnung (EU) 2018/858[^87] werden in die Klassen M und N eingeteilt. Transportmotorwagen der Klasse M sind Motorwagen zum Personentransport, diejenigen der Klasse N Motorwagen zum Sachentransport. Sie werden in folgende Klassen eingeteilt:
+Transportmotorwagen nach der Verordnung (EU) 2018/858[^94] werden in die Klassen M und N eingeteilt. Transportmotorwagen der Klasse M sind Motorwagen zum Personentransport, diejenigen der Klasse N Motorwagen zum Sachentransport. Sie werden in folgende Klassen eingeteilt:
 
 - a. Klasse M<sub>1</sub>: Fahrzeuge mit höchstens neun Sitzplätzen einschliesslich Führer oder Führerin;
 - b. Klasse M<sub>2</sub>: Fahrzeuge mit mehr als neun Sitzplätzen einschliesslich Führer oder Führerin und mit einem Garantiegewicht von höchstens 5,00 t;
@@ -271,7 +280,7 @@ Transportmotorwagen nach der Verordnung (EU) 2018/858[^87] werden in die Klassen
 - e. Klasse N<sub>2</sub>: Fahrzeuge mit einem Garantiegewicht von über 3,50 t bis höchstens 12,00 t;
 - f. Klasse N<sub>3</sub>: Fahrzeuge mit einem Garantiegewicht von über 12,00 t.
 
-<sup>2</sup> Fahrzeuge der Klasse M oder N, die den Bedingungen von Anhang I Anlage 1 Ziffer 4 der Verordnung (EU) 2018/858 entsprechen, gelten als Geländefahrzeuge. Ihrer Klassenbezeichnung wird der Buchstabe «G» angefügt.[^88]
+<sup>2</sup> Fahrzeuge der Klasse M oder N, die den Bedingungen von Anhang I Anlage 1 Ziffer 4 der Verordnung (EU) 2018/858 entsprechen, gelten als Geländefahrzeuge. Ihrer Klassenbezeichnung wird der Buchstabe «G» angefügt.[^95]
 
 <sup>3</sup>
 
@@ -299,16 +308,27 @@ Der Klassenbezeichnung von Traktoren der Klassen T und C wird in Abhängigkeit v
 
 ###### Art. 13 Arten von Arbeitsmotorwagen
 
-<sup>1</sup> «Arbeitsmotorwagen» sind Motorwagen, mit denen keine Sachentransporte ausgeführt werden, sondern die zur Verrichtung von Arbeiten (wie Sägen, Fräsen, Spalten, Dreschen, Heben und Verschieben von Lasten, Erdbewegungen, Schneeräumung usw.) gebaut sind und höchstens einen geringen Tragraum für Werkzeuge und Betriebsstoffe aufweisen. Ihr Motor kann neben dem Antrieb der Arbeitsgeräte auch für die Fortbewegung des Fahrzeugs dienen.
+<sup>1</sup>
+
+«Arbeitsmotorwagen» sind, soweit sie nicht Transportmotorwagen (Art. 11) sind, Motorwagen:
+
+- a. die zur Verrichtung von Arbeiten gebaut sind oder auf denen Maschinen zur Verrichtung von Arbeiten fest installiert sind; und
+- b.
+  die höchstens folgende Lasten aufweisen:
+  - 1. eine Nutz- oder eine Anhängelast für Teile, Werkzeuge, Betriebsstoffe und Verbrauchsmaterial für die Maschine bis 10 Prozent des Gesamtgewichts,
+  - 2. bei ausschliesslich stationärem Arbeitseinsatz: eine Anhängelast bis 3000 kg und eine Stützlast bis 200 kg für ein Motorfahrzeug oder eine Nutzlast bis 200 kg für einspurige Fahrzeuge bei Fahrzeugen, die zur Fortbewegung des Bedienpersonals mitgeführt werden (Art. 77 Abs. 1 Bst. d VRV[^96]).[^97]
 
 <sup>2</sup>
 
 Den Arbeitsmotorwagen sind gleichgestellt:
 
-- a. Motorwagen nach Absatz 1, die eine Möglichkeit zur vorübergehenden Aufnahme von zu bearbeitendem Gut während des Arbeitsprozesses aufweisen;
-- b. Motorwagen mit Lademulden, die zur Erdbewegung auf Bau- und Arbeitsplätzen dienen und auf öffentlichen Strassen nur leer überführt werden;
-- c. Motorwagen mit Arbeitsgeräten, die über kurze Distanzen ein Ladegut befördern, das sie beim Unterhalt der Strasse auf der Fahrt aufnehmen oder abgeben;
-- d.[^89] Motorwagen der Feuerwehr und des Zivilschutzes, mit denen ausschliesslich Angehörige und Material der betreffenden Organisation befördert werden.
+- a.[^98]
+  Motorwagen nach Absatz 1:
+  - 1. die eine Möglichkeit zur vorübergehenden Aufnahme und Beförderung eines spezifischen Guts aufweisen, das im Arbeitsprozess maschinell verändert oder verbraucht wird oder das Ergebnis der verrichteten Arbeit ist, und
+  - 2. bei denen die Summe aus Nutzlast und Anhängelast höchstens einen Drittel des Gesamtgewichts, aber nicht mehr als 4 000 kg beträgt;
+- b.[^99] Motorwagen, die zum Materialtransport auf zusammenhängenden und begrenzten, aber dem Verkehr nicht völlig verschlossenen Bau- und Arbeitsplätzen dienen und nur leer überführt werden;
+- c.[^100] Motorwagen mit Arbeitsgeräten für den betrieblichen Unterhalt der Infrastruktur im Normalprofil im Sinne der NSV[^101], die über kurze Distanzen ein Ladegut befördern, das sie ohne Bedienpersonal ausserhalb des Fahrzeugs auf der Fahrt aufnehmen oder abgeben;
+- d.[^102] Motorwagen der Feuerwehr und des Zivilschutzes, mit denen ausschliesslich Angehörige und Material der betreffenden Organisation befördert werden.
 
 <sup>3</sup>
 
@@ -321,54 +341,54 @@ Es werden folgende Arten von Arbeitsmotorwagen unterschieden:
 
 ### 3. Kapitel: Übrige Motorfahrzeuge
 
-###### Art. 14[^90] Motorräder
+###### Art. 14[^103] Motorräder
 
-«Motorräder» sind die folgenden Fahrzeuge, soweit sie nicht Motorfahrräder (Art. 18) sind:[^91]
+«Motorräder» sind die folgenden Fahrzeuge, soweit sie nicht Motorfahrräder (Art. 18) sind:[^104]
 
-- a.[^92] einspurige Motorfahrzeuge mit zwei Rädern, mit oder ohne Seitenwagen;
-- b.[^93]
+- a.[^105] einspurige Motorfahrzeuge mit zwei Rädern, mit oder ohne Seitenwagen;
+- b.[^106]
   «Kleinmotorräder», das heisst:
   - 1. zweirädrige Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von höchstens 45 km/h und einer Motorleistung von höchstens 4,00 kW sowie einem Hubraum von höchstens 50 cm<sup>3</sup> bei Fremdzündungsmotoren,
   - 2. dreirädrige Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von höchstens 45 km/h, einer Motorleistung von höchstens 4,00 kW, einem Hubraum von höchstens 50 cm<sup>3</sup> bei Fremdzündungsmotoren oder von höchstens 500 cm<sup>3</sup> bei Selbstzündungsmotoren sowie einem Gewicht nach Artikel 136 Absatz 1 von höchstens 0,27 t,
   - 3. «Elektro-Rikschas», das heisst zwei- oder mehrrädrige Fahrzeuge mit elektrischem Antrieb, einer Motorleistung von insgesamt höchstens 2,00 kW, einer bauartbedingten Höchstgeschwindigkeit von höchstens 20 km/h, einer allfälligen Tretunterstützung, die bis höchstens 25 km/h wirkt, einem Gewicht nach Artikel 136 Absatz 1 von höchstens 0,27 t und einem Gesamtgewicht von höchstens 0,45 t;
-- c.[^94] «Motorschlitten», das heisst mit Raupen versehene Motorfahrzeuge, die nicht durch Abbremsen einer Raupe gelenkt werden und die ein Gewicht nach Artikel 136 Absatz 1 von höchstens 0,45 t haben, sofern sie nicht Leicht- oder Kleinmotorfahrzeuge, Motoreinachser oder Motorhandwagen sind.
+- c.[^107] «Motorschlitten», das heisst mit Raupen versehene Motorfahrzeuge, die nicht durch Abbremsen einer Raupe gelenkt werden und die ein Gewicht nach Artikel 136 Absatz 1 von höchstens 0,45 t haben, sofern sie nicht Leicht- oder Kleinmotorfahrzeuge, Motoreinachser oder Motorhandwagen sind.
 
 ###### Art. 15 Leicht-, Klein- und dreirädrige Motorfahrzeuge
 
-<sup>1</sup> «Dreirädrige Motorfahrzeuge» sind Fahrzeuge mit drei symmetrisch angeordneten Rädern und einem Gewicht nach Artikel 136 Absatz 1 von höchstens 1,00 t, die nicht als Kleinmotorräder gelten.[^95]
+<sup>1</sup> «Dreirädrige Motorfahrzeuge» sind Fahrzeuge mit drei symmetrisch angeordneten Rädern und einem Gewicht nach Artikel 136 Absatz 1 von höchstens 1,00 t, die nicht als Kleinmotorräder gelten.[^108]
 
-<sup>2</sup> «Leichtmotorfahrzeuge» sind vierrädrige Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von höchstens 45 km/h, einer Motorleistung von höchstens 4,00 kW bei offenem Aufbau oder von höchstens 6,00 kW bei geschlossenem Aufbau, einem Hubraum von höchstens 50 cm<sup>3</sup> bei Fremdzündungsmotoren oder von höchstens 500 cm<sup>3</sup> bei Selbstzündungsmotoren sowie einem Gewicht nach Artikel 136 Absatz 1 von höchstens 0,425 t.[^96]
+<sup>2</sup> «Leichtmotorfahrzeuge» sind vierrädrige Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von höchstens 45 km/h, einer Motorleistung von höchstens 4,00 kW bei offenem Aufbau oder von höchstens 6,00 kW bei geschlossenem Aufbau, einem Hubraum von höchstens 50 cm<sup>3</sup> bei Fremdzündungsmotoren oder von höchstens 500 cm<sup>3</sup> bei Selbstzündungsmotoren sowie einem Gewicht nach Artikel 136 Absatz 1 von höchstens 0,425 t.[^109]
 
-<sup>3</sup> «Kleinmotorfahrzeuge» sind vierrädrige Motorfahrzeuge mit einem Gewicht nach Artikel 136 Absatz 1 von höchstens 0,45 t bei Fahrzeugen zum Personentransport oder von höchstens 0,60 t bei Fahrzeugen zum Sachentransport.[^97]
+<sup>3</sup> «Kleinmotorfahrzeuge» sind vierrädrige Motorfahrzeuge mit einem Gewicht nach Artikel 136 Absatz 1 von höchstens 0,45 t bei Fahrzeugen zum Personentransport oder von höchstens 0,60 t bei Fahrzeugen zum Sachentransport.[^110]
 
 <sup>4</sup> Leicht-, Klein- und dreirädrige Motorfahrzeuge, mit denen keine Sachentransporte ausgeführt werden, sondern die zur Verrichtung von Arbeit gebaut sind und höchstens einen geringen Tragraum für Werkzeuge und Betriebsstoffe aufweisen, gelten als Arbeitsmotorwagen nach Artikel 10 Absatz 1 und Artikel 13.
 
-###### Art. 16[^98] Doppelräder
+###### Art. 16[^111] Doppelräder
 
 Für die Einteilung von Motorfahrzeugen nach den Artikeln 14 und 15 gelten zwei nebeneinander liegende Räder als ein Rad (Doppelrad), wenn der Abstand zwischen den Mittelpunkten der Aufstandsflächen der Reifen auf der Fahrbahn nicht mehr als 460 mm beträgt.
 
-###### Art. 17[^99] Motoreinachser, Motorhandwagen
+###### Art. 17[^112] Motoreinachser, Motorhandwagen
 
 <sup>1</sup> «Motoreinachser» sind Motorfahrzeuge mit zwei nebeneinander liegenden Rädern oder mit einem einzigen Rad, die von einer zu Fuss gehenden Person geführt oder mit einem Anhänger schwenkbar verbunden werden, und vergleichbare Fahrzeuge mit Raupen. Stützrollen hindern die Einreihung als Motoreinachser nicht.
 
 <sup>2</sup> «Motorhandwagen» sind mehrachsige Motorfahrzeuge mit drei oder mehr Rädern, die ausschliesslich für die Führung durch eine zu Fuss gehende Person eingerichtet sind, und vergleichbare Fahrzeuge mit Raupen.
 
-###### Art. 18[^100] Motorfahrräder
+###### Art. 18[^113] Motorfahrräder
 
 «Motorfahrräder» sind:
 
 - a.
-  einplätzige, einspurige Fahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von höchstens 30 km/h, einer Motorleistung von insgesamt höchstens 1,00 kW und:[^101]
+  einplätzige, einspurige Fahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von höchstens 30 km/h, einer Motorleistung von insgesamt höchstens 1,00 kW und:[^114]
   - 1. einem Verbrennungsmotor mit einem Hubraum von höchstens 50 cm<sup>3</sup>, oder
-  - 2.[^102] elektrischem Antrieb sowie einer allfälligen Tretunterstützung, die bis höchstens 45 km/h wirkt;
+  - 2.[^115] elektrischem Antrieb sowie einer allfälligen Tretunterstützung, die bis höchstens 45 km/h wirkt;
 - b.
-  «Leicht-Motorfahrräder», das heisst Fahrzeuge mit elektrischem Antrieb, einer Motorleistung von insgesamt höchstens 0,50 kW, einer bauartbedingten Höchstgeschwindigkeit von höchstens 20 km/h und einer allfälligen Tretunterstützung, die bis höchstens 25 km/h wirkt, und die:[^103]
-  - 1.[^104] höchstens zweiplätzig sind,
-  - 2.[^105] speziell für das Mitführen einer behinderten Person eingerichtet sind,
-  - 3.[^106] aus einer speziellen Fahrrad-Rollstuhl-Kombination[^107] bestehen, oder
-  - 4.[^108] speziell für das Mitführen von höchstens zwei Kindern auf geschützten Sitzplätzen eingerichtet sind;
-- c.[^109] «motorisierte Rollstühle», das heisst für gehbehinderte Personen konzipierte Fahrzeuge mit eigenem Antrieb, einer bauartbedingten Höchstgeschwindigkeit von höchstens 30 km/h, einer Motorleistung von insgesamt höchstens 1,00 kW sowie einem Hubraum von höchstens 50 cm<sup>3</sup> bei Verbrennungsmotoren;
-- d.[^110]
+  «Leicht-Motorfahrräder», das heisst Fahrzeuge mit elektrischem Antrieb, einer Motorleistung von insgesamt höchstens 0,50 kW, einer bauartbedingten Höchstgeschwindigkeit von höchstens 20 km/h und einer allfälligen Tretunterstützung, die bis höchstens 25 km/h wirkt, und die:[^116]
+  - 1.[^117] höchstens zweiplätzig sind,
+  - 2.[^118] speziell für das Mitführen einer behinderten Person eingerichtet sind,
+  - 3.[^119] aus einer speziellen Fahrrad-Rollstuhl-Kombination[^120] bestehen, oder
+  - 4.[^121] speziell für das Mitführen von höchstens zwei Kindern auf geschützten Sitzplätzen eingerichtet sind;
+- c.[^122] «motorisierte Rollstühle», das heisst für gehbehinderte Personen konzipierte Fahrzeuge mit eigenem Antrieb, einer bauartbedingten Höchstgeschwindigkeit von höchstens 30 km/h, einer Motorleistung von insgesamt höchstens 1,00 kW sowie einem Hubraum von höchstens 50 cm<sup>3</sup> bei Verbrennungsmotoren;
+- d.[^123]
   «Elektro-Stehroller», das heisst einplätzige, selbstbalancierende Fahrzeuge mit elektrischem Antrieb und:
   - 1. einer Motorleistung von insgesamt höchstens 2,00 kW, die zu einem wesentlichen Teil für das Halten der Balance des Fahrzeugs eingesetzt wird,
   - 2. einer bauartbedingten Höchstgeschwindigkeit von höchstens 20 km/h, und
@@ -378,13 +398,13 @@ Für die Einteilung von Motorfahrzeugen nach den Artikeln 14 und 15 gelten zwei 
 
 ###### Art. 19 Anhänger
 
-<sup>1</sup> «Anhänger» sind Fahrzeuge ohne eigenen Antrieb, die gebaut sind, um von anderen Fahrzeugen gezogen zu werden und mit diesen durch eine geeignete Verbindungseinrichtung schwenkbar verbunden sind. Fahrbare Abschleppvorrichtungen gelten nicht als Anhänger.[^111]
+<sup>1</sup> «Anhänger» sind Fahrzeuge, die gebaut sind, um von anderen Fahrzeugen gezogen zu werden, und mit diesen durch eine geeignete Verbindungseinrichtung schwenkbar verbunden sind. Fahrbare Abschleppvorrichtungen gelten nicht als Anhänger.[^124]
 
 <sup>2</sup> Für Motorfahrzeuge, die mit Hilfe einer Deichsel wie ein Anhänger gezogen werden, gelten die Vorschriften für Anhänger sinngemäss.
 
 ###### Art. 20 Transportanhänger nach schweizerischem Recht
 
-<sup>1</sup> «Transportanhänger» sind Anhänger zum Personen- oder Sachentransport. Anhänger, deren Aufbau als Nutzraum (Werkstatt, Verkaufsladen, Ausstellungslokal, Büro, Laboratorium usw.) dient, sind den Transportanhängern gleichgestellt.[^112]
+<sup>1</sup> «Transportanhänger» sind Anhänger zum Personen- oder Sachentransport. Anhänger, deren Aufbau als Nutzraum (Werkstatt, Verkaufsladen, Ausstellungslokal, Büro, Laboratorium usw.) dient, sind den Transportanhängern gleichgestellt.[^125]
 
 <sup>2</sup>
 
@@ -392,7 +412,7 @@ Es werden folgende Arten von Transportanhängern unterschieden:
 
 - a. «Sachentransportanhänger» sind Anhänger mit Ladebrücken, Tanks oder anderen Laderäumen zur Beförderung von Sachen.
 - b. «Personentransportanhänger» sind Anhänger, die zur Personenbeförderung besonders eingerichtet sind.
-- c.[^113] «Wohnanhänger» sind Anhänger, bei denen mindestens drei Viertel des zur Verfügung stehenden Volumens (inkl. Gepäckraum) als Wohnraum eingerichtet ist.
+- c.[^126] «Wohnanhänger» sind Anhänger, bei denen mindestens drei Viertel des zur Verfügung stehenden Volumens (inkl. Gepäckraum) als Wohnraum eingerichtet ist.
 - d. «Sportgeräteanhänger» sind Anhänger mit besonderen Einrichtungen zum Transport von Flug- und Wassersportgeräten sowie von Wettbewerbsfahrzeugen usw.; ihnen sind gleichgestellt die Anhänger zur Beförderung von Reitpferden.
 
 <sup>3</sup>
@@ -400,16 +420,16 @@ Es werden folgende Arten von Transportanhängern unterschieden:
 Nach der Bauweise werden unterschieden:
 
 - a. «Normalanhänger» sind Anhänger, deren Zugvorrichtung (Deichsel) am Anhänger in senkrechter Richtung schwenken kann.
-- b.[^114] «Langmaterialanhänger» sind Anhänger ohne Ladebrücke oder Laderaum, die aus zwei Elementen bestehen, welche die Ladung tragen, oder deren Ladung auch auf dem Zugwagen aufliegt. Die beiden Anhängerelemente beziehungsweise der Zugwagen und der Anhänger können mit einer Hilfsbrücke, einem anderen Verbindungsteil oder nur durch die Ladung gekoppelt sein.
+- b.[^127] «Langmaterialanhänger» sind Anhänger ohne Ladebrücke oder Laderaum, die aus zwei Elementen bestehen, welche die Ladung tragen, oder deren Ladung auch auf dem Zugwagen aufliegt. Die beiden Anhängerelemente beziehungsweise der Zugwagen und der Anhänger können mit einer Hilfsbrücke, einem anderen Verbindungsteil oder nur durch die Ladung gekoppelt sein.
 - c. «Sattelanhänger» sind Anhänger, die so an ein Motorfahrzeug (Sattelschlepper) angekuppelt werden, dass sie teilweise auf diesem aufliegen. Ein wesentlicher Teil des Gewichts des Anhängers und seiner Ladung wird vom Zugfahrzeug getragen.
-- c<sup>bis</sup>.[^115] «Starrdeichselanhänger» sind Anhänger, deren Deichsel in senkrechter Richtung nur geringfügig schwenken kann und konstruktionsbedingt eine vertikale Stützlast auf das Zugfahrzeug überträgt;
-- d.[^116] «Zentralachsanhänger» sind Starrdeichselanhänger, deren Achse oder Achsen möglichst nahe beim Schwerpunkt des Anhängers angeordnet sind und deren Deichsel dadurch nur eine geringe vertikale Stützlast auf das Zugfahrzeug überträgt;
+- c<sup>bis</sup>.[^128] «Starrdeichselanhänger» sind Anhänger, deren Deichsel in senkrechter Richtung nur geringfügig schwenken kann und konstruktionsbedingt eine vertikale Stützlast auf das Zugfahrzeug überträgt;
+- d.[^129] «Zentralachsanhänger» sind Starrdeichselanhänger, deren Achse oder Achsen möglichst nahe beim Schwerpunkt des Anhängers angeordnet sind und deren Deichsel dadurch nur eine geringe vertikale Stützlast auf das Zugfahrzeug überträgt;
 - e. «Starre Anhänger» sind Anhänger, die mit dem Zugwagen so verbunden sind, dass sie nur in senkrechter Richtung schwenken können;
-- f.[^117] «Schlittenanhänger» sind Anhänger mit einer Höchstgeschwindigkeit bis 20 km/h, die teilweise oder ganz auf Kufen laufen.
+- f.[^130] «Schlittenanhänger» sind Anhänger mit einer Höchstgeschwindigkeit bis 20 km/h, die teilweise oder ganz auf Kufen laufen.
 
-<sup>4</sup> Hydraulisch einstellbare Deichseln mit Gelenk, die eine vertikale Stützlast auf das Zugfahrzeug übertragen, gelten als Starrdeichseln.[^118]
+<sup>4</sup> Hydraulisch einstellbare Deichseln mit Gelenk, die eine vertikale Stützlast auf das Zugfahrzeug übertragen, gelten als Starrdeichseln.[^131]
 
-###### Art. 21[^119] Klasseneinteilung von Anhängern nach EU-Recht
+###### Art. 21[^132] Klasseneinteilung von Anhängern nach EU-Recht
 
 <sup>1</sup>
 
@@ -447,16 +467,24 @@ Der Klassenbezeichnung von Anhängern nach den Absätzen 2 und 3 wird in Abhäng
 
 ###### Art. 22 Arten von Arbeitsanhängern
 
-<sup>1</sup> «Arbeitsanhänger» sind Anhänger, mit denen keine Sachentransporte ausgeführt werden, sondern die als Arbeitsgerät dienen und höchstens einen geringen Tragraum für Werkzeuge und Betriebsstoffe aufweisen.[^120]
+<sup>1</sup>
+
+«Arbeitsanhänger» sind, soweit sie nicht Transportanhänger (Art. 20) sind, Anhänger:
+
+- a. die zur Verrichtung von Arbeiten gebaut sind oder auf denen Maschinen zur Verrichtung von Arbeiten fest installiert sind*;*und
+- b. deren Nutzlast für Teile, Werkzeuge, Betriebsstoffe und Verbrauchsmaterial für die Maschine höchstens 10 Prozent der insgesamt zulässigen Achslast beträgt.[^133]
 
 <sup>2</sup>
 
 Ihnen gleichgestellt sind Anhänger:
 
-- a.[^121] nach Absatz 1, die eine Ladekapazität aufweisen, um während des Arbeitsprozesses erzeugtes oder benötigtes Gut vorübergehend aufzunehmen oder abzugeben, und deren Verhältnis zwischen Garantiegewicht und Leergewicht weniger als 3,0 beträgt;
+- a.[^134]
+  nach Absatz 1:
+  - 1. die eine Ladekapazität aufweisen, um während des Arbeitsprozesses erzeugtes oder benötigtes Gut aufzunehmen oder abzugeben, das im Arbeitsprozess maschinell verändert oder verbraucht wird oder das Ergebnis der verrichteten Arbeit ist, und
+  - 2. deren Nutzlast höchstens zwei Drittel der insgesamt zulässigen Achslast beträgt;
 - b. zum Transport von Bestandteilen, Werkzeugen und Betriebsstoffen des Arbeitsmotorwagens, an dem sie mitgeführt werden;
-- c.[^122] …
-- d. mit Arbeitsgeräten, die über kurze Distanzen ein Ladegut befördern, das sie beim Unterhalt der Strasse auf der Fahrt aufnehmen oder abgeben;
+- c.[^135] die keine eigenständige Arbeitsfunktion haben, sondern die Arbeitsfunktion des Zugfahrzeugs ergänzen und hierfür mit besonderen Verbindungen ausgerüstet sind;
+- d.[^136] mit Arbeitsgeräten für den betrieblichen Unterhalt der Infrastruktur im Normalprofil im Sinne der NSV[^137], die über kurze Distanzen ein Ladegut befördern, das sie ohne Bedienpersonal ausserhalb des Fahrzeugs auf der Fahrt aufnehmen oder abgeben;
 - e. die so gebaut sind, dass sie nur ein bestimmtes Arbeitsgerät aufnehmen können und keine anderweitige Lademöglichkeit aufweisen;
 - f. der Feuerwehr und des Zivilschutzes.
 
@@ -464,27 +492,27 @@ Ihnen gleichgestellt sind Anhänger:
 
 <sup>4</sup> Anhänger nach Absatz 2 werden als Arbeitsanhänger, solche mit aufgebautem Nutzraum (Art. 20 Abs. 1) als Anhänger bezeichnet und durch die Angabe ihres Gebrauchszweckes näher bestimmt.
 
-###### Art. 23 Handwagen, Tierfuhrwerke[^123]
+###### Art. 23 Handwagen, Tierfuhrwerke[^138]
 
 <sup>1</sup> «Handwagen», «Stosskarren» und «Handschlitten» sind Fahrzeuge ohne eigenen Antrieb, die von einer zu Fuss gehenden Person gezogen oder gestossen werden.
 
 <sup>2</sup> «Tierfuhrwerke» sind Fahrzeuge ohne eigenen Antrieb, inbegriffen Schlitten, die für den Tierzug eingerichtet sind.
 
-<sup>3</sup> …[^124]
+<sup>3</sup> …[^139]
 
-###### Art. 23a[^125] Rollstühle[^126]
+###### Art. 23a[^140] Rollstühle[^141]
 
 Für Rollstühle ohne Motor, die von einer Begleitperson gestossen oder von der behinderten Person selbst, z. B. mittels Griffringen an den Rädern oder Handkurbeln, fortbewegt werden, gelten die Vorschriften für Handwagen (Art. 211) sinngemäss.
 
-###### Art. 24[^127] Fahrräder und Kinderräder
+###### Art. 24[^142] Fahrräder und Kinderräder
 
-<sup>1</sup> «Fahrräder» sind Fahrzeuge mit wenigstens zwei Rädern, die durch mechanische Vorrichtungen ausschliesslich mit der Kraft der sich darauf befindenden Personen fortbewegt werden. Kinderräder und Rollstühle gelten nicht als Fahrräder.[^128]
+<sup>1</sup> «Fahrräder» sind Fahrzeuge mit wenigstens zwei Rädern, die durch mechanische Vorrichtungen ausschliesslich mit der Kraft der sich darauf befindenden Personen fortbewegt werden. Kinderräder und Rollstühle gelten nicht als Fahrräder.[^143]
 
-<sup>2</sup> «Kinderräder» sind Fahrzeuge, welche der Definition des Fahrrades entsprechen, jedoch speziell für die Verwendung durch Kinder im vorschulpflichtigen Alter vorgesehen sind.[^129]
+<sup>2</sup> «Kinderräder» sind Fahrzeuge, welche der Definition des Fahrrades entsprechen, jedoch speziell für die Verwendung durch Kinder im vorschulpflichtigen Alter vorgesehen sind.[^144]
 
-<sup>3</sup> Für Fahrrad-Rollstuhl-Kombinationen, ausgenommen Fahrräder mit Nachlaufteilen (Art. 210 Abs. 5), gelten die Vorschriften für mehrspurige Fahrräder sinngemäss.[^130]
+<sup>3</sup> Für Fahrrad-Rollstuhl-Kombinationen, ausgenommen Fahrräder mit Nachlaufteilen (Art. 210 Abs. 5), gelten die Vorschriften für mehrspurige Fahrräder sinngemäss.[^145]
 
-### 5. Kapitel:[^131] Ausnahmefahrzeuge
+### 5. Kapitel:[^146] Ausnahmefahrzeuge
 
 ###### Art. 25 Definition
 
@@ -500,13 +528,13 @@ Für Rollstühle ohne Motor, die von einer Begleitperson gestossen oder von der 
 
 <sup>2</sup> Ausgenommen sind mit Raupen versehene Motorhandwagen und Motoreinachser, die von einer zu Fuss gehenden Person geführt werden und keinen Anhänger ziehen.
 
-###### Art. 27 Land- und forstwirtschaftliche[^132] Fahrzeuge mit Überbreite
+###### Art. 27 Land- und forstwirtschaftliche[^147] Fahrzeuge mit Überbreite
 
-<sup>1</sup> Land- und forstwirtschaftliche Arbeitskarren und Arbeitsanhänger mit Überbreite werden als Ausnahmefahrzeuge (Art. 25) bis zu einer Breite von 3,50 m zugelassen.[^133]
+<sup>1</sup> Land- und forstwirtschaftliche Arbeitskarren und Arbeitsanhänger mit Überbreite werden als Ausnahmefahrzeuge (Art. 25) bis zu einer Breite von 3,50 m zugelassen.[^148]
 
-<sup>1bis</sup> Andere land- und forstwirtschaftliche Fahrzeuge, welche die Breite von 2,55 m nur wegen der montierten Breitreifen (Art. 60 Abs. 6), Gummiraupen-Laufwerken, allenfalls vorhandenen Radabdeckungen oder notwendigen Arbeitsgeräten überschreiten, werden als Ausnahmefahrzeuge bis zu einer Breite von 3,00 m zugelassen. In Bezug auf die Reifen oder Raupen einschliesslich Radabdeckungen muss vom betreffenden Fahrzeugtyp eine Ausführung mit einer Breite von maximal 2,55 m existieren.[^134]
+<sup>1bis</sup> Andere land- und forstwirtschaftliche Fahrzeuge, welche die Breite von 2,55 m nur wegen der montierten Breitreifen (Art. 60 Abs. 6), Gummiraupen-Laufwerken, allenfalls vorhandenen Radabdeckungen oder notwendigen Arbeitsgeräten überschreiten, werden als Ausnahmefahrzeuge bis zu einer Breite von 3,00 m zugelassen. In Bezug auf die Reifen oder Raupen einschliesslich Radabdeckungen muss vom betreffenden Fahrzeugtyp eine Ausführung mit einer Breite von maximal 2,55 m existieren.[^149]
 
-<sup>1ter</sup> Ein Ausnahmeanhänger nach Absatz 1<sup>bis</sup> darf die Breite des Zugfahrzeugs (Art. 38 Abs. 1<sup>bis</sup>) nicht überschreiten, ausser bei Zugfahrzeugen, die mit Breitreifen oder Doppelbereifungen oder mit Gummiraupen-Laufwerken ausgerüstet sind. In diesem Fall ist die Breite des Anhängers am Zugfahrzeug auffällig zu markieren.[^135]
+<sup>1ter</sup> Ein Ausnahmeanhänger nach Absatz 1<sup>bis</sup> darf die Breite des Zugfahrzeugs (Art. 38 Abs. 1<sup>bis</sup>) nicht überschreiten, ausser bei Zugfahrzeugen, die mit Breitreifen oder Doppelbereifungen oder mit Gummiraupen-Laufwerken ausgerüstet sind. In diesem Fall ist die Breite des Anhängers am Zugfahrzeug auffällig zu markieren.[^150]
 
 <sup>2</sup>
 
@@ -514,33 +542,33 @@ Folgende land- und forstwirtschaftliche Fahrzeuge mit Überbreite dürfen ohne B
 
 - a. land- und forstwirtschaftliche Motorfahrzeuge mit vorübergehend angebrachten, erforderlichen Zusatzgeräten mit einer Breite bis zu 3,50 m;
 - b. land- und forstwirtschaftliche Motorfahrzeuge mit vorübergehend angebrachten, erforderlichen Doppelbereifungen oder Gitterrädern bis zu einer Breite von 3,00 m;
-- c.[^136] land- und forstwirtschaftliche Anhänger mit vorübergehend angebrachten, erforderlichen Doppelbereifungen, Gitterrädern oder Zusatzgeräten bis zu einer Breite von 3,00 m.
+- c.[^151] land- und forstwirtschaftliche Anhänger mit vorübergehend angebrachten, erforderlichen Doppelbereifungen, Gitterrädern oder Zusatzgeräten bis zu einer Breite von 3,00 m.
 
-<sup>3</sup> Anhänger nach Absatz 2 Buchstabe c dürfen die Breite des Zugfahrzeugs (Art. 38 Abs. 1<sup>bis</sup>) nicht überschreiten, ausser bei Zugfahrzeugen, die mit Breitreifen oder Doppelbereifungen oder mit Gummiraupen-Laufwerken ausgerüstet sind. In diesem Fall ist die Breite des Anhängers am Zugfahrzeug auffällig zu markieren.[^137]
+<sup>3</sup> Anhänger nach Absatz 2 Buchstabe c dürfen die Breite des Zugfahrzeugs (Art. 38 Abs. 1<sup>bis</sup>) nicht überschreiten, ausser bei Zugfahrzeugen, die mit Breitreifen oder Doppelbereifungen oder mit Gummiraupen-Laufwerken ausgerüstet sind. In diesem Fall ist die Breite des Anhängers am Zugfahrzeug auffällig zu markieren.[^152]
 
 ###### Art. 28 Andere Fahrzeuge mit Überbreite
 
 Folgende Fahrzeuge mit Überbreite dürfen ohne Bewilligung verkehren und gelten nicht als Ausnahmefahrzeuge:
 
-- a.[^138] Motorfahrzeuge mit vorübergehend angebrachten, erforderlichen Zusatzgeräten mit einer Breite bis zu 3,50 m oder vorübergehend angebrachten, erforderlichen Schneeräumungsgeräten;
-- b.[^139] gewerblich immatrikulierte Traktoren mit einer Höchstgeschwindigkeit bis 40 km/h und Motorkarren, an denen für Fahrten zur Bewirtschaftung eines Land- oder Forstwirtschaftsbetriebs (Art. 87 VRV[^140]) erforderliche Doppelbereifungen oder Gitterräder bis zu einer Breite von 3,00 m vorübergehend angebracht sind;
-- c.[^141] gewerblich immatrikulierte Anhänger, an denen für Fahrten zur Bewirtschaftung eines Land- oder Forstwirtschaftsbetriebs (Art. 87 VRV) erforderliche Doppelbereifungen, Gitterräder oder Zusatzgeräte bis zur Breite des Zugfahrzeugs vorübergehend angebracht sind.
+- a.[^153] Motorfahrzeuge mit vorübergehend angebrachten, erforderlichen Zusatzgeräten mit einer Breite bis zu 3,50 m oder vorübergehend angebrachten, erforderlichen Schneeräumungsgeräten;
+- b.[^154] gewerblich immatrikulierte Traktoren mit einer Höchstgeschwindigkeit bis 40 km/h und Motorkarren, an denen für Fahrten zur Bewirtschaftung eines Land- oder Forstwirtschaftsbetriebs (Art. 87 VRV[^155]) erforderliche Doppelbereifungen oder Gitterräder bis zu einer Breite von 3,00 m vorübergehend angebracht sind;
+- c.[^156] gewerblich immatrikulierte Anhänger, an denen für Fahrten zur Bewirtschaftung eines Land- oder Forstwirtschaftsbetriebs (Art. 87 VRV) erforderliche Doppelbereifungen, Gitterräder oder Zusatzgeräte bis zur Breite des Zugfahrzeugs vorübergehend angebracht sind.
 
-###### Art. 28a[^142] Fahrzeuge mit weit nach vorne reichenden Schneeräumgeräten
+###### Art. 28a[^157] Fahrzeuge mit weit nach vorne reichenden Schneeräumgeräten
 
 Fahrzeuge, bei denen vorübergehend angebrachte, erforderliche Schneeräumgeräte mehr als 3,00 m vor die Mitte der Lenkvorrichtung reichen (Art. 38 Abs. 3), dürfen ohne Bewilligung verkehren und gelten nicht als Ausnahmefahrzeuge.
 
-# 2. Teil: Zulassungsprüfung, Nachprüfung, Abgaswartung[^143]
+# 2. Teil: Zulassungsprüfung, Nachprüfung, Abgaswartung[^158]
 
-## 1. Kapitel:[^144] Zulassungsprüfung
+## 1. Kapitel:[^159] Zulassungsprüfung
 
 ###### Art. 29 Grundsatz
 
 <sup>1</sup> Für Motorfahrzeuge und ihre Anhänger muss vor ihrer Zulassung zum Verkehr amtlich geprüft werden, ob sie den Bau- und Ausrüstungsvorschriften entsprechen.
 
-<sup>2</sup> Keine Zulassungsprüfung nach den Artikeln 30–32 ist erforderlich für Motorfahrräder. Für diese richtet sich das Zulassungsverfahren nach den Artikeln 90–96 VZV[^145].
+<sup>2</sup> Keine Zulassungsprüfung nach den Artikeln 30–32 ist erforderlich für Motorfahrräder. Für diese richtet sich das Zulassungsverfahren nach den Artikeln 90–96 VZV[^160].
 
-<sup>3</sup> Keine kantonale Zulassungsprüfung ist erforderlich für Militärfahrzeuge sowie Fahrzeuge, die der Verordnung vom 4. November 2009[^146] über die Personenbeförderung unterstehen.
+<sup>3</sup> Keine kantonale Zulassungsprüfung ist erforderlich für Militärfahrzeuge sowie Fahrzeuge, die der Verordnung vom 4. November 2009[^161] über die Personenbeförderung unterstehen.
 
 <sup>4</sup> Änderungen an Fahrzeugen, die zwischen der Zulassungsprüfung und der Zulassung vorgenommen werden, sind der Zulassungsbehörde zu melden und nach Artikel 34 Absatz 2 zu prüfen.
 
@@ -551,7 +579,7 @@ Fahrzeuge, bei denen vorübergehend angebrachte, erforderliche Schneeräumgerät
 Bei neuen Fahrzeugen wird der Nachweis über die Einhaltung der Bau- und Ausrüstungsvorschriften erbracht mit:
 
 - a. einem ausgefüllten und vom Typengenehmigungs- oder Datenblattinhaber unterzeichneten Prüfungsbericht; oder
-- b. …[^147]
+- b. …[^162]
 
 <sup>2</sup>
 
@@ -571,7 +599,7 @@ Liegen für ein neues Fahrzeug die Dokumente nach Artikel 30 Absatz 1 nicht vor,
   Liegt keine EU-Übereinstimmungsbescheinigung in Papierform vor, so wird eine Funktionskontrolle durchgeführt, wenn:
   - 1. eine Konformitätserklärung nach dem UNECE-Reglement Nr. 0 sowie alle weiteren erforderlichen Genehmigungen zur Vervollständigung nach dem entsprechenden EU-Gesamtgenehmigungsrechtsakt vorliegen,
   - 2. Genehmigungen und Konformitätszeichen vorliegen, die von ausländischen Staaten nach nationalem oder internationalem Recht erteilt wurden, das in Anhang 2 aufgeführt oder den schweizerischen Vorschriften mindestens gleichwertig ist,
-  - 3. Konformitätserklärungen nach den Artikeln 2 Buchstabe f und 14 TGV[^148] vorliegen,
+  - 3. Konformitätserklärungen nach den Artikeln 2 Buchstabe f und 14 TGV[^163] vorliegen,
   - 4. Prüfberichte vorliegen, die nach den in Anhang 2 aufgeführten Vorschriften von Prüfstellen erstellt wurden, die für diese Prüfungen in Anhang 2 TGV aufgeführt oder vom ASTRA nach Artikel 17 Absatz 2 TGV anerkannt sind, oder
   - 5. die Halter und Halterinnen diplomatische oder konsularische Vorrechte und Immunitäten geniessen.
 
@@ -618,11 +646,11 @@ Bei Fahrzeugen, die nicht neu sind (Art. 30 Abs. 2), wird der Nachweis über die
 
 <sup>4</sup> Die Zulassungsbehörde führt Stichproben durch. Sie entzieht die Ermächtigung, wenn schwere oder wiederholte Mängel festgestellt werden.
 
-## 2. Kapitel: Nachprüfungen[^149]
+## 2. Kapitel: Nachprüfungen[^164]
 
 ###### Art. 33 Periodische Prüfungspflicht
 
-<sup>1</sup> Die mit Kontrollschildern zugelassenen Fahrzeuge, die in Absatz 2 aufgeführt sind, unterliegen der amtlichen, periodischen Nachprüfung. Die Zulassungsbehörde bietet die Halter und Halterinnen zur Nachprüfung auf.[^150]
+<sup>1</sup> Die mit Kontrollschildern zugelassenen Fahrzeuge, die in Absatz 2 aufgeführt sind, unterliegen der amtlichen, periodischen Nachprüfung. Die Zulassungsbehörde bietet die Halter und Halterinnen zur Nachprüfung auf.[^165]
 
 <sup>1bis</sup>
 
@@ -635,105 +663,106 @@ Die Nachprüfung umfasst:
 - e. die Beleuchtungseinrichtungen und die elektrische Anlage;
 - f. die Fahrgestelle, Achsen, Räder, Reifen und Aufhängungen;
 - g. die übrigen Ein- und Vorrichtungen;
-- h. das Emissionsverhalten.[^151]
+- h. das Emissionsverhalten.[^166]
 
 <sup>2</sup>
 
 Es gelten folgende Prüfungsintervalle:
 
-- a.[^152]
+- a.[^167]
   erstmals ein Jahr nach der ersten Inverkehrsetzung, dann jährlich:
-  - 1. Fahrzeuge zum berufsmässigen Personentransport, ausgenommen Fahrzeuge, die nach Artikel 4 Absatz 1 Buchstabe d ARV 2[^153] verwendet werden,
+  - 1. Fahrzeuge zum berufsmässigen Personentransport, ausgenommen Fahrzeuge, die nach Artikel 4 Absatz 1 Buchstabe d ARV 2[^168] verwendet werden,
   - 2. Gesellschaftswagen,
   - 3. Anhänger zum Personentransport,
-  - 4. Fahrzeuge zum Transport gefährlicher Güter, für die gemäss SDR[^154] eine jährliche Nachprüfung erforderlich ist;
-- a<sup>bis</sup>.[^155]
+  - 4. Fahrzeuge zum Transport gefährlicher Güter, für die gemäss SDR[^169] eine jährliche Nachprüfung erforderlich ist;
+- a<sup>bis</sup>.[^170]
   erstmals zwei Jahre nach der ersten Inverkehrsetzung, anschliessend nach zwei Jahren, dann jährlich:
   - 1. Lastwagen mit einer Höchstgeschwindigkeit von mehr als 45 km/h,
   - 2. Sattelschlepper mit einem Gesamtgewicht über 3,50 t und einer Höchstgeschwindigkeit von mehr als 45 km/h,
   - 3. Sachentransportanhänger mit einem Gesamtgewicht über 3,50 t und einer zugelassenen Höchstgeschwindigkeit von mehr als 45 km/h;
-- b.[^156]
+- b.[^171]
   erstmals vier Jahre nach der ersten Inverkehrsetzung, anschliessend nach drei Jahren, dann alle zwei Jahre:
   - 1. Kleinbusse,
   - 2. Lieferwagen,
   - 3. Lastwagen mit einer Höchstgeschwindigkeit von nicht mehr als 45 km/h,
   - 4. Sattelschlepper mit einem Gesamtgewicht bis 3,5 t oder einer Höchstgeschwindigkeit von nicht mehr als 45 km/h,
   - 5. Wohnmotorwagen und Motorwagen mit aufgebautem Nutzraum;
-- c.[^157]
+- c.[^172]
   erstmals fünf Jahre, jedoch spätestens sechs Jahre nach der ersten Inverkehrsetzung, anschliessend nach drei Jahren, dann alle zwei Jahre:
   - 1. leichte und schwere Personenwagen,
-  - 2. Motorräder,
+  - 2.[^173] Motorräder, ausgenommen Motorschlitten,
   - 3. Leicht-, Klein- und dreirädrige Motorfahrzeuge,
-  - 4.[^158] Transportanhänger, einschliesslich Anhänger mit aufgebautem Nutzraum, mit einem Gesamtgewicht über 0,75 t, sofern sie nicht unter Buchstabe a Ziffer 3 oder 4, Buchstabe a<sup>bis</sup> Ziffer 3 oder Buchstabe e Ziffer 5 fallen;
-- d.[^159]
+  - 4.[^174] Transportanhänger, einschliesslich Anhänger mit aufgebautem Nutzraum, mit einem Gesamtgewicht über 0,75 t, sofern sie nicht unter Buchstabe a Ziffer 3 oder 4, Buchstabe a<sup>bis</sup> Ziffer 3 oder Buchstabe e Ziffer 5 fallen;
+- d.[^175]
   erstmals fünf Jahre nach der ersten Inverkehrsetzung, anschliessend alle drei Jahre:
   - 1. gewerbliche Traktoren,
   - 2. Arbeitsmaschinen;
-- e.[^160]
+- e.[^176]
   erstmals fünf Jahre nach der ersten Inverkehrsetzung, anschliessend alle fünf Jahre:
   - 1. Motorkarren,
   - 2. Arbeitskarren,
   - 3. land- und forstwirtschaftliche Fahrzeuge,
   - 4. Motoreinachser,
-  - 5.[^161] Anhänger mit einem Gesamtgewicht über 0,75 t von Fahrzeugen nach den Ziffern 1–4,
-  - 6.[^162] Arbeitsanhänger, ausgenommen Anhänger mit einem Gesamtgewicht bis 0,75 t sowie die Anhänger der Feuerwehr und des Zivilschutzes,
-  - 7.[^163] Anhänger von Schaustellern und Zirkussen mit einem Gesamtgewicht über 0,75 t, die im Fahrzeugausweis entsprechend bezeichnet sind und ausschliesslich Schausteller- und Zirkusmaterial transportieren.
+  - 5.[^177] Anhänger mit einem Gesamtgewicht über 0,75 t von Fahrzeugen nach den Ziffern 1–4,
+  - 6.[^178] Arbeitsanhänger, ausgenommen Anhänger mit einem Gesamtgewicht bis 0,75 t sowie die Anhänger der Feuerwehr und des Zivilschutzes,
+  - 7.[^179] Anhänger von Schaustellern und Zirkussen mit einem Gesamtgewicht über 0,75 t, die im Fahrzeugausweis entsprechend bezeichnet sind und ausschliesslich Schausteller- und Zirkusmaterial transportieren,
+  - 8.[^180] Motorschlitten.
 
-<sup>2bis</sup> Werden Fahrzeuge nach Absatz 2 Buchstabe a<sup>bis</sup> und Fahrzeuge nach Absatz 2 Buchstabe e Ziffer 7 über 3,5 t nicht nur im Binnenverkehr eingesetzt, so darf die letzte amtliche Fahrzeugprüfung nicht mehr als ein Jahr zurückliegen. Die Halter und Halterinnen müssen selbst dafür sorgen, dass die Fahrzeuge rechtzeitig nachgeprüft werden.[^164]
+<sup>2bis</sup> Werden Fahrzeuge nach Absatz 2 Buchstabe a<sup>bis</sup> und Fahrzeuge nach Absatz 2 Buchstabe e Ziffer 7 über 3,5 t nicht nur im Binnenverkehr eingesetzt, so darf die letzte amtliche Fahrzeugprüfung nicht mehr als ein Jahr zurückliegen. Die Halter und Halterinnen müssen selbst dafür sorgen, dass die Fahrzeuge rechtzeitig nachgeprüft werden.[^181]
 
-<sup>3</sup> Auf Begehren des Halters oder der Halterin kann ein Fahrzeug jederzeit nachgeprüft werden.[^165]
+<sup>3</sup> Auf Begehren des Halters oder der Halterin kann ein Fahrzeug jederzeit nachgeprüft werden.[^182]
 
-<sup>4</sup> …[^166]
+<sup>4</sup> …[^183]
 
-<sup>5</sup> Werden die vorgeschriebenen Nachprüfungen bei kantonal immatrikulierten Militärfahrzeugen durch die Armee ausgeführt, so erstattet diese Meldung über den Vollzug an die kantonale Zulassungsbehörde. Die kantonale Prüfung entfällt.[^167]
+<sup>5</sup> Werden die vorgeschriebenen Nachprüfungen bei kantonal immatrikulierten Militärfahrzeugen durch die Armee ausgeführt, so erstattet diese Meldung über den Vollzug an die kantonale Zulassungsbehörde. Die kantonale Prüfung entfällt.[^184]
 
-<sup>6</sup> Fahrzeuge von Haltern oder Halterinnen, die diplomatische oder konsularische Vorrechte und Immunitäten geniessen, sind von der periodischen Prüfpflicht befreit.[^168]
+<sup>6</sup> Fahrzeuge von Haltern oder Halterinnen, die diplomatische oder konsularische Vorrechte und Immunitäten geniessen, sind von der periodischen Prüfpflicht befreit.[^185]
 
-<sup>7</sup> …[^169]
+<sup>7</sup> …[^186]
 
-<sup>8</sup> Die Nachprüfung muss nach einem von den Kantonen gemeinsam festgelegten Qualitätssicherungssystem durchgeführt werden.[^170]
+<sup>8</sup> Die Nachprüfung muss nach einem von den Kantonen gemeinsam festgelegten Qualitätssicherungssystem durchgeführt werden.[^187]
 
-###### Art. 33a[^171] Einhaltung der Prüfintervalle
+###### Art. 33a[^188] Einhaltung der Prüfintervalle
 
 Die Kantone ergreifen die zur Einhaltung der Prüfintervalle notwendigen Massnahmen. Sie stellen insbesondere die notwendigen Prüfkapazitäten bereit. Sie können nötigenfalls Aufgaben an Dritte übertragen, welche für die vorschriftsgemässe Durchführung Gewähr bieten.
 
 ###### Art. 34 Ausserordentliche Prüfungspflicht
 
-<sup>1</sup> Die Polizei meldet der Zulassungsbehörde Fahrzeuge, die bei Unfällen starke Schäden erlitten haben oder bei Kontrollen erhebliche Mängel aufwiesen. Diese müssen nachgeprüft werden. Die Nachprüfung muss im Standortkanton durchgeführt werden.[^172]
+<sup>1</sup> Die Polizei meldet der Zulassungsbehörde Fahrzeuge, die bei Unfällen starke Schäden erlitten haben oder bei Kontrollen erhebliche Mängel aufwiesen. Diese müssen nachgeprüft werden. Die Nachprüfung muss im Standortkanton durchgeführt werden.[^189]
 
 <sup>2</sup>
 
-Der Halter oder die Halterin hat der Zulassungsbehörde Änderungen an den Fahrzeugen zu melden. Geänderte Fahrzeuge sind vor der Weiterverwendung nachzuprüfen. Namentlich betrifft dies:[^173]
+Der Halter oder die Halterin hat der Zulassungsbehörde Änderungen an den Fahrzeugen unverzüglich zu melden. Geänderte Fahrzeuge sind nach einem von den Zulassungsbehörden gemeinsam festgelegten System nachzuprüfen. Namentlich betrifft dies:[^190]
 
 - a. Änderungen der Fahrzeugeinteilung;
-- b. Änderungen der Abmessungen, des Achsabstands, der Spurweite, der Gewichte;
+- b.[^191] Änderungen der Gewichte, der Abmessungen, des Achsabstandes und der Spurweite, ausser Spurweitenänderungen durch nicht nachprüfpflichtige Räder;
 - c. Eingriffe, die die Abgas- oder Geräuschemissionen verändern. Hierbei ist nachzuweisen, dass die bei der ersten Inverkehrsetzung gültigen Vorschriften über Abgase und Geräusche eingehalten sind;
 - d. nicht für den Fahrzeugtyp genehmigte Auspuffanlagen;
 - e. Änderungen an der Kraftübertragung (Getriebe- und Achsübersetzung);
-- f. nicht für den Fahrzeugtyp genehmigte Räder;
+- f.[^192] nicht für den Fahrzeugtyp genehmigte Räder, ausser Räder an Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub>, bei denen nur die Einpresstiefe um höchstens 5 mm von einer vom Fahrzeughersteller oder von der -herstellerin vorgesehenen Variante abweicht;
 - g. Änderungen der Lenkanlage, der Bremsanlage;
-- h.[^174] das Anbringen einer Anhängerkupplung (Art. 91 Abs. 1);
-- i.[^175] das Ausserbetriebsetzen von Rückhaltesystemen oder Teilen davon (z. B. Airbag, Gurtstraffer), soweit dies nicht vom Hersteller oder von der Herstellerin vorgesehen ist, vom Führer oder von der Führerin selbst vorgenommen werden kann und jeweils angezeigt wird;
-- j.[^176] das Nichtinstandsetzen von defekten oder nicht betriebsfähigen Rückhaltesystemen oder Teilen davon (z.B. Airbag, Gurtstraffer);
-- k.[^177] alle weiteren wesentlichen Änderungen.
+- h.[^193] das Anbringen einer Verbindungseinrichtung (Art. 91 Abs. 1);
+- i.[^194] das Ausserbetriebsetzen von Rückhaltesystemen oder Teilen davon (z. B. Airbag, Gurtstraffer), soweit dies nicht vom Hersteller oder von der Herstellerin vorgesehen ist, vom Führer oder von der Führerin selbst vorgenommen werden kann und jeweils angezeigt wird;
+- j.[^195] das Nichtinstandsetzen von defekten oder nicht betriebsfähigen Rückhaltesystemen oder Teilen davon (z.B. Airbag, Gurtstraffer);
+- k.[^196] alle weiteren wesentlichen Änderungen.
 
-<sup>2bis</sup> Von der Melde- und Prüfpflicht ausgenommen sind Fahrzeuge, die vorübergehend eine Ausrüstung nach den Artikeln 27 Absatz 2, 28 und 28*a* ohne Überschreitung der zulässigen Abmessungen aufweisen, sowie das Auswechseln von Wechselaufbauten.[^178]
+<sup>2bis</sup> Von der Melde- und Prüfpflicht ausgenommen sind Fahrzeuge, die vorübergehend eine Ausrüstung nach den Artikeln 27 Absatz 2, 28 und 28*a* ohne Überschreitung der zulässigen Abmessungen aufweisen, sowie das Auswechseln von Wechselaufbauten.[^197]
 
 <sup>3</sup> Der Halter oder die Halterin hat der Zulassungsbehörde weitere im Fahrzeugausweis einzutragende neue Tatsachen zu melden.
 
-<sup>4</sup> Fahrzeuge sind auch nachzuprüfen, wenn sie nach Artikel 92 Absatz 1 an das Gebrechen einer körperlich behinderten Person angepasst werden.[^179]
+<sup>4</sup> Fahrzeuge sind auch nachzuprüfen, wenn sie nach Artikel 92 Absatz 1 an das Gebrechen einer körperlich behinderten Person angepasst werden.[^198]
 
-<sup>5</sup> …[^180]
+<sup>5</sup> …[^199]
 
-<sup>5bis</sup> …[^181]
+<sup>5bis</sup> …[^200]
 
-<sup>6</sup> Die Zulassungsbehörden können die Prüfung für das Anbringen von für den Fahrzeugtyp genehmigten Anhängerkupplungen an Personen- und Lieferwagen ohne durchgehende Bremsanlage an zur Selbstabnahme berechtigte Personen (Art. 32) delegieren. Diese Ermächtigung kann sich auf Fahrzeuge erstrecken, die über eine schweizerische Typengenehmigung, ein Datenblatt oder eine Übereinstimmungsbescheinigung nach der Verordnung (EU) 2018/858 verfügen.[^182]
+<sup>6</sup> Die Zulassungsbehörden können die Prüfung für das Anbringen von für den Fahrzeugtyp genehmigten Anhängerkupplungen an Personen- und Lieferwagen ohne durchgehende Bremsanlage an Personen delegieren, die für eine einwandfreie Durchführung Gewähr bieten und entsprechend geschult sind. Diese Ermächtigung kann sich auf Fahrzeuge erstrecken, die über eine schweizerische Typengenehmigung, ein Datenblatt oder eine Übereinstimmungsbescheinigung nach der Verordnung (EU) 2018/858 verfügen.[^201]
 
-###### Art. 34a[^183] Delegation der Nachprüfungen
+###### Art. 34a[^202] Delegation der Nachprüfungen
 
 Die Zulassungsbehörde kann die Nachprüfungen an Betriebe oder Organisationen delegieren, die für die einwandfreie Durchführung Gewähr bieten. Ausgenommen sind Nachprüfungen aufgrund von Meldungen der Polizei (Art. 34 Abs. 1).
 
-## 2a. Kapitel:[^184] Gemeinsame Bestimmungen für Zulassungs- und Nachprüfungen
+## 2a. Kapitel:[^203] Gemeinsame Bestimmungen für Zulassungs- und Nachprüfungen
 
 ###### Art. 34b
 
@@ -741,7 +770,7 @@ Die Zulassungsbehörde kann die Nachprüfungen an Betriebe oder Organisationen d
 
 <sup>2</sup> Die Zulassungsprüfungen und die Nachprüfungen werden unter den Zulassungsbehörden anerkannt. Ebenso anerkannt werden delegierte Prüfungen von Personen, die nachweisen, dass sie vom Standortkanton zur Selbstabnahme ermächtigt sind (Art. 32).
 
-<sup>3</sup> Kann die Zulassungsbehörde bestimmte technische Überprüfungen nicht selber durchführen, so kann sie dafür eine Prüfung durch eine Prüfstelle nach Anhang 2 TGV[^185] verlangen.
+<sup>3</sup> Kann die Zulassungsbehörde bestimmte technische Überprüfungen nicht selber durchführen, so kann sie dafür eine Prüfung durch eine Prüfstelle nach Anhang 2 TGV[^204] verlangen.
 
 <sup>4</sup> Die Zulassungsbehörde kann für die ihr einzureichenden Unterlagen, die nicht in deutscher, französischer, italienischer oder englischer Sprache abgefasst sind, eine beglaubigte Übersetzung verlangen.
 
@@ -749,7 +778,7 @@ Die Zulassungsbehörde kann die Nachprüfungen an Betriebe oder Organisationen d
 
 <sup>6</sup> Anhänger werden an geeigneten Zugfahrzeugen geprüft.
 
-<sup>7</sup> Bei der Zulassungsprüfung und jeder Nachprüfung erfasst die Zulassungsbehörde den Stand des Kilometer- oder Betriebsstundenzählers.[^186]
+<sup>7</sup> Bei der Zulassungsprüfung und jeder Nachprüfung erfasst die Zulassungsbehörde den Stand des Kilometer- oder Betriebsstundenzählers.[^205]
 
 ## 3. Kapitel: Abgaswartung und -Nachkontrolle
 
@@ -761,7 +790,7 @@ Die Abgaswartung bei Motorwagen mit Fremdzündungsmotor (Art. 59*a* Abs. 1 VRV) 
 
 - a. die Kontrolle der für die Abgasemissionen massgeblichen Fahrzeugteile und ihrer Einstellung nach den Angaben des Herstellers oder der Herstellerin;
 - b. wenn notwendig, die Einstellung, die Instandstellung oder den Ersatz der massgeblichen Teile;
-- c. eine Messung des Gehalts an Kohlenmonoxid (CO), Kohlenwasserstoffen (HC) und Kohlendioxid (CO<sub>2</sub>) im Abgas bei Leerlaufdrehzahl, bei Fahrzeugen mit einem geregelten Dreiweg-Katalysator zusätzlich eine Messung des Gehaltes an CO und HC im Abgas bei erhöhter Drehzahl, jeweils ermittelt bei unbelastetem Motor nach den Sollwerten und Messbedingungen des Herstellers oder der Herstellerin mit einem für amtliche Kontrollen zugelassenen Messgerät.[^187]
+- c. eine Messung des Gehalts an Kohlenmonoxid (CO), Kohlenwasserstoffen (HC) und Kohlendioxid (CO<sub>2</sub>) im Abgas bei Leerlaufdrehzahl, bei Fahrzeugen mit einem geregelten Dreiweg-Katalysator zusätzlich eine Messung des Gehaltes an CO und HC im Abgas bei erhöhter Drehzahl, jeweils ermittelt bei unbelastetem Motor nach den Sollwerten und Messbedingungen des Herstellers oder der Herstellerin mit einem für amtliche Kontrollen zugelassenen Messgerät.[^206]
 
 <sup>2</sup>
 
@@ -769,19 +798,19 @@ Die Abgaswartung bei Motorwagen mit Selbstzündungsmotor (Art. 59*a* Abs. 1 VRV)
 
 - a. die Kontrolle der für die Abgas- und Rauchemissionen massgeblichen Fahrzeugteile und ihrer Einstellung nach den Angaben des Herstellers oder der Herstellerin sowie der im Abgas-Wartungsdokument aufgeführten Plomben und Versiegelungen;
 - b. wenn notwendig, die Einstellung, die Instandstellung oder den Ersatz der massgeblichen Teile;
-- c.[^188] eine Messung der Rauchemissionen bei freier Beschleunigung mit einem für amtliche Kontrollen zugelassenen Messgerät oder eine Messung der Partikelanzahl nach den Anforderungen der LRV[^189] über die Abgaswartung von Baumaschinen sowie von nicht für den Strassenverkehr bestimmten Maschinen und Geräten mit Verbrennungsmotor.[^190]
+- c.[^207] eine Messung der Rauchemissionen bei freier Beschleunigung mit einem für amtliche Kontrollen zugelassenen Messgerät oder eine Messung der Partikelanzahl nach den Anforderungen der LRV[^208] über die Abgaswartung von Baumaschinen sowie von nicht für den Strassenverkehr bestimmten Maschinen und Geräten mit Verbrennungsmotor.[^209]
 
-<sup>3</sup> Personen und Betriebe auf dem Gebiet der Schweizerischen Eidgenossenschaft oder dem schweizerischen Zollgebiet dürfen die Abgaswartung ausführen, wenn sie über die für die fachgerechte Abgaswartung notwendigen Kenntnisse, Werkstattunterlagen, Werkzeuge und Einrichtungen sowie über vom Eidgenössischen Justiz- und Polizeidepartement[^191] zugelassene Abgas- oder Rauchmessgeräte verfügen.
+<sup>3</sup> Personen und Betriebe auf dem Gebiet der Schweizerischen Eidgenossenschaft oder dem schweizerischen Zollgebiet dürfen die Abgaswartung ausführen, wenn sie über die für die fachgerechte Abgaswartung notwendigen Kenntnisse, Werkstattunterlagen, Werkzeuge und Einrichtungen sowie über vom Eidgenössischen Justiz- und Polizeidepartement[^210] zugelassene Abgas- oder Rauchmessgeräte verfügen.
 
-<sup>4</sup> Untersteht ein Fahrzeug der Abgaswartung (Art. 59*a* VRV), so muss der Hersteller oder die Herstellerin, der Inhaber oder die Inhaberin der schweizerischen Typengenehmigung beziehungsweise des Datenblattes oder der Markenvertreter oder die Markenvertreterin dem Halter oder der Halterin vor der ersten Inverkehrsetzung ein Abgas-Wartungsdokument abgeben. Darin müssen die Einstelldaten, Messbedingungen und Sollwerte eingetragen sein, die gemäss den Angaben des Herstellers oder der Herstellerin das einwandfreie Funktionieren der abgasrelevanten Bauteile gewährleisten. Bei Fahrzeugen mit Selbstzündungsmotor müssen zudem die vorhandenen Plomben und Versiegelungen an abgasrelevanten Bauteilen oder Einstellvorrichtungen vermerkt sein.[^192]
+<sup>4</sup> Untersteht ein Fahrzeug der Abgaswartung (Art. 59*a* VRV), so muss der Hersteller oder die Herstellerin, der Inhaber oder die Inhaberin der schweizerischen Typengenehmigung beziehungsweise des Datenblattes oder der Markenvertreter oder die Markenvertreterin dem Halter oder der Halterin vor der ersten Inverkehrsetzung ein Abgas-Wartungsdokument abgeben. Darin müssen die Einstelldaten, Messbedingungen und Sollwerte eingetragen sein, die gemäss den Angaben des Herstellers oder der Herstellerin das einwandfreie Funktionieren der abgasrelevanten Bauteile gewährleisten. Bei Fahrzeugen mit Selbstzündungsmotor müssen zudem die vorhandenen Plomben und Versiegelungen an abgasrelevanten Bauteilen oder Einstellvorrichtungen vermerkt sein.[^211]
 
-<sup>5</sup> Nach jeder durchgeführten Abgaswartung muss die Person, welche die Wartung durchgeführt hat, oder eine verantwortliche Person des entsprechenden Betriebes dies im Abgaswartungsdokument durch einen Eintrag bestätigen. Sie hat dem Halter oder der Halterin einen Aufkleber abzugeben, der auf die Fälligkeit der nächsten Abgaswartung hinweist.[^193]
+<sup>5</sup> Nach jeder durchgeführten Abgaswartung muss die Person, welche die Wartung durchgeführt hat, oder eine verantwortliche Person des entsprechenden Betriebes dies im Abgaswartungsdokument durch einen Eintrag bestätigen. Sie hat dem Halter oder der Halterin einen Aufkleber abzugeben, der auf die Fälligkeit der nächsten Abgaswartung hinweist.[^212]
 
 ###### Art. 36 Abgas-Nachkontrollen
 
-<sup>1</sup> Die Zulassungsbehörde führt anlässlich der amtlichen Nachprüfungen Abgas-Nachkontrollen durch.[^194]
+<sup>1</sup> Die Zulassungsbehörde führt anlässlich der amtlichen Nachprüfungen Abgas-Nachkontrollen durch.[^213]
 
-<sup>2</sup> Die Abgas-Nachkontrollen sind nach den Kontrolldaten, Messbedingungen und Sollwerten im Abgas-Wartungsdokument vorzunehmen. Bei Fahrzeugen mit anerkanntem On-Board-Diagnosesystem sind die Funktion der Fehlfunktionsanzeige und gegebenenfalls der Inhalt des Fehlerspeichers zu überprüfen.[^195]
+<sup>2</sup> Die Abgas-Nachkontrollen sind nach den Kontrolldaten, Messbedingungen und Sollwerten im Abgas-Wartungsdokument vorzunehmen. Bei Fahrzeugen mit anerkanntem On-Board-Diagnosesystem sind die Funktion der Fehlfunktionsanzeige und gegebenenfalls der Inhalt des Fehlerspeichers zu überprüfen.[^214]
 
 <sup>3</sup>
 
@@ -795,165 +824,165 @@ Eine erneute Wartung oder Nachkontrolle wird angeordnet, wenn:
 
 ## 1. Titel: Definitionen und allgemeine Anforderungen
 
-### 1. Kapitel:[^196] Grundsatz und Geltungsbereich
+### 1. Kapitel:[^215] Grundsatz und Geltungsbereich
 
 ###### Art. 36a Grundsatz
 
-<sup>1</sup> Fahrzeuge müssen den technischen Anforderungen nach diesem Teil oder den technischen Anforderungen nach der TAFV 1[^197], der TAFV 2[^198] oder der TAFV 3[^199] entsprechen.
+<sup>1</sup> Fahrzeuge müssen den technischen Anforderungen nach diesem Teil oder den technischen Anforderungen nach der TAFV 1[^216], der TAFV 2[^217] oder der TAFV 3[^218] entsprechen.
 
-<sup>2</sup> Für Fahrzeuge mit EU-Gesamtgenehmigung oder mit entsprechender Konformitätserklärung des Herstellers oder der Herstellerin sowie für Fahrzeuge, die den technischen Anforderungen nach der TAFV 1, der TAFV 2 oder der TAFV 3 entsprechen, gelten zusätzlich die Artikel 45, 58 Absatz 4, 66 Absatz 1<sup>bis</sup>, 68 Absätze 1 und 4, 69 Absatz 2<sup>bis</sup>, 90, 99*a*–102, 114, 117 Absatz 2, 123 Absatz 4, 134 Absatz 1, 163 Absatz 4 Buchstabe b sowie 195 Absätze 3 und 5 der vorliegenden Verordnung.[^200]
+<sup>2</sup> Für Fahrzeuge mit EU-Gesamtgenehmigung oder mit entsprechender Konformitätserklärung des Herstellers oder der Herstellerin sowie für Fahrzeuge, die den technischen Anforderungen nach der TAFV 1, der TAFV 2 oder der TAFV 3 entsprechen, gelten zusätzlich die Artikel 45, 58 Absatz 4, 66 Absatz 1<sup>bis</sup>, 68 Absätze 1 und 4, 69 Absatz 2<sup>bis</sup>, 90, 99*a*–102, 114, 117 Absatz 2, 123 Absatz 4, 134 Absatz 1, 163 Absatz 4 Buchstabe b sowie 195 Absätze 3 und 5 der vorliegenden Verordnung.[^219]
 
-<sup>3</sup> Fahrzeuge zum Transport gefährlicher Güter müssen zusätzlich den technischen Anforderungen der SDR[^201] entsprechen.
+<sup>3</sup> Fahrzeuge zum Transport gefährlicher Güter müssen zusätzlich den technischen Anforderungen der SDR[^220] entsprechen.
 
 <sup>4</sup> Ausländische Fahrzeuge müssen den technischen Anforderungen nach diesem Teil entsprechen, soweit er nicht strengere Anforderungen aufstellt als die internationalen Vereinbarungen oder das Recht des Immatrikulationslandes.
 
-<sup>5</sup> Fahrzeuge von Haltern oder Halterinnen, die diplomatische oder konsularische Vorrechte und Immunitäten geniessen, müssen lediglich die technischen Anforderungen von Anhang 5 des Übereinkommens vom 8. November 1968[^202] über den Strassenverkehr erfüllen.
+<sup>5</sup> Fahrzeuge von Haltern oder Halterinnen, die diplomatische oder konsularische Vorrechte und Immunitäten geniessen, müssen lediglich die technischen Anforderungen von Anhang 5 des Übereinkommens vom 8. November 1968[^221] über den Strassenverkehr erfüllen.
 
 ###### Art. 37 Geltungsbereich
 
 Die Vorschriften dieses Titels gelten für alle Fahrzeugarten. Vorbehalten bleiben zusätzliche oder abweichende Bestimmungen für die jeweilige Fahrzeugart.
 
-### 1a. Kapitel: Abmessungen, Gewichte, Kennzeichnung[^203]
+### 1a. Kapitel: Abmessungen, Gewichte, Kennzeichnung[^222]
 
 ###### Art. 38 Abmessungen
 
 <sup>1</sup>
 
-Die Fahrzeuglänge ist zu messen über die äussersten fest mit dem Fahrzeug verbundenen Teile, jedoch ohne:[^204]
+Die Fahrzeuglänge ist zu messen über die äussersten fest mit dem Fahrzeug verbundenen Teile, jedoch ohne:[^223]
 
 - a. Wischer- und Wascheinrichtungen;
 - b. vordere und hintere Kontrollschilder;
 - c. Schutz- und Befestigungsvorrichtungen für Zollplomben;
 - d. Einrichtungen zur Sicherung der Fahrzeugblachen und dazugehörende Schutzvorrichtungen;
 - e. Beleuchtungsvorrichtungen;
-- f.[^205] Spiegel und andere Systeme für indirekte Sicht sowie deren Halterungen, Profilanzeiger;
-- g.[^206] Sichthilfen und Ortungseinrichtungen einschliesslich Radargeräten;
-- h.[^207] Frontschutzsysteme an Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub>, sofern sie der Verordnung (EG) Nr. 78/2009 entsprechen;
+- f.[^224] Spiegel und andere Systeme für indirekte Sicht sowie deren Halterungen, Profilanzeiger;
+- g.[^225] Sichthilfen und Ortungseinrichtungen einschliesslich Radargeräten;
+- h.[^226] Frontschutzsysteme an Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub>, sofern sie der Verordnung (EU) 2019/2144 entsprechen;
 - i. Längsanschläge für Wechselaufbauten;
-- k.[^208] Trittstufen und Handgriffe;
-- l.[^209] elastische Anfahrdämpfer oder vergleichbare Vorrichtungen, einschliesslich ihrer Befestigungsteile;
-- m.[^210] Hebebühnen, Beladerampen und vergleichbare Einrichtungen in Fahrstellung bis höchstens 0,30 m, sofern die Ladekapazität nicht erhöht wird;
-- n.[^211] Verbindungseinrichtungen an Motorfahrzeugen und abnehmbare Verbindungseinrichtungen an der Hinterseite eines Anhängers;
-- o.[^212] Stützvorrichtungen an Fahrzeugen zum Transport von mehrspurigen Motorfahrzeugen (Art. 65 Abs. 3 VRV), wenn diese Stützvorrichtungen verschiebbar sind;
-- p.[^213] Stromabnehmer von Elektrofahrzeugen im Linienverkehr;
-- q.[^214] aussen am Fahrzeug angebrachte Sonnenblenden.[^215]
-- r.[^216] einklappbare Fahrradträger;
-- s.[^217] einklappbare oder einziehbare Einrichtungen zur Verringerung des Luftwiderstands an schweren Motorwagen, Kleinbussen und Anhängern der Klassen O<sub>3</sub> und O<sub>4</sub>, sofern diese Einrichtungen Anhang I der Verordnung (EU) Nr. 1230/2012 entsprechen;
-- t.[^218] einziehbare Ladestützen in ausgefahrener Stellung zum ausschliesslichen Transport eines Mitnahmestaplers am Heck von Lastwagen und Anhängern.[^219]
+- k.[^227] Trittstufen und Handgriffe;
+- l.[^228] elastische Anfahrdämpfer oder vergleichbare Vorrichtungen, einschliesslich ihrer Befestigungsteile;
+- m.[^229] Hebebühnen, Beladerampen und vergleichbare Einrichtungen in Fahrstellung bis höchstens 0,30 m, sofern die Ladekapazität nicht erhöht wird;
+- n.[^230] Verbindungseinrichtungen an Motorfahrzeugen und abnehmbare Verbindungseinrichtungen an der Hinterseite eines Anhängers;
+- o.[^231] Stützvorrichtungen an Fahrzeugen zum Transport von mehrspurigen Motorfahrzeugen (Art. 65 Abs. 3 VRV), wenn diese Stützvorrichtungen verschiebbar sind;
+- p.[^232] Stromabnehmer von Elektrofahrzeugen im Linienverkehr;
+- q.[^233] aussen am Fahrzeug angebrachte Sonnenblenden;
+- r.[^234] einklappbare Fahrradträger;
+- s.[^235] einklappbare oder einziehbare Einrichtungen zur Verringerung des Luftwiderstands an schweren Motorwagen, Kleinbussen und Anhängern der Klassen O<sub>3</sub> und O<sub>4</sub>, sofern diese Einrichtungen der Verordnung (EU) 2019/2144 entsprechen;
+- t.[^236] einziehbare Ladestützen in ausgefahrener Stellung zum ausschliesslichen Transport eines Mitnahmestaplers am Heck von Lastwagen und Anhängern.[^237]
 
 <sup>1bis</sup>
 
-Die Fahrzeugbreite ist zu messen über die äussersten fest mit dem Fahrzeug verbundenen Teile, jedoch ohne:[^220]
+Die Fahrzeugbreite ist zu messen über die äussersten fest mit dem Fahrzeug verbundenen Teile, jedoch ohne:[^238]
 
 - a. Schutz- und Befestigungsvorrichtungen für Zollplomben;
-- b.[^221]
+- b.[^239]
   Einrichtungen zur Sicherung der Fahrzeugblachen und dazugehörende Schutzvorrichtungen in einer Höhe:
   - 1. bis 2,00 m über dem Boden, sofern sie höchstens 20 mm je Seite überstehen,
   - 2. von mehr als 2,00 m bis 2,50 m über dem Boden, sofern sie höchstens 50 mm je Seite überstehen,
   - 3. von mehr als 2,50 m über dem Boden, sofern sie höchstens 150 mm je Seite überstehen;
-- c.[^222] Reifendruck- und Reifenschadensanzeiger, sofern sie für beide Seiten zusammen insgesamt höchstens 100 mm überstehen;
+- c.[^240] Reifendruck- und Reifenschadensanzeiger, sofern sie für beide Seiten zusammen insgesamt höchstens 100 mm überstehen;
 - d. biegsame Kotschutzlappen oder Spritzschutzvorrichtungen;
 - e. Beleuchtungsvorrichtungen;
-- f.[^223] Hebebühnen, Beladerampen und vergleichbare Einrichtungen an Fahrzeugen der Klassen M<sub>2</sub><sub>,</sub>M<sub>3</sub><sub>,</sub>N<sub>2</sub>, N<sub>3</sub> und O, sofern sie in nicht entfaltetem Zustand höchstens 10 mm pro Seite überstehen;
-- g.[^224] Spiegel und andere Systeme für indirekte Sicht sowie deren Halterungen, Sichthilfen, Profilanzeiger;
+- f.[^241] Hebebühnen, Beladerampen und vergleichbare Einrichtungen an Fahrzeugen der Klassen M<sub>2</sub><sub>,</sub>M<sub>3</sub><sub>,</sub>N<sub>2</sub>, N<sub>3</sub> und O, sofern sie in nicht entfaltetem Zustand höchstens 10 mm pro Seite überstehen;
+- g.[^242] Spiegel und andere Systeme für indirekte Sicht sowie deren Halterungen, Sichthilfen, Profilanzeiger;
 - h. einziehbare oder ausklappbare Trittstufen;
 - i. Reifenabplattungen;
 - k. Schneeketten;
-- l.[^225] an Fahrzeugblachen seitlich angebrachte Luftstabilisatoren aus weichem Material mit einem Querschnitt von höchstens 50 mm × 50 mm;
-- m.[^226] einziehbare Spurführungseinrichtungen (in ausgefahrener Stellung) von Gesellschaftswagen (einschliesslich Gelenk- und Trolleybussen), die in Spurbussystemen verwendet werden.[^227]
-- n.[^228] Sichthilfen und Ortungseinrichtungen einschliesslich Radargeräten an Fahrzeugen der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub>, N<sub>3</sub> und O, sofern sie für beide Seiten zusammen insgesamt höchstens 100 mm überstehen;
-- o.[^229] einklappbare oder einziehbare Einrichtungen zur Verringerung des Luftwiderstands an schweren Motorwagen, Kleinbussen und Anhängern der Klassen O<sub>3</sub> und O<sub>4</sub>, sofern diese Einrichtungen Anhang I der Verordnung (EU) Nr. 1230/2012 entsprechen;
-- p.[^230]
+- l.[^243] an Fahrzeugblachen seitlich angebrachte Luftstabilisatoren aus weichem Material mit einem Querschnitt von höchstens 50 mm × 50 mm;
+- m.[^244] einziehbare Spurführungseinrichtungen (in ausgefahrener Stellung) von Gesellschaftswagen (einschliesslich Gelenk- und Trolleybussen), die in Spurbussystemen verwendet werden;
+- n.[^245] Sichthilfen und Ortungseinrichtungen einschliesslich Radargeräten an Fahrzeugen der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub>, N<sub>3</sub> und O, sofern sie für beide Seiten zusammen insgesamt höchstens 100 mm überstehen;
+- o.[^246] einklappbare oder einziehbare Einrichtungen zur Verringerung des Luftwiderstands an schweren Motorwagen, Kleinbussen und Anhängern der Klassen O<sub>3</sub> und O<sub>4</sub>, sofern diese Einrichtungen der Verordnung (EU) 2019/2144 entsprechen;
+- p.[^247]
   Sicherheitsgeländer an Fahrzeugen zum Transport von mindestens zwei mehrspurigen Fahrzeugen, sofern diese Geländer:
   - 1. mindestens 2,00 m und höchstens 3,70 m über dem Boden sind,
   - 2. höchstens 50 mm über die Fahrzeugseite hinausragen, und
-  - 3. die Fahrzeugbreite nicht auf über 2,65 m vergrössern.[^231]
+  - 3. die Fahrzeugbreite nicht auf über 2,65 m vergrössern.[^248]
 
 <sup>1ter</sup>
 
-Die Fahrzeughöhe ist im fahrbereiten Zustand, bei Fahrzeugen mit Fahrwerkniveauregulierung in normaler Fahrstellung zu messen. Sie ist über die äussersten fest mit dem Fahrzeug verbundenen Teile zu messen, jedoch ohne:[^232]
+Die Fahrzeughöhe ist im fahrbereiten Zustand, bei Fahrzeugen mit Fahrwerkniveauregulierung in normaler Fahrstellung zu messen. Sie ist über die äussersten fest mit dem Fahrzeug verbundenen Teile zu messen, jedoch ohne:[^249]
 
-- a.[^233] Rundfunk- und Funknavigationsantennen;
-- b. Stromabnehmer in gehobener Stellung für Fahrzeuge im Linienverkehr.[^234]
+- a.[^250] Rundfunk- und Funknavigationsantennen;
+- b. Stromabnehmer in gehobener Stellung für Fahrzeuge im Linienverkehr.[^251]
 
-<sup>2</sup> Die Länge der Anhänger schliesst die ausgezogene Zugvorrichtung (Deichsel) in waagrechter Stellung ein.[^235]
+<sup>2</sup> Die Länge der Anhänger schliesst die ausgezogene Zugvorrichtung (Deichsel) in waagrechter Stellung ein.[^252]
 
-<sup>3</sup> Nach vorne dürfen Fahrzeugteile oder Arbeitsgeräte höchstens 3,00 m vor die Mitte der Lenkvorrichtung reichen.
+<sup>3</sup> …[^253]
 
-<sup>4</sup> Die Länge, Breite und Höhe bei Fahrzeugen mit Wechselaufbauten schliesst die Vorrichtungen für die Aufnahme der Aufbauten sowie den Aufbau selber ein.[^236]
+<sup>4</sup> Die Länge, Breite und Höhe bei Fahrzeugen mit Wechselaufbauten schliesst die Vorrichtungen für die Aufnahme der Aufbauten sowie den Aufbau selber ein.[^254]
 
 ###### Art. 39 Gewichte
 
 <sup>1</sup>
 
-Für Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub>, N<sub>3</sub>, O<sub>3</sub> und O<sub>4</sub> können die in den folgenden Regelungen festgelegten Abmessungen und Gewichte als massgebende technische Parameter verwendet werden, auch wenn sie von den schweizerischen Vorschriften abweichen:[^237]
+Für Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub>, N<sub>3</sub>, O<sub>3</sub> und O<sub>4</sub> können die in den folgenden Regelungen festgelegten Abmessungen und Gewichte als massgebende technische Parameter verwendet werden, auch wenn sie von den schweizerischen Vorschriften abweichen:[^255]
 
 - a. Richtlinie Nr. 96/53 des Rates vom 25. Juli 1996 zur Festlegung der höchstzulässigen Abmessungen für bestimmte Strassenfahrzeuge im innerstaatlichen und grenzüberschreitenden Verkehr in der Gemeinschaft sowie zur Festlegung der höchstzulässigen Gewichte im grenzüberschreitenden Verkehr;
-- b.[^238] Verordnung (EU) Nr. 1230/2012.[^239]
+- b.[^256] Verordnung (EU) 2019/2144.[^257]
 
 <sup>2</sup> Beim leeren, nur mit dem Fahrzeugführer oder der -führerin besetzten Fahrzeug müssen auf ebener Strasse die Lenkachsen mindestens 20 Prozent des Betriebsgewichts tragen.
 
 <sup>3</sup> Beim leeren, nur mit dem Fahrzeugführer oder der -führerin besetzten Fahrzeug darf das Adhäsionsgewicht nicht weniger als 25 Prozent des Betriebsgewichts des Fahrzeuges oder der Fahrzeugkombination betragen.
 
-###### Art. 40 Kreisfahrt und Ausschwenkmass[^240]
+###### Art. 40 Kreisfahrt und Ausschwenkmass[^258]
 
 <sup>1</sup> Motorfahrzeuge und Fahrzeugkombinationen müssen sich leer und beladen in einer Kreisringfläche mit einem äusseren Durchmesser von 25,00 m und einem inneren Durchmesser von 10,60 m bewegen können, ohne dass die Projektion eines Fahrzeugteils – ausgenommen der Rückspiegel und der vorderen Richtungsblinker – auf der Fahrbahn ausserhalb der Kreisringfläche zu liegen kommt.
 
 <sup>2</sup> Von Absatz 1 ausgenommen sind land- und forstwirtschaftliche Motorfahrzeuge und land- und forstwirtschaftliche Fahrzeugkombinationen.
 
-<sup>3</sup> Bezüglich Ausschwenkmass gelten für Fahrzeuge der Klassen N, M<sub>2</sub> und M<sub>3</sub> die Anforderungen von Anhang I der Verordnung (EU) Nr. 1230/2012.[^241]
+<sup>3</sup> Bezüglich Ausschwenkmass gelten für Fahrzeuge der Klassen N, M<sub>2</sub> und M<sub>3</sub> die Anforderungen der Verordnung (EU) 2019/2144.[^259]
 
-###### Art. 41 Hersteller und Herstellerinnen, Gewichtsgarantien[^242]
+###### Art. 41 Hersteller und Herstellerinnen, Gewichtsgarantien[^260]
 
-<sup>1</sup> «Hersteller» und «Herstellerinnen» sind die Personen oder Stellen, die das Konzept des Fahrzeugs, des Systems oder des Fahrzeugteils entwerfen und gegenüber der Typengenehmigungs- beziehungsweise der Zulassungsstelle für alle Belange des Typengenehmigungs- beziehungsweise Zulassungsverfahrens sowie für die Sicherstellung der Übereinstimmung der Produktion verantwortlich sind. Es ist nicht von Bedeutung, ob sie direkt an allen Herstellungsphasen des Fahrzeugs, Systems oder Fahrzeugteils beteiligt sind, das Gegenstand des Typengenehmigungs- beziehungsweise des Zulassungsverfahrens ist.[^243]
+<sup>1</sup> «Hersteller» und «Herstellerinnen» sind die Personen oder Stellen, die das Konzept des Fahrzeugs, des Systems oder des Fahrzeugteils entwerfen und gegenüber der Typengenehmigungs- beziehungsweise der Zulassungsstelle für alle Belange des Typengenehmigungs- beziehungsweise Zulassungsverfahrens sowie für die Sicherstellung der Übereinstimmung der Produktion verantwortlich sind. Es ist nicht von Bedeutung, ob sie direkt an allen Herstellungsphasen des Fahrzeugs, Systems oder Fahrzeugteils beteiligt sind, das Gegenstand des Typengenehmigungs- beziehungsweise des Zulassungsverfahrens ist.[^261]
 
-<sup>2</sup> Der Hersteller oder die Herstellerin hat eine Garantie über das technisch zulässige Höchstgewicht, über die technisch zulässige Anhängelast und bei Motorwagen und ihren Anhängern über die Tragkraft der einzelnen Achsen abzugeben.[^244]
+<sup>2</sup> Der Hersteller oder die Herstellerin hat eine Garantie über das technisch zulässige Höchstgewicht, über die technisch zulässige Anhängelast und bei Motorwagen und ihren Anhängern über die Tragkraft der einzelnen Achsen abzugeben.[^262]
 
 <sup>2bis</sup>
 
 Eine Garantieerklärung nach Absatz 2 wird anerkannt, wenn:
 
-- a.[^245] der Hersteller oder die Herstellerin über die für die Durchführung der Prüfung notwendige Infrastruktur verfügt oder die Prüfung von einer Prüfstelle durchführen lässt, welche die Anforderungen der harmonisierten Normen über den Betrieb von Prüflaboratorien (EN ISO/IEC 17025)[^246] erfüllt oder von der zuständigen Behörde des jeweiligen Landes bevollmächtigt ist;
+- a.[^263] der Hersteller oder die Herstellerin über die für die Durchführung der Prüfung notwendige Infrastruktur verfügt oder die Prüfung von einer Prüfstelle durchführen lässt, welche die Anforderungen der harmonisierten Normen über den Betrieb von Prüflaboratorien (EN ISO/IEC 17025)[^264] erfüllt oder von der zuständigen Behörde des jeweiligen Landes bevollmächtigt ist;
 - b. der Hersteller oder die Herstellerin eine systematische innerbetriebliche Qualitätskontrolle durchführt (z. B. mit ISO 9001 bzw. EN 29001 Zertifizierung); und
-- c. das ASTRA und die Zulassungsbehörde auf die Prüfungs- und Berechnungsunterlagen sowie ‑ergebnisse Zugriff hat.[^247]
+- c. das ASTRA und die Zulassungsbehörde auf die Prüfungs- und Berechnungsunterlagen sowie ‑ergebnisse Zugriff hat.[^265]
 
-<sup>2ter</sup> Bei Fahrzeugen mit geringem Gewicht oder beschränkter Höchstgeschwindigkeit müssen die Voraussetzungen nach Absatz 2<sup>bis</sup> nicht erfüllt sein, wenn ein ausgewiesener Fachbetrieb die Garantieerklärung ausstellt.[^248]
+<sup>2ter</sup> Bei Fahrzeugen mit geringem Gewicht oder beschränkter Höchstgeschwindigkeit müssen die Voraussetzungen nach Absatz 2<sup>bis</sup> nicht erfüllt sein, wenn ein ausgewiesener Fachbetrieb die Garantieerklärung ausstellt.[^266]
 
-<sup>3</sup> Das Garantiegewicht muss für alle Fahrzeuge gleicher Version einer Variante des Typs gleich gross sein. Für die Begriffe Version, Variante und Typ gelten die Definitionen von Anhang I Teil B der Verordnung (EU) 2018/858. Für Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge gelten die Definitionen nach Artikel 3 der Verordnung (EU) Nr. 168/2013. Zulässig sind Änderungen des Garantiegewichtes durch den Fahrzeughersteller oder die -herstellerin im Zusammenhang mit einem Modellwechsel.[^249]
+<sup>3</sup> Das Garantiegewicht muss für alle Fahrzeuge gleicher Version einer Variante <br>des Typs gleich gross sein. Für die Begriffe Version, Variante und Typ gelten die Definitionen von Anhang I Teil B der Verordnung (EU) 2018/858. Für Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge gelten die Definitionen nach Artikel 3 der Verordnung (EU) Nr. 168/2013. Zulässig sind Änderungen des Garantiegewichtes durch den Fahrzeughersteller oder die -herstellerin im Zusammenhang mit einem Modellwechsel.[^267]
 
-<sup>4</sup> Erweckt eine Garantie Zweifel, so kann das ASTRA oder bei Fahrzeugen, die von der Typengenehmigungspflicht befreit sind, die Zulassungsbehörde eine Untersuchung durch eine vom ASTRA anerkannte Prüfstelle verlangen. Garantien, die offensichtlich zu tief angesetzt sind, werden zurückgewiesen. Die Garantie wird ebenfalls zurückgewiesen, wenn der Hersteller oder die Herstellerin sie für die Schweiz erheblich tiefer ansetzt als im Ausland.[^250]
+<sup>4</sup> Erweckt eine Garantie Zweifel, so kann das ASTRA oder bei Fahrzeugen, die von der Typengenehmigungspflicht befreit sind, die Zulassungsbehörde eine Untersuchung durch eine vom ASTRA anerkannte Prüfstelle verlangen. Garantien, die offensichtlich zu tief angesetzt sind, werden zurückgewiesen. Die Garantie wird ebenfalls zurückgewiesen, wenn der Hersteller oder die Herstellerin sie für die Schweiz erheblich tiefer ansetzt als im Ausland.[^268]
 
-<sup>5</sup> Liegt für ein umgebautes Fahrzeug keine Garantie nach Absatz 2 vor, so kann der Umbauer diese abgeben, wenn ein Bericht einer vom ASTRA anerkannten Prüfstelle die Betriebs- und Verkehrssicherheit bestätigt.[^251]
+<sup>5</sup> Liegt für ein umgebautes Fahrzeug keine Garantie nach Absatz 2 vor, so kann der Umbauer diese abgeben, wenn ein Bericht einer vom ASTRA anerkannten Prüfstelle die Betriebs- und Verkehrssicherheit bestätigt.[^269]
 
-###### Art. 42 Änderung des Garantiegewichts, Gewichte im Ausland[^252]
+###### Art. 42 Änderung des Garantiegewichts, Gewichte im Ausland[^270]
 
-<sup>1</sup> Die Heraufsetzung des Garantiegewichts, der Anhängelast, des Gesamtzugsgewichts oder der Tragkraft der Achsen erfordert eine neue Garantie des Herstellers oder der Herstellerin nach Artikel 41 Absatz 2.[^253]
+<sup>1</sup> Die Heraufsetzung des Garantiegewichts, der Anhängelast, des Gesamtzugsgewichts oder der Tragkraft der Achsen erfordert eine neue Garantie des Herstellers oder der Herstellerin nach Artikel 41 Absatz 2.[^271]
 
-<sup>2</sup> Änderungen am Fahrzeug, die eine Herabsetzung des Garantiegewichts bewirken, sind unzulässig. Zulässig ist die Anpassung des Fahrzeuges an eine bestehende Typengenehmigung oder an ein Datenblatt.[^254]
+<sup>2</sup> Änderungen am Fahrzeug, die eine Herabsetzung des Garantiegewichts bewirken, sind unzulässig. Zulässig ist die Anpassung des Fahrzeuges an eine bestehende Typengenehmigung oder an ein Datenblatt.[^272]
 
-<sup>3</sup> Für Fahrten im Ausland können höhere Gewichte, als sie in der Schweiz gestattet sind, zugelassen werden, wenn alle vom ASTRA[^255] bestimmten schweizerischen Bedingungen betreffend Bau und Ausrüstung eingehalten sind, die auch für den internationalen Verkehr als geboten erscheinen.
+<sup>3</sup> Für Fahrten im Ausland können höhere Gewichte, als sie in der Schweiz gestattet sind, zugelassen werden, wenn alle vom ASTRA[^273] bestimmten schweizerischen Bedingungen betreffend Bau und Ausrüstung eingehalten sind, die auch für den internationalen Verkehr als geboten erscheinen.
 
 ###### Art. 43 Dachlast
 
 Das Gewicht von Dachlastenträgern u. dergl. darf zusammen mit ihrer Zuladung höchstens 50 kg betragen. Gestützt auf eine Garantie des Fahrzeugherstellers oder der -herstellerin kann die Zulassungsbehörde durch Eintrag im Fahrzeugausweis ein höheres Gewicht bewilligen.
 
-###### Art. 44 Fahrzeugidentifikation[^256]
+###### Art. 44 Fahrzeugidentifikation[^274]
 
-<sup>1</sup> An leicht zugänglicher Stelle muss ein Schild aus dauerhaftem Material angebracht sein. Dieses muss bei Fahrzeugen mit einer EU[^257]-Gesamtgenehmigung mindestens die Angaben der entsprechenden EU-Richtlinie enthalten.[^258]
+<sup>1</sup> An leicht zugänglicher Stelle muss ein Schild aus dauerhaftem Material angebracht sein. Dieses muss bei Fahrzeugen mit einer EU[^275]-Gesamtgenehmigung mindestens die Angaben der entsprechenden EU-Richtlinie enthalten.[^276]
 
 <sup>2</sup> Bei Fahrzeugen, die mittels EU-Mehrstufen-Typengenehmigungsverfahren zugelassen werden, müssen zusätzliche, der Anzahl der Fertigungsstufen entsprechende Schilder vorhanden sein. Auf diesen müssen der Name des Umbauers, die neue EU-Typengenehmigungsnummer, die Genehmigungsstufe sowie die gegenüber dem Grundschild geänderten Angaben angebracht sein.
 
-<sup>3</sup> An Fahrzeugen, die über keine EU-Typengenehmigung verfügen, genügt ein Schild nach Absatz 1, das den Namen des Herstellers oder der Herstellerin oder die Fabrikmarke, die Fahrgestellnummer und bei Motorwagen und ihren Anhängern das Garantiegewicht und die Tragkraft der einzelnen Achsen enthält.[^259]
+<sup>3</sup> An Fahrzeugen, die über keine EU-Typengenehmigung verfügen, genügt ein Schild nach Absatz 1, das den Namen des Herstellers oder der Herstellerin oder die Fabrikmarke, die Fahrgestellnummer und bei Motorwagen und ihren Anhängern das Garantiegewicht und die Tragkraft der einzelnen Achsen enthält.[^277]
 
 <sup>4</sup> Die Fahrzeugidentifikationsnummer muss auch am Fahrgestell, Rahmen oder einem anderen gleichwertigen Fahrzeugteil gut sichtbar eingeschlagen oder eingeprägt sein. Sie ist bei allen Fahrzeugen desselben Typs an der gleichen Stelle anzubringen.
 
-<sup>5</sup> …[^260]
+<sup>5</sup> …[^278]
 
 ###### Art. 45 Landeszeichen, Kontrollschilder, amtliche Zeichen
 
 <sup>1</sup> Motorfahrzeuge und Anhänger, die ins Ausland fahren, müssen hinten ein Landeszeichen nach Anhang 4 tragen.
 
-<sup>2</sup> Kontrollschilder und Landeszeichen sind gut lesbar und möglichst senkrecht (Neigung nach oben max. 30°, nach unten max. 15°) anzubringen. Sie müssen sich in einer Höhe zwischen 0,20 m (unterer Rand) und 1,50 m (oberer Rand) befinden, wenn nicht technische oder betriebliche Gründe entgegenstehen. Das hintere Kontrollschild muss in der Längsachse des Fahrzeuges und beidseits davon innerhalb eines Winkels von 30° lesbar sein.[^261]
+<sup>2</sup> Kontrollschilder und Landeszeichen sind gut lesbar und möglichst senkrecht anzubringen. Die Neigung darf nach oben maximal 30°, nach unten maximal 15° betragen. Der untere Rand muss sich in einer Höhe von mindestens 0,20 m, der obere von maximal 1,50 m befinden, wenn nicht technische oder betriebliche Gründe entgegenstehen. Das hintere Kontrollschild muss in der Längsachse des Fahrzeugs und beidseits davon innerhalb eines Winkels von 30° lesbar sein. Sind bei Fahrzeugen der Klassen M, N und O in der Durchführungsverordnung (EU) 2021/535 für das Anbringen der Kontrollschilder abweichende Anforderungen vorgesehen, so gelten diese. Namentlich muss sich der untere Rand des vorderen Kontrollschilds bei Fahrzeugen der Klassen M und N nur in einer Höhe von mindestens 0,10 m befinden.[^279]
 
 <sup>3</sup> Kontrollschilder und Landeszeichen dürfen nicht verändert, verbogen, zerschnitten oder unleserlich gemacht werden. Es darf nur das Landeszeichen des Immatrikulationslandes angebracht sein.
 
@@ -961,7 +990,7 @@ Das Gewicht von Dachlastenträgern u. dergl. darf zusammen mit ihrer Zuladung h�
 
 ### 2. Kapitel: Antrieb, Abgase, Geräusche
 
-###### Art. 46[^262] Motorleistung
+###### Art. 46[^280] Motorleistung
 
 <sup>1</sup>
 
@@ -970,22 +999,22 @@ Die Bestimmung der Leistung von Verbrennungsmotoren richtet sich nach folgenden 
 - a. Verordnung (EG) Nr. 595/2009;
 - b. Verordnung (EU) Nr. 168/2013 und delegierte Verordnung (EU) Nr. 134/2014;
 - c. UNECE-Reglement Nr. 85; oder
-- d. UNECE-Reglement Nr. 120.[^263]
+- d. UNECE-Reglement Nr. 120.[^281]
 
 <sup>2</sup>
 
 Die Bestimmung der Leistung von Elektromotoren richtet sich nach dem UNECE‑Reglement Nr. 85. Massgebend ist:
 
 - a. bei Motorwagen: die höchste Nutzleistung;
-- b. bei Motorfahrrädern, Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen: die höchste 30‑Minuten‑Leistung.[^264]
+- b. bei Motorfahrrädern, Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen: die höchste 30‑Minuten‑Leistung.[^282]
 
-<sup>3</sup> Leistungsmessungen nach anderen Normen, wie nach der Norm IEC 60034-1, 2010, Drehende elektrische Maschinen – Teil 1: Bemessung und Betriebsverhalten, können anerkannt werden, wenn sie vergleichbare Resultate ergeben. Bei Motorfahrrädern mit elektrischem Antrieb und Elektro-Rikschas kann auch eine Leistungsmessung nach der Betriebsart S1 der Norm IEC 60034-1, 2010 anerkannt werden.[^265]
+<sup>3</sup> Leistungsmessungen nach anderen Normen, wie nach der Norm IEC 60034-1, 2010, Drehende elektrische Maschinen – Teil 1: Bemessung und Betriebsverhalten, können anerkannt werden, wenn sie vergleichbare Resultate ergeben. Bei Motorfahrrädern mit elektrischem Antrieb und Elektro-Rikschas kann auch eine Leistungsmessung nach der Betriebsart S1 der Norm IEC 60034-1, 2010 anerkannt werden.[^283]
 
 <sup>4</sup> Wird bei einem Fahrzeug die für die Kategorieneinteilung oder die Führerausweiskategorie massgebende Motorleistung begrenzt, so müssen die getroffenen Massnahmen dauerhaft sein, ausser wenn sie durch amtlich anerkannte Plomben gesichert sind. Die Plomben sind im Fahrzeugausweis zu vermerken.
 
 ###### Art. 47 Kenngrösse des Motors
 
-<sup>1</sup> Die Kenngrösse wird bei Verbrennungsmotoren durch den Hubraum in Kubikzentimetern (cm<sup>3</sup>), bei Elektromotoren durch die Motorleistung in kW nach Artikel 46 Absatz 2 ausgedrückt.[^266]
+<sup>1</sup> Die Kenngrösse wird bei Verbrennungsmotoren durch den Hubraum in Kubikzentimetern (cm<sup>3</sup>), bei Elektromotoren durch die Motorleistung in kW nach Artikel 46 Absatz 2 ausgedrückt.[^284]
 
 <sup>2</sup> Das UVEK legt nach Anhören der Kantone fest, welche Kenngrösse für Rotationskolbenmotoren, Turbinenmotoren usw. anzuwenden sind.
 
@@ -993,11 +1022,11 @@ Die Bestimmung der Leistung von Elektromotoren richtet sich nach dem UNECE‑Reg
 
 <sup>1</sup> Antriebsmotoren mit Gemischschmierung müssen für den Betrieb mit höchstens 2 Prozent Ölbeimischung zum Treibstoff gebaut sein. Bei Motoren mit Frischölschmierung darf der Ölverbrauch im Verhältnis zum Treibstoffverbrauch im Durchschnitt nicht höher als 2 Prozent sein.
 
-<sup>2</sup> Wird bei einem Fahrzeug die für die Kategorieneinteilung oder die Führerausweiskategorie massgebende Höchstgeschwindigkeit durch einen Geschwindigkeits- beziehungsweise Drehzahlregler begrenzt oder ist eine Geschwindigkeitsbegrenzungseinrichtung nach Artikel 99 vorgeschrieben, so muss dieser so beschaffen sein, dass er nicht ausser Betrieb gesetzt werden kann. Die für die Geschwindigkeits- beziehungsweise Drehzahlbegrenzung notwendigen Vorrichtungen müssen zweckmässig gegen unbefugtes Verstellen gesichert oder mit amtlich anerkannten Plomben versehen sein. Werden Änderungen am Getriebe oder Sperrungen von Gängen oder Schaltstufen vorgenommen, so müssen diese gleich wirksam gesichert sein.[^267]
+<sup>2</sup> Wird bei einem Fahrzeug die für die Kategorieneinteilung oder die Führerausweiskategorie massgebende Höchstgeschwindigkeit durch einen Geschwindigkeits- beziehungsweise Drehzahlregler begrenzt oder ist eine Geschwindigkeitsbegrenzungseinrichtung nach Artikel 99 vorgeschrieben, so muss dieser so beschaffen sein, dass er nicht ausser Betrieb gesetzt werden kann. Die für die Geschwindigkeits- beziehungsweise Drehzahlbegrenzung notwendigen Vorrichtungen müssen zweckmässig gegen unbefugtes Verstellen gesichert oder mit amtlich anerkannten Plomben versehen sein. Werden Änderungen am Getriebe oder Sperrungen von Gängen oder Schaltstufen vorgenommen, so müssen diese gleich wirksam gesichert sein.[^285]
 
 <sup>3</sup> Die Plomben sind im Fahrzeugausweis zu vermerken. Das Fahrzeug darf weiterverwendet werden, wenn es zur Ersetzung einer weggefallenen Plombe schriftlich angemeldet ist.
 
-<sup>4</sup> Nach der erstmaligen Zulassung darf die bauartbedingte Höchstgeschwindigkeit nicht herabgesetzt werden.[^268]
+<sup>4</sup> Nach der erstmaligen Zulassung darf die bauartbedingte Höchstgeschwindigkeit nicht herabgesetzt werden.[^286]
 
 <sup>5</sup>
 
@@ -1005,9 +1034,9 @@ Von Absatz 4 sind ausgenommen:
 
 - a. der Umbau in land- und forstwirtschaftliche Fahrzeuge;
 - b. der Einbau einer Geschwindigkeitsbegrenzungseinrichtung nach Artikel 99;
-- c.[^269] die Anpassung des Fahrzeuges an eine bestehende Typengenehmigung oder an ein Datenblatt;
-- d.[^270] einspurige Fahrzeuge mit einem Hubraum bis 125 cm<sup>3</sup> oder, bei Elektromotoren, einer Motorleistung von höchstens 11 kW;
-- e.[^271] die Anpassung eines Fahrzeugs an eine bestehende Konformitätsbewertung oder Konformitätsbeglaubigung.
+- c.[^287] die Anpassung des Fahrzeuges an eine bestehende Typengenehmigung oder an ein Datenblatt;
+- d.[^288] einspurige Fahrzeuge mit einem Hubraum bis 125 cm<sup>3</sup> oder, bei Elektromotoren, einer Motorleistung von höchstens 11 kW;
+- e.[^289] die Anpassung eines Fahrzeugs an eine bestehende Konformitätsbewertung oder Konformitätsbeglaubigung.
 
 ###### Art. 49 Behälter und Leitungen
 
@@ -1019,13 +1048,13 @@ Von Absatz 4 sind ausgenommen:
 
 <sup>4</sup> Generatoren, Behälter und Leitungen für Treibgas müssen dicht und gegen Flammenrückschlag gesichert sein. Ihre Absperr- und Reguliervorrichtungen müssen deutlich erkennen lassen, ob sie offen oder geschlossen sind.
 
-<sup>5</sup> Behälter und Leitungen, in denen Gase oder Flüssigkeiten unter Druck stehen oder unter Druck treten können, müssen genügend stark gebaut und mit den nötigen Sicherheitsventilen versehen sein. Mit dem Fahrzeug fest verbundene Brenn- und Treibgasbehälter sowie Gefässe für verflüssigte tiefkalte Gase unterstehen, soweit sie nicht den in Anhang 2 aufgeführten Vorschriften entsprechen, den Normen für entsprechende Transportbehälter.[^272]
+<sup>5</sup> Behälter und Leitungen, in denen Gase oder Flüssigkeiten unter Druck stehen oder unter Druck treten können, müssen genügend stark gebaut und mit den nötigen Sicherheitsventilen versehen sein. Mit dem Fahrzeug fest verbundene Brenn- und Treibgasbehälter sowie Gefässe für verflüssigte tiefkalte Gase unterstehen, soweit sie nicht den in Anhang 2 aufgeführten Vorschriften entsprechen, den Normen für entsprechende Transportbehälter.[^290]
 
-<sup>6</sup> Soweit keine besonderen Vorschriften bestehen, richten sich Nachprüfung und Unterhalt von Behältern und Leitungen nach den Angaben des Herstellers oder der Herstellerin.[^273]
+<sup>6</sup> Soweit keine besonderen Vorschriften bestehen, richten sich Nachprüfung und Unterhalt von Behältern und Leitungen nach den Angaben des Herstellers oder der Herstellerin.[^291]
 
-###### Art. 49a[^274] Flüssiggasanlagen
+###### Art. 49a[^292] Flüssiggasanlagen
 
-<sup>1</sup> Soweit diese Verordnung keine besonderen Bestimmungen zu Flüssiggasanlagen enthält, richten sich die Erstellung, der Betrieb und die Instandhaltung solcher Anlagen nach Artikel 32*c* der Verordnung vom 19. Dezember 1983[^275] über die Unfallverhütung.
+<sup>1</sup> Soweit diese Verordnung keine besonderen Bestimmungen zu Flüssiggasanlagen enthält, richten sich die Erstellung, der Betrieb und die Instandhaltung solcher Anlagen nach Artikel 32*c* der Verordnung vom 19. Dezember 1983[^293] über die Unfallverhütung.
 
 <sup>2</sup> Vorbehalten bleiben Weisungen des Bundesamts für Strassen.
 
@@ -1033,9 +1062,9 @@ Von Absatz 4 sind ausgenommen:
 
 <sup>1</sup> Verschlüsse und Entlüftungen müssen so gestaltet sein, dass auch bei Kurvenfahrt kein Treibstoff und keine Öle ausfliessen können.
 
-<sup>2</sup> Bei Fahrzeugen mit Fremdzündungsmotoren muss das Treibstoffsystem hinsichtlich Verdampfungsemissionen Anhang 5 entsprechen. Ausgenommen sind Fahrzeuge, die nur mit gasförmigem Treibstoff betrieben werden.[^276]
+<sup>2</sup> Bei Fahrzeugen mit Fremdzündungsmotoren muss das Treibstoffsystem hinsichtlich Verdampfungsemissionen Anhang 5 entsprechen. Ausgenommen sind Fahrzeuge, die nur mit gasförmigem Treibstoff betrieben werden.[^294]
 
-<sup>3</sup> …[^277]
+<sup>3</sup> …[^295]
 
 ###### Art. 51 Elektrischer Antrieb
 
@@ -1044,7 +1073,7 @@ Von Absatz 4 sind ausgenommen:
 Auf elektrischen Antriebsmotoren müssen auch in eingebautem Zustand dauerhaft und deutlich lesbar folgende Angaben vermerkt sein:
 
 - a. Name oder Marke des Motorenherstellers;
-- b. die Motorleistung in kW (Art. 46 Abs. 2).[^278]
+- b. die Motorleistung in kW (Art. 46 Abs. 2).[^296]
 
 <sup>2</sup> Der Strom für den Antrieb muss durch einen Schalter unterbrochen und die Inbetriebnahme des Fahrzeugs durch Unbefugte verhindert werden können. Bei Überlastung des elektrischen Antriebs muss eine Hauptsicherung den Stromkreis unterbrechen.
 
@@ -1052,33 +1081,33 @@ Auf elektrischen Antriebsmotoren müssen auch in eingebautem Zustand dauerhaft u
 
 <sup>4</sup> Vorbehalten bleiben die Bestimmungen der NEV.
 
-###### Art. 52 Abgase, Auspuffanlage, Katalysator, Partikelfilter[^279]
+###### Art. 52 Abgase, Auspuffanlage, Katalysator, Partikelfilter[^297]
 
 <sup>1</sup> Die Abgase müssen durch dichte Rohre abgeführt werden, die bei normalen Betriebsbedingungen des Fahrzeugs ausreichend gegen Schwingungen und Korrosionseinflüsse beständig sind.
 
 <sup>2</sup> Die Auspuffanlage muss nötigenfalls gegen brennbare Teile und austretende brennbare Flüssigkeiten abgeschirmt und kurze Auspuffrohre müssen mit einem Flammen- oder Funkenschutz versehen sein.
 
-<sup>3</sup> Die Auspuffanlage muss so gebaut sein, dass keine Abgase in das Fahrzeuginnere eindringen können.[^280]
+<sup>3</sup> Die Auspuffanlage muss so gebaut sein, dass keine Abgase in das Fahrzeuginnere eindringen können.[^298]
 
 <sup>4</sup>
 
 Die Auspuffrohre dürfen seitlich nicht vorstehen. Ausgenommen sind Auspuffrohre an:
 
-- a. Fahrzeugen der Klasse M<sub>1</sub>, die der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 26 entsprechen;
-- b. Fahrzeugen der Klasse N, die der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 61entsprechen;
-- c. Leicht-, Klein- und dreirädrigen Motorfahrzeugen mit Aufbau, die der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 44/2014 entsprechen.[^281]
+- a. Fahrzeugen der Klasse M<sub>1</sub>, die der Verordnung (EU) 2019/2144[^299] oder dem UNECE-Reglement Nr. 26 entsprechen;
+- b. Fahrzeugen der Klasse N, die der Verordnung (EU) 2019/2144 oder dem UNECE-Reglement Nr. 61entsprechen;
+- c. Leicht-, Klein- und dreirädrigen Motorfahrzeugen mit Aufbau, die der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 44/2014 entsprechen.[^300]
 
-<sup>5</sup> Antriebsmotoren und ihre Auspuffanlagen müssen die Vorschriften über Rauch, Abgase und Kurbelgehäuse-Entlüftung nach Anhang 5 einhalten. Ziffer 211*a* dieses Anhangs gilt auch für Fremd- und Selbstzündungsmotoren von Arbeitsmotorwagen sowie für Arbeitsmotoren, die nicht dem Antrieb des Fahrzeugs dienen.[^282]
+<sup>5</sup> Antriebsmotoren und ihre Auspuffanlagen müssen die Vorschriften über Rauch, Abgase und Kurbelgehäuse-Entlüftung nach Anhang 5 einhalten. Ziffer 211*a* dieses Anhangs gilt auch für Fremd- und Selbstzündungsmotoren von Arbeitsmotorwagen sowie für Arbeitsmotoren, die nicht dem Antrieb des Fahrzeugs dienen.[^301]
 
-<sup>6</sup> Schadhafte Katalysatoren und Partikelfilter sind durch für den Fahrzeugtyp genehmigte zu ersetzen.[^283]
+<sup>6</sup> Schadhafte Katalysatoren und Partikelfilter sind durch für den Fahrzeugtyp genehmigte zu ersetzen.[^302]
 
 ###### Art. 53 Geräusch, Schalldämpfer
 
-<sup>1</sup> Die durch das Fahrzeug erzeugten Geräusche dürfen das technisch vermeidbare Mass nicht überschreiten. Auspuff- und Ansaugvorrichtungen sind mit wirksamen und dauerhaften Schalldämpfern auszurüsten. Verursachen andere Teile vermeidbaren Lärm, so sind schalldämpfende Massnahmen zu treffen. Für die Geräuschmessung gilt Anhang 6.[^284]
+<sup>1</sup> Die durch das Fahrzeug erzeugten Geräusche dürfen das technisch vermeidbare Mass nicht überschreiten. Auspuff- und Ansaugvorrichtungen sind mit wirksamen und dauerhaften Schalldämpfern auszurüsten. Verursachen andere Teile vermeidbaren Lärm, so sind schalldämpfende Massnahmen zu treffen. Für die Geräuschmessung gilt Anhang 6.[^303]
 
-<sup>1bis</sup> Für Arbeitsmotoren sindzusätzlich die Anforderungen der Maschinenlärmverordnung des UVEK vom 22. Mai 2007[^285] zu beachten.[^286]
+<sup>1bis</sup> Für Arbeitsmotoren sindzusätzlich die Anforderungen der Maschinenlärmverordnung des UVEK vom 22. Mai 2007[^304] zu beachten.[^305]
 
-<sup>2</sup> Abgenutzte oder schadhafte Schalldämpferanlagen sind zu ersetzen.[^287]
+<sup>2</sup> Abgenutzte oder schadhafte Schalldämpferanlagen sind zu ersetzen.[^306]
 
 <sup>3</sup>
 
@@ -1091,10 +1120,10 @@ Ersatz-Schalldämpfer müssen ebenso wirksam sein wie die ursprünglich zugelass
 - e. Verordnung (EU) Nr. 168/2013 und delegierte Verordnung (EU) Nr. 134/2014;
 - f. UNECE-Reglement Nr. 41;
 - g. UNECE-Reglement Nr. 92;
-- h.[^288] Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) 2015/96; oder
-- i.[^289] Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) 2018/985.[^290]
+- h.[^307] Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) 2015/96; oder
+- i.[^308] Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) 2018/985.[^309]
 
-<sup>4</sup> Unnötige lärmsteigernde Eingriffe am Fahrzeug und an dessen genehmigten Bauteilen sind untersagt, selbst wenn die zulässige Geräuschgrenze eingehalten bleibt.[^291]
+<sup>4</sup> Unnötige lärmsteigernde Eingriffe am Fahrzeug und an dessen genehmigten Bauteilen sind untersagt, selbst wenn die zulässige Geräuschgrenze eingehalten bleibt.[^310]
 
 ### 3. Kapitel: Kraftübertragung
 
@@ -1116,27 +1145,27 @@ Geschwindigkeitsmesser müssen dem Stand der Technik entsprechen, wie er insbeso
 
 - a. bei Fahrzeugen nach den Artikeln 14 Buchstabe a und 15 Absätze 1 und 3: <br> 0 ≤ (v<sub>1</sub> – v<sub>2</sub>) ≤ 0,1 v<sub>2</sub> + 8 km/h;
 - b. bei Fahrzeugen der Klassen M und N: <br> 0 ≤ (v<sub>1</sub> – v<sub>2</sub>) ≤ 0,1 v<sub>2</sub> + 6 km/h;
-- c. bei allen übrigen Fahrzeugen:<br> 0 ≤ (v<sub>1</sub> – v<sub>2</sub>) ≤ 0,1 v<sub>2</sub> + 4 km/h.[^292]
+- c. bei allen übrigen Fahrzeugen:<br> 0 ≤ (v<sub>1</sub> – v<sub>2</sub>) ≤ 0,1 v<sub>2</sub> + 4 km/h.[^311]
 
-<sup>3</sup> Die Anforderungen von Absatz 2 gelten nicht für Geschwindigkeitsmesser, die in einem Fahrtschreiber eingebaut sind.[^293]
+<sup>3</sup> Die Anforderungen von Absatz 2 gelten nicht für Geschwindigkeitsmesser, die in einem Fahrtschreiber eingebaut sind.[^312]
 
-<sup>4</sup> Ein zusätzlicher Geschwindigkeitsmesser ist nicht erforderlich, wenn ein Fahrtschreiber oder Datenaufzeichnungsgerät nach Artikel 100 oder 102 vorhanden ist, der die in Absatz 1 an Geschwindigkeitsmesser gestellten Anforderungen erfüllt.[^294]
+<sup>4</sup> Ein zusätzlicher Geschwindigkeitsmesser ist nicht erforderlich, wenn ein Fahrtschreiber oder Datenaufzeichnungsgerät nach Artikel 100 oder 102 vorhanden ist, der die in Absatz 1 an Geschwindigkeitsmesser gestellten Anforderungen erfüllt.[^313]
 
 ### 4. Kapitel: Achsen, Radaufhängung
 
 ###### Art. 56 Achsabstand, Spurverbreiterung
 
-<sup>1</sup> Eine Änderung[^295] des Achsabstandes sowie eine Verbreiterung der Spur dürfen nur vom Fahrzeughersteller oder von der -herstellerin vorgenommen werden, oder wenn er oder sie erklärt, dass sich das Fahrzeug dafür eignet.
+<sup>1</sup> Eine Änderung[^314] des Achsabstandes sowie eine Verbreiterung der Spur dürfen nur vom Fahrzeughersteller oder von der -herstellerin vorgenommen werden, oder wenn er oder sie erklärt, dass sich das Fahrzeug dafür eignet.
 
 <sup>2</sup> Jede Änderung des Achsabstandes, die nicht vom Hersteller oder von der Herstellerin ausgeführt wird, bedarf einer vorherigen Bewilligung der Zulassungsbehörde, die nur erteilt wird, wenn für fachgerechte Arbeit, inbegriffen Anpassung der Lenkung, Kraftübertragung und Bremsen, Gewähr besteht. Das Fahrzeug ist vor und nach Anbringen des Aufbaus nachzuprüfen.
 
-<sup>3</sup> Eine Spurverbreiterung, die ausschliesslich durch Anbringen von nicht mit dem Fahrzeug geprüften Rädern mit anderer Einpresstiefe entsteht, ist ohne Eignungserklärung des Fahrzeugherstellers oder der -herstellerin zulässig, sofern die Einpresstiefe je Rad um nicht mehr als 1 Prozent der Spurweite abweicht. Dabei ist von der ursprünglichen beziehungsweise der grössten auf der Typengenehmigung oder auf dem Datenblatt aufgeführten Spurweite und der kleinsten aufgeführten Einpresstiefe auszugehen.[^296]
+<sup>3</sup> Eine Spurverbreiterung, die ausschliesslich durch Anbringen von Distanzscheiben mit einer Dicke von höchstens 5 mm oder von nicht mit dem Fahrzeug geprüften Rädern mit anderer Einpresstiefe entsteht, ist ohne Eignungserklärung des Fahrzeugherstellers oder der -herstellerin zulässig, sofern sich die Spurweite insgesamt um nicht mehr als 2 Prozent ändert. Dabei ist von der ursprünglichen beziehungsweise der grössten auf der Typengenehmigung oder auf dem Datenblatt aufgeführten Spurweite und der kleinsten aufgeführten Einpresstiefe auszugehen.[^315]
 
-###### Art. 57[^297] Federung, Anfahrhilfen
+###### Art. 57[^316] Federung, Anfahrhilfen
 
-<sup>1</sup> Als Luftfederung oder als gleichwertig anerkannte Federung gilt eine Federung nach den entsprechenden Anforderungen der Verordnung (EU) Nr. 1230/2012.
+<sup>1</sup> Als Luftfederung oder als gleichwertig anerkannte Federung gilt eine Federung nach den entsprechenden Anforderungen der Verordnung (EU) 2019/2144.
 
-<sup>2</sup> Anfahrhilfen, die Anhang IV der Verordnung (EU) Nr. 1230/2012 entsprechen, sind zulässig.
+<sup>2</sup> Anfahrhilfen, die der Verordnung (EU) 2019/2144 entsprechen, sind zulässig.
 
 ### 5. Kapitel: Räder, Reifen
 
@@ -1144,7 +1173,7 @@ Geschwindigkeitsmesser müssen dem Stand der Technik entsprechen, wie er insbeso
 
 <sup>1</sup> Die Räder müssen mit ausreichend tragfähigen Luftreifen oder andern, etwa gleich elastischen Reifen versehen sein, die sich für die Felgen eignen.
 
-<sup>2</sup> Reifen müssen sich für die mögliche Höchstgeschwindigkeit des Fahrzeugs eignen. Ausgenommen sind Winterreifen nach Artikel 59 Absätze 3 und 4.[^298]
+<sup>2</sup> Reifen müssen sich für die mögliche Höchstgeschwindigkeit des Fahrzeugs eignen. Ausgenommen sind Winterreifen nach Artikel 59 Absätze 3 und 4.[^317]
 
 <sup>3</sup> Alle Reifen eines Fahrzeuges müssen dieselbe Bauart (Radial- oder Diagonalreifen) aufweisen.
 
@@ -1160,43 +1189,43 @@ Reifentragkraft, Geschwindigkeits-Index, Felgen-Reifenkombinationen und Abrollum
 - b. UNECE-Reglement Nr. 54;
 - c. UNECE-Reglement Nr. 75; oder
 - d. Verordnung (EU) Nr. 168/2013 und delegierte Verordnung (EU) Nr. 3/2014;
-- e.[^299] Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) 2015/208; oder
-- f.[^300] UNECE-Reglement Nr. 106.[^301]
+- e.[^318] Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) 2015/208; oder
+- f.[^319] UNECE-Reglement Nr. 106.[^320]
 
-<sup>6bis</sup> Der Hersteller oder die Herstellerin, die Reifentragkraft und der Geschwindigkeits-Index müssen auf den Reifen dauerhaft vermerkt sein. Für nicht genormte Reifen, für Reifen oder Felgen-Reifenkombinationen, die von den Normen oder Regelungen abweichen, und für Reifen, deren Verwendung nicht der Kennzeichnung entspricht, ist eine Garantie des Fahrzeug- oder des Reifenherstellers erforderlich. In diesen Fällen sind Marke, Typ und Dimensionen und allenfalls abweichende Kennzeichnungen der Reifen und die erforderlichen Auflagen im Fahrzeugausweis einzutragen.[^302]
+<sup>6bis</sup> Der Hersteller oder die Herstellerin, die Reifentragkraft und der Geschwindigkeits-Index müssen auf den Reifen dauerhaft vermerkt sein. Für nicht genormte Reifen, für Reifen oder Felgen-Reifenkombinationen, die von den Normen oder Regelungen abweichen, und für Reifen, deren Verwendung nicht der Kennzeichnung entspricht, ist eine Garantie des Fahrzeug- oder des Reifenherstellers erforderlich. In diesen Fällen sind Marke, Typ und Dimensionen und allenfalls abweichende Kennzeichnungen der Reifen und die erforderlichen Auflagen im Fahrzeugausweis einzutragen.[^321]
 
-<sup>7</sup> Reifen von Motorwagen, Motorrädern, Klein- und dreirädrigen Motorfahrzeugen müssen ein Genehmigungs- oder ein Prüfzeichen nach internationalen Normen aufweisen.[^303]
+<sup>7</sup> Reifen von Motorwagen, Motorrädern, Klein- und dreirädrigen Motorfahrzeugen müssen ein Genehmigungs- oder ein Prüfzeichen nach internationalen Normen aufweisen.[^322]
 
-<sup>8</sup> An Fahrzeugen der Klassen M, N und O mit einer bauartbedingten oder zulässigen Höchstgeschwindigkeit von 80 km/h und mehr müssen Reifen montiert sein, die den Verordnungen (EG) Nr. 661/2009 und (EU) Nr. 458/2011 entsprechen.[^304]
+<sup>8</sup> An Fahrzeugen der Klassen M, N und O mit einer bauartbedingten oder zulässigen Höchstgeschwindigkeit von 80 km/h und mehr müssen Reifen montiert sein, die der Verordnung (EU) 2019/2144 entsprechen.[^323]
 
 ###### Art. 59 Ersatzräder, Noträder, Winterreifen
 
 <sup>1</sup> Ersatzräder müssen die gleichen Anforderungen wie die für das Fahrzeug zugelassenen Räder erfüllen.
 
-<sup>2</sup> Abweichend von Absatz 1 sind bei Fahrzeugen der Klasse M<sub>1</sub> Noträder zulässig. Sie müssen die Anforderungen der Verordnungen (EG) Nr. 661/2009 und (EU) Nr. 458/2011 oder des UNECE-Reglements Nr. 64 erfüllen und entsprechend gekennzeichnet sein.[^305]
+<sup>2</sup> Abweichend von Absatz 1 sind bei Fahrzeugen der Klasse M<sub>1</sub> Noträder zulässig. Sie müssen die Anforderungen der Verordnung (EU) 2019/2144 erfüllen und entsprechend gekennzeichnet sein.[^324]
 
 <sup>3</sup>
 
 Winterreifen, die sich nicht für die mögliche Höchstgeschwindigkeit des Fahrzeugs eignen, müssen:
 
 - a. bei Motorwagen: mit dem Schneeflockenzeichen nach Anhang 7 Anlage 1 des UNECE‑Reglements Nr. 117 gekennzeichnet sein und für mindestens 160 km/h geeignet sein;
-- b. bei Motorrädern, Klein- oder dreirädrigen Motorfahrzeugen: die Zusatzbezeichnung M+S tragen und für mindestens 130 km/h geeignet sein.[^306]
+- b. bei Motorrädern, Klein- oder dreirädrigen Motorfahrzeugen: die Zusatzbezeichnung M+S tragen und für mindestens 130 km/h geeignet sein.[^325]
 
-<sup>4</sup> Für Winterreifen nach Absatz 3 muss der Reifenverkäufer eine Aufschrift abgeben, die auf die für die Reifen zugelassene Höchstgeschwindigkeit hinweist.[^307]
+<sup>4</sup> Für Winterreifen nach Absatz 3 muss der Reifenverkäufer eine Aufschrift abgeben, die auf die für die Reifen zugelassene Höchstgeschwindigkeit hinweist.[^326]
 
 ###### Art. 60 Besondere Reifenarten, Nachrillen von Reifen
 
 <sup>1</sup> Vollgummireifen, Eisenreifen und Raupenbänder sind nur zulässig, wo Luftreifen unzweckmässig wären. Metallische Reifen oder Bänder dürfen keine Rippen oder Stollen aufweisen.
 
-<sup>2</sup> Bei Luftkammer-, Vollgummi-, Hohlkammer- und Weichreifen darf der Gewichtsanteil je Zentimeter Breite der Auflagefläche 0,20 t, bei Eisenreifen 0,10 t nicht übersteigen. Bei Raupenbändern darf der Gewichtsanteil je cm<sup>2</sup> der Auflagefläche höchstens 8,2 kg betragen. Als Auflagefläche gilt nur derjenige Teil der Raupenbänder, der auf einer ebenen Fahrbahn tatsächlich aufliegt.[^308]
+<sup>2</sup> Bei Luftkammer-, Vollgummi-, Hohlkammer- und Weichreifen darf der Gewichtsanteil je Zentimeter Breite der Auflagefläche 0,20 t, bei Eisenreifen 0,10 t nicht übersteigen. Bei Raupenbändern darf der Gewichtsanteil je cm<sup>2</sup> der Auflagefläche höchstens 8,2 kg betragen. Als Auflagefläche gilt nur derjenige Teil der Raupenbänder, der auf einer ebenen Fahrbahn tatsächlich aufliegt.[^327]
 
-<sup>3</sup> Reifen für Fahrzeuge der Klassen M<sub>1</sub> mit einem Gesamtgewicht über 3,50 t, M<sub>2</sub>, M<sub>3</sub>, N, O<sub>3</sub> und O<sub>4</sub>, die nachschneidbar sind, müssen mit dem Symbol Ω oder mit dem Wort «REGROOVABLE» versehen sein.
+<sup>3</sup> Reifen, die nachschneidbar sind, müssen eine entsprechende Kennzeichnung gemäss dem UNECE-Reglement Nr. 54 oder dem UNECE-Reglement Nr. 109 aufweisen. Das Nachschneiden anderer Reifen ist unzulässig.[^328]
 
-<sup>4</sup> Das Nachrillen von Reifen für Fahrzeuge der Klassen M<sub>1</sub> mit einem Gesamtgewicht bis 3,50 t, O<sub>1</sub> und O<sub>2</sub> sowie von Reifen für Motorräder, Leicht‑, Klein- und dreirädrige Motorfahrzeuge ist unzulässig.[^309]
+<sup>4</sup> …[^329]
 
-<sup>5</sup> Aufgummierte Reifen müssen den Namen oder ein Merkmal des Aufgummierungswerkes sowie Angaben über Reifengrösse, Höchstgeschwindigkeit, Tragfähigkeit, Zahl der Einlagen und Bauart tragen. Die Angaben müssen gut erkennbar sein. Die Anforderungen von Artikel 58 Absätze 7 und 8 gelten nicht für aufgummierte Reifen.[^310]
+<sup>5</sup> Aufgummierte Reifen müssen den Namen oder ein Merkmal des Aufgummierungswerkes sowie Angaben über Reifengrösse, Höchstgeschwindigkeit, Tragfähigkeit, Zahl der Einlagen und Bauart tragen. Die Angaben müssen gut erkennbar sein. Die Anforderungen von Artikel 58 Absätze 7 und 8 gelten nicht für aufgummierte Reifen.[^330]
 
-<sup>6</sup> Als Breitreifen gelten Reifen und Doppelreifen, deren gesamte Breite mindestens einen Drittel des Reifenaussendurchmessers oder mindestens 0,60 m beträgt.[^311]
+<sup>6</sup> Als Breitreifen gelten Reifen und Doppelreifen, deren gesamte Breite mindestens einen Drittel des Reifenaussendurchmessers oder mindestens 0,60 m beträgt.[^331]
 
 ###### Art. 61 Spikesreifen
 
@@ -1208,21 +1237,23 @@ Winterreifen, die sich nicht für die mögliche Höchstgeschwindigkeit des Fahrz
 
 <sup>4</sup> Reifen mit einem Durchmesser bis zu 13 Zoll dürfen höchstens 110, solche mit einem Durchmesser über 13 Zoll höchstens 130 Spikesstifte aufweisen.
 
+<sup>5</sup> Das ASTRA kann andere Spikesreifen als nach den Absätzen 2–4 bewilligen, sofern ein mindestens gleichwertiger Schutz der Strassen gewahrt bleibt.[^332]
+
 ###### Art. 62 Verwendungseinschränkungen, Kennzeichnung
 
-<sup>1</sup> Spikesreifen dürfen nur an Motorwagen mit einem Gesamtgewicht bis 7,5 t, Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen sowie den von ihnen mitgeführten Anhängern verwendet werden. Sie dürfen nur während der Zeit vom 1. November bis zum 30. April und ausserhalb dieser Zeitspanne bei winterlichen Verhältnissen verwendet werden.[^312]
+<sup>1</sup> Spikesreifen dürfen nur an Motorwagen mit einem Gesamtgewicht bis 7,5 t, Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen sowie den von ihnen mitgeführten Anhängern verwendet werden. Sie dürfen nur während der Zeit vom 1. November bis zum 30. April und ausserhalb dieser Zeitspanne bei winterlichen Verhältnissen verwendet werden.[^333]
 
 <sup>2</sup> Fahrzeuge, die mit Spikesreifen ausgerüstet sind, müssen an der Rückseite ein Höchstgeschwindigkeitszeichen mit der Zahl 80 nach Anhang 4 tragen. Abweichend von Ziffer 1 des Anhangs 4 darf der Rand schwarz sein und das Zeichen symbolische Spikes aufweisen.
 
 <sup>3</sup> Das Zeichen ist zu entfernen oder deutlich durchzustreichen, wenn das Fahrzeug ohne Spikesreifen verwendet wird.
 
-<sup>4</sup> Ausgenommen von Absatz 2 sind Fahrzeuge, deren bauartbedingte Höchstgeschwindigkeit niedriger ist. Ein allenfalls vorhandenes Höchstgeschwindigkeitszeichen muss angebracht bleiben.[^313]
+<sup>4</sup> Ausgenommen von Absatz 2 sind Fahrzeuge, deren bauartbedingte Höchstgeschwindigkeit niedriger ist. Ein allenfalls vorhandenes Höchstgeschwindigkeitszeichen muss angebracht bleiben.[^334]
 
 ###### Art. 63 Schneeketten und Gleitschutzvorrichtungen
 
 <sup>1</sup> Schneeketten sowie ähnliche Gleitschutzvorrichtungen müssen auf Schnee und Eis das Anfahren, Bremsen und die Seitenführung gewährleisten; sie dürfen die Strasse nicht übermässig beschädigen.
 
-<sup>2</sup> …[^314]
+<sup>2</sup> …[^335]
 
 ### 6. Kapitel: Lenkung
 
@@ -1230,7 +1261,7 @@ Winterreifen, die sich nicht für die mögliche Höchstgeschwindigkeit des Fahrz
 
 <sup>1</sup> Die Lenkung darf nur wenig Spiel haben und muss leicht bedienbar sein.
 
-<sup>2</sup> Erfordert die Betätigung der Lenkung beim Befahren einer engen Kurve im 1. Gang eine Kraft von mehr als 300 N, so ist eine Lenkhilfe erforderlich; fällt diese aus, so darf die Betätigungskraft in den ersten sechs Sekunden 500 N nicht übersteigen.[^315]
+<sup>2</sup> Erfordert die Betätigung der Lenkung beim Befahren einer engen Kurve im 1. Gang eine Kraft von mehr als 300 N, so ist eine Lenkhilfe erforderlich; fällt diese aus, so darf die Betätigungskraft in den ersten sechs Sekunden 500 N nicht übersteigen.[^336]
 
 <sup>3</sup> Lenkmechanismus und Lenkgeometrie müssen so ausgelegt und eingestellt sein, dass Lenkungsschwingungen unterbleiben und das Fahrzeug bei Normallage der Lenkung geradeaus fährt.
 
@@ -1248,13 +1279,13 @@ Winterreifen, die sich nicht für die mögliche Höchstgeschwindigkeit des Fahrz
 
 ###### Art. 66 Fahrzeugaufbauten, Verschiedenes
 
-<sup>1</sup> Feste und wegnehmbare Aufbauten und ihre Verbindung mit dem Fahrgestell müssen den im Betrieb auftretenden Kräften gewachsen sein. Wechselaufbauten wie Container, Tankaufbauten, Silos und Wechselladebrücken gelten als Fahrzeugteile.[^316]
+<sup>1</sup> Feste und wegnehmbare Aufbauten und ihre Verbindung mit dem Fahrgestell müssen den im Betrieb auftretenden Kräften gewachsen sein. Wechselaufbauten wie Container, Tankaufbauten, Silos und Wechselladebrücken gelten als Fahrzeugteile.[^337]
 
-<sup>1bis</sup> Aufbauten von Fahrzeugen zum Sachentransport mit einem Gesamtgewicht über 3,50 t, die zum Transport fester Güter vorgesehen sind, müssen mit Befestigungsvorrichtungen zur Ladungssicherung ausgerüstet sein, die dem Stand der Technik entsprechen, wie er insbesondere in der EN 12640 beschrieben ist. Verstärkte Aufbauten, die der EN 12642 entsprechen, können als Vorrichtungen zur Ladungssicherung anerkannt werden, wenn in einem Beladungskonzept dargelegt wird, wie die Ladung zur wirkungsvollen Sicherung anzuordnen ist.[^317]
+<sup>1bis</sup> Aufbauten von Fahrzeugen zum Sachentransport mit einem Gesamtgewicht über 3,50 t, die zum Transport fester Güter vorgesehen sind, müssen mit Befestigungsvorrichtungen zur Ladungssicherung ausgerüstet sein, die dem Stand der Technik entsprechen, wie er insbesondere in der EN 12640 beschrieben ist. Verstärkte Aufbauten, die der EN 12642 entsprechen, können als Vorrichtungen zur Ladungssicherung anerkannt werden, wenn in einem Beladungskonzept dargelegt wird, wie die Ladung zur wirkungsvollen Sicherung anzuordnen ist.[^338]
 
-<sup>1ter</sup> Kippbare Führerkabinen und Aufbauten müssen gegen ein Zurückkippen zuverlässig gesichert werden können.[^318]
+<sup>1ter</sup> Kippbare Führerkabinen und Aufbauten müssen gegen ein Zurückkippen zuverlässig gesichert werden können.[^339]
 
-<sup>2</sup> Führer, Führerinnen, Mitfahrer und Mitfahrerinnen müssen gegen eine Berührung mit den Rädern geschützt sein. Der Aufbau bzw. die Radabdeckungen[^319] müssen bei Geradeausfahrt die ganze Breite der Reifenlauffläche oben und nach hinten bis 0,10 m über die Höhe der Achsmitte decken.
+<sup>2</sup> Führer, Führerinnen, Mitfahrer und Mitfahrerinnen müssen gegen eine Berührung mit den Rädern geschützt sein. Der Aufbau bzw. die Radabdeckungen[^340] müssen bei Geradeausfahrt die ganze Breite der Reifenlauffläche oben und nach hinten bis 0,10 m über die Höhe der Achsmitte decken.
 
 <sup>3</sup> Sanitäre Anlagen auf Fahrzeugen müssen so gebaut sein, dass keine Flüssigkeiten oder andere Abfälle auf die Fahrbahn gelangen können.
 
@@ -1262,9 +1293,9 @@ Winterreifen, die sich nicht für die mögliche Höchstgeschwindigkeit des Fahrz
 
 ###### Art. 67 Fahrzeuggestaltung, gefährliche Fahrzeugteile, Abdeckung von drehenden Teilen
 
-<sup>1</sup> Fahrzeuge dürfen keine scharfen Spitzen oder Kanten und keine Vorsprünge oder Öffnungenaufweisen, die bei Kollisionen eine zusätzliche Verletzungsgefahr darstellen. Dies gilt sowohl für den Innenraum zum Schutz der Insassen und Insassinnen als auch für die äussere Fahrzeuggestaltung, namentlich zum Schutz von Fussgängern und Fussgängerinnen und von Zweiradfahrern und Zweiradfahrerinnen.[^320]
+<sup>1</sup> Fahrzeuge dürfen keine scharfen Spitzen oder Kanten und keine Vorsprünge oder Öffnungenaufweisen, die bei Kollisionen eine zusätzliche Verletzungsgefahr darstellen. Dies gilt sowohl für den Innenraum zum Schutz der Insassen und Insassinnen als auch für die äussere Fahrzeuggestaltung, namentlich zum Schutz von Fussgängern und Fussgängerinnen und von Zweiradfahrern und Zweiradfahrerinnen.[^341]
 
-<sup>2</sup> Fahrzeugteile, namentlich Rückspiegel, Beleuchtungsvorrichtungen, Scharniere und Türgriffe, müssen so gestaltet, angebracht oder geschützt sein, dass die Verletzungsgefahr für Insassen und Insassinnen und für Strassenbenützer und -benützerinnen bei Unfällen möglichst gering ist und die Bestimmungen von Anhang 8 eingehalten sind. Untersagt sind unnötige, gefährliche Teile, namentlich aussen am Fahrzeug; Frontschutzbügel, Zierfiguren und Verzierungen sind zulässig, wenn sie Anhang 8 entsprechen. Für Frontschutzbügel bleibt Artikel 104*a* Absatz 3 vorbehalten.[^321]
+<sup>2</sup> Fahrzeugteile, namentlich Rückspiegel, Beleuchtungsvorrichtungen, Scharniere und Türgriffe, müssen so gestaltet, angebracht oder geschützt sein, dass die Verletzungsgefahr für Insassen und Insassinnen und für Strassenbenützer und -benützerinnen bei Unfällen möglichst gering ist und die Bestimmungen von Anhang 8 eingehalten sind. Untersagt sind unnötige, gefährliche Teile, namentlich aussen am Fahrzeug; Frontschutzbügel, Zierfiguren und Verzierungen sind zulässig, wenn sie Anhang 8 entsprechen. Für Frontschutzbügel bleibt Artikel 104*a* Absatz 3 vorbehalten.[^342]
 
 <sup>3</sup> Anschlüsse für den Antrieb von Anhängerachsen, Zapfwellen und dergleichen müssen mit wirksamen Schutzvorrichtungen versehen sein.
 
@@ -1279,27 +1310,27 @@ Mit auffälligen, schrägen, rund 0,10 m breiten, gelb-schwarzen oder rot-weisse
 
 <sup>2</sup> Fahrzeugteile, Anbau- oder andere Geräte können nötigenfalls durch eine Haube oder einen Aufsatz mit der gleichen Kennzeichnung auffällig gemacht werden.
 
-<sup>3</sup> Lastwagen, Arbeitsmotorwagen, Traktoren und Anhänger dürfen hinten mit retroreflektierenden und fluoreszierenden Markierungstafeln entsprechend dem UNECE-Reglement Nr. 70 und Anhang 4 gekennzeichnet sein.[^322]
+<sup>3</sup> Lastwagen, Arbeitsmotorwagen, Traktoren und Anhänger dürfen hinten mit retroreflektierenden und fluoreszierenden Markierungstafeln entsprechend dem UNECE-Reglement Nr. 150 oder dem UNECE-Reglement Nr. 70 und entsprechend Anhang 4 gekennzeichnet sein.[^343]
 
-<sup>4</sup> Motorwagen, Leicht-, Klein- und dreirädrige Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit bis 45 km/h und ihre Anhänger sowie Anhänger, deren Höchstgeschwindigkeit auf maximal 45 km/h beschränkt ist, müssen mit einer Heckmarkierungstafel entsprechend den Bestimmungen des UNECE-Reglementes Nr. 69 und von Anhang 4 Ziffer 10 gekennzeichnet sein. Ausgenommen sind Traktoren sowie Fahrzeuge mit einer Breite von höchstens 1,30 m.[^323]
+<sup>4</sup> Motorwagen, Leicht-, Klein- und dreirädrige Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit bis 45 km/h und ihre Anhänger sowie Anhänger, deren Höchstgeschwindigkeit auf maximal 45 km/h beschränkt ist, müssen mit einer Heckmarkierungstafel entsprechend den Bestimmungen des UNECE-Reglements Nr. 150 oder des UNECE-Reglements Nr. 69 und entsprechend den Bestimmungen von Anhang 4 Ziffer 10 gekennzeichnet sein. Ausgenommen sind Traktoren sowie Fahrzeuge mit einer Breite von höchstens 1,30 m.[^344]
 
 <sup>5</sup> Hebebühnen in Arbeitsstellung oder heruntergeklappte Heckladen können mit Warnblinklichtern gemäss Artikel 78 Absatz 2 sichtbar gemacht werden.
 
-###### Art. 69 Aufschriften und Bemalungen, auffällige Markierungen[^324]
+###### Art. 69 Aufschriften und Bemalungen, auffällige Markierungen[^345]
 
-<sup>1</sup> Aufschriften und Bemalungen auf Fahrzeugen dürfen die Aufmerksamkeit anderer Strassenbenützer und -benützerinnen nicht übermässig ablenken. Sie dürfen weder selbstleuchtend, beleuchtet noch lumineszierend sein und retroreflektierend nur, wenn der Nachweis erbracht wird, dass sie den Anforderungen des UNECE-Reglementes Nr. 104 entsprechen.[^325]
+<sup>1</sup> Aufschriften und Bemalungen auf Fahrzeugen dürfen die Aufmerksamkeit anderer Strassenbenützer und -benützerinnen nicht übermässig ablenken. Sie dürfen weder selbstleuchtend, beleuchtet noch lumineszierend sein und retroreflektierend nur, wenn der Nachweis erbracht wird, dass sie den Anforderungen des UNECE-Reglements Nr. 150 oder des UNECE-Reglements Nr. 104 entsprechen.[^346]
 
-<sup>2</sup> Motorfahrzeuge und Anhänger dürfen nach hinten wirkende gelbe, rote oder weisse und nach der Seite wirkende gelbe oder weisse retroreflektierende Streifen zur Kenntlichmachung nach dem UNECE-Reglement Nr. 104 aufweisen. Für Fahrzeuge, die nicht in den Geltungsbereich des UNECE‑Reglements Nr. 104 fallen, gelten dessen Anforderungen sinngemäss, wobei für Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie für Fahrzeuge der Klasse M<sub>1</sub> schmälere Streifen zulässig sind.[^326]
+<sup>2</sup> Motorfahrzeuge und Anhänger dürfen nach hinten wirkende gelbe, rote oder weisse und nach der Seite wirkende gelbe oder weisse retroreflektierende Streifen zur Kenntlichmachung nach dem UNECE-Reglement Nr. 150 oder dem UNECE-Reglement Nr. 104 aufweisen. Für retroreflektierende Streifen an Fahrzeugen, die nicht in den Geltungsbereich dieser UNECE‑Reglemente fallen, gelten deren Anforderungen sinngemäss, wobei für Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie für Fahrzeuge der Klasse M<sub>1</sub> schmälere Streifen zulässig sind.[^347]
 
-<sup>2bis</sup> Fahrzeuge der Klassen N<sub>2</sub> mit einem Gesamtgewicht über 7,50 t und N<sub>3</sub>, ausgenommen Sattelschlepper, sowie O<sub>3</sub> und O<sub>4</sub> müssen bei einer Breite von über 2,10 m nach hinten und bei einer Länge von über 6,00 m nach der Seite gemäss dem UNECE-Reglement Nr. 48 kenntlich gemacht sein.[^327]
+<sup>2bis</sup> Fahrzeuge der Klassen N<sub>2</sub> mit einem Gesamtgewicht über 7,50 t und N<sub>3</sub>, ausgenommen Sattelschlepper, sowie O<sub>3</sub> und O<sub>4</sub> müssen bei einer Breite von über 2,10 m nach hinten und bei einer Länge von über 6,00 m nach der Seite gemäss dem UNECE-Reglement Nr. 48 kenntlich gemacht sein.[^348]
 
-<sup>3</sup> Fahrzeuge, die aufgrund ihrer besonderen Verwendungsart für andere Verkehrsteilnehmer und Verkehrsteilnehmerinnen eine nicht leicht erkennbare Gefahr darstellen können oder besondere Aufmerksamkeit verlangen, dürfen sowohl fluoreszierend als auch retroreflektierend gekennzeichnet sein.[^328]
+<sup>3</sup> Fahrzeuge, die aufgrund ihrer besonderen Verwendungsart für andere Verkehrsteilnehmer und Verkehrsteilnehmerinnen eine nicht leicht erkennbare Gefahr darstellen können oder besondere Aufmerksamkeit verlangen, dürfen sowohl fluoreszierend als auch retroreflektierend gekennzeichnet sein.[^349]
 
-###### Art. 70[^329] Werbung
+###### Art. 70[^350] Werbung
 
 Für Werbung an Fahrzeugen gelten die Anforderungen von Artikel 69 Absatz 1. Die nach kantonalem Recht zuständige Behörde kann bei Veranstaltungen Ausnahmen gestatten.
 
-###### Art. 71 Türen[^330]
+###### Art. 71 Türen[^351]
 
 <sup>1</sup> Türen müssen gegen ungewolltes Öffnen gesichert sein.
 
@@ -1308,13 +1339,13 @@ Für Werbung an Fahrzeugen gelten die Anforderungen von Artikel 69 Absatz 1. Die
 Für Türen zu Räumen, in denen sich während der Fahrt Personen aufhalten, gilt:
 
 - a. Seitliche Türen, bei Doppeltüren der sich zuerst öffnende Teil, müssen die Scharniere vorn haben; ausgenommen davon sind Türen von Arbeitsmotorwagen, oben angeschlagene Türen, die im geöffneten Zustand das seitliche Fahrzeugprofil nicht überragen, und Türen, bei denen eine zusätzliche Sicherung vorhanden ist, die ein ungewolltes Öffnen während der Fahrt verhindert.
-- b. Automatische oder ferngesteuerte Türen müssen einen Klemmschutz haben und mit einer Notlösevorrichtung von innen geöffnet werden können.[^331]
+- b. Automatische oder ferngesteuerte Türen müssen einen Klemmschutz haben und mit einer Notlösevorrichtung von innen geöffnet werden können.[^352]
 
-<sup>3</sup> Türen in der Rückwand müssen eine Sicherung aufweisen, die verhindert, dass sie beim Öffnen ungewollt seitlich über die äussersten fest mit dem Fahrzeug verbundenen Teile hinausragen können. Ausgenommen sind Türen, die zum Be- und Entladen bis zum Anliegen an die Längsseiten des Fahrzeugs geöffnet und in dieser Stellung arretiert werden können. Die Türen von Aufbauten zur Personenbeförderung müssen sich von innen öffnen lassen, ausgenommen bei Fahrzeugen für polizeiliche Transporte.[^332]
+<sup>3</sup> Türen in der Rückwand müssen eine Sicherung aufweisen, die verhindert, dass sie beim Öffnen ungewollt seitlich über die äussersten fest mit dem Fahrzeug verbundenen Teile hinausragen können. Ausgenommen sind Türen, die zum Be- und Entladen bis zum Anliegen an die Längsseiten des Fahrzeugs geöffnet und in dieser Stellung arretiert werden können. Die Türen von Aufbauten zur Personenbeförderung müssen sich von innen öffnen lassen, ausgenommen bei Fahrzeugen für polizeiliche Transporte.[^353]
 
-<sup>4</sup> und <sup>5</sup> …[^333]
+<sup>4</sup> und <sup>5</sup> …[^354]
 
-###### Art. 71a[^334] Fenster und Sicht
+###### Art. 71a[^355] Fenster und Sicht
 
 <sup>1</sup> Der Führer oder die Führerin muss, bei einer Augenhöhe von 0,75 m über der Sitzfläche, ausserhalb eines Halbkreises von 12,0 m Radius die Fahrbahn frei überblicken können. Die Zulassungsbehörde verfügt die erforderlichen Auflagen (zusätzliche Spiegel, Mitfahrer, Begleitfahrzeug), wenn diese Bedingung bei Arbeitsmotorwagen nicht erfüllt ist.
 
@@ -1326,9 +1357,9 @@ Für Türen zu Räumen, in denen sich während der Fahrt Personen aufhalten, gil
 
 <sup>5</sup> Blendschutzstreifen oben an der Windschutzscheibe sind zulässig, wenn der Führer oder die Führerin bei einer Augenhöhe von 0,75 m über der Sitzfläche einen Gegenstand in mindestens 4,00 m Höhe auf eine Distanz von 12,0 m ungehindert erkennen kann.
 
-<sup>6</sup> Farblose durchsichtige Luft- und Regenabweiser an Seitenfenstern sind zulässig, wenn der Führer oder die Führerin ungehindert auf die Rückspiegel sehen kann.[^335]
+<sup>6</sup> Farblose durchsichtige Luft- und Regenabweiser an Seitenfenstern sind zulässig, wenn der Führer oder die Führerin ungehindert auf die Rückspiegel sehen kann.[^356]
 
-###### Art. 72 Innenraum, Gurtverankerungen, Sicherheitsgurten, Kopfstützen, Airbag, Bedienungseinrichtungen[^336]
+###### Art. 72 Innenraum, Gurtverankerungen, Sicherheitsgurten, Kopfstützen, Airbag, Bedienungseinrichtungen[^357]
 
 <sup>1</sup> Führer, Führerinnen, Mitfahrer und Mitfahrerinnen von Motorwagen müssen gegen das Herausfallen und gegen die Berührung mit äusseren Hindernissen geschützt sein; Trittstufen und Einstiege müssen einen Gleitschutz aufweisen. Spitzen, scharfe Kanten und hervorstehende Teile im Fahrzeuginnern sind zu vermeiden, abzuschirmen oder zu polstern.
 
@@ -1336,23 +1367,23 @@ Für Türen zu Räumen, in denen sich während der Fahrt Personen aufhalten, gil
 
 Die Verankerungen der Sicherheitsgurten müssen den folgenden Regelungen entsprechen:
 
-- a. Verordnung (EG) Nr. 661/2009;
+- a. Verordnung (EU) 2019/2144;
 - b. Verordnung (EU) Nr. 168/2013 und delegierte Verordnung (EU) Nr. 3/2014;
 - c. UNECE-Reglement Nr. 14; oder
-- d. Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) Nr. 1322/2014.[^337]
+- d. Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) Nr. 1322/2014.[^358]
 
-<sup>3</sup> Die Verankerungen der Sicherheitsgurten von quer zur Fahrtrichtung angeordneten Sitzen müssen den Anforderungen an Verankerungen für Beckengurten von nach vorne gerichteten Sitzen der jeweiligen Fahrzeugklasse entsprechen, wobei die Prüfkräfte in Fahrtrichtung aufzubringen sind.[^338]
+<sup>3</sup> Die Verankerungen der Sicherheitsgurten von quer zur Fahrtrichtung angeordneten Sitzen müssen den Anforderungen an Verankerungen für Beckengurten von nach vorne gerichteten Sitzen der jeweiligen Fahrzeugklasse entsprechen, wobei die Prüfkräfte in Fahrtrichtung aufzubringen sind.[^359]
 
-<sup>4</sup> Die Prüfkräfte für Sicherheitsgurt-Verankerungen von Sitzen, die für Kinder vorgesehen sind, betragen 50 Prozent der Kräfte, die für Verankerungen der entsprechenden Erwachsenen-Sitze vorgesehen sind.[^339]
+<sup>4</sup> Die Prüfkräfte für Sicherheitsgurt-Verankerungen von Sitzen, die für Kinder vorgesehen sind, betragen 50 Prozent der Kräfte, die für Verankerungen der entsprechenden Erwachsenen-Sitze vorgesehen sind.[^360]
 
 <sup>5</sup>
 
 Die Sicherheitsgurten müssen den folgenden Regelungen entsprechen:
 
-- a. Verordnung (EG) Nr. 661/2009;
+- a. Verordnung (EU) 2019/2144;
 - b. Verordnung (EU) Nr. 168/2013 und delegierte Verordnung (EU) Nr. 3/2014;
 - c UNECE-Reglement Nr. 16; oder
-- d. Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) Nr. 1322/2014.[^340]
+- d. Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) Nr. 1322/2014.[^361]
 
 <sup>5bis</sup>
 
@@ -1360,21 +1391,21 @@ Kopfstützen müssen den folgenden UNECE-Reglementen entsprechen oder ein gleich
 
 - a. UNECE-Reglement Nr. 17;
 - b. UNECE-Reglement Nr. 25; oder
-- c. UNECE-Reglement Nr. 80. [^341]
+- c. UNECE-Reglement Nr. 80. [^362]
 
-<sup>6</sup> Plätze, die für den Transport von Personen in Rollstühlen vorgesehen sind, müssen ausreichende Sicherungsmöglichkeiten für die Rollstühle und die darin befindlichen Personen aufweisen. Davon ausgenommen sind Fahrzeuge mit bewilligten Stehplätzen.[^342]
+<sup>6</sup> Plätze, die für den Transport von Personen in Rollstühlen vorgesehen sind, müssen ausreichende Sicherungsmöglichkeiten für die Rollstühle und die darin befindlichen Personen aufweisen. Davon ausgenommen sind Fahrzeuge mit bewilligten Stehplätzen.[^363]
 
-<sup>7</sup> Freiwillig eingebaute Sicherheitsgurten müssen eine Schutzwirkung entfalten können, typengenehmigt und zweckmässig angeordnet sein. Ihre Verankerungspunkte müssen genügend stark sein.[^343]
+<sup>7</sup> Freiwillig eingebaute Sicherheitsgurten müssen eine Schutzwirkung entfalten können, typengenehmigt und zweckmässig angeordnet sein. Ihre Verankerungspunkte müssen genügend stark sein.[^364]
 
-<sup>8</sup> Werden Airbags durch andere als vom Hersteller oder der Herstellerin vorgesehene ersetzt oder zusätzliche Airbags eingebaut, müssen diese nach dem UNECE-Reglement Nr. 114 geprüft und gekennzeichnet sein.[^344]
+<sup>8</sup> Werden Airbags durch andere als vom Hersteller oder der Herstellerin vorgesehene ersetzt oder zusätzliche Airbags eingebaut, müssen diese nach dem UNECE-Reglement Nr. 114 geprüft und gekennzeichnet sein.[^365]
 
-<sup>9</sup> Sind Beifahrerplätze mit Airbags versehen, muss die Aufschrift «Airbag» oder ein dauerhafter, jederzeit sichtbarer Hinweis vorhanden sein, der vor dem Anbringen von nach hinten gerichteten Kinderrückhaltevorrichtungen auf diesen Sitzen warnt. Ausgenommen sind Systeme, bei denen jede diesbezügliche Gefahr ausgeschlossen ist.[^345]
+<sup>9</sup> Sind Beifahrerplätze mit Airbags versehen, muss die Aufschrift «Airbag» oder ein dauerhafter, jederzeit sichtbarer Hinweis vorhanden sein, der vor dem Anbringen von nach hinten gerichteten Kinderrückhaltevorrichtungen auf diesen Sitzen warnt. Ausgenommen sind Systeme, bei denen jede diesbezügliche Gefahr ausgeschlossen ist.[^366]
 
-<sup>10</sup> Die Bedienungseinrichtungen müssen zweckmässig und die Kontrollgeräte leicht ablesbar sein.[^346]
+<sup>10</sup> Die Bedienungseinrichtungen müssen zweckmässig und die Kontrollgeräte leicht ablesbar sein.[^367]
 
 ### 9. Kapitel: Beleuchtung
 
-###### Art. 72a[^347] Massgebende Regelungen
+###### Art. 72a[^368] Massgebende Regelungen
 
 Lichter und Rückstrahler müssen entweder den technischen Anforderungen nach dieser Verordnung oder den technischen Anforderungen der folgenden, für die Fahrzeugart massgebenden Regelungen entsprechen:
 
@@ -1387,11 +1418,11 @@ Lichter und Rückstrahler müssen entweder den technischen Anforderungen nach di
 
 ###### Art. 73 Allgemeine Anforderungen an Lichter und Rückstrahler
 
-<sup>1</sup> Die Lichter müssen solide befestigt sein. Gegen das Eindringen von Wasser und Staub müssen sie durch Glas oder durch Kunststoff, der sich nicht verformt, schwer brennbar ist und stets klar bleibt, geschützt sein. Bei farbigem Licht muss die Färbung dauerhaft sein. Bestehen keine speziellen Vorschriften, dürfen die fotometrischen Eigenschaften (wie Lichtstärke, Farbe oder sichtbare leuchtende Fläche) eines Lichts während seines Betriebs nicht absichtlich verändert werden. Austauschbare Leuchtmittel müssen internationalen Vorschriften entsprechen.[^348]
+<sup>1</sup> Die Lichter müssen solide befestigt sein. Gegen das Eindringen von Wasser und Staub müssen sie durch Glas oder durch Kunststoff, der sich nicht verformt, schwer brennbar ist und stets klar bleibt, geschützt sein. Bei farbigem Licht muss die Färbung dauerhaft sein. Bestehen keine speziellen Vorschriften, dürfen die fotometrischen Eigenschaften (wie Lichtstärke, Farbe oder sichtbare leuchtende Fläche) eines Lichts während seines Betriebs nicht absichtlich verändert werden. Austauschbare Leuchtmittel müssen internationalen Vorschriften entsprechen.[^369]
 
-<sup>2</sup> Paarweise zusammengehörende Lichter und Rückstrahler gleicher Art müssen die gleiche Form, Stärke und Farbe aufweisen sowie symmetrisch zur Längsachse des Fahrzeugs in gleicher Höhe über dem Boden angebracht sein. Sie müssen mit Ausnahme der Parklichter und der Abbiegescheinwerfer gleichzeitig aufleuchten oder erlöschen.[^349]
+<sup>2</sup> Paarweise zusammengehörende Lichter und Rückstrahler gleicher Art müssen die gleiche Form, Stärke und Farbe aufweisen sowie symmetrisch zur Längsachse des Fahrzeugs in gleicher Höhe über dem Boden angebracht sein. Sie müssen mit Ausnahme der Parklichter und der Abbiegescheinwerfer gleichzeitig aufleuchten oder erlöschen.[^370]
 
-<sup>3</sup> Zwei Lichter oder Rückstrahler gleicher Funktion gelten als ein einziges Licht oder ein einziger Rückstrahler, wenn die Summe ihrer Projektionsflächen in der Hauptstrahlrichtung mindestens 60 Prozent des Inhalts eines sie so eng wie möglich umfassenden Rechtecks ausmacht und wenn sie als Lichter des Typs «D» genehmigt und entsprechend gekennzeichnet sind beziehungsweise wenn sie zusammen die Anforderungen an einen einzigen Rückstrahler erfüllen.[^350]
+<sup>3</sup> Zwei Lichter oder Rückstrahler gleicher Funktion gelten als ein einziges Licht oder ein einziger Rückstrahler, wenn die Summe ihrer Projektionsflächen in der Hauptstrahlrichtung mindestens 60 Prozent des Inhalts eines sie so eng wie möglich umfassenden Rechtecks ausmacht und wenn sie als Lichter des Typs «D» genehmigt und entsprechend gekennzeichnet sind beziehungsweise wenn sie zusammen die Anforderungen an einen einzigen Rückstrahler erfüllen.[^371]
 
 <sup>4</sup> Lichter verschiedener Art und Rückstrahler können in einem Beleuchtungskörper vereinigt werden, wenn die Vorschriften für jedes Element eingehalten bleiben und sie einander nicht beeinträchtigen.
 
@@ -1405,60 +1436,60 @@ Lichter und Rückstrahler müssen entweder den technischen Anforderungen nach di
 
 <sup>3</sup> Als Lichthupe kann das Fernlicht oder das Abblendlicht verwendet werden. Beim Loslassen der Betätigungsvorrichtung müssen die Lichtzeichen aufhören. Beim Betätigen der Lichthupe müssen die übrigen Lichter nicht mitleuchten.
 
-<sup>4</sup> Motorwagen mit Abblendlichtern mit Lichtquellenelementen, deren gesamter Soll-Lichtstrom 2000 Lumen übersteigt, müssen eine selbsttätig arbeitende Scheinwerfer-Verstelleinrichtung nach dem UNECE-Reglement Nr. 48 aufweisen. Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge mit solchen Lichtern müssen eine Scheinwerfer-Verstelleinrichtung nach dem UNECE-Reglement Nr. 53 aufweisen. Ausgenommen sind Fahrzeuge, welche die Ziffer 6.2.6.1 des UNECE-Reglementes Nr. 48 beziehungsweise die Ziffer 6.2.5.3 des UNECE-Reglementes Nr. 53 auch ohne diese Verstelleinrichtung erfüllen. Motorwagen mit solchen Lichtern müssen zudem eine Scheinwerfer-Reinigungsanlage nach dem UNECE-Reglement Nr. 45 aufweisen. Für Fahrzeuge, die nicht in den Geltungsbereich der erwähnten UNECE-Reglemente fallen, gelten die vorstehenden Bestimmungen sinngemäss.[^351]
+<sup>4</sup> Motorwagen mit Abblendlichtern mit Lichtquellenelementen, deren gesamter Soll-Lichtstrom 2000 Lumen übersteigt, müssen eine selbsttätig arbeitende Scheinwerfer-Verstelleinrichtung nach dem UNECE-Reglement Nr. 48 aufweisen. Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge mit solchen Lichtern müssen eine Scheinwerfer-Verstelleinrichtung nach dem UNECE-Reglement Nr. 53 aufweisen. Ausgenommen sind Fahrzeuge, welche die Ziffer 6.2.6.1 des UNECE-Reglementes Nr. 48 beziehungsweise die Ziffer 6.2.5.3 des UNECE-Reglementes Nr. 53 auch ohne diese Verstelleinrichtung erfüllen. Motorwagen mit solchen Lichtern müssen zudem eine Scheinwerfer-Reinigungsanlage nach dem UNECE-Reglement Nr. 45 aufweisen. Für Fahrzeuge, die nicht in den Geltungsbereich der erwähnten UNECE-Reglemente fallen, gelten die vorstehenden Bestimmungen sinngemäss.[^372]
 
-<sup>5</sup> Scheinwerfer mit Gasentladungs-Lichtquellen müssen dem UNECE-Reglement Nr. 98 entsprechen.[^352]
+<sup>5</sup> Scheinwerfer mit Gasentladungs-Lichtquellen müssen dem UNECE-Reglement Nr. 149 oder dem UNECE-Reglement Nr. 98 entsprechen.[^373]
 
 ###### Art. 75 Stand‑, Schluss‑, Markier‑, Park‑, Bremslichter und Kontrollschildbeleuchtung
 
 <sup>1</sup> Stand‑, Schluss‑, Markier- und Parklichter dürfen nicht blenden und müssen nachts bei klarem Wetter auf eine Entfernung von 300 m sichtbar sein.
 
-<sup>2</sup> Stand-, Schluss-, Markierlichter und Kontrollschildbeleuchtung müssen stets leuchten, wenn die Fern-, Abblend- oder Nebellichter eingeschaltet sind. Die Stand-, Schluss- und Markierlichter können auch als Parklichter dienen, wenn sie nicht mehr als 0,40 m vom Fahrzeugrand angebracht sind.[^353]
+<sup>2</sup> Stand-, Schluss-, Markierlichter und Kontrollschildbeleuchtung müssen stets leuchten, wenn die Fern-, Abblend- oder Nebellichter eingeschaltet sind. Die Stand-, Schluss- und Markierlichter können auch als Parklichter dienen, wenn sie nicht mehr als 0,40 m vom Fahrzeugrand angebracht sind.[^374]
 
 <sup>3</sup> Bremslichter müssen bei Tag auf wenigstens 100 m und in der Nacht auf wenigstens 300 m deutlich erkennbar sein, ohne zu blenden. Sie müssen bei Betätigung jeder Betriebsbremse aufleuchten. Ebenfalls aufleuchten dürfen sie bei Betätigung der Dauerbremse oder einer ähnlichen Einrichtung. Wenn sie mit den Schlusslichtern vereinigt sind, müssen sie sich durch die Leuchtstärke deutlich von ihnen unterscheiden.
 
 <sup>4</sup> Das zusätzliche Bremslicht muss hinten in der Mitte innen oder aussen am Fahrzeug angebracht sein. Eine Kombination mit andern Lichtern ist nicht zulässig. Ist eine Anbringung in der Mitte aus technischen Gründen nicht möglich, z. B. bei Doppeltüren hinten, so können wahlweise ein um 150 mm seitlich versetztes oder zwei möglichst nahe beieinander liegende zusätzliche Bremslichter angebracht werden.
 
-<sup>5</sup> Die Kontrollschildbeleuchtung muss das hintere Kontrollschild möglichst gleichmässig beleuchten, so dass es nachts bei klarem Wetter aus einer Entfernung von wenigstens 20 m leicht abgelesen werden kann. Es darf kein direktes Licht von hinten sichtbar sein. Die Bestimmung von Artikel 73 Absatz 2 betreffend die symmetrische Anordnung zur Längsachse des Fahrzeugs ist nicht anwendbar.[^354]
+<sup>5</sup> Die Kontrollschildbeleuchtung muss das hintere Kontrollschild möglichst gleichmässig beleuchten, so dass es nachts bei klarem Wetter aus einer Entfernung von wenigstens 20 m leicht abgelesen werden kann. Es darf kein direktes Licht von hinten sichtbar sein. Die Bestimmung von Artikel 73 Absatz 2 betreffend die symmetrische Anordnung zur Längsachse des Fahrzeugs ist nicht anwendbar.[^375]
 
-###### Art. 76 Nebel- und Nebelschlusslichter, Tagfahrlichter und Abbiegescheinwerfer[^355]
+###### Art. 76 Nebel- und Nebelschlusslichter, <br>Tagfahrlichter und Abbiegescheinwerfer[^376]
 
 <sup>1</sup> Nebellichter müssen ein breitstrahlendes, nach oben gut abgegrenztes Licht erzeugen; sie dürfen nur zu den Standlichtern, den Abblendlichtern, den Fernlichtern oder einer Kombination dieser Lichter zugeschaltet werden können. Der obere Rand ihrer Leuchtfläche darf nicht über jenem der Abblendlichter liegen.
 
-<sup>2</sup> Nebelschlusslichter müssen wenigstens 100 mm von den Bremslichtern entfernt angebracht sein. Werden zwei Nebelschlusslichter montiert, muss eines in der linken Hälfte, das andere in der rechten Hälfte der Fahrzeugrückseite symmetrisch zur Längsachse in gleicher Höhe angebracht sein. Ist nur ein Nebelschlusslicht montiert, muss es in der linken Hälfte oder in der Mitte der Fahrzeugrückseite angebracht sein.[^356]
+<sup>2</sup> Nebelschlusslichter müssen wenigstens 100 mm von den Bremslichtern entfernt angebracht sein. Werden zwei Nebelschlusslichter montiert, muss eines in der linken Hälfte, das andere in der rechten Hälfte der Fahrzeugrückseite symmetrisch zur Längsachse in gleicher Höhe angebracht sein. Ist nur ein Nebelschlusslicht montiert, muss es in der linken Hälfte oder in der Mitte der Fahrzeugrückseite angebracht sein.[^377]
 
-<sup>3</sup> Nebelschlusslichter müssen dem UNECE-Reglement Nr. 38 entsprechen.[^357]
+<sup>3</sup> Nebelschlusslichter müssen dem UNECE-Reglement Nr. 148 oder dem UNECE-Reglement Nr. 38 entsprechen.[^378]
 
-<sup>4</sup> Die Anforderungen an die elektrische Schaltung der Nebelschlusslichter richten sich bei Motorwagen nach dem UNECE-Reglement Nr. 48, bei Traktoren nach der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/208 und bei Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014.[^358]
+<sup>4</sup> Die Anforderungen an die elektrische Schaltung der Nebelschlusslichter richten sich bei Motorwagen nach dem UNECE-Reglement Nr. 48, bei Traktoren nach der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/208 und bei Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014.[^379]
 
 <sup>5</sup>
 
-Die Anforderungen an Tagfahrlichter richten sich nach dem UNECE-Reglement Nr. 87. Die Anforderungen an deren Anbau und Schaltung richten sich:
+Die Anforderungen an Tagfahrlichter richten sich nach dem UNECE-Reglement Nr. 148 oder dem UNECE-Reglement Nr. 87. Die Anforderungen an deren Anbau und Schaltung richten sich:[^380]
 
 - a. für einspurige Motorräder: nach dem UNECE-Reglement Nr. 53;
 - b. für Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie für dreirädrige Kleinmotorräder: nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014;
 - c. für Motorwagen, die in den Geltungsbereich der Verordnung (EU) Nr. 167/2013 fallen: nach der Verordnung (EU) 2015/208 oder nach dem UNECE-Reglement Nr. 86;
-- d. für die übrigen Motorwagen: nach dem UNECE-Reglement Nr. 48.[^359]
+- d. für die übrigen Motorwagen: nach dem UNECE-Reglement Nr. 48.[^381]
 
-<sup>5bis</sup> Bei Fahrzeugen des Militärs, der Polizei und des Zolls dürfen die Tagfahrlichter manuell ausschaltbar sein.[^360]
+<sup>5bis</sup> Bei Fahrzeugen des Militärs, der Polizei und des Zolls dürfen die Tagfahrlichter manuell ausschaltbar sein.[^382]
 
-<sup>6</sup> Die Anforderungen an Abbiegescheinwerfer richten sich nach dem UNECE-Reglement Nr. 119, die Anforderungen an den Anbau nach dem UNECE-Reglement Nr. 48.[^361]
+<sup>6</sup> Die Anforderungen an Abbiegescheinwerfer richten sich nach dem UNECE-Reglement Nr. 149 oder dem UNECE-Reglement Nr. 119, die Anforderungen an den Anbau nach dem UNECE-Reglement Nr. 48.[^383]
 
 ###### Art. 77 Rückfahrlichter und Rückstrahler
 
-<sup>1</sup> Rückfahrlichter dürfen nicht blenden und nur die nähere Umgebung hinter dem Fahrzeug beleuchten. Haben sie gerichtetes Licht, so muss die Mitte des Strahlenbündels in höchstens 15 m Entfernung auf die Fahrbahn auftreffen. Zusätzliche Rückfahrlichter nach Artikel 110 Absatz 2 Buchstabe f und Artikel 193 Absatz 1 Buchstabe q dürfen auch die nähere Umgebung neben dem Fahrzeug beleuchten. Die Rückfahrlichter müssen bei Vorwärtsfahrt und beim Ausschalten der Zündung erlöschen oder, wenn das Fahrzeug keine elektrische Zündung hat, beim Ausschalten des Hauptkontaktes oder der Fern- und Abblendlichter.[^362]
+<sup>1</sup> Rückfahrlichter dürfen nicht blenden und nur die nähere Umgebung hinter dem Fahrzeug beleuchten. Haben sie gerichtetes Licht, so muss die Mitte des Strahlenbündels in höchstens 15 m Entfernung auf die Fahrbahn auftreffen. Zusätzliche Rückfahrlichter nach Artikel 110 Absatz 2 Buchstabe f und Artikel 193 Absatz 1 Buchstabe q dürfen auch die nähere Umgebung neben dem Fahrzeug beleuchten. Die Rückfahrlichter müssen bei Vorwärtsfahrt und beim Ausschalten der Zündung erlöschen oder, wenn das Fahrzeug keine elektrische Zündung hat, beim Ausschalten des Hauptkontaktes oder der Fern- und Abblendlichter.[^384]
 
-<sup>2</sup> Rückstrahler müssen dem UNECE-Reglement Nr. 3 entsprechen.[^363]
+<sup>2</sup> Rückstrahler müssen dem UNECE-Reglement Nr. 150 oder dem UNECE-Reglement Nr. 3 entsprechen.[^385]
 
 <sup>3</sup> Sie sind so anzubringen, dass sie das Licht am stärksten waagrecht und in der Fahrzeuglängsachse, bei seitlichen Rückstrahlern senkrecht zu dieser Achse zurückwerfen und sie im Scheine eines Motorfahrzeug-Fernlichtes auf eine Entfernung von mindestens 150 m auffallen.
 
-###### Art. 78 Warnblinklichter, Blaulichter, gelbe Gefahrenlichter und weitere Beleuchtungseinrichtungen[^364]
+###### Art. 78 Warnblinklichter, Blaulichter, gelbe Gefahrenlichter und weitere Beleuchtungseinrichtungen[^386]
 
 <sup>1</sup> Als Warnblinklichter zur Kennzeichnung des Fahrzeugs können die Richtungsblinker oder die Bremslichter so geschaltet werden, dass sie zusammen aufleuchten und erlöschen. Zum Einschalten ist ein separater Schalter erforderlich. Die Blinkfrequenz muss 90 ± 30 pro Minute betragen. Eine Kontrolllampe muss dem Fahrzeugführer oder der -führerin anzeigen, wenn die Warnblinkanlage eingeschaltet ist.
 
-<sup>2</sup> Als Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten Heckladen oder geöffneten Hecktüren gelten daran fest angebrachte Blinklichter. Sie müssen gelbes Blinklicht mit einer Blinkfrequenz von 90 ± 30 pro Minute ausstrahlen. Sie können zu den Warnblinklichtern nach Absatz 1 zugeschaltet werden. Anhang 10 Ziffern 21, 312 und 322 ist nicht anwendbar.[^365]
+<sup>2</sup> Als Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten Heckladen oder geöffneten Hecktüren gelten daran fest angebrachte Blinklichter. Sie müssen gelbes Blinklicht mit einer Blinkfrequenz von 90 ± 30 pro Minute ausstrahlen. Sie können zu den Warnblinklichtern nach Absatz 1 zugeschaltet werden. Anhang 10 Ziffern 21, 312 und 322 ist nicht anwendbar.[^387]
 
-<sup>3</sup> Die Anforderungen an Blaulichter und gelbe Gefahrenlichter richten sich nach dem UNECE-Reglement Nr. 65. Blaulichter müssen, unter Vorbehalt von Artikel 110 Absatz 3 Buchstabe a Ziffern 2–4 sowie von Artikel 141 Absatz 2 Buchstabe a, rundum blinken. Gelbe Gefahrenlichter müssen entsprechend der Art der Gefahr, die vom betreffenden Fahrzeug ausgeht, vorwärts, rückwärts oder nach der Seite blinken. Das Leuchten der Blaulichter und der gelben Gefahrenlichter muss dem Fahrzeugführer oder der Fahrzeugführerin durch eine Kontrolleinrichtung angezeigt werden.[^366]
+<sup>3</sup> Die Anforderungen an Blaulichter und gelbe Gefahrenlichter richten sich nach dem UNECE-Reglement Nr. 65. Blaulichter müssen, unter Vorbehalt von Artikel 110 Absatz 3 Buchstabe a Ziffern 2–4 sowie von Artikel 141 Absatz 2 Buchstabe a, rundum blinken. Gelbe Gefahrenlichter müssen entsprechend der Art der Gefahr, die vom betreffenden Fahrzeug ausgeht, vorwärts, rückwärts oder nach der Seite blinken. Das Leuchten der Blaulichter und der gelben Gefahrenlichter muss dem Fahrzeugführer oder der Fahrzeugführerin durch eine Kontrolleinrichtung angezeigt werden.[^388]
 
 <sup>4</sup>
 
@@ -1467,7 +1498,7 @@ Das Notfallkennzeichen für Ärztefahrzeuge wird auf dem Fahrzeugdach befestigt.
 - a. ein keilförmiges Gehäuse aus gelbem, durchscheinendem Kunststoff (Grundfläche ca. 0,26 m × 0,18 m, Höhe ca. 0,13 m), das als Symbol auf allen vier Seiten ein schwarzes Kreuz auf weissem Feld und auf der Vorder- und Rückseite in schwarzer Farbe die Aufschrift «Arzt/Notfall» oder «Ärztin/Notfall» trägt;
 - b. ein höchstens 0,20 m hohes, nach vorne und nach hinten wirkendes Kennzeichen mit der in schwarzer Farbe auf gelbem Grund versehenen Aufschrift «Arzt/Notfalleinsatz» oder «Ärztin/Notfalleinsatz».
 
-<sup>5</sup> Arbeitslichter dürfen nicht blenden und nur das Fahrzeug und seine unmittelbare Umgebung beleuchten. Ihr Leuchten muss durch eine Kontrolllampe angezeigt werden, wenn es für den Fahrzeugführer oder die -führerin nicht leicht sichtbar ist.
+<sup>5</sup> Arbeitslichter dürfen nicht blenden und nur das Fahrzeug und den für die Arbeit erforderlichen Bereich der Umgebung beleuchten. Ihr Leuchten muss durch eine <br>Kontrolllampe angezeigt werden, wenn es für den Fahrzeugführer oder die -führerin nicht leicht sichtbar ist.[^389]
 
 ###### Art. 79 Richtungsblinker
 
@@ -1481,17 +1512,17 @@ Das Notfallkennzeichen für Ärztefahrzeuge wird auf dem Fahrzeugdach befestigt.
 
 ### 10. Kapitel: Weitere Anforderungen und Zusatzausrüstungen
 
-###### Art. 80 Elektrische Anlage, elektromagnetische Verträglichkeit und Funkanlagen[^367]
+###### Art. 80 Elektrische Anlage, elektromagnetische Verträglichkeit und Funkanlagen[^390]
 
 <sup>1</sup> Elektrische Leitungen müssen den auftretenden Stromstärken genügen, isoliert, gegen Reibung und Entflammung möglichst geschützt und nötigenfalls mit Sicherungen versehen sein.
 
 <sup>2</sup> Die Batterien sind so anzubringen oder zu schützen, dass keine Flüssigkeit auslaufen kann und kein Kurzschluss oder Brand zu befürchten ist.
 
-<sup>3</sup> Die elektrische Anlage, auch zusätzliche Motoren, darf den Radio- und Fernsehempfang sowie Fernmeldeanlagen nicht stören. Die Anforderungen an die elektromagnetische Verträglichkeit richten sich nach Anhang 12.[^368]
+<sup>3</sup> Die elektrische Anlage, auch zusätzliche Motoren, darf den Radio- und Fernsehempfang sowie Fernmeldeanlagen nicht stören. Die Anforderungen an die elektromagnetische Verträglichkeit richten sich nach Anhang 12.[^391]
 
-<sup>4</sup> Für Fahrzeugeinrichtungen, die Funkanwendungen nutzen, bleiben die Bestimmungen der Verordnung vom 25. November 2015[^369] über Fernmeldeanlagen vorbehalten; zuständige Behörde ist das BAKOM.[^370]
+<sup>4</sup> Für Fahrzeugeinrichtungen, die Funkanwendungen nutzen, bleiben die Bestimmungen der Verordnung vom 25. November 2015[^392] über Fernmeldeanlagen vorbehalten; zuständige Behörde ist das BAKOM.[^393]
 
-###### Art. 81[^371] Scheibenwischer, Scheibenwaschanlage, Defroster und Ventilation
+###### Art. 81[^394] Scheibenwischer, Scheibenwaschanlage, Defroster und Ventilation
 
 <sup>1</sup> Windschutzscheiben, über die der Führer oder die Führerin nicht leicht hinwegsehen kann, müssen mit kräftigen Scheibenwischern, die ein ausreichendes Sichtfeld bestreichen, und mit einer Scheibenwaschanlage versehen sein.
 
@@ -1503,13 +1534,13 @@ Das Notfallkennzeichen für Ärztefahrzeuge wird auf dem Fahrzeugdach befestigt.
 
 <sup>1</sup> Motorfahrzeuge müssen mit mindestens einer akustischen Warnvorrichtung ausgerüstet sein. Zulässig sind nur Vorrichtungen, die einen ununterbrochenen, gleichbleibenden Ton oder Akkord erzeugen. Die Prüfbedingungen und Lautstärken richten sich nach Anhang 11.
 
-<sup>1bis</sup> Fahrzeuge mit elektrischem Antrieb dürfen mit einem akustischen Fahrzeug-Warnsystem zur Sicherstellung der Hörbarkeit ausgerüstet sein, das dem Stand der Technik entspricht, wie er insbesondere in der Verordnung (EU) Nr. 540/2014 beschrieben ist. Solche akustischen Fahrzeug-Warnsysteme unterstehen nicht der Typengenehmigung.[^372]
+<sup>1bis</sup> Bei Hybridelektro- und Elektrofahrzeugen der Klassen M und N richtet sich die Ausrüstung mit einem akustischen Fahrzeug-Warnsystemen nach der Verordnung (EU) Nr. 540/2014. Andere Hybridelektro- und Elektrofahrzeuge dürfen mit einem akustischen Fahrzeug-Warnsystem zur Sicherstellung der Hörbarkeit ausgerüstet sein, das dem Stand der Technik entspricht, wie er insbesondere in der Verordnung (EU) Nr. 540/2014 beschrieben ist.[^395]
 
-<sup>1ter</sup> Abfallsammelfahrzeuge, die der EN 1501 entsprechen, dürfen mit einer Vorrichtung zur akustischen Warnung vor dem Rückwärtsfahren nach Ziffer 7.1.2.1 dieser Norm ausgerüstet sein. Andere Fahrzeuge mit einem Gesamtgewicht über 3,50 t dürfen mit einer Vorrichtung zur akustischen Warnung vor dem Rückwärtsfahren ausgerüstet sein, wenn diese Vorrichtung der EN 7731 entspricht und sich vom Fahrerplatz aus abschalten lässt.[^373]
+<sup>1ter</sup> Abfallsammelfahrzeuge, die der EN 1501 entsprechen, dürfen mit einer Vorrichtung zur akustischen Warnung vor dem Rückwärtsfahren nach dieser Norm ausgerüstet sein. Andere Fahrzeuge mit einem Gesamtgewicht über 3,50 t dürfen mit einer Vorrichtung zur akustischen Warnung vor dem Rückwärtsfahren ausgerüstet sein, wenn diese Vorrichtung der EN 7731 entspricht und sich vom Fahrerplatz aus abschalten lässt.[^396]
 
 <sup>2</sup> Motorfahrzeuge mit Blaulicht sind mit einem wechseltönigen Zweiklanghorn zu versehen; Fahrzeuge im Linienverkehr auf Bergpoststrassen dürfen ein wechseltöniges Dreiklanghorn aufweisen. Die Prüfbedingungen und Lautstärken richten sich nach Anhang 11.
 
-<sup>3</sup> Von den Gemeinden bezeichnete Motorfahrzeuge des Zivilschutzes, der Polizei und anderer gemeindeeigener Dienste sowie Militärfahrzeuge dürfen mit einer Zivilschutzalarmanlage ausgerüstet sein. Diese Alarmanlage untersteht nicht der Typengenehmigung.[^374]
+<sup>3</sup> Von den Gemeinden bezeichnete Motorfahrzeuge des Zivilschutzes, der Polizei und anderer gemeindeeigener Dienste sowie Militärfahrzeuge dürfen mit einer Zivilschutzalarmanlage ausgerüstet sein. Diese Alarmanlage untersteht nicht der Typengenehmigung.[^397]
 
 <sup>4</sup> Nicht vorgesehene Tonerzeuger, besonders Sirenen und andere gellende Warnvorrichtungen, Phantasiesignale wie Glocken, Klingeln und Tierstimmen sowie Auspuffhörner sind verboten.
 
@@ -1519,14 +1550,14 @@ Aussenlautsprecher sind nur in den folgenden Fällen mit Bewilligung der zustän
 
 - a. für Fahrzeuge nach Absatz 3;
 - b. für Fahrzeuge im Linienverkehr;
-- c.[^375] für Fahrzeuge der Polizei, des Zolls und der Feuerwehr;
+- c.[^398] für Fahrzeuge der Polizei, des Zolls und der Feuerwehr;
 - d. für Militärfahrzeuge;
 - e. für Fahrzeuge, die infolge Sonderschutzmassnahmen (Panzerung) Seitenscheiben aufweisen, die nicht oder nur zum Teil geöffnet werden können;
 - f. für Fahrzeuge, die während besonderen Veranstaltungen zum Einsatz kommen.
 
 ###### Art. 83 Allgemeine Anforderungen an Fahrzeugalarmsysteme
 
-<sup>1</sup> Fahrzeugalarmsysteme (FAS) sind fest eingebaute Einrichtungen, die Schutz vor Einwirkungen am oder im Fahrzeug bieten und der widerrechtlichen Verwendung eines damit ausgerüsteten Fahrzeuges entgegenwirken sollen. Sind sie nicht nach der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 97 oder Nr. 116 genehmigt, so müssen sie den Artikeln 83–88 entsprechen.[^376]
+<sup>1</sup> Fahrzeugalarmsysteme (FAS) sind fest eingebaute Einrichtungen, die Schutz vor Einwirkungen am oder im Fahrzeug bieten und der widerrechtlichen Verwendung eines damit ausgerüsteten Fahrzeuges entgegenwirken sollen. Sind sie nicht nach der Verordnung (EU) 2019/2144 oder dem UNECE-Reglement Nr. 97 oder Nr. 116 genehmigt, so müssen sie den Artikeln 83–88 entsprechen.[^399]
 
 <sup>2</sup> Ein FAS muss mindestens das Öffnen einer Fahrzeugtüre, der Motorhaube oder des Deckels des Kofferraumes feststellen und ein akustisches Warnsignal auslösen können.
 
@@ -1552,7 +1583,7 @@ Das FAS muss so gebaut und im Fahrzeug installiert sein, dass die Wahrscheinlich
 
 <sup>2</sup> Die im Innenraum angebrachten Vorrichtungen müssen über eine Ein- und Ausschaltverzögerung verfügen. Die Verzögerungen müssen zwischen 15 Sekunden und 45 Sekunden beim Einschalten des Systems und zwischen 5 Sekunden und 15 Sekunden beim Ausschalten des Systems betragen. Beide Verzögerungen dürfen innerhalb des vorgeschriebenen Bereiches einstellbar sein.
 
-<sup>3</sup> Verfügt das FAS über eine Fernbedienung, so muss diese dem aktuellen Stand der Technik entsprechen, wie er insbesondere in den Normen des ETSI festgelegt ist. Für Funkteile von FAS oder anderen Systemen gilt Artikel 80 Absatz 4.[^377]
+<sup>3</sup> Verfügt das FAS über eine Fernbedienung, so muss diese dem aktuellen Stand der Technik entsprechen, wie er insbesondere in den Normen des ETSI festgelegt ist. Für Funkteile von FAS oder anderen Systemen gilt Artikel 80 Absatz 4.[^400]
 
 <sup>4</sup> Die Stromversorgung des FAS kann über die Fahrzeugbatterie erfolgen. Besteht eine andere Stromversorgung, so muss diese aufladbar sein und darf nur an das FAS Strom abgeben.
 
@@ -1568,7 +1599,7 @@ Das FAS muss so gebaut und im Fahrzeug installiert sein, dass die Wahrscheinlich
 
 <sup>4</sup> Das optische Warnsignal darf über die Richtungsblinker und/oder über die Innenbeleuchtung des Fahrzeugs (einschliesslich aller Lichter des selben Stromkreises) geschaltet sein. Es muss mindestens 25 Sekunden und höchstens 5 Minuten dauern. Wird die Anlage entschärft, so muss gleichzeitig das optische Signal unterbrochen werden. Ist das FAS mit einer akustischen Warnvorrichtung und einem optischen Warnsignal ausgerüstet, so dürfen die optischen Signale alternierend zu den akustischen Signalen abgegeben werden.
 
-<sup>5</sup> Das FAS darf mit einem durch Funk betätigten Warnsignal ausgerüstet sein. Für die Funkteile gilt Artikel 80 Absatz 4.[^378]
+<sup>5</sup> Das FAS darf mit einem durch Funk betätigten Warnsignal ausgerüstet sein. Für die Funkteile gilt Artikel 80 Absatz 4.[^401]
 
 ###### Art. 87 Wegfahrsperre
 
@@ -1596,19 +1627,19 @@ Das FAS muss so gebaut und im Fahrzeug installiert sein, dass die Wahrscheinlich
 
 <sup>2</sup> Arbeitsgeräte, hintere Lastenträger und dergleichen dürfen die Kontrollschilder nicht verdecken. Die Kontrollschilder können jedoch unter Einhaltung von Artikel 45 Absatz 2 an anderer Stelle montiert werden. Für das hintere Kontrollschild muss in jedem Fall eine Kontrollschildbeleuchtung vorhanden sein.
 
-###### Art. 90 Winkkelle, Pannendreieck, Unterlegkeil[^379]
+###### Art. 90 Winkkelle, Pannendreieck, Unterlegkeil[^402]
 
 <sup>1</sup> Die Winkkelle (Art. 28 Abs. 4 VRV) muss nach Anhang 4 ausgestaltet sein.
 
-<sup>2</sup> Auf Motorfahrzeugen mit mehr als 1,00 m Breite, ausgenommen Motorräder, Motorräder mit Seitenwagen, Motorhandwagen und Raupenfahrzeuge, sowie auf Anhängern an Motoreinachsern muss ein nach dem UNECE-Reglement Nr. 27 geprüftes und gekennzeichnetes Pannendreieck vorhanden sein.[^380]
+<sup>2</sup> Auf Motorfahrzeugen mit mehr als 1,00 m Breite, ausgenommen Motorräder, Motorräder mit Seitenwagen, Motorhandwagen und Raupenfahrzeuge, sowie auf Anhängern an Motoreinachsern muss ein nach dem UNECE-Reglement Nr. 150 oder dem UNECE-Reglement Nr. 27 geprüftes und gekennzeichnetes Pannendreieck vorhanden sein.[^403]
 
-<sup>3</sup> Unterlegkeile müssen aus festem Material bestehen, die Unterseite muss gleitsicher sein und darf keine Strassenschäden verursachen. Sie müssen hinsichtlich des Festhaltens des Fahrzeuges in Steigungen und Gefällen die gleichen Anforderungen erfüllen, wie sie für die Feststellbremse des betreffenden Fahrzeuges gelten.[^381]
+<sup>3</sup> Unterlegkeile müssen aus festem Material bestehen, die Unterseite muss gleitsicher sein und darf keine Strassenschäden verursachen. Sie müssen hinsichtlich des Festhaltens des Fahrzeuges in Steigungen und Gefällen die gleichen Anforderungen erfüllen, wie sie für die Feststellbremse des betreffenden Fahrzeuges gelten.[^404]
 
 ###### Art. 91 Verbindungseinrichtungen
 
 <sup>1</sup> «Verbindungseinrichtungen» sind Anhängerkupplungen an Zugfahrzeugen, Anhängevorrichtungen an Anhängern und Sattelkupplungen.
 
-<sup>2</sup> Verbindungseinrichtungen müssen dem Stand der Technik entsprechen, wie er insbesondere im UNECE-Reglement Nr. 55, im UNECE-Reglement Nr. 147, in der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 44/2014 oder in der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/208 beschrieben ist.[^382]
+<sup>2</sup> Verbindungseinrichtungen müssen dem Stand der Technik entsprechen, wie er insbesondere im UNECE-Reglement Nr. 55, im UNECE-Reglement Nr. 147, in der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 44/2014 oder in der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/208 beschrieben ist.[^405]
 
 <sup>3</sup>
 
@@ -1631,9 +1662,9 @@ Verbindungseinrichtungen müssen auch in eingebautem Zustand dauerhaft und deutl
 
 ### 11. Kapitel: Besondere Bestimmungen
 
-###### Art. 92 Fahrzeuge für behinderte Personen[^383]
+###### Art. 92 Fahrzeuge für behinderte Personen[^406]
 
-<sup>1</sup> Um Fahrzeuge von behinderten Personen und Fahrzeuge, die regelmässig zur Beförderung von behinderten Personen verwendet werden, der jeweiligen Behinderung anzupassen, kann von den Ausrüstungsvorschriften abgewichen werden, soweit es die Betriebssicherheit gestattet. Dies betrifft namentlich die Bedienungsvorrichtungen und den Einbau von Einstiegshilfen.[^384]
+<sup>1</sup> Um Fahrzeuge von behinderten Personen und Fahrzeuge, die regelmässig zur Beförderung von behinderten Personen verwendet werden, der jeweiligen Behinderung anzupassen, kann von den Ausrüstungsvorschriften abgewichen werden, soweit es die Betriebssicherheit gestattet. Dies betrifft namentlich die Bedienungsvorrichtungen und den Einbau von Einstiegshilfen.[^407]
 
 <sup>2</sup> Fahrzeuge von gehbehinderten oder gehörlosen Fahrzeugführern oder -führerinnen dürfen vorn und hinten mit dem entsprechenden Kennzeichen nach Anhang 4 versehen sein. Dieses muss verdeckt oder entfernt werden, wenn das Fahrzeug von einem Führer oder einer Führerin gelenkt wird, der oder die nicht gehbehindert oder nicht gehörlos ist.
 
@@ -1641,7 +1672,7 @@ Verbindungseinrichtungen müssen auch in eingebautem Zustand dauerhaft und deutl
 
 <sup>1</sup> Bei Fahrzeugen für den regelmässigen Transport von Tieren müssen alle Teile, mit denen Tiere in Kontakt kommen, aus gesundheitsunschädlichem Material bestehen und so beschaffen sein, dass die Verletzungsgefahr gering ist. Die Böden müssen dicht und gleitsicher sein. Trennwände, Gatter oder Stützvorrichtungen müssen verhindern, dass Tiere ausgleiten. Türen, Fenster und Luken müssen während der Fahrt sicher fixiert werden können. Eine genügende Frischluftzufuhr sowie Schutz vor schädlicher Witterung und den Abgasen des Motorfahrzeuges müssen gewährleistet sein.
 
-<sup>2</sup> Fahrzeuge für den Transport von Grossvieh müssen mit mindestens 1,50 m hohen und solche für den Transport von Kleinvieh mit mindestens 0,60 m hohen Fahrzeugwänden versehen sein. Für den Transport von Pferden genügt eine Türhöhe am Heck von 1,20 m. Anbindevorrichtungen, Netze und Überdachungen müssen verhindern, dass die Tiere den Kopf über die Wagenwand heben können.[^385]
+<sup>2</sup> Fahrzeuge für den Transport von Grossvieh müssen mit mindestens 1,50 m hohen und solche für den Transport von Kleinvieh mit mindestens 0,60 m hohen Fahrzeugwänden versehen sein. Für den Transport von Pferden genügt eine Türhöhe am Heck von 1,20 m. Anbindevorrichtungen, Netze und Überdachungen müssen verhindern, dass die Tiere den Kopf über die Wagenwand heben können.[^408]
 
 <sup>3</sup> Vorbehalten bleiben die Bestimmungen von Artikel 74 VRV sowie der TSchV.
 
@@ -1658,28 +1689,32 @@ Verbindungseinrichtungen müssen auch in eingebautem Zustand dauerhaft und deutl
 | a. Motorwagen, ausgenommen Gesellschaftswagen | 12,00 |
 | b. Gesellschaftswagen mit zwei Achsen | 13,50 |
 | c. Gesellschaftswagen mit mehr als zwei Achsen | 15,00 |
-| d. Gelenkbusse | 18,75.[^386] |
+| d. Gelenkbusse | 18,75.[^409] |
 
-<sup>1bis</sup> Für abnehmbare Zubehörteile wie Skiboxen an den Gelenkbussen und den anderen Gesellschaftswagen gilt Artikel 65 Absatz 2 VRV.[^387]
+<sup>1bis</sup> Für abnehmbare Zubehörteile wie Skiboxen an den Gelenkbussen und den anderen Gesellschaftswagen gilt Artikel 65 Absatz 2 VRV.[^410]
 
 <sup>1ter</sup>
 
-Die folgenden schweren Motorwagen dürfen die Länge nach Absatz 1 Buchstabe a überschreiten, sofern die Kreisfahrtbedingungen nach Artikel 40 Absatz 1 und das Ausschwenkmass nach Artikel 40 Absatz 3 eingehalten werden und der Ladebereich hinter der Kabine höchstens 10,5 m lang ist:
+Die folgenden schweren Motorwagen dürfen die Länge nach Absatz 1 Buchstabe a überschreiten, sofern die Kreisfahrtbedingungen nach Artikel 40 Absatz 1 und die Anforderungen betreffend das Ausschwenkmass nach Artikel 40 Absatz 3 eingehalten werden und der Ladebereich hinter der Kabine höchstens 10,5 m lang ist:[^411]
 
-- a. Motorwagen mit einer verlängerten aerodynamischen Führerkabine, die Anhang I Anlage 5 der Verordnung (EU) Nr. 1230/2012 entspricht;
-- b. Motorwagen mit Wasserstoffbehältern oder Batterien für den Antrieb des Fahrzeugs, sofern nur der durch die Energiespeicher verursachte Ladeflächenverlust kompensiert wird und kein grösseres Ladevermögen entsteht.[^388]
+- a.[^412] Motorwagen mit einer verlängerten aerodynamischen Führerkabine, die der Verordnung (EU) 2019/2144 entspricht;
+- b. Motorwagen mit Wasserstoffbehältern oder Batterien für den Antrieb des Fahrzeugs, sofern nur der durch die Energiespeicher verursachte Ladeflächenverlust kompensiert wird und kein grösseres Ladevermögen entsteht.[^413]
+
+<sup>1quater</sup> Nach vorne dürfen Fahrzeugteile oder Arbeitsgeräte höchstens 4,00 m vor die Mitte der Lenkvorrichtung reichen.[^414]
+
+<sup>1quinquies</sup> Nach vorne dürfen vorübergehend angebrachte Zusatzgeräte, die für Unterhaltsarbeiten im öffentlichen Raum, für land- und forstwirtschaftliche Arbeiten oder für Arbeitsmotorwagen erforderlich sind, höchstens 5,00 m vor die Mitte der Lenkvorrichtung reichen. Die zulässige Achslast (Art. 95 Abs. 2), die Tragkraft der Achsen (Art. 41 Abs. 2) und die Tragfähigkeit der Reifen (Art. 58 Abs. 1) dürfen nicht überschritten werden.[^415]
 
 <sup>2</sup> Die Breite von Motorwagen darf höchstens betragen:
 
 |  | Meter |
 |---|---|
 | a. klimatisierte Fahrzeuge | 2,60 |
-| b. übrige Motorwagen | 2,55.[^389] |
+| b. übrige Motorwagen | 2,55.[^416] |
 | <sup>3</sup> Die Höhe der Motorwagen darf höchstens betragen: | 4,00 |
 
 ###### Art. 95 Gewichte, Achslasten
 
-<sup>1</sup> Das Gesamtgewicht darf, vorbehältlich der Gewichte im internationalen Verkehr, höchstens betragen:[^390]
+<sup>1</sup> Das Gesamtgewicht darf, vorbehältlich der Gewichte im internationalen Verkehr, höchstens betragen:[^417]
 
 |  | Tonnen |
 |---|---|
@@ -1687,36 +1722,35 @@ Die folgenden schweren Motorwagen dürfen die Länge nach Absatz 1 Buchstabe a �
 | b. Kleinbusse | 3,50 |
 | c. Lieferwagen | 3,50 |
 | d. Motorwagen mit zwei Achsen | 18,00 |
-| [tab] |  |
-| d<sup>bis</sup>.[^391] zweiachsige Gesellschaftswagen | 19,50 |
+| d<sup>bis</sup>.[^418] zweiachsige Gesellschaftswagen | 19,50 |
 | e. Motorwagen mit drei Achsen | 25,00 |
-| [tab]f.[^392] Motorwagen mit drei Achsen (ausgenommen dreiachsige Gelenkbusse), bei denen die Antriebsachse mit Doppelbereifung und einer Federung nach Artikel 57 Absatz 1 ausgerüstet ist <br>oder beide hinteren Antriebsachsen mit Doppelbereifung ausgerüstet sind und die Achslast von 9,50 t je Achse nicht überschritten wird | 26,00 |
-| [tab]g.[^393] Motorwagen mit vier Achsen | 32,00 |
-| [tab]h.[^394] Motorwagen mit mehr als vier Achsen und Raupenfahrzeuge | 40,00 |
-| [tab]i.[^395] Motorwagen mit mehr als vier Achsen im unbegleiteten kombinierten Verkehr | 44,00 |
-| [tab]j.[^396] dreiachsige Gelenkbusse | 28,00 |
-| [tab]k.[^397] … |  |
+| [tab]f.[^419] Motorwagen mit drei Achsen (ausgenommen dreiachsige Gelenkbusse), bei denen die Antriebsachse mit Doppelbereifung und einer Federung nach Artikel 57 Absatz 1 ausgerüstet ist <br>oder beide hinteren Antriebsachsen mit Doppelbereifung ausgerüstet sind und die Achslast von 9,50 t je Achse nicht überschritten wird | 26,00 |
+| [tab]g.[^420] Motorwagen mit vier Achsen | 32,00 |
+| [tab]h.[^421] Motorwagen mit mehr als vier Achsen und Raupenfahrzeuge | 40,00 |
+| [tab]i.[^422] Motorwagen mit mehr als vier Achsen im unbegleiteten kombinierten Verkehr | 44,00 |
+| [tab]j.[^423] dreiachsige Gelenkbusse | 28,00 |
+| [tab]k.[^424] … |  |
 
-<sup>1bis</sup> Das Gesamtgewicht von Fahrzeugen nach Absatz 1 Buchstaben d, e–g und j mit alternativem Antrieb darf um das für die alternative Antriebstechnik erforderliche Mehrgewicht, höchstens jedoch 1 t und bei Fahrzeugen mit emissionsfreiem Antrieb höchstens 2 t, höher sein.[^398]
+<sup>1bis</sup> Das Gesamtgewicht von Fahrzeugen nach Absatz 1 Buchstaben d, e–g und j mit alternativem Antrieb darf um das für die alternative Antriebstechnik erforderliche Mehrgewicht, höchstens jedoch 1 t und bei Fahrzeugen mit emissionsfreiem Antrieb höchstens 2 t, höher sein.[^425]
 
-<sup>1ter</sup> Das Gesamtgewicht von Fahrzeugen nach Absatz 1 Buchstaben h und i mit alternativem Antrieb darf um das für die alternative Antriebstechnik erforderliche Mehrgewicht, höchstens jedoch 1 t und bei Fahrzeugen mit emissionsfreiem Antrieb höchstens 2 t, höher sein als die in Absatz 1 und in Artikel 9 Absatz 1 SVG genannten Werte.[^399]
+<sup>1ter</sup> Das Gesamtgewicht von Fahrzeugen nach Absatz 1 Buchstaben h und i mit alternativem Antrieb darf um das für die alternative Antriebstechnik erforderliche Mehrgewicht, höchstens jedoch 1 t und bei Fahrzeugen mit emissionsfreiem Antrieb höchstens 2 t, höher sein als die in Absatz 1 und in Artikel 9 Absatz 1 SVG genannten Werte.[^426]
 
-<sup>2</sup> Die Achslasten dürfen, ohne Berücksichtigung einer Anfahrhilfe nach Artikel 57 Absatz 2, höchstens betragen für:[^400]
+<sup>2</sup> Die Achslasten dürfen, ohne Berücksichtigung einer Anfahrhilfe nach Artikel 57 Absatz 2, höchstens betragen für:[^427]
 
 |  | Tonnen |
 |---|---|
-| a.[^401] nicht angetriebene Einzelachsen | 10,00 |
-| b.[^402] angetriebene Einzelachsen bei: |  |
+| a.[^428] nicht angetriebene Einzelachsen | 10,00 |
+| b.[^429] angetriebene Einzelachsen bei: |  |
 | 1. land- und forstwirtschaftlichen Erntemaschinen mit Breitreifen (Art. 60 Abs. 6) | 14,00 |
 | 2. Arbeitskarren mit Breitreifen (Art. 60 Abs. 6) | 14,00 |
 | 3. den übrigen Motorwagen | 11,50 |
 | c. Doppelachsen mit einem Achsabstand von weniger als 1,00 m | 11,50 |
 | d. Doppelachsen mit einem Achsabstand von 1,00 m bis weniger als 1,30 m | 16,00 |
 | e. Doppelachsen mit einem Achsabstand von 1,30 m bis weniger als 1,80 m | 18,00 |
-| [tab]f.[^403] Doppelachsen mit einem Achsabstand von 1,30 m bis weniger als 1,80 m, bei denen die Antriebsachse mit Doppelbereifung und einer Federung nach Artikel 57 Absatz 1 ausgerüstet ist oder jede Antriebsachse mit Doppelbereifung ausgerüstet ist und die Achslast von 9,50 t je Achse nicht überschritten wird | 19,00 |
-| [tab]g.[^404] Dreifachachsen mit Achsabständen bis zu 1,30 m | 21,00 |
-| [tab]h.[^405] Dreifachachsen mit Achsabständen von über 1,30 m bis zu 1,40 m | 24,00 |
-| [tab]i.[^406] Dreifachachsen mit einem Achsabstand von über 1,40 m | 27,00 |
+| [tab]f.[^430] Doppelachsen mit einem Achsabstand von 1,30 m bis weniger als 1,80 m, bei denen die Antriebsachse mit Doppelbereifung und einer Federung nach Artikel 57 Absatz 1 ausgerüstet ist oder jede Antriebsachse mit Doppelbereifung ausgerüstet ist und die Achslast von 9,50 t je Achse nicht überschritten wird | 19,00 |
+| [tab]g.[^431] Dreifachachsen mit Achsabständen bis zu 1,30 m | 21,00 |
+| [tab]h.[^432] Dreifachachsen mit Achsabständen von über 1,30 m bis zu 1,40 m | 24,00 |
+| [tab]i.[^433] Dreifachachsen mit einem Achsabstand von über 1,40 m | 27,00 |
 
 ###### Art. 96 Kontrollschild
 
@@ -1724,61 +1758,61 @@ Motorwagen müssen vorn und hinten das für diese Stellen bestimmte Kontrollschi
 
 ### 2. Kapitel: Antrieb, Abgase und Kraftübertragung
 
-###### Art. 97 Anlasser, Motorleistung, Treibstoffverbrauch[^407]
+###### Art. 97 Anlasser, Motorleistung, Treibstoffverbrauch[^434]
 
 <sup>1</sup> Der Antriebsmotor muss vom Führersitz aus in Gang gesetzt werden können.
 
 <sup>2</sup>
 
-Die Motorleistung (Art. 46 Abs. 1 und 3) desAntriebsmotors muss je Tonne des Gesamtgewichtes mindestens betragen:[^408]
+Die Motorleistung (Art. 46 Abs. 1 und 3) desAntriebsmotors muss je Tonne des Gesamtgewichtes mindestens betragen:[^435]
 
-- a.[^409] 5,0 kW bei Motorwagen und Fahrzeugkombinationen;
-- b.[^410] 4,4 kW bei Arbeitsmaschinen;
-- c.[^411] 2,2 kW bei Traktorzügen.
+- a.[^436] 5,0 kW bei Motorwagen und Fahrzeugkombinationen;
+- b.[^437] 4,4 kW bei Arbeitsmaschinen;
+- c.[^438] 2,2 kW bei Traktorzügen.
 
 <sup>3</sup> Eine Steigerung der Motorleistung um mehr als 20 Prozent darf nur vom Fahrzeughersteller oder von der -herstellerin vorgenommen werden oder wenn er oder sie erklärt, dass sich das Fahrzeug dafür eignet.
 
-<sup>4</sup> Bei Fahrzeugen der Klassen M und N sowie bei Motorrädern, Leicht- Klein- und dreirädrigen Motorfahrzeugen sind anlässlich des Typengenehmigungsverfahrens der Treibstoff- oder Energieverbrauch und die CO<sub>2</sub>-Emissionen festzustellen. Davon ausgenommen sind Fahrzeuge der Klasse M<sub>1</sub> mit besonderer Zweckbestimmung nach der Verordnung (EU) 2018/858.[^412]
+<sup>4</sup> Bei Fahrzeugen der Klassen M und N sowie bei Motorrädern, Leicht- Klein- und dreirädrigen Motorfahrzeugen sind anlässlich des Typengenehmigungsverfahrens der Treibstoff- oder Energieverbrauch und die CO<sub>2</sub>-Emissionen festzustellen. Davon ausgenommen sind Fahrzeuge der Klasse M<sub>1</sub> mit besonderer Zweckbestimmung nach der Verordnung (EU) 2018/858.[^439]
 
-<sup>5</sup> Die Ermittlung des Treibstoff- oder Energieverbrauches und der CO<sub>2</sub>-Emissionen richtet sich dabei nach der Verordnung (EG) Nr. 715/2007, nach der Verordnung (EG) Nr. 595/2009 oder nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 134/2014.[^413]
+<sup>5</sup> Die Ermittlung des Treibstoff- oder Energieverbrauches und der CO<sub>2</sub>-Emissionen richtet sich dabei nach der Verordnung (EG) Nr. 715/2007, nach der Verordnung (EG) Nr. 595/2009 oder nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 134/2014.[^440]
 
 ###### Art. 98 Rückwärtsgang
 
 Motorwagen mit einem Gesamtgewicht von mehr als 0,20 t müssen einen Rückwärtsgang aufweisen. Motorwagen mit Elektromotor können mit einer anderen Rückwärtsfahreinrichtung ausgerüstet sein.
 
-### 2a. Kapitel: Geschwindigkeitsbegrenzungseinrichtungen, Fahrtschreiber, Datenaufzeichnungsgeräte[^414]
+### 2a. Kapitel: Geschwindigkeitsbegrenzungseinrichtungen, Fahrtschreiber, Datenaufzeichnungsgeräte[^441]
 
 ###### Art. 99 Geschwindigkeitsbegrenzungseinrichtungen
 
-<sup>1</sup> Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub>, N<sub>3</sub>, T und C müssen mit einer automatischen Geschwindigkeitsbegrenzungseinrichtung nach der Verordnung (EG) Nr. 661/2009 oder nach dem UNECE-Reglement Nr. 89 ausgerüstet sein.[^415]
+<sup>1</sup> Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub>, N<sub>3</sub>, T und C müssen mit einer automatischen Geschwindigkeitsbegrenzungseinrichtung nach der Verordnung (EU) 2019/2144 oder nach dem UNECE-Reglement Nr. 89 ausgerüstet sein.[^442]
 
 <sup>2</sup>
 
 Von Absatz 1 ausgenommen sind:
 
-- a.[^416] Motorwagen der Feuerwehr, der Polizei, des Zolls, der Sanität und des Zivilschutzes;
+- a.[^443] Motorwagen der Feuerwehr, der Polizei, des Zolls, der Sanität und des Zivilschutzes;
 - b. Militärfahrzeuge;
-- c.[^417] Motorwagen, die eine öffentliche Dienstleistung erbringen und ausschliesslich innerorts verkehren;
-- d.[^418] Fahrzeuge der Klassen T und C mit einer bauartbedingten Höchstgeschwindigkeit bis 60 km/h.
+- c.[^444] Motorwagen, die eine öffentliche Dienstleistung erbringen und ausschliesslich innerorts verkehren;
+- d.[^445] Fahrzeuge der Klassen T und C mit einer bauartbedingten Höchstgeschwindigkeit bis 60 km/h.
 
-<sup>3</sup> Für Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub> und N<sub>3</sub> richten sich die Regelgeschwindigkeiten nach der Richtlinie Nr. 92/6/EWG. Für Fahrzeuge der Klassen T und C richtet sich die Regelgeschwindigkeit nach der bauartbedingten Höchstgeschwindigkeit.[^419]
+<sup>3</sup> Für Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub> und N<sub>3</sub> richten sich die Regelgeschwindigkeiten nach der Richtlinie Nr. 92/6/EWG. Für Fahrzeuge der Klassen T und C richtet sich die Regelgeschwindigkeit nach der bauartbedingten Höchstgeschwindigkeit.[^446]
 
-<sup>4</sup> Geschwindigkeitsbegrenzungseinrichtungen und Anschlussteile müssen ständig mit den erforderlichen Plomben einer bewilligten Werkstätte versehen sein. Ein sichtbar an gut zugänglicher Stelle angebrachtes Schild muss auf die eingebaute Geschwindigkeitsbegrenzungseinrichtung hinweisen und mindestens das Typengenehmigungszeichen, die eingestellte Geschwindigkeit und das Datum der letzten Kalibrierung enthalten. Nach Arbeiten am Fahrzeug muss der Halter oder die Halterin sich vergewissern, dass die Plomben unverletzt sind.[^420]
+<sup>4</sup> Geschwindigkeitsbegrenzungseinrichtungen und Anschlussteile müssen ständig mit den erforderlichen Plomben einer bewilligten Werkstätte versehen sein. Ein sichtbar an gut zugänglicher Stelle angebrachtes Schild muss auf die eingebaute Geschwindigkeitsbegrenzungseinrichtung hinweisen und mindestens das Typengenehmigungszeichen, die eingestellte Geschwindigkeit und das Datum der letzten Kalibrierung enthalten. Nach Arbeiten am Fahrzeug muss der Halter oder die Halterin sich vergewissern, dass die Plomben unverletzt sind.[^447]
 
-###### Art. 99a[^421] Einbau, Nachprüfung und Reparatur von Geschwindigkeitsbegrenzungseinrichtungen
+###### Art. 99a[^448] Einbau, Nachprüfung und Reparatur von Geschwindigkeitsbegrenzungseinrichtungen
 
 <sup>1</sup> Geschwindigkeitsbegrenzungseinrichtungen müssen durch Werkstätten eingebaut, nachgeprüft und repariert werden, die über eine entsprechende Bewilligung verfügen. Die Bewilligung wird vom BAZG an Werkstätten erteilt, die für sorgfältige Ausführung dieser Arbeiten Gewähr bieten und über die erforderlichen Geräte und Einrichtungen, die erforderliche Software sowie über ausreichend ausgebildetes und geschultes Personal verfügen.
 
 <sup>2</sup> Geschwindigkeitsbegrenzungseinrichtungen in Fahrzeugen nach Artikel 99 Absatz 1 müssen mindestens alle 24 Monate oder wenn Arbeiten am Fahrzeug die Regelgeschwindigkeit beeinträchtigt haben, nach den Vorgaben des Geräte- oder Fahrzeugherstellers nachgeprüft werden.
 
-###### Art. 100[^422] Fahrtschreiber
+###### Art. 100[^449] Fahrtschreiber
 
 <sup>1</sup>
 
 Zur Kontrolle der Arbeits- und Ruhezeit und zur Abklärung von Unfällen müssen ausgerüstet sein:
 
-- a. Fahrzeuge, deren Führer und Führerinnen der ARV 1[^423] unterstehen: mit einem digitalen Fahrtschreiber;
-- b. Fahrzeuge, deren Führer und Führerinnen der ARV 2[^424] unterstehen: mit einem analogen oder digitalen Fahrtschreiber;
+- a. Fahrzeuge, deren Führer und Führerinnen der ARV 1[^450] unterstehen: mit einem digitalen Fahrtschreiber;
+- b. Fahrzeuge, deren Führer und Führerinnen der ARV 2[^451] unterstehen: mit einem analogen oder digitalen Fahrtschreiber;
 - c. andere schwere Motorwagen als nach Buchstabe a oder b mit einer bauartbedingten Höchstgeschwindigkeit über 40 km/h, ausgenommen Arbeitsmotorwagen, Wohnmotorwagen und schwere Personenwagen: mit einem Datenaufzeichnungsgerät oder einem analogen oder digitalen Fahrtschreiber;
 - d. Kleinbusse mit mehr als 16 Sitzplätzen ausser dem Führersitz, die zum berufsmässigen Transport von Schülern und Schülerinnen verwendet werden, und Fahrzeuge, die für berufsmässige Fahrten nach Artikel 4 Absatz 1 Buchstabe c oder Absatz 4 ARV 2 verwendet werden: mit einem Datenaufzeichnungsgerät oder einem analogen oder digitalen Fahrtschreiber.
 
@@ -1792,27 +1826,27 @@ Zur Kontrolle der Arbeits- und Ruhezeit und zur Abklärung von Unfällen müssen
 
 <sup>6</sup> Für die Anzeige der Geschwindigkeit bei Fahrtschreibern genügt ein Bereich bis 120 km/h. Vorbehalten bleibt Artikel 55 Absatz 4.
 
-###### Art. 101[^425] Einbau, Nachprüfung und Reparatur von Fahrtschreibern
+###### Art. 101[^452] Einbau, Nachprüfung und Reparatur von Fahrtschreibern
 
 <sup>1</sup> Fahrtschreibermüssen durch Werkstätten eingebaut, nachgeprüft und repariert werden, die über eine entsprechende Bewilligung verfügen. Die Bewilligung wird vom BAZG an Werkstätten erteilt, die für sorgfältige Ausführung dieser Arbeiten Gewähr bieten und über die erforderlichen Geräte und Einrichtungen, die erforderliche Software sowie über ausreichend ausgebildetes und geschultes Personal verfügen.
 
-<sup>2</sup> Die periodische Nachprüfung von Fahrtschreibern und die Nachprüfungen infolge von Unregelmässigkeiten, die Plombierung, die Anbringung der Einbauplakette sowie die Dokumentierung von Eingriffen im Zusammenhang mit Reparaturen und Kontrollen am Fahrzeug richten sich nach den Artikeln 22 und 23 der Verordnung (EU) Nr. 165/2014 oder nach der Durchführungsverordnung (EU) 2017/548. Die Einbauplakette muss zusätzlich den Kilometerstand der letzten Kalibrierung aufweisen.[^426]
+<sup>2</sup> Die periodische Nachprüfung von Fahrtschreibern und die Nachprüfungen infolge von Unregelmässigkeiten, die Plombierung, die Anbringung der Einbauplakette sowie die Dokumentierung von Eingriffen im Zusammenhang mit Reparaturen und Kontrollen am Fahrzeug richten sich nach den Artikeln 22 und 23 der Verordnung (EU) Nr. 165/2014 oder nach der Durchführungsverordnung (EU) 2017/548. Die Einbauplakette muss zusätzlich den Kilometerstand der letzten Kalibrierung aufweisen.[^453]
 
 <sup>3</sup> Haben Arbeiten am Fahrzeug die Genauigkeit der Aufzeichnungen beeinträchtigt, so müssen die Fahrtschreiber nachgeprüft werden.
 
-<sup>4</sup> Von der Nachprüfung der Fahrtschreiber und von der Anbringung der Einbauplakette ausgenommen sind von bewilligten Werkstätten während höchstens 14 Tagen eingebaute Ersatzgeräte sowie Fahrtschreiber in Ersatzfahrzeugen (Art. 9 und 10 VVV[^427]) im Binnenverkehr.
+<sup>4</sup> Von der Nachprüfung der Fahrtschreiber und von der Anbringung der Einbauplakette ausgenommen sind von bewilligten Werkstätten während höchstens 14 Tagen eingebaute Ersatzgeräte sowie Fahrtschreiber in Ersatzfahrzeugen (Art. 9 und 10 VVV[^454]) im Binnenverkehr.
 
-<sup>5</sup> Nach Arbeiten oder Kontrollen am Fahrzeug muss der Halter oder die Halterin sich vergewissern, dass die Plomben unverletzt sind.[^428]
+<sup>5</sup> Nach Arbeiten oder Kontrollen am Fahrzeug muss der Halter oder die Halterin sich vergewissern, dass die Plomben unverletzt sind.[^455]
 
 <sup>6</sup> Die Werkstätte muss vor Arbeiten an digitalen Fahrtschreibern alle Daten aus dem Speicher des Fahrtschreibers herunterladen und den berechtigten Stellen und Personen auf deren Verlangen zur Verfügung stellen. Zudem muss sie unmittelbar nach den Arbeiten die Kalibrierungsdaten aus der eingesetzten Werkstattkarte speichern.
 
-<sup>6bis</sup> Die Werkstätte muss nach Abschluss des Einbaus und nach jeder Nachprüfung des analogen Fahrtschreibers einen Prüfbericht erstellen. Der Prüfbericht muss die für Fahrtschreiber und Adapter verfügbaren Angaben der Einbauplakette gemäss Durchführungsverordnung (EU) 2016/799, den Kilometerstand des Fahrtschreibers, das Plombierschema und die Unterschrift der ausführenden Person enthalten.[^429]
+<sup>6bis</sup> Die Werkstätte muss nach Abschluss des Einbaus und nach jeder Nachprüfung des analogen Fahrtschreibers einen Prüfbericht erstellen. Der Prüfbericht muss die für Fahrtschreiber und Adapter verfügbaren Angaben der Einbauplakette gemäss Durchführungsverordnung (EU) 2016/799, den Kilometerstand des Fahrtschreibers, das Plombierschema und die Unterschrift der ausführenden Person enthalten.[^456]
 
-<sup>7</sup> Die Werkstätte muss die heruntergeladenen Daten aus dem Fahrtschreiber und die Kalibrierungsdaten aus der Werkstattkarte drei Jahre lang aufbewahren. Nachprüfberichte, Kopien von Prüfberichten nach Absatz 6<sup>bis</sup> und Prüfscheiben sind bis zur nächsten periodischen Nachprüfung aufzubewahren. Nach Ablauf dieser Fristen sind die Daten zu löschen und die Dokumente zu vernichten.[^430]
+<sup>7</sup> Die Werkstätte muss die heruntergeladenen Daten aus dem Fahrtschreiber und die Kalibrierungsdaten aus der Werkstattkarte drei Jahre lang aufbewahren. Nachprüfberichte, Kopien von Prüfberichten nach Absatz 6<sup>bis</sup> und Prüfscheiben sind bis zur nächsten periodischen Nachprüfung aufzubewahren. Nach Ablauf dieser Fristen sind die Daten zu löschen und die Dokumente zu vernichten.[^457]
 
-###### Art. 102[^431] Datenaufzeichnungsgerät
+###### Art. 102[^458] Datenaufzeichnungsgerät
 
-<sup>1</sup> Fahrzeuge, die mit Blaulichtern und wechseltönigem Zweiklanghorn (Art. 78 Abs. 3 und 82 Abs. 2) versehen sind, müssen mit einem Datenaufzeichnungsgerät ausgerüstet sein.[^432]
+<sup>1</sup> Fahrzeuge, die mit Blaulichtern und wechseltönigem Zweiklanghorn (Art. 78 Abs. 3 und 82 Abs. 2) versehen sind, müssen mit einem Datenaufzeichnungsgerät ausgerüstet sein.[^459]
 
 <sup>2</sup>
 
@@ -1827,42 +1861,58 @@ Das Datenaufzeichnungsgerät muss mindestens während 30 Sekunden vor einem Erei
 
 <sup>4</sup> Bau, Einbau, Nachprüfung und Reparatur des Datenaufzeichnungsgerätes richten sich nach den Angaben des Geräteherstellers. Bei der Zulassungsprüfung beziehungsweise bei der Nachprüfung eines umgebauten Fahrzeugs, das neu ein Datenaufzeichnungsgerät benötigt, ist der Zulassungsbehörde eine Einbaubestätigung abzugeben, die mindestens die Angaben zu Gerätemarke, Gerätetyp, Geräteidentifikation, Einbaufirma und Einbaudatum enthält.
 
-###### Art. 102a[^433]
+###### Art. 102a[^460] System zur ereignisbezogenen Datenaufzeichnung nach EU-Recht
 
-### 3. Kapitel: Bremsen und Assistenzsysteme[^434]
+<sup>1</sup> Fahrzeuge der Klassen M und N müssen mit einem System zur ereignisbezogenen Datenaufzeichnung gemäss der Verordnung (EU) 2019/2144 und der Delegierten Verordnung (EU) 2022/545 ausgerüstet sein oder über ein System zur Datenaufzeichnung verfügen, das den anerkannten Systemen gemäss Anhang 2 mindestens gleichwertig ist. Die Daten, die dieses System aufzeichnen kann, dürfen nur für die Untersuchung und Analyse von Unfällen, einschliesslich im Rahmen der Typengenehmigungsverfahren, gemäss der schweizerischen Gesetzgebung über den Datenschutz über eine standardisierte Einrichtung zur Datenübertragung ausgelesen und von den für diese Aufgaben zuständigen Behörden bearbeitet werden.
+
+<sup>2</sup> Von der Ausrüstpflicht ausgenommen sind Fahrzeuge von Herstellern oder Herstellerinnen, die jährlich insgesamt nicht mehr als 1 500 Stück Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> herstellen.
+
+### 3. Kapitel: Bremsen, Assistenzsysteme sowie Schutz vor Cyberangriffen[^461]
 
 ###### Art. 103
 
-<sup>1</sup> Bremsanlagen von Fahrzeugen der Klassen M und N müssen der Verordnung (EG) Nr. 661/2009, dem UNECE-Reglement Nr. 13 oder dem UNECE-Reglement Nr. 13-H entsprechen.[^435]
+<sup>1</sup> Bremsanlagen von Fahrzeugen der Klassen M und N müssen der Verordnung (EU) 2019/2144, dem UNECE-Reglement Nr. 13 oder dem UNECE-Reglement Nr. 13-H entsprechen.[^462]
 
-<sup>1bis</sup> Schwere Motorwagen der Klassen M und N mit mehr als vier Achsen müssen mit automatischen Blockierverhinderern der Kategorie 1 nach dem UNECE-Reglement Nr. 13 ausgerüstet sein.[^436]
+<sup>1bis</sup> Schwere Motorwagen der Klassen M und N mit mehr als vier Achsen müssen mit automatischen Blockierverhinderern der Kategorie 1 nach dem UNECE-Reglement Nr. 13 ausgerüstet sein.[^463]
 
 <sup>2</sup> Bei Fahrzeugen, deren Unterlagen sich auf das nicht fertig karossierte Fahrzeug beziehen, muss der Umbauer oder die Umbauerin, der oder die das Fahrzeug fertigstellt, eine Bestätigung abgeben, dass anlässlich der Fertigstellung des Fahrzeuges die Aufbaurichtlinien des Fahrzeugherstellers oder der -herstellerin berücksichtigt worden sind.
 
-<sup>3</sup> Die Wirkung der Bremsanlagen kann nach Anhang 7 überprüft werden.[^437]
+<sup>3</sup> Die Wirkung der Bremsanlagen kann nach Anhang 7 überprüft werden.[^464]
 
-<sup>4</sup> Für Bremsanlagen von Motorwagen, die nicht den Klassen M oder N angehören oder deren Höchstgeschwindigkeit 60 km/h nicht übersteigt, gelten die Bestimmungen der Artikel 126–130.[^438]
+<sup>4</sup> Für Bremsanlagen von Motorwagen, die nicht den Klassen M oder N angehören oder deren Höchstgeschwindigkeit 60 km/h nicht übersteigt, gelten die Bestimmungen der Artikel 126–130.[^465]
 
-<sup>5</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> müssen hinsichtlich Antiblockier- und Bremsassistenzsystem der Verordnung (EG) Nr. 78/2009 sowie hinsichtlich Fahrdynamik‑Regelsystem und Reifendruck-Überwachungssystem der Verordnung (EG) Nr. 661/2009 entsprechen oder ein gleichwertiges Schutzniveau bieten. Ausgenommen sind Fahrzeuge, die nicht in den Geltungsbereich dieser EG-Verordnungen fallen, und Fahrzeuge eines Typs, von dem jährlich nicht mehr als 100 Stück hergestellt werden.[^439]
+<sup>5</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> müssen hinsichtlich des Antiblockier- und Notbremsassistenzsystems, Fahrdynamik-Regelsystems, Notfall-Spurhalteassistenzsystems, Warnsystems bei Müdigkeit und nachlassender Aufmerksamkeit, Warnsystems bei nachlassender Konzentration, Reifendruck-Überwachungssystems, Rückfahr-Assistenzsystems sowie des Schutzes vor Cyberangriffen und vor nicht autorisierten Softwareaktualisierungen der Verordnung (EU) 2019/2144 entsprechen oder ein gleichwertiges Schutzniveau bieten. Ausgenommen sind Fahrzeuge von Herstellern oder Herstellerinnen, die jährlich insgesamt nicht mehr als 1 500 Stück Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> herstellen.[^466]
 
-<sup>6</sup> Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub> und N<sub>3</sub> müssen hinsichtlich Antiblockier- und Notbrems-Assistenzsystem, Spurhaltewarnsystem sowie Fahrdynamik-Regelsystem der Verordnung (EG) Nr. 661/2009 entsprechen.[^440]
+<sup>6</sup> Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub> und N<sub>3</sub> müssen hinsichtlich des Antiblockier- und Notbrems-Assistenzsystems, Fahrdynamik-Regelsystems, Spurhaltewarnsystems, Warnsystems bei Müdigkeit und nachlassender Aufmerksamkeit, Warnsystems bei nachlassender Konzentration, Reifendruck-Überwachungssystems, Rückfahr-Assistenzsystems, Totwinkel-Assistenzsystems, Systems zur Warnung vor Kollisionen mit Fussgängern und Fussgängerinnen sowie Radfahrern und Radfahrerinnen sowie des Schutzes vor Cyberangriffen und vor nicht autorisierten Softwareaktualisierungen der Verordnung (EU) 2019/2144 entsprechen.[^467]
 
-<sup>7</sup> Ausgenommen von den Absätzen 5 und 6 sind Fahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit bis 60 km/h.[^441]
+<sup>7</sup> Für freiwillig eingebaute Assistenzsysteme nach den Artikeln 5–7 und 9 der Verordnung (EU) 2019/2144 genügt die Erklärung des Herstellers oder der Herstellerin oder einer vom ASTRA anerkannten Prüfstelle, dass die Funktionen des Systems denen gemäss der Verordnung (EU) 2019/2144 gleichwertig sind. Dies gilt auch für freiwillig eingebaute Systeme, die aktiv in das Fahrverhalten des Fahrzeugs eingreifen können, betreffend den Schutz vor Cyberangriffen sowie für freiwillig eingebaute Systeme mit veränderbarer Software betreffend den Schutz vor nicht autorisierten Softwareaktualisierungen.[^468]
+
+<sup>8</sup>
+
+Ausnahmen von den Absätzen 5 und 6 sind zulässig bei:
+
+- a. Fahrzeugen, die mit Frontanbaugeräten zum Winterdienst und zum Strassenunterhalt ausgerüstet werden sollen;
+- b. Fahrzeugen der Polizei, des Zolls und der Feuerwehr;
+- c. Fahrzeugen von Rettungsdiensten und des Zivilschutzes;
+- d. Fahrzeugen des Militärs;
+- e. anderen Fahrzeugen als nach den Buchstaben a–d, bei denen die Einhaltung der Anforderungen nach den Absätzen 5 oder 6 aus betrieblichen Gründen nicht möglich oder mit unverhältnismässigem technischem Aufwand verbunden ist.[^469]
+
+<sup>9</sup> Die Ausnahmen nach Absatz 8 Buchstabe e bedürfen einer Bewilligung durch die Zulassungsbehörde.[^470]
 
 ### 4. Kapitel: Aufbau, Innenraum
 
-###### Art. 104[^442] Radabdeckungen
+###### Art. 104[^471] Radabdeckungen
 
 Der Aufbau oder die Radabdeckungen (Art. 66 Abs. 2) müssen bei Fahrzeugen der Klasse M<sub>1</sub> bei Geradeausfahrt die ganze Breite der Reifenlauffläche an folgenden Stellen abdecken:
 
 - a. oben bis 30° vor und 50° hinter die Radmitte; und
 - b. hinten bis 15 cm über die Höhe der Achsmitte.
 
-###### Art. 104a[^443] Frontpartie und Frontschutzsysteme
+###### Art. 104a[^472] Frontpartie und Frontschutzsysteme
 
-<sup>1</sup> Fahrzeuge der Klasse M<sub>1</sub> mit einem Gesamtgewicht von höchstens 2,50 t müssen hinsichtlich Schutz der Insassen und Insassinnen beim Frontaufprall der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 94 entsprechen. Bei Fahrzeugen eines Typs, von dem jährlich nicht mehr als 100 Stück hergestellt werden, genügt die Bestätigung einer vom ASTRA anerkannten Prüfstelle, dass das Fahrzeug in dieser Hinsicht dem Stand der Technik entspricht.[^444]
+<sup>1</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> müssen hinsichtlich des Schutzes der Insassen und Insassinnen beim Frontaufprall der Verordnung (EU) 2019/2144 entsprechen. Bei Fahrzeugen von Herstellern oder Herstellerinnen, die jährlich insgesamt nicht mehr als 1 500 Stück Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> herstellen, genügt die Bestätigung einer vom ASTRA anerkannten Prüfstelle, dass das Fahrzeug in dieser Hinsicht dem Stand der Technik entspricht.[^473]
 
-<sup>2</sup> Die Frontpartie muss bei Fahrzeugen der Klassen M1 und N1 hinsichtlich Fussgängerschutz der Verordnung (EG) Nr. 78/2009 entsprechen, wenn sie in deren Geltungsbereich fallen. Bei Fahrzeugen eines Typs, von dem jährlich nicht mehr als 100 Stück hergestellt werden, genügt die Bestätigung einer vom ASTRA anerkannten Prüfstelle, dass die Fahrzeugfront in dieser Hinsicht ein gleichwertiges Schutz-niveau bietet.[^445]
+<sup>2</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> müssen hinsichtlich des Fussgängerschutzes der Verordnung (EU) 2019/2144 entsprechen. Bei zum Eigengebrauch importierten Fahrzeugen (Art. 4 Abs. 1 TGV[^474]) sowie bei Fahrzeugen von Herstellern oder Herstellerinnen, die jährlich insgesamt nicht mehr als 1 500 Stück Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> herstellen, genügt die Bestätigung einer vom ASTRA anerkannten Prüfstelle, dass das Fahrzeug in dieser Hinsicht ein gleichwertiges Schutzniveau bietet.[^475]
 
 <sup>2bis</sup>
 
@@ -1872,27 +1922,27 @@ Für den Anbau von Frontanbaugeräten sind Ausnahmen von Absatz 2 zulässig bei:
 - b. Fahrzeugen der Polizei, des Zolls und der Feuerwehr;
 - c. Fahrzeugen von Rettungsdiensten und des Zivilschutzes;
 - d. Fahrzeugen des Militärs;
-- e. anderen Fahrzeugen als nach den Buchstaben a–d, bei denen die Einhaltung der Anforderungen nach Absatz 2 aus betrieblichen Gründen nicht möglich oder mit unverhältnismässigem technischem Aufwand verbunden ist.[^446]
+- e. anderen Fahrzeugen als nach den Buchstaben a–d, bei denen die Einhaltung der Anforderungen nach Absatz 2 aus betrieblichen Gründen nicht möglich oder mit unverhältnismässigem technischem Aufwand verbunden ist.[^476]
 
-<sup>2ter</sup> Die Ausnahmen nach Absatz 2<sup>bis</sup> Buchstabe e bedürfen einer Bewilligung durch die Zulassungsbehörde.[^447]
+<sup>2ter</sup> Die Ausnahmen nach Absatz 2<sup>bis</sup> Buchstabe e bedürfen einer Bewilligung durch die Zulassungsbehörde.[^477]
 
-<sup>3</sup> Frontschutzsysteme an Fahrzeugen der Klasse M<sub>1</sub> mit einem Gesamtgewicht von höchstens 3,50 t und an Fahrzeugen der Klasse N<sub>1</sub> müssen der Verordnung Nr. 78/2009/EG entsprechen.[^448]
+<sup>3</sup> Frontschutzsysteme an Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub> müssen der Verordnung (EU) 2019/2144 entsprechen.[^478]
 
-<sup>4</sup> Fahrzeuge der Klassen N<sub>2</sub> und N<sub>3</sub> müssen mit einem vorderen Unterfahrschutz nach der Verordnung (EG) Nr. 661/2009 oder nach dem UNECE-Reglement Nr. 93 ausgerüstet sein.[^449]
+<sup>4</sup> Fahrzeuge der Klassen N<sub>2</sub> und N<sub>3</sub> müssen mit einem vorderen Unterfahrschutz nach der Verordnung (EU) 2019/2144 oder nach dem UNECE-Reglement Nr. 93 ausgerüstet sein.[^479]
 
 <sup>5</sup>
 
 Von Absatz 4 ausgenommen sind:
 
 - a. Motorkarren;
-- b.[^450] Geländefahrzeuge (Art. 12 Abs. 2);
+- b.[^480] Geländefahrzeuge (Art. 12 Abs. 2);
 - c. Motorwagen, bei denen die Zulassungsbehörde im Einzelfall eine Ausnahme gestattet, weil das Anbringen eines vorderen Unterfahrschutzes aus technischen oder betrieblichen Gründen nicht möglich ist.
 
-###### Art. 104b[^451] Seitliche Schutzvorrichtungen
+###### Art. 104b[^481] Seitliche Schutzvorrichtungen
 
-<sup>1</sup> Fahrzeuge der Klasse M<sub>1</sub> mit einem Gesamtgewicht von höchstens 3,50 t und Fahrzeuge der Klasse N<sub>1</sub> müssen hinsichtlich Schutz der Insassen und Insassinnen beim Seitenaufprall der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 95 entsprechen. Bei Fahrzeugen eines Typs, von dem jährlich nicht mehr als 100 Stück hergestellt werden, genügt die Bestätigung einer vom ASTRA anerkannten Prüfstelle, dass das Fahrzeug in dieser Hinsicht dem Stand der Technik entspricht.[^452]
+<sup>1</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> müssen hinsichtlich des Schutzes der Insassen und Insassinnen beim Seitenaufprall der Verordnung (EU) 2019/2144 entsprechen. Bei Fahrzeugen von Herstellern oder Herstellerinnen, die jährlich insgesamt nicht mehr als 1 500 Stück Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> herstellen, genügt die Bestätigung einer vom ASTRA anerkannten Prüfstelle, dass das Fahrzeug in dieser Hinsicht dem Stand der Technik entspricht.[^482]
 
-<sup>2</sup> Lastwagen der Klassen N<sub>2</sub> und N<sub>3</sub> müssen mit einer seitlichen Schutzvorrichtung nach der Verordnung (EG) Nr. 661/2009 oder nach dem UNECE-Reglement Nr. 73 ausgerüstet sein.[^453]
+<sup>2</sup> Lastwagen der Klassen N<sub>2</sub> und N<sub>3</sub> müssen mit einer seitlichen Schutzvorrichtung nach der Verordnung (EU) 2019/2144 oder nach dem UNECE-Reglement Nr. 73 ausgerüstet sein.[^483]
 
 <sup>3</sup>
 
@@ -1901,9 +1951,9 @@ Von Absatz 2 ausgenommen sind:
 - a. Motorwagen, bei denen die Zulassungsbehörde im Einzelfall eine Ausnahme gestattet, weil das Anbringen von seitlichen Schutzvorrichtungen aus technischen oder betrieblichen Gründen nicht möglich ist;
 - b. Militärfahrzeuge.
 
-###### Art. 104c[^454] Hinterer Unterfahrschutz
+###### Art. 104c[^484] Hinterer Unterfahrschutz
 
-<sup>1</sup> Fahrzeuge der Klassen M und N müssen mit einem hinteren Unterfahrschutz nach der Verordnung (EG) Nr. 661/2009 oder nach dem UNECE-Reglement Nr. 58 ausgerüstet sein.[^455]
+<sup>1</sup> Fahrzeuge der Klassen M und N müssen mit einem hinteren Unterfahrschutz nach der Verordnung (EU) 2019/2144 oder nach dem UNECE-Reglement Nr. 58 ausgerüstet sein.[^485]
 
 <sup>2</sup>
 
@@ -1918,35 +1968,35 @@ Von Absatz 1 ausgenommen sind:
 
 <sup>1</sup> Motorwagen müssen eine Windschutzscheibe haben.
 
-<sup>2</sup> Bei leichten Motorwagen muss die Windschutzscheibe aus geprüftem Verbundsicherheitsglas (Mehrschichtensicherheitsglas) bestehen. Bei Fahrzeugen der Polizei und des Zolls, die für den Einsatz im Ordnungsdienst vorgesehen sind, darf die Windschutzscheibe aus anderem Material bestehen, wenn ein gleichwertiger Schutz für Fahrzeuginsassen und andere Strassenbenützer und -benützerinnen sichergestellt ist.[^456]
+<sup>2</sup> Bei leichten Motorwagen muss die Windschutzscheibe aus geprüftem Verbundsicherheitsglas (Mehrschichtensicherheitsglas) bestehen. Bei Fahrzeugen der Polizei und des Zolls, die für den Einsatz im Ordnungsdienst vorgesehen sind, darf die Windschutzscheibe aus anderem Material bestehen, wenn ein gleichwertiger Schutz für Fahrzeuginsassen und andere Strassenbenützer und -benützerinnen sichergestellt ist.[^486]
 
-<sup>3</sup> …[^457]
+<sup>3</sup> Fahrzeuge der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>2</sub> und N<sub>3</sub> müssen hinsichtlich der direkten Sicht auf ungeschützte Verkehrsteilnehmende und Minimierung des toten Winkels der Verordnung (EU) 2019/2144 entsprechen.[^487]
 
-<sup>4</sup> Sitzplätze in Lastwagen müssen vollständig vom Laderaum getrennt sein. Abweichend davon sind Sitzplätze und Transportmöglichkeiten für Güter in demselben Bereich zulässig, wenn die Ladefläche mit Sicherungseinrichtungen ausgestattet ist, die dazu bestimmt sind, Fahrgäste vor der Verschiebung der Ladung zu schützen.[^458]
+<sup>4</sup> Sitzplätze in Lastwagen müssen vollständig vom Laderaum getrennt sein. Abweichend davon sind Sitzplätze und Transportmöglichkeiten für Güter in demselben Bereich zulässig, wenn die Ladefläche mit Sicherungseinrichtungen ausgestattet ist, die dazu bestimmt sind, Fahrgäste vor der Verschiebung der Ladung zu schützen.[^488]
 
-<sup>5</sup> Die Führerkabine der Lastwagen und der Personenraum bei Motorwagen zum berufsmässigen Personentransport müssen Schutz gegen die Witterung bieten, gelüftet und geheizt werden können. Räume, in denen Personen transportiert werden, und Führerkabinen müssen einen Notausstieg nach Artikel 123 Absatz 3 haben, wenn sie nur eine Türe aufweisen. Ausgenommen sind speziell eingerichtete Fahrzeuge für den Gefangenentransport.[^459]
+<sup>5</sup> Die Führerkabine der Lastwagen und der Personenraum bei Motorwagen zum berufsmässigen Personentransport müssen Schutz gegen die Witterung bieten, gelüftet und geheizt werden können. Räume, in denen Personen transportiert werden, und Führerkabinen müssen einen Notausstieg nach Artikel 123 Absatz 3 haben, wenn sie nur eine Türe aufweisen. Ausgenommen sind speziell eingerichtete Fahrzeuge für den Gefangenentransport.[^489]
 
-###### Art. 106[^460] Sicherheitsgurten, Kindersitze, Kopfstützen[^461]
+###### Art. 106[^490] Sicherheitsgurten, Kindersitze, Kopfstützen[^491]
 
-<sup>1</sup> Die Ausrüstungspflicht und die Anforderungen an Sicherheitsgurten von Fahrzeugen der Klassen M und N richten sich nach der Verordnung (EG) Nr. 661/2009 oder dem UNECE‑Reglement Nr. 16. Für Fahrzeuge der Klasse M<sub>1</sub> mit besonderer Zweckbestimmung gelten die in der Verordnung (EU) 2018/858 enthaltenen Regelungen.[^462]
+<sup>1</sup> Die Ausrüstungspflicht und die Anforderungen an Sicherheitsgurten von Fahrzeugen der Klassen M und N richten sich nach der Verordnung (EU) 2019/2144 oder dem UNECE‑Reglement Nr. 16. Für Fahrzeuge der Klasse M<sub>1</sub> mit besonderer Zweckbestimmung gelten die in der Verordnung (EU) 2018/858 enthaltenen Regelungen.[^492]
 
-<sup>2</sup> Sitze in Fahrzeugen der Klassen M und N, die quer zur Fahrtrichtung angeordnet sind, müssen mit Beckengurten versehen sein. Ausgenommen sind Fahrzeuge, die ausschliesslich im regionalen fahrplanmässigen Verkehr konzessionierter Transportunternehmungen oder für den Bahnersatz verwendet werden. Sitze, die bis 45 Grad zur Längsachse des Fahrzeugs angeordnet sind, gelten als nach vorne beziehungsweise nach hinten gerichtet, die übrigen als quer zur Fahrtrichtung angeordnet.[^463]
+<sup>2</sup> Sitze in Fahrzeugen der Klassen M und N, die quer zur Fahrtrichtung angeordnet sind, müssen mit Beckengurten versehen sein. Ausgenommen sind Fahrzeuge, die ausschliesslich im regionalen fahrplanmässigen Verkehr konzessionierter Transportunternehmungen oder für den Bahnersatz verwendet werden. Sitze, die bis 45 Grad zur Längsachse des Fahrzeugs angeordnet sind, gelten als nach vorne beziehungsweise nach hinten gerichtet, die übrigen als quer zur Fahrtrichtung angeordnet.[^493]
 
-<sup>3</sup> Für Kinder vorgesehene Sitze in Fahrzeugen der Klassen M und N müssen mindestens einen gleichwertigen Schutz bieten wie Kinderrückhaltesysteme nach dem UNECE-Reglement Nr. 44/03 für die betreffende Altersgruppe oder nach dem UNECE-Reglement Nr. 129.[^464]
+<sup>3</sup> Für Kinder vorgesehene Sitze in Fahrzeugen der Klassen M und N müssen für die betreffende Altersgruppe mindestens einen gleichwertigen Schutz bieten wie Kinderrückhaltesysteme nach dem UNECE-Reglement Nr. 129 oder dem UNECE-Reglement Nr. 44, abweichend von Artikel 3*a* Absatz 1 in der Fassung der Änderungsserie 03 oder einer nachfolgenden Änderungsserie.[^494]
 
-<sup>4</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> sowie Kleinbusse müssen an den vorderen äusseren Sitzen mit Kopfstützen ausgerüstet sein.[^465]
+<sup>4</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> sowie Kleinbusse müssen an den vorderen äusseren Sitzen mit Kopfstützen ausgerüstet sein.[^495]
 
-<sup>5</sup> Arbeitsmotorwagen, die eine bauartbedingte Höchstgeschwindigkeit von über 40 km/h aufweisen, sowie Traktoren und Motorkarren mit geprüfter Schutzeinrichtung gegen das Überrollen müssen mit Sicherheitsgurten nach der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) Nr. 1322/2014 oder nach dem UNECE‑Reglement Nr. 16 ausgerüstet sein.[^466]
+<sup>5</sup> Arbeitsmotorwagen, die eine bauartbedingte Höchstgeschwindigkeit von über 40 km/h aufweisen, sowie Traktoren und Motorkarren mit geprüfter Schutzeinrichtung gegen das Überrollen müssen mit Sicherheitsgurten nach der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) Nr. 1322/2014 oder nach dem UNECE‑Reglement Nr. 16 ausgerüstet sein.[^496]
 
 ###### Art. 107 Sitz- und Stehplätze
 
-<sup>1</sup> Alle Sitze müssen gut befestigt sein, eine Rückenlehne sowie eine Unterlage für die Füsse aufweisen. Quer zur Fahrtrichtung angebrachte Einzelsitze müssen Seitenlehnen oder Abschlüsse aufweisen. Längsbänke müssen beidseitig mit einem Abschluss versehen sein. Ausgenommen sind quer zur Fahrtrichtung angebrachte Einzelsitze und Längsbänke, die über Sicherheitsgurten verfügen. Der Führersitz oder die wichtigsten Bedienungseinrichtungen müssen in der Längsrichtung verstellbar sein und ein möglichst ermüdungsfreies Fahren erlauben.[^467]
+<sup>1</sup> Alle Sitze müssen gut befestigt sein, eine Rückenlehne sowie eine Unterlage für die Füsse aufweisen. Quer zur Fahrtrichtung angebrachte Einzelsitze müssen Seitenlehnen oder Abschlüsse aufweisen. Längsbänke müssen beidseitig mit einem Abschluss versehen sein. Ausgenommen sind quer zur Fahrtrichtung angebrachte Einzelsitze und Längsbänke, die über Sicherheitsgurten verfügen. Der Führersitz oder die wichtigsten Bedienungseinrichtungen müssen in der Längsrichtung verstellbar sein und ein möglichst ermüdungsfreies Fahren erlauben.[^497]
 
-<sup>1bis</sup> Quer zur Fahrtrichtung angeordnete Sitze sind in Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub> sowie M<sub>2</sub> und M<sub>3</sub>, die nicht über bewilligte Stehplätze verfügen, nicht zulässig. Ausgenommen sind Fahrzeuge des Militärs, des Zivilschutzes, der Feuerwehr, der Polizei, des Zolls und der Sanität sowie Fahrzeuge der Klasse M<sub>3</sub> mit einem Gesamtgewicht über 10,00 t, in denen im hinteren Teil des Fahrzeugs nach der Seite gerichtete Sitze so gruppiert sind, dass sie einen integrierten Salon bis zu 10 Sitzen bilden.[^468]
+<sup>1bis</sup> Quer zur Fahrtrichtung angeordnete Sitze sind in Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub> sowie M<sub>2</sub> und M<sub>3</sub>, die nicht über bewilligte Stehplätze verfügen, nicht zulässig. Ausgenommen sind Fahrzeuge des Militärs, des Zivilschutzes, der Feuerwehr, der Polizei, des Zolls und der Sanität sowie Fahrzeuge der Klasse M<sub>3</sub> mit einem Gesamtgewicht über 10,00 t, in denen im hinteren Teil des Fahrzeugs nach der Seite gerichtete Sitze so gruppiert sind, dass sie einen integrierten Salon bis zu 10 Sitzen bilden.[^498]
 
-<sup>2</sup> Stehplätze sind nur zulässig bei Gesellschaftswagen und Kleinbussen im regionalen fahrplanmässigen Verkehr konzessionierter Transportunternehmen oder für den Bahnersatz sowie bei Motorwagen, auf denen Lade- oder Überwachungspersonal stehend mitgeführt werden muss. Im Nahverkehr kann die Zulassungsbehörde nötigenfalls auch in anderen Fällen Stehplätze bewilligen. Bei Stehplätzen sind genügend Haltevorrichtungen anzubringen. Äussere Stehplatten müssen gleitsicher sein.[^469]
+<sup>2</sup> Stehplätze sind nur zulässig bei Gesellschaftswagen und Kleinbussen im regionalen fahrplanmässigen Verkehr konzessionierter Transportunternehmen oder für den Bahnersatz sowie bei Motorwagen, auf denen Lade- oder Überwachungspersonal stehend mitgeführt werden muss. Im Nahverkehr kann die Zulassungsbehörde nötigenfalls auch in anderen Fällen Stehplätze bewilligen. Bei Stehplätzen sind genügend Haltevorrichtungen anzubringen. Äussere Stehplatten müssen gleitsicher sein.[^499]
 
-<sup>3</sup> Für die Bestimmung der Platzzahl von Motorwagen gilt Anhang 9 Ziffern 1–3.[^470]
+<sup>3</sup> Für die Bestimmung der Platzzahl von Motorwagen gilt Anhang 9 Ziffern 1–3.[^500]
 
 ###### Art. 108 Anordnung der Pedale
 
@@ -1963,17 +2013,19 @@ Folgende Lichter und Rückstrahler müssen fest angebracht sein:
 - a. vorn: zwei Fernlichter, zwei Abblendlichter und zwei Standlichter;
 - b. hinten: zwei Schlusslichter, zwei Rückstrahler, zwei Bremslichter und eine Kontrollschildbeleuchtung.
 
-<sup>1bis</sup> Fahrzeuge der Klassen M und N müssen über zwei Tagfahrlichter (Art. 76 Abs. 5) verfügen.[^471]
+<sup>1bis</sup> Fahrzeuge der Klassen M und N müssen über zwei Tagfahrlichter (Art. 76 Abs. 5) verfügen.[^501]
+
+<sup>1ter</sup> Fahrzeuge der Klassen M und N müssen hinsichtlich des Notbremslichtsystems der Verordnung (EU) 2019/2144 entsprechen. Ausgenommen sind Fahrzeuge ohne elektronisch gesteuertes Antiblockiersystem.[^502]
 
 <sup>2</sup> Fahrzeuge mit einer Länge von über 8,00 m müssen beidseitig mindestens je einen nach der Seite wirkenden fest angebrachten Rückstrahler in zweckmässiger Anordnung aufweisen.
 
 <sup>3</sup> Motorwagen ohne Batterie müssen vorn zwei Rückstrahler tragen.
 
-<sup>4</sup> An Motorwagen mit über 2,10 m Breite müssen zwei von vorne und zwei von hinten sichtbare Markierlichter angebracht werden.[^472]
+<sup>4</sup> An Motorwagen mit über 2,10 m Breite müssen zwei von vorne und zwei von hinten sichtbare Markierlichter angebracht werden.[^503]
 
-<sup>5</sup> Hebebühnen, die in Arbeitsstellung mehr als 0,75 m über die Fahrzeugkontur hinausragen, müssen möglichst weit aussen mit mindestens zwei Warnblinklichtern (Art. 78 Abs. 2) versehen sein.[^473]
+<sup>5</sup> Hebebühnen, die in Arbeitsstellung mehr als 0,75 m über die Fahrzeugkontur hinausragen, müssen möglichst weit aussen mit mindestens zwei Warnblinklichtern (Art. 78 Abs. 2) versehen sein.[^504]
 
-<sup>6</sup> Vorübergehend angebrachte Zusatzgeräte, die nach vorne mehr als 4,00 m vor die Mitte der Lenkvorrichtung reichen, müssen mit mindestens einem nach vorne und nach der Seite wirkenden gelben Gefahrenlicht ausgerüstet sein.[^474]
+<sup>6</sup> Vorübergehend angebrachte Zusatzgeräte, die nach vorne mehr als 4,00 m vor die Mitte der Lenkvorrichtung reichen, müssen mit mindestens einem nach vorne und nach der Seite wirkenden gelben Gefahrenlicht ausgerüstet sein.[^505]
 
 ###### Art. 110 Fakultative Beleuchtungsvorrichtungen
 
@@ -1981,8 +2033,8 @@ Folgende Lichter und Rückstrahler müssen fest angebracht sein:
 
 Erlaubt sind folgende zusätzliche Einrichtungen:
 
-- a.[^475] vorn: zwei Fernlichter, zwei Nebellichter, zwei Tagfahrlichter an Fahrzeugen, für die keine solchen vorgeschrieben sind, zwei Abbiegescheinwerfer, zwei Markierlichter und zwei nicht dreieckige Rückstrahler; sind vier einklappbare Fernlichter vorhanden: zwei zusätzliche Fern- oder Abblendlichter ausschliesslich für Lichthupesignale;
-- b.[^476]
+- a.[^506] vorn: zwei Fernlichter, zwei Nebellichter, zwei Tagfahrlichter an Fahrzeugen, für die keine solchen vorgeschrieben sind, zwei Abbiegescheinwerfer, zwei Markierlichter und zwei nicht dreieckige Rückstrahler; sind vier einklappbare Fernlichter vorhanden: zwei zusätzliche Fern- oder Abblendlichter ausschliesslich für Lichthupesignale;
+- b.[^507]
   hinten:
   - 1. zwei Markierlichter,
   - 2. ein oder zwei Rückfahrlichter,
@@ -1990,32 +2042,38 @@ Erlaubt sind folgende zusätzliche Einrichtungen:
   - 4. ein zusätzliches Bremslicht (Art. 75 Abs. 4) oder zwei zusätzliche, hoch angeordnete Bremslichter (Anhang 10 Ziff. 322 ist nicht anwendbar),
   - 5. zwei zusätzliche, hoch angeordnete Richtungsblinker (Anhang 10 Ziff. 21 und 322 sind nicht anwendbar),
   - 6. zwei zusätzliche, hoch angeordnete Schlusslichter, wenn keine entsprechenden Markierlichter vorhanden sind (Anhang 10 Ziff. 21 und 322 sind nicht anwendbar);
-- c.[^477] nach der Seite wirkende Rückstrahler sowie seitliche Markierlichter; diese können bei Fahrzeugen bis 6 m Länge mit den Richtungsblinkern mitblinken, wenn sie der Anordnung V in Ziffer 51 des Anhangs 10 entsprechen;
+- c.[^508] nach der Seite wirkende Rückstrahler sowie seitliche Markierlichter; diese können bei Fahrzeugen bis 6 m Länge mit den Richtungsblinkern mitblinken, wenn sie der Anordnung V in Ziffer 51 des Anhangs 10 entsprechen;
 - d. eine optische Warnvorrichtung (Lichthupe);
 - e. eine Innenbeleuchtung für den Passagier- und Laderaum, die nicht störend nach aussen wirkt;
 - f. Warnlichter, die an geöffneten Türen nach hinten leuchten;
 - g. Warnblinklichter zur Kennzeichnung des Fahrzeugs;
-- h.[^478] Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten Heckladen oder geöffneten Hecktüren (Art. 78 Abs. 2) sowie Warnblinklichter an Abstellstützen und dergleichen, die in Arbeitsstellung über die Fahrzeugkontur hinausragen;
-- i.[^479] Arbeitslichter an Einsatzfahrzeugen der Feuerwehr, der Polizei, des Zolls und der Sanität, an Abschleppwagen und an Fahrzeugen, mit denen Arbeiten ausgeführt werden, die Arbeitslichter erfordern;
-- j.[^480] nicht blendende weisse Lichter, die bei geöffneten Türen den unmittelbaren Einstiegsbereich beleuchten.
+- h.[^509] Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten Heckladen oder geöffneten Hecktüren (Art. 78 Abs. 2) sowie Warnblinklichter an Abstellstützen und dergleichen, die in Arbeitsstellung über die Fahrzeugkontur hinausragen;
+- i.[^510]
+  Arbeitslichter an:
+  - 1. Einsatzfahrzeugen der Feuerwehr, der Polizei, des Zolls und der Sanität,
+  - 2. Fahrzeugen für den Pannendienst,
+  - 3. Fahrzeugen, mit denen Arbeiten ausgeführt werden, die Arbeitslichter erfordern,
+  - 4. Fahrzeugen mit Wechselaufbauten zum Auswechseln des Aufbaus,
+  - 5. Motorwagen mit bewilligter Anhängelast zum An- und Abkoppeln eines Anhängers;
+- j.[^511] nicht blendende weisse Lichter, die bei geöffneten Türen den unmittelbaren Einstiegsbereich beleuchten.
 
 <sup>2</sup>
 
 Bei einzelnen Arten von Motorwagen sind weiter erlaubt:
 
 - a. an Motorwagen, deren Länge 6,00 m und deren Breite 2,00 m nicht übersteigt: auf beiden Seiten Parklichter;
-- b.[^481] an Taxis: eine nicht blendende Kennlampe sowie kleine Lichter zur Kontrolle der Taxuhr von aussen;
-- c.[^482] an Fahrzeugen im Linienverkehr: beleuchtete Strecken- und Fahrzieltafeln;
-- d.[^483] an Fahrzeugen von Notfallärzten (Art. 24*c* Bst. c VZV[^484]): ein Kennzeichen «Arzt/Notfall», «Ärztin/Notfall», «Arzt/Notfalleinsatz» oder «Ärztin/Notfalleinsatz» (Art. 78 Abs. 4);
-- e.[^485] an Fahrzeugen, die der leistungsabhängigen Schwerverkehrsabgabe unterliegen: kleine, gelbe, nicht blendende und nicht blinkende Lichter zur Kontrolle des Erfassungsgerätes von aussen;
-- f.[^486] an Fahrzeugen der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>1</sub>, N<sub>2</sub> und N<sub>3</sub> mit einer Länge von mehr als 6 m: zusätzlich zu den vorhandenen Rückfahrlichtern ein oder zwei nach hinten oder um maximal 15° nach der Seite gerichtete Rückfahrlichter; diese dürfen nur zugeschaltet werden können, wenn mindestens das Standlicht eingeschaltet ist;
-- g.[^487] an Fahrzeugen der Klasse N<sub>3</sub> zwei zusätzliche Fernlichter, sofern insgesamt nur deren vier gleichzeitig aufleuchten können.
+- b.[^512] an Taxis: eine nicht blendende Kennlampe sowie kleine Lichter zur Kontrolle der Taxuhr von aussen;
+- c.[^513] an Kleinbussen und Gesellschaftswagen sowie an Fahrzeugen im Linienverkehr: nicht blendende beleuchtete oder selbstleuchtende Strecken- und Fahrzielanzeigen;
+- d.[^514] an Fahrzeugen von Notfallärzten (Art. 24*c* Bst. c VZV[^515]): ein Kennzeichen «Arzt/Notfall», «Ärztin/Notfall», «Arzt/Notfalleinsatz» oder «Ärztin/Notfalleinsatz» (Art. 78 Abs. 4);
+- e.[^516] …
+- f.[^517] an Fahrzeugen der Klassen M<sub>2</sub>, M<sub>3</sub>, N<sub>1</sub>, N<sub>2</sub> und N<sub>3</sub> mit einer Länge von mehr als 6 m: zusätzlich zu den vorhandenen Rückfahrlichtern ein oder zwei nach hinten oder um maximal 15° nach der Seite gerichtete Rückfahrlichter; diese dürfen nur zugeschaltet werden können, wenn mindestens das Standlicht eingeschaltet ist;
+- g.[^518] an Fahrzeugen der Klasse N<sub>3</sub> zwei zusätzliche Fernlichter, sofern insgesamt nur deren vier gleichzeitig aufleuchten können.
 
 <sup>3</sup>
 
 Mit Bewilligung der Zulassungsbehörde, durch Eintrag im Fahrzeugausweis, sind weiter erlaubt:
 
-- a.[^488]
+- a.[^519]
   an Fahrzeugen der Feuerwehr, der Polizei, der Sanität und des Zolls:
   - 1. rundum blinkende Blaulichter,
   - 2. an der Vorderseite zwei nach vorn gerichtete blinkende Blaulichter,
@@ -2023,20 +2081,20 @@ Mit Bewilligung der Zulassungsbehörde, durch Eintrag im Fahrzeugausweis, sind w
   - 4. möglichst weit vorn zwei nach der Seite gerichtete blinkende Blaulichter,
   - 5. Suchlampen,
   - 6. auf dem Dach montierte, nach vorn und hinten sichtbare gelbe Warnblinkleuchten, die über einen separaten Schalter mit den Warnblinklichtern (Art. 78 Abs. 1) zusammengeschaltet sind;
-- b.[^489] an Fahrzeugen, die für die übrigen Verkehrsteilnehmer oder ‑teilnehmerinnen eine nicht leicht erkennbare Gefahr bilden, und an ihren Begleitfahrzeugen sowie an Fahrzeugen, die für das vorübergehende Anbringen von Zusatzgeräten mit einer Breite von über 3,00 m vorgesehen und ausgerüstet sind: gelbe Gefahrenlichter;
-- c.[^490] an Fahrzeugen der Polizei und des Zolls: nach vorn und nach hinten gerichtete beleuchtete Aufschriften in Normal- oder Spiegelschrift, wie «Stau», «Unfall», «Stop Polizei», «Stop Grenzwache»; die Aufschriften dürfen nicht blenden; Anhang 10 Ziffer 1 ist nicht anwendbar;
+- b.[^520] an Fahrzeugen, die für die übrigen Verkehrsteilnehmer oder ‑teilnehmerinnen eine nicht leicht erkennbare Gefahr bilden, und an ihren Begleitfahrzeugen sowie an Fahrzeugen, die für das vorübergehende Anbringen von Zusatzgeräten mit einer Breite von über 3,00 m vorgesehen und ausgerüstet sind: gelbe Gefahrenlichter;
+- c.[^521] an Fahrzeugen der Polizei und des Zolls: nach vorn und nach hinten gerichtete beleuchtete Aufschriften in Normal- oder Spiegelschrift, wie «Stau», «Unfall», «Stop Polizei», «Stop Grenzwache»; die Aufschriften dürfen nicht blenden; Anhang 10 Ziffer 1 ist nicht anwendbar;
 - d. an Schneepistenfahrzeugen Suchlampen, die den technischen Anforderungen für Fernlichter entsprechen müssen;
-- e.[^491] an Fahrzeugen der Polizei, des Zolls, der Feuerwehr und der Sanität sowie an Fahrzeugen, die regelmässig für den Strassenunterhalt oder als Begleitfahrzeuge für Ausnahmefahrzeuge und Ausnahmetransporte eingesetzt werden: beleuchtete oder selbstleuchtende Wechselanzeigetafeln.
+- e.[^522] an Fahrzeugen der Polizei, des Zolls, der Feuerwehr und der Sanität sowie an Fahrzeugen, die regelmässig für den Strassenunterhalt oder als Begleitfahrzeuge für Ausnahmefahrzeuge und Ausnahmetransporte eingesetzt werden: beleuchtete oder selbstleuchtende Wechselanzeigetafeln.
 
 <sup>4</sup> Alle weiteren, aussen am Fahrzeug angebrachten oder nach aussen gerichteten Beleuchtungsvorrichtungen, insbesondere Suchlampen und Weitstrahler, sind untersagt.
 
-###### Art. 111[^492] Richtungsblinker und Warnblinklichter
+###### Art. 111[^523] Richtungsblinker und Warnblinklichter
 
 Motorwagen müssen mit Richtungsblinkern ausgerüstet sein. Fahrzeuge der Klassen M und N müssen zusätzlich über Warnblinklichter (Art. 78 Abs. 1) verfügen.
 
 ### 6. Kapitel: Weitere Anforderungen und Zusatzausrüstungen
 
-###### Art. 112 Spiegel und andere Einrichtungen für indirekte Sicht [^493]
+###### Art. 112 Spiegel und andere Einrichtungen für indirekte Sicht [^524]
 
 <sup>1</sup> Motorwagen müssen links und rechts aussen je einen Rückspiegel tragen, womit der Führer oder die Führerin die Fahrbahn seitlich neben dem Aufbau und nach hinten mindestens 100 m weit leicht überblicken kann.
 
@@ -2050,35 +2108,35 @@ Fahrzeuge der Klassen N<sub>2</sub> und N<sub>3</sub> müssen, zusätzlich zu de
 
 - a. mit einem Frontspiegel; davon ausgenommen sind Fahrzeuge der Klasse N<sub>2</sub> mit einem Gesamtgewicht bis 7,50 t;
 - b. auf beiden Seiten mit einem grosswinkligen Aussenspiegel beziehungsweise einem Weitwinkelspiegel; und
-- c. auf der dem Lenkrad gegenüberliegenden Seite mit einem Anfahr- oder Rampenspiegel. Fahrzeuge der Klasse N<sub>2</sub> mit einem Gesamtgewicht bis 7,50 t benötigen den Anfahr- oder Rampenspiegel nur, wenn dieser in einer Höhe von mindestens 2 m über dem Boden angebracht werden kann.[^494]
+- c. auf der dem Lenkrad gegenüberliegenden Seite mit einem Anfahr- oder Rampenspiegel. Fahrzeuge der Klasse N<sub>2</sub> mit einem Gesamtgewicht bis 7,50 t benötigen den Anfahr- oder Rampenspiegel nur, wenn dieser in einer Höhe von mindestens 2 m über dem Boden angebracht werden kann.[^525]
 
-<sup>4bis</sup> Die Anforderungen an die Spiegel nach Absatz 4 und deren Anbringung richten sich nach der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 46.[^495]
+<sup>4bis</sup> Die Anforderungen an die Spiegel nach Absatz 4 und deren Anbringung richten sich nach der Verordnung (EU) 2019/2144 oder dem UNECE-Reglement Nr. 46.[^526]
 
-<sup>4ter</sup> Anstelle der Spiegel nach den Absätzen 1–4 sind andere Einrichtungen zulässig, die es dem Führer oder der Führerin ermöglichen, dasselbe Sichtfeld einzusehen, sofern diese Einrichtungen dem UNECE-Reglement Nr. 46 entsprechen.[^496]
+<sup>4ter</sup> Anstelle der Spiegel nach den Absätzen 1–4 sind andere Einrichtungen zulässig, die es dem Führer oder der Führerin ermöglichen, dasselbe Sichtfeld einzusehen, sofern diese Einrichtungen dem UNECE-Reglement Nr. 46 entsprechen.[^527]
 
-<sup>5</sup> Bei Motorwagen, bei denen Fahrzeugteile, Arbeits- oder Zusatzgeräte nach vorne mehr als 3,00 m, jedoch höchstens 4,00 m, vor die Mitte der Lenkvorrichtung reichen, sind Seitenblickspiegel erforderlich. Ausgenommen sind Fahrzeuge mit Schneeräumgeräten. Die Seitenblickspiegel müssen als Weitwinkelspiegel ausgeführt und bei rechteckiger oder ovaler Form im Querformat ausgerichtet sein. Sie müssen eine konvexe Spiegelfläche von je 500 cm<sup>2</sup> aufweisen. Sie sind möglichst weit vorne anzubringen und dürfen vom vordersten Punkt höchstens 2,50 m zurückversetzt sein. Anstelle der Seitenblickspiegel kann ein geprüftes Kamera-Monitor-System nach Absatz 6 verwendet werden.[^497]
+<sup>5</sup> Bei Motorwagen, bei denen Fahrzeugteile, Arbeits- oder Zusatzgeräte nach vorne mehr als 3,00 m, jedoch höchstens 4,00 m, vor die Mitte der Lenkvorrichtung reichen, sind Seitenblickspiegel erforderlich. Ausgenommen sind Fahrzeuge mit Schneeräumgeräten. Die Seitenblickspiegel müssen als Weitwinkelspiegel ausgeführt und bei rechteckiger oder ovaler Form im Querformat ausgerichtet sein. Sie müssen eine konvexe Spiegelfläche von je 500 cm<sup>2</sup> aufweisen. Sie sind möglichst weit vorne anzubringen und dürfen vom vordersten Punkt höchstens 2,50 m zurückversetzt sein. Anstelle der Seitenblickspiegel kann ein geprüftes Kamera-Monitor-System nach Absatz 6 verwendet werden.[^528]
 
-<sup>6</sup> Bei Motorwagen, bei denen vorübergehend angebrachte Zusatzgeräte nach vorne mehr als 4,00 m vor die Mitte der Lenkvorrichtung reichen (Art. 164 Abs. 1), ist ein geprüftes Kamera-Monitor-System erforderlich. Ausgenommen sind Fahrzeuge mit Schneeräumgeräten. Die Seitenblick-Kameras des Kamera-Monitor-Systems sind möglichst weit vorne anzubringen und dürfen vom vordersten Punkt des Zusatzgeräts höchstens 2,50 m zurückversetzt sein. Die Anforderungen an das Kamera-Monitor-System richten sich nach Anhang 13.[^498]
+<sup>6</sup> Bei Motorwagen, bei denen Arbeits- oder Zusatzgeräte nach vorne mehr als 4,00 m vor die Mitte der Lenkvorrichtung reichen (Art. 94 Abs. 1<sup>quinquies</sup>), ist ein geprüftes Kamera-Monitor-System erforderlich. Ausgenommen sind Fahrzeuge mit Schneeräumgeräten. Die Seitenblick-Kameras des Kamera-Monitor-Systems sind möglichst weit vorne anzubringen und dürfen vom vordersten Punkt des Zusatzgeräts höchstens 2,50 m zurückversetzt sein. Die Anforderungen an das Kamera-Monitor-System richten sich nach Anhang 13.[^529]
 
-###### Art. 113[^499]
+###### Art. 113[^530]
 
-###### Art. 114[^500] Unterlegkeil, Feuerlöscher
+###### Art. 114[^531] Unterlegkeil, Feuerlöscher
 
 <sup>1</sup> Schwere Motorwagen müssenmit mindestens einem leicht zugänglichen Unterlegkeil (Art. 90 Abs. 3) ausgerüstet sein.
 
-<sup>2</sup> Auf schweren Transportmotorwagen müssen leicht zugänglich ein oder mehrere zur Verwendung auf Fahrzeugen geeignete Feuerlöscher vorhanden sein, die dem Stand der Technik entsprechen, wie er insbesondere in der Norm EN 3 beschrieben ist. Die Feuerlöscher müssen insgesamt mindestens 6 kg Füllung aufweisen.[^501]
+<sup>2</sup> Auf schweren Transportmotorwagen müssen leicht zugänglich ein oder mehrere zur Verwendung auf Fahrzeugen geeignete Feuerlöscher vorhanden sein, die dem Stand der Technik entsprechen, wie er insbesondere in der Norm EN 3 beschrieben ist. Die Feuerlöscher müssen insgesamt mindestens 6 kg Füllung aufweisen.[^532]
 
-<sup>3</sup> Die Anforderungen an die Kontrolle und Instandhaltung der nach dieser Verordnung oder nach der SDR vorgeschriebenen Feuerlöscher richten sich nach den Angaben des Geräteherstellers. Eine Wartung ist mindestens alle drei Jahre durchzuführen; der Termin (Monat/Jahr) für die jeweils nächste Wartung ist auf dem Feuerlöscher anzugeben. Vorbehalten bleiben weitergehende Bestimmungen der SDR.[^502]
+<sup>3</sup> Die Anforderungen an die Kontrolle und Instandhaltung der nach dieser Verordnung oder nach der SDR vorgeschriebenen Feuerlöscher richten sich nach den Angaben des Geräteherstellers. Eine Wartung ist mindestens alle drei Jahre durchzuführen; der Termin (Monat/Jahr) für die jeweils nächste Wartung ist auf dem Feuerlöscher anzugeben. Vorbehalten bleiben weitergehende Bestimmungen der SDR.[^533]
 
-###### Art. 115[^503] Diebstahlsicherung
+###### Art. 115[^534] Diebstahlsicherung
 
 Personenwagen müssen über Tür- und Zündschloss sowie über eine wirksame, auf der Fahrt ungefährliche Diebstahlsicherung (z. B. Lenk- oder Getriebeschloss, Schalthebelverriegelung) verfügen; bei Personenwagen ohne geschlossenen Aufbau sind Türschlösser nicht erforderlich. Andere Motorwagen müssen eine Vorrichtung aufweisen, mit der sie wirksam gegen unbefugte Benützung gesichert werden können.
 
 ###### Art. 116 Überfallwarnanlagen
 
-Motorwagen zum berufsmässigen Personentransport und Fahrzeuge zum Transport von Geld und Wertsachen dürfen mit Bewilligung der Zulassungsbehörde durch Eintrag im Fahrzeugausweis mit einer Alarmanlage versehen sein, die aus zwei Starktonhupen besteht, von denen eine einen tiefen Dauerton, die andere einen höheren unterbrochenen Ton abgibt.[^504] Die Lautstärke, die Frequenzen sowie die Messbedingungen richten sich nach Anhang 11.
+Motorwagen zum berufsmässigen Personentransport und Fahrzeuge zum Transport von Geld und Wertsachen dürfen mit Bewilligung der Zulassungsbehörde durch Eintrag im Fahrzeugausweis mit einer Alarmanlage versehen sein, die aus zwei Starktonhupen besteht, von denen eine einen tiefen Dauerton, die andere einen höheren unterbrochenen Ton abgibt.[^535] Die Lautstärke, die Frequenzen sowie die Messbedingungen richten sich nach Anhang 11.
 
-###### Art. 116a[^505] Recyclingfähigkeit
+###### Art. 116a[^536] Recyclingfähigkeit
 
 Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> müssen bezüglich der Recyclingfähigkeit der Richtlinie 2005/64/EG entsprechen. Ausgenommen sind Fahrzeuge eines Typs mit einer EG-Kleinserien-Typengenehmigung oder von dem jährlich nicht mehr als 100 Stück hergestellt werden.
 
@@ -2090,142 +2148,145 @@ Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> müssen bezüglich der Rec
 
 <sup>1</sup> Die Geschwindigkeit kann, soweit erforderlich, beschränkt werden, wenn technische Eigenheiten, namentlich ungewöhnliche Lenkungen oder ungenügende Bremsmöglichkeiten oder fehlende Federung, dies erfordern.
 
-<sup>2</sup> Motorwagen mit einer bauartbedingten, zulässigen, von der Behörde oder vom Bundesrat (Art. 5 Abs. 1 Bst. b VRV[^506]) beschränkten Höchstgeschwindigkeit von weniger als 80 km/h müssen hinten gut sichtbar ein Höchstgeschwindigkeitszeichen mit der entsprechenden Zahl nach Anhang 4 tragen. Die Höchstgeschwindigkeit ist im Fahrzeugausweis einzutragen.[^507]
+<sup>2</sup> Motorwagen mit einer bauartbedingten, zulässigen, von der Behörde oder vom Bundesrat (Art. 5 Abs. 1 Bst. b VRV[^537]) beschränkten Höchstgeschwindigkeit von weniger als 80 km/h müssen hinten gut sichtbar ein Höchstgeschwindigkeitszeichen mit der entsprechenden Zahl nach Anhang 4 tragen. Die Höchstgeschwindigkeit ist im Fahrzeugausweis einzutragen.[^538]
 
 ###### Art. 118 Motorwagen mit einer Höchstgeschwindigkeit bis 45 km/h
 
 Für Motorwagen, deren Höchstgeschwindigkeit 45 km/h nicht überschreiten kann, gelten folgende Ausnahmen:
 
 - a. Eine Mindestmotorleistung wird nicht verlangt (Art. 97 Abs. 2).
-- b.[^508] Reifen unterschiedlicher Bauart (Radialreifen/Diagonalreifen) an demselben Fahrzeug sind zulässig (Art. 58 Abs. 3). Ein Genehmigungs- oder Prüfzeichen ist nicht erforderlich (Art. 58 Abs. 7).
-- c.[^509] Die Betriebsbremse muss nicht als Zweikreisbremse gebaut sein. Die Betriebsbremse muss auf alle Räder wirken, kann jedoch an einer Achse vor dem Achsdifferential angeordnet sein. Die Dauerbremse ist nicht erforderlich (Art. 103).
+- b.[^539] Reifen unterschiedlicher Bauart (Radialreifen/Diagonalreifen) an demselben Fahrzeug sind zulässig (Art. 58 Abs. 3). Ein Genehmigungs- oder Prüfzeichen ist nicht erforderlich (Art. 58 Abs. 7).
+- c.[^540] Die Betriebsbremse muss nicht als Zweikreisbremse gebaut sein. Die Betriebsbremse muss auf alle Räder wirken, kann jedoch an einer Achse vor dem Achsdifferential angeordnet sein. Die Dauerbremse ist nicht erforderlich (Art. 103).
 - d. Die Windschutzscheibe und die Führerkabine sind nicht erforderlich (Art. 105).
 - e. Die Bestimmung über die Türscharniere (Art. 71 Abs. 2) ist nicht anwendbar.
-- f. Fernlichter sind nicht erforderlich (Art. 109 Abs. l Bst. a).
-- g.[^510] Eine Scheibenwaschanlage ist nicht erforderlich (Art. 81 Abs. 1).
-- h.[^511] …
-- i.[^512] Feuerlöscher (Art. 114 Abs. 2) sind nicht erforderlich.
+- f.[^541] Fernlichter und ein Notbremslichtsystem sind nicht erforderlich (Art. 109 Abs. 1 Bst. a und 1<sup>ter</sup>).
+- g.[^542] Eine Scheibenwaschanlage ist nicht erforderlich (Art. 81 Abs. 1).
+- h.[^543] Ein Antiblockier- und Notbremsassistenzsystem, Fahrdynamik-Regelsystem, Spurhaltewarnsystem, Notfall-Spurhalteassistenzsystem, Warnsystem bei Müdigkeit und nachlassender Aufmerksamkeit, Warnsystem bei nachlassender Konzentration, Reifendruck-Überwachungssystem, Totwinkel-Assistenzsystem und System zur Warnung vor Kollisionen mit Fussgängern und Fussgängerinnen sowie Radfahrern und Radfahrerinnen gemäss Artikel 103 Absätze 5 und 6 sind nicht erforderlich.
+- i.[^544] Feuerlöscher (Art. 114 Abs. 2) sind nicht erforderlich.
+- j.[^545] Rückfahr-Assistenzsysteme können von der Verordnung (EU) 2019/2144 abweichen, müssen aber mindestens ein gleichwertiges Schutzniveau bieten (Art. 103 Abs. 5 und 6).
 
-###### Art. 118a[^513] Land- und forstwirtschaftliche Traktoren mit einer Höchstgeschwindigkeit bis 40 km/h[^514]
+###### Art. 118a[^546] Land- und forstwirtschaftliche Traktoren mit einer Höchstgeschwindigkeit bis 40 km/h[^547]
 
-<sup>1</sup> Für land- und forstwirtschaftliche Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis 40 km/h gelten neben den Erleichterungen von Artikel 118 auch diejenigen von Artikel 119 Buchstaben a, d und e.[^515]
+<sup>1</sup> Für land- und forstwirtschaftliche Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis 40 km/h gelten neben den Erleichterungen von Artikel 118 auch diejenigen von Artikel 119 Buchstaben a, d und e.[^548]
 
 <sup>2</sup> Die Bestimmungen über den seitlichen Abstand der Abblend- und Nebellichter sowie über den Zwischenraum der Abblendlichter gelten nicht (Anh. 10 Ziff. 21 und 23).
 
-<sup>3</sup> …[^516]
+<sup>3</sup> …[^549]
 
 ###### Art. 119 Motorwagen mit einer Höchstgeschwindigkeit bis 30 km/h
 
 Für Motorwagen, deren Höchstgeschwindigkeit 30 km/h nicht überschreiten kann, gelten zusätzlich zu den Erleichterungen von Artikel 118 folgende Erleichterungen:
 
-- a.[^517] Das Adhäsionsgewicht darf weniger als 25 Prozent des Betriebsgewichts betragen (Art. 39 Abs. 3).
+- a.[^550] Das Adhäsionsgewicht darf weniger als 25 Prozent des Betriebsgewichts betragen (Art. 39 Abs. 3).
 - b. Der Motor muss nicht vom Führersitz aus in Gang gesetzt werden können (Art. 97 Abs. 1).
-- c.[^518] Ein Geschwindigkeitsmesser (Art. 55) ist nicht erforderlich.
+- c.[^551] Ein Geschwindigkeitsmesser (Art. 55) ist nicht erforderlich.
 - d. Die Reifen müssen kein Profil aufweisen (Art. 58 Abs. 4).
 - e. Spikesreifen müssen nicht auf allen Rädern eines Fahrzeuges montiert sein (Art. 61 Abs. 2).
-- f.[^519] Die Betriebsbremse muss nur auf die Räder einer Achse wirken. Sie kann vor den Achsdifferentialen angeordnet sein, wenn zwei Achsen gebremst sind. Die Hilfsbremse muss nicht abstufbar sein und kann alle mechanischen Übertragungsteile der Betriebsbremse mitbenutzen.
+- f.[^552] Die Betriebsbremse muss nur auf die Räder einer Achse wirken. Sie kann vor den Achsdifferentialen angeordnet sein, wenn zwei Achsen gebremst sind. Die Hilfsbremse muss nicht abstufbar sein und kann alle mechanischen Übertragungsteile der Betriebsbremse mitbenutzen.
 - g. Radabdeckungen sind nicht erforderlich (Art. 66 Abs. 2).
 - h. Der Führersitz ist nicht erforderlich. Der Fahrzeugführer oder die -führerin kann stehen. Ist ein Führersitz vorhanden, so muss dieser weder verstellbar sein noch eine Rückenlehne aufweisen (Art. 107 Abs. 1).
-- i.[^520] Sicherheitsgurten sind nicht erforderlich, ausser bei Traktoren und Motorkarren mit geprüfter Schutzeinrichtung gegen das Überrollen.
+- i.[^553] Sicherheitsgurten sind nicht erforderlich, ausser bei Traktoren und Motorkarren mit geprüfter Schutzeinrichtung gegen das Überrollen.
 - k. Die Abblendlichter müssen die Fahrbahn auf 30 m genügend beleuchten. Eine Hell-Dunkel-Grenze (Art. 74 Abs. 2) ist nicht erforderlich, wenn die Begrenzung des Lichtbündels eine korrekte Einstellung zulässt.
 - l. Bremslichter sind nicht erforderlich (Art. 75 Abs. 3).
-- m.[^521] Die Bestimmungen über den seitlichen Abstand und den Zwischenraum der Abblendlichter, der Tagfahrlichter, der Richtungsblinker und der Nebellichter (Art. 76 Abs. 5 und Anhang 10 Ziff. 21 und 23) gelten nicht.
+- m.[^554] Die Bestimmungen über den seitlichen Abstand und den Zwischenraum der Abblendlichter, der Tagfahrlichter, der Richtungsblinker und der Nebellichter (Art. 76 Abs. 5 und Anhang 10 Ziff. 21 und 23) gelten nicht.
 - n. Rückspiegel (Art. 112) an Fahrzeugen, die einen offenen Führersitz mit freier Sicht nach hinten und keine hintere Ladefläche aufweisen und für die der Fahrzeughersteller oder die -herstellerin keine Garantie für die zulässige Anhängelast abgibt, sind nicht erforderlich.
 - o. Die Scheibenwischer dürfen handbetätigt sein (Art. 81).
-- p.[^522] Kopfstützen sind nicht erforderlich (Art. 106 Abs. 4).
-- q.[^523] Tankabteile oder Schwallwände sind nicht erforderlich (Art. 125 Abs. 1).
-- r.[^524] …
-- s.[^525] Die Bestimmungen der Artikel 104*a* Absatz 1 und 104*b* Absatz 1 über den Insassenschutz beim Front- und beim Seitenaufprall gelten nicht.
-- t.[^526] Quer zur Fahrtrichtung angeordnete Sitze sind zulässig (Art. 107 Abs. 1<sup>bis</sup>).
+- p.[^555] Kopfstützen sind nicht erforderlich (Art. 106 Abs. 4).
+- q.[^556] Tankabteile oder Schwallwände sind nicht erforderlich (Art. 125 Abs. 1).
+- r.[^557] …
+- s.[^558] Die Bestimmungen der Artikel 104*a* Absatz 1 und 104*b* Absatz 1 über den Insassenschutz beim Front- und beim Seitenaufprall gelten nicht.
+- t.[^559] Quer zur Fahrtrichtung angeordnete Sitze sind zulässig (Art. 107 Abs. 1<sup>bis</sup>).
 
 ###### Art. 120 Motorwagen mit einer Höchstgeschwindigkeit bis 15 km/h
 
 Für Motorwagen, deren Höchstgeschwindigkeit 15 km/h nicht überschreiten kann, gelten zusätzlich zu den Erleichterungen der Artikel 118 und 119 folgende Erleichterungen:
 
 - a. Die Betriebsbremse kann vor dem Differential (z. B. auf die Getriebeausgangswelle oder die Kardanwelle) wirken (Art. 127 Abs. 1).
-- b.[^527] Verbindungseinrichtungen müssen nicht gekennzeichnet sein (Art. 91);
+- b.[^560] Verbindungseinrichtungen müssen nicht gekennzeichnet sein (Art. 91);
 - c. Abblendlichter sind nicht erforderlich (Art. 74 Abs. 2).
 - d. Die akustische Warnvorrichtung ist nicht erforderlich (Art. 82 Abs. 1).
-- e.[^528] Die Reifen müssen nicht gekennzeichnet sein (Art. 58 Abs. 6).
+- e.[^561] Die Reifen müssen nicht gekennzeichnet sein (Art. 58 Abs. 6).
 
-###### Art. 120a[^529] Motorwagen mit einer Höchstgeschwindigkeit bis 10 km/h
+###### Art. 120a[^562] Motorwagen mit einer Höchstgeschwindigkeit bis 10 km/h
 
 Für Motorwagen, deren Höchstgeschwindigkeit 10 km/h nicht überschreiten kann, gelten zusätzlich zu den Erleichterungen der Artikel 118, 119 und 120 folgende Erleichterungen:
 
-- a.[^530] Beleuchtungsvorrichtungen müssen nicht fest angebracht sein (Art. 109). Ist eine Beleuchtung erforderlich (Art. 41 SVG; Art. 30, 31 und 39 VRV[^531]), so muss mindestens ein von vorn und hinten sichtbares, nicht blendendes gelbes Licht auf der Seite des Verkehrs angebracht sein.
+- a.[^563] Beleuchtungsvorrichtungen müssen nicht fest angebracht sein; ist eine Beleuchtung erforderlich (Art. 41 SVG, Art. 30, 31 und 39 VRV[^564]), so muss mindestens ein von vorn und hinten sichtbares, nicht blendendes gelbes Licht auf der Seite des Verkehrs angebracht sein.
 - b. Richtungsblinker sind nicht erforderlich, wenn die Handzeichen zur Richtungsanzeige von vorne und hinten deutlich wahrgenommen werden können.
 
 #### 2. Abschnitt: Gesellschaftswagen (einschliesslich Gelenk- und Trolleybusse) und Kleinbusse
 
-###### Art. 121 Innenraum[^532]
+###### Art. 121 Innenraum, Aufbau[^565]
 
-<sup>1</sup> …[^533]
+<sup>1</sup> …[^566]
 
 <sup>2</sup> Durchgänge und Stehplätze müssen gleitsicher sein. Zusätzliche Sitzplätze im Mittelgang sind unzulässig. Die Mindesthöhe der Durchgänge beträgt:
 
-| a.[^534] bei einstöckigen Gesellschaftswagen mit mehr als 23 Sitzplätzen einschliesslich Führer oder Führerin sowie bei Stehplätzen | 1,80 m |
+| a.[^567] bei einstöckigen Gesellschaftswagen mit mehr als 23 Sitzplätzen einschliesslich Führer oder Führerin sowie bei Stehplätzen | 1,80 m |
 |---|---|
-| b.[^535] bei Gesellschaftswagen mit höchstens 23 Sitzplätzen einschliesslich Führer oder Führerin | 1,50 m |
+| b.[^568] bei Gesellschaftswagen mit höchstens 23 Sitzplätzen einschliesslich Führer oder Führerin | 1,50 m |
 | [tab] |  |
-| c.[^536] bei doppelstöckigen Gesellschaftswagen |  |
+| c.[^569] bei doppelstöckigen Gesellschaftswagen |  |
 | 1. im oberen Stock | 1,50 m |
 | 2. im unteren Stock | 1,77 m |
 | 3. im unteren Stock im Bereich über oder hinter der Hinterachse | 1,62 m |
-| d. bei Kleinbussen, ausgenommen Schulbussen | 1,50 m.[^537] |
+| d. bei Kleinbussen, ausgenommen Schulbussen | [tab]1,50 m.[^570] |
 
-<sup>2bis</sup> In doppelstöckigen Gesellschaftswagen der Klassen I und II, bei denen im oberen Stock mehr als 50 Fahrgäste transportiert werden können, müssen die beiden Stöcke über zwei Treppen miteinander verbunden sein. Bei Fahrzeugen der Klasse III gilt diese Bestimmung, wenn im oberen Stock mehr als 30 Fahrgäste transportiert werden können.[^538]
+<sup>2bis</sup> In doppelstöckigen Gesellschaftswagen der Klassen I und II, bei denen im oberen Stock mehr als 50 Fahrgäste transportiert werden können, müssen die beiden Stöcke über zwei Treppen miteinander verbunden sein. Bei Fahrzeugen der Klasse III gilt diese Bestimmung, wenn im oberen Stock mehr als 30 Fahrgäste transportiert werden können.[^571]
 
 <sup>3</sup> Der Fahrgastraum muss elektrische Beleuchtung haben. Ist er vom Führerraum getrennt, so müssen die Mitfahrenden Nothalte veranlassen können.
 
 <sup>4</sup> Aus den Gepäckträgern darf Gepäck auch bei starkem Bremsen nicht herunterfallen können.
 
-###### Art. 122 Sitz- und Stehplätze[^539]
+<sup>5</sup> Gesellschaftswagen müssen bezüglich Festigkeit ihres Aufbaus der Verordnung (EU) 2019/2144 oder dem UNECE-Reglement Nr. 66 entsprechen.[^572]
 
-<sup>1</sup> Bei Gesellschaftswagen muss der Führersitz von den übrigen Sitzen abgetrennt sein. In Fahrzeugen mit Stehplätzen muss dem Führer oder der Führerin während der Fahrt freie Sicht in einem Winkel von je 90° nach rechts und links gesichert sein.[^540] Wo dies aus betrieblichen Gründen nötig ist, sind Schranken oder dergleichen anzubringen.[^541]
+###### Art. 122 Sitz- und Stehplätze[^573]
+
+<sup>1</sup> Bei Gesellschaftswagen muss der Führersitz von den übrigen Sitzen abgetrennt sein. In Fahrzeugen mit Stehplätzen muss dem Führer oder der Führerin während der Fahrt freie Sicht in einem Winkel von je 90° nach rechts und links gesichert sein.[^574] Wo dies aus betrieblichen Gründen nötig ist, sind Schranken oder dergleichen anzubringen.[^575]
 
 <sup>2</sup> Die Zahl der erlaubten Sitz- und Stehplätze ist im Fahrzeug gut sichtbar anzugeben.
 
-<sup>3</sup> …[^542]
+<sup>3</sup> …[^576]
 
 ###### Art. 123 Türen, Notausstiege, zusätzliche Ausrüstung
 
-<sup>1</sup> Gesellschaftswagen müssen auf der rechten Seite eine Türe mit mindestens 0,65 m lichter Weite sowie eine weitere Türe mit wenigstens 0,55 m lichter Weite haben.[^543]
+<sup>1</sup> Gesellschaftswagen müssen auf der rechten Seite eine Türe mit mindestens 0,65 m lichter Weite sowie eine weitere Türe mit wenigstens 0,55 m lichter Weite haben.[^577]
 
-<sup>2</sup> Die Anforderungen an das Öffnen von Türen bei Gesellschaftswagen richten sich nach dem UNECE-Reglement Nr. 107.[^544]
+<sup>2</sup> Die Anforderungen an das Öffnen von Türen bei Gesellschaftswagen richten sich nach dem UNECE-Reglement Nr. 107.[^578]
 
 <sup>3</sup> Gesellschaftswagen und Kleinbusse benötigen Notausstiege mit einer lichten Weite von mindestens 0,60 m auf 0,43 m. Die Anzahl (n) richtet sich nach folgender Formel:
 
-[Bild]Türen zählen ebenfalls als Notausstiege. Die Notausstiege sind deutlich zu kennzeichnen und möglichst gleichmässig auf beiden Fahrzeugseiten anzuordnen. Sie müssen sich rasch und leicht öffnen oder freimachen lassen. Erforderliche Werkzeuge sind gut sichtbar und griffbereit anzuordnen.[^545]
+[Bild]Türen zählen ebenfalls als Notausstiege. Die Notausstiege sind deutlich zu kennzeichnen und möglichst gleichmässig auf beiden Fahrzeugseiten anzuordnen. Sie müssen sich rasch und leicht öffnen oder freimachen lassen. Erforderliche Werkzeuge sind gut sichtbar und griffbereit anzuordnen.[^579]
 
-<sup>4</sup> In Gesellschaftswagen muss eine Bordapotheke mit noch nicht überschrittenem Ablaufdatum nach der DIN-Norm 13164 vorhanden sein.[^546]
+<sup>4</sup> In Gesellschaftswagen muss eine Bordapotheke mit noch nicht überschrittenem Ablaufdatum nach der DIN-Norm 13164 vorhanden sein.[^580]
 
-<sup>5</sup> Gesellschaftswagen müssen bezüglich Brandschutz dem UNECE-Reglement Nr. 107 entsprechen.[^547]
+<sup>5</sup> Die Anforderungen an den Brandschutz von Gesellschaftswagen richten sich nach der Verordnung (EU) 2019/2144 oder den UNECE-Reglementen Nr. 107 und Nr. 118.[^581]
 
-###### Art. 123a[^548] Schulbusse, Zeichen für Schülertransporte
+###### Art. 123a[^582] Schulbusse, Zeichen für Schülertransporte
 
-<sup>1</sup> Schulbusse sind Kleinbusse und Gesellschaftswagen mit reduzierten Platz- und Innenraumabmessungen sowie reduziertem Personengewicht. Sie werden nur zugelassen, wenn der Bericht einer vom ASTRA anerkannten Prüfstelle bestätigt, dass ein gleichwertiger Schutz vorliegt wie mit Kinderrückhaltesystemen nach dem UNECE-Reglement Nr. 44/03 für die betreffende Altersgruppe oder wie mit Kinderrückhaltesystemen nach dem UNECE-Reglement Nr. 129.[^549]
+<sup>1</sup> Schulbusse sind Kleinbusse und Gesellschaftswagen mit reduzierten Platz- und Innenraumabmessungen sowie reduziertem Personengewicht. Sie werden nur zugelassen, wenn der Bericht einer vom ASTRA anerkannten Prüfstelle bestätigt, dass sie für die betreffende Altersgruppe einen gleichwertigen Schutz bieten wie Kinderrückhaltesysteme nach dem UNECE-Reglement Nr. 129 oder dem UNECE-Reglement Nr. 44, abweichend von Artikel 3*a* Absatz 1 in der Fassung der Änderungsserie 03 oder einer nachfolgenden Änderungsserie.[^583]
 
 <sup>2</sup> Kleinbusse und Gesellschaftswagen, die für Schülertransporte verwendet werden, dürfen vorn und hinten mit dem entsprechenden Kennzeichen nach Anhang 4 versehen sein. Dieses muss verdeckt oder entfernt werden, wenn das Fahrzeug nicht für Schülertransporte verwendet wird.
 
 #### 3. Abschnitt: Sattelschlepper
 
-###### Art. 124 …[^550]
+###### Art. 124 …[^584]
 
 <sup>1</sup> Ist ein Sattelanhänger dauerhaft mit dem Schlepper verbunden oder verkehrt ein Sattelmotorfahrzeug mit Händlerschildern, so kann das hintere Schild als Schild des Anhängers verwendet werden.
 
-<sup>2</sup> …[^551]
+<sup>2</sup> …[^585]
 
 #### 4. Abschnitt: Motorwagen mit Tank- oder Siloaufbauten
 
 ###### Art. 125
 
-<sup>1</sup> Tanks zum Transport von Stoffen in flüssigem Zustand, die keine gefährlichen Güter nach der SDR[^552] sind, müssen Tankabteile oder durch Schwallwände unterteilte Abschnitte aufweisen, deren Rauminhalte höchstens 7500 l betragen.[^553]
+<sup>1</sup> Tanks zum Transport von Stoffen in flüssigem Zustand, die keine gefährlichen Güter nach der SDR[^586] sind, müssen Tankabteile oder durch Schwallwände unterteilte Abschnitte aufweisen, deren Rauminhalte höchstens 7500 l betragen.[^587]
 
-<sup>1bis</sup> Die Fläche der Schwallwände muss jeweils mindestens 70 Prozent der Querschnittsfläche des Tankkörpers entsprechen.[^554]
+<sup>1bis</sup> Die Fläche der Schwallwände muss jeweils mindestens 70 Prozent der Querschnittsfläche des Tankkörpers entsprechen.[^588]
 
-<sup>1ter</sup> Die Zulassungsbehörde kann Tanks ohne Schwallwände oder ohne Tankabteile zulassen, wenn sie für die transportierten Stoffe die Viskosität oder bestimmte Füllstände durch Eintrag im Fahrzeugausweis explizit vorschreibt.[^555]
+<sup>1ter</sup> Die Zulassungsbehörde kann Tanks ohne Schwallwände oder ohne Tankabteile zulassen, wenn sie für die transportierten Stoffe die Viskosität oder bestimmte Füllstände durch Eintrag im Fahrzeugausweis explizit vorschreibt.[^589]
 
-<sup>2</sup> Fahrzeuge mit Tanks oder Silos zum Transport von Stoffen, die keine gefährlichen Güter sind, müssen bei der breitesten Achse eine Distanz zwischen den äussersten Stellen der Auflagefläche der Reifen auf der Fahrbahn aufweisen, die mindestens 90 Prozent der Schwerpunkthöhe des gleichmässig beladenen Fahrzeugs beträgt.[^556]
+<sup>2</sup> Fahrzeuge mit Tanks oder Silos zum Transport von Stoffen, die keine gefährlichen Güter sind, müssen bei der breitesten Achse eine Distanz zwischen den äussersten Stellen der Auflagefläche der Reifen auf der Fahrbahn aufweisen, die mindestens 90 Prozent der Schwerpunkthöhe des gleichmässig beladenen Fahrzeugs beträgt.[^590]
 
 <sup>3</sup> Tankfahrzeuge zum Transport von Benzin müssen so gebaut und ausgerüstet sein, dass ein Umschlag nach Anhang 2 Ziffer 33 der LRV möglich ist.
 
@@ -2239,22 +2300,22 @@ Für Motorwagen, deren Höchstgeschwindigkeit 10 km/h nicht überschreiten kann,
 
 ###### Art. 127 Betriebsbremse
 
-1 Die Betriebsbremse muss zwei Kreise aufweisen und auf alle Räder wirken. Sie muss über eine Bedienungseinrichtung sowie über zwei getrennte Übertragungsvorrichtungen verfügen, von denen jede mindestens zwei auf verschiedenen Fahrzeugseiten liegende Räder bremst. Das Ausfallen eines Bremskreises muss für den Fahrzeugführer oder die -führerin deutlich erkennbar sein. Die Betriebsbremse muss mit den Rädern des Fahrzeugs über nicht auskuppelbare Teile verbunden sein und gleichmässig auf alle Räder derselben Achse wirken.[^557]
+<sup>1</sup> Die Betriebsbremse muss zwei Kreise aufweisen und auf alle Räder wirken. Sie muss über eine Bedienungseinrichtung sowie über zwei getrennte Übertragungsvorrichtungen verfügen, von denen jede mindestens zwei auf verschiedenen Fahrzeugseiten liegende Räder bremst. Das Ausfallen eines Bremskreises muss für den Fahrzeugführer oder die -führerin deutlich erkennbar sein. Die Betriebsbremse muss mit den Rädern des Fahrzeugs über nicht auskuppelbare Teile verbunden sein und gleichmässig auf alle Räder derselben Achse wirken.[^591]
 
 <sup>2</sup> Unmittelbar vor den Druckluft-Bremszylindern sind Prüfanschlüsse mit 8 mm oder 16 mm Durchmesser anzubringen.
 
 <sup>3</sup> Die Betriebsbremse des Arbeitsmotorwagens muss wirksam bleiben, wenn ein Anhänger sich unbeabsichtigt löst.
 
-<sup>4</sup> Zugfahrzeuge mit einer bewilligten Anhängelast von mehr als 5,00 t für druckluftgebremste Anhänger müssen mit Zweileitungs-Anhängerbremsen kompatibel sein. Die Schlauchkupplungen dürfen sich nicht falsch anschliessen lassen; die Anschlüsse dürfen keinen Absperrhahn aufweisen.[^558]
+<sup>4</sup> Zugfahrzeuge mit einer bewilligten Anhängelast von mehr als 5,00 t für druckluftgebremste Anhänger müssen mit Zweileitungs-Anhängerbremsen kompatibel sein. Die Schlauchkupplungen dürfen sich nicht falsch anschliessen lassen; die Anschlüsse dürfen keinen Absperrhahn aufweisen.[^592]
 
 <sup>5</sup>
 
 Wird die vorgeschriebene Bremswirkung nur mit Hilfe von Druckluft erreicht, so gelten folgende Anforderungen:
 
 - a. Das Druckluftsystem der Bremse muss gegen alle andern druckluftverbrauchenden Anlagen gesichert und gegen Frost geschützt sein.
-- b.[^559] Der Betriebsdruck am Kupplungskopf für die Anhängerbremsleitung sowie der Druck am Kupplungskopf für die Vorratsleitung richten sich nach Anhang 7.
+- b.[^593] Der Betriebsdruck am Kupplungskopf für die Anhängerbremsleitung sowie der Druck am Kupplungskopf für die Vorratsleitung richten sich nach Anhang 7.
 - c. Eine Vorrichtung (z. B. Manometer, optische oder akustische Warnvorrichtung) muss den Führer oder die Führerin warnen, wenn der Vorratsdruck der Behälter um mehr als ein Drittel unter den Sollwert abfällt.
-- d.[^560] Bei Betätigung der Anhängerbremse durch Druckabfall ist die Kupplung der Bremsleitung in gelber Farbe, jene der Vorratsleitung in roter Farbe zu kennzeichnen. Die Kupplung der Vorratsleitung ist in Fahrtrichtung gesehen links anzuordnen.
+- d.[^594] Bei Betätigung der Anhängerbremse durch Druckabfall ist die Kupplung der Bremsleitung in gelber Farbe, jene der Vorratsleitung in roter Farbe zu kennzeichnen. Die Kupplung der Vorratsleitung ist in Fahrtrichtung gesehen links anzuordnen.
 
 ###### Art. 128 Hilfs- und Feststellbremse
 
@@ -2266,7 +2327,7 @@ Wird die vorgeschriebene Bremswirkung nur mit Hilfe von Druckluft erreicht, so g
 
 ###### Art. 129 Dauerbremse
 
-<sup>1</sup> Arbeitsmotorwagen mit einem Garantiegewicht von mehr als 12,00 t müssen mit einer Dauerbremse versehen sein.[^561]
+<sup>1</sup> Arbeitsmotorwagen mit einem Garantiegewicht von mehr als 12,00 t müssen mit einer Dauerbremse versehen sein.[^595]
 
 <sup>2</sup> Die Dauerbremse kann eine gemeinsame Betätigungseinrichtung mit der Betriebsbremse aufweisen.
 
@@ -2274,21 +2335,15 @@ Wird die vorgeschriebene Bremswirkung nur mit Hilfe von Druckluft erreicht, so g
 
 <sup>1</sup> Federspeicherbremsen sind als Betriebs‑, Hilfs- und Feststellbremsen zulässig, wenn damit die entsprechenden Anforderungen erfüllt werden können. Dienen sie nur als Feststellbremse, so muss die Wirkung nicht abstufbar sein.
 
-<sup>2</sup> Federspeicherbremsen müssen bei Ausfall der üblichen Energiequelle mit einer Hilfslöseeinrichtung (z.B. mechanisch, hydraulisch oder mit Druckluft aus einem vom Federspeicher-Bremssystem unabhängigen Vorratsbehälter) gelöst werden können. Ausgenommen sind Arbeitsmotorwagen mit hydrostatischem Antrieb und einem Gesamtgewicht von nicht mehr als 5 t.[^562]
+<sup>2</sup> Federspeicherbremsen müssen bei Ausfall der üblichen Energiequelle mit einer Hilfslöseeinrichtung (z.B. mechanisch, hydraulisch oder mit Druckluft aus einem vom Federspeicher-Bremssystem unabhängigen Vorratsbehälter) gelöst werden können. Ausgenommen sind Arbeitsmotorwagen mit hydrostatischem Antrieb und einem Gesamtgewicht von nicht mehr als 5 t.[^596]
 
 <sup>3</sup> Federspeicher-Hilfsbremsen benötigen für die Druckluft keinen besonderen Behälter.
 
-###### Art. 131 Ladefläche, Radabdeckungen, Abmessungen[^563]
+###### Art. 131[^597] Transportraum, Radabdeckungen
 
-<sup>1</sup> Die Länge der Ladefläche darf das 1,4fache der grössten Spurweite – vorn oder hinten – nicht überschreiten und ihre Breite das Fahrzeug – ohne Zusatzgeräte – seitlich nicht überragen; dabei muss sich der Schwerpunkt der Ladefläche zwischen den Achsen befinden. Ist diese Bedingung nicht eingehalten, so darf die Ladefläche bei Fahrzeugen bis zu 1,50 t Leergewicht 1,50 m<sup>2</sup>, bei den übrigen 0,10 m<sup>2</sup> je 0,10 t des Fahrzeugleergewichts, jedenfalls aber 3,00 m<sup>2</sup> nicht übersteigen. Die für das Bedienungspersonal und die Arbeitsverrichtungen erforderlichen Plattformen gelten nicht als Ladefläche.
+<sup>1</sup> Arbeitsmotorwagen dürfen im Rahmen ihrer Zweckbestimmung Transporträume aufweisen. Für Raumanteile, die für Transportaufgaben vorgesehen sind, gelten hinsichtlich des Schutzes der Insassen und Insassinnen und der Einrichtungen für die Ladungssicherung die Anforderungen der entsprechenden Transportmotorwagen. Nicht als Transportraum gelten die für das Bedienpersonal und die Arbeitsverrichtungen erforderlichen Plattformen.
 
-<sup>2</sup> Ausgenommen von Absatz 1 sind Motorwagen nach Artikel 13 Absatz 2. Diese dürfen grössere Ladeflächen aufweisen.
-
-<sup>3</sup> Radabdeckungen (Art. 66 Abs. 2) dürfen aus technischen oder betrieblichen Gründen fehlen.
-
-<sup>4</sup> Nach vorne dürfen Fahrzeugteile oder Arbeitsgeräte höchstens 4,00 m vor die Mitte der Lenkvorrichtung reichen.[^564]
-
-<sup>5</sup> Vorübergehend angebrachte erforderliche Zusatzgeräte dürfen höchstens 5,00 m vor die Mitte der Lenkvorrichtung reichen.[^565]
+<sup>2</sup> Radabdeckungen (Art. 66 Abs. 2) dürfen aus technischen oder betrieblichen Gründen fehlen.
 
 ###### Art. 132 Beleuchtung
 
@@ -2298,21 +2353,21 @@ Wird die vorgeschriebene Bremswirkung nur mit Hilfe von Druckluft erreicht, so g
 
 #### 6. Abschnitt: Traktoren
 
-###### Art. 133 Zulassung, Ladefläche[^566]
+###### Art. 133 Zulassung, Ladefläche[^598]
 
-<sup>1</sup> Die Zulassung von Traktoren, die den Anforderungen an land- und forstwirtschaftliche Traktoren entsprechen, richtet sich nach Artikel 161 Absatz 5.[^567]
+<sup>1</sup> Die Zulassung von Traktoren, die den Anforderungen an land- und forstwirtschaftliche Traktoren entsprechen, richtet sich nach Artikel 161 Absatz 5.[^599]
 
-<sup>2</sup> …[^568]
+<sup>2</sup> …[^600]
 
-<sup>3</sup> Für die Anforderungen an Ladeflächen von Traktoren gilt Artikel 131 Absatz 1. Bei Traktoren der Klasse T4.3 darf die Länge der Ladefläche das 2,5-Fache der grössten Spurweite nicht überschreiten. Die Beschränkung von Länge und Breite der Ladefläche gilt nicht für aufgebaute und vom Fahrzeug angetriebene Geräte wie Ladewagen, Mistzetter und dergleichen.[^569]
+<sup>3</sup> Für die Anforderungen an Ladeflächen von Traktoren gilt Anhang XXVIII der Delegierten Verordnung (EU) 2015/208. Die Beschränkung von Länge und Breite der Ladefläche gilt nicht für aufgebaute und vom Fahrzeug angetriebene Geräte wie Ladewagen, Mistzetter und dergleichen.[^601]
 
 ###### Art. 134 Nutzlast, Bremsen
 
-<sup>1</sup> Die Nutzlast von Traktoren ist auf 50 Prozent des Fahrzeugleergewichts, jedoch auf höchstens 4,00 t, beschränkt. Diese Beschränkung gilt nicht für land- und forstwirtschaftliche Traktoren und für Traktoren ohne Ladefläche, Tank oder eine andere Möglichkeit zum Sachentransport.[^570]
+<sup>1</sup> Die Nutzlast von Traktoren ist auf 50 Prozent des Fahrzeugleergewichts, jedoch auf höchstens 4,00 t, beschränkt. Diese Beschränkung gilt nicht für land- und forstwirtschaftliche Traktoren und für Traktoren ohne Ladefläche, Tank oder eine andere Möglichkeit zum Sachentransport.[^602]
 
 <sup>2</sup> Traktoren mit einem Gesamtgewicht von mehr als 3,50 t müssen mit einer Dauerbremse versehen sein. Die übrigen Anforderungen an die Bremsanlage richten sich nach den Artikeln 126–130.
 
-#### 7. Abschnitt:[^571] Raupenfahrzeuge
+#### 7. Abschnitt:[^603] Raupenfahrzeuge
 
 ###### Art. 134a Erleichterungen für Raupenfahrzeuge
 
@@ -2323,7 +2378,7 @@ Für Raupenfahrzeuge gelten folgende Erleichterungen:
 - a. Ein Unterlegkeil (Art. 114 Abs. 1) ist nicht erforderlich;
 - b. Bei Fahrzeugen mit einer Höchstgeschwindigkeit bis 30 km/h und hydrostatischem Antrieb, der auch als Betriebsbremse dient, muss die Hilfsbremse nicht abstufbar sein (Art. 128 Abs. 2), wenn sie beim Ausfall des Antriebs selbsttätig wirkt.
 
-<sup>2</sup> Für Raupenfahrzeuge, die als Kleinbusse oder Gesellschaftswagen gelten, sind die Bestimmungen über die Mindesthöhe der Durchgänge (Art. 121 Abs. 2) sowie über die Anzahl und die Anordnung der Türen (Art. 123 Abs. 1) nicht anwendbar.[^572]
+<sup>2</sup> Für Raupenfahrzeuge, die als Kleinbusse oder Gesellschaftswagen gelten, sind die Bestimmungen über die Mindesthöhe der Durchgänge (Art. 121 Abs. 2) sowie über die Anzahl und die Anordnung der Türen (Art. 123 Abs. 1) nicht anwendbar.[^604]
 
 <sup>3</sup>
 
@@ -2331,12 +2386,12 @@ Für Pistenfahrzeuge gelten zusätzlich zu Absatz 1 folgende Erleichterungen:
 
 - a. Schutzvorrichtungen (Art. 67 Abs. 2) über den Raupen sind nicht erforderlich, wenn die Verletzungsgefahr auf andere Weise (z. B. durch Anbaugeräte) ausgeschlossen ist.
 - b. Können wegen der Bauart oder Verwendung des Fahrzeugs die Vorschriften über den seitlichen Abstand und die Anbringungshöhe (Anh. 10 Ziff. 2 und 3) nicht eingehalten werden, dürfen die Lichter, Rückstrahler und Richtungsblinker am Kabinenaufbau angebracht werden. Die Markierlichter müssen nicht fest angebracht sein. Sie sind jedoch nachts oder bei schlechter Witterung für Fahrten auf öffentlichen Strassen im vorgeschriebenen seitlichen Abstand anzubringen.
-- c.[^573] Die Heckmarkierungstafel (Art. 68 Abs. 4) und das Höchstgeschwindigkeitszeichen (Art. 117 Abs. 2) sind nicht erforderlich.
-- d.[^574] Die Bestimmungen über die selbsttätig arbeitenden Scheinwerfer-Verstelleinrichtungen und über die Scheinwerfer-Reinigungsanlagen bei Abblendlichtern nach Artikel 74 Absatz 4 sind nicht anwendbar.
+- c.[^605] Die Heckmarkierungstafel (Art. 68 Abs. 4) und das Höchstgeschwindigkeitszeichen (Art. 117 Abs. 2) sind nicht erforderlich.
+- d.[^606] Die Bestimmungen über die selbsttätig arbeitenden Scheinwerfer-Verstelleinrichtungen und über die Scheinwerfer-Reinigungsanlagen bei Abblendlichtern nach Artikel 74 Absatz 4 sind nicht anwendbar.
 
-## 3. Titel: Motorräder, Leicht‑, Klein- und dreirädrige Motorfahrzeuge[^575]
+## 3. Titel: Motorräder, Leicht‑, Klein- und dreirädrige Motorfahrzeuge[^607]
 
-### 1. Kapitel: Abmessungen, Gewichte, Plätze, Kennzeichnung[^576]
+### 1. Kapitel: Abmessungen, Gewichte, Plätze, Kennzeichnung[^608]
 
 ###### Art. 135 Abmessungen
 
@@ -2348,56 +2403,59 @@ Für Pistenfahrzeuge gelten zusätzlich zu Absatz 1 folgende Erleichterungen:
 | b. Breite | 2,00 |
 | c. Höhe | 2,50 |
 
-<sup>2</sup> Für Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 1 gelten folgende von Absatz 1 abweichende Abmessungen:[^577]
+<sup>2</sup> Für Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 1 gelten folgende von Absatz 1 abweichende Abmessungen:[^609]
 
 | Breite | 1,00 |
 |---|---|
 
-<sup>3</sup> Für Leichtmotorfahrzeuge mit geschlossenem Aufbau und für Motorschlitten gelten folgende von Absatz 1 abweichende Abmessungen:[^578]
+<sup>3</sup> Für Leichtmotorfahrzeuge mit geschlossenem Aufbau und für Motorschlitten gelten folgende von Absatz 1 abweichende Abmessungen:[^610]
 
 | a. Länge | 3,50 |
 |---|---|
-| b.[^579] Breite | 1,50 |
+| b.[^611] Breite | 1,50 |
 
 ###### Art. 136 Gewichte, Anhängelast, Kontrollschild
 
-<sup>1</sup> Bei Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen ist für die Kategorieneinteilung das Gewicht in fahrbereitem Zustand massgebend. Das Gewicht in fahrbereitem Zustand ist das Leergewicht (Art. 7 Abs. 1), jedoch ohne Sonderzubehör, ohne die Gewichte für die Speicherung von Alternativtreibstoffen und ohne Fahrzeugführer oder -führerin.[^580]
+<sup>1</sup> Bei Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen ist für die Kategorieneinteilung das Gewicht in fahrbereitem Zustand massgebend. Das Gewicht in fahrbereitem Zustand ist das Leergewicht (Art. 7 Abs. 1), jedoch ohne Sonderzubehör, ohne die Gewichte für die Speicherung von Alternativtreibstoffen und ohne Fahrzeugführer oder -führerin.[^612]
 
-<sup>1bis</sup> Bei Leicht-, Klein- und dreirädrigen Motorfahrzeugen sowie bei Kleinmotorrädern nach Artikel 14 Buchstabe b Ziffer 2 darf das Gewicht des Sonderzubehörs maximal 10 Prozent des Gewichts nach Absatz 1 betragen. Als Sonderzubehör gilt die Ausrüstung, die über die vom Hersteller angebotene Standardausrüstung hinausgeht. Aufbau, Führerkabine, Scheiben und Türen gelten nicht als Sonderzubehör.[^581]
+<sup>1bis</sup> Bei Leicht-, Klein- und dreirädrigen Motorfahrzeugen sowie bei Kleinmotorrädern nach Artikel 14 Buchstabe b Ziffer 2 darf das Gewicht des Sonderzubehörs maximal 10 Prozent des Gewichts nach Absatz 1 betragen. Als Sonderzubehör gilt die Ausrüstung, die über die vom Hersteller angebotene Standardausrüstung hinausgeht. Aufbau, Führerkabine, Scheiben und Türen gelten nicht als Sonderzubehör.[^613]
 
 <sup>1ter</sup>
 
 Als Gewichte für die Speicherung von Alternativtreibstoffen gelten:
 
 - a. das Gewicht der Behälter für die Speicherung von komprimierter Luft zum Antrieb von Druckluftfahrzeugen;
-- b. das Gewicht des Zufuhrsystems für gasförmige Treibstoffe und der Behälter für gasförmige Treibstoffe bei Fahrzeugen mit Einstoff-, Zweistoff- oder Mehrstoffbetrieb.[^582]
+- b. das Gewicht des Zufuhrsystems für gasförmige Treibstoffe und der Behälter für gasförmige Treibstoffe bei Fahrzeugen mit Einstoff-, Zweistoff- oder Mehrstoffbetrieb;
+- c.[^614] das Gewicht der Traktionsbatterien von Fahrzeugen mit Hybrid- oder Elektroantrieb.[^615]
 
-<sup>1quater</sup> Bei nachträglicher Umrüstung auf Raupen bleibt die ursprüngliche Kategorieneinteilung erhalten.[^583]
+<sup>1quater</sup> Bei nachträglicher Umrüstung auf Raupen bleibt die ursprüngliche Kategorieneinteilung erhalten.[^616]
 
 <sup>2</sup> Die Nutzlast (Art. 7 Abs. 5) der Fahrzeuge darf höchstens betragen für:
 
 |  | Tonnen |
 |---|---|
-| a.[^584] Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 2 zum Sachentransport und Leichtmotorfahrzeuge zum Sachentransport | 0,30 |
-| b.[^585] Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 2 zum Personentransport und Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 1 | 0,25 |
-| c.[^586] dreirädrige Motorfahrzeuge | 1,00 |
-| d.[^587] Leichtmotorfahrzeuge zum Personentransport | 0,25 |
-| e.[^588] Kleinmotorfahrzeuge zum Personentransport | 0,45 |
-| f. Kleinmotorfahrzeuge zum Sachentransport | 1,00 |
+| a.[^617] Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 2 zum Sachentransport und Leichtmotorfahrzeuge zum Sachentransport | 0,30 |
+| b.[^618] Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 2 zum Personentransport und Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 1 | 0,25 |
+| c.[^619] dreirädrige Motorfahrzeuge | 1,00 |
+| d.[^620] Leichtmotorfahrzeuge zum Personentransport | 0,25 |
+| e.[^621] Kleinmotorfahrzeuge zum Personentransport | 0,45 |
+| f. Kleinmotorfahrzeuge zum Sachentransport | 1.00 |
 
-<sup>3</sup> Die Anhängelast darf, ausgenommen bei Motorschlitten, 50 Prozent des Gewichts nach Absatz 1 nicht überschreiten, wenn sie höher als 80 kg ist.[^589]
+<sup>3</sup> Die Anhängelast darf, ausgenommen bei Motorschlitten, 50 Prozent des Gewichts nach Absatz 1 nicht überschreiten, wenn sie höher als 80 kg ist.[^622]
 
 <sup>3bis</sup>
 
-Für Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie für Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 2 kann in Abweichung von Absatz 3 eine Anhängelast für gebremste Anhänger von höchstens der Hälfte des Gesamtgewichts des Zugfahrzeugs zugelassen werden, wenn:[^590]
+Für Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie für Kleinmotorräder nach Artikel 14 Buchstabe b Ziffer 2 kann in Abweichung von Absatz 3 eine Anhängelast für gebremste Anhänger von höchstens der Hälfte des Gesamtgewichts des Zugfahrzeugs zugelassen werden, wenn:[^623]
 
 - a. alle massgebenden Vorschriften eingehalten sind;
 - b. die voll beladene Fahrzeugkombination gegen eine Neigung von 12 Prozent vorwärts und rückwärts anfahren kann; und
-- c. die Stellbremse des Zugfahrzeugs die voll beladene Fahrzeugkombination in einer Steigung und einem Gefälle bis 12 Prozent halten kann.[^591]
+- c. die Stellbremse des Zugfahrzeugs die voll beladene Fahrzeugkombination in einer Steigung und einem Gefälle bis 12 Prozent halten kann.[^624]
 
-<sup>4</sup> Bei Motorrädern, Leicht‑, Klein- und dreirädrigen Motorfahrzeugen muss das Kontrollschild hinten angebracht werden.[^592]
+<sup>3ter</sup> Für Leicht- und Kleinmotorfahrzeuge, die mit Raupen ausgerüstet sind, kann in Abweichung von Absatz 3 eine Anhängelast bis zur Höhe des Leergewichts zugelassen werden. Der Hersteller oder die Herstellerin muss eine separate Garantie für die Anhängelast im Raupenbetrieb abgeben.[^625]
 
-###### Art. 136a[^593] Anzahl Plätze
+<sup>4</sup> Bei Motorrädern, Leicht‑, Klein- und dreirädrigen Motorfahrzeugen muss das Kontrollschild hinten angebracht werden.[^626]
+
+###### Art. 136a[^627] Anzahl Plätze
 
 Die Anzahl Plätze der Fahrzeuge darf einschliesslich Führer oder Führerin höchstens betragen für:
 
@@ -2414,29 +2472,29 @@ Die Anzahl Plätze der Fahrzeuge darf einschliesslich Führer oder Führerin hö
 
 ### 2. Kapitel: Antrieb, Räder und Reifen
 
-###### Art. 137 Anlassvorrichtung, Anfahrvermögen, Antrieb[^594]
+###### Art. 137 Anlassvorrichtung, Anfahrvermögen, Antrieb[^628]
 
 <sup>1</sup> Der Antriebsmotor muss am stillstehenden Fahrzeug in Betrieb gesetzt werden können und ein ruckfreies Anfahren ermöglichen.
 
-<sup>2</sup> Die Anforderungen von Artikel 54 Absatz 3 über das Anfahrvermögen gelten nicht.[^595]
+<sup>2</sup> Die Anforderungen von Artikel 54 Absatz 3 über das Anfahrvermögen gelten nicht.[^629]
 
-<sup>3</sup> Bei mehrspurigen Fahrzeugen müssen sich kurveninnere und kurvenäussere Räder im normalen Strassenbetrieb mit unterschiedlichen Geschwindigkeiten drehen können.[^596]
+<sup>3</sup> Bei mehrspurigen Fahrzeugen müssen sich kurveninnere und kurvenäussere Räder im normalen Strassenbetrieb mit unterschiedlichen Geschwindigkeiten drehen können.[^630]
 
 ###### Art. 138 Bereifung
 
-<sup>1</sup> Reifen unterschiedlicher Bauart, wie Radialreifen und Diagonalreifen, sind an demselben Fahrzeug zulässig. An Klein- und dreirädrigen Motorfahrzeugen müssen jedoch alle Reifen einer Achse vom gleichen Reifentyp sein.[^597]
+<sup>1</sup> Reifen unterschiedlicher Bauart, wie Radialreifen und Diagonalreifen, sind an demselben Fahrzeug zulässig. An Klein- und dreirädrigen Motorfahrzeugen müssen jedoch alle Reifen einer Achse vom gleichen Reifentyp sein.[^631]
 
-<sup>2</sup> Bei dreirädrigen Kleinmotorrädern, Leichtmotorfahrzeugen sowie bei Klein- und dreirädrigen Motorfahrzeugen mit einer Höchstgeschwindigkeit von nicht mehr als 45 km/h darf die Profiltiefe der Bereifung weniger als 1,60 mm betragen.[^598]
+<sup>2</sup> Bei dreirädrigen Kleinmotorrädern, Leichtmotorfahrzeugen sowie bei Klein- und dreirädrigen Motorfahrzeugen mit einer Höchstgeschwindigkeit von nicht mehr als 45 km/h darf die Profiltiefe der Bereifung weniger als 1,60 mm betragen.[^632]
 
-### 3. Kapitel: Aufbau, Innenraum, Bemalungen[^599]
+### 3. Kapitel: Aufbau, Innenraum, Bemalungen[^633]
 
 ###### Art. 139
 
 <sup>1</sup> Verschalungen dürfen die Führung des Fahrzeugs nicht behindern.
 
-<sup>2</sup> Die Anforderungen von Artikel 66 Absatz 2 zweiter Satz an den Aufbau bzw. die Radabdeckungen gelten nicht.[^600]
+<sup>2</sup> Die Anforderungen von Artikel 66 Absatz 2 zweiter Satz an den Aufbau bzw. die Radabdeckungen gelten nicht.[^634]
 
-<sup>3</sup> Für den Führer oder die Führerin sowie für allfällige Mitfahrer und Mitfahrerinnen müssen Sitzgelegenheiten vorhanden sein. Diese müssen gut am Fahrzeugrahmen befestigt sein. Für die Personengewichte, die für die Bestimmung der Platzzahl massgebend sind, gilt Anhang 9 Ziffer 41.[^601]
+<sup>3</sup> Für den Führer oder die Führerin sowie für allfällige Mitfahrer und Mitfahrerinnen müssen Sitzgelegenheiten vorhanden sein. Diese müssen gut am Fahrzeugrahmen befestigt sein. Für die Personengewichte, die für die Bestimmung der Platzzahl massgebend sind, gilt Anhang 9 Ziffer 41.[^635]
 
 <sup>4</sup> Bemalungen dürfen lumineszierend sein.
 
@@ -2448,15 +2506,15 @@ Die Anzahl Plätze der Fahrzeuge darf einschliesslich Führer oder Führerin hö
 
 Folgende Lichter und Rückstrahler müssen fest angebracht sein:
 
-- a.[^602] vorn: ein Fernlicht, ein Abblendlicht und ein Standlicht;
+- a.[^636] vorn: ein Fernlicht, ein Abblendlicht und ein Standlicht;
 - b. hinten: ein Schlusslicht, ein Bremslicht, eine Kontrollschildbeleuchtung und ein nicht dreieckiger Rückstrahler;
-- c.[^603] Richtungsblinker.
+- c.[^637] Richtungsblinker.
 
-<sup>2</sup> Bei Fahrzeugen mit Wechselstromanlagen dürfen die Richtungsblinker je Seite vorn/hinten wechselweise aufleuchten.[^604]
+<sup>2</sup> Bei Fahrzeugen mit Wechselstromanlagen dürfen die Richtungsblinker je Seite vorn/hinten wechselweise aufleuchten.[^638]
 
-<sup>3</sup> Ist kein Tagfahrlicht vorhanden, so muss das Abblendlicht automatisch eingeschaltet sein, wenn der Motor läuft.[^605]
+<sup>3</sup> Ist kein Tagfahrlicht vorhanden, so muss das Abblendlicht automatisch eingeschaltet sein, wenn der Motor läuft.[^639]
 
-<sup>4</sup> Einzelne Lichter, ausgenommen die Kontrollschildbeleuchtung, müssen in der Längsachse des Fahrzeuges angeordnet sein. Fern- und Abblendlicht können jedoch nebeneinander angeordnet sein, wenn sie den gleichen Abstand zur Längsachse des Fahrzeugs und die gleiche Höhe aufweisen. Das Standlicht kann in einem der beiden Scheinwerfer eingebaut sein.[^606]
+<sup>4</sup> Einzelne Lichter, ausgenommen die Kontrollschildbeleuchtung, müssen in der Längsachse des Fahrzeuges angeordnet sein. Fern- und Abblendlicht können jedoch nebeneinander angeordnet sein, wenn sie den gleichen Abstand zur Längsachse des Fahrzeugs und die gleiche Höhe aufweisen. Das Standlicht kann in einem der beiden Scheinwerfer eingebaut sein.[^640]
 
 ###### Art. 141 Fakultative Beleuchtungsvorrichtungen
 
@@ -2478,21 +2536,25 @@ Neben den obligatorischen Beleuchtungsvorrichtungen sind weitere Vorrichtungen e
 - l. hinten zwei nicht dreieckige Rückstrahler;
 - m. pro Pedal je ein nach vorne und ein nach hinten gerichteter Rückstrahler;
 - n. je ein seitlicher Richtungsblinker bei Klein- und dreirädrigen Motorfahrzeugen;
-- o. zwei Rückfahrlichter bei mehrspurigen Fahrzeugen mit Rückwärtsgang.[^607]
+- o. zwei Rückfahrlichter bei mehrspurigen Fahrzeugen mit Rückwärtsgang.[^641]
 
 <sup>2</sup>
 
 Mit Bewilligung der Zulassungsbehörde, durch Eintrag im Fahrzeugausweis, sind weiter erlaubt:
 
 - a. an Fahrzeugen der Feuerwehr, Polizei, Sanität und des Zolls: Blaulichter; in Ausnahme von Artikel 78 Absatz 3 können sie auch nur nach vorne gerichtet sein; sie müssen nicht in der Längsachse des Fahrzeugs (Art. 140 Abs. 4) und nicht symmetrisch (Art. 73 Abs. 2) angeordnet sein;
-- b. an Fahrzeugen der Polizei und des Zolls: eine Suchlampe und gelbe Gefahrenlichter; die Gefahrenlichter müssen nicht in der Längsachse des Fahrzeugs (Art. 140 Abs. 4) und nicht symmetrisch (Art. 73 Abs. 2) angeordnet sein;
-- c. an Raupenfahrzeugen, die für Rettungszwecke eingesetzt werden: gelbe Gefahrenlichter.[^608]
+- b.[^642]
+  an Fahrzeugen der Polizei und des Zolls:
+  - 1. eine Suchlampe,
+  - 2. gelbe Gefahrenlichter; diese müssen nicht in der Längsachse des Fahrzeugs (Art. 140 Abs. 4) und nicht symmetrisch (Art. 73 Abs. 2) angeordnet sein,
+  - 3. nach vorn und nach hinten gerichtete beleuchtete Aufschriften in Normal- oder Spiegelschrift, wie «Stau», «Unfall», «Stop Polizei», «Stop Grenzwache»; die Aufschriften dürfen nicht blenden; Anhang 10 Ziffer 1 ist nicht anwendbar;
+- c. an Raupenfahrzeugen, die für Rettungszwecke eingesetzt werden: gelbe Gefahrenlichter.[^643]
 
-<sup>3</sup> Erlaubt sind auch Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten Heckladen oder geöffneten Hecktüren (Art. 78 Abs. 2) sowie Warnblinklichter an Abstellstützen und dergleichen, die in Arbeitsstellung über die Fahrzeugkontur hinausragen.[^609]
+<sup>3</sup> Erlaubt sind auch Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten Heckladen oder geöffneten Hecktüren (Art. 78 Abs. 2) sowie Warnblinklichter an Abstellstützen und dergleichen, die in Arbeitsstellung über die Fahrzeugkontur hinausragen.[^644]
 
 <sup>4</sup> Alle weiteren am Fahrzeug angebrachten und nach aussen gerichteten Beleuchtungsvorrichtungen, insbesondere Suchlampen und Weitstrahler, sind untersagt.
 
-###### Art. 142[^610] Verdoppelung der Beleuchtungsvorrichtungen
+###### Art. 142[^645] Verdoppelung der Beleuchtungsvorrichtungen
 
 <sup>1</sup> Bei einer Breite von mehr als 1,00 m benötigen mehrspurige Kleinmotorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge, Motorschlitten und Motorräder mit Seitenwagen je zwei hintere Rückstrahler. Sind vordere Rückstrahler vorhanden, so müssen es ebenfalls zwei sein.
 
@@ -2502,17 +2564,17 @@ Mit Bewilligung der Zulassungsbehörde, durch Eintrag im Fahrzeugausweis, sind w
 
 ###### Art. 143 Rückspiegel
 
-<sup>1</sup> Links und rechts aussen ist je ein Rückspiegel mit einer Fläche von mindestens 69 cm<sup>2</sup> erforderlich. Bei zweirädrigen Fahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit von bis zu 50 km/h genügt ein Rückspiegel links aussen. Bezüglich Bau, Anbringung und Sichtwinkel gilt Artikel 112.[^611]
+<sup>1</sup> Links und rechts aussen ist je ein Rückspiegel mit einer Fläche von mindestens 69 cm<sup>2</sup> erforderlich. Bei zweirädrigen Fahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit von bis zu 50 km/h genügt ein Rückspiegel links aussen. Bezüglich Bau, Anbringung und Sichtwinkel gilt Artikel 112.[^646]
 
-<sup>2</sup> Bei Fahrzeugen mit geschlossenem Aufbau, die keine Anhänger mitführen können, kann ein Innenspiegel den rechten Aussenspiegel ersetzen, wenn das Heckfenster ausreichend gross ist.[^612]
+<sup>2</sup> Bei Fahrzeugen mit geschlossenem Aufbau, die keine Anhänger mitführen können, kann ein Innenspiegel den rechten Aussenspiegel ersetzen, wenn das Heckfenster ausreichend gross ist.[^647]
 
 <sup>3</sup> Andere Vorrichtungen, die es dem Führer oder der Führerin ermöglichen, dasselbe Sichtfeld nach hinten einzusehen, sind ebenfalls zulässig.
 
 ###### Art. 144 Weitere Anforderungen
 
-<sup>1</sup> Fahrzeuge müssen mit einer wirksamen, auf der Fahrt ungefährlichen Diebstahlsicherung versehen sein (z.B. Lenk- oder Getriebeschloss, Schalthebelverriegelung). Auf gebrauchten Fahrzeugen genügt ein Schliesskabel oder eine Schliesskette.[^613]
+<sup>1</sup> Fahrzeuge müssen mit einer wirksamen, auf der Fahrt ungefährlichen Diebstahlsicherung versehen sein (z.B. Lenk- oder Getriebeschloss, Schalthebelverriegelung). Auf gebrauchten Fahrzeugen genügt ein Schliesskabel oder eine Schliesskette.[^648]
 
-<sup>2</sup> …[^614]
+<sup>2</sup> …[^649]
 
 <sup>3</sup> Für Fahrzeugalarmsysteme (FAS) gelten die Artikel 83–88 und Anhang 11 Ziffer 6 sinngemäss.
 
@@ -2520,27 +2582,27 @@ Mit Bewilligung der Zulassungsbehörde, durch Eintrag im Fahrzeugausweis, sind w
 
 <sup>5</sup> Die Geschwindigkeit kann, soweit erforderlich, beschränkt werden, wenn technische Eigenheiten des Fahrzeuges dies erfordern.
 
-<sup>6</sup> Für die Steigerung der Motorleistung gilt Artikel 97 Absatz 3.[^615]
+<sup>6</sup> Für die Steigerung der Motorleistung gilt Artikel 97 Absatz 3.[^650]
 
-<sup>7</sup> Für Fahrzeuge mit einer beschränkten Höchstgeschwindigkeit können die Erleichterungen der Artikel 118, 119 und 120 beansprucht werden. Für die Kennzeichnung und Eintragung der Höchstgeschwindigkeit gilt Artikel 117 Absatz 2, ausgenommen bei Kleinmotorrädern und Leichtmotorfahrzeugen. Bei Fahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit von höchstens 20 km/h genügt eine Fahrradglocke als akustische Warnvorrichtung; auf das Abblendlicht darf verzichtet werden, wenn ein Standlicht vorhanden ist.[^616]
+<sup>7</sup> Für Fahrzeuge mit einer beschränkten Höchstgeschwindigkeit können die Erleichterungen der Artikel 118 und 119–120*a* beansprucht werden. Für die Kennzeichnung und Eintragung der Höchstgeschwindigkeit gilt Artikel 117 Absatz 2, ausgenommen bei Kleinmotorrädern und Leichtmotorfahrzeugen. Bei Fahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit bis 20 km/h genügt eine Fahrradglocke als akustische Warnvorrichtung; auf das Abblendlicht darf verzichtet werden, wenn ein Standlicht vorhanden ist.[^651]
 
-<sup>8</sup> Leicht-, Klein- und dreirädrige Motorfahrzeuge, die für berufsmässige Personentransporte verwendet werden, müssen mit einem Fahrtschreiber nach Artikel 100 ausgerüstet sein.[^617]
+<sup>8</sup> Leicht-, Klein- und dreirädrige Motorfahrzeuge, die für berufsmässige Personentransporte verwendet werden, müssen mit einem Fahrtschreiber nach Artikel 100 ausgerüstet sein.[^652]
 
 ### 6. Kapitel: Besondere Bestimmungen
 
-#### 1. Abschnitt: Motorräder nach Artikel 14 Buchstabe a[^618]
+#### 1. Abschnitt: Motorräder nach Artikel 14 Buchstabe a[^653]
 
 ###### Art. 145 Bremsen
 
 <sup>1</sup> Motorräder müssen mit zwei voneinander unabhängigen Betriebsbremsen versehen sein, von denen eine auf das Vorderrad und die andere auf das Hinterrad wirkt. Sie können kombiniert sein, sofern im Störungsfall eine Bremse wirksam bleibt. Bei hydraulischen Bremsanlagen muss der Flüssigkeitsstand leicht überprüfbar sein.
 
-<sup>1bis</sup> Motorräder ohne Seitenwagen nach Artikel 14 Buchstabe a müssen hinsichtlich Antiblockiersystem oder kombiniertem Bremssystem der Verordnung (EU) Nr. 168/2013 entsprechen oder ein gleichwertiges Schutzniveau bieten. Ausgenommen sind Fahrzeuge, die nicht in den Geltungsbereich dieser EU-Verordnung fallen.[^619]
+<sup>1bis</sup> Motorräder ohne Seitenwagen nach Artikel 14 Buchstabe a müssen hinsichtlich Antiblockiersystem oder kombiniertem Bremssystem der Verordnung (EU) Nr. 168/2013 entsprechen oder ein gleichwertiges Schutzniveau bieten. Ausgenommen sind Fahrzeuge, die nicht in den Geltungsbereich dieser EU-Verordnung fallen.[^654]
 
 <sup>2</sup> Die Wirkung der Bremsen sowie das Prüfverfahren richten sich nach Anhang 7.
 
-###### Art. 145a[^620] Motorleistung
+###### Art. 145a[^655] Motorleistung
 
-Motorräder ohne Seitenwagen nach Artikel 14 Buchstabe a mit einer Motorleistung von über 11 kW, aber nicht mehr als 35 kW sowie einem Verhältnis von Leistung zu Gewicht von über 0,1 kW/kg, aber höchstens 0,2 kW/kg dürfen nicht von einem Motorrad abgewandelt sein, dessen Motorleistung mehr als doppelt so hoch ist.
+Motorräder ohne Seitenwagen nach Artikel 14 Buchstabe a mit einer Motorleistung von über 11 kW, aber nicht mehr als 35 kW sowie einem Verhältnis von Leistung zu Gewicht in fahrbereitem Zustand (Art. 136 Abs. 1) von über 0,1 kW/kg, aber höchstens 0,2 kW/kg, dürfen nicht von einem Motorrad abgewandelt sein, dessen Motorleistung mehr als doppelt so hoch ist.
 
 ###### Art. 146 Aufbau und weitere Anforderungen
 
@@ -2553,11 +2615,11 @@ Motorräder ohne Seitenwagen nach Artikel 14 Buchstabe a mit einer Motorleistung
 Motorräder müssen mindestens eine seitliche oder eine mittlere Abstellstütze haben, welche den Strassenbelag nicht beschädigt. Die Abstellstütze muss während der Fahrt gut gesichert sein und den folgenden Anforderungen entsprechen:
 
 - a. Die seitliche Abstellstütze muss automatisch nach hinten klappen, sobald das Motorrad in seine normale (senkrechte) Fahrstellung gebracht oder wenn es absichtlich vorwärts bewegt wird; dies ist nicht erforderlich, wenn das Motorrad bei ausgeklappter seitlicher Abstellstütze nicht in Gang gesetzt werden kann.
-- b. Die mittlere Abstellstütze muss automatisch nach hinten klappen, sobald das Motorrad nach vorne bewegt wird.[^621]
+- b. Die mittlere Abstellstütze muss automatisch nach hinten klappen, sobald das Motorrad nach vorne bewegt wird.[^656]
 
 <sup>4</sup> Der Drehpunkt der Verbindungseinrichtung muss sich in der Längsachse des Fahrzeuges befinden.
 
-<sup>5</sup> Eine Scheibenwaschanlage ist nicht erforderlich. Scheibenwischer sind nur erforderlich, wenn das vorgeschriebene Sichtfeld nicht vom Führersitz aus gereinigt werden kann (Art. 81 Abs. 1).[^622]
+<sup>5</sup> Eine Scheibenwaschanlage ist nicht erforderlich. Scheibenwischer sind nur erforderlich, wenn das vorgeschriebene Sichtfeld nicht vom Führersitz aus gereinigt werden kann (Art. 81 Abs. 1).[^657]
 
 #### 2. Abschnitt: Motorräder mit Seitenwagen
 
@@ -2567,13 +2629,13 @@ Motorräder müssen mindestens eine seitliche oder eine mittlere Abstellstütze 
 
 <sup>2</sup> Seitenwagen müssen gefedert sein.
 
-<sup>3</sup> Für das Bremssystem von Motorrädern mit Seitenwagen gilt Artikel 145 Absätze 1 und 2. Seitenwagen müssen jedoch nur mit einer eigenen Bremse versehen sein, wenn die Bremsen des Motorrades allein hinsichtlich ihrer Wirksamkeit die Anforderungen für Motorräder mit Seitenwagen nach Anhang 7 nicht erfüllen. Die Betätigung der Bremse des Seitenwagens kann separat oder zusammen mit einer Bremse des Motorrades erfolgen.[^623]
+<sup>3</sup> Für das Bremssystem von Motorrädern mit Seitenwagen gilt Artikel 145 Absätze 1 und 2. Seitenwagen müssen jedoch nur mit einer eigenen Bremse versehen sein, wenn die Bremsen des Motorrades allein hinsichtlich ihrer Wirksamkeit die Anforderungen für Motorräder mit Seitenwagen nach Anhang 7 nicht erfüllen. Die Betätigung der Bremse des Seitenwagens kann separat oder zusammen mit einer Bremse des Motorrades erfolgen.[^658]
 
 ###### Art. 148 Beleuchtung, Richtungsblinker und weitere Anforderungen
 
 <sup>1</sup> Seitenwagen müssen möglichst weit aussen nach vorn ein Standlicht und nach hinten ein Schlusslicht sowie einen Rückstrahler tragen, die in einer Vorrichtung vereinigt sein können; die Lichter müssen stets zusammen mit denen des Motorrades leuchten. Am Seitenwagen ist ein Bremslicht zulässig.
 
-<sup>2</sup> Anordnung und Sichtwinkel von Richtungsblinkern richten sich nach Anhang 10.[^624]
+<sup>2</sup> Anordnung und Sichtwinkel von Richtungsblinkern richten sich nach Anhang 10.[^659]
 
 <sup>3</sup> Die Bestimmungen von Artikel 73 Absatz 2 über Form, Symmetrie und Anbringungshöhe sind für Beleuchtung und Richtungsblinker für Motorräder mit Seitenwagen nicht anwendbar.
 
@@ -2583,7 +2645,7 @@ Motorräder müssen mindestens eine seitliche oder eine mittlere Abstellstütze 
 
 ###### Art. 149 Bremsen
 
-<sup>1</sup> Für das Bremssystem von einspurigen zweirädrigen Kleinmotorrädern gilt Artikel 145 Absätze 1 und 2. Fahrzeuge mit einem Leergewicht ohne Führer oder Führerin von maximal 35 kg sind von der Anforderung der leichten Überprüfbarkeit des Flüssigkeitsstands bei hydraulischen Bremsanlagen ausgenommen.[^625]
+<sup>1</sup> Für das Bremssystem von einspurigen zweirädrigen Kleinmotorrädern gilt Artikel 145 Absätze 1 und 2. Fahrzeuge mit einem Leergewicht ohne Führer oder Führerin von maximal 35 kg sind von der Anforderung der leichten Überprüfbarkeit des Flüssigkeitsstands bei hydraulischen Bremsanlagen ausgenommen.[^660]
 
 <sup>1bis</sup>
 
@@ -2593,39 +2655,39 @@ Mehrspurige Elektro-Rikschas müssen mit einer Betriebs- und einer Feststellbrem
   Die Betriebsbremse kann bestehen aus:
   - 1. zwei voneinander unabhängigen Bremsen, die jeweils gleichmässig auf beide Räder wirken; oder
   - 2. einer Bremse, die gleichmässig auf beide Räder wirkt, und einer abstufbaren Hilfsbremse.
-- b. Die Feststellbremse muss auf beide Räder wirken. Die Hilfsbremse nach Buchstabe a Ziffer 2 darf als Feststellbremse benützt werden.[^626]
+- b. Die Feststellbremse muss auf beide Räder wirken. Die Hilfsbremse nach Buchstabe a Ziffer 2 darf als Feststellbremse benützt werden.[^661]
 
 <sup>2</sup> Die Wirkung der Bremsen sowie das Prüfverfahren richten sich nach Anhang 7.
 
-###### Art. 150 Haltesysteme, Fussrasten, Diebstahlsicherung[^627]
+###### Art. 150 Haltesysteme, Fussrasten, Diebstahlsicherung[^662]
 
 <sup>1</sup> Für das Haltesystem für den Mitfahrer oder die Mitfahrerin sowie für Fussrasten und Trittbretter von zweirädrigen Kleinmotorrädern gilt Artikel 146 Absätze 1 und 2.
 
-<sup>2</sup> Abweichend von Artikel 146 Absatz 2 können bei zweirädrigen Kleinmotorrädern für den Führer oder die Führerin anstelle von Fussrasten Tretpedale vorgesehen sein. …[^628]
+<sup>2</sup> Abweichend von Artikel 146 Absatz 2 können bei zweirädrigen Kleinmotorrädern für den Führer oder die Führerin anstelle von Fussrasten Tretpedale vorgesehen sein. …[^663]
 
-<sup>3</sup> Eine Diebstahlsicherung (Art. 144 Abs. 1) ist nicht erforderlich.[^629]
+<sup>3</sup> Eine Diebstahlsicherung (Art. 144 Abs. 1) ist nicht erforderlich.[^664]
 
-###### Art. 151 Beleuchtung, Abstellstütze und weitere Anforderungen[^630]
+###### Art. 151 Beleuchtung, Abstellstütze und weitere Anforderungen[^665]
 
-<sup>1</sup> Fernlicht, Standlicht, Kontrollschildbeleuchtung, ein Kontrolllicht für das Fernlicht und eine Einrichtung zur Kontrolle der Richtungsblinker sind nicht erforderlich.[^631]
+<sup>1</sup> Fernlicht, Standlicht, Kontrollschildbeleuchtung, ein Kontrolllicht für das Fernlicht und eine Einrichtung zur Kontrolle der Richtungsblinker sind nicht erforderlich.[^666]
 
-<sup>2</sup> Für die Abstellstütze von zweirädrigen Kleinmotorrädern gilt Artikel 146 Absatz 3. Abstellstützen von mehrspurigen zweirädrigen Kleinmotorrädern müssen nicht automatisch hochklappen, wenn die Inbetriebnahme des Fahrzeuges mit ausgeklappter Abstellstütze nicht möglich ist.[^632]
+<sup>2</sup> Für die Abstellstütze von zweirädrigen Kleinmotorrädern gilt Artikel 146 Absatz 3. Abstellstützen von mehrspurigen zweirädrigen Kleinmotorrädern müssen nicht automatisch hochklappen, wenn die Inbetriebnahme des Fahrzeuges mit ausgeklappter Abstellstütze nicht möglich ist.[^667]
 
 <sup>3</sup> Für die Verbindungseinrichtung gilt Artikel 146 Absatz 4.
 
-<sup>4</sup> Für Scheibenwischer und Scheibenwaschanlage gilt Artikel 146 Absatz 5.[^633]
+<sup>4</sup> Für Scheibenwischer und Scheibenwaschanlage gilt Artikel 146 Absatz 5.[^668]
 
-#### 4. Abschnitt: Kleinmotorräder mit mehr als zwei Rädern und Leichtmotorfahrzeuge<sup>[^634]</sup>
+#### 4. Abschnitt: Kleinmotorräder mit mehr als zwei Rädern und Leichtmotorfahrzeuge<sup>[^669]</sup>
 
-###### Art. 152 Rückwärtsfahreinrichtung, Fahrtschreiber, Datenaufzeichnungsgerät und Raupen[^635]
+###### Art. 152 Rückwärtsfahreinrichtung, Fahrtschreiber, Datenaufzeichnungsgerät und Raupen[^670]
 
-<sup>1</sup> Kleinmotorräder mit mehr als zwei Rädern und Leichtmotorfahrzeuge mit jeweils einem Gesamtgewicht von mehr als 0,20 t müssen einen Rückwärtsgang aufweisen. Haben sie einen Elektromotor, so können sie eine andere Rückwärtsfahreinrichtung aufweisen.[^636]
+<sup>1</sup> Kleinmotorräder mit mehr als zwei Rädern und Leichtmotorfahrzeuge mit jeweils einem Gesamtgewicht von mehr als 0,20 t müssen einen Rückwärtsgang aufweisen. Haben sie einen Elektromotor, so können sie eine andere Rückwärtsfahreinrichtung aufweisen.[^671]
 
-<sup>1bis</sup> Für Fahrzeuge nach Absatz 1 mit einem Gesamtgewicht von höchstens 0,45 t ist eine Rückwärtsfahreinrichtung nicht erforderlich, wenn das Fahrzeug vom Führersitz aus leicht zurückgestossen werden kann.[^637]
+<sup>1bis</sup> Für Fahrzeuge nach Absatz 1 mit einem Gesamtgewicht von höchstens 0,45 t ist eine Rückwärtsfahreinrichtung nicht erforderlich, wenn das Fahrzeug vom Führersitz aus leicht zurückgestossen werden kann.[^672]
 
-<sup>2</sup> Für die Ausrüstung der Fahrzeuge mit Fahrtschreibern oder Datenaufzeichnungsgeräten gelten die Artikel 100–102.[^638]
+<sup>2</sup> Für die Ausrüstung der Fahrzeuge mit Fahrtschreibern oder Datenaufzeichnungsgeräten gelten die Artikel 100–102.[^673]
 
-<sup>3</sup> Die Umrüstung von Leichtmotorfahrzeugen auf Raupen ist zulässig.[^639]
+<sup>3</sup> Die Umrüstung von Leichtmotorfahrzeugen auf Raupen ist zulässig.[^674]
 
 ###### Art. 153 Bremsen
 
@@ -2637,35 +2699,35 @@ Kleinmotorräder mit mehr als zwei Rädern und Leichtmotorfahrzeuge müssen mit 
   Die Betriebsbremse kann bestehen aus:
   - 1. zwei voneinander unabhängigen Bremsen, die bei gleichzeitiger Betätigung auf alle Räder wirken; oder
   - 2. einer Bremse, die auf alle Räder wirkt, und einer abstufbaren Hilfsbremse.
-- b. Die Feststellbremse muss auf die Räder mindestens einer Achse wirken. Die Hilfsbremse nach Buchstabe a Ziffer 2 darf als Feststellbremse benützt werden.[^640]
+- b. Die Feststellbremse muss auf die Räder mindestens einer Achse wirken. Die Hilfsbremse nach Buchstabe a Ziffer 2 darf als Feststellbremse benützt werden.[^675]
 
 <sup>2</sup> Die Wirkung der Bremsen sowie das Prüfverfahren richten sich nach Anhang 7.
 
 ###### Art. 154 Beleuchtung
 
-<sup>1</sup> …[^641]
+<sup>1</sup> …[^676]
 
-<sup>2</sup> Fernlichter, Kontrollschildbeleuchtung, ein Kontrolllicht für das Fernlicht und eine Einrichtung zur Kontrolle der Richtungsblinker sind nicht erforderlich.[^642]
+<sup>2</sup> Fernlichter, Kontrollschildbeleuchtung, ein Kontrolllicht für das Fernlicht und eine Einrichtung zur Kontrolle der Richtungsblinker sind nicht erforderlich.[^677]
 
-###### Art. 155[^643] Sicherheitsgurten, Defroster und Ventilation, Diebstahlsicherung[^644]
+###### Art. 155[^678] Sicherheitsgurten, Defroster und Ventilation, Diebstahlsicherung[^679]
 
-<sup>1</sup> Sicherheitsgurten und Gurtverankerungen sind nicht erforderlich, ausser an Sitzen von Leichtmotorfahrzeugen mit Aufbau und einem Gewicht nach Artikel 136 Absatz 1 von mehr als 0,27 t.[^645]
+<sup>1</sup> Sicherheitsgurten und Gurtverankerungen sind nicht erforderlich, ausser an Sitzen von Leichtmotorfahrzeugen mit Aufbau und einem Gewicht nach Artikel 136 Absatz 1 von mehr als 0,27 t.[^680]
 
-<sup>2</sup> Bei Fahrzeugen mit geschlossenem Aufbau und einer Motorleistung von nicht mehr als 4 kW ist ein Defroster oder eine Ventilation nicht erforderlich (Art. 81 Abs. 3).[^646]
+<sup>2</sup> Bei Fahrzeugen mit geschlossenem Aufbau und einer Motorleistung von nicht mehr als 4 kW ist ein Defroster oder eine Ventilation nicht erforderlich (Art. 81 Abs. 3).[^681]
 
-<sup>3</sup> Eine Diebstahlsicherung (Art. 144 Abs. 1) ist nicht erforderlich.[^647]
+<sup>3</sup> Eine Diebstahlsicherung (Art. 144 Abs. 1) ist nicht erforderlich.[^682]
 
 #### 5. Abschnitt: Klein- und dreirädrige Motorfahrzeuge
 
-###### Art. 156 Rückwärtsfahreinrichtung, Fahrtschreiber, Datenaufzeichnungsgerät und Raupen[^648]
+###### Art. 156 Rückwärtsfahreinrichtung, Fahrtschreiber, Datenaufzeichnungsgerät und Raupen[^683]
 
-<sup>1</sup> Klein- und dreirädrige Motorfahrzeuge mit einem Gesamtgewicht von mehr als 0,20 t müssen einen Rückwärtsgang aufweisen. Haben sie einen Elektromotor, so können sie eine andere Rückwärtsfahreinrichtung aufweisen.[^649]
+<sup>1</sup> Klein- und dreirädrige Motorfahrzeuge mit einem Gesamtgewicht von mehr als 0,20 t müssen einen Rückwärtsgang aufweisen. Haben sie einen Elektromotor, so können sie eine andere Rückwärtsfahreinrichtung aufweisen.[^684]
 
-<sup>1bis</sup> Für Fahrzeuge nach Absatz 1 mit einem Gesamtgewicht von höchstens 0,45 t ist eine Rückwärtsfahreinrichtung nicht erforderlich, wenn das Fahrzeug vom Führersitz aus leicht zurückgestossen werden kann.[^650]
+<sup>1bis</sup> Für Fahrzeuge nach Absatz 1 mit einem Gesamtgewicht von höchstens 0,45 t ist eine Rückwärtsfahreinrichtung nicht erforderlich, wenn das Fahrzeug vom Führersitz aus leicht zurückgestossen werden kann.[^685]
 
-<sup>2</sup> Für die Ausrüstung der Fahrzeuge mit Fahrtschreibern oder Datenaufzeichnungsgeräten gelten die Artikel 100–102.[^651]
+<sup>2</sup> Für die Ausrüstung der Fahrzeuge mit Fahrtschreibern oder Datenaufzeichnungsgeräten gelten die Artikel 100–102.[^686]
 
-<sup>3</sup> Die Umrüstung von Kleinmotorfahrzeugen auf Raupen ist zulässig.[^652]
+<sup>3</sup> Die Umrüstung von Kleinmotorfahrzeugen auf Raupen ist zulässig.[^687]
 
 ###### Art. 157 Bremsen
 
@@ -2675,13 +2737,13 @@ Kleinmotorräder mit mehr als zwei Rädern und Leichtmotorfahrzeuge müssen mit 
 
 <sup>3</sup> Die Wirksamkeit der Bremsen sowie das Prüfverfahren richten sich nach Anhang 7.
 
-###### Art. 158[^653] Sicherheitsgurten
+###### Art. 158[^688] Sicherheitsgurten
 
 <sup>1</sup> Sitze von Kleinmotorfahrzeugen mit geschlossenem Aufbau müssen mindestens mit Dreipunktgurten ausgerüstet sein.
 
 <sup>2</sup> Sitze von Kleinmotorfahrzeugen mit nicht geschlossenem Aufbau und von dreirädrigen Motorfahrzeugen mit Aufbau müssen mit Sicherheitsgurten ausgerüstet sein, wenn das Gewicht nach Artikel 136 Absatz 1 mehr als 0,27 t beträgt. Der Fahrersitz und die äusseren Vordersitze dieser Fahrzeuge müssen mindestens über Dreipunktgurten verfügen.
 
-###### Art. 159[^654] Motorleistung, bauartbedingte Höchstgeschwindigkeit
+###### Art. 159[^689] Motorleistung, bauartbedingte Höchstgeschwindigkeit
 
 Kleinmotorfahrzeuge müssen hinsichtlich Motorleistung und bauartbedingter Höchstgeschwindigkeit der Verordnung (EU) Nr. 168/2013 entsprechen, wenn sie in deren Geltungsbereich fallen. Für Kleinmotorfahrzeuge, die nicht in den Geltungsbereich dieser EU-Verordnung fallen, beträgt die maximale Motorleistung 15,00 kW.
 
@@ -2695,13 +2757,13 @@ Kleinmotorfahrzeuge müssen hinsichtlich Motorleistung und bauartbedingter Höch
 
 <sup>3</sup> Für das Haltesystem für den Mitfahrer oder die Mitfahrerin sowie für Fussrasten und Trittbretter von Motorschlitten gilt Artikel 146 Absätze 1 und 2.
 
-<sup>4</sup> Fernlichter**,** Kontrollschildbeleuchtung und Richtungsblinker sind nicht erforderlich. Zur Diebstahlsicherung genügt eine Schliesskette oder eine andere gleich sichere Schliessvorrichtung.[^655]
+<sup>4</sup> Fernlichter**,** Kontrollschildbeleuchtung und Richtungsblinker sind nicht erforderlich. Zur Diebstahlsicherung genügt eine Schliesskette oder eine andere gleich sichere Schliessvorrichtung.[^690]
 
 <sup>5</sup> Für die Verbindungseinrichtung gilt Artikel 146 Absatz 4.
 
-## 4. Titel: Land- und forstwirtschaftliche Motorfahrzeuge[^656]
+## 4. Titel: Land- und forstwirtschaftliche Motorfahrzeuge[^691]
 
-###### Art. 161[^657] Höchstgeschwindigkeit, Einteilung
+###### Art. 161[^692] Höchstgeschwindigkeit, Einteilung
 
 <sup>1</sup> Die bauartbedingte Höchstgeschwindigkeit von land- und forstwirtschaftlichen Motorfahrzeugen darf unbeladen auf ebener Strasse 30 km/h nicht übersteigen. Die Messtoleranz beträgt 10 Prozent.
 
@@ -2721,13 +2783,13 @@ Kleinmotorfahrzeuge müssen hinsichtlich Motorleistung und bauartbedingter Höch
 
 <sup>2</sup> Bei land- und forstwirtschaftlichen Traktoren darf die Betätigungskraft beim Übergang von der Geradeausfahrt zum Lenkeinschlag, der zur Einfahrt in einen Kreis mit einem äusserem Radius von 12,00 m erforderlich ist, 250 N nicht überschreiten.
 
-<sup>3</sup> Bei Hilfskraft-Lenkungen darf bei der Prüfung nach Absatz 2 die Betätigungskraft bei Ausfall der Hilfskraft 600 N nicht überschreiten.[^658]
+<sup>3</sup> Bei Hilfskraft-Lenkungen darf bei der Prüfung nach Absatz 2 die Betätigungskraft bei Ausfall der Hilfskraft 600 N nicht überschreiten.[^693]
 
-###### Art. 163[^659] Bremsen
+###### Art. 163[^694] Bremsen
 
-<sup>1</sup> Die Bremsanlage von land- und forstwirtschaftlichen Motorfahrzeugen und die Anschlüsse für die Anhängerbremse müssen der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen.
+<sup>1</sup> Die Bremsanlage von land- und forstwirtschaftlichen Motorfahrzeugen und die Anschlüsse für die Anhängerbremse müssen entweder sowohl der Verordnung (EU) Nr. 167/2013 als auch der Delegierten Verordnung (EU) 2015/68 oder der Norm EN 17344 entsprechen.[^695]
 
-<sup>2</sup> Die Wirkung der Bremsanlagen kann statt nach der delegierten Verordnung (EU) 2015/68 nach Anhang 7 überprüft werden.
+<sup>2</sup> Die Prüfung der Wirkung der Bremsanlagen kann abhängig vom Geltungsbereich nach der Delegierten Verordnung (EU) 2015/68, der Norm EN 17344 oder nach Anhang 7 erfolgen.[^696]
 
 <sup>3</sup> Zugfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit bis 30 km/h und einer bewilligten Anhängelast für Anhänger mit Auflaufbremse bis 8,00 t müssen nicht mit Anschlüssen für eine Anhängerbremse ausgerüstet sein.
 
@@ -2740,9 +2802,9 @@ Ein Hydraulikanschluss für eine Einleitungs-Anhängerbremse ist abweichend von 
 
 <sup>5</sup> Ist das Anschliessen von hydraulischen Zweileitungs- und Einleitungs-Anhängerbremsen vorgesehen (Abs. 4), so muss der Steuerleitungsanschluss für beide Systeme kompatibel sein. Die Erkennung einer Einleitungs-Anhängerbremse und die Einstellung des Bremsdrucks nach Absatz 4 Buchstabe b müssen selbsttätig erfolgen.
 
-###### Art. 164 Zusatzgeräte, Schutzeinrichtung
+###### Art. 164 Schutzeinrichtung[^697]
 
-<sup>1</sup> Vorübergehend angebrachte erforderlicheZusatzgeräte an land- und forstwirtschaftlichen Motorfahrzeugen sowie an gewerblichen Traktoren auf land- oder forstwirtschaftlichen Fahrten dürfen höchstens 5,00 m vor die Mitte der Lenkvorrichtung reichen. Die zulässige Achslast (Art. 41 Abs. 2 und Art. 95 Abs. 2) und die Tragfähigkeit der Reifen (Art. 58 Abs. 1) dürfen nicht überschritten werden.[^660]
+<sup>1</sup> …[^698]
 
 <sup>2</sup> land- und forstwirtschaftliche Traktoren und Motorkarren müssen mit einer geprüften Schutzeinrichtung, wie z. B. Sicherheitskabine, Sicherheitsrahmen oder Sicherheitsbügel, versehen sein, die bei Unfällen ein Überrollen des Fahrzeugs nach Möglichkeit verhindert und den Führer oder die Führerin schützt. Diese Sicherheitseinrichtungen müssen den im Anhang 2 aufgeführten Normen entsprechen.
 
@@ -2752,27 +2814,27 @@ Von Absatz 2 ausgenommen sind:
 
 - a. umgebaute Fahrzeuge (z.B. Lieferwagen oder Lastwagen) mit Original-Führerkabine;
 - b. Fahrzeuge mit einem Leergewicht ohne Zusatzgeräte und Führer oder Führerin von höchstens 0,60 t;
-- c. Fahrzeuge, für die der Fahrzeughersteller oder die Fahrzeugherstellerin oder eine anerkannte Prüfstelle bestätigt, dass eine Schutzeinrichtung aufgrund des speziellen Aufbaus keine zusätzliche Sicherheit bietet.[^661]
+- c. Fahrzeuge, für die der Fahrzeughersteller oder die Fahrzeugherstellerin oder eine anerkannte Prüfstelle bestätigt, dass eine Schutzeinrichtung aufgrund des speziellen Aufbaus keine zusätzliche Sicherheit bietet.[^699]
 
 ###### Art. 165 Beleuchtung
 
 <sup>1</sup> Die Anforderungen an die Beleuchtung richten sich nach den Artikeln 109–111. Nicht erforderlich ist jedoch eine Kontrollschildbeleuchtung.
 
-<sup>2</sup> An land- und forstwirtschaftlichen Motorfahrzeugen, die vorne für das Mitführen von Zusatzgeräten eingerichtet sind, dürfen zwei zusätzliche Abblendlichter in einer Anbauhöhe von höchstens 3,00 m angebracht werden, sofern jeweils gleichzeitig nur ein Abblendlicht-Paar leuchten kann.[^662]
+<sup>2</sup> An land- und forstwirtschaftlichen Motorfahrzeugen, die vorne für das Mitführen von Zusatzgeräten eingerichtet sind, dürfen zwei zusätzliche Abblendlichter in einer Anbauhöhe von höchstens 3,00 m angebracht werden, sofern jeweils gleichzeitig nur ein Abblendlicht-Paar leuchten kann.[^700]
 
-<sup>3</sup> An land- und forstwirtschaftlichen Motorfahrzeugen mit einer Breite über 2,10 m müssen in Abweichung von Artikel 109 Absatz 4 auch dann keine Markierlichter angebracht werden, wenn die Standlichter und die Schlusslichter mehr als 0,10 m vom Fahrzeugrand entfernt sind.[^663]
+<sup>3</sup> An land- und forstwirtschaftlichen Motorfahrzeugen mit einer Breite über 2,10 m müssen in Abweichung von Artikel 109 Absatz 4 auch dann keine Markierlichter angebracht werden, wenn die Standlichter und die Schlusslichter mehr als 0,10 m vom Fahrzeugrand entfernt sind.[^701]
 
 <sup>4</sup> An Stelle der Rückstrahler können retroreflektierende Beläge von wenigstens 100 cm<sup>2</sup> Leuchtfläche angebracht werden. Werden Rückstrahler oder Lichter durch Arbeitsgeräte verdeckt, so sind nachts und bei schlechter Witterung entsprechende Ersatzvorrichtungen anzubringen.
 
-<sup>5</sup> Für Arbeitslichter sind, in Abweichung von Artikel 78 Absatz 5, keine Kontrolllampen erforderlich, auch wenn die Arbeitslichter für den Führer oder die Führerin nicht leicht sichtbar sind.
+<sup>5</sup> …[^702]
 
-###### Art. 166[^664]
+###### Art. 166[^703]
 
 ## 5. Titel: Übrige Motorfahrzeuge
 
 ### 1. Kapitel: Motoreinachser
 
-###### Art. 167[^665] Kontrollschild
+###### Art. 167[^704] Kontrollschild
 
 Das Kontrollschild muss gut sichtbar angebracht sein.
 
@@ -2782,9 +2844,9 @@ Das Kontrollschild muss gut sichtbar angebracht sein.
 
 <sup>2</sup> Bei zweirädrigen Motoreinachsern müssen beide Räder vom Motor angetrieben sein. Beträgt das Gewicht ohne Arbeitsgeräte mehr als 0,20 t oder die Spurweite mehr als 0,70 m, so ist ein Differential erforderlich.
 
-<sup>3</sup> Die bauartbedingte Höchstgeschwindigkeit darf 25 km/h nicht übersteigen. Die Messtoleranz beträgt 10 Prozent.[^666]
+<sup>3</sup> Die bauartbedingte Höchstgeschwindigkeit darf 25 km/h nicht übersteigen. Die Messtoleranz beträgt 10 Prozent.[^705]
 
-###### Art. 169[^667] Bremsen
+###### Art. 169[^706] Bremsen
 
 Motoreinachser müssen wenigstens eine auf alle Räder wirkende Bremse und eine Feststellvorrichtung aufweisen, die die in Anhang 7 vorgeschriebene Wirkung erreichen, ausser wenn die Bremsverzögerung durch blosses Gaswegnehmen erreicht wird und das Fahrzeug bei abgestelltem Motor in einer Steigung und einem Gefälle bis 12 Prozent nicht wegrollen kann.
 
@@ -2802,7 +2864,7 @@ Motoreinachser müssen wenigstens eine auf alle Räder wirkende Bremse und eine 
 
 <sup>3</sup> Arbeitsgeräte, die den Motoreinachser seitlich um mehr als 0,15 m überragen, müssen möglichst weit aussen eigene Rückstrahler aufweisen.
 
-<sup>4</sup> Für Motoreinachser, die ohne Zusatzgeräte nicht mehr als 80 kg wiegen, richtet sich die Beleuchtung nach Artikel 120*a* Buchstabe a.[^668]
+<sup>4</sup> Für Motoreinachser, die ohne Zusatzgeräte nicht mehr als 80 kg wiegen, richtet sich die Beleuchtung nach Artikel 120*a* Buchstabe a.[^707]
 
 ###### Art. 172 Weitere Anforderungen
 
@@ -2814,19 +2876,19 @@ Motoreinachser müssen wenigstens eine auf alle Räder wirkende Bremse und eine 
 
 ### 2. Kapitel: Motorhandwagen
 
-###### Art. 173 Abmessungen, Gewicht[^669]
+###### Art. 173 Abmessungen, Gewicht[^708]
 
 <sup>1</sup> Motorhandwagen dürfen ohne Deichsel höchstens 3,00 m lang und höchstens 1,80 m breit sein. Ihr Gesamtgewicht darf 3,00 t und ihre Höchstgeschwindigkeit 8 km/h nicht übersteigen.
 
-<sup>2</sup> …[^670]
+<sup>2</sup> …[^709]
 
-<sup>3</sup> Sofern für Motorhandwagen keine besonderen Bestimmungen bestehen, können die Erleichterungen der Artikel 118, 119 und 120 beansprucht werden.[^671]
+<sup>3</sup> Sofern für Motorhandwagen keine besonderen Bestimmungen bestehen, können die Erleichterungen der Artikel 118 und 119–120*a* beansprucht werden.[^710]
 
 ###### Art. 174 Antrieb, Bremsen, Beleuchtung
 
-<sup>1</sup> Motorhandwagen müssen eine Sicherung gegen unbefugtes und ungewolltes Ingangsetzen aufweisen. Wird die Lenkvorrichtung losgelassen, muss selbsttätig der Antrieb ausgeschaltet und die Bremse betätigt werden.[^672]
+<sup>1</sup> Motorhandwagen müssen eine Sicherung gegen unbefugtes und ungewolltes Ingangsetzen aufweisen. Wird die Lenkvorrichtung losgelassen, muss selbsttätig der Antrieb ausgeschaltet und die Bremse betätigt werden.[^711]
 
-<sup>2</sup> Motorhandwagen müssen eine Bremse und eine Feststellvorrichtung aufweisen, die die in Anhang 7 vorgeschriebene Bremsverzögerung erreichen, ausser wenn diese Bremsverzögerung durch blosses Gaswegnehmen oder Ausschalten des Stromes erreicht wird und das Fahrzeug mit voller Ladung in einer Steigung und einem Gefälle bis 12 Prozent nicht wegrollen kann.[^673]
+<sup>2</sup> Motorhandwagen müssen eine Bremse und eine Feststellvorrichtung aufweisen, die die in Anhang 7 vorgeschriebene Bremsverzögerung erreichen, ausser wenn diese Bremsverzögerung durch blosses Gaswegnehmen oder Ausschalten des Stromes erreicht wird und das Fahrzeug mit voller Ladung in einer Steigung und einem Gefälle bis 12 Prozent nicht wegrollen kann.[^712]
 
 <sup>3</sup>
 
@@ -2837,11 +2899,11 @@ Als Beleuchtung sind, möglichst weit aussen angebracht, erforderlich:
 
 <sup>4</sup> Können die Handzeichen zur Richtungsanzeige wegen Aufbauten oder wegen der Ladung von hinten nicht deutlich wahrgenommen werden, so sind hinten oder seitlich Richtungsblinker erforderlich.
 
-### 3. Kapitel:[^674] Die Motorfahrräder
+### 3. Kapitel:[^713] Die Motorfahrräder
 
 #### 1. Abschnitt: Gemeinsame Bestimmungen
 
-###### Art. 175[^675] Allgemeines, Abmessungen, Gewichte
+###### Art. 175[^714] Allgemeines, Abmessungen, Gewichte
 
 <sup>1</sup> Motorfahrräder müssen hinsichtlich der technischen Anforderungen nur den Artikeln 175–181*a* entsprechen.
 
@@ -2855,7 +2917,7 @@ Als Beleuchtung sind, möglichst weit aussen angebracht, erforderlich:
 
 <sup>1</sup> Am Rahmen muss eine leicht feststellbare, individuelle Nummer eingeschlagen und der Name des Herstellers oder der Name der Herstellerin oder eine Marke unverwischbar aufgetragen sein.
 
-<sup>2</sup> Bei Verbrennungsmotoren muss ein nicht leicht auswechselbarer Teil des Motors ein Typenzeichen des Motors, die Angabe des Hubraumes und den Namen des Herstellers oder der Herstellerin oder die Fabrikmarke aufweisen. Für die Kennzeichnung von Elektromotoren gilt Artikel 51 Absatz 1.[^676]
+<sup>2</sup> Bei Verbrennungsmotoren muss ein nicht leicht auswechselbarer Teil des Motors ein Typenzeichen des Motors, die Angabe des Hubraumes und den Namen des Herstellers oder der Herstellerin oder die Fabrikmarke aufweisen. Für die Kennzeichnung von Elektromotoren gilt Artikel 51 Absatz 1.[^715]
 
 <sup>3</sup> Bei allen Fahrzeugen des gleichen Typs müssen die erforderlichen Kennzeichnungen auf die gleiche Weise, an derselben Stelle und unverwischbar angebracht sein.
 
@@ -2865,7 +2927,7 @@ Als Beleuchtung sind, möglichst weit aussen angebracht, erforderlich:
 
 <sup>1</sup> Die Anforderungen betreffend Geräuschemissionen richten sich nach Anhang 6.
 
-<sup>2</sup> Das Fahrzeug, insbesondere Motor, Getriebe und Kraftübertragung, muss so beschaffen sein, dass eine Erhöhung der Motorleistung und der Höchstgeschwindigkeit durch nachträgliche Eingriffe oder Auswechslung von Teilen möglichst ausgeschlossen ist.[^677]
+<sup>2</sup> Das Fahrzeug, insbesondere Motor, Getriebe und Kraftübertragung, muss so beschaffen sein, dass eine Erhöhung der Motorleistung und der Höchstgeschwindigkeit durch nachträgliche Eingriffe oder Auswechslung von Teilen möglichst ausgeschlossen ist.[^716]
 
 <sup>3</sup> Verbrennungsmotoren mit Gemischschmierung müssen für den Betrieb mit höchstens 2 Prozent Ölbeimischung zum Treibstoff gebaut sein. Die Anforderungen betreffend Abgasemissionen richten sich nach Anhang 5.
 
@@ -2873,7 +2935,7 @@ Als Beleuchtung sind, möglichst weit aussen angebracht, erforderlich:
 
 <sup>5</sup> Die Auspuffanlage muss ein unverwischbares Kennzeichen tragen. Wenn sie trennbar ist, so müssen sowohl das Auspuffrohr als auch der Schalldämpfer gekennzeichnet sein.
 
-<sup>6</sup> Die Bestimmung der Motorleistung richtet sich nach Artikel 46 Absätze 1–3. Für Fahrzeuge mit elektrischem Antrieb gelten zusätzlich die Anforderungen nach Artikel 51 Absätze 2–4. Für die Tretunterstützung ist eine selbsttätige Abschaltung des Stroms bei Vollbremsung nicht erforderlich (Art. 51 Abs. 3).[^678]
+<sup>6</sup> Die Bestimmung der Motorleistung richtet sich nach Artikel 46 Absätze 1–3. Für Fahrzeuge mit elektrischem Antrieb gelten zusätzlich die Anforderungen nach Artikel 51 Absätze 2–4. Für die Tretunterstützung ist eine selbsttätige Abschaltung des Stroms bei Vollbremsung nicht erforderlich (Art. 51 Abs. 3).[^717]
 
 ###### Art. 178 Rahmen, Räder, Reifen, Bremsen, Aufbau, Aufschriften
 
@@ -2907,19 +2969,21 @@ Als Beleuchtung sind, möglichst weit aussen angebracht, erforderlich:
 
 <sup>1</sup> Motorfahrräder müssen eine gut hörbare Glocke aufweisen; andere Warnvorrichtungen sind untersagt.
 
-<sup>2</sup> Die allgemeinen Vorschriften über die elektrische Anlage und die elektromagnetische Verträglichkeit (Art. 80) gelten sinngemäss.[^679]
+<sup>2</sup> Die allgemeinen Vorschriften über die elektrische Anlage und die elektromagnetische Verträglichkeit (Art. 80) gelten sinngemäss.[^718]
+
+<sup>3</sup> Motorfahrräder mit bauartbedingter Höchstgeschwindigkeit von mehr als 20 km/h oder mit Tretunterstützung, die auch über 25 km/h wirkt, müssen während der Fahrt im Blickfeld des Führers oder der Führerin einen Geschwindigkeitsmesser haben. Dieser muss mindestens die tatsächliche Geschwindigkeit anzeigen. Die angezeigte Geschwindigkeit darf jedoch nicht mehr als 10 Prozent plus 4 km/h über der tatsächlichen Geschwindigkeit liegen.[^719]
 
 #### 2. Abschnitt: Besondere Bestimmungen für Motorfahrräder nach Artikel 18 Buchstabe a
 
 ###### Art. 179 Leergewicht, Kraftübertragung, Räder, Bremsen, Ausrüstung
 
-<sup>1</sup> Das Leergewicht ohne Führer oder Führerin darf 65 kg nicht übersteigen, ausgenommen bei Motorfahrrädern mit elektrischem Antrieb.[^680]
+<sup>1</sup> Das Leergewicht ohne Führer oder Führerin darf 65 kg nicht übersteigen, ausgenommen bei Motorfahrrädern mit elektrischem Antrieb.[^720]
 
 <sup>2</sup> Bei Motorfahrrädern mit Verbrennungsmotor sind nur automatische Kupplungen, verbunden mit einem Einganggetriebe, einem stufenlosen Antriebssystem oder einem automatischen Mehrganggetriebe zulässig. Diese müssen so gebaut sein, dass ein Hochdrehen des Motors im Stand ausgeschlossen ist.
 
 <sup>3</sup> Motorfahrräder nach Artikel 18 Buchstabe a müssen zwei Räder, einen Sattel und Pedale aufweisen. Sie müssen durch Pedalantrieb fortbewegt werden können.
 
-<sup>4</sup> …[^681]
+<sup>4</sup> …[^721]
 
 <sup>5</sup> Motorfahrräder mit Verbrennungsmotor müssen eine Abstellstütze haben. Diese darf den Strassenbelag nicht beschädigen, muss selbsttätig nach hinten aufklappen, wenn das Fahrzeug vom Ständer genommen wird, und muss in aufgeklapptem Zustand gesichert bleiben.
 
@@ -2943,11 +3007,11 @@ Folgende Beleuchtungseinrichtungen sind zusätzlich erlaubt:
 - c. ein Bremslicht;
 - d. fest angebrachte Richtungsblinker nach Artikel 140 Absatz 1 Buchstabe c; Artikel 79 und Anhang 10 sind sinngemäss anwendbar;
 - e. eine Kontrollschildbeleuchtung;
-- f. Tagfahrlichter.[^682]
+- f. Tagfahrlichter.[^722]
 
-<sup>3</sup> Scheinwerfer müssen dem UNECE-Reglement Nr. 113 oder der Klasse A des UNECE-Reglements Nr. 112 entsprechen oder gleichwertigen Anforderungen genügen.[^683]
+<sup>3</sup> Scheinwerfer müssen dem UNECE-Reglement Nr. 113 oder der Klasse A des UNECE-Reglements Nr. 112 entsprechen oder gleichwertigen Anforderungen genügen.[^723]
 
-<sup>4</sup> Schlusslichter müssen dem UNECE-Reglement Nr. 50 entsprechen oder gleichwertigen Anforderungen genügen.[^684]
+<sup>4</sup> Schlusslichter müssen dem UNECE-Reglement Nr. 50 entsprechen oder gleichwertigen Anforderungen genügen.[^724]
 
 <sup>5</sup> Weitere Lichter sind untersagt.
 
@@ -2955,15 +3019,15 @@ Folgende Beleuchtungseinrichtungen sind zusätzlich erlaubt:
 
 <sup>1</sup> Links aussen muss ein Rückspiegel mit einer Fläche von mindestens 50 cm<sup>2</sup> vorhanden sein.
 
-<sup>2</sup> Anstelle einer Glocke ist eine Warnvorrichtung nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014 oder nach dem UNECE-Reglement Nr. 28 zulässig.[^685]
+<sup>2</sup> Anstelle einer Glocke ist eine Warnvorrichtung nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014 oder nach dem UNECE-Reglement Nr. 28 zulässig.[^725]
 
 #### 3. Abschnitt: Besondere Bestimmungen für Leicht-Motorfahrräder
 
-###### Art. 180[^686]
+###### Art. 180[^726]
 
 Die Anforderungen an Richtungsblinker richten sich nach Artikel 179*a* Absatz 2 Buchstabe d.
 
-#### 4. Abschnitt: Besondere Bestimmungen für motorisierte Rollstühle[^687]
+#### 4. Abschnitt: Besondere Bestimmungen für motorisierte Rollstühle[^727]
 
 ###### Art. 181
 
@@ -2975,11 +3039,11 @@ Die Anforderungen an Richtungsblinker richten sich nach Artikel 179*a* Absatz 2 
 
 <sup>4</sup> Die Anforderungen an Richtungsblinker richten sich nach Artikel 179*a* Absatz 2 Buchstabe d.
 
-<sup>5</sup> Rollstühle mit elektrischem Antrieb und einer bauartbedingten Höchstgeschwindigkeit von höchstens 10 km/h dürfen zwei Plätze aufweisen. Bei einer bauartbedingten Höchstgeschwindigkeit von mehr als 10 km/h ist nur ein Platz zulässig.[^688]
+<sup>5</sup> Rollstühle mit elektrischem Antrieb und einer bauartbedingten Höchstgeschwindigkeit von höchstens 10 km/h dürfen zwei Plätze aufweisen. Bei einer bauartbedingten Höchstgeschwindigkeit von mehr als 10 km/h ist nur ein Platz zulässig.[^728]
 
-<sup>6</sup> Rollstühle dürfen über einen geschlossenen Aufbau verfügen, wenn sie mit Richtungsblinkern ausgerüstet sind.[^689]
+<sup>6</sup> Rollstühle dürfen über einen geschlossenen Aufbau verfügen, wenn sie mit Richtungsblinkern ausgerüstet sind.[^729]
 
-#### 5. Abschnitt:[^690] Besondere Bestimmungen für Elektro-Stehroller
+#### 5. Abschnitt:[^730] Besondere Bestimmungen für Elektro-Stehroller
 
 ###### Art. 181a Bremsen, Ausrüstung
 
@@ -2994,7 +3058,7 @@ Die Betriebsbremse kann bestehen aus:
 
 <sup>3</sup> Die Hilfsbremse nach Absatz 2 Buchstabe b darf als Feststellbremse benützt werden. Anstelle der Feststellbremse kann eine Abstellstütze dienen, wenn sie das vollbeladene Fahrzeug in einer Steigung und einem Gefälle bis 12 Prozent am Wegrollen hindern kann. Für einrädrige Fahrzeuge ist eine andere geeignete Abstellmöglichkeit ausreichend, wenn dadurch die gleichen Bedingungen erfüllt werden.
 
-<sup>4</sup> Anstelle einer Glocke ist eine Warnvorrichtung nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014 oder nach dem UNECE-Reglement Nr. 28 zulässig.[^691]
+<sup>4</sup> Anstelle einer Glocke ist eine Warnvorrichtung nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014 oder nach dem UNECE-Reglement Nr. 28 zulässig.[^731]
 
 <sup>5</sup> Eine Lenkstange ist nicht erforderlich.
 
@@ -3011,38 +3075,38 @@ Die Betriebsbremse kann bestehen aus:
 | a. Länge, ausgenommen Sattelanhänger | 12,00 |
 | b. Abstand zwischen der Mitte des Sattelzapfens und dem hintersten Punkt des Sattelanhängers | 12,00 |
 | c. Abstand zwischen der Mitte des Sattelzapfens und jedem beliebigen vordersten Punkt des Sattelanhängers | 2,04 |
-| d.[^692] Breite klimatisierter Fahrzeuge | 2,60 |
-| e.[^693] Breite der übrigen Anhänger | 2,55 |
+| d.[^732] Breite klimatisierter Fahrzeuge | 2,60 |
+| e.[^733] Breite der übrigen Anhänger | 2,55 |
 | f. Höhe | 4,00 |
 
-<sup>2</sup> Bei Sattelanhängern, die für den Transport von 45-Fuss-Containern und vergleichbaren Transportbehältern von 45 Fuss Länge besonders eingerichtet sind, darf die zulässige Länge nach Absatz 1 Buchstabe b um höchstens 0,15 m überschritten werden (Art. 65 Abs. 4 VRV[^694]).[^695]
+<sup>2</sup> Bei Sattelanhängern, die für den Transport von 45-Fuss-Containern und vergleichbaren Transportbehältern von 45 Fuss Länge besonders eingerichtet sind, darf die zulässige Länge nach Absatz 1 Buchstabe b um höchstens 0,15 m überschritten werden (Art. 65 Abs. 4 VRV[^734]).[^735]
 
 ###### Art. 183 Gewichte und Achslasten
 
-<sup>1</sup> Das Gesamtgewicht darf, vorbehältlich der Gewichte im internationalen Verkehr, höchstens betragen bei:[^696]
+<sup>1</sup> Das Gesamtgewicht darf, vorbehältlich der Gewichte im internationalen Verkehr, höchstens betragen bei:[^736]
 
 |  | Tonnen |
 |---|---|
-| a.[^697] … |  |
-| b.[^698] zweiachsigen Anhängern, ausgenommen Sattelanhänger, Starrdeichselanhänger und Zentralachsanhänger | 18,00 |
-| c.[^699] dreiachsigen Anhängern, ausgenommen Sattelanhänger, Starrdeichselanhänger und Zentralachsanhänger | 24,00 |
-| d.[^700] Anhänger mit mehr als drei Achsen, ausgenommen Sattelanhänger, Starrdeichselanhänger und Zentralachsanhänger | 32,00 |
+| a.[^737] … |  |
+| b.[^738] zweiachsigen Anhängern, ausgenommen Sattelanhänger, Starrdeichselanhänger und Zentralachsanhänger | 18,00 |
+| c.[^739] dreiachsigen Anhängern, ausgenommen Sattelanhänger, Starrdeichselanhänger und Zentralachsanhänger | 24,00 |
+| d.[^740] Anhänger mit mehr als drei Achsen, ausgenommen Sattelanhänger, Starrdeichselanhänger und Zentralachsanhänger | 32,00 |
 
 <sup>2</sup> Die Achsbelastung darf höchstens betragen bei:
 
 |  | Tonnen |
 |---|---|
-| a.[^701] nicht angetriebenen Einzelachsen | 10,00 |
-| a<sup>bis</sup>.[^702] angetriebenen Einzelachsen an Anhängern der Klassen R und S (Art. 21 Abs. 2 und 3) | 11,50 |
+| a.[^741] nicht angetriebenen Einzelachsen | 10,00 |
+| a<sup>bis</sup>.[^742] angetriebenen Einzelachsen an Anhängern der Klassen R und S (Art. 21 Abs. 2 und 3) | 11,50 |
 | b. Doppelachsen mit einem Achsabstand von weniger als 1,00 m | 11,00 |
 | c. Doppelachsen mit einem Achsabstand von 1,00 m bis weniger als 1,30 m | 16,00 |
 | d. Doppelachsen mit einem Achsabstand von 1,30 m bis weniger als 1,80 m | 18,00 |
 | e. Doppelachsen mit einem Achsabstand von 1,80 m oder mehr | 20,00 |
-| f.[^703] Dreifachachsen mit Achsabständen bis zu 1,30 m | 21,00 |
-| g.[^704] Dreifachachsen mit Achsabständen von über 1,30 m bis zu 1,40 m | 24,00 |
+| f.[^743] Dreifachachsen mit Achsabständen bis zu 1,30 m | 21,00 |
+| g.[^744] Dreifachachsen mit Achsabständen von über 1,30 m bis zu<br>1,40 m | 24,00 |
 | h. Dreifachachsen mit einem Achsabstand von über 1,40 m | 27,00 |
 
-###### Art. 184[^705] Stützlast und Gewichtsverteilung
+###### Art. 184[^745] Stützlast und Gewichtsverteilung
 
 <sup>1</sup> Die Stützlast von Starrdeichselanhängern der Klassen R und S mit Zugkugelkupplungen darf maximal 4,00 t, mit anderen Zugvorrichtungen maximal 3,00 t betragen. Bei Arbeitsanhängern, die an Lastwagen, schweren Motorkarren oder Traktoren mitgeführt werden, darf die Stützlast bis zu 40 Prozent des Garantiegewichts des Anhängers betragen.
 
@@ -3068,37 +3132,41 @@ Dies gilt nicht für:
 
 ### 3. Kapitel: Räder, Reifen, Lenkung
 
-###### Art. 187 Reifen
+###### Art. 187[^746] Reifen
 
-<sup>1</sup> Bei Anhängern müssen die Reifen für eine Geschwindigkeit von 100 km/h ausgelegt sein.[^706]
+<sup>1</sup> Bei Anhängern, deren bauartbedingte Höchstgeschwindigkeit zwischen 80 und 100 km/h liegt, müssen die Reifen für eine Geschwindigkeit von 100 km/h ausgelegt sein.
 
-<sup>2</sup> Für Anhänger, deren Höchstgeschwindigkeit beschränkt ist, sowie für Anhänger, die nur an Motorfahrzeugen mit einer beschränkten Höchstgeschwindigkeit mitgeführt werden, genügen Reifen, die für die zulässige Höchstgeschwindigkeit ausgelegt sind.
+<sup>2</sup> Für Anhänger, die nur an Motorfahrzeugen mitgeführt werden, deren Höchstgeschwindigkeit auf unter 80 km/h beschränkt ist, genügen Reifen, die für die zulässige Höchstgeschwindigkeit ausgelegt sind.
+
+<sup>3</sup> Anhänger der Klassen O<sub>3</sub> und O<sub>4</sub> müssen hinsichtlich des Reifendruck-Überwachungssystems der Verordnung (EU) 2019/2144 entsprechen.
 
 ###### Art. 188 Lenkung
 
 Für die Lenkvorrichtungen von Anhängern gelten die Vorschriften von Artikel 64 sinngemäss.
 
-### 4. Kapitel: Bremsen und Assistenzsysteme[^707]
+### 4. Kapitel: Bremsen, Assistenzsysteme und Antrieb[^747]
 
 ###### Art. 189
 
-<sup>1</sup> Die Bremsanlagen von Anhängern der Klasse O müssen der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 13 entsprechen.[^708]
+<sup>1</sup> Die Bremsanlagen von Anhängern der Klasse O müssen der Verordnung (EU) 2019/2144 oder dem UNECE-Reglement Nr. 13 entsprechen.[^748]
 
 <sup>2</sup> Bei Fahrzeugen, deren Unterlagen sich auf das nicht fertig karossierte Fahrzeug beziehen, muss der Umbauer oder die Umbauerin, der oder die das Fahrzeug fertigstellt, eine Bestätigung abgeben, dass anlässlich der Fertigstellung des Fahrzeuges die Aufbaurichtlinien des Fahrzeugherstellers oder der ‑herstellerin berücksichtigt worden sind.
 
-<sup>3</sup> Die Wirkung der Bremsanlage kann nach Anhang 7 überprüft werden.[^709]
+<sup>3</sup> Die Wirkung der Bremsanlage kann nach Anhang 7 überprüft werden.[^749]
 
-<sup>4</sup> Die Bremse muss selbsttätig wirken, wenn sich der Anhänger unbeabsichtigt vom Zugfahrzeug löst. Ausgenommen davon sind Anhänger, deren Gesamtgewicht 1,50 t nicht übersteigt und die mit einer zusätzlichen Sicherheitsverbindung nach Absatz 5 ausgerüstet sind.[^710]
+<sup>4</sup> Die Bremse muss selbsttätig wirken, wenn sich der Anhänger unbeabsichtigt vom Zugfahrzeug löst. Ausgenommen davon sind Anhänger, deren Gesamtgewicht 1,50 t nicht übersteigt und die mit einer zusätzlichen Sicherheitsverbindung nach Absatz 5 ausgerüstet sind.[^750]
 
-<sup>5</sup> Bei Anhängern ohne Betriebsbremsanlage ist eine zusätzliche Sicherheitsverbindung (Seil, Kette) mit dem Zugfahrzeug erforderlich.[^711]
+<sup>5</sup> Bei Anhängern ohne Betriebsbremsanlage ist eine zusätzliche Sicherheitsverbindung (Seil, Kette) mit dem Zugfahrzeug erforderlich.[^751]
 
-<sup>6</sup> An Anhängern der Klassen O<sub>1</sub> und O<sub>2</sub> können andere Bremssysteme zugelassen werden. Für Bremsanlagen und Sicherheitsverbindungen von Anhängern, die nicht der Klasse O angehören oder deren Höchstgeschwindigkeit auf maximal 60 km/h beschränkt ist, gelten die Artikel 201 und 203.[^712]
+<sup>6</sup> An Anhängern der Klassen O<sub>1</sub> und O<sub>2</sub> können andere Bremssysteme zugelassen werden. Für Bremsanlagen und Sicherheitsverbindungen von Anhängern, die nicht der Klasse O angehören oder deren Höchstgeschwindigkeit auf maximal 60 km/h beschränkt ist, gelten die Artikel 201 und 203.[^752]
 
-<sup>7</sup> Anhänger der Klassen O<sub>3</sub> und O<sub>4</sub> müssen hinsichtlich Fahrdynamik-Regelsystem der Verordnung (EG) Nr. 661/2009 entsprechen. Ausgenommen sind Anhänger mit einer Höchstgeschwindigkeit bis 60 km/h.[^713]
+<sup>7</sup> Anhänger der Klassen O<sub>3</sub> und O<sub>4</sub> müssen hinsichtlich Fahrdynamik-Regelsystem der Verordnung (EU) 2019/2144 entsprechen. Ausgenommen sind Anhänger mit einer Höchstgeschwindigkeit bis 60 km/h.[^753]
+
+<sup>8</sup> Anhänger dürfen nicht über einen eigenen Antrieb verfügen.[^754]
 
 ### 5. Kapitel: Aufbau, Innenraum
 
-###### Art. 190[^714] Aufbau
+###### Art. 190[^755] Aufbau
 
 <sup>1</sup> Auf und in Anhängern dürfen keine Plätze bewilligt werden. Ausgenommen sind Plätze in Anhängern zum Personentransport (Art. 196) und Plätze für Personal, das zum Lenken, Bremsen, Überwachen der Ladung oder zum Auf- und Abladen mitgeführt werden muss. Für Sitz- und Stehplätze gelten die Bestimmungen von Artikel 107 Absätze 1 und 2.
 
@@ -3106,27 +3174,27 @@ Für die Lenkvorrichtungen von Anhängern gelten die Vorschriften von Artikel 64
 
 ###### Art. 191 Seitliche Schutzvorrichtungen, hinterer Unterfahrschutz
 
-<sup>1</sup> Anhänger der Klassen O<sub>3</sub> und O<sub>4</sub> müssen mit einer seitlichen Schutzvorrichtung ausgerüstet sein, die der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 73 entspricht.[^715]
+<sup>1</sup> Anhänger müssen hinsichtlich der seitlichen Schutzvorrichtung entweder der Verordnung (EU) 2019/2144 oder sowohl der Verordnung (EU) Nr. 167/2013 als auch der Delegierten Verordnung (EU) 2015/208 entsprechen.[^756]
 
 <sup>2</sup>
 
 Von Absatz 1 ausgenommen sind:
 
-- a.[^716] …
+- a.[^757] …
 - b. Langmaterialanhänger;
 - c. ausziehbare Anhänger in ausgezogenem Zustand; die Anforderungen müssen nur in zusammengeschobenem Zustand eingehalten sein;
-- d.[^717] …
+- d.[^758] …
 - e. Anhänger, bei denen das Anbringen von seitlichen Schutzvorrichtungen aus technischen oder betrieblichen Gründen nicht möglich ist; bei solchen Fahrzeugen kann die Zulassungsbehörde im Einzelfall Ausnahmen gestatten;
 - f. Militärfahrzeuge;
-- g.[^718] Anhänger an Motorwagen mit einer bauartbedingten Höchstgeschwindigkeit bis 30 km/h sowie land- und forstwirtschaftliche Anhänger.
+- g.[^759] Anhänger an Motorwagen mit einer bauartbedingten Höchstgeschwindigkeit bis 30 km/h sowie land- und forstwirtschaftliche Anhänger.
 
-<sup>3</sup> Anhänger der Klassen O<sub>1</sub>–O<sub>4</sub> müssen mit einem hinteren Unterfahrschutz ausgerüstet sein, der der Verordnung (EG) Nr. 661/2009 oder dem UNECE-Reglement Nr. 58 entspricht.[^719]
+<sup>3</sup> Anhänger müssen hinsichtlich des hinteren Unterfahrschutzes entweder der Verordnung (EU) 2019/2144 oder sowohl der Verordnung (EU) Nr. 167/2013 als auch der Delegierten Verordnung (EU) 2015/208 entsprechen.[^760]
 
 <sup>4</sup>
 
 Von Absatz 3 ausgenommen sind:
 
-- a.[^720] Anhänger an Motorwagen mit einer bauartbedingten Höchstgeschwindigkeit bis 30 km/h sowie land- und forstwirtschaftliche Anhänger;
+- a.[^761] Anhänger an Motorwagen mit einer bauartbedingten Höchstgeschwindigkeit bis 30 km/h sowie land- und forstwirtschaftliche Anhänger;
 - b. Langmaterialanhänger;
 - c. Anhänger, bei denen das Anbringen eines hinteren Unterfahrschutzes aus technischen oder betrieblichen Gründen nicht möglich ist; bei solchen Anhängern kann die Zulassungsbehörde im Einzelfall Ausnahmen gestatten;
 - d. Militärfahrzeuge.
@@ -3139,10 +3207,10 @@ Von Absatz 3 ausgenommen sind:
 
 An Anhängern müssen folgende Lichter und Rückstrahler fest angebracht sein:
 
-- a.[^721] nach vorn wirkend: zwei Rückstrahler anderVorderseitedesFahrzeugs und, wenn die Fahrzeugbreite mehr als 1,60 m beträgt, zwei Standlichter;
-- b. hinten: zwei Schlusslichter, zwei Bremslichter, eine Kontrollschildbeleuchtung, sofern ein Kontrollschild erforderlich ist, und zwei dreieckige Rückstrahler.[^722]
+- a.[^762] nach vorn wirkend: zwei Rückstrahler anderVorderseitedesFahrzeugs und, wenn die Fahrzeugbreite mehr als 1,60 m beträgt, zwei Standlichter;
+- b. hinten: zwei Schlusslichter, zwei Bremslichter, eine Kontrollschildbeleuchtung, sofern ein Kontrollschild erforderlich ist, und zwei dreieckige Rückstrahler.[^763]
 
-<sup>2</sup> Anhänger mit einer Breite von über 2,10 m müssen mit zwei von vorne und zwei von hinten sichtbaren Markierlichtern versehen sein.[^723]
+<sup>2</sup> Anhänger mit einer Breite von über 2,10 m müssen mit zwei von vorne und zwei von hinten sichtbaren Markierlichtern versehen sein.[^764]
 
 <sup>3</sup> Bei Anhängern mit einer Länge von über 5,00 m sind je ein seitwärts wirkender, nicht dreieckiger Rückstrahler in zweckmässiger Anordnung erforderlich.
 
@@ -3155,15 +3223,15 @@ Alternativ zu Absatz 4 ist die folgende Anordnung von seitwärts wirkenden Marki
 - a. je ein Markierlicht, das nicht weiter als 3,00 m vom vordersten Fahrzeugrand (einschliesslich Verbindungseinrichtung); und
 - b. je ein Markierlicht, das nicht weiter als 1,00 m vom hintersten Fahrzeugrand entfernt ist.
 
-<sup>6</sup> Hebebühnen, die in Arbeitsstellung mehr als 0,75 m über die Fahrzeugkontur hinausragen, müssen möglichst weit aussen mit mindestens zwei Warnblinklichtern (Art. 78 Abs. 2) versehen sein.[^724]
+<sup>6</sup> Hebebühnen, die in Arbeitsstellung mehr als 0,75 m über die Fahrzeugkontur hinausragen, müssen möglichst weit aussen mit mindestens zwei Warnblinklichtern (Art. 78 Abs. 2) versehen sein.[^765]
 
 ###### Art. 193 Fakultative Beleuchtungsvorrichtungen
 
 <sup>1</sup>
 
-Erlaubt sind folgende zusätzliche Vorrichtungen:[^725]
+Erlaubt sind folgende zusätzliche Vorrichtungen:[^766]
 
-- a.[^726] zwei Brems- und zwei Standlichter, wenn sie nicht vorgeschrieben sind, sowie zwei von vorne und zwei von hinten sichtbare Markierlichter sowie seitliche Markierlichter;
+- a.[^767] zwei Brems- und zwei Standlichter, wenn sie nicht vorgeschrieben sind, sowie zwei von vorne und zwei von hinten sichtbare Markierlichter sowie seitliche Markierlichter;
 - b. ein oder zwei Rückfahrlichter;
 - c. nach der Seite wirkende Rückstrahler sowie seitliche Markierlichter;
 - d. eine Beleuchtung des Landeszeichens;
@@ -3172,18 +3240,18 @@ Erlaubt sind folgende zusätzliche Vorrichtungen:[^725]
 - g. an Anhängern zum Personentransport im Linienverkehr: beleuchtete Strecken- und Fahrzieltafeln;
 - h. gelbe Gefahrenlichter (es gelten die Bedingungen von Art. 110 Abs. 3 Bst. b);
 - i. ein oder zwei Nebelschlusslichter;
-- k.[^727] Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten Heckladen oder geöffneten Hecktüren (Art. 78 Abs. 2) sowie Warnblinklichter an Abstellstützen und dergleichen, die in Arbeitsstellung über die Fahrzeugkontur hinausragen;
+- k.[^768] Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten Heckladen oder geöffneten Hecktüren (Art. 78 Abs. 2) sowie Warnblinklichter an Abstellstützen und dergleichen, die in Arbeitsstellung über die Fahrzeugkontur hinausragen;
 - l. nicht dreieckige Rückstrahler hinten, sofern sie mit einer hinteren Beleuchtungsvorrichtung zusammengebaut sind;
 - m. Arbeitslichter, sofern mit dem Fahrzeug Arbeiten ausgeführt werden, die diese erfordern;
-- n.[^728] ein zusätzliches Bremslicht (Art. 75 Abs. 4) oder zwei zusätzliche, hoch angeordnete Bremslichter (Anhang 10 Ziff. 322 ist nicht anwendbar);
-- o.[^729] zwei zusätzliche, hoch angeordnete Richtungsblinker (Anhang 10 Ziff. 21 und 322 sind nicht anwendbar);
-- p.[^730] zwei zusätzliche, hoch angeordnete Schlusslichter, wenn keine entsprechenden Markierlichter vorhanden sind (Anhang 10 Ziff. 21 und 322 sind nicht anwendbar);
-- q.[^731] an Fahrzeugen der Klassen O mit einer Länge von mehr als 6 m: zu den vorhandenen Rückfahrlichtern ein oder zwei zusätzliche nach hinten oder um maximal 15° nach der Seite gerichtete Rückfahrlichter; diese dürfen nur bei eingeschaltetem Standlicht des Zugfahrzeugs zugeschaltet werden können;
-- r.[^732] an Anhängern im Linienverkehr: beleuchtete Strecken- und Fahrzieltafeln;
-- s.[^733] je Seite möglichst weit aussen: ein oder zwei von vorn und hinten sichtbare, nicht blendende gelbe Lichter (Art. 31 Abs. 2 VRV[^734]);
-- t.[^735] an Anhängern der Polizei, des Zolls, der Feuerwehr, des Zivilschutzes und der Sanität sowie an Anhängern, die regelmässig für den Strassenunterhalt eingesetzt werden: beleuchtete oder selbstleuchtende Wechselanzeigetafeln.
+- n.[^769] ein zusätzliches Bremslicht (Art. 75 Abs. 4) oder zwei zusätzliche, hoch angeordnete Bremslichter (Anhang 10 Ziff. 322 ist nicht anwendbar);
+- o.[^770] zwei zusätzliche, hoch angeordnete Richtungsblinker (Anhang 10 Ziff. 21 und 322 sind nicht anwendbar);
+- p.[^771] zwei zusätzliche, hoch angeordnete Schlusslichter, wenn keine entsprechenden Markierlichter vorhanden sind (Anhang 10 Ziff. 21 und 322 sind nicht anwendbar);
+- q.[^772] an Fahrzeugen der Klassen O mit einer Länge von mehr als 6 m: zu den vorhandenen Rückfahrlichtern ein oder zwei zusätzliche nach hinten oder um maximal 15° nach der Seite gerichtete Rückfahrlichter; diese dürfen nur bei eingeschaltetem Standlicht des Zugfahrzeugs zugeschaltet werden können;
+- r.[^773] an Anhängern im Linienverkehr: beleuchtete Strecken- und Fahrzieltafeln;
+- s.[^774] je Seite möglichst weit aussen: ein oder zwei von vorn und hinten sichtbare, nicht blendende gelbe Lichter (Art. 31 Abs. 2 VRV[^775]);
+- t.[^776] an Anhängern der Polizei, des Zolls, der Feuerwehr, des Zivilschutzes und der Sanität sowie an Anhängern, die regelmässig für den Strassenunterhalt eingesetzt werden: beleuchtete oder selbstleuchtende Wechselanzeigetafeln.
 
-<sup>2</sup> Die hinteren Rückstrahler von Anhängern können aus retroreflektierendem Belag bestehen und müssen ein gleichseitiges Dreieck mit nach oben gerichteter Spitze bilden. Die Seitenlänge beträgt mindestens 0,15 m und höchstens 0,20 m.[^736]
+<sup>2</sup> Die hinteren Rückstrahler von Anhängern können aus retroreflektierendem Belag bestehen und müssen ein gleichseitiges Dreieck mit nach oben gerichteter Spitze bilden. Die Seitenlänge beträgt mindestens 0,15 m und höchstens 0,20 m.[^777]
 
 <sup>3</sup> Alle weiteren, aussen am Fahrzeug angebrachten oder nach aussen gerichteten Beleuchtungsvorrichtungen sind untersagt.
 
@@ -3195,17 +3263,17 @@ Anhänger müssen an der Rückseite mit zwei Richtungsblinkern versehen sein.
 
 ###### Art. 195
 
-<sup>1</sup> Anhänger mit Anhängerkupplungen gelten bezüglich der hinteren Verbindungseinrichtung und der zulässigen Anhängelast als Zugfahrzeuge (Art. 91).[^737]
+<sup>1</sup> Anhänger mit Anhängerkupplungen gelten bezüglich der hinteren Verbindungseinrichtung und der zulässigen Anhängelast als Zugfahrzeuge (Art. 91).[^778]
 
-<sup>1bis</sup> Bei Starrdeichselanhängern darf die Verbindungseinrichtung nicht aus einem Sattelzapfen und einer Sattelkupplung bestehen.[^738]
+<sup>1bis</sup> Bei Starrdeichselanhängern darf die Verbindungseinrichtung nicht aus einem Sattelzapfen und einer Sattelkupplung bestehen.[^779]
 
-<sup>2</sup> Starrdeichselanhänger mit mehr als 50 kg Stützlast bei gleichmässiger Belastung sowie Sattelanhänger müssen eine zweckmässige, verstellbare Abstellstütze haben, wenn sie nicht dauerhaft mit dem Zugfahrzeug verbunden sind. Wenn die Kupplung und die Verbindung der Leitungen von solchen Anhängern selbsttätig erfolgen, müssen sich Abstellstützen ebenfalls selbsttätig heben.[^739]
+<sup>2</sup> Starrdeichselanhänger mit mehr als 50 kg Stützlast bei gleichmässiger Belastung sowie Sattelanhänger müssen eine zweckmässige, verstellbare Abstellstütze haben, wenn sie nicht dauerhaft mit dem Zugfahrzeug verbunden sind. Wenn die Kupplung und die Verbindung der Leitungen von solchen Anhängern selbsttätig erfolgen, müssen sich Abstellstützen ebenfalls selbsttätig heben.[^780]
 
-<sup>3</sup> Bei einem Gesamtgewicht über 0,75 t ist mindestens ein Unterlegkeil (Art. 90 Abs. 3) erforderlich.[^740]
+<sup>3</sup> Bei einem Gesamtgewicht über 0,75 t ist mindestens ein Unterlegkeil (Art. 90 Abs. 3) erforderlich.[^781]
 
 <sup>4</sup> Die Geschwindigkeit kann soweit erforderlich beschränkt werden, wenn technische Eigenheiten des Anhängers dies erfordern.
 
-<sup>5</sup> Für Anhänger mit einer beschränkten Höchstgeschwindigkeit und für Anhänger, die nur an Zugfahrzeugen mit beschränkter Höchstgeschwindigkeit mitgeführt werden, können die Erleichterungen der Artikel 118, 119 und 120 beansprucht werden.[^741] Für die Kennzeichnung und die Eintragung der Höchstgeschwindigkeit bei Anhängern, deren Höchstgeschwindigkeit beschränkt ist, gilt Artikel 117 Absatz 2 sinngemäss.[^742]
+<sup>5</sup> Für Anhänger mit einer beschränkten Höchstgeschwindigkeit und für Anhänger, die nur an Zugfahrzeugen mit beschränkter Höchstgeschwindigkeit mitgeführt werden, können die Erleichterungen der Artikel 118, 119 und 120 beansprucht werden.[^782] Für die Kennzeichnung und die Eintragung der Höchstgeschwindigkeit bei Anhängern, deren Höchstgeschwindigkeit beschränkt ist, gilt Artikel 117 Absatz 2 sinngemäss.[^783]
 
 ### 8. Kapitel: Besondere Bestimmungen für einzelne Anhängerarten
 
@@ -3213,7 +3281,7 @@ Anhänger müssen an der Rückseite mit zwei Richtungsblinkern versehen sein.
 
 ###### Art. 196
 
-<sup>1</sup> Zur Personenbeförderung (Art. 68 Abs. 4 und 76 VRV) sind nur Sattelanhänger oder Normalanhänger zulässig.[^743] Sie dürfen nicht breiter sein als das Zugfahrzeug.
+<sup>1</sup> Zur Personenbeförderung (Art. 68 Abs. 4 und 76 VRV) sind nur Sattelanhänger oder Normalanhänger zulässig.[^784] Sie dürfen nicht breiter sein als das Zugfahrzeug.
 
 <sup>2</sup>
 
@@ -3228,19 +3296,19 @@ Folgende Bestimmungen sind anwendbar:
 
 <sup>1</sup> Starre Anhänger an Personenwagen, Lieferwagen und Kleinbussen dürfen höchstens l,50 m lang und nicht breiter sein als das Zugfahrzeug und ein Gesamtgewicht von höchstens 0,30 t aufweisen.
 
-<sup>2</sup> Sie müssen an mindestens zwei gleich hohen Stellen mit starken Teilen des Zugfahrzeugs verbunden und gesichert sein. Eine zusätzliche Sicherheitsverbindung[^744] nach Artikel 189 Absatz 5 ist nicht erforderlich.
+<sup>2</sup> Sie müssen an mindestens zwei gleich hohen Stellen mit starken Teilen des Zugfahrzeugs verbunden und gesichert sein. Eine zusätzliche Sicherheitsverbindung[^785] nach Artikel 189 Absatz 5 ist nicht erforderlich.
 
 <sup>3</sup> Die Achse muss nicht gefedert, aber das Rad bei Anhängern mit über 1,00 m Länge seitlich schwenkbar sein.
 
-<sup>4</sup> Stellbremse, Abstellstütze**,**Standlichter und vordere Rückstrahler sind nicht erforderlich.[^745] Bremslichter und Richtungsblinker können fehlen, wenn diejenigen des Zugfahrzeugs durch den Anhänger und seine Ladung nicht verdeckt werden.
+<sup>4</sup> Stellbremse, Abstellstütze**,**Standlichter und vordere Rückstrahler sind nicht erforderlich.[^786] Bremslichter und Richtungsblinker können fehlen, wenn diejenigen des Zugfahrzeugs durch den Anhänger und seine Ladung nicht verdeckt werden.
 
-#### 3. Abschnitt: Anhänger an Motorrädern, Leicht‑, Klein- und dreirädrigen Motorfahrzeugen[^746]
+#### 3. Abschnitt: Anhänger an Motorrädern, Leicht‑, Klein- und dreirädrigen Motorfahrzeugen[^787]
 
 ###### Art. 198
 
 <sup>1</sup> Bis zu einer Breite von 0,80 m genügt ein links angeordnetes Schlusslicht. Die hinteren Rückstrahler müssen nicht dreieckig sein.
 
-<sup>2</sup> Anhänger an Kleinmotorrädern und Leichtmotorfahrzeugen benötigen keine Kontrollschildbeleuchtung.[^747]
+<sup>2</sup> Anhänger an Kleinmotorrädern und Leichtmotorfahrzeugen benötigen keine Kontrollschildbeleuchtung.[^788]
 
 <sup>3</sup> Richtungsblinker sind nicht erforderlich, wenn das Zugfahrzeug nicht damit ausgerüstet ist und die Handzeichen des Führers oder der Führerin von hinten deutlich sichtbar sind.
 
@@ -3252,9 +3320,9 @@ Folgende Bestimmungen sind anwendbar:
 
 <sup>1</sup> Das Gesamtgewicht der Anhänger an Motoreinachsern darf 500 Prozent des Leergewichts des Zugfahrzeugs erreichen, wenn der Zug mit voller Ladung in 12 Prozent Steigung anfahren kann.
 
-<sup>2</sup> Die Anhänger müssen eine vom Führersitz aus bedienbare und feststellbare Bremse haben, mit der die Bremsverzögerung nach Anhang 7 erreicht und das Wegrollen des vollbeladenen Zuges in einer Steigung und einem Gefälle bis12 Prozent verhindert werden kann. Anhänger mit einem Gesamtgewicht bis 0,15 t benötigen keine Bremse, wenn sie nur an einem Motoreinachser verwendet werden, der den ganzen Zug mit der erforderlichen Wirkung bremsen kann.[^748]
+<sup>2</sup> Die Anhänger müssen eine vom Führersitz aus bedienbare und feststellbare Bremse haben, mit der die Bremsverzögerung nach Anhang 7 erreicht und das Wegrollen des vollbeladenen Zuges in einer Steigung und einem Gefälle bis12 Prozent verhindert werden kann. Anhänger mit einem Gesamtgewicht bis 0,15 t benötigen keine Bremse, wenn sie nur an einem Motoreinachser verwendet werden, der den ganzen Zug mit der erforderlichen Wirkung bremsen kann.[^789]
 
-<sup>3</sup> Die Anhänger brauchen kein Bremslicht.[^749] Bis zu einer Breite von 1,00 m müssen sie nur ein Schlusslicht links tragen. Bei einer Breite von über 1,00 m müssen sie vorn mit zwei Markierlichtern ausgerüstet sein.
+<sup>3</sup> Die Anhänger brauchen kein Bremslicht.[^790] Bis zu einer Breite von 1,00 m müssen sie nur ein Schlusslicht links tragen. Bei einer Breite von über 1,00 m müssen sie vorn mit zwei Markierlichtern ausgerüstet sein.
 
 <sup>4</sup> Anhänger an Motoreinachsern sind ausgenommen von den Bestimmungen von Artikel 189 Absätze 4 und 5 über die selbsttätige Wirkung der Bremse und über die zusätzliche Sicherheitsverbindung.
 
@@ -3264,7 +3332,7 @@ Folgende Bestimmungen sind anwendbar:
 
 Kann das Kontrollschild nicht hinten, so muss es seitlich, nach Möglichkeit auf der rechten Seite, angebracht werden.
 
-###### Art. 201[^750] Bremsen
+###### Art. 201[^791] Bremsen
 
 <sup>1</sup> Die Bremsanlagen von Arbeitsanhängern müssen Artikel 189 der vorliegenden Verordnung oder den technischen Anforderungen der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen.
 
@@ -3272,21 +3340,21 @@ Kann das Kontrollschild nicht hinten, so muss es seitlich, nach Möglichkeit auf
 
 <sup>3</sup> Für Sattelanhänger mit Bremsanlagen nach der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 gelten die Vorschriften für Starrdeichselanhänger. Für die Verbindungsleitungen zwischen Sattelschlepper und Sattelanhänger und für die Bremswirkung gelten die Anforderungen für Sattelanhänger nach Artikel 189 Absatz 1 der vorliegenden Verordnung. Auflaufbremsanlagen sind nicht zulässig.
 
-###### Art. 202[^751]
+###### Art. 202[^792]
 
-###### Art. 203 Sicherheitsverbindung[^752]
+###### Art. 203 Sicherheitsverbindung[^793]
 
-<sup>1</sup> und <sup>2</sup> …[^753]
+<sup>1</sup> und <sup>2</sup> …[^794]
 
 <sup>3</sup> Arbeitsanhänger an Zugfahrzeugen mit einer Höchstgeschwindigkeit bis 30 km/h benötigen keine Sicherheitsverbindung nach Artikel 189 Absatz 5.
 
 ###### Art. 204 Aufbau, Federung, Beleuchtung
 
-<sup>1</sup> Arbeitsanhänger dürfen nur jene Ladeflächen aufweisen, die nach ihrer Zweckbestimmung erforderlich sind.
+<sup>1</sup> Arbeitsanhänger dürfen nur jene Transporträume aufweisen, die nach ihrer Zweckbestimmung erforderlich sind.[^795]
 
 <sup>2</sup> Die Achsen müssen nicht gefedert sein. Radabdeckungen können fehlen, wenn sie aus technischen oder betrieblichen Gründen nicht angebracht werden können.
 
-<sup>3</sup> Lichter und Richtungsblinker müssen nicht fest angebracht sein. Eine Kontrollschildbeleuchtung ist nicht erforderlich. Für Fahrten auf öffentlicher Strasse müssen tagsüber Bremslichter und Richtungsblinker angebracht werden, wenn diejenigen des Zugfahrzeugs nicht leicht gesehen werden können. Nachts und bei schlechter Witterung sind Lichter und Richtungsblinker anzubringen.[^754]
+<sup>3</sup> Lichter und Richtungsblinker müssen nicht fest angebracht sein. Eine Kontrollschildbeleuchtung ist nicht erforderlich. Für Fahrten auf öffentlicher Strasse müssen tagsüber Bremslichter und Richtungsblinker angebracht werden, wenn diejenigen des Zugfahrzeugs nicht leicht gesehen werden können. Nachts und bei schlechter Witterung sind Lichter und Richtungsblinker anzubringen.[^796]
 
 <sup>4</sup> Bei Anhängern bis 2,50 m Länge und 1,20 m Breite sind die Lichter und Richtungsblinker nicht erforderlich, wenn diejenigen des Zugfahrzeugs nicht verdeckt werden.
 
@@ -3296,17 +3364,17 @@ Kann das Kontrollschild nicht hinten, so muss es seitlich, nach Möglichkeit auf
 
 <sup>1</sup> Auf dem Herstellerschild (Art. 44 Abs. 3) muss neben den übrigen Angaben auch das Herstellungsjahr und das Garantiegewicht vermerkt sein.
 
-<sup>2</sup> …[^755]
+<sup>2</sup> …[^797]
 
-<sup>3</sup> Die Bremsanlage muss den technischen Anforderungen der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen.[^756]
+<sup>3</sup> Die Bremsanlage muss den technischen Anforderungen der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen.[^798]
 
-<sup>4</sup> …[^757]
+<sup>4</sup> …[^799]
 
-<sup>4bis</sup> …[^758]
+<sup>4bis</sup> …[^800]
 
 <sup>5</sup> Sicherheitsverbindungen nach Artikel 189 Absatz 5 sind nicht erforderlich.
 
-<sup>6</sup> …[^759]
+<sup>6</sup> …[^801]
 
 #### 7. Abschnitt: Anhänger an Traktoren
 
@@ -3314,62 +3382,63 @@ Kann das Kontrollschild nicht hinten, so muss es seitlich, nach Möglichkeit auf
 
 <sup>1</sup> Für Anhänger an Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis zu 30 km/h gilt Artikel 205.
 
-<sup>2</sup> Anhänger an Traktoren mit einer bauartbedingten Höchstgeschwindigkeit über 30 km/h unterliegen den allgemeinen Bestimmungen für Anhänger. Vorbehalten bleibt Artikel 207 Absatz 5.[^760]
+<sup>2</sup> Anhänger an Traktoren mit einer bauartbedingten Höchstgeschwindigkeit über 30 km/h unterliegen den allgemeinen Bestimmungen für Anhänger. Vorbehalten bleibt Artikel 207 Absatz 5.[^802]
 
-#### 8. Abschnitt: Land- und forstwirtschaftliche Anhänger[^761]
+#### 8. Abschnitt: Land- und forstwirtschaftliche Anhänger[^803]
 
 ###### Art. 207 Allgemeines, Kennzeichnung
 
-<sup>1</sup> Die Höchstgeschwindigkeit von land- und forstwirtschaftlichen Anhängern darf 40 km/h nicht übersteigen.[^762]
+<sup>1</sup> Die Höchstgeschwindigkeit von land- und forstwirtschaftlichen Anhängern darf 40 km/h nicht übersteigen.[^804]
 
-<sup>2</sup> Auf dem Herstellerschild (Art. 44 Abs. 3) muss neben den übrigen Angaben auch das Herstellungsjahr vermerkt sein.[^763]
+<sup>2</sup> Auf dem Herstellerschild (Art. 44 Abs. 3) muss neben den übrigen Angaben auch das Herstellungsjahr vermerkt sein.[^805]
 
 <sup>3</sup> Die Immatrikulationspflicht von land- und forstwirtschaftlichen Anhängern richtet sich nach Artikel 72 Absatz 1 Buchstabe c VZV.
 
 <sup>4</sup> Für Anhänger an land- und forstwirtschaftlichen Motoreinachsern gilt Artikel 199. Nicht erforderlich sind jedoch vordere Markierlichter.
 
-<sup>5</sup> Anhänger, die alle Vorschriften für land- und forstwirtschaftliche Anhänger erfüllen, können mit entsprechend beschränkter Höchstgeschwindigkeit und entsprechender Kennzeichnung auch gewerblich zugelassen werden mit der Auflage, dass sie nur an Zugfahrzeugen mit einer Höchstgeschwindigkeit von maximal 45 km/h mitgeführt werden dürfen.[^764]
+<sup>5</sup> Anhänger, die alle Vorschriften für land- und forstwirtschaftliche Anhänger erfüllen, können mit entsprechend beschränkter Höchstgeschwindigkeit und entsprechender Kennzeichnung auch gewerblich zugelassen werden mit der Auflage, dass sie nur an Zugfahrzeugen mit einer Höchstgeschwindigkeit von maximal 45 km/h mitgeführt werden dürfen.[^806]
 
-<sup>6</sup> Anhänger mit einer Höchstgeschwindigkeit von mehr als 40 km/h, die der Verordnung (EU) Nr. 167/2013 entsprechen, werden als gewerbliche Anhänger zugelassen.[^765]
+<sup>6</sup> Anhänger mit einer Höchstgeschwindigkeit von mehr als 40 km/h, die der Verordnung (EU) Nr. 167/2013 entsprechen, werden als gewerbliche Anhänger zugelassen.[^807]
 
 ###### Art. 208 Bremsen, Federung und Sicherheitsverbindung
 
-<sup>1</sup> Die Bremsanlagen und die Sicherheitsverbindungen von land- und forstwirtschaftlichen Anhängern mit einer Höchstgeschwindigkeit bis 30 km/h müssen den technischen Anforderungen der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen. Sicherheitsverbindungen nach Artikel 189 Absatz 5 sind nicht erforderlich.[^766]
+<sup>1</sup> Die Bremsanlagen und die Sicherheitsverbindungen von land- und forstwirtschaftlichen Anhängern mit einer Höchstgeschwindigkeit bis 30 km/h müssen den technischen Anforderungen der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen. Sicherheitsverbindungen nach Artikel 189 Absatz 5 sind nicht erforderlich.[^808]
 
-<sup>1bis</sup> Die Bremsanlagen und die Sicherheitsverbindungen von land- und forstwirtschaftlichen Anhängern mit einer Höchstgeschwindigkeit von über 30 km/h müssen der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen.[^767]
+<sup>1bis</sup> Die Bremsanlagen und die Sicherheitsverbindungen von land- und forstwirtschaftlichen Anhängern mit einer Höchstgeschwindigkeit von über 30 km/h müssen der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen.[^809]
 
 <sup>2</sup>
 
-Bei land- und forstwirtschaftlichen Arbeitsanhängern dürfen fehlen:
+Bei land- und forstwirtschaftlichen Arbeitsanhängern dürfen:
 
-- a. die Feststellbremse und die Sicherheitsverbindung, wenn die Anhänger wegen ihrer Bauart in einer Steigung und einem Gefälle bis 12 Prozent nicht wegrollen können;
-- b. die Feststellbremse, wenn die Anhänger mit den mitgeführten Unterlegkeilen gleich wirksam gesichert werden können.[^768]
+- a. die Feststellbremse und die Sicherheitsverbindung fehlen, wenn die Anhänger wegen ihrer Bauart in einer Steigung und einem Gefälle bis 12 Prozent nicht wegrollen können;
+- b. die Feststellbremse fehlen, wenn die Anhänger mit den mitgeführten Unterlegkeilen gleich wirksam gesichert werden können;
+- c. Bremskraftregler eingebaut sein, die die Bremskraft für Einsätze abseits der Strasse reduzieren; die Abbremsung der Betriebsbremse darf dadurch nicht unter 22 Prozent sinken; die Einstellung muss beim Ausschalten der Arbeitsfunktion selbsttätig aufgehoben werden.[^810]
 
 <sup>3</sup> Die Achsen der land- und forstwirtschaftlichen Anhänger müssen nicht gefedert sein.
 
-###### Art. 209 Beleuchtung, Erleichterungen [^769]
+###### Art. 209 Beleuchtung, Erleichterungen [^811]
 
-<sup>1</sup> Für Beleuchtung und Richtungsblinker von land- und forstwirtschaftlichen Anhängern gelten die Artikel 192–194. Für Beleuchtung und Richtungsblinker von land- und forstwirtschaftlichen Arbeitsanhängern gilt zusätzlich Artikel 204 Absätze 3 und 4.[^770]
+<sup>1</sup> Für Beleuchtung und Richtungsblinker von land- und forstwirtschaftlichen Anhängern gelten die Artikel 192–194. Für Beleuchtung und Richtungsblinker von land- und forstwirtschaftlichen Arbeitsanhängern gilt zusätzlich Artikel 204 Absätze 3 und 4.[^812]
 
-<sup>2</sup> Standlichter und Kontrollschildbeleuchtung sind nicht erforderlich.[^771] Retroreflektierende Beläge mit einer Fläche von mindestens 100 cm<sup>2</sup> können anstelle des vorderen Rückstrahlers verwendet werden.
+<sup>2</sup> Standlichter und Kontrollschildbeleuchtung sind nicht erforderlich.[^813] Retroreflektierende Beläge mit einer Fläche von mindestens 100 cm<sup>2</sup> können anstelle des vorderen Rückstrahlers verwendet werden.
 
-<sup>3</sup> …[^772]
+<sup>3</sup> …[^814]
 
-<sup>4</sup> …[^773]
+<sup>4</sup> …[^815]
 
-<sup>5</sup> …[^774]
+<sup>5</sup> Mit montierten Breitreifen darf der Aussenrand der Radabdeckungen (Art. 66 Abs. 2) um bis zu einen Drittel der Reifenbreite nach innen versetzt sein. Radabdeckungen dürfen die gesetzliche Höchstbreite nur so weit überschreiten wie die montierten Reifen. Das vordere Ende der Radabdeckung muss von der senkrechten Ebene durch den Radmittelpunkt einen Winkel von mindestens 30° und das hintere Ende einen Winkel von mindestens 60° abdecken.[^816]
 
-<sup>6</sup> Für land- und forstwirtschaftliche Anhänger mit einer Höchstgeschwindigkeit von 40 km/h gelten zusätzlich die Erleichterungen von Artikel 119 Buchstaben d, g und q.[^775]
+<sup>6</sup> Für land- und forstwirtschaftliche Anhänger mit einer Höchstgeschwindigkeit von 40 km/h gelten zusätzlich die Erleichterungen von Artikel 119 Buchstaben d, g und q.[^817]
 
 #### 9. Abschnitt: Anhänger an Fahrrädern und Motorfahrrädern
 
 ###### Art. 210
 
-<sup>1</sup> Anhänger an Fahrrädern und Motorfahrrädern müssen nur Artikel 68 VRV[^776] und den nachstehenden Vorschriften entsprechen.[^777]
+<sup>1</sup> Anhänger an Fahrrädern und Motorfahrrädern müssen nur Artikel 68 VRV[^818] und den nachstehenden Vorschriften entsprechen.[^819]
 
 <sup>2</sup> An der Vorder- und an der Rückseite muss rechts und links möglichst weit aussen ein nicht dreieckiger Rückstrahler fest angebracht sein. Richtungsblinker sind nur zulässig, wenn das Zugfahrzeug damit ausgerüstet ist. Wird das hintere Licht des Fahrrades durch den Anhänger oder seine Ladung verdeckt, so muss der Anhänger in der Nacht hinten ein rotes oder gelbes Licht tragen.
 
-<sup>3</sup> …[^778]
+<sup>3</sup> …[^820]
 
 <sup>4</sup> Anhänger sind mit einer betriebssicheren Kupplung am Zugfahrzeug schwenkbar zu befestigen.
 
@@ -3379,9 +3448,11 @@ Nachlaufteile gelten als Anhänger. Nachlaufteile sind:
 
 - a. schwenkbar angekuppelte Rahmenkonstruktionen mit einem oder zwei Rädern, die mit Pedalen, Sitzgelegenheit und einer Festhalteeinrichtung ausgerüstet sind;
 - b. für Kinder vorgesehene Fahrräder, die mit angehobenem oder demontiertem Vorderrad mittels einer betriebssicheren Verbindungseinrichtung am Zugfahrzeug angehängt sind; oder
-- c.[^779] Rollstühle, die mittels einer betriebssicheren Verbindungseinrichtung am Zugfahrzeug angehängt sind.[^780]
+- c.[^821] Rollstühle, die mittels einer betriebssicheren Verbindungseinrichtung am Zugfahrzeug angehängt sind.[^822]
 
-#### 10. Abschnitt:[^781] Schlittenanhänger
+<sup>6</sup> Ein eigener Antrieb ist nicht zulässig.[^823]
+
+#### 10. Abschnitt:[^824] Schlittenanhänger
 
 ###### Art. 210a
 
@@ -3393,75 +3464,75 @@ Nachlaufteile gelten als Anhänger. Nachlaufteile sind:
 
 ## 7. Titel: Übrige motorlose Fahrzeuge
 
-### 1. Kapitel: Tierfuhrwerke, Handwagen, Stosskarren und Handschlitten[^782]
+### 1. Kapitel: Tierfuhrwerke, Handwagen, Stosskarren und Handschlitten[^825]
 
-###### Art. 211 …[^783]
+###### Art. 211 …[^826]
 
 <sup>1</sup> Tierfuhrwerke, Handwagen, Stosskarren und Handschlitten müssen nur den nachfolgenden Bestimmungen entsprechen.
 
-<sup>2</sup> Tierfuhrwerke und Handwagen mit einem Garantiegewicht von mehr als 0,15 t müssen eine wirksame, abstufbare Feststellbremse haben, die das Fahrzeug in einer Steigung und einem Gefälle bis 12 Prozent am Wegrollen hindern kann. Schlitten müssen mit gleich wirksamen Kretzern, Kritzketten oder ähnlichen Vorrichtungen versehen sein.[^784]
+<sup>2</sup> Tierfuhrwerke und Handwagen mit einem Garantiegewicht von mehr als 0,15 t müssen eine wirksame, abstufbare Feststellbremse haben, die das Fahrzeug in einer Steigung und einem Gefälle bis 12 Prozent am Wegrollen hindern kann. Schlitten müssen mit gleich wirksamen Kretzern, Kritzketten oder ähnlichen Vorrichtungen versehen sein.[^827]
 
-<sup>3</sup> Tierfuhrwerke und Handwagen, ausgenommen kleine Stosskarren, müssen auf beiden Seiten möglichst weit aussen vorn je einen weissen, hinten je einen roten Rückstrahler tragen. Die Rückstrahler der Tierfuhrwerke sind gleich wie die der land- und forstwirtschaftlichen Anhänger, diejenigen der Handwagen dürfen nicht dreieckig sein und müssen eine Fläche von 20 cm<sup>2</sup> aufweisen. Bei Fahrzeugen mit einer Breite bis 1,00 m genügt ein Rückstrahler hinten links oder in der Mitte. Bei Tierfuhrwerken und mehr als 1,00 m breiten Handwagen und Stosskarren richtet sich die Beleuchtung nach Artikel 120*a* Buchstabe a.[^785]
+<sup>3</sup> Tierfuhrwerke und Handwagen, ausgenommen kleine Stosskarren, müssen auf beiden Seiten möglichst weit aussen vorn je einen weissen, hinten je einen roten Rückstrahler tragen. Die Rückstrahler der Tierfuhrwerke sind gleich wie die der land- und forstwirtschaftlichen Anhänger, diejenigen der Handwagen dürfen nicht dreieckig sein und müssen eine Fläche von 20 cm<sup>2</sup> aufweisen. Bei Fahrzeugen mit einer Breite bis 1,00 m genügt ein Rückstrahler hinten links oder in der Mitte. Bei Tierfuhrwerken <br><br><br>und mehr als 1,00 m breiten Handwagen und Stosskarren richtet sich die Beleuchtung nach Artikel 120*a* Buchstabe a.[^828]
 
 <sup>4</sup> Im Übrigen gilt das kantonale Recht.
 
-###### Art. 212[^786]
+###### Art. 212[^829]
 
 ### 2. Kapitel: Fahrräder
 
-###### Art. 213 Allgemeines, Abmessungen, Kennzeichnung[^787]
+###### Art. 213 Allgemeines, Abmessungen, Kennzeichnung[^830]
 
-<sup>1</sup> Fahrräder müssen den Bestimmungen der Artikel 213–218 entsprechen.[^788]
+<sup>1</sup> Fahrräder müssen den Bestimmungen der Artikel 213–218 entsprechen.[^831]
 
-<sup>1bis</sup> Fahrräder dürfen höchstens 1,00 m breit sein; beim Transport von Behinderten höchstens 1,30 m.[^789]
+<sup>1bis</sup> Fahrräder dürfen höchstens 1,00 m breit sein; beim Transport von Behinderten höchstens 1,30 m.[^832]
 
-<sup>1ter</sup> …[^790]
+<sup>1ter</sup> …[^833]
 
-<sup>2</sup> Beim Inverkehrbringen muss am Rahmen serienmässig hergestellter Fahrräder eine leicht feststellbare, individuelle Nummer eingeschlagen und der Name des Herstellers oder der Herstellerin oder eine Marke unverwischbar aufgetragen sein.[^791]
+<sup>2</sup> Beim Inverkehrbringen muss am Rahmen serienmässig hergestellter Fahrräder eine leicht feststellbare, individuelle Nummer eingeschlagen und der Name des Herstellers oder der Herstellerin oder eine Marke unverwischbar aufgetragen sein.[^834]
 
-<sup>3</sup> …[^792]
+<sup>3</sup> …[^835]
 
 ###### Art. 214 Räder, Bremsen
 
-<sup>1</sup> Die Räder müssen geeignete Luftreifen oder andere, etwa gleich elastische Reifen haben; das Gewebe darf nicht sichtbar sein.[^793]
+<sup>1</sup> Die Räder müssen geeignete Luftreifen oder andere, etwa gleich elastische Reifen haben; das Gewebe darf nicht sichtbar sein.[^836]
 
 <sup>2</sup> Fahrräder müssen mit zwei kräftigen Bremsen versehen sein, von denen die eine auf das Vorder- und die andere auf das Hinterrad wirkt.
 
-<sup>3</sup> Bei mehrspurigen Fahrrädern müssen die Räder einer Achse gleichzeitig und gleichmässig gebremst werden, ausser wenn jedes Rad der Achse über eine eigene Betätigungsvorrichtung verfügt und allein die für beide Bremsen zusammen vorgeschriebene Bremswirkung spurtreu erbringt. In diesem Fall ist eine Bremse an der zweiten Achse nicht erforderlich. Eine Bremse muss feststellbar sein und das vollbeladene Fahrzeug in einer Steigung und einem Gefälle bis 12 Prozent am Wegrollen hindern.[^794]
+<sup>3</sup> Bei mehrspurigen Fahrrädern müssen die Räder einer Achse gleichzeitig und gleichmässig gebremst werden, ausser wenn jedes Rad der Achse über eine eigene Betätigungsvorrichtung verfügt und allein die für beide Bremsen zusammen vorgeschriebene Bremswirkung spurtreu erbringt. In diesem Fall ist eine Bremse an der zweiten Achse nicht erforderlich. Eine Bremse muss feststellbar sein und das vollbeladene Fahrzeug in einer Steigung und einem Gefälle bis 12 Prozent am Wegrollen hindern.[^837]
 
 <sup>4</sup> Die Wirkung der Bremsanlage sowie das Prüfverfahren richten sich nach Anhang 7.
 
-###### Art. 215 Rahmen, Aufschriften, Plätze[^795]
+###### Art. 215 Rahmen, Aufschriften, Plätze[^838]
 
-<sup>1</sup> Rahmen, Lenkstange, Gabeln und Räder müssen genügend stark gebaut sein.[^796]
+<sup>1</sup> Rahmen, Lenkstange, Gabeln und Räder müssen genügend stark gebaut sein.[^839]
 
-<sup>1bis</sup> Aufschriften und Bemalungen dürfen die Aufmerksamkeit anderer Strassenbenützer und -benützerinnen nicht übermässig ablenken. Sie dürfen weder selbstleuchtend noch beleuchtet sein.[^797]
+<sup>1bis</sup> Aufschriften und Bemalungen dürfen die Aufmerksamkeit anderer Strassenbenützer und -benützerinnen nicht übermässig ablenken. Sie dürfen weder selbstleuchtend noch beleuchtet sein.[^840]
 
-<sup>2</sup> Auf Fahrrädern sind nur so viele Plätze erlaubt, wie Pedalpaare oder gleichwertige mechanische Antriebseinheiten vorhanden sind. Davon ausgenommen sind speziell eingerichtete Fahrräder mit maximal zwei geschützten Sitzplätzen für Kinder oder mit einem Platz für eine behinderte Person.[^798]
+<sup>2</sup> Auf Fahrrädern sind nur so viele Plätze erlaubt, wie Pedalpaare oder gleichwertige mechanische Antriebseinheiten vorhanden sind. Davon ausgenommen sind speziell eingerichtete Fahrräder mit maximal zwei geschützten Sitzplätzen für Kinder oder mit einem Platz für eine behinderte Person.[^841]
 
-###### Art. 216[^799] Beleuchtung
+###### Art. 216[^842] Beleuchtung
 
-<sup>1</sup> Fahrräder müssen, wenn eine Beleuchtung erforderlich ist (Art. 41 SVG; Art. 30 und 39 VRV[^800]), mindestens mit einem nach vorn weiss und einem nach hinten rot leuchtenden, ruhenden Licht ausgerüstet sein. Diese Lichter müssen nachts bei guter Witterung auf 100 m sichtbar sein. Sie können fest angebracht oder abnehmbar sein.[^801]
+<sup>1</sup> Fahrräder müssen, wenn eine Beleuchtung erforderlich ist (Art. 41 SVG; Art. 30 und 39 VRV[^843]), mindestens mit einem nach vorn weiss und einem nach hinten rot leuchtenden, ruhenden Licht ausgerüstet sein. Diese Lichter müssen nachts bei guter Witterung auf 100 m sichtbar sein. Sie können fest angebracht oder abnehmbar sein.[^844]
 
 <sup>2</sup> Die Lichter an Fahrrädern dürfen nicht blenden.
 
 <sup>3</sup> Für die Farben zusätzlicher Lichter gilt Anhang 10.
 
-<sup>4</sup> Richtungsblinker sind zulässig. Sie müssen gelb (Anhang 10 Ziff. 111) und paarweise symmetrisch angebracht sein. Sie müssen klar als Richtungsanzeige erkennbar sein und dürfen nicht blenden. Sind Richtungsblinker angebracht, so sind andere blinkende Lichter nicht zulässig.[^802]
+<sup>4</sup> Richtungsblinker sind zulässig. Sie müssen gelb (Anhang 10 Ziff. 111) und paarweise symmetrisch angebracht sein. Sie müssen klar als Richtungsanzeige erkennbar sein und dürfen nicht blenden. Sind Richtungsblinker angebracht, so sind andere blinkende Lichter nicht zulässig.[^845]
 
 ###### Art. 217 Rückstrahler
 
-<sup>1</sup> An Fahrrädern müssen mindestens ein nach vorn und ein nach hinten gerichteter Rückstrahler mit einer Leuchtfläche von mindestens 10 cm<sup>2</sup> fest angebracht sein. Die Rückstrahler müssen nachts bei guter Witterung auf 100 m im Scheine eines Motorfahrzeug-Fernlichts sichtbar werden.[^803]
+<sup>1</sup> An Fahrrädern müssen mindestens ein nach vorn und ein nach hinten gerichteter Rückstrahler mit einer Leuchtfläche von mindestens 10 cm<sup>2</sup> fest angebracht sein. Die Rückstrahler müssen nachts bei guter Witterung auf 100 m im Scheine eines Motorfahrzeug-Fernlichts sichtbar werden.[^846]
 
 <sup>2</sup> Mehrspurige Fahrräder sind auf jeder Seite an den äussersten Stellen mit einem solchen Rückstrahler nach vorn und nach hinten zu versehen.
 
-<sup>3</sup> Für die Farben der Rückstrahler gilt Anhang 10.[^804]
+<sup>3</sup> Für die Farben der Rückstrahler gilt Anhang 10.[^847]
 
-<sup>4</sup> Pedale müssen vorn und hinten Rückstrahler tragen. Ausgenommen sind Rennpedale, Sicherheitspedale und dergleichen.[^805]
+<sup>4</sup> Pedale müssen vorn und hinten Rückstrahler tragen. Ausgenommen sind Rennpedale, Sicherheitspedale und dergleichen.[^848]
 
 <sup>5</sup> Anstelle der Rückstrahler können andere retroreflektierende Vorrichtungen verwendet werden, wenn sie in der Wirkung den Anforderungen an Rückstrahler nach Absatz 1 entsprechen.
 
-###### Art. 218[^806]
+###### Art. 218[^849]
 
 # 4. Teil: Straf- und Schlussbestimmungen
 
@@ -3471,7 +3542,7 @@ Nachlaufteile gelten als Anhänger. Nachlaufteile sind:
 
 <sup>1</sup>
 
-Ein Fahrzeug gilt als nicht vorschriftsgemäss, und Artikel 93 Absatz 2 SVG ist anwendbar, wenn:[^807]
+Ein Fahrzeug gilt als nicht vorschriftsgemäss, und Artikel 93 Absatz 2 SVG ist anwendbar, wenn:[^850]
 
 - a. dauernd, zeitweilig oder für bestimmte Fälle vorgeschriebene Teile fehlen oder den Vorschriften nicht entsprechen;
 - b. dauernd oder zeitweilig untersagte Teile vorhanden sind;
@@ -3483,7 +3554,7 @@ Ein Fahrzeug gilt als nicht vorschriftsgemäss, und Artikel 93 Absatz 2 SVG ist 
 
 <sup>2</sup>
 
-Es wird, sofern keine strengere Strafdrohung anwendbar ist, mit Busse bestraft, wer:[^808]
+Es wird, sofern keine strengere Strafdrohung anwendbar ist, mit Busse bestraft, wer:[^851]
 
 - a. an einem Fahrzeug unerlaubte Änderungen vornimmt, dazu Gehilfenschaft leistet oder anstiftet;
 - b. vorgeschriebene Angaben zur Identifikation auslöscht oder verfälscht, insbesondere betreffend die Fahrgestellnummer, die Motorenkennzeichen oder die Aufschriften auf Anhänger- und Sattelkupplungen;
@@ -3491,8 +3562,8 @@ Es wird, sofern keine strengere Strafdrohung anwendbar ist, mit Busse bestraft, 
 - d. ein Zeichen dieser Art ohne Ermächtigung oder bei fehlenden Voraussetzungen anbringt;
 - e. Fahrzeugteile, die offensichtlich zu unerlaubten Fahrzeugänderungen dienen oder vom ASTRA ausdrücklich verboten wurden, oder aufgummierte Reifen ohne die erforderlichen Angaben in den Handel bringt;
 - f. als Fahrzeughalter oder ‑halterin meldepflichtige Änderungen nicht meldet;
-- g.[^809] Teile der Fahrzeugelektronik, die das Abgas-, Geräusch- oder Leistungsverhalten beeinflussen und nicht der für den Fahrzeugtyp genehmigten Ausführung entsprechen (Anhang 1 Ziff. 2.3 TGV[^810]), vertreibt, ohne dass dafür eine Typengenehmigung vorliegt, oder wer solche Teile öffentlich anbietet, ohne dass eine Anmeldung zur Typengenehmigung vorliegt;
-- h.[^811] Änderungen an der Fahrzeugelektronik, die das Abgas-, Geräusch- oder Leistungsverhalten beeinflussen, vornimmt oder dazu Gehilfenschaft leistet, ohne dass dafür beziehungsweise für die verwendeten Teile eine Typengenehmigung vorliegt, oder wer solche Änderungen öffentlich anbietet, ohne dass eine Anmeldung zur Typengenehmigung vorliegt.
+- g.[^852] Teile der Fahrzeugelektronik, die das Abgas-, Geräusch- oder Leistungsverhalten beeinflussen und nicht der für den Fahrzeugtyp genehmigten Ausführung entsprechen (Anhang 1 Ziff. 2.3 TGV[^853]), vertreibt, ohne dass dafür eine Typengenehmigung vorliegt, oder wer solche Teile öffentlich anbietet, ohne dass eine Anmeldung zur Typengenehmigung vorliegt;
+- h.[^854] Änderungen an der Fahrzeugelektronik, die das Abgas-, Geräusch- oder Leistungsverhalten beeinflussen, vornimmt oder dazu Gehilfenschaft leistet, ohne dass dafür beziehungsweise für die verwendeten Teile eine Typengenehmigung vorliegt, oder wer solche Änderungen öffentlich anbietet, ohne dass eine Anmeldung zur Typengenehmigung vorliegt.
 
 <sup>3</sup>
 
@@ -3508,28 +3579,29 @@ Der gleichen Strafdrohung unterstehen die zur Selbstabnahme ermächtigten Person
 
 ###### Art. 220 Vollzug
 
-<sup>1</sup>
+<sup>1</sup> Das UVEK regelt die Einzelheiten betreffend den Vollzug dieser Verordnung und die Erteilung von Bewilligungen.[^855]
 
-Das UVEK erlässt für die Durchführung dieser Verordnung Weisungen und regelt Einzelheiten, insbesondere betreffend:
-
-- a. die Anerkennung von internationalen und ausländischen Genehmigungen;
-- b.[^812] die Abgaswartung (Durchführung der Abgaswartung, die zu wartenden Fahrzeugteile, die anzuwendenden Prüf- und Messmethoden, die anerkannten OBD-Systeme, die erforderlichen Messgeräte), das Abgaswartungsdokument (Inhalt, Form, Abgabe und Ausfüllen), den Kleber (Abgabe und Anbringen), die Sollwerte und Messbedingungen für Fahrzeuge, von denen die Angaben des Herstellers oder der Herstellerin fehlen, und die Einzelheiten der Abgas-Nachkontrolle;
-- c.[^813] die Anerkennung von gleichwertigen Messmethoden zur Bestimmung der Motorleistung (Art. 46 Abs. 1–3);
-- d. die Anforderungen an Fahrzeuge mit Gasantrieb;
-- e. [^814] die Karosserie- und Aufbaugestaltung sowie die Anforderungen an Anbauteile;
-- f. die Verwendungsdauer von Spikesreifen;
-- g. die Anforderungen an Schneeketten und Gleitschutzvorrichtungen;
-- [tab] h.−i.[^815] …
-
-<sup>1bis</sup> Das EFD regelt die Einzelheiten betreffend die Anforderungen an und die Kontrolle von Werkstätten, die Geschwindigkeitsbegrenzungseinrichtungen oder Fahrtschreiber einbauen, prüfen und reparieren.[^816]
+<sup>1bis</sup> Das EFD regelt die Einzelheiten betreffend die Anforderungen an und die Kontrolle von Werkstätten, die Geschwindigkeitsbegrenzungseinrichtungen oder Fahrtschreiber einbauen, prüfen und reparieren.[^856]
 
 <sup>2</sup> Das ASTRA kann in besonderen Fällen Ausnahmen von einzelnen Bestimmungen gestatten, wenn deren Zweck (Art. 8 Abs. 2 und 3 SVG) gewahrt bleibt.
 
-<sup>3</sup> Das ASTRA kann verfügen, dass nicht der Typengenehmigung unterliegende Fahrzeugteile und Ausrüstungsgegenstände, die den Vorschriften widersprechen, und solche, die nur oder hauptsächlich zu unzulässigen Änderungen an Fahrzeugen dienen, nicht auf den Markt gebracht werden dürfen.
+<sup>3</sup> Das ASTRA kann verfügen, dass nicht der Typengenehmigung unterliegende Fahrzeuge, Fahrzeugteile und Ausrüstungsgegenstände, die den Vorschriften widersprechen, sowie Fahrzeugteile und Ausrüstungsgegenstände, die nur oder hauptsächlich unzulässigen Änderungen an Fahrzeugen dienen, nicht auf den Markt gebracht werden dürfen. Es kann diese Kompetenz an ein Kontrollorgan im Sinne von Artikel 20 PrSV[^857] übertragen.[^858]
+
+<sup>4</sup> Es kann für den Vollzug dieser Verordnung Weisungen erlassen und technische Einzelheiten regeln.[^859]
+
+<sup>5</sup>
+
+Es kann folgende Fahrzeuge von einzelnen Vorschriften des 3. Teils ausnehmen:
+
+- a. Fahrzeuge, die zur Ausfuhr bestimmt sind und mit Kontrollschildern für provisorisch immatrikulierte Motorfahrzeuge zugelassen werden;
+- b. unverzollte Fahrzeuge, die mit Kontrollschildern für provisorisch immatrikulierte Motorfahrzeuge mit dem Buchstaben «Z» zugelassen werden;
+- c. Fahrzeuge, die als Ausstattungsgut oder Erbschaftsgut abgabenfrei importiert werden;
+- d. Fahrzeuge, die im Ausland während mindestens 6 Monaten nachweislich auf den Halter oder die Halterin immatrikuliert waren und als Übersiedlungsgut abgabenfrei importiert werden;
+- e. Fahrzeuge, die gestützt auf einen völkerrechtlichen Vertrag abgabenfrei importiert werden.[^860]
 
 ###### Art. 221 Zulassungsbehörde
 
-<sup>1</sup> Die Zulassungsbehörde kann für Gesellschaftswagen, die ausschliesslich im fahrplanmässigen Verkehr konzessionierter Transportunternehmungen eingesetzt werden, Ausnahmen hinsichtlich Abmessungen, Gewichte und Kreisfahrtbedingungen bewilligen (Art. 76 VRV).[^817]
+<sup>1</sup> Die Zulassungsbehörde kann für Gesellschaftswagen, die ausschliesslich im fahrplanmässigen Verkehr konzessionierter Transportunternehmungen eingesetzt werden, Ausnahmen hinsichtlich Abmessungen, Gewichte und Kreisfahrtbedingungen bewilligen (Art. 76 VRV).[^861]
 
 <sup>2</sup> Die Zulassungsbehörde kann Fahrzeuge, die nur im werkinternen Verkehr auf öffentlichen Strassen (Art. 33 VVV) verwendet werden, von den Erfordernissen dieser Verordnung befreien, wenn die Sicherheit gewahrt bleibt und Dritte nicht belästigt werden.
 
@@ -3577,7 +3649,7 @@ Die Bestimmungen des Artikels 100 über den Fahrtschreiber gelten für:
 - a. Fahrzeuge nach Artikel 100 Absatz 1 Buchstabe a, die ab 1. Oktober 1995 neu in Verkehr gesetzt werden und deren Führer oder Führerinnen der ARV 1 unterstehen;
 - b. Fahrzeuge, deren Führer oder Führerinnen nach Artikel 3 Absatz 1 Buchstabe a oder b in Verbindung mit Artikel 4 Absatz 2 Buchstabe a oder b ARV 1 nur bei internationalen Transporten der ARV 1 unterstehen, bei solchen Transporten ab dem 1. Oktober 1998;
 - c. alle übrigen Fahrzeuge nach Artikel 100 Absatz 1 Buchstabe a ab 1. Oktober 1998. Das ASTRA bestimmt, welche bisherigen Fahrtschreiber den Anforderungen der ARV 1 genügen und weiterverwendet werden dürfen. Für Fahrzeuge, deren Führer oder Führerinnen der ARV 2 unterstehen und die bis am 30. September 1998 in Verkehr gesetzt werden, genügt ein Fahrtschreiber nach bisherigem Recht;
-- d. Fahrzeuge nach Artikel 100 Absatz 1 Buchstabe b, die ab 1. Oktober 1998 neu in Verkehr gesetzt werden. Für Fahrzeuge, die bis zum 30. September 1998 in Verkehr gesetzt werden, genügt ein Fahrtschreiber nach bisherigem Recht.[^818]
+- d. Fahrzeuge nach Artikel 100 Absatz 1 Buchstabe b, die ab 1. Oktober 1998 neu in Verkehr gesetzt werden. Für Fahrzeuge, die bis zum 30. September 1998 in Verkehr gesetzt werden, genügt ein Fahrtschreiber nach bisherigem Recht.[^862]
 
 <sup>10</sup> Die Bestimmungen des Artikels 217 Absatz 5 über retroreflektierende Vorrichtungen gelten für alle Fahrräder ab dem 1. Juli 1995.
 
@@ -3604,7 +3676,7 @@ Die Ziffern des Anhangs 6 gelten wie folgt:
 - d. Ziffer 111.4 für alle ab 1. Oktober 1995 eingeführten oder in der Schweiz hergestellten Arbeitsmotorwagen, Motorkarren, gewerblichen Traktoren, Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von nicht mehr als 25 km/h, Motorräder mit einer bauartbedingten Höchstgeschwindigkeit von nicht mehr als 50 km/h, Kleinmotorräder, Leicht‑, Klein- und dreirädrigen Motorfahrzeuge.
 - e. Ziffer 4 für alle ab 1. Oktober 1995 eingeführten oder in der Schweiz hergestellten Motorfahrzeuge.
 
-###### Art. 222a[^819] Übergangsbestimmungen zur Änderung vom 2. September 1998
+###### Art. 222a[^863] Übergangsbestimmungen zur Änderung vom 2. September 1998
 
 <sup>1</sup> Die Bestimmungen des Artikels 45 Absatz 2 über die Lesbarkeit des hinteren Kontrollschildes bezogen auf die Längsachse gelten für die Fahrzeuge, die ab 1. Oktober 1998 neu in Verkehr gesetzt werden. Für die Fahrzeuge, die vor dem 1. Oktober 1998 in Verkehr gesetzt worden sind, gelten diese Bestimmungen ab 1. Oktober 1999.
 
@@ -3627,9 +3699,9 @@ Die Bestimmungen des Artikels 106 Absatz 1 über Sicherheitsgurten gelten für:
 
 <sup>8</sup> Die Ziffern 111 Buchstabe b, 122 und 212 des Anhangs 5 (Rauch und Abgas) sowie die Ziffern 111.3 und 431 Buchstaben b–d des Anhangs 6 (Geräusch) gelten für die Fahrzeuge, die ab 1. Oktober 1999 neu typengenehmigt werden, sowie für die erstmalige Zulassung der Fahrzeuge, die ab 1. Oktober 2003 eingeführt oder in der Schweiz hergestellt werden.
 
-<sup>9</sup> Das in den Ziffern 111 Buchstabe b und 212 des Anhangs 5 (Rauch und Abgas) aufgeführte Kapitel 5 der Richtlinie Nr. 97/24/EG gilt hinsichtlich der Grenzwerte für die zweite Stufe (Anh. I Ziff. 2.2.1.1.3) für Kleinmotorräder, die ab 1. Oktober 2002 neu typengenehmigt werden, sowie für die erstmalige Zulassung von Kleinmotorrädern, die ab 1. Juli 2004 eingeführt oder in der Schweiz hergestellt werden.[^820]
+<sup>9</sup> Das in den Ziffern 111 Buchstabe b und 212 des Anhangs 5 (Rauch und Abgas) aufgeführte Kapitel 5 der Richtlinie Nr. 97/24/EG gilt hinsichtlich der Grenzwerte für die zweite Stufe (Anh. I Ziff. 2.2.1.1.3) für Kleinmotorräder, die ab 1. Oktober 2002 neu typengenehmigt werden, sowie für die erstmalige Zulassung von Kleinmotorrädern, die ab 1. Juli 2004 eingeführt oder in der Schweiz hergestellt werden.[^864]
 
-###### Art. 222b[^821] Übergangsbestimmungen zur Änderung vom 6. September 2000
+###### Art. 222b[^865] Übergangsbestimmungen zur Änderung vom 6. September 2000
 
 <sup>1</sup> Die in Artikel 103 und 189 sowie in Anhang 7 aufgeführte Richtlinie Nr. 71/320/EWG betreffend der Bremsen gilt in der Fassung der Richtlinie Nr. 98/12/EG für Fahrzeuge, die ab 1. Januar 2001 neu typengenehmigt werden, sowie für die erstmalige Zulassung der Fahrzeuge, die ab 1. Oktober 2001 eingeführt oder in der Schweiz hergestellt werden.
 
@@ -3645,9 +3717,9 @@ Die Bestimmungen des Artikels 106 Absatz 1 über Sicherheitsgurten gelten für:
 
 <sup>7</sup> Die Ziffer 211*a* des Anhangs 5 (Rauch und Abgas) gilt für Motoren, die in oder auf Fahrzeugen verwendet werden, die ab 1. Januar 2001 neu typengenehmigt werden, sowie für die erstmalige Zulassung der Fahrzeuge, die ab 1. Oktober 2001 eingeführt oder in der Schweiz hergestellt werden.
 
-###### Art. 222c[^822] Übergangsbestimmung zu Artikel 7 Absatz 4
+###### Art. 222c[^866] Übergangsbestimmung zu Artikel 7 Absatz 4
 
-<sup>1</sup> In Abweichung von Artikel 7 Absatz 4 kann das Gesamtgewicht von Fahrzeugen, welche der Schwerverkehrsabgabeverordnung vom 6. März 2000[^823] unterliegen und vor dem 1. Januar 1999 auf die antragstellende Person zugelassen worden sind, einmalig herabgesetzt werden. Das herabgesetzte Gesamtgewicht muss höher sein als 3500 kg.
+<sup>1</sup> In Abweichung von Artikel 7 Absatz 4 kann das Gesamtgewicht von Fahrzeugen, welche der Schwerverkehrsabgabeverordnung vom 6. März 2000[^867] unterliegen und vor dem 1. Januar 1999 auf die antragstellende Person zugelassen worden sind, einmalig herabgesetzt werden. Das herabgesetzte Gesamtgewicht muss höher sein als 3500 kg.
 
 <sup>2</sup> Der Antrag um Herabsetzung des Gesamtgewichts hat bis zum 31. Dezember 2000 bei der zuständigen kantonalen Behörde zu erfolgen.
 
@@ -3655,7 +3727,7 @@ Die Bestimmungen des Artikels 106 Absatz 1 über Sicherheitsgurten gelten für:
 
 <sup>4</sup> Für spätere Änderungen des Gesamtgewichtes ist Artikel 7 Absatz 4 wieder anwendbar.
 
-###### Art. 222d[^824] Übergangsbestimmungen zur Änderung vom 21. August 2002
+###### Art. 222d[^868] Übergangsbestimmungen zur Änderung vom 21. August 2002
 
 <sup>1</sup> Die Bestimmungen des Artikels 102*a* über die Ausrüstung mit Datenaufzeichnungsgeräten von Fahrzeugen, die mit Blaulichtern und wechseltönigem Zweiklanghorn versehen sind, gelten für Fahrzeuge, die ab dem 1. April 2003 neu in Verkehr gesetzt werden. Für Fahrzeuge, die ab dem 1. Januar 1993 und bis zum 31. März 2003 in Verkehr gesetzt worden sind, gelten diese Bestimmungen ab dem 1. Januar 2006.
 
@@ -3665,13 +3737,13 @@ Die Bestimmungen des Artikels 106 Absatz 1 über Sicherheitsgurten gelten für:
 
 <sup>4</sup> Die Ziffer 211*b* des Anhangs 5 (Rauch und Abgas) gilt für die erstmalige Zulassung der Fahrzeuge, die ab 1. April 2003 eingeführt oder in der Schweiz hergestellt werden. Bei Motoren mit einer Leistung zwischen 75 kW und weniger als 130 kW gilt die in der Richtlinie Nr. 2000/25/EG aufgeführte Stufe II für die Zulassung von Fahrzeugen, die ab 1. Juli 2003 eingeführt oder in der Schweiz hergestellt werden.
 
-###### Art. 222e[^825] Übergangsbestimmungen zur Änderung vom 16. Juni 2003
+###### Art. 222e[^869] Übergangsbestimmungen zur Änderung vom 16. Juni 2003
 
 <sup>1</sup> Die Änderung des Artikels 99 Absatz 1 über die Ausrüstung mit Geschwindigkeitsbegrenzungseinrichtungen gilt für Fahrzeuge, die ab dem 1. Januar 2005 neu in Verkehr gesetzt werden. Fahrzeuge, die ab dem 1. Oktober 2001 und bis zum 31. Dezember 2004 in Verkehr gesetzt worden sind und den Grenzwerten der Richtlinie Nr. 88/77/EWG, zuletzt geändert durch die Richtlinie Nr. 2001/27/EG, entsprechen, müssen bis zur periodischen Nachprüfung, zu der sie ab dem 1. Januar 2006 aufgeboten werden, nachgerüstet sein.
 
 <sup>2</sup> Für die Anwendung der im Anhang 2 aufgeführten Regelungen gelten, unter Vorbehalt von Absatz 1, die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
 
-###### Art. 222f[^826] Übergangsbestimmungen zur Änderung vom 10. Juni 2005
+###### Art. 222f[^870] Übergangsbestimmungen zur Änderung vom 10. Juni 2005
 
 <sup>1</sup> Für Fahrzeuge, die vor dem Inkrafttreten dieser Änderung eingeführt oder in der Schweiz hergestellt wurden, genügt unter Vorbehalt anderslautender Bestimmungen das bisherige Recht.
 
@@ -3691,29 +3763,29 @@ Die Bestimmungen des Artikels 106 Absatz 1 über Sicherheitsgurten gelten für:
 
 <sup>9</sup> Für die Anwendung der in Anhang 2 aufgeführten internationalen Regelungen gelten, unter Vorbehalt der Absätze 2, 4, 6 und 7, die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
 
-###### Art. 222g[^827] Übergangsbestimmungen zur Änderung vom 17. August 2005
+###### Art. 222g[^871] Übergangsbestimmungen zur Änderung vom 17. August 2005
 
 <sup>1</sup> Die Bestimmungen von Artikel 106 Absätze 2 und 3 über Sicherheitsgurten gelten für Fahrzeuge, die ab dem 1. März 2006 neu in Verkehr gesetzt oder entsprechend umgebaut werden. Für Fahrzeuge, die vor diesem Datum in Verkehr gesetzt oder umgebaut worden sind, gelten diese Bestimmungen ab dem 1. Januar 2010, ausser wenn die Fahrzeuge über nach vorne gerichtete Sitzplätze verfügen, für die keine Sicherheitsgurten vorgeschrieben sind.
 
 <sup>2</sup> Die Bestimmungen von Artikel 117 Absatz 2 über das Höchstgeschwindigkeitszeichen gelten für Fahrzeuge, die ab dem 1. März 2006 neu in Verkehr gesetzt werden. Für Fahrzeuge, die vor diesem Datum in Verkehr gesetzt worden sind, gelten diese Bestimmungen ab dem 1. Januar 2009.
 
-###### Art. 222h[^828] Übergangsbestimmungen zur Änderung vom 29. März 2006
+###### Art. 222h[^872] Übergangsbestimmungen zur Änderung vom 29. März 2006
 
 <sup>1</sup> Für Fahrzeuge nach Artikel 100 Absatz 1 Buchstabe a, die vor dem 1. Januar 2007 erstmals in Verkehr gesetzt werden, genügt ein analoger Fahrtschreiber.
 
 <sup>2</sup>
 
-Einen digitalen Fahrtschreiber benötigen ab dem 1. Januar 2007 Fahrzeuge nach Artikel 100 Absatz 1 Buchstabe a:[^829]
+Einen digitalen Fahrtschreiber benötigen ab dem 1. Januar 2007 Fahrzeuge nach Artikel 100 Absatz 1 Buchstabe a:[^873]
 
 - a. die erstmals in Verkehr gesetzt werden;
 - b. die neu mit einem Fahrtschreiber ausgerüstet werden müssen; oder
 - c. die ab dem 1. Januar 1996 erstmals in Verkehr gesetzt wurden und bei denen das gesamte Fahrtschreibersystem ersetzt wird.
 
-###### Art. 222i[^830] Übergangsbestimmungen zur Änderung vom 22. August 2006
+###### Art. 222i[^874] Übergangsbestimmungen zur Änderung vom 22. August 2006
 
 Für die Anwendung der in Anhang 2 aufgeführten internationalen Regelungen gelten die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
 
-###### Art. 222j[^831] Übergangsbestimmungen zur Änderung vom 28. März 2007
+###### Art. 222j[^875] Übergangsbestimmungen zur Änderung vom 28. März 2007
 
 <sup>1</sup> Fahrzeuge, die vor dem Inkrafttreten dieser Änderung eingeführt oder in der Schweiz hergestellt werden, müssen mindestens den Anforderungen nach bisherigem Recht genügen; vorbehalten bleiben die nachfolgenden Bestimmungen.
 
@@ -3733,7 +3805,7 @@ Für die Anwendung der in Anhang 2 aufgeführten internationalen Regelungen gelt
 
 <sup>9</sup> Für Fahrzeuge, die vor dem 1. Oktober 2007 erstmals zum Verkehr zugelassen werden, gilt bezüglich Artikel 112 Absatz 4 über die Rückspiegel das bisherige Recht.
 
-###### Art. 222k[^832] Übergangsbestimmungen zur Änderung vom 16. Januar 2008
+###### Art. 222k[^876] Übergangsbestimmungen zur Änderung vom 16. Januar 2008
 
 <sup>1</sup> Für bereits im Verkehr stehende Fahrzeuge mit einer Höchstgeschwindigkeit bis 45 km/h gilt bezüglich Artikel 68 Absatz 4 über Heckmarkierungstafeln bis zum 1. Juli 2009 das bisherige Recht.
 
@@ -3741,15 +3813,15 @@ Für die Anwendung der in Anhang 2 aufgeführten internationalen Regelungen gelt
 
 <sup>3</sup> Für Fahrzeuge, die vor dem 1. Juli 2007 in Verkehr gesetzt worden sind, gilt bezüglich Artikel 104*a* Absatz 3 über Frontschutzsysteme, die als selbstständige technische Einheit angebaut sind, bis zum 1. Januar 2010 das bisherige Recht.
 
-<sup>4</sup> Für Fahrzeuge, die vor dem 1. Januar 2000 erstmals zum Verkehr zugelassen wurden, gilt bezüglich Artikel 112 Absatz 4 über die Spiegel das bisherige Recht. Für Fahrzeuge, die zwischen dem 1. Januar 2000 und dem 30. September 2007 erstmals zugelassen worden sind, gilt das bisherige Recht bis zum 31. März 2009. Danach gilt für diese Fahrzeuge bezüglich Weitwinkelspiegel auf der Beifahrerseite und Anfahr- oder Rampenspiegel das neue Recht[^833].
+<sup>4</sup> Für Fahrzeuge, die vor dem 1. Januar 2000 erstmals zum Verkehr zugelassen wurden, gilt bezüglich Artikel 112 Absatz 4 über die Spiegel das bisherige Recht. Für Fahrzeuge, die zwischen dem 1. Januar 2000 und dem 30. September 2007 erstmals zugelassen worden sind, gilt das bisherige Recht bis zum 31. März 2009. Danach gilt für diese Fahrzeuge bezüglich Weitwinkelspiegel auf der Beifahrerseite und Anfahr- oder Rampenspiegel das neue Recht[^877].
 
-###### Art. 222l[^834] Übergangsbestimmungen zur Änderung vom 14. Oktober 2009
+###### Art. 222l[^878] Übergangsbestimmungen zur Änderung vom 14. Oktober 2009
 
 <sup>1</sup> Für landwirtschaftliche Arbeitsanhänger, die vor dem 1. Januar 2011 hergestellt werden, gilt bezüglich Artikel 209 Absätze 1 und 3 über die Beleuchtung und die Richtungsblinker bis zum 1. Januar 2013 das bisherige Recht.
 
 <sup>2</sup> Für Schulbusse, die vor dem 1. August 2012 erstmals zugelassen oder entsprechend umgebaut werden, gilt bezüglich Artikel 123*a* Absatz 1 über einen gleichwertigen Schutz wie nach dem UNECE-Reglement Nr. 44/03 das bisherige Recht.
 
-###### Art. 222m[^835] Übergangsbestimmungen zur Änderung vom 2. März 2012
+###### Art. 222m[^879] Übergangsbestimmungen zur Änderung vom 2. März 2012
 
 <sup>1</sup> Für Fahrzeuge, die vor dem 1. Mai 2012 erstmals zugelassen oder entsprechend umgebaut werden, gilt bezüglich Artikel 11 Absatz 2 Buchstabe f über die Beschränkung der Sitzplätze bis zum 1. Januar 2020 das bisherige Recht.
 
@@ -3757,7 +3829,7 @@ Für die Anwendung der in Anhang 2 aufgeführten internationalen Regelungen gelt
 
 <sup>3</sup> Für Fahrzeuge, die vor dem 1. Mai 2012 erstmals zugelassen oder entsprechend umgebaut werden, gilt bezüglich Artikel 74 Absatz 4 über die Verstelleinrichtung und die Reinigungsanlage der Scheinwerfer das bisherige Recht.
 
-<sup>4</sup> Für Fahrzeuge der Klasse N<sub>1</sub>, die vor dem 24. August 2015 importiert oder in der Schweiz hergestellt werden, gilt bezüglich Artikel 103 Absatz 5 über Antiblockier- und Bremsassistenzsysteme das bisherige Recht, ausser wenn sie von einem Fahrzeug der Klasse M<sub>1</sub> abgeleitet sind und ein Gesamtgewicht von maximal 2,5 t haben.[^836]
+<sup>4</sup> Für Fahrzeuge der Klasse N<sub>1</sub>, die vor dem 24. August 2015 importiert oder in der Schweiz hergestellt werden, gilt bezüglich Artikel 103 Absatz 5 über Antiblockier- und Bremsassistenzsysteme das bisherige Recht, ausser wenn sie von einem Fahrzeug der Klasse M<sub>1</sub> abgeleitet sind und ein Gesamtgewicht von maximal 2,5 t haben.[^880]
 
 <sup>5</sup> Für Fahrzeuge der Klassen M und N, die vor dem 1. August 2012 mit Kindersitzen erstmals zugelassen oder entsprechend umgebaut werden, gilt bezüglich Artikel 106 Absatz 3 über einen gleichwertigen Schutz wie nach dem UNECE-Reglement Nr. 44/03 das bisherige Recht.
 
@@ -3769,15 +3841,15 @@ Für die Anwendung der in Anhang 2 aufgeführten internationalen Regelungen gelt
 
 <sup>9</sup> Für Bordapotheken, die am 1. Januar 2013 bereits im Gebrauch sind, gilt bezüglich Artikel 123 Absatz 4 bis zum 1. Januar 2018 das bisherige Recht.
 
-<sup>10</sup> …[^837]
+<sup>10</sup> …[^881]
 
 <sup>11</sup> Für Fahrzeuge, die vor dem 1. Januar 2013 erstmals zugelassen werden, gilt bezüglich Artikel 140 Absatz 1 Buchstabe c über die Richtungsblinker das bisherige Recht.
 
-###### Art. 222n[^838] Übergangsbestimmung zur Änderung vom 24. Juni 2015
+###### Art. 222n[^882] Übergangsbestimmung zur Änderung vom 24. Juni 2015
 
 Die Bestimmungen von Artikel 95 Absatz 2 über die zulässigen Achslasten von Motorwagen gelten für Fahrzeuge, die vor dem 1. Oktober 1997 erstmals in Verkehr gesetzt wurden, ab dem 1. Januar 2023.
 
-###### Art. 222o[^839] Übergangsbestimmungen zur Änderung vom 16. November 2016
+###### Art. 222o[^883] Übergangsbestimmungen zur Änderung vom 16. November 2016
 
 <sup>1</sup> Fahrzeuge mit Verbrennungsmotor, die bis zum 31. Dezember 2017 eingeführt oder in der Schweiz hergestellt werden, können bezüglich Artikel 14 Buchstabe b Ziffer 1 und 2 über die Fahrzeugeinteilung von Kleinmotorrädern sowie bezüglich Artikel 15 Absatz 2 über die Fahrzeugeinteilung von Leichtmotorfahrzeugen nach bisherigem Recht erstmals zum Verkehr zugelassen werden.
 
@@ -3811,13 +3883,13 @@ Die Bestimmungen von Artikel 95 Absatz 2 über die zulässigen Achslasten von Mo
 
 <sup>16</sup> Fahrzeuge, die bis zum 31. Dezember 2017 eingeführt oder in der Schweiz hergestellt werden, können bezüglich Anhang 8 Ziffer 22 über die Gefährlichkeit von Aussenrückspiegeln und deren Zurückweichen bei leichtem Druck nach bisherigem Recht erstmals zum Verkehr zugelassen werden.
 
-<sup>17</sup> Fahrzeuge, die vor dem 15. Januar 2017 typengenehmigt wurden, sowie Fahrzeuge, die von der Typengenehmigung befreit sind und vor dem 15. Januar 2017 eingeführt oder in der Schweiz hergestellt wurden, können bezüglich Artikel 46 Absatz 2 Buchstabe b über die Bestimmung der Leistung von Elektromotoren nach bisherigem Recht erstmals zum Verkehr zugelassen werden.[^840]
+<sup>17</sup> Fahrzeuge, die vor dem 15. Januar 2017 typengenehmigt wurden, sowie Fahrzeuge, die von der Typengenehmigung befreit sind und vor dem 15. Januar 2017 eingeführt oder in der Schweiz hergestellt wurden, können bezüglich Artikel 46 Absatz 2 Buchstabe b über die Bestimmung der Leistung von Elektromotoren nach bisherigem Recht erstmals zum Verkehr zugelassen werden.[^884]
 
-###### Art. 222p[^841] Übergangsbestimmungen zur Änderung vom 21. November 2018
+###### Art. 222p[^885] Übergangsbestimmungen zur Änderung vom 21. November 2018
 
 <sup>1</sup> Bezüglich Artikel 100 Absatz 1 Buchstabe a gilt abweichend von Artikel 3*b* Absatz 1 für die Anwendung der Übergangsbestimmungen der Verordnung (EU) Nr. 165/2014 das Datum der erstmaligen Zulassung zum Verkehr.
 
-<sup>2</sup> Fahrzeuge, die vor dem 15. Juni 2019 erstmals zum Verkehr zugelassen werden, können mit einem Fahrtschreiber nach bisherigem Recht ausgerüstet sein. Fahrzeuge, deren Führer und Führerinnen der ARV 1[^842] unterstehen, müssen jedoch ab dem 15. Juni 2034 beim Einsatz im grenzüberschreitenden Verkehr mit einem Fahrtschreiber nach Artikel 100 Absatz 2 ausgerüstet sein.
+<sup>2</sup> Fahrzeuge, die vor dem 15. Juni 2019 erstmals zum Verkehr zugelassen werden, können mit einem Fahrtschreiber nach bisherigem Recht ausgerüstet sein. Fahrzeuge, deren Führer und Führerinnen der ARV 1[^886] unterstehen, müssen jedoch ab dem 15. Juni 2034 beim Einsatz im grenzüberschreitenden Verkehr mit einem Fahrtschreiber nach Artikel 100 Absatz 2 ausgerüstet sein.
 
 <sup>3</sup> Für Seitenblickspiegel nach Artikel 112 Absatz 5, die vor dem 1. Mai 2019 angebracht worden sind, genügt eine Fläche von 300 cm<sup>2</sup>.
 
@@ -3825,15 +3897,39 @@ Die Bestimmungen von Artikel 95 Absatz 2 über die zulässigen Achslasten von Mo
 
 <sup>5</sup> Werden Anhänger der Klasse O, die vor dem 1. Mai 2019 erstmals zum Verkehr zugelassen werden, später als Arbeitsanhänger, Anhänger an Motor- und Arbeitskarren oder land- und forstwirtschaftliche Anhänger (Art. 200–209) zugelassen oder in Betrieb genommen, so gilt hinsichtlich der Bremsanlagen das neue Recht.
 
-###### Art. 222q[^843]
+###### Art. 222q[^887] Übergangsbestimmung zur Änderung vom 17. Dezember 2021
 
-###### Art. 222r[^844] Übergangsbestimmungen zur Änderung vom 9. Juni 2023
+Motorfahrräder, die vor dem 1. April 2024 erstmals zum Verkehr zugelassen wurden, müssen den Anforderungen von Artikel 178*b* Absatz 3 über den Geschwindigkeitsmesser ab dem 1. April 2027 entsprechen. Für Motorfahrräder, die vor dem 1. Januar 1970 erstmals in Verkehr gesetzt worden sind, ist kein Geschwindigkeitsmesser erforderlich.
 
-<sup>1</sup> Fahrzeuge, die vor dem 21. August 2023 erstmals zum Verkehr zugelassen werden, können mit einem Fahrtschreiber nach bisherigem Recht ausgerüstet sein. Fahrzeuge, deren Führer und Führerinnen der ARV 1[^845] unterstehen, müssen jedoch, in Abweichung von Artikel 222*p* Absatz 2, ab dem 19. August 2025 beim Einsatz im grenzüberschreitenden Verkehr mit einem Fahrtschreiber nach Artikel 100 Absatz 2 ausgerüstet sein. Für derartig eingesetzte Fahrzeuge, die mit einem analogen Fahrtschreiber nach Anhang I oder einem digitalen Fahrtschreiber nach Anhang I B der Verordnung (EWG) Nr. 3821/85 oder der Verordnung (EU) Nr. 165/2014 ausgerüstet sind, gilt Artikel 100 Absatz 2 ab dem 1. Januar 2025.
+###### Art. 222r[^888] Übergangsbestimmungen zur Änderung vom 9. Juni 2023
+
+<sup>1</sup> Fahrzeuge, die vor dem 21. August 2023 erstmals zum Verkehr zugelassen werden, können mit einem Fahrtschreiber nach bisherigem Recht ausgerüstet sein. Fahrzeuge, deren Führer und Führerinnen der ARV 1[^889] unterstehen, müssen jedoch, in Abweichung von Artikel 222*p* Absatz 2, ab dem 19. August 2025 beim Einsatz im grenzüberschreitenden Verkehr mit einem Fahrtschreiber nach Artikel 100 Absatz 2 ausgerüstet sein. Für derartig eingesetzte Fahrzeuge, die mit einem analogen Fahrtschreiber nach Anhang I oder einem digitalen Fahrtschreiber nach Anhang I B der Verordnung (EWG) Nr. 3821/85 oder der Verordnung (EU) Nr. 165/2014 ausgerüstet sind, gilt Artikel 100 Absatz 2 ab dem 1. Januar 2025.
 
 <sup>2</sup> Fahrzeuge, die ausschliesslich für Fahrten im Schweizer Staatsgebiet eingesetzt werden, können zwischen dem 21. August 2023 und dem 31. Mai 2024 mit einem Fahrtschreiber nach bisherigem Recht erstmals zum Verkehr zugelassen werden. Der bei der Zulassung eingebaute Fahrtschreiber muss innerhalb von 24 Monaten durch einen Fahrtschreiber nach Artikel 100 Absatz 2 ersetzt werden.
 
 <sup>3</sup> Das erstmalige Inverkehrbringen von Kinderrückhaltevorrichtungen nach dem UNECE-Reglement Nr. 44 ist ab dem 1. September 2024 nicht mehr zulässig.
+
+###### Art. 222s[^890] Übergangsbestimmungen zur Änderung vom 22. Dezember 2023
+
+<sup>1</sup> Für Fahrzeuge, die mit einem Erfassungsgerät für die leistungsabhängige Schwerverkehrsabgabe ausgerüstet sind, das nach vorne gerichtete gelbe Lichter aufweist, gilt bezüglich Artikel 110 Absatz 2 Buchstabe e das bisherige Recht. Die Halterung für die Befestigung eines Erfassungsgeräts kann nach dessen Ausbau abweichend von Artikel 71*a* Absatz 4 an der Windschutzscheibe verbleiben.
+
+<sup>2</sup> Für Fahrzeuge ohne EU-Gesamtgenehmigung, die vor dem 1. April 2024 eingeführt oder in der Schweiz hergestellt werden, gilt bezüglich Artikel 121 Absatz 5 über die Festigkeit des Aufbaus von Gesellschaftswagen das bisherige Recht.
+
+<sup>3</sup> Für Fahrzeuge ohne EU-Gesamtgenehmigung, die vor dem 1. April 2024 eingeführt oder in der Schweiz hergestellt werden, gilt bezüglich Artikel 123 Absatz 5 über den Brandschutz von Gesellschaftswagen das bisherige Recht.
+
+<sup>4</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> ohne EU-Gesamtgenehmigung, die vor dem 1. Januar 2027 eingeführt oder in der Schweiz hergestellt werden, müssen nicht mit einem System zur ereignisbezogenen Datenaufzeichnung nach Artikel 102*a* Absatz 1 ausgerüstet sein.
+
+<sup>5</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> ohne EU-Gesamtgenehmigung, die vor dem 1. Januar 2027 eingeführt oder in der Schweiz hergestellt werden, müssen nicht mit einem Notbremsassistenzsystem, Notfall-Spurhalteassistenzsystem, Warnsystem bei Müdigkeit und nachlassender Aufmerksamkeit, Warnsystem bei nachlassender Konzentration, Reifendruck-Überwachungssystem oder Rückfahr-Assistenzsystem nach Artikel 103 Absatz 5 ausgerüstet sein.
+
+<sup>6</sup> Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> ohne EU-Gesamtgenehmigung, die vor dem 1. Januar 2027 eingeführt oder in der Schweiz hergestellt werden, müssen die Anforderung betreffend den Schutz vor nicht autorisierten Softwareaktualisierungen nach Artikel 103 Absatz 5 nicht erfüllen.
+
+<sup>7</sup> Die Anforderung betreffend den Schutz vor nicht autorisierten Softwareaktualisierungen nach Artikel 103 Absatz 7 gilt nicht für Fahrzeuge ohne EU-Gesamtgenehmigung, die vor dem 7. Juli 2029 eingeführt oder in der Schweiz hergestellt werden.
+
+<sup>8</sup> Fahrzeuge der Klasse M<sub>1</sub> und davon abgeleitete Fahrzeuge der Klasse N<sub>1</sub>, die nicht über eine EU-Gesamtgenehmigung verfügen, ein Gesamtgewicht von höchstens 2,50 t aufweisen und vor dem 1. Januar 2027 eingeführt oder in der Schweiz hergestellt werden, können bezüglich Artikel 104*a* Absatz 2 über den Fussgängerschutz nach bisherigem Recht erstmals zum Verkehr zugelassen werden.
+
+<sup>9</sup> Zum Eigengebrauch importierte Fahrzeuge der Klassen M<sub>1</sub> und N<sub>1</sub> (Art. 4 Abs. 1 TGV[^891]) ohne EU-Gesamtgenehmigung, die vor dem 1. Januar 2027 eingeführt werden und über einen Nachweis über die Einhaltung kalifornischer Abgasvorschriften verfügen, die den Abgasvorschriften nach Anhang 5 Ziffer 211 mindestens gleichwertig sind, können ohne zusätzliche Prüfung der Emissionen im praktischen Fahrbetrieb im Strassenverkehr zum Verkehr zugelassen werden.
+
+<sup>10</sup> Für Fahrzeuge, die vor dem 1. April 2027 eingeführt oder in der Schweiz hergestellt werden, gilt bezüglich Anhang 9 Ziffer 312 über die Gangbreite von Gesellschaftswagen das bisherige Recht.
 
 ###### Art. 223 Inkrafttreten
 
@@ -3849,14 +3945,14 @@ Anhang 1
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 27. August 1969[^846] über Bau und Ausrüstung der Strassenfahrzeuge (BAV);
-- b. die Verordnung vom 29. September 1975[^847] über die Spikesreifen;
-- c. die Verordnung vom 1. März 1982[^848] über Abgase von Motorwagen mit Benzinmotoren (Abgasverordnung; AGV);
-- d. die Verordnung vom 22. Oktober 1986[^849] über die Abgasemissionen schwerer Motorwagen (FAV 2).
+- a. die Verordnung vom 27. August 1969[^892] über Bau und Ausrüstung der Strassenfahrzeuge (BAV);
+- b. die Verordnung vom 29. September 1975[^893] über die Spikesreifen;
+- c. die Verordnung vom 1. März 1982[^894] über Abgase von Motorwagen mit Benzinmotoren (Abgasverordnung; AGV);
+- d. die Verordnung vom 22. Oktober 1986[^895] über die Abgasemissionen schwerer Motorwagen (FAV 2).
 
 ## II. Änderung von Verordnungen
 
-…[^850]
+…[^896]
 
 Anhang 2
 
@@ -3917,28 +4013,12 @@ Anhang 2
 | Richtlinie 2009/75/EG | Richtlinie 2009/75/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über Umsturzschutzvorrichtungen für land- und forstwirtschaftliche Zugmaschinen auf Rädern (statische Prüfungen) (kodifizierte Fassung), ABl. L 261 vom 3.10.2009, S. 40; geändert durch Richtlinie 2013/15/EU, ABl. L 158 vom 10.6.2013, S. 172. |
 | Richtlinie 2009/76/EG | Richtlinie 2009/76/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über den Geräuschpegel in Ohrenhöhe der Fahrer von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern (kodifizierte Fassung), Fassung gemäss ABl. L 201 vom 1.8.2009, S. 18. |
 | Richtlinie 2009/144/EG | Richtlinie 2009/144/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über bestimmte Bauteile und Merkmale von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern (kodifizierte Fassung), ABl. L 27 vom 30.1.2010, S. 33; zuletzt geändert durch Richtlinie 2013/15/EU, ABl. L 158 vom 10.6.2013, S. 172. |
-| Verordnung (EG) Nr. 78/2009 | Verordnung (EG) Nr. 78/2009 des Europäischen Parlaments und des Rates vom 14. Januar 2009 über die Typgenehmigung von Kraftfahrzeugen im Hinblick auf den Schutz von Fussgängern und anderen ungeschützten Verkehrsteilnehmern, zur Änderung der Richtlinie 2007/46/EG und zur Aufhebung der Richtlinien 2003/102/EG und 2005/66/EG, ABl. L 35 vom 4.2.2009, S. 1; geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1. |
 | Verordnung (EG) Nr. 79/2009 | Verordnung (EG) Nr. 79/2009 des Europäischen Parlaments und des Rates vom 14. Januar 2009 über die Typgenehmigung von wasserstoffbetriebenen Kraftfahrzeugen und zur Änderung der Richtlinie 2007/46/EG, Fassung gemäss ABl. L 35 vom 4.2.2009, S. 32. |
 | Verordnung (EG) Nr. 595/2009 | Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG, ABl. L 188 vom 18.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1242, ABl. L 198 vom 25.7.2019, S. 202. |
-| Verordnung (EG) Nr. 631/2009 | Verordnung (EG) Nr. 631/2009 der Kommission vom 22. Juli 2009 mit Durchführungsbestimmungen für Anhang I der Verordnung (EG) Nr. 78/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich des Schutzes von Fussgängern und anderen ungeschützten Verkehrsteilnehmern sowie zur Änderung der Richtlinie 2007/46/EG und zur Aufhebung der Richtlinien 2003/102/EG und 2005/66/EG, ABl. L. 195 vom 25.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 459/2011, ABl. L 124 vom 13.5.2011, S. 21. |
-| Verordnung (EG) Nr. 661/2009 | Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 200 vom 31.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/543, ABl. L 95 vom 4.4.2019, S. 1. |
 | Verordnung (EU) Nr. 406/2010 | Verordnung (EU) Nr. 406/2010 der Kommission vom 26. April 2010 zur Durchführung der Verordnung (EG) Nr. 79/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von wasserstoffbetriebenen Kraftfahrzeugen, ABl. L 122 vom 18.5.2010, S. 1; geändert durch Verordnung (EU) Nr. 519/2013, ABl. L 158 vom 10.6.2013, S. 74. |
-| Verordnung (EU) Nr. 672/2010 | Verordnung (EU) Nr. 672/2010 der Kommission vom 27. Juli 2010 über die Typgenehmigung von Entfrostungs- und Trocknungsanlagen bestimmter Kraftfahrzeuge und zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, Fassung gemäss ABl. L 196 vom 28.7.2010, S. 5. |
-| Verordnung (EU) Nr. 1003/2010 | Verordnung (EU) Nr. 1003/2010 der Kommission vom 8. November 2010 über die Typgenehmigung der Anbringungsstelle und der Anbringung der hinteren amtlichen Kennzeichen an Kraftfahrzeugen und Kraftfahrzeuganhängern und zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 291 vom 9.11.2010, S. 22; geändert durch Verordnung (EU) 2015/166, ABl. L 28 vom 4.2.2015, S. 3. |
-| Verordnung (EU) Nr. 1005/2010 | Verordnung (EU) Nr. 1005/2010 der Kommission vom 8. November 2010 über die Typgenehmigung von Abschleppeinrichtungen an Kraftfahrzeugen und zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, Fassung gemäss ABl. L 291 vom 9.11.2010, S. 36. |
-| Verordnung (EU) Nr. 1008/2010 | Verordnung (EU) Nr. 1008/2010 der Kommission vom 9. November 2010 über die Typgenehmigung von Windschutzscheiben-Wischanlagen und Windschutzscheiben-Waschanlagen bestimmter Kraftfahrzeuge und zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 292 vom 10.11.2010, S. 2; geändert durch Verordnung (EU) Nr. 519/2013, ABl. L 158 vom 10.6.2013, S. 74. |
-| Verordnung (EU) Nr. 1009/2010 | Verordnung (EU) Nr. 1009/2010 der Kommission vom 9. November 2010 über die Typgenehmigung von Radabdeckungen an bestimmten Kraftfahrzeugen und zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, Fassung gemäss ABl. L 292 vom 10.11.2010, S. 21. |
-| Verordnung (EU) Nr. 19/2011 | Verordnung (EU) Nr. 19/2011 der Kommission vom 11. Januar 2011 über die Typgenehmigung des gesetzlich vorgeschriebenen Fabrikschilds und der Fahrzeug-Identifizierungsnummer für Kraftfahrzeuge und Kraftfahrzeuganhänger zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 8 vom 12.1.2011, S. 1; geändert durch Verordnung (EU) Nr. 249/2012, ABl. L 82 vom 22.3.2012, S. 1. |
-| Verordnung (EU) Nr. 109/2011 | Verordnung (EU) Nr. 109/2011 der Kommission vom 27. Januar 2011 zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung bestimmter Klassen von Kraftfahrzeugen und ihrer Anhänger hinsichtlich der Spritzschutzsysteme, ABl. L 34 vom 9.2.2011, S. 2; zuletzt geändert durch Verordnung (EU) 2015/166, ABl. L 28 vom 4.2.2015, S. 3. |
-| Verordnung (EU) Nr. 458/2011 | Verordnung (EU) Nr. 458/2011 der Kommission vom 12. Mai 2011 über die Typgenehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern hinsichtlich der Montage von Reifen und zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 124 vom 13.5.2011, S. 11; geändert durch Verordnung (EU) 2015/166, ABl. L 28 vom 4.2.2015, S. 3. |
 | Verordnung (EU) Nr. 459/2011 | Verordnung (EU) Nr. 459/2011 der Kommission vom 12. Mai 2011 zur Änderung des Anhangs der Verordnung (EG) Nr. 631/2009 mit Durchführungsbestimmungen für Anhang I der Verordnung (EG) Nr. 78/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich des Schutzes von Fussgängern und anderen ungeschützten Verkehrsteilnehmern, Fassung gemäss ABl. L 124 vom 13.5.2011, S. 21. |
 | Verordnung (EU) Nr. 582/2011 | Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, ABl. L 167 vom 25.6.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2022/2383, ABl. L 315 vom 7.12.2022, S. 63. |
-| Verordnung (EU) Nr. 65/2012 | Verordnung (EU) Nr. 65/2012 der Kommission vom 24. Januar 2012 zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates im Hinblick auf Gangwechselanzeiger und zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 28 vom 31.1.2012, S. 24. |
-| Verordnung (EU) Nr. 130/2012 | Verordnung (EU) Nr. 130/2012 der Kommission vom 15. Februar 2012 über die Typgenehmigung für Kraftfahrzeuge hinsichtlich des Einstiegs ins Fahrzeug und der Manövriereigenschaften und zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, Fassung gemäss ABl. L 43 vom 16.2.2012, S. 6. |
-| Verordnung (EU) Nr. 347/2012 | Verordnung (EU) Nr. 347/2012 der Kommission vom 16. April 2012 zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates über die Typgenehmigung von Notbremsassistenzsystemen für bestimmte Kraftfahrzeugklassen, ABl. L 109 vom 21.4.2012, S. 1; geändert durch Verordnung (EU) 2015/562, ABl. L 93 vom 9.4.2015, S. 35. |
-| Verordnung (EU) Nr. 351/2012 | Verordnung (EU) Nr. 351/2012 der Kommission vom 23. April 2012 zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Typgenehmigung von Spurhaltewarnsystemen in Kraftfahrzeugen, Fassung gemäss ABl. L 110 vom 24.4.2012, S. 18. |
 | Verordnung (EU) Nr. 630/2012 | Verordnung (EU) Nr. 630/2012 der Kommission vom 12. Juli 2012 zur Änderung der Verordnung (EG) Nr. 692/2008 bezüglich der Anforderungen für die Typgenehmigung von mit Wasserstoff und Gemischen aus Wasserstoff und Erdgas betriebenen Kraftfahrzeugen hinsichtlich der Emissionen und bezüglich der Aufnahme spezifischer Informationen zu Fahrzeugen mit Elektroantrieb in den Beschreibungsbogen für die EG-Typgenehmigung, Fassung gemäss ABl. L 182 vom 13.7.2012, S. 14. |
-| Verordnung (EU) Nr. 1230/2012 | Verordnung (EU) Nr. 1230/2012 der Kommission vom 12. Dezember 2012 zur Durchführung der Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Typgenehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern bezüglich ihrer Massen und Abmessungen und zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, ABl. L 353 vom 21.12.2012, S. 31; zuletzt geändert durch Verordnung (EU) 2019/1892, ABl. L 291 vom 12.11.2019, S. 17. |
 | Verordnung (EU) Nr. 3/2014 | Delegierte Verordnung (EU) Nr. 3/2014 der Kommission vom 24. Oktober 2013 zur Ergänzung der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die funktionale Sicherheit von Fahrzeugen für die Genehmigung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. L 7 vom 10.1.2014, S. 1; geändert durch Verordnung (EU) 2016/1824, ABl. L 279 vom 15.10.2016, S. 1. |
 | Verordnung (EU) Nr. 44/2014 | Delegierte Verordnung (EU) Nr. 44/2014 der Kommission vom 21. November 2013 zur Ergänzung der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Bauweise von Fahrzeugen und der allgemeinen Anforderungen im Zusammenhang mit der Typgenehmigung von zwei-, drei- und vierrädrigen Fahrzeugen, ABl. L 25 vom 28.1.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2018/295, ABl. L 56 vom 28.2.2018, S. 1. |
 | Verordnung (EU) Nr. 134/2014 | Delegierte Verordnung (EU) Nr. 134/2014 der Kommission vom 16. Dezember 2013 zur Ergänzung der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Umweltverträglichkeit und die Leistung der Antriebseinheit sowie zur Änderung ihres Anhangs V, ABl. L 53 vom 21.2.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2018/295, ABl. L 56 vom 28.2.2018, S. 1. |
@@ -3952,9 +4032,11 @@ Anhang 2
 | Verordnung (EU) 2017/1347 | Verordnung (EU) 2017/1347 der Kommission vom 13. Juli 2017 zur Berichtigung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EU) Nr. 582/2011 der Kommission und der Verordnung (EU) 2017/1151 der Kommission zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008, Fassung gemäss ABl. L 192 vom 24.7.2017, S. 1. |
 | Verordnung (EU) 2017/2400 | Verordnung (EU) 2017/2400 der Kommission vom 12. Dezember 2017 zur Durchführung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Bestimmung der CO<sub>2</sub>-Emissionen und des Kraftstoffverbrauchs von schweren Nutzfahrzeugen sowie zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates sowie der Verordnung (EU) Nr. 582/2011 der Kommission, ABl. L 349 vom 29.12.2017, S. 1; zuletzt geändert durch Verordnung (EU) 2022/1379, ABl. L 212 vom 12.8.2022, S. 1. |
 | Verordnung (EU) 2018/985 | Delegierte Verordnung (EU) 2018/985 der Kommission vom 12. Februar 2018 zur Ergänzung der Verordnung (EU) Nr. 167/2013 des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Umweltverträglichkeit und die Leistung der Antriebseinheit land- und forstwirtschaftlicher Fahrzeuge und ihrer Motoren und zur Aufhebung der Delegierten Verordnung (EU) 2015/96 der Kommission, ABl. L 182 vom 18.7.2018, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2022/518, ABl. L 104 vom 1.4.2022, S. 56. |
-| Verordnung<br>(EU) 2019/2144 | Verordnung (EU) 2019/2144 des Europäischen Parlaments und des Rates vom 27. November 2019 über die Typgenehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge im Hinblick auf ihre allgemeine Sicherheit und den Schutz der Fahrzeuginsassen und von ungeschützten Verkehrsteilnehmern, zur Änderung der Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 78/2009, (EG) Nr. 79/2009 und (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates sowie der Verordnungen (EG) Nr. 631/2009, (EU) Nr. 406/2010, (EU) Nr. 672/2010, (EU) Nr. 1003/2010, (EU) Nr. 1005/2010, (EU) Nr. 1008/2010, (EU) Nr. 1009/2010, (EU) Nr. 19/2011, (EU) Nr. 109/2011, (EU) Nr. 458/2011, (EU) Nr. 65/2012, (EU) Nr. 130/2012, (EU) Nr. 347/2012, (EU) Nr. 351/2012, (EU) Nr. 1230/2012 und (EU) 2015/166 der Kommission, ABl. L 325 vom 16.12.2019, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2021/1341, ABl. L 292 vom 16.8.2021, S. 4. |
+| Verordnung (EU) 2019/2144 | Verordnung (EU) 2019/2144 des Europäischen Parlaments und des Rates vom 27. November 2019 über die Typgenehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge im Hinblick auf ihre allgemeine Sicherheit und den Schutz der Fahrzeuginsassen und von ungeschützten Verkehrsteilnehmern, zur Änderung der Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 78/2009, (EG) Nr. 79/2009 und (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates sowie der Verordnungen (EG) Nr. 631/2009, (EU) Nr. 406/2010, (EU) Nr. 672/2010, (EU) Nr. 1003/2010, (EU) Nr. 1005/2010, (EU) Nr. 1008/2010, (EU) Nr. 1009/2010, (EU) Nr. 19/2011, (EU) Nr. 109/2011, (EU) Nr. 458/2011, (EU) Nr. 65/2012, (EU) Nr. 130/2012, (EU) Nr. 347/2012, (EU) Nr. 351/2012, (EU) Nr. 1230/2012 und (EU) 2015/166 der Kommission, ABl. L 325 vom 16.12.2019, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2023/2590, ABl. L, 2023/2590, 22.11.2023. |
 | Verordnung<br>(EU) <br>2021/535 | Durchführungsverordnung (EU) 2021/535 der Kommission vom 31. März 2021 mit Durchführungsbestimmungen zur Verordnung (EU) 2019/2144 des Europäischen Parlaments und des Rates hinsichtlich einheitlicher Verfahren und technischer Spezifikationen für die Typgenehmigung von Fahrzeugen sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge im Hinblick auf ihre allgemeinen Baumerkmale und ihre Sicherheit, Fassung gemäss ABl. L 117 vom 6.4.2021, S. 1. |
 | Verordnung<br>(EU) <br>2021/646 | Durchführungsverordnung (EU) 2021/646 der Kommission vom 19. April 2021 mit Durchführungsbestimmungen zur Verordnung (EU) 2019/2144 des Europäischen Parlaments und des Rates in Bezug auf einheitliche Verfahren und technische Spezifikationen für die Typgenehmigung von Kraftfahrzeugen hinsichtlich ihrer Notfall-Spurhalteassistenten, Fassung gemäss ABl. L 133 vom 20.4.2021, S. 31. |
+| Verordnung (EU) 2022/163 | Durchführungsverordnung (EU) 2022/163 der Kommission vom 7. Februar 2022 mit Durchführungsbestimmungen zur Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates hinsichtlich funktioneller Anforderungen an die Marktüberwachung von Fahrzeugen, Systemen, Bauteilen und selbstständigen technischen Einheiten, Fassung gemäss ABl. L 27 vom 8.2.2022, S. 1. |
+| Verordnung (EU) 2022/545 | Delegierte Verordnung (EU) 2022/545 der Kommission vom 26. Januar 2022 zur Ergänzung der Verordnung (EU) 2019/2144 des Europäischen Parlaments und des Rates durch Festlegung detaillierter Vorschriften für die spezifischen Prüfverfahren und technischen Anforderungen für die Typgenehmigung von Kraftfahrzeugen hinsichtlich ihrer Ereignisdatenspeicher und für die Typgenehmigung von Ereignisdatenspeichern als selbstständige technische Einheiten sowie zur Änderung von Anhang II der genannten Verordnung, Fassung gemäss ABl. L 107 vom 6.4.2022, S. 18. |
 
 #### 113 EU-Recht ausserhalb der Gesamtgenehmigungserlasse
 
@@ -3983,7 +4065,7 @@ Anhang 2
 | Entscheidung 93/172/EWG | Entscheidung 93/172/EWG der Kommission vom 22. Februar 1993 zur Festlegung des in Artikel 6 der Richtlinie 88/599/EWG des Rates auf dem Gebiet des Strassenverkehrs vorgesehenen Einheitsformulars, Fassung gemäss ABl. L 72 vom 25.3.1993, S. 30. |
 | Entscheidung 93/173/EWG | Entscheidung 93/173/EWG der Kommission vom 22. Februar 1993 zur Festlegung des in Artikel 16 der Verordnung (EWG) Nr. 3820/85 des Rates über die Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr vorgesehenen Berichtsmusters, Fassung gemäss ABl. L 72 vom 25.3.1993, S. 33. |
 | Richtlinie 2006/22/EG | Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. L 102 vom 11.4.2006, S. 35; geändert durch Richtlinie 2009/4/EG, ABl. L 21 vom 24.1.2009, S. 39. |
-| Verordnung (EG) Nr. 561/2006 | Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates vom 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr und zur Änderung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 2135/98 des Rates sowie zur Aufhebung der Verordnung (EWG) Nr. 3820/85 des Rates, ABl. L 102 vom 11.4.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1054, ABl. L 249 vom 31.7.2020, S. 1. |
+| Verordnung (EG) Nr. 561/2006 | Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates vom 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr und zur Änderung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 2135/98 des Rates sowie zur Aufhebung der Verordnung (EWG) <br>Nr. 3820/85 des Rates, ABl. L 102 vom 11.4.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1054, ABl. L 249 vom 31.7.2020, S. 1. |
 | Verordnung (EU) Nr. 165/2014 | Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Fahrtenschreiber im Strassenverkehr, zur Aufhebung der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Strassenverkehr und zur Änderung der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr, ABl. L 60 vom 28.2.2014, S. 1; geändert durch Verordnung (EU) 2020/1054, ABl. L 249 vom 31.7.2020, S. 1. Ausgenommen ist Artikel 7 über den Datenschutz. |
 | Verordnung (EU) 2016/799 | Durchführungsverordnung (EU) 2016/799 der Kommission vom 18. März 2016 zur Durchführung der Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates zur Festlegung der Vorschriften über Bauart, Prüfung, Einbau, Betrieb und Reparatur von Fahrtenschreibern und ihren Komponenten, ABl. L 139 vom 26.5.2016, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2023/980, ABl. L 134 vom 22.5.2023, S. 28. |
 | Verordnung (EU) 2017/548 | Durchführungsverordnung (EU) 2017/548 der Kommission vom 23. März 2017 zur Festlegung eines Musterformulars für die schriftliche Erklärung zu Entfernung oder Aufbrechen der Plombierung eines Fahrtenschreibers, Fassung gemäss ABl. L 79 vom 24.3.2017, S. 1. |
@@ -3992,167 +4074,170 @@ Anhang 2
 
 | UNECE-Reglement | Titel des Reglements mit Ergänzungen |
 |---|---|
-| UNECE-Reglement Nr. 0[^851] | UNECE-Reglement Nr. 0 vom 19. Juli 2018 über einheitliche Vorschriften hinsichtlich die Internationale Gesamtfahrzeug-Typengenehmigung; geändert durch Änderungsserie 04 Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.0 Rev.4 Änd.1). |
-| UNECE-Reglement Nr. 1[^852] | UNECE-Reglement Nr. 1 vom 8. August 1960 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugscheinwerfern für asymmetrisches Abblendlicht und/oder Fernlicht, die mit Glühlampen der Kategorie R2 und/oder HS1 ausgerüstet sind; zuletzt geändert durch Änderungsserie 02, in Kraft seit 8. September 2001 (Add.1 Rev.4 Änd.5). |
-| UNECE-Reglement Nr. 3[^853] | UNECE-Reglement Nr. 3 vom 1. November 1963 über einheitliche Vorschriften für die Genehmigung der Rückstrahler für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 03, in Kraft seit 15. Oktober 2019 (Add.2 Rev.5). |
-| UNECE-Reglement Nr. 4[^854] | UNECE-Reglement Nr. 4 vom 15. April 1964 über einheitliche Vorschriften für die Genehmigung der Beleuchtungseinrichtungen für das hintere Kennzeichenschild von Motorfahrzeugen und ihren Anhängern; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.3 Rev.4). |
-| UNECE-Reglement Nr. 5[^855] | UNECE-Reglement Nr. 5 vom 30. September 1967 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeug-«Sealed-Beam»-Scheinwerfer (SB-Scheinwerfer) für europäisches asymmetrisches Abblendlicht oder Fernlicht oder für beides; zuletzt geändert durch Änderungsserie 03, in Kraft seit 10. Juni 2014 (Add.4 Rev.5). |
-| UNECE-Reglement Nr. 6[^856] | UNECE-Reglement Nr. 6 vom 15. Oktober 1967 über einheitliche Vorschriften für die Genehmigung der Richtungsblinker für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.5 Rev.7). |
-| UNECE-Reglement Nr. 7[^857] | UNECE-Reglement Nr. 7 vom 15. Oktober 1967 über einheitliche Vorschriften für die Genehmigung von Begrenzungsleuchten, Schlussleuchten, Bremsleuchten und Umrissleuchten für Motorfahrzeuge (ausgenommen Motorräder) und ihre Anhänger; zuletzt geändert durch Änderungsserie 03, in Kraft seit 15. Oktober 2019 (Add.6 Rev.7). |
-| UNECE-Reglement Nr. 8[^858] | UNECE-Reglement Nr. 8 vom 15. November 1967 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeugscheinwerfer mit Halogenlampen (H1-, H2-, H3-, HB3-, HB4-, H7-, H8-, H9-, HIR1-, HIR2- und/oder H11-Glühlampen) für asymmetrisches Abblendlicht oder für Fernlicht oder für beides; zuletzt geändert durch Revision 4 Korrigendum 1, in Kraft seit 12. März 2003 (Add.7 Rev.4 Korr.1). |
+| UNECE-Reglement Nr. 0[^897] | UNECE-Reglement Nr. 0 vom 19. Juli 2018 über einheitliche Vorschriften hinsichtlich die Internationale Gesamtfahrzeug-Typengenehmigung; geändert durch Änderungsserie 05, in Kraft seit 5. Juni 2023 (Add.0 Rev.5). |
+| UNECE-Reglement Nr. 1[^898] | UNECE-Reglement Nr. 1 vom 8. August 1960 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugscheinwerfern für asymmetrisches Abblendlicht und/oder Fernlicht, die mit Glühlampen der Kategorie R2 und/oder HS1 ausgerüstet sind; zuletzt geändert durch Änderungsserie 02, in Kraft seit 8. September 2001 (Add.1 Rev.4 Änd.5). |
+| UNECE-Reglement Nr. 3[^899] | UNECE-Reglement Nr. 3 vom 1. November 1963 über einheitliche Vorschriften für die Genehmigung der Rückstrahler für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 03, in Kraft seit 15. Oktober 2019 (Add.2 Rev.5). |
+| UNECE-Reglement Nr. 4[^900] | UNECE-Reglement Nr. 4 vom 15. April 1964 über einheitliche Vorschriften für die Genehmigung der Beleuchtungseinrichtungen für das hintere Kennzeichenschild von Motorfahrzeugen und ihren Anhängern; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.3 Rev.4). |
+| UNECE-Reglement Nr. 5[^901] | UNECE-Reglement Nr. 5 vom 30. September 1967 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeug-«Sealed-Beam»-Scheinwerfer (SB-Scheinwerfer) für europäisches asymmetrisches Abblendlicht oder Fernlicht oder für beides; zuletzt geändert durch Änderungsserie 03, in Kraft seit 10. Juni 2014 (Add.4 Rev.5). |
+| UNECE-Reglement Nr. 6[^902] | UNECE-Reglement Nr. 6 vom 15. Oktober 1967 über einheitliche Vorschriften für die Genehmigung der Richtungsblinker für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.5 Rev.7). |
+| UNECE-Reglement Nr. 7[^903] | UNECE-Reglement Nr. 7 vom 15. Oktober 1967 über einheitliche Vorschriften für die Genehmigung von Begrenzungsleuchten, Schlussleuchten, Bremsleuchten und Umrissleuchten für Motorfahrzeuge (ausgenommen Motorräder) und ihre Anhänger; zuletzt geändert durch Änderungsserie 03, in Kraft seit 15. Oktober 2019 (Add.6 Rev.7). |
+| UNECE-Reglement Nr. 8[^904] | UNECE-Reglement Nr. 8 vom 15. November 1967 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeugscheinwerfer mit Halogenlampen (H1-, H2-, H3-, HB3-, HB4-, H7-, H8-, H9-, HIR1-, HIR2- und/oder H11-Glühlampen) für asymmetrisches Abblendlicht oder für Fernlicht oder für beides; zuletzt geändert durch Revision 4 Korrigendum 1, in Kraft seit 12. März 2003 (Add.7 Rev.4 Korr.1). |
 | UNECE-Reglement Nr. 9 | UNECE-Reglement Nr. 9 vom 26. Januar 1994 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen L<sub>2</sub>, L<sub>4</sub> und L<sub>5</sub> hinsichtlich ihrer Geräuschentwicklung; geändert durch Änderungsserie 08 Ergänzung 2, in Kraft seit 8. Oktober 2022 (Add.8 Rev.4 Änd.2). |
-| UNECE-Reglement Nr. 10[^859] | UNECE-Reglement Nr. 10 vom 1. April 1969 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der elektromagnetischen Verträglichkeit; zuletzt geändert durch Änderungsserie 06 Ergänzung 2, in Kraft seit 8. Oktober 2022 (Add.9 Rev.6 Änd.2). |
+| UNECE-Reglement Nr. 10[^905] | UNECE-Reglement Nr. 10 vom 1. April 1969 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der elektromagnetischen Verträglichkeit; zuletzt geändert durch Änderungsserie 06 Ergänzung 2, in Kraft seit 8. Oktober 2022 (Add.9 Rev.6 Änd.2). |
 | UNECE-Reglement Nr. 11 | UNECE-Reglement Nr. 11 vom 1. Juni 1969 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich der Türschlösser und Türaufhängungen; zuletzt geändert durch Änderungsserie 04 Ergänzung 2, in Kraft seit 28. Mai 2019 (Add.10 Rev.3 Änd.2). |
-| UNECE-Reglement Nr. 12[^860] | UNECE-Reglement Nr. 12 vom 1. Juli 1969 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge hinsichtlich des Schutzes des Fahrzeugführers vor der Lenkanlage bei Unfallstössen; zuletzt geändert durch Änderungsserie 05, in Kraft seit 4. Januar 2023 (Add.11 Rev.4 Änd.5). |
-| UNECE-Reglement Nr. 13[^861] | UNECE-Reglement Nr. 13 vom 1. Juni 1970 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge der Klassen M, N und O hinsichtlich der Bremsen; zuletzt geändert durch Änderungsserie 12 Ergänzung 1, in Kraft seit 4. Januar 2023 (Add.12 Rev.9 Änd.1). |
-| UNECE-Reglement Nr. 13-H[^862] | UNECE-Reglement Nr. 13-H vom 11. Mai 1998 über einheitliche Vorschriften für die Genehmigung der Personenwagen hinsichtlich der Bremsen; zuletzt geändert durch Änderungsserie 01 Ergänzung 4, in Kraft seit 4. Januar 2023 (Add.12H Rev.4 Änd.4). |
-| UNECE-Reglement Nr. 14[^863] | UNECE-Reglement Nr. 14 vom 1. April 1970 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der Sicherheitsgurtverankerungen, der ISOFIX-Verankerungen, der Verankerungen für den oberen ISOFIX-Haltegurt und der i-Size-Sitzpositionen; zuletzt geändert durch Änderungsserie 09 Ergänzung 2, in Kraft seit 22. Juni 2022 (Add.13 Rev.7 Änd.2). |
-| UNECE-Reglement Nr. 16[^864] | UNECE-Reglement Nr. 16 vom 1. Dezember 1970 über einheitliche Vorschriften für die Genehmigung der:I Sicherheitsgurte, Rückhaltesysteme, Kinder-Rückhaltesysteme und ISOFIX-Kinder-Rückhaltesysteme für Personen in Motorfahrzeugen;II Fahrzeuge mit Sicherheitsgurten, Gurtwarnleuchten, Rückhaltesysteme, Kinder-Rückhaltesysteme, ISOFIX-Kinder-Rückhaltesysteme und i-Size-Kinder-Rückhaltesysteme; zuletzt geändert durch Änderungsserie 08 Ergänzung 3, in Kraft seit 22. Juni 2022 (Add.15 Rev.10 Änd.3). |
-| UNECE-Reglement Nr. 17[^865] | UNECE-Reglement Nr. 17 vom 1. Dezember 1970 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Widerstandsfähigkeit der Sitze und ihrer Verankerungen sowie der Eigenschaften der für diese Sitze vorgesehenen Kopfstützen; zuletzt geändert durch Änderungsserie 10, in Kraft seit 9. Juni 2021 (Add.16 Rev.7). |
+| UNECE-Reglement Nr. 12[^906] | UNECE-Reglement Nr. 12 vom 1. Juli 1969 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge hinsichtlich des Schutzes des Fahrzeugführers vor der Lenkanlage bei Unfallstössen; zuletzt geändert durch Änderungsserie 05, in Kraft seit 4. Januar 2023 (Add.11 Rev.5). |
+| UNECE-Reglement Nr. 13[^907] | UNECE-Reglement Nr. 13 vom 1. Juni 1970 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge der Klassen M, N und O hinsichtlich der Bremsen; zuletzt geändert durch Änderungsserie 12 Ergänzung 2, in Kraft seit 5. Juni 2023 (Add.12 Rev.9 Änd.2). |
+| UNECE-Reglement Nr. 13-H[^908] | UNECE-Reglement Nr. 13-H vom 11. Mai 1998 über einheitliche Vorschriften für die Genehmigung der Personenwagen hinsichtlich der Bremsen; zuletzt geändert durch Ergänzung 17, in Kraft seit 24. September 2023 (Add.12H Rev.3 Änd.4). |
+| UNECE-Reglement Nr. 14[^909] | UNECE-Reglement Nr. 14 vom 1. April 1970 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der Sicherheitsgurtverankerungen, der ISOFIX-Verankerungen, der Verankerungen für den oberen ISOFIX-Haltegurt und der i-Size-Sitzpositionen; zuletzt geändert durch Änderungsserie 09 Ergänzung 2, in Kraft seit 22. Juni 2022 (Add.13 Rev.7 Änd.2). |
+| UNECE-Reglement Nr. 16[^910] | UNECE-Reglement Nr. 16 vom 1. Dezember 1970 über einheitliche Vorschriften für die Genehmigung der:I Sicherheitsgurte, Rückhaltesysteme, Kinder-Rückhaltesysteme und ISOFIX-Kinder-Rückhaltesysteme für Personen in Motorfahrzeugen;II Fahrzeuge mit Sicherheitsgurten, Gurtwarnleuchten, Rückhaltesysteme, Kinder-Rückhaltesysteme, ISOFIX-Kinder-Rückhaltesysteme und i-Size-Kinder-Rückhaltesysteme; zuletzt geändert durch Änderungsserie 08 Ergänzung 3, in Kraft seit 22. Juni 2022 (Add.15 Rev.10 Änd.3). |
+| UNECE-Reglement Nr. 17[^911] | UNECE-Reglement Nr. 17 vom 1. Dezember 1970 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Widerstandsfähigkeit der Sitze und ihrer Verankerungen sowie der Eigenschaften der für diese Sitze vorgesehenen Kopfstützen; zuletzt geändert durch Änderungsserie 10, in Kraft seit 9. Juni 2021 (Add.16 Rev.7). |
 | UNECE-Reglement Nr. 18 | UNECE-Reglement Nr. 18 vom 1. März 1971 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihrer Sicherheit gegen unbefugte Benützung; zuletzt geändert durch Änderungsserie 03 Ergänzung 4, in Kraft seit 30. September 2021 (Add.17 Rev.3 Änd.4). |
-| UNECE-Reglement Nr. 19[^866] | UNECE-Reglement Nr. 19 vom 1. März 1971 über einheitliche Vorschriften für die Genehmigung der Nebelscheinwerfer für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 05, in Kraft seit 15. Oktober 2019 (Add.18 Rev.8). |
-| UNECE-Reglement Nr. 20[^867] | UNECE-Reglement Nr. 20 vom 1. Mai 1971 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeugscheinwerfer mit Halogenglühlampen (H4-Glühlampen) für asymmetrisches Abblendlicht oder Fernlicht oder für beides; zuletzt geändert durch Änderungsserie 03, in Kraft seit 9. September 2001 (Add.19 Rev.3). |
-| UNECE-Reglement Nr. 21[^868] | UNECE-Reglement Nr. 21 vom 1. Dezember 1971 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich ihrer Innenausstattung; zuletzt geändert durch Änderungsserie 01 Ergänzung 4, in Kraft seit 29. Mai 2020 (Add.20 Rev.2 Änd.3). |
-| UNECE-Reglement Nr. 22[^869] | UNECE-Reglement Nr. 22 vom 1. Juni 1972 über einheitliche Vorschriften für die Genehmigung der Schutzhelme und ihrer Visiere für Fahrer und Mitfahrer von Motorrädern und Motorfahrrädern; zuletzt geändert durch Änderungsserie 06 Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.21 Rev.5 Änd.2). |
-| UNECE-Reglement Nr. 23[^870] | UNECE-Reglement Nr. 23 vom 1. Dezember 1971 über einheitliche Vorschriften für die Genehmigung der Rückfahrscheinwerfer und der Manövrierlampen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.22 Rev.5). |
-| UNECE-Reglement Nr. 24[^871] | UNECE-Reglement Nr. 24 vom 1. Dezember 1971 über einheitliche Vorschriften für:I die Genehmigung der Motoren mit Kompressionszündung (Dieselmotoren) hinsichtlich der Emission sichtbarer luftverunreinigender Stoffe;II die Genehmigung der Motorfahrzeuge hinsichtlich des Einbaus eines Motors mit Kompressionszündung (Dieselmotor) eines genehmigten Typs;III die Genehmigung der mit einem Motor mit Kompressionszündung (Dieselmotor) ausgerüsteten Motorfahrzeuge hinsichtlich der Emission sichtbarer luftverunreinigender Stoffe aus dem Motor;IV die Messung der Leistung von Motoren mit Kompressionszündung (Dieselmotoren); zuletzt geändert durch Änderungsserie 03 Ergänzung 8, in Kraft seit 4. Januar 2023 (Add.23 Rev.2 Änd.8). |
-| UNECE-Reglement Nr. 25[^872] | UNECE-Reglement Nr. 25 vom 1. März 1972 über einheitliche Vorschriften für die Genehmigung von in Fahrzeugsitzen einbezogenen und von nicht einbezogenen Kopfstützen; zuletzt geändert durch Änderungsserie 04 Ergänzung 1, in Kraft seit 15. Juni 2015 (Add.24 Rev.1 Änd.3). |
+| UNECE-Reglement Nr. 19[^912] | UNECE-Reglement Nr. 19 vom 1. März 1971 über einheitliche Vorschriften für die Genehmigung der Nebelscheinwerfer für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 05, in Kraft seit 15. Oktober 2019 (Add.18 Rev.8). |
+| UNECE-Reglement Nr. 20[^913] | UNECE-Reglement Nr. 20 vom 1. Mai 1971 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeugscheinwerfer mit Halogenglühlampen (H4-Glühlampen) für asymmetrisches Abblendlicht oder Fernlicht oder für beides; zuletzt geändert durch Änderungsserie 03, in Kraft seit 9. September 2001 (Add.19 Rev.3). |
+| UNECE-Reglement Nr. 21[^914] | UNECE-Reglement Nr. 21 vom 1. Dezember 1971 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich ihrer Innenausstattung; zuletzt geändert durch Änderungsserie 01 Ergänzung 4, in Kraft seit 29. Mai 2020 (Add.20 Rev.2 Änd.3). |
+| UNECE-Reglement Nr. 22[^915] | UNECE-Reglement Nr. 22 vom 1. Juni 1972 über einheitliche Vorschriften für die Genehmigung der Schutzhelme und ihrer Visiere für Fahrer und Mitfahrer von Motorrädern und Motorfahrrädern; zuletzt geändert durch Änderungsserie 06 Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.21 Rev.5 Änd.2). |
+| UNECE-Reglement Nr. 23[^916] | UNECE-Reglement Nr. 23 vom 1. Dezember 1971 über einheitliche Vorschriften für die Genehmigung der Rückfahrscheinwerfer und der Manövrierlampen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.22 Rev.5). |
+| UNECE-Reglement Nr. 24[^917] | UNECE-Reglement Nr. 24 vom 1. Dezember 1971 über einheitliche Vorschriften für:I die Genehmigung der Motoren mit Kompressionszündung (Dieselmotoren) hinsichtlich der Emission sichtbarer luftverunreinigender Stoffe;II die Genehmigung der Motorfahrzeuge hinsichtlich des Einbaus eines Motors mit Kompressionszündung (Dieselmotor) eines genehmigten Typs;III die Genehmigung der mit einem Motor mit Kompressionszündung (Dieselmotor) ausgerüsteten Motorfahrzeuge hinsichtlich der Emission sichtbarer luftverunreinigender Stoffe aus dem Motor;IV die Messung der Leistung von Motoren mit Kompressionszündung (Dieselmotoren); zuletzt geändert durch Änderungsserie 03 Ergänzung 9, in Kraft seit 5. Juni 2023 (Add.23 Rev.2 Änd.9). |
+| UNECE-Reglement Nr. 25[^918] | UNECE-Reglement Nr. 25 vom 1. März 1972 über einheitliche Vorschriften für die Genehmigung von in Fahrzeugsitzen einbezogenen und von nicht einbezogenen Kopfstützen; zuletzt geändert durch Änderungsserie 04 Ergänzung 1, in Kraft seit 15. Juni 2015 (Add.24 Rev.1 Änd.3). |
 | UNECE-Reglement Nr. 26 | UNECE-Reglement Nr. 26 vom 1. Juli 1972 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich ihrer vorstehenden Aussenkanten; zuletzt geändert durch Änderungsserie 04, in Kraft seit 25. September 2020 (Add.25 Rev.2). |
-| UNECE-Reglement Nr. 27[^873] | UNECE-Reglement Nr. 27 vom 15. September 1972 über einheitliche Vorschriften für die Genehmigung der Warndreiecke; zuletzt geändert durch Änderungsserie 05, in Kraft seit 15. Oktober 2019 (Add.26 Rev.2 Änd.2). |
-| UNECE-Reglement Nr. 28[^874] | UNECE-Reglement Nr. 28 vom 15. Januar 1973 über einheitliche Vorschriften für die Genehmigung der akustischen Warnvorrichtungen und der Motorfahrzeuge hinsichtlich ihrer akustischen Warnsignale; zuletzt geändert durch Ergänzung 6, in Kraft seit 25. September 2020 (Add.27 Änd.6). |
-| UNECE-Reglement Nr. 29[^875] | UNECE-Reglement Nr. 29 vom 15. Juni 1974 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich des Schutzes der Insassen der Führerkabine von Nutzfahrzeugen; zuletzt geändert durch Änderungsserie 03 Ergänzung 5, in Kraft seit 29. Mai 2020 (Add.28 Rev.2 Änd.5). |
-| UNECE-Reglement Nr. 30[^876] | UNECE-Reglement Nr. 30 vom 1. April 1974 über einheitliche Vorschriften für die Genehmigung der Luftreifen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 02 Ergänzung 24, in Kraft seit 7. Januar 2022 (Add.29 Rev.3 Änd.10). |
-| UNECE-Reglement Nr. 31[^877] | UNECE-Reglement Nr. 31 vom 1. Mai 1975 über einheitliche Vorschriften für die Genehmigung der Sealed-Beam-Scheinwerfer (SB) für Motorfahrzeuge für europäisches asymmetrisches Abblendlicht und/oder Fernlicht; zuletzt geändert durch Änderungsserie 03, in Kraft seit 10. Juni 2014 (Add.30 Rev.3). |
-| UNECE-Reglement Nr. 32[^878] | UNECE-Reglement Nr. 32 vom 1. Juli 1975 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich des Verhaltens des Fahrzeugaufbaus bei einem Auffahrunfall; zuletzt geändert durch Revision 1 Korrigendum 1, in Kraft seit 24. Juni 2009 (Add.31 Rev.1 Korr.2). |
-| UNECE-Reglement Nr. 33[^879] | UNECE-Reglement Nr. 33 vom 1. Juli 1975 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich des Verhaltens des angestossenen Fahrzeugaufbaus bei einem Frontalaufprall; zuletzt geändert durch Revision 1 Korrigendum 1, in Kraft seit 24. Juni 2009 (Add.32 Rev.1 Korr.1). |
-| UNECE-Reglement Nr. 34 | UNECE-Reglement Nr. 34 vom 1. Juli 1975 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der Verhütung von Bränden; zuletzt geändert durch Änderungsserie 03 Ergänzung 2, in Kraft seit 28. Mai 2019 (Add.33 Rev.2 Änd.5). |
+| UNECE-Reglement Nr. 27[^919] | UNECE-Reglement Nr. 27 vom 15. September 1972 über einheitliche Vorschriften für die Genehmigung der Warndreiecke; zuletzt geändert durch Änderungsserie 05, in Kraft seit 15. Oktober 2019 (Add.26 Rev.2 Änd.2). |
+| UNECE-Reglement Nr. 28[^920] | UNECE-Reglement Nr. 28 vom 15. Januar 1973 über einheitliche Vorschriften für die Genehmigung der akustischen Warnvorrichtungen und der Motorfahrzeuge hinsichtlich ihrer akustischen Warnsignale; zuletzt geändert durch Ergänzung 6, in Kraft seit 25. September 2020 (Add.27 Änd.6). |
+| UNECE-Reglement Nr. 29[^921] | UNECE-Reglement Nr. 29 vom 15. Juni 1974 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich des Schutzes der Insassen der Führerkabine von Nutzfahrzeugen; zuletzt geändert durch Änderungsserie 03 Ergänzung 5, in Kraft seit 29. Mai 2020 (Add.28 Rev.2 Änd.5). |
+| UNECE-Reglement Nr. 30[^922] | UNECE-Reglement Nr. 30 vom 1. April 1974 über einheitliche Vorschriften für die Genehmigung der Luftreifen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 02 Ergänzung 25, in Kraft seit 24. September 2023 (Add.29 Rev.3 Änd.11). |
+| UNECE-Reglement Nr. 31[^923] | UNECE-Reglement Nr. 31 vom 1. Mai 1975 über einheitliche Vorschriften für die Genehmigung der Sealed-Beam-Scheinwerfer (SB) für Motorfahrzeuge für europäisches asymmetrisches Abblendlicht und/oder Fernlicht; zuletzt geändert durch Änderungsserie 03, in Kraft seit 10. Juni 2014 (Add.30 Rev.3). |
+| UNECE-Reglement Nr. 32[^924] | UNECE-Reglement Nr. 32 vom 1. Juli 1975 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich des Verhaltens des Fahrzeugaufbaus bei einem Auffahrunfall; zuletzt geändert durch Revision 1 Korrigendum 1, in Kraft seit 24. Juni 2009 (Add.31 Rev.1 Korr.2). |
+| UNECE-Reglement Nr. 33[^925] | UNECE-Reglement Nr. 33 vom 1. Juli 1975 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich des Verhaltens des angestossenen Fahrzeugaufbaus bei einem Frontalaufprall; zuletzt geändert durch Revision 1 Korrigendum 1, in Kraft seit 24. Juni 2009 (Add.32 Rev.1 Korr.1). |
+| UNECE-Reglement Nr. 34 | UNECE-Reglement Nr. 34 vom 1. Juli 1975 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der Verhütung von Bränden; zuletzt geändert durch Änderungsserie 04, in Kraft seit 5. Juni 2023 (Add.33 Rev.4). |
 | UNECE-Reglement Nr. 35 | UNECE-Reglement Nr. 35 vom 10. November 1975 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge hinsichtlich der Anordnung der Pedale; zuletzt geändert durch Änderungsserie 01, in Kraft seit 9. Juni 2021 (Add.34 Rev.2). |
 | UNECE-Reglement Nr. 36 | UNECE-Reglement Nr. 36 vom 1. März 1976 über einheitliche Vorschriften hinsichtlich der Konstruktion von Gesellschaftswagen; zuletzt geändert durch Änderungsserie 03 Ergänzung 12, in Kraft seit 10. November 2007 (Add.35 Rev.3). |
-| UNECE-Reglement Nr. 37[^880] | UNECE-Reglement Nr. 37 vom 1. Februar 1978 über einheitliche Vorschriften für die Genehmigung von Glühlampen zur Verwendung in genehmigten Leuchten von Motorfahrzeugen und ihren Anhängern; zuletzt geändert durch Änderungsserie 03 Ergänzung 48, in Kraft seit 22. Juni 2022 (Add.36 Rev.7 Änd.11). |
-| UNECE-Reglement Nr. 38[^881] | UNECE-Reglement Nr. 38 vom 1. August 1978 über einheitliche Vorschriften für die Genehmigung von Nebelschlussleuchten für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.37 Rev.3 Änd.4). |
+| UNECE-Reglement Nr. 37[^926] | UNECE-Reglement Nr. 37 vom 1. Februar 1978 über einheitliche Vorschriften für die Genehmigung von Glühlampen zur Verwendung in genehmigten Leuchten von Motorfahrzeugen und ihren Anhängern; zuletzt geändert durch Änderungsserie 03 Ergänzung 48, in Kraft seit 22. Juni 2022 (Add.36 Rev.7 Änd.11). |
+| UNECE-Reglement Nr. 38[^927] | UNECE-Reglement Nr. 38 vom 1. August 1978 über einheitliche Vorschriften für die Genehmigung von Nebelschlussleuchten für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.37 Rev.4). |
 | UNECE-Reglement Nr. 39 | UNECE-Reglement Nr. 39 vom 20. November 1978 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der Geschwindigkeitsmessgeräte und ihres Einbaus; zuletzt geändert durch Änderungsserie 01, Ergänzung 2, in Kraft seit 8. Oktober 2022 (Add.38 Rev.2 Änd.2). |
 | UNECE-Reglement Nr. 41 | UNECE-Reglement Nr. 41 vom 1. Juni 1980 über einheitliche Vorschriften für die Genehmigung von Motorrädern hinsichtlich ihrer Geräuschentwicklung; zuletzt geändert durch Änderungsserie 05 Ergänzung 1, in Kraft seit 7. Januar 2022 (Add.40 Rev.3 Änd.1). |
 | UNECE-Reglement Nr. 42 | UNECE-Reglement Nr. 42 vom 1. Juni 1980 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich ihrer vorderen und hinteren Schutzeinrichtungen (Stossstangen usw.); zuletzt geändert durch Ergänzung 2, in Kraft seit 3. Januar 2021 (Add.41 Änd.2). |
-| UNECE-Reglement Nr. 43 | UNECE-Reglement Nr. 43 vom 15. Februar 1981 über einheitliche Vorschriften für die Genehmigung der Sicherheitsverglasungswerkstoffe und ihres Einbaus in Fahrzeuge; zuletzt geändert durch Änderungsserie 01 Ergänzung 9, in Kraft seit 29. Mai 2020 (Add.42 Rev.4 Änd.5). |
-| UNECE-Reglement Nr. 44[^882] | UNECE-Reglement Nr. 44 vom 1. Februar 1981 über einheitliche Vorschriften für die Genehmigung von Rückhaltesystemen für Kinder in Motorfahrzeugen; zuletzt geändert durch Änderungsserie 04 Ergänzung 18, in Kraft seit 9. Juni 2021 (Add.43 Rev.3 Änd.11). |
+| UNECE-Reglement Nr. 43 | UNECE-Reglement Nr. 43 vom 15. Februar 1981 über einheitliche Vorschriften für die Genehmigung der Sicherheitsverglasungswerkstoffe und ihres Einbaus in Fahrzeuge; zuletzt geändert durch Änderungsserie 01 Ergänzung 10, in Kraft seit 5. Juni 2023 (Add.42 Rev.4 Änd.6). |
+| UNECE-Reglement Nr. 44[^928] | UNECE-Reglement Nr. 44 vom 1. Februar 1981 über einheitliche Vorschriften für die Genehmigung von Rückhaltesystemen für Kinder in Motorfahrzeugen; zuletzt geändert durch Änderungsserie 04 Ergänzung 18, in Kraft seit 9. Juni 2021 (Add.43 Rev.3 Änd.11). |
 | UNECE-Reglement Nr. 45 | UNECE-Reglement Nr. 45 vom 1. Juli 1981 über einheitliche Vorschriften für die Genehmigung von Scheinwerfer-Reinigungsanlagen und der Motorfahrzeuge mit Scheinwerfer-Reinigungsanlagen; zuletzt geändert durch Änderungsserie 01 Ergänzung 12, in Kraft seit 22. Juni 2022 (Add.44 Rev.2 Änd.6). |
 | UNECE-Reglement Nr. 46 | UNECE-Reglement Nr. 46 vom 1. September 1981 über einheitliche Vorschriften für die Genehmigung von Einrichtungen für indirekte Sicht und der Motorfahrzeuge hinsichtlich der Anbringung von Einrichtungen für indirekte Sicht; zuletzt geändert durch Änderungsserie 05, in Kraft seit 8. Oktober 2022 (Add.45 Rev.7). |
-| UNECE-Reglement Nr. 48 | UNECE-Reglement Nr. 48 vom 1. Januar 1982 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich des Anbaus der Beleuchtungs- und Lichtsignaleinrichtungen; zuletzt geändert durch Änderungsserie 08 Ergänzung 1, in Kraft seit 4. Januar 2023 (Add.47 Rev.14 Änd.1). |
-| UNECE-Reglement Nr. 49[^883] | UNECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche Vorschriften der zu ergreifenden Massnahmen zur Reduktion der gasförmigen Schadstoffemissionen sowie der Partikelemissionen von Selbstzündungsmotoren zum Antrieb von Fahrzeugen sowie zur Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum Antrieb von Fahrzeugen, die mit Erdgas oder mit Flüssiggas betrieben werden; zuletzt geändert durch Änderungsserie 07 Ergänzung 1, in Kraft seit 4. Januar 2023 (Add.48 Rev.8 Änd.1). |
-| UNECE-Reglement Nr. 50[^884] | UNECE-Reglement Nr. 50 vom 1. Juni 1982 über einheitliche Vorschriften für die Genehmigung der Standleuchten, Schlussleuchten, Bremsleuchten, Richtungsblinker und Beleuchtungseinrichtungen für das hintere Kontrollschild für Fahrzeuge der Klasse L; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.49 Rev.3 Änd.5). |
-| UNECE-Reglement Nr. 51[^885] | UNECE-Reglement Nr. 51 vom 15. Juli 1982 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen mit mindestens vier Rädern hinsichtlich ihrer Geräuschentwicklung; zuletzt geändert durch Änderungsserie 03 Ergänzung 7, in Kraft seit 4. Januar 2023 (Add.50 Rev.3 Änd.7). |
+| UNECE-Reglement Nr. 48 | UNECE-Reglement Nr. 48 vom 1. Januar 1982 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich des Anbaus der Beleuchtungs- und Lichtsignaleinrichtungen; zuletzt geändert durch Änderungsserie 08 Ergänzung 3, in Kraft seit 24. September 2023 (Add.47 Rev.14 Änd.3). |
+| UNECE-Reglement Nr. 49[^929] | UNECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche Vorschriften der zu ergreifenden Massnahmen zur Reduktion der gasförmigen Schadstoffemissionen sowie der Partikelemissionen von Selbstzündungsmotoren zum Antrieb von Fahrzeugen sowie zur Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum Antrieb von Fahrzeugen, die mit Erdgas oder mit Flüssiggas betrieben werden; zuletzt geändert durch Änderungsserie 07 Ergänzung 1, in Kraft seit 4. Januar 2023 (Add.48 Rev.8 Änd.1). |
+| UNECE-Reglement Nr. 50[^930] | UNECE-Reglement Nr. 50 vom 1. Juni 1982 über einheitliche Vorschriften für die Genehmigung der Standleuchten, Schlussleuchten, Bremsleuchten, Richtungsblinker und Beleuchtungseinrichtungen für das hintere Kontrollschild für Fahrzeuge der Klasse L; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.49 Rev.3 Änd.5). |
+| UNECE-Reglement Nr. 51[^931] | UNECE-Reglement Nr. 51 vom 15. Juli 1982 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen mit mindestens vier Rädern hinsichtlich ihrer Geräuschentwicklung; zuletzt geändert durch Änderungsserie 03 Ergänzung 8, in Kraft seit 24. September 2023 (Add.50 Rev.3 Änd.8). |
 | UNECE-Reglement Nr. 52 | UNECE-Reglement Nr. 52 vom 1. November 1982 hinsichtlich der konstruktiven Merkmale von Kleinbussen und Gesellschaftswagen (M<sub>2</sub>, M<sub>3</sub>) mit geringer Sitzplatzzahl (max. 23 inkl. Führer); zuletzt geändert durch Änderungsserie 01 Ergänzung 9, in Kraft seit 10. November 2007 (Add.51 Rev.3). |
-| UNECE-Reglement Nr. 53 | UNECE-Reglement Nr. 53 vom 1. Februar 1983 über einheitliche Vorschriften für die Genehmigung von L<sub>3</sub>-Fahrzeugen (Motorrädern) hinsichtlich des Anbaus der Beleuchtungs- und Lichtsignaleinrichtungen; zuletzt geändert durch Änderungsserie 03 Ergänzung 3, in Kraft seit 4. Januar 2023 (Add.52 Rev.5 Änd.3). |
-| UNECE-Reglement Nr. 54[^886] | UNECE-Reglement Nr. 54 vom 1. März 1983 über einheitliche Vorschriften für die Genehmigung der Luftreifen für Nutzfahrzeuge und ihre Anhänger; zuletzt geändert durch Ergänzung 25, in Kraft seit 4. Januar 2023 (Add.53 Rev.3 Änd.7). |
-| UNECE-Reglement Nr. 55[^887] | UNECE-Reglement Nr. 55 vom 1. März 1983 über einheitliche Vorschriften für die Genehmigung von mechanischen Verbindungseinrichtungen für Fahrzeugkombinationen; zuletzt geändert durch Änderungsserie 02 Ergänzung 2, in Kraft seit 22. Juni 2022 (Add.54 Rev.3 Änd.2). |
-| UNECE-Reglement Nr. 56[^888] | UNECE-Reglement Nr. 56 vom 15. Juni 1983 über einheitliche Vorschriften für die Genehmigung der Scheinwerfer für Motorfahrräder und ihnen gleichgestellte Fahrzeuge; zuletzt geändert durch Änderungsserie 01, in Kraft seit 12. September 2001 (Add.55 Rev.1 Änd.2). |
-| UNECE-Reglement Nr. 57[^889] | UNECE-Reglement Nr. 57 vom 15. Juni 1983 über einheitliche Vorschriften für die Genehmigung der Scheinwerfer für Motorräder und ihnen gleichgestellte Fahrzeuge; zuletzt geändert durch Änderungsserie 02, in Kraft seit 12. September 2001 (Add.56 Rev.1 Änd.2). |
-| UNECE-Reglement Nr. 58[^890] | UNECE-Reglement Nr. 58 vom 1. Juli 1983 über einheitliche Vorschriften für die Genehmigung von:I Einrichtungen für den hinteren Unterfahrschutz;II Fahrzeugen hinsichtlich der Anbringung von Einrichtungen eines genehmigten Typs für den hinteren Unterfahrschutz;III Fahrzeugen hinsichtlich ihres hinteren Unterfahrschutzes; zuletzt geändert durch Änderungsserie 03 Ergänzung 3, in Kraft seit 22. Juni 2022 (Add.57 Rev.3 Änd.3). |
+| UNECE-Reglement Nr. 53 | UNECE-Reglement Nr. 53 vom 1. Februar 1983 über einheitliche Vorschriften für die Genehmigung von L<sub>3</sub>-Fahrzeugen (Motorrädern) hinsichtlich des Anbaus der Beleuchtungs- und Lichtsignaleinrichtungen; zuletzt geändert durch Änderungsserie 03 Ergänzung 4, in Kraft seit 24. September 2023 (Add.52 Rev.5 Änd.4). |
+| UNECE-Reglement Nr. 54[^932] | UNECE-Reglement Nr. 54 vom 1. März 1983 über einheitliche Vorschriften für die Genehmigung der Luftreifen für Nutzfahrzeuge und ihre Anhänger; zuletzt geändert durch Ergänzung 25, in Kraft seit 4. Januar 2023 (Add.53 Rev.3 Änd.7). |
+| UNECE-Reglement Nr. 55[^933] | UNECE-Reglement Nr. 55 vom 1. März 1983 über einheitliche Vorschriften für die Genehmigung von mechanischen Verbindungseinrichtungen für Fahrzeugkombinationen; zuletzt geändert durch Änderungsserie 02 Ergänzung 2, in Kraft seit 22. Juni 2022 (Add.54 Rev.3 Änd.2). |
+| UNECE-Reglement Nr. 56[^934] | UNECE-Reglement Nr. 56 vom 15. Juni 1983 über einheitliche Vorschriften für die Genehmigung der Scheinwerfer für Motorfahrräder und ihnen gleichgestellte Fahrzeuge; zuletzt geändert durch Änderungsserie 01, in Kraft seit 12. September 2001 (Add.55 Rev.1 Änd.2). |
+| UNECE-Reglement Nr. 57[^935] | UNECE-Reglement Nr. 57 vom 15. Juni 1983 über einheitliche Vorschriften für die Genehmigung der Scheinwerfer für Motorräder und ihnen gleichgestellte Fahrzeuge; zuletzt geändert durch Änderungsserie 02, in Kraft seit 12. September 2001 (Add.56 Rev.1 Änd.2). |
+| UNECE-Reglement Nr. 58[^936] | UNECE-Reglement Nr. 58 vom 1. Juli 1983 über einheitliche Vorschriften für die Genehmigung von:I Einrichtungen für den hinteren Unterfahrschutz;II Fahrzeugen hinsichtlich der Anbringung von Einrichtungen eines genehmigten Typs für den hinteren Unterfahrschutz;III Fahrzeugen hinsichtlich ihres hinteren Unterfahrschutzes; zuletzt geändert durch Änderungsserie 03 Ergänzung 3, in Kraft seit 22. Juni 2022 (Add.57 Rev.3 Änd.3). |
 | UNECE-Reglement Nr. 59 | UNECE-Reglement Nr. 59 vom 1. Oktober 1983 über einheitliche Vorschriften für die Genehmigung von Austauschschalldämpfern für Fahrzeuge der Klassen M1 und N1; zuletzt geändert durch Änderungsserie 03, in Kraft seit 25. September 2020 (Add.58 Rev.3). |
 | UNECE-Reglement Nr. 60 | UNECE-Reglement Nr. 60 vom 1. Juli 1984 über einheitliche Vorschriften für die Genehmigung von zweirädrigen Motorfahrrädern und Motorrädern hinsichtlich der vom Fahrzeugführer zu betätigenden Bedienungsteile sowie der Kennzeichnung von Bedienungsteilen, Kontrollleuchten und Anzeigern; zuletzt geändert durch Ergänzung 5, in Kraft seit 9. Februar 2017 (Add.59 Rev.1 Änd. 1). |
 | UNECE-Reglement Nr. 61 | UNECE-Reglement Nr. 61 vom 15. Juli 1984 für die Genehmigung der Nutzfahrzeuge hinsichtlich der aussen vorstehenden Teile vor der Rückwand der Führerkabine; zuletzt geändert durch Ergänzung 3, in Kraft seit 18. Juni 2016 (Add.60 Änd.3). |
 | UNECE-Reglement Nr. 62 | UNECE-Reglement Nr. 62 vom 1. September 1984 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen mit Lenkstange hinsichtlich ihrer Sicherung gegen unbefugte Benützung; zuletzt geändert durch Änderungsserie 01, in Kraft seit 25. September 2020 (Add.61 Rev.1). |
 | UNECE-Reglement Nr. 63 | UNECE-Reglement Nr. 63 vom 15. August 1985 über einheitliche Vorschriften für die Genehmigung von zweirädrigen Motorfahrrädern und Kleinmotorrädern hinsichtlich ihrer Geräuschentwicklung; geändert durch Änderungsserie 02 Ergänzung 5, in Kraft seit 8. Oktober 2022 (Add. 62 Rev.1 Änd. 5). |
 | UNECE-Reglement Nr. 64 | UNECE-Reglement Nr. 64 vom 1. Oktober 1985 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen, die mit Noträdern/-reifen ausgerüstet sind; zuletzt geändert durch Änderungsserie 03 Ergänzung 1, in Kraft seit 11. Januar 2020 (Add.63 Rev.2 Änd.1). |
-| UNECE-Reglement Nr. 65[^891] | UNECE-Reglement Nr. 65 vom 15. Juni 1986 über einheitliche Vorschriften für die Genehmigung von besonderen Warnlichtern für Motorfahrzeuge; zuletzt geändert durch Ergänzung 11, in Kraft seit 30. September 2021 (Add.64 Rev.2 Änd.4). |
-| UNECE-Reglement Nr. 66[^892] | UNECE-Reglement Nr. 66 vom 1. Dezember 1986 über einheitliche Vorschriften für die Genehmigung von Gesellschaftswagen hinsichtlich der Festigkeit ihres Aufbaus; zuletzt geändert durch Änderungsserie 02, in Kraft seit 19. August 2010 (Add.65 Rev.1 Änd.2). |
-| UNECE-Reglement Nr. 67 | UNECE-Reglement Nr. 67 vom 1. Juni 1987 über einheitliche Vorschriften für die:I Genehmigung der speziellen Ausrüstung in Motorfahrzeugen der Klassen M und N, in deren Antriebssystem verflüssigte Gase verwendet werden;II Genehmigung von Fahrzeugen der Klassen M und N, die mit der speziellen Ausrüstung für die Verwendung von verflüssigten Gasen in einem Antriebssystem ausgestattet sind, in Bezug auf den Einbau dieser Ausrüstung; geändert durch Änderungsserie 01, in Kraft seit 13. November 1999 (Add.66 Rev.1), einschliesslich sämtlicher folgender Änderungen bis:– Änderungsserie 04, in Kraft seit 22. Juni 2022 (Add.66 Rev.6 Änd.2). |
-| UNECE-Reglement Nr. 69[^893] | UNECE-Reglement Nr. 69 vom 15. Mai 1987 über einheitliche Vorschriften für die Genehmigung von Tafeln zur hinteren Kennzeichnung bauartbedingt langsam fahrender Motorfahrzeuge und ihrer Anhänger; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.68 Rev.1 Änd.3). |
-| UNECE-Reglement Nr. 70[^894] | UNECE-Reglement Nr. 70 vom 15. Mai 1987 über einheitliche Vorschriften für die Genehmigung von Tafeln zur hinteren Kennzeichnung schwerer und langer Fahrzeuge; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.69 Rev.1 Änd.5). |
+| UNECE-Reglement Nr. 65[^937] | UNECE-Reglement Nr. 65 vom 15. Juni 1986 über einheitliche Vorschriften für die Genehmigung von besonderen Warnlichtern für Motorfahrzeuge; zuletzt geändert durch Ergänzung 12, in Kraft seit 24. September 2023 (Add.64 Rev.2 Änd.5). |
+| UNECE-Reglement Nr. 66[^938] | UNECE-Reglement Nr. 66 vom 1. Dezember 1986 über einheitliche Vorschriften für die Genehmigung von Gesellschaftswagen hinsichtlich der Festigkeit ihres Aufbaus; zuletzt geändert durch Änderungsserie 02, in Kraft seit 19. August 2010 (Add.65 Rev.1 Änd.2). |
+| UNECE-Reglement Nr. 67 | UNECE-Reglement Nr. 67 vom 1. Juni 1987 über einheitliche Vorschriften für die:I Genehmigung der speziellen Ausrüstung in Motorfahrzeugen der Klassen M und N, in deren Antriebssystem verflüssigte Gase verwendet werden;II Genehmigung von Fahrzeugen der Klassen M und N, die mit der speziellen Ausrüstung für die Verwendung von verflüssigten Gasen in einem Antriebssystem ausgestattet sind, in Bezug auf den Einbau dieser Ausrüstung; geändert durch Änderungsserie 01, in Kraft seit 13. November 1999 (Add.66 Rev.1), einschliesslich sämtlicher folgender Änderungen bis:– Änderungsserie 04 Ergänzung 2, in Kraft seit 24. September 2023 (Add.66 Rev.7 Änd.2). |
+| UNECE-Reglement Nr. 69[^939] | UNECE-Reglement Nr. 69 vom 15. Mai 1987 über einheitliche Vorschriften für die Genehmigung von Tafeln zur hinteren Kennzeichnung bauartbedingt langsam fahrender Motorfahrzeuge und ihrer Anhänger; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.68 Rev.1 Änd.3). |
+| UNECE-Reglement Nr. 70[^940] | UNECE-Reglement Nr. 70 vom 15. Mai 1987 über einheitliche Vorschriften für die Genehmigung von Tafeln zur hinteren Kennzeichnung schwerer und langer Fahrzeuge; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.69 Rev.1 Änd.5). |
 | UNECE-Reglement Nr. 71 | UNECE-Reglement Nr. 71 vom 1. August 1987 über einheitliche Vorschriften für die Genehmigung von landwirtschaftlichen Traktoren hinsichtlich des Sichtfeldes für den Fahrzeugführer (Add.70). |
-| UNECE-Reglement Nr. 72[^895] | UNECE-Reglement Nr. 72 vom 15. Februar 1988 über einheitliche Vorschriften für die Genehmigung von Scheinwerfern mit Halogenlampen (HS1-Glühlampen) für asymmetrisches Abblendlicht und Fernlicht für Motorräder; zuletzt geändert durch Änderungsserie 01, in Kraft seit 12. September 2001 (Add.71 Änd.3). |
-| UNECE-Reglement Nr. 73[^896] | UNECE-Reglement Nr. 73 vom 1. Januar 1988 über einheitliche Vorschriften für die Genehmigung von schweren Motorwagen, Anhängern und Sattelanhängern hinsichtlich ihres Seitenschutzes (seitliche Schutzvorrichtung); zuletzt geändert durch Änderungsserie 01 Ergänzung 2, in Kraft seit 15. Oktober 2019 (Add.72 Rev.1 Änd.2). |
+| UNECE-Reglement Nr. 72[^941] | UNECE-Reglement Nr. 72 vom 15. Februar 1988 über einheitliche Vorschriften für die Genehmigung von Scheinwerfern mit Halogenlampen (HS1-Glühlampen) für asymmetrisches Abblendlicht und Fernlicht für Motorräder; zuletzt geändert durch Änderungsserie 01, in Kraft seit 12. September 2001 (Add.71 Änd.3). |
+| UNECE-Reglement Nr. 73[^942] | UNECE-Reglement Nr. 73 vom 1. Januar 1988 über einheitliche Vorschriften für die Genehmigung von schweren Motorwagen, Anhängern und Sattelanhängern hinsichtlich ihres Seitenschutzes (seitliche Schutzvorrichtung); zuletzt geändert durch Änderungsserie 01 Ergänzung 2, in Kraft seit 15. Oktober 2019 (Add.72 Rev.1 Änd.2). |
 | UNECE-Reglement Nr. 74 | UNECE-Reglement Nr. 74 vom 15. Juni 1988 über einheitliche Vorschriften für die Genehmigung von Motorfahrrädern hinsichtlich des Anbaus von Beleuchtungs- und Lichtsignaleinrichtungen; zuletzt geändert durch Änderungsserie 02 Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.73 Rev.3 Änd.2). |
 | UNECE-Reglement Nr. 75 | UNECE-Reglement Nr. 75 vom 1. April 1988 über einheitliche Vorschriften für die Genehmigung von Luftreifen für Motorräder; zuletzt geändert durch Ergänzung 19, in Kraft seit 30. September 2021 (Add.74 Rev.2 Änd.6). |
-| UNECE-Reglement Nr. 76[^897] | UNECE-Reglement Nr. 76 vom 1. Juli 1988 über einheitliche Vorschriften für die Genehmigung von Scheinwerfern für Abblendlicht und Fernlicht von Motorfahrrädern; zuletzt geändert durch Änderungsserie 01, in Kraft seit 12. September 2001 (Add.75 Änd.1). |
-| UNECE-Reglement Nr. 77[^898] | UNECE-Reglement Nr. 77 vom 30. September 1988 über einheitliche Vorschriften für die Genehmigung von Parkleuchten für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.76 Rev.4). |
-| UNECE-Reglement Nr. 78 | UNECE-Reglement Nr. 78 vom 15. Oktober 1988 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klasse L hinsichtlich der Bremsen; zuletzt geändert durch Änderungsserie 05 Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.77 Rev.3 Änd.1). |
-| UNECE-Reglement Nr. 79[^899] | UNECE-Reglement Nr. 79 vom 1. Dezember 1988 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich ihrer Lenkanlage; zuletzt geändert durch Änderungsserie 04 Ergänzung 3, in Kraft seit 4. Januar 2023 (Add.78 Rev.5 Änd.3). |
-| UNECE-Reglement Nr. 80[^900] | UNECE-Reglement Nr. 80 vom 23. Februar 1989 über einheitliche Vorschriften für die Genehmigung der Sitze von Gesellschaftswagen sowie dieser Fahrzeuge hinsichtlich der Widerstandsfähigkeit der Sitze und ihrer Verankerungen; zuletzt geändert durch Änderungsserie 04, in Kraft seit 29. Mai 2020 (Add.79 Rev.3). |
+| UNECE-Reglement Nr. 76[^943] | UNECE-Reglement Nr. 76 vom 1. Juli 1988 über einheitliche Vorschriften für die Genehmigung von Scheinwerfern für Abblendlicht und Fernlicht von Motorfahrrädern; zuletzt geändert durch Änderungsserie 01, in Kraft seit 12. September 2001 (Add.75 Änd.1). |
+| UNECE-Reglement Nr. 77[^944] | UNECE-Reglement Nr. 77 vom 30. September 1988 über einheitliche Vorschriften für die Genehmigung von Parkleuchten für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.76 Rev.4). |
+| UNECE-Reglement Nr. 78 | UNECE-Reglement Nr. 78 vom 15. Oktober 1988 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klasse L hinsichtlich der Bremsen; zuletzt geändert durch Änderungsserie 05 Ergänzung 2, in Kraft seit 24. September 2023 (Add.77 Rev.3 Änd.2). |
+| UNECE-Reglement Nr. 79[^945] | UNECE-Reglement Nr. 79 vom 1. Dezember 1988 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich ihrer Lenkanlage; zuletzt geändert durch Änderungsserie 04 Ergänzung 3, in Kraft seit 4. Januar 2023 (Add.78 Rev.5 Änd.3). |
+| UNECE-Reglement Nr. 80[^946] | UNECE-Reglement Nr. 80 vom 23. Februar 1989 über einheitliche Vorschriften für die Genehmigung der Sitze von Gesellschaftswagen sowie dieser Fahrzeuge hinsichtlich der Widerstandsfähigkeit der Sitze und ihrer Verankerungen; zuletzt geändert durch Änderungsserie 04, in Kraft seit 29. Mai 2020 (Add.79 Rev.3). |
 | UNECE-Reglement Nr. 81 | UNECE-Reglement Nr. 81 vom 1. März 1989 über einheitliche Vorschriften für die Genehmigung von Rückspiegeln für zweirädrige Motorfahrzeuge mit oder ohne Seitenwagen und hinsichtlich der Anbringung der Rückspiegel an der Lenkstange; zuletzt geändert durch Ergänzung 2, in Kraft seit 18. Juni 2007 (Add.80 Änd.2). |
-| UNECE-Reglement Nr. 82[^901] | UNECE-Reglement Nr. 82 vom 17. März 1989 über einheitliche Vorschriften für die Genehmigung von Scheinwerfern mit Halogenlampen (HS2-Glühlampen) für Motorfahrräder und ihnen gleichgestellte Fahrzeuge; geändert durch Änderungsserie 01, in Kraft seit 12. September 2001 (Add.81 Änd.1). |
-| UNECE-Reglement Nr. 83[^902] | UNECE-Reglement Nr. 83 vom 5. November 1989 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der Emission gasförmiger Schadstoffe aus dem Motor entsprechend den Treibstofferfordernissen des Motors; zuletzt geändert durch Änderungsserie 07 Ergänzung 14, in Kraft seit 22. Juni 2022 (Add.82 Rev.5 Änd.14). |
-| UNECE-Reglement Nr. 84[^903] | UNECE-Reglement Nr. 84 vom 15. Juli 1990 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen, die mit einem Verbrennungsmotor ausgerüstet sind, hinsichtlich des Treibstoffverbrauchs (Add.83). |
-| UNECE-Reglement Nr. 85[^904] | UNECE-Reglement Nr. 85 vom 15. September 1990 über einheitliche Vorschriften für die Genehmigung von Verbrennungsmotoren oder elektrischen Antriebssystemen für den Antrieb von Motorfahrzeugen der Klassen M und N hinsichtlich der Messung der Nutzleistung und der höchsten Dreissig-Minuten-Leistung elektrischer Antriebssysteme; zuletzt geändert durch Ergänzung 11, in Kraft seit 4. Januar 2023 (Add.84 Rev.1 Änd.5). |
+| UNECE-Reglement Nr. 82[^947] | UNECE-Reglement Nr. 82 vom 17. März 1989 über einheitliche Vorschriften für die Genehmigung von Scheinwerfern mit Halogenlampen (HS2-Glühlampen) für Motorfahrräder und ihnen gleichgestellte Fahrzeuge; geändert durch Änderungsserie 01, in Kraft seit 12. September 2001 (Add.81 Änd.1). |
+| UNECE-Reglement Nr. 83[^948] | UNECE-Reglement Nr. 83 vom 5. November 1989 über einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der Emission gasförmiger Schadstoffe aus dem Motor entsprechend den Treibstofferfordernissen des Motors; zuletzt geändert durch Änderungsserie 07 Ergänzung 15, in Kraft seit 5. Juni 2023 (Add.82 Rev.5 Änd.15). |
+| UNECE-Reglement Nr. 84[^949] | UNECE-Reglement Nr. 84 vom 15. Juli 1990 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen, die mit einem Verbrennungsmotor ausgerüstet sind, hinsichtlich des Treibstoffverbrauchs (Add.83). |
+| UNECE-Reglement Nr. 85[^950] | UNECE-Reglement Nr. 85 vom 15. September 1990 über einheitliche Vorschriften für die Genehmigung von Verbrennungsmotoren oder elektrischen Antriebssystemen für den Antrieb von Motorfahrzeugen der Klassen M und N hinsichtlich der Messung der Nutzleistung und der höchsten Dreissig-Minuten-Leistung elektrischer Antriebssysteme; zuletzt geändert durch Ergänzung 11, in Kraft seit 4. Januar 2023 (Add.84 Rev.1 Änd.5). |
 | UNECE-Reglement Nr. 86 | UNECE-Reglement Nr. 86 vom 1. August 1990 über einheitliche Vorschriften für die Genehmigung von land- und forstwirtschaftlichen Fahrzeugen hinsichtlich des Anbaus der Beleuchtungs- und Lichtsignaleinrichtungen; zuletzt geändert durch Änderungsserie 02 Ergänzung 1, in Kraft seit 4. Januar 2023 (Add.85 Rev.4 Änd.1). |
-| UNECE-Reglement Nr. 87[^905] | UNECE-Reglement Nr. 87 vom 1. November 1990 über einheitliche Vorschriften für die Genehmigung von Tagfahrleuchten für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.86 Rev.3 Änd.5). |
-| UNECE-Reglement Nr. 88[^906] | UNECE-Reglement Nr. 88 vom 10. April 1991 über einheitliche Vorschriften für die Genehmigung von retroreflektierenden Reifen für Zweiradfahrzeuge; zuletzt geändert durch Ergänzung 1, in Kraft seit 18. Juni 2007 (Add.87 Änd.1). |
+| UNECE-Reglement Nr. 87[^951] | UNECE-Reglement Nr. 87 vom 1. November 1990 über einheitliche Vorschriften für die Genehmigung von Tagfahrleuchten für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.86 Rev.3 Änd.5). |
+| UNECE-Reglement Nr. 88[^952] | UNECE-Reglement Nr. 88 vom 10. April 1991 über einheitliche Vorschriften für die Genehmigung von retroreflektierenden Reifen für Zweiradfahrzeuge; zuletzt geändert durch Ergänzung 1, in Kraft seit 18. Juni 2007 (Add.87 Änd.1). |
 | UNECE-Reglement Nr. 89 | UNECE-Reglement Nr. 89 vom 1. Oktober 1992 über einheitliche Vorschriften für die Genehmigung von:I Fahrzeugen hinsichtlich der Begrenzung ihrer Höchstgeschwindigkeit;II Fahrzeugen hinsichtlich des Einbaus einer Geschwindigkeits-Begrenzungsanlage (SLD) eines genehmigten Typs;III Geschwindigkeits-Begrenzungseinrichtungen (SLD); zuletzt geändert durch Ergänzung 3, in Kraft seit 29. Dezember 2018 (Add.88 Änd.3). |
-| UNECE-Reglement Nr. 90 | UNECE-Reglement Nr. 90 vom 1. November 1992 über einheitliche Vorschriften für die Genehmigung von Ersatz-Bremsbelag-Einheiten, Ersatz-Trommelbremsbelägen sowie Ersatz-Bremsscheiben und Ersatz-Bremstrommeln für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 02 Ergänzung 9, in Kraft seit 4. Januar 2023 (Add.89 Rev.3 Änd.9). |
-| UNECE-Reglement Nr. 91[^907] | UNECE-Reglement Nr. 91 vom 15. Oktober 1993 über einheitliche Vorschriften für die Genehmigung von Seitenmarkierungsleuchten für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.90 Rev.3 Änd.3). |
+| UNECE-Reglement Nr. 90 | UNECE-Reglement Nr. 90 vom 1. November 1992 über einheitliche Vorschriften für die Genehmigung von Ersatz-Bremsbelag-Einheiten, Ersatz-Trommelbremsbelägen sowie Ersatz-Bremsscheiben und Ersatz-Bremstrommeln für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 02 Ergänzung 10, in Kraft seit 5. Juni 2023 (Add.89 Rev.3 Änd.10). |
+| UNECE-Reglement Nr. 91[^953] | UNECE-Reglement Nr. 91 vom 15. Oktober 1993 über einheitliche Vorschriften für die Genehmigung von Seitenmarkierungsleuchten für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.90 Rev.3 Änd.3). |
 | UNECE-Reglement Nr. 92 | UNECE-Reglement Nr. 92 vom 1. November 1993 über einheitliche Vorschriften für die Genehmigung von nichtoriginalen Austauschschalldämpferanlagen für Motorräder, Motorfahrräder und Dreiradfahrzeuge; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.91 Rev.2). |
 | UNECE-Reglement Nr. 93 | UNECE-Reglement Nr. 93 vom 27. Februar 1994 über einheitliche Vorschriften für die Genehmigung von:I Einrichtungen für den vorderen Unterfahrschutz (FUPDs);II Fahrzeugen hinsichtlich des Anbaus einer Einrichtung eines genehmigten Typs für den vorderen Unterfahrschutz;III Fahrzeugen hinsichtlich ihres vorderen Unterfahrschutzes (FUP); geändert durch Ergänzung 1, in Kraft seit 9. Juni 2021 (Add.92 Änd.1). |
 | UNECE-Reglement Nr. 94 | UNECE-Reglement Nr. 94 vom 1. Oktober 1995 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge (M<sub>1</sub>< 2,5 t) hinsichtlich des Schutzes der Insassen bei einem Frontalaufprall; zuletzt geändert durch Änderungsserie 04 Ergänzung 1, in Kraft seit 22. Juni 2022 (Add.93 Rev.4 Änd.1). |
 | UNECE-Reglement Nr. 95 | UNECE-Reglement Nr. 95 vom 6. Juli 1995 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge (M<sub>1</sub> und N<sub>1</sub>) hinsichtlich des Schutzes der Insassen bei einem Seitenaufprall; zuletzt geändert durch Änderungsserie 05 Ergänzung 2, in Kraft seit 22. Juni 2022 (Add.94 Rev.4 Änd.2). |
-| UNECE-Reglement Nr. 96 | UNECE-Reglement Nr. 96 vom 15. Dezember 1995 über einheitliche Vorschriften für die Genehmigung der Motoren für land- und forstwirtschaftliche Traktoren und mobile Maschinen, die nicht für den Strassenverkehr bestimmt sind, hinsichtlich der Emissionen von Schadstoffen aus dem Motor; zuletzt geändert durch Änderungsserie 05, in Kraft seit 29. Mai 2018 (Add.95 Rev.3 Änd.2). |
+| UNECE-Reglement Nr. 96 | UNECE-Reglement Nr. 96 vom 15. Dezember 1995 über einheitliche Vorschriften für die Genehmigung der Motoren für land- und forstwirtschaftliche Traktoren und mobile Maschinen, die nicht für den Strassenverkehr bestimmt sind, hinsichtlich der Emissionen von Schadstoffen aus dem Motor; zuletzt geändert durch Änderungsserie 05, in Kraft seit 29. Mai 2018 (Add.95 Rev.4). |
 | UNECE-Reglement Nr. 97 | UNECE-Reglement Nr. 97 vom 1. Januar 1996 über einheitliche Vorschriften für die Genehmigung von Fahrzeugalarmsystemen (FAS) und Motorfahrzeugen hinsichtlich ihrer Alarmsysteme (AS); zuletzt geändert durch Änderungsserie 01 Ergänzung 9, in Kraft seit 30. September 2021 (Add.96 Rev.1 Änd.5). |
-| UNECE-Reglement Nr. 98[^908] | UNECE-Reglement Nr. 98 vom 15. April 1996 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeug-Scheinwerfer mit Gasentladungs-Lichtquellen; zuletzt geändert durch Änderungsserie 02 Ergänzung 2, in Kraft seit 30. September 2021 (Add.97 Rev.4). |
-| UNECE-Reglement Nr. 99[^909] | UNECE-Reglement Nr. 99 vom 15. April 1996 über einheitliche Vorschriften für die Genehmigung von Gasentladungs-Lichtquellen für genehmigte Gasentladungs-Leuchteinheiten von Motorfahrzeugen; zuletzt geändert durch Ergänzung 14, in Kraft seit 28. Mai 2019 (Add.98 Rev.3 Änd.5). |
-| UNECE-Reglement Nr. 100[^910] | UNECE-Reglement Nr. 100 vom 23. August 1996 über einheitliche Vorschriften für die Genehmigung der batteriebetriebenen Elektrofahrzeuge hinsichtlich der besonderen Anforderungen an die Bauweise und die Betriebssicherheit; zuletzt geändert durch Änderungsserie 03 Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.99 Rev.3 Änd.2). |
-| UNECE-Reglement Nr. 101[^911] | UNECE-Reglement Nr. 101 vom 1. Januar 1997 über einheitliche Vorschriften für die Genehmigung der Personenwagen, die nur mit einem Verbrennungsmotor oder mit Hybrid-Elektro-Antrieb betrieben werden, hinsichtlich der Messung der Kohlendioxidemission und des Kraftstoffverbrauchs und/oder der Messung des Stromverbrauchs und der elektrischen Reichweite sowie der nur mit Elektroantrieb betriebenen Fahrzeuge der Klassen M<sub>1</sub>und N<sub>1</sub> hinsichtlich der Messung des Stromverbrauchs und der elektrischen Reichweite; zuletzt geändert durch Änderungsserie 01 Ergänzung 11, in Kraft seit 22. Juni 2022 (Add.100 Rev.3 Änd.10). |
-| UNECE-Reglement Nr. 102[^912] | UNECE-Reglement Nr. 102 vom 13. Dezember 1996 über einheitliche Vorschriften für die Genehmigung:I einer Kurzkupplungseinrichtung;II von Fahrzeugen hinsichtlich des Anbaus eines genehmigten Typs einer Kurzkupplungseinrichtung; (Add.101). |
-| UNECE-Reglement Nr. 103[^913] | UNECE-Reglement Nr. 103 vom 23. Februar 1997 über einheitliche Vorschriften für die Genehmigung von Austauschkatalysatoren; zuletzt geändert durch Ergänzung 4, in Kraft seit 10. Juni 2014 (Add.102 Rev.1 Änd.1). |
-| UNECE-Reglement Nr. 104[^914] | UNECE-Reglement Nr. 104 vom 15. Januar 1998 über einheitliche Vorschriften für die Genehmigung retroreflektierender Markierungen für Fahrzeuge der Klassen M, N und O; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.103 Rev.1 Änd.4). |
-| UNECE-Reglement Nr. 105[^915] | UNECE-Reglement Nr. 105 vom 7. Mai 1998 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen für den Transport gefährlicher Güter hinsichtlich ihrer speziellen Konstruktionsmerkmale; zuletzt geändert durch Änderungsserie 06 Ergänzung 1, in Kraft seit 28. Mai 2019 (Add.104 Rev.3 Änd.1). |
-| UNECE-Reglement <br>Nr. 106[^916] | UNECE-Reglement Nr. 106 vom 7. Mai 1998 über einheitliche Vorschriften für die Genehmigung der Luftreifen für landwirtschaftliche Fahrzeuge und ihre Anhänger; zuletzt geändert durch Ergänzung 20, in Kraft seit 4. Januar 2023 (Add.105 Rev.2 Änd.10). |
-| UNECE-Reglement Nr. 107[^917] | UNECE-Reglement Nr. 107 vom 18. Juni 1998 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M<sub>2</sub> und M<sub>3</sub> hinsichtlich ihrer allgemeinen Konstruktionsmerkmale; zuletzt geändert durch Änderungsserie 10, in Kraft seit 8. Oktober 2022 (Add.106 Rev.10). |
-| UNECE-Reglement Nr. 108[^918] | UNECE-Reglement Nr. 108 vom 23. Juni 1998 über einheitliche Vorschriften für die Genehmigung der Herstellung runderneuerter Luftreifen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Ergänzung 6, in Kraft seit 8. Oktober 2022 (Add.107 Änd.6). |
-| UNECE-Reglement Nr. 109[^919] | UNECE-Reglement Nr. 109 vom 23. Juni 1998 über einheitliche Vorschriften für die Genehmigung der Herstellung runderneuerter Luftreifen für Nutzfahrzeuge und ihre Anhänger; zuletzt geändert durch Ergänzung 11, in Kraft seit 4. Januar 2023 (Add.108 Rev.1 Änd.5). |
-| UNECE-Reglement Nr. 110[^920] | UNECE-Reglement Nr. 110 vom 28. Dezember 2000 über einheitliche Vorschriften für die Genehmigung der:I speziellen Bauteile von Motorfahrzeugen, in deren Antriebssystem komprimiertes Erdgas (CNG) verwendet wird;II Fahrzeuge hinsichtlich des Einbaus spezieller Bauteile eines genehmigten Typs für die Verwendung von komprimiertem Erdgas (CNG) in ihrem Antriebssystem; zuletzt geändert durch Änderungsserie 05, in Kraft seit 22. Juni 2022 (Add.109 Rev.6 Änd.4). |
-| UNECE-Reglement Nr. 111[^921] | UNECE-Reglement Nr. 111 vom 28. Dezember 2000 über einheitliche Vorschriften für die Genehmigung von Tankfahrzeugen der Klassen N und O hinsichtlich der Überschlagsicherheit; geändert durch Ergänzung 1, in Kraft seit 4. April 2005 (Add.110 Änd.1). |
-| UNECE-Reglement Nr. 112[^922] | UNECE-Reglement Nr. 112 vom 21. September 2001 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeug-Scheinwerfern für asymmetrisches Abblendlicht und/oder Fernlicht, ausgerüstet mit Glühlampen und/oder Leuchtdioden-Modulen (LED); zuletzt geändert durch Änderungsserie 02 Ergänzung 1, in Kraft seit 29. Mai 2020 (Add.111 Rev.3 Änd.7). |
-| UNECE-Reglement Nr. 113[^923] | UNECE-Reglement Nr. 113 vom 21. September 2001 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeug-Scheinwerfern für symmetrisches Abblendlicht und/oder Fernlicht, ausgerüstet mit Glühlampen, Gasentladungs-Lichtquellen oder LED-Modulen; zuletzt geändert durch Änderungsserie 03 Ergänzung 2, in Kraft seit 30. September 2021 (Add.112 Rev.5). |
-| UNECE-Reglement Nr. 114[^924] | UNECE-Reglement Nr. 114 vom 1. Februar 2003 über einheitliche Vorschriften für die Genehmigung:I eines Airbag-Moduls für ein Ersatz-Airbag-System;II eines Ersatz-Lenkrades, ausgestattet mit einem genehmigten Typ eines Airbag-Moduls;III eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad eingebaut ist; (Add.113). |
-| UNECE-Reglement Nr. 115[^925] | UNECE-Reglement Nr. 115 vom 30. Oktober 2003 über einheitliche Vorschriften für die Genehmigung der:I speziellen Nachrüstsysteme für Flüssiggas (LPG) zum Einbau in Motorfahrzeuge zur Verwendung von Flüssiggas in ihrem Antriebssystem;II speziellen Nachrüstsysteme für komprimiertes Erdgas (CNG) zum Einbau in Motorfahrzeuge zur Verwendung von komprimiertem Erdgas in ihrem Antriebssystem; zuletzt geändert durch Ergänzung 10, in Kraft seit 9. Juni 2021 (Add.114 Rev.1 Änd.5). |
-| UNECE-Reglement Nr. 116[^926] | UNECE-Reglement Nr. 116 vom 6. April 2005 über einheitliche technische Vorschriften hinsichtlich des Schutzes von Motorfahrzeugen gegen die unbefugte Verwendung; zuletzt geändert durch Ergänzung 9, in Kraft seit 8. Oktober 2022 (Add.115 Änd.10). |
-| UNECE-Reglement Nr. 117[^927] | UNECE-Reglement Nr. 117 vom 6. April 2005 über einheitliche Vorschriften für die Genehmigung von Reifen hinsichtlich der Rollgeräuschemissionen und/oder der Haftung auf nassen Oberflächen und/oder des Rollwiderstandes; zuletzt geändert durch Änderungsserie 03, in Kraft seit 4. Januar 2023 (Add.116 Rev.4 Änd.7). |
-| UNECE-Reglement Nr. 118[^928] | UNECE-Reglement Nr. 118 vom 6. April 2005 über einheitliche Vorschriften über das Brennverhalten und/oder die Dichtigkeit gegenüber Treibstoffen und Schmiermitteln von verwendeten Ausstattungen in der Konstruktion von Motorfahrzeugen bestimmter Klassen; zuletzt geändert durch Änderungsserie 03 Ergänzung 2, in Kraft seit 22. Juni 2022 (Add.117 Rev.2 Änd.3). |
-| UNECE-Reglement Nr. 119[^929] | UNECE-Reglement Nr. 119 vom 6. April 2005 über einheitliche Vorschriften für die Genehmigung von Abbiegescheinwerfern für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.118 Rev.3). |
-| UNECE-Reglement Nr. 120[^930] | UNECE-Reglement Nr. 120 vom 6. April 2005 über einheitliche Vorschriften für die Genehmigung von Verbrennungsmotoren für land- und forstwirtschaftliche Traktoren sowie für mobile Maschinen und Geräte, die nicht für den Strassenverkehr bestimmt sind, hinsichtlich der Messung der Nutzleistung, des Nutzdrehmoments und des spezifischen Kraftstoffverbrauchs; zuletzt geändert durch Änderungsserie 02, in Kraft seit 29. Dezember 2018 (Add.119 Rev.2). |
-| UNECE-Reglement Nr. 121[^931] | UNECE-Reglement Nr. 121 vom 18. Januar 2006 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Anordnung und Kennzeichnung der Handbetätigungseinrichtungen, Kontrollleuchten und Anzeiger; zuletzt geändert durch Änderungsserie 01 Ergänzung 5, in Kraft seit 8. Oktober 2022 (Add.120 Rev.2 Änd.5). |
-| UNECE-Reglement Nr. 122[^932] | UNECE-Reglement Nr. 122 vom 18. Januar 2006 über einheitliche technische Vorschriften für die Typengenehmigung von Fahrzeugen der Klassen M, N und O hinsichtlich ihrer Heizungssysteme; zuletzt geändert durch Ergänzung 6, in Kraft seit 25. September 2020 (Add.121 Änd.6). |
-| UNECE-Reglement Nr. 123[^933] | UNECE-Reglement Nr. 123 vom 2. Februar 2007 über einheitliche Vorschriften für die Genehmigung von adaptiven Frontbeleuchtungssystemen (AFS) für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 02 Ergänzung 2, in Kraft seit 30. September 2021 (Add.122 Rev.3). |
-| UNECE-Reglement Nr. 124[^934] | UNECE-Reglement Nr. 124 vom 2. Februar 2007 über einheitliche Vorschriften für die Genehmigung von Rädern für Personenwagen und ihre Anhänger; zuletzt geändert durch Ergänzung 3, in Kraft seit 7. Januar 2022 (Add.123 Änd.3). |
-| UNECE-Reglement Nr. 125[^935] | UNECE-Reglement Nr. 125 vom 9. November 2007 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich des Sichtfeldes des Fahrzeugführers nach vorn; zuletzt geändert durch Änderungsserie 02 Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.124 Rev.3 Änd.1). |
-| UNECE-Reglement Nr. 126[^936] | UNECE-Reglement Nr. 126 vom 9. November 2007 über einheitliche Vorschriften für die Genehmigung von nachrüstbaren Trennsystemen zum Schutz von Fahrzeuginsassen vor Gepäck, das sich aus seiner Lage verschiebt (Add.125). |
-| UNECE-Reglement Nr. 127[^937] | UNECE-Reglement Nr. 127 vom 17. November 2012 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihrer Eigenschaften in Bezug auf den Fussgängerschutz; zuletzt geändert durch Änderungsserie 03, in Kraft seit 4. Januar 2023 (Add.126 Rev.3). |
-| UNECE-Reglement Nr. 128[^938] | UNECE-Reglement Nr. 128 vom 17. November 2012 über einheitliche Vorschriften für die Genehmigung von Leuchtdioden-Lichtquellen (LED) zur Verwendung in genehmigten Leuchteinheiten von Motorfahrzeugen und ihren Anhängern; zuletzt geändert durch Ergänzung 11, in Kraft seit 22. Juni 2022 (Add.127 Änd.11). |
-| UNECE-Reglement Nr. 129[^939] | UNECE-Reglement Nr. 129 vom 9. Juli 2013 über einheitliche Vorschriften für die Genehmigung von weiterentwickelten Kinderrückhaltesystemen (ECRS); zuletzt geändert durch Änderungsserie 03 Ergänzung 7, in Kraft seit 4. Januar 2023 (Add.128 Rev.4 Änd.7). |
-| UNECE-Reglement Nr. 130[^940] | UNECE-Reglement Nr. 130 vom 9. Juli 2013 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihres Spurhaltewarnsystems (LDWS); geändert durch Ergänzung 1, in Kraft seit 8. Oktober 2016 (Add.129 Änd.1). |
-| UNECE-Reglement Nr. 131[^941] | UNECE-Reglement Nr. 131 vom 9. Juli 2013 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihres Notbrems-Assistenzsystems (AEBS); zuletzt geändert durch Änderungsserie 02, in Kraft seit 4. Januar 2023 (Add.130 Rev.1 Änd.2). |
-| UNECE-Reglement<br>Nr. 132[^942] | UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 28. Mai 2019 (Add.131 Rev.1 Änd.1). |
-| UNECE-Reglement Nr. 133[^943] | UNECE-Reglement Nr. 133 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihrer Wiederverwendbarkeit, Rezyklierbarkeit und Verwertbarkeit; geändert durch Ergänzung 1, in Kraft seit 22. Juni 2022 (Add.132 Änd.1). |
-| UNECE-Reglement Nr. 134[^944] | UNECE-Reglement Nr. 134 vom 15. Juni 2015 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen und ihrer Bauteile hinsichtlich der Sicherheitsvorschriften für wasserstoffbetriebene Fahrzeuge; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 22. Juni 2022 (Add.133 Rev.1 Änd.1). |
-| UNECE-Reglement Nr. 135[^945] | UNECE-Reglement Nr. 135 vom 15. Juni 2015 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich ihres Verhaltens bei Seitenaufprall-Tests gegen einen Pfahl; zuletzt geändert durch Änderungsserie 02, in Kraft seit 4. Januar 2023 (Add.134 Rev.1 Änd.4). |
-| UNECE-Reglement Nr. 136[^946] | UNECE-Reglement Nr. 136 vom 20. Januar 2016 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klasse L hinsichtlich der besonderen Anforderungen an den elektrischen Antriebsstrang; geändert durch Änderungsserie 01, in Kraft seit 4. Januar 2023 (Add.135 Änd.1). |
-| UNECE-Reglement Nr. 137[^947] | UNECE-Reglement Nr. 137 vom 9. Juni 2016 über einheitliche Vorschriften für die Genehmigung von Personenwagen in Bezug auf den Insassenschutz bei einem Frontaufprall, mit Schwerpunkt auf Rückhaltesysteme; zuletzt geändert durch Änderungsserie 02 Ergänzung 3, in Kraft seit 4. Januar 2023 (Add.136 Rev.2 Änd.3). |
-| UNECE-Reglement<br>Nr. 138[^948] | UNECE-Reglement Nr. 138 vom 5. Oktober 2016 über einheitliche Vorschriften für die Genehmigung von geräuscharmen Strassenfahrzeugen im Hinblick auf ihre reduzierte Wahrnehmbarkeit; zuletzt geändert durch Änderungsserie 01 Ergänzung 2, in Kraft seit 3. Januar 2021 (Add.137 Rev.1 Änd.2). |
-| UNECE-Reglement<br>Nr. 139[^949] | UNECE-Reglement Nr. 139 vom 22. Januar 2017 über einheitliche Vorschriften für die Genehmigung von Personenwagen im Hinblick auf das Bremsassistenzsystem (BAS); geändert durch Ergänzung 1, in Kraft seit 29. Dezember 2018 (Add.138 Änd.1). |
-| UNECE-Reglement<br>Nr. 140[^950] | UNECE-Reglement Nr. 140 vom 22. Januar 2017 über einheitliche Vorschriften für die Genehmigung von Personenwagen im Hinblick auf das Fahrdynamik-Regelsystem; zuletzt geändert durch Ergänzung 4, in Kraft seit 3. Januar 2021 (Add.139 Änd.4). |
-| UNECE-Reglement Nr. 141[^951] | UNECE-Reglement Nr. 141 vom 22. Januar 2017 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen im Hinblick auf das Reifendruck-Überwachungssystem; geändert durch Änderungsserie 01 Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.140 Rev.1 Änd.2). |
-| UNECE-Reglement Nr. 142[^952] | UNECE-Reglement Nr. 142 vom 22. Januar 2017 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen im Hinblick auf die Montage ihrer Reifen; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.141 Rev.1 Änd.1). |
-| UNECE-Reglement Nr. 143[^953] | UNECE-Reglement Nr. 143 vom 19. Juni 2017 über einheitliche Vorschriften für die Genehmigung von Nachrüstsystemen für Dual-Fuel-Motoren von schweren Motorfahrzeugen, bestimmt zum Einbau in deren Dieselmotoren und schwere Motorfahrzeuge (HDDF-ERS); geändert durch Ergänzung 1, in Kraft seit 10. Februar 2018 (Add.142 Änd.1). |
-| UNECE-<br>Reglement<br>Nr. 144[^954] | UNECE-Reglement Nr. 144 vom 19. Juli 2018 über einheitliche Vorschriften für die Genehmigung von Unfall-Notrufsystemen (AECS); zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 9. Juni 2021 (Add.143 Rev.1 Änd.1). |
-| UNECE-Reglement Nr. 145[^955] | UNECE-Reglement Nr. 145 vom 19. Juli 2018 über einheitliche Vorschriften für die Genehmigung von ISOFIX-Verankerungssystemen, obere ISOFIX-Verankerungspunkte und i-Size-Sitzpositionen; geändert durch Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.144 Änd.2). |
-| UNECE-<br>Reglement<br>Nr. 146[^956] | UNECE-Reglement Nr. 146 vom 2. Januar 2019 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen und ihrer Bauteile hinsichtlich deren Sicherheit, für wasserstoffbetriebene Fahrzeuge der Klassen L1, L2, L3, L4 und L5 (Add. 145). |
-| UNECE-<br>Reglement<br>Nr. 147[^957] | UNECE-Reglement Nr. 147 vom 2. Januar 2019 über einheitliche Vorschriften für die Genehmigung von mechanischen Verbindungseinrichtungen für landwirtschaftliche Fahrzeugkombinationen (Add. 146). |
-| UNECE-Reglement Nr. 148[^958] | UNECE-Reglement Nr. 148 vom 15. November 2019 über einheitliche Vorschriften für die Genehmigung von Lichtsignaleinrichtungen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01, in Kraft seit 4. Januar 2023 (Add.147 Änd.5). |
-| UNECE-Reglement Nr. 149[^959] | UNECE-Reglement Nr. 149 vom 15. November 2019 über einheitliche Vorschriften für die Genehmigung von Fahrbahnbeleuchtungseinrichtungen für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 01, in Kraft seit 4. Januar 2023 (Add.148 Änd.6). |
-| UNECE-Reglement Nr. 150[^960] | UNECE-Reglement Nr. 150 vom 15. November 2019 über einheitliche Vorschriften für die Genehmigung von retroreflektierenden Einrichtungen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01, in Kraft seit 4. Januar 2023 (Add.149 Änd.5). |
-| UNECE-Reglement Nr. 151[^961] | UNECE-Reglement Nr. 151 vom 15. November 2019 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich des Totwinkel-Assistenzsystems zur Erkennung von Fahrrädern; zuletzt geändert durch Ergänzung 3, in Kraft seit 22. Juni 2022 (Add.150 Änd.3). |
-| UNECE-Reglement Nr. 152[^962] | UNECE-Reglement Nr. 152 vom 23. Januar 2020 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub> hinsichtlich ihres Notbrems-Assistenzsystems (AEBS); zuletzt geändert durch Änderungsserie 02 Ergänzung 2, in Kraft seit 8. Oktober 2022 (Add.151 Rev.2 Änd.2). |
-| UNECE-Reglement Nr. 153[^963] | UNECE-Reglement Nr. 153 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Integrität des Kraftstoffversorgungssystems und der Sicherheit des elektrischen Antriebsstrangs bei einem Heckaufprall; geändert durch Ergänzung 2, in Kraft seit 22. Juni 2022 (Add.152 Änd.2). |
-| UNECE-Reglement Nr. 154[^964] | UNECE-Reglement Nr. 154 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Personenwagen und leichten Nutzfahrzeugen hinsichtlich der Emissionen gasförmiger Schadstoffe aus dem Motor, der Kohlendioxidemissionen und des Kraftstoffverbrauchs und/oder der Messung des elektrischen Energieverbrauchs und der elektrischen Reichweite (WLTP); zuletzt geändert durch Änderungsserie 03, in Kraft seit 8. Oktober 2022 (Add.153 Rev.2 Änd.1). |
-| UNECE-Reglement Nr. 155[^965] | UNECE-Reglement Nr. 155 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Cybersicherheit und des Cybersicherheits-Managementsystems; geändert durch Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.154 Änd.1). |
-| UNECE-<br>Reglement<br>Nr. 156[^966] | UNECE-Reglement Nr. 156 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Softwareaktualisierung und des Softwareaktualisierungs-Managementsystems (Add.155). |
-| UNECE-Reglement Nr. 157[^967] | UNECE-Reglement Nr. 157 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich des automatisierten Spurhaltesystems; zuletzt geändert durch Änderungsserie 01, in Kraft seit 4. Januar 2023 (Add.156 Rev.1). |
-| UNECE-Reglement Nr. 158 | UNECE-Reglement Nr. 158 vom 10. Juni 2021 über einheitliche Vorschriften für die Genehmigung von Einrichtungen zur Unterstützung der Sicht beim Rückwärtsfahren, und von Motorfahrzeugen im Hinblick auf das Erkennen ungeschützter Verkehrsteilnehmer hinter dem Fahrzeug, durch den Fahrer; geändert durch Ergänzung 1, in Kraft seit 22. Juni 2022 (Add.157 Änd.1). |
-| UNECE-Reglement Nr. 159 | UNECE-Reglement Nr. 159 vom 10. Juni 2021 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen im Hinblick auf das Anfahr-Informationssystem zur Erkennung von Fussgängern und Radfahrern; geändert durch Ergänzung 1, in Kraft seit 22. Juni 2022 (Add.158 Änd.1). |
+| UNECE-Reglement Nr. 98[^954] | UNECE-Reglement Nr. 98 vom 15. April 1996 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeug-Scheinwerfer mit Gasentladungs-Lichtquellen; zuletzt geändert durch Änderungsserie 02 Ergänzung 2, in Kraft seit 30. September 2021 (Add.97 Rev.4). |
+| UNECE-Reglement Nr. 99[^955] | UNECE-Reglement Nr. 99 vom 15. April 1996 über einheitliche Vorschriften für die Genehmigung von Gasentladungs-Lichtquellen für genehmigte Gasentladungs-Leuchteinheiten von Motorfahrzeugen; zuletzt geändert durch Ergänzung 14, in Kraft seit 28. Mai 2019 (Add.98 Rev.3 Änd.5). |
+| UNECE-Reglement Nr. 100[^956] | UNECE-Reglement Nr. 100 vom 23. August 1996 über einheitliche Vorschriften für die Genehmigung der batteriebetriebenen Elektrofahrzeuge hinsichtlich der besonderen Anforderungen an die Bauweise und die Betriebssicherheit; zuletzt geändert durch Änderungsserie 03 Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.99 Rev.3 Änd.2). |
+| UNECE-Reglement Nr. 101[^957] | UNECE-Reglement Nr. 101 vom 1. Januar 1997 über einheitliche Vorschriften für die Genehmigung der Personenwagen, die nur mit einem Verbrennungsmotor oder mit Hybrid-Elektro-Antrieb betrieben werden, hinsichtlich der Messung der Kohlendioxidemission und des Kraftstoffverbrauchs und/oder der Messung des Stromverbrauchs und der elektrischen Reichweite sowie der nur mit Elektroantrieb betriebenen Fahrzeuge der Klassen M<sub>1</sub>und N<sub>1</sub> hinsichtlich der Messung des Stromverbrauchs und der elektrischen Reichweite; zuletzt geändert durch Änderungsserie 01 Ergänzung 11, in Kraft seit 22. Juni 2022 (Add.100 Rev.3 Änd.10). |
+| UNECE-Reglement Nr. 102[^958] | UNECE-Reglement Nr. 102 vom 13. Dezember 1996 über einheitliche Vorschriften für die Genehmigung:I einer Kurzkupplungseinrichtung;II von Fahrzeugen hinsichtlich des Anbaus eines genehmigten Typs einer Kurzkupplungseinrichtung; (Add.101). |
+| UNECE-Reglement Nr. 103[^959] | UNECE-Reglement Nr. 103 vom 23. Februar 1997 über einheitliche Bestimmungen für die Genehmigung von emissionsmindernden Einrichtungen für den Austausch; zuletzt geändert durch Ergänzung 4, in Kraft seit 10. Juni 2014 (Add.102 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 104[^960] | UNECE-Reglement Nr. 104 vom 15. Januar 1998 über einheitliche Vorschriften für die Genehmigung retroreflektierender Markierungen für Fahrzeuge der Klassen M, N und O; zuletzt geändert durch Änderungsserie 01, in Kraft seit 15. Oktober 2019 (Add.103 Rev.1 Änd.4). |
+| UNECE-Reglement Nr. 105[^961] | UNECE-Reglement Nr. 105 vom 7. Mai 1998 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen für den Transport gefährlicher Güter hinsichtlich ihrer speziellen Konstruktionsmerkmale; zuletzt geändert durch Änderungsserie 06 Ergänzung 2, in Kraft seit 24. September 2023 (Add.104 Rev.3 Änd.2). |
+| UNECE-Reglement <br>Nr. 106[^962] | UNECE-Reglement Nr. 106 vom 7. Mai 1998 über einheitliche Vorschriften für die Genehmigung der Luftreifen für landwirtschaftliche Fahrzeuge und ihre Anhänger; zuletzt geändert durch Ergänzung 20, in Kraft seit 4. Januar 2023 (Add.105 Rev.2 Änd.10). |
+| UNECE-Reglement Nr. 107[^963] | UNECE-Reglement Nr. 107 vom 18. Juni 1998 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M<sub>2</sub> und M<sub>3</sub> hinsichtlich ihrer allgemeinen Konstruktionsmerkmale; zuletzt geändert durch Änderungsserie 10, in Kraft seit 8. Oktober 2022 (Add.106 Rev.10). |
+| UNECE-Reglement Nr. 108[^964] | UNECE-Reglement Nr. 108 vom 23. Juni 1998 über einheitliche Vorschriften für die Genehmigung der Herstellung runderneuerter Luftreifen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Ergänzung 6, in Kraft seit 8. Oktober 2022 (Add.107 Änd.6). |
+| UNECE-Reglement Nr. 109[^965] | UNECE-Reglement Nr. 109 vom 23. Juni 1998 über einheitliche Vorschriften für die Genehmigung der Herstellung runderneuerter Luftreifen für Nutzfahrzeuge und ihre Anhänger; zuletzt geändert durch Ergänzung 11, in Kraft seit 4. Januar 2023 (Add.108 Rev.1 Änd.5). |
+| UNECE-Reglement Nr. 110[^966] | UNECE-Reglement Nr. 110 vom 28. Dezember 2000 über einheitliche Vorschriften für die Genehmigung der:I speziellen Bauteile von Motorfahrzeugen, in deren Antriebssystem komprimiertes Erdgas (CNG) verwendet wird;II Fahrzeuge hinsichtlich des Einbaus spezieller Bauteile eines genehmigten Typs für die Verwendung von komprimiertem Erdgas (CNG) in ihrem Antriebssystem; zuletzt geändert durch Änderungsserie 06, in Kraft seit 24. September 2023 (Add.109 Rev.8). |
+| UNECE-Reglement Nr. 111[^967] | UNECE-Reglement Nr. 111 vom 28. Dezember 2000 über einheitliche Vorschriften für die Genehmigung von Tankfahrzeugen der Klassen N und O hinsichtlich der Überschlagsicherheit; geändert durch Ergänzung 1, in Kraft seit 4. April 2005 (Add.110 Änd.1). |
+| UNECE-Reglement Nr. 112[^968] | UNECE-Reglement Nr. 112 vom 21. September 2001 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeug-Scheinwerfern für asymmetrisches Abblendlicht und/oder Fernlicht, ausgerüstet mit Glühlampen und/oder Leuchtdioden-Modulen (LED); zuletzt geändert durch Änderungsserie 02 Ergänzung 1, in Kraft seit 29. Mai 2020 (Add.111 Rev.3 Änd.7). |
+| UNECE-Reglement Nr. 113[^969] | UNECE-Reglement Nr. 113 vom 21. September 2001 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeug-Scheinwerfern für symmetrisches Abblendlicht und/oder Fernlicht, ausgerüstet mit Glühlampen, Gasentladungs-Lichtquellen oder LED-Modulen; zuletzt geändert durch Änderungsserie 03 Ergänzung 2, in Kraft seit 30. September 2021 (Add.112 Rev.5). |
+| UNECE-Reglement Nr. 114[^970] | UNECE-Reglement Nr. 114 vom 1. Februar 2003 über einheitliche Vorschriften für die Genehmigung:I eines Airbag-Moduls für ein Ersatz-Airbag-System;II eines Ersatz-Lenkrades, ausgestattet mit einem genehmigten Typ eines Airbag-Moduls;III eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad eingebaut ist; (Add.113). |
+| UNECE-Reglement Nr. 115[^971] | UNECE-Reglement Nr. 115 vom 30. Oktober 2003 über einheitliche Vorschriften für die Genehmigung der:I speziellen Nachrüstsysteme für Flüssiggas (LPG) zum Einbau in Motorfahrzeuge zur Verwendung von Flüssiggas in ihrem Antriebssystem;II speziellen Nachrüstsysteme für komprimiertes Erdgas (CNG) zum Einbau in Motorfahrzeuge zur Verwendung von komprimiertem Erdgas in ihrem Antriebssystem; zuletzt geändert durch Ergänzung 10, in Kraft seit 9. Juni 2021 (Add.114 Rev.1 Änd.5). |
+| UNECE-Reglement Nr. 116[^972] | UNECE-Reglement Nr. 116 vom 6. April 2005 über einheitliche technische Vorschriften hinsichtlich des Schutzes von Motorfahrzeugen gegen die unbefugte Verwendung; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 24. September 2023 (Add.115 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 117[^973] | UNECE-Reglement Nr. 117 vom 6. April 2005 über einheitliche Vorschriften für die Genehmigung von Reifen hinsichtlich der Rollgeräuschemissionen und/oder der Haftung auf nassen Oberflächen und/oder des Rollwiderstandes; zuletzt geändert durch Änderungsserie 04, in Kraft seit 24. September 2023 (Add.116 Rev.5 Änd.2). |
+| UNECE-Reglement Nr. 118[^974] | UNECE-Reglement Nr. 118 vom 6. April 2005 über einheitliche Vorschriften über das Brennverhalten und/oder die Dichtigkeit gegenüber Treibstoffen und Schmiermitteln von verwendeten Ausstattungen in der Konstruktion von Motorfahrzeugen bestimmter Klassen; zuletzt geändert durch Änderungsserie 04 Ergänzung 1, in Kraft seit 5. Juni 2023 (Add.117 Rev.4 Änd.1). |
+| UNECE-Reglement Nr. 119[^975] | UNECE-Reglement Nr. 119 vom 6. April 2005 über einheitliche Vorschriften für die Genehmigung von Abbiegescheinwerfern für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 02, in Kraft seit 15. Oktober 2019 (Add.118 Rev.3). |
+| UNECE-Reglement Nr. 120[^976] | UNECE-Reglement Nr. 120 vom 6. April 2005 über einheitliche Vorschriften für die Genehmigung von Verbrennungsmotoren für land- und forstwirtschaftliche Traktoren sowie für mobile Maschinen und Geräte, die nicht für den Strassenverkehr bestimmt sind, hinsichtlich der Messung der Nutzleistung, des Nutzdrehmoments und des spezifischen Kraftstoffverbrauchs; zuletzt geändert durch Änderungsserie 02, in Kraft seit 29. Dezember 2018 (Add.119 Rev.2). |
+| UNECE-Reglement Nr. 121[^977] | UNECE-Reglement Nr. 121 vom 18. Januar 2006 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Anordnung und Kennzeichnung der Handbetätigungseinrichtungen, Kontrollleuchten und Anzeiger; zuletzt geändert durch Änderungsserie 01 Ergänzung 6, in Kraft seit 24. September 2023 (Add.120 Rev.2 Änd.5). |
+| UNECE-Reglement Nr. 122[^978] | UNECE-Reglement Nr. 122 vom 18. Januar 2006 über einheitliche technische Vorschriften für die Typengenehmigung von Fahrzeugen der Klassen M, N und O hinsichtlich ihrer Heizungssysteme; zuletzt geändert durch Ergänzung 6, in Kraft seit 25. September 2020 (Add.121 Änd.6). |
+| UNECE-Reglement Nr. 123[^979] | UNECE-Reglement Nr. 123 vom 2. Februar 2007 über einheitliche Vorschriften für die Genehmigung von adaptiven Frontbeleuchtungssystemen (AFS) für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 02 Ergänzung 2, in Kraft seit 30. September 2021 (Add.122 Rev.3). |
+| UNECE-Reglement Nr. 124[^980] | UNECE-Reglement Nr. 124 vom 2. Februar 2007 über einheitliche Vorschriften für die Genehmigung von Rädern für Personenwagen und ihre Anhänger; zuletzt geändert durch Ergänzung 3, in Kraft seit 7. Januar 2022 (Add.123 Änd.3). |
+| UNECE-Reglement Nr. 125[^981] | UNECE-Reglement Nr. 125 vom 9. November 2007 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich des Sichtfeldes des Fahrzeugführers nach vorn; zuletzt geändert durch Änderungsserie 02 Ergänzung 3, in Kraft seit 24. September 2023 (Add.124 Rev.3 Änd.3). |
+| UNECE-Reglement Nr. 126[^982] | UNECE-Reglement Nr. 126 vom 9. November 2007 über einheitliche Vorschriften für die Genehmigung von nachrüstbaren Trennsystemen zum Schutz von Fahrzeuginsassen vor Gepäck, das sich aus seiner Lage verschiebt (Add.125). |
+| UNECE-Reglement Nr. 127[^983] | UNECE-Reglement Nr. 127 vom 17. November 2012 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihrer Eigenschaften in Bezug auf den Fussgängerschutz; zuletzt geändert durch Änderungsserie 04, in Kraft seit 5. Juni 2023 (Add.126 Rev.4). |
+| UNECE-Reglement Nr. 128[^984] | UNECE-Reglement Nr. 128 vom 17. November 2012 über einheitliche Vorschriften für die Genehmigung von Leuchtdioden-Lichtquellen (LED) zur Verwendung in genehmigten Leuchteinheiten von Motorfahrzeugen und ihren Anhängern; zuletzt geändert durch Ergänzung 11, in Kraft seit 22. Juni 2022 (Add.127 Änd.11). |
+| UNECE-Reglement Nr. 129[^985] | UNECE-Reglement Nr. 129 vom 9. Juli 2013 über einheitliche Vorschriften für die Genehmigung von weiterentwickelten Kinderrückhaltesystemen (ECRS); zuletzt geändert durch Änderungsserie 03 Ergänzung 8, in Kraft seit 5. Juni 2023 (Add.128 Rev.4 Änd.8). |
+| UNECE-Reglement Nr. 130[^986] | UNECE-Reglement Nr. 130 vom 9. Juli 2013 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihres Spurhaltewarnsystems (LDWS); geändert durch Ergänzung 1, in Kraft seit 8. Oktober 2016 (Add.129 Änd.1). |
+| UNECE-Reglement Nr. 131[^987] | UNECE-Reglement Nr. 131 vom 9. Juli 2013 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihres Notbrems-Assistenzsystems (AEBS); zuletzt geändert durch Änderungsserie 02 Ergänzung 1, in Kraft seit 24. September 2023 (Add.130 Rev.2 Änd.1). |
+| UNECE-Reglement<br>Nr. 132[^988] | UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge, land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 28. Mai 2019 (Add.131 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 133[^989] | UNECE-Reglement Nr. 133 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihrer Wiederverwendbarkeit, Rezyklierbarkeit und Verwertbarkeit; geändert durch Ergänzung 1, in Kraft seit 22. Juni 2022 (Add.132 Änd.1). |
+| UNECE-Reglement Nr. 134[^990] | UNECE-Reglement Nr. 134 vom 15. Juni 2015 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen und ihrer Bauteile hinsichtlich der Sicherheitsvorschriften für wasserstoffbetriebene Fahrzeuge; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 22. Juni 2022 (Add.133 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 135[^991] | UNECE-Reglement Nr. 135 vom 15. Juni 2015 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich ihres Verhaltens bei Seitenaufprall-Tests gegen einen Pfahl; zuletzt geändert durch Änderungsserie 02, in Kraft seit 4. Januar 2023 (Add.134 Rev.1 Änd.4). |
+| UNECE-Reglement Nr. 136[^992] | UNECE-Reglement Nr. 136 vom 20. Januar 2016 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klasse L hinsichtlich der besonderen Anforderungen an den elektrischen Antriebsstrang; geändert durch Änderungsserie 01, in Kraft seit 4. Januar 2023 (Add.135 Rev.1). |
+| UNECE-Reglement Nr. 137[^993] | UNECE-Reglement Nr. 137 vom 9. Juni 2016 über einheitliche Vorschriften für die Genehmigung von Personenwagen in Bezug auf den Insassenschutz bei einem Frontaufprall, mit Schwerpunkt auf Rückhaltesysteme; zuletzt geändert durch Änderungsserie 02 Ergänzung 3, in Kraft seit 4. Januar 2023 (Add.136 Rev.2 Änd.3). |
+| UNECE-Reglement Nr. 138[^994] | UNECE-Reglement Nr. 138 vom 5. Oktober 2016 über einheitliche Vorschriften für die Genehmigung von geräuscharmen Strassenfahrzeugen im Hinblick auf ihre reduzierte Wahrnehmbarkeit; zuletzt geändert durch Änderungsserie 01 Ergänzung 3, in Kraft seit 24. September 2023 (Add.137 Rev.1 Änd.3). |
+| UNECE-Reglement<br>Nr. 139[^995] | UNECE-Reglement Nr. 139 vom 22. Januar 2017 über einheitliche Vorschriften für die Genehmigung von Personenwagen im Hinblick auf das Bremsassistenzsystem (BAS); geändert durch Ergänzung 1, in Kraft seit 29. Dezember 2018 (Add.138 Änd.1). |
+| UNECE-Reglement Nr. 140[^996] | UNECE-Reglement Nr. 140 vom 22. Januar 2017 über einheitliche Vorschriften für die Genehmigung von Personenwagen im Hinblick auf das Fahrdynamik-Regelsystem; zuletzt geändert durch Ergänzung 5, in Kraft seit 24. September 2023 (Add.139 Änd.5). |
+| UNECE-Reglement Nr. 141[^997] | UNECE-Reglement Nr. 141 vom 22. Januar 2017 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen im Hinblick auf das Reifendruck-Überwachungssystem; geändert durch Änderungsserie 01 Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.140 Rev.1 Änd.2). |
+| UNECE-Reglement Nr. 142[^998] | UNECE-Reglement Nr. 142 vom 22. Januar 2017 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen im Hinblick auf die Montage ihrer Reifen; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.141 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 143[^999] | UNECE-Reglement Nr. 143 vom 19. Juni 2017 über einheitliche Vorschriften für die Genehmigung von Nachrüstsystemen für Dual-Fuel-Motoren von schweren Motorfahrzeugen, bestimmt zum Einbau in deren Dieselmotoren und schwere Motorfahrzeuge (HDDF-ERS); geändert durch Ergänzung 1, in Kraft seit 10. Februar 2018 (Add.142 Änd.1). |
+| UNECE-<br>Reglement<br>Nr. 144[^1000] | UNECE-Reglement Nr. 144 vom 19. Juli 2018 über einheitliche Vorschriften für die Genehmigung von Unfall-Notrufsystemen (AECS); zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 9. Juni 2021 (Add.143 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 145[^1001] | UNECE-Reglement Nr. 145 vom 19. Juli 2018 über einheitliche Vorschriften für die Genehmigung von ISOFIX-Verankerungssystemen, obere ISOFIX-Verankerungspunkte und i-Size-Sitzpositionen; geändert durch Ergänzung 2, in Kraft seit 4. Januar 2023 (Add.144 Änd.2). |
+| UNECE-<br>Reglement<br>Nr. 146[^1002] | UNECE-Reglement Nr. 146 vom 2. Januar 2019 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen und ihrer Bauteile hinsichtlich deren Sicherheit, für wasserstoffbetriebene Fahrzeuge der Klassen L1, L2, L3, L4 und L5 (Add. 145). |
+| UNECE-<br>Reglement<br>Nr. 147[^1003] | UNECE-Reglement Nr. 147 vom 2. Januar 2019 über einheitliche Vorschriften für die Genehmigung von mechanischen Verbindungseinrichtungen für landwirtschaftliche Fahrzeugkombinationen (Add. 146). |
+| UNECE-Reglement Nr. 148[^1004] | UNECE-Reglement Nr. 148 vom 15. November 2019 über einheitliche Vorschriften für die Genehmigung von Lichtsignaleinrichtungen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 24. September 2023 (Add.147 Rev.1 Änd.5). |
+| UNECE-Reglement Nr. 149[^1005] | UNECE-Reglement Nr. 149 vom 15. November 2019 über einheitliche Vorschriften für die Genehmigung von Fahrbahnbeleuchtungseinrichtungen für Motorfahrzeuge; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 24. September 2023 (Add.148 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 150[^1006] | UNECE-Reglement Nr. 150 vom 15. November 2019 über einheitliche Vorschriften für die Genehmigung von retroreflektierenden Einrichtungen für Motorfahrzeuge und ihre Anhänger; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 24. September 2023 (Add.149 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 151[^1007] | UNECE-Reglement Nr. 151 vom 15. November 2019 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich des Totwinkel-Assistenzsystems zur Erkennung von Fahrrädern; zuletzt geändert durch Ergänzung 4, in Kraft seit 5. Juni 2023 (Add.150 Änd.4). |
+| UNECE-Reglement Nr. 152[^1008] | UNECE-Reglement Nr. 152 vom 23. Januar 2020 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub> hinsichtlich ihres Notbrems-Assistenzsystems (AEBS); zuletzt geändert durch Änderungsserie 02 Ergänzung 3, in Kraft seit 24. September 2023 (Add.151 Rev.2 Änd.3). |
+| UNECE-Reglement Nr. 153[^1009] | UNECE-Reglement Nr. 153 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Integrität des Kraftstoffversorgungssystems und der Sicherheit des elektrischen Antriebsstrangs bei einem Heckaufprall; geändert durch Ergänzung 2, in Kraft seit 22. Juni 2022 (Add.152 Änd.2). |
+| UNECE-Reglement Nr. 154[^1010] | UNECE-Reglement Nr. 154 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Personenwagen und leichten Nutzfahrzeugen hinsichtlich der Emissionen gasförmiger Schadstoffe aus dem Motor, der Kohlendioxidemissionen und des Kraftstoffverbrauchs und/oder der Messung des elektrischen Energieverbrauchs und der elektrischen Reichweite (WLTP); zuletzt geändert durch Änderungsserie 03, in Kraft seit 8. Oktober 2022 (Add.153 Rev.3). |
+| UNECE-Reglement Nr. 155[^1011] | UNECE-Reglement Nr. 155 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Cybersicherheit und des Cybersicherheits-Managementsystems; geändert durch Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.154 Änd.1). |
+| UNECE-<br>Reglement<br>Nr. 156[^1012] | UNECE-Reglement Nr. 156 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Softwareaktualisierung und des Softwareaktualisierungs-Managementsystems (Add.155). |
+| UNECE-Reglement Nr. 157[^1013] | UNECE-Reglement Nr. 157 vom 22. Januar 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich des automatisierten Spurhaltesystems; zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 24. September 2023 (Add.156 Rev.1 Änd.1). |
+| UNECE-Reglement Nr. 158 | UNECE-Reglement Nr. 158 vom 10. Juni 2021 über einheitliche Vorschriften für die Genehmigung von Einrichtungen zur Unterstützung der Sicht beim Rückwärtsfahren, und von Motorfahrzeugen im Hinblick auf das Erkennen ungeschützter Verkehrsteilnehmer hinter dem Fahrzeug, durch den Fahrer; geändert durch Ergänzung 2, in Kraft seit 5. Juni 2023 (Add.157 Änd.2). |
+| UNECE-Reglement Nr. 159 | UNECE-Reglement Nr. 159 vom 10. Juni 2021 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen im Hinblick auf das Anfahr-Informationssystem zur Erkennung von Fussgängern und Radfahrern; geändert durch Ergänzung 2, in Kraft seit 5. Juni 2023 (Add.158 Änd.2). |
 | UNECE-Reglement Nr. 160 | UNECE-Reglement Nr. 160 vom 30. September 2021 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen im Hinblick auf den Ereignisdatenspeicher (Unfalldatenschreiber); zuletzt geändert durch Änderungsserie 01 Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.159 Rev.1 Änd.1). |
-| UNECE-Reglement Nr. 161 | UNECE-Reglement Nr. 161 vom 30. September 2021 über einheitliche Vorschriften über den Schutz von Motorfahrzeugen gegen unbefugte Benutzung und die Genehmigung der Schutzeinrichtung gegen unbefugte Benutzung (mittels einer Schliessanlage); zuletzt geändert durch Ergänzung 2, in Kraft seit 8. Oktober 2022 (Add.160 Änd.2). |
-| UNECE-Reglement Nr. 162 | UNECE-Reglement Nr. 162 vom 30. September 2021 über einheitliche Vorschriften für die Genehmigung von Wegfahrsperren und für die Genehmigung eines Fahrzeugs hinsichtlich seiner Wegfahrsperre; zuletzt geändert durch Ergänzung 3, in Kraft seit 4. Januar 2023 (Add.161 Änd.3). |
-| UNECE-Reglement Nr. 163 | UNECE-Reglement Nr. 163 vom 30. September 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugalarmanlagen und die Genehmigung eines Fahrzeugs hinsichtlich seiner Alarmanlage; geändert durch Ergänzung 1, in Kraft seit 8. Oktober 2022 (Add.162 Änd.1). |
-| UNECE-Reglement Nr. 165 | UNECE-Reglement Nr. 165 vom 19. Januar 2023 über einheitliche Vorschriften für die Genehmigung Rückfahrwarnsystemen (Add.164). |
+| UNECE-Reglement Nr. 161 | UNECE-Reglement Nr. 161 vom 30. September 2021 über einheitliche Vorschriften über den Schutz von Motorfahrzeugen gegen unbefugte Benutzung und die Genehmigung der Schutzeinrichtung gegen unbefugte Benutzung (mittels einer Schliessanlage); zuletzt geändert durch Ergänzung 3, in Kraft seit 5. Juni 2023 (Add.160 Änd.3). |
+| UNECE-Reglement Nr. 162 | UNECE-Reglement Nr. 162 vom 30. September 2021 über einheitliche Vorschriften für die Genehmigung von Wegfahrsperren und für die Genehmigung eines Fahrzeugs hinsichtlich seiner Wegfahrsperre; zuletzt geändert durch Ergänzung 4, in Kraft seit 5. Juni 2023 (Add.161 Änd.4). |
+| UNECE-Reglement Nr. 163 | UNECE-Reglement Nr. 163 vom 30. September 2021 über einheitliche Vorschriften für die Genehmigung von Fahrzeugalarmanlagen und die Genehmigung eines Fahrzeugs hinsichtlich seiner Alarmanlage; zuletzt geändert durch Ergänzung 2, in Kraft seit 5. Juni 2023 (Add.162 Änd.2). |
+| UNECE-Reglement Nr. 164 | UNECE-Reglement Nr. 164 vom 14. Oktober 2022 über einheitliche Vorschriften für die Genehmigung von Spikesreifen hinsichtlich ihrer Eigenschaften auf Schnee; geändert durch Ergänzung 1, in Kraft seit dem 24. September 2023 (Add.163 Änd.1). |
+| UNECE-Reglement Nr. 165 | UNECE-Reglement Nr. 165 vom 19. Januar 2023 über einheitliche Vorschriften für die Genehmigung von akustischen Rückfahrwarnsystemen und von Motorfahrzeugen hinsichtlich ihres akustischen Rückfahrwarnsignals (Add.164). |
+| UNECE-Reglement Nr. 166 | UNECE-Reglement Nr. 166 vom 8. Juni 2023 über einheitliche Vorschriften für die Genehmigung von Einrichtungen und Motorfahrzeugen hinsichtlich der Aufmerksamkeit des Fahrzeugführers für schwächere Verkehrsteilnehmer im nahen vorderen und seitlichen Umfeld von Fahrzeugen (Add.165). |
+| UNECE-Reglement Nr. 167 | UNECE-Reglement Nr. 167 vom 8. Juni 2023 über einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich ihrer direkten Sicht (Add.166). |
 
 ### 13 OECD-Normenkodizes
 
@@ -4172,11 +4257,12 @@ Anhang 2
 
 | EN-Norm Nr. | Titel |
 |---|---|
-| EN 3 | Tragbare Feuerlöscher; Feuerlöschmittel, Umweltschutz, Eigenschaften, Leistungsanforderungen und Prüfungen, Ausgaben EN3-7:2004 + A1:2007, EN3‑8:2006 und EN3-10:2009. |
+| EN 3 | Tragbare Feuerlöscher; Feuerlöschmittel, Umweltschutz, Eigenschaften, Leistungsanforderungen und Prüfungen, Ausgaben EN3-7:2004 + A1:2007, EN3-8:2006 und EN3-10:2009. |
 | EN 1501-1 | Abfallsammelfahrzeuge – allgemeine Anforderungen und Sicherheitsanforderungen – Teil 1: Hecklader, Ausgabe EN 1501-1:2011. |
 | EN ISO 7731 | Ergonomie – Gefahrensignale für öffentliche Bereiche und Arbeitsstätten – akustische Gefahrensignale, Ausgabe EN ISO 7731:2008. |
 | EN 12640 | Ladungssicherung auf Strassenfahrzeugen – Zurrpunkte an Nutzfahrzeugen zur Güterbeförderung – Mindestanforderungen und Prüfung, Ausgabe EN 12640:2001. |
 | EN 12642 | Ladungssicherung auf Strassenfahrzeugen – Aufbauten an Nutzfahrzeugen – Mindestanforderungen, Ausgabe EN 12642:2017. |
+| EN 17344 | Landmaschinen – Selbstfahrende Arbeitsmaschinen – Anforderungen an die Bremsanlage, Ausgabe EN 17344:2020. |
 | EN 60034 | Drehende elektrische Maschinen für Bahn- und Strassenfahrzeuge, Ausgabe EN 60034-1:2010. |
 
 ### 15 DIN-Normen
@@ -4202,7 +4288,7 @@ Anhang 2
 | UNECE-Reglement | Titel des Reglements mit Ergänzungen |
 |---|---|
 | UNECE-Reglement Nr. 96 | UNECE-Reglement Nr. 96 vom 15. Dezember 1995 über einheitliche Vorschriften für die Genehmigung der Motoren für land- und forstwirtschaftliche Traktoren und mobile Maschinen, die nicht für den Strassenverkehr bestimmt sind, hinsichtlich der Emissionen von Schadstoffen aus dem Motor; zuletzt geändert durch Änderungsserie 05, in Kraft seit 29. Dezember 2018 (Add.95 Rev.3 Änd.2). |
-| UNECE-Reglement Nr. 120[^968] | UNECE-Reglement Nr. 120 vom 6. April 2005 über einheitliche Vorschriften für die Genehmigung von Verbrennungsmotoren für land- und forstwirtschaftliche Traktoren sowie für mobile Maschinen und Geräte, die nicht für den Strassenverkehr bestimmt sind, hinsichtlich der Messung der Nutzleistung, des Nutzdrehmoments und des spezifischen Kraftstoffverbrauchs; zuletzt geändert durch Änderungsserie 02, in Kraft seit 29. Dezember 2018 (Add.119 Rev.2). |
+| UNECE-Reglement Nr. 120[^1014] | UNECE-Reglement Nr. 120 vom 6. April 2005 über einheitliche Vorschriften für die Genehmigung von Verbrennungsmotoren für land- und forstwirtschaftliche Traktoren sowie für mobile Maschinen und Geräte, die nicht für den Strassenverkehr bestimmt sind, hinsichtlich der Messung der Nutzleistung, des Nutzdrehmoments und des spezifischen Kraftstoffverbrauchs; zuletzt geändert durch Änderungsserie 02, in Kraft seit 29. Dezember 2018 (Add.119 Rev.2). |
 
 Anhang 3
 
@@ -4216,10 +4302,10 @@ Anhang 4
 
 (Art. 117 Abs. 2 sowie 62 Abs. 2, 144 Abs. 7 und 195 Abs. 5)
 
-| [Bild] | Das Zeichen weist schwarze Zahlen auf weissem Grund und einen roten Rand auf. Es darf retroreflektierend sein. |
-|---|---|
+|  | [Bild] | <br>Das Zeichen weist schwarze Zahlen auf weissem Grund und einen roten Rand auf.Es darf retroreflektierend sein. |
+|---|---|---|
 
-|  | zwei- und dreirädrige sowie <br>Klein- und Leichtmotorfahrzeuge sowie Anhänger | andere Fahrzeuge |
+|  | zwei- und dreirädrige sowie Klein- und Leichtmotorfahrzeuge sowie Anhänger | andere <br>Fahrzeuge |
 |---|---|---|
 | Aussendurchmesser des Zeichens | 10 cm | 20 cm |
 | Breite des roten Randes | 1,2 cm | 2,5 cm |
@@ -4259,7 +4345,7 @@ Die quadratförmige Tafel ist möglichst senkrecht und gut sichtbar an der Rück
 
 | [Bild] |  | Masse der L-Tafel für: |  |
 |---|---|---|---|
-|  |  | vierrädrige Fahrzeuge | zwei- u. dreirädrige Fzge <br>sowie Klein- u. Leichtmotorfzge. |
+|  |  | vierrädrige Fahrzeuge | zwei- u. dreirädrige Fzge sowie Klein- u. <br>Leichtmotorfzge. |
 |  | Seitenlänge des Quadrates Höhe des «L» Länge des waagrechten<br>«L»-Striches Strichbreite des «L» | 16,0 cm 10,0 cm 6,0 cm 2,0 cm | 12,0 cm 8,0 cm 5,0 cm 1,5 cm |
 
 ## 6 Winkkelle
@@ -4274,16 +4360,16 @@ Die Anzeigetafel trägt einen weissen Pfeil auf rotem Grund; beide Farben müsse
 
 (Art. 123*a* Abs. 2)
 
-| [Bild] | Der Grund der quadratischen Tafel mit abgerundeten Ecken ist hellgelb (selektivgelb) oder gelb (orangenfarbig), das Symbol und der Rand sind schwarz. Das Symbol hat demjenigen des Gefahrensignals 1.23 zu entsprechen. Seitenlänge 40 cm Randbreite 2 cm |
+| [Bild] | Der Grund der quadratischen Tafel mit abgerundeten Ecken ist hellgelb (selektivgelb) oder gelb (orangenfarbig), das <br>Symbol und der Rand sind schwarz. Das Symbol hat demjenigen des <br>Gefahrensignals 1.23 zu entsprechen. Seitenlänge 40 cm Randbreite 2 cm |
 |---|---|
 
 ## 7a Beispiele für Hinweisschilder betreffend Gurtentragpflicht
 
-(Art. 3*a*Abs. 3 VRV)
+(Art. 3*a* Abs. 3 VRV)
 
 | [Bild] | [Bild] |
 |---|---|
-| Die Symbole sind weiss, <br>der Grund blau. |  |
+| Die Symbole sind weiss, <br>der Grund blau**.** |  |
 
 ## 8 Hintere Markierungstafeln für bestimmte Motorwagen
 
@@ -4355,7 +4441,7 @@ Können bei besonderen Fahrzeugen, namentlich bei Arbeitsfahrzeugen, wegen ihrer
 
 ## 11 Zeichen für S-Verkehr
 
-(Art. 1 der V vom 20. Sept. 2002 über den S-Verkehr, VSV[^969])
+(Art. 1 der V vom 20. Sept. 2002 über den S-Verkehr, VSV[^1015])
 
 Das Zeichen ist möglichst senkrecht und gut sichtbar an der Vorder- und Rückseite des Fahrzeugs resp. der Fahrzeugkombination zu befestigen. Der Grund des quadratischen Zeichens ist rot, das «S» gelb. Die Mindestmasse betragen:
 
@@ -4387,7 +4473,7 @@ Anhang 5
 - 131 Wird bei der Überwachung des Verkehrs an einem Fahrzeug eine länger dauernde, deutlich sichtbare Rauchbildung festgestellt, so ist eine Abgas-Nachkontrolle nach Artikel 36 durchzuführen oder bei der Zulassungsbehörde zu veranlassen.
 - 132 Eine nur momentane Rauchbildung, z. B. beim Anlassen, beim Beschleunigen, beim Gangwechsel oder nach dem Ausschalten der Motorbremse, sowie eine leichte Rauchbildung in Höhen über 1000 m ü. M. ist unbeachtlich.
 
-## 2 Abgas- und Verdampfungsmessung bei Fremdzündungs- und Selbstzündungsmotoren
+## 2 Abgas- und Verdampfungsmessung bei Fremdzündungs-<br>und Selbstzündungsmotoren
 
 ### 21 Verfahren und Grenzwerte
 
@@ -4415,11 +4501,11 @@ Anhang 5
   - – der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2018/985, oder
   - – dem UNECE‑Reglement Nr. 96.
 - 211*b.*1 Ausgenommen sind Motoren von Fahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit von weniger als 6 km/h.
-- 211*c* Für Selbstzündungsmotoren von Lastwagen mit einem Gesamtgewicht bis 7,50 t und einer Höchstgeschwindigkeit bis 45 km/h genügt es, wenn sie der Richtlinie 97/68/EGoder dem UNECE-Reglement Nr. 96 entsprechen. Sie müssen in diesem Fall mit einem zur LRV[^970] konformen Partikelfilter oder einem bezüglich Emissionen gleichwertigen System ausgerüstet sein.
+- 211*c* Für Selbstzündungsmotoren von Lastwagen mit einem Gesamtgewicht bis 7,50 t und einer Höchstgeschwindigkeit bis 45 km/h genügt es, wenn sie der Richtlinie 97/68/EGoder dem UNECE-Reglement Nr. 96 entsprechen. Sie müssen in diesem Fall mit einem zur LRV[^1016] konformen Partikelfilter oder einem bezüglich Emissionen gleichwertigen System ausgerüstet sein.
 - 212 Motorräder, Leicht‑, Klein- und dreirädrige Motorfahrzeuge mit Fremd- oder Selbstzündungsmotoren müssen der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 134/2014 entsprechen. Ausgenommen sind Motorschlitten. Bei nachträglichem Umbau von Leicht- und Kleinmotorfahrzeugen auf Raupen gelten hinsichtlich der Abgasemissionen die für das Basisfahrzeug geltenden Anforderungen. Der Nachweis für das Basisfahrzeug bleibt weiterhin gültig.
 - 212*a* Fremd- und Selbstzündungsmotoren von Motorschlitten, Motoreinachsern und Motorhandwagen müssen der Verordnung (EU) 2016/1628 oder dem UNECE-Reglement Nr. 96 entsprechen.
-- 213 Für Fremd- und Selbstzündungsmotoren von Motorfahrzeugen mit einem Gesamtgewicht bis 12,0 t und einer bauartbedingten Höchstgeschwindigkeit bis 45 km/h genügt es, wenn sie der Verordnung (EU) 2016/1628 oder dem UNECE-Reglement Nr. 96 entsprechen.
-- 214 Motorfahrräder mit Fremdzündungsmotoren müssen der FAV 4[^971] entsprechen. Ausgenommen sind Motorfahrräder, für die eine Genehmigung nach den Anforderungen von Kapitel 5 der Richtlinie 97/24/EG mindestens in der Fassung der Richtlinie 2013/60/EU vorliegt oder die der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 134/2014 entsprechen.
+- 213 Für Fremd- und Selbstzündungsmotoren von Motorfahrzeugen mit einem Gesamtgewicht von 0,8 t bis 12,0 t und einer bauartbedingten Höchstgeschwindigkeit bis 45 km/h genügt es, wenn sie der Verordnung (EU) 2016/1628 oder dem UNECE-Reglement Nr. 96 entsprechen.
+- 214 Motorfahrräder mit Fremdzündungsmotoren müssen der FAV 4[^1017] entsprechen. Ausgenommen sind Motorfahrräder, für die eine Genehmigung nach den Anforderungen von Kapitel 5 der Richtlinie 97/24/EG mindestens in der Fassung der Richtlinie 2013/60/EU vorliegt oder die der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 134/2014 entsprechen.
 - 215 Das UVEK kann auch andere, nicht nach den Ziffern 211–214 durchgeführte Abgas- und Verdampfungsmessungen anerkennen, wenn sie nach Kriterien durchgeführt wurden, die den schweizerischen Vorschriften gleichwertig sind.
 - 216 Die Ziffern 211, 211*a*, 211*b*, 211*c*, 212, 213 und 215 gelten auch für Fahrzeuge, die von der Typengenehmigungspflicht befreit sind.
 
@@ -4465,7 +4551,7 @@ Anhang 6
   Alle übrigen Fahrzeuge müssen den Ziffern 3, 42 und 44 entsprechen. Ausgenommen sind:
   - a. Motorfahrräder, für die eine Genehmigung nach den technischen Anforderungen der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 134/2014 vorliegt, welche die Einhaltung des massgebenden Grenzwertes nach Ziffer 37 bestätigt;
   - b. Raupen- und eisenbereifte Fahrzeuge (z. B. Walzen) und Motoreinachser, welche die Anforderungen nach Ziffer 112 einhalten;
-  - c. Arbeitsfahrzeuge, die unter den Geltungsbereich von Anhang 1 Ziffer 11 der Maschinenlärmverordnung des UVEK vom 22. Mai 2007[^972] (MaLV) fallen, soweit deren Motoren durch die MaLV erfasst werden.
+  - c. Arbeitsfahrzeuge, die unter den Geltungsbereich von Anhang 1 Ziffer 11 der Maschinenlärmverordnung des UVEK vom 22. Mai 2007[^1018] (MaLV) fallen, soweit deren Motoren durch die MaLV erfasst werden.
 - 112 Bei Raupen- und eisenbereiften Fahrzeugen (z.B. Walzen) sowie bei Motoreinachsern genügt eine Standmessung nach Ziffer 4, deren Resultat für die Zulassung massgebend ist. Das Resultat und die Messdrehzahl sind in der Typengenehmigung oder im Datenblatt oder bei nicht typengenehmigten Fahrzeugen im Fahrzeugausweis einzutragen.
 - 113 Ausser bei den in Ziffer 112 genannten Motorfahrzeugarten ist zusätzlich eine Standmessung nach Ziffer 4 durchzuführen. Das Resultat und die Messdrehzahl sind in der Typengenehmigung oder im Datenblatt oder bei nicht typengenehmigten Fahrzeugen im Fahrzeugausweis einzutragen.
 - 114 Druckluftgeräusche werden nach Ziffer 4 im Stand gemessen.
@@ -4483,7 +4569,7 @@ Die Überprüfung der Fahrzeuge betreffend deren Übereinstimmung mit den Vorsch
 
 ### 21 Akustische Messungen
 
-- 211 Für die Messmittel, die zur Geräuschmessung verwendet werden, gelten die Messmittelverordnung vom 15. Februar 2006[^973] und die entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.
+- 211 Für die Messmittel, die zur Geräuschmessung verwendet werden, gelten die Messmittelverordnung vom 15. Februar 2006[^1019] und die entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.
 - 212 Die Messung erfolgt durch die Schallpegel-Bewertung mit der A-Kurve (L<sub>A</sub>) bei der Anzeigegeschwindigkeit «schnell»; das Ergebnis wird in Dezibel(A)-Einheiten, kurz dB(A), ausgedrückt.
 
 ### 22 Drehzahlmessgeräte
@@ -4549,7 +4635,8 @@ Abbildung 1
 - nächsten darüber gelegene Abstufung für die erste Messung zu wählen). Massgebend ist der dabei gemessene höchste Schallpegel.
 - 351.214 Bei leichten Motorwagen sind allfällig vorhandene Geländegänge (Ziff. 351.215) weder für die Bestimmung der Anzahl Abstufungen noch für die Wahl der Abstufung für die Prüfung zu berücksichtigen. Bei schweren Motorwagen sind Abstufungen, die nur mit eingeschaltetem Zusatzantrieb (Ziff. 333) eingelegt werden können oder die diesen automatisch einschalten, für die Prüfung nicht zu berücksichtigen.
 - 351.215 «Geländegänge» sind Getriebeabstufungen, die vom Fahrzeughersteller oder von der -herstellerin in seinen Unterlagen als speziell für die Verwendung im Gelände bezeichnet werden. Voraussetzung für die Anerkennung von so bezeichneten Geländegängen ist jedoch, dass das Fahrzeug – beladen auf das garantierte Gesamtgewicht – in einer Steigung von 15 Prozent in der ersten Strassenabstufung einwandfrei anfahren kann und die in den Geländegängen erreichbare Höchstgeschwindigkeit nicht mehr als 15 km/h beträgt. Ist ein Durchschalten zwischen Gelände- und Strassenabstufungen nicht möglich, so werden die Geländegänge in jedem Fall für die Geräuschmessung nicht berücksichtigt.
-- 351.22 Automatisches Getriebe mit manuell betätigter Vorwahl Bei der Prüfung muss sich der Vorwähler in der vom Hersteller oder von der Herstellerin für «normale» Fahrt empfohlenen Stellung befinden.
+- 351.22 Automatisches Getriebe mit manuell betätigter Vorwahl
+- Bei der Prüfung muss sich der Vorwähler in der vom Hersteller oder von der Herstellerin für «normale» Fahrt empfohlenen Stellung befinden.
 - 352 …
 - 353 Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von nicht mehr als 45 km/h sowie Motorfahrräder
 - Das Geräusch dieser Fahrzeuge ist zu messen, währenddem sie die Prüfstrecke zwischen den Linien AA’ und BB’ mit der tatsächlich erreichbaren Höchstgeschwindigkeit durchfahren; kann diese aus betriebstechnischen Gründen zwischen den Linien AA’ und BB’ nicht erreicht werden, so ist die Prüfstrecke mit der Geschwindigkeit zu durchfahren, welche in der nächstkleineren Getriebestufe der im Fahrbetrieb erreichbaren Höchstdrehzahl entspricht.
@@ -4635,7 +4722,9 @@ Abbildung 2
   - a. Fahrzeuge der Klassen M und N: nach Anhang I Ziffer 5.2.3 der Richtlinie 70/157/EWG, nach der Verordnung (EU) Nr. 540/2014 oder nach dem UNECE-Reglement Nr. 51;
   - b. Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge: nach der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 134/2014 oder nach dem UNECE-Reglement Nr. 41.
 
-Abbildungen 3–5 …
+Abbildungen 3–5
+
+- [tab] …
 
 ### 44 Messung von Druckluftgeräuschen
 
@@ -4664,7 +4753,7 @@ Anhang 7
 
 # Bremsen <br>Prüfverfahren und Wirkvorschriften
 
-## 1 Prüfverfahren für Fahrzeuge, die unter internationale Vorschriften fallen
+## 1 Prüfverfahren für Fahrzeuge, die unter internationale <br>Vorschriften fallen
 
 ### 11 Allgemeine Anforderungen
 
@@ -4731,7 +4820,7 @@ Die Prüfung von Fahrzeugen mit Auflaufbremsen besteht aus einem praktischen Fah
 
 ### 18 Prüfung der automatischen Blockierverhinderer (ABV)
 
-ABV-Einrichtungen an Motorwagen und deren Anhängern müssen der Verordnung (EG) Nr. 661/2009, dem UNECE-Reglement Nr. 13, dem UNECE-Reglement Nr. 13‑H oder der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen. ABV-Einrichtungen an Motorrädern müssen der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014 oder dem UNECE-Reglement Nr. 78 entsprechen.
+ABV-Einrichtungen an Motorwagen und deren Anhängern müssen der Verordnung (EU) 2019/2144, dem UNECE-Reglement Nr. 13, dem UNECE-Reglement Nr. 13-H oder der Verordnung (EU) Nr. 167/2013 und der delegierten Verordnung (EU) 2015/68 entsprechen. ABV-Einrichtungen an Motorrädern müssen der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014 oder dem UNECE-Reglement Nr. 78 entsprechen.
 
 ### 19 Umgebaute Fahrzeuge, die auf Fahrzeugen einer anderen Klasse basieren
 
@@ -4785,7 +4874,7 @@ Die Bremsprüfungen nach den Ziffern 211, 212 und 214 sind mit ausgekuppeltem Mo
 - *214* *Restbremswirkung*
 - Die Restbremswirkung der Betriebsbremsanlage muss bei Ausfall eines Teils ihrer Übertragungseinrichtung, bei einer Betätigungskraft von höchstens 700 N, mindestens betragen für Fahrzeuge der Klasse:
 
-|  | v<sub>1</sub> | beladen m/s<sup>2</sup> | leer m/s<sup>2</sup> |
+|  | v<sub>1</sub> | beladen m/s<sup>2</sup> | leer<br>m/s<sup>2</sup> |
 |---|---|---|---|
 | M<sub>2</sub> | 60 km/h | 1,5 | 1,3 |
 | M<sub>3</sub> | 60 km/h | 1,5 | 1,5 |
@@ -4821,21 +4910,24 @@ Die Bremsprüfungen nach den Ziffern 211, 212 und 214 sind mit ausgekuppeltem Mo
 - *231* *Ausgangsgeschwindigkeit*
 - Die Ausgangsgeschwindigkeit für Fahrzeuge der Klassen 1 und 2 beträgt 40 km/h. Für Fahrzeuge der Klassen 3, 4 und 5 beträgt sie 60 km/h.
 - *232* *Bremsung auf ein Rad*
-- Die Verzögerung muss bei der Bremsung mit der Vorderradbremse allein mindestens betragen für Fahrzeuge der:
-- Klasse 1: 3,4 m/s<sup>2</sup>
-- Klasse 2: 2,7 m/s<sup>2</sup>
-- Klasse 3: 4,4 m/s<sup>2</sup>
-- Klasse 4: 3,6 m/s<sup>2</sup>
-- Die Verzögerung muss bei der Bremsung mit der Hinterradbremse allein mindestens betragen für Fahrzeuge der:
-- Klassen 1 und 2: 2,7 m/s<sup>2</sup>
-- Klasse 3: 2,9 m/s<sup>2</sup>
-- Klasse 4: 3,6 m/s<sup>2</sup>
+-
+  Die Verzögerung muss bei der Bremsung mit der Vorderradbremse allein mindestens betragen für Fahrzeuge der:
+  - Klasse 1: 3,4 m/s<sup>2</sup>
+  - Klasse 2: 2,7 m/s<sup>2</sup>
+  - Klasse 3: 4,4 m/s<sup>2</sup>
+  - Klasse 4: 3,6 m/s<sup>2</sup>
+-
+  Die Verzögerung muss bei der Bremsung mit der Hinterradbremse allein mindestens betragen für Fahrzeuge der:
+  - Klassen 1 und 2: 2,7 m/s<sup>2</sup>
+  - Klasse 3: 2,9 m/s<sup>2</sup>
+  - Klasse 4: 3,6 m/s<sup>2</sup>
 - *233* *Bremsung bei teilweise kombinierten Bremsanlagen*
-- Die Verzögerung muss bei der Bremsung mit der kombinierten Bremsanlage mindestens betragen für Fahrzeuge der:
-- Klassen 1 und 2: 4,4 m/s<sup>2</sup>
-- Klasse 3: 5,1 m/s<sup>2</sup>
-- Klasse 4: 5,4 m/s<sup>2</sup>
-- Klasse 5: 5,0 m/s<sup>2</sup>
+-
+  Die Verzögerung muss bei der Bremsung mit der kombinierten Bremsanlage mindestens betragen für Fahrzeuge der:
+  - Klassen 1 und 2: 4,4 m/s<sup>2</sup>
+  - Klasse 3: 5,1 m/s<sup>2</sup>
+  - Klasse 4: 5,4 m/s<sup>2</sup>
+  - Klasse 5: 5,0 m/s<sup>2</sup>
 - *234* *Bremsung der zweiten Betriebsbremsanlage oder der Hilfsbremsanlage*
 - Die Verzögerung muss mindestens betragen: 2,5 m/s<sup>2</sup>
 - *235* *Feststellbremsanlage*
@@ -4849,7 +4941,7 @@ Die Bremsprüfungen nach den Ziffern 211, 212 und 214 sind mit ausgekuppeltem Mo
   - a. Fussbetätigt 500 N
   - b. Handbetätigt 400 N
 
-## 3 Prüfverfahren und Wirkvorschriften für Fahrzeuge, die nicht unter internationale Vorschriften fallen
+## 3 Prüfverfahren und Wirkvorschriften für Fahrzeuge, <br>die nicht unter internationale Vorschriften fallen
 
 ### 31 Betriebs-, Hilfs- und Feststellbremse
 
@@ -4867,7 +4959,7 @@ Die Bremsprüfungen nach den Ziffern 211, 212 und 214 sind mit ausgekuppeltem Mo
 - 311.32 bei von Hand betätigten Bremsen 200 N für Fahrräder und Motorfahrräder, 400 N für leichte Motorwagen, 600 N für die übrigen Fahrzeuge.
 - 311.4 Ansprech- und Schwellzeit
 - Bei einer Schnellbremsung darf die Zeitspanne zwischen dem Beginn der Bremsbetätigung und dem Zeitpunkt, in dem die Verzögerung des Fahrzeugs, die Bremskraft an der am ungünstigsten gelegenen Achse oder der Druck in dem am ungünstigsten angeordneten Radbremszylinder den für die vorgeschriebene Bremswirkung erforderlichen Wert erreicht, höchstens 0,6 Sekunden betragen.
-- *312* *Arbeitsmotorwagen und Traktoren mit einer bauartbedingten Höchstgeschwindigkeit von mehr als 30 km/h*
+- *312* *Arbeitsmotorwagen und Traktoren mit einer bauartbedingten Höchst**geschwindigkeit von mehr als 30 km/h*
 - Die Verzögerung beziehungsweise die Abbremsung der Betriebsbremse muss mindestens betragen:
 
 |  |  | m/s<sup>2</sup> | Prozent |
@@ -4986,7 +5078,7 @@ Anhang 8
 
 ## 1 Unnötige Teile
 
-- 11 Frontschutzbügel an Fahrzeugen, die nicht der Richtlinie 2005/66/EG beziehungsweise der Verordnung Nr. 78/2009/EG unterstehen (Art. 104a Abs. 3), müssen so ausgestaltet sein, dass sie bei Kollisionen, namentlich mit Fussgängern, Fussgängerinnen, Zweiradfahrern oder Zweiradfahrerinnen, keine zusätzliche Verletzungsgefahr darstellen.
+- 11 Frontschutzbügel an Fahrzeugen, die nicht der Verordnung (EU) 2019/2144 unterstehen (Art. 104*a* Abs. 3), müssen so ausgestaltet sein, dass sie bei Kollisionen, namentlich mit Fussgängern, Fussgängerinnen, Zweiradfahrern oder Zweiradfahrerinnen, keine zusätzliche Verletzungsgefahr darstellen.
 - 12 Zierfiguren auf Bughaube und Radabdeckungen, inbegriffen abstrakte Gebilde, Halb- und Dreiviertelfiguren, sind untersagt; ausser wenn sie an geschützter Stelle angebracht sind, so dass ein Körper ungehindert darüber gleiten kann oder wenn sie auf leichten Druck hin ausweichen und so keine Verletzungsgefahr bilden.
 - 13 Verzierungen, die sich mehr als 3 cm über die umgebende Karosseriefläche erheben, sind nur gestattet, wenn sie ebenso breit wie hoch und abgerundet sind und in der Längsrichtung eine fliessende Begrenzungslinie ohne Verkröpfungen und dergleichen aufweisen. Verzierungen, die weniger als 3 cm hoch sind, sind gestattet, wenn sie keine scharfen Schneiden, Spitzen, Haken oder Vorsprünge aufweisen.
 
@@ -5036,11 +5128,11 @@ Bei land- und forstwirtschaftlichen Traktoren beträgt die freie Höhe für die 
 
 |  | Vordersitze | Rücksitze |
 |---|---|---|
-| – leichte Motorwagen | 0,38 m | 0,38 m |
-| – schwere Motorwagen (ausgenommen Gesellschaftswagen) | 0,45 m | 0,38 m |
-| – Kleinbusse | 0,45 m | 0,40 m |
-| – Schulbusse | 0,30 m | 0,30 m |
-| – Gesellschaftswagen siehe Ziffern 331.1 und 331.2 |  |  |
+| – leichte Motorwagen | [tab]0,38 m | [tab]0,38 m |
+| – schwere Motorwagen<br>(ausgenommen Gesellschaftswagen) | [tab]0,45 m | [tab]0,38 m |
+| – Kleinbusse | [tab]0,45 m | [tab]0,40 m |
+| – Schulbusse | [tab]0,30 m | [tab]0,30 m |
+| – Gesellschaftswagen siehe Ziffern 331.1<br>und 331.2 | [tab] | [tab] |
 
 ### 23 Lenkradabstand
 
@@ -5062,12 +5154,15 @@ Bei land- und forstwirtschaftlichen Traktoren beträgt die freie Höhe für die 
 
 ### 25 Personengewichte
 
--
-  Das für die Bestimmung der Platzzahl massgebende Personengewicht für Mitfahrer und Mitfahrerinnen beträgt 75 kg, ausgenommen bei:
-  - – Kleinbussen 71 kg
-  - – Kleinbussen mit Stehplätzen 68 kg
-  - – Schulbussen 40 kg
-  - – Gesellschaftswagen siehe Ziffer 321
+- Das für die Bestimmung der Platzzahl massgebende Personengewicht für Mitfahrer und Mitfahrerinnen beträgt 75 kg, ausgenommen bei:
+
+| – Kleinbussen | 71 kg |
+|---|---|
+| – Kleinbussen mit Stehplätzen | 68 kg |
+| – Personenwagen | 68 kg |
+| – Lieferwagen | 68 kg |
+| – Schulbussen | 40 kg |
+| – Gesellschaftswagen | siehe Ziffer 321 |
 
 ### 26 Stehplätze bei Kleinbussen
 
@@ -5083,7 +5178,7 @@ Die Grundfläche eines Stehplatzes muss mindestens 0,125 m<sup>2</sup> betragen.
 - 311.3 Klasse III: Gesellschaftswagen für mehr als 22 Fahrgäste, die ausschliesslich für die Beförderung sitzender Fahrgäste gebaut sind.
 - 311.4 Klasse A: Gesellschaftswagen für bis zu 22 Fahrgäste, die zur Beförderung stehender Fahrgäste ausgelegt sind; ein Fahrzeug dieser Klasse verfügt über Sitze und es müssen Stehplätze vorhanden sein.
 - 311.5 Klasse B: Gesellschaftswagen für bis zu 22 Fahrgäste, die nicht zur Beförderung stehender Fahrgäste ausgelegt sind; in einem Fahrzeug dieser Klasse sind keine Stehplätze vorhanden.
-- 312 Bei Gesellschaftswagen muss zwischen den Sitzen ein Längsgang von mindestens 0,24 m Breite vorhanden sein. Die Sitze dürfen jedoch nach der Fahrzeugmitte verschoben werden, wenn sie unbelastet leicht in ihre ursprüngliche Lage bewegt werden können.
+- 312 Bei Gesellschaftswagen muss zwischen den Sitzen ein Längsgang von mindestens 0,24 m Breite vorhanden sein. Die Sitze dürfen jedoch nach der Fahrzeugmitte verschoben werden, wenn sie unbelastet leicht in ihre ursprüngliche Lage bewegt werden können. Für Fahrzeuge, die im konzessionierten Linienverkehr eingesetzt werden, müssen die Mindestmasse der Gangbreite dem UNECE-Reglement Nr. 107 entsprechen. Die Zulassungsbehörde kann bei betrieblicher Notwendigkeit für Schulbusse nach Artikel 123*a*, die auch im Linienverkehr betrieben werden, eine Gangbreite von 0,24 m bewilligen.
 
 ### 32 Belastungen
 
@@ -5104,12 +5199,12 @@ Die Grundfläche eines Stehplatzes muss mindestens 0,125 m<sup>2</sup> betragen.
 |---|---|---|---|---|
 | 331.1 | Einzelsitze |  |  |  |
 | 331.11 | Breite des Sitzpolsters | 0,40 m | 0,40 m | 0,45 m |
-| 331.12 | Breite des verfügbaren Raumes, gemessen auf einer waagrechten Ebene entlang der Rückenlehne in einer Höhe zwischen 0,27 m und 0,65 m oberhalb des unbelasteten Sitzpolsters | <br><br><br><br>0,50 m | <br><br><br><br>0,50 m | <br><br><br><br>0,50 m |
-|  | Bei Fahrzeugen mit einer Breite von bis zu 2,35 m | <br>0,40 m | <br>0,40 m | <br>0,40 m |
+| 331.12 | Breite des verfügbaren Raumes,<br>gemessen auf einer waagrechten Ebene entlang der Rückenlehne in einer Höhe zwischen 0,27 m und 0,65 m oberhalb des unbelasteten Sitzpolsters | <br><br><br><br>0,50 m | <br><br><br><br>0,50 m | <br><br><br><br>0,50 m |
+|  | Bei Fahrzeugen mit einer Breite <br>von bis zu 2,35 m | <br>0,40 m | <br>0,40 m | <br>0,40 m |
 | 331.2 | Sitzbänke für zwei oder mehr Fahrgäste |  |  |  |
 | 331.21 | Breite des Sitzpolsters | 0,40 m | 0,40 m | 0,45 m |
-| 331.22 | Breite des verfügbaren Raumes, gemessen auf einer waagrechten Ebene entlang der Rückenlehne in einer Höhe zwischen 0,27 m und 0,65 m oberhalb des unbelasteten Sitzpolsters | <br><br><br><br>0,45 m | <br><br><br><br>0,45 m | <br><br><br><br>0,45 m |
-|  | Bei Fahrzeugen mit einer Breite von bis zu 2,35 m | <br>0,40 m | <br>0,40 m | <br>0,40 m |
+| 331.22 | Breite des verfügbaren Raumes,<br>gemessen auf einer waagrechten Ebene entlang der Rückenlehne in einer Höhe zwischen 0,27 m und 0,65 m oberhalb des unbelasteten Sitzpolsters | <br><br><br><br>0,45 m | <br><br><br><br>0,45 m | <br><br><br><br>0,45 m |
+|  | Bei Fahrzeugen mit einer Breite <br>von bis zu 2,35 m | <br>0,40 m | <br>0,40 m | <br>0,40 m |
 | 331.3 | Tiefe des Sitzkissens | 0,35 m | 0,40 m | 0,40 m |
 
 - 331.4 Höhe des Sitzkissens
@@ -5131,9 +5226,9 @@ Die Grundfläche eines Stehplatzes muss mindestens 0,125 m<sup>2</sup> betragen.
 - 332.14 die Fläche aller Teile des Bodens, bei denen die Neigung mehr als 8 Prozent beträgt; bei Niederflurfahrzeugen darf die Neigung bis jeweils 2 m vor und hinter der Hinterachse 12,5 Prozent betragen;
 - 332.15 die Flächen aller Bereiche, die für stehende Mitfahrer und Mitfahrerinnen nicht zugänglich sind, wenn alle Sitze besetzt sind;
 - 332.16 die Fläche aller Bereiche, deren lichte Höhe über dem Fussboden weniger als 1,80 m beträgt (hierbei werden die Haltegriffe nicht berücksichtigt);
-- 332.17 der Bereich vor der vertikalen Ebene durch die Mitte der Sitzfläche des Führersitzes (in dessen hinterster Stellung) und durch den Mittelpunkt des auf der gegenüberliegenden Seite des Fahrzeuges angebrachten äusseren Rückspiegels;
+- 332.17 der Bereich vor der vertikalen Ebene durch die Mitte der Sitzfläche des Führersitzes (in dessen hinterster Stellung);
 - 332.18 der Bereich von 0,30 m vor jedem Sitz bzw. 0,225 m bei doppelstöckigen Gesellschaftswagen vor den auf den Radkasten quer zur Fahrtrichtung angeordneten Sitzen;
-- 332.19 jeder Teil der Fussbodenoberfläche, auf den kein Rechteck von 0,40 m × 0,30 m gelegt werden kann.
+- 332.19 jeder Teil der Fussbodenoberfläche, auf den kein Rechteck von 0,40 m x 0,30 m gelegt werden kann.
 - 332.2 …
 - 332.3 bei Fahrzeugen der Klasse II sind alle Bereiche, die sich nicht in den Gängen befinden, zusätzlich zu der Ziffer 332.1 abzuziehen.
 - 332.4 Grundfläche für Stehplätze (S<sub>Sp</sub>)
@@ -5187,10 +5282,10 @@ Anhang 10
 | Rückfahrlichter | weiss, hellgelb oder gelb |
 | Kontrollschildbeleuchtung | weiss |
 | Nebelschlusslichter | rot |
-| Pedal- und Speichenlichter an Fahrrädern und Motorfahrrädern | gelb |
+| Pedal- und Speichenlichter an Fahrrädern <br>und Motorfahrrädern | gelb |
 | Pedal- und Speichenrückstrahler | gelb |
 | Übrige Lichter und Rückstrahler | rot |
-| Retroreflektierende Kennzeichnung von Speichen an Fahrrädern und Motorfahrrädern | weiss |
+| Retroreflektierende Kennzeichnung von <br>Speichen an Fahrrädern und Motorfahrrädern | weiss |
 | Richtungsblinker und Warnblinker | rot oder gelb |
 | 113 Seitwärts wirkende: |  |
 | Rückstrahler, Markierlichter sowie Warnlichter an Türen | rot oder gelb |
@@ -5198,7 +5293,7 @@ Anhang 10
 | Pedal- und Speichenlichter an Fahrrädern und Motorfahrrädern | gelb |
 | Retroreflektierende Kennzeichnung von Reifen, Speichen und Felgen an Fahrrädern und Motorfahrrädern | weiss |
 | 114 Arbeitslichter, beleuchtete Strecken- und Fahrzieltafeln | weiss, hellgelb oder gelb |
-| 115 Kennlampen für Taxis, Pannenlampen und Notfallkennzeichen für Arztfahrzeuge, Gefahrenlichter sowie Rückstrahler von Fahrradanhängern, sofern sie nicht den Ziffern 111 und 112 entsprechen. | gelb |
+| 115 Kennlampen für Taxis, Pannenlampen und Notfallkennzeichen für Arztfahrzeuge, Gefahren-<br>lichter sowie Rückstrahler von Fahrradanhängern, sofern sie nicht den Ziffern 111 und 112 entsprechen. | gelb |
 | Taxikennlampen dürfen mit Bewilligung der kantonalen Behörde andere Farben (jedoch nicht rot) aufweisen, wenn dies aus Kontrollgründen erforderlich ist. |  |
 | 116 Blaulicht für vortrittsberechtigte Fahrzeuge | blau |
 
@@ -5225,9 +5320,9 @@ Anhang 10
 |---|---|---|
 | 311 | bei Abblendlichtern | 0,50 m |
 | 312 | bei Stand‑, Schluss‑, Brems- und Markierlichtern sowie bei Richtungsblinkern | 0,35 m |
-|  | bei Schluss- und Bremslichtern von Motorrädern, Leicht‑, Klein- und dreirädrigen Motorfahrzeugen | 0,25 m |
+|  | bei Schluss- und Bremslichtern von Motorrädern, Leicht‑,<br>Klein- und dreirädrigen Motorfahrzeugen | 0,25 m |
 | 313 | bei Nebel- und Nebelschlusslichtern sowie Rückstrahlern | 0,25 m |
-| 314 | bei Rückfahrlichtern, ausgenommen an Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub>mit einer Länge bis 6 m | 0,25 m |
+| 314 | bei Rückfahrlichtern, ausgenommen an Fahrzeugen der <br>Klassen M<sub>1</sub> und N<sub>1</sub>mit einer Länge bis 6 m | 0,25 m |
 | 32 | Der Abstand des oberen Randes der Leuchtfläche vom Boden darf höchstens betragen: |  |
 | 321 | bei Abblend- und Nebellichtern | 1,20 m |
 |  | bei Abblend- und Nebellichtern von land- und forstwirtschaftlichen Motorfahrzeugen, wenn es die Form des Aufbaus erfordert, und bei Abblendlichtern von Geländefahrzeugen der Klasse N<sub>3</sub> | 1,50 m |
@@ -5259,21 +5354,23 @@ Anhang 10
 
 - Die Fernlichter müssen bei einer Messdistanz von 25 m die Beleuchtungsstärken in LUX (Ix) gemäss nachstehender Tabelle aufweisen. Für Fernlichter an Fahrzeugen, deren Geschwindigkeit 45 km/h nicht übersteigen kann, gelten nur die Höchstwerte.
 
-| Messort | Motorwagen | Motorräder, Leicht‑, Klein- <br>und dreirädrige Motorfahrzeuge |  |
+| Messort | Motorwagen | Motorräder, Leicht‑, Klein- und dreirädrige Motorfahrzeuge |  |
 |---|---|---|---|
 |  |  | Höchstgeschwindigkeit von: |  |
 |  |  | > 30 km/h | ≤ 30 km/h |
-| – Zentrum des Fernlichtbündels | min. 32* | min. 16* | min. 8* |
+| – Zentrum des Fernlichtbündels | [tab]min. 32* | [tab]min. 16* | [tab]min. 8* |
+|  |  | Höchstgeschwindigkeit von: |  |
+|  |  | > 30 km/h | ≤ 30 km/h |
 | – 1,125 m links und rechts davon | min. 16* | min. 8* | min. 4* |
 | – 2,25 m links und rechts davon | min. 4* | min. 2* | min. 1* |
-| – Höchstwert für alle Fernlichter eines Fahrzeugs zusammen | <br>480 | <br>240 | <br>240 |
+| – Höchstwert für alle Fernlichter <br>eines Fahrzeugs zusammen | <br>480 | <br>240 | <br>240 |
 | * Wert für ein Licht |  |  |  |
 
 ### 42 Abblend- und Nebellichter
 
 - Bei einer Messdistanz von 25 m muss die Beleuchtungsstärke der Abblend- und Nebellichter in LUX (Ix) innerhalb der Werte gemäss nachstehender Tabelle liegen. Nebellichter müssen den Mindestwert nicht erreichen. Abblendlichter an land- und forstwirtschaftlichen Traktoren sowie an Motorwagen, deren Geschwindigkeit 30 km/h nicht übersteigt, müssen wenigstens 50 Prozent des für Motorwagen vorgeschriebenen Mindestwertes erreichen. Dies gilt nicht für Motorräder, Leicht‑, Klein- und dreirädrige Motorfahrzeuge. Die Höchstwerte dürfen nicht überschritten werden.
 
-| Messort | Motorwagen | Motorräder, Leicht‑, Klein- <br>und dreirädrige Motorfahrzeuge |  |
+| Messort | Motorwagen | Motorräder, Leicht‑, Klein- und dreirädrige Motorfahrzeuge |  |
 |---|---|---|---|
 |  |  | Höchstgeschwindigkeit von: |  |
 |  |  | > 30 km/h | ≤ 30 km/h |
@@ -5286,7 +5383,7 @@ Anhang 10
 | Art der Vorrichtung | Lichtstärke in Candela (cd) <br>in der optischen Achse |  |
 |---|---|---|
 |  | mindestens | höchstens |
-| *Standlichter* und nach vorn gerichtete *Markierlichter* | 4 | 60 |
+| *Standlichter* und nach vorn gerichtete <br>*Markier**lichter* | 4 | 60 |
 | *Schlusslichter** sowie *nach* hinten gerichtete Markierlichter | 4 | 12 |
 | *Parklichter* |  |  |
 | – nach vorne | 2 | 60 |
@@ -5317,6 +5414,11 @@ Anhang 10
 | nach hinten | 50 | 350 |
 | – gemäss Anordnung III |  |  |
 | nach vorn | 175 | 700 |
+| [tab] |  |  |
+| [tab] |  |  |
+| [tab] |  |  |
+| [tab] |  |  |
+| [tab] |  |  |
 | nach hinten | 0,3 | 200 |
 | – gemäss Anordnung IV | 0,3 | 200 |
 | * Sind Schluss- und Bremslichter gleicher Farbe in einer Vorrichtung vereinigt, so muss die Lichtstärke des Bremslichtes fünfmal grösser sein als diejenige des Schlusslichtes. |  |  |
@@ -5360,12 +5462,12 @@ Anordnung III
 
 Anordnung IV
 
-| [Bild] | Für alle Fahrzeuge zulässig. Distanz der seitlichen Blinker vom vorderen Fahrzeugrand höchstens 2,50 m |
+| [Bild] | Für alle Fahrzeuge zulässig. Distanz der seitlichen<br>Blinker vom vorderen Fahrzeugrand höchstens 2,50 m |
 |---|---|
 
 Anordnung V
 
-| [Bild] | Nur für Fahrzeuge bis 6 m Länge zulässig. Distanz der seitlichen Blinker vom vorderen Fahrzeugrand höchstens 2,50 m. Die leuchtende Fläche der mitblinkenden seitlichen Markierlichter muss mindestens je 12,5 cm<sup>2</sup><br>betragen. |
+| [Bild] | Nur für Fahrzeuge bis 6 m Länge zulässig. Distanz der seitlichen Blinker vom vorderen Fahrzeugrand<br>höchstens 2,50 m. Die<br>leuchtende Fläche der<br>mitblinkenden seitlichen Markierlichter muss<br>mindestens je 12,5 cm<sup>2</sup><br>betragen. |
 |---|---|
 
 ### 52 Motorräder
@@ -5374,7 +5476,7 @@ Anordnung I …
 
 Anordnung II
 
-| [Bild] | Minimalabstand zwischen den Blinkern vorne 24 cm hinten 18 cm |
+| [Bild] | Minimalabstand zwischen den Blinkern vorne 24 cm<br>hinten 18 cm |
 |---|---|
 
 ### 53 Motorräder mit Seitenwagen
@@ -5385,20 +5487,21 @@ Anordnung I
 
 Anordnung II
 
-| [Bild] | Der Wert von 5° für den toten Winkel der Sichtbarkeit des seitlichen Zusatz-Richtungsblinkers nach hinten ist eine obere Grenze. Dieser Wert kann auf 10° erhöht werden, wenn 5° nicht eingehalten werden können. d ≤ 1,80 m |
+| [Bild] | Der Wert von 5° für den<br>toten Winkel der Sichtbarkeit des seitlichen Zusatz-Richtungsblinkers nach<br>hinten ist eine obere Grenze. Dieser Wert kann auf 10°<br>erhöht werden, wenn 5° nicht eingehalten werden können. d ≤ 1,80 m |
 |---|---|
 
 Anordnung III
 
-| [Bild] | Der Wert von 5° für den toten Winkel der Sichtbarkeit des seitlichen Zusatz-Richtungsblinkers nach hinten ist eine obere Grenze. Dieser Wert kann auf 10° erhöht werden, wenn 5° nicht eingehalten werden können. d ≤ 2,60 m |
+| [Bild] | Der Wert von 5° für den<br>toten Winkel der Sichtbarkeit des seitlichen Zusatz-Richtungsblinkers nach<br>hinten ist eine obere Grenze. Dieser Wert kann auf 10°<br>erhöht werden, wenn 5° nicht eingehalten werden können. d ≤ 2,60 m |
 |---|---|
 
 Anordnung IV
 
-| [Bild] | Der Wert von 10° für die Sichtbarkeit der vorderen Richtungsblinker nach innen kann bei Fahrzeugen mit einer Breite über alles von nicht mehr als 1,40 m auf 3° verringert werden. |
+| [Bild] | Der Wert von 10° für die Sichtbarkeit der vorderen Richtungsblinker nach innen kann bei Fahrzeugen mit<br>einer Breite über alles von nicht mehr als 1,40 m auf 3° verringert werden. |
 |---|---|
 
-- Kategorien der Richtungsblinker:
+Kategorien der Richtungsblinker:
+
 - Kategorie 1 für vordere Richtungsblinker
 - Kategorie 2 für hintere Richtungsblinker
 - Kategorie 5 für seitliche Zusatz-Richtungsblinker
@@ -5408,15 +5511,14 @@ Anordnung IV
 | [Bild] | . |
 |---|---|
 
-## 6 Sichtwinkel für Stand‑, Schluss‑, Brems‑, Markier‑, Park- und Nebelschlusslichter
+## 6 Sichtwinkel für Stand‑, Schluss‑, Brems‑, Markier‑, Park- und<br>Nebelschlusslichter
 
 - **61** Die vertikalen Sichtwinkel müssen bei allen Fahrzeugarten beidseits der Horizontalebene je 15°, bei Nebelschlusslichtern je 5°, bei Markierlichtern 5° nach oben und 20° nach unten betragen. Für Stand‑, Schluss‑, Brems‑, Markier- und Parklichter genügt ein Sichtwinkel von 5° nach unten, wenn die Anbauhöhe weniger als 0,75 m beträgt. Bei zusätzlichen, hoch angeordneten Schluss- und Bremslichtern genügt ein Sichtwinkel von 5° nach oben, sofern die Anbauhöhe mindestens 2,10 m beträgt. Bei seitlichen Markierlichtern, welche mit den Richtungsblinkern mitblinken, müssen die vertikalen Sichtwinkel nach unten und nach oben 10° betragen.
 - **62** Die horizontalen Sichtwinkel müssen bei mitblinkenden seitlichen Markierlichtern der Anordnung V in Ziffer 51 entsprechen. Für vordere und hintere Markierlichter müssen sie lediglich nach aussen 80° betragen. Für die übrigen Beleuchtungsvorrichtungen richten sich die horizontalen Sichtwinkel nach folgenden Anordnungen:
 
 ### 63 Für Stand- und Schlusslichter
 
-- Bei Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub>können die horizontalen Sichtwinkel nach aussen auf 45° reduziert werden, wenn vorne bzw. hinten ergänzende seitliche Markierlichter mit einer Leuchtfläche von mindestens je 12,5 cm<sup>2</sup> angebracht sind.
-- Bei Anhängern muss der innere Sichtwinkel mindestens 5° betragen
+- Bei Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub>können die horizontalen Sichtwinkel nach aussen auf 45° reduziert werden, wenn vorne bzw. hinten ergänzende seitliche Markierlichter mit einer Leuchtfläche von mindestens je 12,5 cm<sup>2</sup> angebracht sind. Bei Anhängern muss der innere Sichtwinkel mindestens 5° betragen
 
 ### 64 Für Bremslichter
 
@@ -5448,10 +5550,10 @@ Anordnung IV
 
 | Fahrzeugart | Belastung | Distanz der Einstellwand |  |
 |---|---|---|---|
-|  |  | europäische Abblendlichter <br>und Nebellichter | amerikanische <br>Abblendlichter |
+|  |  | europäische Abblendlichter und <br>Nebellichter | amerikanische<br>Abblendlichter |
 | Personenwagen mit Verstelleinrichtung | leer | 5,00 m | 7,50 m |
 | Personenwagen ohne Verstelleinrichtung | 1 Person auf dem hinteren Sitz | 5,00 m | 7,50 m |
-| Gesellschaftswagen und Kleinbusse | leer | 5,00 m | 7,50 m |
+| Gesellschaftswagen <br>und Kleinbusse | leer | 5,00 m | 7,50 m |
 | Liefer- und Lastwagen mit Verstelleinrichtung | leer | 5,00 m | 7,50 m |
 | Liefer- und Lastwagen ohne Verstelleinrichtung | vollbeladen leer | 5,00 m 3,00 m | 7,50 m 5,00 m |
 | Traktoren | mit vollbeladenem Zentralanhänger in den übrigen Fällen | 5,00 m 3,00 m | 7,50 m 5,00 m |
@@ -5476,13 +5578,14 @@ Anhang 11
 
 ## 1 Allgemeine Bestimmungen
 
-Die obligatorischen Warnvorrichtungen müssen der Verordnung (EG) Nr. 661/2009, der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014 oder dem UNECE-Reglement Nr. 28 entsprechen.
+Die obligatorischen Warnvorrichtungen müssen der Verordnung (EU) 2019/2144, der Verordnung (EU) Nr. 168/2013 und der delegierten Verordnung (EU) Nr. 3/2014 oder dem UNECE-Reglement Nr. 28 entsprechen.
 
 Wechseltönige Zweiklanghörner von vortrittsberechtigten Fahrzeugen, wechseltönige Dreiklanghörner sowie Warnvorrichtungen für Überfallwarnanlagen müssen zusätzlich die Bestimmungen von Ziffer 3, 4 oder 5 erfüllen.
 
 ### 11 Überprüfung der Anforderungen
 
-- Bei der Immatrikulation neuer Fahrzeuge und bei deren Nachprüfung genügt eine Messung unter folgenden Mess- und Betriebsbedingungen:
+Bei der Immatrikulation neuer Fahrzeuge und bei deren Nachprüfung genügt eine Messung unter folgenden Mess- und Betriebsbedingungen:
+
 - 111 die Vorrichtung muss rasch ansprechen,
 - 112 die Anforderungen der in Ziffer 1 genannten Vorschriften müssen erfüllt sein,
 - 113 die in den Ziffern 2–6 aufgeführten Schallpegel-Werte müssen im eingebauten Zustand eingehalten sein.
@@ -5537,11 +5640,11 @@ Anhang 12
 - **11** Die elektrische Anlage muss die grundlegenden Anforderungen und geltenden Normen im Bereich der elektromagnetischen Verträglichkeit erfüllen.
 - **12**
   Die Anforderungen der folgenden, für die Fahrzeugart massgebenden Regelungen müssen eingehalten sein:
-  - a. Verordnung (EG) Nr. 661/2009;
+  - a. Verordnung (EU) 2019/2144;
   - b. Verordnung (EU) Nr. 168/2013 und delegierte Verordnung (EU) Nr. 44/2014;
   - c. Verordnung (EU) Nr. 167/2013 und delegierte Verordnung (EU) 2015/208; oder
   - d. UNECE-Reglement Nr. 10.
-- **13** Soweit Ausrüstungen, die in Fahrzeugen montiert oder benutzt werden können, in dieser Verordnung nicht geregelt sind, gilt die Verordnung vom 25. November 2015[^974] über die elektromagnetische Verträglichkeit.
+- **13** Soweit Ausrüstungen, die in Fahrzeugen montiert oder benutzt werden können, in dieser Verordnung nicht geregelt sind, gilt die Verordnung vom 25. November 2015[^1020] über die elektromagnetische Verträglichkeit.
 
 Anhang 13
 
@@ -5592,7 +5695,7 @@ Anhang 13
 [^10]: Ausdruck gemäss Art. 1 Ziff. 7 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998 (AS 1998 1796). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^11]: Ausdruck gemäss Art. 1 Ziff. 7 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998 (AS 1998 1796).
 [^12]: Fassung gemäss Ziff. I 3 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7065).
-[^13]: Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1677).
+[^13]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1677).
 [^14]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1677).
 [^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^16]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
@@ -5606,880 +5709,880 @@ Anhang 13
 [^24]: SR 455.1
 [^25]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
 [^26]: SR 510.710
-[^27]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2109).
-[^28]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^29]: SR 734.26
-[^30]: SR 741.11
-[^31]: SR 741.21
-[^32]: SR 741.31
-[^33]: SR 741.412
-[^34]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^35]: SR 741.413
-[^36]: [AS 1986 1836; 1987 1168; 1990 1488; 1993 3127; 1994 167 Ziff. IV; 1995 4425 Anhang 1 Ziff. II 7; 1998 1796 Art. 1 Ziff. 11. AS 2007 4477 Ziff. I 76]
-[^37]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^38]: SR 741.435.4
-[^39]: SR 741.511
-[^40]: SR 741.51
-[^41]: Fassung gemäss Art. 29 Abs. 2 Ziff. 2 der V vom 29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse, in Kraft seit 1. Jan. 2003 (AS 2002 4212).
-[^42]: SR 741.621
-[^43]: SR 814.318.142.1
-[^44]: SR 822.221
-[^45]: Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
-[^46]: SR 822.222
-[^47]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^48]: SR 741.414
-[^49]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^50]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^51]: Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. Mai 2012 (AS 2012 1825).
-[^52]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^53]: Ausdruck gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^54]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^55]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^56]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^57]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^58]: Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^59]: Ausdruck gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003 (AS 2002 3216). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^60]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^61]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^62]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^27]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^28]: SR 725.111
+[^29]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^30]: SR 734.26
+[^31]: SR 741.11
+[^32]: SR 741.21
+[^33]: SR 741.31
+[^34]: SR 741.412
+[^35]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^36]: SR 741.413
+[^37]: [AS 1986 1836; 1987 1168; 1990 1488; 1993 3127; 1994 167 Ziff. IV; 1995 4425 Anhang 1 Ziff. II 7; 1998 1796 Art. 1 Ziff. 11. AS 2007 4477 Ziff. I 76]
+[^38]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^39]: SR 930.111
+[^40]: SR 741.435.4
+[^41]: SR 741.511
+[^42]: SR 741.51
+[^43]: Fassung gemäss Art. 29 Abs. 2 Ziff. 2 der V vom 29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse, in Kraft seit 1. Jan. 2003 (AS 2002 4212).
+[^44]: SR 741.621
+[^45]: SR 814.318.142.1
+[^46]: SR 822.221
+[^47]: Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
+[^48]: SR 822.222
+[^49]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^50]: SR 741.414
+[^51]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
+[^52]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^53]: Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. Mai 2012 (AS 2012 1825).
+[^54]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^55]: Ausdruck gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^56]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^57]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^58]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^59]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^60]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^61]: SR 741.511
+[^62]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
 [^63]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^64]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111). Siehe jedoch Art. 222c.
-[^65]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^66]: Satz aufgehoben durch Ziff. I der V vom 6. Sept. 2000, mit Wirkung seit 15. Okt. 2000 (AS 2000 2433).
-[^67]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^68]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^69]: Fassung gemäss Ziff. II der V vom 6. Mai 1998, in Kraft seit 15. Mai 1998 (AS 1998 1465).
-[^70]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^71]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^72]: SR 741.11
-[^73]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^74]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^75]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^76]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^77]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^78]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^79]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^80]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^81]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^82]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^83]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^64]: Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^65]: Ausdruck gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003 (AS 2002 3216). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^66]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^67]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^68]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^69]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^70]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111). Siehe jedoch Art. 222c.
+[^71]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^72]: Aufgehoben durch Ziff. I der V vom 22. Dez. 2023, mit Wirkung seit 1. April 2024 (AS 2024 30).
+[^73]: Satz aufgehoben durch Ziff. I der V vom 6. Sept. 2000, mit Wirkung seit 15. Okt. 2000 (AS 2000 2433).
+[^74]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^75]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^76]: Fassung gemäss Ziff. II der V vom 6. Mai 1998, in Kraft seit 15. Mai 1998 (AS 1998 1465).
+[^77]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^78]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^79]: SR 741.11
+[^80]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^81]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^82]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^83]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
 [^84]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^85]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^86]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^87]: Ausdruck gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^88]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^89]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253). Die Berichtigung vom 19. Febr. 2019 betrifft nur den französischen Text (AS 2019 685).
-[^90]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^91]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^92]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^93]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^94]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^95]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^96]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^97]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^98]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^99]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^100]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^101]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^102]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^103]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^104]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^105]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
-[^106]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
-[^107]: Ausdruck gemäss Ziff. I Abs. 2 der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^108]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^85]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^86]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^87]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^88]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^89]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^90]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^91]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^92]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
+[^93]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^94]: Ausdruck gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^95]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^96]: SR 741.11
+[^97]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^98]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^99]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^100]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^101]: SR 725.111
+[^102]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253). Die Berichtigung vom 19. Febr. 2019 betrifft nur den französischen Text (AS 2019 685).
+[^103]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^104]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^105]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^106]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^107]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^108]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
 [^109]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^110]: Eingefügt durch Ziff. I der V vom 15. April 2015 (AS 2015 1321). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^111]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^112]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^113]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^114]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^115]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^116]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^117]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^118]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^119]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^120]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^121]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^122]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2109).
-[^123]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^124]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^125]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^126]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^127]: Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1938).
-[^128]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^129]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^130]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). ). Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^131]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^132]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^133]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^134]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^135]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^136]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^137]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^138]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^139]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^140]: SR 741.11
-[^141]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^142]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^143]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^144]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^145]: SR 741.51
-[^146]: SR 745.11
-[^147]: Tritt zu einem späteren Zeitpunkt in Kraft.
-[^148]: SR 741.511
-[^149]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^150]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^151]: Eingefügt durch Ziff. I vom 15. Juni 2001, in Kraft seit 1. Juni 2002 (AS 2002 1181).
-[^152]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
-[^153]: SR 822.222
-[^154]: SR 741.621
-[^155]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
-[^156]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
-[^157]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
-[^158]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
-[^159]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
-[^160]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
-[^161]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
-[^162]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
-[^163]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018 (AS 2019 253). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^164]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^165]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^166]: Aufgehoben durch Ziff. I der V vom 15. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1321).
-[^167]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen, in Kraft seit 1. März 2005 (AS 2005 1167).
-[^168]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^169]: Eingefügt durch Ziff. I vom 15. Juni 2001 (AS 2002 1181). Aufgehoben durch Ziff. I der V vom 17. Dez. 2021, mit Wirkung seit 1. April 2022 (AS 2022 14).
-[^170]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^171]: Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
-[^172]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^173]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^174]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^175]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^176]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^177]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^178]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^179]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^180]: Eingefügt durch Ziff. I vom 15. Juni 2001 (AS 2002 1181). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^181]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^182]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^183]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^184]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^185]: SR 741.511
-[^186]: Eingefügt durch Ziff. III 1 der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^187]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
-[^188]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^189]: SR 814.318.142.1
-[^190]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
-[^191]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^192]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
-[^193]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
-[^194]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
-[^195]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
-[^196]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^197]: SR 741.412
-[^198]: SR 741.413
-[^199]: SR 741.414
-[^200]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^201]: SR 741.621
-[^202]: SR 0.741.10
-[^203]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^204]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^205]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^206]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^207]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^208]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^209]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^210]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^211]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^212]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^213]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^214]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^215]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^216]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^217]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^218]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^219]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^220]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^221]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^222]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^110]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^111]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^112]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^113]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^114]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^115]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^116]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^117]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^118]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^119]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^120]: Ausdruck gemäss Ziff. I Abs. 2 der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^121]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^122]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^123]: Eingefügt durch Ziff. I der V vom 15. April 2015 (AS 2015 1321). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^124]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^125]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^126]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^127]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^128]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^129]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^130]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^131]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^132]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^133]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^134]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^135]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^136]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^137]: SR 725.111
+[^138]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^139]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
+[^140]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^141]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^142]: Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1938).
+[^143]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^144]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^145]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). ). Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^146]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^147]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^148]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^149]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^150]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^151]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^152]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^153]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^154]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^155]: SR 741.11
+[^156]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^157]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^158]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^159]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^160]: SR 741.51
+[^161]: SR 745.11
+[^162]: Tritt zu einem späteren Zeitpunkt in Kraft.
+[^163]: SR 741.511
+[^164]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^165]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^166]: Eingefügt durch Ziff. I vom 15. Juni 2001, in Kraft seit 1. Juni 2002 (AS 2002 1181).
+[^167]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
+[^168]: SR 822.222
+[^169]: SR 741.621
+[^170]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
+[^171]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
+[^172]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
+[^173]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^174]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
+[^175]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
+[^176]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
+[^177]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
+[^178]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Juli 2017 (AS 2016 5133).
+[^179]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018 (AS 2019 253). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^180]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^181]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^182]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
+[^183]: Aufgehoben durch Ziff. I der V vom 15. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1321).
+[^184]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen, in Kraft seit 1. März 2005 (AS 2005 1167).
+[^185]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^186]: Eingefügt durch Ziff. I vom 15. Juni 2001 (AS 2002 1181). Aufgehoben durch Ziff. I der V vom 17. Dez. 2021, mit Wirkung seit 1. April 2022 (AS 2022 14).
+[^187]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^188]: Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. Febr. 2017 (AS 2015 465).
+[^189]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^190]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^191]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^192]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^193]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^194]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^195]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^196]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^197]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^198]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^199]: Eingefügt durch Ziff. I vom 15. Juni 2001 (AS 2002 1181). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
+[^200]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
+[^201]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^202]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^203]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^204]: SR 741.511
+[^205]: Eingefügt durch Ziff. III 1 der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^206]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
+[^207]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^208]: SR 814.318.142.1
+[^209]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
+[^210]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^211]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
+[^212]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
+[^213]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
+[^214]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7089).
+[^215]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^216]: SR 741.412
+[^217]: SR 741.413
+[^218]: SR 741.414
+[^219]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^220]: SR 741.621
+[^221]: SR 0.741.10
+[^222]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^223]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^224]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
 [^225]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^226]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^227]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^228]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^229]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^230]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^231]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^232]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^233]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^234]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^235]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^236]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^237]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^226]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^227]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^228]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^229]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^230]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^231]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^232]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^233]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^234]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^235]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^236]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^237]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
 [^238]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^239]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^240]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^241]: Eingefügt durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 3567). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^242]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^243]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^244]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^245]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^246]: Die Texte dieser Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^247]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^248]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^249]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^239]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^240]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^241]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^242]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^243]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^244]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^245]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^246]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^247]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^248]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^249]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^250]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^251]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^252]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003 (AS 2002 3216).
-[^253]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^254]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^255]: Ausdruck gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^256]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^257]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253). Diese Änd. wurde in der in der AS genannten Bestimmung vorgenommen.
-[^258]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^259]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^260]: Aufgehoben durch Ziff. I der V vom 10. Juni 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4111).
-[^261]: Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^262]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^263]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^264]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^265]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^266]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^267]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^268]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^269]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^270]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^271]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^272]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^273]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^274]: Eingefügt durch Ziff. II 1 der V vom 22. Febr. 2017, in Kraft seit 1. April 2017 (AS 2017 1657). Die Berichtigung vom 4. April 2017 betrifft nur den italienischen Text (AS 2017 2291).
-[^275]: SR 832.30
+[^251]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^252]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^253]: Aufgehoben durch Ziff. I der V vom 22. Dez. 2023, mit Wirkung seit 1. April 2024 (AS 2024 30).
+[^254]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^255]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^256]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^257]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^258]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^259]: Eingefügt durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 3567). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^260]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^261]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^262]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^263]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^264]: Die Texte dieser Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^265]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^266]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^267]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^268]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^269]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^270]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003 (AS 2002 3216).
+[^271]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^272]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^273]: Ausdruck gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^274]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^275]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253). Diese Änd. wurde in der in der AS genannten Bestimmung vorgenommen.
 [^276]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^277]: Aufgehoben durch Ziff. I der V vom 6. Sept. 2000, mit Wirkung seit 15. Okt. 2000 (AS 2000 2433).
-[^278]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^279]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^280]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^277]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^278]: Aufgehoben durch Ziff. I der V vom 10. Juni 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4111).
+[^279]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^280]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
 [^281]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^282]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^283]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^284]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^285]: SR 814.412.2
-[^286]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
-[^287]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^288]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^282]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^283]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^284]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^285]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^286]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^287]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^288]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^289]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^290]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^291]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^292]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^293]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^294]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^295]: Ausdruck gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^296]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^297]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^290]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^291]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^292]: Eingefügt durch Ziff. II 1 der V vom 22. Febr. 2017, in Kraft seit 1. April 2017 (AS 2017 1657). Die Berichtigung vom 4. April 2017 betrifft nur den italienischen Text (AS 2017 2291).
+[^293]: SR 832.30
+[^294]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^295]: Aufgehoben durch Ziff. I der V vom 6. Sept. 2000, mit Wirkung seit 15. Okt. 2000 (AS 2000 2433).
+[^296]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^297]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
 [^298]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^299]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^300]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^301]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^302]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^303]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^304]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^305]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^299]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30). Diese Änd. wurde im ganzen Erlass (ausser Anhang 2) berücksichtigt.
+[^300]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^301]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^302]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
+[^303]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^304]: SR 814.412.2
+[^305]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
 [^306]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^307]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^308]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^309]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^310]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^311]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^312]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^313]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^314]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^315]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^316]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^317]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^318]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^319]: Ausdruck gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^307]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^308]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^309]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^310]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^311]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^312]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^313]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^314]: Ausdruck gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^315]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^316]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^317]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^318]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^319]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
 [^320]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^321]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^322]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^323]: Fassung gemäss Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
-[^324]: Fassung gemäss Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
-[^325]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^326]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^327]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^328]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^329]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^330]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^331]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^332]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^333]: Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. Mai 2012 (AS 2012 1825).
-[^334]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^335]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^336]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^337]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^338]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^339]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^340]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^341]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^342]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^343]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^344]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^345]: Ursprünglich Abs. 3bis. Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^346]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^347]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^348]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^349]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^350]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^351]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^352]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^321]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^322]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^323]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^324]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^325]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^326]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^327]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^328]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^329]: Aufgehoben durch Ziff. I der V vom 22. Dez. 2023, mit Wirkung seit 1. April 2024 (AS 2024 30).
+[^330]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^331]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^332]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^333]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^334]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^335]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
+[^336]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^337]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^338]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^339]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^340]: Ausdruck gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^341]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^342]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^343]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^344]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^345]: Fassung gemäss Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
+[^346]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^347]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^348]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^349]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^350]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^351]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^352]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
 [^353]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^354]: Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^355]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^356]: Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^354]: Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. Mai 2012 (AS 2012 1825).
+[^355]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^356]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
 [^357]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^358]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^359]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^360]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^361]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^362]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^363]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^364]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^365]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^366]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^367]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^368]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^369]: SR 784.101.2
-[^370]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^371]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^372]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^373]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^374]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^375]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^376]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^377]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^378]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^379]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^380]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^381]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^382]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^383]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^384]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^385]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^386]: Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3567).
-[^387]: Eingefügt durch Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3567).
-[^388]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^389]: Fassung gemäss Ziff. II der V vom 6. Mai 1998, in Kraft seit 15. Mai 1998 (AS 1998 1465).
-[^390]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2888).
-[^391]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 7. Mai 2017 (AS 2017 2651).
-[^392]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^393]: Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
-[^394]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^395]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
-[^396]: Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
-[^397]: Eingefügt durch Ziff. I der V vom 30. Juni 2004 (AS 2004 3525). Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2109).
-[^398]: Eingefügt durch Ziff. I der V vom 5. April 2017 (AS 2017 2651). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^399]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. April 2022 bis zum 31. Dez. 2030 (AS 2022 14).
-[^400]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^401]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^402]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^403]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^404]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^405]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^406]: Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
+[^359]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^360]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^361]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^362]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^363]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^364]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^365]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^366]: Ursprünglich Abs. 3bis. Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^367]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^368]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^369]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^370]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^371]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^372]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^373]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^374]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^375]: Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^376]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^377]: Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^378]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^379]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^380]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^381]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^382]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^383]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^384]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^385]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^386]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
+[^387]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^388]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^389]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^390]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^391]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^392]: SR 784.101.2
+[^393]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^394]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^395]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^396]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^397]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^398]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^399]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^400]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^401]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^402]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^403]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^404]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^405]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^406]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
 [^407]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^408]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^409]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^410]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^411]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^412]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^413]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^414]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^415]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^416]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^417]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^418]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^419]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^420]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^421]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^422]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^423]: SR 822.221
-[^424]: SR 822.222
-[^425]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^426]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
-[^427]: SR 741.31
-[^428]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
-[^429]: Eingefügt durch Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
-[^430]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
-[^431]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^432]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^433]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 3218). Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2109).
+[^408]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^409]: Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3567).
+[^410]: Eingefügt durch Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3567).
+[^411]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^412]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^413]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^414]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^415]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^416]: Fassung gemäss Ziff. II der V vom 6. Mai 1998, in Kraft seit 15. Mai 1998 (AS 1998 1465).
+[^417]: Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2888).
+[^418]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 7. Mai 2017 (AS 2017 2651).
+[^419]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^420]: Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
+[^421]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^422]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
+[^423]: Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
+[^424]: Eingefügt durch Ziff. I der V vom 30. Juni 2004 (AS 2004 3525). Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2109).
+[^425]: Eingefügt durch Ziff. I der V vom 5. April 2017 (AS 2017 2651). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^426]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. April 2022 bis zum 31. Dez. 2030 (AS 2022 14).
+[^427]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^428]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^429]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^430]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^431]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^432]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^433]: Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
 [^434]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^435]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^436]: Eingefügt durch Ziff. I der V vom 30. Juni 2004 (AS 2004 3525). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^435]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^436]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
 [^437]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^438]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^439]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^440]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^441]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^442]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^443]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^444]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^445]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^446]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^447]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^448]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^449]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^450]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^451]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^452]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^453]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^454]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^455]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^456]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^457]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^458]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^459]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^460]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^461]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^438]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^439]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^440]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^441]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^442]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^443]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^444]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^445]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^446]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^447]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^448]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^449]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^450]: SR 822.221
+[^451]: SR 822.222
+[^452]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^453]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
+[^454]: SR 741.31
+[^455]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
+[^456]: Eingefügt durch Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
+[^457]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
+[^458]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^459]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^460]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 3218). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^461]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
 [^462]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^463]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^464]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^465]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^466]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^467]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^468]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^469]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^470]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^471]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^472]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^473]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^474]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^475]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^476]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^477]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^478]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^479]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^480]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^481]: Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
-[^482]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^483]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^484]: RS 741.51
-[^485]: Eingefügt durch Ziff. I der V vom 6. März 2000, in Kraft seit 1. April 2000 (AS 2000 1034).
-[^486]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^487]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^463]: Eingefügt durch Ziff. I der V vom 30. Juni 2004 (AS 2004 3525). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^464]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^465]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^466]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^467]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^468]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^469]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^470]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^471]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^472]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^473]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^474]: SR 741.511
+[^475]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^476]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^477]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^478]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^479]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^480]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^481]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^482]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^483]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^484]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^485]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^486]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^487]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
 [^488]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^489]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^490]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^491]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^489]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^490]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^491]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
 [^492]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^493]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^494]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^495]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^496]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^497]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008 (AS 2008 355). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^498]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^499]: Aufgehoben durch Ziff. I der V vom 10. Juni 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4111).
-[^500]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^501]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^502]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2109). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^503]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^504]: Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
-[^505]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2109). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^506]: SR 741.11
-[^507]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^508]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^509]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^510]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^511]: Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. Mai 2012 (AS 2012 1825).
-[^512]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^513]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^514]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^515]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^516]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^517]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^518]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^493]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^494]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^495]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4515). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^496]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^497]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^498]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^499]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^500]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^501]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^502]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^503]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^504]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^505]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^506]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^507]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^508]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^509]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^510]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^511]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^512]: Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
+[^513]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^514]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^515]: RS 741.51
+[^516]: Eingefügt durch Ziff. I der V vom 6. März 2000 (AS 2000 1034). Aufgehoben durch Ziff. I der V vom 22. Dez. 2023, mit Wirkung seit 1. April 2024 (AS 2024 30).
+[^517]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^518]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
 [^519]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^520]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^520]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
 [^521]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^522]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^523]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^524]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^525]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^526]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^527]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^528]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^529]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^530]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
-[^531]: SR 741.11
-[^532]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^533]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010 (AS 2009 5705).
-[^534]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^535]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^536]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^537]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^538]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^539]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^540]: Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^541]: Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^542]: Aufgehoben durch Ziff. I der V vom 2. Sept. 1998, mit Wirkung seit 1. Okt. 1998 (AS 1998 2352).
-[^543]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^544]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^545]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^546]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^547]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^548]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^549]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^550]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^551]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^552]: SR 741.621
+[^522]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^523]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^524]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^525]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^526]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^527]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^528]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008 (AS 2008 355). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^529]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018 (AS 2019 253). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^530]: Aufgehoben durch Ziff. I der V vom 10. Juni 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4111).
+[^531]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^532]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^533]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2109). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^534]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^535]: Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
+[^536]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2109). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^537]: SR 741.11
+[^538]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^539]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^540]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^541]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^542]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^543]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^544]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^545]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^546]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^547]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^548]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^549]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
+[^550]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^551]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^552]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^553]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^554]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^555]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^556]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^557]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^558]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^559]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^560]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^561]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^562]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^563]: Fassung gemäss Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
-[^564]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008 (AS 2008 355). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^565]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^566]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^567]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^568]: Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. Mai 2012 (AS 2012 1825).
+[^554]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^555]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^556]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^557]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
+[^558]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^559]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^560]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^561]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^562]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^563]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^564]: SR 741.11
+[^565]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^566]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010 (AS 2009 5705).
+[^567]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^568]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
 [^569]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^570]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^571]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^572]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^573]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^574]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^575]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^576]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^577]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^570]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^571]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^572]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^573]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^574]: Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^575]: Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^576]: Aufgehoben durch Ziff. I der V vom 2. Sept. 1998, mit Wirkung seit 1. Okt. 1998 (AS 1998 2352).
+[^577]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
 [^578]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^579]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^580]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^581]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^582]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^583]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^584]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^585]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^586]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^579]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^580]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^581]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^582]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^583]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^584]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
+[^585]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
+[^586]: SR 741.621
 [^587]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^588]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^589]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^590]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^591]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^592]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^593]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^594]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^595]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^596]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^597]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^598]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^599]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^600]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^601]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^602]: Fassung gemäss Ziff. I der V vom 2. Sept 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^603]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^604]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^605]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^606]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^607]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^608]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^609]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^610]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^588]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^589]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^590]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^591]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^592]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^593]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^594]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^595]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^596]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^597]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^598]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^599]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^600]: Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. Mai 2012 (AS 2012 1825).
+[^601]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^602]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^603]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^604]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^605]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^606]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^607]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^608]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^609]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^610]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^611]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^612]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^613]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^614]: Aufgehoben durch Ziff. I der V vom 10. Juni 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4111).
-[^615]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^616]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^617]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^618]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^619]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^620]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^621]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^622]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^623]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^624]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^625]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^626]: Eingefügt durch Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^627]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^628]: Satz aufgehoben durch Ziff. I der V vom 2. Sept. 1998, mit Wirkung seit 1. Okt. 1998 (AS 1998 2352).
-[^629]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^630]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^631]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^632]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^633]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^634]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^612]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^613]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^614]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^615]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^616]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^617]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^618]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^619]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^620]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^621]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^622]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^623]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^624]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^625]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^626]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^627]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^628]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^629]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^630]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^631]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^632]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^633]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^634]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
 [^635]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^636]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^637]: Eingefügt durch Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^638]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^639]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^640]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^641]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^642]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^643]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^636]: Fassung gemäss Ziff. I der V vom 2. Sept 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^637]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^638]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^639]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^640]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^641]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^642]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^643]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
 [^644]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^645]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^646]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^647]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^648]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^649]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^650]: Eingefügt durch Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^651]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^652]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^653]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^654]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^655]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^656]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^657]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^658]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^659]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^660]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^661]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^662]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^663]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^664]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
-[^665]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4939).
-[^666]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^667]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^668]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
-[^669]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4939).
-[^670]: Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4939).
-[^671]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^672]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^673]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^674]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^675]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^676]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^677]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^678]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^645]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^646]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^647]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^648]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^649]: Aufgehoben durch Ziff. I der V vom 10. Juni 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4111).
+[^650]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^651]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^652]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^653]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^654]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^655]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 5133). Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^656]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^657]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^658]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^659]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^660]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^661]: Eingefügt durch Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^662]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^663]: Satz aufgehoben durch Ziff. I der V vom 2. Sept. 1998, mit Wirkung seit 1. Okt. 1998 (AS 1998 2352).
+[^664]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^665]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^666]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
+[^667]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^668]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^669]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^670]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^671]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^672]: Eingefügt durch Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^673]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^674]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^675]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^676]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
+[^677]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
+[^678]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
 [^679]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^680]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^681]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^682]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^683]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^684]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^685]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^686]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^687]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^688]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^689]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^690]: Eingefügt durch Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
-[^691]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^692]: Fassung gemäss Ziff. II der V vom 6. Mai 1998, in Kraft seit 15. Mai 1998 (AS 1998 1465).
-[^693]: Fassung gemäss Ziff. II der V vom 6. Mai 1998, in Kraft seit 15. Mai 1998 (AS 1998 1465).
-[^694]: SR 741.11
-[^695]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 7. Mai 2017 (AS 2017 2651).
-[^696]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^697]: Aufgehoben durch Ziff. I der V vom 6. Sept. 2000, mit Wirkung seit 15. Okt. 2000 (AS 2000 2433).
-[^698]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^699]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^700]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2109). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^701]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^702]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^703]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^704]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^681]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^682]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^683]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^684]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^685]: Eingefügt durch Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^686]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^687]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^688]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^689]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^690]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^691]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^692]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^693]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^694]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^695]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^696]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^697]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^698]: Aufgehoben durch Ziff. I der V vom 22. Dez. 2023, mit Wirkung seit 1. April 2024 (AS 2024 30).
+[^699]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^700]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^701]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^702]: Aufgehoben durch Ziff. I der V vom 22. Dez. 2023, mit Wirkung seit 1. April 2024 (AS 2024 30).
+[^703]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
+[^704]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4939).
 [^705]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^706]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^707]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^708]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^709]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^710]: Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^711]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^712]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^713]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^714]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^715]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^716]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010 (AS 2009 5705).
-[^717]: Aufgehoben durch Ziff. I der V vom 16. Jan. 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 355).
-[^718]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^719]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^720]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^721]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^722]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^723]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^724]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^706]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^707]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^708]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4939).
+[^709]: Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4939).
+[^710]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^711]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^712]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^713]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^714]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^715]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^716]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^717]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^718]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^719]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2024 (AS 2022 14).
+[^720]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^721]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
+[^722]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
+[^723]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
+[^724]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^725]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^726]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^727]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^728]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^729]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^730]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^731]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^732]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^733]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^726]: Fassung gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^727]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
+[^728]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^729]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^730]: Eingefügt durch Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1321).
+[^731]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^732]: Fassung gemäss Ziff. II der V vom 6. Mai 1998, in Kraft seit 15. Mai 1998 (AS 1998 1465).
+[^733]: Fassung gemäss Ziff. II der V vom 6. Mai 1998, in Kraft seit 15. Mai 1998 (AS 1998 1465).
 [^734]: SR 741.11
-[^735]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^736]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^737]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^738]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^735]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 7. Mai 2017 (AS 2017 2651).
+[^736]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^737]: Aufgehoben durch Ziff. I der V vom 6. Sept. 2000, mit Wirkung seit 15. Okt. 2000 (AS 2000 2433).
+[^738]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
 [^739]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^740]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^741]: Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^742]: Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^743]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^744]: Ausdruck gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^745]: Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^746]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^747]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^748]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^740]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2109). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^741]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^742]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^743]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^744]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^745]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^746]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^747]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^748]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^749]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^750]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^751]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
+[^750]: Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^751]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
 [^752]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^753]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
-[^754]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^755]: Aufgehoben durch Ziff. I der V vom 2. Sept. 1998, mit Wirkung seit 1. Okt. 1998 (AS 1998 2352).
-[^756]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^757]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
-[^758]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
-[^759]: Aufgehoben durch Ziff. I der V vom 2. Sept. 1998, mit Wirkung seit 1. Okt. 1998 (AS 1998 2352).
-[^760]: Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^761]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^762]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^763]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^764]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^765]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^766]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^767]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^768]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^769]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
-[^770]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^771]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^772]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010 (AS 2009 5705).
-[^773]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
-[^774]: Aufgehoben durch Ziff. I der V vom 2. März 2012, mit Wirkung seit 1. Mai 2012 (AS 2012 1825).
-[^775]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^776]: SR 741.11
-[^777]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2473).
-[^778]: Aufgehoben durch Ziff. I der V vom 17. Dez. 2021, mit Wirkung seit 1. April 2022 (AS 2022 14).
-[^779]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^780]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^781]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^782]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^783]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^784]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^785]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
-[^786]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
-[^787]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^788]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^789]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^790]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^791]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^792]: Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4939).
-[^793]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^794]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^795]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^796]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^797]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^798]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^799]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^800]: SR 741.11
-[^801]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
-[^802]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2109). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^803]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^804]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^805]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^806]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
-[^807]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^808]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^809]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^810]: SR 741.511
-[^811]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^812]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^813]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^814]: Fassung gemäss Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
-[^815]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2109).
-[^816]: Eingefügt durch Ziff. I der V vom 29. März 2006 (AS 2006 1677). Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^817]: Fassung gemäss Ziff. II 2 der V vom 22. Okt. 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2404).
-[^818]: Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
-[^819]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
-[^820]: Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Aug. 2003 (AS 2003 1819).
-[^821]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
-[^822]: Eingefügt durch Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Okt. 2000 (AS 2000 2290).
-[^823]: SR 641.811
-[^824]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
-[^825]: Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Aug. 2003 (AS 2003 1819).
-[^826]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
-[^827]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
-[^828]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1677).
-[^829]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^830]: Eingefügt durch Ziff. I der V des UVEK vom 22. Aug. 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3431).
-[^831]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
-[^832]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
-[^833]: Analog zur Richtlinie 2003/97/EG bzw. 2007/38/EG
-[^834]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
-[^835]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
-[^836]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
-[^837]: Aufgehoben durch Ziff. I der V vom 21. Jan. 2015, mit Wirkung seit 1. April 2015 (AS 2015 465).
-[^838]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2473).
-[^839]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
-[^840]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^841]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
-[^842]: SR 822.221
-[^843]: Tritt am 1. April 2024 in Kraft.
-[^844]: Eingefügt durch Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
-[^845]: SR 822.221
-[^846]: [AS 1969 821; 1972 1577, 1748; 1975 541 Ziff. II 2; 1976 2611; 1979 1922; 1981 572 Art. 72 Ziff. 3; 1982 495, 531 Ziff. II; 1983 627 Art. 88 Ziff. 1; 1984 1338; 1985 608; 1986 1833; 1989 410 Ziff. II 2, 1195; 1991 78 Ziff. III; 1992 536; 1994 167 Ziff. II, 214 Ziff. I und II, 816 Ziff. II 3, 1326]
-[^847]: [AS 1975 1763; 1991 2233]
-[^848]: [AS 1982 474; 1985 460 Ziff. II, 703]
-[^849]: [AS 1986 1866; 1989 496; 1993 240; 1994 167 Ziff. V]
-[^850]: Die Änderungen können unter AS 1995 4425 konsultiert werden.
-[^851]: AS 2019 477
-[^852]: AS 2005 3765
-[^853]: AS 2005 3765
-[^854]: AS 2005 3765
-[^855]: AS 2005 3765
-[^856]: AS 2005 3765
-[^857]: AS 2005 3765
-[^858]: AS 2005 3765
-[^859]: AS 2011 891
-[^860]: AS 2005 3765
-[^861]: AS 2005 3765
-[^862]: AS 2011 891
-[^863]: AS 2005 3765
-[^864]: AS 2005 3765
-[^865]: AS 2005 3765
-[^866]: AS 2005 3765
-[^867]: AS 2005 3765
-[^868]: AS 2005 3765
-[^869]: AS 2005 3765
-[^870]: AS 2005 3765
-[^871]: AS 2005 3765
-[^872]: AS 2005 3765
-[^873]: AS 2005 3765
-[^874]: AS 2005 3765
-[^875]: AS 2005 3765
-[^876]: AS 2005 3765
-[^877]: AS 2005 3765
-[^878]: AS 2005 3765
-[^879]: AS 2005 3765
-[^880]: AS 2005 3765
-[^881]: AS 2005 3765
-[^882]: AS 2005 3765
-[^883]: AS 2005 3765
-[^884]: AS 2005 3765
-[^885]: AS 2011 891
-[^886]: AS 2005 3765
-[^887]: AS 2005 3765
-[^888]: AS 2005 3765
-[^889]: AS 2005 3765
-[^890]: AS 2005 3765
-[^891]: AS 2005 3765
-[^892]: AS 2005 3765
-[^893]: AS 2005 3765
-[^894]: AS 2005 3765
-[^895]: AS 2005 3765
-[^896]: AS 2005 3765
-[^897]: AS 2005 3765
+[^753]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^754]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^755]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^756]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^757]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010 (AS 2009 5705).
+[^758]: Aufgehoben durch Ziff. I der V vom 16. Jan. 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 355).
+[^759]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^760]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^761]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^762]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^763]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^764]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^765]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^766]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^767]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^768]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^769]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^770]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^771]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^772]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433). Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^773]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^774]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^775]: SR 741.11
+[^776]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^777]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^778]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^779]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^780]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^781]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^782]: Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^783]: Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^784]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^785]: Ausdruck gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^786]: Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^787]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^788]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^789]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^790]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^791]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^792]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
+[^793]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^794]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
+[^795]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^796]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^797]: Aufgehoben durch Ziff. I der V vom 2. Sept. 1998, mit Wirkung seit 1. Okt. 1998 (AS 1998 2352).
+[^798]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^799]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
+[^800]: Eingefügt durch Ziff. I der V vom 2. März 2012 (AS 2012 1825). Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
+[^801]: Aufgehoben durch Ziff. I der V vom 2. Sept. 1998, mit Wirkung seit 1. Okt. 1998 (AS 1998 2352).
+[^802]: Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^803]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^804]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^805]: Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^806]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^807]: Eingefügt durch Ziff. I der V vom 10. Juni 2005 (AS 2005 4111). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^808]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^809]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^810]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^811]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Mai 2019 (AS 2019 253).
+[^812]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^813]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^814]: Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010 (AS 2009 5705).
+[^815]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Mai 2019 (AS 2019 253).
+[^816]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^817]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^818]: SR 741.11
+[^819]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2473).
+[^820]: Aufgehoben durch Ziff. I der V vom 17. Dez. 2021, mit Wirkung seit 1. April 2022 (AS 2022 14).
+[^821]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^822]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^823]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^824]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^825]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^826]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
+[^827]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^828]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^829]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 253).
+[^830]: Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^831]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^832]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^833]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
+[^834]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^835]: Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4939).
+[^836]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^837]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^838]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^839]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^840]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^841]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^842]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^843]: SR 741.11
+[^844]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4693).
+[^845]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2109). Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^846]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^847]: Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^848]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^849]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2016, mit Wirkung seit 15. Jan. 2017 (AS 2016 5133).
+[^850]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^851]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^852]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^853]: SR 741.511
+[^854]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009 (AS 2009 5705). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^855]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^856]: Eingefügt durch Ziff. I der V vom 29. März 2006 (AS 2006 1677). Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^857]: SR 930.111
+[^858]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^859]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^860]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^861]: Fassung gemäss Ziff. II 2 der V vom 22. Okt. 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2404).
+[^862]: Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
+[^863]: Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
+[^864]: Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Aug. 2003 (AS 2003 1819).
+[^865]: Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+[^866]: Eingefügt durch Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Okt. 2000 (AS 2000 2290).
+[^867]: SR 641.811
+[^868]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3218).
+[^869]: Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Aug. 2003 (AS 2003 1819).
+[^870]: Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4111).
+[^871]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4515).
+[^872]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1677).
+[^873]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^874]: Eingefügt durch Ziff. I der V des UVEK vom 22. Aug. 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3431).
+[^875]: Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
+[^876]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 355).
+[^877]: Analog zur Richtlinie 2003/97/EG bzw. 2007/38/EG
+[^878]: Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5705).
+[^879]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^880]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. April 2015 (AS 2015 465).
+[^881]: Aufgehoben durch Ziff. I der V vom 21. Jan. 2015, mit Wirkung seit 1. April 2015 (AS 2015 465).
+[^882]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2473).
+[^883]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
+[^884]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^885]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 253).
+[^886]: SR 822.221
+[^887]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2024 (AS 2022 14).
+[^888]: Eingefügt durch Ziff. I der V vom 9. Juni 2023, in Kraft seit 15. Juli 2023 (AS 2023 327).
+[^889]: SR 822.221
+[^890]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
+[^891]: SR 741.511
+[^892]: [AS 1969 821; 1972 1577, 1748; 1975 541 Ziff. II 2; 1976 2611; 1979 1922; 1981 572 Art. 72 Ziff. 3; 1982 495, 531 Ziff. II; 1983 627 Art. 88 Ziff. 1; 1984 1338; 1985 608; 1986 1833; 1989 410 Ziff. II 2, 1195; 1991 78 Ziff. III; 1992 536; 1994 167 Ziff. II, 214 Ziff. I und II, 816 Ziff. II 3, 1326]
+[^893]: [AS 1975 1763; 1991 2233]
+[^894]: [AS 1982 474; 1985 460 Ziff. II, 703]
+[^895]: [AS 1986 1866; 1989 496; 1993 240; 1994 167 Ziff. V]
+[^896]: Die Änderungen können unter AS 1995 4425 konsultiert werden.
+[^897]: AS 2019 477
 [^898]: AS 2005 3765
 [^899]: AS 2005 3765
-[^900]: AS 2011 891
+[^900]: AS 2005 3765
 [^901]: AS 2005 3765
 [^902]: AS 2005 3765
 [^903]: AS 2005 3765
@@ -6488,7 +6591,7 @@ Anhang 13
 [^906]: AS 2005 3765
 [^907]: AS 2005 3765
 [^908]: AS 2011 891
-[^909]: AS 2011 891
+[^909]: AS 2005 3765
 [^910]: AS 2005 3765
 [^911]: AS 2005 3765
 [^912]: AS 2005 3765
@@ -6505,52 +6608,98 @@ Anhang 13
 [^923]: AS 2005 3765
 [^924]: AS 2005 3765
 [^925]: AS 2005 3765
-[^926]: AS 2011 891
-[^927]: AS 2011 891
-[^928]: AS 2011 891
-[^929]: AS 2011 891
-[^930]: AS 2011 891
+[^926]: AS 2005 3765
+[^927]: AS 2005 3765
+[^928]: AS 2005 3765
+[^929]: AS 2005 3765
+[^930]: AS 2005 3765
 [^931]: AS 2011 891
-[^932]: AS 2011 891
-[^933]: AS 2011 891
-[^934]: AS 2011 891
-[^935]: AS 2011 891
-[^936]: AS 2011 891
-[^937]: AS 2014 2611
-[^938]: AS 2014 2611
-[^939]: AS 2014 2611
-[^940]: AS 2014 2611
-[^941]: AS 2014 2611
-[^942]: AS 2014 2611
-[^943]: AS 2014 2611
-[^944]: AS 2015 2435
-[^945]: AS 2015 2435
-[^946]: AS 2016 3693
-[^947]: AS 2016 3693
-[^948]: AS 2016 3693
-[^949]: AS 2017 3793
-[^950]: AS 2017 3793
-[^951]: AS 2017 3793
-[^952]: AS 2017 3793
-[^953]: AS 2017 3793
-[^954]: AS 2019 477
-[^955]: AS 2019 477
-[^956]: AS 2019 477
-[^957]: AS 2019 477
-[^958]: AS 2020 495
-[^959]: AS 2020 495
-[^960]: AS 2020 495
-[^961]: AS 2020 495
-[^962]: AS 2020 495
-[^963]: AS 2021 211
-[^964]: AS 2021 211
-[^965]: AS 2021 211
-[^966]: AS 2021 211
-[^967]: AS 2021 211
-[^968]: AS 2011 891
-[^969]: SR 741.631
-[^970]: SR814.318.142.1
-[^971]: SR 741.435.4
-[^972]: SR 814.412.2
-[^973]: SR 941.210
-[^974]: SR 734.5
+[^932]: AS 2005 3765
+[^933]: AS 2005 3765
+[^934]: AS 2005 3765
+[^935]: AS 2005 3765
+[^936]: AS 2005 3765
+[^937]: AS 2005 3765
+[^938]: AS 2005 3765
+[^939]: AS 2005 3765
+[^940]: AS 2005 3765
+[^941]: AS 2005 3765
+[^942]: AS 2005 3765
+[^943]: AS 2005 3765
+[^944]: AS 2005 3765
+[^945]: AS 2005 3765
+[^946]: AS 2011 891
+[^947]: AS 2005 3765
+[^948]: AS 2005 3765
+[^949]: AS 2005 3765
+[^950]: AS 2005 3765
+[^951]: AS 2011 891
+[^952]: AS 2005 3765
+[^953]: AS 2005 3765
+[^954]: AS 2011 891
+[^955]: AS 2011 891
+[^956]: AS 2005 3765
+[^957]: AS 2005 3765
+[^958]: AS 2005 3765
+[^959]: AS 2005 3765
+[^960]: AS 2005 3765
+[^961]: AS 2005 3765
+[^962]: AS 2005 3765
+[^963]: AS 2005 3765
+[^964]: AS 2005 3765
+[^965]: AS 2005 3765
+[^966]: AS 2005 3765
+[^967]: AS 2005 3765
+[^968]: AS 2005 3765
+[^969]: AS 2005 3765
+[^970]: AS 2005 3765
+[^971]: AS 2005 3765
+[^972]: AS 2011 891
+[^973]: AS 2011 891
+[^974]: AS 2011 891
+[^975]: AS 2011 891
+[^976]: AS 2011 891
+[^977]: AS 2011 891
+[^978]: AS 2011 891
+[^979]: AS 2011 891
+[^980]: AS 2011 891
+[^981]: AS 2011 891
+[^982]: AS 2011 891
+[^983]: AS 2014 2611
+[^984]: AS 2014 2611
+[^985]: AS 2014 2611
+[^986]: AS 2014 2611
+[^987]: AS 2014 2611
+[^988]: AS 2014 2611
+[^989]: AS 2014 2611
+[^990]: AS 2015 2435
+[^991]: AS 2015 2435
+[^992]: AS 2016 3693
+[^993]: AS 2016 3693
+[^994]: AS 2016 3693
+[^995]: AS 2017 3793
+[^996]: AS 2017 3793
+[^997]: AS 2017 3793
+[^998]: AS 2017 3793
+[^999]: AS 2017 3793
+[^1000]: AS 2019 477
+[^1001]: AS 2019 477
+[^1002]: AS 2019 477
+[^1003]: AS 2019 477
+[^1004]: AS 2020 495
+[^1005]: AS 2020 495
+[^1006]: AS 2020 495
+[^1007]: AS 2020 495
+[^1008]: AS 2020 495
+[^1009]: AS 2021 211
+[^1010]: AS 2021 211
+[^1011]: AS 2021 211
+[^1012]: AS 2021 211
+[^1013]: AS 2021 211
+[^1014]: AS 2011 891
+[^1015]: SR 741.631
+[^1016]: SR814.318.142.1
+[^1017]: SR 741.435.4
+[^1018]: SR 814.412.2
+[^1019]: SR 941.210
+[^1020]: SR 734.5
