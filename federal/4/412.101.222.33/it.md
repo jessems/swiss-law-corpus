@@ -4,8 +4,8 @@ sr: "412.101.222.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/528"
 title: "Ordinanza della SEFRI del 30 agosto 2019 sulla formazione professionale di base Tappezziera-decoratrice/Tappezziere-decoratore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/528/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2019-528-20200101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/528/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2019-528-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Tappezziera-decoratrice/Tappezziere-decoratore <br>con attestato federale di capacità (AFC)
 
-del 30 agosto 2019 (Stato 1° gennaio 2020)
+del 30 agosto 2019 (Stato 1° aprile 2024)
 
 | 28420 | Tappezziera-decoratrice AFC / Tappezziere-decoratore AFC Tapissière-décoratrice CFC / Tapissier-décorateur CFC Raumausstatterin EFZ / Raumausstatter EFZ |
 |---|---|
@@ -380,6 +380,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2020.
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: RS 412.101.241
-[^5]: Il piano del 30 ago. 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: http://www.bvz.admin.ch > Professioni A–Z.
+[^5]: Il piano del 30 ago. 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
 [^6]: RS 412.101.241
 [^7]: FF 1999 6074
