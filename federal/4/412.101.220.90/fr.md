@@ -4,8 +4,8 @@ sr: "412.101.220.90"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/866"
 title: "Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale d'électronicienne/électronicien avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/866/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-866-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/866/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-866-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’électronicienne/électronicien avec certificat fédéral de capacité (CFC)[^1]*
 
-du 3 novembre 2008 (État le 1<sup>er</sup> janvier 2018)
+du 3 novembre 2008 (État le 1<sup>er</sup> avril 2024)
 
-| 46505 | Electronicienne CFC/Electronicien CFC Elektronikerin EFZ/Elektroniker EFZ Elettronica AFC/Elettronico AFC |
+| 46505 | Électronicienne CFC/Électronicien CFC Elektronikerin EFZ/Elektroniker EFZ Elettronica AFC/Elettronico AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -30,7 +30,7 @@ arrête:[^5]
 
 <sup>1</sup> La dénomination officielle de la profession est électronicienne CFC/électronicien CFC.
 
-<sup>2</sup> Les électroniciens CFC développent et réalisent, en collaboration avec d’autres professionnels, du matériel électronique et des logiciels. Ils participent à la réalisation de mandats et de projets, à la planification et à la surveillance de processus de fabrication de produits électroniques, et ils établissent des documents techniques. Ils fabriquent des appareils ou des installations électroniques et exécutent des travaux de mesure, de contrôle et de mise en service ou des travaux d’entretien. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^6].
+<sup>2</sup> Les électroniciens CFC développent et réalisent, en collaboration avec d’autres professionnels, du matériel électronique et des logiciels. Ils participent à la réalisation de mandats et de projets, à la planification et à la surveillance de processus de fabrication de produits électroniques, et ils établissent des documents techniques. Ils fabriquent des appareils ou des installations électroniques et exécutent des travaux de mesure, de contrôle et de mise en service ou des travaux d’entretien. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^7].
 
 Les électroniciens CFC se distinguent par une approche et une action économiques et écologiques. Ils exécutent les mandats et les projets qui leur ont été confiés de manière systématique et autonome. Ils ont l’habitude de travailler en groupe, ils sont flexibles et ouverts aux nouveautés. Ils respectent les principes de la sécurité au travail, de la protection de la santé et de la protection de l’environnement.
 
@@ -72,16 +72,16 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 - a.3 développer des circuits imprimés;
 - a.4 vérifier la faisabilité;
 - a.5 établir des concepts de test et effectuer des essais;
-- a.6 développer des applications[^7];
+- a.6 développer des applications[^8];
 - a.7 exécuter des mandats de production;
 - a.8 réaliser des contrôles de fonctionnement et de la qualité;
 - a.9 planifier, réaliser et documenter des équipements de test;
 - a.10 surveiller la production de produits microtechniques;
 - a.11 entretenir des appareils et des installations;
 - a.12 planifier, animer et évaluer des séquences de formation;
-- a.13 développer des logiciels embarqués[^8];
-- a.14 concevoir, réaliser et mettre en service des systèmes directement chez le client[^9];
-- a.15 entretenir des appareils et installations médico-techniques[^10].
+- a.13 développer des logiciels embarqués[^9];
+- a.14 concevoir, réaliser et mettre en service des systèmes directement chez le client[^10];
+- a.15 entretenir des appareils et installations médico-techniques[^11].
 
 <sup>5</sup> Durant la formation approfondie, chaque personne en formation acquiert au moins deux compétences opérationnelles.
 
@@ -93,7 +93,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 6[^11]
+###### Art. 6[^12]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -101,7 +101,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^13], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -111,7 +111,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 <sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3,25 jours par semaine.
 
-<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 2400 périodes d’enseignement. Parmi celles-ci, 240 périodes sont consacrées à l’enseignement du sport[^12].
+<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 2400 périodes d’enseignement. Parmi celles-ci, 240 périodes sont consacrées à l’enseignement du sport[^14].
 
 <sup>3</sup> Les cours interentreprises comprennent au total 36 jours de cours au minimum et 64 au maximum, à raison de 8 heures de cours par jour, et ils ont lieu durant les deux premières années de formation.
 
@@ -125,7 +125,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 9 Plan de formation[^13]
+###### Art. 9 Plan de formation[^15]
 
 <sup>1</sup> Un plan de formation, édicté par les organisations compétentes du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
@@ -139,11 +139,11 @@ Le plan de formation:
 - d. présente la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
 - e. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^14]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^16]
 
 ###### Art. 10 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^15].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^17].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -156,7 +156,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 - c. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux électroniciens CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
 - d. les personnes titulaires d’un titre correspondant du degré tertiaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
 
-###### Art. 12[^16] Nombre maximal de personnes en formation
+###### Art. 12[^18] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -174,15 +174,15 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
-<sup>2–3</sup> …[^17]
+<sup>2–3</sup> …[^19]
 
-###### Art. 13a[^18] Rapport de formation
+###### Art. 13a[^20] Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le rapport de formation suivant.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le rapport de formation suivant.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -224,7 +224,7 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 - a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 36 à 120 heures ou sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide de la forme de l’examen. L’examen comprend une compétence opérationnelle de la formation approfondie. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation, les documents relatifs aux cours interentreprises et la littérature spécialisée peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 à 5 heures. La personne en formation subit un examen écrit;
-- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^19].
+- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^21].
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
 
@@ -247,7 +247,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - d. culture générale: 20 %;
 - e. note d’expérience: 15 %.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^20].
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^22].
 
 ###### Art. 19 Répétitions
 
@@ -274,7 +274,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>1</sup> La personne qui a réussi la procédure de qualification reçoit le certificat fédéral de capacité (CFC).
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé d’«électronicienne CFC»/«électronicien CFC»[^21].
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé d’«électronicienne CFC»/«électronicien CFC»[^23].
 
 <sup>3</sup>
 
@@ -285,7 +285,7 @@ Le bulletin de notes mentionne:
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité des formations initiales dans l’industrie des machines, des équipements électriques et des métaux
 
-###### Art. 22[^22]
+###### Art. 22[^24]
 
 <sup>1</sup>
 
@@ -298,7 +298,7 @@ La Commission suisse pour le développement professionnel et la qualité des for
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^23]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^25]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -318,8 +318,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 21 août 1997 concernant l’apprentissage et l’examen de fin d’apprentissage d’électronicien[^24];
-- b. le programme d’enseignement professionnel du 21 août 1997 pour les électroniciens[^25].
+- a. le règlement du 21 août 1997 concernant l’apprentissage et l’examen de fin d’apprentissage d’électronicien[^26];
+- b. le programme d’enseignement professionnel du 21 août 1997 pour les électroniciens[^27].
 
 <sup>2</sup>
 
@@ -327,7 +327,7 @@ L’approbation des documents suivants est révoquée:
 
 - a. le plan de formation d’électronicien CFC du 8 novembre 2008;
 - b. le profil de qualification pour les électroniciens CFC du 4 août 2011;
-- c. les conditions de réussite pour les électroniciens CFC du 4 août 2011[^26].
+- c. les conditions de réussite pour les électroniciens CFC du 4 août 2011[^28].
 
 ###### Art. 24 Dispositions transitoires
 
@@ -335,7 +335,7 @@ L’approbation des documents suivants est révoquée:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2014 l’examen de fin d’apprentissage d’électronicien verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 24a[^27] Dispositions transitoires concernant la modification du 9 novembre 2015
+###### Art. 24a[^29] Dispositions transitoires concernant la modification du 9 novembre 2015
 
 <sup>1</sup> La modification du 9 novembre 2015 s’applique à toutes les personnes qui ont commencé leur formation d’électronicien CFC après le 1<sup>er</sup> janvier 2016.
 
@@ -352,27 +352,29 @@ L’approbation des documents suivants est révoquée:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 62 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 62 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^8]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^8]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
 [^9]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
 [^10]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^11]: Nouvelle teneur selon le ch. II 62 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^12]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^13]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^14]: Nouvelle teneur selon le ch. III 21 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^15]: RS 412.101.241
-[^16]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^17]: Abrogé le 9 nov. 2015, avec effet 1er janv. 2016.
-[^18]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^19]: RS 412.101.241
-[^20]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^21]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^11]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^12]: Nouvelle teneur selon le ch. II 62 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^14]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^15]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^16]: Nouvelle teneur selon le ch. III 21 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^17]: RS 412.101.241
+[^18]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^19]: Abrogé le 9 nov. 2015, avec effet 1er janv. 2016.
+[^20]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^21]: RS 412.101.241
 [^22]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^23]: RS 172.31
-[^24]: FF 1997 IV 876
-[^25]: FF 1997 IV 876
-[^26]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^27]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^23]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^24]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^25]: RS 172.31
+[^26]: FF 1997 IV 876
+[^27]: FF 1997 IV 876
+[^28]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^29]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
