@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220401-fr-xml-13.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réception par type des véhicules routiers
 
 (ORT)
 
-du 19 juin 1995 (État le 1<sup>er</sup> avril 2022)
+du 19 juin 1995 (État le 1<sup>er</sup> avril 2024)
 
 Le Conseil fédéral suisse,
 
@@ -71,9 +71,9 @@ Une fiche de données est délivrée en lieu et place d’une réception par typ
 
 <sup>1</sup> Les véhicules et châssis importés pour un usage personnel sont dispensés de la réception par type et peuvent être annoncés directement à l’autorité cantonale d’immatriculation.[^17]
 
-<sup>1bis</sup> ...[^18]
+<sup>1bis</sup> …[^18]
 
-<sup>2</sup> ...[^19]
+<sup>2</sup> …[^19]
 
 <sup>3</sup> En ce qui concerne les constructeurs suisses, sont dispensés de la réception par type, par année, cinq véhicules ou châssis du même type, au maximum, de la même variante ou de la même version émanant de leur propre production.[^20]
 
@@ -346,9 +346,9 @@ Lorsque des circonstances particulières le justifient, l’office fédéral peu
 L’office fédéral peut majorer l’émolument, selon le tarif de l’annexe 3, de 50 % au plus, notamment lorsque:
 
 - a.[^77] à la demande dûment motivée du requérant, les actes sont traités exceptionnellement à titre prioritaire;
-- b.[^78] ...
+- b.[^78] …
 - c. le temps consacré au traitement administratif des documents est particulièrement élevé;
-- d.[^79] ...
+- d.[^79] …
 
 ###### Art. 38 Débours
 
@@ -467,9 +467,10 @@ Sont soumis à la réception par type les véhicules et objets suivants, fabriqu
   Dispositifs de signalisation:
   - – le signal de panne (triangle de présignalisation);
   - – les clignoteurs de direction;
-  - – les avertisseurs acoustiques, tant les obligatoires que les facultatifs;
+  - – les avertisseurs acoustiques, tant obligatoires que facultatifs.
   - [tab] Font exception:
-  - – les clignoteurs de direction des cycles.
+  - – les clignoteurs de direction des cycles;
+  - – les systèmes d’avertissement acoustique visant à garantir l’audibilité des véhicules (art. 82, al. 1<sup>bis</sup>, OETV).
 - 2.3
   Autres systèmes de véhicules, composants de véhicules, éléments d’équipement et dispositifs de protection pour les utilisateurs d’un véhicule:
   - – les silencieux d’échappement de rechange qui n’ont pas déjà été réceptionnés avec le véhicule;
