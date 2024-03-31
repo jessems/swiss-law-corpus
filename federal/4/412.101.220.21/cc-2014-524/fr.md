@@ -4,8 +4,8 @@ sr: "412.101.220.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/524"
 title: "Ordonnance du SEFRI du 19 août 2014 sur la formation professionnelle initiale de technologue en production chimique et pharmaceutique avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-524-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-524-20240401-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de technologue en production chimique et pharmaceutique avec certificat fédéral de capacité (CFC)[^1]*
 
-du 19 août 2014 (État le 1<sup>er</sup> janvier 2018)
+du 19 août 2014 (État le 1<sup>er</sup> avril 2024)
 
 | 37005 | Technologue en production chimique et pharmaceutique CFC Chemie- und Pharmatechnologin EFZ/ Chemie- und Pharmatechnologe EFZ Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet, domaines spécifiques et durée
 
@@ -102,7 +102,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -110,17 +110,17 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-# Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
+# Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
 ###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3,5 jours par semaine.
 
-###### Art. 7 Ecole professionnelle
+###### Art. 7 École professionnelle
 
 <sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1540 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
@@ -138,7 +138,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -192,7 +192,7 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^10]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
@@ -228,11 +228,11 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 13 Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -264,7 +264,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -274,7 +274,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 | Point d’appréciation | Description | Pondération |
 |---|---|---|
-| 1 | Exécution et résultat du travail[^9] | 70 % |
+| 1 | Exécution et résultat du travail[^11] | 70 % |
 | 2 | Documentation | 10 % |
 | 3 | Présentation | 10 % |
 | 4 | Entretien professionnel | 10 % |
@@ -289,7 +289,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3. | Préparation et réparation des installations et des appareils | 60 min. |  | 25 % |
 | 4. | Exécution des procédés chimiques, biotechnologiques et pharmaceutiques | 90 min. |  | 40 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -410,7 +410,7 @@ Les organes responsables des cours interentreprises sont:
 
 ###### Art. 25 Abrogation d’autres actes
 
-<sup>1</sup> L’ordonnance du SEFRI du 15 décembre 2005 sur la formation professionnelle initiale de technologue en production chimique et pharmaceutique avec certificat fédéral de capacité (CFC)[^11] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 15 décembre 2005 sur la formation professionnelle initiale de technologue en production chimique et pharmaceutique avec certificat fédéral de capacité (CFC)[^13] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation de technologue en production chimique et pharmaceutique CFC du 15 décembre 2005 est révoquée.
 
@@ -429,11 +429,13 @@ Les organes responsables des cours interentreprises sont:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: Nouvelle teneur selon le ch. III 3 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^9]: Version du 30 juin 2015
-[^10]: RS 412.101.241
-[^11]: RO 2006 205
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: Nouvelle teneur selon le ch. III 3 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^11]: Version du 30 juin 2015
+[^12]: RS 412.101.241
+[^13]: RO 2006 205
