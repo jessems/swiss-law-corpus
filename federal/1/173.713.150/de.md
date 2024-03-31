@@ -4,8 +4,8 @@ sr: "173.713.150"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/860"
 title: "Verordnung der Bundesversammlung vom 13. Dezember 2013 über die Richterstellen am Bundesstrafgericht"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/860/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-860-20220101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/860/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2013-860-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung der Bundesversammlung<br>über die Richterstellen am Bundesstrafgericht
 
-vom 13. Dezember 2013 (Stand am 1. Januar 2022)
+vom 13. Dezember 2013 (Stand am 1. April 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -26,13 +26,13 @@ beschliesst:
 Das Bundesstrafgericht umfasst:
 
 - a. gesamthaft höchstens 16 Vollzeitstellen für ordentliche Richter und Richterinnen in den Straf- und den Beschwerdekammern;
-- b. gesamthaft höchstens 3 nebenamtliche Richter und Richterinnen in den Straf- und den Beschwerdekammern;
-- c.[^5] höchstens 4 Vollzeitstellen für ordentliche Richter und Richterinnen in der Berufungskammer;
+- b.[^5] gesamthaft höchstens 4 nebenamtliche Richter und Richterinnen in den Straf- und den Beschwerdekammern;
+- c.[^6] höchstens 4 Vollzeitstellen für ordentliche Richter und Richterinnen in der Berufungskammer;
 - d. höchstens 10 nebenamtliche Richter und Richterinnen in der Berufungskammer.
 
 ###### Art. 2 Änderung bisherigen Rechts
 
-…[^6]
+…[^7]
 
 ###### Art. 3 Inkrafttreten
 
@@ -42,5 +42,6 @@ Diese Verordnung der Bundesversammlung tritt am 1. Januar 2014 in Kraft.
 [^2]: BBl 2013 2951
 [^3]: BBl 2013 2965
 [^4]: Fassung gemäss Ziff. I 2 der V der BVers vom 17. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1187; BBl 2013 7109; 2016 6199).
-[^5]: Fassung gemäss Ziff. I der V der BVers vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 890; BBl 2021 1159, 1952).
-[^6]: Die Änderung kann unter AS 2013 5377 konsultiert werden.
+[^5]: Fassung gemäss Ziff. I der V der BVers vom 15. März 2024, in Kraft seit 1. April 2024 (AS 2024 110; BBl 2023 2393, 2686).
+[^6]: Fassung gemäss Ziff. I der V der BVers vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 890; BBl 2021 1159, 1952).
+[^7]: Die Änderung kann unter AS 2013 5377 konsultiert werden.
