@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234524/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238830/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er avril 2024
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -77,8 +77,8 @@ Finances, ressources humaines et affaires extérieures (DF)
 a) le secrétariat général, qui comprend :
 1° la direction financière,
 2° la direction des ressources humaines,
-3° la direction de l'organisation et de la sécurité de l'information, de la logistique et de la gestion des risques
-et de la qualité;
+3° la direction de l'organisation et de la sécurité de l'information, de la logistique et de la gestion des
+risques et de la qualité;
 b) la direction générale des finances de l’Etat, qui comprend :
 1° la direction finance et comptabilité de l’Etat de Genève,
 2° la direction de la trésorerie générale de l’Etat de Genève,
@@ -94,15 +94,14 @@ c) l’administration fiscale cantonale, qui comprend :
 6° la direction des affaires fiscales,
 7° la direction des affaires financières et des activités de support,
 8° la direction des affaires juridiques;
-d) l’office du personnel de l’Etat, qui comprend :
+d) l'office du personnel de l'Etat, qui comprend :
 1° la direction générale de l'office du personnel de l'Etat, qui comprend :
 – le service juridique,
 – le service de santé du personnel de l'Etat,
 – le service de la stratégie RH,
 2° la direction budget, finance et outils de pilotage,
-3° la direction du développement professionnel,(1)
-4° la direction paies et assurances,
-5° la direction évaluation et système de rémunération;
+3° la direction du développement des compétences,
+4° la direction paies et assurances;(2)
 e) l’office cantonal de la statistique;
 f) le bureau de promotion de l’égalité et de prévention des violences;
 g) la direction générale des poursuites et des faillites, qui comprend :
@@ -134,10 +133,10 @@ Instruction publique, formation et jeunesse (DIP)
 1 Le département de l’instruction publique, de la formation et de la jeunesse comprend :
 a) le secrétariat général, qui comprend :
 1° la direction des finances,
+2° la direction des ressources humaines,
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-2° la direction des ressources humaines,
 3° la direction de la gestion des risques et de la qualité,
 4° la direction de la logistique,
 5° la direction de l'organisation et de la sécurité de l'information,
@@ -200,10 +199,10 @@ Institutions et numérique (DIN)
 1 Le département des institutions et du numérique comprend :
 a) le secrétariat général, qui comprend :
 1° la direction des ressources humaines,
+2° la direction des finances,
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-2° la direction des finances,
 3° la direction de l'organisation, de la sécurité de l'information et de la logistique,
 4° la direction de la gestion des risques et de la qualité,
 5° la direction juridique,
@@ -266,12 +265,13 @@ f) l’office cantonal des systèmes d’information et du numérique, qui compr
 1° la direction des services aux clients,
 2° la direction des services d’infrastructure,
 3° la direction des services à l'utilisateur,
+4° la direction des services transversaux;
 Source SILGENEVE PUBLIC, 4
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-4° la direction des services transversaux;
 g) le service des affaires communales.
 2 Les organismes suivants sont placés sous la surveillance du département :
+
 a) les offices communaux de l'état civil;
 b) le corps de musique officiel de Landwehr;
 c) le centre genevois de consultation pour les victimes d’infractions (LAVI).
@@ -323,21 +323,22 @@ i) l'office cantonal de l'eau, qui comprend :
 3° le service de l'assainissement et de la gestion des eaux,
 4° le service de la surveillance et de la protection des eaux et des milieux aquatiques;
 j) l'office cantonal de l'agriculture et de la nature, qui comprend :
-1° le service de l'espace rural,
-2° le service de l'agronomie,
-3° le service du paysage et des forêts,
-4° le service de la biodiversité;
+1° la direction de l'agriculture,
+2° la direction de la biodiversité et des forêts,
+3° la direction des arbres et de la renaturation urbaine,
+4° la direction administrative et financière;(2)
 k) l’office cantonal des bâtiments, qui comprend :
 1° la direction des constructions,
 2° la direction des rénovations et transformations,
 3° la direction de l’ingénierie et énergie,
 4° la direction de la gestion et valorisation,
+5° la direction administrative et finance,
 Source SILGENEVE PUBLIC, 5
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-5° la direction administrative et finance,
 6° la direction transversale et support.
 2 Les organismes suivants sont placés sous la surveillance du département :
+
 a) la Fondation HBM Camille Martin;
 b) la Fondation HBM Emma Kammacher;
 c) la Fondation HBM Jean Dutoit;
@@ -356,7 +357,7 @@ a) le secrétariat général, qui comprend :
 2° la direction des ressources humaines,
 3° la direction de la gestion des risques et de la qualité,
 4° la direction de la logistique,
-5° la direction de l’organisation et de la sécurité de l’information; (1)
+5° la direction de l’organisation et de la sécurité de l’information;(1)
 b) l’office cantonal de la santé, qui comprend :(1)
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
@@ -390,24 +391,27 @@ Economie et emploi (DEE)
 a) le secrétariat général, qui comprend :
 1° la direction des finances,
 2° la direction administrative et des ressources humaines,
-3° la direction de la gestion des risques et de la qualité,
-4° la direction de l’organisation, de la sécurité de l'information et de la logistique,
-5° la direction juridique,
-6° la cellule communication;
-b) la direction générale du développement économique, de la recherche et de l'innovation;
+3° la direction de l’organisation, de la sécurité de l'information, de la logistique, et de la gestion des risques
+et de la qualité,
+4° la direction juridique,
+5° la cellule de la communication;
+b) l'office cantonal de l'économie et de l'innovation;
 c) l’office cantonal de l’emploi, qui comprend :
-1° le service de l’office régional de placement,
+1° l’office régional de placement,
+2° la direction de l'employabilité,
 Source SILGENEVE PUBLIC, 6
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-2° le service des mesures pour l’emploi,
-3° le service employeurs,
-4° le service d'aide au retour à l'emploi;
+3° la direction employeurs,
+4° la direction d'aide au retour à l'emploi,
+5° la direction juridique,
+6° la direction des services transversaux;
 d) l’office cantonal de l’inspection et des relations du travail, qui comprend :
-1° le service de la main-d’œuvre étrangère,
-2° le service de l’inspection du travail,
-3° le service de police du commerce et de lutte contre le travail au noir,
-4° le registre du commerce.
+1° la direction de la main-d’œuvre étrangère,
+2° la direction de l’inspection du travail,
+3° la direction de la police du commerce et de lutte contre le travail au noir,
+4° le registre du commerce,
+5° la direction des services transversaux.(2)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) Palexpo SA;
 b) les Ports Francs et Entrepôts de Genève SA;
@@ -457,12 +461,13 @@ h) la Fondation genevoise pour l'animation socioculturelle (FASe);
 i) le Fonds de répartition des bénéfices de la Loterie romande;
 j) le Fonds cantonal de l’aide au sport.
 Art. 10
+
 Rectifications et dénominations
-La chancellerie d’Etat modifie la dénomination des départements et services de l’administration cantonale dans
-les lois et règlements qui les citent.
 Source SILGENEVE PUBLIC, 7
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+La chancellerie d’Etat modifie la dénomination des départements et services de l’administration cantonale dans
+les lois et règlements qui les citent.
 Art. 11
 Clause abrogatoire
 Le règlement sur l’organisation de l’administration cantonale, du 1 er juin 2018, est abrogé.
@@ -480,6 +485,7 @@ Modifications :
 1. n.t. : 3/1d 3°, 3/1g 1°, 4/1e, 4/1g 3°, 7/1a,
 7/1b phr. 1, 7/1b 4°, 8/2f, 9/1d 3°;
 a. : 7/1b 5°
+2. n.t. : 3/1d, 6/1j, 8/1
 
 Date
 d'adoption
@@ -494,5 +500,9 @@ vigueur
 20.12.2023
 
 01.01.2024
+
+20.03.2024
+
+01.04.2024
 
 Source SILGENEVE PUBLIC, 8
