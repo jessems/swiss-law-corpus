@@ -4,25 +4,25 @@ sr: "412.101.221.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/758"
 title: "Ordonnance du SEFRI du 20 septembre 2010 sur la formation professionnelle initiale de droguiste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-758-20200701-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-758-20240401-fr-xml-4.xml"
 format: "akn"
 ---
 
 412.101.221.36
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de droguiste <br>avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de droguiste <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 20 septembre 2010 (Etat le 1<sup>er</sup> juillet 2020)
+du 20 septembre 2010 (État le 1<sup>er</sup> avril 2024)
 
 | 70604 | Droguiste CFC Drogistin EFZ/Drogist EFZ Droghiera AFC/Droghiere AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:*[^5]*
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -92,7 +92,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -100,7 +100,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -124,16 +124,16 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 10[^7] Plan de formation
+###### Art. 10[^9] Plan de formation
 
-<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
 Le plan de formation:
 
 - a. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
-- b. détaille les connaissances techniques requises pour la remise des substances et des préparations conformément à l’art. 66, al. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques[^9] et à l’annexe 1 de l’ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses[^10];
+- b. détaille les connaissances techniques requises pour la remise des substances et des préparations conformément à l’art. 66, al. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques[^11] et à l’annexe 1 de l’ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses[^12];
 - c. contient le tableau des périodes d’enseignement à l’école professionnelle;
 - d. désigne l’organe responsable des cours interentreprises et définit l’organisation des cours ainsi que leur répartition sur la durée de la formation professionnelle initiale;
 - e. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
@@ -142,20 +142,20 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
-# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^12]
+# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^14]
 
-###### Art. 12 Exigences posées aux formateurs[^13]
+###### Art. 12 Exigences posées aux formateurs[^15]
 
-Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 - a. les droguistes CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les droguistes qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
-- c.[^15] les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux droguistes CFC et d’au moins 5 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- c.[^17] les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux droguistes CFC et d’au moins 5 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure.
 
-###### Art. 13[^16] Nombre maximal de personnes en formation
+###### Art. 13[^18] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -167,9 +167,9 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^17]
+# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^19]
 
-###### Art. 14 Dossier de formation[^18]
+###### Art. 14 Dossier de formation[^20]
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
@@ -177,7 +177,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
 
 <sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
 
-###### Art. 14a[^19] Rapport de formation
+###### Art. 14a[^21] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -187,11 +187,11 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies durant la formation scolaire et la formation initiale en école[^20]
+###### Art. 15 Dossier des prestations fournies durant la formation scolaire et la formation initiale en école[^22]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^21]
+###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^23]
 
 <sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués conformément au plan de formation.
 
@@ -199,7 +199,7 @@ Les prestataires de formations scolaires et de formations initiales en école do
 
 # Section 8 Procédures de qualification
 
-###### Art. 17[^22] Admission
+###### Art. 17[^24] Admission
 
 Est admise aux procédures de qualification la personne qui:
 
@@ -212,7 +212,7 @@ Est admise aux procédures de qualification la personne qui:
     - – a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
     - – a effectué 4 ans au minimum de cette expérience dans le domaine d’activité des droguistes CFC, et
     - – démontre qu’elle satisfait aux exigences des procédures de qualification;
-- b. est titulaire du certificat attestant l’acquisition des connaissances de base au sens de l’ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses[^23].
+- b. est titulaire du certificat attestant l’acquisition des connaissances de base au sens de l’ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses[^25].
 
 ###### Art. 18 Objet des procédures de qualification
 
@@ -226,7 +226,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 1 à 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^24].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^26].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -258,7 +258,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 
 <sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des notes correspondantes des bulletins semestriels.
 
-<sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des trois contrôles de compétence.[^25]
+<sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des trois contrôles de compétence.[^27]
 
 ###### Art. 21 Répétitions
 
@@ -266,7 +266,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 
 <sup>2</sup> Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école professionnelle, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-- [tab] <sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+<sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
 ###### Art. 22 Cas particulier
 
@@ -295,7 +295,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 22, al. 1, la note d’expérience.
 
-# Section 10[^26] Développement de la qualité et organisation
+# Section 10[^28] Développement de la qualité et organisation
 
 ###### Art. 24
 
@@ -333,8 +333,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 20 mars 1996 concernant l’apprentissage et l’examen de fin d’apprentissage de droguiste[^27];
-- b. le programme d’enseignement professionnel du 20 mars 1996 pour les droguistes[^28].
+- a. le règlement du 20 mars 1996 concernant l’apprentissage et l’examen de fin d’apprentissage de droguiste[^29];
+- b. le programme d’enseignement professionnel du 20 mars 1996 pour les droguistes[^30].
 
 <sup>2</sup> L’approbation du règlement du 29 septembre 1998 concernant les cours d’introduction pour les droguistes est révoquée.
 
@@ -344,7 +344,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2016 l’examen de fin d’apprentissage de droguiste verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 26a[^29] Dispositions transitoires relatives à la modification du 20 mai 2020
+###### Art. 26a[^31] Dispositions transitoires relatives à la modification du 20 mai 2020
 
 <sup>1</sup> Les formateurs visés à l’art. 12, let. c, qui disposent d’une autorisation de former des personnes valable à l’entrée en vigueur de la modification du 20 mai 2020 peuvent continuer à exercer en tant que formateurs.
 
@@ -361,29 +361,31 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 98 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 98 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^8]: Le plan de formation du 20 mai 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^9]: RS 813.11
-[^10]: RS 813.131.21
-[^11]: RS 412.101.241
-[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 98 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 98 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^10]: Le plan de formation du 20 mai 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^11]: RS 813.11
+[^12]: RS 813.131.21
+[^13]: RS 412.101.241
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^19]: Introduit par le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^21]: Introduit par le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^23]: RS 813.131.21
-[^24]: RS 412.101.241
-[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^27]: FF 1996 1389
-[^28]: FF 1996 1389
-[^29]: Introduit par le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^25]: RS 813.131.21
+[^26]: RS 412.101.241
+[^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^29]: FF 1996 1389
+[^30]: FF 1996 1389
+[^31]: Introduit par le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
