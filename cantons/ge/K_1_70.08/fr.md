@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235869/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 1er avril 2024
 
 Règlement sur la protection de
 l'air
@@ -129,11 +129,11 @@ protection de l'air.
 Art. 6
 Comité de pilotage de la politique de protection de l'air
 1 Le comité de pilotage de la politique de protection de l'air (ci-après : comité de pilotage) est composé des
-directeurs généraux ou directrices générales de l’office cantonal de l'environnement(10), de l’office cantonal de
-l'énergie, de l’office cantonal des transports(10), de l'office de l'urbanisme, de l’office cantonal de la santé(15) et de
-la direction générale du développement économique, de la recherche et de l’innovation (10). Il est présidé par le
-directeur général de l’office cantonal de l'environnement(10). Le service de l’air, du bruit et des rayonnements non
-ionisants en assure le secrétariat.(5)
+directrices générales ou directeurs généraux de l’office cantonal de l'environnement, de l’office cantonal de
+l'énergie, de l’office cantonal des transports, de l'office de l'urbanisme, de l’office cantonal de la santé et de
+l'office cantonal de l'économie et de l'innovation. Il est présidé par la directrice générale ou le directeur général
+de l’office cantonal de l'environnement. Le service de l’air, du bruit et des rayonnements non ionisants en assure
+le secrétariat.(16)
 2 Le comité de pilotage élabore la stratégie globale de protection de l'air ainsi que le plan de mesures OPair
 avec le soutien du service de l’air, du bruit et des rayonnements non ionisants (3). Dans ce cadre, le comité de
 pilotage sollicite les préavis nécessaires des départements et des services de l'administration cantonale, des
@@ -164,7 +164,7 @@ ionisants
 (3)
 
 Art. 7
-Missions du service de l’air, du bruit et des rayonnements non ionisants (3)
+Missions du service de l’air, du bruit et des rayonnements non ionisants(3)
 1 Le service de l’air, du bruit et des rayonnements non ionisants (3) du département chargé de l'environnement
 est le service spécialisé en matière de protection de l'air, les compétences en la matière attribuées à d'autres
 services étant réservées.
@@ -601,11 +601,14 @@ Source SILGENEVE PUBLIC, 8
 rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 14. n.t. : 10/2
 15. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+16. n.t. : 6/1
 
 13.04.2022
 27.02.2024
+20.03.2024
 
 20.04.2022
 27.02.2024
+01.04.2024
 
 Source SILGENEVE PUBLIC, 9
