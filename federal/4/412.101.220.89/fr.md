@@ -4,8 +4,8 @@ sr: "412.101.220.89"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/865"
 title: "Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale de mécanicienne de production/mécanicien de production avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/865/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-865-20180101-fr-xml-7.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/865/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-865-20240401-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de mécanicienne de production/mécanicien de production avec certificat fédéral de capacité (CFC)[^1]*
 
-du 3 novembre 2008 (État le 1<sup>er</sup> janvier 2018)
+du 3 novembre 2008 (État le 1<sup>er</sup> avril 2024)
 
 | 45716 | Mécanicienne de production CFC/Mécanicien de production CFC Produktionsmechanikerin EFZ/Produktionsmechaniker EFZ Meccanica di produzione AFC/Meccanico di produzione AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -30,15 +30,15 @@ arrête:[^5]
 
 <sup>1</sup> La dénomination officielle de la profession est mécanicienne de production CFC/ mécanicien de production CFC.
 
-<sup>2</sup> Les mécaniciens de production CFC fabriquent des pièces au moyen de différents procédés d’usinage, assemblent des appareils ou des machines. En collaboration avec d’autres professionnels, ils exécutent des mandats ou des projets, procèdent à des mises en service et effectuent des travaux d’entretien. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^6].
+<sup>2</sup> Les mécaniciens de production CFC fabriquent des pièces au moyen de différents procédés d’usinage, assemblent des appareils ou des machines. En collaboration avec d’autres professionnels, ils exécutent des mandats ou des projets, procèdent à des mises en service et effectuent des travaux d’entretien. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^7].
 
-Les mécaniciens de production CFC se distinguent par une approche et une action économiques et écologiques. Ils exécutent les mandats qui leur ont été confiés de manière systématique et avec un maximum d’autonomie. Ils ont l’habitude de travailler en groupe et sont ouverts aux nouveautés. Ils respectent les principes de la sécurité au travail, de la protection de la santé et de la protection de l’environnement.
+<sup>3</sup> Les mécaniciens de production CFC se distinguent par une approche et une action économiques et écologiques. Ils exécutent les mandats qui leur ont été confiés de manière systématique et avec un maximum d’autonomie. Ils ont l’habitude de travailler en groupe et sont ouverts aux nouveautés. Ils respectent les principes de la sécurité au travail, de la protection de la santé et de la protection de l’environnement.
 
 ###### Art. 2 Durée et début
 
 <sup>1</sup> La formation professionnelle initiale dure 3 ans.
 
-<sup>1bis</sup> Pour les titulaires d’une attestation fédérale de formation professionnelle de praticien en mécanique, la première année de la formation professionnelle initiale est prise en compte[^7].
+<sup>1bis</sup> Pour les titulaires d’une attestation fédérale de formation professionnelle de praticien en mécanique, la première année de la formation professionnelle initiale est prise en compte[^8].
 
 <sup>2</sup> Le début de la formation professionnelle initiale est coordonné avec la formation dispensée par l’école professionnelle fréquentée.
 
@@ -56,15 +56,17 @@ Les mécaniciens de production CFC se distinguent par une approche et une action
 
 La formation de base comprend les compétences opérationnelles suivantes:
 
-- [tab] Compétences opérationnelles obligatoires:
-- b.1 mesurer et contrôler des pièces;
-- b.2 usiner des pièces manuellement;
-- [tab] Compétences opérationnelles obligatoires à option:
-- b.3 assembler des éléments de construction[^8];
-- b.4 tourner des pièces au moyen de procédés d’usinage conventionnels I;
-- b.5 fraiser des pièces au moyen de procédés d’usinage conventionnels I.
+- [tab]
+  Compétences opérationnelles obligatoires:
+  - b.1 mesurer et contrôler des pièces;
+  - b.2 usiner des pièces manuellement;
+- [tab]
+  Compétences opérationnelles obligatoires à option:
+  - b.3 assembler des éléments de construction[^9];
+  - b.4 tourner des pièces au moyen de procédés d’usinage conventionnels I;
+  - b.5 fraiser des pièces au moyen de procédés d’usinage conventionnels I.
 
-<sup>2</sup> Les personnes en formation doivent acquérir les compétences opérationnelles obligatoires et deux compétences opérationnelles obligatoires à option de la formation de base au plus tard à la fin de la deuxième année de formation<sup>7</sup>.
+<sup>2</sup> Les personnes en formation doivent acquérir les compétences opérationnelles obligatoires et deux compétences opérationnelles obligatoires à option de la formation de base au plus tard à la fin de la deuxième année de formation<sup>8</sup>.
 
 <sup>3</sup> La formation complémentaire sert de préparation spécifique à la formation approfondie; son étendue et son contenu sont choisis par l’entreprise formatrice.
 
@@ -86,11 +88,11 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 - a.10 traiter thermiquement les pièces usinées;
 - a.11 usiner des pièces au moyen du découpage au laser CNC;
 - a.12 usiner des pièces au moyen du découpage au jet d’eau CNC;
-- a.13 usiner des pièces avec la technique de poinçonnage[^9];
-- a.14 usiner des pièces avec la technique de formage[^10];
-- a.15 usiner des pièces avec la technique d’assemblage[^11];
-- a.16 traiter des surfaces de pièces[^12];
-- a.17 monter des ascenseurs et les mettre en service[^13].
+- a.13 usiner des pièces avec la technique de poinçonnage[^10];
+- a.14 usiner des pièces avec la technique de formage[^11];
+- a.15 usiner des pièces avec la technique d’assemblage[^12];
+- a.16 traiter des surfaces de pièces[^13];
+- a.17 monter des ascenseurs et les mettre en service[^14].
 
 <sup>5</sup> Durant la formation approfondie, chaque personne en formation acquiert au moins une compétence opérationnelle.
 
@@ -102,7 +104,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 6[^14]
+###### Art. 6[^15]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -110,7 +112,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^16], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -134,7 +136,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 9 Plan de formation[^15]
+###### Art. 9 Plan de formation[^17]
 
 <sup>1</sup> Un plan de formation, édicté par les organisations compétentes du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
@@ -148,11 +150,11 @@ Le plan de formation:
 - d. présente la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
 - e. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^16]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^18]
 
 ###### Art. 10 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^17].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^19].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -167,7 +169,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 - e. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux mécaniciens de production CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dipensent;
 - f. les personnes titulaires d’un titre correspondant du degré tertiaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
 
-###### Art. 12[^18] Nombre maximal de personnes en formation
+###### Art. 12[^20] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -185,15 +187,15 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
-<sup>2–3</sup> …[^19]
+<sup>2–3</sup> …[^21]
 
-###### Art. 13a[^20] Rapport de formation
+###### Art. 13a[^22] Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le rapport de formation suivant.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le rapport de formation suivant.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale
 
@@ -235,7 +237,7 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 - a. travail pratique d’une durée de 16 à 40 heures sous la forme d’un travail pratique individuel (TPI). L’examen comprend une compétence opérationnelle de la formation approfondie. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation, les documents relatifs aux cours interentreprises et la littérature spécialisée peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 à 3 heures. La personne en formation subit un examen écrit;
-- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^21].
+- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^23].
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
 
@@ -257,7 +259,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - d. culture générale: 20 %;
 - e. note d’expérience: 15 %.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^22].
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^24].
 
 ###### Art. 19 Répétitions
 
@@ -295,7 +297,7 @@ Le bulletin de notes mentionne:
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité des formations initiales dans l’industrie des machines, des équipements électriques et des métaux
 
-###### Art. 22[^23]
+###### Art. 22[^25]
 
 <sup>1</sup>
 
@@ -308,7 +310,7 @@ La Commission suisse pour le développement professionnel et la qualité des for
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^24]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^26]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -328,8 +330,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement provisoire du 21 novembre 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de mécapraticien[^25];
-- b. le programme d’enseignement professionnel du 21 novembre 2000 pour les mécapraticiens[^26].
+- a. le règlement provisoire du 21 novembre 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de mécapraticien[^27];
+- b. le programme d’enseignement professionnel du 21 novembre 2000 pour les mécapraticiens[^28].
 
 <sup>2</sup>
 
@@ -337,7 +339,7 @@ L’approbation des documents suivants est révoquée:
 
 - a. le plan de formation de mécanicien de production CFC du 8 novembre 2008;
 - b. le profil de qualification pour les mécaniciens de production CFC du 4 août 2011;
-- c. les conditions de réussite pour les mécaniciens de production CFC du 4 août 2011[^27].
+- c. les conditions de réussite pour les mécaniciens de production CFC du 4 août 2011[^29].
 
 ###### Art. 24 Dispositions transitoires
 
@@ -345,9 +347,9 @@ L’approbation des documents suivants est révoquée:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2013 l’examen de fin d’apprentissage de mécapraticien verront leurs prestations appréciées selon l’ancien droit.
 
-<sup>3</sup> La modification du 5 juillet 2012 s’applique à toutes les personnes qui ont commencé leur formation après le 1<sup>er</sup> janvier 2012[^28].
+<sup>3</sup> La modification du 5 juillet 2012 s’applique à toutes les personnes qui ont commencé leur formation après le 1<sup>er</sup> janvier 2012[^30].
 
-###### Art. 24a[^29] Dispositions transitoires concernant la modification du 9 novembre 2015
+###### Art. 24a[^31] Dispositions transitoires concernant la modification du 9 novembre 2015
 
 <sup>1</sup> La modification du 9 novembre 2015 s’applique à toutes les personnes qui ont commencé leur formation de mécanicien de production CFC après le 1<sup>er</sup> janvier 2016.
 
@@ -361,35 +363,37 @@ L’approbation des documents suivants est révoquée:
 
 <sup>3</sup> Les dispositions relatives à l’examen partiel entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
-<sup>4</sup> La modification du 5 juillet 2012 entre en vigueur avec effet rétroactif le 1<sup>er</sup> juillet 2012[^30].
+<sup>4</sup> La modification du 5 juillet 2012 entre en vigueur avec effet rétroactif le 1<sup>er</sup> juillet 2012[^32].
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 61 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^7]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^8]: Version du 5 juil. 2012, en vigueur avec effet rétroactif depuis le 1er juil. 2012.
-[^9]: Version du 31 mars 2010.
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 61 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^8]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^9]: Version du 5 juil. 2012, en vigueur avec effet rétroactif depuis le 1er juil. 2012.
 [^10]: Version du 31 mars 2010.
 [^11]: Version du 31 mars 2010.
-[^12]: Version du 5 juil. 2012, en vigueur avec effet rétroactif depuis le 1er juil. 2012.
-[^13]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^14]: Nouvelle teneur selon le ch. II 61 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^15]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^16]: Nouvelle teneur selon le ch. III 20 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^17]: RS 412.101.241
-[^18]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^19]: Abrogé le 9 nov. 2015, avec effet au 1er janv. 2016.
-[^20]: Introduit le 9 nov. 2015, en vigueur depuis le1er janv. 2016.
-[^21]: RS 412.101.241
-[^22]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^23]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^24]: RS 172.31
-[^25]: FF 2001 I 1049
-[^26]: FF 2001 I 1049
-[^27]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^28]: Introduit le 5 juil. 2012, en vigueur avec effet rétroactif depuis le 1er juil. 2012.
+[^12]: Version du 31 mars 2010.
+[^13]: Version du 5 juil. 2012, en vigueur avec effet rétroactif depuis le 1er juil. 2012.
+[^14]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^15]: Nouvelle teneur selon le ch. II 61 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^16]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^17]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^18]: Nouvelle teneur selon le ch. III 20 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^19]: RS 412.101.241
+[^20]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^21]: Abrogé le 9 nov. 2015, avec effet au 1er janv. 2016.
+[^22]: Introduit le 9 nov. 2015, en vigueur depuis le1er janv. 2016.
+[^23]: RS 412.101.241
+[^24]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^25]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^26]: RS 172.31
+[^27]: FF 2001 I 1049
+[^28]: FF 2001 I 1049
 [^29]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
 [^30]: Introduit le 5 juil. 2012, en vigueur avec effet rétroactif depuis le 1er juil. 2012.
+[^31]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^32]: Introduit le 5 juil. 2012, en vigueur avec effet rétroactif depuis le 1er juil. 2012.

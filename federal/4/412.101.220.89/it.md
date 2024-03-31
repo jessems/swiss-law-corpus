@@ -4,8 +4,8 @@ sr: "412.101.220.89"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/865"
 title: "Ordinanza della SEFRI del 3 novembre 2008 sulla formazione professionale di base Meccanica di produzione/Meccanico di produzione con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/865/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2008-865-20180101-it-xml-7.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/865/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2008-865-20240401-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Meccanica di produzione/Meccanico di produzione <br>con attestato federale di capacità (AFC)
 
-del 3 novembre 2008 (Stato 1° gennaio 2018)
+del 3 novembre 2008 (Stato 1° aprile 2024)
 
 | 45716 | Meccanica di produzione AFC/Meccanico di produzione AFC Produktionsmechanikerin EFZ/Produktionsmechaniker EFZ Mécanicienne de production CFC/Mécanicien de production CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:[^4]
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
@@ -30,7 +30,7 @@ ordina:[^4]
 
 <sup>1</sup> La denominazione professionale è meccanica di produzione AFC/meccanico di produzione AFC.
 
-<sup>2</sup> I meccanici di produzione AFC fabbricano pezzi mediante diverse procedure di produzione, assemblano apparecchi o macchine. In collaborazione con altri specialisti elaborano ordini e progetti ed eseguono la messa in servizio e lavori di manutenzione. Lavorano nel rispetto dell’efficienza energetica e delle risorse.[^5]
+<sup>2</sup> I meccanici di produzione AFC fabbricano pezzi mediante diverse procedure di produzione, assemblano apparecchi o macchine. In collaborazione con altri specialisti elaborano ordini e progetti ed eseguono la messa in servizio e lavori di manutenzione. Lavorano nel rispetto dell’efficienza energetica e delle risorse.[^6]
 
 <sup>3</sup> I meccanici di produzione AFC si contraddistinguono per il loro modo di pensare e operare nel rispetto dei criteri economici ed ecologici. Realizzano gli ordini e i progetti in modo sistematico e perlopiù autonomo. Sono abituati a lavorare in gruppo e si dimostrano aperti nei confronti delle novità. Rispettano i principi della sicurezza sul lavoro, della protezione della salute e dell’ambiente.
 
@@ -38,7 +38,7 @@ ordina:[^4]
 
 <sup>1</sup> La formazione professionale di base dura tre anni.
 
-<sup>1bis</sup> Ai titolari del certificato federale di formazione pratica di aiuto meccanico viene convalidato il primo anno della formazione professionale di base.[^6]
+<sup>1bis</sup> Ai titolari del certificato federale di formazione pratica di aiuto meccanico viene convalidato il primo anno della formazione professionale di base.[^7]
 
 <sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
 
@@ -56,13 +56,15 @@ ordina:[^4]
 
 La formazione tecnica di base comprende le seguenti competenze operative:
 
-- [tab] Competenze operative obbligatorie:
-- b.1 misurare e verificare pezzi;
-- b.2 lavorare pezzi manualmente;
-- [tab] Competenze operative opzionali:
-- b.3 assemblare componenti.[^7]
-- b.4 tornire pezzi con procedure di lavorazione convenzionali I;
-- b.5 fresare pezzi con procedure di lavorazione convenzionali I.
+- [tab]
+  Competenze operative obbligatorie:
+  - b.1 misurare e verificare pezzi;
+  - b.2 lavorare pezzi manualmente;
+- [tab]
+  Competenze operative opzionali:
+  - b.3 assemblare componenti.[^8]
+  - b.4 tornire pezzi con procedure di lavorazione convenzionali I;
+  - b.5 fresare pezzi con procedure di lavorazione convenzionali I.
 
 <sup>2</sup> Lo sviluppo delle competenze operative obbligatorie e di due competenze operativa opzionali della formazione tecnica di base è vincolante per tutte le persone in formazione e deve essere concluso entro la fine del secondo anno di formazione.<sup>4</sup>
 
@@ -86,11 +88,11 @@ La formazione approfondita comprende le seguenti competenze operative:
 - s.10 trattare pezzi termicamente;
 - s.11 lavorare pezzi tramite taglio al laser CNC;
 - s.12 lavorare pezzi tramite taglio a getto d’acqua CNC;
-- s.13 fabbricare pezzi con la tecnica dello stampaggio, punzonatura;[^8]
-- s.14 fabbricare pezzi con la tecnica della deformazione plastica, formatura; [^9]
-- s.15 fabbricare pezzi applicando tecniche di collegamento;[^10]
-- s.16 trattare le superfici di pezzi;[^11]
-- s.17 montare e mettere in servizio ascensori.[^12]
+- s.13 fabbricare pezzi con la tecnica dello stampaggio, punzonatura;[^9]
+- s.14 fabbricare pezzi con la tecnica della deformazione plastica, formatura; [^10]
+- s.15 fabbricare pezzi applicando tecniche di collegamento;[^11]
+- s.16 trattare le superfici di pezzi;[^12]
+- s.17 montare e mettere in servizio ascensori.[^13]
 
 <sup>5</sup> Nella formazione approfondita ogni persona in formazione deve sviluppare almeno una competenza operativa.
 
@@ -102,7 +104,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 6[^13]
+###### Art. 6[^14]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -110,7 +112,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^15] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -134,7 +136,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 9 Piano di formazione[^14]
+###### Art. 9 Piano di formazione[^16]
 
 <sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
@@ -148,11 +150,11 @@ Il piano di formazione:
 - d. definisce l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
 - e. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^15]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^17]
 
 ###### Art. 10 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^18] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -167,7 +169,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 - e. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo del meccanico di produzione AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - f. diploma di livello terziario in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 12[^17] Numero massimo di persone in formazione in azienda
+###### Art. 12[^19] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -183,9 +185,9 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
-<sup>2–3</sup> …[^18]
+<sup>2–3</sup> …[^20]
 
-###### Art. 13a[^19] Rapporto di formazione
+###### Art. 13a[^21] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -233,7 +235,7 @@ L’esame finale valuta i campi di qualificazione sotto elencati nel modo seguen
 
 - a. «lavoro pratico», della durata da 16 a 40 ore come lavoro pratico individuale (LPI). L’esame verte su una competenza operativa della formazione approfondita. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste, in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento, del materiale relativo ai corsi interaziendali e della letteratura specializzata;
 - b. «conoscenze professionali», della durata da 2–3 ore. L’esame si svolge in forma scritta;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^20] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^22] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 ###### Art. 18 Superamento dell’esame finale, calcolo e ponderazione delle note
 
@@ -255,7 +257,7 @@ La nota complessiva è data dalla media, arrotondata a un decimale, della nota d
 - d. cultura generale: 20 per cento;
 - e. nota relativa all’insegnamento professionale: 15 per cento.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle 6 note delle pagelle semestrali relative all’insegnamento professionale.[^21]
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle 6 note delle pagelle semestrali relative all’insegnamento professionale.[^23]
 
 ###### Art. 19 Ripetizioni
 
@@ -282,7 +284,7 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 
 <sup>1</sup> Chi ha superato la procedura di qualificazione consegue l’attestato federale di capacità (AFC).
 
-<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «meccanica di produzione AFC/meccanico di produzione AFC».[^22]
+<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «meccanica di produzione AFC/meccanico di produzione AFC».[^24]
 
 <sup>3</sup>
 
@@ -293,7 +295,7 @@ Nel certificato delle note figurano:
 
 # Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità delle formazioni di base nell’industria metalmeccanica ed elettrica svizzera
 
-###### Art. 22[^23]
+###### Art. 22[^25]
 
 <sup>1</sup>
 
@@ -306,7 +308,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità delle formaz
 
 <sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^24] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^26] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -326,8 +328,8 @@ La Commissione svolge in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento provvisorio del 21 novembre 2000[^25] concernente il tirocinio e l’esame finale di tirocinio per meccapratici;
-- b. il programma del 21 novembre 2000[^26] per l’insegnamento professionale dei meccapratici.
+- a. il regolamento provvisorio del 21 novembre 2000[^27] concernente il tirocinio e l’esame finale di tirocinio per meccapratici;
+- b. il programma del 21 novembre 2000[^28] per l’insegnamento professionale dei meccapratici.
 
 <sup>2</sup>
 
@@ -335,7 +337,7 @@ Sono abrogati:
 
 - a. piano di formazione dell’8 novembre 2008 per meccanici di produzione AFC;
 - b. profilo di qualificazione del 4 agosto 2011 per meccanici di produzione AFC;
-- c. condizioni di riuscita del 4 agosto 2011 per meccanici di produzione AFC.[^27]
+- c. condizioni di riuscita del 4 agosto 2011 per meccanici di produzione AFC.[^29]
 
 ###### Art. 24 Disposizioni transitorie
 
@@ -343,9 +345,9 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per meccapratici entro il 31 dicembre 2013 viene valutato, su richiesta, in base al diritto anteriore.
 
-<sup>3</sup> La modifica del 5 luglio 2012 si applica a tutte le persone che hanno iniziato la formazione dopo il 1° gennaio 2012[^28].
+<sup>3</sup> La modifica del 5 luglio 2012 si applica a tutte le persone che hanno iniziato la formazione dopo il 1° gennaio 2012[^30].
 
-###### Art. 24a[^29] Disposizioni transitorie per la modifica del 9 novembre 2015
+###### Art. 24a[^31] Disposizioni transitorie per la modifica del 9 novembre 2015
 
 <sup>1</sup> La modifica del 9 novembre 2015 si applica alle persone che hanno iniziato la formazione di meccanico di produzione AFC dopo il 1° gennaio 2016.
 
@@ -359,35 +361,37 @@ Sono abrogati:
 
 <sup>3</sup> Le disposizioni concernenti l’esame parziale entrano in vigore il 1° gennaio 2011.
 
-<sup>4</sup> La modifica del 5 luglio 2012 entra in vigore retroattivamente il 1° luglio 2012.[^30]
+<sup>4</sup> La modifica del 5 luglio 2012 entra in vigore retroattivamente il 1° luglio 2012.[^32]
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 61 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^6]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^7]: Versione del 5 lug. 2012, entra in vigore retroattivamente il 1° lug. 2012.
-[^8]: Versione del 31 marzo 2010
-[^9]: Versione del 31 marzo 2010
-[^10]: Versione del 31 marzo 2010
-[^11]: Versione del 5 lug. 2012, entra in vigore retroattivamente il 1° lug. 2012.
-[^12]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^13]: Nuovo testo giusta il n. II 61 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^14]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^15]: Nuovo testo giusta il n. III 20 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^16]: RS 412.101.241
-[^17]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^18]: Abrogato il 9 nov. 2015, con effetto dal1° gen. 2016.
-[^19]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^20]: RS 412.101.241
-[^21]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^22]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 61 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^7]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^8]: Versione del 5 lug. 2012, entra in vigore retroattivamente il 1° lug. 2012.
+[^9]: Versione del 31 mar. 2010, in vigore dal 1° lug. 2010.
+[^10]: Versione del 31 mar. 2010, in vigore dal 1° lug. 2010.
+[^11]: Versione del 31 mar. 2010, in vigore dal 1° lug. 2010.
+[^12]: Versione del 5 lug. 2012, entra in vigore retroattivamente il 1° lug. 2012.
+[^13]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4913).
+[^14]: Nuovo testo giusta il n. II 61 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^15]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^16]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^17]: Nuovo testo giusta il n. III 20 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^18]: RS 412.101.241
+[^19]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^20]: Abrogato il 9 nov. 2015, con effetto dal 1° gen. 2016.
+[^21]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^22]: RS 412.101.241
 [^23]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^24]: RS 172.31
-[^25]: FF 2001 979
-[^26]: FF 2001 979
-[^27]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^28]: Introdotto mediante emendamenti il 5 lug. 2012, entra in vigore retroattivamente il 1° lug. 2012.
+[^24]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^25]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^26]: [RU 1996 1651; 2000 1157; 2008 5949 II]
+[^27]: FF 2001 979
+[^28]: FF 2001 979
 [^29]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
 [^30]: Introdotto mediante emendamenti il 5 lug. 2012, entra in vigore retroattivamente il 1° lug. 2012.
+[^31]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^32]: Introdotto mediante emendamenti il 5 lug. 2012, entra in vigore retroattivamente il 1° lug. 2012.
