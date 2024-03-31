@@ -4,8 +4,8 @@ sr: "412.101.220.60"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/585"
 title: "Verordnung des SBFI vom 9. Oktober 2019 über die berufliche Grundbildung Berufsfeld Musikinstrumentenbau mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/585/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2019-585-20200101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/585/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2019-585-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Berufsfeld Musikinstrumentenbau <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 9. Oktober 2019 (Stand am 1. Januar 2020)
+vom 9. Oktober 2019 (Stand am 1. April 2024)
 
 | 54215 | Blasinstrumentenbauerin EFZ /<br>Blasinstrumentenbauer EFZ Factrice d’instruments à vent CFC /<br>Facteur d’instruments à vent CFC Fabbricante di strumenti a fiato AFC |
 |---|---|
@@ -23,7 +23,7 @@ vom 9. Oktober 2019 (Stand am 1. Januar 2020)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -206,7 +206,7 @@ Die Ausbildung als Zinnpfeifenmacherin EFZ / Zinnpfeifenmacher EFZ umfasst in de
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -233,7 +233,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Der Unterricht erfolgt zweisprachig in der Landessprache des Schulortes und in einer weiteren Landessprache. Die Kantone ermöglichen nach Bedarf geeignete Massnahmen zur Unterstützung des Unterrichts in einer dritten Landessprache oder in Englisch.
 
@@ -274,7 +274,10 @@ Sie umfassen je nach Beruf die folgende Anzahl Tage zu 8 Stunden:
 | 3 | G4 | Verbindungs-techniken |  | a. Abwickeln von Aufträgen | 2 |  |  | x | x |
 | Total |  | 8 | 13 | 15 | **10** |  |  |  |  |
 
-- [tab] <sup>4</sup> Für die berufsspezifischen Kurse gilt Folgendes:
+<sup>4</sup>
+
+Für die berufsspezifischen Kurse gilt Folgendes:
+
 - a. Für die Blasinstrumentenbauerin EFZ / den Blasinstrumentenbauer EFZ sind die Tage und die Inhalte wie folgt auf 7 Kurse (Kurse «B») aufgeteilt:
 
 | Lehrjahr | Kurs | Kursbezeichnung | Handlungskompetenzbereich | Dauer<br>(Tage) |
@@ -329,7 +332,7 @@ Sie umfassen je nach Beruf die folgende Anzahl Tage zu 8 Stunden:
 
 ###### Art. 12
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -434,7 +437,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Herstellen und Reparieren von Musikinstrumenten Warten und Regulieren von Musikinstrumenten Spielfertigmachen von Musikinstrumenten | 80 % |
 | 3. | Fachgespräch | 10 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -554,7 +557,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 28 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 8. August 2007[^7] über die berufliche Grundbildung Musikinstrumentenbauerin/Musikinstrumentenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 8. August 2007[^9] über die berufliche Grundbildung Musikinstrumentenbauerin/Musikinstrumentenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 29 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -570,8 +573,10 @@ Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 4. April 2007 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: [AS 2007 4939, 2017 7331 Ziff. I 39 und II 39]
+[^7]: Der Bildungsplan vom 4. April 2007 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^8]: SR 412.101.241
+[^9]: [AS 2007 4939, 2017 7331 Ziff. I 39 und II 39]
