@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Verordnung vom 23. Februar 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (VFBF)"
 short: "VFBF"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2005-163-20220601-de-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2005-163-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Fahrzeuge des Bundes und ihre Führer <br>und Führerinn
 
 (VFBF)
 
-vom 23. Februar 2005 (Stand am 1. Juni 2022)
+vom 23. Februar 2005 (Stand am 1. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -84,7 +84,11 @@ Es werden folgende Abkürzungen für Behörden verwendet:
 - b. LBA für die Logistikbasis der Armee;
 - c.[^16] …
 - d. SVSAA für das Strassenverkehrs- und Schifffahrtsamt der Armee im VBS.
-- [tab] <sup>2</sup> Es werden folgende Abkürzungen für Erlasse verwendet:
+
+<sup>2</sup>
+
+Es werden folgende Abkürzungen für Erlasse verwendet:
+
 - a. ADR für das Übereinkommen vom 30. September 1957[^17] über die internationale Beförderung gefährlicher Güter auf der Strasse;
 - b. VEMZ für die Verordnung vom 8. Dezember 1997[^18] über den Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten;
 - c. SVG für das Strassenverkehrsgesetz vom 19. Dezember 1958.
@@ -161,7 +165,7 @@ Repräsentationsfahrzeuge werden zur Ausübung der folgenden dienstlichen Verric
 
 - a. Betreuung von ausländischen Gästen, die zu einem offiziellen Besuch in der Schweiz weilen;
 - b.[^32] Vertretung eines Departements oder der Eidgenossenschaft gegenüber ausländischen Vertretern und Vertreterinnen;
-- c. Repräsentationen in Fällen, in denen der Einsatz eines Repräsentationsfahrzeuges von der Sache her erforderlich und verhältnismässig ist; der Aufsichtsausschuss erlässt die entsprechenden Weisungen.
+- c.[^33] Repräsentationen in Fällen, in denen der Einsatz eines Repräsentationsfahrzeuges von der Sache her erforderlich und verhältnismässig ist.
 
 <sup>2</sup>
 
@@ -173,11 +177,11 @@ Wenn Repräsentationsaufgaben es erfordern, können folgenden, ausserhalb der Bu
 - d. den ehemaligen Mitgliedern des Bundesrates oder Mitgliedern von Amtsdirektionen, sofern sie im Auftrag des Bundesrates im Einsatz sind;
 - e. Staatspersonen des Auslandes, Leitungsorganen internationaler Organisationen sowie ausländischen Offizieren im Generalsrang, die der Schweiz einen offiziellen Besuch abstatten.
 
-<sup>3</sup> Sonderschutzfahrzeuge werden für Transporte von Personen nach Artikel 6 der Verordnung vom 24. Juni 2020[^33] über den Schutz von Personen und Gebäuden in Bundesverantwortung zur Verfügung gestellt, wenn dies zum Schutz dieser Personen erforderlich ist.[^34]
+<sup>3</sup> Sonderschutzfahrzeuge werden für Transporte von Personen nach Artikel 6 der Verordnung vom 24. Juni 2020[^34] über den Schutz von Personen und Gebäuden in Bundesverantwortung zur Verfügung gestellt, wenn dies zum Schutz dieser Personen erforderlich ist.[^35]
 
-<sup>4</sup> …[^35]
+<sup>4</sup> …[^36]
 
-###### Art. 14a[^36] Transportbegehren
+###### Art. 14a[^37] Transportbegehren
 
 <sup>1</sup> Die Stellen nach Artikel 2 Absatz 1 bezeichnen in ihrem Zuständigkeitsbereich jene Stellen, die bei den Einsatzstellen Transportbegehren für Repräsentationsfahrzeuge anmelden können.
 
@@ -193,66 +197,64 @@ Wenn Repräsentationsaufgaben es erfordern, können folgenden, ausserhalb der Bu
 
 <sup>2</sup> Sie kann je nach Bedarf und Verfügbarkeit auch Dienstfahrzeuge der Departementsvorsteher und Departementsvorsteherinnen sowie des Bundeskanzlers oder der Bundeskanzlerin als Repräsentationsfahrzeuge einsetzen.
 
-<sup>3</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten betreibt einen eigenen Repräsentationsfahrdienst und regelt den Einsatz der entsprechenden Fahrzeuge sowie der Fahrzeugführer und Fahrzeugführerinnen.[^37]
+<sup>3</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten betreibt einen eigenen Repräsentationsfahrdienst und regelt den Einsatz der entsprechenden Fahrzeuge sowie der Fahrzeugführer und Fahrzeugführerinnen.[^38]
 
-<sup>4</sup> …[^38]
+<sup>4</sup> …[^39]
 
-<sup>5</sup> …[^39]
+<sup>5</sup> …[^40]
 
-###### Art. 15a[^40] Fahrzeugführer und Fahrzeugführerinnen
+###### Art. 15a[^41] Fahrzeugführer und Fahrzeugführerinnen
 
 <sup>1</sup> Die Fahrzeugführer und Fahrzeugführerinnen von Repräsentationsfahrzeugen sind in der Regel aus den Verwaltungseinheiten des Bundes zu rekrutieren. Die Einsatzstelle kann externe Fahrzeugführer und Fahrzeugführerinnen beiziehen.
 
 <sup>2</sup> Militärisches Personal als Fahrzeugführer oder Fahrzeugführerin von Repräsentations- und Sonderschutzfahrzeugen verrichtet die Fahraufträge grundsätzlich unter Mitführung der Dienstwaffe, Einschränkungen durch die Einsatzstelle bleiben vorbehalten. Mitgeführte Dienstwaffen dürfen ausschliesslich zur Notwehr oder zur Notwehrhilfe eingesetzt werden.
 
-###### Art. 16 Aufsicht
-
-Die Bundeskanzlei nimmt in Zusammenarbeit mit der Generalsekretärenkonferenz und mit den Gerichten des Bundes die Aufsicht wahr.
+###### Art. 16[^42]
 
 # 4. Abschnitt: Ausbildung der Fahrzeugführer und Fahrzeugführerinnen
 
 ###### Art. 17 Ausbildung
 
-<sup>1</sup> Die Einsatzstelle ist verantwortlich für die Ausbildung der Fahrzeugführer und Fahrzeugführerinnen.[^41]
+<sup>1</sup> Die Einsatzstelle ist verantwortlich für die Ausbildung der Fahrzeugführer und Fahrzeugführerinnen.[^43]
 
-<sup>1bis</sup> Angestellte der Stellen nach Artikel 2 Absatz 1 dürfen nur mit Zustimmung der zuständigen Stelle auf Bundesfahrzeugen ausgebildet werden.[^42]
+<sup>1bis</sup> Angestellte der Stellen nach Artikel 2 Absatz 1 dürfen nur mit Zustimmung der zuständigen Stelle auf Bundesfahrzeugen ausgebildet werden.[^44]
 
 <sup>2</sup> Eine Zustimmung ist nicht erforderlich für die Ausbildung von Lehrlingen; es gelten die Vereinbarungen gemäss Lehrvertrag.
 
-<sup>3</sup> Angestellte der Stellen nach Artikel 2 Absatz 1 dürfen zulasten des Bundes als Fahrzeugführer und Fahrzeugführerinnen nur ausgebildet werden, wenn dafür ein zwingendes dienstliches Bedürfnis besteht.[^43]
+<sup>3</sup> Angestellte der Stellen nach Artikel 2 Absatz 1 dürfen zulasten des Bundes als Fahrzeugführer und Fahrzeugführerinnen nur ausgebildet werden, wenn dafür ein zwingendes dienstliches Bedürfnis besteht.[^45]
 
 <sup>4</sup> Wenn die Angestellten aus dienstlichen Gründen Bundesfahrzeuge führen müssen, trägt der Bund die kantonalen Ausweis- und Prüfungsgebühren sowie die Kosten der ärztlichen Untersuchungen und Kontrollen.
 
-###### Art. 18[^44]
+###### Art. 18[^46]
 
 # 5. Abschnitt: Verkehrsunfälle
 
-###### Art. 19[^45] Beizug der Polizei
+###### Art. 19[^47] Beizug der Polizei
 
 Zusätzlich zu Artikel 51 SVG ist die Polizei beizuziehen, wenn bei einem Verkehrsunfall oder einem Schadenfall mit oder an Bundesfahrzeugen:
 
 - a. die Schadensumme 5000 Franken übersteigt; oder
 - b. der Sachverhalt unklar oder bestritten ist.
 
-###### Art. 20[^46] Unfall- und Schadenmeldungen
+###### Art. 20[^48] Unfall- und Schadenmeldungen
 
 <sup>1</sup> Verkehrsunfälle und Schadenfälle sind stets der vorgesetzten Person zu melden.
 
-<sup>2</sup> …[^47]
+<sup>2</sup> …[^49]
 
-<sup>3</sup> Die vorgesetzte Person leitet Meldungen über Verkehrsunfälle und Schadenfälle innert fünf Tagen mittels des Formulars «Unfallmeldung/Schadenanzeige» an das Schadenzentrum VBS weiter.[^48]
+<sup>3</sup> Die vorgesetzte Person leitet Meldungen über Verkehrsunfälle und Schadenfälle innert fünf Tagen mittels des Formulars «Unfallmeldung/Schadenanzeige» an das Schadenzentrum VBS weiter.[^50]
 
 <sup>4</sup> Bei der dienstlichen Verwendung von Privatfahrzeugen hat der Fahrzeugführer oder die Fahrzeugführerin zudem die private Motorfahrzeugversicherung zu informieren.
 
 ###### Art. 21 Schadenregulierung
 
-<sup>1</sup> Die Schadenregulierung erfolgt durch das Schadenzentrum VBS. Bei der bewilligten dienstlichen Verwendung von Privatfahrzeugen erfolgt die Schadenregulierung vorgängig über die private Motorfahrzeugversicherung.[^49]
+<sup>1</sup> Die Schadenregulierung erfolgt durch das Schadenzentrum VBS. Bei der bewilligten dienstlichen Verwendung von Privatfahrzeugen erfolgt die Schadenregulierung vorgängig über die private Motorfahrzeugversicherung.[^51]
 
-<sup>2</sup> Das Schadenzentrum VBS entscheidet erstinstanzlich über Rückgriffe und Schadensbeteiligungen gegenüber Angestellten der Stellen nach Artikel 2 Absatz 1 aus Schadenfällen im Zusammenhang mit Bundesfahrzeugen.[^50]
+<sup>2</sup> Das Schadenzentrum VBS entscheidet erstinstanzlich über Rückgriffe und Schadensbeteiligungen gegenüber Angestellten der Stellen nach Artikel 2 Absatz 1 aus Schadenfällen im Zusammenhang mit Bundesfahrzeugen.[^52]
 
-<sup>3</sup> Die Fahrzeugführer und Fahrzeugführerinnen von Bundesfahrzeugen dürfen keine Schuldanerkennung unterschreiben.[^51]
+<sup>3</sup> Die Fahrzeugführer und Fahrzeugführerinnen von Bundesfahrzeugen dürfen keine Schuldanerkennung unterschreiben.[^53]
 
-###### Art. 21a[^52] Schadenersatz bei der dienstlichen Verwendung von Privatfahrzeugen
+###### Art. 21a[^54] Schadenersatz bei der dienstlichen Verwendung von Privatfahrzeugen
 
 <sup>1</sup> Personen- und Sachschäden, die Angestellten bei der dienstlichen Verwendung eines Privatfahrzeugs entstanden sind und durch die private Motorfahrzeugversicherung nicht gedeckt sind, werden ersetzt.
 
@@ -260,25 +262,25 @@ Zusätzlich zu Artikel 51 SVG ist die Polizei beizuziehen, wenn bei einem Verkeh
 
 <sup>3</sup> Kein Schadenersatz wird geleistet, wenn die angestellte Person den Schaden vorsätzlich oder grobfahrlässig herbeigeführt hat.
 
-###### Art. 22[^53] Instandsetzung
+###### Art. 22[^55] Instandsetzung
 
 <sup>1</sup> Unfallfahrzeuge dürfen nur mit dem Einverständnis des Schadenzentrums VBS instand gesetzt werden. Vorbehalten bleiben anderslautende Weisungen der Untersuchungsorgane oder des SVSAA.
 
-<sup>2</sup> Die Betriebe des Bundes dürfen keine Instandsetzungsarbeiten an dienstlich verwendeten Privatfahrzeugen ausführen.[^54]
+<sup>2</sup> Die Betriebe des Bundes dürfen keine Instandsetzungsarbeiten an dienstlich verwendeten Privatfahrzeugen ausführen.[^56]
 
 # 6. Abschnitt: Beschaffung, Zulassung und Instandhaltung von Bundesfahrzeugen
 
-###### Art. 23[^55] Beschaffung von Verwaltungsfahrzeugen
+###### Art. 23[^57] Beschaffung von Verwaltungsfahrzeugen
 
-<sup>1</sup> Die Stellen nach Artikel 2 Absatz 1 Buchstabe a bestellen die zu beschaffenden Verwaltungsfahrzeuge bei der Armasuisse. Die Beschaffungskosten werden den Krediten der betreffenden Stellen belastet.[^56]
+<sup>1</sup> Die Stellen nach Artikel 2 Absatz 1 Buchstabe a bestellen die zu beschaffenden Verwaltungsfahrzeuge bei der Armasuisse. Die Beschaffungskosten werden den Krediten der betreffenden Stellen belastet.[^58]
 
 <sup>2</sup> Dem Kauf sind die Miete oder das Leasing von Fahrzeugen vorzuziehen, wenn sich diese Beschaffungsarten als ökonomisch und ökologisch sinnvoller erweisen.
 
-<sup>3</sup> Die Fahrzeuge für die Stellen nach Artikel 2 Absatz 1 Buchstabe a sind nach ökonomischen und ökologischen Grundsätzen auszuwählen, insbesondere nach dem Grundsatz der Energieeffizienz. Bei einer Neuanschaffung sind grundsätzlich Fahrzeuge mit einer möglichst CO<sub>2</sub>-neutralen Technologie zu beschaffen.[^57]
+<sup>3</sup> Die Fahrzeuge für die Stellen nach Artikel 2 Absatz 1 Buchstabe a sind nach ökonomischen und ökologischen Grundsätzen auszuwählen, insbesondere nach dem Grundsatz der Energieeffizienz. Bei einer Neuanschaffung sind grundsätzlich Fahrzeuge mit einer möglichst CO<sub>2</sub>-neutralen Technologie zu beschaffen.[^59]
 
-<sup>4</sup> Die Beschaffung persönlicher Dienstfahrzeuge richtet sich nach Artikel 71 der Bundespersonalverordnung vom 3. Juli 2001[^58].
+<sup>4</sup> Die Beschaffung persönlicher Dienstfahrzeuge richtet sich nach Artikel 71 der Bundespersonalverordnung vom 3. Juli 2001[^60].
 
-###### Art. 24[^59] Zulassung und Prüfung von Verwaltungsfahrzeugen
+###### Art. 24[^61] Zulassung und Prüfung von Verwaltungsfahrzeugen
 
 <sup>1</sup> Verwaltungsfahrzeuge werden mit kantonalen Kontrollschildern immatrikuliert.
 
@@ -290,21 +292,21 @@ Zusätzlich zu Artikel 51 SVG ist die Polizei beizuziehen, wenn bei einem Verkeh
 
 ###### Art. 25 Instandhaltung von Verwaltungsfahrzeugen
 
-<sup>1</sup> Die Stellen nach Artikel 2 Absatz 1 sind für die Instandhaltung ihrer Verwaltungsfahrzeuge verantwortlich. Sie beauftragen für die Instandhaltungsarbeiten die offiziellen Markenvertretungen. Entsprechende Kredite sind im Rahmen des Voranschlages der betreffenden Stellen einzustellen.[^60]
+<sup>1</sup> Die Stellen nach Artikel 2 Absatz 1 sind für die Instandhaltung ihrer Verwaltungsfahrzeuge verantwortlich. Sie beauftragen für die Instandhaltungsarbeiten die offiziellen Markenvertretungen. Entsprechende Kredite sind im Rahmen des Voranschlages der betreffenden Stellen einzustellen.[^62]
 
-<sup>2</sup> Die Logistikbetriebe der LBA erbringen gegenüber den zivilen Stellen nach Artikel 2 Absatz 1 grundsätzlich keine Dienstleistungen. In begründeten Fällen oder für Fahrzeuge mit sensiblen oder klassifizierten Ausrüstungen kann der Chef oder die Chefin der LBA Ausnahmen bewilligen.[^61]
+<sup>2</sup> Die Logistikbetriebe der LBA erbringen gegenüber den zivilen Stellen nach Artikel 2 Absatz 1 grundsätzlich keine Dienstleistungen. In begründeten Fällen oder für Fahrzeuge mit sensiblen oder klassifizierten Ausrüstungen kann der Chef oder die Chefin der LBA Ausnahmen bewilligen.[^63]
 
-###### Art. 26[^62] Ausserdienststellung von Verwaltungsfahrzeugen
+###### Art. 26[^64] Ausserdienststellung von Verwaltungsfahrzeugen
 
 <sup>1</sup> Für die Ausserdienststellung sind die Stellen nach Artikel 2 Absatz 1 verantwortlich.
 
 <sup>2</sup> Sie verwerten die ausser Dienst gestellten Fahrzeuge nach marktüblichen Kriterien und Preisen.
 
-###### Art. 27[^63] Zulassung von Motorfahrrädern
+###### Art. 27[^65] Zulassung von Motorfahrrädern
 
 Motorfahrräder werden durch das SVSAA mit Post- und Regie-Kontrollschildern (PR-Schilder) in Verkehr gesetzt.
 
-###### Art. 28[^64] Immatrikulation mit Militärkontrollschildern
+###### Art. 28[^66] Immatrikulation mit Militärkontrollschildern
 
 <sup>1</sup> Militärfahrzeuge und Fahrzeuge des Nachrichtendienstes des Bundes sowie der Armasuisse werden durch das SVSAA mit Militärkontrollschildern immatrikuliert.
 
@@ -312,7 +314,37 @@ Motorfahrräder werden durch das SVSAA mit Post- und Regie-Kontrollschildern (PR
 
 # 7. Abschnitt: Schlussbestimmungen
 
-###### Art. 29[^65] Übergangsbestimmung
+###### Art. 28a[^67] Vollzug
+
+<sup>1</sup> Die Stellen nach Artikel 2 Absatz 1 sind für den Vollzug verantwortlich, soweit in dieser Verordnung keine anderen Stellen dafür bezeichnet werden.
+
+<sup>2</sup> Das VBS erlässt für die Stellen nach Artikel 2 Absatz 1 Buchstabe a Weisungen über die ökologischen Grundsätze der Beschaffung und der Nutzung von Verwaltungsfahrzeugen.
+
+###### Art. 28b[^68] Arbeitsgruppe Repräsentationsfahrzeuge
+
+<sup>1</sup> Die Bundeskanzlei führt eine Arbeitsgruppe Repräsentationsfahrzeuge.
+
+<sup>2</sup>
+
+Die Arbeitsgruppe ist im Rahmen der folgenden Aufgaben für die Koordination zwischen und den Austausch unter den Stellen nach Artikel 2 Absatz 1 verantwortlich:
+
+- a. Sie sorgt für einheitliche Grundlagen für Transportbegehren.
+- b. Sie sorgt für eine einheitliche Vollzugspraxis bei den Verwaltungseinheiten.
+- c. Sie erhebt jährlich statistische Kennzahlen über die Repräsentationstransporte.
+- d. Sie erarbeitet bei Bedarf Empfehlungen zur Optimierung der Repräsentationstransporte zuhanden der Generalsekretärenkonferenz.
+
+<sup>3</sup>
+
+Die Arbeitsgruppe besteht aus je einer Vertretung der folgenden Verwaltungseinheiten:
+
+- a. Bundeskanzlei;
+- b. Staatssekretariat des Eidgenössischen Departements für auswärtige Angelegenheiten;
+- c. Bundesamt für Polizei;
+- d. Generalsekretariat des VBS;
+- e. Kommando Operationen;
+- f. LBA.
+
+###### Art. 29[^69] Übergangsbestimmung
 
 Fahrzeuge des Grenzwachtkorps und der Zolluntersuchungsbehörden dürfen noch bis spätestens am 31. Dezember 2023 mit militärischen Fahrzeugausweisen und Militärkontrollschildern verkehren.
 
@@ -320,7 +352,7 @@ Fahrzeuge des Grenzwachtkorps und der Zolluntersuchungsbehörden dürfen noch bi
 
 Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
 
-###### Art. 31[^66] Inkrafttreten
+###### Art. 31[^70] Inkrafttreten
 
 Diese Verordnung tritt am 15. März 2005 in Kraft.
 
@@ -334,24 +366,24 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 31. März 1971[^67] über die Motorfahrzeuge des Bundes und ihre Führer (VMBF);
-- 2. Verordnung vom 5. Dezember 1978[^68] über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
-- 3. Verordnung vom 21. November 1990[^69] über die Benützung von Leih- und Repräsentationsfahrzeugen durch Bedienstete des Bundes;
-- 4. Verordnung vom 20. Dezember 1978[^70] über Beiträge an armeetaugliche Motorfahrzeuge;
-- 5. Bundesratsbeschluss vom 29. November 1949[^71] über die Abgabe von Dienstmotorfahrzeugen;
-- 6. Verfügung des EMD vom 16. Januar 1967[^72] über die Abgabe von Dienstmotorfahrzeugen.
+- 1. Verordnung vom 31. März 1971[^71] über die Motorfahrzeuge des Bundes und ihre Führer (VMBF);
+- 2. Verordnung vom 5. Dezember 1978[^72] über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
+- 3. Verordnung vom 21. November 1990[^73] über die Benützung von Leih- und Repräsentationsfahrzeugen durch Bedienstete des Bundes;
+- 4. Verordnung vom 20. Dezember 1978[^74] über Beiträge an armeetaugliche Motorfahrzeuge;
+- 5. Bundesratsbeschluss vom 29. November 1949[^75] über die Abgabe von Dienstmotorfahrzeugen;
+- 6. Verfügung des EMD vom 16. Januar 1967[^76] über die Abgabe von Dienstmotorfahrzeugen.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^73]
+…[^77]
 
 [^1]: SR 172.010
 [^2]: SR 170.32
 [^3]: SR 741.01
 [^4]: SR 510.10
-[^5]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016399).
+[^5]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
 [^6]: Eingefügt durch Ziff. III 1 der V vom 2. Dez. 2016 (AS 2016 4507). Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
 [^7]: SR 514.20
 [^8]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
@@ -379,44 +411,48 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^30]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
 [^31]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
 [^32]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
-[^33]: SR 120.72
-[^34]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^35]: Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 1. März 2016 (AS 2016 399).
-[^36]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016 (AS 2016 399). Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^37]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
-[^38]: Eingefügt durch Ziff. I der V vom 14. Juni 2013 (AS 2013 1871). Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 1. März 2016 (AS 2016 399).
-[^39]: Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 1. März 2016 (AS 2016 399).
-[^40]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
+[^33]: Fassung gemäss Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 87).
+[^34]: SR 120.72
+[^35]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
+[^36]: Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 1. März 2016 (AS 2016 399).
+[^37]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016 (AS 2016 399). Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
+[^38]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
+[^39]: Eingefügt durch Ziff. I der V vom 14. Juni 2013 (AS 2013 1871). Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 1. März 2016 (AS 2016 399).
+[^40]: Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 1. März 2016 (AS 2016 399).
 [^41]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
-[^42]: Ursprünglich Abs. 1. Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^43]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^44]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Juni 2022 (AS 2022 305).
-[^45]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
-[^46]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
-[^47]: Aufgehoben durch Ziff. III der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6015).
-[^48]: Fassung gemäss Ziff. III der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^49]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
-[^50]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^51]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^52]: Eingefügt durch Ziff. III 1 der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4507).
-[^53]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
+[^42]: Aufgehoben durch Ziff. I der V vom 14. Febr. 2024, mit Wirkung seit 1. April 2024 (AS 2024 87).
+[^43]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 399).
+[^44]: Ursprünglich Abs. 1. Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
+[^45]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
+[^46]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Juni 2022 (AS 2022 305).
+[^47]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
+[^48]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
+[^49]: Aufgehoben durch Ziff. III der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6015).
+[^50]: Fassung gemäss Ziff. III der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^51]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
+[^52]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
+[^53]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
 [^54]: Eingefügt durch Ziff. III 1 der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4507).
-[^55]: Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 793).
-[^56]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^57]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^58]: SR 172.220.111.3
+[^55]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1871).
+[^56]: Eingefügt durch Ziff. III 1 der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4507).
+[^57]: Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 793).
+[^58]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
 [^59]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^60]: Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 793).
+[^60]: SR 172.220.111.3
 [^61]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
 [^62]: Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 793).
-[^63]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4923).
-[^64]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^65]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
-[^66]: AS 2005 1635
-[^67]: [AS 1971 399; 1983 627 Art. 88 Ziff. 2; 1985 907; 1989 937; 1990 1838 Art. 8; 1994 2211 Art. 63 Ziff. 2; 1998 1796 Art. 1 Ziff. 16; 1999 891]
-[^68]: [AS 1978 1982; 1994 1667]
-[^69]: [AS 1990 1838, 2002; 1997 2779 Ziff. II 7; 2000 198 Art. 32 Ziff. 2]
-[^70]: [AS 1979 61; 1985 254; 1988 565; 1990 16]
-[^71]: [AS 1949 1601; 1953 154, 184; 1971 359]
-[^72]: [AS 1967 86]
-[^73]: Die Änderungen können unter AS 2005 1167 konsultiert werden.
+[^63]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
+[^64]: Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 793).
+[^65]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4923).
+[^66]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
+[^67]: Eingefügt durch Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 87).
+[^68]: Eingefügt durch Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 87).
+[^69]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 305).
+[^70]: AS 2005 1635
+[^71]: [AS 1971 399; 1983 627 Art. 88 Ziff. 2; 1985 907; 1989 937; 1990 1838 Art. 8; 1994 2211 Art. 63 Ziff. 2; 1998 1796 Art. 1 Ziff. 16; 1999 891]
+[^72]: [AS 1978 1982; 1994 1667]
+[^73]: [AS 1990 1838, 2002; 1997 2779 Ziff. II 7; 2000 198 Art. 32 Ziff. 2]
+[^74]: [AS 1979 61; 1985 254; 1988 565; 1990 16]
+[^75]: [AS 1949 1601; 1953 154, 184; 1971 359]
+[^76]: [AS 1967 86]
+[^77]: Die Änderungen können unter AS 2005 1167 konsultiert werden.
