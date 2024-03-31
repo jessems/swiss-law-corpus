@@ -4,8 +4,8 @@ sr: "412.101.222.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/270"
 title: "Verordnung des SBFI vom 27. April 2018 über die berufliche Grundbildung Chemie- und Pharmapraktikerin/Chemie- und Pharmapraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/270/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2018-270-20200101-de-xml-6.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/270/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2018-270-20240401-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung Chemie- und Pharmapraktikerin / Chemie- und Pharmapraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 27. April 2018 (Stand am 1. Januar 2020)
+vom 27. April 2018 (Stand am 1. April 2024)
 
 | 37006 | Chemie- und Pharmapraktikerin EBA / <br>Chemie- und Pharmapraktiker EBA Agente en production chimique et pharmaceutique AFP / <br>Agent en production chimique et pharmaceutique AFP Addetta di chimica e chimica farmaceutica CFP / Addetto di chimica e chimica farmaceutica CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -91,7 +91,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -118,7 +118,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -142,7 +142,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisationen der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisationen der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -254,7 +254,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Vor- und Nachbereiten von Prozessstoffen Vor- und Nachbereiten von Arbeitsbereichen, Energieträgern, Apparaten und Anlagen | 60 Min. | 50 % |
 | 2 | Durchführen von Produktionsprozessen Reinigen von Anlagen, Apparaten und Arbeitsbereichen | 60 Min. | 50 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -326,11 +326,12 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für die Prod
 - c. zwei bis drei Vertreterinnen oder Vertretern der Fachlehrerschaft;
 - d. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-<sup>2</sup> Für die Zusammensetzung gilt überdies:
+<sup>2</sup>
 
-a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+Für die Zusammensetzung gilt überdies:
 
-b. Die Sprachregionen müssen gebührend vertreten sein.
+- a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+- b. Die Sprachregionen müssen gebührend vertreten sein.
 
 <sup>3</sup> Die Kommission konstituiert sich selbst.
 
@@ -351,9 +352,12 @@ Träger für die überbetrieblichen Kurse sind:
 
 - a. «scienceindustries»;
 - b. der Schweizerische Chemie- und Pharmaberufe-Verband.
-- [tab] <sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
-- [tab] <sup>3</sup> Sie regeln mit der Trägerschaft die Organisation und die Durchführung der überbetrieblichen Kurse.
-- [tab] <sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
+
+<sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
+
+<sup>3</sup> Sie regeln mit der Trägerschaft die Organisation und die Durchführung der überbetrieblichen Kurse.
+
+<sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
 # 11. Abschnitt: Inkrafttreten und erstmalige Anwendung einzelner Bestimmungen
 
@@ -365,7 +369,9 @@ Träger für die überbetrieblichen Kurse sind:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 27. April 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe von A–Z.
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
+[^7]: Der Bildungsplan vom 27. April 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^8]: SR 412.101.241
