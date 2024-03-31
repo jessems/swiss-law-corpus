@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2021-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/5242/show_as_json"
+version: "2024-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/5432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Kantonspolizei
 
-Vom 23.09.1990 (Stand 01.11.2021)
+Vom 23.09.1990 (Stand 01.04.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -103,7 +103,7 @@ beschliesst:
 
 - a)\* der Polizeianwärter die Polizeiausbildung abbricht oder entlassen wird;
 - b)\* der Polizist den Dienst bei der Kantonspolizei innerhalb von vier Jahren nach Bestehen der eidgenössischen Berufsprüfung beendet;
-- c)\* der Polizeiliche Sicherheitsassistent den Dienst bei der Kantonspolizei innerhalb von fünf Jahren nach Erhalt des Zertifikats beendet.
+- c)\* der Polizeiliche Sicherheitsassistent den Dienst bei der Kantonspolizei innerhalb von vier Jahren nach Erhalt des Zertifikats beendet.
 
 <sup>2</sup> Einzelheiten bestimmt das Dienstreglement.
 
@@ -117,7 +117,7 @@ b) für Polizeianwärter im Praxisjahr: die Bescheinigung ihrer Einsatzfähigkei
 
 c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
-<sup>2</sup> Für die Anstellung von Offizieren ist der Regierungsrat zuständig. Er kann vom Anstellungserfordernis einer abgeschlossenen Polizeirekrutenschule absehen.
+<sup>2</sup> Für die Anstellung von Offizieren des oberen Kaders ist der Regierungsrat zuständig. Er kann vom Anstellungserfordernis einer abgeschlossenen Polizeirekrutenschule absehen. \*
 
 ###### § 14\* b) Beförderungen
 
@@ -267,7 +267,10 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 <sup>2</sup> Der Haftrichter ist die zur Prüfung des angeordneten Polizeigewahrsams zuständige Instanz.
 
-<sup>3</sup> Die Kantonspolizei ist zur Sicherstellung von Propagandamaterial gemäss Artikel 13e des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^13] befugt und zur Meldung an die zuständige Bundesbehörde gemäss Artikel 6 der Verordnung über verwaltungspolizeiliche Massnahmen und über Informationssysteme des Bundesamtes für Polizei vom 4. Dezember 2009[^14] verpflichtet.\*
+<sup>3</sup> Die Kantonspolizei ist die nach Artikel 6 Absatz 1 des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^13] zuständige Behörde. In dieser Funktion \*
+
+- a)\* ist sie zur Sicherstellung von Propagandamaterial gemäss Artikel 13e BWIS befugt und zur Meldung an die zuständige Bundesbehörde gemäss Artikel 6 der Verordnung über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH) vom 4. Dezember 2009[^14] verpflichtet;
+- b)\* nimmt sie alle dem Kanton zugewiesenen Aufgaben im Zusammenhang mit der Verhinderung terroristischer Aktivitäten gemäss den Artikeln 23e ff. BWIS wahr, soweit diese nicht ausdrücklich anderen Behörden übertragen sind.
 
 ###### § 31<sup>ter</sup>\* Fesselung
 
@@ -445,7 +448,7 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 <sup>3</sup> Hat eine Observation einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Haftrichter.
 
-<sup>4</sup> Die Kantonspolizei teilt der direkt betroffenen Person spätestens nach Beendigung der Massnahme Grund, Art und Dauer der Observation mit. Artikel 283 Absatz 2 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^21] gilt sinngemäss.
+<sup>4</sup> Die Kantonspolizei teilt der direkt betroffenen Person spätestens nach Beendigung der Massnahme Grund, Art und Dauer der Observation mit. Die Artikel 283 Absatz 2 und 393-397 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^21] gelten sinngemäss.\*
 
 <sup>5</sup> Die Aufzeichnungen sind sofort auszuwerten und spätestens nach 30 Tagen zu löschen. Vorbehalten bleibt die Verwendung der Daten zu Beweiszwecken in einem Strafverfahren und die Weitergabe der Daten gemäss § 16<sup>ter</sup> InfoDG[^22].
 
@@ -504,7 +507,7 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 <sup>3</sup> Fliessen die im Rahmen einer verdeckten Fahndung gewonnen Erkenntnisse nicht in ein Strafverfahren ein, sind sie innert 100 Tagen zu löschen beziehungsweise zu vernichten.
 
-<sup>4</sup> Die Kantonspolizei teilt der direkt betroffenen Person spätestens nach Beendigung der Massnahme mit, dass gegen sie verdeckt gefahndet worden ist. Die Mitteilung kann aufgeschoben oder unterlassen werden, wenn dies zum Schutz überwiegender öffentlicher oder privater Interessen notwendig ist.
+<sup>4</sup> Die Kantonspolizei teilt der direkt betroffenen Person spätestens nach Beendigung der Massnahme mit, dass gegen sie verdeckt gefahndet worden ist. \*
 
 <sup>5</sup> Die Artikel 298c und 298d Absätze 1, 3 und 4 StPO[^30] gelten sinngemäss.
 
@@ -514,7 +517,7 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 <sup>2</sup> Der automatisierte Abgleich ist zulässig:
 
-- a) mit polizeilichen Personen- und Sachfahndungsregistern;
+- a)\* mit den automatisierten Personen- und Sachfahndungssystemen nach den Artikeln 15 und 16 des Bundesgesetzes über die polizeilichen Informationssysteme des Bundes (BPI) vom 13. Juni 2008[^31];
 - b) mit Listen von Kontrollschildern von Fahrzeugen, deren Halter der Führerausweis entzogen oder verweigert worden ist;
 - c) mit konkreten Fahndungsaufträgen der Kantonspolizei.
 
@@ -550,7 +553,7 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 <sup>3</sup> Absatz 1 gilt sinngemäss für Personenansammlungen sowie für die Fernhaltung von Tieren und Gegenständen.\*
 
-###### § 37<sup>bis</sup> 7. Wegweisung und Rückkehrverbot bei häuslicher Gewalt (Art. 28b Abs. 4 ZGB[^31]) a) Grundsatz\*
+###### § 37<sup>bis</sup> 7. Wegweisung und Rückkehrverbot bei häuslicher Gewalt (Art. 28b Abs. 4 ZGB[^32]) a) Grundsatz\*
 
 <sup>1</sup> Die Kantonspolizei kann eine Person, die Familiengenossen ernsthaft gefährdet oder mit Gewalt bedroht, aus der gemeinsamen Wohnung und deren unmittelbarer Umgebung wegweisen und ihr die Rückkehr für längstens 14 Tage verbieten.\*
 
@@ -601,7 +604,7 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 ###### § 37<sup>sexies</sup>\* e) Verlängerung bei zivilrechtlichen Verfahren\*
 
-<sup>1</sup> Ersucht die gefährdete Person während der Geltungsdauer des Rückkehrverbots beim Zivilrichter um Anordnung von Schutzmassnahmen nach Artikel 28b Absatz 2, Artikel 28c Absatz 1 oder Artikel 172 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^32] oder Artikel 276 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO)[^33], verlängert sich das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um vierzehn Tage.\*
+<sup>1</sup> Ersucht die gefährdete Person während der Geltungsdauer des Rückkehrverbots beim Zivilrichter um Anordnung von Schutzmassnahmen nach Artikel 28b Absatz 2, Artikel 28c Absatz 1 oder Artikel 172 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^33] oder Artikel 276 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO)[^34], verlängert sich das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um vierzehn Tage.\*
 
 <sup>2</sup> Der Zivilrichter informiert den Haftrichter, die Kantonspolizei sowie die Kindes- und Erwachsenenschutzbehörde am Wohnort und am Aufenthaltsort der betroffenen Person über die Einleitung eines Zivilverfahrens nach Absatz 1.\*
 
@@ -680,7 +683,7 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 ###### § 45 Bewilligungspflicht
 
-<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^34]:
+<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^35]:
 
 - a) der Schutz und die Überwachung von Personen;
 - b) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern, Werttransporten und dergleichen;
@@ -732,7 +735,7 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 ###### § 52 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^35] ist aufgehoben.
+<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^36] ist aufgehoben.
 
 ###### § 53 Inkrafttreten
 
@@ -891,6 +894,14 @@ GS 91, 746
 | 04.11.2020 | 01.11.2021 | § 37<sup>sexies</sup> Abs. 1 | geändert | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 37<sup>sexies</sup> Abs. 2 | geändert | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 37<sup>sexies</sup> Abs. 3 | geändert | GS 2020, 73 |
+| 07.11.2023 | 01.04.2024 | § 12 Abs. 1, c) | geändert | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 13 Abs. 2 | geändert | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 31<sup>bis</sup> Abs. 3 | geändert | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 31<sup>bis</sup> Abs. 3, a) | eingefügt | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 31<sup>bis</sup> Abs. 3, b) | eingefügt | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 36<sup>ter</sup> Abs. 4 | geändert | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 36<sup>septies</sup> Abs. 4 | geändert | GS 2023, 48 |
+| 07.11.2023 | 01.04.2024 | § 36<sup>octies</sup> Abs. 2, a) | geändert | GS 2023, 48 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -922,9 +933,11 @@ GS 91, 746
 | § 12 Abs. 1, a) | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 21 |
 | § 12 Abs. 1, b) | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 21 |
 | § 12 Abs. 1, c) | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 21 |
+| § 12 Abs. 1, c) | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 48 |
 | § 13 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 13 Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 13 Abs. 1 | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 21 |
+| § 13 Abs. 2 | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 48 |
 | § 14 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 14 Abs. 1 | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 21 |
 | § 16 Abs. 1 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
@@ -960,6 +973,9 @@ GS 91, 746
 | § 31<sup>bis</sup> | 27.08.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 36 |
 | § 31<sup>bis</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 31<sup>bis</sup> Abs. 3 | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 31<sup>bis</sup> Abs. 3 | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 48 |
+| § 31<sup>bis</sup> Abs. 3, a) | 07.11.2023 | 01.04.2024 | eingefügt | GS 2023, 48 |
+| § 31<sup>bis</sup> Abs. 3, b) | 07.11.2023 | 01.04.2024 | eingefügt | GS 2023, 48 |
 | § 31<sup>ter</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 32 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
 | § 32 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
@@ -989,6 +1005,7 @@ GS 91, 746
 | § 36<sup>bis</sup> Abs. 3 | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 21 |
 | § 36<sup>ter</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 36<sup>ter</sup> Abs. 1, b) | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 21 |
+| § 36<sup>ter</sup> Abs. 4 | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 48 |
 | § 36<sup>quater</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 36<sup>quinquies</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 36<sup>quinquies</sup> Abs. 1 | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 21 |
@@ -997,7 +1014,9 @@ GS 91, 746
 | § 36<sup>sexies</sup> | 19.12.2018 | 01.09.2019 | Sachüberschrift geändert | GS 2018, 34 |
 | § 36<sup>sexies</sup> Abs. 1 | 19.12.2018 | 01.09.2019 | geändert | GS 2018, 34 |
 | § 36<sup>septies</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 21 |
+| § 36<sup>septies</sup> Abs. 4 | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 48 |
 | § 36<sup>octies</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 21 |
+| § 36<sup>octies</sup> Abs. 2, a) | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 48 |
 | § 36<sup>novies</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 21 |
 | § 37 Abs. 1 | 15.05.2007 | 01.10.2007 | geändert | - |
 | § 37 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
@@ -1070,8 +1089,9 @@ GS 91, 746
 [^28]: SR 312.0.
 [^29]: SR 312.0.
 [^30]: SR 312.0.
-[^31]: SR 210.
+[^31]: SR 361.
 [^32]: SR 210.
-[^33]: SR 272.
-[^34]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
-[^35]: GS 82, 52.
+[^33]: SR 210.
+[^34]: SR 272.
+[^35]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
+[^36]: GS 82, 52.
