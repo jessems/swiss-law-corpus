@@ -4,8 +4,8 @@ sr: "412.101.222.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/630"
 title: "Ordinanza della SEFRI del 25 ottobre 2016 sulla formazione professionale di base Liutaia/Liutaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20180801/it/xml/fedlex-data-admin-ch-eli-cc-2016-630-20180801-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2016-630-20240401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Liutaia/Liutaio <br>con attestato federale di capacità (AFC)
 
-del 25 ottobre 2016 (Stato 1° agosto 2018)
+del 25 ottobre 2016 (Stato 1° aprile 2024)
 
 | 54213 | Liutaia AFC/Liutaio AFC Geigenbauerin EFZ/Geigenbauer EFZ Luthier CFC/Luthière CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
@@ -91,7 +91,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5[^5]
+###### Art. 5[^6]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -99,7 +99,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^7] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -125,7 +125,7 @@ La formazione professionale pratica in azienda comprende in media 3,75 giornate 
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre alla lingua nazionale del luogo in cui si trova la scuola, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -153,7 +153,7 @@ La formazione professionale pratica in azienda comprende in media 3,75 giornate 
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.[^8]
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] della competente organizzazione del mondo del lavoro.[^10]
 
 <sup>2</sup>
 
@@ -165,9 +165,9 @@ Il piano di formazione:
   - 2. la tabella delle competenze operative e dei relativi campi,
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione;
-- c.<sup>[^9]</sup> …
+- c.<sup>[^11]</sup> …
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.[^10]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.[^12]
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
@@ -204,7 +204,7 @@ I requisiti professionali sono soddisfatti se il formatore possiede una delle se
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
-<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le decisioni prese e le misure concordate sono annotate per iscritto.[^11]
+<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le decisioni prese e le misure concordate sono annotate per iscritto.[^13]
 
 <sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e ne riporta l’esito nel successivo rapporto di formazione.
 
@@ -216,7 +216,7 @@ Le scuole professionali documentano le prestazioni delle persone in formazione n
 
 ###### Art. 15 Documentazione delle prestazioni nei corsi interaziendali
 
-<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze per i corsi 2, 3 e 5.[^12]
+<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze per i corsi 2, 3 e 5.[^14]
 
 <sup>2</sup> I controlli delle competenze vengono espressi in note. Queste confluiscono nel calcolo della nota dei luoghi di formazione.
 
@@ -258,7 +258,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 | 3 | Esecuzione di lavori di manutenzione e di riparazione di strumenti ad arco Lavori sugli archetti | 40 % |
 | 4 | Colloquio professionale | 10 % |
 
-- b. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^15] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -288,7 +288,7 @@ Per nota relativa ai corsi interaziendali si intende la media arrotondata al pun
 
 - a. corso 2 (Macchinari): 25 per cento;
 - b. corso 3 (Documentazione): 25 per cento;
-- c. corso 5 (Riparazione e restauro): 50 per cento.[^14]
+- c. corso 5 (Riparazione e restauro): 50 per cento.[^16]
 
 <sup>6</sup>
 
@@ -306,7 +306,7 @@ Per il calcolo della nota complessiva valgono le note sottoelencate con la segue
 
 <sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
 
-<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono i corsi 2 e 3, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^15]
+<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono i corsi 2 e 3, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^17]
 
 ###### Art. 21 Qualifiche acquisite al di fuori di un ciclo di formazione regolamentato (caso particolare)
 
@@ -342,7 +342,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 La Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei liutai AFC è composta da:
 
-- a.[^16] da tre a cinque rappresentanti dell’Associazione Svizzera dei Liutai e Archettai (ASLA);
+- a.[^18] da tre a cinque rappresentanti dell’Associazione Svizzera dei Liutai e Archettai (ASLA);
 - b. 2 rappresentanti dei docenti di materie professionali;
 - c. almeno un rappresentante della Confederazione e uno dei Cantoni.
 
@@ -351,7 +351,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 Per la composizione della Commissione vale inoltre quanto segue:
 
 - a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
-- b. le regioni linguistiche sono adeguatamente rappresentate.[^17]
+- b. le regioni linguistiche sono adeguatamente rappresentate.[^19]
 
 <sup>3</sup> La Commissione si autocostituisce.
 
@@ -362,11 +362,11 @@ Essa svolge in particolare i compiti seguenti:
 - a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
 - b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
 - c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
-- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^18]
+- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^20]
 
 ###### Art. 24 Organizzazione e responsabili dei corsi interaziendali
 
-<sup>1</sup> È responsabile dei corsi interaziendali l’Associazione Svizzera dei Liutai e Archettai (ASLA).[^19]
+<sup>1</sup> È responsabile dei corsi interaziendali l’Associazione Svizzera dei Liutai e Archettai (ASLA).[^21]
 
 <sup>2</sup> In collaborazione con le organizzazioni del mondo del lavoro competenti, i Cantoni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli stessi.
 
@@ -380,8 +380,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 21 dicembre 1993[^20] concernente il tirocinio e l’esame finale di tirocinio Liutaio/Liutaia;
-- b. il programma d’insegnamento professionale del 21 dicembre 1993[^21] Liutaio/ Liutaia.
+- a. il regolamento del 21 dicembre 1993[^22] concernente il tirocinio e l’esame finale di tirocinio Liutaio/Liutaia;
+- b. il programma d’insegnamento professionale del 21 dicembre 1993[^23] Liutaio/ Liutaia.
 
 ###### Art. 26 Disposizioni transitorie
 
@@ -397,22 +397,24 @@ La presente ordinanza entra in vigore il 1° gennaio 2017.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 167 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. II 167 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: RS 412.101.241
-[^7]: Il piano del 25 ott. 2016 è disponibile sul sito della SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
-[^9]: Abrogata dal n. V 5 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, con effetto dal 1° gen. 2018 (RU 2017 7331).
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 167 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta il n. II 167 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^8]: RS 412.101.241
+[^9]: Il piano del 25 ott. 2016 è disponibile sul sito della SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
 [^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
-[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
+[^11]: Abrogata dal n. V 5 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, con effetto dal 1° gen. 2018 (RU 2017 7331).
 [^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
-[^13]: RS 412.101.241
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
 [^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
-[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
+[^15]: RS 412.101.241
 [^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
 [^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
 [^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
 [^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
-[^20]: FF 2003 6163
-[^21]: FF 2003 6163
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
+[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 15 giu. 2918, in vigore dal 1° ago. 2018 (RU 2018 2557).
+[^22]: FF 2003 6163
+[^23]: FF 2003 6163
