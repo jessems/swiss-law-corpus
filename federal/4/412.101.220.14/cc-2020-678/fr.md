@@ -4,8 +4,8 @@ sr: "412.101.220.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/678"
 title: "Ordonnance du SEFRI du 21 août 2020 sur la formation professionnelle initiale d'assistante socio-éducative / assistant socio-éducatif avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2021-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20210322/fr/xml/fedlex-data-admin-ch-eli-cc-2020-678-20210322-fr-xml-7.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-678-20240401-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale<br>d’assistante socio-éducative / assistant socio-éducatif<br>avec certificat fédéral de capacité (CFC)
 
-du 21 août 2020 (État le 22 mars 2021)
+du 21 août 2020 (État le 1<sup>er</sup> avril 2024)
 
 | 94308 | Assistante socio-éducative CFC / assistant socio-éducatif CFC |
 |---|---|
@@ -26,7 +26,7 @@ du 21 août 2020 (État le 22 mars 2021)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -132,7 +132,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 2. participer à la planification de prestations favorisant l’éducation et le développement,
   - 3. suggérer et mettre en œuvre des prestations adaptées aux groupes et aux enfants,
   - 4. participer à l’analyse et à l’évaluation des prestations d’éducation et de développement,
-  - 5.[^4] soutenir les personnes en situation de handicap dans l’expression de leurs préoccupations et de leurs besoins quant à l’organisation de leur vie,
+  - 5.[^5] soutenir les personnes en situation de handicap dans l’expression de leurs préoccupations et de leurs besoins quant à l’organisation de leur vie,
   - 6. participer à la planification de prestations et d’activités pour les personnes en situation de handicap,
   - 7. accompagner les personnes en situation de handicap lors de la réalisation de prestations et d’activités,
   - 8. participer à l’évaluation des prestations et des activités pour les personnes en situation de handicap,
@@ -163,7 +163,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, dans tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^6], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -202,7 +202,7 @@ Dans le cadre d’une formation initiale en école, la formation à la pratique 
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -235,7 +235,7 @@ Dans le cadre d’une formation initiale en école, la formation à la pratique 
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -344,7 +344,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Mise en œuvre de compétences transversales Accompagnement au quotidien Encouragement de l’autonomie et de la participation Travail au sein d’une organisation et en équipe | 120 min |  | 70 % |
 | 2 | Gestes adéquats dans des situations d’accompagnement spécifiques Soutien à l’éducation et au développement, maintien et amélioration de la qualité de vie | 60 min |  | 30 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -439,15 +439,17 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>1</sup> Les organes responsables des cours interentreprises sont les organisations du monde du travail cantonales et régionales «Ortra social» ou «Ortra santé-social»;
 
-- [tab] <sup>2</sup> Les cantons peuvent, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
-- [tab] <sup>3</sup> Ils déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
-- [tab] <sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
+<sup>2</sup> Les cantons peuvent, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
+
+<sup>3</sup> Ils déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
+
+<sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
 
 # Section 11 Dispositions finales
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 16 juin 2005 sur la formation professionnelle initiale d’assistant socio-éducatif avec certificat fédéral de capacité (CFC)[^8] est abrogée.
+L’ordonnance du SEFRI du 16 juin 2005 sur la formation professionnelle initiale d’assistant socio-éducatif avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -479,9 +481,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Erratum du 22 mars 2021, ne concerne que le texte italien (RO 2021 161).
-[^5]: RS 412.101.241
-[^6]: Le plan de formation du 21 août 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Erratum du 22 mars 2021, ne concerne que le texte italien (RO 2021 161).
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^7]: RS 412.101.241
-[^8]: [RO 2005 2913, 2017 7331 ch. I 7 et II 7]
+[^8]: Le plan de formation du 21 août 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: RS 412.101.241
+[^10]: [RO 2005 2913, 2017 7331 ch. I 7 et II 7]
