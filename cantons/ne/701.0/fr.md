@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.0"
 title: "Loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2024-01-22"
-source: "https://www.lexfind.ch/tolv/235060/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/251400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10901"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 cantonale sur l'aménagement du territoire (LCAT)
 
 Etat au
-22 janvier 2024
+1er avril 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991,
@@ -164,8 +164,8 @@ approbation avec, si besoin, les réserves et conditions nécessaires.
 
 2
 
-Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 
 701.0
@@ -950,7 +950,7 @@ l'entrée en vigueur de la mesure d'aménagement.
 
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-54) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+54) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 53)
 
 12
@@ -2186,7 +2186,7 @@ Contenu
 Art. 81 Le plan de quartier contient obligatoirement les dispositions suivantes:
 a) le périmètre dans lequel il s'applique;
 
-112) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017 et L du 26
+112) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26
 
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 113) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
@@ -2414,7 +2414,6 @@ restitués à la commune.
 d) Vote du Conseil Art. 92125) 1Lorsque le plan a été préavisé favorablement par le département, il
 général
 est soumis au vote du Conseil général.
-
 121) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 122) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15) avec
 
@@ -2425,9 +2424,10 @@ mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 124) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
 
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-125) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
+125) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 26 mars
 
-mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et L du 3 décembre 2024 (FO 2024 N° 51)
+avec effet rétroactif au 1er avril 2024
 
 31
 
@@ -2441,6 +2441,18 @@ jusqu'à ce que le plan ait fait l'objet d'une décision définitive.
 Toutefois, et pour autant que la procédure de sanction suive son cours normal,
 le Conseil communal peut autoriser des constructions conformes au nouveau
 plan.
+En cas de révision générale du plan d’affectation, le Conseil communal peut
+autoriser des constructions en application de l’ancien plan si les conditions
+cumulatives suivantes sont remplies:
+4
+
+a) l’avis de mise à l’enquête publique de la demande de permis de construire ou
+de sanction préalable a été publié dans la Feuille officielle avant le vote du
+Conseil général;
+b) la parcelle est affectée par le nouveau plan à une zone d’habitation, à une
+zone mixte ou à une zone d’activités économiques;
+c) l’octroi du permis de construire ne porte pas atteinte à un intérêt public
+important.
 e) Mise à
 l'enquête
 
@@ -2486,6 +2498,17 @@ A défaut, le Conseil communal et les autorités chargées de délivrer les
 décisions spéciales statuent sur les oppositions dans un délai de six mois. Si ce
 délai ne peut pas être respecté, l’autorité susmentionnée communique aux
 intéressés le délai prévisionnel de réponse.
+
+126) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 6
+
+novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019
+N° 15) avec effet au 1er mai 2019
+127) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+
+32
+
+701.0
 g) Coordination
 
 Art. 94a128) 1Les décisions du Conseil communal et celles des autorités
@@ -2502,17 +2525,6 @@ Le Conseil communal procède à la notification des décisions.
 h) Modification du
 projet
 
-126) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 6
-
-novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (FO 2019
-N° 15) avec effet au 1er mai 2019
-127) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
-mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-128) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
-
-32
-
-701.0
 Art. 95129) 1Si des modifications sont apportées au projet en cours de
 procédure ou à la suite des oppositions, respectivement des recours, les
 modifications du plan et du règlement font l’objet d’une nouvelle procédure
@@ -2570,12 +2582,7 @@ faire l'objet d'un recours au Conseil d'Etat.
 
 Avant que le département rende sa décision, le service établit son préavis de
 synthèse et le plan est mis l'enquête publique.
-k) Autres plans
-
-Art. 97133) 1Dans la règle, les plans d'équipement et d'alignement devront être
-établis ou adaptés aussitôt après l'adoption du plan communal d’affectation des
-zones.
-
+128) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
 129) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
 
 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
@@ -2584,13 +2591,15 @@ mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 
 L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 132) Introduit par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-133) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
-
-mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 
 33
 
 701.0
+k) Autres plans
+
+Art. 97133) 1Dans la règle, les plans d'équipement et d'alignement devront être
+établis ou adaptés aussitôt après l'adoption du plan communal d’affectation des
+zones.
 Lorsque l’ordre contigu est prévu pour un secteur, le plan d’alignement qui le
 concerne doit être adopté simultanément au plan communal d’affectation des
 zones.
@@ -2651,13 +2660,11 @@ soit connue.
 
 Elle entre en vigueur dès la publication dans la Feuille officielle ou dès la
 signification écrite.
-3
 
-Les effets de l'interdiction cessent si le projet de plan n'est pas soumis à
-l'approbation du département dans les deux ans à partir de la publication ou de
-la signification.
+133) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
 
-134) Abrogé par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et Introduit par
+mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+134) Abrogé par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006 et Introduit par
 
 L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 135) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et L du 26
@@ -2672,6 +2679,11 @@ par L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 34
 
 701.0
+3
+
+Les effets de l'interdiction cessent si le projet de plan n'est pas soumis à
+l'approbation du département dans les deux ans à partir de la publication ou de
+la signification.
 Plans de quartier
 a) Personnes
 autorisées à
@@ -2741,12 +2753,6 @@ Art. 106143) 1Pendant le délai de mise à l'enquête, les intéressés et les
 communes touchées peuvent adresser une opposition écrite et motivée au
 Conseil communal qui a l’obligation de la transmettre aux autorités chargées de
 délivrer les autorisations spéciales.
-2
-
-Le Conseil communal peut convoquer les opposants et au besoin les autorités
-chargées de délivrer les décisions spéciales pour tenter une conciliation et, si
-elle aboutit, il signe le procès-verbal avec tous les intéressés.
-
 139) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 26 mars 2019 (FO 2019 N° 15) avec
 
 effet au 1er mai 2019
@@ -2766,6 +2772,11 @@ mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 35
 
 701.0
+2
+
+Le Conseil communal peut convoquer les opposants et au besoin les autorités
+chargées de délivrer les décisions spéciales pour tenter une conciliation et, si
+elle aboutit, il signe le procès-verbal avec tous les intéressés.
 3
 
 À défaut, le Conseil communal et les autorités chargées de délivrer les
@@ -2831,14 +2842,6 @@ j) Non-entrée en
 matière du
 Conseil
 communal
-
-Art. 107d148) 1Si le Conseil communal n'entre pas en matière sur le plan de
-quartier, il doit rendre une décision pouvant faire l'objet d'un recours au Conseil
-d'Etat.
-2
-
-Avant de rendre sa décision, il requiert le préavis du département et met le plan
-à l'enquête.
 144) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87), L du 30 août 2005 (FO 2005 N° 70)
 
 avec effet au 1er janvier 2006 et L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
@@ -2847,11 +2850,17 @@ avec effet au 1er janvier 2006 et L du 26 mars 2019 (FO 2019 N° 15) avec effet 
 147) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006 et modifié par
 
 L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
-148) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1er janvier 2006
 
 36
 
 701.0
+Art. 107d148) 1Si le Conseil communal n'entre pas en matière sur le plan de
+quartier, il doit rendre une décision pouvant faire l'objet d'un recours au Conseil
+d'Etat.
+2
+
+Avant de rendre sa décision, il requiert le préavis du département et met le plan
+à l'enquête.
 k) Effets)
 
 Art. 108149) Si, à l'échéance d'un délai de cinq ans, les constructions et les
@@ -2905,6 +2914,21 @@ présente loi.
 
 Une zone à bâtir ne peut être prévue que si les équipements sont réalisables
 sans frais disproportionnés.
+
+148) Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006
+149) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 30 août 2005 (FO 2005 N° 70) avec
+
+effet au 1er janvier 2006
+150) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
+151) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
+152) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
+
+avec effet au 1er mai 2019
+153) RS 700.1
+
+37
+
+701.0
 b) Equipement de
 base et de
 détail
@@ -2918,23 +2942,6 @@ L'équipement de base est constitué par :
 a) les routes principales, collectrices et leur raccordement au réseau routier
 principal ;
 b) les chemins pour piétons et les aménagements piétonniers ou cyclables ;
-
-149) Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 30 août 2005 (FO 2005 N° 70) avec
-
-effet au 1er janvier 2006
-150) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
-151) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
-152) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
-
-avec effet au 1er mai 2019
-153) RS 700.1
-154) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
-
-avec effet au 1er mai 2019
-
-37
-
-701.0
 c) les installations et conduites principales d’approvisionnement en énergie,
 d'alimentation en eau potable ;
 d) les collecteurs principaux nécessaires à l’évacuation des eaux ;
@@ -2991,6 +2998,20 @@ Si tel n’est pas le cas, ils sont adoptés selon la procédure d’adoption et
 sanction des plans d’affectation.
 3
 
+154) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
+
+avec effet au 1er mai 2019
+155) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+156) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
+
+avec effet au 1er mai 2019
+157) Introduit par L du 12 novembre 1996 (FO 1996 N° 87) et modifié par L du 26 mars 2019 (FO
+
+2019 N° 15) avec effet au 1er mai 2019
+
+38
+
+701.0
 Construction par
 les propriétaires
 
@@ -3000,21 +3021,6 @@ faire construire les équipements nécessaires à la desserte de leurs immeubles
 
 Les engagements résultant du contrat peuvent être garantis par une convention
 constitutive d'une charge foncière.
-
-155) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-156) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 26 mars 2019 (FO 2019 N° 15)
-
-avec effet au 1er mai 2019
-157) Introduit par L du 12 novembre 1996 (FO 1996 N° 87) et modifié par L du 26 mars 2019 (FO
-
-2019 N° 15) avec effet au 1er mai 2019
-158) Introduit par L du 12 novembre 1996 (FO 1996 N° 87) et modifié par L du 26 mars 2019 (FO
-
-2019 N° 15) avec effet au 1er mai 2019
-
-38
-
-701.0
 3
 
 Après la construction, les installations deviennent propriété de la commune aux
@@ -3086,6 +3092,18 @@ frais
 
 Art. 116162) 1Les propriétaires soumis à la contribution le sont selon le système
 du périmètre intéressé.
+
+158) Introduit par L du 12 novembre 1996 (FO 1996 N° 87) et modifié par L du 26 mars 2019 (FO
+
+2019 N° 15) avec effet au 1er mai 2019
+159) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+160) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+161) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+162) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+
+39
+
+701.0
 2
 
 Les frais à partager entre les propriétaires des biens-fonds le sont en fonction
@@ -3093,15 +3111,6 @@ du plus grand volume bâtissable:
 a) selon la réglementation en vigueur en zone à bâtir;
 b) selon les principes prévus par la planification directrice dans les futures
 extensions de la zone à bâtir.
-
-159) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-160) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-161) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-162) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-
-39
-
-701.0
 3
 
 Si des propriétaires sont soumis au paiement de taxes avant l'exécution de
@@ -3170,21 +3179,21 @@ aux articles 53 et 70.
 Entretien
 
 Art. 122 L'entretien des équipements est réglé par les communes.
-
-CHAPITRE 4
-Hypothèques légales
-Conditions
-
 163) Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 
 40
 
 701.0
+CHAPITRE 4
+Hypothèques légales
+Conditions
+
 Art. 123164) Les contributions d'équipement et les taxes d'équipement dues à
 la commune et les contributions de plus-value dues à l'Etat peuvent être
 garanties par une hypothèque légale inscrite au registre foncier conformément
 aux articles 836 du code civil suisse165) et 99 de la loi concernant l'introduction
 du code civil suisse (LI-CC), du 22 mars 1910166).
+
 Information
 
 Art. 124 A la demande du propriétaire, la commune délivre une attestation
@@ -3233,11 +3242,7 @@ voies de recours
 Art. 125a168) 1Lors de l’adoption ou de modifications simultanées d'un plan
 communal d’affectation des zones et d'un plan d'affectation cantonal, les
 décisions des communes et des autorités chargées de délivrer les décisions
-spéciales en matière de plans communaux d’affectation des zones sont rendues
-et notifiées aux parties simultanément avec les décisions du Conseil d'État et
-des autorités chargées de délivrer les décisions spéciales en matière de plans
-d’affectation cantonaux.
-164) Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013
+164) Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1er février 2013
 165) RS 2010
 166) RSN 211.1
 167) Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 2
@@ -3251,6 +3256,10 @@ N° 15) avec effet au 1er mai 2019
 41
 
 701.0
+spéciales en matière de plans communaux d’affectation des zones sont rendues
+et notifiées aux parties simultanément avec les décisions du Conseil d'État et
+des autorités chargées de délivrer les décisions spéciales en matière de plans
+d’affectation cantonaux.
 Toutes les décisions précitées sont susceptibles d’un recours commun au
 Tribunal cantonal, conformément à la LPJA.
 2
@@ -3316,25 +3325,24 @@ communes
 
 Art. 131 Les communes prennent à leur charge les frais inhérents aux études
 d'aménagement du territoire qu'elles entreprennent.
+169) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+170) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
+171) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+172) RSN 702.0
 
+42
+
+701.0
 Indemnités à
 charge des
 communes
 
 Art. 132 L'Etat peut, seul ou avec l'aide de la Confédération, et conformément
 à la loi sur les finances, contribuer au versement d'indemnités incombant aux
-
-169) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-170) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
-171) Teneur selon L du 26 mars 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-172) RSN 702.0
-
-42
-
-701.0
 communes, par suite de mesures importantes d'aménagement du territoire
 qu'elles ont prises.
 Art. 133 à 141173)
+
 Abrogation
 
 Art. 142 La loi cantonale sur l'aménagement du territoire, du 24 juin 1986174),
@@ -3389,9 +3397,6 @@ a, b, c ainsi que l'alinéa 3, 68, alinéa 1, 79, alinéa 3, de la loi cantonale
 l'aménagement du territoire, du 2 octobre 1991 reproduits ci-dessous dans leur
 teneur du (jour précédant la date d'entrée en vigueur de la loi adaptant la
 législation cantonale à l'accord intercantonal harmonisant la terminologie dans
-le domaine des constructions (AIHC)) restent applicables jusqu'à l'entrée en
-vigueur de l'adaptation des plans d'affectation cantonaux et communaux.
-
 173) Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 174) RLN XII 51
 175) FO 2005 N° 70
@@ -3400,6 +3405,8 @@ vigueur de l'adaptation des plans d'affectation cantonaux et communaux.
 43
 
 701.0
+le domaine des constructions (AIHC)) restent applicables jusqu'à l'entrée en
+vigueur de l'adaptation des plans d'affectation cantonaux et communaux.
 Art. 11
 1
 
