@@ -4,8 +4,8 @@ sr: "412.101.221.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/725"
 title: "Ordonnance du SEFRI du 15 septembre 2020 sur la formation professionnelle initiale de danseuse interprète / danseur interprète avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/725/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-725-20210101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/725/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-725-20240401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de danseuse interprète / danseur interprète <br>avec certificat fédéral de capacité (CFC)
 
-du 15 septembre 2020 (État le 1<sup>er</sup> janvier 2021)
+du 15 septembre 2020 (État le 1<sup>er</sup> avril 2024)
 
 | 90904 | Danseuse interprète CFC / Danseur interprète CFC Bühnentänzerin EFZ / Bühnentänzer EFZ Danzatrice AFC / Danzatore AFC |
 |---|---|
@@ -23,9 +23,7 @@ du 15 septembre 2020 (État le 1<sup>er</sup> janvier 2021)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],
-
-vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -138,7 +136,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, dans tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -166,7 +164,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -174,7 +172,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 ###### Art. 8 Enseignement de l’éducation physique
 
-<sup>1</sup> Les objectifs d’apprentissage définis dans le plan d’études cadre du SEFRI du 24 septembre 2014 pour l’enseignement de l’éducation physique dans la formation professionnelle initiale[^5] sont intégrés dans la formation à la pratique professionnelle.
+<sup>1</sup> Les objectifs d’apprentissage définis dans le plan d’études cadre du SEFRI du 24 septembre 2014 pour l’enseignement de l’éducation physique dans la formation professionnelle initiale[^7] sont intégrés dans la formation à la pratique professionnelle.
 
 <sup>2</sup> L’enseignement de l’éducation physique comprend au moins 40 leçons par an dans la formation en entreprise et au moins 80 leçons par an dans la formation en école.
 
@@ -182,7 +180,7 @@ Les personnes en formation doivent obligatoirement acquérir les compétences op
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -303,7 +301,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Utilisation d’éléments scéniques <br>Formation du corps et de l’esprit | 60 min | 30 % |
 | 3 | Domaine de compétences opérationnelles spécifique à l’orientation | 60 min | 40 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -409,7 +407,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 1<sup>er</sup> décembre 2008 sur la formation professionnelle initiale de danseur interprète avec certificat fédéral de capacité (CFC)[^8] est abrogée.
+L’ordonnance du SEFRI du 1<sup>er</sup> décembre 2008 sur la formation professionnelle initiale de danseur interprète avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -425,9 +423,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: www.sefri.admin.ch > Formation > Formation professionnelle initiale > Enseignement de l’éducation physique.
-[^6]: Le plan de formation du 15 septembre 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^7]: RS 412.101.241
-[^8]: [RO 2009 373, 2012 443 1701, 2017 7331 ch. I 72 et II 72]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^6]: RS 412.101.241
+[^7]: www.sefri.admin.ch > Formation > Formation professionnelle initiale > Enseignement de l’éducation physique.
+[^8]: Le plan de formation du 15 septembre 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: RS 412.101.241
+[^10]: [RO 2009 373, 2012 443 1701, 2017 7331 ch. I 72 et II 72]
