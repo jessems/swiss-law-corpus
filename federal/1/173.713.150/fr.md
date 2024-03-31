@@ -4,8 +4,8 @@ sr: "173.713.150"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/860"
 title: "Ordonnance de l'Assemblée fédérale du 13 décembre 2013 sur les postes de juge au Tribunal pénal fédéral"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/860/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-860-20220101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/860/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-860-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l’Assemblée fédérale<br>sur les postes de juge au Tribunal pénal fédéral
 
-du 13 décembre 2013 (État le 1<sup>er</sup> janvier 2022)
+du 13 décembre 2013 (État le 1<sup>er</sup> avril 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -26,13 +26,13 @@ arrête:
 Le Tribunal pénal fédéral se compose:
 
 - a. de seize postes de juge ordinaire au plus et au total pour les cours des affaires pénales et les cours des plaintes;
-- b. de trois juges suppléants au plus et au total pour les cours des affaires pénales et les cours des plaintes;
-- c.[^5] de quatre postes de juge ordinaire au plus pour la Cour d’appel;
+- b.[^5] de quatre juges suppléants au plus et au total pour les cours des affaires pénales et les cours des plaintes;
+- c.[^6] de quatre postes de juge ordinaire au plus pour la Cour d’appel;
 - d. de dix juges suppléants au plus pour la Cour d’appel.
 
 ###### Art. 2 Modification du droit en vigueur
 
-…[^6]
+…[^7]
 
 ###### Art. 3 Entrée en vigueur
 
@@ -42,5 +42,6 @@ La présente ordonnance de l’Assemblée fédérale entre en vigueur le 1<sup>e
 [^2]: FF 2013 2619
 [^3]: FF 2013 2633
 [^4]: Nouvelle teneur selon le ch. I 2 de l’O de l’Ass. féd. du 17 mars 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 1187; FF 2013 6375, 2016 5983).
-[^5]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 890; FF 2021 1159, 1952).
-[^6]: La mod. peut être consultée au RO 2013 5377.
+[^5]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 mars 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 110; FF 2023 2393, 2686).
+[^6]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 890; FF 2021 1159, 1952).
+[^7]: La mod. peut être consultée au RO 2013 5377.
