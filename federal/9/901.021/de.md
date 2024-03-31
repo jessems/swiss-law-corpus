@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/885"
 title: "Verordnung vom 28. November 2007 über Regionalpolitik (VRP)"
 short: "VRP"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/885/20080101/de/xml/fedlex-data-admin-ch-eli-cc-2007-885-20080101-de-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/885/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2007-885-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über Regionalpolitik
 
 (VRP)
 
-vom 28. November 2007 (Stand am 1. Januar 2008)
+vom 28. November 2007 (Stand am 1. April 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 10 und 20 des Bundesgesetzes vom 6. Oktober 2006[^1] über Regionalpolitik
+gestützt auf die Artikel 7 Absatz 3, 10 und 20 des Bundesgesetzes vom 6. Oktober 2006[^1] über Regionalpolitik,[^2]
 
 verordnet:
 
@@ -30,8 +30,8 @@ verordnet:
 
 Das Gebiet, welches mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des weiteren ländlichen Raumes aufweist (örtlicher Wirkungsbereich) umfasst das Gebiet der Schweiz mit Ausnahme:
 
-- a. der Gemeinden der Agglomerationen Zürich, Basel, Bern, Lausanne und Genf gemäss den Ergebnissen der Volkszählung 2000;
-- b. der Kantone Zürich, Zug, Solothurn, Basel-Stadt, Basel-Land, Aargau und Genf.
+- a.[^3] der Gemeinden der Agglomerationen Zürich, Basel, Bern, Lausanne und Genf basierend auf der Definition der Agglomerationen[^4] des Bundesamtes für Statistik;
+- b.[^5] der Kantone Zürich, Zug, Basel-Stadt, Basel-Land, Aargau und Genf.
 
 <sup>2</sup>
 
@@ -42,11 +42,24 @@ Im Rahmen der Programmvereinbarungen kann das Staatssekretariat für Wirtschaft 
 
 <sup>3</sup> Im Rahmen der Programmvereinbarungen kann das SECO auch einzelne Gemeinden in den örtlichen Wirkungsbereich aufnehmen, wenn dies im Zusammenhang mit einem konkreten Projekt zweckmässig erscheint. Die Aufnahme gilt nur bis zum Abschluss des betreffenden Projektes.
 
-<sup>4</sup> Die Anträge auf Erweiterung des örtlichen Wirkungsbereichs sind jeweils zusammen mit dem kantonalen Umsetzungsprogramm einzureichen.
+<sup>4</sup> Die Anträge auf Erweiterung des örtlichen Wirkungsbereichs sind jeweils zusammen mit dem Umsetzungsprogramm einzureichen.[^6]
 
 ###### Art. 2 Ad-hoc-Konferenzen
 
 Auf Antrag der Kantone und Regionen werden vom SECO Ad-hoc-Konferenzen einberufen. Diese stellen die Zusammenarbeit mit den Kantonen, den Gemeinden, dem Berggebiet und dem weiteren ländlichen Raum sicher.
+
+###### Art. 2a[^7] A-Fonds-perdu-Beiträge für Infrastrukturvorhaben
+
+<sup>1</sup>
+
+Gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes über Regionalpolitik gelangen folgende Kriterien zur Anwendung:
+
+- a. Das Vorhaben muss regionalwirtschaftliche Impulse setzen und in seiner Wirkung überbetrieblich sein.
+- b. Das Vorhaben muss dritten Akteuren kommerziellen Nutzen stiften, indem diese Akteure mit ihren Geschäftsmodellen darauf zugreifen und Einnahmen generieren können.
+- c. Das Vorhaben kann nicht mit einem Darlehen finanziert werden. Es generiert dem investierenden Projektträger keine oder nur marginale direkte Einnahmen; dieser kann aber Betrieb und Unterhalt der Infrastruktur sicherstellen.
+- d. Das Vorhaben kommt ohne A-Fonds-perdu-Beiträge voraussichtlich nicht zustande.
+
+<sup>2</sup> Der Höchstbetrag für die Förderung von Infrastrukturvorhaben mit A-Fonds-perdu-Beiträgen beträgt unter Berücksichtigung der Teuerung 50 000 Franken. Dazu kommen äquivalente Mittel der Kantone sowie angemessene Eigenmittel des Projektträgers. Das Gesamtbudget eines solchen Vorhabens beträgt höchstens 700 000 Franken.
 
 ###### Art. 3 Abrechnung
 
@@ -62,11 +75,17 @@ Auf Antrag der Kantone und Regionen werden vom SECO Ad-hoc-Konferenzen einberufe
 
 ###### Art. 5 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. November 1997[^2] über Investitionshilfe für Berggebiete wird aufgehoben.
+Die Verordnung vom 26. November 1997[^8] über Investitionshilfe für Berggebiete wird aufgehoben.
 
 ###### Art. 6 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 [^1]: SR 901.0
-[^2]: [AS 1998 79, 2000 187 Art. 22 Abs. 1 Ziff. 21]
+[^2]: Fassung gemäss Ziff. I der V vom 21. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 102).
+[^3]: Fassung gemäss Ziff. I der V vom 21. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 102).
+[^4]: www.bfs.admin.ch > Statistiken finden > Querschnittsthemen > Räumliche Analysen > Räumliche Gliederungen > Analyseregionen.
+[^5]: Fassung gemäss Ziff. I der V vom 21. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 102).
+[^6]: Fassung gemäss Ziff. I der V vom 21. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 102).
+[^7]: Eingefügt durch Ziff. I der V vom 21. Febr. 2024, in Kraft seit 1. April 2024 (AS 2024 102).
+[^8]: [AS 1998 79; 2000 187 Art. 22 Abs. 1 Ziff. 21]

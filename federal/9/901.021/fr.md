@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/885"
 title: "Ordonnance du 28 novembre 2007 sur la politique régionale (OPR)"
 short: "OPR"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/885/20080101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-885-20080101-fr-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/885/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-885-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur la politique régionale
 
 (OPR)
 
-du 28 novembre 2007 (Etat le 1<sup>er</sup> janvier 2008)
+du 28 novembre 2007 (État le 1<sup>er</sup> avril 2024)
 
 Le Conseil fédéral suisse,
 
-vu les art. 10 et 20, de la loi fédérale du 6 octobre 2006 sur la politique régionale[^1],
+vu les art. 7, al. 3, 10 et 20 de la loi fédérale du 6 octobre 2006 sur la politique régionale[^1],[^2]
 
 arrête:
 
@@ -30,8 +30,8 @@ arrête:
 
 Le territoire qui présente essentiellement les problèmes et les possibilités de développement spécifiques aux régions de montagne et au milieu rural en général (territoire d’impact) couvre le territoire suisse, à l’exception:
 
-- a. des communes faisant partie des agglomérations de Zurich, de Bâle, de Berne, de Lausanne et de Genève au sens des résultats du recensement de la population de 2000;
-- b. des cantons de Zurich, de Zoug, de Soleure, de Bâle-Ville, de Bâle-Campagne, d’Argovie et de Genève.
+- a.[^3] des communes faisant partie des agglomérations de Zurich, de Bâle, de Berne, de Lausanne et de Genève au sens de la définition des agglomérations[^4] fournie par l’Office fédéral de la statistique;
+- b.[^5] des cantons de Zurich, de Zoug, de Bâle-Ville, de Bâle-Campagne, d’Argovie et de Genève.
 
 <sup>2</sup>
 
@@ -42,11 +42,24 @@ Le Secrétariat d’Etat à l’économie (SECO) peut, dans le cadre de conventi
 
 <sup>3</sup> Il peut, dans le cadre de conventions-programmes, intégrer certaines communes au territoire d’impact si cette intégration apparaît judicieuse en relation avec un projet concret. Cette intégration a effet jusqu’à l’achèvement du projet concerné.
 
-<sup>4</sup> Les propositions d’extension du territoire d’impact sont présentées au SECO avec le programme cantonal de mise en œuvre.
+<sup>4</sup> Les propositions d’extension du territoire d’impact sont présentées au SECO avec le programme de mise en œuvre.[^6]
 
 ###### Art. 2 Conférences ad hoc
 
 Le SECO institue des conférences ad hoc sur proposition des cantons et des régions. Ces conférences assurent la collaboration avec les cantons, les communes, les régions de montagne et le milieu rural en général.
+
+###### Art. 2a[^7] Contributions à fonds perdu destinées aux projets d’infrastructure
+
+<sup>1</sup>
+
+En vertu de l’art. 7, al. 3, de la loi fédérale sur la politique régionale, les critères ci-après s’appliquent:
+
+- a. le projet doit stimuler l’économie régionale et avoir un impact interentreprises;
+- b. le projet doit présenter une utilité économique pour les acteurs tiers, en leur permettant de l’utiliser à des fins commerciales et de générer des recettes;
+- c. le projet ne peut pas être financé au moyen d’un prêt. Il ne génère pas ou génère peu de recettes directes pour le porteur de projet et investisseur, qui peut néanmoins assurer l’exploitation et l’entretien de l’infrastructure;
+- d. le projet ne verrait vraisemblablement pas le jour sans contribution à fonds perdu.
+
+<sup>2</sup> Le montant maximal admissible à titre de contribution à fonds perdu pour des projets d’infrastructure est de 50 000 francs, en tenant compte du renchérissement. S’y ajoutent des contributions cantonales équivalentes, ainsi que les fonds propres du porteur de projet, pour un montant adéquat. Le budget global d’un tel projet est plafonné à 700 000 francs.
 
 ###### Art. 3 Décompte
 
@@ -62,11 +75,17 @@ Le SECO institue des conférences ad hoc sur proposition des cantons et des rég
 
 ###### Art. 5 Abrogation du droit en vigueur
 
-L’ordonnance du 26 novembre 1997 sur l’aide aux investissements dans les régions de montagne[^2] est abrogée.
+L’ordonnance du 26 novembre 1997 sur l’aide aux investissements dans les régions de montagne[^8] est abrogée.
 
 ###### Art. 6 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 
 [^1]: RS 901.0
-[^2]: [RO 1998 79, 2000 187 art. 22 al. 1 ch. 21]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 102).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 102).
+[^4]: www.bfs.admin.ch > Trouver des statistiques > Thèmes transversaux > Analyses territoriales > Niveaux géographiques > Régions d’analyse
+[^5]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 102).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 102).
+[^7]: Introduit par le ch. I de l’O du 21 fév. 2024, en vigueur depuis le 1er avr. 2024 (RO 2024 102).
+[^8]: [RO 1998 79; 2000 187 art. 22 al. 1 ch. 21]
