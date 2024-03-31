@@ -3,17 +3,19 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/2199/show_as_json"
+version: "2024-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/2261/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "lexwork"
 ---
 
 172.316
 
-Reglement über Spesen und weitere Vergütungen
+Reglement über Spesen und weitere Vergütungen \*
 
-vom 21.11.2017 (Stand 01.01.2023)
+(Spesenreglement)
+
+vom 21.11.2017 (Stand 01.04.2024)
 
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 
@@ -95,9 +97,15 @@ beschliesst:
 
 ###### Art. 12 Jahresveranstaltung und weitere Anlässe
 
-<sup>1</sup> Jedes Departement führt jährlich einen Anlass mit allen Mitarbeitenden durch. Dafür steht je Teilnehmer oder Teilnehmerin ein Betrag von Fr. 100.-- zur Verfügung. Die nicht teilnehmenden Mitarbeitenden haben keinen Anspruch auf Vergütung dieses Betrags.
+<sup>1</sup> Jedes Departement führt jährlich einen Anlass mit allen Mitarbeitenden durch. Dafür steht je Teilnehmer oder Teilnehmerin ein Betrag von Fr. 120.-- zur Verfügung. \*
 
-<sup>2</sup> Der Departementsvorsteher oder die Departementsvorsteherin kann zusätzlich für Teamanlässe, insbesondere für Teamentwicklung und Teambildung, pro Jahr Kosten bis Fr. 40.-- je Teilnehmer oder Teilnehmerin bewilligen.
+<sup>2</sup> Der Departementsvorsteher oder die Departementsvorsteherin kann zusätzlich für Teamanlässe, insbesondere für Teamentwicklung und Teambildung, pro Jahr Kosten bis Fr. 50.-- je Teilnehmer oder Teilnehmerin bewilligen. \*
+
+<sup>3</sup> Für die Anlässe gilt: \*
+
+- a) Der Jahresanlass und der Teamanlass sind zeitlich getrennt durchzuführen.
+- b) Eine teilweise oder vollständige Übertragung der Kantonsbeiträge vom Jahresanlass auf den Teamanlass oder umgekehrt ist ausgeschlossen.
+- c) Nicht teilnehmende Mitarbeitende haben keinen Anspruch auf Vergütung des Kantonsbeitrags.
 
 ###### Art. 13 Geschenkgutscheine
 
@@ -147,15 +155,23 @@ cGS -
 | 06.12.2022 | 01.01.2023 | Art. 10 Abs. 1 | geändert | 2022-47 |
 | 06.12.2022 | 01.01.2023 | Art. 10 Abs. 2 | geändert | 2022-47 |
 | 06.12.2022 | 01.01.2023 | Art. 10 Abs. 3 | geändert | 2022-47 |
+| 19.03.2024 | 01.04.2024 | Erlasstitel | geändert | 2024-4 |
+| 19.03.2024 | 01.04.2024 | Art. 12 Abs. 1 | geändert | 2024-4 |
+| 19.03.2024 | 01.04.2024 | Art. 12 Abs. 2 | geändert | 2024-4 |
+| 19.03.2024 | 01.04.2024 | Art. 12 Abs. 3 | eingefügt | 2024-4 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | - |
+| Erlasstitel | 19.03.2024 | 01.04.2024 | geändert | 2024-4 |
 | Art. 7 Abs. 3 | 16.08.2021 | 16.08.2021 | eingefügt | 2021-24 |
 | Art. 10 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | 2022-47 |
 | Art. 10 Abs. 2 | 06.12.2022 | 01.01.2023 | geändert | 2022-47 |
 | Art. 10 Abs. 3 | 06.12.2022 | 01.01.2023 | geändert | 2022-47 |
+| Art. 12 Abs. 1 | 19.03.2024 | 01.04.2024 | geändert | 2024-4 |
+| Art. 12 Abs. 2 | 19.03.2024 | 01.04.2024 | geändert | 2024-4 |
+| Art. 12 Abs. 3 | 19.03.2024 | 01.04.2024 | eingefügt | 2024-4 |
 | Art. 15a | 01.09.2020 | 01.10.2020 | eingefügt | 2020-33 |
 | Art. 15b | 01.09.2020 | 01.10.2020 | eingefügt | 2020-33 |
