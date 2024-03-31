@@ -4,8 +4,8 @@ sr: "412.101.221.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/489"
 title: "Ordinanza della SEFRI del 5 maggio 2011 sulla formazione professionale di base Artigiana del cuoio e dei tessili/Artigiano del cuoio e dei tessili con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/489/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2011-489-20180101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/489/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2011-489-20240401-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<sup><br></sup>sulla formazione professionale di base <br>Artigiana del cuoio e dei tessili/<br>Artigiano del cuoio e dei tessili <br>con attestato federale di capacità (AFC)
 
-del 5 maggio 2011 (Stato 1° gennaio 2018)
+del 5 maggio 2011 (Stato 1° aprile 2024)
 
 | 36504 | Artigiana del cuoio e dei tessili AFC/ Artigiano del cuoio e dei tessili AFC Fachfrau Leder und Textil EFZ/ Fachmann Leder und Textil EFZ Artisane du cuir et du textile CFC/ Artisan du cuir et du textile CFC |
 |---|---|
@@ -23,13 +23,15 @@ del 5 maggio 2011 (Stato 1° gennaio 2018)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^5]
 
 # Sezione 1: Oggetto, indirizzi professionali e durata
 
 ###### Art. 1 Profilo e indirizzi professionali
+
+<sup>1</sup>
 
 Gli artigiani del cuoio e dei tessili di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
 
@@ -67,16 +69,19 @@ La professione di artigiano del cuoio e dei tessili di livello AFC prevede i seg
 
 La formazione prevede, nei seguenti campi di competenze operative, le competenze operative qui elencate:
 
-- a. Pianificazione e preparazione delle attività in base alle esigenze dei clienti e del mercato;
+- a.
+  Pianificazione e preparazione delle attività in base alle esigenze dei clienti e del mercato:
   - 1. osservazione dello sviluppo del mercato e delle tendenze di moda, presa in conto della responsabilità per i danni causati dai prodotti e della protezione dei marchi;
   - 2. consulenza alla clientela a regola d’arte;
   - 3. allestimento di schizzi in base alle esigenze dei clienti ed elaborazione di piani in scala;
   - 4. pianificazione e documentazione dei processi lavorativi.
-- b. Identificazione, lavorazione e cura di cuoio, tessili e altri materiali;
+- b.
+  Identificazione, lavorazione e cura di cuoio, tessili e altri materiali:
   - 1. individuazione, lavorazione e cura del cuoio in base all’ordinazione;
   - 2. individuazione, lavorazione e cura di tessili in base all’ordinazione;
   - 3. individuazione, lavorazione e cura di materiali specifici in base all’ordinazione.
-- c. Utilizzo e manutenzione di macchinari e attrezzi;
+- c.
+  Utilizzo e manutenzione di macchinari e attrezzi:
   - 1. utilizzo e manutenzione di attrezzi in modo sicuro e a regola d’arte;
   - 2. utilizzo e manutenzione di macchinari in modo sicuro e a regola d’arte.
 - d.
@@ -86,7 +91,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
   - 3. riparazioni e modifiche ai prodotti di cuoio e tessili;
   - 4. articoli da equitazione: riparazioni e modifiche a regola d’arte di prodotti di cuoio e tessili specifici del mestiere;
   - 5. veicoli e tecnica: riparazioni e modifiche a regola d’arte di prodotti di cuoio e tessili specifici del mestiere;
-  - 6. articoli da pelletteria: riparazioni e modifiche a regola d’arte di prodotti di cuoio e tessili specifici del mestiere;
+  - 6. articoli da pelletteria: riparazioni e modifiche a regola d’arte di prodotti di cuoio e tessili specifici del mestiere.
 - e.
   Rispetto di prescrizioni in materia di sicurezza sul lavoro, protezione della salute e dell’ambiente:
   - 1. sicurezza sul lavoro e protezione della salute, rispetto delle prescrizioni in materia di sicurezza sul lavoro e prevenzione degli infortuni;
@@ -95,7 +100,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5[^5]
+###### Art. 5[^6]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -103,7 +108,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^7] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -152,7 +157,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -212,7 +217,8 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 - a. secondo le disposizioni della presente ordinanza;
 - b. in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolamentato, se
+- c.
+  al di fuori di un ciclo di formazione regolamentato, se:
   - 1. ha maturato l’esperienza di cui all’articolo 32 OFPr;
   - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo dell’artigiano del cuoio e dei tessili AFC;
   - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 17).
@@ -229,7 +235,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 20 a 24 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste, in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata da tre a quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -295,7 +301,7 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
 
 - a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 20 capoverso 1, la nota dei luoghi di formazione.
+- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 20 capoverso 1, la nota dei luoghi di formazione;
 - c. l’indirizzo professionale.
 
 # Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
@@ -306,7 +312,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
 
-- a. da 3 a 6 rappresentanti della comunità d’interessi LETEX (*Verband Schwe**i**zerischer Reiseartikel – und Lederwaren Fabrikanten, sattler-schweiz.ch*, Associazione svizzera dei sellai da carrozzeria);
+- a. da 3 a 6 rappresentanti della comunità d’interessi LETEX (*Verband Schweizerischer Reiseartikel – und Lederwaren Fabrikanten, sattler-schweiz.ch*, Associazione svizzera dei sellai da carrozzeria);
 - b. da uno a due rappresentanti dei docenti di materie professionali;
 - c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
@@ -329,14 +335,14 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento dell’11 maggio 1988[^8] concernente il tirocinio e l’esame finale di tirocinio per sellaio da carrozzeria;
-- b. il programma del 20 novembre 2003[^9] d’insegnamento professionale per sellaio di carrozzeria/sellaia di carrozzeria.
-- c. il regolamento del 20 novembre 2003[^10] concernente il tirocinio e l’esame finale di tirocinio per sellaio/sellaia;
-- d. il programma del 20 novembre 2003[^11] d’insegnamento professionale per sellaio/sellaia;
+- a. il regolamento dell’11 maggio 1988[^10] concernente il tirocinio e l’esame finale di tirocinio per sellaio da carrozzeria;
+- b. il programma del 20 novembre 2003[^11] d’insegnamento professionale per sellaio di carrozzeria/sellaia di carrozzeria;
+- c. il regolamento del 20 novembre 2003[^12] concernente il tirocinio e l’esame finale di tirocinio per sellaio/sellaia;
+- d. il programma del 20 novembre 2003[^13] d’insegnamento professionale per sellaio/sellaia;
 
 <sup>2</sup> È revocata l’approvazione del regolamento dell’11 maggio 1988 concernente i corsi d’introduzione per sellai da carrozzeria.
 
-<sup>2</sup> È revocata l’approvazione del regolamento del 20 novembre 2003 concernente i corsi d’introduzione per sellai.
+<sup>3</sup> È revocata l’approvazione del regolamento del 20 novembre 2003 concernente i corsi d’introduzione per sellai.
 
 ###### Art. 24 Disposizioni transitorie
 
@@ -352,12 +358,14 @@ Sono abrogati:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 115 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. II 115 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: RS 412.101.241
-[^7]: RS 412.101.241
-[^8]: FF 1988 III 205
-[^9]: FF 2003 I 7152
-[^10]: FF 2003 I 7153
-[^11]: FF 2003 I 7153
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 115 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta il n. II 115 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^8]: RS 412.101.241
+[^9]: RS 412.101.241
+[^10]: FF 1988 III 205
+[^11]: FF 2003 I 7152
+[^12]: FF 2003 I 7153
+[^13]: FF 2003 I 7153
