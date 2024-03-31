@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur la mensuration officielle et les cadastres des restrictions de droit public à la propriété foncière, du sous-sol et 3D"
 lang: "fr"
-version: "2020-06-24"
-source: "https://www.lexfind.ch/tolv/218429/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238832/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 24 juin 2020
+Dernières modifications au 1er avril 2024
 
 Règlement sur la mensuration
 officielle et les cadastres des
@@ -49,7 +49,7 @@ Organisation
 
 Art. 1
 Structures
-1 La direction de l’information du territoire(3) (ci-après : la direction) est rattachée au département du territoire(3).
+1 La direction de l’information du territoire (3) (ci-après : la direction) est rattachée au département du territoire (3).
 2 Elle est dirigée par un ingénieur géomètre breveté qui porte le titre de géomètre cantonal.
 3 Le géomètre cantonal est assisté par 3 ingénieurs géomètres en qualité d'adjoint de direction, dont un au
 moins est porteur du brevet fédéral de géomètre.
@@ -71,7 +71,7 @@ d) le porteur du titre décerné par l’un des établissements mentionnés ci-a
 – Fachhochschule Nordwestschweiz, Muttenz :
 Source SILGENEVE PUBLIC, 1
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 – Geometer-Techniker HTL,
 – Dipl. Vermessungsingenieur HTL,
 – Dipl. Ingenieur FH, Fachrichtung Geomatik,
@@ -141,7 +141,7 @@ Art. 9
 Numérotation des immeubles, des bâtiments et des adresses municipales
 Source SILGENEVE PUBLIC, 2
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 1 La direction attribue les numéros des immeubles (parcelles ou droits distincts et permanents), par commune,
 
 dans une série numérique unique. Elle attribue également les adresses municipales.
@@ -209,7 +209,7 @@ Régularisation de limites
 tolérance de la mensuration d'origine.
 Source SILGENEVE PUBLIC, 3
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 2 L'ingénieur géomètre breveté procède d'office aux régularisations de limites.
 3 Si la régularisation de limites a lieu en dehors d'une procédure de renouvellement et qu'elle entraîne une
 
@@ -277,7 +277,7 @@ une réclamation écrite et motivée, adressée au géomètre cantonal, durant l
 2 Sont irrecevables :
 Source SILGENEVE PUBLIC, 4
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 a) les réclamations tardives, sous réserve d'une restitution de délai pour de justes motifs;
 b) les réclamations portant sur des opérations qui ne sont pas l'objet de l'enquête.
 3 A l'expiration du délai d'enquête, le géomètre cantonal instruit chaque réclamation, au besoin en faisant
@@ -342,7 +342,7 @@ dossiers de mutation et les cahiers de répartition de propriété par étages. 
 à l’état cadastral en vigueur au moment du dépôt doit être réalisée.
 Source SILGENEVE PUBLIC, 5
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 Art. 29
 Objets en limite
 Tout objet en limite faisant lieu d'un dossier de mutation doit être relevé avec une précision et une fiabilité
@@ -408,7 +408,7 @@ Foi publique
 1907, les extraits établis conformément aux dispositions énoncées à l’alinéa 1, lettre a, ci-dessus.
 Source SILGENEVE PUBLIC, 6
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 3 La direction et l’office du registre foncier (3) délivrent, contre émolument, les extraits de la mensuration officielle
 
 suivants :
@@ -476,7 +476,7 @@ c) les dispositions juridiques qui, formant un tout avec les géodonnées de bas
 décrivent directement la restriction de propriété et sont régies par la même procédure;
 Source SILGENEVE PUBLIC, 7
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 d) les renvois avec les bases légales des restrictions à la propriété foncière.
 2 Le cadastre des restrictions peut de plus comprendre :
 
@@ -510,6 +510,8 @@ du 5 octobre 2007, sont responsables des données qu’ils mettent à dispositio
 5 La direction, d'entente avec les services spécialisés, planifie, coordonne et gère les travaux nécessaires à la
 tenue du cadastre des restrictions. La direction et les services spécialisés se réunissent en un collège de
 partenaires dont la présidence est assurée par la direction.
+Art. 46
+
 Procédure d’inscription d'un nouveau thème de restriction de droit public à la propriété
 foncière(4)
 1 Les services spécialisés peuvent proposer l’inscription d'un nouveau thème de restriction de droit à la propriété
@@ -517,8 +519,6 @@ foncière à la direction.(4)
 2 La direction transmet au Conseil d’Etat la demande d’inscription, avec le préavis du collège de partenaires.
 3 Le Conseil d'Etat arrête l’inscription de ce nouveau thème de restriction de niveau cantonal, complétant les
 restrictions supplémentaires.(4)
-Art. 46
-
 Art. 47
 Mise à jour
 1 Les données du cadastre des restrictions sont mises à jour dès l'entrée en force de la restriction.
@@ -541,7 +541,7 @@ Art. 49
 Rectification
 Source SILGENEVE PUBLIC, 8
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 1 Quiconque constate une erreur dans les données du cadastre des restrictions en informe la direction qui la
 
 transmet au service spécialisé concerné, qui rend un avis à l’attention de la direction.
@@ -603,7 +603,7 @@ assurer l’établissement et le maintien de la qualité des restrictions de dro
 circulaires destinées aux services spécialisés.
 Source SILGENEVE PUBLIC, 9
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 4 Les directives cantonales sont publiées sur le site officiel de la direction.
 5 Les services spécialisés sont tenus d’appliquer les directives pour l'élaboration et la gestion des données du
 
@@ -700,7 +700,7 @@ des transports
 
 Source SILGENEVE PUBLIC, 10
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 
 Restrictions de base
 Désignation
@@ -826,10 +826,10 @@ déchets
 Canton – DT(3) –
 Office de
 l’urbanisme(1)
-Canton – DT(3) –
-Service du
-paysage et des
-forêts(1)
+Canton – DT –
+Inspecteur
+cantonal des
+forêts(5)
 Canton – DT(3) –
 Service de l'air,
 du bruit et des
@@ -838,7 +838,7 @@ non ionisants
 
 Source SILGENEVE PUBLIC, 11
 
-rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions ...
+rsGE E 1 46.03: Règlement sur la mensuration officielle et les cadastres des restrictions de droit ...
 
 Restrictions de base
 Désignation
@@ -873,6 +873,7 @@ Modifications :
 n.t. : 43/2, 44/1 phr. 1, 44/1a, 44/2, 45/3,
 46 (note), 46/1, 46/3, 47/2, 50 (note);
 a. : 44/1e, 45/6
+5. n.t. : annexe (16e ligne)
 
 Service
 compétent
@@ -901,5 +902,9 @@ vigueur
 17.06.2020
 
 24.06.2020
+
+20.03.2024
+
+01.04.2024
 
 Source SILGENEVE PUBLIC, 12
