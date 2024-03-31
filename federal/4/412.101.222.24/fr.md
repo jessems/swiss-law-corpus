@@ -4,8 +4,8 @@ sr: "412.101.222.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/630"
 title: "Ordonnance du SEFRI du 25 octobre 2016 sur la formation professionnelle initiale de luthière/luthier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20180801/fr/xml/fedlex-data-admin-ch-eli-cc-2016-630-20180801-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-630-20240401-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale<br>de luthière/luthier <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 25 octobre 2016 (Etat le 1<sup>er</sup> août 2018)
+du 25 octobre 2016 (État le 1<sup>er</sup> avril 2024)
 
 | 54213 | Luthière CFC/Luthier CFC Geigenbauerin EFZ/Geigenbauer EFZ Liutaia AFC/Liutaio AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:*[^5]*
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -91,7 +91,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -99,15 +99,17 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-# Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+
+# Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
 ###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3¾ jours par semaine.
 
-###### Art. 7 Ecole professionnelle
+###### Art. 7 École professionnelle
 
 <sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1840 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
@@ -118,12 +120,12 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | – Fabrication d’instruments à cordesRéalisation de travaux d’entretien et de réparation d’instruments à cordesTravaux sur l’archet | 150 | 150 | 180 | 150 | 630 |
 | Total Connaissances professionnelles | 290 | 290 | 330 | 290 | 1200 |
 | b. Culture générale | 120 | 120 | 120 | 120 | 480 |
-| c. Education sportive | 40 | 40 | 40 | 40 | 160 |
+| c. Éducation sportive | 40 | 40 | 40 | 40 | 160 |
 | Total des périodes d’enseignement | 450 | 450 | 490 | 450 | 1840 |
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école. Les cantons peuvent admettre d’autres langues d’enseignement en plus de la langue nationale du lieu d’implantation de l’école.
 
@@ -151,7 +153,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.[^9]
+<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.[^11]
 
 <sup>2</sup>
 
@@ -163,9 +165,9 @@ Le plan de formation:
   - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles, et
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
-- c.[^10] …
+- c.[^12] …
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, avec indication du nom de l’organisme auprès duquel ils peuvent être obtenus.[^11]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, avec indication du nom de l’organisme auprès duquel ils peuvent être obtenus.[^13]
 
 # Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
@@ -200,11 +202,11 @@ Les exigences posées aux formateurs sont remplies par:
 
 ###### Art. 13 Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -214,7 +216,7 @@ Les écoles professionnelles documentent les prestations de la personne en forma
 
 ###### Art. 15 Dossier des prestations fournies durant les cours interentreprises
 
-<sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme d’un contrôle de compétence effectué après les cours 2, 3 et 5.[^12]
+<sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme d’un contrôle de compétence effectué après les cours 2, 3 et 5.[^14]
 
 <sup>2</sup> Les contrôles de compétence sont sanctionnés par des notes. Celles-ci sont prises en compte pour le calcul de la note d’expérience.
 
@@ -236,7 +238,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -256,7 +258,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Réalisation de travaux d’entretien et de réparation d’instruments à cordes Travaux sur l’archet | 40 % |
 | 4 | Entretien professionnel | 10 % |
 
-- b. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
+- b. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^15].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -286,7 +288,7 @@ La note des cours interentreprises correspond à la moyenne, arrondie à une not
 
 - a. cours 2 (machines): 25 %;
 - b. cours 3 (documentation): 25 %;
-- c. cours 5 (réparation/restauration) 50 %.[^14]
+- c. cours 5 (réparation/restauration) 50 %.[^16]
 
 <sup>6</sup>
 
@@ -304,7 +306,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-- [tab] <sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau les cours 2 et 3, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^15]
+<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau les cours 2 et 3, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^17]
 
 ###### Art. 21 Qualifications acquises hors du cadre d’une filière de formation réglementée (cas particulier)
 
@@ -349,7 +351,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 La composition de la commission doit également:
 
 - a. tendre à une représentation paritaire des sexes;
-- b. garantir une représentation équitable des régions linguistiques.[^16]
+- b. garantir une représentation équitable des régions linguistiques.[^18]
 
 <sup>3</sup> La commission s’auto-constitue.
 
@@ -360,7 +362,7 @@ Elle est notamment chargée des tâches suivantes:
 - a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
 - b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
 - c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
-- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^17]
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^19]
 
 ###### Art. 24 Organe responsable et organisation des cours interentreprises
 
@@ -378,8 +380,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 21 décembre 1993 concernant l’apprentissage et l’examen de fin d’apprentissage de luthier[^18];
-- b. le programme d’enseignement professionnel du 21 décembre 1993 pour les luthiers[^19].
+- a. le règlement du 21 décembre 1993 concernant l’apprentissage et l’examen de fin d’apprentissage de luthier[^20];
+- b. le programme d’enseignement professionnel du 21 décembre 1993 pour les luthiers[^21].
 
 ###### Art. 26 Dispositions transitoires
 
@@ -396,19 +398,21 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 167 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 167 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: Le plan de formation du 25 octobre 2016 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
-[^10]: Abrogé par le ch. III 5 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dan-gereux, avec effet le 1er janv. 2018 (RO 2017 7331).
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 167 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 167 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: Le plan de formation du 25 octobre 2016 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
 [^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
-[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
-[^13]: RS 412.101.241
+[^12]: Abrogé par le ch. III 5 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dan-gereux, avec effet le 1er janv. 2018 (RO 2017 7331).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
-[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
+[^15]: RS 412.101.241
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
-[^18]: FF 2003 6482
-[^19]: FF 2003 6482
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 15 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2557).
+[^20]: FF 2003 6482
+[^21]: FF 2003 6482
