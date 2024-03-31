@@ -4,8 +4,8 @@ sr: "412.101.220.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/629"
 title: "Ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de bouchère-charcutière/boucher-charcutier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/629/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-629-20200101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/629/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-629-20240401-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale Bouchère‑charcutière/Boucher-charcutier avec certificat fédéral de capacité (CFC)[^1]*
 
-du 18 octobre 2016 (État le 1<sup>er</sup> janvier 2020)
+du 18 octobre 2016 (État le 1<sup>er</sup> avril 2024)
 
 | 21808 | Bouchère-charcutière CFC / Boucher-charcutier CFC Fleischfachfrau EFZ / Fleischfachmann EFZ Macellaia-salumiera AFC / Macellaio-salumiere AFC |
 |---|---|
@@ -23,9 +23,9 @@ du 18 octobre 2016 (État le 1<sup>er</sup> janvier 2020)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet, orientations et durée
 
@@ -112,7 +112,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -120,7 +120,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -147,7 +147,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -188,7 +188,7 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^10]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
@@ -280,7 +280,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Garantie de la durabilité et des prescriptions en matière de qualité | 30 min | 20 % |
 | 3 | Domaine de compétences opérationnelles propre à l’orientation | 60 min | 40 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -359,7 +359,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> Les orientations et les domaines spécifiques selon l’ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de bouchère-charcutière/ boucher-charcutier avec attestation fédérale de formation professionnelle (AFP)[^10] doivent être représentés.
+<sup>3</sup> Les orientations et les domaines spécifiques selon l’ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de bouchère-charcutière/ boucher-charcutier avec attestation fédérale de formation professionnelle (AFP)[^12] doivent être représentés.
 
 <sup>4</sup> La commission s’auto-constitue.
 
@@ -377,7 +377,7 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>1</sup> L’organe responsable des cours interentreprises est l’Union professionnelle suisse de la viande UPSV.
 
-- [tab] <sup>2</sup> Les cantons peuvent, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
+<sup>2</sup> Les cantons peuvent, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
 
 <sup>3</sup> Les cantons déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
 
@@ -387,7 +387,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte et révocation d’approbations
 
-<sup>1</sup> L’ordonnance du SEFRI du 22 août 2007 sur la formation professionnelle initiale de boucher-charcutier avec certificat fédéral de capacité (CFC)[^11] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 22 août 2007 sur la formation professionnelle initiale de boucher-charcutier avec certificat fédéral de capacité (CFC)[^13] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation de boucher-charcutier CFC du 22 août 2007 est révoquée.
 
@@ -406,11 +406,13 @@ Elle est notamment chargée des tâches suivantes:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 41 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 41 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: Nouvelle teneur selon le ch. III 15 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 41 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 41 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^9]: RS 412.101.241
-[^10]: RS 412.101.220.61
-[^11]: [RO 2007 7027]
+[^10]: Nouvelle teneur selon le ch. III 15 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^11]: RS 412.101.241
+[^12]: RS 412.101.220.61
+[^13]: [RO 2007 7027]
