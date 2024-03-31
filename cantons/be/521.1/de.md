@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200816/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/253733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -14,21 +14,21 @@ format: "pdf"
 521.1
 
 Kantonales Bevölkerungsschutz- und Zivilschutzgesetz (KBZG)
-vom 19.03.2014 (Stand 01.04.2021)
+vom 19.03.2014 (Stand 01.04.2024)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 37 der Kantonsverfassung 1), gestützt auf Artikel 6, 27
+in Ausführung von Artikel 37 der Kantonsverfassung1), gestützt auf Artikel 6, 27
 Absatz 3, 27a Absatz 4, 38 Absatz 1, 47, 67 Absatz 1 und 75 Absatz 3 des
 Bundesgesetzes vom 4. Oktober 2002 über den Bevölkerungsschutz und den
-Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)2), auf Artikel 4 Absatz 1,
-10, 11 und 14 des Bundesgesetzes vom 6. Oktober 1966 über den Schutz der
-Kulturgüter bei bewaffneten Konflikten3) sowie auf Artikel 54 des Bundesgesetzes vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)4),
+Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)2), auf Artikel 4 Absatz
+1, 10, 11 und 14 des Bundesgesetzes vom 6. Oktober 1966 über den Schutz
+der Kulturgüter bei bewaffneten Konflikten3) sowie auf Artikel 54 des Bundesgesetzes vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung
+(Landesversorgungsgesetz, LVG)4),
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Dieses Gesetz regelt die dem Kanton obliegenden Aufgaben im Bevölkerungsschutz und im Zivilschutz.
 2
@@ -36,8 +36,7 @@ Dieses Gesetz regelt die dem Kanton obliegenden Aufgaben im Bevölkerungsschutz 
 Es enthält die Grundsätze für die Zusammenarbeit der Partnerorganisationen
 des Bevölkerungsschutzes für die Vorbereitung auf Katastrophen, Notlagen,
 Grossereignisse und Grossanlässe und deren Bewältigung und legt die Zuständigkeiten und die Führung fest.
-Art. 2
-Begriffe
+Art. 2 Begriffe
 1
 Katastrophen und Notlagen sind überraschend eintretende Ereignisse bzw.
 unmittelbar drohende Störungen der öffentlichen Ordnung und Sicherheit oder
@@ -67,8 +66,7 @@ Schadenausmass, zu deren Bewältigung einzelne oder mehrere Partnerorganisatione
 
 Grossanlässe sind planbare, organisierte und zeitlich begrenzte Ereignisse,
 die den Einsatz des Verbundsystems Bevölkerungsschutz notwendig machen.
-Art. 3
-Zuständigkeit
+Art. 3 Zuständigkeit
 1
 Die Gemeinden sind die Hauptträgerinnen des Bevölkerungsschutzes und
 des Zivilschutzes.
@@ -76,8 +74,7 @@ des Zivilschutzes.
 
 Der Kanton regelt die Systemsteuerung und das Controlling.
 
-Art. 4
-Subsidiarität
+Art. 4 Subsidiarität
 1
 Unter Vorbehalt von Artikel 9 greifen bei Katastrophen und in Notlagen die zuständigen Organe des Verwaltungskreises bzw. des Kantons erst dann ein,
 wenn die betroffene Gemeinde bzw. der Verwaltungskreis dazu nicht mehr in
@@ -85,8 +82,7 @@ der Lage ist oder um Hilfe ersucht.
 
 2 Bevölkerungsschutz
 2.1 Grundsätze
-Art. 5
-Verbundsystem Bevölkerungsschutz
+Art. 5 Verbundsystem Bevölkerungsschutz
 1
 Das Verbundsystem Bevölkerungsschutz umfasst folgende Partnerorganisationen:
 a
@@ -113,8 +109,7 @@ Führungsorgane und der andern Partnerorganisationen sowie für Instandstellungs
 
 Je nach Bedarf können weitere staatliche und private Organisationen, Institutionen und Einzelpersonen zur Zusammenarbeit im Verbundsystem Bevölkerungsschutz verpflichtet werden, insbesondere für die Ausbildung und für
 Übungen. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
-Art. 6
-Handlungsziele der Partnerorganisationen
+Art. 6 Handlungsziele der Partnerorganisationen
 1
 Die Partnerorganisationen des Bevölkerungsschutzes richten ihr Handeln bei
 Katastrophen, in Notlagen und bei Grossereignissen nach folgenden drei Zielen aus:
@@ -126,8 +121,7 @@ Schutz der Bevölkerung und ihrer Lebensgrundlagen,
 Wahrung der Handlungsfreiheit,
 Wiederherstellung geordneter Verhältnisse.
 
-Art. 7
-Aufgaben der Partnerorganisationen
+Art. 7 Aufgaben der Partnerorganisationen
 1
 Bei Katastrophen, in Notlagen und bei Grossereignissen erfüllen die Partnerorganisationen namentlich die folgenden Aufgaben:
 a
@@ -155,8 +149,7 @@ Gewährleistung der Entsorgung,
 Begrenzung der Auswirkungen bestehender Schäden und Verhinderung
 neuer Folgeschäden.
 
-Art. 8
-Führungsorgane
+Art. 8 Führungsorgane
 1
 Der Kanton, die Verwaltungskreise und die Gemeinden bilden Führungsorgane für
 a
@@ -178,8 +171,7 @@ d
 die Beratung der vorgesetzten politischen Behörden und die Vorbereitung
 ihrer Entscheide.
 
-Art. 9
-Zuständigkeit des Kantons
+Art. 9 Zuständigkeit des Kantons
 1
 Vorbehältlich anderslautender bundesrechtlicher Vorschriften liegt die Verantwortung für die Gesamtkoordination im Bereich des Bevölkerungsschutzes insbesondere für folgende Fälle beim Kanton:
 a
@@ -194,21 +186,18 @@ Gefährdung durch atomare, biologische oder chemische Ereignisse,
 Gefährdung der öffentlichen Sicherheit,
 Grossereignisse, Grossanlässe und besondere Risiken.
 
-Art. 10
-Handlungsfähigkeit der Behörden
+Art. 10 Handlungsfähigkeit der Behörden
 1
 Die Behörden stellen ihre Handlungsfähigkeit möglichst unter Wahrung der
 ordentlichen Strukturen sicher. Sie sorgen für eine angemessene Bereitschaft.
-Art. 11
-Überörtliche Hilfe
+Art. 11 Überörtliche Hilfe
 1
 Die von einer Katastrophe oder Notlage betroffene Gemeinde kann über das
 zuständige Führungsorgan beim Kanton subsidiär überörtliche Hilfe anfordern.
 2
 
 Die Gemeinden sind im Rahmen ihrer Möglichkeiten zur überörtlichen und interkantonalen Hilfe sowie zur Hilfe im grenznahen Ausland verpflichtet.
-Art. 12
-Interkantonale und grenzüberschreitende Hilfe
+Art. 12 Interkantonale und grenzüberschreitende Hilfe
 1
 Interkantonale Hilfe wird durch den Kanton koordiniert.
 2
@@ -220,8 +209,7 @@ koordiniert.
 Der Regierungsrat schliesst entsprechende Vereinbarungen ab.
 
 2.2 Vorbereitungsmassnahmen
-Art. 13
-Vorbereitung auf Ereignisse
+Art. 13 Vorbereitung auf Ereignisse
 1
 Die Behörden bereiten sich unter Einbezug der Partnerorganisationen und
 aufgrund der Gefahrenanalyse auf die Bewältigung von Katastrophen, Notlagen und Grossereignissen vor. Die Vorbereitung beinhaltet
@@ -245,8 +233,7 @@ Die zuständige Stelle der Sicherheitsdirektion koordiniert die Vorbereitungsmas
 
 Der Kanton kann finanzielle Beiträge an die Erstellung der Notfallplanungen
 leisten. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
-Art. 14
-Alarmierung
+Art. 14 Alarmierung
 1
 Die zuständige Stelle der Sicherheitsdirektion ist im Bereich der Alarmierung
 zuständig für die Beschallungsplanung und für die Koordination der Beschaffung der Sirenenanlagen nach den Vorgaben des Bundes. *
@@ -258,15 +245,13 @@ den Vorgaben des Kantons.
 
 Sie sorgen auf ihrem Gemeindegebiet für den Empfang und die Verbreitung
 der Alarmierung und der Verhaltensanweisungen. Sie unterhalten ihre Alarmierungsmittel.
-Art. 15
-Verträge
+Art. 15 Verträge
 1
 Der Regierungsrat schliesst mit anderen Kantonen, Gemeinden, privaten Institutionen und Einzelpersonen Leistungsverträge über die Vorbereitungsmassnahmen ab, die auch die finanziellen Verpflichtungen des Kantons regeln.
 
 2.3 Organe, Mittel und Zuständigkeiten
 2.3.1 Kanton
-Art. 16
-Organe und Mittel
+Art. 16 Organe und Mittel
 1
 Der Regierungsrat verfügt zur Bewältigung von Katastrophen und Notlagen
 insbesondere über
@@ -301,9 +286,7 @@ Die Einsatzkoordination erfolgt durch die Kantonspolizei.
 
 Die Staatsschreiberin oder der Staatsschreiber ist Delegierte oder Delegierter
 des Regierungsrates für Katastrophen und Notlagen.
-Art. 17
-
-Kantonales Führungsorgan (KFO)
+Art. 17 Kantonales Führungsorgan (KFO)
 1. Organisation
 1
 Der Regierungsrat legt die Organisation des KFO und die Zuständigkeiten
@@ -316,8 +299,7 @@ Stellvertreter sowie die Mitglieder der Kerngruppe.
 
 Er bezeichnet die Geschäftsstelle des KFO.
 
-Art. 18
-2. Befugnisse
+Art. 18 2. Befugnisse
 1
 Das KFO trägt die Gesamtverantwortung für den Vollzug des Bevölkerungsschutzes im Kanton Bern.
 2
@@ -325,15 +307,14 @@ Das KFO trägt die Gesamtverantwortung für den Vollzug des Bevölkerungsschutze
 Die Chefin oder der Chef des KFO ist befugt, im Rahmen von Artikel 17 Absatz 1 Aufträge auf Stufe Kanton zu erteilen.
 3
 
-Sie oder er kann die benötigten Fachleute aus der kantonalen Verwaltung und
-nach Rücksprache mit den zuständigen Stellen aus den Gemeinden und bei
-Dritten anfordern und einsetzen.
+Sie oder er kann die benötigten Fachleute aus der kantonalen Verwaltung
+und nach Rücksprache mit den zuständigen Stellen aus den Gemeinden und
+bei Dritten anfordern und einsetzen.
 4
 
 Ist Gefahr in Verzug oder Dringlichkeit geboten, handelt die Chefin oder der
 Chef des KFO selbstständig gemäss Artikel 17 Absatz 1 und informiert den Regierungsrat.
-Art. 19
-Führungsorgane unterer Stufen
+Art. 19 Führungsorgane unterer Stufen
 1
 Der Regierungsrat erlässt Vorgaben zur Struktur der Verwaltungskreisführungsorgane (VKFO) und der Führungsorgane der Gemeinden.
 2
@@ -349,8 +330,7 @@ Er erlässt Vorgaben zur Überprüfung der Einsatzbereitschaft der VKFO.
 521.1
 
 2.3.2 Verwaltungskreise
-Art. 20
-Aufgaben
+Art. 20 Aufgaben
 1
 Die Regierungsstatthalterinnen und Regierungsstatthalter organisieren die
 Führung und Koordination im Verwaltungskreis.
@@ -362,8 +342,7 @@ Sie erfüllen bei Katastrophen, in Notlagen und bei Grossereignissen Führungs- 
 Sie überprüfen periodisch die Vorbereitungen und die Einsatzbereitschaft der
 kommunalen Führungsorgane und Einsatzformationen sowie der Alarmstellen
 der Gemeinden nach den Vorgaben und in Zusammenarbeit mit der zuständigen Stelle der Sicherheitsdirektion. *
-Art. 21
-Organe und Mittel
+Art. 21 Organe und Mittel
 1
 Die Regierungsstatthalterinnen und Regierungsstatthalter verfügen zur Bewältigung von Katastrophen, Notlagen und Grossereignissen insbesondere
 über das VKFO oder die für die Bewältigung von Koordinationsaufgaben erforderliche personelle Unterstützung und über die vom Kanton zugewiesenen Mittel.
@@ -376,13 +355,11 @@ Sie können nach Rücksprache mit den zuständigen Stellen weitere Mittel
 über das KFO anfordern oder vermitteln.
 
 2.3.3 Gemeinden
-Art. 22
-Verantwortung
+Art. 22 Verantwortung
 1
 Die Gemeinden sind verantwortlich für die Bewältigung von Katastrophen und
 Notlagen in ihrem Gebiet.
-Art. 23
-Aufgaben
+Art. 23 Aufgaben
 1
 Die Gemeinden ermitteln periodisch das vorhandene Gefahren- und Gefährdungspotenzial nach den Vorgaben der zuständigen Stelle der Sicherheitsdirektion. *
 2
@@ -397,8 +374,7 @@ und stellen die Mittel zur Ereignisbewältigung bereit.
 3
 
 Das zuständige Organ legt die Notorganisation, die Aufgaben und Kompetenzen des Führungsorgans sowie die zu treffenden Notfallplanungen gemäss Artikel 13 Absatz 1 fest.
-Art. 24
-Organe und Mittel
+Art. 24 Organe und Mittel
 1
 Der Gemeinderat verfügt zur Bewältigung von Katastrophen und Notlagen
 insbesondere über
@@ -423,8 +399,7 @@ vertraglich verpflichtete private Institutionen und Einzelpersonen,
 die Alarmstelle der Gemeinde.
 2
 Er kann bei den zuständigen Stellen Fachleute anfordern und einsetzen.
-Art. 25
-Regionales Führungsorgan
+Art. 25 Regionales Führungsorgan
 1
 Mehrere Gemeinden können innerhalb eines Verwaltungskreises gemeinsam
 ein regionales Führungsorgan (RFO) bilden.
@@ -432,8 +407,7 @@ ein regionales Führungsorgan (RFO) bilden.
 
 Die Bildung eines RFO, das Gemeinden verschiedener Verwaltungskreise
 umfasst, erfordert die vorgängige Bewilligung der Sicherheitsdirektion. *
-Art. 26
-Überörtliche Führung
+Art. 26 Überörtliche Führung
 1
 Die Führungs- und Koordinationsaufgaben werden bei gemeinde- oder regionsübergreifenden Katastrophen und Notlagen unter Vorbehalt von Artikel 4
 durch das VKFO oder das KFO übernommen.
@@ -450,7 +424,7 @@ Die Einsatzverantwortung liegt bei der betroffenen Gemeinde. Die Einsatzführung
 Art. 27
 1
 Die Polizeiorgane des Kantons und der Gemeinden erfüllen ihre Aufgaben bei
-Katastrophen, in Notlagen und bei Grossereignissen gemäss dem Polizeigesetz vom 8. Juni 1997 (PolG)1).
+Katastrophen, in Notlagen und bei Grossereignissen gemäss dem Polizeigesetz vom 8. Juni 1997 (PolG)5).
 2
 
 Ihnen obliegen die ersten Koordinationsaufgaben im Schadengebiet.
@@ -483,10 +457,10 @@ Art. 28
 1
 Die Feuerwehr erfüllt ihre Aufgaben bei Katastrophen, in Notlagen und bei
 Grossereignissen gemäss dem Feuerschutz- und Feuerwehrgesetz vom 20.
-Januar 1994 (FFG)2) .
+Januar 1994 (FFG)6) .
 
-1)
-2)
+5)
+6)
 
 BSG 551.1
 BSG 871.11
@@ -496,13 +470,12 @@ BSG 871.11
 10
 
 2.4.3 Gesundheitswesen
-Art. 29
-Institutionen des Gesundheitswesens
+Art. 29 Institutionen des Gesundheitswesens
 1
-Die öffentlichen und privaten Institutionen des Gesundheitswesens, namentlich Spitäler, Rettungsdienste, Arztpraxen, Apotheken, erfüllen ihre Aufgaben im
-Rahmen des Koordinierten Sanitätsdienstes (KSD) zur Gewährleistung der sanitätsdienstlichen Versorgung der Bevölkerung.
-Art. 30
-Koordinierter Sanitätsdienst
+Die öffentlichen und privaten Institutionen des Gesundheitswesens, namentlich Spitäler, Rettungsdienste, Arztpraxen, Apotheken, erfüllen ihre Aufgaben
+im Rahmen des Koordinierten Sanitätsdienstes (KSD) zur Gewährleistung der
+sanitätsdienstlichen Versorgung der Bevölkerung.
+Art. 30 Koordinierter Sanitätsdienst
 1
 Der KSD koordiniert bei Katastrophen, in Notlagen und bei Grossereignissen
 die eingesetzten sanitätsdienstlichen Mittel des öffentlichen Gesundheitswesens, privater Organisationen und des Bundes.
@@ -511,8 +484,7 @@ die eingesetzten sanitätsdienstlichen Mittel des öffentlichen Gesundheitswesen
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 leitet den KSD und ordnet die notwendigen Massnahmen an. Artikel 31 bleibt
 vorbehalten. *
-Art. 31
-Zuständigkeiten
+Art. 31 Zuständigkeiten
 1
 Der Regierungsrat ist bei Katastrophen und in Notlagen ermächtigt,
 a
@@ -552,9 +524,7 @@ Notlagen, Grossereignissen und Grossanlässen.
 2.5 Armee
 Art. 34
 1
-Der Regierungsrat kann beim Eidgenössischen Departement für Verteidigung,
-Bevölkerungsschutz und Sport die Armee zur Hilfeleistung bei Katastrophen, in
-Notlagen und bei Grossereignissen anfordern.
+Der Regierungsrat kann beim Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport die Armee zur Hilfeleistung bei Katastrophen, in Notlagen und bei Grossereignissen anfordern.
 2
 
 Für Fälle der zeitlichen Dringlichkeit kann der Regierungsrat seine Befugnisse
@@ -589,8 +559,7 @@ der Öffentlichkeit.
 12
 
 2.6.2 Betreuung
-Art. 36
-Betreuung von Schutz suchenden Personen
+Art. 36 Betreuung von Schutz suchenden Personen
 1
 Kanton und Gemeinden stellen Einrichtungen für die Unterbringung, Verpflegung und Betreuung von Schutz suchenden Personen zur Verfügung.
 2
@@ -610,14 +579,12 @@ Er kann Gemeinden verpflichten, Schutz suchende Personen kurzfristig unterzubrin
 
 Für die Verpflegung und Betreuung Schutz suchender Personen können
 Kanton und Gemeinden die Dienste von Hilfswerken, kirchlichen Organisationen oder freiwilligen Helferinnen und Helfern in Anspruch nehmen.
-Art. 37
-Psychologische und seelsorgerliche Betreuung
+Art. 37 Psychologische und seelsorgerliche Betreuung
 1
 Der Regierungsrat legt die Massnahmen zur psychologischen und seelsorgerlichen Betreuung des eingesetzten Personals sowie der Opfer und deren Angehörigen fest.
 
 2.6.3 Requisition
-Art. 38
-Befugnisse
+Art. 38 Befugnisse
 1
 Die Behörden sind befugt, die erforderlichen Mittel (bewegliche und unbewegliche Sachen sowie Tiere) durch Requisition zu beschaffen, wenn bei Katastrophen oder in Notlagen die öffentlichen Mittel nicht mehr ausreichen und private
 Mittel nicht auf andere Art zu annehmbaren Bedingungen beschafft werden
@@ -630,27 +597,23 @@ die requirierten Mittel geht gegen Entschädigung an die Behörde über.
 
 Die Befugnisse des Bundes bleiben vorbehalten.
 
-Art. 39
-Haftung und Entschädigung
+Art. 39 Haftung und Entschädigung
 1
 Die Haftung der Eigentümerin oder des Eigentümers bzw. der Halterin oder
 des Halters übernimmt die requirierende Behörde.
 2
 
-Für Gebrauch, Wertverminderung oder Verlust der requirierten Mittel wird eine
-angemessene Entschädigung entrichtet.
+Für Gebrauch, Wertverminderung oder Verlust der requirierten Mittel wird eine angemessene Entschädigung entrichtet.
 
 13
 
 521.1
 
 2.6.4 Wirtschaftliche Landesversorgung
-Art. 40
-Allgemeine Aufgaben
+Art. 40 Allgemeine Aufgaben
 1
 Kanton, Gemeinden und die Wirtschaft erfüllen die ihnen durch Gesetz übertragenen Aufgaben im Bereich der wirtschaftlichen Landesversorgung und sorgen für die ständige Bereitschaft der benötigten Organe und Mittel.
-Art. 41
-Kanton
+Art. 41 Kanton
 1
 Die dem Kanton obliegenden Aufgaben werden von den in der Sache zuständigen Direktionen, der Staatskanzlei und den Regierungsstatthalterinnen und
 Regierungsstatthaltern wahrgenommen.
@@ -662,24 +625,21 @@ Die zuständige Stelle der Sicherheitsdirektion leitet, koordiniert und beaufsic
 Der Regierungsrat kann den zuständigen kantonalen Vollzugsorganen je
 nach Situation und so lange erforderlich weiteres Personal aus der kantonalen
 Verwaltung samt Infrastruktur zuteilen.
-Art. 42
-Gemeinden
+Art. 42 Gemeinden
 1
 Die Gemeinden bezeichnen eine zuständige Stelle und legen deren Organisation nach den Vorgaben des Kantons fest.
 2
 
 Sie bereiten auf Anweisung der zuständigen Stelle der Sicherheitsdirektion
 den Bewirtschaftungsfall vor. *
-Art. 43
-Wirtschaft
+Art. 43 Wirtschaft
 1
 Die Wirtschaft ist verpflichtet, den zuständigen kantonalen Amtsstellen über
 den Vollzug der vom Bund angeordneten Massnahmen der wirtschaftlichen
 Landesversorgung jederzeit nach Massgabe des Bundesrechts Auskunft zu erteilen.
 
 2.7 Infrastruktur
-Art. 44
-Einrichtungen und Material
+Art. 44 Einrichtungen und Material
 1
 Kanton, Gemeinden und Partnerorganisationen beschaffen und unterhalten in
 ihrem Zuständigkeitsbereich das zur Bewältigung von Katastrophen, Notlagen
@@ -693,8 +653,7 @@ fest.
 
 14
 
-Art. 45
-Kommunikationsmittel
+Art. 45 Kommunikationsmittel
 1
 Wer eine Alarmierungs- oder Übermittlungseinrichtung betreibt, ist verpflichtet, Alarme und Meldungen jederzeit weiterzuleiten.
 2
@@ -705,8 +664,7 @@ Sicherheitskommunikationsnetz vor allem den Bedürfnissen der Partnerorganisatio
 
 Die Benützerinnen und Benützer stellen das erforderliche Bedienungspersonal für die Kommunikationsmittel sicher und sorgen nach den Richtlinien der
 zuständigen Stelle der Sicherheitsdirektion für die fachliche Ausbildung. *
-Art. 46
-Kommunikation und Software
+Art. 46 Kommunikation und Software
 1
 Der Regierungsrat bestimmt, welche Kommunikationsmittel und Schnittstellen
 zu den Gemeinden und Partnerorganisationen bei Katastrophen und in Notlagen im Kanton betrieben werden und welche Software eingesetzt wird.
@@ -719,8 +677,7 @@ Erfordert es eine Katastrophe oder Notlage, so kann er das notwendige Personal z
 
 3 Zivilschutz
 3.1 Grundsätze und Organisation
-Art. 47
-Organisationsstruktur
+Art. 47 Organisationsstruktur
 1
 Die Gemeinden bilden eigene oder regionale Zivilschutzorganisationen.
 2
@@ -738,8 +695,7 @@ Regionale Zivilschutzorganisationen haben die Grenzen der Verwaltungskreise einz
 
 In besonderen Fällen kann die Sicherheitsdirektion Ausnahmen bewilligen. *
 
-Art. 48
-Kantonale Formation
+Art. 48 Kantonale Formation
 1
 Die zuständige Stelle der Sicherheitsdirektion bildet kantonale Formationen
 für besondere, in der Zuständigkeit des Kantons liegende Aufgaben. *
@@ -748,8 +704,7 @@ für besondere, in der Zuständigkeit des Kantons liegende Aufgaben. *
 
 521.1
 
-Art. 49
-Zuteilung, Einteilung
+Art. 49 Zuteilung, Einteilung
 1
 Alle Schutzdienstpflichtigen werden anlässlich der Rekrutierung durch den
 Bund einer Grundfunktion zugeteilt und in diejenige Zivilschutzorganisation eingeteilt, der ihre Wohngemeinde angehört.
@@ -773,8 +728,7 @@ in die kantonalen Formationen. *
 
 Die zuständige Stelle der Sicherheitsdirektion und die Gemeinden führen die
 Kontrolle über die bei ihnen eingeteilten Schutzdienstpflichtigen. *
-Art. 50
-Aktive Dienstleistungsdauer
+Art. 50 Aktive Dienstleistungsdauer
 1
 Der aktive Dienst wird grundsätzlich vom 20. bis 40. Altersjahr geleistet.
 2
@@ -784,16 +738,14 @@ ausgebildete Reserve.
 3
 
 Die zuständige Stelle der Sicherheitsdirektion entscheidet aufgrund der bundesrechtlichen Vorgaben auf Ersuchen hin über die Befreiung von der Schutzdienstpflicht zugunsten einer Partnerorganisation. *
-Art. 51
-Freiwilliger Schutzdienst
+Art. 51 Freiwilliger Schutzdienst
 1
 Über den freiwilligen Schutzdienst entscheiden nach Massgabe des Bedarfs
 die Zivilschutzorganisationen der Gemeinden und für Dienstleistungen in den
 kantonalen Formationen die zuständige Stelle der Sicherheitsdirektion. *
 
 3.2 Zuständigkeiten
-Art. 52
-Sicherheitsdirektion *
+Art. 52 Sicherheitsdirektion *
 1
 Der zuständigen Stelle der Sicherheitsdirektion obliegen der Vollzug des Zivilschutzes, dessen Systemsteuerung und das Controlling. *
 
@@ -801,15 +753,13 @@ Der zuständigen Stelle der Sicherheitsdirektion obliegen der Vollzug des Zivils
 
 16
 
-Art. 53
-Gemeinden
+Art. 53 Gemeinden
 1
 Die Gemeinden vollziehen alle Aufgaben im Zivilschutz, die nicht ausdrücklich
 dem Kanton oder einer anderen Institution zugewiesen sind.
 
 3.3 Einsätze
-Art. 54
-Aufgebot
+Art. 54 Aufgebot
 1
 Die Schutzdienstpflichtigen können durch die Gemeinden oder den Kanton
 aufgeboten werden
@@ -821,14 +771,11 @@ bei Katastrophen und in Notlagen, die das Kantonsgebiet, andere Kantone oder das
 für Instandstellungsarbeiten,
 für Einsätze zugunsten der Gemeinschaft.
 
-Art. 55
-
-Dauer
+Art. 55 Dauer
 1. Katastrophen, Notlagen und Grossereignisse
 1
 Dienstleistungen gemäss Artikel 54 Buchstabe a sind zeitlich unbeschränkt.
-Art. 56
-2. Instandstellungsarbeiten
+Art. 56 2. Instandstellungsarbeiten
 1
 Instandstellungsarbeiten erfordern eine vorgängige Bewilligung der zuständigen Stelle der Sicherheitsdirektion. *
 2
@@ -842,8 +789,7 @@ Der Zivilschutz darf während dreier Jahre nach einem Ereignis für dessen Insta
 
 Die zeitliche Obergrenze nach Absatz 2 und die Frist nach Absatz 3 können
 unter Berücksichtigung der Vorgaben des Bundes in Ausnahmefällen verlängert werden. Über Ausnahmen entscheidet die zuständige Stelle der Sicherheitsdirektion. *
-Art. 57
-3. Einsätze zugunsten der Gemeinschaft
+Art. 57 3. Einsätze zugunsten der Gemeinschaft
 1
 Einsätze zugunsten der Gemeinschaft erfordern eine vorgängige Bewilligung
 der zuständigen Stelle der Sicherheitsdirektion. *
@@ -878,21 +824,19 @@ Dienstleistungen auf freiwilliger Basis sind ausgeschlossen.
 
 Der Anspruch des Personals der für den Zivilschutz zuständigen kantonalen
 und kommunalen Stellen auf Erwerbsersatzentschädigung für Einsätze zugunsten der Gemeinschaft richtet sich nach den Bestimmungen in Artikel 1a
-Absatz 3 des Bundesgesetzes vom 25. September 1952 über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) 1).
-Art. 58
-4. Obergrenze
+Absatz 3 des Bundesgesetzes vom 25. September 1952 über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)7).
+Art. 58 4. Obergrenze
 1
 Die Schutzdienstleistungen nach den Artikeln 27a und 33 bis 37 BZG dürfen
 insgesamt 40 Tage pro Jahr nicht überschreiten.
 
 3.4 Ausbildung
-Art. 59
-Grundsatz
+Art. 59 Grundsatz
 1
 Aktiv eingeteilte Schutzdienstpflichtige sind gemäss den Vorgaben des Bundes und des Kantons auszubilden. Sie absolvieren die Grundausbildung spätestens bis zum Ende des Jahres, in dem sie das 26. Altersjahr vollendet haben.
 2
 
-Schutzdienstpflichtige, die ohne Grundausbildung in die Personalreserve eingeteilt werden, können bis zum Ende des Jahres, in dem sie 30 Jahre alt wer den, zur Grundausbildung aufgeboten werden.
+Schutzdienstpflichtige, die ohne Grundausbildung in die Personalreserve eingeteilt werden, können bis zum Ende des Jahres, in dem sie 30 Jahre alt werden, zur Grundausbildung aufgeboten werden.
 3
 
 Personen, die eingebürgert werden und bei der Einbürgerung älter als 25
@@ -904,7 +848,7 @@ Personen, die freiwillig Schutzdienst leisten, absolvieren die Grundausbildung
 innerhalb von drei Jahren nach der Rekrutierung. Verfügt eine Person bereits
 über eine gleichwertige Ausbildung, so bestimmt die zuständige Stelle der Sicherheitsdirektion, ob sie die Grundausbildung absolvieren muss. *
 
-1)
+7)
 
 SR 834.1
 
@@ -912,8 +856,7 @@ SR 834.1
 
 18
 
-Art. 60
-Zuständigkeit
+Art. 60 Zuständigkeit
 1
 Im Rahmen der Vorgaben des Bundes nach Artikel 33 bis 38 BZG sind die
 Gemeinden zuständig für die Durchführung der Grund-, Zusatz- und Kaderausbildung sowie für die Wiederholungskurse der Schutzdienstpflichtigen.
@@ -922,8 +865,7 @@ Gemeinden zuständig für die Durchführung der Grund-, Zusatz- und Kaderausbild
 Im gleichen Rahmen ist die zuständige Stelle der Sicherheitsdirektion für die
 Ausbildung der Angehörigen der kantonalen Formationen, für Teile der Ausbildung der Kommandantinnen und Kommandanten und für die Weiterbildung der
 Schutzdienstpflichtigen gemäss Artikel 35 Absatz 2 BZG zuständig. *
-Art. 61
-Ausbildungsdauer
+Art. 61 Ausbildungsdauer
 1
 Die Dauer der Ausbildungsgänge wird wie folgt festgelegt:
 a
@@ -955,8 +897,7 @@ Gemeinden zur Verfügung gestellt werden.
 5
 
 Die Weiterbildung der übrigen Mannschaft erfolgt anlässlich der Wiederholungskurse in der Zuständigkeit der Gemeinden.
-Art. 62
-Lehrpersonal
+Art. 62 Lehrpersonal
 1
 Das Lehrpersonal muss die Voraussetzungen des Bundes erfüllen.
 2
@@ -971,12 +912,10 @@ Ausbildungsgänge des Bundes durchlaufen haben, sich mit einem Fähigkeitszeugni
 
 Der Regierungsrat kann für spezielle Fälle Ausnahmen vorsehen.
 
-Art. 63
-Ausbildungsinfrastruktur
+Art. 63 Ausbildungsinfrastruktur
 1
 Die Gemeinden sorgen für eine den Bedürfnissen entsprechende, zeitgemässe Ausbildungsinfrastruktur.
-Art. 64
-Aufhebung von Ausbildungszentren
+Art. 64 Aufhebung von Ausbildungszentren
 1
 Werden Zivilschutzausbildungszentren aufgehoben und zweckentfremdet genutzt oder veräussert (Art. 42 Abs. 1 BZG), so sind die Kantonsbeiträge in Analogie der Handhabung des Bundes zurückzuerstatten.
 2
@@ -986,8 +925,7 @@ angeordnet, so sind keine Kantonsbeiträge zurückzuerstatten. An Landerwerbskos
 Land gewinnbringend veräussert wird.
 
 3.5 Material
-Art. 65
-Einsatzmaterial und persönliche Ausrüstung
+Art. 65 Einsatzmaterial und persönliche Ausrüstung
 1
 Die Gemeinden beschaffen das Einsatzmaterial und die persönliche Ausrüstung der Schutzdienstleistenden.
 2
@@ -1003,16 +941,14 @@ Sie beschafft das für die kantonalen Formationen benötigte Material.
 
 Die Finanzierung von Materialbeschaffungen über den Ersatzbeitragsfonds
 richtet sich nach Artikel 75 Absatz 5.
-Art. 66
-Weiteres Zivilschutzmaterial
+Art. 66 Weiteres Zivilschutzmaterial
 1
 Das den Gemeinden vom Kanton übergebene Material geht in deren
 Eigentum über. Sie sind für den Unterhalt und die Entsorgung dieses Materials
 verantwortlich. Dabei werden sie durch den Kanton unterstützt.
 
 3.6 Kulturgüterschutz
-Art. 67
-Aufgaben der Gemeinden
+Art. 67 Aufgaben der Gemeinden
 1
 Die Gemeinden sind die Hauptträgerinnen des Kulturgüterschutzes.
 2
@@ -1024,33 +960,28 @@ Kanton oder einer anderen Institution zugewiesen sind.
 
 20
 
-Art. 68
-Aufgaben der Sicherheitsdirektion *
+Art. 68 Aufgaben der Sicherheitsdirektion *
 1
 Die zuständige Stelle der Sicherheitsdirektion ist zuständig für die Steuerung
 und das Controlling im Bereich des Kulturgüterschutzes. *
-Art. 69
-Schutzmassnahmen
+Art. 69 Schutzmassnahmen
 1
 Eigentümerinnen und Eigentümer sowie Besitzerinnen und Besitzer unbeweglicher und beweglicher Kulturgüter sind verpflichtet, bauliche Massnahmen
 zu deren Schutz zu treffen oder zu dulden.
 
 4. Schutzbauten, Ersatzbeiträge
-Art. 70
-Aufgaben der Sicherheitsdirektion *
+Art. 70 Aufgaben der Sicherheitsdirektion *
 1
 Die zuständige Stelle der Sicherheitsdirektion vollzieht die Steuerung des
 Schutzraumbaus nach den Vorgaben des Bundes, ist zuständig für das Inkasso der Ersatzbeiträge und führt als Spezialfinanzierung den Ersatzbeitragsfonds gemäss Artikel 47 BZG. *
-Art. 71
-Aufgaben der Gemeinden
+Art. 71 Aufgaben der Gemeinden
 1
 Die Gemeinden führen die periodische Schutzraumkontrolle gemäss den Vorgaben von Bund und Kanton durch und reichen das Ergebnis bei der zuständigen Stelle der Sicherheitsdirektion gemäss deren Vorgaben ein. *
 2
 
 Sie erstellen die Zuweisungsplanung gemäss den Vorgaben von Bund und
 Kanton.
-Art. 72
-Baupflicht, Ersatzbeiträge
+Art. 72 Baupflicht, Ersatzbeiträge
 1
 Die Baupflicht für Schutzräume und die Höhe der Ersatzbeiträge richten sich
 nach den Bestimmungen des Bundes.
@@ -1075,14 +1006,12 @@ Schutzraumpflicht. Es sind keine Ersatzbeiträge geschuldet.
 
 521.1
 
-Art. 73
-Höhe der Ersatzbeiträge
+Art. 73 Höhe der Ersatzbeiträge
 1
 Für jeden nicht erstellten Schutzplatz ist ein Ersatzbeitrag zu leisten. Der Regierungsrat legt dessen Höhe im Rahmen der bundesrechtlichen Vorgaben
 durch Verordnung fest. Er kann seine Befugnisse an die Sicherheitsdirektion
 übertragen. *
-Art. 74
-Fälligkeit der Ersatzbeiträge
+Art. 74 Fälligkeit der Ersatzbeiträge
 1
 Die Ersatzbeiträge sind nach erfolgter Schnurgerüstabnahme gemäss den
 Vorschriften der Baugesetzgebung zu entrichten.
@@ -1090,8 +1019,7 @@ Vorschriften der Baugesetzgebung zu entrichten.
 
 Die Gemeinden melden der zuständigen Stelle der Sicherheitsdirektion den
 Vollzug der Schnurgerüstabnahme. *
-Art. 75
-Ersatzbeitragsfonds, Verwendung der Ersatzbeiträge
+Art. 75 Ersatzbeitragsfonds, Verwendung der Ersatzbeiträge
 1
 Sämtliche Ersatzbeiträge fliessen in den Ersatzbeitragsfonds des Kantons.
 2
@@ -1111,8 +1039,7 @@ werden.
 Für die Beschaffung von Material des Zivilschutzes, das den Empfehlungen
 des Kantons entspricht, können Beiträge aus dem Ersatzbeitragsfonds bewilligt
 werden.
-Art. 76
-Gemeinsame Schutzräume
+Art. 76 Gemeinsame Schutzräume
 1
 Die zuständige Stelle der Sicherheitsdirektion kann anordnen, dass die für
 einzelne Gebäude zu erstellenden Schutzplätze bei Neubauten zu gemeinsamen Schutzräumen zusammengelegt werden. *
@@ -1128,8 +1055,7 @@ Fall, werden die Sicherheitsleistungen als Ersatzbeiträge einvernahmt.
 
 22
 
-Art. 77
-Aufhebung von Schutzräumen
+Art. 77 Aufhebung von Schutzräumen
 1
 Werden öffentliche Schutzräume nach Artikel 49 Absatz 2 BZG aufgehoben,
 so sind die Kantonsbeiträge zurückzuerstatten.
@@ -1139,22 +1065,19 @@ Werden übrige Schutzräume nach Artikel 49 Absatz 1 BZG aufgehoben, so
 sind keine Kantonsbeiträge zurückzuerstatten.
 
 5 Schutzanlagen
-Art. 78
-Schutzanlagen
+Art. 78 Schutzanlagen
 1
 Die zuständige Stelle der Sicherheitsdirektion legt nach den Vorgaben des
 Bundes den Bedarf an Schutzanlagen fest. *
 2
 
-Sie sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung
-der kantonseigenen Schutzanlagen.
+Sie sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung der kantonseigenen Schutzanlagen.
 3
 
 Die Gemeinden sorgen nach den Vorgaben des Bundes für die Erstellung, die
 Ausrüstung, den Unterhalt und die Erneuerung der Führungsstandorte und
 Schutzanlagen.
-Art. 79
-Aufhebung von Schutzanlagen
+Art. 79 Aufhebung von Schutzanlagen
 1
 Werden Schutzanlagen nach Artikel 55 BZG aufgehoben, so sind die
 Kantonsbeiträge zurückzuerstatten. Wird die Aufhebung von Schutzanlagen
@@ -1162,9 +1085,7 @@ durch den Kanton angeordnet, so sind keine Kantonsbeiträge zurückzuerstatten.
 
 6 Finanzierung
 6.1 Bevölkerungsschutz
-Art. 80
-
-Delegation von Ausgabenbefugnissen
+Art. 80 Delegation von Ausgabenbefugnissen
 1. Fälle von zeitlicher Dringlichkeit
 1
 Die Ausgabenbefugnisse des Volkes und des Grossen Rates für zeitlich dringend auszuführende Massnahmen bei Katastrophen, in Notlagen und bei
@@ -1181,7 +1102,7 @@ ersten Schadensbehebung dienen und keinen Aufschub bis zur Beschlussfassung durc
 
 3
 
-Die Finanzkommission des Grossen Rates ist umgehend über den Ausgabenbeschluss zu orientieren.
+Die Finanzkommission des Grossen Rates ist vorgängig zu geplanten Ausgabenbeschlüssen zu konsultieren. *
 4
 
 Der Regierungsrat kann seine Ausgabenbefugnisse übertragen.
@@ -1190,16 +1111,14 @@ Der Regierungsrat kann seine Ausgabenbefugnisse übertragen.
 
 Die Absätze 1 und 2 gelten sinngemäss auch für die Gemeinden, falls diese
 keine eigenen Regelungen getroffen haben.
-Art. 81
-2. Entnahmen aus dem Ersatzbeitragsfonds des Kantons
+Art. 81 2. Entnahmen aus dem Ersatzbeitragsfonds des Kantons
 1
 Die Ausgabenbefugnisse des Volkes und des Grossen Rates für Entnahmen
 aus dem Ersatzbeitragsfonds des Kantons werden an den Regierungsrat übertragen. Der Regierungsrat kann seine Ausgabenbefugnisse übertragen.
 2
 
 Entnahmen, die die ordentliche Finanzkompetenz des Regierungsrates übersteigen, sind dem Grossen Rat zur Kenntnis zu bringen.
-Art. 82
-Kostenaufteilung
+Art. 82 Kostenaufteilung
 1
 Der Kanton trägt die Kosten für Organisation, Ausrüstung und Ausbildung des
 kantonalen Führungsorgans, der kantonalen Verwaltung und der Verwaltungskreisführungsorgane. Im Weiteren trägt er im Rahmen von Katastrophen, Notlagen und Grossereignissen seine eigenen Kosten.
@@ -1216,8 +1135,7 @@ Wird überörtliche Hilfe geleistet, hat die unterstützte Gemeinde die Hilfe le
 5
 
 Der Regierungsrat erlässt nähere Vorschriften zur Kostenaufteilung bei überörtlicher Hilfe durch Verordnung. Er kann diese Befugnisse der jeweilig zuständigen Direktion übertragen.
-Art. 83
-Finanzhilfe, Soforthilfe
+Art. 83 Finanzhilfe, Soforthilfe
 1
 Zur Finanzierung der den Gemeinden verbleibenden Einsatz- und Räumungskosten trifft der Regierungsrat eine versicherungstechnische Lösung. Er gründet zu diesem Zweck eine Stiftung «Einsatzkostenversicherung der Gemeinden», der im Rahmen ihres Stiftungsauftrags Verfügungskompetenz zukommt.
 2
@@ -1232,44 +1150,37 @@ Die Gemeinden sind zu Beitragsleistungen verpflichtet.
 
 Der Regierungsrat ernennt eine dreiköpfige Rekurskommission für Angelegenheiten der Einsatzkostenversicherung als Rekursinstanz, deren Entscheide
 kantonal letztinstanzlich sind. Für das Verfahren ist das Gesetz vom 23. Mai
-1989 über die Verwaltungsrechtspflege (VRPG)1) sinngemäss anwendbar.
+1989 über die Verwaltungsrechtspflege (VRPG)8) sinngemäss anwendbar.
 4
 
 Der Kanton trägt seine Einsatzkosten und kann Beiträge an die Räumung und
 Instandstellung leisten.
-Art. 84
-Rückforderungsrecht
+Art. 84 Rückforderungsrecht
 1
 Kanton und Gemeinden können die entstandenen Kosten für den Einsatz, die
-Räumung und die Instandstellung von der Verursacherin oder dem Verursacher
-einfordern, wenn die entsprechenden Haftungsvoraussetzungen erfüllt sind.
-Art. 85
-Sanitätsdienstliche Schutzanlagen
+Räumung und die Instandstellung von der Verursacherin oder dem Verursacher einfordern, wenn die entsprechenden Haftungsvoraussetzungen erfüllt
+sind.
+Art. 85 Sanitätsdienstliche Schutzanlagen
 1
 Der Kanton trägt die Kosten für Erstellung, Erneuerung und Ausrüstung sowie
 Unterhalt zur reduzierten Betriebsbereitschaft der sanitätsdienstlichen Schutzanlagen, soweit diese nicht vom Bund übernommen werden.
-Art. 86
-Versicherung und Entschädigung Verpflichteter
+Art. 86 Versicherung und Entschädigung Verpflichteter
 1
 Der Regierungsrat regelt Versicherung und Entschädigung der zu Dienstleistungen verpflichteten Personen durch Verordnung.
-Art. 87
-Ausbildungen und Übungen
+Art. 87 Ausbildungen und Übungen
 1
 Die Partnerorganisationen nach Artikel 5 stellen das Personal für die Teilnahme an vom Kanton organisierten Ausbildungen und Übungen zur Verfügung.
 Der Regierungsrat kann Einzelheiten dieser Ausbildungen und Übungen durch
 Verordnung regeln.
-Art. 88
-Wirtschaftliche Landesversorgung
+Art. 88 Wirtschaftliche Landesversorgung
 1
-Die Gemeinden tragen die Kosten für das zuständige Personal gemäss Artikel
-42 und für dessen Ausbildung.
+Die Gemeinden tragen die Kosten für das zuständige Personal gemäss Artikel 42 und für dessen Ausbildung.
 
 6.2 Zivilschutz
 Art. 89
 1
 Die Gemeinden tragen die Kosten für alle ihnen obliegenden Zivilschutzaufgaben.
-
-1)
+8)
 
 BSG 155.21
 
@@ -1282,29 +1193,24 @@ BSG 155.21
 Der Kanton trägt die Kosten für die in seiner Zuständigkeit liegenden Aufgaben.
 
 7 Vollzug und Rechtspflege
-Art. 90
-Ausführungsbestimmungen
+Art. 90 Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-Art. 91
-Rechtspflege
+Art. 91 Rechtspflege
 1
 Unter Vorbehalt spezialgesetzlicher Regelungen gelten für Verfügungen gestützt auf das BZG sowie auf dieses Gesetz die Vorschriften des VRPG.
 2
 
 Auf dem Gebiet der wirtschaftlichen Landesversorgung entscheidet die erste
 Beschwerdeinstanz kantonal letztinstanzlich. Die Rechtsmittelfrist beträgt vorbehältlich anderslautender Bundesvorschriften zehn Tage.
-Art. 92
-Haftung für Schäden der Erwerbsersatzordnung
+Art. 92 Haftung für Schäden der Erwerbsersatzordnung
 1
 Der aufbietende Kanton bzw. die aufbietenden Gemeinden haften für Schäden, die vom Bund gemäss Artikel 20a EOG geltend gemacht werden.
 2
 
-Hat der Kanton dem Bund gemäss Artikel 20a EOG Schadenersatz zu leisten,
-nimmt er vollumfänglich Rückgriff auf die betroffenen Gemeinden, soweit diese
-die Schutzdienstpflichtigen aufgeboten haben.
-Art. 93
-Schadenersatz und Rückgriff
+Hat der Kanton dem Bund gemäss Artikel 20a EOG Schadenersatz zu leisten, nimmt er vollumfänglich Rückgriff auf die betroffenen Gemeinden, soweit
+diese die Schutzdienstpflichtigen aufgeboten haben.
+Art. 93 Schadenersatz und Rückgriff
 1
 Die zuständige Stelle des Kantons bzw. der Gemeinde entscheidet über
 Schadenersatzansprüche und Rückgriffsforderungen betreffend Schäden, die
@@ -1314,11 +1220,11 @@ Entscheid kann nach Massgabe von Artikel 67 BZG angefochten werden.
 
 Für die Schadenersatz- und Rückgriffsansprüche aus nicht zivilschutzrechtlichen Schutzdienstleistungen ist die jeweilige Spezialgesetzgebung bzw. die
 Staatshaftungsregelung gemäss Artikel 100 ff. des Personalgesetzes vom 16.
-September 2004 (PG)1) und Artikel 84 des Gemeindegesetzes vom 16. März
-1998 (GG)2) anwendbar.
+September 2004 (PG)9) und Artikel 84 des Gemeindegesetzes vom 16. März
+1998 (GG)10) anwendbar.
 
-1)
-2)
+9)
+10)
 
 BSG 153.01
 BSG 170.11
@@ -1336,8 +1242,7 @@ zugefügte Schäden. Vorbehalten bleiben Ansprüche aus grob fahrlässiger oder
 vorsätzlicher Schadenszufügung.
 
 8 Übergangs- und Schlussbestimmungen
-Art. 94
-Bisherige Ersatzbeiträge
+Art. 94 Bisherige Ersatzbeiträge
 1
 Die vor Inkrafttreten der Änderung vom 17. Juni 2011 des BZG geäufneten
 Ersatzbeitragsfonds verbleiben bis zum 31. Dezember 2019 im Eigentum der
@@ -1352,29 +1257,23 @@ Wiederkehrende Ausgaben der Gemeinden dürfen nicht durch die Ersatzbeitragsfond
 4
 
 Der Ersatzbeitragsfonds des Kantons darf erst in Anspruch genommen werden, wenn die Mittel der Ersatzbeiträge der gesuchstellenden Gemeinden ausgeschöpft sind.
-Art. 95
-Übergangsregelung
+Art. 95 Übergangsregelung
 1
 Die Gemeinden passen ihre Strukturen gemäss Artikel 25 und 47 innerhalb
 von fünf Jahren seit dem Inkrafttreten dieses Gesetzes an dessen Vorgaben
 an.
-Art. 96
-Änderung eines Erlasses
+Art. 96 Änderung eines Erlasses
 1
 Das Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG) 1) wird wie folgt geändert:
-Art. 97
-
-Aufhebung von Erlassen
-
+und der Verwaltung (Organisationsgesetz, OrG)11) wird wie folgt geändert:
+Art. 97 Aufhebung von Erlassen
 1
 
 1.
 2.
-1)
+11)
 
-Kantonales Bevölkerungs- und Zivilschutzgesetz vom 24. Juni 2004
-(KBZG) (BSG 521.1),
+Kantonales Bevölkerungs- und Zivilschutzgesetz vom 24. Juni 2004 (KBZG) (BSG 521.1),
 Einführungsverordnung vom 23. November 2011 zum Bundesgesetz über
 den Bevölkerungsschutz und den Zivilschutz (EV BZG) (BSG 521.12).
 BSG 152.01
@@ -1383,8 +1282,7 @@ BSG 152.01
 
 521.1
 
-Art. 98
-Inkrafttreten
+Art. 98 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -1441,6 +1339,7 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+04.09.2023
 
 Inkrafttreten
 01.01.2015
@@ -1481,6 +1380,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.04.2024
 
 Element
 Erlass
@@ -1521,6 +1421,7 @@ Art. 74 Abs. 2
 Art. 75 Abs. 2
 Art. 76 Abs. 1
 Art. 78 Abs. 1
+Art. 80 Abs. 3
 
 Änderung
 Erstfassung
@@ -1554,6 +1455,7 @@ geändert
 Titel geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1601,6 +1503,7 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+24-011
 
 29
 
@@ -1646,6 +1549,7 @@ Art. 74 Abs. 2
 Art. 75 Abs. 2
 Art. 76 Abs. 1
 Art. 78 Abs. 1
+Art. 80 Abs. 3
 
 Beschluss
 19.03.2014
@@ -1686,6 +1590,7 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+04.09.2023
 
 Inkrafttreten
 01.01.2015
@@ -1726,6 +1631,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.04.2024
 
 Änderung
 Erstfassung
@@ -1759,6 +1665,7 @@ geändert
 Titel geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1806,3 +1713,4 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+24-011
