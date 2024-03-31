@@ -4,29 +4,29 @@ sr: "412.101.221.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/615"
 title: "Ordonnance du SEFRI du 14 août 2013 sur la formation professionnelle initiale d'ébéniste/menuisière/menuisier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-615-20180101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-615-20240401-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.221.95
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’ébéniste/menuisière/menuisier avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’ébéniste/menuisière/menuisier avec certificat fédéral de capacité (CFC)[^1]*
 
-du 14 août 2013 (Etat le 1<sup>er</sup> janvier 2018)
+du 14 août 2013 (État le 1<sup>er</sup> avril 2024)
 
-| 30513 | Ebéniste CFC/Menuisière/Menuisier CFC Schreinerin EFZ/Schreiner EFZ Falegname AFC |
+| 30513 | Ébéniste CFC/Menuisière/Menuisier CFC Schreinerin EFZ/Schreiner EFZ Falegname AFC |
 |---|---|
-| 30514 | Ebénisterie |
+| 30514 | Ébénisterie |
 | 30515 | Menuiserie |
 | 30516 | Charronnage |
 | 30517 | Fabrication de ski |
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:*[^5]*
+arrête:[^6]
 
 # Section 1 Objet, orientations et durée
 
@@ -45,12 +45,9 @@ Les ébénistes de niveau CFC et les menuisiers de niveau CFC maîtrisent notamm
 
 <sup>2</sup>
 
-Les ébénistes de niveau CFC choisissent l’orientation:
-
-- a. Ebénisterie.
-
 Les menuisiers de niveau CFC peuvent choisir entre les orientations suivantes:
 
+- a. Ébénisterie;
 - b. Menuiserie;
 - c. Charronnage;
 - d. Fabrication de ski.
@@ -118,7 +115,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -126,7 +123,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -142,7 +139,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 Les cours interentreprises comprennent les jours de cours ci-après, à raison de 8 heures de cours par jour:
 
-- a. pour les orientations Ebénisterie et Menuiserie: 44 à 48 jours;
+- a. pour les orientations Ébénisterie et Menuiserie: 44 à 48 jours;
 - b. pour l’orientation Charronnage: 48 à 52 jours;
 - c. pour l’orientation Fabrication de ski: 44 à 48 jours.
 
@@ -181,7 +178,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -260,7 +257,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -273,7 +270,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
   - 2. à titre exceptionnel, travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide au cas par cas d’entériner ou non la demande de l’entreprise formatrice. Cette possibilité n’est offerte que si le sujet d’examen est soumis à l’autorité de contrôle. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides.
 - c. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou un examen écrit et un examen oral. Si un examen oral est organisé, il dure 1 heure au maximum.
 - d. documents de production d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale.
-- e. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- e. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -359,7 +356,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
 
-- a. de trois à cinq représentants de l’association *«Verband Schweizerischer Schreinermeister und Möbelfabr**i**kanten» (VSSM)*;
+- a. de trois à cinq représentants de l’association *«Verband Schweizerischer Schreinermeister und Möbelfabrikanten» (VSSM)*;
 - b. deux à quatre représentants de la Fédération suisse romande des entreprises de menuiserie, ébénisterie et charpenterie (FRM);
 - c. un à deux représentants du corps des enseignants spécialisés;
 - d. un à deux représentants des cours interentreprises;
@@ -375,7 +372,7 @@ La Commission suisse pour le développement professionnel et la qualité (commis
 La commission est chargée des tâches suivantes:
 
 - a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 8 aux développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
-- a. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites à l’art. 4.
+- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites à l’art. 4.
 
 # Section 11 Dispositions finales
 
@@ -385,10 +382,10 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 20 décembre 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’ébéniste/de menuisière/menuisier[^9];
-- b. le programme d’enseignement professionnel du 20 décembre 2001 pour les ébénistes et les menuisières/menuisiers[^10].
-- c. le règlement du 11 juin 1981 concernant l’apprentissage et l’examen de fin d’apprentissage de charron[^11];
-- d. le programme d’enseignement professionnel du 28 mai 1979 pour les charrons[^12];
+- a. le règlement du 20 décembre 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’ébéniste/de menuisière/menuisier[^11];
+- b. le programme d’enseignement professionnel du 20 décembre 2001 pour les ébénistes et les menuisières/menuisiers[^12].
+- c. le règlement du 11 juin 1981 concernant l’apprentissage et l’examen de fin d’apprentissage de charron[^13];
+- d. le programme d’enseignement professionnel du 28 mai 1979 pour les charrons[^14];
 - e. le règlement du 4 février 1994 du Conseil de l’instruction publique du canton de Lucerne concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur de ski;
 - f. le programme d’enseignement professionnel du Conseil de l’instruction publique du canton de Lucerne du 4 février 1994 pour les constructeurs de ski.
 
@@ -419,12 +416,14 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 143 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 143 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 412.101.241
-[^9]: FF 2002 4354
-[^10]: FF 2002 4354
-[^11]: FF 1981 1114
-[^12]: FF 1981 1115
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 143 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 143 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: RS 412.101.241
+[^11]: FF 2002 4354
+[^12]: FF 2002 4354
+[^13]: FF 1981 1114
+[^14]: FF 1981 1115
