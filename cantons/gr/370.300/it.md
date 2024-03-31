@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.300"
 title: "Einführungsgesetz zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51141/it"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/242165/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9683"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Legge d'applicazione relativa alla procedura di
 conciliazione e di arbitrato secondo il diritto federale in
 materia di assicurazioni sociali (LAPCA)
-del 31 agosto 2006 (stato 1 gennaio 2011)
+del 31 agosto 2006 (stato 1 aprile 2024)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 31 e 56 della Costituzione cantonale2);
 visto il messaggio del Governo del 30 maggio 20063),
 decide:
@@ -62,9 +62,9 @@ Elezione
 1
 La Corte plenaria del Tribunale amministrativo elegge i membri dell'organo di conciliazione e designa tra questi il presidente del tribunale arbitrale e il suo supplente.
 2
-La durata della carica corrisponde a quella dei membri del Tribunale amministrati vo.
+La durata della carica corrisponde a quella dei membri del Tribunale amministrativo.
 3
-In caso di inabilità delle persone elette, il Tribunale amministrativo designa un sostituto per il resto della durata della carica o per il rispettivo caso.
+In caso di inabilità delle persone elette, il Tribunale amministrativo designa un so stituto per il resto della durata della carica o per il rispettivo caso.
 Art. 5
 2. Membri del tribunale arbitrale
 1
@@ -76,10 +76,10 @@ rappresentante nel tribunale arbitrale, questo viene designato dal presidente de
 Art. 6
 Ricusazione
 1
-La ricusazione si conforma alle disposizioni della legge sulla giustizia amministra tiva. *
+La ricusazione si conforma alle disposizioni della legge sulla giustizia amministrativa. *
 2
 Il presidente del Tribunale amministrativo giudica quale unica autorità cantonale le
-eccezioni di ricusa contestate1) .
+eccezioni di ricusa contestate4) .
 Art. 7
 Indennità
 1
@@ -89,14 +89,14 @@ degli avvocati.
 2
 I membri del tribunale arbitrale ricevono per le sedute e lo studio degli atti una diaria che non può essere inferiore rispettivamente superiore all'importo di 300 rispettivamente 500 franchi.
 3
-Il Tribunale amministrativo disciplina i dettagli in un'ordinanza 2) e adegua periodicamente la diaria al rincaro.
+Il Tribunale amministrativo disciplina i dettagli in un'ordinanza 5) e adegua periodicamente la diaria al rincaro.
 Art. 8
 Spese procedurali e assistenza giudiziaria gratuita
 1
 La procedura di conciliazione e la procedura di arbitrato sono soggette a spese.
 
-1)
-2)
+4)
+5)
 
 2
 
@@ -106,7 +106,7 @@ CSC 370.310
 370.300
 2
 
-Le spese, le ripetibili e l'assistenza giudiziaria gratuita si conformano alle disposizioni della legge sulla giustizia amministrativa 2).
+Le spese, le ripetibili e l'assistenza giudiziaria gratuita si conformano alle disposizioni della legge sulla giustizia amministrativa6).
 3
 Contro le decisioni dell'organo di conciliazione e del tribunale arbitrale concernente l'assistenza giudiziaria gratuita può essere presentato ricorso entro dieci giorni al
 Tribunale amministrativo.
@@ -127,6 +127,9 @@ petito.
 3
 La presentazione della richiesta di conciliazione determina la litispendenza della
 vertenza.
+4
+La comunicazione per via elettronica si conforma alle disposizioni della legge sulla
+giustizia amministrativa7). *
 Art. 10
 2. Azione riconvenzionale
 1
@@ -148,18 +151,21 @@ Tribunale arbitrale
 Il presidente del tribunale arbitrale fissa alla parte che si è rivolta per prima
 all'organo di conciliazione un termine di 30 giorni, che può essere prorogato una
 volta, per la presentazione dell'azione.
-2
-Qualora abbia giudicato un'autorità di conciliazione istituita per via contrattuale,
-l'azione deve essere presentata per iscritto al tribunale arbitrale entro 30 giorni dalla
-comunicazione del fallimento dell'udienza di conciliazione.
 
-2)
+6)
+7)
 
+CSC 370.100
 CSC 370.100
 
 3
 
 370.300
+2
+
+Qualora abbia giudicato un'autorità di conciliazione istituita per via contrattuale,
+l'azione deve essere presentata per iscritto al tribunale arbitrale entro 30 giorni dalla
+comunicazione del fallimento dell'udienza di conciliazione.
 Art. 13
 2. Procedura
 1
@@ -178,12 +184,12 @@ Alle liti pendenti al momento dell'entrata in vigore della presente legge si app
 Art. 16
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo8).
 2
-Il Governo stabilisce l'entrata in vigore 2).
+Il Governo stabilisce l'entrata in vigore9).
 
-1)
-2)
+8)
+9)
 
 4
 
@@ -196,21 +202,26 @@ Tabella modifiche - Secondo decisione
 Decisione
 31.08.2006
 16.06.2010
+16.06.2010
 
 Entrata in vigore
 01.01.2007
 01.01.2011
+01.04.2024
 
 Elemento
 atto normativo
 Art. 6 cpv. 1
+Art. 9 cpv. 4
 
 Cambiamento
 prima versione
 modifica
+introduzione
 
 Rimando AGS
 2010, 2553
+2024-006
 
 5
 
@@ -220,20 +231,25 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 6 cpv. 1
+Art. 9 cpv. 4
 
 6
 
 Decisione
 31.08.2006
 16.06.2010
+16.06.2010
 
 Entrata in vigore
 01.01.2007
 01.01.2011
+01.04.2024
 
 Cambiamento
 prima versione
 modifica
+introduzione
 
 Rimando AGS
 2010, 2553
+2024-006
