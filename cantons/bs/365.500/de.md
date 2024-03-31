@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.500"
 title: "Verordnung über den Tierschutz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.500/versions/4947/show_as_json"
+version: "2024-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.500/versions/6190/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2943"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Tierschutz[^1]
 
 (Tierschutzverordnung)
 
-Vom 7. Februar 2012 (Stand 1. Juli 2020)
+Vom 7. Februar 2012 (Stand 1. April 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Sie ist neben dem Kantonalen Veterinäramt zuständig für die Verfolgung von Widerhandlungen gegen die Tierschutzgesetzgebung.
 
-<sup>3</sup> Sie vollzieht die Vorschriften über die Ausbildung von Jagdhunden in Absprache mit dem Kantonalen Veterinäramt.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Einzelheiten der Zusammenarbeit zwischen der Kantonspolizei und dem Kantonalen Veterinäramt werden in einer Vereinbarung geregelt.
 
@@ -117,6 +117,7 @@ KB 11.02.2012
 |---|---|---|---|---|
 | 07.02.2012 | 12.02.2012 | Erlass | Erstfassung | KB 11.02.2012 |
 | 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
+| 12.03.2024 | 01.04.2024 | § 4 Abs. 3 | aufgehoben | KB 16.03.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -124,6 +125,7 @@ KB 11.02.2012
 |---|---|---|---|---|
 | Erlass | 07.02.2012 | 12.02.2012 | Erstfassung | KB 11.02.2012 |
 | Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 4 Abs. 3 | 12.03.2024 | 01.04.2024 | aufgehoben | KB 16.03.2024 |
 
 [^1]: Vom Eidg. Volkswirtschaftsdepartement formell zur Kenntnis genommen am 16. 11. 2012.
 [^2]: SR 455
