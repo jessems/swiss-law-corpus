@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "343.300"
 title: "Reglement über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte"
 lang: "de"
-version: "2014-04-04"
-source: "https://lex.vs.ch/api/fr/texts_of_law/343.300/versions/1520/show_as_json"
+version: "2024-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/343.300/versions/3383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19405"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte[^1]
 
-vom 31.10.2013 (Stand 04.04.2014)
+vom 31.10.2013 (Stand 01.04.2024)
 
 Die Lateinische Konferenz der in Straf- und Massnahmenvollzugsfragen zuständigen kantonalen Behörden
 
@@ -61,11 +61,13 @@ beschliesst:
 
 <sup>2</sup> Für gefangene Personen im vorzeitigen Straf- oder Massnahmenvollzug kann begleiteter Ausgang, unbegleiteter Ausgang oder Urlaub bewilligt werden. Die Gerichtsbehörde kann dazu aufgefordert werden, eine Stellungnahme abzugeben.
 
+<sup>3</sup> Bei Personen, die im vorzeitigen Straf- oder Massnahmenvollzug inhaftiert sind, ist die Verfahrensleitung für die Gewährung eines begleiteten Ausgang, eines unbegleitetes Ausgangs oder eines Urlaubs zuständig. Diese kann grundsätzlich über die Bewilligung entscheiden und sie von der Erfüllung von Bedingungen oder Auflagen abhängig machen. Sie kann die Vollzugskompetenz für die einzelnen Ausgänge, insbesondere für den Zeitpunkt, die Dauer sowie die Bedingungen und Auflagen, an die Einweisungsbehörde delegieren. \*
+
 ###### Art. 2 Grundsätze
 
 <sup>1</sup> Die Ausgangsbewilligung darf weder die Wirkungen der Verurteilung bei der Vorbeugung verhindern noch die öffentliche Sicherheit beeinträchtigen oder die Allgemeinheit gefährden, insbesondere in Fällen der Verwahrung.
 
-<sup>2</sup> Für gefangene Personen im vorzeitigen Straf- oder Massnahmenvollzug kann begleiteter Ausgang, unbegleiteter Ausgang oder Urlaub bewilligt werden. Die Gerichtsbehörde kann dazu aufgefordert werden, eine Stellungnahme abzugeben. .
+<sup>2</sup> … \*
 
 <sup>3</sup> Die gefangene Person, die sich in der Phase des Arbeitsexternats befindet, kann Urlaub nach der Skala in Artikel 11 Abs. 4 dieses Reglements erhalten.
 
@@ -450,12 +452,16 @@ CSW BO/Abl. 51/2013
 |---|---|---|---|---|
 | 31.10.2013 | 01.01.2014 | Erlass | Erstfassung | BO/Abl. 51/2013 |
 | 03.04.2014 | 04.04.2014 | Art. 9 Abs. 2 | geändert | BO/Abl. 21/2014 |
+| 21.03.2024 | 01.04.2024 | Art. 1 Abs. 3 | eingefügt | RO/AGS 2024-109 |
+| 21.03.2024 | 01.04.2024 | Art. 2 Abs. 2 | aufgehoben | RO/AGS 2024-109 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 31.10.2013 | 01.01.2014 | Erstfassung | BO/Abl. 51/2013 |
+| Art. 1 Abs. 3 | 21.03.2024 | 01.04.2024 | eingefügt | RO/AGS 2024-109 |
+| Art. 2 Abs. 2 | 21.03.2024 | 01.04.2024 | aufgehoben | RO/AGS 2024-109 |
 | Art. 9 Abs. 2 | 03.04.2014 | 04.04.2014 | geändert | BO/Abl. 21/2014 |
 
 [^1]: Angenommen vom Kanton Wallis am 20.11.2013. Inkrafttreten am 01.01.2014.
