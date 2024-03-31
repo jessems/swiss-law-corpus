@@ -4,8 +4,8 @@ sr: "412.101.221.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/817"
 title: "Verordnung des SBFI vom 6. Oktober 2009 über die berufliche Grundbildung Berufsfeld «Gebäudetechnikplanung» mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/817/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2009-817-20190101-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/817/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2009-817-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Berufsfeld «Gebäudetechnikplanung» <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 6. Oktober 2009 (Stand am 1. Januar 2019)
+vom 6. Oktober 2009 (Stand am 1. April 2024)
 
 | 64616 | Gebäudetechnikplanerin Heizung EFZ/ Gebäudetechnikplaner Heizung EFZ Projeteuse en technique du bâtiment chauffage CFC/ Projeteur en technique du bâtiment chauffage CFC Progettista nella tecnica della costruzione riscaldamento AFC |
 |---|---|
@@ -22,9 +22,9 @@ vom 6. Oktober 2009 (Stand am 1. Januar 2019)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:*[^4]*
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -107,7 +107,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7[^5]
+###### Art. 7[^6]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -115,7 +115,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -144,9 +144,9 @@ Die Bildung in beruflicher Praxis erfolgt:
 
 # 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-###### Art. 10[^6] Bildungsplan
+###### Art. 10[^8] Bildungsplan
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -162,13 +162,11 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
 ###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen und <br>Berufsbildner
-
-<sup>1</sup>
 
 Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
@@ -189,7 +187,7 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
   - 2. Einschlägiger Abschluss einer Fachhochschule mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet:
   - 3. Berufsbildnerinnen und Berufsbildner, die bei Inkrafttreten dieser Verordnung über keinen Abschluss der höheren Berufsbildung verfügen, können weiterhin ausbilden, wenn sie die Anforderungen nach Artikel 44 BBV erfüllen.
 
-###### Art. 13[^9] Höchstzahl der Lernenden
+###### Art. 13[^11] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -201,15 +199,15 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^10]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^12]
 
-###### Art. 14[^11] Lerndokumentation
+###### Art. 14[^13] Lerndokumentation
 
 <sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
 <sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-###### Art. 14a[^12] Bildungsbericht
+###### Art. 14a[^14] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -219,13 +217,13 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 15 Leistungsdokumentation in der Berufsfachschule[^13]
+###### Art. 15 Leistungsdokumentation in der Berufsfachschule[^15]
 
 In der schulischen Bildung und in der schulisch organisierten Grundbildung
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^14]
+###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^16]
 
 <sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach jedem überbetrieblichen Kurs.
 
@@ -255,17 +253,17 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-- a.[^15]
+- a.[^17]
   praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 21¾ Stunden; dafür gilt Folgendes:
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
   - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen,
   - 3. die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden;
-- b.[^16] …
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b.[^18] …
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^19] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-###### Art. 20[^18] Bestehen, Notenberechnung, Notengewichtung
+###### Art. 20[^20] Bestehen, Notenberechnung, Notengewichtung
 
 <sup>1</sup>
 
@@ -303,7 +301,7 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 
 <sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-###### Art. 22[^19] Qualifikationen ausserhalb eines geregelten Bildungsganges (Spezialfall)
+###### Art. 22[^21] Qualifikationen ausserhalb eines geregelten Bildungsganges (Spezialfall)
 
 <sup>1</sup> Hat eine kandidierende Person die erforderlichen Handlungskompetenzen ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
@@ -345,11 +343,11 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Gebäude
 
 - a. sieben bis acht Vertreterinnen oder Vertretern des Schweizerisch-Liechtensteinischen Gebäudetechnikverbandes (suissetec);
 - b. einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
-- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.[^20]
+- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.[^22]
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^21]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^23]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -358,7 +356,7 @@ Sie hat insbesondere folgende Aufgaben:
 - a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre, auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
 - b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
 - c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
-- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^22]
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^24]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -368,8 +366,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 30. September 1999[^23] über die Ausbildung und die Lehrabschlussprüfung der Haustechnikplanerin/des Haustechnikplaners für die Fachrichtungen Heizung (64611), Lüftung (64613), Sanitär (64614);
-- b. der Lehrplan vom 30. September 1999[^24] für den beruflichen Unterricht der der Haustechnikplanerin/des Haustechnikplaners für die Fachrichtungen Heizung (64611), Lüftung (64613), Sanitär (64614).
+- a. das Reglement vom 30. September 1999[^25] über die Ausbildung und die Lehrabschlussprüfung der Haustechnikplanerin/des Haustechnikplaners für die Fachrichtungen Heizung (64611), Lüftung (64613), Sanitär (64614);
+- b. der Lehrplan vom 30. September 1999[^26] für den beruflichen Unterricht der der Haustechnikplanerin/des Haustechnikplaners für die Fachrichtungen Heizung (64611), Lüftung (64613), Sanitär (64614).
 
 <sup>2</sup> Die Genehmigung des Reglements vom 22. August 2000 über die Einführungskurse für Haustechnikplanerin/Haustechnikplaner wird für die Fachrichtungen Heizung (64611), Lüftung (64613), Sanitär (64614) widerrufen.
 
@@ -379,7 +377,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Haustechnikplanerin/Haustechnikplaner bis zum 31. Dezember 2015 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 26a[^25] Übergangsbestimmungen zur Änderung vom 28. Mai 2018
+###### Art. 26a[^27] Übergangsbestimmungen zur Änderung vom 28. Mai 2018
 
 <sup>1</sup> Lernende, die ihre Bildung vor dem 1. Januar 2019 begonnen haben und die Lehrabschlussprüfung bis zum 31. Dezember 2024 wiederholen, können verlangen, nach bisherigem Recht beurteilt zu werden.
 
@@ -395,26 +393,28 @@ Es werden aufgehoben:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 89 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 89 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
-[^7]: Der Bildungsplan vom 28. Mai 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe von A–Z.
-[^8]: SR 412.101.241
-[^9]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
-[^10]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 89 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. II 89 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^9]: Der Bildungsplan vom 28. Mai 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z
+[^10]: SR 412.101.241
 [^11]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
-[^12]: Eingefügt durch Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
 [^13]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
-[^14]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^14]: Eingefügt durch Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
-[^16]: Aufgehoben durch Ziff. I der V des SBFI vom 28. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 2899).
-[^17]: SR 412.101.241
-[^18]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
-[^19]: Fassung gemäss Ziff. I der V vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^18]: Aufgehoben durch Ziff. I der V des SBFI vom 28. Mai 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 2899).
+[^19]: SR 412.101.241
 [^20]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
-[^21]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1].
+[^21]: Fassung gemäss Ziff. I der V vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
 [^22]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
-[^23]: BBl 1999 9249
-[^24]: BBl 1999 9249
-[^25]: Eingefügt durch Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^23]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1].
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
+[^25]: BBl 1999 9249
+[^26]: BBl 1999 9249
+[^27]: Eingefügt durch Ziff. I der V des SBFI vom 28. Mai 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2899).
