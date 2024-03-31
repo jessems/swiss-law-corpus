@@ -4,8 +4,8 @@ sr: "412.101.221.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/725"
 title: "Ordinanza della SEFRI del 15 settembre 2020 sulla formazione professionale di base Danzatrice / Danzatore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/725/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-725-20210101-it-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/725/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2020-725-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Danzatrice / Danzatore con attestato federale <br>di capacità (AFC)
 
-del 15 settembre 2020 (Stato 1° gennaio 2021)
+del 15 settembre 2020 (Stato 1° aprile 2024)
 
 | 90904 | Danzatrice AFC / Danzatore AFC Bühnentänzerin EFZ / Bühnentänzer EFZ |
 |---|---|
@@ -24,7 +24,7 @@ del 15 settembre 2020 (Stato 1° gennaio 2021)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -119,13 +119,13 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
   - 3. realizzare una rappresentazione per un musical,
   - 4. sviluppare un nuovo linguaggio espressivo nell’ambito della danza, del canto e della recitazione.
 
-<sup>2</sup> Lo sviluppo delle competenze operative nei campi di competenze operative a, b, c, d è obbligatorio per tutte le persone in formazione. Lo sviluppo delle competenze operative nei campi di competenze operative e–g è vincolante come segue a seconda dell’indirizzo professionale:
+<sup>2</sup>
 
-a. campo di competenze operative e: per l’indirizzo professionale «Danza classica»;
+Lo sviluppo delle competenze operative nei campi di competenze operative a, b, c, d è obbligatorio per tutte le persone in formazione. Lo sviluppo delle competenze operative nei campi di competenze operative e–g è vincolante come segue a seconda dell’indirizzo professionale:
 
-b. campo di competenze operative f: per l’indirizzo professionale «Danza contemporanea»;
-
-c. campo di competenze operative g: per l’indirizzo professionale «Musical».
+- a. campo di competenze operative e: per l’indirizzo professionale «Danza classica»;
+- b. campo di competenze operative f: per l’indirizzo professionale «Danza contemporanea»;
+- c. campo di competenze operative g: per l’indirizzo professionale «Musical».
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
@@ -137,7 +137,7 @@ c. campo di competenze operative g: per l’indirizzo professionale «Musical».
 
 <sup>3</sup> Tutti i luoghi di formazione trasmettono alle persone in formazione conoscenze in materia di sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^5] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -165,7 +165,7 @@ c. campo di competenze operative g: per l’indirizzo professionale «Musical».
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -173,7 +173,7 @@ c. campo di competenze operative g: per l’indirizzo professionale «Musical».
 
 ###### Art. 8 Insegnamento dell’educazione fisica
 
-<sup>1</sup> Gli obiettivi di apprendimento contenuti nel programma quadro d’insegnamento della SEFRI del 24 settembre 2014[^5] dell’educazione fisica durante la formazione professionale di base sono integrati nella formazione professionale pratica.
+<sup>1</sup> Gli obiettivi di apprendimento contenuti nel programma quadro d’insegnamento della SEFRI del 24 settembre 2014[^7] dell’educazione fisica durante la formazione professionale di base sono integrati nella formazione professionale pratica.
 
 <sup>2</sup> Nella formazione di base a impostazione aziendale l’insegnamento dell’educazione fisica comprende almeno 40 lezioni all’anno, nella formazione di base a impostazione scolastica almeno 80 lezioni all’anno.
 
@@ -181,7 +181,7 @@ c. campo di competenze operative g: per l’indirizzo professionale «Musical».
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -194,7 +194,8 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente;
 - c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione.
-- [tab] <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
+
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone <br>in formazione in azienda
 
@@ -301,7 +302,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Impiego di elementi scenici, allenamento del <br>corpo e della mente | 60 min. |  | 30 % |
 | 3 | Campo di competenze operative specifico dell’indirizzo professionale | 60 min. |  | 40 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -384,12 +385,12 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 - b. quattro rappresentanti dei docenti di materie professionali;
 - c. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.
 
-<sup>2</sup> Per la composizione della Commissione vale inoltre quanto segue:
+<sup>2</sup>
 
-a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+Per la composizione della Commissione vale inoltre quanto segue:
 
-b. le regioni linguistiche sono adeguatamente rappresentate;
-
+- a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+- b. le regioni linguistiche sono adeguatamente rappresentate;
 - c. gli indirizzi professionali sono rappresentati.
 
 <sup>3</sup> La Commissione si autocostituisce.
@@ -407,7 +408,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 1° dicembre 2008[^8] sulla formazione professionale di base Danzatrice/Danzatore con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 1° dicembre 2008[^10] sulla formazione professionale di base Danzatrice/Danzatore con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -419,13 +420,15 @@ L’ordinanza della SEFRI del 1° dicembre 2008[^8] sulla formazione professiona
 
 ###### Art. 26 Entrata in vigore
 
-## La presente ordinanza entra in vigore il 1° gennaio 2021.
+La presente ordinanza entra in vigore il 1° gennaio 2021.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: www.sefri.admin.ch > Formazione > Formazione professionale di base > Insegnamento dell’educazione fisica
-[^6]: Il piano del 15 set. 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^7]: RS 412.101.241
-[^8]: [RU 2009 373, 2012 443 1701, 2017 7331 n. I 72 II n. 72]
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^6]: RS 412.101.241
+[^7]: www.sefri.admin.ch > Formazione > Formazione professionale di base > Insegnamento dell’educazione fisica
+[^8]: Il piano del 15 set. 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: [RU 2009 373; 2012 443, 1701; 2017 7331 n. I 72, II n. 72]
