@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/3358/show_as_json"
+version: "2024-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/3402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe und die soziale Prävention
 
 (Sozialhilfe- und Präventionsgesetz, SPG)
 
-Vom 06.03.2001 (Stand 01.01.2024)
+Vom 06.03.2001 (Stand 01.04.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -235,7 +235,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Er ist auch zuständig für Unterbringung, Unterstützung und Betreuung von Flüchtlingen während des Aufenthalts in einer kantonalen Unterkunft. \*
 
-<sup>2</sup> Die Gemeinden sind in der Regel zuständig für Unterbringung, Unterstützung und Betreuung von vorläufig Aufgenommenen ohne Flüchtlingseigenschaft.
+<sup>2</sup> Die Gemeinden sind in der Regel zuständig für Unterbringung, Unterstützung und Betreuung von vorläufig Aufgenommenen ohne Flüchtlingseigenschaft und Schutzbedürftigen ohne Aufenthaltsbewilligung. \*
 
 <sup>3</sup> Vorbehalten bleibt das Recht auf freie Wohnsitzwahl gemäss den bundesrechtlichen Bestimmungen.
 
@@ -913,6 +913,7 @@ i.V. Meier
 | 27.06.2023 | 01.01.2024 | § 52 Abs. 1, lit. d) | geändert | 2023/10-05 |
 | 27.06.2023 | 01.01.2024 | § 60 | aufgehoben | 2023/10-05 |
 | 27.06.2023 | 01.01.2024 | § 60a | eingefügt | 2023/10-05 |
+| 07.11.2023 | 01.04.2024 | § 17a Abs. 2 | geändert | 2024/02-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -941,6 +942,7 @@ i.V. Meier
 | § 13c | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-10 |
 | § 17a | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
 | § 17a Abs. 1<sup>bis</sup> | 27.06.2023 | 01.01.2024 | eingefügt | 2023/10-05 |
+| § 17a Abs. 2 | 07.11.2023 | 01.04.2024 | geändert | 2024/02-01 |
 | § 18 | 05.05.2015 | 01.01.2016 | Titel geändert | 2015/6-02 |
 | § 18 Abs. 1 | 05.05.2015 | 01.01.2016 | geändert | 2015/6-02 |
 | § 18 Abs. 1<sup>bis</sup> | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
