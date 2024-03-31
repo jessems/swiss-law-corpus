@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.1"
 title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "de"
-version: "2017-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/2319/show_as_json"
+version: "2024-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/3307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Landwirtschaft und die Entwicklung des ländlichen Raumes
 
 (Landwirtschaftsgesetz, kLwG)
 
-vom 08.02.2007 (Stand 01.11.2017)
+vom 08.02.2007 (Stand 01.04.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -173,11 +173,15 @@ verordnet:
 
 # 3 Qualitäts- und Absatzförderung
 
+## 3.1 Im Allgemeinen \*
+
 ###### Art. 14 Grundsatz und Finanzierung
 
 <sup>1</sup> Der Kanton unterstützt Massnahmen zur Qualitätsverbesserung und Information sowie die Absatzförderung und Verwertung der Walliser Landwirtschaftsprodukte.
 
 <sup>2</sup> Diese Tätigkeiten werden namentlich durch staatlich erhobene Abgaben finanziert.
+
+## 3.2 Landwirtschaftliche Abgaben \*
 
 ###### Art. 15 Abgabepflicht
 
@@ -244,6 +248,96 @@ verordnet:
 ###### Art. 20 Eidgenössische Abgaben
 
 <sup>1</sup> Werden auf Bundesebene auf den gleichen Produkten Abgaben mit ähnlicher Zielsetzung erhoben, kann der Staatsrat die kantonalen Abgaben anpassen oder aufheben.
+
+## 3.3 Spezialfinanzierung für meteorologische oder phytosanitäre Risiken \*
+
+###### Art. 20a \* System und Zweck
+
+<sup>1</sup> Der Staatsrat kann nach Anhörung des Branchenverbands der beitragspflichtigen Branche die Zahlung von Beiträgen obligatorisch machen.
+
+<sup>2</sup> Diese Beiträge sollen in einen Fonds fliessen, der zu diesem Zweck im Sinne von Artikel 9 des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle (FHG) eingerichtet wurde und den Namen “Spezialfinanzierung für meteorologische oder phytosanitäre Risiken“ trägt. Dieser Fonds ist rechtlich an den Kanton gebunden und besitzt keine eigene Rechtspersönlichkeit. Er wird von der für die Landwirtschaft zuständigen Dienststelle (nachfolgend: die Dienststelle) autonom verwaltet und verfügt über eine eigene Buchhaltung.
+
+<sup>3</sup> Die Kosten für die Verwaltung des Fonds und die Verteilung der Beiträge werden über das ordentliche Budget des Staates finanziert.
+
+<sup>4</sup> Der Fonds dient ausschliesslich dem Zweck, den Fortbestand der Walliser Landwirtschaftskulturen bzw. der beitragspflichtigen Branchen bei Eintritt schwerwiegender meteorologischer oder phytosanitärer Ereignisse oder bei der Bewältigung bedeutender phytosanitärer Risiken wie folgt sicherzustellen:
+
+- a) schwerwiegende meteorologische oder phytosanitäre Ereignisse: durch gezielte finanzielle Unterstützung für Massnahmen zur Beteiligung an der Versicherungsdeckung oder für Hilfsmassnahmen im Schadensfall;
+- b) bedeutende phytosanitäre Risiken: durch gezielte finanzielle Unterstützung für Präventiv- oder Bekämpfungsmassnahmen.
+
+<sup>5</sup> Als schwerwiegende meteorologische Ereignisse gelten alle bedeutenden meteorologischen Ereignisse, die sehr grossen Schaden verursachen und dabei eine Produktionsbranche oder eine Kulturart in ihrer Gesamtheit auf kantonaler Ebene oder in einem klar definierten Perimeter gefährden.
+
+<sup>6</sup> Als schwerwiegende phytosanitäre Ereignisse gelten die Vermehrung von Schadorganismen, die sehr grossen Schaden verursachen und dabei eine Produktionsbranche oder eine Kulturart in ihrer Gesamtheit auf kantonaler Ebene oder in einem klar definierten Perimeter gefährden.
+
+<sup>7</sup> Als bedeutende phytosanitäre Risiken gelten Schadorganismen, insbesondere neu auftretende, die sehr grossen wirtschaftlichen Schaden verursachen können, wenn sie sich rasch über das gesamte beitragspflichtige Produktionsgebiet verbreiten oder wenn ihre Auswirkungen signifikant zunehmen.
+
+<sup>8</sup> Der Staatsrat erlässt ein Reglement zur Ausführung der vorliegenden Gesetzesbestimmungen. Dieses legt namentlich die Einzelheiten der Modalitäten fest:
+
+- a) für die Struktur und die Verwaltung des Fonds;
+- b) für die Erhebung der Beiträge;
+- c) für die Verteilung der Beiträge an die Begünstigten.
+
+###### Art. 20b \* Beitragspflicht
+
+<sup>1</sup> Beitragspflichtig können durch ausdrückliche Bezeichnung im Reglement des Staatsrates folgende Personen sein:
+
+- a) die gemeldeten Bewirtschafter;
+- b) die Verarbeiter oder Vermarkter von landwirtschaftlichen Erzeugnissen.
+
+<sup>2</sup> Als gemeldete Bewirtschafter gelten Personen, die eines der nachfolgenden Kriterien erfüllen:
+
+- a) Empfänger von Direktzahlungen in der beitragspflichtigen Branche;
+- b) Bewirtschafter, deren Anbaufläche in der beitragspflichtigen Branche mindestens eine Standardarbeitskraft (SAK) erfordert und die sich vor dem 1. Januar des Produktionsjahres mittels des von der Dienststelle zur Verfügung gestellten offiziellen Formulars für Beiträge angemeldet haben.
+
+<sup>3</sup> Das Reglement des Staatsrates kann nach Anhörung des beitragspflichtigen Branchenverbands unterschiedliche Beiträge vorsehen, die von den inhärenten Risiken der jeweiligen Kulturart abhängen. Gegebenenfalls werden die für eine bestimmte Kulturart gesammelten Beträge in erster Linie für den Ausgleich von schwerwiegenden Ereignissen oder bedeutenden Risiken, die diese betreffen, verwendet.
+
+<sup>4</sup> Wer seine eigene Produktion vermarktet oder verarbeitet, muss die Beiträge für Produktion und für Vermarktung entrichten. Gleiches gilt für denjenigen, der seine Ernte einem ausserhalb des Kantons ansässigen Käufer liefert.
+
+<sup>5</sup> Massgebend ist der Bewirtschaftungszustand der Parzellen am 1. Januar des Produktionsjahres.
+
+###### Art. 20c \* Höhe der Beiträge
+
+<sup>1</sup> Der Staatsrat setzt nach Anhörung des beitragspflichtigen Branchenverbands die Höhe der Beiträge fest.
+
+<sup>2</sup> Die Höhe der Beiträge wird im Reglement des Staatsrates festgelegt und beträgt höchstens:
+
+- a) 5 Rappen pro Quadratmeter Anbaufläche;
+- b) 5 Rappen pro Kilo eingekellerter Weinernte, 1 Rappen pro Kilo vermarkteten oder verarbeiteten Obsts und Gemüses, bzw. 5 Rappen pro Kilo anderer vermarkteter oder verarbeiteter landwirtschaftlicher Erzeugnisse.
+
+<sup>3</sup> Die öffentliche Hand und private Dritte können freiwillig zur Äufnung des Fonds beitragen.
+
+<sup>4</sup> Der Staat Wallis stattet den Fonds mit einer Anfangskapitaleinlage von 1 Million Franken aus, die der Spezialfinanzierung im Sinne von Artikel 9 FHG bezüglich des Kantonsanteils an der leistungsabhängigen Schwerverkehrsabgabe LSVA der Dienststelle entnommen wird.
+
+###### Art. 20d \* Erhebung
+
+<sup>1</sup> Die Beiträge werden nach dem gleichen Verfahren erhoben wie die landwirtschaftlichen Abgaben, unter Vorbehalt der besonderen Bestimmungen des vorliegenden Gesetzestitels und seines Ausführungsreglements.
+
+<sup>2</sup> Die Auskunftspflicht ist identisch mit jener für landwirtschaftliche Abgaben.
+
+###### Art. 20e \* Zuweisung und Verwendung
+
+<sup>1</sup> Die Beiträge werden vollumfänglich in den Fonds eingezahlt. Sie werden nicht verzinst.
+
+<sup>2</sup> Sie werden ausschliesslich dem in Artikel 20a definierten Zweck zugewiesen und pro beitragspflichtige Branche oder Kulturart gemäss den Vorschriften des Reglements des Staatsrates verwendet.
+
+<sup>3</sup> Die Beträge der ausbezahlten Beiträge werden systematisch der Steuerverwaltung gemeldet.
+
+<sup>4</sup> Das Departement übt die Oberaufsicht über den Fonds in Bezug auf alle Elemente aus, die in diesen Gesetzesbestimmungen festgelegt sind, sowie in Bezug auf die Vorschriften, die im Reglement des Staatsrates genannt werden.
+
+###### Art. 20f \* Nachfinanzierung des Fonds
+
+<sup>1</sup> Sollte der Fonds bei einem in Artikel 20a aufgeführten Ereignis oder Risiko nicht ausreichen, kann der Kanton auf die künftig zu erwartenden Beiträge der beitragspflichtigen Branche oder Kulturart einen angemessenen Vorschuss gewähren.
+
+<sup>2</sup> Die Summe der noch nicht zurückgezahlten Vorschüsse darf in keinem Fall die Beiträge übersteigen, die für die beitragspflichtige Branche oder Kulturart in den 5 Jahren nach dem Antrag mit hoher Wahrscheinlichkeit erhoben werden.
+
+<sup>3</sup> Die Vorschüsse werden vorrangig in dem Masse zurückgezahlt, wie Mittel in den Fonds für die beitragspflichtige Branche oder Kulturart fliessen.
+
+<sup>4</sup> Die vom Kanton gewährten Vorschüsse sind zinsfrei.
+
+###### Art. 20g \* Koordination
+
+<sup>1</sup> Sollten auf nationaler Ebene Beiträge mit ähnlichen Zwecken auf dieselben Produkte erhoben werden, kann der Staatsrat die von ihm genehmigten Beiträge kürzen oder aufheben und sein Reglement entsprechend anpassen.
+
+<sup>2</sup> Der Staatsrat kann die Beiträge, die nach Eintritt eines schwerwiegenden meteorologischen oder phytosanitären Ereignisses oder nach Bewältigung eines bedeutenden phytosanitären Risikos ausbezahlt werden, insofern kürzen oder aufheben, als diese sonst zu einer Überentschädigung führen würden.
 
 # 4 Reb- und Weinbau
 
@@ -1045,14 +1139,34 @@ CSW BO/Abl. 10/2007, 26/2007
 | 08.06.2017 | 01.11.2017 | Art. 85 Abs. 1 | geändert | BO/Abl. 26/2017, 43/2017 |
 | 08.06.2017 | 01.11.2017 | Art. 94 | aufgehoben | BO/Abl. 26/2017, 43/2017 |
 | 08.06.2017 | 01.11.2017 | Art. 105a | eingefügt | BO/Abl. 26/2017, 43/2017 |
+| 16.11.2023 | 01.04.2024 | Titel 3.1 | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Titel 3.2 | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Titel 3.3 | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20a | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20b | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20c | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20d | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20e | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20f | eingefügt | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20g | eingefügt | RO/AGS 2024-048 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 08.02.2007 | 01.07.2007 | Erstfassung | BO/Abl. 10/2007, 26/2007 |
+| Titel 3.1 | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
+| Titel 3.2 | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
 | Art. 15 Abs. 5 | 08.06.2017 | 01.11.2017 | geändert | BO/Abl. 26/2017, 43/2017 |
 | Art. 16 Abs. 3 | 08.06.2017 | 01.11.2017 | geändert | BO/Abl. 26/2017, 43/2017 |
+| Titel 3.3 | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
+| Art. 20a | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
+| Art. 20b | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
+| Art. 20c | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
+| Art. 20d | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
+| Art. 20e | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
+| Art. 20f | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
+| Art. 20g | 16.11.2023 | 01.04.2024 | eingefügt | RO/AGS 2024-048 |
 | Art. 25 Abs. 2 | 08.06.2017 | 01.11.2017 | geändert | BO/Abl. 26/2017, 43/2017 |
 | Art. 31 Abs. 4 | 12.05.2016 | 01.06.2016 | geändert | BO/Abl. 24/2016 |
 | Art. 45 | 08.06.2017 | 01.11.2017 | Titel geändert | BO/Abl. 26/2017, 43/2017 |

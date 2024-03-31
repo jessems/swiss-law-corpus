@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.1"
 title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "fr"
-version: "2017-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/2319/show_as_json"
+version: "2024-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/3307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'agriculture et le développement rural
 
 (Loi sur l'agriculture, LcAgr)
 
-du 08.02.2007 (état 01.11.2017)
+du 08.02.2007 (état 01.04.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -173,11 +173,15 @@ ordonne:
 
 # 3 Promotion de la qualité et des ventes
 
+## 3.1 En général \*
+
 ###### Art. 14 Principe et financement
 
 <sup>1</sup> Le canton encourage les mesures visant à l'amélioration de la qualité des produits et les activités d'information, de promotion et de mise en valeur portant sur les produits de l'agriculture valaisanne.
 
 <sup>2</sup> Ces activités sont financées notamment par des redevances perçues par l'Etat.
+
+## 3.2 Redevances agricoles \*
 
 ###### Art. 15 Assujettissement
 
@@ -244,6 +248,96 @@ ordonne:
 ###### Art. 20 Redevances fédérales
 
 <sup>1</sup> Lorsque des redevances poursuivant des buts similaires sont prélevées sur les mêmes produits au niveau national, le Conseil d'Etat peut adapter ou supprimer les redevances cantonales.
+
+## 3.3 Financement spécial pour risques météorologiques ou phytosanitaires \*
+
+###### Art. 20a \* Système et but
+
+<sup>1</sup> Le Conseil d'Etat peut rendre obligatoire le paiement de contributions après avoir entendu l'interprofession de la branche contributrice.
+
+<sup>2</sup> Les contributions sont destinées à alimenter les actifs d’un fonds créé à cet effet au sens de l'article 9 de la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF) et nommé "Financement spécial pour risques météorologiques ou phytosanitaires". Ce fonds est juridiquement dépendant du canton et sans personnalité juridique. Il est géré par le service en charge de l'agriculture (ci-après: le Service) de manière autonome et doté d'une comptabilité propre.
+
+<sup>3</sup> Les frais de gestion du fonds et de mise en œuvre de la distribution des aides sont financés par le budget ordinaire de l'Etat.
+
+<sup>4</sup> Le but exclusif de ce fonds est d'assurer la pérennité des cultures agricoles valaisannes, respectivement des branches contributrices, lors de la survenance d'aléas météorologiques ou phytosanitaires graves ou pour la gestion de risques phytosanitaires majeurs comme suit:
+
+- a) aléas météorologiques ou phytosanitaires graves: par un soutien financier ciblé pour des mesures de participation à des couvertures d’assurance ou d’aide en cas de dommages;
+- b) risques phytosanitaires majeurs: par un soutien financier ciblé pour des mesures de prévention ou de lutte.
+
+<sup>5</sup> Sont considérés comme aléas météorologiques graves, tous les événements météorologiques majeurs qui causent des dégâts très importants mettant en péril une branche de production ou une espèce cultivée dans son ensemble sur le plan cantonal ou sur un périmètre clairement identifié.
+
+<sup>6</sup> Sont considérés comme aléas phytosanitaires graves, la prolifération d'organismes nuisibles qui causent des dégâts très importants mettant en péril une branche de production ou une espèce cultivée dans son ensemble sur le plan cantonal ou sur un périmètre clairement identifié.
+
+<sup>7</sup> Sont considérés comme risques phytosanitaires majeurs, les organismes nuisibles, en particulier émergents, qui peuvent provoquer des dommages économiques très importants s’ils se disséminent rapidement sur l’ensemble de la zone de production contributrice ou si leurs incidences augmentent significativement.
+
+<sup>8</sup> Le Conseil d'Etat édicte un règlement d'exécution des présentes dispositions légales. Celui-ci fixe notamment le détail des modalités:
+
+- a) de structure et de gestion du fonds;
+- b) de perception des contributions;
+- c) de distribution des aides aux bénéficiaires.
+
+###### Art. 20b \* Assujettissement
+
+<sup>1</sup> Peuvent être assujetties aux contributions, par désignation expresse dans le règlement du Conseil d'Etat, les personnes suivantes:
+
+- a) les exploitants déclarés;
+- b) les transformateurs ou commercialisateurs de produits agricoles.
+
+<sup>2</sup> On entend par exploitants déclarés les personnes qui répondent à l'un des critères suivants:
+
+- a) les bénéficiaires de paiements directs dans la branche contributrice;
+- b) les exploitants dont la surface cultivée dans la branche contributrice requiert au moins une unité de main-d'oeuvre standard (UMOS) et qui se sont annoncés avant le 1<sup>er</sup> janvier de l'année de production au moyen du formulaire officiel pour les contributions mis à disposition par le Service.
+
+<sup>3</sup> Le règlement du Conseil d'Etat peut prévoir, l'interprofession contributrice entendue, des contributions distinctes en fonction des risques inhérents propres à chaque espèce cultivée. Cas échéant, les sommes récoltées pour une espèce cultivée particulière sont principalement réservées à compenser les aléas graves ou les risques majeurs touchant celle-ci.
+
+<sup>4</sup> Celui qui commercialise ou transforme sa propre production doit acquitter les contributions relatives à la production et au commerce. Il en va de même de celui qui livre la récolte à un acquéreur établi hors canton.
+
+<sup>5</sup> L'état d'exploitation des parcelles au 1<sup>er</sup> janvier de l'année de production fait foi.
+
+###### Art. 20c \* Montants
+
+<sup>1</sup> Le Conseil d'Etat fixe le montant des contributions après avoir entendu l'interprofession contributrice.
+
+<sup>2</sup> Le montant des contributions est transcrit dans le règlement du Conseil d'Etat et s'élève au maximum à:
+
+- a) 5 centimes par mètre carré de surface cultivée;
+- b) 5 centimes par kilo de vendange encavée, 1 centime par kilo de fruits et légumes commercialisés ou transformés, respectivement 5 centimes par kilo d'autres produits agricoles commercialisés ou transformés.
+
+<sup>3</sup> Les collectivités publiques et des tiers privés peuvent contribuer volontairement à l'alimentation des actifs du fonds.
+
+<sup>4</sup> L'Etat du Valais dote le fonds d'un apport en capital initial de 1 million de francs prélevés sur le financement spécial, au sens de l'article 9 LGCAF, relatif à la part cantonale de la redevance sur le trafic des poids lourds liée aux prestations RPLP du Service.
+
+###### Art. 20d \* Perception
+
+<sup>1</sup> Les contributions sont perçues selon la même procédure que les redevances agricoles, sous réserve des dispositions spécifiques du présent titre de loi et de son règlement d'exécution.
+
+<sup>2</sup> L'obligation de renseigner est identique à celle instaurée pour les redevances agricoles.
+
+###### Art. 20e \* Attribution et affectation
+
+<sup>1</sup> Les contributions sont entièrement versées dans le fonds. Elles ne portent pas intérêt.
+
+<sup>2</sup> Elles sont affectées exclusivement au but défini à l'article 20a et sont utilisées, par branche ou espèce cultivée contributrices, conformément aux prescriptions du règlement du Conseil d'Etat.
+
+<sup>3</sup> Les montants des aides versées sont systématiquement communiqués à l'administration fiscale.
+
+<sup>4</sup> Le Département exerce la haute-surveillance du fonds sur tous les éléments arrêtés par les présentes dispositions légales, ainsi que sur les prescriptions mentionnées dans le règlement du Conseil d'Etat.
+
+###### Art. 20f \* Post-financement du fonds
+
+<sup>1</sup> En cas d'insuffisance du fonds lors d'un aléa ou d'un risque énoncé à l'article 20a, le canton peut accorder une avance raisonnable sur les futures contributions escomptées de la branche ou de l'espèce cultivée contributrice.
+
+<sup>2</sup> Le cumul des avances non encore remboursées ne peut en aucun cas dépasser les contributions qui seront perçues pour la branche ou l'espèce cultivée contributrice, de manière hautement prévisible, pendant les 5 années suivant la requête.
+
+<sup>3</sup> Les avances sont remboursées de manière prioritaire, au fur et à mesure où des actifs alimentent le fonds pour la branche ou l'espèce cultivée contributrice.
+
+<sup>4</sup> Les avances consenties par le canton ne portent pas intérêt.
+
+###### Art. 20g \* Coordination
+
+<sup>1</sup> Lorsque des contributions poursuivant des buts similaires sont prélevées sur les mêmes produits au niveau national, le Conseil d'Etat peut réduire ou supprimer les contributions qu'il a entérinées et adapter son règlement en conséquence.
+
+<sup>2</sup> Le Conseil d'Etat peut réduire ou supprimer les aides versées suite à la survenance d'un aléa météorologique ou phytosanitaire grave ou suite à la gestion d'un risque phytosanitaire majeur dans la mesure où celles-ci conduiraient, à défaut, à une surindemnisation.
 
 # 4 Viti-viniculture
 
@@ -1045,14 +1139,34 @@ RCV BO/Abl. 10/2007, 26/2007
 | 08.06.2017 | 01.11.2017 | Art. 85 al. 1 | modifié | BO/Abl. 26/2017, 43/2017 |
 | 08.06.2017 | 01.11.2017 | Art. 94 | abrogé | BO/Abl. 26/2017, 43/2017 |
 | 08.06.2017 | 01.11.2017 | Art. 105a | introduit | BO/Abl. 26/2017, 43/2017 |
+| 16.11.2023 | 01.04.2024 | Titre 3.1 | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Titre 3.2 | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Titre 3.3 | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20a | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20b | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20c | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20d | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20e | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20f | introduit | RO/AGS 2024-048 |
+| 16.11.2023 | 01.04.2024 | Art. 20g | introduit | RO/AGS 2024-048 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 08.02.2007 | 01.07.2007 | première version | BO/Abl. 10/2007, 26/2007 |
+| Titre 3.1 | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
+| Titre 3.2 | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
 | Art. 15 al. 5 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
 | Art. 16 al. 3 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
+| Titre 3.3 | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
+| Art. 20a | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
+| Art. 20b | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
+| Art. 20c | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
+| Art. 20d | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
+| Art. 20e | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
+| Art. 20f | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
+| Art. 20g | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
 | Art. 25 al. 2 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
 | Art. 31 al. 4 | 12.05.2016 | 01.06.2016 | modifié | BO/Abl. 24/2016 |
 | Art. 45 | 08.06.2017 | 01.11.2017 | titre modifié | BO/Abl. 26/2017, 43/2017 |
