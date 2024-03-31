@@ -4,8 +4,8 @@ sr: "901.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/136"
 title: "Loi fédérale du 6 octobre 2006 sur la politique régionale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-136-20130101-fr-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-136-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale<br>sur la politique régionale
 
-du 6 octobre 2006 (Etat le 1<sup>er</sup> janvier 2013)
+du 6 octobre 2006 (État le 1<sup>er</sup> avril 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -89,11 +89,11 @@ Des aides financières peuvent être octroyées pour la participation suisse aux
 
 <sup>4</sup> L’encouragement de la coopération transfrontalière tient compte de la politique de coopération territoriale européenne et nationale, de leur mise en œuvre et de leur calendrier.
 
-###### Art. 7 Prêts destinés aux projets d’infrastructure
+###### Art. 7 Prêts et contributions à fonds perdu destinés aux projets d’infrastructure[^3]
 
 <sup>1</sup>
 
-La Confédération peut octroyer des prêts à taux d’intérêt favorable ou sans intérêts pour financer des projets d’infrastructure, pour autant que ces projets remplissent l’une des conditions suivantes:
+La Confédération peut octroyer des prêts à taux d’intérêt favorable ou sans intérêts pour financer des projets d’infrastructure ainsi que des contributions à fonds perdu pour financer des petits projets d’infrastructure, pour autant que ces projets remplissent l’une des conditions suivantes:[^4]
 
 - a. ils sont en relation directe avec la réalisation et la poursuite de projets au sens de l’art. 4;
 - b. ils font partie d’un système de valeur ajoutée qu’ils contribuent à renforcer;
@@ -101,11 +101,13 @@ La Confédération peut octroyer des prêts à taux d’intérêt favorable ou s
 
 <sup>2</sup>
 
-Les prêts ne peuvent être accordés qu’à des projets d’infrastructure:
+Les prêts et les contributions à fonds perdu au sens de l’al. 1 ne peuvent être accordés qu’à des projets d’infrastructure:[^5]
 
 - a. qui bénéficient en majeure partie à des régions qui présentent essentiellement les problèmes et les possibilités de développement spécifiques aux régions de montagne et au milieu rural en général;
 - b. au financement desquels le canton participe au moins de manière équivalente;
 - c. que la Confédération ne soutient pas déjà d’une autre manière.
+
+<sup>3</sup> Le Conseil fédéral fixe les critères d’octroi et le montant maximal des contributions à fonds perdu en tenant compte du renchérissement.[^6]
 
 ###### Art. 8 Intérêts, remboursement des prêts et pertes
 
@@ -117,27 +119,27 @@ Les prêts ne peuvent être accordés qu’à des projets d’infrastructure:
 
 ###### Art. 9 Conditions
 
-<sup>1</sup> Les bénéficiaires des aides financières prévues aux art. 4 à 6 et des prêts prévus à l’art. 7 participent à leur projet par des fonds propres.
+<sup>1</sup> Les bénéficiaires des aides financières prévues aux art. 4 à 7 participent à leur projet par des fonds propres appropriés.[^7]
 
 <sup>2</sup> Ils prennent les mesures appropriées pour surveiller la réalisation et évaluer des projets soutenus.
 
 <sup>3</sup> Ils tiennent compte, dans la mesure du possible, des politiques sectorielles de la Confédération en matière de territoire et de l’aménagement du territoire.
 
-<sup>4</sup> Dans des cas particuliers, les aides financières et les prêts peuvent être assujettis à d’autres conditions et charges.
+<sup>4</sup> Dans des cas particuliers, les aides financières peuvent être assujetties à d’autres conditions et charges.[^8]
 
 ###### Art. 10 Régions de montagne et milieu rural en général
 
 Le Conseil fédéral définit avec les cantons le territoire qui présente essentiellement les problèmes et les possibilités de développement spécifiques aux régions de montagne et au milieu rural en général (art. 4, al. 2, let. b, et 7, al. 2, let. a).
 
-###### Art. 11 Versement des aides financières et des prêts
+###### Art. 11[^9] Versement des aides financières
 
-<sup>1</sup> Les aides financières prévues aux art. 4 à 6 et les prêts prévus à l’art. 7 sont octroyés sous forme de forfaits sur la base de conventions-programmes.
+<sup>1</sup> Les aides financières prévues aux art. 4 à 7 sont octroyées sous forme de forfaits sur la base de conventions-programmes.
 
-<sup>2</sup> Le montant des aides financières et des prêts est fonction de l’effet général des programmes et des mesures.
+<sup>2</sup> Le montant des aides financières est fonction de l’effet global des programmes et des mesures.
 
 ###### Art. 12 Allégements fiscaux
 
-<sup>1</sup> Si un canton accorde des allégements fiscaux conformément à l’art. 23, al. 3, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes[^3], la Confédération peut également accorder des allégements pour l’impôt fédéral direct.
+<sup>1</sup> Si un canton accorde des allégements fiscaux conformément à l’art. 23, al. 3, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes[^10], la Confédération peut également accorder des allégements pour l’impôt fédéral direct.
 
 <sup>2</sup>
 
@@ -179,7 +181,7 @@ L’Assemblée fédérale fixe dans un programme pluriannuel:
 
 <sup>2</sup> Ils assurent, avec les organismes de développement régional et les secrétariats régionaux ou d’autres acteurs régionaux, la coordination des projets suprarégionaux, intercantonaux et transfrontaliers.
 
-<sup>3</sup> Ils décident, dans les limites des moyens disponibles, pour quels projets les aides financières ou les prêts sont octroyés.
+<sup>3</sup> Ils décident, dans les limites des moyens disponibles, pour quels projets les aides financières sont octroyées.[^11]
 
 ###### Art. 16 Conventions-programmes et participation financière des cantons
 
@@ -201,7 +203,7 @@ Le Conseil fédéral veille à ce que le programme pluriannuel fasse l’objet d
 
 <sup>1</sup> Le canton décide de l’octroi d’allégements fiscaux cantonaux. Il transmet la demande accompagnée de ses décisions et propositions au Secrétariat d’Etat à l’économie (SECO).
 
-<sup>2</sup> Le SECO examine les demandes et les transmet au Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^4]. Celui-ci statue sur l’octroi et l’ampleur des allégements de l’impôt fédéral direct.
+<sup>2</sup> Le SECO examine les demandes et les transmet au Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^12]. Celui-ci statue sur l’octroi et l’ampleur des allégements de l’impôt fédéral direct.
 
 <sup>3</sup> Les allégements de l’impôt fédéral direct sont notifiés par l’autorité cantonale compétente pour l’imposition des entreprises, en fonction de la décision prise par le DEFR en accord avec le Département fédéral des finances.
 
@@ -215,7 +217,7 @@ Le Conseil fédéral détermine la forme organisationnelle permettant d’assure
 
 <sup>1</sup> La Confédération institue un Fonds de développement régional pour financer les mesures prévues par la présente loi.
 
-<sup>2</sup> Le produit des intérêts annuels, les remboursements et les garanties qui sont encaissés d’une part sur les prêts de la Confédération alloués et versés en vertu de la loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions de montagne (LIM)[^5] et d’autre part sur les prêts accordés en vertu de l’art. 7 de la présente loi sont portés au crédit du Fonds de développement régional.
+<sup>2</sup> Le produit des intérêts annuels, les remboursements et les garanties qui sont encaissés d’une part sur les prêts de la Confédération alloués et versés en vertu de la loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions de montagne (LIM)[^13] et d’autre part sur les prêts accordés en vertu de l’art. 7 de la présente loi sont portés au crédit du Fonds de développement régional.
 
 <sup>3</sup> Les retraits du fonds et les conditions de prêt sont fixés en tenant compte des pertes sur les prêts en cours, du produit des intérêts et du renchérissement. Dans la mesure du possible, la valeur du fonds doit être maintenue à long terme.
 
@@ -239,11 +241,11 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 ###### Art. 25 Dispositions transitoires
 
-<sup>1</sup> Les ressources du fonds d’aide aux investissements prévu à l’art. 14 LIM[^6] sont portées au crédit du Fonds de développement régional lors de l’entrée en vigueur de la présente loi.
+<sup>1</sup> Les ressources du fonds d’aide aux investissements prévu à l’art. 14 LIM[^14] sont portées au crédit du Fonds de développement régional lors de l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Les prêts d’aide aux investissements demeurent régis par les dispositions de la LIM jusqu’à leur remboursement intégral.
 
-<sup>3</sup> Le paiement des engagements pris par la Confédération au titre de la LIM, la loi fédérale du 8 octobre 1999 relative à la promotion de la participation suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 2006[^7], l’arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution structurelle en milieu rural[^8] et l’art. 6*a* de l’arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement[^9], est assuré par le Fonds de développement régional après l’entrée en vigueur de la présente loi.
+<sup>3</sup> Le paiement des engagements pris par la Confédération au titre de la LIM, la loi fédérale du 8 octobre 1999 relative à la promotion de la participation suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 2006[^15], l’arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution structurelle en milieu rural[^16] et l’art. 6*a* de l’arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement[^17], est assuré par le Fonds de développement régional après l’entrée en vigueur de la présente loi.
 
 ###### Art. 26 Référendum et entrée en vigueur
 
@@ -251,7 +253,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2008[^10]<br>Art. 14 et 22: 15 mars 2007[^11]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2008[^18]<br>Art. 14 et 22: 15 mars 2007[^19]
 
 Annexe
 
@@ -263,28 +265,36 @@ I
 
 Les actes législatifs suivants sont abrogés:
 
-- 1. loi fédérale du 8 octobre 1999 relative à la promotion de la participation suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 2006[^12];
-- 2. loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions de montagne (LIM)[^13];
-- 3. arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution structurelle en milieu rural[^14];
-- 4. arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement[^15].
+- 1. loi fédérale du 8 octobre 1999 relative à la promotion de la participation suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 2006[^20];
+- 2. loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions de montagne (LIM)[^21];
+- 3. arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution structurelle en milieu rural[^22];
+- 4. arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement[^23].
 
 II
 
-...[^16]
+...[^24]
 
 [^1]: RS 101
 [^2]: FF 2006 223
-[^3]: RS 642.14
-[^4]: Nouvelle expression selon le ch. I 26 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
-[^5]: [RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 annexe ch. 122 2359 art. 1]
-[^6]: [RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 annexe ch. 122 2359 art. 1]
-[^7]: [RO 2000 609, 2006 4275]
-[^8]: [RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
-[^9]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
-[^10]: O du 28 nov. 2007 (RO 2007 6861)
-[^11]: ACF du 28 fév. 2007
-[^12]: [RO 2000 609, 2006 4275]
+[^3]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 86; FF 2023 664).
+[^4]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 86; FF 2023 664).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 86; FF 2023 664).
+[^6]: Introduit par le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 86; FF 2023 664).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 86; FF 2023 664).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 86; FF 2023 664).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 86; FF 2023 664).
+[^10]: RS 642.14
+[^11]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 86; FF 2023 664).
+[^12]: Nouvelle expression selon le ch. I 26 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
 [^13]: [RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 annexe ch. 122 2359 art. 1]
-[^14]: [RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
-[^15]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
-[^16]: Les mod. peuvent être consultées au RO 2007 681.
+[^14]: [RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 annexe ch. 122 2359 art. 1]
+[^15]: [RO 2000 609, 2006 4275]
+[^16]: [RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
+[^17]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
+[^18]: O du 28 nov. 2007 (RO 2007 6861)
+[^19]: ACF du 28 fév. 2007
+[^20]: [RO 2000 609, 2006 4275]
+[^21]: [RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 annexe ch. 122 2359 art. 1]
+[^22]: [RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
+[^23]: [RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
+[^24]: Les mod. peuvent être consultées au RO 2007 681.

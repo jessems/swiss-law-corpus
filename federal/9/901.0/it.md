@@ -4,8 +4,8 @@ sr: "901.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/136"
 title: "Legge federale del 6 ottobre 2006 sulla politica regionale"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2007-136-20130101-it-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2007-136-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale<br>sulla politica regionale
 
-del 6 ottobre 2006 (Stato 1° gennaio 2013)
+del 6 ottobre 2006 (Stato 1° aprile 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -67,7 +67,7 @@ Gli aiuti finanziari sono concessi solo se le iniziative, i programmi e i proget
 - a. hanno carattere innovativo per la regione interessata; e
 - b. profittano soprattutto a regioni che presentano in parte preponderante problemi e potenzialità di sviluppo specifici alle regioni montane e alle altre aree rurali.
 
-###### Art. 5 Promozione di enti per lo sviluppo, segretariati regionali<br>e altri attori regionali
+###### Art. 5 Promozione di enti per lo sviluppo, segretariati regionali e altri attori regionali
 
 Gli aiuti finanziari possono essere concessi a enti per lo sviluppo, segretariati regionali e altri attori regionali, allo scopo di:
 
@@ -89,11 +89,11 @@ Gli aiuti finanziari possono essere concessi allo scopo di sostenere la partecip
 
 <sup>4</sup> Nella promozione della cooperazione transfrontaliera va tenuto conto della politica di collaborazione territoriale europea e di quella nazionale, nonché delle loro modalità d’attuazione e dei rispettivi calendari.
 
-###### Art. 7 Mutui per progetti infrastrutturali
+###### Art. 7 Mutui e contributi a fondo perso per progetti infrastrutturali[^3]
 
 <sup>1</sup>
 
-La Confederazione può concedere mutui senza interessi o a tassi d’interesse favorevoli allo scopo di finanziare progetti infrastrutturali, purché questi:
+La Confederazione può concedere mutui senza interessi o a tassi d’interesse favorevoli per finanziare progetti infrastrutturali, nonché contributi a fondo perso per finanziare piccoli progetti infrastrutturali, purché i progetti in questione:[^4]
 
 - a. siano direttamente legati alla realizzazione e alla prosecuzione di progetti conformi all’articolo 4;
 - b. siano parte integrante di un sistema per la produzione di valore aggiunto e contribuiscano a potenziarlo; oppure
@@ -101,11 +101,13 @@ La Confederazione può concedere mutui senza interessi o a tassi d’interesse f
 
 <sup>2</sup>
 
-Questi mutui possono essere concessi solo per progetti infrastrutturali che:
+I mutui e i contributi a fondo perso di cui al capoverso 1 possono essere concessi solo per progetti infrastrutturali che:[^5]
 
 - a. profittano soprattutto a regioni che presentano in parte preponderante problemi e potenzialità di sviluppo specifici alle regioni montane e alle altre aree rurali;
 - b. sono finanziati almeno in parte uguale anche dal Cantone; e
 - c. non siano già altrimenti sussidiati dalla Confederazione.
+
+<sup>3</sup> Il Consiglio federale stabilisce i criteri per la concessione dei contributi a fondo perso e il loro importo massimo tenendo conto del rincaro.[^6]
 
 ###### Art. 8 Tasso d’interesse dei mutui, rimborso e perdite
 
@@ -117,27 +119,27 @@ Questi mutui possono essere concessi solo per progetti infrastrutturali che:
 
 ###### Art. 9 Presupposti e condizioni generali
 
-<sup>1</sup> Tutti i beneficiari di aiuti finanziari secondo gli articoli 4–6 e di mutui secondo l’articolo 7 devono contribuire in misura adeguata con mezzi propri al progetto.
+<sup>1</sup> Tutti i beneficiari di aiuti finanziari secondo gli articoli 4–7 devono contribuire in misura adeguata con mezzi propri al progetto.[^7]
 
 <sup>2</sup> Essi adottano misure adatte a sorvegliarne e valutarne la realizzazione.
 
 <sup>3</sup> Occorre tenere conto per quanto possibile della pianificazione del territorio e degli obiettivi delle politiche settoriali della Confederazione che incidono sul territorio.
 
-<sup>4</sup> Nel singolo caso, gli aiuti finanziari e i mutui possono essere vincolati ad altri oneri o ad altre condizioni.
+<sup>4</sup> Nel singolo caso, gli aiuti finanziari possono essere vincolati ad altri oneri o ad altre condizioni.[^8]
 
 ###### Art. 10 Regioni montane e altre aree rurali
 
 Il Consiglio federale stabilisce, insieme con i Cantoni, la zona che presenta in parte preponderante problemi e potenzialità di sviluppo specifici alle regioni montane e alle altre aree rurali (art. 4 cpv. 2 lett. b e 7 cpv. 2 lett. a).
 
-###### Art. 11 Versamentodegli aiuti finanziari e dei mutui
+###### Art. 11[^9] Versamento degli aiuti finanziari
 
-<sup>1</sup> Gli aiuti finanziari di cui agli articoli 4–6 e i mutui di cui all’articolo 7 sono versati, sulla base di una convenzione di programma, sotto forma di importi forfettari.
+<sup>1</sup> Gli aiuti finanziari di cui agli articoli 4–7 sono versati, sulla base di una convenzione di programma, sotto forma di importi forfettari.
 
-<sup>2</sup> L’importo degli aiuti finanziari e dei mutui è stabilito tenendo conto degli effetti globali dei programmi e delle misure.
+<sup>2</sup> L’importo degli aiuti finanziari è stabilito tenendo conto degli effetti globali dei programmi e delle misure.
 
 ###### Art. 12 Sgravi fiscali
 
-<sup>1</sup> Se un Cantone concede sgravi fiscali ai sensi dell’articolo 23 capoverso 3 della legge federale del 14 dicembre 1990[^3] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni, anche la Confederazione può concedere sgravi sull’imposta federale diretta.
+<sup>1</sup> Se un Cantone concede sgravi fiscali ai sensi dell’articolo 23 capoverso 3 della legge federale del 14 dicembre 1990[^10] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni, anche la Confederazione può concedere sgravi sull’imposta federale diretta.
 
 <sup>2</sup>
 
@@ -179,7 +181,7 @@ L’Assemblea federale stabilisce in un programma pluriennale:
 
 <sup>2</sup> In collaborazione con gli enti regionali per lo sviluppo, i segretariati regionali e gli altri attori regionali, i Cantoni garantiscono il coordinamento dei progetti di importanza sovraregionale, sovracantonale o transfrontaliera.
 
-<sup>3</sup> Nei limiti dei mezzi a disposizione, i Cantoni decidono quali progetti possono beneficiare di aiuti finanziari o mutui.
+<sup>3</sup> Nei limiti dei mezzi a disposizione, i Cantoni decidono quali progetti possono beneficiare di aiuti finanziari.[^11]
 
 ###### Art. 16 Convenzioni di programma e partecipazione finanziaria dei Cantoni
 
@@ -201,7 +203,7 @@ Il Consiglio federale provvede alla valutazione scientifica del programma plurie
 
 <sup>1</sup> La decisione di concedere sgravi fiscali spetta al Cantone. Questo inoltra la relativa domanda, corredata della sua decisione e delle sue proposte, alla Segreteria di Stato dell’economia (SECO).
 
-<sup>2</sup> La SECO esamina le domande per il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^4]. Questo decide della concessione e dell’entità degli sgravi sull’imposta federale diretta.
+<sup>2</sup> La SECO esamina le domande per il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^12]. Questo decide della concessione e dell’entità degli sgravi sull’imposta federale diretta.
 
 <sup>3</sup> La decisione concernente gli sgravi sull’imposta federale diretta è pronunciata dall’autorità cantonale competente per la tassazionedelle imprese, alle condizioni definite dal DEFR e d’intesa con il Dipartimento federale delle finanze.
 
@@ -215,7 +217,7 @@ Il Consiglio federale decide come debba essere assicurata sotto il profilo organ
 
 <sup>1</sup> Per il finanziamento delle misure previste dalla presente legge, la Confederazione alimenta un Fondo per lo sviluppo regionale.
 
-<sup>2</sup> Gli interessi, i rimborsi e le prestazioni di garanzia annuali provenienti da mutui assegnati e versati in virtù della legge federale del 21 marzo 1997[^5] sull’aiuto agli investimenti nelle regioni montane (LIM) e dai mutui concessi in virtù dell’articolo 7 devono essere accreditati al Fondo per lo sviluppo regionale.
+<sup>2</sup> Gli interessi, i rimborsi e le prestazioni di garanzia annuali provenienti da mutui assegnati e versati in virtù della legge federale del 21 marzo 1997[^13] sull’aiuto agli investimenti nelle regioni montane (LIM) e dai mutui concessi in virtù dell’articolo 7 devono essere accreditati al Fondo per lo sviluppo regionale.
 
 <sup>3</sup> I prelievi dal fondo e le condizioni di prestito devono essere definiti tenendo conto delle perdite derivanti da mutui in corso, degli interessi e del rincaro. Entro i limiti del possibile, il valore del fondo va mantenuto a lungo termine.
 
@@ -239,11 +241,11 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ###### Art. 25 Disposizioni transitorie
 
-<sup>1</sup> All’entrata in vigore della presente legge, il saldo del fondo d’aiuto agli investimenti di cui all’articolo 14 LIM[^6] è trasferitoal Fondo per lo sviluppo regionale.
+<sup>1</sup> All’entrata in vigore della presente legge, il saldo del fondo d’aiuto agli investimenti di cui all’articolo 14 LIM[^14] è trasferitoal Fondo per lo sviluppo regionale.
 
 <sup>2</sup> Fino al loro completo rimborso, per i mutui d’aiuto agli investimenti valgono le disposizioni della LIM.
 
-<sup>3</sup> Dopo l’entrata in vigore della presente legge, gli impegni contratti dalla Confederazione sulla base della LIM, della legge federale dell’8 ottobre 1999[^7] concernente la promozione della partecipazione svizzera all’iniziativa comunitaria di cooperazione transfrontaliera, transnazionale e interregionale (INTERREG III) per il periodo 2000–2006, del decreto federale del 21 marzo 1997[^8] a sostegno di cambiamenti strutturali nelle aeree rurali e dell’articolo 6*a* del decreto federale del 6 ottobre 1995[^9] in favore delle zone di rilancio economico saranno onorati dal Fondo per lo sviluppo regionale.
+<sup>3</sup> Dopo l’entrata in vigore della presente legge, gli impegni contratti dalla Confederazione sulla base della LIM, della legge federale dell’8 ottobre 1999[^15] concernente la promozione della partecipazione svizzera all’iniziativa comunitaria di cooperazione transfrontaliera, transnazionale e interregionale (INTERREG III) per il periodo 2000–2006, del decreto federale del 21 marzo 1997[^16] a sostegno di cambiamenti strutturali nelle aeree rurali e dell’articolo 6*a* del decreto federale del 6 ottobre 1995[^17] in favore delle zone di rilancio economico saranno onorati dal Fondo per lo sviluppo regionale.
 
 ###### Art. 26 Referendum ed entrata in vigore
 
@@ -251,7 +253,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2008[^10]<br>Art. 14 e 22: 15 marzo 2007[^11]
+Data dell’entrata in vigore: 1° gennaio 2008[^18]<br>Art. 14 e 22: 15 marzo 2007[^19]
 
 Allegato
 
@@ -263,28 +265,36 @@ I
 
 I seguenti atti normativi sono abrogati:
 
-- 1. legge federale dell’8 ottobre 1999[^12] concernente la promozione della partecipazione svizzera all’iniziativa comunitaria di cooperazione transfrontaliera, transnazionale e interregionale (INTERREG III) per il periodo 2000–2006;
-- 2. legge federale del 21 marzo 1997[^13] sull’aiuto agli investimenti nelle regioni montane;
-- 3. decreto federale del 21 marzo 1997[^14] a sostegno di cambiamenti strutturali nelle aree rurali;
-- 4. decreto federale del 6 ottobre 1995[^15] in favore delle zone di rilancio economico.
+- 1. legge federale dell’8 ottobre 1999[^20] concernente la promozione della partecipazione svizzera all’iniziativa comunitaria di cooperazione transfrontaliera, transnazionale e interregionale (INTERREG III) per il periodo 2000–2006;
+- 2. legge federale del 21 marzo 1997[^21] sull’aiuto agli investimenti nelle regioni montane;
+- 3. decreto federale del 21 marzo 1997[^22] a sostegno di cambiamenti strutturali nelle aree rurali;
+- 4. decreto federale del 6 ottobre 1995[^23] in favore delle zone di rilancio economico.
 
 II
 
-...[^16]
+...[^24]
 
 [^1]: RS 101
 [^2]: FF 2006 221
-[^3]: RS 642.14
-[^4]: Nuova espr. giusta il n. I 26 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. é tenuto conto in tutto il presente testo.
-[^5]: [RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1, 2006 2197 all. n. 122 2359 art. 1]
-[^6]: [RU 1997 2995; 2000 179, 187 art. 9; 2002 290, 2504; 2003 267; 2004 3439 art. 1; 2006 2197 all. n. 122, 2359 art. 1]
-[^7]: [RU 2000 609, 2006 4275]
-[^8]: [RU 1997 1610, 2000 187 art. 11, 2006 2197 all. n. 124 4297]
-[^9]: [RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301]
-[^10]: O del 28 nov. 2007 (RU 2007 6861).
-[^11]: DCF del 28 feb. 2007.
-[^12]: [RU 2000 609, 2006 4275]
+[^3]: Nuovo testo giusta il n. I della LF del 29 set. 2023, in vigore dal 1° apr. 2024 (RU 2024 86; FF 2023 664).
+[^4]: Nuovo testo giusta il n. I della LF del 29 set. 2023, in vigore dal 1° apr. 2024 (RU 2024 86; FF 2023 664).
+[^5]: Nuovo testo giusta il n. I della LF del 29 set. 2023, in vigore dal 1° apr. 2024 (RU 2024 86; FF 2023 664).
+[^6]: Introdotto dal n. I della LF del 29 set. 2023, in vigore dal 1° apr. 2024 (RU 2024 86; FF 2023 664).
+[^7]: Nuovo testo giusta il n. I della LF del 29 set. 2023, in vigore dal 1° apr. 2024 (RU 2024 86; FF 2023 664).
+[^8]: Nuovo testo giusta il n. I della LF del 29 set. 2023, in vigore dal 1° apr. 2024 (RU 2024 86; FF 2023 664).
+[^9]: Nuovo testo giusta il n. I della LF del 29 set. 2023, in vigore dal 1° apr. 2024 (RU 2024 86; FF 2023 664).
+[^10]: RS 642.14
+[^11]: Nuovo testo giusta il n. I della LF del 29 set. 2023, in vigore dal 1° apr. 2024 (RU 2024 86; FF 2023 664).
+[^12]: Nuova espr. giusta il n. I 26 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. é tenuto conto in tutto il presente testo.
 [^13]: [RU 1997 2995; 2000 179, 187 art. 9; 2002 290, 2504; 2003 267; 2004 3439 art. 1; 2006 2197 all. n. 122, 2359 art. 1]
-[^14]: [RU 1997 1610; 2000 187 art. 11; 2006 2197 all. n. 124, 4297]
-[^15]: [RU 1996 1918; 2001 1911; 2006 2197 all. n. 144, 4301]
-[^16]: Le mod. possono essere consultate alla RU 2007 681.
+[^14]: [RU 1997 2995; 2000 179, 187 art. 9; 2002 290, 2504; 2003 267; 2004 3439 art. 1; 2006 2197 all. n. 122, 2359 art. 1]
+[^15]: [RU 2000 609, 2006 4275]
+[^16]: [RU 1997 1610, 2000 187 art. 11, 2006 2197 all. n. 124 4297]
+[^17]: [RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301]
+[^18]: O del 28 nov. 2007 (RU 2007 6861).
+[^19]: DCF del 28 feb. 2007.
+[^20]: [RU 2000 609, 2006 4275]
+[^21]: [RU 1997 2995; 2000 179, 187 art. 9; 2002 290, 2504; 2003 267; 2004 3439 art. 1; 2006 2197 all. n. 122, 2359 art. 1]
+[^22]: [RU 1997 1610; 2000 187 art. 11; 2006 2197 all. n. 124, 4297]
+[^23]: [RU 1996 1918; 2001 1911; 2006 2197 all. n. 144, 4301]
+[^24]: Le mod. possono essere consultate alla RU 2007 681.
