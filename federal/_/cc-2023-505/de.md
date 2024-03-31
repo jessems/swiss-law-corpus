@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/505"
 title: "Verordnung des SBFI vom 29. August 2023 über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld Gebäudehülle"
 lang: "de"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/505/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2023-505-20231001-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/505/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-505-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>der Berufe mit EFZ <br>im Berufsfeld Gebäudehülle
 
-vom 29. August 2023 (Stand am 1. Oktober 2023)
+vom 29. August 2023 (Stand am 1. April 2024)
 
 | 52004 | Abdichterin EFZ / Abdichter EFZ Etancheuse CFC / Etancheur CFC Impermeabilizzatrice AFC / Impermeabilizzatore AFC |
 |---|---|
@@ -24,7 +24,7 @@ vom 29. August 2023 (Stand am 1. Oktober 2023)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -266,7 +266,7 @@ Die Ausbildung als Solarinstallateurin oder Solarinstallateur EFZ umfasst in den
 
 <sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden in Anhang 2 zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -320,7 +320,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -426,7 +426,7 @@ Die Tage und die Inhalte sind wie folgt auf 8–10 Kurse aufgeteilt:
 
 ###### Art. 14
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt für die sechs Berufe je ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt für die sechs Berufe je ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -458,7 +458,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 Lernende der beruflichen Grundbildung Solarinstallateurin und Solarinstallateur EFZ dürfen in Betrieben ausgebildet werden, die:
 
-- a. über eine allgemeine Installationsbewilligung nach Artikel 9 der Niederspannungs-Installationsverordnung vom 7. November 2001[^6] (NIV) verfügen und eine fachkundige Person (Art. 8 NIV) oder eine Person nach Artikel 10*a* Absatz 1 NIV beschäftigen, welche die Lernenden bei Installationsarbeiten gemäss der NIV beaufsichtigt und anleitet; oder
+- a. über eine allgemeine Installationsbewilligung nach Artikel 9 der Niederspannungs-Installationsverordnung vom 7. November 2001[^8] (NIV) verfügen und eine fachkundige Person (Art. 8 NIV) oder eine Person nach Artikel 10*a* Absatz 1 NIV beschäftigen, welche die Lernenden bei Installationsarbeiten gemäss der NIV beaufsichtigt und anleitet; oder
 - b. über eine eingeschränkte Installationsbewilligung nach Artikel 14 der NIV verfügen und einen Träger mit einer Bewilligung für Arbeiten an Photovoltaikanlagen beschäftigen, der die Lernenden bei Installationsarbeiten gemäss der NIV anleitet.
 
 ###### Art. 16 Höchstzahl der Lernenden
@@ -622,7 +622,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Organisieren von Arbeiten an der Gebäudehülle Planen und Vorbereiten der Montage und Installation von Solaranlagen | 90 Min. | 60 % |
 | 2 | Montieren und Installieren von Solaranlagen Warten, Reparieren und Demontieren von Solaranlagen | 60 Min. | 40 % |
 
-- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -731,7 +731,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 29 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 21. Oktober 2016[^8] über die berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 21. Oktober 2016[^10] über die berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 30 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -749,9 +749,11 @@ Diese Verordnung tritt am 1. Oktober 2023 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Die Bildungspläne vom 29. August 2023 sind zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^6]: SR 734.27
-[^7]: SR 412.101.241
-[^8]: [AS 2016 3781; 2017 7331 Ziff. I 169, II 169 und III 39]
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^6]: SR 412.101.241
+[^7]: Die Bildungspläne vom 29. August 2023 sind zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^8]: SR 734.27
+[^9]: SR 412.101.241
+[^10]: [AS 2016 3781; 2017 7331 Ziff. I 169, II 169 und III 39]
