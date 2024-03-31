@@ -3,45 +3,52 @@ jurisdiction: "SZ"
 number: "214.111"
 title: "Verordnung zum kantonalen Geoinformationsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/219134/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16731"
 format: "pdf"
 ---
 
 214.111
 Verordnung zum kantonalen Geoinformationsgesetz (KGeoiV) 1
-
 (Vom 18. Dezember 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf das kantonale Geoinformationsgesetz vom 24. Juni 2010 (KGeoiG),2
+gestützt auf das kantonale Geoinformationsgesetz vom 24. Juni 2010 (KGeoiG), 2
+
 beschliesst:
 I. Geobasisdaten des Kantons und des kantonalen Rechts
 §13
 
 Geltungsbereich
 
-1 Diese Verordnung gilt für die Geobasisdaten des Kantons und des kantonalen
+1
 
+Diese Verordnung gilt für die Geobasisdaten des Kantons und des kantonalen
 Rechts, für die kantonale Geodateninfrastruktur, die kantonalen Geodienste und
 den Verkehr mit Gemeinden und Bezirken.
-2 Als Geobasisdaten des Kantons und des kantonalen Rechts mit der massgeblichen
-Zugangsberechtigungsstufe im Sinne von Art. 21 ff. der Verordnung über Geoinformation vom 21. Mai 2008 (Geoinformationsverordnung, GeoIV)4 werden bezeichnet:
-a) Geobasisdaten nach Bundesrecht mit Zuständigkeit beim Kanton gemäss Anhang 1;
+2
+Als Geobasisdaten des Kantons und des kantonalen Rechts mit der massgeblichen Zugangsberechtigungsstufe im Sinne von Art. 21 ff. der Verordnung über
+Geoinformation vom 21. Mai 2008 (Geoinformationsverordnung, GeoIV)4 werden
+bezeichnet:
+a) Geobasisdaten nach Bundesrecht mit Zuständigkeit beim Kanton gemäss
+Anhang 1;
 b) Geobasisdaten des kantonalen Rechts gemäss Anhang 2.
 §25
 
 Anwendbares Recht
 
-1 Soweit Gesetz und Verordnung nichts anderes regeln, gelten die Bestimmungen
+1
 
+Soweit Gesetz und Verordnung nichts anderes regeln, gelten die Bestimmungen
 der GeoIV und der Verordnung des Bundesamtes für Landestopografie über Geoinformation vom 26. Mai 2008 (GeoIV-swisstopo)6 analog für Geobasisdaten des
 kantonalen Rechts.
-2 Weist das Bundesrecht dem Bundesamt für Landestopografie eine bestimmte
+2
+Weist das Bundesrecht dem Bundesamt für Landestopografie eine bestimmte
 Aufgabe zu, so liegt diese Aufgabe auf kantonaler Ebene, soweit diese Verordnung
 nichts anderes bestimmt, beim Amt für Geoinformation (AGI).
-3 Weist das Bundesrecht eine bestimmte Kompetenz einer Fachstelle des Bundes
+3
+Weist das Bundesrecht eine bestimmte Kompetenz einer Fachstelle des Bundes
 zu, so liegt diese Kompetenz auf kantonaler Ebene bei der im betreffenden Fachbereich für die Erhebung, Nachführung und Verwaltung der Geobasisdaten zuständigen Amtsstelle des Kantons.
 §3
 
@@ -53,11 +60,10 @@ Anwendung und dem Vollzug der Bestimmungen im Bereich Geoinformation
 dienen;
 b) Geodatenhaltung: zentrale Haltung der Geodaten in Datenbanken;
 c) Geoportal: Plattform für Geoinformationen, Geodaten und Geodienste;
-SRSZ 1.2.2022
+SRSZ 1.2.2025
 
 1
 
-214.111
 d) Geobasisdaten der Gemeinden und der Bezirke: Geobasisdaten des Bundesrechts, des kantonalen Rechts, des Bezirksrechts oder kommunalen Rechts,
 welche von einer Stelle des Bezirks oder der Gemeinde erhoben, nachgeführt
 und verwaltet werden;
@@ -70,8 +76,7 @@ f) Geodienste des Kantons: Darstellungsdienst, Download-Dienst und Suchdienst.
 Datenqualität
 
 Die Mindestanforderungen an die Qualität von Geobasisdaten und Geometadaten
-des kantonalen Rechts entsprechen den vom Bundesamt für Landestopografie
-bezeichneten verbindlichen Normen.
+des kantonalen Rechts entsprechen den vom Bundesamt für Landestopografie bezeichneten verbindlichen Normen.
 §5
 
 Lage- und Höhenbezug
@@ -84,11 +89,13 @@ des Kantons.
 
 Geodatenmodelle
 
-1 Das AGI gibt die Beschreibungssprache der Geodatenmodelle für die Geobasis-
+1
 
-daten des kantonalen Rechts vor.
-2 Die zuständige Amtsstelle legt in den für ihren Fachbereich zugehörigen Geodatenmodellen die Struktur und den Detaillierungsgrad des Inhalts fest.
-3 Das AGI stellt die Beratung der zuständigen Amtsstellen und die Koordination
+Das AGI gibt die Beschreibungssprache der Geodatenmodelle für die Geobasisdaten des kantonalen Rechts vor.
+2
+Die zuständige Amtsstelle legt in den für ihren Fachbereich zugehörigen Geodatenmodellen die Struktur und den Detaillierungsgrad des Inhalts fest.
+3
+Das AGI stellt die Beratung der zuständigen Amtsstellen und die Koordination
 bei der Erstellung der Datenmodelle für die Geobasisdaten des Kantons und des
 kantonalen Rechts sicher.
 §78
@@ -96,14 +103,15 @@ kantonalen Rechts sicher.
 Nachführung
 a) Geobasisdaten des kantonalen Rechts
 
-1 Der Zeitpunkt und die Art der Nachführung der Geobasisdaten des kantonalen
+1
 
+Der Zeitpunkt und die Art der Nachführung der Geobasisdaten des kantonalen
 Rechts richten sich nach dem jeweiligen Spezialerlass.
-2 Soweit der Spezialerlass keine Regelung über Zeitpunkt und Art der Nachfüh-
-
-rung enthält, gibt die nach diesem Erlass zuständige Amtsstelle ein minimales
+2
+Soweit der Spezialerlass keine Regelung über Zeitpunkt und Art der Nachführung enthält, gibt die nach diesem Erlass zuständige Amtsstelle ein minimales
 Nachführungskonzept vor, welches die Vorgaben gemäss Art. 12 GeoIV enthält.
-3 Das AGI koordiniert die Nachführungskonzepte.
+3
+Das AGI koordiniert die Nachführungskonzepte.
 § 7a 9
 
 b) Katalog der Geobasisdaten des Bundesrechts
@@ -117,27 +125,30 @@ den Katalog in Anhang 1 entsprechend nach.
 
 Archivierung und Historisierung
 
-1 Die zuständige Amtsstelle hält sich für die Archivierung der Geobasisdaten des
+1
 
+Die zuständige Amtsstelle hält sich für die Archivierung der Geobasisdaten des
 Kantons an die Vorgaben des Staatsarchivs.
-2 Sie ist für die Art und Periodizität der Historisierung der Geobasisdaten in ihrem
-
+2
+Sie ist für die Art und Periodizität der Historisierung der Geobasisdaten in ihrem
 Fachbereich verantwortlich.
 § 9 10
 
 Zugangsberechtigung
 
-1 Geobasisdaten der Zugangsberechtigungsstufe A im Sinne von Art. 21 Abs. 1
+1
 
-Bst. a GeoIV unterliegen der freien Nutzung und der freien Weitergabe gemäss den
-Anhängen 1 und 2.
-2 Für die freie Nutzung und freie Weitergabe gilt, dass:
+Geobasisdaten der Zugangsberechtigungsstufe A im Sinne von Art. 21 Abs. 1
+Bst. a GeoIV unterliegen der freien Nutzung und der freien Weitergabe gemäss
+den Anhängen 1 und 2.
+2
+Für die freie Nutzung und freie Weitergabe gilt, dass:
 a) die Weitergabe an Dritte zu den gleichen Bedingungen wie die freie Nutzung
 selbst zu erfolgen hat;
 b) in geeigneter Weise eine Quellenangabe anzubringen ist.
-3 Für die übrigen Datensätze können der Zugang, die Nutzung und die Weitergabe
-durch die zuständige Amtsstelle eingeschränkt, aufgeschoben oder verweigert
-werden:
+3
+Für die übrigen Datensätze können der Zugang, die Nutzung und die Weitergabe
+durch die zuständige Amtsstelle eingeschränkt, aufgeschoben oder verweigert werden:
 a) unter den Voraussetzungen von Art. 22 Abs. 2 GeoIV;
 b) wenn die Zusammenarbeit zwischen dem Kanton und den Gemeinden oder
 unter den Gemeinden beeinträchtigt werden könnte.
@@ -146,38 +157,37 @@ II. Kantonale Geodateninfrastruktur (KGDI)
 
 Strategisches Organ
 
-1 Das strategische Organ setzt sich zusammen aus:
+1
 
+Das strategische Organ setzt sich zusammen aus:
 a) mindestens drei Vertretern von Departementen mit hohem Anteil an Geodaten
 des Kantons;
 b) je einem Vertreter des Amtes für Informatik (AFI) und des AGI;
 c) sowie einem Bezirks- und einem Gemeindevertreter, sofern deren Belange betroffen sind.
-2 Der Vorsteher des Umweltdepartements präsidiert das strategische Organ.
-3 Dem strategischen Organ obliegen:
+2
+Der Vorsteher des Umweltdepartements präsidiert das strategische Organ.
+3
+Dem strategischen Organ obliegen:
 a) die Entwicklung und Umsetzung der mehrjährigen Geoinformations-Strategie;
 b) die Zusammenarbeit mit den Departementen und Ämtern sowie projektabhängig mit den Bezirken und Gemeinden zum Zweck einer geordneten und wirtschaftlichen Entwicklung der Geoinformation.
 § 11 12
 
 Operative Führung
 
-1 Das AGI führt die kantonale Geodateninfrastruktur.
-2 Es hat insbesondere folgende Aufgaben:
+1
 
-a)
-b)
-c)
-d)
+Das AGI führt die kantonale Geodateninfrastruktur.
+Es hat insbesondere folgende Aufgaben:
+a) Besorgung des Sekretariats des strategischen Organs;
+b) Ausführung der Vorgaben und Aufträge des strategischen Organs;
+c) Bereitstellung der technischen Voraussetzungen für den Betrieb der KGDI;
+d) Betrieb der KGDI (Fachanwendung);
+2
 
-Besorgung des Sekretariats des strategischen Organs;
-Ausführung der Vorgaben und Aufträge des strategischen Organs;
-Bereitstellung der technischen Voraussetzungen für den Betrieb der KGDI;
-Betrieb der KGDI (Fachanwendung);
-
-SRSZ 1.2.2022
+SRSZ 1.2.2025
 
 3
 
-214.111
 e)
 f)
 g)
@@ -190,55 +200,67 @@ Beratung der kantonalen Amtsstellen;
 Mitarbeit in der interkantonalen und nationalen Zusammenarbeit;
 Beratung und Koordination in Bereichen der Geoinformation der Gemeinden
 und Bezirke.
-3 Es ist gegenüber den kantonalen Amtsstellen hinsichtlich fachlicher Vorgaben
+3
+Es ist gegenüber den kantonalen Amtsstellen hinsichtlich fachlicher Vorgaben
 im Bereich der Geoinformation weisungsberechtigt.
+
 § 12 13
 
 Koordinationsgruppe
 
-1 Die Koordinationsgruppe setzt sich zusammen aus:
+1
 
+Die Koordinationsgruppe setzt sich zusammen aus:
 a) Vertretern von Amtsstellen mit einer Zuständigkeit für Geobasisdaten des Kantons;
 b) Vertretern von Amtsstellen, welche Geobasisdaten intensiv für ihre Aufgabenerfüllung nutzen;
 c) Vertretern des AGI;
 d) maximal je zwei Gemeinde- und Bezirksvertreter, sofern ihre Belange betroffen
 sind.
-2 Das AGI leitet die Koordinationsgruppe.
-3 Der Koordinationsgruppe obliegen:
+2
+Das AGI leitet die Koordinationsgruppe.
+3
+Der Koordinationsgruppe obliegen:
 a) der regelmässige Informations- und Koordinationsaustausch unter den kantonalen Amtsstellen;
 b) die Umsetzung von Vorgaben und Aufträgen des strategischen Organs;
 c) die Erarbeitung von Anträgen an das strategische Organ.
+
 III. Geodienste des Kantons
+
 § 13 14
+1
 
 Zugang zu Geobasisdaten
 
-1 Das AGI gewährt in Zusammenarbeit mit dem AFI den technischen Zugang zu
-
+Das AGI gewährt in Zusammenarbeit mit dem AFI den technischen Zugang zu
 den Geobasisdaten.
-2 Der Zugang wird gewährt:
-
+2
+Der Zugang wird gewährt:
 a) den kantonalen Amtsstellen;
 b) den Bezirken und den Gemeinden, welche mit dem Kanton eine Vereinbarung
 getroffen haben, auf einen Darstellungsdienst des Kantons;
 c) jedermann auf einen öffentlichen Darstellungsdienst des Kantons.
-3 Die zuständige Amtsstelle stellt mit Unterstützung des AGI die Geobasisdaten
+3
+Die zuständige Amtsstelle stellt mit Unterstützung des AGI die Geobasisdaten
 ihres Fachbereichs bereit für:
 a) den Darstellungsdienst;
 b) den Download-Dienst gemäss Anhang;
 c) die Übermittlung der Daten in einer anderen Form, wenn ein Darstellungsdienst oder ein Download-Dienst nicht möglich ist.
+4
+
+214.111
 § 14 15
 
 Betrieb
 
-1 Das AGI ist verantwortlich für den Betrieb und die Verfügbarkeit von Geodiensten
+1
 
-des Kantons mit Ausnahme der IKT-Basisinfrastruktur, die vom AFI betrieben wird.
-4
-
-214.111
-2 Die Geodienste entsprechen den Vorgaben des Bundes und denjenigen des AGI.
-3 Das AGI kann den Betrieb von Geodiensten an einen Drittanbieter delegieren.
+Das AGI ist verantwortlich für den Betrieb und die Verfügbarkeit von Geodiensten
+des Kantons mit Ausnahme der IKT-Basisinfrastruktur, die vom AFI betrieben
+wird.
+2
+Die Geodienste entsprechen den Vorgaben des Bundes und denjenigen des AGI.
+3
+Das AGI kann den Betrieb von Geodiensten an einen Drittanbieter delegieren.
 
 IV. Datenaustausch und Zusammenarbeit
 § 15 16
@@ -253,127 +275,257 @@ in technischer und organisatorischer Hinsicht den Vorgaben der KGeoiG, der vorli
 
 Zusammenarbeit mit den Gemeinden und den Bezirken
 
-1 Die Gemeinden und die Bezirke können ihre kommunalen Geodaten in die Dar-
+1
 
-stellungsdienste des Kantons integrieren.
-2 Die Abgeltung der Dienstleistungen des Kantons für die Integration sind in § 22
-der Verordnung über die Gebühren und Nutzungsmodalitäten im Bereich der Geoinformation vom 19. Juni 2012 (GebGeoi)17 geregelt.
+Die Gemeinden und die Bezirke können ihre kommunalen Geodaten in die Darstellungsdienste des Kantons integrieren.
+2
+Die Abgeltung der Dienstleistungen des Kantons für die Integration sind in § 22
+der Verordnung über die Gebühren und Nutzungsmodalitäten im Bereich der
+Geoinformation vom 19. Juni 2012 (GebGeoi)17 geregelt.
+
 V. Widerrechtliche Nutzung
 § 17
 
 Nachführung
 
-1 Stellt eine Amtsstelle eine widerrechtliche Nutzung ihrer Geodaten fest, prüft sie
+1
 
-die nachträgliche Einwilligung für die Nutzung.
-2 Kann keine Einwilligung erteilt werden, ordnet die zuständige Amtsstelle vor-
-
-behältlich einer Strafanzeige nach § 47 KGeoiG die Vernichtung der Daten und
-den Einzug der Datenträger an.
-3 Die Kosten für den Prüfungsaufwand und die weiteren Aufwendungen werden
+Stellt eine Amtsstelle eine widerrechtliche Nutzung ihrer Geodaten fest, prüft
+sie die nachträgliche Einwilligung für die Nutzung.
+2
+Kann keine Einwilligung erteilt werden, ordnet die zuständige Amtsstelle vorbehältlich einer Strafanzeige nach § 47 KGeoiG die Vernichtung der Daten und den
+Einzug der Datenträger an.
+3
+Die Kosten für den Prüfungsaufwand und die weiteren Aufwendungen werden
 dem fehlbaren Nutzer auferlegt.
+
 VI. Schlussbestimmungen
 § 18
 
 Übergangsbestimmungen
 
-1 Für den Wechsel des Lagebezugssystems und –rahmens von CH1903/LV03 zu
+1
 
+Für den Wechsel des Lagebezugssystems und –rahmens von CH1903/LV03 zu
 CH1903+/LV95 gelten die Bestimmungen gemäss Art. 53 Abs. 2 GeoIV.
-2 Die Geobasisdaten des kantonalen Rechts sind durch die zuständigen Amtsstel-
-
-len gemäss den Art. 3, 8 bis 19 und 34 bis 36 GeoIV bis zum 31. Dezember 2020
-aufzubereiten.
-3 Der Regierungsrat entscheidet in begründeten Fällen über eine Fristverlängerung von maximal 10 Jahren.
-
-SRSZ 1.2.2022
+SRSZ 1.2.2025
 
 5
 
-214.111
+2
+
+Die Geobasisdaten des kantonalen Rechts sind durch die zuständigen Amtsstellen gemäss den Art. 3, 8 bis 19 und 34 bis 36 GeoIV bis zum 31. Dezember
+2020 aufzubereiten.
+3
+Der Regierungsrat entscheidet in begründeten Fällen über eine Fristverlängerung
+von maximal 10 Jahren.
 § 19
+1
 
 Inkrafttreten
 
-1 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
-
+Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
 Gesetzsammlung aufgenommen.
-2 Sie tritt am 1. Januar 2013 in Kraft.18
+2
+Sie tritt am 1. Januar 2013 in Kraft.18
 
+6
+
+214.111
 Anhang 1: Katalog der Geobasisdaten des Bundesrechts mit Zuständigkeit beim
 Kanton nach § 1 Abs. 2 Bst. a KGeoiV19
 Legende:
 AFA
-AFK
-AFL
-AfG
-AfU
-AGI
-AGS
-AJV
-AMFZ
-AMH
-AöV
-ARE
-AV-CH
-AVS
-AWN
-eGRIS
-eGRISDM
-GEP
-HBA
-HFPx
-LABURK
-LFPx
-REP
-TBA
-VA
-
-6
 
 Amt für Arbeit
+
+AFK
+
 Amt für Kultur
+
+AFL
+
 Amt für Landwirtschaft
+
+AfG
+
 Amt für Gewässer
+
+AfU
+
 Amt für Umwelt und Energie
+
+AGI
+
 Amt für Geoinformation
+
+AGS
+
 Amt für Gesundheit und Soziales
+
+AJV
+
 Amt für Justizvollzug
+
+AMFZ
+
 Amt für Militär, Feuer- und Zivilschutz
+
+AMH
+
 Amt für Mittel- und Hochschulen
+
+AöV
+
 Amt für öffentlichen Verkehr
+
+ARE
+
 Amt für Raumentwicklung
+
+AV-CH
+
 amtliche Vermessung Schweiz
+
+AVS
+
 Amt für Volksschulen und Sport
+
+AWN
+
 Amt für Wald und Natur
+
+eGRIS
+
 elektronisches Grundstücksinformationssystem
+
+eGRISDM
+
 eGRIS Datenmodell
+
+GEP
+
 generelle Entwässerungsplanung
+
+HBA
+
 Hochbauamt
-Höhenfixpunkt der Kategorie x (Kategorie 2 = Zuständigkeit
-­Kanton, ­Kategorie 3 = Zuständigkeit Gemeinde)
+
+HFPx
+
+Höhenfixpunkt der Kategorie x (Kategorie 2 = Zuständigkeit Kanton, Kategorie 3 = Zuständigkeit Gemeinde)
+
+LABURK
+
 Laboratorium der Urkantone
-Lagefixpunkt der Kategorie x (Kategorie 2 = Zuständigkeit Kanton,
-Kategorie 3 = Zuständigkeit Kanton)
+
+LFPx
+
+Lagefixpunkt der Kategorie x (Kategorie 2 = Zuständigkeit
+Kanton, Kategorie 3 = Zuständigkeit Kanton)
+
+REP
+
 regionale Entwässerungsplanung
+
+TBA
+
 Tiefbauamt
+
+VA
+
 Verkehrsamt
 
-214.111
+SRSZ 1.2.2025
+
+7
+
+SRSZ 210.100 § 67
+SRSZ 720.100 § 4
+
+SRSZ 721.110
+§ 4 Abs. 1
+SRSZ 721.110
+§4
+
+SRSZ 721.110
+§4
+
+SRSZ 721.110
+§4
+
+SRSZ 721.110
+§4
+
+Identifikator
+
+SRSZ 442.111
+§ 2 Abs. 1
+
+Download-Dienst
+
+Strassenverkehrszählung regionales und lokales Netz
+Inventar der historischen Verkehrswege
+der Schweiz regional
+und lokal
+Übrige Biotope von regionaler und lokaler
+Bedeutung
+Kantonales Inventar
+der Auengebiete von
+nationaler, regionaler
+und lokaler Bedeutung
+Kantonales Inventar
+der Hoch- und Übergangsmoore von nationaler, regionaler und
+lokaler Bedeutung
+Kantonales Inventar
+der Flachmoore von
+nationaler, regionaler
+und lokaler Bedeutung
+Kantonales Inventar
+der Amphibienlaichgebiete von nationaler,
+regionaler und lokaler
+Bedeutung
+Plan für das Grundbuch (amtliche
+Vermessung)
+Basisplan-AV-CH (amtliche Vermessung)
+
+SRSZ 213.401
+§§ 9, 10
+
+Freie Nutzung und
+Weitergabe
+
+SRSZ 213.401
+§§ 9, 10
+
+Zugangsberechtigungsstufe
+
+Grundbuch: Grundstücksbezeichnung,
+Grundstücksbeschreibung, Eigentümer, Eigentumsform, Erwerbsdatum
+Grundbuch: übrige Daten gemäss eGRISDM
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Bezirke
+[Grundbuchinspektorat]
 
 A
 
 7
 
-Grundbuch: übrige Daten gemäss eGRISDM
-
-SRSZ 213.401
-§§ 9, 10
-
 Bezirke
-[Grund­
-buchin­
-spektorat]
+[Grundbuchinspektorat]
 
 B
 
@@ -389,7 +541,7 @@ X
 
 14
 
-AWN
+TBA
 
 A
 
@@ -421,13 +573,6 @@ X
 
 26
 
-SRSZ 721.110
-Kantonales Inventar der
-§4
-Hoch- und Übergangsmoore
-von nationaler, regionaler und
-lokaler Bedeutung
-
 Gemeinden
 [AWN]
 
@@ -438,12 +583,6 @@ X
 X
 
 27
-
-Kantonales Inventar der
-SRSZ 721.110
-Flachmoore von nationaler,
-§4
-regionaler und lokaler Bedeutung
 
 Gemeinden
 [AWN]
@@ -456,11 +595,6 @@ X
 
 28
 
-Kantonales Inventar der Am- SRSZ 721.110
-phibienlaichgebiete von natio- § 4
-naler, regionaler und lokaler
-Bedeutung
-
 Gemeinden
 [AWN]
 
@@ -472,8 +606,7 @@ X
 
 29
 
-Plan für das Grundbuch (amt- SRSZ 214.110
-liche Vermessung)
+SRSZ 214.110
 § 19 Abs. 1
 
 AGI
@@ -487,9 +620,6 @@ X
 X
 
 51
-
-Basisplan-AV-CH (amtliche
-Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
@@ -506,8 +636,10 @@ X
 
 52
 
-Fixpunkte LFP2, HFP2,
-LFP3, HFP3 (amtliche Vermessung)
+Fixpunkte LFP2,
+HFP2, LFP3, HFP3
+(amtliche Vermessung)
+Bodenbedeckung (amtliche Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
@@ -523,9 +655,6 @@ X
 X
 
 54
-
-Bodenbedeckung (amtliche
-Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
@@ -559,10 +688,9 @@ X
 
 56
 
-Höhen (amtliche Vermessung)
+8
 
-SRSZ 214.110
-§ 19 Abs. 1
+Download-Dienst
 
 AGI
 
@@ -576,7 +704,8 @@ X
 
 57
 
-Nomenklatur (amtliche Vermessung)
+Nomenklatur (amtliche
+Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
@@ -593,67 +722,9 @@ X
 
 58
 
-Strassenverkehrszählung regi- SRSZ 442.111
-onales und lokales Netz
-§ 2 Abs. 1
-Inventar der historischen Verkehrswege der Schweiz regional und lokal
+Liegenschaften (amtliche Vermessung)
 
-SRSZ 210.100
-§ 67
-SRSZ 720.100
-§4
-
-Übrige Biotope von regionaler SRSZ 721.110
-und lokaler Bedeutung
-§ 4 Abs. 1
-Kantonales Inventar der Auengebiete von nationaler, regionaler und lokaler Bedeutung
-
-SRSZ 1.2.2022
-
-SRSZ 721.110
-§4
-
-Identifikator
-
-Bezirke
-[Grund­
-buchin­
-spektorat]
-
-Download-Dienst
-
-SRSZ 213.401
-§§ 9, 10
-
-Freie Nutzung
-und Weitergabe
-
-Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung, Eigentümer, Eigentumsform, Erwerbsdatum
-
-Zugangsberechtigungsstufe
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-7
-
-Freie Nutzung
-und Weitergabe
-
-Download-Dienst
-
-Liegenschaften (amtliche Ver- SRSZ 214.110
-messung)
+SRSZ 214.110
 § 19 Abs. 1
 
 AGI
@@ -668,8 +739,8 @@ X
 
 59
 
-Gebäudeadressen (amtliche
-Vermessung)
+Gebäudeadressen
+(amtliche Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
@@ -686,13 +757,11 @@ X
 
 60
 
-Dauernde Bodenverschiebungen (amtliche Vermessung)
+Dauernde Bodenverschiebungen (amtliche
+Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
-SRSZ 400.100
-§ 17 Abs. 3
-
 AGI
 
 X
@@ -705,8 +774,7 @@ X
 
 61
 
-Hoheitsgrenzen (amtliche
-Vermessung)
+Hoheitsgrenzen (amtliche Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
@@ -723,8 +791,9 @@ X
 
 62
 
-Administrative Einteilungen
-(amtliche Vermessung)
+Administrative Einteilungen (amtliche
+Vermessung)
+Rohrleitungen (amtliche Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
@@ -740,8 +809,6 @@ X
 X
 
 63
-
-Rohrleitungen (amtliche Vermessung)
 
 SRSZ 214.110
 § 19 Abs. 1
@@ -763,17 +830,49 @@ Inventar Trinkwasserversorgung in Notlagen
 SRSZ 451.100
 § 24
 SRSZ 451.111
-§ 15 Abs. 2
-Bst. d, e
+§ 15 Abs. 2 Bst. d,
+e
 
 AfU
 
 B
 
-SRSZ 442.110
-§8
-SRSZ 442.111
-§7
+Identifikator
+
+Freie Nutzung und
+Weitergabe
+
+SRSZ 214.110
+§ 19 Abs. 1
+
+ÖREB Kataster
+
+Höhen (amtliche
+Vermessung)
+
+SRSZ 400.100
+§ 17 Abs. 3
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
+
+Georeferenzdaten
+
+Rechtsgrundlage
+
+Zugangsberechtigungsstufe
+
+214.111
+Bezeichnung
+
+66
+
+Velowegnetze kantonal
+
+SRSZ 444.100
+§§ 3, 5
 
 TBA
 
@@ -785,10 +884,10 @@ X
 
 67A
 
-SRSZ 442.110
-§8
-SRSZ 442.111
-§8
+Velowegnetze kommunal
+
+SRSZ 444.100
+§§ 3, 6
 
 Gemeinden
 [TBA]
@@ -820,22 +919,22 @@ Richtpläne der Kantone
 
 SRSZ 400.100
 §§ 5-9
-SRSZ 400.111
-§§ 4, 5
-
 ARE
 
 A
 
 X
 
-Nutzungsplanung kantonal
-(Siedlung)
+SRSZ 400.111
+§§ 4, 5
+Nutzungsplanung kantonal (Siedlung)
 
 SRSZ 400.100
 § 10
 SRSZ 400.111
 § 6 Abs. 1
+
+Nutzungsplanung kantonal (Strassen)
 
 ARE
 
@@ -849,14 +948,6 @@ X
 
 73A
 
-Nutzungsplanung kantonal
-(Strassen)
-
-SRSZ 400.100
-§ 10
-SRSZ 400.111
-§ 6 Abs. 2
-
 TBA
 
 X
@@ -869,13 +960,61 @@ X
 
 73B
 
-Nutzungsplanung kantonal
-(Natur- und Heimatschutz)
-
 SRSZ 400.100
 § 10
 SRSZ 400.111
+§ 6 Abs. 2
+
+SRSZ 1.2.2025
+
+69
+
+9
+
+SRSZ 400.111
+§§ 13-21
+Stand der Erschliessung
+
+SRSZ 400.100
+§ 15
+
+Planungszonen kantonal (Siedlung)
+
+SRSZ 400.100
+§ 12
+SRSZ 400.111
+§6
+
+Identifikator
+
+SRSZ 400.100
+§§ 15-16
+
+Download-Dienst
+
+Nutzungsplanung kommunal
+
+SRSZ 400.111
 § 6 Abs. 3
+
+Freie Nutzung und
+Weitergabe
+
+SRSZ 400.100
+§ 10
+
+Zugangsberechtigungsstufe
+
+Nutzungsplanung kantonal (Natur- und Heimatschutz)
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
+
+ÖREB Kataster
+
+Rechtsgrundlage
 
 AWN
 
@@ -889,95 +1028,8 @@ X
 
 73C
 
-Velowegnetze
-
-Velowegnetze kommunal
-
-8
-
-Rechtsgrundlage
-
-Identifikator
-
-Zugangsberechtigungsstufe
-
-Bezeichnung
-
-ÖREB Kataster
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
-Georeferenzdaten
-
-214.111
-
-66
-
-69
-
 Gemeinden
 [ARE]
-
-Stand der Erschliessung
-
-SRSZ 400.100
-§ 15
-
-Gemeinden
-[ARE]
-
-Planungszonen kantonal
-(Siedlung)
-
-SRSZ 400.100
-§ 12
-SRSZ 400.111
-§6
-
-ARE
-
-Planungszonen kantonal
-(Strassen)
-
-SRSZ 400.100
-§ 12
-
-Planungszonen kantonal
-(Natur- und Heimatschutz)
-
-Identifikator
-
-SRSZ 400.100
-§§ 15-16
-SRSZ 400.111
-§§ 13-21
-
-Download-Dienst
-
-Nutzungsplanung kommunal
-
-Freie Nutzung
-und Weitergabe
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
-Zugangsberechtigungsstufe
-
-Rechtsgrundlage
-
-ÖREB Kataster
-
-Bezeichnung
-
-Georeferenzdaten
-
-214.111
 
 X
 
@@ -997,6 +1049,15 @@ X
 
 74
 
+Georeferenzdaten
+
+Bezeichnung
+
+Gemeinden
+[ARE]
+
+ARE
+
 X
 
 A
@@ -1006,6 +1067,11 @@ X
 X
 
 76A
+
+Planungszonen kantonal (Strassen)
+
+SRSZ 400.100
+§ 12
 
 TBA
 
@@ -1018,6 +1084,9 @@ X
 X
 
 76B
+
+Planungszonen kantonal (Natur- und Heimatschutz)
+Planungszonen kommunal
 
 SRSZ 400.100
 § 12
@@ -1033,8 +1102,6 @@ X
 X
 
 76C
-
-Planungszonen kommunal
 
 SRSZ 400.100
 § 14
@@ -1052,8 +1119,17 @@ X
 
 76D
 
-Fuss- und Wanderwegnetze
-(Hauptwanderwege)
+Fuss- und Wanderwegnetze (Hauptwanderwege)
+Fuss- und Wanderwegnetze kommunal (Verbindungs- und kommunale Wanderwege)
+Schutz vor Naturereignissen: Geschiebemessnetz (SOLID) –
+Standorte der Messstellen
+Schutz vor Naturereignissen: Schutzbautenkataster Wasser
+Schutz vor Naturereignissen:
+Schutzbautenkataster
+übrige Prozesse
+Schutz vor Naturereignissen: Standorte der
+Messstationen für
+Frühwarndienste
 
 SRSZ 443.210
 §§ 1, 4, 5, 6
@@ -1068,13 +1144,6 @@ X
 
 79A
 
-Fuss- und Wanderwegnetze
-kommunal (Verbindungs- und
-kommunale Wanderwege)
-
-SRSZ 443.210
-§§ 1, 4, 8, 10, 11
-
 Gemeinden
 [TBA]
 
@@ -1086,13 +1155,6 @@ X
 
 79B
 
-Schutz vor Naturereignissen:
-Geschiebemessnetz (SOLID)
-– Standorte der Messstellen
-
-SRSZ 451.100
-§ 45
-
 Werkeigentümer
 [AfG]
 
@@ -1101,9 +1163,6 @@ A
 X
 
 81A
-
-Schutz vor Naturereignissen: SRSZ 451.100
-Schutzbautenkataster Wasser § 41b
 
 Bezirke
 [AfG]
@@ -1114,13 +1173,6 @@ X
 
 81B
 
-Schutz vor Naturereignissen:
-Schutzbautenkataster übrige
-Prozesse
-
-SRSZ 313.111
-§ 5 Bst. i
-
 AWN
 
 A
@@ -1128,13 +1180,6 @@ A
 X
 
 81C
-
-Schutz vor Naturereignissen:
-Standorte der Messstationen
-für Frühwarndienste
-
-SRSZ 313.111
-§ 5 Bst. i
 
 AWN
 
@@ -1144,14 +1189,62 @@ X
 
 81D
 
-Einschränkungen für die Binnenschifffahrt
+10
+
+SRSZ 443.210
+§§ 1, 4, 8, 10, 11
+
+SRSZ 451.100
+§ 45
+
+SRSZ 451.100
+§ 41b
+SRSZ 313.111
+§ 5 Bst. i
+
+SRSZ 313.111
+§ 5 Bst. i
+
+214.111
+
+Abfallanlagen
+
+Kataster der belasteten
+Standorte
+
+SRSZ 711.111
+§ 58,
+§ 62 Abs. 3
+
+Identifikator
+
+Risikokataster (Erhebungen der Kantone)
+
+SRSZ 784.322.1
+Art. 1–8
+SRSZ 711.111
+§ 54
+
+Download-Dienst
+
+SRSZ 784.321.1
+Art. 8–14
+
+Freie Nutzung und
+Weitergabe
 
 SRSZ 784.210
 §3
-SRSZ 784.321.1
-Art. 8–14
-SRSZ 784.322.1
-Art. 1–8
+
+Zugangsberechtigungsstufe
+
+Einschränkungen für
+die Binnenschifffahrt
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
 
 VA
 
@@ -1159,21 +1252,13 @@ A
 
 X
 
-Risikokataster (Erhebungen
-der Kantone)
+X
 
-SRSZ 711.111
-§ 54
+100
 
 AfU
 
 B
-
-Abfallanlagen
-
-SRSZ 711.111
-§ 58,
-§ 62 Abs. 3
 
 AfU
 
@@ -1185,13 +1270,6 @@ X
 
 114
 
-SRSZ 711.110
-§ 14
-SRSZ 711.111
-§ 64
-
-AfU
-
 A
 
 X
@@ -1199,46 +1277,6 @@ X
 X
 
 116
-
-Kataster der belasteten
-Standorte
-
-SRSZ 1.2.2022
-
-X
-
-X
-
-100
-
-113
-
-9
-
-Download-Dienst
-
-Identifikator
-
-SRSZ 711.110
-§ 16
-SRSZ 711.111
-§ 7, § 12 Abs. 3
-Bst. a
-
-Freie Nutzung
-und Weitergabe
-
-Kantonale Erhebungen der
-Luftbelastung (Messnetze)
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
-Zugangsberechtigungsstufe
-
-Rechtsgrundlage
 
 AfU
 
@@ -1252,13 +1290,33 @@ X
 
 ÖREB Kataster
 
-Bezeichnung
+Rechtsgrundlage
 
 Georeferenzdaten
 
-214.111
+Bezeichnung
 
-Ergebnisse kantonale Überwachung Bodenbelastung
+113
+
+SRSZ 711.110
+§ 14
+SRSZ 711.111
+§ 64
+
+AfU
+
+X
+
+Kantonale Erhebungen
+der Luftbelastung
+(Messnetze)
+
+SRSZ 711.110
+§ 16
+
+Ergebnisse kantonale
+Überwachung Bodenbelastung
+Regionale Entwässerungsplanung REP
 
 SRSZ 711.111
 §§ 7, 43
@@ -1268,8 +1326,6 @@ AfU
 A
 
 X
-
-Regionale Entwässerungsplanung REP
 
 SRSZ 712.110
 § 10 Abs. 3
@@ -1291,8 +1347,6 @@ SRSZ 712.110
 § 10 Abs. 1,
 § 12 Abs. 1,
 § 13 Abs. 1
-SRSZ 451.111
-§ 8 Bst. d
 
 Gemeinden
 [AfG]
@@ -1305,11 +1359,6 @@ X
 
 129
 
-SRSZ 712.110
-§§ 20, 21
-SRSZ 451.111
-§ 26
-
 AfU
 
 A
@@ -1320,12 +1369,31 @@ X
 
 130
 
+SRSZ 711.111
+§ 7, § 12 Abs. 3
+Bst. a
+
+125
+
+SRSZ 451.111
+§ 8 Bst. d
+Gewässerschutzbereiche
+
+SRSZ 712.110
+§§ 20, 21
+SRSZ 451.111
+§ 26
+
+Grundwasserschutzzonen
+
 SRSZ 712.110
 §§ 20, 22, 51
 SRSZ 451.111
 § 15 Abs. 2 Bst. h
 
-AfU
+Grundwasserschutzareale
+
+SRSZ 1.2.2025
 
 X
 
@@ -1336,11 +1404,6 @@ X
 X
 
 131
-
-SRSZ 712.110
-§§ 20, 21
-SRSZ 451.111
-§ 27
 
 AfU
 
@@ -1354,7 +1417,15 @@ X
 
 132
 
-Wasserqualität (weitere Erhebungen)
+SRSZ 712.110
+§§ 20, 21
+SRSZ 451.111
+§ 27
+
+Wasserqualität (weitere
+Erhebungen)
+
+AfU
 
 SRSZ 451.111
 §7
@@ -1363,33 +1434,14 @@ AfG
 
 B
 
-Hydrologische Verhältnisse
-(weitere Erhebungen)
+134
+11
 
-SRSZ 451.111
-§ 15 Abs. 2 Bst. e
-
-AfG
-
-A
-
-Trinkwasserversorgung (weitere Erhebungen)
-
-SRSZ 451.100
-§ 24
-SRSZ 451.111
-§ 15 Abs. 2 Bst. e
+X
 
 AfU
 
 B
-
-Grundwasservorkommen
-
-SRSZ 451.100
-§ 24
-SRSZ 451.111
-§ 15 Abs. 2 Bst. e
 
 AfU
 
@@ -1397,8 +1449,60 @@ A
 
 X
 
-Inventar der bestehenden
-Wasserentnahmen
+Identifikator
+
+A
+
+Download-Dienst
+
+AfG
+
+136
+
+SRSZ 451.100
+§ 24
+SRSZ 451.111
+§ 15 Abs. 2 Bst. e
+
+Grundwasservorkommen
+
+Freie Nutzung und
+Weitergabe
+
+SRSZ 451.111
+§ 15 Abs. 2 Bst. e
+
+Zugangsberechtigungsstufe
+
+Hydrologische Verhältnisse (weitere Erhebungen)
+Trinkwasserversorgung
+(weitere Erhebungen)
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+138
+
+SRSZ 451.100
+§ 24
+SRSZ 451.111
+§ 15 Abs. 2 Bst. e
+
+X
+
+139
+
+Inventar der bestehenden Wasserentnahmen
 
 SRSZ 451.111
 § 11 Bst. f
@@ -1409,13 +1513,11 @@ A
 
 X
 
-Grundwasseraustritte, -fassungen und -anreicherungsanlagen
+Grundwasseraustritte, fassungen und -anreicherungsanlagen
 
 SRSZ 451.111
 § 15 Abs. 2 Bst. e
 und n
-SRSZ 712.110
-§ 22 Abs. 1
 
 AfU
 
@@ -1423,60 +1525,11 @@ A
 
 X
 
-Gewässerschutzbereiche
-
-Grundwasserschutzzonen
-
-Grundwasserschutzareale
-
-10
-
-125
-
-134
-X
-
-136
-
-138
-
-X
-
-139
-
-140
-
-X
-
-141
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
-Lärmbelastungskataster für
-Haupt- und übrige Strassen
-
-SRSZ 711.111
-§ 31 Abs. 1,
-§ 32 Abs. 2 Bst. a
-
 TBA
 
-Lärmempfindlichkeitsstufen
-(in Nutzungszonen)
+A
 
-SRSZ 711.111
-§§ 26, 29b
-
-Gemeinden
-[ARE]
-
-Rebbaukataster
-
-SRSZ 312.711
-§ 1 Abs. 2 Bst. c
+X
 
 A
 
@@ -1496,12 +1549,6 @@ X
 
 151
 
-Landwirtschaftliche Kulturflä- SRSZ 312.100
-chen
-§§ 4, 12
-SRSZ 312.111
-§ 22
-
 AFL
 
 A
@@ -1511,11 +1558,6 @@ X
 X
 
 153
-
-Gebietsüberwachung besonders gefährlicher Schadorganismen
-
-SRSZ 312.100
-§ 11 Abs. 1
 
 AFL
 
@@ -1527,12 +1569,66 @@ X
 
 154
 
+140
+
+X
+
+141
+
+SRSZ 712.110
+§ 22 Abs. 1
+Lärmbelastungskataster für Haupt- und übrige Strassen
+
+SRSZ 711.111
+§ 31 Abs. 1,
+§ 32 Abs. 2 Bst. a
+
+Lärmempfindlichkeitsstufen (in Nutzungszonen)
+Rebbaukataster
+
+SRSZ 711.111
+§§ 26, 29b
+
+Landwirtschaftliche
+Kulturflächen
+
+SRSZ 312.100
+§§ 4, 12
+
+SRSZ 312.711
+§ 1 Abs. 2 Bst. c
+
+SRSZ 312.111
+§ 22
+Gebietsüberwachung
+besonders gefährlicher
+Schadorganismen
 Statische Waldgrenzen
+
+SRSZ 312.100
+§ 11 Abs. 1
+
+SRSZ 400.100
+§ 52,
+§ 67 Abs. 1
+SRSZ 400.111
+§ 35
+
+12
+
+X
 
 SRSZ 313.110
 §2
 SRSZ 400.111
 § 35 Abs. 1
+
+Waldabstandslinien
+
+Gemeinden
+[ARE]
+
+144
 
 AWN
 
@@ -1545,12 +1641,6 @@ X
 X
 
 157
-
-SRSZ 400.100
-§ 52,
-§ 67 Abs. 1
-SRSZ 400.111
-§ 35
 
 Gemeinden
 [AWN]
@@ -1565,6 +1655,32 @@ X
 
 159
 
+214.111
+Freie Nutzung und
+Weitergabe
+
+Download-Dienst
+
+Identifikator
+
+SRSZ 313.110
+§ 9,
+§ 12 Abs. 1,
+§ 19 Abs. 3 Ziff. 4
+
+Zugangsberechtigungsstufe
+
+Waldreservate
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
 X
 
 A
@@ -1575,6 +1691,8 @@ X
 
 160
 
+AWN
+
 A
 
 X
@@ -1583,11 +1701,7 @@ X
 
 161
 
-SRSZ 313.110
-§ 7a,
-§ 19 Abs. 3 Ziff. 1 AWN
-SRSZ 313.111
-§ 5 Abs. 2 Bst. i
+AWN
 
 A
 
@@ -1595,12 +1709,7 @@ X
 
 166
 
-Gefahrenkataster (Ereigniska- SRSZ 313.110
-taster)
-§ 7a,
-§ 19 Abs. 3 Ziff. 1 AWN
-SRSZ 313.111
-§ 5 Abs. 2 Bst. i
+AWN
 
 A
 
@@ -1608,51 +1717,39 @@ X
 
 167
 
-Waldabstandslinien
-
-Waldreservate
-
-SRSZ 313.110
-§ 9,
-§ 12 Abs. 1,
 AWN
-§ 19 Abs. 3 Ziff. 4
-SRSZ 313.111
-§ 11
-
-Forstliche Planung (Standort- SRSZ 313.110
-verhältnisse, Waldfunktionen) §§ 9, 10,
-§ 19 Abs. 3 Ziff. 3 AWN
-SRSZ 313.111
-§§ 11, 12
-Gefahrenkarten
-
-X
-
-Identifikator
-
-X
-
-Download-Dienst
-
-A
-
-ÖREB Kataster
-
-Freie Nutzung
-und Weitergabe
-
-Rechtsgrundlage
-
-Zugangsberechtigungsstufe
-
-Bezeichnung
 
 Georeferenzdaten
 
-214.111
+Bezeichnung
 
-144
+SRSZ 313.111
+§ 11
+Forstliche Planung
+(Standortverhältnisse,
+Waldfunktionen)
+
+SRSZ 313.110
+§§ 9, 10,
+§ 19 Abs. 3 Ziff. 3
+SRSZ 313.111
+§§ 11, 12
+
+Gefahrenkarten
+
+SRSZ 313.110
+§ 7a,
+§ 19 Abs. 3 Ziff. 1
+SRSZ 313.111
+§ 5 Abs. 2 Bst. i
+
+Gefahrenkataster (Ereigniskataster)
+
+SRSZ 313.110
+§ 7a,
+§ 19 Abs. 3 Ziff. 1
+SRSZ 313.111
+§ 5 Abs. 2 Bst. i
 
 Jagdbanngebiete kantonal
 
@@ -1684,17 +1781,6 @@ X
 
 172
 
-SRSZ 1.2.2022
-
-11
-
-Freie Nutzung
-und Weitergabe
-
-Download-Dienst
-
-Identifikator
-
 Fischschongebiete
 
 SRSZ 771.110
@@ -1719,8 +1805,7 @@ LABURK
 
 B
 
-Stromversorgungssicherheit:
-Netzgebiete
+Stromversorgungssicherheit: Netzgebiete
 
 SRSZ 420.410
 § 2 Abs. 2
@@ -1750,7 +1835,9 @@ X
 
 184
 
-Rodungen und Rodungsersatz SRSZ 313.110
+Rodungen und Rodungsersatz
+
+SRSZ 313.110
 §4
 
 AWN
@@ -1761,7 +1848,8 @@ X
 
 185
 
-Pärke von nationaler Bedeutung
+Pärke von nationaler
+Bedeutung
 
 SR 451
 Art. 23e–23h
@@ -1774,8 +1862,14 @@ X
 
 187
 
-Kantonales Inventar der Kulturgüter von regionaler und
-lokaler Bedeutung
+Kantonales Inventar
+der Kulturgüter von regionaler und lokaler
+Bedeutung
+Kantonales Inventar
+der Trockenwiesen und
+-weiden von nationaler,
+regionaler und lokaler
+Bedeutung
 
 SRSZ 720.100
 §9
@@ -1788,12 +1882,6 @@ X
 
 188
 
-Kantonales Inventar der Trockenwiesen und -weiden von
-nationaler, regionaler und lokaler Bedeutung
-
-SRSZ 721.110
-§4
-
 Gemeinden
 [AWN]
 
@@ -1801,9 +1889,36 @@ A
 
 X
 
+SRSZ 1.2.2025
+
+SRSZ 721.110
+§4
+
+182
+
 X
 
 189
+
+13
+
+Rechtsgrundlage
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
+
+ÖREB Kataster
+
+Zugangsberechtigungsstufe
+
+Freie Nutzung und
+Weitergabe
+
+Download-Dienst
+
+Identifikator
 
 Gewässerraum
 
@@ -1823,14 +1938,10 @@ X
 
 190A
 
-Gewässerraum in kantonalen
-Nutzungsplänen (Natur- und
-Heimatschutz)
+Gewässerraum in kantonalen Nutzungsplänen (Natur- und Heimatschutz)
 
 SRSZ 400.100
 § 10 i.V.m. § 17
-SRSZ 400.111
-§ 6 Abs. 3
 
 AWN
 [AfG]
@@ -1841,15 +1952,14 @@ A
 
 X
 
-X 190B
+X
 
-Gewässerraum in kantonalen
-Nutzungsplänen (Siedlung)
+190B
+
+Gewässerraum in kantonalen Nutzungsplänen (Siedlung)
 
 SRSZ 400.100
 § 10 i.V.m. § 17
-SRSZ 400.111
-§ 6 Abs. 1
 
 ARE
 [AfG]
@@ -1862,13 +1972,12 @@ X
 
 X
 
-Gewässerraum in kantonalen
-Nutzungsplänen (Strassen)
+190C
+
+Gewässerraum in kantonalen Nutzungsplänen (Strassen)
 
 SRSZ 400.100
 § 10 i.V.m. § 17
-SRSZ 400.111
-§ 6 Abs. 2
 
 TBA
 [AfG]
@@ -1879,16 +1988,14 @@ A
 
 X
 
-X 190D
+X
 
-Planung der Revitalisierung
-von Fliessgewässern
+190D
+
+Planung der Revitalisierung von Fliessgewässern
 
 SRSZ 451.100
 § 42a
-SRSZ 451.111
-§ 9 Bst. b
-
 AfG
 
 A
@@ -1899,14 +2006,11 @@ X
 
 191A
 
-Planung der Revitalisierung
-von stehenden Gewässern
+Planung der Revitalisierung von stehenden
+Gewässern
 
 SRSZ 451.100
 § 42a
-SRSZ 451.111
-§ 9 Bst. a
-
 AfG
 
 A
@@ -1918,6 +2022,8 @@ X
 191B
 
 Planung und Berichterstattung der Sanierung Wasserkraft
+Stauanlagen unter
+kantonaler Aufsicht
 
 SRSZ 451.111
 § 13
@@ -1928,9 +2034,6 @@ A
 
 X
 
-Stauanlagen unter kantonaler
-Aufsicht
-
 SRSZ 451.100
 §5
 
@@ -1940,48 +2043,16 @@ A
 
 X
 
-12
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-214.111
-
-182
-
-190C
-
-192
 X
 
 194
 
-Freie Nutzung
-und Weitergabe
-
-Download-Dienst
-
-Identifikator
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
 Ruhezonen für Wildtiere
 (inkl. Routennetz)
+Nutzungseinschränkungen bei belasteten
+Böden
+Lage und angrenzende
+Bereiche gemäss Störfallverordnung (Erhebungen der Kantone)
 
 SRSZ 761.100
 § 5 Abs. 2
@@ -1996,9 +2067,6 @@ X
 
 195
 
-Nutzungseinschränkungen
-bei belasteten Böden
-
 SRSZ 711.111
 § 43
 
@@ -2012,43 +2080,64 @@ X
 
 199
 
-Lage und angrenzende Bereiche gemäss Störfallverordnung (Erhebungen der Kantone)
-
-SRSZ 711.111
-§ 54
-
 AfU
 
 A
 
 X
 
-ÖREB Kataster
+14
 
-Rechtsgrundlage
+SRSZ 400.111
+§ 6 Abs. 3
+
+SRSZ 400.111
+§ 6 Abs. 1
+
+SRSZ 400.111
+§ 6 Abs. 2
+
+SRSZ 451.111
+§ 9 Bst. b
+
+SRSZ 451.111
+§ 9 Bst. a
+
+SRSZ 711.111
+§ 54
 
 Georeferenzdaten
 
 Bezeichnung
 
-Zugangsberechtigungsstufe
-
-214.111
+192
 
 210
 
 Bezirke
 [Grundbuchinspektor]
 
-Fixpunkte LFP2, HFP2,
-LFP3, HFP3 (amtliche Vermessung) – kantonale Erweiterungen
-
-SRSZ 214.110
-§ 19 Abs. 2
-
-Bodenbedeckung (amtliche
-Vermessung) – kantonale Erweiterungen
-Einzelobjekte (amtliche Vermessung) – kantonale Erweiterungen
+Fixpunkte LFP2,
+HFP2, LFP3, HFP3
+(amtliche Vermessung)
+- kantonale Erweiterungen
+Bodenbedeckung (amtliche Vermessung) kantonale Erweiterungen
+Einzelobjekte (amtliche Vermessung) kantonale Erweiterungen
+Höhen (amtliche
+Vermessung) - kantonale Erweiterungen
+Nomenklatur (amtliche
+Vermessung) - kantonale Erweiterungen
+Liegenschaften (amtliche Vermessung) kantonale Erweiterungen
+Gebäudeadressen
+(amtliche Vermessung)
+- kantonale Erweiterungen
+Dauernde Bodenverschiebung (amtliche
+Vermessung) - kantonale Erweiterungen
+Hoheitsgrenzen (amtliche Vermessung) kantonale Erweiterungen
+Administrative Einteilungen (amtliche
+Vermessung) - kantonale Erweiterungen
+Rohrleitungen (amtliche Vermessung) kantonale Erweiterungen
+SRSZ 1.2.2025
 
 A
 
@@ -2071,22 +2160,25 @@ Stelle
 [Amtsstelle
 des Kantons]
 
-Zugangsberechtigungsstufe
+Zugangs-berechtigungsstufe
 
 zugeordnete
 Rechtsgrundlagen
 
-ÖREB Kataste
+ÖREB Kataster
 
 Bezeichnung
 
 Georeferenzdatensatz
 
+214.111
 Anhang 2: Katalog der Geobasisdaten des kantonalen Rechts nach § 1 Abs. 2
 Bst. b KGeoiV20
 
 1-SZ
 
+SRSZ 214.110
+§ 19 Abs. 2
 AGI
 
 X
@@ -2098,9 +2190,6 @@ X
 X
 
 2-SZ
-
-SRSZ 214.110
-§ 19 Abs. 2
 
 AGI
 
@@ -2114,9 +2203,6 @@ X
 
 3-SZ
 
-SRSZ 214.110
-§ 19 Abs. 2
-
 AGI
 
 X
@@ -2129,9 +2215,8 @@ X
 
 4-SZ
 
-Höhen (amtliche VermesSRSZ 214.110
-sung) – kantonale Erweiterun- § 19 Abs. 2
-gen
+SRSZ 214.110
+§ 19 Abs. 2
 
 AGI
 
@@ -2145,7 +2230,8 @@ X
 
 5-SZ
 
-Nomenklatur (amtliche Vermessung) – kantonale Erweiterungen
+SRSZ 214.110
+§ 19 Abs. 2
 
 AGI
 
@@ -2159,10 +2245,6 @@ X
 
 6-SZ
 
-Liegenschaften (amtliche Ver- SRSZ 214.110
-messung) – kantonale Erwei- § 19 Abs. 2
-terungen
-
 AGI
 
 X
@@ -2174,9 +2256,6 @@ X
 X
 
 7-SZ
-
-Gebäudeadressen (amtliche
-Vermessung) – kantonale Erweiterungen
 
 AGI
 
@@ -2190,31 +2269,6 @@ X
 
 8-SZ
 
-SRSZ 1.2.2022
-
-SRSZ 214.110
-§ 19 Abs. 2
-
-SRSZ 214.110
-§ 19 Abs. 2
-
-13
-
-Zugangsberechtigungsstufe
-
-Freie Nutzung und
-Weitergabe
-
-Download-Dienst
-
-Identifikator
-
-Bezeichnung
-
-Dauernde Bodenverschiebung SRSZ 214.110
-(amtliche Vermessung) – kan- § 19 Abs. 2
-tonale Erweiterungen
-
 AGI
 
 X
@@ -2227,9 +2281,6 @@ X
 
 9-SZ
 
-Hoheitsgrenzen (amtliche
-Vermessung) – kantonale Erweiterungen
-
 AGI
 
 X
@@ -2238,12 +2289,9 @@ A
 
 X
 
-X 10-SZ
+X
 
-Administrative Einteilungen
-SRSZ 214.110
-(amtliche Vermessung) – kan- § 19 Abs. 2
-tonale Erweiterungen
+10-SZ
 
 AGI
 
@@ -2257,11 +2305,6 @@ X
 
 11-SZ
 
-Rohrleitungen (amtliche Vermessung) – kantonale Erweiterungen
-
-SRSZ 214.110
-§ 19 Abs. 2
-
 AGI
 
 X
@@ -2274,12 +2317,31 @@ X
 
 12-SZ
 
-Bergregal und Untergrund
+SRSZ 214.110
+§ 19 Abs. 2
 
-SRSZ 215.110
-§§ 3, 5
-SRSZ 215.111
-§4
+SRSZ 214.110
+§ 19 Abs. 2
+
+SRSZ 214.110
+§ 19 Abs. 2
+
+SRSZ 214.110
+§ 19 Abs. 2
+
+SRSZ 214.110
+§ 19 Abs. 2
+
+SRSZ 214.110
+§ 19 Abs. 2
+
+SRSZ 214.110
+§ 19 Abs. 2
+
+SRSZ 214.110
+§ 19 Abs. 2
+
+15
 
 ARE
 
@@ -2287,12 +2349,9 @@ A
 
 X
 
-X 13-SZ
+X
 
-SRSZ 250.100
-§1
-SRSZ 250.311
-§ 2 Abs. 1
+13-SZ
 
 AJV
 
@@ -2300,59 +2359,82 @@ A
 
 X
 
-X 14-SZ
+X
 
-Bezirke
-[Betreibungs- und
-Konkursinspektor]
+14-SZ
 
 A
 
 X
 
-X 15-SZ
+X
 
-Sicherheitsstützpunkt
+15-SZ
+
+A
+
+X
+
+X
+
+16-SZ
+
+SRSZ 250.100
+§1
+SRSZ 250.311
+§ 2 Abs. 1
 
 Konkurskreise
 
-zugeordnete
-Rechtsgrundlagen
+Identifikator
 
-SRSZ 214.110
-§ 19 Abs. 2
+Sicherheitsstützpunkt
 
-SRSZ 270.110
-§ 2, 11
+Download-Dienst
 
-ÖREB Kataste
+SRSZ 215.111
+§4
+
+Freie Nutzung und
+Weitergabe
+
+SRSZ 215.110
+§§ 3, 5
+
+Zugangs-berechtigungsstufe
+
+Bergregal und Untergrund
 
 zuständige
 Stelle
 [Amtsstelle
 des Kantons]
 
+ÖREB Kataster
+
+zugeordnete
+Rechtsgrundlagen
+
 Georeferenzdatensatz
 
-214.111
+Bezeichnung
 
-Sammelstellen für Tierkörper
-(kommunal)
+SRSZ 270.110
+§ 2, 11
+
+Bezirke
+[Betreibungsund Konkursinspektor]
+Gemeinden
+[Kantonstierarzt]
+
+Sammelstellen für
+Tierkörper (kommunal)
 
 SRSZ 312.420
 § 12 Abs. 2
 
-Gemeinden
-[Kantonstierarzt]
-
-A
-
-X
-
-X 16-SZ
-
-Sammelstellen für Tierkörper
-(regional)
+Sammelstellen für
+Tierkörper (regional)
 
 SRSZ 312.421
 § 3 Abs. 1
@@ -2364,6 +2446,8 @@ A
 X
 
 X
+
+17-SZ
 
 Notschlachtlokale und
 Schlachtanlagen
@@ -2377,15 +2461,15 @@ A
 
 X
 
-X 18-SZ
+X
+
+18-SZ
 
 Forstkreise und Forstreviere
 
 SRSZ 313.110
 § 19 Abs. 2
 Ziff. 7
-SRSZ 313.111
-§2
 
 AWN
 
@@ -2393,8 +2477,16 @@ A
 
 X
 
-X 19-SZ
+X
 
+19-SZ
+
+X
+
+22-SZ
+
+SRSZ 313.111
+§2
 Soziale Einrichtungen
 
 SRSZ 380.300
@@ -2405,8 +2497,6 @@ AGS
 A
 
 X
-
-X 22-SZ
 
 Richtpläne der Gemeinden
 
@@ -2420,8 +2510,6 @@ A
 
 X
 
-23-SZ
-
 Stockgrenze
 
 SRSZ 400.111
@@ -2433,13 +2521,37 @@ A
 
 X
 
-X 24-SZ
+X
 
-14
+24-SZ
 
-17-SZ
+Hauptstrassen (Kantonsstrassen)
 
-Verbindungsstrassen (Verzeichnis für Beitragszahlungen)
+SRSZ 442.110
+§ 5,
+§ 12 Abs. 1
+
+TBA
+
+A
+
+X
+
+X
+
+25-SZ
+
+X
+
+23-SZ
+
+SRSZ 442.111
+§ 10
+Verbindungsstrassen
+(Verzeichnis für Beitragszahlungen)
+Nebenstrassen (Bezirk)
+
+16
 
 SRSZ 442.110
 §6
@@ -2448,8 +2560,6 @@ TBA
 
 B
 
-Nebenstrassen (Bezirk)
-
 SRSZ 442.110
 § 6 Abs. 2,
 § 7 Abs. 2
@@ -2459,13 +2569,80 @@ Bezirke
 
 A
 
+26-SZ
+
 X
 
 X
+
+27-SZ
+
+SRSZ 451.111
+§4
+Öffentliche Gewässer
+(Hoheit Bezirk)
+
+SRSZ 451.100
+§ 6 Abs. 3
+SRSZ 451.111
+§4
+
+Wärmenutzung aus
+Wasser
+
+SRSZ 451.111
+§ 15 Abs. 2 Bst. n
+
+Perimeterpläne Wuhrkorporationen (Pflichtenkreis)
+Strandbodenbenützung
+(öffentliche Gewässer)
+
+SRSZ 451.100
+§ 50
+
+Strandbodenbenützung
+(fliessende öffentliche
+Gewässer)
+Sirenenstandorte und
+Beschallungsbereiche
+
+SRSZ 454.110
+§§ 10 ff.
+
+SRSZ 454.110
+§§ 6 ff.
+
+SRSZ 512.100
+§ 5 Abs. 1,
+§ 23;
+SRSZ 711.111
+§ 57
+
+Identifikator
+
+SRSZ 451.100
+§ 6 Abs. 3
+
+Download-Dienst
+
+Öffentliche Gewässer
+(Hoheit Kanton)
+
+Freie Nutzung und
+Weitergabe
 
 SRSZ 442.110
 § 6 Abs. 2,
 § 7 Abs. 2
+
+Zugangs-berechtigungsstufe
+
+Nebenstrassen (Gemeinde)
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
 
 Gemeinden
 [TBA]
@@ -2474,15 +2651,9 @@ A
 
 X
 
-X 28-SZ
+X
 
-Öffentliche Gewässer (Hoheit
-Kanton)
-
-SRSZ 451.100
-§ 6 Abs. 3
-SRSZ 451.111
-§4
+28-SZ
 
 AfG
 
@@ -2490,15 +2661,9 @@ A
 
 X
 
-X 29-SZ
+X
 
-Öffentliche Gewässer (Hoheit
-Bezirk)
-
-SRSZ 451.100
-§ 6 Abs. 3
-SRSZ 451.111
-§4
+29-SZ
 
 Bezirke
 [AfG]
@@ -2507,13 +2672,11 @@ A
 
 X
 
-X 30-SZ
+X
 
-Wärmenutzung aus Wasser
+30-SZ
 
-SRSZ 451.111
 AfU
-§ 15 Abs. 2 Bst. n
 
 A
 
@@ -2521,10 +2684,7 @@ X
 
 X
 
-Perimeterpläne Wuhrkorporationen (Pflichtenkreis)
-
-SRSZ 451.100
-§ 50
+31-SZ
 
 Bezirke
 [AfG]
@@ -2533,12 +2693,9 @@ A
 
 X
 
-X 32-SZ
+X
 
-Strandbodenbenützung (öffentliche Gewässer)
-
-SRSZ 454.110
-§§ 6 ff.
+32-SZ
 
 VA
 
@@ -2553,18 +2710,29 @@ B
 
 34-SZ
 
-SRSZ 512.100
-§ 5 Abs. 1,
-§ 23;
-SRSZ 711.111
-§ 57
-
 Gemeinden
 [AMFZ]
 
 A
 
-Schutzräume und Schutzanlagen
+ÖREB Kataster
+
+zugeordnete
+Rechtsgrundlagen
+
+Georeferenzdatensatz
+
+214.111
+Bezeichnung
+
+X
+
+X
+
+36-SZ
+
+Schutzräume und
+Schutzanlagen
 
 SRSZ 512.100
 § 21
@@ -2575,7 +2743,9 @@ B
 
 37-SZ
 
-Beurteilungsgebiete für Steuerung Schutzraumbau
+Beurteilungsgebiete
+für Steuerung Schutzraumbau
+Zuweisungsplan (ZUPLA)
 
 SRSZ 512.111
 § 5 Abs. 2 Bst. g
@@ -2585,8 +2755,6 @@ AMFZ
 B
 
 38-SZ
-
-Zuweisungsplan (ZUPLA)
 
 SRSZ 512.111
 § 22
@@ -2610,6 +2778,7 @@ B
 40-SZ
 
 Anlagen zur Löschwasserversorgung (Hydranten)
+Apotheken und Drogerien
 
 SRSZ 530.110
 § 20 Abs. 2
@@ -2621,68 +2790,8 @@ B
 
 41-SZ
 
-Strandbodenbenützung (flies- SRSZ 454.110
-sende öffentliche Gewässer)
-§§ 10 ff.
-Sirenenstandorte und Beschallungsbereiche
-
-SRSZ 1.2.2022
-
-A
-
-X
-
-Identifikator
-
-X
-
-Download-Dienst
-
-TBA
-
-Freie Nutzung und
-Weitergabe
-
-Hauptstrassen (Kantonsstras- SRSZ 442.110
-sen)
-§ 5,
-§ 12 Abs. 1
-SRSZ 442.111
-§ 10
-
-Nebenstrassen (Gemeinde)
-
-zugeordnete
-Rechtsgrundlagen
-
-Zugangsberechtigungsstufe
-
-Bezeichnung
-
-ÖREB Kataste
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
-Georeferenzdatensatz
-
-214.111
-
-X 25-SZ
-
-26-SZ
-
-X
-
-27-SZ
-
-31-SZ
-
-X 36-SZ
-
-15
+SRSZ 573.211
+§§ 10, 14, 15
 
 AGS
 
@@ -2690,7 +2799,9 @@ A
 
 X
 
-X 43-SZ
+X
+
+43-SZ
 
 Spitäler (innerkantonal)
 
@@ -2703,13 +2814,14 @@ A
 
 X
 
-X 44-SZ
+X
 
-Friedhofplan und Gräberverzeichnis
+44-SZ
 
-SRSZ 575.111
-§ 2 Abs. 3,
-§ 7 Abs. 1
+SRSZ 1.2.2025
+
+17
+
 SRSZ 571.110
 § 17 Abs. 1
 
@@ -2718,8 +2830,40 @@ Gemeinden
 
 B
 
-Einzugsgebiete von Schulen
-(Kindergarten und Primarstufe)
+Identifikator
+
+Download-Dienst
+
+Freie Nutzung und
+Weitergabe
+
+SRSZ 575.111
+§ 2 Abs. 3,
+§ 7 Abs. 1
+
+Zugangs-berechtigungsstufe
+
+Friedhofplan und Gräberverzeichnis
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
+
+ÖREB Kataster
+
+zugeordnete
+Rechtsgrundlagen
+
+Georeferenzdatensatz
+
+Bezeichnung
+
+45-SZ
+
+Einzugsgebiete von
+Schulen (Kindergarten
+und Primarstufe)
 
 SRSZ 611.210
 § 20 Abs. 1,
@@ -2732,10 +2876,12 @@ A
 
 X
 
-X 46-SZ
+X
 
-Einzugsgebiet von Schulen
-(Sekundarstufe I)
+46-SZ
+
+Einzugsgebiet von
+Schulen (Sekundarstufe I)
 
 SRSZ 611.210
 § 20 Abs. 2,
@@ -2750,7 +2896,10 @@ X
 
 X
 
-Einzugsgebiet von Sonderschulen
+47-SZ
+
+Einzugsgebiet von
+Sonderschulen
 
 SRSZ 611.210
 § 20 Abs. 3,
@@ -2762,10 +2911,11 @@ A
 
 X
 
-X 48-SZ
+X
 
-Standorte von Schulanlagen
-(Volksschule)
+48-SZ
+
+Standorte von Schulanlagen (Volksschule)
 
 SRSZ 611.310
 §2
@@ -2776,16 +2926,16 @@ A
 
 X
 
-X 49-SZ
+X
 
-Standorte für Schulanlagen
-(Mittel- und Hochschule)
+49-SZ
+
+Standorte für Schulanlagen (Mittel- und
+Hochschule)
 
 SRSZ 623.110
 § 8 Abs. 1,
 § 37 Abs. 1
-SRSZ 631.410
-§ 9 Abs. 1
 
 AMH
 
@@ -2793,7 +2943,9 @@ A
 
 X
 
-X 50-SZ
+X
+
+50-SZ
 
 AfU
 
@@ -2801,16 +2953,29 @@ A
 
 X
 
-X 53-SZ
+X
 
-Sondier- und Probebohrungen SRSZ 712.110
+53-SZ
+
+SRSZ 631.410
+§ 9 Abs. 1
+Anlagen mit Immissionen hochfrequenter,
+nichtionisierender
+Strahlung
+Sondier- und Probebohrungen
+
+SRSZ 711.111
+§ 70 Bst. e
+
+SRSZ 712.110
 § 29 Abs. 2
 
 AfU
 
 B
 
-Wärmenutzung aus dem Untergrund
+Wärmenutzung aus
+dem Untergrund
 
 SRSZ 712.110
 § 29 Abs. 2
@@ -2821,7 +2986,9 @@ A
 
 X
 
-X 55-SZ
+X
+
+55-SZ
 
 Abbaustellen (kantonale Erweiterung)
 
@@ -2834,10 +3001,13 @@ A
 
 X
 
-X 58-SZ
+X
 
-Einrichtungen für Hofdünger
-und Raufuttersilos
+58-SZ
+
+Einrichtungen für Hofdünger und Raufuttersilos
+Orte archäologischer
+Funde
 
 SRSZ 451.111
 § 17 Abs. 1 Bst. i
@@ -2848,9 +3018,9 @@ A
 
 X
 
-X 60-SZ
+X
 
-Orte archäologischer Funde
+60-SZ
 
 SRSZ 720.100
 §§ 1, 14
@@ -2859,9 +3029,14 @@ AFK
 
 B
 
-Kommunale Inventare der
-schutzwürdigen
+X
+
+61-SZ
+
+Kommunale Inventare
+der schutzwürdigen
 Biotope und Landschaftselemente
+Kantonale Biotopschutzobjekte
 
 SRSZ 721.110
 §§ 2, 4
@@ -2871,62 +3046,11 @@ Gemeinden
 
 A
 
-16
-
-SRSZ 711.111
-§ 70 Bst. e
-
-Identifikator
-
-SRSZ 573.211
-§§ 10, 14, 15
-
-Download-Dienst
-
-Freie Nutzung und
-Weitergabe
-
-Apotheken und Drogerien
-
-Anlagen mit Immissionen
-hochfrequenter, nichtionisierender Strahlung
-
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
-
-ÖREB Kataste
-
-zugeordnete
-Rechtsgrundlagen
-
-Georeferenzdatensatz
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-214.111
-
-45-SZ
-
-47-SZ
-
-54-SZ
-
 X
 
 X
 
-61-SZ
-
-X 62-SZ
-
-SRSZ 721.110
-§ 5,
-§ 6 Abs. 3,
-§ 7 Abs. 2
+62-SZ
 
 AWN
 
@@ -2934,7 +3058,25 @@ A
 
 X
 
-X 65-SZ
+X
+
+65-SZ
+
+18
+
+SRSZ 721.110
+§ 5,
+§ 6 Abs. 3,
+§ 7 Abs. 2
+
+54-SZ
+
+Freie Nutzung und
+Weitergabe
+
+Download-Dienst
+
+Identifikator
 
 Kommunale Biotopschutzobjekte
 
@@ -2950,7 +3092,9 @@ A
 
 X
 
-X 66-SZ
+X
+
+66-SZ
 
 Kantonale Pflanzenschutzreservate
 
@@ -2965,8 +3109,12 @@ X
 
 X
 
-Bauten zur Haltung von Nutz- SRSZ 312.420
-tieren
+67-SZ
+
+Bauten zur Haltung
+von Nutztieren
+
+SRSZ 312.420
 § 4 Bst. a
 
 AFL
@@ -2975,10 +3123,13 @@ A
 
 X
 
-X 68-SZ
+X
 
-Lebensräume von Fischen,
-Krebsen und Fischnährtieren
+68-SZ
+
+Lebensräume von Fischen, Krebsen und
+Fischnährtieren
+Fischbrutanstalten
 
 SRSZ 771.110
 § 21
@@ -2991,7 +3142,48 @@ X
 
 X
 
-Fischbrutanstalten
+71-SZ
+
+AfG
+
+A
+
+X
+
+X
+
+73-SZ
+
+AöV
+
+A
+
+X
+
+X
+
+74-SZ
+
+Schiffskontrolle
+
+B
+
+ÖREB Kataster
+
+zuständige
+Stelle
+[Amtsstelle
+des Kantons]
+
+Georeferenzdatensatz
+
+zugeordnete
+Rechtsgrundlagen
+
+Zugangs-berechtigungsstufe
+
+214.111
+Bezeichnung
 
 SRSZ 771.110
 § 26
@@ -3002,41 +3194,18 @@ SRSZ 772.310.1
 SRSZ 772.421.1
 § 13
 
-AfG
-
-A
-
-X
-
-X 73-SZ
-
-Fahrstreckenplan öffentlicher
-Verkehr
+Fahrstreckenplan öffentlicher Verkehr
 
 SRSZ 781.211
 §2
 
-AöV
-
-A
-
-X
-
-X
-
-Stationierungsplätze für
-Schiffe / Anlagen für die
-Schifffahrt
+Stationierungsplätze
+für Schiffe / Anlagen
+für die Schifffahrt
+Kantonales Gewässernetz
 
 SRSZ 784.311
 §§ 2-4
-
-Schiffskontrolle
-
-B
-
-Kantonales Gewässernetz
-
 SRSZ 451.100
 § 42a
 
@@ -3047,20 +3216,27 @@ Wasserpflanzen
 SRSZ 451.111
 § 7 Abs. 2 Bst. c
 
-Radroutenkonzept
+Wildtierlebensräume
 
-67-SZ
+SRSZ 761.100
+§ 45
 
-71-SZ
+Sportanlagen
 
-74-SZ
+SRSZ 611.310
+§§ 1, 2
+
+X
+
 75-SZ
 
 A
 
 X
 
-X 76-SZ
+X
+
+76-SZ
 
 AfG
 
@@ -3070,23 +3246,7 @@ X
 
 X
 
-SRSZ 442.110
-§8
-SRSZ 442.111
-§7
-
-TBA
-
-A
-
-X
-
-X 78-SZ
-
-Wildtierlebensräume
-
-SRSZ 761.100
-§ 45
+77-SZ
 
 AWN
 
@@ -3094,14 +3254,9 @@ A
 
 X
 
-X 79-SZ
+X
 
-Sportanlagen
-
-SRSZ 611.310
-§§ 1, 2
-SRSZ 681.211
-§1
+79-SZ
 
 AVS
 
@@ -3109,7 +3264,9 @@ A
 
 X
 
-X 80-SZ
+X
+
+80-SZ
 
 Gemeinden
 [Kantonsgericht]
@@ -3120,46 +3277,78 @@ X
 
 X
 
+81-SZ
+
 AöV
 
 A
 
 X
 
-X 82-SZ
+X
 
-Verzeichnis öffentlicher Wege
-mit privater Unterhaltspflicht
+82-SZ
+
+aufgehoben
+
+SRSZ 681.211
+§1
+Verzeichnis öffentlicher Wege mit privater
+Unterhaltspflicht
 (Wegrodel)
+Seilbahnen, Skilifte
+und Schrägaufzüge
+
+SRSZ 1.2.2025
 
 SRSZ 443.110
 §9
 
-Seilbahnen, Skilifte und
-Schrägaufzüge
-
 SRSZ 783.211
 §§ 1, 3
 
-SRSZ 1.2.2022
-
-X
-
-Identifikator
-
-Kantonale Biotopschutzobjekte
-
-Download-Dienst
+19
 
 Freie Nutzung und
 Weitergabe
+
+Download-Dienst
+
+Identifikator
+
+[SR 916.40
+Art. 1 Abs. 1]
+
+Zugangs-berechtigungsstufe
+
+Faulbrut der Bienen
 
 zuständige
 Stelle
 [Amtsstelle
 des Kantons]
 
-ÖREB Kataste
+Kantonstierarzt [BLV]
+
+A
+
+X
+
+X
+
+83-SZ
+
+Kantonstierarzt [BLV]
+
+A
+
+X
+
+X
+
+84-SZ
+
+ÖREB Kataster
 
 zugeordnete
 Rechtsgrundlagen
@@ -3168,24 +3357,14 @@ Georeferenzdatensatz
 
 Bezeichnung
 
-Zugangsberechtigungsstufe
-
-214.111
-
-77-SZ
-
-81-SZ
-
-17
-
-Kantonstierarzt
-[BLV]
-
-A
-
-X
-
-X 83-SZ
+[SR 916.401
+Art. 269 ff]
+SRSZ 312.420
+§5
+SRSZ 581.220.1
+Art. 8b Abs. 1
+Bst. a
+Sauerbrut der Bienen
 
 [SR 916.40
 Art. 1 Abs. 1]
@@ -3197,14 +3376,8 @@ SRSZ 581.220.1
 Art. 8b Abs. 1
 Bst. a
 
-Kantonstierarzt
-[BLV]
-
-A
-
-X
-
-X 84-SZ
+Handlungsbedarf
+Fliessgewässer
 
 SRSZ 451.100
 §§ 42a, 43
@@ -3215,72 +3388,93 @@ A
 
 X
 
-X 85-SZ
+X
 
-Handlungsbedarf
-­Fliessgewässer
+85-SZ
 
-Identifikator
+Velowegnetzpläne kantonal
 
-[SR 916.40
-Art. 1 Abs. 1]
-[SR 916.401
-Art. 269 ff]
-SRSZ 312.420
+SRSZ 444.100
 §5
-SRSZ 581.220.1
-Art. 8b Abs. 1
-Bst. a
 
-Download-Dienst
+TBA
 
-Freie Nutzung und
-Weitergabe
+A
 
-Faulbrut der Bienen
+X
 
-Sauerbrut der Bienen
+X
 
-zuständige
-Stelle
-[Amtsstelle
-des Kantons]
+86-SZ
 
-ÖREB Kataste
+Velowegnetzpläne
+kommunal
 
-zugeordnete
-Rechtsgrundlagen
+SRSZ 444.100
+§6
 
-Georeferenzdatensatz
+Gemeinden
+[TBA]
 
-Bezeichnung
+A
 
-Zugangsberechtigungsstufe
+X
+
+X
+
+87-SZ
+
+1
+
+GS 23-66 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des
+Umweltdepartements, GS 26-7c), vom 9. November 2021 (GS 26 65) und vom 5. März 2024
+(StraV, GS 27-29b).
+2
+SRSZ 214.110.
+3
+Abs. 2 Einleitungssatz in der Fassung vom 9. November 2021
+4
+SR 510.620.
+5
+Abs. 2 in der Fassung vom 3. Juni 2020.
+6
+SR 510.620.1.
+7
+Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
+8
+Abs. 3 in der Fassung vom 3. Juni 2020; Überschrift in der Fassung vom 9. November 2021.
+9
+Neu eingefügt am 9. November 2021.
+10
+Überschrift und Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 9. November 2021.
+11
+Abs. 1 Bst. b in der Fassung vom 3. Juni 2020.
+12
+Abs. 1 in der Fassung vom 3. Juni 2020.
+13
+Abs. 1 Bst. c in der Fassung vom 3. Juni 2020.
+20
 
 214.111
+14
 
-1 GS 23-66 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation
-des Umweltdepartements, GS 26-7c) und vom 9. November 2021 (GS 26 65).
-2 SRSZ 214.110.
-3 Abs. 2 Einleitungssatz in der Fassung vom 9. November 2021
-4 SR 510.620.
-5 Abs. 2 in der Fassung vom 3. Juni 2020.
-6 SR 510.620.1.
-7 Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
-8 Abs. 3 in der Fassung vom 3. Juni 2020; Überschrift in der Fassung vom 9. November 2021.
-9 Neu eingefügt am 9. November 2021.
-10 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 9. November 2021.
-11 Abs. 1 Bst. b in der Fassung vom 3. Juni 2020.
-12 Abs. 1 in der Fassung vom 3. Juni 2020.
-13 Abs. 1 Bst. c in der Fassung vom 3. Juni 2020.
-14 Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
-15 Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
-16 Fassung vom 3. Juni 2020.
-17 SRSZ 214.112.
-18 Abl 2013 8; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom
-3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 9. November 2021 am 1. Januar 2022
-(Abl 2021 3028) in Kraft getreten.
-19 Fassung vom 9. November 2021.
-20 Fassung vom 9. November 2021.
-
+Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
+Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
+16
+Fassung vom 3. Juni 2020.
+17
+SRSZ 214.112.
 18
+Abl 2013 8; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom
+3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 9. November 2021 am 1. Januar 2022 (Abl
+2021 3028) und vom 5. März 2024 am 1. April 2024 (Abl 2024 680) in Kraft getreten.
+19
+Fassung vom 5. März 2024.
+20
+Fassung vom 5. März 2024.
+15
+
+SRSZ 1.2.2025
+
+21
