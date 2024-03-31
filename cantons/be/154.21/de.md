@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233245/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2024)
+vom 22.02.1995 (Stand 01.04.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -36,10 +36,10 @@ Gebührenpflichtige Dienstleistungen, Fehlen eines Gebührentarifs
 1
 Die in dieser Verordnung und ihren Anhängen aufgeführten Dienstleistungen
 sind gebührenpflichtig.
-Die nicht aufgeführten hoheitlichen Dienstleistungen sind gebührenfrei, soweit
-sie nicht innerhalb eines Verwaltungsverfahrens erbracht werden.
 2
 
+Die nicht aufgeführten hoheitlichen Dienstleistungen sind gebührenfrei, soweit
+sie nicht innerhalb eines Verwaltungsverfahrens erbracht werden.
 3
 
 Für die nicht aufgeführten Dienstleistungen innerhalb eines Verwaltungsverfahrens gilt Artikel 14.
@@ -47,8 +47,10 @@ Art. 2a *
 Kostendeckung
 1
 Die Gebühren sollen alle Kosten decken, die dem Kanton durch die betreffende Leistung entstehen. Vorbehalten bleibt die besondere Gesetzgebung.
-Als Grundlage für die Beurteilung der Kostendeckung dienen die Kostenbestandteile gemäss Deckungsbeitragsrechnung (Art. 22 FLG 2)).
 2
+
+Als Grundlage für die Beurteilung der Kostendeckung dienen die Kostenbestandteile gemäss Deckungsbeitragsrechnung (Art. 22 FLG2)).
+1)
 
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
 620.0
@@ -56,7 +58,6 @@ Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistung
 BSG 620.0
 * Änderungstabellen am Schluss des Erlasses
 95-24
-1)
 
 154.21
 
@@ -76,9 +77,9 @@ festgesetzt.
 
 Der Wert des Taxpunktes beträgt einen Franken.
 
-Der Betrag der Gebühr in Franken berechnet sich durch Multiplikation der Anzahl Taxpunkte mit dem Wert des Taxpunktes.
 3
 
+Der Betrag der Gebühr in Franken berechnet sich durch Multiplikation der Anzahl Taxpunkte mit dem Wert des Taxpunktes.
 Art. 5
 Ausnahme vom Taxpunktsystem
 1
@@ -133,10 +134,10 @@ d * der Gehaltsklassen 24 bis 30:
 2
 Er entspricht einer für die ganze Verwaltung durchschnittlichen vollen Kostendeckung. In den Anhängen kann für bestimmte Dienstleistungen ein reduzierter
 Tarif nach Zeitaufwand vorgesehen werden.
-Behörden, die eine eigene Kostenrechnung führen, können abweichende
-Stundenansätze anwenden.
 3
 
+Behörden, die eine eigene Kostenrechnung führen, können abweichende
+Stundenansätze anwenden.
 Art. 9
 3 Besonders aufwendige Geschäfte
 1
@@ -173,10 +174,10 @@ Die Pauschalgebühr umfasst auch den Aufwand für Mitberichte.
 2
 
 Kommt der Tarif nach Zeitaufwand zur Anwendung, wird der Aufwand für Mitberichte ebenfalls nach Zeitaufwand berechnet und dazugerechnet.
-Bei Rahmentarifen sind Mitberichte innerhalb des vorgegebenen Rahmens
-angemessen zu berücksichtigen.
 3
 
+Bei Rahmentarifen sind Mitberichte innerhalb des vorgegebenen Rahmens
+angemessen zu berücksichtigen.
 4
 
 Vorbehalten bleiben besonders aufwendige Geschäfte nach Artikel 9.
@@ -186,10 +187,10 @@ Bedürftigkeit
 1
 Auf Gesuch hin kann im Einzelfall von der Gebührenerhebung ganz oder teilweise abgesehen werden, wenn die Gebührenpflichtigen nachweisen, dass sie
 bedürftig sind.
-Zuständig für die Anordnung ist die Behörde, welche die Gebühren erhebt,
-oder die von der Direktion oder der Staatskanzlei bezeichnete, finanzkompetente Amtsstelle.
 2
 
+Zuständig für die Anordnung ist die Behörde, welche die Gebühren erhebt,
+oder die von der Direktion oder der Staatskanzlei bezeichnete, finanzkompetente Amtsstelle.
 Art. 13a * Erhebung von Verzugszinsen
 1
 Auf die Erhebung von Verzugszinsen wird verzichtet, wenn der Verzugszins
@@ -231,14 +232,14 @@ Art. 17
 Reglemente, Pläne *
 1
 Die Genehmigung von Reglementen und Plänen der Gemeinden und Planungsregionen ist gebührenfrei. *
-Für besonders hohen Arbeitsaufwand, namentlich bei der Behandlung und
-Gutheissung zahlreicher und schwieriger Einsprachen, wird von den Gemeinden und Planungsregionen eine Gebühr entsprechend 400 bis 4000 Taxpunkten erhoben. *
 2
 
+Für besonders hohen Arbeitsaufwand, namentlich bei der Behandlung und
+Gutheissung zahlreicher und schwieriger Einsprachen, wird von den Gemeinden und Planungsregionen eine Gebühr entsprechend 400 bis 4000 Taxpunkten erhoben. *
 3
 
 Für die Vorprüfung von Gemeindeerlassen nach Artikel 55 Absatz 2 des
-Gemeindegesetzes vom 16. März 1998 (GG) 1) wird eine Gebühr nach Zeitaufwand erhoben. *
+Gemeindegesetzes vom 16. März 1998 (GG)1) wird eine Gebühr nach Zeitaufwand erhoben. *
 Art. 18
 Umweltverträglichkeitsprüfung
 1
@@ -275,11 +276,10 @@ Art. 20
 Besondere Fälle
 1 Gebührenerhöhung
 1
-Für eine Instruktionsverhandlung oder einen Augenschein wird zusätzlich
-eine Gebühr von 150 bis 600 Taxpunkten erhoben.
-Die gesamte Pauschalgebühr kann angemessen erhöht werden, wenn mehrere Parteien gemeinsam Beschwerde führen.
+Für eine Instruktionsverhandlung oder einen Augenschein wird zusätzlich eine Gebühr von 150 bis 600 Taxpunkten erhoben.
 2
 
+Die gesamte Pauschalgebühr kann angemessen erhöht werden, wenn mehrere Parteien gemeinsam Beschwerde führen.
 Art. 21
 2 Gebührenreduktion
 1
@@ -289,10 +289,10 @@ die Gebühr angemessen reduziert oder es kann ganz auf sie verzichtet werden.
 
 Die Gebühren für besondere Dienstleistungen gemäss Artikel 11 bleiben in
 der Regel geschuldet.
-Werden in einem einzigen Entscheid mehrere Beschwerden beurteilt, so kann
-die Pauschalgebühr für die einzelnen Beschwerdeführerinnen und Beschwerdeführer angemessen reduziert werden.
 3
 
+Werden in einem einzigen Entscheid mehrere Beschwerden beurteilt, so kann
+die Pauschalgebühr für die einzelnen Beschwerdeführerinnen und Beschwerdeführer angemessen reduziert werden.
 Art. 22
 3 Revision, Erläuterung und Berichtigung
 1
@@ -388,33 +388,34 @@ Taxpunkte
 
 30 *
 
+2
+
 Für Porto und Versand werden die effektiven Kosten zusätzlich in Rechnung
 gestellt.
-2
 
 154.21
 
 8
 
-Für Sonderdrucke von Erlassen mit einem festen Umschlag wird ein Zuschlag
-von zwei Taxpunkten erhoben.
 3
 
+Für Sonderdrucke von Erlassen mit einem festen Umschlag wird ein Zuschlag
+von zwei Taxpunkten erhoben.
 4
 
 Für besondere Ausrüstung (Griffregister oder ähnliches) wird ein Zuschlag
 von zwei bis fünf Taxpunkten erhoben.
-Studierende und Lehrlinge erhalten auf diesen Ansätzen einen Rabatt von 20
-Prozent.
 5
 
+Studierende und Lehrlinge erhalten auf diesen Ansätzen einen Rabatt von 20
+Prozent.
 6
 
 Referendumsvorlagen werden gebührenfrei abgegeben.
 
-Die Direktionen und die Staatskanzlei können in begründeten Einzelfällen Erlasse kostenlos abgeben, wenn dies im Interesse der wahrzunehmenden öffentlichen Aufgaben liegt.
 7
 
+Die Direktionen und die Staatskanzlei können in begründeten Einzelfällen Erlasse kostenlos abgeben, wenn dies im Interesse der wahrzunehmenden öffentlichen Aufgaben liegt.
 Art. 25
 2 Berichte, Informationsschriften, Verzeichnisse
 1
@@ -492,26 +493,26 @@ Taxpunkte
 
 Für Porto und Versand werden die effektiven Kosten zusätzlich in Rechnung
 gestellt.
-Für Ausgaben mit einem festen Umschlag wird ein Zuschlag von drei Taxpunkten erhoben.
 3
 
+Für Ausgaben mit einem festen Umschlag wird ein Zuschlag von drei Taxpunkten erhoben.
 4
 
 Für besondere Ausrüstung (Griffregister oder ähnliches) wird ein Zuschlag
 von zwei bis fünf Taxpunkten erhoben.
-Für Ausgaben mit farbigen Illustrationen im Text wird ein Zuschlag von zwei
-bis fünf Taxpunkten erhoben.
 5
 
+Für Ausgaben mit farbigen Illustrationen im Text wird ein Zuschlag von zwei
+bis fünf Taxpunkten erhoben.
 6
 
 Für Ausgaben, deren Inhalt eine besondere geistige Leistung oder eine
 Dienstleistung darstellt oder sonst einen Marktwert besitzt, kann ein Zuschlag
 bis zu 30 Taxpunkten erhoben werden.
-Die Direktionen und die Staatskanzlei können Berichte, Informationsschriften
-und Verzeichnisse kostenlos abgeben, wenn dies im Interesse der wahrzunehmenden öffentlichen Aufgaben liegt.
 7
 
+Die Direktionen und die Staatskanzlei können Berichte, Informationsschriften
+und Verzeichnisse kostenlos abgeben, wenn dies im Interesse der wahrzunehmenden öffentlichen Aufgaben liegt.
 Art. 26
 Adressen
 1
@@ -540,11 +541,11 @@ Eine Gebühr unter 100 Taxpunkten wird nicht erhoben.
 
 10
 
+3
+
 Die zuständige Behörde oder Amtsstelle kann im Einzelfall oder für bestimmte
 Kategorien derartiger Auskünfte im Rahmen ihrer Ausgabenbefugnis auf die
 Gebührenerhebung verzichten, wenn die Interessen des Kantons dies erfordern oder die Auferlegung von Gebühren stossend wäre.
-3
-
 Art. 29
 2 Ausnahmen
 1
@@ -563,7 +564,7 @@ Art. 30
 Zugang zu Informationen *
 1
 Das Verfahren gemäss Artikel 30 des Gesetzes vom 2. November 1993 über
-die Information und die Medienförderung (IMG) 1) um Zugang zu Informationen
+die Information und die Medienförderung (IMG)1) um Zugang zu Informationen
 ist grundsätzlich gebührenfrei. *
 2
 
@@ -587,7 +588,7 @@ vom 19. Februar 1986 (KDSG)2) sind gebührenfrei.
 Art. 33
 3 gemäss Art. 23 f. Datenschutzgesetz
 1
-Gutheissende Verfügungen gemäss Art. 23 und 24 Datenschutzgesetz 3) sind
+Gutheissende Verfügungen gemäss Art. 23 und 24 Datenschutzgesetz3) sind
 grundsätzlich gebührenfrei.
 2
 
@@ -604,10 +605,10 @@ BSG 152.04
 
 154.21
 
-Für abweisende Verfügungen wird eine Bearbeitungsgebühr von 100 bis 400
-Taxpunkten erhoben.
 3
 
+Für abweisende Verfügungen wird eine Bearbeitungsgebühr von 100 bis 400
+Taxpunkten erhoben.
 Art. 34
 Kurse und Vorträge
 1
@@ -615,11 +616,11 @@ Führt die kantonale Verwaltung Kurse und Vorträge durch, wird von teilnehmende
 2
 
 Für die Mitarbeit von Staatspersonal an Kursen und Vorträgen wird eine Gebühr nach Zeitaufwand geschuldet.
+3
+
 Stehen die Veranstaltungen nach den Absätzen 1 und 2 im überwiegenden
 Interesse des Kantons, können die Gebühren reduziert werden, namentlich für
 Gemeinden und Private, denen öffentlichrechtliche Aufgaben übertragen sind.
-3
-
 4
 
 Keine Gebühren werden erhoben, wenn die Veranstaltungen im ausschliesslichen Interesse des Kantons stehen.
@@ -629,10 +630,10 @@ Aufsichtsrechtliche Untersuchungen
 Werden durch eine aufsichtsrechtliche Untersuchung rechts- oder ordnungswidrige Zustände festgestellt, so hat in der Regel die Person, Körperschaft
 oder Anstalt, gegen die sich die Untersuchung richtete, nach Massgabe der
 Untersuchungsergebnisse die Gebühren zu tragen.
-Aufsichtsrechtliche Untersuchungen werden nach Zeitaufwand in Rechnung
-gestellt.
 2
 
+Aufsichtsrechtliche Untersuchungen werden nach Zeitaufwand in Rechnung
+gestellt.
 Art. 36
 Mahnungen
 1
@@ -684,7 +685,7 @@ Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
 
 12
 
-Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung 2)):
+Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung2)):
 Verordnung vom 21. August 1985 über das Sonderpädagogische Seminar
 für den deutschsprachigen Teil des Kantons Bern2):
 Verordnung vom 28. Mai 1986 über die Sekundarlehrer/innenprüfungen
@@ -748,7 +749,7 @@ Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
 29. Einführungsverordnung vom 21. September 1994 zum eidgenössischen
 Lebensmittelgesetz (EV LMG) (BSG 817.0):
 30. Verordnung vom 19. Mai 1993 über den Betrieb von Waren- und Dienstleistungsautomaten (Automatenverordnung)6):
-31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV) 7):
+31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV)7):
 1)
 2)
 3)
@@ -823,7 +824,7 @@ Aufgehoben durch BAG 03–121
 
 154.21
 
-52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 7):
+52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 4):
 53. Verordnung vom 30. Juli 1968 über die Ausübung des KlauenpflegerGewerbes (BSG 935.991.1):
 54. Verordnung vom 19. Mai 1993 über das Wandergewerbe (BSG
 935.993.4):
@@ -831,7 +832,7 @@ Aufgehoben durch BAG 03–121
 56. Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen
 (BSG 941.11):
 57. Vollziehungsverordnung vom 28. Februar 1961 zum Konkordat über den
-Handel mit Waffen und Munition vom 20. Juli 1944 8):
+Handel mit Waffen und Munition vom 20. Juli 19445):
 Art. 38
 Aufhebung von Erlassen
 1
@@ -851,9 +852,9 @@ Verordnung vom 9. September 1992 über die Gebühren der Staatskanzlei
 der Baudirektion (BSG 154.219)
 10. Verordnung vom 13. März 1991 über die Gebühren der Direktion für Verkehr, Energie und Wasser (BSG 154.220)
 
-7)
+4)
 
-8)
+5)
 
 Aufgehoben durch Änderung vom 26. 10. 2005 der V über die beruflichen Tätigkeiten im Ge sundheitswesen, BSG 811.111; BAG 05–124
 Aufgehoben, jetzt V vom 15. 12. 2004 über den Vollzug des eidg. Waffenrechts; BSG 943.511.1
@@ -902,8 +903,9 @@ für Teilnehmende des Wintersemesters 2001/2002 die bis zum 31. Dezember
 
 154.21
 
-Die Fachschulen 1 und 2 des mlz sind für Teilnehmende des Wintersemesters 2001/2002 gebührenfrei.
 2
+
+Die Fachschulen 1 und 2 des mlz sind für Teilnehmende des Wintersemesters 2001/2002 gebührenfrei.
 
 T4 Übergangsbestimmung der Änderung vom 24.08.2005 *
 Art. T4-1 *
@@ -2921,6 +2923,7 @@ Anhang 02H
 15.11.2023
 15.11.2023
 22.11.2023
+20.03.2024
 
 01.10.2022
 01.01.2023
@@ -2934,6 +2937,7 @@ Anhang 02H
 01.01.2024
 01.01.2024
 01.01.2024
+01.04.2024
 
 Anhang 02I
 Anhang 01
@@ -2947,6 +2951,7 @@ Art. 30 Abs. 3
 Anhang 01
 Anhang 03A
 Anhang 03A
+Anhang 07
 
 Änderung
 Inhalt geändert
@@ -2963,6 +2968,7 @@ Titel geändert
 geändert
 geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2984,6 +2990,7 @@ BAG-Fundstelle
 23-075
 23-077
 23-087
+24-015
 
 154.21
 
@@ -4756,7 +4763,7 @@ Inkrafttreten
 01.01.2020
 
 Anhang 07
-Anhang 08
+Anhang 07
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4785,6 +4792,7 @@ Anhang 08
 Anhang 08
 
 24.11.2021
+20.03.2024
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4811,9 +4819,9 @@ Anhang 08
 29.10.2014
 29.10.2014
 05.11.2014
-21.10.2015
 
 01.01.2022
+01.04.2024
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4840,7 +4848,6 @@ Anhang 08
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2016
 
 Änderung
 Inhalt geändert
@@ -4907,6 +4914,7 @@ BAG-Fundstelle
 18-059
 19-062
 21-116
+24-015
 97-75
 98-7
 98-45
@@ -4933,10 +4941,10 @@ BAG-Fundstelle
 14-100
 14-101
 14-109
-15-82
 
 37
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4958,6 +4966,7 @@ Anhang 10
 
 154.21
 Beschluss
+21.10.2015
 11.11.2015
 23.10.2019
 30.10.2019
@@ -4979,6 +4988,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2016
+01.01.2016
 01.01.2020
 01.01.2020
 01.01.1996
@@ -4999,6 +5009,7 @@ Inkrafttreten
 
 Änderung
 Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -5018,6 +5029,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+15-82
 15-95
 19-062
 19-065
@@ -9385,7 +9397,7 @@ nach Zeitaufwand
 154.21-A7
 
 Anhang 7: Gebührentarif der Bildungs- und Kulturdirektion
-(Stand 01.01.2022)
+(Stand 01.04.2024)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -9430,10 +9442,10 @@ Einzelausleihen an Private (Nicht-Lehrkräfte)
 Mahnungen
 Amt für Kindergarten, Volksschule und Beratung
 Bewilligung von Privatschulen
-Diplom Erziehungsberaterinnen und Erziehungsberater
+Diplom in Erziehungsberatung-Schulpsychologie
 Abschlusskolloquium
-Wiederholung
-Anerkennungsprüfung
+Wiederholung Abschlusskolloquium
+...
 Mittelschul- und Berufsbildungsamt
 Fachmittelschulbildungsgänge
 Fachmittelschulausweisprüfung
@@ -9460,7 +9472,6 @@ Fachklassen Grafik
 10 bis 50
 600 bis 2400
 300
-200
 200
 
 250
@@ -9499,7 +9510,7 @@ Einschreibung
 Abschlussprüfung
 Einschreibung in Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen
 Berufs-, Studien- und Laufbahnberatung; Berufsinformationszentren, Mahnungen
-Aufgehoben.
+…
 Amt für Kultur
 Abtretungen von Reprographierechten für nicht wissenschaftliche Zwecke pro Aufnahme
 Inanspruchnahme der Dokumentationsstelle für nicht wissenschaftliche Zwecke

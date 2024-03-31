@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233245/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2024)
+du 22.02.1995 (état au 01.04.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -38,20 +38,21 @@ Prestations soumises à émolument, absence de disposition tarifaire
 1
 Les prestations indiquées dans la présente ordonnance et ses annexes sont
 soumises à émolument.
-Les prestations de services dont l'Etat a la souveraineté qui ne sont pas indiquées dans la présente ordonnance et ses annexes sont fournies à titre gratuit
-sauf si elles relèvent d'une procédure administrative.
 2
 
+Les prestations de services dont l'Etat a la souveraineté qui ne sont pas indiquées dans la présente ordonnance et ses annexes sont fournies à titre gratuit
+sauf si elles relèvent d'une procédure administrative.
 3
 
 Les prestations qui relèvent d'une procédure administrative et qui ne sont pas
 indiquées dans la présente ordonnance et ses annexes sont régies par l'article
 14.
 
+1)
+
 Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
 * Tableaux des modifications à la fin du document
 95-24
-1)
 
 154.21
 
@@ -64,7 +65,7 @@ Les émoluments doivent couvrir l’ensemble des coûts occasionnés au canton
 par la prestation concernée. La législation spéciale est réservée.
 2
 
-La couverture des coûts est évaluée sur la base des éléments de coûts présentés dans le calcul des marges contributives (art. 22 LFP 2)).
+La couverture des coûts est évaluée sur la base des éléments de coûts présentés dans le calcul des marges contributives (art. 22 LFP2)).
 Art. 3
 Ajustement périodique
 1
@@ -87,11 +88,11 @@ Exception au système de points
 1
 Les émoluments de l'Office de la circulation routière et de la navigation sont
 fixés en francs.
+2
+
 L'Office de la circulation routière et de la navigation s'engage à contrôler et à
 ajuster chaque année le montant des émoluments qu'il prélève en fonction des
 coûts et du renchérissement.
-2
-
 Art. 6
 Types d'émoluments
 1
@@ -194,10 +195,10 @@ forfaitaires.
 2
 
 Lorsque l'émolument est calculé en fonction du temps, les charges concernant les corapports, elles aussi calculées en fonction du temps, lui sont additionnées.
-Dans les cas où le barème cadre s'applique, on tient équitablement compte
-des corapports dans les limites prescrites.
 3
 
+Dans les cas où le barème cadre s'applique, on tient équitablement compte
+des corapports dans les limites prescrites.
 4
 
 Les opérations exigeant un nombre considérable d'heures de travail selon
@@ -206,9 +207,9 @@ Art. 13
 Indigence
 1
 Si la personne assujettie prouve qu'elle se trouve dans l'indigence, les émoluments peuvent, sur requête, être remis en partie ou totalement.
-L'autorité qui perçoit les émoluments ou la division administrative financièrement compétente qui est désignée par la Direction ou la Chancellerie d'Etat ordonne cette remise des émoluments.
 2
 
+L'autorité qui perçoit les émoluments ou la division administrative financièrement compétente qui est désignée par la Direction ou la Chancellerie d'Etat ordonne cette remise des émoluments.
 Art. 13a * Perception des intérêts moratoires
 1
 Les intérêts moratoires dont le montant est inférieur à 10 points ne sont pas
@@ -248,11 +249,11 @@ Règlements, plans *
 1
 L’approbation de règlements et de plans des communes et des régions
 d’aménagement n’est pas soumise à émolument. *
+2
+
 Pour les opérations exigeant un nombre considérable d’heures de travail, notamment lorsque l’administration traite et admet des oppositions nombreuses
 ou délicates, les communes et les régions d’aménagement concernées versent
 un émolument de 400 à 4000 points. *
-2
-
 3
 
 L’examen préalable d’actes législatifs communaux au sens de l’article 55, alinéa 2 de la loi du 16 mars 1998 sur les communes (LCo) 1) est facturé en fonction du temps requis. *
@@ -295,10 +296,10 @@ Cas particuliers
 1 Emoluments supplémentaires
 1
 Un émolument supplémentaire de 150 à 600 points est perçu pour les audiences d'instruction et les inspections des lieux.
-Le montant de l'émolument forfaitaire global peut être raisonnablement relevé
-lorsque plusieurs parties forment un recours commun.
 2
 
+Le montant de l'émolument forfaitaire global peut être raisonnablement relevé
+lorsque plusieurs parties forment un recours commun.
 Art. 21
 2 Réduction de l'émolument
 1
@@ -309,11 +310,11 @@ d'un acquiescement, le montant de l'émolument peut être raisonnablement rédui
 
 En règle générale, les émoluments de l'article 11 restent dus.
 
+3
+
 S'il est statué sur plusieurs recours en une seule décision sur recours, le
 montant de l'émolument forfaitaire perçu auprès de chacun des recourants
 peut être raisonnablement réduit.
-3
-
 Art. 22
 3 Révision, interprétation et rectification
 1
@@ -348,7 +349,7 @@ Art. 24
 Imprimés en général
 1 Textes législatifs
 1
-Les tirés à part de textes législatifs sont fournis au tarif suivant: 1)
+Les tirés à part de textes législatifs sont fournis au tarif suivant:1)
 Nombre de pages
 
 Points
@@ -421,10 +422,10 @@ Alinéa 1 selon teneur du 27. 5. 2009
 
 8
 
-Un supplément de deux points est perçu pour les exemplaires spéciaux de
-textes législatifs reliés.
 3
 
+Un supplément de deux points est perçu pour les exemplaires spéciaux de
+textes législatifs reliés.
 4
 
 Un supplément de deux à cinq points est perçu pour des équipements spéciaux (par ex. registre à encoches).
@@ -436,11 +437,11 @@ Les étudiants et les apprentis bénéficient d'un rabais de 20 points sur ce ta
 
 Les projets de textes soumis au référendum sont fournis à titre gratuit.
 
+7
+
 Les Directions et la Chancellerie d'Etat peuvent, dans des cas motivés, fournir
 des textes législatifs à titre gratuit lorsque cela sert l'accomplissement de
 tâches publiques.
-7
-
 Art. 25
 2 Rapports, documents d'information, annuaires
 1
@@ -518,18 +519,18 @@ Les frais effectifs de port et d'expédition sont facturés en supplément.
 
 Un supplément de trois points est perçu pour les exemplaires reliés.
 
-Un supplément de deux à cinq points est perçu pour des équipements spéciaux (par ex. registre à encoches).
 4
 
+Un supplément de deux à cinq points est perçu pour des équipements spéciaux (par ex. registre à encoches).
 5
 
 Un supplément de deux à cinq points est perçu pour les documents comportant des illustrations polychromes.
+6
+
 Un supplément maximal de 30 points peut être perçu pour les documents
 dont le contenu constitue une performance intellectuelle particulière ou une
 prestation de service et pour les documents qui possèdent une valeur sur le
 marché.
-6
-
 7
 
 Les Directions et la Chancellerie d'Etat peuvent, dans des cas motivés, fournir
@@ -544,10 +545,10 @@ Renseignements oraux
 1
 Les renseignements oraux qui ne concernent pas des procédures cantonales
 pendantes sont fournis à titre gratuit.
-Les renseignements qui nécessitent des travaux particulièrement importants
-seront fournis par écrit.
 2
 
+Les renseignements qui nécessitent des travaux particulièrement importants
+seront fournis par écrit.
 Art. 28
 
 Autres renseignements
@@ -556,12 +557,12 @@ Autres renseignements
 Les renseignements écrits, les expertises et documents analogues qui ne
 concernent pas des procédures cantonales pendantes sont facturés en fonction du temps requis.
 2
+3
 
 Les émoluments inférieurs à 100 points ne sont pas perçus.
 
 L'autorité ou la division administrative compétente peut, dans des cas particuliers ou pour certaines catégories de renseignements de ce genre, renoncer à
 percevoir des émoluments dans le cadre de ses compétences en matière d'autorisation de dépenses, lorsque l'intérêt du canton l'exige ou lorsqu'il serait choquant d'exiger des émoluments.
-3
 
 154.21
 
@@ -628,10 +629,10 @@ RSB 152.04
 
 154.21
 
-Un émolument de traitement de 100 à 400 points est perçu pour les décisions
-de rejet.
 3
 
+Un émolument de traitement de 100 à 400 points est perçu pour les décisions
+de rejet.
 Art. 34
 Cours et exposés
 1
@@ -640,12 +641,12 @@ Pour assister aux cours et aux exposés organisés par l'administration cantonal
 
 Un émolument fixé en fonction du temps requis est dû pour la collaboration
 du personnel de l'administration cantonale à des cours ou à des exposés.
+3
+
 Quand les manifestations selon les 1er et 2e alinéas présentent un intérêt
 prépondérant pour le canton, les émoluments peuvent être réduits pour les
 communes et les particuliers auxquels est confié l'accomplissement de tâches
 publiques.
-3
-
 4
 
 Aucun émolument n'est prélevé lorsque les manifestations intéressent exclusivement le canton.
@@ -654,10 +655,10 @@ Enquêtes menées dans l'exercice du droit de surveillance
 1
 Lorsqu'une enquête menée dans l'exercice du droit de surveillance révèle des
 faits contraires à l'ordre ou à la loi, les émoluments sont en règle générale imputés à la personne, la corporation ou l'établissement qui a fait l'objet de l'enquête, en fonction des conclusions de celle-ci.
-Les enquêtes menées dans l'exercice du droit de surveillance sont facturées
-en fonction du temps requis.
 2
 
+Les enquêtes menées dans l'exercice du droit de surveillance sont facturées
+en fonction du temps requis.
 Art. 36
 Sommations
 1
@@ -762,7 +763,7 @@ l'usage commun accru ou l'usage particulier des voies d'eau publiques
 21. Ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61):
 22. Ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
 811.67):
-23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital privé ou une autre institution de soins aux malades (RSB 812.131.11) 2):
+23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital privé ou une autre institution de soins aux malades (RSB 812.131.11)2):
 24. Ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants
 (RSB 813.131)3):
 25. Ordonnance d'introduction du 27 octobre 1993 de la loi fédérale sur le
@@ -889,6 +890,7 @@ Ordonnance du 20 mai 1992 sur les émoluments de la Direction de l'hygiène publ
 Ordonnance du 12 décembre 1992 fixant les émoluments de la Direction
 de la justice (RSB 154.213)
 Ordonnance (1) du 10 décembre 1975 fixant les émoluments de la Direction de la police et des affaires militaires (RSB 154.214)
+
 Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionnelles dans le secteur sanitaire (OSP), RSB 811.111; ROB 05–124
 
@@ -949,7 +951,7 @@ T2 Disposition transitoire de la modification du 24.06.1998 *
 Art. T2-1 *
 1
 Les émoluments annuels au sens du chiffre 2.1, lettre c de l'annexe VIII de
-l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale s'appliquent également aux contrats de remise de données par abonne ment conclus avant l'entrée en vigueur de la présente modification.
+l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale s'appliquent également aux contrats de remise de données par abonnement conclus avant l'entrée en vigueur de la présente modification.
 
 T3 Dispositions transitoires de la modification du 24.10.2001 *
 Art. T3-1 *
@@ -985,8 +987,9 @@ s'appliquent seulement aux examens passés à partir de l'année scolaire
 
 18
 
-Les émoluments prévus aux chiffres II 4., 5. et 6. sont prélevés selon le nouveau tarif à partir du semestre de printemps 2012.
 2
+
+Les émoluments prévus aux chiffres II 4., 5. et 6. sont prélevés selon le nouveau tarif à partir du semestre de printemps 2012.
 
 Berne, 22 février 1995
 
@@ -2979,6 +2982,7 @@ Décision
 15.11.2023
 15.11.2023
 22.11.2023
+20.03.2024
 
 28
 Entrée en vigueur
@@ -2994,6 +2998,7 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.04.2024
 
 Elément
 
@@ -3013,6 +3018,7 @@ Art. 30 al. 3
 Annexe 01
 Annexe 03A
 Annexe 03A
+Annexe 07
 
 introduit
 Contenu modifié
@@ -3023,6 +3029,7 @@ titre modifié
 modifié
 modifié
 abrogé
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -3039,6 +3046,7 @@ Contenu modifié
 23-075
 23-077
 23-087
+24-015
 
 29
 
@@ -4835,6 +4843,7 @@ Entrée en vigueur
 01.01.2020
 
 Annexe 07
+Annexe 07
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4865,10 +4874,10 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 09
 Annexe 09
 
 24.11.2021
+20.03.2024
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4900,9 +4909,9 @@ Annexe 09
 23.10.2019
 30.10.2019
 25.10.1995
-20.12.1995
 
 01.01.2022
+01.04.2024
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4934,7 +4943,6 @@ Annexe 09
 01.01.2020
 01.01.2020
 01.01.1996
-01.03.1996
 
 Modification
 
@@ -4980,10 +4988,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
-introduit
 
 05-32
 08-9
@@ -4996,6 +5004,7 @@ introduit
 18-059
 19-062
 21-116
+24-015
 97-75
 98-7
 98-45
@@ -5027,7 +5036,6 @@ introduit
 19-062
 19-065
 95-101
-96-11
 
 154.21
 
@@ -5048,9 +5056,11 @@ Annexe 09
 Annexe 09
 Annexe 09
 Annexe 09
+Annexe 09
 Annexe 10
 Annexe 10
 
+20.12.1995
 01.04.1998
 12.05.1999
 05.07.2000
@@ -5066,6 +5076,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.03.1996
 01.07.1998
 01.08.1999
 01.10.2000
@@ -5084,6 +5095,7 @@ Modification
 
 Référence ROB
 
+introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -5098,6 +5110,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+96-11
 98-20
 99-51
 00-60
@@ -9973,7 +9986,7 @@ selon le temps requis
 
 Annexe 7: Emoluments de la Direction de l'instruction publique et de la
 culture
-(état au 01.01.2022)
+(état au 01.04.2024)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
@@ -10019,10 +10032,10 @@ Prêts individuels à des particuliers (non membres du corps enseignant)
 Rappels
 Office de l'école obligatoire et du conseil
 Autorisation d'écoles privées
-Diplôme de conseiller d'éducation - psychologue scolaire, conseillère d'éducation - psychologue scolaire
+Diplôme de conseiller ou de conseillère d'éducation - psychologue scolaire
 Colloque final
-Répétition
-Examen de reconnaissance
+Répétition du colloque final
+…
 Office des écoles moyennes et de la formation professionnelle
 Formations en école de culture générale
 Examen du certificat d'école de culture générale
@@ -10049,9 +10062,7 @@ Classes professionnelles de graphisme
 2
 10 à 50
 de 600 à 2400
-
 300
-200
 200
 
 250
@@ -10105,7 +10116,7 @@ Inscription aux cours préparatoires donnant accès aux filières de hautes
 de l'information, de l'architecture ainsi que de la construction et de la planification
 Orientation scolaire et professionnelle; centres d'orientation professionnelle,
 rappels
-Abrogé.
+…
 Office de la culture
 Cession de droits de reproduction à des fins non scientifiques, par photo
 Consultation du service de documentation à des fins non scientifiques (tarif
