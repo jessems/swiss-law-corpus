@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/565"
 title: "Ordonnance du SEFRI du 15 septembre 2023 sur la formation professionnelle initiale des professions avec CFC dans le champ professionnel «logistique»"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>des professions avec CFC <br>dans le champ professionnel «logistique»
 
-du 15 septembre 2023 (État le 1<sup>er</sup> janvier 2024)
+du 15 septembre 2023 (État le 1<sup>er</sup> avril 2024)
 
 | 95512 | Logisticienne CFC / Logisticien CFC Logistikerin EFZ / Logistiker EFZ Impiegata in logistica AFC / Impiegato in logistica AFC |
 |---|---|
@@ -21,7 +21,7 @@ du 15 septembre 2023 (État le 1<sup>er</sup> janvier 2024)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -162,7 +162,7 @@ La formation d’agent de transport ferroviaire CFC comprend les compétences op
   conduite du véhicule moteur:
   - 1. organiser les tâches dans le cadre du service de manœuvre,
   - 2. prendre en charge le véhicule moteur et le mettre en service,
-  - 3. conduire des véhicules conformément à la catégorie définie dans l’ordonnance du DETEC du 27 novembre 2009 sur l’admission à la conduite de véhicules moteurs des chemins de fer (OCVM)[^4],
+  - 3. conduire des véhicules conformément à la catégorie définie dans l’ordonnance du DETEC du 27 novembre 2009 sur l’admission à la conduite de véhicules moteurs des chemins de fer (OCVM)[^5],
   - 4. mettre hors service ou remettre des véhicules,
   - 5. gérer et documenter les irrégularités survenant durant la course et rédiger un rapport ad hoc;
 - d.
@@ -182,7 +182,7 @@ La formation d’agent de transport ferroviaire CFC comprend les compétences op
 
 <sup>3</sup> Les aspects liés au développement durable spécifiques à la profession sont transmis dans tous les lieux de formation.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^6], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -192,9 +192,9 @@ La formation d’agent de transport ferroviaire CFC comprend les compétences op
 
 <sup>1</sup> La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
-<sup>2</sup> Pour la profession de logisticien CFC, orientation «distribution», l’entreprise formatrice offre la possibilité aux personnes en formation d’obtenir le permis de conduire de la catégorie A1 ou B conformément à l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^5]. Sur le total des coûts inhérents à l’obtention du permis de conduire, elle prend en charge 1200 francs pour la catégorie A1 et 2200 francs pour la catégorie B.
+<sup>2</sup> Pour la profession de logisticien CFC, orientation «distribution», l’entreprise formatrice offre la possibilité aux personnes en formation d’obtenir le permis de conduire de la catégorie A1 ou B conformément à l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^7]. Sur le total des coûts inhérents à l’obtention du permis de conduire, elle prend en charge 1200 francs pour la catégorie A1 et 2200 francs pour la catégorie B.
 
-<sup>3</sup> Pour la profession d’agent de transport ferroviaire CFC, l’entreprise formatrice veille à ce que les personnes en formation obtiennent le permis pour les conducteurs de véhicules moteurs de la catégorie A40 conformément à l’OCVM[^6]. Elle prend en charge les coûts inhérents à l’obtention du permis de conduire.
+<sup>3</sup> Pour la profession d’agent de transport ferroviaire CFC, l’entreprise formatrice veille à ce que les personnes en formation obtiennent le permis pour les conducteurs de véhicules moteurs de la catégorie A40 conformément à l’OCVM[^8]. Elle prend en charge les coûts inhérents à l’obtention du permis de conduire.
 
 ###### Art. 8 École professionnelle
 
@@ -225,11 +225,11 @@ L’enseignement obligatoire dispensé à l’école professionnelle comprend 10
 | **Total Connaissances professionnelles** | **200** | **180** | **160** | **540** |
 | b. Culture générale | 120 | 120 | 120 | 360 |
 | c. Éducation physique | 40 | 40 | 40 | 120 |
-| **Total des périodes d****’****enseignement** | **360** | **340** | **320** | **1020** |
+| **Total des périodes d’enseignement** | **360** | **340** | **320** | **1020** |
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -274,7 +274,7 @@ Les jours et les contenus sont répartis sur 3 à 6 cours comme suit:
 
 ###### Art. 10
 
-<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible pour chacune des deux professions à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible pour chacune des deux professions à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -410,7 +410,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Organisation des mandats Conception et optimisation des tâches Préparation et conduite dans le cadre des mouvements de manœuvre | 40 % |
 | 3 | Entretien professionnel | 20 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -537,7 +537,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 26 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 9 novembre 2015 sur la formation professionnelle initiale de logisticienne / logisticien avec certificat fédéral de capacité (CFC)[^10] est abrogée.
+L’ordonnance du SEFRI du 9 novembre 2015 sur la formation professionnelle initiale de logisticienne / logisticien avec certificat fédéral de capacité (CFC)[^12] est abrogée.
 
 ###### Art. 27 Dispositions transitoires et première application de dispositions particulières
 
@@ -553,11 +553,13 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 742.141.21
-[^5]: RS 741.51
-[^6]: RS 742.141.21
-[^7]: RS 412.101.241
-[^8]: Les plans de formation du 15 septembre 2023 sont disponibles dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: RS 742.141.21
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^7]: RS 741.51
+[^8]: RS 742.141.21
 [^9]: RS 412.101.241
-[^10]: [RO 2015 5569; 2017 7331 ch. I 21, II 21 et III 7; 2018 2757]
+[^10]: Les plans de formation du 15 septembre 2023 sont disponibles dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^11]: RS 412.101.241
+[^12]: [RO 2015 5569; 2017 7331 ch. I 21, II 21 et III 7; 2018 2757]
