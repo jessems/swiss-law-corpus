@@ -4,8 +4,8 @@ sr: "412.101.221.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/867"
 title: "Ordinanza della SEFRI del 27 ottobre 2010 sulla formazione professionale di base Panettiera-pasticciera-confettiera/Panettiere-pasticciere-confettiere con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/867/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2010-867-20180101-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/867/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2010-867-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Panettiera-pasticciera-confettiera/<br>Panettiere-pasticciere-confettiere <br>con certificato federale di formazione pratica (CFP)
 
-del 27 ottobre 2010 (Stato 1° gennaio 2018)
+del 27 ottobre 2010 (Stato 1° aprile 2024)
 
 | 21107 | Panettiere-pasticciere-confettiere CFP/ Panettiera-pasticcera-confettiera CFP Bäckerin-Konditorin-Confiseurin EBA/ Bäcker-Konditor-Confiseur EBA Boulangère-pâtissière-confiseuse AFP/ Boulanger-pâtissier-confiseur AFP |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr),<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007<sup>[^3]</sup> sulla protezione dei giovani lavoratori (OLL 5),[^4]
+visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr),<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007<sup>[^4]</sup> sulla protezione dei giovani lavoratori (OLL 5),[^5]
 
 ordina:
 
@@ -28,10 +28,10 @@ ordina:
 
 ###### Art. 1 Profilo professionale
 
-I panettieri-pasticcieri-confettieri di livello CFP svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:[^5]
+I panettieri-pasticcieri-confettieri di livello CFP svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:[^6]
 
 - a. lavorano e trasformano materie prime e prodotti semifiniti in prodotti di pasticceria di alta qualità e pronti al consumo e, a seconda della scelta fatta, anche in prodotti di panetteria o di confetteria;
-- b.[^6] svolgono i lavori avvalendosi, in maniera economica ed efficiente dal punto di vista energetico, delle tecniche, degli apparecchi, delle macchine e degli impianti prescritti;
+- b.[^7] svolgono i lavori avvalendosi, in maniera economica ed efficiente dal punto di vista energetico, delle tecniche, degli apparecchi, delle macchine e degli impianti prescritti;
 - c. in base alle istruzioni creano prodotti graditi alla clientela e che invogliano all’acquisto;
 - d. rispettano le prescrizioni in materia d’igiene, sicurezza sul lavoro, protezione della salute e dell’ambiente;
 - e. dimostrano orientamento alla clientela e scrupolosità e assicurano in questo modo l’alta qualità e affidabilità del loro lavoro.
@@ -80,7 +80,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7[^7]
+###### Art. 7[^8]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -88,7 +88,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^9] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -122,21 +122,21 @@ Il piano di formazione:
 - b. riporta la griglia delle lezioni della scuola professionale;
 - c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
 - d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità;
-- e. riporta le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute in un apposito allegato.[^8]
+- e. riporta le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute in un apposito allegato.[^10]
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^9]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^11]
 
-<sup>4</sup> *...* [^10]
+<sup>4</sup> *...* [^12]
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
-###### Art. 12 Requisiti professionali richiesti ai formatori[^12]
+###### Art. 12 Requisiti professionali richiesti ai formatori[^14]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^13]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^15]
 
 - a. attestato federale di capacità di panettiere-pasticciere-confettiere con almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di panettiere-pasticciere qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento;
@@ -145,25 +145,25 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 ###### Art. 13 Numero massimo di persone in formazione
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^14]
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^16]
 
-<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^15]
+<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^17]
 
-<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^16]
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^18]
 
-<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.[^17]
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.[^19]
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^18]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^20]
 
-###### Art. 14[^19] Documentazione dell’apprendimento
+###### Art. 14[^21] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-###### Art. 14a[^20] Rapporto di formazione
+###### Art. 14a[^22] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -173,7 +173,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^21]
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^23]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -187,8 +187,8 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2.[^22] ha svolto almeno due anni di tale esperienza professionale nel campo del panettiere-pasticciere-confettiere CFP, e
-  - 3.[^23] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
+  - 2.[^24] ha svolto almeno due anni di tale esperienza professionale nel campo del panettiere-pasticciere-confettiere CFP, e
+  - 3.[^25] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 17 Oggetto
 
@@ -202,7 +202,7 @@ L’esame finale della procedura di qualificazione valuta i campi di qualificazi
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da sei a otto ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata da due a tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^24] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^26] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -210,14 +210,14 @@ L’esame finale della procedura di qualificazione valuta i campi di qualificazi
 
 <sup>1</sup>
 
-La procedura di qualificazione con esame finale è superata se:[^25]
+La procedura di qualificazione con esame finale è superata se:[^27]
 
 - a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
 - b. la nota complessiva raggiunge o supera il 4.
 
 <sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale nonché della nota ponderata relativa all’insegnamento professionale.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle quattro note delle pagelle semestrali relative all’insegnamento professionale.[^26]
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle quattro note delle pagelle semestrali relative all’insegnamento professionale.[^28]
 
 <sup>4</sup>
 
@@ -252,7 +252,7 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 
 <sup>1</sup> Chi ha superato una procedura di qualificazione consegue il certificato federale di formazione pratica (CFP).
 
-<sup>2</sup> Il certificato federale di formazione pratica conferisce il diritto di avvalersi del titolo legalmente protetto di «panettiera-pasticciera-confettiera CFP»/«panettiere-pasticciere-confettiere CFP».[^27]
+<sup>2</sup> Il certificato federale di formazione pratica conferisce il diritto di avvalersi del titolo legalmente protetto di «panettiera-pasticciera-confettiera CFP»/«panettiere-pasticciere-confettiere CFP».[^29]
 
 <sup>3</sup>
 
@@ -261,7 +261,7 @@ Se il certificato federale di formazione pratica è stato conseguito mediante pr
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità della formazione nelle professioni di produzione della panetteria-pasticceria-confetteria[^28]
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità della formazione nelle professioni di produzione della panetteria-pasticceria-confetteria[^30]
 
 ###### Art. 23
 
@@ -273,7 +273,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 - b. un rappresentante della scuola professionale Richemont;
 - c. un rappresentante dei docenti di materie professionali;
 - d. un rappresentante dell’Associazione Svizzera del Personale della Panetteria e Pasticceria (asppp);
-- e. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^29]
+- e. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^31]
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
@@ -289,7 +289,7 @@ Essa svolge in particolare i compiti seguenti:
 - d.
   esprime un parere:
   - 1. riguardo agli strumenti per la validazione degli apprendimenti acquisiti,
-  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^30]
+  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^32]
 
 # Sezione 11: Disposizioni finali
 
@@ -301,31 +301,33 @@ Essa svolge in particolare i compiti seguenti:
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
 [^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
-[^10]: Abrogato dal n. I dell’O della SEFRI del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6575).
-[^11]: RS 412.101.241
-[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
-[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^12]: Abrogato dal n. I dell’O della SEFRI del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6575).
+[^13]: RS 412.101.241
 [^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
-[^20]: Introdotto dal n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
-[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^22]: Introdotto dal n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
-[^24]: RS 412.101.241
+[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
-[^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^26]: RS 412.101.241
 [^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^28]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^29]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
 [^30]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^31]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
+[^32]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6575).
