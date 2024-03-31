@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/238215/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14123"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 853.11
 
 Jagdverordnung
-vom 19. Mai 2015 (Stand 1. August 2023)
+vom 19. Mai 2015 (Stand 1. April 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -145,49 +145,23 @@ Art. 9*
 
 …
 
-Art. 10
+Art. 10*
 
-Anpassung der Pachtverfügung
-
-(2.3.)
-
-Das Amt für Natur, Jagd und Fischerei bewilligt durch Anpassung der Pachtverfügung:
-a) die Aufnahme einer neuen Pächterin oder eines neuen Pächters in die Jagdgesellschaft;
-b) den Austritt einer Pächterin oder eines Pächters aus der Jagdgesellschaft;
-c) der Pächterin oder dem Pächter, die Anrechenbarkeit an die notwendige Anzahl Pächterinnen und Pächter zu ändern.
-1
-
-Die Bewilligung wird erteilt, wenn die Voraussetzungen der Pachtvergabe4 erfüllt
-bleiben.
-2
-
-Die Anpassung der Pachtverfügung setzt die Zustimmung der unmittelbar
-betroffenen Jagdgesellschaften voraus.
-3
+…
 
 4. Pachtzins
 Art. 11
+
+(2.3.)
 
 (2.4.)
 
 Einzelheiten der Bemessung
 
-Die Betragsgrenze für Beiträge an Lebensraum- und Artenschutzmassnahmen 5
-und die Pauschale für Wildschadenentschädigungen6 richten sich nach Anhang 3
+Die Betragsgrenze für Beiträge an Lebensraum- und Artenschutzmassnahmen 4
+und die Pauschale für Wildschadenentschädigungen5 richten sich nach Anhang 3
 dieses Erlasses.
 1
-
-4
-5
-6
-
-Art. 10 des Jagdgesetzes, sGS 853.1.
-Art. 27 Abs. 2 des Jagdgesetzes, sGS 853.1.
-Art. 27 Abs. 3 des Jagdgesetzes, sGS 853.1.
-
-3
-
-853.11
 
 III. Jagdgesellschaft und Hegegemeinschaft
 1. Jagdgesellschaft
@@ -209,35 +183,44 @@ verantwortlich ist;
 c) sie berät die Bevölkerung bei Fragen und Problemen im Zusammenhang mit
 Wildtieren;
 d) sie hilft beratend und mit jagdlichen Massnahmen bei der Wildschadenabwehr mit;
-e) sie führt auf Anordnung des Amtes für Natur, Jagd und Fischerei Massnahmen gegen einzelne geschützte oder jagdbare Tiere, die erheblichen Wildschaden anrichten, durch;
+2
+
+4
+5
+
+Art. 27 Abs. 2 des Jagdgesetzes, sGS 853.1.
+Art. 27 Abs. 3 des Jagdgesetzes, sGS 853.1.
+
+3
+
+853.11
+e)
+
+sie führt auf Anordnung des Amtes für Natur, Jagd und Fischerei Massnahmen gegen einzelne geschützte oder jagdbare Tiere, die erheblichen Wildschaden anrichten, durch;
 f) sie unterstützt Private bei Selbsthilfemassnahmen gegen Wildschäden;
-g) sie sorgt dafür, dass die Polizei oder die Beteiligten bei einem Verkehrsunfall
-mit Wild eine Pächterin oder einen Pächter beiziehen können;
+g)* sie sorgt dafür, dass die Polizei oder die Beteiligten bei einem Verkehrsunfall
+mit Wild ein Mitglied der Jagdgesellschaft beiziehen können;
 h) sie ist zuständig für die Bergung und Entsorgung von Fallwild, soweit nicht
 andere staatliche oder private Organe zuständig sind;
 i) sie unterstützt die Wildhut bei der Bestandesregulierung von nicht-einheimischen oder geschützten Wildtieren;
 j) sie fängt oder beseitigt im Auftrag der Wildhut ausgerissene Tiere;
 k) sie führt die Bestandeserhebung durch;
 l) sie führt die Jagdstatistik;
-m) sie kontrolliert wenigstens einmal je Pachtjahr, ob alle Pächterinnen und
-Pächter sowie die Jagdgäste mit Fähigkeitsausweis, bei denen die Jagdgesellschaft dauerhaft auf die Aufsicht verzichtet, jagdberechtigt sind.
-2
-
+m)* sie kontrolliert wenigstens einmal je Pachtjahr, ob alle Mitglieder sowie die
+Jagdgäste mit Fähigkeitsausweis, bei denen die Jagdgesellschaft dauerhaft auf
+die Aufsicht verzichtet, jagdberechtigt sind.
 Art. 13
 
 Organisation
 a) Vertretung
 
-Die Jagdgesellschaft ernennt eine Pächterin oder einen Pächter zur Obfrau
+Die Jagdgesellschaft ernennt ein Mitglied der Jagdgesellschaft zur Obfrau
 oder zum Obmann.*
 1
 
-Die Obfrau oder der Obmann vertritt die Jagdgesellschaft in öffentlich-rechtlichen Jagdangelegenheiten, soweit die Jagdgesellschaft nichts anderes bestimmt.*
+Die Obfrau oder der Obmann vertritt die Jagdgesellschaft in öffentlich-rechtlichen Jagdangelegenheiten, soweit ihre Statuten nichts anderes bestimmen.*
 2
 
-4
-
-853.11
 Die Jagdgesellschaft teilt die Ernennung dem Amt für Natur, Jagd und Fischerei
 mit. Solange dies nicht erfolgt ist, gilt die Vertreterin oder der Vertreter aus der
 Bewerbung als Obfrau oder Obmann.*
@@ -247,12 +230,46 @@ Art. 14
 
 b) Beschlussfassung
 
-Die Jagdgesellschaft trifft Beschlüsse über öffentlich-rechtliche Jagdangelegenheiten mit einfachem Mehr ihrer Mitglieder.
+Die Jagdgesellschaft trifft Beschlüsse über öffentlich-rechtliche Jagdangelegenheiten durch Vereinsbeschluss6.*
 1
 
 2
 
-Sie kann die Beschlussfassung anders regeln.
+…*
+
+Art. 14a*
+
+Änderung der Zusammensetzung
+a) mitteilungspflichtige Angaben
+
+Die Jagdgesellschaft meldet dem Amt für Natur, Jagd und Fischerei innerhalb
+von 14 Tagen:
+a) den Ein- und Austritt von Mitgliedern;
+b) den Tod oder den Verlust der Jagdberechtigung von Mitgliedern;
+1
+
+6
+
+4
+
+Art. 66 ff. des Schweizerischen Zivilgesetzbuches, SR 210.
+
+853.11
+c)
+
+die Auflösung des Vereins unter Angabe der Gründe7.
+
+Die Meldung des Eintritts von neuen Mitgliedern enthält die Angaben nach
+Art. 8 Abs. 1 Bst. a dieses Erlasses.
+2
+
+Art. 14b*
+
+b) notwendige Mitgliederzahl
+
+Bei Unterschreiten der notwendigen Mitgliederzahl der Jagdgesellschaft, insbesondere durch Austritt, Tod oder Verlust der Jagdberechtigung von Mitgliedern,
+wird die notwendige Mitgliederzahl innerhalb von sechs Monaten wiederhergestellt8.
+1
 
 2. Hegegemeinschaft
 Art. 15
@@ -295,13 +312,18 @@ Die Hegegemeinschaft tritt im öffentlich-rechtlichen Verhältnis in Form einer
 Personenverbindung ohne Rechtspersönlichkeit auf.
 1
 
-Sie umfasst die Pächterinnen und Pächter der Jagdgesellschaften, deren Revier
-ganz oder teilweise im Hegegebiet liegt.
-2
+7
+8
+
+Art. 76 ff. des Schweizerischen Zivilgesetzbuches, SR 210.
+Art. 14 des Jagdgesetzes, sGS 853.1.
 
 5
 
 853.11
+Sie umfasst die Jagdgesellschaften, deren Revier ganz oder teilweise im Hegegebiet liegt.*
+2
+
 Art. 19
 
 b) Beschlussfassung
@@ -320,7 +342,7 @@ Art. 20
 
 c) Vertretung
 
-Die Hegegemeinschaft ernennt eine Pächterin oder einen Pächter zur Obfrau
+Die Hegegemeinschaft ernennt ein Mitglied einer Jagdgesellschaft zur Obfrau
 oder zum Obmann.*
 1
 
@@ -412,9 +434,9 @@ Der Jagdausweis dient als Identifikationsausweis gegenüber den Aufsichtsorganen
 Art. 28
 1
 
-b) für Pächterinnen und Pächter
+b) für Mitglieder der Jagdgesellschaft*
 
-Der Jagdausweis für Pächterinnen und Pächter gilt für die Pachtdauer.
+Der Jagdausweis für Mitglieder der Jagdgesellschaft gilt für die Pachtdauer.*
 
 Er bescheinigt die Berechtigung zur Jagdausübung im gepachteten Revier. In den
 übrigen Revieren gilt er als Jagdausweis für Jagdgäste mit Fähigkeitsausweis.
@@ -446,8 +468,8 @@ Er wird nach den bestandenen Prüfungen im Schiessen ausgestellt und gilt zwei
 Jahre, höchstens aber bis zum Bestehen der Jagdprüfung.
 2
 
-Der Jagdausweis bescheinigt die Berechtigung, unter der Aufsicht einer Pächterin
-oder eines Pächters die Jagd auszuüben.
+Der Jagdausweis bescheinigt die Berechtigung, unter der Aufsicht eines Mitglieds
+der Jagdgesellschaft die Jagd auszuüben.*
 3
 
 Art. 31
@@ -455,7 +477,8 @@ Art. 31
 Jagdpass
 a) Wirkung
 
-Der Jagdpass begründet die Berechtigung, unter Aufsicht einer Pächterin oder eines Pächters die Jagd im Revier der einladenden Jagdgesellschaft auszuüben.
+Der Jagdpass begründet die Berechtigung, unter Aufsicht eines Mitglieds der
+Jagdgesellschaft die Jagd im Revier der einladenden Jagdgesellschaft auszuüben.*
 1
 
 2
@@ -599,7 +622,7 @@ Art. 42
 
 b) wildernde Hunde und verwilderte Katzen
 
-Wildhut, Pächterinnen und Pächter dürfen abschiessen:
+Wildhut und Mitglieder der Jagdgesellschaften dürfen abschiessen:*
 a) einen wildernden Hund, wenn dieser:
 1. das Wild unmittelbar gefährdet oder
 2. erneut wildert, nachdem die Halterin oder der Halter von der Wildhut
@@ -607,15 +630,15 @@ oder der Jagdgesellschaft schriftlich ermahnt wurde.
 b) eine verwilderte Hauskatze.
 1
 
-Die Pächterin oder der Pächter ist nur im eigenen Revier zum Abschuss berechtigt. Ausgenommen ist der Abschuss auf Anordnung des Amtes für Natur, Jagd
-und Fischerei.
+Ein Mitglied der Jagdgesellschaft ist nur im eigenen Revier zum Abschuss berechtigt. Ausgenommen ist der Abschuss auf Anordnung des Amtes für Natur, Jagd
+und Fischerei.*
 2
 
 10
 
 853.11
-Die Pächterin oder der Pächter meldet den Abschuss eines Hundes sofort der
-Wildhut.
+Das Mitglied der Jagdgesellschaft meldet den Abschuss eines Hundes sofort der
+Wildhut.*
 3
 
 VI. Jagdplanung und Jagdbetrieb
@@ -746,7 +769,7 @@ b) Tierarten
 Selbsthilfemassnahmen sind zulässig gegen:
 a) Fuchs, Dachs und Steinmarder;
 b) verwilderten Haustauben, Türkentauben, Ringeltauben, Rabenkrähen, Kolkraben;
-c) geschützte Tiere, gegen die das Bundesrecht Selbsthilfemassnahmen zulässt7.
+c) geschützte Tiere, gegen die das Bundesrecht Selbsthilfemassnahmen zulässt9.
 1
 
 Art. 50
@@ -786,7 +809,7 @@ a) Allgemeines
 Verhütungsmassnahmen sind zumutbar, wenn die Kosten der Massnahme kleiner sind als die durch die Massnahme bewirkte Verringerung des möglichen Schadens.
 1
 
-7
+9
 
 Art. 9 der eidg Jagdverordnung, SR 922.01.
 
@@ -832,7 +855,7 @@ Art. 56
 c) Verhütung in der Landwirtschaft
 
 Ackerflächen und Spezialkulturen werden mit einem Zaun, der dem Leitfaden
-«Schutzzäune gegen Wildtiere in der Landwirtschaft»8 entspricht, vor Wildschäden geschützt.
+«Schutzzäune gegen Wildtiere in der Landwirtschaft»10 entspricht, vor Wildschäden geschützt.
 1
 
 2
@@ -852,7 +875,7 @@ Weidegang als zumutbar und nötig.
 
 Bei Nutztieren müssen keine Verhütungsmassnahmen getroffen werden.
 
-8
+10
 
 14
 
@@ -890,9 +913,9 @@ Der Schaden an landwirtschaftlichen Kulturen bemisst sich nach dem Ertragsausfal
 1
 
 Der Schaden an Nutztieren bemisst sich:
-a) für Ziegen und Schafen nach den Richtwerten der Schweizerischen Zuchtverbände9;
+a) für Ziegen und Schafen nach den Richtwerten der Schweizerischen Zuchtverbände11;
 b) für die übrigen Tiere nach den «Richtlinien über die Einschätzung von Tieren
-bei der Bekämpfung von Tierseuchen»10.
+bei der Bekämpfung von Tierseuchen»12.
 2
 
 Art. 59
@@ -912,8 +935,8 @@ a) Wildschaden an Grün- und Sömmerungsflächen. Ausgenommen ist Wildschaden, d
 b) Folgeschäden.
 3
 
-9
-10
+11
+12
 
 Erhältlich bei der Fachstelle Herdenschutz des Vereins AGRIDEA unter: http://www.protectiondestroupeaux.ch/kosten-und-finanzierung/entschaedigungszahlungen/.
 Richtlinie des Bundesamtes für Veterinärwesen vom 20. November 2006.
@@ -994,15 +1017,14 @@ Gebühr für Tätigkeiten zugunsten von Privaten
 a) Gebührenhöhe
 
 Die Höhe der Gebühr für Tätigkeiten zugunsten von Privaten bemisst sich nach
-dem Gebührentarif für die Kantons- und Gemeindeverwaltung vom 2. Mai 200011.
+dem Gebührentarif für die Kantons- und Gemeindeverwaltung vom 2. Mai 200013.
 1
 
 Art. 65
 
 b) Gebühren der Jagdgesellschaft
 
-Für Tätigkeiten der Pächterinnen und Pächter zugunsten von Privaten stellt die
-Jagdgesellschaft den Privaten schriftlich Rechnung.
+Für Tätigkeiten ihrer Mitglieder zugunsten von Privaten stellt die Jagdgesellschaft den Privaten schriftlich Rechnung.*
 1
 
 Wird die Gebührenrechnung nicht bezahlt:
@@ -1013,7 +1035,7 @@ Jagdgesellschaft zurück, wenn die Gebührenverfügung in einem Rechtsmittelverf
 2
 
 Gebühren, welche die Jagdgesellschaft einzieht, gelten nicht als Ertrag im Sinn
-von Art. 28 des Jagdgesetzes vom 17. November 199412.
+von Art. 28 des Jagdgesetzes vom 17. November 199414.
 3
 
 IX. Schlussbestimmungen
@@ -1024,7 +1046,7 @@ Art. 66
 Strafbestimmungen
 
 Der Verstoss gegen eine der folgenden Bestimmungen wird als Übertretung nach
-Art. 65 Abs. 1 Bst. g des Jagdgesetzes vom 17. November 199413 geahndet:
+Art. 65 Abs. 1 Bst. g des Jagdgesetzes vom 17. November 199415 geahndet:
 a) Missachten einer Weisung nach Art. 44 dieses Erlasses;
 b) Missachten einer jagdlichen Grundregel nach Art. 45 dieses Erlasses, soweit
 nicht eine besondere Strafbestimmung anwendbar ist.
@@ -1032,17 +1054,17 @@ nicht eine besondere Strafbestimmung anwendbar ist.
 
 Art. 67
 
-14
+16
 
 Art. 68
 
-15
+17
 
-11
-12
 13
 14
 15
+16
+17
 
 Ziff. 21.43.08, sGS 821.5.
 sGS 853.1.
@@ -1055,14 +1077,14 @@ sGS 853.1.
 853.11
 Art. 69
 
-16
+18
 
 Art. 70
 
 Übergangsbestimmung
 
 Die bei Vollzugsbeginn dieses Erlasses hängigen Verfahren nach Art. 20 und 21
-der Jagdverordnung vom 31. Oktober 199517 werden nach bisherigem Recht erledigt.
+der Jagdverordnung vom 31. Oktober 199519 werden nach bisherigem Recht erledigt.
 1
 
 Die bei Vollzugsbeginn dieses Erlasses bestehenden Jagdausweise sind während
@@ -1072,13 +1094,13 @@ richtet sich nach dem vorliegenden Erlass.
 
 Art. 71
 
-16
-17
 18
+19
+20
 
 18
 
-18
+20
 
 Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
 nGS 31–51 (sGS 853.11).
@@ -1094,10 +1116,21 @@ Art. 8, Abs. 1, a)
 Art. 8, Abs. 1, c)
 Art. 8, Abs. 2
 Art. 9
+Art. 10
+Art. 12, Abs. 2, g)
+Art. 12, Abs. 2, m)
+Art. 13, Abs. 1
 Art. 13, Abs. 1
 Art. 13, Abs. 2
+Art. 13, Abs. 2
 Art. 13, Abs. 3
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Art. 14a
+Art. 14b
 Art. 17, Abs. 1
+Art. 18, Abs. 2
+Art. 20, Abs. 1
 Art. 20, Abs. 1
 Art. 20, Abs. 2
 Art. 22, Abs. 1
@@ -1107,10 +1140,15 @@ Art. 24, Abs. 3
 Art. 24, Abs. 3
 Art. 26, Abs. 1
 Art. 26, Abs. 1
+Art. 28
+Art. 28, Abs. 1
+Art. 30, Abs. 3
+Art. 31, Abs. 1
 Art. 38, Abs. 2
 Art. 38, Abs. 3
 Art. 40, Abs. 1, d)
-Anhang 2
+Art. 42, Abs. 1
+Art. 42, Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -1119,8 +1157,198 @@ geändert
 eingefügt
 geändert
 aufgehoben
+aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2015-064
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2022-061
+2023-016
+2022-061
+2023-016
+2022-061
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2022-061
+2023-016
+2022-061
+2023-016
+2020-015
+----2020-015
+--2020-015
+2023-016
+
+Erlassdatum
+19.05.2015
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+06.12.2022
+24.01.2023
+06.12.2022
+24.01.2023
+06.12.2022
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+06.12.2022
+24.01.2023
+06.12.2022
+24.01.2023
+31.03.2020
+31.03.2020
+31.03.2020
+31.03.2020
+31.03.2020
+31.03.2020
+24.01.2023
+
+Vollzugsbeginn
+01.04.2016
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.04.2024
+01.04.2024
+01.04.2024
+01.01.2023
+01.04.2024
+01.01.2023
+01.04.2024
+01.01.2023
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.08.2023
+01.04.2024
+01.01.2023
+01.04.2024
+01.01.2023
+01.08.2023
+16.03.2020
+16.03.2021
+16.03.2021
+16.03.2020
+16.03.2021
+16.03.2020
+01.04.2024
+
+2023-016
+2023-016
+2023-016
+2022-061
+2022-061
+2022-061
+2023-016
+2023-016
+
+24.01.2023
+24.01.2023
+24.01.2023
+06.12.2022
+06.12.2022
+06.12.2022
+24.01.2023
+24.01.2023
+
+01.04.2024
+01.04.2024
+01.04.2024
+01.01.2023
+01.01.2023
+01.01.2023
+01.04.2024
+01.04.2024
+
+19
+
+853.11
+Bestimmung
+Art. 42, Abs. 3
+Art. 65, Abs. 1
+Anhang 2
+Anhang 3
+
+Änderungstyp
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2023-016
+2023-016
+2022-061
+2023-016
+
+Erlassdatum
+24.01.2023
+24.01.2023
+06.12.2022
+24.01.2023
+
+Vollzugsbeginn
+01.04.2024
+01.04.2024
+01.01.2023
+01.04.2024
+
+Änderungstyp
+Grunderlass
 geändert
 geändert
 geändert
@@ -1136,103 +1364,57 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2015-064
-2023-016
-2023-016
-2023-016
-2023-016
-2023-016
-2022-061
-2022-061
-2022-061
-2023-016
-2022-061
-2022-061
-2023-016
-2020-015
-----2020-015
+--2020-015
+--2020-015
 2020-015
 --2022-061
 2022-061
 2022-061
 2022-061
-
-Erlassdatum
-19.05.2015
-24.01.2023
-24.01.2023
-24.01.2023
-24.01.2023
-24.01.2023
-06.12.2022
-06.12.2022
-06.12.2022
-24.01.2023
-06.12.2022
-06.12.2022
-24.01.2023
-31.03.2020
-31.03.2020
-31.03.2020
-31.03.2020
-31.03.2020
-31.03.2020
-06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
-
-Vollzugsbeginn
-01.04.2016
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.08.2023
-01.01.2023
-01.01.2023
-01.08.2023
-16.03.2020
-16.03.2021
-16.03.2021
-16.03.2020
-16.03.2020
-16.03.2021
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2015-064
-2020-015
---2020-015
-----2020-015
 2022-061
 2022-061
 2022-061
 2022-061
 2022-061
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
+2023-016
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1248,20 +1430,66 @@ Erlassdatum
 06.12.2022
 06.12.2022
 06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+
+20
 
 Vollzugsbeginn
 01.04.2016
-16.03.2020
 16.03.2021
 16.03.2020
 16.03.2021
-16.03.2021
 16.03.2020
+16.03.2020
+16.03.2021
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.08.2023
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.08.2023
+01.04.2024
+01.04.2024
+01.08.2023
 
 Bestimmung
 Erlass
@@ -1276,39 +1504,6 @@ Art. 13, Abs. 2
 Art. 13, Abs. 3
 Art. 20, Abs. 1
 Art. 20, Abs. 2
-
-19
-
-853.11
-Erlassdatum
-06.12.2022
-06.12.2022
-06.12.2022
-06.12.2022
-24.01.2023
-24.01.2023
-24.01.2023
-24.01.2023
-24.01.2023
-24.01.2023
-24.01.2023
-
-20
-
-Vollzugsbeginn
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-
-Bestimmung
 Art. 38, Abs. 2
 Art. 38, Abs. 3
 Art. 40, Abs. 1, d)
@@ -1318,27 +1513,64 @@ Art. 8, Abs. 1, a)
 Art. 8, Abs. 1, c)
 Art. 8, Abs. 2
 Art. 9
+Art. 10
+Art. 12, Abs. 2, g)
+Art. 12, Abs. 2, m)
+Art. 13, Abs. 1
+Art. 13, Abs. 2
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Art. 14a
+Art. 14b
 Art. 17, Abs. 1
+Art. 18, Abs. 2
+Art. 20, Abs. 1
 Art. 22, Abs. 1
 
+853.11
+Erlassdatum Vollzugsbeginn Bestimmung
+24.01.2023
+01.04.2024
+Art. 28
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+24.01.2023
+
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+01.04.2024
+
+Art. 28, Abs. 1
+Art. 30, Abs. 3
+Art. 31, Abs. 1
+Art. 42, Abs. 1
+Art. 42, Abs. 2
+Art. 42, Abs. 3
+Art. 65, Abs. 1
+Anhang 3
+
 Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 Inhalt geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
-2022-061
-2022-061
-2022-061
-2022-061
 2023-016
 2023-016
 2023-016
@@ -1346,6 +1578,10 @@ nGS-Fundstelle
 2023-016
 2023-016
 2023-016
+2023-016
+2023-016
+
+21
 
 853.11
 Anhang 1
@@ -1597,17 +1833,19 @@ Eschenbach, Mosnang
 
 2	Geändert durch Abschnitt II Ziff. 5 des V. Nachtrags zur Strafprozessverordnung vom 6. Dezember 2022, nGS 2022-061 (sGS 962.11).
 
-853.11
-Anhang 3
-Für die Betragsgrenze und die Pauschale nach Art. 27 des Jagdgesetzes vom 17. November 19941 gilt:
+853.11
+Anhang 31
+Für die Betragsgrenze und die Pauschale nach Art. 27 des Jagdgesetzes vom 17. November 19942 gilt:
 a)	Beiträge an jagdliche Lebensraum- und Artenschutzmassnahmen aus dem
-Kalenderjahr 2014 werden für die Pachtperiode 1. April 2016 bis 31. März
-2023 mit höchstens Fr. 100 000.– an den Aufwand nach Art. 26 Abs. 3 JG angerechnet;
-b)	Entschädigungen für Wildschaden werden für die Pachtperiode 1. April 2016
-bis 31. März 2023 mit Fr. 50 000.– an den Aufwand nach Art. 26 Abs. 3 JG angerechnet.
+Kalenderjahr 2022 werden für die Pachtperiode 1. April 2024 bis 31. März
+2032 mit höchstens Fr. 104 000.– an den Aufwand nach Art. 26 Abs. 3 JG angerechnet;
+b)	Entschädigungen für Wildschaden werden für die Pachtperiode 1. April 2024
+bis 31. März 2032 mit Fr. 50 000.– an den Aufwand nach Art. 26 Abs. 3 JG angerechnet.
 
 1
+2
 
+Geändert durch II. Nachtrag vom 24. Januar 2023, nGS 2023-016.
 sGS 853.1; abgekürzt JG.
 
 853.11
