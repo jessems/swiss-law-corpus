@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/236034/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/240635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
 
-Krankenversicherung: Verordnung
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
 834.410
 
 Verordnung über die Krankenversicherung im Kanton Basel-Stadt
 (KVO)
-Vom 25. November 2008 (Stand 1. Januar 2024)
+Vom 25. November 2008 (Stand 1. April 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 3) sowie das Bundesgesetz über die Krankenversicherung (KVG)
 vom 18. März 1994 4),
@@ -30,7 +30,7 @@ Die Durchführung von Aufgaben im Bereich der obligatorischen Krankenpflegeversi
 18. März 1994 obliegt zum einen Teil dem Gesundheitsdepartement und zum anderen Teil dem Departement für Wirtschaft, Soziales und Umwelt (Amt für Sozialbeiträge). Die beiden Departemente regeln ihre Zusammenarbeit.
 2
 Folgende Aufgaben werden vom Gesundheitsdepartement wahrgenommen:
-a) 5)
+a) *
 die Vorbereitung zu Handen des Regierungsrates der vom Bundesgesetz über die Krankenversicherung der Kantonsregierung übertragenen Beschlüsse, insbesondere die Tarifgenehmigung, die Tariffestsetzung sowie die Sicherstellung der medizinischen Versorgung gemäss den Art. 25a Abs. 2, 43 bis 51 sowie Abs. 2 der Übergangsbestimmungen
 zur Änderung vom 13. Juni 2008 des Bundesgesetzes über die Krankenversicherung
 (KVG);
@@ -51,13 +51,11 @@ h)
 die Regelung bei Ausstand von Leistungserbringenden;
 i)
 Vorbereitung der Sicherung der medizinischen Versorgung zu Handen des Regierungsrates;
-6)
-j)
+j) *
 …
-k) 7)
+k) *
 Vollzug der Restfinanzierung der Pflegekosten gemäss Art. 25a Abs. 5 KVG;
-8)
-l)
+l) *
 die Vorbereitung zu Handen des Regierungsrates betreffend die Untersuchungen und Behandlungen gemäss § 4a;
 1
 
@@ -65,25 +63,17 @@ die Vorbereitung zu Handen des Regierungsrates betreffend die Untersuchungen und
 2)
 3)
 4)
-5)
-6)
-7)
-8)
 
 SG 834.400.
 Dieses Gesetz ist aufgehoben.
 SG 890.700.
 SR 832.10.
-§ 1 Abs. 2 lit. a in der Fassung des RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 1 Abs. 2 lit. j aufgehoben durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-Fassung vom 17. April 2018, in Kraft seit 1. Juli 2018 (KB 28.04.2018)
-Eingefügt am 17. April 2018, in Kraft seit 1. Juli 2018 (KB 28.04.2018)
 
 1
 
-Krankenversicherung: Verordnung
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
-m) 9)
+m) *
 
 834.410
 
@@ -92,7 +82,7 @@ die Aktualisierung der Prozedurencodes der Schweizerischen Operationsklassifikat
 September 1995.
 
 Folgende Aufgaben werden vom Departement für Wirtschaft, Soziales und Umwelt (Amt für Sozialbeiträge) wahrgenommen:
-a) 10)
+a) *
 der Vollzug des Krankenversicherungsobligatoriums und die Abgeltung an die Versicherer für uneinbringliche Prämien und Kostenbeteiligungen von Versicherten mit Wohnsitz
 im Kanton Basel-Stadt gemäss Art. 64a KVG;
 b)
@@ -103,11 +93,9 @@ vom 15. November 1989;
 d)
 die Anwendung der §§ 5 und 6 der Verordnung zum Gesetz betreffend die öffentliche
 Zahnpflege (Zahnpflegeverordnung) vom 30. Oktober 2001.
-11)
-e)
+e) *
 die Ausrichtung und Kontrolle der kantonalen Beiträge an die Spital- und Pflegeheimtaxen gemäss § 8a;
-12)
-f)
+f) *
 die Ausrichtung und Kontrolle der kantonalen Beiträge an die Kosten der ambulanten
 Pflege gemäss § 8c.
 3
@@ -148,32 +136,23 @@ in Kategorien gegliederten Listen der zugelassenen kantonalen und ausserkantonal
 Der Regierungsrat erlässt die Listen.
 1
 
-9)
-10)
-11)
-12)
-
-Eingefügt am 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-§ 1 Abs. 3 lit. a in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 1 Abs. 3 lit. e beigefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 1 Abs. 3 lit. f beigefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-
-2
-
-Krankenversicherung: Verordnung
-
-§ 4a 13)
-
-834.410
+§ 4a *
 
 Förderung ambulanter Untersuchungen und Behandlungen
 
 Der Regierungsrat bezeichnet elektive Untersuchungen und Behandlungen, welche ambulant in der
 Regel wirksamer, zweckmässiger oder wirtschaftlicher durchgeführt werden können als stationär (Anhang 3).
+1
+
 2
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 Der Kanton beteiligt sich an den Kosten der stationären Durchführung von Untersuchungen und Behandlungen nach Abs. 1 bei Patientinnen und Patienten nur, wenn besondere Umstände eine stationäre
 Durchführung erfordern. Besondere Umstände liegen insbesondere vor, wenn die Patientin oder der
-Patient: 14)
+Patient: *
 a)
 besonders schwer erkrankt ist;
 b)
@@ -182,11 +161,11 @@ c)
 einer besonderen Behandlung oder Betreuung bedarf;
 d)
 unter besonderen sozialen Umständen lebt.
-1
+2
 
 Besondere Umstände liegen aufgrund des Alters bei Patientinnen oder Patienten, die das 16.
 Lebensjahr noch nicht oder das 75. Lebensjahr bereits vollendet haben, bei folgenden Untersuchungen
-und Behandlungen vor: 15)
+und Behandlungen vor: *
 a)
 Katarakt;
 b)
@@ -231,7 +210,7 @@ Ausserkantonale Hospitalisation
 Das Gesundheitsdepartement regelt die Kostenübernahme bei ausserkantonalen Hospitalisationen gemäss Art. 41 KVG nach Rücksprache mit den Kostenträgern.
 1
 
-§ 8 16)
+§ 8*
 
 Eigenbeitrag der versicherten Person an die Kosten der stationären Pflege
 
@@ -239,40 +218,31 @@ Der maximale Eigenbeitrag der versicherten Person gemäss Art. 25a Abs. 5 KVG an
 stationären Pflege beträgt 20 Prozent des höchsten vom Bundesrat festgesetzten Pflegebeitrages.
 1
 
-§ 8a 17)
-1
-
-a) Spital
-
-13)
-14)
-15)
-16)
-17)
-18)
+§ 8a *
 
 Kantonale Beiträge an die Spital- und Pflegeheimtaxen
-18)
 
-Eingefügt am 17. April 2018, in Kraft seit 1. Juli 2018 (KB 28.04.2018)
-Fassung vom 22. Januar 2019, in Kraft seit 1. Januar 2019 (KB 26.01.2019)
-Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-§ 8 samt Titel in der Fassung des RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 8a eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-
-3
-
-834.410
-
-Krankenversicherung: Verordnung
-
+a) Spital
 Reduziert ein Krankenversicherer seine Leistungen pro Spitaltag in Anwendung von Art. 49 Abs. 4
 KVG und bezieht die versicherte Person weder eine Rente der AHV oder IV noch ein Taggeld der IV
 oder Sozialhilfe, richtet der Kanton bis zum 360. Pflegetag an den Aufenthalt der versicherten Person
 in den Spitälern, welche auf der Spitalliste des Kantons aufgeführt sind, auf Gesuch hin Beiträge aus.
 2
 b) Pflegeheim
+1
+
+5)
+
+5)
+
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+
+3
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 Bei Aufenthalt der versicherten Person, welche weder eine Rente der AHV oder IV noch ein Taggeld
 der IV oder Sozialhilfe bezieht, in einem Pflegeheim oder in einer Pflegeabteilung eines Spitals, wel che auf der Pflegeheimliste des Kantons aufgeführt ist, richtet der Kanton bis zum 360. Pflegetag auf
 Gesuch hin Beiträge aus.
@@ -280,10 +250,10 @@ Gesuch hin Beiträge aus.
 c) Beitragshöhe
 1. Die Höhe der Beiträge richtet sich nach den für die individuelle Prämienverbilligung (IPV) geltenden Einkommensgruppen und entspricht der Differenz zwischen den vom Regierungsrat festgelegten
 oder in Verträgen zwischen dem Regierungsrat und den Leistungserbringern vereinbarten Spital- und
-Pflegeheimtaxen und der nachfolgend aufgeführten maximalen Eigenleistung der versicherten Person. 19)
+Pflegeheimtaxen und der nachfolgend aufgeführten maximalen Eigenleistung der versicherten Person. *
 IPV-Einkommensgruppe
 
-Max. Eigenleistungen Patient/-in Fr. pro Tag 20)
+Max. Eigenleistungen Patient/-in Fr. pro Tag *
 
 1
 
@@ -363,25 +333,22 @@ keine IPV-Anspruch
 
 2. Die Beiträge sind zu Leistungen Dritter subsidiär.
 3. Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
-4. Keinen Anspruch auf Beiträge gemäss § 8 lit. a und b haben Personen mit einem steuerbaren Ver mögen von mehr als Fr. 1'000'000. 21)
-19)
-20)
-21)
+4. Keinen Anspruch auf Beiträge gemäss § 8 lit. a und b haben Personen mit einem steuerbaren Ver mögen von mehr als Fr. 1'000'000. 6)
+5. Das Gesundheitsdepartement kann die Beitragsgewährung über die genannten 360 Pflegetage hinaus verlängern.
+6. Der Kanton kann die Beiträge auch bei Aufenthalten der versicherten Person in ausserkantonalen
+Spitälern und Pflegeheimen ausrichten.
 
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
+6)
+
 Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
 
 4
 
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+§ 8b *
+
 834.410
-
-Krankenversicherung: Verordnung
-
-5. Das Gesundheitsdepartement kann die Beitragsgewährung über die genannten 360 Pflegetage hinaus verlängern.
-6. Der Kanton kann die Beiträge auch bei Aufenthalten der versicherten Person in ausserkantonalen
-Spitälern und Pflegeheimen ausrichten.
-§ 8b 22)
 
 Eigenbeitrag der versicherten Person an die Kosten der ambulanten Pflege
 
@@ -392,10 +359,10 @@ kürzerer Leistungsdauer verringert sich der anrechenbare Eigenbeitrag anteilmä
 2
 Bei Beizug von zwei oder mehr Leistungserbringern pro Tag erhöht sich der maximale Eigenbeitrag
 insgesamt auf 20 Prozent des höchsten vom Bundesrat festgesetzten Pflegebeitrages pro Tag. Der an rechenbare Eigenbeitrag ist auf die Leistungserbringer anteilmässig der jeweiligen Leistungsdauer aufzuteilen (pro rata temporis), wobei der einzelne Leistungserbringer maximal den Eigenbeitrag gemäss
-Abs. 1 in Rechnung stellen darf. 23)
+Abs. 1 in Rechnung stellen darf. *
 1
 
-§ 8c 24)
+§ 8c *
 
 Kantonale Beiträge an die Kosten der ambulanten Pflege
 
@@ -415,13 +382,13 @@ anfallenden Höhe übernommen.
 Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
 1
 
-§ 8d 25)
+§ 8d *
 
 Restfinanzierung durch den Kanton in Anwendung von Art. 25a Abs. 5 KVG
 
 a) Pflegeheime
 1. Die kantonalen Pflegenormkosten ergeben sich aus der Multiplikation der Indexwerte pro Pflegestufe (§ 2 Anhang 1) mit dem vom Regierungsrat festgelegten Punktwert in Franken.
-Für Nichtvertragsheime reduzieren sich die Normkosten um 10 Prozent. 26)
+Für Nichtvertragsheime reduzieren sich die Normkosten um 10 Prozent. *
 1
 
 Pflegestufe
@@ -430,125 +397,108 @@ Pflegeaufwand in Minuten pro Tag
 
 Pflegekosten pro Tag in Fr.
 
-27)
+*
 
 …
 
 …
 
-1 28)
+1*
 
 …
 
 …
 
-2 29)
+2*
 
 …
 
 …
 
-3 30)
+3*
 
 …
 
 …
 
-4 31)
+4*
 
 …
 
 …
 
-22)
-23)
-24)
-25)
-26)
-27)
-28)
-29)
-30)
-31)
+5*
 
-§ 8b in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
-Eingefügt am 16. März 2021, in Kraft seit 1. Juli 2021 (KB 20.03.2021)
-§ 8c eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 8d eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
+…
+
+…
+
+6*
+
+…
+
+…
+
+7*
+
+…
+
+…
+
+8*
+
+…
+
+…
+
+9*
+
+…
+
+…
+
+10 *
+
+…
+
+…
+
+11 *
+
+…
+
+…
+
+12 *
+
+…
+
+…
 
 5
 
 834.410
 
-Krankenversicherung: Verordnung
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
-Pflegestufe
-
-Pflegeaufwand in Minuten pro Tag
-
-Pflegekosten pro Tag in Fr.
-
-5 32)
-
-…
-
-…
-
-6 33)
-
-…
-
-…
-
-7 34)
-
-…
-
-…
-
-8 35)
-
-…
-
-…
-
-9 36)
-
-…
-
-…
-
-10 37)
-
-…
-
-…
-
-11 38)
-
-…
-
-…
-
-12 39)
-
-…
-
-…
-
-1.bis 40)
+1.bis 7)
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen den anerkannten Pflegekosten
 und den Leistungen der Krankenversicherer gemäss Art. 7a der Krankenpflege-Leistungsverordnung
 (KLV) sowie dem maximalen Eigenbeitrag der versicherten Person gemäss § 8. Die Restfinanzierung
 für versicherte Personen, für die der Kanton Basel-Stadt zuständig ist, ist vom Pflegeheim direkt der
 entsprechenden kantonalen Stelle elektronisch in Rechnung zu stellen. Das Gesundheitsdepartement
-regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement. 41)
+regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement. 8)
+2.bis Das Pflegeheim kann für Bewohnende, die einen stark erhöhten Pflegebedarf aufweisen, beim Gesundheitsdepartement für jeweils sechs Monate eine Sondertaxe beantragen. Eine Sondertaxe wird
+gewährt, wenn kumulativ folgende Voraussetzungen erfüllt sind:
+a) Die aktuelle Pflegestufe der Bewohnerin oder des Bewohners entspricht der höchsten Pflegestufe
+oder es besteht eine invasive Beatmung beziehungsweise eine nicht-invasive Beatmung an der Maschine mit Maskenbeatmung.
+b) Die erbrachten Pflegeleistungen überschreiten den Maximalwert der Pflegestufe um mindestens 60 Minuten pro Tag. Der Maximalwert der Pflegestufe 12 beträgt 240 Minuten.
+c) Der stark erhöhte Pflegebedarf besteht seit mindestens zwei Monaten zuzüglich der vierzehntägigen
+Beobachtungsphase.
+d) Die Pflegesituation ist stabil und es ist keine kurzfristige Änderung zu erwarten. 9)
+2.ter Die Höhe der Sondertaxe entspricht der Multiplikation der Differenz zwischen dem Maximalwert
+der Pflegestufe gemäss Art. 7a Abs. 3 KLV und dem effektiv ausgewiesenen spezifischen Pflegeaufwand in Minuten mit dem vom Regierungsrat festgelegten Punktwert in Franken (§ 8d Abs. 1 Ziff. 1).
+Die Pflegenormkosten werden um diese Sondertaxe erhöht. 10)
 3. Bei Übernahme vertraglicher Verpflichtungen durch die Pflegeheime, insbesondere bei erhöhten
 Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit und für Spezialleistungen kann der Regierungsrat höhere Kosten anerkennen. Der Regierungsrat
 kann entsprechende Verträge abschliessen.
@@ -558,8 +508,8 @@ RUG in der Version gemäss Anhang 1.
 2
 b) Ambulante Pflege
 1. Für die Berechnung der Restfinanzierung durch den Kanton gelten die nachfolgenden, anerkannten
-Pflegekosten. 42)
-Pflegekosten pro Stunde in Fr. 43)
+Pflegekosten. *
+Pflegekosten pro Stunde in Fr. 11)
 
 erste Stunde
 
@@ -573,84 +523,61 @@ Bedarfsabklärung
 
 Behandlungspflege
 
-90 44)
+90 *
 
-80 45)
+80 *
 
 Grundpflege
 
-80 46)
+80 *
 
-70 47)
-
-32)
-33)
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-43)
-44)
-45)
-46)
-47)
-
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-aufgehoben am 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
-Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
-Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
-Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
-Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
-
-6
-
-Krankenversicherung: Verordnung
-
-834.410
+70 *
 
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen den anerkannten Pflegekosten
 und den Leistungen der Krankenversicherer gemäss Art. 7a KLV sowie dem maximalen Eigenbeitrag
 der versicherten Person gemäss § 8b. Die Restfinanzierung für versicherte Personen, für die der
 Kanton Basel-Stadt zuständig ist, ist vom Spitexanbieter direkt bei der entsprechenden kantonalen
 Stelle elektronisch in Rechnung zu stellen. Diese kann Ausnahmen von der Pflicht zur elektronischen
-Abrechnung vorsehen. Das Gesundheitsdepartement regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement. 48)
+Abrechnung vorsehen. Das Gesundheitsdepartement regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement. 12)
+7)
+8)
+9)
+10)
+11)
+12)
+
+aufgehoben am 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+Eingefügt am 12. März 2024, in Kraft seit 1. April 2024 (KB 16.03.2024)
+Eingefügt am 12. März 2024, in Kraft seit 1. April 2024 (KB 16.03.2024)
+Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+
+6
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 3. Bei Übernahme vertraglicher Verpflichtungen durch die Spitexanbieter, insbesondere bei erhöhten
-Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit, für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen. 49)
+Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit, für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen. 13)
 4. Für die Dauer der Übergangsbestimmung zur Änderung des Bundesgesetzes über die Krankenversicherung vom 18. Dezember 2020 (Vergütung des Pflegematerials) werden während eines Jahres ab Inkrafttreten der Änderung, sofern die Kosten für Mittel und Gegenstände, welche durch die Pflegefachperson appliziert werden, über einen längeren Zeitraum oder die gesamte Pflegedauer durchschnittlich
 mehr als zehn Prozent der höchsten vom Regierungsrat im Bereich der Behandlungspflege anerkannten Pflegekosten gemäss Ziffer 1 betragen, diese zusätzlich anerkannt. Das Gesundheitsdepartement
-regelt die Einzelheiten in einem Reglement. 50)
-§ 8e 51)
+regelt die Einzelheiten in einem Reglement. 14)
+§ 8e *
 
 Zuständigkeit für die Restfinanzierung (Art. 25a Abs. 5 KVG)
 
-…
-… 53)
+…*
+…*
 3
 Die innerkantonale Zuständigkeit für die Ausrichtung der Restfinanzierung, der Beiträge an die
 Spital- und Pflegeheimtaxen, der Beiträge an die Kosten der ambulanten Pflege und der Akut- und
-Übergangspflege wird in einem Vertrag zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen geregelt. 54)
+Übergangspflege wird in einem Vertrag zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen geregelt. 15)
 1
-
-52)
-
 2
 
-§ 8f 55)
+§ 8f *
 
 Kantonale Beiträge an die Kosten für hauswirtschaftliche Leistungen
 
@@ -667,34 +594,7 @@ Lehnt es ein Leistungserbringer ab, die gesetzlichen Leistungen nach den vertrag
 festgelegten Tarifen und Preisen zu erbringen, muss sie oder er dies schriftlich dem Gesundheitsdepartement melden. Dieses publiziert eine entsprechende Liste.
 1
 
-48)
-49)
-50)
-51)
-52)
-53)
-54)
-
-55)
-
-Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
-§ 8d Abs. 2 Ziff. 3 in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
-Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021
-§ 8e eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-Aufgehoben am 2. April 2019, in Kraft seit 1. Januar 2019 (KB 06.04.2019)
-Aufgehoben am 2. April 2019, in Kraft seit 1. Januar 2019 (KB 06.04.2019)
-§ 8e Abs. 3: Bettingen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 7. 5. /
-24. 4. 2012; Riehen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 19. / 6. 3.
-2012.
-Eingefügt am 21. November 2017, in Kraft seit 1. Januar 2018 (KB 25.11.2017)
-
-7
-
-Krankenversicherung: Verordnung
-
 § 10
-
-834.410
 
 Sicherstellung der medizinischen Versorgung
 
@@ -709,6 +609,22 @@ der Rahmentarife sowie der Genehmigungsbeschlüsse durch die Kantonsregierung ge
 Departement für Wirtschaft, Soziales und Umwelt berichtet gemäss § 1 Abs. 4 dieser Verordnung.
 1
 
+13)
+14)
+15)
+
+§ 8d Abs. 2 Ziff. 3 in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
+Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021
+§ 8e Abs. 3: Bettingen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 7. 5. /
+24. 4. 2012; Riehen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 19. / 6. 3.
+2012.
+
+7
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 V. Zusammenarbeit Krankenversicherer, Versicherungsobligatorium, Prämien- und
 Kostenausstände
 § 11
@@ -718,12 +634,12 @@ Zusammenarbeit mit den Krankenversicherern
 Bei der Durchführung der Krankenversicherung gemäss KVG koordiniert der Kanton seine Aufgaben
 mit den zugelassenen Krankenversicherern.
 2
-Er kann zu diesem Zweck eine vertragliche Vereinbarung mit den Krankenversicherern unter Berücksichtigung des massgeblichen Bundesrechts treffen. 56)
+Er kann zu diesem Zweck eine vertragliche Vereinbarung mit den Krankenversicherern unter Berücksichtigung des massgeblichen Bundesrechts treffen. *
 3
-… 57)
+…*
 1
 
-§ 11a 58)
+§ 11a *
 
 Revision der Abrechnungen der Krankenversicherer nach Art. 64a KVG
 
@@ -745,7 +661,7 @@ Erträge aus der Verlustscheinbewirtschaftung, deren Verhältnis zum Prämienvol
 Erträgen) zu informieren.
 3
 
-§ 11b 59)
+§ 11b *
 
 Einem Verlustschein gleichzusetzende Rechtstitel
 
@@ -753,7 +669,7 @@ Einem Verlustschein im Sinne von Art. 64a Abs. 3 KVG sind Verfügungen über die
 Ergänzungsleistungen oder gleichwertige Rechtstitel, die das Fehlen von finanziellen Mitteln der versicherten Person belegen, gleichgesetzt. Das Amt für Sozialbeiträge entscheidet über die Gleichwertigkeit von Rechtstiteln in den mit der Abrechnung der Krankenversicherer eingereichten Unterlagen.
 1
 
-§ 12 60)
+§ 12 *
 1
 
 Sicherstellung des Versicherungsobligatoriums gemäss KVG
@@ -761,42 +677,29 @@ Sicherstellung des Versicherungsobligatoriums gemäss KVG
 Das Amt für Sozialbeiträge vollzieht das Versicherungsobligatorium gemäss KVG. Es
 a)
 informiert über die obligatorische Krankenversicherung gemäss KVG,
-
-56)
-57)
-58)
-59)
-60)
-
-§ 11 Abs. 2 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 11 Abs. 3 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 11a eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 11b eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 12 in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-
-8
-
-Krankenversicherung: Verordnung
-
 b)
-c)
-d)
-
-834.410
-
 überprüft regelmässig die Einhaltung der Versicherungspflicht gemäss KVG,
+c)
 entscheidet über Ausnahmen von der Versicherungspflicht und
+d)
 weist Personen, die ihrer Versicherungspflicht gemäss Art. 3 KVG nicht rechtzeitig nachkommen, einem zugelassenen Krankenversicherer zu. Eine entsprechende Zuweisung erfolgt proportional zum Marktanteil (Versichertenbestand), welchen im Kanton BaselStadt tätige Krankenversicherer gemäss Vorjahreszahlen ausweisen.
 
 Das Amt für Sozialbeiträge stellt, zusammen mit dem Einwohneramt, dem Zivilstandsamt und dem
 Amt für Wirtschaft und Arbeit sicher, dass die in Art. 3 und Art. 6a Abs. 1 KVG genannten Personen
 über die Versicherungspflicht informiert werden. Die genannten Behörden stellen ihm laufend die dazu erforderlichen Personendaten elektronisch zur Verfügung).
-3
-Zur Überprüfung der Einhaltung der Versicherungspflicht gemäss KVG aller Einwohnerinnen und
-Einwohner des Kantons Basel-Stadt ist das Amt für Sozialbeiträge befugt, die erforderlichen Personendaten des Einwohneramtes elektronisch zu beziehen und mit den Versichertendaten der Krankenversicherer gemäss KVG abzugleichen.
 2
 
-§ 12a 61)
+8
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
+Zur Überprüfung der Einhaltung der Versicherungspflicht gemäss KVG aller Einwohnerinnen und
+Einwohner des Kantons Basel-Stadt ist das Amt für Sozialbeiträge befugt, die erforderlichen Personendaten des Einwohneramtes elektronisch zu beziehen und mit den Versichertendaten der Krankenversicherer gemäss KVG abzugleichen.
+3
+
+§ 12a *
 
 Gebühr für die Prüfung von Befreiungsgesuchen von der Obligatorischen Krankenversicherung
 
@@ -805,7 +708,7 @@ Das Amt für Sozialbeiträge erhebt für die Behandlung von Gesuchen um Befreiun
 Die Prüfung der Gesuche erfolgt vorbehältlich der vorgängigen Entrichtung der Gebühr.
 1
 
-§ 13 62)
+§ 13 *
 
 …
 
@@ -836,22 +739,7 @@ Anspruchsentstehung bei Zuzug aus einem anderen Kanton oder aus dem Ausland sowi
 Bei Zuzug in den Kanton Basel-Stadt aus einem anderen Kanton, richtet sich ein allfälliger Anspruch
 auf Beiträge an die Krankenversicherungsprämien bis zum Ende des entsprechenden Kalenderjahres
 nach dem Recht des Kantons, in dem die versicherte Person am 1. Januar Wohnsitz hatte.
-1
-
-61)
-62)
-
-Eingefügt am 29. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 02.11.2019)
-§ 13 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Die
-Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und
-Betreibungskosten, welche bis zum 31. Dezember 2011 fällig geworden sind und zu einem Leistungsaufschub führten, richtet sich nach bisherigem Recht.
-
-9
-
-Krankenversicherung: Verordnung
-
-834.410
-
+2
 Bei Zuzug in den Kanton Basel-Stadt aus dem Ausland entsteht der Anspruch auf Beiträge an die
 Krankenversicherungsprämien ab dem Monat der Versicherungsdeckung gemäss KVG, sofern der
 Beitritt zu einem gemäss KVG zugelassenen Krankenversicherer und die Anmeldung zum Bezug von
@@ -859,7 +747,7 @@ Beiträgen an die Krankenversicherungsprämien innert 3 Monaten seit dem Zuzug e
 3
 Bei Personen gemäss Art. 65a lit. a bis c KVG entsteht der Anspruch auf Beiträge an die Krankenversicherungsprämien ab dem Monat des Versicherungsbeginns gemäss KVG, sofern die Anmeldung
 zum Bezug von Beiträgen an die Krankenversicherungsprämien innerhalb von 3 Monaten seit Versicherungsbeginn erfolgte.
-2
+1
 
 § 17
 
@@ -867,10 +755,17 @@ Anspruchsprüfung
 
 Sind die zur Anspruchsprüfung eingereichten Unterlagen unvollständig, fordert das Amt für Sozialbeiträge die fehlenden Unterlagen nach. Die fehlenden Unterlagen sind innerhalb von zwei Monaten
 ab Zugang des Nachforderungsschreibens einzureichen. Bleibt diese Frist ungenutzt, ist ein neuer Antrag zu stellen.
-2
+1
+
+9
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 Zur Prüfung der Anspruchsberechtigung kann das Amt für Sozialbeiträge Vorladungen aussprechen
 sowie schriftliche Auskunftserteilungen und/oder die Einsendung von bestimmten Unterlagen verlangen. Arbeitgebende von Arbeitnehmenden, die einen Antrag auf Beiträge an die Krankenversicherungsprämien gestellt haben, haben auf Aufforderung des Amtes für Sozialbeiträge, Lohnbescheinigungen auszustellen und diesem zuzusenden.
-1
+2
 
 § 18
 
@@ -880,7 +775,7 @@ Grundlage für die Ermittlung und Berechnung eines Anspruchs auf Beiträge an di
 die Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen
 (SoHaV) vom 25. November 2008.
 2
-… 63)
+…*
 1
 
 § 19
@@ -905,22 +800,10 @@ Rechtsmittel gegen Gebühr wegen Meldepflichtverletzung (§ 39 SoHaV)
 Werden im Fall der Erhebung einer Gebühr wegen Meldepflichtverletzung sowohl die Gebühr als
 auch die Rückforderung bestritten, ist innerhalb von 30 Tagen nach Eröffnung der Verfügung bei der
 verfügenden Stelle Einsprache zu erheben.
-1
-
-63)
-
-Aufgehoben am 7. April 2020, in Kraft seit 1. Januar 2021 (KB 11.04.2020). Vom Eidgenössischen Departement des Innern genehmigt am: 1.
-Dezember 2020 (KB 19.12.2020)
-
-10
-
-Krankenversicherung: Verordnung
-
-834.410
-
+2
 Wird ausschliesslich die Gebühr beanstandet, ist innerhalb von 10 Tagen nach Eröffnung der Verfü gung Rekurs beim Departement für Wirtschaft, Soziales und Umwelt anzumelden. Die Rekursbegründung ist innerhalb von 30 Tagen, vom gleichen Zeitpunkt an gerechnet, nachzureichen. Sie muss die
 Anträge der rekurrierenden Person sowie eine Begründung mit Angabe der Beweismittel 2 enthalten.
-2
+1
 
 2. Massgebende Prämien / Leistungsgrenzen
 § 21
@@ -933,8 +816,15 @@ orientiert sich der Regierungsrat an der Höhe der jeweiligen Prämien für die 
 1bis
 Anspruchsberechtigte Personen, die in einer besonderen Versicherungsform gemäss Art. 62 Abs. 1
 KVG versichert sind, erhalten einen Zuschlag zum monatlichen Beitrag an die Krankenversicherungsprämien. Der entsprechende Versicherungsnachweis ist bei der Antragstellung sowie in der Folge jährlich beizubringen. Das Amt für Sozialbeiträge kann die für den Zuschlag zu berücksichtigenden Versicherungsmodelle von einem Mindestrabatt gegenüber der ordentlichen Krankenpflegeversicherung
-des entsprechenden Versicherers abhängig machen. 64)
-2
+des entsprechenden Versicherers abhängig machen. *
+1
+
+10
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 Für die Umsetzung von Art. 65 Abs. 1bis KVG orientiert sich der Regierungsrat an einer Richtprämie. Diese liegt für die jeweilige Personenkategorie gemäss Abs. 1 bei 90 Prozent der erwarteten
 kantonalen Durchschnittsprämie.
 3
@@ -944,40 +834,22 @@ Gemeinschaft, in Island und in Norwegen vom 22. November 2007 ergeben. Liegen di
 gelten für Personen gemäss Art. 65a lit. a bis c KVG die selben Bestimmungen wie für Personen mit
 Wohnsitz im Kanton Basel-Stadt. Bei Abweichungen von mehr als 10 Prozent kann der Regierungsrat
 angemessene Abstufungen vornehmen.
-1
+2
 
 § 22
 
 Leistungsgrenzen und Prämienbeiträge
 
 Beiträge an die Krankenversicherungsprämien werden nur gewährt, wenn das massgebliche Einkommen der Haushaltseinheit gemäss § 6 Abs. 2 lit. d SoHaG die gemäss § 11 Abs. 2 SoHaV berechnete
-Leistungsgrenze nicht übersteigt. Bis zu einer Haushaltseinheit von acht Personen können die Leistungsgrenzen der unten stehenden Tabelle T 1 65) entnommen werden. Für Haushaltseinheiten von neun
+Leistungsgrenze nicht übersteigt. Bis zu einer Haushaltseinheit von acht Personen können die Leistungsgrenzen der unten stehenden Tabelle T 1 16) entnommen werden. Für Haushaltseinheiten von neun
 und mehr Personen erhöhen sich die Leistungsgrenzen, ausgehend von der Leistungsgrenze der jeweils vorangehenden Haushaltseinheit, gemäss dem Berechnungsmodus von § 11 Abs. 2 SoHaV, um
-Fr. 4'000 pro Person. 66)
+Fr. 4'000 pro Person. *
 2
 Die Prämiengruppe sowie die Höhe der jeweiligen Beiträge an die Krankenversicherungsprämien ergeben sich, ausgehend vom jeweils massgeblichen Einkommen gemäss § 6 Abs. 2 lit. d SoHaG und
-unter Anwendung von § 21 dieser Verordnung, aus den unten stehenden Tabellen T 2, T 3 und T 4 67).
+unter Anwendung von § 21 dieser Verordnung, aus den unten stehenden Tabellen T 2, T 3 und T 4 17).
 Die maximale Höhe der Beiträge an die Krankenversicherungsprämien entspricht höchstens der im
-konkreten Fall tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung. 68)
+konkreten Fall tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung. *
 1
-
-64)
-65)
-66)
-67)
-68)
-
-Eingefügt am 16. Oktober 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
-§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-§ 22 Abs. 2: Die Tabellen finden sich aus technischen Gründen am Schluss dieser Verordnung im Anhang 2 (Anhang zu § 22 Abs. 2).
-Fassung vom 16. Oktober 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
-
-11
-
-Krankenversicherung: Verordnung
-
-834.410
 
 3. Finanzierung der Beiträge an die Krankenversicherungsprämien / Subrogation
 § 23
@@ -996,70 +868,58 @@ Subrogation
 Soweit im Rahmen des Sozialhilfegesetzes vom 29. Juni 2000 Prämien der Krankenversicherung bezahlt werden, geht der Anspruch auf Beiträge an die Krankenversicherungsprämien auf die sozialhilfeleistenden Behörden über.
 1
 
-4. Auszahlung der Beiträge an die Krankenversicherungsprämien 69)
+4. Auszahlung der Beiträge an die Krankenversicherungsprämien *
 § 25
 
 Auszahlung der Beiträge an die Krankenversicherungsprämien
 
 Die Auszahlung der Beiträge an die Krankenversicherungsprämien erfolgt an die Krankenversicherer.
 2
-… 70)
+…*
 1
+
+16)
+17)
+
+§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
+§ 22 Abs. 2: Die Tabellen finden sich aus technischen Gründen am Schluss dieser Verordnung im Anhang 2 (Anhang zu § 22 Abs. 2).
+
+11
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
 § 26
 
+834.410
+
 Meldung an die Krankenversicherer / Information der versicherten Personen
 
-Das Amt für Sozialbeiträge meldet den Krankenversicherern regelmässig, gemäss einheitlichem Datenaustausch nach Bundesrecht, welche ihrer Versicherten Anspruch auf Krankenversicherungsbeiträge des Kantons Basel-Stadt haben, und informiert sie gleichzeitig über die Höhe desselben. 71)
+Das Amt für Sozialbeiträge meldet den Krankenversicherern regelmässig, gemäss einheitlichem Datenaustausch nach Bundesrecht, welche ihrer Versicherten Anspruch auf Krankenversicherungsbeiträge des Kantons Basel-Stadt haben, und informiert sie gleichzeitig über die Höhe desselben. *
 2
 Im Anschluss orientieren die Krankenversicherer die bei ihnen versicherten anspruchsberechtigten
 Personen über den gemäss Abs. 1 gemeldeten Anspruch und reduzieren die Krankenversicherungsprämien entsprechend.
 3
 Das Amt für Sozialbeiträge meldet einem im Kanton Basel-Stadt tätigen Krankenversicherer auf An frage den gesamten Verfügungsbestand der bei diesem Krankenversicherer nach KVG versicherten
-Personen für den Abgleich der Datenbestände. 72)
+Personen für den Abgleich der Datenbestände. *
 1
 
 § 26a
 
-Meldungen der Krankenversicherer 73)
+Meldungen der Krankenversicherer 18)
 
 Die im Kanton Basel-Stadt tätigen Krankenversicherer erteilen dem Amt für Sozialbeiträge auf An frage Auskunft über das Versicherungsverhältnis nach KVG einzelner Personen zwecks Kontrolle der
-Krankenversicherungsbeiträge und Nachweis des Versicherungsverhältnisses. 74)
+Krankenversicherungsbeiträge und Nachweis des Versicherungsverhältnisses. *
 2
 Die Krankenversicherer melden dem Amt für Sozialbeiträge auf Anfrage die Personendaten nach
 Art. 105g KVV aller im Kanton Basel-Stadt versicherten Personen. Die Meldungen dienen dem Abgleich der Prämienverbilligungsdatenbestände und der Überprüfung der Einhaltung der Versicherungspflicht. Die Krankenversicherer melden dem ASB auf Anfrage auch weitere Daten
 (Art. 106c Abs. 6 und 106d Abs. 1 KVV), damit der Prämienverbilligungszuschlag gemäss
-§ 21 Abs. 1bis dieser Verordnung ermittelt werden kann. 75)
+§ 21 Abs. 1bis dieser Verordnung ermittelt werden kann. *
 3
 Die Meldungen gemäss Abs. 1 und Abs. 2 erfolgen mittels einheitlichem Datenaustausch gemäss
-Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI). 76)
+Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI). *
 1
 
-69)
-70)
-71)
-72)
-73)
-74)
-75)
-76)
-
-Titel 4. in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 25 Abs. 2 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 26 Abs. 1 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 26 Abs. 3 beigefügt durch RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-§ 26a Titel in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-§ 26a Abs. 1 in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-Fassung vom 19. Oktober 2021, in Kraft seit 1. Januar 2022 (KB 23.10.2021)
-§ 26a Abs. 3 in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-
-12
-
-Krankenversicherung: Verordnung
-
 § 27
-
-834.410
 
 Auszahlungsmodus
 
@@ -1085,6 +945,16 @@ Das Gesundheitsdepartement und das Departement für Wirtschaft, Soziales und Umw
 Sozialbeiträge) werden mit dem Vollzug beauftragt.
 1
 
+18)
+
+§ 26a Titel in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
+
+12
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 VIII. Übergangs- und Schlussbestimmungen
 § 29
 
@@ -1099,7 +969,7 @@ Die Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. 
 Änderung bisherigen Rechts
 
 Die Verordnung zum Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegeverordnung) vom 30.
-Oktober 2001 77) wird wie folgt geändert: 78)
+Oktober 2001 19) wird wie folgt geändert: 20)
 1
 
 § 31
@@ -1109,13 +979,1421 @@ Wirksamkeit
 
 Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2009 wirksam.
 
-77)
-78)
+19)
+20)
 
 SG 328.210.
 Die Änderungen werden hier nicht abgedruckt.
 
 13
+
+834.410
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+25.11.2008
+
+01.01.2009
+
+Erlass
+
+Erstfassung
+
+KB 29.11.2008
+
+23.11.2010
+
+01.01.2011
+
+§ 1 Abs. 2, lit. a)
+
+geändert
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§ 1 Abs. 2, lit. j)
+
+aufgehoben
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§ 1 Abs. 2, lit. k)
+
+eingefügt
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§ 1 Abs. 3, lit. e)
+
+eingefügt
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§ 1 Abs. 3, lit. f)
+
+eingefügt
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§8
+
+totalrevidiert
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§ 8a
+
+eingefügt
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§ 8c
+
+eingefügt
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§ 8d
+
+eingefügt
+
+-
+
+23.11.2010
+
+01.01.2011
+
+§ 8e
+
+eingefügt
+
+-
+
+20.12.2011
+
+01.01.2012
+
+§ 1 Abs. 3, lit. a)
+
+geändert
+
+-
+
+20.12.2011
+
+01.01.2012
+
+§ 11 Abs. 2
+
+geändert
+
+-
+
+20.12.2011
+
+01.01.2012
+
+§ 11 Abs. 3
+
+aufgehoben
+
+-
+
+20.12.2011
+
+01.01.2012
+
+§ 11a
+
+eingefügt
+
+-
+
+20.12.2011
+
+01.01.2012
+
+§ 11b
+
+eingefügt
+
+-
+
+20.12.2011
+
+01.01.2012
+
+§ 13
+
+aufgehoben
+
+-
+
+20.12.2011
+
+01.01.2012
+
+Titel 4.
+
+geändert
+
+-
+
+20.12.2011
+
+01.01.2012
+
+§ 25 Abs. 2
+
+aufgehoben
+
+-
+
+20.12.2011
+
+01.01.2012
+
+§ 26 Abs. 1
+
+geändert
+
+-
+
+24.01.2012
+
+01.01.2012
+
+§ 8b
+
+totalrevidiert
+
+-
+
+29.04.2014
+
+01.07.2014
+
+§ 12
+
+totalrevidiert
+
+-
+
+29.04.2014
+
+01.07.2014
+
+§ 26 Abs. 3
+
+eingefügt
+
+-
+
+29.04.2014
+
+01.07.2014
+
+§ 26a Abs. 1
+
+geändert
+
+-
+
+29.04.2014
+
+01.07.2014
+
+§ 26a Abs. 3
+
+geändert
+
+-
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, ""
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "1"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "2"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "3"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "4"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "5"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "6"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "7"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "8"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "9"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "10"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "11"
+
+aufgehoben
+
+KB 30.05.2015
+
+26.05.2015
+
+31.05.2015
+
+§ 8d Abs. 1, Tabelle, "12"
+
+aufgehoben
+
+KB 30.05.2015
+
+15.08.2017
+
+01.01.2018
+
+§ 8a Abs. 3
+
+geändert
+
+KB 19.08.2017
+
+15.08.2017
+
+01.01.2018
+
+§ 8a Abs. 3, Tabelle, "Max. Eigenleistungen Patient/-in Fr. pro Tag"
+
+umbenannt
+
+KB 19.08.2017
+
+15.08.2017
+
+01.01.2018
+
+§ 8d Abs. 2
+
+geändert
+
+KB 19.08.2017
+
+15.08.2017
+
+01.01.2018
+
+§ 22 Abs. 1
+
+geändert
+
+KB 19.08.2017
+
+21.11.2017
+
+01.01.2018
+
+§ 8f
+
+eingefügt
+
+KB 25.11.2017
+
+17.04.2018
+
+01.07.2018
+
+§ 1 Abs. 2, lit. k)
+
+geändert
+
+KB 28.04.2018
+
+17.04.2018
+
+01.07.2018
+
+§ 1 Abs. 2, lit. l)
+
+eingefügt
+
+KB 28.04.2018
+
+17.04.2018
+
+01.07.2018
+
+§ 4a
+
+eingefügt
+
+KB 28.04.2018
+
+16.10.2018
+
+01.07.2019
+
+§ 21 Abs. 1bis
+
+eingefügt
+
+KB 22.06.2019
+
+14
+
+834.410
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.10.2018
+
+01.07.2019
+
+§ 22 Abs. 2
+
+geändert
+
+KB 22.06.2019
+
+22.01.2019
+
+01.01.2019
+
+§ 4a Abs. 2
+
+geändert
+
+KB 26.01.2019
+
+22.01.2019
+
+01.01.2019
+
+§ 4a Abs. 2
+
+eingefügt
+
+KB 26.01.2019
+
+02.04.2019
+
+01.01.2019
+
+§ 8e Abs. 1
+
+aufgehoben
+
+KB 06.04.2019
+
+02.04.2019
+
+01.01.2019
+
+§ 8e Abs. 2
+
+aufgehoben
+
+KB 06.04.2019
+
+29.10.2019
+
+01.01.2020
+
+§ 12a
+
+eingefügt
+
+KB 02.11.2019
+
+07.04.2020
+
+01.01.2021
+
+§ 18 Abs. 2
+
+aufgehoben
+
+KB 11.04.2020
+
+07.04.2020
+
+01.01.2021
+
+§ 18 Abs. 2
+
+aufgehoben
+
+KB 11.04.2020
+
+15.12.2020
+
+01.01.2021
+
+§ 1 Abs. 2, lit. m)
+
+eingefügt
+
+KB 19.12.2020
+
+15.12.2020
+
+01.01.2021
+
+§ 4a Abs. 2bis
+
+geändert
+
+KB 19.12.2020
+
+16.03.2021
+
+01.07.2021
+
+§ 8b Abs. 2
+
+eingefügt
+
+KB 20.03.2021
+
+24.08.2021
+
+01.10.2021
+
+§ 8d Abs. 2, Tabelle, "Behandlungspflege" / "erste Stunde"
+
+geändert
+
+KB 28.08.2021
+
+24.08.2021
+
+01.10.2021
+
+§ 8d Abs. 2, Tabelle, "Behandlungspflege" / "ab zweiter Stunde"
+
+geändert
+
+KB 28.08.2021
+
+24.08.2021
+
+01.10.2021
+
+§ 8d Abs. 2, Tabelle, "Grundpflege" / "erste Stunde"
+
+geändert
+
+KB 28.08.2021
+
+24.08.2021
+
+01.10.2021
+
+§ 8d Abs. 2, Tabelle, "Grundpflege" / "ab zweiter Stunde"
+
+geändert
+
+KB 28.08.2021
+
+19.10.2021
+
+01.01.2022
+
+§ 26a Abs. 2
+
+geändert
+
+KB 23.10.2021
+
+07.12.2021
+
+01.01.2022
+
+§ 8d Abs. 1
+
+geändert
+
+KB 11.12.2021
+
+07.12.2021
+
+01.01.2022
+
+Anhang 834.410 Anhang 1
+
+Inhalt geändert
+
+KB 11.12.2021
+
+22.03.2022
+
+01.04.2022
+
+Anhang 834.410 Anhang 3
+
+Inhalt geändert
+
+KB 26.03.2022
+
+24.10.2023
+
+01.01.2024
+
+Anhang 834.410 Anhang 2
+
+Inhalt geändert
+
+KB 28.10.2023
+
+bis
+
+15
+
+834.410
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+25.11.2008
+
+01.01.2009
+
+Erstfassung
+
+KB 29.11.2008
+
+§ 1 Abs. 2, lit. a)
+
+23.11.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 1 Abs. 2, lit. j)
+
+23.11.2010
+
+01.01.2011
+
+aufgehoben
+
+-
+
+§ 1 Abs. 2, lit. k)
+
+23.11.2010
+
+01.01.2011
+
+eingefügt
+
+-
+
+§ 1 Abs. 2, lit. k)
+
+17.04.2018
+
+01.07.2018
+
+geändert
+
+KB 28.04.2018
+
+§ 1 Abs. 2, lit. l)
+
+17.04.2018
+
+01.07.2018
+
+eingefügt
+
+KB 28.04.2018
+
+§ 1 Abs. 2, lit. m)
+
+15.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 19.12.2020
+
+§ 1 Abs. 3, lit. a)
+
+20.12.2011
+
+01.01.2012
+
+geändert
+
+-
+
+§ 1 Abs. 3, lit. e)
+
+23.11.2010
+
+01.01.2011
+
+eingefügt
+
+-
+
+§ 1 Abs. 3, lit. f)
+
+23.11.2010
+
+01.01.2011
+
+eingefügt
+
+-
+
+§ 4a
+
+17.04.2018
+
+01.07.2018
+
+eingefügt
+
+KB 28.04.2018
+
+§ 4a Abs. 2
+
+22.01.2019
+
+01.01.2019
+
+geändert
+
+KB 26.01.2019
+
+bis
+
+22.01.2019
+
+01.01.2019
+
+eingefügt
+
+KB 26.01.2019
+
+§ 4a Abs. 2bis
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+KB 19.12.2020
+
+§8
+
+23.11.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 8a
+
+23.11.2010
+
+01.01.2011
+
+eingefügt
+
+-
+
+§ 8a Abs. 3
+
+15.08.2017
+
+01.01.2018
+
+geändert
+
+KB 19.08.2017
+
+§ 8a Abs. 3, Tabelle, "Max. Eigenleistungen Patient/-in Fr. pro Tag"
+
+15.08.2017
+
+01.01.2018
+
+umbenannt
+
+KB 19.08.2017
+
+§ 8b
+
+24.01.2012
+
+01.01.2012
+
+totalrevidiert
+
+-
+
+§ 8b Abs. 2
+
+16.03.2021
+
+01.07.2021
+
+eingefügt
+
+KB 20.03.2021
+
+§ 8c
+
+23.11.2010
+
+01.01.2011
+
+eingefügt
+
+-
+
+§ 8d
+
+23.11.2010
+
+01.01.2011
+
+eingefügt
+
+-
+
+§ 8d Abs. 1
+
+07.12.2021
+
+01.01.2022
+
+geändert
+
+KB 11.12.2021
+
+§ 8d Abs. 1, Tabelle, ""
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "1"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "2"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "3"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "4"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "5"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "6"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "7"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "8"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "9"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "10"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "11"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 1, Tabelle, "12"
+
+26.05.2015
+
+31.05.2015
+
+aufgehoben
+
+KB 30.05.2015
+
+§ 8d Abs. 2
+
+15.08.2017
+
+01.01.2018
+
+geändert
+
+KB 19.08.2017
+
+§ 8d Abs. 2, Tabelle, "Behandlungspflege" / "erste Stunde"
+
+24.08.2021
+
+01.10.2021
+
+geändert
+
+KB 28.08.2021
+
+§ 8d Abs. 2, Tabelle, "Behandlungspflege" / "ab zweiter Stunde"
+
+24.08.2021
+
+01.10.2021
+
+geändert
+
+KB 28.08.2021
+
+§ 8d Abs. 2, Tabelle, "Grundpflege" / "erste Stunde"
+
+24.08.2021
+
+01.10.2021
+
+geändert
+
+KB 28.08.2021
+
+§ 8d Abs. 2, Tabelle, "Grundpflege" / "ab zweiter Stunde"
+
+24.08.2021
+
+01.10.2021
+
+geändert
+
+KB 28.08.2021
+
+§ 8e
+
+23.11.2010
+
+01.01.2011
+
+eingefügt
+
+-
+
+§ 8e Abs. 1
+
+02.04.2019
+
+01.01.2019
+
+aufgehoben
+
+KB 06.04.2019
+
+§ 8e Abs. 2
+
+02.04.2019
+
+01.01.2019
+
+aufgehoben
+
+KB 06.04.2019
+
+§ 8f
+
+21.11.2017
+
+01.01.2018
+
+eingefügt
+
+KB 25.11.2017
+
+§ 11 Abs. 2
+
+20.12.2011
+
+01.01.2012
+
+geändert
+
+-
+
+§ 11 Abs. 3
+
+20.12.2011
+
+01.01.2012
+
+aufgehoben
+
+-
+
+§ 4a Abs. 2
+
+16
+
+834.410
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 11a
+
+20.12.2011
+
+01.01.2012
+
+eingefügt
+
+-
+
+§ 11b
+
+20.12.2011
+
+01.01.2012
+
+eingefügt
+
+-
+
+§ 12
+
+29.04.2014
+
+01.07.2014
+
+totalrevidiert
+
+-
+
+§ 12a
+
+29.10.2019
+
+01.01.2020
+
+eingefügt
+
+KB 02.11.2019
+
+§ 13
+
+20.12.2011
+
+01.01.2012
+
+aufgehoben
+
+-
+
+§ 18 Abs. 2
+
+07.04.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 11.04.2020
+
+§ 18 Abs. 2
+
+07.04.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 11.04.2020
+
+§ 21 Abs. 1bis
+
+16.10.2018
+
+01.07.2019
+
+eingefügt
+
+KB 22.06.2019
+
+§ 22 Abs. 1
+
+15.08.2017
+
+01.01.2018
+
+geändert
+
+KB 19.08.2017
+
+§ 22 Abs. 2
+
+16.10.2018
+
+01.07.2019
+
+geändert
+
+KB 22.06.2019
+
+Titel 4.
+
+20.12.2011
+
+01.01.2012
+
+geändert
+
+-
+
+§ 25 Abs. 2
+
+20.12.2011
+
+01.01.2012
+
+aufgehoben
+
+-
+
+§ 26 Abs. 1
+
+20.12.2011
+
+01.01.2012
+
+geändert
+
+-
+
+§ 26 Abs. 3
+
+29.04.2014
+
+01.07.2014
+
+eingefügt
+
+-
+
+§ 26a Abs. 1
+
+29.04.2014
+
+01.07.2014
+
+geändert
+
+-
+
+§ 26a Abs. 2
+
+19.10.2021
+
+01.01.2022
+
+geändert
+
+KB 23.10.2021
+
+§ 26a Abs. 3
+
+29.04.2014
+
+01.07.2014
+
+geändert
+
+-
+
+Anhang 834.410 Anhang 1
+
+07.12.2021
+
+01.01.2022
+
+Inhalt geändert
+
+KB 11.12.2021
+
+Anhang 834.410 Anhang 2
+
+24.10.2023
+
+01.01.2024
+
+Inhalt geändert
+
+KB 28.10.2023
+
+Anhang 834.410 Anhang 3
+
+22.03.2022
+
+01.04.2022
+
+Inhalt geändert
+
+KB 26.03.2022
+
+17
 
 Krankenversicherung: Verordnung
 
