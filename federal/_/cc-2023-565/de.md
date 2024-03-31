@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/565"
 title: "Verordnung des SBFI vom 15. September 2023 über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld «Logistik»"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240101-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/565/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-565-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>der Berufe mit EFZ <br>im Berufsfeld «Logistik»
 
-vom 15. September 2023 (Stand am 1. Januar 2024)
+vom 15. September 2023 (Stand am 1. April 2024)
 
 | 95512 | Logistikerin EFZ / Logistiker EFZ Logisticienne CFC / Logisticien CFC Impiegata in logistica AFC / Impiegato in logistica AFC |
 |---|---|
@@ -21,7 +21,7 @@ vom 15. September 2023 (Stand am 1. Januar 2024)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -162,7 +162,7 @@ Die Ausbildung zur Fachfrau Bahntransport oder zum Fachmann Bahntransport EFZ um
   Führen des Triebfahrzeugs:
   - 1. den Einsatz im Rangierdienst organisieren,
   - 2. das Triebfahrzeug übernehmen und in Betrieb nehmen,
-  - 3. Fahrzeuge nach der entsprechenden Kategorie der Verordnung des UVEK vom 27. November 2009[^4] über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE) führen,
+  - 3. Fahrzeuge nach der entsprechenden Kategorie der Verordnung des UVEK vom 27. November 2009[^5] über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE) führen,
   - 4. Fahrzeuge ausser Betrieb nehmen oder übergeben,
   - 5. vom Normalfall abweichende Ereignisse während der Fahrt bewältigen, dokumentieren und rapportieren;
 - d.
@@ -182,7 +182,7 @@ Die Ausbildung zur Fachfrau Bahntransport oder zum Fachmann Bahntransport EFZ um
 
 <sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^6] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang 2 zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -192,9 +192,9 @@ Die Ausbildung zur Fachfrau Bahntransport oder zum Fachmann Bahntransport EFZ um
 
 <sup>1</sup> Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt 4 Tage pro Woche.
 
-<sup>2</sup> Im Beruf Logistikerin oder Logistiker EFZ, Fachrichtung Distribution, bietet der Lehrbetrieb den Lernenden die Möglichkeit, den Führerausweis in der Kategorie A1 oder B gemäss der Verkehrszulassungsverordnung vom 27. Oktober 1976[^5] zu erwerben. Der Lehrbetrieb übernimmt von den Kosten zum Erwerb des Führerausweises 1200 Franken für die Kategorie A1 oder 2200 Franken für die Kategorie B.
+<sup>2</sup> Im Beruf Logistikerin oder Logistiker EFZ, Fachrichtung Distribution, bietet der Lehrbetrieb den Lernenden die Möglichkeit, den Führerausweis in der Kategorie A1 oder B gemäss der Verkehrszulassungsverordnung vom 27. Oktober 1976[^7] zu erwerben. Der Lehrbetrieb übernimmt von den Kosten zum Erwerb des Führerausweises 1200 Franken für die Kategorie A1 oder 2200 Franken für die Kategorie B.
 
-<sup>3</sup> Im Beruf Fachfrau Bahntransport oder Fachmann Bahntransport EFZ stellt der Lehrbetrieb sicher, dass die Lernenden den Führerausweis für Triebfahrzeugführende in der Kategorie A40 gemäss der VTE[^6] erwerben. Der Lehrbetrieb übernimmt die Kosten zum Erwerb des Führerausweises.
+<sup>3</sup> Im Beruf Fachfrau Bahntransport oder Fachmann Bahntransport EFZ stellt der Lehrbetrieb sicher, dass die Lernenden den Führerausweis für Triebfahrzeugführende in der Kategorie A40 gemäss der VTE[^8] erwerben. Der Lehrbetrieb übernimmt die Kosten zum Erwerb des Führerausweises.
 
 ###### Art. 8 Berufsfachschule
 
@@ -229,7 +229,7 @@ Der obligatorische Unterricht an der Berufsfachschule umfasst 1020–1080 Lektio
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -274,7 +274,7 @@ Die Tage und die Inhalte sind wie folgt auf 3–6 Kurse aufgeteilt:
 
 ###### Art. 10
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt für beide Berufe ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt für beide Berufe ein Bildungsplan[^10] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -410,7 +410,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Organisieren der Aufträge Gestalten und Optimieren des Arbeitseinsatzes Vorbereiten und Führen von Rangierbewegungen | 40 % |
 | 3 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^11] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -537,7 +537,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 26 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 9. November 2015[^10] über die berufliche Grundbildung Logistikerin/Logistiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 9. November 2015[^12] über die berufliche Grundbildung Logistikerin/Logistiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 27 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -553,11 +553,13 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: SR 742.141.21
-[^5]: SR 741.51
-[^6]: SR 742.141.21
-[^7]: SR 412.101.241
-[^8]: Die Bildungspläne vom 15. September 2023 sind zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: SR 742.141.21
+[^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^7]: SR 741.51
+[^8]: SR 742.141.21
 [^9]: SR 412.101.241
-[^10]: [AS2015 5569; 2017 7331 Ziff. I 21, II 21 und III 7; 2018 2757]
+[^10]: Die Bildungspläne vom 15. September 2023 sind zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^11]: SR 412.101.241
+[^12]: [AS2015 5569; 2017 7331 Ziff. I 21, II 21 und III 7; 2018 2757]
