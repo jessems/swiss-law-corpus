@@ -4,8 +4,8 @@ sr: "412.101.220.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/291"
 title: "Ordonnance du SEFRI du 27 avril 2015 sur la formation professionnelle initiale de planificatrice-électricienne/planificateur-électricien avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/291/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-291-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/291/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-291-20240401-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,22 +13,20 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de planificatrice‑électricienne/planificateur-électricien avec certificat fédéral de capacité (CFC)[^1]*
 
-du 27 avril 2015 (État le 1<sup>er</sup> janvier 2018)
+du 27 avril 2015 (État le 1<sup>er</sup> avril 2024)
 
 | 64505 | Planificatrice-électricienne CFC/Planificateur-électricien CFC Elektroplanerin EFZ/Elektroplaner EFZ Pianificatrice elettricista AFC/Pianificatore elettricistaAFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
 ###### Art. 1 Profil de la profession
-
-<sup>1</sup>
 
 Les planificateurs-électriciens de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les connaissances, les aptitudes et les comportements ci-après:
 
@@ -95,7 +93,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -103,7 +101,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -117,7 +115,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>3</sup> Les cours interentreprises comprennent au total 32 jours de cours au minimum et 34 jours au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
 
-<sup>4</sup> Au cours des 7 premiers semestres, les personnes en formation effectuent un stage de 6 mois. Ce stage est destiné à l’acquisition d’aptitudes manuelles et de connaissances pratiques concernant les normes et les matériaux utilisés. La partie «travaux d’installation» est effectuée dans une entreprise disposant d’une autorisation de former et d’une autorisation générale d’installer selon l’ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (OIBT)[^7]. Durant le stage, le temps passé dans des cours pratiques compte double.
+<sup>4</sup> Au cours des 7 premiers semestres, les personnes en formation effectuent un stage de 6 mois. Ce stage est destiné à l’acquisition d’aptitudes manuelles et de connaissances pratiques concernant les normes et les matériaux utilisés. La partie «travaux d’installation» est effectuée dans une entreprise disposant d’une autorisation de former et d’une autorisation générale d’installer selon l’ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (OIBT)[^9]. Durant le stage, le temps passé dans des cours pratiques compte double.
 
 ###### Art. 9 Langue d’enseignement
 
@@ -142,17 +140,17 @@ Le plan de formation:
 - c. désigne l’organe responsable des cours interentreprises et définit l’organisation des cours ainsi que leur répartition sur la durée de la formation professionnelle initiale;
 - d. établit un lien cohérent entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^10]
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 # Section 6 Exigences posées aux prestataires de la formation professionnelle initiale en entreprise
 
 ###### Art. 12 Exigences minimales posées aux formateurs
 
-<sup>1</sup> Les personnes en formation peuvent être formées dans des entreprises qui garantissent que les exigences concernant la sécurité et la lutte contre les perturbations, précisées dans l’ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (OIBT)[^10], sont respectées. Cela suppose que le responsable technique soit titulaire d’un diplôme correspondant de la formation professionnelle supérieure ou d’une haute école et dispose d’une expérience professionnelle d’au moins 3 ans dans la conduite de projets.
+<sup>1</sup> Les personnes en formation peuvent être formées dans des entreprises qui garantissent que les exigences concernant la sécurité et la lutte contre les perturbations, précisées dans l’ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (OIBT)[^12], sont respectées. Cela suppose que le responsable technique soit titulaire d’un diplôme correspondant de la formation professionnelle supérieure ou d’une haute école et dispose d’une expérience professionnelle d’au moins 3 ans dans la conduite de projets.
 
 <sup>2</sup>
 
@@ -185,11 +183,11 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 15 Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -221,7 +219,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 20 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 20 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -229,7 +227,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 20 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation peut être utilisé comme aide;
 - b. connaissances professionnelles d’une durée de 4 heures et demie. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1½ heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -310,9 +308,9 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 La Commission suisse pour le développement de la profession et la qualité de la formation desplanificateurs-électriciens CFC (commission) comprend:
 
-- a. trois représentants de l’Union Suisse des Installateurs-Electriciens (USIE);
+- a. trois représentants de l’Union Suisse des Installateurs-Électriciens (USIE);
 - b. un représentant de l’Union suisse des sociétés d’ingénieurs-conseils (usic);
-- c. un représentant de l’Association des Bureaux Techniques d’Ingénieurs en Electricité (ABTIE);
+- c. un représentant de l’Association des Bureaux Techniques d’Ingénieurs en Électricité (ABTIE);
 - d. un représentant de l’Association suisse des instructeurs-électriciens (ASIE);
 - e. un représentant de l’association «Schweizerischer Maschinenbau-Elektro- und Informatikfachlehrer Verband» (SMEIV);
 - f. au moins un représentant de la Confédération et au moins un représentant des cantons.
@@ -335,7 +333,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 26 Abrogation d’autres actes
 
-<sup>1</sup> L’ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de planificatrice-électricienne/planificateur-électricien avec certificat fédéral de capacité (CFC)<sup>[^12]</sup> est abrogée;
+<sup>1</sup> L’ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de planificatrice-électricienne/planificateur-électricien avec certificat fédéral de capacité (CFC)<sup>[^14]</sup> est abrogée;
 
 <sup>2</sup> L’approbation du plan de formation du 20 décembre 2006 pour les planificatrices-électriciennes/planificateurs-électriciens est révoquée.
 
@@ -354,12 +352,14 @@ Elle est notamment chargée des tâches suivantes:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 33 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 33 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 734.27
-[^8]: Nouvelle teneur selon le ch. III 11 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^9]: RS 412.101.241
-[^10]: RS 734.27
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 33 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 33 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 734.27
+[^10]: Nouvelle teneur selon le ch. III 11 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^11]: RS 412.101.241
-[^12]: RO 2007 609
+[^12]: RS 734.27
+[^13]: RS 412.101.241
+[^14]: RO 2007 609
