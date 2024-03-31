@@ -4,23 +4,23 @@ sr: "412.101.221.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/782"
 title: "Ordinanza della SEFRI del 1° ottobre 2010 sulla formazione professionale di base Calzolaia/Calzolaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/782/20181015/it/xml/fedlex-data-admin-ch-eli-cc-2010-782-20181015-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/782/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2010-782-20240401-it-xml-4.xml"
 format: "akn"
 ---
 
 412.101.221.45
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Calzolaia/Calzolaio <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<sup>[^1]</sup> <br>sulla formazione professionale di base <br>Calzolaia/Calzolaio <br>con attestato federale di capacità (AFC)
 
-del 1° ottobre 2010 (Stato 15 ottobre 2018)
+del 1° ottobre 2010 (Stato 1° aprile 2024)
 
 | 36104 | Calzolaia AFC/Calzolaio AFC Schuhmacherin EFZ/Schuhmacher EFZ Cordonnière CFC/Cordonnier CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),[^5]
+visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^4] dell’ordinanza del 28 settembre 2007[^5] sulla protezione dei giovani lavoratori (OLL 5),[^6]
 
 ordina:
 
@@ -86,7 +86,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -94,7 +94,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 <sup>3</sup> Tutti i luoghi di formazione trasmettono alle persone in formazione conoscenze in materia di sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^8] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -120,7 +120,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 ###### Art. 10 Piano di formazione
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^7]</sup> della competente organizzazione del mondo del lavoro.[^8]
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^9]</sup> della competente organizzazione del mondo del lavoro.[^10]
 
 <sup>2</sup>
 
@@ -129,21 +129,21 @@ Il piano di formazione:
 - a. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione;
 - b. riporta la griglia delle lezioni della scuola professionale;
 - c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.[^9]
+- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.[^11]
 
-<sup>3</sup> ...[^10]
+<sup>3</sup> ...[^12]
 
-<sup>4</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.[^11]
+<sup>4</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.[^13]
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^14] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^13]
+# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^15]
 
-###### Art. 12 Requisiti professionali richiesti ai formatori[^14]
+###### Art. 12 Requisiti professionali richiesti ai formatori[^16]
 
-I requisiti professionali sono soddisfatti se il formatore possiede una delle seguenti qualifiche:[^15]
+I requisiti professionali sono soddisfatti se il formatore possiede una delle seguenti qualifiche:[^17]
 
 - a. attestato federale di capacità di calzolaio AFC con almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di calzolaio ortopedico AFC con almeno due anni di esperienza professionale nel campo d’insegnamento;
@@ -152,7 +152,7 @@ I requisiti professionali sono soddisfatti se il formatore possiede una delle se
 - e. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività del calzolaio AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - f. titolo della formazione professionale superiore in ambito pertinente.
 
-###### Art. 13[^16] Numero massimo di persone in formazione in azienda
+###### Art. 13[^18] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -164,31 +164,31 @@ I requisiti professionali sono soddisfatti se il formatore possiede una delle se
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^17]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^19]
 
-###### Art. 14 Documentazione dell’apprendimento[^18]
+###### Art. 14 Documentazione dell’apprendimento[^20]
 
 <sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
 <sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> ...[^21]
 
-###### Art. 14a[^20] Rapporto di formazione
+###### Art. 14a[^22] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
-<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le decisioni prese e le misure concordate sono annotate per iscritto.[^21]
+<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le decisioni prese e le misure concordate sono annotate per iscritto.[^23]
 
 <sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e riporta l’esito nel successivo rapporto di formazione.
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 15 Documentazione delle prestazioni nella scuola professionale[^22]
+###### Art. 15 Documentazione delle prestazioni nella scuola professionale[^24]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
-###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^23]
+###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^25]
 
 <sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
 
@@ -202,7 +202,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 - a. secondo le disposizioni della presente ordinanza;
 - b. in un istituto di formazione autorizzato dal Cantone; o
-- a. al di fuori di un ciclo di formazione regolamentato, se
+- c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
   - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del calzolaio AFC,
   - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
@@ -219,7 +219,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 16 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di 60 minuti;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^24] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^26] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -258,7 +258,7 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 
 <sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota dei luoghi di formazione conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
 
-- [tab] <sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+<sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
 
 ###### Art. 22 Caso particolare
 
@@ -287,15 +287,15 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
 
-# Sezione 10: Sviluppo della qualità e organizzazione[^25]
+# Sezione 10: Sviluppo della qualità e organizzazione[^27]
 
 ###### Art. 24
 
 <sup>1</sup>
 
-La Commissione svizzera per lo sviluppo professionale e la qualità della formazione per professioni nel settore delle scarpe è composta da:[^26]
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione per professioni nel settore delle scarpe è composta da:[^28]
 
-- a.[^27] 4–5 rappresentanti dell’Associazione Piede & Scarpa;
+- a.[^29] 4–5 rappresentanti dell’Associazione Piede & Scarpa;
 - b. due rappresentanti dei docenti di materie professionali;
 - c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
@@ -304,7 +304,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 Per la composizione della Commissione vale inoltre quanto segue:
 
 - a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
-- b. le regioni linguistiche sono adeguatamente rappresentate.[^28]
+- b. le regioni linguistiche sono adeguatamente rappresentate.[^30]
 
 <sup>3</sup> La Commissione si autocostituisce.
 
@@ -315,7 +315,7 @@ Essa svolge in particolare i compiti seguenti:
 - a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
 - b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
 - c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
-- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^29]
+- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^31]
 
 # Sezione 11: Disposizioni finali
 
@@ -325,8 +325,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 23 febbraio 2001[^30] concernente il tirocinio e l’esame finale di tirocinio – calzolaio/calzolaia;
-- b. il programma del 23 febbraio 2001[^31] d’insegnamento professionale – calzolaio/calzolaia.
+- a. il regolamento del 23 febbraio 2001[^32] concernente il tirocinio e l’esame finale di tirocinio – calzolaio/calzolaia;
+- b. il programma del 23 febbraio 2001[^33] d’insegnamento professionale – calzolaio/calzolaia.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 23 febbraio 2001 concernente i corsi d’introduzione per calzolai.
 
@@ -345,31 +345,33 @@ Sono abrogati:
 [^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^5]: RS 822.115
 [^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
-[^7]: Il piano del 1° ottobre 2010 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.amin.ch > Professioni A–Z.
-[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
-[^10]: Abrogato dal n. I dell’O della SEFRI del 14 ago. 2017, con effetto dal 1° gen. 2018 (RU 2017 4837).
-[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
-[^12]: RS 412.101.241
+[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^9]: Il piano del 1° ottobre 2010 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
+[^12]: Abrogato dal n. I dell’O della SEFRI del 14 ago. 2017, con effetto dal 1° gen. 2018 (RU 2017 4837).
 [^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
-[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
-[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
+[^14]: RS 412.101.241
+[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
 [^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
 [^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
 [^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
-[^19]: Abrogato dal n. I dell’O della SEFRI del 14 ago. 2017, con effetto dal 1° gen. 2018 (RU 2017 4837).
-[^20]: Introdotto dal n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
-[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
-[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
-[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
-[^24]: RS 412.101.241
+[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
+[^21]: Abrogato dal n. I dell’O della SEFRI del 14 ago. 2017, con effetto dal 1° gen. 2018 (RU 2017 4837).
+[^22]: Introdotto dal n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
+[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
+[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
 [^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
-[^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
+[^26]: RS 412.101.241
 [^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
-[^28]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
-[^29]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
-[^30]: FF 2001 1411
-[^31]: FF 2001 1411
+[^28]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
+[^29]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4837).
+[^30]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
+[^31]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 set. 2018, in vigore dal 15 ott. 2018 (RU 2018 3323).
+[^32]: FF 2001 1411
+[^33]: FF 2001 1411
