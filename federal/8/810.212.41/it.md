@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordinanza del DFI del 2 maggio 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza del DFI sull'attribuzione di organi)"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2007-282-20211201-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2007-282-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>concernente l’attribuzione di organi per il trapianto
 
 (Ordinanza del DFI sull’attribuzione di organi)
 
-del 2 maggio 2007 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
+del 2 maggio 2007 (Stato 1° aprile 2024)
 
 Il Dipartimento federale dell’interno,
 
@@ -80,7 +80,7 @@ Se il ricorso di un paziente contro una decisione di non iscrizione nella lista 
 
 <sup>4</sup> Se è indicato un trapianto di rene, il tempo d’attesa massimo computabile senza dialisi è di 18 mesi.
 
-<sup>5</sup> Se è indicato un trapianto di cuore, il tempo d’attesa massimo computabile è di due anni.
+<sup>5</sup> ...[^6]
 
 <sup>6</sup> Il tempo d’attesa in una lista d’attesa all’estero è computato a condizione che il paziente presenti una conferma scritta del centro estero competente relativa al periodo in questione; sono fatti salvi i capoversi 4 e 5.
 
@@ -133,14 +133,14 @@ Se più pazienti presentano lo stesso grado di priorità, il cuore è attribuito
 
 <sup>1</sup>
 
-Se non vi è un’urgenza medica, il polmone è attribuito:[^6]
+Se non vi è un’urgenza medica, il polmone è attribuito:[^7]
 
 - a. in primo luogo a pazienti che necessitano di un trapianto combinato del polmone e del cuore;
-- b.[^7] in secondo luogo a pazienti affetti da ipertonia polmonare;
-- c.[^8] in terzo luogo a pazienti d’età inferiore a 40 anni, se il donatore ha meno di 40 anni;
-- d.[^9] in quarto luogo a pazienti affetti da fibrosi polmonare.
+- b.[^8] in secondo luogo a pazienti affetti da ipertonia polmonare;
+- c.[^9] in terzo luogo a pazienti d’età inferiore a 40 anni, se il donatore ha meno di 40 anni;
+- d.[^10] in quarto luogo a pazienti affetti da fibrosi polmonare.
 
-<sup>2</sup> ...[^10]
+<sup>2</sup> ...[^11]
 
 ###### Art. 9 Attribuzione in caso di pari grado di priorità
 
@@ -151,7 +151,7 @@ Se più pazienti presentano lo stesso grado di priorità, il polmone è attribui
 - a. in primo luogo a un paziente per il quale è indicato un trapianto multiplo secondo l’articolo 11 dell’ordinanza sull’attribuzione di organi;
 - b. in secondo luogo a un paziente con ossigenazione extracorporea a membrana e con respirazione meccanica invasiva nel reparto di cure intense;
 - c. in terzo luogo a un paziente con gruppo sanguigno 0 o B, se il donatore è del gruppo sanguigno 0;
-- d. in quarto luogo al paziente con il tempo d’attesa più lungo.[^11]
+- d. in quarto luogo al paziente con il tempo d’attesa più lungo.[^12]
 
 <sup>2</sup> Se più pazienti presentano un’urgenza medica ai sensi dell’articolo 7 capoverso 1, il polmone è attribuito al paziente con il maggiore grado di urgenza. Se più pazienti presentano lo stesso grado di urgenza, per l’attribuzione si applica l’ordine di priorità i cui al capoverso 1.
 
@@ -161,20 +161,20 @@ Se più pazienti presentano lo stesso grado di priorità, il polmone è attribui
 
 <sup>1</sup>
 
-È considerato in imminente pericolo di morte il paziente che:[^12]
+È considerato in imminente pericolo di morte il paziente che:[^13]
 
 - a. presenta, nei primi 8 giorni dopo un trapianto, un non funzionamento primario del fegato o un non funzionamento dovuto a una trombosi a un’arteria epatica;
 - b. presenta un’insufficienza epatica fulminante acuta;
 - c. è colpito da degenerazione epatolenticolare (Morbo di Wilson) fulminante scompensata;
-- d.[^13] non adempie i criteri di cui alle lettere a-c, ma presenta una prognosi negativa analoga in assenza di trapianto.
+- d.[^14] non adempie i criteri di cui alle lettere a-c, ma presenta una prognosi negativa analoga in assenza di trapianto.
 
-<sup>1bis</sup> Il centro di trapianto di fegato competente chiede a tutti gli altri centri di trapianto di fegato in Svizzera se concordano con la classificazione secondo il capoverso 1 lettera d. Qualora i centri non riescano a trovare un’intesa, la decisione spetta al servizio nazionale di attribuzione.[^14]
+<sup>1bis</sup> Il centro di trapianto di fegato competente chiede a tutti gli altri centri di trapianto di fegato in Svizzera se concordano con la classificazione secondo il capoverso 1 lettera d. Qualora i centri non riescano a trovare un’intesa, la decisione spetta al servizio nazionale di attribuzione.[^15]
 
 <sup>2</sup> Un’urgenza medica ha una durata massima di 6 giorni. È prorogata ogni volta di ulteriori 2 giorni se è confermata dal centro di trapianto competente.
 
 <sup>3</sup> Un fegato che non è attribuibile secondo i criteri d’identità o compatibilità del gruppo sanguigno, può essere attribuito a un paziente il cui gruppo sanguigno non è compatibile se egli vi acconsente.
 
-###### Art. 11[^15] Attribuzione secondo un sistema a punti per donatori di età inferiore a 18 anni
+###### Art. 11[^16] Attribuzione secondo un sistema a punti per donatori di età inferiore a 18 anni
 
 <sup>1</sup>
 
@@ -195,7 +195,7 @@ Se il donatore appartiene al gruppo sanguigno 0, all’interno delle priorità d
 
 <sup>3</sup> Se il donatore appartiene a un gruppo sanguigno diverso dal gruppo 0, all’interno delle priorità di cui al capoverso 1 il fegato è attribuito al paziente che ha ottenuto il maggior numero di punti secondo l’allegato 1.
 
-###### Art. 11a[^16] Attribuzione secondo un sistema a punti per donatori di età compresa fra 18 e 49 anni
+###### Art. 11a[^17] Attribuzione secondo un sistema a punti per donatori di età compresa fra 18 e 49 anni
 
 <sup>1</sup> Se per il paziente non vi è un imminente pericolo di morte ai sensi dell’articolo 10 capoverso 1 e se il donatore ha un’età compresa fra 18 e 49 anni, il fegato è attribuito in primo luogo a un paziente di peso corporeo fino a 25 chilogrammi.
 
@@ -203,7 +203,7 @@ Se il donatore appartiene al gruppo sanguigno 0, all’interno delle priorità d
 
 <sup>3</sup> Se il donatore appartiene a un gruppo sanguigno diverso dal gruppo 0, all’interno delle priorità di cui al capoverso 1 il fegato è attribuito al paziente che ha ottenuto il maggior numero di punti secondo l’allegato 1.
 
-###### Art. 11b[^17] Attribuzione secondo un sistema a punti per donatori di età non inferiore a 50 anni
+###### Art. 11b[^18] Attribuzione secondo un sistema a punti per donatori di età non inferiore a 50 anni
 
 Se per il paziente non vi è un imminente pericolo di morte ai sensi dell’articolo 10 capoverso 1 e se il donatore ha un’età non inferiore a 50 anni, il fegato è attribuito:
 
@@ -218,7 +218,7 @@ Se più pazienti presentano lo stesso grado di priorità, il fegato è attribuit
 - b. in secondo luogo a un paziente con il gruppo sanguigno identico a quello del donatore;
 - c. in terzo luogo al paziente con il tempo d’attesa più lungo.
 
-###### Art. 12a[^18] Attribuzione in caso di trapianto multiplo
+###### Art. 12a[^19] Attribuzione in caso di trapianto multiplo
 
 Un rischio di mortalità elevato ai sensi dell’articolo 11 capoverso 1<sup>bis</sup> lettera b dell’ordinanza sull’attribuzione di organi sussiste per i pazienti che hanno ottenuto almeno 25 punti secondo l’allegato 1.
 
@@ -228,7 +228,7 @@ Un rischio di mortalità elevato ai sensi dell’articolo 11 capoverso 1<sup>bis
 
 È considerato in imminente pericolo di morte, in particolare, il paziente che non può o non può più essere sottoposto a dialisi.
 
-###### Art. 13a[^19] Compatibilità del gruppo sanguigno e corrispondenza dell’età
+###### Art. 13a[^20] Corrispondenza dell’età e compatibilità del gruppo sanguigno[^21]
 
 <sup>1</sup>
 
@@ -248,7 +248,14 @@ Se il donatore ha più di 60 anni, il rene è attribuito:
 - c. in terzo luogo a un paziente di età inferiore a 20 anni il cui gruppo sanguigno è identico a quello del donatore;
 - d. in quarto luogo a un paziente di età inferiore a 20 anni il cui gruppo sanguigno è compatibile con quello del donatore.
 
-###### Art. 14[^20] Compatibilità tissutale
+<sup>3</sup>
+
+All’interno dello stesso gruppo di età, si tiene conto delle seguenti situazioni in modo uguale a quelle con gruppo sanguigno identico (cpv. 1 lett. a e c nonché 2 lett. a e c):
+
+- a. il gruppo sanguigno del donatore è 0, il gruppo sanguigno del paziente è B e il valore calcolato di anticorpi reattivi al pannello (all. 2 n. 3.1) del paziente è superiore al 98 per cento;
+- b. il gruppo sanguigno del donatore è A, il gruppo sanguigno del paziente è AB e il valore calcolato di anticorpi reattivi al pannello (all. 2 n. 3.1) del paziente è superiore al 98 per cento.[^22]
+
+###### Art. 14[^23] Compatibilità tissutale
 
 <sup>1</sup>
 
@@ -268,13 +275,29 @@ Il servizio nazionale di attribuzione autorizza solo anticorpi anti-HLA donatore
 
 <sup>4</sup> Il numero di anticorpi anti-HLA donatore specifici da autorizzare deve essere calcolato al momento dell’iscrizione nella lista d’attesa. Esso è ricalcolato ogni volta all’inizio dell’anno civile o quando sono disponibili nuove conoscenze sugli anticorpi anti-HLA donatore specifici di un paziente.
 
-###### Art. 15[^21] Stato infettivo
+###### Art. 14a[^24] Considerazione dell’età e del valore calcolato di anticorpi reattivi al pannello
 
-Se i donatori sono risultati negativi al test del virus Epstein-Barr, il rene è attribuito in quarta priorità ai pazienti risultati parimenti negativi al test del virus Epstein-Barr.
+<sup>1</sup>
 
-###### Art. 15a[^22] Attribuzione secondo un sistema a punti
+Se il donatore ha un’età inferiore a 30 anni, il rene è attribuito in quarta priorità:
 
-Il rene va attribuito in quinta priorità ai pazienti che hanno ottenuto il maggior numero di punti secondo l’allegato 2.
+- a. a pazienti di età compresa fra 20 e 59 anni; o
+- b. a pazienti di 60 anni o più il cui valore calcolato di anticorpi reattivi al pannello (all. 2 n. 3.1) è superiore al 98 per cento.
+
+<sup>2</sup>
+
+Se il donatore ha un’età non inferiore a 80 anni, il rene è attribuito:
+
+- a. a pazienti di 60 anni o più; o
+- b. a pazienti con meno di 60 anni il cui valore calcolato di anticorpi reattivi al pannello (all. 2 n. 3.1) è superiore al 98 per cento.
+
+###### Art. 15[^25] Stato infettivo
+
+Se i donatori sono risultati negativi al test del virus Epstein-Barr, il rene è attribuito in quinta priorità ai pazienti risultati parimenti negativi al test del virus Epstein-Barr.
+
+###### Art. 15a[^26] Attribuzione secondo un sistema a punti
+
+Il rene è attribuito in sesta priorità ai pazienti che hanno ottenuto il maggior numero di punti secondo l’allegato 2.
 
 ###### Art. 16 Attribuzione in caso di pari grado di priorità
 
@@ -285,7 +308,7 @@ Se più pazienti hanno lo stesso grado di priorità, il rene è attribuito come 
 
 ## Sezione 6: Attribuzione di un pancreas e di isole di Langerhans
 
-###### Art. 17[^23] Compatibilità del gruppo sanguigno e corrispondenza dell’età
+###### Art. 17[^27] Compatibilità del gruppo sanguigno e corrispondenza dell’età
 
 <sup>1</sup>
 
@@ -305,11 +328,11 @@ Se il donatore ha più di 60 anni, il pancreas e le isole di Langerhans sono att
 - c. in terzo luogo a pazienti di età inferiore a 20 anni, il cui gruppo sanguigno è identico a quello del donatore;
 - d. in quarto luogo a pazienti di età inferiore a 20 anni, il cui gruppo sanguigno è compatibile con quello del donatore.
 
-###### Art. 18[^24] Attribuzione secondo un sistema a punti
+###### Art. 18[^28] Attribuzione secondo un sistema a punti
 
 Il pancreas e le isole di Langerhans vanno attribuiti in seconda priorità ai pazienti che hanno ottenuto il maggior numero di punti secondo l’allegato 2*a*.
 
-###### Art. 19[^25] Attribuzione in caso di pari grado di priorità
+###### Art. 19[^29] Attribuzione in caso di pari grado di priorità
 
 Se più pazienti hanno lo stesso grado di priorità, il pancreas e le isole di Langerhans sono attribuiti come segue:
 
@@ -345,7 +368,7 @@ Se più pazienti non presentano un’urgenza medica, l’intestino tenue è attr
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-# Disposizione transitoria della modifica del 3 novembre 2010[^26]
+# Disposizione transitoria della modifica del 3 novembre 2010[^30]
 
 <sup>1</sup> L’articolo 3 capoverso 2 si applica anche ai pazienti che all’entrata in vigore della presente modifica erano già iscritti nella lista d’attesa.
 
@@ -391,19 +414,35 @@ Allegato 2
 
 # Sistema a punti per l’attribuzione di un rene
 
+## 1 Criteri e calcolo dei punti
+
+-
+  I punti rilevanti per l’attribuzione di un rene ai sensi dell’articolo 15*a* devono essere calcolati per ogni paziente in base ai seguenti criteri e poi sommati:
+  - a. compatibilità con il locus HLA;
+  - b. valore calcolato di anticorpi reattivi al pannello;
+  - c. tempo d’attesa.
+
+## 2 Compatibilità con il locus HLA
+
 | Criteri | Punti |
 |---|---|
-| Per ogni compatibilità con il locus HLA-DR | 12 |
+| Per ogni compatibilità con il locus HLA-DR | 8 |
+| Per ogni compatibilità con il locus HLA-DQ | 8 |
 | Per ogni compatibilità con il locus HLA-B | 4 |
 | Per ogni compatibilità con il locus HLA-A | 4 |
+
+## 3 Valore calcolato di anticorpi reattivi al pannello
+
+- 3.1 Il valore calcolato di anticorpi reattivi al pannello corrisponde alla quota percentuale di tutti i donatori registrati nello Swiss Organ Allocation System (SOAS) contro cui un paziente ha anticorpi anti-HLA preformati. Questo valore deve essere calcolato individualmente per ogni paziente. Nel calcolo si tiene conto dei loci sopra indicati e, in aggiunta, del locus HLA‑C e del locus HLA‑DP.
+- 3.2 Per il valore calcolato di anticorpi reattivi al pannello deve essere assegnato a ogni paziente un numero di punti. Esso deve essere calcolato secondo la formula seguente:
+- numero di punti = 160 × (valore calcolato di anticorpi reattivi al pannello)<sup>3</sup>
+
+## 4 Tempo d’attesa
+
+| Criteri | Punti |
+|---|---|
 | Tempo d’attesa al mese a partire dall’iscrizione nella lista d’attesa senza dialisi | 0,75 |
 | Tempo d’attesa al mese dall’inizio della dialisi | 1,5 |
-
-<sup>1</sup> Per ogni paziente deve essere accertata la parte percentuale di tutti i donatori registrati nella banca dati del servizio nazionale di attribuzione, contro cui egli ha anticorpi anti-HLA preformati (pannello calcolato di anticorpi reattivi).
-
-<sup>2</sup> Per ogni pannello di anticorpi reattivi deve essere calcolato un numero di punti secondo la formula seguente:
-
-- [tab] Numero di punti = 84 × x<sup>2</sup> (x = pannello calcolato di anticorpi reattivi).
 
 Allegato 2a
 
@@ -414,9 +453,9 @@ Allegato 2a
 ## 1 Criteri e calcolo dei punti
 
 -
-  I punti rilevanti per l’attribuzione di pancreas e isole di Langerhans ai sensi dell’articolo 18 devono essere calcolati per ogni paziente in base ai seguenti criteri e poi sommati:
+  I punti rilevanti per l’attribuzione di un pancreas e di isole di Langerhans ai sensi dell’articolo 18 devono essere calcolati per ogni paziente in base ai seguenti criteri e poi sommati:
   - a. compatibilità con il locus HLA;
-  - b. quota percentuale del pannello calcolato di anticorpi reattivi;
+  - b. valore calcolato di anticorpi reattivi al pannello;
   - c. tempo d’attesa ed eventuali trapianti precedenti;
   - d. circonferenza dell’addome ed età del donatore.
 
@@ -428,11 +467,11 @@ Allegato 2a
 | Per ogni compatibilità con il locus HLA-B | 100 |
 | Per ogni compatibilità con il locus HLA-A | 100 |
 
-## 3 Quota percentuale del pannello calcolato di anticorpi reattivi
+## 3 Valore calcolato di anticorpi reattivi al pannello
 
-- 3.1 Per ogni paziente deve essere accertata la quota percentuale di tutti i donatori registrati nella banca dati del servizio nazionale di attribuzione contro cui presenta anticorpi anti-HLA preformati (pannello calcolato di anticorpi reattivi).
-- 3.2 Per ogni pannello calcolato di anticorpi reattivi deve essere calcolato per ogni paziente un numero di punti secondo la formula seguente:
-- numero di punti = (pannello calcolato di anticorpi reattivi)<sup>3</sup> ÷ 1000
+- 3.1 Il valore calcolato di anticorpi reattivi al pannello corrisponde alla quota percentuale di tutti i donatori registrati nello Swiss Organ Allocation System (SOAS) contro cui un paziente ha anticorpi anti-HLA preformati. Questo valore deve essere calcolato individualmente per ogni paziente. Nel calcolo si tiene conto dei loci sopra indicati e, in aggiunta, del locus HLA‑C, del locus HLA‑DQ e del locus HLA‑DP.
+- 3.2 Per il valore calcolato di anticorpi reattivi al pannello deve essere assegnato a ogni paziente un numero di punti. Esso deve essere calcolato secondo la formula seguente:
+- numero di punti = (valore calcolato di anticorpi reattivi al pannello)<sup>3</sup> ÷ 1000
 
 ## 4 Tempo d’attesa ed eventuali trapianti precedenti
 
@@ -447,7 +486,9 @@ Allegato 2a
 - 4.2 Per il primo trapianto di pancreas o di isole di Langerhans senza precedente dialisi il numero di punti deve essere calcolato secondo la formula seguente:
 - numero di punti = (tempo d’attesa in giorni)<sup>2</sup> ÷ 365
 - 4.3 Dopo l’inizio della dialisi il numero di punti deve essere calcolato secondo la formula seguente:
-- numero di punti = 2 × (tempo d’attesa in giorni)<sup>2</sup> ÷ 365
+- Numero di punti = ((TAsD + TAcD)<sup>2</sup> + TAcD<sup>2</sup>) ÷ 365
+- TAsD = Tempo d’attesa in giorni senza dialisi
+- TAcD = Tempo d’attesa in giorni con dialisi
 
 ## 5 Circonferenza dell’addome del donatore
 
@@ -503,24 +544,28 @@ Allegato 3
 [^3]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
 [^4]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671). Vedi anche le disp. trans. della mod. del 3 nov. 2010 qui appresso.
 [^5]: Introdotto dal n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
-[^7]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
+[^6]: Abrogato dal n. I dell’O del DFI del 5 dic. 2023, con effetto dal 1° apr. 2024 (RU 2023 813).
+[^7]: Nuovo testo giusta il n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
 [^8]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
-[^9]: Introdotta dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
-[^10]: Abrogato dal n. I dell’O del DFI del 1° ott. 2021, con effetto dal 1° dic. 2021 (RU 2021 642).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
-[^12]: Nuovo testo giusta il n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
-[^13]: Introdotta dal n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
-[^14]: Introdotto dal n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
-[^15]: Nuovo testo giusta il n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
-[^16]: Introdotto dal n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
+[^9]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
+[^10]: Introdotta dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
+[^11]: Abrogato dal n. I dell’O del DFI del 1° ott. 2021, con effetto dal 1° dic. 2021 (RU 2021 642).
+[^12]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
+[^13]: Nuovo testo giusta il n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
+[^14]: Introdotta dal n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
+[^15]: Introdotto dal n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
+[^16]: Nuovo testo giusta il n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
 [^17]: Introdotto dal n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
-[^18]: Introdotto dal n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^19]: Introdotto dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
-[^21]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
-[^22]: Introdotto dal n. I dell’O del DFI del 17 set. 2008 (RU 2008 4469). Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
-[^23]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^24]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^25]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^26]: RU 2010 5037, 2017 5671
+[^18]: Introdotto dal n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
+[^19]: Introdotto dal n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^20]: Introdotto dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
+[^21]: Introdotto dal n. I dell’O del DFI del 5 dic. 2023, in vigore dal 1° apr. 2024 (RU 2023 813).
+[^22]: Introdotto dal n. I dell’O del DFI del 5 dic. 2023, in vigore dal 1° apr. 2024 (RU 2023 813).
+[^23]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
+[^24]: Introdotto dal n. I dell’O del DFI del 5 dic. 2023, in vigore dal 1° apr. 2024 (RU 2023 813).
+[^25]: Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2023, in vigore dal 1° apr. 2024 (RU 2023 813).
+[^26]: Introdotto dal n. I dell’O del DFI del 17 set. 2008 (RU 2008 4469). Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2023, in vigore dal 1° apr. 2024 (RU 2023 813).
+[^27]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^28]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^29]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^30]: RU 2010 5037, 2017 5671
