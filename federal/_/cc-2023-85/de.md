@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/85"
 title: "Verordnung des SBFI vom 16. Februar 2023 über die berufliche Grundbildung Zeichnerin EFZ / Zeichner EFZ"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2023-85-20240101-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/85/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-85-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Zeichnerin EFZ / Zeichner EFZ
 
-vom 16. Februar 2023 (Stand am 1. Januar 2024)
+vom 16. Februar 2023 (Stand am 1. April 2024)
 
 | 64013 | Zeichnerin EFZ / Zeichner EFZ Dessinatrice CFC / Dessinateur CFC Disegnatrice AFC / Disegnatore AFC |
 |---|---|
@@ -20,7 +20,7 @@ vom 16. Februar 2023 (Stand am 1. Januar 2024)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -88,7 +88,8 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
   - 1. Bau- oder Raumplanungsprojekte dreidimensional visualisieren,
   - 2. Fachkonzepte für Bau- oder Raumplanungsprojekte nach Vorgabe planerisch umsetzen,
   - 3. einfaches Modell der Bau- oder Raumplanungsprojekte bauen;
-  - d. Unterstützen der Projektleitung:
+- d.
+  Unterstützen der Projektleitung:
   - 1. Dokumentation über den gesamten Planungsprozess der Bau- oder Raumplanungsprojekte zusammenstellen und archivieren,
   - 2. Besprechungen, Veranstaltungen und Arbeitssitzungen zu den Bau- oder Raumplanungsprojekten mitgestalten und Aktennotiz erstellen,
   - 3. Terminpläne, Bauprogramme und Kostenschätzungen administrativ bearbeiten,
@@ -117,7 +118,7 @@ Die Handlungskompetenzen in den Handlungskompetenzbereichen nach Absatz 1 Buchst
 
 <sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden in Anhang 2 zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -173,7 +174,7 @@ Fachrichtungen Architektur, Ingenieurbau und Landschaftsarchitektur
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -225,7 +226,7 @@ Fachrichtungen Architektur, Ingenieurbau und Landschaftsarchitektur
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -343,8 +344,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Modellieren von digitalen Modellen und Zeichnen von Plänen Erstellen von Visualisierungen und physischen Modellen Unterstützen der Projektleitung | 40 % |
 | 3 | Fachgespräch | 25 % |
 
-- [tab]
-  b. Berufskenntnisse, im Umfang von 4 Stunden; dafür gilt Folgendes:
+- b.
+  Berufskenntnisse, im Umfang von 4 Stunden; dafür gilt Folgendes:
   - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
   - 2. Der Qualifikationsbereich wird schriftlich geprüft und umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Prüfungsformen in nachstehender Dauer mit den nachstehenden Gewichtungen:
 
@@ -455,7 +456,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 28. September 2009<sup>[^6]</sup> über die berufliche Grundbildung Zeichnerin/Zeichner mit eidgenössischem Fähigkeitszeugnis (EFZ) im Berufsfeld Raum- und Bauplanung wird aufgehoben.
+Die Verordnung des SBFI vom 28. September 2009<sup>[^8]</sup> über die berufliche Grundbildung Zeichnerin/Zeichner mit eidgenössischem Fähigkeitszeugnis (EFZ) im Berufsfeld Raum- und Bauplanung wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -471,7 +472,9 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 16. Februar 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^6]: [AS 2009 5689;2017 7331 Ziff. I 83 und II 83]
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^6]: SR 412.101.241
+[^7]: Der Bildungsplan vom 16. Februar 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z
+[^8]: [AS 2009 5689;2017 7331 Ziff. I 83 und II 83]
