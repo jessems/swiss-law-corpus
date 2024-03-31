@@ -4,8 +4,8 @@ sr: "412.101.220.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/767"
 title: "Verordnung des SBFI vom 6. November 2018 über die berufliche Grundbildung Restaurantfachfrau/Restaurantfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/767/20190709/de/xml/fedlex-data-admin-ch-eli-cc-2018-767-20190709-de-xml-6.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/767/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2018-767-20240401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Restaurantfachfrau / Restaurantfachmann<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 6. November 2018 (Stand am 9. Juli 2019)
+vom 6. November 2018 (Stand am 1. April 2024)
 
 | 78705 | Restaurantfachfrau EFZ / Restaurantfachmann EFZ Spécialiste en restauration CFC Impiegata di ristorazione AFC / <br>Impiegato di ristorazione AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
 verordnet:
 
@@ -117,7 +117,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -144,7 +144,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -171,14 +171,14 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
 Der Bildungsplan hat folgenden Inhalt:
 
 - a.
-  Er enthält das Qualifikationsprofil; dieses besteht aus:
+  das Qualifikationsprofil; dieses besteht aus:
   - 1. dem Berufsbild;
   - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
   - 3. dem Anforderungsniveau des Berufs.
@@ -272,7 +272,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 |---|---|---|
 | 1 | Handeln als Gastgeberin oder Gastgeber | 20 % |
 | 2 | Gestalten des Getränkeservice Gestalten des Speiseservice Gestalten spezieller betrieblicher Angebote, inkl. Fachgespräch | 60 % |
-| 3 | Umsetzen der betriebswirtschaftlichen und verkaufsorientierten Prozesse[^6] Sicherstellen der logistischen Prozesse und der Werterhaltung | 20 % |
+| 3 | Umsetzen der betriebswirtschaftlichen und verkaufsorientierten Prozesse[^8] Sicherstellen der logistischen Prozesse und der Werterhaltung | 20 % |
 
 - b.
   Berufskenntnisse, im Umfang von 3 Stunden; dafür gilt Folgendes:
@@ -283,9 +283,9 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 |---|---|---|---|
 | 1 | Handeln als Gastgeberin oder Gastgeber | 30 Min. | 20 % |
 | 2 | Gestalten des Getränkeservice Gestalten des Speiseservice | 120 Min. | 60 % |
-| 3 | Umsetzen der betriebswirtschaftlichen und verkaufsorientierten Prozesse[^7] Sicherstellen der logistischen Prozesse und der Werterhaltung | 30 Min. | 20 % |
+| 3 | Umsetzen der betriebswirtschaftlichen und verkaufsorientierten Prozesse[^9] Sicherstellen der logistischen Prozesse und der Werterhaltung | 30 Min. | 20 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -388,7 +388,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 7. Dezember 2004<sup>[^9]</sup> über die berufliche Grundbildung Restaurationsfachfrau / Restaurationsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 7. Dezember 2004<sup>[^11]</sup> über die berufliche Grundbildung Restaurationsfachfrau / Restaurationsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -404,10 +404,12 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 6. November 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^6]: Berichtigung vom 9. Juli 2019 (AS 2019 2109).
-[^7]: Berichtigung vom 9. Juli 2019 (AS 2019 2109).
-[^8]: SR 412.101.241
-[^9]: [AS 2005 1035, 2017 7331 Ziff. I 3 und II 3]
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^6]: SR 412.101.241
+[^7]: Der Bildungsplan vom 6. November 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^8]: Berichtigung vom 9. Juli 2019 (AS 2019 2109).
+[^9]: Berichtigung vom 9. Juli 2019 (AS 2019 2109).
+[^10]: SR 412.101.241
+[^11]: [AS 2005 1035, 2017 7331 Ziff. I 3 und II 3]
