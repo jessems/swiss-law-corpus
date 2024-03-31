@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235970/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/247030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Strafprozess / Rechtshilfe / Opferhilfe
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. Januar 2024)
+Vom 21. Dezember 2010 (Stand 1. April 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
@@ -40,10 +40,10 @@ führen das polizeiliche Ermittlungsverfahren bei den ihnen im Anhang 2 zugewies
 Übertretungen, die nicht in den Aufgabenbereich der Staatsanwaltschaft oder einer Verwaltungsbehörde mit Ermittlungsbefugnis fallen, werden von der Kantonspolizei verfolgt.
 3
 Die Vorsteherinnen und die Vorsteher der Departemente legen in einem Reglement 3) fest, welche
-Verwaltungsbehörden mit Ermittlungsbefugnis ihres Departements welche Übertretungen verfolgen. 4)
+Verwaltungsbehörden mit Ermittlungsbefugnis ihres Departements welche Übertretungen verfolgen. *
 1
 
-§ 2a 5)
+§ 2a *
 
 Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei von Jugendlichen begangenen Vergehen und Übertretungen
 
@@ -65,9 +65,6 @@ nach den Bestimmungen der Art. 306 und 307 StPO.
 2)
 3)
 
-4)
-5)
-
 SR 312.0.
 SG 257.100.
 Justiz- und Sicherheitsdepartement: Weisung über die Zuständigkeit betreffend die Ermittlungsverfahren bei Übertretungen (Reglement) vom
@@ -78,9 +75,8 @@ kann
 eingesehen
 werden
 unter:
-https://www.jsd.bs.ch/dam/jcr:f9c86fe6-25e7-4369-9e433f5da8951949/211001_Verfahrensweisung.pdf
-Fassung vom 12. April 2022, in Kraft seit 1. Juli 2022 (KB 16.04.2022)
-Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+https://media.bs.ch/original_file/
+27d2ff2b96ef5d25a5d7764ef827602388e210e2/20211001-weisungen-jsd-zustaendigkeit-ermittlungsverfahren.pdf
 
 1
 
@@ -139,6 +135,180 @@ wird die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren 
 1997 aufgehoben.
 
 2
+
+257.110
+
+Strafprozess / Rechtshilfe / Opferhilfe
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.12.2010
+
+01.01.2011
+
+Erlass
+
+Erstfassung
+
+KB 29.12.2010
+
+28.06.2016
+
+01.07.2016
+
+§ 2a
+
+eingefügt
+
+KB 02.07.2016
+
+12.04.2022
+
+01.07.2022
+
+§ 2 Abs. 3
+
+geändert
+
+KB 16.04.2022
+
+12.04.2022
+
+01.07.2022
+
+Anhang 3
+
+Name und Inhalt geändert
+
+KB 16.04.2022
+
+12.12.2023
+
+01.01.2024
+
+Anhang 2
+
+Inhalt geändert
+
+KB 16.12.2023
+
+12.03.2024
+
+01.04.2024
+
+§ 2 Abs. 3
+
+geändert
+
+KB 16.03.2024
+
+12.03.2024
+
+01.04.2024
+
+Anhang 2
+
+Inhalt geändert
+
+KB 16.03.2024
+
+3
+
+257.110
+
+Strafprozess / Rechtshilfe / Opferhilfe
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+21.12.2010
+
+01.01.2011
+
+Erstfassung
+
+KB 29.12.2010
+
+§ 2 Abs. 3
+
+12.04.2022
+
+01.07.2022
+
+geändert
+
+KB 16.04.2022
+
+§ 2 Abs. 3
+
+12.03.2024
+
+01.04.2024
+
+geändert
+
+KB 16.03.2024
+
+§ 2a
+
+28.06.2016
+
+01.07.2016
+
+eingefügt
+
+KB 02.07.2016
+
+Anhang 2
+
+12.12.2023
+
+01.01.2024
+
+Inhalt geändert
+
+KB 16.12.2023
+
+Anhang 2
+
+12.03.2024
+
+01.04.2024
+
+Inhalt geändert
+
+KB 16.03.2024
+
+Anhang 3
+
+12.04.2022
+
+01.07.2022
+
+Name und Inhalt geändert
+
+KB 16.04.2022
+
+4
 
 Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
@@ -267,9 +437,9 @@ Grundstücken durch Personen im Ausland (SR 211.412.41)
 Stawa
 
 Bundesgesetz über den Datenschutz
-(SR 235.1) 2)
+(SR 235.1)
 
-60, 61, 62, 63, 64
+34, 35
 
 JSD
 
@@ -289,11 +459,15 @@ JSD
 Schweizerisches Strafgesetzbuch
 (SR 311.0)
 
+179septies
+
+JSD
+
 199
 
 JSD
 
-282 bis
+282bis
 
 PD
 
@@ -313,10 +487,6 @@ Zivilgericht (Verfolgung
 durch Betreibungs- und
 Konkursamt)
 
-325
-
-JSD
-
 übrige Übertretungen
 
 Stawa
@@ -328,6 +498,7 @@ Berufsbildungsgesetz (SR 412.10)
 ED
 
 Bundesgesetz über den Natur- und
+Heimatschutz (SR 451)
 
 24a
 
@@ -338,10 +509,8 @@ Ausländer- und Integrationsgesetz
 (SR 142.20)
 
 1)
-2)
 
-Fassung vom 12. Dezember 2023, in Kraft seit 1. Januar 2024 (KB 16.12.2023)
-Fassung vom 12. Dezember 2023, rückwirkend in Kraft seit 1. September 2023 (KB 16.12.2023)
+Fassung vom 12. März 2024, in Kraft seit 1. April 2024 (KB 16.03.2024)
 
 1
 
@@ -363,6 +532,10 @@ JSD, GD
 
 Waffengesetz (SR 514.54)
 
+33 Abs. 2
+
+JSD
+
 34
 
 JSD
@@ -374,8 +547,8 @@ GWK, EZV
 Bevölkerungs- und Zivilschutzgesetz
 (SR 520.1)
 
-88 Abs. 2 - 4,
-89 Abs. 1 und 2
+68 Abs. 2 - 4,
+69 Abs. 1 und 2
 
 JSD
 
@@ -418,8 +591,6 @@ Nationalstrassenabgabegesetz
 14
 
 JSD
-
-Heimatschutz (SR 451)
 
 Personenbeförderungsgesetz (SR 745.1) 57 Abs. 3 und 4
 
@@ -471,13 +642,13 @@ Medizinalberufegesetz (SR 811.11)
 
 GD
 
-Betäubungsmittelgesetz (SR 812.121) 3) 19a
+Betäubungsmittelgesetz (SR 812.121)
 
-3)
+19a
 
 JSD, Stawa
 
-19c, 22
+19c, 21 Abs. 2, 22
 
 Stawa
 
@@ -493,7 +664,11 @@ Chemikaliengesetz (SR 813.1)
 
 JSD, GD
 
-Fassung vom 12. Dezember 2023, rückwirkend in Kraft seit 1. Juli 2023 (KB 16.12.2023)
+Umweltschutzgesetz (SR 814.01)
+
+61
+
+WSU
 
 2
 
@@ -506,12 +681,6 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
-
-Umweltschutzgesetz (SR 814.01)
-
-61
-
-WSU
 
 61 Abs. 1 lit. d und e sowie
 61 Abs. 1 lit. d und e in Verbindung mit 61 Abs. 2
@@ -630,7 +799,8 @@ Jagdgesetz (SR 922.0)
 
 18
 
-JSD, Gemeinden Bettingen und Riehen
+JSD, WSU, Gemeinden
+Bettingen und Riehen
 
 Geldspielgesetz (SR 935.51)
 
@@ -646,6 +816,13 @@ Psychologieberufegesetz (SR 935.81)
 
 GD
 
+Sprengstoffgesetz (SR 941.41)
+
+37 Ziff. 1 (Übertretungen)
+und Ziff. 2
+
+JSD
+
 3
 
 Anhang 2 257.110
@@ -658,14 +835,8 @@ Artikel / §
 
 Zuständige Behörde
 
-Sprengstoffgesetz (SR 941.41) 4)
-
-37 Abs. 2 und 3
-
-JSD
-
-38 Abs. 1 (Übertretungen)
-und Abs. 2
+38 Ziff. 1 (Übertretungen)
+und Ziff. 2
 
 JSD
 
@@ -767,11 +938,15 @@ JSD
 
 JSD, BVD, WSU
 
+14 Abs. 1 lit. b
+
+JSD, WSU
+
+15
+
+JSD
+
 Kantonale Erlasse
-
-4)
-
-Fassung vom 12. Dezember 2023, rückwirkend in Kraft seit 1. Juli 2023 (KB 16.12.2023)
 
 4
 
@@ -784,14 +959,6 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
-
-14 Abs. 1 lit. b
-
-JSD, WSU
-
-15
-
-JSD
 
 16 Abs. 1 lit. a und b
 
@@ -910,6 +1077,18 @@ Einführungsgesetz zum Bundesgesetz 10
 
 JSD
 
+Gesetz betreffend die Erhebung einer
+Gasttaxe (SG 650.400)
+
+15
+
+WSU
+
+Gesetz über die Nutzung des öffentli-
+
+48
+
+BVD
 5
 
 Anhang 2 257.110
@@ -921,19 +1100,6 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
-
-Gesetz betreffend die Erhebung einer
-Gasttaxe (SG 650.400)
-
-15
-
-WSU
-
-Gesetz über die Nutzung des öffentlichen Raumes (SG 724.100)
-
-48
-
-BVD
 
 Bau- und Planungsgesetz (SG 730.100)
 
@@ -1030,6 +1196,14 @@ Kantonsforstingenieur,
 Gemeinden Bettingen und
 Riehen
 
+Wildtier- und Jagdgesetz
+
+41
+
+JSD, WSU, Mitarbeiterinnen und Mitarbeiter der
+Fachstelle, Jagdaufseherin
+oder Jagdaufseher
+
 Gesetz über die Fischerei im Kanton
 Basel-Stadt (SG 912.500)
 
@@ -1053,6 +1227,8 @@ JSD
 Parkraumbewirtschaftung (SG 952.560) 20
 
 JSD
+
+chen Raumes (SG 724.100)
 
 6
 
@@ -1143,44 +1319,35 @@ Gemeinde Riehen
 
 Kommunale Erlasse
 
+Abkürzungen:
+BeE Gesetzessammlung der Einwohnergemeinde Bettingen
+BVB Basler Verkehrs-Betriebe
+BVD Bau- und Verkehrsdepartement
+EZV Eidgenössische Zollverwaltung
+FD
+Finanzdepartement
+GD
+Gesundheitsdepartement
+GWK Grenzwachtkorps
+JSD
+Justiz- und Sicherheitsdepartement
+PD
+Präsidialdepartement
+RiE
+Gesetzessammlung der Einwohnergemeinde Riehen
+SBB Schweizerische Bundesbahnen
+SG
+Systematische Gesetzessammlung des Kantons Basel-Stadt
+SR
+Systematische Sammlung des Bundesrechts
 7
 
 Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Anhang 2 257.110
 
-Abkürzungen:
-BeE
-BVB
-BVD
-EZV
-FD
-GD
-GWK
-JSD
-PD
-RiE
-SBB
-SG
-SR
-Stawa
-WSU
-
-Gesetzessammlung der Einwohnergemeinde Bettingen
-Basler Verkehrs-Betriebe
-Bau- und Verkehrsdepartement
-Eidgenössische Zollverwaltung
-Finanzdepartement
-Gesundheitsdepartement
-Grenzwachtkorps
-Justiz- und Sicherheitsdepartement
-Präsidialdepartement
-Gesetzessammlung der Einwohnergemeinde Riehen
-Schweizerische Bundesbahnen
-Systematische Gesetzessammlung des Kantons Basel-Stadt
-Systematische Sammlung des Bundesrechts
-Staatsanwaltschaft des Kantons Basel-Stadt
-Departement für Wirtschaft, Soziales und Umwelt
+Stawa Staatsanwaltschaft des Kantons Basel-Stadt
+WSU Departement für Wirtschaft, Soziales und Umwelt
 
 8
 
