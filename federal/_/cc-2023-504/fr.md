@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/504"
 title: "Ordonnance du SEFRI du 29 août 2023 sur la formation professionnelle initiale des professions avec AFP dans le champ professionnel Enveloppe du bâtiment"
 lang: "fr"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/504/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2023-504-20231001-fr-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/504/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2023-504-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>des professions avec AFP <br>dans le champ professionnel Enveloppe du bâtiment
 
-du 29 août 2023 (État le 1<sup>er</sup> octobre 2023)
+du 29 août 2023 (État le 1<sup>er</sup> avril 2024)
 
 | 52010 | Praticienne en étanchéité AFP / Praticien en étanchéité AFP Abdichtungspraktikerin EBA / Abdichtungspraktiker EBA Addetta alle impermeabilizzazioni CFP / <br>Addetto alle impermeabilizzazioni CFP |
 |---|---|
@@ -24,7 +24,7 @@ du 29 août 2023 (État le 1<sup>er</sup> octobre 2023)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -208,7 +208,7 @@ La formation de monteur solaire AFP comprend les compétences opérationnelles <
 
 <sup>3</sup> Les aspects liés au développement durable spécifiques à la profession sont transmis dans tous les lieux de formation.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -250,7 +250,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -337,7 +337,7 @@ Les jours et les contenus sont répartis sur 5 ou 6 cours comme suit:
 
 ###### Art. 14
 
-<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance pour chacune des 6 professions.
+<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance pour chacune des 6 professions.
 
 <sup>2</sup>
 
@@ -477,7 +477,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 - 6. l’entretien professionnel visé à l’al. 5 dure 30 minutes;
 
-- b. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale<sup>[^6]</sup>.
+- b. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale<sup>[^8]</sup>.
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -584,7 +584,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 29 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 21 octobre 2016 sur la formation professionnelle initiale des professions du champ professionnel Enveloppe des édifices avec attestation fédérale de formation professionnelle (AFP)<sup>[^7]</sup> est abrogée.
+L’ordonnance du SEFRI du 21 octobre 2016 sur la formation professionnelle initiale des professions du champ professionnel Enveloppe des édifices avec attestation fédérale de formation professionnelle (AFP)<sup>[^9]</sup> est abrogée.
 
 ###### Art. 30 Dispositions transitoires et première application de dispositions particulières
 
@@ -600,8 +600,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2023.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Les plans de formation du 29 août 2023 sont disponibles dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^6]: RS 412.101.241
-[^7]: [RO 2016 3765; 2017 7331 ch. I 168, II 168 et III 38]
+[^7]: Les plans de formation du 29 août 2023 sont disponibles dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^8]: RS 412.101.241
+[^9]: [RO 2016 3765; 2017 7331 ch. I 168, II 168 et III 38]
