@@ -4,8 +4,8 @@ sr: "412.101.222.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/84"
 title: "Verordnung des SBFI vom 19. Dezember 2014 über die berufliche Grundbildung Uhrmacherin/Uhrmacher mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-84-20220101-de-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2015-84-20240401-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Uhrmacherin/Uhrmacher <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 19. Dezember 2014 (Stand am 1. Januar 2022)
+vom 19. Dezember 2014 (Stand am 1. April 2024)
 
 | 49005 | Uhrmacherin EFZ/Uhrmacher EFZ Horlogère CFC/Horloger CFC Orologiaia AFC/Orologiaio AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:[^4]
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
 
@@ -120,7 +120,7 @@ Je nach gewähltem Schwerpunkt müssen zudem folgende Handlungskompetenzen erlan
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5[^5]
+###### Art. 5[^6]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -128,7 +128,7 @@ Je nach gewähltem Schwerpunkt müssen zudem folgende Handlungskompetenzen erlan
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -153,11 +153,11 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | Total | 360 | 360 | 360 | 360 | 1440 |
 | b. Allgemeinbildung | 120 | 120 | 120 | 120 | 480 |
 | c. Sport | 40 | 40 | 40 | 40 | 160 |
-| Total Lektionen | 520 | 520 | 520 | 520 | **2080**.[^6] |
+| Total Lektionen | 520 | 520 | 520 | 520 | **2080**.[^8] |
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -197,18 +197,18 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes;
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^8]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^10]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^9]
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^11]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^10]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^12]
 
 - a. Uhrmacherin EFZ oder Uhrmacher EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Uhrmacherin oder gelernter Uhrmacher in den Fachgebieten Rhabillage oder Industrie mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- c.[^11] Abschluss, der als gleichwertig zur Uhrmacherin und zum Uhrmacher EFZ gilt, mit den notwendigen Berufskenntnissen im Bereich der Uhrmacherin und des Uhrmachers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- d.[^12] einschlägiger Abschluss der höheren Berufsbildung.
+- c.[^13] Abschluss, der als gleichwertig zur Uhrmacherin und zum Uhrmacher EFZ gilt, mit den notwendigen Berufskenntnissen im Bereich der Uhrmacherin und des Uhrmachers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- d.[^14] einschlägiger Abschluss der höheren Berufsbildung.
 
 ###### Art. 11 Höchstzahl der Lernenden
 
@@ -274,7 +274,7 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-- a.[^13]
+- a.[^15]
   praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 16 Stunden; dafür gilt Folgendes:
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft;
   - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen;
@@ -288,8 +288,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3. | Reparieren und Instandsetzen (Kundendienst) | 40 % |
 | 4. | Schwerpunktbezogene Handlungskompetenzen<br>(gemäss Art. 4 Abs. 3 Bst. a oder b) | 20 % |
 
-- b.[^14] Berufskenntnisse, im Umfang von 4 Stunden; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung schriftlich geprüft und umfasst alle Handlungskompetenzbereiche;
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b.[^16] Berufskenntnisse, im Umfang von 4 Stunden; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung schriftlich geprüft und umfasst alle Handlungskompetenzbereiche;
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -391,7 +391,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Trägerschaft und Organisation der überbetrieblichen Kurse
 
-<sup>1</sup> Trägerin für die überbetrieblichen Kurse ist die *Convention patronale de l’industrie horl**o**gère suisse* (CP).
+<sup>1</sup> Trägerin für die überbetrieblichen Kurse ist die *Convention patronale de l’industrie horlogère suisse* (CP).
 
 <sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
 
@@ -407,8 +407,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 23. Februar 2001[^16] über die Ausbildung und die Lehrabschlussprüfung der Uhrmacherin oder des Uhrmachers Fachgebiet Rhabillage und der Uhrmacherin oder des Uhrmachers Fachgebiet Industrie;
-- b. der Lehrplan vom 23. Februar 2001[^17] für den beruflichen Unterricht der Uhrmacherin oder des Uhrmachers Fachgebiet Rhabillage und der Uhrmacherin oder des Uhrmachers Fachgebiet Industrie.
+- a. das Reglement vom 23. Februar 2001[^18] über die Ausbildung und die Lehrabschlussprüfung der Uhrmacherin oder des Uhrmachers Fachgebiet Rhabillage und der Uhrmacherin oder des Uhrmachers Fachgebiet Industrie;
+- b. der Lehrplan vom 23. Februar 2001[^19] für den beruflichen Unterricht der Uhrmacherin oder des Uhrmachers Fachgebiet Rhabillage und der Uhrmacherin oder des Uhrmachers Fachgebiet Industrie.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 6. April 2001 über die Einführungskurse für Uhrmacherinnen oder Uhrmacher Fachgebiet Rhabillage und Uhrmacherinnen oder Uhrmacher Fachgebiet Industrie wird widerrufen.
 
@@ -420,7 +420,7 @@ Es werden aufgehoben:
 
 <sup>3</sup> Wer das Qualifikationsverfahren mit Abschlussprüfung für Uhrmacherin oder Uhrmacher Fachgebiet Rhabillage oder Uhrmacherin oder Uhrmacher Fachgebiet Industrie bis zum 31. Dezember 2020 wiederholt, kann verlangen, nach altem Recht beurteilt zu werden.
 
-###### Art. 26a[^18] Übergangsbestimmungen zur Änderung vom 22. Dezember 2020
+###### Art. 26a[^20] Übergangsbestimmungen zur Änderung vom 22. Dezember 2020
 
 <sup>1</sup> Lernende, die ihre Bildung als Uhrmacherin oder Uhrmacher EFZ vor dem Inkrafttreten der Änderung vom 22. Dezember 2020 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2027.
 
@@ -434,19 +434,21 @@ Es werden aufgehoben:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 162 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 162 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
-[^7]: SR 412.101.241
-[^8]: Fassung gemäss Ziff. III 33 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^9]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
-[^10]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 162 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. II 162 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
+[^9]: SR 412.101.241
+[^10]: Fassung gemäss Ziff. III 33 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^11]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
-[^12]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
 [^13]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
-[^14]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
-[^15]: SR 412.101.241
-[^16]: BBl 2001 1523
-[^17]: BBl 2001 1523
-[^18]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
+[^14]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
+[^15]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
+[^17]: SR 412.101.241
+[^18]: BBl 2001 1523
+[^19]: BBl 2001 1523
+[^20]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 36).
