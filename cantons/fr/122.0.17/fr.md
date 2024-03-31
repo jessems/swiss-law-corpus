@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "fr"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230111/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 122.0.17
 Ordonnance sur la gestion des séances du Conseil d'Etat
 (OGSCE)
-du 08.04.2014 (version entrée en vigueur le 01.05.2023)
+du 08.04.2014 (version entrée en vigueur le 01.04.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA), notamment ses articles 22, 26 et 29 à 42;
 Vu la loi du 9 septembre 2009 sur l'information et l'accès aux documents
 (LInf), notamment ses articles 5 à 10 et 29;
-Vu les articles 2, 3 et 23 de l'ordonnance du 14 décembre 2010 relative à l'information sur les activités du Conseil d'Etat et de l'administration (OInf);
+Vu les articles 2, 3 et 23 de l'ordonnance du 14 décembre 2010 relative à l'in formation sur les activités du Conseil d'Etat et de l'administration (OInf);
 Vu le règlement du 24 mai 2005 sur l'élaboration des actes législatifs
 (REAL), notamment ses articles 13 à 18;
 Vu les articles 18 al. 3 et 40 du règlement du 12 mars 1996 d'exécution de la
@@ -31,7 +31,10 @@ l'utilisation de la gestion électronique des séances du Conseil d'Etat.
 Sur la proposition de la Chancellerie d'Etat,
 
 Arrête:
-1 Types de séances (art. 33s. LOCEA)
+1
+
+Types de séances (art. 33s. LOCEA)
+
 Art. 1
 Principes
 1
@@ -95,7 +98,7 @@ Conseil d'Etat, gestion des séances – O
 Art. 4
 Séances consacrées aux finances de l'Etat
 1
-Les séances consacrées aux finances de l'Etat ont lieu en présence du trésorier ou de la trésorière d'Etat et au besoin d'autres personnes de l'Administration des finances et/ou du Service du personnel et d'organisation.
+Les séances consacrées aux finances de l'Etat ont lieu en présence du tréso rier ou de la trésorière d'Etat et au besoin d'autres personnes de l'Administration des finances et/ou du Service du personnel et d'organisation.
 Art. 5
 Journées de réflexion
 1
@@ -201,6 +204,16 @@ Conseil d'Etat responsable ait validé la proposition et la documentation y rela
 2
 Lorsque plusieurs Directions sont concernées par une affaire, la Direction
 responsable doit prendre l'avis des autres Directions concernées avant de soumettre l'affaire au Conseil d'Etat.
+3
+Au besoin, les Directions précisent dans leurs propositions les modes de
+traitement de l'affaire désirée.
+Art. 12a Modes de traitement des affaires
+1
+Les affaires sont soumises au Conseil d'Etat pour que celui-ci puisse notamment:
+a) les adopter, avec ou sans modifications, lorsqu'elles sont de sa compétence;
+b) les approuver ou valider lorsque la compétence de gestion se situe essentiellement dans la Direction qui les propose;
+c) en prendre acte avec ou sans remarques, reconnaissant ainsi officiellement leur existence, leur contenu demeurant sous la seule responsabilité
+de la Direction qui les présente.
 Art. 13
 Ordre du jour et documentation
 1
@@ -213,37 +226,36 @@ les documents de séance sont disponibles dans l'application informatique.
 Les délais sont avancés d'un jour si la séance du Conseil d'Etat a lieu le lundi.
 4
 La Chancellerie d'Etat informe les Directions la semaine précédente lorsque
-ces délais sont modifiés. Les règles de l'article 16 sur les affaires urgentes demeurent réservées.
+ces délais sont modifiés. Les règles de l'article 16 sur les affaires urgentes de meurent réservées.
 Art. 14
 Cas particuliers
 1
 Les projets de réponse aux consultations fédérales sont soumis au Conseil
 d'Etat en principe quinze jours avant l'échéance de la consultation, sauf exception motivée. Ils sont accompagnés de la documentation fournie par l'organe consultant ou du lien électronique vers l'adresse Internet où cette documentation peut être consultée.
-2
-…
-3
-Les documents relatifs à des affaires confidentielles ou secrètes sont accessibles de manière sécurisée.
-4
-La présentation en séance des objets des chapitres «Agenda» (art. 30s.) et
-«Informations» (art. 39) sont réservées.
-Art. 15
-Contrôle préalable de certains dossiers
-1
-Les projets de lois et de décrets, avec le message y relatif, ainsi que les projets d'ordonnances (le cas échéant, avec le rapport explicatif destiné à la publication sur Internet) sont transmis à la Chancellerie d'Etat dans les deux
-langues au plus tard dix jours avant la mise à l'ordre du jour de l'affaire (art.
-14 REAL).
-
 5
 
 122.0.17
 
 Conseil d'Etat, gestion des séances – O
 
+…
+Les documents relatifs à des affaires confidentielles ou secrètes sont accessibles de manière sécurisée.
+4
+La présentation en séance des objets des chapitres «Agenda» (art. 30s.) et
+«Informations» (art. 39) sont réservées.
+2
+3
+
+Art. 15
+Contrôle préalable de certains dossiers
+1
+Les projets de lois et de décrets, avec le message y relatif, ainsi que les projets d'ordonnances (le cas échéant, avec le rapport explicatif destiné à la publication sur Internet) sont transmis à la Chancellerie d'Etat dans les deux
+langues au plus tard dix jours avant la mise à l'ordre du jour de l'affaire (art.
+14 REAL).
+2
 Les projets de lois, de décrets, d'ordonnances ainsi que d'arrêtés, de contrats
 ou de conventions avec incidences financières doivent être soumis à l'Administration des finances au moins dix jours avant la date limite d'inscription à
 l'ordre du jour (art. 5 RSub et art. 18 al. 3 et 40 RFE).
-2
-
 Art. 16
 Affaires urgentes
 1
@@ -275,7 +287,12 @@ Conseil d'Etat qui a fait inscrire l'objet à l'ordre du jour.
 2
 S'il y a plusieurs demandes d'intervention, la parole est donnée dans l'ordre
 protocolaire, la présidence donnant en principe son avis en dernier.
-3
+6
+
+122.0.17
+
+Conseil d'Etat, gestion des séances – O
+
 Les membres du Conseil d'Etat interviennent lorsque la présidence leur
 donne la parole. Ils s'expriment depuis leur place, en restant assis et en
 s'adressant en principe au collège.
@@ -287,12 +304,7 @@ Directrice de …». Les prénom et nom ne sont pas utilisés.
 5
 Les membres du Conseil d'Etat accordent toute leur attention à la discussion; les discussions bilatérales sont bannies et la communication avec l'extérieur, en particulier par le biais des courriels et des SMS, est limitée au strict
 minimum.
-
-6
-
-122.0.17
-
-Conseil d'Etat, gestion des séances – O
+3
 
 Art. 19
 Décisions et votes (art. 36 à 38 LOCEA)
@@ -327,8 +339,15 @@ Forme des décisions
 Les décisions prennent, en principe, la forme d'une consignation au procèsverbal.
 2
 Une décision prend la forme d'un arrêté lorsque la législation ou les circonstances le requièrent, notamment si elle est communiquée à des personnes externes à l'administration; le projet d'arrêté est en principe préparé par la Direction concernée et joint à la documentation fournie pour la séance.
-3
+7
+
+122.0.17
+
+Conseil d'Etat, gestion des séances – O
+
 Le chancelier ou la chancelière d'Etat certifie seul-e la conformité des arrêtés et autres décisions pris en séance (art. 20 al. 3 LOCEA).
+3
+
 Art. 21
 Procès-verbal (art. 41 LOCEA) – Etablissement
 1
@@ -336,13 +355,7 @@ Le procès-verbal est tenu par le vice-chancelier ou la vice-chancelière.
 2
 Il est établi sur la base de l'ordre du jour et des dispositifs de décisions pré parés par les Directions et peut renvoyer, au besoin, aux documents préparatoires ainsi qu'aux modifications notées en séance par le membre du Conseil
 d'Etat concerné. Il peut également refléter des éléments de discussion permettant la compréhension de la décision.
-
-7
-
-122.0.17
-
-Conseil d'Etat, gestion des séances – O
-
+3
 Un membre du Conseil d'Etat a le droit de faire mentionner au procès-verbal
 son opposition à une décision, à la condition qu'il l'ait motivée lors de la discussion (art. 41 al. 2 LOCEA).
 4
@@ -351,8 +364,6 @@ et l'autre sans cette mention.
 5
 Le procès-verbal est approuvé par le Conseil d'Etat en principe lors de la
 séance suivante.
-3
-
 Art. 22
 Procès-verbal (art. 41 LOCEA) – Diffusion
 1
@@ -372,18 +383,6 @@ concernées par les affaires.
 2
 Par état-major de Direction, on entend le ou la secrétaire général-e, l'assistant ou l'assistante de direction (ou la personne qui le ou la remplace), les
 conseillers et conseillères juridiques, économiques et scientifiques, les chargé-e-s de communication ainsi que d'éventuels autres collaborateurs ou collaboratrices proches du conseiller ou de la conseillère d'Etat.
-3
-Cette manière de procéder n'empêche pas que certaines informations ciblées
-soient remises sur décision d'une Direction à d'autres collaborateurs ou collaboratrices particulièrement concernés par un dossier.
-4
-Les personnes qui participent aux séances du Conseil d'Etat ne communiquent à l'extérieur que ce qui est officiel. Lors du retour d'information dans
-les Directions, ce qui n'appartient pas aux décisions (avis, discussions, événements, votes, etc.) n'est ni rapporté ni insinué.
-Art. 24
-Communication des décisions
-1
-Sauf décision contraire du Conseil d'Etat, la Chancellerie d'Etat pourvoit à
-la communication des décisions et de la correspondance du Conseil d'Etat et
-de sa présidence.
 
 8
 
@@ -391,6 +390,19 @@ de sa présidence.
 
 Conseil d'Etat, gestion des séances – O
 
+Cette manière de procéder n'empêche pas que certaines informations ciblées
+soient remises sur décision d'une Direction à d'autres collaborateurs ou collaboratrices particulièrement concernés par un dossier.
+4
+Les personnes qui participent aux séances du Conseil d'Etat ne communiquent à l'extérieur que ce qui est officiel. Lors du retour d'information dans
+les Directions, ce qui n'appartient pas aux décisions (avis, discussions, événements, votes, etc.) n'est ni rapporté ni insinué.
+3
+
+Art. 24
+Communication des décisions
+1
+Sauf décision contraire du Conseil d'Etat, la Chancellerie d'Etat pourvoit à
+la communication des décisions et de la correspondance du Conseil d'Etat et
+de sa présidence.
 Art. 25
 Information du public (art. 8s. LOCEA) – En général
 1
@@ -420,7 +432,17 @@ Huissiers et huissières
 Les huissiers et huissières assistent le Conseil d'Etat pour les questions logistiques durant ses séances.
 2
 Ils sont assermentés par le Conseil d'Etat lors de leur entrée en fonction.
-4 Structure de l'ordre du jour
+
+9
+
+122.0.17
+
+Conseil d'Etat, gestion des séances – O
+
+4
+
+Structure de l'ordre du jour
+
 Art. 29
 Ordre du jour
 1
@@ -440,12 +462,6 @@ Affaires courantes
 Informations
 5.
 Affaires urgentes
-9
-
-122.0.17
-
-Conseil d'Etat, gestion des séances – O
-
 6.
 Adoption du procès-verbal.
 2
@@ -467,13 +483,21 @@ Chapitre «Agenda» – Invitations adressées au Gouvernement
 Les invitations adressées au Gouvernement sont inscrites à l'ordre du jour
 des séances par la Chancellerie d'Etat; les membres du Conseil d'Etat signalent à cette dernière les invitations qui leur sont parvenues directement, à
 moins qu'il ne s'agisse d'affaires liées uniquement à leur Direction.
-2
+
+10
+
+122.0.17
+
+Conseil d'Etat, gestion des séances – O
+
 Habituellement, le Conseil d'Etat est représenté aux manifestations pour lesquelles il a reçu une invitation par celui de ses membres dont le champ d'activité est lié à la manifestation; les propositions de représentation sont faites
 par la Chancellerie d'Etat, en conformité avec le règlement protocolaire du
 Conseil d'Etat.
 3
 La Chancellerie d'Etat répond aux invitations conformément aux décisions
 prises en cours de séance.
+2
+
 Art. 32
 Chapitre «Affaires du Grand Conseil»
 1
@@ -484,16 +508,10 @@ Art. 33
 Chapitre «Affaires pour adoption globale»
 1
 Les Directions inscrivent dans le chapitre «Affaires pour adoption globale»
-les dossiers de peu d'importance placés dans la compétence du Conseil d'Etat.
+les dossiers de peu d'importance placés dans la compétence du Conseil d'Etat,
+ainsi que les demandes de crédits supplémentaires.
 2
 En principe, les affaires de ce chapitre sont adoptées en bloc.
-
-10
-
-122.0.17
-
-Conseil d'Etat, gestion des séances – O
-
 Art. 34
 Chapitre «Rapports de l'Inspection des finances»
 1
@@ -501,7 +519,7 @@ La Chancellerie d'Etat inscrit dans le chapitre «Rapports de l'Inspection des
 finances» les rapports qui lui sont transmis par l'Inspection des finances.
 2
 Le Conseil d'Etat en prend acte. La Direction à laquelle est subordonnée
-l'entité concernée est chargée de veiller à la mise en œuvre des recommandations de l'Inspection des finances.
+l'entité concernée est chargée de veiller à la mise en œuvre des recommanda tions de l'Inspection des finances.
 Art. 35
 
 …
@@ -515,7 +533,13 @@ a) le dispositif de la décision, qui sert de base à l'établissement du procè
 b) un résumé de l'affaire, contenant un exposé du problème et des enjeux
 ainsi qu'une description de la solution retenue;
 c) le cas échéant, la mention des organes et instances consultés et de l'urgence de la décision à prendre.
-2
+
+11
+
+122.0.17
+
+Conseil d'Etat, gestion des séances – O
+
 La note ne devrait pas dépasser deux pages A4. Le résumé et la description
 de la solution sont facultatifs si le dossier lui-même n'excède pas trois pages
 A4.
@@ -523,6 +547,8 @@ A4.
 Les affaires pour lesquelles une communication est prévue sont accompagnées d'un projet de communiqué de presse ou de l'annonce d'une conférence
 de presse dont la date est à convenir avec le Bureau de l'information de la
 Chancellerie d'Etat.
+2
+
 Art. 37
 Chapitre «Autres affaires» – Affaires soumises pour discussion
 1
@@ -535,13 +561,6 @@ Lorsque la Direction entend faire participer un ou une ou des spécialistes à
 la discussion, elle requiert préalablement l'autorisation du Conseil d'Etat.
 3
 Ce type d'affaires peut également être traité lors des séances spéciales.
-
-11
-
-122.0.17
-
-Conseil d'Etat, gestion des séances – O
-
 Art. 38
 Chapitre «Autres affaires» – Affaires soumises pour information
 1
@@ -562,7 +581,13 @@ Les échanges d'information sur les relations extérieures permettent de communi
 Les informations des délégations permettent de communiquer des renseignements sur les affaires en cours ou le contenu des séances des délégations
 du Conseil d'Etat. Elles ne sont pas annoncées préalablement ou en début de
 séance uniquement, et ne font en principe l'objet d'aucune documentation.
-5
+
+12
+
+122.0.17
+
+Conseil d'Etat, gestion des séances – O
+
 Les informations diverses servent à communiquer des informations de
 moindre importance, qui ne font en principe l'objet d'aucune documentation.
 Elles ne sont pas annoncées préalablement ou en début de séance uniquement.
@@ -571,6 +596,8 @@ La mappe est une compilation de documentations relatives à des informations gé
 l'ordre du jour. Il peut s'agir notamment de statistiques, de cartes de vœux,
 d'organisation des voitures d'Etat, de planning roulant des conférences de
 presse, des lettres de remerciement ou de copies de correspondances importantes ou politiquement sensibles adressées au Conseil d'Etat.
+5
+
 Art. 40
 Chapitre «Affaires urgentes»
 1
@@ -578,13 +605,6 @@ Le chapitre «Affaires urgentes» est réservé aux affaires admises au borderea
 2
 La présentation de ces affaires est soumise aux exigences des articles 35 et
 suivants.
-
-12
-
-122.0.17
-
-Conseil d'Etat, gestion des séances – O
-
 5
 
 Dispositions finales
@@ -882,6 +902,9 @@ Elément touché
 04.04.2023
 04.04.2023
 04.04.2023
+27.02.2024
+27.02.2024
+27.02.2024
 
 Art. 38 al. 1
 Art. 39 al. 1
@@ -890,6 +913,9 @@ Art. 39 al. 3
 Art. 39 al. 4
 Art. 39 al. 5
 Art. 39 al. 6
+Art. 12 al. 3
+Art. 12a
+Art. 33 al. 1
 
 Type de
 modification
@@ -900,6 +926,9 @@ modifié
 introduit
 introduit
 introduit
+introduit
+introduit
+modifié
 
 Entrée en
 vigueur
@@ -910,6 +939,9 @@ vigueur
 01.05.2023
 01.05.2023
 01.05.2023
+01.04.2024
+01.04.2024
+01.04.2024
 
 Source (ROF depuis 2002)
 
@@ -937,11 +969,8 @@ vigueur
 01.02.2022
 01.01.2021
 01.05.2023
-01.05.2023
-01.05.2023
-01.05.2023
-01.05.2023
-01.05.2023
+01.04.2024
+01.04.2024
 01.05.2023
 01.05.2023
 01.05.2023
@@ -961,6 +990,9 @@ Source (ROF depuis 2002)
 2023_039
 2023_039
 2023_039
+2024_020
+2024_020
+2024_020
 
 Tableau des modifications – Par article
 Elément touché
@@ -986,6 +1018,8 @@ Art. 7 al. 2, d)
 Art. 7 al. 2, e)
 Art. 7 al. 2, f)
 Art. 9 al. 2, b)
+Art. 12 al. 3
+Art. 12a
 Art. 13 al. 2
 Art. 14 al. 2
 Art. 14 al. 3
@@ -995,11 +1029,6 @@ Art. 17
 Art. 18 al. 3
 Art. 18 al. 4
 Art. 18 al. 5
-Art. 19 al. 3
-Art. 19 al. 4a
-Art. 19 al. 5
-Art. 19 al. 6
-Art. 20 al. 3
 
 Type de
 modification
@@ -1025,17 +1054,14 @@ modifié
 modifié
 introduit
 modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
 introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1063,11 +1089,8 @@ Adoption
 31.01.2022
 14.12.2020
 04.04.2023
-04.04.2023
-04.04.2023
-04.04.2023
-04.04.2023
-04.04.2023
+27.02.2024
+27.02.2024
 04.04.2023
 04.04.2023
 04.04.2023
@@ -1102,11 +1125,8 @@ Adoption
 2022_009
 2020_185
 2023_039
-2023_039
-2023_039
-2023_039
-2023_039
-2023_039
+2024_020
+2024_020
 2023_039
 2023_039
 2023_039
@@ -1121,6 +1141,11 @@ Adoption
 
 Conseil d'Etat, gestion des séances – O
 Elément touché
+Art. 19 al. 3
+Art. 19 al. 4a
+Art. 19 al. 5
+Art. 19 al. 6
+Art. 20 al. 3
 Art. 21 al. 5
 Art. 22 al. 1
 Art. 22 al. 2
@@ -1131,6 +1156,7 @@ Art. 27 al. 3
 Art. 29 al. 1, –
 Art. 29 al. 2
 Art. 29a
+Art. 33 al. 1
 Art. 35
 Art. 37 al. 2
 Art. 38
@@ -1145,6 +1171,11 @@ Art. 39 al. 6
 Type de
 modification
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1154,6 +1185,7 @@ modifié
 introduit
 modifié
 introduit
+modifié
 abrogé
 modifié
 titre modifié
@@ -1176,6 +1208,12 @@ Adoption
 04.04.2023
 04.04.2023
 04.04.2023
+04.04.2023
+04.04.2023
+04.04.2023
+04.04.2023
+04.04.2023
+27.02.2024
 04.04.2023
 04.04.2023
 04.04.2023
@@ -1206,6 +1244,12 @@ vigueur
 01.05.2023
 01.05.2023
 01.05.2023
+01.04.2024
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
 01.05.2023
 01.05.2023
 01.05.2023
@@ -1223,6 +1267,12 @@ Source (ROF depuis 2002)
 2023_039
 2023_039
 2023_039
+2023_039
+2023_039
+2023_039
+2023_039
+2023_039
+2024_020
 2023_039
 2023_039
 2023_039

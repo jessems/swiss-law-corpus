@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230111/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "pdf"
 ---
 
 122.0.17
 Verordnung über die Staatsratssitzungen (SRSVV)
-vom 08.04.2014 (Fassung in Kraft getreten am 01.05.2023)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.04.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
@@ -32,7 +32,10 @@ Mit dieser Verordnung werden die Regelungen zur Verwaltung der Staatsratssitzung
 Auf Antrag der Staatskanzlei,
 
 beschliesst:
-1 Sitzungsarten (Art. 33 f. SVOG)
+1
+
+Sitzungsarten (Art. 33 f. SVOG)
+
 Art. 1
 Grundsätze
 1
@@ -203,6 +206,15 @@ Staatsratsmitglied den Antrag und die dazugehörige Dokumentation vorher
 nicht genehmigt hat.
 2
 Sind bei einem Geschäft mehrere Direktionen betroffen, so muss die zuständige Direktion die Stellungnahme der anderen betroffenen Direktionen einholen, bevor sie das Geschäft dem Staatsrat vorlegt.
+3
+Bei Bedarf präzisieren die Direktionen in ihren Anträgen die Art der Behandlung des gewünschten Geschäfts.
+Art. 12a Art der Behandlung der Geschäfte
+1
+Die Geschäfte werden dem Staatsrat vorgelegt, damit dieser sie insbesondere:
+a) mit oder ohne Änderungen annehmen kann, wenn sie in seine Zuständigkeit fallen;
+b) genehmigen oder validieren kann, wenn die Verwaltungszuständigkeit
+im Wesentlichen bei der Direktion liegt, die sie beantragt;
+c) mit oder ohne Anmerkungen zur Kenntnis nehmen und damit ihre Existenz offiziell anerkennen kann, wobei die Verantwortung für ihren Inhalt allein bei der Direktion verbleibt, die sie vorlegt.
 Art. 13
 Traktandenliste und Dokumentation
 1
@@ -217,6 +229,13 @@ vorverlegt.
 4
 Bei Friständerungen informiert die Staatskanzlei die Direktionen eine Woche vorher. Die Bestimmungen von Artikel 16 über dringende Geschäfte
 bleiben vorbehalten.
+
+5
+
+122.0.17
+
+Staatsratssitzungen – V
+
 Art. 14
 Spezialfälle
 1
@@ -230,13 +249,6 @@ Dokumente, die sich auf vertrauliche oder geheime Angelegenheiten beziehen, sind
 4
 Die Vorstellung von Gegenständen aus den Kapiteln «Agenda» (Art. 30 f.)
 und «Informationen» (Art. 39) bleibt vorbehalten.
-
-5
-
-122.0.17
-
-Staatsratssitzungen – V
-
 Art. 15
 Vorgängige Kontrolle bestimmter Geschäfte
 1
@@ -261,9 +273,16 @@ Das Präsidium oder mit Kompetenzdelegation die Staatskanzlei kann eine
 Aufnahme auf diesem Weg in die dringenden Geschäfte ablehnen und das
 Geschäft auf die Traktandenliste der folgenden Sitzung setzen.
 Art. 17
-3
 
 …
+
+6
+
+122.0.17
+
+Staatsratssitzungen – V
+
+3
 
 Ablauf der Sitzungen (Art. 15–17, 22, 25 ff., 29, 32 und 35 ff. SVOG)
 
@@ -279,20 +298,13 @@ am Schluss bekannt.
 Die Staatsratsmitglieder ergreifen das Wort, wenn es ihnen vom Präsidium
 gegeben wird. Sie reden von ihrem Platz aus, bleiben sitzen und richten sich
 grundsätzlich an das Kollegium.
-6
-
-122.0.17
-
-Staatsratssitzungen – V
-
+4
 Wenn sie sich an ein anderes Staatsratsmitglied richten oder dieses zitieren,
 verwenden sie die 3. Person und den Titel: «Frau Präsidentin» oder «Herr
 Präsident», «Frau Direktorin für ...» oder «Herr Direktor für ...». Vornamen
 und Namen werden nicht genannt.
 5
 Die Staatsratsmitglieder verfolgen die Diskussion aufmerksam; Diskussionen zu zweit gehören nicht ins Kollegium, und die Kommunikation nach aussen, namentlich über E-Mail und SMS, wird auf das absolut Notwendige beschränkt.
-4
-
 Art. 19
 Entscheide und Abstimmungen (Art. 36–38 SVOG)
 1
@@ -313,20 +325,6 @@ Die Fälle von Ausstand werden gemäss Artikel 15 SVOG geregelt.
 Bei Abstimmungen über Ernennung oder Anstellung von Personen kann ein
 Staatsratsmitglied eine geheime Abstimmung verlangen (Art. 38 Abs. 1 Bst.
 a SVOG).
-6
-Bei Stimmengleichheit hat das Präsidium den Stichentscheid (Art. 37 Abs. 4
-SVOG). Bei Stimmengleichheit im Fall einer Ernennung oder Anstellung hat
-die Vorsteherin oder der Vorsteher der federführenden Direktion den Stichentscheid; ist keine Direktion federführend, so entscheidet das Los (Art. 38
-Abs. 1 Bst. b SVOG).
-7
-Das genaue Abstimmungsergebnis wird geheim gehalten.
-Art. 20
-Form der Entscheide
-1
-Die Entscheide haben grundsätzlich die Form eines Vermerks im Protokoll.
-2
-Ein Entscheid hat die Form eines Beschlusses, wenn es aufgrund der Gesetzgebung oder der Umstände nötig ist, namentlich wenn er Personen ausserhalb der Verwaltung mitgeteilt wird; der Beschlussentwurf wird grundsätzlich von der federführenden Direktion vorbereitet und der Dokumentation
-für die Sitzung beigelegt.
 
 7
 
@@ -334,11 +332,25 @@ für die Sitzung beigelegt.
 
 Staatsratssitzungen – V
 
+Bei Stimmengleichheit hat das Präsidium den Stichentscheid (Art. 37 Abs. 4
+SVOG). Bei Stimmengleichheit im Fall einer Ernennung oder Anstellung hat
+die Vorsteherin oder der Vorsteher der federführenden Direktion den Stichentscheid; ist keine Direktion federführend, so entscheidet das Los (Art. 38
+Abs. 1 Bst. b SVOG).
+7
+Das genaue Abstimmungsergebnis wird geheim gehalten.
+6
+
+Art. 20
+Form der Entscheide
+1
+Die Entscheide haben grundsätzlich die Form eines Vermerks im Protokoll.
+2
+Ein Entscheid hat die Form eines Beschlusses, wenn es aufgrund der Gesetzgebung oder der Umstände nötig ist, namentlich wenn er Personen ausserhalb der Verwaltung mitgeteilt wird; der Beschlussentwurf wird grundsätzlich von der federführenden Direktion vorbereitet und der Dokumentation
+für die Sitzung beigelegt.
+3
 Die Staatskanzlerin oder der Staatskanzler allein beglaubigt die Beschlüsse
 und weitere Entscheide, die in der Sitzung getroffen wurden (Art. 20 Abs. 3
 SVOG).
-3
-
 Art. 21
 Protokoll (Art. 41 SVOG) – Erstellung
 1
@@ -361,16 +373,6 @@ Protokoll (Art. 41 SVOG) – Verbreitung
 1
 Das Exemplar des Protokolls mit den Abstimmungen wird nur bei der
 Staatskanzlei aufbewahrt.
-2
-Das Exemplar ohne Abstimmungsergebnisse wird an die Personen weitergeleitet, die in jeder Direktion für die interne Verteilung der Auszüge bezeichnet werden.
-3
-In der Informatikanwendung werden die Protokollauszüge (ohne Erwähnung der Abstimmungen) in den behandelten Geschäften gespeichert. Die Direktionen können darauf zugreifen, sobald das Protokoll fertiggestellt ist.
-Art. 23
-Informationsgeheimnis (Art. 33 Abs. 4 SVOG)
-1
-Die Traktandenliste, die Unterlagen und das Protokoll bleiben bei den Stäben der Direktionen und den vom Geschäft direkt betroffenen Personen; die
-Vorschriften über die Information der Öffentlichkeit und den Zugang zu den
-Dokumenten bleiben vorbehalten.
 
 8
 
@@ -378,6 +380,18 @@ Dokumenten bleiben vorbehalten.
 
 Staatsratssitzungen – V
 
+Das Exemplar ohne Abstimmungsergebnisse wird an die Personen weitergeleitet, die in jeder Direktion für die interne Verteilung der Auszüge bezeichnet werden.
+3
+In der Informatikanwendung werden die Protokollauszüge (ohne Erwähnung der Abstimmungen) in den behandelten Geschäften gespeichert. Die Direktionen können darauf zugreifen, sobald das Protokoll fertiggestellt ist.
+2
+
+Art. 23
+Informationsgeheimnis (Art. 33 Abs. 4 SVOG)
+1
+Die Traktandenliste, die Unterlagen und das Protokoll bleiben bei den Stäben der Direktionen und den vom Geschäft direkt betroffenen Personen; die
+Vorschriften über die Information der Öffentlichkeit und den Zugang zu den
+Dokumenten bleiben vorbehalten.
+2
 Unter Direktionsstab versteht man die Generalsekretärin oder den Generalsekretär, die Direktionsassistentin oder den Direktionsassistenten (oder die
 Person, die sie oder ihn vertritt), die juristischen, wirtschaftswissenschaftlichen und wissenschaftlichen Beraterinnen und Berater, die Kommunikationsbeauftragten sowie allfällige weitere nahe Mitarbeiterinnen und Mitarbeiter
 der Staatsrätin oder des Staatsrats.
@@ -388,8 +402,6 @@ sind.
 4
 Personen, die an den Sitzungen des Staatsrats teilnehmen, kommunizieren
 gegen aussen nur, was offiziell ist. Beim Rückfluss der Information in die Direktionen wird alles, was nicht zu den Entscheiden gehört (Meinungen, Diskussionen, Ereignisse, Abstimmungen usw.), weder berichtet noch angetönt.
-2
-
 Art. 24
 Mitteilung der Entscheide
 1
@@ -406,6 +418,13 @@ Dokumenten gilt die entsprechende Gesetzgebung.
 Die Bekanntgabe von Dossiers aus den Geschäften des Staatsrats trägt dessen Briefkopf.
 3
 …
+
+9
+
+122.0.17
+
+Staatsratssitzungen – V
+
 Art. 26
 
 …
@@ -421,20 +440,16 @@ Die Staatskanzlei ist für die Aufbewahrung und Archivierung der Traktandenliste
 3
 Die Aufbewahrung und Archivierung erfolgt gemäss der Gesetzgebung über
 die Archivierung.
-
-9
-
-122.0.17
-
-Staatsratssitzungen – V
-
 Art. 28
 Weibelinnen und Weibel
 1
 Die Weibelinnen und Weibel unterstützen den Staatsrat während der Sitzungen in logistischen Fragen.
 2
 Sie werden bei ihrem Amtsantritt vom Staatsrat vereidigt.
-4 Struktur der Traktandenliste
+4
+
+Struktur der Traktandenliste
+
 Art. 29
 Traktandenliste
 1
@@ -459,6 +474,13 @@ Genehmigung des Protokolls.
 2
 Der Wortlaut der Geschäfte auf der Traktandenliste wird in einer internen
 Richtlinie der Staatskanzlei geregelt.
+
+10
+
+122.0.17
+
+Staatsratssitzungen – V
+
 Art. 29a Kapitel «Spezielle Dossiers»
 1
 Das Kapitel «Spezielle Dossiers» enthält Geschäfte, die angesichts des aktuellen Geschehens im Kanton, in der Schweiz oder auf der Welt von besonders wichtiger, sensibler und wiederkehrender Natur sind.
@@ -468,13 +490,6 @@ Kapitel «Agenda» – Im Allgemeinen
 Im Kapitel «Agenda» werden insbesondere die Einladungen und Vertretungen sowie die Vorbereitung von Veranstaltungen der Regierung geregelt.
 2
 Das Präsidium und die Kanzlei können beschliessen, dass darin weitere Geschäfte stehen.
-
-10
-
-122.0.17
-
-Staatsratssitzungen – V
-
 Art. 31
 Kapitel «Agenda» – Einladungen an die Regierung
 1
@@ -495,7 +510,8 @@ haben.
 Art. 33
 Kapitel «Geschäfte zur stillschweigenden Genehmigung»
 1
-Die Direktionen tragen im Kapitel «Geschäfte zur stillschweigenden Genehmigung» weniger wichtige Geschäfte ein, für die der Staatsrat zuständig ist.
+Die Direktionen tragen im Kapitel «Geschäfte zur stillschweigenden Genehmigung» weniger wichtige Geschäfte, für die der Staatsrat zuständig ist, und
+Nachtragskreditbegehren ein.
 2
 Grundsätzlich werden die Geschäfte in diesem Kapitel stillschweigend genehmigt.
 Art. 34
@@ -503,9 +519,17 @@ Kapitel «Berichte des Finanzinspektorats»
 1
 Die Staatskanzlei trägt im Kapitel «Berichte des Finanzinspektorats» die
 Berichte ein, die ihr vom Finanzinspektorat übermittelt werden.
-2
+
+11
+
+122.0.17
+
+Staatsratssitzungen – V
+
 Der Staatsrat nimmt sie zur Kenntnis. Die Direktion, der die betreffende
 Einheit unterstellt ist, hat den Auftrag, darauf zu achten, dass die Empfehlungen des Finanzinspektorats umgesetzt werden.
+2
+
 Art. 35
 
 …
@@ -516,16 +540,7 @@ Kapitel «Weitere Geschäfte» – Geschäfte, die zum Entscheid unterbreitet we
 1
 Geschäfte zum Entscheid werden in Form einer Notiz unterbreitet; sie umfasst:
 a) das Entscheiddispositiv, das als Grundlage für das Protokoll dient;
-
-11
-
-122.0.17
-
-Staatsratssitzungen – V
-
-b)
-
-eine Zusammenfassung des Problems, die eine Darstellung des Problems und dessen, worum es geht, sowie eine Beschreibung der
+b) eine Zusammenfassung des Problems, die eine Darstellung des Problems und dessen, worum es geht, sowie eine Beschreibung der
 gewählten Lösung enthält;
 c) allenfalls eine Erwähnung, welche Organe und Instanzen angehört wurden und wie dringend ein Entscheid gefällt werden muss.
 2
@@ -554,6 +569,12 @@ unterbreitet werden
 Geschäfte, die zur Information unterbreitet werden, beinhalten Gegenstände
 von gewisser Bedeutung, die Erläuterungen verdienen. Zu ihnen gibt es
 grundsätzlich eine erläuternde Notiz oder Unterlagen.
+12
+
+122.0.17
+
+Staatsratssitzungen – V
+
 Art. 39
 Kapitel «Informationen»
 1
@@ -561,13 +582,7 @@ Das Kapitel «Informationen» ist dem Austausch von Informationen vorbehalten. D
 der Traktandenliste zu diesem Kapitel.
 2
 Grundsätzlich wird im Protokoll keine Einzelheit zu den Geschäften, die unter diesem Kapitel behandelt werden, angegeben.
-
-12
-
-122.0.17
-
-Staatsratssitzungen – V
-
+3
 Beim Informationsaustausch zu den Aussenbeziehungen werden namentlich
 Informationen zu interkantonalen Konferenzen weitergegeben. Sie werden
 nicht vorab oder nur zum Sitzungsbeginn angekündigt und bilden in der Regel nicht Gegenstand einer Dokumentation.
@@ -581,15 +596,16 @@ geringerer Bedeutung, die in der Regel nicht Gegenstand einer Dokumentation sind
 6
 Die Mappe ist eine Zusammenstellung von Dokumentationen zu allgemeinen Informationen, die es nicht wert sind, als eigene Geschäfte auf die Traktandenliste gesetzt zu werden. Dazu können namentlich Statistiken, Glückwunschkarten, die Organisation von Staatswagen, die rollende Planung der
 Medienkonferenzen, Dankesschreiben oder Kopien von wichtigen oder politisch sensiblen Schreiben an den Staatsrat gehören.
-3
-
 Art. 40
 Kapitel «Dringende Geschäfte»
 1
 Das Kapitel «Dringende Geschäfte» ist den Geschäften vorbehalten, die gemäss Artikel 16 in die Traktandenliste aufgenommen wurden.
 2
 Für deren Vorstellung gelten die Anforderungen der Artikel 35 ff.
-5 Schlussbestimmungen
+5
+
+Schlussbestimmungen
+
 Art. 41
 Aufhebung bisherigen Rechts
 1
@@ -597,12 +613,18 @@ Es werden aufgehoben:
 a) der Beschluss vom 24. Januar 1967 über die Abfassung und die Ausfertigung der Beschlüsse des Staatsrates (SGF 122.0.17);
 b) die Richtlinien vom 30. November 2006 und vom 11. März 2008 über
 den Verlauf der Sitzungen des Staatsrats.
+13
+
+122.0.17
+
+Staatsratssitzungen – V
+
 Art. 42
 Inkrafttreten
 1
 Diese Verordnung tritt sofort in Kraft.
 
-13
+14
 
 122.0.17
 
@@ -764,7 +786,7 @@ geändert
 Titel geändert
 geändert
 
-14
+15
 
 Inkrafttreten
 08.04.2014
@@ -880,6 +902,9 @@ Beschluss
 04.04.2023
 04.04.2023
 04.04.2023
+27.02.2024
+27.02.2024
+27.02.2024
 
 Berührtes Element
 Art. 39 Abs. 1
@@ -888,6 +913,9 @@ Art. 39 Abs. 3
 Art. 39 Abs. 4
 Art. 39 Abs. 5
 Art. 39 Abs. 6
+Art. 12 Abs. 3
+Art. 12a
+Art. 33 Abs. 1
 
 Änderungstyp
 geändert
@@ -896,6 +924,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
 
 Inkrafttreten
 01.05.2023
@@ -904,6 +935,9 @@ Inkrafttreten
 01.05.2023
 01.05.2023
 01.05.2023
+01.04.2024
+01.04.2024
+01.04.2024
 
 Quelle (ASF seit 2002)
 2023_039
@@ -912,6 +946,9 @@ Quelle (ASF seit 2002)
 2023_039
 2023_039
 2023_039
+2024_020
+2024_020
+2024_020
 
 Inkrafttreten
 08.04.2014
@@ -936,11 +973,8 @@ Inkrafttreten
 01.02.2022
 01.01.2021
 01.05.2023
-01.05.2023
-01.05.2023
-01.05.2023
-01.05.2023
-01.05.2023
+01.04.2024
+01.04.2024
 01.05.2023
 01.05.2023
 01.05.2023
@@ -977,11 +1011,8 @@ Quelle (ASF seit 2002)
 2022_009
 2020_185
 2023_039
-2023_039
-2023_039
-2023_039
-2023_039
-2023_039
+2024_020
+2024_020
 2023_039
 2023_039
 2023_039
@@ -1019,6 +1050,8 @@ Art. 7 Abs. 2, d)
 Art. 7 Abs. 2, e)
 Art. 7 Abs. 2, f)
 Art. 9 Abs. 2, b)
+Art. 12 Abs. 3
+Art. 12a
 Art. 13 Abs. 2
 Art. 14 Abs. 2
 Art. 14 Abs. 3
@@ -1031,11 +1064,6 @@ Art. 18 Abs. 5
 Art. 19 Abs. 3
 Art. 19 Abs. 4a
 Art. 19 Abs. 5
-Art. 19 Abs. 6
-Art. 20 Abs. 3
-Art. 21 Abs. 5
-Art. 22 Abs. 1
-Art. 22 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -1060,6 +1088,8 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -1071,11 +1101,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 Beschluss
@@ -1101,11 +1126,8 @@ Beschluss
 31.01.2022
 14.12.2020
 04.04.2023
-04.04.2023
-04.04.2023
-04.04.2023
-04.04.2023
-04.04.2023
+27.02.2024
+27.02.2024
 04.04.2023
 04.04.2023
 04.04.2023
@@ -1119,12 +1141,17 @@ Beschluss
 04.04.2023
 04.04.2023
 
-15
+16
 
 122.0.17
 
 Staatsratssitzungen – V
 Berührtes Element
+Art. 19 Abs. 6
+Art. 20 Abs. 3
+Art. 21 Abs. 5
+Art. 22 Abs. 1
+Art. 22 Abs. 2
 Art. 24 Abs. 1
 Art. 25 Abs. 3
 Art. 26
@@ -1132,6 +1159,7 @@ Art. 27 Abs. 3
 Art. 29 Abs. 1, –
 Art. 29 Abs. 2
 Art. 29a
+Art. 33 Abs. 1
 Art. 35
 Art. 37 Abs. 2
 Art. 38
@@ -1145,12 +1173,18 @@ Art. 39 Abs. 6
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -1175,13 +1209,19 @@ Beschluss
 04.04.2023
 04.04.2023
 04.04.2023
+27.02.2024
+04.04.2023
+04.04.2023
+04.04.2023
+04.04.2023
+04.04.2023
 04.04.2023
 04.04.2023
 04.04.2023
 04.04.2023
 04.04.2023
 
-16
+17
 
 Inkrafttreten
 01.05.2023
@@ -1191,6 +1231,12 @@ Inkrafttreten
 01.05.2023
 01.05.2023
 01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.04.2024
 01.05.2023
 01.05.2023
 01.05.2023
@@ -1210,6 +1256,12 @@ Quelle (ASF seit 2002)
 2023_039
 2023_039
 2023_039
+2023_039
+2023_039
+2023_039
+2023_039
+2023_039
+2024_020
 2023_039
 2023_039
 2023_039
