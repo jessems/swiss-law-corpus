@@ -4,8 +4,8 @@ sr: "412.101.220.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/614"
 title: "Verordnung des SBFI vom 18. Oktober 2016 über die berufliche Grundbildung Fachfrau Textilpflege/Fachmann Textilpflege mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-614-20240101-de-xml-7.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2016-614-20240401-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Fachfrau Textilpflege / Fachmann Textilpflege <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 18. Oktober 2016 (Stand am 1. Januar 2024)
+vom 18. Oktober 2016 (Stand am 1. April 2024)
 
 | 80607 | Fachfrau Textilpflege EFZ / Fachmann Textilpflege EFZ Gestionnaire en entretien des textiles CFC Gestrice della cura di tessili AFC / Gestore della cura di <br>tessili AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:[^4]
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
 
@@ -98,7 +98,7 @@ Der Aufbau der Handlungskompetenzen in den Handlungskompetenzbereichen a und d s
 - a. die Handlungskompetenzen b.2 und c.3 für den Schwerpunkt Textilreinigung;
 - b. die Handlungskompetenz c.2 für den Schwerpunkt Wäscherei.
 
-# 3. Abschnitt:[^5] Arbeitssicherheit, Gesundheitsschutz, Umweltschutz und nachhaltige Entwicklung
+# 3. Abschnitt:[^6] Arbeitssicherheit, Gesundheitsschutz, Umweltschutz und nachhaltige Entwicklung
 
 ###### Art. 5
 
@@ -108,7 +108,7 @@ Der Aufbau der Handlungskompetenzen in den Handlungskompetenzbereichen a und d s
 
 <sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^7] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden in Anhang 2 zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -118,7 +118,7 @@ Der Aufbau der Handlungskompetenzen in den Handlungskompetenzbereichen a und d s
 
 Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
 
-###### Art. 7[^6] Berufsfachschule
+###### Art. 7[^8] Berufsfachschule
 
 <sup>1</sup> Der obligatorische Unterricht an der Berufsfachschule umfasst 1080 Lektionen. Diese teilen sich gemäss nachfolgender Tabelle auf:
 
@@ -134,7 +134,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -155,7 +155,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | 2. | 5 | Leistungsziel «mit Chemikalien fachgerecht umgehen» | 2 |
 | 2. | 6 | Leistungsziel «Anlagen warten und unterhalten» | 2 |
 | 3. | 7 | Leistungsziel «Anlagen programmieren und steuern» | 3 |
-| **Total** | **13**.[^8] |  |  |
+| **Total** | **13**.[^10] |  |  |
 
 <sup>3</sup> Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
@@ -163,7 +163,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.[^10]
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^11] der zuständigen Organisation der Arbeitswelt vor.[^12]
 
 <sup>2</sup>
 
@@ -176,7 +176,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^11]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^13]
 
 # 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -248,7 +248,7 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-- a.[^12]
+- a.[^14]
   Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 8 Stunden; dafür gilt Folgendes:
   - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
   - 2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
@@ -273,7 +273,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Behandeln der Textilien | 90 Min. | 50 % |
 | 4 | Finishen der Textilien | 60 Min. | 30 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -336,7 +336,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 # 10. Abschnitt: Qualitätsentwicklung und Organisation
 
-###### Art. 22[^14] Schweizerische Kommission für Berufsentwicklung und Qualität für Fachfrau Textilpflege EFZ und Fachmann Textilpflege EFZ
+###### Art. 22[^16] Schweizerische Kommission für Berufsentwicklung und Qualität für Fachfrau Textilpflege EFZ und Fachmann Textilpflege EFZ
 
 <sup>1</sup>
 
@@ -379,7 +379,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses und Widerrufung einer Genehmigung
 
-<sup>1</sup> Die Verordnung des SBFI vom 11. September 2007[^15] über die berufliche Grundbildung Textilpflegerin/Textilpfleger mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 11. September 2007[^17] über die berufliche Grundbildung Textilpflegerin/Textilpfleger mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Textilpflegerin EFZ / Textilpfleger EFZ vom 11. September 2007 wird widerrufen.
 
@@ -389,7 +389,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 <sup>2</sup> Wer das Qualifikationsverfahren mit Abschlussprüfung für Textilpflegerin oder Textilpfleger bis zum 31. Dezember 2021 wiederholt, kann verlangen, nach altem Recht beurteilt zu werden.
 
-###### Art. 25a[^16] Übergangsbestimmungen zur Änderung vom 16. November 2023
+###### Art. 25a[^18] Übergangsbestimmungen zur Änderung vom 16. November 2023
 
 <sup>1</sup> Lernende, die ihre Bildung als Fachfrau Textilpflege EFZ oder Fachmann Textilpflege EFZ vor dem Inkrafttreten der Änderung vom 16. November 2023 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss bis zum 31. Dezember 2028 erfolgt.
 
@@ -405,17 +405,19 @@ Sie hat insbesondere folgende Aufgaben:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 42 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 42 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
-[^7]: SR 412.101.241
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
-[^9]: Der Bildungsplan vom 16. November 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
-[^11]: Fassung gemäss Ziff. III 16 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^11]: Der Bildungsplan vom 16. November 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^12]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
-[^13]: SR 412.101.241
+[^13]: Fassung gemäss Ziff. III 16 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^14]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
-[^15]: [AS 2007 7029]
-[^16]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^15]: SR 412.101.241
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^17]: [AS 2007 7029]
+[^18]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
