@@ -4,25 +4,25 @@ sr: "412.101.222.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/465"
 title: "Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale d'aide-plâtrière/aide-plâtrier avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/465/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-465-20180101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/465/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-465-20240401-fr-xml-7.xml"
 format: "akn"
 ---
 
 412.101.222.10
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’aide‑plâtrière/aide‑plâtrier avec attestation fédérale de formation professionnelle (AFP)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’aide‑plâtrière/aide‑plâtrier avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 22 juillet 2014 (Etat le 1<sup>er</sup> janvier 2018)
+du 22 juillet 2014 (État le 1<sup>er</sup> avril 2024)
 
 | 52003 | Aide-plâtrière AFP/Aide-plâtrier AFP Gipserpraktikerin EBA/Gipserpraktiker EBA Aiuto gessatrice/Aiuto gessatore CFP |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:*[^5]*
+arrête:[^6]
 
 # Section 1 Objet, domaines spécifiques et durée
 
@@ -73,7 +73,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -81,21 +81,21 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-# Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
+# Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
 ###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
-###### Art. 7 Ecole professionnelle
+###### Art. 7 École professionnelle
 
 <sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 720 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
-| Enseignement | 1<sup><sup>re</sup></sup> année | 2<sup><sup>e</sup></sup> année | Total |
+| Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | Total |
 |---|---|---|---|
 | a. Connaissances professionnelles |  |  |  |
 | – Planification, préparation des travaux et comptes rendus | 80 | 40 | 120 |
@@ -108,7 +108,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -124,15 +124,15 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 Les jours et les contenus sont répartis sur 2 cours comme suit:
 
-- a. le cours 1 a lieu durant la 1<sup><sup>re</sup></sup> année d’apprentissage, comprend 10 jours et porte sur les compétences opérationnelles ci-après:
-- Exécuter des crépis de fond et des couches intermédiaires (1<sup><sup>re</sup></sup> partie),
-- Exécuter des crépis à l’intérieur et à l’extérieur (1<sup><sup>re</sup></sup> partie);
-- b.
-  le cours 2 a lieu durant le 3<sup><sup>e</sup></sup> semestre, comprend 10 jours et porte sur les compétences opérationnelles ci-après:
-  - [tab] exécuter des crépis de fond et des couches intermédiaires (2<sup><sup>e</sup></sup> partie),
-  - [tab] exécuter des crépis à l’intérieur et à l’extérieur (2<sup><sup>e</sup></sup> partie),
-  - [tab] monter des plaques de plâtre.
-- Les domaines de compétences opérationnelles 1 (Préparation, exécution des travaux et comptes rendus) et 3 (Sécurité au travail, protection de la santé et protection de l’environnement) sont enseignés dans tous les cours.
+- a. le cours 1 a lieu durant la 1re année d’apprentissage, comprend 10 jours et porte sur les compétences opérationnelles ci-après:
+- Exécuter des crépis de fond et des couches intermédiaires (1re partie),
+- Exécuter des crépis à l’intérieur et à l’extérieur (1re partie);
+- b. le cours 2 a lieu durant le 3e semestre, comprend 10 jours et porte sur les compétences opérationnelles ci-après:
+- exécuter des crépis de fond et des couches intermédiaires (2e partie),
+- exécuter des crépis à l’intérieur et à l’extérieur (2e partie),
+- monter des plaques de plâtre.
+
+Les domaines de compétences opérationnelles 1 (Préparation, exécution des travaux et comptes rendus) et 3 (Sécurité au travail, protection de la santé et protection de l’environnement) sont enseignés dans tous les cours.
 
 <sup>3</sup> Aucun cours interentreprises n’a lieu durant le dernier semestre de la formation professionnelle initiale.
 
@@ -187,7 +187,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 13 Rapport de formation
 
-<sup>1</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il en discute avec la personne en formation au moins une fois par semestre.
+<sup>1</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il en discute avec la personne en formation au moins une fois par semestre.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
@@ -223,7 +223,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -246,7 +246,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3. | Sécurité au travail, protection de la santé et protection de l’environnement | écrit | 10 % |
 | 4. | Entretien professionnel (sur tous les domaines de compétences opérationnelles) | oral/30 min | 30 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -363,15 +363,17 @@ Les organes responsables des cours interentreprises sont:
 
 ###### Art. 25 Entrée en vigueur
 
-<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup><sup>er</sup></sup> janvier 2015, les dispositions de l’al. 2 étant réservées.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1er janvier 2015, les dispositions de l’al. 2 étant réservées.
 
-<sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 22) entrent en vigueur le 1<sup><sup>er</sup></sup> janvier 2017.
+<sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 22) entrent en vigueur le 1er janvier 2017.
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 157 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 157 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 412.101.241
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 157 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 157 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: RS 412.101.241
