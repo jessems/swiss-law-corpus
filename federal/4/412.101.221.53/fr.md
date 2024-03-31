@@ -4,25 +4,25 @@ sr: "412.101.221.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/28"
 title: "Ordonnance du SEFRI du 22 octobre 2010 sur la formation professionnelle initiale de graveuse/graveur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/28/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-28-20180101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/28/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-28-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.53
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de graveuse/graveur avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de graveuse/graveur avec certificat fédéral de capacité (CFC)[^1]*
 
-du 22 novembre 2010 (Etat le 1<sup>er</sup> janvier 2018)
+du 22 novembre 2010 (État le 1<sup>er</sup> avril 2024)
 
 | 44305 | Graveuse CFC/Graveur CFC Graveurin EFZ/Graveur EFZ Incisore AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:*[^5]*
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -31,7 +31,7 @@ arrête:*[^5]*
 Les graveurs de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
 
 - a. ils transposent les souhaits des clients et leurs propres idées dans des projets et des esquisses réalisables et d’un très haut niveau artistique. Ils utilisent dans ce but leurs connaissances de la création dans le domaine de l’écriture, de la gravure, de l’héraldique et de l’ornementation;
-- b. ils travaillent les matériaux et les transforment à la main et à la machine en des gravures de haute qualité. A cet effet, ils utilisent soigneusement des outils spéciaux, des équipements et des machines de gravure de manière professionnelle et autonome. Ils planifient leurs travaux avec efficacité et en fonction de la commande à réaliser;
+- b. ils travaillent les matériaux et les transforment à la main et à la machine en des gravures de haute qualité. À cet effet, ils utilisent soigneusement des outils spéciaux, des équipements et des machines de gravure de manière professionnelle et autonome. Ils planifient leurs travaux avec efficacité et en fonction de la commande à réaliser;
 - c. ils se caractérisent par leur réflexion et leur action créatives, des compétences techniques et une grande inventivité. Ils travaillent en fonction de la commande à réaliser, selon des conceptions classiques et des exigences actuelles;
 - d. ils effectuent leurs travaux en appliquant consciencieusement les directives en matière de protection de l’environnement, de protection de la santé et de sécurité au travail.
 
@@ -81,7 +81,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7[^6]
+###### Art. 7[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -89,7 +89,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -138,7 +138,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -206,7 +206,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 19 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 19 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -215,7 +215,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 24 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 45 minutes au maximum;
 - c. conception et création d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale;
-- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -299,7 +299,7 @@ La Commission suisse pour le développement professionnel et la qualité (commis
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^9]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^11]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -316,9 +316,9 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 14 septembre 1944 concernant l’apprentissage et l’examen de fin d’apprentissage de ciseleur[^10];
-- b. le règlement du 27 novembre 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de graveur[^11];
-- c. le programme d’enseignement professionnel du 27 novembre 1998 pour les graveurs[^12].
+- a. le règlement du 14 septembre 1944 concernant l’apprentissage et l’examen de fin d’apprentissage de ciseleur[^12];
+- b. le règlement du 27 novembre 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de graveur[^13];
+- c. le programme d’enseignement professionnel du 27 novembre 1998 pour les graveurs[^14].
 
 <sup>2</sup> L’approbation du règlement du 16 novembre 1998 concernant les cours d’introduction pour les graveurs est révoquée.
 
@@ -337,12 +337,14 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 108 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 108 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 412.101.241
-[^9]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]
-[^10]: FF 1944 I 1109
-[^11]: FF 1999 II 1566
-[^12]: FF 1999 II 1566
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 108 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 108 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: RS 412.101.241
+[^11]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]
+[^12]: FF 1944 I 1109
+[^13]: FF 1999 II 1566
+[^14]: FF 1999 II 1566
