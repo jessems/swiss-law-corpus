@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/425"
 title: "Ordinanza della SEFRI del 15 luglio 2022 sulla formazione professionale di base Operatrice della navigazione interna / Operatore della navigazione interna con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/425/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2022-425-20220801-it-xml-4.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/425/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2022-425-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Operatrice della navigazione interna /<br>Operatore della navigazione interna <br>con attestato federale di capacità (AFC)
 
-del 15 luglio 2022 (Stato 1° agosto 2022)
+del 15 luglio 2022 (Stato 1° aprile 2024)
 
 | 75104 | Operatrice della navigazione interna AFC / <br>Operatore della navigazione interna AFC Nautische Fachfrau EFZ / Nautischer <br>Fachmann EFZ Professionnelle de la navigation intérieure CFC / Professionnel de la navigation intérieure CFC |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -52,8 +52,8 @@ La professione di operatore della navigazione interna AFC prevede gli orientamen
 
 La durata della formazione professionale di base è disciplinata:
 
-- a. dall’ordinanza *Verordnung des deutschen Bundesministerium für Wirtschaft und Klimaschutz vom 2. März 2022*[^4]*über die Berufsausbildung zum Binnenschiffer und zur Binnenschifferin e dall’allegato Ausbildungsrahmenplan für die Berufsausbildung zum Binnenschiffer und zur Binnenschifferin*; e
-- b. dal programma quadro *Rahmenlehrplan der Kultusministerkonferenz vom 17. Dezember 2021*[^5]*für die Ausbildungsberufe Binnenschiffer und Binnenschifferin und Binnenschifffahrtskapitän und Binnenschifffahrtskapitänin.*
+- a. dall’ordinanza *Verordnung des deutschen Bundesministerium für Wirtschaft und Klimaschutz vom 2. März 2022*[^5]*über die Berufsausbildung zum Binnenschiffer und zur Binnenschifferin e dall’allegato Ausbildungsrahmenplan für die Berufsausbildung zum Binnenschiffer und zur Binnenschifferin*; e
+- b. dal programma quadro *Rahmenlehrplan der Kultusministerkonferenz vom 17. Dezember 2021*[^6]*für die Ausbildungsberufe Binnenschiffer und Binnenschifferin und Binnenschifffahrtskapitän und Binnenschifffahrtskapitänin.*
 
 <sup>2</sup> L’inizio della formazione professionale di base segue il calendario della relativa scuola professionale.
 
@@ -87,7 +87,7 @@ La durata della formazione professionale di base è disciplinata:
 
 <sup>3</sup> Gli aspetti specifici della professione inerenti allo sviluppo sostenibile sono trasmessi in tutti i luoghi di formazione.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^7] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate nell’allegato 2 del piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo; tali precauzioni particolari sono fissate nell’allegato 2 del piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -97,7 +97,7 @@ La durata della formazione professionale di base è disciplinata:
 
 <sup>1</sup>
 
-All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competenze organizzazione del mondo del lavoro che comprende:
+All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competenze organizzazione del mondo del lavoro che comprende:
 
 - a. il profilo professionale;
 - b. la tabella delle competenze operative.
@@ -220,7 +220,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 17 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 21 aprile 2011<sup>[^7]</sup> sulla formazione professionale di base Marinaia/Marinaio della navigazione interna AFC è abrogata.
+L’ordinanza della SEFRI del 21 aprile 2011<sup>[^9]</sup> sulla formazione professionale di base Marinaia/Marinaio della navigazione interna AFC è abrogata.
 
 ###### Art. 18 Disposizioni transitorie
 
@@ -232,8 +232,10 @@ La presente ordinanza entra in vigore il 1° agosto 2022.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Ordinanza del Ministero tedesco dell’economia e della protezione del clima sulla formazione professionale di marinaio della navigazione interna e relativo programma quadro di formazione; Bundesgesetzblatt Jahrgang 2022 Teil I Nr. 7; l’ordinanza è consultabile gratuitamente su www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschiffer/Binnenschifferin - Schwerpunkte Frachtschifffahrt, Personenschifffahrt (IH).
-[^5]: Programma quadro d’insegnamento ministeriale per la professione di marinaio della navigazione interna e capitano della navigazione interna, consultabile gratuitamente su www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschiffer/Binnenschifferin – Schwerpunkte Frachtschifffahrt, Personenschifffahrt (IH).
-[^6]: Il piano del 15 luglio 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^7]: [RU 2011 1943; 2017 7331 n. I 113 e n. II 113]
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Ordinanza del Ministero tedesco dell’economia e della protezione del clima sulla formazione professionale di marinaio della navigazione interna e relativo programma quadro di formazione; Bundesgesetzblatt Jahrgang 2022 Teil I Nr. 7; l’ordinanza è consultabile gratuitamente su www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschiffer/Binnenschifferin - Schwerpunkte Frachtschifffahrt, Personenschifffahrt (IH).
+[^6]: Programma quadro d’insegnamento ministeriale per la professione di marinaio della navigazione interna e capitano della navigazione interna, consultabile gratuitamente su www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschiffer/Binnenschifferin – Schwerpunkte Frachtschifffahrt, Personenschifffahrt (IH).
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^8]: Il piano del 15 luglio 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: [RU 2011 1943; 2017 7331 n. I 113 e n. II 113]

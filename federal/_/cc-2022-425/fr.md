@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/425"
 title: "Ordonnance du SEFRI du 15 juillet 2022 sur la formation professionnelle initiale de professionnelle de la navigation intérieure / professionnel de la navigation intérieure avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/425/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2022-425-20220801-fr-xml-4.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/425/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-425-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de<br>professionnelle de la navigation intérieure / <br>professionnel de la navigation intérieure avec certificat fédéral de capacité (CFC)
 
-du 15 juillet 2022 (État le 1<sup>er</sup> août 2022)
+du 15 juillet 2022 (État le 1<sup>er</sup> avril 2024)
 
 | 75104 | Professionnelle de la navigation intérieure CFC / Professionnel de la navigation intérieure CFC Nautische Fachfrau EFZ / <br>Nautischer Fachmann EFZ Operatrice della navigazione interna AFC / <br>Operatore della navigazione interna AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -52,8 +52,8 @@ La profession de professionnel de la navigation intérieure CFC comprend les dom
 
 La durée de la formation professionnelle initiale est régie par les documents suivants:
 
-- a. l’ordonnance *Verordnung des deutschen Bundesministeriums für Wirtschaft und Klimaschutz vom 2. März 2022*[^4]*über die Berufsausbildung zum Binnenschiffer und zur Binnenschifferin et son annexe Ausbildungsrahmenplan für die Berufsausbildung zum Binnenschiffer und zur Binnenschifferin;*
-- b. le plan d’études cadre *Rahmenlehrplan der Kultusministerkonferenz vom 17. Dezember 2021*[^5]*für die Ausbildungsberufe Binnenschiffer und Binnenschifferin und Binnenschifffahrtskapitän und Binnenschifffahrtskapitänin.*
+- a. l’ordonnance *Verordnung des deutschen Bundesministeriums für Wirtschaft und Klimaschutz vom 2. März 2022*[^5]*über die Berufsausbildung zum Binnenschiffer und zur Binnenschifferin et son annexe Ausbildungsrahmenplan für die Berufsausbildung zum Binnenschiffer und zur Binnenschifferin;*
+- b. le plan d’études cadre *Rahmenlehrplan der Kultusministerkonferenz vom 17. Dezember 2021*[^6]*für die Ausbildungsberufe Binnenschiffer und Binnenschifferin und Binnenschifffahrtskapitän und Binnenschifffahrtskapitänin.*
 
 <sup>2</sup> Le début de la formation professionnelle initiale est coordonné avec le début de la formation dispensée par l’école professionnelle fréquentée.
 
@@ -87,7 +87,7 @@ La durée de la formation professionnelle initiale est régie par les documents 
 
 <sup>3</sup> Les aspects liés au développement durable spécifiques à la profession sont transmis dans tous les lieux de formation.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^7], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe 2 du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -97,7 +97,7 @@ La durée de la formation professionnelle initiale est régie par les documents 
 
 <sup>1</sup>
 
-Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance et contient:
+Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance et contient:
 
 - a. le profil de la profession;
 - b. la vue d’ensemble des compétences opérationnelles.
@@ -220,7 +220,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 17 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 21 avril 2011 sur la formation professionnelle initiale de matelote de la navigation intérieure / matelot de la navigation intérieure avec certificat fédéral de capacité (CFC)[^7] est abrogée.
+L’ordonnance du SEFRI du 21 avril 2011 sur la formation professionnelle initiale de matelote de la navigation intérieure / matelot de la navigation intérieure avec certificat fédéral de capacité (CFC)[^9] est abrogée.
 
 ###### Art. 18 Disposition transitoire
 
@@ -232,8 +232,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2022.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Bundesgesetzblatt Jahrgang 2022 Teil I Nr. 7; l’ordonnance peut être téléchargée gratuitement sur le site www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschiffer/Binnenschifferin - Schwerpunkte Frachtschifffahrt, Personenschifffahrt (IH).
-[^5]: Le plan d’études cadre peut être téléchargé gratuitement sur le site www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschiffer/Binnenschifferin - Schwerpunkte Frachtschifffahrt, Personenschifffahrt (IH).
-[^6]: Le plan de formation du 15 juillet 2022 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^7]: [RO 2011 1943; 2017 7331 ch. I 113 et II 113]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Bundesgesetzblatt Jahrgang 2022 Teil I Nr. 7; l’ordonnance peut être téléchargée gratuitement sur le site www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschiffer/Binnenschifferin - Schwerpunkte Frachtschifffahrt, Personenschifffahrt (IH).
+[^6]: Le plan d’études cadre peut être téléchargé gratuitement sur le site www.bibb.de > Die Themen > Berufe > Information zu Aus- und Fortbildungsberufen > Binnenschiffer/Binnenschifferin - Schwerpunkte Frachtschifffahrt, Personenschifffahrt (IH).
+[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^8]: Le plan de formation du 15 juillet 2022 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: [RO 2011 1943; 2017 7331 ch. I 113 et II 113]
