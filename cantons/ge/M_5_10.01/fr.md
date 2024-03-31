@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234567/fr"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er avril 2024
 
 Règlement d’application de la loi
 sur les forêts
@@ -175,13 +175,13 @@ Contenu des autorisations de défrichement
 a) le nom ou la raison sociale du requérant;
 b) les surfaces, définitives ou temporaires, touchées par le défrichement;
 c) le numéro des parcelles concernées;
-d) les préavis des divers services compétents, notamment celui du service de l'espace rural lorsque des
-compensations sont prévues en zone agricole ou sur des surfaces d'assolement;
+d) les préavis des divers services compétents, notamment celui de la direction de l'agriculture lorsque des
+compensations sont prévues en zone agricole ou sur des surfaces d'assolement; (3)
 e) l’emplacement, la surface et la nature des compensations prévues;
 f) les délais pour l’exécution du défrichement et des compensations;
 g) les autres éventuelles compensations en nature ou en argent.
 2 Les mesures en faveur de la protection de la nature et du paysage dans l'aire agricole ne peuvent être
-autorisées que sur préavis favorable du service de l'espace rural.
+autorisées que sur préavis favorable de la direction de l'agriculture. (3)
 3 Le département édicte des directives en matière de prélèvement de la compensation de la plus-value.
 Art. 15
 Garantie des mesures visant à protéger la nature et le paysage
@@ -335,10 +335,10 @@ cantonal.
 de foyers fixes.(2)
 3 En cas de situation favorable, l'office cantonal, avec l'accord de l'inspecteur, peut définir des secteurs où
 l'utilisation de barbecues sur pied est tolérée. Ces secteurs sont cartographiés et indiqués sur le terrain. (2)
-4 Dans tous les cas, l’initiateur du feu doit prendre toutes les précautions utiles pour en garder la maîtrise. (2)
-5 En cas de sécheresse, l'office cantonal peut interdire tous feux en forêt.(2)
+4 Dans tous les cas, l’initiateur du feu doit prendre toutes les précautions utiles pour en garder la maîtrise.(2)
+5 En cas de sécheresse, l'office cantonal peut interdire tous feux en forêt. (2)
 6 La mesure d'interdiction temporaire des feux en plein air au sens de l'article 10, lettre a, du règlement régissant
-le dispositif d’urgence en cas de pics de pollution atmosphérique, du 6 novembre 2019, est réservée.(2)
+le dispositif d’urgence en cas de pics de pollution atmosphérique, du 6 novembre 2019, est réservée. (2)
 Art. 27
 
 Substances dangereuses
@@ -632,17 +632,25 @@ Source SILGENEVE PUBLIC, 9
 
 rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 M 5 10.01 R d'application de la loi sur les
-18.09.2019
 forêts
-Modification :
+Modifications :
 1. n.t. : 26/4
-06.11.2019
-2. n. : 2/3, (d. : 26/2-4 >> 26/4-6) 26/2, 26/3; 05.07.2023
+2. n. : 2/3, (d. : 26/2-4 >> 26/4-6) 26/2, 26/3;
 n.t. : chap. III, 22
+3. n.t. : 14/1d, 14/2
+
+18.09.2019
 
 01.10.2019
 
+06.11.2019
+05.07.2023
+
 15.01.2020
 01.01.2024
+
+20.03.2024
+
+01.04.2024
 
 Source SILGENEVE PUBLIC, 10
