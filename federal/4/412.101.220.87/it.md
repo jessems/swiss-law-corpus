@@ -4,8 +4,8 @@ sr: "412.101.220.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/763"
 title: "Ordinanza della SEFRI del 3 novembre 2008 sulla formazione professionale di base Aiuto meccanica/Aiuto meccanico con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2008-763-20180101-it-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2008-763-20240401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Aiuto meccanica/Aiuto meccanico <br>con certificato federale di formazione pratica (CFP)
 
-Modifica del 3 novembre 2008 (Stato 1° gennaio 2018)
+Modifica del 3 novembre 2008 (Stato 1° aprile 2024)
 
 | 45906 | Aiuto meccanica CFP/Aiuto meccanico CFP Mechanikpraktikerin EBA/Mechanikpraktiker EBA Praticienne en mécanique AFP/Praticien en mécanique AFP |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:[^4]
+ordina:[^5]
 
 # Sezione 1: Oggetto e durata
 
@@ -30,7 +30,7 @@ ordina:[^4]
 
 <sup>1</sup> La denominazione professionale è aiuto meccanica CFP/aiuto meccanico CFP.
 
-<sup>2</sup> Gli aiuto meccanici CFP lavorano nell’ambito della costruzione di macchinari, della lavorazione del metallo e della costruzione di impianti e apparecchi. Eseguono semplici lavori di fabbricazione e sono in grado di utilizzare utensili, apparecchiature tecniche, mezzi di misurazione e strumenti di prova. Partecipano ai processi di lavoro, quali il montaggio e la manutenzione di macchinari e impianti. Lavorano nel rispetto dell’efficienza energetica e delle risorse[^5].
+<sup>2</sup> Gli aiuto meccanici CFP lavorano nell’ambito della costruzione di macchinari, della lavorazione del metallo e della costruzione di impianti e apparecchi. Eseguono semplici lavori di fabbricazione e sono in grado di utilizzare utensili, apparecchiature tecniche, mezzi di misurazione e strumenti di prova. Partecipano ai processi di lavoro, quali il montaggio e la manutenzione di macchinari e impianti. Lavorano nel rispetto dell’efficienza energetica e delle risorse[^6].
 
 Gli aiuto meccanici CFP svolgono gli incarichi a loro affidati in modo sistematico, efficiente e autonomo. Sono abituati a lavorare in gruppo. Rispettano i principi della sicurezza sul lavoro, della protezione della salute e dell’ambiente.
 
@@ -72,11 +72,11 @@ La formazione approfondita comprende le seguenti competenze operative:
 - s.6 gestire impianti di produzione;
 - s.7 assemblare pezzi e componenti per formare gruppi di costruzione e controllarne il funzionamento;
 - s.8 eseguire lavori di manutenzione;
-- s.9 montare e cablare gli strumenti e i componenti elettrici[^6];
+- s.9 montare e cablare gli strumenti e i componenti elettrici[^7];
 - [tab] s.10 fabbricare componenti elettronici;
-- [tab] s.11 lavorare pezzi di vetro o di materiali simili[^7];
-- [tab] s.12 lavorare pezzi di décolletage con procedure convenzionali[^8];
-- [tab] s.13 lavorare pezzi di décolletage con procedura CNC[^9].
+- [tab] s.11 lavorare pezzi di vetro o di materiali simili[^8];
+- [tab] s.12 lavorare pezzi di décolletage con procedure convenzionali[^9];
+- [tab] s.13 lavorare pezzi di décolletage con procedura CNC[^10].
 
 <sup>5</sup> Nella formazione approfondita ogni persona in formazione deve sviluppare almeno una competenza operativa.
 
@@ -88,7 +88,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 6[^10]
+###### Art. 6[^11]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -96,7 +96,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^12] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -118,7 +118,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 9 Piano di formazione[^11]
+###### Art. 9 Piano di formazione[^13]
 
 <sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
@@ -132,11 +132,11 @@ Il piano di formazione:
 - d. definisce l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
 - e. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^12]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^14]
 
 ###### Art. 10 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^15] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -151,7 +151,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 - e. attestato federale di capacità di una professione affine con le necessarie conoscenze nel campo dell’aiuto meccanico CFP e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - f. diploma di formazione professionale superiore di livello terziario in ambito pertinente e almeno due anni di esperienza professionale.
 
-###### Art. 12[^14] Numero massimo di persone in formazione in azienda
+###### Art. 12[^16] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -169,9 +169,9 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
-<sup>2–3</sup> …[^15]
+<sup>2–3</sup> …[^17]
 
-###### Art. 13a[^16] Rapporto di formazione
+###### Art. 13a[^18] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -214,7 +214,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
 - a. «lavoro pratico» sotto forma di lavoro pratico individuale (LPI) della durata di 16-40 ore. L’esame verte su una competenza operativa della formazione approfondita. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento, del materiale relativo ai corsi interaziendali e della letteratura specializzata;
-- b. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^17] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^19] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 ###### Art. 18 Superamento, calcolo e ponderazione delle note
 
@@ -229,7 +229,7 @@ La nota complessiva è data dalla media, arrotondata a un decimale, delle note d
 - c. nota relativa all’insegnamento professionale: 20 per cento;
 - d. nota dei corsi interaziendali: 20 per cento.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle note delle 4 pagelle semestrali relative all’insegnamento professionale[^18].
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle note delle 4 pagelle semestrali relative all’insegnamento professionale[^20].
 
 <sup>4</sup> La nota dei corsi interaziendali è data dalla media, arrotondata alla mezza nota o alla nota intera, di tutti i controlli delle competenze dei corsi interaziendali.
 
@@ -258,7 +258,7 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 
 <sup>1</sup> Chi ha superato la procedura di qualificazione, riceve il certificato federale di formazione pratica (CFP).
 
-<sup>2</sup> Il certificato federale di formazione pratica conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «aiuto meccanica CFP/aiuto meccanico CFP»[^19].
+<sup>2</sup> Il certificato federale di formazione pratica conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «aiuto meccanica CFP/aiuto meccanico CFP»[^21].
 
 <sup>3</sup>
 
@@ -269,7 +269,7 @@ Nel certificato delle note figurano:
 
 # Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per la formazione di base nell’industria metalmeccanica ed elettrica svizzera
 
-###### Art. 22[^20]
+###### Art. 22[^22]
 
 <sup>1</sup>
 
@@ -282,7 +282,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per la forma
 
 <sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996 sulle commissioni [^21]. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996 sulle commissioni [^23]. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -296,7 +296,7 @@ La Commissione svolge in particolare i seguenti compiti:
 
 # Sezione 11: Disposizioni finali
 
-###### Art. 22a[^22] Abrogazione di altri atti normativi
+###### Art. 22a[^24] Abrogazione di altri atti normativi
 
 Sono abrogati:
 
@@ -308,7 +308,7 @@ Sono abrogati:
 
 <sup>1</sup> I titolari di un attestato cantonale di formazione empirica rilasciato tra il 2003 e il 2010 nell’ambito dei progetti pilota «Maschinenbaupraktiker/in» o «aiuto meccanico» ricevono, su richiesta e a partire dal 2011, dall’ufficio cantonale preposto alla formazione professionale, il certificato federale di formazione pratica di «aiuto meccanico CFP».
 
-###### Art. 23a[^23] Disposizioni transitorie della modifica del 9 novembre 2015
+###### Art. 23a[^25] Disposizioni transitorie della modifica del 9 novembre 2015
 
 <sup>1</sup> La modifica del 9 novembre 2015 si applica alle persone che hanno iniziato la formazione di aiuto meccanico CFP dopo il 1° gennaio 2016.
 
@@ -320,29 +320,31 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 16–21) entrano in vigore il 1° gennaio 2011.
 
-<sup>3</sup> La modifica del 23 gennaio 2015 entra in vigore il 1° marzo 2015[^24].
+<sup>3</sup> La modifica del 23 gennaio 2015 entra in vigore il 1° marzo 2015[^26].
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: Nuovo testo giusta il n. I 59 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^6]: Inserito il 23 gen. 2015, in vigore dal 1° mar. 2015.
-[^7]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Nuovo testo giusta il n. I 59 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^7]: Inserito il 23 gen. 2015, in vigore dal 1° mar. 2015.
 [^8]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
 [^9]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^10]: Nuovo testo giusta il n. II 59 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^11]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^12]: Nuovo testo giusta il n. III 18 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^13]: RS 412.101.241
-[^14]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^15]: Abrogato il 9 nov. 2015, con effetto dal 1° gen. 2016.
-[^16]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^17]: RS 412.101.241
-[^18]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^19]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^10]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^11]: Nuovo testo giusta il n. II 59 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^13]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^14]: Nuovo testo giusta il n. III 18 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^15]: RS 412.101.241
+[^16]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^17]: Abrogato il 9 nov. 2015, con effetto dal 1° gen. 2016.
+[^18]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^19]: RS 412.101.241
 [^20]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^21]: RS 172.31
-[^22]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^23]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
-[^24]: Inserito il 23 gen. 2015, in vigore dal 1° mar. 2015.
+[^21]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^22]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^23]: RS 172.31
+[^24]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^25]: Inserito il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^26]: Inserito il 23 gen. 2015, in vigore dal 1° mar. 2015.
