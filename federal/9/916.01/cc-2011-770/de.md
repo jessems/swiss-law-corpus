@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240301-de-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. März 2024)
+vom 26. Oktober 2011 (Stand am 1. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -2759,6 +2759,7 @@ Anhang 3
 | 14.2 | Veredelungskartoffeln | 9250 |
 | 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2024: 1. Januar bis 30. Juni 2024 | 10 000 |
 | 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2024: 1. Februar bis 30. Juni 2024 | 25 000 |
+| 14.2.3 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2024: 1. April bis 31. Juli 2024 | 12 000 |
 | 14.3 | Speisekartoffeln | 6500 |
 | 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2024: 1. Februar bis 15. Juli 2024 | 20 000 |
 | 14.4 | Kartoffelprodukte, davon: | 4000 |
