@@ -4,8 +4,8 @@ sr: "412.101.220.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/763"
 title: "Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale de praticienne en mécanique/praticien en mécanique avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-763-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-763-20240401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de praticienne en mécanique/praticien en mécanique avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 3 novembre 2008 (État le 1<sup>er</sup> janvier 2018)
+du 3 novembre 2008 (État le 1<sup>er</sup> avril 2024)
 
 | 45906 | Praticienne en mécanique AFP/Praticien en mécanique AFP Mechanikpraktikerin EBA/Mechanikpraktiker EBA Aiuto meccanica CFP/Aiuto meccanico CFP |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:[^5]
+arrête:[^6]
 
 # Section 1 Objet et durée
 
@@ -30,7 +30,7 @@ arrête:[^5]
 
 <sup>1</sup> La dénomination officielle de la profession est praticienne en mécanique AFP/ praticien en mécanique AFP.
 
-<sup>2</sup> Les praticiens en mécanique AFP travaillent dans le domaine de la mécanique, de la métallurgie et de la construction d’installations et d’appareils industriels. Ils exécutent des travaux simples de production et savent utiliser les outils, les équipements techniques ainsi que les moyens de mesure et de contrôle. Ils participent à des processus de travail comme le montage, l’entretien et la maintenance de machines et d’installations. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^6].
+<sup>2</sup> Les praticiens en mécanique AFP travaillent dans le domaine de la mécanique, de la métallurgie et de la construction d’installations et d’appareils industriels. Ils exécutent des travaux simples de production et savent utiliser les outils, les équipements techniques ainsi que les moyens de mesure et de contrôle. Ils participent à des processus de travail comme le montage, l’entretien et la maintenance de machines et d’installations. Ils exécutent les travaux en veillant à une utilisation efficace de l’énergie et des ressources[^7].
 
 Les praticiens en mécanique AFP exécutent sous instructions les mandats qui leur ont été confiés de manière systématique, efficace et avec un maximum d’autonomie. Ils ont l’habitude de travailler en groupe. Ils respectent les principes de la sécurité au travail, de la protection de la santé et de la protection de l’environnement.
 
@@ -72,11 +72,11 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 - a.6 conduire des installations de production;
 - a.7 assembler des pièces et des éléments de construction à des sous-ensembles et tester leur fonctionnement;
 - a.8 exécuter des travaux d’entretien et de maintenance;
-- a.9 assembler et câbler des appareils et des éléments de construction électriques[^7];
+- a.9 assembler et câbler des appareils et des éléments de construction électriques[^8];
 - a.10 assembler des composants électroniques<sup>7</sup>;
-- a.11 façonner des pièces en verre ou dans des matériaux similaires[^8];
-- a.12 usiner des pièces de décolletage au moyen de procédés d’usinage conventionnels[^9];
-- a.13 usiner des pièces de décolletage au moyen de procédés d’usinage CNC[^10].
+- a.11 façonner des pièces en verre ou dans des matériaux similaires[^9];
+- a.12 usiner des pièces de décolletage au moyen de procédés d’usinage conventionnels[^10];
+- a.13 usiner des pièces de décolletage au moyen de procédés d’usinage CNC[^11].
 
 <sup>5</sup> Durant la formation approfondie, chaque personne en formation acquiert une compétence opérationnelle.
 
@@ -88,7 +88,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 6[^11]
+###### Art. 6[^12]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -96,7 +96,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^13], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
@@ -118,7 +118,7 @@ La formation approfondie comprend les compétences opérationnelles suivantes:
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 9 Plan de formation[^12]
+###### Art. 9 Plan de formation[^14]
 
 <sup>1</sup> Un plan de formation, édicté par les organisations compétentes du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
@@ -132,11 +132,11 @@ Le plan de formation:
 - d. présente la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
 - e. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^13]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^15]
 
 ###### Art. 10 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -151,7 +151,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 - e. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux praticiens en mécanique AFP et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
 - f. les personnes titulaires d’un titre correspondant du degré tertiaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
 
-###### Art. 12[^15] Nombre maximal de personnes en formation
+###### Art. 12[^17] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -169,15 +169,15 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
-<sup>2–3</sup> …[^16]
+<sup>2–3</sup> …[^18]
 
-###### Art. 13a[^17] Rapport de formation
+###### Art. 13a[^19] Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le rapport de formation suivant.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le rapport de formation suivant.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -214,7 +214,7 @@ Est admise à la procédure de qualification la personne qui a suivi la formatio
 L’examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
 - a. travail pratique d’une durée de 16 à 40 heures sous la forme d’un travail pratique individuel (TPI). L’examen comprend une compétence opérationnelle de la formation approfondie. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation, les documents relatifs aux cours interentreprises et la littérature spécialisée peuvent être utilisés comme aides;
-- b. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^18].
+- b. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^20].
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
 
@@ -229,7 +229,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - c. note d’expérience de l’enseignement des connaissances professionnelles: 20 %;
 - d. note d’expérience des cours interentreprises: 20 %.
 
-<sup>3</sup> La note d’expérience de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 4 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^19].
+<sup>3</sup> La note d’expérience de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 4 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels[^21].
 
 <sup>4</sup> La note d’expérience des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des contrôles de compétence des cours interentreprises.
 
@@ -258,7 +258,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>1</sup> La personne qui a réussi la procédure de qualification reçoit l’attestation fédérale de formation professionnelle (AFP).
 
-<sup>2</sup> L’AFP autorise ses titulaires à porter le titre légalement protégé de «praticienne en mécanique AFP»/«praticien en mécanique AFP»[^20].
+<sup>2</sup> L’AFP autorise ses titulaires à porter le titre légalement protégé de «praticienne en mécanique AFP»/«praticien en mécanique AFP»[^22].
 
 <sup>3</sup>
 
@@ -269,7 +269,7 @@ Le bulletin de notes mentionne:
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité des formations initiales dans l’industrie des machines, des équipements électriques et des métaux
 
-###### Art. 22[^21]
+###### Art. 22[^23]
 
 <sup>1</sup>
 
@@ -282,7 +282,7 @@ La Commission suisse pour le développement professionnel et la qualité des for
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^22]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^24]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -296,7 +296,7 @@ La commission est chargée des tâches suivantes:
 
 # Section 11 Dispositions finales
 
-###### Art. 22a[^23] Abrogation du droit en vigueur
+###### Art. 22a[^25] Abrogation du droit en vigueur
 
 L’approbation des documents suivants est révoquée:
 
@@ -308,7 +308,7 @@ L’approbation des documents suivants est révoquée:
 
 <sup>1</sup> Les titulaires d’un certificat sanctionnant une formation élémentaire cantonale délivré entre 2003 et 2010 dans le cadre du projet pilote «praticienne en mécanique/praticien en mécanique» ou «aide-constructrice de machines/aide-constructeur de machines» peuvent obtenir, à partir de 2011 et sur demande de leur part auprès de l’office cantonal de la formation professionnelle, une attestation fédérale de formation professionnelle de «praticienne en mécanique AFP/praticien en mécanique AFP».
 
-###### Art. 23a[^24] Dispositions transitoires concernant la modification <br>du 9 novembre 2015
+###### Art. 23a[^26] Dispositions transitoires concernant la modification <br>du 9 novembre 2015
 
 <sup>1</sup> La modification du 9 novembre 2015 s’applique à toutes les personnes qui ont commencé leur formation de praticien en mécanique AFP après le 1<sup>er</sup> janvier 2016.
 
@@ -320,30 +320,32 @@ L’approbation des documents suivants est révoquée:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
-<sup>3</sup> La modification du 23 janvier 2015 entre en vigueur le 1<sup>er</sup> mars 2015[^25].
+<sup>3</sup> La modification du 23 janvier 2015 entre en vigueur le 1<sup>er</sup> mars 2015[^27].
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 59 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016
-[^7]: Introduit le 23 janv. 2015, en vigueur depuis le 1er mars 2015.
-[^8]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 59 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016
+[^8]: Introduit le 23 janv. 2015, en vigueur depuis le 1er mars 2015.
 [^9]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
 [^10]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^11]: Nouvelle teneur selon le ch. II 59 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^12]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^13]: Nouvelle teneur selon le ch. III 18 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^14]: RS 412.101.241
-[^15]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^16]: Abrogé le 9 nov. 2015, avec effet au 1er janv. 2016.
-[^17]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^18]: RS 412.101.241
-[^19]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^20]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^11]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^12]: Nouvelle teneur selon le ch. II 59 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^14]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^15]: Nouvelle teneur selon le ch. III 18 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^16]: RS 412.101.241
+[^17]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^18]: Abrogé le 9 nov. 2015, avec effet au 1er janv. 2016.
+[^19]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^20]: RS 412.101.241
 [^21]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^22]: RS 172.31
-[^23]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^24]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
-[^25]: Introduit le 23 janv. 2015, en vigueur depuis le 1er mars 2015.
+[^22]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^23]: Version du 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^24]: RS 172.31
+[^25]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^26]: Introduit le 9 nov. 2015, en vigueur depuis le 1er janv. 2016.
+[^27]: Introduit le 23 janv. 2015, en vigueur depuis le 1er mars 2015.

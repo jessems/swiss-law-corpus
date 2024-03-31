@@ -4,8 +4,8 @@ sr: "412.101.220.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/763"
 title: "Verordnung des SBFI vom 3. November 2008 über die berufliche Grundbildung Mechanikpraktikerin/Mechanikpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2008-763-20180101-de-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2008-763-20240401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Mechanikpraktikerin/Mechanikpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 3. November 2008 (Stand am 1. Januar 2018)
+vom 3. November 2008 (Stand am 1. April 2024)
 
 | 45906 | Mechanikpraktikerin EBA/Mechanikpraktiker EBA Praticienne en mécanique AFP/Praticien en mécanique AFP Aiuto meccanica CFP/Aiuto meccanico CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:[^4]
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -30,7 +30,7 @@ verordnet:[^4]
 
 <sup>1</sup> Die Berufsbezeichnung ist Mechanikpraktikerin EBA oder Mechanikpraktiker EBA.
 
-<sup>2</sup> Mechanikpraktikerinnen EBA und Mechanikpraktiker EBA arbeiten im Maschinenbau, in der Metallbearbeitung und im Anlagen- und Apparatebau. Sie führen einfachere Arbeiten in der Fertigung aus und verstehen mit Handwerkzeugen, technischen Einrichtungen sowie Mess- und Prüfmitteln umzugehen. Sie wirken mit bei Arbeitsprozessen wie in der Montage, Instandhaltung oder Wartung von Maschinen und Anlagen. Sie führen die Arbeiten unter Berücksichtigung der Energie- und Ressourceneffizienz aus.[^5]
+<sup>2</sup> Mechanikpraktikerinnen EBA und Mechanikpraktiker EBA arbeiten im Maschinenbau, in der Metallbearbeitung und im Anlagen- und Apparatebau. Sie führen einfachere Arbeiten in der Fertigung aus und verstehen mit Handwerkzeugen, technischen Einrichtungen sowie Mess- und Prüfmitteln umzugehen. Sie wirken mit bei Arbeitsprozessen wie in der Montage, Instandhaltung oder Wartung von Maschinen und Anlagen. Sie führen die Arbeiten unter Berücksichtigung der Energie- und Ressourceneffizienz aus.[^6]
 
 Mechanikpraktikerinnen EBA und Mechanikpraktiker EBA realisieren ihre Aufträge unter Anleitung systematisch, effizient und weitgehend selbstständig. Sie sind es auch gewohnt im Team zu arbeiten. Sie beachten die Grundsätze der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes.
 
@@ -72,11 +72,11 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 - s.6 Produktionsanlagen führen;
 - s.7 Werkstücke und Bauelemente zu Baugruppen montieren und die Funktion prüfen;
 - s.8 Instandhaltungs- und Wartungsarbeiten ausführen;
-- s.9 Elektrische Geräte und Bauelemente montieren und verdrahten;[^6]
-- s.10 Elektronische Komponenten herstellen;[^7]
-- s.11 Werkstücke aus Glas oder ähnlichen Werkstoffen bearbeiten;[^8]
-- s.12 Décolltageteile mit konventionellen Fertigungsverfahren fertigen;[^9]
-- s.13 Décolltageteile mit CNC-Fertigungsverfahren fertigen.[^10]
+- s.9 Elektrische Geräte und Bauelemente montieren und verdrahten;[^7]
+- s.10 Elektronische Komponenten herstellen;[^8]
+- s.11 Werkstücke aus Glas oder ähnlichen Werkstoffen bearbeiten;[^9]
+- s.12 Décolltageteile mit konventionellen Fertigungsverfahren fertigen;[^10]
+- s.13 Décolltageteile mit CNC-Fertigungsverfahren fertigen.[^11]
 
 <sup>5</sup> In der Schwerpunktausbildung baut jede lernende Person eine Handlungskompetenz auf.
 
@@ -88,7 +88,7 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 6[^11]
+###### Art. 6[^12]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -96,7 +96,7 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^13] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -118,7 +118,7 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 
 # 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-###### Art. 9 Bildungsplan[^12]
+###### Art. 9 Bildungsplan[^14]
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von den verantwortlichen Organisationen der Arbeitswelt erlassen und vom SBFI genehmigt wird.
 
@@ -132,11 +132,11 @@ Der Bildungsplan hat folgenden Inhalt:
 - d. er beinhaltet die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
 - e. er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^13]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^15]
 
 ###### Art. 10 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^14] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^16] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -151,7 +151,7 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 - e. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Mechanikpraktikerin EBA/des Mechanikpraktikers EBA und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - f. einschlägiger Abschluss auf der Tertiärstufe und mindestens 2 Jahre berufliche Praxis im Lehrgebiet.
 
-###### Art. 12[^15] Höchstzahl der Lernenden
+###### Art. 12[^17] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, welche eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -169,9 +169,9 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
-<sup>2–3</sup> …[^16]
+<sup>2–3</sup> …[^18]
 
-###### Art. 13a[^17] Bildungsbericht
+###### Art. 13a[^19] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -214,7 +214,7 @@ Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erw
 In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
 - a. Praktische Arbeit im Umfang von 16–40 Stunden als individuelle praktische Arbeit (IPA). Die Prüfung umfasst eine Handlungskompetenz der Schwerpunktausbildung. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation, die Unterlagen der überbetrieblichen Kurse und die Fachliteratur dürfen als Hilfsmittel verwendet werden.
-- b. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^18] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^20] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
 
@@ -229,7 +229,7 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus den Noten der
 - c. Erfahrungsnote berufskundlicher Unterricht: 20 %;
 - d. Erfahrungsnote überbetriebliche Kurse: 20 %.
 
-<sup>3</sup> Die Erfahrungsnote berufskundlicher Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.[^19]
+<sup>3</sup> Die Erfahrungsnote berufskundlicher Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.[^21]
 
 <sup>4</sup> Die Erfahrungsnote überbetriebliche Kurse ist das auf eine ganze oder halbe Note gerundete Mittel der Kompetenznachweise der überbetrieblichen Kurse.
 
@@ -258,7 +258,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Berufsattest EBA.
 
-<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Mechanikpraktikerin EBA» oder «Mechanikpraktiker EBA» zu führen.[^20]
+<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Mechanikpraktikerin EBA» oder «Mechanikpraktiker EBA» zu führen.[^22]
 
 <sup>3</sup>
 
@@ -269,7 +269,7 @@ Im Notenausweis werden aufgeführt:
 
 # 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität für die Grundbildungen der Maschinen-, Elektro- und Metallindustrie
 
-###### Art. 22[^21]
+###### Art. 22[^23]
 
 <sup>1</sup>
 
@@ -282,7 +282,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für die Grun
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^22]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^24]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -296,7 +296,7 @@ Die Kommission hat insbesondere folgende Aufgaben:
 
 # 11. Abschnitt: Schlussbestimmungen
 
-###### Art. 22a[^23] Aufhebung bisherigen Rechts
+###### Art. 22a[^25] Aufhebung bisherigen Rechts
 
 Die Genehmigungen werden widerrufen für:
 
@@ -308,7 +308,7 @@ Die Genehmigungen werden widerrufen für:
 
 Die Inhaberinnen und Inhaber eines kantonalen Anlehrausweises, welcher zwischen 2003 und 2010 im Rahmen der Pilotprojekte «Maschinenbaupraktiker/in» oder «Mechanikpraktiker/in» abgegeben wird, erhalten vom kantonalen Amt für Berufsbildung ab 2011 auf Antrag das eidgenössische Berufsattest «Mechanikpraktikerin EBA/Mechanikpraktiker EBA».
 
-###### Art. 23a[^24] Übergangsbestimmungen zur Änderung vom 9. November 2015
+###### Art. 23a[^26] Übergangsbestimmungen zur Änderung vom 9. November 2015
 
 <sup>1</sup> Die Änderung vom 9. November 2015 gilt für alle Lernenden, die ihre Bildung als Mechanikpraktikerin EBA oder Mechanikpraktiker EBA nach dem 1. Januar 2016 begonnen haben.
 
@@ -320,30 +320,32 @@ Die Inhaberinnen und Inhaber eines kantonalen Anlehrausweises, welcher zwischen 
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–21) treten am 1. Januar 2011 in Kraft.
 
-<sup>3</sup> Die Änderung vom 23. Januar 2015 tritt am 1. März 2015 in Kraft.[^25]
+<sup>3</sup> Die Änderung vom 23. Januar 2015 tritt am 1. März 2015 in Kraft.[^27]
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 59 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^6]: Eingefügt am 23. Januar 2015, in Kraft ab 1. März 2015
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 59 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
 [^7]: Eingefügt am 23. Januar 2015, in Kraft ab 1. März 2015
-[^8]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^8]: Eingefügt am 23. Januar 2015, in Kraft ab 1. März 2015
 [^9]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
 [^10]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^11]: Fassung gemäss Ziff. II 59 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^12]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^13]: Fassung gemäss Ziff. III 18 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^14]: SR 412.101.241
-[^15]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^16]: Aufgehoben am 9. November 2015, mit Wirkung seit 1. Januar 2016
-[^17]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^18]: SR 412.101.241
-[^19]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^20]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^11]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^12]: Fassung gemäss Ziff. II 59 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^13]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^14]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^15]: Fassung gemäss Ziff. III 18 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^16]: SR 412.101.241
+[^17]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^18]: Aufgehoben am 9. November 2015, mit Wirkung seit 1. Januar 2016
+[^19]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^20]: SR 412.101.241
 [^21]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
-[^22]: SR 172.31
-[^23]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^24]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
-[^25]: Eingefügt am 23. Januar 2015, in Kraft ab 1. März 2015
+[^22]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^23]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^24]: SR 172.31
+[^25]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^26]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^27]: Eingefügt am 23. Januar 2015, in Kraft ab 1. März 2015
