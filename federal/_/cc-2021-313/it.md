@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/313"
 title: "Ordinanza della SEFRI del 18 maggio 2021 sulla formazione professionale di base Assistente del commercio al dettaglio con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2021-313-20220801-it-xml-6.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2021-313-20240401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Assistente del commercio al dettaglio <br>con certificato federale di formazione pratica (CFP)
 
-del 18 maggio 2021 (Stato 1° agosto 2022)
+del 18 maggio 2021 (Stato 1° aprile 2024)
 
 | 71800 | Assistente del commercio al dettaglio CFP Detailhandelsassistentin EBA/<br>Detailhandelsassistent EBA Assistante du commerce de détail AFP/<br>Assistant du commerce de détail AFP |
 |---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr), <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] <br>sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr), <br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] <br>sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -29,7 +29,7 @@ ordina:
 
 Gli assistenti del commercio al dettaglio di livello CFP svolgono in particolare le attività seguenti e si contraddistinguono per le conoscenze, capacità e attitudini sotto indicate:
 
-- a. consigliano, sostengono e servono i clienti nella lingua nazionale locale e in una lingua straniera (livello A2 secondo il Quadro comune europeo di riferimento per la conoscenza delle lingue QCER[^4]) attraverso i canali aziendali a loro disposizione;
+- a. consigliano, sostengono e servono i clienti nella lingua nazionale locale e in una lingua straniera (livello A2 secondo il Quadro comune europeo di riferimento per la conoscenza delle lingue QCER[^5]) attraverso i canali aziendali a loro disposizione;
 - b. svolgono colloqui di consulenza e vendita relativi all’assortimento di prodotti e servizi della loro azienda, nella lingua nazionale locale e in una lingua straniera (livello A2 secondo il QCER); rappresentano l’azienda verso l’esterno, sono consapevoli della loro responsabilità e sono in grado di lavorare sia in un team sia secondo istruzioni;
 - c. lavorano secondo istruzioni nei processi aziendali e di gestione della merce avvalendosi delle procedure digitali allo scopo di garantire la disponibilità dei prodotti destinati alla vendita.
 - d. lavorano rispettando la sicurezza sul lavoro e le direttive aziendali.
@@ -95,7 +95,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>3</sup> Tutti i luoghi di formazione trasmettono alle persone in formazione conoscenze in materia di sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^6] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -123,9 +123,9 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Fatti salvi i capoversi 4 e 5, per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Fatti salvi i capoversi 4 e 5, per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-<sup>4</sup> Nella scuola professionale una parte dei contenuti di cultura generale è trasmessa insieme all’insegnamento delle conoscenze professionali nei campi di competenze operative a-b-c-d; a tal fine si tiene conto del profilo professionale specifico degli assistenti del commercio al dettaglio di livello CFP e delle relative esigenze ed esperienze professionali. I contenuti si basano sul Programma quadro per l’insegnamento della cultura generale del 27 aprile 2006[^6] e sono specificati nel piano di formazione nonché nel Programma nazionale per l’insegnamento della cultura generale per gli assistenti del commercio al dettaglio CFP del 19 febbraio 2021[^7]. Il Programma nazionale per l’insegnamento della cultura generale specifica altresì i contenuti di cultura generale che non sono trasmessi dall’insegnamento delle conoscenze professionali e che sono oggetto di lezioni di cultura generale separate.
+<sup>4</sup> Nella scuola professionale una parte dei contenuti di cultura generale è trasmessa insieme all’insegnamento delle conoscenze professionali nei campi di competenze operative a-b-c-d; a tal fine si tiene conto del profilo professionale specifico degli assistenti del commercio al dettaglio di livello CFP e delle relative esigenze ed esperienze professionali. I contenuti si basano sul Programma quadro per l’insegnamento della cultura generale del 27 aprile 2006[^8] e sono specificati nel piano di formazione nonché nel Programma nazionale per l’insegnamento della cultura generale per gli assistenti del commercio al dettaglio CFP del 19 febbraio 2021[^9]. Il Programma nazionale per l’insegnamento della cultura generale specifica altresì i contenuti di cultura generale che non sono trasmessi dall’insegnamento delle conoscenze professionali e che sono oggetto di lezioni di cultura generale separate.
 
 <sup>5</sup> Del Programma nazionale per l’insegnamento della cultura generale per gli assistenti del commercio al dettaglio CFP è responsabile l’organizzazione del mondo del lavoro «Formazione nel commercio al dettaglio in Svizzera» (FCS), che emana il programma dopo la presa di posizione della Commissione svizzera per lo sviluppo professionale e la qualità della formazione nel commercio al dettaglio. Il programma sostituisce il programma d’istituto di cui all’articolo 5 dell’ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale per la formazione professionale di base.
 
@@ -151,7 +151,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 10
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^10] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -164,7 +164,8 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente;
 - c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione.
-- [tab] <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
+
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone <br>in formazione in azienda
 
@@ -253,7 +254,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
   - 3. il lavoro pratico si svolge nel ramo di formazione e d’esame indicato nel contratto di tirocinio e riportato nell’allegato,
-  - 4.[^9] per i rami di formazione e d’esame (RFE) riportati nell’allegato il campo di qualificazione comprende i campi di competenze operative sottoelencati con le ponderazioni seguenti:
+  - 4.[^11] per i rami di formazione e d’esame (RFE) riportati nell’allegato il campo di qualificazione comprende i campi di competenze operative sottoelen
 
 | Voce | Campi di competenze operative | Ponderazione |  |
 |---|---|---|---|
@@ -408,7 +409,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 27 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 dicembre 2004<sup>[^10]</sup> sulla formazione professionale di base Assistente del commercio al dettaglio con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI dell’8 dicembre 2004<sup>[^12]</sup> sulla formazione professionale di base Assistente del commercio al dettaglio con certificato federale di formazione pratica (CFP) è abrogata.
 
 ###### Art. 28 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -455,11 +456,13 @@ Allegato
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: www.coe.int/fr/web/common-european-framework-reference-languages
-[^5]: RS 412.101.241
-[^6]: Il programma quadro del 27 apr. 2006 per l’insegnamento della cultura generale è disponibile sul sito SEFRI: www.sefri.admin.ch >Formazione >Formazione professionale di base > Insegnamento della cultura generale
-[^7]: All. 1 al piano di formazione (art. 10 cpv. 3).
-[^8]: Il piano del 18 mag. 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 17 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 383).
-[^10]: [RU 2005 719; 2010 1451; 2011 4453; 2017 4821]
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: www.coe.int/fr/web/common-european-framework-reference-languages
+[^6]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^7]: RS 412.101.241
+[^8]: Il programma quadro del 27 apr. 2006 per l’insegnamento della cultura generale è disponibile sul sito SEFRI: www.sefri.admin.ch >Formazione >Formazione professionale di base > Insegnamento della cultura generale
+[^9]: All. 1 al piano di formazione (art. 10 cpv. 3).
+[^10]: Il piano del 18 mag. 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 17 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 383).
+[^12]: [RU 2005 719; 2010 1451; 2011 4453; 2017 4821]
