@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2022-12-29"
-source: "https://www.lexfind.ch/tolv/235928/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/240175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt
 510.110
 1)
 
-Vom 3. Juni 1997 (Stand 29. Dezember 2022)
+Vom 3. Juni 1997 (Stand 1. April 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 63 Abs. 4, 67 Abs. 2, 71 Abs. 4 und 72 Abs. 1 des Gesetzes betreffend die
 Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996 2),
@@ -26,20 +26,19 @@ beschliesst:
 I. Organisation und Dienstrecht
 § 1
 
-Einvernahmebefugnisse ziviler Mitarbeitender der Kantonspolizei 3)
+Einvernahmebefugnisse ziviler Mitarbeitender der Kantonspolizei *
 
 Zivile Mitarbeitende der Kantonspolizei sind in strafprozessrechtlichen Ermittlungsverfahren befugt,
-beschuldigte Personen und Auskunftspersonen einzuvernehmen. Art. 206 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 ist anwendbar. 4)
+beschuldigte Personen und Auskunftspersonen einzuvernehmen. Art. 206 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 ist anwendbar. *
 2
-Die mit der Rheinpolizei sowie der Jagd- und Tierpolizei betrauten Personen sind befugt, die nötigen
-Anordnungen zu treffen und entsprechende Kontrollen durchzuführen.
+Die mit der Rheinpolizei sowie der Tierpolizei betrauten Personen sind befugt, die nötigen Anordnungen zu treffen und entsprechende Kontrollen durchzuführen. *
 1
 
-§ 1a 5)
+§ 1a *
 
 …
 
-§ 1b 6)
+§ 1b *
 
 Aufgaben der Sicherheitsassistentinnen und Sicherheitsassistenten mit Fachrichtung
 Verkehr
@@ -61,7 +60,7 @@ Sie verfügen über die für die Aufgabenerfüllung notwendigen polizeilichen Ko
 2
 3
 
-§ 1c 7)
+§ 1c *
 
 Aufgaben der bewaffneten Sicherheitsassistentinnen und Sicherheitsassistenten
 
@@ -72,40 +71,30 @@ festgenommenen und inhaftierten Personen folgende Aufgaben selbstständig: Betre
 Sie erfüllen folgende Aufgaben gemäss erteiltem Auftrag:
 1.
 Eingangskontrollen und Durchsetzung sitzungspolizeilicher Massnahmen bei Verhandlungen vor Gerichten, Strafverfolgungsbehörden und anderen amtlichen Stellen;
+2.
+Mitwirkung bei polizeilichen Einsätzen, insbesondere bei Durchsuchungen, Räumungen,
+Evakuationen sowie anderen polizeilichen Massnahmen und Amtshandlungen;
+3.
+Objektschutz;
 1
 
 1)
 
 2)
-3)
-4)
-5)
-6)
-7)
 
 Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der
 Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 51 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende V an
 die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 18 Abs. 1 Ziff. 3 Lemma 1 und 4 sowie Abs. 3).
 SG 510.100.
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
 
 1
 
 Polizeiverordnung
 
-2.
-3.
 4.
 
 510.110
 
-Mitwirkung bei polizeilichen Einsätzen, insbesondere bei Durchsuchungen, Räumungen,
-Evakuationen sowie anderen polizeilichen Massnahmen und Amtshandlungen;
-Objektschutz;
 Personen- und Fahrzeugkontrollen zum Schutz gefährdeter Einrichtungen.
 
 Sie verfügen über die dem erteilten Auftrag entsprechenden polizeilichen Kompetenzen. Der Schusswaffengebrauch ist ihnen nur im Falle von Notwehr oder Notwehrhilfe (Art. 15 Schweizerisches Strafgesetzbuch [StGB] vom 21. Dezember) und Notstand (Art. 17 StBG) gestattet.
@@ -119,10 +108,10 @@ Aufnahmebedingungen
 Lebensgewohnheiten, Sitten und Gebräuchen sowie mit Sprache und Recht vertraut ist und eine innere
 Verbundenheit mit der gesellschaftlichen und kulturellen Eigenart unseres Kantons beweist.
 2
-… 8)
+…*
 1
 
-§ 2a 9)
+§ 2a *
 
 Körperliche Leistungsfähigkeit
 
@@ -139,11 +128,11 @@ Die Rahmenbedingungen werden in einer Dienstvorschrift festgelegt.
 
 Wohnsitzpflicht
 
-… 10)
-… 11)
+…*
+…*
 3
 Pikettdienstleistende müssen die Einsatzzentrale innert 30 Minuten, Kommandopikettdienstleistende
-innert 60 Minuten erreichen können. 12)
+innert 60 Minuten erreichen können. *
 1
 2
 
@@ -163,11 +152,11 @@ wenn eine erhebliche Störung der öffentlichen Sicherheit und Ordnung unmittelb
 zur Beseitigung einer erheblichen Störung der öffentlichen Sicherheit und Ordnung, falls
 im Dienst befindliche Beamtinnen und Beamte nicht innert nützlicher Frist verfügbar
 sind;
-5. 13)
+5. *
 zur Unterstützung im Dienst befindlicher Polizistinnen oder Polizisten, welche Hilfe benötigen.
 1
 
-§ 5 14)
+§ 5*
 
 …
 
@@ -175,52 +164,34 @@ zur Unterstützung im Dienst befindlicher Polizistinnen oder Polizisten, welche 
 
 Probezeit und Lohnzahlung bei Entlassung oder Austritt aus der Grundausbildung
 
-1
-
 Als Probezeit gilt die ganze Dauer der Grundausbildung (24 Monate).
-
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-
-Aufgehoben am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
-Eingefügt am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Fassung vom 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
-Aufgehoben am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
+Im Falle der Entlassung wird der Lohn bis zum Ende des folgenden Monats ausbezahlt; bei einem
+Austritt endet die Lohnzahlung mit dem Tag des Austritts.
+1
+2
 
 2
 
 Polizeiverordnung
 
-510.110
-
-Im Falle der Entlassung wird der Lohn bis zum Ende des folgenden Monats ausbezahlt; bei einem
-Austritt endet die Lohnzahlung mit dem Tag des Austritts.
-2
-
 § 7
+
+510.110
 
 Erstattung der Ausbildungskosten
 
 Wird das Arbeitsverhältnis innerhalb der Verpflichtungsdauer von vier Jahren nach Abschluss der
-Grundausbildung durch Mitarbeitende der Kantonspolizei gekündigt, beträgt die Rückerstattungssumme für Polizistinnen und Polizisten 100'000 Franken und für Sicherheitsassistentinnen und Sicherheitsassistenten sowie bewaffnete Sicherheitsassistentinnen und Sicherheitsassistenten 20'000 Franken. Die Höhe der Rückerstattung richtet sich nach der geleisteten Dienstzeit und reduziert sich monatlich pro rata temporis. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. 15)
+Grundausbildung durch Mitarbeitende der Kantonspolizei gekündigt, beträgt die Rückerstattungssumme für Polizistinnen und Polizisten 100'000 Franken und für Sicherheitsassistentinnen und Sicherheitsassistenten sowie bewaffnete Sicherheitsassistentinnen und Sicherheitsassistenten 20'000 Franken. Die Höhe der Rückerstattung richtet sich nach der geleisteten Dienstzeit und reduziert sich monatlich pro rata temporis. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. *
 2
 Bei einem Abbruch der Polizeiausbildung vor Abschluss der Grundausbildung ohne triftigen Grund
 sind die bis dahin entstandenen Ausbildungskosten, begrenzt auf den Maximalbetrag von 100'000
-Franken, zurückzubezahlen. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. 16)
+Franken, zurückzubezahlen. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. *
 3
 Bei einem Abbruch der Ausbildung zur Sicherheitsassistentin und zum Sicherheitsassistenten mit
-Fachrichtung Verkehr sowie zur bewaffneten Sicherheitsassistentin bzw. zum bewaffneten Sicherheitsassistenten vor Abschluss der Grundausbildung ohne triftigen Grund sind die bis dahin entstandenen Ausbildungskosten, begrenzt auf den Maximalbetrag von 20'000 Franken, zurückzubezahlen. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. 17)
+Fachrichtung Verkehr sowie zur bewaffneten Sicherheitsassistentin bzw. zum bewaffneten Sicherheitsassistenten vor Abschluss der Grundausbildung ohne triftigen Grund sind die bis dahin entstandenen Ausbildungskosten, begrenzt auf den Maximalbetrag von 20'000 Franken, zurückzubezahlen. Vorbehalten bleiben allfällige interkantonale Vereinbarungen. *
 1
 
-§ 8 18)
+§ 8*
 
 …
 
@@ -255,7 +226,7 @@ nachdem der Rechtsgrund für eine Auslieferungshaft, Landesverweisung oder Einre
 nachdem der Grund für die erkennungsdienstliche Behandlung entfallen ist und diese auf
 einer anderen Rechtsgrundlage beruhte.
 
-§ 10a 19)
+§ 10a *
 
 Vorgaben für Beratungsstellen nach § 37d PolG
 
@@ -264,33 +235,20 @@ Kalenderwoche Kontakt auf.
 2
 Sie erarbeiten gemeinsam mit dem Fachdepartement Datenschutzrichtlinien und lassen diese vom
 kantonalen Datenschutzbeauftragten prüfen.
+3
+Sie vernichten die im Rahmen von § 37d Abs. 2 und 3 PolG erhaltenen Informationen spätestens
+nach Ablauf von zwei Jahren seit dem letzten Datenzuwachs.
+4
+Sie liefern anonymisierte Daten zur statistischen Auswertung an das Justiz- und Sicherheitsdeparte ment.
 1
-
-15)
-16)
-17)
-18)
-19)
-
-Fassung vom 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
-Eingefügt am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
-Eingefügt am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
-Aufgehoben am 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
-Eingefügt am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 11.01.2020)
 
 3
 
 Polizeiverordnung
 
+§ 10b *
+
 510.110
-
-Sie vernichten die im Rahmen von § 37d Abs. 2 und 3 PolG erhaltenen Informationen spätestens
-nach Ablauf von zwei Jahren seit dem letzten Datenzuwachs.
-4
-Sie liefern anonymisierte Daten zur statistischen Auswertung an das Justiz- und Sicherheitsdeparte ment.
-3
-
-§ 10b 20)
 
 Datenbekanntgabe zum Schutz privater Rechte
 
@@ -322,7 +280,7 @@ Kann die berechtigte Person nicht erreicht werden, wird die Abholungsaufforderun
 der Verwertungsfolge im Kantonsblatt publiziert.
 1
 
-§ 13a 21)
+§ 13a *
 
 Kaution
 
@@ -358,24 +316,12 @@ Um Verwechslungen zu verhindern, ist es Bewilligungsinhaberinnen und -inhabern i
 ähnlich sehen.
 1
 
-20)
-21)
-
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-§ 13a eingefügt durch RRB vom 16. 12. 1997 (wirksam seit 1. 1. 1998).
-
-4
-
-Polizeiverordnung
-
 § 17
 1
 
-510.110
-
 Private Alarmanlagen
 
-Die Berechtigung für eine Aufschaltung ins Alarmsystem der Kantonspolizei setzt voraus, dass: 22)
+Die Berechtigung für eine Aufschaltung ins Alarmsystem der Kantonspolizei setzt voraus, dass: *
 1.
 das Schutzobjekt höchste Werte materieller oder ideeller Art vereinigt;
 2.
@@ -383,29 +329,37 @@ die Kantonspolizei über ausreichende personelle Einsatzmöglichkeiten verfügt;
 3.
 die Empfangsanlage genügende Kapazität aufweist; Objekte mit hohem Gefährdungsgrad
 haben Priorität;
-4. 23)
+4. *
 ein Alarmeinsatzdispositiv erarbeitet wird, das den polizeitaktischen Gegebenheiten
 Rechnung trägt;
-5. 24)
-...
+4
+
+Polizeiverordnung
+
+5. *
 6.
-die Alarme still erfolgen; Ausnahmen können bewilligt werden:
 a)
-wenn die Alarmierung zur Kantonspolizei gestört ist, 25)
 b)
-für abgelegene Objekte mit langer Anfahrtszeit,
 c)
+7. *
+
+8.
+a)
+b)
+c)
+
+510.110
+
+...
+die Alarme still erfolgen; Ausnahmen können bewilligt werden:
+wenn die Alarmierung zur Kantonspolizei gestört ist, 3)
+für abgelegene Objekte mit langer Anfahrtszeit,
 für speziell gefährdete Objekte, um die Aufmerksamkeit von Passanten zu erhöhen;
-7. 26)
 der Zutritt grundsätzlich durch eine Kontaktperson, welche mit den örtlichen Gegebenheiten und spezifischen Eigenheiten vertraut ist, innerhalb von 15 Minuten gewährleistet
 werden kann.
-8.
 zwischen den verschiedenen Alarmursachen:
-a)
 Einbruch,
-b)
 Überfall,
-c)
 technische Störung an der Übertragungsleitung
 
 unterschieden werden kann.
@@ -415,8 +369,8 @@ Bewilligung entzogen oder der Gebührenansatz progressiv ausgestaltet werden.
 3
 Die Gebühren sind in § 18 (Gebühren) aufgeführt.
 
-IIIbis. Unterstützung 27)
-§ 17a 28)
+IIIbis. Unterstützung *
+§ 17a *
 
 Unterstützung Polizeivereine
 
@@ -428,149 +382,83 @@ Die Leitung der Kantonspolizei regelt die Einzelheiten in einer Dienstvorschrift
 1
 
 IV. Kostenersatz
-§ 17b 29)
+§ 17b *
 1
+
+3)
 
 Tarif für Polizeieinsätze
 
-Der Tarif für polizeiliche Einsätze wird wie folgt festgelegt: 30)
-1. 31)
+Der Tarif für polizeiliche Einsätze wird wie folgt festgelegt: *
+1. *
 Die Grundgebühr für den Einsatz einer Mitarbeiterin oder eines Mitarbeiters der Kantonspolizei Basel-Stadt beträgt mindestens Fr. 145 pro Stunde. Für angebrochene Stunden
 wird bis 30 Minuten die Hälfte davon erhoben, darüber hinaus die volle Gebühr.
-
-22)
-23)
-24)
-25)
-26)
-27)
-28)
-29)
-30)
-31)
-
-§ 17 Abs. 1 Einleitungssatz in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-§ 17 Abs. 1 Ziff. 4 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-§ 17 Abs. 1 Ziff. 5 aufgehoben durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-§ 17 Abs. 1 Ziff. 7 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-Titel IIIbis eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-§ 17a eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-§ 17b eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-
-5
-
-Polizeiverordnung
-
-2. 32)
-
-3.
-4.
-5. 33)
-
-§ 18
-
-510.110
-
+2. *
 Die Gebühr ist unabhängig vom Dienstgrad und beinhaltet Inkonvenienzentschädigungen,
 die Kosten für persönliche Ausrüstung, Verpflegung und allgemeines Verbrauchsmaterial
 sowie die Kosten für kantonseigene Motorräder, Personenwagen und Kleinbusse. Kosten
 für Spezialfahrzeuge und einsatzspezifisches Material sowie Drittkosten sind hingegen
 nicht darin enthalten und werden separat in Rechnung gestellt.
+3.
 Der Stundensatz wird periodisch überprüft und dem Schweizerischen Landesindex der
 Konsumentenpreise angepasst (Stand 1. 1. 2011).
+4.
 Dieser Tarif wie auch die indexierte Anpassung gelten ebenso für allfällig pauschalierte
 Beträge in § 18.
+5. *
 Die Gebühren der Kantonspolizei sind mehrwertsteuerpflichtig. Die Mehrwertsteuer wird
 bei der Rechnungsstellung entsprechend zu den Ansätzen nach Abs. 1 und §§ 18 ff addiert.
-Grundsätze der Gebühren und des Kostenersatzes 34)
+
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+
+5
+
+Polizeiverordnung
+
+§ 18
+
+510.110
+
+Grundsätze der Gebühren und des Kostenersatzes *
 
 Die Kantonspolizei erhebt Gebühren für Bewilligungen und verlangt Kostenersatz für sicherheits-,
 verkehrs- und kriminalpolizeiliche Massnahmen und Einsätze, welche über die Sicherstellung der polizeilichen Grundversorgung hinausgehen. Sofern diese Verordnung keine abweichenden Regelungen
-aufstellt, werden Massnahmen und Einsätze nach effektivem Aufwand in Rechnung gestellt. 35)
-1. 36)
+aufstellt, werden Massnahmen und Einsätze nach effektivem Aufwand in Rechnung gestellt. *
+1. *
 …
-37)
-2.
+2. *
 …
-3. 38)
+3. *
 …
-39)
-4.
+4. *
 …
-5. 40)
+5. *
 …
-41)
-6.
+6. *
 …
-7. 42)
+7. *
 …
-43)
-8.
+8. *
 …
 1
 
 Kosten und Leistungen der Kantonspolizei, die vorwiegend im Interesse einer Drittperson von der
 Kantonspolizei vorfinanziert wurden, wie Leichentransporte oder Türöffnungen, werden nach den Bestimmungen zur Geschäftsführung ohne Auftrag (Art. 419 ff Obligationenrecht vom 30. März 1911) in
 Rechnung gestellt. Kosten staatlicher Dienstleistungserbringer werden von der Kantonspolizei nicht
-vorfinanziert. 44)
+vorfinanziert. *
 3
-… 45)
+…*
 3bis
-Verursachte Kosten wie Materialschäden oder Reinigungskosten an polizeilicher Infrastruktur werden der verursachenden Person zusätzlich zu einem allfälligen Kostenersatz nach § 18 Abs. 1 in Rech nung gestellt. 46)
+Verursachte Kosten wie Materialschäden oder Reinigungskosten an polizeilicher Infrastruktur werden der verursachenden Person zusätzlich zu einem allfälligen Kostenersatz nach § 18 Abs. 1 in Rech nung gestellt. *
 4
 Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14b der Verordnung zum
-Gesetz über die Verwaltungsgebühren vom 20. Juni 1972. 47)
+Gesetz über die Verwaltungsgebühren vom 20. Juni 1972. *
 5
 Für verkehrspolizeiliche Leistungen gelten die in der Verordnung über den Strassenverkehr
-(Strassenverkehrsverordnung, StVO) vom 17. Mai 2011 aufgeführten Gebühren. 48)
+(Strassenverkehrsverordnung, StVO) vom 17. Mai 2011 aufgeführten Gebühren. *
 2
 
-32)
-33)
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-43)
-44)
-45)
-46)
-47)
-48)
-
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Fassung vom 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Aufgehoben am 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-
-6
-
-Polizeiverordnung
-
-§ 18a 49)
-
-510.110
+§ 18a *
 
 Verursachen eines Polizeieinsatzes
 
@@ -595,19 +483,27 @@ Personen mit Polizeigewahrsam: Fr. 650;
 Personen, die für medizinische Abklärungen des Rauschzustandes (z.B. durch Sanität,
 Ärztinnen und Ärzte oder Spitäler) polizeilich begleitet werden müssen und anschliessend
 in Polizeigewahrsam genommen werden: Fr. 870;
-3.
-Personen, die für medizinische Abklärungen des Rauschzustandes (z.B. durch Sanität,
-Ärztinnen und Ärzte oder Spitäler) polizeilich begleitet werden müssen ohne anschliessenden Polizeigewahrsam: nach effektivem Aufwand;
-4.
-Unmündige Personen mit Rauschsymptomen, bei welchen die Obhutsberechtigten ihrer
-fürsorglichen Pflicht nicht nachkommen: Fr. 510;
-5.
-Allfällig anfallende Drittkosten, wie medizinische Leistungen, werden separat durch den
-Leistungserbringer in Rechnung gestellt.
 1
 
-§ 18b 50)
+6
 
+Polizeiverordnung
+
+3.
+
+4.
+5.
+
+§ 18b *
+
+510.110
+
+Personen, die für medizinische Abklärungen des Rauschzustandes (z.B. durch Sanität,
+Ärztinnen und Ärzte oder Spitäler) polizeilich begleitet werden müssen ohne anschliessenden Polizeigewahrsam: nach effektivem Aufwand;
+Unmündige Personen mit Rauschsymptomen, bei welchen die Obhutsberechtigten ihrer
+fürsorglichen Pflicht nicht nachkommen: Fr. 510;
+Allfällig anfallende Drittkosten, wie medizinische Leistungen, werden separat durch den
+Leistungserbringer in Rechnung gestellt.
 Alarmwesen
 
 Die Kantonspolizei erhebt für private Sicherungseinrichtungen zur direkten Alarmierung der
@@ -624,13 +520,13 @@ diese Stammdatenpflege überdurchschnittlich beansprucht, so kann die Kantonspol
 Aufwand in Rechnung stellen.
 3
 Für private Sicherheitseinrichtungen, die nicht direkt bei der Kantonspolizei angeschlossen sind, wird
-im Falle eines Fehlalarms für das Erstellen des Einsatzdispositivs eine Gebühr von Fr. 300 erhoben. 51)
+im Falle eines Fehlalarms für das Erstellen des Einsatzdispositivs eine Gebühr von Fr. 300 erhoben. *
 4
 Im Falle eines Fehlalarms wird zusätzlich zu allfälligen Gebühren nach Abs. 1 und 3 eine Gebühr
 nach § 18a Abs. 1 erhoben.
 2
 
-§ 18c 52)
+§ 18c *
 1
 
 Bewilligungen
@@ -639,33 +535,16 @@ Für polizeiliche Bewilligungen werden folgende Gebühren erhoben:
 1.
 Abschuss-, Schiess-, Spreng- und Feuerwerksbewilligungen nach § 66a PolG: je nach
 Aufwand Fr. 30 bis 435;
-
-49)
-50)
-51)
-52)
-
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Fassung vom 20. Dezember 2022, in Kraft seit 29. Dezember 2022 (KB 24.12.2022)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-
-7
-
-Polizeiverordnung
-
 2.
-3.
-
-§ 18d 53)
-
-510.110
-
 Bewilligungen für Dienstleistungen im Sicherheitsbereich (§ 62 Abs. 5 PolG): je nach
 Aufwand Fr. 360 bis 580;
+3.
 Abklärung der Handlungsfähigkeit und des Leumunds für Gesuchstellende einer Bewilligung für Dienstleistungen im Sicherheitsbereich (§ 63 Abs. 1 PolG): Rechnungsstellung
 analog Art. 30 der Verordnung über das Strafregister (VOSTRA-Verordnung) vom
 29. September 2006.
+
+§ 18d *
+
 Polizeieinsätze anlässlich von Veranstaltungen
 
 Ausserordentliche Polizeieinsätze an Veranstaltungen sind grundsätzlich kostenpflichtig und werden
@@ -686,7 +565,13 @@ werden.
 Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen gemäss Abs. 1 bis 4 abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid steht der Departementsvorsteherin oder dem Departementsvorsteher zu, sofern nur geringe Kosten anfallen.
 1
 
-§ 18e 54)
+7
+
+Polizeiverordnung
+
+§ 18e *
+
+510.110
 
 Betreibungswesen
 
@@ -714,18 +599,1402 @@ Verordnung betreffend die Privatdetektive vom 9. Januar 1962.
 § 20
 1
 
+4)
+
 Aufhebung bisherigen Rechts
 
 Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997 wirksam. 55)
+Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997 wirksam. 4)
 
-53)
-54)
-55)
-
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Juli 2022 (KB 01.07.2020)
 § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
 
 8
+
+510.110
+
+Polizeiverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.06.1997
+
+01.07.1997
+
+Erlass
+
+Erstfassung
+
+KB 11.06.1997
+
+16.12.1997
+
+01.01.1998
+
+§ 13a
+
+eingefügt
+
+-
+
+03.08.1999
+
+08.08.1999
+
+§ 18
+
+Titel geändert
+
+-
+
+22.11.2005
+
+04.12.2005
+
+§ 18 Abs. 1, lit. 8.
+
+geändert
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 18 Abs. 1, lit. 2.
+
+geändert
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 17 Abs. 1
+
+geändert
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 17 Abs. 1, lit. 4.
+
+geändert
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 17 Abs. 1, lit. 5.
+
+aufgehoben
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 17 Abs. 1, lit. 7.
+
+geändert
+
+-
+
+17.05.2011
+
+22.05.2011
+
+Titel IIIbis.
+
+eingefügt
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 17a
+
+eingefügt
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 17b
+
+eingefügt
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 18 Abs. 1, lit. 3.
+
+geändert
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 18 Abs. 1, lit. 4.
+
+geändert
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 18 Abs. 1, lit. 5.
+
+geändert
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 18 Abs. 1, lit. 6.
+
+geändert
+
+-
+
+17.05.2011
+
+22.05.2011
+
+§ 18 Abs. 1, lit. 7.
+
+geändert
+
+-
+
+22.08.2017
+
+01.01.2018
+
+§ 7 Abs. 1
+
+geändert
+
+KB 26.08.2017
+
+29.08.2017
+
+01.07.2018
+
+§ 18 Abs. 1, lit. 7., ba)
+
+geändert
+
+KB 02.09.2017
+
+29.08.2017
+
+01.07.2018
+
+§ 18 Abs. 1, lit. 7., bb)
+
+geändert
+
+KB 02.09.2017
+
+29.08.2017
+
+01.07.2018
+
+§ 18 Abs. 1, lit. 7., bc)
+
+geändert
+
+KB 02.09.2017
+
+29.08.2017
+
+01.07.2018
+
+§ 18 Abs. 1, lit. 7., c)
+
+eingefügt
+
+KB 02.09.2017
+
+29.08.2017
+
+01.07.2018
+
+§ 18 Abs. 3
+
+aufgehoben
+
+KB 02.09.2017
+
+17.12.2019
+
+01.01.2020
+
+§ 1a
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 10a
+
+eingefügt
+
+KB 11.01.2020
+
+16.06.2020
+
+01.07.2020
+
+§1
+
+Titel geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2020
+
+§ 1 Abs. 1
+
+geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2020
+
+§ 1b
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2020
+
+§ 1c
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2020
+
+§ 3 Abs. 1
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2020
+
+§ 3 Abs. 2
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2020
+
+§ 3 Abs. 3
+
+geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2020
+
+§ 10b
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 17b Abs. 1
+
+geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 17b Abs. 1, lit. 1.
+
+geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 17b Abs. 1, lit. 2.
+
+geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 17b Abs. 1, lit. 5.
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18
+
+Titel geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1
+
+geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1, lit. 1.
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1, lit. 2.
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1, lit. 3.
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1, lit. 4.
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1, lit. 5.
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1, lit. 6.
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1, lit. 7.
+
+aufgehoben
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 1, lit. 8.
+
+aufgehoben
+
+KB 01.07.2020
+
+9
+
+510.110
+
+Polizeiverordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 2
+
+geändert
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 3bis
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 4
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18 Abs. 5
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18a
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18b
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18c
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18d
+
+eingefügt
+
+KB 01.07.2020
+
+16.06.2020
+
+01.07.2022
+
+§ 18e
+
+eingefügt
+
+KB 01.07.2020
+
+20.12.2022
+
+29.12.2022
+
+§ 2 Abs. 2
+
+aufgehoben
+
+KB 24.12.2022
+
+20.12.2022
+
+29.12.2022
+
+§ 2a
+
+eingefügt
+
+KB 24.12.2022
+
+20.12.2022
+
+29.12.2022
+
+§ 4 Abs. 1, lit. 5.
+
+geändert
+
+KB 24.12.2022
+
+20.12.2022
+
+29.12.2022
+
+§5
+
+aufgehoben
+
+KB 24.12.2022
+
+20.12.2022
+
+29.12.2022
+
+§ 7 Abs. 1
+
+geändert
+
+KB 24.12.2022
+
+20.12.2022
+
+29.12.2022
+
+§ 7 Abs. 2
+
+eingefügt
+
+KB 24.12.2022
+
+20.12.2022
+
+29.12.2022
+
+§ 7 Abs. 3
+
+eingefügt
+
+KB 24.12.2022
+
+20.12.2022
+
+29.12.2022
+
+§8
+
+aufgehoben
+
+KB 24.12.2022
+
+20.12.2022
+
+29.12.2022
+
+§ 18b Abs. 3
+
+geändert
+
+KB 24.12.2022
+
+12.03.2024
+
+01.04.2024
+
+§ 1 Abs. 2
+
+geändert
+
+KB 16.03.2024
+
+10
+
+510.110
+
+Polizeiverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+03.06.1997
+
+01.07.1997
+
+Erstfassung
+
+KB 11.06.1997
+
+§1
+
+16.06.2020
+
+01.07.2020
+
+Titel geändert
+
+KB 01.07.2020
+
+§ 1 Abs. 1
+
+16.06.2020
+
+01.07.2020
+
+geändert
+
+KB 01.07.2020
+
+§ 1 Abs. 2
+
+12.03.2024
+
+01.04.2024
+
+geändert
+
+KB 16.03.2024
+
+§ 1a
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 1b
+
+16.06.2020
+
+01.07.2020
+
+eingefügt
+
+KB 01.07.2020
+
+§ 1c
+
+16.06.2020
+
+01.07.2020
+
+eingefügt
+
+KB 01.07.2020
+
+§ 2 Abs. 2
+
+20.12.2022
+
+29.12.2022
+
+aufgehoben
+
+KB 24.12.2022
+
+§ 2a
+
+20.12.2022
+
+29.12.2022
+
+eingefügt
+
+KB 24.12.2022
+
+§ 3 Abs. 1
+
+16.06.2020
+
+01.07.2020
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 3 Abs. 2
+
+16.06.2020
+
+01.07.2020
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 3 Abs. 3
+
+16.06.2020
+
+01.07.2020
+
+geändert
+
+KB 01.07.2020
+
+§ 4 Abs. 1, lit. 5.
+
+20.12.2022
+
+29.12.2022
+
+geändert
+
+KB 24.12.2022
+
+§5
+
+20.12.2022
+
+29.12.2022
+
+aufgehoben
+
+KB 24.12.2022
+
+§ 7 Abs. 1
+
+22.08.2017
+
+01.01.2018
+
+geändert
+
+KB 26.08.2017
+
+§ 7 Abs. 1
+
+20.12.2022
+
+29.12.2022
+
+geändert
+
+KB 24.12.2022
+
+§ 7 Abs. 2
+
+20.12.2022
+
+29.12.2022
+
+eingefügt
+
+KB 24.12.2022
+
+§ 7 Abs. 3
+
+20.12.2022
+
+29.12.2022
+
+eingefügt
+
+KB 24.12.2022
+
+§8
+
+20.12.2022
+
+29.12.2022
+
+aufgehoben
+
+KB 24.12.2022
+
+§ 10a
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+KB 11.01.2020
+
+§ 10b
+
+16.06.2020
+
+01.07.2020
+
+eingefügt
+
+KB 01.07.2020
+
+§ 13a
+
+16.12.1997
+
+01.01.1998
+
+eingefügt
+
+-
+
+§ 17 Abs. 1
+
+17.05.2011
+
+22.05.2011
+
+geändert
+
+-
+
+§ 17 Abs. 1, lit. 4.
+
+17.05.2011
+
+22.05.2011
+
+geändert
+
+-
+
+§ 17 Abs. 1, lit. 5.
+
+17.05.2011
+
+22.05.2011
+
+aufgehoben
+
+-
+
+§ 17 Abs. 1, lit. 7.
+
+17.05.2011
+
+22.05.2011
+
+geändert
+
+-
+
+Titel III .
+
+17.05.2011
+
+22.05.2011
+
+eingefügt
+
+-
+
+§ 17a
+
+17.05.2011
+
+22.05.2011
+
+eingefügt
+
+-
+
+§ 17b
+
+17.05.2011
+
+22.05.2011
+
+eingefügt
+
+-
+
+§ 17b Abs. 1
+
+16.06.2020
+
+01.07.2022
+
+geändert
+
+KB 01.07.2020
+
+§ 17b Abs. 1, lit. 1.
+
+16.06.2020
+
+01.07.2022
+
+geändert
+
+KB 01.07.2020
+
+§ 17b Abs. 1, lit. 2.
+
+16.06.2020
+
+01.07.2022
+
+geändert
+
+KB 01.07.2020
+
+§ 17b Abs. 1, lit. 5.
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+§ 18
+
+03.08.1999
+
+08.08.1999
+
+Titel geändert
+
+-
+
+§ 18
+
+16.06.2020
+
+01.07.2022
+
+Titel geändert
+
+KB 01.07.2020
+
+§ 18 Abs. 1
+
+16.06.2020
+
+01.07.2022
+
+geändert
+
+KB 01.07.2020
+
+§ 18 Abs. 1, lit. 1.
+
+16.06.2020
+
+01.07.2022
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 18 Abs. 1, lit. 2.
+
+05.12.2006
+
+14.12.2006
+
+geändert
+
+-
+
+§ 18 Abs. 1, lit. 2.
+
+16.06.2020
+
+01.07.2022
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 18 Abs. 1, lit. 3.
+
+17.05.2011
+
+22.05.2011
+
+geändert
+
+-
+
+§ 18 Abs. 1, lit. 3.
+
+16.06.2020
+
+01.07.2022
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 18 Abs. 1, lit. 4.
+
+17.05.2011
+
+22.05.2011
+
+geändert
+
+-
+
+§ 18 Abs. 1, lit. 4.
+
+16.06.2020
+
+01.07.2022
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 18 Abs. 1, lit. 5.
+
+17.05.2011
+
+22.05.2011
+
+geändert
+
+-
+
+§ 18 Abs. 1, lit. 5.
+
+16.06.2020
+
+01.07.2022
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 18 Abs. 1, lit. 6.
+
+17.05.2011
+
+22.05.2011
+
+geändert
+
+-
+
+§ 18 Abs. 1, lit. 6.
+
+16.06.2020
+
+01.07.2022
+
+aufgehoben
+
+KB 01.07.2020
+
+bis
+
+11
+
+510.110
+
+Polizeiverordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 18 Abs. 1, lit. 7.
+
+17.05.2011
+
+22.05.2011
+
+geändert
+
+-
+
+§ 18 Abs. 1, lit. 7.
+
+16.06.2020
+
+01.07.2022
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 18 Abs. 1, lit. 7., ba)
+
+29.08.2017
+
+01.07.2018
+
+geändert
+
+KB 02.09.2017
+
+§ 18 Abs. 1, lit. 7., bb)
+
+29.08.2017
+
+01.07.2018
+
+geändert
+
+KB 02.09.2017
+
+§ 18 Abs. 1, lit. 7., bc)
+
+29.08.2017
+
+01.07.2018
+
+geändert
+
+KB 02.09.2017
+
+§ 18 Abs. 1, lit. 7., c)
+
+29.08.2017
+
+01.07.2018
+
+eingefügt
+
+KB 02.09.2017
+
+§ 18 Abs. 1, lit. 8.
+
+22.11.2005
+
+04.12.2005
+
+geändert
+
+-
+
+§ 18 Abs. 1, lit. 8.
+
+16.06.2020
+
+01.07.2022
+
+aufgehoben
+
+KB 01.07.2020
+
+§ 18 Abs. 2
+
+16.06.2020
+
+01.07.2022
+
+geändert
+
+KB 01.07.2020
+
+§ 18 Abs. 3
+
+29.08.2017
+
+01.07.2018
+
+aufgehoben
+
+KB 02.09.2017
+
+§ 18 Abs. 3
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+§ 18 Abs. 4
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+§ 18 Abs. 5
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+§ 18a
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+§ 18b
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+§ 18b Abs. 3
+
+20.12.2022
+
+29.12.2022
+
+geändert
+
+KB 24.12.2022
+
+§ 18c
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+§ 18d
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+§ 18e
+
+16.06.2020
+
+01.07.2022
+
+eingefügt
+
+KB 01.07.2020
+
+bis
+
+12
