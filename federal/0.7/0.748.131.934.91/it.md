@@ -4,24 +4,28 @@ sr: "0.748.131.934.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/129_135_141"
 title: "Convenzione del 25 aprile 1956 tra la Svizzera e la Francia concernente la sistemazione dell'aeroporto di Ginevra-Cointrin e l'istituzione di uffici per i servizi nazionali coordinati di controllo a Ferney-Voltaire e a Ginevra-Cointrin"
 lang: "it"
-version: "1962-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/129_135_141/19620904/it/xml/fedlex-data-admin-ch-eli-cc-1958-129_135_141-19620904-it-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/129_135_141/20240401/it/xml/fedlex-data-admin-ch-eli-cc-1958-129_135_141-20240401-it-xml-3.xml"
 format: "akn"
 ---
 
 0.748.131.934.91
 
-Traduzione*[^1]*
+RU **1958** 141; FF **1956** II 53 ediz. franc. **1956** II 49 ediz. ted
+
+Traduzione
 
 Convenzione<br>tra la Svizzera e la Francia concernente la sistemazione<br>dell’aeroporto di Ginevra-Cointrin e l’istituzione di uffici<br>per i servizi nazionali coordinati di controllo a Ferney-Voltaire<br>e a Ginevra-Cointrin
 
-Conchiusa a Berna il 25 aprile 1956<br>Approvato dall’Assemblea federale il 5 ottobre 1956[^2]<br>Entrata in vigore il 6 marzo 1958
+Conchiusa a Berna il 25 aprile 1956<br>Approvato dall’Assemblea federale il 5 ottobre 1956[^1]<br>Entrata in vigore il 6 marzo 1958
+
+(Stato 1° aprile 2024)
 
 Il Consiglio Federale Svizzero<br>e<br>Il Presidente della Repubblica Francese
 
 hanno nominato loro plenipotenziari:
 
-(seguono i nomi dei plenipotenziari)
+*(seguono i nomi dei plenipotenziari)*
 
 i quali, dopo essersi comunicati i loro pieni poteri, trovati in buona e debita forma, hanno convenuto quanto segue:
 
@@ -29,7 +33,7 @@ i quali, dopo essersi comunicati i loro pieni poteri, trovati in buona e debita 
 
 ###### Art. 1
 
-Il confine franco-svizzero tra il Cantone di Ginevra e il Dipartimento dell’Ain, nel tratto compreso fra i termini 41 a 90[^3], è stabilito in conformità del rilievo alla scala 1:5000, allegato alla presente convenzione (allegato I)[^4] della quale è parte integrante.
+Il confine franco-svizzero tra il Cantone di Ginevra e il Dipartimento dell’Ain, nel tratto compreso fra i termini 41 a 90[^2], è stabilito in conformità del rilievo alla scala 1:5000, allegato alla presente convenzione (allegato I[^3]) della quale è parte integrante.
 
 Sono riservate le modificazioni di poca importanza che risultassero dalla terminazione del confine modificato.
 
@@ -46,7 +50,7 @@ Ultimati i lavori, sarà aggiunto alla presente convenzione, della quale former�
 
 Gli stati contraenti provvederanno affinchè i terreni permutati siano consegnati liberi da qualsiasi diritto reale. Ogni volta che uno dei due Stati ne farà domanda e in mancanza di un’intesa diretta fra i proprietari, l’altro Stato s’impegna a consegnare i terreni liberi da qualsiasi diritto reale.
 
-Ogni mutamento del piano di sistemazione dell’aeroporto, allegato alla presente convenzione (allegato II)[^5] che importasse l’acquisto di nuovi diritti reali nel comune di Ferney-Voltaire, dev’essere approvato dalla Commissione prevista nell’articolo 45.
+Ogni mutamento del piano di sistemazione dell’aeroporto, allegato alla presente convenzione (allegato II[^4]) che importasse l’acquisto di nuovi diritti reali nel comune di Ferney-Voltaire, dev’essere approvato dalla Commissione prevista nell’articolo 45.
 
 ###### Art. 4
 
@@ -54,11 +58,11 @@ Le autorità competenti dello Stato cedente giudicano, secondo il proprio diritt
 
 # Capo II Questioni concernenti le zone e gli impianti di sicurezza dell’aeroporto in territorio francese
 
-###### Art. 5
+###### Art. 5[^5]
 
 La Francia s’impegna a costituire, sulle parti del territorio francese interessato, le servitù aeronautiche e radioelettriche necessarie all’esercizio dell’aeroporto di Ginevra-Cointrin e degli impianti di sicurezza destinati alle operazioni d’avvicinamento, d’atterramento e d’involo concernenti detto aeroporto, conformemente al programma di piano di sistemazione allegato alla presente convenzione (allegato III).
 
-Tali piani di servitù saranno allestiti, pubblicati e applicati dalle autorità francesi competenti, a domanda del Governo svizzero e conformemente alle disposizioni del diritto francese in materia. Essi saranno conformi alle regole e alle raccomandazioni previste dall’O.A.C.I. in applicazione delle convenzione di Chicago[^6] ma non potranno andar oltre le prescrizioni francesi in materia e le disposizioni applicate in territorio svizzero dalle autorità svizzere competenti.
+Tali piani di servitù saranno allestiti, pubblicati e applicati dalle autorità francesi competenti, a domanda del Consiglio federale svizzero e conformemente alle disposizioni del diritto francese in materia. Essi saranno conformi alle regole e alle raccomandazioni previste dall’O.A.C.I. in applicazione della convenzione di Chicago[^6] e alle norme dell’Agenzia europea per la sicurezza aerea (AESA) ma non potranno andar oltre le prescrizioni francesi in materia e le disposizioni applicate in territorio svizzero dalle autorità svizzere competenti.
 
 Nei piani di servitù saranno indicate la posizione e le qualità particolari degli impianti di sicurezza qui sopra menzionati.
 
@@ -88,11 +92,11 @@ I materiali e gli attrezzi, qui sopra menzionati, potranno essere riesportati in
 
 <sup>2.</sup> L’elettricità consumata in Francia nelle costruzioni, negli apparecchi e negli impianti indicati nel paragrafo che precede, non dovrà essere dichiarata alla dogana francese e sarà esente da qualsiasi dazio e tassa d’importazione.
 
-###### Art. 9
+###### Art. 9[^7]
 
 Il personale della direzione dell’aeroporto e quello dei servizi svizzeri competenti avranno accesso in ogni tempo agli impianti di sicurezza aerea che si trovano in territorio francese.
 
-Il passaggio in Francia attraverso punti diversi da quelli normalmente prescritti è riservato al personale svizzero interessato provvisto d’un lasciapassare permanente vistato dalle autorità francesi.
+Il passaggio in Francia attraverso punti diversi da quelli normalmente prescritti è riservato al personale svizzero interessato provvisto di un permesso rilasciato dalle autorità competenti.
 
 ###### Art. 10
 
@@ -116,13 +120,13 @@ Allo scopo di agevolare l’adempimento delle formalità e l’esercizio dei con
 - – un settore assegnato ai servizi svizzeri incaricati del controllo dei viaggiatori, delle merci, dei capitali e dei bagagli da e per la Svizzera;
 - – un terzo settore, comprendente le piste, assegnato ai servizi generali dell’aeroporto e al traffico dei viaggiatori, delle merci, dei capitali e dei bagagli.
 
-###### Art. 12
+###### Art. 12[^8]
 
-La presente convenzione è parimente applicabile ai servizi d’elicotteri da e per la Francia. Il Governo svizzero s’impegna di consentire per tali apparecchi l’uso dell’aeroporto di Ginevra-Cointrin alle condizioni previste per i velivoli usuali.
+La presente convenzione è parimente applicabile ai servizi d’elicotteri da e per la Francia. Il Consiglio federale svizzero s’impegna di consentire per tali apparecchi l’uso dell’aeroporto di Ginevra-Cointrin alle condizioni previste per i velivoli usuali.
 
 ###### Art. 13
 
-L’aeroporto sarà collegato direttamente con il territorio francese mediante una strada esclusivamente riservata al uso traffico. Questa strada sarà compresa nel settore destinato ai servizi francesi conformemente alle disposizioni degli articoli 11 e 16 della presente convenzione. Il tracciato di tale strada sarà conforme al piano allegato alla presente convenzione (allegato II)[^7]. La strada sarà separata mediante una barriera dai territori svizzero e francese, ma la porzione di essa situata in territorio svizzero rimarrà parte integrante di questo territorio.
+L’aeroporto sarà collegato direttamente con il territorio francese mediante una strada esclusivamente riservata al uso traffico. Questa strada sarà compresa nel settore destinato ai servizi francesi conformemente alle disposizioni degli articoli 11 e 16 della presente convenzione. Il tracciato di tale strada sarà conforme al piano allegato alla presente convenzione (allegato II[^9]). La strada sarà separata mediante una barriera dai territori svizzero e francese, ma la porzione di essa situata in territorio svizzero rimarrà parte integrante di questo territorio.
 
 ###### Art. 14
 
@@ -223,11 +227,11 @@ I testi che modificassero le leggi e i regolamenti svizzeri diverranno esecutivi
 
 Per l’esercizio dei perseguimenti e delle repressioni, saranno competenti le autorità giudiziarie svizzere cui un tale esercizio spetterebbe se le infrazioni fossero state commesse nel territorio del comune di Grand-Saconnex.
 
-<sup>2.</sup> Tuttavia, per i fatti considerati infrazioni tanto in diritto penale svizzero come in quello francese, è espressamente riservata la competenza delle autorità giudiziarie francesi, anche rispetto a cittadini, funzionari e agenti svizzeri, se le infrazioni sono state commesse nell’ufficio di Ferney-Voltaire.
+<sup>2.</sup> Tuttavia, per i fatti considerati infrazioni tanto in diritto penale svizzero come in quello francese, è espressamente riservata la competenza delle autorità giudiziarie francesi, anche rispetto a cittadini o funzionari, impiegati statali e agenti svizzeri, se le infrazioni sono state commesse nell’ufficio di Ferney-Voltaire.[^10]
 
 ###### Art. 25
 
-<sup>1.</sup> Per quanto concerne l’ufficio di Ferney-Voltaire e la porzione di strada che s’estende sino al confine, il Governo francese garantisce al Governo svizzero la reciprocità nell’applicazione delle disposizioni previste negli articoli 15, 16, 18 e 19 della presente convenzione.
+<sup>1.</sup> Per quanto concerne l’ufficio di Ferney-Voltaire e la porzione di strada che s’estende sino al confine, il Governo francese garantisce al Consiglio federale svizzero la reciprocità nell’applicazione delle disposizioni previste negli articoli 15, 16, 18 e 19 della presente convenzione.[^11]
 
 <sup>2.</sup> Le autorità francesi sono incaricate di tutelare l’ordine pubblico nel settore assegnato ai servizi svizzeri.
 
@@ -243,9 +247,9 @@ Per l’esercizio dei perseguimenti e delle repressioni, saranno competenti le a
 
 <sup>4.</sup> Le spese di manutenzione delle costruzioni previste nel paragrafo 1, eccettuate le abitazioni di servizio, come pure le spese di riscaldamento, illuminazione e pulizia dei locali e degli impianti previsti nel paragrafo 3, sono ripartite di comune accordo tra le amministrazioni svizzere e quelle francesi interessate.
 
-<sup>5.</sup> Le autorità svizzere, inoltre, contribuiranno, in territorio francese e nell’ambito del diritto francese, alla costruzione di abitazioni d’affitto riservate agli agenti delle dogane, della polizia e dell’amministrazione delle poste, dei telegrafi e dei telefoni.
+<sup>5.</sup> Le autorità svizzere, inoltre, contribuiranno, in territorio francese e nell’ambito del diritto francese, alla costruzione di abitazioni d’affitto riservate agli agenti francesi delle dogane, della polizia e dei servizi postali.
 
-A tale scopo, le autorità svizzere accorderanno un’anticipazione senza interesse, rimborsabile in trenta rate annuali, pari al 25 per cento dell’importo delle spese di costruzione, secondo le norme HLM, di 35 abitazioni. Il pagamento di questo anticipo sarà fatto a un organismo HLM designato dall’Amministrazione francese. Questi pagamenti saranno eseguiti in franchi svizzeri.
+A tale scopo, le autorità svizzere accorderanno un anticipo senza interesse, rimborsabile in trenta rate annuali, pari al 25 per cento dell’importo delle spese di costruzione, secondo le norme HLM, di 35 abitazioni. Il pagamento di questo anticipo sarà fatto a un organismo HLM designato dall’Amministrazione francese. Questi pagamenti saranno eseguiti in franchi svizzeri.[^12]
 
 ###### Art. 27
 
@@ -257,49 +261,49 @@ I servizi di uno Stato stabiliti sul territorio dell’altro Stato saranno indic
 
 Gli agenti delle dogane e quelli della polizia, nell’esercizio delle loro funzioni, possono portare le armi. L’uso di queste è disciplinato dalle prescrizioni in vigore nello Stato sul cui territorio è stabilito l’ufficio.
 
-###### Art. 29
+###### Art. 29[^13]
 
-Gli agenti e i funzionari di uno Stato che in applicazione della presente convenzione sono chiamati a esercitare le loro funzioni sul territorio dell’altro Stato sono dispensati dall’obbligo di un passaporto e di un visito. Essi possono passare la frontiera e recarsi sul luogo di servizio, giustificando semplicemente la loro identità e la loro condizione.
+Gli agenti, gli impiegati e i funzionari di uno Stato che in applicazione della presente convenzione sono chiamati a esercitare le loro funzioni sul territorio dell’altro Stato sono dispensati dall’obbligo di un passaporto e di un visto. Essi possono passare la frontiera e recarsi sul luogo di servizio, giustificando semplicemente la loro identità e la loro condizione.
 
-I veicoli di servizio e quelli personali importati temporaneamente dagli agenti e dai funzionari d’uno Stato per il loro servizio o per un servizio d’ispezione sono esenti nell’altro Stato da dazi o da qualsiasi altra tassa e dispensati da cauzione. Tali veicoli non sono sottoposti a limitazioni o a divieti d’importazione o d’esportazione. I provvedimenti di controllo saranno stabiliti di comune accordo dalle amministrazioni competenti.
+I veicoli di servizio e quelli personali importati temporaneamente dagli agenti, dagli impiegati e dai funzionari d’uno Stato per il loro servizio o per un servizio d’ispezione sono esenti nell’altro Stato da dazi o da qualsiasi altra tassa e dispensati da cauzione. Tali veicoli non sono sottoposti a limitazioni o a divieti d’importazione o d’esportazione. I provvedimenti di controllo saranno stabiliti di comune accordo dalle amministrazioni competenti.
 
-###### Art. 30
+###### Art. 30[^14]
 
-Le autorità dello Stato sul cui territorio trovasi l’ufficio concederanno ai funzionari e agli agenti dell’altro Stato, per l’esercizio delle loro funzioni, la stessa protezione accordata ai loro funzionari e agenti.
+Le autorità dello Stato sul cui territorio trovasi l’ufficio concederanno ai funzionari, agli impiegati e agli agenti dell’altro Stato, per l’esercizio delle loro funzioni, la stessa protezione accordata ai loro funzionari, impiegati e agenti.
 
-###### Art. 31
+###### Art. 31[^15]
 
-Le autorità dello Stato sul territorio del quale trovasi l’ufficio si riservano il diritto d’invitare le autorità dell’altro Stato a richiamare determinati funzionari o agenti. Le autorità di questo Stato procederanno al richiamo di tali funzionari o agenti.
+Le autorità dello Stato sul cui territorio trovasi l’ufficio si riservano il diritto d’invitare le autorità dell’altro Stato a richiamare determinati funzionari, impiegati o agenti. Le autorità di questo Stato procederanno al richiamo di tali funzionari, impiegati o agenti.
 
-###### Art. 32
+###### Art. 32[^16]
 
-<sup>1.</sup> I funzionari e gli agenti di uno Stato che esercitano le loro funzioni sul territorio dell’altro Stato dipenderanno esclusivamente dalle autorità, cui sono sottoposti, per tutto quello che concerne la loro attività ufficiale, i rapporti di servizio e la disciplina. Se rispetto a tali funzionari e agenti fossero applicate le disposizioni degli articoli 19, secondo paragrafo, e 24, secondo paragrafo, le autorità dalle quali dipendono ne saranno immediatamente avvertite.
+<sup>1.</sup> I funzionari, gli impiegati e gli agenti di uno Stato che esercitano le loro funzioni sul territorio dell’altro Stato dipenderanno esclusivamente dalle autorità cui sono sottoposti per tutto quello che concerne la loro attività ufficiale, i rapporti di servizio e la disciplina. Se rispetto a tali funzionari, impiegati e agenti fossero applicate le disposizioni degli articoli 19 paragrafo 2 e 24 paragrafo 2, le autorità dalle quali dipendono ne saranno immediatamente avvertite.
 
-<sup>2.</sup> I funzionari e gli agenti di uno Stato, come anche i membri delle loro famiglie, non saranno astretti ad alcun obbligo di servizio militare o di prestazione di servizio personale sul territorio dell’altro Stato.
+<sup>2.</sup> I funzionari, gli impiegati e gli agenti di uno Stato, come anche i membri delle loro famiglie, non saranno astretti ad alcun obbligo di servizio militare o di prestazione di servizio personale sul territorio dell’altro Stato.
 
-###### Art. 33
+###### Art. 33[^17]
 
-<sup>1.</sup> I funzionari e gli agenti di uno Stato che esercitano le loro funzioni sul territorio dell’altro Stato e stabiliscono in quest’ultimo la loro residenza non saranno assoggettati ad alcun imposta o contributo da cui siano esentati gli abitanti del luogo in cui trovasi l’ufficio. Essi e le loro famiglie, allorchè vi stabiliscono la prima volta la loro residenza, fruiranno della franchigia temporanea dei dazi o di altre tasse per i mobili, gli indumenti personali e altri oggetti d’uso casalingo, a condizione che siano adempiute le formalità doganali.
+<sup>1.</sup> I funzionari, gli impiegati e gli agenti di uno Stato che esercitano le loro funzioni sul territorio dell’altro Stato e stabiliscono in quest’ultimo la loro residenza non saranno assoggettati ad alcuna imposta o contributo da cui siano esentati gli abitanti del luogo in cui trovasi l’ufficio. Essi e le loro famiglie, allorché vi stabiliscono la prima volta la loro residenza, fruiranno della franchigia temporanea dei dazi o di altre tasse per i mobili, gli indumenti personali e altri oggetti d’uso casalingo, a condizione che siano adempiute le formalità doganali.
 
 <sup>2.</sup> Ove non stabilissero la loro residenza sul territorio dello Stato in cui trovasi l’ufficio, essi saranno esenti, in questo Stato, da qualsiasi onere personale e imposta diretta.
 
-<sup>3.</sup> Il salario dei funzionari e degli agenti indicati nel presente articolo non saranno assoggettati ad alcun limitazione monetaria.
+<sup>3.</sup> Il salario dei funzionari, degli impiegati e degli agenti indicati nel presente articolo non saranno assoggettati ad alcuna limitazione monetaria.
 
-###### Art. 34
+###### Art. 34[^18]
 
-<sup>1.</sup> Il personale dipendente da uno Stato, in servizio e residente sul territorio dell’altro Stato, deve, per quanto concerne le condizioni di residenza, mettersi in regola con le autorità competenti conformemente alle disposizioni sulla dimora degli stranieri. Ove sia il caso, esso sarà gratuitamente provvisto d’un permesso di soggiorno e d’altri documenti dalle autorità del paese nel quale esercita le sue funzioni. Il permesso di soggiorno non potrà essere rifiutato alla moglie e ai figli dei funzionari e degli agenti che vivono con questi in economia domestica e non esercitano un’attività lucrativa, eccetto che contro tali persone non sia stato pronunciato un divieto personale d’entrata.
+<sup>1.</sup> Il personale dipendente da uno Stato, in servizio e residente sul territorio dell’altro Stato, deve, per quanto concerne le condizioni di residenza, mettersi in regola con le autorità competenti conformemente alle disposizioni sul soggiorno degli stranieri. Ove sia il caso, esso sarà gratuitamente provvisto d’un permesso di soggiorno e d’altri documenti dalle autorità del paese nel quale esercita le sue funzioni. Il permesso di soggiorno non potrà essere rifiutato al coniuge e ai figli dei funzionari, degli impiegati statali e degli agenti che vivono con questi in economia domestica e non esercitano un’attività lucrativa, eccetto che contro tali persone non sia stato pronunciato un divieto personale d’entrata.
 
-La moglie e i figli di tali funzionari che vivono con questi in economia domestica e non esercitano alcuna attività lucrativa sono esenti dalle tasse concernenti i permessi di soggiorno. La concessione di permessi per l’esercizio di un’attività lucrativa ai membri della famiglia di detti funzionari e agenti è lasciata all’apprezzamento delle autorità competenti. Ove, esse esigessero un tale permesso, il rilascio di questo avrà luogo mediante il pagamento delle tasse regolamentari.
+I coniugi e i figli di tali funzionari e impiegati statali che vivono con questi in economia domestica e non esercitano alcuna attività lucrativa sono esenti dalle tasse concernenti i permessi di soggiorno. La concessione di permessi per l’esercizio di un’attività lucrativa ai membri della famiglia di detti funzionari, impiegati statali e agenti è lasciata all’apprezzamento delle autorità competenti. Ove esse esigessero un tale permesso, il rilascio di questo avrà luogo mediante il pagamento delle tasse regolamentari.
 
-<sup>2.</sup> Il tempo durante il quale i funzionari e agenti di uno Stato esercitano le loro funzioni sul territorio dell’altro Stato non sarà compreso nei termini che danno diritto a un trattamento privilegiato in virtù di convenzioni esistenti tra i due Stati. Questa disposizione vale parimente per i membri della famiglia che fruiscono d’un permesso di soggiorno in virtù della presenza del capofamiglia sul territorio dell’altro Stato.
+<sup>2.</sup> Il tempo durante il quale i funzionari, gli impiegati e gli agenti di uno Stato esercitano le loro funzioni sul territorio dell’altro Stato non sarà compreso nei termini che danno diritto a un trattamento privilegiato in virtù di convenzioni esistenti tra i due Stati. Questa disposizione vale parimente per i membri della famiglia che fruiscono d’un permesso di soggiorno in virtù della presenza del funzionario, dell’impiegato statale o dell’agente sul territorio dell’altro Stato.
 
 ###### Art. 35
 
 Il materiale, i mobili e gli oggetti necessari all’esercizio dei servizi di uno Stato sul territorio dell’altro saranno importati e riesportati in franchigia di qualsiasi dazio o tassa, con riserva dell’obbligo della dichiarazione al servizio delle dogane. Ad essi non saranno applicati i divieti o le limitazioni d’importazione e di esportazione.
 
-###### Art. 36
+###### Art. 36[^19]
 
-Ciascuno dei due Stati permetterà il prolungamento sul suo territorio delle linee telefoniche dell’altro Stato affinchè possono essere stabilite comunicazioni dirette tra i servizi di dogana, di polizia e delle poste, dei telegrafi e dei telefoni che si trovano negli uffici indicati negli articoli 11, 23 e 39 e le loro amministrazioni.
+Ciascuno dei due Stati permetterà il prolungamento sul suo territorio delle linee telefoniche dell’altro Stato affinché possano essere stabilite comunicazioni dirette tra i servizi di dogana, di polizia e delle Poste che si trovano negli uffici indicati negli articoli 11, 23 e 39 e le loro amministrazioni.
 
 ###### Art. 37
 
@@ -321,13 +325,15 @@ Le autorità dello Stato sul cui territorio si trova l’ufficio permetteranno a
 
 Lo Stato sul cui territorio si trova l’ufficio permetterà alle autorità dell’altro Stato di collocarvi i servizi incaricati di procedere alle operazioni di polizia veterinaria. Misure speciali potranno essere prese segnatamente in caso di epizoozie.
 
-###### Art. 39
+###### Art. 39[^20]
 
 Ciascuno dei due Stati potrà stabilire un ufficio postale negli uffici per i servizi nazionali coordinati di controllo.
 
 Le disposizioni particolari concernenti l’esercizio di tale ufficio saranno determinate di comune accordo dalle amministrazioni interessate.
 
-Qualora i servizi francesi delle poste, dei telegrafi e dei telefoni decidessero di istituire un ufficio postale nel settore destinato ai servizi francesi dell’aeroporto, le autorità svizzere metteranno a disposizione di essi i locali necessari. Le spese d’impianto di tali locali, come pure la pigione usuale, sarebbero a carico dello Stato francese.
+Qualora i servizi postali francesi decidessero di istituire un ufficio postale nel settore destinato ai servizi francesi dell’aeroporto, le autorità svizzere metteranno a disposizione di essi i locali necessari.
+
+Le spese d’impianto di tali locali, come pure la pigione usuale, sarebbero a carico dello Stato francese.
 
 ###### Art. 40
 
@@ -337,7 +343,7 @@ Le amministrazioni interessate dei due Stati stabiliranno di comune accordo le d
 
 ###### Art. 41
 
-Il Governo svizzero assumerà tutte le spese derivanti dall’ampliamento dell’aeroporto di Ginevra-Cointrin. In particolare, esso si impegna ad assumere le spese concernenti:
+Il Consiglio federale svizzero assumerà tutte le spese derivanti dall’ampliamento dell’aeroporto di Ginevra-Cointrin. In particolare, il Consiglio federale si impegna ad assumere le spese concernenti:[^21]
 
 - a. la rettificazione del confine prevista negli articoli 1 e 2;
 - b. le operazioni previste negli articoli 3 e 4, eccetto che fossero eseguite a domanda delle autorità francesi;
@@ -383,9 +389,12 @@ Essa entrerà in vigore il giorno dello scambio degli istrumenti di ratificazion
 
 Fatto a Berna, in lingua francese, il 25 aprile 1956.
 
-| Per la Confederazione Svizzera: | Per la Repubblica Francese: |
+| Per la Confederazione Svizzera: Bindschedler | Per la Repubblica Francese: E. Dennery |
 |---|---|
-| Bindschedler | E. Dennery |
+
+Allegato I e
+
+II
 
 Allegato III
 
@@ -393,23 +402,13 @@ Allegato III
 
 1. Allungamento della pista
 
-La pista esistente dell’Aeroporto di Ginevra-Cointrin sarà, in un avvenire immediato, allungata a 3000 m.
-
-Più tardi, la Svizzera eseguirà un secondo allungamento fino a raggiungere la lunghezza massima prevista dell’O.A.C.I. per la pista di un aeroporto della classe A.
+La lunghezza della pista è stata portata a 3900 m.
 
 2. Vie di circolazione
 
-Dal lato sud fino all’estremità est, la pista sarà provvista di una via di circolazione parallela, il cui asse sarà situata a 200 m da quello della pista.
+Dal lato sud fino all’estremità est, la pista sarà provvista di una via di circolazione parallela.
 
 A nord della pista, non è prevista alcuna via di circolazione.
-
-3. Attrezzatura per l’atterramento in caso di foschia
-
-L’estremità est della pista sarà attrezzata per l’atterramento in caso di foschia.
-
-Questa estremità sarà provvista degli aiuti radioelettrici e visivi corrispondenti, previsti dall’O.A.C.I.
-
-Gli impianti radioelettrici d’entrata, in particolare il trasmettitore dell’asse di discesa (ILS), saranno collocati a nord della pista.
 
 4. Piano di franchigia d’ostacoli
 
@@ -421,47 +420,35 @@ c. Il piano di avvicinamento inizierà a 60 m dall’estremità della pista.
 
 d. La pendenza del piano di avvicinamento sarà del 2 per cento. L’angolo di apertura del limite laterale dell’asse di discesa sarà del 15 per cento.
 
-e. La pendenza dei lati del piano di avvicinamento sarà di <sup>1</sup>/<sub>7</sub> per cento.
+e. La pendenza dei lati del piano di avvicinamento sarà di 1/7 per cento.
 
-f. L’altezza del piano orizzontale intermedio sarà di 45 m sopra la quota di riferimento (+ 419).
+f. L’altezza della superficie orizzontale interna sarà di 45 m sopra la quota di riferimento (+ 419).
 
 g. L’altezza del piano terminale della superficie conica sarà di 145 m sopra la medesima quota di riferimento.
 
-h. La sezione del piano orizzontale intermedio sarà un circolo d’un raggio di 4000 metri.
-
-i. Le generatrici della superficie conica di franchigia avranno una pendenza del 5 per cento rispetto all’orizzonte.
+h. La sezione della superficie orizzontale interna sarà un circolo d’un raggio di 4000 metri.
 
 5. Piano delle servitù di franchigia d’ostacoli
 
 Il territorio francese è interessato per la parte laterale nord della superficie di franchigia.
 
-Il piano graverà di servitù non aedificandi e non altius tollendi tutti i fondi in territorio francese situati nell’area di franchigia determinata nel § 4 che procede.
+Il piano graverà di servitù *non aedificandi* e *non altius tollendi* tutti i fondi in territorio francese situati nell’area di franchigia determinata nel § 4 che procede.
 
-- a. Nessun ostacolo massiccio (costruzione, piantagione, ecc.) potrà oltrepassare la quota della superficie di franchigia.
-- b. Nessun ostacolo leggero (piloni, comignoli, linee elettriche) dovrà oltrepassare la quota della superficie di franchigia, detratti 15 m.
-- c. D’intesa con le autorità competenti svizzere e francesi, potranno tuttavia essere tollerati alcuni ostacoli esistenti (segnatamente la Fornace di Ferney-Voltaire), a condizione che siano segnalati di giorno e di notte.
+a. Nessun ostacolo massiccio permanente (costruzione, piantagione, ecc.) potrà oltrepassare la quota della superficie di franchigia.
 
-6. Collocamento degli aiuti radioelettrici
+b. Nessun ostacolo leggero (piloni, comignoli, linee elettriche, ecc.) dovrà oltrepassare la quota della superficie di franchigia.
 
-a. Il trasmettitore dell’asse di discesa (ILS) sarà collocato in territorio svizzero, ma in vicinanza del confine. Esso sarà oggetto di un piano di servitù radioelettriche gravanti sul territorio francese.
+c. D’intesa con le autorità competenti svizzere e francesi, potranno tuttavia essere tollerati alcuni ostacoli esistenti (segnatamente la Fornace di Ferney-Voltaire), a condizione che siano segnalati di giorno e di notte.
 
-b. È prevista, sin d’ora, la possibilità d’impiantare in territorio francese e nella regione situata tra il Giura, da una parte, e il Salève e i Voinons, dall’altra, uno o più segnali radioelettrici che agevolino l’avvicinamento all’aerodromo di Ginevra-Cointrin e l’involo dello stesso.
+# Protocollo aggiuntivo[^22]
 
-c. Parimente, è prevista, sin d’ora, la possibilità d’impiantare in territorio francese e a nord dell’aerodromo un radar di sorveglienza.
+Conchiuso il 25 ottobre 1961<br>Approvato dall’Assemblea federale il 23 marzo 1962[^23]<br>Entrato in vigore il 4 settembre 1962
 
-d. Il collocamento e le qualità particolari degli impianti previsti nelle lettere b e c del presente paragrafo saranno stabiliti successivamente di comune accordo tra le autorità francesi e svizzere competenti e saranno sottoposti all’esame della commissione mista preveduta nell’articolo 45 della convenzione.
-
-?[^8]?
-
-# Protocollo aggiuntivo
-
-Conchiuso il 25 ottobre 1961<br>Approvato dall’Assemblea federale il 23 marzo 1962[^9]<br>Entrato in vigore il 4 settembre 1962
-
-Il Consiglio federale svizzero e il Governo della Repubblica Francese, desiderosi di apportare alcune modificazioni al rilievo menzionato nell’articolo 1 della convenzione del 25 aprile 1956[^10] concernente la sistemazione dell’aeroporto di Ginevra-Cointrin, allegato a quella convenzione, hanno convenuto:
+Il Consiglio federale svizzero e il Governo della Repubblica Francese, desiderosi di apportare alcune modificazioni al rilievo menzionato nell’articolo 1 della convenzione del 25 aprile 1956 concernente la sistemazione dell’aeroporto di Ginevra-Cointrin, allegato a quella convenzione, hanno convenuto:
 
 ###### Art. 1
 
-Il confine franco-svizzero tra il Cantone di Ginevra e il Dipartimento dell’Ain, nel tratto compreso fra i termini 39 a 90, è stabilito in conformità del rilievo alla scala 1:5000, allegato al presente protocollo[^11]. A contare dall’entrata in vigore di quest’ultimo, il rilievo sarà sostituito a quello dell’allegato 1 della convenzione summenzionata.
+Il confine franco-svizzero tra il Cantone di Ginevra e il Dipartimento dell’Ain, nel tratto compreso fra i termini 39 a 90, è stabilito in conformità del rilievo alla scala 1:5000, allegato al presente protocollo[^24]. A contare dall’entrata in vigore di quest’ultimo, il rilievo sarà sostituito a quello dell’allegato 1 della convenzione summenzionata.
 
 ###### Art. 2
 
@@ -469,16 +456,30 @@ Ciascuno dei due Governi notificherà all’altro il compimento della propria pr
 
 Parigi, 25 ottobre 1961.
 
-(Seguono le firme)
+| Per il<br>Consiglio federale svizzero: (firmato) Agostino Soldati | Per il Governo<br>della Repubblica francese: (firmato) Eric de Carbonnel |
+|---|---|
 
-[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1958 139
-[^3]: Vedere anche il protocollo aggiuntivo alla fine della convenzione.
-[^4]: Questo allegato non è pubblicato nella RU.
-[^5]: Questo allegato non è pubblicato nella RU
+[^1]: RU 1958 139
+[^2]: Vedere anche il Prot. aggiuntivo alla fine della Conv.
+[^3]: Questo all. non è pubblicato nella RS.
+[^4]: Questo all. non è pubblicato nella RS
+[^5]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
 [^6]: RS 0.748.0
-[^7]: Questo allegato non è pubblicato nella RU
-[^8]: RU 1962 1077; FF 1961 1779
-[^9]: RU 1962 1075
-[^10]: Questo allegato non è pubblicato nella RU.
-[^11]: Questo allegato non è pubblicato nella RU.
+[^7]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^8]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^9]: Questo all. non è pubblicato nella RS
+[^10]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^11]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^12]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^13]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^14]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^15]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^16]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^17]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^18]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^19]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^20]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^21]: Nuovo testo giusta lo scambio di note dei 1° dic. 2023 e 26 feb. 2024, in vigore dal 1° apr. 2024 (RU 2024 162).
+[^22]: RU 1962 1077; FF 1961 1779
+[^23]: RU 1962 1075
+[^24]: Questo all. non è pubblicato nella RU.
