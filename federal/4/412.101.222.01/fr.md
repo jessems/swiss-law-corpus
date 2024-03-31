@@ -4,25 +4,25 @@ sr: "412.101.222.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/784"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale de créatrice de vêtements CFC/créateur de vêtements CFC avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/784/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-784-20180101-fr-xml-2.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/784/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-784-20240401-fr-xml-7.xml"
 format: "akn"
 ---
 
 412.101.222.01
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de créatrice de vêtements/créateur de vêtements avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de créatrice de vêtements/créateur de vêtements avec certificat fédéral de capacité (CFC)[^1]*
 
-du 1<sup>er</sup> novembre 2013 (Etat le 1<sup>er</sup> janvier 2018)
+du 1<sup>er</sup> novembre 2013 (État le 1<sup>er</sup> avril 2024)
 
 | 27121 | Créatrice de vêtements CFC/Créateur de vêtements CFC Bekleidungsgestalterin EFZ/Bekleidungsgestalter EFZ Creatrice d’abbigliamento AFC/Creatore d’abbigliamento AFC |
 |---|---|
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
-arrête:*[^5]*
+arrête:[^6]
 
 # Section 1 Objet, domaines spécifiques et durée
 
@@ -95,7 +95,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -103,17 +103,17 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-# Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
+# Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
 ###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3,5 jours par semaine.
 
-###### Art. 7 Ecole professionnelle
+###### Art. 7 École professionnelle
 
 <sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1260 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
@@ -129,7 +129,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -217,7 +217,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 13 Rapport de formation
 
-<sup>1</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il en discute avec la personne en formation au moins une fois par semestre.
+<sup>1</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il en discute avec la personne en formation au moins une fois par semestre.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais. Ils gardent une trace écrite des décisions et des mesures prises.
 
@@ -247,7 +247,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 17 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 17 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -267,7 +267,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Développement et création de modèles | écrit |  | 70 % |
 | 2 | Confection de vêtements Garantie de la sécurité au travail, de la protection de la santé et de la protection de l’environnement | écrit |  | 30 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -362,8 +362,9 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>2</sup> Le canton peut, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
 
-- [tab] <sup>3</sup> Les cantons déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
-- [tab] <sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
+<sup>3</sup> Les cantons déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
+
+<sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
 
 # Section 11 Dispositions finales
 
@@ -373,8 +374,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 18 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de créateur de vêtements<sup>[^9]</sup>;
-- b. le programme d’enseignement professionnel du 18 janvier 2002 pour les créateurs de vêtements<sup>[^10]</sup>.
+- a. le règlement du 18 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de créateur de vêtements<sup>[^11]</sup>;
+- b. le programme d’enseignement professionnel du 18 janvier 2002 pour les créateurs de vêtements<sup>[^12]</sup>.
 
 <sup>2</sup> L’approbation du règlement 18 janvier 2002 concernant les cours d’introduction pour les créateurs de vêtements est révoquée.
 
@@ -393,10 +394,12 @@ Sont abrogés:
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: Nouvelle teneur selon le ch. I 148 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 148 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: RS 412.101.241
-[^9]: FF 2002 4361
-[^10]: FF 2002 4361
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Nouvelle teneur selon le ch. I 148 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. II 148 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 412.101.241
+[^10]: RS 412.101.241
+[^11]: FF 2002 4361
+[^12]: FF 2002 4361
