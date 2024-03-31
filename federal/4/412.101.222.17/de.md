@@ -4,8 +4,8 @@ sr: "412.101.222.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/83"
 title: "Verordnung des SBFI vom 19. Dezember 2014 über die berufliche Grundbildung Uhrmacherin Produktion/Uhrmacher Produktion mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/83/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-83-20220101-de-xml-4.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/83/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2015-83-20240401-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Uhrmacherin Produktion/Uhrmacher Produktion <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 19. Dezember 2014 (Stand am 1. Januar 2022)
+vom 19. Dezember 2014 (Stand am 1. April 2024)
 
 | 49207 | Uhrmacherin Produktion EFZ/Uhrmacher Produktion EFZ Horlogère de production CFC/horloger de production CFC Orologiaia di produzione AFC/Orologiaio di produzione AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1[^3] der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^4] (ArGV 5),
 
-verordnet:[^4]
+verordnet:[^5]
 
 # 1. Abschnitt: Gegenstand, Dauer und Ausbildungsform
 
@@ -50,7 +50,7 @@ Uhrmacherinnen Produktion und Uhrmacher Produktion auf Stufe EFZ beherrschen nam
 
 ###### Art. 3 Modulare Ausbildung
 
-<sup>1</sup> Die berufliche Grundbildung zur Uhrmacherin Produktion oder zum Uhrmacher Produktion kann für Erwachsene auch in modularer Form angeboten werden.[^5]
+<sup>1</sup> Die berufliche Grundbildung zur Uhrmacherin Produktion oder zum Uhrmacher Produktion kann für Erwachsene auch in modularer Form angeboten werden.[^6]
 
 <sup>2</sup> Zur modularen Ausbildung zugelassen sind Personen, die bei Beginn der Ausbildung mindestens 20 Jahre alt sind.
 
@@ -94,7 +94,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
   Mitwirken am Produktionsprozess:
   - 1. Die Arbeit im Rahmen des Produktionsprozesses organisieren,
   - 2. elektronische Unterlagen produzieren und organisieren,
-  - 3.[^6] Qualitätsrichtlinien anwenden;
+  - 3.[^7] Qualitätsrichtlinien anwenden;
 - f.
   Anwenden der Richtlinien bezüglich Arbeitssicherheit, Gesundheits- und Umweltschutz:
   - 1. Auf den Gesundheitsschutz achten,
@@ -103,7 +103,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 6[^7]
+###### Art. 6[^8]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -111,7 +111,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^9] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -135,11 +135,11 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | Total | 360 | 360 | 160 | **880** |
 | b. Allgemeinbildung | 120 | 120 | 120 | 360 |
 | c. Sport | 40 | 40 | 40 | 120 |
-| Total Lektionen | **520** | **520** | **320** | **1360**.[^8] |
+| Total Lektionen | **520** | **520** | **320** | **1360**.[^10] |
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -173,9 +173,9 @@ Die Tage und die Inhalte sind wie folgt auf 3 Kurse aufgeteilt:
 | 3. Modul Aufsetzen und Einschalen | 205 | 75 | 280 |
 | 4. Modul Regulieren und Feineinstellen | 380 | 80 | 460 |
 | 5. Abschlussmodul | 500 | 425 | 925 |
-| Total Lektionen | **1565** | **875** | **2440**[^10] |
+| Total Lektionen | **1565** | **875** | **2440**[^12] |
 
-<sup>1bis</sup> Die Lernenden wählen zwischen dem Modul Zusammensetzen und dem Modul Ausstattung (Habillage).[^11]
+<sup>1bis</sup> Die Lernenden wählen zwischen dem Modul Zusammensetzen und dem Modul Ausstattung (Habillage).[^13]
 
 <sup>2</sup> Die Aufteilung der Handlungskompetenzen auf die einzelnen Module ist im Reglement vom 19. Dezember 2014 über die Ausbildung von Erwachsenen nach modularem Baukastensystem der *Convention patronale de l’industrie horlogère suisse* festgelegt.
 
@@ -200,17 +200,17 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes;
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^12]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^14]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^13]
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^15]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^14]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^16]
 
-- a.[^15] Uhrmacherin oder Uhrmacher Produktion EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- a.[^17] Uhrmacherin oder Uhrmacher Produktion EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Uhrmacher Praktikerin oder gelernter Uhrmacher Praktiker mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- c.[^16] Abschluss, der als gleichwertig zur Uhrmacherin und zum Uhrmacher Produktion EFZ gilt, mit den notwendigen Berufskenntnissen im Bereich der Uhrmacherin und des Uhrmachers Produktion EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet.
+- c.[^18] Abschluss, der als gleichwertig zur Uhrmacherin und zum Uhrmacher Produktion EFZ gilt, mit den notwendigen Berufskenntnissen im Bereich der Uhrmacherin und des Uhrmachers Produktion EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet.
 
 ###### Art. 13 Höchstzahl der Lernenden
 
@@ -276,7 +276,7 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-- a.[^17]
+- a.[^19]
   Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 16 Stunden; dafür gilt Folgendes:
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft;
   - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen;
@@ -290,8 +290,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3. | Nachbessern des Uhrwerks und der Ausstattung (Habillage) | 30 % |
 | 4. | Mitwirken am Produktionsprozess | 20 % |
 
-- b.[^18] Berufskenntnisse, im Umfang von 3 Stunden; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung schriftlich geprüft; er umfasst alle Handlungskompetenzbereiche.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^19] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b.[^20] Berufskenntnisse, im Umfang von 3 Stunden; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung schriftlich geprüft; er umfasst alle Handlungskompetenzbereiche.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^21] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -301,7 +301,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 <sup>2</sup> Für die Organisation der Modulabschlussprüfungen des Abschlussmoduls und der Module Allgemeinbildung sind die Kantone zuständig.
 
-<sup>3</sup> Die Durchführung der übrigen Modulabschlussprüfungen wird der *Convention patronale de l’industrie ho**r**logère suisse* übertragen, auf deren Antrag und gemäss Artikel 40 Absatz 2 BBG.
+<sup>3</sup> Die Durchführung der übrigen Modulabschlussprüfungen wird der *Convention patronale de l’industrie horlogère suisse* übertragen, auf deren Antrag und gemäss Artikel 40 Absatz 2 BBG.
 
 <sup>4</sup>
 
@@ -318,7 +318,7 @@ Die Modulabschlussprüfungen bestehen in jedem Modul aus:
 | 2. | Modul Zusammensetzen oder <br>Modul Ausstattung (Habillage) | 6 Stunden | 1 Stunde |
 | 3. | Modul Aufsetzen und <br>Einschalen | 4 Stunden | 1 Stunde |
 | 4. | Modul Regulieren und Feineinstellen | 8 Stunden | 1 Stunde |
-| 5. | Abschlussmodul | 8 Stunden | 1 Stunde. [^20] |
+| 5. | Abschlussmodul | 8 Stunden | 1 Stunde. [^22] |
 
 ###### Art. 22 Bestehen, Notenberechnung, Notengewichtung <br>im Qualifikationsverfahren mit Abschlussprüfung
 
@@ -380,7 +380,7 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
 - c. die Erfahrungsnote des Abschlussmoduls: 20 %;
 - d. die Allgemeinbildung: 20 %.
 
-<sup>5</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^21] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>5</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^23] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 24 Wiederholungen im Qualifikationsverfahren mit Abschlussprüfung
 
@@ -466,10 +466,13 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 29 Trägerschaft und Organisation der überbetrieblichen Kurse
 
-- [tab] <sup>1</sup> Trägerin für die überbetrieblichen Kurse ist die *Convention patronale de l’industrie horl**o**gère suisse* (CP).
-- [tab] <sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
-- [tab] <sup>3</sup> Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der überbetrieblichen Kurse.
-- [tab] <sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
+<sup>1</sup> Trägerin für die überbetrieblichen Kurse ist die *Convention patronale de l’industrie horlogère suisse* (CP).
+
+<sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
+
+<sup>3</sup> Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der überbetrieblichen Kurse.
+
+<sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
 # 11. Abschnitt : Schlussbestimmungen
 
@@ -479,8 +482,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 23. Februar 2001[^22] über die Ausbildung und die Lehrabschlussprüfung der Uhrmacher Praktikerin oder des Uhrmacher Praktikers;
-- b. der Lehrplan vom 23. Februar 2001[^23] für den beruflichen Unterricht der Uhrmacher Praktikerin oder des Uhrmacher Praktikers;
+- a. das Reglement vom 23. Februar 2001[^24] über die Ausbildung und die Lehrabschlussprüfung der Uhrmacher Praktikerin oder des Uhrmacher Praktikers;
+- b. der Lehrplan vom 23. Februar 2001[^25] für den beruflichen Unterricht der Uhrmacher Praktikerin oder des Uhrmacher Praktikers;
 - c. das Provisorische Reglement vom 26. März 2002 über die Ausbildung von Erwachsenen nach modularem Baukastensystem;
 - d. der Lehrplan vom 26. März 2002 für den beruflichen Unterricht für Erwachsene nach modularem Baukastensystem.
 
@@ -492,7 +495,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer das Qualifikationsverfahren mit Abschlussprüfung für Uhrmacher Praktikerin oder Uhrmacher Praktiker bis zum 31. Dezember 2019 wiederholt, kann verlangen, nach altem Recht beurteilt zu werden.
 
-###### Art. 31a[^24] Übergangsbestimmungen zur Änderung vom 22. Dezember 2020
+###### Art. 31a[^26] Übergangsbestimmungen zur Änderung vom 22. Dezember 2020
 
 <sup>1</sup> Lernende, die ihre Bildung als Uhrmacherin oder Uhrmacher Produktion EFZ vor dem Inkrafttreten der Änderung vom 22. Dezember 2020 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
@@ -508,25 +511,27 @@ Es werden aufgehoben:
 
 [^1]: SR 412.10
 [^2]: SR 412.101
-[^3]: SR 822.115
-[^4]: Fassung gemäss Ziff. I 161 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^6]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^7]: Fassung gemäss Ziff. II 161 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^8]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^9]: SR 412.101.241
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^4]: SR 822.115
+[^5]: Fassung gemäss Ziff. I 161 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^7]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^8]: Fassung gemäss Ziff. II 161 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^11]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^12]: Fassung gemäss Ziff. III 32 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^13]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^14]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^11]: SR 412.101.241
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^13]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^14]: Fassung gemäss Ziff. III 32 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
 [^16]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^17]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35, 555).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
 [^18]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^19]: SR 412.101.241
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35, 555).
 [^20]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
 [^21]: SR 412.101.241
-[^22]: BBl 2001 1522
-[^23]: BBl 2001 1522
-[^24]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^23]: SR 412.101.241
+[^24]: BBl 2001 1522
+[^25]: BBl 2001 1522
+[^26]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
