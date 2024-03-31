@@ -4,8 +4,8 @@ sr: "412.101.220.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/627"
 title: "Ordonnance du SEFRI du 12 octobre 2017 sur la formation professionnelle initiale de mécatronicienne d'automobiles/mécatronicien d'automobiles avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-627-20180101-fr-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-627-20240401-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de mécatronicienne d’automobiles/mécatronicien d’automobiles avec certificat fédéral de capacité (CFC)*
 
-du 12 octobre 2017 (État le 1<sup>er</sup> janvier 2018)
+du 12 octobre 2017 (État le 1<sup>er</sup> avril 2024)
 
 | 46321 | Mécatronicienne d’automobiles CFC/ Mécatronicien d’automobiles CFC Automobil-Mechatronikerin EFZ/Automobil-Mechatroniker EFZ Meccatronica d’automobili AFC/Meccatronica d’automobili AFC |
 |---|---|
@@ -22,7 +22,7 @@ du 12 octobre 2017 (État le 1<sup>er</sup> janvier 2018)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
 arrête:
 
@@ -67,8 +67,6 @@ Les mécatroniciens d’automobiles de niveau CFC peuvent choisir entre les orie
 <sup>3</sup> Tous les lieux de formation contribuent à l’acquisition des compétences opérationnelles par les personnes en formation. Ils coordonnent les contenus de la formation et des procédures de qualification.
 
 ###### Art. 4 Compétences opérationnelles
-
-<sup>1</sup>
 
 La formation comprend les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
 
@@ -126,11 +124,11 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés à l’annexe 2 du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés à l’annexe 2 du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies à l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-<sup>6</sup> Des mesures particulières doivent être prises pour l’utilisation de substances et de préparations conformément à l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^4].
+<sup>6</sup> Des mesures particulières doivent être prises pour l’utilisation de substances et de préparations conformément à l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^6].
 
 # Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
@@ -156,7 +154,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent admettre des langues d’enseignement supplémentaires.
 
@@ -193,7 +191,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^6], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -206,7 +204,7 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement;
 - c. définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
-- d. détaille les aptitudes et les connaissances requises pour l’utilisation de substances et de préparations conformément à l’ordonnance du DETEC du 28 juin 2005 relative au permis pour l’utilisation de fluides frigorigènes[^7].
+- d. détaille les aptitudes et les connaissances requises pour l’utilisation de substances et de préparations conformément à l’ordonnance du DETEC du 28 juin 2005 relative au permis pour l’utilisation de fluides frigorigènes[^9].
 
 <sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité avec indication des sources.
 
@@ -313,7 +311,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 5 | Diagnostic des systèmes mécatroniques | 50 min |  | 16⅔ % |
 | 6 | Synthèse des domaines de compétences <br>opérationnelles 1 à 5 (entretien professionnel) |  | 45 min | 16⅔ % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -403,13 +401,13 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 - d. 1 représentant des partenaires sociaux;
 - e. au moins 1 représentant de la Confédération et au moins 1 représentant des cantons.
 
-<sup>2</sup> La composition doit également:
+<sup>2</sup>
 
-a. tendre à une représentation paritaire des sexes;
+La composition doit également:
 
-b. garantir une représentation équitable des régions linguistiques;
-
-c. garantir une représentation des orientations.
+- a. tendre à une représentation paritaire des sexes;
+- b. garantir une représentation équitable des régions linguistiques;
+- c. garantir une représentation des orientations.
 
 <sup>3</sup> La commission s’auto-constitue.
 
@@ -439,7 +437,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -455,10 +453,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
 [^1]: *Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 814.81
-[^5]: RS 412.101.241
-[^6]: Plan de formation du 12 oct. 2017 relatif à l’O du SEFRI sur la formation professionnelle initiale de mécatronicienne d’automobiles/mécatronicien d’automobiles avec certificat fédéral de capacité (CFC) disponible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^7]: RS 814.812.38
-[^8]: RS 412.101.241
-[^9]: [RO 2007 725]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^4]: RS 822.115
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^6]: RS 814.81
+[^7]: RS 412.101.241
+[^8]: Plan de formation du 12 oct. 2017 relatif à l’O du SEFRI sur la formation professionnelle initiale de mécatronicienne d’automobiles/mécatronicien d’automobiles avec certificat fédéral de capacité (CFC) disponible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: RS 814.812.38
+[^10]: RS 412.101.241
+[^11]: [RO 2007 725]
