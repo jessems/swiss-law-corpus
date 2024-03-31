@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "641.2"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.2/versions/2655/show_as_json"
+version: "2024-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.2/versions/2759/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17744"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Halten von Hunden
 
 (HundeG)
 
-vom 05.12.1983 (Stand 01.05.2023)
+vom 05.12.1983 (Stand 01.04.2024)
 
 ###### § 1 Grundsätze
 
@@ -31,7 +31,7 @@ vom 05.12.1983 (Stand 01.05.2023)
 
 ###### § 1b \* Hundeerziehungskurs
 
-<sup>1</sup> Wer einen Hund mit einem Erwachsenengewicht von mindestens 15 Kilogramm hält, muss innerhalb eines Jahres nach Anschaffung des Tieres einen Kurs über eine anerkannte praktische Hundeerziehung besuchen.
+<sup>1</sup> Wer einen Hund hält, muss innerhalb eines Jahres nach Anschaffung des Tieres einen Kurs über eine anerkannte praktische Hundeerziehung besuchen. \*
 
 <sup>2</sup> Der Regierungsrat regelt die Anerkennung.
 
@@ -249,6 +249,7 @@ ABl. 51/1983
 | Erlass | 05.12.1983 | 01.01.1985 | Erstfassung | ABl. 51/1983 |
 | § 1a | 12.09.2007 | 01.01.2008 | eingefügt | ABl. 38/2007 |
 | § 1b | 12.09.2007 | 01.01.2008 | eingefügt | ABl. 38/2007 |
+| § 1b Abs. 1 | 06.12.2023 | 01.04.2024 | geändert | ABl. 50/2023 |
 | § 2 Abs. 2 | 12.09.2007 | 01.01.2008 | eingefügt | ABl. 38/2007 |
 | § 3 Abs. 2<sup>bis</sup> | 23.11.2022 | 01.05.2023 | eingefügt | ABl. 48/2022 |
 | § 3a | 12.09.2007 | 01.01.2008 | eingefügt | ABl. 38/2007 |
