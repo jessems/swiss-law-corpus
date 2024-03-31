@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "184.150"
 title: "Regolamento sulla gestione finanziaria e sulla contabilità dei comuni"
 lang: "it"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226424/it"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238787/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19675"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla gestione finanziaria e sulla contabilità dei comuni
 (RGFCC)
-del 22 maggio 2019 (stato 1° marzo 2023)
+del 22 maggio 2019 (stato 1° aprile 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge organica comunale del 10 marzo 1987 (LOC),
@@ -26,9 +26,9 @@ Art. 1
 Ricavi e spese necessitano di una base legale.
 Equilibrio finanziario
 (art. 151 cpv. 1, art. 159 cpv. 3 LOC)
-Art. 2
-Il conto economico deve essere pareggiato a medio termine. Il capitale proprio non può
-essere negativo per più di quattro anni consecutivi.
+Art. 21
+II conto economico deve essere pareggiato a medio termine. Il capitale proprio non può
+contenere un disavanzo di bilancio per più di quattro anni.
 Parsimonia
 (art. 151 cpv. 1 LOC)
 Art. 3
@@ -64,14 +64,18 @@ ordinata catalogazione dei giustificativi, compresi quelli delle operazioni di c
 dettaglio per una corretta applicazione delle norme riguardanti la gestione finanziaria e la contabilità.
 5Il manuale è vincolante per i comuni.
 Piano finanziario
-(art. 152 LOC)
+1
 
+Art. modificato dal R 6.3.2024; in vigore dal 1.4.2024 - BU 2024, 70.
 1
 
 184.150
+(art. 152 LOC)
+1Il piano finanziario deve dare indicazioni sull’evoluzione del conto economico, degli
 Art. 8
-Il piano finanziario deve dare indicazioni sull’evoluzione del conto economico, degli
 investimenti e del bilancio.
+2Il piano finanziario si deve estendere come minimo per quattro anni oltre quello in cui viene
+approvato.2
 Capitolo secondo
 Struttura del modello contabile
 Piano dei conti
@@ -115,7 +119,8 @@ amministrazione è affidata al comune, è da integrare in quella comunale.
 rendiconto.
 3Se il fine del legato non può più essere adempiuto, a causa di insufficienza di mezzi o di disposizioni
 non più attuabili o desuete, il comune può deciderne il cambiamento dello scopo, avuto riguardo
-dell’intenzione originale, oppure lo scioglimento.
+dell’intenzione originale, oppure lo scioglimento. In tal caso la decisione può avvenire in sede di
+approvazione dei conti consuntivi.3
 Fondi del capitale proprio - Servizi autofinanziati
 (art. 160 LOC)
 1I servizi di approvvigionamento idrico e di raccolta ed eliminazione dei rifiuti devono
@@ -127,7 +132,17 @@ capitale proprio.
 3Tutti i costi ed i ricavi dei servizi dei capoversi precedenti sono iscritti in uno specifico centro costo;
 l’eccedenza annuale di costi o ricavi è da attribuire integralmente al rispettivo fondo del capitale
 proprio.
+2
+3
+
+2
+
+Cpv. introdotto dal R 6.3.2024; in vigore dal 1.4.2024 - BU 2024, 70.
+Cpv. modificato dal R 6.3.2024; in vigore dal 1.4.2024 - BU 2024, 70.
+
+184.150
 4Tali servizi devono rispettare il principio dell’equilibrio finanziario ai sensi dell’art. 2. I relativi fondi
+
 non possono essere negativi per più di 4 anni.
 Contabilità dei cespiti. Inventario
 (art. 161 LOC)
@@ -135,12 +150,8 @@ Contabilità dei cespiti. Inventario
 Art. 14
 sono registrati nella contabilità dei cespiti; l’obbligo non sussiste per investimenti contabilizzati nel
 conto economico perché inferiori al limite di attivazione di cui all’art. 10.
-2
-
-184.150
 2La contabilità dei cespiti assume anche la funzione di inventario dei beni comunali; a tale scopo il
 municipio può prevederne un completamento secondo le necessità del comune.
-
 Capitolo terzo
 Beni comunali, criteri di valutazione e ammortamenti
 Valutazione periodica dei beni patrimoniali
@@ -148,8 +159,8 @@ Valutazione periodica dei beni patrimoniali
 1I beni patrimoniali finanziari sono rivalutati ogni anno al valore venale, secondo quanto
 Art. 15
 indicato dal manuale.
-2I beni patrimoniali materiali sono rivalutati ogni 4 anni secondo il valore venale. È ammesso
-avvalersi del valore di stima ufficiale moltiplicato per il fattore 1,5.
+2I beni patrimoniali materiali sono rivalutati almeno ogni quattro anni secondo il valore venale. È
+ammesso avvalersi del valore di stima ufficiale moltiplicato per il fattore 1,5.4
 3Le rivalutazioni dei capoversi precedenti sono registrate in contropartita del conto economico.
 Valutazione delle partecipazioni amministrative
 (art.164 cpv. 2 LOC)
@@ -165,14 +176,14 @@ utilizzo.
 2L’ammortamento si effettua la prima volta nell’anno seguente a quello dell’inizio del loro utilizzo. Il
 municipio decide il tasso di ammortamento da applicare al valore iniziale netto, nel rispetto dei
 parametri dell’allegato 1; per fondati motivi, la Sezione degli enti locali può autorizzare una deroga
-agli stessi.1
+agli stessi.5
 3Il valore iniziale netto corrisponde al costo di acquisizione o costruzione dedotte le entrate.
 4I tassi del cpv. 2 sono fissati al momento della decisione di investimento e rimangono invariati fino
 ad ammortamento completo. È riservato l’art. 165 cpv. 3 LOC (ammortamenti non pianificati).
 5Il messaggio sul credito di investimento indica la durata di vita e il tasso di ammortamento previsti.
 Se necessario l’opera va suddivisa in singole parti con durata di vita differenziata.
 6Le opere di approvvigionamento idrico sono ammortizzate secondo lo stesso sistema, applicando
-i parametri dell’allegato 2.2
+i parametri dell’allegato 2.6
 7Gli impianti e le infrastrutture per la produzione e la distribuzione dell’elettricità, del gas o di altri
 servizi industriali sono ammortizzati applicando le raccomandazioni in materia di ammortamento
 delle rispettive organizzazioni settoriali.
@@ -185,24 +196,25 @@ prettamente commerciali, comportanti di regola un rischio economico e rivolte pr
 conseguimento di un lucro nell’ambito dell’economia di mercato.
 Capitolo quarto
 Preventivo
+
+Cpv. modificato dal R 6.3.2024; in vigore dal 1.4.2024 - BU 2024, 70.
+Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+6 Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+4
+5
+
+3
+
+184.150
 Allestimento
 (art. 169 cpv. 1 LOC)
 1II preventivo va presentato conformemente al piano dei conti armonizzato ed è
 Art. 19
 accompagnato con un messaggio municipale con la giustificazione delle proposte.
 2Al messaggio sul preventivo va allegata la documentazione prevista per la presentazione del
-consuntivo all’art. 22, limitatamente alle lettere a - d, opportunamente adattate.3
+consuntivo all’art. 22, limitatamente alle lettere a - d, opportunamente adattate.7
 3Spese e ricavi prevedibili, compresi interessi e ammortamenti derivanti da investimenti non ancora
 votati, per i quali al momento della presentazione del preventivo manca ancora la necessaria base
-Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-3 Cpv. modificato dal R 25.1.2023; in vigore dal 1.3.2023 - BU 2023, 23.
-1
-2
-
-3
-
-184.150
 legale, sono da evidenziare nel messaggio e non vanno utilizzati fino al momento in cui la base
 legale entra in vigore.
 Previsione di spesa globale
@@ -227,7 +239,7 @@ accompagnato da un messaggio municipale che deve fornire informazioni sulle prin
 rispetto al preventivo; in particolare deve evidenziare e giustificare i sorpassi di credito delle singole
 voci.
 2Il messaggio deve dare indicazioni anche sul bilancio, nonché sul conto degli investimenti con
-particolare riguardo alle opere terminate e liquidate nell’anno in esame.4
+particolare riguardo alle opere terminate e liquidate nell’anno in esame.8
 Documentazione da allegare
 (art. 173 cpv. 2 LOC)
 1Al messaggio sul consuntivo va allegata la seguente documentazione:
@@ -242,7 +254,7 @@ c) la ricapitolazione per genere di conto a 4 cifre, con totali a 3 e a 2 cifre 
 del conto degli investimenti e del bilancio, con i confronti come alla lettera b);
 d) la ricapitolazione per dicasteri del conto economico e del conto degli investimenti con i subtotali
 fino all’ultimo grado di suddivisione ed i confronti come alla lettera b);
-e) la tabella riassuntiva dei cespiti;5
+e) la tabella riassuntiva dei cespiti;9
 f) la tabella del controllo dei crediti di investimento, con in particolare gli importi utilizzati e ancora
 da utilizzare e, se possibile, una previsione di consuntivo;
 g) la tabella dei debiti;
@@ -251,8 +263,19 @@ i)
 l’elenco degli impegni eventuali;
 j)
 la tabella delle partecipazioni;
-k) …;6
+k) …;10
+Cpv. modificato dal R 25.1.2023; in vigore dal 1.3.2023 - BU 2023, 23.
+Cpv. introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+9 Lett. modificata dal R 25.1.2023; in vigore dal 1.3.2023 - BU 2023, 23.
+10 Lett. abrogata dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+7
+8
+
+4
+
+184.150
 l)
+
 il conto dei flussi dei mezzi liquidi per il fondo «liquidità e piazzamenti a breve termine» (no.
 100);
 m) la tabella riassuntiva delle imposte da incassare;
@@ -263,22 +286,11 @@ o) un’analisi finanziaria con il calcolo dei seguenti indicatori finanziari:
 – quota delle spese per interessi
 – debito pubblico netto I pro capite
 – quota degli investimenti
-Cpv. introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-Lett. modificata dal R 25.1.2023; in vigore dal 1.3.2023 - BU 2023, 23.
-6 Lett. abrogata dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-4
-5
-
-4
-
-184.150
 – quota di capitale proprio;
-eventuali indicazioni supplementari che permettano una migliore valutazione dello stato del
+p) eventuali indicazioni supplementari che permettano una migliore valutazione dello stato del
 patrimonio, delle finanze e delle entrate, nonché dei rischi finanziari (contratti leasing finanziario
 non attivati, ecc.).
 2Il regolamento comunale può prevedere altri allegati.
-p)
-
 Capitolo sesto
 Crediti di investimento
 Messaggi relativi a investimenti rilevanti
@@ -297,7 +309,7 @@ Il termine dell’art. 13 cpv. 3 LOC è rispettato se entro la sua scadenza iniz
 del credito.
 Credito quadro
 (art. 175 LOC)
-Art. 267 1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
+Art. 2611 1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
 programma generale la cui realizzazione è attuabile a tappe, quali la costruzione e/o la
 manutenzione straordinaria di strade, di sistemi di evacuazione e smaltimento delle acque, di
 impianti di approvvigionamento idrico, elettrico o del gas o di altre opere strutturali, come pure
@@ -321,21 +333,22 @@ preventivi con margine di errore di +/- 20% in base ai regolamenti emanati dalla
 degli ingegneri e degli architetti (SIA).
 Sorpasso di credito e del limite di delega
 (art. 176 e 13 cpv. 2 LOC)
+11
+
+Art. modificato dal R 5.2.2020; in vigore dal 1.4.2020 - BU 2020, 32.
+5
+
+184.150
 1Per la determinazione del sorpasso di credito fa stato l’importo lordo globale del credito
 Art. 28
 sottoposto per approvazione iniziale in rapporto alla spesa lorda globale di liquidazione, anche
 quando il credito o l’opera sono suddivisi in più parti.
 2In caso di superamento dei limiti di delega secondo l’art. 13 cpv. 2 LOC, il legislativo va coinvolto
 secondo le regole dell’art. 176 cpv. 2 e 3 LOC.
+
 Capitolo settimo
 Moltiplicatore di imposta
 Disavanzo di bilancio
-7
-
-Art. modificato dal R 5.2.2020; in vigore dal 1.4.2020 - BU 2020, 32.
-5
-
-184.150
 (art. 159 cpv. 3 e 178 cpv. 2 LOC)
 1In presenza di un disavanzo di bilancio, in occasione dell’approvazione del prossimo
 Art. 29
@@ -385,7 +398,12 @@ del comune. Per la presentazione dei conti, dei preventivi e dei consuntivi fann
 riferimento valide per i comuni, se applicabili.
 2Essa deve permettere la determinazione del risultato effettivo di ognuno dei servizi gestiti
 dall’azienda, tenendo conto di tutti i relativi costi e ricavi.
+
+6
+
+184.150
 3In deroga ai capoversi 1 e 2 il regolamento dell’azienda può prevedere la tenuta di una contabilità
+
 aziendale speciale se una corretta gestione commerciale e leggi o direttive settoriali lo esigono. È
 tuttavia riservato il capoverso 1 per la presentazione dei conti al legislativo.
 Piano finanziario
@@ -397,10 +415,6 @@ Rapporti con il comune - Tasso d’interesse
 Art. 35
 Sui debiti o sui crediti a lungo termine dell’azienda nei confronti del comune è calcolato
 un interesse analogo al tasso mediamente corrisposto dal comune sui suoi debiti onerosi.
-6
-
-184.150
-
 Rapporti con il comune - Deroghe al principio di causalità
 (art. 192e cpv. 3 LOC)
 1Una partecipazione finanziaria del comune alla gestione di un servizio assunto tramite
@@ -452,29 +466,20 @@ Abrogazione
 Art. 40
 Il regolamento sulla gestione finanziaria e sulla contabilità dei comuni del 30 giugno 1987
 è abrogato.
+7
+
+184.150
+
 Entrata in vigore
 Art. 41
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
 il 1° luglio 2019.
 Pubblicato nel BU 2019, 172.
-Allegato 18
-8
-
-Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-7
-
-184.150
+Allegato 112
 Tassi di ammortamento su beni amministrativi
 (art. 17 cpv. 2)
 Investimento
 
-a) terreni
-
-Tasso di
-Tasso di
-ammortamento ammortamento
-minimo
-massimo
 0%
 
 2%
@@ -485,7 +490,6 @@ equivalente
 (anni)
 50 e oltre
 
-b) strade e piazze
 - nuove strade o lavori equivalenti
 
 2,5%
@@ -556,6 +560,16 @@ b) strade e piazze
 
 4-5
 
+a) terreni
+
+Tasso di
+Tasso di
+ammortamento ammortamento
+minimo
+massimo
+
+b) strade e piazze
+
 c) sistemazione corsi d’acqua e laghi
 
 d) altre opere del genio civile
@@ -592,9 +606,6 @@ opere di protezione dalle valanghe
 
 15 - 20
 
-g) costruzioni edili
-h) boschi e lavori forestali
-
 i)
 
 mobili, veicoli, macchinari, attrezzature
@@ -621,6 +632,9 @@ veicoli speciali
 
 4-5
 
+g) costruzioni edili
+h) boschi e lavori forestali
+
 m) materiale informatico (HW e SW)
 
 10%
@@ -640,7 +654,7 @@ q) contributi per investimenti di terzi
 
 secondo la durata di utilizzo del bene finanziato
 
-Allegato 29
+Allegato 213
 Tassi di ammortamento su investimenti del settore dell’approvvigionamento idrico
 (art. 17 cpv. 6)
 
@@ -648,18 +662,8 @@ a) manufatti: sorgenti, pozzi di captazione, serbatoi,
 stazioni di pompaggio, camere di rottura e di
 distribuzione, condotte
 b) armature idrauliche: serbatoi, stazioni di pompaggio,
-camere di rottura e di distribuzione
-c) istallazioni di trattamento e disinfezione dell’acqua
-d) apparecchiatura di misurazione (inclusi contatori), di
-comando e di regolazione
-e) materiale informatico (HW e SW) e di telecomunicazione
-f) terreni non edificati
-g) mobili, veicoli, macchinari, attrezzature
-h) studi e progetti generali (PGA)
-i) concessioni e diritti
-l) altre spese attivate
-m) opere dismesse e diritti giunti a scadenza
-9
+12
+13
 
 8
 
@@ -676,6 +680,22 @@ utilizzo (anni)
 5%
 
 20
+
+Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+
+184.150
+camere di rottura e di distribuzione
+c) istallazioni di trattamento e disinfezione dell’acqua
+d) apparecchiatura di misurazione (inclusi contatori), di
+comando e di regolazione
+e) materiale informatico (HW e SW) e di telecomunicazione
+f) terreni non edificati
+g) mobili, veicoli, macchinari, attrezzature
+h) studi e progetti generali (PGA)
+i) concessioni e diritti
+l) altre spese attivate
+m) opere dismesse e diritti giunti a scadenza
 
 5%
 6,5%
@@ -694,10 +714,6 @@ utilizzo (anni)
 secondo la loro durata
 secondo la loro durata
 azzeramento immediato
-
-Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-
-184.150
 del valore residuo
 
 9
