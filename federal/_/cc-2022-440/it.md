@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/440"
 title: "Ordinanza della SEFRI del 20 luglio 2022 sulla formazione professionale di base nel campo professionale «tecnica della costruzione» con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/440/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-440-20230101-it-xml-5.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/440/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2022-440-20240401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>nel campo professionale «tecnica della costruzione» <br>con certificato federale di formazione pratica (CFP)
 
-del 20 luglio 2022 (Stato 1° gennaio 2023)
+del 20 luglio 2022 (Stato 1° aprile 2024)
 
 | 47606 | Addetta agli impianti di riscaldamento CFP / <br>Addetto agli impianti di riscaldamento CFP Heizungspraktikerin EBA / Heizungspraktiker EBA Aide en chauffage AFP |
 |---|---|
@@ -22,7 +22,7 @@ del 20 luglio 2022 (Stato 1° gennaio 2023)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4*a* capoverso 1[^3] dell’ordinanza del 28 settembre 2007[^4] sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -199,7 +199,7 @@ La formazione di addetto ai lavori di lattoneria CFP prevede, nei campi di compe
 
 <sup>3</sup> Tutti i luoghi di formazione trasmettono alle persone in formazione conoscenze in materia di sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4*a* capoverso 1[^5] OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
 <sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
@@ -225,7 +225,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -253,7 +253,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 12
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro per ognuna delle quattro professioni.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro per ognuna delle quattro professioni.
 
 <sup>2</sup>
 
@@ -266,7 +266,8 @@ I piani di formazione:
   - 3. il livello richiesto per la professione;
 - b. precisano i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente;
 - c. determinano quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione.
-- [tab] <sup>3</sup> Ai piani di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
+
+<sup>3</sup> Ai piani di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
@@ -279,7 +280,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 - c. titolo della formazione professionale superiore in ambito pertinente;
 - d. diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
 
-**Art. 14** Numero massimo di persone in formazione in azienda
+###### Art. 14 Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -388,7 +389,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Fabbricazione degli elementi di lattoneria (b.2–b.3) Montaggio degli elementi di lattoneria, dei profilati in lamiera e dei componenti prefabbricati | 65 % |
 | 3 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -492,15 +493,17 @@ Essa svolge in particolare i compiti seguenti:
 
 <sup>1</sup> È responsabile dei corsi aziendali l’associazione «suissetec».
 
-- [tab] <sup>2</sup> In collaborazione con le organizzazioni del mondo del lavoro competenti, i Cantoni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli stessi.
-- [tab] <sup>3</sup> I Cantoni disciplinano con l’ente responsabile l’organizzazione e lo svolgimento dei corsi interaziendali.
-- [tab] <sup>4</sup> Le autorità cantonali competenti hanno il diritto di accedere ai corsi in qualsiasi momento.
+<sup>2</sup> In collaborazione con le organizzazioni del mondo del lavoro competenti, i Cantoni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli stessi.
+
+<sup>3</sup> I Cantoni disciplinano con l’ente responsabile l’organizzazione e lo svolgimento dei corsi interaziendali.
+
+<sup>4</sup> Le autorità cantonali competenti hanno il diritto di accedere ai corsi in qualsiasi momento.
 
 # Sezione 11: Disposizioni finali
 
 ###### Art. 28 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 12 dicembre 2007<sup>[^7]</sup> sulla formazione professionale di base Addetta alla tecnica della costruzione / Addetto alla tecnica della costruzione con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI del 12 dicembre 2007<sup>[^9]</sup> sulla formazione professionale di base Addetta alla tecnica della costruzione / Addetto alla tecnica della costruzione con certificato federale di formazione pratica (CFP) è abrogata.
 
 ###### Art. 29 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -516,8 +519,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2023.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: I piani del 20 luglio 2022 sono disponibili sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
+[^4]: RS 822.115
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: [RU 2008 115; 2017 7331 n. I 52 e II 52]
+[^7]: I piani del 20 luglio 2022 sono disponibili sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^8]: RS 412.101.241
+[^9]: [RU 2008 115; 2017 7331 n. I 52 e II 52]
