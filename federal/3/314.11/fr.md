@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240101-fr-xml-3.xml"
+version: "2024-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240401-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (État le 1<sup>er</sup> janvier 2024)
+du 16 janvier 2019 (État le 1<sup>er</sup> avril 2024)
 
 Le Conseil fédéral suisse,
 
@@ -33,7 +33,9 @@ Les contraventions punies dans la procédure de l’amende d’ordre et les mont
 
 ###### Art. 2 Concours d’infractions dans les domaines de la circulation routière et de la navigation intérieure
 
-<sup>1</sup> Lorsqu’un prévenu commet une infraction aux prescriptions de la circulation routière réprimée par plusieurs amendes d’ordre, celles-ci sont cumulées pour constituer une amende globale, sauf si ladite personne
+<sup>1</sup>
+
+Lorsqu’un prévenu commet une infraction aux prescriptions de la circulation routière réprimée par plusieurs amendes d’ordre, celles-ci sont cumulées pour constituer une amende globale, sauf si ladite personne:
 
 - a. commet, lors du stationnement ou de l’arrêt de son véhicule automobile à un endroit où l’arrêt est interdit, une autre contravention touchant les véhicules à l’arrêt selon l’annexe 1, ch. 2;
 - b. est responsable des faits, tant en qualité de détenteur que de conducteur du véhicule selon l’annexe 1, ch. 4 et 5;
@@ -521,6 +523,7 @@ Annexe 1
 | 1. la sonnette prescrite pour les cyclomoteurs (art. 178*b*, al. 1, 179*b*, al. 2, et 181*a*, al. 4, OETV) | 20 |
 | 2. catadioptre fixé à demeure (art. 178*a*, al. 2, et 217, al. 1, OETV) | 40 |
 | 3. le miroir rétroviseur prescrit pour les cyclomoteurs (art. 179*b*, al. 1, OETV) | 20 |
+| 4. le compteur de vitesse prescrit (art. 178*b,*al. 3, et 222*q* OETV) | 20 |
 | 704. Pneu dont l’état est défectueux (art. 175, al. 1, 178, al. 2, et 214, al. 1, OETV) amende par roue | 20 |
 | 8. Passagers |  |
 | 800. 1. Passager ne portant pas la ceinture de sécurité (art. 3*a*, al. 1, OCR) | 60 |
