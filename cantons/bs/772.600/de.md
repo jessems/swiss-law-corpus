@@ -1,592 +1,682 @@
 ---
 jurisdiction: "BS"
 number: "772.600"
-title: "Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend die Abgabe von Fernwärme"
+title: "Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend die Abgabe von Fernwärme"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/223004/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/250190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3744"
 format: "pdf"
 ---
 
-Abgabe von Fernwärme: Ausführungsbestimmungen
+Energie- und Wasserversorgung
 
 772.600
 
-Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend
+Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend
 die Abgabe von Fernwärme
-1)
-
-Vom 28. November 2011 (Stand 1. Februar 2020)
+Vom 1. September 2022 (Stand 1. April 2024)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes über die Industriellen Werke Basel
-(IWB-Gesetz) vom 11. Februar 2009 2),
+(IWB-Gesetz) vom 11. Februar 2009 1),
 beschliesst:
 
-I. Gegenstand
+1. Gegenstand
 § 1
-Diese Ausführungsbestimmungen gelten für die Versorgung mit Fernwärme durch die Industriellen
+Diese Ausführungsbestimmungen gelten für die Versorgung mit Fernwärme durch IWB Industrielle
 Werke Basel (IWB).
 1
 
-II. Allgemeine Bestimmungen
+2. Allgemeine Bestimmungen
 § 2
 
-1. Benützerin und Benützer
+Begriffe
 
-Benützerin oder Benützer im Sinne dieser Ausführungsbestimmungen ist jede oder jeder, die oder der
-von den IWB mit eigener Abrechnung Fernwärme bezieht.
+Kundin und Kunde: jede natürliche oder juristische Person, deren Grundstück mit Fernwärme von
+IWB erschlossen ist bzw. erschlossen werden soll oder durch IWB mittels eigener Abrechnung mit
+Fernwärme versorgt wird bzw. versorgt werden soll.
+2
+Grundstück: Jede Parzelle oder Baurechtsparzelle.
+3
+Fernwärme: Leitungsgebundene Wärme gemäss IWB-Gesetz.
 1
 
 § 3
+
+Fernwärmeversorgungsgebiet
+
+Das Fernwärmeversorgungsgebiet richtet sich nach der Zuweisung des Regierungsrates gemäss
+§ 1 Abs. 2bis IWB-Gesetz.
 1
-
-2. Nahbereich der Fernwärmeversorgung
-
-Eine Liegenschaft befindet sich im Nahbereich der Fernwärmeversorgung,
-a)
-wenn sie an eine Strasse grenzt, in der eine Versorgungsleitung der Fernwärme verlegt
-ist, oder
-b)
-wenn sie sich innerhalb des für die Fernwärmeversorgung ausgeschiedenen Gebietes
-(sog. «rotes Gebiet») liegt und die Nachbarliegenschaft bereits an das Fernwärmenetz
-angeschlossen ist.
 
 § 4
 
-3. Schutz der Anlagen
+Schutz der Anlagen
 
-Die Grund- bzw. Hauseigentümerschaft hat die nötigen Massnahmen zu treffen, damit die auf seinem
+Die Kundin oder der Kunde hat die nötigen Massnahmen zu treffen, damit die auf ihrem oder seinem
 Grundstück liegenden Teile der Anschlussleitung sowie die Messeinrichtungen vor Beschädigungen
-geschützt werden. Insbesondere dürfen über den erdverlegten Leitungen keine Bauten erstellt und keine Bäume gepflanzt werden.
+geschützt werden. Insbesondere dürfen über den erdverlegten Leitungen weder Bauten errichtet, Bäume gepflanzt noch Grabungen vorgenommen werden. Für Bauten ist jederzeit ein Abstand von mindestens 1 m und für Bäume jederzeit ein Abstand von 2.50 m zum Graben- und Baugrubenrand, der
+für die Erstellung, Erneuerung oder Instandsetzung der Leitungen benötigt wird, einzuhalten.
+2
+Die Kundin oder der Kunde hat vor jeder Bautätigkeit, die Auswirkungen auf die Leitungen der Fernwärmeversorgung haben könnte, eine Planerhebung der IWB Werkleitungen einzuholen.
 1
 
 § 5
 
-4. Verhalten bei Störungen
+Verhalten bei Störungen
 
-Störungen und ausserordentliche Vorkommnisse an Anlagen und Installationen sind den IWB von
-den Betroffenen unverzüglich zu melden.
-1
-
-§ 6
-
-5. Ersatzvornahme
-
-Die IWB ordnen die Beseitigung rechtswidriger Zustände an. Leistet der Pflichtige dieser Anordnung
-nicht Folge, so lassen die IWB die Arbeiten ausführen. Bei Gefahr handeln sie ohne Verzug. Die
-Kosten trägt der Pflichtige.
+Störungen und ausserordentliche Vorkommnisse an Anlagen und Installationen der Fernwärmeversorgung sind von der Kundin oder dem Kunden unverzüglich der Netzleitstelle von IWB zu melden.
 1
 
 1)
-2)
 
-Gebührentarif (Anhang) vom Regierungsrat genehmigt am 31. 1. 2012.
-SG 772.300.
+SG 772.300
 
 1
 
-Abgabe von Fernwärme: Ausführungsbestimmungen
+Energie- und Wasserversorgung
+
+§ 6
 
 772.600
 
-Mangelhafte Einrichtungen, die Personen oder Sachen gefährden, können durch Beauftragte der IWB
-ohne vorherige Mahnung vom Versorgungsnetz abgetrennt oder plombiert werden.
+Ersatzvornahme
+
+IWB ordnet die Beseitigung rechtswidriger Zustände an. Leistet die oder der Pflichtige dieser Anordnung nicht Folge, so lässt IWB die Arbeiten ausführen. Bei Gefahr handelt IWB ohne Verzug. Die
+Kosten trägt die oder der Pflichtige.
 2
+Mangelhafte Einrichtungen, die Personen oder Sachen gefährden, können durch IWB oder deren Beauftragte ohne vorherige Mahnung vom Versorgungsnetz abgetrennt oder plombiert werden.
+1
 
 § 7
 
-6. Inanspruchnahme von Privatareal
+Inanspruchnahme von Privatareal
 
-Muss für Anlagen der Fernwärmeversorgung (Leitungen, Armaturenschächte und dergleichen) Privatareal in Anspruch genommen werden, so können die dazu erforderlichen Rechte durch Enteignung
-erworben werden, falls ein freihändiger Erwerb nicht möglich ist. Soweit die Anlagen dem belasteten
-Grundstück dienen, sind sie entschädigungslos zu dulden.
+Muss für Anlagen der Fernwärmeversorgung (Leitungen, Armaturenschächte und dergleichen) Privatareal in Anspruch genommen werden, so können die dazu erforderlichen Rechte durch Vertrag oder
+Enteignung (§ 32 IWB-Gesetz) erworben werden. Soweit die Anlagen dem belasteten Grundstück dienen, sind diese entschädigungslos zu dulden.
 2
-Vorbehalten bleibt § 21 Abs. 1.
+Allfällige Durchleitungsrechte für Anschlussleitungen sind von der Kundin oder dem Kunden zu beschaffen (vgl. auch § 21 Abs. 1).
 1
 
 § 8
 
-7. Allgemeines Zutrittsrecht
+Allgemeines Zutritts- und Zugangsrecht
 
-Den zuständigen Organen der IWB ist der Zutritt zu den Anschlussleitungen, den Hausinstallationen
-und den Messeinrichtungen zu angemessener Zeit, in Sonderfällen wie z.B. Störungen jederzeit, zu ermöglichen.
+IWB oder deren Beauftragten ist der Zutritt zu den Anlagen der Fernwärmeversorgung, während den
+ordentlichen Arbeitszeiten, bei besonderen Ereignissen wie z.B. Störungen jederzeit, zu ermöglichen.
+2
+Der Zugang zu dem Übergabepunkt, den Stationsventilen, allfälligen Absperrarmaturen und den
+Mess- und Kontrolleinrichtungen ist stets frei und zugänglich zu halten. Kosten für Freilegungen oder
+das Zugänglichmachen sind von der Kundin oder dem Kunden des betroffenen Gebäudes zu tragen.
+3
+Soweit notwendig und sinnvoll, kann die Kundin oder der Kunde, nach gegenseitiger Absprache,
+IWB gestatten, an einer geeigneten Stelle einen Schlüsselkasten zur Deponierung der für den zum Zugang erforderlichen Schlüssel anzubringen.
 1
 
 § 9
 
-8. Auskünfte
+Auskünfte
 
-Die von den IWB bezeichneten Stellen erteilen auf Wunsch unentgeltlich Auskunft über die Einrich tung von Anlagen, über Anwendungsmöglichkeiten der Fernwärme, über die Wirtschaftlichkeit, über
-Sicherheitsvorschriften sowie über Tariffragen.
+IWB erteilt auf Wunsch unentgeltlich Auskunft über Fragen im Zusammenhang mit der Fernwärme versorgung und den Fernwärmetarifen.
 1
 
 § 10
 1
 
-9. Reklamationen
+Reklamationen
 
-Reklamationen sind schriftlich an die Geschäftsleitung der IWB zu richten.
+Reklamationen sind schriftlich an IWB zu richten.
 
-III. Versorgungsnetz
+3. Versorgungsnetz
 § 11
 
-1. Umschreibung
+Umschreibung
 
-Das Versorgungsnetz besteht aus Versorgungsleitungen und den dazugehörenden, auf Allmend liegenden Umformeranlagen, die dem Betrieb der Warmwassernetze dienen.
+Das Versorgungsnetz steht im Eigentum IWB und umfasst die Versorgungsleitungen einschliesslich
+Armaturen, Anlagen und Bauwerke der Fernwärmeversorgung wie z.B. Umform- und Beimischstationen oder Schächte.
 2
-Als Versorgungsleitungen gelten in der Regel die Fernwärmeleitungen, die nach ihrer Dimension und
-Anlage für die Speisung von Anschlussleitungen bestimmt sind.
+Als Versorgungsleitungen gelten in der Regel die Leitungen, die nach ihrer Dimension und Bauart
+für die Speisung von Anschlussleitungen bestimmt sind.
 3
 Die Versorgungsleitungen werden in der Regel auf Allmend verlegt.
 4
-Im Zweifel sowie in besonderen Einzelfällen wird die Grenze zwischen Versorgungsnetz und Anschlussleitung durch die IWB bestimmt.
+Im Zweifel sowie in besonderen Einzelfällen wird die Grenze zwischen Versorgungsnetz und Anschlussleitung durch IWB bestimmt.
 1
 
 § 12
-
-2. Arbeiten am Versorgungsnetz
-
-Arbeiten am Versorgungsnetz werden ausschliesslich durch die IWB oder ihre Beauftragten ausgeführt.
 1
 
-§ 13
+Arbeiten am Versorgungsnetz
 
-3. Änderung des Versorgungsnetzes
-
-Die IWB erweitern oder ändern ihre Anlagen innerhalb des für die Fernwärmeversorgung ausgeschiedenen Gebietes (sog. «rotes Gebiet») nur unter der Voraussetzung, dass
-a)
-keine überwiegenden öffentlichen Interessen entgegenstehen,
-b)
-genügend Fernwärme vorhanden ist und
-c)
-es sich unter Berücksichtigung des Umweltschutzes wirtschaftlich rechtfertigen lässt oder
-wenn ein Interessent für die Kosten aufkommt, die voraussichtlich durch Gebühren nicht
-gedeckt werden können.
-1
+Arbeiten am Versorgungsnetz werden ausschliesslich durch IWB oder deren Beauftragte ausgeführt.
 
 2
 
-Abgabe von Fernwärme: Ausführungsbestimmungen
+Energie- und Wasserversorgung
 
-§ 14
+§ 13
 
 772.600
 
-4. Beachtung von Sperrfristen
+Änderungen des Versorgungsnetzes
 
-Neuanschlüsse oder Arbeiten an Anschlussleitungen, die Änderungen des Versorgungsnetzes in
-Strassen und Trottoirs mit neuen Belägen bedingen, sind von den IWB terminlich soweit hinauszuschieben, bis allfällige Sperrfristen im Sinne der Verordnung über die Inanspruchnahme der Allmend
-(Allmendverordnung) vom 4. August 2009 abgelaufen sind.
+IWB kann unter Berücksichtigung der übergeordneten gesetzlichen Grundlagen das Versorgungsnetz
+unter den Voraussetzungen erweitern oder ändern, dass:
+a)
+keine überwiegenden öffentlichen Interessen entgegenstehen;
+b)
+genügend Wärmeleistung vorhanden ist;
+c)
+es sich wirtschaftlich rechtfertigen lässt oder wenn eine Interessentin oder ein Interessent
+für die Kosten aufkommt, die voraussichtlich durch Gebühren und Tarife nicht gedeckt
+werden können und
+d)
+die Erweiterung oder Änderung des Versorgungsnetzes mit dem Fernwärmeversorgungsgebiet gemäss dem Zuweisungserlass des Regierungsrates im Einklang steht.
+1
+
+§ 14
+
+Beachtung von Sperrfristen
+
+Bei Neuanschlüssen oder Arbeiten an Anschlussleitungen, die Änderungen des Versorgungsnetzes in
+Strassen und Trottoirs bedingen, hat IWB allfällige gesetzlich vorgeschriebene Aufgrabungssperren zu
+beachten.
 1
 
 § 15
 
-5. Kosten
+Kosten
 
-Die Kosten für die Erstellung, Erweiterung, Erneuerung oder Änderung des Versorgungsnetzes gehen
-zu Lasten der Jahresrechnung der IWB.
+Die Kosten für die Erstellung, den Unterhalt, die Erweiterung, Erneuerung oder Änderung des Versorgungsnetzes gehen zu Lasten von IWB und werden über die Gebühren und Tarife finanziert.
 2
-Erfolgt der Ausbau des Versorgungsnetzes im Interesse einer einzelnen Benützerin oder eines einzel nen Benützers, so hat die- oder derselbe für die Kosten aufzukommen, soweit diese nicht durch Gebühren gedeckt sind, ohne dass diese Anlageteile in sein Eigentum übergehen.
+Erfolgt der Ausbau des Versorgungsnetzes im Interesse einer einzelnen Kundin oder eines einzelnen
+Kunden, so hat sie oder er für die Kosten aufzukommen.
 3
-Die Kosten werden nach Abschluss der Arbeiten nach Aufwand in Rechnung gestellt.
+Die Kosten für die Anpassung oder Verlegung von Versorgungsleitungen, Anlagen oder Bauwerken
+des Versorgungsnetzes hat die Verursacherin oder der Verursacher sowohl im öffentlichen als auch im
+privaten Grund zu tragen.
+4
+Handelt es sich bei der Verursacherin oder dem Verursacher um eine öffentlich-rechtliche Körperschaft oder eine öffentlich-rechtliche Anstalt des Kantons Basel-Stadt bzw. einer Einwohnergemeinde
+des Kantons Basel-Stadt, so sind allfällige abweichende gesetzliche Vorschriften zu beachten.
+5
+Die Kosten werden nach Abschluss der Arbeiten in Rechnung gestellt. IWB kann vorgängig Akontozahlungen verlangen.
 1
 
 § 16
 
-6. Unterhalt
+Unterhalt
 
-Das Versorgungsnetz wird, vorbehältlich abweichender vertraglicher Regelungen, durch die IWB auf
-eigene Kosten unterhalten.
+Das Versorgungsnetz wird, vorbehältlich abweichender vertraglicher Regelungen, durch IWB unterhalten.
 1
 
-IV. Anschlussleitungen
+4. Anschlussleitungen
 § 17
 
-1. Umschreibung
+Umschreibung
 
-Als Anschlussleitung wird das für die Speisung von einzelnen Liegenschaften bestimmte Leitungsstück von der Versorgungsleitung bis und mit der Übergabestelle bezeichnet. Diese besteht aus den
-heisswasserseitigen Absperrventilen (Stationsventilen).
+Als Anschlussleitung wird die für die Versorgung eines einzelnen Grundstücks bestimmte Vor- und
+Rücklaufleitung vom Versorgungsnetz bis zum Übergabepunkt, inklusive Stationsventilen und allfälligen Absperrarmaturen, bezeichnet.
+2
+Die Stationsventile für Vor- und Rücklaufleitungen, welche die Verbindung zur Übergabestation herstellen, werden als Übergabepunkt bezeichnet. Die Anschlussleitung steht bis und mit Übergabepunkt
+im Eigentum von IWB.
+3
+IWB ist berechtigt, aufgrund von netztopologischen oder technischen Gründen den Standort des
+Übergabepunktes neu festzulegen. Kommt es zu einer solchen Änderung, informiert IWB die betroffene Kundin oder den betroffenen Kunden. Die Kundin oder der Kunde hat die Hausinstallationen
+(§§ 28 ff.) an die neuen Verhältnisse anzupassen und die damit verbundenen Kosten zu tragen.
+4
+IWB kann, insbesondere aus Sicherheitsgründen, an der Anschlussleitung weitere Absperrarmaturen
+anbringen. Dies verändert die Lage des Übergabepunktes gemäss Abs. 2 hiervor nicht.
 1
+
+3
+
+Energie- und Wasserversorgung
+
+772.600
+
+IWB ist berechtigt, sofern technisch oder wirtschaftlich erforderlich, bestehende Anschlussleitungen
+zu erneuern, entweder selbst oder durch beauftragte Dritte. Massgeblich sind die Vorgaben von IWB.
+5
 
 § 18
 
-2. Arbeiten an Anschlussleitungen
+Arbeiten an Anschlussleitungen
 
-Arbeiten an den Anschlussleitungen dürfen nur von den IWB oder ihren Beauftragten vorgenommen
-werden. Dies gilt auch für die Erstellung von Anschlussleitungen.
+Sämtliche Arbeiten an Anschlussleitungen, inklusive der Stationsventile und allfälliger Absperrarmaturen, dürfen nur von IWB oder deren Beauftragten durchgeführt werden. Dies gilt auch für die Erstellung und Änderung von Anschlussleitungen.
 2
-Erstellung und Änderung der Anschlussleitungen sind den IWB schriftlich unter Benützung der von
-den IWB zu beziehenden Formulare in Auftrag zu geben.
+Die Erstellung oder Änderung von Anschlussleitungen ist IWB schriftlich unter Verwendung des entsprechenden Formulars in Auftrag zu geben.
 3
-Von den IWB angeordnete Massnahmen hat die Grund- bzw. Hauseigentümerschaft unverzüglich
-ausführen zu lassen.
+Von IWB angeordnete Massnahmen einschliesslich der damit verbundenen Arbeiten, wie z.B. die
+Demontage und Montage von Verkleidungen jeglicher Art oder das Versetzen von Pflanzen und
+Sträuchern, hat die Kundin oder der Kunde unverzüglich in Auftrag zu geben und ausführen zu lassen
+sowie die damit verbundenen Kosten zu tragen.
 4
-Nichtbenutzte Anschlussleitungen werden von den IWB abgetrennt und verschlossen, sofern nicht
-eine Wiederverwendung in den nächsten zwölf Monaten schriftlich zugesichert wird.
-5
-Fallen bei einer Wiederinbetriebnahme Kosten für die Behebung von Stillstandsschäden an, so gehen
-diese zu Lasten der Grund- bzw. Hauseigentümerschaft.
+Nicht benutzte Anschlussleitungen werden von IWB an den Versorgungsleitungen abgetrennt und
+verschlossen, sofern nicht eine Wiederverwendung in den nächsten zwölf Monaten schriftlich zugesichert wird.
 1
 
 § 19
 
-3. Neuanschlüsse
+Neuanschlüsse
 
-Die IWB bestimmen im Einvernehmen mit der Grund- bzw. Hauseigentümerschaft oder deren Bevollmächtigten die Leitungsführung sowie den Ort der Hauseinführung.
+Neuanschlüsse sind mittels eines Formulars bei IWB zu beantragen (Anschlussgesuch). Gewisse Anschlussvarianten, z.B. bei einem Neubau, bedürfen vorab einer netztechnischen Vorabklärung. Das
+Anschlussgesuch, die netztechnische Vorabklärung und eine allfällige Koordinationssitzung sind für
+die Kundinnen und Kunden kostenlos.
+Weitere von einer Kundin oder einem Kunden gewünschte Beratungsdienstleistungen (wie beispielsweise die Überprüfung eines Erschliessungskonzepts oder zusätzliche Koordinationssitzungen) werden der Kundin bzw. dem Kunden von IWB in Rechnung gestellt.
 2
-Die IWB erstellen für ein und dieselbe Parzelle in der Regel nur eine Anschlussleitung.
+Die Modalitäten und Kosten des Netzanschlusses werden in einem Netzanschlussvertrag festgelegt,
+welcher mit gegenseitiger Unterzeichnung zustande kommt. Begehrt die Kundin oder der Kunde nach
+gegenseitiger Unterzeichnung des Netzanschlussvertrages Änderungen des Netzanschlusses, wird der
+Kundin bzw. dem Kunden der durch die erneute Prüfung und Planung entstehende Aufwand in Rechnung gestellt. Gleiches gilt für bereits entstandene Kosten (Materialkosten o.ä.).
 3
-Die IWB können mehrere Liegenschaften an eine gemeinsame Anschlussleitung anschliessen und
-sind berechtigt, von einer in einem privaten Grundstück liegenden Anschlussleitung auch Gebäude auf
-Fremdparzellen anzuschliessen.
+IWB ist berechtigt, voraussichtlich unwirtschaftliche Neuanschlüsse abzulehnen, sofern die Kundin
+oder der Kunde nicht bereit ist, die sich daraus ergebenden Kosten selbst zu übernehmen.
+4
+IWB bestimmt die Leitungsführung, und den Ort der Hauseinführung (Übergabepunkt) und berücksichtigt die Wünsche der Kundin oder des Kunden, soweit dies möglich und zweckmässig ist.
+5
+IWB erstellt für ein Grundstück in der Regel nur eine Anschlussleitung. IWB kann aus wirtschaftlichen Gründen, z.B. bei angrenzenden Baurechtsparzellen innerhalb derselben Liegenschaftsparzelle,
+eine gemeinsame Anschlussleitung erstellen.
+6
+IWB kann mehrere Grundstücke an eine gemeinsame Anschlussleitung anschliessen und ist berechtigt, von einer in einem privaten Grundstück liegenden Anschlussleitung auch Gebäude auf Fremdgrundstücken anzuschliessen.
+7
+Auf Wunsch der Kundin oder des Kunden können zusätzliche Anschlüsse erstellt werden. Die Kun din oder der Kunde hat hierfür die Kosten zu tragen.
 1
 
 § 20
 
-4. Abbruch von Gebäuden
+Wirtschaftlichkeitsprüfung
 
-Der Abbruch eines Gebäudes ist den IWB vom bisherigen Eigentümer so zeitig schriftlich zu melden, dass eigene und gegebenenfalls benachbarte Anschlussleitungen vor dem Abbruch umgelegt oder
-vom Netz abgetrennt werden können.
+Der Anschluss an das Fernwärmenetz richtet sich nach wirtschaftlichen Kriterien, es besteht kein Anspruch auf Anschluss (§ 4 Abs. 4 IWB-Gesetz).
+2
+IWB realisiert unter Einrechnung der öffentlichen Zuschüsse auch unwirtschaftliche Neuanschlüsse,
+sofern die Kundin oder der Kunde bereit ist, die sich daraus ergebenden Kosten selbst zu übernehmen
+und die Erstellung des Anschlusses technisch umsetzbar ist und in die Koordination bestehender Bauprojekte integriert werden kann.
 1
 
-3
+4
 
-Abgabe von Fernwärme: Ausführungsbestimmungen
-2
-
-772.600
-
-Mit den Abbrucharbeiten darf nicht vor dem Abschluss der Arbeiten der IWB begonnen werden.
+Energie- und Wasserversorgung
 
 § 21
 
-5. Beanspruchung von Grund und Boden, Zutrittsrecht
+772.600
 
-Anschlussbegehrende Interessenten, deren Parzelle nicht an eine öffentliche Strasse grenzt, haben al lenfalls erforderliche Durchleitungsrechte bei Beanspruchung von Grundstücken Dritter auf eigene
-Kosten zu erwerben.
+Abbruch von Gebäuden
+
+Der Abbruch eines Gebäudes ist IWB von der Kundin oder dem Kunden spätestens 90 Tage im Vor aus schriftlich zu melden, damit die betreffende Anschlussleitung und gegebenenfalls benachbarte Anschlussleitungen vor dem Abbruch umgelegt oder vom Netz abgetrennt werden können. In komplexen
+Fällen können die notwendigen Arbeiten von IWB länger als 90 Tage dauern.
 2
-Die Grund- bzw. Hauseigentümerschaft hat den IWB den für das Leitungstrasse und die Anschlussstelle benötigten Raum kostenlos zur Verfügung zu stellen.
-3
-Die Grund- bzw. Hauseigentümerschaft hat gemeinsame Anschlussleitungen sowie die Arbeiten zur
-Erstellung und zum Unterhalt derselben zu dulden.
+Mit den Abbrucharbeiten darf nicht vor dem Abschluss der Arbeiten und der schriftlichen Freigabe
+durch IWB begonnen werden.
 1
 
 § 22
 
-6. Kosten
+Beanspruchung von Grund und Boden
 
-Die Grund- bzw. Hauseigentümerschaft hat die Kosten für die innerhalb der Parzelle liegenden Teile
-der Anschlussleitung und der Stationsventile anlässlich der Erstellung zu tragen, ohne dass diese Teile
-in sein Eigentum übergehen. Die Anschlussgebühren werden aufgrund der Leitungslänge ab Parzellengrenze und des Rohrdurchmessers pauschal festgesetzt. Mit der Anschlussgebühr sind sämtliche
-Kosten für Erstellung, Erweiterung, Unterhalt, Abbruch und Erneuerung abgegolten.
+Die Kundin oder der Kunde hat allenfalls erforderliche Durchleitungsrechte bei Beanspruchung von
+Grundstücken Dritter auf eigene Kosten zu erwerben und gegebenenfalls im Grundbuch eintragen zu
+lassen.
 2
-Für die Berechnung der Kostenanteile gelten die Ansätze des Anhanges.
+Die Kundin oder der Kunde hat IWB den benötigten Raum für die Leitungsführung, die Stationsventile und allfälligen Armaturen kostenlos zur Verfügung zu stellen.
 3
-Bei gemeinsamen Anschlussleitungen werden die Kosten der betreffenden Grund- bzw. Hauseigentümerschaft in der Regel im Verhältnis der Leitungslänge und der Anschlussleistungen überbunden.
-4
-Die Kosten werden mit Abschluss der Arbeiten fällig; die IWB stellen der Grund- bzw. Hauseigentümerschaft Rechnung.
-5
-Die Kosten für die Verstärkung oder die Verlegung von Anschlussleitungen hat der Verursacher sowohl im öffentlichen als auch im privaten Grund zu tragen.
-6
-Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung hat die Grund- bzw.
-Hauseigentümerschaft die von den IWB als notwendig erachteten baulichen Massnahmen zu seinen
-Lasten auszuführen.
-7
-Nach 83 Jahren gelten die Anschlussleitungen bezüglich der Kostenverteilung als erneuerungsbedürftig. Soll eine Anschlussleitung vor diesem Zeitpunkt, jedoch nach mindestens 33 Betriebsjahren, verstärkt oder verlegt werden, so beteiligen sich die IWB an den Kosten. Die Beteiligung beträgt 2% pro
-Jahr ab dem 33. Betriebsjahr der bisherigen Leitung.
+Die Kundin oder der Kunde hat Arbeiten zur Erstellung und zum Unterhalt von Anschlussleitungen
+zu dulden.
 1
 
 § 23
+
+Anschlussgebühr
+
+Die Kundin oder der Kunde hat einen Kostenanteil (Anschlussgebühr) für die Erstellung der An schlussleitung, der Stationsventile und allfälliger Absperrarmaturen zu tragen, ohne dass diese Teile in
+ihr oder sein Eigentum übergehen. Die Anschlussgebühr wird aufgrund der Leitungslänge ab Versorgungsleitung bis zum Übergabepunkt sowie der abonnierten Anschlussleitung festgesetzt. Die Kosten
+für die Inbetriebnahme, den Unterhalt, die Stilllegung, den Abbruch und die Erneuerung der Anschlussleitung und der Stationsventile der Vor- und Rücklaufleitungen gehen zu Lasten von IWB und
+werden über die Gebühren und Tarife finanziert.
+2
+Ein Abbruch der Anschlussleitung im Zusammenhang mit einer Änderung der Anschlussleitung auf
+Wunsch der Kundin oder des Kunden wird hinsichtlich der Kosten wie eine Änderung der Anschlussleitung auf Wunsch der Kundin oder des Kunden behandelt und wird gemäss § 26 abgerechnet.
+3
+Für die Berechnung der Anschlussgebühr gelten die Ansätze des Anhangs.
+4
+Die Anschlussgebühr wird mit der Fertigstellung der Anschlussleitung bis zum Übergabepunkt fällig.
 1
 
-7. Reparaturen
-
-Reparaturen gehen unter Vorbehalt des Schuldprinzips zu Lasten der Jahresrechnung der IWB.
-
-V. Hausinstallationen
 § 24
 
-1. Umschreibung
+Gemeinsame Anschlussleitungen
 
-Als Hausinstallationen gelten alle dem Wärmebezug dienenden Anlageteile nach den Stationsventilen bis und mit dem Heisswasser- Warmwasser-Umformer, mit Ausnahme der Messeinrichtungen.
+Bei gemeinsamen Anschlussleitungen werden die Kosten für die Erstellung gleichmässig auf die
+betreffenden Kundinnen oder Kunden überbunden.
 2
-Im Zweifel sowie in besonderen Einzelfällen wird die Grenze zwischen den Hausinstallationen und
-den der hausinternen Wärmeverteilung dienenden Anlagen von den IWB bestimmt.
+Bei einem späteren Anschluss von weiteren Gebäuden oder Grundstücken an eine gemeinsame An schlussleitung sind Rückerstattungen der von IWB erhobenen Kostenanteile ausgeschlossen.
 1
 
 § 25
 
-2. Arbeiten an Hausinstallationen
+Rechnungsstellung
 
-Arbeiten an Hausinstallationen sind von der Benützerin oder dem Benützer oder seinen Beauftragten
-gemäss den Werkvorschriften der IWB auszuführen.
-2
-Ohne vorgängige schriftliche Bewilligung der IWB dürfen keine Hausinstallationen erstellt, erweitert
-oder geändert werden.
+Die Kosten werden mit Abschluss der Arbeiten der Kundin oder dem Kunden in Rechnung gestellt.
+IWB kann vorgängig Akontozahlungen verlangen.
 1
-
-4
-
-Abgabe von Fernwärme: Ausführungsbestimmungen
-
-772.600
-
-Bedarf die Ausführung einer Installation der Genehmigung seitens einer dritten Behörde, so ist die
-Einholung der Bewillligung vor Ausführung Sache der Grund- bzw. Hauseigentümerschaft oder des
-von ihr mit der Ausführung Beauftragten.
-4
-Die Hauseigentümerschaft hat ihre Hausinstallationen dauernd in technisch einwandfreiem Zustand
-zu halten und für eine unverzügliche Beseitigung festgestellter Mängel zu sorgen. Insbesondere ist
-darauf zu achten, dass keine Wasserverluste entstehen.
-3
 
 § 26
 
-3. Kosten
+Änderung der Anschlussleitung auf Wunsch der Kundin oder des Kunden
 
-Die Kosten für Arbeiten an Hausinstallationen gehen zu Lasten des Eigentümers der versorgten Liegenschaft bzw. der Benützerin oder des Benützers.
+Soll eine bestehende Anschlussleitung geändert werden, wie z.B. eine Anpassung des nominalen
+Rohrinnendurchmessers, eine Umlegung oder einen vorzeitigen Ersatz, so hat die Kundin oder der
+Kunde dies mittels eines Formulars bei IWB zu beantragen. Die Kosten für die Änderung der Anschlussleitung hat die Verursacherin oder der Verursacher sowohl im öffentlichen als auch im privaten
+Grund zu tragen.
 1
+
+5
+
+Energie- und Wasserversorgung
+
+772.600
+
+Wird eine Anschlussleitung nach mindestens 10 Betriebsjahren geändert, so beteiligt sich IWB an
+den Kosten. Die Beteiligung beträgt 2.5 % pro Jahr ab dem 11. Betriebsjahr der bestehenden Anschlussleitung. Eine Kostenbeteiligung von IWB an allfälligen Tiefbauarbeiten ist ausgeschlossen. Die
+Kundin oder der Kunde bzw. die Verursacherin oder der Verursacher hat allfällige Tiefbauarbeiten in
+Auftrag zu geben sowie entsprechend den Vorgaben von IWB ausführen zu lassen und die damit ver bundenen Kosten zu tragen.
+2
 
 § 27
 
-4. Kontrolle
+Besondere Verhältnisse
 
-Alle Hausinstallationen, welche durch Fernwärmewasser durchflossen werden, unterstehen nach ihrer
-Erstellung, Erweiterung oder Änderung im Hinblick auf ihre Übereinstimmung mit den einschlägigen
-Vorschriften der Kontrolle durch die IWB.
-2
-Den zuständigen Organen der IWB ist zur Kontrolle der Hausinstallationen der Zutritt zu allen mit
-Fernwärmeeinrichtungen versehenen Räumen während der ordentlichen Arbeitszeit, in Sonderfällen
-wie z.B. Störungen jederzeit zu ermöglichen.
-3
-Der Zugang zum Hauptabsperrorgan ist stets freizuhalten.
+Für Anschlussleitungen die aufgrund besonderer Verhältnisse einer speziellen Verlegungsart oder
+Leitungsführung bedürfen (insbesondere, wenn im Bereich der Anschlussleitung kein normaler Baugrund mit Erd- oder Asphaltoberfläche vorhanden ist), hat die Kundin oder der Kunde die von IWB
+als notwendig erachteten baulichen Massnahmen (z.B. Tiefbauarbeiten) zu ihren oder seinen Lasten
+auszuführen, bzw. die daraus entstehenden Kosten zu tragen.
 1
 
 § 28
 
-5. Verweigerung oder Sperrung des Anschlusses
+Reparaturen
 
-Die IWB verweigern die Inbetriebnahme der Hausinstallationen oder einzelner Anlageteile, wenn sie
-den anwendbaren Vorschriften nicht entsprechen.
-2
-Insbesondere verweigern oder sperren die IWB den Netzanschluss der mit Fernwärme betriebenen
-Heizungs-, Lüftungs- und Klimaanlagen, solange die in der Verordnung zum Energiegesetz vorgeschriebenen Bewilligungen nicht erteilt sind.
+Reparaturen gehen vorbehältlich schuldhaften Verhaltens der Kundin, des Kunden oder Drittpersonen zu Lasten von IWB und werden über die Gebühren und Tarife finanziert.
 1
 
-VI. Messeinrichtungen
+5. Hausinstallationen
 § 29
 
-1. Umschreibung
+Umschreibung
 
-Die Messeinrichtungen dienen der Feststellung des Wärmebezuges, der durch Messung der Wassermenge und der Temperaturdifferenz zwischen Vor- und Rücklauf ermittelt wird.
+Die Hausinstallationen setzten sich aus einem primären Teil (Übergabestation) und einem sekundären
+Teil (Hauszentrale und Hausanlage) zusammen. Als primärer Teil der Hausinstallationen gelten alle
+der Fernwärmeversorgung dienenden Anlagenteile unmittelbar nach dem Übergabepunkt bis und mit
+Wärmetauscher, mit Ausnahme der Messeinrichtungen. Als sekundärer Teil der Hausinstallationen
+gelten alle Anlageteile nach dem Wärmetauscher.
+2
+Die Hausinstallationen stehen, mit Ausnahme der Messeinrichtungen, im Eigentum der Kundin oder
+des Kunden.
+3
+Die Verantwortung für die gesamten Hausinstallationen (primärer und sekundärer Teil) trägt die
+Kundin oder der Kunde. Die Kundin oder der Kunde ist verpflichtet, die Hausinstallationen so zu konzipieren und zu betreiben, dass der primäre Wärmeträger (Heizwasser) in einem geschlossenen System
+zirkuliert. Die hydraulische Trennung zwischen dem primären und sekundären Teil der Hausinstallation ist in jedem Fall sicherzustellen. Eine Entnahme des primären Wärmeträgers ist untersagt.
 1
 
 § 30
+
+Arbeiten an Hausinstallationen
+
+Arbeiten am primären Teil der Hausinstallation dürfen nur von Unternehmen durchgeführt werden,
+die über die entsprechenden Qualifikationen verfügen. Die Arbeiten sind gemäss den geltenden Werkvorschriften von IWB auszuführen.
+2
+Ohne die vorgängige schriftliche Zustimmung von IWB darf der primäre Teil der Hausinstallation
+nicht erstellt, erweitert oder geändert werden.
+3
+Bedarf die Ausführung einer Installation zusätzlicher Bewilligungen, so ist die Bewilligung vor Ausführung durch die Kundin oder den Kunden einzuholen.
+4
+Die Kundin oder der Kunde hat ihre oder seine Hausinstallationen stets in technisch einwandfreiem
+Zustand zu halten und für eine unverzügliche Beseitigung festgestellter Mängel zu sorgen. Insbesondere hat die Kundin oder der Kunde darauf zu achten, dass keine Wasserverluste im primären Teil der
+Hausinstallation auftreten.
+5
+Die Hausinstallationen sind gemäss den Vorschriften und Richtlinien der Fachstellen und den eidge nössischen und kantonalen Behörden auszuführen, zu betreiben, zu unterhalten und zu prüfen, so insbesondere gemäss den aktuell gültigen Werkvorschriften von IWB. Insbesondere hat die Kundin oder
+der Kunde für eine bestimmungsgemässe Nutzung zu sorgen.
 1
 
-2. Art der Messeinrichtung
+6
 
-Die IWB bestimmen die Art der Messeinrichtung und allfälliger Zusatzeinrichtungen.
+Energie- und Wasserversorgung
 
 § 31
 
-3. Arbeiten an Messeinrichtungen
+772.600
 
-Arbeiten an den für die Wärmemessung notwendigen Messeinrichtungen werden von den IWB oder
-deren Beauftragten vorgenommen.
+Kosten
+
+Sämtliche Kosten im Zusammenhang mit den Hausinstallationen gehen zu Lasten der Kundin oder
+des Kunden.
 1
 
 § 32
 
-4. Standort und Raumbeanspruchung
+Kontrolle
 
-Der Standort der Messeinrichtungen wird von den IWB im Einvernehmen mit der Grund- bzw. Haus eigentümerschaft bestimmt.
+Der primäre Teil der Hausinstallation untersteht nach der Erstellung, Erweiterung oder Änderung im
+Hinblick auf die Übereinstimmung mit den Werkvorschriften der Kontrolle durch IWB.
 2
-Den für den Einbau der Messeinrichtungen erforderlichen Platz hat die Grund- bzw. Hauseigentümerschaft den IWB kostenlos zur Verfügung zu stellen.
+Eine erfolgreiche Kontrolle führt nicht zu einer Übernahme einer Gewährleistung oder Haftung durch
+IWB für Arbeiten, welche durch Unternehmen im Rahmen von § 30 ff. ausgeführt wurden.
 1
 
 § 33
 
-5. Kosten
+Verweigerung oder Sperrung des Anschlusses
 
-Die Montagekosten der Messeinrichtungen gehen zu Lasten der IWB. Sämtliche Aufwendungen im
-Zusammenhang mit der periodischen Kontrolle der Zähler gehen ebenfalls zu Lasten der IWB.
+IWB verweigert die Inbetriebnahme des primären Teils der Hausinstallation oder einzelner Anlage teile, wenn sie nicht den gültigen Werkvorschriften von IWB entsprechen.
+2
+Insbesondere kann IWB den Anschluss der Fernwärmeversorgung verweigern oder sperren, solange
+die vorgeschriebenen Bewilligungen gemäss der Verordnung zum Energiegesetz (Energieverordnung,
+EnV) vom 29. August 2017 nicht erteilt wurden.
 1
 
-5
-
-Abgabe von Fernwärme: Ausführungsbestimmungen
-
-772.600
-
-Die Kosten für Messeinrichtungen temporärer und provisorischer Anlagen hat die Benützerin oder
-der Benützer zu bezahlen.
-2
-
+6. Messeinrichtungen
 § 34
 
-6. Private Messeinrichtungen
+Umschreibung
 
-Messeinrichtungen für die Weiterverrechnung der Fernwärme an Dritte oder für eigene Bedürfnisse
-müssen von der Grund- bzw. Hauseigentümerschaft auf eigene Kosten angeschafft und unterhalten
-werden. Ebenfalls gehen zu seinen Lasten die durch die Einhaltung der öffentlich-rechtlichen technischen Vorschriften, insbesondere durch die amtliche Eichung, entstehenden Kosten.
-2
-Die privaten Messeinrichtungen fallen nicht ins Eigentum der IWB im Sinne von § 18 Abs. 3 IWBGesetzes.
+IWB stellt jeder Kundin und jedem Kunden eine Messeinrichtung zur Verfügung. Die Messeinrichtung besteht aus einem Durchflusszähler, Temperaturfühlern für den Vor- und Rücklauf, einem Energierechner und allfälligen Zusatzeinrichtungen (wie beispielsweise einem Fernauslesemodul). Die
+Messeinrichtungen sowie allfällige Zusatzeinrichtungen stehen im Eigentum von IWB.
 1
 
 § 35
 
-7. Unterhalt
+Art der Messeinrichtung, intelligente Messsysteme
 
-Der Unterhalt der Messeinrichtungen, mit Ausnahme der privaten, erfolgt ausschliesslich durch die
-IWB oder deren Beauftragte zu Lasten der Jahresrechnung der IWB.
-2
-Die Messeinrichtungen, mit Ausnahme der privaten, werden durch die IWB oder deren Beauftragte
-nach den eidgenössischen Vorschriften und in den gesetzlich vorgeschriebenen Zeiträumen geprüft,
-revidiert, geeicht und plombiert.
+IWB bestimmt die Art der Messeinrichtung.
+Beim Einsatz intelligenter Messsysteme gelten ergänzend die Vorgaben von § 35a IWB-Gesetz sowie der §§ 2 ff. der Ausführungsbestimmungen von IWB Industrielle Werke Basel zur Datenbearbeitung mittels intelligenter Messsysteme (AB IWB Datenbearbeitung) vom 1. Dezember 2020.
 1
+2
 
 § 36
+
+Arbeiten an Messeinrichtungen
+
+Arbeiten an den Messeinrichtungen werden ausschliesslich durch IWB oder deren Beauftragte vorgenommen.
 1
-
-8. Zugänglichkeit
-
-Der Zugang zu den Messeinrichtungen ist stets freizuhalten.
 
 § 37
 
-9. Schutz der Messeinrichtungen
+Standort und Raumbeanspruchung
 
-Die Grund- bzw. Hauseigentümerschaft der mit Fernwärme versorgten Liegenschaft hat dafür zu sorgen, dass die Messeinrichtungen nicht beschädigt werden.
+IWB bestimmt den Standort der Messeinrichtungen und allfälliger Zusatzeinrichtungen und berücksichtigt die Wünsche der Kundin oder des Kunden, soweit dies möglich und zweckmässig ist.
 2
-An Messeinrichtungen dürfen ausser durch die IWB oder ihre Beauftragte keine Eingriffe vorgenommen werden.
-3
-Wer unberechtigterweise Plomben an Messeinrichtungen entfernt oder Manipulationen vornimmt,
-haftet für den entstandenen Schaden und trägt die Kosten der notwendigen Revisionen und Nacheichungen.
+Den erforderlichen Platz und Raum für den Einbau der Messeinrichtungen hat die Kundin oder der
+Kunde IWB kostenlos zur Verfügung zu stellen.
 1
 
-VII. Zähler
 § 38
+
+Kosten
+
+Die Kosten für die Messeinrichtung und deren Montage, Unterhalt, Kontrolle und Demontage gehen
+zu Lasten von IWB und werden über die Gebühren und Tarife finanziert. Die Einrichtung des Zähler platzes und die Bereitstellung des Stromanschlusses (230V, max. 10A) gehen zu Lasten der Kundin
+oder des Kunden.
 1
 
-1. Allgemeines
+7
 
-Der Fernwärmebezug wird durch Zähler ermittelt.
+Energie- und Wasserversorgung
 
 § 39
 
-2. Messgenauigkeit
+772.600
 
-Die Anzeige der Zähler gilt als richtig, wenn der Messfehler die gesetzlichen Toleranzen nicht über schreitet.
+Unterhalt
+
+Der Unterhalt der Messeinrichtungen erfolgt ausschliesslich durch IWB oder deren Beauftragte zu
+Lasten von IWB und wird über die Gebühren und Tarife finanziert.
+2
+Die Messeinrichtungen werden durch IWB oder deren Beauftragte gemäss den gesetzlichen Vor schriften und in den vorgeschriebenen Zeiträumen geprüft, revidiert und plombiert.
 1
 
 § 40
 
-3. Nachprüfung auf Verlangen der Benützerin oder des Benützers
+Zugänglichkeit
 
-Wird die Richtigkeit der Anzeige der Zähler durch die Benützerin oder den Benützer bezweifelt, so
-kann er jederzeit eine Prüfung der Zähler durch die IWB oder ein anderes, amtlich ermächtigtes
-Prüfamt verlangen. In Streitfällen ist der Befund des Bundesamtes für Metrologie massgebend. Die
-Kosten der Prüfung einschliesslich Auswechslung der Zähler trägt diejenige Partei, welche durch das
-Prüfergebnis ins Unrecht versetzt wird.
+Der Zugang zu den Messeinrichtungen und allfälligen Zusatzeinrichtungen ist stets freizuhalten.
+Befindet sich die Messeinrichtung in einem Schacht der Kundin oder des Kunden, muss die Kunden
+oder der Kunde dafür sorgen, dass dieser stets den aktuell gültigen Werkvorschriften von IWB sowie
+sicherheitsrelevanten Vorschriften entspricht.
 1
+2
 
 § 41
+
+Schutz der Messeinrichtungen
+
+Die Kundin oder der Kunde hat dafür zu sorgen, dass die Messeinrichtungen nicht beschädigt werden.
+2
+Eingriffe an Messeinrichtungen dürfen ausschliesslich durch IWB oder deren Beauftragte vorgenommen werden.
+3
+Wer unberechtigterweise Eingriffe an Messeinrichtungen vornimmt, insbesondere Plomben an oder
+Teile von Messeinrichtungen entfernt oder sonstige Manipulationen vornimmt, haftet gegenüber IWB
+für den entstandenen Schaden und trägt die Kosten der notwendigen Massnahmen, um den ursprünglichen Zustand wiederherzustellen.
 1
-
-4. Ablesung
-
-Die IWB bestimmen wie, durch wen und zu welchem Zeitpunkt die Zähler abgelesen werden.
-
-6
-
-Abgabe von Fernwärme: Ausführungsbestimmungen
 
 § 42
 
-772.600
+Private Messeinrichtungen
 
-5. Zutritt
-
-Die Benützerin oder der Benützer hat dem mit der Ablesung betrauten Mitarbeiter der IWB während
-der ordentlichen Arbeitszeit den Zutritt zu den Messeinrichtungen zu ermöglichen.
-1
-
-§ 43
-
-6. Fehlmessungen
-
-Bei festgestelltem Stillstand oder bei Fehleranzeige eines Zählers über die gesetzlich zulässige Tole ranz hinaus wird der Fernwärmebezug soweit möglich aufgrund einer technischen Prüfung ermittelt.
+Messeinrichtungen für die Weiterverrechnung der Fernwärme an Dritte oder für eigene Bedürfnisse
+müssen von der Kundin oder dem Kunden auf eigene Kosten beschafft und unterhalten werden. Ebenfalls zu deren Lasten gehen die durch die Einhaltung der anwendbaren Vorschriften, insbesondere
+durch Revision und Kontrolle der Messgenauigkeit, entstehenden Kosten.
 2
-Kann die Fehlanzeige eines Zählers nach Grösse und Dauer einwandfrei ermittelt werden, so sind die
-Abrechnungen für diese Zeit, jedoch höchstens für die Dauer der gesetzlichen Verjährungsfrist, zu berichtigen.
+Die privaten Messeinrichtungen fallen nicht in das Eigentum von IWB.
 3
-Lässt sich das Mass der Korrektur durch eine technische Prüfung nicht bestimmen, wird der Bezug
-auf der Basis der vor der letzten Feststellung des Fehlers abgelesenen Zähleranzeige unter angemessener Berücksichtigung der Angaben der Benützerin oder des Benützers von den IWB festgelegt. Lässt
-sich der Zeitpunkt für das Eintreten der Störung nicht feststellen, so können die Angaben der Benütze rin oder des Benützers nur für die beanstandete Ableseperiode berücksichtigt werden.
+Die §§ 34 bis 41 sowie Kapitel 7 gelten nicht für private Messeinrichtungen.
 1
 
-VIII. Lieferbedingungen und Benützungsverhältnisse
+7. Messwertermittlung
+§ 43
+1
+
+Allgemeines
+
+Die bezogene Energiemenge wird durch die Messeinrichtung ermittelt.
+
 § 44
 
-1. Allgemeines
+Messgenauigkeit
 
-Die IWB liefern Fernwärme nach Massgabe der gesetzlichen Bestimmungen.
-Die IWB setzen die technischen Eigenschaften, insbesondere die Temperaturen und Drücke des Wärmeträgers, fest.
-3
-Die Wärmelieferung erfolgt in der Regel ununterbrochen und innerhalb der in den Werkvorschriften
-der IWB festgelegten Toleranzen in Bezug auf Wassermengen, Temperaturen und Drücke.
-4
-Die Hauseigentümerschaft bzw. die Benützerin oder der Benützer ist verpflichtet, die Hausinstallationen so zu konzipieren und zu betreiben, dass der Wärmeträger (Heisswasser) in einem geschlossenen
-System zirkuliert. Die Entnahme von Heisswasser ist untersagt.
-5
-Die Benützerin oder der Benützer ist verpflichtet, zu Heizzwecken im Rahmen der festgelegten An schlussleistung ausschliesslich Fernwärme zu verwenden. Davon ausgenommen ist die Nutzung von in
-Gebäuden selbst oder in ihrer nächsten Umgebung anfallender Abwärme. Weitere Ausnahmen bedürfen einer speziellen vertraglichen Regelung.
-6
-Gesuche um Reduktion oder Erhöhung der Anschlussleistung sind den IWB schriftlich einzureichen.
-Auf eine Erhöhung der Leistung besteht kein Anspruch. Die den IWB durch Anpassung der Messung
-und Mengenbegrenzung entstehenden Kosten werden der Benützerin oder dem Benützer in Rechnung
-gestellt.
-7
-Macht der weitere Ausbau des Versorgungsnetzes Änderungen der Vor- und Rücklauftemperaturen
-oder der Drücke des Heisswassers erforderlich, so sind diese von der Benützerin oder dem Benützer zu
-dulden. Die IWB können angemessene Beiträge an die allenfalls notwendige Anpassung der Hausinstallationen entrichten.
+Die Anzeige der Messeinrichtung gilt als richtig, solange sich das Messergebnis innerhalb der gesetzlichen Fehlergrenzen befindet.
 1
-2
 
 § 45
 
-2. Beginn und Ende des Benützungsverhältnisses, Haftung
+Nachprüfung auf Verlangen der Kundin oder des Kunden
 
-Das Benützungsverhältnis beginnt mit der Erteilung der Anschlussbewilligung oder spätestens dem
-Bezug von Fernwärme bzw. mit dem Datum der Montage der Messeinrichtung oder zu einem vertraglich abgemachten Zeitpunkt. Es endet an dem in der schriftlichen Abmeldung angegebenen Datum.
-2
-Die Benützerin oder der Benützer haben den IWB jeden Wechsel spätestens eine Woche im Voraus,
-unter Angabe der alten und neuen Adresse sowie des Zeitpunktes des Wechsels, mitzuteilen.
-3
-Geht bei einem Benützerinnen- oder Benützerwechsel keine Meldung ein oder erfolgt sie verspätet,
-so haftet die fehlbare Benützerin oder der fehlbare Benützer für den Wärmeverbrauch bis zur nächsten
-Ablesung.
+Wird die Richtigkeit der Anzeige der Messeinrichtung durch die Kundin oder den Kunden bezwei felt, so kann sie oder er eine Prüfung der Messeinrichtung durch IWB oder eine andere gesetzlich be auftragte Stelle verlangen. In Streitfällen ist der Befund des Eidgenössischen Instituts für Metrologie
+METAS massgebend. Die Kosten der Prüfung einschliesslich Auswechslung der Messeinrichtung
+trägt diejenige Partei, welche durch das Prüfergebnis ins Unrecht versetzt wird.
 1
-
-7
-
-Abgabe von Fernwärme: Ausführungsbestimmungen
-
-772.600
-
-Für den Wärmebezug in leerstehenden Räumen sowie die Entrichtung allfälliger Gebühren leerstehender Mieträume und unbenützter Anlagen ist die Grund- bzw. Hauseigentümerschaft den IWB gegenüber haftbar.
-5
-Will eine Benützerin oder ein Benützer keine Fernwärme mehr beziehen, so hat er dies mindestens
-30 Tage vor dem Abstelltermin den IWB mitzuteilen.
-4
 
 § 46
 
-3. Einschränkung der Wärmelieferung
+Ablesung
 
-Die IWB können die Wärmelieferung in folgenden Fällen einschränken oder vorübergehend einstellen:
+IWB bestimmt wie, durch wen und zu welchem Zeitpunkt die Daten der Messeinrichtungen abgele sen werden.
+1
+
+8
+
+Energie- und Wasserversorgung
+
+§ 47
+
+772.600
+
+Fehlmessungen
+
+Bei einer festgestellten Fehlfunktion der Messeinrichtung wird die bezogene Energiemenge anhand
+einer technischen Prüfung durch IWB ermittelt.
+2
+Kann die tatsächlich bezogene Energiemenge nach einer Fehlfunktion der Messeinrichtung einwandfrei ermittelt werden, so sind die Abrechnungen für diese Zeit, jedoch höchstens für die Dauer der anwendbaren gesetzlichen Verjährungsfrist, zu berichtigen.
+3
+Lässt sich die bezogene Energiemenge nicht durch eine technische Prüfung bestimmen, wird diese
+auf Basis der letzten Ablesung vor Feststellung der Fehlfunktion der Messeinrichtung unter angemessener Berücksichtigung der Angaben der Kundin oder des Kunden von IWB festgelegt. Lässt sich der
+Zeitpunkt für das Eintreten der Fehlfunktion der Messeinrichtung nicht feststellen, so können die Angaben der Kundin oder des Kunden nur für die beanstandete Ableseperiode berücksichtigt werden.
+1
+
+8. Lieferbedingungen und Benützungsverhältnisse
+§ 48
+
+Allgemeines
+
+IWB liefert Fernwärme nach Massgabe der gesetzlichen Bestimmungen.
+IWB legt die technischen Daten des Fernwärmenetzes und die Eigenschaften des Wärmeträgers
+(Heizwasser) fest. Es gelten stets die aktuell gültigen Werkvorschriften von IWB.
+3
+Macht der weitere Ausbau des Versorgungsnetzes Änderungen der Vor- und Rücklauftemperaturen
+oder des Drucks des Wärmeträgers erforderlich, so sind diese von der Kundin oder dem Kunden zu
+dulden.
+4
+Die Lieferung von Fernwärme erfolgt in der Regel ununterbrochen und innerhalb der üblichen Toleranzen in Bezug auf die physikalischen und technischen Eigenschaften.
+5
+Eine Verwendung der Fernwärme nur zum Zwecke der alleinigen Abdeckung der Spitzenlast ist nicht
+zulässig.
+6
+Gesuche um Anpassung der Anschlussleistung sind IWB von der Kundin oder dem Kunden schriftlich zu melden. Dabei besteht kein Anspruch auf eine Erhöhung der Leistung. Die Kosten, die in Ver bindung mit der Anpassung der Anschlussleistung, entstehen, können der Kundin oder dem Kunden in
+Rechnung gestellt werden. Wird im Zuge der Anpassung der Anschlussleistung eine Leitungsanpassung erforderlich, so gilt § 26.
+7
+Leistungsanpassungen werden nur bewilligt, wenn die Anlagen bei der Wiederinbetriebnahme den
+gültigen Werkvorschriften entsprechen.
+1
+2
+
+§ 49
+
+Beginn und Ende des Benützungsverhältnisses, Haftung
+
+Das Benützungsverhältnis beginnt mit dem Datum der Montage und Inbetriebnahme der Messeinrichtung. Das Benützungsverhältnis endet zum Zeitpunkt der Entfernung des Anschlusses bzw. der
+Messeinrichtung. Bis zu diesem Zeitpunkt sind auch die Gebühren und die entsprechenden Tarife geschuldet.
+2
+Die Kundin oder der Kunde hat IWB jeden Kundenwechsel (z.B. Eigentümerwechsel, Mieterwechsel
+oder Adressänderung eines bestehenden Eigentümers) mindestens 10 Arbeitstage im Voraus, unter
+Angabe der alten und neuen Adresse sowie den Zeitpunkt des Wechsels, schriftlich mitzuteilen.
+3
+Geht bei einem Kundenwechsel keine Meldung ein oder erfolgt sie verspätet, so haftet die fehlbare
+Kundin oder der fehlbare Kunde für den Bezug von Fernwärme bis zur nächsten Ablesung.
+4
+Für den Bezug von Fernwärme in leerstehenden Räumen oder Gebäuden und nicht benutzten Anlagen ist die Kundin oder der Kunde gegenüber IWB haftbar.
+5
+Möchte eine Kundin oder ein Kunde keine Fernwärme mehr beziehen, so hat sie oder er dies mindestens 30 Tage vor dem gewünschten Abstelltermin IWB schriftlich mitzuteilen.
+1
+
+9
+
+Energie- und Wasserversorgung
+
+§ 50
+
+772.600
+
+Einschränkungen der Lieferung von Fernwärme
+
+IWB kann die Lieferung von Fernwärme in folgenden Fällen einschränken oder vorübergehend ein stellen:
 a)
 Ausführung von Unterhalts- und Erweiterungsarbeiten;
 b)
@@ -599,252 +689,370 @@ e)
 andere aussergewöhnliche Ereignisse.
 1
 
-§ 47
-1
-
-4. Verweigerung der Wärmelieferung
-
-Die IWB können die Wärmelieferung in folgenden Fällen verweigern:
-a)
-wenn die Benützerin oder der Benützer trotz Ermahnung Einrichtungen verwendet, die
-den geltenden Vorschriften nicht entsprechen;
-b)
-wenn die Benützerin oder der Benützer rechts- oder tarifwidrig Wärme bezieht;
-c)
-wenn den IWB oder deren Beauftragten trotz Ermahnung der durch diese Ausführungsbestimmungen geregelte Zutritt, insbesondere zu den Messeinrichtungen und Hausinstallationen, verweigert oder verunmöglicht wird;
-d)
-wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte Gebühr nicht bezahlt
-wird, sofern die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis
-zu den IWB stehen, keine unzumutbare Härte bedeutet.
-
-Die Einstellung der Wärmelieferung befreit die Benützerin oder den Benützer nicht von der Erfüllung
-aller Verbindlichkeiten gegenüber den IWB.
-2
-
-§ 48
-
-5. Haftungsausschluss
-
-Die Benützerin oder der Benützer haben unter Vorbehalt abweichender Bestimmungen keinen Anspruch auf Entschädigung für mittelbaren oder unmittelbaren Schaden, der ihnen aus Einschränkung
-oder Verweigerung der Wärmelieferung erwächst.
-1
-
-IX. Rechnungsstellung
-§ 49
-
-1. Tarife
-
-Die Rechnungsstellung für die gelieferte Fernwärme erfolgt nach den in der jeweils gültigen Gebührentarifen festgelegten Ansätzen.
-1
-
-§ 50
-
-2. Ausstellen der Rechnung
-
-Die Rechnungsstellung an die Benützerin oder den Benützer erfolgt in regelmässigen, von den IWB
-festzulegenden Zeitabständen. Ablesungen ausserhalb derselben erfolgen in der Regel nur bei Benützerinnen- oder Benützerwechsel.
-2
-Die von privaten Zählern ermittelten Daten werden in keinem Fall von den IWB abgelesen und in
-Rechnung gestellt.
-1
-
-8
-
-Abgabe von Fernwärme: Ausführungsbestimmungen
-
-772.600
-
-Die Zahlung hat mittels Banküberweisung auf das von IWB bezeichnete Konto zu erfolgen. Wählt
-die Benützerin oder der Benützer einen anderen Zahlungsweg und werden dadurch bei IWB Kosten
-verursacht (wie beispielsweise bei Bareinzahlungen am Postschalter), ist IWB berechtigt, diese Kosten
-der Benützerin oder dem Benützer zusätzlich in Rechnung zu stellen. 3)
-3
-
 § 51
-
-3. Rechnungsstellung an Dritte
-
-Benützerinnen oder Benützer, die von den IWB bezogene Fernwärme an Dritte abgeben, dürfen nicht
-mehr dafür verlangen als sie selber bezahlen mussten.
 1
+
+Verweigerung der Lieferung von Fernwärme
+
+IWB kann die Lieferung von Fernwärme verweigern, wenn die Kundin oder der Kunde:
+a)
+trotz Ermahnung Einrichtungen verwendet, die nicht den geltenden Vorschriften entsprechen;
+b)
+die Vorschriften der jeweils aktuell gültigen Werkvorschriften von IWB oder die anwendbaren gesetzlichen Bestimmungen nicht einhält;
+c)
+rechts- oder tarifwidrig Wärme bezieht;
+d)
+IWB oder deren Beauftragte trotz Ermahnung den Zutritt zu den Anlagen der Fernwärmeversorgung, insbesondere zu den Messeinrichtungen und Hausinstallationen, verweigert
+oder verunmöglicht;
+e)
+nach der zweiten Mahnung eine rechtskräftig festgesetzte oder fällige Gebühr nicht bezahlt, sofern die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis
+zu IWB stehen, keine unzumutbare Härte bedeutet.
+
+Die Einstellung der Lieferung von Fernwärme befreit die Kundin oder den Kunden nicht von der Erfüllung ihrer oder seiner Verbindlichkeiten gegenüber IWB.
+2
 
 § 52
 
-4. Einsprache und Rekurs
+Haftungsausschluss
 
-Gegen die Rechnung kann die Benützerin oder der Benützer innert 30 Tagen nach ihrer Eröffnung
-mit schriftlicher Begründung Einsprache erheben.
+Die Kundin oder der Kunde hat unter Vorbehalt zwingender Bestimmungen keinen Anspruch auf
+Entschädigung für unmittelbaren oder mittelbaren Schaden, der ihr oder ihm aus der Einschränkung
+oder Verweigerung der Lieferung von Fernwärme erwächst.
+1
+
+9. Rechnungsstellung
+§ 53
+
+Tarife
+
+Die Rechnungsstellung für die bezogene Energiemenge erfolgt nach den in dem jeweils gültigen Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme vom 6. September 2010 festgelegten Ansätzen.
+2
+Die Begleichung der Rechnung hat mittels Banküberweisung auf das von IWB bezeichnete Konto zu
+erfolgen. Bei Verwendung eines anderen Zahlungsweges kann IWB den Rechnungsempfängern die
+zusätzlich verursachten Kosten in Rechnung stellen.
+1
+
+§ 54
+
+Ausstellen der Rechnung
+
+Die Rechnungsstellung an die Kundin oder den Kunden erfolgt in regelmässigen, von IWB festgelegten Zeitabständen. Ablesungen ausserhalb derselben erfolgen in der Regel nur bei einem Kundenwechsel.
+2
+Die von privaten Messeinrichtungen ermittelten Daten werden in keinem Fall von IWB abgelesen
+und dienen nicht als Grundlage für die Rechnungsstellung.
+1
+
+10
+
+Energie- und Wasserversorgung
+
+§ 55
+
+772.600
+
+Rechnungsstellung an Dritte
+
+Kundinnen oder Kunden, die von IWB bezogene Fernwärme an Dritte abgeben, dürfen dafür nicht
+mehr in Rechnung stellen als sie selber bezahlt haben.
+1
+
+§ 56
+
+Einsprache und Rekurs
+
+Gegen Rechnungen betreffend Gebühren innert 30 Tagen nach Eröffnung mit schriftlicher Begründung Einsprache erhoben werden.
 2
 Offenkundig fehlerhafte Rechnungen können formlos beanstandet werden. Die Beanstandung hat vor
 Ablauf der Zahlungsfrist zu erfolgen.
 3
-Die IWB entscheiden über Einsprachen und abzuweisende Beanstandungen in Form einer rekursfähigen und mit Rechtsmittelbelehrung versehenen Verfügung.
+IWB entscheidet über Einsprachen in Form einer rekursfähigen und mit Rechtsmittelbelehrung versehenen Verfügung.
 4
-Gegen Verfügungen der IWB kann beim Regierungsrat Rekurs erhoben werden.
+Gegen Verfügungen von IWB können die Betroffenen gemäss den Bestimmungen des Gesetzes
+betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom
+22. April 1976 beim Regierungsrat Rekurs erheben.
+5
+Sofern das Rechtsverhältnis zwischen Kundin oder Kunde und IWB privatrechtlicher Natur ist, steht
+der Zivilrechtsweg offen.
 1
 
-§ 53
+§ 57
 
-5. Zahlungsverzug
+Zahlungsverzug
 
-Die IWB sind berechtigt, für Mahnungen und die durch einen Zahlungsverzug verursachten Kosten
-und Umtriebe eine Gebühr zu erheben.
+Die Zahlungsfrist für Rechnungen von IWB beträgt 30 Tage.
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5 % p.a. erhoben werden.
+3
+Für nicht rechtzeitig bezahlte Rechnungen können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
+a)
+erste Mahnung gebührenfrei;
+b)
+Mahngebühren ab zweiter Mahnung je Fr. 40;
+c)
+Umtriebsgebühren für Inkassomassnahmen Fr. 50.
+1
 2
+
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+5
 Die zweite Mahnung hat einen Hinweis auf die Möglichkeit der Verweigerung der Lieferung von
-Fernwärme gemäss § 47 lit. d zu enthalten.
+Fernwärme gemäss § 51 lit. e zu enthalten.
+4
+
+§ 58
 1
 
-§ 54
+Rechnungsstellung für Anschlussgebühren
+
+Die §§ 56 und 57 sind auch in Bezug auf die Anschlussgebühren anwendbar.
+
+10. Besondere Vereinbarungen und ergänzende Vorschriften
+§ 59
+
+Besondere Bedingungen und Vereinbarungen
+
+In Ausnahmefällen, z. B. für Kundinnen oder Kunden mit speziellen Bezugsbedürfnissen, kann IWB
+besondere Anschluss- und Lieferbedingungen für Fernwärme festsetzen und spezielle Verträge abschliessen.
+2
+Werden Kundinnen und Kunden an die Fernwärme angeschlossen, die bisher aus privaten Wärmeverbundnetzen versorgt wurden, sind die spezifischen Verantwortlichkeiten, Eigentumsverhältnisse
+und Anschlussbedingungen in Bezug auf das anzuschliessende Netz unter Berücksichtigung der konkreten Umstände vertraglich zu regeln. Dabei kann unter anderem festgelegt werden, dass die Verantwortung und das Eigentum für das anzuschliessende Netz bei den Kundinnen und Kunden liegt und
+Unterhalt sowie Erneuerung von ihnen zu tragen ist. Im Übrigen erfolgt die Wärmelieferung gemäss
+den vorliegenden Ausführungsbestimmungen und gemäss dem Gebührentarif von IWB für die Fernwärme.
 1
 
-6. Rechnungsstellung für Anschlussgebühren
+11
 
-Die §§ 52 und 53 sind auch in Bezug auf die Anschlussgebühren anwendbar.
+Energie- und Wasserversorgung
 
-X. Besondere Vereinbarungen und ergänzende Vorschriften
-§ 55
-
-1. Besondere Bedingungen und Vereinbarungen
-
-In Ausnahmefällen, z. B. für Benützerinnen oder Benützer mit speziellen Bezugsbedürfnissen, können die IWB besondere Anschluss- und Wärmelieferungsbedingungen festsetzen und spezielle Verträge abschliessen.
+§ 60
 1
 
-§ 56
-1
+772.600
 
-2. Ergänzende Vorschriften
+Ergänzende Vorschriften
 
-Die IWB können für bestimmte Fernwärmeanwendungen zusätzliche Vorschriften erlassen.
+IWB kann für bestimmte Anwendungen der Fernwärme zusätzliche Vorschriften erlassen.
 
-XI. Schlussbestimmungen
-Diese Ausführungsbestimmungen sind zu publizieren; sie werden am 1. Januar 2012 wirksam. 4) Die
-Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
+Diese Ausführungsbestimmungen sind zu publizieren; sie treten am 1. April 2024 in Kraft. Die Gebührentarife im Anhang bedürfen der Genehmigung durch den Regierungsrat.
 
-3)
-4)
+Gebührentarife (Anhang) vom Regierungsrat genehmigt am: 26. März 2024.
 
-Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Publiziert am 4. 2. 2012.
+12
 
-9
+772.600
 
-Anhang 772.600
+Energie- und Wasserversorgung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+01.09.2022
+
+01.04.2024
+
+Erlass
+
+Erstfassung
+
+KB 30.3.2024
+
+13
+
+772.600
+
+Energie- und Wasserversorgung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+01.09.2022
+
+01.04.2024
+
+Erstfassung
+
+KB 30.3.2024
+
+14
 
 Abgabe von Fernwärme: Ausführungsbestimmungen
 
-Anhang (§ 22 Abs. 1)
-Anschlussgebühren
-(pauschale Kostenanteile für Anschlussleitungen)
-1. Von der Benützerin oder dem Benützer zu tragender Teil
-Leitungslänge
+Anhang 772.600
 
-Rohrdurchmesser
-DN 32
+Anhang (§ 23 Abs. 3)
+Anschlussgebühr
+(pauschaler Kostenanteil für einen standard Hausanschluss Fernwärme in Abhängigkeit der
+Anschlussleitungslänge ab der Versorgungsleitung bis zum Übergabepunkt, der abonnierten
+Leistung sowie der Topologie des Hausanschlusses)
+1. Einzelanschluss
+Abonnierte
+Leistung
+< 10 kW
+< 30 kW
+< 50 kW
+>= 50 kW
+> 100 kW
 
-Rohrdurchmesser
-DN 50
+Einzelanschluss
+Pauschale pro
+Leistungsbeitrag
+Anschluss Fr.
+Fr./kW
+9'000
+460
+7'000
+390
+6'800
+300
+5'000
+300
+34'450
 
-Rohrdurchmesser
-DN 80
+Grafik Topologie
 
-M
+Die Pauschalbeiträge für Einzelanschlüsse gelten für Anschlussleitungen mit einer Länge bis 16 m aussen und mit
+einer Länge von bis 4 m im Gebäude.
+Jeder weitere Meter Anschlussleitung aussen wird mit Fr. 1'500 und jeder weitere Meter Anschlussleitung innen
+wird mit Fr. 500 verrechnet.
+2. Doppelanschluss
+Abonnierte
+Leistung
+< 10 kW
+< 30 kW
+< 50 kW
+>= 50 kW
+> 100 kW
 
-CHF
+Doppelanschluss
+Pauschale pro
+Leistungsbeitrag
+Anschluss Fr.
+Fr./kW
+6'400
+440
+6'200
+265
+5'600
+215
+4'500
+200
+24'450
 
-CHF
+Grafik Topologie
 
-CHF
+Die Pauschalbeiträge für Doppelanschlüsse gelten für Anschlussleitungen mit einer Länge bis 16 m aussen und
+mit einer Länge von bis 16 m im Gebäude.
+Jeder weitere Meter Anschlussleitung aussen wird mit Fr. 1'500 und jeder weitere Meter Anschlussleitung innen
+wird mit Fr. 500 verrechnet.
+3. Trioanschluss
+Abonnierte
+Leistung
+< 10 kW
+< 30 kW
+< 50 kW
+>= 50 kW
+> 100 kW
 
-1
+Trioanschluss
+Pauschale pro
+Leistungsbeitrag
+Anschluss Fr.
+Fr./kW
+4'200
+230
+4'000
+120
+3'300
+117
+3'000
+105
+13'450
 
-1’300
+Grafik Topologie
 
-1’565
+Die Pauschalbeiträge für Trioanschlüsse gelten für Anschlussleitungen mit einer Länge bis 16 m aussen und mit
+einer Länge von bis 28 m im Gebäude.
 
-1’830
+Abgabe von Fernwärme: Ausführungsbestimmungen
 
-2
+Anhang 772.600
 
-1’500
+Jeder weitere Meter Anschlussleitung aussen wird mit Fr. 1'500 und jeder weitere Meter Anschlussleitung innen
+wird mit Fr. 500 verrechnet.
+4. Viereranschluss
+Abonnierte
+Leistung
+< 10 kW
+< 30 kW
+< 50 kW
+>= 50 kW
+> 100 kW
 
-1’780
+Viereranschluss
+Pauschale pro
+Leistungsbeitrag
+Anschluss Fr.
+Fr./kW
+3'100
+230
+3'100
+131
+2'500
+115
+2'200
+96
+12'000
 
-2’060
+Grafik Topologie
 
-3
+Die Pauschalbeiträge für Viereranschlüsse gelten für Anschlussleitungen mit einer Länge bis 16 m aussen und mit
+einer Länge von bis 40 m im Gebäude.
+Jeder weitere Meter Anschlussleitung aussen wird mit Fr. 1'500 und jeder weitere Meter Anschlussleitung innen
+wird mit Fr. 500 verrechnet.
+5. Fünfer- und grössere Gruppenanschlüsse
+Abonnierte
+Leistung
+< 10 kW
+< 30 kW
+< 50 kW
+>= 50 kW
+> 100 kW
 
-1’700
+Fünfer- und grössere Gruppenanschlüsse
+Pauschale pro
+Leistungsbeitrag
+Anschluss Fr.
+Fr./kW
+2'800
+220
+2'800
+124
+2'400
+103
+2'400
+80
+10'700
 
-1’995
+Grafik Topologie
 
-2’290
-
-4
-
-1’900
-
-2’210
-
-2’520
-
-5
-
-2’100
-
-2’425
-
-2’750
-
-6
-
-2’300
-
-2’640
-
-2’980
-
-7
-
-2’500
-
-2’855
-
-3’210
-
-8
-
-2’700
-
-3’070
-
-3’440
-
-9
-
-2’900
-
-3’285
-
-3’670
-
-10
-
-3’100
-
-3’500
-
-3’900
-
-Jeder weitere
-
-130
-
-145
-
-155
-
-2. Interne Anschlussleitungen
-Bei internen Anschlussleitungen (von Haus zu Haus) wird die Anschlussgebühr aufgrund der Leitungslänge und des Rohrdurchmessers berechnet, so wie sie bei einer eigenständigen Anschlussleitung ab
-Strasse zugrunde gelegt werden müsste.
-
-1
+Die Pauschalbeiträge für Fünferanschlüsse gelten für Anschlussleitungen mit einer Länge bis 16 m aussen und mit
+einer Länge von bis 52 m im Gebäude.
+Jeder weitere Meter Anschlussleitung aussen wird mit Fr. 1'500 und jeder weitere Meter Anschlussleitung innen
+wird mit Fr. 500 verrechnet.
