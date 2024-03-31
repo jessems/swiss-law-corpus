@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227169/de"
+version: "2024-04-01"
+source: "https://www.lexfind.ch/tolv/238820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "pdf"
 ---
@@ -14,8 +14,9 @@ Kanton Appenzell Innerrhoden
 172.316
 
 Reglement über Spesen und weitere
-Vergütungen
-vom 21. November 2017 (Stand 1. Januar 2023)
+Vergütungen *
+(Spesenreglement)
+vom 21. November 2017 (Stand 1. April 2024)
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 gestützt auf Art. 64 Abs. 2 des Standeskommissionsbeschlusses zur Personalverordnung vom 13. April 1999,
 beschliesst:
@@ -48,21 +49,18 @@ Landesbuchhaltung zur Verfügung gestellt, entfällt der Anspruch auf eine
 Reiseentschädigung.
 1
 
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+172.316
 Art. 4
 
+Kanton Appenzell Innerrhoden
 Übernachtungen
 
 Für auswärtige Übernachtungen einschliesslich Morgenessen werden die
 tatsächlichen Kosten vergütet.
 1
-
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-1
-
-172.316
-
-Kanton Appenzell Innerrhoden
 
 Die Mitarbeitenden haben die Auslagen in einem vernünftigen Rahmen zu
 halten.
@@ -108,7 +106,12 @@ Werden Pauschalspesen entrichtet, können im entsprechenden Bereich
 keine Spesen mehr geltend gemacht werden.
 4
 
+2
+
+Kanton Appenzell Innerrhoden
 Art. 7
+
+172.316
 
 Einladung von Gästen
 
@@ -118,12 +121,6 @@ Kantons eingeladen werden.
 
 Sie können bei dieser Gelegenheit für sich die gleichen Verpflegungskosten geltend machen.
 2
-
-2
-
-Kanton Appenzell Innerrhoden
-
-172.316
 
 Zudem sind bei dieser Gelegenheit Trinkgelder bis zu einer Höhe von 5%
 der Summe spesenberechtigt; ein Beleg ist nicht erforderlich. *
@@ -167,6 +164,12 @@ Private Fotokopien
 Den Mitarbeitenden ist es erlaubt, in einem vernünftigen Ausmass die Fotokopiergeräte des Arbeitgebers für private Zwecke zu nutzen.
 1
 
+3
+
+172.316
+
+Kanton Appenzell Innerrhoden
+
 Werden monatlich im Durchschnitt mehr als 10 private Kopien erstellt, ist
 pro Kopie in Schwarzweiss Fr. 0.10 zu zahlen, für Farbkopien Fr. 0.20.
 2
@@ -176,25 +179,31 @@ Art. 12
 Jahresveranstaltung und weitere Anlässe
 
 Jedes Departement führt jährlich einen Anlass mit allen Mitarbeitenden
-durch. Dafür steht je Teilnehmer oder Teilnehmerin ein Betrag von Fr. 100.-zur Verfügung. Die nicht teilnehmenden Mitarbeitenden haben keinen Anspruch auf Vergütung dieses Betrags.
+durch. Dafür steht je Teilnehmer oder Teilnehmerin ein Betrag von Fr. 120.-zur Verfügung. *
 1
+
+Der Departementsvorsteher oder die Departementsvorsteherin kann zusätzlich für Teamanlässe, insbesondere für Teamentwicklung und Teambildung, pro Jahr Kosten bis Fr. 50.-- je Teilnehmer oder Teilnehmerin bewilligen. *
+2
 
 3
 
-172.316
+Für die Anlässe gilt: *
 
-Kanton Appenzell Innerrhoden
+a)
+b)
+c)
 
-Der Departementsvorsteher oder die Departementsvorsteherin kann zusätzlich für Teamanlässe, insbesondere für Teamentwicklung und Teambildung, pro Jahr Kosten bis Fr. 40.-- je Teilnehmer oder Teilnehmerin bewilligen.
-2
+Der Jahresanlass und der Teamanlass sind zeitlich getrennt durchzuführen.
+Eine teilweise oder vollständige Übertragung der Kantonsbeiträge
+vom Jahresanlass auf den Teamanlass oder umgekehrt ist ausgeschlossen.
+Nicht teilnehmende Mitarbeitende haben keinen Anspruch auf Vergütung des Kantonsbeitrags.
 
 Art. 13
 
 Geschenkgutscheine
 
 Im Rahmen der Dienstaltersehrung erhalten Mitarbeitende, denen eine
-Treueprämie zusteht, zusätzlich einen Geschenkgutschein von Fr. 100.--.
-Eine Barvergütung ist nicht möglich.
+Treueprämie zusteht, zusätzlich einen Geschenkgutschein von Fr. 100.--. Eine Barvergütung ist nicht möglich.
 1
 
 Art. 14
@@ -202,8 +211,7 @@ Art. 14
 Besondere Ereignisse
 
 Vorgesetzte können Mitarbeitenden bei besonderen Ereignissen (Heirat,
-Geburt eigener Kinder, runde Geburtstage, erfolgreich abgeschlossene Weiterbildung) im Namen des Arbeitgebers einen Geschenkgutschein in der
-Höhe von Fr. 100.-- übergeben. Eine Barvergütung ist nicht möglich.
+Geburt eigener Kinder, runde Geburtstage, erfolgreich abgeschlossene Weiterbildung) im Namen des Arbeitgebers einen Geschenkgutschein in der Höhe von Fr. 100.-- übergeben. Eine Barvergütung ist nicht möglich.
 1
 
 Art. 15
@@ -213,6 +221,12 @@ Aus- und Weiterbildung
 Das Ausrichten von Beiträgen an Aus- und Weiterbildungskosten richtet
 sich nach dem Reglement über die Aus- und Weiterbildung.
 1
+
+4
+
+Kanton Appenzell Innerrhoden
+
+172.316
 
 Art. 15a * Entschädigung bei angeordnetem Home-Office
 Bei angeordnetem Home-Office leistet der Arbeitgeber folgende pauschalen Entschädigungen:
@@ -237,12 +251,7 @@ Es werden keine Entschädigungen bezahlt, und es wird kein Laptop oder
 Computer zur Verfügung gestellt.
 1
 
-4
-
-Kanton Appenzell Innerrhoden
 Art. 16
-
-172.316
 
 Besitzstand
 
@@ -345,6 +354,46 @@ geändert
 
 2022-47
 
+19.03.2024
+
+01.04.2024
+
+Erlasstitel
+
+geändert
+
+2024-4
+
+19.03.2024
+
+01.04.2024
+
+Art. 12 Abs. 1
+
+geändert
+
+2024-4
+
+19.03.2024
+
+01.04.2024
+
+Art. 12 Abs. 2
+
+geändert
+
+2024-4
+
+19.03.2024
+
+01.04.2024
+
+Art. 12 Abs. 3
+
+eingefügt
+
+2024-4
+
 6
 
 172.316
@@ -371,6 +420,16 @@ Erlass
 Erstfassung
 
 -
+
+Erlasstitel
+
+19.03.2024
+
+01.04.2024
+
+geändert
+
+2024-4
 
 Art. 7 Abs. 3
 
@@ -411,6 +470,36 @@ Art. 10 Abs. 3
 geändert
 
 2022-47
+
+Art. 12 Abs. 1
+
+19.03.2024
+
+01.04.2024
+
+geändert
+
+2024-4
+
+Art. 12 Abs. 2
+
+19.03.2024
+
+01.04.2024
+
+geändert
+
+2024-4
+
+Art. 12 Abs. 3
+
+19.03.2024
+
+01.04.2024
+
+eingefügt
+
+2024-4
 
 Art. 15a
 
