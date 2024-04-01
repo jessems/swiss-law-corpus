@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2023"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227168/de"
+version: "2024-04-02"
+source: "https://www.lexfind.ch/tolv/238922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
@@ -14,9 +14,8 @@ Kanton Appenzell Innerrhoden
 741.011
 
 Standeskommissionsbeschluss über die
-Höhe der Strassenverkehrsabgaben für das
-Jahr 2023
-vom 20. Dezember 2022 (Stand 1. Januar 2023)
+Höhe der Strassenverkehrsabgaben *
+vom 20. Dezember 2022 (Stand 2. April 2024)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
 beschliesst:
@@ -54,18 +53,15 @@ Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B.
 Streckenführung, Transportbegleitung) notwendig, werden diese nach Aufwand berechnet.
 7
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-1
-
-741.011
-
-Kanton Appenzell Innerrhoden
-
 8
 
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+741.011
 Ausnahme-Positionen
 
+Kanton Appenzell Innerrhoden
 Einzelbewilligung Fr.
 
 Jahresbewilligung Fr.
@@ -310,6 +306,7 @@ Fr. 60.-Fr. 30.-Fr. 25.-Fr. 40.--
 Fr. 60.-Fr. 30.-Fr. 110.-Fr. 30.-Fr. 35.-Fr. 20.-Fr. 50.-Fr. 40.-Fr. 50.-Fr. 20.-Fr. 20.-Fr. 30.-Fr. 40.-Fr. 20.-Fr. 40.-Fr. 30.-Fr. 10.-Fr. 20.-Fr. 5.-Fr. 60.-Fr. 50.-3
 
 741.011
+
 5.
 5.1
 
@@ -322,8 +319,6 @@ Fr. 60.-Fr. 30.-Fr. 110.-Fr. 30.-Fr. 35.-Fr. 20.-Fr. 50.-Fr. 40.-Fr. 50.-Fr. 20.
 
 6.2
 
-6.3
-
 4
 
 Kanton Appenzell Innerrhoden
@@ -332,28 +327,29 @@ Kanton Appenzell Innerrhoden
 Schilderübertragungen (exkl. Fahrzeugausweis)
 Führerprüfungen
 Kategorien
-5.1.1 Kat. A
-5.1.2 Kat. B
+5.1.1 * Kat. A
+5.1.2 * Kat. B
 5.1.3 Kat. C
-5.1.4 Kat. D
-5.1.5 Kat. BE
+5.1.4 * Kat. D
+5.1.5 * Kat. BE
 5.1.6 Kat. CE
-5.1.7 Kat. DE
+5.1.7 * Kat. DE
 Unterkategorien
-5.2.1 Kat. A1
-5.2.2 Kat. B1
+5.2.1 * Kat. A1
+5.2.2 * Kat. B1
 5.2.3 Kat. C1
 5.2.4 Kat. D1
-5.2.5 Kat. C1E
-5.2.6 Kat. D1E
+5.2.5 * Kat. C1E
+5.2.6 * Kat. D1E
 Spezialkategorien
-5.3.1 Kat. F
+5.3.1 * Kat. F
 5.3.2 Kat. M
-5.3.3 Berufsmässiger Personentransport (BPT)
-5.3.4 Kontrollfahrt
+5.3.3 * Berufsmässiger Personentransport (BPT)
+5.3.4 * Kontrollfahrt
 5.3.5 Basistheorie Gruppe
 5.3.6 Zusatztheorie
 5.3.7 Theorie für Spezialkategorien
+5.3.8 * E-Prüfung CZV
 Fahrzeugprüfungen
 Personenwagen
 6.1.1 Periodische Fahrzeugprüfungen
@@ -364,16 +360,15 @@ Lieferwagen, Kleinbus leichte Motorwagen
 6.2.1 Neufahrzeuge
 6.2.2 Periodische Fahrzeugprüfungen
 6.2.3 Nicht immatrikulierte Fahrzeuge
-Lastwagen, Gesellschaftswagen, Sattelschlepper,
-schwere Motorwagen
 
 Fr. 180.--
 
-Fr. 85.-Fr. 110.-Fr. 180.-Fr. 230.-Fr. 110.-Fr. 180.-Fr. 180.-Fr. 85.-Fr. 110.-Fr. 180.-Fr. 180.-Fr. 180.-Fr. 180.-Fr. 85.-Fr. 40.-Fr. 110.-Fr. 110.-Fr. 35.-Fr. 45.-Fr. 20.--
+Fr. 120.-Fr. 120.-Fr. 180.-Fr. 240.-Fr. 120.-Fr. 180.-Fr. 150.-Fr. 120.-Fr. 120.-Fr. 180.-Fr. 180.-Fr. 150.-Fr. 150.-Fr. 120.-Fr. 40.-Fr. 120.-Fr. 120.-Fr. 35.-Fr. 45.-Fr. 20.-Fr. 35.--
 
-Fr. 50.-Fr. 60.-Fr. 60.-Fr. 120.-Fr. 90.-Fr. 50.-Fr. 60.-Fr. 150.--
+Fr. 50.-Fr. 60.-Fr. 60.-Fr. 120.-Fr. 90.-Fr. 50.-Fr. 60.--
 
 Kanton Appenzell Innerrhoden
+6.3
 6.4
 6.5
 6.6
@@ -395,12 +390,11 @@ Kanton Appenzell Innerrhoden
 9.
 9.1
 
-9.2
-9.3
-
 741.011
 
-Motorfahrräder
+Lastwagen, Gesellschaftswagen, Sattelschlepper,
+schwere Motorwagen
+Fr. 150.-Motorfahrräder
 Fr. 15.-Motorräder, Kleinmotorräder, Klein- und dreirädrige
 Motorfahrzeuge
 Fr. 40.-Traktoren, Motorkarren
@@ -448,18 +442,20 @@ a)
 leichte Motorwagen
 Fr. 600.-b)
 Motorräder
-Fr. 300.-Fahrlehrerbewilligung
-Fr. 600.-Ausbildung von Lastwagenführerlehrlingen
-Fr. 150.-5
+Fr. 300.-5
 
 741.011
+9.2
+9.3
 9.4
 
 Kanton Appenzell Innerrhoden
 
+Fahrlehrerbewilligung
+Ausbildung von Lastwagenführerlehrlingen
 Bescheinigungen aller Art
 
-Fr. 5.-- bis Fr. 200.--
+Fr. 600.-Fr. 150.-Fr. 5.-- bis Fr. 200.--
 
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall
 zu Fall festgelegt.
@@ -472,7 +468,7 @@ Art. 3
 
 Inkrafttreten
 
-Dieser Beschluss tritt am 1. Januar 2023 in Kraft.
+Dieser Beschluss tritt am 2. April 2024 in Kraft. *
 
 741.011
 
@@ -498,6 +494,169 @@ Erlass
 Erstfassung
 
 2022-43
+
+02.04.2024
+
+02.04.2024
+
+Erlasstitel
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.1,
+5.1.1
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.1,
+5.1.2
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.1,
+5.1.4
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.1,
+5.1.5
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.1,
+5.1.7
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.2,
+5.2.1
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.2,
+5.2.2
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.2,
+5.2.5
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.2,
+5.2.6
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.3,
+5.3.1
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.3,
+5.3.3
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.3,
+5.3.4
+
+geändert
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 2 Abs. 1, 5.3,
+5.3.8
+
+eingefügt
+
+2024-5
+
+02.04.2024
+
+02.04.2024
+
+Art. 3 Abs. 1
+
+geändert
+
+2024-5
 
 7
 
@@ -525,5 +684,168 @@ Erlass
 Erstfassung
 
 2022-43
+
+Erlasstitel
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.1,
+5.1.1
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.1,
+5.1.2
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.1,
+5.1.4
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.1,
+5.1.5
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.1,
+5.1.7
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.2,
+5.2.1
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.2,
+5.2.2
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.2,
+5.2.5
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.2,
+5.2.6
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.3,
+5.3.1
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.3,
+5.3.3
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.3,
+5.3.4
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
+
+Art. 2 Abs. 1, 5.3,
+5.3.8
+
+02.04.2024
+
+02.04.2024
+
+eingefügt
+
+2024-5
+
+Art. 3 Abs. 1
+
+02.04.2024
+
+02.04.2024
+
+geändert
+
+2024-5
 
 8
