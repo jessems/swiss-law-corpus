@@ -1,19 +1,19 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2023"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben"
 lang: "de"
-version: "2023-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/741.011/versions/2180/show_as_json"
+version: "2024-04-02"
+source: "https://ai.clex.ch/api/de/texts_of_law/741.011/versions/2262/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "lexwork"
 ---
 
 741.011
 
-Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2023
+Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben \*
 
-vom 20.12.2022 (Stand 01.01.2023)
+vom 20.12.2022 (Stand 02.04.2024)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -134,6 +134,7 @@ beschliesst:
   -  Basistheorie Gruppe
   -  Zusatztheorie
   -  Theorie für Spezialkategorien
+  -  E-Prüfung CZV
 - 6. Fahrzeugprüfungen
 - 6.1 Personenwagen
   -  Periodische Fahrzeugprüfungen
@@ -182,7 +183,7 @@ beschliesst:
 
 ###### Art. 3 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2023 in Kraft.
+<sup>1</sup> Dieser Beschluss tritt am 2. April 2024 in Kraft. \*
 
 cGS 2022-43
 
@@ -191,9 +192,39 @@ cGS 2022-43
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 20.12.2022 | 01.01.2023 | Erlass | Erstfassung | 2022-43 |
+| 02.04.2024 | 02.04.2024 | Erlasstitel | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.1, 5.1.1 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.1, 5.1.2 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.1, 5.1.4 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.1, 5.1.5 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.1, 5.1.7 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.2, 5.2.1 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.2, 5.2.2 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.2, 5.2.5 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.2, 5.2.6 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.3, 5.3.1 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.3, 5.3.3 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.3, 5.3.4 | geändert | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 2 Abs. 1, 5.3, 5.3.8 | eingefügt | 2024-5 |
+| 02.04.2024 | 02.04.2024 | Art. 3 Abs. 1 | geändert | 2024-5 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 20.12.2022 | 01.01.2023 | Erstfassung | 2022-43 |
+| Erlasstitel | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.1, 5.1.1 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.1, 5.1.2 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.1, 5.1.4 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.1, 5.1.5 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.1, 5.1.7 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.2, 5.2.1 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.2, 5.2.2 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.2, 5.2.5 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.2, 5.2.6 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.3, 5.3.1 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.3, 5.3.3 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.3, 5.3.4 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
+| Art. 2 Abs. 1, 5.3, 5.3.8 | 02.04.2024 | 02.04.2024 | eingefügt | 2024-5 |
+| Art. 3 Abs. 1 | 02.04.2024 | 02.04.2024 | geändert | 2024-5 |
