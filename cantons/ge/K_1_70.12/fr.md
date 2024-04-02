@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218790/fr"
+version: "2024-04-03"
+source: "https://www.lexfind.ch/tolv/238861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
 
-rsGE K 1 70.12: Règlement d'application de l'ordonnance fédérale sur la réduction ...
+rsGE K 1 70.12: Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Dernières modifications au 3 avril 2024
 
 Règlement d'application de
 l'ordonnance fédérale sur la
@@ -40,23 +40,24 @@ Autorités et procédures
 
 Art. 1
 Autorités
-1 Sous réserve des alinéas suivants, le pharmacien cantonal est l'autorité compétente pour appliquer
-l'ordonnance fédérale.
+1 Sous réserve des alinéas suivants, le service de la consommation et des affaires vétérinaires est l'autorité
+compétente pour appliquer l'ordonnance fédérale.(12)
 2 Le service de l'air, du bruit et des rayonnements non ionisants est l'autorité compétente pour l'exécution des
 différentes annexes de l'ordonnance fédérale en relation avec les bâtiments. (10)
 3 Le service de géologie, sols et déchets est l’autorité compétente pour le contrôle des installations de
 compostage ainsi que prévu au chapitre 2.3 de l’annexe 2.6 de l’ordonnance fédérale.(1)
 Art. 2(9)
 Autorisations
-1 Le pharmacien cantonal délivre les autorisations citées à l'article 4 de l'ordonnance fédérale, une fois qu'il a
-obtenu le préavis favorable de l’office cantonal de l’agriculture et de la nature(11).
+1 Le service de la consommation et des affaires vétérinaires délivre les autorisations citées à l'article 4 de
+l'ordonnance fédérale, une fois qu'il a obtenu le préavis favorable de l’office cantonal de l’agriculture et de la
+nature.(12)
 2 L’office cantonal de l’agriculture et de la nature (11) délivre les autorisations exceptionnelles mentionnées au
 chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance fédérale.
 Art. 3
 Prélèvements d'échantillons
 1 A titre d'expertise, les autorités visées à l'article 1 peuvent prélever des échantillons.
 2 Les analyses requises sont confiées au service de l'air, du bruit et des rayonnements non ionisants, qui est
-consulté au préalable sur le choix des campagnes d'analyses. (10)
+consulté au préalable sur le choix des campagnes d'analyses.(10)
 3 Ce service facture directement les frais d'analyses non conformes à la personne auprès de laquelle
 l'échantillon a été prélevé.
 Art. 4
@@ -71,7 +72,7 @@ Conseil technique pour l'emploi d'engrais et de produits phytosanitaires
 
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 1 70.12: Règlement d'application de l'ordonnance fédérale sur la réduction ...
+rsGE K 1 70.12: Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés ...
 En application de l'ordonnance fédérale sur la vulgarisation agricole, du 26 novembre 2003, le conseil
 technique, au sens de l'article 20 de l'ordonnance fédérale, est assuré par l’office cantonal de l’agriculture et de
 la nature(11), lequel peut déléguer certaines tâches à des tiers.
@@ -84,8 +85,8 @@ Art. 7
 Mesures, sanctions et voie de recours
 1 Les autorités visées à l'article 1 sont compétentes pour prendre les mesures prévues à l'article 42 de la loi sur
 les produits chimiques.
-2 Le pharmacien cantonal est l'autorité compétente pour prendre les sanctions prévues à l'article 11 de
-l'ordonnance fédérale.
+2 Le service de la consommation et des affaires vétérinaires est l'autorité compétente pour prendre les sanctions
+prévues à l'article 11 de l'ordonnance fédérale.(12)
 3 Les décisions prises par les autorités en application du présent règlement ainsi que les refus d'autorisations
 mentionnées à l'article 2 peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de
 justice, à l'exception de celles prises par le service de l'air, du bruit et des rayonnements non ionisants et par
@@ -130,6 +131,7 @@ Modifications :
 10. n.t. : 1/2, 3/2, 7/3
 11. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 2/2, 5, 7/3)
+12. n.t. : 1/1, 2/1, 7/2
 
 Date
 d'adoption
@@ -170,5 +172,9 @@ vigueur
 17.05.2016
 01.07.2016
 18.02.2019
+
+27.03.2024
+
+03.04.2024
 
 Source SILGENEVE PUBLIC, 2
