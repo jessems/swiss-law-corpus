@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Costituzione del 19 ottobre 1953 dell'Organizzazione internazionale per le migrazioni"
 lang: "it"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20210428/it/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20210428-it-xml-2.xml"
+version: "2024-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20240403/it/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20240403-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Emendamenti approvati dall’Assemblea federale il 29 settembre 1988[^3]
 
 accettati dalla Svizzera il 2 dicembre 1988 ed entrati in vigore il 14 novembre 1989
 
-(Stato 28 aprile 2021)
+(Stato 3 aprile 2024)
 
 *Preambolo*
 
@@ -81,8 +81,8 @@ Gli scopi e le funzioni dell’Organizzazione sono:
 
 Sono membri dell’Organizzazione:
 
-- a) gli Stati che, in quanto membri dell’Organizzazione, hanno accettato la presente Costituzione, in base all’articolo 34, o cui si applica il disposto dell’articolo 35;
-- b)[^4] gli altri Stati che hanno dato prova del loro interesse nei confronti del principio della libera circolazione delle persone e che si impegnano almeno a contribuire alle spese amministrative dell’Organizzazione con una partecipazione, la cui entità sarà concordata tra il Consiglio e lo Stato interessato, subordinatamente a una decisione del Consiglio adottata a maggioranza dei due terzi e alla loro accettazione della presente Costituzione, in conformità con le loro rispettive norme costituzionali.
+- a) gli Stati che, in quanto membri dell’Organizzazione, hanno accettato la presente Costituzione, in base all’articolo 29, o cui si applica il disposto dell’articolo 30[^4];
+- b)[^5] gli altri Stati che hanno dato prova del loro interesse nei confronti del principio della libera circolazione delle persone e che si impegnano almeno a contribuire alle spese amministrative dell’Organizzazione con una partecipazione, la cui entità sarà concordata tra il Consiglio e lo Stato interessato, subordinatamente a una decisione del Consiglio adottata a maggioranza dei due terzi e alla loro accettazione della presente Costituzione, in conformità con le loro rispettive norme costituzionali.
 
 ###### Art. 3
 
@@ -90,13 +90,13 @@ Ogni Stato membro può notificare il proprio ritiro dall’Organizzazione con ef
 
 ###### Art. 4
 
-<sup>1.</sup> Uno Stato membro in arretrato con il pagamento dei contributi finanziari a favore dell’Organizzazione perde il diritto di voto se l’ammontare degli arretrati è uguale o superiore alla somma dei contributi dovuti nei due anni interi precedenti. La perdita del diritto di voto diventa tuttavia effettiva un anno dopo che il Consiglio è stato informato del mancato rispetto, da parte dello Stato membro interessato, dei suoi obblighi finanziari in misura tale da giustificare la perdita del diritto di voto, sempre che in quel momento lo Stato membro in questione sia ancora debitore dei contributi arretrati nella misura indicata. Nondimeno, il Consiglio può, con voto a maggioranza semplice, mantenere o ripristinare il diritto di voto dello Stato membro se emerge che la mancanza è dovuta a circostanze indipendenti dalla sua volontà.[^5]
+<sup>1.</sup> Uno Stato membro in arretrato con il pagamento dei contributi finanziari a favore dell’Organizzazione perde il diritto di voto se l’ammontare degli arretrati è uguale o superiore alla somma dei contributi dovuti nei due anni interi precedenti. La perdita del diritto di voto diventa tuttavia effettiva un anno dopo che il Consiglio è stato informato del mancato rispetto, da parte dello Stato membro interessato, dei suoi obblighi finanziari in misura tale da giustificare la perdita del diritto di voto, sempre che in quel momento lo Stato membro in questione sia ancora debitore dei contributi arretrati nella misura indicata. Nondimeno, il Consiglio può, con voto a maggioranza semplice, mantenere o ripristinare il diritto di voto dello Stato membro se emerge che la mancanza è dovuta a circostanze indipendenti dalla sua volontà.[^6]
 
 <sup>2.</sup> Ogni Stato membro può essere sospeso dalla sua qualità di membro per decisione del Consiglio, adotta a maggioranza die due terzi se detto Stato trasgredisce in maniera continua i principi della presente Costituzione. Il Consiglio ha facoltà di ripristinare tale qualità di membro con decisione presa a maggioranza semplice.
 
 # Capitolo III Organi
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 Gli organi dell’Organizzazione sono:
 
@@ -109,8 +109,8 @@ Gli organi dell’Organizzazione sono:
 
 Le funzioni del Consiglio, oltre a quelle indicate in altre norme della presente Costituzione, sono le seguenti:
 
-- a)[^7] determinare, esaminare e rivedere la politica, i programmi e le attività dell’Organizzazione;
-- b)[^8] esaminare i rapporti, approvare e dirigere la gestione di ciascun organo ausiliario;
+- a)[^8] determinare, esaminare e rivedere la politica, i programmi e le attività dell’Organizzazione;
+- b)[^9] esaminare i rapporti, approvare e dirigere la gestione di ciascun organo ausiliario;
 - c) esaminare i rapporti, approvare e dirigere la gestione del Direttore generale,
 - d) esaminare ed approvare il programma, il bilancio preventivo, le spese ed i conti dell’Organizzazione;
 - e) adottare ogni altro provvedimento per conseguire le finalità dell’Organizzazione.
@@ -136,11 +136,11 @@ Il Consiglio può ammettere Stati non membri ed Organizzazioni internazionali go
 Il Consiglio si riunisce in sessione straordinaria a richiesta:
 
 - a) del terzo dei suoi membri;
-- b) del Direttore generale o del Presidente del Consiglio, in casi urgenti.[^9]
+- b) del Direttore generale o del Presidente del Consiglio, in casi urgenti.[^10]
 
 <sup>3.</sup> All’inizio di ogni sessione ordinaria, il Consiglio elegge un Presidente e gli altri membri dell’ufficio, il cui mandato è di un anno.
 
-###### Art. 10[^10]
+###### Art. 10[^11]
 
 Il Consiglio può istituire qualsiasi organo ausiliario necessario all’adempimento delle sue funzioni.
 
@@ -148,15 +148,15 @@ Il Consiglio può istituire qualsiasi organo ausiliario necessario all’adempim
 
 Il Consiglio adotta il proprio regolamento.
 
-# Capitolo V[^11] Amministrazione
+# Capitolo V[^12] Amministrazione
 
-###### Art. 12[^12]
+###### Art. 12[^13]
 
 L’Amministrazione comprende un Direttore generale, due Vicedirettori generali aggiunti, nonché il personale stabilito dal Consiglio.
 
 ###### Art. 13
 
-<sup>1.</sup> Il Direttore generale è eletto dal Consiglio a maggioranza dei due terzi e potrà essere rieletto per un secondo mandato. La durata del mandato del Direttore generale sarà di regola di cinque anni, ma potrà essere inferiore, in casi eccezionali, qualora il Consiglio decida in tal senso a maggioranza dei due terzi. Il Direttore generale adempie alle sue funzioni ai termini di un contratto approvato dal Consiglio e firmato, a nome dell’Organizzazione, dal Presidente del Consiglio.[^13]
+<sup>1.</sup> Il Direttore generale è eletto dal Consiglio a maggioranza dei due terzi e potrà essere rieletto per un secondo mandato. La durata del mandato del Direttore generale sarà di regola di cinque anni, ma potrà essere inferiore, in casi eccezionali, qualora il Consiglio decida in tal senso a maggioranza dei due terzi. Il Direttore generale adempie alle sue funzioni ai termini di un contratto approvato dal Consiglio e firmato, a nome dell’Organizzazione, dal Presidente del Consiglio.[^14]
 
 <sup>2.</sup> Il Direttore generale è responsabile davanti al Consiglio. Egli amministra e gestisce i servizi dell’Organizzazione in osservanza della presente Costituzione, della politica generale e delle decisioni del Consiglio, nonché dei regolamenti da essi adottati, e formula proposte in vista dei provvedimenti che il Consiglio deve adottare.
 
@@ -166,13 +166,13 @@ Il Direttore generale nomina il personale dell’Amministrazione in conformità 
 
 ###### Art. 15
 
-<sup>1.</sup> Nell’adempimento dei loro doveri, il Direttore generale, i Vicedirettori generali aggiunti ed il personale non debbono né sollecitare, né accettare istruzioni di alcuno Stato o autorità esterna all’Organizzazione. Essi debbono astenersi da ogni atto incompatibile con la loro posizione di funzionari internazionali.[^14]
+<sup>1.</sup> Nell’adempimento dei loro doveri, il Direttore generale, i Vicedirettori generali aggiunti ed il personale non debbono né sollecitare, né accettare istruzioni di alcuno Stato o autorità esterna all’Organizzazione. Essi debbono astenersi da ogni atto incompatibile con la loro posizione di funzionari internazionali.[^15]
 
-<sup>2.</sup> Ciascuno Stato membro si impegna a rispettare la natura esclusivamente internazionale delle funzioni del Direttore generale, dei Vicedirettori generali aggiunti e del personale, e a non tentare di influenzarli nella esecuzione del loro compito.[^15]
+<sup>2.</sup> Ciascuno Stato membro si impegna a rispettare la natura esclusivamente internazionale delle funzioni del Direttore generale, dei Vicedirettori generali aggiunti e del personale, e a non tentare di influenzarli nella esecuzione del loro compito.[^16]
 
 <sup>3.</sup> Ai fini del reclutamento e dell’impiego del personale, debbono essere considerati come requisiti di base la capacità, la competenza e le doti di integrità; tranne che in circostanze particolari, il personale deve essere reclutato tra i cittadini degli Stati membri dell’Organizzazione, tenendo conto del principio di una equa ripartizione geografica.
 
-###### Art. 16[^16]
+###### Art. 16[^17]
 
 Il Direttore generale assiste, o si fa rappresentare da un Vicedirettore generale aggiunto o altro funzionario incaricato a tutte le sessioni del Consiglio e degli organi ausiliari. Il Direttore generale, o il suo rappresentante incaricato, può partecipare ai dibattiti, senza diritto di voto.
 
@@ -180,7 +180,7 @@ Il Direttore generale assiste, o si fa rappresentare da un Vicedirettore general
 
 Durante la sessione ordinaria del Consiglio successiva al termine di ogni esercizio finanziario, il Direttore generale presenta al Consiglio un rapporto sui lavori dell’Organizzazione, fornendo un resoconto completo delle sue attività durante l’anno trascorso.
 
-# Capitolo VI[^17] Sede
+# Capitolo VI[^18] Sede
 
 ###### Art. 18
 
@@ -188,7 +188,7 @@ Durante la sessione ordinaria del Consiglio successiva al termine di ogni eserci
 
 <sup>2.</sup> Le riunioni del Consiglio si svolgono a Ginevra, a meno che due terzi dei membri del Consiglio, o rispettivamente del Consiglio esecutivo, non abbiano deciso di riunirsi altrove.
 
-# Capitolo VII[^18] Finanze
+# Capitolo VII[^19] Finanze
 
 ###### Art. 19
 
@@ -216,7 +216,7 @@ Le risorse necessarie per le spese dell’Organizzazione sono rappresentate:
 
 Il Consiglio fissa un regolamento finanziario.
 
-# Capitolo VIII[^19] Statuto giuridico
+# Capitolo VIII[^20] Statuto giuridico
 
 ###### Art. 22
 
@@ -228,11 +228,11 @@ a) di stipulare contratti; b) di acquistare beni mobili e d immobili e di dispor
 
 <sup>1.</sup> L’Organizzazione godrà dei privilegi ed immunità che sono necessari per svolgere le proprie funzioni e conseguire i suoi scopi.
 
-<sup>2.</sup> I rappresentanti degli Stati membri, il Direttore generale, i Vicedirettori generali aggiunti e il personale dell’Amministrazione godranno altresì dei privilegi e delle immunità necessarie al libero esercizio delle loro funzioni inerenti all’Organizzazione.[^20]
+<sup>2.</sup> I rappresentanti degli Stati membri, il Direttore generale, i Vicedirettori generali aggiunti e il personale dell’Amministrazione godranno altresì dei privilegi e delle immunità necessarie al libero esercizio delle loro funzioni inerenti all’Organizzazione.[^21]
 
 <sup>3.</sup> Detti privilegi ed immunità saranno definiti in accordi tra l’Organizzazione e gli Stati interessati, o attraverso altri provvedimenti adottati da detti Stati.
 
-# Capitolo IX[^21] Disposizioni varie
+# Capitolo IX[^22] Disposizioni varie
 
 ###### Art. 24
 
@@ -260,7 +260,7 @@ Subordinatamente alla approvazione di due terzi dei membri del Consiglio, l’Or
 
 Il consiglio può, con decisione adottata a maggioranza dei due terzi quarti dei suoi membri, decretare lo scioglimento dell’Organizzazione.
 
-###### Art. 29[^22]
+###### Art. 29[^23]
 
 Il presente Atto istitutivo entrerà in vigore, per i governi membri del Comitato intergovernativo per le migrazioni europee che lo avranno accettato, conformemente alle loro rispettive norme costituzionali, il giorno della prima riunione di detto Comitato, dopo che:
 
@@ -269,7 +269,7 @@ Il presente Atto istitutivo entrerà in vigore, per i governi membri del Comitat
 
 abbiano notificato al Direttore la loro accettazione del predetto Atto.
 
-###### Art. 30[^23]
+###### Art. 30[^24]
 
 I Governi membri del comitato intergovernativo per le migrazioni europee i quali, alla data di entrata in vigore del presente Atto istitutivo, non abbiano notificato al Direttore la loro accettazione di tale Atto, possono rimanere membri del Comitato per un anno a decorrere da tale data, se contribuiscono alle spese amministrative del Comitato ai sensi del comma 2 dell’articolo 25; per tutto questo periodo essi conservano il diritto di accettare l’Atto costitutivo.
 
@@ -277,7 +277,7 @@ I Governi membri del comitato intergovernativo per le migrazioni europee i quali
 
 I testi francese, inglese e spagnolo della presente Costituzione sono considerati come ugualmente autentici.
 
-Campo d’applicazione il 28 aprile 2021
+Campo d’applicazione il 3 aprile 2024
 
 | Stati partecipanti | Accettazione Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -293,6 +293,7 @@ Campo d’applicazione il 28 aprile 2021
 | Azerbaigian | 7 giugno | 2001 | 7 giugno | 2001 |
 | Bahama | 30 novembre | 2004 | 30 novembre | 2004 |
 | Bangladesh | 27 novembre | 1990 | 27 novembre | 1990 |
+| Barbados | 29 novembre | 2022 | 29 novembre | 2022 |
 | Belgio | 27 aprile | 1955 | 27 aprile | 1955 |
 | Belize | 7 giugno | 2000 | 7 giugno | 2000 |
 | Benin | 28 novembre | 2000 | 28 novembre | 2000 |
@@ -318,7 +319,6 @@ Campo d’applicazione il 28 aprile 2021
 | Comore | 5 dicembre | 2011 | 5 dicembre | 2011 |
 | Congo (Brazzaville) | 7 giugno | 2001 | 7 giugno | 2001 |
 | Congo (Kinshasa) | 7 giugno | 2001 | 7 giugno | 2001 |
-| Cook, Isole | 28 novembre | 2017 | 28 novembre | 2017 |
 | Corea (Sud) | 29 novembre | 1988 | 29 novembre | 1988 |
 | Costa d’Avorio | 7 giugno | 2000 | 7 giugno | 2000 |
 | Costarica | 29 marzo | 1955 | 29 marzo | 1955 |
@@ -348,7 +348,7 @@ Campo d’applicazione il 28 aprile 2021
 | Gibuti | 5 dicembre | 2011 | 5 dicembre | 2011 |
 | Giordania | 30 novembre | 1999 | 30 novembre | 1999 |
 | Grecia | 8 luglio | 1954 | 30 novembre | 1954 |
-| Grenada | 28 giugno | 2018 | 28 giugno | 2018 |
+| Grenada | 29 giugno | 2018 | 29 giugno | 2018 |
 | Guatemala | 25 novembre | 1986 | 25 novembre | 1986 |
 | Guinea | 7 giugno | 2000 | 7 giugno | 2000 |
 | Guinea-Bissau | 23 novembre | 1998 | 23 novembre | 1998 |
@@ -397,6 +397,7 @@ Campo d’applicazione il 28 aprile 2021
 | Nigeria | 2 dicembre | 2002 | 2 dicembre | 2002 |
 | Norvegia | 26 novembre | 1954 | 30 novembre | 1954 |
 | Nuova Zelanda | 13 giugno | 2003 | 13 giugno | 2003 |
+| Cook, Isole | 28 novembre | 2017 | 28 novembre | 2017 |
 | Paesi Bassi | 12 aprile | 1954 | 30 novembre | 1954 |
 | Pakistan | 24 novembre | 1992 | 24 novembre | 1992 |
 | Palau | 29 giugno | 2018 | 29 giugno | 2018 |
@@ -409,6 +410,7 @@ Campo d’applicazione il 28 aprile 2021
 | Regno Unito | 7 giugno | 2001 | 7 giugno | 2001 |
 | Romania | 23 novembre | 1998 | 23 novembre | 1998 |
 | Ruanda | 2 dicembre | 2002 | 2 dicembre | 2002 |
+| Russia | 19 aprile | 2021 | 19 aprile | 2021 |
 | Saint Kitts e Nevis | 24 novembre | 2015 | 24 novembre | 2015 |
 | Saint Vincent e Grenadine | 27 novembre | 2012 | 27 novembre | 2012 |
 | Salomone, Isole | 30 giugno | 2016 | 30 giugno | 2016 |
@@ -445,7 +447,7 @@ Campo d’applicazione il 28 aprile 2021
 | Uganda | 27 maggio | 1992 | 27 maggio | 1992 |
 | Ungheria | 26 novembre | 1991 | 26 novembre | 1991 |
 | Uruguay | 3 maggio | 1965 | 3 maggio | 1965 |
-| Uzbekistan | 27 novembre | 2018 | 1° gennaio | 2019 |
+| Uzbekistan | 15 dicembre | 2018 | 15 marzo | 2019 |
 | Vanuatu | 5 dicembre | 2011 | 5 dicembre | 2011 |
 | Venezuela | 4 dicembre | 1973 | 4 dicembre | 1973 |
 | Vietnam | 27 novembre | 2007 | 27 novembre | 2007 |
@@ -456,23 +458,24 @@ Campo d’applicazione il 28 aprile 2021
 [^1]: In origine «Costituzione del Comitato intergovernativo per le migrazioni europee».
 [^2]: RU 1972 172
 [^3]: RU 1989 2487
-[^4]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^4]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 [^5]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^6]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^7]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^6]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^7]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 [^8]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^9]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^10]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^11]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^12]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
+[^9]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^10]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^11]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^12]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 [^13]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
 [^14]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
 [^15]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
 [^16]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
-[^17]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^17]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
 [^18]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 [^19]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^20]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
-[^21]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^22]: Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della Cost., il 30 nov. 1954.
+[^20]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^21]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
+[^22]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 [^23]: Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della Cost., il 30 nov. 1954.
+[^24]: Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della Cost., il 30 nov. 1954.
