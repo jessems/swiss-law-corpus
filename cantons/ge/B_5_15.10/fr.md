@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des membres du personnel enseignant non nommé"
 lang: "fr"
-version: "2023-03-29"
-source: "https://www.lexfind.ch/tolv/232841/fr"
+version: "2024-04-03"
+source: "https://www.lexfind.ch/tolv/238860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseig
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 mars 2023
+Dernières modifications au 3 avril 2024
 
 Règlement relatif au traitement
 des membres du personnel
@@ -160,6 +160,8 @@ engagement. Le traitement minimal correspond à la classe de fonction position 0
 le traitement maximal à la classe de fonction, position 22.(9)
 2 Lorsque le traitement initial se situe en dessous de la classe de fonction, le traitement de la maîtresse ou du
 maître est coulissé dans sa classe de fonction à l'obtention du titre requis pour l'enseignement.
+3 Les remplaçantes et remplaçants sous contrat de durée indéterminée sont mis au bénéfice des augmentations
+annuelles prévues par la loi.(16)
 
 Chapitre II
 
@@ -196,26 +198,26 @@ Les traitements applicables aux maîtresses et maîtres visés à l’article 9 
 selon les classifications suivantes :
 a) chargées et chargés d'enseignement :
 1° généralistes en enseignement
-classe 18
 primaire et spécialisé :
+classe 18
 2° spécialistes en éducation physique
 et en santé sexuelle et bien-être :
 classe 18
 3° spécialistes dans les domaines
 artistiques, de l'alimentation, du
-textile et des travaux manuels :
 classe 16
+textile et des travaux manuels :
 b) suppléantes et suppléants :
 1° généralistes :
 classe 16
-2° spécialistes en éducation physique
-classe 16
-et en santé sexuelle et bien-être :
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+2°
 3°
 
+spécialistes en éducation physique
+et en santé sexuelle et bien-être :
 spécialistes dans les domaines
 artistiques, de l'alimentation, du
 textile et des travaux manuels :
@@ -223,6 +225,8 @@ textile et des travaux manuels :
 Chapitre III
 
 (15)
+
+classe 16
 
 classe 14
 
@@ -263,22 +267,21 @@ Art. 12(6) Traitements applicables
 Les traitements applicables aux maîtresses et maîtres rattachés à l'enseignement secondaire I et II et tertiaire
 B sont basés sur l'échelle des traitements selon les classifications suivantes :(15)
 a) chargées et chargés d’enseignement :
-1° maîtresses et maîtres d’enseignement général ou de
+1° maîtresses et maîtres d’enseignement général ou de formation et
+d’enseignement professionnel :
 classe 20(12)
-formation et d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 classe 19(12)
 3° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
 classe 19
-– autres disciplines (économie familiale, alimentation,
+– autres disciplines (économie familiale, alimentation, textile,
+travaux manuels et expression orale) :
 classe 16(15)
-textile, travaux manuels et expression orale) :
-b) maîtresses et maîtres en formation dans l'enseignement
-professionnel :
+b) maîtresses et maîtres en formation dans l'enseignement professionnel :
 1° maîtresses et maîtres de formation et d’enseignement
-professionnel :
 classe 18(12)
+professionnel :
 2° maîtresses et maîtres de métiers :
 classe 17(12)
 c) maîtresses et maîtres stagiaires en responsabilité :
@@ -287,34 +290,36 @@ classe 18
 2° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
 classe 17
-– autres disciplines (économie familiale, alimentation,
-textile, travaux manuels et expression orale) :
-classe 14(15)
 Source SILGENEVE PUBLIC, 4
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+
 d)
 
 e)
 
+– autres disciplines (économie familiale, alimentation, textile,
+travaux manuels et expression orale) :
 suppléantes et suppléants dans l'enseignement secondaire :
-1° maîtresses et maîtres d’enseignement général ou de
-formation et d’enseignement professionnel :
+1° maîtresses et maîtres d’enseignement général ou de formation et
+d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
-– autres disciplines (économie familiale, alimentation,
-textile, travaux manuels et expression orale) :
+– autres disciplines (économie familiale, alimentation, textile,
+travaux manuels et expression orale) :
 suppléantes et suppléants auxiliaires :
-1° maîtresses et maîtres d’enseignement général ou de
-formation et d’enseignement professionnel :
+1° maîtresses et maîtres d’enseignement général ou de formation et
+d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
-– autres disciplines (économie familiale, alimentation,
-textile, travaux manuels et expression orale) :
+– autres disciplines (économie familiale, alimentation, textile,
+travaux manuels et expression orale) :
 
 Chapitre IV
+
+classe 14(15)
 
 classe 18(12)
 classe 17(12)
@@ -368,8 +373,6 @@ Modifications :
 1. n.t. : 5/2
 2. n.t. : 12/a 1°, 12/a 2°, 12/b 1°, 12/b 2°,
 12/c 2°
-3. n.t. : 10
-4. n.t. : chap. I, 2/3, 4/4, 5/3
 
 Date
 d'adoption
@@ -386,15 +389,11 @@ vigueur
 
 30.10.2003
 01.09.2003
-
-27.06.2007
-18.12.2008
-
-01.09.2007
-01.01.2009
 Source SILGENEVE PUBLIC, 5
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+3. n.t. : 10
+4. n.t. : chap. I, 2/3, 4/4, 5/3
 5. n.t. : rectification selon 7C/1, B 2 05
 (2/2b, 4/2)
 6. n.t. : intitulé du règlement, 9, 11, 12
@@ -415,9 +414,14 @@ rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseig
 n.t. : intitulé du règlement, chap. I, 9, 10,
 chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
 12/c 2°, 12/d 3°, 12/e 3°
+16. n. : 8/3
 
+27.06.2007
+18.12.2008
 18.05.2010
 
+01.09.2007
+01.01.2009
 18.05.2010
 
 09.06.2010
@@ -449,5 +453,9 @@ chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
 22.03.2023
 
 29.03.2023
+
+27.03.2024
+
+03.04.2024
 
 Source SILGENEVE PUBLIC, 6
