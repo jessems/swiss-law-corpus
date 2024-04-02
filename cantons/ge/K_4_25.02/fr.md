@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231707/fr"
+version: "2024-04-03"
+source: "https://www.lexfind.ch/tolv/238859/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 3 avril 2024
 
 Règlement d’exécution de la loi
 fédérale sur les produits
@@ -28,10 +28,10 @@ du 26 juillet 2006
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (loi sur les produits
 chimiques), du 15 décembre 2000 (ci-après : la loi fédérale);
-vu l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 18 mai
-2005 (ci-après : l’ordonnance fédérale sur les produits chimiques);
+vu l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 5 juin
+2015 (ci-après : l’ordonnance fédérale sur les produits chimiques);(14)
 vu l'ordonnance fédérale concernant la mise sur le marché et l'utilisation des produits biocides, du 18 mai 2005;
-vu l'ordonnance fédérale sur la mise en circulation des produits phytosanitaires, du 18 mai 2005,
+vu l'ordonnance fédérale sur la mise en circulation des produits phytosanitaires, du 12 mai 2010, (14)
 arrête :
 
 Chapitre I
@@ -40,15 +40,15 @@ Autorités d'exécution et procédure
 
 Art. 1
 Autorités compétentes
-1 Le département de la santé et des mobilités (13), soit pour lui le pharmacien cantonal, est l'autorité compétente
-pour l'exécution de la loi fédérale et des ordonnances fédérales dans le canton de Genève. Les alinéas 2, 3 et
-4 du présent article sont réservés.
-2 L’office cantonal de l’agriculture et de la nature (10) du département du territoire(9) est l'autorité compétente pour
-le contrôle des dispositions relatives à l'application des produits phytosanitaires en agriculture et horticulture
-productrice. En cas d'infraction à ces dispositions, il dénonce les faits au pharmacien cantonal afin que ce
-dernier prenne les mesures prévues par la loi fédérale.(7)
-3 Le service de l'air, du bruit et des rayonnements non ionisants du département du territoire (9) est l'autorité
-compétente pour l'application de l'article 87, alinéa 5, de l'ordonnance fédérale sur les produits chimiques. (8)
+1 Le département de la santé et des mobilités, soit pour lui le service de la consommation et des affaires
+vétérinaires, est l'autorité compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le
+canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.(14)
+2 L’office cantonal de l’agriculture et de la nature du département du territoire est l'autorité compétente pour le
+contrôle des dispositions relatives à l'application des produits phytosanitaires en agriculture et horticulture
+productrice. En cas d'infraction à ces dispositions, il dénonce les faits au service de la consommation et des
+affaires vétérinaires afin que ce dernier prenne les mesures prévues par la loi fédérale.(14)
+3 Le service de l'air, du bruit et des rayonnements non ionisants du département du territoire est l'autorité
+compétente pour l'application de l'article 75, alinéa 6, de l'ordonnance fédérale sur les produits chimiques.(14)
 4 L'office cantonal de l'inspection et des relations du travail du département de l’économie et de l’emploi (12) est
 l'autorité compétente pour le contrôle des dispositions relatives à la sécurité et à la santé des travailleurs
 découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la
@@ -128,6 +128,7 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 1/4)
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+14. n.t. : 2°cons., 4°cons., 1/1, 1/2, 1/3
 
 Date
 d'adoption
@@ -180,7 +181,9 @@ vigueur
 31.08.2021
 
 29.08.2023
+27.03.2024
 
 29.08.2023
+03.04.2024
 
 Source SILGENEVE PUBLIC, 2
