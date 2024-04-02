@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Verordnung vom 15. Januar 1971 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)"
 short: "ELV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20240101-de-xml-4.xml"
+version: "2024-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20240403/de/xml/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20240403-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ergänzungsleistungen zur Alters-, <br>Hinterlassenen- 
 
 (ELV)<sup>[^1]</sup>
 
-vom 15. Januar 1971 (Stand am 1. Januar 2024)
+vom 15. Januar 1971 (Stand am 3. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -948,7 +948,7 @@ Leistungen im Sinne von Artikel 18 ELG gewährt die Stiftung Pro Senectute den F
 [^14]: Fassung gemäss Ziff. I der V vom 29. Jan. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 599).
 [^15]: Ursprünglich: Art. 1
 [^16]: SR 831.10
-[^17]: Fassung gemäss Ziff. II 3 der V vom 28. Sept. 2007, in Kraft seit 1. Jan 2008 (AS 2007 5155).
+[^17]: Fassung gemäss Ziff. II 3 der V vom 28. Sept. 2007, in Kraft seit 1. Jan 2008 (AS 2007 5155). Die Berichtigung vom 3. April 2024 betrifft nur den italienischen Text (AS 2024 130).
 [^18]: Fassung gemäss Ziff. II 3 der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^19]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3726).
 [^20]: Fassung gemäss Ziff. I der V vom 12. Juni 1989, in Kraft seit 1. Jan. 1990 (AS 1989 1238).
