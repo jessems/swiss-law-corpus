@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Constitution du 19 octobre 1953 de l'Organisation internationale pour les migrations"
 lang: "fr"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20210428/fr/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20210428-fr-xml-2.xml"
+version: "2024-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20240403/fr/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20240403-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RO **1989** 2488; FF **1988** I 1425
 
 Texte original
 
-Constitution<br>de l’Organisation internationale pour les migrations**<sup>[^1]</sup>**
+Constitution<br>de l’Organisation internationale pour les migrations<sup>[^1]</sup>
 
 Acceptée le 19 octobre 1953[^2] et amendée le 20 mai 1987
 
@@ -23,7 +23,7 @@ Amendements approuvés par l’Assemblée fédérale le 29 septembre 1988[^3]
 
 Acceptés par la Suisse le 2 décembre 1988 et entrés en vigueur le 14 novembre 1989
 
-(Etat le 28 avril 2021)
+(État le 3 avril 2024)
 
 *Préambule*
 
@@ -81,8 +81,8 @@ Les objectifs et les fonctions de l’Organisation sont:
 
 Sont membres de l’Organisation:
 
-- a) Les États qui, étant membres de l’Organisation, ont accepté la présente Constitution suivant l’art. 34 ou auxquels s’appliquent les dispositions de l’art. 35;
-- b)[^4] les autres États qui ont fourni la preuve de l’intérêt qu’ils portent au principe de la libre circulation des personnes et qui s’engagent au moins à apporter aux dépenses d’administration de l’Organisation une contribution financière dont le taux sera convenu entre le Conseil et l’État intéressé, sous réserve d’une décision du Conseil prise à la majorité des deux tiers et de leur acceptation de la présente Constitution, conformément à leurs règles constitutionnelles respectives.
+- a) Les États qui, étant membres de l’Organisation, ont accepté la présente Constitution suivant l’art. 29 ou auxquels s’appliquent les dispositions de l’art. 30[^4];
+- b)[^5] les autres États qui ont fourni la preuve de l’intérêt qu’ils portent au principe de la libre circulation des personnes et qui s’engagent au moins à apporter aux dépenses d’administration de l’Organisation une contribution financière dont le taux sera convenu entre le Conseil et l’État intéressé, sous réserve d’une décision du Conseil prise à la majorité des deux tiers et de leur acceptation de la présente Constitution, conformément à leurs règles constitutionnelles respectives.
 
 ###### Art. 3
 
@@ -90,13 +90,13 @@ Tout État membre peut notifier son retrait de l’Organisation avec effet à la
 
 ###### Art. 4
 
-<sup>1.</sup> Un État membre en retard dans le paiement de ses obligations financières à l’égard de l’Organisation est privé du droit de vote si le montant de ses arriérés est égal ou supérieur à la somme des contributions dues par lui pour les deux années écoulées. Toutefois, la perte du droit de vote devient effective une année après que le Conseil a été informé du non-respect, par l’État membre intéressé, de ses obligations financières dans une mesure justifiant la perte du droit de vote, pour autant qu’à ce moment-là l’État membre en question soit encore redevable d’arriérés dans la mesure visée. Néanmoins, le Conseil peut, par un vote à la majorité simple, maintenir ou rétablir le droit de vote de cet État membre s’il apparaît que le manquement est dû à des circonstances indépendantes de sa volonté.[^5]
+<sup>1.</sup> Un État membre en retard dans le paiement de ses obligations financières à l’égard de l’Organisation est privé du droit de vote si le montant de ses arriérés est égal ou supérieur à la somme des contributions dues par lui pour les deux années écoulées. Toutefois, la perte du droit de vote devient effective une année après que le Conseil a été informé du non-respect, par l’État membre intéressé, de ses obligations financières dans une mesure justifiant la perte du droit de vote, pour autant qu’à ce moment-là l’État membre en question soit encore redevable d’arriérés dans la mesure visée. Néanmoins, le Conseil peut, par un vote à la majorité simple, maintenir ou rétablir le droit de vote de cet État membre s’il apparaît que le manquement est dû à des circonstances indépendantes de sa volonté.[^6]
 
 <sup>2.</sup> Tout État membre peut être suspendu de la qualité de membre par une décision du Conseil prise à la majorité des deux tiers s’il contrevient de manière persistante aux principes de la présente Constitution. Le Conseil a l’autorité de restaurer cette qualité de membre par une décision prise à la majorité simple.
 
 # Chapitre III Organes
 
-###### Art. 5[^6]
+###### Art. 5[^7]
 
 Les organes de l’Organisation sont:
 
@@ -109,8 +109,8 @@ Les organes de l’Organisation sont:
 
 Les fonctions du Conseil, outre celles indiquées dans d’autres dispositions de la présente Constitution, consistent à:
 
-- a)[^7] arrêter, examiner et revoir la politique, les programmes et les activités de l’Organisation;
-- b)[^8] étudier les rapports, approuver et diriger la gestion de tout organe subsidiaire;
+- a)[^8] arrêter, examiner et revoir la politique, les programmes et les activités de l’Organisation;
+- b)[^9] étudier les rapports, approuver et diriger la gestion de tout organe subsidiaire;
 - c) étudier les rapports, approuver et diriger la gestion du Directeur général;
 - d) étudier et approuver le programme, le budget, les dépenses et les comptes de l’Organisation;
 - e) prendre toutes autres mesures en vue d’atteindre les objectifs de l’Organisation.
@@ -136,11 +136,11 @@ Le Conseil peut, à leur demande, admettre des États non membres et des organis
 Le Conseil se réunit en session extraordinaire sur la demande:
 
 - a) du tiers de ses membres;
-- b) du Directeur général ou du Président du Conseil, en cas d’urgence.[^9]
+- b) du Directeur général ou du Président du Conseil, en cas d’urgence.[^10]
 
 <sup>3.</sup> Au début de chaque session ordinaire, le Conseil élit un Président et les autres membres du bureau dont le mandat est d’une année.
 
-###### Art. 10[^10]
+###### Art. 10[^11]
 
 Le Conseil peut créer tout organe subsidiaire nécessaire à l’accomplissement de ses fonctions.
 
@@ -148,15 +148,15 @@ Le Conseil peut créer tout organe subsidiaire nécessaire à l’accomplissemen
 
 Le Conseil adopte son propre règlement..
 
-# Chapitre V[^11] Administration
+# Chapitre V[^12] Administration
 
-###### Art. 12[^12]
+###### Art. 12[^13]
 
 L’Administration comprend un Directeur général, deux directeurs généraux adjoints ainsi que le personnel fixé par le Conseil.
 
 ###### Art. 13
 
-<sup>1.</sup> Le Directeur général est élu par le Conseil à la majorité des deux tiers et pourra être réélu pour un second mandat. La durée du mandat du Directeur général sera normalement de cinq ans mais, dans des cas exceptionnels, pourra être inférieure si le Conseil en décide ainsi à la majorité des deux tiers. Le Directeur général remplit ses fonctions aux termes d’un contrat approuvé par le Conseil et signé, au nom de l’Organisation, par le Président du Conseil.[^13]
+<sup>1.</sup> Le Directeur général est élu par le Conseil à la majorité des deux tiers et pourra être réélu pour un second mandat. La durée du mandat du Directeur général sera normalement de cinq ans mais, dans des cas exceptionnels, pourra être inférieure si le Conseil en décide ainsi à la majorité des deux tiers. Le Directeur général remplit ses fonctions aux termes d’un contrat approuvé par le Conseil et signé, au nom de l’Organisation, par le Président du Conseil.[^14]
 
 <sup>2.</sup> Le Directeur général est responsable devant le Conseil. Il administre et dirige les services de l’Organisation conformément à la présente Constitution, à la politique générale et aux décisions du Conseil ainsi qu’aux règlements adoptés par eux. Il formule des propositions en vue des mesures à prendre par le Conseil.
 
@@ -166,13 +166,13 @@ Le Directeur général nomme le personnel de l’Administration conformément au
 
 ###### Art. 15
 
-<sup>1.</sup> Dans l’accomplissement de leurs devoirs, le Directeur général, les directeurs généraux adjoints et le personnel ne doivent ni solliciter ni accepter d’instructions d’aucun État ni d’aucune autorité extérieure à l’Organisation. Ils doivent s’abstenir de tout acte incompatible avec leur situation de fonctionnaires internationaux.[^14]
+<sup>1.</sup> Dans l’accomplissement de leurs devoirs, le Directeur général, les directeurs généraux adjoints et le personnel ne doivent ni solliciter ni accepter d’instructions d’aucun État ni d’aucune autorité extérieure à l’Organisation. Ils doivent s’abstenir de tout acte incompatible avec leur situation de fonctionnaires internationaux.[^15]
 
-<sup>2.</sup> Chaque État membre s’engage à respecter le caractère exclusivement international des fonctions du Directeur général, des directeurs généraux adjoints et du personnel et à ne pas chercher à les influencer dans l’exécution de leur tâche.[^15]
+<sup>2.</sup> Chaque État membre s’engage à respecter le caractère exclusivement international des fonctions du Directeur général, des directeurs généraux adjoints et du personnel et à ne pas chercher à les influencer dans l’exécution de leur tâche.[^16]
 
 <sup>3.</sup> Pour le recrutement et l’emploi du personnel, les capacités, la compétence et les qualités d’intégrité doivent être considérées comme des conditions primordiales; sauf circonstances spéciales, le personnel doit être recruté parmi les ressortissants des États membres de l’Organisation, en tenant compte du principe d’une répartition géographique équitable.
 
-###### Art. 16[^16]
+###### Art. 16[^17]
 
 Le Directeur général assiste, ou se fait représenter par un directeur général adjoint ou un autre fonctionnaire désigné, à toutes les sessions du Conseil et de tout organe subsidiaire. Le Directeur général, ou son représentant désigné, peut prendre part aux débats, sans droit de vote.
 
@@ -180,7 +180,7 @@ Le Directeur général assiste, ou se fait représenter par un directeur génér
 
 Lors de la session ordinaire du Conseil qui suit la fin de chaque exercice financier, le Directeur général présente au Conseil un rapport sur les travaux de l’Organisation, donnant un compte rendu complet de ses activités au cours de l’année écoulée.
 
-# Chapitre VI[^17] Siège
+# Chapitre VI[^18] Siège
 
 ###### Art. 18
 
@@ -188,7 +188,7 @@ Lors de la session ordinaire du Conseil qui suit la fin de chaque exercice finan
 
 <sup>2.</sup> Les réunions du Conseil ont lieu à Genève, à moins que les deux tiers des membres du Conseil n’aient décidé de se réunir ailleurs.
 
-# Chapitre VII[^18] Finances
+# Chapitre VII[^19] Finances
 
 ###### Art. 19
 
@@ -216,7 +216,7 @@ Les ressources nécessaires aux dépenses de l’Organisation sont constituées:
 
 Un règlement financier est établi par le Conseil.
 
-# Chapitre VIII[^19] Statut juridique
+# Chapitre VIII[^20] Statut juridique
 
 ###### Art. 22
 
@@ -226,11 +226,11 @@ L’Organisation possède la personnalité juridique. Elle jouit de la capacité
 
 <sup>1.</sup> L’Organisation jouira des privilèges et immunités qui sont nécessaires pour exercer ses fonctions et atteindre ses objectifs.
 
-<sup>2.</sup> Les représentants des États membres, le Directeur général, les directeurs généraux adjoints et le personnel de l’Administration jouiront également des privilèges et immunités nécessaires au libre exercice de leurs fonctions en rapport avec l’Organisation.[^20]
+<sup>2.</sup> Les représentants des États membres, le Directeur général, les directeurs généraux adjoints et le personnel de l’Administration jouiront également des privilèges et immunités nécessaires au libre exercice de leurs fonctions en rapport avec l’Organisation.[^21]
 
 <sup>3.</sup> Ces privilèges et immunités seront définis dans des accords entre l’Organisation et les États concernés ou par d’autres mesures prises par ces États.
 
-# Chapitre IX[^21] Dispositions diverses
+# Chapitre IX[^22] Dispositions diverses
 
 ###### Art. 24
 
@@ -258,7 +258,7 @@ Sous réserve de l’approbation des deux tiers des membres du Conseil, l’Orga
 
 Le Conseil peut, par une décision prise à la majorité des trois quarts de ses membres, prononcer la dissolution de l’Organisation.
 
-###### Art. 29[^22]
+###### Art. 29[^23]
 
 Le présent Acte constitutif entrera en vigueur, pour les gouvernements membres du Comité intergouvernemental pour les migrations européennes qui l’auront accepté, conformément à leurs règles constitutionnelles respectives, le jour de la première réunion dudit Comité après que:
 
@@ -267,7 +267,7 @@ Le présent Acte constitutif entrera en vigueur, pour les gouvernements membres 
 
 auront notifié au Directeur leur acceptation dudit Acte.
 
-###### Art. 30[^23]
+###### Art. 30[^24]
 
 Les gouvernements membres du Comité intergouvernemental pour les migrations européennes qui, à la date d’entrée en vigueur du présent Acte constitutif, n’auront pas notifié au Directeur leur acceptation dudit Acte, peuvent rester membres du Comité pendant une année à partir de cette date, s’ils apportent une contribution aux dépenses d’administration du Comité conformément aux termes de l’al. 2 de l’art. 25; ils conservent pendant cette période le droit d’accepter l’Acte constitutif.
 
@@ -275,9 +275,9 @@ Les gouvernements membres du Comité intergouvernemental pour les migrations eur
 
 Les textes français, anglais et espagnol de la présente Constitution sont considérés comme également authentiques.
 
-Champ d’application le 28 avril 2021
+Champ d’application le 3 avril 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 4 juin | 2004 | 4 juin | 2004 |
 | Afrique du Sud | 25 novembre | 1997 | 25 novembre | 1997 |
@@ -293,6 +293,7 @@ Champ d’application le 28 avril 2021
 | Azerbaïdjan | 7 juin | 2001 | 7 juin | 2001 |
 | Bahamas | 30 novembre | 2004 | 30 novembre | 2004 |
 | Bangladesh | 27 novembre | 1990 | 27 novembre | 1990 |
+| Barbade | 29 novembre | 2022 | 29 novembre | 2022 |
 | Bélarus | 29 novembre | 2005 | 29 novembre | 2005 |
 | Belgique | 27 avril | 1955 | 27 avril | 1955 |
 | Belize | 7 juin | 2000 | 7 juin | 2000 |
@@ -323,7 +324,6 @@ Champ d’application le 28 avril 2021
 | Danemark | 26 février | 1954 | 30 novembre | 1954 |
 | Djibouti | 5 décembre | 2011 | 5 décembre | 2011 |
 | Dominique | 1<sup>er</sup> décembre | 2017 | 1<sup>er</sup> décembre | 2017 |
-| République dominicaine | 25 novembre | 1968 | 25 novembre | 1968 |
 | Égypte | 26 novembre | 1991 | 26 novembre | 1991 |
 | El Salvador | 25 novembre | 1968 | 25 novembre | 1968 |
 | Équateur | 12 novembre | 1959 | 12 novembre | 1959 |
@@ -341,15 +341,14 @@ Champ d’application le 28 avril 2021
 | Géorgie | 7 juin | 2001 | 7 juin | 2001 |
 | Ghana | 29 novembre | 2005 | 29 novembre | 2005 |
 | Grèce | 8 juillet | 1954 | 30 novembre | 1954 |
-| Grenade | 28 juin | 2018 | 28 juin | 2018 |
+| Grenade | 29 juin | 2018 | 29 juin | 2018 |
 | Guatemala | 25 novembre | 1986 | 25 novembre | 1986 |
 | Guinée | 7 juin | 2000 | 7 juin | 2000 |
 | Guinée-Bissau | 23 novembre | 1998 | 23 novembre | 1998 |
 | Guyana | 5 décembre | 2011 | 5 décembre | 2011 |
 | Haïti | 28 novembre | 1995 | 28 novembre | 1995 |
-| Hongrie | 26 novembre | 1991 | 26 novembre | 1991 |
 | Honduras | 13 novembre | 1967 | 13 novembre | 1967 |
-| Îles Cook | 28 novembre | 2017 | 28 novembre | 2017 |
+| Hongrie | 26 novembre | 1991 | 26 novembre | 1991 |
 | Îles Marshall | 26 novembre | 2013 | 26 novembre | 2013 |
 | Îles Salomon | 30 juin | 2016 | 30 juin | 2016 |
 | Inde | 18 juin | 2008 | 18 juin | 2008 |
@@ -391,13 +390,14 @@ Champ d’application le 28 avril 2021
 | Namibie | 29 juin | 2009 | 29 juin | 2009 |
 | Nauru | 5 décembre | 2011 | 5 décembre | 2011 |
 | Népal | 28 novembre | 2006 | 28 novembre | 2006 |
+| Nicaragua | 13 novembre | 1967 | 13 novembre | 1967 |
 | Niger | 4 juin | 2004 | 4 juin | 2004 |
 | Nigéria | 2 décembre | 2002 | 2 décembre | 2002 |
-| Nicaragua | 13 novembre | 1967 | 13 novembre | 1967 |
 | Norvège | 26 novembre | 1954 | 30 novembre | 1954 |
 | Nouvelle-Zélande | 13 juin | 2003 | 13 juin | 2003 |
+| Îles Cook | 28 novembre | 2017 | 28 novembre | 2017 |
 | Ouganda | 27 mai | 1992 | 27 mai | 1992 |
-| Ouzbékistan | 27 novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Ouzbékistan | 15 décembre | 2018 | 15 mars | 2019 |
 | Pakistan | 24 novembre | 1992 | 24 novembre | 1992 |
 | Palaos | 29 juin | 2018 | 29 juin | 2018 |
 | Panama | 13 novembre | 1958 | 13 novembre | 1958 |
@@ -408,11 +408,13 @@ Champ d’application le 28 avril 2021
 | Philippines | 29 novembre | 1988 | 29 novembre | 1988 |
 | Pologne | 24 novembre | 1992 | 24 novembre | 1992 |
 | Portugal | 17 novembre | 1975 | 17 novembre | 1975 |
+| République centrafricaine | 29 novembre | 2010 | 29 novembre | 2010 |
+| République dominicaine | 25 novembre | 1968 | 25 novembre | 1968 |
+| République tchèque | 28 novembre | 1995 | 28 novembre | 1995 |
 | Roumanie | 23 novembre | 1998 | 23 novembre | 1998 |
 | Royaume-Uni | 7 juin | 2001 | 7 juin | 2001 |
+| Russie | 19 avril | 2021 | 19 avril | 2021 |
 | Rwanda | 2 décembre | 2002 | 2 décembre | 2002 |
-| République centrafricaine | 29 novembre | 2010 | 29 novembre | 2010 |
-| République tchèque | 28 novembre | 1995 | 28 novembre | 1995 |
 | Saint-Kitts-et-Nevis | 24 novembre | 2015 | 24 novembre | 2015 |
 | Saint-Vincent-et-les Grenadines | 27 novembre | 2012 | 27 novembre | 2012 |
 | Sainte-Lucie | 24 novembre | 2015 | 24 novembre | 2015 |
@@ -454,23 +456,24 @@ Champ d’application le 28 avril 2021
 [^1]: Anciennement: Constitution du Comité intergouvernemental pour les migrations européennes.
 [^2]: RO 1972 171
 [^3]: RO 1989 2487
-[^4]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^4]: Les renvois ont été adaptés en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^5]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^6]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^7]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^6]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^7]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
 [^8]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^9]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^10]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^11]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^12]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
+[^9]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^10]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^11]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^12]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
 [^13]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
 [^14]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
 [^15]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
 [^16]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
-[^17]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^17]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
 [^18]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
 [^19]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^20]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
-[^21]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^22]: Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le 30 nov. 1954.
+[^20]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^21]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
+[^22]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
 [^23]: Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le 30 nov. 1954.
+[^24]: Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le 30 nov. 1954.
