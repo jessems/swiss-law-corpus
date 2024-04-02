@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordinanza del 15 gennaio 1971 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20240101-it-xml-4.xml"
+version: "2024-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20240403/it/xml/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20240403-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle prestazioni complementari all’assicurazione <br>per la vec
 
 (OPC-AVS/AI)[^1] [^2]
 
-del 15 gennaio 1971 (Stato 1° gennaio 2024)
+del 15 gennaio 1971 (Stato 3 aprile 2024)
 
 Il Consiglio federale svizzero,
 
@@ -70,7 +70,7 @@ Se durante il termine d’attesa una persona soggiorna all’estero per uno dei 
 
 ###### Art. 3[^16] Coniugi separati
 
-<sup>1</sup> Se una rendita dell’assicurazione per la vecchiaia e i superstiti o dell’assicurazione per l’invalidità è versata a entrambi i coniugi o se una rendita completiva dell’assicurazione per la vecchiaia e i superstiti è versata a un coniuge secondo l’articolo 22<sup>bis</sup> capoverso 2 della legge federale del 20 dicembre 1946[^17] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), ciascuno dei coniugi ha un diritto proprio a prestazioni complementari in caso di separazione legale.[^18]
+<sup>1</sup> Se una rendita dell’assicurazione per la vecchiaia e i superstiti o dell’assicurazione per l’invalidità è versata a entrambi i coniugi o se una rendita completiva dell’assi-curazione per la vecchiaia e i superstiti è versata a un coniuge secondo l’articolo 22<sup>bis</sup> capoverso 2 della legge federale del 20 dicembre 1946[^17] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), ciascuno dei coniugi ha un diritto proprio a prestazioni complementari se vivono separati.[^18]
 
 <sup>2</sup> I coniugi che non hanno diritto né a una rendita né al versamento di una rendita completiva dell’assicurazione per la vecchiaia e i superstiti, non possono esigere l’assegnazione di prestazioni complementari se vivono separati.[^19]
 
@@ -950,7 +950,7 @@ La Fondazione Pro Senectute accorda prestazioni ai sensi dell’articolo 18 LPC 
 [^15]: Nuovo testo giusta il n. I dell’O del 29 gen 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
 [^16]: Originario art. 1.
 [^17]: RS 831.10
-[^18]: Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^18]: Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155). Correzione del 3 apr. 2024 (RU 2024 130).
 [^19]: Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^20]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
 [^21]: Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 1238).
