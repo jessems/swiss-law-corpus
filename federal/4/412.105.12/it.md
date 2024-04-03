@@ -4,8 +4,8 @@ sr: "412.105.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/269"
 title: "Ordinanza della SEFRI dell' 11 maggio 2015 relativa all'elenco dei titoli della formazione professionale classificati nel Quadro nazionale delle qualifiche per i titoli della formazione professionale"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2015-269-20240201-it-xml-3.xml"
+version: "2024-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20240404/it/xml/fedlex-data-admin-ch-eli-cc-2015-269-20240404-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>relativa all’elenco dei titoli della formazione professionale classificati nel Quadro nazionale delle qualifiche<br>per i titoli della formazione professionale
 
-dell’11 maggio 2015 (Stato 1° febbraio 2024)
+dell’11 maggio 2015 (Stato 4 aprile 2024)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
@@ -462,7 +462,7 @@ Allegato
 | Esperta antincendio con diploma federale /<br>Esperto antincendio con diploma federale | 6 | Brandschutzexpertin mit eidg. Diplom /<br>Brandschutzexperte mit eidg. Diplom | Experte protection incendie avec diplôme fédéral /<br>Expert protection incendie avec diplôme fédéral | 84342 |
 | Esperta contabile diplomata /<br>Esperto contabile diplomato | 8 | Dipl. Wirtschaftsprüferin /<br>Dipl. Wirtschaftsprüfer | Experte-comptable diplômée /<br>Expert-comptable diplômé | 72531 |
 | Esperta del settore cavallo con diploma federale /<br>Esperto del settore cavallo con diploma federale | 7 | Expertin der Pferdebranche mit eidg. Diplom /<br>Experte der Pferdebranche mit eidg. Diplom | Experte du domaine équin avec diplôme fédéral /<br>Expert du domaine équin avec diplôme fédéral | 18030 |
-| Esperta della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale /<br>Esperto della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale | 5 | Expertin für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom /<br>Experte für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom | Experte de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral /<br>Expert de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral | 65483 |
+| Esperta della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale /<br>Esperto della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale | 6 | Expertin für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom /<br>Experte für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom | Experte de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral /<br>Expert de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral | 65483 |
 | Esperta diplomata in finanza e controlling / <br>Esperto diplomato in finanza e controlling | 8 | Dipl. Expertin in Rechnungslegung und Controlling / <br>Dipl. Experte in Rechnungslegung und Controlling | Experte diplômée en finance et en controlling / <br>Expert diplômé en finance et en controlling | 68332 |
 | Esperta diplomata in finanza e controlling /<br>Esperto diplomato in finanza e controlling | 8 | Diplomierte Expertin in Rechnungslegung und Controlling /<br>Diplomierter Experte in Rechnungslegung und Controlling | Experte diplômée en finance et en controlling /<br>Expert diplômé en finance et en controlling | 68366 |
 | Esperta diplomata in materia di assicurazione sociale /<br>Esperto diplomato in materia di assicurazione sociale | 6 | Dipl. Sozialversicherungsexpertin /<br>Dipl. Sozialversicherungsexperte | Experte diplômée en assurances sociales /<br>Expert diplômé en assurances sociales | 72632 |

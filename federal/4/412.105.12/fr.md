@@ -4,8 +4,8 @@ sr: "412.105.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/269"
 title: "Ordonnance du SEFRI du 11 mai 2015 sur le registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes de la formation professionnelle"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-269-20240201-fr-xml-3.xml"
+version: "2024-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20240404/fr/xml/fedlex-data-admin-ch-eli-cc-2015-269-20240404-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur le registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes de la formation professionnelle
 
-du 11 mai 2015 (État le 1<sup>er</sup> février 2024)
+du 11 mai 2015 (État le 4 avril 2024)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
@@ -474,7 +474,7 @@ Annexe
 | Entraîneur de sport de performance avec brevet fédéral / <br>Entraîneur de sport de performance avec brevet fédéral | 5 | Trainerin Leistungssport mit eidg. Fachausweis / <br>Trainer Leistungssport mit eidg. Fachausweis | Allenatrice di sport di prestazione con attestato professionale federale / <br>Allenatore di sport di prestazione con attestato professionale federale | 52236 |
 | Esthéticienne avec brevet fédéral /<br>Esthéticien avec brevet fédéral | 5 | Kosmetikerin mit eidg. Fachausweis /<br>Kosmetiker mit eidg. Fachausweis | Estetista con attestato professionale federale /<br>Estetista con attestato professionale federale | 82142/82143 |
 | Esthéticienne en esthétique médicale avec brevet fédéral / <br>Esthéticien en esthétique médicale avec brevet fédéral | 5 | Kosmetikerin Medizinische Kosmetik mit eidg. Fachausweis / <br>Kosmetiker Medizinische Kosmetik mit eidg. Fachausweis | Estetista estetica medica con attestato professionale federale /<br>Estetista estetica medica con attestato professionale federale | 82142 |
-| Experte de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral /<br>Expert de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral | 5 | Expertin für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom /<br>Experte für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom | Esperta della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale /<br>Esperto della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale | 65483 |
+| Experte de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral /<br>Expert de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral | 6 | Expertin für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom /<br>Experte für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom | Esperta della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale /<br>Esperto della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale | 65483 |
 | Experte diplômée en assurances sociales /<br>Expert diplômé en assurances sociales | 6 | Dipl. Sozialversicherungsexpertin /<br>Dipl. Sozialversicherungsexperte | Esperta diplomata in materia di assicurazione sociale /<br>Esperto diplomato in materia di assicurazione sociale | 72632 |
 | Experte diplômée en conduite organisationelle / <br>Expert diplômé en conduite organisationelle | 7 | Dipl. Führungsexpertin / <br>Dipl. Führungsexperte | Esperta diplomata nella conduzione organizzativa / <br>Esperto diplomato nella conduzione organizzativa | 68131 |
 | Experte diplômée en finance et en controlling / <br>Expert diplômé en finance et en controlling | 8 | Dipl. Expertin in Rechnungslegung und Controlling / <br>Dipl. Experte in Rechnungslegung und Controlling | Esperta diplomata in finanza e controlling / <br>Esperto diplomato in finanza e controlling | 68332 |
