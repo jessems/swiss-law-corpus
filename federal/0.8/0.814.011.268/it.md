@@ -4,8 +4,8 @@ sr: "0.814.011.268"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/124"
 title: "Accordo del 23 novembre 2017 tra la Confederazione Svizzera e l'Unione europea sul collegamento dei rispettivi sistemi di scambio di quote di emissioni di gas a effetto serra (con allegati)"
 lang: "it"
-version: "2023-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20231115/it/xml/fedlex-data-admin-ch-eli-cc-2018-124-20231115-it-xml-3.xml"
+version: "2024-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20240404/it/xml/fedlex-data-admin-ch-eli-cc-2018-124-20240404-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo <br>tra la Confederazione Svizzera e l’Unione europea sul collegamento
 
 Concluso a Berna il 23 novembre 2017<br>Applicazione provvisoria degli articoli 11–13 dal 23 novembre 2017<br>Approvato dall’Assemblea federale il 22 marzo 2019[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 6 dicembre 2019<br>In vigore dal 1° gennaio 2020[^2] [^3]
 
-(Stato 15 novembre 2023)
+(Stato 4 aprile 2024)
 
 La Confederazione Svizzera,<br>(in seguito denominata «Svizzera»), da una parte,<br>e<br>l’Unione europea,<br>(in seguito denominata «Unione»), dall’altra,
 
