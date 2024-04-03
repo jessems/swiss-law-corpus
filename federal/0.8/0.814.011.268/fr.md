@@ -4,8 +4,8 @@ sr: "0.814.011.268"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/124"
 title: "Accord du 23 novembre 2017 entre la Confédération suisse et l'Union européenne sur le couplage de leurs systèmes d'échange de quotas d'émission de gaz à effet de serre (avec annexes)"
 lang: "fr"
-version: "2023-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20231115/fr/xml/fedlex-data-admin-ch-eli-cc-2018-124-20231115-fr-xml-3.xml"
+version: "2024-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/124/20240404/fr/xml/fedlex-data-admin-ch-eli-cc-2018-124-20240404-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>entre la Confédération suisse et l’Union européenne<br>sur le cou
 
 Conclu à Berne le 23 novembre 2017<br>Application provisoire des art. 11 à 13 dès le 23 novembre 2017<br>Approuvé par l’Assemblée fédérale le 22 mars 2019[^1]<br>Instrument de ratification suisse déposé le 6 décembre 2019<br>Entré en vigueur le 1<sup>er</sup> janvier 2020[^2] [^3]
 
-(État le 15 novembre 2023)
+(État le 4 avril 2024)
 
 La Confédération suisse,<br>(ci-après dénommée la «Suisse»), d’une part,<br>et<br>l’Union européenne,<br>(ci-après dénommée «l’Union»), d’autre part,
 
