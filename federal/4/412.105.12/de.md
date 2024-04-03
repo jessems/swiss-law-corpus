@@ -4,8 +4,8 @@ sr: "412.105.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/269"
 title: "Verordnung des SBFI vom 11. Mai 2015 über das Verzeichnis der gemäss dem nationalen Qualifikationsrahmen für Abschlüsse der Berufsbildung eingestuften Berufsbildungsabschlüsse"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2015-269-20240201-de-xml-3.xml"
+version: "2024-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/269/20240404/de/xml/fedlex-data-admin-ch-eli-cc-2015-269-20240404-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über das Verzeichnis der gemäss dem nationalen <br>Qualifikationsrahmen für Abschlüsse der Berufsbildung eingestuften Berufsbildungsabschlüsse
 
-vom 11. Mai 2015 (Stand am 1. Februar 2024)
+vom 11. Mai 2015 (Stand am 4. April 2024)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
@@ -438,7 +438,7 @@ Anhang
 | dipl. Energie- und Umwelttechnikerin HF / <br>dipl. Energie- und Umwelttechniker HF | 6 | Technicienne diplômée ES en énergie et environnement / <br>Technicien diplômé ES en énergie et environnement | Tecnica dipl. SSS in energia e ambiente / <br>Tecnico dipl. SSS in energia e ambiente |  |
 | Expertin Bewegungs- und Gesundheitsförderung mit eidg. Diplom /<br>Experte Bewegungs- und Gesundheitsförderung mit eidg. Diplom | 6 | Experte en promotion de l’activité physique et de la santé avec diplôme fédéral /<br>Expert en promotion de l’activité physique et de la santé avec diplôme fédéral | Esperta per la promozione dell’attività fisica e della salute con diploma federale /<br>Esperto per la promozione delI’attività fisica e della salute con diploma federale | 85045/85046 |
 | Expertin der Pferdebranche mit eidg. Diplom /<br>Experte der Pferdebranche mit eidg. Diplom | 7 | Experte du domaine équin avec diplôme fédéral /<br>Expert du domaine équin avec diplôme fédéral | Esperta del settore cavallo con diploma federale /<br>Esperto del settore cavallo con diploma federale | 18030 |
-| Expertin für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom /<br>Experte für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom | 5 | Experte de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral /<br>Expert de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral | Esperta della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale /<br>Esperto della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale | 65483 |
+| Expertin für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom /<br>Experte für Arbeitssicherheit und Gesundheitsschutz (ASGS) mit eidg. Diplom | 6 | Experte de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral /<br>Expert de la sécurité au travail et de la protection de la santé (STPS) avec diplôme fédéral | Esperta della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale /<br>Esperto della sicurezza sul lavoro e della protezione della salute (SLPS) con diploma federale | 65483 |
 | Expertin für gesundes und nachhaltiges Bauen mit eidg. Diplom /<br>Experte für gesundes und nachhaltiges Bauen mit eidg. Diplom | 6 | Experte en construction saine et durable avec diplôme fédéral /<br>Expert en construction saine et durable avec diplôme fédéral | Esperta nella costruzione sana e sostenibile con diploma federale / <br>Esperto nella costruzione sana e sostenibile con diploma federale | 66536 |
 | Expertin in biomedizinischer Analytik und Labormanagement mit eidg. Diplom / <br>Experte in biomedizinischer Analytik und Labormanagement mit eidg. Diplom | 7 | Experte en analyses biomédicales et gestion de laboratoire avec diplôme fédéral / <br>Expert en analyses biomédicales et gestion de laboratoire avec diplôme fédéral | Esperta in analisi biomediche e gestione di laboratorio con diploma federale / <br>Esperto in analisi biomediche e gestione di laboratorio con diploma federale | 86730 |
 | Expertin in Gesundheitsinstitutionen mit eidg Diplom / <br>Experte in Gesundheitsinstitutionen mit eidg. Diplom | 6 | Experte en gestion d’institutions de santé avec diplôme fédéral / <br>Expert en gestion d’institutions de santé avec diplôme fédéral | Esperta in gestione di istituzioni sanitarie con diploma federale / <br>Esperto in gestione di istituzioni sanitarie con diploma federale | 67987 |
