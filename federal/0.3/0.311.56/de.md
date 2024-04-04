@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption"
 lang: "de"
-version: "2021-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20210913/de/xml/fedlex-data-admin-ch-eli-cc-2009-666-20210913-de-xml-2.xml"
+version: "2024-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20240405/de/xml/fedlex-data-admin-ch-eli-cc-2009-666-20240405-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2009** 5467; BBl **2007** 7349
 
 Abgeschlossen in New York am 31. Oktober 2003 <br>Von der Bundesversammlung genehmigt am 20. März 2009[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009 <br>In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 13. September 2021)
+(Stand am 5. April 2024)
 
 *Präambel*
 
@@ -621,7 +621,7 @@ Für die Zwecke des Absatzes 10 gilt Folgendes:
 
 <sup>12.</sup> Ausser mit Zustimmung des Vertragsstaats, von dem eine Person nach den Absätzen 10 und 11 überstellt werden soll, darf diese Person, gleichviel, welche Staatsangehörigkeit sie hat, im Hoheitsgebiet des Staates, dem sie überstellt wird, nicht wegen Handlungen, Unterlassungen oder Verurteilungen aus der Zeit vor ihrer Abreise aus dem Hoheitsgebiet des Staates, von dem sie überstellt wurde, verfolgt, in Haft gehalten, bestraft oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden.
 
-<sup>13.</sup> Jeder Vertragsstaat bestimmt eine zentrale Behörde, die verantwortlich und befugt ist, Rechtshilfeersuchen entgegenzunehmen und sie entweder zu erledigen oder den zuständigen Behörden zur Erledigung zu übermitteln. Hat ein Vertragsstaat eine besondere Region oder ein besonderes Hoheitsgebiet mit einem unterschiedlichen Rechtshilfesystem, so kann er eine gesonderte zentrale Behörde bestimmen, welche dieselbe Aufgabe für die Region oder das Hoheitsgebiet wahrnimmt. Die zentralen Behörden stellen die rasche und ordnungsgemässe Erledigung oder Übermittlung der eingegangenen Ersuchen sicher. Wenn die zentrale Behörde das Ersuchen einer zuständigen Behörde zur Erledigung übermittelt, fordert sie diese zur raschen und ordnungsgemässen Erledigung des Ersuchens auf. Die für diesen Zweck bestimmte zentrale Behörde wird von jedem Vertragsstaat bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen dem Generalsekretär der Vereinten Nationen notifiziert. Die Rechtshilfeersuchen und alle damit zusammenhängenden Mitteilungen werden den von den Vertragsstaaten bestimmten zentralen Behörden übermittelt. Diese Vorschrift lässt das Recht eines Vertragsstaats unberührt, zu verlangen, dass solche Ersuchen und Mitteilungen auf diplomatischem Weg und in dringenden Fällen, wenn die Vertragsstaaten dies vereinbaren, soweit es möglich ist, über die Internationale Kriminalpolizeiliche Organisation an ihn gerichtet werden.
+<sup>13.</sup> Jeder Vertragsstaat bestimmt eine zentrale Behörde, die verantwortlich und befugt ist, Rechtshilfeersuchen entgegenzunehmen und sie entweder zu erledigen oder den zuständigen Behörden zur Erledigung zu übermitteln. Hat ein Vertragsstaat eine besondere Region oder ein besonderes Hoheitsgebiet mit einem unterschiedlichen Rechtshilfesystem, so kann er eine gesonderte zentrale Behörde bestimmen, welche dieselbe Aufgabe für die Region oder das Hoheitsgebiet wahrnimmt. Die zentralen Behörden stellen die rasche und ordnungsgemässe Erledigung oder Übermittlung der eingegangenen Ersuchen sicher. Wenn die zentrale Behörde das Ersuchen einer zuständigen Behörde zur Erledigung übermittelt, fordert sie diese zur raschen und ordnungsgemässen Erledigung des Ersuchens auf. Die für diesen Zweck bestimmte zentrale Behörde wird von jedem Vertragsstaat bei der Hinterlegung seiner Ratifikations‑, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen dem Generalsekretär der Vereinten Nationen notifiziert. Die Rechtshilfeersuchen und alle damit zusammenhängenden Mitteilungen werden den von den Vertragsstaaten bestimmten zentralen Behörden übermittelt. Diese Vorschrift lässt das Recht eines Vertragsstaats unberührt, zu verlangen, dass solche Ersuchen und Mitteilungen auf diplomatischem Weg und in dringenden Fällen, wenn die Vertragsstaaten dies vereinbaren, soweit es möglich ist, über die Internationale Kriminalpolizeiliche Organisation an ihn gerichtet werden.
 
 <sup>14.</sup> Ersuchen werden schriftlich oder, soweit möglich, mit jedem Mittel, mit dem ein Schriftstück erzeugt werden kann, in einer für den ersuchten Vertragsstaat annehmbaren Sprache und in einer Weise gestellt, die diesem Vertragsstaat die Feststellung der Echtheit erlaubt. Die für jeden Vertragsstaat annehmbare Sprache oder annehmbaren Sprachen werden von jedem Vertragsstaat bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen dem Generalsekretär der Vereinten Nationen notifiziert. In dringenden Fällen und wenn die Vertragsstaaten dies vereinbaren, können Ersuchen mündlich gestellt werden; sie müssen jedoch umgehend schriftlich bestätigt werden.
 
@@ -989,7 +989,7 @@ Das Sekretariat:
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 13. September 2021
+Geltungsbereich am 5. April 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1008,11 +1008,11 @@ Geltungsbereich am 13. September 2021
 | Bahamas* | 10. Januar | 2008 B | 9. Februar | 2008 |
 | Bahrain* | 5. Oktober | 2010 | 4. November | 2010 |
 | Bangladesch* | 27. Februar | 2007 B | 29. März | 2007 |
+| Barbados | 10. Oktober | 2023 | 9. November | 2023 |
 | Belarus | 17. Februar | 2005 | 14. Dezember | 2005 |
 | Belgien* | 25. September | 2008 | 25. Oktober | 2008 |
 | Belize* | 12. Dezember | 2016 B | 11. Januar | 2017 |
 | Benin | 14. Oktober | 2004 | 14. Dezember | 2005 |
-| Bhutan | 21. September | 2016 | 21. Oktober | 2016 |
 | Bolivien | 5. Dezember | 2005 | 4. Januar | 2006 |
 | Bosnien und Herzegowina | 26. Oktober | 2006 | 25. November | 2006 |
 | Botsuana | 27. Juni | 2011 B | 27. Juli | 2011 |
@@ -1025,7 +1025,6 @@ Geltungsbereich am 13. September 2021
 | China* | 13. Januar | 2006 | 12. Februar | 2006 |
 | Hongkong | 13. Januar | 2006 | 12. Februar | 2006 |
 | Macau | 13. Januar | 2006 | 12. Februar | 2006 |
-| Cook-Inseln | 17. Oktober | 2011 | 16. November | 2011 |
 | Costa Rica | 21. März | 2007 | 20. April | 2007 |
 | Côte d’Ivoire | 25. Oktober | 2012 | 24. November | 2012 |
 | Dänemark <sup>a</sup> | 26. Dezember | 2006 | 25. Januar | 2007 |
@@ -1037,7 +1036,7 @@ Geltungsbereich am 13. September 2021
 | El Salvador* | 1. Juli | 2004 | 14. Dezember | 2005 |
 | Estland | 12. April | 2010 B | 12. Mai | 2010 |
 | Eswatini | 24. September | 2012 | 24. Oktober | 2012 |
-| Europäische Union* | 12. November | 2008 | 12. Dezember | 2008 |
+| Europäische Union (EU)* | 12. November | 2008 | 12. Dezember | 2008 |
 | Fidschi | 14. Mai | 2008 B | 13. Juni | 2008 |
 | Finnland | 20. Juni | 2006 | 20. Juli | 2006 |
 | Frankreich | 11. Juli | 2005 | 14. Dezember | 2005 |
@@ -1113,12 +1112,13 @@ Geltungsbereich am 13. September 2021
 | Nauru | 12. Juli | 2012 B | 11. August | 2012 |
 | Nepal* | 29. März | 2011 | 28. April | 2011 |
 | Neuseeland <sup>b</sup> | 1. Dezember | 2015 | 31. Dezember | 2015 |
+| Cook-Inseln | 17. Oktober | 2011 | 16. November | 2011 |
+| Niue | 3. Oktober | 2017 B | 2. November | 2017 |
 | Nicaragua | 15. Februar | 2006 | 17. März | 2006 |
 | Niederlande** <sup>c</sup> | 31. Oktober | 2006 | 30. November | 2006 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Niger | 11. August | 2008 B | 10. September | 2008 |
 | Nigeria | 14. Dezember | 2004 | 14. Dezember | 2005 |
-| Niue | 3. Oktober | 2017 B | 2. November | 2017 |
 | Nordmazedonien | 13. April | 2007 | 13. Mai | 2007 |
 | Norwegen | 29. Juni | 2006 | 29. Juli | 2006 |
 | Oman | 9. Januar | 2014 B | 8. Februar | 2014 |
@@ -1158,6 +1158,7 @@ Geltungsbereich am 13. September 2021
 | Südafrika* | 22. November | 2004 | 14. Dezember | 2005 |
 | Sudan | 5. September | 2014 | 5. Oktober | 2014 |
 | Südsudan | 23. Januar | 2015 B | 22. Februar | 2015 |
+| Suriname | 18. November | 2021 B | 18. Dezember | 2021 |
 | Tadschikistan | 25. September | 2006 B | 25. Oktober | 2006 |
 | Tansania | 25. Mai | 2005 | 14. Dezember | 2005 |
 | Thailand* | 1. März | 2011 | 31. März | 2011 |
@@ -1183,6 +1184,7 @@ Geltungsbereich am 13. September 2021
 | Vereinigtes Königreich** | 9. Februar | 2006 | 11. März | 2006 |
 | Bermudas | 4. Juni | 2018 | 4. Juni | 2018 |
 | Britische Jungferninseln | 12. Oktober | 2006 | 12. Oktober | 2006 |
+| Gibraltar | 20. Oktober | 2023 | 20. Oktober | 2023 |
 | Guernsey | 9. November | 2009 | 9. November | 2009 |
 | Insel Man | 9. November | 2009 | 9. November | 2009 |
 | Jersey | 9. November | 2009 | 9. November | 2009 |
@@ -1190,7 +1192,7 @@ Geltungsbereich am 13. September 2021
 | Vietnam* | 19. August | 2009 | 18. September | 2009 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 | 5. November | 2006 |
 | Zypern | 23. Februar | 2009 | 25. März | 2009 |
-| * Vorbehalte und Erklärungen.(Die Erklärungen der Vertragsstaaten gemäss Artikel 6 Absatz 3, 44 Absatz 6 Buchstabe a und 46 Absatz 13 und 14, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.(Die Erklärungen der Vertragsstaaten gemäss Artikel 6 Absatz 3, 44 Absatz 6 Buchstabe a und 46 Absatz 13 und 14, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärungen der Schweiz
 
