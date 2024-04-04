@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convention des Nations Unies du 31 octobre 2003 contre la corruption"
 lang: "fr"
-version: "2021-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20210913/fr/xml/fedlex-data-admin-ch-eli-cc-2009-666-20210913-fr-xml-2.xml"
+version: "2024-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20240405/fr/xml/fedlex-data-admin-ch-eli-cc-2009-666-20240405-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 24 septembre 2009
 
 Entrée en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 13 septembre 2021)
+(État le 5 avril 2024)
 
 *Préambule*
 
@@ -993,7 +993,7 @@ Le secrétariat:
 
 (Suivent les signatures)
 
-Champ d’application le 13 septembre 2021
+Champ d’application le 5 avril 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1013,11 +1013,11 @@ Champ d’application le 13 septembre 2021
 | Bahamas<sup>*</sup> | 10 janvier | 2008 A | 9 février | 2008 |
 | Bahreïn* | 5 octobre | 2010 | 4 novembre | 2010 |
 | Bangladesh<sup>*</sup> | 27 février | 2007 A | 29 mars | 2007 |
+| Barbade | 10 octobre | 2023 | 9 novembre | 2023 |
 | Bélarus | 17 février | 2005 | 14 décembre | 2005 |
 | Belgique<sup>*</sup> | 25 septembre | 2008 | 25 octobre | 2008 |
 | Belize* | 12 décembre | 2016 A | 11 janvier | 2017 |
 | Bénin | 14 octobre | 2004 | 14 décembre | 2005 |
-| Bhoutan | 21 septembre | 2016 | 21 octobre | 2016 |
 | Bolivie | 5 décembre | 2005 | 4 janvier | 2006 |
 | Bosnie et Herzégovine | 26 octobre | 2006 | 25 novembre | 2006 |
 | Botswana | 27 juin | 2011 A | 27 juillet | 2011 |
@@ -1067,14 +1067,14 @@ Champ d’application le 13 septembre 2021
 | Grenade* | 1<sup>er</sup> avril | 2015 A | 1<sup>er</sup> mai | 2015 |
 | Guatemala | 3 novembre | 2006 | 3 décembre | 2006 |
 | Guinée | 29 mai | 2013 | 28 juin | 2013 |
-| Guinée-Bissau | 10 septembre | 2007 A | 10 octobre | 2007 |
 | Guinée équatoriale | 30 mai | 2018 A | 29 juin | 2018 |
+| Guinée-Bissau | 10 septembre | 2007 A | 10 octobre | 2007 |
 | Guyana | 16 avril | 2008 A | 16 mai | 2008 |
 | Haïti | 14 septembre | 2009 | 14 octobre | 2009 |
 | Honduras | 23 mai | 2005 | 14 décembre | 2005 |
 | Hongrie | 19 avril | 2005 | 14 décembre | 2005 |
-| Îles Cook | 17 octobre | 2011 | 16 novembre | 2011 |
 | Îles Marshall | 17 novembre | 2011 A | 17 décembre | 2011 |
+| Îles Salomon | 6 janvier | 2012 A | 5 février | 2012 |
 | Inde* | 9 mai | 2011 | 8 juin | 2011 |
 | Indonésie<sup>*</sup> | 19 septembre | 2006 | 19 octobre | 2006 |
 | Iran* | 20 avril | 2009 | 20 mai | 2009 |
@@ -1123,9 +1123,10 @@ Champ d’application le 13 septembre 2021
 | Nicaragua | 15 février | 2006 | 17 mars | 2006 |
 | Niger | 11 août | 2008 A | 10 septembre | 2008 |
 | Nigéria | 14 décembre | 2004 | 14 décembre | 2005 |
-| Nioué | 3 octobre | 2017 A | 2 novembre | 2017 |
 | Norvège | 29 juin | 2006 | 29 juillet | 2006 |
 | Nouvelle-Zélande <sup>b</sup> | 1<sup>er</sup> décembre | 2015 | 31 décembre | 2015 |
+| Îles Cook | 17 octobre | 2011 | 16 novembre | 2011 |
+| Nioué | 3 octobre | 2017 A | 2 novembre | 2017 |
 | Oman | 9 janvier | 2014 A | 8 février | 2014 |
 | Ouganda | 9 septembre | 2004 | 14 décembre | 2005 |
 | Ouzbékistan<sup>*</sup> | 29 juillet | 2008 A | 28 août | 2008 |
@@ -1148,22 +1149,23 @@ Champ d’application le 13 septembre 2021
 | Roumanie | 2 novembre | 2004 | 14 décembre | 2005 |
 | Royaume-Uni** | 9 février | 2006 | 11 mars | 2006 |
 | Bermudes | 4 juin | 2018 | 4 juin | 2018 |
+| Gibraltar | 20 octobre | 2023 | 20 octobre | 2023 |
 | [tab] Guernesey | 9 novembre | 2009 | 9 novembre | 2009 |
 | [tab] Île de Man | 9 novembre | 2009 | 9 novembre | 2009 |
+| Îles Cayman | 14 décembre | 2020 | 14 décembre | 2020 |
 | [tab] Îles Vierges britanniques | 12 octobre | 2006 | 12 octobre | 2006 |
 | [tab] Jersey | 9 novembre | 2009 | 9 novembre | 2009 |
 | Russie<sup>*</sup> | 9 mai | 2006 | 8 juin | 2006 |
 | Rwanda | 4 octobre | 2006 | 3 novembre | 2006 |
 | Saint-Siège* | 19 septembre | 2016 A | 19 octobre | 2016 |
 | Sainte-Lucie | 18 novembre | 2011 A | 18 décembre | 2011 |
-| Salomon, Îles | 6 janvier | 2012 A | 5 février | 2012 |
 | Samoa | 16 avril | 2018 A | 16 mai | 2018 |
 | Sao Tomé-et-Principe | 12 avril | 2006 | 12 mai | 2006 |
 | Sénégal | 16 novembre | 2005 | 16 décembre | 2005 |
 | Serbie | 20 décembre | 2005 | 19 janvier | 2006 |
 | Seychelles | 16 mars | 2006 | 15 avril | 2006 |
-| Singapour* | 6 novembre | 2009 | 6 décembre | 2009 |
 | Sierra Leone | 30 septembre | 2004 | 14 décembre | 2005 |
+| Singapour* | 6 novembre | 2009 | 6 décembre | 2009 |
 | Slovaquie | 1<sup>er</sup> juin | 2006 | 1<sup>er</sup> juillet | 2006 |
 | Slovénie | 1<sup>er</sup> avril | 2008 A | 1<sup>er</sup> mai | 2008 |
 | Somalie | 11 août | 2021 A | 10 septembre | 2021 |
@@ -1172,6 +1174,7 @@ Champ d’application le 13 septembre 2021
 | Sri Lanka | 31 mars | 2004 | 14 décembre | 2005 |
 | Suède | 25 septembre | 2007 | 25 octobre | 2007 |
 | Suisse | 24 septembre | 2009 | 24 octobre | 2009 |
+| Suriname | 18 novembre | 2021 A | 18 décembre | 2021 |
 | Tadjikistan | 25 septembre | 2006 A | 25 octobre | 2006 |
 | Tanzanie | 25 mai | 2005 | 14 décembre | 2005 |
 | Tchad | 26 juin | 2018 A | 26 juillet | 2018 |
@@ -1185,7 +1188,7 @@ Champ d’application le 13 septembre 2021
 | Turquie | 9 novembre | 2006 | 9 décembre | 2006 |
 | Tuvalu | 4 septembre | 2015 A | 4 octobre | 2015 |
 | Ukraine* | 2 décembre | 2009 | 1<sup>er</sup> janvier | 2010 |
-| Union européenne<sup>*</sup> | 12 novembre | 2008 | 12 décembre | 2008 |
+| Union européenne (UE)<sup>*</sup> | 12 novembre | 2008 | 12 décembre | 2008 |
 | Uruguay | 10 janvier | 2007 | 9 février | 2007 |
 | Vanuatu | 12 juillet | 2011 A | 11 août | 2011 |
 | Venezuela<sup>*</sup> | 2 février | 2009 | 4 mars | 2009 |
@@ -1193,12 +1196,9 @@ Champ d’application le 13 septembre 2021
 | Yémen<sup>*</sup> | 7 novembre | 2005 | 14 décembre | 2005 |
 | Zambie | 7 décembre | 2007 | 6 janvier | 2008 |
 | Zimbabwe | 8 mars | 2007 | 7 avril | 2007 |
-| * Réserves et déclarations.** Objections(les * du champ d’application ci-dessus ne comprennent pas les déclarations des États parties concernant l’art. 6, par. 3, l’art. 44, par. 6, al. a) et l’art. 46, par. 13 et 14). Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> La Convention ne s’applique pas aux îles Féorés et au Groenland. |  |  |  |  |
-| <sup>b</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
-| <sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations** Objections(les * du champ d’application ci-dessus ne comprennent pas les déclarations des États parties concernant l’art. 6, par. 3, l’art. 44, par. 6, al. a) et l’art. 46, par. 13 et 14).Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux îles Féorés et au Groenland.<sup>b</sup> La Convention ne s’applique pas aux Tokélaou.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-# Déclarations de la Suisse
+Déclarations de la Suisse
 
 L’autorité centrale désignée par la Suisse pour recevoir les demandes d’entraide judiciaire, en application de l’art. 46, par. 13, de cette convention est: Office fédéral de la justice, CH-3003 Berne.
 
