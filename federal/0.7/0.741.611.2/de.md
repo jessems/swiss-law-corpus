@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Zusatzprotokoll vom 20. Februar 2008 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) betreffend den elektronischen Frachtbrief"
 lang: "de"
-version: "2021-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20210209/de/xml/fedlex-data-admin-ch-eli-cc-2011-280-20210209-de-xml-2.xml"
+version: "2024-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20240405/de/xml/fedlex-data-admin-ch-eli-cc-2011-280-20240405-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 2009
 
 In Kraft getreten für die Schweiz am 5. Juni 2011
 
-(Stand am 9. Februar 2021)
+(Stand am 5. April 2024)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -189,17 +189,21 @@ Geschehen zu Genf am 20. Februar 2008, in einer Originalausfertigung in englisch
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. Februar 2021
+Geltungsbereich am 5. April 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Aserbaidschan<sup>*</sup> | 27. Dezember | 2022 B | 27. März | 2023 |
 | Belarus | 7. Februar | 2019 B | 8. Mai | 2019 |
 | Bulgarien | 15. September | 2010 B | 5. Juni | 2011 |
 | Dänemark <sup>a</sup> | 28. Juni | 2013 B | 26. September | 2013 |
+| Deutschland | 5. Januar | 2022 B | 5. April | 2022 |
 | Estland | 2. November | 2016 B | 31. Januar | 2017 |
 | Finnland | 11. Januar | 2019 | 11. April | 2019 |
 | Frankreich | 5. Oktober | 2016 B | 3. Januar | 2017 |
+| Griechenland | 23. Oktober | 2023 B | 21. Januar | 2024 |
 | Iran<sup>*</sup> | 8. November | 2017 B | 6. Februar | 2018 |
+| Kirgisistan | 26. August | 2022 B | 24. November | 2022 |
 | Lettland | 3. Februar | 2010 | 5. Juni | 2011 |
 | Litauen | 7. März | 2011 | 5. Juni | 2011 |
 | Luxemburg | 26. Dezember | 2017 B | 26. März | 2018 |
@@ -219,10 +223,11 @@ Geltungsbereich am 9. Februar 2021
 | Tadschikistan | 9. Juli | 2019 B | 7. Oktober | 2019 |
 | Tschechische Republik | 14. April | 2011 B | 13. Juli | 2011 |
 | Türkei<sup>*</sup> | 31. Januar | 2018 B | 1. Mai | 2018 |
+| Turkmenistan | 21. Dezember | 2022 B | 21. März | 2023 |
 | Ukraine<sup>*</sup> | 10. Juli | 2020 B | 8. Oktober | 2020 |
 | Usbekistan | 16. Oktober | 2020 B | 14. Januar | 2021 |
 | Vereinigtes Königreich | 20. Dezember | 2019 B | 19. März | 2020 |
-| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland. |  |  |  |  |
 | <sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
