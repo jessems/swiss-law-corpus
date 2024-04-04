@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocollo addizionale del 20 febbraio 2008 della Convenzione concernente il contratto di trasporto internazionale di merci su strada (CMR), relativo alla lettera di vettura elettronica"
 lang: "it"
-version: "2021-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20210209/it/xml/fedlex-data-admin-ch-eli-cc-2011-280-20210209-it-xml-2.xml"
+version: "2024-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20240405/it/xml/fedlex-data-admin-ch-eli-cc-2011-280-20240405-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Protocollo addizionale<br>della Convenzione concernente il contratto<br>di trasporto internazionale di merci su strada (CMR),<br>relativo alla lettera di vettura elettronica
 
-Concluso a Ginevra il 20 febbraio 2008
+Concluso a Ginevra il 20 febbraio 2008<br>Strumento di adesione depositato dalla Svizzera il 26 gennaio 2009<br>Entrato in vigore per la Svizzera il 5 giugno 2011
 
-Strumento di adesione depositato dalla Svizzera il 26 gennaio 2009
-
-Entrato in vigore per la Svizzera il 5 giugno 2011
-
-(Stato 9 febbraio 2021)
+(Stato 5 aprile 2024)
 
 Le Parti del presente Protocollo,
 
@@ -189,10 +185,11 @@ Fatto a Ginevra il venti febbraio duemilaotto, in un solo esemplare, nelle lingu
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 febbraio 2021
+Campo d’applicazione il 5 aprile 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Azerbaigian* | 27 dicembre | 2022 A | 27 marzo | 2023 |
 | Belarus | 7 febbraio | 2019 A | 8 maggio | 2019 |
 | Bulgaria | 15 settembre | 2010 A | 5 giugno | 2011 |
 | Ceca, Repubblica | 14 aprile | 2011 A | 13 luglio | 2011 |
@@ -200,13 +197,16 @@ Campo d’applicazione il 9 febbraio 2021
 | Estonia | 2 novembre | 2016 A | 31 gennaio | 2017 |
 | Finlandia | 11 gennaio | 2019 | 11 aprile | 2019 |
 | Francia | 5 ottobre | 2016 A | 3 gennaio | 2017 |
-| Iran<sup>*</sup> | 8 novembre | 2017 A | 6 febbraio | 2018 |
+| Germania | 5 gennaio | 2022 A | 5 aprile | 2022 |
+| Grecia | 23 ottobre | 2023 A | 21 gennaio | 2024 |
+| Iran* | 8 novembre | 2017 A | 6 febbraio | 2018 |
+| Kirghizistan | 26 agosto | 2022 A | 24 novembre | 2022 |
 | Lettonia | 3 febbraio | 2010 | 5 giugno | 2011 |
 | Lituania | 7 marzo | 2011 | 5 giugno | 2011 |
 | Lussemburgo | 26 dicembre | 2017 A | 26 marzo | 2018 |
 | Moldova | 14 marzo | 2018 A | 12 giugno | 2018 |
 | Norvegia | 11 giugno | 2020 | 9 settembre | 2020 |
-| Oman<sup>*</sup> | 23 settembre | 2020 A | 22 dicembre | 2020 |
+| Oman* | 23 settembre | 2020 A | 22 dicembre | 2020 |
 | Paesi Bassi <sup>b</sup> | 7 gennaio | 2009 | 5 giugno | 2011 |
 | Polonia | 13 giugno | 2019 A | 11 settembre | 2019 |
 | Portogallo | 26 settembre | 2019 A | 25 dicembre | 2019 |
@@ -219,11 +219,10 @@ Campo d’applicazione il 9 febbraio 2021
 | Svezia | 9 marzo | 2020 | 7 giugno | 2020 |
 | Svizzera | 26 gennaio | 2009 | 5 giugno | 2011 |
 | Tagikistan | 9 luglio | 2019 A | 7 ottobre | 2019 |
-| Turchia<sup>*</sup> | 31 gennaio | 2018 A | 1° maggio | 2018 |
-| Ucraina<sup>*</sup> | 10 luglio | 2020 A | 8 ottobre | 2020 |
+| Turchia* | 31 gennaio | 2018 A | 1° maggio | 2018 |
+| Turkmenistan | 21 dicembre | 2022 A | 21 marzo | 2023 |
+| Ucraina* | 10 luglio | 2020 A | 8 ottobre | 2020 |
 | Uzbekistan | 16 ottobre | 2020 A | 14 gennaio | 2021 |
-| <sup>*</sup> Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
-| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RS 0.741.611
