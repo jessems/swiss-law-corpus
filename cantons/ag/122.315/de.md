@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.315"
 title: "Vollziehungsverordnung zum Ausländer- und Integrationsrecht"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/2892/show_as_json"
+version: "2024-04-08"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/3404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1344"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Ausländer- und Integrationsrecht \*
 
 (VAIR)
 
-Vom 14.11.2007 (Stand 01.01.2021)
+Vom 14.11.2007 (Stand 08.04.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -146,6 +146,10 @@ beschliesst:
 - e) eine befristete Grenzgängerbewilligung Fr. 250.–,
 - f) eine Bewilligung des Wechsels der Stelle oder des Wechsels von der unselbständigen zur selbständigen Erwerbstätigkeit bis Fr. 250.–.
 
+###### § 13a \* Ausnahme von der Erhebung von arbeitsmarktlichen Gebühren
+
+<sup>1</sup> Für die Bewilligung des Stellenantritts, des Stellen- oder Berufswechsels und für die arbeitsmarktliche Begutachtung von Gesuchen von schutzbedürftigen Personen werden keine Gebühren und Auslagen erhoben.
+
 ###### § 14 \* …
 
 ###### § 15 Gemeinde- und Kantonsanteil
@@ -159,6 +163,8 @@ beschliesst:
 ###### § 16 Übergangsbestimmung
 
 <sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Verfahren richten sich nach den Bestimmungen dieser Verordnung, soweit Art. 126 AIG keine abweichende Regelung vorsieht. \*
+
+<sup>2</sup> § 13a ist befristet bis 30. Juni 2024. \*
 
 ###### § 17 Publikation und Inkrafttreten
 
@@ -222,6 +228,8 @@ Dr. Grünenfelder
 | 24.06.2020 | 01.01.2021 | § 12 Abs. 3, lit. a) | geändert | 2020/14-03 |
 | 24.06.2020 | 01.01.2021 | § 13 Abs. 1, lit. c) | geändert | 2020/14-03 |
 | 24.06.2020 | 01.01.2021 | § 16 Abs. 1 | geändert | 2020/14-03 |
+| 28.02.2024 | 08.04.2024 | § 13a | eingefügt | 2024/02-03 |
+| 28.02.2024 | 08.04.2024 | § 16 Abs. 2 | eingefügt | 2024/02-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -260,6 +268,7 @@ Dr. Grünenfelder
 | § 12 Abs. 3, lit. a) | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 12 Abs. 3, lit. b) | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
 | § 13 Abs. 1, lit. c) | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
+| § 13a | 28.02.2024 | 08.04.2024 | eingefügt | 2024/02-03 |
 | § 14 | 17.11.2010 | 24.01.2011 | aufgehoben | 2010/5-28 |
 | § 14 Abs. 1, lit. a) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
 | § 14 Abs. 1, lit. b) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
@@ -267,6 +276,7 @@ Dr. Grünenfelder
 | § 15 Abs. 2 | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
 | § 15 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 16 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
+| § 16 Abs. 2 | 28.02.2024 | 08.04.2024 | eingefügt | 2024/02-03 |
 
 [^1]: SR 142.20
 [^2]: SAR 122.600
