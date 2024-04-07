@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Signalisationsverordnung vom 5. September 1979 (SSV)"
 short: "SSV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20230101-de-xml-8.xml"
+version: "2024-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20240408/de/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20240408-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Signalisationsverordnung
 
 (SSV)<sup>[^1]</sup>
 
-vom 5. September 1979 (Stand am 1. Januar 2023)
+vom 5. September 1979 (Stand am 8. April 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1113,20 +1113,20 @@ Bus-Streifen, die durch ununterbrochene oder unterbrochene gelbe Linien und durc
 
 <sup>2</sup> Beim Signal «Stop» wird, abgesehen von Strassen ohne Hartbelag, die Haltelinie angebracht und das Wort «Stop» auf der Fahrbahn aufgetragen (6.11). Die Haltelinie wird durch eine ununterbrochene Längslinie (6.12) ergänzt; auf Einbahnstrassen kann sie fehlen.
 
-<sup>3</sup> Die Wartelinie (Reihe weisser Dreiecke quer zur Fahrbahn; 6.13) zeigt an, wo die Fahrzeuge beim Signal «Kein Vortritt» (3.02) gegebenenfalls halten müssen, um den Vortritt zu gewähren (Art. 36 Abs. 2). Der vorderste Teil des Fahrzeuges darf die Wartelinie nicht überragen.
+<sup>3</sup> Die Wartelinie (Reihe weisser Dreiecke quer zur Fahrbahn; 6.13) zeigt an, wo die Fahrzeuge beim Signal «Kein Vortritt» (3.02) gegebenenfalls halten müssen, um den Vortritt zu gewähren (Art. 36 Abs. 2).[^222] Der vorderste Teil des Fahrzeuges darf die Wartelinie nicht überragen.
 
-<sup>4</sup> Beim Signal «Kein Vortritt» wird, ausser auf Strassen ohne Hartbelag, auf Einfahrten zu Autobahnen oder Autostrassen (Art. 88 Abs. 1) oder auf ähnlichen Anlagen die Wartelinie stets angebracht. Sie wird, wo die Strassenbreite es erlaubt, durch eine ununterbrochene Längslinie (6.12) ergänzt. Auf Hauptstrassen und wichtigen Nebenstrassen kann die Wartelinie durch ein auf der Fahrbahn aufgemaltes weisses, auf der Spitze stehendes Dreieck angekündigt werden (6.14).[^222]
+<sup>4</sup> Beim Signal «Kein Vortritt» wird, ausser auf Strassen ohne Hartbelag, auf Einfahrten zu Autobahnen oder Autostrassen (Art. 88 Abs. 1) oder auf ähnlichen Anlagen die Wartelinie stets angebracht. Sie wird, wo die Strassenbreite es erlaubt, durch eine ununterbrochene Längslinie (6.12) ergänzt. Auf Hauptstrassen und wichtigen Nebenstrassen kann die Wartelinie durch ein auf der Fahrbahn aufgemaltes weisses, auf der Spitze stehendes Dreieck angekündigt werden (6.14).[^223]
 
 <sup>5</sup> Das Anbringen von Halte- und Wartelinien vor Hauptstrassen, die in einer Verzweigung die Richtung ändern, richtet sich nach Artikel 76 Absatz 2 Buchstabe b.
 
-<sup>6</sup> Halte- oder Wartelinien, die sich ausschliesslich an die Führer von Fahrrädern und Motorfahrrädern richten (z.B. auf Radstreifen, Radwegen), können gelb sein.[^223]
+<sup>6</sup> Halte- oder Wartelinien, die sich ausschliesslich an die Führer von Fahrrädern und Motorfahrrädern richten (z.B. auf Radstreifen, Radwegen), können gelb sein.[^224]
 
 <sup>7</sup>
 
 Vor Lichtsignalen können auf der gesamten Breite des Fahrstreifens gelbe Haltelinien markiert werden, die für Radfahrer und Motorfahrradfahrer einen Aufstellbereich nach den weissen Haltelinien kennzeichnen («Aufstellbereich für Radfahrer», 6.26). Im Aufstellbereich ist es den Radfahrern und Motorfahrradfahrern bei rotem Licht erlaubt, sich nebeneinander aufzustellen. Bei Rot müssen die andern Fahrzeuglenker vor der ersten Haltelinie (weiss) halten. Aufstellbereiche dürfen nur markiert werden, wenn ein Radstreifen in den Aufstellbereich mündet. Auf einen solchen Radstreifen kann verzichtet werden, wenn:
 
 - a. keine Rechtsabbiegemöglichkeit besteht oder den anderen Fahrzeugen das Rechtsabbiegen bei der Verzweigung untersagt ist; und
-- b. der Fahrstreifen über eine ausreichende Breite verfügt.[^224]
+- b. der Fahrstreifen über eine ausreichende Breite verfügt.[^225]
 
 ###### Art. 76 Rand- und Führungslinien
 
@@ -1138,24 +1138,24 @@ Führungslinien (weiss, unterbrochen; 6.16) dienen der optischen Führung des Ve
 
 - a. sie grenzen bei breiten Einmündungen im Anschluss an Halte- oder Wartelinien (Art. 75) die Fahrbahnen ab (6.16.1);
 - b. sie zeigen den Verlauf der Hauptstrasse, die in einer Verzweigung die Richtung ändert (6.16.2). Einmündende Strassen werden mit der Halte- oder Wartelinie versehen. Wo es zweckmässig erscheint, kann auch der entsprechende Teil der Führungslinie durch die Halte- oder Wartelinie ersetzt werden (z. B. 6.16.3);
-- c. sie grenzen die Fahrbahn von Nebenverkehrsflächen ab, die mit der Fahrbahn keine Verzweigung bilden (Art. 1 Abs. 8 und Art. 15 Abs. 3 VRV[^225]);
-- d.[^226] sie grenzen in der Fahrbahnmitte parallel zur Fahrbahn Flächen ab, die keine Fahrstreifen darstellen.
+- c. sie grenzen die Fahrbahn von Nebenverkehrsflächen ab, die mit der Fahrbahn keine Verzweigung bilden (Art. 1 Abs. 8 und Art. 15 Abs. 3 VRV[^226]);
+- d.[^227] sie grenzen in der Fahrbahnmitte parallel zur Fahrbahn Flächen ab, die keine Fahrstreifen darstellen.
 
 <sup>3</sup> Führungslinien dürfen nicht angebracht werden bei Verzweigungen, bei denen der gesetzliche Rechtsvortritt (Art. 36 Abs. 2 SVG) gilt.
 
 ###### Art. 77 Fussgängerstreifen
 
-<sup>1</sup> Fussgängerstreifen werden durch eine Reihe gelber, bei Pflästerung allenfalls weisser, Balken parallel zum Fahrbahnrand (6.17) gekennzeichnet.[^227]
+<sup>1</sup> Fussgängerstreifen werden durch eine Reihe gelber, bei Pflästerung allenfalls weisser, Balken parallel zum Fahrbahnrand (6.17) gekennzeichnet.[^228]
 
-<sup>2</sup> Vor Fussgängerstreifen wird auf der Fahrbahn eine mindestens 10 m lange Halteverbotslinie (gelb, ununterbrochen; 6.18) im Abstand von 50–100 cm parallel zum rechten Fahrbahnrand angebracht; sie untersagt das freiwillige Halten auf der Fahrbahn und dem angrenzenden Trottoir. In Einbahnstrassen wird die Halteverbotslinie am rechten und linken Fahrbahnrand angebracht. Sie wird weggelassen im Bereich von Verzweigungsflächen, bei Radstreifen sowie bei Park- und Haltebuchten vor einem Fussgängerstreifen.[^228]
+<sup>2</sup> Vor Fussgängerstreifen wird auf der Fahrbahn eine mindestens 10 m lange Halteverbotslinie (gelb, ununterbrochen; 6.18) im Abstand von 50–100 cm parallel zum rechten Fahrbahnrand angebracht; sie untersagt das freiwillige Halten auf der Fahrbahn und dem angrenzenden Trottoir. In Einbahnstrassen wird die Halteverbotslinie am rechten und linken Fahrbahnrand angebracht. Sie wird weggelassen im Bereich von Verzweigungsflächen, bei Radstreifen sowie bei Park- und Haltebuchten vor einem Fussgängerstreifen.[^229]
 
-<sup>3</sup> Längsstreifen für Fussgänger (Art. 41 Abs. 3 VRV[^229]) werden auf der Fahrbahn durch gelbe, ununterbrochene Linien abgegrenzt und durch Schrägbalken gekennzeichnet (6.19).
+<sup>3</sup> Längsstreifen für Fussgänger (Art. 41 Abs. 3 VRV[^230]) werden auf der Fahrbahn durch gelbe, ununterbrochene Linien abgegrenzt und durch Schrägbalken gekennzeichnet (6.19).
 
 ###### Art. 78 Sperrflächen
 
 Sperrflächen (weiss schraffiert und umrandet; 6.20) dienen der optischen Führung und der Kanalisierung des Verkehrs; sie dürfen von Fahrzeugen nicht befahren werden.
 
-###### Art. 79[^230] Markierung von Parkplätzen
+###### Art. 79[^231] Markierung von Parkplätzen
 
 <sup>1</sup> Parkfelder werden entweder ausschliesslich durch Markierungen gekennzeichnet oder in Ergänzung zu Signalen markiert.
 
@@ -1171,13 +1171,13 @@ Parkfelder können mit einem markierten Symbol für folgende Fahrzeugarten und B
 - b. mit dem Symbol «Motorrad» (5.29) für Motorräder;
 - c. mit dem Symbol «Gehbehinderte» (5.14) für Personen, die über eine «Parkkarte für behinderte Personen» verfügen;
 - d. mit dem Symbol «Ladestation» (5.42) für Elektrofahrzeuge während des Ladevorgangs;
-- e.[^231] mit dem Symbol «Mitfahrgemeinschaft» (5.43) für Fahrzeuge, die beim Zufahren mindestens mit einer der Zahl auf dem Symbol entsprechenden Anzahl an Personen besetzt sind.
+- e.[^232] mit dem Symbol «Mitfahrgemeinschaft» (5.43) für Fahrzeuge, die beim Zufahren mindestens mit einer der Zahl auf dem Symbol entsprechenden Anzahl an Personen besetzt sind.
 
 <sup>5</sup> Parkfelder,die für bestimmte Benutzergruppen reserviert sind, werden gelb markiert. Parkfelder für Fahrräder und Motorfahrräder können ebenfalls gelb markiert werden.
 
 <sup>6</sup> Wo Parkfelder markiert sind, dürfen Fahrzeuge nur innerhalb dieser Felder parkiert werden. Parkfelder dürfen nur von den Fahrzeugarten benützt werden, für die sie grössenmässig bestimmt sind. Parkfelder, die für eine Fahrzeugart oder Benutzergruppe reserviert sind, dürfen nur von dieser Fahrzeugart oder Benutzergruppe benützt werden.
 
-###### Art. 79a[^232] Markierung von Park- und Halteverboten
+###### Art. 79a[^233] Markierung von Park- und Halteverboten
 
 <sup>1</sup> Am Fahrbahnrand angebrachte Parkverbotslinien (gelb, durchbrochen durch Kreuze; 6.22) und Parkverbotsfelder (gelb mit Diagonalkreuz; 6.23) verbieten das Parkieren an der markierten Stelle. Ist auf dem Parkverbotsfeld eine Aufschrift, wie «Taxi» oder eine Kontrollschildnummer,oder das Symbol «Gehbehinderte» (5.14) oder «Ladestation» (5.42) markiert, so sind Ein- und Aussteigenlassen von Personen sowie Güterumschlag nur zulässig, wenn die Berechtigten nicht behindert werden.
 
@@ -1187,7 +1187,7 @@ Parkfelder können mit einem markierten Symbol für folgende Fahrzeugarten und B
 
 # 10. Kapitel: Baustellen, Leiteinrichtungen, Schranken
 
-###### Art. 80[^233] Kennzeichnung der Baustellen
+###### Art. 80[^234] Kennzeichnung der Baustellen
 
 <sup>1</sup> Baustellen auf und unmittelbar neben der Fahrbahn werden mit dem Signal «Baustelle» (1.14) angekündigt, welches bei der Baustelle selbst wiederholt wird.
 
@@ -1201,11 +1201,11 @@ Parkfelder können mit einem markierten Symbol für folgende Fahrzeugarten und B
 
 ###### Art. 81 Vorkehren der Bauunternehmer
 
-<sup>1</sup> Die Behörde oder das ASTRA erteilt den Bauunternehmern Weisungen für die Signalisation der Baustellen und überwacht die Ausführung.[^234]
+<sup>1</sup> Die Behörde oder das ASTRA erteilt den Bauunternehmern Weisungen für die Signalisation der Baustellen und überwacht die Ausführung.[^235]
 
-<sup>2</sup> Bauunternehmer dürfen bei Baustellen Verkehrsanordnungen (z. B. Fahrverbote, Höchstgeschwindigkeiten, Umleitungen) nur signalisieren, wenn sie die Behörde oder das ASTRA dazu ermächtigt hat und die erforderliche Verfügung vorliegt (Art. 107 Abs. 1).[^235]
+<sup>2</sup> Bauunternehmer dürfen bei Baustellen Verkehrsanordnungen (z. B. Fahrverbote, Höchstgeschwindigkeiten, Umleitungen) nur signalisieren, wenn sie die Behörde oder das ASTRA dazu ermächtigt hat und die erforderliche Verfügung vorliegt (Art. 107 Abs. 1).[^236]
 
-<sup>3</sup> Für die Anzeige von Umleitungen gilt Artikel 55. [^236]
+<sup>3</sup> Für die Anzeige von Umleitungen gilt Artikel 55. [^237]
 
 <sup>4</sup> Bei Baustellen, auf denen längere Zeit nicht gearbeitet wird, werden die Signale abgedeckt oder entfernt, wenn sie während des Arbeitsunterbruches nicht erforderlich sind.
 
@@ -1215,28 +1215,28 @@ Parkfelder können mit einem markierten Symbol für folgende Fahrzeugarten und B
 
 <sup>2</sup>
 
-Leiteinrichtungen sind wie folgt ausgestaltet:[^237]
+Leiteinrichtungen sind wie folgt ausgestaltet:[^238]
 
 - a. Stirnflächen von Hindernissen (z. B. vorspringende Hausecken, Tunneleingänge) tragen schwarz-weisse, schräg zur Fahrbahn geneigte Streifen;
-- b.[^238] Seitenflächen (z.B. Randmauern, Trottoirränder, Tunnelwände) tragen schwarz-weisse, senkrechte Streifen oder ein senkrecht gestreiftes Längsband; Leitpfeile tragen weisse Pfeilspitzen auf schwarzem Grund;
+- b.[^239] Seitenflächen (z.B. Randmauern, Trottoirränder, Tunnelwände) tragen schwarz-weisse, senkrechte Streifen oder ein senkrecht gestreiftes Längsband; Leitpfeile tragen weisse Pfeilspitzen auf schwarzem Grund;
 - c. Pfosten, Masten, Bäume usw. tragen schwarz-weisse, waagrechte Streifen;
 - d. Hindernisse über der Fahrbahn werden durch schwarz-weisse, senkrechte Streifen gekennzeichnet.
 
-<sup>3</sup> Wird der Fahrbahnrand durchgehend mit Rückstrahlern gekennzeichnet, trägt der Leitpfosten rechts einen weissen, rechteckigen, senkrecht angebrachten Rückstrahler (6.30), der Leitpfosten links zwei weisse, runde, übereinander angeordnete Rückstrahler (6.31). Auf richtungsgetrennten Strassen und Strassen ohne Gegenverkehr trägt ein allfälliger Leitpfosten links einen weissen, senkrechten Rückstrahler.[^239]
+<sup>3</sup> Wird der Fahrbahnrand durchgehend mit Rückstrahlern gekennzeichnet, trägt der Leitpfosten rechts einen weissen, rechteckigen, senkrecht angebrachten Rückstrahler (6.30), der Leitpfosten links zwei weisse, runde, übereinander angeordnete Rückstrahler (6.31). Auf richtungsgetrennten Strassen und Strassen ohne Gegenverkehr trägt ein allfälliger Leitpfosten links einen weissen, senkrechten Rückstrahler.[^240]
 
-<sup>4</sup> Inselpfosten tragen schwarz-weisse oder schwarz-gelbe waagrechte oder senkrechte Streifen.[^240]
+<sup>4</sup> Inselpfosten tragen schwarz-weisse oder schwarz-gelbe waagrechte oder senkrechte Streifen.[^241]
 
-<sup>5</sup> Bei Fahrbahntrennungen auf Autobahnen und Autostrassen können Verkehrsteiler verwendet werden.[^241]
+<sup>5</sup> Bei Fahrbahntrennungen auf Autobahnen und Autostrassen können Verkehrsteiler verwendet werden.[^242]
 
-<sup>5bis</sup> Auf fahrenden oder auf der Fahrbahn stehenden Fahrzeugen können gelbe Abweispfeile in lichttechnischer Ausführung verwendet werden.[^242]
+<sup>5bis</sup> Auf fahrenden oder auf der Fahrbahn stehenden Fahrzeugen können gelbe Abweispfeile in lichttechnischer Ausführung verwendet werden.[^243]
 
-<sup>6</sup> Das UVEK erlässt Weisungen über Art, Ausführung und Anordnung von Leiteinrichtungen.[^243]
+<sup>6</sup> Das UVEK erlässt Weisungen über Art, Ausführung und Anordnung von Leiteinrichtungen.[^244]
 
 ###### Art. 83 Schranken
 
 <sup>1</sup> Wo der Verkehr zeitweilig gesperrt werden muss, können Schranken angebracht werden (z.B. bei Bahnübergängen, Zollhaltestellen, Flugplätzen). Die Ausgestaltung richtet sich nach den Bestimmungen für Bahnschranken (Art. 93 Abs. 1).
 
-<sup>2</sup> Muss der Strassenbenützer die Schranken bedienen, so hat er sie nach der Öffnung wieder zu schliessen, sofern dies nicht automatisch geschieht.[^244]
+<sup>2</sup> Muss der Strassenbenützer die Schranken bedienen, so hat er sie nach der Öffnung wieder zu schliessen, sofern dies nicht automatisch geschieht.[^245]
 
 <sup>3</sup> Für kurzzeitige Sperren auf Strassen mit schwachem Verkehr können Ketten oder Seile und dergleichen verwendet werden; sie sind rot-weiss gestreift oder durch rote und weisse Wimpel gekennzeichnet.
 
@@ -1273,7 +1273,7 @@ Im Bereich von Anschlüssen werden angebracht:
 
 <sup>3</sup> Die Tafel «Ankündigung des nächsten Anschlusses» nennt den Namen des betreffenden Anschlusses.
 
-<sup>4</sup> Der «Vorwegweiser bei Anschlüssen» trägt im oberen Feld den Namen des übernächsten Anschlusses, im unteren Feld die gleichen Namen wie der «Wegweiser bei Anschlüssen». In Grenzorten wird an Stelle des übernächsten im Ausland liegenden Anschlusses das Fernziel aufgeführt. Folgt auf einen Anschluss eine Verzweigung (Art. 87 Abs. 1), wird im oberen Feld nur der Name der Verzweigung angegeben.[^245]
+<sup>4</sup> Der «Vorwegweiser bei Anschlüssen» trägt im oberen Feld den Namen des übernächsten Anschlusses, im unteren Feld die gleichen Namen wie der «Wegweiser bei Anschlüssen». In Grenzorten wird an Stelle des übernächsten im Ausland liegenden Anschlusses das Fernziel aufgeführt. Folgt auf einen Anschluss eine Verzweigung (Art. 87 Abs. 1), wird im oberen Feld nur der Name der Verzweigung angegeben.[^246]
 
 <sup>5</sup> Der «Wegweiser bei Anschlüssen» nennt den Namen des Anschlusses sowie höchstens zwei weitere wichtige Ortschaften, die über den Anschluss erreicht werden können. Eine Ortschaft wird in der Regel nur bei demjenigen Anschluss angegeben, der ihr am nächsten liegt.
 
@@ -1290,14 +1290,14 @@ Im Bereich von Verzweigungen von Autobahnen oder Autostrassen werden angebracht:
 - a. die «Verzweigungstafel» (4.66) 1500 m vor der Stelle, wo sich die Fahrstreifen vermehren;
 - b. die Tafel «Erster Vorwegweiser bei Verzweigungen» (4.67) 1000 m vor der Stelle, wo sich die Fahrstreifen vermehren;
 - c. die Tafel «zweiter Vorwegweiser bei Verzweigungen» (4.68) 500 m vor der Stelle, wo sich die Fahrstreifen vermehren;
-- d.[^246] die «Einspurtafel über Fahrstreifen auf Autobahnen und Autostrassen» (4.69), wo sich die Fahrstreifen vermehren; beträgt der Abstand bis zum Scheitel mehr als 200 m, wird die Tafel im Scheitel wiederholt, beträgt er weniger als 200 m, wird an ihrer Stelle im Scheitel die «Trennungstafel» (4.64) verwendet; auf Strecken mit einem «Lichtsignal-System für die zeitweilige Sperrung von Fahrstreifen» (2.65) ist beim Signal 4.69 auf den nach unten gerichteten Pfeil zu verzichten;
+- d.[^247] die «Einspurtafel über Fahrstreifen auf Autobahnen und Autostrassen» (4.69), wo sich die Fahrstreifen vermehren; beträgt der Abstand bis zum Scheitel mehr als 200 m, wird die Tafel im Scheitel wiederholt, beträgt er weniger als 200 m, wird an ihrer Stelle im Scheitel die «Trennungstafel» (4.64) verwendet; auf Strecken mit einem «Lichtsignal-System für die zeitweilige Sperrung von Fahrstreifen» (2.65) ist beim Signal 4.69 auf den nach unten gerichteten Pfeil zu verzichten;
 - e. die «Entfernungstafel» (4.65) 500 m nach der Verzweigung auf beiden Fahrbahnästen.
 
-<sup>2</sup> Unter der «Verzweigungstafel» wird auf einer Zusatztafel der Name der Verzweigung angegeben.[^247]
+<sup>2</sup> Unter der «Verzweigungstafel» wird auf einer Zusatztafel der Name der Verzweigung angegeben.[^248]
 
 <sup>3</sup> Die Tafel «Erster Vorwegweiser bei Verzweigungen» nennt die nächsten Fernziele erster Ordnung (Art. 49 Abs. 4), die über die beiden Fahrbahnäste erreicht werden können. Die Tafel wird nötigenfalls durch die «Einspurtafel über Fahrstreifen auf Autobahnen und Autostrassen» ersetzt.
 
-<sup>4</sup> Die Tafel «Zweiter Vorwegweiser bei Verzweigungen» nennt die nächsten Fernziele erster Ordnung sowie allfällige weitere Fernziele, die auf den beiden Fahrbahnästen liegen. Die Tafel wird nötigenfalls durch die «Einspurtafel über Fahrstreifen auf Autobahnen und Autostrassen» ersetzt.[^248]
+<sup>4</sup> Die Tafel «Zweiter Vorwegweiser bei Verzweigungen» nennt die nächsten Fernziele erster Ordnung sowie allfällige weitere Fernziele, die auf den beiden Fahrbahnästen liegen. Die Tafel wird nötigenfalls durch die «Einspurtafel über Fahrstreifen auf Autobahnen und Autostrassen» ersetzt.[^249]
 
 <sup>5</sup> Vermehrt sich die Zahl der Fahrstreifen vor einer Verzweigung nicht, werden die Abstände der Tafeln von einem Punkt aus berechnet, der 200 m vor dem Schnittpunkt der verlängerten Randlinien des Verzweigungsspickels liegt («geometrische Nase»).
 
@@ -1305,7 +1305,7 @@ Im Bereich von Verzweigungen von Autobahnen oder Autostrassen werden angebracht:
 
 <sup>1</sup> Auf den Einfahrten wird unmittelbar vor der Autobahn oder Autostrasse das Signal «Kein Vortritt» (3.02) aufgestellt. Die Wartelinie (6.13) ist wegzulassen.
 
-<sup>2</sup> …[^249]
+<sup>2</sup> …[^250]
 
 ###### Art. 89 Verschiedene Hinweise
 
@@ -1332,35 +1332,35 @@ Das Signal «Radio-Verkehrsinformation» (4.90) wird auf Autobahnen und Autostra
 
 - a. wo der Frequenzbereich wechselt;
 - b. nach wichtigen Einfahrten und vor längeren Tunneln;
-- c. im Bereich der Landesgrenze.[^250]
+- c. im Bereich der Landesgrenze.[^251]
 
 <sup>4</sup> Zur Anzeige der nächstgelegenen Notrufsäule wird an oder über den Leiteinrichtungen die Tafel «Hinweis auf Notrufsäulen» (4.70) in Abständen von 50 m angebracht.
 
 <sup>5</sup> Zur Ankündigung von Polizeistützpunkten wird 700–800 m vor der Zufahrt oder der entsprechenden Ausfahrt die Tafel «Hinweis auf Polizeistützpunkt» (4.71) mit Distanzangabe angebracht. Der Hinweis «Polizei» kann auf den der Wegweisung dienenden Tafeln unter den übrigen Aufschriften in schwarzer Schrift auf weissem Feld wiederholt werden.
 
-<sup>6</sup> Auf Autobahnen und Autostrassen können Kilometertafeln (4.72) und Hektometertafeln (4.73) angebracht werden.[^251]
+<sup>6</sup> Auf Autobahnen und Autostrassen können Kilometertafeln (4.72) und Hektometertafeln (4.73) angebracht werden.[^252]
 
-<sup>7</sup> Zur Ankündigung der übernächsten Tankstelle kann unter den nach Absatz 1 Buchstaben a und b angebrachten Hinweistafeln die Zusatztafel «Übernächste Tankstelle» (5.17) verwendet werden.[^252]
+<sup>7</sup> Zur Ankündigung der übernächsten Tankstelle kann unter den nach Absatz 1 Buchstaben a und b angebrachten Hinweistafeln die Zusatztafel «Übernächste Tankstelle» (5.17) verwendet werden.[^253]
 
-<sup>8</sup> Das ASTRA legt in Weisungen fest, welche zusätzlichen Anzeigen (z. B. Spital, Stadtzentrum, Station für den Autoverlad auf Bahn oder Fähre) unter welchen Voraussetzungen und in welcher Form angebracht werden können.[^253]
+<sup>8</sup> Das ASTRA legt in Weisungen fest, welche zusätzlichen Anzeigen (z. B. Spital, Stadtzentrum, Station für den Autoverlad auf Bahn oder Fähre) unter welchen Voraussetzungen und in welcher Form angebracht werden können.[^254]
 
-<sup>9</sup> Auf Autobahnen und Autostrassen ist das Anbringen von Tafeln mit Informationen über das Verkehrsgeschehen, die grossräumige Verkehrslenkung und den Strassenzustand gestattet, sofern dies aus Gründen der Verkehrssicherheit oder des Umweltschutzes geboten ist.[^254]
+<sup>9</sup> Auf Autobahnen und Autostrassen ist das Anbringen von Tafeln mit Informationen über das Verkehrsgeschehen, die grossräumige Verkehrslenkung und den Strassenzustand gestattet, sofern dies aus Gründen der Verkehrssicherheit oder des Umweltschutzes geboten ist.[^255]
 
 ###### Art. 90 Markierungen
 
 <sup>1</sup> Auf Autobahnen und Autostrassen werden durchgehend Fahrstreifen (Art. 74 Abs. 1) markiert. Fahrstreifen werden vom Pannenstreifen oder vom Fahrbahnrand durch eine Randlinie (Art. 76 Abs. 1) getrennt.
 
-<sup>2</sup> Bei Anschlüssen sowie bei Zu- und Wegfahrten von Nebenanlagen werden Beschleunigungs- beziehungsweise Verzögerungsstreifen markiert, die von den durchgehenden Fahrstreifen namentlich durch eine Doppellinie abgegrenzt werden.[^255]
+<sup>2</sup> Bei Anschlüssen sowie bei Zu- und Wegfahrten von Nebenanlagen werden Beschleunigungs- beziehungsweise Verzögerungsstreifen markiert, die von den durchgehenden Fahrstreifen namentlich durch eine Doppellinie abgegrenzt werden.[^256]
 
 <sup>3</sup> Auf Einfahrten kann der Pannenstreifen durch weisse, schräg angeordnete Streifen gekennzeichnet werden.
 
-<sup>4</sup> Auf Ein- und Ausfahrten sowie auf Zu- und Wegfahrten bei Nebenanlagen wird die Fahrtrichtung durch weisse Pfeile auf der Fahrbahn verdeutlicht.[^256]
+<sup>4</sup> Auf Ein- und Ausfahrten sowie auf Zu- und Wegfahrten bei Nebenanlagen wird die Fahrtrichtung durch weisse Pfeile auf der Fahrbahn verdeutlicht.[^257]
 
-###### Art. 91[^257]
+###### Art. 91[^258]
 
 # 12. Kapitel: Bahnübergänge
 
-###### Art. 92[^258] Vorsignale
+###### Art. 92[^259] Vorsignale
 
 <sup>1</sup>
 
@@ -1369,19 +1369,19 @@ Zur Warnung vor gekennzeichneten Bahnübergängen (Art. 93) dienen die folgenden
 - a. das Signal «Schranken» (1.15) vor Bahnübergängen mit Schranken, Halbschranken oder Bedarfsschranken;
 - b. das Signal «Bahnübergang ohne Schranken» (1.16) vor Bahnübergängen mit Blinklichtsignalen oder Andreaskreuzen;
 - b<sup>bis</sup>. das Signal «Strassenbahn» (1.18) mit beigefügter Distanztafel vor Bahnübergängen, die nach Eisenbahnrecht mit dem Signal «Strassenbahn» signalisiert werden;
-- c.[^259] … .
+- c.[^260] … .
 
 <sup>2</sup> Bei Bahnübergängen mit Blinklichtsignalen wird den Signalen «Schranken» und «Bahnübergang ohne Schranken» die Zusatztafel «Blinklicht» (5.12) beigefügt.
 
 <sup>3</sup> Wenn die Signale am Bahnübergang rechtzeitig erkennbar sind, können Vorsignale innerorts, auf Feld- und Fusswegen sowie auf privaten Zufahrten fehlen.
 
-###### Art. 93[^260] Signale am Bahnübergang
+###### Art. 93[^261] Signale am Bahnübergang
 
-<sup>1</sup> Zur Kennzeichnung von Bahnübergängen dienen Schranken, Halbschranken, Bedarfsschranken, Blinklichtsignale (3.20; 3.21), Andreaskreuze (3.22; 3.24), akustische Signale, Signale «Strassenbahn» (1.18) und Lichtsignale (Art. 68–71). Für die Ausgestaltung und Aufstellung der Signale an Bahnübergängen, ausgenommen Lichtsignale und das Signal «Strassenbahn», gilt das Eisenbahnrecht.[^261]
+<sup>1</sup> Zur Kennzeichnung von Bahnübergängen dienen Schranken, Halbschranken, Bedarfsschranken, Blinklichtsignale (3.20; 3.21), Andreaskreuze (3.22; 3.24), akustische Signale, Signale «Strassenbahn» (1.18) und Lichtsignale (Art. 68–71). Für die Ausgestaltung und Aufstellung der Signale an Bahnübergängen, ausgenommen Lichtsignale und das Signal «Strassenbahn», gilt das Eisenbahnrecht.[^262]
 
 <sup>2</sup> Geschlossene oder sich schliessende Schranken, Halbschranken oder Bedarfsschranken, rotes Blinklicht, rotes Licht sowie akustische Signale bedeuten «Halt».
 
-<sup>3</sup> …[^262]
+<sup>3</sup> …[^263]
 
 <sup>4</sup>
 
@@ -1389,23 +1389,23 @@ Der Strassenbenützer muss sich selbst vergewissern, dass kein Schienenfahrzeug 
 
 - a. das Signal «Strassenbahn» (1.18) angebracht ist;
 - b. Andreaskreuze nicht mit Blinklichtsignalen oder Lichtsignalen ausgerüstet sind;
-- c. das gelbe Licht einer Lichtsignalanlage blinkt.[^263]
+- c. das gelbe Licht einer Lichtsignalanlage blinkt.[^264]
 
 <sup>5</sup> Liegt ein Bahnübergang in einer durch Lichtsignale (Art. 68–71) geregelten Verzweigung, kann er in die Lichtsignalanlage einbezogen werden.
 
-<sup>6</sup> …[^264]
+<sup>6</sup> …[^265]
 
-###### Art. 94[^265]
+###### Art. 94[^266]
 
 # 13. Kapitel: Strassenreklamen
 
-###### Art. 95[^266] Begriffe
+###### Art. 95[^267] Begriffe
 
 <sup>1</sup> Als Strassenreklamen gelten alle Werbeformen und anderen Ankündigungen in Schrift, Bild, Licht, Ton usw., die im Wahrnehmungsbereich der Fahrzeugführenden liegen, während diese ihre Aufmerksamkeit dem Verkehr zuwenden.
 
 <sup>2</sup> Firmenanschriften sind Strassenreklamen, bestehend aus dem Firmennamen, dem oder den Branchenhinweisen (z. B. «Baustoffe», «Gartenbau») und gegebenenfalls einem Firmensignet, welche am Gebäude der Firma selbst oder in dessen unmittelbarer Nähe angebracht sind.
 
-###### Art. 96[^267] Grundsätze
+###### Art. 96[^268] Grundsätze
 
 <sup>1</sup>
 
@@ -1422,10 +1422,10 @@ Stets untersagt sind Strassenreklamen:
 
 - a. wenn sie in das Lichtraumprofil der Fahrbahn vorstehen;
 - b. auf der Fahrbahn, ausgenommen in Fussgängerzonen;
-- c.[^268] in Tunneln sowie in Unterführungen ohne Trottoirs;
+- c.[^269] in Tunneln sowie in Unterführungen ohne Trottoirs;
 - d. wenn sie Signale oder wegweisende Elemente enthalten.
 
-###### Art. 97[^269] Strassenreklamen bei Signalen
+###### Art. 97[^270] Strassenreklamen bei Signalen
 
 <sup>1</sup> An Signalen oder in ihrer unmittelbarer Nähe sind Strassenreklamen untersagt.
 
@@ -1437,7 +1437,7 @@ Zulässig sind jedoch:
 - b. Strassenreklamen unter der Hinweistafel «Telefon» (4.81) auf Passstrassen, wobei sie höchstens einen Drittel der Tafelfläche einnehmen dürfen;
 - c. Ankündigungen mit verkehrserzieherischem oder unfallverhütendem Charakter.
 
-###### Art. 98[^270] Strassenreklamen auf Autobahnen und Autostrassen
+###### Art. 98[^271] Strassenreklamen auf Autobahnen und Autostrassen
 
 <sup>1</sup> Im Bereich von Autobahnen und Autostrassen sind Strassenreklamen untersagt.
 
@@ -1454,15 +1454,15 @@ Auf Nebenanlagen und Rastplätzen sind zulässig:
 
 - a. für Tankstellen je eine beleuchtete Firmenanschrift auf dem Gebäude und im Trennstreifen zwischen der Nationalstrasse und der Nebenanlage;
 - b. für Restaurants und Motels je eine beleuchtete Firmenanschrift auf dem Gebäude sowie auf der Quer- und der Längsseite des Gebäudes;
-- c. Strassenreklamen, soweit sie nicht von den Fahrzeuglenkern auf den durchgehenden Fahrbahnen wahrgenommen werden können.[^271]
+- c. Strassenreklamen, soweit sie nicht von den Fahrzeuglenkern auf den durchgehenden Fahrbahnen wahrgenommen werden können.[^272]
 
-###### Art. 99[^272] Bewilligungspflicht
+###### Art. 99[^273] Bewilligungspflicht
 
-<sup>1</sup> Das Anbringen und Ändern von Strassenreklamen bedarf der Bewilligung der nach kantonalem Recht zuständigen Behörde. Für Strassenreklamen im Bereich der Nationalstrassen erster und zweiter Klasse ist das ASTRA für die Bewilligung zuständig, wenn es sich um Reklamen auf Grundeigentum des Bundes handelt.[^273]
+<sup>1</sup> Das Anbringen und Ändern von Strassenreklamen bedarf der Bewilligung der nach kantonalem Recht zuständigen Behörde. Für Strassenreklamen im Bereich der Nationalstrassen erster und zweiter Klasse ist das ASTRA für die Bewilligung zuständig, wenn es sich um Reklamen auf Grundeigentum des Bundes handelt.[^274]
 
 <sup>2</sup> Die Kantone können für Strassenreklamen innerorts Ausnahmen von der Bewilligungspflicht festlegen.
 
-###### Art. 100[^274] Ergänzendes Recht
+###### Art. 100[^275] Ergänzendes Recht
 
 Ergänzende Vorschriften über Strassenreklamen, namentlich zum Schutz des Landschafts- und Ortsbildes, bleiben vorbehalten.
 
@@ -1470,19 +1470,19 @@ Ergänzende Vorschriften über Strassenreklamen, namentlich zum Schutz des Lands
 
 ###### Art. 101 Grundsätze
 
-<sup>1</sup> In dieser Verordnung nicht vorgesehene Signale und Markierungen sind unzulässig; vorbehalten bleiben die Bestimmungen nach den Artikeln 54 Absatz 9 und 115.[^275]
+<sup>1</sup> In dieser Verordnung nicht vorgesehene Signale und Markierungen sind unzulässig; vorbehalten bleiben die Bestimmungen nach den Artikeln 54 Absatz 9 und 115.[^276]
 
-<sup>2</sup> Signale und Markierungen dürfen erst angebracht oder entfernt werden, wenn dies die Behörde oder das ASTRA angeordnet hat; das Verfahren nach Artikel 107 ist zu beachten.[^276]
+<sup>2</sup> Signale und Markierungen dürfen erst angebracht oder entfernt werden, wenn dies die Behörde oder das ASTRA angeordnet hat; das Verfahren nach Artikel 107 ist zu beachten.[^277]
 
 <sup>3</sup> Signale und Markierungen dürfen nicht unnötigerweise angeordnet und angebracht werden, jedoch nicht fehlen, wo sie unerlässlich sind. Sie sind, besonders auf demselben Strassenzug, einheitlich anzubringen.
 
-<sup>3bis</sup> …[^277]
+<sup>3bis</sup> …[^278]
 
 <sup>4</sup> Signale gelten für die ganze Fahrbahn, sofern sich nicht aus ihrer Anordnung über der Fahrbahn oder aus einzelnen Bestimmungen (z. B. Art. 59) zweifelsfrei ergibt, dass sie nur für einzelne Fahrstreifen oder besondere Verkehrsflächen gelten.
 
 <sup>5</sup> Signale dürfen nicht dicht beieinanderstehen.
 
-<sup>6</sup> Am gleichen Pfosten dürfen zwei, in zwingenden Ausnahmefällen drei Signale angebracht werden; dies gilt nicht für Wegweiser. In der Regel stehen von oben nach unten: Gefahrensignale, Vorschrifts- oder Vortrittssignale, Hinweissignale.[^278]
+<sup>6</sup> Am gleichen Pfosten dürfen zwei, in zwingenden Ausnahmefällen drei Signale angebracht werden; dies gilt nicht für Wegweiser. In der Regel stehen von oben nach unten: Gefahrensignale, Vorschrifts- oder Vortrittssignale, Hinweissignale.[^279]
 
 <sup>7</sup>
 
@@ -1491,59 +1491,59 @@ Signale können auf einer rechteckigen weissen Tafel dargestellt werden:
 - a. wenn sie über der Fahrbahn oder über einzelnen Fahrstreifen angebracht sind;
 - b. innerorts, wenn zusätzliche Angaben erforderlich sind;
 - c. ausserorts auf unbedeutenden Nebenstrassen (Art. 22 Abs. 4), wenn zusätzliche Angaben erforderlich sind;
-- d.[^279] auf Wechselsignalanlagen.
+- d.[^280] auf Wechselsignalanlagen.
 
 Die zusätzlichen Angaben (z. B. Schrift, Pfeile, Symbole) sind schwarz und stehen auf der rechteckigen weissen Tafel unter dem dargestellten Signal.
 
-<sup>7bis</sup> Signale in lichttechnischer Ausführung können auf rechteckigen schwarzen Tafeln dargestellt werden.[^280]
+<sup>7bis</sup> Signale in lichttechnischer Ausführung können auf rechteckigen schwarzen Tafeln dargestellt werden.[^281]
 
-<sup>8</sup> Gelb-schwarze Signale, ausgenommen die Signale «Hauptstrasse» (3.03) und «Ende Hauptstrasse» (3.04), richten sich ausschliesslich an die Führer von Militärfahrzeugen.[^281] Die Signale haben einen gelben Grund; der Rand, die Schrift und die Symbole sind schwarz. Die Bestimmungen zum Schutze der Signale (Art. 98 SVG) sind anwendbar.
+<sup>8</sup> Gelb-schwarze Signale, ausgenommen die Signale «Hauptstrasse» (3.03) und «Ende Hauptstrasse» (3.04), richten sich ausschliesslich an die Führer von Militärfahrzeugen.[^282] Die Signale haben einen gelben Grund; der Rand, die Schrift und die Symbole sind schwarz. Die Bestimmungen zum Schutze der Signale (Art. 98 SVG) sind anwendbar.
 
-<sup>9</sup> Weiss-orange Wegweiser zeigen den Weg zu Ausbildungszentren, Sanitätshilfsstellen und grösseren öffentlichen Schutzräumen des Zivilschutzes, die ohne besondere Wegweisung schwer auffindbar sind. Die Wegweiser haben einen weissen Grund; der Rand ist orange, die Schrift schwarz; in der Wurzel der Wegweiser kann das internationale Schutzzeichen des Zivilschutzes angebracht werden. Die Bestimmungen zum Schutze der Signale (Art. 98 SVG) sind anwendbar.[^282]
+<sup>9</sup> Weiss-orange Wegweiser zeigen den Weg zu Ausbildungszentren, Sanitätshilfsstellen und grösseren öffentlichen Schutzräumen des Zivilschutzes, die ohne besondere Wegweisung schwer auffindbar sind. Die Wegweiser haben einen weissen Grund; der Rand ist orange, die Schrift schwarz; in der Wurzel der Wegweiser kann das internationale Schutzzeichen des Zivilschutzes angebracht werden. Die Bestimmungen zum Schutze der Signale (Art. 98 SVG) sind anwendbar.[^283]
 
 ###### Art. 102 Ausgestaltung der Signale
 
 <sup>1</sup> Die Grösse der Signale richtet sich nach Anhang 1.
 
-<sup>2</sup> Auf Autobahnen steht das Grossformat, auf Autostrassen und ähnlich ausgebauten Strassen das Gross- oder Zwischenformat, auf Haupt- und Nebenstrassen das Normalformat. Auf Feldwegen, Ausfahrten und dergleichen sowie innerorts kann das Kleinformat verwendet werden**.** Auf Verkehrsflächen, die den Fussgängern oder Radfahrern vorbehalten sind, können in besonderen Fällen die Gefahrensignale sowie die dreieckigen Vortrittssignale in einem um einen Drittel reduzierten Kleinformat verwendet werden.[^283]
+<sup>2</sup> Auf Autobahnen steht das Grossformat, auf Autostrassen und ähnlich ausgebauten Strassen das Gross- oder Zwischenformat, auf Haupt- und Nebenstrassen das Normalformat. Auf Feldwegen, Ausfahrten und dergleichen sowie innerorts kann das Kleinformat verwendet werden**.** Auf Verkehrsflächen, die den Fussgängern oder Radfahrern vorbehalten sind, können in besonderen Fällen die Gefahrensignale sowie die dreieckigen Vortrittssignale in einem um einen Drittel reduzierten Kleinformat verwendet werden.[^284]
 
 <sup>3</sup> Wo der Platz für die vorgesehenen Signalgrössen nicht ausreicht (z. B. in Tunneln), können Signale in reduzierter Grösse aufgestellt werden.
 
-<sup>4</sup> Die Signale müssen retro-reflektieren oder nachts beleuchtet sein, ausgenommen die Wegweiser nach Artikel 54*a*.[^284]
+<sup>4</sup> Die Signale müssen retro-reflektieren oder nachts beleuchtet sein, ausgenommen die Wegweiser nach Artikel 54*a*.[^285]
 
-<sup>5</sup> Für Aufschriften auf Signalen wird die Schriftart «ASTRA Frutiger» verwendet. Davon ausgenommen sind Zahlen sowie Betriebswegweiser, die touristische Signalisation und Hotelwegweiser.[^285]
+<sup>5</sup> Für Aufschriften auf Signalen wird die Schriftart «ASTRA Frutiger» verwendet. Davon ausgenommen sind Zahlen sowie Betriebswegweiser, die touristische Signalisation und Hotelwegweiser.[^286]
 
 ###### Art. 103 Standort der Signale
 
-<sup>1</sup> Signale stehen am rechten Strassenrand. Sie können am linken Strassenrand wiederholt, über die Fahrbahn gehängt, auf Inseln gestellt oder in zwingenden Ausnahmefällen ausschliesslich links angebracht werden. Die Ende-Signale auf Nebenstrassen können ausschliesslich links auf der Rückseite des Gegensignals angebracht werden.[^286]
+<sup>1</sup> Signale stehen am rechten Strassenrand. Sie können am linken Strassenrand wiederholt, über die Fahrbahn gehängt, auf Inseln gestellt oder in zwingenden Ausnahmefällen ausschliesslich links angebracht werden. Die Ende-Signale auf Nebenstrassen können ausschliesslich links auf der Rückseite des Gegensignals angebracht werden.[^287]
 
 <sup>2</sup> Signale werden so aufgestellt, dass sie rechtzeitig erkannt und nicht durch Hindernisse verdeckt werden. Unbeleuchtete Signale (Art. 102 Abs. 4) müssen vom Licht der Fahrzeuge getroffen werden.
 
 <sup>3</sup> Die Unterkante der Signale muss zwischen 0,60 und 2,50 m, auf Autobahnen und Autostrassen wenigstens 1,50 m, bei Signalen über der Fahrbahn mindestens 4,50 m über der Ebene des Strassenscheitels liegen. Für kurzfristige Signalisationen und in Notfällen darf die Unterkante der Signale tiefer liegen.
 
-<sup>4</sup> Signale dürfen nicht in das Lichtraumprofil der Fahrbahn hineinragen. Der Abstand zwischen dem Fahrbahnrand und der nächsten Signalkante beträgt innerorts 0.30–2.00 m, ausserorts 0.50–2.00 m, in besonderen Fällen maximal 3.50 m; auf Autobahnen und Autostrassen soll die plangemässe Seitenfreiheit nicht unterschritten werden.[^287]
+<sup>4</sup> Signale dürfen nicht in das Lichtraumprofil der Fahrbahn hineinragen. Der Abstand zwischen dem Fahrbahnrand und der nächsten Signalkante beträgt innerorts 0.30–2.00 m, ausserorts 0.50–2.00 m, in besonderen Fällen maximal 3.50 m; auf Autobahnen und Autostrassen soll die plangemässe Seitenfreiheit nicht unterschritten werden.[^288]
 
-<sup>5</sup> Zur Warnung vor besonderen Gefahren darf das Signal «Andere Gefahren» (1.30) auch auf Wechselanzeigetafeln von fahrenden oder auf der Fahrbahn stehenden Unterhaltsfahrzeugen oder Begleitfahrzeugen von Ausnahmefahrzeugen und Ausnahmetransporten angezeigt werden.[^288]
+<sup>5</sup> Zur Warnung vor besonderen Gefahren darf das Signal «Andere Gefahren» (1.30) auch auf Wechselanzeigetafeln von fahrenden oder auf der Fahrbahn stehenden Unterhaltsfahrzeugen oder Begleitfahrzeugen von Ausnahmefahrzeugen und Ausnahmetransporten angezeigt werden.[^289]
 
 ###### Art. 104 Zuständigkeit
 
-<sup>1</sup> Für das Anbringen und Entfernen von Signalen und Markierungen ist die Behörde zuständig. Vorbehalten bleibt die Pflicht der Strassenbenützer, Hindernisse auf der Fahrbahn zu kennzeichnen (Art. 4 Abs. 1 SVG; Art. 23 und 54 VRV[^289]), die Befugnis der Polizei, die erforderlichen Signale aufzustellen, soweit sie von sich aus Massnahmen anordnen kann (Art. 107 Abs. 4; Art. 3 Abs. 6 SVG), sowie die Befugnis des Personals von Begleitfahrzeugen, auf Wechselanzeigetafeln das Signal «Andere Gefahren» (1.30; Art. 103 Abs. 5) anzuzeigen.[^290]
+<sup>1</sup> Für das Anbringen und Entfernen von Signalen und Markierungen ist die Behörde zuständig. Vorbehalten bleibt die Pflicht der Strassenbenützer, Hindernisse auf der Fahrbahn zu kennzeichnen (Art. 4 Abs. 1 SVG; Art. 23 und 54 VRV[^290]), die Befugnis der Polizei, die erforderlichen Signale aufzustellen, soweit sie von sich aus Massnahmen anordnen kann (Art. 107 Abs. 4; Art. 3 Abs. 6 SVG), sowie die Befugnis des Personals von Begleitfahrzeugen, auf Wechselanzeigetafeln das Signal «Andere Gefahren» (1.30; Art. 103 Abs. 5) anzuzeigen.[^291]
 
 <sup>2</sup> Die Kantone können die Signalisation den Gemeinden übertragen, müssen jedoch die Aufsicht führen.
 
-<sup>3</sup> Für das Anbringen und Entfernen von Signalen und Markierungen auf Nationalstrassen, einschliesslich Anschlüssen samt Verbindungsstrecken, Nebenanlagen und Rastplätzen nach Artikel 2 Buchstaben c–e NSV, ist das ASTRA zuständig. Signale und Markierungen im Zusammenhang mit der Fertigstellung des beschlossenen Nationalstrassennetzes, die nicht länger als ein Jahr gelten, können von der Behörde nach den vom UVEK erlassenen Richtlinien aufgestellt werden. Für den Erlass von Verkehrsanordnungen gilt Artikel 110 Absatz 2.[^291]
+<sup>3</sup> Für das Anbringen und Entfernen von Signalen und Markierungen auf Nationalstrassen, einschliesslich Anschlüssen samt Verbindungsstrecken, Nebenanlagen und Rastplätzen nach Artikel 2 Buchstaben c–e NSV, ist das ASTRA zuständig. Signale und Markierungen im Zusammenhang mit der Fertigstellung des beschlossenen Nationalstrassennetzes, die nicht länger als ein Jahr gelten, können von der Behörde nach den vom UVEK erlassenen Richtlinien aufgestellt werden. Für den Erlass von Verkehrsanordnungen gilt Artikel 110 Absatz 2.[^292]
 
-<sup>4</sup> Dem Bund obliegt die Signalisation auf weiteren Strassen und Grundstücken in seinem Eigentum, die Kennzeichnung der Zollhaltestellen (Art. 31 Abs. 1) sowie die Signalisation im Zusammenhang mit militärischen Verkehrsanordnungen.[^292]
+<sup>4</sup> Dem Bund obliegt die Signalisation auf weiteren Strassen und Grundstücken in seinem Eigentum, die Kennzeichnung der Zollhaltestellen (Art. 31 Abs. 1) sowie die Signalisation im Zusammenhang mit militärischen Verkehrsanordnungen.[^293]
 
 <sup>5</sup>
 
 Ferner dürfen nach den Weisungen der Behörde aufstellen:
 
-- a.[^293] Eigentümer privater Parkplätze das Signal «Parkieren gestattet» (4.17), das den Namen des Betriebes enthalten darf;
+- a.[^294] Eigentümer privater Parkplätze das Signal «Parkieren gestattet» (4.17), das den Namen des Betriebes enthalten darf;
 - b. Eigentümer privater Strassen, Wege oder Plätze die Signale, die zum Schutze ihres Grundeigentums erwirkte Verbote oder Beschränkungen anzeigen (Art. 113 Abs. 3);
 - c. Bauunternehmer die bei Baustellen erforderlichen Signale (Art. 80 und 81).
 
-<sup>6</sup> Die Behörde hört die Eisenbahnaufsichtsbehörde und die Bahnverwaltung an, bevor sie Markierungen im Bereich von Bahnübergängen sowie Signale zur Warnung vor Bahnübergängen und Schienenfahrzeugen auf Strassen anbringen oder entfernen lässt.[^294]
+<sup>6</sup> Die Behörde hört die Eisenbahnaufsichtsbehörde und die Bahnverwaltung an, bevor sie Markierungen im Bereich von Bahnübergängen sowie Signale zur Warnung vor Bahnübergängen und Schienenfahrzeugen auf Strassen anbringen oder entfernen lässt.[^295]
 
 ###### Art. 105 Aufsicht
 
@@ -1551,18 +1551,18 @@ Ferner dürfen nach den Weisungen der Behörde aufstellen:
 
 <sup>2</sup> Die Behörde lässt unnötige Signale entfernen, beschädigte ersetzen und sorgt für rechtzeitiges Erneuern der Markierungen. Signale, die ohne Bewilligung angebracht wurden, werden auf Kosten des Pflichtigen entfernt.
 
-<sup>3</sup> Das ASTRA übt die Aufsicht über die Strassensignalisation auf Nationalstrassen und die Strassenreklamen im Bereich der Nationalstrassen aus.[^295]
+<sup>3</sup> Das ASTRA übt die Aufsicht über die Strassensignalisation auf Nationalstrassen und die Strassenreklamen im Bereich der Nationalstrassen aus.[^296]
 
-###### Art. 106[^296] Einsprache[^297]
+###### Art. 106[^297] Einsprache[^298]
 
 <sup>1</sup>
 
 Die Einsprache ist zulässig:
 
 - a. gegen Signalisationen und Markierungen, die den Vorschriften nicht entsprechen, namentlich wenn nicht vorgesehene Signale oder Markierungen verwendet werden, wenn Signale oder Markierungen unnötigerweise angebracht werden oder fehlen, wo sie notwendig sind;
-- b.[^298] gegen Signale, die nach Artikel 107 Absätze 1, 3 und 4 weder verfügt noch veröffentlicht werden müssen, sowie gegen Markierungen, soweit die Verletzung der rechtlichen Voraussetzungen für ihre Anbringung gerügt wird. Die Einsprache ist ausgeschlossen gegen Signale und Markierungen, deren Anbringung vom Bund angeordnet oder bewilligt wird (Art. 104 Abs. 3 und 4; Art. 13 Abs. 2 SDR[^299] in Verbindung mit Art. 19 Abs. 1 Bst. g und h).
+- b.[^299] gegen Signale, die nach Artikel 107 Absätze 1, 3 und 4 weder verfügt noch veröffentlicht werden müssen, sowie gegen Markierungen, soweit die Verletzung der rechtlichen Voraussetzungen für ihre Anbringung gerügt wird. Die Einsprache ist ausgeschlossen gegen Signale und Markierungen, deren Anbringung vom Bund angeordnet oder bewilligt wird (Art. 104 Abs. 3 und 4; Art. 13 Abs. 2 SDR[^300] in Verbindung mit Art. 19 Abs. 1 Bst. g und h).
 
-<sup>2</sup> …[^300]
+<sup>2</sup> …[^301]
 
 # 15. Kapitel: Verkehrsanordnungen und Verkehrsbeschränkungen
 
@@ -1573,13 +1573,13 @@ Die Einsprache ist zulässig:
 Die folgenden örtlichen Verkehrsanordnungen (Art. 3 Abs. 3 und 4 SVG) sind von der Behörde oder dem ASTRA zu verfügen und mit Rechtsmittelbelehrung zu veröffentlichen:
 
 - a. Anordnungen, die durch Vorschrifts- oder Vortrittssignale oder durch andere Signale mit Vorschriftscharakter angezeigt werden;
-- b. Parkfelder, die ausschliesslich durch Markierungen gekennzeichnet werden.[^301]
+- b. Parkfelder, die ausschliesslich durch Markierungen gekennzeichnet werden.[^302]
 
-<sup>1bis</sup> Die Signale und Markierungen nach Absatz 1 dürfen erst angebracht werden, wenn die Verfügung vollstreckbar ist.[^302]
+<sup>1bis</sup> Die Signale und Markierungen nach Absatz 1 dürfen erst angebracht werden, wenn die Verfügung vollstreckbar ist.[^303]
 
-<sup>2</sup> Die Behörde oder das ASTRA kann Signale für örtliche Verkehrsanordnungen nach Absatz 1 vor der Veröffentlichung der Verfügung während höchstens 60 Tagen anbringen, wenn die Verkehrssicherheit dies erfordert.[^303]
+<sup>2</sup> Die Behörde oder das ASTRA kann Signale für örtliche Verkehrsanordnungen nach Absatz 1 vor der Veröffentlichung der Verfügung während höchstens 60 Tagen anbringen, wenn die Verkehrssicherheit dies erfordert.[^304]
 
-<sup>2bis</sup> Versuche mit Verkehrsmassnahmen dürfen höchstens für ein Jahr angeordnet werden.[^304]
+<sup>2bis</sup> Versuche mit Verkehrsmassnahmen dürfen höchstens für ein Jahr angeordnet werden.[^305]
 
 <sup>3</sup>
 
@@ -1592,7 +1592,7 @@ Nicht verfügt und veröffentlicht werden müssen:
   - 2. in Absatz 1 nicht genannte Signale,
   - 3. «Verbot für Fahrzeuge mit gefährlicher Ladung» (2.10.1),
   - 4. «Verbot für Fahrzeuge mit wassergefährdender Ladung» (2.11),
-  - 5. «Höchstbreite» (2.18) auf Hauptstrassen nach Anhang 2 Buchstabe C der Durchgangsstrassenverordnung vom 18. Dezember 1991[^305],
+  - 5. «Höchstbreite» (2.18) auf Hauptstrassen nach Anhang 2 Buchstabe C der Durchgangsstrassenverordnung vom 18. Dezember 1991[^306],
   - 6. «Höchsthöhe» (2.19),
   - 7. «Höchstgeschwindigkeit» (2.30), das die allgemeine Höchstgeschwindigkeit auf Autostrassen anzeigt,
   - 8. «Höchstgeschwindigkeit 50 generell» (2.30.1),
@@ -1601,54 +1601,54 @@ Nicht verfügt und veröffentlicht werden müssen:
   - 11. «Hauptstrasse» (3.03),
   - 12. «Autobahn» (4.01),
   - 13. «Autostrasse» (4.03);
-- c. Anordnungen im Zusammenhang mit Baustellen von einer Dauer bis 6 Monaten.[^306]
+- c. Anordnungen im Zusammenhang mit Baustellen von einer Dauer bis 6 Monaten.[^307]
 
-<sup>4</sup> Vorübergehende Anordnungen der Polizei (Art. 3 Abs. 6 SVG), die länger als acht Tage gelten sollen, müssen im ordentlichen Verfahren von der Behörde oder vom ASTRA verfügt und veröffentlicht werden.[^307]
+<sup>4</sup> Vorübergehende Anordnungen der Polizei (Art. 3 Abs. 6 SVG), die länger als acht Tage gelten sollen, müssen im ordentlichen Verfahren von der Behörde oder vom ASTRA verfügt und veröffentlicht werden.[^308]
 
 <sup>5</sup> Sind auf bestimmten Strassenstrecken örtliche Verkehrsanordnungen nötig, wird die Massnahme gewählt, die den Zweck mit den geringsten Einschränkungen erreicht. Ändern sich die Voraussetzungen, muss die Behörde die örtliche Verkehrsanordnung überprüfen und gegebenenfalls aufheben.
 
 <sup>6</sup> Die Behörde sowie die kantonale Verkehrspolizei werden bei der Planung angehört, wenn Neubau oder Ausbau von Strassen den Erlass von Verkehrsanordnungen, die Errichtung von Verkehrsinseln und dergleichen erfordern.
 
-<sup>7</sup> Ist die Errichtung einer Haltestelle für Fahrzeuge im öffentlichen Linienverkehr geplant, so ist die kantonale Verkehrspolizei vor der Plangenehmigung anzuhören.[^308]
+<sup>7</sup> Ist die Errichtung einer Haltestelle für Fahrzeuge im öffentlichen Linienverkehr geplant, so ist die kantonale Verkehrspolizei vor der Plangenehmigung anzuhören.[^309]
 
 ###### Art. 108 Abweichungen von den allgemeinen Höchstgeschwindigkeiten
 
-<sup>1</sup> Zur Vermeidung oder Verminderung besonderer Gefahren im Strassenverkehr, zur Reduktion einer übermässigen Umweltbelastung oder zur Verbesserung des Verkehrsablaufs kann die Behörde oder das ASTRA für bestimmte Strassenstrecken Abweichungen von den allgemeinen Höchstgeschwindigkeiten (Art. 4*a* VRV[^309]) anordnen.[^310]
+<sup>1</sup> Zur Vermeidung oder Verminderung besonderer Gefahren im Strassenverkehr, zur Reduktion einer übermässigen Umweltbelastung oder zur Verbesserung des Verkehrsablaufs kann die Behörde oder das ASTRA für bestimmte Strassenstrecken Abweichungen von den allgemeinen Höchstgeschwindigkeiten (Art. 4*a* VRV[^310]) anordnen.[^311]
 
 <sup>2</sup>
 
 Die allgemeinen Höchstgeschwindigkeiten können herabgesetzt werden, wenn:
 
 - a. eine Gefahr nur schwer oder nicht rechtzeitig erkennbar und anders nicht zu beheben ist;
-- b.[^311] bestimmte Strassenbenützer eines besonderen, nicht anders zu erreichenden Schutzes bedürfen;
+- b.[^312] bestimmte Strassenbenützer eines besonderen, nicht anders zu erreichenden Schutzes bedürfen;
 - c. auf Strecken mit grosser Verkehrsbelastung der Verkehrsablauf verbessert werden kann;
-- d.[^312] dadurch eine im Sinne der Umweltschutzgesetzgebung übermässige Umweltbelastung (Lärm, Schadstoffe) vermindert werden kann. Dabei ist der Grundsatz der Verhältnismässigkeit zu wahren.[^313]
+- d.[^313] dadurch eine im Sinne der Umweltschutzgesetzgebung übermässige Umweltbelastung (Lärm, Schadstoffe) vermindert werden kann. Dabei ist der Grundsatz der Verhältnismässigkeit zu wahren.[^314]
 
-<sup>3</sup> Die allgemeine Höchstgeschwindigkeit kann auf gut ausgebauten Strassen mit Vortrittsrecht innerorts hinaufgesetzt werden, wenn dadurch der Verkehrsablauf ohne Nachteile für Sicherheit und Umwelt verbessert werden kann.[^314]
+<sup>3</sup> Die allgemeine Höchstgeschwindigkeit kann auf gut ausgebauten Strassen mit Vortrittsrecht innerorts hinaufgesetzt werden, wenn dadurch der Verkehrsablauf ohne Nachteile für Sicherheit und Umwelt verbessert werden kann.[^315]
 
-<sup>4</sup> Vor der Festlegung von abweichenden Höchstgeschwindigkeiten wird durch ein Gutachten (Art. 32 Abs. 3 SVG) abgeklärt, ob die Massnahme nötig (Abs. 2), zweck- und verhältnismässig ist oder ob andere Massnahmen vorzuziehen sind. Dabei ist insbesondere zu prüfen, ob die Massnahme auf die Hauptverkehrszeiten beschränkt werden kann.[^315]
+<sup>4</sup> Vor der Festlegung von abweichenden Höchstgeschwindigkeiten wird durch ein Gutachten (Art. 32 Abs. 3 SVG) abgeklärt, ob die Massnahme nötig (Abs. 2), zweck- und verhältnismässig ist oder ob andere Massnahmen vorzuziehen sind. Dabei ist insbesondere zu prüfen, ob die Massnahme auf die Hauptverkehrszeiten beschränkt werden kann.[^316]
 
-<sup>4bis</sup> In Abweichung der Absätze 1, 2 und 4 richtet sich die Anordnung von Tempo-30-Zonen und Begegnungszonen nur nach Artikel 3 Absatz 4 SVG.[^316]
+<sup>4bis</sup> In Abweichung der Absätze 1, 2 und 4 richtet sich die Anordnung von Tempo-30-Zonen und Begegnungszonen nur nach Artikel 3 Absatz 4 SVG.[^317]
 
 <sup>5</sup>
 
 Es sind folgende abweichende Höchstgeschwindigkeiten zulässig:
 
-- a.[^317] auf Autobahnen: tiefere Höchstgeschwindigkeiten als 120 km/h bis 60 km /h in Abstufungen von je 10 km/h; weitere Reduktionen in Abstufungen von je 10 km/h im Bereich von Anschlüssen und Verzweigungen gemäss Ausbaugrad;
-- b.[^318] auf Autostrassen: tiefere Höchstgeschwindigkeiten als 100 km/h bis 60 km/h in Abstufungen von je 10 km/h; weitere Reduktionen in Abstufungen von je 10 km/h im Bereich von Anschlüssen und Verzweigungen gemäss Ausbaugrad;
-- c.[^319] auf Strassen ausserorts, ausgenommen Autostrassen und Autobahnen: tiefere Höchstgeschwindigkeiten als 80 km/h in Abstufungen von je 10 km/h;
-- d.[^320] auf Strassen innerorts: 80/70/60 km/h, tiefere Höchstgeschwindigkeiten als 50 km/h in Abstufungen von je 10 km/h;
-- e.[^321] innerorts mit Zonensignalisation 30 km/h nach Artikel 22*a* bzw. 20 km/h nach Artikel 22*b*.
+- a.[^318] auf Autobahnen: tiefere Höchstgeschwindigkeiten als 120 km/h bis 60 km /h in Abstufungen von je 10 km/h; weitere Reduktionen in Abstufungen von je 10 km/h im Bereich von Anschlüssen und Verzweigungen gemäss Ausbaugrad;
+- b.[^319] auf Autostrassen: tiefere Höchstgeschwindigkeiten als 100 km/h bis 60 km/h in Abstufungen von je 10 km/h; weitere Reduktionen in Abstufungen von je 10 km/h im Bereich von Anschlüssen und Verzweigungen gemäss Ausbaugrad;
+- c.[^320] auf Strassen ausserorts, ausgenommen Autostrassen und Autobahnen: tiefere Höchstgeschwindigkeiten als 80 km/h in Abstufungen von je 10 km/h;
+- d.[^321] auf Strassen innerorts: 80/70/60 km/h, tiefere Höchstgeschwindigkeiten als 50 km/h in Abstufungen von je 10 km/h;
+- e.[^322] innerorts mit Zonensignalisation 30 km/h nach Artikel 22*a* bzw. 20 km/h nach Artikel 22*b*.
 
-<sup>6</sup> Das UVEK regelt die Einzelheiten für die Festlegung abweichender Höchstgeschwindigkeiten. Es legt für Tempo-30-Zonen und Begegnungszonen bezüglich Ausgestaltung, Signalisation und Markierung die Anforderungen fest.[^322]
+<sup>6</sup> Das UVEK regelt die Einzelheiten für die Festlegung abweichender Höchstgeschwindigkeiten. Es legt für Tempo-30-Zonen und Begegnungszonen bezüglich Ausgestaltung, Signalisation und Markierung die Anforderungen fest.[^323]
 
 ###### Art. 109 Bestimmung der Hauptstrassen; Regelung des Vortritts
 
 <sup>1</sup> Die Hauptstrassen (Art. 57 Abs. 2 SVG) und deren Nummern werden in einer besonderen Verordnung bezeichnet. «Nummerntafeln für Hauptstrassen» (4.57) werden nur auf den wichtigsten Hauptstrassenzügen nach Artikel 56 angebracht.
 
-<sup>2</sup> Die Behörde bezeichnet die Führung der Hauptstrasse durch die Ortschaften, die am Hauptstrassennetz nach der in Absatz 1 genannten Verordnung liegen; sie kann mit Zustimmung des ASTRA in grösseren Ortschaften zusätzliche Hauptstrassen bestimmen oder aufheben.[^323]
+<sup>2</sup> Die Behörde bezeichnet die Führung der Hauptstrasse durch die Ortschaften, die am Hauptstrassennetz nach der in Absatz 1 genannten Verordnung liegen; sie kann mit Zustimmung des ASTRA in grösseren Ortschaften zusätzliche Hauptstrassen bestimmen oder aufheben.[^324]
 
-<sup>3</sup> Treffen zwei oder mehr Hauptstrassen zusammen, so hebt die Behörde mit den Signalen «Stop» (3.01) oder «Kein Vortritt» (3.02) den Vortritt der einen Strasse zugunsten der andern auf, ordnet einen Kreisverkehrsplatz oder in besonderen Fällen mit dem Signal «Ende der Hauptstrasse» (3.04) den gesetzlichen Rechtsvortritt an.[^324]
+<sup>3</sup> Treffen zwei oder mehr Hauptstrassen zusammen, so hebt die Behörde mit den Signalen «Stop» (3.01) oder «Kein Vortritt» (3.02) den Vortritt der einen Strasse zugunsten der andern auf, ordnet einen Kreisverkehrsplatz oder in besonderen Fällen mit dem Signal «Ende der Hauptstrasse» (3.04) den gesetzlichen Rechtsvortritt an.[^325]
 
 <sup>4</sup> Treffen Nebenstrassen zusammen, kann die Behörde mit den Signalen «Stop» oder «Kein Vortritt» eine vom gesetzlichen Rechtsvortritt abweichende Regelung verfügen, sofern die Strassen- und Verkehrsverhältnisse dies erfordern, namentlich wo Nebenstrassen von unterschiedlichem Ausbau und unterschiedlicher Bedeutung zusammentreffen. Für das Aufstellen des Signals «Verzweigung mit Strasse ohne Vortritt» (3.05) auf der vortrittsberechtigten Strasse gilt Artikel 39.
 
@@ -1658,21 +1658,21 @@ Es sind folgende abweichende Höchstgeschwindigkeiten zulässig:
 
 <sup>1</sup> Durchgangsstrassen (Art. 2 Abs. 1 Bst. a und Art. 3 Abs. 3 SVG) sind Autobahnen, Autostrassen und Hauptstrassen.
 
-<sup>2</sup> Das ASTRA erlässt örtliche Verkehrsanordnungen im Rahmen der Artikel 3 Absatz 4 und 32 Absatz 3 SVG auf Nationalstrassen, einschliesslich Anschlüssen samt Verbindungsstrecken, Nebenanlagen und Rastplätzen nach Artikel 2 Buchstaben c–e NSV (Art. 2 Abs. 3<sup>bis</sup> SVG). Die Kantone können solche Massnahmen auf Nationalstrassen 1. und 2. Klasse treffen, soweit diese im Zusammenhang mit der Fertigstellung des beschlossenen Nationalstrassennetzes stehen und nicht länger als ein Jahr dauern.[^325]
+<sup>2</sup> Das ASTRA erlässt örtliche Verkehrsanordnungen im Rahmen der Artikel 3 Absatz 4 und 32 Absatz 3 SVG auf Nationalstrassen, einschliesslich Anschlüssen samt Verbindungsstrecken, Nebenanlagen und Rastplätzen nach Artikel 2 Buchstaben c–e NSV (Art. 2 Abs. 3<sup>bis</sup> SVG). Die Kantone können solche Massnahmen auf Nationalstrassen 1. und 2. Klasse treffen, soweit diese im Zusammenhang mit der Fertigstellung des beschlossenen Nationalstrassennetzes stehen und nicht länger als ein Jahr dauern.[^326]
 
-<sup>3</sup> Der Bundesrat kann örtliche Verkehrsanordnungen auf Durchgangsstrassen überprüfen lassen und gegebenenfalls aufheben.[^326]
+<sup>3</sup> Der Bundesrat kann örtliche Verkehrsanordnungen auf Durchgangsstrassen überprüfen lassen und gegebenenfalls aufheben.[^327]
 
-<sup>4</sup> Die Kantone ermitteln die für Ausnahmefahrzeuge und Ausnahmetransporte (Art. 78–85 VRV[^327]) auf Durchgangsstrassen höchstzulässigen Masse und Gewichte der Fahrzeuge.
+<sup>4</sup> Die Kantone ermitteln die für Ausnahmefahrzeuge und Ausnahmetransporte (Art. 78–85 VRV[^328]) auf Durchgangsstrassen höchstzulässigen Masse und Gewichte der Fahrzeuge.
 
-<sup>5</sup> …[^328]
+<sup>5</sup> …[^329]
 
-###### Art. 111 Strassen im Eigentum des Bundes[^329]
+###### Art. 111 Strassen im Eigentum des Bundes[^330]
 
-<sup>1</sup> …[^330]
+<sup>1</sup> …[^331]
 
-<sup>2</sup> Verfügungen, durch die der öffentliche Verkehr auf Strassen und Grundstücken des Bundes, ausgenommen Nationalstrassen, beschränkt oder ausgeschlossen wird (Art. 2 Abs. 5 SVG), trifft das eidgenössische Departement, dem die mit der Verwaltung der Strasse und des Grundstückes betraute Amtsstelle oder Anstalt untersteht.[^331] Die Schweizerische Post und der ETH-Rat sind für ihre Grundstücke zuständig.[^332]
+<sup>2</sup> Verfügungen, durch die der öffentliche Verkehr auf Strassen und Grundstücken des Bundes, ausgenommen Nationalstrassen, beschränkt oder ausgeschlossen wird (Art. 2 Abs. 5 SVG), trifft das eidgenössische Departement, dem die mit der Verwaltung der Strasse und des Grundstückes betraute Amtsstelle oder Anstalt untersteht.[^332] Die Schweizerische Post und der ETH-Rat sind für ihre Grundstücke zuständig.[^333]
 
-<sup>3</sup> Die Verfügungen werden im Bundesblatt veröffentlicht, unter Hinweis auf die Beschwerdemöglichkeit nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^333]
+<sup>3</sup> Die Verfügungen werden im Bundesblatt veröffentlicht, unter Hinweis auf die Beschwerdemöglichkeit nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^334]
 
 ###### Art. 112 Bahngebiet
 
@@ -1680,29 +1680,29 @@ Verkehrsverbote aufgrund der Gesetzgebung über die Bahnpolizei können durch di
 
 ###### Art. 113 Verkehrsflächen in privatem Eigentum
 
-<sup>1</sup> Auf öffentlichen Verkehrsflächen privater Eigentümer kann die Behörde nach Anhören der Eigentümer Verkehrsanordnungen und Verkehrsbeschränkungen verfügen.[^334]
+<sup>1</sup> Auf öffentlichen Verkehrsflächen privater Eigentümer kann die Behörde nach Anhören der Eigentümer Verkehrsanordnungen und Verkehrsbeschränkungen verfügen.[^335]
 
 <sup>2</sup> Zur Sicherung des Verkehrs auf öffentlichen Strassen können auch auf Einmündungen von Strassen und Wegen, die nur privater Benützung dienen, die erforderlichen Anordnungen getroffen werden.
 
 <sup>3</sup> Hat der Eigentümer zum Schutze seines Grundeigentums auf seinen Strassen, Wegen oder Plätzen ein Verbot oder eine Beschränkung erwirkt, kann er das zutreffende Signal mit beigefügtem Zusatz «Privat», «Privatweg» usw. nach den Weisungen der Behörde aufstellen.
 
-<sup>4</sup> …[^335]
+<sup>4</sup> …[^336]
 
 # 16. Kapitel: Straf- und Schlussbestimmungen
 
-###### Art. 114[^336] Strafbestimmungen
+###### Art. 114[^337] Strafbestimmungen
 
 <sup>1</sup>
 
-Mit Busse[^337] wird bestraft, wer:
+Mit Busse[^338] wird bestraft, wer:
 
 - a. Strassenreklamen vorschriftswidrig anbringt;
-- b.[^338] ohne die erforderliche Bewilligung den Verkehr regelt (Art. 67 Abs. 3);
+- b.[^339] ohne die erforderliche Bewilligung den Verkehr regelt (Art. 67 Abs. 3);
 - c. unzulässige Parkscheiben herstellt, abgibt oder verwendet.
 
 <sup>2</sup> Der Bauunternehmer oder der für die Baustellensignalisation Verantwortliche, der die Bestimmungen dieser Verordnung über die Kennzeichnung von Baustellen verletzt, wird mit Busse bestraft.
 
-###### Art. 115[^339] Anwendung der Verordnung, Ausnahmen
+###### Art. 115[^340] Anwendung der Verordnung, Ausnahmen
 
 <sup>1</sup> Das UVEK kann Weisungen für die Ausführung, Ausgestaltung und Anbringung von Signalen, Markierungen, Leiteinrichtungen, Strassenreklamen und dergleichen erlassen sowie diese und technische Normen als rechtsverbindlich erklären.
 
@@ -1710,9 +1710,9 @@ Mit Busse[^337] wird bestraft, wer:
 
 <sup>3</sup> Das ASTRA kann Verbände des Strassenverkehrs oder andere Organisationen zur Signalisation von Flussnamen, Wanderwegen, Zeltplätzen, Telefonstationen und dergleichen ermächtigen. Die Signale dürfen nur nach den Weisungen der Behörde aufgestellt werden.
 
-###### Art. 115a[^340] Befristet anwendbare Normen
+###### Art. 115a[^341] Befristet anwendbare Normen
 
-Folgende Normen[^341] sind bis zum 31. Dezember 2024 anwendbar:
+Folgende Normen[^342] sind bis zum 31. Dezember 2024 anwendbar:
 
 - a. Anzeige der Fahrstreifen: Schweizer Norm (SN) 640 814b in der Fassung vom Mai 1998;
 - b. Signalisation der Autobahnen und Autostrassen, Wegweiser, Darstellung: SN 640 820a in der Fassung vom Juni 2004;
@@ -1726,9 +1726,9 @@ Folgende Normen[^341] sind bis zum 31. Dezember 2024 anwendbar:
 
 ###### Art. 116 Aufhebung und Änderung bisherigen Rechts
 
-### Die Verordnung vom 31. Mai 1963[^342] über die Strassensignalisation wird aufgehoben.
+### Die Verordnung vom 31. Mai 1963[^343] über die Strassensignalisation wird aufgehoben.
 
-### und 3. …[^343]
+### und 3. …[^344]
 
 ###### Art. 117 Übergangsbestimmungen
 
@@ -1740,19 +1740,19 @@ Folgende Normen[^341] sind bis zum 31. Dezember 2024 anwendbar:
 
 <sup>4</sup> Parkscheiben des bisherigen Rechts, die dieser Verordnung nicht entsprechen, dürfen noch bis 1. Januar 1982 verwendet werden.
 
-###### Art. 117a[^344] Übergangsbestimmung zur Änderung vom 19. Juni 1995
+###### Art. 117a[^345] Übergangsbestimmung zur Änderung vom 19. Juni 1995
 
 Signale, die dieser Änderung nicht entsprechen, sind möglichst bald, spätestens aber bis zum 31. Dezember 1998, zu ersetzen.
 
-###### Art. 117b[^345] Übergangsbestimmung zur Änderung vom 3. Juli 2002
+###### Art. 117b[^346] Übergangsbestimmung zur Änderung vom 3. Juli 2002
 
 Das Beschwerdeverfahren gegen einen letztinstanzlichen kantonalen Entscheid über Massnahmen der örtlichen Verkehrsregelung richtet sich nach dem bisherigen Recht, wenn der angefochtene Entscheid vor dem 1. Januar 2003 ergangen ist.
 
-###### Art. 117c[^346] Übergangsbestimmung zur Änderung vom 7. November 2007
+###### Art. 117c[^347] Übergangsbestimmung zur Änderung vom 7. November 2007
 
 Auf Beschwerdeverfahren betreffend Massnahmen der örtlichen Verkehrsregelung auf Nationalstrassen 3. Klasse, die beim Inkrafttreten dieser Änderung hängig sind, findet das bisherige Recht Anwendung.
 
-###### Art. 117d[^347] Übergangsbestimmung zur Änderung vom 24. Juni 2015
+###### Art. 117d[^348] Übergangsbestimmung zur Änderung vom 24. Juni 2015
 
 Signale und Markierungen, die dieser Änderung nicht entsprechen, sind spätestens bis zum 31. Dezember 2020 zu entfernen oder zu ersetzen.
 
@@ -1760,33 +1760,33 @@ Signale und Markierungen, die dieser Änderung nicht entsprechen, sind späteste
 
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 25. Januar 1989[^348]
+# Schlussbestimmungen der Änderung vom 25. Januar 1989[^349]
 
 <sup>1</sup> Signale und Markierungen, die dieser Änderung nicht entsprechen, sind möglichst bald, unter Vorbehalt der Absätze 2–4, spätestens aber bis zum 31. Dezember 1993 zu ersetzen.
 
-<sup>2</sup> Die bisherige Wegweisung für Radfahrer ist spätestens bis zum 31. Dezember 1998 durch Wegweiser nach Artikel 54 Absatz 5[^349] zu ersetzen.
+<sup>2</sup> Die bisherige Wegweisung für Radfahrer ist spätestens bis zum 31. Dezember 1998 durch Wegweiser nach Artikel 54 Absatz 5[^350] zu ersetzen.
 
 <sup>3</sup> Die Markierungen für Zweiradfahrer, die dieser Änderung nicht entsprechen, sind spätestens bis zum 31. Dezember 1990 durch Markierungen nach Artikel 74 Absätze 5–7 zu ersetzen.
 
-<sup>4</sup> Die Parkverbotskreuze (6.24) sind spätestens bis zum 30. Juni 1989 zu entfernen (Art. 79 Abs. 5[^350]).
+<sup>4</sup> Die Parkverbotskreuze (6.24) sind spätestens bis zum 30. Juni 1989 zu entfernen (Art. 79 Abs. 5[^351]).
 
-# Schlussbestimmungen der Änderung vom 20. Dezember 1989[^351]
+# Schlussbestimmungen der Änderung vom 20. Dezember 1989[^352]
 
 Höchstgeschwindigkeitssignale von 120 km/h auf Autobahnen und von 80 km/h und mehr auf Strassen ausserorts (ausgenommen Autostrassen), die vom 1. Januar 1985 bis zum Inkrafttreten dieser Verordnung abgedeckt wurden, sind bis zum 1. Juni 1990 zu entfernen.
 
-# Schlussbestimmungen der Änderung vom 7. März 1994[^352]
+# Schlussbestimmungen der Änderung vom 7. März 1994[^353]
 
 <sup>1</sup> Signale und Markierungen, die dieser Änderung nicht entsprechen, sind möglichst bald, unter Vorbehalt von Absatz 2, spätestens aber bis zum 31. Dezember 1998 zu ersetzen.
 
 <sup>2</sup> Die «Nummerntafeln für Europastrassen» (4.56) sowie die «Nummerntafeln für Autobahnen und Autostrassen» (4.58) sind spätestens bis zum 31. Dezember 1996 anzubringen.
 
-# Schlussbestimmungen der Änderung vom 1. April 1998[^353]
+# Schlussbestimmungen der Änderung vom 1. April 1998[^354]
 
 <sup>1</sup> Signale und Markierungen, die dieser Änderung nicht entsprechen, sind bis zum 31. Dezember 2002 zu ersetzen.
 
 <sup>2</sup> Parkscheiben nach bisherigem Recht dürfen noch bis 31. Dezember 2002 in blauen und roten Zonen verwendet werden.
 
-# Schlussbestimmungen der Änderung vom 28. September 2001[^354]
+# Schlussbestimmungen der Änderung vom 28. September 2001[^355]
 
 <sup>1</sup> Die «Nummerntafel für Anschlüsse» (4.59) und die «Nummerntafel für Verzweigungen» (4.59.1) sind spätestens bis zum 31. Dezember 2003 anzubringen.
 
@@ -1794,7 +1794,7 @@ Höchstgeschwindigkeitssignale von 120 km/h auf Autobahnen und von 80 km/h und m
 
 <sup>3</sup> Bei den nach bisherigem Recht signalisierten Wohnstrassen sind spätestens bis zum 31. Dezember 2003 die Signale «Begegnungszone» (2.59.5) und «Ende der Begegnungszone» (2.59.6) aufzustellen.
 
-# Schlussbestimmung der Änderung vom 17. August 2005[^355]
+# Schlussbestimmung der Änderung vom 17. August 2005[^356]
 
 <sup>1</sup> Nach Artikel 72 Absatz 1<sup>bis</sup> unzulässige bauliche Elemente sind bis Ende 2010 zu entfernen.
 
@@ -1812,7 +1812,7 @@ Höchstgeschwindigkeitssignale von 120 km/h auf Autobahnen und von 80 km/h und m
 
 <sup>8</sup> Nach bisherigem Recht ausgestellte Bewilligungskarten für gehbehinderte Personen dürfen bis zum Ablauf ihrer Gültigkeit, höchstens aber bis Ende 2007 verwendet werden.
 
-<sup>9</sup> Die Frist zum Ersetzen der Signale nach Absatz 2 wird bis zum 31. Dezember 2015 verlängert.[^356]
+<sup>9</sup> Die Frist zum Ersetzen der Signale nach Absatz 2 wird bis zum 31. Dezember 2015 verlängert.[^357]
 
 Anhang 1
 
@@ -1839,8 +1839,8 @@ Die in diesem Anhang erwähnten Schweizer Normen (SN) können gegen Bezahlung be
 | 5. Lichtsignal-System für die zeitweilige Sperrung von Fahrstreifen (2.65) | Für Masse und Ausgestaltung gilt die SN 640 802 (Fassung vom November 1999). |  |  |  |
 | 6. Signale 2.30.1 und 2.53.1: Höhe der Schrift «GENERELL» im Rand 7 cm (Normalformat) | [tab] | [tab] | [tab] | [tab] |
 | 7. Zonensignale, insbesondere 2.59.1, 2.59.3 und 2.59.5 | [tab] | [tab] | [tab] | [tab] |
-| – Breite |  |  | 50 cm bzw. 70 cm[^357] |  |
-| – Höhe |  |  | 70 cm bzw. 50 cm[^358] |  |
+| – Breite |  |  | 50 cm bzw. 70 cm[^358] |  |
+| – Höhe |  |  | 70 cm bzw. 50 cm[^359] |  |
 | III. Vortrittssignale |  |  |  |  |
 | 1. Dreieckige Signale(3.02, 3.05–3.08) | [tab] | [tab] | [tab] | [tab] |
 | – Seitenlänge | 150 cm | 120 cm | 90 cm | 60 cm |
@@ -1889,7 +1889,7 @@ Die in diesem Anhang erwähnten Schweizer Normen (SN) können gegen Bezahlung be
 | – Länge des Armes oder Feldes | Je nach der Beschriftung, jedoch mindestens 1 m. Bei mehreren Wegweisern in Pfeilform, die am gleichen Ständer übereinander angebracht sind, sind alle Wegweiser gleich lang; der längste Ortschaftsname bestimmt die Länge der Wegweisergruppe. Dies gilt sinngemäss auch für Wegweiser in Tabellenform. |  |  |  |
 | – Höhe des einzeiligen Armes oder Feldes | min. 45 cm | min. 45 cm | 35 cm | 25 cm |
 | 3. Vorwegweiser(4.36-4.40, 4.53, 4.54) | Die längere Seite soll im Normalformat 160 cm, im Kleinformat 120 cm nicht übersteigen; die kürzere Seite misst in der Regel ¾ der längeren. Die Schrifthöhe soll beim Normalformat 21 cm, beim Kleinformat 14 cm betragen. |  |  |  |
-| 4. Einspurtafeln über Fahrstreifen(4.41, 4.42) | – | – | Die Grösse richtet sich nach der Schrift; die Schrifthöhe beträgt 17,5 cm, 21 cm oder 28 cm.[^359] |  |
+| 4. Einspurtafeln über Fahrstreifen(4.41, 4.42) | – | – | Die Grösse richtet sich nach der Schrift; die Schrifthöhe beträgt 17,5 cm, 21 cm oder 28 cm.[^360] |  |
 | 5. Besondere Fälle |  |  |  |  |
 | a. Betriebswegweiser (4.49) | – | – | Die Höhe beträgt auf Hauptstrassen 25 cm, auf Nebenstrassen und innerorts 20 cm. Die Länge richtet sich nach der Schrift. |  |
 | b. Wegweiser für Fahrräder, Mountainbikes <br>und fahrzeugähnliche Geräte(4.50.1, <br>4.50.3–4.50.6, 4.51.1–4.51.4) | Für Masse und Ausgestaltung gelten die Weisungen des UVEK. |  |  |  |
@@ -1902,7 +1902,7 @@ Die in diesem Anhang erwähnten Schweizer Normen (SN) können gegen Bezahlung be
 | – Länge | – | – | 120 cm | 80 cm |
 | – Höhe | – | – | 90 cm | 60 cm |
 | 6. Nummerntafeln |  |  |  |  |
-| a. Nummerntafeln für Hauptstrassen (4.57)[^360] |  |  |  |  |
+| a. Nummerntafeln für Hauptstrassen (4.57)[^361] |  |  |  |  |
 | – Höhe | 29 cm | 29 cm | 21 cm, auf Signalen über der Fahrbahn 29 cm |  |
 | – Schrifthöhe | 21 cm | 21 cm | 14 cm, auf Signalen über der Fahrbahn 21 cm |  |
 | – Breite |  |  |  |  |
@@ -1910,7 +1910,7 @@ Die in diesem Anhang erwähnten Schweizer Normen (SN) können gegen Bezahlung be
 | – bei zweistelliger Zahl |  |  | 25 cm, auf Signalen über der Fahrbahn 35 cm |  |
 | b. Nummerntafeln für Europastrassen (4.56), Nummerntafeln für Autobahnen und Autostrassen (4.58), Nummerntafeln für<br>Anschlüsse (4.59), Nummerntafeln für<br>Verzweigungen (4.59.1) | Für Masse und Ausgestaltung gilt die SN 640 821a (Fassung vom März 2003). |  |  |  |
 | [tab]*C. Wegweisung auf Autobahnen und Autostrassen* |  |  |  |  |
-| 1. Allgemeines | Die Grösse der Tafel richtet sich nach der Schrift; die Schrifthöhe beträgt auf Autobahnen und Autostrassen 28 cm, 35 cm oder 42 cm.[^361] |  |  |  |
+| 1. Allgemeines | Die Grösse der Tafel richtet sich nach der Schrift; die Schrifthöhe beträgt auf Autobahnen und Autostrassen 28 cm, 35 cm oder 42 cm.[^362] |  |  |  |
 | 2. Besondere Fälle |  |  |  |  |
 | a. Ausfahrtstafel (4.63) |  |  |  |  |
 | – Breite | 200 cm | 200 cm | – | – |
@@ -2086,8 +2086,8 @@ Anhang 2
 | [Bild] **4.75** Strassenzustand <br>(Art. 58) | [Bild] **4.76** Vororientierung über den <br>Strassenzustand <br>(Art. 58) |  |
 |---|---|---|
 | [Bild] **4.77** Anzeige der Fahrstreifen (Beispiele) <br>(Art. 59) |  |  |
-| [Bild]**4.77.1** Anzeige von Fahrstreifen mit Beschränkungen (Beispiel) (Art. 59)[^362][Bild]**4.77.2** Freigabe des Pannenstreifens (Beispiele) (Art. 59)[Bild] |  |  |
-| [Bild] **4.77.1** Anzeige von Fahrstreifen mit Beschränkungen (Beispiel) (Art. 59)[^363] | [Bild] **4.77.2** Freigabe des Pannenstreifens (Beispiele) (Art. 59) | [Bild] |
+| [Bild]**4.77.1** Anzeige von Fahrstreifen mit Beschränkungen (Beispiel) (Art. 59)[^363][Bild]**4.77.2** Freigabe des Pannenstreifens (Beispiele) (Art. 59)[Bild] |  |  |
+| [Bild] **4.77.1** Anzeige von Fahrstreifen mit Beschränkungen (Beispiel) (Art. 59)[^364] | [Bild] **4.77.2** Freigabe des Pannenstreifens (Beispiele) (Art. 59) | [Bild] |
 | [Bild] | **4.78** … | [Bild] **4.79** Zeltplatz <br>(Art. 62) |
 | [Bild] **4.80** Wohnwagenplatz <br>(Art. 62) | [Bild] **4.81** Telefon <br>(Art. 62) | [Bild] **4.82** Erste Hilfe <br>(Art. 62) |
 | [Bild] **4.83** Pannenhilfe <br>(Art. 62) | [Bild] **4.84** Tankstelle <br>(Art. 62) | [Bild] **4.85** Hotel-Motel <br>(Art. 62) |
@@ -2393,145 +2393,146 @@ Die Parkkarte ist 14,8 cm breit und 10,6 cm hoch. Der Grund der Karte ist hellbl
 [^219]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
 [^220]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
 [^221]: Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (AS 1995 4425).
-[^222]: Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
-[^223]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^224]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^225]: SR 741.11
-[^226]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^227]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^222]: Die Berichtigung vom 8. April 2024 betrifft nur den italienischen Text (AS 2024 144).
+[^223]: Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
+[^224]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^225]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^226]: SR 741.11
+[^227]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
 [^228]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^229]: SR 741.11
-[^230]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^231]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 498).
-[^232]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^233]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^234]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^229]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^230]: SR 741.11
+[^231]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^232]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 498).
+[^233]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^234]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
 [^235]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
 [^236]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^237]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^237]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
 [^238]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
 [^239]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^240]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
-[^241]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^242]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5131).
-[^243]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^244]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
-[^245]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^246]: Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
-[^247]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^248]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^249]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
-[^250]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
-[^251]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^252]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
-[^253]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^254]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^255]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^256]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
-[^257]: Aufgehoben durch Ziff. I der V vom 1. April 1998, mit Wirkung seit 1. Juni 1998 (AS 1998 1440).
-[^258]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
-[^259]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
-[^260]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
-[^261]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^262]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
-[^263]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5971).
-[^264]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
-[^265]: Aufgehoben durch Ziff. I der V vom 1. April 1998, mit Wirkung seit 1. Juni 1998 (AS 1998 1440).
-[^266]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^240]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^241]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
+[^242]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^243]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5131).
+[^244]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^245]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
+[^246]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^247]: Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
+[^248]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^249]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^250]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
+[^251]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
+[^252]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^253]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
+[^254]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^255]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^256]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^257]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
+[^258]: Aufgehoben durch Ziff. I der V vom 1. April 1998, mit Wirkung seit 1. Juni 1998 (AS 1998 1440).
+[^259]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
+[^260]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
+[^261]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
+[^262]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^263]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
+[^264]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5971).
+[^265]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
+[^266]: Aufgehoben durch Ziff. I der V vom 1. April 1998, mit Wirkung seit 1. Juni 1998 (AS 1998 1440).
 [^267]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^268]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^269]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^268]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^269]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
 [^270]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^271]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^272]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^273]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^274]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^275]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^271]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^272]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^273]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^274]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^275]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
 [^276]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^277]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4495). Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
-[^278]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
-[^279]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^277]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^278]: Eingefügt durch Ziff. I der V vom 17. Aug. 2005 (AS 2005 4495). Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
+[^279]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
 [^280]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^281]: Fassung gemäss Art. 90 Ziff. 1 der V vom 11. Febr. 2004 über den militärischen Strassenverkehr, in Kraft seit 1. März 2004 (AS 2004 945).
-[^282]: Eingefügt durch Ziff. IV der V vom 7. April 1982 (AS 1982 531). Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
-[^283]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^284]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^285]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^286]: Dritter Satz eingefügt durch Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
-[^287]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
-[^288]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5131).
-[^289]: SR 741.11
-[^290]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5131).
-[^291]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^281]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^282]: Fassung gemäss Art. 90 Ziff. 1 der V vom 11. Febr. 2004 über den militärischen Strassenverkehr, in Kraft seit 1. März 2004 (AS 2004 945).
+[^283]: Eingefügt durch Ziff. IV der V vom 7. April 1982 (AS 1982 531). Fassung gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
+[^284]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^285]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^286]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^287]: Dritter Satz eingefügt durch Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
+[^288]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 1103).
+[^289]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5131).
+[^290]: SR 741.11
+[^291]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5131).
 [^292]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^293]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^294]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
-[^295]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^296]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
-[^297]: Fassung gemäss Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^298]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^299]: SR 741.621
-[^300]: Aufgehoben durch Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^301]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^302]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^303]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
-[^304]: Eingefügt durch Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992 (AS 1992 514).
-[^305]: SR 741.272
-[^306]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^307]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^308]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^309]: SR 741.11
-[^310]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
-[^311]: Fassung gemäss Ziff. II der V vom 20. Dez. 1989, in Kraft seit 1. Jan. 1990 (AS 1990 66). Siehe auch die SchlB dieser Änd. vor Anhang 1.
-[^312]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
-[^313]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
-[^314]: Fassung gemäss Ziff. II der V vom 20. Dez. 1989, in Kraft seit 1. Jan. 1990 (AS 1990 66). Siehe auch die SchlB dieser Änd. vor Anhang 1.
-[^315]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^316]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 498).
-[^317]: Fassung gemäss Ziff. II der V vom 20. Dez. 1989, in Kraft seit 1. Jan. 1990 (AS 1990 66). Siehe auch die SchlB dieser Änd. vor Anhang 1.
+[^293]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^294]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^295]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
+[^296]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^297]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
+[^298]: Fassung gemäss Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^299]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^300]: SR 741.621
+[^301]: Aufgehoben durch Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^302]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^303]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^304]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
+[^305]: Eingefügt durch Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992 (AS 1992 514).
+[^306]: SR 741.272
+[^307]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^308]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^309]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^310]: SR 741.11
+[^311]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
+[^312]: Fassung gemäss Ziff. II der V vom 20. Dez. 1989, in Kraft seit 1. Jan. 1990 (AS 1990 66). Siehe auch die SchlB dieser Änd. vor Anhang 1.
+[^313]: Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
+[^314]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
+[^315]: Fassung gemäss Ziff. II der V vom 20. Dez. 1989, in Kraft seit 1. Jan. 1990 (AS 1990 66). Siehe auch die SchlB dieser Änd. vor Anhang 1.
+[^316]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^317]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 498).
 [^318]: Fassung gemäss Ziff. II der V vom 20. Dez. 1989, in Kraft seit 1. Jan. 1990 (AS 1990 66). Siehe auch die SchlB dieser Änd. vor Anhang 1.
 [^319]: Fassung gemäss Ziff. II der V vom 20. Dez. 1989, in Kraft seit 1. Jan. 1990 (AS 1990 66). Siehe auch die SchlB dieser Änd. vor Anhang 1.
-[^320]: Eingefügt durch Ziff. II der V vom 1. Okt. 1984, in Kraft seit 1. Jan. 1985 (AS 1984 1119).
-[^321]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2719).
-[^322]: Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2719).
-[^323]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^320]: Fassung gemäss Ziff. II der V vom 20. Dez. 1989, in Kraft seit 1. Jan. 1990 (AS 1990 66). Siehe auch die SchlB dieser Änd. vor Anhang 1.
+[^321]: Eingefügt durch Ziff. II der V vom 1. Okt. 1984, in Kraft seit 1. Jan. 1985 (AS 1984 1119).
+[^322]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2719).
+[^323]: Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2719).
 [^324]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^325]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^326]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^327]: SR 741.11
-[^328]: Aufgehoben durch Ziff. I der V vom 3. Juli 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3213).
-[^329]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^330]: Aufgehoben durch Ziff. I der V vom 12. Febr. 1992, mit Wirkung seit 15. März 1992 (AS 1992 514).
-[^331]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^332]: Fassung gemäss Ziff. II 21 der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 704).
-[^333]: Fassung gemäss Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^334]: Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992 (AS 1992 514).
-[^335]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
-[^336]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
-[^337]: Bezeichnung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2105).
-[^338]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
-[^339]: Fassung gemäss Anhang Ziff. 8 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation , in Kraft seit 1. Jan. 2000 (AS 2000 243).
-[^340]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
-[^341]: Die Normen können gegen Bezahlung bezogen werden beim Schweizerischen Verband der Strassen- und Verkehrsfachleute (VSS), Sihlquai 255, 8005 Zürich, www.vss.ch.
-[^342]: [AS 1963 541, 1967 261 Art. 23 Abs. 2 Bst. c, 1969 793 Art. 36 Ziff. 3, 1971 1876, 1975 1216]
-[^343]: Die Änderungen können unter AS 1979 1961 konsultiert werden.
-[^344]: Eingefügt durch Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (AS 1995 4425).
-[^345]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
-[^346]: Eingefügt durch Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^347]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^348]: AS 1989 438
-[^349]: Dieser Absatz ist aufgehoben.
+[^325]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^326]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^327]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^328]: SR 741.11
+[^329]: Aufgehoben durch Ziff. I der V vom 3. Juli 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3213).
+[^330]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^331]: Aufgehoben durch Ziff. I der V vom 12. Febr. 1992, mit Wirkung seit 15. März 1992 (AS 1992 514).
+[^332]: Fassung gemäss Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^333]: Fassung gemäss Ziff. II 21 der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 704).
+[^334]: Fassung gemäss Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^335]: Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992 (AS 1992 514).
+[^336]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
+[^337]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
+[^338]: Bezeichnung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2105).
+[^339]: Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495).
+[^340]: Fassung gemäss Anhang Ziff. 8 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation , in Kraft seit 1. Jan. 2000 (AS 2000 243).
+[^341]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
+[^342]: Die Normen können gegen Bezahlung bezogen werden beim Schweizerischen Verband der Strassen- und Verkehrsfachleute (VSS), Sihlquai 255, 8005 Zürich, www.vss.ch.
+[^343]: [AS 1963 541, 1967 261 Art. 23 Abs. 2 Bst. c, 1969 793 Art. 36 Ziff. 3, 1971 1876, 1975 1216]
+[^344]: Die Änderungen können unter AS 1979 1961 konsultiert werden.
+[^345]: Eingefügt durch Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (AS 1995 4425).
+[^346]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
+[^347]: Eingefügt durch Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^348]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^349]: AS 1989 438
 [^350]: Dieser Absatz ist aufgehoben.
-[^351]: AS 1990 66
-[^352]: AS 1994 1103
-[^353]: AS 1998 1440
-[^354]: AS 2001 2719
-[^355]: AS 2005 4495
-[^356]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Juli 2012 (AS 2012 1823).
-[^357]: In besonderen Fällen kann das Signal im Format 70/100 cm bzw. 100/70 cm aufgestellt werden.
+[^351]: Dieser Absatz ist aufgehoben.
+[^352]: AS 1990 66
+[^353]: AS 1994 1103
+[^354]: AS 1998 1440
+[^355]: AS 2001 2719
+[^356]: AS 2005 4495
+[^357]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Juli 2012 (AS 2012 1823).
 [^358]: In besonderen Fällen kann das Signal im Format 70/100 cm bzw. 100/70 cm aufgestellt werden.
-[^359]: Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
-[^360]: Auf Wegweisern und Vorwegweisern wird für die Strassennummer keine grössere Schrift gewählt als für die übrigen Angaben; die Umrandung der Nummer ist gegebenenfalls entsprechend zu verkleinern.
-[^361]: Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
-[^362]: AS 1980 449
+[^359]: In besonderen Fällen kann das Signal im Format 70/100 cm bzw. 100/70 cm aufgestellt werden.
+[^360]: Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
+[^361]: Auf Wegweisern und Vorwegweisern wird für die Strassennummer keine grössere Schrift gewählt als für die übrigen Angaben; die Umrandung der Nummer ist gegebenenfalls entsprechend zu verkleinern.
+[^362]: Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
 [^363]: AS 1980 449
+[^364]: AS 1980 449
