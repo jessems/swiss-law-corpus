@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2005-371-20230601-it-xml-2.xml"
+version: "2024-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20240410/it/xml/fedlex-data-admin-ch-eli-cc-2005-371-20240410-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti del Sudan
 
-del 25 maggio 2005 (Stato 1° giugno 2023)
+del 25 maggio 2005 (Stato 10 aprile 2024)
 
 Il Consiglio federale svizzero,
 
@@ -43,9 +43,15 @@ La Segreteria di Stato dell’economia (SECO)[^4] può, d’intesa con i compete
 
 ###### Art. 2 Blocco degli averi e delle risorse economiche
 
-<sup>1</sup> Gli averi e le risorse economiche di proprietà o sotto il controllo delle persone fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bloccati.
+<sup>1</sup>
 
-<sup>2</sup> È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che sottostanno al blocco, oppure mettere altrimenti a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
+Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo diretto o indiretto:
+
+- a. delle persone fisiche, imprese e organizzazioni menzionate negli allegati 1 e 2;
+- b. delle persone fisiche, imprese e organizzazioni che agiscono in nome o per conto delle persone fisiche, imprese e organizzazioni di cui alla lettera a;
+- c. delle imprese e organizzazioni di proprietà o sotto il controllo delle persone fisiche, imprese e organizzazioni di cui alle lettere a o b.[^7]
+
+<sup>2</sup> È vietato trasferire averi alle persone fisiche, imprese e organizzazioni di cui al capoverso 1 oppure mettere a loro disposizione in altro modo, direttamente o indirettamente, averi e risorse economiche.[^8]
 
 <sup>3</sup>
 
@@ -56,24 +62,53 @@ Il divieto di cui al capoverso 2 non si applica alla fornitura di aiuti umanitar
 - c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
 - d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
 - e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a–d nella misura in cui agiscono in tale veste;
-- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^7]
+- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^9]
 
-<sup>4</sup> D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, la SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate se servono a tutelare interessi svizzeri o a prevenire casi di rigore.[^8]
+<sup>3bis</sup> Il divieto di cui al capoverso 2 non si applica al trasferimento di averi o alla messa a disposizione di averi o risorse economiche alle persone fisiche, imprese o organizzazioni di cui all’allegato 2 se ciò è necessario per lo svolgimento di attività umanitarie da parte di organismi pubblici o di imprese e organizzazioni che ricevono a tal fine un finanziamento dalla Confederazione.[^10]
+
+<sup>4</sup>
+
+La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccati per:
+
+- a. rispettare contratti esistenti;
+- b.
+  soddisfare crediti in applicazione di:
+  - 1. una decisione esistente di un tribunale arbitrale, oppure
+  - 2. una decisione di un’autorità amministrativa o giudiziaria emanata o eseguibile in Svizzera, in uno Stato membro dello Spazio economico europeo o nel Regno Unito.[^11]
+
+<sup>4bis</sup>
+
+In via eccezionale può autorizzare la liberazione di determinati averi o risorse economiche bloccati oppure la messa a disposizione di determinati averi o risorse economiche alle persone fisiche, imprese o organizzazioni di cui al capoverso 1 per:
+
+- a. prevenire casi di rigore;
+- b. svolgere attività umanitarie o altre attività nella misura in cui sono necessarie per soddisfare bisogni umani fondamentali;
+- c. tutelare interessi svizzeri;
+- d. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari oppure di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale.[^12]
+
+<sup>5</sup> Autorizza le deroghe di cui ai capoversi 4 e 4<sup>bis</sup> d’intesa con i servizi competenti del DFAE e del Dipartimento federale delle finanze e, se del caso, in conformità alle pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite<sup>[^13]</sup>.[^14]
 
 ###### Art. 3 Definizioni
 
 Nella presente ordinanza si intende per:
 
-- a.[^9] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- a.[^15] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 - b. *blocco degli averi*: l’impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni amministrative effettuate dagli istituti finanziari;
 - c. *risorse economiche*: i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
 - d. *blocco delle risorse economiche*: l’impedimento dell’impiego di tali risorse per acquisire averi, merci o servizi, compresa la vendita, la locazione o la costituzione in pegno delle risorse medesime.
 
-###### Art. 4 Divieto di entrata e di transito
+###### Art. 4[^16] Divieto di entrata e di transito
 
-<sup>1</sup> L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone fisiche elencate nell’allegato.
+<sup>1</sup> L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone fisiche menzionate negli allegati 1 e 2.
 
-<sup>2</sup> La Segreteria di Stato della migrazione può concedere deroghe in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite oppure per tutelare interessi svizzeri.[^10]
+<sup>2</sup> La Segreteria di Stato della migrazione (SEM) può concedere deroghe alle persone fisiche di cui all’allegato 1 in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite.
+
+<sup>3</sup>
+
+La SEM può concedere deroghe alle persone fisiche di cui all’allegato 2:
+
+- a. per motivi umanitari comprovati;
+- b. per la partecipazione a conferenze internazionali o a dialoghi politici concernenti il Sudan; oppure
+- c. per tutelare interessi svizzeri.
 
 # Sezione 2: Esecuzione e disposizioni penali
 
@@ -81,9 +116,9 @@ Nella presente ordinanza si intende per:
 
 <sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
 
-<sup>2</sup> La Segreteria di Stato della migrazione sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 4.
+<sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 4.[^17]
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^11].
+<sup>3</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.[^18]
 
 <sup>4</sup> Su ordine della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di lusso.
 
@@ -101,27 +136,37 @@ Nella presente ordinanza si intende per:
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; esso può ordinare sequestri e confische.
 
-# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^12]
+# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^19]
 
-###### Art. 7a[^13] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 7a[^20] Recepimento automatico delle liste delle Nazioni Unite
 
-Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+Le liste delle persone fisiche, imprese e organizzazioni emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato del Consiglio di sicurezza delle Nazioni Unite (allegato 1) sono recepite automaticamente.
 
-###### Art. 8 Entrata in vigore[^14]
+###### Art. 7b[^21] Pubblicazione
+
+Il contenuto degli allegati 1 e 2 è pubblicato nella Raccolta ufficiale delle leggi federali (RU) e nella Raccolta sistematica del diritto federale (RS) soltanto mediante rimando.
+
+###### Art. 8 Entrata in vigore[^22]
 
 La presente ordinanza entra in vigore il 26 maggio 2005.
 
-Allegato
+Allegato 1
 
-(art. 2 cpv. 1, 4 cpv. 1 e 7*a*)
+(art. 2 cpv. 1, 4 cpv. 1 e 2 nonché 7*a*e 7*b*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie
 
-**Nota bene**
+**Osservazioni**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^15].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, delle imprese e delle organizzazioni designate dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^23].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^16].
+2. Di norma la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management)[^24] un giorno lavorativo dopo la comunicazione da parte delle Nazioni Unite.
+
+Allegato 2
+
+(art. 2 cpv. 1, 4 cpv. 1 e 3 nonché 7*b*)
+
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^25]
 
 [^1]: RS 946.231
 [^2]: Le risoluzioni sono consultabili in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
@@ -129,13 +174,22 @@ Allegato
 [^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^5]: RS 946.202
 [^6]: RS 514.51
-[^7]: Nuovo testo giusta il n. I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^8]: Introdotto dal n. I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^9]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^10]: Nuovo testo giusta il n. I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^12]: Nuovo testo giusta il n. I 7 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^13]: Introdotto dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 7 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^14]: Introdotta dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^15]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Sudan Sanctions Committee > Sanctions List Materials.
-[^16]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^7]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^8]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^9]: Nuovo testo giusta il n. I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^10]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^11]: Introdotto dal n. I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali (RU 2023 236). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^12]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^13]: Le risoluzioni sono consultabili in francese e inglese all’indirizzo: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^14]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^15]: Correzione del 25 ago. 2020 (RU 2020 3607).
+[^16]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^17]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^18]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^19]: Nuovo testo giusta il n. I 7 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^20]: Introdotto dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^21]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^22]: Introdotta dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^23]: La lista può essere consultata in francese su Internet all’indirizzo: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
+[^24]: La banca dati SESAM è liberamente accessibile su Internet all’indirizzo: www.seco.admin.ch > Politica esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^25]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo seguente: https://fedlex.data.admin.ch/eli/oc/2024/149 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
