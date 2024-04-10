@@ -4,22 +4,22 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)"
 lang: "de"
-version: "2010-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20100121/de/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20100121-de-xml-2.xml"
+version: "2024-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20240411/de/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20240411-de-xml-4.xml"
 format: "akn"
 ---
 
 0.730.0
 
-[^1]SR
+<sup></sup>AS **1998** 2734
 
 Originaltext
 
 Vertrag<br>über die Energiecharta
 
-Abgeschlossen in Lissabon am 17. Dezember 1994<br>Von der Bundesversammlung genehmigt am 14. Dezember 1995[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 19. September 1996<br>In Kraft getreten für die Schweiz am 16. April 1998
+Abgeschlossen in Lissabon am 17. Dezember 1994<br>Von der Bundesversammlung genehmigt am 14. Dezember 1995[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 19. September 1996<br>In Kraft getreten für die Schweiz am 16. April 1998
 
-(Stand am 21. Januar 2010) (Stand am 21. Januar 2010)
+(Stand am 11. April 2024)
 
 Präambel
 
@@ -37,21 +37,21 @@ von dem Wunsch geleitet, den Grundgedanken der Europäischen Energiecharta-Initi
 
 in Bekräftigung dessen, dass die Vertragsparteien einer wirksamen Anwendung der vollen Inländerbehandlung und der Meistbegünstigungsbehandlung grösste Bedeutung beimessen und dass diese Verpflichtungen auf die Vornahme von Investitionen entsprechend einem Zusatzvertrag angewandt werden;
 
-im Hinblick auf das Ziel einer schrittweisen Liberalisierung des Welthandels und auf den Grundsatz, Diskriminierungen im Welthandel zu vermeiden, der im Übereinkommen zur Errichtung der Welthandelsorganisation[^3] und seinen dazugehörigen Rechtsinstrumenten niedergelegt und in diesem Vertrag im übrigen vorgesehen ist;
+im Hinblick auf das Ziel einer schrittweisen Liberalisierung des Welthandels und auf den Grundsatz, Diskriminierungen im Welthandel zu vermeiden, der im Übereinkommen zur Errichtung der Welthandelsorganisation[^2] und seinen dazugehörigen Rechtsinstrumenten niedergelegt und in diesem Vertrag im übrigen vorgesehen ist;
 
-entschlossen, technische, verwaltungsrechtliche und sonstige Hemmnisse im Handel mit Primärenergieträgern und Energieerzeugnissen und damit zusammenhängenden energiebezogenen Ausrüstungen[^4], Technologien und Dienstleistungen schrittweise zu beseitigen;
+entschlossen, technische, verwaltungsrechtliche und sonstige Hemmnisse im Handel mit Primärenergieträgern und Energieerzeugnissen und damit zusammenhängenden energiebezogenen Ausrüstungen[^3], Technologien und Dienstleistungen schrittweise zu beseitigen;
 
-in der Erwartung, dass die Vertragsparteien, die derzeit noch nicht Mitglied der Welthandelsorganisation sind, schliesslich Mitglied werden werden, und in dem Bestreben, vorläufige Handelsvereinbarungen zu treffen, welche diese Vertragsparteien unterstützen und ihrer Vorbereitung auf diese Mitgliedschaft[^5] nicht im Wege stehen;
+in der Erwartung, dass die Vertragsparteien, die derzeit noch nicht Mitglied der Welthandelsorganisation sind, schliesslich Mitglied werden werden, und in dem Bestreben, vorläufige Handelsvereinbarungen zu treffen, welche diese Vertragsparteien unterstützen und ihrer Vorbereitung auf diese Mitgliedschaft[^4] nicht im Wege stehen;
 
-eingedenk der Rechte und Pflichten derjenigen Vertragsparteien, die auch Mitglied der Welthandelsorganisation[^6] sind;
+eingedenk der Rechte und Pflichten derjenigen Vertragsparteien, die auch Mitglied der Welthandelsorganisation[^5] sind;
 
 im Hinblick auf Wettbewerbsbestimmungen über Fusionen, Monopole, wettbewerbswidrige Verhaltensweisen und Missbrauch einer beherrschenden Stellung;
 
-ferner im Hinblick auf den Vertrag über die Nichtverbreitung von Kernwaffen[^7], die Richtlinien der Gruppe der Nuklearlieferländer und sonstige internationale Verpflichtungen und Absprachen über die Nichtverbreitung im Nuklearbereich;
+ferner im Hinblick auf den Vertrag über die Nichtverbreitung von Kernwaffen[^6], die Richtlinien der Gruppe der Nuklearlieferländer und sonstige internationale Verpflichtungen und Absprachen über die Nichtverbreitung im Nuklearbereich;
 
 in Anerkennung der Notwendigkeit einer höchst effizienten Aufsuchung, Produktion, Umwandlung, Speicherung, Beförderung, Verteilung und Nutzung von Energie;
 
-eingedenk des Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen[^8], des Übereinkommens über weiträumige grenzüberschreitende Luftverunreinigung[^9] und seiner Protokolle sowie anderer internationaler Umweltübereinkünfte mit energiebezogenen Aspekten und
+eingedenk des Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen[^7], des Übereinkommens über weiträumige grenzüberschreitende Luftverunreinigung[^8] und seiner Protokolle sowie anderer internationaler Umweltübereinkünfte mit energiebezogenen Aspekten und
 
 in der Erkenntnis, dass Massnahmen zum Schutz der Umwelt, einschliesslich der Stilllegung energietechnischer Anlagen und der Abfallentsorgung, sowie international vereinbarte Ziele und Kriterien für diesen Zweck immer grössere Dringlichkeit erlangen –
 
@@ -66,8 +66,8 @@ Im Sinne dieses Vertrags
 - 1. bedeutet «Charta» die im Abschlussdokument der Haager Konferenz über die Europäische Energiecharta angenommene Europäische Energiecharta, das am 17. Dezember 1991 in Den Haag unterzeichnet wurde; die Unterzeichnung des Abschlussdokuments gilt als Unterzeichnung der Charta;
 - 2. bedeutet «Vertragspartei» einen Staat oder eine Organisation der regionalen Wirtschaftsintegration, die zugestimmt haben, durch diesen Vertrag gebunden zu sein und für die der Vertrag in Kraft ist;
 - 3. bedeutet «Organisation der regionalen Wirtschaftsintegration» eine Organisation, die von Staaten gebildet wird, welche ihr die Zuständigkeit für eine Reihe bestimmter unter diesen Vertrag fallender Angelegenheiten übertragen haben, einschliesslich der Befugnis, in diesen Angelegenheiten für sie bindende Entscheidungen zu treffen;
-- 4.[^10] bedeutet «Energieerzeugnisse» die auf der Grundlage des Harmonisierten Systems der Weltzollorganisation und der Kombinierten Nomenklatur der Europäischen Gemeinschaften in Anlage EM I oder Anlage EM II aufgenommenen Positionen;
-- 4a.[^11] bedeutet «energiebezogene Ausrüstung» die auf der Grundlage des Harmonisierten Systems der Weltzollorganisation in Anlage EQ I oder Anlage EQ II aufgenommenen Positionen
+- 4.[^9] bedeutet «Energieerzeugnisse» die auf der Grundlage des Harmonisierten Systems der Weltzollorganisation und der Kombinierten Nomenklatur der Europäischen Gemeinschaften in Anlage EM I oder Anlage EM II aufgenommenen Positionen;
+- 4a.[^10] bedeutet «energiebezogene Ausrüstung» die auf der Grundlage des Harmonisierten Systems der Weltzollorganisation in Anlage EQ I oder Anlage EQ II aufgenommenen Positionen
 - 5. bedeutet «Wirtschaftstätigkeit im Energiebereich» eine Wirtschaftstätigkeit betreffend die Aufsuchung, Gewinnung, Veredelung, Produktion, Lagerung, Beförderung über Land, Übertragung, Verteilung sowie den Handel und die Vermarktung oder den Verkauf von Primärenergieträgern und Energieerzeugnissen mit Ausnahme derjenigen, die in Anlage NI enthalten sind, oder betreffend die Verteilung von Wärme auf mehrere Abnahmestellen;
 - 6.
   bedeutet «Investition» jede Art von Vermögenswert, der einem Investor unmittelbar oder mittelbar gehört oder von ihm kontrolliert wird und folgendes einschliesst:
@@ -90,7 +90,7 @@ Im Sinne dieses Vertrags
   - a) das Hoheitsgebiet unter seiner Souveränität, wobei davon ausgegangen wird, dass das Hoheitsgebiet das Land, die inneren Gewässer und das Küstenmeer umfasst, und
   - b) vorbehaltlich des internationalen Seerechts und im Einklang mit diesem das Meer, den Meeresboden und seinen Untergrund, über welche die Vertragspartei souveräne Rechte und Hoheitsbefugnisse ausübt.
 - In Bezug auf eine Organisation der regionalen Wirtschaftsintegration, die Vertragspartei ist, bedeutet «Gebiet» die einzelnen Gebiete der Mitgliedstaaten dieser Organisation entsprechend den in dem Übereinkommen zur Gründung der Organisation enthaltenen Bestimmungen;
-- 11.[^12] a) bedeutet «WTO» die durch das Übereinkommen zur Errichtung der Welthandelsorganisation errichtete Welthandelsorganisation;
+- 11.[^11] a) bedeutet «WTO» die durch das Übereinkommen zur Errichtung der Welthandelsorganisation errichtete Welthandelsorganisation;
   - b) bedeutet «WTO-Übereinkommen» das Übereinkommen zur Errichtung der Welthandelsorganisation, seine Anhänge und die dazugehörigen Beschlüsse, Erklärungen und Vereinbarungen in der jeweils zuletzt berichtigten, ergänzten oder geänderten Fassung;
   - c) bedeutet «GATT 1994» das Allgemeine Zoll- und Handelsabkommen, das in Anhang 1A des Übereinkommens zur Errichtung der Welthandelsorganisation enthalten ist, in der jeweils zuletzt berichtigten, ergänzten oder geänderten Fassung.
 - 12. schliesst «geistiges Eigentum» Urheberrechte und verwandte Rechte, Marken, geographische Angaben, gewerbliche Muster, Patente, Layout-Designs integrierter Schaltkreise und den Schutz nicht offen gelegter Informationen ein;
@@ -106,15 +106,15 @@ Dieser Vertrag schafft den rechtlichen Rahmen für die Förderung langfristiger 
 
 ###### Art. 3 Internationale Märkte
 
-Die Vertragsparteien wirken daraufhin, für Primärenergieträger und Energieerzeugnisse und der energiebezogenen Ausrüstung[^13] den Zugang zu den internationalen Märkten unter marktüblichen Bedingungen zu erleichtern und ganz allgemein einen offenen und wettbewerblichen Markt zu entwickeln.
+Die Vertragsparteien wirken daraufhin, für Primärenergieträger und Energieerzeugnisse und der energiebezogenen Ausrüstung[^12] den Zugang zu den internationalen Märkten unter marktüblichen Bedingungen zu erleichtern und ganz allgemein einen offenen und wettbewerblichen Markt zu entwickeln.
 
-###### Art. 4 Nichtbeeinträchtigung des WTO-Übereinkommens[^14]
+###### Art. 4 Nichtbeeinträchtigung des WTO-Übereinkommens[^13]
 
-Dieser Vertrag beeinträchtigt nicht zwischen einzelnen Vertragsparteien, die Mit-glied der WTO[^15] sind, die Bestimmungen des WTO-Übereinkommens, wie sie zwischen diesen Vertragsparteien Anwendung finden.
+Dieser Vertrag beeinträchtigt nicht zwischen einzelnen Vertragsparteien, die Mit-glied der WTO[^14] sind, die Bestimmungen des WTO-Übereinkommens, wie sie zwischen diesen Vertragsparteien Anwendung finden.
 
 ###### Art. 5 Handelsbezogene Investitionsmassnahmen
 
-<sup>(1)</sup> Eine Vertragspartei wendet handelsbezogene Investitionsmassnahmen nicht an, die mit Artikel III oder XI des GATT 1994[^16] unvereinbar sind; dieses gilt unbeschadet der Rechte und Pflichten der Vertragspartei aus dem WTO-Übereinkommen sowie Artikel 29.
+<sup>(1)</sup> Eine Vertragspartei wendet handelsbezogene Investitionsmassnahmen nicht an, die mit Artikel III oder XI des GATT 1994[^15] unvereinbar sind; dieses gilt unbeschadet der Rechte und Pflichten der Vertragspartei aus dem WTO-Übereinkommen sowie Artikel 29.
 
 <sup>(2)</sup> Solche Massnahmen schliessen jede Investitionsmassnahme ein, die aufgrund inländischer Rechtsvorschriften oder aufgrund von Verwaltungsentscheidungen zwingend vorgeschrieben oder durchsetzbar oder deren Einhaltung zur Erlangung eines Vorteils notwendig ist und derzufolge
 
@@ -388,7 +388,7 @@ Jede Vertragspartei behält sich das Recht vor, die Vorteile aus diesem Teil geg
 
 ###### Art. 20 Transparenz
 
-<sup>(1)</sup> Gesetze, sonstige Rechtsvorschriften, gerichtliche Entscheidungen und Verwaltungsverfügungen allgemeiner Anwendung, die sich auf den Handel mit Primärenergieträgern und Energieerzeugnissen und energiebezogener Ausrüstung[^17] beziehen, gehören in Übereinstimmung mit Artikel 29 Absatz 2 Buchstabe a zu den Massnahmen, die den Transparenzregeln des WTO-Übereinkommens unterliegen.
+<sup>(1)</sup> Gesetze, sonstige Rechtsvorschriften, gerichtliche Entscheidungen und Verwaltungsverfügungen allgemeiner Anwendung, die sich auf den Handel mit Primärenergieträgern und Energieerzeugnissen und energiebezogener Ausrüstung[^16] beziehen, gehören in Übereinstimmung mit Artikel 29 Absatz 2 Buchstabe a zu den Massnahmen, die den Transparenzregeln des WTO-Übereinkommens unterliegen.
 
 <sup>(2)</sup> Gesetze, sonstige Rechtsvorschriften, gerichtliche Entscheidungen und Verwaltungsverfügungen allgemeiner Anwendung, die in einer Vertragspartei rechtswirksam geworden sind, und in Kraft befindliche Übereinkünfte zwischen Vertragsparteien, die sich auf andere unter diesen Vertrag fallende Angelegenheiten beziehen, werden ebenfalls umgehend veröffentlicht, so dass die Vertragsparteien und Investoren sich damit vertraut machen können. Dieser Absatz verlangt nicht von einer Vertragspartei, vertrauliche Informationen offen zu legen, welche die Durchsetzung ihrer Gesetze behindern, sonst gegen das öffentliche Interesse verstossen oder die berechtigten kommerziellen Interessen eines Investors beeinträchtigen würden.
 
@@ -408,7 +408,7 @@ Jede Vertragspartei behält sich das Recht vor, die Vorteile aus diesem Teil geg
 - a) die Auferlegung von Verpflichtungen zur Meistbegünstigung in Bezug auf Vergünstigungen, die von einer Vertragspartei aufgrund der Steuerbestimmungen in einem in Absatz 7 Buchstabe a Ziffer ii beschriebenen Übereinkommen, Abkommen oder einer dort genannten Vereinbarung gewährt werden oder sich aus der Mitgliedschaft in einer Organisation der regionalen Wirtschaftsintegration ergeben, oder
 - b) eine steuerliche Massnahme zur Sicherstellung der wirksamen Erhebung von Steuern, es sei denn, die Massnahme diskriminiert willkürlich einen Investor einer anderen Vertragspartei oder schränkt die aufgrund der Investitionsbestimmungen dieses Vertrags gewährten Vergünstigungen willkürlich ein.
 
-<sup>(4)</sup> Artikel 29 Absätze 2–8[^18] gilt für steuerliche Massnahmen, die nicht das Einkommen oder das Vermögen betreffen.
+<sup>(4)</sup> Artikel 29 Absätze 2–8[^17] gilt für steuerliche Massnahmen, die nicht das Einkommen oder das Vermögen betreffen.
 
 - (5) a) Artikel 13 findet auf Steuern Anwendung.
 - b)
@@ -511,13 +511,13 @@ Können solche Streitigkeiten nicht innerhalb von drei Monaten nach dem Zeitpunk
 
 Beabsichtigt ein Investor, die Streitigkeit einer Beilegung nach Absatz 2 Buchstabe c zu unterwerfen, so hat er ferner schriftlich seine Zustimmung zu erteilen, damit die Streitigkeit folgenden Stellen vorgelegt werden kann:
 
-- a) i) dem Internationalen Zentrum zur Beilegung von Investitionsstreitigkeiten, das im Rahmen des am 18. März 1965 in Washington zur Unterzeichnung aufgelegten Übereinkommens zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten[^19] (im folgenden als «ICSID-Übereinkommen» bezeichnet) errichtet wurde, falls sowohl die Vertragspartei des Investors als auch die an der Streitigkeit beteiligte Vertragspartei Vertragsparteien des ICSID-Übereinkommens sind, oder
+- a) i) dem Internationalen Zentrum zur Beilegung von Investitionsstreitigkeiten, das im Rahmen des am 18. März 1965 in Washington zur Unterzeichnung aufgelegten Übereinkommens zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten[^18] (im folgenden als «ICSID-Übereinkommen» bezeichnet) errichtet wurde, falls sowohl die Vertragspartei des Investors als auch die an der Streitigkeit beteiligte Vertragspartei Vertragsparteien des ICSID-Übereinkommens sind, oder
   - ii) dem Internationalen Zentrum zur Beilegung von Investitionsstreitigkeiten, das im Rahmen des unter Buchstabe a Ziffer i genannten Übereinkommens nach den Regeln über die Zusatzeinrichtung für die Abwicklung von Klagen durch das Sekretariat des Zentrums (im folgenden als «Regeln für die Zusatzeinrichtung» bezeichnet) errichtet wurde, falls die Vertragspartei des Investors oder die an der Streitigkeit beteiligte Vertragspartei, aber nicht beide, Vertragspartei des ICSID-Übereinkommens ist,
 - b) einem Einzelschiedsrichter oder einem Ad-hoc-Schiedsgericht, das nach der Schiedsordnung der Kommission der Vereinten Nationen für internationales Handelsrecht (im folgenden als «UNCITRAL» bezeichnet) gebildet wird, oder
 - c) einem Schiedsverfahren im Rahmen des Instituts für Schiedsverfahren der Stockholmer Handelskammer.
 - (5) a) Die Zustimmung nach Absatz 3 zusammen mit der schriftlichen Zustimmung des Investors nach Absatz 4 wird so angesehen, als erfülle sie das Erfordernis
   - i) der schriftlichen Zustimmung der Streitparteien im Sinne des Kapitels II des ICSID-Übereinkommens und im Sinne der Regeln für die Zusatzeinrichtung,
-  - ii) einer «schriftlichen Vereinbarung» im Sinne des Artikels II des am 10. Juni 1958 in New York beschlossenen Übereinkommens der Vereinten Nationen über die Anerkennung und Vollstreckung ausländischer Schiedssprüche[^20] (im Folgenden als «New-Yorker-Übereinkommen» bezeichnet) und
+  - ii) einer «schriftlichen Vereinbarung» im Sinne des Artikels II des am 10. Juni 1958 in New York beschlossenen Übereinkommens der Vereinten Nationen über die Anerkennung und Vollstreckung ausländischer Schiedssprüche[^19] (im Folgenden als «New-Yorker-Übereinkommen» bezeichnet) und
   - iii) einer «schriftlichen Einverständniserklärung der Vertragsparteien» im Sinne des Artikels 1 der UNCITRAL-Schiedsordnung.
 - b) Ein Schiedsverfahren nach diesem Artikel findet auf Ersuchen einer der Streitparteien in einem Staat statt, der Vertragspartei des New-Yorker-Übereinkommens ist. Ansprüche, die Gegenstand eines Schiedsverfahrens nach diesem Artikel sind, gelten als aus einer Handelssache oder Transaktion im Sinne des Artikels I jenes Übereinkommens entstanden.
 
@@ -556,9 +556,9 @@ Eine Streitigkeit zwischen Vertragsparteien über die Anwendung oder Auslegung d
 
 # Teil VI Übergangsbestimmungen
 
-###### Art. 29[^21] Vorläufige Bestimmungen über Handelsfragen
+###### Art. 29[^20] Vorläufige Bestimmungen über Handelsfragen
 
-<sup>(1)</sup> Dieser Artikel findet auf den Handel mit Energieerzeugnissen und energiebezogener Ausrüstung Anwendung, solange eine Vertragspartei nicht Mitglied der WTO[^22] ist.
+<sup>(1)</sup> Dieser Artikel findet auf den Handel mit Energieerzeugnissen und energiebezogener Ausrüstung Anwendung, solange eine Vertragspartei nicht Mitglied der WTO[^21] ist.
 
 - (2) a) Der Handel mit Energieerzeugnissen und energiebezogener Ausrüstung zwischen Vertragsparteien, von denen mindestens eine nicht Mitglied der WTO ist, wird vorbehaltlich des Buchstaben b und der in Anlage W vorgesehenen Ausnahmen und Regeln durch das WTO-Übereinkommen geregelt, wie es in der Praxis von den Mitgliedern der WTO untereinander auf Energieerzeugnisse und energiebezogene Ausrüstung angewandt wird, als seien alle Vertragsparteien Mitglieder der WTO.
 - b) Der Handel einer Vertragspartei, die zu den Nachfolgestaaten der Union der Sozialistischen Sowjetrepubliken gehört, kann statt dessen vorbehaltlich der Anlage TFU bis zum 1. Dezember 1999 oder bis zur Zulassung dieser Vertragspartei zur WTO, wenn dies der frühere Zeitpunkt ist, durch eine Übereinkunft zwischen zwei oder mehr dieser Staaten geregelt werden.
@@ -571,7 +571,7 @@ Eine Streitigkeit zwischen Vertragsparteien über die Anwendung oder Auslegung d
 
 Die Vertragsparteien bemühen sich, die bei oder im Zusammenhang mit der Einfuhr oder Ausfuhr erhobenen Zölle und sonstigen Abgaben:
 
-- a) die in Teil I der in Artikel II GATT 1994[^23] genannten Liste für die betreffende Vertragspartei beschrieben sind, bei der Einfuhr der in Anlage EM I aufgeführten Energieerzeugnisse oder der in Anlage EQ I aufgeführten energiebezogenen Ausrüstung nicht über die in der Liste festgelegten Sätze hinaus zu erhöhen, falls die Vertragspartei Mitglied der WTO ist;
+- a) die in Teil I der in Artikel II GATT 1994[^22] genannten Liste für die betreffende Vertragspartei beschrieben sind, bei der Einfuhr der in Anlage EM I aufgeführten Energieerzeugnisse oder der in Anlage EQ I aufgeführten energiebezogenen Ausrüstung nicht über die in der Liste festgelegten Sätze hinaus zu erhöhen, falls die Vertragspartei Mitglied der WTO ist;
 - b) bei der Ausfuhr und – falls die betreffende Vertragspartei nicht Mitglied der WTO ist – bei der Einfuhr der in Anlage EM I aufgeführten Energieerzeugnisse oder der in Anlage EQ I aufgeführten energiebezogenen Ausrüstung nicht über die dem Sekretariat zuletzt notifizierten Sätze hinaus zu erhöhen, es sei denn, dass dies nach den gemäss Absatz 2 Buchstabe a anwendbaren Bestimmungen zulässig ist.
 
 <sup>(5)</sup>
@@ -693,9 +693,9 @@ Die Chartakonferenz hat folgende Aufgaben:
 - k) sie genehmigt die Aushandlung von Assoziierungsabkommen und prüft und genehmigt oder beschliesst solche Abkommen;
 - l) sie prüft und beschliesst den Wortlaut von Änderungen dieses Vertrags;
 - m) sie prüft und billigt Modifikationen und technische Änderungen der Anlagen dieses Vertrags;
-- n)[^24] sie prüft und billigt die Aufnahme der Unterzeichner in Anlage BR oder Anlage BRQ oder in beide Anlagen;
-- o)[^25] sie prüft und billigt die Übernahme von Positionen aus Anlage EM I in Anlage EM II und ihre Streichung in Anlage EM I, und sie prüft und billigt die Übernahme von Positionen aus Anlage EQ I in Anlage EQ II und ihre Streichung in Anlage EQ I;
-- p)[^26] sie ernennt den Generalsekretär und fasst alle Beschlüsse über die Einsetzung und die Arbeitsweise des Sekretariats einschliesslich seines Aufbaus, seiner personellen Besetzung und seines Personalstatuts für die Amtsträger und Bediensteten.
+- n)[^23] sie prüft und billigt die Aufnahme der Unterzeichner in Anlage BR oder Anlage BRQ oder in beide Anlagen;
+- o)[^24] sie prüft und billigt die Übernahme von Positionen aus Anlage EM I in Anlage EM II und ihre Streichung in Anlage EM I, und sie prüft und billigt die Übernahme von Positionen aus Anlage EQ I in Anlage EQ II und ihre Streichung in Anlage EQ I;
+- p)[^25] sie ernennt den Generalsekretär und fasst alle Beschlüsse über die Einsetzung und die Arbeitsweise des Sekretariats einschliesslich seines Aufbaus, seiner personellen Besetzung und seines Personalstatuts für die Amtsträger und Bediensteten.
 
 <sup>(4)</sup> In Wahrnehmung ihrer Aufgaben arbeitet die Chartakonferenz über das Sekretariat mit anderen Institutionen und Organisationen zusammen und greift aus Gründen der Kostenersparnis und Leistungsfähigkeit so umfassend wie möglich auf deren Dienste und Programme zurück, da sie über langjährige Erfahrungen in den mit den Zielen dieses Vertrags zusammenhängenden Bereichen verfügen.
 
@@ -726,10 +726,10 @@ Für Beschlüsse der Chartakonferenz ist Einstimmigkeit der auf der Sitzung der 
 - a) Annahme von Änderungen dieses Vertrags, ausgenommen Änderungen der Artikel 34 und 35 sowie der Anlage T;
 - b) Genehmigung des Beitritts zu diesem Vertrag nach Artikel 41 von Staaten oder Organisationen der regionalen Wirtschaftsintegration, die bis zum 16. Juni 1995 die Charta nicht unterzeichnet hatten;
 - c) Genehmigung der Aushandlung von Assoziierungsabkommen sowie Billigung oder Annahme von deren Wortlaut;
-- d) Billigung von Modifikationen der Anlagen EM, NI, W[^27] und B;
+- d) Billigung von Modifikationen der Anlagen EM, NI, W[^26] und B;
 - e) Billigung von technischen Änderungen der Anlagen dieses Vertrags und
 - f) Billigung der Benennung von Mitgliedern des Panels durch den Generalsekretär nach Anlage D Absatz 7;
-- g)[^28] Billigung der Übernahme von Positionen aus Anlage EM I in Anlage EM II und ihrer Streichung in Anlage EM I und Billigung der Übernahme von Positionen aus Anlage EQ I in Anlage EQ II und ihrer Streichung in Anlage EQ I;
+- g)[^27] Billigung der Übernahme von Positionen aus Anlage EM I in Anlage EM II und ihrer Streichung in Anlage EM I und Billigung der Übernahme von Positionen aus Anlage EQ I in Anlage EQ II und ihrer Streichung in Anlage EQ I;
 
 Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens in allen sonstigen Angelegenheiten, über die sie im Rahmen dieses Vertrags beschliessen müssen. Kann eine Einigung durch Konsens nicht erzielt werden, so finden die Absätze 2 bis 5 Anwendung.
 
@@ -737,7 +737,7 @@ Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens 
 
 <sup>(3)</sup> Beschlüsse über Angelegenheiten nach Artikel 34 Absatz 7 werden mit Dreiviertelmehrheit der Vertragsparteien gefasst.
 
-<sup>(4)</sup> Ausser in den in Absatz 1 Buchstaben a bis g[^29] sowie in den Absätzen 2 und 3 genannten Fällen und vorbehaltlich des Absatzes 6, werden die in diesem Vertrag vorgesehenen Beschlüsse mit Dreiviertelmehrheit der auf der Sitzung der Chartakonferenz, auf der die Angelegenheit zur Abstimmung kommt, anwesenden und abstimmenden Vertragsparteien gefasst.
+<sup>(4)</sup> Ausser in den in Absatz 1 Buchstaben a bis g[^28] sowie in den Absätzen 2 und 3 genannten Fällen und vorbehaltlich des Absatzes 6, werden die in diesem Vertrag vorgesehenen Beschlüsse mit Dreiviertelmehrheit der auf der Sitzung der Chartakonferenz, auf der die Angelegenheit zur Abstimmung kommt, anwesenden und abstimmenden Vertragsparteien gefasst.
 
 <sup>(5)</sup> Im Sinne dieses Artikels bedeutet «anwesende und abstimmende Vertragsparteien» die anwesenden und mit Ja oder Nein stimmenden Vertragsparteien; die Chartakonferenz kann allerdings eine Geschäftsordnung beschliessen, wonach die Vertragsparteien solche Beschlüsse auch auf dem Korrespondenzweg fassen können.
 
@@ -997,9 +997,9 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  | Ex 39.19 | Tafeln, Platten, Folien, Filme, Bänder, Streifen und andere Flacherzeugnisse, selbstklebend, aus Kunststoffen, auch in Rollen: |  |
 |---|---|---|---|
 |  |  | Ex 3919.10 | – in Rollen mit einer Breite von 20 cm oder weniger:– für den Schutz von Öl- und Gasfernleitungen und Seeleitungen |
-|  | Ex 73.04<sup>(</sup><sup>*)</sup>[^30] | Rohre und Hohlprofile, nahtlos, aus Eisen (ausgenommen Gusseisen) oder Stahl: |  |
+|  | Ex 73.04<sup>(</sup><sup>*)</sup>[^29] | Rohre und Hohlprofile, nahtlos, aus Eisen (ausgenommen Gusseisen) oder Stahl: |  |
 |  |  | 7304.10 | – Rohre von der für Öl- oder Gasfernleitungen verwendeten Art <br>(line pipe)– Futterrohre, Steigrohre und Bohrgestänge von der für das Bohren oder Fördern von Öl oder Gas verwendeten Art <br>(casing, tubing, drill pipe):<sup>4</sup> |
-|  |  | 7304.21[^31] | – Bohrgestänge (drill pipe) |
+|  |  | 7304.21[^30] | – Bohrgestänge (drill pipe) |
 |  |  | 7304.29<sup>4</sup> | – andere |
 |  | Ex 73.05 | Andere Rohre (z. B. geschweisst oder genietet) mit kreisförmigem Querschnitt und einem äusseren Durchmesser von mehr als 406,4 mm, aus Eisen oder Stahl: |  |
 |  |  |  | – Rohre von der für Öl- oder Gasfernleitungen verwendeten Art (line pipe): |
@@ -1009,7 +1009,7 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  |  |  | [tab] |
 |  |  |  | [tab] |
 |  |  | 7305.20 | – Futterrohre von der für das Fördern von Öl oder Gas verwendeten Art (casing) |
-|  | Ex 73.06<sup>(</sup><sup>*)</sup>[^32] | Andere Rohre und Hohlprofile (z. B. geschweisst, genietet, gefalzt oder mit einfach aneinandergelegten Rändern), aus Eisen oder Stahl: |  |
+|  | Ex 73.06<sup>(</sup><sup>*)</sup>[^31] | Andere Rohre und Hohlprofile (z. B. geschweisst, genietet, gefalzt oder mit einfach aneinandergelegten Rändern), aus Eisen oder Stahl: |  |
 |  |  | 7306.10 | – Rohre von der für Öl- oder Gasfernleitungen verwendeten Art <br>(line pipe) |
 |  |  | 7306.20 | – Futterrohre und Steigrohre von der für das Fördern von Öl oder Gas verwendeten Art (casing und tubing) |
 |  | 73.07 | Rohrformstücke, Rohrverschlussstücke und Rohrverbindungsstücke (z. B. Bogen, Muffen), aus Eisen oder Stahl |  |
@@ -1024,7 +1024,7 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  |  |  | – mit Wärmeschutzverkleidung |
 |  | Ex 73.11 | Behälter aus Eisen oder Stahl, für verdichtete oder verflüssigte Gase: |  |
 |  |  |  | – mit einem Fassungsvermögen von mehr als 1.000 l |
-|  | Ex 73.12<sup>(</sup><sup>*)</sup>[^33] | Litzen, Kabel, Seile, Seilschlingen und ähnliche Waren, aus Eisen oder Stahl, ausgenommen isolierte Erzeugnisse für die Elektrotechnik: |  |
+|  | Ex 73.12<sup>(</sup><sup>*)</sup>[^32] | Litzen, Kabel, Seile, Seilschlingen und ähnliche Waren, aus Eisen oder Stahl, ausgenommen isolierte Erzeugnisse für die Elektrotechnik: |  |
 |  |  | Ex 7312.10 | – Litzen, Kabel und Seile: |
 |  |  |  | – Kabel und Seile, überzogen, nicht überzogen oder verzinkt, von der im Energiebereich verwendeten Art |
 |  | Ex 73.26 | Andere Waren aus Eisen oder Stahl: |  |
@@ -1044,9 +1044,9 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  |  |  | – Hülsen oder Rohre für Brennstoffelemente für Kernreaktoren |
 |  | Ex 82.07 | Auswechselbare Werkzeuge zur Verwendung in mechanischen oder nichtmechanischen Handwerkzeugen oder in Werkzeugmaschinen (z. B. zum Pressen, Prägen, Tiefziehen, Gesenkschmieden, Stanzen, Lochen, zum Herstellen von Innen- und Aussengewinden, Bohren, Reiben, Räumen, Fräsen, Drehen, Schrauben), einschliesslich Ziehwerkzeuge und Pressmatrizen zum Ziehen oder Strang- und Fliesspressen von Metallen, und Erd-, Gesteins- oder Tiefbohrwerkzeuge: |  |
 |  |  |  | – Erd-, Gesteins- oder Tiefbohrwerkzeuge: |
-|  |  | 8207.13[^34] | – mit arbeitendem Teil aus Cermets |
+|  |  | 8207.13[^33] | – mit arbeitendem Teil aus Cermets |
 |  |  | 8207.19 | – andere, einschliesslich Teile |
-|  | Ex 83.07<sup>(</sup><sup>*)</sup>[^35] | Schläuche aus unedlen Metallen, auch mit Verschlussstücken oder Verbindungsstücken: |  |
+|  | Ex 83.07<sup>(</sup><sup>*)</sup>[^34] | Schläuche aus unedlen Metallen, auch mit Verschlussstücken oder Verbindungsstücken: |  |
 |  |  |  | – ausschliesslich für Öl- und Gasbohrschächte bestimmt |
 |  | 84.01 | Kernreaktoren; nicht bestrahlte Brennstoffelemente für Kernreaktoren; Maschinen und Apparate für die Isotopentrennung: |  |
 |  | 84.02 | Dampfkessel (Dampferzeuger), ausgenommen Zentralheizungskessel, die sowohl heisses Wasser als auch Niederdruckdampf erzeugen können; Kessel zum Erzeugen von überhitztem Wasser |  |
@@ -1054,11 +1054,11 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  | 84.04 | Hilfsapparate für Kessel der Position 84.02 oder 84.03 (z. B. Vorwärmer, Überhitzer, Russbläser und Rauchgasrückführungen); Kondensatoren für Dampfkraftmaschinen |  |
 |  | 84.05 | Generatorgas- und Wassergaserzeuger, auch mit ihren Gasreinigern; Acetylenentwickler und ähnliche mit Wasser arbeitende Gaserzeuger, auch mit ihren Gasreinigern |  |
 |  | Ex 84.06 | Dampfturbinen: |  |
-|  |  |  | – andere Turbinen[^36] |
+|  |  |  | – andere Turbinen[^35] |
 |  |  | 8406.81<sup>8</sup> | – mit einer Leistung von mehr als 40 MW |
 |  |  | 8406.82<sup>8</sup> | – mit einer Leistung von 40 MW oder weniger |
 |  |  | 8406.90 | – Teile |
-|  | Ex 84.08<sup>(</sup><sup>*)</sup>[^37] | Kolbenverbrennungsmotoren mit Selbstzündung (Diesel- oder Halbdieselmotoren): |  |
+|  | Ex 84.08<sup>(</sup><sup>*)</sup>[^36] | Kolbenverbrennungsmotoren mit Selbstzündung (Diesel- oder Halbdieselmotoren): |  |
 |  |  | Ex 8408.90 | – andere Motoren: |
 |  |  |  | – neu, mit einer Leistung von mehr als 50 kW |
 |  | Ex 84.09 | Teile, erkennbar ausschliesslich oder hauptsächlich für Motoren der Position 84.07 oder 84.08 bestimmt: |  |
@@ -1078,7 +1078,7 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  |  |  | – ausschliesslich für Abfallverbrennungs-, Laboratoriums- und Uransinteröfen bestimmt |
 |  |  | Ex 8417.90 | – Teile: |
 |  |  |  | – ausschliesslich für Abfallverbrennungs-, Laboratoriums- und Uransinteröfen bestimmt |
-|  | Ex 84.18<sup>(</sup><sup>*)</sup>[^38] | Kühl- und Gefrierschränke, Gefrier- und Tiefkühltruhen und andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung, mit elektrischer oder anderer Ausrüstung; Wärmepumpen, ausgenommen Klimageräte der Position 84.15: |  |
+|  | Ex 84.18<sup>(</sup><sup>*)</sup>[^37] | Kühl- und Gefrierschränke, Gefrier- und Tiefkühltruhen und andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung, mit elektrischer oder anderer Ausrüstung; Wärmepumpen, ausgenommen Klimageräte der Position 84.15: |  |
 |  |  |  | – andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung, mit elektrischer oder anderer Ausrüstung; Wärmepumpen: |
 |  |  | 8418.61 | – Kompressionskälteerzeugungs-einrichtungen, bei denen der Kondensator als Wärmeaustauscher ausgebildet ist |
 |  |  | 8418.69 | – andere |
@@ -1087,7 +1087,7 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  |  | 8419.60 | – Apparate und Vorrichtungen für die Luft- oder andere Gasverflüssigung |
 |  |  |  | – andere Apparate und Vorrichtungen: |
 |  |  | 8419.89 | – andere |
-|  | Ex 84.21<sup>(</sup><sup>*)</sup>[^39] | Zentrifugen, einschliesslich Zentrifugaltrockner; Apparate zum Filtrieren oder Reinigen von Flüssigkeiten oder Gasen: |  |
+|  | Ex 84.21<sup>(</sup><sup>*)</sup>[^38] | Zentrifugen, einschliesslich Zentrifugaltrockner; Apparate zum Filtrieren oder Reinigen von Flüssigkeiten oder Gasen: |  |
 |  |  |  | – Apparate zum Filtrieren oder Reinigen von Flüssigkeiten: |
 |  |  | 8421.21 | – zum Filtrieren oder Reinigen von Wasser |
 |  |  |  | – Apparate zum Filtrieren oder Reinigen von Gasen: |
@@ -1116,13 +1116,13 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  |  |  | – für die Aufsuchung und Erschliessung von Öl- und Gasvorkommen |
 |  | Ex 84.31 | Teile, erkennbar ausschliesslich oder hauptsächlich für Maschinen, Apparate und Geräte der Positionen 84.25 bis 84.30 bestimmt: |  |
 |  |  |  | – nur für Maschinen, Apparate und Geräte der einschlägigen Positionen |
-|  | 84.71<sup>(</sup><sup>*)</sup>[^40] | Automatische Datenverarbeitungsmaschinen und ihre Einheiten; magnetische oder optische Schriftleser, Maschinen zum Aufzeichnen von Daten auf Datenträger in Form eines Codes und Maschinen zum Verarbeiten dieser Daten, anderweit weder genannt noch inbegriffen |  |
+|  | 84.71<sup>(</sup><sup>*)</sup>[^39] | Automatische Datenverarbeitungsmaschinen und ihre Einheiten; magnetische oder optische Schriftleser, Maschinen zum Aufzeichnen von Daten auf Datenträger in Form eines Codes und Maschinen zum Verarbeiten dieser Daten, anderweit weder genannt noch inbegriffen |  |
 |  | Ex 84.74 | Maschinen und Apparate zum Sortieren, Sieben, Trennen, Waschen, Zerkleinern, Mahlen, Mischen oder Kneten von Erden, Steinen, Erzen oder anderen festen (auch pulver- oder breiförmigen) mineralischen Stoffen; Maschinen zum Pressen oder Formen von festen mineralischen Brennstoffen, keramischen Massen, Zement, Gips oder anderen pulver- oder breiförmigen mineralischen Stoffen; Maschinen zum Herstellen von Giessformen aus Sand: |  |
 |  |  | 8474.10 | – Maschinen und Apparate zum Sortieren, Sieben, Trennen oder Waschen |
 |  |  | 8474.20 | – Maschinen und Apparate zum Zerkleinern oder Mahlen |
 |  |  | Ex 8474.90 | – Teile: |
 |  |  |  | – aus Eisen oder Stahl, gegossen |
-|  | Ex 84.79<sup>(</sup><sup>*)</sup>[^41] | Maschinen, Apparate und mechanische Geräte mit eigener Funktion, in diesem Kapitel[^42] anderweit weder genannt noch inbegriffen: |  |
+|  | Ex 84.79<sup>(</sup><sup>*)</sup>[^40] | Maschinen, Apparate und mechanische Geräte mit eigener Funktion, in diesem Kapitel[^41] anderweit weder genannt noch inbegriffen: |  |
 |  |  |  | – andere Maschinen, Apparate und Geräte: |
 |  |  | Ex 8479.89 | – andere: |
 |  |  |  | – schreitender hydraulischer Grubenausbau |
@@ -1137,9 +1137,9 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  | Ex 84.83 | Wellen (einschliesslich Nockenwellen und Kurbelwellen) und Kurbeln; Lagergehäuse mit eingebautem Wälzlager; Gleitlager; Lagergehäuse und Lagerschalen; Zahnräder, Zahnstangen, Friktionsräder, Kettenräder und Getriebe, auch in Form von Wechsel- oder Schaltgetrieben oder Drehmomentwandlern; Kugel- oder Rollenrollspindeln; Schwungräder, Riemen- und Seilscheiben (einschliesslich Seilrollenblöcke für Flaschenzüge); Schaltkupplungen und andere Wellenkupplungen (einschliesslich Universalkupplungen): |  |
 |  |  | Ex 8483.40 | – Getriebe, auch in Form von Wechsel- oder Schaltgetrieben oder Drehmomentwandlern; Kugel- oder Rollenrollspindeln |
 |  |  |  | – Übertragungselemente, ausschliesslich für Pumpstangen in der Öl- und Gasindustrie bestimmt |
-|  | Ex 84.84<sup>(</sup><sup>*)</sup>[^43] | Metalloplastische Dichtungen; Sätze oder Zusammenstellungen von Dichtungen verschiedener stofflicher Beschaffenheit, in Beuteln, Kartons oder ähnlichen Umschliessungen; mechanische Dichtungen: |  |
+|  | Ex 84.84<sup>(</sup><sup>*)</sup>[^42] | Metalloplastische Dichtungen; Sätze oder Zusammenstellungen von Dichtungen verschiedener stofflicher Beschaffenheit, in Beuteln, Kartons oder ähnlichen Umschliessungen; mechanische Dichtungen: |  |
 |  |  | 8484.10 | – metalloplastische Dichtungen |
-|  |  | 8484.20<sup>[^44]</sup> | – mechanische Dichtungen |
+|  |  | 8484.20<sup>[^43]</sup> | – mechanische Dichtungen |
 |  | 85.01<sup>(</sup><sup>*)</sup> | Elektromotoren und elektrische Generatoren, ausgenommen Stromerzeugungsaggregate |  |
 |  | 85.02<sup>(</sup><sup>*)</sup> | Stromerzeugungsaggregate und elektrische rotierende Umformer |  |
 |  | 85.03<sup>(</sup><sup>*)</sup> | Teile, erkennbar ausschliesslich oder hauptsächlich für Maschinen der Positionen 85.01 oder 85.02 bestimmt |  |
@@ -1157,7 +1157,7 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  | Ex 85.07<sup>(</sup><sup>*)</sup> | Elektrische Akkumulatoren, einschliesslich Scheider (Separatoren) dafür, auch in quadratischer oder rechteckiger Form: |  |
 |  |  |  | – ausgenommen für den Nichtenergiebereich |
 |  | 85.14 | Elektrische Industrie- und Laboratoriumsöfen, einschliesslich Induktionsöfen und Öfen mit dielektrischer Erwärmung; andere Industrie- und Laboratoriumsapparate zum Warmbehandeln von Stoffen mittels Induktion oder dielektrischer Erwärmung |  |
-|  | Ex 85.26<sup>(</sup><sup>*)</sup>[^45] | Funkmessgeräte (Radargeräte), Funknavigationsgeräte und Funkfernsteuergeräte: |  |
+|  | Ex 85.26<sup>(</sup><sup>*)</sup>[^44] | Funkmessgeräte (Radargeräte), Funknavigationsgeräte und Funkfernsteuergeräte: |  |
 |  |  | 8526.10 | – Funkmessgeräte (Radargeräte) |
 |  |  |  | – andere: |
 |  |  | 8526.91 | – Funknavigationsgeräte |
@@ -1218,7 +1218,7 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  |  | Ex 9015.80 | – andere Instrumente, Apparate und Geräte: |
 |  |  |  | – nur für die Geophysik |
 |  |  | 9015.90 | – Teile und Zubehör |
-|  | Ex 90.26<sup>(</sup><sup>*)</sup>[^46] | Instrumente, Apparate und Geräte zum Messen oder Überwachen von Durchfluss, Füllhöhe, Druck oder anderen veränderlichen Grössen von Flüssigkeiten oder Gasen (z.B. Durchflussmesser, Flüssigkeitsstand- oder Gasstandanzeiger, Manometer, Wärmemengenzähler), ausgenommen Instrumente, Apparate und Geräte der Position 90.14, 90.15, 90.28 oder 90.32: |  |
+|  | Ex 90.26<sup>(</sup><sup>*)</sup>[^45] | Instrumente, Apparate und Geräte zum Messen oder Überwachen von Durchfluss, Füllhöhe, Druck oder anderen veränderlichen Grössen von Flüssigkeiten oder Gasen (z.B. Durchflussmesser, Flüssigkeitsstand- oder Gasstandanzeiger, Manometer, Wärmemengenzähler), ausgenommen Instrumente, Apparate und Geräte der Position 90.14, 90.15, 90.28 oder 90.32: |  |
 |  |  |  | – ausgenommen für die Wasserwirtschaft |
 |  | 90.27 | Instrumente, Apparate und Geräte für physikalische oder chemische Untersuchungen (z. B. Polarimeter, Refraktometer, Spektrometer und Untersuchungsgeräte für Gase oder Rauch); Instrumente, Apparate und Geräte zum Bestimmen der Viskosität, Porosität, Dilatation, Oberflächenspannung oder dergleichen oder für kalorimetrische, akustische oder photometrische Messungen (einschliesslich Belichtungsmesser); Mikrotome |  |
 |  | 90.28 | Gaszähler, Flüssigkeitszähler oder Elektrizitätszähler, einschliesslich Eichzähler dafür |  |
@@ -1234,13 +1234,13 @@ In dieser Anlage bedeutet «Ex», dass die Warenbezeichnung nicht alle Waren der
 |  |  | 9030.31 | – Vielfachmessgeräte |
 |  |  | 9030.39 | – andere |
 |  |  |  | – andere Instrumente, Apparate und Geräte: |
-|  |  | Ex 9030.83[^47] | – andere, mit Registrierungsvorrichtung: |
+|  |  | Ex 9030.83[^46] | – andere, mit Registrierungsvorrichtung: |
 |  |  |  | – für den Energiebereich |
 |  |  | Ex 9030.89 | – andere: |
 |  |  |  | – für den Energiebereich |
 |  |  | Ex 9030.90 | – Teile und Zubehör: |
 |  |  |  | – für den Energiebereich |
-|  | 90.32<sup>(</sup><sup>*)</sup>[^48] | Instrumente, Apparate und Geräte zum Regeln |  |
+|  | 90.32<sup>(</sup><sup>*)</sup>[^47] | Instrumente, Apparate und Geräte zum Regeln |  |
 
 4.
 
@@ -1889,7 +1889,7 @@ Ukraine
 
 Usbekistan
 
-Es folgt die Liste der Abweichungen von den Übergangsmassnahmen nach Staaten[^49].
+Es folgt die Liste der Abweichungen von den Übergangsmassnahmen nach Staaten[^48].
 
 # Beschlüsse<br>zum Vertrag über die Energiecharta
 
@@ -1897,7 +1897,7 @@ Die Europäische Energiechartakonferenz hat folgende Beschlüsse gefasst:
 
 1. Zum Vertrag als Ganzes
 
-Im Falle eines Konflikts zwischen dem Vertrag vom 9. Februar 1920 über Spitzbergen (Svalbard-Vertrag)[^50] und dem Vertrag über die Energiecharta geht der Vertrag über Spitzbergen – unbeschadet der Haltungen der Vertragsparteien hinsichtlich des Svalbard-Vertrags – im Umfang des Konflikts vor. Im Falle eines derartigen Konflikts oder einer Streitigkeit über das Vorliegen eines Konflikts oder über seinen Umfang finden Artikel 16 und Teil V des Vertrags über die Energiecharta keine Anwendung.
+Im Falle eines Konflikts zwischen dem Vertrag vom 9. Februar 1920 über Spitzbergen (Svalbard-Vertrag)[^49] und dem Vertrag über die Energiecharta geht der Vertrag über Spitzbergen – unbeschadet der Haltungen der Vertragsparteien hinsichtlich des Svalbard-Vertrags – im Umfang des Konflikts vor. Im Falle eines derartigen Konflikts oder einer Streitigkeit über das Vorliegen eines Konflikts oder über seinen Umfang finden Artikel 16 und Teil V des Vertrags über die Energiecharta keine Anwendung.
 
 2. Zu Artikel 10 Absatz 7
 
@@ -2139,7 +2139,7 @@ Geschehen zu Lissabon am 17. Dezember 1994.
 
 (Es folgen die Unterschriften)
 
-## Vorläufige Anwendung[^51]
+## Vorläufige Anwendung[^50]
 
 (1) Die Unterzeichner, die nach Artikel 45 Absatz 1 den Vertrag über die Energiecharta vorläufig anwenden, und die Vertragsparteien sind damit einverstanden, diese Änderung bis zu ihrem Inkrafttreten für diese Unterzeichner und Vertragsparteien vorläufig anzuwenden, soweit der vorläufigen Anwendung nicht ihre Verfassung, Gesetze oder sonstige Vorschriften entgegenstehen
 
@@ -2151,14 +2151,15 @@ Geschehen zu Lissabon am 17. Dezember 1994.
 
 (3) Die Unterzeichner und Vertragsparteien können die vorläufige Anwendung dieser Änderung durch eine schriftliche Notifikation an den Verwahrer beenden, in der sie ihre Absicht bekunden, diese Änderung nicht zu ratifizieren, anzunehmen oder zu genehmigen. Die Beendigung der vorläufigen Anwendung wird für die betreffenden Unterzeichner und Vertragsparteien 60 Tage nach Eingang ihrer schriftlichen Notifikation beim Verwahrer wirksam. Die Beendigung der vorläufigen Anwendung des Vertrags über die Energiecharta nach Artikel 45 Absatz 3 Buchstabe a durch einen Unterzeichner gilt mit Wirkung vom gleichen Tag auch als Beendigung der vorläufigen Anwendung dieser Änderung.
 
-## Status der Beschlüsse[^52]
+## Status der Beschlüsse[^51]
 
 Die im Zusammenhang mit der Annahme dieser Änderung angenommenen Beschlüsse sind Bestandteil des Vertrags über die Energiecharta.
 
-## Geltungsbereich am 21. Januar 2010[^53]
+## Geltungsbereich am 11. April 2024[^52]
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan | 22. März | 2013 B | 20. Juni | 2013 |
 | Albanien | 12. Februar | 1998 | 13. Mai | 1998 |
 | Armenien | 19. Januar | 1998 | 19. April | 1998 |
 | Aserbaidschan | 23. Dezember | 1997 | 16. April | 1998 |
@@ -2166,36 +2167,34 @@ Die im Zusammenhang mit der Annahme dieser Änderung angenommenen Beschlüsse si
 | Bosnien und Herzegowina | 17. Mai | 2001 | 16. August | 2001 |
 | Bulgarien | 15. November | 1996 | 16. April | 1998 |
 | Dänemark | 16. Dezember | 1997 | 16. April | 1998 |
-| Deutschland | 16. Dezember | 1997 | 16. April | 1998 |
 | Estland | 4. Mai | 1998 | 2. August | 1998 |
-| Europäische Gemeinschaft | 16. Dezember | 1997 | 16. April | 1998 |
+| Europäische Atomgemeinschaft (Euratom) | 16. Dezember | 1997 | 16. April | 1998 |
+| Europäische Union (EU) | 16. Dezember | 1997 | 16. April | 1998 |
 | Finnland | 16. Dezember | 1997 | 16. April | 1998 |
-| Frankreich | 28. September | 1999 | 27. Dezember | 1999 |
 | Georgien | 12. Juli | 1995 | 16. April | 1998 |
 | Griechenland | 4. September | 1997 | 16. April | 1998 |
 | Irland | 15. April | 1999 | 14. Juli | 1999 |
-| Italien* | 16. Dezember | 1997 | 16. April | 1998 |
+| Island | 20. Juli | 2015 | 18. Oktober | 2015 |
 | Japan | 23. Juli | 2002 | 21. Oktober | 2002 |
+| Jemen | 31. Oktober | 2018 B | 29. Januar | 2019 |
+| Jordanien | 12. September | 2018 B | 11. Dezember | 2018 |
 | Kasachstan | 6. August | 1996 | 16. April | 1998 |
 | Kirgisistan | 7. Juli | 1997 | 16. April | 1998 |
 | Kroatien | 9. Dezember | 1997 | 16. April | 1998 |
 | Lettland | 15. Januar | 1996 | 16. April | 1998 |
 | Liechtenstein | 12. Dezember | 1997 | 16. April | 1998 |
 | Litauen | 14. September | 1998 | 13. Dezember | 1998 |
-| Luxemburg | 27. November | 1997 | 16. April | 1998 |
-| Malta | 10. Juni | 2001 | 9. September | 2001 |
-| Mazedonien | 27. März | 1998 B | 25. Juni | 1998 |
+| Malta | 30. Mai | 2001 | 28. August | 2001 |
 | Moldau | 22. Juni | 1996 | 16. April | 1998 |
 | Mongolei | 19. November | 1999 B | 17. Februar | 2000 |
+| Montenegro | 8. September | 2015 B | 7. Dezember | 2015 |
 | Niederlande | 16. Dezember | 1997 | 16. April | 1998 |
+| Nordmazedonien | 27. März | 1998 B | 25. Juni | 1998 |
 | Österreich | 16. Dezember | 1997 | 16. April | 1998 |
-| Polen* | 24. April | 2001 | 23. Juli | 2001 |
-| Portugal | 16. Dezember | 1997 | 16. April | 1998 |
 | Rumänien | 12. August | 1997 | 16. April | 1998 |
 | Schweden | 16. Dezember | 1997 | 16. April | 1998 |
 | Schweiz | 19. September | 1996 | 16. April | 1998 |
 | Slowakei | 16. Oktober | 1995 | 16. April | 1998 |
-| Slowenien | 10. September | 1997 | 16. April | 1998 |
 | Spanien | 16. Dezember | 1997 | 16. April | 1998 |
 | Tadschikistan | 25. Juni | 1997 | 16. April | 1998 |
 | Tschechische Republik | 17. Juni | 1996 | 16. April | 1998 |
@@ -2208,84 +2207,56 @@ Die im Zusammenhang mit der Annahme dieser Änderung angenommenen Beschlüsse si
 | [tab]Insel Man | 16. Dezember | 1997 | 16. April | 1998 |
 | [tab]Jersey | 16. Dezember | 1997 | 16. April | 1998 |
 | Zypern | 16. Januar | 1998 | 16. April | 1998 |
-| * | Erklärungen siehe hiernach. |  |  |  |
 
-## Erklärungen
-
-Italien
-
-Italien erklärt nach Artikel 26 Absatz 3 Buchstabe b) Ziffer ii), dass es nicht zustimmt, dass eine Streitigkeit zwischen einem Investor und einer Vertragspartei Gegenstand eines internationalen Schieds- oder Vergleichsverfahrens bildet, wenn der Investor bereits:
-
-- a) in dieser Streitigkeit italienische Gerichte oder Verwaltungsgerichte angerufen hat; oder
-- b) ein vorher festgelegtes Streitschlichtungsverfahren eingeleitet hat, das auf die Streitigkeit anwendbar ist.
-
-Diesbezüglich sind zwei Fälle zu unterscheiden:
-
-- 1) wenn das Urteil über die Streitigkeit noch bei den internen Gerichts- oder Vergleichsbehörden hängig ist, kann der Investor sich unter Verzicht auf prozessuale oder andere Handlungen vom Prozess oder Vergleichsverfahren zurückziehen und andere Formen der Streitschlichtung anrufen;
-- 2) wenn das Urteil, oder wenigstens eine vollstreckbare Feststellung, bereits vorliegen, ist ein internationales Schieds- oder Vergleichsverfahren nicht mehr möglich.
-
-Die obigen Feststellungen sind begründet erstens im Prinzip «ne bis in idem» (es muss vermieden werden, dass in derselben Sache zwei Entscheide gefällt werden: ein Schiedsspruch und ein Gerichtsurteil), und zweitens im Prinzip der «*res judi**cata*», welches die Parteien ebenfalls in ihren Beziehungen bindet, es sei denn, es werde von den normalen Rechtsmitteln innerhalb oder ausserhalb des Verfahrens Gebrauch gemacht.
-
-Polen
-
-Artikel 26, Absatz 3, Buchstabe (b) (ii) des Vertrags über die Energiecharta lautet folgendermassen:
-
-«Die Republik Polen hat beschlossen, Anhang ID des Vertrags beizutreten und somit nicht bedingungslos zu gestatten, dass Streitigkeiten zwischen einem ausländischen Anleger und der Republik Polen einem internationalen Schieds- oder Vergleichsgericht unterbreitet wird, falls dieser Streitfall bereits vor einen zuständigen Gerichtshof oder ein Verwaltungsgericht in Polen gebracht wurde oder Gegenstand eines im voraus vereinbarten Schiedsverfahrens im Hinblick auf die Regelung des Streitfalls war.
-
-Die obige Stellungnahme beruht auf dem Grundsatz, dass zwei Urteile zur Beilegung ein und desselben Streitfalls zu vermeiden sind. Nach der polnischen Zivilprozessordnung (ZPO) schließt das Einreichen der Klage beim Gericht erster Instanz automatisch die Möglichkeit aus, im Rahmen eines anderen Verfahrens Rechtsschutz zu erwirken. Gemäß Artikel 203 ZPO kann die Klage ohne die Zustimmung der beklagten Partei noch vor Beginn der Verhandlung zurückgezogen werden, es sei denn, dieser Rückzug käme einer Verzichtserklärung in Bezug auf die Klage gleich. In diesem Falle ist der Rückzug der Klage noch bis zur Urteilsverkündung möglich. Artikel 711 ZPO besagt, dass ein vom Schiedsgericht erlassenes Urteil genau dieselbe Rechtskraft wie ein Gerichtsurteil besitzt, sobald das Gericht seine Vollstreckbarkeit erklärt hat. Eine solche Entscheidung des Schiedsgerichts ist endgültig, was so viel bedeutet wie dass es keine Rekursmöglichkeiten gibt. Artikel 1105, Absatz 2 ZPO sieht die Möglichkeit vor, aufgrund einer Vereinbarung die Rechtsprechung durch polnische Gerichte zugunsten eines im Ausland zusammengetretenen Schiedsgerichts auszuschließen. Nach Absatz 3 dieses Artikels wird das polnische Gericht eine solche Vereinbarung zugunsten eines ausländischen Schiedsgerichts nur anerkennen, wenn die beklagte Partei eine ordentlich gerechtfertigte Klageschrift einreicht, bevor sie zum Wesentlichen des Streitfalls kommt.
-
-Polen ist ferner Mitglied der New Yorker Übereinkunft über die Anerkennung und Vollstreckbarkeit ausländischer Schiedsgerichtsurteile vom 10. Juni 1958.»
-
-[^1]: AS 1998 2734
-[^2]: AS 1998 2733
+[^1]: AS 1998 2733
+[^2]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
 [^3]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
 [^4]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
 [^5]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^6]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^7]: SR 0.515.03
-[^8]: SR 0.814.01
-[^9]: SR 0.814.32
-[^10]: Fassung gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^11]: Eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^12]: Fassung gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^13]: Worte eingefügt gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^14]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^15]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461). Diese Änd. wurde im ganzen Erlass vorgenommen.
-[^16]: Zahl eingefügt druch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^17]: Worte eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^18]: Verweis gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^19]: SR 0.975.2
-[^20]: SR 0.277.12
-[^21]: Fassung gemäss Art. 1 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^22]: SR 0.632.20
-[^23]: SR 0.632.20; Anhang 1A
+[^6]: SR 0.515.03
+[^7]: SR 0.814.01
+[^8]: SR 0.814.32
+[^9]: Fassung gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^10]: Eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^11]: Fassung gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^12]: Worte eingefügt gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^13]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^14]: Worte gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461). Diese Änd. wurde im ganzen Erlass vorgenommen.
+[^15]: Zahl eingefügt druch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^16]: Worte eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^17]: Verweis gemäss Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^18]: SR 0.975.2
+[^19]: SR 0.277.12
+[^20]: Fassung gemäss Art. 1 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^21]: SR 0.632.20
+[^22]: SR 0.632.20; Anhang 1A
+[^23]: Eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
 [^24]: Eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^25]: Eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^26]: Ursprünglich Bst. n.
-[^27]: Ursprünglich Bst. G.
-[^28]: Eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^29]: Ursprünglich Bst. f.
-[^30]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^31]: In der Fassung von 1992 Unterposition 7304 20.
+[^25]: Ursprünglich Bst. n.
+[^26]: Ursprünglich Bst. G.
+[^27]: Eingefügt durch Art. 2 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^28]: Ursprünglich Bst. f.
+[^29]: (*) Ausgenommen für Zivilluftfahrzeuge.
+[^30]: In der Fassung von 1992 Unterposition 7304 20.
+[^31]: (*) Ausgenommen für Zivilluftfahrzeuge.
 [^32]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^33]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^34]: In der Fassung von 1992 Unterpositionen 8207 11 und 12.
-[^35]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^36]: In der Fassung von 1992 Unterposition 8406 19.
+[^33]: In der Fassung von 1992 Unterpositionen 8207 11 und 12.
+[^34]: (*) Ausgenommen für Zivilluftfahrzeuge.
+[^35]: In der Fassung von 1992 Unterposition 8406 19.
+[^36]: (*) Ausgenommen für Zivilluftfahrzeuge.
 [^37]: (*) Ausgenommen für Zivilluftfahrzeuge.
 [^38]: (*) Ausgenommen für Zivilluftfahrzeuge.
 [^39]: (*) Ausgenommen für Zivilluftfahrzeuge.
 [^40]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^41]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^42]: Kapitel 84
-[^43]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^44]: In der Fassung von 1992 keine eigene Unterposition.
+[^41]: Kapitel 84
+[^42]: (*) Ausgenommen für Zivilluftfahrzeuge.
+[^43]: In der Fassung von 1992 keine eigene Unterposition.
+[^44]: (*) Ausgenommen für Zivilluftfahrzeuge.
 [^45]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^46]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^47]: In der Fassung von 1992 Unterposition 9030 81.
-[^48]: (*) Ausgenommen für Zivilluftfahrzeuge.
-[^49]: Die Liste der Abweichungen nach Staaten, in Anlage T eingeschlossen, kann beim SECO, Effingerstr. 31, 3003 Bern bezogen werden.
-[^50]: SR 0.142.115.981
-[^51]: Eingefügt durch Art. 6 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^52]: Eingefügt durch Art. 7 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
-[^53]: Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+[^46]: In der Fassung von 1992 Unterposition 9030 81.
+[^47]: (*) Ausgenommen für Zivilluftfahrzeuge.
+[^48]: Die Liste der Abweichungen nach Staaten, in Anlage T eingeschlossen, kann beim SECO, Effingerstr. 31, 3003 Bern bezogen werden.
+[^49]: SR 0.142.115.981
+[^50]: Eingefügt durch Art. 6 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^51]: Eingefügt durch Art. 7 der Änd. vom 24. April 1998, in Kraft seit 21. Jan. 2010 (AS 2010 3461).
+[^52]: AS 1998 2734; 2002 3837; 2006 4645; 2024 158. Eine aktualisierte Fassung des Geltungsbereichs ist auf der Publikationsplattform des Bundesrechts «Fedlex» unter folgender Adresse veröffentlicht www.fedlex.admin.ch/de/treaty
