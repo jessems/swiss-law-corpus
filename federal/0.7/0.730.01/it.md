@@ -4,14 +4,14 @@ sr: "0.730.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816"
 title: "Protocollo del 17 dicembre 1994 della Carta dell'energia sull'efficienza energetica e sugli aspetti ambientali correlati"
 lang: "it"
-version: "2006-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20060918/it/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20060918-it-xml-2.xml"
+version: "2024-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20240411/it/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20240411-it-xml-2.xml"
 format: "akn"
 ---
 
 0.730.01
 
-RU **1998**2816
+<sup></sup>RU **1998**2816
 
 *Testo originale*
 
@@ -19,7 +19,7 @@ Protocollo<br>della Carta dell’energia sull’efficienza energetica<br>e sugli
 
 Concluso a Lisbona il 17 dicembre 1994<br>Approvato dall’Assemblea federale il 14 dicembre 1995[^1]<br>Ratificato dalla Svizzera con strumento depositato il 19 settembre 1996<br>Entrato in vigore per la Svizzera il 16 aprile 1998
 
-(Stato 18 settembre 2006)
+(Stato 11 aprile 2024)
 
 **Preambolo**
 
@@ -250,7 +250,7 @@ Fatto a Lisbona il giorno diciassette del mese di dicembre dell’anno millenove
 
 Allegato
 
-# Elenco illustrativo e non esaustivo di possibili settori<br>di cooperazione, ai sensi dell’articolo 9
+# Elenco illustrativo e non esaustivo di possibili settori di cooperazione, ai sensi dell’articolo 9
 
 Sviluppo di programmi di efficienza energetica, compresa l’individuazione degli ostacoli e dei potenziali in materia di efficienza energetica ed elaborazione di norme di etichettatura e di efficienza.
 
@@ -331,10 +331,11 @@ Finanziamento:
 - – joint ventures;
 - – cofinanziamento.
 
-Campo d’applicazione il 18 settembre 2006
+Campo d’applicazione l’11 aprile 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan | 22 marzo | 2013 A | 20 giugno | 2013 |
 | Albania | 12 febbraio | 1998 | 13 maggio | 1998 |
 | Armenia | 19 gennaio | 1998 | 19 aprile | 1998 |
 | Austria | 16 dicembre | 1997 | 16 aprile | 1998 |
@@ -343,37 +344,33 @@ Campo d’applicazione il 18 settembre 2006
 | Bosnia e Erzegovina | 17 maggio | 2001 | 16 agosto | 2001 |
 | Bulgaria | 15 novembre | 1996 | 16 aprile | 1998 |
 | Cipro | 15 aprile | 1998 | 15 maggio | 1998 |
-| Comunità europea (CE/UE/CEE) | 16 dicembre | 1997 | 16 aprile | 1998 |
+| Comunità Europea dell’Energia<br> Atomica (Euratom) | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Croazia | 15 settembre | 1998 | 15 ottobre | 1998 |
 | Danimarca | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Estonia | 4 maggio | 1998 | 3 giugno | 1998 |
 | Finlandia | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Francia | 28 settembre | 1999 | 27 dicembre | 1999 |
-| Germania | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Giappone | 25 ottobre | 2002 | 23 gennaio | 2003 |
+| Georgia | 27 aprile | 2004 | 27 maggio | 2004 |
+| Giappone | 25 ottobre | 2002 | 24 novembre | 2002 |
+| Giordania | 12 settembre | 2018 A | 11 dicembre | 2018 |
 | Grecia | 4 settembre | 1997 | 16 aprile | 1998 |
 | Irlanda | 15 aprile | 1999 | 14 luglio | 1999 |
-| Italia | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Kazakstan | 6 agosto | 1996 | 16 aprile | 1998 |
 | Kirghizistan | 7 luglio | 1997 | 16 aprile | 1998 |
 | Lettonia | 5 gennaio | 1999 | 4 febbraio | 1999 |
 | Liechtenstein | 12 dicembre | 1997 | 16 aprile | 1998 |
-| Lituania | 14 settembre | 1998 | 14 ottobre | 1998 |
-| Lussemburgo | 27 novembre | 1997 | 16 aprile | 1998 |
-| Macedonia | 1° settembre | 1998 A | 1° ottobre | 1998 |
-| Malta | 10 giugno | 2001 | 9 settembre | 2001 |
+| Lituania | 14 settembre | 1998 | 13 dicembre | 1998 |
+| Macedonia del Nord | 1° settembre | 1998 A | 1° ottobre | 1998 |
+| Malta | 30 maggio | 2001 | 28 agosto | 2001 |
 | Moldova | 22 giugno | 1996 | 16 aprile | 1998 |
 | Mongolia | 19 novembre | 1999 A | 19 marzo | 2000 |
+| Montenegro | 10 novembre | 2015 A | 10 dicembre | 2015 |
 | Paesi Bassi | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Polonia | 24 aprile | 2001 | 23 luglio | 2001 |
-| Portogallo | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Regno Unito | 16 dicembre | 1997 | 16 aprile | 1998 |
-| [tab]Isola di Man | 16 dicembre | 1997 | 16 aprile | 1998 |
-| [tab]Jersey | 16 dicembre | 1997 | 16 aprile | 1998 |
+| Isola di Man | 16 dicembre | 1997 | 16 aprile | 1998 |
+| Jersey | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Repubblica Ceca | 28 maggio | 1996 | 16 aprile | 1998 |
 | Romania | 12 agosto | 1997 | 16 aprile | 1998 |
 | Slovacchia | 16 ottobre | 1995 | 16 aprile | 1998 |
-| Slovenia | 10 settembre | 1997 | 16 aprile | 1998 |
 | Spagna | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Svezia | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Svizzera | 19 settembre | 1996 | 16 aprile | 1998 |
@@ -382,6 +379,7 @@ Campo d’applicazione il 18 settembre 2006
 | Turkmenistan | 17 luglio | 1997 | 16 aprile | 1998 |
 | Ucraina | 29 ottobre | 1998 | 27 gennaio | 1999 |
 | Ungheria | 8 aprile | 1998 | 7 luglio | 1998 |
+| Unione Europea (UE) | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Uzbekistan | 12 marzo | 1996 | 16 aprile | 1998 |
 
 [^1]: RU 1998 2815
