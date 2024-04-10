@@ -4,26 +4,22 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Trattato del 17 dicembre 1994 sulla Carta dell'energia (con allegati, decisioni e atto finale)"
 lang: "it"
-version: "2010-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20100121/it/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20100121-it-xml-2.xml"
+version: "2024-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20240411/it/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20240411-it-xml-4.xml"
 format: "akn"
 ---
 
 0.730.0
 
+<sup></sup>
+
 Testo originale
 
 Trattato sulla Carta dell’energia
 
-Concluso a Lisbona il 17 dicembre 1994
+Concluso a Lisbona il 17 dicembre 1994<br>Approvato dall’Assemblea federale il 14 dicembre 1995[^1]<br>Ratificato dalla Svizzera con strumento depositato il 19 settembre 1996<br>Entrato in vigore per la Svizzera il 16 aprile 1998
 
-Approvato dall’Assemblea federale il 14 dicembre 1995[^1]
-
-Ratificato dalla Svizzera con strumento depositato il 19 settembre 1996
-
-Entrato in vigore per la Svizzera il 16 aprile 1998
-
-(Stato 21 gennaio 2010)
+(Stato 11 aprile 2024)
 
 Preambolo,
 
@@ -609,7 +605,7 @@ Una controversia tra le Parti contraenti sull’applicazione o l’interpretazio
 <sup>1.</sup> Le disposizioni del presente articolo si applicano agli scambi di materiali e prodotti energetici e attrezzature connesse per il periodo in cui vi sono Parti contraenti non membri dell’OMC[^21].
 
 - 2. a) Gli scambi di materiali e prodotti energetici e attrezzature connesse tra Parti contraenti delle quali almeno una non è membro dell’OMC sono disciplinati, fatte salve le disposizioni di cui alla lettera b) e le eccezioni e le norme di cui all’allegato W, dalle disposizioni dell’accordo OMC applicate relativamente ai materiali e ai prodotti energetici e alle attrezzature connesse, come se tutte le Parti contraenti fossero membri dell’OMC.
-- b) Gli scambi di una Parte contraente che in precedenza faceva parte dell’ex Unione delle Repubbliche socialiste sovietiche possono invece essere disciplinati, fatto salvo il disposto dell’allegato TFU, da un accordo tra due o più di tali Stati fino al 1° dicembre 1999 ovvero fino all’ammissione nell’OMC di detta Parte contraente, se precedente.
+- b) Gli scambi di una Parte contraente che in precedenza faceva parte dell’ex Unione delle Repubbliche socialiste sovietiche possono invece essere disciplinati, fatto salvo il disposto dell’allegato TFU, da un accordo tra due o più di tali Stati fino al 1 dicembre 1999 ovvero fino all’ammissione nell’OMC di detta Parte contraente, se precedente.
 - 3. a) Ogni firmatario del presente trattato ed ogni Stato o organizzazione regionale di integrazione economica che aderisce al presente trattato anteriormente al 24 aprile 1998, alla data della firma o del deposito del suo strumento di adesione fornisce al Segretariato un elenco di tutte le tariffe e degli altri oneri applicati ai materiali e ai prodotti energetici in concomitanza dell’importazione o dell’esportazione, indicando il livello applicato alla data della firma o del deposito. Ogni firmatario del presente trattato ed ogni Stato o organizzazione regionale di integrazione economica che aderisce al presente trattato anteriormente al 24 aprile 1998, fornisce in tale data al Segretariato un elenco di tutte le tariffe e degli altri oneri applicati alle attrezzature del settore energetico al momento dell’importazione o esportazione, indicando il livello applicato a tale data.
 - b) Ogni Stato o organizzazione regionale di integrazione economica che aderisce al presente trattato a far data dal 24 aprile 1998, alla data del deposito del suo strumento di adesione fornisce al Segretariato un elenco di tutte le tariffe e degli altri oneri applicati ai materiali e prodotti energetici e alle attrezzature connesse in concomitanza dell’importazione o dell’esportazione, indicando il livello applicato alla data del deposito.
 
@@ -665,19 +661,7 @@ La Conferenza della Carta provvisoria, alla sua prima riunione, inizia ad esamin
 
 <sup>1.</sup> Riconoscendo la necessità di un periodo di tempo per adeguarsi ai requisiti di un’economia di mercato, una Parte contraente elencata nell’allegato T può sospendere temporaneamente il pieno adempimento dei suoi obblighi derivanti da una qualsiasi o più delle seguenti disposizioni del presente Trattato, fatte salve le condizioni di cui ai paragrafi da 3 a 6:
 
-Articolo 6 paragrafi 2 e 5
-
-Articolo 7 paragrafo 4
-
-Articolo 9 paragrafo 1
-
-Articolo 10 paragrafo 7 –misure specifiche
-
-Articolo 14 paragrafo 1, lettera d) –unicamente per quanto riguarda il trasferimento dei redditi non spesi
-
-Articolo 20 paragrafo 3
-
-Articolo 22 paragrafi 1 e 3.
+Articolo 6 paragrafi 2 e 5,<br>Articolo 7 paragrafo 4,<br>Articolo 9 paragrafo 1,<br>Articolo 10 paragrafo 7 –misure specifiche,<br>Articolo 14 paragrafo 1, lettera d) –unicamente per quanto riguarda il trasferimento dei redditi non spesi,<br>Articolo 20 paragrafo 3,<br>Articolo 22 paragrafi 1 e 3.
 
 <sup>2.</sup> Le altre Parti contraenti assistono qualsiasi Parte contraente che abbia sospeso il pieno adempimento ai sensi del paragrafo 1, a realizzare le condizioni per poter porre fine alla sospensione. L’assistenza è fornita nella forma da esse considerata più efficace a far fronte alle necessità notificate ai sensi del paragrafo 4, lettera c), comprese, ove opportuno, intese bilaterali o multilaterali.
 
@@ -1056,8 +1040,6 @@ Il termine «Ex» di cui al presente allegato sta ad indicare che la descrizione
 |  |  |  | – Cartucce o tubi utilizzati per elementi combustibili nucleari |
 |  | Ex 82.07 | Utensili intercambiabili per utensileria a mano, anche meccanica o per macchine utensili (per esempio: per imbutire, stampare, punzonare, maschiare, filettare, forare, alesare, scanalare, fresare, tornire, avvitare) comprese le filiere per trafilare o estrudere i metalli, nonché gli utensili di perforazione o di sondaggio |  |
 |  |  |  | – Utensili di perforazione o di sondaggio: |
-|  |  |  | [tab] |
-|  |  |  | [tab] |
 |  |  | 8207.13[^33] | – Con parte operante di cermet |
 |  |  | 8207.19 | – Altri, comprese le parti |
 |  | Ex 83.07<sup>(</sup><sup>*</sup><sup>)</sup>[^34] | Tubi flessibili di metalli comuni, anche con i loro accessori |  |
@@ -1145,8 +1127,6 @@ Il termine «Ex» di cui al presente allegato sta ad indicare che la descrizione
 |  |  | 8481.80 | – Altri oggetti di rubinetteria e organi simili |
 |  |  | 8481.90 | – Parti |
 |  | Ex 84.83 | Alberi di trasmissione (compresi gli alberi a camme e gli alberi a gomito) e manovelle; supporti e cuscinetti a strisciamento; ingranaggi e ruote di frizione; alberi filettati a sfere o a rulli; riduttori, moltiplicatori e variatori di velocità, compresi i convertitori di coppia; volani e pulegge, comprese le carrucole a staffa; innesti ed organi di accoppiamento, compresi i giunti di articolazione. |  |
-|  |  |  | [tab] |
-|  |  |  | [tab] |
 |  |  | Ex 8483.40 | – Ingranaggi e ruote di frizione, escluse le ruote semplici e gli altri organi elementari di trasmissione; alberi filettati a sfere o a rulli; riduttori, moltiplicatori e variatori di velocità, compresi i convertitori di coppia |
 |  |  |  | – Elementi di trasmissione utilizzati esclusivamente in unità di pompaggio con aste di perforazione «sucker rod» destinati all’industria estrattiva del petrolio e del gas |
 |  | Ex 84.84<sup>(</sup><sup>*</sup><sup>)</sup>[^40] | Guarnizioni metalloplastiche; serie o assortimenti di guarnizioni di composizione diversa, presentati in involucri, buste o imballaggi simili; giunti di tenuta stagna meccanici |  |
@@ -1178,7 +1158,6 @@ Il termine «Ex» di cui al presente allegato sta ad indicare che la descrizione
 |  |  | 8532.10 | – Condensatori fissi costruiti per le reti elettriche di 50/60 Hz e capaci di assorbire una potenza reattiva uguale o superiore a 0,5 kvar (condensatori di potenza) |
 |  | 85.35 | Apparecchi per l’interruzione, il sezionamento, la protezione, la diramazione, l’allacciamento o il collegamento dei circuiti elettrici (per esempio: interruttori, commutatori, interruttori di sicurezza, scaricatori, limitatori di tensione, limitatori di sovracorrente, prese di corrente, cassette di giunzione) per una tensione superiore a 1000 V. |  |
 |  | 85.36 | Apparecchi per l’interruzione, il sezionamento, la protezione, la diramazione, l’allacciamento o il collegamento dei circuiti elettrici (per esempio: interruttori, commutatori, relè, interruttori di sicurezza, limitatori di sovracorrente, spine e prese di corrente, portalampade, cassette di giunzione) per una tensione inferiore o uguale a 1000 V. |  |
-|  |  |  | [tab] |
 |  |  | Ex 8536.10 | – Fusibili ed interruttori di sicurezza a fusibili |
 |  |  |  | – Per un’intensità superiore a <br>63 A |
 |  |  | Ex 8536.20 | – Interruttori automatici |
@@ -1214,8 +1193,6 @@ Il termine «Ex» di cui al presente allegato sta ad indicare che la descrizione
 |  |  |  | – Altri, azionati da motore a pistone con accensione a scintilla: |
 |  |  | Ex 8704.31 | – Di peso a pieno carico inferiore o uguale a 5 t |
 |  |  |  | – Appositamente costruiti per il trasporto di prodotti a forte radioattività |
-|  |  |  | [tab] |
-|  |  |  | [tab] |
 |  |  | Ex 8704.32 | – Di peso a pieno carico superiore a 5 t |
 |  |  |  | – Appositamente costruiti per il trasporto di prodotti a forte radioattività |
 |  | Ex 87.05 | Autoveicoli per usi speciali, diversi da quelli costruiti principalmente per il trasporto di persone o di merci (per esempio: carro attrezzi, gru-automobili, autopompe antincendio, autocarri betoniere, autospazzatrici, autoveicoli spanditori, autocarri-officina, autovetture radiologiche) |  |
@@ -1244,8 +1221,6 @@ Il termine «Ex» di cui al presente allegato sta ad indicare che la descrizione
 |  | Ex 90.30<sup>(</sup><sup>*</sup><sup>)</sup>[^44] | Oscilloscopi, analizzatori di spettro e altri strumenti ed apparecchi per la misura o il controllo di grandezze elettriche; strumenti ed apparecchi per la misura o la rilevazione delle radiazioni alfa, beta, gamma, X, cosmiche o di altre radiazioni ionizzanti. |  |
 |  |  | Ex 9030.10 | – Strumenti ed apparecchi per la misura o la rilevazione di radiazioni ionizzanti |
 |  |  |  | – Destinati al settore energetico |
-|  |  |  | [tab] |
-|  |  |  | [tab] |
 |  |  |  | – Altri strumenti ed apparecchi per la misura o il controllo della tensione, dell’intensità, della resistenza o della potenza, senza dispositivo registratore |
 |  |  | 9030.31 | – Multimetri |
 |  |  | 9030.39 | – Altri |
@@ -1317,7 +1292,7 @@ Qualsiasi misura relativa agli investimenti che incide sugli scambi commerciali,
 
 7. Allegato N
 
-# Elenco delle Parti contraenti che chiedono almeno<br>3 aree distinte interessate ad un transito
+# Elenco delle Parti contraenti che chiedono almeno 3 aree distinte interessate ad un transito
 
 (ai sensi dell’articolo 7, paragrafo 10, lettera a))
 
@@ -1335,7 +1310,7 @@ VC
 
 ID
 
-# Elenco delle Parti contraenti che non consentono<br>ad un investitore di sottoporre la stessa controversia<br>all’arbitrato internazionale in una fase successiva,<br>ai sensi dell’articolo 26
+# Elenco delle Parti contraenti che non consentono ad un investitore di sottoporre la stessa controversia all’arbitrato internazionale in una fase successiva, ai sensi dell’articolo 26
 
 (ai sensi dell’articolo 26, paragrafo 3, lettera b), punto i))
 
@@ -1391,7 +1366,7 @@ ID
 
 IA
 
-# Elenco delle Parti contraenti che non consentono<br>ad un investitore o parte contraente di sottoporre<br>ad arbitrato internazionale una controversia riguardante l’ultima frase dell’articolo 10, paragrafo 1
+# Elenco delle Parti contraenti che non consentono ad un investitore o parte contraente di sottoporre ad arbitrato internazionale una controversia riguardante l’ultima frase dell’articolo 10, paragrafo 1
 
 (ai sensi degli articoli 26, paragrafo 3, lettera c) e 27, paragrafo 2)
 
@@ -1636,7 +1611,6 @@ Le seguenti disposizioni dell’accordo OMC non sono applicabili ai sensi dell�
 | [tab]x) | [tab]Decisione sulla revisione dell’articolo 17, paragrafo 6 dell’accordo sull’applicazione dell’articolo VI dell’accordo generale sulle tariffe doganali e sul commercio 1994 |
 | [tab]xi) | [tab]Dichiarazione sulla risoluzione delle controversie ai sensi dell’accordo sull’applicazione dell’articolo VI dell’accordo generale sulle tariffe doganali e sul commercio 1994 o della parte V dell’accordo sulle sovvenzioni e sulle misure compensative |
 | [tab]xii) | [tab]Decisione relativa ai casi in cui le amministrazioni doganali hanno motivo di dubitare della veridicità o della correttezza del valore dichiarato |
-| [tab] | [tab] |
 | [tab]xiii) | [tab]Decisione sui testi relativi ai valori minimi e alle importazioni effettuate da agenti esclusivi, distributori esclusivi e concessionari esclusivi |
 | [tab]xiv) | [tab]Decisione sulle disposizioni istituzionali per quanto riguarda l’accordo generale sugli scambi di servizi |
 | [tab]xv) | [tab]Decisione relativa ad alcune procedure di risoluzione delle controversie per quanto riguarda l’accordo generale sugli scambi di servizi |
@@ -1715,7 +1689,7 @@ Le seguenti disposizioni dell’accordo OMC non sono applicabili ai sensi dell�
 
 TFU
 
-# Disposizioni riguardanti gli accordi commerciali<br>tra Stati che erano parti costituenti<br>dell’ex Unione delle Repubbliche socialiste sovietiche
+# Disposizioni riguardanti gli accordi commerciali tra Stati che erano parti costituenti dell’ex Unione delle Repubbliche socialiste sovietiche
 
 (ai sensi dell’articolo 29, paragrafo 2, lettera b))
 
@@ -2175,10 +2149,11 @@ Fatto a Lisbona il diciassettesimo giorno del mese di dicembre dell’anno mille
 
 Le decisioni adottate in relazione all’adozione della presente modifica costituiscono parte integrante del trattato sulla Carta dell’energia.
 
-# Campo d’applicazione il 18 settembre 2006[^50]
+# Campo d’applicazione l’11 aprile 2024[^50]
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan | 22 marzo | 2013 A | 20 giugno | 2013 |
 | Albania | 12 febbraio | 1998 | 13 maggio | 1998 |
 | Armenia | 19 gennaio | 1998 | 19 aprile | 1998 |
 | Austria | 16 dicembre | 1997 | 16 aprile | 1998 |
@@ -2188,37 +2163,33 @@ Le decisioni adottate in relazione all’adozione della presente modifica costit
 | Bulgaria | 15 novembre | 1996 | 16 aprile | 1998 |
 | Ceca, Repubblica | 17 giugno | 1996 | 16 aprile | 1998 |
 | Cipro | 16 gennaio | 1998 | 16 aprile | 1998 |
-| Comunità europea (CE/EU/CEE) | 16 dicembre | 1997 | 16 aprile | 1998 |
+| Comunità Europea dell’Energia<br> Atomica (Euratom) | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Croazia | 9 dicembre | 1997 | 16 aprile | 1998 |
 | Danimarca | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Estonia | 4 maggio | 1998 | 2 agosto | 1998 |
 | Finlandia | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Francia | 28 settembre | 1999 | 27 dicembre | 1999 |
 | Georgia | 12 luglio | 1995 | 16 aprile | 1998 |
-| Germania | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Giappone | 23 luglio | 2002 | 21 ottobre | 2002 |
+| Giordania | 12 settembre | 2018 A | 11 dicembre | 2018 |
 | Grecia | 4 settembre | 1997 | 16 aprile | 1998 |
 | Irlanda | 15 aprile | 1999 | 14 luglio | 1999 |
-| Italia* | 16 dicembre | 1997 | 16 aprile | 1998 |
+| Islanda | 20 luglio | 2015 | 18 ottobre | 2015 |
 | Kazakstan | 6 agosto | 1996 | 16 aprile | 1998 |
 | Kirghizistan | 7 luglio | 1997 | 16 aprile | 1998 |
 | Lettonia | 15 gennaio | 1996 | 16 aprile | 1998 |
 | Liechtenstein | 12 dicembre | 1997 | 16 aprile | 1998 |
 | Lituania | 14 settembre | 1998 | 13 dicembre | 1998 |
-| Lussemburgo | 27 novembre | 1997 | 16 aprile | 1998 |
-| Macedonia | 27 marzo | 1998 A | 25 giugno | 1998 |
-| Malta | 10 giugno | 2001 | 9 settembre | 2001 |
+| Macedonia del Nord | 27 marzo | 1998 A | 25 giugno | 1998 |
+| Malta | 30 maggio | 2001 | 28 agosto | 2001 |
 | Moldova | 22 giugno | 1996 | 16 aprile | 1998 |
 | Mongolia | 19 novembre | 1999 A | 17 febbraio | 2000 |
+| Montenegro | 8 settembre | 2015 A | 7 dicembre | 2015 |
 | Paesi Bassi | 16 dicembre | 1997 | 16 aprile | 1998 |
-| Polonia* | 24 aprile | 2001 | 23 luglio | 2001 |
-| Portogallo | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Regno Unito | 16 dicembre | 1997 | 16 aprile | 1998 |
-| [tab]Isola di Man | 16 dicembre | 1997 | 16 aprile | 1998 |
-| [tab]Jersey | 16 dicembre | 1997 | 16 aprile | 1998 |
+| Isola di Man | 16 dicembre | 1997 | 16 aprile | 1998 |
+| Jersey | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Romania | 12 agosto | 1997 | 16 aprile | 1998 |
 | Slovacchia | 16 ottobre | 1995 | 16 aprile | 1998 |
-| Slovenia | 10 settembre | 1997 | 16 aprile | 1998 |
 | Spagna | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Svezia | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Svizzera | 19 settembre | 1996 | 16 aprile | 1998 |
@@ -2227,36 +2198,9 @@ Le decisioni adottate in relazione all’adozione della presente modifica costit
 | Turkmenistan | 17 luglio | 1997 | 16 aprile | 1998 |
 | Ucraina | 29 ottobre | 1998 | 27 gennaio | 1999 |
 | Ungheria | 8 aprile | 1998 | 7 luglio | 1998 |
+| Unione europea (UE) | 16 dicembre | 1997 | 16 aprile | 1998 |
 | Uzbekistan | 12 marzo | 1996 | 16 aprile | 1998 |
-| * | Riserve e dichiarazioni, vedi qui appresso. |  |  |  |
-
-## Riserve e dichiarazioni
-
-Italia
-
-All’atto del deposito dello strumento di ratifica del Trattato sulla Carta Europea dell’Energia e ai sensi dell’art. 26, comma 3, lettera b, sub ii), l’Italia effettua la seguente dichiarazione:
-
-«L’Italia, ai sensi dell’articolo 26, comma 3, lettera b, sub ii), dichiara di non prestare il consenso a sottoporre le controversie, sorte tra un investitore ed una Parte contraente, all’arbitrato o alla conciliazione internazionale, allorché l’investitore stesso abbia già sottoposto la controversia:
-
-- a) alle Corti o ai tribunali amministrativi italiani;
-- b) o abbia esperito una procedura applicabile per la soluzione della controversia già concordata in precedenza.
-
-A tal proposito occorre distinguere due ipotesi:
-
-- 1) se il giudizio sulla controversia è ancora pendente davanti ad organi giurisdizionali o di conciliazione interni, l’investitore potrà abbandonare, con la rinuncia processuale od extraprocessuale, l’azione giurisdizionale o la procedura arbitrale, ricorrendo ad altre forme di ipotesi conciliativa;
-- 2) se, sulla controversia, sia già intervenuto un giudicato o comunque un accertamento avente natura esecutiva non può più essere ammessa una conciliazione o arbitrato internazionale.
-
-Le affermazioni sopra esposte trovano la loro ragione sia nel principio del *«ne bis in idem»*(evitandosi che sulla stessa istanza siano emessi due giudicati: lodo e sentenza), sia in quello della incontrovertibilità del *decisum*, che fa stato anche nei rapporti sostanziali tra le parti, salva la possibilità per le stesse, nell’ambito processuale ed in quello extraprocessuale, di esperire i normali mezzi di impugnativa».
-
-Polonia
-
-Conformemente alle disposizioni dell’articolo 26 paragrafo 3 lettera b (ii) del Trattato:
-
-«La Repubblica di Polonia ha deciso d’essere inclusa nell’allegato ID della Carta e di conseguenza di non autorizzare incondizionatamente il deferimento di una controversia tra un investitore estero e la Repubblica di Polonia all’arbitrato internazionale o alla conciliazione internazionale qualora la controversia sia già stata sottoposta a una corte competente o a un tribunale amministrativo polacco, o a una procedura d’arbitrato precedentemente pattuita al fine di dirimere la controversia.
-
-La posizione di cui sopra poggia sul principio volto ad evitare che due sentenze vengano pronunciate in merito a una stessa controversia. Nell’ambito del Codice polacco di procedura civile (CPC), la citazione in giudizio di prima istanza esclude la possibilità di ricerca di una protezione legale in un altro procedimento o per mezzo di un’altra azione. Secondo l’articolo 203 CPC, la citazione in giudizio può essere revocata senza il consenso della persona citata a comparire prima dell’inizio delle udienze, salvo che la revoca non sottostia alla condizione di rinuncia reciproca a qualsivoglia pretesa. In questo caso, la revoca della citazione è possibile fino alla pronuncia della sentenza. L’articolo 7111 CPC dispone che una sentenza o una decisione emessa da una corte arbitrale ha giuridicamente lo stesso valore di una sentenza del tribunale appena questo ne riconosce il giudicato. Una siffatta decisione arbitrale è definitiva e preclude quindi qualsiasi possibilità di procedimento in appello. L’articolo 1105, secondo comma CPC prevede la possibilità di escludere per mutuo accordo la giurisdizione dei tribunali polacchi in favore di una corte arbitrale all’estero. Tuttavia, secondo il terzo comma di questo articolo, il tribunale polacco deve tener conto di un tale accordo vertente su una corte arbitrale estera soltanto se il convenuto presenta una comparsa di risposta debitamente giustificata vertente sul merito della causa.
-
-Inoltre, la Polonia è parte alla Convenzione di Nuova York del 10 giugno 1958 sul riconoscimento e l’esecuzione delle sentenze arbitrali estere.»
+| Yemen | 31 ottobre | 2018 A | 29 gennaio | 2019 |
 
 [^1]: RU 1998 2734 RU 1998 2733
 [^2]: Nuovo testo della parte di frase giusta l'art. 2 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
@@ -2307,4 +2251,4 @@ Inoltre, la Polonia è parte alla Convenzione di Nuova York del 10 giugno 1958 s
 [^47]: RS 0.142.115.981
 [^48]: Introdotta dall'art. 6 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
 [^49]: Introdotta dall'art. 7 dell'emendamento del 24 apr. 1998, in vigore dal 21 gen. 2010 (RU 2010 3461).
-[^50]: Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+[^50]: RU 1998 2734; 2002 3837; 2006 4645; 2024 158. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty
