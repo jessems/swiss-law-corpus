@@ -4,8 +4,8 @@ sr: "0.730.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816"
 title: "Energiechartaprotokoll vom 17. Dezember 1994 über Energieeffizienz und damit verbundene Umweltaspekte"
 lang: "de"
-version: "2006-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20060918/de/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20060918-de-xml-2.xml"
+version: "2024-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20240411/de/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20240411-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Energiechartaprotokoll <br>über Energieeffizienz und damit verbundene <br>Umwel
 
 Abgeschlossen in Lissabon am 17. Dezember 1994<br>Von der Bundesversammlung genehmigt am 14. Dezember 1995[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 19. September 1996<br>In Kraft getreten für die Schweiz am 16. April 1998
 
-(Stand am 18. September 2006)
+(Stand am 11. April 2024)
 
 **Präambel**
 
@@ -329,10 +329,11 @@ Finanzierung:
 - – Gemeinschaftsunternehmen (Joint-Ventures);
 - – Mitfinanzierung.
 
-Geltungsbereich am 18. September 2006
+Geltungsbereich am 11. April 2024
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan | 22. März | 2013 B | 20. Juni | 2013 |
 | Albanien | 12. Februar | 1998 | 13. Mai | 1998 |
 | Armenien | 19. Januar | 1998 | 19. April | 1998 |
 | Aserbaidschan | 23. Dezember | 1997 | 16. April | 1998 |
@@ -340,35 +341,32 @@ Geltungsbereich am 18. September 2006
 | Bosnien und Herzegowina | 17. Mai | 2001 | 16. August | 2001 |
 | Bulgarien | 15. November | 1996 | 16. April | 1998 |
 | Dänemark | 16. Dezember | 1997 | 16. April | 1998 |
-| Deutschland | 16. Dezember | 1997 | 16. April | 1998 |
-| EG/EWG/EU | 16. Dezember | 1997 | 16. April | 1998 |
+| Europäische <br>Atomgemeinschaft (Euratom) | 16. Dezember | 1997 | 16. April | 1998 |
+| Europäische Union (EU) | 16. Dezember | 1997 | 16. April | 1998 |
 | Estland | 4. Mai | 1998 | 3. Juni | 1998 |
 | Finnland | 16. Dezember | 1997 | 16. April | 1998 |
-| Frankreich | 28. September | 1999 | 27. Dezember | 1999 |
+| Georgien | 27. April | 2004 | 27. Mai | 2004 |
 | Griechenland | 4. September | 1997 | 16. April | 1998 |
 | Irland | 15. April | 1999 | 14. Juli | 1999 |
-| Italien | 16. Dezember | 1997 | 16. April | 1998 |
-| Japan | 25. Oktober | 2002 | 23. Januar | 2003 |
+| Japan | 25. Oktober | 2002 | 24. November | 2002 |
+| Jordanien | 12. September | 2018 B | 11. Dezember | 2018 |
 | Kasachstan | 6. August | 1996 | 16. April | 1998 |
 | Kirgisistan | 7. Juli | 1997 | 16. April | 1998 |
 | Kroatien | 15. September | 1998 | 15. Oktober | 1998 |
 | Lettland | 5. Januar | 1999 | 4. Februar | 1999 |
 | Liechtenstein | 12. Dezember | 1997 | 16. April | 1998 |
-| Litauen | 14. September | 1998 | 14. Oktober | 1998 |
-| Luxemburg | 27. November | 1997 | 16. April | 1998 |
-| Malta | 10. Juni | 2001 | 9. September | 2001 |
-| Mazedonien | 1. September | 1998 B | 1. Oktober | 1998 |
+| Litauen | 14. September | 1998 | 13. Dezember | 1998 |
+| Malta | 30. Mai | 2001 | 28. August | 2001 |
 | Moldau | 22. Juni | 1996 | 16. April | 1998 |
 | Mongolei | 19. November | 1999 B | 19. März | 2000 |
+| Montenegro | 10. November | 2015 B | 10. Dezember | 2015 |
 | Niederlande | 16. Dezember | 1997 | 16. April | 1998 |
+| Nordmazedonien | 1. September | 1998 B | 1. Oktober | 1998 |
 | Österreich | 16. Dezember | 1997 | 16. April | 1998 |
-| Polen | 24. April | 2001 | 23. Juli | 2001 |
-| Portugal | 16. Dezember | 1997 | 16. April | 1998 |
 | Rumänien | 12. August | 1997 | 16. April | 1998 |
 | Schweden | 16. Dezember | 1997 | 16. April | 1998 |
 | Schweiz | 19. September | 1996 | 16. April | 1998 |
 | Slowakei | 16. Oktober | 1995 | 16. April | 1998 |
-| Slowenien | 10. September | 1997 | 16. April | 1998 |
 | Spanien | 16. Dezember | 1997 | 16. April | 1998 |
 | Tadschikistan | 25. Juni | 1997 | 16. April | 1998 |
 | Tschechische Republik | 28. Mai | 1996 | 16. April | 1998 |
