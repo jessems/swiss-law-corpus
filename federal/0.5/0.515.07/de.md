@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Übereinkommen vom 10. April 1972 über das Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung solcher Waffen"
 lang: "de"
-version: "2020-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20200522/de/xml/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20200522-de-xml-2.xml"
+version: "2024-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20240411/de/xml/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20240411-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Gemeinsame deutsche Übersetzung
 
 Abgeschlossen in London, Moskau und Washington am 10. April 1972 <br>Von der Bundesversammlung genehmigt am 26. Juni 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 4. Mai 1976 <br>In Kraft getreten für die Schweiz am 4. Mai 1976
 
-(Stand am 22. Mai 2020)
+(Stand am 11. April 2024)
 
 Die Vertragsstaaten dieses Übereinkommens
 
@@ -130,7 +130,7 @@ Geschehen in drei Ausfertigungen zu London, Moskau und Washington am zehnten Apr
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 22. Mai 2020
+Geltungsbereich am 11. April 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -166,7 +166,7 @@ Geltungsbereich am 22. Mai 2020
 | Chile | 22. April | 1980 | 22. April | 1980 |
 | China | 15. November | 1984 B | 15. November | 1984 |
 | [tab]Hongkong | 20. Juni | 1997 | 26. März | 1975 |
-| Cook-Inseln | 4. Dezember | 2008 B | 4. Dezember | 2008 |
+| Chinesisches Taipei (Taiwan) | 9. Februar | 1973 | 26. März | 1975 |
 | Costa Rica | 17. Dezember | 1973 | 26. März | 1975 |
 | Côte d’Ivoire | 23. März | 2016 | 23. März | 2016 |
 | Dänemark | 1. März | 1973 | 26. März | 1975 |
@@ -245,9 +245,11 @@ Geltungsbereich am 22. Mai 2020
 | Montenegro | 9. Januar | 2007 N | 3. Juni | 2006 |
 | Mosambik | 29. März | 2011 B | 29. März | 2011 |
 | Myanmar | 1. Dezember | 2014 | 1. Dezember | 2014 |
+| Namibia | 25. Februar | 2022 B | 25. Februar | 2022 |
 | Nauru | 5. März | 2013 B | 5. März | 2013 |
 | Nepal | 4. November | 2016 | 4. November | 2016 |
 | Neuseeland | 13. Dezember | 1972 | 26. März | 1975 |
+| Cook-Inseln | 4. Dezember | 2008 B | 4. Dezember | 2008 |
 | Nicaragua | 7. August | 1975 | 7. August | 1975 |
 | Niederlande | 22. Juni | 1981 | 22. Juni | 1981 |
 | Aruba | 1. Januar | 1986 | 22. Juni | 1981 |
@@ -256,6 +258,7 @@ Geltungsbereich am 22. Mai 2020
 | Sint Maarten | 22. Juni | 1981 | 22. Juni | 1981 |
 | Niger | 23. Juni | 1972 | 26. März | 1975 |
 | Nigeria | 3. Juli | 1973 | 26. März | 1975 |
+| Niue | 14. Juni | 2018 B | 14. Juni | 2018 |
 | Nordmazedonien | 26. Dezember | 1996 N | 17. September | 1991 |
 | Norwegen | 1. August | 1973 | 26. März | 1975 |
 | Oman | 31. März | 1992 B | 31. März | 1992 |
@@ -296,9 +299,9 @@ Geltungsbereich am 22. Mai 2020
 | St. Vincent und die Grenadinen | 13. Mai | 1999 N | 27. Oktober | 1979 |
 | Südafrika | 3. November | 1975 | 3. November | 1975 |
 | Sudan | 17. Oktober | 2003 B | 17. Oktober | 2003 |
+| Südsudan | 15. Februar | 2023 B | 15. Februar | 2023 |
 | Suriname | 6. Januar | 1993 B | 6. Januar | 1993 |
 | Tadschikistan | 27. Juni | 2005 | 27. Juni | 2005 |
-| Taiwan (Chinesisches Taipei) | 9. Februar | 1973 | 26. März | 1975 |
 | Tansania | 14. August | 2019 | 14. August | 2019 |
 | Thailand | 28. Mai | 1975 | 28. Mai | 1975 |
 | Timor-Leste | 5. Mai | 2003 B | 5. Mai | 2003 |
