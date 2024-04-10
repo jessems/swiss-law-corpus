@@ -4,42 +4,42 @@ sr: "0.730.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816"
 title: "Protocole du 17 décembre 1994 de la Charte de l'énergie sur l'efficacité énergétique et les aspects environnementaux connexes"
 lang: "fr"
-version: "2006-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20060918/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20060918-fr-xml-2.xml"
+version: "2024-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2816_2816_2816/20240411/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2816_2816_2816-20240411-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.730.01
 
-RO **1998**2816
+<sup></sup>RO **1998**2816
 
-*Texte original*
+Texte original
 
 Protocole<br>de la Charte de l’énergie sur l’efficacité énergétique<br>et les aspects environnementaux connexes
 
 Conclu à Lisbonne le 17 décembre 1994<br>Approuvé par l’Assemblée fédérale le 14 décembre 1995[^1]<br>Instrument de ratification déposé par la Suisse le 19 septembre 1996<br>Entré en vigueur pour la Suisse le 16 avril 1998
 
-(Etat le 18 septembre 2006)
+(État le 11 avril 2024)
 
 **Préambule**
 
 Les Parties contractantes au présent protocole,
 
-considérant la Charte européenne de l’énergie adoptée par le moyen du document de clôture de la Conférence de La Haye sur la Charte européenne de l’énergie, signé à La Haye le 17 décembre 1991, et notamment les déclarations y jointes selon lesquelles la coopération est nécessaire dans le domaine de l’efficacité énergétique et de la protection de l’environnement;
+considérant la Charte européenne de l’énergie adoptée par le moyen du document de clôture de la Conférence de La Haye sur la Charte européenne de l’énergie, signé à La Haye le 17 décembre 1991, et notamment les déclarations y jointes selon lesquelles la coopération est nécessaire dans le domaine de l’efficacité énergétique et de la protection de l’environnement,
 
-considérant également le traité sur la Charte de l’énergie[^2], ouvert à la signature du 17 décembre 1994 au 16 juin 1995;
+considérant également le traité sur la Charte de l’énergie[^2], ouvert à la signature du 17 décembre 1994 au 16 juin 1995,
 
-ayant à l’esprit les travaux entrepris par les organisations et les instances internationales dans le domaine de l’efficacité énergétique et des aspects environnementaux du cycle énergétique;
+ayant à l’esprit les travaux entrepris par les organisations et les instances internationales dans le domaine de l’efficacité énergétique et des aspects environnementaux du cycle énergétique,
 
-conscientes de la plus grande sécurité des approvisionnements et des gains économiques et environnementaux générés par la mise en œuvre de mesures d’efficacité énergétique présentant un bon rapport coût-efficacité, et conscientes de l’importance de ces mesures dans la restructuration des économies et l’amélioration des niveaux de vie;
+conscientes de la plus grande sécurité des approvisionnements et des gains économiques et environnementaux générés par la mise en œuvre de mesures d’efficacité énergétique présentant un bon rapport coût-efficacité, et conscientes de l’importance de ces mesures dans la restructuration des économies et l’amélioration des niveaux de vie,
 
-reconnaissant que les améliorations réalisées dans le domaine de l’efficacité énergétique réduisent les effets négatifs du cycle énergétique sur l’environnement, y compris le réchauffement général et l’acidification;
+reconnaissant que les améliorations réalisées dans le domaine de l’efficacité énergétique réduisent les effets négatifs du cycle énergétique sur l’environnement, y compris le réchauffement général et l’acidification,
 
-convaincues que les prix de l’énergie doivent refléter, dans la mesure du possible, un marché concurrentiel, assurant une formation des prix orientée vers le marché, y compris une meilleure prise en compte des coûts et avantages environnementaux, et reconnaissant qu’une telle formation des prix est essentielle pour réaliser des progrès dans le domaine de l’efficacité énergétique et de la protection de l’environnement;
+convaincues que les prix de l’énergie doivent refléter, dans la mesure du possible, un marché concurrentiel, assurant une formation des prix orientée vers le marché, y compris une meilleure prise en compte des coûts et avantages environnementaux, et reconnaissant qu’une telle formation des prix est essentielle pour réaliser des progrès dans le domaine de l’efficacité énergétique et de la protection de l’environnement,
 
-ayant conscience du rôle essentiel joué par le secteur privé, y compris les petites et moyennes entreprises, dans la promotion et la mise en œuvre de mesures d’efficacité énergétique, et désireuses d’assurer un cadre institutionnel favorable aux investissements économiquement viables dans le domaine de l’efficacité énergétique;
+ayant conscience du rôle essentiel joué par le secteur privé, y compris les petites et moyennes entreprises, dans la promotion et la mise en œuvre de mesures d’efficacité énergétique, et désireuses d’assurer un cadre institutionnel favorable aux investissements économiquement viables dans le domaine de l’efficacité énergétique,
 
-reconnaissant que les formes commerciales de coopération peuvent éventuellement devoir être complétées par une coopération intergouvernementale, en particulier dans le domaine de la formulation de la politique énergétique et de l’analyse ainsi que dans d’autres domaines essentiels à l’amélioration de l’efficacité énergétique mais qui ne se prêtent pas à un financement privé; et
+reconnaissant que les formes commerciales de coopération peuvent éventuellement devoir être complétées par une coopération intergouvernementale, en particulier dans le domaine de la formulation de la politique énergétique et de l’analyse ainsi que dans d’autres domaines essentiels à l’amélioration de l’efficacité énergétique mais qui ne se prêtent pas à un financement privé, et
 
 désireuses de mener une action commune coordonnée dans le domaine de l’efficacité énergétique et de la protection de l’environnement et d’adopter un protocole créant un cadre pour l’utilisation la plus économique et la plus efficace possible de l’énergie,
 
@@ -64,8 +64,8 @@ Les objectifs du présent protocole sont:
 Tels qu’ils sont employés dans le présent protocole, les termes qui suivent ont la signification indiquée ci-après:
 
 - 1) «Charte» désigne la Charte européenne de l’énergie adoptée par le moyen du document de clôture de la Conférence de La Haye sur la Charte européenne de l’énergie, signé à La Haye le 17 décembre 1991; la signature du document de clôture est considérée comme valant signature de la Charte.
-- 2) «Partie contractante» désigne tout Etat ou toute organisation d’intégration économique régionale qui a accepté d’être lié par le présent protocole et à l’égard duquel ou de laquelle celui-ci est en vigueur.
-- 3) «Organisation d’intégration économique régionale» désigne toute organisation constituée par des Etats à laquelle ceux-ci ont transféré des compétences dans des domaines déterminés dont certains sont régis par le présent protocole, y compris le pouvoir de prendre des décisions qui les lient dans ces domaines.
+- 2) «Partie contractante» désigne tout État ou toute organisation d’intégration économique régionale qui a accepté d’être lié par le présent protocole et à l’égard duquel ou de laquelle celui-ci est en vigueur.
+- 3) «Organisation d’intégration économique régionale» désigne toute organisation constituée par des États à laquelle ceux-ci ont transféré des compétences dans des domaines déterminés dont certains sont régis par le présent protocole, y compris le pouvoir de prendre des décisions qui les lient dans ces domaines.
 - 4) «Cycle énergétique» désigne la chaîne énergétique complète, y compris les activités liées à la prospection, à l’exploration, à la production, à la conversion, au stockage, au transport, à la distribution et à la consommation des différentes formes d’énergie, le traitement et l’élimination des déchets, ainsi que le déclassement, la cessation ou la clôture de ces activités, l’impact nuisible pour l’environnement devant être réduit à un minimum.
 - 5) «Bon rapport coût-efficacité» désigne la réalisation d’un objectif déterminé au coût le plus faible ou l’obtention de l’avantage le plus grand à un coût donné.
 - 6) «Améliorer l’efficacité énergétique» désigne le fait d’agir pour maintenir la même unité de production (d’un bien ou d’un service) sans réduire la qualité ou le rendement de la production, tout en réduisant la quantité d’énergie requise pour générer cette production.
@@ -182,7 +182,7 @@ Les décisions concernant les questions budgétaires sont adoptées à la majori
 
 <sup>3.</sup> Sauf dans le cas prévu au paragraphe 1 en ce qui concerne les questions budgétaires, les décisions visées au présent article sont valables si elles recueillent la majorité simple des voix des parties contractantes.
 
-<sup>4.</sup> Lors d’un vote, les organisations d’intégration économique régionale ont un nombre de voix égal à celui de leurs Etats membres parties contractantes au présent protocole, à condition qu’elles n’exercent pas leur droit de vote lorsque leurs Etats membres exercent le leur, et inversement.
+<sup>4.</sup> Lors d’un vote, les organisations d’intégration économique régionale ont un nombre de voix égal à celui de leurs États membres parties contractantes au présent protocole, à condition qu’elles n’exercent pas leur droit de vote lorsque leurs États membres exercent le leur, et inversement.
 
 <sup>5.</sup> En cas d’arriéré persistant d’une partie contractante dans le respect de ses obligations financières au titre du présent protocole, la Conférence de la Charte peut suspendre l’exercice du droit de vote de cette partie contractante en tout ou en partie.
 
@@ -196,7 +196,7 @@ Les décisions concernant les questions budgétaires sont adoptées à la majori
 
 ###### Art. 14 Signature
 
-Le présent protocole est ouvert, à Lisbonne, du 17 décembre 1994 au 16 juin 1995, à la signature des Etats et des organisations d’intégration économique régionale dont les représentants ont signé la Charte et le traité sur la Charte de l’énergie.
+Le présent protocole est ouvert, à Lisbonne, du 17 décembre 1994 au 16 juin 1995, à la signature des États et des organisations d’intégration économique régionale dont les représentants ont signé la Charte et le traité sur la Charte de l’énergie.
 
 ###### Art. 15 Ratification, acceptation ou approbation
 
@@ -204,7 +204,7 @@ Le présent protocole est soumis à la ratification, à l’acceptation ou à l�
 
 ###### Art. 16 Adhésion
 
-Le présent protocole est ouvert à l’adhésion des Etats et des organisations d’inté-gration économique régionale qui ont signé la Charte et sont parties contractantes au traité sur la Charte de l’énergie à partir de la date à laquelle le délai pour la signature du présent protocole a expiré, à des conditions à approuver par la Conférence de la Charte. Les instruments d’adhésion sont déposés auprès du dépositaire.
+Le présent protocole est ouvert à l’adhésion des États et des organisations d’inté-gration économique régionale qui ont signé la Charte et sont parties contractantes au traité sur la Charte de l’énergie à partir de la date à laquelle le délai pour la signature du présent protocole a expiré, à des conditions à approuver par la Conférence de la Charte. Les instruments d’adhésion sont déposés auprès du dépositaire.
 
 ###### Art. 17 Amendements
 
@@ -218,11 +218,11 @@ Le présent protocole est ouvert à l’adhésion des Etats et des organisations
 
 ###### Art. 18 Entrée en vigueur
 
-<sup>1.</sup> Le présent protocole entre en vigueur le treizième jour après la date de dépôt du quinzième instrument de ratification, d’acceptation ou d’approbation ou d’adhésion d’un Etat ou d’une organisation d’intégration économique régionale qui est signataire de la Charte et partie contractante au traité sur la Charte de l’énergie ou à la date à laquelle le traité de la Charte de l’énergie entre en vigueur, la date la plus tardive étant retenue.
+<sup>1.</sup> Le présent protocole entre en vigueur le treizième jour après la date de dépôt du quinzième instrument de ratification, d’acceptation ou d’approbation ou d’adhésion d’un État ou d’une organisation d’intégration économique régionale qui est signataire de la Charte et partie contractante au traité sur la Charte de l’énergie ou à la date à laquelle le traité de la Charte de l’énergie entre en vigueur, la date la plus tardive étant retenue.
 
-<sup>2.</sup> Pour tout Etat ou toute organisation d’intégration économique régionale pour lequel ou laquelle le traité sur la Charte de l’énergie est entré en vigueur et qui ratifie, accepte ou approuve le présent protocole ou y adhère après l’entrée en vigueur de celui-ci conformément au par. 1, le présent protocole entre en vigueur le trentième jour après la date de dépôt, par cet Etat ou cette organisation d’intégration économique régionale, de ses instruments de ratification, d’acceptation, d’approbation ou d’adhésion.
+<sup>2.</sup> Pour tout État ou toute organisation d’intégration économique régionale pour lequel ou laquelle le traité sur la Charte de l’énergie est entré en vigueur et qui ratifie, accepte ou approuve le présent protocole ou y adhère après l’entrée en vigueur de celui-ci conformément au par. 1, le présent protocole entre en vigueur le trentième jour après la date de dépôt, par cet État ou cette organisation d’intégration économique régionale, de ses instruments de ratification, d’acceptation, d’approbation ou d’adhésion.
 
-<sup>3.</sup> Aux fins du par. 1, tout instrument déposé par une organisation d’inté-gration économique régionale ne s’additionne pas aux instruments déposés par les Etats membres de cette organisation.
+<sup>3.</sup> Aux fins du par. 1, tout instrument déposé par une organisation d’inté-gration économique régionale ne s’additionne pas aux instruments déposés par les États membres de cette organisation.
 
 ###### Art. 19 Réserves
 
@@ -252,11 +252,11 @@ Annexe
 
 # Liste illustrative et non exhaustive des domaines de coopération<br>possibles, en vertu de l’art. 9
 
-Elaboration de programmes d’efficacité énergétique, y compris l’identification des barrières et des potentiels relatifs à l’efficacité énergétique, et élaboration de normes en matière d’étiquetage et d’efficacité énergétique.
+Élaboration de programmes d’efficacité énergétique, y compris l’identification des barrières et des potentiels relatifs à l’efficacité énergétique, et élaboration de normes en matière d’étiquetage et d’efficacité énergétique.
 
-Evaluation de l’impact environnemental du cycle énergétique.
+Évaluation de l’impact environnemental du cycle énergétique.
 
-Elaboration de mesures économiques, législatives et réglementaires.
+Élaboration de mesures économiques, législatives et réglementaires.
 
 Transfert de technologies, assistance technique et co-entreprises industrielles régis par des régimes internationaux de droits de propriété et d’autres accords internationaux applicables.
 
@@ -274,7 +274,7 @@ Analyse énergétique et formulation de politiques:
 - – planification intégrée des ressources et gestion de la demande;
 - – évaluation de l’impact environnemental, y compris celui des grands projets énergétiques.
 
-Evaluation des instruments économiques destinés à améliorer l’efficacité énergétique et des objectifs environnementaux.
+Évaluation des instruments économiques destinés à améliorer l’efficacité énergétique et des objectifs environnementaux.
 
 Analyse de l’efficacité énergétique dans le domaine du raffinage, de la conversion, du transport et de la distribution des hydrocarbures.
 
@@ -331,12 +331,12 @@ Financement:
 - – co-entreprises;
 - – cofinancement.
 
-Champ d’application le 18 septembre 2006
+Champ d’application le 11 avril 2024
 
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afghanistan | 22 mars | 2013 A | 20 juin | 2013 |
 | Albanie | 12 février | 1998 | 13 mai | 1998 |
-| Allemagne | 16 décembre | 1997 | 16 avril | 1998 |
 | Arménie | 19 janvier | 1998 | 19 avril | 1998 |
 | Autriche | 16 décembre | 1997 | 16 avril | 1998 |
 | Azerbaïdjan | 23 décembre | 1997 | 16 avril | 1998 |
@@ -344,45 +344,43 @@ Champ d’application le 18 septembre 2006
 | Bosnie et Herzégovine | 17 mai | 2001 | 16 août | 2001 |
 | Bulgarie | 15 novembre | 1996 | 16 avril | 1998 |
 | Chypre | 15 avril | 1998 | 15 mai | 1998 |
-| Communauté européenne<br> (CE/UE/CEE) | 16 décembre | 1997 | 16 avril | 1998 |
+| Communauté européenne<br> de l’énergie atomique (Euratom) | 16 décembre | 1997 | 16 avril | 1998 |
 | Croatie | 15 septembre | 1998 | 15 octobre | 1998 |
 | Danemark | 16 décembre | 1997 | 16 avril | 1998 |
 | Espagne | 16 décembre | 1997 | 16 avril | 1998 |
 | Estonie | 4 mai | 1998 | 3 juin | 1998 |
 | Finlande | 16 décembre | 1997 | 16 avril | 1998 |
-| France | 28 septembre | 1999 | 27 décembre | 1999 |
+| Géorgie | 27 avril | 2004 | 27 mai | 2004 |
 | Grèce | 4 septembre | 1997 | 16 avril | 1998 |
 | Hongrie | 8 avril | 1998 | 7 juillet | 1998 |
 | Irlande | 15 avril | 1999 | 14 juillet | 1999 |
-| Italie | 16 décembre | 1997 | 16 avril | 1998 |
-| Japon | 25 octobre | 2002 | 23 janvier | 2003 |
+| Japon | 25 octobre | 2002 | 24 novembre | 2002 |
+| Jordanie | 12 septembre | 2018 A | 11 décembre | 2018 |
 | Kazakhstan | 6 août | 1996 | 16 avril | 1998 |
 | Kirghizistan | 7 juillet | 1997 | 16 avril | 1998 |
 | Lettonie | 5 janvier | 1999 | 4 février | 1999 |
 | Liechtenstein | 12 décembre | 1997 | 16 avril | 1998 |
-| Lituanie | 14 septembre | 1998 | 14 octobre | 1998 |
-| Luxembourg | 27 novembre | 1997 | 16 avril | 1998 |
-| Macédoine | 1<sup>er</sup> septembre | 1998 A | 1<sup>er</sup> octobre | 1998 |
-| Malte | 10 juin | 2001 | 9 septembre | 2001 |
+| Lituanie | 14 septembre | 1998 | 13 décembre | 1998 |
+| Macédoine du Nord | 1<sup>er</sup> septembre | 1998 A | 1<sup>er</sup> octobre | 1998 |
+| Malte | 30 mai | 2001 | 28 août | 2001 |
 | Moldova | 22 juin | 1996 | 16 avril | 1998 |
 | Mongolie | 19 novembre | 1999 A | 19 mars | 2000 |
+| Monténégro | 10 novembre | 2015 A | 10 décembre | 2015 |
 | Ouzbékistan | 12 mars | 1996 | 16 avril | 1998 |
 | Pays-Bas | 16 décembre | 1997 | 16 avril | 1998 |
-| Pologne | 24 avril | 2001 | 23 juillet | 2001 |
-| Portugal | 16 décembre | 1997 | 16 avril | 1998 |
 | République tchèque | 28 mai | 1996 | 16 avril | 1998 |
 | Roumanie | 12 août | 1997 | 16 avril | 1998 |
 | Royaume-Uni | 16 décembre | 1997 | 16 avril | 1998 |
-| [tab]Ile de Man | 16 décembre | 1997 | 16 avril | 1998 |
-| [tab]Jersey | 16 décembre | 1997 | 16 avril | 1998 |
+| Île de Man | 16 décembre | 1997 | 16 avril | 1998 |
+| Jersey | 16 décembre | 1997 | 16 avril | 1998 |
 | Slovaquie | 16 octobre | 1995 | 16 avril | 1998 |
-| Slovénie | 10 septembre | 1997 | 16 avril | 1998 |
 | Suède | 16 décembre | 1997 | 16 avril | 1998 |
 | Suisse | 19 septembre | 1996 | 16 avril | 1998 |
 | Tadjikistan | 25 juin | 1997 | 16 avril | 1998 |
 | Turkménistan | 17 juillet | 1997 | 16 avril | 1998 |
 | Turquie | 5 avril | 2001 | 4 juillet | 2001 |
 | Ukraine | 29 octobre | 1998 | 27 janvier | 1999 |
+| Union européenne (UE) | 16 décembre | 1997 | 16 avril | 1998 |
 
 [^1]: RO 1998 2815
 [^2]: RS 0.730.0
