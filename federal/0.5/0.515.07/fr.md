@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Convention du 10 avril 1972 sur l'interdiction de la mise au point, de la fabrication et du stockage des armes bactériologiques (biologiques) ou à toxines et sur leur destruction"
 lang: "fr"
-version: "2020-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20200522/fr/xml/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20200522-fr-xml-2.xml"
+version: "2024-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20240411/fr/xml/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20240411-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 4 mai 1976
 
 Entrée en vigueur pour la Suisse le 4 mai 1976
 
-(Etat le 22 mai 2020)
+(État le 11 avril 2024)
 
 Les États parties à la présente Convention,
 
@@ -136,7 +136,7 @@ Fait en trois exemplaires, à Londres, Moscou et Washington, le dix avril mil ne
 
 (Suivent les signatures)
 
-Champ d’application le 22 mai 2020
+Champ d’application le 11 avril 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -214,7 +214,6 @@ Champ d’application le 22 mai 2020
 | Guyana | 26 mars | 2013 | 26 mars | 2013 |
 | Honduras | 14 mars | 1979 | 14 mars | 1979 |
 | Hongrie | 27 décembre | 1972 | 26 mars | 1975 |
-| Îles Cook | 4 décembre | 2008 A | 4 décembre | 2008 |
 | Îles Marshall | 15 novembre | 2012 A | 15 novembre | 2012 |
 | Îles Salomon | 17 juin | 1981 S | 7 juillet | 1978 |
 | Inde | 15 juillet | 1974 | 26 mars | 1975 |
@@ -257,13 +256,16 @@ Champ d’application le 22 mai 2020
 | Monténégro | 9 janvier | 2007 S | 3 juin | 2006 |
 | Mozambique | 29 mars | 2011 A | 29 mars | 2011 |
 | Myanmar | 1<sup>er</sup> décembre | 2014 | 1<sup>er</sup> décembre | 2014 |
+| Namibie | 25 février | 2022 A | 25 février | 2022 |
 | Nauru | 5 mars | 2013 A | 5 mars | 2013 |
 | Népal | 4 novembre | 2016 | 4 novembre | 2016 |
 | Nicaragua | 7 août | 1975 | 7 août | 1975 |
 | Niger | 23 juin | 1972 | 26 mars | 1975 |
 | Nigéria | 3 juillet | 1973 | 26 mars | 1975 |
+| Nioué | 14 juin | 2018 A | 14 juin | 2018 |
 | Norvège | 1<sup>er</sup> août | 1973 | 26 mars | 1975 |
 | Nouvelle-Zélande | 13 décembre | 1972 | 26 mars | 1975 |
+| Îles Cook | 4 décembre | 2008 A | 4 décembre | 2008 |
 | Oman | 31 mars | 1992 A | 31 mars | 1992 |
 | Ouganda | 12 mai | 1992 A | 12 mai | 1992 |
 | Ouzbékistan | 2 janvier | 1996 A | 2 janvier | 1996 |
@@ -306,12 +308,13 @@ Champ d’application le 22 mai 2020
 | Slovaquie | 17 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 7 avril | 1992 S | 25 juin | 1991 |
 | Soudan | 17 octobre | 2003 A | 17 octobre | 2003 |
+| Soudan du Sud | 15 février | 2023 A | 15 février | 2023 |
 | Sri Lanka | 18 novembre | 1986 | 18 novembre | 1986 |
 | Suède | 5 février | 1976 | 5 février | 1976 |
 | Suisse<sup>*</sup> | 4 mai | 1976 | 4 mai | 1976 |
 | Suriname | 6 janvier | 1993 A | 6 janvier | 1993 |
 | Tadjikistan | 27 juin | 2005 | 27 juin | 2005 |
-| Taïwan (Taipei chinois) | 9 février | 1973 | 26 mars | 1975 |
+| Taipei chinois (Taïwan) | 9 février | 1973 | 26 mars | 1975 |
 | Tanzanie | 14 août | 2019 | 14 août | 2019 |
 | Thaïlande | 28 mai | 1975 | 28 mai | 1975 |
 | Timor-Leste | 5 mai | 2003 A | 5 mai | 2003 |
@@ -329,7 +332,7 @@ Champ d’application le 22 mai 2020
 | Yémen | 1<sup>er</sup> juin | 1979 | 1<sup>er</sup> juin | 1979 |
 | Zambie | 15 janvier | 2008 A | 15 janvier | 2008 |
 | Zimbabwe | 5 novembre | 1990 A | 5 novembre | 1990 |
-| <sup>*</sup> Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celle de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet des Etats-Unis d’Amérique: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Depositary Information > Status lists > Arms control, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 

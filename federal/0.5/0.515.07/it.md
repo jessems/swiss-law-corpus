@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Convenzione del 10 aprile 1972 che vieta la messa a punto, la fabbricazione e lo stoccaggio delle armi batteriologiche (biologiche) o a tossine e che disciplina la loro distruzione"
 lang: "it"
-version: "2020-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20200522/it/xml/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20200522-it-xml-2.xml"
+version: "2024-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20240411/it/xml/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20240411-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,9 @@ Traduzione
 
 Convenzione<br>che vieta la messa a punto, la fabbricazione<br>e lo stoccaggio delle armi batteriologiche (biologiche)<br>o a tossine e che disciplina la loro distruzione
 
-Conclusa a Londra, Mosca e Washington il 10 aprile 1972
+Conclusa a Londra, Mosca e Washington il 10 aprile 1972<br>Approvata dall’Assemblea federale il 26 giugno 1973[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 4 maggio 1976<br>Entrata in vigore per la Svizzera il 4 maggio 1976
 
-Approvata dall’Assemblea federale il 26 giugno 1973[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 4 maggio 1976
-
-Entrata in vigore per la Svizzera il 4 maggio 1976
-
-(Stato 22 maggio 2020)
+(Stato 11 aprile 2024)
 
 Gli Stati partecipi della presente Convenzione,
 
@@ -134,9 +128,9 @@ Fatto in tre esemplari, a Londra, Mosca e Washington, il dieci aprile millenovec
 
 (*Seguono le firme*)
 
-Campo d’applicazione il 22 maggio 2020
+Campo d’applicazione l’11 aprile 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 26 marzo | 1975 | 26 marzo | 1975 |
 | Albania | 3 giugno | 1992 A | 3 giugno | 1992 |
@@ -180,7 +174,6 @@ Campo d’applicazione il 22 maggio 2020
 | Colombia | 19 dicembre | 1983 | 19 dicembre | 1983 |
 | Congo (Brazzaville) | 23 ottobre | 1978 A | 23 ottobre | 1978 |
 | Congo (Kinshasa) | 16 settembre | 1975 | 16 settembre | 1975 |
-| Cook, Isole | 4 dicembre | 2008 A | 4 dicembre | 2008 |
 | Corea (Nord) | 13 marzo | 1987 A | 13 marzo | 1987 |
 | Corea (Sud) | 25 giugno | 1987 | 25 giugno | 1987 |
 | Costa d’Avorio | 23 marzo | 2016 | 23 marzo | 2016 |
@@ -254,18 +247,21 @@ Campo d’applicazione il 22 maggio 2020
 | Montenegro | 9 gennaio | 2007 S | 3 giugno | 2006 |
 | Mozambico | 29 marzo | 2011 A | 29 marzo | 2011 |
 | Myanmar | 1° dicembre | 2014 | 1° dicembre | 2014 |
+| Namibia | 25 febbraio | 2022 A | 25 febbraio | 2022 |
 | Nauru | 5 marzo | 2013 A | 5 marzo | 2013 |
 | Nepal | 4 novembre | 2016 | 4 novembre | 2016 |
 | Nicaragua | 7 agosto | 1975 | 7 agosto | 1975 |
 | Niger | 23 giugno | 1972 | 26 marzo | 1975 |
 | Nigeria | 3 luglio | 1973 | 26 marzo | 1975 |
+| Niue | 14 giugno | 2018 A | 14 giugno | 2018 |
 | Norvegia | 1° agosto | 1973 | 26 marzo | 1975 |
 | Nuova Zelanda | 13 dicembre | 1972 | 26 marzo | 1975 |
+| Cook, Isole | 4 dicembre | 2008 A | 4 dicembre | 2008 |
 | Oman | 31 marzo | 1992 A | 31 marzo | 1992 |
 | Paesi Bassi | 22 giugno | 1981 | 22 giugno | 1981 |
 | Aruba | 1° gennaio | 1986 | 22 giugno | 1981 |
 | Curaçao | 22 giugno | 1981 | 22 giugno | 1981 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 22 giugno | 1981 | 22 giugno | 1981 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 22 giugno | 1981 | 22 giugno | 1981 |
 | Sint Maarten | 22 giugno | 1981 | 22 giugno | 1981 |
 | Pakistan | 25 settembre | 1974 | 26 marzo | 1975 |
 | Palau | 20 febbraio | 2003 A | 20 febbraio | 2003 |
@@ -302,11 +298,12 @@ Campo d’applicazione il 22 maggio 2020
 | Stati Uniti | 26 marzo | 1975 | 26 marzo | 1975 |
 | Sudafrica | 3 novembre | 1975 | 3 novembre | 1975 |
 | Sudan | 17 ottobre | 2003 A | 17 ottobre | 2003 |
+| Sudan del Sud | 15 febbraio | 2023 A | 15 febbraio | 2023 |
 | Suriname | 6 gennaio | 1993 A | 6 gennaio | 1993 |
 | Svezia | 5 febbraio | 1976 | 5 febbraio | 1976 |
 | Svizzera<sup>*</sup> | 4 maggio | 1976 | 4 maggio | 1976 |
 | Tagikistan | 27 giugno | 2005 | 27 giugno | 2005 |
-| Taiwan (Taipei cinese) | 9 febbraio | 1973 | 26 marzo | 1975 |
+| Taipei cinese (Taiwan) | 9 febbraio | 1973 | 26 marzo | 1975 |
 | Tanzania | 14 agosto | 2019 | 14 agosto | 2019 |
 | Thailandia | 28 maggio | 1975 | 28 maggio | 1975 |
 | Timor-Leste | 5 maggio | 2003 A | 5 maggio | 2003 |
@@ -327,7 +324,7 @@ Campo d’applicazione il 22 maggio 2020
 | Yemen | 1° giugno | 1979 | 1° giugno | 1979 |
 | Zambia | 15 gennaio | 2008 A | 15 gennaio | 2008 |
 | Zimbabwe | 5 novembre | 1990 A | 5 novembre | 1990 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in inglese possono essere consultati sul sito Internet del Governo degli Stati Uniti: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
