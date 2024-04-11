@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231369/it"
+version: "2024-04-12"
+source: "https://www.lexfind.ch/tolv/238948/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 dei dipendenti dello Stato
 (RDSt)1
-dell’11 luglio 2017 (stato 1° agosto 2023)
+dell’11 luglio 2017 (stato 12 aprile 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 viste la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD)
@@ -1322,11 +1322,8 @@ diritto.
 2Per i docenti il congedo pagato per gratifica può essere frazionato, al massimo, in 4 blocchi di una
 settimana ed è da consumare entro i 5 anni successivi.
 3La decisione relativa alla concessione del congedo pagato compete ai servizi centrali.
-4I dipendenti che hanno maturato il diritto alla gratifica, comunicano ai servizi centrali, entro un mese
-dalla nascita del diritto, se intendono beneficiare del compenso in denaro totale o parziale.
-5La gratifica per anzianità di servizio può essere compensata in denaro nei casi di cessazione del
-rapporto d’impiego ove, per esigenze di servizio e senza colpa del dipendente, il diritto maturato e
-non ancora estinto non ha potuto essere goduto.39
+4…39
+5…40
 Lavoro straordinario
 1Il diritto al ricupero del lavoro straordinario per gli impiegati è riconosciuto dal funzionario
 Art. 59
@@ -1370,11 +1367,14 @@ Rifiuto indennità di uscita
 1Le prestazioni di cui all’art. 27 LStip sono rifiutate nei casi in cui al dipendente venga
 Art. 62
 offerto un posto di lavoro adeguato nel settore pubblico o privato.
+
+Cpv. abrogato dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108.
+Cpv. abrogato dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108; precedente modifica: BU 2019,
+108.
 39
+40
 
 18
-
-Cpv. introdotto dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 
 173.110
 2Per posto di lavoro adeguato si intende quello conforme alle capacità, e/o qualifiche professionali
@@ -1391,10 +1391,10 @@ adeguato l’indennità è ridotta fino ad un massimo del 50%, tenendo conto del
 Diritto allo stipendio in caso di assenza per malattia o infortunio non professionale
 1Il computo dei giorni di assenza inizia a partire dal primo giorno di inabilità lavorativa
 Art. 63
-totale o parziale, causata da malattia, infortunio non professionale o cura medica autorizzata.40
+totale o parziale, causata da malattia, infortunio non professionale o cura medica autorizzata.41
 2Durante il periodo di osservazione sono computate tutte le inabilità lavorative, anche parziali, degli
 ultimi 900 giorni; ogni evento di malattia, infortunio non professionale come pure ogni cura medica
-autorizzata dal Servizio medico del personale corrispondono a un giorno di assenza.41
+autorizzata dal Servizio medico del personale corrispondono a un giorno di assenza.42
 3Il diritto allo stipendio viene determinato in base alla differenza tra il massimo dei giorni di
 pagamento previsti dalla legge e i giorni calcolati in base al cpv. 1. La decisione di riduzione del
 diritto allo stipendio secondo l’art. 34 LStip spetta ai servizi centrali; la stessa è applicata alla parte
@@ -1437,8 +1437,8 @@ Protezione giuridica
 Art. 68
 atti o omissioni legati allo svolgimento delle proprie funzioni, lo Stato può assumere, fino a
 concorrenza massima di 30'000.-- franchi per singolo caso, la copertura delle spese necessarie per
-40
 41
+42
 
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
 Cpv. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108.
@@ -1470,7 +1470,7 @@ Art. 69
 Il periodo di osservazione inizia con il primo evento di malattia, dalla data di entrata in
 vigore della LStip.
 Promozioni in nuova funzione
-Art. 7042 In caso di promozione del dipendente con cambio di funzione, su concorso, in seguito
+Art. 7043 In caso di promozione del dipendente con cambio di funzione, su concorso, in seguito
 alla rivalutazione della funzione e secondo regolamenti specifici della Polizia cantonale, della
 Divisione delle contribuzioni, delle Strutture carcerarie cantonali e dell’Istituto delle assicurazioni
 sociali, il dipendente è agganciato alla nuova funzione e classe corrispondente.
@@ -1482,6 +1482,10 @@ Salario determinante per l’aggancio alla nuova classe
 Art. 72
 L’ultimo salario versato costituisce lo stipendio determinante per posizionare il
 dipendente nella nuova scala stipendi.
+Congedo per anzianità di servizio
+Art. 72a44 Ai collaboratori che andranno in pensione nel corso del 2024 e che per esigenze di
+servizio non sono riusciti a consumare l’intero o una parte del congedo per anzianità di servizio,
+quest’ultimo verrà riconosciuto in denaro.
 Abrogazione
 Art. 73
 
@@ -1493,8 +1497,10 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° gennaio 2018.
 Pubblicato nel BU 2017, 233.
 
-42
+43
+44
 
 20
 
 Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 401.
+Art. introdotto dal R 10.4.2024; in vigore dal 1.1.2024 - BU 2024, 108.
