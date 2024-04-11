@@ -3,29 +3,24 @@ jurisdiction: "TI"
 number: "173.300"
 title: "Legge sugli stipendi degli impiegati dello Stato e dei docenti"
 lang: "it"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/192191/it"
+version: "2024-04-12"
+source: "https://www.lexfind.ch/tolv/238945/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21059"
 format: "pdf"
 ---
 
 173.300
-
 Legge
 sugli stipendi degli impiegati dello Stato e dei docenti
 (LStip)
-(del 23 gennaio 2017)
+del 23 gennaio 2017 (stato 12 aprile 2024)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-
 visto il messaggio 11 aprile 2016 n. 7181 del Consiglio di Stato;
 visto il rapporto 15 novembre 2016 n. 7181 R della Commissione della gestione e delle finanze,
 decreta:
-CAPITOLO I
+Capitolo primo
 Campo di applicazione, funzioni e retribuzione
-
 Campo di applicazione
 Art. 1
 La presente legge regola le remunerazioni dei dipendenti sottoposti alla legge
@@ -34,7 +29,7 @@ Elenco e classificazione delle funzioni
 1L’elenco delle funzioni e la relativa classificazione degli impiegati dello Stato e dei
 Art. 2
 docenti sono stabiliti dal Consiglio di Stato, d’intesa con le autorità di nomina competenti ai sensi
-dell’art. 2 cpv. 1 della Legge sull’ordinamento degli impiegati dello Stato e dei docenti (LORD) per
+dell’art. 2 cpv. 1 della legge sull’ordinamento degli impiegati dello Stato e dei docenti (LORD) per
 quanto attiene il loro personale, mediante regolamento basato, di principio, sulla valutazione
 analitica di ogni singola funzione.
 2La valutazione analitica delle funzioni avviene in modo trasparente e non discriminatorio.
@@ -46,7 +41,7 @@ Elementi della retribuzione
 Art. 3
 Gli impiegati e i docenti percepiscono annualmente gli stipendi, i supplementi e le
 indennità stabiliti negli articoli seguenti.
-CAPITOLO II
+Capitolo secondo
 Stipendi e indennità
 Scala degli stipendi
 1Le classi di stipendio dei dipendenti cantonali sono stabilite come segue:
@@ -108,16 +103,20 @@ Massimo
 18
 125’583
 204’142
-1
-
-173.300
 19
 130’794
 212’903
+1
+
+173.300
 20
+
 136’105
+
 221’851
+
 2Ogni classe è composta di 24 aumenti, suddivisi in 4 livelli:
+
 –
 il primo contiene 4 aumenti,
 –
@@ -179,12 +178,11 @@ Art. 11
 Consiglio di Stato, e per funzioni particolari di spettanza di diversa autorità di nomina sentiti l’Ufficio
 presidenziale del Gran Consiglio o la relativa autorità giudiziaria competente, può derogare alla
 classificazione della funzione e al massimo di stipendio previsto dalla presente legge.
-
+2Deroga analoga può essere applicata in casi eccezionali, allo scopo di assicurarsi la collaborazione
+di persone di capacità eminenti o di mantenerle al servizio dello Stato.
 2
 
 173.300
-2Deroga analoga può essere applicata in casi eccezionali, allo scopo di assicurarsi la collaborazione
-di persone di capacità eminenti o di mantenerle al servizio dello Stato.
 
 Aumenti annuali
 1I dipendenti hanno diritto a un aumento annuale di stipendio corrisposto secondo la
@@ -244,15 +242,15 @@ c) autorizzare la partecipazione a particolari corsi di formazione o di perfezio
 professionali;
 d) valutare la possibilità di concedere modalità più flessibili di svolgere il lavoro in funzione del
 compito e della funzione.
+2Le relative proposte formulate dai rispettivi funzionari dirigenti devono essere motivate con un
+rapporto esaustivo che dimostri la prestazione eccezionale e superiore agli obiettivi fissati.
 
 3
 
 173.300
-2Le relative proposte formulate dai rispettivi funzionari dirigenti devono essere motivate con un
-rapporto esaustivo che dimostri la prestazione eccezionale e superiore agli obiettivi fissati.
 3Il premio può essere accordato a gruppi di dipendenti; il premio può essere utilizzato anche per il
-finanziamento di manifestazioni o eventi comuni.
 
+finanziamento di manifestazioni o eventi comuni.
 Modalità di pagamento
 1I dodici tredicesimi dello stipendio e le indennità per i figli sono pagati mensilmente.
 Art. 19
@@ -283,8 +281,7 @@ corrisposta anche se gli anni di servizio non sono stati prestati ininterrottame
 2I periodi di congedo non pagati superiori a 30 giorni non vengono computati.
 3La gratifica può essere distribuita al massimo sui 4 anni successivi all’anno di maturazione del
 diritto.
-4Su richiesta del dipendente la gratifica può essere sostituita con il pagamento; è determinante lo
-stipendio riconosciuto al dipendente al momento della nascita del diritto.
+4…2
 Compenso per lavoro straordinario
 Art. 23
 Le ore di lavoro straordinario vengono recuperate con un uguale numero di ore di
@@ -306,18 +303,19 @@ categoria superiore, ha diritto, a contare dal primo giorno, per una supplenza e
 superiore a 3 mesi, a un’indennità nei limiti stabiliti dal regolamento.
 2Per i docenti sono applicabili le norme del regolamento specifico per le supplenze docenti.
 Indennità d’uscita in caso di scioglimento del rapporto d’impiego
-
-1
-
-4
-
-Cpv. modificato dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 349.
-
-173.300
 1In caso di scioglimento del rapporto d’impiego per disdetta secondo l’art. 60 cpv. 3 lett.
 Art. 27
 a) e b) LORD, il dipendente ha diritto ad un’indennità d’uscita.
 2L’indennità riconosciuta al dipendente è calcolata secondo la formula seguente:
+1
+2
+
+4
+
+Cpv. modificato dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 349.
+Cpv. abrogato dalla L 6.2.2024; in vigore dal 1.1.2024 - BU 2024, 99.
+
+173.300
 18 mensilità x anni interi di servizio prestati
 30
 3Determinante ai fini del conteggio è l’ultimo stipendio mensile.
@@ -326,7 +324,6 @@ a) e b) LORD, il dipendente ha diritto ad un’indennità d’uscita.
 uscita pari a una volta e mezzo quella prevista dal cpv. 2.
 6Per i docenti delle scuole elementari e delle scuole dell’infanzia lo scioglimento del rapporto
 d’impiego di cui al cpv. 1, è da intendere presso lo stesso datore di lavoro.
-
 Rifiuto dell’indennità di uscita
 Art. 28
 L’indennità d’uscita non è concessa nei casi in cui il dipendente rifiuti senza motivi validi
@@ -339,7 +336,7 @@ figli.
 2Sono considerati superstiti:
 a) il coniuge o partner registrato;
 b) i figli, per i quali il dipendente percepisce assegni per figli come da art. 25.
-CAPITOLO III
+Capitolo terzo
 Stipendio in caso di assenza
 Diritto allo stipendio in caso di assenza per malattia o infortunio non professionali
 1In caso di assenza per malattia o per infortunio non professionali, anche discontinui,
@@ -374,16 +371,16 @@ dall’inizio dell’inabilità lavorativa.
 2Il servizio medico del personale comunica in ogni tempo le situazioni di inabilità lavorativa con
 decorso negativo o incerto al servizio di rilevamento tempestivo dell’assicurazione invalidità.
 Retribuzione in caso di rendimento ridotto
-
-5
-
-173.300
 1Qualora la capacità di rendimento del dipendente sia ridotta a causa di problemi di
 Art. 33
 salute certificati da una decisione dell’assicurazione invalidità l’autorità di nomina modifica il rapporto
 d’impiego, indipendentemente dal diritto alla rendita d’invalidità, ricercando quando possibile una
 funzione confacente alla nuova situazione.
+5
+
+173.300
 2Per i casi di rendimento ridotto con diritto a rendita d’invalidità, qualora l’assicurazione invalidità
+
 riveda la propria decisione, l’autorità di nomina modifica il rapporto d’impiego secondo le nuove
 condizioni.
 3Per i casi di rendimento ridotto senza diritto a rendita d’invalidità, l’autorità di nomina riesamina
@@ -391,7 +388,6 @@ periodicamente l’evoluzione del rendimento; allorquando esso risulti essere nu
 alle prestazioni richieste per la funzione, l’autorità di nomina modifica il rapporto d’impiego secondo
 le nuove condizioni.
 4Restano riservate le norme per il trasferimento a funzione inferiore.
-
 Riduzione dello stipendio in periodo di malattia o infortunio causati da colpa
 1Il diritto allo stipendio può essere ridotto o soppresso se il dipendente ha cagionato la
 Art. 34
@@ -401,7 +397,7 @@ delitto.
 2Sono inoltre applicabili i principi enunciati nella legislazione federale in materia di assicurazione
 infortuni e di assicurazione militare.
 Diritto allo stipendio in caso di assenza per servizio obbligatorio
-Art. 352 1In caso di interruzione del lavoro dovuta a servizio militare o simili, di tipo obbligatorio,
+Art. 353 1In caso di interruzione del lavoro dovuta a servizio militare o simili, di tipo obbligatorio,
 è versato lo stipendio integrale.
 2Sono considerati servizio obbligatorio:
 a) la scuola reclute;
@@ -410,8 +406,8 @@ c) i corsi di ripetizione;
 d) il servizio della Croce Rossa;
 e) la protezione civile obbligatoria;
 f) il servizio civile sostitutivo.
-Indennità perdita di guadagno3
-Art. 364 Tutte le indennità per perdita di guadagno previste dalla legge sono versate al datore di
+Indennità perdita di guadagno4
+Art. 365 Tutte le indennità per perdita di guadagno previste dalla legge sono versate al datore di
 lavoro.
 Surrogazione
 1Le indennità giornaliere o le rendite dell’assicurazione federale per l’invalidità, le rendite
@@ -435,29 +431,28 @@ Recupero in caso di compensi non dovuti
 1Nel caso in cui un dipendente abbia beneficiato di compensi salariali oppure indennità
 Art. 39
 ai quali non aveva diritto, tale importo in eccesso deve essere reso al datore di lavoro.
+2Nel caso di difficoltà economica del dipendente e se ne è dimostrata la buona fede, l’autorità di
+nomina può rinunciare totalmente o parzialmente al recupero.
+3Il recupero è esigibile entro e non oltre cinque anni dal momento in cui il datore di lavoro ha preso
+conoscenza dell’esistenza di compensi salariali non dovuti.
 Art. modificato dalla L 18.11.2019; in vigore dal 1.2.2020 - BU 2020, 23.
 Nota marginale modificata dalla L 18.11.2019; in vigore dal 1.2.2020 - BU 2020, 23.
-4 Art. modificato dalla L 18.11.2019; in vigore dal 1.2.2020 - BU 2020, 23.
-2
+5 Art. modificato dalla L 18.11.2019; in vigore dal 1.2.2020 - BU 2020, 23.
 3
+4
 
 6
 
 173.300
-2Nel caso di difficoltà economica del dipendente e se ne è dimostrata la buona fede, l’autorità di
 
-nomina può rinunciare totalmente o parzialmente al recupero.
-3Il recupero è esigibile entro e non oltre cinque anni dal momento in cui il datore di lavoro ha preso
-
-conoscenza dell’esistenza di compensi salariali non dovuti.
-CAPITOLO IV
+Capitolo quarto
 Contestazioni di natura pecuniaria
 Contestazioni di natura pecuniaria
 1L’autorità di nomina decide sulle pretese di natura pecuniaria derivanti dal rapporto di
 Art. 40
 impiego dei dipendenti cantonali.
 2Contro le decisioni dell’autorità di nomina è dato ricorso ai sensi degli art. 65 e 66 LORD.
-CAPITOLO V
+Capitolo quinto
 Disposizioni finali
 Norma transitoria:
 a) adeguamento dei salari alle nuove classi
@@ -505,14 +500,14 @@ Art. 43
 aperto secondo la legge previgente, viene riportato nel nuovo sistema il numero di giorni di malattia
 o infortunio non professionale accumulati fino a quel momento e vengono successivamente applicati
 i nuovi disposti.
-
-7
-
-173.300
 2Per i dipendenti che presentano un’inabilità lavorativa al momento dell’entrata in vigore della
 presente legge, ma non sono in riduzione di stipendio, viene riportato nel nuovo sistema il numero
 di giorni di malattia o infortunio non professionale o infortunio professionale accumulati fino a quel
 momento e vengono successivamente applicati i nuovi disposti.
+
+7
+
+173.300
 3Per i dipendenti che presentano un’inabilità lavorativa, come da art. 30, al momento dell’entrata in
 vigore della presente legge e che nel contempo sono in riduzione di stipendio, si applicano le
 disposizioni della legge previgente.
@@ -529,10 +524,10 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge è pubblicata nel
 Art. 46
 Bollettino ufficiale delle leggi.
-2Il Consiglio di Stato ne stabilisce l’entrata in vigore.5
+2Il Consiglio di Stato ne stabilisce l’entrata in vigore.6
 Pubblicata nel BU 2017, 81.
 
-5
+6
 
 8
 
