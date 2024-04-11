@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.16"
 title: "Verordnung über den Sportfonds"
 lang: "de"
-version: "2023-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/417.16/versions/2432/show_as_json"
+version: "2024-04-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/417.16/versions/2556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20934"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sportfonds \*
 
-Vom 4. Oktober 2005 (Stand 1. Juli 2023)
+Vom 4. Oktober 2005 (Stand 12. April 2024)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -153,14 +153,7 @@ beschliesst:
 - b) \* die subventionierten Anlagen sind den Schulen, Verbänden, Vereinen und anderen Trägerinnen und Trägern des Sportes kostengünstig zur Verfügung zu stellen;
 - c) bei Sanierungsarbeiten müssen die ordentlichen Unterhaltsarbeiten während der normalen Nutzungsdauer ohne Mittel der öffentlichen Hand vorgenommen worden sein.
 
-###### § 13 Maximalbeitrag \*
-
-<sup>1</sup> Ein Projekt kann mit maximal Fr. 250 000.– unterstützt werden. \*
-
-- a) \* …
-- b) \* …
-
-<sup>2</sup> Innerhalb von fünf Jahren kann ein Verein für die Gesamtheit seiner Infrastrukturvorhaben sowie derjenigen seiner Abteilungen oder Sektionen mit maximal Fr. 250 000.– aus Mitteln des Sportfonds unterstützt werden. \*
+###### § 13 \* … \*
 
 ###### § 14 Ausnahmen
 
@@ -322,6 +315,7 @@ GS 28, 497
 | 23.11.2021 | 27.11.2021 | § 17 Abs. 1 | geändert | GS 2021/060 |
 | 09.05.2023 | 01.07.2023 | § 3 Abs. 1, b) | aufgehoben | GS 2023/020 |
 | 09.05.2023 | 01.07.2023 | § 3 Abs. 4 | aufgehoben | GS 2023/020 |
+| 09.04.2024 | 12.04.2024 | § 13 | aufgehoben | GS 2024/027 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -396,6 +390,7 @@ GS 28, 497
 | § 12 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 12 Abs. 1, b) | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 13 | 27.01.2015 | 01.01.2015 | Titel geändert | GS 2015/003 |
+| § 13 | 09.04.2024 | 12.04.2024 | aufgehoben | GS 2024/027 |
 | § 13 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 13 Abs. 1, a) | 27.01.2015 | 01.01.2015 | aufgehoben | GS 2015/003 |
 | § 13 Abs. 1, b) | 27.01.2015 | 01.01.2015 | aufgehoben | GS 2015/003 |
