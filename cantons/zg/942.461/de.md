@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.461"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele"
 lang: "de"
-version: "2023-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/942.461/versions/2431/show_as_json"
+version: "2024-04-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/942.461/versions/2557/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34307"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über Geldspiele
 
 (Kantonale Geldspielverordnung, V EG BGS)
 
-Vom 9. Mai 2023 (Stand 1. Juli 2023)
+Vom 9. Mai 2023 (Stand 12. April 2024)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -237,9 +237,7 @@ beschliesst:
 
 ## 4.2 Kriterien für die Gewährung von Beiträgen
 
-###### § 24 Bauten und Anlagen
-
-<sup>1</sup> Die Errichtung, die Erweiterung, der Ausbau sowie die Sanierung von Bauten und Anlagen können mit maximal 350'000 Franken unterstützt werden.
+###### § 24 \* …
 
 ###### § 25 Einmalige, wiederkehrende und mehrjährige Beiträge
 
@@ -274,12 +272,14 @@ GS 2023/020
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 09.05.2023 | 01.07.2023 | Erlass | Erstfassung | GS 2023/020 |
+| 09.04.2024 | 12.04.2024 | § 24 | aufgehoben | GS 2024/027 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.2023 | 01.07.2023 | Erstfassung | GS 2023/020 |
+| § 24 | 09.04.2024 | 12.04.2024 | aufgehoben | GS 2024/027 |
 
 [^1]: BGS 111.1
 [^2]: BGS 153.1
