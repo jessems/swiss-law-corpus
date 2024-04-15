@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2024-01-09"
-source: "https://www.lexfind.ch/tolv/234693/de"
+version: "2024-04-16"
+source: "https://www.lexfind.ch/tolv/239024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,18 +13,18 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 9. Januar 2024)
+vom 4. Juli 2017 (Stand 16. April 2024)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
+gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
 und auf § 69 Absatz 2 der Planungs- und Bauverordnung vom 29. Oktober 20132,
 beschliesst:
 
 Ziff. 1
-In den folgenden Gemeinden gelten die §§ 23–25, 27, 28, 75 Absätze 1 und 2, 112a
-Absatz 1, 120–126, 130, 132, 138 und 139 des Planungs- und Baugesetzes3 gemäss Änderung vom 17. Juni 2013 sowie die §§ 11–18 und 34–36 der Planungs- und Bauverordnung4 vom 29. Oktober 2013, während die älteren Bestimmungen gemäss den Anhängen 1 der beiden Erlasse nicht mehr gelten:
 1
 
+In den folgenden Gemeinden gelten die §§ 23–25, 27, 28, 75 Absätze 1 und 2, 112a
+Absatz 1, 120–126, 130, 132, 138 und 139 des Planungs- und Baugesetzes3 gemäss Änderung vom 17. Juni 2013 sowie die §§ 11–18 und 34–36 der Planungs- und Bauverordnung4 vom 29. Oktober 2013, während die älteren Bestimmungen gemäss den Anhängen 1 der beiden Erlasse nicht mehr gelten:
 Gemeinde
 
 Beschlussfassung Gemeinde
@@ -113,6 +113,7 @@ Hildisrieden *
 Schlierbach *
 Schongau *
 Beromünster *
+Mauensee *
 
 4. März 2018
 9. März 2018
@@ -148,6 +149,7 @@ Beromünster *
 20. Juni 2023
 5. Juni 2023
 27. November 2022
+20. Juni 2023
 
 3. Juli 2018
 19. März 2019
@@ -183,6 +185,7 @@ Beromünster *
 28. November 2023
 12. Dezember 2023
 9. Januar 2024
+16. April 2024
 
 Nr. 736a
 
@@ -516,6 +519,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Schongau"
 Ziff. 1 Abs. 1, Tabelle,
 "Beromünster"
+Ziff. 1 Abs. 1, Tabelle,
+"Mauensee"
 
 Nr. 736a
 Beschlussdatum
@@ -561,6 +566,14 @@ G 2023-101
 eingefügt
 
 G 2024-001
+
+16.04.2024
+
+16.04.2024
+
+eingefügt
+
+G 2024-014
 
 Nr. 736a
 
@@ -908,6 +921,10 @@ Inkrafttreten
 
 09.01.2024
 
+16.04.2024
+
+16.04.2024
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -919,6 +936,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Schongau"
 Ziff. 1 Abs. 1, Tabelle,
 "Beromünster"
+Ziff. 1 Abs. 1, Tabelle,
+"Mauensee"
 
 Änderung
 eingefügt
@@ -941,3 +960,7 @@ G 2023-101
 eingefügt
 
 G 2024-001
+
+eingefügt
+
+G 2024-014
