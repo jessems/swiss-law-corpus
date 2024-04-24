@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/669"
 title: "Verordnung des SBFI vom 3. November 2023 über die berufliche Grundbildung Fachfrau Reinigungstechnik EFZ / Fachmann Reinigungstechnik EFZ"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/669/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-669-20240401-de-xml-2.xml"
+version: "2024-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/669/20240425/de/xml/fedlex-data-admin-ch-eli-cc-2023-669-20240425-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Fachfrau Reinigungstechnik EFZ / <br>Fachmann Reinigungstechnik EFZ
 
-vom 3. November 2023 (Stand am 1. April 2024)
+vom 3. November 2023 (Stand am 25. April 2024)
 
 | 80104 | Fachfrau Reinigungstechnik EFZ / <br>Fachmann Reinigungstechnik EFZ Agente de propreté CFC / Agent de propreté CFC Operatrice tecnica di pulizia AFC / <br>Operatore tecnico di pulizia AFC |
 |---|---|
@@ -39,7 +39,7 @@ Fachfrauen und Fachmänner Reinigungstechnik mit eidgenössischem Fähigkeitszeu
 
 <sup>1</sup> Die berufliche Grundbildung dauert drei Jahre.
 
-<sup>2</sup> Inhaberinnen und Inhabern eines eidgenössischen Berufsattests Praktikerin Reinigungstechnik oder Praktiker Reinigungstechnik EBA wird ein Jahr der beruflichen Grundbildung angerechnet.
+<sup>2</sup> Inhaberinnen und Inhabern eines eidgenössischen Berufsattests Praktikerin Reinigungstechnik oder Praktiker Reinigungstechnik EBA wird ein Jahr der beruflichen Grundbildung angerechnet.[^5]
 
 <sup>3</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
@@ -91,7 +91,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^6] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden in Anhang 2 zum Bildungsplan als begleitende Mass-nahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
@@ -119,7 +119,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -146,7 +146,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -248,7 +248,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Reinigen von Gebäuden und Objekten Abschliessen von Reinigungsdienstleistungen | 60 % |
 | 3 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -345,7 +345,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 15. September 2010[^9] über die berufliche Grundbildung Gebäudereinigerin oder Gebäudereiniger EFZ wird aufgehoben.
+Die Verordnung des SBFI vom 15. September 2010[^10] über die berufliche Grundbildung Gebäudereinigerin oder Gebäudereiniger EFZ wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -363,8 +363,9 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^2]: SR 412.101
 [^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^4]: SR 822.115
-[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
-[^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 3. November 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2010 5453; 2017 7331 Ziff. I 103 und II 103]
+[^5]: Die Berichtigung vom 25. April 2024 betrifft nur den italienischen Text (AS 2024 172).
+[^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^7]: SR 412.101.241
+[^8]: Der Bildungsplan vom 3. November 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: [AS 2010 5453; 2017 7331 Ziff. I 103 und II 103]
