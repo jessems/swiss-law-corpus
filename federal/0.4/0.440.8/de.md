@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2020-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20200324/de/xml/fedlex-data-admin-ch-eli-cc-2008-676-20200324-de-xml-2.xml"
+version: "2024-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240430/de/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240430-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2008** 4823; BBl **2007** 7297
 
 Abgeschlossen in Paris am 20. Oktober 2005 <br>Von der Bundesversammlung genehmigt am 20. März 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008 <br>In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 24. März 2020)
+(Stand am 30. April 2024)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen <br>für Erziehung, Wissenschaft und Kultur,
 
@@ -510,7 +510,7 @@ Die Vergleichskommission entscheidet mit der Mehrheit ihrer Mitglieder. Sofern d
 
 Bei Uneinigkeit darüber, ob die Vergleichskommission zuständig ist, entscheidet die Kommission.
 
-Geltungsbereich am 24. März 2020
+Geltungsbereich am 30. April 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -548,6 +548,7 @@ Geltungsbereich am 24. März 2020
 | Costa Rica | 15. März | 2011 | 15. Juni | 2011 |
 | Côte d’Ivoire | 16. April | 2007 | 16. Juli | 2007 |
 | Dänemark | 18. Dezember | 2006 | 18. März | 2007 |
+| Färöer | 22. November | 2023 | 22. November | 2023 |
 | Deutschland | 12. März | 2007 | 18. März | 2007 |
 | Dominica | 7. August | 2015 B | 7. November | 2015 |
 | Dominikanische Republik | 24. September | 2009 B | 24. Dezember | 2009 |
@@ -581,6 +582,7 @@ Geltungsbereich am 24. März 2020
 | Kambodscha | 19. September | 2007 B | 19. Dezember | 2007 |
 | Kamerun | 22. November | 2006 B | 18. März | 2007 |
 | Kanada | 28. November | 2005 | 18. März | 2007 |
+| Kap Verde | 26. Mai | 2021 | 26. August | 2021 |
 | Katar | 21. April | 2009 B | 21. Juli | 2009 |
 | Kenia | 24. Oktober | 2007 | 24. Januar | 2008 |
 | Kolumbien | 19. März | 2013 | 19. Juni | 2013 |
@@ -620,6 +622,7 @@ Geltungsbereich am 24. März 2020
 | Norwegen | 17. Januar | 2007 | 17. April | 2007 |
 | Oman | 16. März | 2007 | 16. Juni | 2007 |
 | Österreich | 18. Dezember | 2006 | 18. März | 2007 |
+| Pakistan | 4. März | 2022 | 4. Juni | 2022 |
 | Palästina | 8. Dezember | 2011 | 8. Dezember | 2012 |
 | Panama | 22. Januar | 2007 | 22. April | 2007 |
 | Paraguay | 30. Oktober | 2007 | 30. Januar | 2008 |
@@ -627,6 +630,7 @@ Geltungsbereich am 24. März 2020
 | Polen | 17. August | 2007 B | 17. November | 2007 |
 | Portugal | 16. März | 2007 | 16. Juni | 2007 |
 | Rumänien | 20. Juli | 2006 B | 18. März | 2007 |
+| Sambia | 11. Juli | 2023 B | 11. Oktober | 2023 |
 | Samoa | 23. Oktober | 2015 B | 23. Januar | 2016 |
 | Schweden | 18. Dezember | 2006 | 18. März | 2007 |
 | Schweiz | 16. Juli | 2008 | 16. Oktober | 2008 |
@@ -653,6 +657,7 @@ Geltungsbereich am 24. März 2020
 | Tschechische Republik | 12. August | 2010 B | 12. November | 2010 |
 | Tunesien | 15. Februar | 2007 | 15. Mai | 2007 |
 | Türkei* | 2. November | 2017 A | 2. Februar | 2018 |
+| Turkmenistan | 2. April | 2021 B | 2. Juli | 2021 |
 | Uganda | 8. April | 2015 | 8. Juli | 2015 |
 | Ukraine | 10. März | 2010 | 10. Juni | 2010 |
 | Ungarn | 9. Mai | 2008 | 9. August | 2008 |
@@ -664,7 +669,7 @@ Geltungsbereich am 24. März 2020
 | Vietnam* | 7. August | 2007 | 7. November | 2007 |
 | Vereinigte Arabische Emirate* | 6. Juni | 2012 B | 6. September | 2012 |
 | Zypern | 19. Dezember | 2006 | 19. März | 2007 |
-| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > <br>Liens utiles > Ressources > Textes fondamentaux > Textes juridiques > 2005 Diversité des expressions culturelles eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 2008 4821
 [^2]: SR 0.120
