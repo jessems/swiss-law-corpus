@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2024-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240315/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240315-fr-xml-2.xml"
+version: "2024-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240430/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240430-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (État le 15 mars 2024)
+du 11 novembre 2015 (État le 30 avril 2024)
 
 Le Conseil fédéral suisse,
 
@@ -63,8 +63,7 @@ Au sens de la présente ordonnance, on entend par:
 Le Secrétariat d’État à l’économie (SECO) peut autoriser la vente, la fourniture, le transfert, le transit ou l’exportation de biens et technologies visés à l’annexe 1*a* ou la fourniture d’une assistance technique ou d’une aide financière y afférentes destinés à un usage non militaire et à un utilisateur final non militaire après avoir établi que ces biens ou technologies ou l’assistance technique et l’aide financière y afférentes sont nécessaires:
 
 - a. à des fins médicales ou pharmaceutiques;
-
-b. à des fins humanitaires, à des urgences sanitaires, à la prévention ou à l’atténuation à titre urgent d’un événement susceptible d’avoir des effets graves et importants sur la santé et la sécurité humaines ou sur l’environnement, ou en réaction à des catastrophes naturelles.
+- b. à des fins humanitaires, à des urgences sanitaires, à la prévention ou à l’atténuation à titre urgent d’un événement susceptible d’avoir des effets graves et importants sur la santé et la sécurité humaines ou sur l’environnement, ou en réaction à des catastrophes naturelles.
 
 ###### Art. 3 Régime de l’autorisation pour les biens nucléaires et les biens à double usage
 
@@ -646,4 +645,4 @@ Annexe 7
 [^50]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
 [^51]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/606 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^52]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/817 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^53]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^53]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/177 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
