@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2024-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240315/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240315-it-xml-2.xml"
+version: "2024-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20240430/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20240430-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della<br>Repubblica Islamica dell’Iran
 
-dell’11 novembre 2015 (Stato 15 marzo 2024)
+dell’11 novembre 2015 (Stato 30 aprile 2024)
 
 Il Consiglio federale svizzero,
 
@@ -644,5 +644,5 @@ Allegato 7
 [^49]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^50]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
 [^51]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/606 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^52]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/817 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
-[^53]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^52]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/817 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^53]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/177 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
