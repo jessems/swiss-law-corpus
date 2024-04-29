@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2020-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20200324/fr/xml/fedlex-data-admin-ch-eli-cc-2008-676-20200324-fr-xml-2.xml"
+version: "2024-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240430/fr/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240430-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 16 juillet 2008
 
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 24 mars 2020)
+(État le 30 avril 2024)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture,
 
@@ -514,7 +514,7 @@ La Commission de conciliation prend ses décisions à la majorité des voix de s
 
 En cas de désaccord au sujet de la compétence de la Commission de conciliation, celle-ci décide si elle est ou non compétente.
 
-Champ d’application le 24 mars 2020
+Champ d’application le 30 avril 2024
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -529,7 +529,6 @@ Champ d’application le 24 mars 2020
 | Argentine* | 7 mai | 2008 | 7 août | 2008 |
 | Arménie | 27 février | 2007 A | 27 mai | 2007 |
 | Australie* | 18 septembre | 2009 A | 18 décembre | 2009 |
-| Autorité palestinienne | 8 décembre | 2011 | 8 décembre | 2012 |
 | Autriche | 18 décembre | 2006 | 18 mars | 2007 |
 | Azerbaïdjan | 15 février | 2010 A | 15 mai | 2010 |
 | Bahamas | 29 décembre | 2014 | 29 mars | 2015 |
@@ -549,6 +548,7 @@ Champ d’application le 24 mars 2020
 | Cambodge | 19 septembre | 2007 A | 19 décembre | 2007 |
 | Cameroun | 22 novembre | 2006 A | 18 mars | 2007 |
 | Canada | 28 novembre | 2005 | 18 mars | 2007 |
+| Cap-Vert | 26 mai | 2021 | 26 août | 2021 |
 | Chili* | 13 mars | 2007 | 13 juin | 2007 |
 | Chine | 30 janvier | 2007 | 30 avril | 2007 |
 | Hong Kong | 30 janvier | 2007 | 30 avril | 2007 |
@@ -564,6 +564,7 @@ Champ d’application le 24 mars 2020
 | Croatie | 31 août | 2006 | 18 mars | 2007 |
 | Cuba | 29 mai | 2007 | 29 août | 2007 |
 | Danemark | 18 décembre | 2006 | 18 mars | 2007 |
+| Îles Féroé | 22 novembre | 2023 | 22 novembre | 2023 |
 | Djibouti | 9 août | 2006 | 18 mars | 2007 |
 | Dominique | 7 août | 2015 A | 7 novembre | 2015 |
 | Égypte | 23 août | 2007 | 23 novembre | 2007 |
@@ -628,6 +629,8 @@ Champ d’application le 24 mars 2020
 | Oman | 16 mars | 2007 | 16 juin | 2007 |
 | Ouganda | 8 avril | 2015 | 8 juillet | 2015 |
 | Ouzbékistan | 15 novembre | 2019 | 15 février | 2020 |
+| Pakistan | 4 mars | 2022 | 4 juin | 2022 |
+| Palestine | 8 décembre | 2011 | 8 décembre | 2012 |
 | Panama | 22 janvier | 2007 | 22 avril | 2007 |
 | Paraguay | 30 octobre | 2007 | 30 janvier | 2008 |
 | Pays-Bas | 9 octobre | 2009 A | 9 janvier | 2010 |
@@ -661,14 +664,16 @@ Champ d’application le 24 mars 2020
 | Togo | 5 septembre | 2006 | 18 mars | 2007 |
 | Trinité-et-Tobago | 26 juillet | 2010 | 26 octobre | 2010 |
 | Tunisie | 15 février | 2007 | 15 mai | 2007 |
+| Turkménistan | 2 avril | 2021 A | 2 juillet | 2021 |
 | Turquie* | 2 novembre | 2017 A | 2 février | 2018 |
 | Ukraine | 10 mars | 2010 | 10 juin | 2010 |
 | [tab]Union européenne (UE)* | 18 décembre | 2006 A | 18 mars | 2007 |
 | Uruguay | 18 janvier | 2007 | 18 avril | 2007 |
 | Venezuela | 28 mai | 2013 | 28 août | 2013 |
 | Vietnam* | 7 août | 2007 | 7 novembre | 2007 |
+| Zambie | 11 juillet | 2023 A | 11 octobre | 2023 |
 | Zimbabwe | 15 mai | 2008 | 15 août | 2008 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Tokélaou. |  |  |  |  |
 
 [^1]: RO 2008 4821
 [^2]: RS 0.120

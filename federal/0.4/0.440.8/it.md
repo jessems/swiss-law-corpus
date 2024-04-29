@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2020-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20200324/it/xml/fedlex-data-admin-ch-eli-cc-2008-676-20200324-it-xml-2.xml"
+version: "2024-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240430/it/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240430-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>sulla protezione e la promozione<br>della diversità delle espressioni culturali
 
-Conclusa a Parigi il 20 ottobre 2005
+Conclusa a Parigi il 20 ottobre 2005<br>Approvata dall’Assemblea federale il 20 marzo 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008<br>Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-Approvata dall’Assemblea federale il 20 marzo 2008[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
-
-Entrata in vigore per la Svizzera il 16 ottobre 2008
-
-(Stato 24 marzo 2020)
+(Stato 30 aprile 2024)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -513,9 +507,9 @@ La Commissione di conciliazione adotta le sue decisioni alla maggioranza dei vot
 
 Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazione, spetta alla Commissione stessa decidere in merito.
 
-Campo d’applicazione il 24 marzo 2020
+Campo d’applicazione il 30 aprile 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 30 marzo | 2009 | 30 giugno | 2009 |
 | Albania | 17 novembre | 2006 A | 18 marzo | 2007 |
@@ -527,7 +521,6 @@ Campo d’applicazione il 24 marzo 2020
 | Armenia | 27 febbraio | 2007 A | 27 maggio | 2007 |
 | Australia<sup>*</sup> | 18 settembre | 2009 A | 18 dicembre | 2009 |
 | Austria | 18 dicembre | 2006 | 18 marzo | 2007 |
-| Autorità palestinese | 8 dicembre | 2011 | 8 dicembre | 2012 |
 | Azerbaigian | 15 febbraio | 2010 A | 15 maggio | 2010 |
 | Bahama | 29 dicembre | 2014 | 29 marzo | 2015 |
 | Bangladesh | 31 maggio | 2007 | 31 agosto | 2007 |
@@ -546,6 +539,7 @@ Campo d’applicazione il 24 marzo 2020
 | Cambogia | 19 settembre | 2007 A | 19 dicembre | 2007 |
 | Camerun | 22 novembre | 2006 A | 18 marzo | 2007 |
 | Canada | 28 novembre | 2005 | 18 marzo | 2007 |
+| Capo Verde | 26 maggio | 2021 | 26 agosto | 2021 |
 | Ceca, Repubblica | 12 agosto | 2010 A | 12 novembre | 2010 |
 | Centrafricana, Repubblica | 11 maggio | 2012 A | 11 agosto | 2012 |
 | Ciad | 17 giugno | 2008 | 17 settembre | 2008 |
@@ -564,6 +558,7 @@ Campo d’applicazione il 24 marzo 2020
 | Croazia | 31 agosto | 2006 | 18 marzo | 2007 |
 | Cuba | 29 maggio | 2007 | 29 agosto | 2007 |
 | Danimarca | 18 dicembre | 2006 | 18 marzo | 2007 |
+| Isole Færør | 22 novembre | 2023 | 22 novembre | 2023 |
 | Dominica | 7 agosto | 2015 A | 7 novembre | 2015 |
 | Dominicana, Repubblica | 24 settembre | 2009 A | 24 dicembre | 2009 |
 | Ecuador | 8 novembre | 2006 A | 18 marzo | 2007 |
@@ -627,6 +622,8 @@ Campo d’applicazione il 24 marzo 2020
 | Nuova Zelanda<sup>*</sup> <sup>a</sup> | 5 ottobre | 2007 A | 5 gennaio | 2008 |
 | Oman | 16 marzo | 2007 | 16 giugno | 2007 |
 | Paesi Bassi | 9 ottobre | 2009 A | 9 gennaio | 2010 |
+| Pakistan | 4 marzo | 2022 | 4 giugno | 2022 |
+| Palestina | 8 dicembre | 2011 | 8 dicembre | 2012 |
 | Panama | 22 gennaio | 2007 | 22 aprile | 2007 |
 | Paraguay | 30 ottobre | 2007 | 30 gennaio | 2008 |
 | Perù | 16 ottobre | 2006 A | 18 marzo | 2007 |
@@ -658,6 +655,7 @@ Campo d’applicazione il 24 marzo 2020
 | Trinidad e Tobago | 26 luglio | 2010 | 26 ottobre | 2010 |
 | Tunisia | 15 febbraio | 2007 | 15 maggio | 2007 |
 | Turchia<sup>*</sup> | 2 novembre | 2017 A | 2 febbraio | 2018 |
+| Turkmenistan | 2 aprile | 2021 A | 2 luglio | 2021 |
 | Ucraina | 10 marzo | 2010 | 10 giugno | 2010 |
 | Uganda | 8 aprile | 2015 | 8 luglio | 2015 |
 | Ungheria | 9 maggio | 2008 | 9 agosto | 2008 |
@@ -666,9 +664,10 @@ Campo d’applicazione il 24 marzo 2020
 | Uzbekistan | 15 novembre | 2019 | 15 febbraio | 2020 |
 | Venezuela | 28 maggio | 2013 | 28 agosto | 2013 |
 | Vietnam<sup>*</sup> | 7 agosto | 2007 | 7 novembre | 2007 |
+| Zambia | 11 luglio | 2023 A | 11 ottobre | 2023 |
 | Zimbabwe | 15 maggio | 2008 | 15 agosto | 2008 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, puo essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «Conventions et recommandations») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Conv. non vale per Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, puo essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Liens utiles > Ressources > Textes fondamentaux > Textes juridiques > 2005 Diversité des expressions culturelles, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> La Conv. non vale per Tokelau. |  |  |  |  |
 
 [^1]: RU 2008 4821
 [^2]: RS 0.120
