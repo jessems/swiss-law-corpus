@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/132"
 title: "Ordonnance du DFF du 12 mars 2024 sur l’indemnisation de l’Office fédéral de la douane et de la sécurité des frontières pour l’exécution de la législation sur la redevance sur le trafic des poids lourds"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/132/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-132-20240101-fr-xml-2.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/132/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-2024-132-20240501-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Ordonnance du DFF<br>sur l’indemnisation de l’Office fédéral de la douane et de la sécurité des frontières pour l’exécution de la législation sur la redevance sur le trafic des poids lourds
 
-du 12 mars 2024 (État le 1<sup>er</sup> janvier 2024)
+du 12 mars 2024 (État le 1<sup>er</sup> mai 2024)
 
 Le Département fédéral des finances (DFF),
 
-vu l’art. 45, al. 5, de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^1],
+vu l’art. 98, al. 1, de l’ordonnance du 27 mars 2024 concernant la redevance sur le trafic des poids lourds[^1],[^2]
 
 arrête:
 
@@ -34,11 +34,12 @@ L’Office fédéral de la douane et de la sécurité des frontières (OFDF) re�
 
 ###### Art. 2 Abrogation d’un autre acte
 
-L’ordonnance du DFF du 5 mai 2000 sur l’indemnisation de l’Office fédéral de la douane et de la sécurité des frontières pour l’exécution de la législation sur la redevance sur le trafic des poids lourds[^2] est abrogée.
+L’ordonnance du DFF du 5 mai 2000 sur l’indemnisation de l’Office fédéral de la douane et de la sécurité des frontières pour l’exécution de la législation sur la redevance sur le trafic des poids lourds[^3] est abrogée.
 
 ###### Art. 3 Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2024.
 
 [^1]: RS 641.811
-[^2]: [RO 2000 2537; 2010 5059; 2021 589]
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFF du 15 oct. 2024, en vigueur depuis le 1er mai 2024 (RO 2024 592).
+[^3]: [RO 2000 2537; 2010 5059; 2021 589]
