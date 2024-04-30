@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.11"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/185463/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/239264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14967"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 215.11
 
 Mittelschulverordnung
-vom 17. März 1981 (Stand 1. August 2015)
+vom 17. März 1981 (Stand 1. Mai 2024)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -28,7 +28,7 @@ Geltungsbereich
 
 1
 
-Diese Verordnung gilt für die staatlichen Mittelschulen. 3
+Diese Verordnung gilt für die staatlichen Mittelschulen.3
 
 2
 
@@ -129,7 +129,7 @@ Vorsitzende gestimmt hat.
 Art. 22 und 23 MSG, sGS 215.1.
 
 215.11
-Schulbetrieb
+2. Schulbetrieb
 Art. 8
 1
 
@@ -183,26 +183,26 @@ Lektionen belegt werden.
 2
 
 Art. 13*
-
-5
-
-…
-
-Art. 2 RTG, sGS 454.1(aufgehoben).
-
-3
-
-215.11
 Art. 14*
 
+…
 Leistungsbewertung
 
 Im Zeugnis werden die Leistungen mit Noten von 6 bis 1 bewertet. Die Noten 6
 bis 4 bezeichnen genügende Leistungen, die Noten unter 4 ungenügende Leistungen. Halbe Noten sind zulässig.
 1
 
+5
 6
 
+6
+
+Art. 2 RTG, sGS 454.1(aufgehoben).
+Art. 34 MSG, sGS 215.1.
+
+3
+
+215.11
 Die Noten müssen sich auf mehrere schriftliche Prüfungen oder Arbeiten abstützen. Die mündlichen Leistungen sind zu berücksichtigen.
 2
 
@@ -225,6 +225,41 @@ Die Benützung der Bibliothek ist unentgeltlich.
 Art. 16*
 
 …
+
+Art. 16bis*
+
+Datenbekanntgabe für die Nutzung digitaler Lehrmittel
+
+An den Mittelschulen können im Rahmen des Bildungsauftrags digitale Lehrmittel eingesetzt werden.
+1
+
+Die Mittelschule oder das Amt für Mittelschulen kann Drittanbietern, die digitale
+Lehrmittel betreiben, folgende Personendaten von Schülerinnen und Schülern sowie Lehrpersonen bekanntgeben, soweit diese zu deren Authentifizierung notwendig sind:
+a) Vorname und Name;
+b) Geburtsdatum;
+c) Sprache;
+d) Rolle;
+e) E-Mail-Adresse;
+f) Institution;
+g) Bildungsstufe;
+h) Klasse oder Klassenstufe;
+i) Kanton;
+j) Funktion;
+k) AHV-Versichertennummer;
+l) technischer Identifikator;
+m) Identitätsanbieter-Identifikation.
+2
+
+Die Datenbekanntgabe kann im Abrufverfahren nach Art. 15 Abs. 1 des Datenschutzgesetzes vom 20. Januar 20097 erfolgen.
+3
+
+7
+
+4
+
+sGS 142.1.
+
+215.11
 
 III. Schülerinnen und Schüler*
 1. Allgemeine Bestimmungen
@@ -258,15 +293,8 @@ Die Rektoratskommission kann Schülerinnen und Schüler in begründeten Ausnahme
 
 2
 
-6
-
-4
-
 …
 
-Art. 34 MSG, sGS 215.1.
-
-215.11
 Art. 19*
 
 Freiwilliger Instrumentalunterricht
@@ -297,6 +325,9 @@ als Hospitantinnen und Hospitanten ohne Aufnahmeprüfung für ein bis zwei Semes
 Sie sind den übrigen Schülerinnen und Schülern in Rechten und Pflichten gleichgestellt.
 2
 
+5
+
+215.11
 Art. 21*
 
 Vereinigungen
@@ -326,14 +357,11 @@ c) …
 d) der Vorstand.
 1
 
-5
-
-215.11
 Art. 24*
 
 Schülerschaft
 
-Die Schülerschaft beschliesst über Gründung und Aufhebung der Schülerorganisation und wählt die Mitglieder des Vorstandes und aus deren Mitte die Präsiden tin oder den Präsidenten.
+Die Schülerschaft beschliesst über Gründung und Aufhebung der Schülerorganisation und wählt die Mitglieder des Vorstandes und aus deren Mitte die Präsidentin oder den Präsidenten.
 1
 
 Sie erlässt Statuten, die der Genehmigung des Erziehungsrates bedürfen. Die Statuten dürfen die Rechte der Schülerinnen und Schüler nicht beschränken und Beteiligten ohne ihre Zustimmung keine Pflichten auferlegen. Obligatorische Mitgliederbeiträge sind unzulässig.
@@ -366,6 +394,9 @@ Der Vorstand besteht aus der Präsidentin oder dem Präsidenten und zwei bis vie
 weiteren Mitgliedern. Die Statuten bestimmen die Mitgliederzahl.
 1
 
+6
+
+215.11
 Art. 28
 1
 
@@ -380,7 +411,7 @@ Mitsprache in Schulorganen
 1
 
 Die Mitwirkung der Schülerorganisation in den Schulorganen
-Art. 46 Abs. 3 des Mittelschulgesetzes 7 erfolgt in Form der Mitsprache.
+Art. 46 Abs. 3 des Mittelschulgesetzes8 erfolgt in Form der Mitsprache.
 
 nach
 
@@ -395,13 +426,6 @@ Geltung
 Der Disziplinarordnung unterstehen die Schülerinnen und Schüler und die Hospitantinnen und Hospitanten.
 1
 
-7
-
-6
-
-sGS 215.1.
-
-215.11
 Art. 31*
 
 Disziplinarmassnahmen
@@ -436,6 +460,13 @@ Zumessung
 Die Art der Massnahme richtet sich nach den Beweggründen, dem Mass des Verschuldens, dem bisherigen Verhalten an der Schule sowie nach Umfang und Bedeutung der gestörten oder gefährdeten Interessen.
 1
 
+8
+
+sGS 215.1.
+
+7
+
+215.11
 Art. 34*
 
 Zuständigkeit
@@ -455,9 +486,6 @@ Vor der Androhung des Ausschlusses von der Schule ist die Klassenkonferenz
 anzuhören, vor dem Ausschluss von der Schule zusätzlich die Rektoratskommission.
 1
 
-7
-
-215.11
 Art. 36*
 
 Ausschluss vom Unterricht
@@ -496,8 +524,11 @@ Die zuständige Instanz beschliesst über die Dauer des Urlaubs und über die Au
 
 3
 
+8
+
 Anspruch auf Urlaub besteht nicht.
 
+215.11
 Art. 38a*
 1
 
@@ -514,21 +545,15 @@ Art. 39*
 
 Fortbildungssemester
 
-Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. Laufbahnjahr 8
+Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. Laufbahnjahr9
 und nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule
 im Kanton ein bezahltes Fortbildungssemester gewähren.
 1
 
 2
 
-8
-
-8
-
 …
-Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
 
-215.11
 3
 
 Das Bildungsdepartement kann Auflagen verfügen.
@@ -536,7 +561,7 @@ Das Bildungsdepartement kann Auflagen verfügen.
 Art. 40*
 
 Konvent
-a) Sitzungen9
+a) Sitzungen10
 
 Die Sitzungen des Konventes finden in der Regel in der unterrichtsfreien Zeit
 statt.
@@ -573,6 +598,15 @@ c) Anträge zur Tagesordnung
 Anträge von Lehrpersonen zur Tagesordnung sind der Rektorin oder dem Rektor vor der Einberufung des Konventes schriftlich einzureichen.
 1
 
+9
+10
+
+Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
+Art. 60 und 61 MSG, sGS 215.1.
+
+9
+
+215.11
 Art. 43
 
 d) Ordnungsanträge
@@ -593,26 +627,10 @@ V. Besondere Bestimmungen für einzelne Schulen
 1. Lehrerseminar
 Art. 44*
 
-9
-
-(5.1.)
-
-…
-
-2. Arbeits- und Hauswirtschaftslehrerinnenseminar
-Art. 45*
-
-(5.)
-
 (5.2.)
 
 …
 
-Art. 60 und 61 MSG, sGS 215.1.
-
-9
-
-215.11
 3. Übungsschulen
 Art. 46*
 
@@ -625,34 +643,52 @@ Art. 47*
 Vbis. Schulbesuch ausserhalb des Kantons St.Gallen*
 Art. 47bis*
 
+(5.1.)
+
+…
+
+2. Arbeits- und Hauswirtschaftslehrerinnenseminar
+Art. 45*
+
+(5.)
+
 (5.3.)
 
 (5bis.)
 
 Beiträge
 
-Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84bis des Mittelschulgesetzes10 fest.
+Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84bis des Mittelschulgesetzes11 fest.
 1
 
 VI. Schlussbestimmungen
 Art. 48
 
-(6.)
-
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a) die Kantonsschulordnung vom 12. Dezember 1955;11
-b) der Regierungsratsbeschluss über die Mitverantwortung der Schüler an der
-Kantonsschule St.Gallen vom 3. März 1970;12
-c) die Seminarordnung vom 4. Januar 1955;13
-d) die Verordnung über die Ausbildung von Inhabern der Hochschulreife zum
-Primarlehrer vom 17. April 1973;14
-e) die Verordnung über die Ausbildung von Berufsleuten zum Primarlehrer vom
-17. April 1973;15
-f) die Schulordnung des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars vom 8. Dezember 1970.16
+a) die Kantonsschulordnung vom 12. Dezember 1955;12
 1
 
+11
+12
+
+10
+
+sGS 215.1.
+nGS 12–44 (sGS 215.31).
+
+(6.)
+
+215.11
+b) der Regierungsratsbeschluss über die Mitverantwortung der Schüler an der
+Kantonsschule St.Gallen vom 3. März 1970;13
+c) die Seminarordnung vom 4. Januar 1955;14
+d) die Verordnung über die Ausbildung von Inhabern der Hochschulreife zum
+Primarlehrer vom 17. April 1973;15
+e) die Verordnung über die Ausbildung von Berufsleuten zum Primarlehrer vom
+17. April 1973;16
+f) die Schulordnung des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars vom 8. Dezember 1970.17
 Art. 49
 1
 
@@ -660,39 +696,30 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab Beginn des Schuljahres 1981/82 angewendet.
 
-Übergangsbestimmung des IV. Nachtrags vom 27. März 201217
+Übergangsbestimmung des IV. Nachtrags vom 27. März 201218
 II.
-10
-11
-12
+Das Bildungsdepartement kann Hauptlehrpersonen bis ins Jahr 2015 nach dem
+12. Laufbahnjahr19 und bis ins Jahr 2018 nach dem 14. Laufbahnjahr20, je nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton, ein
+bezahltes Fortbildungssemester nach Art. 39 der Mittelschulverordnung vom
+17. März 198121 in der Fassung gemäss IV. Nachtrag vom 27. März 201222 gewähren.
+
 13
 14
 15
 16
 17
+18
+19
+20
+21
+22
 
-10
-
-sGS 215.1.
-nGS 12–44 (sGS 215.31).
 nGS 13–87 (sGS 215.311).
 nGS 10–38 (sGS 215.532).
 nGS 9, 84 (sGS 215.534).
 nGS 9, 87 (sGS 215.535).
 nGS 10–39 (sGS 215.552).
 nGS 47–69.
-
-215.11
-Das Bildungsdepartement kann Hauptlehrpersonen bis ins Jahr 2015 nach dem
-12. Laufbahnjahr18 und bis ins Jahr 2018 nach dem 14. Laufbahnjahr19, je nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton, ein
-bezahltes Fortbildungssemester nach Art. 39 der Mittelschulverordnung vom
-17. März 198120 in der Fassung gemäss IV. Nachtrag vom 27. März 201221 gewähren.
-
-18
-19
-20
-21
-
 Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
 Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
 sGS 215.11.
@@ -718,6 +745,7 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Art. 16bis
 Gliederungstitel 3.
 Art. 17
 Art. 18
@@ -743,7 +771,6 @@ Art. 39
 Art. 40
 Art. 41
 Art. 42
-Art. 44
 
 12
 
@@ -762,6 +789,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -787,7 +815,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 nGS-Fundstelle
 47–70
@@ -804,6 +831,7 @@ nGS-Fundstelle
 47–69
 47–69
 35–37
+2024-010
 47-69
 47–69
 47–69
@@ -829,7 +857,6 @@ nGS-Fundstelle
 47–69
 24–31
 47–69
-47–69
 
 Erlassdatum
 17.03.1981
@@ -846,6 +873,7 @@ Erlassdatum
 27.03.2012
 27.03.2012
 06.06.2000
+02.04.2024
 27.03.2012
 27.03.2012
 27.03.2012
@@ -871,7 +899,6 @@ Erlassdatum
 27.03.2012
 02.05.1989
 27.03.2012
-27.03.2012
 
 Vollzugsbeginn
 01.08.1981
@@ -888,6 +915,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.05.2024
 keine Angabe
 keine Angabe
 keine Angabe
@@ -913,10 +941,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 
 215.11
 Bestimmung
+Art. 44
 Art. 45
 Art. 46
 Art. 47
@@ -924,6 +952,7 @@ Gliederungstitel 5bis.
 Art. 47bis
 
 Änderungstyp
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -932,6 +961,7 @@ geändert
 
 nGS-Fundstelle
 47–69
+47–69
 42–101
 42–101
 24-31
@@ -939,12 +969,14 @@ nGS-Fundstelle
 
 Erlassdatum
 27.03.2012
+27.03.2012
 30.10.2007
 30.10.2007
 02.05.1989
 06.06.2000
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -985,7 +1017,6 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
 47–70
@@ -1010,7 +1041,6 @@ nGS-Fundstelle
 47–69
 47–69
 47-69
-47–69
 47–69
 47–69
 47–69
@@ -1058,11 +1088,9 @@ Erlassdatum
 27.03.2012
 27.03.2012
 27.03.2012
-27.03.2012
 
 Vollzugsbeginn
 01.08.1981
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1130,7 +1158,6 @@ Art. 25
 Art. 26
 Art. 27
 Art. 30
-Art. 31
 
 13
 
@@ -1146,7 +1173,9 @@ Erlassdatum
 27.03.2012
 27.03.2012
 27.03.2012
+27.03.2012
 24.03.2015
+02.04.2024
 
 14
 
@@ -1161,9 +1190,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.08.2015
+01.05.2024
 
 Bestimmung
+Art. 31
 Art. 34
 Art. 36
 Art. 37
@@ -1175,8 +1207,10 @@ Art. 42
 Art. 44
 Art. 45
 Art. 38a
+Art. 16bis
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -1188,8 +1222,10 @@ geändert
 aufgehoben
 geändert
 eingefügt
+eingefügt
 
 nGS-Fundstelle
+47–69
 47–69
 47–69
 47–69
@@ -1201,3 +1237,4 @@ nGS-Fundstelle
 47–69
 47–69
 2015-046
+2024-010
