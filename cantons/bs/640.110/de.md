@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235983/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/247430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Direkte Steuern
 
 Verordnung zum Gesetz über die direkten Steuern
 (Steuerverordnung, StV)
-Vom 14. November 2000 (Stand 1. Januar 2024)
+Vom 14. November 2000 (Stand 1. Mai 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Ausführung des Gesetzes über die direkten Steuern (StG) vom 12. April 2000 1),
 beschliesst:
@@ -27,7 +27,7 @@ A.I.1. Persönliche Zugehörigkeit
 § 1
 Personen, die sich bei Beibehaltung ihres Wohnsitzes in einem anderen Kanton oder im Ausland lediglich zum Besuch einer Lehranstalt oder zur Pflege in einer Heilstätte im Kanton aufhalten, begrün den keinen steuerrechtlichen Wohnsitz oder Aufenthalt.
 2
-Bevormundete Personen haben ihren steuerrechtlichen Wohnsitz am Sitz der zuständigen Kindesund Erwachsenenschutzbehörde (KESB). 3)
+Bevormundete Personen haben ihren steuerrechtlichen Wohnsitz am Sitz der zuständigen Kindesund Erwachsenenschutzbehörde (KESB). *
 1
 
 A.I.2. Wirtschaftliche Zugehörigkeit
@@ -45,12 +45,9 @@ Die Bestimmungen und Grundsätze des Bundesrechts zur Vermeidung der interkanton
 
 1)
 2)
-3)
 
 SG 640.100.
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-§ 1 Abs. 2 in der Fassung von § 40 Abs. 2 lit. p der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4.
-2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
 
 1
 
@@ -58,16 +55,16 @@ Direkte Steuern
 
 640.110
 
-A.II. Ehegatten und eingetragene Partnerinnen und Partner 4)
-A.II.1. Rechtliche und tatsächliche Trennung der Ehe und eingetragenen Partnerschaft 5)
+A.II. Ehegatten und eingetragene Partnerinnen und Partner *
+A.II.1. Rechtliche und tatsächliche Trennung der Ehe und eingetragenen Partnerschaft *
 § 3
 Eine Ehe gilt als rechtlich getrennt, wenn sie gerichtlich getrennt oder geschieden ist.
 Eine Ehe gilt als tatsächlich getrennt, wenn der gemeinsame Haushalt aufgehoben ist, zwischen den
 Ehegatten keine Gemeinschaftlichkeit der Mittel für Wohnung und Unterhalt besteht, eine allfällige
-Unterstützung des einen Ehegatten durch den anderen nur in ziffernmässig bestimmten oder bestimmbaren Beträgen geleistet wird und die Ehegatten nicht mehr an der ehelichen Gemeinschaft festhalten. 6)
+Unterstützung des einen Ehegatten durch den anderen nur in ziffernmässig bestimmten oder bestimmbaren Beträgen geleistet wird und die Ehegatten nicht mehr an der ehelichen Gemeinschaft festhalten. *
 3
 Diese und alle weiteren Bestimmungen dieser Verordnung über die Ehegatten gelten sinngemäss für
-die eingetragenen Partnerinnen und Partner. 7)
+die eingetragenen Partnerinnen und Partner. *
 1
 2
 
@@ -102,19 +99,15 @@ A.II.4. Einkommen und Vermögen minderjähriger Kinder
 § 6
 1
 
-4)
-5)
-6)
-7)
-8)
+…*
 
-… 8)
+A.III. Besteuerung nach dem Aufwand
+§ 7
+1
+2
 
-Untertitel II. in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
-§ 3: Titel 1 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
-§ 3 Abs. 2 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 3 Abs. 3 beigefügt durch RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
-Aufgehoben am 30. November 2021, in Kraft seit 1. Januar 2022 (KB 04.12.2021)
+…*
+…*
 
 2
 
@@ -122,21 +115,14 @@ Aufgehoben am 30. November 2021, in Kraft seit 1. Januar 2022 (KB 04.12.2021)
 
 Direkte Steuern
 
-A.III. Besteuerung nach dem Aufwand
-§ 7
-… 9)
-2
-… 10)
-1
-
 B. Die Einkommenssteuer
 B.I. Einkünfte
 B.I.1. Einkünfte aus unselbständiger Erwerbstätigkeit
-§ 8 11)
+§ 8*
 
 …
 
-§ 9 12)
+§ 9*
 
 …
 
@@ -158,7 +144,7 @@ Bei Personengesellschaften, die ein Unternehmen betreiben, bilden die Vermögens
 1
 
 B.I.3. Unternehmensumstrukturierungen
-§ 11 13)
+§ 11 *
 B.I.4. Einkünfte aus beweglichem Privatvermögen
 § 12
 
@@ -171,17 +157,13 @@ Die Einkünfte aus beweglichem Vermögen werden dem Einkommen der Steuerperiode 
 in der sie fällig werden.
 1
 
-9)
-10)
-11)
-12)
-13)
+§ 13
 
-Aufgehoben am 30. November 2021, in Kraft seit 1. Januar 2022 (KB 04.12.2021)
-Aufgehoben am 30. November 2021, in Kraft seit 1. Januar 2022 (KB 04.12.2021)
-§ 8 aufgehoben durch RRB vom 29. 1. 2013 (wirksam seit 1. 1. 2013, publiziert am 2. 2. 2013).
-§ 9 aufgehoben durch RRB vom 29. 1. 2013 (wirksam seit 1. 1. 2013, publiziert am 2. 2. 2013).
-§ 11 aufgehoben durch RRB vom 12. 10. 2004 (wirksam seit 1. 7. 2004, publiziert am 16. 10. 2004).
+b) Obligationen
+
+Bei Obligationen ohne überwiegende Einmalverzinsung sind die in Form periodischer Zinsen erzielten Einkünfte bei ihrer Fälligkeit steuerbar. Die in Form einmaliger Entschädigungen (Emissionsdisagio, Rückzahlungsagio) erzielten Einkünfte sind im Zeitpunkt der Rückzahlung der Obligation als Einkommen steuerbar. Nicht steuerbar ist der vom Erwerber oder von der Erwerberin bei Veräusserung
+der Obligation bezahlte Preis für die noch nicht fälligen Zinsen (Marchzinsen).
+1
 
 3
 
@@ -189,25 +171,18 @@ Aufgehoben am 30. November 2021, in Kraft seit 1. Januar 2022 (KB 04.12.2021)
 
 Direkte Steuern
 
-§ 13
-
-b) Obligationen
-
-Bei Obligationen ohne überwiegende Einmalverzinsung sind die in Form periodischer Zinsen erzielten Einkünfte bei ihrer Fälligkeit steuerbar. Die in Form einmaliger Entschädigungen (Emissionsdisagio, Rückzahlungsagio) erzielten Einkünfte sind im Zeitpunkt der Rückzahlung der Obligation als Einkommen steuerbar. Nicht steuerbar ist der vom Erwerber oder von der Erwerberin bei Veräusserung
-der Obligation bezahlte Preis für die noch nicht fälligen Zinsen (Marchzinsen).
-2
 Bei Obligationen mit überwiegender oder ausschliesslicher Einmalverzinsung (globalverzinsliche
 Obligationen, Diskontobligationen) ist der Differenzbetrag zwischen dem Gestehungspreis und dem
 Veräusserungspreis oder Rückzahlungsbetrag im Zeitpunkt der Veräusserung oder Rückzahlung der
 Obligation als Einkommen steuerbar. Allfällige periodische Zinsen sind im Zeitpunkt ihrer Fälligkeit
 steuerbar.
-1
+2
 
-§ 14 14)
+§ 14 *
 
 c) Beteiligungen
 
-§ 15 15)
+§ 15 *
 
 d) Einkünfte aus kollektiven Kapitalanlagen
 
@@ -230,7 +205,7 @@ I.5. Eigenmietwert
 Der Eigenmietwert für selbstgenutzte Wohnliegenschaften (Einfamilienhäuser und Stockwerkeigentumswohnungen) berechnet sich durch Multiplikation des Vermögenssteuerwerts der Liegenschaft mit
 dem Eigenmietwertsatz. Der Eigenmietwertsatz besteht aus dem Referenzzinssatz für Hypotheken gemäss Art. 12a der Bundesverordnung über die Miete und Pacht von Wohn- und Geschäftsräumen vom
 9. Mai 1990 bei Beginn der Steuerperiode und einem Zuschlag von 1,75 Prozent; er beträgt höchstens
-4,5 Prozent. 16)
+4,5 Prozent. *
 2
 Der Eigenmietwert der selbstgenutzten Wohnung im eigenen Mehrfamilienhaus richtet sich nach den
 Mietzinsen, die die steuerpflichtige Person von ihren Mietern und Mieterinnen für vergleichbare Wohnungen fordert. Fehlen vergleichbare Wohnungen, ist der Eigenmietwert verhältnismässig zu ermitteln.
@@ -240,28 +215,12 @@ B.I.6. Unterhaltsbeiträge
 § 17
 Als Unterhaltsbeiträge, die ein geschiedener oder getrenntlebender Ehegatte für sich oder die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält, gelten die tatsächlich erhaltenen
 laufenden Leistungen.
-1
-
-14)
-15)
-16)
-
-§ 14 aufgehoben durch RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 15 samt Titel d in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4.
-2008).
-Fassung vom 3. Mai 2016, wirksam seit 1. Januar 2016 (KB 11.05.2016)
-
-4
-
-640.110
-
-Direkte Steuern
-
+2
 Als Unterhaltsbeiträge steuerbar sind auch die Leistungen aus Alimentenbevorschussung im Sinne
 von Art. 131 und 293 ZGB.
 3
 Kapitalabfindungen, die der Abgeltung von Unterhaltsansprüchen dienen, sind nicht steuerbar.
-2
+1
 
 B.I.7. Unterstützungen
 § 18
@@ -269,23 +228,29 @@ Steuerfreie Unterstützungen sind unentgeltliche Leistungen, die zur Bestreitung
 Lebensunterhalts gewährt werden.
 1
 
+4
+
+640.110
+
+Direkte Steuern
+
 B.II. Ermittlung des Reineinkommens
-B.II.1. Berufskosten bei unselbständiger Erwerbstätigkeit 17)
+B.II.1. Berufskosten bei unselbständiger Erwerbstätigkeit *
 § 19
 
 a) Grundsatz
 
 Als steuerlich abziehbare Berufskosten der unselbständigen Erwerbstätigkeit gelten Aufwendungen,
-die für die Erzielung des Einkommens erforderlich sind und in einem direkten ursächlichen Zusammenhang dazu stehen. Wird kein Erwerbseinkommen erzielt, ist ein Abzug für Berufskosten ausge schlossen. 18)
+die für die Erzielung des Einkommens erforderlich sind und in einem direkten ursächlichen Zusammenhang dazu stehen. Wird kein Erwerbseinkommen erzielt, ist ein Abzug für Berufskosten ausge schlossen. *
 2
-Berufskosten sind in der Steuerperiode abziehbar, in der sie bezahlt werden. 19)
+Berufskosten sind in der Steuerperiode abziehbar, in der sie bezahlt werden. *
 3
 Aufwendungen, welche der oder die Arbeitgebende oder eine Drittperson übernimmt, sind nicht abziehbar.
 4
 Aufwendungen für den Unterhalt der steuerpflichtigen Person und ihrer Familie (Lebenshaltungskosten), namentlich auch der durch die berufliche Stellung bedingte Privataufwand (Standesauslagen),
 sind nicht abziehbar.
 5
-Abzüge für Berufskosten stehen jedem Ehegatten entsprechend seiner beruflichen Tätigkeit zu. 20)
+Abzüge für Berufskosten stehen jedem Ehegatten entsprechend seiner beruflichen Tätigkeit zu. *
 6
 Art, Ursache und Höhe der geltend gemachten Aufwendungen sind von der steuerpflichtigen Person
 mittels geeigneter Belege nachzuweisen.
@@ -305,7 +270,7 @@ dienen, als steuerbares Einkommen aufzurechnen.
 Spesenvergütungen sind im Lohnausweis zu bescheinigen.
 1
 
-§ 21 21)
+§ 21 *
 
 c) Berufsunkostenpauschalen
 
@@ -314,39 +279,18 @@ c) Berufsunkostenpauschalen
 d) Fahrkosten
 
 Abziehbar sind die notwendigen Kosten für Fahrten zwischen der Wohn- und der Arbeitsstätte bis
-maximal 3'000 Franken. 22)
+maximal 3'000 Franken. *
 2
 Bei Benützung eines privaten Fahrzeugs sind als notwendige Kosten die Auslagen abziehbar, die bei
 Benützung der öffentlichen Verkehrsmittel anfallen würden.
-1
-
-17)
-18)
-19)
-20)
-21)
-22)
-
-Titel 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 19 Abs. 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 19 Abs. 2 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 19 Abs. 5 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 21 aufgehoben durch RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-Fassung vom 12. Januar 2016, wirksam seit 1. Januar 2016 (KB 16.01.2016)
-
-5
-
-640.110
-
-Direkte Steuern
-
+3
 Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung wegen grosser Ent fernung zwischen Wohn- und Arbeitsstätte oder aus anderen Gründen objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs gemäss den Pauschalansätzen der Verordnung über den Abzug
 von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer abgezogen werden.
 4
-… 23)
-3
+…*
+1
 
-§ 22a 24)
+§ 22a *
 
 dbis) Fahrkosten bei der unentgeltlichen privaten Nutzung von Geschäftsfahrzeugen
 
@@ -354,6 +298,12 @@ Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für Fahr
 2
 Bei der pauschalen Fahrkostenberechnung gelten 0,9 Prozent des Kaufpreises des Fahrzeugs als monatliches Einkommen aus dieser Nutzung.
 1
+
+5
+
+640.110
+
+Direkte Steuern
 
 § 23
 1
@@ -369,7 +319,7 @@ bei durchgehender Schicht- oder Nachtarbeit.
 
 Der Abzug entspricht den Pauschalansätzen gemäss der Bundesverordnung über den Abzug von
 Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer. Ein Abzug höherer
-Kosten ist ausgeschlossen. 25)
+Kosten ist ausgeschlossen. *
 3
 Nur der halbe Abzug ist zulässig, wenn die Verpflegung vom Arbeitgeber oder von der Arbeitgeberin
 verbilligt wird (Beiträge in bar, Abgabe von Gutscheinen usw.) oder wenn sie in einer Kantine, einem
@@ -395,24 +345,9 @@ Eigenmietwert geteilt durch Anzahl Zimmer (inkl. Mansarden).
 Befindet sich das Arbeitszimmer in der eigenen Wohnung, sind drei Viertel der nach der Formel er rechneten Kosten abziehbar, befindet es sich ausserhalb der Wohnstätte, sind die gesamten Kosten abziehbar.
 1
 
-§ 25 26)
-23)
-24)
-25)
-26)
+§ 25 *
 
 …
-
-Aufgehoben am 12. Januar 2016, wirksam seit 1. Januar 2016 (KB 16.01.2016)
-Eingefügt am 19. Oktober 2021, in Kraft seit 1. Januar 2022 (KB 23.10.2021)
-§ 23 Abs. 2 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-Aufgehoben am 12. Januar 2016, wirksam seit 1. Januar 2016 (KB 16.01.2016)
-
-6
-
-640.110
-
-Direkte Steuern
 
 § 26
 
@@ -425,7 +360,7 @@ Fahrkosten.
 Als notwendige Mehrkosten für die auswärtige Unterkunft sind die ortsüblichen Auslagen für ein
 Zimmer, ein Studio oder eine Einzimmerwohnung abziehbar.
 3
-Für den Abzug der notwendigen Mehrkosten der auswärtigen Verpflegung gilt § 23 sinngemäss. 27)
+Für den Abzug der notwendigen Mehrkosten der auswärtigen Verpflegung gilt § 23 sinngemäss. *
 4
 Als notwendige Fahrkosten sind abziehbar die Kosten der Heimkehr an den steuerlichen Wohnsitz
 sowie die Fahrkosten zwischen auswärtiger Unterkunft und Arbeitsstätte gemäss § 22.
@@ -439,16 +374,22 @@ Abziehbar sind die statutarischen Mitgliederbeiträge an Berufsverbände, sofern
 mit der Erwerbstätigkeit in Zusammenhang steht.
 1
 
+6
+
+640.110
+
+Direkte Steuern
+
 § 28
 
-j) Andere Berufskosten 28)
+j) Andere Berufskosten 3)
 
-Abziehbar sind auch die übrigen für die Berufsausübung notwendigen Berufskosten wie die Ausla gen für von der Arbeitgeberin oder vom Arbeitgeber verlangte Berufswerkzeuge und Berufsinstrumente, Fachliteratur und Berufskleider (Mehrauslagen für besonderen Kleiderverschleiss). 29)
+Abziehbar sind auch die übrigen für die Berufsausübung notwendigen Berufskosten wie die Ausla gen für von der Arbeitgeberin oder vom Arbeitgeber verlangte Berufswerkzeuge und Berufsinstrumente, Fachliteratur und Berufskleider (Mehrauslagen für besonderen Kleiderverschleiss). *
 2
 Für Anschaffungen, die einen längerzeitigen Wert haben, wie Fachliteratur, Berufswerkzeug, Berufsinstrumente und Berufskleidung, ist nur die Hälfte der Anschaffungskosten abziehbar.
 1
 
-§ 29 30)
+§ 29 *
 
 k) Gelegentlicher Nebenerwerb
 
@@ -469,7 +410,7 @@ Für bewegliche Gegenstände des betrieblichen Anlagevermögens, die innert kür
 Abschreibungen nach den Richtlinien der Kantonalen Steuerverwaltung zulässig.
 4
 Abschreibungen auf Aktiven, die zum Ausgleich von Verlusten höher bewertet wurden, können nur
-so weit vorgenommen werden, als Höherbewertungen handelsrechtlich zulässig waren und die Verluste im Zeitpunkt der Abschreibung gemäss § 30 Abs. 1 StG verrechenbar gewesen wären. 31)
+so weit vorgenommen werden, als Höherbewertungen handelsrechtlich zulässig waren und die Verluste im Zeitpunkt der Abschreibung gemäss § 30 Abs. 1 StG verrechenbar gewesen wären. *
 1
 
 § 31
@@ -478,26 +419,7 @@ b) Arbeitgeberbeiträge an die berufliche Vorsorge
 
 Die Arbeitgeberbeiträge an die berufliche Vorsorge (Säule 2) zugunsten des eigenen Personals sind
 als geschäftsmässig begründeter Aufwand abziehbar.
-1
-
-27)
-28)
-29)
-30)
-31)
-
-§ 26 Abs. 3 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-Titel j in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 28 Abs. 1 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-§ 29 aufgehoben durch RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-§ 30 Abs. 4 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-
-7
-
-640.110
-
-Direkte Steuern
-
+2
 Als geschäftsmässig begründeter Aufwand abziehbar sind im Ausmass des statutarisch oder reglementarisch vorgesehenen Arbeitgeberanteils auch die Beiträge an eine Einrichtung der beruflichen
 Vorsorge, die die selbständigerwerbende Person für sich selbst oder für den im Betrieb mitarbeitenden
 Ehegatten leistet. Nicht der Gewinn- und Verlustrechnung als Aufwand belastet werden darf der statutarisch oder reglementarisch vorgesehene Arbeitnehmeranteil; beschäftigt die selbständige Person kein
@@ -506,7 +428,7 @@ Personal, so gilt die Hälfte der zu leistenden Beiträge als Arbeitnehmeranteil
 Nicht der Gewinn- und Verlustrechnung als geschäftsmässig begründeter Aufwand belastet werden
 dürfen die Beiträge an die gebundene Selbstvorsorge (Säule 3a), die die selbständigerwerbende Person
 für sich oder für den im Betrieb mitarbeitenden Ehegatten leistet.
-2
+1
 
 B.II.3. Abzüge vom Ertrag des beweglichen Privatvermögens
 § 32
@@ -517,9 +439,20 @@ Als Verwaltung gelten die Handlungen, die mit der Erzielung von Vermögensertrag
 Zusammenhang stehen.
 3
 Die Kosten, die der Vermögensanlage oder Vermögensumschichtung dienen, sind nicht abziehbar.
-4
-Kapitalverluste auf dem beweglichen Privatvermögen sind nicht mit steuerbarem Einkommen verrechenbar.
 1
+
+3)
+
+Titel j in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
+
+7
+
+640.110
+
+Direkte Steuern
+
+Kapitalverluste auf dem beweglichen Privatvermögen sind nicht mit steuerbarem Einkommen verrechenbar.
+4
 
 B.II.4. Abzüge vom Ertrag des unbeweglichen Vermögens
 § 33
@@ -532,7 +465,7 @@ Bei Grundstücken des Privatvermögens sind die Liegenschaftskosten, vorbehältl
 Steuerperiode abziehbar, in der sie bezahlt werden. Bei Grundstücken des Geschäftsvermögens richtet
 sich die zeitliche Zuteilung der Liegenschaftskosten nach der von der steuerpflichtigen Person für ihre
 Buchhaltung gewählten Verbuchungsmethode (Verbuchung im Zeitpunkt der Rechnungsstellung oder
-der Zahlung); ein Wechsel der Methode ist zulässig, soweit sachliche Gründe dafür bestehen. 32)
+der Zahlung); ein Wechsel der Methode ist zulässig, soweit sachliche Gründe dafür bestehen. *
 1
 
 § 34
@@ -551,28 +484,17 @@ die Betriebskosten, wie die wiederkehrenden Liegenschaftsabgaben oder die vom Ve
 
 Zu den Versicherungsprämien gehören die Sachversicherungsprämien für die Liegenschaft (Brand-,
 Wasserschaden-, Glas- und Haftpflichtversicherung usw.).
-2
-
-32)
-
-Fassung vom 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-
-8
-
-640.110
-
-Direkte Steuern
-
+3
 Zu den Kosten der Verwaltung gehören insbesondere die Auslagen für Porti, Telefon, Inserate, Formulare und Betreibungen; ferner die tatsächlichen Entschädigungen an Liegenschaftsverwalter oder verwalterin, nicht hingegen die kalkulatorischen Kosten für die eigene Arbeit des Hauseigentümers
 oder der Hauseigentümerin.
-3
+2
 
 § 35
 
 c) Nicht abziehbare Liegenschaftskosten
 
 Nicht abziehbar sind die Aufwendungen für die Anschaffung oder Wertvermehrung eines Grundstücks (Anlagekosten) sowie die Lebenshaltungskosten. Zu den nicht abziehbaren Kosten gehören insbesondere:
-a) 33)
+a) *
 b)
 die einmaligen Beiträge des Grundeigentümers oder der Grundeigentümerin wie die
 Strassenanwänderbeiträge oder die erstmaligen Anschlussgebühren für Kanalisation,
@@ -583,6 +505,12 @@ Warmwasseraufbereitung, Beleuchtung, Abwasser- und Abfallentsorgung, vorbehältl
 derjenigen, die der Vermieter oder die Vermieterin selber übernimmt (§ 34 Abs. 1 lit. c).
 1
 
+8
+
+640.110
+
+Direkte Steuern
+
 § 36
 
 d) Massnahmen für das Energiesparen und für den Umwelt- und Denkmalschutz
@@ -592,12 +520,12 @@ Aufwendungen für Massnahmen, welche:
 a)
 zur rationellen Energieverwendung oder zur Nutzung erneuerbarer Energien beitragen
 und die sich auf den Ersatz von veralteten oder auf die erstmalige Anbringung von neuen
-Bauteilen oder Installationen in bestehenden Gebäuden beziehen, soweit sie bei der direkten Bundessteuer 34) in Abzug gebracht werden können;
+Bauteilen oder Installationen in bestehenden Gebäuden beziehen, soweit sie bei der direkten Bundessteuer 4) in Abzug gebracht werden können;
 b)
 der Erfüllung gesetzlicher oder behördlich veranlasster Umwelt oder Denkmalschutzvorschriften dienen.
 1
 
-§ 36a 35)
+§ 36a *
 
 e) Rückbaukosten im Hinblick auf den Ersatzneubau
 
@@ -613,7 +541,7 @@ auszuweisen.
 Rückbaukosten sind nur insoweit abziehbar, als der Ersatzneubau durch dieselbe steuerpflichtige Person vorgenommen wird.
 1
 
-§ 36b 36)
+§ 36b *
 
 f) Ersatzneubau
 
@@ -621,25 +549,7 @@ Als Ersatzneubau gilt ein Bau, der nach Abschluss des Rückbaus eines Wohngebäu
 eine gleichartige Nutzung aufweist.
 1
 
-33)
-34)
-
-35)
-36)
-
-§ 35 lit. a aufgehoben durch RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 36 lit. a: Art. 1 der Verordnung des Schweizerischen Bundesrates vom 9. März 2018 über den Abzug der Kosten von Liegenschaften des Pri vatvermögens, SR 642.116; Verordnung des Eidgenössischen Finanzdepartementes vom 24. August 1992 über die Massnahmen zur rationellen
-Energieverwendung und zur Nutzung erneuerbarer Energien, SR 642.116.1.
-Eingefügt am 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-Eingefügt am 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-
-9
-
-640.110
-
-Direkte Steuern
-
-§ 36c 37)
+§ 36c *
 
 g) Auf die beiden nachfolgenden Steuerperioden übertragbare Kosten
 
@@ -656,12 +566,23 @@ Erfolgt nach Vornahme des Ersatzneubaus ein Wohnsitzwechsel innerhalb der Schwei
 Eigentumsübertragung der Liegenschaft, so behält die steuerpflichtige Person das Recht, die verbleibenden übertragbaren Kosten abzuziehen. Dies gilt auch bei Wegzug ins Ausland, wenn die Liegen schaft im Eigentum der steuerpflichtigen Person verbleibt.
 1
 
+4)
+
+§ 36 lit. a: Art. 1 der Verordnung des Schweizerischen Bundesrates vom 9. März 2018 über den Abzug der Kosten von Liegenschaften des Pri vatvermögens, SR 642.116; Verordnung des Eidgenössischen Finanzdepartementes vom 24. August 1992 über die Massnahmen zur rationellen
+Energieverwendung und zur Nutzung erneuerbarer Energien, SR 642.116.1.
+
+9
+
+640.110
+
+Direkte Steuern
+
 § 37
 
-h) Liegenschaftskostenpauschale 38)
+h) Liegenschaftskostenpauschale *
 
 Für Liegenschaften des Privatvermögens, nicht jedoch für Liegenschaften des Geschäftsvermögens,
-kann die steuerpflichtige Person anstelle der tatsächlichen Kosten und Prämien sowie der den Unter haltskosten gleichgestellten Aufwendungen gemäss §§ 36 und 36a Abs. 1 einen Pauschalabzug geltend machen. Dieser Pauschalabzug beträgt: 39)
+kann die steuerpflichtige Person anstelle der tatsächlichen Kosten und Prämien sowie der den Unter haltskosten gleichgestellten Aufwendungen gemäss §§ 36 und 36a Abs. 1 einen Pauschalabzug geltend machen. Dieser Pauschalabzug beträgt: *
 a)
 wenn das Gebäude zu Beginn der Steuerperiode bis zehn Jahre alt ist, 10 Prozent vom
 Mietertrag (ohne Nebenkosten) bzw. Eigenmietwert;
@@ -673,7 +594,7 @@ Die steuerpflichtige Person kann in jeder Steuerperiode und für jede Liegenscha
 Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen (Wechselpauschale).
 3
 Ein Pauschalabzug ist ausgeschlossen, wenn die Liegenschaft von Dritten vorwiegend geschäftlich
-genutzt wird. 40)
+genutzt wird. *
 2
 
 B.II.5. Allgemeine Abzüge
@@ -702,28 +623,11 @@ b) Unterhaltsbeiträge
 
 Periodische Unterhaltsbeiträge sind in der Steuerperiode abziehbar, in welcher sie tatsächlich bezahlt
 werden.
-1
-
-37)
-38)
-39)
-40)
-
-Eingefügt am 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-Fassung vom 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-Fassung vom 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-Eingefügt am 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-
-10
-
-640.110
-
-Direkte Steuern
-
+2
 Unterhaltsbeiträge an den rechtlich oder tatsächlich getrennt lebenden Ehegatten und minderjährige
 Kinder, die im gerichtlichen Entscheid oder in der Trennungsvereinbarung nicht getrennt ausgewiesen,
 sondern in einem Gesamtbetrag zusammengefasst sind, werden wie folgt aufgeteilt:
-2
+1
 
 3
 
@@ -759,7 +663,13 @@ Anteil Kinder
 
 Kapitalabfindungen, die der Abgeltung von Unterhaltsansprüchen dienen, sind nicht abziehbar.
 
-§ 40 41)
+10
+
+640.110
+
+Direkte Steuern
+
+§ 40 *
 
 c) Krankheits-, unfall- und behinderungsbedingte Kosten
 
@@ -790,10 +700,14 @@ Die krankheits-, unfall- oder behinderungsbedingten Kosten sind in der Steuerper
 welcher sie bezahlt werden.
 1
 
-41)
-
-§ 40 samt Titel c in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4.
-2008).
+B.III. Sozialabzüge
+B.III.1. Kinderabzug
+§ 41 *
+B.III.2. Abzug für Alleinstehende mit Kindern
+§ 42 *
+Der Abzug für alleinstehende Eltern minderjähriger, erwerbsunfähiger oder in Ausbildung stehender
+Kinder steht derjenigen Person zu, die mit dem Kind in häuslicher Gemeinschaft am gleichen Wohnsitz lebt, mit ihrem Einkommen und Vermögen (einschliesslich der von ihr versteuerten Kinderalimente) den Unterhalt des Kindes zur Hauptsache bestreitet und nicht im Konkubinat mit dem anderen Elternteil oder einer andern Person lebt.
+1
 
 11
 
@@ -801,26 +715,17 @@ Direkte Steuern
 
 640.110
 
-B.III. Sozialabzüge
-B.III.1. Kinderabzug
-§ 41 42)
-B.III.2. Abzug für Alleinstehende mit Kindern
-§ 42 43)
-Der Abzug für alleinstehende Eltern minderjähriger, erwerbsunfähiger oder in Ausbildung stehender
-Kinder steht derjenigen Person zu, die mit dem Kind in häuslicher Gemeinschaft am gleichen Wohnsitz lebt, mit ihrem Einkommen und Vermögen (einschliesslich der von ihr versteuerten Kinderalimente) den Unterhalt des Kindes zur Hauptsache bestreitet und nicht im Konkubinat mit dem anderen Elternteil oder einer andern Person lebt.
-1
-
 B.III.3. Abzug für alleinstehende Rentner und Rentnerinnen
 § 43
 Der Rentnerabzug steht unverheirateten, geschiedenen, getrenntlebenden oder verwitweten Personen
-zu, die das Referenzalter nach Art. 21 Abs. 1 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 erreicht haben. 44)
+zu, die das Referenzalter nach Art. 21 Abs. 1 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 erreicht haben. *
 2
 Der Abzug steht auch alleinstehenden Personen zu, die das Referenzalter nach Art. 21 Abs. 1 AHVG
-noch nicht erreicht haben, deren Einkommen jedoch zu mindestens der Hälfte aus Renten der Sozialversicherung (Säule 1), der beruflichen Vorsorge (Säule 2) und der gebundenen Selbstvorsorge (Säule 3a) besteht. 45)
+noch nicht erreicht haben, deren Einkommen jedoch zu mindestens der Hälfte aus Renten der Sozialversicherung (Säule 1), der beruflichen Vorsorge (Säule 2) und der gebundenen Selbstvorsorge (Säule 3a) besteht. *
 1
 
 B.III.4. Abzug wegen Kinderbetreuung
-§ 44 46)
+§ 44 *
 B.IV. Zeitliche Grundlagen
 B.IV.1. Einreichung des Geschäftsabschlusses
 § 45
@@ -833,24 +738,6 @@ Zugehörigkeit Geschäftsvermögen in Privatvermögen, ausländische Betriebe od
 3
 Beim gänzlichen oder teilweisen Wegfall der Steuerpflicht in der Schweiz oder bei Aufgabe der selbständigen Erwerbstätigkeit sind alle davon betroffenen, bisher unversteuert gebliebenen stillen Reserven zusammen mit dem Reingewinn des betreffenden Geschäftsjahres zu versteuern.
 1
-
-42)
-43)
-44)
-45)
-46)
-
-§ 41 aufgehoben durch RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 42 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-Fassung vom 9. Januar 2024, in Kraft seit 1. Januar 2024 (KB 13.01.2024)
-Fassung vom 9. Januar 2024, in Kraft seit 1. Januar 2024 (KB 13.01.2024)
-§ 44 aufgehoben RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-
-12
-
-640.110
-
-Direkte Steuern
 
 B.IV.2. Bemessung des Einkommens bei selbständiger Erwerbstätigkeit
 § 46
@@ -866,6 +753,12 @@ die Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
 5
 Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
 1
+
+12
+
+640.110
+
+Direkte Steuern
 
 C. Die Vermögenssteuer
 C.I. Bewertung des Vermögens
@@ -896,18 +789,8 @@ Steuerkonferenz und der Eidgenössischen Steuerverwaltung herausgegebenen «Wegl
 d)
 für Forderungen und Guthaben gilt der Nominalwert.
 
-Sperrfristen auf Mitarbeiterbeteiligungen gemäss § 18b Abs. 1 des Gesetzes werden mit einem Einschlag auf dem Verkehrswert von 30 % berücksichtigt. 47)
+Sperrfristen auf Mitarbeiterbeteiligungen gemäss § 18b Abs. 1 des Gesetzes werden mit einem Einschlag auf dem Verkehrswert von 30 % berücksichtigt. *
 2
-
-47)
-
-Fassung vom 22. März 2022, in Kraft seit 1. Januar 2023 (KB 26.03.2022)
-
-13
-
-640.110
-
-Direkte Steuern
 
 § 49
 
@@ -916,17 +799,17 @@ b) Ertragswert von Wertpapieren und Forderungen
 Der Ertragswert von Wertpapieren und Forderungen wird durch Kapitalisierung des Bruttoertrags mit
 dem Kapitalisierungssatz gemäss Abs. 3 bestimmt.
 2
-Der Bruttoertrag entspricht grundsätzlich dem bis zum Bemessungsstichtag erzielten Jahresertrag. 48)
+Der Bruttoertrag entspricht grundsätzlich dem bis zum Bemessungsstichtag erzielten Jahresertrag. *
 3
 Als Kapitalisierungssatz gilt das Mittel aus dem Zinssatz für Sparhefte der Basler Kantonalbank und
-der Rendite für Bundesobligationen per Ende September der Steuerperiode. 49)
+der Rendite für Bundesobligationen per Ende September der Steuerperiode. *
 4
 Fällt der Bemessungsstichtag nicht auf das Ende eines Kalenderjahres, wird der Ertragswert anhand
-der für das Vorjahr anwendbaren Bewertungsfaktoren (Bruttoertrag, Kapitalisierungssatz) bestimmt. 50)
+der für das Vorjahr anwendbaren Bewertungsfaktoren (Bruttoertrag, Kapitalisierungssatz) bestimmt. *
 1
 
 C.I.3. Grundstücke
-§ 50 51)
+§ 50 *
 
 a) Vermietete und verpachtete Grundstücke
 
@@ -934,13 +817,20 @@ Vermietete und verpachtete Grundstücke des Privat- und des Geschäftsvermögens
 2
 Der Ertragswert wird durch Kapitalisierung des Bruttoertrags mit dem Kapitalisierungssatz gemäss
 Abs. 4 bestimmt.
-3
+1
+
+13
+
+640.110
+
+Direkte Steuern
+
 Der Bruttoertrag entspricht grundsätzlich dem bis zum Bemessungsstichtag erzielten Jahresertrag
 (unter Einschluss der dem Eigenbedarf dienenden Nutzungen), ohne Abzug der Unterhalts-, Betriebsund Verwaltungskosten sowie der Schuldzinsen und ohne Berücksichtigung der Nebenkosten (wie
 Heizung, Warmwasser, Lift, Hauswart usw.). Bei fehlender oder nur teilweiser Vermietung oder Verpachtung eines Grundstücks infolge Renovation oder anderer besonderer Umstände wird der Bewertung der durchschnittliche Jahresertrag der Vorjahre zugrundegelegt, bei Fehlen eines solchen der ordentlicherweise erzielbare Jahresertrag.
 4
 Der Regierungsrat legt den Kapitalisierungssatz periodisch fest und berücksichtigt dabei den Zinssatz
-der Basler Kantonalbank für neue Ersthypotheken auf Wohnbauten per 30. September vor dem Bemessungsstichtag, einen Zuschlag für die üblichen Bewirtschaftungskosten und die Ergebnisse regelmässiger statistischer Verkaufspreiserhebungen. 52)
+der Basler Kantonalbank für neue Ersthypotheken auf Wohnbauten per 30. September vor dem Bemessungsstichtag, einen Zuschlag für die üblichen Bewirtschaftungskosten und die Ergebnisse regelmässiger statistischer Verkaufspreiserhebungen. 5)
 5
 …
 6
@@ -948,7 +838,7 @@ Fällt der Bemessungsstichtag nicht auf das Ende eines Kalenderjahres, wird der 
 der für das Vorjahr anwendbaren Bewertungsfaktoren (Bruttoertrag, Kapitalisierungssatz) bestimmt.
 7
 Bei unterjährigem Grundeigentum wird der erzielte Ertrag auf zwölf Monate umgerechnet.
-1
+3
 
 § 51
 
@@ -957,32 +847,8 @@ b) Selbstgenutzte Grundstücke
 Selbstgenutzte Grundstücke des Privat- oder des Geschäftsvermögens werden zum Realwert bewertet. Der Realwert setzt sich zusammen aus dem Gebäudewert und dem Landwert.
 2
 Als Gebäudewert gilt der (indexierte) Gebäudeversicherungswert unter angemessener Berücksichtigung der zustandsabhängigen Altersentwertung gemäss Gebäudeversicherung. Die Altersentwertung
-beträgt maximal 50 Prozent des Gebäudeversicherungswerts. 53)
-1
-
-48)
-49)
-50)
-51)
-
-52)
-53)
-
-§ 49 Abs. 2 Satz 2 aufgehoben durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-§ 49 Abs. 3 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-§ 49 Abs. 4 beigefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-§ 50: Abs. 3 Satz 2 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); Abs. 4 in der Fassung des RRB vom 12. 10. 2004
-(wirksam seit 31. 12. 2004); Abs. 5 aufgehoben durch den vorgenannten RRB vom 12. 10. 2004; Abs.6 und 7 beigefügt durch den erstgenannten
-RRB vom 11. 11. 2003.
-§ 50 Abs. 4: Kapitalisierungssätze: Siehe Anhang Ziff. 1.
-§ 51 Abs. 2 in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31. 12. 2001).
-
-14
-
-640.110
-
-Direkte Steuern
-
+beträgt maximal 50 Prozent des Gebäudeversicherungswerts. *
+3
 Der Landwert entspricht dem relativen Landwert. Der relative Landwert leitet sich aus dem absoluten
 Landwert gemäss Bodenwertkatalog ab und berücksichtigt die altersabhängige Nutzungsintensität des
 Grundstücks durch einen prozentualen Einschlag. Der Bodenwertkatalog enthält die auf den Erhebungen des kantonalen Grundbuch- und Vermessungsamts basierenden absoluten Landwerte. Diese richten sich nach dem Durchschnitt der Immobilienpreise, welche bei vergleichbaren Verhältnissen in der
@@ -992,7 +858,7 @@ gewährt.
 Liegenschaften, die mehr als 100 Jahre alt sind, die unter Denkmalschutz stehen oder sich in der
 Schutz- oder Schonzone befinden oder die ausschliesslich oder teilweise einem Fabrikations- oder
 Gewerbebetrieb dienen, werden einer gesonderten Bewertung unterstellt.
-3
+1
 
 § 52
 
@@ -1010,16 +876,28 @@ Baurechtszinses ermittelt.
 Im Übrigen gelten die §§ 50, 51 und 53 sinngemäss.
 1
 
-§ 52a 54)
+§ 52a *
 1
 
-d) Land- und forstwirtschaftlich genutzte Grundstücke 55)
+5)
+6)
+
+d) Land- und forstwirtschaftlich genutzte Grundstücke 6)
 
 Land- und forstwirtschaftlich genutzte Grundstücke werden zum Ertragswert bewertet.
 
+§ 50 Abs. 4: Kapitalisierungssätze: Siehe Anhang Ziff. 1.
+Titel d eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); dadurch wurden die Titel d, e und f zu Titel e, f und g.
+
+14
+
+640.110
+
+Direkte Steuern
+
 § 53
 
-e) Ungenutzte Grundstücke 56)
+e) Ungenutzte Grundstücke *
 
 Bauland sowie nicht oder nur teilweise genutzte Grundstücke, die zwecks Neuüberbauung oder Weiterverkauf als Bauland gehalten werden, werden zum Verkehrswert bewertet.
 2
@@ -1031,7 +909,7 @@ Als Verkehrswert gilt der absolute Landwert gemäss § 51 Abs. 3.
 
 § 54
 
-f) Auswärtige Grundstücke 57)
+f) Auswärtige Grundstücke *
 
 Nicht im Kanton gelegene vermietete oder verpachtete Grundstücke werden gemäss § 50 bewertet.
 In anderen Kantonen gelegene selbstgenutzte Grundstücke werden unter Anwendung der Umrechnungskoeffizienten gemäss den von der Schweizerischen Steuerkonferenz periodisch herausgegebenen
@@ -1045,37 +923,15 @@ zu bewerten, die für im Kanton gelegene Grundstücke anzuwenden sind.
 
 § 55
 
-g) Zeitpunkt der Bewertung von Grundstücken 58)
+g) Zeitpunkt der Bewertung von Grundstücken *
 
 Vermietete und verpachtete Grundstücke des Privat- und des Geschäftsvermögens werden grundsätzlich für jede Steuerperiode neu bewertet.
-1
-
-54)
-55)
-56)
-57)
-58)
-
-§ 52a eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-Titel d eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); dadurch wurden die Titel d, e und f zu Titel e, f und g.
-§ 53, Titel e: Durch Einfügen von § 52a samt Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel d, e und f zu Titel
-e, f und g.
-§ 54, Titel f: Durch Einfügen von § 52a samt Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel d, e und f zu Titel
-e, f und g.
-§ 55, Titel g: Durch Einfügen von § 52a samt Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel d, e und f zu Titel
-e, f und g.
-
-15
-
-640.110
-
-Direkte Steuern
-
+2
 Selbstgenutzte Grundstücke des Privat- und des Geschäftsvermögens werden einer allgemeinen Neubewertung unterzogen, wenn sich aufgrund periodisch durchzuführender statistischer Erhebungen
 zeigt, dass die Vermögenssteuerwerte in einer erheblichen Zahl von Fällen im Durchschnitt in wesentlichem Ausmass von den tatsächlich erzielbaren Verkehrswerten abweichen.
 3
-Eine Neufestsetzung des Vermögenssteuerwertes für selbstgenutzte Grundstücke erfolgt beim Abbruch, bei einer Neuerstellung oder bei einer umfassenden Renovation einer Liegenschaft, bei der Umzonung eines Grundstücks oder bei einer Änderung der Nutzungsart. 59)
-2
+Eine Neufestsetzung des Vermögenssteuerwertes für selbstgenutzte Grundstücke erfolgt beim Abbruch, bei einer Neuerstellung oder bei einer umfassenden Renovation einer Liegenschaft, bei der Umzonung eines Grundstücks oder bei einer Änderung der Nutzungsart. *
+1
 
 C.II. Steuervorauszahlungen und Steuerschulden
 § 56
@@ -1097,6 +953,12 @@ deren Wert das gemeinhin Übliche deutlich übersteigt, wie bspw. Schiffe, Luftf
 Kunst- und andere Sammlungen und dergleichen.
 1
 
+15
+
+640.110
+
+Direkte Steuern
+
 2. Teil: Die Gewinn- und die Kapitalsteuer der juristischen Personen
 2.I. Steuerpflicht
 2.I.1. Wirtschaftliche Zugehörigkeit
@@ -1106,7 +968,7 @@ Betriebsstätte (§ 2) gelten sinngemäss auch für die juristischen Personen.
 1
 
 2.I.2. Steuerausscheidung
-§ 59 60)
+§ 59 *
 
 …
 
@@ -1116,24 +978,11 @@ Betriebsstätte (§ 2) gelten sinngemäss auch für die juristischen Personen.
 a) Trägerschaft
 
 Einrichtungen in der Rechtsform einer Stiftung oder Genossenschaft sowie Einrichtungen des öffentlichen Rechts sind, sofern ihre Mittel dem Zwecke der beruflichen Vorsorge dienen, von der Gewinnund Kapitalsteuer befreit, nicht jedoch von der Grundstückgewinn- und von der Grundstücksteuer.
-1
-
-59)
-60)
-
-§ 55 Abs. 3 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-
-16
-
-640.110
-
-Direkte Steuern
-
+2
 Von der Gewinn- und Kapitalsteuer befreit sind nur Vorsorgeeinrichtungen mit Sitz in der Schweiz,
 deren Leistungen den Vorsorgenehmern von Unternehmen mit Sitz oder Betriebsstätte in der Schweiz
 oder von ihnen nahestehenden Unternehmen dienen.
-2
+1
 
 § 61
 1
@@ -1150,7 +999,7 @@ c)
 die Anlage oder Verwaltung des Vermögens von oder die Leistung von Beiträgen an Ein richtungen der beruflichen Vorsorge.
 
 Weitere Zwecke sind ausgeschlossen.
-Massgebend sind die Vorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge vom 25. Juni 1982 und der dazugehörigen Bundesverordnungen. 61)
+Massgebend sind die Vorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge vom 25. Juni 1982 und der dazugehörigen Bundesverordnungen. *
 2
 3
 
@@ -1165,19 +1014,24 @@ Die Vorsorgeeinrichtung hat ihre Tätigkeit sofort nach ihrer Errichtung aufzune
 Schliesst eine Vorsorgeeinrichtung Versicherungsverträge ab oder tritt sie in solche ein, muss sie sowohl Versicherungsnehmerin als auch Begünstigte sein.
 1
 
-§ 63 62)
+§ 63 *
 
 d) Kollektivität der Vorsorge
 
-§ 64 63)
+§ 64 *
 
 e) Planmässigkeit und Angemessenheit der Vorsorge
 
-§ 65 64)
+§ 65 *
 
 f) Begünstigtenordnung
+16
 
-§ 66 65)
+640.110
+
+Direkte Steuern
+
+§ 66 *
 
 g) Selbständigerwerbende
 
@@ -1195,37 +1049,16 @@ b)
 Vermögen;
 c)
 übersetzte Entschädigungen für Arbeitsleistungen, Reise-, Verpflegungs- und Repräsentationsspesen und dergleichen;
-
-61)
-62)
-63)
-64)
-65)
-
-§ 61 Abs. 3 beigefügt durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 63 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 64 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 65 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 66 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-
-17
-
-640.110
-
-Direkte Steuern
-
 d)
-
-e)
-f)
-g)
-
 Zahlungen für private Auslagen der anteilsberechtigten Personen oder ihnen Nahestehenden, wie bspw. private Auto- und Liegenschaftskosten, Wohnungsmiete, Versicherungen
 usw.;
+e)
 die Finanzierung einer dem übrigen Personal nicht gewährten beruflichen Vorsorge und
 übersetzte Vorsorgeleistungen;
+f)
 unentgeltlich oder gegen zu geringes Entgelt gewährte Vorteile, welche unbeteiligten
 Dritten nicht zu gleichen Bedingungen gewährt worden wären;
+g)
 der Verzicht auf die übliche Gegenleistung bei Gewährung von Darlehen oder anderen
 Leistungen.
 
@@ -1233,8 +1066,8 @@ Offene Gewinnausschüttungen sind gemäss § 69 Abs. 1 lit. b Ziff. 5 StG zum st
 hinzu zu zählen, wenn sie in Missachtung handelsrechtlicher Grundsätze der Erfolgsrechnung als Aufwand belastet worden sind.
 2
 
-2.II.1bis Ermässigte Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten 66)
-§ 67a 67)
+2.II.1bis Ermässigte Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten *
+§ 67a *
 Für die Anwendung von § 69b des Steuergesetzes gilt die Verordnung über die ermässigte Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten (Patentbox-Verordnung) vom 13. November 2019.
 1
 
@@ -1245,7 +1078,14 @@ für die juristischen Personen.
 1
 
 2.II.3. Unternehmensumstrukturierungen
-§ 69 68)
+§ 69 *
+
+17
+
+640.110
+
+Direkte Steuern
+
 2.II.4. Mitgliederbeiträge
 § 70
 Als Mitgliederbeiträge an Vereine gelten Beiträge der Aktiv- und Passivmitglieder, die statutarisch
@@ -1254,200 +1094,120 @@ festgelegt sind.
 
 2.III. Holdinggesellschaften
 2.III.1. Tätigkeit
-§ 71 69)
+§ 71 *
 
 …
 
 2.III.2. Mindestquoten
-§ 72 70)
-66)
-67)
-68)
-69)
-70)
+§ 72 *
 
 …
 
-Eingefügt am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Eingefügt am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-§ 69 aufgehoben durch RRB vom 12. 10. 2004 (wirksam seit 1. 7. 2004, publiziert am 16. 10. 2004).
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-
-18
-
-640.110
-
-Direkte Steuern
-
 2.III.3. Besteuerung
-§ 73 71)
+§ 73 *
 
 …
 
 2.IV. Domizilgesellschaften
 2.IV.1. Verwaltungsgesellschaften
-§ 74 72)
+§ 74 *
 
 …
 
 2.IV.2. Gemischte Gesellschaften
-§ 75 73)
+§ 75 *
 
 …
 
 2.IV.3. Besteuerung
-§ 76 74)
+§ 76 *
 
 …
 
 2.IV.4. Steuersatz
-§ 77 75)
+§ 77 *
 
 …
 
+18
+
+Direkte Steuern
+
+640.110
+
 3. Teil: Die Quellensteuer
-3.I. Allgemeine Bestimmungen 76)
+3.I. Allgemeine Bestimmungen *
 3.I.1. Steuertarife für Arbeitnehmer und Arbeitnehmerinnen
 § 78
 Folgende Tarifcodes werden bei den nachstehend aufgeführten Personen für den Quellensteuerabzug
-angewendet: 77)
-a) 78)
+angewendet: *
+a) *
 Tarifcode A: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden
 und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
-b) 79)
+b) *
 Tarifcode B: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei
 welchen nur der Ehemann oder die Ehefrau erwerbstätig ist;
-c) 80)
+c) *
 Tarifcode C: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei
 welchen beide Eheleute erwerbstätig sind;
-d) 81)
+d) *
 Tarifcode D: bei Personen, die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes über
 die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 erhalten;
-82)
-1.
+1. *
 …
-1
-
-71)
-72)
-73)
-74)
-75)
-76)
-77)
-78)
-79)
-80)
-81)
-82)
-
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-19
-
-Direkte Steuern
-
-2. 83)
-e)
-
-84)
-
-f) 85)
-g) 86)
-
-h) 87)
-
-i) 88)
-j) 89)
-k) 90)
-l) 91)
-
-640.110
-
+2. *
 …
+e) *
 Tarifcode E: bei Personen, die im vereinfachten Abrechnungsverfahren nach § 38a des
 Gesetzes besteuert werden;
+f) *
 Tarifcode G: bei Ersatzeinkünften nach § 79, die nicht über die Arbeitgeberinnen und
 Arbeigeber an die quellensteuerpflichtigen Personen ausbezahlt werden;
+g) *
 Tarifcode H: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden
 und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im
 gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+h) *
 Tarifcode L: bei Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11.August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik
 Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
 Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
+i) *
 Tarifcode M: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
 Voraussetzungen für den Tarifcode B erfüllen;
+j) *
 Tarifcode N: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
 Voraussetzungen für den Tarifcode C erfüllen;
+k) *
 Tarifcode P: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
 Voraussetzungen für den Tarifcode H erfüllen;
+l) *
 Tarifcode Q: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
 Voraussetzungen für den Tarifcode G erfüllen.
+1
 
 Für im Kanton kirchensteuerpflichtige Personen werden die Quellensteuertarife A, B, C und H mit
 Kirchensteuer und für nicht kirchensteuerpflichtige Personen ohne Kirchensteuer festgelegt. Die Kirchensteuerpflicht wird in den Tarifbezeichnungen wie folgt abgebildet: Y mit Kirchensteuerpflicht, N
-ohne Kirchensteuerpflicht. 92)
+ohne Kirchensteuerpflicht. *
 2
 Die Steuerverwaltung berechnet innerhalb der Tarifcodes die einzelnen Tarife entsprechend den für
-die Einkommenssteuer anwendbaren Abzügen und Tarifen. Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet. Die Tarife enthalten nebst dem Quellensteueranteil für die kantonalen Steuern auch den Quellensteueranteil für die direkte Bundessteuer. Die Quellensteuertarife werden jedes Jahr in der Ausgabe «Wegleitung und Tarife zur Quellenbesteuerung» publiziert. 93)
-3
-… 94)
-4
-… 95)
-5
-… 96)
+die Einkommenssteuer anwendbaren Abzügen und Tarifen. Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet. Die Tarife enthalten nebst dem Quellensteueranteil für die kantonalen Steuern auch den Quellensteueranteil für die direkte Bundessteuer. Die Quellensteuertarife werden jedes Jahr in der Ausgabe «Wegleitung und Tarife zur Quellenbesteuerung» publiziert. *
 1bis
 
-83)
-84)
-85)
-86)
-87)
-88)
-89)
-90)
-91)
-92)
-93)
-94)
-95)
-96)
-
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 24. September 2019, in Kraft seit 1. Januar 2020 (KB 28.09.2019)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-20
+19
 
 640.110
 
 Direkte Steuern
 
-3.I.2. Fälligkeit und Berechnung 97)
-§ 78a 98)
+…*
+…*
+5
+…*
+3
+4
+
+3.I.2. Fälligkeit und Berechnung *
+§ 78a *
 Der Quellensteuerabzug ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Die Schuldnerin bzw. der Schuldner der steuerbaren Leistung
 muss die Quellensteuer ungeachtet allfälliger Einwände (§ 191 des Gesetzes) oder Lohnpfändungen
 abziehen.
@@ -1455,66 +1215,34 @@ abziehen.
 Für die Berechnung der Quellensteuer gilt § 40 Abs. 3 des Gesetzes sinngemäss.
 1
 
-3.I.2bis. Ersatzeinkünfte 99)
+3.I.2bis. Ersatzeinkünfte *
 § 79
-Der Quellensteuer unterworfen sind alle Ersatzeinkünfte aus Arbeitsverhältnissen sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen. 100)
+Der Quellensteuer unterworfen sind alle Ersatzeinkünfte aus Arbeitsverhältnissen sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen. *
 2
-… 101)
+…*
 3
-… 102)
+…*
 1
 
-3.I.3. … 103)
-§ 80 104)
+3.I.3. … *
+§ 80 *
 
 …
 
-3.I.4. … 105)
-§ 81 106)
+3.I.4. … *
+§ 81 *
 
 …
 
-3.I.5. … 107)
-§ 82 108)
-
-97)
-98)
-99)
-100)
-101)
-102)
-103)
-104)
-105)
-106)
-107)
-108)
+3.I.5. … *
+§ 82 *
 
 …
 
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-21
-
-Direkte Steuern
-
-640.110
-
-3.I.6. … 109)
-3.Ibis. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt in der Schweiz 110)
-3.Ibis.1. Obligatorische nachträgliche ordentliche Veranlagung 111)
-§ 82a 112)
+3.I.6. … *
+3.Ibis. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt in der Schweiz *
+3.Ibis.1. Obligatorische nachträgliche ordentliche Veranlagung *
+§ 82a *
 Eine Person wird nach § 94 Abs. 1 lit. a des Gesetzes nachträglich ordentlich veranlagt, wenn ihr
 Bruttoeinkommen aus unselbstständiger Erwerbstätigkeit in einem Steuerjahr mindestens
 120‘000 Franken beträgt.
@@ -1524,24 +1252,31 @@ Als Bruttoeinkommen aus unselbstständiger Erwerbstätigkeit gelten die Einkünf
 3
 Zweiverdienerehepaare werden nachträglich ordentlich veranlagt, wenn das Bruttoeinkommen von
 Ehemann oder Ehefrau in einem Steuerjahr mindestens 120‘000 Franken beträgt.
-4
+1
+
+20
+
+Direkte Steuern
+
+640.110
+
 Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten,
 und zwar unabhängig davon, ob das Bruttoeinkommen vorübergehend oder dauernd unter den Mindestbetrag von 120‘000 Franken fällt, Eheleute sich scheiden lassen oder sich tatsächlich oder rechtlich trennen.
 5
 Bei unterjähriger Steuerpflicht richtet sich die Berechnung des Mindestbetrags nach § 40 Abs. 3 des
 Gesetzes.
-1
+4
 
-3.Ibis.2. Nachträgliche ordentliche Veranlagung auf Antrag 113)
-§ 82b 114)
+3.Ibis.2. Nachträgliche ordentliche Veranlagung auf Antrag *
+§ 82b *
 Die quellensteuerpflichtige Person kann bei der Steuerverwaltung bis zum 31. März des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag um Durchführung einer nachträglichen ordentlichen
 Veranlagung einreichen. Ein gestellter Antrag kann nicht mehr zurückgezogen werden.
 2
 Geschiedene sowie tatsächlich oder rechtlich getrennte Eheleute, die nach § 94a des Gesetzes auf Antrag nachträglich ordentlich veranlagt wurden, werden bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
 1
 
-3.Ibis.3. Härtefälle 115)
-§ 82c 116)
+3.Ibis.3. Härtefälle *
+§ 82c *
 Auf Gesuch von quellensteuerpflichtigen Personen, die Unterhaltsbeiträge nach § 32 Abs. 1 lit. c des
 Gesetzes leisten und bei denen der Tarifcode A, B, C oder H angewendet wird, kann die Steuerverwaltung zur Milderung von Härtefällen bei der Berechnung der Quellensteuer Kinderabzüge bis höchstens
 zur Höhe der Unterhaltsbeiträge berücksichtigen.
@@ -1551,61 +1286,43 @@ Person durchgeführt. Wird die nachträgliche ordentliche Veranlagung beantragt,
 Ende der Quellensteuerpflicht durchgeführt.
 1
 
-109)
-110)
-111)
-112)
-113)
-114)
-115)
-116)
-
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-22
-
-Direkte Steuern
-
-640.110
-
-3.Ibis.4. Wechsel zwischen Quellenbesteuerung und ordentlicher Veranlagung 117)
+3.Ibis.4. Wechsel zwischen Quellenbesteuerung und ordentlicher Veranlagung *
 § 83
-Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im ordentlichen Verfahren veranlagt, wenn sie: 118)
-a) 119)
+Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im ordentlichen Verfahren veranlagt, wenn sie: *
+a) *
 die Niederlassungsbewilligung erhält;
-120)
-b)
+b) *
 eine Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung heiratet.
 1
 
 Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der
-Heirat nicht mehr geschuldet. Die an der Quelle abgezogene Steuer wird zinslos angerechnet. 121)
+Heirat nicht mehr geschuldet. Die an der Quelle abgezogene Steuer wird zinslos angerechnet. *
 3
-… 122)
+…*
 4
-… 123)
+…*
 2
 
-§ 83a 124)
+§ 83a *
 Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und
 dann der Quellensteuer, so wird die steuerpflichtige Person für das gesamte Jahr und bis zum Ende der
 Quellensteuerpflicht nachträglich ordentlich veranlagt.
 2
 Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehemann oder einer Ehefrau mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des Folgemonats wieder die Besteuerung an der Quelle aus.
-3
-Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an der Quelle abgezogene Steuern sind anzurechnen.
 1
 
+21
+
+Direkte Steuern
+
+640.110
+
+Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an der Quelle abgezogene Steuern sind anzurechnen.
+3
+
 3.II. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
-3.II.1. Nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit 125)
-§ 83b 126)
+3.II.1. Nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit *
+§ 83b *
 Eine Person, die nach § 5 Abs. 1 des Gesetzes steuerpflichtig ist und in der Regel mindestens 90 Prozent ihrer weltweiten Bruttoeinkünfte, einschliesslich der Bruttoeinkünfte des Ehemanns oder der Ehefrau, in der Schweiz versteuert (Quasi-Ansässigkeit), kann bei der Steuerverwaltung bis zum 31. März
 des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag um Durchführung einer nachträgli chen ordentlichen Veranlagung einreichen. Ein gestellter Antrag kann nicht mehr zurückgezogen werden.
 2
@@ -1615,66 +1332,43 @@ und 21 - 24 des Gesetzes zuerst die weltweiten Bruttoeinkünfte und danach den A
 Schweiz steuerbaren Bruttoeinkünfte.
 1
 
-117)
-118)
-119)
-120)
-121)
-122)
-123)
-124)
-125)
-126)
-
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-23
-
-Direkte Steuern
-
-640.110
-
-3.II.1bis. Nachträgliche ordentliche Veranlagung von Amtes wegen 127)
-§ 83c 128)
+3.II.1bis. Nachträgliche ordentliche Veranlagung von Amtes wegen *
+§ 83c *
 Die Steuerverwaltung kann von Amtes wegen eine nachträgliche ordentliche Veranlagung durchführen, wenn sich aus der Aktenlage der begründete Verdacht ergibt, dass stossende Verhältnisse zugunsten oder zuungunsten der steuerpflichtigen Person vorliegen.
 2
 Für die Einleitung einer nachträglichen ordentlichen Veranlagung von Amtes wegen gilt § 148 des
 Gesetzes über die Veranlagungsverjährung.
 1
 
-3.II.2. Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen und Referenten 129)
+3.II.2. Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen und Referenten *
 § 84
 Als Tageseinkünfte von im Ausland wohnhaften Künstlerinnen und Künstlern, Sportlerinnen und
-Sportlern sowie Referentinnen und Referenten gelten die Einkünfte nach § 97 Abs. 3 des Gesetzes, dividiert durch die Zahl der Auftritts- und Probetage. Zu den Tageseinkünften zählen insbesondere: 130)
-a) 131)
+Sportlern sowie Referentinnen und Referenten gelten die Einkünfte nach § 97 Abs. 3 des Gesetzes, dividiert durch die Zahl der Auftritts- und Probetage. Zu den Tageseinkünften zählen insbesondere: *
+a) *
 die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte sowie Naturalleistungen;
-132)
-b)
+b) *
 alle von der Veranstalterin bzw. vom Veranstalter übernommenen Spesen, Kosten und
 Quellensteuern.
 1
 
 Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu ermitteln, so wird
-für dessen Bestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet. 133)
+für dessen Bestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet. *
 3
 Zu den Tageseinkünften gehören auch Vergütungen, die nicht der quellensteuerpflichtigen Person
-selber, sondern einer Drittperson zufliessen. 134)
+selber, sondern einer Drittperson zufliessen. *
 4
-… 135)
+…*
 2
 
+22
+
+Direkte Steuern
+
+640.110
+
 4. Teil: Die Grundstückgewinnsteuer
-4.I. Kollektive Kapitalanlagen 136)
-§ 85 137)
+4.I. Kollektive Kapitalanlagen *
+§ 85 *
 Bei kollektiven Kapitalanlagen ist die Fondsleitung des Anlagefonds oder die Anlagegesellschaft
 steuerpflichtig.
 1
@@ -1683,42 +1377,11 @@ steuerpflichtig.
 § 86
 Der Veräusserung eines Grundstückes gleichgestellt im Sinne von § 104 Abs. 2 lit. a StG ist insbesondere die Veräusserung von Beteiligungsrechten an einer Immobiliengesellschaft, wenn auf einmal,
 nach und nach oder im Zusammenwirken mit andern Anteilsinhabern oder Anteilsinhaberinnen gesamthaft Beteiligungsrechte am Grund- oder Stammkapital von mehr als 50 Prozent übertragen wer den.
-1
-
-127)
-128)
-129)
-130)
-131)
-132)
-133)
-134)
-135)
-136)
-137)
-
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Titel I. in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-§ 85 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-
-24
-
-Direkte Steuern
-
-640.110
-
+2
 Als Immobiliengesellschaft gilt eine Kapitalgesellschaft, die sich hauptsächlich mit der Überbauung,
 dem Erwerb, der Verwaltung und Nutzung oder der Veräusserung von Grundstücken befasst und deren zu Buchwerten bewerteten Aktiven zur Hauptsache aus unbeweglichem Vermögen bestehen oder
 deren Erträge zur Hauptsache aus solchem entstammen.
-2
+1
 
 4.III. Steueraufschub
 4.III.1. Ersatzbeschaffung von Wohneigentum
@@ -1731,15 +1394,15 @@ zwei Jahren seit der Veräusserung des dauernd selbstgenutzten Grundstücks. Die
 werden, wenn die Verzögerung durch Umstände bedingt ist, die nicht im Einflussbereich der steuerpflichtigen Person liegen. Zulässig ist auch ein Erwerb des Ersatzgrundstücks innerhalb von zwei
 Jahren vor der Veräusserung des dauernd selbstgenutzten Grundstücks. Wird die Selbstnutzung des
 Ersatzgrundstücks innert sechs Jahren seit Erwerb aufgegeben, so wird die Grundstückgewinnsteuer
-nachträglich im Verfahren nach § 177 StG erhoben. 138)
+nachträglich im Verfahren nach § 177 StG erhoben. *
 3
-… 139)
+…*
 4
 Als Ersatzbeschaffung gilt auch die Ersatzbeschaffung der selbstgenutzten Wohnung im eigenen
 Mehrfamilienhaus. Der Steueraufschub ist anteilmässig zu bewilligen.
 5
 Die Ersatzbeschaffung ist durch den Veräusserer oder die Veräusserin selbst vorzunehmen. Gleichgestellt ist der Erwerb von Gesamteigentum oder Miteigentum am Ersatzgrundstück durch den mit der
-veräussernden Person in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten. 140)
+veräussernden Person in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten. *
 1
 
 4.III.2. Ersatzbeschaffung von Grundstücken des Geschäftsbetriebs
@@ -1747,6 +1410,12 @@ veräussernden Person in rechtlich und tatsächlich ungetrennter Ehe lebenden Eh
 Als angemessene Frist für den Erwerb eines Ersatzgrundstücks mit gleicher Funktion gilt ein Zeitraum von zwei Jahren seit der Veräusserung des betriebsnotwendigen Grundstücks. § 87 Abs. 2 bis 4
 gelten sinngemäss.
 1
+
+23
+
+Direkte Steuern
+
+640.110
 
 4.III.3. Gemischte Schenkung
 § 89
@@ -1759,20 +1428,6 @@ Wie bei der reinen Schenkung ist auch bei der gemischten Schenkung als Einstands
 des Rechtsvorgängers oder der Rechtsvorgängerin zu übernehmen.
 1
 2
-
-138)
-139)
-140)
-
-Fassung vom 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-§ 87 Abs. 3 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 87 Abs. 5 beigefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-
-25
-
-Direkte Steuern
-
-640.110
 
 4.IV. Steuerbarer Gewinn
 4.IV.1. Einstandswert
@@ -1809,6 +1464,12 @@ der Einstandswert nach dem Wertverhältnis im Zeitpunkt des Erwerbes auf die ein
 Aufwendungen sind anrechenbar, soweit sie den veräusserten Teil betreffen; unausscheidbare Aufwendungen sind anteilmässig zu verlegen.
 1
 
+24
+
+Direkte Steuern
+
+640.110
+
 4.IV.5. Berechnung der Besitzesdauer
 § 94
 Die Besitzesdauer entspricht dem Zeitraum, während welchem die steuerpflichtige Person das
@@ -1822,20 +1483,14 @@ Berechnung der Besitzesdauer bedeutungslos.
 Die Überführung von Geschäftsvermögen in Privatvermögen unterbricht die Besitzesdauer nicht.
 1
 
-26
-
-Direkte Steuern
-
-640.110
-
 4.V. Verlustverrechnung
 § 95
 Grundstückverluste werden, wenn im selben Kalenderjahr mehrere Grundstückgewinne erzielt worden sind, zunächst mit den in diesem Jahr zuerst entstandenen Gewinnen verrechnet.
 1
 
-4a. Teil: Die Grundstücksteuer 141)
-4a.I. Bestimmung des Ertragswerts für Wohngenossenschaften 142)
-§ 95a 143)
+4a. Teil: Die Grundstücksteuer *
+4a.I. Bestimmung des Ertragswerts für Wohngenossenschaften *
+§ 95a *
 Für Wohngenossenschaften, deren Mieterinnen und Mieter mehrheitlich Genossenschaftsmitglieder
 sind und deren Genossenschaftskapital zur Hauptsache von ihnen eingebracht und maximal bis zu einem um 1 Prozentpunkt unter dem Zinssatz der Basler Kantonalbank für variable erste Hypotheken
 liegenden Satz verzinst wird, reduziert sich der Bruttoertrag gemäss § 50 Abs. 3 um einen bis höchstens 0,75% des Gebäudeversicherungswerts zulässigen Betrag, sofern dieser Betrag zur Äufnung eines
@@ -1858,6 +1513,12 @@ Das Amtsgeheimnis gilt, unter Vorbehalt von § 97, auch gegenüber Verwaltungs- 
 Mitglieder oder Angestellte der Steuerbehörden, die in einem Zivil-, Straf- oder Verwaltungsverfahren als Zeuge vorgeladen sind, dürfen ohne Ermächtigung des Finanzdepartementes kein Zeugnis geben.
 1
 
+25
+
+Direkte Steuern
+
+640.110
+
 5.I.2. Amtshilfe
 § 97
 Die Steuerbehörden erteilen Auskunft, gewähren Akteneinsicht oder leisten sonstige Amtshilfe an
@@ -1869,20 +1530,6 @@ ausdrückliche gesetzliche Verpflichtung zur Auskunfterteilung;
 c)
 Bestehen eines vorrangigen öffentlichen Interesses an der Auskunfterteilung.
 1
-
-141)
-142)
-143)
-
-Titel 4a eingefügt durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-Titel 4a.I. eingefügt durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-§ 95a eingefügt durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-
-27
-
-640.110
-
-Direkte Steuern
 
 Gesuche um Auskunfterteilung oder Amtshilfe sind schriftlich an die Steuerverwaltung zu richten
 und haben Angaben über Zweck und Umfang der Auskunft und ihre rechtliche Grundlage zu enthalten.
@@ -1913,6 +1560,12 @@ Die Publikation enthält den Namen der steuerpflichtigen Person, die Bezeichnung
 Dispositiv der Entscheidung oder den Hinweis, dass die Steuerfaktoren bei der Steuerbehörde eingesehen werden können.
 1
 
+26
+
+640.110
+
+Direkte Steuern
+
 5.III. Veranlagungsverfahren
 5.III.1. Zustellung der Steuererklärungsformulare
 § 101
@@ -1931,17 +1584,11 @@ Steuerpflichtigen natürlichen Personen wird erstmals bis Ende Februar des Kalen
 sie das 19. Altersjahr zurücklegen, ein Steuererklärungsformular für die vergangene Steuerperiode zugestellt. § 10 Abs. 3 StG bleibt vorbehalten.
 1
 
-28
-
-640.110
-
-Direkte Steuern
-
 § 103
 
 c) Heirat, Scheidung, Trennung, Tod eines Ehegatten
 
-Zur Vornahme einer ersten gemeinsamen Veranlagung für die Steuerperiode, in der die Heirat erfolgte, wird den Ehegatten im folgenden Kalenderjahr ein gemeinsames Steuererklärungsformular zugestellt. 144)
+Zur Vornahme einer ersten gemeinsamen Veranlagung für die Steuerperiode, in der die Heirat erfolgte, wird den Ehegatten im folgenden Kalenderjahr ein gemeinsames Steuererklärungsformular zugestellt. *
 2
 Zur Vornahme der getrennten Veranlagungen für die Steuerperiode, in der eine Scheidung oder eine
 Trennung erfolgte, werden den Ehegatten im folgenden Kalenderjahr getrennte Steuererklärungen zugestellt.
@@ -1973,13 +1620,19 @@ diese Person die Übernahme der Steuerzahlung erklärt.
 § 106
 Natürliche Personen haben die Steuererklärung grundsätzlich bis 31. März, juristische Personen bis
 30. Juni des der Steuerperiode folgenden Kalenderjahrs abzugeben. Die Frist für die Abgabe der Steuererklärung kann verlängert werden. Eine Verlängerung der Frist über das Abgabejahr hinaus wird nur
-bei Vorliegen triftiger Gründe und bei Leistung einer angemessenen Akontozahlung bewilligt. 145)
+bei Vorliegen triftiger Gründe und bei Leistung einer angemessenen Akontozahlung bewilligt. *
 2
 Die Steuererklärung ist auch dann abzugeben, wenn das Einkommen und das Vermögen die steuerfreie Grenze nicht übersteigen.
 1
 
+27
+
+640.110
+
+Direkte Steuern
+
 5.III.2.b) Gebühren bei nicht rechtzeitiger Abgabe der Steuererklärung
-§ 107 146)
+§ 107 *
 
 I. Mahn- und Einschätzungsgebühren
 
@@ -1993,28 +1646,13 @@ bis 500 Franken zu bezahlen.
 1
 2
 
-144)
-145)
-146)
-
-§ 103 Abs. 1 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
-§ 106 Abs. 1 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
-§ 107 Abs. 1 in der Fassung des RRB vom 12. 10. 2004 (wirksam seit 1. 1. 2005); Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam
-seit 1. 1. 2006).
-
-29
-
-640.110
-
-Direkte Steuern
-
 § 108
 
 II. Gebühren für Fristerstreckungen
 
-Für Gesuche um Erstreckung der Frist für die Abgabe der Steuererklärung wird eine Fristerstreckungsgebühr von 40 Franken erhoben. 147)
+Für Gesuche um Erstreckung der Frist für die Abgabe der Steuererklärung wird eine Fristerstreckungsgebühr von 40 Franken erhoben. *
 2
-Das erstmalige und jedes weitere Gesuch um Erstreckung der Frist für die Abgabe der Steuererklärung ist gebührenfrei: 148)
+Das erstmalige und jedes weitere Gesuch um Erstreckung der Frist für die Abgabe der Steuererklärung ist gebührenfrei: *
 a)
 bei den auf den allgemeinen Fälligkeitstermin fällig werdenden periodischen Steuern soweit die Fristerstreckung nicht länger als bis zum 30. September des Fälligkeitsjahres beantragt wird;
 b)
@@ -2037,47 +1675,34 @@ Steuerschulden zu bezahlen, bevor sie beim Handelsregisteramt Löschung beantrag
 1
 2
 
-… 149)
-Für die Ausstellung von Steuerausweisen wird eine Gebühr von 40 Franken erhoben. 150)
+…*
+Für die Ausstellung von Steuerausweisen wird eine Gebühr von 40 Franken erhoben. *
 
 5.III.3. Veranlagungsperiode
 § 111
 Die Veranlagung ist von der Steuerverwaltung grundsätzlich innert eines Jahres seit Abgabe der voll ständig ausgefüllten Steuererklärung vorzunehmen.
 1
 
-5.IV. Quellensteuerverfahren
-5.IV.1. Abrechnung, Ablieferung und Rückerstattung 151)
-§ 112
-Der Schuldner oder die Schuldnerin der steuerbaren Leistung hat mit der Steuerverwaltung nach deren Weisungen über die abzuliefernde Quellensteuer abzurechnen.
-1
-
-147)
-148)
-149)
-150)
-151)
-
-§ 108 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-Fassung vom 30. November 2021, in Kraft seit 1. Januar 2022 (KB 04.12.2021)
-Aufgehoben am 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-§ 110 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-30
+28
 
 Direkte Steuern
 
 640.110
 
+5.IV. Quellensteuerverfahren
+5.IV.1. Abrechnung, Ablieferung und Rückerstattung *
+§ 112
+Der Schuldner oder die Schuldnerin der steuerbaren Leistung hat mit der Steuerverwaltung nach deren Weisungen über die abzuliefernde Quellensteuer abzurechnen.
+2
 Die Abrechnung der Quellensteuer und ihre Ablieferung haben grundsätzlich innert 30 Tagen seit
 Fälligkeit zu erfolgen. Bei regelmässig wiederkehrenden Leistungen können Schuldnerinnen oder
 Schuldner vierteljährlich abrechnen. Bei Abrechnung mittels elektronischem Lohnmeldeverfahren hat
-die Abrechnung monatlich zu erfolgen. 152)
+die Abrechnung monatlich zu erfolgen. *
 3
 Bei angemessener Vorauszahlung kann die Abrechnungsperiode bis zu einem Jahr erstreckt werden.
-2
+1
 
-§ 112a 153)
+§ 112a *
 Hat die Schuldnerin bzw. der Schuldner der steuerbaren Leistung einen zu hohen Quellensteuerabzug
 vorgenommen und hierüber bereits mit der zuständigen Steuerbehörde abgerechnet, so kann diese den
 Differenzbetrag direkt der steuerpflichtigen Person zurückerstatten.
@@ -2101,136 +1726,86 @@ d)
 5.IV.3. Bezugsprovision
 § 114
 Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält für ihre bzw. seine Mitwirkung
-eine Bezugsprovision in Höhe von 2 Prozent des gesamten Quellensteuerbetrages. 154)
+eine Bezugsprovision in Höhe von 2 Prozent des gesamten Quellensteuerbetrages. *
 2
 Die Steuerverwaltung kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin bzw.
-der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. 155)
+der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. *
 1
 
-5.IV.4. Meldepflicht 156)
-§ 114a 157)
+5.IV.4. Meldepflicht *
+§ 114a *
 Die Arbeitgeberinnen und Arbeitgeber müssen die Beschäftigung von Personen, die nach § 90 oder
 § 95 des Gesetzes quellensteuerpflichtig sind, der Steuerverwaltung innert acht Tagen ab Stellenantritt
-auf dem dafür vorgesehenen Formular melden. 158)
+auf dem dafür vorgesehenen Formular melden. *
 2
 Übermittelt die Arbeitgeberin bzw. der Arbeitgeber die Quellensteuerabrechnung elektronisch, so
-kann sie bzw. er Neuanstellungen mittels monatlicher Abrechnung melden. 159)
-3
-Die Arbeitnehmerinnen und Arbeitnehmer müssen der Arbeitgeberin bzw. dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Die
-Arbeitgeberin bzw. der Arbeitgeber meldet die Änderungen innerhalb der Fristen nach den Abs. 1
-und 2 der Steuerverwaltung. 160)
+kann sie bzw. er Neuanstellungen mittels monatlicher Abrechnung melden. *
 1
 
-152)
-153)
-154)
-155)
-156)
-157)
-158)
-159)
-160)
-
-§ 112 Abs. 2 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-4. Titel eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); dadurch wurden die Titel 4.–8. zu Titel 5.–9.
-§ 114a (eingefügt durch RRB vom 11. 11. 2013) in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-31
+29
 
 640.110
 
 Direkte Steuern
 
-5.IV.5. Sicherstellung 161)
-§ 115 162)
+Die Arbeitnehmerinnen und Arbeitnehmer müssen der Arbeitgeberin bzw. dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Die
+Arbeitgeberin bzw. der Arbeitgeber meldet die Änderungen innerhalb der Fristen nach den Abs. 1
+und 2 der Steuerverwaltung. *
+3
+
+5.IV.5. Sicherstellung *
+§ 115 *
 Das Justiz- und Sicherheitsdepartement kann auf Antrag der Steuerverwaltung bei der Erteilung von
 Bewilligungen für Darbietungen von Künstlern, Künstlerinnen, Sportlern, Sportlerinnen, Referenten
 und Referentinnen vom Veranstalter oder von der Veranstalterin Sicherstellung der Quellensteuer verlangen.
 1
 
-5.IV.6. Erhebung der Quellensteuer im Verhältnis zu den Gemeinden Bettingen und Riehen 163)
-§ 116 164)
+5.IV.6. Erhebung der Quellensteuer im Verhältnis zu den Gemeinden Bettingen und Riehen *
+§ 116 *
 Gemäss § 228 Abs. 3 StG wird die Quellensteuer allein vom Kanton erhoben. Der Schuldner oder die
 Schuldnerin der steuerbaren Leistung hat alle Steuerabzüge an den Kanton nach dessen Tarifen und
 Weisungen vorzunehmen, auch wenn er bzw. sie oder die steuerpflichtige Person das Steuerdomizil in
 einer der Gemeinden Bettingen oder Riehen hat.
 2
-… 165)
+…*
 3
 Die den Gemeinden Bettingen und Riehen nach Massgabe von § 228 Abs. 3 StG sowie von vorge nanntem Abs. 2 zustehenden Anteile an der Quellensteuer werden ihnen von der Steuerverwaltung periodisch überwiesen. Die Überweisungen erfolgen zinslos.
 1
 
-5.IV.7. Erhebung der Quellensteuer im interkantonalen Verhältnis 166)
-§ 117 167)
+5.IV.7. Erhebung der Quellensteuer im interkantonalen Verhältnis *
+§ 117 *
 
 …
 
-§ 118 168)
+§ 118 *
 
 …
 
-§ 119 169)
+§ 119 *
 
 …
 
-5.IV.8. Erhebung der Quellensteuer im internationalen Verhältnis 170)
+5.IV.8. Erhebung der Quellensteuer im internationalen Verhältnis *
 § 120
 
-Im Ausland wohnhafte Empfängerinnen und Empfänger von Renten aus Vorsorge 171)
+Im Ausland wohnhafte Empfängerinnen und Empfänger von Renten aus Vorsorge *
 
-Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die Renten von im Ausland wohnhaften Empfängerinnen und Empfängern nach § 100 des Gesetzes der Quellensteuer. 172)
+Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die Renten von im Ausland wohnhaften Empfängerinnen und Empfängern nach § 100 des Gesetzes der Quellensteuer. *
 2
 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertragsstaat zusteht, so hat
 sich die Schuldnerin bzw. der Schuldner der steuerbaren Leistung den ausländischen Wohnsitz der
-Empfängerin oder des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu überprü fen. 173)
+Empfängerin oder des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu überprü fen. *
 3
-… 174)
+…*
 1
 
-161)
-162)
-163)
-164)
-165)
-166)
-167)
-168)
-169)
-170)
-171)
-172)
-173)
-174)
-
-5. Titel: Durch Einfügen von § 114a samt Titel 4. durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-§ 115 geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-6. Titel in der Fassung von § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-Durch Einfügen von § 114a samt Titel 4. durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-§ 116 in der Fassung von § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-7. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-8. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-32
+30
 
 640.110
 
 Direkte Steuern
 
-§ 120a 175)
+§ 120a *
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger von Kapitalleistungen aus
 Vorsorge
@@ -2251,7 +1826,7 @@ diese von der Kapitalleistung Kenntnis genommen hat, und
 die Empfängerin oder der Empfänger der Kapitalleistung eine im Sinne des Doppelbesteuerungsabkommens mit der Schweiz dort ansässige Person ist.
 1
 
-§ 120b 176)
+§ 120b *
 
 Hypothekargläubigerinnen und Hypothekargläubiger
 
@@ -2259,16 +1834,16 @@ Als steuerbare Einkünfte von im Ausland ansässigen Hypothekargläubigerinnen u
 Zinsen, die nicht der quellensteuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
 1
 
-5.IV.9. Ordentliche Veranlagung bei Vergütungen aus dem Ausland 177)
+5.IV.9. Ordentliche Veranlagung bei Vergütungen aus dem Ausland *
 § 121
 
-Ordentliche Veranlagung bei Vergütungen aus dem Ausland 178)
+Ordentliche Veranlagung bei Vergütungen aus dem Ausland *
 
 Erhält eine steuerpflichtige Person die Vergütungen von einer nicht in der Schweiz ansässigen
 Schuldnerin bzw. einem nicht in der Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird
-sie im ordentlichen Verfahren veranlagt. 179)
+sie im ordentlichen Verfahren veranlagt. *
 2
-Sie wird jedoch im Kanton an der Quelle besteuert, wenn: 180)
+Sie wird jedoch im Kanton an der Quelle besteuert, wenn: *
 a)
 die Vergütung der Leistung von einer im Kanton gelegenen Betriebsstätte oder festen
 Einrichtung der Arbeitgeberin bzw. des Arbeitgebers getragen wird;
@@ -2280,26 +1855,6 @@ eine ausländische Personalverleiherin bzw. ein ausländischer Personalverleiher
 Einsatzbetrieb im Kanton verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
 1
 
-175)
-176)
-177)
-178)
-179)
-180)
-
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-9. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-
-33
-
-640.110
-
-Direkte Steuern
-
 5.V. Weitere Verfahren
 5.V.1. Verfahren bei Steuerbefreiungen
 § 122
@@ -2308,7 +1863,14 @@ Jahresbericht und der Jahresrechnung einzureichen.
 2
 Die Anerkennung der Steuerbefreiung wird in Form eines schriftlichen Bescheids mitgeteilt, eine
 Ablehnung mittels einer einsprachefähigen Verfügung.
-3
+1
+
+31
+
+640.110
+
+Direkte Steuern
+
 Die Steuerbefreiung entbindet die juristische Person nicht von ihren Mitwirkungspflichten. Sie hat
 anstelle der Steuererklärung alle zwei Jahre einen Fragebogen und die entsprechenden Jahresrechnun gen einzureichen. Änderungen der Statuten und Reglemente sind der Steuerverwaltung unverzüglich
 mitzuteilen. Die Vorschriften über die Abgabe der Steuererklärung und das Veranlagungsverfahren
@@ -2322,10 +1884,10 @@ Aufhebung gilt für die Steuerperioden, für die der Fragebogen nicht oder vor n
 Jahr abgegeben worden ist. Die Aufhebung gilt rückwirkend für frühere Steuerperioden, wenn die
 Verhältnisse, die zur Steuerbefreiung berechtigten, dahingefallen sind und dies der Steuerverwaltung
 verschwiegen worden ist. Die Durchführung eines Nachsteuer- oder Strafverfahrens bleibt vorbehalten.
-1
+3
 
 5.V.2. Verfahren bei Holding- und Domizilgesellschaften
-§ 123 181)
+§ 123 *
 
 …
 
@@ -2357,16 +1919,6 @@ d)
 die erforderlichen Beweismittel oder deren Bezeichnung.
 1
 
-181)
-
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-
-34
-
-640.110
-
-Direkte Steuern
-
 5.V.4. Inventarverfahren
 § 126
 Für die Inventaraufnahme und das Inventarverfahren findet, soweit das kantonale Recht keine abweichenden Vorschriften enthält, die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer sinngemässe Anwendung.
@@ -2374,6 +1926,12 @@ Für die Inventaraufnahme und das Inventarverfahren findet, soweit das kantonale
 Das Inventar beschränkt sich, wenn die verstorbene Person ihren letzten Wohnsitz nicht im Kanton
 hatte, auf das im Kanton steuerbare Vermögen.
 1
+
+32
+
+640.110
+
+Direkte Steuern
 
 5.VI. Die Steuerrekurskommission
 5.VI.1. Organisation
@@ -2417,7 +1975,7 @@ die jährliche Berichterstattung an den Regierungsrat über die Amtstätigkeit d
 
 Über die Abschreibung des Verfahrens, Nichteintreten, Stundungsoder Steuererlassgesuche und offensichtlich abzuweisende oder gutzuheissende Rekurse entscheidet die Präsidentin oder der Präsident,
 die Vizepräsidentin oder der Vizepräsident oder ein anderes Mitglied der Steuerrekurskommission als
-Einzelrichterin bzw. Einzelrichter. 182)
+Einzelrichterin bzw. Einzelrichter. *
 2
 
 § 130
@@ -2432,29 +1990,23 @@ b)
 die Organisation der Sitzungen der Steuerrekurskommission,
 c)
 die Wahrnehmung der ihnen vom Präsidenten oder von der Präsidentin delegierten Aufgaben, insbesondere die Prozessleitung bis zur Einberufung der Kommissionssitzung;
-
-182)
-
-§ 129 Abs. 2 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-
-35
-
-640.110
-
-Direkte Steuern
-
 d)
-e)
-f)
-
 die Redaktion von Verfügungen, Entscheiden, Vernehmlassungen und Mitteilungen an
 Parteien und Behörden,
+e)
 die Protokollführung an den Kommissionssitzungen,
+f)
 die Überwachung des Rechnungswesens.
 
 Die Kommissionssekretäre und Kommissionssekretärinnen haben in den Verhandlungen beratende
 Stimme.
 2
+
+33
+
+640.110
+
+Direkte Steuern
 
 5.VI.2. Verfahren
 § 131
@@ -2462,7 +2014,7 @@ Stimme.
 a) Prozessleitung
 
 Die Prozessleitung obliegt der Präsidentin oder dem Präsidenten der Steuerrekurskommission. Sie
-kann an ein anderes Kommissionsmitglied oder eine Kommissionssekretärin bzw. einen Kommissionssekretär übertragen werden. 183)
+kann an ein anderes Kommissionsmitglied oder eine Kommissionssekretärin bzw. einen Kommissionssekretär übertragen werden. *
 2
 Die Prozessleitung umfasst namentlich:
 a)
@@ -2510,30 +2062,17 @@ Ist der Schriftenwechsel abgeschlossen, sind die Akten vollständig und sind all
 c) Verhandlung
 
 Die Präsidentin oder der Präsident kann auf Antrag eines Kommissionsmitglieds, einer Partei oder
-von sich aus eine mündliche Parteiverhandlung anordnen. An der Verhandlung erhält jede Partei Gelegenheit, ihren Standpunkt zu erörtern und ihre Vorbringen zu ergänzen. 184)
+von sich aus eine mündliche Parteiverhandlung anordnen. An der Verhandlung erhält jede Partei Gelegenheit, ihren Standpunkt zu erörtern und ihre Vorbringen zu ergänzen. *
 2
 Die Steuerrekurskommission nimmt die erforderlichen Untersuchungs- und Beweismassnahmen vor.
 Sie kann die Steuerverwaltung um Mitwirkung bei der Abklärung des Sachverhalts ersuchen.
-1
-
-183)
-184)
-
-§ 131 Abs. 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 133 Abs. 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-
-36
-
-640.110
-
-Direkte Steuern
-
-Die Steuerrekurskommission kann Zeuginnen und Zeugen einvernehmen. Die Bestimmungen der Zivilprozessordnung gelten sinngemäss. 185)
+3
+Die Steuerrekurskommission kann Zeuginnen und Zeugen einvernehmen. Die Bestimmungen der Zivilprozessordnung gelten sinngemäss. *
 4
 Die Steuerrekurskommission führt ihre Beratungen unter Ausschluss der Parteien durch.
-3
+1
 
-§ 134 186)
+§ 134 *
 
 d) Eröffnung und Ausfertigung von Entscheiden
 
@@ -2541,13 +2080,20 @@ Die Steuerrekurskommission teilt ihren Entscheid den Parteien ohne Verzug im Dis
 den Fällen, in denen keine Begründung des Entscheids erfolgt, weist sie die Parteien darauf hin, dass
 sie binnen zehn Tagen schriftlich die Begründung verlangen können, ansonsten der Entscheid in
 Rechtskraft erwachse. In den Fällen, in denen eine schriftliche Begründung erfolgt, beginnt die Re kursfrist mit deren Zustellung zu laufen.
-2
+1
+
+34
+
+640.110
+
+Direkte Steuern
+
 Der Entscheid der Steuerrekurskommission ist als solcher zu bezeichnen und hat Angaben über ihre
 Besetzung, das Dispositiv und im Falle eines begründeten Entscheids eine Rechtsmittelbelehrung zu
 enthalten.
-1
+2
 
-§ 135 187)
+§ 135 *
 
 e) Verfahrenskosten
 
@@ -2576,33 +2122,17 @@ Verfahrens- und Anwaltskosten zu vergüten.
 6.I. Zinsausgleich
 6.I.1. Allgemeines
 § 137
-Der Regierungsrat legt die Sätze für den Zinsausgleich jeweils für ein Kalenderjahr fest. 188)
+Der Regierungsrat legt die Sätze für den Zinsausgleich jeweils für ein Kalenderjahr fest. 7)
+2
 Die Zinssätze gelten für alle Steuerbeträge und Bussen im betreffenden Kalenderjahr.
 3
 Der Zinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu dessen Abschluss.
 4
 Zinseszinsen werden keine erhoben.
 1
-2
-
-185)
-186)
-187)
-188)
-
-§ 133 Abs. 3 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 134 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 135 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 137 Abs. 1: Sätze für den Zinsausgleich: Siehe Anhang Ziff. 2.
-
-37
-
-Direkte Steuern
-
-640.110
 
 6.I.2. Vergütungszins
-§ 138 189)
+§ 138 *
 Der Vergütungszins wird, vorbehältlich der nachstehenden Bestimmungen, auf Vorauszahlungen
 vom Zahlungseingang bis zum Fälligkeitstermin gewährt.
 2
@@ -2614,10 +2144,22 @@ Entstehung des Steueranspruchs.
 
 6.I.3. Belastungs- und Rückerstattungszins
 § 139
+1
+
+7)
+
 Der Belastungszins wird auf allen nach Fälligkeit geleisteten Steuerzahlungen erhoben.
+
+§ 137 Abs. 1: Sätze für den Zinsausgleich: Siehe Anhang Ziff. 2.
+
+35
+
+Direkte Steuern
+
+640.110
+
 Der Rückerstattungszins wird auf zuviel bezogenen Steuerbeträgen, die auf eine nachträglich herabgesetzte definitive oder provisorische Veranlagung zurückzuführen sind, gewährt. Er entspricht dem
 Belastungszins.
-1
 2
 
 6.I.4. Quellensteuern
@@ -2627,15 +2169,17 @@ Belastungszins.
 Auf dem Steuerabzug an der Quelle wird kein Vergütungs- oder Rückerstattungszins gewährt.
 
 6.II. Steuerzahlung
-6.II.1. Zahlstellen
+6.II.1. Zahlung *
 § 141
-Zahlstellen für die Entrichtung der Steuern sind die kantonale Finanzverwaltung und die Basler
-Kantonalbank mit ihren Filialen.
+Die Steuern sind durch Überweisung auf ein von der Steuerverwaltung angegebenes Konto des
+Kantons zu bezahlen. Barzahlungen sind im Rahmen von Art. 43 Abs. 1 lit. c der Postverordnung
+(VPG) vom 29. August 2012 bei den Postfilialen der Schweizerischen Post AG möglich. Abs. 2 bleibt
+vorbehalten. *
 2
-Zahlstelle für die Bezahlung der Erbschaftssteuer ist die kantonale Gerichtskasse.
+Die Erbschaftssteuer ist an die kantonale Gerichtskasse zu bezahlen. *
 1
 
-6.II.2. Verrechnungssteuer, Steuerrückbehalt USA, Anrechnung ausländischer Quellensteuern 190)
+6.II.2. Verrechnungssteuer, Steuerrückbehalt USA, Anrechnung ausländischer Quellensteuern *
 § 142
 Die Verrechnungssteuer und der Steuerrückbehalt USA werden als Vorauszahlung auf den Beginn
 des Jahres der Fälligkeit der Einkommens- und Vermögenssteuer (Fälligkeitsjahr) angerechnet, soweit
@@ -2643,27 +2187,11 @@ die steuerpflichtige Person im Verlaufe dieses Jahres Antrag auf ihre Rückersta
 Abgabe der Steuererklärung.
 2
 Gemäss Verordnung über die Anrechnung ausländischer Quellensteuern (VStA) vom 22. August
-1967 werden anrechenbare ausländische Quellensteuern auf den Zeitpunkt der Fälligkeit der Einkommens- und Vermögenssteuer angerechnet. 191)
-1
-
-189)
-190)
-191)
-
-§ 138: Abs. 2 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); Abs. 3 aufgehoben durch RRB vom 12. 10. 2004 (wirksam
-seit 1. 1. 2005).
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-
-38
-
-640.110
-
-Direkte Steuern
-
-Die Rückerstattung bzw. Umbuchung der Verrechnungssteuer und des zusätzlichen Steuerrückbehaltes USA sowie des Anrechnungsbetrags der ausländischen Quellensteuern erfolgt frühestens nach Eröffnung der Veranlagungsverfügung, in der die entsprechenden steuerbelasteten Einkünfte veranlagt
-worden sind. 192)
+1967 werden anrechenbare ausländische Quellensteuern auf den Zeitpunkt der Fälligkeit der Einkommens- und Vermögenssteuer angerechnet. *
 3
+Die Rückerstattung bzw. Umbuchung der Verrechnungssteuer und des zusätzlichen Steuerrückbehaltes USA sowie des Anrechnungsbetrags der ausländischen Quellensteuern erfolgt frühestens nach Eröffnung der Veranlagungsverfügung, in der die entsprechenden steuerbelasteten Einkünfte veranlagt
+worden sind. *
+1
 
 6.II.3. Zahlungserleichterungen
 § 143
@@ -2675,20 +2203,26 @@ Die Stundung oder die Zahlung in Raten befreit nicht von der Zinspflicht.
 Gesuche um Zahlungserleichterungen sind grundsätzlich schriftlich und begründet einzureichen.
 1
 
+36
+
+640.110
+
+Direkte Steuern
+
 6.II.4. Gebühren bei nicht rechtzeitiger Zahlung der Steuer
 § 144
 
-a) Mahn- und Inkassogebühren 193)
+a) Mahn- und Inkassogebühren *
 
 Wer ohne rechtzeitiges Fristerstreckungsgesuch die Steuern, Zinsen, Bussen oder Gebühren nicht auf
 den vorgeschriebenen Zahlungstermin entrichtet, wird an den Ablauf der Frist erinnert. Diese Erinnerung ist gebührenfrei.
 2
 Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird
-die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben. 194)
+die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben. *
 3
 Bleiben die Mahnungen ohne Wirkung und muss gegen die zahlungspflichtige Person die Betreibung
 eingeleitet werden, erhebt die Steuerverwaltung für ihre Inkassomassnahmen eine Umtriebsgebühr
-von 50 Franken. 195)
+von 50 Franken. *
 1
 
 § 145
@@ -2696,139 +2230,4698 @@ von 50 Franken. 195)
 b) Gebühren für Fristerstreckungen
 
 Für Gesuche um Erstreckung der Frist für die Zahlung der Steuer wird eine Fristerstreckungsgebühr
-von 40 Franken erhoben. 196)
+von 40 Franken erhoben. *
 2
 Das erste Gesuch um Erstreckung der Frist für die Zahlung der Steuer ist gebührenfrei:
 a)
 bei den auf den allgemeinen Fälligkeitstermin fällig werdenden periodischen Steuern soweit die Fristerstreckung nicht länger als bis zum 31. Dezember des Fälligkeitsjahres beantragt wird;
-197)
-b)
+b) *
 bei den auf einen besonderen Fälligkeitstermin fällig werdenden periodischen Steuern,
 bei der Grundstückgewinnsteuer sowie bei der Erbschafts- und Schenkungssteuer soweit
 die Fristerstreckung nicht länger als bis 60 Tage nach Zustellung der Veranlagungsverfügung beantragt wird.
 1
 
-192)
-193)
-194)
-195)
-196)
-197)
-
-Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
-§ 144 Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 144 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 144 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 145 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 145 Abs. 2 lit. b in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31. 12. 2001).
-
-39
-
-640.110
-
-Direkte Steuern
-
 6.III. Steuererlass
 6.III.1. Erlassgegenstand und Erlassgründe
 § 146
 Ein Steuererlass kann nur für Steuern, Zinsen, Bussen, Gebühren oder Verfahrenskosten beantragt
-werden, die rechtskräftig festgesetzt und grundsätzlich noch nicht bezahlt sind. 198)
+werden, die rechtskräftig festgesetzt und grundsätzlich noch nicht bezahlt sind. *
 2
-… 199)
+…*
 3
-… 200)
+…*
 4
-… 201)
+…*
 1
 
 6.III.2. Form und Inhalt von Erlassgesuchen
-§ 147 202)
+§ 147 *
 
 …
 
 6.III.3. Erlassentscheid
-§ 148 203)
+§ 148 *
 Die Steuerverwaltung berücksichtigt bei ihrem Entscheid die gesamten wirtschaftlichen Verhältnisse
 der steuerpflichtigen Person. Massgebend sind dabei in erster Linie die Situation im Zeitpunkt des
 Entscheides, daneben auch die Entwicklung seit der Veranlagung, auf die sich das Erlassbegehren bezieht, sowie die Aussichten für die Zukunft.
 2
 Der Erlassentscheid wird der gesuchstellenden Person schriftlich mitgeteilt. Er enthält eine kurze Begründung
-3
-Steuererlasse über Beträge von mehr als 20'000 Franken bedürfen der Genehmigung durch das Finanzdepartement.
 1
 
-7. Teil: Verhältnis zu den Gemeinden Bettingen und Riehen 204)
-7.I. Finanzausgleich 205)
-7.I.1. Berechnungsgrundlagen
-§ 149 206)
-7.I.2. Fälligkeit und Abrechnung
-§ 150 207)
-
-198)
-199)
-200)
-201)
-202)
-203)
-204)
-205)
-206)
-207)
-
-§ 146 Abs. 1 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-§ 146 Abs. 2 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-§ 146 Abs. 3 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-§ 146 Abs. 4 (beigefügt durch RRB vom 22. 3. 2011) aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-§ 147 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-§ 148 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
-Titel 7. Teil in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der Zu ständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-Titel I eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
-§ 149 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
-§ 150 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
-
-40
+37
 
 Direkte Steuern
 
 640.110
 
-7.II. Rekursbehörde 208)
-§ 150a 209)
+Steuererlasse über Beträge von mehr als 20'000 Franken bedürfen der Genehmigung durch das Finanzdepartement.
+3
+
+7. Teil: Verhältnis zu den Gemeinden Bettingen und Riehen *
+7.I. Finanzausgleich *
+7.I.1. Berechnungsgrundlagen
+§ 149 *
+7.I.2. Fälligkeit und Abrechnung
+§ 150 *
+7.II. Rekursbehörde *
+§ 150a *
 Die Rechtsprechung über Rekurse gegen Einspracheentscheide der Gemeinden Bettingen und Riehen
 betreffend die kommunale Einkommens- oder Grundstückgewinnsteuer obliegt der kantonalen Steuerrekurskommission, sofern sie in den kommunalen Steuerordnungen als Rekursinstanz bezeichnet wird.
 1
 
-8. Teil: Erhebung der Handänderungssteuer 210)
-§ 150b 211)
+8. Teil: Erhebung der Handänderungssteuer *
+§ 150b *
 Der Vollzug des Gesetzes über die Handänderungssteuer obliegt, soweit nicht besondere Behörden
 bezeichnet sind, der Steuerverwaltung.
 2
-Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer ist die Finanzverwaltung.
+Die Bezahlung oder Sicherstellung der Handänderungssteuer erfolgt durch Überweisung auf ein von
+der Steuerverwaltung angegebenes Konto des Kantons. Barzahlungen sind im Rahmen von
+Art. 43 Abs. 1 lit. c VPG bei den Postfilialen der Schweizerischen Post AG möglich. *
 3
 Die Bestimmungen des Gesetzes über die direkten Steuern betreffend die Organisation der Behörden
 und das Verfahren finden, soweit das Handänderungssteuergesetz keine abweichenden Vorschriften
 enthält, auf die Erhebung der Handänderungssteuer sinngemäss Anwendung.
 1
 
-9. Teil: Schlussbestimmungen 212)
+9. Teil: Schlussbestimmungen *
 § 151
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2001 wirksam. Auf den gleichen
 Zeitpunkt wird die Verordnung zum Gesetz über die direkten Steuern vom 30. Januar 1990 aufgehoben.
 1
 
-208)
-209)
-210)
-211)
-212)
+38
 
-Titel II eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001; publiziert am 7. 7. 2001).
-§ 150a eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001; publiziert am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der Zuständig keitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009; SG 153.110).
-Titel 8. Teil eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); dadurch wurde der bisherige Titel 8. Teil zu Titel 9. Teil.
-§ 150b eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-Titel 9. Teil: Durch Einfügen von Titel 8. Teil durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurde der bisherige Titel 8. Teil zu Ti tel 9. Teil.
+640.110
+
+Direkte Steuern
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.11.2000
+
+01.01.2001
+
+Erlass
+
+Erstfassung
+
+KB 22.11.2000
+
+03.07.2001
+
+01.01.2001
+
+§ 103 Abs. 1
+
+eingefügt
+
+-
+
+03.07.2001
+
+01.01.2001
+
+Titel 7.I.
+
+eingefügt
+
+-
+
+03.07.2001
+
+01.01.2001
+
+Titel 7.II.
+
+eingefügt
+
+-
+
+23.10.2001
+
+31.12.2001
+
+§ 51 Abs. 2
+
+eingefügt
+
+-
+
+23.10.2001
+
+31.12.2001
+
+§ 145 Abs. 2, lit. b)
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 25 Abs. 5
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 30 Abs. 4
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 49 Abs. 2
+
+aufgehoben
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 49 Abs. 3
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 49 Abs. 4
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 52a
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 53
+
+Titel geändert
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 54
+
+Titel geändert
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 55
+
+Titel geändert
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 71 Abs. 3
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 87 Abs. 5
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+Titel 5.IV.4.
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+Titel 5.IV.5.
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+Titel 5.IV.7.
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+Titel 5.IV.8.
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+Titel 5.IV.9.
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+Titel 8. Teil:
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+§ 150b
+
+eingefügt
+
+-
+
+11.11.2003
+
+31.12.2003
+
+Titel 9. Teil:
+
+eingefügt
+
+-
+
+12.10.2004
+
+01.07.2004
+
+§ 11
+
+aufgehoben
+
+-
+
+12.10.2004
+
+31.12.2004
+
+§ 50
+
+totalrevidiert
+
+-
+
+12.10.2004
+
+01.07.2004
+
+§ 69
+
+aufgehoben
+
+-
+
+12.10.2004
+
+01.01.2005
+
+§ 138
+
+eingefügt
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 61 Abs. 3
+
+eingefügt
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 63
+
+aufgehoben
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 64
+
+aufgehoben
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 65
+
+aufgehoben
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 66
+
+aufgehoben
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 87 Abs. 3
+
+aufgehoben
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 107
+
+eingefügt
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 108 Abs. 1
+
+eingefügt
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 110 Abs. 2
+
+geändert
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 144 Abs. 2
+
+eingefügt
+
+-
+
+18.10.2005
+
+01.01.2006
+
+§ 145 Abs. 1
+
+eingefügt
+
+-
+
+11.07.2006
+
+10.12.2006
+
+Titel A.II.
+
+eingefügt
+
+-
+
+11.07.2006
+
+10.12.2006
+
+Titel A.II.1.
+
+eingefügt
+
+-
+
+11.07.2006
+
+10.12.2006
+
+§ 3 Abs. 3
+
+eingefügt
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 144
+
+Titel geändert
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 144 Abs. 3
+
+eingefügt
+
+-
+
+04.12.2007
+
+01.01.2008
+
+§ 149
+
+aufgehoben
+
+-
+
+04.12.2007
+
+01.01.2008
+
+§ 150
+
+aufgehoben
+
+-
+
+39
+
+640.110
+
+Direkte Steuern
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.03.2008
+
+01.01.2008
+
+§ 15
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2008
+
+§ 21
+
+aufgehoben
+
+-
+
+18.03.2008
+
+01.01.2008
+
+§ 23 Abs. 2
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2008
+
+§ 29
+
+aufgehoben
+
+-
+
+18.03.2008
+
+01.01.2008
+
+§ 40
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2008
+
+§ 42
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2008
+
+§ 55 Abs. 3
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2008
+
+Titel 4.I.
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2008
+
+§ 85
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2009
+
+§ 106 Abs. 1
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2009
+
+§ 147 Abs. 1
+
+eingefügt
+
+-
+
+18.03.2008
+
+01.01.2009
+
+§ 148
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 115
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+Titel 5.IV.6.
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 116
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+Titel 7. Teil:
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 150a
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 3 Abs. 2
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 14
+
+aufgehoben
+
+-
+
+22.03.2011
+
+27.03.2011
+
+Titel B.II.1.
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 19 Abs. 1
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 19 Abs. 2
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 19 Abs. 5
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 35 Abs. 1, lit. a)
+
+aufgehoben
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 41
+
+aufgehoben
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 44
+
+aufgehoben
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 129 Abs. 2
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 131 Abs. 1
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 133 Abs. 1
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 133 Abs. 3
+
+eingefügt
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 134
+
+totalrevidiert
+
+-
+
+22.03.2011
+
+27.03.2011
+
+§ 135
+
+eingefügt
+
+-
+
+29.01.2013
+
+01.01.2013
+
+§8
+
+aufgehoben
+
+-
+
+29.01.2013
+
+01.01.2013
+
+§9
+
+aufgehoben
+
+-
+
+29.01.2013
+
+01.01.2013
+
+§ 48 Abs. 2
+
+eingefügt
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 1 Abs. 2
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 26 Abs. 3
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 28 Abs. 1
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 76 Abs. 1
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 78 Abs. 1
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 78 Abs. 1, lit. a)
+
+geändert
+
+KB 21.12.2013
+
+17.12.2013
+
+01.01.2014
+
+§ 78 Abs. 4
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 78 Abs. 5
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+Titel 4a. Teil:
+
+eingefügt
+
+-
+
+17.12.2013
+
+01.01.2014
+
+Titel 4a.I.
+
+eingefügt
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 95a
+
+eingefügt
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 112 Abs. 2
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 114a
+
+totalrevidiert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 146 Abs. 1
+
+geändert
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 146 Abs. 2
+
+aufgehoben
+
+-
+
+40
+
+640.110
+
+Direkte Steuern
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+17.12.2013
+
+01.01.2014
+
+§ 146 Abs. 3
+
+aufgehoben
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 146 Abs. 4
+
+aufgehoben
+
+-
+
+17.12.2013
+
+01.01.2014
+
+§ 147
+
+aufgehoben
+
+-
+
+11.11.2014
+
+16.11.2014
+
+§ 114 Abs. 1
+
+geändert
+
+-
+
+12.01.2016
+
+01.01.2016
+
+§ 22 Abs. 1
+
+geändert
+
+KB 16.01.2016
+
+12.01.2016
+
+01.01.2016
+
+§ 22 Abs. 4
+
+aufgehoben
+
+KB 16.01.2016
+
+12.01.2016
+
+01.01.2016
+
+§ 25
+
+aufgehoben
+
+KB 16.01.2016
+
+03.05.2016
+
+01.01.2016
+
+§ 16 Abs. 1
+
+geändert
+
+KB 11.05.2016
+
+11.12.2018
+
+01.01.2019
+
+§ 76 Abs. 4
+
+geändert
+
+KB 15.12.2018
+
+11.12.2018
+
+01.01.2019
+
+§ 76 Abs. 4bis
+
+eingefügt
+
+KB 15.12.2018
+
+24.09.2019
+
+01.01.2020
+
+§ 78 Abs. 1
+
+eingefügt
+
+KB 28.09.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 33 Abs. 2
+
+geändert
+
+KB 19.10.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 36a
+
+eingefügt
+
+KB 19.10.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 36b
+
+eingefügt
+
+KB 19.10.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 36c
+
+eingefügt
+
+KB 19.10.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 37
+
+Titel geändert
+
+KB 19.10.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 37 Abs. 1
+
+geändert
+
+KB 19.10.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 37 Abs. 3
+
+eingefügt
+
+KB 19.10.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 87 Abs. 2
+
+geändert
+
+KB 19.10.2019
+
+15.10.2019
+
+01.01.2020
+
+§ 110 Abs. 1
+
+aufgehoben
+
+KB 19.10.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 59
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+Titel 2.II.1bis
+
+eingefügt
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 67a
+
+eingefügt
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 71
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 72
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 73
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 74
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 75
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 76
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 77
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 123
+
+aufgehoben
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+Titel 6.II.2.
+
+geändert
+
+KB 21.12.2019
+
+17.12.2019
+
+01.01.2020
+
+§ 142 Abs. 2
+
+geändert
+
+KB 21.12.2019
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I.
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. a)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. b)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. c)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. d)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. d), 1.
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. d), 2.
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. e)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. f)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. g)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. h)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. i)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. j)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. k)
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 1, lit. l)
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 2
+
+geändert
+
+KB 05.12.2020
+
+bis
 
 41
+
+640.110
+
+Direkte Steuern
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 3
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 4
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78 Abs. 5
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I.2.
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 78a
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I.2bis.
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 79 Abs. 1
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 79 Abs. 2
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 79 Abs. 3
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I.3.
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 80
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I.4.
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 81
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I.5.
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 82
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I.6.
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I .
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.Ibis.1.
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 82a
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.Ibis.2.
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 82b
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.Ibis.3.
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 82c
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.I .4.
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83 Abs. 1
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83 Abs. 1, lit. a)
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83 Abs. 1, lit. b)
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83 Abs. 2
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83 Abs. 3
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83 Abs. 4
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83a
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.II.1.
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83b
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.II.1 .
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 83c
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 3.II.2.
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 84 Abs. 1
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 84 Abs. 1, lit. a)
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 84 Abs. 1, lit. b)
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 84 Abs. 2
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 84 Abs. 3
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 84 Abs. 4
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+Titel 5.IV.1.
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 112a
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 114 Abs. 1
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 114 Abs. 2
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 114a Abs. 1
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 114a Abs. 2
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 114a Abs. 3
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 116 Abs. 2
+
+aufgehoben
+
+KB 05.12.2020
+
+bis
+
+bis
+
+bis
+
+42
+
+640.110
+
+Direkte Steuern
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+01.12.2020
+
+01.01.2021
+
+§ 117
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 118
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 119
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 120
+
+Titel geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 120 Abs. 1
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 120 Abs. 2
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 120 Abs. 3
+
+aufgehoben
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 120a
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 120b
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 121
+
+Titel geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 121 Abs. 1
+
+geändert
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 121 Abs. 2
+
+eingefügt
+
+KB 05.12.2020
+
+01.12.2020
+
+01.01.2021
+
+§ 142 Abs. 3
+
+eingefügt
+
+KB 05.12.2020
+
+19.10.2021
+
+01.01.2022
+
+§ 22a
+
+eingefügt
+
+KB 23.10.2021
+
+30.11.2021
+
+01.01.2022
+
+§ 6 Abs. 1
+
+aufgehoben
+
+KB 04.12.2021
+
+30.11.2021
+
+01.01.2022
+
+§ 7 Abs. 1
+
+aufgehoben
+
+KB 04.12.2021
+
+30.11.2021
+
+01.01.2022
+
+§ 7 Abs. 2
+
+aufgehoben
+
+KB 04.12.2021
+
+30.11.2021
+
+01.01.2022
+
+§ 108 Abs. 2
+
+geändert
+
+KB 04.12.2021
+
+22.03.2022
+
+01.01.2023
+
+§ 48 Abs. 2
+
+geändert
+
+KB 26.03.2022
+
+09.01.2024
+
+01.01.2024
+
+§ 43 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+01.01.2024
+
+§ 43 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+19.03.2024
+
+01.05.2024
+
+Titel 6.II.1.
+
+geändert
+
+KB 23.03.2024
+
+19.03.2024
+
+01.05.2024
+
+§ 141 Abs. 1
+
+geändert
+
+KB 23.03.2024
+
+19.03.2024
+
+01.05.2024
+
+§ 141 Abs. 2
+
+geändert
+
+KB 23.03.2024
+
+19.03.2024
+
+01.05.2024
+
+§ 150b Abs. 2
+
+geändert
+
+KB 23.03.2024
+
+43
+
+640.110
+
+Direkte Steuern
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+14.11.2000
+
+01.01.2001
+
+Erstfassung
+
+KB 22.11.2000
+
+§ 1 Abs. 2
+
+16.04.2013
+
+01.01.2013
+
+geändert
+
+-
+
+Titel A.II.
+
+11.07.2006
+
+10.12.2006
+
+eingefügt
+
+-
+
+Titel A.II.1.
+
+11.07.2006
+
+10.12.2006
+
+eingefügt
+
+-
+
+§ 3 Abs. 2
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 3 Abs. 3
+
+11.07.2006
+
+10.12.2006
+
+eingefügt
+
+-
+
+§ 6 Abs. 1
+
+30.11.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 04.12.2021
+
+§ 7 Abs. 1
+
+30.11.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 04.12.2021
+
+§ 7 Abs. 2
+
+30.11.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 04.12.2021
+
+§8
+
+29.01.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§9
+
+29.01.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§ 11
+
+12.10.2004
+
+01.07.2004
+
+aufgehoben
+
+-
+
+§ 14
+
+22.03.2011
+
+27.03.2011
+
+aufgehoben
+
+-
+
+§ 15
+
+18.03.2008
+
+01.01.2008
+
+eingefügt
+
+-
+
+§ 16 Abs. 1
+
+03.05.2016
+
+01.01.2016
+
+geändert
+
+KB 11.05.2016
+
+Titel B.II.1.
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 19 Abs. 1
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 19 Abs. 2
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 19 Abs. 5
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 21
+
+18.03.2008
+
+01.01.2008
+
+aufgehoben
+
+-
+
+§ 22 Abs. 1
+
+12.01.2016
+
+01.01.2016
+
+geändert
+
+KB 16.01.2016
+
+§ 22 Abs. 4
+
+12.01.2016
+
+01.01.2016
+
+aufgehoben
+
+KB 16.01.2016
+
+§ 22a
+
+19.10.2021
+
+01.01.2022
+
+eingefügt
+
+KB 23.10.2021
+
+§ 23 Abs. 2
+
+18.03.2008
+
+01.01.2008
+
+eingefügt
+
+-
+
+§ 25
+
+12.01.2016
+
+01.01.2016
+
+aufgehoben
+
+KB 16.01.2016
+
+§ 25 Abs. 5
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 26 Abs. 3
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 28 Abs. 1
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 29
+
+18.03.2008
+
+01.01.2008
+
+aufgehoben
+
+-
+
+§ 30 Abs. 4
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 33 Abs. 2
+
+15.10.2019
+
+01.01.2020
+
+geändert
+
+KB 19.10.2019
+
+§ 35 Abs. 1, lit. a)
+
+22.03.2011
+
+27.03.2011
+
+aufgehoben
+
+-
+
+§ 36a
+
+15.10.2019
+
+01.01.2020
+
+eingefügt
+
+KB 19.10.2019
+
+§ 36b
+
+15.10.2019
+
+01.01.2020
+
+eingefügt
+
+KB 19.10.2019
+
+§ 36c
+
+15.10.2019
+
+01.01.2020
+
+eingefügt
+
+KB 19.10.2019
+
+§ 37
+
+15.10.2019
+
+01.01.2020
+
+Titel geändert
+
+KB 19.10.2019
+
+§ 37 Abs. 1
+
+15.10.2019
+
+01.01.2020
+
+geändert
+
+KB 19.10.2019
+
+§ 37 Abs. 3
+
+15.10.2019
+
+01.01.2020
+
+eingefügt
+
+KB 19.10.2019
+
+§ 40
+
+18.03.2008
+
+01.01.2008
+
+eingefügt
+
+-
+
+§ 41
+
+22.03.2011
+
+27.03.2011
+
+aufgehoben
+
+-
+
+§ 42
+
+18.03.2008
+
+01.01.2008
+
+eingefügt
+
+-
+
+§ 43 Abs. 1
+
+09.01.2024
+
+01.01.2024
+
+geändert
+
+KB 13.01.2024
+
+§ 43 Abs. 2
+
+09.01.2024
+
+01.01.2024
+
+geändert
+
+KB 13.01.2024
+
+§ 44
+
+22.03.2011
+
+27.03.2011
+
+aufgehoben
+
+-
+
+§ 48 Abs. 2
+
+29.01.2013
+
+01.01.2013
+
+eingefügt
+
+-
+
+§ 48 Abs. 2
+
+22.03.2022
+
+01.01.2023
+
+geändert
+
+KB 26.03.2022
+
+§ 49 Abs. 2
+
+11.11.2003
+
+31.12.2003
+
+aufgehoben
+
+-
+
+44
+
+640.110
+
+Direkte Steuern
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 49 Abs. 3
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 49 Abs. 4
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 50
+
+12.10.2004
+
+31.12.2004
+
+totalrevidiert
+
+-
+
+§ 51 Abs. 2
+
+23.10.2001
+
+31.12.2001
+
+eingefügt
+
+-
+
+§ 52a
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 53
+
+11.11.2003
+
+31.12.2003
+
+Titel geändert
+
+-
+
+§ 54
+
+11.11.2003
+
+31.12.2003
+
+Titel geändert
+
+-
+
+§ 55
+
+11.11.2003
+
+31.12.2003
+
+Titel geändert
+
+-
+
+§ 55 Abs. 3
+
+18.03.2008
+
+01.01.2008
+
+eingefügt
+
+-
+
+§ 59
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 61 Abs. 3
+
+18.10.2005
+
+01.01.2006
+
+eingefügt
+
+-
+
+§ 63
+
+18.10.2005
+
+01.01.2006
+
+aufgehoben
+
+-
+
+§ 64
+
+18.10.2005
+
+01.01.2006
+
+aufgehoben
+
+-
+
+§ 65
+
+18.10.2005
+
+01.01.2006
+
+aufgehoben
+
+-
+
+§ 66
+
+18.10.2005
+
+01.01.2006
+
+aufgehoben
+
+-
+
+Titel 2.II.1bis
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+KB 21.12.2019
+
+§ 67a
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+KB 21.12.2019
+
+§ 69
+
+12.10.2004
+
+01.07.2004
+
+aufgehoben
+
+-
+
+§ 71
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 71 Abs. 3
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 72
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 73
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 74
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 75
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 76
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 76 Abs. 1
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 76 Abs. 4
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+KB 15.12.2018
+
+§ 76 Abs. 4
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 15.12.2018
+
+§ 77
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+Titel 3.I.
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 78 Abs. 1
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. a)
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+KB 21.12.2013
+
+§ 78 Abs. 1, lit. a)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. b)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. c)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. d)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. d), 1.
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. d), 2.
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. e)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. f)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. g)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. h)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. i)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. j)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. k)
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 1, lit. l)
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 78 Abs. 1
+
+bis
+
+24.09.2019
+
+01.01.2020
+
+eingefügt
+
+KB 28.09.2019
+
+§ 78 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78 Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+bis
+
+45
+
+640.110
+
+Direkte Steuern
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 78 Abs. 4
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 78 Abs. 4
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 78 Abs. 5
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 78 Abs. 5
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 3.I.2.
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 78a
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+bis
+
+Titel 3.I.2 .
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 79 Abs. 1
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 79 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 79 Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 3.I.3.
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 80
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 3.I.4.
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 81
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 3.I.5.
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 82
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 3.I.6.
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 3.Ibis.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 3.I .1.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 82a
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 3.I .2.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 82b
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 3.Ibis.3.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 82c
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 3.Ibis.4.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 83 Abs. 1
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 83 Abs. 1, lit. a)
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 83 Abs. 1, lit. b)
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 83 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 83 Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 83 Abs. 4
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 83a
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 3.II.1.
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 83b
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 3.II.1bis.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 83c
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 3.II.2.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 84 Abs. 1
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 84 Abs. 1, lit. a)
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 84 Abs. 1, lit. b)
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 84 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 84 Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 84 Abs. 4
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 4.I.
+
+18.03.2008
+
+01.01.2008
+
+eingefügt
+
+-
+
+§ 85
+
+18.03.2008
+
+01.01.2008
+
+eingefügt
+
+-
+
+§ 87 Abs. 2
+
+15.10.2019
+
+01.01.2020
+
+geändert
+
+KB 19.10.2019
+
+§ 87 Abs. 3
+
+18.10.2005
+
+01.01.2006
+
+aufgehoben
+
+-
+
+§ 87 Abs. 5
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+Titel 4a. Teil:
+
+17.12.2013
+
+01.01.2014
+
+eingefügt
+
+-
+
+Titel 4a.I.
+
+17.12.2013
+
+01.01.2014
+
+eingefügt
+
+-
+
+bis
+
+bis
+
+46
+
+640.110
+
+Direkte Steuern
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 95a
+
+17.12.2013
+
+01.01.2014
+
+eingefügt
+
+-
+
+§ 103 Abs. 1
+
+03.07.2001
+
+01.01.2001
+
+eingefügt
+
+-
+
+§ 106 Abs. 1
+
+18.03.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 107
+
+18.10.2005
+
+01.01.2006
+
+eingefügt
+
+-
+
+§ 108 Abs. 1
+
+18.10.2005
+
+01.01.2006
+
+eingefügt
+
+-
+
+§ 108 Abs. 2
+
+30.11.2021
+
+01.01.2022
+
+geändert
+
+KB 04.12.2021
+
+§ 110 Abs. 1
+
+15.10.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 19.10.2019
+
+§ 110 Abs. 2
+
+18.10.2005
+
+01.01.2006
+
+geändert
+
+-
+
+Titel 5.IV.1.
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 112 Abs. 2
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 112a
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 114 Abs. 1
+
+11.11.2014
+
+16.11.2014
+
+geändert
+
+-
+
+§ 114 Abs. 1
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 114 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+Titel 5.IV.4.
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 114a
+
+17.12.2013
+
+01.01.2014
+
+totalrevidiert
+
+-
+
+§ 114a Abs. 1
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 114a Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 114a Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 5.IV.5.
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 115
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+Titel 5.IV.6.
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 116
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 116 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 5.IV.7.
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 117
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 118
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 119
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+Titel 5.IV.8.
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 120
+
+01.12.2020
+
+01.01.2021
+
+Titel geändert
+
+KB 05.12.2020
+
+§ 120 Abs. 1
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 120 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 120 Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+aufgehoben
+
+KB 05.12.2020
+
+§ 120a
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 120b
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+Titel 5.IV.9.
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 121
+
+01.12.2020
+
+01.01.2021
+
+Titel geändert
+
+KB 05.12.2020
+
+§ 121 Abs. 1
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+KB 05.12.2020
+
+§ 121 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 123
+
+17.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 21.12.2019
+
+§ 129 Abs. 2
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 131 Abs. 1
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 133 Abs. 1
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 133 Abs. 3
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 134
+
+22.03.2011
+
+27.03.2011
+
+totalrevidiert
+
+-
+
+§ 135
+
+22.03.2011
+
+27.03.2011
+
+eingefügt
+
+-
+
+§ 138
+
+12.10.2004
+
+01.01.2005
+
+eingefügt
+
+-
+
+Titel 6.II.1.
+
+19.03.2024
+
+01.05.2024
+
+geändert
+
+KB 23.03.2024
+
+§ 141 Abs. 1
+
+19.03.2024
+
+01.05.2024
+
+geändert
+
+KB 23.03.2024
+
+§ 141 Abs. 2
+
+19.03.2024
+
+01.05.2024
+
+geändert
+
+KB 23.03.2024
+
+47
+
+640.110
+
+Direkte Steuern
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Titel 6.II.2.
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 21.12.2019
+
+§ 142 Abs. 2
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+KB 21.12.2019
+
+§ 142 Abs. 3
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+KB 05.12.2020
+
+§ 144
+
+05.12.2006
+
+14.12.2006
+
+Titel geändert
+
+-
+
+§ 144 Abs. 2
+
+18.10.2005
+
+01.01.2006
+
+eingefügt
+
+-
+
+§ 144 Abs. 3
+
+05.12.2006
+
+14.12.2006
+
+eingefügt
+
+-
+
+§ 145 Abs. 1
+
+18.10.2005
+
+01.01.2006
+
+eingefügt
+
+-
+
+§ 145 Abs. 2, lit. b)
+
+23.10.2001
+
+31.12.2001
+
+eingefügt
+
+-
+
+§ 146 Abs. 1
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 146 Abs. 2
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+-
+
+§ 146 Abs. 3
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+-
+
+§ 146 Abs. 4
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+-
+
+§ 147
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+-
+
+§ 147 Abs. 1
+
+18.03.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 148
+
+18.03.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+Titel 7. Teil:
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+Titel 7.I.
+
+03.07.2001
+
+01.01.2001
+
+eingefügt
+
+-
+
+§ 149
+
+04.12.2007
+
+01.01.2008
+
+aufgehoben
+
+-
+
+§ 150
+
+04.12.2007
+
+01.01.2008
+
+aufgehoben
+
+-
+
+Titel 7.II.
+
+03.07.2001
+
+01.01.2001
+
+eingefügt
+
+-
+
+§ 150a
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+Titel 8. Teil:
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 150b
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+§ 150b Abs. 2
+
+19.03.2024
+
+01.05.2024
+
+geändert
+
+KB 23.03.2024
+
+Titel 9. Teil:
+
+11.11.2003
+
+31.12.2003
+
+eingefügt
+
+-
+
+48
 
 Steuerverordnung
 
@@ -2880,5 +6973,11 @@ für das Kalenderjahr 2023 bei natürlichen und juristischen Personen auf 0.5% f
 für das Kalenderjahr 2024 bei natürlichen und juristischen Personen auf 1 % für Gutschriftszins
 auf Steuervorauszahlungen und auf 3,5 % für Belastungszins bei Steuerausständen (RRB vom
 19. 09. 2023, KB 23. 09. 2023).
+
+–
+
+für das Kalenderjahr 2025 bei natürlichen und juristischen Personen auf 1 % für Gutschriftszins
+auf Steuervorauszahlungen und auf 3,5 % für Belastungszins bei Steuerausständen (RRB vom
+29. 10. 2024, KB 02. 11. 2024).
 
 1
