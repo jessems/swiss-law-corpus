@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233180/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/239236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Januar 2024)
+Vom 5. Dezember 2012 (Stand 1. Mai 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die §§ 1
@@ -204,16 +204,13 @@ Anweisungen
 1
 Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
 eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
-
-5
-
-612.311
-2 Mit der Belegprüfung wird die Ordnungsmässigkeit der Buchung bestätigt bezüg-
-
-lich: *
+2 Mit der Belegprüfung wird die Ordnungsmässigkeit der Buchung bestätigt bezüglich: *
 a) * …
 b) * …
 c) * …
+5
+
+612.311
 d) * …
 e) * …
 f) * Vollständigkeit und Korrektheit der Kontierung, des Buchungstextes und des
@@ -247,6 +244,11 @@ der Anweisung, muss von mindestens zwei Personen durchgeführt werden. Die Freig
 Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
 2007 1) in den Ausstand treten müsste, ist nicht zur Belegprüfung oder Anweisung berechtigt. *
 
+3. Steuerung
+§ 15
+Entwicklungsleitbild
+1 Die Staatskanzlei erarbeitet in Zusammenarbeit mit den Departementen das Entwicklungsleitbild und unterbreitet es dem Regierungsrat. Sie erarbeitet durch ein Umfeldmonitoring die Grundlagen für die langfristige Planung.
+
 1)
 
 6
@@ -254,11 +256,8 @@ Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
 SAR 271.200
 
 612.311
-3. Steuerung
-§ 15
-Entwicklungsleitbild
-1 Die Staatskanzlei erarbeitet in Zusammenarbeit mit den Departementen das Entwicklungsleitbild und unterbreitet es dem Regierungsrat. Sie erarbeitet durch ein Umfeldmonitoring die Grundlagen für die langfristige Planung.
 2 Sie unterstützt die Departemente bei der Umsetzung des Entwicklungsleitbilds in
+
 den übrigen Planungsinstrumenten.
 § 16
 Vollzug der Aufgabenbereiche des Regierungsrats
@@ -281,9 +280,6 @@ erfolgt auf Antrag der zuständigen Instanzen zentral durch das DFR. Über Diffe
 entscheidet die beauftragte Instanz. *
 3 Sämtliche Übertragungen und Kompensationen innerhalb des Globalbudgets gemäss § 14 Abs. 1bis GAF sind im Anhang zum Jahresbericht des Regierungsrats auszuweisen. *
 
-7
-
-612.311
 4. Verpflichtungskredit
 § 19
 Anpassung von Verpflichtungskrediten
@@ -291,6 +287,9 @@ Anpassung von Verpflichtungskrediten
 mit einer Preisstandsklausel zu beantragen. Die Berechnung der Teuerung erfolgt
 nach der Staffelmethode. Hierzu wird der Restkredit jährlich um die im Vorjahr aufgelaufene Teuerung angepasst.
 2 In Ausnahmefällen können nach Rücksprache mit dem DFR auch andere Anpassungsklauseln für Verpflichtungskredite beantragt werden.
+7
+
+612.311
 § 20
 Mehrfachzuständigkeiten
 1 Ein Verpflichtungskredit für ein Vorhaben, an dem mehrere Aufgabenbereiche beteiligt respektive davon betroffen sind, wird in der Regel im Aufgabenbereich mit dem
@@ -314,13 +313,7 @@ Rahmen der vom Regierungsrat beschlossenen Weisung über die Tresorerie.
 geplante Aufnahme von langfristigen Finanzverbindlichkeiten zur Genehmigung. Dabei sind die Beschlüsse des Grossen Rats zur Höherverschuldung zu berücksichtigen.
 Gestützt darauf sowie auf die Weisung über die Tresorerie entscheidet das DFR über
 die Aufnahme von langfristigen Finanzverbindlichkeiten.
-
-8
-
-612.311
-4 Das DFR entscheidet über die Beschaffung von kurzfristigen Finanzverbindlichkei-
-
-ten im Rahmen der Liquiditätsplanung aufgrund der vom Regierungsrat beschlossenen Weisung über die Tresorerie.
+4 Das DFR entscheidet über die Beschaffung von kurzfristigen Finanzverbindlichkeiten im Rahmen der Liquiditätsplanung aufgrund der vom Regierungsrat beschlossenen Weisung über die Tresorerie.
 § 23
 Wertpapiere, Darlehen und Beteiligungen
 1 Die zuständigen Instanzen sorgen dafür, dass die ihnen anvertrauten Wertpapiere,
@@ -328,6 +321,10 @@ Depositen und Kautionen entsprechend den damit verbundenen Auflagen verwaltet
 werden.
 2 Darlehensverträge, Schuldbriefe und Beteiligungspapiere müssen dem DFR zur
 Aufbewahrung übergeben werden.
+
+8
+
+612.311
 § 24
 Guthaben
 1 Die zuständigen Instanzen stellen die rechtzeitige Rechnungsstellung und die Überwachung der in Rechnung gestellten Forderungen sicher. Besondere Regelungen bleiben vorbehalten.
@@ -338,8 +335,7 @@ des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
 VRPG) vom 4. Dezember 2007 1) in der Regel zu verzinsen. Ab der zweiten Mahnung
 wird jeweils eine Mahngebühr von Fr. 35.– erhoben.
 4 Ein Zahlungsaufschub darf nur gewährt werden, wenn er die Erfüllung der Forderung nicht zusätzlich gefährdet.
-5
-Ein Erlass ist zulässig, wenn feststeht, dass die Betreibung erfolglos sein wird oder
+5 Ein Erlass ist zulässig, wenn feststeht, dass die Betreibung erfolglos sein wird oder
 die Kosten in einem offensichtlichen Missverhältnis zum ausstehenden Betrag stehen.
 Der Erlass von Forderungen aus anderen Gründen bedarf der Zustimmung des DFR,
 wenn er nicht auf einem richterlichen Entscheid beruht oder rechtsatzmässig vorgesehen ist.
@@ -349,10 +345,17 @@ Prozesse und Vergleiche bei strittigen Vermögensinteressen
 1 Die zuständigen Instanzen dürfen bis zu einem Streitwert von Fr. 250'000.– Prozesse
 führen und im Rahmen der bewilligten finanziellen Mittel Vergleiche abschliessen;
 sie können diese Kompetenz delegieren.
-2 In allen übrigen Fällen entscheidet die beauftragte Instanz.
+2
+In allen übrigen Fällen entscheidet die beauftragte Instanz.
 § 26
 Inventare
 1 Inventare geben Auskunft über Vermögenswerte mit einer mehrjährigen Nutzungsdauer und über mehrjährige Vertragsverhältnisse.
+2 Inventarisiert werden Vermögenswerte mit einem Anschaffungswert von über
+Fr. 5'000.– und Vertragsverhältnisse mit einem jährlichen Volumen von über
+Fr. 5'000.–.
+3 Die Inventur mit der Bestandesaufnahme ist mindestens einmal jährlich durchzuführen.
+4 Der Regierungsrat erlässt Weisungen zur Inventarführung und Bilanzierung von
+Vorräten.
 
 1)
 
@@ -361,15 +364,6 @@ SAR 271.200
 9
 
 612.311
-2 Inventarisiert
-
-werden Vermögenswerte mit einem Anschaffungswert von über
-Fr. 5'000.– und Vertragsverhältnisse mit einem jährlichen Volumen von über
-Fr. 5'000.–.
-3 Die Inventur mit der Bestandesaufnahme ist mindestens einmal jährlich durchzuführen.
-4 Der Regierungsrat erlässt Weisungen zur Inventarführung und Bilanzierung von
-Vorräten.
-
 6. Spezialfinanzierungen und Zuwendungen aus privaten Mitteln
 mit besonderer Zweckbindung *
 § 27
@@ -458,9 +452,10 @@ voraussehen.
 Aufgrund der Bewertung sind Massnahmen zur Chancennutzung beziehungsweise
 zur Risikoverminderung zu ergreifen. Die Entwicklung der Chancen und Risiken wird
 mit einem adäquaten Controlling abgebildet.
-3 Ein internes Kontrollsystem (IKS) ist insbesondere für die Buchführung und die finanzielle Berichterstattung zu führen. Es soll mit geeigneten und angemessenen Massnahmen das Vermögen des Kantons schützen, die zweckmässige Verwendung der
-Mittel sicherstellen, ordnungsgemässe und sichere Geschäftsprozesse bewirken sowie
-Fehler und Unregelmässigkeiten verhindern.
+3 Ein internes Kontrollsystem (IKS) ist insbesondere für die Buchführung und die finanzielle Berichterstattung zu führen. Es soll mit geeigneten und angemessenen
+Massnahmen das Vermögen des Kantons schützen, die zweckmässige Verwendung
+der Mittel sicherstellen, ordnungsgemässe und sichere Geschäftsprozesse bewirken
+sowie Fehler und Unregelmässigkeiten verhindern.
 4 Der Regierungsrat kann Weisungen zur Risikominimierung sowie zum internen
 Kontrollsystem erlassen.
 § 35
@@ -866,6 +861,7 @@ Beschluss
 08.11.2023
 08.11.2023
 08.11.2023
+27.03.2024
 
 Inkrafttreten
 01.01.2022
@@ -897,6 +893,7 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.05.2024
 
 Element
 Anhang 04
@@ -928,6 +925,7 @@ Titel 6bis.
 Anhang 02
 Anhang 03
 Anhang 04
+Anhang 01
 
 Änderung
 Inhalt geändert
@@ -956,6 +954,7 @@ geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -990,6 +989,7 @@ AGS Fundstelle
 2023/10-17
 2023/10-17
 2023/10-17
+2024/03-12
 
 15
 
@@ -1329,12 +1329,15 @@ AGS Fundstelle
 
 612.311
 Element
+Anhang 01
 Anhang 02
 
 Beschluss
+27.03.2024
 02.07.2014
 
 Inkrafttreten
+01.05.2024
 01.01.2015
 
 Anhang 02
@@ -1422,6 +1425,7 @@ Anhang 04
 01.01.2024
 
 Änderung
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1452,6 +1456,7 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2024/03-12
 2014/5-04
 2016/6-04
 2018/1-01
@@ -1484,7 +1489,7 @@ AGS Fundstelle
 17
 
 612.311
-Anhang 1 1 (Stand 1. Januar 2022)
+Anhang 1 1 (Stand: 1. Mai 2024)
 Vollzug der Aufgabenbereiche des Regierungsrats
 (§ 16 Abs. 1 VAF)
 Zustän- Aufgabenbereich
@@ -1632,7 +1637,7 @@ DFR
 
 415 Statistik
 
-Statistik Aargau
+Statistisches Amt
 
 DFR
 
