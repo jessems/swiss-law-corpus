@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2020-05-01"
-source: "https://zh.odat.ch/cc/614-108.html"
+version: "2024-05-01"
+source: "https://zh.odat.ch/cc/614-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -84,7 +84,7 @@ Der Begleitende Ausschuss
 
 <sup>2</sup> Der Kantonsrat wählt die Leiterin oder den Leiter der Finanzkontrolle auf Antrag des Regierungsrates auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.
 
-<sup>3</sup> Der Kantonsrat kann die Leiterin oder den Leiter der Finanzkontrolle bei schwerwiegenden Amtspflichtverletzungen oder bei fachlichem Ungenügen auf Antrag des Begleitenden Ausschusses vor Ablauf der Amtsdauer abwählen. Für diesen Beschluss ist die Mehrheit der Mitglieder des Kantonsrates erforderlich.
+<sup>3</sup> Der Kantonsrat kann die Leiterin oder den Leiter der Finanzkontrolle bei schwerwiegenden Amtspflichtverletzungen oder bei fachlichem Ungenügen auf Antrag des Begleitenden Ausschusses vor Ablauf der Amtsdauer abwählen. Für diesen Beschluss ist eine Mehrheit von zwei Dritteln der Mitglieder des Kantonsrates erforderlich.[^11]
 
 <sup>4</sup> Der Lohn der Leiterin oder des Leiters der Finanzkontrolle entspricht dem Höchstbetrag der obersten Lohnklasse der kantonalen Angestellten.
 
@@ -92,17 +92,17 @@ Der Begleitende Ausschuss
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Leiterin oder den Leiter sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes und vom Kantonsrat erlassene abweichende Regelungen aufgrund der besonderen Stellung der Finanzkontrolle.
 
-<sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.[^11]
+<sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.[^12]
 
 ###### § 7 Beizug von Sachverständigen
 
 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen Personal nicht gewährleistet werden kann.
 
-###### § 8[^11] Haushaltführung
+###### § 8[^12] Haushaltführung
 
-<sup>1</sup> Die Finanzkontrolle ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^12] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Finanzkontrolle ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^13] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
-<sup>2</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^12] gelten sinngemäss.
+<sup>2</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^13] gelten sinngemäss.
 
 ###### § 9[^4] Controlling und Rechnungslegung
 
@@ -202,7 +202,7 @@ Stellt die Finanzkontrolle Mängel fest, fordert sie die geprüfte Stelle zu ein
 
 <sup>2</sup> Die Finanzkontrolle kann Mängel, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berühren, formell feststellen. Sie kann den Regierungsrat, die zuständige Direktion oder das zuständige Organ der Organisation auffordern, die gebotenen Massnahmen zu treffen.
 
-###### § 21[^13]
+###### § 21[^14]
 
 ###### § 22[^4] Tätigkeitsbericht
 
@@ -246,13 +246,19 @@ Die der Finanzaufsicht durch die Finanzkontrolle unterstellten Einheiten haben M
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Staatsbeitragsgesetz vom 1. April 1990: . . .[^14]
-- b. Das Wahlgesetz vom 4. September 1983: . . .[^14]
-- c. Das Haftungsgesetz vom 14. September 1969: . . .[^14]
-- d. Das Kantonsratsgesetz vom 5. April 1981: . . .[^14]
-- e. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^14]
-- f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^14]
-- g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .[^14]
+- a. Das Staatsbeitragsgesetz vom 1. April 1990: . . .[^15]
+- b. Das Wahlgesetz vom 4. September 1983: . . .[^15]
+- c. Das Haftungsgesetz vom 14. September 1969: . . .[^15]
+- d. Das Kantonsratsgesetz vom 5. April 1981: . . .[^15]
+- e. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^15]
+- f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^15]
+- g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .[^15]
+
+# Übergangsbestimmung zur Änderung vom 12. Dezember 2022
+
+(OS 79, 157)
+
+Tritt die Änderung während der laufenden Amtsdauer der Leiterin oder des Leiters der Finanzkontrolle in Kraft, bleibt bis zum Ende der laufenden Amtsdauer das bisherige Recht anwendbar.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 56, 465.
@@ -264,10 +270,11 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^8]: Eingefügt durch G vom 26. Februar 2018 (OS 73, 356; ABl 2017-10-13). In Kraft seit 1. Januar 2019.
 [^9]: LS 211.1.
 [^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^11]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^12]: LS 611.
-[^13]: Aufgehoben durch G vom 26. Februar 2018 (OS 73, 356; ABl 2017-10-13). In Kraft seit 1. Januar 2019.
-[^14]: Text siehe OS 56, 472 ff.
-[^15]: Heute: §§ 69 f. GOG.
-[^16]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^17]: Fassung gemäss G vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
+[^11]: Fassung gemäss KRB über die Angleichung der rechtlichen Bestimmungen zur Ombudsperson, der Leiterin oder des Leiters der Finanzkontrolle und der oder des Beauftragten für den Datenschutz vom 12. Dezember 2022 (OS 79, 157; ABl 2022-07-15). In Kraft seit 1. Mai 2024.
+[^12]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^13]: LS 611.
+[^14]: Aufgehoben durch G vom 26. Februar 2018 (OS 73, 356; ABl 2017-10-13). In Kraft seit 1. Januar 2019.
+[^15]: Text siehe OS 56, 472 ff.
+[^16]: Heute: §§ 69 f. GOG.
+[^17]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^18]: Fassung gemäss G vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
