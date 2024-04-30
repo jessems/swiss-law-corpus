@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "910.200"
 title: "Standortförderungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/223158/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/240735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4613"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Standortförderung: Gesetz
 910.200
 
 Standortförderungsgesetz
-Vom 29. Juni 2006 (Stand 1. Januar 2021)
+Vom 29. Juni 2006 (Stand 1. Mai 2024)
 Der Grosse Rat des Kantons Basel-Stadt,
 in Ausführung von § 29 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.1980.01 vom 20. Dezember 2005 sowie in
 den Bericht der Wirtschafts- und Abgabekommission Nr. 05.1980.02 vom 31. Mai 2006,
@@ -40,12 +40,12 @@ Massnahmen zur Zielerreichung
 Die kantonalen Behörden berücksichtigen bei der Erfüllung aller Aufgaben die Ziele dieses Gesetzes.
 Der Regierungsrat sorgt für eine institutionalisierte interdepartementale Koordination der verschiedenen staatlichen Aufgaben im Hinblick auf die Standortförderung.
 3
-Der Regierungsrat beobachtet laufend die wirtschaftliche und gesellschaftliche Entwicklung. Er be richtet dem Grossen Rat mindestens alle vier Jahre dazu und schlägt diesem allfällige Massnahmen
+Der Regierungsrat beobachtet laufend die wirtschaftliche und gesellschaftliche Entwicklung. Er berichtet dem Grossen Rat mindestens alle vier Jahre dazu und schlägt diesem allfällige Massnahmen
 vor.
 1
 2
 
-§ 2a 2)
+§ 2a *
 
 Administrative Entlastung der Wirtschaft
 
@@ -74,10 +74,8 @@ Zu diesem Zweck kann er Institutionen, die Aufgaben gemäss Abs. 1 erfüllen, un
 1
 
 1)
-2)
 
 SG 111.100.
-§ 2a eingefügt durch GRB vom 16. 9. 2009 (wirksam seit 1. 1. 2011; Ratschlag Nr. 08.0019.03, Kommissionsbericht Nr. 08.0019.04).
 
 1
 
@@ -87,7 +85,7 @@ Standortförderung: Gesetz
 
 910.200
 
-Ergänzende Projekte zur Zielerreichung 3)
+Ergänzende Projekte zur Zielerreichung *
 
 In Ergänzung zu den §§ 2 und 3 kann der Regierungsrat kurzfristig in der Regel einmalige Projekte
 zur Entwicklung des Standorts Basel finanzieren.
@@ -104,20 +102,21 @@ Das Fondsvermögen wird auf den Zeitpunkt des Wirksamwerdens dieses Gesetzes auf
 5'000'000 festgesetzt.
 3
 Der Fonds wird aus allgemeinen Staatsmitteln geäufnet durch
-a) 4)
+a) *
 eine ordentliche jährliche Zuweisung von CHF 2'000'000,
 b)
 allfällige ausserordentliche Zuweisungen.
 1
 2
 
-Über die Entnahme von Mitteln entscheidet der Regierungsrat nach Anhörung der Finanzkommission
-des Grossen Rates.
+Über die Entnahme von Mitteln entscheidet der Regierungsrat nach Anhörung der Wirtschafts- und
+Abgabekommission des Grossen Rates. Er berichtet dieser alle zwei Jahre über die Wirkung und die
+Zielerreichung der finanzierten Massnahmen. *
 5
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen zum Standortförderungsfonds.
 4
 
-§ 5a 5)
+§ 5a *
 
 Gründung von und Beteiligung an Instituten, Organisationen und Gesellschaften zu
 Standortförderungszwecken:
@@ -126,7 +125,7 @@ Der Kanton kann zu Standortförderungszwecken im Sinne dieses Gesetzes öffentli
 privatrechtliche Institute, Organisationen und Gesellschaften gründen oder sich an solchen beteiligen.
 1
 
-§ 5b 6)
+§ 5b *
 
 Gewährung von Bürgschaften
 
@@ -140,7 +139,7 @@ Laufzeit bis zu zehn Jahre betragen.
 4
 Es besteht kein Rechtsanspruch auf die Gewährung einer Bürgschaft.
 5
-Der Regierungsrat entscheidet abschliessend über die Gewährung oder Nichtgewährung von Bürgschaften. Er kann diese Kompetenz an ein Departement oder eine von ihm gewählte Kommission dele gieren.
+Der Regierungsrat entscheidet abschliessend über die Gewährung oder Nichtgewährung von Bürgschaften. Er kann diese Kompetenz an ein Departement oder eine von ihm gewählte Kommission delegieren.
 6
 Der Regierungsrat berücksichtigt bei der Gewährung von Bürgschaften allfällige Massnahmen des
 Bundes.
@@ -151,29 +150,20 @@ Bankgeheimnisses über die gewährten Bürgschaften und die damit erzielten Resu
 Der Regierungsrat regelt das Nähere auf Verordnungsstufe.
 1
 
-3)
-4)
-5)
-6)
-
-Fassung vom 3. Juni 2020, in Kraft seit 7. Juni 2020 (KB 06.06.2020)
-§ 5 Abs. 3 lit. a in der Fassung des GRB 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031.
-§ 5a eingefügt durch GRB vom 8. 9. 2010 (wirksam seit 24. 10. 2010; Geschäftsnr. 10.0860).
-Eingefügt am 3. Juni 2020, in Kraft seit 7. Juni 2020 (KB 06.06.2020)
-
-2
-
-Standortförderung: Gesetz
-
-§ 5c 7)
-
-910.200
+§ 5c *
 
 Stadtbelebung
 
 Zum Zweck der Unterstützung von privaten Projekten und Aktionen, die die Innenstadt als attraktiven Ausgeh-, Shopping- und Tourismusstandort stärken, und sofern sie im Sinne von § 1 Abs. 3 dieses
 Gesetzes wirken, wird für die Jahre 2021-2030 ein Fonds zur Stadtbelebung mit einem Fondsvermögen von 6'000‘000 Franken eingerichtet. Die direkte Unterstützung von Einzelbetrieben ist ausgeschlossen.
+1
+
 2
+
+Standortförderung: Gesetz
+
+910.200
+
 Der Regierungsrat wählt einen Fondsrat. Der Fondsrat besteht aus maximal neun Mitgliedern, die zur
 Mehrheit Fachleute aus Gewerbe, Handel und Tourismus sind. Der Regierungsrat entscheidet auf Antrag des Fondsrats über die Verwendung der Mittel.
 3
@@ -181,7 +171,7 @@ Einzelheiten werden auf dem Verordnungsweg geregelt.
 4
 Die Bestimmungen gemäss § 5c Abs. 1 bis 3 dieses Gesetzes treten am 1. Januar 2021 in Kraft und
 gelten bis zum 31. Dezember 2030.
-1
+2
 
 § 6
 
@@ -191,8 +181,8 @@ Der Regierungsrat arbeitet im Rahmen dieses Gesetzes aktiv mit der Wirtschaft so
 und mit regionalen und lokalen Gemeinwesen im In- und Ausland zusammen. Der Regierungsrat koordiniert Massnahmen im Rahmen der Standortförderung, wo immer sinnvoll, mit dem Kanton BaselLandschaft.
 1
 
-Ia. Übergangsbestimmung zur Änderung vom 14. November 2012 8)
-§ 7 9)
+Ia. Übergangsbestimmung zur Änderung vom 14. November 2012 *
+§ 7*
 Die Zuweisung von CHF 2'000'000 erfolgt erstmals per Rechnung 2012.
 Die einmalige Zuweisung von CHF 5'000'000 aus dem Fonds zur Bekämpfung der Arbeitslosigkeit
 (Krisenfonds) erfolgt im Jahr 2012.
@@ -200,23 +190,251 @@ Die einmalige Zuweisung von CHF 5'000'000 aus dem Fonds zur Bekämpfung der Arbe
 2
 
 II. Änderung anderer Erlasse:
-Das Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 10) wird
-wie folgt geändert: 11)
+Das Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 2) wird
+wie folgt geändert: 3)
 III. Wirksamkeit
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 12)
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 4)
 
-7)
-8)
-9)
-10)
-11)
-12)
+2)
+3)
+4)
 
-Eingefügt am 9. September 2020, in Kraft seit 1. Januar 2021 (KB 12.09.2020)
-Titel eingefügt durch GRB vom 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031).
-§ 7 eingefügt durch GRB vom 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031).
 SG 835.200.
 Diese Änderungen werden hier nicht abgedruckt.
 Wirksam seit 1. 12. 2006
 
 3
+
+910.200
+
+Standortförderung: Gesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+29.06.2006
+
+01.12.2006
+
+Erlass
+
+Erstfassung
+
+KB 01.07.2006
+
+16.09.2009
+
+01.01.2011
+
+§ 2a
+
+eingefügt
+
+-
+
+08.09.2010
+
+24.10.2010
+
+§ 5a
+
+eingefügt
+
+-
+
+14.11.2012
+
+30.12.2012
+
+§ 5 Abs. 3, lit. a)
+
+geändert
+
+-
+
+14.11.2012
+
+30.12.2012
+
+Titel Ia.
+
+eingefügt
+
+-
+
+14.11.2012
+
+30.12.2012
+
+§7
+
+eingefügt
+
+-
+
+03.06.2020
+
+07.06.2020
+
+§4
+
+Titel geändert
+
+KB 06.06.2020
+
+03.06.2020
+
+07.06.2020
+
+§ 5b
+
+eingefügt
+
+KB 06.06.2020
+
+09.09.2020
+
+01.01.2021
+
+§ 5c
+
+eingefügt
+
+KB 12.09.2020
+
+17.01.2024
+
+01.05.2024
+
+§ 5 Abs. 4
+
+geändert
+
+KB 20.01.2024
+
+4
+
+910.200
+
+Standortförderung: Gesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+29.06.2006
+
+01.12.2006
+
+Erstfassung
+
+KB 01.07.2006
+
+§ 2a
+
+16.09.2009
+
+01.01.2011
+
+eingefügt
+
+-
+
+§4
+
+03.06.2020
+
+07.06.2020
+
+Titel geändert
+
+KB 06.06.2020
+
+§ 5 Abs. 3, lit. a)
+
+14.11.2012
+
+30.12.2012
+
+geändert
+
+-
+
+§ 5 Abs. 4
+
+17.01.2024
+
+01.05.2024
+
+geändert
+
+KB 20.01.2024
+
+§ 5a
+
+08.09.2010
+
+24.10.2010
+
+eingefügt
+
+-
+
+§ 5b
+
+03.06.2020
+
+07.06.2020
+
+eingefügt
+
+KB 06.06.2020
+
+§ 5c
+
+09.09.2020
+
+01.01.2021
+
+eingefügt
+
+KB 12.09.2020
+
+Titel Ia.
+
+14.11.2012
+
+30.12.2012
+
+eingefügt
+
+-
+
+§7
+
+14.11.2012
+
+30.12.2012
+
+eingefügt
+
+-
+
+5
