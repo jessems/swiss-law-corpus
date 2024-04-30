@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni (Legge sul traffico pesante, LTTP)"
 short: "LTTP"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20230901-it-xml-3.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20240501/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20240501-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,17 +14,17 @@ format: "akn"
 
 Legge federale<br>concernente una tassa sul traffico pesante<br>commisurata alle prestazioni<br>(Legge sul traffico pesante, LTTP)
 
-del 19 dicembre 1997 (Stato 1° settembre 2023)
+del 19 dicembre 1997 (Stato 1° maggio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 24septies, 36quater e 36sexies della Costituzione federale <br>nonché l’articolo 23 delle disposizioni transitorie della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale dell’11 settembre 1996[^3],
+visti gli articoli 74, 84 e 85 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale dell’11 settembre 1996[^3],
 
 decreta:
 
-# Sezione 1: Scopo e campo d’applicazione
+# Sezione 1: Disposizioni generali[^4]
 
-###### Art. 1 Scopo
+###### Art. 1 ... [^5]
 
 <sup>1</sup> La tassa sul traffico pesante commisurata alle prestazioni (tassa) deve far sì che, a lungo termine, il traffico pesante copra i costi d’infrastruttura ad esso imputabili e quelli a carico della collettività, in quanto esso non compensi già tali costi con altre prestazioni o tasse.
 
@@ -35,9 +35,7 @@ La tassa contribuisce inoltre a:
 - a. migliorare le condizioni quadro della ferrovia sul mercato dei trasporti;
 - b. incrementare il trasporto delle merci per ferrovia.
 
-###### Art. 2 Campo d’applicazione
-
-La tassa è riscossa per l’utilizzazione delle strade pubbliche.
+###### Art. 2[^6]
 
 # Sezione 2: Obbligo fiscale
 
@@ -51,19 +49,38 @@ La tassa è riscossa sui veicoli pesanti a motore e i rimorchi immatricolati in 
 
 <sup>2</sup> I veicoli adibiti al trasporto di persone sono sottoposti a tassa forfettaria. La tassa annua non supera 5000 franchi. Il Consiglio federale può graduarla secondo le categorie di veicoli.
 
-<sup>3</sup> I tragitti effettuati in traffico combinato non accompagnato danno diritto a una restituzione forfettaria. Il Consiglio federale disciplina i dettagli.[^4]
+<sup>3</sup> I tragitti effettuati in traffico combinato non accompagnato danno diritto a una restituzione forfettaria. Il Consiglio federale disciplina i dettagli.[^7]
 
 ###### Art. 5 Persone assoggettate al pagamento della tassa
 
 <sup>1</sup> È assoggettato al pagamento della tassa il detentore; nel caso di veicoli esteri è assoggettato anche il conducente.
 
-<sup>2</sup> Il Consiglio federale può dichiarare altre persone solidalmente responsabili.
+<sup>2</sup> Per i rimorchi trainati è assoggettato al pagamento della tassa il detentore del veicolo a motore.[^8]
+
+###### Art. 5a[^9] Responsabilità solidale
+
+<sup>1</sup>
+
+Se il detentore di un veicolo a motore è insolvibile o è stato diffidato invano, il proprietario, il locatore e il fornitore del leasing del veicolo sono solidalmente responsabili:
+
+- a. della tassa per il veicolo a motore;
+- b. della tassa per i rimorchi trainati; e
+- c. degli eventuali interessi ed emolumenti dovuti.
+
+<sup>2</sup> Tali persone non sono solidalmente responsabili se prima della conclusione del contratto l’Ufficio federale della dogana e della sicurezza dei confini (UDSC) conferma, su richiesta, che il detentore del veicolo non è insolvibile né è stato diffidato invano.
+
+<sup>3</sup>
+
+Se constata a posteriori che il detentore è insolvibile o è stato diffidato invano e se intende assoggettare alla responsabilità solidale la persona solidamente responsabile di cui al capoverso 1, l’UDSC comunica per scritto a tale persona che essa è solidalmente responsabile delle tasse future nonché degli eventuali interessi ed emolumenti dovuti per il veicolo salvo che:
+
+- a. essa disdica il contratto entro 60 giorni; o
+- b. tutte le tasse e gli eventuali interessi ed emolumenti dovuti per il veicolo siano interamente pagati entro 60 giorni.
 
 # Sezione 3: Basi di calcolo della tassa
 
 ###### Art. 6 Principio
 
-<sup>1</sup> La tassa è calcolata in base al peso totale massimo autorizzato del veicolo e ai chilometri percorsi.
+<sup>1</sup> La tassa è calcolata in base al peso totale massimo autorizzato del veicolo e ai chilometri percorsi nel territorio doganale.[^10]
 
 <sup>2</sup> Nel caso di veicoli combinati, il peso totale massimo autorizzato dei veicoli trattori può essere utilizzato come base di calcolo della tassa.
 
@@ -113,23 +130,59 @@ All’introduzione della tassa e ad ogni aumento della tariffa il Consiglio fede
 
 <sup>2</sup> Esso può avvalersi della collaborazione dei Cantoni e di organizzazioni private.
 
-<sup>3</sup> La Confederazione versa contributi ai Cantoni per finanziare i controlli sul traffico pesante.[^5]
+<sup>3</sup> La Confederazione versa contributi ai Cantoni per finanziare i controlli sul traffico pesante.[^11]
 
-###### Art. 11 Determinazione della prestazione chilometrica assoggettata alla tassa
+###### Art. 11[^12] Determinazione dei chilometri percorsi
 
-<sup>1</sup> La persona assoggettata alla tassa deve collaborare alla determinazione della prestazione chilometrica.
+<sup>1</sup> La persona assoggettata al pagamento della tassa collabora alla determinazione dei chilometri percorsi. Il tragitto percorso è determinato manualmente o automaticamente e dichiarato all’UDSC.
 
-<sup>2</sup> Il Consiglio federale può prescrivere l’installazione di dispositivi speciali o altri mezzi ausiliari, a prova di manipolazione, per la rilevazione della prestazione chilometrica. Per quanto possibile, tali dispositivi devono essere intercambiabili con i dispositivi prescritti nell’UE.
+<sup>2</sup> Il Consiglio federale stabilisce le modalità di determinazione dei chilometri percorsi. Può prescrivere l’installazione e l’utilizzo di dispositivi o di altri mezzi ausiliari, a prova di manipolazione, per la determinazione dei chilometri percorsi come parte di un sistema di rilevazione automatizzato (sistema di rilevazione nel veicolo). Stabilisce le condizioni da soddisfare affinché nel territorio doganale possano essere utilizzati dispositivi e altri mezzi ausiliari autorizzati nell’Unione europea (UE) per la determinazione dei chilometri percorsi.
 
 <sup>3</sup> In mancanza di indicazioni idonee o di documenti, la tassa può essere imposta d’ufficio.
 
-<sup>4</sup> L’importo della tassa può essere stabilito sotto forma di decisione individuale automatizzata ai sensi dell’articolo 21 della legge federale del 25 settembre 2020[^6] sulla protezione dei dati.[^7]
+<sup>4</sup> Se il Consiglio federale ha prescritto l’installazione e l’utilizzo di un sistema di rilevazione nel veicolo, la persona assoggettata al pagamento della tassa garantisce che tale sistema venga messo in funzione nel veicolo al quale è destinato. Durante la corsa il sistema deve essere ininterrottamente in funzione.
+
+###### Art. 11a[^13] Fornitore di servizi per la determinazione dei chilometri percorsi
+
+<sup>1</sup> Il Consiglio federale può incaricare un fornitore di servizi (fornitore incaricato) di prestare alle persone assoggettate al pagamento della tassa un servizio per la determinazione dei chilometri percorsi.
+
+<sup>2</sup> Il Consiglio federale può autorizzare altri fornitori di servizi a determinare i chilometri percorsi (fornitori autorizzati). Stabilisce le condizioni per l’autorizzazione.
+
+<sup>3</sup> Per la determinazione dei chilometri percorsi la persona assoggettata al pagamento della tassa deve ricorrere al servizio del fornitore incaricato oppure di un fornitore autorizzato. Se sceglie il fornitore incaricato, quest’ultimo è tenuto a fornire il proprio servizio.
+
+<sup>4</sup> L’UDSC stabilisce le prescrizioni tecniche e operative che i fornitori devono soddisfare. Per l’installazione e l’utilizzo di sistemi di rilevazione nei veicoli può dichiarare applicabili le prescrizioni tecniche e operative dell’UE.
+
+###### Art. 11b[^14] Obblighi del fornitore incaricato e dei fornitori autorizzati
+
+<sup>1</sup>
+
+Il fornitore incaricato e i fornitori autorizzati collaborano nell’ambito della riscossione della tassa:
+
+- a. registrando le persone assoggettate al pagamento della tassa e i veicoli per i quali queste ultime devono versare la tassa;
+- b. fornendo alla persona assoggettata al pagamento della tassa, se necessario, un sistema di rilevazione nel veicolo;
+- c. determinando il tragitto percorso dai veicoli;
+- d. trasmettendo all’UDSC i dati necessari per la riscossione della tassa (dichiarazione);
+- e. versando, nella misura in cui sia da loro dovuta, la tassa all’UDSC entro il termine di pagamento.
+
+<sup>2</sup> Il fornitore incaricato non può esercitare attività economiche diverse da quelle previste dalla presente legge.
+
+<sup>3</sup> L’autorizzazione può essere vincolata ad altre condizioni.
+
+<sup>4</sup> Per i servizi che prestano a favore dell’UDSC i fornitori possono ricevere una controprestazione. Il Dipartimento federale delle finanze ne stabilisce l’importo per i fornitori autorizzati. Può prevedere un emolumento di riscossione.
 
 ###### Art. 12 Inizio e fine dell’obbligo fiscale
 
 <sup>1</sup> Per i veicoli svizzeri, l’obbligo fiscale inizia il giorno dell’immatricolazione ufficiale del veicolo e termina il giorno della restituzione delle targhe di controllo o dell’annullamento della licenza di circolazione.
 
-<sup>2</sup> Per i veicoli esteri, l’obbligo fiscale inizia con l’entrata nel territorio svizzero e termina al più tardi con l’uscita. Il credito fiscale diventa esigibile al più tardi al momento dell’uscita dalla Svizzera.
+<sup>2</sup> Per i veicoli esteri, l’obbligo fiscale inizia con l’entrata nel territorio doganale e termina al più tardi con l’uscita dal territorio doganale.[^15]
+
+###### Art. 12a[^16] Nascita del debito fiscale
+
+Il debito fiscale nasce all’inizio della corsa nel territorio doganale. Diventa esigibile dal momento della sua nascita.
+
+###### Art. 12b[^17] Estinzione del debito fiscale in caso di veicoli esteri
+
+Il debito fiscale per i veicoli esteri per i quali si è ricorso al servizio di un fornitore autorizzato si estingue al momento del pagamento della tassa all’UDSC.
 
 ###### Art. 13 Periodo fiscale
 
@@ -139,17 +192,24 @@ La tassa è riscossa almeno una volta all’anno.
 
 <sup>1</sup> Il Consiglio federale può prevedere pagamenti anticipati, prestazioni di garanzia, provvedimenti cautelativi e procedure semplificate.
 
-<sup>2</sup> L’articolo 76 della legge del 18 marzo 2005[^8] sulle dogane concernente la garanzia dei crediti doganali si applica per analogia.[^9]
+<sup>2</sup> L’articolo 76 della legge del 18 marzo 2005[^18] sulle dogane concernente la garanzia dei crediti doganali si applica per analogia.[^19]
 
-<sup>3</sup> Le decisioni passate in giudicato relative al credito fiscale sono parificate alle sentenze esecutive di cui agli articoli 80 segg. della legge federale dell’11 aprile 1889[^10] sull’esecuzione e sul fallimento.
+<sup>3</sup> Le decisioni passate in giudicato relative al credito fiscale sono parificate alle sentenze esecutive di cui agli articoli 80 segg. della legge federale dell’11 aprile 1889[^20] sull’esecuzione e sul fallimento.
 
-###### Art. 14a[^11] Rifiuto e revoca della licenza di circolazione e delle targhe di controllo
+###### Art. 14a[^21] Misure amministrative
 
-La licenza di circolazione e le targhe di controllo sono rifiutate o ritirate quando:
+<sup>1</sup>
 
-- a. la tassa non è stata pagata e il detentore è stato invano diffidato;
-- b. i pagamenti anticipati, le prestazioni di garanzie e i provvedimenti cautelativi non sono avvenuti e il detentore è stato invano diffidato;
-- c. il veicolo non è equipaggiato con l’apparecchio di rilevazione prescritto per la riscossione della tassa.
+Su richiesta dell’UDSC, l’autorità cantonale competente per l’ammissione alla circolazione rifiuta o revoca la licenza di circolazione e ritira le targhe di controllo per un veicolo svizzero per il quale, dopo diffida infruttuosa del suo detentore:
+
+- a. la tassa non è stata pagata;
+- b. i pagamenti anticipati e le prestazioni di garanzie non sono avvenuti;
+- c. ai fini della determinazione dei chilometri percorsi non viene utilizzato uno dei sistemi di rilevazione nel veicolo prescritti;
+- d. un sistema di rilevazione nel veicolo difettoso non viene né riparato né sostituito.
+
+<sup>2</sup> Se il rifiuto o la revoca riguarda soltanto un veicolo determinato, le targhe trasferibili possono continuare a essere utilizzate per i veicoli non interessati dalla misura.
+
+<sup>3</sup> Se per un veicolo svizzero o estero è soddisfatta una delle condizioni di cui al capoverso 1, l’UDSC può negare il proseguimento della corsa o sequestrare il veicolo.
 
 ###### Art. 15 Prescrizione
 
@@ -169,7 +229,7 @@ La licenza di circolazione e le targhe di controllo sono rifiutate o ritirate qu
 
 <sup>3</sup> Gli organi amministrativi della Confederazione e dei Cantoni che nell’adempimento della loro attività di servizio constatano un’infrazione o ne vengono a conoscenza, sono tenuti a denunciarla all’autorità competente per la tassazione.
 
-<sup>4</sup> L’assistenza in materia penale tra le autorità federali e cantonali si fonda sull’articolo 30 della legge federale del 22 marzo 1974[^12] sul diritto penale amministrativo.
+<sup>4</sup> L’assistenza in materia penale tra le autorità federali e cantonali si fonda sull’articolo 30 della legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo.
 
 ###### Art. 17 Condono della tassa
 
@@ -181,13 +241,25 @@ La licenza di circolazione e le targhe di controllo sono rifiutate o ritirate qu
 
 I dati relativi alle prestazioni chilometriche possono essere utilizzati a fini statistici nel rispetto della protezione dei dati.
 
+# Sezione 4a:[^23] Controlli
+
+###### Art. 18a Principio
+
+<sup>1</sup> L’UDSC effettua controlli per verificare la collaborazione alla riscossione della tassa.
+
+<sup>2</sup> Può effettuare i controlli in modo automatizzato.
+
+###### Art. 18b Controllo del tragitto percorso
+
+L’UDSC può utilizzare i dati del tachigrafo per controllare se i chilometri percorsi calcolati in base al tragitto indicato nella dichiarazione corrispondono a quelli effettivi.
+
 # Sezione 5: Impiego della tassa
 
-###### Art. 19 Impiego della tassa da parte della Confederazione e dei Cantoni[^13]
+###### Art. 19 Impiego della tassa da parte della Confederazione e dei Cantoni[^24]
 
 <sup>1</sup> Un terzo dei proventi netti è assegnato ai Cantoni come spesa vincolata e due terzi restano alla Confederazione.
 
-<sup>2</sup> La Confederazione impiega la sua quota innanzitutto per finanziare i grandi progetti ferroviari di cui all’articolo 23 delle disposizioni transitorie della Costituzione federale[^14] e per compensare i costi non coperti del traffico stradale da essa sopportati.
+<sup>2</sup> La Confederazione impiega la sua quota innanzitutto per finanziare i grandi progetti ferroviari di cui all’articolo 23 delle disposizioni transitorie della Costituzione federale[^25] e per compensare i costi non coperti del traffico stradale da essa sopportati.
 
 <sup>3</sup> I Cantoni impiegano la loro quota innanzitutto per compensare i costi non coperti del traffico stradale da essi sopportati.
 
@@ -200,29 +272,55 @@ La ripartizione della quota dei Cantoni secondo il capoverso 1 considera le ripe
 - c. la popolazione cantonale;
 - d. l’imposizione fiscale dei veicoli a motore.
 
-###### Art. 19a[^15] Impiego dei mezzi ricavati dall’aumento della tassa a partire dal 2008
+###### Art. 19a[^26] Impiego dei mezzi ricavati dall’aumento della tassa a partire dal 2008
 
-I mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento della tassa sono impiegati per versare contributi per il mantenimento del sostrato qualitativo delle strade principali nelle regioni di montagna e nelle regioni periferiche secondo l’articolo 14 della legge federale del 22 marzo 1985[^16] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo.
+I mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento della tassa sono impiegati per versare contributi per il mantenimento del sostrato qualitativo delle strade principali nelle regioni di montagna e nelle regioni periferiche secondo l’articolo 14 della legge federale del 22 marzo 1985[^27] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo.
 
 # Sezione 6: Disposizioni penali e rimedi giuridici
 
-###### Art. 20 Messa in pericolo o sottrazione della tassa
+###### Art. 19b[^28] Infrazioni fiscali
 
-<sup>1</sup> Chiunque intenzionalmente sottrae o mette in pericolo la tassa, procura a sé o ad altri un indebito profitto o compromette la procedura di tassazione legale, ottiene indebitamente una riduzione o un rimborso oppure fornisce dati inesatti in una domanda di rimborso, è punito con la multa fino al quintuplo della tassa sottratta o messa in pericolo o dell’indebito profitto. In caso di negligenza, la multa può raggiungere il triplo della tassa sottratta o messa in pericolo o dell’indebito profitto. Sono fatti salvi gli articoli 14–16 della legge federale del 22 marzo 1974[^17] sul diritto penale amministrativo. La multa minima ammonta a 100 franchi.
+Sono considerate infrazioni fiscali:
 
-<sup>2</sup> Se non può essere calcolato esattamente, l’importo della tassa messa in pericolo o sottratta è stimato.
+- a. la sottrazione della tassa;
+- b. la messa in pericolo della tassa.
 
-<sup>3</sup> Il tentativo e la complicità sono punibili.
+###### Art. 20[^29] Sottrazione della tassa
 
-<sup>4</sup> Se un atto costituisce contemporaneamente una sottrazione o messa in pericolo della tassa e un’infrazione ad altre disposizioni federali sulle tasse perseguibile da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) oppure un’infrazione doganale, si applica la pena corrispondente all’infrazione più grave; la pena è adeguatamente aumentata.[^18]
+<sup>1</sup>
 
-<sup>5</sup> Il fatto di omettere per negligenza di dichiarare il rimorchio a un apparecchio di rilevazione che funziona correttamente è esente da pena.[^19]
+È punito con la multa fino al quintuplo della tassa sottratta o del profitto fiscale indebito chiunque, intenzionalmente:
 
-###### Art. 21[^20]
+- a. omettendo la dichiarazione, procedendo a occultamenti, presentando una dichiarazione inesatta, non mettendo in funzione il sistema di rilevazione nel veicolo o in qualsiasi altro modo, sottrae tutta o parte della tassa; o
+- b. procaccia altrimenti a sé o a un terzo un profitto fiscale indebito.
 
-###### Art. 22[^21] Perseguimento penale da parte dell’UDSC
+<sup>2</sup> Se ha agito per negligenza, l’autore è punito con la multa fino al triplo della tassa sottratta o del profitto fiscale indebito.
 
-L’UDSC persegue e giudica le infrazioni conformemente alla legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo..
+<sup>3</sup> Il tentativo è punibile.
+
+<sup>4</sup> Se non possono essere determinati esattamente, la tassa sottratta o il profitto fiscale indebito sono stimati nell’ambito del procedimento amministrativo.
+
+###### Art. 20a[^30] Messa in pericolo della tassa mediante violazione degli obblighi procedurali
+
+<sup>1</sup>
+
+È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente:
+
+- a. non mette in funzione il sistema di rilevazione nel veicolo prima dell’inizio della corsa nel territorio doganale;
+- b. non mette in funzione il sistema di rilevazione nel veicolo a motore al quale esso è destinato;
+- c. non tiene ininterrottamente in funzione il sistema di rilevazione nel veicolo durante la corsa;
+- d. non dichiara correttamente nel sistema di rilevazione nel veicolo un rimorchio trainato;
+- e. omette la dichiarazione, presenta una dichiarazione inesatta, non trasmette i dati determinanti per la verifica della riscossione della tassa o non li trasmette correttamente.
+
+<sup>2</sup> Se ha agito per negligenza, l’autore è punito con la multa fino a 10 000 franchi.
+
+###### Art. 21[^31]
+
+###### Art. 22[^32] Perseguimento penale
+
+<sup>1</sup> Le infrazioni fiscali alla presente legge sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^33] sul diritto penale amministrativo.
+
+<sup>2</sup> L’UDSC è l’autorità di perseguimento e giudizio.
 
 ###### Art. 23 Rimedi giuridici
 
@@ -230,21 +328,31 @@ L’UDSC persegue e giudica le infrazioni conformemente alla legge federale del 
 
 <sup>2</sup> Per quanto l’esecuzione spetti alle autorità doganali, le decisioni dell’ufficio doganale possono essere impugnate entro 30 giorni dinanzi alla Direzione generale delle dogane.
 
-<sup>3</sup> Le decisioni d’imposizione di primo grado della Direzione generale delle dogane possono essere impugnate entro 30 giorni mediante opposizione.[^23]
+<sup>3</sup> Le decisioni d’imposizione di primo grado della Direzione generale delle dogane possono essere impugnate entro 30 giorni mediante opposizione.[^34]
 
-<sup>4</sup> Per il rimanente, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^24]
+<sup>4</sup> Per il rimanente, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^35]
+
+###### Art. 23a[^36] Contestazione della fatturazione in caso di ricorso al servizio di un fornitore del SET
+
+<sup>1</sup> Se considera errata la fatturazione emessa da un fornitore autorizzato del sistema europeo per la riscossione elettronica delle tasse sull’uso delle strade (fornitore del SET), la persona assoggettata al pagamento della tassa può contestare la fattura al fornitore del SET entro il termine di opposizione. Il fornitore del SET è tenuto a verificare la contestazione. Qualora il trattamento della contestazione non rientri nella sua competenza, la trasmette all’UDSC.
+
+<sup>2</sup> Il termine di opposizione contro la tassazione è considerato rispettato con la presentazione della contestazione presso il fornitore del SET.
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 24 Diritto previgente: abrogazione
 
-<sup>1</sup> La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione federale[^25] è abrogata in base al capoverso 8 di tale articolo.
+<sup>1</sup> La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione federale[^37] è abrogata in base al capoverso 8 di tale articolo.
 
-<sup>2</sup> Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 1994[^26] concernente la tassa sul traffico pesante.
+<sup>2</sup> Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 1994[^38] concernente la tassa sul traffico pesante.
 
-###### Art. 25 Disposizione transitoria
+###### Art. 25[^39]
 
-Fino all’entrata in vigore di una base costituzionale per l’impiego della tassa ai sensi dell’articolo 19 capoverso 2, l’impiego dei proventi della tassa sul traffico pesante avviene in base all’articolo 36<sup>quater</sup> della Costituzione federale[^27].
+###### Art. 25a[^40] Disposizione transitoria della modifica del 17 marzo 2023
+
+<sup>1</sup> Ai veicoli che all’entrata in vigore della modifica del 17 marzo 2023 sono equipaggiati con un apparecchio di rilevazione precedente si applica il diritto anteriore. A partire al più tardi dal 1° gennaio 2025 per tali veicoli occorre ricorrere al servizio del fornitore incaricato o di un fornitore autorizzato secondo il nuovo diritto.
+
+<sup>2</sup> Le procedure pendenti all’entrata in vigore della modifica del 17 marzo 2023 sono concluse secondo il diritto anteriore.
 
 ###### Art. 26 Referendum ed entrata in vigore
 
@@ -252,35 +360,48 @@ Fino all’entrata in vigore di una base costituzionale per l’impiego della ta
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2001[^28] <br>art. 11 cpv. 2: 1° febbraio 2000[^29]<br>art. 23: 1° aprile 2000[^30]
+Data dell’entrata in vigore: 1° gennaio 2001[^41] <br>art. 11 cpv. 2: 1° febbraio 2000[^42]<br>art. 23: 1° aprile 2000[^43]
 
-[^1]: [CS 1 3; RU 1971 905; 1994 1096, 1101; 1999 742]. A queste disp. corrispondono ora gli art. 74, 84, 85 e 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
-[^2]: Nuovo testo giusta l’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
+[^1]: RS 101
+[^2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^3]: FF 1996 V 407
-[^4]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
-[^5]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
-[^6]: RS 235.1
-[^7]: Introdotto dall’all. 1 n. II 53 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^8]: RS 631.0
-[^9]: Nuovo testo giusta l’all. n. 11 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^10]: RS 281.1
-[^11]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^12]: RS 313.0
-[^13]: Introdotto dall’all. n. II 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^14]: [CS 1 3; RU 1999 742]. Vedi ora l’art. 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
-[^15]: Introdotto dall’all. n. II 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^16]: RS 725.116.2
-[^17]: RS 313.0
-[^18]: Nuovo testo giusta il n. I 24 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^19]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^20]: Abrogato dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, con effetto dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^21]: Nuovo testo giusta il n. I 24 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^4]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^5]: Abrogata dal n. I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^6]: Abrogato dal n. I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^7]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
+[^8]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^9]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^10]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^11]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
+[^12]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^13]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^14]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^15]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^16]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^17]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^18]: RS 631.0
+[^19]: Nuovo testo giusta l’all. n. 11 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^20]: RS 281.1
+[^21]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, (RU 2008 765; FF 2006 8743). Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^22]: RS 313.0
-[^23]: Nuovo testo giusta il n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^24]: Nuovo testo giusta l’all. n. 56 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^25]: [CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del 18 apr. 1999 (RS 101).
-[^26]: [RU 1994 2509; 1995 4425 all. 1 n. II 12; 1998 1796 art. 1 n. 19; 1999 1750, 3385]
-[^27]: [CS 1 3; RU 1994 1096]. Vedi ora l’art. 85 della Cost. federale del 18 apr. 1999 (RS 101).
-[^28]: O del 6 mar. 2000 (RU 2000 1169).
-[^29]: DCF del 23 dic. 1999.
-[^30]: O del 6 mar. 2000 (RU 2000 1169).
+[^23]: Introdotta dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^24]: Introdotto dall’all. n. II 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^25]: [CS 1 3; RU 1999 742]. Vedi ora l’art. 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
+[^26]: Introdotto dall’all. n. II 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^27]: RS 725.116.2
+[^28]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^29]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^30]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^31]: Abrogato dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, con effetto dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^32]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^33]: RS 313.0
+[^34]: Nuovo testo giusta il n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^35]: Nuovo testo giusta l’all. n. 56 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^36]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^37]: [CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del 18 apr. 1999 (RS 101).
+[^38]: [RU 1994 2509; 1995 4425 all. 1 n. II 12; 1998 1796 art. 1 n. 19; 1999 1750, 3385]
+[^39]: Abrogato dal n. I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^40]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^41]: O del 6 mar. 2000 (RU 2000 1169).
+[^42]: DCF del 23 dic. 1999.
+[^43]: O del 6 mar. 2000 (RU 2000 1169).

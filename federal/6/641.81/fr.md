@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)"
 short: "LRPL"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2000-24-20230901-fr-xml-3.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-2000-24-20240501-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,17 @@ Loi fédérale<br>concernant une redevance sur le trafic des poids lourds liée 
 
 (Loi relative à une redevance sur le trafic des poids lourds, LRPL)
 
-du 19 décembre 1997 (État le 1<sup>er</sup> septembre 2023)
+du 19 décembre 1997 (État le 1<sup>er</sup> mai 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 24<sup>septies</sup>, 36<sup>quater</sup> et 36<sup>sexies</sup> de la constitution, ainsi que l’art. 23 des dispositions transitoires de la constitution[^1],[^2]<br>vu le message du Conseil fédéral du 11 septembre 1996[^3],
+vu les art. 74, 84 et 85 de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 11 septembre 1996[^3],
 
 arrête:
 
-# Section 1 But et champ d’application
+# Section 1 Dispositions générales[^4]
 
-###### Art. 1 But
+###### Art. 1 ...[^5]
 
 <sup>1</sup> La redevance sur le trafic des poids lourds liée aux prestations (redevance) doit assurer la couverture à long terme des coûts d’infrastructure et des coûts occasionnés à la collectivité par ce trafic, dans la mesure où celui-ci ne compense pas ces coûts par d’autres prestations ou redevances.
 
@@ -37,9 +37,7 @@ L’introduction de cette redevance doit par ailleurs contribuer à:
 - a. améliorer les conditions-cadre du chemin de fer sur le marché des transports;
 - b. acheminer davantage de marchandises par le rail.
 
-###### Art. 2 Champ d’application
-
-La redevance est perçue pour l’ensemble du réseau routier public suisse.
+###### Art. 2[^6]
 
 # Section 2 Assujettissement à la redevance
 
@@ -53,19 +51,38 @@ La redevance est perçue sur les véhicules lourds immatriculés en Suisse ou à
 
 <sup>2</sup> Pour le transport des personnes par véhicules lourds, la redevance est forfaitaire. Elle se monte à 5000 francs par année au plus. Le Conseil fédéral peut l’échelonner en fonction des différentes catégories de véhicules.
 
-<sup>3</sup> Les trajets effectués dans le trafic combiné non accompagné donnent droit à un remboursement forfaitaire. Le Conseil fédéral règle les modalités.[^4]
+<sup>3</sup> Les trajets effectués dans le trafic combiné non accompagné donnent droit à un remboursement forfaitaire. Le Conseil fédéral règle les modalités.[^7]
 
 ###### Art. 5 Personnes assujetties
 
 <sup>1</sup> L’assujetti est le détenteur du véhicule; pour les véhicules étrangers, le conducteur est également assujetti.
 
-<sup>2</sup> Le Conseil fédéral peut déclarer d’autres personnes solidairement responsables.
+<sup>2</sup> Pour les remorques tractées, l’assujetti est le détenteur du véhicule à moteur.[^8]
+
+###### Art. 5a[^9] Responsabilité solidaire
+
+<sup>1</sup>
+
+Lorsque le détenteur d’un véhicule automobile est insolvable ou qu’il a été mis en demeure sans effet, le propriétaire, le loueur ou le donneur de leasing du véhicule sont solidairement responsables du paiement:
+
+- a. de la redevance du véhicule à moteur;
+- b. de celle des remorques tractées, et
+- c. des intérêts et émoluments qui en résultent.
+
+<sup>2</sup> Ces personnes ne sont pas solidairement responsables si l’Office fédéral de la douane et de la sécurité des frontières (OFDF) leur a sur demande confirmé, avant la conclusion du contrat, que le détenteur du véhicule n’était pas insolvable et n’avait pas été mis en demeure sans effet par le passé.
+
+<sup>3</sup>
+
+Si l’OFDF constate a posteriori que le détenteur est insolvable ou a été mis en demeure sans effet et qu’il envisage d’actionner la personne solidairement responsable au sens de l’al. 1, il informe cette personne par écrit que celle-ci est solidairement responsable du paiement des redevances futures ainsi que des intérêts et émoluments éventuels concernant ce véhicule:
+
+- a. si elle ne résilie pas le contrat dans un délai de 60 jours, ou
+- b. si toutes les redevances dues pour ce véhicule ainsi que les intérêts et émoluments éventuels ne sont pas payés intégralement dans les 60 jours.
 
 # Section 3 Bases de calcul de la redevance
 
 ###### Art. 6 Principe
 
-<sup>1</sup> La redevance est calculée sur la base du poids total autorisé du véhicule et du kilométrage.
+<sup>1</sup> La redevance est calculée sur la base du poids total autorisé du véhicule et des kilomètres parcourus sur le territoire douanier.[^10]
 
 <sup>2</sup> Dans le cas des ensembles de véhicules, le poids de l’ensemble autorisé pour le véhicule tracteur peut servir de référence.
 
@@ -115,23 +132,59 @@ Pour l’introduction de la redevance et l’adaptation des tarifs, le Conseil f
 
 <sup>2</sup> Il peut requérir l’aide des cantons et d’organismes privés.
 
-<sup>3</sup> La Confédération verse des contributions aux cantons pour les contrôles du trafic des poids lourds.[^5]
+<sup>3</sup> La Confédération verse des contributions aux cantons pour les contrôles du trafic des poids lourds.[^11]
 
-###### Art. 11 Établissement du kilométrage
+###### Art. 11[^12] Établissement des kilomètres parcourus
 
-<sup>1</sup> L’assujetti est tenu de collaborer à l’établissement du kilométrage.
+<sup>1</sup> L’assujetti est tenu de coopérer à l’établissement des kilomètres parcourus. Le trajet parcouru doit être établi de manière automatisée ou manuelle et déclaré à l’OFDF.
 
-<sup>2</sup> Le Conseil fédéral peut prescrire le montage d’appareils ou le recours à d’autres instruments permettant une saisie infaillible du kilométrage. Dans la mesure du possible, les appareils installés doivent être compatibles avec les équipements prescrits par l’UE.
+<sup>2</sup> Le Conseil fédéral définit le mode d’établissement des kilomètres parcourus. Il peut prescrire l’installation et l’utilisation d’appareils ou d’autres moyens auxiliaires infalsifiables comme éléments d’un système de saisie automatisé (système de saisie embarqué). Il fixe les conditions requises pour que les appareils et autres moyens auxiliaires agréés dans l’Union européenne (UE) puissent être utilisés sur le territoire douanier pour établir les kilomètres parcourus.
 
 <sup>3</sup> En l’absence d’indications fiables ou de pièces comptables, les assujettis peuvent être taxés d’office.
 
-<sup>4</sup> La taxation d’office peut intervenir sous la forme d’une décision individuelle automatisée selon l’art. 21 de la loi fédérale du 25 septembre 2020 sur la protection des données[^6].[^7]
+<sup>4</sup> Si le Conseil fédéral a prescrit l’installation et l’utilisation d’un système de saisie embarqué, l’assujetti à la redevance doit s’assurer que le système de saisie embarqué est mis en service dans le véhicule auquel il est destiné. Ce système doit être maintenu en service sans interruption durant le trajet.
+
+###### Art. 11a[^13] Prestataire de services pour établir les kilomètres parcourus
+
+<sup>1</sup> Le Conseil fédéral peut charger un prestataire de services (prestataire mandaté) de fournir aux assujettis un service pour établir les kilomètres parcourus.
+
+<sup>2</sup> Il peut agréer d’autres prestataires (prestataires agréés) pour établir les kilomètres parcourus. Il fixe les conditions d’obtention de l’agrément.
+
+<sup>3</sup> L’assujetti à la redevance doit recourir au prestataire mandaté ou à un prestataire agréé pour établir les kilomètres parcourus. S’il choisit le prestataire mandaté, celui-ci est tenu de lui fournir son service.
+
+<sup>4</sup> L’OFDF définit les critères techniques et opérationnels que le prestataire doit respecter. Il peut déclarer applicables des critères techniques et opérationnels de l’UE pour l’installation et l’utilisation de systèmes de saisie embarqués.
+
+###### Art. 11b[^14] Obligations du prestataire mandaté et des prestataires agréés
+
+<sup>1</sup>
+
+Le prestataire mandaté et les prestataires agréés doivent coopérer à la perception de la redevance:
+
+- a. en enregistrant les assujettis et les véhicules pour lesquelles ceux-ci doivent s’acquitter de la redevance;
+- b. en remettant à l’assujetti, si nécessaire, un système de saisie embarqué;
+- c. en établissant le trajet parcouru par les véhicules;
+- d. en transmettant à l’OFDF les données nécessaires pour la perception de la redevance (déclaration);
+- e. en s’acquittant de la redevance auprès de l’OFDF dans le délai de paiement, dans la mesure où ils sont redevables de la redevance.
+
+<sup>2</sup> Le prestataire mandaté ne peut exercer des activités économiques autres que celles qui sont prévues dans la présente loi.
+
+<sup>3</sup> L’agrément peut être assorti d’autres charges.
+
+<sup>4</sup> Les prestataires peuvent toucher une compensation pour les prestations qu’ils fournissent à l’OFDF. Le Département fédéral des finances en fixe le montant pour les prestataires agréés. Il peut prévoir une commission de perception.
 
 ###### Art. 12 Naissance et extinction de l’obligation fiscale
 
 <sup>1</sup> L’obligation fiscale relative aux véhicules suisses naît le jour de l’admission du véhicule à la circulation. Elle s’éteint le jour où les plaques d’immatriculation sont restituées ou le permis de circulation annulé.
 
-<sup>2</sup> L’obligation fiscale relative aux véhicules étrangers naît lors de leur entrée sur le territoire suisse et s’éteint au plus tard lors de leur sortie. La créance fiscale devient exigible au plus tard au moment de la sortie de Suisse.
+<sup>2</sup> L’obligation fiscale relative aux véhicules étrangers naît lors de leur entrée sur le territoire douanier et s’éteint au plus tard lors de leur sortie du territoire douanier.[^15]
+
+###### Art. 12a[^16] Naissance de la dette fiscale
+
+La dette fiscale naît au début du trajet sur le territoire douanier. Elle est exigible dès sa naissance.
+
+###### Art. 12b[^17] Extinction de la dette fiscale pour les véhicules étrangers
+
+La dette fiscale relative aux véhicules étrangers pour lesquels le service d’un prestataire agréé est utilisé s’éteint lorsque la redevance est payée à l’OFDF.
 
 ###### Art. 13 Période fiscale
 
@@ -141,17 +194,24 @@ La redevance est perçue au moins une fois par année.
 
 <sup>1</sup> Le Conseil fédéral peut prévoir le paiement anticipé, la fourniture de sûretés ou de garanties ainsi que des procédures simplifiées.
 
-<sup>2</sup> L’art. 76 de la loi du 18 mars 2005 sur les douanes[^8] concernant la garantie de la créance douanière s’applique par analogie.[^9]
+<sup>2</sup> L’art. 76 de la loi du 18 mars 2005 sur les douanes[^18] concernant la garantie de la créance douanière s’applique par analogie.[^19]
 
-<sup>3</sup> Les décisions entrées en force concernant la créance fiscale sont assimilées à des jugements exécutoires au sens des art. 80 ss de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^10].
+<sup>3</sup> Les décisions entrées en force concernant la créance fiscale sont assimilées à des jugements exécutoires au sens des art. 80 ss de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^20].
 
-###### Art. 14a[^11] Refus et retrait du permis de circulation et des plaques de contrôle
+###### Art. 14a[^21] Mesures administratives
 
-Le permis de circulation et les plaques de contrôle sont refusés ou retirés lorsque:
+<sup>1</sup>
 
-- a. la redevance poids lourds n’a pas été payée et que le détenteur a été mis en demeure sans effet;
-- b. le paiement anticipé et la fourniture de sûretés ou de garanties ne sont pas effectués et le détenteur a été mis en demeure sans effet;
-- c. le véhicule n’est pas équipé de l’instrument de mesure prescrit qui permet la perception de la redevance.
+Sur demande de l’OFDF, l’autorité cantonale d’immatriculation refuse ou retire le permis de circulation et les plaques de contrôle si, pour un véhicule suisse, malgré la mise en demeure du détenteur du véhicule:
+
+- a. la redevance n’a pas été payée;
+- b. le paiement anticipé n’a pas été effectué et les sûretés n’ont pas été fournies;
+- c. un système de saisie embarqué non prescrit a été utilisé pour établir les kilomètres parcourus;
+- d. un système de saisie embarqué défectueux n’est pas réparé ou remplacé.
+
+<sup>2</sup> Si le refus ou le retrait ne concerne qu’un véhicule déterminé, les plaques interchangeables peuvent être utilisées pour les véhicules non concernés.
+
+<sup>3</sup> L’OFDF peut refuser la poursuite du voyage avec le véhicule ou séquestrer le véhicule, suisse ou étranger, si l’une des conditions de l’al. 1 est remplie.
 
 ###### Art. 15 Prescription
 
@@ -171,7 +231,7 @@ Le permis de circulation et les plaques de contrôle sont refusés ou retirés l
 
 <sup>3</sup> Les organes administratifs de la Confédération et des cantons qui, au cours de leurs activités usuelles, constatent une infraction ou en sont informés sont tenus de la dénoncer à l’autorité de taxation.
 
-<sup>4</sup> L’assistance judiciaire entre les autorités fédérales et cantonales se fonde sur l’art. 30 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^12].
+<sup>4</sup> L’assistance judiciaire entre les autorités fédérales et cantonales se fonde sur l’art. 30 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^22].
 
 ###### Art. 17 Remise de la redevance
 
@@ -183,13 +243,25 @@ Le permis de circulation et les plaques de contrôle sont refusés ou retirés l
 
 Les données relatives au kilométrage peuvent être utilisées à des fins statistiques dans le respect de la protection des données.
 
+# Section 4a[^23] Contrôles
+
+###### Art. 18a Principe
+
+<sup>1</sup> L’OFDF effectue des contrôles pour vérifier la coopération à la perception de la redevance.
+
+<sup>2</sup> Il peut effectuer les contrôles de manière automatisée.
+
+###### Art. 18b Contrôle du trajet parcouru
+
+L’OFDF peut utiliser les données du tachygraphe pour contrôler si la longueur du trajet indiqué dans la déclaration correspond aux kilomètres effectivement parcourus.
+
 # Section 5 Utilisation du produit de la redevance
 
-###### Art. 19 Utilisation du produit de la redevance par la Confédération et les cantons[^13]
+###### Art. 19 Utilisation du produit de la redevance par la Confédération et les cantons[^24]
 
 <sup>1</sup> Un tiers du produit net est destiné aux cantons au titre d’une dépense liée, tandis que les deux autres tiers restent acquis à la Confédération.
 
-<sup>2</sup> La part de la Confédération au produit net est destinée en premier lieu au financement des grands projets ferroviaires, au sens de l’art. 23 des dispositions transitoires de la constitution fédérale[^14], ainsi qu’à la couverture des coûts non couverts du trafic routier qu’elle supporte.
+<sup>2</sup> La part de la Confédération au produit net est destinée en premier lieu au financement des grands projets ferroviaires, au sens de l’art. 23 des dispositions transitoires de la constitution fédérale[^25], ainsi qu’à la couverture des coûts non couverts du trafic routier qu’elle supporte.
 
 <sup>3</sup> Les cantons utilisent en priorité leur part au produit net pour couvrir leurs dépenses dans le domaine des coûts non couverts du trafic routier.
 
@@ -202,29 +274,55 @@ Lors de la répartition des contributions entre les cantons conformément à l�
 - c. la population des cantons;
 - d. l’imposition des véhicules à moteur.
 
-###### Art. 19a[^15] Utilisation des moyens issus de l’augmentation de la redevance depuis 2008
+###### Art. 19a[^26] Utilisation des moyens issus de l’augmentation de la redevance depuis 2008
 
-Les cantons utilisent les moyens supplémentaires qui leur reviennent à la suite de l’augmentation de la redevance depuis 2008 pour l’allocation de contributions pour le maintien de la qualité des routes principales dans les régions de montagne et les régions périphériques conformément à l’art. 14 de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien[^16].
+Les cantons utilisent les moyens supplémentaires qui leur reviennent à la suite de l’augmentation de la redevance depuis 2008 pour l’allocation de contributions pour le maintien de la qualité des routes principales dans les régions de montagne et les régions périphériques conformément à l’art. 14 de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien[^27].
 
 # Section 6 Dispositions pénales et voies de droit
 
-###### Art. 20 Fraude ou mise en péril de la redevance
+###### Art. 19b[^28] Infractions fiscales
 
-<sup>1</sup> Celui qui, intentionnellement, soustrait ou met en péril la redevance, se procure ou procure à un tiers un avantage illicite, compromet la procédure de taxation légale, obtient indûment un avantage ou un remboursement ou communique des informations erronées lors d’une demande de remboursement sera puni d’une amende allant jusqu’à cinq fois le montant de la redevance soustraite ou mise en péril ou de l’avantage illicitement obtenu. En cas de négligence, l’amende va jusqu’à trois fois le montant de la redevance soustraite ou mise en péril ou de l’avantage illicite. Les art. 14 à 16 du droit pénal administratif du 22 mars 1974[^17] sont réservés. L’amende se monte à 100 francs au moins.
+Sont réputées infractions fiscales:
 
-<sup>2</sup> Si le montant soustrait ou mis en péril ne peut pas être établi avec certitude, il sera procédé à une estimation d’office.
+- a. la soustraction de la redevance;
+- b. la mise en péril de la redevance.
 
-<sup>3</sup> La tentative et la complicité sont punissables.
+###### Art. 20[^29] Soustraction de la redevance
 
-<sup>4</sup> Si un acte constitue à la fois une mise en péril ou une soustraction de la redevance et une infraction à d’autres dispositions fédérales régissant des redevances poursuivies par l’Office fédéral de la douane et de la sécurité des frontières (OFDF) ou une infraction douanière, c’est la peine applicable à l’infraction la plus grave qui est prononcée; celle-ci est augmentée de manière appropriée.[^18]
+<sup>1</sup>
 
-<sup>5</sup> Celui qui, par négligence, n’introduit pas les données relatives à sa remorque dans l’instrument de mesure de son véhicule tracteur n’est pas punissable si cet instrument fonctionne dûment.[^19]
+Est puni d’une amende pouvant atteindre le quintuple de la redevance soustraite ou de l’avantage fiscal illicite quiconque intentionnellement:
 
-###### Art. 21[^20]
+- a. soustrait tout ou partie de la redevance en n’effectuant pas de déclaration, en procédant à des dissimulations, en faisant une déclaration inexacte, en ne mettant pas en service le système de saisie embarqué ou de toute autre manière, ou
+- b. se procure ou procure à un tiers d’une autre manière un avantage fiscal illicite.
 
-###### Art. 22[^21] Poursuite pénale par l’OFDF
+<sup>2</sup> L’auteur qui agit par négligence est puni d’une amende pouvant atteindre le triple de la redevance soustraite ou de l’avantage fiscal illicite.
 
-L’OFDF poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^22].
+<sup>3</sup> La tentative est punissable.
+
+<sup>4</sup> La redevance soustraite ou l’avantage fiscal illicite qui ne peuvent être déterminés exactement sont estimés dans le cadre de la procédure administrative.
+
+###### Art. 20a[^30] Mise en péril de la redevance du fait de la violation d’obligations de procédure
+
+<sup>1</sup>
+
+Est puni d’une amende de 20 000 francs au plus quiconque intentionnellement:
+
+- a. ne met pas en service le système de saisie embarqué avant le début du trajet sur le territoire douanier;
+- b. ne met pas en service le système de saisie embarqué dans le véhicule à moteur auquel il est destiné;
+- c. ne maintient pas le système de saisie embarqué en service sans interruption pendant le trajet;
+- d. ne déclare pas correctement une remorque tractée dans le système de saisie embarqué;
+- e. ne fait pas de déclaration ou fait une déclaration inexacte ou ne transmet pas les données pertinentes pour vérifier la perception de la redevance ou les transmet de manière incorrecte.
+
+<sup>2</sup> L’auteur qui agit par négligence est puni d’une amende de 10 000 francs au plus.
+
+###### Art. 21[^31]
+
+###### Art. 22[^32] Poursuite pénale
+
+<sup>1</sup> Les infractions fiscales visées par la présente loi sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^33].
+
+<sup>2</sup> L’OFDF est l’autorité de poursuite et de jugement.
 
 ###### Art. 23 Voies de droit
 
@@ -232,21 +330,31 @@ L’OFDF poursuit et juge les infractions conformément à la loi fédérale du 
 
 <sup>2</sup> Dans la mesure où l’exécution incombe aux autorités douanières, la décision du Bureau des douanes peut faire l’objet d’un recours auprès de la Direction générale des douanes dans un délai de 30 jours.
 
-<sup>3</sup> Les décisions de taxation rendues en première instance par la Direction générale des douanes sont sujettes à opposition dans un délai de 30 jours.[^23]
+<sup>3</sup> Les décisions de taxation rendues en première instance par la Direction générale des douanes sont sujettes à opposition dans un délai de 30 jours.[^34]
 
-<sup>4</sup> Au surplus, les voies de droit sont régies par les dispositions générales de la procédure fédérale*.*[^24]
+<sup>4</sup> Au surplus, les voies de droit sont régies par les dispositions générales de la procédure fédérale*.*[^35]
+
+###### Art. 23a[^36] Contestation de la facturation en cas d’utilisation du service d’un prestataire du SET
+
+<sup>1</sup> Si l’assujetti considère que la facturation d’un prestataire agréé du service européen de télépéage (prestataire du SET) est erronée, il doit contester la facture auprès du prestataire du SET dans le délai d’opposition. Ce dernier doit examiner la contestation. Si le traitement de la contestation ne relève pas de la compétence du prestataire, celui-ci transmet la contestation à l’OFDF.
+
+<sup>2</sup> Le délai d’opposition contre la taxation est réputé observé lorsque la contestation est déposée auprès du prestataire du SET.
 
 # Section 7 Dispositions finales
 
 ###### Art. 24 Abrogation du droit en vigueur
 
-<sup>1</sup> La redevance prévue à l’art. 21 des dispositions transitoires de la constitution fédérale[^25] est supprimée conformément à l’al. 8 de cette disposition.
+<sup>1</sup> La redevance prévue à l’art. 21 des dispositions transitoires de la constitution fédérale[^37] est supprimée conformément à l’al. 8 de cette disposition.
 
-<sup>2</sup> L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre 1994[^26] réglant la redevance sur le trafic des poids lourds.
+<sup>2</sup> L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre 1994[^38] réglant la redevance sur le trafic des poids lourds.
 
-###### Art. 25 Disposition transitoire
+###### Art. 25[^39]
 
-Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l’utilisation prévue à l’art. 19, al. 2, du produit de la redevance, cette utilisation est régie par l’art. 36<sup>quater</sup> de la constitution fédérale[^27].
+###### Art. 25a[^40] Dispositions transitoires relatives à la modification du 17 mars 2023
+
+<sup>1</sup> L’ancien droit s’applique aux véhicules qui, au moment de l’entrée en vigueur de la modification du 17 mars 2023, sont équipés de l’ancien appareil de saisie. Le service du prestataire mandaté ou d’un prestataire agréé selon le nouveau droit devra être utilisé au plus tard à partir du 1<sup>er</sup> janvier 2025.
+
+<sup>2</sup> Les procédures en cours au moment de l’entrée en vigueur de la modification du 17 mars 2023 sont menées à terme selon l’ancien droit.
 
 ###### Art. 26 Référendum et entrée en vigueur
 
@@ -254,35 +362,48 @@ Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l�
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur: 1<sup>er</sup> janvier 2001[^28]<br>Art. 11 al. 2: 1<sup>er</sup> février 2000[^29]<br>Art. 23: 1<sup>er</sup> avril 2000[^30]
+Entrée en vigueur: 1<sup>er</sup> janvier 2001[^41]<br>Art. 11 al. 2: 1<sup>er</sup> février 2000[^42]<br>Art. 23: 1<sup>er</sup> avril 2000[^43]
 
-[^1]: [RS 1 3; RO 1971 905, 1994 1096 1102, 1999 742]. Aux disp. mentionnées correspondent actuellement les art. 74, 84, 85 et 196 ch. 3 de la Cst. du 18 avr. 1999 (RS 101).
-[^2]: Nouvelle teneur selon l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^3]: FF 1996 V 505
-[^4]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
-[^5]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
-[^6]: RS 235.1
-[^7]: Introduit par l’annexe 1 ch. II 53 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^8]: RS 631.0
-[^9]: Nouvelle teneur selon l’annexe ch. 11 de la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^10]: RS 281.1
-[^11]: Introduit par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^12]: RS 313.0
-[^13]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
-[^14]: [RS 1 3; RO 1999 742]. Actuellement: art. 196 ch. 12 de la Cst. du 18 avr. 1999 (RS 101).
-[^15]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
-[^16]: RS 725.116.2
-[^17]: RS 313.0
-[^18]: Nouvelle teneur selon le ch. I 24 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^19]: Introduit par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^20]: Abrogé par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, avec effet au 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^21]: Nouvelle teneur selon le ch. I 24 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^4]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^5]: Abrogé par le ch. I de la LF du 17 mars 2023, avec effet au 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^6]: Abrogé par le ch. I de la LF du 17 mars 2023, avec effet au 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^7]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^9]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^11]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^13]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^14]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^16]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^17]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^18]: RS 631.0
+[^19]: Nouvelle teneur selon l’annexe ch. 11 de la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^20]: RS 281.1
+[^21]: Introduit par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations (RO 2008 765; FF 2006 9029). Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^22]: RS 313.0
-[^23]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^24]: Nouvelle teneur selon l’annexe ch. 56 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^25]: [RS 1 3; RO 1994 1100, 1999 742]. Actuellement: art. 196 ch. 2 de la Cst. du 18 avr. 1999 (RS 101).
-[^26]: [RO 1994 2509, 1998 1796 art. 1 ch. 19, 1999 1750 3585. RO 2000 98 art. 24 al. 2 1169]
-[^27]: [RS 1 3; RO 1994 1096]. Actuellement: art. 85 de la Cst. du 18 avr. 1999 (RS 101).
-[^28]: O du 6 mars 2000 (RO 2000 1169).
-[^29]: ACF du 23 déc. 1999
-[^30]: O du 6 mars 2000 (RO 2000 1169).
+[^23]: Introduite par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^24]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
+[^25]: [RS 1 3; RO 1999 742]. Actuellement: art. 196 ch. 12 de la Cst. du 18 avr. 1999 (RS 101).
+[^26]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
+[^27]: RS 725.116.2
+[^28]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^29]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^30]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^31]: Abrogé par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, avec effet au 1er avr. 2008 (RO 2008 765; FF 2006 9029).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^33]: RS 313.0
+[^34]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
+[^35]: Nouvelle teneur selon l’annexe ch. 56 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^36]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^37]: [RS 1 3; RO 1994 1100, 1999 742]. Actuellement: art. 196 ch. 2 de la Cst. du 18 avr. 1999 (RS 101).
+[^38]: [RO 1994 2509, 1998 1796 art. 1 ch. 19, 1999 1750 3585. RO 2000 98 art. 24 al. 2 1169]
+[^39]: Abrogé par le ch. I de la LF du 17 mars 2023, avec effet au 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^40]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^41]: O du 6 mars 2000 (RO 2000 1169).
+[^42]: ACF du 23 déc. 1999
+[^43]: O du 6 mars 2000 (RO 2000 1169).
