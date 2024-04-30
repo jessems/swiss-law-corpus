@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "270.11.5"
 title: "TARIF des frais judiciaires civils"
 lang: "fr"
-version: "2022-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1d3fa334-4635-416a-beeb-9a4a3a2af8f0/html"
+version: "2024-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/99683d79-6c00-432a-93c5-77cd1d6c663f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
 format: "portal-html"
 ---
@@ -419,7 +419,7 @@ arrête
 
 ###### Art. 39a Consultation du Registre suisse des testaments[^10]
 
-<sup>1</sup> Pour la consultation du Registre suisse des testaments, il est dû un émolument de 20 francs.
+<sup>1</sup> Pour la consultation du Registre suisse des testaments, il est dû un émolument compris entre 25 et 35 francs.
 
 ###### Art. 40 Inventaires
 
