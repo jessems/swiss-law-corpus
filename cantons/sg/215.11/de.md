@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.11"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.11/versions/1881/show_as_json"
+version: "2024-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.11/versions/3629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14967"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulverordnung
 
 (MSV)
 
-vom 17.03.1981 (Stand 01.08.2015)
+vom 17.03.1981 (Stand 01.05.2024)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -80,7 +80,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Beschlüsse werden durch einfaches Mehr gefasst. Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist der Antrag angenommen, für den die oder der Vorsitzende gestimmt hat.
 
-## (II. 2.) Schulbetrieb
+## (II. 2.) 2. Schulbetrieb
 
 ###### Art. 8 Unterrichtsfreie Tage
 
@@ -127,6 +127,28 @@ als Verordnung:[^2]
 <sup>2</sup> Die Benützung der Bibliothek ist unentgeltlich.
 
 ###### Art. 16\* …
+
+###### Art. 16<sup>bis</sup>\* Datenbekanntgabe für die Nutzung digitaler Lehrmittel
+
+<sup>1</sup> An den Mittelschulen können im Rahmen des Bildungsauftrags digitale Lehrmittel eingesetzt werden.
+
+<sup>2</sup> Die Mittelschule oder das Amt für Mittelschulen kann Drittanbietern, die digitale Lehrmittel betreiben, folgende Personendaten von Schülerinnen und Schülern sowie Lehrpersonen bekanntgeben, soweit diese zu deren Authentifizierung notwendig sind:
+
+- a) Vorname und Name;
+- b) Geburtsdatum;
+- c) Sprache;
+- d) Rolle;
+- e) E-Mail-Adresse;
+- f) Institution;
+- g) Bildungsstufe;
+- h) Klasse oder Klassenstufe;
+- i) Kanton;
+- j) Funktion;
+- k) AHV-Versichertennummer;
+- l) technischer Identifikator;
+- m) Identitätsanbieter-Identifikation.
+
+<sup>3</sup> Die Datenbekanntgabe kann im Abrufverfahren nach Art. 15 Abs. 1 des Datenschutzgesetzes vom 20. Januar 2009[^7] erfolgen.
 
 # (3.) III. Schülerinnen und Schüler\*
 
@@ -210,7 +232,7 @@ als Verordnung:[^2]
 
 ###### Art. 29 Mitsprache in Schulorganen
 
-<sup>1</sup> Die Mitwirkung der Schülerorganisation in den Schulorganen nach Art. 46 Abs. 3 des Mittelschulgesetzes[^7] erfolgt in Form der Mitsprache.
+<sup>1</sup> Die Mitwirkung der Schülerorganisation in den Schulorganen nach Art. 46 Abs. 3 des Mittelschulgesetzes[^8] erfolgt in Form der Mitsprache.
 
 ## (3.3.) 3. Disziplinarordnung
 
@@ -284,13 +306,13 @@ als Verordnung:[^2]
 
 ###### Art. 39\* Fortbildungssemester
 
-<sup>1</sup> Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. Laufbahnjahr[^8] und nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton ein bezahltes Fortbildungssemester gewähren.
+<sup>1</sup> Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. Laufbahnjahr[^9] und nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton ein bezahltes Fortbildungssemester gewähren.
 
 <sup>2</sup> …
 
 <sup>3</sup> Das Bildungsdepartement kann Auflagen verfügen.
 
-###### Art. 40\* Konvent a) Sitzungen[^9]
+###### Art. 40\* Konvent a) Sitzungen[^10]
 
 <sup>1</sup> Die Sitzungen des Konventes finden in der Regel in der unterrichtsfreien Zeit statt.
 
@@ -338,7 +360,7 @@ als Verordnung:[^2]
 
 ###### Art. 47<sup>bis</sup>\* Beiträge
 
-<sup>1</sup> Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84<sup>bis</sup> des Mittelschulgesetzes[^10] fest.
+<sup>1</sup> Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84<sup>bis</sup> des Mittelschulgesetzes[^11] fest.
 
 # (6.) VI. Schlussbestimmungen
 
@@ -346,22 +368,22 @@ als Verordnung:[^2]
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die Kantonsschulordnung vom 12. Dezember 1955;[^11]
-- b) der Regierungsratsbeschluss über die Mitverantwortung der Schüler an der Kantonsschule St.Gallen vom 3. März 1970;[^12]
-- c) die Seminarordnung vom 4. Januar 1955;[^13]
-- d) die Verordnung über die Ausbildung von Inhabern der Hochschulreife zum Primarlehrer vom 17. April 1973;[^14]
-- e) die Verordnung über die Ausbildung von Berufsleuten zum Primarlehrer vom 17. April 1973;[^15]
-- f) die Schulordnung des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars vom 8. Dezember 1970.[^16]
+- a) die Kantonsschulordnung vom 12. Dezember 1955;[^12]
+- b) der Regierungsratsbeschluss über die Mitverantwortung der Schüler an der Kantonsschule St.Gallen vom 3. März 1970;[^13]
+- c) die Seminarordnung vom 4. Januar 1955;[^14]
+- d) die Verordnung über die Ausbildung von Inhabern der Hochschulreife zum Primarlehrer vom 17. April 1973;[^15]
+- e) die Verordnung über die Ausbildung von Berufsleuten zum Primarlehrer vom 17. April 1973;[^16]
+- f) die Schulordnung des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars vom 8. Dezember 1970.[^17]
 
 ###### Art. 49 Vollzugsbeginn
 
 <sup>1</sup> Diese Verordnung wird ab Beginn des Schuljahres 1981/82 angewendet.
 
-**Übergangsbestimmung des IV. Nachtrags vom 27. März 2012**[^17]
+**Übergangsbestimmung des IV. Nachtrags vom 27. März 2012**[^18]
 
 II.
 
-Das Bildungsdepartement kann Hauptlehrpersonen bis ins Jahr 2015 nach dem 12. Laufbahnjahr[^18] und bis ins Jahr 2018 nach dem 14. Laufbahnjahr[^19], je nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton, ein bezahltes Fortbildungssemester nach Art. 39 der Mittelschulverordnung vom 17. März 1981[^20] in der Fassung gemäss IV. Nachtrag vom 27. März 2012[^21] gewähren.
+Das Bildungsdepartement kann Hauptlehrpersonen bis ins Jahr 2015 nach dem 12. Laufbahnjahr[^19] und bis ins Jahr 2018 nach dem 14. Laufbahnjahr[^20], je nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton, ein bezahltes Fortbildungssemester nach Art. 39 der Mittelschulverordnung vom 17. März 1981[^21] in der Fassung gemäss IV. Nachtrag vom 27. März 2012[^22] gewähren.
 
 nGS 47–70
 
@@ -383,6 +405,7 @@ nGS 47–70
 | Art. 14 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
 | Art. 15 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
 | Art. 16 | aufgehoben | 35–37 | 06.06.2000 | *keine Angabe* |
+| Art. 16<sup>bis</sup> | eingefügt | 2024-010 | 02.04.2024 | 01.05.2024 |
 | Gliederungstitel 3. | geändert | 47-69 | 27.03.2012 | *keine Angabe* |
 | Art. 17 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
 | Art. 18 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
@@ -464,6 +487,7 @@ nGS 47–70
 | 27.03.2012 | *keine Angabe* | Art. 44 | aufgehoben | 47–69 |
 | 27.03.2012 | *keine Angabe* | Art. 45 | geändert | 47–69 |
 | 24.03.2015 | 01.08.2015 | Art. 38a | eingefügt | 2015-046 |
+| 02.04.2024 | 01.05.2024 | Art. 16<sup>bis</sup> | eingefügt | 2024-010 |
 
 [^1]: sGS 215.1.
 [^2]: Abgekürzt MSV. nGS 16–19; nGS 44–76. Im Amtlichen Schulblatt veröffentlicht am 15. April 1981, SchBl 1981, 99; in Vollzug ab Beginn des Schuljahres 1981/82.
@@ -471,18 +495,19 @@ nGS 47–70
 [^4]: Art. 22 und 23 MSG, sGS 215.1.
 [^5]: Art. 2 RTG, sGS 454.1(aufgehoben).
 [^6]: Art. 34 MSG, sGS 215.1.
-[^7]: sGS 215.1.
-[^8]: Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
-[^9]: Art. 60 und 61 MSG, sGS 215.1.
-[^10]: sGS 215.1.
-[^11]: nGS 12–44 (sGS 215.31).
-[^12]: nGS 13–87 (sGS 215.311).
-[^13]: nGS 10–38 (sGS 215.532).
-[^14]: nGS 9, 84 (sGS 215.534).
-[^15]: nGS 9, 87 (sGS 215.535).
-[^16]: nGS 10–39 (sGS 215.552).
-[^17]: nGS 47–69.
-[^18]: Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
+[^7]: sGS 142.1.
+[^8]: sGS 215.1.
+[^9]: Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
+[^10]: Art. 60 und 61 MSG, sGS 215.1.
+[^11]: sGS 215.1.
+[^12]: nGS 12–44 (sGS 215.31).
+[^13]: nGS 13–87 (sGS 215.311).
+[^14]: nGS 10–38 (sGS 215.532).
+[^15]: nGS 9, 84 (sGS 215.534).
+[^16]: nGS 9, 87 (sGS 215.535).
+[^17]: nGS 10–39 (sGS 215.552).
+[^18]: nGS 47–69.
 [^19]: Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
-[^20]: sGS 215.11.
-[^21]: nGS 47–69.
+[^20]: Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
+[^21]: sGS 215.11.
+[^22]: nGS 47–69.
