@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3289/show_as_json"
+version: "2024-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen
 
-vom 20.12.2023 (Stand 01.01.2024)
+vom 20.12.2023 (Stand 01.05.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -107,6 +107,30 @@ CSW RO/AGS 2023-137
 | 31.01.2024 | 01.01.2024 | Art. 3 Abs. 1, j) | geändert | RO/AGS 2024-013 |
 | 31.01.2024 | 01.01.2024 | Art. 3 Abs. 1, k) | geändert | RO/AGS 2024-013 |
 | 31.01.2024 | 01.01.2024 | Art. 3 Abs. 1, l) | geändert | RO/AGS 2024-013 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, a) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, e) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, i) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, j) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, k) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 2 Abs. 1, l) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, a) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, b) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, c) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, d) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, e) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, g) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, h) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, i) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, j) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, k) | geändert | RO/AGS 2024-065 |
+| 12.06.2024 | 01.05.2024 | Art. 3 Abs. 1, l) | geändert | RO/AGS 2024-065 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -114,26 +138,50 @@ CSW RO/AGS 2023-137
 |---|---|---|---|---|
 | Erlass | 20.12.2023 | 01.01.2024 | Erstfassung | RO/AGS 2023-137 |
 | Art. 2 Abs. 1, a) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, a) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, b) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, b) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, c) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, c) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, d) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, d) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, e) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, e) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, f) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, f) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, g) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, g) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, h) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, h) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, i) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, i) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, j) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, j) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, k) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, k) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 2 Abs. 1, l) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 2 Abs. 1, l) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, a) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, a) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, b) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, b) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, c) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, c) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, d) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, d) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, e) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, e) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, f) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, f) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, g) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, g) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, h) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, h) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, i) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, i) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, j) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, j) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, k) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, k) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
 | Art. 3 Abs. 1, l) | 31.01.2024 | 01.01.2024 | geändert | RO/AGS 2024-013 |
+| Art. 3 Abs. 1, l) | 12.06.2024 | 01.05.2024 | geändert | RO/AGS 2024-065 |
