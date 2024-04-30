@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.211"
 title: "Verordnung über den Finanzausgleich zwischen den Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.211/versions/2933/show_as_json"
+version: "2024-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.211/versions/3759/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1804"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Finanzausgleich zwischen den Gemeinden
 
 (Finanzausgleichsverordnung, FiAV)
 
-Vom 21.06.2017 (Stand 01.01.2021)
+Vom 21.06.2017 (Stand 01.05.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -74,7 +74,7 @@ beschliesst:
 - h) Werkjahr,
 - i) Kleinklasse.
 
-<sup>2</sup> Die Ermittlung der Volksschülerzahl stützt sich auf die Erhebung der Statistik Aargau, die jährlich mit Stichtag 15. September vorgenommen wird.
+<sup>2</sup> Die Ermittlung der Volksschülerzahl stützt sich auf die Erhebung des Statistischen Amts, die jährlich mit Stichtag 15. September vorgenommen wird. \*
 
 <sup>3</sup> Zusätzlich berücksichtigt werden
 
@@ -243,6 +243,7 @@ Trivigno
 | 11.11.2020 | 01.01.2021 | § 17 Abs. 1 | geändert | 2020/15-22 |
 | 11.11.2020 | 01.01.2021 | § 17 Abs. 4 | geändert | 2020/15-22 |
 | 11.11.2020 | 01.01.2021 | § 18a | eingefügt | 2020/15-22 |
+| 27.03.2024 | 01.05.2024 | § 5 Abs. 2 | geändert | 2024/03-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -250,6 +251,7 @@ Trivigno
 |---|---|---|---|---|
 | Erlass | 21.06.2017 | 31.12.2017 | Erstfassung | 2017/9-07 |
 | § 4 Abs. 4 | 11.11.2020 | 01.01.2021 | eingefügt | 2020/15-22 |
+| § 5 Abs. 2 | 27.03.2024 | 01.05.2024 | geändert | 2024/03-12 |
 | § 11 Abs. 3 | 11.11.2020 | 01.01.2021 | geändert | 2020/15-22 |
 | § 11 Abs. 3, lit. a) | 11.11.2020 | 01.01.2021 | geändert | 2020/15-22 |
 | § 11 Abs. 3, lit. b) | 11.11.2020 | 01.01.2021 | geändert | 2020/15-22 |
