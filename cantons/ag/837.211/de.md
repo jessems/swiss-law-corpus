@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.211"
 title: "Verordnung zum Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2023-09-08"
-source: "https://www.lexfind.ch/tolv/237527/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/244091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1733"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz zum Bundesgesetz über die
 Krankenversicherung (V KVGG)
-Vom 16. März 2016 (Stand 8. September 2023)
+Vom 16. März 2016 (Stand 1. Mai 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 1, 6 Abs. 5, 9 Abs. 3 lit. a, 10 Abs. 5, 13 Abs. 3, 17
@@ -45,7 +45,6 @@ Alleinstehenden,
 SAR 837.200
 
 * Änderungstabellen am Schluss des Erlasses
-2016/3-21
 
 1
 
@@ -64,12 +63,12 @@ Berechnungselemente
 Die Richtprämien für Erwachsene, junge Erwachsene und Kinder gemäss Anhang
 1 entsprechen dem Durchschnittswert der jeweils zehn günstigsten Prämien im
 Kanton Aargau für HMO- oder Hausarztversicherungsmodelle gemäss Art. 62 des
-Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1). Zudem
+Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2). Zudem
 wird die prognostizierte Prämiensteigerung für die entsprechenden Versicherungsmodelle hinzugerechnet. Verglichen werden dabei die Prämien für Versicherungsmodelle mit Unfalleinschluss, für Erwachsene und junge Erwachsene mit einer Franchise von Fr. 300.– und für Kinder ohne Franchise. *
 2
 Für die Erstellung der Grundlagen zur Festlegung des Einkommenssatzes und der
 Einkommensabzüge für die verschiedenen Haushaltstypen gemäss Anhang 1 ist das
-kantonale Steueramt in Zusammenarbeit mit Statistik Aargau zuständig.
+kantonale Steueramt in Zusammenarbeit mit dem Statistischen Amt zuständig. *
 § 5
 Grenzwerte
 1
@@ -95,7 +94,7 @@ Ein freiwilliger Einkommensverzicht liegt vor, wenn eine Person gänzlich auf ei
 Erwerbstätigkeit verzichtet, ohne dass sich ihre persönlichen Verhältnisse gemäss
 § 11 Abs. 4 KVGG verändert haben.
 
-1)
+2)
 
 2
 
@@ -150,7 +149,7 @@ Zu Unrecht bezogene Prämienverbilligungen werden zurückgefordert.
 Revisionsstelle
 1
 Als vom Kanton zu bestimmende Revisionsstelle wird die Revisionsstelle des jeweiligen Versicherers gemäss Art. 86 der Verordnung über die Krankenversicherung
-(KVV) vom 27. Juni 1995 1) bezeichnet.
+(KVV) vom 27. Juni 1995 3) bezeichnet.
 § 9
 Liste der säumigen Versicherten
 1
@@ -183,7 +182,7 @@ Der Meldung des Versicherers über die vollständige Bezahlung der ausstehenden
 Forderungen gleichgestellt ist die Vorlage eines amtlichen Dokuments, das belegt,
 dass die Betreibung eingestellt oder abgeschlossen wurde.
 
-1)
+3)
 
 4
 
@@ -202,7 +201,7 @@ Mit der Löschung des Eintrags infolge Genehmigung eines Gesuchs um Sozialhilfe
 oder um Ergänzungsleistungen findet keine automatische Übernahme der ausstehenden Forderungen statt. Der zuständigen Gemeinde steht es frei, die Ausstände zu begleichen.
 § 11a * Definition Notfall
 1
-Als Notfall gemäss Art. 64a Abs. 7 KVG 1) gilt *
+Als Notfall gemäss Art. 64a Abs. 7 KVG 4) gilt *
 a)
 ein akuter, lebensbedrohlicher Zustand, der durch Störung einer Vitalfunktion
 bewirkt wird oder bei dem die Gefahr plötzlich eintretender, irreversibler
@@ -229,7 +228,7 @@ dass eine chronische Erkrankung vorliegt, die unbehandelt ansteckend ist,
 oder
 g) * mittels Arztzeugnis nachweisen kann, dass eine Schwangerschaft vorliegt.
 
-1)
+4)
 
 Berichtigung AGS 2017/4-13
 
@@ -240,7 +239,7 @@ Berichtigung AGS 2017/4-13
 Verlustscheine: Finanzierung und Zahlungsverkehr
 1
 Die SVA Aargau verrechnet die Kosten für Verlustscheine aus ausstehenden Prämien und Kostenbeteiligungen sowie die Verzugszinsen und Betreibungskosten den zuständigen Gemeinden schnellstmöglich nach Bezahlung der entsprechenden Forderungen an die Krankenversicherer. Die zuständigen Gemeinden begleichen
-diese Rechnung innert 30 Tagen. 2) *
+diese Rechnung innert 30 Tagen. 5) *
 § 14
 Datenaustausch zwischen der SVA Aargau und den Gemeinden
 1
@@ -272,7 +271,7 @@ KVGG, wie folgt in Kraft:
 §§ 1–12, 14 und 15 auf den 1. Juli 2016,
 § 13 auf den 1. Januar des Folgejahres des Inkrafttretens des Gesetzes über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG).
 
-2)
+5)
 
 6
 
@@ -297,6 +296,7 @@ Inkrafttreten: 1. Juli 2016 (mit Ausnahme von § 13)
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+16.03.2016
 16.03.2016
 15.02.2017
 15.02.2017
@@ -324,10 +324,12 @@ Beschluss
 24.08.2022
 24.08.2022
 06.09.2023
+27.03.2024
 
 8
 
 Inkrafttreten
+01.07.2016
 01.01.2018
 15.03.2017
 15.03.2017
@@ -355,8 +357,10 @@ Inkrafttreten
 01.09.2022
 01.09.2022
 08.09.2023
+01.05.2024
 
 Element
+Erlass
 § 13 Abs. 1
 § 4 Abs. 1
 § 5 Abs. 3
@@ -384,8 +388,10 @@ Anhang 01
 § 12 Abs. 1, lit. g)
 Anhang 01
 Anhang 01
+§ 4 Abs. 2
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -413,8 +419,10 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+geändert
 
 AGS Fundstelle
+2016/3-21
 2016/3-21
 2017/2-01
 2017/2-01
@@ -442,12 +450,15 @@ AGS Fundstelle
 2022/14-01
 2022/14-01
 2023/08-02
+2024/03-12
 
 837.211
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 4 Abs. 1
+§ 4 Abs. 2
 § 5 Abs. 3
 § 5 Abs. 3, lit. a)
 § 5 Abs. 3, lit. b)
@@ -476,7 +487,9 @@ Anhang 01
 Anhang 01
 
 Beschluss
+16.03.2016
 15.02.2017
+27.03.2024
 15.02.2017
 15.02.2017
 15.02.2017
@@ -505,7 +518,9 @@ Beschluss
 06.09.2023
 
 Inkrafttreten
+01.07.2016
 15.03.2017
+01.05.2024
 15.03.2017
 15.03.2017
 15.03.2017
@@ -534,6 +549,8 @@ Inkrafttreten
 08.09.2023
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -563,7 +580,9 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2016/3-21
 2017/2-01
+2024/03-12
 2017/2-01
 2017/2-01
 2017/2-01
