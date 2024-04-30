@@ -4,14 +4,14 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocole de 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires, du 17 février 1978 (avec annexes)"
 lang: "fr"
-version: "2020-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20200729/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20200729-fr-xml-3.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20240501-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.814.288.2
 
-RO **1988** 1652; FF **1986** II 741
+<sup></sup>RO **1988** 1652; FF **1986** II 741
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 
 Entré en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 29 juillet 2020)
+(État le 1<sup>er</sup> mai 2024)
 
 Les Parties au présent Protocole,
 
@@ -522,7 +522,7 @@ Champ d’application
 
 du protocole de 1978 et de la convention de 1973 le 29 juillet 2020
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud <sup>a</sup> | 28 novembre | 1984 A | 28 février | 1985 |
 | Albanie <sup>a</sup> | 9 janvier | 2007 A | 9 avril | 2007 |
@@ -697,7 +697,7 @@ du protocole de 1978 et de la convention de 1973 le 29 juillet 2020
 | Vanuatu <sup>a</sup> | 13 avril | 1989 A | 13 juillet | 1989 |
 | Venezuela <sup>a</sup> | 29 juillet | 1994 A | 29 octobre | 1994 |
 | Vietnam <sup>a</sup> | 29 mai | 1991 A | 29 août | 1991 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de code, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 | <sup>a</sup> Cet État a accepté les annexes III, IV et V de la Conv. |  |  |  |  |
 | <sup>b</sup> Cet État n’a pas accepté l’annexe IV de la Conv. |  |  |  |  |
 | <sup>c</sup> Cet État a accepté les annexes III et V de la Conv. |  |  |  |  |
@@ -729,11 +729,11 @@ du protocole de 1978 et de la convention de 1973 le 29 juillet 2020
 | <sup>cc</sup> Cet État a accepté les annexes III, IV et V le 29 novembre 2019 avec effet à partir du 29 février 2020. |  |  |  |  |
 
 [^1]: Art. 3 let. a de l’AF du 9 mars 1987 (RO 1988 1240).
-[^2]: Cette annexe n’est pas publiée au RO (RO 1989 636, 1993 2522). Commande: Office fédéral des constructions et de la logistique, Publications fédérales, 3003 Berne, ou www.publicationsfederales.ch.
+[^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1989 636; 1993 2522; 2024 618). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 31, 4010 Bâle.
 [^3]: Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime Internationale.
 [^4]: RS 0.120
 [^5]: RS 0.814.288.1
-[^6]: Ces annexes ne sont pas publiées au RO (RO 1989 866, 1990 1366, 1991 2077, 1992 937, 1996 943, 2003 3229, 2013 5525) Des tirés à part peuvent être obtenus, sous le titre «Convention internationale du 2 nov. 1973 pour la prévention de la pollution par les navires et Prot. du 17 fév. 1978 y relatif (Conv. MARPOL 73/78) – Annexes I à VI avec appendices», auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, ou par internet à l'adresse www.publicationsfederales.admin.ch.
+[^6]: Ces annexes et leurs amendements ne sont pas publiés au RO (RO 1989 866; 1990 1366; 1991 2077; 1992 937; 1996 943; 2003 3229; 2013 5525; 2024 618). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 31, 4010 Bâle.
 [^7]: RS 0.814.287
 [^8]: Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime Internationale.
 [^9]: RS 0.120

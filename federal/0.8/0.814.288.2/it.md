@@ -4,26 +4,22 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocollo del 1978 relativo alla Convenzione internazionale del 1973 per la prevenzione dell'inquinamento da parte delle navi, del 17 febbraio 1978 (con allegati)"
 lang: "it"
-version: "2020-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20200729/it/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20200729-it-xml-3.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20240501/it/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20240501-it-xml-1.xml"
 format: "akn"
 ---
 
 0.814.288.2
 
+RU **1988**1652; FF **1986**II 541<sup></sup>
+
 Traduzione
 
 Protocollo del 1978 relativo alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi
 
-Concluso a Londra il 17 febbraio 1978
+Concluso a Londra il 17 febbraio 1978<br>Approvato dall’Assemblea federale il 9 marzo 1987[^1]<br>Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987<br>Entrato in vigore per la Svizzera il 15 marzo 1988
 
-Approvato dall’Assemblea federale il 9 marzo 1987[^1]
-
-Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
-
-Entrato in vigore per la Svizzera il 15 marzo 1988
-
-(Stato 29 luglio 2020)
+(Stato 1° maggio 2024)
 
 Le Parti contraenti del presente Protocollo,
 
@@ -174,13 +170,13 @@ hanno convenuto quanto segue:
 
 **Art. 17** Promozione della cooperazione tecnicaLe Parti della Convenzione devono, in consultazione con l’Organizzazione ed altri organismi internazionali, con il concorso ed in coordinamento con il Direttore esecutivo del Programma delle Nazioni Unite per l’ambiente, promuovere l’aiuto da apportare alle Parti che richiedono un’assistenza tecnica allo scopo:a) di formare del personale scientifico e tecnico;b) di procurarsi l’equipaggiamento e gli adeguati impianti di raccolta e di sorveglianza;c) di facilitare l’adozione di altre misure e disposizioni intese a prevenire o ad attenuare l’inquinamento dell’ambiente marino da parte delle navi; ed) d’incoraggiare la ricerca;di preferenza all’interno dei Paesi interessati, in modo da favorire la realizzazione degli scopi e degli obiettivi della presente Convenzione.
 
-**A****rt. 18** Denuncia1.La presente Convenzione od ogni Allegato facoltativo può essere denunciato da una qualsiasi delle Parti della Convenzione in ogni momento dopo lo spirare di un periodo di cinque anni a partire dalla data in cui la Convenzione o un tale Allegato entri in vigore nei confronti di tale Paese.2.La denuncia è effettuata mediante notifica scritta indirizzata al Segretario generale dell’Organizzazione che comunica il tenore e la data di tale notifica nonché la data in cui la denuncia acquista efficacia a tutte le altre Parti.3.La denuncia ha effetto dodici mesi dopo la data in cui il Segretario generale dell’Organizzazione ne ha ricevuto notifica o allo spirare di ogni altro termine più importante enunciato nella notifica.
+**Art. 18** Denuncia1.La presente Convenzione od ogni Allegato facoltativo può essere denunciato da una qualsiasi delle Parti della Convenzione in ogni momento dopo lo spirare di un periodo di cinque anni a partire dalla data in cui la Convenzione o un tale Allegato entri in vigore nei confronti di tale Paese.2.La denuncia è effettuata mediante notifica scritta indirizzata al Segretario generale dell’Organizzazione che comunica il tenore e la data di tale notifica nonché la data in cui la denuncia acquista efficacia a tutte le altre Parti.3.La denuncia ha effetto dodici mesi dopo la data in cui il Segretario generale dell’Organizzazione ne ha ricevuto notifica o allo spirare di ogni altro termine più importante enunciato nella notifica.
 
 **Art. 19** Deposito e Registrazione1.La presente Convenzione sarà depositata presso il Segretario generale dell’Organizzazione che ne trasmetterà copie certificate conformi a tutti gli Stati che hanno firmato la presente Convenzione o vi aderiranno.2.A partire dall’entrata in vigore della presente Convenzione, il Segretario generale dell’Organizzazione ne trasmetterà copia certificata conforme al Segretario generale delle Nazioni Unite al fine della registrazione e pubblicazione in conformità dell’Articolo 102 della Carta delle Nazioni Unite[^11].
 
 **Art. 20** LingueLa presente Convenzione viene redatta in un unico esemplare nelle lingue inglese, francese, russa e spagnola, i quattro testi facenti ugualmente fede. Traduzioni ufficiali saranno redatte nelle lingue araba, tedesca, italiana e giapponese e saranno depositate con l’originale firmato.*In fede di che,* i sottoscritti, debitamente autorizzati dai loro rispettivi governi a tale scopo hanno firmato la presente Convenzione.Fatto a Londra il 2 novembre 1973.
 
-(Seguono le firme)Protocollo I**<sup>[^12]</sup>****Disposizioni concernenti l’invio di rapporti sugli eventi comportanti o suscettibili di comportare lo scarico di sostanze nocive**(in applicazione dell’articolo 8 della Convenzione)
+(Seguono le firme)Protocollo I<sup>[^12]</sup>**Disposizioni concernenti l’invio di rapporti sugli eventi comportanti o suscettibili di comportare lo scarico di sostanze nocive**(in applicazione dell’articolo 8 della Convenzione)
 
 **Art. I** Obbligo di redigere un rapporto1) Il comandante di una nave alla quale sia accaduto uno degli eventi di cui all’articolo II del presente Protocollo, od ogni altra persona che ha la responsabilità della nave, fa senza indugio un rapporto sulle circostanze dell’evento, conformemente alle disposizioni del presente Protocollo, con tutti i dettagli possibili.2) In caso di abbandono della nave di cui al paragrafo 1) qui innanzi, o qualora il rapporto relativo a tale nave sia incompleto o impossibile da ottenersi, l’armatore, il noleggiatore, il gestore o l’utente della nave o loro agenti assumono, nella misura più ampia possibile, gli obblighi che incombono al comandante ai sensi delle disposizioni del presente Protocollo.
 
@@ -210,18 +206,226 @@ hanno convenuto quanto segue:
 
 **Art. IX**1.Le decisioni del tribunale, sia sulla propria procedura e sul luogo delle proprie riunioni sia su ogni controversia che gli venga sottoposta, vengono adottate alla maggioranza dei voti dei suoi membri; l’assenza o l’astensione di uno dei membri del tribunale designati dalle Parti non impedisce al tribunale di deliberare. In caso di parità, il voto del presidente è decisivo.2.Le Parti facilitano i lavori del tribunale; a tale fine, conformemente alla loro legislazione e facendo uso di tutti i mezzi di cui dispongono, le Parti:a) forniscono al tribunale tutti i documenti e le informazioni utili;b) danno al tribunale la possibilità di entrare sul loro territorio, di ascoltare dei testimoni o degli esperti e di esaminare i luoghi.3.L’assenza o la mancanza di una Parte non ostacola il procedimento.
 
-**Art. X**1.Il tribunale pronuncia la propria sentenza entro un termine di cinque mesi a partire dalla data della propria costituzione, a meno che non decida, in caso di necessità, di prorogare tale termine per un ulteriore periodo di tempo non superiore a tre mesi. La sentenza del tribunale viene motivata. Essa è definitiva e inappellabile e viene comunicata al Segretario generale dell’Organizzazione. Le Parti devono uniformarvisi senza indugio.2.Ogni controversia che potrebbe sorgere fra le Parti sull’interpretazione o sull’esecuzione di una sentenza, può essere sottoposta dalla Parte più diligente al giudizio del tribunale che l’ha resa o, se quest’ultimo non può esserne investito, di un tribunale costituito a tale scopo nello stesso modo del primo.Campo Campo d’applicazione il 29 luglio 2020 del Protocollo del 1978 e della Convenzione del 1973 emendata dal Protocollo stesso**[^13]**Stati partecipantiRatificaAdesione (A)Dichiarazione di successione (S)Firmato senza riserva di ratificazione (F)Entrata in vigoreAlbania <sup>a</sup> 9 gennaio2007 A 9 aprile2007Algeria<sup>*</sup> <sup>a</sup>31 gennaio1989 A 1° maggio1989Angola <sup>a</sup> 4 ottobre2001 A 4 gennaio2002Antigua e Barbuda <sup>a</sup>29 gennaio1988 A29 aprile1988Arabia Saudita <sup>a</sup>23 maggio2005 A23 maggio2005Argentina<sup>*</sup> <sup>a</sup>31 agosto1993 A 1° dicembre1993Australia <sup>a</sup>14 ottobre198714 gennaio1988Austria <sup>a</sup>27 maggio1988 A27 agosto1988Azerbaigian <sup>a</sup>16 luglio2000 A16 ottobre2004Bahamas <sup>a</sup> <sup>aa</sup> 7 giugno1983 A 2 ottobre1983Bahrein <sup>c</sup>27 aprile2007 A27 luglio2007Bangladesh <sup>a</sup>18 dicembre2002 A18 marzo2003Barbados <sup>a</sup> 6 maggio1994 A 6 agosto1994Belarus <sup>a</sup> 7 gennaio1994 A 7 aprile1994Belgio<sup>*</sup> <sup>a</sup> 6 marzo1984 A 6 giugno1984Belize <sup>a</sup>26 maggio1995 A26 agosto1995Benin <sup>a</sup>11 febbraio2000 A11 maggio2000Bolivia <sup>a</sup> 4 giugno1999 A 4 settembre1999Brasile<sup>*</sup> <sup>a</sup>29 gennaio198829 aprile1988Brunei <sup>d</sup>23 ottobre1986 A23 gennaio1987Bulgaria<sup>*</sup> <sup>a</sup>12 dicembre1984 A12 marzo1985Cambogia <sup>a</sup>28 novembre1994 A28 febbraio1995Camerun <sup>a</sup>18 settembre2009 A18 dicembre2009Canada<sup>*</sup> <sup>a</sup>16 novembre1992 A16 febbraio1993Capo Verde <sup>a</sup> 4 luglio2003 A 4 ottobre2003Ceca, Repubblica <sup>a</sup>19 ottobre1993 S 1° gennaio1993Cile <sup>a</sup> <sup>e</sup>10 ottobre1994 A10 gennaio1995Cina <sup>a</sup> 1° luglio1983 A 2 ottobre1983 Hong Kong <sup>e f</sup>20 giugno1997 1° luglio1997 Macao <sup>g</sup><sup>h</sup>10 dicembre199920 dicembre1999Cipro <sup>a</sup>22 giugno1989 A22 settembre1989Colombia <sup>a</sup>27 luglio1981 A 2 ottobre1983Comore <sup>a</sup>22 novembre2000 A22 febbraio2001Congo (Kinshasa) <sup>a</sup> 7 settembre2004 A 7 dicembre2004Cook, Isole12 marzo2007 A12 giugno2007Corea (Nord) <sup>a</sup> 1° maggio1985 A 1° agosto1985Corea (Sud) <sup>a</sup>23 luglio1984 A23 ottobre1984Côte d’Ivoire <sup>a</sup> 5 ottobre1987 A 5 gennaio1988Croazia <sup>a</sup>27 luglio1992 S 8 ottobre1991Cuba <sup>j</sup>21 dicembre1992 A21 marzo1993Danimarca<sup>*</sup> <sup>a</sup>27 novembre1980 A 2 ottobre1983 Groenlandia <sup>k</sup> 1° gennaio1997 1° gennaio1997 Isole Faeröer <sup>l</sup>22 aprile198522 aprile1985Dominica <sup>d</sup>21 giugno2000 A21 settembre2000Dominicana, Repubblica <sup>a</sup>24 giugno1999 A24 settembre1999Ecuador <sup>a</sup>18 maggio1990 A18 agosto1990Egitto <sup>a</sup> 7 agosto1986 A 7 novembre1986El Salvador <sup>a</sup>24 settembre2008 A24 dicembre2008Emirati Arabi Uniti <sup>a</sup>15 gennaio2007 A15 aprile2007Estonia <sup>a</sup>16 dicembre1991 A16 marzo1992Figi <sup>m</sup> 8 marzo2016 A 8 giugno2016Filippine <sup>a</sup>15 giugno2001 A15 settembre2001Finlandia <sup>a</sup>20 settembre1983 A 2 ottobre1983Francia<sup>*</sup> <sup>a</sup>25 settembre1981 2 ottobre1983Gabon <sup>a</sup>26 aprile1983 A 2 ottobre1983Gambia <sup>a</sup> 1° novembre1991 A 1° febbraio1992Georgia <sup>a</sup> 8 novembre1994 A 8 febbraio1995Germania<sup>**</sup> <sup>a</sup>21 gennaio1982 2 ottobre1983Ghana <sup>a</sup> 3 giugno1991 A 3 settembre1991Giamaica <sup>a</sup>13 marzo1991 A13 giugno1991Giappone<sup>*</sup> <sup>a</sup> 9 giugno1983 A 2 ottobre1983Gibuti <sup>a</sup> 1° marzo1990 A 1° giugno1990Giordania <sup>d</sup> 2 giugno2000 A 2 settembre2006Grecia <sup>a</sup>23 settembre1982 A 2 ottobre1983Grenada <sup>n</sup>26 luglio2018 A26 ottobre2018Guatemala <sup>a</sup> 3 novembre1997 A 3 febbraio1998Guinea equatoriale <sup>a</sup>24 aprile1996 A24 luglio1996Guinea <sup>a</sup> 2 ottobre2002 A 2 gennaio2003Guinea-Bissau <sup>a</sup>24 ottobre2016 A24 gennaio2017Guyana <sup>a</sup>10 dicembre1997 A10 marzo1998Honduras <sup>c</sup> <sup>j</sup> <sup>o</sup>21 agosto2001 A21 novembre2001India <sup>a</sup>24 settembre1986 A24 dicembre1986Indonesia<sup>* a</sup>21 ottobre1986 A21 gennaio1987Iran <sup>a</sup>25 ottobre2002 A25 gennaio2003Iraq <sup>a</sup> 6 febbraio2018 A 6 maggio2018Irlanda <sup>a</sup> 6 gennaio1995 A 6 aprile1995Islanda <sup>a</sup> <sup>bb</sup>25 giugno1985 A25 settembre1985Isole Marshall <sup>a</sup>26 aprile1988 A26 luglio1988Israele <sup>d p</sup>31 agosto1983 A 2 ottobre1983Italia<sup>**</sup> <sup>a</sup> 1° ottobre1982 A 2 ottobre1983Kazakstan <sup>a</sup> 7 marzo1994 A 7 giugno1994Kenya <sup>a</sup>15 dicembre1992 A15 marzo1993Kiribati <sup>a</sup> 5 febbraio2007 A 5 maggio2007Kuwait <sup>a</sup> 7 agosto2007 A 7 novembre2007Lettonia <sup>a</sup>20 maggio1992 A20 agosto1992Libano <sup>a</sup>18 luglio1983 A 2 ottobre1983Liberia <sup>a</sup>28 ottobre1980 2 ottobre1983Libia <sup>a</sup>28 aprile2005 A28 luglio2005Lituania <sup>a</sup> 4 dicembre1991 A 4 marzo1992Lussemburgo <sup>a</sup>14 febbraio1991 A14 maggio1991Madagascar <sup>a</sup>30 agosto200530 novembre2005Malawi <sup>a</sup>17 dicembre2001 A17 marzo2002Malaysia <sup>a</sup>31 gennaio1997 A1° maggio1997Maldive <sup>c</sup>20 maggio2005 A20 agosto2005Malta <sup>a</sup>21 giugno1991 A21 settembre1991Marocco <sup>a</sup>12 ottobre1993 A12 gennaio1994Mauritania <sup>a</sup>24 novembre1997 A24 febbraio1998Maurizio <sup>a</sup> 6 aprile1995 A 6 luglio1995Messico <sup>c</sup> <sup>j</sup>23 aprile199223 luglio1992Moldova <sup>a</sup>11 ottobre200511 gennaio2006Monaco <sup>a</sup>20 agosto1992 A20 novembre1992Mongolia <sup>a</sup>15 ottobre2003 A15 gennaio2004Montenegro <sup>a</sup> 3 giugno2006 S 3 giugno2006Mozambico <sup>a</sup> 9 novembre2005 9 febbraio2006Myanmar <sup>a</sup> 4 maggio1988 A 4 agosto1988Namibia <sup>d p</sup>18 dicembre2002 A18 marzo2003Nicaragua <sup>a</sup> 1° febbraio2001 A 1° maggio2001Nigeria <sup>a</sup>24 maggio2002 A24 agosto2002Niue <sup>a</sup>27 giugno2012 A27 settembre2012Norvegia<sup>**</sup> <sup>a</sup> <sup>p</sup>15 luglio1980 A 2 ottobre1983Nuova Zelanda <sup>d q</sup>25 settembre1998 A25 dicembre1998Oman<sup>*</sup> <sup>a</sup>13 marzo1984 A13 giugno1984Paesi Bassi<sup>* **</sup> <sup>a</sup>30 giugno1983 2 ottobre1983 Aruba <sup>r s</sup> 1° gennaio1986 1° gennaio1986 Curaçao <sup>r t</sup>30 giugno1983 2 ottobre1983 Parte caraibica (Bonaire, Sant’Eustachio e Saba) <sup>a</sup>30 giugno1983 2 ottobre1983 Sint Maarten <sup>r t</sup>30 giugno1983 2 ottobre1983Pakistan <sup>a</sup>22 novembre1994 A22 febbraio1995Palau <sup>a</sup>29 settembre2011 A29 dicembre2011Panama <sup>a</sup>20 febbraio1985 A20 maggio1985Papua Nuova Guinea <sup>a</sup>25 ottobre1993 A25 gennaio1994Perù <sup>a</sup>25 aprile1980 A 2 ottobre1983Polonia <sup>a</sup> 1° aprile1986 1° luglio1986Portogallo <sup>a</sup>22 ottobre198722 gennaio1988Qatar <sup>a</sup> 8 marzo2006 A 8 giugno2006Regno Unito<sup>*</sup> <sup>a</sup>22 maggio1980 2 ottobre1983 Bermuda <sup>u</sup> 8 giugno198823 giugno1988 Gibilterra <sup>u</sup> 1° novembre1988 1° dicembre1988 Isole Caimane <sup>u</sup> 9 maggio198823 giugno1988 Isole Falkland <sup>u</sup>14 novembre199514 novembre1995 Jersey <sup>v</sup>30 dicembre201230 dicembre2012 Man, Isola di <sup>w</sup> <sup>x</sup> 2 aprile1986 1° luglio1986Romania <sup>m y</sup>15 aprile1993 A15 luglio1993Russia <sup>a</sup> 3 novembre1983 A 3 febbraio1984Saint Kitts e Nevis<sup>*</sup> <sup>a</sup>24 dicembre1997 A24 marzo1998Saint Lucia <sup>a</sup>12 luglio2000 A12 ottobre2000Saint Vincent e Grenadine <sup>a</sup>28 ottobre1983 A28 gennaio1984Salomone, Isole <sup>a</sup>30 giugno2004 A30 settembre2004Samoa <sup>a</sup> 7 febbraio2002 A 7 maggio2002São Tomé e Príncipe <sup>a</sup>29 ottobre1998 A29 gennaio1999Seicelle <sup>cc</sup>28 novembre1990 A28 febbraio1991Senegal <sup>a</sup>16 gennaio1997 A16 aprile1997Serbia <sup>a</sup> <sup>z</sup>27 aprile1992 S 2 ottobre1983Sierra Leone <sup>a</sup>26 luglio2001 A26 ottobre2001Singapore <sup>a</sup> 1° novembre1990 A 1° febbraio1991Siria<sup>*</sup><sup>a</sup> 9 novembre1988 A 9 febbraio1989Slovacchia <sup>a</sup>30 gennaio1995 S 1° gennaio1993Slovenia <sup>a</sup>12 novembre1992 S25 giugno1991Somalia <sup>n</sup>16 marzo2020 A16 giugno2020Spagna <sup>a</sup> 6 luglio1984 6 ottobre1984Sri Lanka <sup>a</sup>24 giugno1997 A24 settembre1997Stati Uniti<sup>*</sup> <sup>d</sup> <sup>p</sup>12 agosto1980 2 ottobre1983Sudafrica <sup>a</sup>28 novembre1984 A28 febbraio1985Sudan <sup>a</sup>21 gennaio2015 A21 aprile2015Suriname <sup>a</sup> 4 novembre1988 A 4 febbraio1989Svezia<sup>**</sup> <sup>a</sup> 9 giugno1980 2 ottobre1983Svizzera <sup>a</sup> <sup>dd</sup>15 dicembre1987 A15 marzo1988Tanzania <sup>a</sup>23 luglio2008 A23 ottobre2008Thailandia <sup>n</sup> 2 novembre2007 A 2 novembre2008Togo <sup>a</sup> 9 febbraio1990 A 9 maggio1990Tonga <sup>a</sup> 1° febbraio1996 A 1° maggio1996Trinidad e Tobago <sup>a</sup> 6 marzo2000 A 6 giugno2000Tunisia <sup>a</sup>10 ottobre1980 A 2 ottobre1983Turchia <sup>a c</sup> 10 ottobre1990 A10 gennaio1991Turkmenistan <sup>a</sup> 4 febbraio2009 A 4 maggio2009Uganda <sup>n</sup> 3 aprile2019 A 3 luglio2019Tuvalu <sup>a</sup>22 agosto1985 A22 novembre1985Ucraina <sup>a</sup>25 ottobre1993 A25 gennaio1994Ungheria <sup>d</sup>14 gennaio1985 A14 aprile1985Uruguay <sup>a</sup>30 aprile1979 F 2 ottobre1983Vanuatu <sup>a</sup>13 aprile1989 A13 luglio1989Venezuela <sup>a</sup>29 luglio1994 A29 ottobre1994Vietnam <sup>a</sup>29 maggio1991 A29 agosto1991* Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato ha accettato gli all. III, IV e V della Conv.<sup>b</sup>Questo Stato non ha accettato l’all. IV della Conv.<sup>c</sup> Questo Stato ha accettato l’all. V della Conv.<sup>d</sup>Questo Stato ha accettato gli all. III e V della Conv.<sup>e</sup>Questo Stato ha accettato gli all. III e IV della Conv.<sup>f</sup>Gli all. III, IV e V della Conv. valgono per Hong Kong.<sup>g</sup>Dall’11 apr. 1985 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione <sup>territoriale</sup> del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 20 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>h</sup> Gli all. III, IV e V della Conv. valgono per Macao.<sup>i</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione <sup>territoriale</sup> del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>j</sup>Questo stato non ha accettato gli all. III e IV della Conv.<sup>k</sup>Gli all III e V si applicano pure alla Groenlandia.<sup>l</sup>Gli all. III, IV et V si applicano alle Isole Féroé.<sup>m</sup> Questo Stato ha accettato gli all. IV e V della Conv.<sup>n</sup> Questo Stato non ha accettato gli all. III, IV e V della Conv.<sup>o</sup>Questo Stato ha accettato l’all. III il 30 nov. 2015 con effetto dal 29 feb. 2016<sup>p</sup>Questo Stato non ha accettato l’all. IV della Conv. <sup>q</sup>Questo Stato non ha accettato l’all. IV della Conv., salvo per l’Antartide.<sup>r</sup>Gli all. III e V valgono anche per Aruba, Curaçao e Sint Maarten.<sup>s</sup>L’all. IV vale anche per Aruba dal 20 apr. 2006.<sup>t</sup>L’all. IV della Conv. vale anche per Curaçao e Sint Maarten a partire dal 14 set. 2009.<sup>u</sup>La ratifica vale soltanto per gli all. I, II, III e V della Conv.<sup>v</sup>Gli all. I e II valgono per il Bailiwick de Jersey.<sup>w</sup>Gli all. I, II, III e V della Conv. si applicano anche all’Îsola di Man.<sup>x</sup>L’all. IV della Conv. s’applica all’Îsola de Man dal 13 feb. 2012.<sup>y</sup>Questo Stato non ha accettato l’all. III della Conv.<sup>z</sup>31 ott. 1980: Adesione dalla Repubblica socialista federale di Jugoslavia. 4 feb. 2003: La Repubblica federativa di Jugoslavia diventa Serbia e Montenegro..<sup>aa</sup> Questo Stato ha accettato l’all. IV l’8 giu. 2017 con effetto dall’8 set. 2017.<sup>bb</sup> Questo Stato ha accettato l’all. IV il 16 gen. 2019 con effetto dal 16 apr. 2019.<sup>cc</sup> Questo Stato ha accettato gli all. III, IV e V il 29 nov. 2019 con effetto a dal 29 feb. 2020.<sup>dd</sup>L’all. IV é entato in vigore per la Svizzera il 27 set. 2003 (RU **2003** 3229).
+**Art. X**1.Il tribunale pronuncia la propria sentenza entro un termine di cinque mesi a partire dalla data della propria costituzione, a meno che non decida, in caso di necessità, di prorogare tale termine per un ulteriore periodo di tempo non superiore a tre mesi. La sentenza del tribunale viene motivata. Essa è definitiva e inappellabile e viene comunicata al Segretario generale dell’Organizzazione. Le Parti devono uniformarvisi senza indugio.2.Ogni controversia che potrebbe sorgere fra le Parti sull’interpretazione o sull’esecuzione di una sentenza, può essere sottoposta dalla Parte più diligente al giudizio del tribunale che l’ha resa o, se quest’ultimo non può esserne investito, di un tribunale costituito a tale scopo nello stesso modo del primo.
 
-[^1]: RU 1988 1652; FF 1986 II 541 Art. 3 lett. a del DF del 17 feb. 1978 (RU 1988 1240).
-[^2]: Il testo di tale annesso, e le sue mod., non è pubblicato nella RU (RU 1989 636, 1993 2522). Estratti possono essere ottenuti presso l’UFCL, Vendita di pubblicazioni ufficiali, 3003 Berna, o all’indirizzo Internet: www.bbl.admin.ch/bundespublikationen.
+Campo d’applicazione il 29 luglio 2020 del Protocollo del 1978 e della Convenzione del 1973 emendata dal Protocollo stesso
+
+| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Albania <sup>a</sup> | 9 gennaio | 2007 A | 9 aprile | 2007 |
+| Algeria<sup>*</sup> <sup>a</sup> | 31 gennaio | 1989 A | 1° maggio | 1989 |
+| Angola <sup>a</sup> | 4 ottobre | 2001 A | 4 gennaio | 2002 |
+| Antigua e Barbuda <sup>a</sup> | 29 gennaio | 1988 A | 29 aprile | 1988 |
+| Arabia Saudita <sup>a</sup> | 23 maggio | 2005 A | 23 maggio | 2005 |
+| Argentina<sup>*</sup> <sup>a</sup> | 31 agosto | 1993 A | 1° dicembre | 1993 |
+| Australia <sup>a</sup> | 14 ottobre | 1987 | 14 gennaio | 1988 |
+| Austria <sup>a</sup> | 27 maggio | 1988 A | 27 agosto | 1988 |
+| Azerbaigian <sup>a</sup> | 16 luglio | 2000 A | 16 ottobre | 2004 |
+| Bahamas <sup>a</sup> <sup>aa</sup> | 7 giugno | 1983 A | 2 ottobre | 1983 |
+| Bahrein <sup>c</sup> | 27 aprile | 2007 A | 27 luglio | 2007 |
+| Bangladesh <sup>a</sup> | 18 dicembre | 2002 A | 18 marzo | 2003 |
+| Barbados <sup>a</sup> | 6 maggio | 1994 A | 6 agosto | 1994 |
+| Belarus <sup>a</sup> | 7 gennaio | 1994 A | 7 aprile | 1994 |
+| Belgio<sup>*</sup> <sup>a</sup> | 6 marzo | 1984 A | 6 giugno | 1984 |
+| Belize <sup>a</sup> | 26 maggio | 1995 A | 26 agosto | 1995 |
+| Benin <sup>a</sup> | 11 febbraio | 2000 A | 11 maggio | 2000 |
+| Bolivia <sup>a</sup> | 4 giugno | 1999 A | 4 settembre | 1999 |
+| Brasile<sup>*</sup> <sup>a</sup> | 29 gennaio | 1988 | 29 aprile | 1988 |
+| Brunei <sup>d</sup> | 23 ottobre | 1986 A | 23 gennaio | 1987 |
+| Bulgaria<sup>*</sup> <sup>a</sup> | 12 dicembre | 1984 A | 12 marzo | 1985 |
+| Cambogia <sup>a</sup> | 28 novembre | 1994 A | 28 febbraio | 1995 |
+| Camerun <sup>a</sup> | 18 settembre | 2009 A | 18 dicembre | 2009 |
+| Canada<sup>*</sup> <sup>a</sup> | 16 novembre | 1992 A | 16 febbraio | 1993 |
+| Capo Verde <sup>a</sup> | 4 luglio | 2003 A | 4 ottobre | 2003 |
+| Ceca, Repubblica <sup>a</sup> | 19 ottobre | 1993 S | 1° gennaio | 1993 |
+| Cile <sup>a</sup> <sup>e</sup> | 10 ottobre | 1994 A | 10 gennaio | 1995 |
+| Cina <sup>a</sup> | 1° luglio | 1983 A | 2 ottobre | 1983 |
+| Hong Kong <sup>e f</sup> | 20 giugno | 1997 | 1° luglio | 1997 |
+| Macao <sup>g</sup><sup>h</sup> | 10 dicembre | 1999 | 20 dicembre | 1999 |
+| Cipro <sup>a</sup> | 22 giugno | 1989 A | 22 settembre | 1989 |
+| Colombia <sup>a</sup> | 27 luglio | 1981 A | 2 ottobre | 1983 |
+| Comore <sup>a</sup> | 22 novembre | 2000 A | 22 febbraio | 2001 |
+| Congo (Kinshasa) <sup>a</sup> | 7 settembre | 2004 A | 7 dicembre | 2004 |
+| Cook, Isole | 12 marzo | 2007 A | 12 giugno | 2007 |
+| Corea (Nord) <sup>a</sup> | 1° maggio | 1985 A | 1° agosto | 1985 |
+| Corea (Sud) <sup>a</sup> | 23 luglio | 1984 A | 23 ottobre | 1984 |
+| Côte d’Ivoire <sup>a</sup> | 5 ottobre | 1987 A | 5 gennaio | 1988 |
+| Croazia <sup>a</sup> | 27 luglio | 1992 S | 8 ottobre | 1991 |
+| Cuba <sup>j</sup> | 21 dicembre | 1992 A | 21 marzo | 1993 |
+| Danimarca<sup>*</sup> <sup>a</sup> | 27 novembre | 1980 A | 2 ottobre | 1983 |
+| Groenlandia <sup>k</sup> | 1° gennaio | 1997 | 1° gennaio | 1997 |
+| Isole Faeröer <sup>l</sup> | 22 aprile | 1985 | 22 aprile | 1985 |
+| Dominica <sup>d</sup> | 21 giugno | 2000 A | 21 settembre | 2000 |
+| Dominicana, Repubblica <sup>a</sup> | 24 giugno | 1999 A | 24 settembre | 1999 |
+| Ecuador <sup>a</sup> | 18 maggio | 1990 A | 18 agosto | 1990 |
+| Egitto <sup>a</sup> | 7 agosto | 1986 A | 7 novembre | 1986 |
+| El Salvador <sup>a</sup> | 24 settembre | 2008 A | 24 dicembre | 2008 |
+| Emirati Arabi Uniti <sup>a</sup> | 15 gennaio | 2007 A | 15 aprile | 2007 |
+| Estonia <sup>a</sup> | 16 dicembre | 1991 A | 16 marzo | 1992 |
+| Figi <sup>m</sup> | 8 marzo | 2016 A | 8 giugno | 2016 |
+| Filippine <sup>a</sup> | 15 giugno | 2001 A | 15 settembre | 2001 |
+| Finlandia <sup>a</sup> | 20 settembre | 1983 A | 2 ottobre | 1983 |
+| Francia<sup>*</sup> <sup>a</sup> | 25 settembre | 1981 | 2 ottobre | 1983 |
+| Gabon <sup>a</sup> | 26 aprile | 1983 A | 2 ottobre | 1983 |
+| Gambia <sup>a</sup> | 1° novembre | 1991 A | 1° febbraio | 1992 |
+| Georgia <sup>a</sup> | 8 novembre | 1994 A | 8 febbraio | 1995 |
+| Germania<sup>**</sup> <sup>a</sup> | 21 gennaio | 1982 | 2 ottobre | 1983 |
+| Ghana <sup>a</sup> | 3 giugno | 1991 A | 3 settembre | 1991 |
+| Giamaica <sup>a</sup> | 13 marzo | 1991 A | 13 giugno | 1991 |
+| Giappone<sup>*</sup> <sup>a</sup> | 9 giugno | 1983 A | 2 ottobre | 1983 |
+| Gibuti <sup>a</sup> | 1° marzo | 1990 A | 1° giugno | 1990 |
+| Giordania <sup>d</sup> | 2 giugno | 2000 A | 2 settembre | 2006 |
+| Grecia <sup>a</sup> | 23 settembre | 1982 A | 2 ottobre | 1983 |
+| Grenada <sup>n</sup> | 26 luglio | 2018 A | 26 ottobre | 2018 |
+| Guatemala <sup>a</sup> | 3 novembre | 1997 A | 3 febbraio | 1998 |
+| Guinea equatoriale <sup>a</sup> | 24 aprile | 1996 A | 24 luglio | 1996 |
+| Guinea <sup>a</sup> | 2 ottobre | 2002 A | 2 gennaio | 2003 |
+| Guinea-Bissau <sup>a</sup> | 24 ottobre | 2016 A | 24 gennaio | 2017 |
+| Guyana <sup>a</sup> | 10 dicembre | 1997 A | 10 marzo | 1998 |
+| Honduras <sup>c</sup> <sup>j</sup> <sup>o</sup> | 21 agosto | 2001 A | 21 novembre | 2001 |
+| India <sup>a</sup> | 24 settembre | 1986 A | 24 dicembre | 1986 |
+| Indonesia<sup>* a</sup> | 21 ottobre | 1986 A | 21 gennaio | 1987 |
+| Iran <sup>a</sup> | 25 ottobre | 2002 A | 25 gennaio | 2003 |
+| Iraq <sup>a</sup> | 6 febbraio | 2018 A | 6 maggio | 2018 |
+| Irlanda <sup>a</sup> | 6 gennaio | 1995 A | 6 aprile | 1995 |
+| Islanda <sup>a</sup> <sup>bb</sup> | 25 giugno | 1985 A | 25 settembre | 1985 |
+| Isole Marshall <sup>a</sup> | 26 aprile | 1988 A | 26 luglio | 1988 |
+| Israele <sup>d p</sup> | 31 agosto | 1983 A | 2 ottobre | 1983 |
+| Italia<sup>**</sup> <sup>a</sup> | 1° ottobre | 1982 A | 2 ottobre | 1983 |
+| Kazakstan <sup>a</sup> | 7 marzo | 1994 A | 7 giugno | 1994 |
+| Kenya <sup>a</sup> | 15 dicembre | 1992 A | 15 marzo | 1993 |
+| Kiribati <sup>a</sup> | 5 febbraio | 2007 A | 5 maggio | 2007 |
+| Kuwait <sup>a</sup> | 7 agosto | 2007 A | 7 novembre | 2007 |
+| Lettonia <sup>a</sup> | 20 maggio | 1992 A | 20 agosto | 1992 |
+| Libano <sup>a</sup> | 18 luglio | 1983 A | 2 ottobre | 1983 |
+| Liberia <sup>a</sup> | 28 ottobre | 1980 | 2 ottobre | 1983 |
+| Libia <sup>a</sup> | 28 aprile | 2005 A | 28 luglio | 2005 |
+| Lituania <sup>a</sup> | 4 dicembre | 1991 A | 4 marzo | 1992 |
+| Lussemburgo <sup>a</sup> | 14 febbraio | 1991 A | 14 maggio | 1991 |
+| Madagascar <sup>a</sup> | 30 agosto | 2005 | 30 novembre | 2005 |
+| Malawi <sup>a</sup> | 17 dicembre | 2001 A | 17 marzo | 2002 |
+| Malaysia <sup>a</sup> | 31 gennaio | 1997 A | 1° maggio | 1997 |
+| Maldive <sup>c</sup> | 20 maggio | 2005 A | 20 agosto | 2005 |
+| Malta <sup>a</sup> | 21 giugno | 1991 A | 21 settembre | 1991 |
+| Marocco <sup>a</sup> | 12 ottobre | 1993 A | 12 gennaio | 1994 |
+| Mauritania <sup>a</sup> | 24 novembre | 1997 A | 24 febbraio | 1998 |
+| Maurizio <sup>a</sup> | 6 aprile | 1995 A | 6 luglio | 1995 |
+| Messico <sup>c</sup> <sup>j</sup> | 23 aprile | 1992 | 23 luglio | 1992 |
+| Moldova <sup>a</sup> | 11 ottobre | 2005 | 11 gennaio | 2006 |
+| Monaco <sup>a</sup> | 20 agosto | 1992 A | 20 novembre | 1992 |
+| Mongolia <sup>a</sup> | 15 ottobre | 2003 A | 15 gennaio | 2004 |
+| Montenegro <sup>a</sup> | 3 giugno | 2006 S | 3 giugno | 2006 |
+| Mozambico <sup>a</sup> | 9 novembre | 2005 | 9 febbraio | 2006 |
+| Myanmar <sup>a</sup> | 4 maggio | 1988 A | 4 agosto | 1988 |
+| Namibia <sup>d p</sup> | 18 dicembre | 2002 A | 18 marzo | 2003 |
+| Nicaragua <sup>a</sup> | 1° febbraio | 2001 A | 1° maggio | 2001 |
+| Nigeria <sup>a</sup> | 24 maggio | 2002 A | 24 agosto | 2002 |
+| Niue <sup>a</sup> | 27 giugno | 2012 A | 27 settembre | 2012 |
+| Norvegia<sup>**</sup> <sup>a</sup> <sup>p</sup> | 15 luglio | 1980 A | 2 ottobre | 1983 |
+| Nuova Zelanda <sup>d q</sup> | 25 settembre | 1998 A | 25 dicembre | 1998 |
+| Oman<sup>*</sup> <sup>a</sup> | 13 marzo | 1984 A | 13 giugno | 1984 |
+| Paesi Bassi<sup>* **</sup> <sup>a</sup> | 30 giugno | 1983 | 2 ottobre | 1983 |
+| Aruba <sup>r s</sup> | 1° gennaio | 1986 | 1° gennaio | 1986 |
+| Curaçao <sup>r t</sup> | 30 giugno | 1983 | 2 ottobre | 1983 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) <sup>a</sup> | 30 giugno | 1983 | 2 ottobre | 1983 |
+| Sint Maarten <sup>r t</sup> | 30 giugno | 1983 | 2 ottobre | 1983 |
+| Pakistan <sup>a</sup> | 22 novembre | 1994 A | 22 febbraio | 1995 |
+| Palau <sup>a</sup> | 29 settembre | 2011 A | 29 dicembre | 2011 |
+| Panama <sup>a</sup> | 20 febbraio | 1985 A | 20 maggio | 1985 |
+| Papua Nuova Guinea <sup>a</sup> | 25 ottobre | 1993 A | 25 gennaio | 1994 |
+| Perù <sup>a</sup> | 25 aprile | 1980 A | 2 ottobre | 1983 |
+| Polonia <sup>a</sup> | 1° aprile | 1986 | 1° luglio | 1986 |
+| Portogallo <sup>a</sup> | 22 ottobre | 1987 | 22 gennaio | 1988 |
+| Qatar <sup>a</sup> | 8 marzo | 2006 A | 8 giugno | 2006 |
+| Regno Unito<sup>*</sup> <sup>a</sup> | 22 maggio | 1980 | 2 ottobre | 1983 |
+| Bermuda <sup>u</sup> | 8 giugno | 1988 | 23 giugno | 1988 |
+| Gibilterra <sup>u</sup> | 1° novembre | 1988 | 1° dicembre | 1988 |
+| Isole Caimane <sup>u</sup> | 9 maggio | 1988 | 23 giugno | 1988 |
+| Isole Falkland <sup>u</sup> | 14 novembre | 1995 | 14 novembre | 1995 |
+| Jersey <sup>v</sup> | 30 dicembre | 2012 | 30 dicembre | 2012 |
+| Man, Isola di <sup>w</sup> <sup>x</sup> | 2 aprile | 1986 | 1° luglio | 1986 |
+| Romania <sup>m y</sup> | 15 aprile | 1993 A | 15 luglio | 1993 |
+| Russia <sup>a</sup> | 3 novembre | 1983 A | 3 febbraio | 1984 |
+| Saint Kitts e Nevis<sup>*</sup> <sup>a</sup> | 24 dicembre | 1997 A | 24 marzo | 1998 |
+| Saint Lucia <sup>a</sup> | 12 luglio | 2000 A | 12 ottobre | 2000 |
+| Saint Vincent e Grenadine <sup>a</sup> | 28 ottobre | 1983 A | 28 gennaio | 1984 |
+| Salomone, Isole <sup>a</sup> | 30 giugno | 2004 A | 30 settembre | 2004 |
+| Samoa <sup>a</sup> | 7 febbraio | 2002 A | 7 maggio | 2002 |
+| São Tomé e Príncipe <sup>a</sup> | 29 ottobre | 1998 A | 29 gennaio | 1999 |
+| Seicelle <sup>cc</sup> | 28 novembre | 1990 A | 28 febbraio | 1991 |
+| Senegal <sup>a</sup> | 16 gennaio | 1997 A | 16 aprile | 1997 |
+| Serbia <sup>a</sup> <sup>z</sup> | 27 aprile | 1992 S | 2 ottobre | 1983 |
+| Sierra Leone <sup>a</sup> | 26 luglio | 2001 A | 26 ottobre | 2001 |
+| Singapore <sup>a</sup> | 1° novembre | 1990 A | 1° febbraio | 1991 |
+| Siria<sup>*</sup><sup>a</sup> | 9 novembre | 1988 A | 9 febbraio | 1989 |
+| Slovacchia <sup>a</sup> | 30 gennaio | 1995 S | 1° gennaio | 1993 |
+| Slovenia <sup>a</sup> | 12 novembre | 1992 S | 25 giugno | 1991 |
+| Somalia <sup>n</sup> | 16 marzo | 2020 A | 16 giugno | 2020 |
+| Spagna <sup>a</sup> | 6 luglio | 1984 | 6 ottobre | 1984 |
+| Sri Lanka <sup>a</sup> | 24 giugno | 1997 A | 24 settembre | 1997 |
+| Stati Uniti<sup>*</sup> <sup>d</sup> <sup>p</sup> | 12 agosto | 1980 | 2 ottobre | 1983 |
+| Sudafrica <sup>a</sup> | 28 novembre | 1984 A | 28 febbraio | 1985 |
+| Sudan <sup>a</sup> | 21 gennaio | 2015 A | 21 aprile | 2015 |
+| Suriname <sup>a</sup> | 4 novembre | 1988 A | 4 febbraio | 1989 |
+| Svezia<sup>**</sup> <sup>a</sup> | 9 giugno | 1980 | 2 ottobre | 1983 |
+| Svizzera <sup>a</sup> <sup>dd</sup> | 15 dicembre | 1987 A | 15 marzo | 1988 |
+| Tanzania <sup>a</sup> | 23 luglio | 2008 A | 23 ottobre | 2008 |
+| Thailandia <sup>n</sup> | 2 novembre | 2007 A | 2 novembre | 2008 |
+| Togo <sup>a</sup> | 9 febbraio | 1990 A | 9 maggio | 1990 |
+| Tonga <sup>a</sup> | 1° febbraio | 1996 A | 1° maggio | 1996 |
+| Trinidad e Tobago <sup>a</sup> | 6 marzo | 2000 A | 6 giugno | 2000 |
+| Tunisia <sup>a</sup> | 10 ottobre | 1980 A | 2 ottobre | 1983 |
+| Turchia <sup>a c</sup> | 10 ottobre | 1990 A | 10 gennaio | 1991 |
+| Turkmenistan <sup>a</sup> | 4 febbraio | 2009 A | 4 maggio | 2009 |
+| Uganda <sup>n</sup> | 3 aprile | 2019 A | 3 luglio | 2019 |
+| Tuvalu <sup>a</sup> | 22 agosto | 1985 A | 22 novembre | 1985 |
+| Ucraina <sup>a</sup> | 25 ottobre | 1993 A | 25 gennaio | 1994 |
+| Ungheria <sup>d</sup> | 14 gennaio | 1985 A | 14 aprile | 1985 |
+| Uruguay <sup>a</sup> | 30 aprile | 1979 F | 2 ottobre | 1983 |
+| Vanuatu <sup>a</sup> | 13 aprile | 1989 A | 13 luglio | 1989 |
+| Venezuela <sup>a</sup> | 29 luglio | 1994 A | 29 ottobre | 1994 |
+| Vietnam <sup>a</sup> | 29 maggio | 1991 A | 29 agosto | 1991 |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Questo Stato ha accettato gli all. III, IV e V della Conv. |  |  |  |  |
+| <sup>b</sup> Questo Stato non ha accettato l’all. IV della Conv. |  |  |  |  |
+| <sup>c</sup> Questo Stato ha accettato l’all. V della Conv. |  |  |  |  |
+| <sup>d</sup> Questo Stato ha accettato gli all. III e V della Conv. |  |  |  |  |
+| <sup>e</sup> Questo Stato ha accettato gli all. III e IV della Conv. |  |  |  |  |
+| <sup>f</sup> Gli all. III, IV e V della Conv. valgono per Hong Kong. |  |  |  |  |
+| <sup>g</sup> Dall’11 apr. 1985 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione <sup>territoriale</sup> del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 20 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>h</sup> Gli all. III, IV e V della Conv. valgono per Macao. |  |  |  |  |
+| <sup>i</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione <sup>territoriale</sup> del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
+| <sup>j</sup> Questo stato non ha accettato gli all. III e IV della Conv. |  |  |  |  |
+| <sup>k</sup> Gli all III e V si applicano pure alla Groenlandia. |  |  |  |  |
+| <sup>l</sup> Gli all. III, IV et V si applicano alle Isole Féroé. |  |  |  |  |
+| <sup>m</sup> Questo Stato ha accettato gli all. IV e V della Conv. |  |  |  |  |
+| <sup>n</sup> Questo Stato non ha accettato gli all. III, IV e V della Conv. |  |  |  |  |
+| <sup>o</sup> Questo Stato ha accettato l’all. III il 30 nov. 2015 con effetto dal 29 feb. 2016 |  |  |  |  |
+| <sup>p</sup> Questo Stato non ha accettato l’all. IV della Conv. |  |  |  |  |
+| <sup>q</sup> Questo Stato non ha accettato l’all. IV della Conv., salvo per l’Antartide. |  |  |  |  |
+| <sup>r</sup> Gli all. III e V valgono anche per Aruba, Curaçao e Sint Maarten. |  |  |  |  |
+| <sup>s</sup> L’all. IV vale anche per Aruba dal 20 apr. 2006. |  |  |  |  |
+| <sup>t</sup> L’all. IV della Conv. vale anche per Curaçao e Sint Maarten a partire dal 14 set. 2009. |  |  |  |  |
+| <sup>u</sup> La ratifica vale soltanto per gli all. I, II, III e V della Conv. |  |  |  |  |
+| <sup>v</sup> Gli all. I e II valgono per il Bailiwick de Jersey. |  |  |  |  |
+| <sup>w</sup> Gli all. I, II, III e V della Conv. si applicano anche all’Îsola di Man. |  |  |  |  |
+| <sup>x</sup> L’all. IV della Conv. s’applica all’Îsola de Man dal 13 feb. 2012. |  |  |  |  |
+| <sup>y</sup> Questo Stato non ha accettato l’all. III della Conv. |  |  |  |  |
+| <sup>z</sup> 31 ott. 1980: Adesione dalla Repubblica socialista federale di Jugoslavia. 4 feb. 2003: La Repubblica federativa di Jugoslavia diventa Serbia e Montenegro.. |  |  |  |  |
+| <sup>aa</sup> Questo Stato ha accettato l’all. IV l’8 giu. 2017 con effetto dall’8 set. 2017. |  |  |  |  |
+| <sup>bb</sup> Questo Stato ha accettato l’all. IV il 16 gen. 2019 con effetto dal 16 apr. 2019. |  |  |  |  |
+| <sup>cc</sup> Questo Stato ha accettato gli all. III, IV e V il 29 nov. 2019 con effetto a dal 29 feb. 2020. |  |  |  |  |
+| <sup>dd</sup> L’all. IV é entato in vigore per la Svizzera il 27 set. 2003 (RU **2003** 3229). |  |  |  |  |
+
+[^1]: Art. 3 lett. a del DF del 17 feb. 1978 (RU 1988 1240).
+[^2]: Questo all. e i suoi emendamenti, non sono pubblicati nella RU (RU 1989 636; 1993 2522; 2024 618). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
 [^3]: Dopo il 22 mag. 1982, l’Organizzazione porta il nome di: «Organizzazione Marittima Internazionale».
 [^4]: RS 0.120
 [^5]: RS 0.814.288.1
-[^6]: Il testo di tali Annessi non è pubblicato nella RU (vedi RU 1989 866, 1990 1366, 1991 2077, 1992 937, 1996 943, 2003 3229, 2013 5525). Estratti possono essere ottenuti, sotto il titolo «Convenzione internazionale del 2 nov. 1973 per la prevenzione dell’inquinamento causato da navi (Convenzione MARPOL 73/78). Gli all. I – VI con appendici, presso l’Ufficio federale delle costruzioni e della logistica, 3003 Berna, o all’indirizzo Internet: www.bbl.admin.ch/bundespublikationen.
+[^6]: Questi all. e i loro emendamenti, non sono pubblicati nella RU (vedi RU 1989 866, 1990 1366, 1991 2077, 1992 937, 1996 943, 2003 3229, 2013 5525; 2024 618). Possono essere consultati in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
 [^7]: RS 0.814.287
 [^8]: Dopo il 22 mag. 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima Internazionale».
 [^9]: Vedi anche l’art. III del Prot. del 1978 all’inizio.
 [^10]: Vedi anche l’art. II del Prot. del 1978 all’inizio.
 [^11]: RS 0.120
 [^12]: Nuovo testo giusta l’emendamento adattato il 5 dic. 1985 (RU 1989 492).
-[^13]: RU 2005 1665, 2007 5199, 2009 619, 2011 3557, 2017 467 e 2020 3541. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
