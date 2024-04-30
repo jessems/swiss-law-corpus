@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.315"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.315/versions/3055/show_as_json"
+version: "2024-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.315/versions/3419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1515"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Vergütung von Krankheits- und Behinderungskosten bei de
 
 (ELKV-AG)
 
-Vom 17.11.2010 (Stand 01.01.2022)
+Vom 17.11.2010 (Stand 01.05.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Regelungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Vergütung von Krankheits- und Behinderungskosten gemäss Art. 14 Abs. 1 lit. a-g des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^2].
+<sup>1</sup> Diese Verordnung regelt die Vergütung von Krankheits- und Behinderungskosten gemäss Art. 14 Abs. 1 lit. a–g des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^2].
 
 ###### § 2 Voraussetzungen für die Kostenübernahme
 
@@ -61,11 +61,11 @@ beschliesst:
 
 <sup>3</sup> Die Krankheits- und Behinderungskosten werden jeweils dem im Behandlungszeitpunkt geltenden Höchstbetrag belastet.
 
-<sup>4</sup> Begründet die aus der Ergänzungsleitungsberechnung ausscheidende Person einen eigenen Ergänzungsleistungsanspruch, wird deren Höchstbetrag gemäss den Absätzen 1-3 festgelegt.
+<sup>4</sup> Begründet die aus der Ergänzungsleitungsberechnung ausscheidende Person einen eigenen Ergänzungsleistungsanspruch, wird deren Höchstbetrag gemäss den Absätzen 1–3 festgelegt.
 
 ###### § 7 Erhöhter Betrag
 
-<sup>1</sup> Der erhöhte Betrag gemäss Art. 14 Abs. 4 und 5 ELG steht ausschliesslich für die Vergütung von Pflege- und Betreuungskosten gemäss den §§ 11-14 dieser Verordnung zur Verfügung.
+<sup>1</sup> Der erhöhte Betrag gemäss Art. 14 Abs. 4 und 5 ELG steht ausschliesslich für die Vergütung von Pflege- und Betreuungskosten gemäss den §§ 11–14 dieser Verordnung zur Verfügung.
 
 ###### § 8 Subsidiarität
 
@@ -90,7 +90,7 @@ beschliesst:
 
 <sup>5</sup> Die Hilflosenentschädigung wird weder von den Kosten der Hilfe zu Hause noch von den Kosten in Tages- oder Nachtstrukturen abgezogen. Der Assistenzbeitrag wird von den Kosten der Hilfe zu Hause abgezogen, nicht aber von den Kosten in Tages- oder Nachtstrukturen. \*
 
-<sup>6</sup> Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Absätze 1-5 sinngemäss.
+<sup>6</sup> Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Absätze 1–5 sinngemäss.
 
 # 2. Die einzelnen Kostenarten
 
@@ -209,10 +209,10 @@ beschliesst:
 
 ###### § 18<sup>bis</sup> \* Selbstbestimmtes Wohnen zu Hause
 
-<sup>1</sup> Für ein selbstbestimmtes Wohnen zu Hause von betreuungsbedürftigen Personen wird ein monatlicher Pauschalbetrag von Fr. 300.– gewährt, sofern
+<sup>1</sup> Für ein selbstbestimmtes Wohnen zu Hause von erwachsenen betreuungsbedürftigen Personen mit einer Rente der AHV wird ein monatlicher Pauschalbetrag von Fr. 300.– gewährt, sofern die Betreuung durch eine vom Kanton anerkannte Organisation oder Fachperson erfolgt. \*
 
-- a) die Notwendigkeit der Betreuung ärztlich bescheinigt ist und
-- b) die Betreuung durch eine vom Kanton anerkannte Organisation oder Fachperson erfolgt.
+- a) \* …
+- b) \* …
 
 ###### § 19 Vorübergehender Heimaufenthalt
 
@@ -342,6 +342,9 @@ Dr. Grünenfelder
 | 31.03.2021 | 01.01.2022 | § 17 Abs. 4, lit. c) | eingefügt | 2021/12-16 |
 | 31.03.2021 | 01.01.2022 | § 22 Abs. 1, lit. d) | geändert | 2021/12-16 |
 | 31.03.2021 | 01.01.2022 | § 22 Abs. 1, lit. e) | eingefügt | 2021/12-16 |
+| 27.03.2024 | 01.05.2024 | § 18<sup>bis</sup> Abs. 1 | geändert | 2024/03-10 |
+| 27.03.2024 | 01.05.2024 | § 18<sup>bis</sup> Abs. 1, lit. a) | aufgehoben | 2024/03-10 |
+| 27.03.2024 | 01.05.2024 | § 18<sup>bis</sup> Abs. 1, lit. b) | aufgehoben | 2024/03-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -370,6 +373,9 @@ Dr. Grünenfelder
 | § 17 Abs. 4, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 17 Abs. 4, lit. c) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 18<sup>bis</sup> | 02.07.2019 | 01.01.2020 | eingefügt | 2019/7-04 |
+| § 18<sup>bis</sup> Abs. 1 | 27.03.2024 | 01.05.2024 | geändert | 2024/03-10 |
+| § 18<sup>bis</sup> Abs. 1, lit. a) | 27.03.2024 | 01.05.2024 | aufgehoben | 2024/03-10 |
+| § 18<sup>bis</sup> Abs. 1, lit. b) | 27.03.2024 | 01.05.2024 | aufgehoben | 2024/03-10 |
 | § 19 Abs. 1 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
 | § 20 Abs. 2 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
 | § 20 Abs. 4 | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
