@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "910.000"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2015-04-26"
-source: "https://ai.clex.ch/api/de/texts_of_law/910.000/versions/1476/show_as_json"
+version: "2024-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/910.000/versions/2268/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1244"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz
 
 (LaG)
 
-vom 30.04.2000 (Stand 26.04.2015)
+vom 30.04.2000 (Stand 01.05.2024)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>1</sup> Dem Grossen Rat obliegt:
 
-- a) der Erlass der notwendigen Ausführungsbestimmungen;
+- a) \* …
 - b) die Bewilligung der notwendigen Kredite im Rahmen des Budgets;
 - c) die Wahl einer kantonalen Bodenrechtskommission und einer kantonalen Landwirtschaftskommission mit je fünf Mitgliedern. Der Landeshauptmann führt in beiden Kommissionen von Amtes wegen den Vorsitz.
 
@@ -79,7 +79,7 @@ beschliesst:
 <sup>1</sup> Die Bezirke
 
 - a) \* stellen Notschlachtanlagen zur Verfügung;
-- b) erheben und kontrollieren die landwirtschaftlichen Betriebsdaten;
+- b) \* …
 - c) wirken bei Massnahmen für die Tiergesundheit und den Tierschutz mit;
 - d) beteiligen sich an Aufwendungen im Rahmen dieses Gesetzes und der entsprechenden Verordnungen.
 
@@ -129,11 +129,11 @@ beschliesst:
 
 ###### Art. 15 \*
 
-###### Art. 16 \* Obstbau / Pflanzenschutz
+###### Art. 16 \* Pflanzenproduktion und Pflanzenschutz \*
 
-<sup>1</sup> Der Kanton unterhält eine Fachstelle für Obstbau und Pflanzenschutz.
+<sup>1</sup> Der Kanton unterhält eine Fachstelle für Pflanzenproduktion und Pflanzenschutz. \*
 
-<sup>2</sup> Er kann Vorschriften und Massnahmen zur Bekämpfung und Überwachung bedrohlicher Krankheiten und Schädlingen erlassen.
+<sup>2</sup> Er kann Vorschriften und Massnahmen zur Bekämpfung und Überwachung bedrohlicher Krankheiten und Schädlinge sowie Massnahmen zur Förderung der Pflanzenproduktion erlassen. \*
 
 # IV. Tierhaltung \*
 
@@ -143,7 +143,7 @@ beschliesst:
 
 <sup>2</sup> Der Tierschutz obliegt dem Kantonstierarzt.
 
-<sup>3</sup> Für bauliche Massnahmen und die notwendigen Kontrollen ist das kantonale Meliorationsamt zuständig.
+<sup>3</sup> Das Meliorationsamt beurteilt im Rahmen von Baubewilligungsverfahren den baulichen Tierschutz. \*
 
 <sup>4</sup> Den behördlichen Tierschutzorganen steht das Zutritts- und Kontrollrecht zu.
 
@@ -161,7 +161,11 @@ beschliesst:
 
 <sup>3</sup> Der Kanton, die Bezirke, die Viehhalter und die Viehhandelsbetriebe haben jährlich einen Beitrag in die Tierseuchenkasse zu entrichten. Der Beitrag der Viehhalter und Viehhandelsbetriebe beträgt höchstens Fr. 10.-- je Grossvieheinheit.
 
-<sup>4</sup> Der Kantonstierarzt vollzieht das Viehhandelskonkordat.
+<sup>4</sup> … \*
+
+###### Art. 19a \* Schutz vor weiteren Gefahren
+
+<sup>1</sup> Der Kanton kann zum Schutz der Nutztiere vor weiteren Gefahren, insbesondere zum Herdenschutz, Massnahmen ergreifen oder unterstützen.
 
 # V. Beiträge und Hilfen \*
 
@@ -263,6 +267,8 @@ beschliesst:
 
 <sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
 
+<sup>2</sup> Die Standeskommission kann Massnahmen zum Schutz der Nutztiere vor weiteren Gefahren oder die Unterstützung solcher Massnahmen regeln. \*
+
 ###### Art. 36 \* Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
@@ -316,6 +322,15 @@ cGS -
 | 27.04.2008 | 27.04.2008 | Art. 15 | aufgehoben | - |
 | 25.04.2010 | 01.01.2011 | Art. 6 Abs. 1, a) | geändert | - |
 | 26.04.2015 | 26.04.2015 | Ingress | geändert | - |
+| 28.04.2024 | 01.05.2024 | Art. 3 Abs. 1, a) | aufgehoben | 2024-7 |
+| 28.04.2024 | 01.05.2024 | Art. 6 Abs. 1, b) | aufgehoben | 2024-7 |
+| 28.04.2024 | 01.05.2024 | Art. 16 | Titel geändert | 2024-7 |
+| 28.04.2024 | 01.05.2024 | Art. 16 Abs. 1 | geändert | 2024-7 |
+| 28.04.2024 | 01.05.2024 | Art. 16 Abs. 2 | geändert | 2024-7 |
+| 28.04.2024 | 01.05.2024 | Art. 17 Abs. 3 | geändert | 2024-7 |
+| 28.04.2024 | 01.05.2024 | Art. 19 Abs. 4 | aufgehoben | 2024-7 |
+| 28.04.2024 | 01.05.2024 | Art. 19a | eingefügt | 2024-7 |
+| 28.04.2024 | 01.05.2024 | Art. 35 Abs. 2 | eingefügt | 2024-7 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -328,6 +343,7 @@ cGS -
 | Art. 2 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 2 Abs. 2 | 24.04.2005 | 24.04.2005 | aufgehoben | - |
 | Art. 2 Abs. 2 | 27.04.2008 | 27.04.2008 | eingefügt | - |
+| Art. 3 Abs. 1, a) | 28.04.2024 | 01.05.2024 | aufgehoben | 2024-7 |
 | Art. 4 | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 4 Abs. 3 | 27.04.2008 | 27.04.2008 | geändert | - |
 | Art. 4 Abs. 4 | 27.04.2008 | 27.04.2008 | eingefügt | - |
@@ -336,6 +352,7 @@ cGS -
 | Art. 5 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 5 Abs. 1 | 27.04.2008 | 27.04.2008 | geändert | - |
 | Art. 6 Abs. 1, a) | 25.04.2010 | 01.01.2011 | geändert | - |
+| Art. 6 Abs. 1, b) | 28.04.2024 | 01.05.2024 | aufgehoben | 2024-7 |
 | Titel III. | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 8 | 24.04.2005 | 24.04.2005 | aufgehoben | - |
 | Art. 9 | 24.04.2005 | 24.04.2005 | geändert | - |
@@ -346,8 +363,14 @@ cGS -
 | Art. 15 | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 15 | 27.04.2008 | 27.04.2008 | aufgehoben | - |
 | Art. 16 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 16 | 28.04.2024 | 01.05.2024 | Titel geändert | 2024-7 |
+| Art. 16 Abs. 1 | 28.04.2024 | 01.05.2024 | geändert | 2024-7 |
+| Art. 16 Abs. 2 | 28.04.2024 | 01.05.2024 | geändert | 2024-7 |
 | Titel IV. | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 17 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 17 Abs. 3 | 28.04.2024 | 01.05.2024 | geändert | 2024-7 |
+| Art. 19 Abs. 4 | 28.04.2024 | 01.05.2024 | aufgehoben | 2024-7 |
+| Art. 19a | 28.04.2024 | 01.05.2024 | eingefügt | 2024-7 |
 | Titel V. | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 25 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 25 Abs. 3 | 24.04.2005 | 24.04.2005 | geändert | - |
@@ -360,6 +383,7 @@ cGS -
 | Titel VIII. | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 34 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
 | Art. 35 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 35 Abs. 2 | 28.04.2024 | 01.05.2024 | eingefügt | 2024-7 |
 | Art. 36 | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 37 | 24.04.2005 | 24.04.2005 | aufgehoben | - |
 
