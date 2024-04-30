@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "913.1"
 title: "Loi sur les améliorations structurelles"
 lang: "fr"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/45874/fr"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/239262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8567"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ compétentes
 Art. 3 1 Les améliorations foncières, les constructions rurales et les autres
 améliorations structurelles réalisées avec l'aide des pouvoirs publics, de
 même que leur entretien, sont placés sous la surveillance du
-Gouvernement qui l'exerce par le Département de l'Economie. 21)
+Gouvernement qui l'exerce par le Département de l'Economie.21)
 2
 
 Le Service de l'économie rurale est le service officiel compétent en
@@ -138,7 +138,7 @@ Principes
 Art. 7 1 L'Etat favorise les améliorations foncières, la construction et
 l'amélioration de bâtiments agricoles, ainsi que les autres améliorations
 structurelles, selon les dispositions de la loi fédérale sur l'agriculture2) et
-des ordonnances du Conseil fédéral qui s'y rapportent. 21)
+des ordonnances du Conseil fédéral qui s'y rapportent.21)
 2 Il peut allouer des subventions dans les cas où la Confédération n'en
 
 accorde pas.
@@ -406,9 +406,8 @@ informé.
 Adjudication
 des travaux
 
-Art. 22 Les travaux sont adjugés conformément à la loi concernant les
-marchés publics10) et à l'ordonnance concernant l'adjudication des
-marchés publics11).
+Art. 2224) Les travaux sont adjugés conformément à la législation relative
+aux marchés publics.
 
 Versement des
 subventions
@@ -488,9 +487,9 @@ tirent avantage de l'amélioration.
 3
 
 Il peut s'étendre à plusieurs communes ou être subdivisé en souspérimètres.
-4 Pour des
+4
 
-motifs importants, touchant notamment à l'aménagement du
+Pour des motifs importants, touchant notamment à l'aménagement du
 territoire, des zones à bâtir peuvent être englobées dans le périmètre.
 Initiative
 
@@ -1502,7 +1501,7 @@ registre foncier
 
 Art. 118 Le Service de l'économie rurale est compétent pour appliquer
 l'article 104, alinéas 1 et 2, de la loi fédérale sur l'agriculture 2) et l'article 42
-de l'ordonnance fédérale sur les améliorations structurelles7), ainsi que
+de l'ordonnance fédérale sur les améliorations structurelles 7), ainsi que
 pour procéder à l'inscription de mentions au registre foncier, quand il n'est
 alloué que des subsides cantonaux.
 
@@ -1641,7 +1640,7 @@ RS 910.1
 8) RS 912.1
 9) RSJU 752.41
 10) RSJU 174.1
-11) RSJU 174.11
+11) …
 12) RS 211.412.11
 13) RSJU 325.1
 14) RSJU 190.11
@@ -1658,6 +1657,8 @@ depuis le 1er juin 2012
 22) Introduite par le ch. I de la loi du 20 juin 2012, en vigueur depuis le 1 er septembre 2012
 23) Abrogé par l'article 114, alinéa 3, de la loi du 28 octobre 2015 sur la gestion des eaux
 (LGEaux), en vigueur depuis le 1er février 2016 (RSJU 814.20)
+24) Nouvelle teneur selon l'article 25 de la loi du 6 septembre 2023 concernant les
+marchés publics (LPM-JU), en vigueur depuis le 1er mai 2024 (RSJU 174.1)
 2)
 
 29
