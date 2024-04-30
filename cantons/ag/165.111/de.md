@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232407/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/245343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 165.111
 
 Personal- und Lohnverordnung (PLV)
-Vom 25. September 2000 (Stand 1. Oktober 2023)
+Vom 25. September 2000 (Stand 1. Mai 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 1, 6, 15 Abs. 2, 23 Abs. 3, 25 Abs. 1 und 37 Abs. 5 des
@@ -41,12 +41,11 @@ SAR 515.200
 Inkrafttreten: 1. November 2000
 
 * Änderungstabellen am Schluss des Erlasses
-2000 S. 256
 
 1
 
 165.111
-2. Anstellungsbehörden und Vorgesetzte 1)
+2. Anstellungsbehörden und Vorgesetzte 6)
 § 2
 Aufgaben und Kompetenzen der Anstellungsbehörden
 1 Die Anstellungsbehörden haben folgende Aufgaben und Kompetenzen:
@@ -79,7 +78,7 @@ oder den Staatsschreiber-Stellvertreter und Generalsekretär der Staatskanzlei;
 b)
 die Leiterinnen oder die Leiter der Abteilungen und Stabsstellen der Staatskanzlei.
 
-1)
+6)
 
 2
 
@@ -113,7 +112,7 @@ Ratssekretärin oder Ratssekretär
 1 Das Büro des Grossen Rates nimmt für die Ratssekretärin oder den Ratssekretär die
 Funktionen der Anstellungsbehörde wahr.
 
-3. Begründung des Anstellungsverhältnisses 1)
+3. Begründung des Anstellungsverhältnisses 7)
 § 7
 Ausschreibung
 1 Offene Stellen sind von den Anstellungsbehörden auszuschreiben.
@@ -123,7 +122,7 @@ Schutzes der Persönlichkeitsrechte einer Mitarbeiterin oder eines Mitarbeiters.
 3 Die Ausschreibung erfolgt im Auftrag der Anstellungsbehörde durch HR Aargau
 oder gemäss den Vorgaben von HR Aargau durch die Anstellungsbehörde. *
 
-1)
+7)
 
 Inkrafttreten: 1. November 2000
 
@@ -207,12 +206,12 @@ dem die Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet. *
 § 18
 Auflösung infolge Arbeitsunfähigkeit durch Krankheit oder Unfall
 1 Das Arbeitsverhältnis endet ohne Kündigung im Zeitpunkt der Ausrichtung einer
-vollen Invalidenrente gemäss den Bestimmungen des Bundesgesetzes über die Invalidenversicherung 1).
+vollen Invalidenrente gemäss den Bestimmungen des Bundesgesetzes über die Invalidenversicherung 8).
 2 Bei andauernder teilweiser Arbeitsunfähigkeit, spätestens aber im Zeitpunkt der Zusprechung einer Teilinvalidenrente klärt die Anstellungsbehörde die Möglichkeiten
 einer Umgestaltung des Anstellungsverhältnisses oder eines internen Stellenwechsels
 ab. *
 
-1)
+8)
 
 SR 831.20
 
@@ -319,17 +318,7 @@ möglich, ordnet die Anstellungsbehörde ausnahmsweise die Auszahlung der Übers
 ohne Zulagen mit einem Zuschlag von 25 %. *
 4
 An Angestellte sowie Beamtinnen und Beamte ab Lohnstufe 16 gemäss Einreihungsplan werden keine Überstunden ausbezahlt.
-§ 27a * Überstunden infolge Mehrarbeit im Rahmen der Strom- und Gas-Mangellage oder im Zusammenhang mit Schutzsuchenden aus der Ukraine
-1 Bei Überstunden, die infolge Mehrarbeit im Rahmen der Strom- und Gas-Mangellage oder im Zusammenhang mit Schutzsuchenden aus der Ukraine entstanden sind
-und bei denen eine Kompensation durch Gewährung von Freizeit nicht möglich ist,
-kann eine Auszahlung erfolgen.
-2 Dies gilt entgegen der Regelung von § 27 Abs. 4 unabhängig der Lohnstufe für alle
-Mitarbeitenden, die der Pflicht zur Arbeitszeiterfassung unterstehen.
-3 Die Auszahlung erfolgt jeweils im Kalenderjahr, in welchem die Arbeitsleistung erbracht worden ist.
-
-8
-
-165.111
+§ 27a * …
 § 28
 Ferienanspruch
 1 Der jährliche Ferienanspruch beträgt: *
@@ -342,6 +331,10 @@ d) * 27 Tage vom Beginn des Kalenderjahres an, in dem der 50. Geburtstag begange
 e) * 30 Tage vom Beginn des Kalenderjahres an, in dem der 60. Geburtstag begangen wird.
 2 Vorbehalten bleiben zusätzliche Ferientage auf Grund des von der Mitarbeiterin oder
 dem Mitarbeiter ausgewählten Arbeitszeitmodells.
+
+8
+
+165.111
 § 29
 Berechnung der Ferien
 1 Der Ferienanspruch wird für das Kalenderjahr berechnet.
@@ -357,13 +350,7 @@ ist.
 3 Nicht bezogene Ferien werden nur bei Austritt entschädigt.
 § 30a * Ferien bei Änderung des Beschäftigungsgrads
 1 Vor einer Änderung des Beschäftigungsgrads sind die Ferien anteilsmässig zu beziehen.
-
-9
-
-165.111
-2 Die Leitung der Departemente, der Staatskanzlei und der Gerichte sowie der Justiz-
-
-verwaltung entscheidet auf Antrag der Anstellungsbehörde, ob ausnahmsweise von
+2 Die Leitung der Departemente, der Staatskanzlei und der Gerichte sowie der Justizverwaltung entscheidet auf Antrag der Anstellungsbehörde, ob ausnahmsweise von
 Absatz 1 abgewichen werden kann. Gegebenenfalls ist wie folgt vorzugehen:
 a)
 Wurden weniger Ferientage bezogen, werden zur Berechnung der Ferientage
@@ -384,16 +371,16 @@ Kürzung der Ferien
 gekürzt.
 2 Bei bezahlter Abwesenheit, welche länger als 4 Monate dauert, erfolgt eine Kürzung
 der Ferien gemäss Absatz 1.
+
+9
+
+165.111
 § 32 * Feiertage
 1 Feiertage sind den Wochenendtagen gleichgestellt. Als Feiertage gelten Karfreitag,
 Ostermontag, Auffahrtstag, Pfingstmontag, sowie Neujahr, Berchtoldstag, Weihnachten, Stephanstag, der Bundesfeiertag und der Nachmittag des 1. Mai.
 2 Der Maienzug Aarau, der Rutenzug Brugg, das Jugendfest Lenzburg, das Kinderfest
 Zofingen sowie der Verenatag Zurzach gelten ebenfalls als Feiertage. An den anderen
 Arbeitsorten können die Mitarbeitenden individuell einen zusätzlichen freien Tag beziehen.
-
-10
-
-165.111
 § 33
 Bezahlter Kurzurlaub *
 1 Die Mitarbeiterinnen und Mitarbeiter erhalten bezahlten Kurzurlaub für:
@@ -413,7 +400,7 @@ f)
 in allen andern Fällen
 Teilnahme an der Bestattung
 g) * Militärische Rekrutierung
-gemäss VREK 1)
+gemäss VREK 9)
 h)
 Umzug des eigenen Haushaltes
 1 Tag
@@ -432,6 +419,13 @@ Monate im Voraus mitzuteilen. *
 1 Handelt es sich bei den Mitarbeitenden gemäss § 33 Abs. 4 um Berufslernende beziehungsweise um Personen in einem in Bezug auf den Lohn in einer Berufslehre
 vergleichbaren, mindestens sechsmonatigen Praktikum, so besteht Anspruch auf einen bezahlten Urlaub in demselben Ausmass.
 2 Der Zeitpunkt des Urlaubs gemäss Absatz 1 ist mit der Anstellungsbehörde mindestens drei Monate im Voraus zu vereinbaren.
+9)
+
+10
+
+Verordnung über die Rekrutierung (VREK) vom 10. April 2002 (SR 511.11).
+
+165.111
 § 34
 Unbezahlter und bezahlter Urlaub
 1 Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie
@@ -441,21 +435,13 @@ erlauben. Die maximale Dauer beträgt ein Jahr. *
 2 Die Departemente, die Staatskanzlei, die Gerichte und die Justizverwaltung sowie
 die Direktionen der unselbstständigen Anstalten können bezahlten Urlaub gewähren
 für unbezahlte Arbeitseinsätze, die im öffentlichen Interesse geboten sind. *
-1)
-
-Verordnung über die Rekrutierung (VREK) vom 10. April 2002 (SR 511.11).
-
-11
-
-165.111
 3 Bei den Beamtinnen und Beamten der Gerichte entscheidet die Justizleitung, bei den
-
 übrigen Beamtinnen und Beamten das zuständige Departement über die Urlaubsgewährung gemäss den §§ 33 Abs. 3 und 4 sowie 34 Abs. 1 und 2. *
 § 34a * Bezug des Schwangerschafts- und Mutterschaftsurlaubes
 1 Mindestens 14 Wochen des bezahlten Schwangerschafts- und Mutterschaftsurlaubes
 sind ab der Niederkunft zu beziehen.
 2 Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschädigung gemäss
-Art. 16c Abs. 2 EOG 1) zufolge längeren Spitalaufenthaltes des Neugeborenen auf,
+Art. 16c Abs. 2 EOG 10) zufolge längeren Spitalaufenthaltes des Neugeborenen auf,
 wird der bezahlte Urlaub unterbrochen. Für die betreffende Zeit sind Überstunden zu
 kompensieren, Ferien zu beziehen, positive Gleitzeitsaldi abzubauen, oder es ist unbezahlter Urlaub zu beziehen.
 § 34b * Vaterschaftsurlaub
@@ -463,28 +449,26 @@ kompensieren, Ferien zu beziehen, positive Gleitzeitsaldi abzubauen, oder es ist
 Kindes zu beziehen.
 2 Während dieses Urlaubs wird der bisherige Lohn bezahlt.
 
-7. Lohn 2)
+7. Lohn 11)
 § 35
 
 Festlegung des Lohns
 a) Anfangslohn
-1
-Der Anfangslohn der Angestellten wird durch Verfügung festgelegt.
+1 Der Anfangslohn der Angestellten wird durch Verfügung festgelegt.
 2 Für die Beamtinnen und Beamten, die gemäss Anhang II zum Lohndekret entlöhnt
 werden, legt das zuständige Departement den Anfangslohn fest. Bei den Gerichten ist
 diese Aufgabe der Justizleitung übertragen. *
-3 Die Festlegung des Leistungsanteils und des Erfahrungsanteils erfolgt unter Berücksichtigung der Erfahrungen in früheren Stellen, ausgewiesener Fähigkeiten und der
+3
+Die Festlegung des Leistungsanteils und des Erfahrungsanteils erfolgt unter Berücksichtigung der Erfahrungen in früheren Stellen, ausgewiesener Fähigkeiten und der
 besonderen Eignung für die neue Stelle. Lebenserfahrung sowie Erfahrungen in
 Haus-, Erziehungs- und Betreuungsarbeit werden angemessen einbezogen.
-
-1)
-
-2)
-
-12
+10)
 
 Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 (SR 834.1)
+11)
 Inkrafttreten: 1. November 2000
+
+11
 
 165.111
 § 36
@@ -526,7 +510,7 @@ Unbezahlter Urlaub wird abgezogen.
 4 Die Anstellungsbehörde entscheidet, ob das Dienstaltersgeschenk wegen ungenügenden Leistungen nicht gewährt wird.
 5 Ausgerichtete Dienstaltersgeschenke werden bei einer Änderung des Beschäftigungsgrads analog § 30a behandelt. *
 
-13
+12
 
 165.111
 § 40
@@ -566,7 +550,7 @@ die Direktionen der unselbstständigen Anstalten entscheiden, ob für Mahlzeiten
 am Arbeitsort eingenommen werden müssen und zu Lasten des Arbeitgebers gehen,
 Abzüge vom Lohn vorgenommen werden. Die Höhe der Abzüge bestimmt sich nach
 den Vorschriften der Sozialversicherungsgesetzgebung. *
-14
+13
 
 165.111
 2 Der Mietzins für Dienstwohnungen wird durch das Departement Finanzen und Res-
@@ -605,10 +589,10 @@ Aufgaben und Kompetenzen der Personalverantwortlichen
 2 Die Personalverantwortlichen sind im Rahmen der personalpolitischen und personalrechtlichen Vorschriften sowie der departementalen Regelungen zuständig für die
 Belange des Personalwesens.
 
-15
+14
 
 165.111
-9. Rechtsschutz 1)
+9. Rechtsschutz 12)
 § 48
 Verfügungen und Entscheide vertraglicher Natur
 1 In der Form der Verfügung werden erlassen:
@@ -641,9 +625,9 @@ b) Sekretariat
 
 § 52
 d) Entschädigung
-1 Die Entschädigung der Präsidentin oder des Präsidenten der Schlichtungskommission richtet sich nach Anhang II zum Lohndekret 2).
+1 Die Entschädigung der Präsidentin oder des Präsidenten der Schlichtungskommission richtet sich nach Anhang II zum Lohndekret 13).
 2 Die Entschädigung der übrigen Mitglieder der Schlichtungskommission richtet sich
-nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September 2010 3). *
+nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September 2010 14). *
 § 53
 e) Besetzung
 1 Die Schlichtungskommission setzt sich für die Behandlung von Streitfällen aus der
@@ -651,15 +635,15 @@ Präsidentin oder dem Präsidenten und 2 von ihnen bezeichneten Mitgliedern zusa
 2 Ist die Präsidentin oder der Präsident verhindert, übernimmt ein Mitglied der
 Schlichtungskommission den Vorsitz.
 
-1)
-2)
-3)
-
-16
+12)
 
 Inkrafttreten: 1. November 2000
 SAR 165.130
+14)
 SAR 155.560
+13)
+
+15
 
 165.111
 § 54
@@ -696,72 +680,73 @@ Bezeichnung der den Parteien zur Verfügung stehenden Rechtsmittel,
 h)
 Unterschrift der Präsidentin oder des Präsidenten.
 
-17
-
-165.111
 10. Schluss- und Übergangsbestimmungen
 § 57
 Aufhebung geltenden Rechts
 1 Es werden aufgehoben:
 a)
 die Verordnung zum Dekret über das Dienstverhältnis und die Besoldung der
-Staatsbeamten (Besoldungsdekret) vom 19. Juni 1972 1);
+Staatsbeamten (Besoldungsdekret) vom 19. Juni 1972 15);
 b)
-die Verordnung über das Dienstverhältnis und die Besoldungen der Angestellten in staatlichen Anstalten (Angestelltenverordnung) vom 12. Januar 1972 2);
+die Verordnung über das Dienstverhältnis und die Besoldungen der Angestellten in staatlichen Anstalten (Angestelltenverordnung) vom 12. Januar 1972 16);
+
+15)
+
+AGS Bd. 8 S. 294; Bd. 9 S. 253, 409, 619; Bd. 10 S. 165; Bd. 11 S. 5; Bd. 12 S. 7, 241; Bd. 13
+S. 13, 422; Bd. 14 S. 14, 459, 620; 1995 S. 215; 1999 S. 407
+16)
+AGS Bd. 8 S. 20; Bd. 9 S. 251, 274, 410, 617; Bd. 10 S. 27, 164; Bd. 11 S. 199; Bd. 12 S. 9,
+173; Bd. 13 S. 469; Bd. 14 S. 14, 459, 618; 1995 S. 215; 1998 S. 225; 1999 S. 407
+
+16
+
+165.111
 c)
+
 die Verordnung über das Dienstverhältnis und die Besoldung der Aushilfen
-vom 7. März 1969 3);
+vom 7. März 1969 17);
 d) * die Verordnung über das Dienstverhältnis und die Besoldung der Handwerker,
-Chauffeure und Arbeiter sowie der Strassenwärter des Baudepartementes (Personalverordnung Regiebetriebe) vom 5. März 1973 4), mit Ausnahme von § 11
+Chauffeure und Arbeiter sowie der Strassenwärter des Baudepartementes (Personalverordnung Regiebetriebe) vom 5. März 1973 18), mit Ausnahme von § 11
 Einleitungssatz und Ziff. 1 sowie § 13 Abs. 4;
 e)
 die Verordnung über das Dienstverhältnis und die Besoldungen der Abwarte in
-den staatlichen Gebäuden vom 18. Dezember 1969 5);
+den staatlichen Gebäuden vom 18. Dezember 1969 19);
 f)
 die Verordnung über das Dienstverhältnis der Staatsförster, Forstwarte und
-Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom 13. Januar 1975 6).
+Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom 13. Januar 1975 20).
 § 58
 Änderung geltenden Rechts
 1 Die Vollziehungsverordnung zum Bundesgesetz über die Gleichstellung von Frau
-und Mann vom 3. Juli 1996 7) wird wie folgt geändert: 8)
+und Mann vom 3. Juli 1996 21) wird wie folgt geändert: 22)
 Text im betreffenden Erlass eingefügt.
 § 58a * Publikation von Änderungen
 1 Änderungen, welche eine Verschlechterung der Stellung der Mitarbeiterinnen und
 Mitarbeiter mit sich bringen, sind 4 Monate vor ihrem Inkrafttreten zu publizieren.
+
+17)
+
+AGS Bd. 7 S. 178; Bd. 14 S. 459; 1995 S. 215; 1999 S. 407
+AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533;
+Bd. 13 S. 471
+19)
+AGS Bd. 7 S. 395; 1999 S. 407
+20)
+AGS. Bd. 9 S. 1
+21)
+AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
+22)
+Inkrafttreten: 1. November 2000
+18)
+
+17
+
+165.111
 § 59
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
 2001 in Kraft.
-1)
-
-2)
-
-3)
-4)
-
-5)
-6)
-7)
-8)
-
-18
-
-AGS Bd. 8 S. 294; Bd. 9 S. 253, 409, 619; Bd. 10 S. 165; Bd. 11 S. 5; Bd. 12 S. 7, 241; Bd. 13
-S. 13, 422; Bd. 14 S. 14, 459, 620; 1995 S. 215; 1999 S. 407
-AGS Bd. 8 S. 20; Bd. 9 S. 251, 274, 410, 617; Bd. 10 S. 27, 164; Bd. 11 S. 199; Bd. 12 S. 9,
-173; Bd. 13 S. 469; Bd. 14 S. 14, 459, 618; 1995 S. 215; 1998 S. 225; 1999 S. 407
-AGS Bd. 7 S. 178; Bd. 14 S. 459; 1995 S. 215; 1999 S. 407
-AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533;
-Bd. 13 S. 471
-AGS Bd. 7 S. 395; 1999 S. 407
-AGS. Bd. 9 S. 1
-AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
-Inkrafttreten: 1. November 2000
-
-165.111
 2 Die Bestimmungen des I., II., III., VII. und IX. Abschnitts sowie § 58 treten gestützt
-
-auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die Löhne des kantonalen Personals vom 30. November 1999 1) am 1. November 2000 in Kraft.
+auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die Löhne des kantonalen Personals vom 30. November 1999 23) am 1. November 2000 in Kraft.
 3 § 27a tritt am 1. August 2022 in Kraft und ist befristet bis 30. April 2024. *
 
 Aarau, 25. September 2000
@@ -772,15 +757,16 @@ WERTLI
 Staatsschreiber
 PFIRTER
 
-1)
+23)
+
+18
 
 SAR 165.130
-
-19
 
 165.111
 Änderungstabelle - Nach Beschluss
 Beschluss
+25.09.2000
 21.02.2001
 21.02.2001
 27.02.2002
@@ -844,65 +830,299 @@ Beschluss
 16.10.2019
 16.10.2019
 16.10.2019
+
+Inkrafttreten
+01.04.2001
+01.04.2001
+01.04.2001
+01.04.2002
+01.04.2002
+01.01.2003
+01.09.2005
+01.09.2005
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.09.2009
+01.07.2009
+01.09.2010
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.07.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Erlass
+§ 57 Abs. 1, lit. d)
+§ 58a
+§ 27 Abs. 3
+§ 40 Abs. 3
+§ 32
+§ 43 Abs. 2
+§ 42 Abs. 2
+§ 4 Abs. 2
+§ 4 Abs. 3, lit. a)
+§ 4 Abs. 3, lit. c), aa)
+§ 28 Abs. 1
+§ 30
+§ 33 Abs. 1, lit. a)
+§ 33 Abs. 1, lit. b)
+§ 33 Abs. 1, lit. c)
+§ 33 Abs. 1, lit. d)
+§ 33 Abs. 1, lit. g)
+§ 33 Abs. 4
+§ 34a
+§ 28 Abs. 1, lit. b)
+§ 28 Abs. 1, lit. c)
+§ 28 Abs. 1, lit. d)
+§ 28 Abs. 1, lit. e)
+§ 40 Abs. 2bis
+§ 4 Abs. 3, lit. c), cc)
+§ 44 Abs. 1
+§ 26a
+§ 51
+§ 3 Abs. 3
+§ 34 Abs. 3
+§ 35 Abs. 2
+§ 52 Abs. 2
+§ 2 Abs. 1, lit. a)
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 3
+§ 13 Abs. 1
+§ 16
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 18 Abs. 2
+§ 21 Abs. 2
+§ 29 Abs. 2
+§ 33
+§ 33 Abs. 1, lit. k)
+§ 33a
+§ 39 Abs. 3
+§ 41 Abs. 1
+§ 44 Abs. 2
+§ 44 Abs. 3
+§ 49 Abs. 1
+§ 39 Abs. 2
+Ingress
+§ 5 Abs. 4
+§ 7 Abs. 3
+§ 8 Abs. 2
+§ 19 Abs. 2
+§ 20 Abs. 1
+§ 21 Abs. 1
+§ 23 Abs. 2
+§ 24 Abs. 2
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+2000 S. 256
+2001 S. 37
+2001 S. 37
+2002 S. 82
+2002 S. 82
+2002 S. 434
+2005 S. 336
+2005 S. 356
+2005 S. 746
+2005 S. 746
+2005 S. 746
+2006 S. 166
+2006 S. 166
+2006 S. 166
+2006 S. 166
+2006 S. 166
+2006 S. 166
+2006 S. 166
+2006 S. 166
+2006 S. 166
+2008 S. 570
+2008 S. 570
+2008 S. 570
+2008 S. 570
+2009 S. 33
+2009 S. 183
+2009 S. 319
+2010 S. 203
+2010/5-11
+2012/5-09
+2012/5-09
+2012/5-09
+2012/5-09
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2012/7-24
+2016/2-08
+2019/7-09
+2019/7-09
+2019/7-09
+2019/7-09
+2019/7-09
+2019/7-09
+2019/7-09
+2019/7-09
+2019/7-09
+
+19
+
+165.111
+Beschluss
 16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+11.11.2020
+11.11.2020
+02.11.2022
+02.11.2022
+02.11.2022
+28.06.2023
+28.06.2023
 
 20
 
 Inkrafttreten
-01.04.2001
-01.04.2001
-01.04.2002
-01.04.2002
-01.01.2003
-01.09.2005
-01.09.2005
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.09.2009
-01.07.2009
-01.09.2010
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.07.2016
 01.01.2020
 01.01.2020
 01.01.2020
@@ -913,247 +1133,19 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2021
+01.01.2021
+01.08.2022
+01.05.2024
+01.08.2022
+01.10.2023
+01.10.2023
 
 Element
-§ 57 Abs. 1, lit. d)
-§ 58a
-§ 27 Abs. 3
-§ 40 Abs. 3
-§ 32
-§ 43 Abs. 2
-§ 42 Abs. 2
-§ 4 Abs. 2
-§ 4 Abs. 3, lit. a)
-§ 4 Abs. 3, lit. c), aa)
-§ 28 Abs. 1
-§ 30
-§ 33 Abs. 1, lit. a)
-§ 33 Abs. 1, lit. b)
-§ 33 Abs. 1, lit. c)
-§ 33 Abs. 1, lit. d)
-§ 33 Abs. 1, lit. g)
-§ 33 Abs. 4
-§ 34a
-§ 28 Abs. 1, lit. b)
-§ 28 Abs. 1, lit. c)
-§ 28 Abs. 1, lit. d)
-§ 28 Abs. 1, lit. e)
-§ 40 Abs. 2bis
-§ 4 Abs. 3, lit. c), cc)
-§ 44 Abs. 1
-§ 26a
-§ 51
-§ 3 Abs. 3
-§ 34 Abs. 3
-§ 35 Abs. 2
-§ 52 Abs. 2
-§ 2 Abs. 1, lit. a)
-§ 8 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 3
-§ 10 Abs. 1
-§ 10 Abs. 3
-§ 13 Abs. 1
-§ 16
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 18 Abs. 2
-§ 21 Abs. 2
-§ 29 Abs. 2
-§ 33
-§ 33 Abs. 1, lit. k)
-§ 33a
-§ 39 Abs. 3
-§ 41 Abs. 1
-§ 44 Abs. 2
-§ 44 Abs. 3
-§ 49 Abs. 1
-§ 39 Abs. 2
-Ingress
-§ 5 Abs. 4
-§ 7 Abs. 3
-§ 8 Abs. 2
-§ 19 Abs. 2
-§ 20 Abs. 1
-§ 21 Abs. 1
-§ 23 Abs. 2
-§ 24 Abs. 2
 § 30a
-
-Änderung
-geändert
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-AGS Fundstelle
-2001 S. 37
-2001 S. 37
-2002 S. 82
-2002 S. 82
-2002 S. 434
-2005 S. 336
-2005 S. 356
-2005 S. 746
-2005 S. 746
-2005 S. 746
-2006 S. 166
-2006 S. 166
-2006 S. 166
-2006 S. 166
-2006 S. 166
-2006 S. 166
-2006 S. 166
-2006 S. 166
-2006 S. 166
-2008 S. 570
-2008 S. 570
-2008 S. 570
-2008 S. 570
-2009 S. 33
-2009 S. 183
-2009 S. 319
-2010 S. 203
-2010/5-11
-2012/5-09
-2012/5-09
-2012/5-09
-2012/5-09
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2012/7-24
-2016/2-08
-2019/7-09
-2019/7-09
-2019/7-09
-2019/7-09
-2019/7-09
-2019/7-09
-2019/7-09
-2019/7-09
-2019/7-09
-2019/7-09
-
-165.111
-Beschluss
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-16.10.2019
-11.11.2020
-11.11.2020
-02.11.2022
-02.11.2022
-28.06.2023
-28.06.2023
-
-Inkrafttreten
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2021
-01.01.2021
-01.08.2022
-01.08.2022
-01.10.2023
-01.10.2023
-
-Element
 § 34 Abs. 1
 § 34 Abs. 2
 § 34 Abs. 3
@@ -1169,11 +1161,13 @@ Element
 § 33 Abs. 1, lit. c)
 § 34b
 § 27a
+§ 27a
 § 59 Abs. 3
 Ingress
 § 26b
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -1189,6 +1183,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -1206,18 +1201,19 @@ AGS Fundstelle
 2019/7-09
 2019/7-09
 2019/7-09
+2019/7-09
 2020/15-19
 2020/15-19
 2022/16-01
 2022/16-01
+2022/16-01
 2023/07-06
 2023/07-06
-
-21
 
 165.111
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 Ingress
 § 2 Abs. 1, lit. a)
@@ -1248,6 +1244,7 @@ Ingress
 § 26a
 § 26b
 § 27 Abs. 3
+§ 27a
 § 27a
 § 28 Abs. 1
 § 28 Abs. 1, lit. b)
@@ -1280,12 +1277,9 @@ Ingress
 § 39 Abs. 3
 § 39 Abs. 5
 § 40 Abs. 2bis
-§ 40 Abs. 3
-§ 41 Abs. 1
-
-22
 
 Beschluss
+25.09.2000
 16.10.2019
 28.06.2023
 24.10.2012
@@ -1316,6 +1310,7 @@ Beschluss
 09.06.2010
 28.06.2023
 27.02.2002
+02.11.2022
 02.11.2022
 16.08.2006
 26.11.2008
@@ -1348,10 +1343,9 @@ Beschluss
 24.10.2012
 16.10.2019
 17.12.2008
-27.02.2002
-24.10.2012
 
 Inkrafttreten
+01.04.2001
 01.01.2020
 01.10.2023
 01.01.2013
@@ -1383,6 +1377,7 @@ Inkrafttreten
 01.10.2023
 01.04.2002
 01.08.2022
+01.05.2024
 01.01.2007
 01.01.2009
 01.01.2009
@@ -1414,10 +1409,9 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2009
-01.04.2002
-01.01.2013
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -1449,6 +1443,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1480,10 +1475,9 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
 
 AGS Fundstelle
+2000 S. 256
 2019/7-09
 2023/07-06
 2012/7-24
@@ -1514,6 +1508,7 @@ AGS Fundstelle
 2010 S. 203
 2023/07-06
 2002 S. 82
+2022/16-01
 2022/16-01
 2006 S. 166
 2008 S. 570
@@ -1546,11 +1541,13 @@ AGS Fundstelle
 2012/7-24
 2019/7-09
 2009 S. 33
-2002 S. 82
-2012/7-24
+
+21
 
 165.111
 Element
+§ 40 Abs. 3
+§ 41 Abs. 1
 § 41 Abs. 2
 § 41 Abs. 3
 § 42 Abs. 1
@@ -1570,7 +1567,11 @@ Element
 § 58a
 § 59 Abs. 3
 
+22
+
 Beschluss
+27.02.2002
+24.10.2012
 16.10.2019
 16.10.2019
 16.10.2019
@@ -1591,6 +1592,8 @@ Beschluss
 02.11.2022
 
 Inkrafttreten
+01.04.2002
+01.01.2013
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1611,6 +1614,8 @@ Inkrafttreten
 01.08.2022
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1631,6 +1636,8 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2002 S. 82
+2012/7-24
 2019/7-09
 2019/7-09
 2019/7-09
@@ -1649,5 +1656,3 @@ AGS Fundstelle
 2001 S. 37
 2001 S. 37
 2022/16-01
-
-23
