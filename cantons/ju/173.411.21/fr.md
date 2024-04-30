@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224656/fr"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/239256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -488,23 +488,21 @@ Agent-e d’exploitation bâtiment IV
 
 10
 
-3.07.01
+3.07.0123)
 
 Inspecteur-trice technique I
 
-9
+10
 
-3.07.02
+3.07.0223)
 
 Inspecteur-trice technique II
 
-10
+12
 
 3.07.03
 
-Inspecteur-trice technique III
-
-11
+…24)
 
 3.08.01
 
@@ -1213,26 +1211,28 @@ ressources humaines à l'adresse suivante : www.jura.ch/srh.
 6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 7) Abrogé par le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 8) Nouvelle teneur selon le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
-9) Introduit par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
+9) Introduit par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1er août 2018
 10) Introduit par le ch. I de l'arrêté du 5 février 2019, en vigueur depuis le 1 er avril 2019
 11) Abrogé par le ch. I de l'arrêté du 21 mai 2019, en vigueur depuis le 1er juillet 2019
 12) Introduit par le ch. I de l'arrêté du 2 juillet 2019, en vigueur depuis le 1er septembre 2019
 13) Nouvelle numérotation (anciennement 1.03.05) selon le ch. I de l'arrêté du 2 juillet 2019, en
 vigueur depuis le 1er septembre 2019
-14) Introduit par le ch. I de l'arrêté du 19 novembre 2019, en vigueur depuis le 1 er janvier 2020
+14) Introduit par le ch. I de l'arrêté du 19 novembre 2019, en vigueur depuis le 1er janvier 2020
 15) Nouvelle teneur selon le ch. I de l'arrêté du 19 novembre 2019, en vigueur depuis le
 1er janvier 2020
 16) Nouvelle teneur selon le ch. I de l'arrêté du 28 janvier 2020, en vigueur depuis le 1 er avril
 2020
 17) Nouvelle teneur selon le ch. I de l'arrêté du 24 août 2021, en vigueur depuis le 1 er janvier
 2022
-18) Introduit par le ch. I de l'arrêté du 24 août 2021, en vigueur depuis le 1er janvier 2022
+18) Introduit par le ch. I de l'arrêté du 24 août 2021, en vigueur depuis le 1 er janvier 2022
 19) Nouvelle teneur selon le ch. I de l'arrêté du 14 décembre 2021, en vigueur depuis le
 1er janvier 2022
 20) Introduit par le ch. I de l'arrêté du 14 décembre 2021, en vigueur depuis le 1 er janvier 2022
 21) Nouvelle teneur selon le ch. I de l'arrêté du 29 novembre 2022, en vigueur depuis le
 1er janvier 2023
 22) Introduit par le ch. I de l'arrêté du 29 novembre 2022, en vigueur depuis le 1 er janvier 2023
+23) Nouvelle teneur selon le ch. I de l'arrêté du 19 mars 2024, en vigueur depuis le 1 er mai 2024
+24) Abrogé par le ch. I de l'arrêté du 19 mars 2024, en vigueur depuis le 1 er mai 2024
 2)
 
 13
