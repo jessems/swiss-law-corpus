@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "660.100"
 title: "Verordnung über den Vollzug der direkten Bundessteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/660.100/versions/3711/show_as_json"
+version: "2024-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/660.100/versions/6177/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3707"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der direkten Bundessteuer
 
 (DBStV)
 
-Vom 20. Dezember 1994 (Stand 1. Januar 2001)
+Vom 20. Dezember 1994 (Stand 1. Mai 2024)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -63,7 +63,7 @@ verordnet was folgt:
 
 ###### § 6 \*
 
-<sup>1</sup> Einzahlungsstellen im Sinne von Art. 163 Abs. 3 des Bundesgesetzes sind die kantonale Finanzverwaltung und die Basler Kantonalbank mit ihren Filialen.
+<sup>1</sup> Im Sinne von Art. 163 Abs. 3 DBG ist die direkte Bundessteuer durch Überweisung auf ein von der Steuerverwaltung angegebenes Konto des Kantons zu bezahlen. Barzahlungen sind im Rahmen von Art. 43 Abs. 1 lit. c der Postverordnung (VPG) vom 29. August 2012 bei den Postfilialen der Schweizerischen Post AG möglich. \*
 
 ## 7. Löschung im Handelsregister
 
@@ -100,6 +100,7 @@ KB 24.12.1994
 | 20.12.1994 | 01.01.1995 | Erlass | Erstfassung | KB 24.12.1994 |
 | 16.01.2001 | 01.01.2001 | § 3 | totalrevidiert | - |
 | 16.01.2001 | 01.01.2001 | § 6 | totalrevidiert | - |
+| 19.03.2024 | 01.05.2024 | § 6 Abs. 1 | geändert | KB 23.03.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -108,5 +109,6 @@ KB 24.12.1994
 | Erlass | 20.12.1994 | 01.01.1995 | Erstfassung | KB 24.12.1994 |
 | § 3 | 16.01.2001 | 01.01.2001 | totalrevidiert | - |
 | § 6 | 16.01.2001 | 01.01.2001 | totalrevidiert | - |
+| § 6 Abs. 1 | 19.03.2024 | 01.05.2024 | geändert | KB 23.03.2024 |
 
 [^1]: SR 642.11.
