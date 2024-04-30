@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "174.1"
 title: "Loi concernant les marchés publics"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/48112/fr"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/239346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9058"
 format: "pdf"
 ---
@@ -12,507 +12,368 @@ format: "pdf"
 174.1
 
 Loi
-concernant les marchés publics
-du 21 octobre 1998
+concernant les marchés publics (LMP-JU)
+du 6 septembre 2023
 
 Le Parlement de la République et Canton du Jura,
-vu l'accord sur les marchés publics du 15 avril 1994 (accord OMC)1),
-vu l'accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne sur certains aspects relatifs aux marchés publics9),10)
-vu l'article 11 de la loi fédérale du 6 octobre 1995 sur le marché intérieur
-(LMI)2),
-vu l'article 13 de l'accord intercantonal du 25 novembre 1994 sur les marchés
-publics (AIMP)3),
-vu l'article 99, alinéa 2, de la Constitution cantonale4),
-vu les arrêtés du Parlement du 9 septembre 19985) portant approbation de
-l'accord intercantonal sur les marchés publics et du 22 septembre 2004 5)
-portant approbation de la modification de l'accord intercantonal sur les
-marchés publics,11)
+vu l’article 63, alinéa 4, de l’accord intercantonal du 15 novembre 2019 sur les
+marchés publics (AIMP)1),
+vu l’arrêté du Parlement du 21 juin 2023 portant adhésion de la République et
+Canton du Jura à l’accord intercantonal sur les marchés publics2),
 arrête :
 
-CHAPITRE PREMIER : Dispositions générales
-Buts
+SECTION 1 : Dispositions générales
+Objet
 
-Article premier 1 La présente loi vise à :
-a) régler les procédures d'adjudication des marchés publics de construction,
-de fournitures et de services, et en assurer la transparence;
-b) permettre la concurrence entre les soumissionnaires;
-c) assurer l'utilisation judicieuse des deniers publics;
-d) assurer l'égalité de traitement et l'impartialité des procédures
-d'adjudication entre tous les soumissionnaires.
-2 Elle concrétise les dispositions de l'accord sur les marchés publics (accord
+Article premier La présente loi concrétise les dispositions de l’accord
+intercantonal sur les marchés publics (ci-après : "AIMP")1).
 
-OMC)1), de l'accord entre la Confédération suisse et la Communauté
-européenne sur certains aspects relatifs aux marchés publics 9), de la loi
-fédérale sur le marché intérieur (LMI)2) et celles de l'accord intercantonal sur
-les marchés publics (AIMP)3).12)
+Terminologie
+
+Art. 2 Les termes utilisés dans la présente loi pour désigner des personnes
+s’appliquent indifféremment aux femmes et aux hommes.
+
+Obligations
+s’appliquant aux
+sous-traitants
+
+Art. 3 Les obligations imposées aux soumissionnaires en vertu de la présente
+loi s’appliquent également à leurs sous-traitants.
+
+Exceptions
+
+Art. 4 1 La Banque cantonale du Jura n’est pas assujettie à la législation sur
+les marchés publics.
+2 Il en va de même de la Caisse de pensions de la République et Canton du
+
+Jura, dans les cas où elle gère son patrimoine financier.
+SECTION 2 : Configuration de l’appel d’offres
+Sous-traitants
+
+Art. 5 1 L’adjudicateur peut limiter ou exclure, dans l’appel d’offres ou dans
+les documents d’appel d’offres, le recours à des sous-traitants pour l’exécution
+d’un marché.
 
 1
 
 174.1
 
-Catégories de
-marchés
+2 Cas échéant, les soumissionnaires doivent indiquer, lors du dépôt de leur
 
-1 La présente loi distingue les marchés soumis aux traités
-Art. 2
-internationaux (dénommés ci-après : "les marchés internationaux"), les
-marchés simples et les petits marchés.12)
-2 Les dispositions fédérales régissant des marchés particuliers, notamment la
+offre, le type et la part des prestations qu’ils entendent sous-traiter, ainsi que
+le nom ou la raison sociale et le domicile ou le siège des sous-traitants
+susceptibles de participer à l’exécution du marché.
+3 Avant de débuter l’exécution des prestations sous-traitées, l’adjudicataire doit
 
-construction des routes nationales, demeurent réservées.
-3 Les termes qui désignent des personnes s'appliquent indifféremment aux
+confirmer, par écrit, à l’adjudicateur la participation des sous-traitants cités
+dans son offre.
+4 Dans le cadre de marchés portant sur des travaux de construction, le recours
 
-femmes et aux hommes.
-CHAPITRE II : Catégories de marchés
-SECTION 1 : Marchés internationaux13)
-Types de
-marchés
-
-Art. 312) Les marchés internationaux comprennent :
-a) les marchés de construction portant sur la réalisation de travaux de
-construction de bâtiments ou de génie civil;
-b) les marchés de fournitures portant sur l'acquisition de biens mobiliers,
-notamment sous forme d'achat, de crédit-bail ou leasing, de bail à loyer,
-de bail à ferme ou de location-vente;
-c) les marchés de services.
-
-Seuils
-
-Art. 412) 1 Est considéré comme marché international tout marché public dont
-la valeur atteint au moins les seuils fixés par l'AIMP.
-2 La valeur totale des travaux de bâtiments et de génie civil est déterminante
-
-pour la réalisation d'un ouvrage comportant plusieurs marchés internationaux.
-Les marchés de construction qui n'atteignent pas chacun la valeur de deux
-millions de francs et qui, additionnés, ne dépassent pas 20 % de la valeur
-totale de l'ouvrage, sont passés selon les dispositions applicables aux
-marchés simples (clause "de minimis").
-3
-
-Lorsque l'adjudicateur acquiert des biens ou des services sous forme
-d'achat, de crédit-bail ou leasing, de bail à loyer, de bail à ferme ou de
-location-vente, la valeur du marché se calcule comme il suit :
-a) dans le cadre de contrats d'une durée déterminée, la valeur correspond au
-total des acomptes;
-b) dans le cas de contrats d'une durée indéterminée, la valeur s'obtient en
-multipliant l'acompte mensuel par quarante-huit.
-
-2
-
-174.1
-
-4 L'adjudicateur est habilité à passer un contrat de durée indéterminée s'il en
-
-résulte un avantage économique par rapport à un contrat de durée
-déterminée ou si la conclusion d'un contrat de durée indéterminée est usuelle
-dans la branche concernée.
-Adjudicateurs
-
-Art. 512) 1 Les règles régissant les marchés internationaux s'appliquent aux
-marchés passés par les adjudicateurs définis par l'AIMP.
-2 Sont également soumis aux règles régissant les marchés internationaux les
-
-marchés publics dont le coût total est subventionné à raison de 50 % ou plus
-par les pouvoirs publics.
-3
-
-Le Gouvernement précise le cercle des adjudicateurs susceptibles de
-passer des marchés internationaux.
-Cercle des
-soumissionnaires
-1. Principe
-
-Art. 612) Peuvent accéder aux marchés internationaux les soumissionnaires
-ayant leur domicile ou siège :
-a) en Suisse;
-b) dans un Etat signataire d'un accord international sur les marchés publics.
-
-2. Restrictions à
-la liberté d'accès
-au marché
-
-Art. 7 La liberté d'accès au marché de soumissionnaires externes ne peut
-être restreinte qu'aux conditions fixées par l'article 3 LMI.
-
-Exceptions
-
-Art. 812) Les règles régissant les marchés internationaux ne s'appliquent pas
-aux cas énumérés à l'article 10 AIMP.
-SECTION 2 : Marchés simples
-
-Types de
-marchés
-
-Art. 9 Les marchés simples englobent tout marché public de construction, de
-fournitures, de services ou d'autres prestations pour autant qu'un tel marché
-ne soit pas régi par l'accord OMC, par un autre traité international ou par le
-droit fédéral.
-
-Seuils
-
-Art. 1012) 1 La valeur d'un marché simple atteint au moins les seuils fixés par
-l'AIMP, à moins que le Gouvernement ne décide de les abaisser afin de
-soumettre un plus grand nombre d'adjudications au régime des marchés
-simples.
-
-3
-
-174.1
-
-2 En vue du calcul de sa valeur, le marché est défini et délimité comme il suit :
-
-a) s'il s'agit de prestations de construction, le marché comprend l'ensemble
-des prestations fournies par un corps de métier et usuellement englobées
-dans un seul contrat d'entreprise;
-b) s'il s'agit d'un marché de fournitures ou de services, le marché englobe
-l'ensemble des mesures de même nature qui sont objectivement
-nécessaires, en raison de leur fonction, à la réalisation d'un projet.
-3 Lorsque l'adjudicateur réunit en un seul objet plusieurs marchés au sens de
-
-l'alinéa 2 qui pourraient être attribués séparément ou lorsqu'il subdivise un
-marché au sens de l'alinéa 2 en plusieurs lots, la valeur globale des marchés
-ou des lots est déterminante en vue du calcul de la valeur du marché.
-4 L'article
-
-4, alinéas 3 et 4, s'applique par analogie aux contrats de durée
-déterminée ou indéterminée.
-5 Le Gouvernement détermine la valeur des seuils dans les limites posées par
-
-l'AIMP et précise les règles de délimitation des marchés.
-Pouvoirs
-adjudicateurs
-
-Art. 11 1 Les règles régissant les marchés simples s'appliquent aux pouvoirs
-adjudicateurs désignés par l'AIMP.
-2
-
-Sont également soumis aux règles régissant les marchés simples, les
-marchés publics dont le coût total est subventionné à raison de 50 % ou plus
-par les pouvoirs publics.
-3
-
-L'autorité cantonale qui accorde une subvention peut soumettre, par
-décision expresse, le bénéficiaire au régime des marchés simples pour autant
-que le montant total des subventions versées par les pouvoirs publics s'élève
-au moins à 25 % de la valeur du marché et que cette dernière atteigne au
-moins les seuils des marchés simples.
-Cercle des
-soumissionnaires
-1. Principe
-
-Art. 12 Peuvent accéder aux marchés simples les soumissionnaires ayant
-leur domicile ou siège en Suisse; l'article 14 demeure réservé.
-
-2. Extension
-
-Art. 13 Les dispositions de traités et accords internationaux peuvent étendre
-l'accès aux marchés simples à des soumissionnaires étrangers.
-
-3. Restrictions au
-libre accès aux
-marchés simples
-
-Art. 14 Les restrictions énoncées à l'article 3 LMI s'appliquent également aux
-marchés simples.
-
-4
-
-174.1
-
-SECTION 3 : Petits marchés
-Critère de
-distinction
-
-Art. 15 1 Les petits marchés se distinguent des marchés simples uniquement
-par leur valeur qui n'atteint pas les seuils minimaux fixés par le
-Gouvernement.
-2 Sont également soumis au régime des petits marchés, les marchés publics
-
-dont le coût total est subventionné à raison de 25 % au moins par les pouvoirs
-publics.
-Procédure
-d'attribution
-
-Art. 16 1 Les petits marchés sont adjugés selon la procédure d'invitation ou
-de gré à gré.
-2 La procédure d'invitation s'applique aux petits marchés dont la valeur atteint
-
-au moins les seuils fixés par le Gouvernement.
-3 Les petits marchés de valeur inférieure aux montants indiqués sont attribués
-
-de gré à gré. L'adjudicateur peut toutefois choisir la voie de la procédure
-d'invitation.
-CHAPITRE III : Règles de procédure
-Types de
-procédures
-d'adjudication
-
-Art. 17 1 Les marchés publics sont adjugés selon la procédure ouverte, la
-procédure sélective, la procédure d'invitation ou la procédure de gré à gré.
-2 En procédure ouverte, l'adjudicateur lance un appel d'offres public pour le
-
-marché prévu; chaque soumissionnaire peut présenter une offre.
-3 La procédure sélective passe par les étapes suivantes :
-
-a) l'adjudicateur lance un appel d'offres public;
-b) chaque candidat peut présenter une demande de participation;
-c) l'adjudicateur détermine, en fonction des critères d'aptitude, les candidats
-habilités à présenter une offre en qualité de soumissionnaire;
-d) il peut limiter le nombre de candidats, mais il en invite au moins trois à
-condition que le nombre de soumissionnaires qualifiés le permette.
-4 En procédure d'invitation, l'adjudicateur désigne les soumissionnaires qu'il
-
-souhaite inviter directement à l'appel d'offres dans un délai adapté, sans
-publication.
-
+à la sous sous-traitance est en principe interdit. L’adjudicateur peut toutefois
+autoriser le recours à un deuxième niveau de sous-traitance lorsque cela se
+justifie pour des raisons techniques ou organisationnelles, notamment lorsque
+le marché est adjugé en entreprise générale ou totale.
+Le non-respect de ces exigences constitue un motif d’exclusion du
+soumissionnaire ou de révocation de l’adjudication.
 5
 
+Contrats de
+durée
+indéterminée
+
+Art. 6 L’adjudicateur est habilité à passer un contrat de durée indéterminée
+s’il en résulte un avantage économique par rapport à un contrat de durée
+déterminée ou si la conclusion d’un contrat de durée indéterminée est usuelle
+dans la branche concernée.
+
+Réduction des
+délais de remise
+des offres pour
+les marchés non
+soumis aux
+accords
+internationaux
+
+Art. 7 Outre l’exception prévue à l’article 46, alinéa 4, AIMP 1) pour des
+prestations largement standardisées, l’adjudicateur peut, en cas de motifs
+dûment justifiés, réduire le délai minimal de remise des offres prévu par ledit
+article jusqu’à 10 jours.
+
+Délai minimal de
+remise des
+demandes de
+participation pour
+les marchés non
+soumis aux
+accords
+internationaux
+
+Art. 8 Dans les procédures sélectives relatives à des marchés non soumis
+aux accords internationaux, le délai minimal de remise des demandes de
+participation est de 15 jours.
+
+SECTION 3 : Conditions de participation et d’adjudication
+Respect des
+conditions de
+participation
+
+Art. 9 1 Les soumissionnaires doivent remplir les conditions de participation et
+en apporter la preuve.
+2 Le non-respect des conditions de participation constitue un motif d’exclusion
+
+du soumissionnaire ou de révocation de l’adjudication.
+
+2
+
 174.1
 
-5 En procédure de gré à gré, l'adjudicateur attribue le marché directement à
+3 Indépendamment du type de procédure, les soumissionnaires doivent, lors
 
-un soumissionnaire sans procéder à un appel d'offres et sans publication.
-Publications
+du dépôt de leur offre, fournir à l’adjudicateur une déclaration confirmant que
+toutes les conditions de participation sont satisfaites et que les preuves
+requises seront transmises à ce dernier sur simple requête.
+4 En règle générale, seuls les soumissionnaires qui ont des chances objectives
 
-Art. 18 1 Les appels d'offres lancés par des adjudicateurs soumis à la
-présente loi sont publiés au moins au Journal officiel.
-2 Le Gouvernement règle la publication des marchés. 12)
+d’obtenir l’adjudication du marché sont appelés à fournir les preuves requises.
+5
 
-Spécifications
-techniques
+Le Gouvernement peut préciser les conditions de participation et les
+procédés de vérification.
+Respect des
+conditions de
+travail
 
-Art. 19 L'adjudicateur est tenu d'indiquer les spécifications techniques à
-observer. Il choisit des spécifications reconnues au plan international ou, à
-défaut, au plan national.
+Art. 10 1 Les soumissionnaires doivent respecter les conditions de travail
+découlant des normes applicables au lieu de leur siège ou de leur
+établissement en Suisse et en apporter la preuve.
+2 La preuve du respect des conventions collectives de travail passe par la
 
-Délais
+fourniture d’une attestation obtenue auprès des commissions paritaires
+instituées par lesdites conventions.
+3 Dans le but de lutter contre la sous-enchère salariale, les soumissionnaires
 
-Art. 20 1 Dans les procédures ouvertes, le délai de remise des offres est de
-40 jours au moins depuis la publication de l'appel d'offres.
-2 Dans les procédures sélectives, le délai de présentation d'une demande de
+fournissant des prestations dans le canton du Jura sont tenus de respecter les
+conditions de travail fixées dans la loi sur le salaire minimum cantonal 3) ou
+dans une convention collective visée par l’article 3, alinéa 3, de cette loi si les
+normes au sens de l’alinéa 1 n’assurent pas un traitement équivalent. Il en va
+de même en l’absence de telles normes.
+4 L’article 2, alinéa 1, de la loi fédérale du 8 octobre 1999 sur les travailleurs
 
-participation est de 25 jours au moins à compter de la parution de l'avis; le
-délai de remise des offres est de 40 jours au moins à compter de l'envoi de
-l'invitation à soumissionner.
-3 Le Gouvernement peut réduire ces délais de 10 jours au maximum pour les
+détachés4) demeure réservé.
+5 Le non-respect des conditions de travail constitue un motif d’exclusion du
 
-marchés simples.
-Critères
-d'aptitude
+soumissionnaire ou de révocation de l’adjudication.
+Respect de
+l’égalité salariale
+entre femmes et
+hommes
 
-Art. 21 1 Tout soumissionnaire doit être à même d'effectuer les prestations
-demandées et d'en assumer la responsabilité technique et financière.
-2 Le soumissionnaire doit au moins remplir les conditions suivantes :
+Art. 1112)
 
-a) déployer son activité principale en rapport avec les prestations
-demandées;
-b) être solvable et s'acquitter régulièrement des contributions publiques;
-c) être inscrit au registre du commerce;
-d) respecter la législation sur les conditions de travail au lieu de l'exécution
-de la prestation;
-e) respecter les dispositions des conventions collectives de travail ou, à
-défaut, les usages de la branche en vigueur au lieu d'exécution;
-f) respecter l'égalité de traitement entre femmes et hommes.
+Travailleurs
+temporaires
+
+Art. 12 Le recours par l’adjudicataire à des travailleurs temporaires pour
+l’exécution d’un marché doit être annoncé à l’adjudicateur dans les plus brefs
+délais.
+
+Peines
+conventionnelles
+
+Art. 13 Afin d’assurer le respect des dispositions relatives à la protection des
+travailleurs, des conditions de travail, de l’égalité salariale entre femmes et
+hommes ainsi que du droit de l’environnement, l’adjudicateur inclut des peines
+conventionnelles dans le contrat qu’il conclut avec l’adjudicataire.
+
 3
 
-L'adjudicateur peut énoncer des critères d'aptitude particuliers dans son
-appel d'offres pour autant qu'ils soient intrinsèquement liés à la bonne
-exécution des prestations demandées.
-
-6
-
 174.1
-4
 
-Les services et organismes publics et privés sont tenus de fournir à
-l'adjudicateur toute information nécessaire à la vérification des conditions à
-remplir par les soumissionnaires.
-5 Le Gouvernement peut préciser les critères d'aptitude et les procédés de
-
-vérification.
 Qualification des
 soumissionnaires
 
-1 Le Gouvernement peut tenir des listes permanentes des
-Art. 22
-soumissionnaires dont la qualification est reconnue; dans ce cas, il règle la
-procédure d'inscription et la surveillance des soumissionnaires inscrits dans
-les listes.
+Art. 14 Le Gouvernement peut prévoir la tenue de listes permanentes de
+soumissionnaires dont la qualification est reconnue.
+
+Critères
+d’adjudication
+
+Art. 15 1 L’adjudicateur détermine les critères d’adjudication dans les limites
+posées par l’article 29 AIMP1).
 2
 
-A défaut de listes permanentes tenues au plan cantonal, il incombe à
-l'adjudicateur d'apprécier la qualification des soumissionnaires.
-Critère
-d'attribution
+En dehors des cas où cela ne serait pas pertinent, le critère du
+développement durable est toujours pris en compte.
+3 …9)
 
-Art. 23 1 La relation entre le prix et les prestations sert de critère de base en
-vue du choix de l'offre économiquement la plus avantageuse.
-2
+SECTION 4 : Notification et publication
+Notification des
+décisions
 
-L'adjudicateur peut choisir d'autres critères, notamment la qualité, la
-rentabilité, les coûts d'exploitation, le respect de l'environnement, la formation
-d'apprentis, la convenance des prestations, la valeur technique ou esthétique,
-la créativité ou les délais d'exécution favorables.
-Décisions
+Art. 16 1 L’adjudicateur notifie ses décisions aux soumissionnaires qui en sont
+touchés par notification individuelle, en respectant les exigences de l’article
+51 AIMP1). Il les communique aux autorités concernées.
+2 Les appels d’offres et les décisions d’adjudication de gré à gré au sens de
 
-Art. 24 1 Les actes qui touchent la position des soumissionnaires font l'objet
-de décisions, en particulier :
-a)
-b)
-c)
+l’article 21, alinéa 2, AIMP1), de même que toute décision dont le destinataire
+n’est pas immédiatement identifiable sont notifiés par publication.
+Publications
 
-l'attribution du marché au soumissionnaire dont l'offre a été retenue;
-l'appel d'offres du marché;
-l'appréciation de l'aptitude du soumissionnaire, notamment dans le cadre
-de la procédure sélective;
-d) les mutations inscrites aux listes permanentes;
-e) l'interruption, la répétition, le relancement ou la révocation de la
-procédure;
-f)14) l'exclusion de la procédure.
-2 Les actes destinés à un soumissionnaire particulier sont brièvement motivés.
-3 Lorsque l'adjudicateur touche des subventions, le département dont relèvent
+Art. 17 1 Dans les procédures ouvertes ou sélectives, les différents actes
+devant faire l’objet d’une publication au sens de l’article 48, alinéa 1, AIMP 1)
+sont publiés sous forme condensée dans le Journal officiel ainsi que dans leur
+intégralité sur la plateforme Internet pour les marchés publics exploitée
+conjointement par la Confédération et les cantons. Seule la publication sur
+cette plateforme fait foi.
+2 Dans les procédures sur invitation et de gré à gré, l’invitation à remettre une
 
-les subventions veille à ce que l'adjudicateur respecte la procédure
-d'adjudication et rende des décisions conformes aux dispositions légales.
+offre se fait par une communication directe.
+3 Les décisions d’adjudication de gré à gré au sens de l’article 21, alinéa 2,
+
+AIMP1) relatives à des marchés non soumis aux accords internationaux font
+uniquement l’objet d’un communiqué publié sur la plateforme Internet pour les
+marchés publics exploitée conjointement par la Confédération et les cantons
+et contenant les indications prévues par l’article 48, alinéa 6, AIMP1).
+4 Lorsque le délai de publication n’est pas réglé par l’AIMP 1), il est en principe
+
+de 30 jours.
+
 4
 
-L'adjudicateur notifie les décisions aux soumissionnaires qui en sont
-touchés. Il les communique aux autorités concernées.
-7
-
 174.1
-5 Les décisions rendues par l'adjudicateur indiquent la voie de recours.
-6
 
-L'adjudicateur peut révoquer la décision d'adjudication s'il s'avère, après
-coup, que le soumissionnaire choisi aurait dû être exclu de la procédure.
+SECTION 5 : Surveillance
+Surveillance des
+adjudicateurs
+
+Art. 18 1 Le Gouvernement assume la fonction d’autorité de surveillance au
+sens de l’article 45, alinéa 4, AIMP1).
+2 L’adjudicateur et l’adjudicataire sont tenus de collaborer durant la procédure
+
+de contrôle.
+Surveillance des
+soumissionnaires
+
+Art. 19 1 Tout adjudicateur est tenu de surveiller l’exécution des marchés qu’il
+adjuge.
+s’assure que l’adjudicataire respecte les conditions de participation et
+d’adjudication, notamment en ce qui concerne le respect des dispositions
+concernant la protection des travailleurs, les conditions de travail, l’égalité de
+traitement entre femmes et hommes ainsi que la protection de
+l’environnement.
+2 Il
+
+3 Pour ce faire, l’adjudicateur peut effectuer ou faire effectuer, auprès des
+
+différentes autorités et instances compétentes, des contrôles en matière de
+droit du travail, d’égalité entre femmes et hommes et de droit de
+l’environnement.
+4 En outre, l’adjudicateur prononce les sanctions et procède aux annonces
+
+prévues à l’article 45 AIMP1).
+Marchés
+subventionnés
+
+Art. 20 Lorsque l’adjudicateur touche des subventions, le Gouvernement veille
+à ce que l’adjudicateur respecte la législation applicable aux marchés publics.
+SECTION 6 : Voies de droit et protection juridique
+
 Recours
 
-Art. 25 1 Les décisions de l'adjudicateur et les autres actes qui touchent à la
-position des soumissionnaires sont sujets à recours à la Chambre
-administrative du Tribunal cantonal; la procédure d'opposition est exclue.
-2 Le délai de recours est de 10 jours.
+Art. 21 1 Hormis dans la procédure de gré à gré visée à l’article 21, alinéa 1,
+AIMP1), toutes les décisions au sens de l’article 53, alinéa 1, AIMP 1) sont
+sujettes à recours à la Cour administrative du Tribunal cantonal,
+indépendamment de la valeur du marché.
+2 La procédure d’opposition est exclue.
 3
 
-Le recours n'a pas d'effet suspensif. La Chambre administrative peut
-accorder, d'office ou sur demande, l'effet suspensif au recours lorsque ce
-dernier paraît suffisamment fondé et qu'aucun intérêt public ou privé
-prépondérant ne s'y oppose.
-4 Pour le surplus, la procédure de recours est régie par les dispositions de
+Pour le surplus, la procédure est régie par le Code de procédure
+administrative7).
 
-l'AIMP et par le Code de procédure administrative6).
+5
+
+174.1
+
 Conclusion du
 contrat
 
-Art. 26 1 L'adjudicateur passe contrat avec le soumissionnaire dès que sa
-décision est exécutoire.
-2
+Art. 22 Si l’adjudicateur passe contrat avant que la décision rendue sur recours
+ne soit exécutoire, il perd tout droit à des dommages-intérêts à l’encontre du
+recourant qui aurait agi de manière abusive.
+SECTION 7 : Dispositions transitoires et finales
 
-S'il passe contrat avant ce délai, l'adjudicateur perd tout droit à des
-dommages-intérêts à l'encontre du recourant qui aurait agi de manière
-abusive.
-Interruption,
-répétition et
-relancement de
-la procédure
+Dispositions
+transitoires
 
-Art. 27 1 L'adjudicateur peut interrompre, répéter ou relancer la procédure
-d'adjudication pour de justes motifs, en particulier :
-a) lorsque les offres reçues ne donnent pas satisfaction, notamment lorsqu'il
-y a entente sur les prix;
-b) lorsque les conditions de l'appel d'offres ont subi d'importantes
-modifications;
-c) lorsque les caractéristiques des prestations demandées ont
-fondamentalement changé.
-2
-
-L'adjudicateur communique rapidement la décision d'interruption, de
-répétition ou de relancement de la procédure aux soumissionnaires; il en
-indique les motifs.
-Responsabilité
-
-Art. 28 1 Les adjudicateurs répondent des dommages causés par leurs actes
-dont l'illégalité aura été constatée par les autorités de recours.
-
-8
-
-174.1
-2 La responsabilité des adjudicateurs se limite aux dépenses consenties par le
-
-soumissionnaire dans le contexte de la procédure d'adjudication et de
-recours.
-3 Les demandes d'indemnité font l'objet d'une action de droit administratif.
-4 La procédure est régie par le Code de procédure administrative6).
-5
-
-Pour le surplus, les adjudicateurs répondent des dommages causés par
-leurs actes illégaux, en vertu du droit civil7).
-CHAPITRE IV : Concours
-
-Concours
-
-Art. 29 Le Gouvernement règle, par voie d'ordonnance, les modalités
-d'organisation des concours de projets et des concours portant sur les études
-et la réalisation.
-CHAPITRE V : Dispositions finales
+Art. 23 Les procédures d’adjudication qui ont été lancées avant l’entrée en
+vigueur de la présente loi sont régies par l’ancien droit jusqu’à leur clôture.
 
 Compétence du
 Gouvernement
 
-Art. 30 1 Le Gouvernement règle, par voie d'ordonnance, la procédure
-d'adjudication des marchés publics dans le cadre des dispositions de l'AIMP
-et de la présente loi.
-2
+Art. 24 Le Gouvernement édicte, par voie d’ordonnance, les prescriptions
+nécessaires à l’exécution de la présente loi, en particulier sur :
+a) les modalités de contrôle du respect par les soumissionnaires et leurs soustraitants des conditions de participation et des conditions de l’adjudication;
+b) la tenue de listes permanentes;
+c) l’ouverture des offres;
+d) la durée de validité des offres;
+e) la transmission de documents;
+f) les modalités d’organisation des concours d’idées, des concours de projets,
+des concours portant sur les études et la réalisation ainsi que des mandats
+d’étude parallèles;
+g) l’établissement de la statistique prévue à l’article 50 AIMP1).
 
-Il adapte les montants des seuils qui délimitent les types de marché à
-l'évolution du droit fédéral ou intercantonal.
-Modification
+Modification du
+droit en vigueur
 
-Art. 31 Le Code de procédure administrative6) est modifié comme il suit :
-Article 162, lettre e
-(Abrogée)
+Art. 25 La loi du 20 juin 2001 sur les améliorations structurelles8) est modifiée
+comme il suit :
+Article 22
+…10)
+
+Abrogation du
+droit en vigueur
+
+Art. 26 La loi du 21 octobre 1998 concernant les marchés publics est abrogée.
 
 Référendum
 
-Art. 32 La présente loi est soumise au référendum facultatif.
+Art. 27 La présente loi est soumise au référendum facultatif.
 
-9
+6
 
 174.1
 
 Entrée en
 vigueur
 
-Art. 33 Le Gouvernement fixe l'entrée en vigueur8) de la présente loi.
-Delémont, le 21 octobre 1998
+Art. 28 Le Gouvernement fixe l’entrée en vigueur11) de la présente loi.
+Delémont, le 6 septembre 2023
 
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : André Henzelin
-Le vice-chancelier : Jean-Claude Montavon
+La présidente : Amélie Brahier
+Le secrétaire : Fabien Kohler
 
 1)
 
-RS 0.632.231.422
-RS 943.02
-3) RS 172.056.4
-4) RSJU 101
-5) RSJU 174.01
-6) RSJU 175.1
-7)
-Art. 41 ss CO
-8) 1er juin 1999
-9) RS 0.172.052.68
-10) Introduit dans le préambule par le ch. l de la loi du 20 octobre 2004, en vigueur depuis le
-1er janvier 2005
-11) Nouvelle teneur du préambule selon le ch. l de la loi du 20 octobre 2004, en vigueur depuis
-le 1er janvier 2005
-12) Nouvelle teneur selon le ch. l de la loi du 20 octobre 2004, en vigueur depuis le 1 er janvier
-2005
-13) Nouvelle teneur du titre selon le ch. l de la loi du 20 octobre 2004, en vigueur depuis le
-1er janvier 2005
-14) Introduite par le ch. l de la loi du 20 octobre 2004, en vigueur depuis le 1 er janvier 2005
+RSJU 174.01
+RSJU 174.01
+3) RSJU 822.41
+4) RS 823.20
+5) RS 151.1
+6) RSJU 151.1
+7) RSJU 175.1
+8) RSJU 913.1
+9) L'article 5, alinéa 3, a été annulé par l'arrêt du 14 décembre 2023 de la Cour
+constitutionnelle
+10) Texte inséré dans ladite loi
+11) 1er mai 2024
+12) Cette disposition entrera en vigueur le 1er octobre 2025
 2)
 
-10
+7
+
+174.1
+
+8
