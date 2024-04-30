@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/233011/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/240384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Finanzordnung
 
 Verordnung zum Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltverordnung)
-Vom 22. Mai 2012 (Stand 1. Oktober 2023)
+Vom 22. Mai 2012 (Stand 1. Mai 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März
 2012 1),
@@ -114,7 +114,7 @@ und Budgetierung.
 
 Budgetentwurf des Regierungsrates
 
-Der Regierungsrat beschliesst, gestützt auf die Berichte der Departemente und auf Antrag des Fi nanzdepartements, jährlich die Vorgaben für die Erstellung des Budgets.
+Der Regierungsrat beschliesst, gestützt auf die Berichte der Departemente und auf Antrag des Finanzdepartements, jährlich die Vorgaben für die Erstellung des Budgets.
 2
 Das Finanzdepartement koordiniert die Erstellung des Budgetberichts und integriert die Budgets der
 direkt dem Grossen Rat unterstellten und zugeordneten Behörden und Abteilungen.
@@ -187,7 +187,7 @@ c)
 die der Regierungsrat einzeln steuern will.
 1
 
-Alle anderen Positionen im Betriebsergebnis vor Abschreibungen werden im Pauschalbereich zusam mengefasst.
+Alle anderen Positionen im Betriebsergebnis vor Abschreibungen werden im Pauschalbereich zusammengefasst.
 4
 Der Regierungsrat beschliesst die Vorgaben für den Pauschalbereich pro Departement sowie die Vorgaben für die Einzelposten.
 5
@@ -345,7 +345,7 @@ Risikocontrolling.
 Die Departemente, Gerichte und die dem Grossen Rat direkt unterstellten und zugeordneten Behörden und Abteilungen sind in ihrem Aufgabenbereich für die Eindämmung der Risiken verantwortlich.
 Sie ergreifen im Rahmen ihrer Zuständigkeit geeignete Massnahmen und sorgen für deren Finanzie rung.
 3
-Die Departemente führen für alle wesentlichen Beteiligungen und unter Einbezug der Kantonsvertretungen eine Risikobeurteilung gemäss den Vorgaben des Regierungsrates durch. Sie stellen des Weite ren sicher, dass die ihnen zugeordneten verselbständigten Einheiten über ein geeignetes Risikomanagement verfügen.
+Die Departemente führen für alle wesentlichen Beteiligungen und unter Einbezug der Kantonsvertretungen eine Risikobeurteilung gemäss den Vorgaben des Regierungsrates durch. Sie stellen des Weiteren sicher, dass die ihnen zugeordneten verselbständigten Einheiten über ein geeignetes Risikomanagement verfügen.
 2
 
 § 21
@@ -427,7 +427,7 @@ der minimalen Leasingverbindlichkeiten als einmalige Ausgabe.
 Die Bewilligung von Ausgaben für Leasing mit Kaufabsicht (Finanzierungsleasing) richtet sich nach
 dem Totalbetrag aller Leasingraten über die gesamte Vertragsdauer.
 3
-Im Antrag auf Ausgabenbewilligungen beim Abschluss von Leasingverträgen ist deren Wirtschaft lichkeit auszuweisen.
+Im Antrag auf Ausgabenbewilligungen beim Abschluss von Leasingverträgen ist deren Wirtschaftlichkeit auszuweisen.
 1
 
 § 25
@@ -495,11 +495,11 @@ die betrieblichen, personellen sowie indirekten Folgeaufwendungen und -erträge.
 Nicht oder teilweise genutzte Ausgabenbewilligung
 
 Nicht oder nur teilweise genutzte Ausgabenbewilligungen verfallen vier Jahre nach Beschlussfassung
-oder nach letztmaliger Verwendung. 3)
+oder nach letztmaliger Verwendung. *
 2
 Der Regierungsrat kann die Geltungsdauer gemäss Abs. 1 um maximal vier Jahre verlängern, wenn
 das Vorhaben aufgrund von nicht beeinflussbaren Faktoren Verzögerungen erfahren hat und sich die
-Rahmenbedingungen nicht grundsätzlich verändert haben. 4)
+Rahmenbedingungen nicht grundsätzlich verändert haben. *
 1
 
 § 29
@@ -543,22 +543,15 @@ Das Regelwerk gemäss § 34 Abs. 2 des Finanzhaushaltgesetzes sind die Internati
 Accounting Standards (IPSAS).
 2
 Enthalten die IPSAS für einen Sachverhalt keine Regelungen, werden dafür andere anerkannte Standards angewendet.
+3
+Die massgeblichen Standards und die abweichenden Regelungen werden im Anhang zu dieser Verordnung ausgewiesen.
 1
-
-3)
-4)
-
-Fassung vom 19. September 2023, in Kraft seit 1. Oktober 2023 (KB 23.09.2023)
-Eingefügt am 19. September 2023, in Kraft seit 1. Oktober 2023 (KB 23.09.2023)
 
 7
 
 610.110
 
 Finanzordnung
-
-Die massgeblichen Standards und die abweichenden Regelungen werden im Anhang zu dieser Verordnung ausgewiesen.
-3
 
 § 32
 1
@@ -577,13 +570,12 @@ der Verzicht auf die Offenlegung eines vollständigen Anhangs in der konsolidier
 Rechnung,
 e)
 die Art der Offenlegung der erhaltenen Investitionsbeiträge,
-5)
-f)
+f) *
 die Nichtanwendung des Komponentenansatzes im Bereich Tiefbau,
-g) 6)
+g) *
 die Bildung von Rückstellungen für wesentliche, zusätzliche künftige NFA-Zahlungen
 aufgrund ausserordentlicher, einmaliger Steuererträge,
-h) 7)
+h) *
 die Bewertung aller Positionen des Finanzvermögens zu Verkehrswerten und aller Positionen des Verwaltungsvermögens zu Anschaffungswerten gemäss § 44 des Finanzhaushaltgesetzes.
 
 § 33
@@ -634,20 +626,6 @@ um die nicht geldwirksamen Transaktionen bereinigt und um die Zu- und Abgänge v
 Finanzvermögen ergänzt.
 1
 
-5)
-6)
-7)
-
-Fassung vom 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
-Eingefügt am 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
-Eingefügt am 1. Februar 2022, in Kraft seit 1. Januar 2022 (KB 05.02.2022)
-
-8
-
-610.110
-
-Finanzordnung
-
 § 37
 
 Aktivierungsgrenzen
@@ -655,13 +633,21 @@ Aktivierungsgrenzen
 In der Regel werden Anlagen aktiviert, wenn die jeweiligen Bedingungen für eine Aktivierung gegeben sind und folgende Aktivierungsgrenzen überschritten werden:
 a)
 Mobilien 50'000 Franken,
-b) 8)
-Hoch- und Tiefbauten 50'000 Franken,
-c)
-Immaterielle Anlagen 50'000 Franken,
-d)
-Investitionsbeiträge 50'000 Franken.
 1
+
+8
+
+610.110
+
+Finanzordnung
+
+b) *
+c)
+d)
+
+Hoch- und Tiefbauten 50'000 Franken,
+Immaterielle Anlagen 50'000 Franken,
+Investitionsbeiträge 50'000 Franken.
 
 In besonderen Fällen können tiefere Aktivierungsgrenzen festgelegt werden.
 Im Handbuch für Rechnungslegung wird festgelegt, wie der für die Aktivierung massgebende Betrag
@@ -734,21 +720,10 @@ Eventualforderungen und -verbindlichkeiten
 
 Die Departemente sind verantwortlich für das Registrieren und Überwachen aller in ihrem Bereich
 bestehenden Eventualforderungen und -verbindlichkeiten.
-1
-
-8)
-
-§ 37 Abs. 1 lit. b in der Fassung des RRB vom 4. 11. 2014 (wirksam seit 9. 11. 2014).
-
-9
-
-610.110
-
-Finanzordnung
-
+2
 Sie melden dem Finanzdepartement ihre Eventualforderungen und -verbindlichkeiten im Rahmen der
 Erstellung des Jahresberichts.
-2
+1
 
 § 43
 1
@@ -758,30 +733,35 @@ Anhang der Jahresrechnung
 Zusätzliche Angaben gemäss § 41 lit. f des Finanzhaushaltgesetzes sind insbesondere:
 a)
 Änderungen von Bilanzierungs- und Bewertungsgrundsätzen und deren Auswirkungen,
-b)
-wesentliche Annahmen und Schätzungen,
-c)
-Angaben über das finanzielle Risikomanagement,
-d)
-Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
-e)
-Anlage- und Beteiligungsspiegel,
-f)
-Eventualforderungen und Eventualverbindlichkeiten,
-g)
-finanzielle Zusicherungen,
-h)
-wesentliche Ereignisse nach dem Bilanzstichtag,
-i)
-Informationen zu Nahestehenden und
-j)
-Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
+9
 
+610.110
+
+Finanzordnung
+
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
 § 44
 
+wesentliche Annahmen und Schätzungen,
+Angaben über das finanzielle Risikomanagement,
+Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
+Anlage- und Beteiligungsspiegel,
+Eventualforderungen und Eventualverbindlichkeiten,
+finanzielle Zusicherungen,
+wesentliche Ereignisse nach dem Bilanzstichtag,
+Informationen zu Nahestehenden und
+Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
 Treuhänderisch verwaltete Fonds
 
-Treuhänderisch verwaltete Fonds, die 25'000 Franken nicht überschreiten und maximal acht Jahre be stehen, werden nicht bilanziert.
+Treuhänderisch verwaltete Fonds, die 25'000 Franken nicht überschreiten und maximal acht Jahre bestehen, werden nicht bilanziert.
 2
 Treuhänderisch verwaltete Fonds, die zeitlich unbeschränkt sind und 10'000 Franken nicht überschreiten, müssen nicht bilanziert werden.
 1
@@ -832,29 +812,30 @@ Die übrigen Beteiligungen werden zu Anschaffungskosten bewertet.
 1
 2
 
-10
-
-610.110
-
-Finanzordnung
-
 (IV.) 4. Abschnitt: Rechnungsführung
 § 49
 
 Buchführungsgrundsätze
 
 Die buchungspflichtigen Vorgänge werden lückenlos und periodengerecht erfasst. Die Jahresrechnung und die konsolidierte Rechnung enthalten alle erfassungspflichtigen Sachverhalte.
-2
+1
+
+10
+
+610.110
+
+Finanzordnung
+
 In der Buchhaltung werden die Vorgänge und Sachverhalte willkürfrei und unverfälscht erfasst.
-3
 Die Buchhaltung ist aktuell zu halten.
 4
 Die Vorgänge werden chronologisch verbucht.
 5
-Die Sachverhalte werden in der Buchhaltung klar und verständlich erfasst. Korrekturen werden ge kennzeichnet.
+Die Sachverhalte werden in der Buchhaltung klar und verständlich erfasst. Korrekturen werden gekennzeichnet.
 6
 Jede Buchung erfordert einen gültigen Beleg, aus dem der wirtschaftliche Sachverhalt hervorgeht.
-1
+2
+3
 
 § 50
 
@@ -913,6 +894,12 @@ a)
 Vertretung der Eigentümerschaft im Immobilienbereich und insbesondere bei Bauprojekten sowie Betreuung von immobilien- und bodenpolitischen Fragen,
 b)
 Erarbeitung und regelmässige Überarbeitung der strategischen Portfolioplanung,
+c)
+Durchführung und Begleitung von Projektentwicklungen auf bebauten und unbebauten
+Parzellen,
+d)
+Verhandlungen und Vertragsabschlüsse bei Transaktionen (insbesondere bei Käufen und
+Verkäufen),
 2
 
 11
@@ -921,18 +908,13 @@ Erarbeitung und regelmässige Überarbeitung der strategischen Portfolioplanung,
 
 Finanzordnung
 
-c)
-d)
 e)
+
 f)
 g)
 h)
 i)
 
-Durchführung und Begleitung von Projektentwicklungen auf bebauten und unbebauten
-Parzellen,
-Verhandlungen und Vertragsabschlüsse bei Transaktionen (insbesondere bei Käufen und
-Verkäufen),
 Raumbewirtschaftung und Vermietung der Immobilien des Verwaltungsvermögens sowie
 Zumiete und Vermietung der für den Verwaltungsgebrauch eigengenutzten Räume und
 Flächen (Fremdmieten),
@@ -983,8 +965,8 @@ Zentrale Bewirtschaftung der Finanzaktiven und -passiven des Kantons (Asset- & L
 dem Regierungsrat oder dem Grossen Rat vorbehalten ist,
 m)
 Abwicklung des zentralen Zahlungsverkehrs des Kantons,
-n)
-Führen der Staatskasse,
+n) *
+…
 o)
 Kompetenzzentrum für finanzielle, finanzpolitische und volkswirtschaftliche Fragen auf
 gesamtstaatlicher Ebene,
@@ -992,20 +974,18 @@ p)
 Koordination und Begleitung der gesamtstaatlichen generellen Aufgabenüberprüfung,
 q)
 Verwaltung der Werte des Finanzvermögens mit Ausnahme der Immobilien,
-r)
-Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer gemäss §
-150b Abs. 2 der Verordnung zum Gesetz über die direkten Steuern (Steuerverordnung)
-vom 14. November 2000.
+r) *
+…
+
+Die Finanzverwaltung ist berechtigt, Beratungsaufträge und Aufträge zur Vermögensverwaltung von
+Institutionen und Organisationen mit öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung mindestens der Vollkosten zu übernehmen.
+2
 
 12
 
 610.110
 
 Finanzordnung
-
-Die Finanzverwaltung ist berechtigt, Beratungsaufträge und Aufträge zur Vermögensverwaltung von
-Institutionen und Organisationen mit öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung mindestens der Vollkosten zu übernehmen.
-2
 
 § 56
 
@@ -1040,7 +1020,7 @@ Die bisherige Verordnung gilt für den Haushaltsvollzug bis Ende 2012 und bis zu
 Staatsrechnung 2012 durch den Grossen Rat im 2013.
 1
 
-§ 57a 9)
+§ 57a *
 
 Übergangsbestimmung zu § 28
 
@@ -1052,17 +1032,269 @@ neuen Regelung.
 
 Publikation und Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) wirksam. 10) Auf den gleichen Zeitpunkt wird die Verordnung
-zum Gesetz über den kantonalen Finanzhaushalt vom 2. November 1999 aufgehoben.
+Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) wirksam. 3) Auf den gleichen Zeitpunkt wird die Verordnung zum
+Gesetz über den kantonalen Finanzhaushalt vom 2. November 1999 aufgehoben.
 1
 
-9)
-10)
+3)
 
-Eingefügt am 19. September 2023, in Kraft seit 1. Oktober 2023 (KB 23.09.2023)
 Wirksam seit 1. 4. 2012 (publiziert am 13. 6. 2012).
 
 13
+
+610.110
+
+Finanzordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+22.05.2012
+
+01.04.2012
+
+Erlass
+
+Erstfassung
+
+13.06.2012
+
+04.11.2014
+
+09.11.2014
+
+§ 37 Abs. 1, lit. b)
+
+geändert
+
+-
+
+28.01.2020
+
+01.01.2020
+
+§ 32 Abs. 1, lit. f)
+
+geändert
+
+KB 25.03.2020
+
+28.01.2020
+
+01.01.2020
+
+§ 32 Abs. 1, lit. g)
+
+eingefügt
+
+KB 25.03.2020
+
+01.02.2022
+
+01.01.2022
+
+§ 32 Abs. 1, lit. h)
+
+eingefügt
+
+KB 05.02.2022
+
+24.01.2023
+
+01.01.2023
+
+Anhang 610.110
+
+Inhalt geändert
+
+KB 28.01.2023
+
+19.09.2023
+
+01.10.2023
+
+§ 28 Abs. 1
+
+geändert
+
+KB 23.09.2023
+
+19.09.2023
+
+01.10.2023
+
+§ 28 Abs. 2
+
+eingefügt
+
+KB 23.09.2023
+
+19.09.2023
+
+01.10.2023
+
+§ 57a
+
+eingefügt
+
+KB 23.09.2023
+
+19.03.2024
+
+01.05.2024
+
+§ 55 Abs. 1, lit. n)
+
+aufgehoben
+
+KB 23.03.2024
+
+19.03.2024
+
+01.05.2024
+
+§ 55 Abs. 1, lit. r)
+
+aufgehoben
+
+KB 23.03.2024
+
+14
+
+610.110
+
+Finanzordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+22.05.2012
+
+01.04.2012
+
+Erstfassung
+
+13.06.2012
+
+§ 28 Abs. 1
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+KB 23.09.2023
+
+§ 28 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+KB 23.09.2023
+
+§ 32 Abs. 1, lit. f)
+
+28.01.2020
+
+01.01.2020
+
+geändert
+
+KB 25.03.2020
+
+§ 32 Abs. 1, lit. g)
+
+28.01.2020
+
+01.01.2020
+
+eingefügt
+
+KB 25.03.2020
+
+§ 32 Abs. 1, lit. h)
+
+01.02.2022
+
+01.01.2022
+
+eingefügt
+
+KB 05.02.2022
+
+§ 37 Abs. 1, lit. b)
+
+04.11.2014
+
+09.11.2014
+
+geändert
+
+-
+
+§ 55 Abs. 1, lit. n)
+
+19.03.2024
+
+01.05.2024
+
+aufgehoben
+
+KB 23.03.2024
+
+§ 55 Abs. 1, lit. r)
+
+19.03.2024
+
+01.05.2024
+
+aufgehoben
+
+KB 23.03.2024
+
+§ 57a
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+KB 23.09.2023
+
+Anhang 610.110
+
+24.01.2023
+
+01.01.2023
+
+Inhalt geändert
+
+KB 28.01.2023
+
+15
 
 Anhang 610.110
 
