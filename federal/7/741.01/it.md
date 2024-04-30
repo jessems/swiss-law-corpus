@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240101-it-xml-9.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240501/it/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240501-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla circolazione stradale
 
 (LCStr)
 
-del 19 dicembre 1958 (Stato 1° gennaio 2024)
+del 19 dicembre 1958 (Stato 1° maggio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1638,7 +1638,7 @@ Le autorità e i servizi seguenti trattano i dati del SIAC:[^220]
 - c. le autorità competenti per il razionamento del carburante e per la requisizione e locazione di veicoli a favore dell’esercito, della protezione civile e dell’approvvigionamento economico del Paese, per quanto attiene ai dati relativi ai veicoli e ai detentori dei veicoli;
 - d. gli organi di polizia competenti per il sequestro di licenze di condurre e di licenze di circolazione, per quanto attiene ai dati relativi alle autorizzazioni a condurre e ai veicoli;
 - e.[^221] le autorità competenti per il controllo dello sdoganamento e dell’imposizione secondo la LIAut[^222], per quanto attiene ai dati relativi al loro ambito di competenza;
-- f.[^223] le autorità competenti per la riscossione della tassa sul traffico pesante commisurata alle prestazioni conformemente alla legge del 19 dicembre 1997[^224] sul traffico pesante, per quanto attiene ai dati relativi al loro ambito di competenza;
+- f.[^223] i servizi incaricati della riscossione e della verifica del pagamento della tassa sul traffico pesante commisurata alle prestazioni secondo la legge del 19 dicembre 1997[^224] sul traffico pesante, per quanto attiene ai dati relativi al loro ambito di competenza;
 - g.[^225] i servizi incaricati della riscossione e della verifica del pagamento della tassa per l’utilizzazione delle strade nazionali secondo la legge del 19 marzo 2010[^226] sul contrassegno stradale, per quanto attiene ai dati relativi ai veicoli e ai detentori di veicoli;
 - h.[^227] le autorità competenti per l’esecuzione della riduzione delle emissioni di CO<sub>2</sub> dei veicoli secondo la legge del 23 dicembre 2011[^228] sul CO<sub>2</sub>, per quanto attiene ai dati relativi al loro ambito di competenza.
 
@@ -2474,9 +2474,9 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^218]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
 [^219]: RS 641.71
 [^220]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
-[^221]: Introdotta dal n. I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
+[^221]: Introdotta dal n. I della LF del 17 mar. 2023 (RU 2023 453; FF 2021 3026). Nuovo testo giusta l’all. 2 n. 1 della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2023 453, 2024 131; FF 2022 2323, FF 2022 2323).
 [^222]: RS 641.51
-[^223]: Introdotta dal n. I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
+[^223]: Introdotta dal n. I della LF del 17 mar. 2023 (RU 2023 453; FF 2021 3026). Nuovo testo giusta l’all. 2 n. 1 della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2023 453, 2024 131; FF 2022 2323, FF 2022 2323).
 [^224]: RS 641.81
 [^225]: Introdotta dal n. I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
 [^226]: RS 741.71
@@ -2534,7 +2534,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^278]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
 [^279]: Secondo e terzo per. abrogati dal n. I della LF del 14 dic. 2001, con effetto dal 1° apr. 2003 (RU 2002 2767; FF 1999 3837).
 [^280]: Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^281]: Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
+[^281]: Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 [^282]: Introdotto dal n. I della LF del 6 ott. 1989 (RU 1991 71; FF 1986 III 185). Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^283]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993 3330, 1994 815; FF 1993 I 609).
 [^284]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Lescha davart il traffic sin via dals 19 da december 1958 (LTV)"
 short: "LTV"
 lang: "rm"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240101-rm-xml-2.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240501/rm/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240501-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha <br>davart il traffic sin via
 
 (LTV)<sup>[^1]</sup>
 
-dals 19 da december 1958 (versiun dal 1. da schaner 2024)
+dals 19 da december 1958 (versiun dal 1. da matg 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1640,7 +1640,7 @@ Las suandantas autoritads ed ils suandants posts elavuran las datas dal SIAC:[^2
 - c. las autoritads ch’èn responsablas per raziunar il carburant sco er per requirir u per prender en locaziun vehichels per l’armada, per la protecziun civila e per il provediment economic dal pajais: las datas davart ils vehichels e davart lur possessurs;
 - d. ils organs da polizia ch’èn responsabels per sequestrar permiss da manischar e documents da vehichels: las datas davart las autorisaziuns da manischar e davart ils vehichels;
 - e.[^218] las autoritads ch’èn responsablas per controllar il pajament dals dazis ed il pajament da las taglias tenor la LTAut[^219]: las datas da lur champ da cumpetenza;
-- f.[^220] las autoritads ch’èn responsablas per incassar la taxa sin il traffic da camiuns pesants dependenta da la prestaziun tenor la Lescha dals 19 da december 1997[^221] davart la taxa sin il traffic da camiuns pesants: las datas da lur champ da cumpetenza;
+- f.[^220] ils posts ch’èn incaricads cun l’incassament e cun la controlla dal pajament da la taxa sin il traffic pesant dependenta da la prestaziun tenor la Lescha dals 19 da december 1997[^221] davart la taxa sin il traffic da camiuns pesants: las datas da lur champ da cumpetenza;
 - g.[^222] ils posts ch’èn incaricads cun l’incassament e cun la controlla dal pajament da la taxa per l’utilisaziun da las vias naziunalas tenor la Lescha dals 19 da mars 2010[^223] davart la taxa da las vias naziunalas: las datas davart ils vehichels e davart lur possessurs;
 - h.[^224] las autoritads ch’èn responsablas per exequir la reducziun da las emissiuns da CO<sub>2</sub> da vehichels tenor la Lescha dals 23 da december 2011[^225] davart il CO<sub>2</sub>: las datas da lur champ da cumpetenza.
 
@@ -2483,9 +2483,9 @@ Art. 10 al. 3, 104–107: 1. d’october 1959[^284] <br>Art. 58–75, 77–89, 9
 [^215]: Versiun tenor la cifra I da la LF dals 17 da mars 2023, en vigur dapi il 1. d’oct. 2023 (AS 2023 453; BBl 2021 3026).
 [^216]: SR 641.71
 [^217]: Versiun tenor la cifra I da la LF dals 17 da mars 2023, en vigur dapi il 1. d’oct. 2023 (AS 2023 453; BBl 2021 3026).
-[^218]: Integrà tras la cifra I da la LF dals 17 da mars 2023, en vigur dapi il 1. d’oct. 2023 (AS 2023 453; BBl 2021 3026).
+[^218]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (AS 2023 453; BBl 2021 3026). Versiun tenor la cifra 1 da l’agiunta 2 da la LF dals 17 da mars 2023, en vigur dapi il 1. da matg 2024 (AS 2023 453; 2024 131; BBl 2021 3026; 2022 2323).
 [^219]: SR 641.51
-[^220]: Integrà tras la cifra I da la LF dals 17 da mars 2023, en vigur dapi il 1. d’oct. 2023 (AS 2023 453; BBl 2021 3026).
+[^220]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (AS 2023 453; BBl 2021 3026). Versiun tenor la cifra 1 da l’agiunta 2 da la LF dals 17 da mars 2023, en vigur dapi il 1. da matg 2024 (AS 2023 453; 2024 131; BBl 2021 3026; 2022 2323).
 [^221]: SR 641.81
 [^222]: Integrà tras la cifra I da la LF dals 17 da mars 2023, en vigur dapi il 1. d’oct. 2023 (AS 2023 453; BBl 2021 3026).
 [^223]: SR 741.71
