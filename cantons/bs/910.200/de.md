@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "910.200"
 title: "Standortförderungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.200/versions/5279/show_as_json"
+version: "2024-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.200/versions/6250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4613"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standortförderungsgesetz
 
-Vom 29. Juni 2006 (Stand 1. Januar 2021)
+Vom 29. Juni 2006 (Stand 1. Mai 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -70,7 +70,7 @@ beschliesst:
 - a) \* eine ordentliche jährliche Zuweisung von CHF 2'000'000,
 - b) allfällige ausserordentliche Zuweisungen.
 
-<sup>4</sup> Über die Entnahme von Mitteln entscheidet der Regierungsrat nach Anhörung der Finanzkommission des Grossen Rates.
+<sup>4</sup> Über die Entnahme von Mitteln entscheidet der Regierungsrat nach Anhörung der Wirtschafts- und Abgabekommission des Grossen Rates. Er berichtet dieser alle zwei Jahre über die Wirkung und die Zielerreichung der finanzierten Massnahmen. \*
 
 <sup>5</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen zum Standortförderungsfonds.
 
@@ -141,6 +141,7 @@ KB 01.07.2006
 | 03.06.2020 | 07.06.2020 | § 4 | Titel geändert | KB 06.06.2020 |
 | 03.06.2020 | 07.06.2020 | § 5b | eingefügt | KB 06.06.2020 |
 | 09.09.2020 | 01.01.2021 | § 5c | eingefügt | KB 12.09.2020 |
+| 17.01.2024 | 01.05.2024 | § 5 Abs. 4 | geändert | KB 20.01.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -150,6 +151,7 @@ KB 01.07.2006
 | § 2a | 16.09.2009 | 01.01.2011 | eingefügt | - |
 | § 4 | 03.06.2020 | 07.06.2020 | Titel geändert | KB 06.06.2020 |
 | § 5 Abs. 3, lit. a) | 14.11.2012 | 30.12.2012 | geändert | - |
+| § 5 Abs. 4 | 17.01.2024 | 01.05.2024 | geändert | KB 20.01.2024 |
 | § 5a | 08.09.2010 | 24.10.2010 | eingefügt | - |
 | § 5b | 03.06.2020 | 07.06.2020 | eingefügt | KB 06.06.2020 |
 | § 5c | 09.09.2020 | 01.01.2021 | eingefügt | KB 12.09.2020 |
