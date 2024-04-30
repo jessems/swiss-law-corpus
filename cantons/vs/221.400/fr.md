@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.400"
 title: "Beschluss über die Organisation der Handelsregisterämter, das Statut und die Entlöhnung des Personals"
 lang: "fr"
-version: "2001-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/221.400/versions/1692/show_as_json"
+version: "2024-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.400/versions/3311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18673"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant l'organisation des offices du registre du commerce, le statut et le traitement de leurs agents
 
-du 06.12.2000 (état 01.01.2001)
+du 06.12.2000 (état 01.05.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -47,11 +47,9 @@ arrête:
 
 ###### Art. 3 Système de rétribution du substitut
 
-<sup>1</sup> Le substitut perçoit les émoluments suivants:
+<sup>1</sup> … \*
 
-- a) 350 francs par jour;
-- b) 200 francs par demi-journée;
-- c) 50 francs par heure jusqu'à trois heures au maximum.
+<sup>1<sup>bis</sup></sup> Proportionnellement à l’activité réalisée, le revenu du substitut est identique à celui du préposé concerné. \*
 
 ###### Art. 4 Collaborateurs de l'office
 
@@ -109,9 +107,13 @@ RCV BO/Abl. 50/2000
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 06.12.2000 | 01.01.2001 | Acte législatif | première version | BO/Abl. 50/2000 |
+| 24.04.2024 | 01.05.2024 | Art. 3 al. 1 | abrogé | RO/AGS 2024-051 |
+| 24.04.2024 | 01.05.2024 | Art. 3 al. 1<sup>bis</sup> | introduit | RO/AGS 2024-051 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 06.12.2000 | 01.01.2001 | première version | BO/Abl. 50/2000 |
+| Art. 3 al. 1 | 24.04.2024 | 01.05.2024 | abrogé | RO/AGS 2024-051 |
+| Art. 3 al. 1<sup>bis</sup> | 24.04.2024 | 01.05.2024 | introduit | RO/AGS 2024-051 |

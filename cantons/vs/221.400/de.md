@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.400"
 title: "Beschluss über die Organisation der Handelsregisterämter, das Statut und die Entlöhnung des Personals"
 lang: "de"
-version: "2001-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/221.400/versions/1692/show_as_json"
+version: "2024-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.400/versions/3311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18673"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die Organisation der Handelsregisterämter, das Statut und die Entlöhnung des Personals
 
-vom 06.12.2000 (Stand 01.01.2001)
+vom 06.12.2000 (Stand 01.05.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -47,11 +47,9 @@ beschliesst:
 
 ###### Art. 3 Entlöhnungssystem des Stellvertreters
 
-<sup>1</sup> Der Stellvertreter erhebt folgende Gebühren:
+<sup>1</sup> … \*
 
-- a) 350 Franken pro Tag;
-- b) 200 Franken für einen halben Tag;
-- c) 50 Franken pro Stunde bis zu höchstens drei Stunden.
+<sup>1<sup>bis</sup></sup> Proportional zur ausgeführten Tätigkeit ist das Einkommen des Stellvertreters identisch mit jenem des betreffenden Vorstehers. \*
 
 ###### Art. 4 Mitarbeiter des Amtes
 
@@ -109,9 +107,13 @@ CSW BO/Abl. 50/2000
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 06.12.2000 | 01.01.2001 | Erlass | Erstfassung | BO/Abl. 50/2000 |
+| 24.04.2024 | 01.05.2024 | Art. 3 Abs. 1 | aufgehoben | RO/AGS 2024-051 |
+| 24.04.2024 | 01.05.2024 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2024-051 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 06.12.2000 | 01.01.2001 | Erstfassung | BO/Abl. 50/2000 |
+| Art. 3 Abs. 1 | 24.04.2024 | 01.05.2024 | aufgehoben | RO/AGS 2024-051 |
+| Art. 3 Abs. 1<sup>bis</sup> | 24.04.2024 | 01.05.2024 | eingefügt | RO/AGS 2024-051 |
