@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Verordnung vom 23. August 2017 über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit (Datenbearbeitungsverordnung für das BAZG, DBZV)"
 short: "DBZV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-535-20240101-de-xml-2.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20240501/de/xml/fedlex-data-admin-ch-eli-cc-2017-535-20240501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Bearbeitung von Personendaten <br>im Bundesamt für Zol
 
 (Datenbearbeitungsverordnung für das BAZG, DBZV)[^1]
 
-vom 23. August 2017 (Stand am 1. Januar 2024)
+vom 23. August 2017 (Stand am 1. Mai 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1738,52 +1738,78 @@ Die Informationssysteme können folgende Daten enthalten:
 
 Anhang 67
 
-# Informationssystem für die leistungsabhängige Schwerverkehrsabgabe und die pauschal erhobene Schwerverkehrsabgabe
+# Informationssystem für die Schwerverkehrsabgabe
 
 ## 1. Zweck
 
 Das Informationssystem dient den folgenden Zwecken:
 
-- 1.1 Erhebung der leistungsabhängigen Schwerverkehrsabgabe (LSVA);
-- 1.2 Nachbezug der PSVA bei konzessionierten Linienfahrzeugen;
-- 1.3 LSVA-Rückerstattung bei Holztransporten und bei Transporten im unbegleiteten kombinierten Verkehr;
-- 1.4 Autorisierung und Kontrolle der Stellen, die LSVA-Erfassungsgeräte einbauen und warten (LSVA-Montagestellen);
-- 1.5 Verwaltung der abgegebenen LSVA-Erfassungsgeräte;
-- 1.6 bei einer Auskunftserteilung nach Artikel 36*a* der Schwerverkehrsabgabeverordnung vom 6. März 2000[^30] (SVAV): Registrierung, Verwaltung und Kontrolle der Personalien der solidarisch haftbaren Personen;
-- 1.7 Registrierung, Verwaltung und Kontrolle der im Zusammenhang mit Personen nach Ziffer. 1.6 ergriffenen Massnahmen.
+- 1.1 Erhebung der Schwerverkehrsabgabe und Überprüfung der Mitwirkung bei der Abgabenerhebung;
+- 1.2 Gewährung von Rückerstattungen, Abgabebefreiungen und Abgabevergünstigungen;
+- 1.3 Verwaltung der Angaben zu den solidarisch haftenden Personen nach Artikel 5*a* des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997[^30] (SVAG);
+- 1.4 Erteilung von Auskünften bei Anfragen im Zusammenhang mit der Solidarhaftung nach Artikel 5*a* SVAG;
+- 1.5 Entzug von Kontrollschildern nach Artikel 14*a* SVAG;
+- 1.6 Kontrolle der korrekten Erhebung und Veranlagung der pauschal erhobenen Schwerverkehrsabgabe bei inländischen Fahrzeugen durch die Kantone;
+- 1.7 Erstellen von Statistiken.
 
 ## 2. Inhalt
 
 Das Informationssystem kann folgende Daten enthalten:
 
-- 2.1 Personalien der schwerverkehrsabgabepflichtigen Fahrzeughalterinnen und -halter und der LSVA-Montagestellen;
-- 2.2 Personalien der Angestellten der LSVA-Montagestellen;
-- 2.3 Immatrikulationsdaten, Kontrollschilder und Stammnummern der Fahrzeuge, die der Schwerverkehrsabgabe unterliegen;
-- 2.4 Fahrleistungsdaten, Leer- und Gesamtgewicht, Gesamtzugsgewicht und Emissionscode der Fahrzeuge, die der Schwerverkehrsabgabe unterliegen;
-- 2.5 LSVA-Erfassungsgerätenummern;
-- 2.6 fahrzeugbezogene Veranlagungen und Rechnungen;
-- 2.7 Personalien der Vertragspartei im Rahmen von Solidarhaftungsanfragen nach Artikel 36*a* SVAV.
+- 2.1 Personalien der abgabepflichtigen Personen;
+- 2.2 Personalien der Personen, die an der Erhebung und der Rückerstattung der Schwerverkehrsabgabe sowie an der Überprüfung der Mitwirkung bei der Abgabenerhebung beteiligt sind;
+- 2.3 Fahrzeugdaten nach den Artikeln 31, 32, 35, 39 und 40 der Schwerverkehrsabgabeverordnung vom 27. März 2024[^31] (SVAV);
+- 2.4 Zeitpunkt der Anmeldung sowie die in der Anmeldung erfassten Daten;
+- 2.5 die in der Veranlagung enthaltenen Daten;
+- 2.6 von den Kontrollanlagen erfasste Front-, Heck-, und Übersichtsbilder der Fahrzeuge und Fahrzeugkombinationen, einschliesslich der Fahrzeugart und der Kontrollschilder;
+- 2.7 von den Kontrollanlagen erfasste Fahrtrichtung, Ort und Zeitpunkt der Durchfahrt sowie Ort der Einfahrt ins Zollgebiet und der Ausfahrt aus dem Zollgebiet;
+- 2.8 Angaben und Dokumente zu Bewilligungen, Abgabebefreiungen, Rückerstattungen der Abgabe und Abgabevergünstigungen;
+- 2.9 Zahlungsinformationen;
+- 2.10 Personalien der solidarisch haftenden Personen nach Artikel 5*a* SVAG;
+- 2.11
+  die folgenden Angaben betreffend Anfragen im Zusammenhang mit der Solidarhaftung nach Artikel 5*a* SVAG:
+  - – Personalien der anfragenden Person und der Person, über die Auskunft verlangt wird,
+  - – die Angabe, ob die Person, über die Auskunft verlangt wird, in die Auskunftserteilung eingewilligt hat,
+  - – Inhalt der erteilten Auskunft;
+- 2.12 Gesuche um Zulassung als NETS- oder EETS-Anbieter, einschliesslich der im Gesuch enthaltenen Angaben nach Artikel 56 SVAV, und Gesuche um Zulassung als Tankkarten-Anbieter nach Artikel 82 Absatz 2 SVAV, einschliesslich der im Gesuch enthaltenen Angaben;
+- 2.13 Angaben und Dokumente für die Überwachung und die Sicherstellung des zulassungs-, vertrags- und rechtskonformen Verhaltens der NETS- und EETS-Anbieter;
+- 2.14 Ergebnisse aus Kontrollen, einschliesslich Kontrollempfehlungen.
 
-## 3. Datenaustausch mit anderen Informationssystemen
+## 3. Berechtigungen
 
-- 3.1 Die Übernahme von Daten aus den Informationssystemen für Finanzen und Rechnungswesen (Anhang 5) ist zulässig.
-- 3.2 Die Übernahme der für die Erhebung der LSVA erforderlichen Daten aus dem Informationssystem Verkehrszulassung ist zulässig.
-- 3.3 Die Weitergabe von Daten zum Inkasso der LSVA an die Informationssysteme für Finanzen und Rechnungswesen (Anhang 5) ist zulässig.
+- Die Mitarbeiterinnen und Mitarbeiter des BAZG, welche für die Erhebung und die Rückerstattung der Schwerverkehrsabgabe, für die Überprüfung der Mitwirkung bei der Abgabenerhebung oder für die Verfolgung und die Beurteilung von Widerhandlungen gegen das SVAG zuständig sind, dürfen die Daten nach Ziffer 2 bearbeiten.
+
+## 4. Datenaustausch mit anderen Informationssystemen
+
+- 4.1 Für die Erhebung der Schwerverkehrsabgabe ist der Datenaustausch mit den Informationssystemen für Finanzen und Rechnungswesen (Anhang 5) zulässig.
+- 4.2 Für die Überprüfung der Entrichtung der Schwerverkehrsabgabe ist der Datenaustausch mit dem Informationssystem für die Erhebung der E‑Vignette (Anhang 72*a*) zulässig, um zu überprüfen, ob für ein bestimmtes Fahrzeug die Nationalstrassenabgabe entrichtet wurde.
+- 4.3 Die Weitergabe von Daten an das Informationssystem für die Erhebung der E‑Vignette (Anhang 72*a*) ist zulässig für die Überprüfung der Entrichtung der Nationalstrassenabgabe.
+
+## 5. Datenbekanntgabe
+
+Das BAZG gibt den folgenden Stellen oder Dritten die nachstehenden Daten bekannt:
+
+- 5.1 den Personen, die eine Anfrage im Zusammenhang mit der Solidarhaftung nach Artikel 5*a* SVAG machen: die Angabe, ob die Person, über die Auskunft verlangt wird, zahlungsunfähig ist oder erfolglos gemahnt wurde;
+- 5.2 den kantonalen Strassenverkehrsämtern: die Daten nach den Ziffern 2.1–2.3, die für die Verweigerung oder den Entzug des Fahrzeugausweises und des Kontrollschilds erforderlich sind;
+- 5.3 den zugelassenen NETS- und EETS-Anbietern: für die Unterbrechung der Pflicht zur Meldung von Daten die Ausserverkehrsetzung von inländischen Motorfahrzeugen sowie die Registrierung von Motorfahrzeugen im Dienst eines anderen Anbieters;
+- 5.4 dem Bundesamt für Raumentwicklung: die für Güterverkehrsmodellierungen erforderlichen Daten nach den Ziffern 2.1–2.4;
+- 5.5 dem Bundesamt für Statistik: die für die Erstellung von Statistiken im Bereich Schwerverkehr erforderlichen Daten nach den Ziffern 2.1–2.5;
+- 5.6 dem Bundesamt für Verkehr: die für die Erhebung der Güterstatistik erforderlichen Daten nach den Ziffern 2.1–2.5.
+
+## 6. Aufbewahrungsdauer
+
+Die Daten werden spätestens nach fünf Jahren ab der Erfassung vernichtet mit Ausnahme der folgenden Daten:
+
+- 6.1 Positionen und Uhrzeiten (Wegpunkte) gemäss dem globalen Satellitennavigationssystem (GNSS): spätestens bei Eintritt der Rechtskraft der Veranlagungsverfügung;
+- 6.2
+  Daten nach Ziffer 2.6:
+  - – für Fahrzeuge, die der leistungsabhängigen Schwerverkehrsabgabe unterliegen: spätestens nach einem Jahr ab dem Eintritt der Rechtskraft der Veranlagungsverfügung;
+  - – für Fahrzeuge, die der pauschal erhobenen Schwerverkehrsabgabe unterliegen: spätestens nach einem Jahr ab dem Zeitpunkt der Feststellung der erfolgten Abgabenentrichtung.
+- [tab]
 
 Anhang 68
 
-# Informatiksystem für die LSVA-Enforcement-Zentrale
-
-## 1. Zweck
-
-Das Informationssystem für die LSVA-Enforcement-Zentrale dient der Durchsetzung der LSVA.
-
-## 2. Inhalt
-
-Das Informationssystem kann folgende Daten enthalten:
-
-- 2.1 Marke, Typ, Chassis-Nummer und Kontrollschild der Fahrzeuge, die der Schwerverkehrsabgabe unterliegen;
-- 2.2 Daten betreffend Durchfahrten bei den Kontrollanlagen.
+- [tab]
 
 Anhang 69
 
@@ -1876,7 +1902,7 @@ Anhang 72a
 
 ## 1. Zweck
 
-Das Informationssystem dient den in Artikel 12*a* des Nationalstrassenabgabegesetzes vom 19. März 2010[^31] (NSAG) vorgesehenen Zwecken.
+Das Informationssystem dient den in Artikel 12*a* des Nationalstrassenabgabegesetzes vom 19. März 2010[^32] (NSAG) vorgesehenen Zwecken.
 
 ## 2. Inhalt
 
@@ -1906,8 +1932,9 @@ Das Informationssystem kann folgende Daten enthalten:
   Die Einsicht in und die Übernahme von Daten aus dem Informationssystem Verkehrszulassung (IVZ) ist zulässig für:
   - – die Überprüfung der Entrichtung der Nationalstrassenabgabe;
   - – die Verfolgung und Beurteilung von Wiederhandlungen gegen das NSAG; und
-  - – die Überprüfung der Übertragung der E-Vignette auf ein anderes Kontrollschild (Art. 5 Nationalstrassenabgabeverordnung vom 16. Juni 2023[^32]).
+  - – die Überprüfung der Übertragung der E-Vignette auf ein anderes Kontrollschild (Art. 5 Nationalstrassenabgabeverordnung vom 16. Juni 2023[^33]).
 - 4.2 Der Datenaustausch mit den Informationssystemen für Finanzen und Rechnungswesen (Anhang 5) ist zulässig für das Inkasso der Nationalstrassenabgabe.
+- 4.3 Für die Überprüfung der Entrichtung der Nationalstrassenabgabe ist der Datenaustausch mit dem Informationssystem für die Schwerverkehrsabgabe (Anhang 67) zulässig, um zu überprüfen, ob für ein bestimmtes Kontrollschild die Schwerverkehrsabgabe entrichtet wurde.
 
 ## 5. Datenbekanntgabe
 
@@ -1967,6 +1994,7 @@ Die in den Hilfsdatenbanken enthaltenen Daten dürfen nicht länger aufbewahrt w
 [^27]: SR 641.611
 [^28]: SR 641.611
 [^29]: SR 814.018
-[^30]: SR 641.811
-[^31]: SR 741.71
-[^32]: SR 741.711
+[^30]: SR 641.81
+[^31]: SR 641.811
+[^32]: SR 741.71
+[^33]: SR 741.711
