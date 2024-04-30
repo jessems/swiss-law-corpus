@@ -3,153 +3,100 @@ jurisdiction: "NE"
 number: "152.100.5"
 title: "Arrêté concernant le plan de mobilité de l’administration cantonale"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/231056/fr"
+version: "2024-05-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.5.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34323"
-format: "pdf"
+format: "portal-html"
 ---
 
-152.100.5
-5
-avril
-2023
+5 avril 2023
 
-Arrêté
-concernant le plan de mobilité de l’administration
-cantonale
+Arrêté concernant le plan de mobilité de l’administration cantonale
 
-État au
-1er juin 2023
+[^1]
+
+État au 1<sup>er</sup> mai 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951), et en
-particulier son article 60 ;
-vu l’arrêté concernant la relocalisation de services et la création de centres de
-compétences au sein de l’administration cantonale (Vitamine), du 10 février
-20212) ;
-sur les propositions du conseiller d'État, chef du Département des finances et
-de la santé et du conseiller d’État, chef du Département de l’économie, de la
-sécurité et de la culture,
+
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 1995[^2], et en particulier son article 60 ;
+
+vu l’arrêté concernant la relocalisation de services et la création de centres de compétences au sein de l’administration cantonale (Vitamine), du 10 février 2021[^3] ;
+
+sur les propositions du conseiller d'État, chef du Département des finances et de la santé et du conseiller d’État, chef du Département de l’économie, de la sécurité et de la culture,
+
 arrête :
 
-But
+###### Article premier But
 
-Article premier 1Le Conseil d’État met en place un plan de mobilité de nature
-à réduire l’empreinte environnementale de l’administration cantonale, grâce à
-un soutien financier (Écobonus) et un accès règlementé aux places de
-stationnement notamment.
-2
+<sup>1</sup> Le Conseil d’État met en place un plan de mobilité de nature à réduire l’empreinte environnementale de l’administration cantonale, grâce à un soutien financier (Écobonus) et un accès règlementé aux places de stationnement notamment.
 
-Le plan de mobilité favorise les comportements cohérents et écophiles.
+<sup>2</sup> Le plan de mobilité favorise les comportements cohérents et écophiles.
 
-Champ
-d’application
+###### Art. 2[^4] Champ d’application
 
-Art. 2 Le présent arrêté concerne les collaboratrices et collaborateurs exerçant
-leurs tâches sur le site de Serre-Coullery à La Chaux-de-Fonds.
+Le présent arrêté concerne les collaboratrices et collaborateurs exerçant leurs tâches sur les sites de Serre-Coullery à La Chaux-de-Fonds et de Tivoli et des Cadolles à Neuchâtel.
 
-Écobonus
+###### Art. 3 Écobonus
 
-Art. 3 1Le service des ressources humaines de l’État (SRHE) octroie un
-Écobonus, sur demande, aux titulaires de fonctions publiques qui utilisent les
-modes de déplacement doux ou les transports publics pour se rendre à leur lieu
-de travail et qui n’y bénéficient pas d’autorisation de stationner.
-Le montant annuel de l’Écobonus s’élève à 360 francs, répartis en douze
-mensualités versées au prorata du taux d’activité.
-2
+<sup>1</sup> Le service des ressources humaines de l’État (SRHE) octroie un Écobonus, sur demande, aux titulaires de fonctions publiques qui utilisent les modes de déplacement doux ou les transports publics pour se rendre à leur lieu de travail et qui n’y bénéficient pas d’autorisation de stationner.
 
-Le SRHE établit une directive qui définit notamment le montant de l’Écobonus,
-le cercle des bénéficiaires ainsi que les procédures et modalités d’octroi.
-3
+<sup>2</sup> Le montant annuel de l’Écobonus s’élève à 360 francs, répartis en douze mensualités versées au prorata du taux d’activité.
 
-Stationnement
-1. Critères
-d’autorisation
+<sup>3</sup> Le SRHE établit une directive qui définit notamment le montant de l’Écobonus, le cercle des bénéficiaires ainsi que les procédures et modalités d’octroi.
 
-Art. 4 1Nul n’a un droit de se voir attribuer un accès à une place de
-stationnement.
-2
+###### Art. 4 Stationnement – 1. Critères d’autorisation
 
-Le SRHE attribue et retire les autorisations de stationner en se basant sur des
-critères prenant en considération notamment :
-a) la comparaison des temps de trajet domicile-travail en voiture privée et
-transports publics ;
-FO 2023 No 14
-1) RSN 152.510
-2) RSN 152.100.4
+<sup>1</sup> Nul n’a un droit de se voir attribuer un accès à une place de stationnement.
 
-1
+<sup>2</sup> Le SRHE attribue et retire les autorisations de stationner en se basant sur des critères prenant en considération notamment :
 
-152.100.5
-b) les enfants à charge de moins de 10 ans ;
-c) les situations de handicap permanent ;
-d) la fonction de chef-fe de service.
-3
+- a) la comparaison des temps de trajet domicile-travail en voiture privée et transports publics ;
+- b) les enfants à charge de moins de 10 ans ;
+- c) les situations de handicap permanent ;
+- d) la fonction de chef-fe de service.
 
-Il établit une directive qui précise les critères ainsi que les procédures et
-modalités d’octroi.
-4
+<sup>3</sup> Il établit une directive qui précise les critères ainsi que les procédures et modalités d’octroi.
 
-Les titulaires ayant obtenu une autorisation de stationner doivent réserver leur
-place.
-5
+<sup>4</sup> Les titulaires ayant obtenu une autorisation de stationner doivent réserver leur place.
 
-La sous-location ou la transmission à autrui des accès attribués sont proscrits.
+<sup>5</sup> La sous-location ou la transmission à autrui des accès attribués sont proscrits.
 
-2. Taxe
+###### Art. 5 2. Taxe
 
-La réservation d’une place de stationnement est soumise à une taxe.
+<sup>1</sup> La réservation d’une place de stationnement est soumise à une taxe.
 
-1
+<sup>2</sup> La taxe se monte à 4 francs par demi-journée entamée et est plafonnée à un maximum de 150 francs par mois.
 
-Art. 5
-2
+<sup>3</sup> La taxe est en principe déduite mensuellement du traitement.
 
-La taxe se monte à 4 francs par demi-journée entamée et est plafonnée à un
-maximum de 150 francs par mois.
-3
+###### Art. 6
 
-La taxe est en principe déduite mensuellement du traitement.
+Le règlement concernant les indemnités versées aux titulaires de fonctions publiques, du 20 décembre 2002[^5], est modifié comme suit :
 
-Art. 6 Le règlement concernant les indemnités versées aux titulaires de
-fonctions publiques, du 20 décembre 20023), est modifié comme suit :
-Art. 4, al. 3 (nouveau)
-3
+> Art. 4, al. 3 (nouveau)
 
-Lorsque les titulaires de fonctions publiques acquièrent un abonnement
-en utilisant la subvention octroyée par l’État ou en percevant l’Écobonus,
-ils ne peuvent plus réclamer le remboursement des frais de transport
-public correspondant audit abonnement, à l’exception du surclassement
-lorsqu’ils y ont droit.
-Art. 7 L’arrêté concernant la subvention aux abonnements de transports
-publics, du 26 octobre 20164), est modifié comme suit :
-Art. 2, al. 1 (nouvelle teneur) et 3 (nouveau)
-À l’exception des personnes mentionnées aux alinéas 2 et 3, les
-membres du personnel de l’administration cantonale et des
-établissements cantonaux d’enseignement public peuvent acquérir ou
-renouveler un abonnement annuel avec une réduction financière sur
-l’abonnement.
-1
+> <sup>3</sup> Lorsque les titulaires de fonctions publiques acquièrent un abonnement en utilisant la subvention octroyée par l’État ou en percevant l’Écobonus, ils ne peuvent plus réclamer le remboursement des frais de transport public correspondant audit abonnement, à l’exception du surclassement lorsqu’ils y ont droit.
 
-3
+###### Art. 7
 
-Les collaborateurs et collaboratrices qui travaillent sur un site concerné
-par le plan de mobilité.
-Art. 8
+L’arrêté concernant la subvention aux abonnements de transports publics, du 26 octobre 2016[^6], est modifié comme suit :
 
-1
+> Art. 2, al. 1 (nouvelle teneur) et 3 (nouveau)
 
-Le présent arrêté entre en vigueur le 1er juin 2023.
+> <sup>1</sup> À l’exception des personnes mentionnées aux alinéas 2 et 3, les membres du personnel de l’administration cantonale et des établissements cantonaux d’enseignement public peuvent acquérir ou renouveler un abonnement annuel avec une réduction financière sur l’abonnement.
 
-2
+> <sup>3</sup> Les collaborateurs et collaboratrices qui travaillent sur un site concerné par le plan de mobilité.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 8
 
-3)
-4)
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> juin 2023.
 
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-RSN 152.100.2
-RSN 152.511.106
+[^1]: FO 2023 No 14
+[^2]: RSN 152.510
+[^3]: RSN 152.100.4
+[^4]: Teneur selon A du 22 avril 2024 (FO 2024 N° 17) avec effet au 1<sup>er</sup> mai 2024 pour le site de Tivoli et le 1<sup>er</sup> août 2024 pour le site des Cadolles
+[^5]: RSN 152.511.2
+[^6]: RSN 152.511.106
