@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "787"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/787/versions/3465/show_as_json"
+version: "2024-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/787/versions/4197/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11210"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Schifffahrt
 
-vom 18.02.2011 (Stand 01.01.2020)
+vom 18.02.2011 (Stand 01.05.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^1], auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 1978[^2], auf § 5 Absatz 1 des Wasserbaugesetzes vom 17. Juni 2019[^3] sowie auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^4],
+gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^1], auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 1978[^2], auf § 5 Absatz 1 des Wasserbaugesetzes vom 17. Juni 2019[^3] sowie auf § 2 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz (EGUSG) vom 30. März 1998[^4] und auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^5],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes, \*
 
@@ -46,12 +46,12 @@ beschliesst:
 <sup>3</sup> Die Luzerner Polizei \*
 
 - a. \* sorgt für die öffentliche Sicherheit und Ordnung auf den Gewässern,
-- b. \* bewilligt die Durchführung nautischer Veranstaltungen nach Artikel 72 der eidgenössischen Binnenschifffahrtsverordnung vom 8. November 1978[^5],
+- b. \* bewilligt die Durchführung nautischer Veranstaltungen nach Artikel 72 der eidgenössischen Binnenschifffahrtsverordnung vom 8. November 1978[^6],
 - c. \* erteilt in Einzelfällen Sonderbewilligungen für Veranstaltungen auf den Gewässern,
 - d. \* stellt Schiffe gemäss § 19 sicher,
 - e. \* erhebt Ordnungsbussen.
 
-<sup>4</sup> Die Dienststelle Raum und Wirtschaft[^6] bewilligt Standplätze sowie Anlege- oder Gästeplätze.
+<sup>4</sup> Die Dienststelle Raum und Wirtschaft[^7] bewilligt Standplätze sowie Anlege- oder Gästeplätze.
 
 ###### § 4 Begriffe
 
@@ -59,7 +59,7 @@ beschliesst:
 
 - a. «Standplatz»: ein behördlich bewilligter Liegeplatz zum dauernden Stationieren von Schiffen,
 - b. «Anlegeplatz» und «Gästeplatz»: ein behördlich bewilligter Liegeplatz zum befristeten Anlegen oder Festmachen von Schiffen,
-- c. «Wasserungsstelle»: ein behördlich bewilligter Ort mit oder ohne technische Anlage zum Wassern oder Auswassern von Schiffen,
+- c. \* «Wasserungsstelle»: ein behördlich bewilligter Ort mit oder ohne technische Anlage zum Ein- oder Auswassern von Schiffen,
 - d. «gewerbsmässig»: eine Dienstleistung, die regelmässig gegen Entgelt (Geld- oder Naturalleistung) erbracht oder öffentlich angeboten wird.
 
 ## 1.2 Ausübung der Schifffahrt und Zulassung
@@ -68,12 +68,12 @@ beschliesst:
 
 <sup>1</sup> Die Schifffahrt auf den stehenden Gewässern ist im Rahmen der eidgenössischen und kantonalen Vorschriften frei.
 
-<sup>2</sup> Das Befahren der Fliessgewässer mit Schiffen und Flossen ist untersagt. Für gewerbsmässige Riverrafting-Fahrten können Ausnahmen bewilligt werden.
+<sup>2</sup> Das Befahren der Fliessgewässer mit Schiffen und Flossen ist untersagt. Für gewerbsmässige Riverrafting-Fahrten können Ausnahmen bewilligt werden. Schiffsfahrten der Polizei und der Feuerwehr sind erlaubt. \*
 
-<sup>3</sup> Auf der Kleinen Emme und der Reuss ab St.-Karli-Brücke flussabwärts sind ohne Bewilligung erlaubt:
+<sup>3</sup> Auf der Kleinen Emme und auf der Reuss ab den Sentibrücken flussabwärts sind ohne Bewilligung erlaubt: \*
 
 - a. Fahrten der Berufsfischerei,
-- b. Fahrten der Pontoniere, sofern sie nicht nach der Verordnung über die militärische Schifffahrt vom 1. März 2006[^7] einer Bewilligung bedürfen,
+- b. Fahrten der Pontoniere, sofern sie nicht nach der Verordnung über die militärische Schifffahrt vom 1. März 2006[^8] einer Bewilligung bedürfen,
 - c. Fahrten zum Bau und Unterhalt von Anlagen und Leitungen,
 - d. motorlose Schlauchboote, Paddelboote, Strandboote und dergleichen.
 
@@ -98,11 +98,13 @@ beschliesst:
 
 <sup>1</sup> Bei Anlege- und Gästeplätzen ist die Dauer der Erlaubnis zum Stillliegen in der Regel angegeben. Unabhängig von dieser Angabe darf dasselbe Schiff im gleichen Hafen pro Kalenderjahr während maximal 30 Tagen auf einem Anlege- oder Gästeplatz stillliegen. Davon ausgenommen sind Schiffe mit einer gültigen Vignette gemäss § 6 Absatz 2.
 
-###### § 9 Wasserungsstellen
+###### § 9 Ein- und Auswassern \*
 
 <sup>1</sup> Kleinere Schiffe wie Segeljollen, Ruderboote und dergleichen dürfen nur an dafür geeigneten Stellen ein- und ausgewassert werden. Die Ufer sowie die Pflanzen- und die Tierwelt dürfen dabei nicht beeinträchtigt werden.
 
-<sup>2</sup> Die übrigen Schiffe sind an den behördlich bewilligten Stellen ein- und auszuwassern.
+<sup>2</sup> Die übrigen Schiffe sind an den behördlich bewilligten Wasserungsstellen ein- und auszuwassern. \*
+
+<sup>3</sup> Zur Verhinderung der Verbreitung gebietsfremder Pflanzen, Tiere und anderer Organismen müssen Schiffe, die zuvor in einem anderen Gewässer lagen, vor dem Einwassern gereinigt werden. Das Bau-, Umwelt- und Wirtschaftsdepartement erlässt Weisungen über die Reinigung. \*
 
 ###### § 10 Kennzeichnung der Schiffe
 
@@ -148,7 +150,7 @@ beschliesst:
 
 ###### § 15 Entzug Schiffsführerausweis
 
-<sup>1</sup> Schiffsführerausweise werden in Anwendung der Artikel 19, 20 und 21 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^8] entzogen.
+<sup>1</sup> Schiffsführerausweise werden in Anwendung der Artikel 19, 20 und 21 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^9] entzogen.
 
 ## 1.4 Verschiedene Vorschriften
 
@@ -171,13 +173,20 @@ beschliesst:
 
 <sup>1</sup> Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet. Für die Schifffahrt gesperrte Wasserflächen dürfen nicht befahren werden.
 
-###### § 18 Modellschiffe und -flugzeuge
+###### § 18 Modellschiffe und Luftfahrzeuge \*
 
 <sup>1</sup> Das Betreiben von Modellschiffen ist ausserhalb der inneren Uferzone und in Naturschutzgebieten nicht gestattet. Die Geschwindigkeit von 10 km/h darf nicht überschritten werden.
 
 <sup>2</sup> Rennmässige Veranstaltungen mit motorisierten Modellschiffen sind nicht gestattet.
 
-<sup>3</sup> Modellflugzeuge dürfen weder auf noch über einem Gewässer eingesetzt werden.
+<sup>3</sup> Modellluftfahrzeuge dürfen weder auf noch über einem Gewässer eingesetzt werden. \*
+
+<sup>4</sup> Für den Einsatz von Drohnen als unbemannte Luftfahrzeuge gemäss eidgenössischen Luftfahrtrecht gilt Folgendes: \*
+
+- a. Gewässer und deren Ufer sollen nur zurückhaltend und für notwendige Flüge beansprucht werden. Personen dürfen weder gefährdet noch belästigt und Tiere auf und über dem Wasser dürfen nicht aufgescheucht, vertrieben oder anderweitig gestört werden. Wasserpflanzen, insbesondere Schilf, Binsen und Seerosen, dürfen nicht beschädigt werden.
+- b. Die Sicherheit auf den Gewässern, insbesondere für den Schiffsverkehr auf den Seen, darf nicht gefährdet werden.
+- c. Rennmässige Veranstaltungen sind nicht gestattet.
+- d. Vorbehalten bleiben weitere Einschränkungen und Ausnahmen gemäss besonderen Naturschutzvorschriften sowie die Vorschriften des eidgenössischen Rechts.
 
 ###### § 19 Sicherstellung und Verwertung von Schiffen
 
@@ -192,11 +201,11 @@ beschliesst:
 
 <sup>4</sup> Ein nach Abzug der Kosten verbleibender Erlös aus der Verwertung wird bei der Staatskasse des Kantons Luzern hinterlegt. Nach Ablauf von fünf Jahren fällt der Erlös an den Kanton.
 
-## 1.5 Sturmwarn- und Rettungsdienst
+## 1.5 Warn- und Rettungsdienste \*
 
-###### § 20 Sturmwarndienst
+###### § 20 Starkwind- und Sturmwarnungen \*
 
-<sup>1</sup> Die Luzerner Polizei gibt die von der zuständigen Bundesstelle veranlassten Vorsichtsmeldungen und Sturmwarnungen sowie deren Beendigung an die Standorte der Blinkscheinwerfer und an die Rettungsdienste weiter.
+<sup>1</sup> Die Luzerner Polizei gibt die von der zuständigen Bundesstelle veranlassten Starkwind- und Sturmwarnungen und deren Beendigung an die Standorte der Blinkscheinwerfer und an die Rettungsdienste weiter. \*
 
 ###### § 21 Rettungsdienste
 
@@ -243,7 +252,7 @@ beschliesst:
 
 ###### § 26 Interkantonale Vereinbarung
 
-<sup>1</sup> Im Übrigen gelten die Bestimmungen der Interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee vom 20. Juni 1997[^9].
+<sup>1</sup> Im Übrigen gelten die Bestimmungen der Interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee vom 20. Juni 1997[^10].
 
 ## 2.2 Sempachersee
 
@@ -254,9 +263,9 @@ beschliesst:
 - a. Schiffe mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie,
 - b. Schiffe mit Wohn- und Schlafeinrichtungen,
 - c. Schiffe mit Verbrennungsmotoren mit einer Antriebsleistung von mehr als 70 kW,
-- d. Schiffe mit Verbrennungsmotoren, welche die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993[^10] nicht erfüllen,
+- d. Schiffe mit Verbrennungsmotoren, welche die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993[^11] nicht erfüllen,
 - e. Schiffe mit Maschinenantrieb ohne Standplatz auf oder am Sempachersee,
-- f. Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper,
+- f. \* Wasserflugzeuge, Luftkissen-, motorisierte Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper,
 - g. bewegliche Flosse mit Aufbauten.
 
 <sup>2</sup> Die in Absatz 1a festgesetzte Höhe gilt nicht für Arbeitsschiffe sowie für Schiffe, die zur Ausübung der Berufsfischerei oder zum gewerbsmässigen Fahrschulunterricht verwendet werden.
@@ -305,7 +314,7 @@ beschliesst:
 
 <sup>1</sup> Die Verwendung von Drachensegelbrettern ist nordwestlich der Begrenzungslinie zwischen den Fixpunkten Kirche Nottwil (Koordinaten 653 100/220 400) und Steganlage beim nördlichen Ortseingang Eich (Koordinaten 654 780/222 700) untersagt.
 
-<sup>2</sup> Auf dem übrigen Seegebiet ist ein Abstand von mindestens 300 m zum Ufer einzuhalten. Diese Uferzone darf nur auf dem kürzesten Weg zum Starten und Landen an geeigneten Orten befahren werden. Vorbehalten bleiben die Einschränkungen gemäss der Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 2003[^11].
+<sup>2</sup> Auf dem übrigen Seegebiet ist ein Abstand von mindestens 300 m zum Ufer einzuhalten. Diese Uferzone darf nur auf dem kürzesten Weg zum Starten und Landen an geeigneten Orten befahren werden. Vorbehalten bleiben die Einschränkungen gemäss der Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 2003[^12].
 
 ###### § 33 Warteliste
 
@@ -326,7 +335,7 @@ beschliesst:
 <sup>1</sup> Nicht zum Verkehr zugelassen werden
 
 - a. Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie,
-- b. Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper,
+- b. \* Wasserflugzeuge, Luftkissen-, motorisierte Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper,
 - c. \* bewegliche Flosse mit Aufbauten,
 - d. \* Schiffe mit Verbrennungsmotoren ohne Standplatz auf oder am Hallwilersee.
 
@@ -378,6 +387,8 @@ beschliesst:
 
 <sup>2</sup> Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 20 km/h.
 
+<sup>2<sup>bis</sup></sup> Die Verwendung tragflügelähnlicher Vorrichtungen, die den Rumpf eines Segelschiffes, eines Segelbretts oder eines anderen Schwimmkörpers aus dem Wasser heben, ist in der inneren Uferzone untersagt. \*
+
 <sup>3</sup> Das Fahren mit Wasserski und ähnlichen Geräten sowie mit Drachensegelbrettern ist untersagt. Segelbretter dürfen nicht bei Nacht verwendet werden. \*
 
 ## 2.4 Zugersee \*
@@ -392,10 +403,10 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Verordnung über die Schiffahrt vom 11. Januar 1982[^12],
-- b. Interkantonale Verordnung über die Schiffahrt auf dem Zugersee vom 28. Dezember 1950[^13].
+- a. Verordnung über die Schiffahrt vom 11. Januar 1982[^13],
+- b. Interkantonale Verordnung über die Schiffahrt auf dem Zugersee vom 28. Dezember 1950[^14].
 
-###### § 42 Änderung eines Erlasses[^14]
+###### § 42 Änderung eines Erlasses[^15]
 
 ###### § 43 Übergangsbestimmungen
 
@@ -405,7 +416,7 @@ beschliesst:
 
 - a. mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie,
 - b. mit Verbrennungsmotoren mit einer Antriebsleistung über 70 kW,
-- c. deren Verbrennungsmotoren die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993[^15] nicht erfüllen,
+- c. deren Verbrennungsmotoren die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993[^16] nicht erfüllen,
 
 können auf dem See bleiben. Bei einem künftigen Schiffs- oder Motorwechsel sind die Beschränkungen einzuhalten.
 
@@ -421,15 +432,30 @@ G 2011 87
 |---|---|---|---|---|
 | Erlass | 18.02.2011 | 01.03.2011 | Erstfassung | G 2011 87 |
 | Ingress | 15.10.2019 | 01.01.2020 | geändert | G 2019-044 |
+| Ingress | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
 | § 3 Abs. 3 | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
 | § 3 Abs. 3, a. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
 | § 3 Abs. 3, b. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
 | § 3 Abs. 3, c. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
 | § 3 Abs. 3, d. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
 | § 3 Abs. 3, e. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
+| § 4 Abs. 1, c. | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
+| § 5 Abs. 2 | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
+| § 5 Abs. 3 | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
+| § 9 | 12.03.2024 | 01.05.2024 | Titel geändert | G 2024-013 |
+| § 9 Abs. 2 | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
+| § 9 Abs. 3 | 12.03.2024 | 01.05.2024 | eingefügt | G 2024-013 |
+| § 18 | 12.03.2024 | 01.05.2024 | Titel geändert | G 2024-013 |
+| § 18 Abs. 3 | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
+| § 18 Abs. 4 | 12.03.2024 | 01.05.2024 | eingefügt | G 2024-013 |
+| Titel 1.5 | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
+| § 20 | 12.03.2024 | 01.05.2024 | Titel geändert | G 2024-013 |
+| § 20 Abs. 1 | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
 | § 23 Abs. 3 | 19.01.2016 | 15.02.2016 | eingefügt | G 2016 1 |
 | § 25 Abs. 2 | 19.01.2016 | 15.02.2016 | geändert | G 2016 1 |
+| § 27 Abs. 1, f. | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
 | § 32a | 19.01.2016 | 15.02.2016 | eingefügt | G 2016 1 |
+| § 35 Abs. 1, b. | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
 | § 35 Abs. 1, c. | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
 | § 35 Abs. 1, d. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
 | § 35 Abs. 2 | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
@@ -437,6 +463,7 @@ G 2011 87
 | § 38 | 26.11.2019 | 01.01.2020 | Titel geändert | G 2019-067 |
 | § 38 Abs. 1 | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
 | § 38 Abs. 2 | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
+| § 40 Abs. 2<sup>bis</sup> | 12.03.2024 | 01.05.2024 | eingefügt | G 2024-013 |
 | § 40 Abs. 3 | 19.01.2016 | 15.02.2016 | geändert | G 2016 1 |
 | § 40 Abs. 3 | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
 | Titel 2.4 | 19.01.2016 | 15.02.2016 | eingefügt | G 2016 1 |
@@ -470,19 +497,36 @@ G 2011 87
 | 26.11.2019 | 01.01.2020 | § 38 Abs. 1 | geändert | G 2019-067 |
 | 26.11.2019 | 01.01.2020 | § 38 Abs. 2 | eingefügt | G 2019-067 |
 | 26.11.2019 | 01.01.2020 | § 40 Abs. 3 | geändert | G 2019-067 |
+| 12.03.2024 | 01.05.2024 | Ingress | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 4 Abs. 1, c. | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 5 Abs. 2 | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 5 Abs. 3 | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 9 | Titel geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 9 Abs. 2 | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 9 Abs. 3 | eingefügt | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 18 | Titel geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 18 Abs. 3 | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 18 Abs. 4 | eingefügt | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | Titel 1.5 | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 20 | Titel geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 20 Abs. 1 | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 27 Abs. 1, f. | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 35 Abs. 1, b. | geändert | G 2024-013 |
+| 12.03.2024 | 01.05.2024 | § 40 Abs. 2<sup>bis</sup> | eingefügt | G 2024-013 |
 
 [^1]: SR 747.201
 [^2]: SR 747.201.1
 [^3]: SRL Nr. 760
-[^4]: SRL Nr. 709a
-[^5]: SR 747.201.1
-[^6]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
-[^7]: SR 510.755
-[^8]: SR 747.201
-[^9]: SRL Nr. 793
-[^10]: SR 747.201.3
-[^11]: SRL Nr. 711c
-[^12]: G 1982 32 (SRL Nr. 787)
-[^13]: V XIV 530 (SRL Nr. 795)
-[^14]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^15]: SR 747.201.3
+[^4]: SRL Nr. 700
+[^5]: SRL Nr. 709a
+[^6]: SR 747.201.1
+[^7]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+[^8]: SR 510.755
+[^9]: SR 747.201
+[^10]: SRL Nr. 793
+[^11]: SR 747.201.3
+[^12]: SRL Nr. 711c
+[^13]: G 1982 32 (SRL Nr. 787)
+[^14]: V XIV 530 (SRL Nr. 795)
+[^15]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^16]: SR 747.201.3
