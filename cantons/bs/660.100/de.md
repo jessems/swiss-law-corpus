@@ -3,107 +3,112 @@ jurisdiction: "BS"
 number: "660.100"
 title: "Verordnung über den Vollzug der direkten Bundessteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/235986/de"
+version: "2024-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/660.100/versions/6177/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3707"
-format: "pdf"
+format: "lexwork"
 ---
-
-Direkte Bundessteuer: Vollzugsverordnung
 
 660.100
 
 Verordnung über den Vollzug der direkten Bundessteuer
+
 (DBStV)
-Vom 20. Dezember 1994 (Stand 1. Januar 2001)
+
+Vom 20. Dezember 1994 (Stand 1. Mai 2024)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG) vom 14. Dezember
-1990 1),
+
+in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^1],
+
 verordnet was folgt:
 
-I. Organisation, Verfahren und Bezug
-1. Verweis auf das kantonale Organisations- und Verfahrensrecht
-§ 1
-Soweit das Bundesgesetz und diese Verordnung keine abweichenden Vorschriften für den Vollzug
-der direkten Bundessteuer vorsehen, finden die Bestimmungen des kantonalen Rechts über die Organisation der Steuerbehörden, das Verfahren und den Steuerbezug sinngemäss Anwendung.
-1
+# I. Organisation, Verfahren und Bezug
 
-2. Steuerverwaltung
-§ 2
-Die Steuerverwaltung handelt als Veranlagungs- und Bezugsbehörde und als kantonale Verwaltung
-für die direkte Bundessteuer im Sinne der Bestimmungen des Bundesgesetzes. Als solche trifft sie alle
-Vorkehren und nimmt sie alle Massnahmen vor, die für den richtigen Vollzug und die einheitliche An wendung der direkten Bundessteuer erforderlich sind.
-2
-Die Leitung der Steuerverwaltung bezeichnet die Stellen innerhalb der Steuerverwaltung, denen die
-Veranlagung, der Bezug und die sonstigen Massnahmen für den Vollzug der direkten Bundessteuer
-obliegen.
-3
-Die Steuerverwaltung untersteht der Leitung des Finanzdepartementes des Kantons. Dieses kann weitere ihm unterstellte Dienststellen zur Mitwirkung beim Vollzug der direkten Bundessteuer bezeichnen.
-1
+## 1. Verweis auf das kantonale Organisations- und Verfahrensrecht
 
-3. Steuerrekurskommission
-§ 3 2)
-Steuerrekurskommission im Sinne des Bundesgesetzes ist die Steuerrekurskommission gemäss § 136
-des kantonalen Steuergesetzes.
-1
+###### § 1
 
-1)
-2)
+<sup>1</sup> Soweit das Bundesgesetz und diese Verordnung keine abweichenden Vorschriften für den Vollzug der direkten Bundessteuer vorsehen, finden die Bestimmungen des kantonalen Rechts über die Organisation der Steuerbehörden, das Verfahren und den Steuerbezug sinngemäss Anwendung.
 
-SR 642.11.
-§ 3 in der Fassung des RRB vom 16. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 20. 1. 2001).
+## 2. Steuerverwaltung
 
-1
+###### § 2
 
-Direkte Bundessteuer: Vollzugsverordnung
+<sup>1</sup> Die Steuerverwaltung handelt als Veranlagungs- und Bezugsbehörde und als kantonale Verwaltung für die direkte Bundessteuer im Sinne der Bestimmungen des Bundesgesetzes. Als solche trifft sie alle Vorkehren und nimmt sie alle Massnahmen vor, die für den richtigen Vollzug und die einheitliche Anwendung der direkten Bundessteuer erforderlich sind.
 
-660.100
+<sup>2</sup> Die Leitung der Steuerverwaltung bezeichnet die Stellen innerhalb der Steuerverwaltung, denen die Veranlagung, der Bezug und die sonstigen Massnahmen für den Vollzug der direkten Bundessteuer obliegen.
 
-4. Verfahren zur Quellensteuer
-§ 4
-Beruht der streitige Quellensteuerabzug sowohl auf Bundes- wie auf kantonalem Recht, so richtet
-sich das Einsprache- und das Beschwerdeverfahren nach dem kantonalen Verfahrensrecht und wird
-die streitige Sache für Bund und Kanton zusammen behandelt.
-1
+<sup>3</sup> Die Steuerverwaltung untersteht der Leitung des Finanzdepartementes des Kantons. Dieses kann weitere ihm unterstellte Dienststellen zur Mitwirkung beim Vollzug der direkten Bundessteuer bezeichnen.
 
-5. Inventaraufnahme
-§ 5
-Für die Inventaraufnahme und Siegelung gemäss Art. 154–159 des Bundesgesetzes ist das kantonale
-Erbschaftsamt zuständig.
-1
+## 3. Steuerrekurskommission
 
-6. Bezahlung der Steuer
-§ 6 3)
-Einzahlungsstellen im Sinne von Art. 163 Abs. 3 des Bundesgesetzes sind die kantonale Finanzverwaltung und die Basler Kantonalbank mit ihren Filialen.
-1
+###### § 3 \*
 
-7. Löschung im Handelsregister
-§ 7
-Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Steuerverwaltung dem Handelsregisteramt angezeigt hat, dass die geschuldete Steuer bezahlt oder sichergestellt ist.
-1
+<sup>1</sup> Steuerrekurskommission im Sinne des Bundesgesetzes ist die Steuerrekurskommission gemäss § 136 des kantonalen Steuergesetzes.
 
-8. Eintrag im Grundbuch
-§ 8
-Das Grundbuchamt darf bei Veräusserung eines im Kanton gelegenen Grundstückes durch eine ausschliesslich aufgrund von Grundbesitz steuerpflichtige natürliche oder juristische Person keine Eintragung im Grundbuch vornehmen, ohne dass die Steuerverwaltung hiefür ihre schriftliche Zustimmung
-erteilt.
-1
+## 4. Verfahren zur Quellensteuer
 
-II. System der zeitlichen Bemessung
-§ 9
-Für die zeitliche Bemessung der direkten Bundessteuer der natürlichen Personen gilt die einjährige
-Veranlagung mit Gegenwartsbemessung gemäss Art. 41 des Bundesgesetzes.
-1
+###### § 4
 
-III. Inkrafttreten und Übergangsregelung
-§ 10
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1995 wirksam.
-Die Verordnung vom 29. April 1941 über den Vollzug der direkten Bundessteuer im Kanton BaselStadt sowie das Verfahrensreglement der Kantonalen Rekurskommission für eidgenössische Abgaben
-vom 14. Februar 1961 werden aufgehoben.
-1
-2
+<sup>1</sup> Beruht der streitige Quellensteuerabzug sowohl auf Bundes- wie auf kantonalem Recht, so richtet sich das Einsprache- und das Beschwerdeverfahren nach dem kantonalen Verfahrensrecht und wird die streitige Sache für Bund und Kanton zusammen behandelt.
 
-3)
+## 5. Inventaraufnahme
 
-§ 6 in der Fassung des RRB vom 16. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 20. 1. 2001).
+###### § 5
 
-2
+<sup>1</sup> Für die Inventaraufnahme und Siegelung gemäss Art. 154–159 des Bundesgesetzes ist das kantonale Erbschaftsamt zuständig.
+
+## 6. Bezahlung der Steuer
+
+###### § 6 \*
+
+<sup>1</sup> Im Sinne von Art. 163 Abs. 3 DBG ist die direkte Bundessteuer durch Überweisung auf ein von der Steuerverwaltung angegebenes Konto des Kantons zu bezahlen. Barzahlungen sind im Rahmen von Art. 43 Abs. 1 lit. c der Postverordnung (VPG) vom 29. August 2012 bei den Postfilialen der Schweizerischen Post AG möglich. \*
+
+## 7. Löschung im Handelsregister
+
+###### § 7
+
+<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Steuerverwaltung dem Handelsregisteramt angezeigt hat, dass die geschuldete Steuer bezahlt oder sichergestellt ist.
+
+## 8. Eintrag im Grundbuch
+
+###### § 8
+
+<sup>1</sup> Das Grundbuchamt darf bei Veräusserung eines im Kanton gelegenen Grundstückes durch eine ausschliesslich aufgrund von Grundbesitz steuerpflichtige natürliche oder juristische Person keine Eintragung im Grundbuch vornehmen, ohne dass die Steuerverwaltung hiefür ihre schriftliche Zustimmung erteilt.
+
+# II. System der zeitlichen Bemessung
+
+###### § 9
+
+<sup>1</sup> Für die zeitliche Bemessung der direkten Bundessteuer der natürlichen Personen gilt die einjährige Veranlagung mit Gegenwartsbemessung gemäss Art. 41 des Bundesgesetzes.
+
+# III. Inkrafttreten und Übergangsregelung
+
+###### § 10
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1995 wirksam.
+
+<sup>2</sup> Die Verordnung vom 29. April 1941 über den Vollzug der direkten Bundessteuer im Kanton Basel-Stadt sowie das Verfahrensreglement der Kantonalen Rekurskommission für eidgenössische Abgaben vom 14. Februar 1961 werden aufgehoben.
+
+KB 24.12.1994
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.12.1994 | 01.01.1995 | Erlass | Erstfassung | KB 24.12.1994 |
+| 16.01.2001 | 01.01.2001 | § 3 | totalrevidiert | - |
+| 16.01.2001 | 01.01.2001 | § 6 | totalrevidiert | - |
+| 19.03.2024 | 01.05.2024 | § 6 Abs. 1 | geändert | KB 23.03.2024 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.12.1994 | 01.01.1995 | Erstfassung | KB 24.12.1994 |
+| § 3 | 16.01.2001 | 01.01.2001 | totalrevidiert | - |
+| § 6 | 16.01.2001 | 01.01.2001 | totalrevidiert | - |
+| § 6 Abs. 1 | 19.03.2024 | 01.05.2024 | geändert | KB 23.03.2024 |
+
+[^1]: SR 642.11.
