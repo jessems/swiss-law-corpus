@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)"
 short: "LCR"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240101-fr-xml-9.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240501-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la circulation routière
 
 (LCR)
 
-du 19 décembre 1958 (État le 1<sup>er</sup> janvier 2024)
+du 19 décembre 1958 (État le 1<sup>er</sup> mai 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -287,7 +287,7 @@ L’attestation requise en vertu de l’al. 1, let. b, est apportée:
 
 <sup>2</sup>
 
-Le permis de conduire à l’essai est délivré au candidat qui remplit les conditions suivante:
+Le permis de conduire à l’essai est délivré au candidat qui remplit les conditions suivantes:
 
 - a. il a suivi la formation prescrite;
 - b. il a réussi l’examen pratique de conduite.[^51]
@@ -1638,7 +1638,7 @@ Les autorités et services ci-après traitent les données du SIAC:[^226]
 - c. les autorités responsables du rationnement des carburants ainsi que de la réquisition et de la location des véhicules pour l’armée, la protection civile et l’approvisionnement économique du pays: s’agissant des données relatives aux véhicules et à leurs détenteurs;
 - d. les organes de police responsables de la saisie des permis de conduire et de circulation: s’agissant des données relatives aux véhicules et aux autorisations de conduire;
 - e.[^227] les autorités chargées du contrôle du dédouanement et de l’imposition selon la Limpauto[^228]: s’agissant des données relevant de leur compétence;
-- f. [^229] les autorités chargées de la perception de la redevance selon la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds[^230]: s’agissant des données relevant de leur compétence;
+- f. [^229] les services chargés de la perception et de la vérification du paiement de la redevance conformément à la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds[^230]: s’agissant des données relevant de leur compétence;
 - g.[^231] les services chargés de la perception et de la vérification du paiement de la redevance pour l’utilisation des routes nationales selon la loi du 19 mars 2010 sur la vignette autoroutière[^232]: s’agissant des données relatives aux véhicules et à leurs détenteurs;
 - h.[^233] les autorités chargées de l’exécution des dispositions de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^234] visant à réduire les émissions de CO<sub>2</sub> des véhicules: s’agissant des données relevant de leur compétence.
 
@@ -2497,10 +2497,10 @@ Tous les autres articles: 1<sup>er</sup> janvier 1963[^297]
 [^223]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
 [^224]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
 [^225]: RS 641.71
-[^226]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
-[^227]: Introduite par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
+[^226]: Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2023 453; 2024 131; FF 2021 3026; 2022 2323).
+[^227]: Introduite par le ch. I de la LF du 17 mars 2023 (RO 2023 453; FF 2021 3026). Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2023 453; 2024 131; FF 2021 3026; 2022 2323).
 [^228]: RS 641.51
-[^229]: Introduite par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
+[^229]: Introduite par le ch. I de la LF du 17 mars 2023 (RO 2023 453; FF 2021 3026). Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2023 453; 2024 131; FF 2021 3026; 2022 2323).
 [^230]: RS 641.81
 [^231]: Introduite par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
 [^232]: RS 741.71

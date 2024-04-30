@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 short: "SVG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240101-de-xml-9.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20240501/de/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20240501-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Strassenverkehrsgesetz
 
 (SVG)<sup>[^1]</sup>
 
-vom 19. Dezember 1958 (Stand am 1. Januar 2024)
+vom 19. Dezember 1958 (Stand am 1. Mai 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1638,7 +1638,7 @@ Folgende Behörden und Stellen bearbeiten die Daten des IVZ:[^217]
 - c. die für die Treibstoffrationierung sowie die Belegung und Einmietung von Fahrzeugen für die Armee, den Zivilschutz und die wirtschaftliche Landesversorgung zuständigen Behörden: die Fahrzeughalter- und Fahrzeugdaten;
 - d. die für die Abnahme von Führer- und Fahrzeugausweisen zuständigen Polizeiorgane: die Fahrberechtigungs- und Fahrzeugdaten;
 - e.[^218] die für die Kontrolle der Verzollung und Versteuerung nach dem AStG[^219] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich;
-- f.[^220] die für die Erhebung der leistungsabhängigen Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^221] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich;
+- f.[^220] die mit der Erhebung und der Überprüfung der Entrichtung der leistungsabhängigen Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^221] betrauten Stellen: die Daten in ihrem Zuständigkeitsbereich;
 - g.[^222] die mit der Erhebung und der Überprüfung der Entrichtung der Nationalstrassenabgabe nach dem Nationalstrassenabgabegesetz vom 19. März 2010[^223] betrauten Stellen: die Fahrzeughalter- und Fahrzeugdaten;
 - h.[^224] die für den Vollzug der Verminderung der CO<sub>2</sub>-Emissionen von Fahrzeugen nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^225] zuständigen Behörden: die Daten in ihrem Zuständigkeitsbereich.
 
@@ -2481,9 +2481,9 @@ Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^284] <sup><br></sup>Art. 58–75, 77
 [^215]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
 [^216]: SR 641.71
 [^217]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
-[^218]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^218]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (AS 2023 453; BBl 2021 3026). Fassung gemäss Anhang 2 Ziff. 1 des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2023 453; 2024 131; BBl 2021 3026; 2022 2323).
 [^219]: SR 641.51
-[^220]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^220]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (AS 2023 453; BBl 2021 3026). Fassung gemäss Anhang 2 Ziff. 1 des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2023 453; 2024 131; BBl 2021 3026; 2022 2323).
 [^221]: SR 641.81
 [^222]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
 [^223]: SR 741.71
