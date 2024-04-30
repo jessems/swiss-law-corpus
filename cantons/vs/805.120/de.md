@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235235/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/244854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Beschluss
 Kosten und der Restbeiträge der öffentlichen
 Hand für die Tages- oder
 Nachtpflegestrukturen
-vom 20.12.2023 (Stand 01.01.2024)
+vom 20.12.2023 (Stand 01.05.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -39,6 +39,7 @@ Der vorliegende Beschluss regelt für die Tages- oder Nachtpflegestrukturen:
 1
 
 a)
+
 b)
 
 die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
@@ -89,18 +90,18 @@ bei einem Pflegebedarf von mehr als 220 Minuten:
 
 Art. 3
 
-Fr. 16,50
-Fr. 31,50
-Fr. 50,00
-Fr. 69,50
-Fr. 91,50
-Fr. 108,00
-Fr. 128,50
-Fr. 148,50
-Fr. 170,00
-Fr. 190,50
-Fr. 209,00
-Fr. 243,00
+Fr. 17,00
+Fr. 33,00
+Fr. 52,00
+Fr. 72,00
+Fr. 94,50
+Fr. 112,00
+Fr. 132,50
+Fr. 152,50
+Fr. 174,50
+Fr. 195,00
+Fr. 214,00
+Fr. 248,00
 
 Restbeitrag 2024
 
@@ -136,18 +137,18 @@ bei einem Pflegebedarf von 181 bis 200 Minuten:
 bei einem Pflegebedarf von 201 bis 220 Minuten:
 bei einem Pflegebedarf von mehr als 220 Minuten:
 
-Fr. 6,90
-Fr. 12,30
-Fr. 21,20
-Fr. 31,10
-Fr. 43,50
-Fr. 50,40
-Fr. 61,30
-Fr. 71,70
-Fr. 83,60
-Fr. 94,50
-Fr. 103,40
-Fr. 127,80
+Fr. 7,40
+Fr. 13,80
+Fr. 23,20
+Fr. 33,60
+Fr. 46,50
+Fr. 54,40
+Fr. 65,30
+Fr. 75,70
+Fr. 88,10
+Fr. 99,00
+Fr. 108,40
+Fr. 132,80
 
 805.120
 Art. 4
@@ -189,6 +190,30 @@ Beschluss
 31.01.2024
 31.01.2024
 31.01.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
+12.06.2024
 
 4
 
@@ -218,9 +243,57 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
 
 Element
 Erlass
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, f)
+Art. 2 Abs. 1, g)
+Art. 2 Abs. 1, h)
+Art. 2 Abs. 1, i)
+Art. 2 Abs. 1, j)
+Art. 2 Abs. 1, k)
+Art. 2 Abs. 1, l)
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, i)
+Art. 3 Abs. 1, j)
+Art. 3 Abs. 1, k)
+Art. 3 Abs. 1, l)
 Art. 2 Abs. 1, a)
 Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, c)
@@ -272,6 +345,30 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 RO/AGS 2023-137
@@ -299,6 +396,30 @@ RO/AGS 2024-013
 RO/AGS 2024-013
 RO/AGS 2024-013
 RO/AGS 2024-013
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
+RO/AGS 2024-065
 
 805.120
 
@@ -306,86 +427,182 @@ RO/AGS 2024-013
 Element
 Erlass
 Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
 Art. 2 Abs. 1, d)
 Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, f)
 Art. 2 Abs. 1, f)
 Art. 2 Abs. 1, g)
+Art. 2 Abs. 1, g)
+Art. 2 Abs. 1, h)
 Art. 2 Abs. 1, h)
 Art. 2 Abs. 1, i)
+Art. 2 Abs. 1, i)
+Art. 2 Abs. 1, j)
 Art. 2 Abs. 1, j)
 Art. 2 Abs. 1, k)
+Art. 2 Abs. 1, k)
+Art. 2 Abs. 1, l)
 Art. 2 Abs. 1, l)
 Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, d)
 Art. 3 Abs. 1, d)
 Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, f)
 Art. 3 Abs. 1, f)
 Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, h)
 Art. 3 Abs. 1, h)
 Art. 3 Abs. 1, i)
+Art. 3 Abs. 1, i)
+Art. 3 Abs. 1, j)
 Art. 3 Abs. 1, j)
 Art. 3 Abs. 1, k)
+Art. 3 Abs. 1, k)
+Art. 3 Abs. 1, l)
 Art. 3 Abs. 1, l)
 
 Beschluss
 20.12.2023
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 31.01.2024
+12.06.2024
 
 Inkrafttreten
 01.01.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 01.01.2024
+01.05.2024
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -414,28 +631,52 @@ geändert
 Quelle Publikation
 RO/AGS 2023-137
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 RO/AGS 2024-013
+RO/AGS 2024-065
 
 5
