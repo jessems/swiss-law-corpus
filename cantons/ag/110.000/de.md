@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/3253/show_as_json"
+version: "2024-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/3406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.01.2023)
+Vom 25.06.1980 (Stand 01.05.2024)
 
 Das Aargauer Volk,
 
@@ -536,7 +536,7 @@ gibt sich nachstehende Verfassung:
 
 <sup>2</sup> Die Organisation der Behörden richtet sich am Grundsatz der Gewaltenteilung aus.
 
-###### § 69 Wählbarkeit, Unvereinbarkeit und Ausstand
+###### § 69 Wählbarkeit, Unvereinbarkeit, Ausstand und Amtsenthebung \*
 
 <sup>1</sup> In den Grossen Rat, in den Regierungsrat, in die Gerichte und in die durch diese Verfassung festgesetzten Ämter sind die Stimmberechtigten des Kantons wählbar. Ausnahmen für die Gerichte bestimmt das Gesetz. \*
 
@@ -547,6 +547,8 @@ gibt sich nachstehende Verfassung:
 <sup>4</sup> Wer in einem öffentlich-rechtlichen Dienstverhältnis des kantonalen Rechtes steht, kann dem Grossen Rat nicht angehören. Ausnahmen, die mit dem Grundsatz der Gewaltenteilung vereinbar sind, bestimmt das Gesetz.
 
 <sup>5</sup> Mitglieder von Behörden und Beamte haben sich bei Geschäften, die sie unmittelbar betreffen, in den Ausstand zu begeben.
+
+<sup>6</sup> Das Gesetz regelt die Einstellung im Amt und die Amtsenthebung von Mitgliedern von Behörden. \*
 
 ###### § 70 Amtsdauer und Anstellungsverhältnisse \*
 
@@ -1215,6 +1217,8 @@ Bd. 10 S. 561
 | 30.06.2020 | 01.01.2021 | § 55<sup>bis</sup> Abs. 1 | aufgehoben | 2020/15-04 |
 | 18.01.2022 | 01.01.2023 | § 76 | Titel geändert | 2022/18-02 |
 | 18.01.2022 | 01.01.2023 | § 76 Abs. 3 | eingefügt | 2022/18-02 |
+| 15.05.2022 | 01.05.2024 | § 69 | Titel geändert | 2024/03-01 |
+| 15.05.2022 | 01.05.2024 | § 69 Abs. 6 | eingefügt | 2024/03-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1263,8 +1267,10 @@ Bd. 10 S. 561
 | § 63 Abs. 1, lit. f) | 18.12.2001 | 01.01.2003 | eingefügt | 2002 S. 335 |
 | § 63 Abs. 2, lit. c) | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 335 |
 | § 63 Abs. 3 | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 335 |
+| § 69 | 15.05.2022 | 01.05.2024 | Titel geändert | 2024/03-01 |
 | § 69 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 69 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 69 Abs. 6 | 15.05.2022 | 01.05.2024 | eingefügt | 2024/03-01 |
 | § 70 | 16.05.2000 | 01.07.2002 | Titel geändert | 2002 S. 137 |
 | § 70 Abs. 2 | 16.05.2000 | 01.07.2002 | eingefügt | 2002 S. 137 |
 | § 71a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-06 |
