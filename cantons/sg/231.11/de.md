@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.11"
 title: "Berufsbildungsverordnung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.11/versions/3274/show_as_json"
+version: "2024-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.11/versions/3627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14299"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Berufsbildungsverordnung
 
-vom 28.04.2020 (Stand 01.08.2022)
+vom 28.04.2020 (Stand 01.05.2024)
 
 Die Regierung des Kantons St.Gallen
 
@@ -351,6 +351,28 @@ als Verordnung:[^2]
 
 <sup>3</sup> Die Datenbekanntgabe kann im Abrufverfahren nach Art. 15 des Datenschutzgesetzes vom 20. Januar 2009[^11] erfolgen.
 
+###### Art. 41a\* Datenbekanntgabe für die Nutzung digitaler Lehrmittel
+
+<sup>1</sup> An den Berufsfachschulen können im Rahmen des Bildungsauftrags digitale Lehrmittel eingesetzt werden.
+
+<sup>2</sup> Die Berufsfachschule oder das Amt für Berufsbildung kann Drittanbietern, die digitale Lehrmittel betreiben, folgende Personendaten von Schülerinnen und Schülern sowie Lehrpersonen bekanntgeben, soweit diese zu deren Authentifizierung notwendig sind:
+
+- a) Vorname und Name;
+- b) Geburtsdatum;
+- c) Sprache;
+- d) Rolle;
+- e) E-Mail-Adresse;
+- f) Institution;
+- g) Bildungsstufe;
+- h) Klasse oder Klassenstufe;
+- i) Kanton;
+- j) Funktion;
+- k) AHV-Versichertennummer;
+- l) technischer Identifikator;
+- m) Identitätsanbieter-Identifikation.
+
+<sup>3</sup> Die Datenbekanntgabe kann im Abrufverfahren nach Art. 15 Abs. 1 des Datenschutzgesetzes vom 20. Januar 2009[^12] erfolgen.
+
 # (3.) III. Weiterbildung und höhere Berufsbildung
 
 ###### Art. 42 Aufgaben des Amtes für Berufsbildung
@@ -359,7 +381,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Ihm kommen insbesondere folgende Aufgaben zu:
 
-- a) Sicherstellung der Einhaltung der Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen vom 11. September 2017[^12];
+- a) Sicherstellung der Einhaltung der Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen vom 11. September 2017[^13];
 - b) Überprüfung der Angebotsplanung und des finanziellen Controllings bei den kantonalen Anbieterinnen und Anbietern;
 - c) Information und Beratung von privaten und öffentlichen Anbieterinnen und Anbietern der Weiterbildung und der höheren Berufsbildung.
 
@@ -442,7 +464,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten in der Berufsbildung richten sich nach den Bestimmungen dieses Abschnitts.
 
-<sup>2</sup> Ergänzend wird die Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung (Vergütungsverordnung KomEx) vom 12. Mai 2020[^13] angewendet.
+<sup>2</sup> Ergänzend wird die Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung (Vergütungsverordnung KomEx) vom 12. Mai 2020[^14] angewendet.
 
 ###### Art. 55\* Taggeldansätze
 
@@ -470,6 +492,7 @@ nGS 2020-027
 | Erlass | Grunderlass | 2020-027 | 28.04.2020 | 01.06.2020 |
 | Art. 9, Abs. 1 | geändert | 2021-079 | 28.09.2021 | 01.08.2022 |
 | Art. 11, Abs. 2 | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
+| Art. 41a | eingefügt | 2024-011 | 02.04.2024 | 01.05.2024 |
 | Gliederungstitel 6. | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
 | Art. 54 | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
 | Art. 55 | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
@@ -484,6 +507,7 @@ nGS 2020-027
 | 28.09.2021 | 01.11.2021 | Gliederungstitel 6. | eingefügt | 2021-079 |
 | 28.09.2021 | 01.11.2021 | Art. 54 | eingefügt | 2021-079 |
 | 28.09.2021 | 01.11.2021 | Art. 55 | eingefügt | 2021-079 |
+| 02.04.2024 | 01.05.2024 | Art. 41a | eingefügt | 2024-011 |
 
 [^1]: sGS 231.1.
 [^2]: In Vollzug ab 1. Juni 2020, Art. 49 bis 31. Dezember 2022.
@@ -496,5 +520,6 @@ nGS 2020-027
 [^9]: Art. 33 BBG und Art. 31 eidg. BBV.
 [^10]: Art. 20 ff. BBG.
 [^11]: sGS 142.1.
-[^12]: SR 412.101.61.
-[^13]: sGS 145.1.
+[^12]: sGS 142.1.
+[^13]: SR 412.101.61.
+[^14]: sGS 145.1.
