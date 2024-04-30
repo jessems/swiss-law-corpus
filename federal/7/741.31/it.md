@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordinanza del 20 novembre 1959 sull'assicurazione dei veicoli (OAV)"
 short: "OAV"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20240401/it/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20240401-it-xml-2.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20240501/it/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20240501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione dei veicoli
 
 (OAV)[^1]
 
-del 20 novembre 1959 (Stato 1° aprile 2024)
+del 20 novembre 1959 (Stato 1° maggio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -197,7 +197,7 @@ Il permesso è rilasciato se:
 Il detentore può utilizzare nella circolazione in Svizzera, prima del rilascio della licenza di circolazione, un veicolo controllato ufficialmente, munito delle targhe di controllo del veicolo che deve essere ritirato dalla circolazione, se:
 
 - a. vi è un attestato di assicurazione valido; ne sono eccettuati i rimorchi non adibiti al trasporto di persone o di merci pericolose;
-- b. i documenti di cui all’articolo 74 capoverso 1 lettera a e b numero 1 dell’ordinanza del 27 ottobre 1976[^42] sull’ammissione alla circolazione (OAC) e la licenza di circolazione del veicolo che deve essere ritirato dalla circolazione sono stati consegnati all’autorità di ammissione o le sono stati inviati per posta e, se del caso, vi sono inoltre stati allegati i documenti di cui all’articolo 81 capoverso 3 OAC e agli articoli 16 capoverso 2 o 15 capoverso 5 dell’ordinanza del 6 marzo 2000[^43] concernente una tassa sul traffico pesante commisurata alle prestazioni (OTTP);
+- b.[^42] i documenti di cui all’articolo 74 capoverso 1 lettere a e b numero 1 dell’ordinanza del 27 ottobre 1976[^43] sull’ammissione alla circolazione (OAC) e la licenza di circolazione del veicolo che deve essere ritirato dalla circolazione sono stati consegnati all’autorità di ammissione o le sono stati inviati per posta e, se del caso, vi sono inoltre stati allegati i documenti di cui all’articolo 81 capoverso 3 OAC; e
 - c. la dichiarazione di cui all’allegato 5 è stata compilata dal detentore ed è conservata nel veicolo.
 
 <sup>2</sup> L’autorizzazione è valida per 30 giorni al massimo dall’entrata in vigore dell’attestato di assicurazione.
@@ -399,36 +399,36 @@ Le targhe professionali possono essere adoperate per:
 
 <sup>4</sup>
 
-I veicoli a motore pesanti provvisti di targhe professionali possono essere utilizzati soltanto per i seguenti trasporti di cose:
+I veicoli a motore pesanti e i rimorchi pesanti provvisti di targhe professionali possono essere utilizzati soltanto per i seguenti trasporti di cose:[^83]
 
 - a. trasporti di parti di veicoli in connessione con riparazioni o trasformazioni del veicolo nella propria azienda;
 - b. trasporti di zavorre nei casi di cui nel capoverso 3 lettere b–e;
 - c. rimorchiare a traino, soccorrere e trasferire veicoli in panna o danneggiati in seguito a incidente dal luogo della panna o dell’incidente fino alla più vicina officina di riparazione oppure fino all’azienda del titolare della licenza di circolazione collettiva.
 
-<sup>5</sup> Nei casi di cui al capoverso 3 lettere a e f, nonché al capoverso 4 lettere a e c, le targhe professionali possono essere applicate soltanto a veicoli sdoganati e assoggettati all’imposta secondo la legge del 21 giugno 1996[^83] sull’imposizione degli autoveicoli. Nel caso di cui al capoverso 4 lettera a le targhe professionali possono essere applicate anche a veicoli non sdoganati o non assoggettati all’imposta, nella misura in cui i pezzi trasportati siano destinati a lavori sul veicolo.[^84]
+<sup>5</sup> Nei casi di cui al capoverso 3 lettere a e f, nonché al capoverso 4 lettere a e c, le targhe professionali possono essere applicate soltanto a veicoli sdoganati e assoggettati all’imposta secondo la legge del 21 giugno 1996[^84] sull’imposizione degli autoveicoli. Nel caso di cui al capoverso 4 lettera a le targhe professionali possono essere applicate anche a veicoli non sdoganati o non assoggettati all’imposta, nella misura in cui i pezzi trasportati siano destinati a lavori sul veicolo.[^85]
 
-<sup>6</sup> Se sono applicate targhe professionali a veicoli a motore o a rimorchi adibiti al trasporto di carichi, il conducente deve prendere seco, oltre alla licenza di circolazione collettiva, un documento indicante il peso totale autorizzato (ad es. il certificato di tipo, la garanzia di fabbrica o la licenza di circolazione rilasciata in occasione di una precedente immatricolazione) e inoltre, se sono applicate targhe professionali ad autotreni, un certificato relativo al carico rimorchiato autorizzato.[^85] Per il trasporto di merci pericolose sono necessari un permesso rilasciato dall’autorità e l’assicurazione complementare di cui all’articolo 12.
+<sup>6</sup> Se sono applicate targhe professionali a veicoli a motore o a rimorchi adibiti al trasporto di carichi, il conducente deve prendere seco, oltre alla licenza di circolazione collettiva, un documento indicante il peso totale autorizzato (ad es. il certificato di tipo, la garanzia di fabbrica o la licenza di circolazione rilasciata in occasione di una precedente immatricolazione) e inoltre, se sono applicate targhe professionali ad autotreni, un certificato relativo al carico rimorchiato autorizzato.[^86] Per il trasporto di merci pericolose sono necessari un permesso rilasciato dall’autorità e l’assicurazione complementare di cui all’articolo 12.
 
-###### Art. 25[^86] Persone autorizzate
+###### Art. 25[^87] Persone autorizzate
 
 <sup>1</sup>
 
-Un veicolo a motore munito di targhe professionali o trainante un rimorchio con una tale targa può circolare, fatti salvi i capoversi 2 e 3, soltanto se una delle persone seguenti guida il veicolo o accompagna il conducente:[^87]
+Un veicolo a motore munito di targhe professionali o trainante un rimorchio con una tale targa può circolare, fatti salvi i capoversi 2 e 3, soltanto se una delle persone seguenti guida il veicolo o accompagna il conducente:[^88]
 
 - a. titolare o impiegato dell’azienda;
-- b. congiunti dei titolari o dirigenti dell’azienda (direttori, gerenti, capi dell’esercizio o delle vendite), se vivono in comunione domestica con essi.[^88]
+- b. congiunti dei titolari o dirigenti dell’azienda (direttori, gerenti, capi dell’esercizio o delle vendite), se vivono in comunione domestica con essi.[^89]
 
-<sup>2</sup> Se il trasferimento di un veicolo è effettuato nell’interesse dell’azienda, altre persone incaricate dal titolare o dal dirigente dell’azienda possono far uso delle targhe professionali, ma devono guidare esse stesse il veicolo.[^89]
+<sup>2</sup> Se il trasferimento di un veicolo è effettuato nell’interesse dell’azienda, altre persone incaricate dal titolare o dal dirigente dell’azienda possono far uso delle targhe professionali, ma devono guidare esse stesse il veicolo.[^90]
 
-<sup>3</sup> Eventuali acquirenti possono provare per una corsa non accompagnata i veicoli muniti di targhe professionali se questi ultimi sono in grado di funzionare con sicurezza e soddisfano le prescrizioni. Il titolare della licenza di circolazione collettiva tiene un registro su queste corse e lo conserva per un biennio. A richiesta degli organi di controllo deve consentire loro di consultare detto registro.[^90]
+<sup>3</sup> Eventuali acquirenti possono provare per una corsa non accompagnata i veicoli muniti di targhe professionali se questi ultimi sono in grado di funzionare con sicurezza e soddisfano le prescrizioni. Il titolare della licenza di circolazione collettiva tiene un registro su queste corse e lo conserva per un biennio. A richiesta degli organi di controllo deve consentire loro di consultare detto registro.[^91]
 
-<sup>4</sup> …[^91]
+<sup>4</sup> …[^92]
 
 ###### Art. 26 Assicurazione
 
-<sup>1</sup> Chi chiede una licenza di circolazione collettiva per veicoli a motore deve trasmettere all’autorità un attestato d’assicurazione contras-segnato in modo speciale.[^92]
+<sup>1</sup> Chi chiede una licenza di circolazione collettiva per veicoli a motore deve trasmettere all’autorità un attestato d’assicurazione contras-segnato in modo speciale.[^93]
 
-<sup>2</sup> L’assicurazione deve coprire, conformemente alla legge, i danni cagionati dal veicolo munito della targa professionale rilasciata in base all’attestato d’assicurazione.[^93]
+<sup>2</sup> L’assicurazione deve coprire, conformemente alla legge, i danni cagionati dal veicolo munito della targa professionale rilasciata in base all’attestato d’assicurazione.[^94]
 
 <sup>3</sup> L’uso illecito delle targhe, in particolare da parte di chi non è autorizzato, non può essere opposto al danneggiato. Sono riservate le disposizioni relative al risarcimento dei danni nei casi d’uso di veicoli sottratti (art. 75 LCStr).
 
@@ -440,7 +440,7 @@ Un veicolo a motore munito di targhe professionali o trainante un rimorchio con 
 
 <sup>1</sup>
 
-L’assicurazione prevista dall’articolo 71 capoverso 2 della legge copre la responsabilità civile dei capi d’azienda dell’industria dei veicoli a motore per i loro veicoli a motore sprovvisti di assicurazione del detentore e per i veicoli loro consegnati. Sono tenuti a stipulare una tale assicurazione:[^94]
+L’assicurazione prevista dall’articolo 71 capoverso 2 della legge copre la responsabilità civile dei capi d’azienda dell’industria dei veicoli a motore per i loro veicoli a motore sprovvisti di assicurazione del detentore e per i veicoli loro consegnati. Sono tenuti a stipulare una tale assicurazione:[^95]
 
 - a. i capi delle aziende che fabbricano, montano, carrozzano, trasformano o riparano veicoli a motore o rimorchi per tali veicoli;
 - b. gli importatori, i commercianti e i sensali dei veicoli a motore e di rimorchi di veicoli a motore;
@@ -449,7 +449,7 @@ L’assicurazione prevista dall’articolo 71 capoverso 2 della legge copre la r
 
 <sup>2</sup> Con decisione dell’autorità cantonale competente sono assoggettate all’obbligo dell’assicurazione altre aziende dell’industria dei veicoli a motore in cui si trovano regolarmente veicoli a motore atti a circolare, ma non muniti della licenza di circolazione.
 
-<sup>3</sup> A domanda e con decisione dell’autorità cantonale competente, sono esonerati dall’obbligo dell’assicurazione i capi d’azienda in grado di provare che nella loro impresa si trovano soltanto veicoli a motore propri, immatricolati separatamente, o veicoli a motore completamente inutilizzabili.[^95]
+<sup>3</sup> A domanda e con decisione dell’autorità cantonale competente, sono esonerati dall’obbligo dell’assicurazione i capi d’azienda in grado di provare che nella loro impresa si trovano soltanto veicoli a motore propri, immatricolati separatamente, o veicoli a motore completamente inutilizzabili.[^96]
 
 ###### Art. 28 Procedura
 
@@ -465,13 +465,13 @@ L’autorità cantonale competente deve prendere una decisione quando un capo d�
 
 <sup>3</sup> Prima che la decisione sia presa, al capo d’azienda deve esser data la possibilità di far conoscere il suo parere. La decisione deve essergli comunicata per iscritto, con indicazione dei motivi e della possibilità di ricorso prevista dall’articolo 89 capoverso 3 della legge.
 
-###### Art. 29[^96] Attestato d’assicurazione
+###### Art. 29[^97] Attestato d’assicurazione
 
 <sup>1</sup> Il capo di un’impresa assoggettata all’obbligo dell’assicurazione deve consegnare all’autorità competente un attestato d’assicurazione speciale. Ciò non lo dispensa dall’obbligo di consegnare gli attestati d’assicurazione prescritti giusta gli articoli 3, 11, 15, 19 e 26 della presente ordinanza.
 
 <sup>2</sup> La sospensione o la cessazione dell’assicurazione secondo l’articolo 71 capoverso 2 della legge devono essere annunciate dall’assicurazione all’autorità cantonale e hanno effetto nei riguardi delle parti lese soltanto alla scadenza di sessanta giorni dopo che l’autorità avrà ricevuto questo avviso.
 
-<sup>3</sup> Quando l’obbligo dell’assicurazione è stato stabilito con decisione dell’autorità non impugnata mediante ricorso, al capo d’azienda che non presenta l’attestato d’assicurazione richiesto secondo l’articolo 71 capoverso 2 della legge, l’autorità fissa un termine di trenta giorni, comminandogli la pena prevista nell’articolo 292 del Codice penale svizzero[^97]. Lo stesso principio si applica quando l’assicuratore annuncia la sospensione o la cessazione dell’assicurazione secondo il capoverso 2.
+<sup>3</sup> Quando l’obbligo dell’assicurazione è stato stabilito con decisione dell’autorità non impugnata mediante ricorso, al capo d’azienda che non presenta l’attestato d’assicurazione richiesto secondo l’articolo 71 capoverso 2 della legge, l’autorità fissa un termine di trenta giorni, comminandogli la pena prevista nell’articolo 292 del Codice penale svizzero[^98]. Lo stesso principio si applica quando l’assicuratore annuncia la sospensione o la cessazione dell’assicurazione secondo il capoverso 2.
 
 ### II. Gare di velocità
 
@@ -495,18 +495,18 @@ In casi particolari, i Cantoni possono proporre al Consiglio federale:
 
 <sup>1</sup> Chi organizza una manifestazione assoggettata all’obbligo dell’assicurazione deve consegnare all’autorità di ogni Cantone interessato un attestato d’assicurazione che può essere di durata limitata; in quest’ultimo caso l’assicuratore non può revocarlo.
 
-<sup>2</sup> Chi organizza regolarmente manifestazioni su terreni appositamente attrezzati deve consegnare un attestato d’assicurazione di durata illimitata all’autorità cantonale competente. L’assicuratore deve notificare all’autorità la sospensione o la cessazione dell’assicurazione. L’articolo 29 capoverso 3 è applicabile per analogia.[^98]
+<sup>2</sup> Chi organizza regolarmente manifestazioni su terreni appositamente attrezzati deve consegnare un attestato d’assicurazione di durata illimitata all’autorità cantonale competente. L’assicuratore deve notificare all’autorità la sospensione o la cessazione dell’assicurazione. L’articolo 29 capoverso 3 è applicabile per analogia.[^99]
 
 ### III. Casi speciali
 
-###### Art. 32 Macchine per la costruzione di strade e carri di lavoro con velocità massima per costruzione non superiore a 10 km/h[^99]
+###### Art. 32 Macchine per la costruzione di strade e carri di lavoro con velocità massima per costruzione non superiore a 10 km/h[^100]
 
 <sup>1</sup>
 
 I seguenti veicoli possono essere utilizzati senza licenza di circolazione e targhe di controllo soltanto se l’imprenditore prova che, in qualità di loro detentore, è assicurato per la responsabilità civile conformemente alla LCStr:
 
 - a. autoveicoli di lavoro per effettuare lavori su strade non completamente chiuse al traffico;
-- b. carri di lavoro con velocità massima per costruzione non superiore a 10 km/h.[^100]
+- b. carri di lavoro con velocità massima per costruzione non superiore a 10 km/h.[^101]
 
 <sup>2</sup> L’articolo 29 è applicabile per analogia.
 
@@ -516,13 +516,13 @@ I seguenti veicoli possono essere utilizzati senza licenza di circolazione e tar
 
 <sup>2</sup> L’articolo 29 è applicabile per analogia.
 
-# Parte terza:[^101] Assicurazione di responsabilità civile dei veicoli a motore con potenza o velocità minime
+# Parte terza:[^102] Assicurazione di responsabilità civile dei veicoli a motore con potenza o velocità minime
 
 ## I. Ciclomotori
 
 ###### Art. 34 Responsabilità civile
 
-La responsabilità civile dei conducenti di ciclomotori è disciplinata dal Codice delle obbligazioni[^102].
+La responsabilità civile dei conducenti di ciclomotori è disciplinata dal Codice delle obbligazioni[^103].
 
 ###### Art. 35 Assicurazione
 
@@ -555,7 +555,7 @@ Ogni servizio di rilascio deve trasmettere all’autorità cantonale la carta d�
 
 <sup>4</sup> L’autorità cantonale deve conservare per cinque anni dalla fine della validità del contrassegno le informazioni che i servizi di rilascio devono fornire secondo il capoverso 3.
 
-## II. Carri a mano provvisti di motore, monoassi e ciclomotori leggeri, sedie a rotelle[^103]
+## II. Carri a mano provvisti di motore, monoassi e ciclomotori leggeri, sedie a rotelle[^104]
 
 ###### Art. 38 Assicurazione e responsabilità civile
 
@@ -568,21 +568,21 @@ Sono esonerati dall’obbligo dell’assicurazione secondo l’articolo 63 della
 - c. ciclomotori leggeri;
 - d. sedie a rotelle con un dispositivo di propulsione elettrica e una velocità massima di 10 km/h.
 
-<sup>2</sup> La loro responsabilità civile è disciplinata dal Codice delle obbligazioni[^104].
+<sup>2</sup> La loro responsabilità civile è disciplinata dal Codice delle obbligazioni[^105].
 
-# Parte quarta:[^105] Ufficio nazionale di assicurazione e Fondo nazionale di garanzia[^106]
+# Parte quarta:[^106] Ufficio nazionale di assicurazione e Fondo nazionale di garanzia[^107]
 
-## Capo primo: Ufficio nazionale di assicurazione[^107]
+## Capo primo: Ufficio nazionale di assicurazione[^108]
 
-### I. Veicoli a motore stranieri e rimorchi[^108]
+### I. Veicoli a motore stranieri e rimorchi[^109]
 
-###### Art. 39 Campo d’applicazione<sup>[^109]</sup>
+###### Art. 39 Campo d’applicazione<sup>[^110]</sup>
 
-<sup>1</sup> Gli articoli 39–49 si applicano ai danni cagionati sul territorio svizzero da veicoli a motore esteri. Per i veicoli a motore esteri secondo l’articolo 38 si applica l’articolo 53*a* lettera b.[^110]
+<sup>1</sup> Gli articoli 39–49 si applicano ai danni cagionati sul territorio svizzero da veicoli a motore esteri. Per i veicoli a motore esteri secondo l’articolo 38 si applica l’articolo 53*a* lettera b.[^111]
 
 <sup>2</sup> Esse si applicano per analogia se il detentore di un veicolo a motore estero o del rimorchio di tale veicolo deve rispondere, giusta l’articolo 69 della legge e l’articolo 2 della presente ordinanza, dei danni cagionati sul territorio svizzero da un rimorchio o da un veicolo rimorchiato.
 
-<sup>3</sup> Sono considerati esteri i veicoli che sono ammessi alla circolazione in base a una licenza di circolazione straniera e a targhe straniere.[^111]
+<sup>3</sup> Sono considerati esteri i veicoli che sono ammessi alla circolazione in base a una licenza di circolazione straniera e a targhe straniere.[^112]
 
 ###### Art. 40 Pretese di risarcimento
 
@@ -595,11 +595,11 @@ Sono esonerati dall’obbligo dell’assicurazione secondo l’articolo 63 della
 Un credito che superi la garanzia minima svizzera è soddisfatto se:
 
 - a. il veicolo che ha causato il danno proviene da uno Stato che prescrive una garanzia minima legale più elevata; oppure
-- b. per il veicolo che ha causato il danno esiste, in base alla polizza d’assicurazione, una garanzia più elevata e nel Paese estero è garantita una garanzia equivalente.[^112]
+- b. per il veicolo che ha causato il danno esiste, in base alla polizza d’assicurazione, una garanzia più elevata e nel Paese estero è garantita una garanzia equivalente.[^113]
 
 <sup>4</sup> Per il resto, le pretese della parte lesa sono soggette alle medesime regole dell’azione diretta contro l’assicuratore ai sensi dell’articolo 65 capoverso 1 della legge.
 
-###### Art. 41[^113] Obbligo di risarcimento
+###### Art. 41[^114] Obbligo di risarcimento
 
 <sup>1</sup> Per il risarcimento dei danni giusta l’articolo 39 è competente l’Ufficio nazionale di assicurazione. Quest’ultimo è rappresentato da una società membro, da un assicuratore gerente o da un’impresa competente per la liquidazione del danno (rappresentante).
 
@@ -620,7 +620,7 @@ L’Ufficio nazionale di assicurazione designa, entro 30 giorni, un altro rappre
 
 <sup>1</sup>
 
-Se la parte lesa intende chiedere il risarcimento del danno giusta l’articolo 74 capoverso 2 lettera a della legge, deve annunciare il sinistro immediatamente all’Ufficio nazionale di assicurazione con le seguenti indicazioni:[^114]
+Se la parte lesa intende chiedere il risarcimento del danno giusta l’articolo 74 capoverso 2 lettera a della legge, deve annunciare il sinistro immediatamente all’Ufficio nazionale di assicurazione con le seguenti indicazioni:[^115]
 
 - a. incidente (luogo, data, ora, svolgimento dei fatti, persone coinvolte, testimoni e verbale dell’incidente);
 - b. danni (tipo e gravità);
@@ -629,7 +629,7 @@ Se la parte lesa intende chiedere il risarcimento del danno giusta l’articolo 
 
 <sup>2</sup> Se la parte lesa viola in modo colpevole l’obbligo di dichiarazione, il risarcimento può essere ridotto nella misura equivalente agli esborsi supplementari a carico dell’Ufficio nazionale di assicurazione.
 
-###### Art. 43[^115] Obblighi del rappresentante
+###### Art. 43[^116] Obblighi del rappresentante
 
 <sup>1</sup>
 
@@ -663,7 +663,7 @@ Il rappresentante deve restituire la pratica all’Ufficio nazionale di assicura
 
 <sup>1</sup>
 
-I conducenti di veicoli a motore esteri non necessitano di un’assicurazione di confine se il risarcimento dei danni in Svizzera è garantito in base a un accordo dell’Ufficio nazionale svizzero di assicurazione con l’Ufficio nazionale estero di assicurazione per tutti i veicoli a motore:[^116]
+I conducenti di veicoli a motore esteri non necessitano di un’assicurazione di confine se il risarcimento dei danni in Svizzera è garantito in base a un accordo dell’Ufficio nazionale svizzero di assicurazione con l’Ufficio nazionale estero di assicurazione per tutti i veicoli a motore:[^117]
 
 - a. che hanno le targhe ordinarie dello Stato interessato; o
 - b. per i quali al momento dell’entrata nel territorio svizzero è esibita una carta d’assicurazione internazionale (carta verde) valida per la Svizzera o un altro attestato estero d’assicurazione di confine sufficiente per la Svizzera.
@@ -676,7 +676,7 @@ I conducenti di veicoli a motore esteri non necessitano di un’assicurazione di
 
 <sup>2</sup> Il conducente di un veicolo a motore estero deve portare con sé nel veicolo la carta internazionale di assicurazione (carta verde) o l’attestato d’assicurazione di confine e presentarla su richiesta agli organi di controllo, nella misura in cui la targa non valga quale attestato di assicurazione.
 
-###### Art. 47[^117] Manifestazioni sportive con veicoli a motore
+###### Art. 47[^118] Manifestazioni sportive con veicoli a motore
 
 Se una manifestazione sportiva estera con veicoli a motore attraversa il territorio svizzero, il Cantone interessato può rilasciare la necessaria autorizzazione soltanto a condizione che un assicuratore autorizzato ad esercitare in Svizzera l’assicurazione di responsabilità civile per i veicoli a motore garantisca un risarcimento sufficiente dei danni eventuali.
 
@@ -684,7 +684,7 @@ Se una manifestazione sportiva estera con veicoli a motore attraversa il territo
 
 <sup>1</sup> Nei rapporti relativi agli incidenti cagionati da veicoli a motore esteri la polizia stabilisce i dati necessari alla ricerca della persona responsabile e del suo assicuratore.
 
-<sup>2</sup> I rapporti devono essere stilati senza indugio e una copia deve essere spedita all’Ufficio nazionale di assicurazione o al rappresentante con un duplicato o una copia della carta verde o dell’assicurazione di confine. Se non è possibile fotocopiare questi due ultimi documenti, il contenuto è annotato nel rapporto di polizia.[^118]
+<sup>2</sup> I rapporti devono essere stilati senza indugio e una copia deve essere spedita all’Ufficio nazionale di assicurazione o al rappresentante con un duplicato o una copia della carta verde o dell’assicurazione di confine. Se non è possibile fotocopiare questi due ultimi documenti, il contenuto è annotato nel rapporto di polizia.[^119]
 
 <sup>3</sup> Se il conducente del veicolo a motore estero non può presentare il documento richiesto (art. 44 e 45), nel rapporto deve essere menzionato questo fatto, con l’indicazione dei motivi addotti dal conducente, e stabilito se e presso quale impresa è stata stipulata un’assicurazione di responsabilità civile per il veicolo.
 
@@ -692,11 +692,11 @@ Se una manifestazione sportiva estera con veicoli a motore attraversa il territo
 
 Il sequestro e la confisca da parte della polizia o del giudice penale d’un veicolo a motore estero che abbia cagionato un danno oppure di altri oggetti trasportati dalla persona estera civilmente responsabile è possibile, a titolo di garanzia per le pretese di risarcimento legali dei danni cagionati da tale veicolo, soltanto su proposta dell’Ufficio nazionale di assicurazione.
 
-### II.[^119] Centro d’informazione
+### II.[^120] Centro d’informazione
 
-###### Art. 49a Sistema d’informazione sull’ammissione alla circolazione e registro separato[^120]
+###### Art. 49a Sistema d’informazione sull’ammissione alla circolazione e registro separato[^121]
 
-<sup>1</sup> Per adempiere i propri compiti, il centro d’informazione (art. 79*a* LCStr) utilizza il sistema d’informazione sull’ammissione alla circolazione.[^121]
+<sup>1</sup> Per adempiere i propri compiti, il centro d’informazione (art. 79*a* LCStr) utilizza il sistema d’informazione sull’ammissione alla circolazione.[^122]
 
 <sup>2</sup>
 
@@ -726,36 +726,36 @@ Il centro d’informazione fornisce alle parti lese e alle assicurazioni sociali
 
 <sup>2</sup> Le informazioni concernenti i veicoli a motore immatricolati in Svizzera sono rilasciate a condizione che l’incidente non sia avvenuto più di sette anni prima. Se un veicolo a motore è immatricolato all’estero, le informazioni che lo concernono sono rilasciate se accessibili presso il centro d’informazione del Paese in questione.
 
-<sup>3</sup> Le informazioni sono rilasciate secondo l’articolo 126 OAC[^122].
+<sup>3</sup> Le informazioni sono rilasciate secondo l’articolo 126 OAC[^123].
 
-## Capo secondo: Fondo nazionale di garanzia[^123]
+## Capo secondo: Fondo nazionale di garanzia[^124]
 
-### I. …[^124]
+### I. …[^125]
 
-###### Art. 50[^125]
+###### Art. 50[^126]
 
-###### Art. 51[^126]
+###### Art. 51[^127]
 
-### II. Veicoli o mezzi simili a veicoli non identificati o non assicurati [^127]
+### II. Veicoli o mezzi simili a veicoli non identificati o non assicurati [^128]
 
 ###### Art. 52 Incombenze della parte lesa; franchigia
 
 <sup>1</sup>
 
-Se la parte lesa intende chiedere il risarcimento del danno giusta l’articolo 76 capoverso 3 lettera a della legge, deve:[^128]
+Se la parte lesa intende chiedere il risarcimento del danno giusta l’articolo 76 capoverso 3 lettera a della legge, deve:[^129]
 
-- a. annunciare immediatamente il sinistro al Fondo nazionale di garanzia e fornire tutte le indicazioni necessarie per la ricerca delle persone che hanno causato il danno e sono civilmente responsabili;[^129]
+- a. annunciare immediatamente il sinistro al Fondo nazionale di garanzia e fornire tutte le indicazioni necessarie per la ricerca delle persone che hanno causato il danno e sono civilmente responsabili;[^130]
 - b. presentare la conferma che è stato allestito un rapporto di polizia.
 
 <sup>2</sup> Se viola in modo colpevole tale obbligo di dichiarazione, il risarcimento può essere ridotto in misura adeguata.
 
-<sup>3</sup> In caso di danni materiali causati da veicoli a motore o rimorchi non identificati oppure da ciclisti o utenti di mezzi simili a veicoli non identificati, la franchigia per ogni persona lesa ammonta a 1000 franchi.[^130] La franchigia decade se nel medesimo evento sono stati cagionati anche considerevoli danni alle persone.[^131]
+<sup>3</sup> In caso di danni materiali causati da veicoli a motore o rimorchi non identificati oppure da ciclisti o utenti di mezzi simili a veicoli non identificati, la franchigia per ogni persona lesa ammonta a 1000 franchi.[^131] La franchigia decade se nel medesimo evento sono stati cagionati anche considerevoli danni alle persone.[^132]
 
-<sup>4</sup> Se colui che cagiona il danno non ha un’assicurazione di responsabilità civile tenuta a versare le prestazioni o se è contestata l’assenza di una tale assicurazione, il Fondo nazionale di garanzia deve indennizzare anticipatamente la parte lesa.[^132]
+<sup>4</sup> Se colui che cagiona il danno non ha un’assicurazione di responsabilità civile tenuta a versare le prestazioni o se è contestata l’assenza di una tale assicurazione, il Fondo nazionale di garanzia deve indennizzare anticipatamente la parte lesa.[^133]
 
-###### Art. 53[^133] Obbligo di risarcimento
+###### Art. 53[^134] Obbligo di risarcimento
 
-<sup>1</sup> Il risarcimento dei danni secondo l’articolo 76 capoverso 3 lettera a della legge spetta al Fondo nazionale di garanzia. Quest’ultimo è rappresentato da una società membro, da un assicuratore gerente o da un’impresa competente per la liquidazione del danno (rappresentante).[^134]
+<sup>1</sup> Il risarcimento dei danni secondo l’articolo 76 capoverso 3 lettera a della legge spetta al Fondo nazionale di garanzia. Quest’ultimo è rappresentato da una società membro, da un assicuratore gerente o da un’impresa competente per la liquidazione del danno (rappresentante).[^135]
 
 <sup>2</sup> Il Fondo nazionale di garanzia designa il suo rappresentante sulla base degli accordi di cooperazione internazionali.
 
@@ -777,7 +777,7 @@ Il rappresentante deve fornire al Fondo nazionale di garanzia le indicazioni nec
 
 <sup>6</sup> Il Fondo nazionale di garanzia revoca al rappresentante la liquidazione del danno nei casi di cui all’articolo 4, se quest’ultimo non restituisce la pratica di sua iniziativa.
 
-###### Art. 53a[^135] Ammontare delle prestazioni
+###### Art. 53a[^136] Ammontare delle prestazioni
 
 Il Fondo nazionale di garanzia copre la responsabilità per i danni causati da:
 
@@ -785,9 +785,9 @@ Il Fondo nazionale di garanzia copre la responsabilità per i danni causati da:
 - b. veicoli a motore non identificati o non assicurati secondo l’articolo 38, per un ammontare di due milioni di franchi per sinistro, complessivamente per i danni materiali e alle persone;
 - c. ciclisti o utenti di mezzi simili a veicoli non identificati, senza copertura assicurativa o con una copertura insufficiente, per un ammontare di due milioni di franchi per sinistro, complessivamente per i danni materiali e alle persone.
 
-###### Art. 54[^136] Parti lese estere
+###### Art. 54[^137] Parti lese estere
 
-<sup>1</sup> Sono escluse dal risarcimento previsto dall’articolo 76 capoverso 3 lettera a della legge e dagli articoli 52 e 53 della presente ordinanza le pretese delle persone lese che non hanno la cittadinanza svizzera né erano domiciliate in Svizzera al momento dell’incidente.[^137]
+<sup>1</sup> Sono escluse dal risarcimento previsto dall’articolo 76 capoverso 3 lettera a della legge e dagli articoli 52 e 53 della presente ordinanza le pretese delle persone lese che non hanno la cittadinanza svizzera né erano domiciliate in Svizzera al momento dell’incidente.[^138]
 
 <sup>2</sup>
 
@@ -797,7 +797,7 @@ Sono fatti salvi:
 - b. gli accordi riconosciuti dall’USTRA tra il Fondo nazionale di garanzia e fondi nazionali esteri di garanzia;
 - c. altri casi in cui è accordata la reciprocità.
 
-### III.[^138] Organismo d’indennizzo
+### III.[^139] Organismo d’indennizzo
 
 ###### Art. 54a
 
@@ -810,18 +810,18 @@ Se sono fatte valere pretese di responsabilità civile presso l’organismo d’
 - c. l’organismo d’indennizzo dello Stato in cui è stata emessa la polizza assicurativa;
 - d. la persona che ha causato l’incidente se è nota;
 - e. l’Ufficio nazionale di assicurazione dello Stato nel quale si è verificato l’incidente, se il veicolo che ha causato l’incidente normalmente non è stazionato nello Stato in questione;
-- f.[^139] il servizio competente per la liquidazione della Confederazione o del Cantone responsabile, se il veicolo che ha causato l’incidente rientra nella loro responsabilità civile;
+- f.[^140] il servizio competente per la liquidazione della Confederazione o del Cantone responsabile, se il veicolo che ha causato l’incidente rientra nella loro responsabilità civile;
 - g. l’Autorità federale di vigilanza sui mercati finanziari.
 
 <sup>2</sup> L’organismo d’indennizzo regola le pretese d’indennizzo secondo il diritto applicabile, se l’istituto d’assicurazione o il mandatario per la liquidazione dei sinistri non forniscono, entro due mesi dal giorno in cui riceve la domanda d’indennizzo, una risposta motivata a questa domanda o una proposta motivata d’indennizzo. Tiene conto al riguardo delle prestazioni delle assicurazioni sociali.
 
 <sup>3</sup> Se l’organismo d’indennizzo di un altro Stato informa l’organismo d’indennizzo svizzero che gli è pervenuta una domanda d’indennizzo concernente una polizza emessa in Svizzera, quest’ultimo informa l’Autorità federale di vigilanza sui mercati finanziari.
 
-### IV.[^140] Risanamento e fallimento dell’assicuratore
+### IV.[^141] Risanamento e fallimento dell’assicuratore
 
 ###### Art. 54a<sup>bis</sup> Risanamento
 
-<sup>1</sup> Se omologa un piano di risanamento conformemente all’articolo 52*j* della legge del 17 dicembre 2004[^141] sulla sorveglianza degli assicuratori (LSA) che prevede una riduzione dei versamenti per sinistri da parte delle assicurazioni di responsabilità civile per i veicoli a motore, la FINMA deve comunicare l’omologazione mediante pubblico avviso del piano di risanamento al Fondo nazionale di garanzia.
+<sup>1</sup> Se omologa un piano di risanamento conformemente all’articolo 52*j* della legge del 17 dicembre 2004[^142] sulla sorveglianza degli assicuratori (LSA) che prevede una riduzione dei versamenti per sinistri da parte delle assicurazioni di responsabilità civile per i veicoli a motore, la FINMA deve comunicare l’omologazione mediante pubblico avviso del piano di risanamento al Fondo nazionale di garanzia.
 
 <sup>2</sup> Il Fondo nazionale di garanzia ha diritto alla consultazione degli atti nella procedura di risanamento, in particolare relativamente al portafoglio dell’assicurazione di responsabilità civile per i veicoli a motore.
 
@@ -839,7 +839,7 @@ Se sono fatte valere pretese di responsabilità civile presso l’organismo d’
 
 Su richiesta di una parte lesa procede alla liquidazione privilegiata delle sue pretese secondo l’articolo 76 capoverso 4 lettera a della legge e le versa l’importo ancora aperto se la parte lesa:
 
-- a. prima del passaggio in giudicato della graduatoria ottiene prestazioni dalla massa fallimentare in virtù dell’articolo 54*a*<sup>bis</sup> capoverso 2 LSA[^142];
+- a. prima del passaggio in giudicato della graduatoria ottiene prestazioni dalla massa fallimentare in virtù dell’articolo 54*a*<sup>bis</sup> capoverso 2 LSA[^143];
 - b. ha ricevuto dall’amministrazione del fallimento la comunicazione dell’importo con cui la sua pretesa sarà inserita nella graduatoria; e
 - c. fornisce il proprio consenso scritto alla liquidazione del danno sulla base dell’importo comunicato dall’amministrazione del fallimento.
 
@@ -865,15 +865,15 @@ Su richiesta di una parte lesa procede alla liquidazione privilegiata delle sue 
 
 <sup>8</sup> I mezzi del Fondo di garanzia devono essere investiti con prudenza e in modo da preservarne il valore ed essere rapidamente disponibili in caso di evento.
 
-### V.[^143] Manifestazioni sportive estere con velocipedi
+### V.[^144] Manifestazioni sportive estere con velocipedi
 
 ###### Art. 54c
 
 Se una manifestazione sportiva estera con velocipedi attraversa il territorio svizzero, il Cantone interessato può rilasciare la necessaria autorizzazione soltanto a condizione che l’assicurazione di responsabilità civile competente garantisca un risarcimento sufficiente dei danni eventuali.
 
-## Capo terzo: Disposizioni comuni per l’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia[^144]
+## Capo terzo: Disposizioni comuni per l’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia[^145]
 
-###### Art. 55[^145] Statuti, controversie
+###### Art. 55[^146] Statuti, controversie
 
 <sup>1</sup> Gli statuti dell’Ufficio nazionale di assicurazione e del Fondo nazionale di garanzia nonché le relative modifiche devono essere approvate dall’USTRA.
 
@@ -889,13 +889,13 @@ Se una manifestazione sportiva estera con velocipedi attraversa il territorio sv
 
 <sup>4</sup> L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia sono obbligati a comunicarsi a vicenda tutti i fatti che motivano un diritto di regresso giusta i capoversi 2 e 3.
 
-###### Art. 57[^146]
+###### Art. 57[^147]
 
-###### Art. 58[^147] Contributi dei detentori di veicoli a motore
+###### Art. 58[^148] Contributi dei detentori di veicoli a motore
 
 L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia calcolano i contributi secondo le regole riconosciute di tecnica attuariale delle assicurazioni. Essi sottopongono i contributi e lo schema di calcolo all’Autorità federale di vigilanza sui mercati finanziari (FINMA) per approvazione.
 
-###### Art. 59[^148] Obblighi delle imprese d’assicurazione
+###### Art. 59[^149] Obblighi delle imprese d’assicurazione
 
 <sup>1</sup> Le imprese d’assicurazione comunicano agli assicurati l’importo dei contributi.
 
@@ -906,75 +906,75 @@ Devono:
 - a. versare i contributi all’Ufficio nazionale di assicurazione e al Fondo nazionale di garanzia;
 - b. trasmettere loro le informazioni necessarie per verificare il corretto adempimento dell’obbligo di riscossione dei contributi da parte delle imprese d’assicurazione.
 
-###### Art. 59a[^149] Collaborazione delle autorità
+###### Art. 59a[^150] Collaborazione delle autorità
 
 L’USTRA e la FINMA trasmettono all’Ufficio nazionale di assicurazione e al Fondo nazionale di garanzia le informazioni necessarie per verificare il corretto adempimento dell’obbligo di riscossione dei contributi da parte delle imprese d’assicurazione.
 
-###### Art. 59b[^150]
+###### Art. 59b[^151]
 
-###### Art. 59c[^151] Coordinamento delle prestazioni
+###### Art. 59c[^152] Coordinamento delle prestazioni
 
-Le prestazioni delle assicurazioni sociali e le prestazioni d’indennizzo dell’Ufficio nazionale di assicurazione o del Fondo nazionale di garanzia sono coordinate secondo gli articoli 72–75 della legge federale del 6 ottobre 2000[^152] sulla parte generale del diritto delle assicurazioni sociali.
+Le prestazioni delle assicurazioni sociali e le prestazioni d’indennizzo dell’Ufficio nazionale di assicurazione o del Fondo nazionale di garanzia sono coordinate secondo gli articoli 72–75 della legge federale del 6 ottobre 2000[^153] sulla parte generale del diritto delle assicurazioni sociali.
 
-# Parte quinta:[^153] Disposizioni penali
+# Parte quinta:[^154] Disposizioni penali
 
 ###### Art. 60
 
 <sup>1.</sup> Chi non si munisce di un permesso prescritto dalla presente ordinanza, chi non restituisce per tempo all’autorità le targhe relative a una licenza temporanea oppure il permesso per l’uso di un veicolo di riserva,
 
-è punito con la multa[^154].[^155]
+è punito con la multa[^155].[^156]
 
 <sup>2.</sup> Chi non osserva le restrizioni, le condizioni o i termini ai quali sono sottoposti i permessi o le licenze di circolazione speciali ai sensi della presente ordinanza, in particolare
 
 chi non rispetta quanto dispone l’articolo 14 capoverso 1 sull’uso dei veicoli con targhe trasferibili,
 
-chi fa uso di targhe professionali senza esserne autorizzato, non porta seco i documenti richiesti nell’articolo 24 capoverso 6[^156] o fa uso di un veicolo munito di targhe professionali per corse non ammesse dalla presente ordinanza,[^157]
+chi fa uso di targhe professionali senza esserne autorizzato, non porta seco i documenti richiesti nell’articolo 24 capoverso 6[^157] o fa uso di un veicolo munito di targhe professionali per corse non ammesse dalla presente ordinanza,[^158]
 
 è punito con la multa.
 
-<sup>3.</sup> …[^158]
+<sup>3.</sup> …[^159]
 
-<sup>4.</sup> Chi importa in Svizzera targhe estere per veicoli a motore al fine di adoperarle eludendo le prescrizioni in vigore, è punito con la multa. Le autorità doganali possono confiscare le targhe che ritengono destinate ad uso illecito e trasmetterle all’autorità cantonale competente per l’ulteriore chiarimento dei fatti; questa procederà al ritiro definitivo se l’intenzione di usarle in tal modo è accertata.[^159] [^160]
+<sup>4.</sup> Chi importa in Svizzera targhe estere per veicoli a motore al fine di adoperarle eludendo le prescrizioni in vigore, è punito con la multa. Le autorità doganali possono confiscare le targhe che ritengono destinate ad uso illecito e trasmetterle all’autorità cantonale competente per l’ulteriore chiarimento dei fatti; questa procederà al ritiro definitivo se l’intenzione di usarle in tal modo è accertata.[^160] [^161]
 
 <sup>5.</sup> La pena prevista per l’autore dell’infrazione è comminata anche al detentore del veicolo o al titolare d’una licenza di circolazione collettiva o alle persone che dispongono, in loro vece, del veicolo o della licenza se essi conoscono o, prestando tutta l’attenzione richiesta dalle circostanze, avrebbero dovuto conoscere l’infrazione.
 
 <sup>6.</sup> Le disposizioni penali che precedono non si applicano se la infrazione è punibile in conformità alla legge.
 
-# Parte sesta:[^161] Disposizioni finali[^162]
+# Parte sesta:[^162] Disposizioni finali[^163]
 
-## Capo primo: Entrata in vigore[^163]
+## Capo primo: Entrata in vigore[^164]
 
-###### Art. 61[^164]
+###### Art. 61[^165]
 
 <sup>1</sup> Gli articoli 58–89 della legge (responsabilità civile e assicurazione) e la presente ordinanza entrano in vigore il 1° gennaio 1960; così pure gli articoli 96, 97 e 99 numero 4 della legge (disposizioni penali).
 
 <sup>2</sup> Le disposizioni relative alla responsabilità civile e all’assicurazione, contenute nella legge e nella presente ordinanza, non si applicano ai danni cagionati prima che esse entrassero in vigore.
 
-###### Art. 62 a 71[^165]
+###### Art. 62 a 71[^166]
 
-###### Art. 72[^166]
+###### Art. 72[^167]
 
-###### Art. 73 a 76[^167]
+###### Art. 73 a 76[^168]
 
-## Capo secondo: Disposizioni finali[^168]
+## Capo secondo: Disposizioni finali[^169]
 
-###### Art. 76a[^169] …[^170]
+###### Art. 76a[^170] …[^171]
 
 <sup>1</sup> L’USTRA può emanare istruzioni per l’esecuzione della presente ordinanza. In casi speciali può ammettere eccezioni a singole disposizioni se non ne conseguono pregiudizi per il risarcimento dei danni.
 
 <sup>2</sup> Esso prende decisioni di carattere generale, di norma dopo aver consultato i Cantoni e le cerchie interessate.
 
-###### Art. 76b[^171]
+###### Art. 76b[^172]
 
-###### Art. 77[^172]
+###### Art. 77[^173]
 
-# Disposizioni finali della modifica del 15 ottobre 1975[^173]
+# Disposizioni finali della modifica del 15 ottobre 1975[^174]
 
-# Disposizione finale della modifica del 24 maggio 1989[^174]
+# Disposizione finale della modifica del 24 maggio 1989[^175]
 
-# Disposizioni finali della modifica del 1<sup>o</sup> luglio 1992[^175]
+# Disposizioni finali della modifica del 1<sup>o</sup> luglio 1992[^176]
 
-# Disposizioni finali della modifica del 14 gennaio 2004[^176]
+# Disposizioni finali della modifica del 14 gennaio 2004[^177]
 
 <sup>1</sup> I nuovi minimi di assicurazione sono applicabili a tutti i sinistri che si verificano a partire dal 1° gennaio 2005.
 
@@ -982,11 +982,11 @@ chi fa uso di targhe professionali senza esserne autorizzato, non porta seco i d
 
 <sup>3</sup>Gli aumenti di premi ai sensi del capoverso 2 devono essere notificati per scritto all’assicurato al più 30 giorni prima della loro entrata in vigore. L’assicurato ha successivamente il diritto di disdire il contratto. L’assicuratore deve menzionare questo diritto dio disdetta nella notifica di aumento dei premi. La disdetta è valida se perviene all’assicuratore almeno un giorno prima dell’entrata in vigore dell’aumento dei premi.
 
-# Disposizione transitoria della modifica del 29 novembre 2006[^177]
+# Disposizione transitoria della modifica del 29 novembre 2006[^178]
 
 Gli attestati d’assicurazione possono essere rilasciati in forma cartacea fino al 31 dicembre 2008.
 
-# Disposizione transitoria della modifica del 12 ottobre 2011[^178]
+# Disposizione transitoria della modifica del 12 ottobre 2011[^179]
 
 <sup>1</sup> Fintantoché il contrassegno è apposto sul veicolo, l’assicuratore resta vincolato fino al 31 maggio 2012 all’obbligo di risarcimento derivante dai contratti di assicurazione per ciclisti e utenti di veicoli stipulati per il 2011 secondo il previgente articolo 37 per l’importo stabilito in tali contratti.
 
@@ -1097,7 +1097,7 @@ Allegato 1
 
 1. Le autorità di ammissione trasmettono per via elettronica le notificazioni del controllo (art. 3*a* cpv. 4 lett. a) e le notificazioni di ritiro dalla circolazione (art. 3*a* cpv. 4 lett. b) all’USTRA il quale, a sua volta, le inoltra all’assicuratore. I dati relativi a queste notificazioni sono riprodotti uniformemente in modo analogo agli attestati d’assicurazione.
 
-2.[^179] Agli assicuratori devono essere notificati almeno i seguenti dati:
+2.[^180] Agli assicuratori devono essere notificati almeno i seguenti dati:
 
 - – Dati della targa di controllo
 - – Genere di veicolo
@@ -1131,9 +1131,9 @@ Allegato 2
 
 1. La numerazione delle targhe dei veicoli a motore immatricolati provvisoriamente è indipendente da quella delle altre targhe. Questa numerazione può essere ripresa da capo purché sia garantito che due diversi autoveicoli o motoveicoli immatricolati provvisoriamente e con targhe valide aventi il medesimo numero non si trovino in circolazione contemporaneamente.
 
-2. Le targhe per l’immatricolazione provvisoria dei veicoli a motore sono di lamiera sottile e conformi, per quanto riguarda il colore, l’esecuzione e i caratteri, alle prescrizioni in vigore per le altre targhe (art. 83 e 85 OAC[^180]). L’USTRA può permettere l’uso di altri materiali.
+2. Le targhe per l’immatricolazione provvisoria dei veicoli a motore sono di lamiera sottile e conformi, per quanto riguarda il colore, l’esecuzione e i caratteri, alle prescrizioni in vigore per le altre targhe (art. 83 e 85 OAC[^181]). L’USTRA può permettere l’uso di altri materiali.
 
-3.[^181] Sulle targhe per l’immatricolazione provvisoria dei veicoli a motore, dopo il numero di controllo, è apposta una striscia verticale rossa in rilievo. Le targhe dei veicoli non sdoganati sono inoltre muniti della lettera «Z». Sulla targa anteriore per gli autoveicoli e sulla targa per i motoveicoli e le motoleggere, la striscia rossa è larga 33 mm e alta 67 mm; sulla targa posteriore per gli autoveicoli, la striscia rossa è larga 36 mm e alta 75 mm.
+3.[^182] Sulle targhe per l’immatricolazione provvisoria dei veicoli a motore, dopo il numero di controllo, è apposta una striscia verticale rossa in rilievo. Le targhe dei veicoli non sdoganati sono inoltre muniti della lettera «Z». Sulla targa anteriore per gli autoveicoli e sulla targa per i motoveicoli e le motoleggere, la striscia rossa è larga 33 mm e alta 67 mm; sulla targa posteriore per gli autoveicoli, la striscia rossa è larga 36 mm e alta 75 mm.
 
 4. Sulla striscia rossa è inciso l’anno precedente quello di scadenza.
 
@@ -1550,7 +1550,7 @@ Allegato 4
 - 15.4 Installazioni aziendali:
 - apparecchi e installazioni per il montaggio, il controllo e la riparazione di tachigrafi.
 - 15.5 Autorizzazione:
-- autorizzazione dell’Ufficio federale della dogana e della sicurezza dei confini[^182] al montaggio, all’esame successivo e alla riparazione di tachigrafi.
+- autorizzazione dell’Ufficio federale della dogana e della sicurezza dei confini[^183] al montaggio, all’esame successivo e alla riparazione di tachigrafi.
 
 ## 16 Officina specializzata in veicoli Diesel
 
@@ -1678,7 +1678,6 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
   - a. Licenza di circolazione per il veicolo da immatricolare o Rapporto di perizia (modulo 13.20 A)
   - b. Licenza di circolazione per il veicolo che deve essere ritirato dalla circolazione
   - c. Modulo ufficiale con accordo scritto del detentore e del beneficiario (p. es. ditta di leasing) o decisione giudiziaria passata in giudicato concernente i rapporti di proprietà, se è stato iscritto il codice 178 «cambiamento di detentore non autorizzato» nella licenza di circolazione
-  - d. Per i veicoli sottoposti alla TTPCP[^183]: attestazione di conformità (art. 16 cpv. 2 OTTP[^184]) o dichiarazione di esenzione rilasciata al detentore dall’Ufficio federale della dogana e della sicurezza dei confini (art. 15 cpv. 5 OTTP).
 
 | Data: |  | Firma (detentore): |  |
 |---|---|---|---|
@@ -1726,8 +1725,8 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^39]: Introdotto dall’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli (RU 1976 2423). Abrogato dal n. I dell’O dell’11 apr. 2001, con effetto dal 1° giu. 2001 (RU 2001 1383).
 [^40]: Introdotto dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
 [^41]: Introdotto dal n. I dell’O del 14 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 649).
-[^42]: RS 741.51
-[^43]: RS 641.811
+[^42]: Nuovo testo giusta l’all. 5 n. II 2 dell’O del 27 mar. 2024 concernente la tassa sul traffico pesante, in vigore dal 1° mag. 2024 (RU 2024 150).
+[^43]: RS 741.51
 [^44]: Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
 [^45]: Nuovo testo giusta l’all. n. 2 dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
 [^46]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
@@ -1767,35 +1766,35 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^80]: Introdotto dal n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
 [^81]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
 [^82]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
-[^83]: RS 641.51
-[^84]: Nuovo testo giusta l’appendice n. 4 dell’O del 20 nov. 1996 sull’imposizione degli autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
-[^85]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^86]: Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
-[^87]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
-[^88]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
+[^83]: Nuovo testo giusta l’all. 5 n. II 2 dell’O del 27 mar. 2024 concernente la tassa sul traffico pesante, in vigore dal 1° mag. 2024 (RU 2024 150).
+[^84]: RS 641.51
+[^85]: Nuovo testo giusta l’appendice n. 4 dell’O del 20 nov. 1996 sull’imposizione degli autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
+[^86]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^87]: Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
+[^88]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
 [^89]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
-[^90]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
-[^91]: Abrogato dal n. I dell’O dell’11 apr. 2001, con effetto dal 1° giu. 2001 (RU 2001 1383).
-[^92]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
-[^93]: Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
-[^94]: Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
+[^90]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
+[^91]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
+[^92]: Abrogato dal n. I dell’O dell’11 apr. 2001, con effetto dal 1° giu. 2001 (RU 2001 1383).
+[^93]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
+[^94]: Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
 [^95]: Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
 [^96]: Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
-[^97]: RS 311.0
-[^98]: Nuovo testo del per. giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
-[^99]: Nuovo testo giusta il n. I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2044 29).
-[^100]: Nuovo testo giusta il n. I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 29).
-[^101]: Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
-[^102]: RS 220
-[^103]: Nuova espressione giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1319). Di detta mod. é tenuto conto in tutto il presente testo.
-[^104]: RS 220
-[^105]: Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
-[^106]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^97]: Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
+[^98]: RS 311.0
+[^99]: Nuovo testo del per. giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+[^100]: Nuovo testo giusta il n. I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2044 29).
+[^101]: Nuovo testo giusta il n. I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 29).
+[^102]: Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
+[^103]: RS 220
+[^104]: Nuova espressione giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1319). Di detta mod. é tenuto conto in tutto il presente testo.
+[^105]: RS 220
+[^106]: Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 [^107]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^108]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^109]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^110]: Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
-[^111]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^110]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^111]: Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
 [^112]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^113]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^114]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
@@ -1803,69 +1802,68 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^116]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^117]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^118]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^119]: Introdotto dal n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^120]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^119]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^120]: Introdotto dal n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^121]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^122]: RS 174.51
-[^123]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^124]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Abrogato dal n. I dell’O del 12 ott. 2012, con effetto dal 1° gen. 2012 (RU 2011 4933).
-[^125]: Abrogato dal n. I dell’O del 12 ott. 2012, con effetto dal 1° gen. 2012 (RU 2011 4933).
-[^126]: Abrogato dal n. I dell’O del 9 dic. 2002, con effetto dal 1° feb. 2003 (RU 2003 136).
-[^127]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
-[^128]: Nuovo testo giusta il n. III 1 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
-[^129]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^130]: Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
-[^131]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107).
-[^132]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
-[^133]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^134]: Nuovo testo giusta il n. III 1 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
-[^135]: Introdotto dal n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
-[^136]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^137]: Nuovo testo giusta il n. III 1 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
-[^138]: Introdotto dal n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^139]: RU 2011 4997
-[^140]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Nuovo testo giusta il n. III 1 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
-[^141]: RS 961.01
+[^122]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^123]: RS 174.51
+[^124]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^125]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Abrogato dal n. I dell’O del 12 ott. 2012, con effetto dal 1° gen. 2012 (RU 2011 4933).
+[^126]: Abrogato dal n. I dell’O del 12 ott. 2012, con effetto dal 1° gen. 2012 (RU 2011 4933).
+[^127]: Abrogato dal n. I dell’O del 9 dic. 2002, con effetto dal 1° feb. 2003 (RU 2003 136).
+[^128]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
+[^129]: Nuovo testo giusta il n. III 1 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
+[^130]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^131]: Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
+[^132]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107).
+[^133]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Nuovo testo giusta il n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
+[^134]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^135]: Nuovo testo giusta il n. III 1 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
+[^136]: Introdotto dal n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
+[^137]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^138]: Nuovo testo giusta il n. III 1 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
+[^139]: Introdotto dal n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^140]: RU 2011 4997
+[^141]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Nuovo testo giusta il n. III 1 dell’O del 2 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 356).
 [^142]: RS 961.01
-[^143]: Introdotto dal n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
-[^144]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^143]: RS 961.01
+[^144]: Introdotto dal n. I dell’O del 12 ott. 2012, in vigore dal 1° gen. 2012 (RU 2011 4933).
 [^145]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^146]: Abrogato dal n. I dell’O del 9 dic. 2002, con effetto dal 1° feb. 2003 (RU 2003 136).
-[^147]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3839).
+[^146]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^147]: Abrogato dal n. I dell’O del 9 dic. 2002, con effetto dal 1° feb. 2003 (RU 2003 136).
 [^148]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3839).
 [^149]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3839).
-[^150]: Abrogato dall n. I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3839).
-[^151]: Introdotto dal n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^152]: RS 830.1
-[^153]: Originaria parte settima.
-[^154]: Nuova espressione giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107). Di detta mod. é tenuto conto in tutto il presente testo.
-[^155]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
-[^156]: Nuova espressione giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
-[^157]: Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
-[^158]: Abrogato dal n. I dell’O del 12 ott. 2012, con effetto dal 1° gen. 2012 (RU 2011 4933).
-[^159]: Nuovo testo del per. giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
-[^160]: Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
-[^161]: Originaria parte ottava.
-[^162]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107).
+[^150]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3839).
+[^151]: Abrogato dall n. I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3839).
+[^152]: Introdotto dal n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
+[^153]: RS 830.1
+[^154]: Originaria parte settima.
+[^155]: Nuova espressione giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107). Di detta mod. é tenuto conto in tutto il presente testo.
+[^156]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
+[^157]: Nuova espressione giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
+[^158]: Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
+[^159]: Abrogato dal n. I dell’O del 12 ott. 2012, con effetto dal 1° gen. 2012 (RU 2011 4933).
+[^160]: Nuovo testo del per. giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
+[^161]: Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976 (RU 1975 1857).
+[^162]: Originaria parte ottava.
 [^163]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107).
 [^164]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107).
-[^165]: Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
-[^166]: Abrogato dal n. I dell’O del 19 ott. 1983, con effetto dal 1° gen. 1994 (RU 1983 1655).
-[^167]: Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
-[^168]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107).
-[^169]: Introdotto dal n. I del DCF del 5 set. 1967 (RU 1967 1329). Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
-[^170]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
-[^171]: Introdotto dal n. I dell’O del 6 ott. 1980 (RU 1980 1511). Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 83).
-[^172]: Introdotto dal n. I dell’O del 22 nov. 1995 (RU 1995 5465). Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 83).
-[^173]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
+[^165]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107).
+[^166]: Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
+[^167]: Abrogato dal n. I dell’O del 19 ott. 1983, con effetto dal 1° gen. 1994 (RU 1983 1655).
+[^168]: Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
+[^169]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2107).
+[^170]: Introdotto dal n. I del DCF del 5 set. 1967 (RU 1967 1329). Nuovo testo giusta il n. I dell’O del 1° lug. 1992 (RU 1992 1338).
+[^171]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
+[^172]: Introdotto dal n. I dell’O del 6 ott. 1980 (RU 1980 1511). Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 83).
+[^173]: Introdotto dal n. I dell’O del 22 nov. 1995 (RU 1995 5465). Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 83).
 [^174]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
 [^175]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
-[^176]: RU 2004 649 (in vigore dal 1° nov. 2004).
-[^177]: RU 2007 83
-[^178]: RU 2011 4933
-[^179]: RU 2002 359
-[^180]: RS 741.51
-[^181]: RU 1987 1388
-[^182]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^183]: Tassa sul traffico pesante commisurata alle prestazioni
-[^184]: RS 641.811
+[^176]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2107).
+[^177]: RU 2004 649 (in vigore dal 1° nov. 2004).
+[^178]: RU 2007 83
+[^179]: RU 2011 4933
+[^180]: RU 2002 359
+[^181]: RS 741.51
+[^182]: RU 1987 1388
+[^183]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
