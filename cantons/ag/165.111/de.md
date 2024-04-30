@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2023-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/3587/show_as_json"
+version: "2024-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/3588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personal- und Lohnverordnung
 
 (PLV)
 
-Vom 25.09.2000 (Stand 01.10.2023)
+Vom 25.09.2000 (Stand 01.05.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -258,13 +258,7 @@ beschliesst:
 
 <sup>4</sup> An Angestellte sowie Beamtinnen und Beamte ab Lohnstufe 16 gemäss Einreihungsplan werden keine Überstunden ausbezahlt.
 
-###### § 27a \* Überstunden infolge Mehrarbeit im Rahmen der Strom- und Gas-Mangellage oder im Zusammenhang mit Schutzsuchenden aus der Ukraine
-
-<sup>1</sup> Bei Überstunden, die infolge Mehrarbeit im Rahmen der Strom- und Gas-Mangellage oder im Zusammenhang mit Schutzsuchenden aus der Ukraine entstanden sind und bei denen eine Kompensation durch Gewährung von Freizeit nicht möglich ist, kann eine Auszahlung erfolgen.
-
-<sup>2</sup> Dies gilt entgegen der Regelung von § 27 Abs. 4 unabhängig der Lohnstufe für alle Mitarbeitenden, die der Pflicht zur Arbeitszeiterfassung unterstehen.
-
-<sup>3</sup> Die Auszahlung erfolgt jeweils im Kalenderjahr, in welchem die Arbeitsleistung erbracht worden ist.
+###### § 27a \* …
 
 ###### § 28 Ferienanspruch
 
@@ -663,6 +657,7 @@ Pfirter
 | 11.11.2020 | 01.01.2021 | § 33 Abs. 1, lit. c) | aufgehoben | 2020/15-19 |
 | 11.11.2020 | 01.01.2021 | § 34b | eingefügt | 2020/15-19 |
 | 02.11.2022 | 01.08.2022 | § 27a | eingefügt | 2022/16-01 |
+| 02.11.2022 | 01.05.2024 | § 27a | aufgehoben | 2022/16-01 |
 | 02.11.2022 | 01.08.2022 | § 59 Abs. 3 | eingefügt | 2022/16-01 |
 | 28.06.2023 | 01.10.2023 | Ingress | geändert | 2023/07-06 |
 | 28.06.2023 | 01.10.2023 | § 26b | eingefügt | 2023/07-06 |
@@ -703,6 +698,7 @@ Pfirter
 | § 26b | 28.06.2023 | 01.10.2023 | eingefügt | 2023/07-06 |
 | § 27 Abs. 3 | 27.02.2002 | 01.04.2002 | geändert | 2002 S. 82 |
 | § 27a | 02.11.2022 | 01.08.2022 | eingefügt | 2022/16-01 |
+| § 27a | 02.11.2022 | 01.05.2024 | aufgehoben | 2022/16-01 |
 | § 28 Abs. 1 | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
 | § 28 Abs. 1, lit. b) | 26.11.2008 | 01.01.2009 | geändert | 2008 S. 570 |
 | § 28 Abs. 1, lit. c) | 26.11.2008 | 01.01.2009 | geändert | 2008 S. 570 |
