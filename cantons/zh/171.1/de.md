@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219818/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/255846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Ende der
 a. bei Erneuerungswahlen mit der Konstituierung des neu gewählten Amtsdauer
 Kantonsrates,
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 1
 
@@ -107,14 +107,14 @@ Kantonsratsgesetz (KRG)
 Entschädigung, insbesondere die Ansätze der Sitzungsgelder, die Pauschalentschädigungen und die Spesenpauschalen.
 
 § 10 a.20 1 Der Kanton versichert die Kantonsratsmitglieder bis zum d. berufliche
-vollendeten 65. Altersjahr gegen die wirtschaftlichen Folgen von Alter, Vorsorge
+vollendeten 65.Altersjahr gegen die wirtschaftlichen Folgen von Alter, Vorsorge
 Tod und Invalidität bei der BVK Personalvorsorge des Kantons Zürich
 (BVK). Die Versicherung ist freiwillig für Kantonsratsmitglieder, die
 einen selbstständigen Haupterwerb ausüben.
 2 Der Kanton finanziert drei Fünftel der Spar- und Risikobeiträge
 und fünf Siebtel allfälliger Sanierungsbeiträge.
 3 Ein Ausscheiden aus dem Kantonsrat vor der Vollendung des
-65. Altersjahres hat keine besonderen Leistungen zur Folge.
+65.Altersjahres hat keine besonderen Leistungen zur Folge.
 4 Die Leistungen gemäss Abs. 2 beziehen sich auf den AHV-pflichtigen Jahreslohn unter Einbezug der Sitzungsgelder, sofern dieser Lohn
 mehr als die Hälfte der maximalen jährlichen AHV-Altersrente gemäss
 Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung18
@@ -136,7 +136,7 @@ a. Sitzungsteilnahme
 § 12. Die Kantonsratsmitglieder wahren den parlamentarischen b. parlamentaAnstand. Sie enthalten sich insbesondere beleidigender Äusserungen rischer Anstand
 und stören die Kantonsratsverhandlungen nicht durch ihr Verhalten.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 3
 
@@ -186,27 +186,18 @@ Kantonsratsgesetz (KRG)
 3. Teil: Organe des Kantonsrates
 § 16. 1 Organe des Kantonsrates sind insbesondere:
 Übersicht
-die Kantonsratspräsidentin oder der Kantonsratspräsident,
-die Geschäftsleitung,
-die Verwaltungsdelegation,
-die Informationsdelegation,
-die Kommissionen und ihre Subkommissionen,
-die Interfraktionelle Konferenz,
-die Redaktionskommission,
-die Fraktionen.
+a. die Kantonsratspräsidentin oder der Kantonsratspräsident,
+b. die Geschäftsleitung,
+c. die Verwaltungsdelegation,
+d. die Informationsdelegation,
+e. die Kommissionen und ihre Subkommissionen,
+f. die Interfraktionelle Konferenz,
+g. die Redaktionskommission,
+h. die Fraktionen.
 2 Der Kantonsrat kann im Kantonsratsreglement weitere Organe
 festlegen.
 3 Die Bestimmungen über die Kommissionen sind sinngemäss auch
 auf die übrigen Organe gemäss Abs. 1 lit. b–g anwendbar.
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-
 § 17. 1 Der Kantonsrat wählt jährlich aus seiner Mitte die Kantons- Kantonsratspräsidium
 ratspräsidentin oder den Kantonsratspräsidenten.
 2 Die Wiederwahl der bisherigen Kantonsratspräsidentin oder des a. Kantonsratspräsidentin oder
@@ -225,7 +216,7 @@ ratspräsidentin oder der abtretende Kantonsratspräsident.
 die Aufgaben der Kantonsratspräsidentin oder des Kantonsratspräsidenten, sofern diese bzw. dieser abwesend ist, im Ausstand steht oder
 zur Sache sprechen will.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 5
 
@@ -316,7 +307,7 @@ tungsdelegation.
 § 25.
 nen ein.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 1
 
@@ -408,7 +399,7 @@ a. Zusammensetzung
 4 Der Kantonsrat leistet den Fraktionen einen Beitrag zur Deckung
 der Kosten ihrer Tätigkeit. Er legt diesen in einer Verordnung fest.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 9
 
@@ -489,7 +480,7 @@ mitglieds
 2 Nach dem Ausscheiden dieses Mitglieds kann bis zur vierten Kantonsratssitzung ein anderes Kantonsratsmitglied dessen Vorstoss oder
 parlamentarische Initiative aufnehmen.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 11
 
@@ -582,7 +573,7 @@ dem nächsten Budget Bericht und stellt Antrag.
 Überweisung
 2 Er kann bis zur letzten Kantonsratssitzung im Juni eine Verlängerung der Frist um sechs Monate beantragen.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 13
 
@@ -666,7 +657,7 @@ Kantonalbank Aufschluss über deren Angelegenheiten.
 3 Anfragen werden innert dreier Monate schriftlich beantwortet.
 4 Mit der schriftlichen Antwort ist das Verfahren beendet.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 15
 
@@ -754,7 +745,7 @@ Bericht und Antrag.
 der Kommission
 Antrag innert 50 Tagen nach der vorläufigen Unterstützung.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 17
 
@@ -845,7 +836,7 @@ KV unterstehen,
 d. die finanziellen und personellen Auswirkungen für den Kanton und
 die Gemeinden sowie die Kostendeckung bei der Finanzplanung,
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 19
 
@@ -901,11 +892,13 @@ Kantonsratsgesetz (KRG)
 § 85. 1 Das zuständige Mitglied des Regierungsrates ist berechtigt c. Vertretung
 und auf Verlangen der Kommission verpflichtet, die Anträge des Regie- des Regierungsrungsrates an den Kommissionssitzungen persönlich zu vertreten. Es rates
 kann sich von Angestellten des Kantons begleiten lassen.
-2 Die Kommissionen können für die Ausarbeitung von Umsetzungsvorlagen und Gegenvorschlägen zu Volks-, Behörden- und Einzelinitiativen oder zur Zusammenstellung von Vernehmlassungsergebnissen im
+2 Die Kommission kann an einer Sitzung beschliessen, die Beratungen
+vorübergehend ohne Mitglied des Regierungsrates und die Angestellten des Kantons durchzuführen.23
+3 Die Kommissionen können für die Ausarbeitung von Umsetzungsvorlagen und Gegenvorschlägen zu Volks-, Behörden- und Einzelinitiativen oder zur Zusammenstellung von Vernehmlassungsergebnissen im
 Einvernehmen mit dem zuständigen Mitglied des Regierungsrates bzw.
 der Staatsschreiberin oder dem Staatsschreiber Angestellte des Kantons
 beiziehen.
-3 Der Regierungsrat kann vor der Schlussabstimmung zu den Ergebnissen der Kommissionsberatung Stellung nehmen. Will er von diesem
+4 Der Regierungsrat kann vor der Schlussabstimmung zu den Ergebnissen der Kommissionsberatung Stellung nehmen. Will er von diesem
 Recht Gebrauch machen, zeigt er dies der Kommission an. Die Kommission zieht die Stellungnahme in Beratung.
 § 86. 1 Die Kommission stellt dem Kantonsrat Antrag und erstat- d. Bericht und
 tet ihm mündlich Bericht. Sie äussert sich in ihrem Bericht zu Abwei- Antrag an den
@@ -928,23 +921,26 @@ Tritt er nicht ein, ist das Verfahren beendet.
 2 Ein Rückkommen auf das Eintreten ist nicht möglich.
 3 Liegt kein Antrag auf Nichteintreten vor, kann der Kantonsrat auf
 eine Eintretensdebatte verzichten.
-
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 21
 
 171.1
-
-Kantonsratsgesetz (KRG)
-
 Obligatorisches
 Eintreten
 
+a.
+b.
+c.
+d.
+
+Kantonsratsgesetz (KRG)
+
 § 89. Eintreten ist obligatorisch bei:
-a. Entwürfen zu Erlassen und Beschlüssen, die aufgrund eines Volksentscheides ausgearbeitet wurden,
-b. Volksinitiativen,
-c. Budget und KEF,
-d. Beratungsgegenständen, die der Genehmigung des Kantonsrates
+Entwürfen zu Erlassen und Beschlüssen, die aufgrund eines Volksentscheides ausgearbeitet wurden,
+Volksinitiativen,
+Budget und KEF,
+Beratungsgegenständen, die der Genehmigung des Kantonsrates
 unterstehen.
 
 Rückweisung
@@ -1017,7 +1013,7 @@ arbeit
 des Kantons.
 a. Grundsatz
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 23
 
@@ -1100,7 +1096,7 @@ Ziele zu erreichen,
 d. Veränderungen in den Organen,
 e. wesentliche Unterbeteiligungen,
 f. wichtige finanzielle Eckwerte,
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 25
 
@@ -1178,7 +1174,7 @@ rolle eine Parlamentarische Untersuchungskommission zur Ermittlung
 der Sachverhalte und zur Beschaffung weiterer Beurteilungsgrundlagen
 einsetzen.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 27
 
@@ -1277,7 +1273,7 @@ den Kantonsrat erhalten die Personen, die Gegenstand eines Verfahrens
 einer Parlamentarischen Untersuchungskommission bilden, Gelegenheit,
 sich zu den Teilen des Berichtsentwurfs zu äussern, die sie betreffen.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 29
 
@@ -1309,7 +1305,7 @@ Handelsrichter,
 c. Mitglieder des Baurekursgerichts und des Steuerrekursgerichts,
 d. Mitglieder des Bankpräsidiums der Kantonalbank,
 e. Beauftragte oder Beauftragter für den Datenschutz, Leiterin oder
-Leiter der Finanzkontrolle, Ombudsperon.
+Leiter der Finanzkontrolle, Ombudsperson.
 
 Erforderliches
 Mehr
@@ -1367,7 +1363,7 @@ Geschäftsleitung eingereicht.
 Schluss, das angezeigte Verhalten erfülle keinen Straftatbestand, kann
 die Geschäftsleitung Nichteintreten beschliessen.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 31
 
@@ -1459,13 +1455,19 @@ oder ihren Wohnsitz ausserhalb der Schweiz hat.
 3 Der Kostenvorschuss beträgt die Höhe der mutmasslichen Gebühren und Verfahrenskosten.
 4 Wird der Kostenvorschuss nicht rechtzeitig geleistet, wird die Eingabe nicht behandelt.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 33
 
 171.1
+Zukunftspreis
 
 Kantonsratsgesetz (KRG)
+
+§ 139 a.24 1 Der Zürcher Zukunftspreis wird an Personen oder Organisationen verliehen, die sich mit herausragenden Leistungen oder
+Projekten um den Kanton Zürich verdient gemacht haben.
+2 Der Kantonsrat verleiht den Zukunftspreis.
+3 Er erlässt ein Reglement.
 
 12. Teil: Jugendparlament
 Anerkennung
@@ -1493,39 +1495,56 @@ Ausführungsbestimmungen
 § 142. Der Kantonsrat erlässt die ausführenden Bestimmungen zu
 diesem Gesetz.
 
-Änderungen
-bisherigen
-Rechts
+Übergangsbestimmung
 
-§ 143. Die nachstehenden Gesetze werden wie folgt geändert:
-a. Gesetz über die politischen Rechte vom 1. September 20034: . . .19
-b. Gesetz über die Information und den Datenschutz vom 12. Februar
-20076: . . .19
-c. Publikationsgesetz vom 30. November 20157: . . .19
-d. Verwaltungsrechtspflegegesetz vom 24. Mai 195910: . . .19
-e. Finanzkontrollgesetz vom 30. Oktober 200012: . . .19
-f. Kantonalbankgesetz vom 28. September 199714: . . .19
-§ 144.
-
-Aufhebung bisherigen Rechts
-Referendum
-
-Das Kantonsratsgesetz vom 5. April 1981 wird aufgehoben.
-
-§ 145. 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Im Falle eines Referendums wird der Beleuchtende Bericht von
-der Geschäftsleitung des Kantonsrates verfasst.
+§ 142 a.22 1 § 10 Abs. 3 gilt bis zum Inkrafttreten einer gesetzlichen
+Regelung der Entschädigungen der Kantonsratsmitglieder.
+2 Vor dem Inkrafttreten einer gesetzlichen Regelung ist eine Erhöhung der Entschädigungen nicht zulässig.
 
 34
 
 Kantonsratsgesetz (KRG)
 
+a.
+b.
+c.
+d.
+e.
+f.
+
 171.1
 
+§ 143. Die nachstehenden Gesetze werden wie folgt geändert:
+Änderungen
+bisherigen
+4
+19
+Gesetz über die politischen Rechte vom 1. September 2003 : . . .
+Rechts
+Gesetz über die Information und den Datenschutz vom 12. Februar
+20076: . . .19
+Publikationsgesetz vom 30. November 20157: . . .19
+Verwaltungsrechtspflegegesetz vom 24. Mai 195910: . . .19
+Finanzkontrollgesetz vom 30. Oktober 200012: . . .19
+Kantonalbankgesetz vom 28. September 199714: . . .19
+§ 144.
+
+Das Kantonsratsgesetz vom 5. April 1981 wird aufgehoben. Aufhebung bisherigen Rechts
+1
+
+§ 145.
+Dieses Gesetz untersteht dem fakultativen Referendum. Referendum
+2 Im Falle eines Referendums wird der Beleuchtende Bericht von
+der Geschäftsleitung des Kantonsrates verfasst.
 § 146. 1 Dieses Gesetz tritt am 1. Mai 2020 in Kraft mit Ausnahme Inkraftsetzung
 von § 10 Abs. 2.
 2 § 10 Abs. 2 tritt mit Inkraftsetzung der Verordnung gemäss § 10
 Abs. 3 in Kraft2.
+
+Übergangsbestimmung zur Änderung vom 27. November 2023
+(OS 79, 84)
+§ 139 a gilt, bis der Betrag von 1 Mio. Franken aufgebraucht ist,
+jedoch längstens für 20 Jahre nach seinem Inkrafttreten.
 
 1
 
@@ -1539,8 +1558,20 @@ Inkrafttreten: 1. Mai 2020 (LS 171.21).
 8 LS 171.11.
 9 LS 172.1.
 10 LS 175.2.
-11 LS 611.
-12 LS 614.
+2
+
+1. 7. 24 - 125
+
+35
+
+171.1
+
+11
+
+Kantonsratsgesetz (KRG)
+
+LS 611.
+LS 614.
 13 LS 732.1.
 14 LS 951.1.
 15 SR 101.
@@ -1552,8 +1583,11 @@ Inkrafttreten: 1. Mai 2020 (LS 171.21).
 seit 1. Mai 2020.
 21 Fassung gemäss G vom 14. März 2022 (OS 77, 315; ABl 2021-07-09). In Kraft
 seit 1. August 2022.
-2
+22 Eingefügt durch G vom 17. April 2023 (OS 79, 80; ABl 2023-02-03.). In Kraft
+seit 1. Mai 2024.
+23 Eingefügt durch G vom 27. November 2023 (OS 79, 82; ABl 2022-09-23). In
+Kraft seit 1. Mai 2024.
+24 Eingefügt durch KRB über den Zukunfspreis des Kantonsrates vom 27. November 2023 (OS 79, 84; ABl 2023-02-03). In Kraft seit 1. Mai 2024.
+12
 
-1. 10. 22 - 118
-
-35
+36
