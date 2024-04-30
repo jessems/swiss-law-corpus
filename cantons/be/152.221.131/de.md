@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/236247/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/253370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Direktion für Inneres und
 Justiz * (Organisationsverordnung DIJ, OrV DIJ)
-vom 18.10.1995 (Stand 01.09.2022)
+vom 18.10.1995 (Stand 01.05.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b , Artikel 25 Absatz 2a, Artikel 25a Absatz 2 und Artikel 50 Absatz 1 Buchstabe b des Gesetzes vom 20. Juni 1995
@@ -25,8 +25,7 @@ auf Antrag der Justiz-, Gemeinde- und Kirchendirektion *
 beschliesst:
 
 1 Aufgaben der Direktion für Inneres und Justiz *
-Art. 1
-Aufgaben
+Art. 1 Aufgaben
 1
 Die Direktion für Inneres und Justiz (DIJ) erfüllt Aufgaben auf dem Gebiet *
 a* …
@@ -44,7 +43,7 @@ i
 der Verwaltungsrechtspflege,
 i1 * des Aufsichtsrechts der beruflichen Vorsorge und des Stiftungswesens,
 j–k * …
-l * der Sozialversicherung (ohne Unfall- und Arbeitslosenversicherung),
+l * der Sozialversicherungen,
 m * des Kindes- und Erwachsenenschutzes,
 n
 des Advokatur- und Notariatswesens,
@@ -69,13 +68,10 @@ Sie ist die zuständige Behörde in folgenden vom Schweizerischen Zivilgesetzbuc
 a * Artikel 268: Aussprechung der Adoption,
 b * Artikel 885: Ermächtigung von Geldinstituten oder Genossenschaften zum
 Abschluss von Viehverpfändungen.
-Art. 2 *
-
-…
+Art. 2 * …
 
 2 Gliederung
-Art. 3
-Generalsekretariat und Ämter
+Art. 3 Generalsekretariat und Ämter
 1
 Die Direktion für Inneres und Justiz gliedert sich gemäss Anhang 1 in das Generalsekretariat (GS DIJ) und folgende Ämter: *
 a* …
@@ -110,20 +106,19 @@ SR 210
 
 152.221.131
 
-Art. 4
-Anstalten
+Art. 4 Anstalten
 1
 Im Aufgabengebiet der Direktion für Inneres und Justiz sind folgende Anstalten tätig: *
 a
 Ausgleichskasse des Kantons Bern (AKB),
 b * IV-Stelle Bern (iv/ai be),
-c * Bernische BVG- und Stiftungsaufsicht (BBSA).
+c * Bernische BVG- und Stiftungsaufsicht (BBSA),
+d * Familienausgleichskasse des Kantons Bern (FKB).
 2
 Die Direktion für Inneres und Justiz vertritt den Kanton als Träger gegenüber
 diesen Anstalten. Sie sorgt für die rechtzeitige Information des Regierungsrates
 über wesentliche Fragen und stellt die notwendigen Anträge. *
-Art. 5
-Kommissionen
+Art. 5 Kommissionen
 1
 Der Direktion für Inneres und Justiz sind die folgenden, durch die besondere
 Gesetzgebung eingesetzten ständigen Kommissionen zugeordnet: *
@@ -147,8 +142,7 @@ beratende Kommissionen einsetzen oder externe Sachverständige beiziehen.
 Die Einsetzung ständiger Kommissionen erfolgt durch Verordnung. *
 
 3 Führung
-Art. 6
-Direktorin oder Direktor
+Art. 6 Direktorin oder Direktor
 1
 Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht
 durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat,
@@ -174,9 +168,7 @@ e* …
 Die Direktorin oder der Direktor erlässt die Stellenbeschreibungen aller ihr
 oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt
 die Reglemente gemäss Artikel 7 Absatz 2.
-Art. 7
-
-Generalsekretärin oder Generalsekretär, Vorsteherinnen und Vorsteher
+Art. 7 Generalsekretärin oder Generalsekretär, Vorsteherinnen und Vorsteher
 1
 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und
 Vorsteher der Ämter sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion und der Verwaltung sowie mit verwaltungexternen Stellen zusammen.
@@ -189,9 +181,7 @@ und Mitarbeiter schriftlich fest und umschreiben die Organisation und die wichti
 Diese Bestimmungen gelten sinngemäss für die Geschäftsleitungen der dezentralen Organisationseinheiten gemäss Artikel 3 Absatz 3 sowie für die Vorsteherinnen und Vorsteher von Stäben und Abteilungen und von dezentralisierten Zweigstellen. *
 
 4 Aufgaben des Generalsekretariats und der Ämter
-Art. 8
-
-Generalsekretariat (GS DIJ)
+Art. 8 Generalsekretariat (GS DIJ)
 1. Stabsaufgaben *
 1
 Das Generalsekretariat
@@ -220,8 +210,7 @@ i* …
 2
 Diese Bestimmungen gelten sinngemäss für die dezentrale Verwaltung der
 Direktion. *
-Art. 8a *
-1a. Ressourcen und Querschnittsaufgaben
+Art. 8a * 1a. Ressourcen und Querschnittsaufgaben
 1
 Das Generalsekretariat betreut und unterstützt die Ämter sowie die dezentrale
 Verwaltung in den Bereichen
@@ -245,23 +234,22 @@ Es besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betr
 Die Geschäftsordnung kann diese Aufgaben anderen Organisationseinheiten
 übertragen oder dem Generalsekretariat weitere direktionale Dienstleistungen
 übertragen.
-Art. 9
-2. Kirchliche und religiöse Angelegenheiten *
+Art. 9 2. Kirchliche und religiöse Angelegenheiten *
 1
 Dem Generalsekretariat ist eine Beauftragte oder ein Beauftragter für kirchliche und religiöse Angelegenheiten (BKRA) zugeordnet. *
 2
 
-Sie oder er
+Die oder der BKRA *
 
-a * bereitet sämtliche Geschäfte in kirchlichen und religiösen Angelegenheiten vor, soweit dafür nicht ein anderes Amt zuständig ist;
-b * ist verfügende kantonale Behörde in kirchlichen und religiösen Angelegenheiten, soweit die Beschwerde an die Direktion offensteht;
+a * leitet die Fachstelle für kirchliche und religiöse Angelegenheiten;
+a1 * bereitet sämtliche Geschäfte in kirchlichen und religiösen Angelegenheiten vor, soweit dafür nicht ein anderes Amt zuständig ist;
 
 152.221.131
 
 6
 
+b * ist verfügende kantonale Behörde in kirchlichen und religiösen Angelegenheiten, soweit die Beschwerde an die Direktion offensteht;
 c
-
 ist die Verbindungsstelle zwischen den Landeskirchen und den kantonalen Behörden und Verwaltungsstellen;
 d * bearbeitet Grundsatzfragen aus dem Verhältnis zwischen Staat und Kirchen bzw. anderen Religionsgemeinschaften;
 e * bereitet die Gesetzgebung in ihrem oder seinem Aufgabenbereich vor;
@@ -271,8 +259,7 @@ Art. 10–11 *
 
 …*
 
-Art. 12
-Amt für Gemeinden und Raumordnung (AGR)
+Art. 12 Amt für Gemeinden und Raumordnung (AGR)
 1
 Das Amt für Gemeinden und Raumordnung
 a * koordiniert das Gemeindewesen in der kantonalen Verwaltung und besorgt die Geschäfte, welche die Gemeindeorganisation, die Gemeindereformen, die Gemeindefinanzen, das Gemeinderecht und die Oberaufsicht
@@ -286,89 +273,90 @@ Baubewilligungswesen, soweit sie nicht einer andern Verwaltungsstelle
 übertragen sind;
 e * entscheidet über die Zonenkonformität in der Landwirtschaftszone und
 über Ausnahmebewilligungen nach den Artikeln 24 bis 24d sowie Artikel
-37a RPG1) ;
-f * erfüllt die Aufgaben der Oberaufsicht des Kantons über die Raumplanung;2)
+37a RPG3) ;
+f * erfüllt die Aufgaben der Oberaufsicht des Kantons über die Raumplanung;4)
 g * führt das Sekretariat der Kommission zur Pflege der Orts- und Landschaftsbilder;
 h * erfüllt die Aufgaben im Bereich der Pärke von nationaler Bedeutung und
 des Weltnaturerbes, soweit sie nicht einer anderen Verwaltungsstelle zugewiesen sind;
 i
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor;3)
-k
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;4)
-1)
-2)
+bereitet die Gesetzgebung in seinem Aufgabenbereich vor;5)
 3)
 4)
+5)
 
 SR 700
 Entspricht dem bisherigen Buchstaben e
-Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k
 Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k
 
 7
 
 152.221.131
 
+k
+
+besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;6)
+bereitet den Antrag an den Regierungsrat betreffend die prioritären Verfahren nach Artikel 2a des Koordinationsgesetzes vom 21. März 1994
+(KoG)7) vor.8)
+
 l*
 
-bereitet den Antrag an den Regierungsrat betreffend die prioritären Verfahren nach Artikel 2a des Koordinationsgesetzes vom 21. März 1994
-(KoG)1) vor.2)
-
-Art. 13 *
-
-…*
-
-Art. 13a * Kantonales Jugendamt (KJA)*
+Art. 13 * … *
+Art. 13a *
+Kantonales Jugendamt (KJA)*
 1
 Das Kantonale Jugendamt*
 a
+
+b
+c*
+
+d
+e
+f
+g
+
+6)
 
 übernimmt die Aufgaben der kantonalen Zentralen Behörde im Rahmen
 der internationalen Kindesentführungen und der Vollstreckungsbehörde
 im Bereich der Kindesrückführung gemäss dem Bundesgesetz vom 21.
 Dezember 2007 über internationale Kindesentführung und die Haager
-Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)3);
-b
+Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)9);
 sichert die zweckmässige Zusammenarbeit der Behörden und Stellen auf
 dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts
 und der übrigen Jugendhilfe;
-c
 übernimmt die der Direktion durch die Gesetzgebung über die Leistungen
-für Kinder mit besonderem Förder- und Schutzbedarf zugewiesenen Aufgaben;
-d
+für Kinder mit besonderem Förder- und Schutzbedarf zugewiesenen Aufgaben, soweit diese nicht in den Aufgabenbereich eines anderen Amts
+fallen;
 übernimmt die der Direktion im Bereich der Steuerung und Aufsicht über
 die KESB zugewiesenen Aufgaben;
-e
 übernimmt für die KESB das Controlling über die Einhaltung der Leistungsvereinbarungen;
-f
 übernimmt die Aufgaben der Übermittlungs- und Empfangsstelle gemäss
 dem Übereinkommen vom 20. Juni 1956 über die Geltendmachung von
-Unterhaltsansprüchen im Ausland4);
-g
+Unterhaltsansprüchen im Ausland10);
 übernimmt die der Direktion durch die Gesetzgebung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen zugewiesenen Aufgaben;
-h * übernimmt die Aufgaben der kantonalen Zentralen Behörde auf dem Gebiet der internationalen Adoptionen gemäss dem Bundesgesetz vom 22.
-Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen
-zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)5);
-i
-ist zuständig für die Bewilligung zur Aufnahme von Pflegekindern zur späteren Adoption;
-1)
-2)
-3)
-4)
-5)
 
-BSG 724.1
 Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k
+BSG 724.1
+8)
+Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k
+9)
 SR 211.222.32
+10)
 SR 0.274.15
-SR 211.221.31
+7)
 
 152.221.131
 
 8
 
+h * übernimmt die Aufgaben der kantonalen Zentralen Behörde auf dem Gebiet der internationalen Adoptionen gemäss dem Bundesgesetz vom 22.
+Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen
+zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)11);
+i * ist zuständig für die Bewilligung zur Aufnahme von Pflegekindern aus dem
+In- und Ausland sowie für die Bewilligung zur Aufnahme von Pflegekindern zur späteren Adoption und führt die Aufsicht über die Familien- und
+Adoptivpflegeverhältnisse;
 k
-
 übernimmt die der kantonalen Behörde gemäss Bundesgesetzgebung zur
 Adoption zugewiesenen Aufgaben, insbesondere die Instruktion des Adoptionsverfahrens und die Auskunftsfunktion, und ist Beratungsstelle für
 die leiblichen Eltern, deren Nachkommen sowie das Kind;
@@ -389,8 +377,7 @@ Zentrum für Sozial- und Heilpädagogik Landorf Köniz-Schlössli Kehrsatz
 (ZSHKK),
 Schulheim Schloss Erlach (SHE).
 
-Art. 14
-Rechtsamt (RA DIJ) *
+Art. 14 Rechtsamt (RA DIJ) *
 1
 Das Rechtsamt
 a
@@ -398,136 +385,117 @@ a
 instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und
 der Direktion;
 b * bereitet in Zusammenarbeit mit den betroffenen Stellen die Verfügungen
-der Direktion über streitige Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004 [PG]2));
+der Direktion über streitige Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004 [PG]12));
 b1 * bereitet die Verfügungen der Direktion vor, die im Bereich der dezentralen
 Organisationseinheiten und des Handelsregisteramts notwendig und nicht
 einer anderen Amtsstelle zugewiesen sind;
-b2 * bereitet die Verfügungen der Direktion vor betreffend den Entzug der Unterrichtsberechtigung von Personen, die an Einrichtungen gemäss Artikel
-13a Absatz 2 Unterricht erteilen, anleiten, überwachen oder Leitungsbzw. Betreuungsaufgaben wahrnehmen;
-c
-bereitet die Gesetzgebung vor, soweit sie nicht in den Aufgabenbereich
-eines andern Amtes fällt;
-d
-bereitet die Regierungsratsbeschlüsse bei Meinungsverschiedenheiten
-zwischen einer andern Direktion und der Finanzkontrolle vor;
-e* …
-2)
+11)
+12)
 
+SR 211.221.31
 BSG 153.01
 
 9
 
 152.221.131
 
+b2 * bereitet die Verfügungen der Direktion vor betreffend den Entzug der Unterrichtsberechtigung von Personen, die an Einrichtungen gemäss Artikel
+13a Absatz 2 Unterricht erteilen, anleiten, überwachen oder Leitungsbzw. Betreuungsaufgaben wahrnehmen;
+c * bereitet die Gesetzgebung vor, soweit sie nicht in den Aufgabenbereich
+eines andern Amts fällt;
+d
+bereitet die Regierungsratsbeschlüsse bei Meinungsverschiedenheiten
+zwischen einer andern Direktion und der Finanzkontrolle vor;
+e* …
 f
-
 führt die rechtliche Begutachtung von Geschäften aus dem Fachbereich
 anderer Direktionen durch;
 g
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;
 h* …
 i * vertritt den Regierungsrat oder die Direktion im Geschäftsbereich der Direktion für Inneres und Justiz vor kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten;
-k * leistet den Ämtern rechtliche Unterstützung, soweit dies nicht in den Aufgabenbereich eines andern Amtes fällt;
+k * leistet den Ämtern rechtliche Unterstützung, soweit dies nicht in den Aufgabenbereich eines andern Amts fällt;
 l * betreut die Zusammenarbeit zwischen der Verwaltung und der Justiz.
-Art. 15 *
-
-…
-
-Art. 16
-Amt für Sozialversicherungen (ASV) *
+Art. 15 * …
+Art. 16 Amt für Sozialversicherungen (ASV) *
 1
-Das Amt für Sozialversicherungen (ASV) *
+Das Amt für Sozialversicherungen *
 a–c *
 …
-d * vollzieht das Versicherungsobligatorium in der Krankenversicherung nach
-Artikel 6 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)1) und die Verbilligung von Krankenkassenprämien nach
-Artikel 65 KVG;2)
+d * sorgt für die Einhaltung der Versicherungspflicht in der obligatorischen
+Krankenpflegeversicherung (Art. 6 des Bundesgesetzes vom 18. März
+1994 über die Krankenversicherung [KVG]13));
+d1 * vergütet den Krankenversicherern die Verluste (Art. 64a KVG);
+d2 * führt die Prämienverbilligungen durch (Art. 65 KVG);
 e* …
-f
-bereitet die Geschäfte im Bereich Sozialversicherung für die Direktion
-vor;3)
-g
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor;4)
-h
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;5)
+f * bereitet die Geschäfte im Bereich der Sozialversicherungen für die Direktion vor, soweit dafür nicht eine andere Direktion zuständig ist;
+g * bereitet die Gesetzgebung in seinem Aufgabenbereich vor;
+h * nimmt die Planung und das Berichtswesen in seinem Bereich betreffend
+Aufgaben und Mittel vor;
 
-1)
-2)
-3)
-4)
-5)
+13)
 
 SR 832.10
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
 
 152.221.131
 i*
-
 k*
+l*
 
 10
 
-vollzieht die Aufgaben des Kantons im Bereich der Alters-, Hinterlassenen- und Invalidenversicherung, der Ergänzungsleistungen zur AHV und
-zur IV, der Überbrückungsleistungen für ältere Arbeitslose und der landwirtschaftlichen Familienzulagen, soweit diese Aufgaben nicht durch die
-Gesetzgebung der Ausgleichskasse des Kantons Bern oder der IV-Stelle
-des Kantons Bern übertragen worden sind, und stellt die Mittel bereit, um
-der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu
-entschädigen;6)
-führt das Lastenausgleichsverfahren zwischen den Familienausgleichskassen durch.
+stellt die Mittel bereit, um die AKB für die Erfüllung der ihr übertragenen
+Aufgaben zu entschädigen;
+führt das Lastenausgleichsverfahren zwischen den Familienausgleichskassen durch;
+stellt den Finanztransfer sicher im Bereich
+1. der Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung zwischen Bund, Kanton und Gemeinden,
+2. der Prämienverbilligungen und der Familienzulagen in der Landwirtschaft zwischen Bund und Kanton,
+3. der Familienzulagen für Nichterwerbstätige zwischen Kanton und
+Gemeinden.
 
-Art. 16a * Amt für Geoinformation (AGI)
+Art. 16a *
+Amt für Geoinformation (AGI)
 1
 Das Amt für Geoinformation
 a
-b
-c
-d
-e
-f
-g
-
-h
-i
-k
-l
-
-6)
-2)
 
 erfüllt die dem Kanton durch die eidgenössische und kantonale Geoinformationsgesetzgebung übertragenen Aufgaben;
+b
 koordiniert und führt die der Direktion obliegenden Aufgaben der Baulandumlegung und Grenzregulierung durch;
+c
 hat die Aufsicht im Vermessungswesen;
+d
 leitet, überwacht und verifiziert die Arbeiten der amtlichen Vermessung
 und koordiniert diese mit den andern Vermessungsvorhaben;
-unterstützt andere Stellen der Kantonsverwaltung bei vermessungstechnischen Fragen;
+e * unterstützt andere Stellen der Kantonsverwaltung bei Fragen zu Methoden der Geomatik;
+f
 ist zuständig für die Festlegung der geografischen Namen der amtlichen
 Vermessung;
+g
 koordiniert die Änderungen des Perimeters einer Ortschaft mit den betroffenen Gemeinden und der Post, legt die Änderungen räumlich und die
 Schreibweise fest und meldet sie dem Bundesamt für Landestopografie
 swisstopo;
-hat die Aufsicht über den Leitungskataster;
+h * koordiniert den Betrieb des Leitungskatasters und übt die Aufsicht über
+diesen Betrieb aus;
+i
 beschafft Geodaten von kantonaler Bedeutung, berät, unterstützt und koordiniert die Direktionen sowie die Staatskanzlei hinsichtlich der Geoinformation und erlässt die notwendigen fachlichen Weisungen;
+k
 betreibt die kantonale Geodaten-Infrastruktur;
-ist die für die Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen verantwortliche Stelle nach Artikel 17 der Verordnung des Bundesrates vom 2. September 2009 über den Kataster der öffentlich-rechtlichen
-Eigentumsbeschränkungen (ÖREBKV)2);
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-SR 510.622.4
 
 11
-
-152.221.131
+l
 
 m
+n
 
+152.221.131
+ist die für die Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen verantwortliche Stelle nach Artikel 17 der Verordnung des Bundesrates vom 2. September 2009 über den Kataster der öffentlich-rechtlichen
+Eigentumsbeschränkungen (ÖREBKV)14);
 ist die zuständige Stelle für die Erstellung und Abgabe beglaubigter Auszüge aus dem Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen;
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel.
 
-n
-
-Art. 16b * Handelsregisteramt (HRA)
+Art. 16b *
+Handelsregisteramt (HRA)
 1
 Das Handelsregisteramt
 a
@@ -537,8 +505,8 @@ d
 
 führt das Handelsregister und erfüllt die Aufgaben gemäss den bundesrechtlichen Bestimmungen über das Handelsregister;
 nimmt die Unterstellungserklärungen gemäss den Artikeln 52 ff. des Bundesgesetzes vom 18. Dezember 1987 über das Internationale Privatrecht
-(IPRG)2) entgegen;
-bewahrt das nach Artikel 10e Schlusstitel des Schweizerischen Zivilgesetzbuches (ZGB)3) auf den 31. Dezember 1987 geschlossene Güterrechtsregister auf und gewährt das Einsichtsrecht;
+(IPRG)15) entgegen;
+bewahrt das nach Artikel 10e Schlusstitel des Schweizerischen Zivilgesetzbuches (ZGB)16) auf den 31. Dezember 1987 geschlossene Güterrechtsregister auf und gewährt das Einsichtsrecht;
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel.
 
 5 Personal
@@ -553,48 +521,53 @@ Angelegenheiten,
 d * sechs Amtsvorsteherinnen und Amtsvorsteher.
 e–g *
 …
+
+14)
+
+SR 510.622.4
+SR 291
+16)
+SR 210
+15)
+
+152.221.131
 1a
+
+12
+
 Sie verfügt über *
+
 a * jeweils eine Vorsitzende oder einen Vorsitzenden der Geschäftsleitungen
 der Betreibungs- und Konkursämter, der KESB sowie der Regierungsstatthalterinnen und Regierungsstatthalter,
 b * eine Vorsteherin oder einen Vorsteher des kantonalen Grundbuchamts.
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
-2)
-3)
-
-SR 291
-SR 210
-
-152.221.131
-
-12
 
 6 Schlussbestimmungen
-Art. 18
-Aufhebung bisherigen Rechts
+Art. 18 Aufhebung bisherigen Rechts
 1
 Die Verordnung vom 18. März 1987 über die Aufsichtskommission der Kantonalen Beobachtungsstation Bolligen wird aufgehoben.
-Art. 19
-Inkrafttreten
+Art. 19 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
 T1 Übergangsbestimmungen der Änderung vom 06.04.2022 *
-Art. T1-1 * Überführung, Grundsatz
+Art. T1-1 *
+Überführung, Grundsatz
 1
 Die zuständigen Stellen der Direktion für Inneres und Justiz sorgen in Zusammenarbeit mit den zuständigen Stellen der Sicherheitsdirektion und der Gesundheits-, Sozial- und Integrationsdirektion für die Überführung des Jugendheims Lory, des Zentrums für Sozial- und Heilpädagogik Landorf KönizSchlössli Kehrsatz,(ZSHKK) und des Schulheims Schloss Erlach (SHE) in die
 Direktion für Inneres und Justiz.
-Art. T1-2 * Überführung der Arbeitsverhältnisse auf den 1. Januar 2023 ohne
-Änderungen
+Art. T1-2 *
+Überführung der Arbeitsverhältnisse auf den 1. Januar 2023
+ohne Änderungen
 1
 Die laufenden Arbeitsverhältnisse der Mitarbeitenden des Jugendheims Lory,
 des ZSHKK und des SHE werden ab dem 1. Januar 2023 ohne inhaltliche Änderungen weitergeführt, wenn weder die Anstellungsbehörde noch die Stellenbeschreibung oder der Arbeitsort ändern. Die Jahresarbeitszeit-, Ferien- und
 Langzeitkontoguthaben werden in Abweichung von den Artikeln 136c, 150 und
-160c der Personalverordnung vom 18. Mai 2005 (PV)1) übertragen. Das Gehalt
-wird nur aufgrund des generellen und des indivuellen Gehaltsaufstiegs angepasst.
+160c der Personalverordnung vom 18. Mai 2005 (PV)17) übertragen. Das Gehalt wird nur aufgrund des generellen und des indivuellen Gehaltsaufstiegs
+angepasst.
 
-1)
+17)
 
 BSG 153.011.1
 
@@ -602,8 +575,9 @@ BSG 153.011.1
 
 152.221.131
 
-Art. T1-3 * Überführung der Arbeitsverhältnisse auf den 1. Januar 2023 mit
-Änderungen
+Art. T1-3 *
+Überführung der Arbeitsverhältnisse auf den 1. Januar 2023
+mit Änderungen
 1
 Ändert auf den 1. Januar 2023 die Anstellungsbehörde, die Stellenbeschreibung oder der Arbeitsort, so werden die entsprechenden Arbeitsverhältnisse
 des ZSHKK, des SHE und des Jugendheims Lory auf diesen Zeitpunkt angepasst. Die Jahresarbeitszeit-, Ferien- und Langzeitkontoguthaben werden in
@@ -627,17 +601,19 @@ Ist mit der Anpassung eines Arbeitsverhältnisses eine Höhereinreihung verbunde
 4
 
 Ist mit der Anpassung des Arbeitsverhältnisses eine Tiefereinreihung verbunden, so richtet sich das Verfahren nach den Grundsätzen von Artikel 43 PV.
-Art. T1-4 * Überführung der Arbeitsverhältnisse der Lehrkräfte
+Art. T1-4 *
+Überführung der Arbeitsverhältnisse der Lehrkräfte
 1
 Die Überführung der Arbeitsverhältnisse der Lehrkräfte des Jugendheims Lory, der Kantonalen Beobachtungsstation Bolligen, des ZSHKK und des SHE in
 ein Anstellungsverhältnis nach der Gesetzgebung über die Anstellung der
 Lehrkräfte richtet sich nach den Artikeln T3-1 und T3-2 der Verordnung vom
-28. März 2007 über die Anstellung der Lehrkräfte (LAV)1).
-Art. T1-5 * Anwendbares Recht
+28. März 2007 über die Anstellung der Lehrkräfte (LAV)18).
+Art. T1-5 *
+Anwendbares Recht
 1
 Die Änderungen von Artikel 13a Absatz 1 Buchstabe l und Absatz 2 sowie Artikel 14 Absatz 1 Buchstabe b2 sind ab dem 1. Januar 2023 anwendbar.
 
-1)
+18)
 
 BSG 430.251.0
 
@@ -1604,6 +1580,29 @@ Beschluss
 06.04.2022
 29.06.2022
 29.06.2022
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 152.221.131
 Inkrafttreten
@@ -1623,6 +1622,29 @@ Inkrafttreten
 01.05.2022
 01.09.2022
 01.09.2022
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
+01.05.2024
 
 Element
 Art. 13
@@ -1641,6 +1663,29 @@ Art. T1-4
 Art. T1-5
 Art. 5 Abs. 1, k
 Art. 5 Abs. 1, l
+Art. 1 Abs. 1, l
+Art. 4 Abs. 1, c
+Art. 4 Abs. 1, d
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a
+Art. 9 Abs. 2, a1
+Art. 13a Abs. 1, c
+Art. 13a Abs. 1, i
+Art. 14 Abs. 1, c
+Art. 14 Abs. 1, k
+Art. 16 Abs. 1
+Art. 16 Abs. 1, d
+Art. 16 Abs. 1, d1
+Art. 16 Abs. 1, d2
+Art. 16 Abs. 1, f
+Art. 16 Abs. 1, g
+Art. 16 Abs. 1, h
+Art. 16 Abs. 1, i
+Art. 16 Abs. 1, k
+Art. 16 Abs. 1, l
+Art. 16a Abs. 1, e
+Art. 16a Abs. 1, h
 
 Änderung
 aufgehoben
@@ -1659,6 +1704,29 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 21-119
@@ -1677,6 +1745,29 @@ BAG-Fundstelle
 22-037
 22-067
 22-067
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
+24-014
 
 152.221.131
 
@@ -1697,6 +1788,7 @@ Art. 1 Abs. 1, h
 Art. 1 Abs. 1, i1
 Art. 1 Abs. 1, j
 Art. 1 Abs. 1, k
+Art. 1 Abs. 1, l
 Art. 1 Abs. 1, l
 Art. 1 Abs. 1, m
 Art. 1 Abs. 1, m
@@ -1725,7 +1817,6 @@ Art. 3 Abs. 3
 Art. 3 Abs. 3
 Art. 3 Abs. 3, b
 Art. 3 Abs. 3, b
-Art. 3 Abs. 3, c
 
 Beschluss
 18.10.1995
@@ -1742,6 +1833,7 @@ Beschluss
 23.10.2019
 08.11.2017
 23.10.2019
+13.03.2024
 24.10.2012
 23.10.2019
 23.10.2019
@@ -1769,7 +1861,6 @@ Beschluss
 23.10.2019
 23.10.2019
 24.03.2021
-23.10.2019
 
 Inkrafttreten
 01.01.1996
@@ -1786,6 +1877,7 @@ Inkrafttreten
 01.01.2020
 01.01.2018
 01.01.2020
+01.05.2024
 01.01.2013
 01.01.2020
 01.01.2020
@@ -1813,7 +1905,6 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.07.2021
-01.01.2020
 
 Änderung
 Erstfassung
@@ -1833,24 +1924,11 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
 geändert
 eingefügt
+geändert
+geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
 geändert
@@ -1858,6 +1936,19 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 95-92
@@ -1874,6 +1965,7 @@ BAG-Fundstelle
 19-062
 17-053
 19-062
+24-014
 12-97
 19-062
 19-062
@@ -1901,16 +1993,18 @@ BAG-Fundstelle
 19-062
 19-062
 21-028
-19-062
 
 21
 Element
+Art. 3 Abs. 3, c
 Art. 3 Abs. 4
 Art. 3 Abs. 4
 Art. 3 Abs. 5
 Art. 4 Abs. 1
 Art. 4 Abs. 1, b
 Art. 4 Abs. 1, c
+Art. 4 Abs. 1, c
+Art. 4 Abs. 1, d
 Art. 4 Abs. 2
 Art. 5 Abs. 1
 Art. 5 Abs. 1, b
@@ -1944,21 +2038,21 @@ Art. 8 Abs. 2
 Art. 8a
 Art. 9
 Art. 9 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 Art. 9 Abs. 2, a
-Art. 9 Abs. 2, b
-Art. 9 Abs. 2, d
-Art. 9 Abs. 2, e
-Art. 9 Abs. 2, f
-Art. 10
 
 152.221.131
 Beschluss
+23.10.2019
 24.10.2012
 24.11.2021
 14.10.2009
 23.10.2019
 23.10.2019
 26.10.2011
+13.03.2024
+13.03.2024
 23.10.2019
 23.10.2019
 18.10.2000
@@ -1992,20 +2086,20 @@ Beschluss
 24.11.2021
 23.10.2019
 23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
+13.03.2024
+13.03.2024
 23.10.2019
 
 Inkrafttreten
+01.01.2020
 01.01.2013
 01.01.2022
 01.01.2010
 01.01.2020
 01.01.2020
 01.01.2012
+01.05.2024
+01.05.2024
 01.01.2020
 01.01.2020
 01.01.2001
@@ -2039,18 +2133,18 @@ Inkrafttreten
 01.01.2022
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.05.2024
+01.05.2024
 01.01.2020
 
 Änderung
+aufgehoben
 geändert
 geändert
 aufgehoben
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2089,17 +2183,17 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-Titel geändert
 
 BAG-Fundstelle
+19-062
 12-97
 21-119
 09-119
 19-062
 19-062
 11-129
+24-014
+24-014
 19-062
 19-062
 00-90
@@ -2133,15 +2227,19 @@ BAG-Fundstelle
 21-119
 19-062
 19-062
-19-062
-19-062
-19-062
-19-062
-19-062
+24-014
+24-014
 19-062
 
 152.221.131
 Element
+Art. 9 Abs. 2, a
+Art. 9 Abs. 2, a1
+Art. 9 Abs. 2, b
+Art. 9 Abs. 2, d
+Art. 9 Abs. 2, e
+Art. 9 Abs. 2, f
+Art. 10
 Art. 10
 Art. 10
 Art. 10 Abs. 1
@@ -2180,16 +2278,16 @@ Art. 13 Abs. 1
 Art. 13 Abs. 1, c
 Art. 13 Abs. 1, d
 Art. 13 Abs. 1, e
-Art. 13 Abs. 1, g
-Art. 13 Abs. 1, g
-Art. 13 Abs. 1, g1
-Art. 13 Abs. 1, g2
-Art. 13 Abs. 1, k
-Art. 13 Abs. 1, k
-Art. 13 Abs. 1, n
 
 22
 Beschluss
+13.03.2024
+13.03.2024
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 24.03.2021
 24.11.2021
 08.11.2017
@@ -2228,15 +2326,15 @@ Beschluss
 18.12.2013
 09.04.2008
 27.10.2010
-24.10.2012
-08.11.2017
-08.11.2017
-08.11.2017
-19.02.2014
-13.12.2017
-24.10.2012
 
 Inkrafttreten
+01.05.2024
+01.05.2024
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.07.2021
 01.01.2022
 01.01.2018
@@ -2275,62 +2373,62 @@ Inkrafttreten
 01.03.2014
 01.07.2008
 01.01.2011
-01.01.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.03.2014
-01.01.2018
-01.01.2013
 
 Änderung
-Titel geändert
-aufgehoben
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 Titel geändert
 Titel geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-aufgehoben
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
+Titel geändert
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 
 BAG-Fundstelle
+24-014
+24-014
+19-062
+19-062
+19-062
+19-062
+19-062
 21-028
 21-119
 17-053
@@ -2369,22 +2467,24 @@ BAG-Fundstelle
 14-17
 08-45
 10-108
-12-97
-17-053
-17-053
-17-053
-14-28
-17-069
-12-97
 
 23
 Element
+Art. 13 Abs. 1, g
+Art. 13 Abs. 1, g
+Art. 13 Abs. 1, g1
+Art. 13 Abs. 1, g2
+Art. 13 Abs. 1, k
+Art. 13 Abs. 1, k
+Art. 13 Abs. 1, n
 Art. 13 Abs. 1, o
 Art. 13 Abs. 1, p
 Art. 13 Abs. 1, q
 Art. 13 Abs. 1, q
 Art. 13a
+Art. 13a Abs. 1, c
 Art. 13a Abs. 1, h
+Art. 13a Abs. 1, i
 Art. 13a Abs. 1, l
 Art. 13a Abs. 2
 Art. 14
@@ -2394,10 +2494,12 @@ Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b1
 Art. 14 Abs. 1, b1
 Art. 14 Abs. 1, b2
+Art. 14 Abs. 1, c
 Art. 14 Abs. 1, e
 Art. 14 Abs. 1, h
 Art. 14 Abs. 1, i
 Art. 14 Abs. 1, i
+Art. 14 Abs. 1, k
 Art. 14 Abs. 1, k
 Art. 14 Abs. 1, k
 Art. 14 Abs. 1, l
@@ -2405,15 +2507,222 @@ Art. 15
 Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 1
+Art. 16 Abs. 1
 Art. 16 Abs. 1, a
 Art. 16 Abs. 1, b
 Art. 16 Abs. 1, c
 Art. 16 Abs. 1, d
+Art. 16 Abs. 1, d
+Art. 16 Abs. 1, d1
+Art. 16 Abs. 1, d2
+
+152.221.131
+Beschluss
+24.10.2012
+08.11.2017
+08.11.2017
+08.11.2017
+19.02.2014
+13.12.2017
+24.10.2012
+24.10.2012
+08.04.2009
+16.11.2011
+13.12.2017
+24.11.2021
+13.03.2024
+06.04.2022
+13.03.2024
+06.04.2022
+06.04.2022
+19.02.2014
+23.10.2019
+29.10.2008
+08.11.2017
+08.11.2017
+23.10.2019
+06.04.2022
+13.03.2024
+23.10.2019
+18.10.2000
+08.11.2017
+23.10.2019
+08.11.2017
+23.10.2019
+13.03.2024
+23.10.2019
+19.02.2014
+26.10.2011
+26.10.2011
+14.11.2018
+13.03.2024
+26.10.2011
+26.10.2011
+26.10.2011
+24.03.2021
+13.03.2024
+13.03.2024
+13.03.2024
+
+Inkrafttreten
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.03.2014
+01.01.2018
+01.01.2013
+01.01.2013
+01.07.2009
+01.03.2012
+01.01.2018
+01.01.2022
+01.05.2024
+01.05.2022
+01.05.2024
+01.05.2022
+01.05.2022
+01.03.2014
+01.01.2020
+01.01.2009
+01.01.2018
+01.01.2018
+01.01.2020
+01.05.2022
+01.05.2024
+01.01.2020
+01.01.2001
+01.01.2018
+01.01.2020
+01.01.2018
+01.01.2020
+01.05.2024
+01.01.2020
+01.03.2014
+01.01.2012
+01.01.2012
+01.01.2019
+01.05.2024
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2021
+01.05.2024
+01.05.2024
+01.05.2024
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+12-97
+17-053
+17-053
+17-053
+14-28
+17-069
+12-97
+12-97
+09-47
+12-2
+17-069
+21-119
+24-014
+22-037
+24-014
+22-037
+22-037
+14-28
+19-062
+08-122
+17-053
+17-053
+19-062
+22-037
+24-014
+19-062
+00-90
+17-053
+19-062
+17-053
+19-062
+24-014
+19-062
+14-28
+11-129
+11-129
+18-081
+24-014
+11-129
+11-129
+11-129
+21-027
+24-014
+24-014
+24-014
+
+152.221.131
+
+24
+
+Element
 Art. 16 Abs. 1, e
+Art. 16 Abs. 1, f
+Art. 16 Abs. 1, g
+Art. 16 Abs. 1, h
+Art. 16 Abs. 1, i
 Art. 16 Abs. 1, i
 Art. 16 Abs. 1, i
 Art. 16 Abs. 1, k
+Art. 16 Abs. 1, k
+Art. 16 Abs. 1, l
 Art. 16a
+Art. 16a Abs. 1, e
+Art. 16a Abs. 1, h
 Art. 16b
 Art. 17 Abs. 1, b
 Art. 17 Abs. 1, b
@@ -2424,201 +2733,6 @@ Art. 17 Abs. 1, e
 Art. 17 Abs. 1, f
 Art. 17 Abs. 1, g
 Art. 17 Abs. 1a
-
-152.221.131
-Beschluss
-24.10.2012
-08.04.2009
-16.11.2011
-13.12.2017
-24.11.2021
-06.04.2022
-06.04.2022
-06.04.2022
-19.02.2014
-23.10.2019
-29.10.2008
-08.11.2017
-08.11.2017
-23.10.2019
-06.04.2022
-23.10.2019
-18.10.2000
-08.11.2017
-23.10.2019
-08.11.2017
-23.10.2019
-23.10.2019
-19.02.2014
-26.10.2011
-26.10.2011
-14.11.2018
-26.10.2011
-26.10.2011
-26.10.2011
-24.03.2021
-26.10.2011
-14.11.2018
-24.03.2021
-14.11.2018
-23.10.2019
-23.10.2019
-19.02.2014
-23.10.2019
-23.10.2019
-23.10.2019
-24.11.2021
-22.10.2008
-19.02.2014
-23.10.2019
-08.11.2017
-
-Inkrafttreten
-01.01.2013
-01.07.2009
-01.03.2012
-01.01.2018
-01.01.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.03.2014
-01.01.2020
-01.01.2009
-01.01.2018
-01.01.2018
-01.01.2020
-01.05.2022
-01.01.2020
-01.01.2001
-01.01.2018
-01.01.2020
-01.01.2018
-01.01.2020
-01.01.2020
-01.03.2014
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2012
-01.07.2021
-01.01.2012
-01.01.2019
-01.07.2021
-01.01.2019
-01.01.2020
-01.01.2020
-01.03.2014
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2009
-01.03.2014
-01.01.2020
-01.01.2018
-
-Änderung
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-
-BAG-Fundstelle
-12-97
-09-47
-12-2
-17-069
-21-119
-22-037
-22-037
-22-037
-14-28
-19-062
-08-122
-17-053
-17-053
-19-062
-22-037
-19-062
-00-90
-17-053
-19-062
-17-053
-19-062
-19-062
-14-28
-11-129
-11-129
-18-081
-11-129
-11-129
-11-129
-21-027
-11-129
-18-081
-21-027
-18-081
-19-062
-19-062
-14-28
-19-062
-19-062
-19-062
-21-119
-08-119
-14-28
-19-062
-17-053
-
-152.221.131
-
-24
-
-Element
 Art. 17 Abs. 1a
 Art. 17 Abs. 1a
 Art. 17 Abs. 1a, a
@@ -2633,6 +2747,29 @@ Anhang 1
 Anhang 1
 
 Beschluss
+26.10.2011
+13.03.2024
+13.03.2024
+13.03.2024
+14.11.2018
+24.03.2021
+13.03.2024
+14.11.2018
+13.03.2024
+13.03.2024
+23.10.2019
+13.03.2024
+13.03.2024
+23.10.2019
+19.02.2014
+23.10.2019
+23.10.2019
+23.10.2019
+24.11.2021
+22.10.2008
+19.02.2014
+23.10.2019
+08.11.2017
 23.10.2019
 24.03.2021
 24.03.2021
@@ -2647,6 +2784,29 @@ Beschluss
 08.11.2017
 
 Inkrafttreten
+01.01.2012
+01.05.2024
+01.05.2024
+01.05.2024
+01.01.2019
+01.07.2021
+01.05.2024
+01.01.2019
+01.05.2024
+01.05.2024
+01.01.2020
+01.05.2024
+01.05.2024
+01.01.2020
+01.03.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2022
+01.01.2009
+01.03.2014
+01.01.2020
+01.01.2018
 01.01.2020
 01.07.2021
 01.07.2021
@@ -2673,6 +2833,29 @@ Anhang 1
 01.01.2022
 
 Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2691,6 +2874,29 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+11-129
+24-014
+24-014
+24-014
+18-081
+21-027
+24-014
+18-081
+24-014
+24-014
+19-062
+24-014
+24-014
+19-062
+14-28
+19-062
+19-062
+19-062
+21-119
+08-119
+14-28
+19-062
+17-053
 19-062
 21-028
 21-028
