@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.200"
 title: "Gesetz über die Register und das Meldewesen"
 lang: "de"
-version: "2021-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.200/versions/3288/show_as_json"
+version: "2024-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.200/versions/3411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Register und das Meldewesen \*
 
 (Register- und Meldegesetz, RMG)
 
-Vom 18.11.2008 (Stand 01.09.2021)
+Vom 18.11.2008 (Stand 01.05.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -224,7 +224,7 @@ beschliesst:
 
 <sup>4</sup> Anerkannte Landeskirchen und Kirchgemeinden dürfen die Daten von Angehörigen ihrer Konfession abrufen oder sich die entsprechenden Mutationen zustellen lassen. \*
 
-<sup>5</sup> Der für die Erstellung von Statistiken zuständigen kantonalen Behörde dürfen alle, auch besonders schützenswerte, Personendaten im Abrufverfahren bekannt gegeben werden, wenn die Voraussetzungen von § 19 IDAG eingehalten sind.
+<sup>5</sup> Dem Statistischen Amt werden alle, auch besonders schützenswerte, Personendaten im Abrufverfahren bekannt gegeben. \*
 
 <sup>6</sup> Der Zugriff auf das kantonale Einwohnerregister ist unentgeltlich. \*
 
@@ -378,6 +378,7 @@ Schmid
 | 17.09.2019 | 01.09.2021 | § 25a | eingefügt | 2021/09-01 |
 | 17.09.2019 | 01.09.2021 | § 26 Abs. 1 | geändert | 2021/09-01 |
 | 17.09.2019 | 01.09.2021 | § 29a | eingefügt | 2021/09-01 |
+| 28.11.2023 | 01.05.2024 | § 21 Abs. 5 | geändert | 2024/03-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -428,6 +429,7 @@ Schmid
 | § 20 Abs. 1, lit. d) | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
 | § 21 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
 | § 21 Abs. 4 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 21 Abs. 5 | 28.11.2023 | 01.05.2024 | geändert | 2024/03-05 |
 | § 21 Abs. 6 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
 | § 22 Abs. 4 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
 | § 22 Abs. 5 | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
