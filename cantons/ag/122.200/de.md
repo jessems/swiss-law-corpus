@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.200"
 title: "Gesetz über die Register und das Meldewesen"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/225161/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/239238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1413"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Register und das Meldewesen * (Register- und
 Meldegesetz, RMG)
-Vom 18. November 2008 (Stand 1. September 2021)
+Vom 18. November 2008 (Stand 1. Mai 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 8–12 und 21 Abs. 1 des Bundesgesetzes über die Harmonisierung der
@@ -284,9 +284,8 @@ auf alle ihre eigene Gemeinde betreffenden Daten Zugriff nehmen und diese auf ei
 durch ausdrückliche gesetzliche Vorschrift erlaubt ist.
 4 Anerkannte Landeskirchen und Kirchgemeinden dürfen die Daten von Angehörigen
 ihrer Konfession abrufen oder sich die entsprechenden Mutationen zustellen lassen. *
-5 Der für die Erstellung von Statistiken zuständigen kantonalen Behörde dürfen alle,
-auch besonders schützenswerte, Personendaten im Abrufverfahren bekannt gegeben
-werden, wenn die Voraussetzungen von § 19 IDAG eingehalten sind.
+5 Dem Statistischen Amt werden alle, auch besonders schützenswerte, Personendaten
+im Abrufverfahren bekannt gegeben. *
 6 Der Zugriff auf das kantonale Einwohnerregister ist unentgeltlich. *
 § 22
 b) An Dritte
@@ -296,15 +295,13 @@ Daten über Einzelpersonen, deren Wohnsitz nicht bekannt ist,
 b)
 Daten über nach bestimmten Kriterien geordnete Personengruppen mehrerer
 Gemeinden.
-
+2 Für die Datenbekanntgabe nach Absatz 1 lit. b ist § 16 Abs. 2 IDAG analog anzuwenden. Im Übrigen richten sich die Voraussetzungen und das Verfahren nach den
+Vorschriften des IDAG.
 7
 
 122.200
-2 Für die Datenbekanntgabe nach Absatz 1 lit. b ist § 16 Abs. 2 IDAG analog anzu-
-
-wenden. Im Übrigen richten sich die Voraussetzungen und das Verfahren nach den
-Vorschriften des IDAG.
 3 Allfällige Datensperren in den kommunalen Einwohnerregistern gelten auch für das
+
 kantonale Einwohnerregister.
 4 Der Regierungsrat regelt durch Verordnung den Bezug von Gebühren durch das zuständige Departement. Die maximale Gebühr für eine Einzelauskunft beträgt Fr. 20.–,
 für Listenauskünfte Fr. –.10 pro Person, mindestens jedoch Fr. 100.–. *
@@ -324,7 +321,8 @@ GWR. *
 2…*
 § 25
 Gebühren und Kosten
-1 Der Regierungsrat regelt durch Verordnung den Bezug von Gebühren durch die Gemeinde. Die maximale Gebühr für eine Einzelauskunft oder Bescheinigung beträgt
+1
+Der Regierungsrat regelt durch Verordnung den Bezug von Gebühren durch die Gemeinde. Die maximale Gebühr für eine Einzelauskunft oder Bescheinigung beträgt
 Fr. 20.–, für Listenauskünfte Fr. –.10 pro Person, mindestens jedoch Fr. 50.–. *
 2 Anmeldungen und Auskünfte gemäss den §§ 7–13 sind unentgeltlich.
 § 25a * Ermässigung oder Erlass von Gebühren
@@ -389,8 +387,8 @@ Inkrafttreten: 1. Mai 2009 1)
 RRB vom 11. März 2009
 
 122.200
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 27.06.2017
 17.09.2019
 17.09.2019
@@ -445,6 +443,7 @@ Beschlussdatum
 17.09.2019
 17.09.2019
 17.09.2019
+28.11.2023
 
 Inkrafttreten
 01.01.2018
@@ -501,6 +500,7 @@ Inkrafttreten
 01.09.2021
 01.09.2021
 01.09.2021
+01.05.2024
 
 Element
 § 15a
@@ -557,6 +557,7 @@ Erlasstitel
 § 25a
 § 26 Abs. 1
 § 29a
+§ 21 Abs. 5
 
 Änderung
 eingefügt
@@ -613,6 +614,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 2017/9-09
@@ -669,6 +671,7 @@ AGS Fundstelle
 2021/09-01
 2021/09-01
 2021/09-01
+2024/03-05
 
 11
 
@@ -719,6 +722,7 @@ Erlasstitel
 § 20 Abs. 1, lit. d)
 § 21 Abs. 1
 § 21 Abs. 4
+§ 21 Abs. 5
 § 21 Abs. 6
 § 22 Abs. 4
 § 22 Abs. 5
@@ -732,7 +736,7 @@ Erlasstitel
 
 12
 
-Beschlussdatum
+Beschluss
 17.09.2019
 17.09.2019
 17.09.2019
@@ -777,6 +781,7 @@ Beschlussdatum
 17.09.2019
 17.09.2019
 17.09.2019
+28.11.2023
 17.09.2019
 17.09.2019
 17.09.2019
@@ -833,6 +838,7 @@ Inkrafttreten
 01.09.2021
 01.09.2021
 01.09.2021
+01.05.2024
 01.09.2021
 01.09.2021
 01.09.2021
@@ -891,6 +897,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -945,6 +952,7 @@ AGS Fundstelle
 2021/09-01
 2021/09-01
 2021/09-01
+2024/03-05
 2021/09-01
 2021/09-01
 2021/09-01
