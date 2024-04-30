@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "935.31.1"
 title: "RÈGLEMENT d'exécution de la loi du 26 mars 2002 sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/219284/fr"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/250277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23539"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2022 (Actuelle)
-Document généré le : 29.06.2022
+Entrée en vigueur dès le 01.05.2024 jusqu'au 28.02.2025 (Actuelle)
+Document généré le : 21.01.2025
 
 RÈGLEMENT
 935.31.1
@@ -158,7 +158,7 @@ d'exploitation.
 [B] Voir l'organigramme de l'Etat de Vaud
 [D] Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes
 
-d’exploitation (RS 910.91)
+d'exploitation, RS 910.91
 
 Art. 7
 
@@ -633,7 +633,7 @@ autorisée et figurera sur la licence.
 
 Art. 38
 
-Installations sanitaires 1, 4
+Installations sanitaires 1, 4, 6
 
 1 Chaque établissement au bénéfice d'une licence au sens de l'article 4 de la loi[A] doit être doté d'un
 
@@ -647,9 +647,9 @@ titre III de la loi, accueillant plus de 20 personnes, doit être pourvu de deux
 l'un pour les femmes et l'autre pour les hommes, l'un des deux devant être accessible aux personnes
 handicapées. La municipalité peut prévoir des normes plus strictes.
 1ter Sont réservées les dispositions applicables aux installations sanitaires pour le personnel.
-1quater Les établissements bénéficiant d'une licence de restauration mobile ne sont pas soumis au
+1quater Les établissements bénéficiant d'une licence particulière de restauration mobile, ainsi que les
 
-présent article.
+capites de vignes, ne sont pas soumis au présent article.
 
 2 La clientèle doit pouvoir accéder aux sanitaires directement depuis l'établissement, sans avoir à
 
@@ -671,9 +671,11 @@ d'exploiter est prohibée.
 
 1
 4
+6
 
 Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
 Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
+Modifié par le règlement du 24.04.2024 entré en vigueur le 01.05.2024
 
 10
 
