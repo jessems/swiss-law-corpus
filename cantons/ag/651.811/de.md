@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.811"
 title: "Verordnung über die Amtshilfe der Steuerbehörden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/193725/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/241674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1837"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Amtshilfe der Steuerbehörden (VAS)
-Vom 6. November 2019 (Stand 1. Januar 2020)
+Vom 6. November 2019 (Stand 1. Mai 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 171 Abs. 1bis des Steuergesetzes (StG) vom 15. Dezember 1998 1),
@@ -35,7 +35,8 @@ Grundlage,
 c)
 Vorliegen einer generellen Ermächtigung gemäss § 3.
 2
-Ist keine der unter Absatz 1 genannten Voraussetzungen erfüllt, entscheidet das Departement Finanzen und Ressourcen gemäss § 171 Abs. 2 StG über Amtshilfegesuche.
+Ist keine der unter Absatz 1 genannten Voraussetzungen erfüllt, entscheidet das
+Departement Finanzen und Ressourcen gemäss § 171 Abs. 2 StG über Amtshilfegesuche.
 § 3
 Generelle Ermächtigung zur Leistung von Amtshilfe
 1
@@ -50,7 +51,6 @@ Amtshilfe leisten.
 SAR 651.100
 
 * Änderungstabellen am Schluss des Erlasses
-2019/7-16
 
 1
 
@@ -76,7 +76,57 @@ TRIVIGNO
 2
 
 651.811
-Anhang 1 1 (Stand 1. Januar 2020)
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.11.2019
+27.03.2024
+
+Inkrafttreten
+01.01.2020
+01.05.2024
+
+Element
+Erlass
+Anhang 1
+
+Änderung
+Erstfassung
+Inhalt geändert
+
+AGS Fundstelle
+2019/7-16
+2024/03-12
+
+3
+
+651.811
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Anhang 1
+
+4
+
+Beschluss
+06.11.2019
+27.03.2024
+
+Inkrafttreten
+01.01.2020
+01.05.2024
+
+Änderung
+Erstfassung
+Inhalt geändert
+
+AGS Fundstelle
+2019/7-16
+2024/03-12
+
+651.811
+Anhang 1 1 (Stand 1. Mai 2024)
 
 Generelle Ermächtigung zur Leistung von Amtshilfe (§ 3 Abs. 1)
 Behörde
@@ -154,7 +204,7 @@ SAR 651.271
 5. Departement
 Finanzen und
 Ressourcen,
-Statistik Aargau
+Statistisches Amt
 6. Handelsregisteramt
 
 7. Zuständige
