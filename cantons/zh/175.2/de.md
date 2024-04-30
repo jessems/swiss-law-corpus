@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2022-10-01"
-source: "https://zh.odat.ch/cc/175.2-118.html"
+version: "2024-05-01"
+source: "https://zh.odat.ch/cc/175.2-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -814,31 +814,44 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 # Fünfter Abschnitt: Die Ombudsperson[^3][^32]
 
-###### § 87 Wahl
+###### § 87[^49] Wahl und Stellung
 
-<sup>1</sup> Der Kantonsrat wählt die kantonale Ombudsperson und ihre Ersatzleute für eine Amtsdauer von vier Jahren.[^32] Er bestimmt die Zahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson[^32] und die Entschädigung der Ersatzleute.
+<sup>1</sup> Der Kantonsrat wählt die Ombudsperson und ihre Stellvertretung für eine Amtsdauer von vier Jahren. Die Stellvertretung ist der Ombudsperson in der Funktion gleichgestellt.
 
-<sup>2</sup> Die Ersatzleute amten als Stellvertretung der Ombudsperson. Sie unterstützen diese beim Abbau der Geschäftslast oder wenn die Ombudsperson ihre Obliegenheiten nicht rechtzeitig erfüllen kann.[^49]
+<sup>2</sup> Die Ombudsperson ist unabhängig. Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.[^50][^51]
 
-<sup>3</sup> Die Ombudsperson ist unabhängig. Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.[^50][^51]
+<sup>3</sup> Der Kantonsrat kann die Ombudsperson und ihre Stellvertretung bei schwerwiegenden Amtspflichtverletzungen oder bei fachlichem Ungenügen auf Antrag seiner Geschäftsleitung vor Ablauf der Amtsdauer abwählen. Für diesen Beschluss ist eine Mehrheit von zwei Dritteln der Mitglieder des Kantonsrates erforderlich.
 
-###### § 87a[^52] Controlling und Rechnungslegung, Ausgabenbewilligung
+###### § 87a[^49] Personalrechtliche Stellung
 
-<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^53] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Auf die Ombudsperson und ihre Stellvertretung sind die personalrechtlichen Bestimmungen sinngemäss anwendbar, insbesondere über
+
+- a. die Lohnauszahlung,
+- b. die Ausrichtung von Familienzulagen,
+- c. die Rechte und Pflichten bei Elternschaft, Krankheit und Unfall,
+- d. den Rechtsschutz.
+
+<sup>2</sup> Der Lohn der Ombudsperson und der Stellvertretung entspricht dem Höchstbetrag der Lohnklasse 27 der kantonalen Angestellten. Der Lohn der Stellvertretung berechnet sich nach ihrer zeitlichen Beanspruchung.
+
+###### § 88[^49] Sitz und Organisation
+
+<sup>1</sup> Die Ombudsstelle hat ihren Sitz in Zürich.
+
+<sup>2</sup> Die Ombudsperson ist für die Anstellungen und Beförderungen des Personals der Ombudsstelle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Auf das Personal der Ombudsstelle findet das Personalrecht des Kantons Anwendung.
+
+<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^10] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^52]
+
+<sup>4</sup> Der Kanton wird gegenüber der Ombudsperson durch die Geschäftsleitung des Kantonsrates vertreten.
+
+###### § 88a[^53][^54] Controlling und Rechnungslegung, Ausgabenbewilligung
+
+<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^55] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 <sup>2</sup> Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
 
-<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^53] gelten sinngemäss.
+<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^55] gelten sinngemäss.
 
-###### § 88 Sitz und Organisation
-
-<sup>1</sup> Der Kantonsrat bestimmt den Amtssitz der Ombudsperson[^32].
-
-<sup>2</sup> Die Ombudsperson[^32] bestellt ihre Kanzlei im Rahmen des vom Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
-
-<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^10] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^54]
-
-###### § 89[^55] Aufgabenbereich – a. Grundsatz
+###### § 89[^56] Aufgabenbereich – a. Grundsatz
 
 <sup>1</sup> Die Ombudsperson prüft, ob die Behörden und Verwaltungseinheiten des Kantons und der Bezirke nach Recht und Billigkeit verfahren.
 
@@ -849,10 +862,9 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 ###### § 90 b. Ausnahmen
 
-Der Überprüfung durch die Ombudsperson[^32] sind entzogen: a.[^56]
+Der Überprüfung durch die Ombudsperson[^32] sind entzogen:
 
-der Kantonsrat und die Kirchensynoden;
-
+- a. [^57] der Kantonsrat und die Kirchensynoden;
 - b. die Behörden mit richterlicher Unabhängigkeit, soweit sie nicht im Bereich der Justizverwaltung tätig sind;
 - c. andere Behörden
   - hinsichtlich Vorbereitung, Erlass, Änderung, Aufhebung und Genehmigung allgemein verbindlicher Anordnungen,
@@ -886,11 +898,11 @@ Die Ombudsperson[^32] ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer �
 
 <sup>1</sup> Die Inanspruchnahme der Ombudsperson[^32] ist unentgeltlich.
 
-<sup>2</sup> Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.[^54]
+<sup>2</sup> Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.[^52]
 
-<sup>3</sup> Die Höhe der jährlichen Beteiligung beträgt höchstens Fr. 1 pro Einwohnerin oder Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Einwohnerzahl aller Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.[^49]
+<sup>3</sup> Die Höhe der jährlichen Beteiligung beträgt höchstens Fr. 1 pro Einwohnerin oder Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Einwohnerzahl aller Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.[^58]
 
-<sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.[^54]
+<sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.[^52]
 
 ###### § 94a e. Schweigepflicht
 
@@ -901,7 +913,7 @@ Die Ombudsperson[^32] ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer �
 - a. die betroffene Person einverstanden ist oder
 - b. schwerwiegende öffentliche oder private Interessen überwiegen, die eine Weitergabe von Informationen rechtfertigen.
 
-###### § 94b[^12][^57] Personalrechtliche und administrative Belange
+###### § 94b[^12][^59] Personalrechtliche und administrative Belange
 
 Gegen Anordnungen der Ombudsperson in eigenen personalrechtlichen oder administrativen Belangen kann bei der Verwaltungsdelegation[^17] der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 
@@ -913,17 +925,15 @@ Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften früherer Gese
 
 ###### § 96 b. Gesetz über die Streitigkeiten im Verwaltungsfach und über die Konflikte
 
-Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom
-
--
+Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom 23. Juni 1831 werden aufgehoben.
 
 ###### § 97 c. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^58]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^60]
 
 ###### § 98 d. Armenfürsorgegesetz
 
-Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^58]
+Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^60]
 
 ###### § 99 e. Steuergesetze
 
@@ -933,7 +943,7 @@ Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeänd
 
 ###### § 100 f. Verschiedene Gesetze
 
-Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^58]
+Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^60]
 
 ###### § 101 Übergangsbestimmungen – a. Anhängige Verfahren
 
@@ -970,6 +980,12 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 <sup>1</sup> Bei unbenütztem Ablauf der Referendumsfrist vor dem 8. November 2017 tritt die Gesetzesänderung am 1. Januar 2018 in Kraft.
 
 <sup>2</sup> In den übrigen Fällen entscheidet der Regierungsrat über den Zeitpunkt des Inkrafttretens.
+
+# Übergangsbestimmung zur Änderung vom 12. Dezember 2022
+
+(OS 79, 157)
+
+Tritt die Änderung während der laufenden Amtsdauer der Ombudsperson in Kraft, bleibt bis zum Ende der laufenden Amtsdauer das bisherige Recht anwendbar.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^2]: OS 40, 546 und GS I, 342.
@@ -1019,28 +1035,30 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^46]: Fassung gemäss G vom 14. März 2022 (OS 77, 424; ABl 2021-04-30). In Kraft seit 1. Oktober 2022.
 [^47]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 [^48]: LS 631.1; LS 632.1.
-[^49]: Fassung gemäss G vom 26. Februar 2018 (OS 73, 354; ABl 2017-04-28). In Kraft seit 1. Januar 2019.
+[^49]: Fassung gemäss KRB über die Angleichung der rechtlichen Bestimmungen zur Ombudsperson, der Leiterin oder des Leiters der Finanzkontrolle und der oder des Beauftragten für den Datenschutz vom 12. Dezember 2022 (OS 79, 157; ABl 2022-07-15). In Kraft seit 1. Mai 2024.
 [^50]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^51]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
-[^52]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^53]: LS 611.
-[^54]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^55]: Fassung gemäss G vom 19. März 2018 (OS 73, 363; ABl 2016-07-15). In Kraft seit 1. Oktober 2018.
-[^56]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^57]: Nummerierung gemäss G vom 26. Februar 2018 (OS 73, 354; ABl 2017-04-28). In Kraft seit 1. Januar 2019.
-[^58]: Text siehe OS 40, 566 ff.
-[^59]: Inkrafttreten: 1. Mai 1960 (OS 40, 593).
-[^60]: LS 151.
-[^61]: LS 230.
-[^62]: LS 413.30.
-[^63]: LS 700.1.
-[^64]: LS 711.1.
-[^65]: LS 712.1.
-[^66]: LS 732.1.
-[^67]: SR 721.80.
-[^68]: SR 832.10.
-[^69]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
-[^70]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^71]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^72]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September 2012.
-[^73]: Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+[^52]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^53]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^54]: Nummerierung gemäss KRB über die Angleichung der rechtlichen Bestimmungen zur Ombudsperson, der Leiterin oder des Leiters der Finanzkontrolle und der oder des Beauftragten für den Datenschutz vom 12. Dezember 2022 (OS 79, 157; ABl 2022-07-15). In Kraft seit 1. Mai 2024.
+[^55]: LS 611.
+[^56]: Fassung gemäss G vom 19. März 2018 (OS 73, 363; ABl 2016-07-15). In Kraft seit 1. Oktober 2018.
+[^57]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^58]: Fassung gemäss G vom 26. Februar 2018 (OS 73, 354; ABl 2017-04-28). In Kraft seit 1. Januar 2019.
+[^59]: Nummerierung gemäss G vom 26. Februar 2018 (OS 73, 354; ABl 2017-04-28). In Kraft seit 1. Januar 2019.
+[^60]: Text siehe OS 40, 566 ff.
+[^61]: Inkrafttreten: 1. Mai 1960 (OS 40, 593).
+[^62]: LS 151.
+[^63]: LS 230.
+[^64]: LS 413.30.
+[^65]: LS 700.1.
+[^66]: LS 711.1.
+[^67]: LS 712.1.
+[^68]: LS 732.1.
+[^69]: SR 721.80.
+[^70]: SR 832.10.
+[^71]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
+[^72]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^73]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^74]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September 2012.
+[^75]: Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
