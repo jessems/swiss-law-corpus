@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/673"
 title: "Ordinanza del 13 novembre 2019 riguardante l'inventario federale degli insediamenti svizzeri da proteggere (OISOS)"
 short: "OISOS"
 lang: "it"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2019-673-20230401-it-xml-5.xml"
+version: "2024-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20240501/it/xml/fedlex-data-admin-ch-eli-cc-2019-673-20240501-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>riguardante l’inventario federale degli <br>insediamenti svizzer
 
 (OISOS)
 
-del 13 novembre 2019 (Stato 1° aprile 2023)
+del 13 novembre 2019 (Stato 1° maggio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -482,15 +482,14 @@ Allegato 1
 | FR | 5939 | Broc-Fabrique (Broc) | cas particulier |
 | FR | 5940 | Broc-Vieille Cure (Broc) | cas particulier |
 | FR | 1604 | Bulle | petite ville/bourg |
-| FR | 1458 | Bussy | village |
+| FR | 1458 | Bussy (Estavayer) | village |
 | FR | 1773 | Châtel-Saint-Denis | petite ville/bourg |
 | FR | 1467 | Chavannes-les-Forts (Siviriez) | village |
 | FR | 1608 | Corbières | cas particulier |
 | FR | 1734 | Cressier | village |
-| FR | 1477 | Dompierre | village |
 | FR | 1613 | Estavannens (Bas-Intyamon) | village |
-| FR | 1484 | Estavayer-le-Lac | petite ville/bourg |
-| FR | 1491 | Font (Font, Châbles) | cas particulier |
+| FR | 1484 | Estavayer-le-Lac (Estavayer) | petite ville/bourg |
+| FR | 1491 | Font (Estavayer, Cheyres-Châbles) | cas particulier |
 | FR | 1675 | Fribourg/Freiburg | ville |
 | FR | 1497 | Galmis (Düdingen) | Weiler |
 | FR | 1615 | Grandvillard | village |
@@ -503,7 +502,6 @@ Allegato 1
 | FR | 1621 | Lessoc (Haut-Intyamon) | village |
 | FR | 1751 | Lurtigen | Dorf |
 | FR | 1517 | Mézières | village |
-| FR | 1520 | Montagny-les-Monts (Montagny) | cas particulier |
 | FR | 1625 | Montbovon (Haut-Intyamon) | cas particulier |
 | FR | 1755 | Môtier (Haut-Vully) | village |
 | FR | 1756 | Muntelier | Dorf |
@@ -529,8 +527,9 @@ Allegato 1
 | FR | 1645 | Villars-sous-Mont (Bas-Intyamon) | village |
 | FR | 1715 | Villars-sur-Marly (Pierrafortscha) | hameau |
 | FR | 1646 | Villarvolard | village |
+| FR | 6291 | Vallon de l’Arbogne (Montagny) | cas particulier |
 | FR | 1648 | Vuippens (Marsens) | cas particulier |
-| FR | 1589 | Vuissens | village |
+| FR | 1589 | Vuissens (Estavayer) | village |
 | GE | 6283 | Avanchets, Les (Vernier) | cas particulier |
 | GE | 1802 | Avully | village |
 | GE | 1812 | Carouge | ville |
@@ -570,19 +569,19 @@ Allegato 1
 | GR | 1950 | Bergün/Bravuogn (Bergün Filisur) | vitg |
 | GR | 1951 | Bever | vitg |
 | GR | 1953 | Bodio/Cauco (Cauco) | villaggio |
-| GR | 2319 | Bondo | villaggio |
-| GR | 2320 | Borgonovo (Stampa) | villaggio |
+| GR | 6292 | Bondo (Bregaglia) | villaggio |
+| GR | 2320 | Borgonovo (Bregaglia) | villaggio |
 | GR | 1956 | Braggio con Aira, Mezzana, Miaddi, Oer, Refontana, Stabbio (Braggio) | villaggio |
 | GR | 1960 | Brün (Valendas) | Weiler |
 | GR | 1934 | Calfreisen (Arosa) | Weiler |
 | GR | 1977 | Cantone (Poschiavo) | casale/piccolo villaggio |
-| GR | 2322 | Castasegna | villaggio |
+| GR | 2322 | Castasegna (Bregaglia) | villaggio |
 | GR | 1983 | Castrisch | vitg |
 | GR | 1984 | Cavaione (Brusio) | caso particolare |
 | GR | 1985 | Cavardiras (Disentis/Mustér) | fracziun |
 | GR | 1991 | Chur | Stadt |
 | GR | 1993 | Cinuos-chel (S-chanf) | fracziun |
-| GR | 2323 | Coltura (Stampa) | villaggio |
+| GR | 2323 | Coltura (Bregaglia) | villaggio |
 | GR | 2008 | Curaglia (Medel (Lucmagn)) | vitg |
 | GR | 2019 | Degen/Igels | vitg |
 | GR | 2023 | Disla (Disentis/Mustér) | fracziun |
@@ -621,7 +620,7 @@ Allegato 1
 | GR | 2153 | Pontresina | cas spezial |
 | GR | 2155 | Poschiavo | villaggio urbanizzato |
 | GR | 2159 | Präz (Cazis) | Dorf |
-| GR | 2326 | Promontogno (Bondo) | villaggio |
+| GR | 2326 | Promontogno (Bregaglia) | villaggio |
 | GR | 2161 | Punt, La (La Punt Chamues-ch) | cas spezial |
 | GR | 2163 | Putz (Luzein) | Weiler |
 | GR | 2171 | Reichenau (Tamins) | Spezialfall |
@@ -646,10 +645,10 @@ Allegato 1
 | GR | 2225 | Sent (Scuol) | vitg urban |
 | GR | 2231 | Sils im Domleschg | Verstädtertes Dorf |
 | GR | 2234 | Soazza | villaggio |
-| GR | 2328 | Soglio | villaggio |
+| GR | 2328 | Soglio (Bregaglia) | villaggio |
 | GR | 2237 | Splügen (Rheinwald) | Dorf |
 | GR | 6289 | St. Luzisteig, Alte Zollstation <br>(Fläsch, Maienfeld) | Spezialfall |
-| GR | 2330 | Stampa | villaggio |
+| GR | 2330 | Stampa (Bregaglia) | villaggio |
 | GR | 2248 | Strassberg (Arosa) | Spezialfall |
 | GR | 2249 | Stugl/Stuls (Bergün Filisur) | fracziun |
 | GR | 2251 | Somvix | vitg |
@@ -663,7 +662,7 @@ Allegato 1
 | GR | 2283 | Tschlin (Valsot) | vitg |
 | GR | 2295 | Valendas | Dorf |
 | GR | 2300 | Villa | vitg |
-| GR | 2331 | Vicosoprano | villaggio |
+| GR | 2331 | Vicosoprano (Bregaglia) | villaggio |
 | GR | 2305 | Vnà (Valsot) | vitg |
 | GR | 2306 | Vrin | vitg |
 | GR | 2309 | Waltensburg | vitg |
