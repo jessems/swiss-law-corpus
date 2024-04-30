@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221447/de"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/250308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 1
 
@@ -129,7 +129,7 @@ den Akten zu vermerken und zu begründen.
 ohne Verletzung der zu schützenden Interessen möglich ist. Bei mündlicher Bekanntgabe ist ein Protokoll zu erstellen, das derjenige zu
 unterzeichnen hat, der die Einsicht verlangt.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 3
 
@@ -219,7 +219,7 @@ einer Frist
 ablauf gestelltes Gesuch hin erstreckt werden, wenn ausreichende
 Gründe hiefür dargetan und soweit möglich belegt werden.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 5
 
@@ -311,7 +311,7 @@ gen,
 b. unrechtmässiges Verweigern oder Verzögern einer anfechtbaren
 Anordnung,
 c. Handlungen staatlicher Organe, welche die politische Stimmberechtigung der Bürgerinnen und Bürger oder Volkswahlen oder Volksabstimmungen betreffen (Stimmrechtssachen),
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 7
 
@@ -405,7 +405,7 @@ schutzwürdiges Interesse an deren Aufhebung oder Änderung
 haben,
 b. die Verletzung von Garantien rügen, die ihnen die Kantons- oder
 Bundesverfassung gewährt,
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 9
 
@@ -502,7 +502,7 @@ zu seinem Nachteil abändern.
 
 Allgemeinen
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 11
 
@@ -588,7 +588,7 @@ Rekurs anfechtbar.
 3 In dringlichen Fällen kann von einer Zwangsandrohung abgesehen
 werden.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 13
 
@@ -683,7 +683,7 @@ d. bei Streitigkeiten betreffend
 2 In Fällen von grundsätzlicher Bedeutung kann die Entscheidung
 einer Kammer übertragen werden.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 15
 
@@ -779,7 +779,7 @@ der Kindes- und Erwachsenenschutzkreise.
 e. gegen Anordnungen des Verkehrsrates über die Ausgestaltung
 der Grundversorgung und die Festlegung der übrigen Verkehrsangebote,
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 17
 
@@ -875,7 +875,7 @@ Zivilprozessordnung27 über das Beweisverfahren sind sinngemäss anzuwenden.
 § 61. Sind Beweise erhoben worden, so erhalten die am Be- f. Schlussschwerdeverfahren Beteiligten Gelegenheit, sich hiezu mündlich vor verhandlung
 dem Gericht oder schriftlich zu äussern.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 19
 
@@ -976,7 +976,7 @@ deren erstinstanzliche Beurteilung durch ein Gericht vorschreibt.
 § 82.51, 60 Der Kanton und die Gemeinden können für Streitigkei- Schiedsgericht
 ten aus Verträgen, die Gemeinden verschiedener Kantone abgeschlossen haben, Schiedsgerichte vereinbaren.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 21
 
@@ -1051,29 +1051,25 @@ es bestimmt.
 Anordnung aufhebt und eine neue erlässt.
 
 Fünfter Abschnitt: Die Ombudsperson34, 35
-§ 87. 1 Der Kantonsrat wählt die kantonale Ombudsperson und Wahl
-ihre Ersatzleute für eine Amtsdauer von vier Jahren.35 Er bestimmt die
-Zahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson35
-und die Entschädigung der Ersatzleute.
-2 Die Ersatzleute amten als Stellvertretung der Ombudsperson. Sie
-unterstützen diese beim Abbau der Geschäftslast oder wenn die Ombudsperson ihre Obliegenheiten nicht rechtzeitig erfüllen kann.67
-3 Die Ombudsperson ist unabhängig. Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.46, 56
-§ 87 a.45 1 Die Ombudsperson ist dem Gesetz über Controlling Controlling und
-und Rechnungslegung (CRG)17 und den Ausführungserlassen des Re- Rechnungslegung, Ausgagierungsrates zu diesem Gesetz unterstellt.
-benbewilligung
-2 Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat
-jährlich eine Übersicht über die Entwicklung der Leistungen und
-Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
-3 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG17 gelten sinngemäss.
-§ 88.
-son35.
+§ 87.74 1 Der Kantonsrat wählt die Ombudsperson und ihre Stell- Wahl und
+vertretung für eine Amtsdauer von vier Jahren. Die Stellvertretung ist Stellung
+der Ombudsperson in der Funktion gleichgestellt.
+2 Die Ombudsperson ist unabhängig. Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.46, 56
+3 Der Kantonsrat kann die Ombudsperson und ihre Stellvertretung
+bei schwerwiegenden Amtspflichtverletzungen oder bei fachlichem Ungenügen auf Antrag seiner Geschäftsleitung vor Ablauf der Amtsdauer
+abwählen. Für diesen Beschluss ist eine Mehrheit von zwei Dritteln
+der Mitglieder des Kantonsrates erforderlich.
+§ 87 a.74 1 Auf die Ombudsperson und ihre Stellvertretung sind die Personalrechtpersonalrechtlichen Bestimmungen sinngemäss anwendbar, insbeson- liche Stellung
+dere über
+a. die Lohnauszahlung,
+b. die Ausrichtung von Familienzulagen,
+c. die Rechte und Pflichten bei Elternschaft, Krankheit und Unfall,
+d. den Rechtsschutz.
+2 Der Lohn der Ombudsperson und der Stellvertretung entspricht
+dem Höchstbetrag der Lohnklasse 27 der kantonalen Angestellten. Der
+Lohn der Stellvertretung berechnet sich nach ihrer zeitlichen Beanspruchung.
 
-1. 10. 22 - 118
-
-1
-
-Der Kantonsrat bestimmt den Amtssitz der Ombudsper- Sitz und
-Organisation
+1. 7. 24 - 125
 
 23
 
@@ -1081,12 +1077,27 @@ Organisation
 
 Verwaltungsrechtspflegegesetz (VRG)
 
-2 Die Ombudsperson35 bestellt ihre Kanzlei im Rahmen des vom
-Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die
-Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
+Sitz und
+Organisation
+
+§ 88.74 1 Die Ombudsstelle hat ihren Sitz in Zürich.
+2 Die Ombudsperson ist für die Anstellungen und Beförderungen
+des Personals der Ombudsstelle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Auf das Personal der Ombudsstelle findet
+das Personalrecht des Kantons Anwendung.
 3 Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4
 KV3 in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr
 nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.43
+4 Der Kanton wird gegenüber der Ombudsperson durch die Geschäftsleitung des Kantonsrates vertreten.
+
+Controlling und
+Rechnungslegung, Ausgabenbewilligung
+
+§ 88 a.45, 75 1 Die Ombudsperson ist dem Gesetz über Controlling
+und Rechnungslegung (CRG)17 und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+2 Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat
+jährlich eine Übersicht über die Entwicklung der Leistungen und
+Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
+3 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG17 gelten sinngemäss.
 
 Aufgabenbereich
 a. Grundsatz
@@ -1112,32 +1123,25 @@ Genehmigung allgemein verbindlicher Anordnungen,
 Rechtsverzögerung und andern Verletzungen von Amtspflichten.
 48
 
-Verfahren
-a. Einleitung
-
-§ 91. 1 Die Ombudsperson35 wird auf Beschwerde eines an der
-Überprüfung rechtlich oder tatsächlich Interessierten hin tätig. Die
-Überprüfung kann sich auf eine laufende oder abgeschlossene Angelegenheit beziehen.
-2 Sie kann auch von sich aus tätig werden.
-
-b. Erhebungen
-
-§ 92. 1 Die Ombudsperson35 kann den Sachverhalt nach § 7 Abs. 1
-abklären.
-2 Die Behörden, mit denen sich die Ombudsperson35 in einem bestimmten Fall befasst, sind ihr zur Auskunft und zur Vorlage der Akten
-verpflichtet. Vorbehalten bleiben einschränkende Vorschriften des
-Bundes.
-3 Die Behörden haben ihrerseits Anspruch auf Stellungnahme.
 24
 
 Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
+§ 91. 1 Die Ombudsperson35 wird auf Beschwerde eines an der Verfahren
+Überprüfung rechtlich oder tatsächlich Interessierten hin tätig. Die a. Einleitung
+Überprüfung kann sich auf eine laufende oder abgeschlossene Angelegenheit beziehen.
+2 Sie kann auch von sich aus tätig werden.
+§ 92. 1 Die Ombudsperson35 kann den Sachverhalt nach § 7 Abs. 1 b. Erhebungen
+abklären.
+2 Die Behörden, mit denen sich die Ombudsperson35 in einem bestimmten Fall befasst, sind ihr zur Auskunft und zur Vorlage der Akten
+verpflichtet. Vorbehalten bleiben einschränkende Vorschriften des
+Bundes.
+3 Die Behörden haben ihrerseits Anspruch auf Stellungnahme.
 4 Die Ombudsperson35 ist gegenüber Dritten und gegenüber dem
 Beschwerdeführer in gleichem Mass zur Geheimhaltung verpflichtet
 wie die betreffenden Behörden.
-
 § 93. Die Ombudsperson35 ist nicht befugt, Anordnungen zu tref- c. Erledigung
 fen. Aufgrund ihrer Überprüfung kann sie
 a. dem Beschwerdeführer Rat für sein weiteres Verhalten erteilen,
@@ -1155,24 +1159,31 @@ vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Einwohnerzahl aller 
 der Ombudsperson vorsieht.67
 4 Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung
 der Gemeindeordnung bestehen.43
-§ 94 a. 1 Die Ombudsperson und ihr Personal haben über ihre e. SchweigeWahrnehmungen gegenüber Behörden und Privaten zu schweigen. pflicht
-Vorbehalten bleibt § 167 GOG11.53
-2 Die Schweigepflicht entfällt, wenn
-a. die betroffene Person einverstanden ist oder
-b. schwerwiegende öffentliche oder private Interessen überwiegen,
-die eine Weitergabe von Informationen rechtfertigen.
-§ 94 b.49, 68 Gegen Anordnungen der Ombudsperson in eigenen Personalpersonalrechtlichen oder administrativen Belangen kann bei der Verwal- rechtliche und
-tungsdelegation69 der Geschäftsleitung des Kantonsrates Rekurs erho- administrative
-Belange
-ben werden.
 
-1. 10. 22 - 118
+1. 7. 24 - 125
 
 25
 
 175.2
 
 Verwaltungsrechtspflegegesetz (VRG)
+
+e. Schweigepflicht
+
+§ 94 a. 1 Die Ombudsperson und ihr Personal haben über ihre
+Wahrnehmungen gegenüber Behörden und Privaten zu schweigen.
+Vorbehalten bleibt § 167 GOG11.53
+2 Die Schweigepflicht entfällt, wenn
+a. die betroffene Person einverstanden ist oder
+b. schwerwiegende öffentliche oder private Interessen überwiegen,
+die eine Weitergabe von Informationen rechtfertigen.
+
+Personalrechtliche und
+administrative
+Belange
+
+§ 94 b.49, 68 Gegen Anordnungen der Ombudsperson in eigenen
+personalrechtlichen oder administrativen Belangen kann bei der Verwaltungsdelegation69 der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 
 Sechster Abschnitt: Schluss- und Übergangsbestimmungen34
 Aufhebung
@@ -1217,30 +1228,25 @@ Gesetze
 
 § 100. Die nachstehenden Gesetze werden wie folgt abgeändert: . . .30
 
-Übergangsbestimmungen
-a. Anhängige
-Verfahren
-
-§ 101. Die bei Inkrafttreten dieses Gesetzes bei einer Rekursbehörde, beim Versicherungsgericht oder bei einem Zivilgericht anhängigen Streitigkeiten sind ungeachtet der durch dieses Gesetz geänderten Zuständigkeit aufgrund der bisherigen Vorschriften zu beurteilen
-und weiterzuziehen.
-
-b. Erste Amtsdauer der
-Mitglieder des
-Verwaltungsgerichts
-
-§ 102. Die erste Amtsdauer der Mitglieder und Ersatzmänner des
-Verwaltungsgerichtes endigt mit der laufenden Amtsdauer des Obergerichtes.
-
-c. Inkrafttreten
-des Gesetzes
-
-§ 103. Dieses Gesetz tritt nach der Annahme durch die Stimmberechtigten und nach der amtlichen Veröffentlichung des kantonsrätlichen Erwahrungsbeschlusses auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft, spätestens aber ein Jahr nach der
-Annahme in der Volksabstimmung.
 26
 
 Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
+
+§ 101. Die bei Inkrafttreten dieses Gesetzes bei einer Rekurs- Übergangsbehörde, beim Versicherungsgericht oder bei einem Zivilgericht anhän- bestimmungen
+gigen Streitigkeiten sind ungeachtet der durch dieses Gesetz geänder- a. Anhängige
+ten Zuständigkeit aufgrund der bisherigen Vorschriften zu beurteilen Verfahren
+und weiterzuziehen.
+§ 102. Die erste Amtsdauer der Mitglieder und Ersatzmänner des b. Erste AmtsVerwaltungsgerichtes endigt mit der laufenden Amtsdauer des Ober- dauer der
+Mitglieder des
+gerichtes.
+Verwaltungsgerichts
+
+§ 103. Dieses Gesetz tritt nach der Annahme durch die Stimm- c. Inkrafttreten
+berechtigten und nach der amtlichen Veröffentlichung des kantons- des Gesetzes
+rätlichen Erwahrungsbeschlusses auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft, spätestens aber ein Jahr nach der
+Annahme in der Volksabstimmung.
 
 Übergangsbestimmungen
 
@@ -1255,11 +1261,23 @@ rechtshängig sind.
 dem ein Verfahren im Zeitpunkt des Inkrafttretens rechtshängig ist,
 richtet sich nach bisherigem Recht.
 
+1. 7. 24 - 125
+
+27
+
+175.2
+
+Verwaltungsrechtspflegegesetz (VRG)
+
 Übergangsbestimmungen zur Änderung vom 28. August 2017
 (OS 72, 523)
 1 Bei unbenütztem Ablauf der Referendumsfrist vor dem 8. November 2017 tritt die Gesetzesänderung am 1. Januar 2018 in Kraft.
 2 In den übrigen Fällen entscheidet der Regierungsrat über den
 Zeitpunkt des Inkrafttretens.
+
+Übergangsbestimmung zur Änderung vom 12. Dezember 2022
+(OS 79, 157)
+Tritt die Änderung während der laufenden Amtsdauer der Ombudsperson in Kraft, bleibt bis zum Ende der laufenden Amtsdauer das bisherige Recht anwendbar.
 
 1
 
@@ -1269,19 +1287,8 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 4 LS 131.1.
 5 LS 151.
 6 LS 161.
-2
-
-1. 10. 22 - 118
-
-27
-
-175.2
-7
-
-Verwaltungsrechtspflegegesetz (VRG)
-
-LS 170.4.
-LS 175.21.
+7 LS 170.4.
+8 LS 175.21.
 9 LS 175.213.
 10 LS 175.252.
 11 LS 211.1.
@@ -1295,8 +1302,18 @@ LS 175.21.
 19 LS 682; LS 681.
 20 LS 700.1.
 21 LS 711.1.
-22 LS 712.1.
-23 LS 732.1.
+2
+
+28
+
+Verwaltungsrechtspflegegesetz (VRG)
+
+175.2
+
+22
+
+LS 712.1.
+LS 732.1.
 24 SR 142.20.
 25 SR 151.1.
 26 SR 173.110.
@@ -1321,17 +1338,7 @@ Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit
 1. Januar 2000 (OS 55, 496).
 38 Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte
 vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-8
-
-28
-
-Verwaltungsrechtspflegegesetz (VRG)
-
-175.2
-
-39
-
-Eingefügt durch Gesetz über die Verzugszinsen für öffentlichrechtliche Forderungen vom 17. Juni 2002 (OS 57, 277; ABl 2001, 1308). In Kraft seit 1. Juli
+39 Eingefügt durch Gesetz über die Verzugszinsen für öffentlichrechtliche Forderungen vom 17. Juni 2002 (OS 57, 277; ABl 2001, 1308). In Kraft seit 1. Juli
 2003 (OS 58, 80).
 40 Eingefügt durch G über die politischen Rechte vom 1. September 2003 (OS 58,
 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
@@ -1347,7 +1354,18 @@ Kraft seit 1. Januar 2008.
 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 46 Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-47 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
+23
+
+1. 7. 24 - 125
+
+29
+
+175.2
+47
+
+Verwaltungsrechtspflegegesetz (VRG)
+
+Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
 48 Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573).
 In Kraft seit 1. Januar 2010 (OS 63, 152).
@@ -1367,17 +1385,7 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 55 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 2012.
-
-1. 10. 22 - 118
-
-29
-
-175.2
-56
-
-Verwaltungsrechtspflegegesetz (VRG)
-
-Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
+56 Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
 2012, 189). In Kraft seit 6. Mai 2013.
 57 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
 ABl 2011, 1119). In Kraft seit 1. Juli 2014.
@@ -1392,7 +1400,16 @@ seit 1. Oktober 2016.
 2014-11-07). In Kraft seit 1. Januar 2018.
 64 Fassung gemäss Publikationsgesetz vom 30. November 2015 (OS 72, 527; ABl
 2014-11-07). In Kraft seit 1. Januar 2018.
-65 Eingefügt durch G über die politischen Rechte vom 28. August 2017 (OS 72,
+
+30
+
+Verwaltungsrechtspflegegesetz (VRG)
+
+175.2
+
+65
+
+Eingefügt durch G über die politischen Rechte vom 28. August 2017 (OS 72,
 523; ABl 2016-12-16). In Kraft seit 1. Januar 2018.
 66 Fassung gemäss G vom 19. März 2018 (OS 73, 363; ABl 2016-07-15). In Kraft
 seit 1. Oktober 2018.
@@ -1409,5 +1426,14 @@ Kraft seit 1. Juli 2021.
 seit 1. Oktober 2022.
 73 Fassung gemäss G über die politischen Rechte vom 9. Mai 2022 (OS 77, 403;
 ABl 2021-07-16). In Kraft seit 1. Oktober 2022.
+74 Fassung gemäss KRB über die Angleichung der rechtlichen Bestimmungen zur
+Ombudsperson, der Leiterin oder des Leiters der Finanzkontrolle und der oder
+des Beauftragten für den Datenschutz vom 12. Dezember 2022 (OS 79, 157;
+ABl 2022-07-15). In Kraft seit 1. Mai 2024.
+75 Nummerierung gemäss KRB über die Angleichung der rechtlichen Bestimmungen zur Ombudsperson, der Leiterin oder des Leiters der Finanzkontrolle und
+der oder des Beauftragten für den Datenschutz vom 12. Dezember 2022 (OS 79,
+157; ABl 2022-07-15). In Kraft seit 1. Mai 2024.
 
-30
+1. 7. 24 - 125
+
+31
