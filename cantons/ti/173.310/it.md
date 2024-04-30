@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238788/it"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/239326/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 1° aprile 2024)
+dell’11 luglio 2017 (stato 1° maggio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
@@ -2626,7 +2626,7 @@ Area IT Governance
 Area di sviluppo e dell’integrazione applicativa
 Area della produzione e dell’erogazione dei servizi centrali
 Area dei sistemi e del supporto all’utente
-Direttore/trice Centro Sistemi Informativi
+Direttore/trice Centro sistemi informativi
 Capo area II
 Capo area III
 Relationship manager senior
@@ -3058,9 +3058,9 @@ Ispettore/trice cantonale del lavoro III
 Segretario/a I
 Segretario/a II
 Sezione dell’agricoltura
-Ufficio dei pagamenti diretti
+Ufficio della gestione dei dati agricoli
 Ufficio della consulenza agricola
-Ufficio dei miglioramenti strutturali e della pianificazione
+Ufficio dello sviluppo agricolo
 Azienda agraria cantonale
 Demanio agricolo
 Capo sezione II
@@ -3391,6 +3391,6 @@ Pubblicato nel BU 2017, 253.
 Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66, 142, 317,
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
-259, 293, 317, 371 e 424; BU 2024, 24 e 73.
+259, 293, 317, 371 e 424; BU 2024, 24; 73, 113 e 125.
 
 23
