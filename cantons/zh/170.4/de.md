@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2022-10-01"
-source: "https://zh.odat.ch/cc/170.4-118.html"
+version: "2024-05-01"
+source: "https://zh.odat.ch/cc/170.4-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -317,31 +317,33 @@ An Empfängerinnen und Empfänger, die dem Europarats-Übereinkommen zum Schutz 
 
 # VII. Beauftragte oder Beauftragter für Datenschutz
 
-###### § 30 Stellung und Lohn
+###### § 30[^10] Stellung und Lohn
 
 <sup>1</sup> Der Kantonsrat wählt eine Beauftragte oder einen Beauftragten für den Datenschutz auf eine Amtsdauer von vier Jahren.[^4]
 
-<sup>2</sup> Der Lohn der oder des Beauftragten für den Datenschutz entspricht 83% des Höchstbetrags der obersten Lohnklasse der kantonalen Angestellten.
+<sup>2</sup> Der Lohn der oder des Beauftragten für den Datenschutz entspricht dem Höchstbetrag der Lohnklasse 27 der kantonalen Angestellten.
 
 <sup>3</sup> Die oder der Beauftragte für den Datenschutz ist unabhängig. Sie oder er ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.
 
-###### § 31[^10] Personal
+<sup>4</sup> Der Kantonsrat kann die Beauftragte oder den Beauftragten für den Datenschutz bei schwerwiegenden Amtspflichtverletzungen oder bei fachlichem Ungenügen auf Antrag seiner Geschäftsleitung vor Ablauf der Amtsdauer abwählen. Für diesen Beschluss ist eine Mehrheit von zwei Dritteln der Mitglieder des Kantonsrates erforderlich.
+
+###### § 31[^11] Personal
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Beauftragte oder den Beauftragten und sein Personal Anwendung. Die Bestimmungen dieses Gesetzes bleiben vorbehalten.
 
-<sup>2</sup> Die oder der Beauftragte ist für die Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten Budgets zuständig.[^11]
+<sup>2</sup> Die oder der Beauftragte ist für die Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten Budgets zuständig.[^12]
 
-<sup>3</sup> ...[^12]
+<sup>3</sup> ...[^13]
 
-###### § 32[^11] Haushaltführung, Controlling und Rechnungslegung
+###### § 32[^12] Haushaltführung, Controlling und Rechnungslegung
 
-<sup>1</sup> Die oder der Beauftragte ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^13] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die oder der Beauftragte ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^14] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
-<sup>2</sup> Sie oder er ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG[^13] gelten sinngemäss.
+<sup>2</sup> Sie oder er ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG[^14] gelten sinngemäss.
 
 <sup>3</sup> Die oder der Beauftragte führt eine eigene Rechnung. Sie oder er unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie die Rechnung.
 
-###### § 33[^10] Beauftragte in Gemeinden und Organisationen
+###### § 33[^11] Beauftragte in Gemeinden und Organisationen
 
 <sup>1</sup> Die Gemeinden und die Organisationen gemäss § 3 können eigene Beauftragte bestellen. Der Regierungsrat kann Gemeinden mit mindestens 50 000 Einwohnerinnen und Einwohnern dazu verpflichten.
 
@@ -389,13 +391,13 @@ Die oder der Beauftragte sowie die Mitarbeitenden sind in Bezug auf Informatione
 
 Die oder der Beauftragte berichtet dem Wahlorgan periodisch über Umfang und Schwerpunkte der Tätigkeiten, über wichtige Feststellungen und Beurteilungen sowie über die Wirkung des Gesetzes. Der Bericht wird veröffentlicht.
 
-###### § 39a[^14] Rechtsschutz
+###### § 39a[^15] Rechtsschutz
 
-<sup>1</sup> Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungsdelegation[^15] der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
+<sup>1</sup> Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungsdelegation[^16] der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 
 <sup>2</sup> Die Schweigepflicht gemäss § 38 gilt auch für die Rechtsmittelinstanzen.
 
-<sup>3</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^16].
+<sup>3</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^17].
 
 # VIII. Strafbestimmungen
 
@@ -415,13 +417,13 @@ Informationsbestände mit besonderen Personendaten, die bei Inkrafttreten dieses
 
 <sup>1</sup> In den folgenden Gesetzen wird der Ausdruck «Datenschutzgesetz» oder «Gesetz über den Schutz der Personendaten» ersetzt durch den Ausdruck «Gesetz über die Information und den Datenschutz»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^17]: § 3 Abs. 1 und 2,
-- b. Steuergesetz[^18]: § 122 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^18]: § 3 Abs. 1 und 2,
+- b. Steuergesetz[^19]: § 122 Abs. 2.
 
 <sup>2</sup> In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten» ersetzt durch den Ausdruck «besondere Personendaten»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^17]: § 3 Abs. 1,
-- b. Finanzkontrollgesetz[^19]: § 25 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^18]: § 3 Abs. 1,
+- b. Finanzkontrollgesetz[^20]: § 25 Abs. 2.
 
 ###### § 43 Aufhebung bisherigen Rechts
 
@@ -431,14 +433,20 @@ Mit Inkrafttreten dieses Gesetzes wird das Datenschutzgesetz vom 6. Juni 1993 au
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^20]: . . .[^21]
-- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^22]: . . .[^21]
-- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^16]: . . .[^21]
-- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^23]: . . .[^21]
-- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^24]: . . .[^21]
-- f. Archivgesetz vom 24. September 1995[^25]: . . .[^21]
-- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^26]: . . .[^21]
-- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^13]: . . .[^21]
+- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^21]: . . .[^22]
+- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^23]: . . .[^22]
+- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^17]: . . .[^22]
+- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^24]: . . .[^22]
+- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^25]: . . .[^22]
+- f. Archivgesetz vom 24. September 1995[^26]: . . .[^22]
+- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^27]: . . .[^22]
+- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^14]: . . .[^22]
+
+# Übergangsbestimmung zur Änderung vom 12. Dezember 2022
+
+(OS 79, 157)
+
+Tritt die Änderung während der laufenden Amtsdauer der oder des Beauftragten für den Datenschutz in Kraft, bleibt bis zum Ende der laufenden Amtsdauer das bisherige Recht anwendbar.
 
 [^1]: OS 62, 121.
 [^2]: Inkrafttreten: 1. Oktober 2008 (OS 63, 317).
@@ -449,23 +457,24 @@ Die nachfolgenden Gesetze werden wie folgt geändert:
 [^7]: SR 235.1.
 [^8]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 570; ABl 2009, 1489; ABl 2010, 513). In Kraft seit 1. Januar 2011.
 [^9]: Fassung gemäss G vom 15. November 2021 (OS 77, 420; ABl 2020-12-18). In Kraft seit 1. Oktober 2022.
-[^10]: §§ 30–33 in Kraft seit 1. Juni 2007 (OS 62, 136).
-[^11]: Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^12]: Aufgehoben durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
-[^13]: LS 611.
-[^14]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^15]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
-[^16]: LS 175.2.
-[^17]: LS 172.71.
-[^18]: LS 631.1.
-[^19]: LS 614.
-[^20]: LS 131.1.
-[^21]: Text siehe OS 62, 121.
-[^22]: LS 171.1.
-[^23]: LS 177.10.
-[^24]: Obsolet.
-[^25]: LS 170.6.
-[^26]: LS 740.1.
-[^27]: Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft seit 1. September 2010.
-[^28]: Fassung gemäss Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
-[^29]: Fassung gemäss Gesetz über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft seit 1. Januar 2015.
+[^10]: Fassung gemäss KRB über die Angleichung der rechtlichen Bestimmungen zur Ombudsperson, der Leiterin oder des Leiters der Finanzkontrolle und der oder des Beauftragten für den Datenschutz vom 12. Dezember 2022 (OS 79, 157; ABl 2022-07-15). In Kraft seit 1. Mai 2024.
+[^11]: §§ 30–33 in Kraft seit 1. Juni 2007 (OS 62, 136).
+[^12]: Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^13]: Aufgehoben durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^14]: LS 611.
+[^15]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^16]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
+[^17]: LS 175.2.
+[^18]: LS 172.71.
+[^19]: LS 631.1.
+[^20]: LS 614.
+[^21]: LS 131.1.
+[^22]: Text siehe OS 62, 121.
+[^23]: LS 171.1.
+[^24]: LS 177.10.
+[^25]: Obsolet.
+[^26]: LS 170.6.
+[^27]: LS 740.1.
+[^28]: Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft seit 1. September 2010.
+[^29]: Fassung gemäss Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^30]: Fassung gemäss Gesetz über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft seit 1. Januar 2015.
