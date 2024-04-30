@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "270.11.5"
 title: "TARIF des frais judiciaires civils"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/239196/fr"
+version: "2024-05-01"
+source: "https://www.lexfind.ch/tolv/247472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2022 (Actuelle)
-Document généré le : 25.04.2024
+Entrée en vigueur dès le 01.05.2024 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 05.11.2024
 
 TARIF
 des frais judiciaires civils
@@ -826,7 +826,7 @@ a.
 
 pour un prononcé de mise à ban, un émolument de 100 à 300 francs ;
 
-Modifié par le règlement du 09.12.2014 entré en vigueur le 01.01.2015
+Modifié par le tarif du 09.12.2014 entré en vigueur le 01.01.2015
 
 13
 
@@ -847,9 +847,11 @@ la déclaration des témoins, un émolument de 100 francs.
 
 Art. 39a
 
-Consultation du Registre suisse des testaments 6
+Consultation du Registre suisse des testaments 6, 7
 
-1 Pour la consultation du Registre suisse des testaments, il est dû un émolument de 20 francs.
+1 Pour la consultation du Registre suisse des testaments, il est dû un émolument compris entre 25 et
+
+35 francs.
 
 Art. 40
 
@@ -893,8 +895,10 @@ mesures de sûretés et de la remise du certificat d'héritier, l'émolument est
 entre 400 et 1'200 francs.
 
 6
+7
 
 Modifié par le tarif du 25.04.2022 entré en vigueur le 01.05.2022
+Modifié par le tarif du 22.04.2024 entré en vigueur le 01.05.2024
 
 14
 
@@ -1101,7 +1105,7 @@ protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
 
 Modifié par le tarif du 11.09.2012 entré en vigueur le 01.01.2013
 Modifié par le tarif du 01.07.2014 entré en vigueur le 01.07.2014
-Modifié par le règlement du 09.12.2014 entré en vigueur le 01.01.2015
+Modifié par le tarif du 09.12.2014 entré en vigueur le 01.01.2015
 
 17
 
@@ -1577,7 +1581,7 @@ l'émolument est réduit de moitié.
 3
 
 Modifié par le tarif du 11.09.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 09.12.2014 entré en vigueur le 01.01.2015
+Modifié par le tarif du 09.12.2014 entré en vigueur le 01.01.2015
 
 24
 
@@ -2056,7 +2060,7 @@ déclaration qui n'est pas remise d'office, un émolument forfaitaire de 30 fran
 
 4
 
-Modifié par le règlement du 19.03.2019 entré en vigueur le 01.09.2019
+Modifié par le tarif du 19.03.2019 entré en vigueur le 01.09.2019
 
 31
 
