@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "730.120"
 title: "Verordnung über die Gebühren der Baubewilligungsbehörden"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/222981/de"
+version: "2024-05-02"
+source: "https://www.lexfind.ch/tolv/240450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3766"
 format: "pdf"
 ---
 
-Baugebühren: Verordnung
-
 730.120
+
+Hochbauten
 
 Verordnung über die Gebühren der Baubewilligungsbehörden
 (Baugebührenverordnung; BauGebV)
-Vom 12. November 2002 (Stand 1. Juli 2016)
+Vom 12. November 2002 (Stand 2. Mai 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 85 des Bau- und Planungsgesetzes vom 17. November 1999 1) und auf das Gesetz
 vom 9. März 1972 über die Verwaltungsgebühren 2),
@@ -26,75 +26,59 @@ I. Allgemeine Bestimmungen
 
 1. Zweck
 
-Für die Prüfung der Baubegehren und die Kontrolle der Bauten und Anlagen durch das Bauinspektorat 3) und die anderen Behörden werden Entscheidgebühren erhoben. Die Gebühren werden in der Re gel bei der Eröffnung des Entscheides fällig.
+Für die Prüfung der Baubegehren und die Kontrolle der Bauten und Anlagen durch das Bauinspektorat 3) und die anderen Behörden werden Entscheidgebühren erhoben. Die Gebühren werden in der Regel bei der Eröffnung des Entscheides fällig.
 2
 Die Gebühren werden für private wie öffentliche Bauten und Anlagen erhoben.
 3
 Soweit im Rahmen des Baubewilligungsverfahrens über weitere Bewilligungen oder Anträge zu entscheiden ist, bleibt die Erhebung von zusätzlichen Gebühren gemäss anderen Gebührenverordnungen
-vorbehalten. 4)
+vorbehalten. *
 4
-Das Bauinspektorat 5) rechnet mit den mitwirkenden Behörden für die im Rahmen des Baubewilligungsverfahrens erbrachten Leistungen entsprechend den bearbeiteten Baubegehren ab. 6)
+Das Bauinspektorat 4) rechnet mit den mitwirkenden Behörden für die im Rahmen des Baubewilligungsverfahrens erbrachten Leistungen entsprechend den bearbeiteten Baubegehren ab. *
 1
 
 § 2
 
-2. Bemessungsregeln
+Bemessungsregeln *
 
 Wenn nichts anderes bestimmt ist, werden die durch Gebührenrahmen begrenzten Gebühren nach
 Zeitaufwand berechnet.
 2
-Die Stundenansätze für die nach Zeitaufwand zu berechnenden Gebühren betragen: 7) 8)
-a)
-Amtsleiterin und Amtsleiter
-CHF 165
-b)
-Leiterinnen und Leiter von Abteilungen und Fachstellen
-CHF 135
-c)
-Sachbearbeiterinnen und Sachbearbeiter
-CHF 115
-d)
-Sekretariatsarbeiten.
-CHF 90
+Sind Gebühren nach Zeitaufwand zu bemessen, beträgt der Stundenansatz je nach erforderlicher
+Sachkenntnis CHF 90 bis CHF 250. *
+a) *
+…
+b) *
+…
+c) *
+…
+d) *
+…
 1
 
 Für notwendige Arbeiten zwischen abends 19 Uhr und morgens 7 Uhr sowie an Samstagen, Sonnund Feiertagen wird auf den Stundenansätzen ein Zuschlag von 50% erhoben.
 4
-Das Bauinspektorat 9) passt die Stundenansätze jährlich den Empfehlungen zur Honorierung der
-KBOB (Koordination der Bau- und Liegenschaftsorgane des Bundes) an.
+…*
 5
-Die Bewilligungsbehörde kann die Gebührenhöhe unter Berücksichtigung des Interesses und Nutzens
-der Gebührenpflichtigen auf schriftliches Gesuch hin angemessen reduzieren.
+…*
 6
-Wo nicht die tatsächlichen Kosten als Bemessungsgrundlage dienen, sind alle Gebühren auf die
-nächsten zehn Franken aufzurunden.
+…*
 3
 
 1)
 2)
 3)
 4)
-5)
-6)
-7)
-8)
-9)
 
 SG 730.100.
 SG 153.800.
 § 1 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 1 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 § 1 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 1 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-§ 2 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 2 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
 
 1
 
-Baugebühren: Verordnung
-
 730.120
+
+Hochbauten
 
 II. Gebühren
 A. Publikation der Baubegehren
@@ -122,7 +106,7 @@ auf schriftliches Gesuch hin rückerstattet werden.
 Eigenarbeiten der Bauberechtigten sind zu den üblichen Marktpreisen in die Erstellungskosten einzubeziehen.
 1
 
-§ 5 10)
+§ 5*
 
 2. Baubegehren ohne bestimmte Erstellungskosten
 
@@ -162,28 +146,21 @@ Nach Einleitung des Prüfverfahrens um 20%.
 Bei Abweisungen von Baubegehren für Bauten und Anlagen mit bestimmten Erstellungskosten (E)
 wird die Prüfgebühr gemäss der Tabelle im Anhang um folgenden Faktor ermässigt: 3 / log(E).
 2
-Bei Abweisungen von Baubegehren für Reklamen wird die Prüfgebühr halbiert. 11)
+Bei Abweisungen von Baubegehren für Reklamen wird die Prüfgebühr halbiert. *
 1
 
-§ 9 12)
-10)
-11)
-12)
+§ 9*
 
 …
 
-§ 5 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 8 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 9 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
 2
 
-Baugebühren: Verordnung
-
-§ 10 13)
-1
-
 730.120
+
+Hochbauten
+
+§ 10 *
+1
 
 7. Vorentscheide aufgrund genereller Baubegehren
 
@@ -198,10 +175,10 @@ Kontrollgebühr erhoben.
 2
 Für die Prüfung von Ausnahmebegehren wird ein Zuschlag von 20% auf die Prüfgebühr erhoben.
 3
-Für jede Änderung von Baubegehren (Planaustausch) kann ein Zuschlag von bis zu 30% auf die Prüfgebühr erhoben werden. 14)
+Für jede Änderung von Baubegehren (Planaustausch) kann ein Zuschlag von bis zu 30% auf die Prüfgebühr erhoben werden. *
 4
 Für jeden Zwischenbericht und Nachforderungen von Unterlagen kann ein Zuschlag von bis zu 30%
-auf die Prüfgebühr erhoben werden. 15)
+auf die Prüfgebühr erhoben werden. *
 1
 
 § 12
@@ -229,8 +206,7 @@ C. Kontrollen
 
 1. Kontrollen, Abnahmen und Freigaben im Bewilligungsverfahren
 
-Für Kontrollen, Abnahmen und Freigaben von Bauten und Anlagen wird eine Kontrollgebühr in
-Höhe von 50% der Prüfgebühr erhoben.
+Für Kontrollen, Abnahmen und Freigaben von Bauten und Anlagen wird eine Kontrollgebühr in Höhe von 50% der Prüfgebühr erhoben.
 2
 Wird auf die Ausführung der Baute verzichtet, so wird die Kontrollgebühr auf schriftliches Gesuch
 hin zurückerstattet.
@@ -240,7 +216,7 @@ hin zurückerstattet.
 
 2. Kontrollen im Meldeverfahren
 
-Für die Kontrollen im Meldeverfahren wird eine Kontrollgebühr von CHF 100 bis CHF 5'000 erhoben. 16)
+Für die Kontrollen im Meldeverfahren wird eine Kontrollgebühr von CHF 100 bis CHF 5'000 erhoben. *
 2
 Werden die Bauten und Anlagen nur stichprobenweise kontrolliert, wird auf eine Kontrollgebühr verzichtet.
 1
@@ -261,43 +237,34 @@ Für behördliche Verfügungen, die nicht unter eine andere Bestimmung fallen, w
 CHF 100 bis CHF 5'000 erhoben.
 1
 
-13)
-14)
-15)
-16)
-
-§ 10 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 11 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 11 Abs. 4 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 15 Abs. 1 Satz 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
 3
 
-Baugebühren: Verordnung
+730.120
+
+Hochbauten
 
 § 18
-
-730.120
 
 2. Verzeigungen
 
 Die Gebühren für Überweisungen mit Antrag an die Staatsanwaltschaft betragen CHF 100 bis CHF
-5'000 und werden im Urteil festgesetzt. 17)
+5'000 und werden im Urteil festgesetzt. *
 1
 
 § 19
 
-3. Verzugszins, Kanzlei-, Schreib- und Mahngebühren 18)
+Verzugszins, Kanzlei-, Schreib- und Mahngebühren *
 
-Porti und Spesen werden gemäss den tatsächlichen Kosten erhoben.
-Kopien können auf dem vom Bauinspektorat 19) bezeichneten Gerät in Selbstbedienung unentgeltlich
-erstellt werden. Für die Herstellung von Kopien durch Mitarbeiterinnen und Mitarbeiter des Bauinspektorats bemisst sich die Gebühr nach dem Stundenaufwand. 20)
+Im Baubewilligungsverfahren wird eine Kanzleigebühr von CHF 50 erhoben. In den übrigen Verfahren werden Porti und Spesen gemäss den tatsächlichen Kosten in Rechnung gestellt. *
+2
+Kopien können auf dem vom Bauinspektorat 5) bezeichneten Gerät in Selbstbedienung unentgeltlich
+erstellt werden. Für die Herstellung von Kopien durch Mitarbeiterinnen und Mitarbeiter des Bauinspektorats bemisst sich die Gebühr nach dem Stundenaufwand. *
 3
 Die Zahlungsfrist von Gebühren beträgt 30 Tage. Nach Ablauf dieser Frist kann ein Verzugszins von
-5% erhoben werden. 21)
+5% erhoben werden. *
 4
 Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden.
-Diese betragen: 22)
+Diese betragen: *
 a)
 erste Mahnung
 gratis
@@ -308,44 +275,642 @@ c)
 Umtriebsgebühr für Inkassomassnahmen
 CHF 50
 1
-2
 
-Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren. 23)
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren. *
 5
 
-§ 20 24)
+§ 20 *
 
 4. Ausleihe von Bauplänen
 
-Die Ausleihe von Bauplänen beim Bauinspektorat 25) erfolgt unentgeltlich. Werden die Pläne nicht bis
+Die Ausleihe von Bauplänen beim Bauinspektorat 6) erfolgt unentgeltlich. Werden die Pläne nicht bis
 zum Ablauf der Ausleihfrist zurückgegeben, so wird nach Ablauf der in der Mahnung angesetzten
 Nachfrist eine Gebühr von CHF 500 pro Plan erhoben.
 1
 
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2003 wirksam. Die Verordnung vom 16.
-Februar 1993 über die Gebühren der Baubewilligungsbehörden ist aufgehoben.
+Diese Änderung ist zu publizieren; sie tritt am fünften Tag nach der Publikation in Kraft.
 
-17)
-18)
-19)
-20)
-21)
-22)
-23)
-24)
-25)
+5)
+6)
 
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-§ 19 Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 § 19 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 19 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 19 Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 19 Abs. 4 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006)
-§ 19 Abs. 5 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 20 samt 4. Titel eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 § 20: Jetzt: Bau- und Gastgewerbeinspektorat.
 
 4
+
+730.120
+
+Hochbauten
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+12.11.2002
+
+01.01.2003
+
+Erlass
+
+Erstfassung
+
+KB 23.11.2002
+
+16.05.2006
+
+21.05.2006
+
+§ 1 Abs. 3
+
+eingefügt
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 1 Abs. 4
+
+eingefügt
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 2 Abs. 2
+
+geändert
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§5
+
+eingefügt
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 8 Abs. 2
+
+eingefügt
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§9
+
+aufgehoben
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 10
+
+eingefügt
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 11 Abs. 3
+
+eingefügt
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 11 Abs. 4
+
+geändert
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 15 Abs. 1
+
+aufgehoben
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 19 Abs. 2
+
+geändert
+
+-
+
+16.05.2006
+
+21.05.2006
+
+§ 20
+
+eingefügt
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 19
+
+Titel geändert
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 19 Abs. 3
+
+geändert
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 19 Abs. 4
+
+eingefügt
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 19 Abs. 5
+
+eingefügt
+
+-
+
+28.06.2016
+
+01.07.2016
+
+§ 18 Abs. 1
+
+geändert
+
+KB 02.07.2016
+
+23.04.2024
+
+02.05.2024
+
+§2
+
+Titel geändert
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 2 Abs. 2
+
+geändert
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 2 Abs. 2, lit. a)
+
+aufgehoben
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 2 Abs. 2, lit. b)
+
+aufgehoben
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 2 Abs. 2, lit. c)
+
+aufgehoben
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 2 Abs. 2, lit. d)
+
+aufgehoben
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 2 Abs. 4
+
+aufgehoben
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 2 Abs. 5
+
+aufgehoben
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 2 Abs. 6
+
+aufgehoben
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 19
+
+Titel geändert
+
+KB 27.04.2024
+
+23.04.2024
+
+02.05.2024
+
+§ 19 Abs. 1
+
+geändert
+
+KB 27.04.2024
+
+5
+
+730.120
+
+Hochbauten
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+12.11.2002
+
+01.01.2003
+
+Erstfassung
+
+KB 23.11.2002
+
+§ 1 Abs. 3
+
+16.05.2006
+
+21.05.2006
+
+eingefügt
+
+-
+
+§ 1 Abs. 4
+
+16.05.2006
+
+21.05.2006
+
+eingefügt
+
+-
+
+§2
+
+23.04.2024
+
+02.05.2024
+
+Titel geändert
+
+KB 27.04.2024
+
+§ 2 Abs. 2
+
+16.05.2006
+
+21.05.2006
+
+geändert
+
+-
+
+§ 2 Abs. 2
+
+23.04.2024
+
+02.05.2024
+
+geändert
+
+KB 27.04.2024
+
+§ 2 Abs. 2, lit. a)
+
+23.04.2024
+
+02.05.2024
+
+aufgehoben
+
+KB 27.04.2024
+
+§ 2 Abs. 2, lit. b)
+
+23.04.2024
+
+02.05.2024
+
+aufgehoben
+
+KB 27.04.2024
+
+§ 2 Abs. 2, lit. c)
+
+23.04.2024
+
+02.05.2024
+
+aufgehoben
+
+KB 27.04.2024
+
+§ 2 Abs. 2, lit. d)
+
+23.04.2024
+
+02.05.2024
+
+aufgehoben
+
+KB 27.04.2024
+
+§ 2 Abs. 4
+
+23.04.2024
+
+02.05.2024
+
+aufgehoben
+
+KB 27.04.2024
+
+§ 2 Abs. 5
+
+23.04.2024
+
+02.05.2024
+
+aufgehoben
+
+KB 27.04.2024
+
+§ 2 Abs. 6
+
+23.04.2024
+
+02.05.2024
+
+aufgehoben
+
+KB 27.04.2024
+
+§5
+
+16.05.2006
+
+21.05.2006
+
+eingefügt
+
+-
+
+§ 8 Abs. 2
+
+16.05.2006
+
+21.05.2006
+
+eingefügt
+
+-
+
+§9
+
+16.05.2006
+
+21.05.2006
+
+aufgehoben
+
+-
+
+§ 10
+
+16.05.2006
+
+21.05.2006
+
+eingefügt
+
+-
+
+§ 11 Abs. 3
+
+16.05.2006
+
+21.05.2006
+
+eingefügt
+
+-
+
+§ 11 Abs. 4
+
+16.05.2006
+
+21.05.2006
+
+geändert
+
+-
+
+§ 15 Abs. 1
+
+16.05.2006
+
+21.05.2006
+
+aufgehoben
+
+-
+
+§ 18 Abs. 1
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+KB 02.07.2016
+
+§ 19
+
+05.12.2006
+
+14.12.2006
+
+Titel geändert
+
+-
+
+§ 19
+
+23.04.2024
+
+02.05.2024
+
+Titel geändert
+
+KB 27.04.2024
+
+§ 19 Abs. 1
+
+23.04.2024
+
+02.05.2024
+
+geändert
+
+KB 27.04.2024
+
+§ 19 Abs. 2
+
+16.05.2006
+
+21.05.2006
+
+geändert
+
+-
+
+§ 19 Abs. 3
+
+05.12.2006
+
+14.12.2006
+
+geändert
+
+-
+
+§ 19 Abs. 4
+
+05.12.2006
+
+14.12.2006
+
+eingefügt
+
+-
+
+§ 19 Abs. 5
+
+05.12.2006
+
+14.12.2006
+
+eingefügt
+
+-
+
+§ 20
+
+16.05.2006
+
+21.05.2006
+
+eingefügt
+
+-
+
+6
 
 Anhang 730.120
 
