@@ -3,153 +3,112 @@ jurisdiction: "TG"
 number: "173.21"
 title: "Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/214372/de"
+version: "2024-05-04"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/173.21/versions/2767/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18327"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.21
 
-Verordnung des Verwaltungsgerichts über die
-Organisation und den Geschäftsgang
-vom 14. November 2012 (Stand 1. Januar 2013)
+Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang
 
-1. Organisation
-§ 1
-Gesamtgericht
-1 Das Gesamtgericht, bestehend aus den Mitgliedern gemäss § 31 Abs. 1 des Verwaltungsrechtspflegegesetzes1), ist für folgende Geschäfte zuständig:
-1.
-Erlass der Verordnung über die Organisation und den Geschäftsgang des Verwaltungsgerichts, der Verordnung des Verwaltungsgerichts über die Organisationen und den Geschäftsgang der Rekurskommissionen sowie weiterer Verordnungen;
-2.
-Wahl der Gerichtsschreiberinnen und -schreiber und des Kanzleipersonals;
-3.
-jährlicher Rechenschaftsbericht an den Grossen Rat;
-4.
-Stellungnahmen und Vernehmlassungen;
-5.
-Aufsicht über die Geschäftsführung der Rekurskommissionen und der Enteignungskommission.
-2 Auf Antrag eines Mitglieds können dem Gesamtgericht weitere Geschäfte vorgelegt werden.
-§ 2
-Präsidium
-1 Das Präsidium besteht aus der Präsidentin oder dem Präsidenten und der Vizepräsidentin oder dem Vizepräsidenten.
-2 Dem Präsidium obliegt die Leitung des Gerichts, die Aufsicht über das Personal
-und es ist für die übrigen Verwaltungsgeschäfte zuständig.
-3 Die Präsidentin oder der Präsident steht dem Gesamtgericht vor, vertritt das Verwaltungsgericht nach aussen und informiert die Öffentlichkeit über einen Entscheid,
-soweit ein berechtigtes allgemeines Interesse besteht.
-§ 3
-Gerichtsschreiberinnen oder Gerichtsschreiber
-1 Die Gerichtsschreiberinnen und Gerichtsschreiber nehmen mit beratender Stimme
-an den Sitzungen des Spruchkörpers und in der Regel an den Sitzungen des Gesamtgerichts teil.
-1)
+(VVOG)
 
-RB 170.1
+vom 24.04.2024 (Stand 04.05.2024)
 
-* Änderungstabelle am Schluss des Erlasses
+Erlassen vom Verwaltungsgericht gestützt auf § 33 Abs. 4 des Gesetzes über die Verwaltungsrechtspflege (VRG)[^1].
 
-1
+# 1. Organisation
 
-173.21
-§ 4
+###### § 1 Gesamtgericht
 
-Organisation und Geschäftsgang - V des Verwaltungsgerichts
+<sup>1</sup> Das Gesamtgericht, bestehend aus den Mitgliedern gemäss § 31 Abs. 1 VRG, ist für folgende Geschäfte zuständig:
 
-leitende Gerichtsschreiberin oder leitender Gerichtsschreiber
+- 1. Erlass von Ausführungsverordnungen, insbesondere der Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang und der Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang der Rekurskommission[^2]
+- 2. Genehmigung der Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber und des Kanzleipersonals
+- 3. Ernennung der leitenden Gerichtsschreiberin oder des leitenden Gerichtsschreibers und ihrer oder seiner Stellvertretung
+- 4. jährlicher Rechenschaftsbericht an den Grossen Rat
+- 5. Beschlussfassung über die Veröffentlichung von Entscheiden
+- 6. Stellungnahmen und Vernehmlassungen
+- 7. Aufsicht über die Geschäftsführung der Rekurskommissionen gemäss § 38 ff. VRG und der Enteignungskommission
 
-Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber leitet die
-Kanzlei und ist insbesondere für folgende Geschäfte zuständig:
-1.
-Protokollführung des Gesamtgerichts.
-2.
-Erlass der Entscheide über Gesuche um Stundung oder Erlass von Forderungen des Gerichts, die den Betrag von Fr. 500 nicht überschreiten.
-2 Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber kann von der
-Präsidentin oder vom Präsidenten zu weiterer Mitarbeit hinzugezogen werden.
-1
+<sup>2</sup> Auf Antrag eines Mitglieds können dem Gesamtgericht weitere Geschäfte vorgelegt werden.
 
-2. Geschäftsgang
-§ 5
-Verfahrensleitung
-1 Das Präsidium leitet das Verfahren und trifft die notwendigen Massnahmen.
-2 Es kann auch ein anderes Mitglied oder Ersatzmitglied des Verwaltungsgerichtes
-als Instruktionsrichterin oder -richter bestimmen.
-§ 6
-Referentin oder Referent
-1 Das Präsidium kann in angemessener Reihenfolge ein Mitglied, ein Ersatzmitglied,
-eine Gerichtsschreiberin oder einen Gerichtsschreiber als Referenten bestimmen.
-2 Die Referentin oder der Referent stellt einen schriftlich begründeten Antrag für allfällige weitere Beweiserhebungen und die Erledigung des Geschäfts.
-§ 7
-Verständigung, Vergleich
-1 Vorschläge für eine gütliche Verständigung oder einen Vergleich sind den Beteiligten von der Instruktionsrichterin oder vom Instruktionsrichter zu unterbreiten.
-§ 8
-Sitzung
-1 Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident als
-vorsitzende Richterin oder vorsitzender Richter bestimmt den Sitzungstermin und
-lässt die Akten samt Antrag bei den Richterinnen und Richtern zirkulieren.
-2 Kann ein Mitglied an einer Sitzung nicht teilnehmen oder muss es in den Ausstand
-treten, hat es dies der vorsitzenden Richterin oder dem vorsitzenden Richter begründet und rechtzeitig mitzuteilen.
-3 Die Präsidentin oder der Präsident bietet Ersatzmitglieder oder ausserordentliche
-Ersatzmitglieder auf.
+###### § 2 Präsidium
 
-2
+<sup>1</sup> Das Präsidium besteht aus der Präsidentin oder dem Präsidenten und der Vizepräsidentin oder dem Vizepräsidenten.
 
-Organisation und Geschäftsgang - V des Verwaltungsgerichts
+<sup>2</sup> Ihm obliegt die Leitung des Gerichts und die Aufsicht über das Personal.
 
-§ 9
+<sup>3</sup> Es ist für die übrigen Verwaltungsgeschäfte zuständig.
 
-173.21
+<sup>4</sup> Der Präsident oder die Präsidentin steht dem Gesamtgericht vor und vertritt das Gericht nach aussen.
 
-Beschlussfassung
+###### § 3 Leitende Gerichtsschreiberin oder leitender Gerichtsschreiber
 
-Das Verwaltungsgericht fällt seine Entscheide nach mündlicher Beratung in einer
-Sitzung oder im Zirkulationsverfahren.
-2 Die Gerichtsschreiberin oder der Gerichtsschreiber hat beratende Stimme mit dem
-Recht, Anträge zu stellen.
-3 Das Präsidium kann von sich aus oder auf Antrag der Instruktionsrichterin oder des
-Instruktionsrichters oder der Referentin oder des Referenten eine mündliche Verhandlung anordnen.
-1
+<sup>1</sup> Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber ist insbesondere für folgende Geschäfte zuständig:
 
-§ 10
-Redaktion
-1 Die Redaktion der Entscheide erfolgt auf Grund des Referates und der Beratung
-durch die Gerichtsschreiberin oder den Gerichtsschreiber. Die vorsitzende Richterin
-oder der vorsitzende Richter prüft den Entwurf.
-2 Der Spruchkörper kann sich die Genehmigung vorbehalten.
-§ 11
-Unterzeichnung
-1 Die Entscheide des Gerichtes sind von der vorsitzenden Richterin oder vom vorsitzenden Richter und von der Gerichtsschreiberin oder vom Gerichtsschreiber zu unterzeichnen.
-§ 12
-Abschreibung
-1 Die Abschreibung am Protokoll infolge Vergleichs, Rückzugs oder Anerkennung
-erfolgt durch selbständigen Präsidialentscheid.
+- 1. Leitung der Kanzlei
+- 2. Protokollführung des Gesamtgerichts
+- 3. Erlass der Entscheide über Gesuche um Stundung oder Erlass von Forderungen des Gerichts, die den Betrag von Fr. 500 nicht überschreiten
+- 4. Ausstellen von Bescheinigungen über die Rechtskraft oder die Vollstreckbarkeit der Entscheide des Verwaltungsgerichts sowie über den Beschwerdeeingang gegen Entscheide unterer Instanzen
 
-3. Schlussbestimmungen
-§ 13
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Verwaltungsgerichtes über die Organisation und den Geschäftsgang vom 8. August 1984 wird aufgehoben.
-§ 14
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. Januar 2013 in Kraft.
+<sup>2</sup> Das Präsidium kann ihr oder ihm weitere Geschäfte zuweisen.
 
-3
+<sup>3</sup> Ist sie oder er abwesend, besorgt ihre oder seine Stellvertretung die Geschäfte.
 
-173.21
+###### § 4 Gerichtsschreiberinnen und Gerichtsschreiber
 
-Organisation und Geschäftsgang - V des Verwaltungsgerichts
+<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber nehmen mit beratender Stimme und Antragsrecht am Zirkulationsverfahren, an den Sitzungen des Spruchkörpers und in der Regel an den Sitzungen des Gesamtgerichts teil.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+# 2. Geschäftsgang
 
-4
+###### § 5 Verfahrensleitung
 
-Beschluss
-14.11.2012
+<sup>1</sup> Das Präsidium bestimmt ein Mitglied des Gerichts als Instruktionsrichterin oder Instruktionsrichter.
 
-Inkrafttreten
-01.01.2013
+<sup>2</sup> Diese oder dieser leitet das Verfahren, trifft die notwendigen Massnahmen und kann Beweise abnehmen, soweit nicht die Beweisabnahme durch das Gericht angezeigt ist (§ 59 VRG).
 
-Änderung
-Erstfassung
+###### § 6 Referentin oder Referent
 
-Amtsblatt
-48/2012
+<sup>1</sup> Das Präsidium bestimmt in angemessener Reihenfolge ein Mitglied, ein Ersatzmitglied oder ausnahmsweise eine Gerichtsschreiberin oder einen Gerichtsschreiber als Referentin oder Referenten.
+
+<sup>2</sup> Die Referentin oder der Referent stellt einen schriftlich begründeten Antrag für allfällige weitere Beweiserhebungen und die Erledigung des Geschäfts.
+
+###### § 7 Verständigung oder Vergleich
+
+<sup>1</sup> Das verfahrensleitende Gerichtsmitglied kann den Beteiligten Vorschläge für eine gütliche Verständigung oder einen Vergleich unterbreiten.
+
+###### § 8 Sitzung
+
+<sup>1</sup> Das Präsidium bestimmt den Sitzungstermin, die Zusammensetzung der Spruchkörper und die zu behandelnden Traktanden.
+
+<sup>2</sup> Kann ein Mitglied oder Ersatzmitglied an einer Sitzung nicht teilnehmen oder muss es in den Ausstand treten, hat es dies dem vorsitzenden Gerichtsmitglied begründet und rechtzeitig mitzuteilen.
+
+###### § 9 Beschlussfassung
+
+<sup>1</sup> Das Gericht fällt seine Entscheide nach mündlicher Beratung oder im Zirkulationsverfahren.
+
+<sup>2</sup> Soll der Beschluss im Zirkulationsverfahren gefasst werden, lässt das verfahrensleitende Gerichtsmitglied in Absprache mit dem Präsidium die Akten samt Antrag bei den Mitgliedern des Spruchkörpers zirkulieren. Jedes Mitglied des Spruchkörpers hat das Recht, eine mündliche Beratung zu verlangen.
+
+###### § 10 Redaktion
+
+<sup>1</sup> Die Redaktion der Entscheide erfolgt auf Grund des Referates und der Beratung durch die Gerichtsschreiberin oder den Gerichtsschreiber. Das vorsitzende Gerichtsmitglied prüft den Entwurf.
+
+<sup>2</sup> Der Spruchkörper kann sich die Genehmigung vorbehalten.
+
+###### § 11 Unterzeichnung
+
+<sup>1</sup> Die Entscheide des Gerichts sind vom vorsitzenden Gerichtsmitglied und von der Gerichtsschreiberin oder vom Gerichtsschreiber zu unterzeichnen.
+
+18/2024
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 24.04.2024 | 04.05.2024 | Erstfassung | 18/2024 |
+
+[^1]: RB 170.1
+[^2]: RB 173.31
