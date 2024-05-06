@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 5 02"
 title: "Loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2020-02-13"
-source: "https://www.lexfind.ch/tolv/218820/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31532"
 format: "pdf"
 ---
 
-rsGE K 5 02: Loi d’application de la législation fédérale sur les denrées alimentaires ...
+rsGE K 5 02: Loi d’application de la législation fédérale sur les denrées alimentaires et les ...
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 7 mai 2024
 
 Loi d’application de la législation
 fédérale sur les denrées
@@ -78,11 +78,11 @@ potable et de piscines publiques.
 2 L’office cantonal de l’inspection et des relations du travail, soit pour lui :
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 5 02: Loi d’application de la législation fédérale sur les denrées alimentaires ...
-a) le service de police du commerce et de lutte contre le travail au noir informe le service de toute autorisation
-d’exploiter délivrée ou radiée en application de la loi sur la restauration, le débit de boissons, l’hébergement
-et le divertissement, du 19 mars 2015, et de la loi sur la vente à l’emporter des boissons alcooliques, du
-22 janvier 2004, dans un délai de 30 jours;
+rsGE K 5 02: Loi d’application de la législation fédérale sur les denrées alimentaires et les ...
+a) la direction de la police du commerce et de lutte contre le travail au noir (1) informe le service de toute
+autorisation d’exploiter délivrée ou radiée en application de la loi sur la restauration, le débit de boissons,
+l’hébergement et le divertissement, du 19 mars 2015, et de la loi sur la vente à l’emporter des boissons
+alcooliques, du 22 janvier 2004, dans un délai de 30 jours;
 b) le répertoire des entreprises du canton de Genève informe le service de toute création ou radiation
 d’entreprises relevant de la législation sur les denrées alimentaires. Il fournit également en temps utile, et
 sur demande du service, toute information sur un établissement spécifique.
@@ -150,7 +150,7 @@ obligatoire.
 émoluments perçus dans le cadre du traitement de la requête en autorisation de construire.
 Source SILGENEVE PUBLIC, 2
 
-rsGE K 5 02: Loi d’application de la législation fédérale sur les denrées alimentaires ...
+rsGE K 5 02: Loi d’application de la législation fédérale sur les denrées alimentaires et les ...
 4 En cas de non-respect des plans approuvés, le service prend les mesures nécessaires afin de rétablir la
 
 sécurité alimentaire. Il peut en outre dénoncer les manquements constatés au département chargé des
@@ -177,8 +177,8 @@ Entraide
 Art. 12
 Entraide
 1 Dans les cas graves et répétés d’infractions :
-a) à la législation sur les denrées alimentaires, le chimiste cantonal peut en informer le service de police du
-commerce et de lutte contre le travail au noir, les polices cantonales et communales ou toute autre
+a) à la législation sur les denrées alimentaires, le chimiste cantonal peut en informer la direction de la police
+du commerce et de lutte contre le travail au noir (1), les polices cantonales et communales ou toute autre
 institution délivrant l’autorisation d’exploiter;
 b) à la législation sur les denrées alimentaires en lien avec des produits issus de l’agriculture genevoise, le
 chimiste cantonal peut en informer l’office cantonal de l’agriculture et de la nature si la non-conformité peut
@@ -226,7 +226,7 @@ Dispositions finales et transitoires
 Clause abrogatoire
 Source SILGENEVE PUBLIC, 3
 
-rsGE K 5 02: Loi d’application de la législation fédérale sur les denrées alimentaires ...
+rsGE K 5 02: Loi d’application de la législation fédérale sur les denrées alimentaires et les ...
 La loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels, du 16 décembre
 1999, est abrogée.
 Art. 18
@@ -238,14 +238,16 @@ Un délai transitoire d’un an à compter de l’entrée en vigueur de la prés
 formation de base suffisante telle que définie à l’article 9.
 
 RSG
+K 5 02
 
 Intitulé
 
 L d’application de la législation
 fédérale sur les denrées
 alimentaires et les objets usuels
-Modification : néant
-K 5 02
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05
+(5/2a, 12/1a)
 
 Date
 d'adoption
@@ -256,5 +258,9 @@ vigueur
 13.09.2019
 
 13.02.2020
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 4
