@@ -3,210 +3,110 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231802/fr"
+version: "2024-05-07"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_g3_02p02.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement économique du ...
+**Dernières modifications au 7 mai 2024**
 
-Source SILGENEVE PUBLIC
-
-Dernières modifications au 29 août 2023
-
-Règlement d'application de la loi
-fédérale sur l'approvisionnement
-économique du pays
-(RaLAEP)
-
-G 3 02.02
+Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays<br>(RaLAEP)
 
 du 17 novembre 2004
+
 (Entrée en vigueur : 25 novembre 2004)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
+
 vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP – RS 531);
-vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet
-1983 (ordonnance d'organisation de l'approvisionnement du pays – RS 531.11),
+
+vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays – RS 531.11),
+
 arrête :
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
-Objet
-Le présent règlement a pour but d'appliquer dans le canton de Genève les mesures décidées par le Conseil
-fédéral en matière d'approvisionnement économique du pays.
+Le présent règlement a pour but d'appliquer dans le canton de Genève les mesures décidées par le Conseil fédéral en matière d'approvisionnement économique du pays.
 
-Chapitre II
+# Chapitre II Office cantonal
 
-Office cantonal
+###### Art. 2 Organisation
 
-Art. 2
-Organisation
-1 Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui
-dépend du département des institutions et du numérique(14).
-2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après :
-délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du département des institutions et du
-numérique(14).
-3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec
-les services de l'administration cantonale ainsi que les communes qui sont engagés dans les processus de
-réglementation et de rationnement, en particulier :
-a) l’office cantonal des véhicules(11);
-b) le service de police du commerce et de lutte contre le travail au noir (9);
-c) l’office cantonal de l’énergie(5);
-d) les offices communaux d'approvisionnement économique du pays.
-4 En cas de besoin, le délégué cantonal requiert le concours d'autres services de l'administration cantonale.
-Art. 3
-Compétences
+<sup>1</sup> Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui dépend du département des institutions et du numérique[^1].
+
+<sup>2</sup> L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après : délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du département des institutions et du numérique[^1].
+
+<sup>3</sup> Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui sont engagés dans les processus de réglementation et de rationnement, en particulier :
+
+- a) l’office cantonal des véhicules[^2];
+- b) la direction de la police du commerce et de lutte contre le travail au noir[^3];
+- c) l’office cantonal de l’énergie[^4];
+- d) les offices communaux d'approvisionnement économique du pays.
+
+<sup>4</sup> En cas de besoin, le délégué cantonal requiert le concours d'autres services de l'administration cantonale.
+
+###### Art. 3 Compétences
+
 Les compétences de l'office cantonal sont notamment les suivantes :
-a) appliquer, à l'échelon cantonal, les mesures fédérales en matière d'approvisionnement économique du
-pays;
-b) coordonner et superviser l'activité des services de l'administration cantonale et des communes concernées
-par l'approvisionnement économique du pays;
-c) apporter son assistance aux responsables des offices communaux d'approvisionnement économique du
-pays;
-d) proposer au Conseil d'Etat les mesures propres à améliorer les conditions d'application des dispositions
-fédérales;
-e) renseigner les autorités et la population sur les mesures cantonales d'application en matière de
-réglementation et de rationnement.
 
-Chapitre III
+- a) appliquer, à l'échelon cantonal, les mesures fédérales en matière d'approvisionnement économique du pays;
+- b) coordonner et superviser l'activité des services de l'administration cantonale et des communes concernées par l'approvisionnement économique du pays;
+- c) apporter son assistance aux responsables des offices communaux d'approvisionnement économique du pays;
+- d) proposer au Conseil d'Etat les mesures propres à améliorer les conditions d'application des dispositions fédérales;
+- e) renseigner les autorités et la population sur les mesures cantonales d'application en matière de réglementation et de rationnement.
 
-Offices communaux d'approvisionnement économique du pays
-Source SILGENEVE PUBLIC, 1
+# Chapitre III Offices communaux d'approvisionnement économique du pays
 
-rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement économique du ...
+###### Art. 4 Organisation
 
-Art. 4
-Organisation
-1 Les communes instituent un office communal pour l'approvisionnement économique du pays (ci-après : office
-communal).
-2 Elles désignent le responsable de l'office communal et son remplaçant.
-Art. 5
-Compétences
-Les offices communaux appliquent à l'échelon communal les mesures fédérales
-d'approvisionnement économique du pays, en particulier dans les domaines suivants :
-a) rationnement des denrées alimentaires;
-b) rationnement des huiles de chauffage.
+<sup>1</sup> Les communes instituent un office communal pour l'approvisionnement économique du pays (ci-après : office communal).
 
-en
+<sup>2</sup> Elles désignent le responsable de l'office communal et son remplaçant.
 
-matière
+###### Art. 5 Compétences
 
-Art. 6
-Charges de fonctionnement
+Les offices communaux appliquent à l'échelon communal les mesures fédérales en matière d'approvisionnement économique du pays, en particulier dans les domaines suivants :
+
+- a) rationnement des denrées alimentaires;
+- b) rationnement des huiles de chauffage.
+
+###### Art. 6 Charges de fonctionnement
+
 Les communes prévoient à leur budget annuel les charges de fonctionnement de leur office communal.
 
-Chapitre IV
+# Chapitre IV Dispositions particulières
 
-Dispositions particulières
+###### Art. 7 Renfort en personnel
 
-Art. 7
-Renfort en personnel
-En cas de mise en œuvre des mesures de rationnement décrétées par l'autorité fédérale, les services
-concernés de l'administration cantonale ainsi que les communes donnent la priorité aux travaux qui en résultent.
-Le cas échéant, les effectifs en personnel sont renforcés.
+En cas de mise en œuvre des mesures de rationnement décrétées par l'autorité fédérale, les services concernés de l'administration cantonale ainsi que les communes donnent la priorité aux travaux qui en résultent. Le cas échéant, les effectifs en personnel sont renforcés.
 
-Chapitre V
+# Chapitre V Dispositions finales et transitoires
 
-Dispositions finales et transitoires
+###### Art. 8 Entrée en vigueur
 
-Art. 8
-Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
-RSG
+# Tableau des modifications
 
-Intitulé
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| G 3 02.02 R d'application de la loi fédérale sur l'approvisionnement économique du pays | 17.11.2004 | 25.11.2004 |
 
-G 3 02.02 R d'application de la loi fédérale
-sur l'approvisionnement
-économique du pays
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (2)
-2. n.t. : 2/3b
-3. n.t. : rectification selon 7C/1, B 2 05
-(2/3a, 2/3c)
-4. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-2/2)
-5. n.t. : rectification selon 7C/1, B 2 05
-(2/3a, 2/3c)
-6. a. : 3/2
-7. n.t. : 2/3a
-8. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-2/2)
-9. n.t. : rectification selon 7C/1, B 2 05
-(2/3b)
-10. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-2/2)
-11. n.t. : rectification selon 7C/1, B 2 05
-(2/3a)
-12. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-2/2)
-13. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-2/2)
-14. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-2/2)
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-17.11.2004
-
-25.11.2004
-
-30.05.2006
-17.10.2007
-11.11.2008
-
-30.05.2006
-01.12.2007
-11.11.2008
-
-18.05.2010
-
-18.05.2010
-
-04.03.2013
-
-04.03.2013
-
-21.08.2013
-16.04.2014
-15.05.2014
-
-28.08.2013
-23.04.2014
-15.05.2014
-
-01.01.2017
-
-01.01.2017
-
-04.09.2018
-
-04.09.2018
-
-15.11.2018
-
-15.11.2018
-
-14.05.2019
-
-14.05.2019
-
-31.08.2021
-
-31.08.2021
-
-29.08.2023
-
-29.08.2023
-
-Source SILGENEVE PUBLIC, 2
+[^1]: *n.t.* : rectification selon 7C/1, B 2 05 (2/1, 2/2) (adopté 29.08.2023, en vigueur 29.08.2023)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (2/3a) (adopté 15.11.2018, en vigueur 15.11.2018)
+[^3]: *n.t.* : rectification selon 7C/1, B 2 05 (2/3b) (adopté 07.05.2024, en vigueur 07.05.2024)
+[^4]: *n.t.* : rectification selon 7C/1, B 2 05 (2/3a, 2/3c) (adopté 04.03.2013, en vigueur 04.03.2013)
+[^5]: *n.t.* : rectification selon 7C/1, B 2 05 (2) (adopté 30.05.2006, en vigueur 30.05.2006)
+[^6]: *n.t.* : 2/3b (adopté 17.10.2007, en vigueur 01.12.2007)
+[^7]: *n.t.* : rectification selon 7C/1, B 2 05 (2/3a, 2/3c) (adopté 11.11.2008, en vigueur 11.11.2008)
+[^8]: *n.t.* : rectification selon 7C/1, B 2 05 (2/1, 2/2) (adopté 18.05.2010, en vigueur 18.05.2010)
+[^9]: *a.* : 3/2 (adopté 21.08.2013, en vigueur 28.08.2013)
+[^10]: *n.t.* : 2/3a (adopté 16.04.2014, en vigueur 23.04.2014)
+[^11]: *n.t.* : rectification selon 7C/1, B 2 05 (2/1, 2/2) (adopté 15.05.2014, en vigueur 15.05.2014)
+[^12]: *n.t.* : rectification selon 7C/1, B 2 05 (2/3b) (adopté 01.01.2017, en vigueur 01.01.2017)
+[^13]: *n.t.* : rectification selon 7C/1, B 2 05 (2/1, 2/2) (adopté 04.09.2018, en vigueur 04.09.2018)
+[^14]: *n.t.* : rectification selon 7C/1, B 2 05 (2/1, 2/2) (adopté 14.05.2019, en vigueur 14.05.2019)
+[^15]: *n.t.* : rectification selon 7C/1, B 2 05 (2/1, 2/2) (adopté 31.08.2021, en vigueur 31.08.2021)
