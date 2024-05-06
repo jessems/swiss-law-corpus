@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 15.04"
 title: "Règlement d’application de la loi fédérale sur la métrologie"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/218606/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31477"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 15.04: Règlement d’application de la loi fédérale sur la métrolog
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 7 mai 2024
 
 Règlement d’application de la loi
 fédérale sur la métrologie
@@ -45,7 +45,7 @@ Art. 2
 Autorités compétentes
 1 Le secteur de la métrologie est l’autorité cantonale d’application des dispositions légales mentionnées en
 préambule, sous réserve de l’article 9.
-2 Il est placé sous la surveillance du service de police du commerce et de lutte contre le travail au noir.
+2 Il est placé sous la surveillance de la direction de la police du commerce et de lutte contre le travail au noir (1).
 Art. 3
 Attributions
 1 Les vérificateurs en métrologie ont notamment les attributions et devoirs suivants :
@@ -99,20 +99,21 @@ Autres émoluments
 1 Le secteur de la métrologie perçoit en outre d’autres émoluments conformément à l’article 6 de l’ordonnance
 fédérale sur les émoluments de vérification et de contrôle en métrologie, du 23 novembre 2005, pour les postes
 ci-après :
-a) études préliminaires nécessaires, taux horaire selon
-tarif fédéral :
+a) études préliminaires nécessaires, taux horaire selon tarif fédéral :
 123 fr.
 b) déplacement en vue de la vérification :
-– montant forfaitaire du déplacement :
+–
+montant forfaitaire du déplacement :
 40 fr.
-– montant forfaitaire du déplacement lors de
-vérifications groupées dans le même périmètre ou
-de vérifications dans un commerce doté d’une
-seule balance de 10 kg au plus :
+–
+montant forfaitaire du déplacement lors de vérifications
+groupées dans le même périmètre ou de vérifications dans un
 15 fr.
-– montant forfaitaire pour chaque quart d’heure
+commerce doté d’une seule balance de 10 kg au plus :
+–
+montant forfaitaire pour chaque quart d’heure d’attente entamé
 40 fr.
-d’attente entamé imputable à l’assujetti :
+imputable à l’assujetti :
 c) transport des poids :
 –
 montant forfaitaire du transport jusqu’à 20 kg :
@@ -121,64 +122,60 @@ montant forfaitaire du transport jusqu’à 20 kg :
 montant forfaitaire du transport de 21 kg à 99 kg :
 30 fr.
 –
-montant forfaitaire du transport de 100 kg à
-499 kg :
+montant forfaitaire du transport de 100 kg à 499 kg :
 50 fr.
 –
-taux horaire du transport dès 500 kg avec le
+taux horaire du transport dès 500 kg avec le camion de
+10 tonnes :
 210 fr.
-camion de 10 tonnes :
-d) transport du matériel technique nécessaire à la
-vérification des appareils de mesure volumétriques
-jusqu’à 150 litres/minute, ainsi que des instruments
-utiles à divers travaux d'étalonnage exécutés hors du
-bureau cantonal :
+d) transport du matériel technique nécessaire à la vérification des
+appareils de mesure volumétriques jusqu’à 150 litres/minute, ainsi
+que des instruments utiles à divers travaux d'étalonnage exécutés
+hors du bureau cantonal :
 30 fr.
-e) transport et mise à disposition de la jauge étalon de
+e) transport et mise à disposition de la jauge étalon de 1 000 litres,
+montant forfaitaire journalier :
 180 fr.
-1 000 litres, montant forfaitaire journalier :
-f) transport et mise à disposition de la jauge étalon de
-10 000 litres, montant forfaitaire journalier :
+f) transport et mise à disposition de la jauge étalon de 10 000 litres,
 400 fr.
-g) contrôles d’instruments réglementés à la demande de
-particuliers, taux horaire selon tarif fédéral :
+montant forfaitaire journalier :
+g) contrôles d’instruments réglementés à la demande de particuliers,
+taux horaire selon tarif fédéral :
 123 fr.
-h) emploi du camion grue avec 10 000 kg de poids
-étalons, avec chauffeur :
+h) emploi du camion grue avec 10 000 kg de poids étalons, avec
+chauffeur :
 –
 montant forfaitaire pour la 1re heure :
 210 fr.
-e
 –
-taux horaire, dès la 2 heure :
+taux horaire, dès la 2e heure :
 210 fr.
-i) pesage effectué au moyen du pont à bascule public,
-montant forfaitaire par ticket de pesage :
+i) pesage effectué au moyen du pont à bascule public, montant
 25 fr.
-j) location des poids étalons (sans transport), montant
-forfaitaire par jour et par fraction de 20 kg :
+forfaitaire par ticket de pesage :
+j) location des poids étalons (sans transport), montant forfaitaire par
+jour et par fraction de 20 kg :
 5 fr.
+k) fourniture de gaz de référence par appareil
+50 fr.
+l) transport du matériel de vérification spécifique pour les analyseurs
+50 fr.
+de fumée :
 Source SILGENEVE PUBLIC, 2
 
 rsGE I 1 15.04: Règlement d’application de la loi fédérale sur la métrologie (RaLMétr)
-k) fourniture de gaz de référence par appareil
-50 fr.
-l) transport du matériel de vérification spécifique pour les
-analyseurs de fumée :
-50 fr.
-m) transport du matériel technique nécessaire à la
-vérification des appareils mesureurs des gaz
-d’échappement ainsi que des instruments utiles à
-divers travaux d’étalonnage exécutés hors du bureau
+m) transport du matériel technique nécessaire à la vérification des
+appareils mesureurs des gaz d’échappement ainsi que des
+instruments utiles à divers travaux d’étalonnage exécutés hors du
+bureau cantonal :
 30 fr.
-cantonal :
 n) attestations diverses, montant par document :
 40 fr.
 o) plaques et fournitures pour caisses de cubage :
 20 fr.
-p) déplacements et contrôles non soumis aux domaines
-réglementés, taux horaire selon tarif cantonal :
+p) déplacements et contrôles non soumis aux domaines réglementés,
 175 fr.
+taux horaire selon tarif cantonal :
 2 Les frais de location d’instruments de mesure et d’autres moyens auxiliaires nécessaires pourront, le cas
 échéant, être exigés en sus des montants prévus à l’alinéa 1.
 3 Pour le calcul de la durée du travail selon le taux horaire, les quarts d’heure entamés sont facturés dans leur
@@ -217,10 +214,10 @@ RSG
 
 Intitulé
 
-R d’application de la loi fédérale sur
-la métrologie
-Modification : néant
-I 1 15.04
+I 1 15.04 R d’application de la loi fédérale
+sur la métrologie
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 
 Date
 d'adoption
@@ -231,5 +228,9 @@ vigueur
 21.12.2016
 
 01.01.2017
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 3
