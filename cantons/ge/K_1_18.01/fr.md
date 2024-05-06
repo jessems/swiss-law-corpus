@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18.01"
 title: "Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230546/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31795"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 18.01: Règlement d'application relatif à la loi sur l'interdiction de
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2023
+Dernières modifications au 7 mai 2024
 
 Règlement d'application relatif à
 la loi sur l'interdiction de fumer
@@ -34,12 +34,12 @@ Contrôle et constat d'infraction
 1 Le département chargé de la régulation du commerce (ci-après : département) procède ou fait procéder aux
 inspections et contrôles nécessaires à l'application de la loi et du présent règlement. Il peut requérir la
 collaboration de la police et des agents de la police municipale, ainsi que des agents publics du service de la
-consommation et des affaires vétérinaires, du service de police du commerce et de lutte contre le travail au noir
-et du service de l’air, du bruit et des rayonnements non ionisants.
+consommation et des affaires vétérinaires, de la direction de la police du commerce et de lutte contre le travail
+au noir(9) et du service de l’air, du bruit et des rayonnements non ionisants.
 2 La police, les agents de la police municipale, les agents publics du service de la consommation et des affaires
-vétérinaires ainsi que le service de police du commerce et de lutte contre le travail au noir interviennent d'office
-lorsque, dans le cadre de leurs missions, ils constatent une infraction à l'interdiction de fumer dans un lieu visé
-à l'article 3 de la loi.
+vétérinaires ainsi que la direction de la police du commerce et de lutte contre le travail au noir (9) interviennent
+d'office lorsque, dans le cadre de leurs missions, ils constatent une infraction à l'interdiction de fumer dans un
+lieu visé à l'article 3 de la loi.
 3 Le constat d'infraction est adressé au service des contraventions par l'autorité qui a procédé au contrôle.
 4 L’autorité en communique en outre une copie au service du médecin cantonal.
 5 Les autorités compétentes collaborent entre elles et se concertent pour assurer une bonne exécution de la loi.
@@ -176,6 +176,8 @@ ionisants » : 1/2
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 7. n.t. : 1
 8. n. : 3A, 6/5; n.t. : 1°cons.
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+1/2)
 
 Date
 d'adoption
@@ -200,11 +202,13 @@ vigueur
 03.09.2019
 06.04.2022
 03.05.2023
+07.05.2024
 
 02.07.2014
 01.01.2017
 03.09.2019
 09.04.2022
 01.06.2023
+07.05.2024
 
 Source SILGENEVE PUBLIC, 3
