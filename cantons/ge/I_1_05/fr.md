@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/218602/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239354/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30868"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 05: Loi sur les heures d’ouverture des magasins(15) (LHOM)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 3 septembre 2019
+Dernières modifications au 7 mai 2024
 
 Loi sur les heures d’ouverture
 des magasins
@@ -40,10 +40,9 @@ Champ d’application, autorité compétente et définitions
 Art. 1
 Champ d’application
 La présente loi s’applique à tous les magasins sis sur le territoire du canton de Genève.
-Art. 2(23)
-Autorités compétentes
-Le département chargé de la régulation du commerce, soit pour lui le service de police du commerce et de lutte
-contre le travail au noir (ci-après : service) est chargé de l’application de la présente loi.
+Art. 2(23) Autorités compétentes
+Le département chargé de la régulation du commerce, soit pour lui la direction de la police du commerce et de
+lutte contre le travail au noir(25) (ci-après : la direction(25)), est chargé de l’application de la présente loi.
 Art. 3(7)
 
 Définitions
@@ -61,7 +60,7 @@ d’achat ou de prise de commandes au détail à l’exclusion des ventes de bie
 analogues.
 Art. 3A(7) Contestation sur le régime applicable
 En cas de contestation sur le régime applicable à un magasin, en raison notamment de la diversité des articles
-vendus par lui, le service(23) statue en se référant au caractère dominant des ventes de ce magasin.
+vendus par lui, la direction(25) statue en se référant au caractère dominant des ventes de ce magasin.
 Art. 3B(7) Prise de commandes
 La prise de commandes au détail par toute personne, assujettie ou non à la loi fédérale sur les voyageurs de
 commerce, du 4 octobre 1930, est interdite le soir et le dimanche, pendant les heures de fermeture normales
@@ -75,7 +74,7 @@ Art. 4
 Exceptions générales
 Ne sont pas assujettis :
 a) les kiosques et entreprises de services aux voyageurs qui sont au bénéfice des dispositions dérogatoires
-découlant de l’article 26 de l’ordonnance 2 relative à la loi sur le travail, du 10 mai 2000; (12)
+découlant de l’article 26 de l’ordonnance 2 relative à la loi sur le travail, du 10 mai 2000;(12)
 Source SILGENEVE PUBLIC, 1
 
 rsGE I 1 05: Loi sur les heures d’ouverture des magasins(15) (LHOM)
@@ -83,26 +82,25 @@ b) les magasins, à condition qu'ils n'occupent pas de personnel les dimanches e
 qu'au-delà des heures de fermeture normales des magasins; ne sont pas considérés comme du personnel
 au sens de cette disposition les travailleurs exerçant une fonction dirigeante élevée au sens de la loi
 fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de
-s'annoncer au service(23);
+s'annoncer à la direction(25);
 c) les entreprises régies par la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement,
 du 19 mars 2015.(20) En dehors des heures d’ouverture prescrites aux magasins d’alimentation, il leur est
 cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les
 établissements de type « restauration rapide »;(7)
 d) les bureaux de change, agences de voyages, galeries d’art, ateliers de garages et stations-service;
-e) les éventaires et échoppes de forains, marchands de marrons, camelots; (7)
+e) les éventaires et échoppes de forains, marchands de marrons, camelots;(7)
 f) les stands de vente faisant partie intégrante d’une manifestation culturelle, sociale ou sportive; (7)
 g) les ventes volontaires aux enchères publiques;(7)
 h) les magasins et les étalages de marchés considérés comme entreprises familiales au sens de l’article 4
 de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, à condition
 qu’ils n’occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu’au-delà des heures de
-fermeture normales des magasins, et qu’ils observent au moins un jour de fermeture hebdomadaire.(10)
+fermeture normales des magasins, et qu’ils observent au moins un jour de fermeture hebdomadaire. (10)
 Art. 5(7)
 Expositions et marchés
 Sauf dérogation prévue à l’article 7, les expositions commerciales, ainsi que les étalages de marchés, ne
 peuvent être accessibles au public pendant les heures de fermeture prescrites aux magasins vendant les
 articles exposés.
-Art. 6(12)
-Magasins accessoires aux stations-service
+Art. 6(12) Magasins accessoires aux stations-service
 1 Par stations-service, on entend les entreprises qui assurent la distribution de carburant, le service d’entretien,
 de réparation ou de dépannage de véhicules.
 2 La vente, à titre accessoire, d’articles qui ne sont pas en rapport direct avec les activités mentionnées à
@@ -111,17 +109,17 @@ posées par le règlement, concernant la limitation des horaires de vente, de la
 type d’articles vendus.
 Art. 7(7)
 Dérogations
-1 Le service(23) peut accorder des dérogations aux dispositions de la présente loi, lorsqu’un intérêt commercial
+1 La direction(25) peut accorder des dérogations aux dispositions de la présente loi, lorsqu’un intérêt commercial
 ou touristique évident le justifie, pendant les périodes comprises entre le 10 décembre et le 3 janvier et entre le
-1er juin et le 30 septembre ou, en dehors de ces dates, à l’occasion de manifestations spéciales. Le service (23)
+1er juin et le 30 septembre ou, en dehors de ces dates, à l’occasion de manifestations spéciales. La direction (25)
 prend l’avis des associations professionnelles intéressées.
 2 Lorsqu’une exposition commerciale présente un intérêt culturel, artistique ou documentaire évident ou qu’elle
 est, de toute évidence, une manifestation collective d’une ou plusieurs branches de l’économie nationale ou
-cantonale, le service(23) peut, sur requête des organisateurs ou des exposants, accorder une dérogation aux
+cantonale, la direction(25) peut, sur requête des organisateurs ou des exposants, accorder une dérogation aux
 dispositions de la présente loi, pour une durée maximum de 2 semaines.
 Art. 8(7)
 Autorisations spéciales
-Sur requête, le service(23) peut autoriser à être ouverts en dehors des heures d’ouverture des magasins de la
+Sur requête, la direction(25) peut autoriser à être ouverts en dehors des heures d’ouverture des magasins de la
 spécialité :
 Hôtels
 a) les boutiques sises à l’intérieur d’hôtels, pour autant que pendant les heures et jours de fermeture imposés
@@ -150,8 +148,7 @@ Section 1
 
 Principes généraux
 
-Art. 9(12)
-Heures normales de fermeture
+Art. 9(12) Heures normales de fermeture
 1 Sous réserve des régimes particuliers indiqués ci-après ou prévus par le règlement, et des dispositions
 relatives aux fermetures retardées, l’heure de fermeture ordinaire des magasins est 19 h.
 2 L’heure de fermeture du vendredi est 19 h 30.
@@ -170,7 +167,7 @@ Art. 11(18) Boulangeries, pâtisseries et confiseries
 Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi et le dimanche jusqu’à 19 h.
 Art. 12(5) Pharmacies
 Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont
-placées sous la surveillance du département chargé de la santé(24).
+placées sous la surveillance du département chargé de la santé (24).
 Art. 13(12)
 
 Section 3(9)
@@ -183,8 +180,8 @@ Art. 14A(12) Fermeture retardée en décembre
 Pendant la période du 10 décembre au 3 janvier, les magasins peuvent rester ouverts, en plus de l’ouverture
 hebdomadaire jusqu’à 21 h, un soir jusqu’à 21 h 30, avec faculté de servir la clientèle jusqu’à 22 h.
 Art. 15(12) Désignation des soirs
-Le service(23), après avoir pris l’avis des associations professionnelles intéressées, désigne chaque année le
-jour de la semaine retenu pour la fermeture retardée hebdomadaire. Il procède de la même manière pour la
+La direction(25), après avoir pris l’avis des associations professionnelles intéressées, désigne chaque année le
+jour de la semaine retenu pour la fermeture retardée hebdomadaire. Elle procède de la même manière pour la
 fermeture retardée en décembre selon l’article 14A.
 
 Chapitre III
@@ -217,7 +214,7 @@ rsGE I 1 05: Loi sur les heures d’ouverture des magasins(15) (LHOM)
 3 dimanches par an jusqu’à 17 h lorsqu’il existe une convention collective de travail étendue au sens des articles
 1, 1a et 2 de la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail,
 du 28 septembre 1956, dans la branche du commerce de détail du canton de Genève.
-2 Après consultation des partenaires sociaux, le service (23) fixe les dimanches concernés de l’année. Ceux-ci
+2 Après consultation des partenaires sociaux, la direction (25) fixe les dimanches concernés de l’année. Ceux-ci
 sont annoncés dans les meilleurs délais.
 
 Section 2
@@ -226,7 +223,7 @@ Régimes particuliers
 
 Art. 19(5) Pharmacies
 Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont
-placées sous la surveillance du département chargé de la santé(24).
+placées sous la surveillance du département chargé de la santé (24).
 Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier
 L’obligation de fermeture le dimanche et les jours fériés légaux n’est pas imposée entre 10 h et 15 h 30 aux
 magasins de fleurs sis aux abords immédiats d’un établissement hospitalier.
@@ -254,8 +251,8 @@ Art. 25A(7) Dispenses
 1 Les magasins dont le personnel, en vertu d’une convention collective ou d’un contrat individuel, est au bénéfice
 de la semaine de 5 jours de travail, peuvent être dispensés de l’obligation d’être fermés une demi-journée en
 plus du dimanche.
-2 Ils doivent apporter au service(23) tous justificatifs probants pour permettre à ce dernier de prendre acte de
-l’application de la semaine de 5 jours de travail et d’accorder la dispense sollicitée.
+2 Ils doivent apporter à la direction(25) tous justificatifs probants pour permettre à cette dernière de prendre acte
+de l’application de la semaine de 5 jours de travail et d’accorder la dispense sollicitée.
 Art. 26(7)
 Art. 27(7) Choix de la demi-journée
 Les magasins astreints à l’obligation de fermer une demi-journée par semaine au sens de l’article 24, peuvent
@@ -271,19 +268,19 @@ Les magasins assujettis à l’obligation de fermer tout ou partie d’un jour o
 spécial de fermeture, doivent indiquer en permanence leurs heures de fermeture de manière que cette
 indication soit clairement visible de l’extérieur du magasin.
 Art. 29(7) Obligation de renseigner
-L’exploitant du magasin est tenu de fournir au service(23) tous les renseignements dont ce dernier a besoin pour
-prendre sa décision. La production de la comptabilité du magasin peut être exigée.
+L’exploitant du magasin est tenu de fournir à la direction(25) tous les renseignements dont cette dernière a besoin
+pour prendre sa décision. La production de la comptabilité du magasin peut être exigée.
 Source SILGENEVE PUBLIC, 4
 
 rsGE I 1 05: Loi sur les heures d’ouverture des magasins(15) (LHOM)
 Art. 30
 Contrôle
 1 Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur
-demande, tous renseignements utiles pour l’exécution de la présente loi et de son règlement, au service (23) ou
-aux agents désignés par lui à cet effet.
+demande, tous renseignements utiles pour l’exécution de la présente loi et de son règlement, à la direction (25)
+ou aux agents désignés par elle à cet effet.
 2 Les travailleurs exerçant une fonction dirigeante élevée au sens de l'article 3, lettre d, de la loi fédérale sur le
 travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, visés par l'article 4, lettre b, de la présente
-loi, sont tenus de s'annoncer au service(23).
+loi, sont tenus de s'annoncer à la direction(25).
 Art. 31
 Collaboration
 Les services de l’Etat et des communes doivent collaborer à l’application de la présente loi et de son règlement.
@@ -291,13 +288,13 @@ Art. 31A(5) Dispositions fédérales réservées
 Demeurent réservées les dispositions de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce,
 du 13 mars 1964.
 Art. 32(21) Mesures administratives
-1 En cas d’infraction à la présente loi ou à ses dispositions d’exécution, le service (23) peut ordonner, en tenant
+1 En cas d’infraction à la présente loi ou à ses dispositions d’exécution, la direction (25) peut ordonner, en tenant
 compte de la gravité de l’infraction ou de sa réitération, la fermeture du commerce ou le retrait de l’autorisation
 pour une durée d’un mois au plus.
-2 Lorsque l’infraction porte sur les articles 18 et 18A, alinéa 1, le service ordonne l’interdiction d’ouvrir le jour
+2 Lorsque l’infraction porte sur les articles 18 et 18A, alinéa 1, la direction (25) ordonne l’interdiction d’ouvrir le jour
 férié, le ou les dimanches suivants.(23)
 Art. 33(21) Amendes administratives
-En cas d'infraction à la présente loi ou à ses dispositions d'exécution, le service(23) peut infliger une amende
+En cas d'infraction à la présente loi ou à ses dispositions d'exécution, la direction(25) peut infliger une amende
 administrative de 300 francs à 60 000 francs en sus du prononcé des mesures prévues à l'article 32,
 respectivement à la place de celles-ci.
 Art. 34(21)
@@ -340,6 +337,8 @@ vigueur
 Source SILGENEVE PUBLIC, 5
 
 rsGE I 1 05: Loi sur les heures d’ouverture des magasins(15) (LHOM)
+I 1 05
+
 L sur les heures d’ouverture des
 magasins
 Modifications :
@@ -348,12 +347,12 @@ Modifications :
 3. n.t. : dénomination du département (2)
 4. n. : 14/2, 18/2
 5. n. : (d. : 4/f-g >> 4/g-h) 4/f, 31A;
-n.t. : 4/e, 8/1, 12, 14, 16, 18-19, 22/2, 24
+n.t. : 4/e, 8/1, 12, 14, 16, 18, 19, 22/2, 24
 6. n.t. : 4/e
-7. n. : section 1 du chap. I, 3A-3B,
+7. n. : section 1 du chap. I, 3A, 3B,
 section 2 du chap. I, 25A, 38;
-n.t. : chap. I, 3, 4/b-c, 4/e-h, 5, 7-8, 18,
-20, 25, 27, 29, 32/1, 34/3;
+n.t. : chap. I, 3, 4/b, 4/c, 4/e, 4/f, 4/g, 4/h,
+5, 7, 8, 18, 20, 25, 27, 29, 32/1, 34/3;
 a. : 6, 15/2, 16/2, 26
 8. n.t. : dénomination du département (12,
 19)
@@ -386,7 +385,9 @@ par « service » : 3A, 4/b, 7/1, 7/2, 8, 15,
 33
 24. n.t. : rectification selon 7C/1, B 2 05 (12,
 19)
-I 1 05
+25. n.t. : rectification selon 7C/1, B 2 05 (2,
+3A, 4/b, 7/1, 7/2, 8 phr. 1, 15, 18A/2,
+25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33)
 
 15.11.1968
 
@@ -461,5 +462,9 @@ I 1 05
 03.09.2019
 
 03.09.2019
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 6
