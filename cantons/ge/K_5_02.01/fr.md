@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 5 02.01"
 title: "Règlement d'exécution de la loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/218821/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31546"
 format: "pdf"
 ---
 
-rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale ...
+rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale sur les ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er décembre 2021
+Dernières modifications au 7 mai 2024
 
 Règlement d'exécution de la loi
 d’application de la législation
@@ -51,9 +51,9 @@ c) il prononce des sanctions pénales dans la limite de ses compétences visées
 loi;
 d) il collabore avec la Confédération et les autres cantons, en particulier ses homologues romands, dans la
 mesure nécessaire à l'application de la loi et du présent règlement; il reçoit des administrations concernées,
-telles que le service de police du commerce et de lutte contre le travail au noir et l'office des autorisations
-de construire, des Services industriels de Genève et des communes toute information utile relative aux
-commerces de denrées alimentaires et d'objets usuels;
+telles que la direction de la police du commerce et de lutte contre le travail au noir (2) et l'office des
+autorisations de construire, des Services industriels de Genève et des communes toute information utile
+relative aux commerces de denrées alimentaires et d'objets usuels;
 e) il assure, conjointement avec la Confédération, la formation du personnel responsable de l'exécution de la
 loi fédérale;
 f) il examine les demandes de reconnaissance de formation de base selon l'article 9, alinéa 3, de la loi;
@@ -73,7 +73,7 @@ a) réaliser des contrôles et prononcer des contestations;
 b) ordonner des mesures administratives en application de la législation fédérale et cantonale;
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale ...
+rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale sur les ...
 c) dénoncer aux autorités de poursuite pénale les manquements à la législation fédérale et cantonale.
 2 La ou le vétérinaire cantonal examine les demandes de construction, de transformation et d'exploitation des
 
@@ -144,7 +144,7 @@ fédérale. Elle est par conséquent, et notamment, soumise au devoir d'autocont
 installation.
 Source SILGENEVE PUBLIC, 2
 
-rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale ...
+rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale sur les ...
 2 Sur le domaine public, les Services industriels de Genève sont responsables de la qualité de l'eau potable au
 
 sein de leur réseau de transport et de distribution.
@@ -219,7 +219,7 @@ f) le contrôle d’un établissement de découpe;
 g) les prestations et les contrôles particuliers, effectués sur demande;
 Source SILGENEVE PUBLIC, 3
 
-rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale ...
+rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale sur les ...
 h) les autorisations, y compris les autorisations d'exploitation délivrées aux abattoirs et aux établissements
 de découpe; les autres autorisations d'exploitation pour les abattoirs et les entreprises dans lesquelles des
 denrées alimentaires d'origine animale ne sont que manipulées ne donnent pas lieu au prélèvement
@@ -272,7 +272,7 @@ Opposition
 opposition devant l’autorité de décision.
 2 Le délai d'opposition est de 10 jours.
 3 La ou le chimiste cantonal ou la ou le vétérinaire cantonal peuvent retirer l'effet suspensif à l'opposition.
-Lorsqu'elles ou ils accordent l'effet suspensif, elles ou ils peuvent prendre des mesures provisionnelles. (1)
+Lorsqu'elles ou ils accordent l'effet suspensif, elles ou ils peuvent prendre des mesures provisionnelles.(1)
 4 Dans les limites de la législation fédérale, la procédure est réglée par la loi sur la procédure administrative, du
 12 septembre 1985.
 Art. 19
@@ -283,7 +283,7 @@ règlement peuvent faire l'objet d'un recours à la chambre administrative de la
 
 Source SILGENEVE PUBLIC, 4
 
-rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale ...
+rsGE K 5 02.01: Règlement d'exécution de la loi d’application de la législation fédérale sur les ...
 2 La ou le chimiste cantonal, la ou le vétérinaire cantonal ou l'autorité de recours peuvent retirer l'effet suspensif
 
 au recours. Lorsqu'elles ou ils accordent l'effet suspensif, elles ou ils peuvent prendre des mesures
@@ -315,6 +315,8 @@ Modifications :
 1. n. : 10A, chap. VA, 10B;
 n.t. : 1 (note), 1/1, 2, 3/1, 7/1, 9, 10, 12,
 14, 15/1, 16, 17, 18/3, 19/2
+2. n.t. : rectification selon 7C/1, B 2 05
+(1/2d)
 
 Date
 d'adoption
@@ -329,5 +331,9 @@ vigueur
 24.11.2021
 
 01.12.2021
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 5
