@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235872/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les rel
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 7 mai 2024
 
 Règlement d’application de la loi
 sur l'inspection et les relations
@@ -343,7 +343,7 @@ Contenu des règlements d'entreprise
 a) la protection de la santé et la prévention des accidents; cela comprend notamment les obligations de
 l'employeur et des travailleurs, l'utilisation des équipements de protection, le comportement à adopter et le
 signalement en cas d'incidents particuliers ou d'accidents, la prévention et la gestion des risques
-psychosociaux dans l'entreprise ainsi que les dispositions en matière de protection de la maternité;(19)
+psychosociaux dans l'entreprise ainsi que les dispositions en matière de protection de la maternité; (19)
 b) le comportement dans l'entreprise, en tant que cela est nécessaire;
 c) l'ordre dans l'entreprise, en tant que cela est nécessaire.
 3 Si des sanctions disciplinaires sont envisagées, elles doivent impérativement figurer dans le règlement
@@ -1018,12 +1018,12 @@ Art. 69(23) Emolument pour la délivrance de l’attestation relative à l’emp
 à l'article 25, alinéa 1, de la loi.
 2 L'émolument relatif au traitement de la demande reste acquis ou dû, même en cas de rejet ou de retrait de
 cette dernière.
-Art. 69A(19) Emoluments perçus par le service de la main-d’œuvre étrangère
+Art. 69A(19) Emoluments perçus par la direction de la main-d’œuvre étrangère(33)
 En matière de main-d'œuvre étrangère, l'office perçoit les émoluments prévus par les dispositions cantonales
 d'exécution de la loi fédérale sur les étrangers, du 16 décembre 2005, et de ses ordonnances. L’article 66 du
 présent règlement est réservé.
-Art. 69B(8) Emoluments perçus par le service de police du commerce et de lutte contre le travail au
-noir(21)
+Art. 69B(8) Emoluments perçus par la direction de la police du commerce et de lutte contre le travail au
+noir(33)
 
 Source SILGENEVE PUBLIC, 14
 
@@ -1325,5 +1325,11 @@ n.t. : 40, 40A, 41, 42, 42A/1, 56, 75/1, 76,
 Source SILGENEVE PUBLIC, 17
 
 rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
+33. n.t. : rectification selon 7C/1, B 2 05 (69A
+(note), 69B (note))
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 18
