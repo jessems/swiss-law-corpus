@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231818/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/245412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 7 mai 2024
 
 Règlement d’exécution de la loi
 fédérale sur les loteries et les
@@ -32,7 +32,7 @@ du 9 mai 1952
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels (ci-après : la loi fédérale) et son
 ordonnance d’exécution du 27 mai 1924;
-vu le titre IX de la 4e partie de la loi générale sur les contributions publiques, du 9 novembre 1887, (13)
+vu le titre IX de la 4e partie de la loi générale sur les contributions publiques, du 9 novembre 1887,(13)
 arrête :
 
 Chapitre I
@@ -41,12 +41,15 @@ Loteries
 
 Art. 1
 Organisation, définition
-1 Aucune loterie ne peut être organisée et exploitée dans le canton sans une autorisation.
-2 Est réputée loterie toute opération qui offre, en échange d’un versement ou lors de la conclusion d’un contrat,
+1
+Aucune loterie ne peut être organisée et exploitée dans le canton sans une autorisation.
+2
+Est réputée loterie toute opération qui offre, en échange d’un versement ou lors de la conclusion d’un contrat,
 la chance de réaliser un avantage matériel consistant en un lot, l’acquisition, l’importance ou la nature de ce lot
 étant subordonnées, d’après un plan, au hasard d’un tirage de titres ou de numéros ou de quelque procédé
 analogue (art. 1 de la loi fédérale).
-3 Sont assimilés aux loteries (art. 43 de l’ordonnance fédérale) :
+3
+Sont assimilés aux loteries (art. 43 de l’ordonnance fédérale) :
 a) toutes les opérations appliquant le procédé dit de la boule de neige (avalanche, Hydra, Gella, Multiplex).
 Sont qualifiées telles les opérations subordonnant la livraison de marchandises, la distribution de primes
 ou d’autres prestations à des conditions ne constituant un avantage pour le preneur que s’il réussit à
@@ -58,14 +61,16 @@ c) l’installation et l’exploitation d’appareils de vente ou de jeu qui ne 
 lieu, si l’acquisition, la nature ou la valeur du prix promis en échange d’un versement ou lors de la
 conclusion d’un contrat dépendent pour une large part du hasard.
 Art. 2(13) Requête
-1 L'autorisation doit être demandée par écrit au département de l’économie et de l’emploi (21), soit pour lui le
-service de police du commerce et de lutte contre le travail au noir (18) (ci-après : service).
-2 Le service peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle
-effectif d'un officier ministériel et la consignation préalable des lots et l'expertise de ceux-ci aux frais des
-organisateurs.
+1
+L'autorisation doit être demandée par écrit au département de l’économie et de l’emploi(21), soit pour lui la
+direction de la police du commerce et de lutte contre le travail au noir(23) (ci-après : la direction(23)).
+2
+La direction(23) peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le
+contrôle effectif d'un officier ministériel et la consignation préalable des lots et l'expertise de ceux-ci aux frais
+des organisateurs.
 Art. 3(13) Exigence de l’autorisation cantonale
 L'exploitation, dans le canton, d'une loterie organisée et autorisée dans un autre canton ne peut se faire sans
-l'autorisation du service.
+l'autorisation de la direction(23).
 Art. 4
 Opérations pouvant être autorisées
 Peuvent seules être autorisées, à l’exclusion de toutes opérations à caractère commercial ou professionnel :
@@ -81,9 +86,11 @@ autorisations par année au même groupement;(5)
 b) les loteries visant un but d’utilité publique ou de bienfaisance (art. 5 et suivants de la loi fédérale).
 Art. 5
 Lots
-1 Les lots en espèces sont interdits. Toutefois, ils peuvent être exceptionnellement autorisés lorsque la vente
+1
+Les lots en espèces sont interdits. Toutefois, ils peuvent être exceptionnellement autorisés lorsque la vente
 des billets n’est pas limitée au territoire genevois.
-2 Dans tous les cas, le montant des lots estimés à leur valeur réelle doit être au moins égal à 30% du montant
+2
+Dans tous les cas, le montant des lots estimés à leur valeur réelle doit être au moins égal à 30% du montant
 nominal des billets émis. Le nombre des billets gagnants ne peut, en règle générale, être inférieur à 2% des
 billets émis.
 Art. 6
@@ -102,10 +109,10 @@ d’opérations analogues, ou encore s’il procède régulièrement à un appel
 collecte à domicile, d’une vente sur la voie publique ou d’un appel par l’envoi de chèques postaux ou de
 lettres.
 Art. 7(13) Autorisation retirée
-L'autorisation peut être retirée si, postérieurement à sa délivrance, le service apprend qu'il existe à la charge
+L'autorisation peut être retirée si, postérieurement à sa délivrance, la direction(23) apprend qu'il existe à la charge
 des organisateurs des faits qui, s'ils avaient été connus en temps utile, leur auraient fait refuser cette
-autorisation ou si les prescriptions légales relatives aux loteries ou les conditions fixées par le service ne sont
-pas observées.
+autorisation ou si les prescriptions légales relatives aux loteries ou les conditions fixées par la direction(23) ne
+sont pas observées.
 Art. 8(4)
 Art. 9
 Billet-prime
@@ -119,35 +126,45 @@ a) le colportage professionnel des billets;
 b) la vente et l’étalage des billets sur la voie publique. Toutefois cette dernière forme d’exploitation peut être
 autorisée lorsqu’il s’agit d’une loterie d’intérêt général.
 Art. 11(9) Tombolas
-1 Tout organisateur de tombola dite notamment « roue de bonne fortune », « margotton », « bobino » est tenu
+1
+Tout organisateur de tombola dite notamment « roue de bonne fortune », « margotton », « bobino » est tenu
 d’annoncer préalablement au public le numéro de la série qui va être tirée.
-2 Lorsqu'il s'agit de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, celles-ci doivent
-être présentées au moins 15 jours à l'avance au service. Ne sont admissibles que les enveloppes vides, non
-transparentes, d'un format et d'une couleur identiques. (13)
-3 Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel du service, la date de la
-manifestation et le prix.(13)
-4 L’offre ou la vente d’enveloppes ouvertes ou mal fermées est interdite.
+2
+Lorsqu'il s'agit de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, celles-ci doivent
+être présentées au moins 15 jours à l'avance à la direction(23). Ne sont admissibles que les enveloppes vides,
+non transparentes, d'un format et d'une couleur identiques.(13)
+3
+Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel de la direction(23), la date
+de la manifestation et le prix.(13)
+4
+L’offre ou la vente d’enveloppes ouvertes ou mal fermées est interdite.
 Art. 12(12) Emolument
 Source SILGENEVE PUBLIC, 2
 
 rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les paris ...
-1 Pour une autorisation de tombola ou de loterie, il est perçu un émolument de 1% de la valeur d'émission, avec
+1
 
+Pour une autorisation de tombola ou de loterie, il est perçu un émolument de 1% de la valeur d'émission, avec
 un minimum de 100 francs.
-2 Un émolument de 50 francs est demandé lors du contrôle par le service des enveloppes destinées à
+2
+Un émolument de 50 francs est demandé lors du contrôle par la direction(23) des enveloppes destinées à
 l'organisation de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, au sens de l'article
 11, alinéa 2, du présent règlement.(13)
 Art. 13
 Tirage, publication
-1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par le service et avec le concours d'un
-fonctionnaire délégué à cet effet. Ce dernier consigne dans un rapport toutes les opérations du tirage.(13)
-2 Le résultat de ce dernier doit être publié dans la Feuille d’avis officielle, dans un délai maximum de 15 jours.
-3 Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l’oeuvre à laquelle
+1
+Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par la direction(23) et avec le concours
+d'un fonctionnaire délégué à cet effet. Ce dernier consigne dans un rapport toutes les opérations du tirage.(13)
+2
+Le résultat de ce dernier doit être publié dans la Feuille d’avis officielle, dans un délai maximum de 15 jours.
+3
+Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l’oeuvre à laquelle
 est destinée la loterie, s’ils ne sont pas réclamés dans un délai de 6 mois.
-4 Un émolument de 25 francs à 50 francs par heure ou fraction d’heure est perçu lorsque le tirage est effectué
+4
+Un émolument de 25 francs à 50 francs par heure ou fraction d’heure est perçu lorsque le tirage est effectué
 après 24 heures.(6)
 Art. 14(13) Comptes
-Le ou les organisateurs responsables doivent adresser au service un rapport détaillé et rendre compte du
+Le ou les organisateurs responsables doivent adresser à la direction(23) un rapport détaillé et rendre compte du
 résultat de la loterie dans le délai fixé.
 
 Chapitre II
@@ -157,12 +174,13 @@ Chapitre II
 Lotos
 
 Art. 15(4) Lotos
-1 Seuls peuvent être autorisés à organiser des lotos :
+1
+Seuls peuvent être autorisés à organiser des lotos :
 a) les établissements régis par la loi sur la restauration, le débit de boissons, l’hébergement et le
 divertissement, du 19 mars 2015, qui sont au bénéfice de l’autorisation de restriction d’accès visée à
 l’article 27 de ladite loi (cercles, clubs privés) qui n’admettent à prendre part au jeu que les personnes
 régulièrement admises dans l’établissement, conformément à ses statuts (membres du cercle, du club
-privé). Ces établissements peuvent recevoir au maximum 3 autorisations par année; (17)
+privé). Ces établissements peuvent recevoir au maximum 3 autorisations par année;(17)
 b) les associations au sens des articles 60 à 79 du code civil constituées depuis 5 ans et réunissant 25
 membres au moins. Les conditions suivantes sont applicables :
 1° une seule autorisation peut être accordée par année et par société. Elle est limitée à un seul jour et est
@@ -171,10 +189,11 @@ prise en compte pour l’application de l’article 4, lettre a,
 3° le loto ne peut être exploité que dans des locaux situés dans la commune, le quartier ou l’agglomération
 où se trouve le siège de la société,
 4° seuls les lots en nature sont admis,
-5° seules peuvent être utilisées les séries de cartons fournies par le service. (13)
+5° seules peuvent être utilisées les séries de cartons fournies par la direction(23),
 6° le prix maximum des cartons est fixé à 2 francs. Toutefois 5 séries à 5 francs peuvent être autorisées
 par loto.
-2 Aucune autorisation ne peut être délivrée aux sociétés d’épargne, de contemporains, aux amicales,
+2
+Aucune autorisation ne peut être délivrée aux sociétés d’épargne, de contemporains, aux amicales,
 « cagnottes » ou autres groupements analogues.
 
 Chapitre III
@@ -197,12 +216,13 @@ Chapitre IV
 
 Commerce professionnel des valeurs à lots et emprunts à primes
 
-Art. 18(13) Autorisation du service
+Art. 18(13) Autorisation de la direction(23)
 Nul ne peut, en dehors des cas prévus à l'article 38 de l'ordonnance du Conseil fédéral du 27 mai 1924, se
-livrer au commerce professionnel des valeurs à lots sans une autorisation du service.
+livrer au commerce professionnel des valeurs à lots sans une autorisation de la direction(23).
 Art. 19
 Conditions(12)
-1 L’autorisation n’est accordée, après enquête, que lorsque les conditions suivantes sont remplies :
+1
+L’autorisation n’est accordée, après enquête, que lorsque les conditions suivantes sont remplies :
 a) le requérant doit être établi dans le canton et être inscrit au registre du commerce. Il doit, en outre, justifier
 d’un capital propre suffisant à assurer l’exploitation normale de l’entreprise;
 Source SILGENEVE PUBLIC, 3
@@ -212,10 +232,12 @@ b) la moralité et les antécédents ainsi que les capacités commerciales du ou
 associés, des membres de l’administration et de la direction, doivent présenter des garanties suffisantes
 pour l’exploitation régulière d’un commerce de valeurs à lots;
 c) l’autorisation peut en outre être subordonnée au dépôt de sûretés appropriées.
-2 L’autorisation est personnelle et non transmissible.
-3 Les aides ou agents du titulaire de l’autorisation doivent être au bénéfice d’une autorisation spéciale.
+2
+L’autorisation est personnelle et non transmissible.
+3
+Les aides ou agents du titulaire de l’autorisation doivent être au bénéfice d’une autorisation spéciale.
 Art. 20(13) Retrait de l’autorisation
-L'autorisation peut être retirée par le service si le titulaire se rend coupable de violations réitérées des
+L'autorisation peut être retirée par la direction(23) si le titulaire se rend coupable de violations réitérées des
 prescriptions fédérales et cantonales sur le commerce des valeurs à lots. Elle devient caduque et doit être
 retirée dès le moment où il cesse de remplir les conditions fixées à l'article 19 du présent règlement.
 Art. 21
@@ -241,14 +263,16 @@ Chapitre VI
 Dispositions concernant la perception du droit des pauvres
 
 Art. 23(13) Autorité compétente
-Le service surveille et dirige la perception de la taxe (art. 444, al. 3, de la loi générale sur les contributions
+La direction(23) surveille et dirige la perception de la taxe (art. 444, al. 3, de la loi générale sur les contributions
 publiques, du 9 novembre 1887).
 Art. 24(13) Objet
-1 La taxe est due sur les loteries et tombolas de tous genres ainsi que sur les jeux divers, à l'exclusion des jeux
+1
+La taxe est due sur les loteries et tombolas de tous genres ainsi que sur les jeux divers, à l'exclusion des jeux
 provenant de l'exploitation des casinos B (art. 444 de la loi générale sur les contributions publiques, du 9
 novembre 1887, art. 1 et suivants de la loi fédérale sur les loteries et les paris professionnels, du 8 juin 1923,
 art. 1 et suivants du présent règlement).
-2 Les jeux de divertissements sans gain d'argent, tels que les flippers, les bowlings, les fléchettes, les baby-foot
+2
+Les jeux de divertissements sans gain d'argent, tels que les flippers, les bowlings, les fléchettes, les baby-foot
 et les jeux vidéo, ne sont en revanche pas soumis à la taxe.
 Art. 25(13) Perception
 La taxe sur les loteries et tombolas de tous genres ainsi que sur les jeux divers au sens de l'article 24, alinéa
@@ -259,25 +283,30 @@ La taxe sur les loteries et tombolas de tous genres ainsi que sur les jeux diver
 1, du présent règlement est de 13% de la recette brute versée par l'ensemble des joueurs et autres participants
 (art. 445 de la loi générale sur les contributions publiques, du 9 novembre 1887).
 Art. 27(13) Comptabilité
-Toute entreprise ou organisateur d'une activité soumise au droit des pauvres est tenu, sur réquisition du service,
-de remettre toute la comptabilité y afférente et de fournir tous renseignements jugés nécessaires.
+Toute entreprise ou organisateur d'une activité soumise au droit des pauvres est tenu, sur réquisition de la
+direction(23), de remettre toute la comptabilité y afférente et de fournir tous renseignements jugés nécessaires.
 Art. 28(13) Exemption des sociétés locales
-1 La taxe n'est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont
+1
+La taxe n'est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont
 organisés par des sociétés locales, sans but lucratif, ou caritatives constituées depuis 2 ans (art. 444, al. 4, de
 la loi générale sur les contributions publiques, du 9 novembre 1887).
-2 La requête prévue par l'article 2 du présent règlement doit toutefois être accompagnée des statuts de la
+2
+La requête prévue par l'article 2 du présent règlement doit toutefois être accompagnée des statuts de la
 société.
 Art. 29(13) Exemption des œuvres de bienfaisance
-1 La taxe n'est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont
+1
+La taxe n'est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont
 organisés au profit d'une œuvre de bienfaisance (art. 444, al. 5, de la loi générale sur les contributions
 publiques, du 9 novembre 1887).
 Source SILGENEVE PUBLIC, 4
 
 rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les paris ...
-2 La requête prévue par l'article 2 du présent règlement doit toutefois être accompagnée de l'accord de l'œuvre
+2
 
+La requête prévue par l'article 2 du présent règlement doit toutefois être accompagnée de l'accord de l'œuvre
 bénéficiaire.
-3 Les comptes, avec les pièces justificatives, doivent être présentés au service dans le délai fixé.
+3
+Les comptes, avec les pièces justificatives, doivent être présentés à la direction(23) dans le délai fixé.
 
 Chapitre VII
 
@@ -289,15 +318,19 @@ Art. 30(13) Recours
 Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours à la chambre
 administrative de la Cour de justice(15) dans les 30 jours.
 Art. 31(13) Dispositions pénales(12)
-1 Lorsque la loi fédérale n'en dispose pas autrement (art. 38 à 52) et sans préjudice des poursuites en cas de
-crimes ou délits, les contrevenants au présent règlement sont passibles de l'amende. (13)
-2 Celles-ci sont applicables aux personnes qui, de quelque manière que ce soit, entravent ou tentent d’entraver
+1
+Lorsque la loi fédérale n'en dispose pas autrement (art. 38 à 52) et sans préjudice des poursuites en cas de
+crimes ou délits, les contrevenants au présent règlement sont passibles de l'amende.(13)
+2
+Celles-ci sont applicables aux personnes qui, de quelque manière que ce soit, entravent ou tentent d’entraver
 le contrôle exercé par l’autorité compétente, soit en refusant de donner à celle-ci les renseignements
 nécessaires à l’application de la loi et de ses règlements d’exécution, soit en lui donnant des renseignements
 inexacts.
 Art. 32(13) Entrée en vigueur(12)
-1 Le présent règlement entre immédiatement en vigueur.
-2 Sont abrogées toutes dispositions contraires au présent règlement et notamment le règlement d’exécution de
+1
+Le présent règlement entre immédiatement en vigueur.
+2
+Sont abrogées toutes dispositions contraires au présent règlement et notamment le règlement d’exécution de
 la loi fédérale sur les loteries et paris professionnels, du 9 septembre 1924, avec toutes ses modifications
 ultérieures.
 
@@ -314,17 +347,17 @@ Modifications :
 Création du rs/GE
 2. n.t. : 8 in fine
 3. n. : 8/2; n.t. : 8/1
-4. n. : (d. : chap. II-V >> chap. III-VI) chap.
-II, 22A;
+4. n. : (d. : chap. II-V >> chap. III-VI)
+chap. II, 22A;
 n.t. : 15;
 a. : 8
 5. n.t. : 4/a
 6. n. : 13/4
 7. n.t. : 15/1a
 8. n.t. : 12
-9. n.t. : 11-12
+9. n.t. : 11, 12
 10. n.t. : dénomination du département
-(2/1 phr. 1, 2/2, 3, 7, 11/2-3, 13/1, 14,
+(2/1 phr. 1, 2/2, 3, 7, 11/2, 11/3, 13/1, 14,
 15/1b 5°, 21)
 11. n.t. : rectification selon 7C/1, B 2 05 (2,
 3, 7, 11, 13, 14, 15)
@@ -399,6 +432,9 @@ rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries 
 20. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 21. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 22. n.t. : rectification selon 7C/1, B 2 05 (21)
+23. n.t. : rectification selon 7C/1, B 2 05 (2/1,
+2/2, 3, 7, 11/2, 11/3, 12/2, 13/1, 14, 15/1b
+5°, 18 (note), 18, 20, 23, 27, 29/3)
 
 18.05.2010
 01.01.2011
@@ -417,9 +453,11 @@ rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries 
 14.05.2019
 31.08.2021
 29.08.2023
+07.05.2024
 
 14.05.2019
 31.08.2021
 29.08.2023
+07.05.2024
 
 Source SILGENEVE PUBLIC, 6
