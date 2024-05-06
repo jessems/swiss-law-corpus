@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15.01"
 title: "Règlement d’application de la loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2023-12-15"
-source: "https://www.lexfind.ch/tolv/233118/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31262"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 15.01: Règlement d’application de la loi concernant la Chambre des r
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 décembre 2023
+Dernières modifications au 7 mai 2024
 
 Règlement d’application de la loi
 concernant la Chambre des
@@ -175,7 +175,7 @@ dite est revêtue des seules signatures des parties. Un procès-verbal est annex
 de la procédure.
 2 Les parties peuvent également, d’un commun accord, charger la chambre, en sa qualité de tribunal arbitral
 public, de rédiger pour leur compte une convention collective.
-3 La convention collective est communiquée au service de l’inspection du travail (3), conformément à la loi sur
+3 La convention collective est communiquée à la direction de l’inspection du travail (11), conformément à la loi sur
 l'inspection et les relations du travail, du 12 mars 2004(3).
 4 Si l’établissement d’une convention collective n’a pas pu aboutir, le procès-verbal contient le résumé des
 propositions faites de part et d’autre par les parties.
@@ -237,6 +237,8 @@ Modifications :
 10. n.t. : 14/1, 18/1, 18/3;
 a. : chap. II (d. : chap. III-VI >>
 chap. II-V), 7, 8, 9 (d. : 10-21 >> 7-19)
+11. n.t. : rectification selon 7C/1, B 2 05
+(16/3)
 
 Date
 d'adoption
@@ -281,5 +283,9 @@ vigueur
 20.12.2023
 
 15.12.2023
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 4
