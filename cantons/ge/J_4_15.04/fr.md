@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 15.04"
 title: "Règlement sur les collectes"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218723/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31582"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 15.04: Règlement sur les collectes (RCollectes)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 7 mai 2024
 
 Règlement sur les collectes
 (RCollectes)
@@ -43,14 +43,14 @@ l’envoi de chèques postaux.
 Art. 3
 Autorisation préalable
 1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de l’économie et
-de l’emploi(16), soit pour lui le service de police du commerce et de lutte contre le travail au noir (13) (ci-après :
-service).(9)
+de l’emploi(16), soit pour lui la direction de la police du commerce et de lutte contre le travail au noir (17) (ci-après :
+la direction(17)).
 2 Seules peuvent être autorisées les collectes organisées dans un but de bienfaisance ou d’utilité publique.
 3 Les collectes organisées en faveur de particuliers sont interdites.
 Art. 4
 Requête
-1 Toute demande écrite doit être adressée au service un mois au moins avant l'ouverture de la collecte. Elle
-doit indiquer :
+1 Toute demande écrite doit être adressée à la direction (17) un mois au moins avant l'ouverture de la collecte.
+Elle doit indiquer :
 a) l'œuvre bénéficiaire qui doit avoir son siège ou un établissement stable dans le canton depuis 3 ans au
 moins;
 b) le nom et le domicile sur le canton d'une personne physique désignée comme responsable;
@@ -63,15 +63,15 @@ h) le plan de la collecte, son budget et le projet de répartition des fonds rec
 i) les comptes rendus financiers de l'œuvre pour l'année précédente, notamment le détail des recettes et des
 dépenses.(9)
 2 La requête est signée du bénéficiaire, du responsable, et le cas échéant de l'exploitant. (8)
-3 Le service peut exiger tous autres renseignements qu'il juge utiles.(9)
+3 La direction(17) peut exiger tous autres renseignements qu'elle juge utiles. (9)
 Art. 5
 Refus et retrait
 1 L’autorisation peut être refusée, notamment :
 a) si le but de bienfaisance et d’intérêt public n’est pas évident;
+b) s’il peut y avoir doute ou confusion quant à l’œuvre bénéficiaire ou à l’affectation des fonds recueillis;
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 15.04: Règlement sur les collectes (RCollectes)
-b) s’il peut y avoir doute ou confusion quant à l’œuvre bénéficiaire ou à l’affectation des fonds recueillis;
 c) si une collecte a déjà été autorisée dans l’année en faveur de la même œuvre;
 d) si l’œuvre bénéficiaire ou la personne désignée comme responsable n’offre pas les garanties suffisantes,
 notamment au point de vue financier en raison de leurs antécédents ou si les conditions fixées lors d’une
@@ -85,7 +85,7 @@ g) si, eu égard aux circonstances, il n’apparaît pas opportun d’augmenter 
 postérieurement ou lorsque les conditions fixées ne sont pas observées.
 Art. 6
 Octroi
-1 Le service accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le
+1 La direction(17) accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le
 bénéficiaire.(9)
 2 En règle générale, la durée d’une collecte restreinte est de 15 jours; elle est d’un mois au plus pour les autres
 collectes.
@@ -96,30 +96,30 @@ Les autorisations sont publiées dans la Feuille d’avis officielle, accompagn�
 des conditions fixées.
 Art. 8
 Reddition des comptes
-1 Dans le délai fixé par le service, le responsable lui remet les carnets officiels en vue de contrôle et d'annulation,
-ainsi qu'un compte rendu financier complet et un rapport sur l'exécution de la collecte.(9)
+1 Dans le délai fixé par la direction (17), le responsable lui remet les carnets officiels en vue de contrôle et
+d'annulation, ainsi qu'un compte rendu financier complet et un rapport sur l'exécution de la collecte.(9)
 2 La production de tous documents justificatifs peut être exigée.
 3 Un émolument de 1% est perçu pour l’Etat sur la somme globale recueillie.
 4 Les résultats de la collecte et le montant des frais sont publiés dans la Feuille d’avis officielle.
 Art. 9
 Vente d’insignes
 1 L'offre sur la voie publique ou à domicile d'insignes ou d'objets analogues est soumise à l'autorisation préalable
-du service.(9)
+de la direction(17).
 2 Cette autorisation n’est accordée qu’aux œuvres poursuivant un but de bienfaisance ou d’utilité publique.
 3 Une vente d’insignes(2) ne peut pas être organisée par une œuvre la même année qu’une collecte.
 4 Les dispositions des articles 4 (à l’exception de la lettre e), 5, 7, 8 et 11 sont applicables.
 Art. 10
 Autorisation
-1 Le service accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le
+1 La direction(17) accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le
 bénéficiaire.(9)
-2 En règle générale, l’autorisation est limitée à deux jours au maximum.
+2 En règle générale, l’autorisation est limitée à 2 jours au maximum.
 Art. 11
 Exploitant
 1 Celui qui veut professionnellement se livrer à titre onéreux et pour le compte d'autrui à l'exploitation de
-collectes doit obtenir, au préalable, une autorisation du service. (9)
+collectes doit obtenir, au préalable, une autorisation de la direction (17).
 2 L’autorisation est accordée aux personnes majeures jouissant de leurs droits civiques, justifiant par des
 documents officiels d’une bonne réputation et offrant les garanties financières suffisantes.
-3 L'exploitant doit justifier le domicile sur le canton. (8)
+3 L'exploitant doit justifier le domicile sur le canton.(8)
 4 L’autorisation est personnelle et non transmissible.
 5 Elle est retirée si les faits qui en auraient empêché l’octroi surviennent ou se révèlent postérieurement, si
 l’intéressé fait l’objet de plaintes à l’occasion d’une collecte ou s’il n’en observe pas les conditions.
@@ -186,6 +186,8 @@ a. : 12
 13/1, 13/2)
 15. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 16. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+17. n.t. : rectification selon 7C/1, B 2 05 (3/1,
+4/1 phr. 1, 4/3, 6/1, 8/1, 9/1, 10/1, 11/1)
 
 Date
 d'adoption
@@ -241,8 +243,10 @@ vigueur
 
 14.05.2019
 31.08.2021
+07.05.2024
 
 14.05.2019
 31.08.2021
+07.05.2024
 
 Source SILGENEVE PUBLIC, 3
