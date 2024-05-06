@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231691/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivra
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 7 mai 2024
 
 Loi sur les renseignements et les
 dossiers de police et la
@@ -84,7 +84,7 @@ cantons ou par la Confédération, le commandant(30) de la police peut transmett
 autorités ou organes.
 Art. 3B(14) Procédure
 1 La requête d’accès ou d’exercice des autres prétentions de la personne concernée doit être formulée par le
-requérant en personne ou par son avocat, et être adressée par écrit au commandant(30) de la police.
+requérant en personne ou par son avocat, et être adressée par écrit au commandant (30) de la police.
 2 Le commandant(30) de la police peut consulter le préposé cantonal à la protection des données et à la
 transparence.
 3 Il statue sur la requête par voie de décision, qu’il notifie au requérant ou le cas échéant à son avocat.
@@ -130,7 +130,7 @@ j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’e
 protection de l’adulte, en vue de l’application du code civil suisse, du 10 décembre 1907, de la loi sur
 l’enfance et la jeunesse, du 1er mars 2018, et de la loi sur les violences domestiques, du 16 septembre
 2005;(32)
-k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005;(17)
+k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
 l) le service de la consommation et des affaires vétérinaires.(20)
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution
 des tâches qui leur sont confiées par la loi.(2)
@@ -158,7 +158,7 @@ renseignements provenant d’autres autorités et y donne suite si nécessaire.
 si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable. (2)
 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s’ils respectent les prescriptions
 d’Interpol en matière de protection des données, notamment quant à l’inexactitude et à l’actualité des données
-obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes.(2)
+obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes. (2)
 
 Chapitre III
 
@@ -171,7 +171,7 @@ les locaux du service des contraventions.
 Communication
 2 Le service des contraventions est autorisé à communiquer photocopie de la fiche de contravention aux
 autorités désignées aux articles 2, 4 et 6, aux juridictions pénales, à la chambre administrative de la Cour de
-justice(19) et au service de police du commerce et de lutte contre le travail au noir (29).
+justice(19) et à la direction de la police du commerce et de lutte contre le travail au noir (39).
 3 Dans ce dernier cas, la demande doit être signée par le chef du service ou son remplaçant.
 
 Chapitre IV
@@ -199,7 +199,7 @@ peuvent ne pas être retenues. Il peut en être de même des condamnations en ra
 intentionnelle;
 b) à celui dont l’honorabilité peut être déniée avec certitude en raison soit d’une ou plusieurs plaintes fondées
 concernant son comportement, soit de contraventions encourues par lui à réitérées reprises, notamment
-pour ivrognerie ou toxicomanie, ou encore s’il s’agit d’un failli inexcusable.(3)
+pour ivrognerie ou toxicomanie, ou encore s’il s’agit d’un failli inexcusable. (3)
 2 Les faits de peu d’importance ou ceux qui sont contestés et non établis ne sont pas pris en considération.
 Art. 11
 
@@ -256,8 +256,8 @@ délivrance des certificats de
 bonne vie et mœurs
 Modifications :
 1. n.t. : 1, 2/2
-2. n. : 1A-1B, 3A-3C, (d. : 4/2 >> 4/3) 4/2,
-6/3-4;
+2. n. : 1A, 1B, 3A, 3B, 3C, (d. : 4/2 >> 4/3)
+4/2, 6/3, 6/4;
 n.t. : 1
 3. n.t. : 10/1b, 11/2, 12/1, 13
 4. n.t. : 2/2
@@ -353,6 +353,7 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 2/3, 6/2)
 38. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 2/3, 6/2)
+39. n.t. : rectification selon 7C/1, B 2 05 (7/2)
 
 17.11.2006
 20.02.2007
@@ -441,5 +442,9 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 29.08.2023
 
 29.08.2023
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 5
