@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 2 30.01"
 title: "Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218633/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239420/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31371"
 format: "pdf"
 ---
 
-rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères ...
+rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 7 mai 2024
 
 Règlement d’exécution de la loi
 sur les ventes volontaires aux
@@ -31,8 +31,9 @@ arrête :
 Art. 1
 Autorisation
 1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande
-d'autorisation à l'adresse du département de l’économie et de l’emploi(14), soit pour lui le service de police du
-commerce et de lutte contre le travail au noir(10) (ci-après : service), sur la formule délivrée par ce dernier.(6)
+d'autorisation à l'adresse du département de l’économie et de l’emploi(14), soit pour lui la direction de la police du
+commerce et de lutte contre le travail au noir (15) (ci-après : la direction(15)), sur la formule délivrée par cette
+dernière.(6)
 2 Il joint à la requête les documents et attestations établissant qu’aucun des motifs prévus à l’article 3, alinéa 2,
 de la loi ne s’oppose à la vente, notamment les attestations de l’office cantonal des poursuites (12), de l’office
 cantonal des faillites(12), de la Justice de paix, et, en cas de vente d’armes, une copie de l’annonce faite aux
@@ -45,8 +46,7 @@ de la police et leur fournir toutes indications utiles à l’identification des
 leur remise aux adjudicataires.
 Art. 3(6)
 Dispense du concours d’un huissier
-Sur demande écrite et motivée, le service peut autoriser les corporations de droit public à procéder elles-mêmes
-aux enchères qui interviennent pour leur propre compte.
+Sur demande écrite et motivée, la direction(15) peut autoriser les corporations de droit public à procéder ellesmêmes aux enchères qui interviennent pour leur propre compte.
 Art. 4
 Exceptions au devoir du ministère
 L’huissier peut refuser de prêter son ministère notamment dans les cas suivants :
@@ -55,7 +55,7 @@ b) lorsque l’organisation de la vente, mise sur pied par le vendeur lui-même 
 effet, est insuffisante pour lui permettre d’exercer consciencieusement ses fonctions d’officier public.
 Art. 5(7)
 Emolument
-Lors de la délivrance de l'autorisation de vente, le service perçoit un émolument de base de 10 francs, ainsi
+Lors de la délivrance de l'autorisation de vente, la direction(15) perçoit un émolument de base de 10 francs, ainsi
 qu'un émolument de 25 francs par vendeur.
 Art. 6
 Ventes groupées
@@ -69,8 +69,8 @@ Art. 7(6)
 Dispense de l’exposition publique
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères ...
-A la demande de l'huissier, le service peut dispenser le vendeur d'exposer publiquement les objets à vendre
+rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques ...
+A la demande de l'huissier, la direction(15) peut dispenser le vendeur d'exposer publiquement les objets à vendre
 avant la vente, à condition que ceux-ci soient décrits avec précision dans le catalogue de la vente et que le
 vendeur n'exclue pas sa garantie en raison des défauts.
 Art. 8
@@ -118,7 +118,7 @@ retrait peut s’accompagner d’un coup de marteau pour passer à la mise à la
 mode prévu par les conditions de vente peuvent également être remis à la criée au cours de la même vente.
 Art. 15
 Procès-verbal
-1 Le procès-verbal est établi sur une formule délivrée par le service.(6)
+1 Le procès-verbal est établi sur une formule délivrée par la direction (15).
 2 Il désigne sommairement les objets mis en vente avec, le cas échéant, leur numéro dans le catalogue de la
 vente et renseigne sur l’identité du vendeur par référence au numéro correspondant à son nom dans la requête,
 sur l’identité de l’adjudicataire, sur le prix d’adjudication ou sur le sort des objets mis en vente, sur le prix de
@@ -126,19 +126,19 @@ réserve pour les objets retirés, ainsi que sur les contestations éventuelles 
 par l’huissier. Il porte en outre le sceau et la signature de l’huissier.
 3 L'huissier conserve les procès-verbaux des ventes pour lesquelles il a prêté son ministère, de même que les
 pièces justificatives, pendant au moins 10 ans. Passé ce délai, la destruction des procès-verbaux et des pièces
-justificatives est subordonnée à l'autorisation préalable du service. (6)
+justificatives est subordonnée à l'autorisation préalable de la direction(15).
 Art. 16
 
 Communication du procès-verbal
 Source SILGENEVE PUBLIC, 2
 
-rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères ...
+rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques ...
+1 Des
+
 extraits du procès-verbal ne peuvent être communiqués, sur demande écrite et motivée, qu’aux
 personnes justifiant d’un intérêt légitime à l’obtention des renseignements qu’ils contiennent.
 2 Le vendeur a droit à la communication des extraits du procès-verbal relatifs aux objets qu’il a mis en vente.
-3 La communication d'extraits du procès-verbal est décidée par le service.(6)
-1 Des
-
+3 La communication d'extraits du procès-verbal est décidée par la direction(15).
 Art. 17
 Emoluments dus à l’huissier
 1 Les émoluments maximaux dus à l’huissier pour les prestations qu’il fournit dans l’exercice de ses fonctions
@@ -368,15 +368,15 @@ Sont réservées les prétentions que peut faire valoir l’huissier mandaté au
 de la vente (art. 4 de la loi).
 Source SILGENEVE PUBLIC, 3
 
-rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères ...
+rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques ...
 Art. 19(5) Autorisation de crieur
-1 Le service sollicite une enquête de police et statue sur la demande écrite d'autorisation de crieur, à laquelle
+1 La direction(15) sollicite une enquête de police et statue sur la demande écrite d'autorisation de crieur, à laquelle
 est joint un extrait du casier judiciaire central, dans le délai d'un mois à compter du jour où tous les
 renseignements lui ont été fournis.(6)
 2 L'autorisation ponctuelle de crieur peut être accordée à des personnes non domiciliées en Suisse, notamment
 si la nature des objets mis en vente nécessite l'intervention d'un crieur spécialisé, ainsi que dans les cas où il
 est fait usage de langues étrangères. Un extrait du casier judiciaire de lieu du domicile est demandé.
-3 Le service perçoit un émolument de 300 francs lors de la délivrance de l'autorisation de crieur. L'émolument
+3 La direction(15) perçoit un émolument de 300 francs lors de la délivrance de l'autorisation de crieur. L'émolument
 est de 150 francs dans les cas prévus à l'alinéa 2.(6)
 Art. 20
 Définitions
@@ -424,6 +424,8 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 14. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+15. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+3, 5, 7, 15/1, 15/3, 16/3, 19/1, 19/3)
 
 Date
 d'adoption
@@ -457,6 +459,7 @@ vigueur
 18.02.2019
 14.05.2019
 31.08.2021
+07.05.2024
 
 06.11.2008
 18.05.2010
@@ -466,5 +469,6 @@ vigueur
 18.02.2019
 14.05.2019
 31.08.2021
+07.05.2024
 
 Source SILGENEVE PUBLIC, 4
