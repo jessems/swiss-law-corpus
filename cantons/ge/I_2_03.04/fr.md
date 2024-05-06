@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 2 03.04"
 title: "Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques"
 lang: "fr"
-version: "2021-02-10"
-source: "https://www.lexfind.ch/tolv/218619/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/245398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
 
-rsGE I 2 03.04: Règlement concernant l’installation, l'exploitation et le contrôle ...
+rsGE I 2 03.04: Règlement concernant l’installation, l'exploitation et le contrôle des appareils ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 10 février 2021
+Dernières modifications au 7 mai 2024
 
 Règlement concernant
 l’installation, l'exploitation
@@ -32,7 +32,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre
 1923;
 vu la loi sur les constructions et les installations diverses, du 14 avril 1988;
-vu la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015; (16)
+vu la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015;(16)
 vu la loi sur la remise à titre gratuit et la vente à l'emporter de boissons alcooliques, de produits du tabac et de
 produits assimilés au tabac, du 17 janvier 2020,(20)
 arrête :
@@ -43,49 +43,65 @@ Dispositions générales
 
 Art. 1
 Autorisation de construire
-1 Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement,
+1
+Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement,
 l’autorisation du département du territoire(18) doit être demandée.
-2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
+2
+Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
 Art. 2(20)
 
 Autorisation d'exploiter et obligation d'annonce
 Autorisation
-1 L'exploitation de tout appareil automatique placé dans un établissement public, dans un lieu accessible au
-public ou sur le domaine public est soumise à l'obtention préalable d'une autorisation du service de police du
-commerce et de lutte contre le travail au noir (ci-après : service).
-2 L’autorisation est strictement personnelle et intransmissible. Elle est accordée sur requête d'une personne
+1
+L'exploitation de tout appareil automatique placé dans un établissement public, dans un lieu accessible au
+public ou sur le domaine public est soumise à l'obtention préalable d'une autorisation de la direction de la police
+du commerce et de lutte contre le travail au noir(21) (ci-après : la direction(21)).
+2
+L’autorisation est strictement personnelle et intransmissible. Elle est accordée sur requête d'une personne
 physique, agissant soit pour son propre compte, soit pour le compte d'une personne morale qu'elle a le pouvoir
 d'engager et de représenter.
-3 La requête en délivrance de l'autorisation est valablement déposée lorsqu’elle est faite au moyen de la formule
-officielle établie par le service, dûment complétée, signée par le requérant et qu’elle comporte toutes les pièces
-mentionnées dans ladite formule.
-4 La requête ne réalisant pas les conditions de l'alinéa 3 est retournée au requérant, sans fixation d’un délai
+3
+La requête en délivrance de l'autorisation est valablement déposée lorsqu’elle est faite au moyen de la formule
+officielle établie par la direction(21), dûment complétée, signée par le requérant et qu’elle comporte toutes les
+pièces mentionnées dans ladite formule.
+4
+La requête ne réalisant pas les conditions de l'alinéa 3 est retournée au requérant, sans fixation d’un délai
 pour la compléter.
-5 Le service peut néanmoins statuer sur une requête incomplète s'il apparaît d'emblée que celle-ci doit être
+5
+La direction(21) peut néanmoins statuer sur une requête incomplète s'il apparaît d'emblée que celle-ci doit être
 rejetée, même une fois complétée.
-6 Le service peut également demander des documents ou renseignements complémentaires si l’instruction de
-la requête le nécessite.
-7 Il peut exiger que les documents remis en langue étrangère soient traduits en français, aux frais du requérant,
-par un traducteur-juré au sens de la loi sur les traducteurs-jurés, du 7 juin 2013.
-8 L'autorisation d'exploiter est valable pour une durée de 4 ans, renouvelable sur requête déposée 2 mois avant
+6
+La direction(21) peut également demander des documents ou renseignements complémentaires si l’instruction
+de la requête le nécessite.
+7
+Elle peut exiger que les documents remis en langue étrangère soient traduits en français, aux frais du
+requérant, par un traducteur-juré au sens de la loi sur les traducteurs-jurés, du 7 juin 2013.
+8
+L'autorisation d'exploiter est valable pour une durée de 4 ans, renouvelable sur requête déposée 2 mois avant
 l'échéance de la période de validité. Elle peut être délivrée pour un ou plusieurs appareils.
 Annonce
-9 Lorsqu'il s'agit d'appareils distributeurs de denrées alimentaires, l'exploitant est en outre tenu d'annoncer son
+9
+Lorsqu'il s'agit d'appareils distributeurs de denrées alimentaires, l'exploitant est en outre tenu d'annoncer son
 activité au service de la consommation et des affaires vétérinaires.
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 2 03.04: Règlement concernant l’installation, l'exploitation et le contrôle ...
-10 Il en va de même lorsqu'il s'agit d'appareils distributeurs de produits finis conditionnés de cannabis légal.
+rsGE I 2 03.04: Règlement concernant l’installation, l'exploitation et le contrôle des appareils ...
+10
+
+Il en va de même lorsqu'il s'agit d'appareils distributeurs de produits finis conditionnés de cannabis légal.
 
 Art. 3(20)
 
 Vente interdite ou soumise à condition
 Produits interdits à la vente
-1 La vente de viande ou de poisson frais, ou de denrées alimentaires qui en contiennent, la vente de boissons
+1
+La vente de viande ou de poisson frais, ou de denrées alimentaires qui en contiennent, la vente de boissons
 contenant de l'alcool, ainsi que la vente de médicaments, sont interdites.
 Produits du tabac
-2 La vente de produits du tabac ou de produits assimilés au tabac est interdite sur le domaine public.
-3 Les appareils automatiques doivent garantir le respect des limites d'âge. Ils doivent être installés au sein
+2
+La vente de produits du tabac ou de produits assimilés au tabac est interdite sur le domaine public.
+3
+Les appareils automatiques doivent garantir le respect des limites d'âge. Ils doivent être installés au sein
 d'établissements permettant une surveillance et être munis de l'affichage prescrit à l'article 16, alinéa 2, de la
 loi sur la remise à titre gratuit et la vente à l'emporter de boissons alcooliques, de produits du tabac et de
 produits assimilés au tabac, du 17 janvier 2020.
@@ -97,25 +113,32 @@ Police des denrées alimentaires
 Les marchandises distribuées doivent être conformes aux lois et règlements relatifs à la police des denrées
 alimentaires.
 Art. 5A(3) Tranquillité publique
-1 L’exploitation des appareils peut être interdite lorsqu’elle trouble la tranquillité publique et le repos des
+1
+L’exploitation des appareils peut être interdite lorsqu’elle trouble la tranquillité publique et le repos des
 habitants.
-2 Le service est compétent pour ordonner cette mesure.(12)
+2
+La direction(21) est compétente pour ordonner cette mesure.(12)
 Art. 6
 Contrôles
-1 Les services compétents peuvent en tout temps contrôler les appareils et prélever des échantillons. (11)
-2 Tout appareil automatique doit porter visiblement :
+1
+Les services compétents peuvent en tout temps contrôler les appareils et prélever des échantillons.(11)
+2
+Tout appareil automatique doit porter visiblement :
 a) une plaque de contrôle de l'année en cours correspondant au numéro de la patente;
 b) la raison sociale ou les nom, prénom, ainsi que l'adresse de l'exploitant titulaire de la patente;
 c) les règles rédigées en français, sauf les cas où des données schématiques de fonctionnement
 suffisamment explicites sont affichées entre chaque partie;
-d) les conditions requises pour obtenir le cas échéant une ou plusieurs parties gratuites. (12)
+d) les conditions requises pour obtenir le cas échéant une ou plusieurs parties gratuites.(12)
 Art. 7(12) Taxes
-1 Pour chaque appareil, il est perçu une taxe annuelle et, le cas échéant, une redevance pour empiétement sur
+1
+Pour chaque appareil, il est perçu une taxe annuelle et, le cas échéant, une redevance pour empiétement sur
 la voie publique.
-2 Tout transfert d'un appareil automatique d'un lieu d'exploitation dans un autre doit être immédiatement
-communiqué au service, qui le mentionne sur la patente et perçoit un émolument de 50 francs pour chaque
+2
+Tout transfert d'un appareil automatique d'un lieu d'exploitation dans un autre doit être immédiatement
+communiqué à la direction(21), qui le mentionne sur la patente et perçoit un émolument de 50 francs pour chaque
 opération.
-3 L'exploitant qui veut effectuer un échange de jeux entre deux établissements pour lesquels il possède déjà
+3
+L'exploitant qui veut effectuer un échange de jeux entre deux établissements pour lesquels il possède déjà
 les patentes est dispensé de cette obligation.
 
 Chapitre II
@@ -125,10 +148,13 @@ des boissons et des aliments liquides
 
 Art. 8
 Exploitation sur la voie publique
-1 L’autorisation d’exploiter ces appareils sur la voie publique n’est accordée que si ceux-ci sont placés devant
+1
+L’autorisation d’exploiter ces appareils sur la voie publique n’est accordée que si ceux-ci sont placés devant
 les locaux mêmes du commerçant qui en fait la demande.
-2 Chaque cas est examiné, compte tenu des exigences de la circulation.
-3 Il y a exploitation sur la voie publique lorsque l’appareil est installé sur le domaine public ou placé de telle
+2
+Chaque cas est examiné, compte tenu des exigences de la circulation.
+3
+Il y a exploitation sur la voie publique lorsque l’appareil est installé sur le domaine public ou placé de telle
 façon que l’acheteur doit obligatoirement stationner sur la voie publique pour le faire fonctionner.
 Art. 9
 Produits distribués
@@ -136,20 +162,25 @@ Les produits distribués par les appareils exploités sur la voie publique doive
 le commerçant intéressé.
 Art. 10
 Patente
-1 La taxe annuelle minimum est de 50 francs par distributeur pour une valeur unitaire de marchandise jusqu'à
+1
+La taxe annuelle minimum est de 50 francs par distributeur pour une valeur unitaire de marchandise jusqu'à
 1 franc.(12)
 Source SILGENEVE PUBLIC, 2
 
-rsGE I 2 03.04: Règlement concernant l’installation, l'exploitation et le contrôle ...
-2 Elle est augmentée de 10 francs par franc ou fraction de franc supplémentaire.
-3 On entend par distributeur chaque dispositif permettant de retirer une marchandise déterminée.
-4 Lorsque
+rsGE I 2 03.04: Règlement concernant l’installation, l'exploitation et le contrôle des appareils ...
+2
 
-plusieurs distributeurs sont assemblés, il est perçu une taxe globale calculée selon le système
+Elle est augmentée de 10 francs par franc ou fraction de franc supplémentaire.
+On entend par distributeur chaque dispositif permettant de retirer une marchandise déterminée.
+4
+Lorsque plusieurs distributeurs sont assemblés, il est perçu une taxe globale calculée selon le système
 progressif de l’alinéa 2.
-5 Pour les distributeurs ne contenant pas de stock, la taxe globale est calculée sur le tiers de la valeur de la
+5
+Pour les distributeurs ne contenant pas de stock, la taxe globale est calculée sur le tiers de la valeur de la
 marchandise exposée.
-6 La taxe annuelle ne peut toutefois pas dépasser 500 francs par appareil.(8)
+6
+La taxe annuelle ne peut toutefois pas dépasser 500 francs par appareil.(8)
+3
 
 Chapitre III
 
@@ -161,20 +192,27 @@ Installation interdite
 L’installation de ces appareils est interdite sur la voie publique.
 Art. 12
 Conditions pour installer
-1 L’installation de ces appareils sur le domaine privé est soumise aux conditions suivantes.
-2 La surface du local ou de l’emplacement doit être suffisante pour permettre la consommation sur place, sans
+1
+L’installation de ces appareils sur le domaine privé est soumise aux conditions suivantes.
+2
+La surface du local ou de l’emplacement doit être suffisante pour permettre la consommation sur place, sans
 empiétement ou stationnement sur la voie publique.
-3 Des aménagements propres à éviter une gêne pour le voisinage, notamment en raison du bruit, peuvent être
+3
+Des aménagements propres à éviter une gêne pour le voisinage, notamment en raison du bruit, peuvent être
 exigés.
 Art. 13(7)
 Art. 14
 Patente
-1 Pour chaque appareil, il est perçu une taxe annuelle minimum de 50 francs par distributeur ne débitant qu'une
+1
+Pour chaque appareil, il est perçu une taxe annuelle minimum de 50 francs par distributeur ne débitant qu'une
 boisson ou aliment liquide.(12)
-2 On entend par distributeur chaque dispositif qui débite une boisson ou un aliment liquide.
-3 Lorsque plusieurs distributeurs sont contenus dans le même appareil, la taxe est augmentée de 10 francs par
+2
+On entend par distributeur chaque dispositif qui débite une boisson ou un aliment liquide.
+3
+Lorsque plusieurs distributeurs sont contenus dans le même appareil, la taxe est augmentée de 10 francs par
 débit supplémentaire.
-4 Un supplément de 5 francs est perçu pour chaque dispositif permettant d’apprêter la boisson ou l’aliment
+4
+Un supplément de 5 francs est perçu pour chaque dispositif permettant d’apprêter la boisson ou l’aliment
 liquide au goût du consommateur.
 
 Chapitre IV
@@ -240,12 +278,13 @@ vigueur
 21.02.1991
 Source SILGENEVE PUBLIC, 3
 
-rsGE I 2 03.04: Règlement concernant l’installation, l'exploitation et le contrôle ...
+rsGE I 2 03.04: Règlement concernant l’installation, l'exploitation et le contrôle des appareils ...
 9. n.t. : dénomination du département (1/1,
 5A/2)
 10. n.t. : rectification selon 7C/1, B 2 05 (1,
 5A)
-11. n.t. : 1°-3°cons., 2, 3, 5A/2, 6/1
+11. n.t. : 1°cons., 2°cons., 3°cons., 2, 3,
+5A/2, 6/1
 12. n. : chap. V, 16;
 n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7,
 10/1, 14/1, 15
@@ -259,6 +298,8 @@ n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7,
 2/1)
 19. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 20. n. : 4°cons.; n.t. : 2, 3
+21. n.t. : rectification selon 7C/1, B 2 05 (2/1,
+2/3, 2/5, 2/6, 5A/2, 7/2)
 
 22.12.1993
 
@@ -269,9 +310,11 @@ n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7,
 30.05.2006
 
 22.11.2006
-17.10.2007
 
 01.12.2006
+
+17.10.2007
+
 01.12.2007
 
 18.05.2010
@@ -292,8 +335,10 @@ n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7,
 
 14.05.2019
 03.02.2021
+07.05.2024
 
 14.05.2019
 10.02.2021
+07.05.2024
 
 Source SILGENEVE PUBLIC, 4
