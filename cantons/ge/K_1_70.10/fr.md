@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235871/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 7 mai 2024
 
 Règlement sur la protection
 contre le bruit et les vibrations
@@ -130,7 +130,7 @@ h) la police cantonale(28);
 i) la Ville de Genève.(18)
 4 La commission est présidée par un représentant du service spécialisé. Selon les projets, un représentant de
 l’office cantonal de la santé(29) ainsi qu'un ou plusieurs représentants de la commune concernée sont associés
-aux travaux de la commission. Pour le surplus, la commission s’organise librement. (12)
+aux travaux de la commission. Pour le surplus, la commission s’organise librement.(12)
 5 Les membres de la commission émettent des préavis sectoriels portant sur la conformité du projet au plan
 d'assainissement du bruit routier. Ces préavis sont retranscrits dans un préavis de synthèse, conformément à
 l'alinéa 2, lettre e. Les membres de la commission s'assurent de la cohérence de leurs préavis sectoriels avec
@@ -157,18 +157,18 @@ b) l'office des autorisations de construire;
 c) le service de la consommation et des affaires vétérinaires;
 d) le service de la police du feu;(24)
 e) la police cantonale(28);
-f) le service de l'inspection du travail;(24)
-g) le service de police du commerce et de lutte contre le travail au noir; (24)
-h) la Ville de Genève, avec les services de la police municipale et de l'espace public;(24)
+f) la direction de l'inspection du travail(30);
+g) la direction de la police du commerce et de lutte contre le travail au noir (30);
+h) la Ville de Genève, avec les services de la police municipale et de l'espace public; (24)
 i) l'Association des communes genevoises.(24)
 4 La commission est présidée par un représentant du service spécialisé. Pour le surplus, la commission
 s’organise librement.(12)
 Art. 8
 Information au public
 1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux
-mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en œuvre. (3)
+mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en œuvre.(3)
 2 Le service spécialisé est chargé de la publication et de la mise à jour des cadastres des immissions sonores
-qui relèvent de sa compétence, notamment par le biais du système d'information du territoire à Genève (27).
+qui relèvent de sa compétence, notamment par le biais du système d'information du territoire à Genève(27).
 
 Chapitre III
 
@@ -191,7 +191,7 @@ Bâtiments et installations fixes
 Art. 10
 Constructions et transformations des bâtiments dans les zones exposées au bruit
 1 L'office des autorisations de construire prend toutes les décisions nécessaires à l'application des mesures de
-protection contre le bruit dans le cadre d'une demande en autorisation de construire. (18)
+protection contre le bruit dans le cadre d'une demande en autorisation de construire.(18)
 2 Il statue sur les dérogations prévues à l'article 31, alinéa 2, OPB.
 3 Il effectue les contrôles et fait procéder aux expertises nécessaires à l'application de l'article 35 OPB,
 lesquelles peuvent être confiées au service spécialisé(12). Les frais de contrôle sont mis à la charge de celui qui
@@ -212,9 +212,9 @@ bruit des installations et des équipements.
 Art. 12
 Protection contre le bruit produit par des installations de tir civiles et militaires
 1 L'office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il
-s'agit de nuisances sonores et de vibrations produites par des installations de tir civiles.(18)
+s'agit de nuisances sonores et de vibrations produites par des installations de tir civiles. (18)
 2 Le département chargé des affaires militaires est compétent pour l'exécution de l'OPB lorsqu'il s'agit de
-nuisances sonores et de vibrations produites par des installations de tir militaires.(12)
+nuisances sonores et de vibrations produites par des installations de tir militaires. (12)
 Art. 13(18) Protection contre le bruit des installations sportives ou de loisirs en plein air
 L’office des autorisations de construire est l'autorité compétente pour l'exécution de l'OPB quand il s'agit de
 nuisances sonores et de vibrations produites par des installations sportives et de loisirs en plein air.
@@ -269,7 +269,7 @@ rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (
 3 Les contrôles d'exposition du public aux nuisances sonores, au sens de l'ordonnance son et laser, dans les
 
 établissements publics définis à l'article 3, alinéa 2, sont effectués par la police cantonale(28), qui fait procéder
-aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.(21)
+aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé. (21)
 
 Chapitre V
 
@@ -322,7 +322,7 @@ Art. 19
 Sanctions
 1 Les autorités compétentes dénoncent les infractions qu'elles constatent et infligent les amendes qui relèvent
 de leur compétence.
-2 Les services du département chargé de l'environnement appliquent les articles 18 et 19 de la loi cantonale. (12)
+2 Les services du département chargé de l'environnement appliquent les articles 18 et 19 de la loi cantonale.(12)
 Art. 20
 Emoluments
 1 Les autorités susmentionnées peuvent percevoir un émolument pour les décisions, prestations et mesures
@@ -487,6 +487,8 @@ n.t. : 7/3 phr. 1, 7/3d, 7/3f
 29. n.t. : rectification selon 7C/1, B 2 05
 (6/2c, 6/3b, 6/3f, 6/4, 14/1, 14/2, 14/4,
 14A, 17/1, 21/1, 21/2)
+30. n.t. : rectification selon 7C/1, B 2 05
+(7/3f, 7/3g)
 
 04.12.2013
 
@@ -531,5 +533,9 @@ n.t. : 7/3 phr. 1, 7/3d, 7/3f
 27.02.2024
 
 27.02.2024
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 7
