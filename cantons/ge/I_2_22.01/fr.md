@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218629/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 7 mai 2024
 
 Règlement d'exécution de la loi
 sur la restauration, le débit de
@@ -67,24 +67,25 @@ Art. 3
 Autorité compétente
 1 Le département de l’économie et de l’emploi(12) (ci-après : département) est chargé de l'application de la loi et
 du présent règlement.
-2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir(2) (ci-après :
-service).
+2 Il délègue cette compétence à la direction de la police du commerce et de lutte contre le travail au noir (13) (ciaprès : la direction(13)).
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 3 Les compétences attribuées aux autorités de police et autres autorités mentionnées dans la loi et/ou dans le
 
 présent règlement sont réservées.
+Art. 4
+
 Autorités de décision en matière d’autorisation (art. 4 de la loi)
 Entreprises vouées à la restauration, au débit de boissons et à l’hébergement
-1 Le service reçoit, instruit et délivre les autorisations d’exploiter des entreprises vouées à la restauration, au
+1 La direction(13) reçoit, instruit et délivre les autorisations d’exploiter des entreprises vouées à la restauration, au
 débit de boissons et à l’hébergement.
 2 La commune du lieu de situation des entreprises concernées reçoit, instruit et délivre les autorisations
 d’exploiter les terrasses, conformément au cadre fixé par l’article 15, alinéas 1 et 2, de la loi. Elle peut prévoir
 des émoluments (art. 57, al. 3, de la loi) et prononcer, pour les infractions liées à l’exploitation des terrasses,
 les mesures et sanctions mentionnées à l’article 15, alinéa 3, de la loi.
 Entreprises vouées au divertissement et buvettes d’événements
-3 Le service reçoit, instruit et délivre les autorisations d’exploiter les établissements de divertissement public,
+3 La direction(13) reçoit, instruit et délivre les autorisations d’exploiter les établissements de divertissement public,
 les événements de divertissement public d’importance cantonale, ainsi que les buvettes exploitées durant ces
 événements.
 4 La commune du lieu de situation de l'entreprise reçoit, instruit et délivre les autorisations d'exploiter les
@@ -96,8 +97,6 @@ Examen de compétence
 et en avise le requérant.
 6 L’autorité qui tient sa compétence pour douteuse, ouvre sans délai un échange de vue avec l’autorité qu’elle
 considère compétente.
-Art. 4
-
 Art. 5
 Commission consultative tripartite
 1 Le Conseil d’Etat nomme, sur proposition du département et des associations professionnelles intéressées,
@@ -112,14 +111,14 @@ d’application de la loi;
 c) rapporter aux autorités visées aux articles 3 et 4 du présent règlement ses observations et constats.
 2 La commission est présidée par la direction générale de l'office cantonal de l'inspection et des relations du
 travail. Elle est en outre composée de 8 membres et 8 suppléants, répartis de la manière suivante :
-a) 1 représentant du service(2) et son suppléant;
-b) 1 représentant du service de l'inspection du travail et son suppléant;
+a) 1 représentant de la direction(13) et son suppléant;
+b) 1 représentant de la direction de l'inspection du travail(13) et son suppléant;
 c) 1 représentant de la Société des cafetiers, restaurateurs et hôteliers de Genève (SCRHG) et son suppléant;
 d) 1 représentant du Groupement professionnel des restaurateurs et hôteliers (GPRH) et son suppléant;
 e) 1 représentant de la Société des Hôteliers de Genève (SHG) et son suppléant;
 f) 1 représentant du syndicat UNIA et son suppléant;
 g) 1 représentant du syndicat interprofessionnel de travailleuses et travailleurs (SIT) et son suppléant;
-h) 1 représentant du syndicat SYNA et son suppléant. (1)
+h) 1 représentant du syndicat SYNA et son suppléant.(1)
 3 Le régime de la commission est fixé par la loi sur les commissions officielles, du 18 septembre 2009, et son
 règlement d'application, du 10 mars 2010. Pour le surplus, la commission s'organise librement; les membres et
 leurs suppléants sont rémunérés.(1)
@@ -127,8 +126,8 @@ Art. 6
 Collaboration
 1 Les autorités et la commission mentionnées aux articles 3 à 5 du présent règlement collaborent entre elles,
 se concertent et se coordonnent en tant que cela est nécessaire à l’accomplissement de leurs tâches.
-2 Elles se transmettent les documents et renseignements utiles et ont accès aux données traitées par le service
-dans la mesure nécessaire à leurs missions respectives.
+2 Elles se transmettent les documents et renseignements utiles et ont accès aux données traitées par la
+direction(13) dans la mesure nécessaire à leurs missions respectives.
 3 L'application de la loi sur l'information du public, l'accès aux documents et la protection des données
 personnelles, du 5 octobre 2001, est réservée.
 Art. 7
@@ -136,26 +135,27 @@ Art. 7
 Accès au dossier et renseignements délivrés aux tiers
 Source SILGENEVE PUBLIC, 2
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 Accès au dossier
-1 Le dossier tenu par le service est constitué de requêtes en autorisation (autorisation d'exploiter et autorisations
-
-accessoires), de pièces déposées à leur appui, de la correspondance échangée avec l’entreprise concernée,
-ainsi que d’éventuels rapports d'infractions, de décisions et de documents liés à des procédures judiciaires.
+dossier tenu par la direction(13) est constitué de requêtes en autorisation (autorisation d'exploiter et
+autorisations accessoires), de pièces déposées à leur appui, de la correspondance échangée avec l’entreprise
+concernée, ainsi que d’éventuels rapports d'infractions, de décisions et de documents liés à des procédures
+judiciaires.
 2 Le dossier et les pièces sont réputés connus du propriétaire et de l'exploitant au sens de la loi et des articles
 39, alinéas 1 et 2, et 40, alinéas 1 et 2, du présent règlement; l'accès au dossier leur est garanti dans les limites
 prévues aux articles 44 et 45 de la loi sur la procédure administrative, du 12 septembre 1985.
 Renseignements délivrés aux tiers
-3 Le service est autorisé, sur requête et contre paiement de l’émolument forfaitaire visé à l’article 58, alinéa 3,
-du présent règlement, à donner au public les informations suivantes :
+3 La direction(13) est autorisée, sur requête et contre paiement de l’émolument forfaitaire visé à l’article 58, alinéa
+3, du présent règlement, à donner au public les informations suivantes :
 a) existence d’une autorisation en cours de validité;
 b) nom du propriétaire et de l'exploitant titulaire de l'autorisation;
 c) catégorie attribuée à l’établissement;
 d) nom de l'entreprise et de l'enseigne.
 4 Les renseignements délivrés aux tiers sont soumis aux dispositions de la loi sur l’information du public, l’accès
 aux documents et la protection des données personnelles, du 5 octobre 2001, relatives aux informations.
-5 Ils sont fournis sur la base des données enregistrées auprès du service; ils n’impliquent aucune responsabilité
-de l’Etat, notamment dans le cas où ils ne seraient pas conformes à la réalité.
+5 Ils sont fournis sur la base des données enregistrées auprès de la direction (13); ils n’impliquent aucune
+responsabilité de l’Etat, notamment dans le cas où ils ne seraient pas conformes à la réalité.
+1 Le
 
 Titre II
 
@@ -198,14 +198,13 @@ proposée.
 4 L’établissement peut en outre exiger une finance d’entrée. Celle-ci ne doit en aucun cas être prohibitive, ni
 être de nature à dissuader la clientèle, ni conférer à l’établissement un caractère privé. L'article 27 de la loi est
 réservé.
-5 L'accès des mineurs de moins de 16 ans y est interdit, sous réserve d'une décision du service levant
+5 L'accès des mineurs de moins de 16 ans y est interdit, sous réserve d'une décision de la direction (13) levant
 ponctuellement ou à titre permanent cette restriction. Pour pouvoir bénéficier d'une décision d'abaissement de
-l'âge d'accès, l'établissement doit prouver que l'animation est spécialement destinée aux mineurs de moins de
-16 ans aux conditions de l'article 26, alinéa 2, de la loi.
 Source SILGENEVE PUBLIC, 3
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
-
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+l'âge d'accès, l'établissement doit prouver que l'animation est spécialement destinée aux mineurs de moins de
+16 ans aux conditions de l'article 26, alinéa 2, de la loi.
 Art. 12
 Cabarets-dancings
 1 Cette catégorie d’établissement est destinée principalement aux attractions destinées aux adultes.
@@ -215,7 +214,7 @@ L'exploitation a lieu dans des locaux entièrement fermés (salle non visible de
 3 Elle propose principalement un service de boissons avec ou sans alcool. Elle peut également proposer un
 service de restauration restreint, auquel cas elle doit disposer d'une cuisine adaptée à l'offre de restauration
 proposée.
-4 L'accès des mineurs de moins de 18 ans y est interdit, sous réserve d'une décision du service levant
+4 L'accès des mineurs de moins de 18 ans y est interdit, sous réserve d'une décision de la direction (13) levant
 ponctuellement cette restriction aux conditions de l'article 26, alinéa 3, de la loi.
 5 L’établissement peut en outre exiger une finance d’entrée. Celle-ci ne doit en aucun cas être prohibitive, ni
 être de nature à dissuader la clientèle, ni conférer à l’établissement un caractère privé. L'article 27 de la loi est
@@ -263,15 +262,14 @@ Art. 16
 Hôtels
 1 Cette catégorie d’établissements est destinée principalement à l’hébergement de personnes de passage
 (hôtes) en chambre ou suite, pour une durée limitée.
-2 Elle peut prévoir des prestations de service en sus de l’hébergement (animations, pressing, etc.) et proposer
-un service de restauration limité à la seule destination des hôtes (room-service, repas servis en chambre),
-comprenant des boissons avec ou sans alcool, sans devoir requérir une autre autorisation d'exploiter.
 Source SILGENEVE PUBLIC, 4
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
-3 Lorsque
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+2 Elle peut prévoir des prestations de service en sus de l’hébergement (animations, pressing, etc.) et proposer
 
-l’établissement propose un service de restauration et de boissons conforme à l'alinéa 2, il doit
+un service de restauration limité à la seule destination des hôtes (room-service, repas servis en chambre),
+comprenant des boissons avec ou sans alcool, sans devoir requérir une autre autorisation d'exploiter.
+3 Lorsque l’établissement propose un service de restauration et de boissons conforme à l'alinéa 2, il doit
 disposer d’une cuisine adaptée à l'offre de restauration proposée.
 Art. 17
 Autres établissements voués à l’hébergement
@@ -310,13 +308,13 @@ présent règlement.
 2 Les autorisations sont délivrées à une personne physique (exploitant propriétaire, exploitant, exploitant à titre
 précaire), pour une catégorie et des locaux précisément déterminés; elles sont de ce fait personnelles et
 intransmissibles (art. 21, al. 3, de la loi).
-3 Toute exploitation exercée avant l’obtention d’une décision favorable du service, respectivement sans
+3 Toute exploitation exercée avant l’obtention d’une décision favorable de la direction (13), respectivement sans
 autorisation en vigueur, est passible des sanctions prévues par la loi et peut entraîner un rejet de la requête en
 autorisation.
 Art. 19
 Dépôt de la requête en autorisation d'exploiter (autorisation principale)
 1 La requête en autorisation est valablement déposée, lorsqu’elle est :
-a) faite au moyen de la formule officielle établie par le service dûment remplie par l'exploitant;
+a) faite au moyen de la formule officielle établie par la direction(13) dûment remplie par l'exploitant;
 b) signée par l'exploitant propriétaire. Si l'exploitant n'est pas propriétaire, le formulaire doit être contresigné
 par le propriétaire. En cas de gérance, le formulaire doit également comporter la signature du gérant au
 sens de l'article 39, alinéa 2;
@@ -324,24 +322,25 @@ c) complète et comporte toutes les pièces nécessaires à son examen. La formu
 documents à joindre, parmi ceux visés à l’article 20.
 2 La requête ne réalisant pas ces conditions est retournée au requérant, sans fixation d’un délai pour la
 compléter.
-3 Le service n'instruit que les requêtes complètes.
+3 La direction(13) n'instruit que les requêtes complètes.
 4 La procédure de traitement des requêtes en autorisation est régie par les articles 30 et suivants.
 Art. 20
 Documents nécessaires à l’instruction de la requête
 1 Les documents nécessaires à l’instruction de la requête sont déterminés par le type de requête et la catégorie
 de l’établissement concerné.
 Examen des conditions relatives à l'exploitant (art. 9 de la loi)
+Source SILGENEVE PUBLIC, 5
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 2 Doivent être joints, pour l’examen des conditions relatives à l’exploitant, les documents visés aux lettres a à
+
 g, ainsi que, selon les cas, des documents complémentaires, notamment ceux visés aux lettres h et suivantes :
 a) copie d’une pièce d’identité;
 b) 2 photos en format passeport;
-Source SILGENEVE PUBLIC, 5
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
 c) extrait original du casier judiciaire suisse datant de moins de 3 mois et, si l’exploitant ne réside pas en
-Suisse, un extrait original du casier judiciaire du pays de résidence. Le service peut exiger que le document
-soit traduit en langue française, au frais du requérant, par un traducteur-juré au sens de la loi sur les
-traducteurs-jurés, du 7 juin 2013;
+Suisse, un extrait original du casier judiciaire du pays de résidence. La direction (13) peut exiger que le
+document soit traduit en langue française, au frais du requérant, par un traducteur-juré au sens de la loi
+sur les traducteurs-jurés, du 7 juin 2013;
 d) certificat de bonne vie et mœurs original datant de moins de 3 mois;
 e) copie du certificat de capacité civile délivré par le Tribunal de protection de l’adulte et de l’enfant;
 f) extrait du registre du commerce attestant que l’exploitant dispose d’un pouvoir de signature;
@@ -359,31 +358,31 @@ propriétaire de l’entreprise);
 j) copie de l’autorisation permettant d’exercer une activité lucrative à Genève (si l’exploitant est un
 ressortissant étranger);
 k) documents relatifs aux horaires et lieu(x) de travail de l’activité professionnelle exercée en parallèle,
-permettant au service de s’assurer que l’exploitant offre toutes les garanties d’une gestion personnelle et
-effective de l’exploitation (si l’exploitant exerce une activité professionnelle en parallèle);
+permettant à la direction(13) de s’assurer que l’exploitant offre toutes les garanties d’une gestion personnelle
+et effective de l’exploitation (si l’exploitant exerce une activité professionnelle en parallèle);
 l) attestation prouvant que l’exploitant s’est acquitté envers ses employés des prestations sociales
 (AVS/AI/LPP) durant les 12 derniers mois précédant le dépôt de la requête (si l’exploitant est employeur,
 respectivement a été employeur);
 m) attestation délivrée par l’office cantonal de l’inspection et des relations du travail confirmant que l’exploitant
-s’est engagé auprès de l’office à respecter les conditions de travail en usage à Genève (si le service fait
-dépendre sa décision de la signature dudit engagement).
+s’est engagé auprès de l’office à respecter les conditions de travail en usage à Genève (si la direction (13)
+fait dépendre sa décision de la signature dudit engagement).
 Examen des conditions relatives au propriétaire (art. 10 de la loi)
 3 Doivent être joints, pour l’examen des conditions relatives au propriétaire, les documents visés aux lettres a à
 c ainsi que, selon les cas, des documents complémentaires, notamment ceux visés aux lettres d et suivantes :
 a) lorsque le propriétaire est une personne physique : l'extrait original du casier judiciaire suisse datant de
 moins de 3 mois et, si le propriétaire ne réside pas en Suisse, un extrait original du casier judiciaire du
 pays de résidence;
-b) lorsque le propriétaire est une personne morale : le service détermine en fonction de la forme sociale si la
-société doit produire les casiers judiciaires de tout ou partie de ses représentants;
+b) lorsque le propriétaire est une personne morale : la direction(13) détermine en fonction de la forme sociale
+si la société doit produire les casiers judiciaires de tout ou partie de ses représentants;
 c) certificat de bonne vie et mœurs original si le propriétaire est une personne physique. Lorsque le
-propriétaire est une personne morale, le service détermine en fonction de la forme sociale si la société doit
-produire les certificats de tout ou partie de ses représentants;
+propriétaire est une personne morale, la direction(13) détermine en fonction de la forme sociale si la société
+doit produire les certificats de tout ou partie de ses représentants;
 d) attestation prouvant que le propriétaire s’est acquitté envers ses employés des prestations sociales
 (AVS/AI/LPP) durant les 12 derniers mois précédant le dépôt de la requête (si le propriétaire est employeur,
 respectivement a été employeur);
 e) attestation délivrée par l’office cantonal de l’inspection et des relations du travail confirmant que le
-propriétaire s’est engagé auprès de l’office à respecter les conditions de travail en usage à Genève (si le
-service fait dépendre sa décision de la signature dudit engagement);
+propriétaire s’est engagé auprès de l’office à respecter les conditions de travail en usage à Genève (si la
+direction(13) fait dépendre sa décision de la signature dudit engagement);
 f) contrat de gérance ou contrat de bail à ferme (si le propriétaire de l’entreprise est gérant ou fermier de
 l’établissement);
 g) copie des statuts (si le propriétaire est une association ou une fondation);
@@ -395,12 +394,12 @@ documents ci-dessous :
 a) autorisation de mise en service délivrée par la direction de l’inspectorat de la construction, pour les
 établissements ouverts à un large public au sens de l’article 38 du règlement d’application de la loi sur les
 constructions et les installations diverses, du 27 février 1978; (3)
+Source SILGENEVE PUBLIC, 6
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 b) attestation de conformité établie par un mandataire professionnellement qualifié ou permis d'occuper au
 sens de l’article 7, alinéas 1 à 3, respectivement 4, de la loi sur les constructions et les installations
 diverses, du 14 avril 1988;
-Source SILGENEVE PUBLIC, 6
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
 c) plan de l’établissement précis et coté, en 2 exemplaires. Celui-ci doit comprendre tous les étages
 accessibles au public, indiquer l’affectation des différentes pièces, respectivement parties des locaux, et
 mentionner toutes les installations fixes comme les cuisines, sanitaires, vestiaires, halls d’entrée, comptoirs
@@ -411,7 +410,7 @@ e) documents permettant d’établir avec certitude la capacité d'hébergement 
 nombre de chambres et de personnes pouvant y être accueillies (si l’entreprise entre dans la catégorie des
 hôtels et autres établissements voués à l’hébergement).
 5 Si l’instruction de la requête, dans un cas d’espèce, nécessite l’apport de documents ou renseignements
-complémentaires, le service procède comme prévu à l’article 31, alinéas 3 à 5, du présent règlement.
+complémentaires, la direction(13) procède comme prévu à l’article 31, alinéas 3 à 5, du présent règlement.
 
 Section 2
 
@@ -432,9 +431,8 @@ d) préparer les épreuves d’examen, les corriger, les évaluer et statuer sur
 candidats;
 e) statuer sur réclamation;
 f) délivrer, en cas de réussite, le diplôme, respectivement le diplôme partiel.
-2 La commission d'examens est présidée par la direction du service. Elle est notamment composée des
-représentants des autorités de préavis au sens de l’article 31, alinéa 7, du présent règlement et d’experts
-permanents.
+2 La commission d'examens est présidée par la direction (13). Elle est notamment composée des représentants
+des autorités de préavis au sens de l’article 31, alinéa 7, du présent règlement et d’experts permanents.
 3 Elle statue valablement lorsque la majorité des membres sont présents.
 4 Le régime de la commission d'examens est fixé par la loi sur les commissions officielles, du 18 septembre
 2009, et son règlement d'application, du 10 mars 2010. Pour le surplus, la commission d'examens s'organise
@@ -442,18 +440,19 @@ librement; les membres sont rémunérés.(1)
 Art. 22
 Plan d’étude et cours
 1 Le plan d'étude élaboré par la commission d’examens renseigne le candidat quant aux connaissances exigées
-pour l’obtention du diplôme, respectivement du diplôme partiel. Il est publié sur le site Internet du service.
-2 Le site Internet du service renseigne également le candidat sur les groupements professionnels et entités
-auxquels le service a confié l’organisation des cours permettant d’atteindre les objectifs fixés dans le plan
+pour l’obtention du diplôme, respectivement du diplôme partiel. Il est publié sur le site Internet de la direction(13).
+2 Le site Internet de la direction(13) renseigne également le candidat sur les groupements professionnels et entités
+auxquels la direction(13) a confié l’organisation des cours permettant d’atteindre les objectifs fixés dans le plan
 d’étude (art. 18 de la loi). Ces cours sont facultatifs. L’article 70, alinéa 10, de la loi est réservé.
 Art. 23
 Organisation et inscription aux examens
-1 Le service organise au moins 2 sessions d'examens par année, au printemps et en automne. Chaque session
-permet de passer toutes les épreuves nécessaires à l’obtention du diplôme, respectivement du diplôme partiel.
+1 La direction(13) organise au moins 2 sessions d'examens par année, au printemps et en automne. Chaque
+session permet de passer toutes les épreuves nécessaires à l’obtention du diplôme, respectivement du diplôme
+partiel.
 2 Les dates et lieux des sessions ainsi que les délais d’inscription sont annoncés dans la Feuille d’avis officielle
-et sur le site Internet du service.
-3 L'inscription doit être faite sur la formule officielle disponible auprès du service, dûment remplie et signée par
-le candidat à l’obtention du diplôme.
+et sur le site Internet de la direction(13).
+3 L'inscription doit être faite sur la formule officielle disponible auprès de la direction (13), dûment remplie et signée
+par le candidat à l’obtention du diplôme.
 4 Elle doit être déposée dans le délai d’inscription, respecter le délai cadre visé à l’article 27, alinéa 1, et contenir
 les documents suivants :
 a) copie de la pièce d'identité (recto-verso) en cours de validité, pour les ressortissants suisses ou ceux
@@ -462,13 +461,13 @@ b) copie de la pièce d'identité (recto-verso) et d'une autorisation de travail
 pour les ressortissants des autres Etats;
 c) copie de la décision admettant la dispense au sens de l'article 25, pour les candidats qui s'en prévalent;
 d) preuve du paiement de l'émolument d’inscription (art. 57, al. 4, et 58, al. 2, lettre a ou b).
-5 La demande d’inscription ne réalisant pas les conditions prévues aux alinéas 3 et 4 n'est pas prise en compte.
-6 Lorsque la demande d’inscription est refusée en raison du dépassement du délai cadre au sens de l’article
-27, alinéa 1, le service rend une décision constatatoire.
 Source SILGENEVE PUBLIC, 7
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+5 La demande d’inscription ne réalisant pas les conditions prévues aux alinéas 3 et 4 n'est pas prise en compte.
+6 Lorsque la demande d’inscription est refusée en raison du dépassement du délai cadre au sens de l’article
 
+27, alinéa 1, la direction(13) rend une décision constatatoire.
 Art. 24(10) Examens
 1 Les examens donnant droit à l'obtention du diplôme prévu par l'article 16, alinéa 1, de la loi portent sur 16
 branches, regroupées dans les 5 thèmes suivants :
@@ -499,8 +498,8 @@ les thèmes 1 à 4 (épreuves nos 1 à 14).
 3 Les examens comprennent uniquement des épreuves écrites sur support informatique.
 Art. 25
 Dispense d’examens
-1 Le service peut dispenser de tout ou partie des examens les titulaires d’un diplôme jugé équivalent (art. 17 de
-la loi).
+1 La direction(13) peut dispenser de tout ou partie des examens les titulaires d’un diplôme jugé équivalent (art. 17
+de la loi).
 Conditions
 2 Les titulaires d'un diplôme de fin d'études délivré par l'Ecole hôtelière de Genève (EHG) sont dispensés de
 tout examen.
@@ -516,26 +515,25 @@ n° 1.
 boucher-charcutier, boulanger-pâtissier-confiseur) sont dispensés pour les épreuves concernant la sécurité et
 l’hygiène alimentaires. Ils doivent se présenter à toutes les autres épreuves. (10)
 6 Les titulaires d'un autre CFC ou d'un diplôme de fin d'études délivré par une école suisse sont dispensés de
-tout ou partie des examens, pour autant qu'une dispense leur soit reconnue.(10)
+tout ou partie des examens, pour autant qu'une dispense leur soit reconnue. (10)
 7 Les titulaires d'un diplôme de fin d'études délivré par une école étrangère sont dispensés de tout ou partie des
 examens, pour autant qu'une équivalence leur soit reconnue.(10)
 Procédure
-8 La demande de dispense doit être faite par écrit, sur formule officielle disponible auprès du service, et préciser
-les thèmes pour lesquels la dispense est demandée.(10)
-9 Elle doit être déposée auprès du service au plus tard à l'échéance du délai d'inscription pour la session
+8 La demande de dispense doit être faite par écrit, sur formule officielle disponible auprès de la direction (13), et
+préciser les thèmes pour lesquels la dispense est demandée.(10)
+9 Elle doit être déposée auprès de la direction (13) au plus tard à l'échéance du délai d'inscription pour la session
 concernée.(10)
 10 Pour être traitée, la demande doit être accompagnée des pièces suivantes :
+Source SILGENEVE PUBLIC, 8
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 a) copie du/des diplôme(s) visé(s) aux alinéas 2 à 7 du présent article;
 b) descriptif détaillé du plan de formation ayant mené au(x) diplôme(s);
 c) preuve du paiement de l’émolument de dispense (art. 57, al. 5, et 58, al. 2, lettre c, du présent règlement).(10)
-Source SILGENEVE PUBLIC, 8
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
 11 Les documents visés à l’alinéa 10, lettres a et b, du présent article doivent être traduits en langue française,
-
 lorsque le diplôme a été délivré par une école sise dans un canton ou un pays non francophone. L’article 20,
 alinéa 2, lettre c, deuxième phrase, du présent règlement est applicable par analogie.(10)
-12 Le service statue, après avoir requis, si nécessaire, l'avis d'un ou de plusieurs membres de la commission
+12 La direction(13) statue, après avoir requis, si nécessaire, l'avis d'un ou de plusieurs membres de la commission
 d’examens, dans un délai de 2 mois à compter de la réception de la demande complète.(10)
 Art. 26(10) Conditions de réussite, décisions de la commission d'examens et délivrance du diplôme
 1 Les connaissances du candidat sont appréciées selon une échelle de notes allant de 1 à 6, 6 étant la note la
@@ -581,44 +579,42 @@ b) attribution de la note zéro à l’épreuve, respectivement aux épreuves co
 c) échec à la session d’examens.
 Art. 29
 Contestation des décisions relatives aux examens
-1 Les décisions du service fondées sur les articles 23, alinéa 6 (dépassement du délai cadre), et 25, alinéa 12
-(dispense d’examens), ainsi que les décisions de la commission d’examens visées à l’article 26, alinéa 4
-(procès-verbaux relatifs aux notes, sanctions pour fraude ou absence du candidat), peuvent être contestées. (10)
+1 Les décisions de la direction(13) fondées sur les articles 23, alinéa 6 (dépassement du délai cadre), et 25, alinéa
+12 (dispense d’examens), ainsi que les décisions de la commission d’examens visées à l’article 26, alinéa 4
+(procès-verbaux relatifs aux notes, sanctions pour fraude ou absence du candidat), peuvent être contestées.(10)
 2 L’article 62 régit les voies de droit.
 
 Section 3
-Art. 30
 
 Procédure d’examen des requêtes en autorisation
-
-Disposition générale de procédure
 Source SILGENEVE PUBLIC, 9
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
-les requêtes en autorisation suivent la procédure ordinaire visée à l’article 31, sous réserve des
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+
+Art. 30
+Disposition générale de procédure
+1 Toutes les requêtes en autorisation suivent la procédure ordinaire visée à l’article 31, sous réserve des
 procédures spéciales figurant dans la présente section.
 2 Les dispositions relatives au dépôt de la requête en autorisation d’exploiter, et aux documents nécessaires à
 l’instruction de la requête (art. 19 et 20) s’appliquent également par analogie aux autorisations accessoires,
 sauf dispositions contraires du présent règlement.
-1 Toutes
-
 Art. 31
 Procédure ordinaire
-1 Le service s’assure que les conditions d’octroi de l’autorisation sollicitée sont remplies, au vu des pièces
+1 La direction(13) s’assure que les conditions d’octroi de l’autorisation sollicitée sont remplies, au vu des pièces
 produites par le requérant et des informations figurant sur le formulaire.
-2 Il peut, si les circonstances l'exigent, demander des renseignements de police aux fins de s’assurer que les
+2 Elle peut, si les circonstances l'exigent, demander des renseignements de police aux fins de s’assurer que les
 conditions d’honorabilité de l’exploitant et/ou du propriétaire prévues aux articles 9 et 10 de la loi sont remplies.
-3 Le service peut également exiger du requérant la production de tout document complémentaire lui permettant
-d’établir que les conditions d'octroi de l'autorisation sollicitée sont remplies.
-4 Il peut notamment exiger l’apport des jugements pénaux relatifs aux condamnations figurant dans le casier
+3 La direction(13) peut également exiger du requérant la production de tout document complémentaire lui
+permettant d’établir que les conditions d'octroi de l'autorisation sollicitée sont remplies.
+4 Elle peut notamment exiger l’apport des jugements pénaux relatifs aux condamnations figurant dans le casier
 judiciaire du requérant et/ou toute pièce utile relative à une procédure pénale en cours.
-5 Le refus de renseigner l'autorité et de fournir les pièces sollicitées par le service dans le délai imparti est un
-motif de rejet de la requête.
+5 Le refus de renseigner l'autorité et de fournir les pièces sollicitées par la direction (13) dans le délai imparti est
+un motif de rejet de la requête.
 Préavis des autorités et consultation de la commune
-6 Si aucun motif de rejet de la requête n’apparaît à ce stade de l’examen, le service peut la transmettre pour
-préavis aux autorités intéressées, au sens de l'article 20, alinéa 2, de la loi. Il peut également consulter la
+6 Si aucun motif de rejet de la requête n’apparaît à ce stade de l’examen, la direction (13) peut la transmettre pour
+préavis aux autorités intéressées, au sens de l'article 20, alinéa 2, de la loi. Elle peut également consulter la
 commune du lieu de situation concerné.
-7 Le service détermine les autorités de préavis, sur la base de critères définis notamment par le type
+7 La direction(13) détermine les autorités de préavis, sur la base de critères définis notamment par le type
 d’autorisation sollicitée et la catégorie de l’établissement, parmi les autorités suivantes :
 a) autorités de police (autorités cantonales et municipales), notamment pour les aspects liés à l'ordre public;
 b) service du médecin cantonal, pour les aspects de santé publique en lien avec l’article 31, alinéa 8, de la
@@ -626,8 +622,8 @@ loi;
 c) service de la consommation et des affaires vétérinaires, pour les aspects liés à la sécurité et à l'hygiène
 alimentaires;
 d) service de l'air, du bruit et des rayonnements non ionisants, pour les aspects environnementaux;
-e) service de l’inspection du travail, pour les aspects liés à la santé et à la sécurité des travailleurs, ainsi que
-des conditions de travail;
+e) direction de l’inspection du travail(13), pour les aspects liés à la santé et à la sécurité des travailleurs, ainsi
+que des conditions de travail;
 f) office des autorisations de construire, pour les aspects liés à la sécurité des constructions;
 g) office de l'enfance et de la jeunesse, pour les aspects liés à la protection des mineurs.
 8 La transmission de la requête et des éventuelles pièces en lien avec le préavis peut avoir lieu par courrier
@@ -636,69 +632,69 @@ g) office de l'enfance et de la jeunesse, pour les aspects liés à la protectio
 compter de la réception de la demande de préavis. L'absence de préavis dans ce délai équivaut à une
 approbation sans réserve.
 10 Le préavis défavorable doit être motivé.
-11 Le préavis des autorités et de la commune consultée ne lie pas le service (art. 20, al. 4, de la loi).
+11 Le préavis des autorités et de la commune consultée ne lie pas la direction(13) (art. 20, al. 4, de la loi).
 Décisions relatives aux autorisations
-12 Le service statue dans les 2 mois au plus, à compter de la date de dépôt de la demande complète au sens
+12 La direction(13) statue dans les 2 mois au plus, à compter de la date de dépôt de la demande complète au sens
 de l’article 19, alinéa 1, lettre c, du présent règlement.
-13 Le service rend une décision de rejet de la requête si les conditions prévues par la loi ne sont pas réalisées
+13 La direction(13) rend une décision de rejet de la requête si les conditions prévues par la loi ne sont pas réalisées
 ou si des intérêts publics prépondérants l’exigent.
-14 Lorsque le service accorde l’autorisation sollicitée, il peut assortir sa décision de conditions et charges, afin
-de garantir le respect des intérêts publics poursuivis par la loi.
+14 Lorsque la direction(13) accorde l’autorisation sollicitée, elle peut assortir sa décision de conditions et charges,
+afin de garantir le respect des intérêts publics poursuivis par la loi.
 15 La décision est notifiée par écrit à l’exploitant.
-16 Dans les cas exceptionnels, et sur demande dûment motivée, le service peut rendre une décision à caractère
-provisoire notifiée par courrier postal ou par courriel. L’autorisation provisoire cesse de déployer ses effets à
-l’échéance du délai fixé par le service si elle n’est pas confirmée avant son échéance.
+16 Dans les cas exceptionnels, et sur demande dûment motivée, la direction (13) peut rendre une décision à
+caractère provisoire notifiée par courrier postal ou par courriel. L’autorisation provisoire cesse de déployer ses
+effets à l’échéance du délai fixé par la direction(13) si elle n’est pas confirmée avant son échéance.
 17 L’autorisation d’exploiter n’est en principe pas limitée dans la durée.
 Art. 32
 Autorisation d’exploiter une buvette associative
 1 Au moment du dépôt de sa requête en autorisation d’exploiter, l'entité doit :
-a) communiquer au service le nom de la personne qui exercera la gestion personnelle et effective de la
+a) communiquer à la direction(13) le nom de la personne qui exercera la gestion personnelle et effective de la
 buvette ou, en cas de gestion collective, la liste des membres chargés de l’exploitation et désigner parmi
-ces membres 2 répondants au plus comme interlocuteurs du service et destinataires de ses décisions;
-b) communiquer une copie des statuts;
 Source SILGENEVE PUBLIC, 10
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+ces membres 2 répondants au plus comme interlocuteurs de la direction (13) et destinataires de ses
+décisions;
+b) communiquer une copie des statuts;
 c) déclarer sur l'honneur qu'elle n'est pas assujettie à la taxe sur la valeur ajoutée.
 2 Après avoir obtenu son autorisation, la buvette associative doit :
-
 a) transmettre, chaque année, une déclaration sur l'honneur, formulée par écrit, confirmant qu'elle n'est pas
 assujettie à la taxe sur la valeur ajoutée;
-b) informer en tout temps le service de toute modification des informations visées à l'alinéa 1, les dernières
+b) informer en tout temps la direction(13) de toute modification des informations visées à l'alinéa 1, les dernières
 informations communiquées étant réputées correctes.
-3 En cas d’inexécution dans le délai imparti par le service, l'autorisation est révoquée en application de l’article
-14 de la loi.
-4 Pour le surplus, le service suit la procédure ordinaire visée à l’article 31 du présent règlement. L’article 20 du
-présent règlement (documents nécessaires à l'examen de la requête) s'applique.
+3 En cas d’inexécution dans le délai imparti par la direction (13), l'autorisation est révoquée en application de
+l’article 14 de la loi.
+4 Pour le surplus, la direction(13) suit la procédure ordinaire visée à l’article 31 du présent règlement. L’article 20
+du présent règlement (documents nécessaires à l'examen de la requête) s'applique.
 Art. 33
 
 Autorisation accessoire de dérogation relative aux horaires (art. 7 de la loi)
 Forme de la requête et délais de dépôt
-1 La demande de dérogation doit être faite au moyen de la formule officielle, établie par le service.
-2 Lorsque la demande est fondée sur l'article 7, alinéas 1 et 2, de la loi, elle doit être déposée au service au
-moins 30 jours avant le début souhaité de l'horaire dérogatoire. La demande fondée sur l’article 7, alinéa 3, de
-la loi (dérogation en cas d'événement exceptionnel) doit être déposée au moins 7 jours avant.
+1 La demande de dérogation doit être faite au moyen de la formule officielle, établie par la direction (13).
+2 Lorsque la demande est fondée sur l'article 7, alinéas 1 et 2, de la loi, elle doit être déposée à la direction (13)
+au moins 30 jours avant le début souhaité de l'horaire dérogatoire. La demande fondée sur l’article 7, alinéa 3,
+de la loi (dérogation en cas d'événement exceptionnel) doit être déposée au moins 7 jours avant.
 Conditions générales d'octroi et durée maximale de l'autorisation
-3 Le service tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête. La
+3 La direction(13) tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête. La
 dérogation pour laquelle l’autorisation est sollicitée doit en outre être compatible avec les intérêts publics
 poursuivis par la loi.
-4 Le service se réfère notamment à une cartographie établissant une échelle des risques de troubles à la
+4 La direction(13) se réfère notamment à une cartographie établissant une échelle des risques de troubles à la
 tranquillité publique en regard de l'implantation géographique de l'établissement considéré.
-5 Selon le degré de risque établi, le service peut exiger du requérant qu'il :
+5 Selon le degré de risque établi, la direction(13) peut exiger du requérant qu'il :
 a) produise, à l'appui de sa requête, une étude acoustique validée par le service de l'air, du bruit et des
 rayonnements non ionisants;
 b) produise, à l'appui de sa requête, la preuve que des mesures adéquates ont été mises en œuvre pour
 empêcher la réalisation du risque identifié, telles que l'installation d'un limiteur-enregistreur ou enregistreur,
 l'engagement d'un service d'ordre adéquat ou de chuchoteurs.
-6 Le service peut en outre requérir le préavis des autorités, soit notamment du service de l'air, du bruit et des
-rayonnements non ionisants, des autorités de police, ainsi que du service de l'inspection du travail. Il peut
-également consulter la commune du lieu de situation de l'établissement concerné.
+6 La direction(13) peut en outre requérir le préavis des autorités, soit notamment du service de l'air, du bruit et des
+rayonnements non ionisants, des autorités de police, ainsi que de la direction de l'inspection du travail(13). Elle
+peut également consulter la commune du lieu de situation de l'établissement concerné.
 7 Les autorités et, le cas échéant, la commune consultées doivent formuler leur préavis dans un délai de 15
-jours. Passé ce délai, le service peut statuer, considérant que le défaut de réponse équivaut à une approbation
-sans réserve.
-8 En fonction des risques de troubles à la tranquillité publique identifiés lors de l'instruction de la requête, le
-service peut interdire le cumul de la dérogation avec une autorisation accessoire d'animation visée à l'article 35
-du présent règlement.
+jours. Passé ce délai, la direction(13) peut statuer, considérant que le défaut de réponse équivaut à une
+approbation sans réserve.
+8 En fonction des risques de troubles à la tranquillité publique identifiés lors de l'instruction de la requête, la
+direction(13) peut interdire le cumul de la dérogation avec une autorisation accessoire d'animation visée à l'article
+35 du présent règlement.
 9 La dérogation relative aux horaires est prononcée pour une durée maximale d'une année, renouvelable sur
 requête.
 Dérogation trimestrielle ou annuelle (art. 7, al. 1 et 2, de la loi)
@@ -706,35 +702,34 @@ Dérogation trimestrielle ou annuelle (art. 7, al. 1 et 2, de la loi)
 11 La dérogation peut être refusée en cas d’infraction à la loi ou au présent règlement dans les 12 mois
 précédant le dépôt de la requête. Elle est dans tous les cas refusée si, dans les 3 mois précédant le dépôt de
 la requête, une infraction aux prescriptions visées aux articles 24 et 25 de la loi a été commise.
-12 Lorsque le service accorde la dérogation sollicitée, il peut assortir sa décision de charges et/ou de conditions.
-Il peut notamment stipuler une interdiction de servir des boissons alcooliques durant certaines heures de la nuit
-(heures blanches – art. 31, al. 8, de la loi).
+12 Lorsque la direction(13) accorde la dérogation sollicitée, elle peut assortir sa décision de charges et/ou de
+conditions. Elle peut notamment stipuler une interdiction de servir des boissons alcooliques durant certaines
+heures de la nuit (heures blanches – art. 31, al. 8, de la loi).
 13 La dérogation annuelle vaut pour l'année civile en cours.
 Dérogation ponctuelle (art. 7, al. 3, de la loi)
 14 Une dérogation ponctuelle peut être demandée pour des événements exceptionnels, à récurrence annuelle,
 tels qu’anniversaires, fêtes religieuses, mariages et autres célébrations.
-15 Le service ne peut octroyer plus de 12 dérogations ponctuelles par année civile par établissement. Au-delà
-de ce nombre, l'exploitant doit requérir une dérogation trimestrielle ou annuelle.
-16 Le service peut refuser d'accorder une dérogation aux établissements ne respectant pas les prescriptions
+15 La direction(13) ne peut octroyer plus de 12 dérogations ponctuelles par année civile par établissement. Audelà de ce nombre, l'exploitant doit requérir une dérogation trimestrielle ou annuelle.
+16 La direction(13) peut refuser d'accorder une dérogation aux établissements ne respectant pas les prescriptions
 visées aux articles 24 et 25 de la loi.(1)
-17 Pour le surplus, le service suit la procédure ordinaire visée à l'article 31 du présent règlement.
+Source SILGENEVE PUBLIC, 11
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+17 Pour le surplus, la direction(13) suit la procédure ordinaire visée à l'article 31 du présent règlement.
+
 Art. 34
 
 Autorisation accessoire d'exploiter à titre précaire (art. 12 de la loi)
-Source SILGENEVE PUBLIC, 11
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
 Forme de la requête et règles générales
 1 La demande d’autorisation d’exploiter à titre précaire doit être faite au moyen de la formule officielle établie
-
-par le service. Celle-ci doit être complète et comporter toutes les pièces propres à établir les conditions relatives
-à l’exploitant autorisé décédé, respectivement durablement empêché, ainsi que celles relatives à l’exploitant à
-titre précaire désigné.
+par la direction(13). Celle-ci doit être complète et comporter toutes les pièces propres à établir les conditions
+relatives à l’exploitant autorisé décédé, respectivement durablement empêché, ainsi que celles relatives à
+l’exploitant à titre précaire désigné.
 2 La durée de l’autorisation à titre précaire ainsi que certains éléments de procédure sont déterminés par le
 motif d’empêchement invoqué à l’appui de la demande.
 Documents à produire
 3 Selon le motif d’empêchement invoqué à l’appui de l’autorisation sollicitée et le statut de l’exploitant à titre
-précaire désigné, le service peut exiger du requérant la production des pièces suivantes, relatives à :
+précaire désigné, la direction(13) peut exiger du requérant la production des pièces suivantes, relatives à :
 a) l’exploitant autorisé décédé, respectivement durablement empêché :
 1° certificat de décès ou toute autre pièce attestant de la date du décès de l’exploitant,
 2° certificat médical attestant de l’incapacité de travail liée à une maladie ou un accident,
@@ -753,11 +748,11 @@ avérée dans le domaine de la restauration et qui a pris une part active prépo
 l’établissement concerné.
 Procédure pour motif de décès
 6 En cas de décès de l’exploitant, le propriétaire peut requérir une autorisation d’exploiter à titre précaire.
-7 Le propriétaire dispose d’un délai de 15 jours suivant le décès de l’exploitant pour informer le service de son
-intention de requérir une autorisation d’exploiter à titre précaire. A réception, le service lui impartit un délai pour
-déposer une requête.
-8 L’autorisation d’exploiter à titre précaire n’est délivrée par le service que pour une durée maximale de 3 mois.
-Elle est renouvelable pour justes motifs dans les limites prévues par la loi.
+7 Le propriétaire dispose d’un délai de 15 jours suivant le décès de l’exploitant pour informer la direction (13) de
+son intention de requérir une autorisation d’exploiter à titre précaire. A réception, la direction (13) lui impartit un
+délai pour déposer une requête.
+8 L’autorisation d’exploiter à titre précaire n’est délivrée par la direction (13) que pour une durée maximale de 3
+mois. Elle est renouvelable pour justes motifs dans les limites prévues par la loi.
 Procédure pour motif d’empêchement durable
 9 En cas d’empêchement durable, l’exploitant autorisé doit requérir une autorisation d’exploiter à titre précaire.
 A défaut, il est présumé avoir renoncé à son autorisation d'exploiter.
@@ -765,10 +760,10 @@ A défaut, il est présumé avoir renoncé à son autorisation d'exploiter.
 a) la maladie ou l’accident entraînant une incapacité de travail d’au moins 3 mois continus, dûment établie
 par un certificat médical;
 b) le déplacement à l’étranger pour une durée d’au moins 3 mois continus.
-11 La requête doit être déposée au service au plus tard dans les 15 jours suivant la connaissance du motif de
-l’empêchement. Dans des circonstances exceptionnelles, et moyennant une demande dûment motivée, le
-service peut prolonger de 15 jours le délai précité.
-12 L’autorisation d’exploiter à titre précaire est délivrée par le service pour une durée maximale d’une année.
+11 La requête doit être déposée à la direction (13) au plus tard dans les 15 jours suivant la connaissance du motif
+de l’empêchement. Dans des circonstances exceptionnelles, et moyennant une demande dûment motivée, la
+direction(13) peut prolonger de 15 jours le délai précité.
+12 L’autorisation d’exploiter à titre précaire est délivrée par la direction (13) pour une durée maximale d’une année.
 Elle est renouvelable pour justes motifs.
 Effets des décisions d’octroi, respectivement de rejet de la demande
 13 Si l’autorisation d’exploiter à titre précaire est délivrée, les autorisations accessoires dont bénéficie
@@ -776,17 +771,18 @@ l’établissement demeurent en vigueur. Si elle a été délivrée en raison du
 accessoires deviennent caduques à l'échéance de l’autorisation d’exploiter à titre précaire.
 14 Une éventuelle requête en renouvellement de l’autorisation d’exploiter à titre précaire doit être sollicitée avant
 son échéance.
-15 Si le service refuse de délivrer l’autorisation d’exploiter à titre précaire sollicitée, le propriétaire dispose d’un
-délai de 30 jours pour désigner un nouvel exploitant en application, par analogie, de l’article 13, alinéa 3, de la
-loi. A défaut, le service constate la caducité de l’autorisation d’exploiter.
+15 Si la direction(13) refuse de délivrer l’autorisation d’exploiter à titre précaire sollicitée, le propriétaire dispose
+d’un délai de 30 jours pour désigner un nouvel exploitant en application, par analogie, de l’article 13, alinéa 3,
+de la loi. A défaut, la direction(13) constate la caducité de l’autorisation d’exploiter.
 Art. 35
-Autorisation accessoire d'animation (art. 36 à 38 de la loi)
-1 Sauf dans les dancings et cabarets-dancings, toute animation (musique, danse, présentation d'un spectacle)
-est subordonnée à l'obtention préalable d'une autorisation, à moins que le fond sonore généré par l'animation
 
+Autorisation accessoire d'animation (art. 36 à 38 de la loi)
 Source SILGENEVE PUBLIC, 12
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+1 Sauf dans les dancings et cabarets-dancings, toute animation (musique, danse, présentation d'un spectacle)
+
+est subordonnée à l'obtention préalable d'une autorisation, à moins que le fond sonore généré par l'animation
 ne dépasse pas 65dB(A), pour les établissements construits avant 1985, respectivement 75dB(A), pour ceux
 construits après cette date.
 2 La diffusion de divertissements ou d'événements sportifs au moyen d'un téléviseur est assimilée à la
@@ -796,11 +792,11 @@ présentation d'un spectacle.
 4 L'autorisation permet uniquement d'organiser les animations à l'intérieur des locaux de l'établissement, à
 l'exclusion de la terrasse.
 Forme de la requête et délais de dépôt
-5 La demande d'autorisation doit être faite au moyen de la formule officielle, établie par le service. Celle-ci doit
-être complète, préciser le genre d'animation prévue, et être assortie des pièces propres à établir les conditions
-d'octroi.
-6 Le service peut le cas échéant exiger du requérant la production d’une étude acoustique validée par le service
-de l'air, du bruit et des rayonnements non ionisants, en vue de l’examen de la requête.
+5 La demande d'autorisation doit être faite au moyen de la formule officielle, établie par la direction (13). Celle-ci
+doit être complète, préciser le genre d'animation prévue, et être assortie des pièces propres à établir les
+conditions d'octroi.
+6 La direction(13) peut le cas échéant exiger du requérant la production d’une étude acoustique validée par le
+service de l'air, du bruit et des rayonnements non ionisants, en vue de l’examen de la requête.
 7 Lorsque la demande vise l'octroi d'une autorisation trimestrielle ou annuelle, la requête doit être déposée au
 moins 30 jours avant la date prévue de l'animation; lorsqu'elle vise une dérogation ponctuelle, elle doit être
 déposée au moins 15 jours avant.
@@ -810,20 +806,21 @@ rapport à la vocation de l'établissement, soit ne pas entraîner un changement
 notamment réalisée lorsque la surface affectée à l'animation ne dépasse pas le quart de la superficie
 d'exploitation autorisée ayant servi au calcul de la taxe annuelle. En principe, les installations ne peuvent donc
 pas être permanentes.
-9 Le service tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête. L’animation
-pour laquelle l’autorisation est sollicitée doit en outre être compatible avec les intérêts publics poursuivis par la
-loi.
-10 Le service peut en outre requérir le préavis du service de l'air, du bruit et des rayonnements non ionisants,
-de l’office de l’enfance et de la jeunesse et des autorités de police. Il peut également consulter la commune du
-lieu de situation de l'établissement concerné.
+9 La direction(13) tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête.
+L’animation pour laquelle l’autorisation est sollicitée doit en outre être compatible avec les intérêts publics
+poursuivis par la loi.
+10 La direction(13) peut en outre requérir le préavis du service de l'air, du bruit et des rayonnements non ionisants,
+de l’office de l’enfance et de la jeunesse et des autorités de police. Elle peut également consulter la commune
+du lieu de situation de l'établissement concerné.
 11 Les autorités et, le cas échéant, la commune consultées doivent formuler leur préavis dans un délai de 15
-jours. Passé ce délai, le service peut statuer, considérant que le défaut de réponse équivaut à une approbation
-sans réserve.
+jours. Passé ce délai, la direction(13) peut statuer, considérant que le défaut de réponse équivaut à une
+approbation sans réserve.
 Décision et durée maximale de l'autorisation
-12 La décision du service précise pour quel genre d'animation l'autorisation est accordée.
-13 Lorsque le service accorde l’autorisation sollicitée, il peut assortir sa décision de charges et/ou de condition.
-Il peut notamment exiger la mise en œuvre de mesures adéquates, telles que l’installation d'un limiteurenregistreur ou enregistreur, l'engagement d'un service d'ordre adéquat ou de chuchoteurs.
-14 Dans son autorisation, le service peut également fixer des conditions relatives à l'âge d'accès à
+12 La décision de la direction(13) précise pour quel genre d'animation l'autorisation est accordée.
+13 Lorsque la direction(13) accorde l’autorisation sollicitée, elle peut assortir sa décision de charges et/ou de
+condition. Elle peut notamment exiger la mise en œuvre de mesures adéquates, telles que l’installation d'un
+limiteur-enregistreur ou enregistreur, l'engagement d'un service d'ordre adéquat ou de chuchoteurs.
+14 Dans son autorisation, la direction(13) peut également fixer des conditions relatives à l'âge d'accès à
 l'établissement durant les animations.
 15 L'autorisation accessoire d’animation est accordée pour une durée maximale d'une année.
 Autorisation trimestrielle ou annuelle
@@ -834,18 +831,18 @@ le dépôt de la requête. Elle est dans tous les cas refusée si, dans les 3 mo
 une infraction aux prescriptions visées aux articles 24 et 36 de la loi a été commise.
 18 L'autorisation annuelle vaut pour l'année civile en cours. Elle est renouvelable sur requête.
 19 En cas de constat de violation aux prescriptions visées par les articles 24 et 25 de la loi, alors que
-l'établissement est au bénéfice d'une autorisation annuelle, le service peut exiger que l'exploitant produise une
-étude acoustique validée par le service de l'air, du bruit et des rayonnements non ionisants et la preuve que
-des mesures ont été mises en œuvre pour empêcher la survenance de troubles à la tranquillité publique.
+l'établissement est au bénéfice d'une autorisation annuelle, la direction (13) peut exiger que l'exploitant produise
+une étude acoustique validée par le service de l'air, du bruit et des rayonnements non ionisants et la preuve
+que des mesures ont été mises en œuvre pour empêcher la survenance de troubles à la tranquillité publique.
 Autorisation ponctuelle
-20 Le service ne peut octroyer plus de 12 autorisations d'animation ponctuelles par année civile par
+20 La direction(13) ne peut octroyer plus de 12 autorisations d'animation ponctuelles par année civile par
 établissement. Au-delà de ce nombre, l'exploitant doit requérir une autorisation trimestrielle ou annuelle.
-21 Le service peut refuser d'accorder une autorisation aux établissements ne respectant pas les prescriptions
+21 La direction(13) peut refuser d'accorder une autorisation aux établissements ne respectant pas les prescriptions
 visées aux articles 24 et 36 de la loi.(1)
-22 Pour le surplus, le service suit la procédure ordinaire visée à l'article 31 du présent règlement.
 Source SILGENEVE PUBLIC, 13
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+22 Pour le surplus, la direction(13) suit la procédure ordinaire visée à l'article 31 du présent règlement.
 
 Section 4
 
@@ -853,8 +850,8 @@ Modifications, caducité et révocation des décisions
 
 Art. 36
 Modifications des autorisations d’exploiter (art. 21, al. 2, de la loi)
-Le service peut, en tout temps, compléter ou modifier les conditions et charges de l’autorisation d’exploiter, afin
-de garantir le respect des buts visés par l’article 1 de la loi. Il peut notamment :
+La direction(13) peut, en tout temps, compléter ou modifier les conditions et charges de l’autorisation d’exploiter,
+afin de garantir le respect des buts visés par l’article 1 de la loi. Elle peut notamment :
 a) imposer l'installation d'un fumoir, en cas de troubles à la tranquillité publique causés par les clients fumeurs
 de l'établissement ou en cas de non-respect des législations fédérales et cantonales en matière
 d'interdiction de fumer (art. 11, lettre c, de la loi);
@@ -864,27 +861,29 @@ loi);
 c) imposer des limitations quant aux horaires d’exploitation de l’établissement en concertation avec le service
 de l'air, du bruit et des rayonnements non ionisants, en cas de non-respect des normes de protection de
 l’environnement (art. 63, al. 2, lettre b, de la loi).
+Art. 37
+
 Caducité de l’autorisation d’exploiter (art. 13 de la loi)
 Renonciation expresse à l’autorisation d’exploiter (art. 13, al. 1, lettre a, première hypothèse,
 de la loi)
-1 Lorsque l'exploitant renonce par écrit à l'autorisation d'exploiter qui lui a été octroyée, le service constate la
-caducité de l’autorisation. L’alinéa 4 du présent article est réservé.
+1 Lorsque l'exploitant renonce par écrit à l'autorisation d'exploiter qui lui a été octroyée, la direction (13) constate
+la caducité de l’autorisation. L’alinéa 4 du présent article est réservé.
 Renonciation tacite à l’autorisation d’exploiter (art. 13, al. 1, lettre a, deuxième hypothèse, de
 la loi)
-2 Lorsque l'exploitant ne fait plus usage de son autorisation pendant 12 mois consécutifs, le service constate la
-caducité de l'autorisation à l’échéance des 12 mois.
+2 Lorsque l'exploitant ne fait plus usage de son autorisation pendant 12 mois consécutifs, la direction (13) constate
+la caducité de l'autorisation à l’échéance des 12 mois.
 Caducité en raison d’une décision (art. 13, al. 1, lettre b, de la loi)
 3 Lorsqu’une décision fondée sur l’article 45, alinéa 1, lettres a ou c, de la loi sur l’inspection et les relations du
-travail, du 12 mars 2004, a été prononcée à l’encontre d’un établissement, le service constate la caducité de
-l’autorisation d’exploiter du titulaire dès l’entrée en force de la décision.
+travail, du 12 mars 2004, a été prononcée à l’encontre d’un établissement, la direction (13) constate la caducité
+de l’autorisation d’exploiter du titulaire dès l’entrée en force de la décision.
 Caducité en raison d’un changement d’exploitant (art. 13, al. 3, de la loi)
 4 En cas de changement d'exploitant, le propriétaire dispose d’un délai de 30 jours suivant la cessation d’activité
 de l’ancien exploitant pour désigner un nouvel exploitant et déposer une requête complète pour changement
 d’exploitant au sens de l’article 18, alinéa 1, lettre a, deuxième phrase, du présent règlement. Il doit en outre
-indiquer au service dans ce même délai qui, de l’ancien exploitant ou de lui-même, assume l’exploitation de
-l’établissement durant la période de désignation.
-5 A défaut d’avoir entrepris à temps les démarches visées à l’alinéa 4 du présent article, le service constate la
-caducité de l’autorisation d’exploiter. Pour le surplus, les mesures, et le cas échéant les sanctions
+indiquer à la direction(13) dans ce même délai qui, de l’ancien exploitant ou de lui-même, assume l’exploitation
+de l’établissement durant la période de désignation.
+5 A défaut d’avoir entrepris à temps les démarches visées à l’alinéa 4 du présent article, la direction (13) constate
+la caducité de l’autorisation d’exploiter. Pour le surplus, les mesures, et le cas échéant les sanctions
 administratives relatives au défaut d’autorisation, s’appliquent.
 Caducité en raison d’un changement de propriétaire (art. 13, al. 4, de la loi)
 6 En cas de changement de propriétaire, le nouveau propriétaire dispose d’un délai de 30 jours suivant le
@@ -892,29 +891,27 @@ changement de propriété pour confier l’exploitation de l’établissement à
 propriétaire (confirmation de l’exploitant autorisé) et déposer une requête complète pour changement de
 propriétaire au sens de l’article 18, alinéa 1, lettre a, deuxième phrase, du présent règlement. Durant ce même
 délai, l’exploitant désigné par le précédent propriétaire est réputé assumer l’exploitation de l’établissement.
-7 A défaut d’avoir entrepris à temps les démarches visées à l’alinéa 6 du présent article, le service constate la
-caducité de l’autorisation d’exploiter. Pour le surplus, les mesures, et le cas échéant les sanctions
+7 A défaut d’avoir entrepris à temps les démarches visées à l’alinéa 6 du présent article, la direction (13) constate
+la caducité de l’autorisation d’exploiter. Pour le surplus, les mesures, et le cas échéant les sanctions
 administratives relatives au défaut d’autorisation, s’appliquent.
 8 Le délai de désignation prévu à l’article 13, alinéa 4, de la loi doit permettre d’assurer la continuité de
 l’exploitation. Il ne s’applique pas lorsque le nouveau propriétaire entend confier l’exploitation à un nouvel
 exploitant.
-Art. 37
-
 Art. 38
 Révocation de l’autorisation d’exploiter (art. 14 de la loi)
-1 Le service révoque l’autorisation d’exploiter lorsque les conditions de sa délivrance ne sont plus remplies,
+1 La direction(13) révoque l’autorisation d’exploiter lorsque les conditions de sa délivrance ne sont plus remplies,
 notamment en raison d’un changement de catégorie (locaux exploités de manière non conforme à leur vocation
 ou qui ne sont pas équipés conformément à leur catégorie).
-2 En cas de non-paiement de la taxe annuelle, le service procède à la révocation de l’autorisation d’exploiter
+2 En cas de non-paiement de la taxe annuelle, la direction(13) procède à la révocation de l’autorisation d’exploiter
 après avoir sommé en vain l’exploitant propriétaire ou, lorsque l’exploitant n’est pas le propriétaire de
-l’entreprise, l’exploitant et le propriétaire de s’acquitter de la taxe dans un ultime délai fixé par le service.
+l’entreprise, l’exploitant et le propriétaire de s’acquitter de la taxe dans un ultime délai fixé par la direction (13).
+Source SILGENEVE PUBLIC, 14
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 
 Chapitre III
 
 Obligations relatives à l'exploitation des entreprises et à leur contrôle
-Source SILGENEVE PUBLIC, 14
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
 
 Section 1
 
@@ -939,14 +936,16 @@ de l’article 40, alinéa 3, du présent règlement et être en possession d’
 partiel lorsque celui-ci est requis pour l’exploitation de l’établissement. Le propriétaire qui désigne un exploitant
 servant de prête-nom s’expose notamment aux mesures et sanctions prévues à l’article 64 de la loi.
 Annonce du changement de propriétaire
-6 Tout changement de propriétaire doit être immédiatement communiqué par écrit au service. L’annonce doit
-être faite tant par le repreneur que par l’ancien propriétaire de l’établissement. Une formule d’annonce est
-disponible sur le site Internet du service ainsi qu'à ses guichets.
+6 Tout changement de propriétaire doit être immédiatement communiqué par écrit à la direction (13). L’annonce
+doit être faite tant par le repreneur que par l’ancien propriétaire de l’établissement. Une formule d’annonce est
+disponible sur le site Internet de la direction(13) ainsi qu'à ses guichets.
 7 Le changement de propriétaire entraîne la nécessité de requérir une nouvelle autorisation d’exploiter,
 conformément à l’article 18, alinéa 1, lettre a, deuxième phrase, du présent règlement. Lorsque la requête
 complète est déposée avant l’échéance du délai légal mentionné à l’article 13, alinéa 4, de la loi, la continuité
 de l’exploitation peut être assurée aux conditions précisées à l’article 37, alinéa 6, du présent règlement.
 8 Pour le surplus, le propriétaire a les obligations prévues par la loi et le présent règlement.
+Art. 40
+
 Obligations de l’exploitant
 Définition de l’exploitant (art. 3, lettre n, de la loi)
 1 L’exploitant d'une entreprise vouée à la restauration, au débit de boissons ou à l’hébergement est la personne
@@ -967,33 +966,31 @@ b) il assure une présence de 15 heures hebdomadaires au moins au sein de l'éta
 lesquelles doivent inclure les heures d’exploitation durant lesquelles les risques de survenance de troubles
 à l’ordre public sont accrus.
 4 Un exploitant peut dès lors être autorisé à exploiter 3 établissements au maximum, pour autant qu'il n'exerce
-aucune autre activité professionnelle en parallèle. Sur demande motivée, le service peut, exceptionnellement,
-autoriser l’exploitation d’un quatrième établissement, à condition qu'au moins 2 des établissements exploités
-se situent sur un site unique et que leurs horaires d'exploitation soient compatibles avec une exploitation
-personnelle et effective.
+aucune autre activité professionnelle en parallèle. Sur demande motivée, la direction (13) peut,
+exceptionnellement, autoriser l’exploitation d’un quatrième établissement, à condition qu'au moins 2 des
+établissements exploités se situent sur un site unique et que leurs horaires d'exploitation soient compatibles
+avec une exploitation personnelle et effective.
 5 Le titulaire d’une autorisation d’exploiter qui enfreint l’obligation visée à l’alinéa 3 du présent article s’expose
 aux mesures et sanctions prévues par la loi. Lorsqu’un diplôme ou un diplôme partiel est requis pour
 l’exploitation de l’établissement et que celle-ci est de fait assurée par une autre personne que le titulaire de
-l’autorisation d’exploiter, le service prononce les mesures et sanctions prévues à l’article 64 de la loi.
+l’autorisation d’exploiter, la direction(13) prononce les mesures et sanctions prévues à l’article 64 de la loi.
 Désignation d’un remplaçant en cas d’absence ponctuelle
-6 L'exploitant doit désigner une personne qui soit en mesure de le remplacer immédiatement, lors de toute
-absence de l’établissement, même fortuite.
-Art. 40
-
 Source SILGENEVE PUBLIC, 15
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
-7 Le remplaçant désigné doit être instruit et informé des obligations résultant de la loi et du présent règlement
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+6 L'exploitant doit désigner une personne qui soit en mesure de le remplacer immédiatement, lors de toute
 
+absence de l’établissement, même fortuite.
+7 Le remplaçant désigné doit être instruit et informé des obligations résultant de la loi et du présent règlement
 et être en mesure de renseigner les autorités de contrôle sur la situation de l'établissement; il doit notamment
 être en mesure de leur présenter toutes les autorisations en vigueur, conformément à l’article 47 du présent
 règlement.
 8 Ce mode de remplacement ne peut excéder 3 mois.
 Annonce de cessation d'activité
-9 L'exploitant est tenu d'annoncer immédiatement au service, par écrit, la date à laquelle cesse son activité. A
-défaut, il demeure responsable de l'exploitation de l'établissement jusqu'au prononcé de la décision constatant
-la caducité de l’autorisation d’exploiter. La procédure de désignation d’un nouvel exploitant au sens de l’article
-37, alinéa 4, du présent règlement est réservée.
+9 L'exploitant est tenu d'annoncer immédiatement à la direction (13), par écrit, la date à laquelle cesse son activité.
+A défaut, il demeure responsable de l'exploitation de l'établissement jusqu'au prononcé de la décision
+constatant la caducité de l’autorisation d’exploiter. La procédure de désignation d’un nouvel exploitant au sens
+de l’article 37, alinéa 4, du présent règlement est réservée.
 10 Pour le surplus, l’exploitant a les obligations prévues par la loi et le présent règlement.
 Art. 41
 Obligations envers les travailleurs (art. 22, al. 5, de la loi)
@@ -1042,18 +1039,19 @@ b) un contrôle strict de l'âge des clients doit être effectué à l'entrée d
 d'âge.
 5 De manière générale, une communication intérieure entre 2 établissements ne peut être autorisée qu’à
 condition que les établissements soient de même catégorie et soumis aux mêmes restrictions d'accès.
+Source SILGENEVE PUBLIC, 16
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 Art. 44
 Obligations envers les riverains et maintien de l’ordre public (art. 24 et 25 de la loi)
 1 L'exploitant est tenu de respecter strictement les heures d’exploitation autorisées.
-Source SILGENEVE PUBLIC, 16
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
 2 Il doit veiller au maintien de l’ordre dans son établissement, qui comprend le cas échéant la terrasse, et prendre
-
 toutes les mesures utiles à cette fin.
 3 Il doit exploiter l’entreprise de manière à ne pas engendrer d’inconvénients pour le voisinage.
 4 Si l’ordre est troublé, ou menacé de l’être, que ce soit dans son établissement, sur sa terrasse, ou encore, s’il
 l’a constaté, dans ses environs immédiats, l’exploitant doit faire appel à la police.
+Art. 45
+
 Obligations en matière d’information et d’affichage
 Obligations en matière de nom et d’enseigne (art. 35, lettre a, de la loi)
 1 Tout établissement doit porter un nom.
@@ -1065,8 +1063,8 @@ discrétion en matière d’enseigne. Un contrôle de l'identité des clients do
 4 L'enseigne ne doit pas induire en erreur le public sur la catégorie de l'établissement, respectivement sur le fait
 que l’accès est réservé à un cercle exclusif de personnes au sens de l'article 27 de la loi. Les dispositions
 fédérales sur les enseignes sont réservées.
-5 Tout changement de nom ou d’enseigne doit être annoncé au service par écrit dans les 15 jours au plus tard
-qui suivent le changement d'enseigne.
+5 Tout changement de nom ou d’enseigne doit être annoncé à la direction (13) par écrit dans les 15 jours au plus
+tard qui suivent le changement d'enseigne.
 Obligations en matière d’affichage (art. 35, lettre b, de la loi)
 6 Le nom de l'établissement, la catégorie à laquelle il appartient ainsi que le nom du propriétaire et celui de
 l'exploitant, doivent être exposés, à la vue du client, sur la porte d'entrée de l'établissement.
@@ -1082,7 +1080,6 @@ vente à l'emporter de boissons alcooliques, de produits du tabac et de produits
 à l’article 3, alinéas 2 et 3, du présent règlement.
 11 Le registre doit être tenu à jour. Il ne doit pas contenir des documents susceptibles d’induire en erreur ou de
 nature à entraver le contrôle (art. 47, al. 4, du présent règlement).
-Art. 45
 
 Section 2
 
@@ -1091,37 +1088,36 @@ Contrôles relatifs à l’exploitation des entreprises
 Art. 46
 
 Contrôle des établissements
-Contrôles effectués par le service
-1 Le service procède à des contrôles réguliers.
-2 Il s’assure que l’exploitation est dûment autorisée, que les conditions légales et réglementaires, ainsi que les
-conditions d’exploitation, sont respectées par les exploitants.
-3 Pour vérifier le respect des prescriptions en matière de débit de boissons alcooliques, le service peut
+Contrôles effectués par la direction(13)
+1 La direction(13) procède à des contrôles réguliers.
+2 Elle s’assure que l’exploitation est dûment autorisée, que les conditions légales et réglementaires, ainsi que
+les conditions d’exploitation, sont respectées par les exploitants.
+3 Pour vérifier le respect des prescriptions en matière de débit de boissons alcooliques, la direction (13) peut
 notamment procéder par achats-tests (art. 31, al. 10, de la loi). Ceux-ci sont organisés conformément à l’article
 9 du règlement d’exécution de la loi sur la remise à titre gratuit et la vente à l’emporter des boissons alcooliques,
 de produits du tabac et de produits assimilés au tabac, du 3 février 2021. (11)
-4 Le service peut en outre vérifier, en tout temps, si l’autorisation délivrée doit faire l’objet d’une actualisation au
-sens de l’article 18, alinéa 1, lettre a, deuxième phrase, du présent règlement.
+4 La direction(13) peut en outre vérifier, en tout temps, si l’autorisation délivrée doit faire l’objet d’une actualisation
+au sens de l’article 18, alinéa 1, lettre a, deuxième phrase, du présent règlement.
 Contrôles effectués par les agents de police et autres autorités
 5 Les autorités de la police cantonale et les agents de police municipale ont les compétences de contrôle visées
 à l’alinéa 2 du présent article.
-6 Sur demande du service, ils procèdent en outre, à des contrôles ciblés.
+6 Sur demande de la direction(13), ils procèdent en outre, à des contrôles ciblés.
 7 Les compétences de contrôle attribuées aux autres autorités visées à l’article 3, alinéa 3, du présent règlement
 sont réservées.
 Art. 47
 
 Obligation de collaborer (art. 34 de la loi)
-
 Source SILGENEVE PUBLIC, 17
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 1 L’exploitant doit accorder, en tout temps, aux autorités de contrôle visées à l’article 46 du présent règlement
 
 le libre accès à tous les locaux de l’établissement et tenir à leur disposition les documents mentionnés à
 l’article 45, alinéas 9 à 11, du présent règlement (registre des autorisations en vigueur).
 2 L’utilisation de tout système, notamment vidéo, permettant de prévenir le contrôle de l’autorité, est strictement
 interdite durant les heures d’ouverture des établissements.
-3 Sur demande, l’exploitant doit remettre au service tous les documents nécessaires à la vérification prévue à
-l’article 46, alinéa 4, du présent règlement.
+3 Sur demande, l’exploitant doit remettre à la direction(13) tous les documents nécessaires à la vérification prévue
+à l’article 46, alinéa 4, du présent règlement.
 4 Tout fait de nature à entraver le contrôle des autorités est passible des sanctions et mesures prévues aux
 articles 63 et 65 de la loi. Constituent notamment des entraves :
 a) le fait de s’opposer au contrôle ou de le rendre impossible de toute autre manière;
@@ -1155,6 +1151,8 @@ Chapitre I
 
 Etablissements de divertissement public
 
+Art. 49
+
 Etablissements de divertissement public et restrictions d’âge
 Définition
 1 Sont notamment considérés comme établissements de divertissement public soumis à la loi :
@@ -1178,22 +1176,20 @@ hockey), flippers, fléchettes, billards de café, baby-foot, jeux de sport (str
 stage) ou assimilés;
 b) dès 14 ans : jeux de type simulateur de tir ou assimilés, bornes arcade-vidéos, jeux à lot.(1)
 7 La loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998, est réservée. (1)
-Art. 49
-
 Source SILGENEVE PUBLIC, 18
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 8 L’exploitant doit désigner, au moyen d'autocollants, les restrictions d’âge d’accès selon les types de jeux. (1)
 9 Les
 
 enfants ayant jusqu’à 2 ans de moins que l’âge de restriction peuvent accéder aux jeux, s’ils sont
-accompagnés d’une personne adulte ayant autorité sur eux.(1)
+accompagnés d’une personne adulte ayant autorité sur eux. (1)
 Art. 50
 
 Autorisations
 Autorisation principale (art. 47 de la loi)
 1 Tout établissement de divertissement public quel que soit son genre doit au préalable avoir obtenu une
-autorisation d’exploiter délivrée par le service.
+autorisation d’exploiter délivrée par la direction(13).
 2 Le chapitre II du titre II de la loi, à l’exception de son article 9, lettre c, ainsi que les articles 19, 20 et 31 du
 présent règlement s’appliquent par analogie aux requêtes en autorisation, sous réserve de dispositions
 contraires prévues dans le présent règlement.
@@ -1203,8 +1199,8 @@ Buvettes accessoires (art. 49 de la loi)
 4 Les buvettes accessoires à un établissement de divertissement public doivent prendre l'une des formes
 prévues par l'article 3, lettres i, j ou k, de la loi, soit correspondre à l’une des catégories visées aux articles 13
 à 15 du présent règlement et en respecter les caractéristiques.(1)
-5 Pour pouvoir être exploitées, les buvettes doivent au préalable avoir obtenu une autorisation délivrée par le
-service. L’alinéa 3 du présent article est applicable.(1)
+5 Pour pouvoir être exploitées, les buvettes doivent au préalable avoir obtenu une autorisation délivrée par la
+direction(13). L’alinéa 3 du présent article est applicable.(1)
 6 Pour le surplus, elles sont soumises au titre II de la loi, à l'exception de ses articles 32 et 36 à 38 ainsi qu’au
 titre II du présent règlement, à l’exception de son article 35.(1)
 Art. 51
@@ -1216,6 +1212,8 @@ Chapitre II
 
 Evénements de divertissement public
 
+Art. 52
+
 Evénements de divertissement public d’importance cantonale et restriction d’âge
 Définition (art. 3, lettre e, de la loi)
 1 Sont notamment considérés comme événements de divertissement public d’importance cantonale au sens de
@@ -1225,32 +1223,31 @@ Restriction d’âge (art. 45 de la loi)
 2 L’office de l’enfance et de la jeunesse peut fixer une limite d’âge ou d’autres conditions d’admission de mineurs
 lorsqu’un événement de divertissement public est susceptible de porter atteinte à leur développement physique
 ou psychique.
-Art. 52
-
 Art. 53
 Autorisation d’exploiter
 1 Tout événement de divertissement public d’importance cantonale quel que soit son genre doit au préalable
-avoir fait l’objet d’une autorisation d’exploiter délivrée par le service.
+avoir fait l’objet d’une autorisation d’exploiter délivrée par la direction (13).
 2 La requête en autorisation d’exploiter assortie des pièces requises, comportant notamment la liste visée à
-l’article 54, alinéa 3, de la loi, doit être déposée au service 30 jours au moins avant la date prévue de
+l’article 54, alinéa 3, de la loi, doit être déposée à la direction (13) 30 jours au moins avant la date prévue de
 l’événement.(8)
 3 L’autorisation d’exploiter est délivrée à l’organisateur. Elle couvre l’événement de divertissement public
 d’importance cantonale ainsi que les buvettes d’événements qui sont exploitées durant cet événement, dont
-les critères correspondent au cahier des charges imposé par le service visé à l’article 54 du présent règlement. (1)
-4 La décision du service fixe l’horaire d’exploitation de l’événement ainsi que celui des buvettes, conformément
-au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions liées à l’âge. (1)
+les critères correspondent au cahier des charges imposé par la direction (13) visé à l’article 54 du présent
+règlement.(1)
+4 La décision de la direction(13) fixe l’horaire d’exploitation de l’événement ainsi que celui des buvettes,
+conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions liées à l’âge. (1)
 5 La loi sur les manifestations sur le domaine public, du 26 juin 2008, et son règlement d’exécution, du 15
 octobre 2008, sont réservés.(1)
 Art. 54
 Cahier des charges relatif aux buvettes d’événements (art. 55, al. 2, de la loi)
-1 Le service établit le cahier des charges des buvettes exploitées durant les événements de divertissement
+1 La direction(13) établit le cahier des charges des buvettes exploitées durant les événements de divertissement
 public d'importance cantonale. Celui-ci prescrit des standards minimums de qualité.
 2 Il peut notamment prévoir l’obligation de proposer une offre de restauration incluant des produits du terroir
 et/ou interdire le débit de boissons alcooliques afin de protéger la santé publique ou d’éviter des troubles à
 l’ordre public.
 Source SILGENEVE PUBLIC, 19
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 3 Pour la sélection des buvettes d’événements, l’organisateur s’assure que les candidats réalisent les critères
 
 fixés dans le cahier des charges, ont pris connaissance des conditions d’exploitation et les respectent.
@@ -1273,9 +1270,9 @@ a) la fréquentation attendue s’élève à 1 500 personnes au moins;
 b) l’événement est également fréquenté par des jeunes (personnes âgées de 25 ans et moins);
 c) une animation musicale est programmée;
 d) des débits de boissons alcooliques sont prévus lors de l’événement.
-2 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai
-prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le service
-du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée. (1)
+2 Pour que l’autorisation d’exploiter puisse être délivrée par la direction (13), l’organisateur doit produire dans le
+délai prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le
+service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée. (1)
 3 La demande de validation doit parvenir au service du médecin cantonal 60 jours au moins avant la date prévue
 de l’événement.
 4 Pour établir son concept de prévention, l’organisateur peut se baser sur la documentation mise à sa disposition
@@ -1284,7 +1281,7 @@ d’une assistance. Celle-ci est en principe gratuite lorsqu’elle peut être d
 œuvrant dans ce domaine.
 5 Les prestations du service du médecin cantonal peuvent, le cas échéant, faire l’objet d’un émolument calculé
 en fonction du temps consacré conformément au tarif horaire figurant à l’article 1, lettre n, chiffre 1, du règlement
-fixant les émoluments perçus par le département chargé de la santé (9), du 22 août 2006.
+fixant les émoluments perçus par le département chargé de la santé(9), du 22 août 2006.
 6 Lorsque le concept de prévention doit prévoir la mise en place de mesures spéciales, au vu de l’importance
 des risques préalablement identifiés, celles-ci peuvent être mises à la charge de l’organisateur.
 7 Le concept de prévention, tel que validé par le service du médecin cantonal, doit être déployé lors de
@@ -1292,7 +1289,7 @@ l’événement sous peine de sanctions fondées sur la loi.
 8 Le contrôle du déploiement prévu est délégué au service du médecin cantonal. Celui-ci peut requérir la
 collaboration des autres autorités. Lorsque le service du médecin cantonal doit suppléer aux défaillances de
 l’organisateur, il lui facture son intervention conformément au tarif horaire figurant à l’article 1, lettre n, chiffre 2,
-du règlement fixant les émoluments perçus par le département chargé de la santé (9), du 22 août 2006. Les frais
+du règlement fixant les émoluments perçus par le département chargé de la santé(9), du 22 août 2006. Les frais
 résultant de l’exécution forcée ou du recours à des tiers sont réservés.
 Mesures contre le bruit (art. 1, al. 4, de la loi)
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes
@@ -1301,10 +1298,10 @@ a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’h
 fixé au-delà de 24 h 00;
 b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus
 de 2 jours.
-10 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai
-prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le service
-de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi de
-l’autorisation sollicitée.(1)
+10 Pour que l’autorisation d’exploiter puisse être délivrée par la direction(13), l’organisateur doit produire dans le
+délai prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le
+service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi
+de l’autorisation sollicitée.(1)
 11 Pour le surplus, les alinéas 3 à 7 du présent article sont applicables par analogie.
 
 Titre IV
@@ -1313,15 +1310,15 @@ Emoluments et taxes
 
 Art. 57
 Disposition générale
-1 Le service perçoit des émoluments pour le traitement des demandes prévues par la loi et le présent règlement,
-ainsi que des taxes annuelles d’exploitation, conformément aux montants fixés aux articles 58 et 59 du présent
-règlement.
+1 La direction(13) perçoit des émoluments pour le traitement des demandes prévues par la loi et le présent
+règlement, ainsi que des taxes annuelles d’exploitation, conformément aux montants fixés aux articles 58 et 59
+du présent règlement.
 Source SILGENEVE PUBLIC, 20
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
-2 Pour la reproduction de documents, les montants
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+2 Pour la reproduction de documents, les montants applicables sont ceux prévus par
 
-applicables sont ceux prévus par le règlement sur les
+le règlement sur les
 émoluments de l'administration cantonale, du 15 septembre 1975, les dispositions spéciales étant réservées.
 3 Les émoluments font l'objet d'une facture exigible à 30 jours. La facture est mise à la charge de l'exploitant
 propriétaire de l’entreprise. Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent
@@ -1332,24 +1329,24 @@ l'obtention du diplôme.
 5 Les émoluments visés à l’article 58, alinéa 2, lettres c et d, du présent règlement (dispense d’examens,
 réclamation en rapport avec les examens) doivent être versés avant le dépôt de la demande, respectivement
 de la réclamation. La facture est mise à la charge du demandeur.
-6 Les taxes annuelles visées à l’article 59 du présent règlement sont exigibles dès le 1 er janvier de l’année civile
+6 Les taxes annuelles visées à l’article 59 du présent règlement sont exigibles dès le 1er janvier de l’année civile
 en cours, sous réserve de l’article 59C, alinéa 2, de la loi. La facture est mise à la charge de l'exploitant
 propriétaire de l’entreprise. Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent
 solidairement du paiement (art. 59B de la loi).
-7 En cas de non-paiement de taxes ou d’émoluments dus, le service peut percevoir des frais de rappel et de
+7 En cas de non-paiement de taxes ou d’émoluments dus, la direction (13) peut percevoir des frais de rappel et de
 sommation avant poursuite de 60 francs au plus.
-8 La créance du service est productive d'intérêts au taux légal à partir de la date d'échéance du bordereau; elle
-se prescrit par 5 ans à compter de sa notification.
-9 La facture définitive du service vaut titre de mainlevée définitive au sens de l’article 80, alinéa 2, chiffre 2, de
-la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
-10 Le service peut en outre refuser d'entrer en matière sur une demande lorsque le demandeur est débiteur du
-service d’une créance impayée.
+8 La créance de la direction(13) est productive d'intérêts au taux légal à partir de la date d'échéance du bordereau;
+elle se prescrit par 5 ans à compter de sa notification.
+9 La facture définitive de la direction (13) vaut titre de mainlevée définitive au sens de l’article 80, alinéa 2, chiffre
+2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+10 La direction(13) peut en outre refuser d'entrer en matière sur une demande lorsque le demandeur est débiteur
+de la direction(13) d’une créance impayée.
 Art. 58
 
 Emoluments
 Requêtes
-1 Les émoluments perçus par le service pour l’examen des demandes d’autorisation sont les suivants (art. 58,
-al. 1, lettres a et b, de la loi) :
+1 Les émoluments perçus par la direction (13) pour l’examen des demandes d’autorisation sont les suivants (art.
+58, al. 1, lettres a et b, de la loi) :
 a) requête en autorisation d'exploiter toute entreprise
 visée à l'article 3, lettre a, de la loi, en cas de création 400 fr.
 b) requête en autorisation d'exploiter toute entreprise
@@ -1393,14 +1390,14 @@ b) examens de diplôme partiel
 400 fr.(10)
 Source SILGENEVE PUBLIC, 21
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 c)
 
 demande de dispense de tout ou partie des
 examens
 d) contestation, par voie de réclamation, des décisions
 de la commission d’examen
-Autres émoluments perçus par le service
+Autres émoluments perçus par la direction(13)
 3 L’émolument forfaitaire perçu pour renseignements
 délivrés aux tiers (art. 7, al. 3, du présent règlement) s’élève
 à:
@@ -1414,8 +1411,8 @@ Art. 59
 Taxes annuelles d’exploitation (art. 59D de la loi)
 1 Les taxes annuelles d’exploitation sont calculées de la manière suivante :
 a) pour les établissements voués à la restauration et au débit de boissons, en fonction de la superficie
-d’exploitation (surface utile) destinée au service à la clientèle arrêtée par le service sur la base des plans
-de l’établissement;
+d’exploitation (surface utile) destinée au service à la clientèle arrêtée par la direction (13) sur la base des
+plans de l’établissement;
 b) pour les établissements voués à l’hébergement, en fonction du nombre de chambres.
 Surface utile
 jusqu’à
@@ -1486,7 +1483,7 @@ année.
 la loi et du présent règlement ne sont pas soumis à la taxe annuelle d’exploitation.
 6 Pour bénéficier de la taxe préférentielle, les solutions d'hébergement visées à l'alinéa 1, lettre b, chiffre 6, ne
 peuvent comporter plus de 50 chambres. A défaut, l'alinéa 1, lettre b, chiffre 5, s'applique. (4)
-7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés.(4)
+7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés. (4)
 
 Titre V
 
@@ -1494,23 +1491,23 @@ Mesures et sanctions administratives
 
 Art. 60
 Procédure
-En cas de constat d’infraction, le service prononce les mesures et sanctions administratives visées aux articles
-61 et suivants de la loi après avoir entendu l’administré. L’article 43 de la loi sur la procédure administrative, du
-12 septembre 1985, est réservé.
+En cas de constat d’infraction, la direction(13) prononce les mesures et sanctions administratives visées aux
+articles 61 et suivants de la loi après avoir entendu l’administré. L’article 43 de la loi sur la procédure
+administrative, du 12 septembre 1985, est réservé.
 Art. 61
 
 Obligation de suivre une formation complémentaire
 Source SILGENEVE PUBLIC, 22
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 1 La mesure prévue à l’article 63, alinéa 1, lettre a, de la loi est une sanction éducative, elle vise à éviter une
 
 éventuelle réitération de l’infraction.
-2 Le service détermine la formation complémentaire qui doit être suivie par l’exploitant, en lien avec le domaine
-dans lequel l’infraction a été commise, parmi les sujets des épreuves mentionnées à l’article 24 du présent
-règlement.
-3 L’exploitant dispose d’une année pour faire parvenir au service la preuve que la formation a été suivie avec
-succès, sous peine de faire l’objet des mesures prévues à l’article 63, alinéa 1, lettres b et c, de la loi.
+2 La direction(13) détermine la formation complémentaire qui doit être suivie par l’exploitant, en lien avec le
+domaine dans lequel l’infraction a été commise, parmi les sujets des épreuves mentionnées à l’article 24 du
+présent règlement.
+3 L’exploitant dispose d’une année pour faire parvenir à la direction (13) la preuve que la formation a été suivie
+avec succès, sous peine de faire l’objet des mesures prévues à l’article 63, alinéa 1, lettres b et c, de la loi.
 
 Titre VI
 
@@ -1519,18 +1516,19 @@ Voies de droit
 Art. 62
 
 Voies de droit
-Décisions du service
-1 Les décisions prononcées par le service en application de la loi et du présent règlement peuvent faire l’objet
-d’un recours à la chambre administrative de la Cour de justice dans les 30 jours à compter de leur notification.
-2 Les mesures ordonnées par le service en application des articles 61 à 64 de la loi sont exécutoires nonobstant
-recours, sous réserve d'exception.
+Décisions de la direction(13)
+1 Les décisions prononcées par la direction (13) en application de la loi et du présent règlement peuvent faire
+l’objet d’un recours à la chambre administrative de la Cour de justice dans les 30 jours à compter de leur
+notification.
+2 Les mesures ordonnées par la direction (13) en application des articles 61 à 64 de la loi sont exécutoires
+nonobstant recours, sous réserve d'exception.
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 Décisions de la commission d’examens (art. 26, al. 4, du présent règlement)
 4 Les décisions de la commission d’examens peuvent faire l’objet d’une réclamation dans les 30 jours à compter
 de leur notification.
 5 Sur demande écrite, dans le même délai, le candidat est autorisé à consulter les épreuves corrigées. La
-consultation ne peut s’effectuer qu’à titre personnel, dans les locaux du service. Elle n'est possible que sur
-rendez-vous.
+consultation ne peut s’effectuer qu’à titre personnel, dans les locaux de la direction(13). Elle n'est possible que
+sur rendez-vous.
 6 La réclamation doit indiquer le motif de contestation et, s’il y a lieu, être assortie des pièces justificatives :
 a) pour les contestations relatives aux notes et/ou sanction pour fraude, la réclamation doit préciser quelles
 épreuves sont visées et pour quel motif la sanction pour fraude, respectivement les notes attribuées sont
@@ -1565,21 +1563,21 @@ Art. 65
 Dispositions transitoires
 Continuation de l’exploitation (art. 70, al. 3, de la loi)
 1 Les personnes au bénéfice d’une autorisation d’exploiter délivrée sur la base de l’ancienne législation (loi sur
-la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987) doivent requérir auprès du service,
-au plus tard dans les 6 mois à compter de l’entrée en vigueur de la loi, les autorisations de remplacement
-nécessaires pour pouvoir poursuivre l’exploitation de leur établissement conformément à la loi et au présent
-règlement.
-2 Le service dispose d'un délai de 4 mois pour rendre la décision relative à la requête en autorisation visée à
-l'alinéa 1 du présent article.
+la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987) doivent requérir auprès de la
+direction(13), au plus tard dans les 6 mois à compter de l’entrée en vigueur de la loi, les autorisations de
+remplacement nécessaires pour pouvoir poursuivre l’exploitation de leur établissement conformément à la loi
+et au présent règlement.
 Source SILGENEVE PUBLIC, 23
 
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de ...
-3 Le
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+2 La direction(13) dispose d'un délai de 4 mois pour rendre la décision relative à la requête en autorisation visée
 
-service publie sur son site Internet les informations pertinentes pour la mise en conformité des
+à l'alinéa 1 du présent article.
+3 La direction(13) publie sur son site Internet les informations pertinentes pour la mise en conformité des
 établissements autorisés sous l'ancienne législation.
-4 Le service prononce à l’encontre des établissements omettant d’entreprendre la démarche de régularisation
-la révocation de l’ancienne autorisation au terme de 12 mois à compter de l’entrée en vigueur de la loi.
+4 La direction(13) prononce à l’encontre des établissements omettant d’entreprendre la démarche de
+régularisation la révocation de l’ancienne autorisation au terme de 12 mois à compter de l’entrée en vigueur de
+la loi.
 Infractions commises sous l’empire de l’ancienne législation
 5 Les faits constatés avant l'entrée en vigueur de la loi se poursuivent selon le nouveau droit.
 Modifications du 16 décembre 2020
@@ -1627,6 +1625,12 @@ phr. 1, 58/2a, 58/2b;
 a. : 25/13
 11. n.t. : 45/9, 46/3
 12. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+13. n.t. : rectification selon 7C/1, B 2 05 (3/2,
+4/1, 4/3, 5/2a, 5/2b, 6/2, 7/1, 7/3 phr. 1,
+7/5, 11/5, 12/4, 18/3, 19/1a, 19/3, 20/2c,
+20/2k, 20/2m, 20/3b, 20/3c, 20/3e, 20/5,
+21/2, 22/1, 22/2, 23/1, 23/2, 23/3, 23/6,
+25/1, 25/8, 25/9, 25/12, 29/1, 31/1, 31/3,
 
 Date
 d'adoption
@@ -1674,8 +1678,30 @@ vigueur
 
 03.02.2021
 31.08.2021
+07.05.2024
 
 10.02.2021
 31.08.2021
+07.05.2024
 
 Source SILGENEVE PUBLIC, 24
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+31/5, 31/6, 31/7 phr. 1, 31/7e, 31/11,
+31/12, 31/13, 31/14, 31/16, 32/1a, 32/2b,
+32/3, 32/4, 33/1, 33/2, 33/3, 33/4, 33/5
+phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
+33/16, 33/17, 34/1, 34/3 phr. 1, 34/7,
+34/8, 34/11, 34/12, 34/15, 35/5, 35/6,
+35/9, 35/10, 35/11, 35/12, 35/13, 35/14,
+35/19, 35/20, 35/21, 35/22, 36 phr. 1,
+37/1, 37/2, 37/3, 37/4, 37/5, 37/7, 38/1,
+38/2, 39/6, 40/4, 40/5, 40/9, 45/5, 46/1
+(sous-note), 46/1, 46/3, 46/4, 46/6, 47/3,
+50/1, 50/5, 53/1, 53/2, 53/3, 53/4, 54/1,
+56/2, 56/10, 57/1, 57/7, 57/8, 57/9, 57/10,
+58/1 phr. 1, 58/3 (sous-note), 59/1a, 60,
+61/2, 61/3, 62/1 (sous-note), 62/1, 62/2,
+62/5, 65/1, 65/2, 65/3, 65/4)
+
+Source SILGENEVE PUBLIC, 25
