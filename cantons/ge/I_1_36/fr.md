@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218611/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239374/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 1 36: Loi en faveur du développement de l’économie et de l’emploi (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 7 mai 2024
 
 Loi en faveur du développement
 de l’économie et de l’emploi
@@ -92,11 +92,11 @@ Art. 5(5)
 
 Missions
 Missions générales
-1 Le Conseil d’Etat confie au département de l’économie et de l’emploi (15) la mise en œuvre de l’ensemble des
+1 Le Conseil d’Etat confie au département de l’économie et de l’emploi(15) la mise en œuvre de l’ensemble des
 actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur et à l’extérieur du canton,
 dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de Genève sur
 le plan économique et touristique, pour ce dernier point, en concertation avec la Fondation Genève Tourisme
-& Congrès. Il tient compte des impératifs liés au développement durable. (9)
+& Congrès. Il tient compte des impératifs liés au développement durable.(9)
 2 Ces missions générales sont notamment :
 a) de favoriser la création de nouvelles entreprises dans le canton;
 b) de faciliter le développement des entreprises qui y sont installées;
@@ -134,9 +134,9 @@ b) 4 représentants issus de l’Université de Genève, de la Ville de Genève,
 et de la Genève internationale;
 c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les
 domaines du développement durable et de la recherche.
-3 Le directeur de la direction générale du développement économique, de la recherche et de l’innovation (11) et
-les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil
-peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde. (8)
+3 Le directeur de l’office cantonal de l’économie et de l’innovation (16) et les représentants des divers départements
+intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres
+personnes en fonction des objets qu’il aborde.(8)
 Périodicité
 Source SILGENEVE PUBLIC, 2
 
@@ -144,7 +144,7 @@ rsGE I 1 36: Loi en faveur du développement de l’économie et de l’emploi (
 4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat
 
 chargé du département de l’économie et de l’emploi(15) ou du suppléant qu’il désigne. 5 membres peuvent en
-tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent. (8)
+tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.(8)
 Art. 7
 Information
 1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets
@@ -250,6 +250,7 @@ a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 5/3 phr. 1, 6/4)
 15. n.t. : rectification selon 7C/1, B 2 05 (5/1,
 5/3 phr. 1, 6/4)
+16. n.t. : rectification selon 7C/1, B 2 05 (6/3)
 
 Date
 d'adoption
@@ -304,5 +305,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+07.05.2024
+
+07.05.2024
 
 Source SILGENEVE PUBLIC, 4
