@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 2 09.01"
 title: "Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde main"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218621/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31078"
 format: "pdf"
 ---
 
-rsGE I 2 09.01: Règlement d’exécution de la loi sur le commerce d’objets usagés ou ...
+rsGE I 2 09.01: Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 7 mai 2024
 
 Règlement d’exécution de la loi
 sur le commerce d’objets usagés
@@ -32,30 +32,31 @@ vu l’article 15 de la loi sur le commerce d’objets usagés ou de seconde mai
 arrête :
 Art. 1(7)
 Département compétent
-Le département de l’économie et de l’emploi(14), soit pour lui le service de police du commerce et de lutte contre
-le travail au noir(11) (ci-après : service), est chargé de l'application des dispositions sur le commerce d'objets
-usagés ou de seconde main.
+Le département de l’économie et de l’emploi(14), soit pour lui la direction de la police du commerce et de lutte
+contre le travail au noir(15) (ci-après : la direction(15)), est chargé de l'application des dispositions sur le commerce
+d'objets usagés ou de seconde main.
 Art. 2
 Foires et activités caritatives temporaires
 Sont considérées comme temporaires les foires et les activités caritatives dont la durée n’excède pas 7 jours.
 Art. 3
 Pièce à produire et enquête de police(6)
 1 Celui qui requiert une autorisation est tenu de produire un extrait du casier judiciaire central.
-2 Le service sollicite une enquête de police, aux fins de s'assurer que le requérant réponde à la condition prévue
-à l'article 4, alinéa 2, lettre b, de la loi.(7)
+2 La direction(15) sollicite une enquête de police, aux fins de s'assurer que le requérant réponde à la condition
+prévue à l'article 4, alinéa 2, lettre b, de la loi.(7)
 Art. 4
 Caractère personnel de l’autorisation
 1 Le titulaire de l’autorisation est tenu d’exploiter son commerce ou de le diriger personnellement.
 2 Il est interdit de servir de prête-nom en vue de l’obtention d’une autorisation au profit d’un tiers.
 Art. 5
 Registre des opérations
-1 Les inscriptions sont numérotées et se font jour par jour, dans le registre des opérations remis par le service. (7)
+1 Les inscriptions sont numérotées et se font jour par jour, dans le registre des opérations remis par la
+direction(15).
 2 Elles comportent l’indication des nom, prénom, date de naissance, origine, adresse des fournisseurs, ainsi
 que de la pièce d’identité présentée et de son numéro.
 3 Le marchand d’objets usagés ou de seconde main (ci-après : marchand) est tenu de renoncer à traiter avec
 les personnes qui refusent de lui fournir les indications précitées et de signer le registre des opérations.
-4 Lorsque le registre des opérations est entièrement rempli, le marchand a l'obligation de le déposer au service
-où un nouveau registre lui est remis.(7)
+4 Lorsque le registre des opérations est entièrement rempli, le marchand a l'obligation de le déposer à la
+direction(15) où un nouveau registre lui est remis.(7)
 5 Les registres des opérations peuvent être remplacés par d’autres supports, tels que listings, pour autant qu’ils
 contiennent les mêmes éléments que les registres des opérations officiels et qu’ils aient été agréés par les
 services de police.(2)
@@ -67,13 +68,12 @@ Art. 7
 Délai de revente
 Le délai de revente prévu par l’article 8, alinéa 1 de la loi court, en cas d’obligation de remplir des fiches
 descriptives, dès leur transmission aux services de police (art. 9, al. 3, de la loi).
-
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 2 09.01: Règlement d’exécution de la loi sur le commerce d’objets usagés ou ...
+rsGE I 2 09.01: Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde ...
 Art. 8
 Montant de l’émolument et remise
-1 Le service perçoit un émolument de 150 francs lors du dépôt de la demande d'autorisation et du
+1 La direction(15) perçoit un émolument de 150 francs lors du dépôt de la demande d'autorisation et du
 renouvellement de celle-ci.(7)
 2 Lorsque le requérant est dépourvu de ressources suffisantes, l’émolument peut, sur requête, être remis
 partiellement ou totalement.
@@ -107,6 +107,8 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (1)
 13. n.t. : rectification selon 7C/1, B 2 05 (1)
 14. n.t. : rectification selon 7C/1, B 2 05 (1)
+15. n.t. : rectification selon 7C/1, B 2 05 (1,
+3/2, 5/1, 5/4, 8/1)
 
 Date
 d'adoption
@@ -143,11 +145,13 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+07.05.2024
 
 15.05.2014
 01.01.2017
 04.09.2018
 14.05.2019
 31.08.2021
+07.05.2024
 
 Source SILGENEVE PUBLIC, 2
