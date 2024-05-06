@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234558/fr"
+version: "2024-05-07"
+source: "https://www.lexfind.ch/tolv/239390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide soci
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 7 mai 2024
 
 Règlement d'exécution de la loi
 sur l'insertion et l'aide sociale
@@ -135,7 +135,7 @@ Art. 4A(7) Pensions alimentaires et contributions d'entretien
 fixées par le juge ou une autorité compétente sont prises en compte contre remise des justificatifs de versement
 et à concurrence des montants fixés par la loi sur l'avance et le recouvrement des pensions alimentaires, du 22
 avril 1977, et son règlement d'application, du 30 mars 2022, pour autant qu'elles aient été régulièrement versées
-par le débiteur avant l'ouverture de son droit à l'aide sociale.(32)
+par le débiteur avant l'ouverture de son droit à l'aide sociale. (32)
 2 Ne sont pas pris en compte les montants versés en remboursement d'arriérés de pensions alimentaires et de
 contributions d'entretien, que celles-ci fassent ou non l'objet de poursuites.
 
@@ -332,7 +332,7 @@ d'une éventuelle réduction ou participation qui doit obligatoirement être dem
 b) les frais effectifs pour camps scolaires, après participation demandée à l'école;
 c) les frais effectifs pour centres aérés ou journées Croix-Rouge;
 d) les frais de repas ou de restaurant scolaire, à hauteur de 50% maximum du coût facturé, si les deux parents
-sont dans l’incapacité, pour des raisons professionnelles ou sociales, de s’occuper de l’enfant;(28)
+sont dans l’incapacité, pour des raisons professionnelles ou sociales, de s’occuper de l’enfant; (28)
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
@@ -394,7 +394,7 @@ b) le loyer correspond au montant du loyer réel, à concurrence du montant maxi
 présent règlement pour le nombre de personnes de la communauté, multiplié par le nombre de personnes
 assistées et divisé par le nombre de personnes de la communauté.
 3 La présente disposition s'applique au concubin exclu du groupe familial en application de l'article 14 du
-règlement relatif aux prestations complémentaires familiales, du 27 juin 2012.(11)
+règlement relatif aux prestations complémentaires familiales, du 27 juin 2012. (11)
 Art. 11
 Cohabitation
 En application de l'article 26, alinéa 2, de la loi, le forfait mensuel pour l’entretien et la participation au loyer du
@@ -441,7 +441,7 @@ bénéfice des suppléments d’intégration prévus par l'article 7A.(28)
 4 L’étudiant de moins de 25 ans ou la personne en formation qui fait ménage commun avec son père et/ou sa
 mère est intégré au groupe familial de celui-ci.
 5 Sont au bénéfice de l'aide ordinaire :
-a) les personnes en formation dans une filière professionnelle du degré secondaire II(23) (attestation fédérale
+a) les personnes en formation dans une filière professionnelle du degré secondaire II (23) (attestation fédérale
 ou certificat fédéral de capacité) ou tertiaire B(23) (écoles professionnelles supérieures);
 b) les étudiants ou personnes en formation dont le groupe familial compte un ou plusieurs enfants mineurs à
 charge.(3)
@@ -487,7 +487,7 @@ Personnes étrangères sans autorisation de séjour
 1 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19
 du présent règlement, la personne étrangère non titulaire d’une autorisation de séjour qui remplit les conditions
 cumulatives suivantes :
-a) s’annoncer à l’office cantonal de la population et des migrations(17) (ci-après : l’office);
+a) s’annoncer à l’office cantonal de la population et des migrations (17) (ci-après : l’office);
 b) obtenir de l’office une attestation l’autorisant à séjourner pendant le temps nécessaire à l’examen de sa
 demande.
 2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès du Tribunal administratif
@@ -639,7 +639,7 @@ Autres prestations
 
 Art. 22
 Prestations servies par le service des prestations complémentaires(2)
-1 Le service des prestations complémentaires(2) reçoit et instruit les demandes de prestations visées par l'article
+1 Le service des prestations complémentaires (2) reçoit et instruit les demandes de prestations visées par l'article
 3, alinéa 2, de la loi, procède aux calculs, rend les décisions et verse les prestations. Le versement de ces
 prestations émarge à son propre budget.
 2 Les prestations d'aide financière versées aux personnes qui séjournent durablement dans un établissement
@@ -723,25 +723,25 @@ d) si la cible professionnelle n’est plus en adéquation avec le marché du tr
 domaine ou une reconversion ne peuvent être envisagés; elle est alors transférée à un centre d'action
 sociale.
 Art. 23C(7) Collaboration entre services et pilotage
-1 Le service collabore étroitement avec le service des mesures pour l'emploi de l'office cantonal de l'emploi pour
-la mise en place, l'évaluation continue et l'adaptation du stage d'évaluation à l'emploi. Cette collaboration
-intervient de la manière suivante :
-a) le service des mesures pour l'emploi est responsable de la relation contractuelle avec le ou les prestataires;
+1 Le service collabore étroitement avec la direction de l’employabilité (36) de l'office cantonal de l'emploi pour la
+mise en place, l'évaluation continue et l'adaptation du stage d'évaluation à l'emploi. Cette collaboration intervient
+de la manière suivante :
+a) la direction de l’employabilité(36) est responsable de la relation contractuelle avec le ou les prestataires;
 b) l'évaluation de la prestation et la décision d'éventuelles adaptations se font conjointement entre le service
-et le service des mesures pour l'emploi;
+et la direction de l’employabilité(36);
 c) le service gère directement l'utilisation des places auprès des prestataires et doit être en mesure de
-renseigner le service des mesures pour l'emploi sur l'utilisation de la prestation en temps réel;
+renseigner la direction de l’employabilité(36) sur l'utilisation de la prestation en temps réel;
 d) le service est l'interlocuteur unique du ou des prestataires pour ce qui est du suivi individuel de chaque
 bénéficiaire.
-2 Le service collabore avec le service des mesures pour l'emploi pour l'évaluation, l'adaptation et l'octroi des
-mesures professionnelles. Cette collaboration intervient de la manière suivante :
+2 Le service collabore avec la direction de l’employabilité (36) pour l'évaluation, l'adaptation et l'octroi des mesures
+professionnelles. Cette collaboration intervient de la manière suivante :
 Source SILGENEVE PUBLIC, 11
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle(7) ...
-a) le service des mesures pour l'emploi est responsable de la relation contractuelle avec les prestataires de
+a) la direction de l’employabilité(36) est responsable de la relation contractuelle avec les prestataires de
 mesures;
-b) l'évaluation des mesures et leurs éventuelles adaptations relèvent de la responsabilité du service des
-mesures pour l'emploi mais peuvent se faire sur demande et conjointement avec le service;
+b) l'évaluation des mesures et leurs éventuelles adaptations relèvent de la responsabilité de la direction de
+l’employabilité(36) mais peuvent se faire sur demande et conjointement avec le service;
 c) le service est compétent pour l'octroi des mesures;
 d) le service est l'interlocuteur des prestataires pour ce qui est du suivi individuel de chaque bénéficiaire dans
 les mesures.
@@ -773,7 +773,7 @@ pour la même personne de le cumuler avec un autre supplément d'intégration.(2
 Art. 23E(7) Déroulement du stage d'évaluation à l'emploi
 1 Le stage d'évaluation à l'emploi est d'une durée maximale de 4 semaines. Il doit en principe être suivi à plein
 temps. De manière exceptionnelle, les personnes ayant une disponibilité comprise entre 50% et 100% peuvent
-le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage. (21)
+le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.(21)
 2 Il consiste à observer la personne dans l'exercice d'une activité professionnelle à raison de 4 journées et
 demie par semaine. La demi-journée restante est consacrée à un entretien entre la personne et son référent.
 3 Une grille d'évaluation des compétences est complétée chaque semaine par le prestataire. A l'issue du stage,
@@ -1030,10 +1030,10 @@ Taux de réduction applicables
 durée maximale de 12 mois.
 2 En cas de manquement aux devoirs imposés par la loi, le forfait pour l’entretien de la personne fautive est
 réduit de 15% et toutes ses prestations circonstancielles sont supprimées, à l'exception de la participation aux
-frais médicaux et aux frais dentaires, au sens de l'article 9, alinéas 2 à 4bis, du présent règlement.(35)
+frais médicaux et aux frais dentaires, au sens de l'article 9, alinéas 2 à 4 bis, du présent règlement.(35)
 3 En cas de manquement grave, le forfait pour l'entretien de la personne fautive est réduit aux montants définis
 par l’article 19 du présent règlement et toutes ses prestations circonstancielles sont supprimées, à l'exception
-de la participation aux frais médicaux et aux frais dentaires, au sens de l'article 9, alinéas 2 à 4 bis, du présent
+de la participation aux frais médicaux et aux frais dentaires, au sens de l'article 9, alinéas 2 à 4bis, du présent
 règlement.(35)
 4 Le degré de réduction est fixé en tenant compte des circonstances du cas d’espèce.
 
@@ -1297,6 +1297,9 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 34. n.t. : 2/1 phr. 1, 3, 19/2a, 19/2b, 19/2c,
 25/2, 26, 29B
 35. n. : 9/4bis; n.t. : 9/4, 19/3b, 35/2, 35/3
+36. n.t. : rectification selon 7C/1, B 2 05
+(23C/1 phr. 1, 23C/1a, 23C/1b, 23C/1c,
+23C/2 phr. 1, 23C/2a, 23C/2b)
 
 12.03.2014
 15.05.2014
@@ -1355,7 +1358,9 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 01.01.2024
 
 01.11.2023
+07.05.2024
 
 01.01.2024
+07.05.2024
 
 Source SILGENEVE PUBLIC, 19
