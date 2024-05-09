@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/605"
 title: "Ordonnance du DETEC du 20 août 2013 sur la participation des gestionnaires d'infrastructure aux frais de mise à disposition des services d'intervention sur les installations ferroviaires (OFSI)"
 short: "OFSI"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/605/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-605-20140101-fr-xml-2.xml"
+version: "2024-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/605/20240510/fr/xml/fedlex-data-admin-ch-eli-cc-2013-605-20240510-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Ordonnance du DETEC<br>sur la participation des gestionnaires d’infrastructure aux frais de mise à disposition des services d’intervention sur les installations ferroviaires
 
-(OFSI)
+(OFSI[^1])
 
-du 20 août 2013 (Etat le 1<sup>er</sup> janvier 2014)
+du 20 août 2013 (État le 10 mai 2024)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
-vu l’art. 32*a*, al. 3, de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^1],
+vu l’art. 32*a*, al. 3, de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^2],
 
 arrête:
 
@@ -200,7 +200,7 @@ Annexe 1
 |---|---|---|---|---|
 |  | Sapeurs-pompiers | Défense chimique | Défense chimique étendue |  |
 |  |  |  | Intervention sur les eaux | Intervention en cas d’événement majeur |
-| Déraillement/collision | 10[^2]+10[^3] | – | – | – |
+| Déraillement/collision | 10[^3]+10[^4] | – | – | – |
 | Incendie sans marchandises dangereuses |  |  |  |  |
 | Incendie dans un tunnel |  | 5+10 |  | 0+20 |
 | Incendie avec marchandises dangereuses |  |  | 5+10 |  |
@@ -315,17 +315,22 @@ Annexe 2
 <sup>1</sup> La contribution annuelle qu’un GI verse à un canton (CGI/Ct) par type de centre de renfort se calcule comme suit:
 
 - C<sub>GI/Ct</sub> = (C<sub>CH</sub>/L<sub>pondCH</sub>) · L<sub>pondGI/Ct</sub> · f<sub>C/Ct</sub> [CHF/année]
-- C<sub>CH</sub> = frais de mise à disposition des services d’intervention imputables aux GI en Suisse conformément au tableau 3 [CHF/année]
-- L<sub>pondCH</sub> = longueur totale pondérée des tronçons en Suisse [axe-km]
-- L<sub>pon</sub><sub>d</sub><sub>GI/Ct</sub> = longueur pondérée des tronçons du GI concerné dans le canton concerné [axe-km]
-- f<sub>C/Ct</sub> = facteur cantonal Défense chimique [–]; pour le calcul des contributions aux sapeurs-pompiers, ce facteur est égal à 1.
+
+| C<sub>CH</sub> | = | frais de mise à disposition des services d’intervention imputables aux GI en Suisse conformément au tableau 3 [CHF/année] |
+|---|---|---|
+| L<sub>pondCH</sub> | = | longueur totale pondérée des tronçons en Suisse [axe-km] |
+| L<sub>pondGI/Ct</sub> | = | longueur pondérée des tronçons du GI concerné dans le canton concerné [axe-km] |
+| f<sub>C/Ct</sub> | = | facteur cantonal Défense chimique [–]; pour le calcul des contributions aux sapeurs-pompiers, ce facteur est égal à 1. |
 
 <sup>2</sup> La longueur des tronçons est pondérée en fonction du type de centre de renfort:
 
-- Sapeurs-pompiers L<sub>pondSP</sub> = r<sub>SP</sub> · L
-- Défense chimique L<sub>pondC</sub> = r<sub>C</sub> · L
-- L = longueur des tronçons ferroviaires concernés [axe-km]. Pour la défense chimique, seuls sont pris en considération les tronçons sur lesquels circulent des marchandises dangereuses. Pour les gares de triage et les ports rhénans, sont appliquées les valeurs forfaitaires indiquées au tableau 4.
-- r<sub>x</sub> = facteur de risque conformément au tableau 5.
+| Sapeurs-pompiers | L<sub>pondSP</sub> = r<sub>SP</sub> · L |
+|---|---|
+| Défense chimique | L<sub>pondC</sub> = r<sub>C</sub> · L |
+
+| L | = | longueur des tronçons ferroviaires concernés [axe-km]. Pour la défense chimique, seuls sont pris en considération les tronçons sur lesquels circulent des marchandises dangereuses. Pour les gares de triage et les ports rhénans, sont appliquées les valeurs forfaitaires indiquées au tableau 4. |
+|---|---|---|
+| r<sub>x</sub> | = | facteur de risque conformément au tableau 5. |
 
 *Tableau 4:* longueurs forfaitaires pour la prise en compte des gares de triage et des ports rhénans
 
@@ -400,6 +405,7 @@ Annexe 2
 | LU | 0.50 |  | ZG | 1.00 |
 | NE | 1.00 |  | ZH | 0.50 |
 
-[^1]: RS 742.101
-[^2]: Premier recours
-[^3]: Renfort
+[^1]: L’erratum du 10 mai 2024 ne concerne que le texte italien (RO 2024 204).
+[^2]: RS 742.101
+[^3]: Premier recours
+[^4]: Renfort
