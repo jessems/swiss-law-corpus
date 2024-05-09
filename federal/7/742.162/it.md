@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/605"
 title: "Ordinanza del DATEC del 20 agosto 2013 sulla partecipazione dei gestori dell'infrastruttura ai costi di mantenimento dei servizi di difesa per gli interventi sugli impianti ferroviari (OCMSD)"
 short: "OCMSD"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/605/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2013-605-20140101-it-xml-2.xml"
+version: "2024-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/605/20240510/it/xml/fedlex-data-admin-ch-eli-cc-2013-605-20240510-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Ordinanza del DATEC<br>sulla partecipazione dei gestori dell’infrastruttura<br>ai costi di mantenimento dei servizi di difesa<br>per gli interventi sugli impianti ferroviari
 
-(OMD)
+(OCMSD[^1])
 
-del 20 agosto 2013 (Stato 1° gennaio 2014)
+del 20 agosto 2013 (Stato 10 maggio 2024)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia<br>e delle comunicazioni (DATEC),
 
-visto l’articolo 32*a* capoverso 3 della legge federale del 20 dicembre 1957[^1] <br>sulle ferrovie (Lferr),
+visto l’articolo 32*a* capoverso 3 della legge federale del 20 dicembre 1957[^2] <br>sulle ferrovie (Lferr),
 
 ordina:
 
@@ -188,7 +188,7 @@ Allegato 1
 
 (art. 7 cpv. 3 e 8 cpv. 2)
 
-# Prestazioni di mantenimento dei corpi pompieri<br>e dei servizi di difesa chimica
+# Prestazioni di mantenimento dei corpi pompieri e dei servizi di difesa chimica
 
 (Stato 1° gennaio 2011)
 
@@ -200,7 +200,7 @@ Allegato 1
 |---|---|---|---|---|
 |  | Pompieri | Difesa chimica | Difesa chimica con compiti supplementari |  |
 |  |  |  | Interventi sulle acque | Interventi in caso di eventi <br>di grande entità |
-| Deragliamento/collisione | 10[^2]+10[^3] | – | – | – |
+| Deragliamento/collisione | 10[^3]+10[^4] | – | – | – |
 | Incendio senza merci pericolose |  |  |  |  |
 | Incendio in galleria |  | 5+10 |  | 0+20 |
 | Incendio con merci pericolose |  |  | 5+10 |  |
@@ -209,11 +209,11 @@ Allegato 1
 
 ## 2. Formazione, formazione continua e esercitazioni
 
-2.1 Numero di addetti
+### 2.1 Numero di addetti
 
 Il numero di addetti che devono seguire una formazione e una formazione continua per la gestione di eventi è pari al massimo a tre volte i valori riportati nella tabella 1.
 
-2.2 Formazione
+### 2.2 Formazione
 
 <sup>1</sup> La formazione deve durare almeno:
 
@@ -222,12 +222,12 @@ Il numero di addetti che devono seguire una formazione e una formazione continua
 
 <sup>2</sup> Le formazioni concluse prima dell’entrata in vigore della presente ordinanza sono riconosciute.
 
-2.3 Formazione continua
+### 2.3 Formazione continua
 
 - – Intervento su impianti ferroviari: ½ giornata all’anno
 - – Conoscenze del territorio e degli impianti: ½ giornata all’anno
 
-2.4 Esercitazioni di intervento
+### 2.4 Esercitazioni di intervento
 
 <sup>1</sup> Gli addetti mobilitabili dei corpi pompieri e dei servizi di difesa chimica devono partecipare ogni tre anni ad almeno un’esercitazione di intervento della durata di un giorno. Ogni gestore dell’infrastruttura è tenuto ad esercitarsi almeno ogni tre anni nella collaborazione con i corpi pompieri e con i servizi di difesa chimica competenti per i suoi impianti ferroviari. L’esercitazione deve riguardare in particolare la collaborazione con la difesa dell’impresa.
 
@@ -270,7 +270,7 @@ Allegato 2
 
 (Stato 31 dicembre 2013)
 
-1. Costi complessivi
+## 1. Costi complessivi
 
 *Tabella 1:* Costi di mantenimento complessivi dei corpi pompieri e dei servizi di difesa chimica per gli interventi su impianti ferroviari
 
@@ -286,7 +286,7 @@ Allegato 2
 
 <sup>2</sup> I contributi sono verificati ogni quattro anni e adeguati al rincaro se, sulla base dell’indice nazionale dei prezzi al consumo, dall’ultima pubblicazione delle indennità da parte dell’UFT la variazione del rincaro per eccesso o per difetto ammonta almeno al 5 per cento. La prima verifica è prevista il 1° gennaio 2018.
 
-2. Partecipazione dei gestori dell’infrastruttura
+## 2. Partecipazione dei gestori dell’infrastruttura
 
 *Tabella 2:* Partecipazione dei gestori dell’infrastruttura (GI) ai costi di mantenimento dei corpi pompieri e dei servizi di difesa chimica
 
@@ -298,7 +298,7 @@ Allegato 2
 | – Interventi in caso di eventi di grande entità | 20 % |
 | – Interventi sulle acque | 20 % |
 
-3. Costi di mantenimento imputabili ai gestori dell’infrastruttura
+## 3. Costi di mantenimento imputabili ai gestori dell’infrastruttura
 
 <sup>1</sup> I costi di mantenimento imputabili ai gestori dell’infrastruttura risultano dai costi di mantenimento totali dei corpi pompieri e dei servizi di difesa chimica (tabella 1) e dalla partecipazione dei gestori dell’infrastruttura (tabella 2).
 
@@ -310,7 +310,7 @@ Allegato 2
 | Difesa chimica inclusa difesa chimica con compiti supplementari | 2 390 000 |
 | Totale | 3 059 000 |
 
-4. Calcolo dei costi specifici
+## 4. Calcolo dei costi specifici
 
 <sup>1</sup> Per ogni tipo di centro di soccorso il contributo annuo versato dal gestore dell’infrastruttura al Cantone (C<sub>GI/Ct</sub>) si calcola in base alla formula seguente:
 
@@ -321,7 +321,7 @@ dove
 | C<sub>CH</sub> | = | costi di mantenimento dei corpi pompieri e dei servizi di difesa chimica imputabili ai gestori dell’infrastruttura in Svizzera secondo la tabella 3 [CHF/anno] |
 |---|---|---|
 | L<sub>pondCH</sub> | = | lunghezza totale ponderata delle tratte in Svizzera [Ax-km] |
-| L<sub>pon</sub><sub>d</sub><sub>GI/Ct</sub> | = | lunghezza totale ponderata delle tratte del gestori dell’infrastruttura nel Cantone [Ax-km] |
+| L<sub>pondGI/Ct</sub> | = | lunghezza totale ponderata delle tratte del gestori dell’infrastruttura nel Cantone [Ax-km] |
 | f<sub>C/Ct</sub> | = | fattore cantonale difesa chimica [–]; per il calcolo dei contributi versati ai corpi pompieri questo fattore è fissato a 1. |
 
 <sup>2</sup> La lunghezza delle tratte è ponderata in funzione del tipo di centro di soccorso:
@@ -409,6 +409,7 @@ dove
 | LU | 0.50 |  | ZG | 1.00 |
 | NE | 1.00 |  | ZH | 0.50 |
 
-[^1]: RS 742.101
-[^2]: Primo intervento
-[^3]: Rinforzo
+[^1]: Correzione del 10 mag. 2024 (RU 2024 204).
+[^2]: RS 742.101
+[^3]: Primo intervento
+[^4]: Rinforzo
