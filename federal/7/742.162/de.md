@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/605"
 title: "Verordnung des UVEK vom 20. August 2013 über die Beteiligung der Infrastrukturbetreiberinnen an den Vorhaltekosten der Wehrdienste für Einsätze auf Eisenbahnanlagen (VWEV)"
 short: "VWEV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/605/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2013-605-20140101-de-xml-2.xml"
+version: "2024-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/605/20240510/de/xml/fedlex-data-admin-ch-eli-cc-2013-605-20240510-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Verordnung des UVEK<br>über die Beteiligung der Infrastrukturbetreiberinnen<br>an den Vorhaltekosten der Wehrdienste für Einsätze<br>auf Eisenbahnanlagen
 
-(VWEV)
+(VWEV[^1])
 
-vom 20. August 2013 (Stand am 1. Januar 2014)
+vom 20. August 2013 (Stand am 10. Mai 2024)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und<br>Kommunikation (UVEK),
 
-gestützt auf Artikel 32*a* Absatz 3 des Eisenbahngesetzes vom 20. Dezember 1957[^1] (EBG),
+gestützt auf Artikel 32*a* Absatz 3 des Eisenbahngesetzes vom 20. Dezember 1957[^2] (EBG),
 
 verordnet:
 
@@ -200,7 +200,7 @@ Anhang 1
 |---|---|---|---|---|
 |  | Feuerwehr | Chemiewehr | Chemiewehr mit Zusatzaufgaben |  |
 |  |  |  | Intervention auf<br>Gewässern | Intervention bei grösseren Ereignissen |
-| Entgleisung/Zusammenstoss | 10[^2]+10[^3] | – | – | – |
+| Entgleisung/Zusammenstoss | 10[^3]+10[^4] | – | – | – |
 | Brand ohne Gefahrgut |  |  |  |  |
 | Brand im Tunnel |  | 5+10 |  | 0+20 |
 | Brand mit Gefahrgut |  |  | 5+10 |  |
@@ -209,11 +209,11 @@ Anhang 1
 
 ## 2. Aus- und Weiterbildung, Einsatzübungen
 
-2.1 Anzahl Personen
+### 2.1 Anzahl Personen
 
 Es sind maximal dreimal so viele Personen aus- und weiterzubilden, wie in Tabelle 1 jeweils für die Bewältigung des Ereignisses festgelegt ist.
 
-2.2 Ausbildung
+### 2.2 Ausbildung
 
 <sup>1</sup> Für die Ausbildung dieser Personen gelten folgende Mindestdauern:
 
@@ -222,12 +222,12 @@ Es sind maximal dreimal so viele Personen aus- und weiterzubilden, wie in Tabell
 
 <sup>2</sup> Vor dem Inkrafttreten dieser Verordnung absolvierte Ausbildungen werden anerkannt.
 
-2.3 Weiterbildung
+### 2.3 Weiterbildung
 
 - – Intervention auf Eisenbahnanlagen: ½ Tag pro Jahr
 - – Orts- und Anlagenkenntnisse: ½ Tag pro Jahr
 
-2.4 Einsatzübungen
+### 2.4 Einsatzübungen
 
 <sup>1</sup> Die einsetzbaren Angehörigen der Feuer- und Chemiewehren müssen alle drei Jahre mindestens an einer eintägigen Einsatzübung teilnehmen. Die Zusammenarbeit jeder ISB mit jeder für ihre Eisenbahnanlagen zuständigen Feuer- und Chemiewehr ist mindestens alle drei Jahre zu üben. Dabei ist insbesondere die Zusammenarbeit mit den Betriebswehren zu üben.
 
@@ -270,7 +270,7 @@ Anhang 2
 
 (Stand am 31. Dezember 2013)
 
-1. Gesamtkosten
+## 1. Gesamtkosten
 
 *Tabelle 1:* Gesamte Vorhaltekosten der Feuer- und Chemiewehren für Einsätze auf Eisenbahnanlagen
 
@@ -286,7 +286,7 @@ Anhang 2
 
 <sup>2</sup> Die Beiträge werden alle vier Jahre überprüft und auf der Grundlage des Landesindexes der Konsumentenpreise der Teuerung angepasst, wenn diese seit der letzten Veröffentlichung der Abgeltungen durch das BAV mindestens +/– 5 % beträgt. Die erste Überprüfung erfolgt per 1. Januar 2018.
 
-2. Beteiligung der ISB
+## 2. Beteiligung der ISB
 
 *Tabelle 2:* Beteiligung der ISB an den Vorhaltekosten der Feuer- und Chemiewehren
 
@@ -298,7 +298,7 @@ Anhang 2
 | – Intervention bei grösseren Ereignissen | 20 % |
 | – Intervention auf Gewässern | 20 % |
 
-3. Den ISB anrechenbare Vorhaltekosten
+## 3. Den ISB anrechenbare Vorhaltekosten
 
 <sup>1</sup> Die den ISB anrechenbaren Vorhaltekosten ergeben sich aus den gesamten Vorhaltekosten der Feuer- und Chemiewehren (Tabelle 1) und der Beteiligung der ISB (Tabelle 2).
 
@@ -310,7 +310,7 @@ Anhang 2
 | Chemiewehr inkl. Chemiewehr mit Zusatzaufgaben | 2 390 000 |
 | Total | 3 059 000 |
 
-4. Berechnung der spezifischen Kosten
+## 4. Berechnung der spezifischen Kosten
 
 <sup>1</sup> Pro Stützpunktart berechnet sich der jährliche Beitrag einer ISB an einen Kanton (VISB/Kt) wie folgt:
 
@@ -409,6 +409,7 @@ wobei
 | LU | 0.50 |  | ZG | 1.00 |
 | NE | 1.00 |  | ZH | 0.50 |
 
-[^1]: SR 742.101
-[^2]: Ersteinsatz
-[^3]: Verstärkung
+[^1]: Die Berichtigung vom 10. Mai 2024 betrifft nur den italienischen Text (AS 2024 204).
+[^2]: SR 742.101
+[^3]: Ersteinsatz
+[^4]: Verstärkung
