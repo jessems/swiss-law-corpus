@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2024-01-26"
-source: "https://www.lexfind.ch/tolv/235203/fr"
+version: "2024-05-11"
+source: "https://www.lexfind.ch/tolv/239436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 janvier 2024
+Dernières modifications au 11 mai 2024
 
 Loi sur l’organisation judiciaire
 (LOJ)
@@ -969,7 +969,7 @@ Dispositions générales
 
 Art. 83
 Dotation
-1 Le Tribunal civil est doté de 25 postes de juge titulaire. (6)
+1 Le Tribunal civil est composé de 27 postes de juge titulaire. (47)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal civil.
 3 36 juges assesseurs, soit 18 représentants des groupements de locataires et 18 représentants des bailleurs,
 sont rattachés au Tribunal des baux et loyers.(16)
@@ -1242,7 +1242,7 @@ Titre VII
 Tribunal administratif de première instance
 
 Art. 114 Dotation
-1 Le Tribunal administratif de première instance est doté de 5 postes de juge titulaire. (11)
+1 Le Tribunal administratif de première instance est doté de 5 postes de juge titulaire.(11)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal administratif de première
 instance.
 3 Des juges assesseurs sont rattachés au Tribunal administratif de première instance. Ils sont pris en dehors
@@ -1277,7 +1277,7 @@ Chapitre I
 Dispositions générales
 
 Art. 117 Dotation
-1 La Cour de justice est dotée de 37 postes de juge titulaire. (39)
+1 La Cour de justice est dotée de 38 postes de juge titulaire. (48)
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux
 immobiliers, sont rattachés à la chambre des baux et loyers.
@@ -1290,7 +1290,7 @@ la chambre de surveillance.(11)
 d’appel et de révision.
 7 20 juges assesseurs, représentant paritairement les partenaires sociaux, sont rattachés à la chambre des
 assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et
-d’assurances sociales, dont les modalités sont fixées dans un règlement.(11)
+d’assurances sociales, dont les modalités sont fixées dans un règlement. (11)
 Art. 118 Allocation des postes et répartition des juges(11)
 1 Siégeant en séance plénière, la Cour de justice alloue aux chambres qui la composent les postes de juge
 titulaire nécessaires à leur fonctionnement.(11)
@@ -1539,17 +1539,17 @@ a) des contestations prévues à l’article 56 de la loi fédérale sur la part
 sociales, du 6 octobre 2000, et qui sont relatives à :
 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946,
 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959,
-3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du
-6 octobre 2006,
+3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6
+octobre 2006,
 4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994,
 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981,
 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992,
-7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,(41)
+7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952, (41)
 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982,
 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952,
 10° la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales,
 du 24 mars 2006,(34)
-11° la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;(37)
+11° la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020; (37)
 b) des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance,
 employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi
 qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la
@@ -1566,12 +1566,19 @@ b) des contestations prévues à l’article 49, alinéa 3, de la loi en matièr
 en matière de prestations cantonales complémentaires;
 c) des contestations prévues à l’article 66, alinéa 1, de la loi sur la formation professionnelle, du 15 juin 2007;
 d) (9)
-e) des contestations prévues à l’article 38A de la loi sur les allocations familiales, du 1er mars 1996;
+e) des contestations prévues à l’article 38A de la loi sur les allocations familiales, du 1 er mars 1996;
 f) des contestations prévues à l’article 20 de la loi instituant une assurance en cas de maternité et d’adoption,
 du 21 avril 2005.
 Source SILGENEVE PUBLIC, 23
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+
+Art. 134A(48) Tribunal arbitral
+1 La chambre des assurances sociales exerce en outre les compétences du Tribunal arbitral prévu par l’article
+27quinquies de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, de l’article 89 de la loi fédérale sur
+l’assurance-maladie, du 18 mars 1994, de l’article 57 de la loi fédérale sur l’assurance-accidents, du 20 mars
+1981, et de l’article 27 de la loi fédérale sur l’assurance militaire, du 19 juin 1992.
+2 Sa composition et son fonctionnement sont alors régis par la loi d’application de la loi fédérale sur l’assurancemaladie, du 29 mai 1997.
 
 Titre IX
 
@@ -1617,20 +1624,20 @@ Sont abrogées :
 a) la loi sur l’organisation judiciaire, du 22 novembre 1941;
 b) la loi instituant un conseil supérieur de la magistrature et une Cour d'appel de la magistrature, du 25
 septembre 1997;
-c) la loi autorisant le Conseil d’Etat à adhérer au concordat sur l’arbitrage, du 27 novembre 1970;(11)
+c) la loi autorisant le Conseil d’Etat à adhérer au concordat sur l’arbitrage, du 27 novembre 1970; (11)
 d) la loi autorisant le Conseil d’Etat de la République et canton de Genève à adhérer au concordat sur
 l’entraide judiciaire en matière civile, du 12 décembre 1975;(11)
 e) la loi approuvant l’adhésion du canton de Genève au concordat libérant le demandeur de l’obligation de
 fournir caution pour les frais du procès, du 26 novembre 1902;(11)
-f) la loi autorisant le Conseil d’Etat de la République et canton de Genève à adhérer au concordat sur
-l’exécution des jugements civils, du 7 mai 1981;(11)
-g) la loi autorisant le Conseil d’Etat de la République et canton de Genève à adhérer au concordat sur
-l’entraide judiciaire pour l’exécution des prétentions de droit public, du 21 janvier 1977. (11)
-Art. 142 Entrée en vigueur
-Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 Source SILGENEVE PUBLIC, 24
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+f) la loi autorisant le Conseil d’Etat de la République et canton de Genève à adhérer au concordat sur
+l’exécution des jugements civils, du 7 mai 1981;(11)
+g) la loi autorisant le Conseil d’Etat de la République et canton de Genève à adhérer au concordat sur
+l’entraide judiciaire pour l’exécution des prétentions de droit public, du 21 janvier 1977.(11)
+Art. 142 Entrée en vigueur
+Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 Art. 143 Dispositions transitoires générales
 1 En matière civile, les dispositions transitoires prévues aux articles 404 à 407 CPC s’appliquent.
 2 Les procédures pendantes devant la commission de surveillance des offices des poursuites et des faillites au
@@ -1681,6 +1688,9 @@ h) les juges titulaires, les juges suppléants et les juges assesseurs de la com
 en matière administrative sont transférés de plein droit au Tribunal administratif de première instance;
 i) les juges assesseurs de la chambre d’appel en matière de baux et loyers de la Cour de justice sont
 transférés de plein droit à la chambre des baux et loyers de la Cour de justice;
+Source SILGENEVE PUBLIC, 25
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 j) les juges titulaires, les juges suppléants, les juges assesseurs et les juges assesseurs suppléants de la
 commission de surveillance des offices des poursuites et des faillites sont transférés de plein droit à la
 chambre de surveillance de la Cour de justice;(11)
@@ -1690,11 +1700,7 @@ l) les juges titulaires, les juges assesseurs et les juges suppléants du Tribun
 sociales sont transférés de plein droit à la chambre des assurances sociales de la Cour de justice;
 m) les juges titulaires et les juges suppléants de la Cour d’appel de la magistrature sont transférés de plein
 droit à la Cour d’appel du pouvoir judiciaire.
-Source SILGENEVE PUBLIC, 25
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la
-
 présente loi. Toutefois, les juges d’instruction dont la fonction immédiatement précédente était celle de magistrat
 du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats
 de la Cour de justice dont la fonction immédiatement précédente était celle de juge au Tribunal administratif,
@@ -1735,7 +1741,7 @@ rapport de travail, n’ont pas d’incidence sur l’éligibilité.(40)
 13 Les personnes candidates lors de l’élection visée à l’alinéa 11 doivent, en outre, cumulativement :
 a) jouir d’une bonne réputation et ne faire l’objet d’aucune condamnation pour un crime ou un délit relatif à
 des faits portant atteinte à la probité ou à l’honneur;
-b) ne pas faire l’objet d’un acte de défaut de biens et ne pas être en état de faillite.(40)
+b) ne pas faire l’objet d’un acte de défaut de biens et ne pas être en état de faillite. (40)
 Art. 145 Autres dispositions transitoires
 1 A l’entrée en vigueur de la présente loi, sont maintenus de plein droit dans leurs fonctions :
 a) les membres du conseil supérieur de la magistrature;
@@ -1744,18 +1750,17 @@ c) les membres de la commission de préavis de la médiation.
 2 L’alinéa 1 ne s’applique pas aux personnes démissionnaires avec effet la veille de l’entrée en vigueur de la
 présente loi.
 3 Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires.
+Source SILGENEVE PUBLIC, 26
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas
+
 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont maintenus de plein droit en tant que
 premiers procureurs.(2)
 5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil
 supérieur de la magistrature postérieur à son adoption.(11)
 Modification du 2 juin 2016
-
-Source SILGENEVE PUBLIC, 26
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 6 Le mandat des membres du conseil supérieur de la magistrature visés à l’article 17, alinéa 1, lettres c à e, est
-
 prolongé jusqu’à l’entrée en fonction du conseil supérieur de la magistrature désigné conformément à l’article
 126 de la constitution de la République et canton de Genève, du 14 octobre 2012. (25)
 Modification du 20 mai 2022
@@ -1809,13 +1814,6 @@ a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6),
 12. n. : 7/1g, 41/1k, 143/10, 144/9;
 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1,
 58/a, titre IV de la 2e partie, chap. I du
-titre IV de la 2e partie, 103, 104, 105,
-106, 126/1b, 126/3
-13. n.t. : rectification selon 7C/1, B 2 05
-(56/2, 68/1a)
-14. n.t. : 4/a, 41/1k
-15. n.t. : 76/b
-16. n.t. : 83/3
 
 Date
 d'adoption
@@ -1865,20 +1863,16 @@ vigueur
 
 01.01.2013
 
-03.09.2012
-
-03.09.2012
-
-11.10.2012
-21.03.2013
-22.09.2013
-
-01.01.2013
-18.05.2013
-02.11.2013
 Source SILGENEVE PUBLIC, 27
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+titre IV de la 2e partie, 103, 104, 105,
+106, 126/1b, 126/3
+13. n.t. : rectification selon 7C/1, B 2 05
+(56/2, 68/1a)
+14. n.t. : 4/a, 41/1k
+15. n.t. : 76/b
+16. n.t. : 83/3
 17. n. : 16/3, 18A;
 n.t. : 15, 22;
 a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
@@ -1930,16 +1924,19 @@ n.t. : 124/b
 n. : 5A, 5B;
 n.t. : 5 (note), 117/4, 123/1, 123/3;
 a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3)
-41. n.t. : 134/1a 7°
-42. n. : 120/3; a. : 120/1c
-43. n.t. : titre IX de la 1re partie, 66, 67, 68;
-a. : 69, 70, 71, 72, 73, 74, 75
-44. n.t. : 5/5
-45. n.t. : rectification selon 7C/1, B 2 05
-(56/2, 68/1a)
 
+03.09.2012
+
+03.09.2012
+
+11.10.2012
+21.03.2013
+22.09.2013
 04.10.2013
 
+01.01.2013
+18.05.2013
+02.11.2013
 30.11.2013
 
 14.02.2014
@@ -2018,6 +2015,20 @@ a. : 69, 70, 71, 72, 73, 74, 75
 14.01.2023
 01.01.2024
 
+Source SILGENEVE PUBLIC, 28
+
+rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+41. n.t. : 134/1a 7°
+42. n. : 120/3; a. : 120/1c
+43. n.t. : titre IX de la 1re partie, 66, 67, 68;
+a. : 69, 70, 71, 72, 73, 74, 75
+44. n.t. : 5/5
+45. n.t. : rectification selon 7C/1, B 2 05
+(56/2, 68/1a)
+46. n.t. : 96/1, 96/3, 101/2
+47. n.t. : 83/1
+48. n. : 134A; n.t. : 117/1
+
 24.11.2022
 27.01.2023
 27.01.2023
@@ -2031,13 +2042,13 @@ a. : 69, 70, 71, 72, 73, 74, 75
 
 20.05.2023
 29.08.2023
-Source SILGENEVE PUBLIC, 28
-
-rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-46. n.t. : 96/1, 96/3, 101/2
 
 26.01.2024
+01.03.2024
+01.03.2024
 
 26.01.2024
+11.05.2024
+11.05.2024
 
 Source SILGENEVE PUBLIC, 29
