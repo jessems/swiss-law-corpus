@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230976/fr"
+version: "2024-05-11"
+source: "https://www.lexfind.ch/tolv/239438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10: Loi sur l’instruction publique (LIP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2023
+Dernières modifications au 11 mai 2024
 
 Loi sur l’instruction publique
 (LIP)
@@ -150,7 +150,7 @@ plusieurs communes à s’associer pour cela.
 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement
 régulier et spécialisé, y compris celui de l’éducation physique et du sport, pour tous les élèves du degré primaire.
 Sur demande du département, et après concertation, les communes ou groupements de communes mettent
-également à disposition des locaux pour le service dentaire scolaire. (6)
+également à disposition des locaux pour le service dentaire scolaire.(6)
 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département.
 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des
 bâtiments.
@@ -171,7 +171,7 @@ département toutes les infractions aux lois et règlements.
 9 Les autorités communales peuvent visiter un établissement scolaire après autorisation du département.
 10 L’accueil à journée continue des élèves du degré primaire de l’enseignement public est de la compétence
 exclusive des communes, conformément à la loi sur la répartition des tâches entre les communes et le canton
-(1er train), du 18 mars 2016, et à la loi sur l’accueil à journée continue, du 22 mars 2019.(8)
+(1er train), du 18 mars 2016, et à la loi sur l’accueil à journée continue, du 22 mars 2019. (8)
 Art. 9
 Commissions consultatives
 1 Le département peut constituer des commissions consultatives.
@@ -549,7 +549,7 @@ en cours.(17)
 3 Le règlement détermine les conditions d'accueil adaptées à l'âge des enfants, en concertation avec les écoles
 privées.(17)
 4 Les écoles privées proposant un enseignement à des élèves en âge de scolarité obligatoire doivent dispenser
-un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale. (17)
+un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale.(17)
 5 Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de
 scolarisation à domicile, les renseignements et les documents nécessaires et charger un de ses représentants
 de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves. (17)
@@ -1208,7 +1208,7 @@ Formation continue des adultes
 
 Art. 104 Rôle du département et d’autres départements
 1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
-2 Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi(14), en
+2 Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi (14), en
 application de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 105 Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être
@@ -1622,6 +1622,16 @@ c) la disparition durable d’un motif d’engagement.
 5 Lorsque l’intérêt des élèves l’exige, le conseiller d’Etat chargé du département agissant d’entente avec l’office
 du personnel de l’Etat peut prendre des mesures provisoires et en particulier éloigner le membre du corps
 enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l’intéressé.
+Art. 141A(18) Convention de départ
+1 L’autorité compétente et le membre du corps enseignant nommé peuvent convenir par accord écrit de la fin
+des rapports de service lorsque leur continuation n’est plus compatible avec le bon fonctionnement de
+l’institution.
+2 Une indemnité de départ, qui tiendra notamment compte du traitement de base, des années de service et des
+évaluations, peut être convenue.
+3 Le montant de l’indemnité de départ ne peut pas dépasser l’indemnité fixée à l’article 140, alinéa 4, de la
+présente loi.
+4 Les parties peuvent renoncer au délai de résiliation.
+5 L’accord écrit doit être validé par l’office du personnel de l’Etat.
 Art. 142 Sanctions disciplinaires
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit
 intentionnellement, soit par négligence, peuvent faire l’objet des sanctions suivantes dans l’ordre croissant de
@@ -1645,7 +1655,11 @@ particulier celles relatives à l’établissement des faits (article 18 et suiv
 personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l’article 142, alinéa 1,
 lettre c.
 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix.
+Source SILGENEVE PUBLIC, 25
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 4 L’enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle
+
 générale, il n’est procédé qu’à une seule audience au cours de laquelle les parties, ainsi que d’éventuels
 témoins, sont entendus. Les parties doivent communiquer d’emblée à l’enquêteur tous les moyens de preuve
 dont elles requièrent l’administration.
@@ -1655,9 +1669,6 @@ du rapport.
 7 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service
 ou de fonction et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant,
 pendant la durée de l’enquête administrative.
-Source SILGENEVE PUBLIC, 25
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 Art. 144 Suspension provisoire pour enquête
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de
 son propre chef ou à la demande de l’intéressé, suspendre provisoirement le membre du personnel auquel une
@@ -1677,8 +1688,11 @@ Le Conseil d’Etat peut instaurer un recours préalable hiérarchique pour les 
 du personnel soumis à la présente loi.
 Art. 147(1) Proposition de réintégration par la chambre administrative de la Cour de justice et
 réintégration
-1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le nonrenouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration.
-2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le nonrenouvellement est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.
+1 (18)
+2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-
+
+renouvellement ne repose pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité
+compétente la réintégration.(18)
 3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre
 administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et
 supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque
@@ -1704,6 +1718,9 @@ la loi sur l’instruction publique, du 6 novembre 1940)
 la date de l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur issue de la loi 11308, du 20 décembre
 2013, sont garanties et payées selon les termes de l’article 127, alinéas 2, 2 e et 3e phrases, 3, 4 et 5, dans sa
 teneur du 23 mars 2013. Il en est de même des pensions complémentaires différées en faveur d’enseignants
+Source SILGENEVE PUBLIC, 26
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 du primaire au bénéfice de prestations du plan d’encouragement à la retraite anticipée (PLEND) à la date de
 l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur issue de la loi 11308, du 20 décembre 2013.
 2 Les prestations qui seront versées en vertu dudit article excluent le versement de prestations dues selon la loi
@@ -1715,19 +1732,6 @@ Intitulé
 
 C 1 10 L sur l’instruction publique
 Modifications :
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-17.09.2015
-
-01.01.2016
-Source SILGENEVE PUBLIC, 26
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 1. n.t. : 147
 2. n. : 111/4; n.t. : 111/1, 113
 3. n.t. : 112/4
@@ -1753,6 +1757,17 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 15. n.t. : 53/3
 16. n.t. : 12/1
 17. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3
+18. n. : 141A; n.t. : 147/2; a. : 147/1
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+17.09.2015
+
+01.01.2016
 
 16.10.2015
 18.03.2016
@@ -1797,9 +1812,11 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 25.02.2022
 23.03.2023
 24.03.2023
+26.01.2024
 
 30.04.2022
 01.07.2023
 20.05.2023
+11.05.2024
 
 Source SILGENEVE PUBLIC, 27
