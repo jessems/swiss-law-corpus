@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2024-03-23"
-source: "https://www.lexfind.ch/tolv/238853/fr"
+version: "2024-05-11"
+source: "https://www.lexfind.ch/tolv/239439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 mars 2024
+Dernières modifications au 11 mai 2024
 
 Loi portant règlement du Grand
 Conseil de la République et
@@ -108,12 +108,10 @@ Début de la législature et sessions(47)
 1 La première session de la législature a lieu, en principe, dans un délai de 30 jours à compter de la date de
 l’élection du Grand Conseil.(105)
 2 Pour les années suivantes, le Grand Conseil se réunit au moins 2 fois par année, en janvier et en septembre.
-Art. 6(47)
-Convocation des députés
+Art. 6(47) Convocation des députés
 1 La première session de la législature est convoquée par le doyen d’âge.
 2 Les sessions ultérieures sont convoquées par le président du Grand Conseil.
-Art. 7(47)
-Contenu des convocations
+Art. 7(47) Contenu des convocations
 1 Chaque session comprend une ou plusieurs séances.
 2 Les convocations adressées à chaque député pour une ou plusieurs séances doivent contenir :
 a) l’indication du lieu, des jours et des heures des séances prévues;
@@ -333,7 +331,7 @@ Art. 27B(105) Droits et devoirs
 1 Les suppléants ont les mêmes droits et devoirs que les titulaires dans les limites fixées par la présente loi. Ils
 reçoivent la même documentation et les mêmes indemnités.
 2 Toutefois, ils ne peuvent être :
-a) membre ou membre suppléant du Bureau du Grand Conseil;(151)
+a) membre ou membre suppléant du Bureau du Grand Conseil;(152)
 b) membre de la commission de grâce;
 c) scrutateur;
 d) membre du bureau d’une commission;
@@ -357,7 +355,7 @@ b) un premier vice-président;
 c) un deuxième vice-président;
 d) des membres du bureau (anc. secrétaires).(77)
 2 Le sautier et son adjoint assistent aux séances du bureau avec voix consultative.
-3 Chaque groupe dispose d’un membre suppléant au Bureau. (151)
+3 Chaque groupe dispose d’un membre suppléant au Bureau. (152)
 Art. 29A(22) Registre des liens d’intérêts
 1 Le bureau du Grand Conseil établit un registre des liens d’intérêts des députés, registre que chacun peut
 consulter sur les fiches signalétiques des députés publiées sur le site Internet du Grand Conseil. (93)
@@ -380,7 +378,7 @@ Art. 30
 Election
 L’élection du bureau a lieu chaque année pour une période de 12 mois. La première élection intervient au début
 de la législature.
-Art. 31(151) Siège vacant
+Art. 31(152) Siège vacant
 Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d’un titulaire dont les fonctions expirent
 en même temps que celles des autres membres du Bureau. Il en va de même pour les membres suppléants
 du Bureau.
@@ -504,7 +502,7 @@ mandat que de ce dernier. Il est géré administrativement par l’office du per
 bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au
 personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (90), du 4
 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel
-de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(90), du 21 décembre 1973. L’acte formel de
+de l'Etat, du pouvoir judiciaire et des établissements hospitaliers (90), du 21 décembre 1973. L’acte formel de
 nomination du personnel est effectué par le Conseil d’Etat.(39)
 Budget
 2 Les moyens nécessaires au fonctionnement du Grand Conseil et de son secrétariat général font l'objet d'une
@@ -1074,7 +1072,7 @@ Conseil.
 Art. 97(47) Maîtrise du Grand Conseil
 1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81)
 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député membre d'un groupe parlementaire,
-décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents. (135)
+décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents.(135)
 3 Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat. (106)
 4 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont
 limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du
@@ -1085,7 +1083,7 @@ changement de la catégorie IV vers la catégorie III.(147)
 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour
 des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de
 non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions
-de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année. (119)
+de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(119)
 7 Le bureau peut fixer l’heure du débat.(106)
 Art. 98
 Regroupement
@@ -1175,45 +1173,49 @@ rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton
 2 Les candidats au pouvoir judiciaire doivent joindre à leur candidature le préavis du conseil supérieur de la
 
 magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis
-doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature. (114)
+doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.(114)
 3 Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature
 les documents permettant d’établir les conditions de leur éligibilité, au sens de l’article 5 de la loi sur
 l’organisation judiciaire, du 26 septembre 2010, soit notamment :(91)
 a) un certificat de bonne vie et mœurs;
 b) une attestation de l’office cantonal des poursuites(130);
 c) une attestation de l’office cantonal des faillites(130);
-d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (114)
+d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite.(114)
 4 L’article 16, alinéa 3, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, demeure
 en outre réservé.(127)
 5 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat
-général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier.(127)
+général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier. (127)
 6 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la
 candidature irrecevable.(127)
 Art. 107A(19) Cas particuliers
 1 Pour l’élection des membres du Bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. Pour
-l’élection des membres suppléants du Bureau, les articles 106 et 107 ne sont pas applicables.(151)
+l’élection des membres suppléants du Bureau, les articles 106 et 107 ne sont pas applicables. (152)
 2 Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs
 du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas applicables.(122)
 3 Pour l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi
-que du médiateur administratif (ci-après : médiateur) et de son suppléant, les articles 106, 107 et 115, alinéa 3,
-ne sont pas applicables.(122)
+que du médiateur administratif (ci-après : médiateur), les articles 106, 107 et 115, alinéa 3, ne sont pas
+applicables.(151)
 4 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être
-présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(122)
-5 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
-a) l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait
-l'objet de deux publications dans la Feuille d'avis officielle. Les inscriptions sont closes 30 jours après leur
+présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée. (122)
+5 L’élection du médiateur est préparée de la manière suivante :
+a) l’inscription est ouverte au moins 120 jours avant la session du Grand Conseil prévue pour l’élection et fait
+l’objet de deux publications dans la Feuille d’avis officielle. Les inscriptions sont closes 30 jours après leur
 ouverture;
 b) le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum
 vitae;
-c) à l'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions
-d'éligibilité et de compatibilité prévues aux articles 6 et 7 de la loi sur la médiation administrative, du 17
-avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable; (129)
-d) le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées
-de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission
-législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
-e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la
-commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand
-Conseil prévue pour l'élection.(122)
+c) à l’échéance du délai d’inscription, le bureau vérifie que les candidatures répondent aux conditions
+d’éligibilité et de compatibilité prévues aux articles 6 et 7 de la loi sur la médiation administrative, du 17
+avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;
+d) le bureau constitue un comité de sélection ad hoc composé de 2 personnes nommées sur proposition du
+bureau et de 2 personnes désignées par le Conseil d’Etat. Le comité auditionne les candidats et établit un
+rapport d’évaluation à l’intention de la commission législative;
+e) la commission législative transmet au Conseil d’Etat le rapport d’évaluation pour préavis;
+f) après réception du préavis, la commission législative établit un classement des candidatures en indiquant
+les critères pertinents retenus;
+g) seule la candidature du premier au classement, accompagnée du préavis du Conseil d’Etat, est proposée
+par la commission législative à l’élection du Grand Conseil par l’intermédiaire du bureau;
+h) le dossier de candidature est remis aux chefs de groupes au plus tard le lundi de la session du Grand
+Conseil prévue pour l’élection en question.(151)
 Art. 107B(146) Elections des représentants du Grand Conseil dans les institutions de droit public
 1 Le bureau s’assure que les candidatures proposées au Grand Conseil respectent la parité des sexes au sein
 de chaque conseil d’établissement soumis à la loi sur l’organisation des institutions de droit public, du
@@ -1226,14 +1228,14 @@ pour proposer de nouvelles candidatures permettant d’atteindre la parité.
 organise un tirage au sort afin de déterminer, parmi les groupes ayant désigné une personne du sexe
 surreprésenté, ceux qui devront présenter une autre candidature dans un nouveau délai de 30 jours.
 5 Un groupe tiré au sort est exempté des deux tirages au sort suivants.
-6 Dans le cas où la parité au sens des alinéas 1 et 2 n’est toujours pas atteinte à l’échéance du délai visé à
-l’alinéa 4, le Grand Conseil peut demander au Conseil d’Etat de nommer une personne du sexe sousreprésenté.
-Art. 108(19) Renvoi d’une élection
 Source SILGENEVE PUBLIC, 19
 
 rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
-1 Le bureau du Grand Conseil peut proposer au Grand Conseil de reporter une élection à une séance ultérieure
+6 Dans le cas où la parité au sens des alinéas 1 et 2 n’est toujours pas atteinte à l’échéance du délai visé à
 
+l’alinéa 4, le Grand Conseil peut demander au Conseil d’Etat de nommer une personne du sexe sousreprésenté.
+Art. 108(19) Renvoi d’une élection
+1 Le bureau du Grand Conseil peut proposer au Grand Conseil de reporter une élection à une séance ultérieure
 si les circonstances le justifient.(114)
 2 Lorsqu’une élection est repoussée à une séance ultérieure, le délai d’inscription est prolongé jusqu’au
 mercredi à midi de la semaine précédant cette séance.(114)
@@ -1278,13 +1280,18 @@ l’objet de deux élections distinctes.
 blancs et nuls étant comptés dans le calcul de cette majorité.
 3 Si le candidat n’obtient pas la majorité prévue à l’alinéa précédent, le Conseil d’Etat présente une nouvelle
 candidature.
+Source SILGENEVE PUBLIC, 20
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+Art. 115B(151) Election du médiateur
+1 Est élue la personne candidate proposée par la commission législative qui obtient la majorité des suffrages
+exprimés, les bulletins blancs et nuls étant comptés dans le calcul de cette majorité.
+2 Si la personne candidate n’obtient pas la majorité prévue à l’alinéa 1, la commission législative présente une
+nouvelle candidature.
 Art. 116 Egalité entre candidats
 Lorsqu’il y a égalité de suffrages entre deux candidats, le plus âgé est élu.
 Art. 117 Proclamation des résultats
 1 Après le dépouillement il est donné connaissance à l’assemblée :
-Source SILGENEVE PUBLIC, 20
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 a) du nombre des bulletins délivrés;
 b) du nombre des bulletins retrouvés dans l’urne;
 c) du nombre de bulletins blancs;
@@ -1312,7 +1319,7 @@ Art. 121(17) Décision sur la prise en considération
 utile après sa réception par le bureau, mais examiné au plus tard 12 mois après la constatation de
 l’aboutissement de l’initiative; ce délai est suspendu en cas de recours contre la décision sur la validité de
 l’initiative.(104)
-2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative.(113)
+2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative. (113)
 3 En cas d’acceptation ou de refus d’une initiative constitutionnelle, le Grand Conseil décide immédiatement de
 préparer ou non un contreprojet formulé de rang constitutionnel ou législatif. (113)
 4 En cas de refus d’une initiative législative, le Grand Conseil décide immédiatement de préparer ou non un
@@ -1329,6 +1336,9 @@ l’ordre du jour de la prochaine session utile après sa réception par le bure
 après la constatation de l’aboutissement de l’initiative.(104)
 2 Le refus du projet de loi ou de loi constitutionnelle ou l’absence de décision du Grand Conseil dans le délai
 prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire.
+Source SILGENEVE PUBLIC, 21
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 Art. 122A(17) Initiative constitutionnelle
 L’initiative constitutionnelle acceptée par le Grand Conseil est soumise à la votation populaire.
 Art. 122B(17) Initiative législative
@@ -1337,12 +1347,7 @@ Art. 123(17) Refus
 Sans contreprojet
 L’initiative refusée par le Grand Conseil sans contreprojet est soumise à la votation populaire.
 Art. 123A(108) Avec contreprojet
-Source SILGENEVE PUBLIC, 21
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
-1 Lorsque
-
-le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une
+1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une
 commission chargée de préparer un contreprojet formulé.
 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais
 examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
@@ -1364,7 +1369,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 le numérote et le transmet au bureau.
 Art. 126(47) Dépôt du projet de loi(54)
 1 Le projet de loi est inscrit à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
-2 Le projet de loi est renvoyé en commission sans débat. (54)
+2 Le projet de loi est renvoyé en commission sans débat.(54)
 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle le projet de loi est
 envoyé.(54)
 4 Toutefois, un député peut proposer la discussion immédiate du projet de loi. Sa proposition est mise aux voix
@@ -1384,6 +1389,9 @@ Art. 132 Premier débat
 3 La question est posée de façon que les partisans du projet initial ou du texte remanié par la commission aient
 à se prononcer affirmativement.
 4 Si le projet est pris en considération, l’assemblée passe immédiatement au deuxième débat.
+Source SILGENEVE PUBLIC, 22
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 Art. 133 Deuxième débat
 1 Le deuxième débat consiste à examiner le projet article par article.
 2 Chaque article est mis aux voix. Le président le déclare adopté si aucune opposition n’a été formulée sous la
@@ -1392,13 +1400,9 @@ forme d’un amendement.(138)
 sur l’ensemble de l’article.
 Art. 134 Troisième débat
 1 Le troisième débat porte sur le texte résultant du deuxième débat.
-2 Il est porté à l’ordre du jour d’une session ultérieure.(47)
-Source SILGENEVE PUBLIC, 22
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+2 Il est porté à l’ordre du jour d’une session ultérieure. (47)
 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé
-
-immédiatement au troisième débat, sauf décision contraire de l'assemblée. (65)
+immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65)
 4 Les éventuels amendements sont traités dans l’ordre des articles qu’ils concernent, puis il est procédé au vote
 sur l’ensemble.(128)
 5 Le Grand Conseil peut décider de soumettre une loi au corps électoral. Cette décision requiert la majorité des
@@ -1406,7 +1410,7 @@ deux tiers des voix exprimées, les abstentions n’étant pas prises en consid�
 des membres du Grand Conseil.(113)
 Art. 135 Renvoi du vote sur l’ensemble
 1 Le vote sur l’ensemble peut être renvoyé à une session ultérieure si l’assemblée décide de faire vérifier la
-rédaction définitive par la commission législative du Grand Conseil. (59)
+rédaction définitive par la commission législative du Grand Conseil.(59)
 2 Dans ce cas, les modifications de pure forme et la rectification d’erreurs matérielles sont seules permises;
 elles doivent être soumises à l’approbation du Grand Conseil avant le vote définitif sur l’ensemble du projet.
 
@@ -1449,7 +1453,11 @@ gestion de chaque politique publique est mise aux voix.
 L’éventuel refus de la gestion du Conseil d’Etat se fait par voie d’amendement au projet de loi.
 5 A la fin du troisième débat, l'assemblée vote la loi sur la gestion du Conseil d’Etat.
 Art. 139(101) Débat sur les états financiers individuels et consolidés
+Source SILGENEVE PUBLIC, 23
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 1 Préalablement au débat sur les états financiers de l'Etat de Genève, le Grand Conseil examine les états
+
 financiers des établissements de droit public qui, de par la loi, sont soumis à son approbation.
 Examen et vote des états financiers individuels
 2 Le premier débat porte sur l’entrée en matière de la loi approuvant les états financiers individuels de l’Etat de
@@ -1460,12 +1468,8 @@ concerné.
 4 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de
 Genève.
 5 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève.
-Source SILGENEVE PUBLIC, 23
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 Examen et vote des états financiers consolidés
 6 Le Grand Conseil examine ensuite le projet de loi sur les états financiers consolidés de l’Etat de Genève
-
 comme une loi ordinaire.
 
 Section 3
@@ -1515,8 +1519,12 @@ réception.
 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle la proposition de
 motion est renvoyée.(115)
 4 Toutefois, un député peut proposer la discussion immédiate, couplée au traitement en urgence, de la
-proposition de motion. Sa proposition est mise aux voix sans débat.(115)
+proposition de motion. Sa proposition est mise aux voix sans débat. (115)
+Source SILGENEVE PUBLIC, 24
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 5 S’il s’agit d’une motion de commission, les alinéas 2 à 4 ne sont pas applicables. (115)
+
 Art. 146 Retrait
 1 Les auteurs d’une proposition de motion peuvent en tout temps la retirer.
 2 Lorsque plus aucun auteur de la proposition de motion n’est membre du Grand Conseil, son retrait est annoncé
@@ -1524,12 +1532,7 @@ en session plénière.(149)
 3 La proposition de motion peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un
 député.(149)
 Art. 147(65)
-
 Procédure applicable à une motion(52)
-
-Source SILGENEVE PUBLIC, 24
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la
 proposition de motion, à moins qu’il ne décide de la renvoyer en commission.
 Art. 148 Conseil d’Etat
@@ -1575,7 +1578,11 @@ Art. 156
 
 Initiative en matière fédérale
 Compétence
+Source SILGENEVE PUBLIC, 25
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 1 Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par
+
 l’article 160, alinéa 1, de la Constitution fédérale, du 18 avril 1999. (39)
 Mode
 2 Lorsque le Grand Conseil veut faire usage de ce droit, il adopte une résolution.
@@ -1589,9 +1596,6 @@ Chapitre X
 Postulat
 
 Art. 157(105) Définition
-Source SILGENEVE PUBLIC, 25
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 Le postulat est une demande au Conseil d’Etat d’étudier un sujet déterminé et de rendre un rapport.
 Art. 158(105) Forme du postulat
 Le postulat, signé par son auteur et accompagné d’un exposé des motifs, doit être remis au sautier qui
@@ -1637,7 +1641,11 @@ d’annexe.
 2 Si elle contient plusieurs questions ou sous-questions, celles-ci doivent avoir un lien de connexité entre elles.
 3 L’article 102, alinéa 2, s’applique par analogie.
 Art. 165(102) Dépôt
+Source SILGENEVE PUBLIC, 26
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 1 La question écrite doit être déposée le premier jour de la session, avant 19 h, pour être enregistrée, numérotée
+
 et transmise au Conseil d’Etat.
 2 Lors de la première séance du deuxième jour de la session, les questions écrites sont distribuées aux députés
 et annoncées par le président. Elles ne sont pas lues.
@@ -1645,11 +1653,7 @@ et annoncées par le président. Elles ne sont pas lues.
 Art. 166(102) Réponse
 1 Le Conseil d’Etat répond par écrit à la question écrite urgente au plus tard lors de la session suivante et à la
 question écrite ordinaire au plus tard lors de la deuxième session qui suit son dépôt.
-Source SILGENEVE PUBLIC, 26
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 2 Les questions écrites accompagnées de la réponse sont remises aux députés lors de la première séance du
-
 deuxième jour de la session qui suit le dépôt de la réponse. Elles ne sont pas lues.
 3 Les questions écrites sont ensuite insérées avec la réponse du Conseil d’Etat au Mémorial.
 
@@ -1672,11 +1676,11 @@ Art. 170 Retrait
 Les responsables d’une pétition peuvent en tout temps la retirer.
 Art. 171 Procédure
 1 Le président du Grand Conseil annonce les pétitions au cours de la séance qui suit leur réception.
-2 Il n’en est donné lecture que sur demande de 20 députés.(47)
+2 Il n’en est donné lecture que sur demande de 20 députés. (47)
 3 Elles sont renvoyées à la commission des pétitions sans discussion. Toutefois, cette dernière peut décider de
 les renvoyer à une autre commission saisie de l’objet auquel elles se rapportent. A l'unanimité, la commission
 peut décider souverainement de ne pas auditionner les pétitionnaires. (60)
-4 Le texte de la pétition est en principe joint au rapport. (60)
+4 Le texte de la pétition est en principe joint au rapport.(60)
 Art. 172 Rapport de la commission
 1 Après avoir délibéré sur le rapport de la commission, le Grand Conseil statue sur l’une des propositions
 formulées par la commission :
@@ -1699,7 +1703,11 @@ Chapitre XIII
 Rapports divers
 
 Art. 173(110) Définition
+Source SILGENEVE PUBLIC, 27
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 1 Les rapports divers sont les documents remis au Grand Conseil par le Conseil d’Etat ou des commissions en
+
 application d’articles légaux ou réglementaires.
 2 Il s’agit notamment des rapports sur :
 a) les questions fédérales importantes;
@@ -1708,9 +1716,6 @@ c) le plan financier quadriennal;
 d) la gestion du Fonds d’équipement communal;
 e) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
 f) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; (126)
-Source SILGENEVE PUBLIC, 27
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 g) l'activité de la commission consultative de la diversité biologique. (126)
 Art. 173A(113)
 Art. 174(65) Procédure applicable à un rapport divers
@@ -1762,7 +1767,11 @@ d’exercer la fonction
 (143)
 
 Art. 175F(143) Principe
+Source SILGENEVE PUBLIC, 28
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 1 Un membre du Conseil d’Etat incapable durablement d’exercer sa fonction peut être destitué par le biais d’une
+
 résolution.
 2 L’incapacité durable d’exercer la fonction est admise lorsque les conditions suivantes sont réunies :
 a) le membre du Conseil d’Etat concerné n’est manifestement plus en mesure d’exercer sa fonction,
@@ -1771,11 +1780,7 @@ b) cette situation est appelée à durer;
 c) le membre du Conseil d’Etat concerné n’a pas démissionné en bonne et due forme dans un délai
 raisonnable.
 Art. 175G(143) Dépôt de la proposition de résolution
-Source SILGENEVE PUBLIC, 28
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 1 La proposition de résolution de destitution pour incapacité durable d’exercer la fonction peut être déposée par
-
 le Bureau du Grand Conseil à la majorité des deux tiers ou par le Conseil d’Etat.
 2 La démission, le décès ou la réélection mettent fin d’office à la procédure de destitution pour incapacité durable
 d’exercer la fonction.
@@ -1811,7 +1816,7 @@ Forme et communication des actes
 
 Art. 176 Originaux
 1 Immédiatement après l’adoption d’un texte par le Grand Conseil, l’original, tel qu’il a été adopté, est signé par
-le président et le membre désigné par le bureau et scellé du sceau du Grand Conseil. (77)
+le président et le membre désigné par le bureau et scellé du sceau du Grand Conseil.(77)
 2 Le Conseil d’Etat en reçoit immédiatement une expédition.
 Art. 177(33) Recours
 Principe
@@ -1820,7 +1825,11 @@ défendues telles qu’elles sont issues des travaux du Grand Conseil.
 Art. 177A(33) Procédure
 1 L’autorité ou le service qui reçoit une notification à propos d’une juridiction de recours en informe le bureau et
 le Conseil d’Etat.
+Source SILGENEVE PUBLIC, 29
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 2 Le bureau du Grand Conseil est responsable du suivi de la procédure; il est assisté en cela par la chancellerie
+
 d’Etat.
 Art. 177B(33) Réponse directe du bureau
 1 Dans la règle, le bureau charge le département concerné de rédiger le projet de réponse, à moins qu’il ne
@@ -1829,10 +1838,6 @@ préfère désigner un mandataire de son choix.
 dont le choix est soumis à la ratification du bureau.
 3 Le bureau lui-même, ou un mandataire désigné par lui, prépare la réponse pour les recours dirigés contre les
 décisions du Grand Conseil en matière de levée d’immunité et de violation des procédures parlementaires.
-Source SILGENEVE PUBLIC, 29
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
-
 Art. 177C(33) Réponse sur préavis d’une commission
 1 Si l’acte faisant l’objet du recours a été précédé par une étude en commission, cette dernière est
 immédiatement convoquée pour préparer la réponse.
@@ -1856,7 +1861,7 @@ Art. 178 Registres
 1 Les registres du Grand Conseil sont constitués :
 a) par les originaux des textes adoptés par le Grand Conseil;
 b) par toutes autres pièces dignes d’être conservées.
-2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève (103).
+2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève(103).
 
 Titre IV
 
@@ -1880,6 +1885,9 @@ Art. 180 Modifications
 a) de grâce;
 b) (83)
 c) des finances;
+Source SILGENEVE PUBLIC, 30
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 d) des jurys;
 e) des droits politiques et du règlement;(19)
 f) des visiteurs officiels;
@@ -1887,16 +1895,8 @@ g) législative,(17)
 le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre.
 2 Le nombre des membres d’une commission précédemment nommée peut être augmenté par décision du
 Grand Conseil.
-Art. 181
-
-Participation des auteurs
-
-Source SILGENEVE PUBLIC, 30
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
-1 Les
-
-députés auteurs d’un projet ou d’une proposition font partie de la commission dans la limite de la
+Art. 181 Participation des auteurs
+1 Les députés auteurs d’un projet ou d’une proposition font partie de la commission dans la limite de la
 représentation proportionnelle accordée à leur groupe. Toutefois, si l’auteur du projet n’appartient à aucun
 groupe, il fait partie de la commission en surnombre et avec voix délibérative.
 2 La priorité est réglée par l’ordre des signataires du projet ou de la proposition.
@@ -1923,10 +1923,10 @@ La première séance de la commission est ouverte par un membre du bureau du Gra
 n’en fait partie, par le doyen d’âge de la commission.
 Art. 186 Bureau de la commission et police de la séance
 1 La commission nomme un président et, s’il y a lieu un vice-président qui forment le bureau. Le bureau du
-Grand Conseil veille à une représentation équitable des groupes dans les bureaux des commissions.(28)
+Grand Conseil veille à une représentation équitable des groupes dans les bureaux des commissions. (28)
 2 Les commissions permanentes renouvellent leur bureau après le renouvellement du bureau du Grand Conseil,
 à l’exception :(133)
-a) de la commission de grâce qui renouvelle son bureau conformément aux règles qui lui sont propres; (83)
+a) de la commission de grâce qui renouvelle son bureau conformément aux règles qui lui sont propres;(83)
 b) de la commission des finances qui renouvelle son bureau au début du processus d’examen de la loi
 budgétaire;
 c) les commissions ad hoc peuvent nommer leur bureau pour la durée correspondant au traitement de l’objet
@@ -1939,7 +1939,12 @@ Sont réservées les dispositions concernant la commission de grâce.
 5 Le président peut inviter en tout temps les non-membres de la commission à se retirer.
 Art. 186A(79) Ordre du jour et planification des travaux
 1 La commission est maîtresse de son ordre du jour.
+
+Source SILGENEVE PUBLIC, 31
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 2 Le président, en concertation avec le vice-président et avec l’aide du secrétaire de commission, tient une
+
 planification des travaux de la commission. Il veille à faire en sorte que la commission traite à temps tous les
 objets dont elle est saisie.
 Art. 187 Feuille de présence
@@ -1948,13 +1953,8 @@ Art. 188(47) Rapporteur
 1 La commission nomme parmi les députés un rapporteur qui, en principe, ne peut être :(132)
 a) l’auteur du projet ou de la proposition;
 b) le président.(105)
-Source SILGENEVE PUBLIC, 31
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 2 Le projet ou la proposition ne peut faire l’objet que d’un seul rapport de majorité.
-3 Les
-
-minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en
+3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en
 commission à l’issue du vote final et déposés dans le délai imparti par la commission.
 4 La commission détermine l’ordre des rapports de minorité.
 5 Les votes d’abstention ne peuvent donner lieu à un rapport.
@@ -1983,7 +1983,7 @@ Elle n'est pas sujette à recours.(48)
 7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat de Genève (103).
 Art. 189A(56) Secrétaires de commissions
 1 Chaque commission parlementaire bénéficie des services d'un secrétaire de commission ayant qualité de
-collaborateur scientifique, qui fait partie du secrétariat général du Grand Conseil.(76)
+collaborateur scientifique, qui fait partie du secrétariat général du Grand Conseil. (76)
 2 Un secrétaire de commission peut être affecté à une ou plusieurs commissions, selon l’importance et la
 difficulté des tâches à accomplir.
 3 Les secrétaires de commissions sont chargés d’assister, dans l’accomplissement de leurs tâches, les
@@ -1994,26 +1994,25 @@ b) d’assurer les travaux de documentation et d’archivage en relation avec le
 Grand Conseil;
 c) de veiller à ce que le suivi des décisions soit assuré;
 d) d’aider à la préparation des rapports des commissions (de majorité et de minorité), notamment en
-fournissant au rapporteur le texte voté et les résultats détaillés de tous les votes;(79)
+fournissant au rapporteur le texte voté et les résultats détaillés de tous les votes; (79)
 e) d’assister les membres du Grand Conseil, notamment les présidents et les membres de la commission
 dont ils dépendent, en les conseillant dans les domaines de la procédure et en leur fournissant des
 informations techniques ou juridiques dans le domaine relevant de la compétence de leur(s)
 commission(s);
+Source SILGENEVE PUBLIC, 32
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 f) sur mandat des commissions, d’assurer la liaison avec l’administration cantonale et les autres autorités et
 toute autre personne concernée, ainsi que d’effectuer les recherches nécessaires;
 g) sur mandat des commissions, d’élaborer des projets d’actes ou d’amendements; (79)
 h) de veiller à la cohérence interne et externe des textes votés par les commissions, le cas échéant en
 formulant les propositions d’amendements nécessaires;(79)
-i) de veiller à la coordination des travaux des commissions entre elles et avec ceux du Grand Conseil;(79)
+i) de veiller à la coordination des travaux des commissions entre elles et avec ceux du Grand Conseil; (79)
 j) d’assister le cas échéant les commissions en ce qui concerne l’information du public sur leurs travaux. (79)
 5 Les services compétents de l’administration cantonale secondent les commissions, ainsi que leurs secrétaires,
 dans leurs travaux.
 6 Les secrétaires des commissions sont des collaborateurs scientifiques au bénéfice d'un titre universitaire ou
 d'une formation jugée équivalente.
-Source SILGENEVE PUBLIC, 32
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
-
 Art. 190 Compétences
 1 La commission peut adopter, rejeter ou amender le projet ou la proposition qui lui est soumis.
 2 Elle peut aussi transformer :
@@ -2053,23 +2052,23 @@ et rend rapport dans les 6 mois.(79)
 3 Le bureau du Grand Conseil peut en outre, en tout temps, impartir aux commissions un délai pour présenter
 leurs rapports.(79)
 4 Quand une commission a terminé ses travaux, elle peut impartir un délai pour le dépôt des rapports, aussi
-bien de majorité que de minorité. Le bureau peut intervenir pour fixer un ultime délai.(79)
+bien de majorité que de minorité. Le bureau peut intervenir pour fixer un ultime délai. (79)
 5 Les rapports doivent être remis au bureau au moins 16 jours avant la session du Grand Conseil, sauf en cas
 d’urgence motivée.(79)
 Art. 195(19) Information
-1 Sauf disposition légale contraire, les séances des commissions et des sous-commissions ne sont pas
+Source SILGENEVE PUBLIC, 33
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+1 Sauf
+
+disposition légale contraire, les séances des commissions et des sous-commissions ne sont pas
 publiques. Elles ont lieu à huis clos pour l'examen des objets à traiter à huis clos devant le Grand Conseil. (48)
 2 Selon l’importance de l’objet traité, le président ou les rapporteurs d’une commission peuvent, avec l’accord
 de celle-ci, renseigner la presse.
 Art. 196 Dissolution
 Chaque commission non permanente se trouve dissoute de plein droit dès que le Grand Conseil a statué
 définitivement sur tous les objets dont elle était saisie.
-Art. 197
-
-Archives
-Source SILGENEVE PUBLIC, 33
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+Art. 197 Archives
 Lors de la dissolution d’une commission, son président doit remettre au sautier un exemplaire des divers
 rapports et documents dont elle a été saisie.
 
@@ -2131,6 +2130,9 @@ b) la police sanitaire, selon les dispositions de la loi sur la santé, du 7 avr
 c) le maintien à domicile, au sens de la loi sur l’organisation du réseau de soins en vue du maintien à domicile,
 du 28 janvier 2021;(140)
 d) les questions relevant de la protection des consommateurs et de l'écotoxicologie. (78)
+Source SILGENEVE PUBLIC, 34
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 
 Section 3B(9)
 
@@ -2144,9 +2146,6 @@ a) aux assurances sociales fédérales et cantonales, y compris l’ensemble du 
 familiales;
 b) à l'aide sociale individuelle sous toutes les formes prévues par la loi sur l’insertion et l'aide sociale
 individuelle, du 22 mars 2007(100);
-Source SILGENEVE PUBLIC, 34
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 c) (78)
 d) aux activités et au financement des établissements publics et des institutions privées qui concourent à la
 réalisation de la politique sociale du canton.(12)
@@ -2200,6 +2199,9 @@ notamment le domaine de la gestion publique.
 7 La commission peut procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour
 accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu’elle juge utiles
 aux services et entités qu’elle est chargée de surveiller sans que le secret de fonction ne lui soit opposable.
+Source SILGENEVE PUBLIC, 35
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que
 le bénéficiaire du secret ne consente à la révélation.(111)
 8 La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des
@@ -2210,11 +2212,7 @@ lieu hors la présence de tierces personnes, sauf le secrétaire de la commissio
 sont soumis au secret de fonction. Les procès-verbaux des séances de la commission et des délégations
 constituées par elles sont confidentiels. Les déclarations faites par les personnes entendues par la commission
 et ses délégations sont protocolées et un extrait du procès-verbal leur est soumis pour approbation.(45)
-Source SILGENEVE PUBLIC, 35
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui
-
 concernent une gestion financière prêtant à la critique.(45)
 11 Les sous-commissions de la commission de contrôle de gestion ont, à l’égard des autorités, des services et
 des entités à contrôler, les mêmes droits que la commission plénière qui les a mises en œuvre. (45)
@@ -2264,26 +2262,24 @@ par son défenseur, son conjoint ou son partenaire enregistré. (70)
 2 Ce recours est adressé au Grand Conseil. Le sautier le transmet à l’un des rapporteurs désignés à la
 précédente séance de la commission de grâce. Pour la première séance, les rapporteurs sont désignés par le
 président de la commission.
+Source SILGENEVE PUBLIC, 36
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 3 Les autorités judiciaires et administratives communiquent au sautier les dossiers relatifs aux condamnations
+
 qui font l’objet du recours.
 4 Le rapporteur ou la commission de grâce peut ordonner l’apport de dossiers relatifs à des condamnations
 antérieures.
 5 Les dossiers ne peuvent être consultés que sur place et seulement par les membres du Grand Conseil. Seuls
 le rapporteur et le président peuvent les avoir à domicile. Les députés sont tenus au secret sur le contenu de
 ces dossiers sauf dans les débats de la commission ou du Grand Conseil.
-Art. 205
-
-Séances
-Source SILGENEVE PUBLIC, 36
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+Art. 205 Séances
 1 La commission de grâce siège, en cas de besoin, au moins une fois par mois. Elle siège à huis clos pour
-
 examiner les demandes en grâce de mineurs.(46)
-2 En cas d’absence de son président, la commission est présidée par un autre membre du bureau.(19)
+2 En cas d’absence de son président, la commission est présidée par un autre membre du bureau. (19)
 3 Les autres membres empêchés de participer à une séance, ou qui estiment devoir se récuser pour un cas
 déterminé, doivent aviser les suppléants de leur groupe d’avoir à les remplacer, pour tout ou partie de la séance.
-Ils peuvent le faire soit directement, soit par l'intermédiaire du secrétariat général du Grand Conseil. (76)
+Ils peuvent le faire soit directement, soit par l'intermédiaire du secrétariat général du Grand Conseil.(76)
 4 Un représentant du secrétariat général du Grand Conseil assiste à la séance en qualité de secrétaire et se
 tient à la disposition de la commission.(76)
 5 La présence de 8 membres au moins est nécessaire pour que la commission puisse délibérer valablement.
@@ -2296,7 +2292,7 @@ la commission vote sur la plus favorable des propositions restant en discussion 
 8 Lorsque la proposition du rapporteur est rejetée, la commission peut désigner un autre rapporteur parmi les
 membres de la majorité.(1)
 9 Il est dressé une liste des décisions prises, qui est soumise en fin de séance à l’approbation de la commission.
-Cette liste est tenue à la disposition des députés pendant la durée de la prochaine séance du Grand Conseil. (1)
+Cette liste est tenue à la disposition des députés pendant la durée de la prochaine séance du Grand Conseil.(1)
 Art. 206 Compétence de la commission
 1 La commission de grâce statue souverainement, par délégation du Grand Conseil, sauf s’il s’agit d’une
 nouvelle demande concernant la même condamnation, sur :
@@ -2324,6 +2320,9 @@ Art. 209 Caractère de la décision(83)
 Tribunal fédéral, les décisions en matière de grâce ne sont pas sujettes à recours cantonal. (83)
 Droit des tiers
 2 Elles ne peuvent porter atteinte aux droits des tiers.
+Source SILGENEVE PUBLIC, 37
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 Art. 210 Significations des décisions
 1 Dans un délai de 48 heures à compter de la date des décisions, celles-ci, revêtues du sceau du Grand Conseil,
 sont signifiées au condamné et, le cas échéant, à l’auteur du recours.
@@ -2332,9 +2331,6 @@ bref délai.(91)
 Art. 211 Tableau
 Un tableau indiquant le nombre, la nature des recours en grâce et les décisions prises est publié chaque année
 dans le rapport de gestion du Conseil d’Etat, sous la rubrique Grand Conseil.
-Source SILGENEVE PUBLIC, 37
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 
 Section 7
 
@@ -2366,7 +2362,7 @@ délibérative.
 5 Lorsqu’une demande de levée d’immunité est adressée au Grand Conseil, elle est renvoyée par le bureau à
 la commission législative, sans passer par le plénum. La commission législative siège à huis clos pour examiner
 les demandes de levée d’immunité.(46)
-6 L’alinéa 5 s’applique par analogie aux demandes de levée du secret qui sont du ressort du Grand Conseil.(46)
+6 L’alinéa 5 s’applique par analogie aux demandes de levée du secret qui sont du ressort du Grand Conseil. (46)
 7 La commission législative examine l’application de l’article 113 de la constitution de la République et canton
 de Genève, du 14 octobre 2012. Elle rend rapport au Grand Conseil qui statue, en principe, par voie de
 résolution sur la situation extraordinaire et sur les mesures prises par le Conseil d’Etat pour protéger la
@@ -2388,23 +2384,21 @@ manifeste;
 b) soit sous forme de projet de loi.
 La correction adoptée sous forme de résolution est publiée dans la Feuille d’avis officielle et n’est pas sujette à
 référendum.
+Source SILGENEVE PUBLIC, 38
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 4 La commission peut consulter pour préavis l’auteur, les rapporteurs ou la commission ayant préparé le texte
+
 qui lui est soumis.
 5 Un représentant du secrétariat général du Grand Conseil et un représentant de la chancellerie d'Etat assistent
 aux travaux de la commission législative.(76)
 
 Section 10
-Art. 217
 
 Commission du logement
 
-Composition et attributions
-
-Source SILGENEVE PUBLIC, 38
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+Art. 217 Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission du logement composée de 15
-
 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le
 domaine du logement.
@@ -2465,7 +2459,12 @@ Art. 223 Composition et attributions
 2 La commission des travaux examine les objets qui lui sont renvoyés par le Grand Conseil dans le cadre de la
 loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, ou portant sur des investissements
 financés ou subventionnés par l’Etat.(110)
-3 Le Grand Conseil délègue par ailleurs à la commission des travaux la compétence de statuer sur les
+Source SILGENEVE PUBLIC, 39
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+3 Le
+
+Grand Conseil délègue par ailleurs à la commission des travaux la compétence de statuer sur les
 demandes de crédits supplémentaires en matière d'investissements qui portent sur un montant inférieur au
 seuil de matérialité fixé dans la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.(110)
 
@@ -2476,11 +2475,7 @@ Commission des droits politiques et du règlement du Grand Conseil
 Art. 224(15) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission des droits politiques et du règlement
 du Grand Conseil composée de 15 membres.
-Source SILGENEVE PUBLIC, 39
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 2 Cette commission est chargée d’étudier les objets que le Grand Conseil décide de lui renvoyer concernant les
-
 droits politiques et les modifications à la présente loi.
 3 De surcroît, cette commission se prononce sur les cas d’incompatibilité. A cet effet, elle reste en charge jusqu’à
 la première séance de la législature qui suit.
@@ -2524,11 +2519,16 @@ l’intégralité du procès-verbal des travaux et des documents de la commissio
 la résolution.
 
 Section 17
+Art. 225
 
 Commission des visiteurs officiels du Grand Conseil
 
-Art. 225 Composition
+Composition
+Source SILGENEVE PUBLIC, 40
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 1 Dès le début de la législature, le Grand Conseil nomme une commission des visiteurs officiels du Grand
+
 Conseil de 9 membres.(34)
 2 Si aucun membre de la commission ne fait partie du bureau du Grand Conseil, celui-ci peut se faire représenter
 par l’un de ses membres, avec voix consultative, aux réunions de la commission. (34)
@@ -2536,9 +2536,6 @@ par l’un de ses membres, avec voix consultative, aux réunions de la commissio
 Art. 226 Organisation
 La commission se réunit dans un délai de 30 jours à compter de la date de sa constitution ou de son
 renouvellement et désigne un président, un vice-président et un rapporteur.
-Source SILGENEVE PUBLIC, 40
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 Art. 227(34) Compétences
 1 La commission examine les conditions de détention dans tous les lieux de privation de liberté, en vertu du
 droit pénal ou administratif, situés dans le canton.
@@ -2586,21 +2583,22 @@ remplaçant, ainsi que le président du Tribunal des mineurs.(91)
 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa
 précédent.
 Auditions
+Source SILGENEVE PUBLIC, 41
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la
+
 demande.
 Rétention à l’aéroport
 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter
+
 les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile.
 Postes et autres locaux de police
 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de
 privation de liberté. Elle informe le commandant(125) de la police ou, à défaut, le commissaire(125) de police de
 service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de
 visite aux personnes privées de liberté.(80)
-Source SILGENEVE PUBLIC, 41
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125)
-
 de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de
 l’application des peines et mesures.
 9 Le procès-verbal est tenu par un membre de la délégation.
@@ -2608,14 +2606,14 @@ Art. 228B(34) Experts
 1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du
 Grand Conseil.
 2 Les experts sont tenus au secret de fonction.
-3 Les experts font partie d'une liste établie par la commission et agréée par le Conseil d'Etat.(80)
+3 Les experts font partie d'une liste établie par la commission et agréée par le Conseil d'Etat. (80)
 Art. 229 Demandes écrites
 1 Les personnes privées de liberté dans les établissements du canton ou placées hors du canton par une
 autorité genevoise sont avisées du fait qu’elles peuvent s’adresser en tout temps à la commission. (34)
 2 Le secrétariat de la commission accuse réception du courrier adressé à la commission en attendant que cette
 dernière ait statué et en envoie photocopie à ses membres.
 3 La commission examine toute demande écrite qui lui est adressée par une personne privée de liberté. Elle
-transmet à l’autorité compétente les demandes qui ne sont pas de son ressort. (34)
+transmet à l’autorité compétente les demandes qui ne sont pas de son ressort.(34)
 Art. 230 Rapport
 1 La commission recherche tout complément d’information qui lui paraît utile avant de présenter son rapport
 annuel au Grand Conseil. Outre le rappel de ses activités, la commission présente dans ce rapport, à l’intention
@@ -2649,6 +2647,9 @@ l’alinéa 3 comprend au moins 2 membres de la commission.(92)
 5 Pour les conventions qui ne sont pas soumises à l'application de la convention précitée :
 a) la commission est consultée par le Conseil d'Etat sur les lignes directrices du mandat de négociation avant
 qu'il ne les arrête ou les modifie;
+Source SILGENEVE PUBLIC, 42
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 b) la commission peut prendre position ou y renoncer dans un délai suffisant fixé par le Conseil d'Etat sur le
 résultat des négociations, avant la signature de la convention intercantonale ou du traité;
 c) la commission est informée par le Conseil d'Etat de la suite donnée à ses observations au plus tard lors
@@ -2658,11 +2659,7 @@ propositions;
 d) en cas d'urgence, le Conseil d'Etat consulte la présidence de la commission qui en informe la commission;
 e) en cas d'impossibilité pour la commission d'assumer les tâches prévues au présent article, le bureau y
 supplée.(69)
-Source SILGENEVE PUBLIC, 42
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 6 La commission est régulièrement informée par le Conseil d’Etat des développements dans le domaine de la
-
 coopération transfrontalière, en particulier en ce qui concerne les organismes de coopération transfrontalière. (97)
 
 Section 19(13)
@@ -2723,7 +2720,13 @@ commission d’enquête parlementaire, composée d’un député par groupe repr
 de larges pouvoirs d’investigation, aux fins de clarifier la situation et de formuler des propositions.
 2 Dans le même temps qu’il désigne les membres de la commission d’enquête parlementaire, le Grand Conseil
 désigne un membre suppléant par membre titulaire, issu du même groupe.
-3 La commission d’enquête parlementaire est instituée par une motion, qui précise sa mission et le périmètre
+Source SILGENEVE PUBLIC, 43
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+3 La commission d’enquête parlementaire est instituée par une motion, qui
+
+précise sa mission et le périmètre
+
 de l’enquête.
 Art. 230F(134) Cahier des charges
 1 Dans les 60 jours après son instauration, la commission d’enquête parlementaire présente son cahier des
@@ -2732,9 +2735,6 @@ parlementaire présente un nouveau rapport divers dans les 30 jours.
 2 Le cahier des charges précise :
 a) la composition initiale du bureau : président, vice-président et rapporteur;
 b) les faits et processus à examiner;
-Source SILGENEVE PUBLIC, 43
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 c) la liste des questions auxquelles répondre.
 Art. 230G(134) Fonctionnement
 1 Une commission d’enquête parlementaire peut s’entourer du personnel nécessaire, notamment d’un
@@ -2744,7 +2744,7 @@ le secrétariat général du Grand Conseil ou engagées par le bureau du Grand C
 appel à un ou plusieurs experts au cas par cas, selon les questions qui se posent au fil des travaux; ces
 personnes sont engagées par le bureau du Grand Conseil. (134)
 3 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal
-sont tenus de lui prêter l’assistance juridique et administrative dont elle a besoin. (134)
+sont tenus de lui prêter l’assistance juridique et administrative dont elle a besoin.(134)
 4 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction
 sur tous les faits portés à la connaissance de la commission, de même que les membres des autorités
 concernées et leurs agents ainsi que les personnes dont l’aide ou l’audition sont sollicitées par la commission.
@@ -2781,7 +2781,11 @@ Art. 230J(134) Rapport de la commission d’enquête parlementaire
 soumettre avant toute diffusion au Conseil d’Etat ainsi que, dans la mesure où elles seraient mises en cause,
 aux autres autorités et aux personnes concernées, en leur fixant un délai raisonnable pour se déterminer
 oralement ou par écrit.
+Source SILGENEVE PUBLIC, 44
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
 2 Après avoir pris connaissance de la détermination du Conseil d’Etat et, le cas échéant, des autres autorités
+
 et personnes concernées, la commission d’enquête parlementaire amende s’il y a lieu son projet de rapport, et
 adopte un rapport final à l’intention du Grand Conseil.
 3 La commission d’enquête parlementaire y rend compte de ses travaux conformément au cahier des charges,
@@ -2789,15 +2793,11 @@ de la position du Conseil d’Etat, ainsi que, le cas échéant, des autres auto
 4 En outre, le rapport de la commission d’enquête parlementaire fixe des objectifs qui consistent à :
 a) émettre des recommandations visant à résoudre les problèmes rencontrés et éviter que ceux-ci ne se
 reproduisent;
-b) signaler d’autres pistes de réflexion, d’analyse et tout autre fait digne d’intérêt.(134)
-Source SILGENEVE PUBLIC, 44
-
-rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+b) signaler d’autres pistes de réflexion, d’analyse et tout autre fait digne d’intérêt. (134)
 5 Le rapport final est déposé au plus tard 18 mois après l’adoption du cahier des charges par le Grand Conseil.
-
 Si la période de l’enquête se situe à cheval sur deux législatures, la commission d’enquête poursuit ses travaux
 après les élections avec une nouvelle composition qui doit intégrer, si possible, les anciens membres réélus.
-Dans ces conditions, un délai additionnel de 30 jours est ajouté. (134)
+Dans ces conditions, un délai additionnel de 30 jours est ajouté.(134)
 Art. 230K(134) Détermination du Grand Conseil
 1 Le Grand Conseil délibère sur le rapport de la commission d’enquête parlementaire et prend position sur les
 propositions formulées.
@@ -2844,13 +2844,6 @@ Modifications :
 7. n.t. : 214
 8. n.t. : section 14 du chap. II du titre IV,
 222
-9. n. : section 3A du chap. II du titre IV,
-section 3B du chap. II du titre IV, 200A,
-200B
-10. n.t. : section 14 du chap. II du titre IV,
-222/1
-11. n.t. : 107/3, 108/1
-12. n.t. : 200B/2
 
 Date
 d’adoption
@@ -2885,24 +2878,16 @@ vigueur
 
 24.03.1990
 28.04.1990
-
-21.06.1990
-
-18.08.1990
-
-20.06.1991
-
-17.08.1991
-
-20.06.1991
-16.02.1992
-
-17.08.1991
-10.03.1992
-
 Source SILGENEVE PUBLIC, 45
 
 rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+9. n. : section 3A du chap. II du titre IV,
+section 3B du chap. II du titre IV, 200A,
+200B
+10. n.t. : section 14 du chap. II du titre IV,
+222/1
+11. n.t. : 107/3, 108/1
+12. n.t. : 200B/2
 13. n. : section 19 du chap. II du titre IV,
 230B
 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du
@@ -2955,16 +2940,21 @@ a. : 199/3, 200/3, 200A/3, 200B/3, 202/3,
 230B/3
 29. n.t. : 29A/2b, 29A/5
 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3
-31. n. : section 4A du chap. II du titre IV
-(201A, 201B, 201C);
-n.t. : 201
-32. n. : 162E; n.t. : 162A, 162B, 162C, 162D
-33. n. : 177A, 177B, 177C, 177D, 177E,
-177F;
-n.t. : 177
 
+21.06.1990
+
+18.08.1990
+
+20.06.1991
+
+17.08.1991
+
+20.06.1991
+16.02.1992
 13.03.1992
 
+17.08.1991
+10.03.1992
 09.05.1992
 
 13.03.1992
@@ -3011,21 +3001,19 @@ n.t. : 177
 
 05.11.1998
 05.11.1998
-26.03.1999
 
 31.12.1998
 31.12.1998
-22.05.1999
-
-25.06.1999
-25.06.1999
-
-21.08.1999
-21.08.1999
-
 Source SILGENEVE PUBLIC, 46
 
 rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+31. n. : section 4A du chap. II du titre IV
+(201A, 201B, 201C);
+n.t. : 201
+32. n. : 162E; n.t. : 162A, 162B, 162C, 162D
+33. n. : 177A, 177B, 177C, 177D, 177E,
+177F;
+n.t. : 177
 34. n. : 228A, 228B, 230/3;
 n.t. : 203/7, 225/1, 225/2, 227, 228,
 229/1, 229/3
@@ -3077,12 +3065,16 @@ n.t. : 2/m, 201A/7
 60. n. : 171/4, (d. : 172/2-4 >> 172/3-5)
 172/2;
 n.t. : 171/3, 172/1
-61. n.t. : 203/4, 203/6, 203/7
-62. n.t. : 200A/2
-63. n.t. : 21/1e
-64. n.t. : section 7 du chap. II du titre IV, 212
-65. n. : 72A, 72B, 72C, 72D, 72E;
-n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3,
+
+26.03.1999
+
+22.05.1999
+
+25.06.1999
+25.06.1999
+
+21.08.1999
+21.08.1999
 
 21.09.2000
 
@@ -3164,20 +3156,15 @@ n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3,
 30.08.2005
 01.12.2005
 
-16.09.2005
-07.04.2006
-19.05.2006
-22.09.2006
-12.10.2006
-
-22.11.2005
-01.09.2006
-23.11.2006
-28.11.2006
-12.12.2006
 Source SILGENEVE PUBLIC, 47
 
 rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+61. n.t. : 203/4, 203/6, 203/7
+62. n.t. : 200A/2
+63. n.t. : 21/1e
+64. n.t. : section 7 du chap. II du titre IV, 212
+65. n. : 72A, 72B, 72C, 72D, 72E;
+n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3,
 134/3, 147, 154, 174;
 a. : 68, 73, 74, 77
 66. n.t. : 206/1
@@ -3229,13 +3216,18 @@ a. : 139
 n.t. : 95/3, 97/3
 90. n.t. : rectification selon 7C/1, B 2 05
 (40/1)
-91. n.t. : 107/2 phr. 1, 210/2, 228A/3c
-92. n.t. : 230A/3, 230A/4
-93. n. : 177G;
-n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2,
-44/3, 45
-94. n.t. : section 3 du chap. II du titre IV, 200
-95. n. : 47/6; n.t. : 47/5
+
+16.09.2005
+07.04.2006
+19.05.2006
+22.09.2006
+12.10.2006
+
+22.11.2005
+01.09.2006
+23.11.2006
+28.11.2006
+12.12.2006
 
 17.11.2006
 22.03.2007
@@ -3311,22 +3303,16 @@ n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2,
 
 31.08.2010
 
-26.09.2010
-15.10.2010
-19.11.2010
-
-01.01.2011
-14.12.2010
-18.01.2011
-
-19.11.2010
-27.01.2011
-
-18.01.2011
-29.03.2011
 Source SILGENEVE PUBLIC, 48
 
 rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+91. n.t. : 107/2 phr. 1, 210/2, 228A/3c
+92. n.t. : 230A/3, 230A/4
+93. n. : 177G;
+n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2,
+44/3, 45
+94. n.t. : section 3 du chap. II du titre IV, 200
+95. n. : 47/6; n.t. : 47/5
 96. n. : 26A, 32B, 91/5; n.t. : 32A; a. : 92
 97. n. : 2/n; n.t. : 230A/6
 98. n. : (d. : 107/2c >> 107/2d) 107/2c,
@@ -3377,19 +3363,23 @@ a. : 2/e, 173A, 203/7, 208/2
 114. n. : 106/5, (d. : 107/2-4 >> 107/3-5)
 107/2, (d. : 108/1-2 >> 108/2-3) 108/1;
 n.t. : 106/2, 107A/1, 109/1, 115
-115. n. : 145/2, 145/3, 145/4, 145/5, 234/4;
-n.t. : 145 (note)
-116. n.t. : 2/i
-117. n.t. : 26/2 phr. 1; a. : 26/2b
-118. n.t. : 3 phr. 1
-119. n.t. : 97/6
-120. n. : (d. : 45/2-3 >> 45/3-4) 45/2;
-n.t. : 45/1
 
+26.09.2010
+15.10.2010
+19.11.2010
+
+01.01.2011
+14.12.2010
+18.01.2011
+
+19.11.2010
+27.01.2011
 10.02.2011
 14.04.2011
 27.05.2011
 
+18.01.2011
+29.03.2011
 12.04.2011
 16.06.2011
 27.09.2011
@@ -3450,24 +3440,17 @@ n.t. : 45/1
 
 29.08.2015
 
-29.01.2016
-
-30.03.2016
-
-22.04.2016
-22.04.2016
-02.06.2016
-03.06.2016
-03.11.2016
-
-18.06.2016
-01.01.2017
-27.08.2016
-27.08.2016
-14.01.2017
 Source SILGENEVE PUBLIC, 49
 
 rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+115. n. : 145/2, 145/3, 145/4, 145/5, 234/4;
+n.t. : 145 (note)
+116. n.t. : 2/i
+117. n.t. : 26/2 phr. 1; a. : 26/2b
+118. n.t. : 3 phr. 1
+119. n.t. : 97/6
+120. n. : (d. : 45/2-3 >> 45/3-4) 45/2;
+n.t. : 45/1
 121. n.t. : rectification selon 7C/1, B 2 05
 (58/2)
 122. n. : (d. : 107A/2-4 >> 107A/3-5)
@@ -3517,12 +3500,22 @@ n.t. : 10/1b
 147. n.t. : 72A/1 ch. IV, 72E, 97/5
 148. n. : section 11 du chap. II du titre IV,
 218
-149. n. : (d. : 127/2 >> 127/3) 127/2,
-(d. : 146/2 >> 146/3) 146/2, (d. : 153/2
->> 153/3) 153/2, 160/2;
-n.t. : 160/1
-150. n.t. : 2/j
-151. n. : 29/3; n.t. : 27B/2a, 31, 107A/1
+
+29.01.2016
+
+30.03.2016
+
+22.04.2016
+22.04.2016
+02.06.2016
+03.06.2016
+03.11.2016
+
+18.06.2016
+01.01.2017
+27.08.2016
+27.08.2016
+14.01.2017
 
 20.11.2016
 
@@ -3603,15 +3596,27 @@ n.t. : 160/1
 13.05.2023
 29.04.2023
 18.11.2023
-
-25.01.2024
-
-23.03.2024
-
-25.01.2024
-22.03.2024
-
-23.03.2024
-22.03.2024
-
 Source SILGENEVE PUBLIC, 50
+
+rsGE B 1 01: Loi portant règlement du Grand Conseil de la République et canton de Genève (LRGC)
+149. n. : (d. : 127/2 >> 127/3) 127/2,
+(d. : 146/2 >> 146/3) 146/2, (d. : 153/2
+>> 153/3) 153/2, 160/2;
+n.t. : 160/1
+150. n.t. : 2/j
+151. n. : 115B; n.t. : 107A/3, 107A/5
+152. n. : 29/3; n.t. : 27B/2a, 31, 107A/1
+
+25.01.2024
+
+23.03.2024
+
+25.01.2024
+29.02.2024
+22.03.2024
+
+23.03.2024
+11.05.2024
+22.03.2024
+
+Source SILGENEVE PUBLIC, 51
