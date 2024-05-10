@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2022-04-30"
-source: "https://www.lexfind.ch/tolv/220731/fr"
+version: "2024-05-11"
+source: "https://www.lexfind.ch/tolv/247607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPM
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 avril 2022
+Dernières modifications au 11 mai 2024
 
 Loi sur la protection des
 monuments, de la nature et des
@@ -89,6 +89,13 @@ Art. 6
 Droit de visite
 Les représentants de l’autorité compétente peuvent visiter et examiner, moyennant un avertissement préalable
 donné en temps utile, tout immeuble visé à l’article 4.
+Art. 6A(46) Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse (ISOS)
+1 L’avis du canton, requis conformément à l’article 5 de la loi fédérale sur la protection de la nature et du
+paysage, du 1er juillet 1966, est donné après consultation des communes, de la commission des monuments,
+de la nature et des sites et des associations d’importance cantonale concernées.
+2 L’Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse est pris en compte dans
+la planification, au sens de l’article 11 de l’ordonnance fédérale concernant l’Inventaire fédéral des sites
+construits à protéger en Suisse, du 13 novembre 2019.
 
 Section 2
 
@@ -106,7 +113,7 @@ par :
 1° une autorisation de construire ou de démolir en force ou
 2° un plan localisé de quartier ou un plan de site, l’un et l’autre entrés en force depuis moins de cinq ans,
 elle est sans délai déclarée irrecevable.(27)
-3 Lorsqu’une procédure de mise à l’inventaire est ouverte, le propriétaire en est informé personnellement. (23)
+3 Lorsqu’une procédure de mise à l’inventaire est ouverte, le propriétaire en est informé personnellement.(23)
 4 Le département doit rendre sa décision 18 mois au plus tard après l’ouverture de la procédure d’inscription à
 l’inventaire, qui doit être menée avec diligence. En cas de dépassement de ce délai, un recours pour déni de
 justice peut être déposé auprès de la chambre administrative de la Cour de justice (35) par le propriétaire, la
@@ -132,20 +139,20 @@ Préavis communal
 dossier.
 3 Le silence de la commune vaut approbation sans réserve.
 Art. 9
+
 Effets
+Source SILGENEVE PUBLIC, 2
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 1 Les immeubles inscrits à l’inventaire doivent être maintenus et leurs éléments dignes d’intérêt préservés. Les
+
 articles 90, alinéa 1, et 93, alinéas 1, 2 et 4, de la loi sur les constructions et les installations diverses, du 14 avril
 1988, sont applicables par analogie aux travaux exécutés dans ces immeubles. Restent réservés les cas
 d’intérêt public.(41)
 2 Toute personne qui envisage d’exécuter des travaux sur un immeuble porté à l’inventaire doit annoncer son
 intention en temps utile à l’autorité compétente.(17)
 3 Pendant l’enquête, aucun travail ne peut être exécuté sur un immeuble porté à l’inventaire. (17)
-
-Source SILGENEVE PUBLIC, 2
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 4 Sous réserve de l’ouverture d’une procédure en vue de mesures de classement dans un délai de 3 mois dès
-
 la date de réception de l’annonce des travaux projetés, ceux-ci sont libérés de la restriction résultant de l’alinéa
 3, à moins qu’ils ne soient soumis à autorisation.(21)
 5 Lorsque les travaux annoncés, qui ne sont pas soumis à autorisation, n’ont pas été exécutés ou entrepris
@@ -196,10 +203,14 @@ Effets
 y compris en cas de recours, mais au maximum pendant un délai de 3 ans, le propriétaire ne peut apporter
 aucun changement à l'état primitif ou à la destination de l'immeuble sans l'autorisation de l'autorité compétente.
 Le recours dirigé contre la décision d'irrecevabilité prononcée en application de l'article 10, alinéa 3, ne produit
-pas cet effet. Le délai de 3 ans est interrompu en cas de recours du propriétaire.(23)
+pas cet effet. Le délai de 3 ans est interrompu en cas de recours du propriétaire. (23)
 2 De simples travaux ordinaires d’entretien sont assimilés à une modification de l’immeuble.
 Art. 14
+
 Préavis communal
+Source SILGENEVE PUBLIC, 3
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Le préavis communal est requis selon les modalités prescrites à l’article 8, dont les dispositions sont applicables
 par analogie.
 Art. 15
@@ -207,11 +218,7 @@ Protection
 1 L’immeuble classé ne peut, sans l’autorisation du Conseil d’Etat, être démoli, faire l’objet de transformations
 importantes ou d’un changement dans sa destination.(20)
 2 Sont assimilés à la démolition le déplacement et l’enlèvement de parties de l’immeuble.
-Source SILGENEVE PUBLIC, 3
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 3 Les simples travaux ordinaires d’entretien et les transformations de peu d’importance peuvent être autorisés
-
 par l’autorité compétente, pour autant qu’ils aient fait l’objet d’un préavis favorable de la part de la Commission
 des monuments, de la nature et des sites et d’une demande d’autorisation ordinaire au sens de l’article 3, alinéa
 1, de la loi sur les constructions et installations diverses, à l’exclusion des procédures accélérées prévues à
@@ -262,8 +269,14 @@ suivants de la présente loi ou en vertu d'autres prescriptions légales. (30)
 2 Les subsides alloués peuvent être réduits ou supprimés lorsque les travaux ont été exécutés de manière non
 conforme aux conditions prescrites.
 Art. 23
+
 Délégation de compétence
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 1 L’Etat peut confier, sous son contrôle, la conservation, l’entretien et la restauration d’immeubles classés aux
+
 communes, ainsi qu’à des personnes physiques ou morales poursuivant, par pur idéal, les buts définis à l’article
 1.
 2 Il peut accorder des subventions pour couvrir les frais résultant de cette tâche.
@@ -273,11 +286,7 @@ Section 5
 Acquisition par les communes et l’Etat
 
 Art. 24(11) Droit de préemption
-Source SILGENEVE PUBLIC, 4
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 1 La commune du lieu de situation, subsidiairement le canton, bénéficie d’un droit de préemption légal sur les
-
 immeubles classés et les biens incamérés lorsque leur propriétaire entend les aliéner à titre onéreux. Mention
 de ce droit est faite au registre foncier.(42)
 Procédure – Avis
@@ -290,7 +299,7 @@ Droit d’être entendu
 interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir
 la possibilité de faire valoir leurs moyens.
 Décision
-4 Dans le délai de 60 jours à compter de la date du dépôt de l’acte à l'office du registre foncier(43), la commune
+4 Dans le délai de 60 jours à compter de la date du dépôt de l’acte à l'office du registre foncier (43), la commune
 notifie, de manière séparée, aux parties liées par l’acte, sa décision soit de renoncer à l’exercice du droit de
 préemption, soit d’acquérir aux prix et conditions fixés dans l’acte. Elle avise simultanément le Conseil d’Etat
 de sa détermination.
@@ -337,16 +346,17 @@ Art. 28
 par des particuliers
 1 Nul ne peut, sans l’autorisation de l’autorité compétente, procéder à des recherches archéologiques sur
 territoire genevois.
+Source SILGENEVE PUBLIC, 5
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 2 La délivrance d’une telle autorisation ne confère pas de droit sur les objets découverts.
+
 Art. 29
 Participation financière
 1 L’Etat peut participer financièrement aux frais de recherches archéologiques autorisées conformément à la
 présente loi.
 2 Les subsides alloués peuvent être réduits ou supprimés lorsque les travaux ont été exécutés de manière non
 conforme aux conditions prescrites.
-Source SILGENEVE PUBLIC, 5
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Art. 30
 Droit de visite
 Les représentants de l’autorité compétente peuvent visiter et examiner en tout temps les travaux entrepris par
@@ -408,6 +418,9 @@ Cours d’eau
 b) la modification ou la suppression de cours d’eau, de leur fond, de leurs rives ou de leurs abords immédiats,
 ainsi que d’étangs, de marais, ruisseaux et anciens lits de cours d’eau qui sont le siège d’associations
 végétales naturelles, telles que roselières et jonchères;
+Source SILGENEVE PUBLIC, 6
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Dépôts de matériaux, déchets et détritus
 c) l’établissement de dépôts de matériaux, déchets ou détritus;
 Gravières et exploitations assimilées
@@ -416,9 +429,6 @@ Produits chimiques
 e) l’emploi de produits chimiques (engrais, pesticides, insecticides, herbicides) s’il nuit à l’équilibre biologique;
 f) (19)
 Tentes, véhicules et habitations mobiles
-Source SILGENEVE PUBLIC, 6
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 g) l’installation de tentes, de véhicules habitables ou d’habitations mobiles, ainsi que l’aménagement
 d’emplacements destinés à les recevoir;
 Circulation
@@ -452,7 +462,7 @@ c) les cheminements ouverts au public ainsi que les voies d’accès à un site 
 d) les réserves naturelles.
 3 A défaut d’autres règles fixées dans le plan de site ou son règlement, les articles 90, alinéa 1, et 93, alinéas
 1, 2 et 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables par
-analogie aux travaux exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.(41)
+analogie aux travaux exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public. (41)
 4 Les immeubles maintenus au sens de l’alinéa 2, lettre a, ne peuvent, sans l’autorisation du Conseil d’Etat, être
 démolis, transformés ou faire l’objet de réparations importantes. (17)
 5 Les dispositions nécessaires à l’aménagement ou à la conservation des différents secteurs des rives du lac,
@@ -470,20 +480,18 @@ monuments, de la nature et des sites, un projet de plan de site. Sur préavis du
 forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan
 formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 40.
 4 Le Conseil d’Etat est également tenu d’engager la procédure prévue à l’article 40, lorsqu’il est saisi d’un avantprojet joint à une demande émanant du Grand Conseil.
-Art. 39A(27)
 Art. 40(13) Procédure d’adoption
+Source SILGENEVE PUBLIC, 7
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Enquête publique
 1 Le projet de plan de site est soumis à une enquête publique d’au moins 30 jours annoncée par voie de
+
 publication dans la Feuille d’avis officielle et d’affichage dans la commune. Des avis personnels sont envoyés
 sous pli recommandé aux propriétaires des terrains compris dans le périmètre lorsque le nombre des
 communications individuelles n’excède pas 50.
 Observations
-Source SILGENEVE PUBLIC, 7
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
-2 Pendant la durée de l’enquête publique, chacun peut prendre connaissance
-
-du projet à la mairie ou au
+2 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au
 département compétent et adresser à ce dernier ses observations.
 Préavis communal
 3 Simultanément à l’ouverture de l’enquête publique, le département transmet à la commune le projet de plan
@@ -535,7 +543,11 @@ Art. 41
 Expropriation
 1 L’expropriation des droits nécessaires à la réalisation des buts énoncés à l’article 38, lettres c et d, prévus par
 un plan de site, peut être proposée par le Conseil d’Etat. La loi sur l’expropriation est applicable.
+Source SILGENEVE PUBLIC, 8
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 2 Le droit d’expropriation appartient à l’Etat. Le Conseil d’Etat peut cependant l’exercer au profit de la commune
+
 du lieu de situation ou d’autres personnes physiques ou morales poursuivant par pur idéal les buts énoncés à
 l’article 1.
 
@@ -549,15 +561,11 @@ Protection générale
 
 (44)
 
-Source SILGENEVE PUBLIC, 8
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
-
 Art. 41A(44) Définition
 1 Sont protégés conformément à la présente loi les ouvrages souterrains dignes de protection liés aux
 anciennes fortifications de Genève.
 2 Constitue un ouvrage souterrain lié aux anciennes fortifications, au sens de l’alinéa premier, tout tunnel, toute
-galerie dite d’écoute ou de contre-mines, tout boyau et toute casemate construits du XVIe au XVIIIe siècle dans
+galerie dite d’écoute ou de contre-mines, tout boyau et toute casemate construits du XVI e au XVIIIe siècle dans
 le cadre des chantiers de fortification de la ville de Genève.
 Art. 41B(44) Attributions
 1 Dans les limites de l’article 667 du code civil suisse, les ouvrages souterrains liés aux anciennes fortifications
@@ -602,7 +610,12 @@ Art. 41G(44) Valorisation et utilisation
 1 Le département promeut l’intérêt patrimonial des ouvrages souterrains dignes de protection en favorisant
 notamment une large diffusion à visée pédagogique. Il encourage toute mesure visant à rendre les ouvrages
 souterrains dignes de protection accessibles auprès du grand public.
-2 L’autorité compétente détermine dans chaque cas les modalités et les conditions d’accessibilité à ces
+Source SILGENEVE PUBLIC, 9
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
+2 L’autorité
+
+compétente détermine dans chaque cas les modalités et les conditions d’accessibilité à ces
 ouvrages.
 3 Le Conseil d’Etat peut confier, sous sa surveillance, certaines de ses missions à des personnes physiques ou
 morales poursuivant, par pur idéal, les buts définis à l’article 1.
@@ -610,9 +623,7 @@ morales poursuivant, par pur idéal, les buts définis à l’article 1.
 Section 3(44)
 
 Entretien
-Source SILGENEVE PUBLIC, 9
 
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Art. 41H(44) Principe
 1 Les travaux de conservation et d’entretien des ouvrages souterrains dignes de protection incombent à l’Etat.
 2 Les frais résultant des travaux de conservation et d’entretien nécessaires sont à la charge de l’Etat.
@@ -669,17 +680,16 @@ une autre mesure de protection du patrimoine;
 – à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des
 monuments, de la nature et des sites en raison de leur intérêt architectural ou historique.
 Art. 42D(26) Utilisation du crédit
+Source SILGENEVE PUBLIC, 10
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles.
 Art. 42E(41)
 Art. 42F Ayants droit(22)
 1 Les propriétaires d’immeubles qui ont déposé une demande d’autorisation de construire pour des travaux de
 rénovation peuvent demander l’octroi d’une subvention, jusqu’à l’ouverture du chantier.
-Source SILGENEVE PUBLIC, 10
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Procédure
 2 La procédure détaillée d’attribution est déterminée dans le règlement d’application de la présente loi.
-
 Art. 42G Modalités(22)
 1 Une subvention peut être accordée si les travaux concernés répondent aux buts définis à l'article 42A.
 2 La subvention accordée ne pourra pas être répercutée sur les loyers.
@@ -731,6 +741,9 @@ Art. 48
 Attributions et fonctionnement
 Le Conseil d’Etat fixe, par voie réglementaire, les attributions spécifiques et le mode de fonctionnement de la
 commission des monuments, de la nature et des sites.
+Source SILGENEVE PUBLIC, 11
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Art. 49(41) Rapport annuel
 Le rapport rédigé par la commission des monuments, de la nature et des sites conformément à l’article 14,
 alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est transmis au Conseil d’Etat et rendu
@@ -740,9 +753,6 @@ Chapitre VIII
 
 Mesures administratives, sanctions, recouvrement des amendes et
 des frais
-Source SILGENEVE PUBLIC, 11
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 
 Section 1
 
@@ -798,9 +808,14 @@ c) aux ordres donnés par l’autorité compétente dans les limites de la prés
 2 Il est tenu compte, dans la fixation de l’amende, du degré de gravité de l’infraction.
 3 Les amendes sont infligées par l’autorité compétente sans préjudice de plus fortes peines en cas de crimes
 ou délits ou de tous dommages-intérêts.
-4 L'action pénale se prescrit par 7 ans.(28)
+4 L'action pénale se prescrit par 7 ans. (28)
 Art. 57
+
 Procès-verbaux
+
+Source SILGENEVE PUBLIC, 12
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de
 veiller à l’observation de la présente loi.
 
@@ -812,12 +827,8 @@ Art. 58
 Frais des travaux d’office
 1 Les frais résultant de l’exécution des travaux d’office sont mis à la charge des intéressés par la notification
 d’un bordereau par l’autorité compétente.
-Source SILGENEVE PUBLIC, 12
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 2 Ce bordereau peut être frappé d’un recours conformément aux dispositions de la présente loi.
 3 La créance de l’Etat est productive d’intérêt au taux de 5% l’an à partir de la notification du bordereau.
-
 Art. 59
 Solidarité
 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées au paiement
@@ -858,7 +869,7 @@ Autorité de recours
 2 Le Tribunal administratif de première instance(35), dans sa composition prévue par l'article 143 de la loi sur les
 
 constructions et les installations diverses, du 14 avril 1988, connaît en première instance des recours contre
-les décisions prises en vertu de la présente loi ou de ses dispositions d'application, sous réserve de l'alinéa 3.(31)
+les décisions prises en vertu de la présente loi ou de ses dispositions d'application, sous réserve de l'alinéa 3. (31)
 Décisions du Conseil d’Etat et décisions en matière de droit de préemption et de mise à
 l’inventaire
 3 Le recours contre les décisions du Conseil d’Etat, contre la décision de la commune ou de l’Etat d’exercer son
@@ -870,21 +881,23 @@ Plan du site
 le Conseil d’Etat adopte un plan de site.
 5 La chambre administrative de la Cour de justice(35) peut entendre la commission des monuments, de la nature
 et des sites.
-Art. 63(27) Recours des communes et des associations
+Art. 63(27)
+
+Recours des communes et des associations
+Source SILGENEVE PUBLIC, 13
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Les communes et les associations d’importance cantonale et actives depuis plus de trois ans qui, aux termes
 de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la
 protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour
 recourir.
 
 Chapitre X
-Art. 64
 
 Dispositions finales et transitoires
 
+Art. 64
 Mention au registre foncier
-Source SILGENEVE PUBLIC, 13
-
-rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
 Les restrictions à la propriété foncière résultant de la présente loi peuvent faire l’objet d’une mention au registre
 foncier.
 Art. 65
@@ -934,14 +947,7 @@ n.t. : 46/2b
 7. n.t. : 40
 8. n.t. : 35/3
 9. n.t. : 40/6
-10. n.t. : 62/4 phr. 1, 62/4a-b
-11. n.t. : 24, 62/4b
-12. n. : 39A, (d. : 40/8-11 >> 40/9-12) 40/8;
-n.t. : 40/1, 40/6-7
-13. n.t. : 40
-14. n. : 56/4
-15. n.t. : 46/2c
-16. n.t. : 40/6, 62-63
+10. n.t. : 62/4 phr. 1, 62/4a, 62/4b
 
 Date
 d'adoption
@@ -967,13 +973,6 @@ vigueur
 
 24.06.1982
 14.10.1982
-12.09.1985
-18.09.1987
-14.04.1988
-06.05.1988
-09.04.1992
-11.02.1993
-29.04.1993
 
 21.08.1982
 11.12.1982
@@ -983,33 +982,38 @@ vigueur
 11.06.1988
 02.07.1988
 13.06.1992
-17.04.1993
-26.06.1993
 
-23.01.1998
-05.11.1998
-17.12.1998
-11.06.1999
+12.09.1985
+18.09.1987
+14.04.1988
+06.05.1988
+09.04.1992
 
-21.03.1998
-31.12.1998
-27.02.1999
-01.01.2000
 Source SILGENEVE PUBLIC, 14
 
 rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
-17. n. : (d. : 7/2-4 >> 7/4-6) 7/2-3, 7/7-8,
+11. n.t. : 24, 62/4b
+12. n. : 39A, (d. : 40/8-11 >> 40/9-12) 40/8;
+n.t. : 40/1, 40/6, 40/7
+13. n.t. : 40
+14. n. : 56/4
+15. n.t. : 46/2c
+16. n.t. : 40/6, 62, 63
+17. n. : (d. : 7/2-4 >> 7/4-6) 7/2, 7/3, 7/7, 7/8,
 (d. : 9/1-4 >> 9/2-5) 9/1,
 (d. : 38/3 >> 38/4) 38/3, 68/2;
 n.t. : 1/b, 4
 18. n. : 39A/4; n.t. : 39A/1, 7/1
 19. a. : 36/2f
 20. n. : 15/4; n.t. : 15/1, 15/3, 17/1
-21. n. : 10/3, 12/5, chap. XI, 70-77;
-n.t. : 5/2, 7/3-5, 9/4-5, 12/4, 13/1;
+21. n. : 10/3, 12/5, chap. XI, 70, 71, 72, 73,
+74, 75, 76, 77;
+n.t. : 5/2, 7/3, 7/4, 7/5, 9/4, 9/5, 12/4,
+13/1;
 a. : 68
 22. n. : section 1 du chap. VI, section 2 du
-chap. VI, 42A-42H
+chap. VI, 42A, 42B, 42C, 42D, 42E, 42F,
+42G, 42H
 23. n. : (d. : 7/2-8 >> 7/3-9) 7/2;
 n.t. : 10/3, 13/1
 24. a. : 39
@@ -1045,8 +1049,22 @@ VA, 41H, 41I, 41J;
 n.t. : 1/a
 45. n. : 38/5
 
+11.02.1993
+29.04.1993
+
+17.04.1993
+26.06.1993
+
+23.01.1998
+05.11.1998
+17.12.1998
+11.06.1999
 16.03.2000
 
+21.03.1998
+31.12.1998
+27.02.1999
+01.01.2000
 13.03.2000
 
 19.05.2000
@@ -1124,5 +1142,13 @@ n.t. : 1/a
 25.02.2022
 
 30.04.2022
-
 Source SILGENEVE PUBLIC, 15
+
+rsGE L 4 05: Loi sur la protection des monuments, de la nature et des sites (LPMNS)
+46. n. : 6A
+
+01.03.2024
+
+11.05.2024
+
+Source SILGENEVE PUBLIC, 16
