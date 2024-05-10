@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 40"
 title: "Loi sur la médiation administrative"
 lang: "fr"
-version: "2023-03-25"
-source: "https://www.lexfind.ch/tolv/229639/fr"
+version: "2024-05-11"
+source: "https://www.lexfind.ch/tolv/239442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31987"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 1 40: Loi sur la médiation administrative(1) (LMéd-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 mars 2023
+Dernières modifications au 11 mai 2024
 
 Loi sur la médiation
 administrative
@@ -71,18 +71,24 @@ nécessaire à son fonctionnement.(1)
 cas d’empêchement du médiateur.
 Art. 5
 Election
-1 Le médiateur et son suppléant sont élus au système majoritaire pour une durée de 5 ans par le Grand Conseil
-après consultation du Conseil d'Etat.
+1 La médiatrice ou le médiateur est élu au système majoritaire pour une durée de 5 ans par le Grand Conseil,
+après consultation du Conseil d’Etat.(4)
 2 L’article 107A et les dispositions relatives aux élections de la loi portant règlement du Grand Conseil de la
 République et canton de Genève, du 13 septembre 1985, sont applicables.
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 1 40: Loi sur la médiation administrative(1) (LMéd-GE)
-3 Le médiateur et son suppléant entrent en fonction le 1 er décembre de l’année du renouvellement du Grand
+3 La médiatrice ou le médiateur entre en fonction le
 
-Conseil.(1)
+1er décembre de l’année du renouvellement du Grand
+
+Conseil.
 4 En cas de vacance, une élection complémentaire est organisée dans les plus brefs délais pour la fin de la
 période de 5 ans.
+5 En cas d’empêchement durable de la médiatrice ou du médiateur, le bureau du Grand Conseil peut désigner
+une personne pour occuper cette fonction par intérim.(4)
+(4)
+
 Art. 6
 Eligibilité
 Est éligible toute personne qui, cumulativement :
@@ -90,21 +96,20 @@ a) a l’exercice des droits civils;
 b) est de nationalité suisse;
 c) est domiciliée dans le canton de Genève;
 d) dispose d’une connaissance approfondie de l’administration publique, d’une formation certifiée en
-médiation généraliste et d’une expérience professionnelle en matière de prévention et de règlement des
-conflits;(1)
+médiation généraliste reconnue par la Fédération suisse médiation (FSM) et d’une expérience
+professionnelle en matière de prévention et de règlement des conflits;(4)
 e) ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité
 et à l’honneur.
 Art. 7
 Incompatibilités
-1 Le mandat de médiateur est incompatible avec :
+1 Le mandat de médiatrice ou de médiateur est incompatible avec :(4)
 a) tout mandat public électif;
 b) toute autre activité lucrative;
 c) toute fonction dirigeante dans un parti politique.
 2 Le Grand Conseil peut autoriser des dérogations à cette règle.
-3 Le présent article ne s’applique pas au suppléant.
 Art. 8
 Serment
-Avant d'entrer en fonction, le médiateur et son suppléant prêtent le serment suivant devant le Grand Conseil :
+Avant d’entrer en fonction, la médiatrice ou le médiateur prête le serment suivant devant le Grand Conseil :(4)
 « Je jure ou je promets solennellement :
 d'exercer ma mission dans le respect des lois, avec honneur, compétence et humanité;
 de sauvegarder l'indépendance inhérente à ma mission;
@@ -118,10 +123,10 @@ Statut
 1 L'indépendance du bureau est garantie.
 2 Le bureau est rattaché administrativement à la chancellerie d’Etat qui lui attribue un budget de
 fonctionnement.(2)
-3 Le Conseil d’Etat fixe la rémunération du médiateur et de son suppléant.
-4 Le médiateur est soumis au statut de la fonction publique. (1)
-5 Le médiateur a la compétence d’engager le personnel du bureau, lequel est soumis au statut de la fonction
-publique.(1)
+3 Le Conseil d’Etat fixe la rémunération de la médiatrice ou du médiateur. (4)
+4 La médiatrice ou le médiateur relève du statut de la fonction publique. (4)
+5 La médiatrice ou le médiateur a la compétence d’engager le personnel du bureau, lequel relève du statut de
+la fonction publique.(4)
 Art. 10
 Tâches du médiateur
 1 Le médiateur assume toutes les tâches qui découlent des buts fixés à l'article 1 de la présente loi.
@@ -136,15 +141,15 @@ de donner des instructions.
 7 Le médiateur établit un rapport annuel de ses activités, à l'intention du Grand Conseil et du Conseil d'Etat.
 
 Chapitre III
+Art. 11
 
 Procédure
 
-Art. 11
 Saisine
-1 Le médiateur agit sur requête.(1)
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 1 40: Loi sur la médiation administrative(1) (LMéd-GE)
+1 Le médiateur agit sur requête.(1)
 2 Toute personne physique ou morale peut saisir le médiateur d'une requête orale ou écrite faisant apparaître
 
 son objet et l'identité de son auteur.
@@ -203,7 +208,6 @@ Art. 18
 Secret de fonction, secret professionnel et droit de refuser de témoigner
 1 Le médiateur est soumis au secret professionnel pour toutes les affaires qui lui sont confiées dans l'exercice
 de sa fonction ou dont il a connaissance dans l'exercice de celle-ci.
-
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 1 40: Loi sur la médiation administrative(1) (LMéd-GE)
@@ -228,8 +232,15 @@ Art. 21(3)
 
 Dispositions transitoires
 Modification du 27 janvier 2023
-Les mandats des personnes nommées à partir du 1 er décembre 2018 sont prolongés jusqu’au 30 novembre
+1 Les mandats des personnes nommées à partir du 1 er décembre 2018 sont prolongés jusqu’au 30 novembre
 2024.
+Modification du 29 février 2024
+2 Le mandat de la médiatrice ou du médiateur entré en fonction à partir du 1 er décembre 2024 prend fin le 30
+novembre 2028.(4)
+3 La nouvelle fixation de la rémunération de la médiatrice ou du médiateur, après l’entrée en vigueur de la
+modification du 29 février 2024, prend effet lors du mandat débutant le 1er décembre 2024.(4)
+4 La rémunération de la médiatrice ou du médiateur, suite à la nouvelle fixation au sens de l’alinéa 3, peut être
+inférieure à celle du médiateur en poste à la date de l’entrée en vigueur du présent alinéa. (4)
 
 RSG
 
@@ -242,6 +253,10 @@ Modifications :
 a. : 21
 2. n.t. : 9/2
 3. n. : 21
+4. n. : 5/5, 21/2, 21/3, 21/4;
+n.t. : 5/1, 5/3, 6/d, 7/1 phr. 1, 8 phr. 1,
+9/3, 9/4, 9/5;
+a. : 7/3
 
 Date
 d'adoption
@@ -259,8 +274,10 @@ vigueur
 
 21.11.2019
 27.01.2023
+29.02.2024
 
 17.10.2020
 25.03.2023
+11.05.2024
 
 Source SILGENEVE PUBLIC, 4
