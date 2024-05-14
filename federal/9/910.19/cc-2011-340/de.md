@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Verordnung vom 25. Mai 2011 über die Verwendung der Bezeichnungen «Berg» und «Alp» für landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel (Berg- und Alp-Verordnung, BAlV)"
 short: "BAlV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2011-340-20230901-de-xml-3.xml"
+version: "2024-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20240515/de/xml/fedlex-data-admin-ch-eli-cc-2011-340-20240515-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verwendung der Bezeichnungen<br>«Berg» und «Alp» fü
 
 (Berg- und Alp-Verordnung, BAlV)
 
-vom 25. Mai 2011 (Stand am 1. September 2023)
+vom 25. Mai 2011 (Stand am 15. Mai 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -262,7 +262,7 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^3]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
 [^4]: SR 912.1
 [^5]: SR 910.13
-[^6]: Fassung gemäss Anhang 9 Ziff. 12 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^6]: Fassung gemäss Anhang 9 Ziff. 12 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145). Die Berichtigung vom 15. Mai 2024 betrifft nur den französischen Text (AS 2024 214).
 [^7]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
 [^8]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5491).
 [^9]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6089).
