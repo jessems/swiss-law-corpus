@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NW"
 number: "841.14"
-title: "Vollzugsverordnung über die Regulierung von Steinwildbeständen"
+title: "Verordnung über die Regulierung von Steinwildbeständen"
 lang: "de"
-version: "2016-05-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/841.14/versions/1077/show_as_json"
+version: "2024-05-15"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/841.14/versions/1275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12116"
 format: "lexwork"
 ---
 
 841.14
 
-Vollzugsverordnung<br>über die Regulierung von Steinwildbeständen \*
+Verordnung<br>über die Regulierung von Steinwildbeständen \*
 
 (Kantonale Steinwildverordnung, kStWV)
 
-vom 02.06.2008 (Stand 01.05.2016)
+vom 02.06.2008 (Stand 15.05.2024)
 
 Der Regierungsrat von Nidwalden,
 
-gestützt auf Art. 64 der Kantonsverfassung sowie Art. 7 Abs. 3 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)[^1], in Ausführung von Art. 4 der eidgenössischen Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)[^2], Art. 11 der eidgenössischen Verordnung vom 30. April 1990 über die Regulierung von Steinbockbeständen (VRS)[^3] sowie Art. 49 des Einführungsgesetzes zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz, kJSG)[^4],
+gestützt auf Art. 64 Abs. 1 Ziff. 2 der Kantonsverfassung sowie Art. 7 Abs. 1 und Art. 7a Abs. 1 lit. a und Abs. 2 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)[^1], in Ausführung von Art. 4 und 4a der eidgenössischen Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)[^2] sowie Art. 49 des Einführungsgesetzes vom 17. Januar 2007 zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz, kJSG)[^3], \*
 
 beschliesst:
 
@@ -27,11 +27,11 @@ beschliesst:
 
 ###### § 1 \* Gegenstand
 
-<sup>1</sup> Diese Vollzugsverordnung regelt die Regulierung der Bestände des Steinwildes in den kantonalen Steinwildkolonien Pilatus, Brisen und Huetstock.
+<sup>1</sup> Diese Verordnung regelt die Regulierung der Bestände des Steinwildes in den kantonalen Steinwildkolonien Pilatus, Brisen und Huetstock-Gadmerflueh. \*
 
-###### § 2 \* Steinwildkolonie Huetstock
+###### § 2 \* Steinwildkolonie Huetstock-Gadmerflueh \*
 
-<sup>1</sup> Hegeabschüsse in der Steinwildkolonie Huetstock werden von der Wildhüterin oder dem Wildhüter vorgenommen.
+<sup>1</sup> Hegeabschüsse in der Steinwildkolonie Huetstock-Gadmerflueh nimmt die Wildhüterin oder der Wildhüter vor. \*
 
 ###### § 3 \* Einfangen, Umsiedeln
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>2</sup> Das Gesuch um Erteilung einer Spezialbewilligung ist auf amtlichem Formular jeweils bis spätestens 31. Mai beim Amt einzureichen.
 
-<sup>3</sup> Die Gesuchstellerin oder der Gesuchsteller hat unterschriftlich zu bestätigen, dass keine Verweigerungsgründe gemäss Art. 9 Abs. 2 kJSG[^5] vorliegen.
+<sup>3</sup> Die Gesuchstellerin oder der Gesuchsteller hat unterschriftlich zu bestätigen, dass keine Verweigerungsgründe gemäss Art. 9 Abs. 2 kJSG[^4] vorliegen.
 
 <sup>4</sup> Besteht begründeter Verdacht, dass die Angaben nicht stimmen, kann das Amt die Einreichung weiterer Unterlagen verlangen. Bis zur Klärung des Sachverhaltes wird die Teilnahme an der Auslosung verweigert; auf Verlangen erlässt das Amt eine Feststellungsverfügung.
 
@@ -105,9 +105,11 @@ beschliesst:
 
 ###### § 11 Patentabgabe
 
-<sup>1</sup> Die Patentabgabe für die Regulationsjagd beträgt Fr. 120.– (Grundtaxe). Sie ist im Anschluss an die Zuteilung des Steinwild-Abschusses zu bezahlen. \*
+<sup>1</sup> Die jagdberechtigten Personen haben eine Patentabgabe zu entrichten. Diese ergibt sich aus der Grundtaxe für die Jagdberechtigung und der Zusatzabgabe für das erlegte Steinwild. \*
 
-<sup>2</sup> Die Erlegerin oder der Erleger eines Steinwilds hat zusätzlich zur Grundtaxe folgende Patentabgabe zu entrichten: \*
+<sup>1a</sup> Die Grundtaxe beträgt Fr. 120.-. Deren Zahlung muss bis spätestens am 15. Juli nach erfolgter Auslosung beim Kanton eingegangen sein. Nach fristgerechter Zahlung stellt das Amt die Spezialbewilligung zum Abschuss eines Steinbocks oder einer Steingeiss aus. \*
+
+<sup>2</sup> Die Zusatzabgabe beträgt: \*
 
 - 1. für eine nicht milchtragende Geiss ab dem 3. Lebensjahr:
 - 2. für einen Bock im 3.–5. Lebensjahr:
@@ -115,13 +117,11 @@ beschliesst:
 - 4. für einen Bock im 9.–11. Lebensjahr:
 - 5. für einen Bock ab dem 12. Lebensjahr:
 
-<sup>3</sup> Gegen Entrichtung der Patentabgabe erhält die Erlegerin oder der Erleger das Wildbret und die Trophäe; § 20 und 21 bleiben vorbehalten.
+<sup>3</sup> Wurde Steinwild rechtmässig erlegt und wurde die Zusatzabgabe entrichtet, hat die jagdberechtigte Person Anrecht auf das Wildbret und die Trophäe; §§ 20 und 21 bleiben vorbehalten. \*
 
-<sup>4</sup> Erlegt die jagdberechtigte Person ein offensichtlich krankes oder verletztes Steinwild, kann das Amt die Patentabgabe ermässigen oder erlassen. Solche Abschüsse sind nur innerhalb der ausgelosten Kategorie gestattet. Anderes offensichtlich krankes Wild ist der Wildhüterin oder dem Wildhüter zu melden. \*
+<sup>4</sup> Offensichtlich krankes Wild ist der Wildhüterin oder dem Wildhüter zu melden. Erlegt die jagdberechtigte Person ein offensichtlich krankes oder verletztes Steinwild der ausgelosten Kategorie, kann das Amt die Zusatzabgabe ermässigen oder erlassen. \*
 
-###### § 12 \* Spezialbewilligung
-
-<sup>1</sup> Das Amt stellt die Berechtigung zum Abschuss eines Steinbocks beziehungsweise einer Steingeiss in der Form einer Spezialbewilligung aus.
+###### § 12 \* …
 
 ###### § 13 \* Ausbildungsverpflichtung
 
@@ -137,7 +137,7 @@ beschliesst:
 
 ###### § 15 Jagdzeit
 
-<sup>1</sup> Die Hege- und Regulationsjagd kann vom 1. September bis 31. Oktober ausgeübt werden; es bestehen keine Schontage.
+<sup>1</sup> Die Hege- und Regulationsjagd kann vom 1. August bis 30. November ausgeübt werden; es bestehen keine Schontage. \*
 
 ###### § 16 Hegeabschuss in den Kolonien
 
@@ -167,7 +167,7 @@ beschliesst:
 
 <sup>1</sup> Als Irrtumsabschuss gilt:
 
-- 1. Abschuss einer milchtragenden, nichtführenden Geiss;
+- 1. \* Abschuss einer milchtragenden Geiss;
 - 2. Abschuss eines Kitzes anstelle eines Bockes oder Geiss im 2. Lebensjahr;
 - 3. Abschuss eines Bockes oder einer Geiss, die nicht der bewilligten Altersklasse entsprechen;
 - 4. Abschuss einer Geiss im 2. Lebensjahr anstelle eines Bockes im 2. Lebensjahr;
@@ -190,7 +190,7 @@ beschliesst:
 
 ###### § 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement vom 5. April 1993 über die Regulierung des Bestandes von Steinwild[^6] wird aufgehoben.
+<sup>1</sup> Das Reglement vom 5. April 1993 über die Regulierung des Bestandes von Steinwild[^5] wird aufgehoben.
 
 ###### § 23 Inkrafttreten
 
@@ -221,6 +221,19 @@ A 2008, 1183
 | 22.03.2016 | 01.05.2016 | § 14 | totalrevidiert | A 2016, 528 |
 | 22.03.2016 | 01.05.2016 | § 19 Abs. 1 | geändert | A 2016, 528 |
 | 22.03.2016 | 01.05.2016 | § 21 Abs. 1 | geändert | A 2016, 528 |
+| 07.05.2024 | 15.05.2024 | Erlasstitel | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | Ingress | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 1 Abs. 1 | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 2 | Titel geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 2 Abs. 1 | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 11 Abs. 1 | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 11 Abs. 1a | eingefügt | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 11 Abs. 2 | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 11 Abs. 3 | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 11 Abs. 4 | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 12 | aufgehoben | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 15 Abs. 1 | geändert | 2024-013 |
+| 07.05.2024 | 15.05.2024 | § 20 Abs. 1, 1. | geändert | 2024-013 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -228,8 +241,13 @@ A 2008, 1183
 |---|---|---|---|---|
 | Erlass | 02.06.2008 | 15.06.2008 | Erstfassung | A 2008, 1183 |
 | Erlasstitel | 22.03.2016 | 01.05.2016 | geändert | A 2016, 528 |
+| Erlasstitel | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
+| Ingress | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
 | § 1 | 22.03.2016 | 01.05.2016 | totalrevidiert | A 2016, 528 |
+| § 1 Abs. 1 | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
 | § 2 | 22.03.2016 | 01.05.2016 | totalrevidiert | A 2016, 528 |
+| § 2 | 07.05.2024 | 15.05.2024 | Titel geändert | 2024-013 |
+| § 2 Abs. 1 | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
 | § 3 | 22.03.2016 | 01.05.2016 | totalrevidiert | A 2016, 528 |
 | § 4 Abs. 2 | 22.03.2016 | 01.05.2016 | geändert | A 2016, 528 |
 | Titel 2 | 22.03.2016 | 01.05.2016 | geändert | A 2016, 528 |
@@ -238,17 +256,24 @@ A 2008, 1183
 | § 9 | 22.03.2016 | 01.05.2016 | totalrevidiert | A 2016, 528 |
 | § 9a | 22.03.2016 | 01.05.2016 | eingefügt | A 2016, 528 |
 | § 11 Abs. 1 | 22.03.2016 | 01.05.2016 | geändert | A 2016, 528 |
+| § 11 Abs. 1 | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
+| § 11 Abs. 1a | 07.05.2024 | 15.05.2024 | eingefügt | 2024-013 |
 | § 11 Abs. 2 | 22.03.2016 | 01.05.2016 | geändert | A 2016, 528 |
+| § 11 Abs. 2 | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
+| § 11 Abs. 3 | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
 | § 11 Abs. 4 | 22.03.2016 | 01.05.2016 | geändert | A 2016, 528 |
+| § 11 Abs. 4 | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
 | § 12 | 22.03.2016 | 01.05.2016 | totalrevidiert | A 2016, 528 |
+| § 12 | 07.05.2024 | 15.05.2024 | aufgehoben | 2024-013 |
 | § 13 | 22.03.2016 | 01.05.2016 | totalrevidiert | A 2016, 528 |
 | § 14 | 22.03.2016 | 01.05.2016 | totalrevidiert | A 2016, 528 |
+| § 15 Abs. 1 | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
 | § 19 Abs. 1 | 22.03.2016 | 01.05.2016 | geändert | A 2016, 528 |
+| § 20 Abs. 1, 1. | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
 | § 21 Abs. 1 | 22.03.2016 | 01.05.2016 | geändert | A 2016, 528 |
 
 [^1]: SR 922.0
 [^2]: SR 922.01
-[^3]: SR 922.27
+[^3]: NG 841.1
 [^4]: NG 841.1
-[^5]: NG 841.1
-[^6]: NG 841.117; A 1993, 663
+[^5]: NG 841.117; A 1993, 663
