@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Ordonnance du 14 mars 1994 sur la construction et l'exploitation des bateaux et des installations pour le transport professionnel de voyageurs (Ordonnance sur la construction des bateaux, OCEB)"
 short: "OCEB"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20210201-fr-xml-2.xml"
+version: "2024-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20240515/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20240515-fr-xml-2.xml"
 format: "akn"
 ---
 
 747.201.7
 
-Ordonnance<br>sur la construction et l’exploitation<br>des bateaux et des installations des entreprises<br>publiques de navigation
+Ordonnance <br>sur la construction et l’exploitation des bateaux <br>et des installations pour le transport professionnel de voyageurs
 
-(Ordonnance sur la construction des bateaux, OCEB)**[^1]**
+(Ordonnance sur la construction des bateaux, OCEB)[^1]
 
-du 14 mars 1994 (Etat le 1<sup>er</sup> février 2021)
+du 14 mars 1994 (État le 15 mai 2024)
 
 Le Conseil fédéral suisse,
 
@@ -28,15 +28,15 @@ arrête:
 
 ###### Art. 1[^4] Objet
 
-<sup>1</sup> La présente ordonnance régit la construction et l’exploitation des bateaux et des installations d’infrastructure des entreprises publiques de navigation.
+<sup>1</sup> La présente ordonnance régit la construction et l’exploitation des bateaux et des installations d’infrastructure pour le transport professionnel de voyageurs.[^5]
 
-<sup>2</sup> Seuls les art. 5 à 14, 17 à 19, 21 à 40, 43, 44, al. 1 à 3, 45, al. 1 et 2, 45*a*, 46, 47, 48, al. 1, 49 à 51, 57 et 57*a*, ainsi que les dispositions d’exécution afférentes du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), s’appliquent à la construction, à l’équipement et à l’exploitation des bateaux à passagers des entreprises de navigation qui ne sont pas au bénéfice d’une concession fédérale.
+<sup>2</sup> Seuls les art. 5 à 14, 17 à 19, 21 à 40, 43, 44, al. 1 à 3, 45, al. 1 et 2, 45*a*, 46, 47, 48, al. 1, 49 à 51, 57, 57*a* et 57*b*, ainsi que les dispositions d’exécution afférentes du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), s’appliquent à la construction, à l’équipement et à l’exploitation des bateaux à passagers des entreprises de navigation qui ne sont pas au bénéfice d’une concession fédérale.[^6]
 
-<sup>3</sup> Seuls les art. 22, 27, al. 1 et 2, 28 à 36, 38 et 39 de la présente ordonnance et les dispositions d’exécution afférentes du DETEC ainsi que les art. 107 à 114, 124 et 131 à 140*a* de l’ordonnance du 8 novembre 1978 sur la navigation intérieure (ONI)[^5] s’appliquent à la construction, à l’équipement et à l’exploitation des bateaux destinés au transport professionnel de douze passagers au plus.
+<sup>3</sup> Seuls les art. 22, 27, al. 1 et 2, 28 à 36, 38 et 39 de la présente ordonnance et les dispositions d’exécution afférentes du DETEC ainsi que les art. 107 à 114, 124 et 131 à 140*a* de l’ordonnance du 8 novembre 1978 sur la navigation intérieure (ONI)[^7] s’appliquent à la construction, à l’équipement et à l’exploitation des bateaux destinés au transport professionnel de douze passagers au plus.
 
 <sup>4</sup> Les conventions internationales et les prescriptions afférentes sont réservées.
 
-###### Art. 2[^6] Définitions
+###### Art. 2[^8] Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
@@ -52,15 +52,15 @@ Au sens de la présente ordonnance, on entend par:
 
 ###### Art. 3 Surveillance
 
-<sup>1</sup> L’OFT est l’autorité de surveillance des entreprises de navigation qui sont au bénéfice d’une concession fédérale.[^7]
+<sup>1</sup> L’OFT est l’autorité de surveillance des entreprises de navigation qui sont au bénéfice d’une concession fédérale.[^9]
 
 <sup>2</sup> Les autorités cantonales compétentes surveillent les entreprises de navigation n’ayant pas de concession fédérale.
 
-###### Art. 4 Emoluments
+###### Art. 4 Émoluments
 
-L’OFT[^8] perçoit des émoluments conformément à l’ordonnance du 1<sup>er</sup> juillet 1987 sur les émoluments relatifs aux tâches de l’Office fédéral des transports[^9].
+L’OFT[^10] perçoit des émoluments conformément à l’ordonnance du 1<sup>er</sup> juillet 1987 sur les émoluments relatifs aux tâches de l’Office fédéral des transports[^11].
 
-###### Art. 5[^10] Devoir de diligence
+###### Art. 5[^12] Devoir de diligence
 
 <sup>1</sup> La planification, le calcul, la construction et la maintenance des bateaux et des installations d’infrastructure doivent respecter les dispositions de la présente ordonnance et de ses dispositions d’exécution et se dérouler dans les règles de l’art et sous la direction de spécialistes.
 
@@ -70,7 +70,7 @@ L’OFT[^8] perçoit des émoluments conformément à l’ordonnance du 1<sup>er
 
 <sup>4</sup> La preuve doit pouvoir être apportée que les matériaux dont sont faites les pièces essentielles à la sécurité possèdent les qualités propres à assurer un bon fonctionnement.
 
-###### Art. 5a[^11] Experts
+###### Art. 5a[^13] Experts
 
 <sup>1</sup>
 
@@ -78,6 +78,7 @@ Peuvent être consultées en tant qu’experts uniquement les personnes physique
 
 - a. qui, dans le domaine à examiner, ont accompli une formation ou suivi une formation continue adaptée à la complexité et à l’importance du projet sur le plan de la sécurité;
 - b. qui ont conçu, construit ou monté sur des bateaux des installations ou des sous-systèmes comparables aux installations ou aux sous-systèmes à inspecter, ou inspecté et expertisé elles-mêmes de tels installations ou sous-systèmes;
+- b<sup>bis</sup>.[^14] qui ont une connaissance approfondie des prescriptions en la matière et des règles de l’art telles que les normes, les règlements et les règles techniques, et
 - c. qui sont indépendantes.
 
 <sup>2</sup>
@@ -90,22 +91,22 @@ Une personne est réputée indépendante:
 
 <sup>3</sup> Des personnes morales peuvent exercer la fonction d’experts à condition qu’elles emploient des experts qui satisfont aux conditions énoncées à l’al. 1.
 
-###### Art. 6[^12] Prise en compte d’autres intérêts
+###### Art. 6[^15] Prise en compte d’autres intérêts
 
 <sup>1</sup> L’aménagement du territoire, la protection de l’environnement, de la nature et du paysage doivent être pris en considération lors de la planification, de la construction, de l’exploitation et de la maintenance des installations d’infrastructure.
 
-<sup>2</sup> Les besoins des personnes handicapées doivent être intégrés de manière appropriée dans la planification, la construction et l’exploitation des bateaux et des installations d’infrastructure.
+<sup>2</sup> Les besoins des personnes handicapées doivent être intégrés dans la planification, la construction et l’exploitation des bateaux et des installations d’infrastructure en tenant compte du principe de proportionnalité. Il s’agit notamment de respecter les exigences fonctionnelles au sens du chap. 2 de l’ordonnance du 12 novembre 2003 sur les aménagements visant à assurer l’accès des personnes handicapées aux transports publics (OTHand)[^16]. Le DETEC spécifie ces exigences dans les dispositions d’exécution édictées en vertu de l’art. 55 de la présente ordonnance et de l’art. 8 OTHand.[^17]
 
-###### Art. 7[^13] Prescriptions complémentaires
+###### Art. 7[^18] Prescriptions complémentaires
 
 En l’absence de prescriptions contraires dans la présente ordonnance et dans ses dispositions d’exécution, sont applicables:
 
-- a. à la construction, à l’exploitation et à la maintenance des parties électriques des bateaux et des installations d’infrastructure: la législation fédérale en matière d’électricité, notamment l’ordonnance du 7 novembre 2001 sur les installations à basse tension[^14];
-- b. à l’utilisation d’appareils à air comprimé et de chaudières à vapeur: l’ordonnance du 15 juin 2007 relative à l’utilisation des équipements sous pression[^15];
-- c. aux moteurs: l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses[^16];
-- d. à l’équipement des bateaux en feux et appareils sonores: l’ONI[^17].
+- a. à la construction, à l’exploitation et à la maintenance des parties électriques des bateaux et des installations d’infrastructure: la législation fédérale en matière d’électricité, notamment l’ordonnance du 7 novembre 2001 sur les installations à basse tension[^19];
+- b. à l’utilisation d’appareils à air comprimé et de chaudières à vapeur: l’ordonnance du 15 juin 2007 relative à l’utilisation des équipements sous pression[^20];
+- c.[^21] aux moteurs: l’ordonnance du 14 octobre 2015 sur les moteurs de bateaux[^22];
+- d. à l’équipement des bateaux en feux et appareils sonores: l’ONI[^23].
 
-###### Art. 8[^18] Dérogations
+###### Art. 8[^24] Dérogations
 
 <sup>1</sup> Exceptionnellement, l’autorité compétente peut ordonner des mesures qui dérogent à la présente ordonnance, si cela permet d’éviter que des personnes ou des choses ne soient mises en danger.
 
@@ -122,7 +123,7 @@ Elle peut accorder des dérogations dans des conditions d’exploitation simples
 
 L’autorité compétente peut renoncer, en partie ou en totalité, à inspecter des éléments de construction ou les matières utilisées si le requérant dispose d’une attestation valable, établie par une autorité suisse ou étrangère ou encore par un service d’homologation ou de certification reconnu.
 
-###### Art. 10[^19] Tâches et compétences de l’autorité de surveillance
+###### Art. 10[^25] Tâches et compétences de l’autorité de surveillance
 
 <sup>1</sup> L’autorité compétente surveille la construction, l’exploitation et la maintenance des bateaux et des installations d’infrastructure en fonction des risques.
 
@@ -139,37 +140,37 @@ Si les mesures prises par l’entreprise de navigation ne suffisent pas pour gar
 
 <sup>5</sup> Elle peut restreindre ou interdire avec effet immédiat l’exploitation, retirer un permis de navigation ou fermer une installation d’infrastructure si la sécurité des personnes ou des biens ou la protection de l’environnement l’exigent.
 
-###### Art. 11[^20] Collaboration
+###### Art. 11[^26] Collaboration
 
 <sup>1</sup> Les entreprises de navigation fournissent en tout temps aux représentants de l’autorité compétente les informations et documents pertinents et leur donnent libre accès aux bateaux et aux installations d’infrastructure.
 
 <sup>2</sup> Dans leurs activités d’inspection et de contrôle, elles assistent gratuitement les représentants de l’autorité compétente et les experts mandatés par celle-ci.
 
-###### Art. 12[^21] Responsabilité des entreprises de navigation
+###### Art. 12[^27] Responsabilité des entreprises de navigation
 
 Les entreprises de navigation veillent à ce que les bateaux et les installations d’infrastructure soient construits conformément aux prescriptions, exploités en toute sécurité et entretenus.
 
-###### Art. 13[^22] Organisation de l’exploitation
+###### Art. 13[^28] Organisation de l’exploitation
 
 L’organisation de l’exploitation doit correspondre aux caractéristiques des entreprises de navigation ainsi qu’à l’état technique des bateaux, des installations de propulsion, des moteurs auxiliaires, des vecteurs d’énergie utilisés et des installations d’infrastructure, et elle doit garantir la maintenance.
 
-###### Art. 14[^23] Prescriptions d’exploitation
+###### Art. 14[^29] Prescriptions d’exploitation
 
 Les entreprises de navigation édictent les prescriptions d’exploitation nécessaires.
 
-###### Art. 15[^24] Obligation d’annoncer incombant aux entreprises publiques de navigation
+###### Art. 15[^30] Obligation d’annoncer incombant aux entreprises publiques de navigation
 
 <sup>1</sup> Les entreprises publiques de navigation renseignent régulièrement l’OFT sur l’état de leurs bateaux et de leurs installations d’infrastructure. Le DETEC édicte des prescriptions sur le genre, l’ampleur et le calendrier des renseignements à fournir.
 
-<sup>2</sup> Pour le reste, l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^25] est applicable.
+<sup>2</sup> Pour le reste, l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^31] est applicable.
 
-# Chapitre 2[^26] Approbation des plans
+# Chapitre 2[^32] Approbation des plans
 
 ## Section 1 Installations d’infrastructure
 
 ###### Art. 16 Principe
 
-Les art. 18 et 18*m* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^27] et les dispositions de l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires[^28] s’appliquent à la procédure d’approbation des plans des installations servant exclusivement ou principalement à l’exploitation d’une entreprise publique de navigation ainsi qu’à la procédure applicable aux installations de tiers (installations annexes).
+Les art. 18 et 18*m* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^33] et les dispositions de l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires[^34] s’appliquent à la procédure d’approbation des plans des installations servant exclusivement ou principalement à l’exploitation d’une entreprise publique de navigation ainsi qu’à la procédure applicable aux installations de tiers (installations annexes).
 
 ###### Art. 16a Installations d’infrastructure destinées au ravitaillement et au stockage de vecteurs d’énergie spéciaux
 
@@ -197,7 +198,7 @@ Pour chaque bateau, il y a lieu de prouver, moyennant un rapport de sécurité:
   - 1. à garantir la sécurité de l’exploitation, et
   - 2. à être entretenues et contrôlées facilement.
 
-<sup>4</sup> Le DETEC définit l’étendue des documents supplémentaires à joindre à la demande d’approbation des plans.
+<sup>4</sup> Le DETEC définit l’étendue des documents à joindre à la demande d’approbation des plans dans les dispositions d’exécution édictées en vertu de l’art. 55.[^35]
 
 <sup>5</sup> L’autorité compétente peut exiger du requérant qu’il fasse examiner tout ou partie des documents par un expert.
 
@@ -211,24 +212,22 @@ Pour chaque bateau, il y a lieu de prouver, moyennant un rapport de sécurité:
 
 <sup>2</sup> Le requérant peut demander à être dispensé de l’obligation de faire examiner le rapport de sécurité par un expert. L’autorité compétente prend sa décision en tenant compte des risques inhérents au vecteur d’énergie spécial concerné. Elle accepte la demande s’il est probable que faire examiner le rapport par un expert ne permettra pas de mieux prévenir des erreurs ayant des conséquences sur la sécurité.
 
-###### Art. 17b Chaudières à vapeur et installations à air comprimé
-
-<sup>1</sup>
+###### Art. 17b[^36] Chaudières à vapeur et installations à air comprimé
 
 L’entreprise de navigation est tenue de présenter à l’autorité compétente:
 
-- a. pour les chaudières à vapeur prévues pour la propulsion de bateaux ou pour faire fonctionner des moteurs auxiliaires à bord: une analyse de risques et une déclaration du fabricant de laquelle il appert que l’installation répond aux exigences essentielles de sécurité définies à l’annexe I de la directive 97/23/CE[^29] ou d’une prescription aux exigences comparables; la partie de l’installation pour laquelle la conformité a été constatée ne doit pas être prise en compte dans l’analyse des risques;
-- b. pour les installations à air comprimé auxquelles s’applique la directive 97/23/CE: une analyse des risques et une déclaration du fabricant de laquelle il appert que l’installation à air comprimé respecte les dispositions de ladite directive.
+- a. pour les chaudières à vapeur prévues pour la propulsion de bateaux ou pour faire fonctionner des moteurs auxiliaires à bord: une analyse de risques et une déclaration du fabricant de laquelle il appert que l’installation répond aux exigences essentielles de sécurité définies dans l’ordonnance du 25 novembre 2015 sur les équipements sous pression[^37]; la partie de l’installation pour laquelle la conformité a été constatée ne doit pas être prise en compte dans l’analyse des risques;
+- b. pour les installations à air comprimé qui entrent dans le champ d’application de l’ordonnance sur les équipements sous pression: une analyse des risques et une déclaration du fabricant de laquelle il appert que l’installation à air comprimé respecte les dispositions de ladite ordonnance.
 
 # Chapitre 3 Autorisation d’exploiter
 
-###### Art. 18[^30] Principe
+###### Art. 18[^38] Principe
 
 Un bateau ne peut être mis en service et exploité qu’avec une autorisation de l’autorité compétente. Pour les constructions et installations d’infrastructure des entreprises publiques de navigation, l’OFT détermine, en approuvant les plans, si l’autorisation d’exploiter visée à l’art. 20 est nécessaire.
 
-###### Art. 18a[^31] Inspection en vue de l’octroi du permis de navigation
+###### Art. 18a[^39] Inspection en vue de l’octroi du permis de navigation
 
-Dans le cadre de l’octroi du permis de navigation conformément à l’art. 96 ONI[^32], l’autorité compétente vérifie que le bateau répond aux exigences de la présente ordonnance et de ses dispositions d’exécution ainsi qu’aux dispositions applicables de l’ONI.
+Dans le cadre de l’octroi du permis de navigation conformément à l’art. 96 ONI[^40], l’autorité compétente vérifie que le bateau répond aux exigences de la présente ordonnance et de ses dispositions d’exécution ainsi qu’aux dispositions applicables de l’ONI.
 
 ###### Art. 19 Bateaux
 
@@ -236,15 +235,15 @@ Dans le cadre de l’octroi du permis de navigation conformément à l’art. 96
 
 <sup>2</sup> Les bateaux qui n’ont pas de permis de navigation ne peuvent être utilisés que pour des courses d’essai. Ces courses d’essai doivent avoir été autorisées par l’autorité compétente. Les bateaux ne peuvent alors transporter que les personnes qui ont participé directement à la construction ou qui participent directement aux essais. L’autorité compétente peut assortir l’autorisation des courses d’essai à d’autres obligations.
 
-<sup>3</sup> …[^33]
+<sup>3</sup> …[^41]
 
-###### Art. 20[^34] Installations d’infrastructure
+###### Art. 20[^42] Installations d’infrastructure
 
-Une installation d’infrastructure ne peut être mise en service et exploitée qu’avec une autorisation d’exploiter octroyée par l’OFT. La procédure est régie par analogie à l’art. 18*w* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^35]. L’OFT peut lier l’autorisation d’exploiter à des charges.
+Une installation d’infrastructure ne peut être mise en service et exploitée qu’avec une autorisation d’exploiter octroyée par l’OFT. La procédure est régie par analogie à l’art. 18*w* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^43]. L’OFT peut lier l’autorisation d’exploiter à des charges.
 
 ###### Art. 21 Transformations
 
-<sup>1</sup> En cas de transformations ayant des conséquences importantes sur la sécurité, les bateaux et les installations d’infrastructure peuvent être soumis à un nouvel essai pratique.[^36]
+<sup>1</sup> En cas de transformations ayant des conséquences importantes sur la sécurité, les bateaux et les installations d’infrastructure peuvent être soumis à un nouvel essai pratique.[^44]
 
 <sup>2</sup> Le permis de navigation sera adapté le cas échéant.
 
@@ -254,9 +253,9 @@ Une installation d’infrastructure ne peut être mise en service et exploitée 
 
 ###### Art. 22 Principe
 
-<sup>1</sup> Les bateaux doivent être construits selon les règles de la technique, de manière que la sécurité des passagers et celle de l’équipage soient garanties dans toutes les conditions d’exploitation envisageables et que les dispositions légales sur la protection de l’environnement et des eaux soient respectées.
+<sup>1</sup> Les bateaux doivent être construits selon les règles de l’art, de manière que la sécurité des passagers et de l’équipage soit garantie dans toutes les conditions d’exploitation envisageables et que les dispositions légales sur la protection de l’environnement et des eaux soient respectées.[^45]
 
-<sup>2</sup> Le genre et la grandeur des bateaux doivent être conçus en fonction des conditions locales et des conditions d’exploitation. Le DETEC[^37] subdivise les surfaces navigables en zones.
+<sup>2</sup> Le genre et la grandeur des bateaux doivent être conçus en fonction des conditions locales et des conditions d’exploitation. Le DETEC[^46] subdivise les surfaces navigables en zones.
 
 <sup>3</sup> L’autorité compétente peut exiger la preuve que la sécurité de l’exploitation est suffisante et que les éléments de construction et les engins d’équipement sont fiables. Elle peut réclamer des pièces attestant les caractéristiques et la qualité des matériaux utilisés.
 
@@ -304,15 +303,15 @@ La stabilité suffisante du bateau intact (stabilité du bateau intact) devra ê
 
 ###### Art. 28 Timonerie
 
-<sup>1</sup> La timonerie doit être placée et installée de manière à garantir une conduite sûre. La voie navigable et les installations nécessaires pour accoster et appareiller doivent être suffisamment visibles de la timonerie.
+<sup>1</sup> La timonerie doit être équipée selon les règles de l’art en ce qui concerne la sécurité, l’aménagement, la configuration et l’ergonomie. La voie navigable et les installations nécessaires pour accoster et appareiller doivent être suffisamment visibles de la timonerie.[^47]
 
-<sup>2</sup> …[^38]
+<sup>2</sup> …[^48]
 
 <sup>3</sup> L’éclairage du bateau ne doit pas gêner le conducteur.
 
 ## Section 2 Exigences relatives aux machines
 
-###### Art. 29[^39] Machines, installations pour le combustible
+###### Art. 29[^49] Machines, installations pour le combustible
 
 <sup>1</sup> Les machines et les moteurs auxiliaires, ainsi que les installations y relatives, doivent être construits et installés selon les techniques de sécurité.
 
@@ -324,11 +323,11 @@ La stabilité suffisante du bateau intact (stabilité du bateau intact) devra ê
 
 <sup>5</sup> Les récipients et les conduites doivent être faits de matériaux propres à assurer le stockage durable des combustibles ou des vecteurs d’énergie spéciaux et à résister aux contraintes prévisibles.
 
-###### Art. 29a[^40] Dispositifs pour vecteurs d’énergie spéciaux
+###### Art. 29a[^50] Dispositifs pour vecteurs d’énergie spéciaux
 
 Le DETEC édicte des dispositions sur les dispositifs d’utilisation et de stockage des vecteurs d’énergie spéciaux servant à la propulsion de bateaux et au fonctionnement de moteurs auxiliaires à bord des bateaux à passagers. Ces dispositions sont alignées sur les règles de l’art.
 
-###### Art. 30[^41] Installations de gouverne et de timonerie
+###### Art. 30[^51] Installations de gouverne et de timonerie
 
 <sup>1</sup> Les bateaux doivent, conformément à leur utilisation, à leurs dimensions principales et à leurs conditions d’emploi, être munis d’installations de gouverne ou de timonerie appropriées et fiables, qui offrent de bonnes capacités de manœuvre.
 
@@ -336,7 +335,7 @@ Le DETEC édicte des dispositions sur les dispositifs d’utilisation et de stoc
 
 <sup>3</sup> La position de l’installation de gouverne ou de timonerie doit être clairement reconnaissable à la timonerie et aux passerelles de commandement.
 
-###### Art. 31[^42] Installations d’épuisement
+###### Art. 31[^52] Installations d’épuisement
 
 <sup>1</sup> Les bateaux doivent être équipés d’installations d’épuisement au moyen desquelles les espaces délimités par les cloisons peuvent être épuisés.
 
@@ -344,7 +343,11 @@ Le DETEC édicte des dispositions sur les dispositifs d’utilisation et de stoc
 
 <sup>3</sup> Les installations d’épuisement doivent être installées de manière à rester performantes en cas de collision ou d’envahissement.
 
-###### Art. 32[^43] Autres installations destinées à l’exploitation du bateau
+###### Art. 31a[^53] Conduites
+
+Les joints des conduites doivent être homologués conformément à une norme en vigueur ou à une prescription valable d’une société de classification reconnue en ce qui concerne le matériau, le type et l’usage auquel ils sont destinés. Il y a lieu de restreindre autant que possible l’utilisation de joints souples.
+
+###### Art. 32[^54] Autres installations destinées à l’exploitation du bateau
 
 Le DETEC édicte des dispositions sur la pose, l’emploi et la sécurité des autres installations nécessaires à l’exploitation du bateau telles que les chaudières, les appareils à air comprimé, les installations électriques ou les installations à gaz liquéfié à usage ménager.
 
@@ -364,27 +367,27 @@ La coque doit être suffisamment solide pour pouvoir résister aux contraintes d
 
 ###### Art. 35 Voies de circulation
 
-<sup>1</sup> Les escaliers, les corridors et les sols ne doivent pas être glissants.
+<sup>1</sup> La surface des escaliers, des corridors et des sols doit être antidérapante.[^55]
 
 <sup>2</sup> Les escaliers doivent se trouver à l’intérieur des structures du bateau et être équipés, des deux côtés, d’une main courante sur toute la longueur.
 
 <sup>3</sup> Les ponts non fermés destinés aux passagers doivent être entourés d’un bastingage ou d’une lisse de bastingage d’une hauteur minimale de 1 m et ils doivent être conçus de manière que des petits enfants ne puissent tomber par dessus bord.
 
-###### Art. 36[^44] Protection contre l’incendie
+###### Art. 36[^56] Protection contre l’incendie
 
-<sup>1</sup> Les matériaux couvrants ou isolants, les revêtements de sol et le mobilier utilisés pour l’aménagement intérieur doivent être difficilement combustibles.
+<sup>1</sup> Les matériaux couvrants ou isolants, les revêtements de sol et le mobilier utilisés pour l’aménagement intérieur doivent être difficilement combustibles ou incombustibles.[^57]
 
-<sup>2</sup> Les peintures et les vernis appliqués aux éléments de construction de l’aménagement intérieur doivent être difficilement combustibles. En cas d’incendie, il ne doit pas y avoir de dégagement de fumée dangereux ni de gaz toxique.
+<sup>2</sup> Les peintures et les vernis appliqués aux éléments de construction de l’aménagement intérieur doivent être difficilement combustibles ou incombustibles. En cas d’incendie, il ne doit pas y avoir de dégagement de fumée dangereux ni de gaz toxiques.[^58]
 
 <sup>3</sup> Les bateaux doivent être équipés d’une installation d’alarme incendie qui surveille efficacement les locaux présentant un risque particulier d’incendie. L’installation doit être appropriée pour l’utilisation sur des bateaux.
 
 <sup>4</sup> Il est interdit d’utiliser et d’entreposer à des fins de chauffage, d’éclairage ou de cuisson des combustibles liquides dont le point d’inflammation est inférieur à 55 °C. Cette interdiction ne s’applique pas aux installations à gaz liquéfié destinées à un usage domestique.
 
-## Section 4 Equipement
+## Section 4 Équipement
 
 ###### Art. 37 Principe
 
-<sup>1</sup> Les bateaux doivent être équipés et agencés conformément à leurs dimensions et à leur utilisation.[^45]
+<sup>1</sup> Les bateaux doivent être équipés et agencés conformément à leurs dimensions et à leur utilisation.[^59]
 
 <sup>2</sup> L’équipement prescrit doit toujours être en état opérationnel et se trouver à bord à un endroit approprié.
 
@@ -394,7 +397,7 @@ La coque doit être suffisamment solide pour pouvoir résister aux contraintes d
 
 <sup>2</sup> Les bateaux qui naviguent sur des cours d’eau doivent être munis en outre d’une ancre de poupe. On peut renoncer à celle-ci si le bateau, en cas de panne du moteur principal, peut être tourné à l’aide de la force des machines.
 
-###### Art. 39[^46] Installations de lutte contre l’incendie
+###### Art. 39[^60] Installations de lutte contre l’incendie
 
 <sup>1</sup> Les bateaux doivent être équipés d’installations d’extinction en constant état opérationnel, qui doivent permettre de combattre efficacement tout incendie.
 
@@ -406,19 +409,19 @@ La coque doit être suffisamment solide pour pouvoir résister aux contraintes d
 
 <sup>5</sup> Les installations d’extinction doivent être installées à des endroits facilement accessibles, clairement indiqués par des écriteaux.
 
-###### Art. 40 Matériel de sauvetage
+###### Art. 40 Engins de sauvetage[^61]
 
 <sup>1</sup> Tout bateau à passagers sera équipé d’un nombre suffisant d’engins de sauvetage pour l’équipage et pour les passagers.
 
 <sup>2</sup> Les engins de sauvetage doivent être conservés à bord de manière à être facilement accessibles en toute sécurité en cas de besoin. Ils doivent pouvoir être distribués immédiatement. Les engins de sauvetage et les éventuels moyens auxiliaires doivent être régulièrement entretenus.
 
-<sup>3</sup> Le nombre minimal d’engins de sauvetage individuels à bord des bateaux doit être égal au nombre maximal admissible de passagers inscrit dans le permis de navigation.[^47]
+<sup>3</sup> Le nombre minimal d’engins de sauvetage individuels à bord des bateaux doit être égal au nombre maximal admissible de passagers inscrit dans le permis de navigation.[^62]
 
-<sup>4</sup> Le DETEC édicte des prescriptions sur le genre d’engins de sauvetage qui sont admis ainsi que la composition de l’état complet.[^48]
+<sup>4</sup> Le DETEC édicte des prescriptions sur le genre d’engins de sauvetage qui sont admis ainsi que la composition de l’état complet.[^63]
 
-# Chapitre 5 Construction et équipement des installations d’infrastructure[^49]
+# Chapitre 5 Construction et équipement des installations d’infrastructure[^64]
 
-###### Art. 41[^50] Principe
+###### Art. 41[^65] Principe
 
 Les installations d’infrastructure doivent être conçues de manière à ne pas mettre en danger la vie et la santé des personnes si elles sont utilisées correctement et s’il est fait preuve de la diligence nécessaire.
 
@@ -426,13 +429,13 @@ Les installations d’infrastructure doivent être conçues de manière à ne pa
 
 <sup>1</sup> Les débarcadères doivent être construits de manière que les personnes ne puissent tomber à l’eau involontairement.
 
-<sup>2</sup> Ils doivent être munis de matériel de sauvetage et, en règle générale, équipés d’un système d’éclairage.
+<sup>2</sup> Ils doivent être munis d’engins de sauvetage et, en règle générale, équipés d’un système d’éclairage.[^66]
 
 <sup>3</sup> Dans les grandes stations, une salle d’attente protégée doit être, si possible, mise à la disposition des passagers.
 
 # Chapitre 6 Exploitation
 
-###### Art. 43[^51] Personnel
+###### Art. 43[^67] Personnel
 
 <sup>1</sup> L’exploitation d’un bateau, y compris la préparation des dispositifs et installations destinés à son exploitation, ainsi que les travaux nécessaires sur ces dispositifs et installations après le retour des bateaux, ne doivent être confiés qu’à un personnel formé à sa tâche et ayant réussi un examen.
 
@@ -447,7 +450,7 @@ Il fixe les exigences auxquelles doit satisfaire le personnel qui commande:
 
 <sup>4</sup> Le personnel des bateaux doit être familiarisé avec les dispositifs et installations qui se trouvent à bord des bateaux et être en mesure des les commander. Les entreprises de navigation veillent aux formations initiale et continue du personnel des bateaux et à ce que celui-ci se présente aux examens périodiques prescrits dans les dispositions d’exécution, et elles consignent dûment les données concernées.
 
-###### Art. 44 Equipage
+###### Art. 44 Équipage
 
 <sup>1</sup> L’équipage des bateaux en service doit être composé d’agents formés à leurs tâches pouvant garantir la sécurité des personnes se trouvant à bord.
 
@@ -455,9 +458,9 @@ Il fixe les exigences auxquelles doit satisfaire le personnel qui commande:
 
 <sup>3</sup> Le DETEC fixe l’effectif minimal de l’équipage des bateaux.
 
-<sup>4</sup> L’art. 15, les chap. 4, 5 et 7, et l’art. 41, al. 1, let. a, de l’ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire[^52] s’appliquent par analogie à l’équipage des entreprises de navigation au bénéfice d’une concession fédérale.[^53]
+<sup>4</sup> L’art. 15, les chap. 4, 5 et 7, et l’art. 41, al. 1, let. a, de l’ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire[^68] s’appliquent par analogie à l’équipage des entreprises de navigation au bénéfice d’une concession fédérale.[^69]
 
-<sup>5</sup> Les personnes que les entreprises de navigation au bénéfice d’une concession fédérale désignent pour le contrôle de l’aptitude au service doivent exercer une fonction dirigeante dans le domaine de la navigation et posséder la qualification professionnelle correspondante.[^54]
+<sup>5</sup> Les personnes que les entreprises de navigation au bénéfice d’une concession fédérale désignent pour le contrôle de l’aptitude au service doivent exercer une fonction dirigeante dans le domaine de la navigation et posséder la qualification professionnelle correspondante.[^70]
 
 ###### Art. 45 Conducteur
 
@@ -465,9 +468,9 @@ Il fixe les exigences auxquelles doit satisfaire le personnel qui commande:
 
 <sup>2</sup> L’autorité compétente délivre le permis de conduire sur la base d’un examen théorique et d’un examen pratique. Le permis de conduire peut être assorti de conditions.
 
-<sup>3</sup> Les entreprises de navigation au bénéfice d’une concession fédérale rendent compte sans délai à l’OFT des mutations survenues parmi les conducteurs.[^55]
+<sup>3</sup> Les entreprises de navigation au bénéfice d’une concession fédérale rendent compte sans délai à l’OFT des mutations survenues parmi les conducteurs.[^71]
 
-###### Art. 45a[^56] Direction technique des bateaux à vecteurs d’énergie spéciaux
+###### Art. 45a[^72] Direction technique des bateaux à vecteurs d’énergie spéciaux
 
 <sup>1</sup> Les entreprises de navigation qui utilisent des vecteurs d’énergie spéciaux pour propulser leurs bateaux ou pour faire fonctionner des moteurs auxiliaires nomment un chef technique et au moins un suppléant.
 
@@ -481,7 +484,7 @@ Il fixe les exigences auxquelles doit satisfaire le personnel qui commande:
 
 <sup>6</sup> Le DETEC peut édicter des prescriptions sur la formation requise des chefs techniques et de leurs suppléants.
 
-###### Art. 46[^57] Plan d’urgence, service de sauvetage et de sécurité
+###### Art. 46[^73] Plan d’urgence, service de sauvetage et de sécurité
 
 <sup>1</sup> Les entreprises de navigation doivent disposer d’un plan d’urgence permettant d’assurer qu’en cas d’événement à bord d’un bateau, les passagers puissent être mis en sécurité à temps. Si la mise en œuvre du plan d’urgence requiert des services d’intervention externes, le plan d’urgence doit faire l’objet d’une convention avec ceux-ci.
 
@@ -505,11 +508,11 @@ Il fixe les exigences auxquelles doit satisfaire le personnel qui commande:
 
 # Chapitre 7 Entretien
 
-###### Art. 49[^58] Principe
+###### Art. 49[^74] Principe
 
 Les entreprises de navigation doivent entretenir et rénover leurs bateaux, les dispositifs et l’équipement de ceux-ci ainsi que les installations d’infrastructure de manière à garantir la sécurité à tout moment.
 
-###### Art. 49a[^59] Recours à des tiers
+###### Art. 49a[^75] Recours à des tiers
 
 <sup>1</sup> Si l’entreprise de navigation ne dispose pas des connaissances techniques requises ou des dispositifs et appareils indispensables pour effectuer certains travaux de maintenance, elle doit confier l’entretien de ses bateaux et de ses installations d’infrastructure à des spécialistes externes confirmés.
 
@@ -517,7 +520,7 @@ Les entreprises de navigation doivent entretenir et rénover leurs bateaux, les 
 
 <sup>3</sup> Si la planification, l’exécution ou la surveillance de l’entretien mises en œuvre par l’entreprise ne sont pas suffisantes, l’autorité compétente peut ordonner le recours à des tiers.
 
-###### Art. 50[^60] Contrôles, inspections, maintenance et journal de bord
+###### Art. 50[^76] Contrôles, inspections, maintenance et journal de bord
 
 <sup>1</sup> Les entreprises de navigation doivent veiller à ce que les contrôles et les inspections prescrits soient effectués par des spécialistes et dans les délais impartis.
 
@@ -531,19 +534,19 @@ Pour chaque bateau d’une entreprise de navigation, il est tenu un journal de b
 
 <sup>3</sup> Le DETEC fixe les exigences minimales relatives aux délais, au type et à l’étendue des contrôles et des inspections périodiques des bateaux, de leurs dispositifs et équipements ainsi que des installations d’infrastructure.
 
-###### Art. 51[^61] Mesures en cas de sécurité insuffisante
+###### Art. 51[^77] Mesures en cas de sécurité insuffisante
 
 <sup>1</sup> Les entreprises de navigation doivent retirer du trafic les bateaux qui ne répondent plus aux exigences de sécurité.
 
 <sup>2</sup> Elles ne sont pas autorisées à desservir les débarcadères qui ne répondent plus aux exigences de sécurité.
 
-# Chapitre 8 Droit complémentaire et dispositions pénales[^62]
+# Chapitre 8 Droit complémentaire et dispositions pénales[^78]
 
 ###### Art. 52 Contrat de transport
 
-Les prescriptions de la loi fédérale du 4 octobre 1985 sur le transport public[^63] et l’ordonnance y relative du 5 novembre 1986[^64] sont applicables au contrat de transport.
+Les prescriptions de la loi fédérale du 4 octobre 1985 sur le transport public[^79] et l’ordonnance y relative du 5 novembre 1986[^80] sont applicables au contrat de transport.
 
-###### Art. 53[^65]
+###### Art. 53[^81]
 
 ###### Art. 54 Dispositions pénales
 
@@ -557,7 +560,7 @@ Le DETEC édicte les dispositions d’exécution.
 
 ###### Art. 56 Modification du droit en vigueur
 
-…[^66]
+…[^82]
 
 ###### Art. 57 Dispositions transitoires
 
@@ -567,13 +570,13 @@ Le DETEC édicte les dispositions d’exécution.
 
 <sup>3</sup> Le droit actuel reste applicable aux bateaux en construction dont la quille a été posée chez le constructeur au moment de l’entrée en vigueur de la présente ordonnance.
 
-<sup>4</sup> Lorsqu’il s’agit de transformations de bateaux, seules les parties directement touchées par la transformation doivent être adaptées aux nouvelles prescriptions. Lorsqu’un bateau est transformé afin d’être propulsé au moyen de vecteurs d’énergie spéciaux, l’autorité compétente décide, compte tenu des dangers inhérents au vecteur d’énergie concerné, des parties à adapter aux prescriptions.[^67]
+<sup>4</sup> Lorsqu’il s’agit de transformations de bateaux, seules les parties directement touchées par la transformation doivent être adaptées aux nouvelles prescriptions. Lorsqu’un bateau est transformé afin d’être propulsé au moyen de vecteurs d’énergie spéciaux, l’autorité compétente décide, compte tenu des dangers inhérents au vecteur d’énergie concerné, des parties à adapter aux prescriptions.[^83]
 
 <sup>5</sup> S’il est prévu d’augmenter la capacité d’un bateau, l’autorité compétente détermine les exigences auxquelles il doit satisfaire. Les inspections et les contrôles nécessaires pour obtenir l’autorisation d’augmenter la capacité sont régis par les nouvelles prescriptions.
 
-<sup>6</sup> Les prescriptions sur la construction et l’équipement des installations ne sont pas applicables aux installations d’infrastructure déjà en service au moment de l’entrée en vigueur de la présente ordonnance. En cas d’extension, de transformations ou de réparations importantes, ces installations doivent cependant être mises en conformité avec les nouvelles prescriptions.[^68]
+<sup>6</sup> Les prescriptions sur la construction et l’équipement des installations ne sont pas applicables aux installations d’infrastructure déjà en service au moment de l’entrée en vigueur de la présente ordonnance. En cas d’extension, de transformations ou de réparations importantes, ces installations doivent cependant être mises en conformité avec les nouvelles prescriptions.[^84]
 
-###### Art. 57a[^69] Dispositions transitoires relatives à la modification du 11 décembre 2015
+###### Art. 57a[^85] Dispositions transitoires relatives à la modification du 11 décembre 2015
 
 <sup>1</sup> L’utilisation des chaudières à vapeur et des installations à air comprimé admis à bord de bateaux à passagers conformément à l’ancien droit mais qui ne répondent plus aux exigences visées à l’art. 17*b* après l’entrée en vigueur de la modification du 11 décembre 2015 reste autorisée tant que les contrôles périodiques prescrits ne donnent lieu à aucune observation et que la sécurité de l’exploitation est garantie.
 
@@ -589,76 +592,97 @@ Le DETEC édicte les dispositions d’exécution.
 
 <sup>7</sup> Les entreprises de navigation sans concession ni autorisation fédérale ont jusqu’au 1<sup>er</sup> février 2019 pour mettre en place le journal de bord visé à l’art. 50, al. 2.
 
+###### Art. 57b[^86] Dispositions transitoires de la modification du 10 avril 2024
+
+L’utilisation des chaudières à vapeur et des installations à air comprimé admis à bord de bateaux à passagers conformément à l’ancien droit mais qui ne répondent plus aux exigences visées à l’art. 17*b* après l’entrée en vigueur de la modification du 10 avril 2024 reste autorisée tant que les contrôles périodiques prescrits ne donnent lieu à aucune observation et que la sécurité de l’exploitation est garantie.
+
 ###### Art. 58 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 1994.
 
-[^1]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^1]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
 [^2]: RS 747.201
 [^3]: RS 742.101
 [^4]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^5]: RS 747.201.1
-[^6]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^8]: Nouvelle expression selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159). Il a été tenu compte de cette mod. dans tout le texte.
-[^9]: [RO 1987 1052 1462, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470 art. 55 al. 3. RO 1999 754 annexe ch. 1]. Voir actuellement l’O du 25 nov. 1998 sur les émoluments de l’OFT (RS 742.102).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^11]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^7]: RS 747.201.1
+[^8]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^10]: Nouvelle expression selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: [RO 1987 1052 1462, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470 art. 55 al. 3. RO 1999 754 annexe ch. 1]. Voir actuellement l’O du 25 nov. 1998 sur les émoluments de l’OFT (RS 742.102).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^14]: RS 734.27
-[^15]: RS 832.312.12
-[^16]: [RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313, 2008 301. RO 2015 4401 art. 20]. Voir actuellement l’O du 14 oct. 2015 sur les moteurs de bateaux(RS 747.201.3).
-[^17]: RS 747.201.1
+[^13]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^14]: Introduite par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^16]: RS 151.34
+[^17]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^19]: RS 734.27
+[^20]: RS 832.312.12
+[^21]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^22]: RS 747.201.3
+[^23]: RS 747.201.1
 [^24]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^25]: RS 742.161
+[^25]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^27]: RS 742.101
-[^28]: RS 742.142.1
-[^29]: Directive 97/23/CE du Parlement européen et du Conseil du 29 mai 1997 relative au rapprochement des législations des Etats membres concernant les équipements sous pression, JO L 181 du 9.7.1997, p. 1; modifiée en dernier lieu par le règlement (CE) n°1882/2003, JO 284 du 31.10.2003, p. 1.
+[^27]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^31]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^32]: RS 747.201.1
-[^33]: Abrogé par le ch. I de l’O du 11 déc. 2015, avec effet au 1er fév. 2016 (RO 2016 159).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^35]: RS 742.101
-[^36]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^37]: Nouvelle expression selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159). Il a été tenu compte de cette mod. dans tout le texte.
-[^38]: Abrogé par le ch. I de l’O du 11 déc. 2015, avec effet au 1er fév. 2021 (RO 2016 159).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^40]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^31]: RS 742.161
+[^32]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^33]: RS 742.101
+[^34]: RS 742.142.1
+[^35]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^37]: RS 930.114
+[^38]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^39]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^40]: RS 747.201.1
+[^41]: Abrogé par le ch. I de l’O du 11 déc. 2015, avec effet au 1er fév. 2016 (RO 2016 159).
 [^42]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^43]: RS 742.101
 [^44]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 911).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 911).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^46]: Nouvelle expression selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159). Il a été tenu compte de cette mod. dans tout le texte.
+[^47]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^48]: Abrogé par le ch. I de l’O du 11 déc. 2015, avec effet au 1er fév. 2021 (RO 2016 159).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^50]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^52]: RS 742.141.2
-[^53]: Introduit par le ch. I 8 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de fer 2) (RO 2009 5959). Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^54]: Introduit par le ch. I 8 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de fer 2) (RO 2009 5959). Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^55]: Introduit par le ch. I 8 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-[^56]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^59]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^53]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^62]: Nouvelle teneur selon le ch. II 73 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^63]: [RO 1986 1974, 1994 2290 ch. V, 1995 3517 ch. I 10 4093 annexe ch. 13, 1998 2856. RO 2009 5597 ch. III]. Voir actuellement la LF du 20 mars 2009 sur le transport des voyageurs (RS 745.1).
-[^64]: [RO 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. RO 2009 6025 art. 6]. Voir actuellement l’O du 4 nov. 2009 sur le transport des voyageurs (RS 745.11).
-[^65]: Abrogé par le ch. II 73 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^66]: Les mod. peuvent être consultées au RO 1994 1011.
+[^61]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 911).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 911).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
 [^67]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
-[^69]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^68]: RS 742.141.2
+[^69]: Introduit par le ch. I 8 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de fer 2) (RO 2009 5959). Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^70]: Introduit par le ch. I 8 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de fer 2) (RO 2009 5959). Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^71]: Introduit par le ch. I 8 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+[^72]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^75]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^78]: Nouvelle teneur selon le ch. II 73 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^79]: [RO 1986 1974, 1994 2290 ch. V, 1995 3517 ch. I 10 4093 annexe ch. 13, 1998 2856. RO 2009 5597 ch. III]. Voir actuellement la LF du 20 mars 2009 sur le transport des voyageurs (RS 745.1).
+[^80]: [RO 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. RO 2009 6025 art. 6]. Voir actuellement l’O du 4 nov. 2009 sur le transport des voyageurs (RS 745.11).
+[^81]: Abrogé par le ch. II 73 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^82]: Les mod. peuvent être consultées au RO 1994 1011.
+[^83]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^85]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 159).
+[^86]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 15 mai 2024 (RO 2024 173).
