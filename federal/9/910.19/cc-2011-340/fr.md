@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Ordonnance du 25 mai 2011 sur l'utilisation des dénominations «montagne» et «alpage» pour les produits agricoles et les denrées alimentaires qui en sont issues (Ordonnance sur les dénominations «montagne» et «alpage», ODMA)"
 short: "ODMA"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-340-20230901-fr-xml-3.xml"
+version: "2024-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20240515/fr/xml/fedlex-data-admin-ch-eli-cc-2011-340-20240515-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’utilisation des dénominations «montagne» et «alpage»
 
 (Ordonnance sur les dénominations «montagne» et «alpage», ODMA)
 
-du 25 mai 2011 (État le 1<sup>er</sup> septembre 2023)
+du 25 mai 2011 (État le 15 mai 2024)
 
 Le Conseil fédéral suisse,
 
@@ -54,7 +54,7 @@ La présente ordonnance s’applique à l’utilisation des dénominations «mon
 
 <sup>1</sup> La dénomination «montagne» ne peut être utilisée pour les produits d’origine animale que lorsque 70 % au moins de la ration des ruminants, rapportée à la matière sèche, proviennent de la région d’estivage ou d’une région de montagne.
 
-<sup>2</sup> La dénomination «alpage» ne peut être utilisée pour les produits d’origine animale que lorsque les exigences relatives aux aliments pour animaux visés à l’art. 31 de l’ordonnance du 23 octobre 2013 sur les paiements directs[^5].[^6]
+<sup>2</sup> La dénomination «alpage» ne peut être utilisée pour les produits d’origine animale que lorsque les exigences relatives aux aliments pour animaux visés à l’art. 31 de l’ordonnance du 23 octobre 2013 sur les paiements directs[^5] sont remplies.[^6]
 
 ###### Art. 6 Garde des animaux de boucherie
 
@@ -262,7 +262,7 @@ La présente ordonnance entre en vigueur 1<sup>er</sup> janvier 2012.
 [^3]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
 [^4]: RS 912.1
 [^5]: RS 910.13
-[^6]: Nouvelle teneur selon l’annexe 9 ch. 12 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^6]: Nouvelle teneur selon l’annexe 9 ch. 12 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145). Erratum du 15 mai 2024 (RO 2024 214).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
 [^8]: Introduite par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5491).
 [^9]: Abrogés par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6089).

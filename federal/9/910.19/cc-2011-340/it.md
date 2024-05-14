@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Ordinanza del 25 maggio 2011 concernente l'impiego delle designazioni «montagna» e «alpe» per i prodotti agricoli e le derrate alimentari da essi ottenute (Ordinanza sulle designazioni «montagna» e «alpe», ODMA)"
 short: "ODMA"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2011-340-20230901-it-xml-3.xml"
+version: "2024-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20240515/it/xml/fedlex-data-admin-ch-eli-cc-2011-340-20240515-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’impiego delle designazioni «montagna» e «alpe» 
 
 (Ordinanza sulle designazioni «montagna» e «alpe», ODMA)
 
-del 25 maggio 2011 (Stato 1° settembre 2023)
+del 25 maggio 2011 (Stato 15 maggio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -262,7 +262,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^3]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
 [^4]: RS 912.1
 [^5]: RS 910.13
-[^6]: Nuovo testo giusta l’all. 9 n. 12 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^6]: Nuovo testo giusta l’all. 9 n. 12 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145). La mod. del 15 mag. 2023 concerne soltanto il testo francese (RU 2024 214).
 [^7]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
 [^8]: Introdotta dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5491).
 [^9]: Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6089).
