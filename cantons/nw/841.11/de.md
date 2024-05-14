@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.11"
 title: "Vollzugsverordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2023-09-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/841.11/versions/1151/show_as_json"
+version: "2024-05-15"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/841.11/versions/1274/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12141"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum kantonalen Jagdgesetz
 
 (Kantonale Jagdverordnung, kJSV)
 
-vom 02.06.2008 (Stand 01.09.2023)
+vom 02.06.2008 (Stand 15.05.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -766,6 +766,7 @@ A 2008, 1141
 | 08.02.2022 | 01.04.2022 | § 7 Abs. 4 | aufgehoben | 2022-007 |
 | 16.05.2023 | 01.09.2023 | § 2 Abs. 1 | geändert | 2023-018 |
 | 16.05.2023 | 01.09.2023 | § 52 Abs. 1 | geändert | 2023-018 |
+| 07.05.2024 | 15.05.2024 | § 13 Abs. 1, 4., a) | geändert | 2024-013 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -781,6 +782,7 @@ A 2008, 1141
 | § 7 Abs. 3, 2. | 08.02.2022 | 01.04.2022 | aufgehoben | 2022-007 |
 | § 7 Abs. 4 | 08.02.2022 | 01.04.2022 | aufgehoben | 2022-007 |
 | § 11 Abs. 4 | 20.08.2013 | 01.09.2013 | geändert | A 2013, 1380 |
+| § 13 Abs. 1, 4., a) | 07.05.2024 | 15.05.2024 | geändert | 2024-013 |
 | § 14 Abs. 1 | 20.08.2013 | 01.09.2013 | geändert | A 2013, 1380 |
 | § 16 Abs. 1, 5. | 07.07.2009 | 07.07.2009 | geändert | A 2009, 1293, 1330 |
 | § 20 Abs. 1 | 20.08.2013 | 01.09.2013 | geändert | A 2013, 1380 |
