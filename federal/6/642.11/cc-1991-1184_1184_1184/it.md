@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Legge federale del 14 dicembre 1990 sull'imposta federale diretta (LIFD)"
 short: "LIFD"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20240301/it/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20240301-it-xml-5.xml"
+version: "2024-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20240516/it/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20240516-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposta federale diretta
 
 (LIFD)
 
-del 14 dicembre 1990 (Stato 1° marzo 2024)
+del 14 dicembre 1990 (Stato 16 maggio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -407,6 +407,7 @@ Non sottostanno all’imposta sul reddito:[^56]
 - i.[^59] le vincite ai giochi da casinò ammessi secondo la legge federale del 29 settembre 2017[^60] sui giochi in denaro (LGD) realizzate nelle case da gioco, purché tali vincite non provengano da un’attività lucrativa indipendente;
 - i<sup>bis</sup>.[^61] le singole vincite fino a 1 056 600 franchi ai giochi di grande estensione ammessi secondo la LGD e ai giochi da casinò in linea ammessi secondo la LGD;
 - i<sup>ter</sup>.[^62] le vincite ai giochi di piccola estensione ammessi secondo la LGD;
+
 - j.[^63] le singole vincite ai giochi di destrezza e alle lotterie destinati a promuovere le vendite che secondo l’articolo 1 capoverso 2 lettere d ed e LGD non sottostanno a quest’ultima, purché non superino il limite di 1100 franchi;
 - k.[^64] i proventi ricevuti in virtù della legge federale del 19 giugno 2020[^65] sulle prestazioni transitorie per i disoccupati anziani.
 
@@ -527,6 +528,7 @@ Sono dedotti dai proventi:
 - b.[^86] il 40 per cento delle rendite vitalizie versate, nonché gli oneri permanenti;
 - c. gli alimenti versati al coniuge divorziato o separato legalmente o di fatto nonché gli alimenti versati a un genitore per i figli sotto la sua autorità parentale, escluse tuttavia le prestazioni versate in virtù di un obbligo di mantenimento o di assistenza fondato sul diritto di famiglia;
 - d.[^87] i versamenti, premi e contributi legali, statutari o regolamentari all’assicurazione vecchiaia, superstiti e invalidità, nonché a istituzioni di previdenza professionale;
+
 - e. i versamenti, premi e contributi per acquisire diritti contrattuali in forme riconosciute della previdenza individuale vincolata; il Consiglio federale, con la collaborazione dei Cantoni, stabilisce le forme previdenziali riconosciute e decide in qual misura i contributi possono essere dedotti;
 - f. i premi e i contributi versati per le indennità per la perdita di guadagno, per l’assicurazione contro la disoccupazione e per l’assicurazione obbligatoria contro gli infortuni;
 - g.[^88]
@@ -2603,7 +2605,7 @@ Data dell’entrata in vigore: 1° gennaio 1995[^327]
 [^60]: RS 935.51
 [^61]: Introdotta dall’all. n. II 5 della LF del 29 set. 2017 sui giochi in denaro (RU 2018 5103; FF 2015 6849). Nuovo testo giusta l’art. 6 cpv. 2 dell’O del DFF del 1° set. 2023 sulla progressione a freddo, in vigore dal 1° gen. 2024 (RU 2023 493).
 [^62]: Introdotta dall’all. n. II 5 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^63]: Introdotta dal n. I 1 della LF del 15 giu. 2012 concernente le semplificazioni nell’imposizione delle vincite alle lotterie (RU 2012 5977; FF 2011 5819 5845). Nuovo testo giusta l’art. 6 cpv. 3 dell’O del DFF del 1° set. 2023 sulla progressione a freddo, in vigore dal 1° gen. 2024 (RU 2023 493).
+[^63]: Introdotta dal n. I 1 della LF del 15 giu. 2012 concernente le semplificazioni nell’imposizione delle vincite alle lotterie (RU 2012 5977; FF 2011 5819 5845). Nuovo testo giusta l’art. 6 cpv. 3 dell’O del DFF del 1° set. 2023 sulla progressione a freddo, in vigore dal 1° gen. 2024 (RU 2023 493). La correzione della CdR dell’AF del 14 mag. 2024, pubblicata il 16 mag. 2024, concerne soltanto il testo francese (RU 2024 215).
 [^64]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020 sulle prestazioni transitorie per i disoccupati anziani (RU 2021 373; FF 2019 6861). Nuovo testo giusta l’art. 7 dell’O del DFF del 16 set. 2022 sulla progressione a freddo, in vigore dal 1° gen. 2023 (RU 2022 575).
 [^65]: RS 837.2
 [^66]: Nuovo testo giusta l’all. n. 3 della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).

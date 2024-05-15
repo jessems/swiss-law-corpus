@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)"
 short: "DBG"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20240301/de/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20240301-de-xml-5.xml"
+version: "2024-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20240516/de/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20240516-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die direkte Bundessteuer
 
 (DBG)
 
-vom 14. Dezember 1990 (Stand am 1. März 2024)
+vom 14. Dezember 1990 (Stand am 16. Mai 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2599,7 +2599,7 @@ Datum des Inkrafttretens: 1. Januar 1995[^327]
 [^58]: SR 935.51
 [^59]: Eingefügt durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017 (AS 2018 5103; BBl 2015 8387). Fassung gemäss Art. 6 Abs. 2 der V des EFD vom 1. Sept. 2023 über die kalte Progression, in Kraft seit 1. Jan. 2024 (AS 2023 493).
 [^60]: Eingefügt durch Anhang Ziff. II 5 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^61]: Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Vereinfachungen bei der Besteuerung von Lotteriegewinnen (AS 2012 5977; BBl 2011 6517 6543). Fassung gemäss Art. 6 Abs. 3 der V des EFD vom 1. Sept. 2023 über die kalte Progression, in Kraft seit 1. Jan. 2024 (AS 2023 493).
+[^61]: Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Vereinfachungen bei der Besteuerung von Lotteriegewinnen (AS 2012 5977; BBl 2011 6517 6543). Fassung gemäss Art. 6 Abs. 3 der V des EFD vom 1. Sept. 2023 über die kalte Progression, in Kraft seit 1. Jan. 2024 (AS 2023 493). Die Berichtigung der RedK der BVers vom 14. Mai 2024, publiziert am 16. Mai 2024 betrifft nur den französischen Text (AS 2024 215).
 [^62]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose, in Kraft seit 1. Juli 2021 (AS 2021 373; BBl 2019 8251).
 [^63]: SR 837.2
 [^64]: Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).

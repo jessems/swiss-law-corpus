@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)"
 short: "LIFD"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20240301-fr-xml-5.xml"
+version: "2024-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20240516/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20240516-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’impôt fédéral direct
 
 (LIFD)
 
-du 14 décembre 1990 (État le 1<sup>er</sup> mars 2024)
+du 14 décembre 1990 (État le 16 mai 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -407,7 +407,7 @@ Sont exonérés de l’impôt:
 - i.[^57] les gains provenant des jeux de casino exploités dans les maisons de jeu et autorisés par la loi fédérale du 29 septembre 2017 sur les jeux d’argents (LJAr)[^58], pour autant que ces gains ne soient pas issus d’une activité lucrative indépendante;
 - i<sup>bis</sup>.[^59] les gains unitaires jusqu’à concurrence d’un montant de 1 056 600 francs provenant de la participation à un jeu de grande envergure autorisé par la LJAr et de la participation en ligne à des jeux de casino autorisés par la LJAr;
 - i<sup>ter</sup>.[^60] les gains provenant d’un jeu de petite envergure autorisé par la LJAr;
-- j.[^61] les gains unitaires jusqu’à concurrence de 1100 francs provenant d’un jeu d’adresse ou d’une loterie destinés à promouvoir les ventes qui ne sont pas soumis à la LJAr selon l’art. 1, al. 2, let. d et e, de cette loi;
+- j.[^61] les gains unitaires jusqu’à un seuil de 1100 francs provenant d’un jeu d’adresse ou d’une loterie destinés à promouvoir les ventes qui ne sont pas soumis à la LJAr selon l’art. 1, al. 2, let. d et e, de cette loi;
 - k.[^62] les revenus perçus en vertu de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés[^63].
 
 ### Chapitre 3 Détermination du revenu net
@@ -2597,7 +2597,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1995[^329]
 [^58]: RS 935.51
 [^59]: Introduite par l’annexe ch. II 5 de la LF du 29 sept. 2017 sur les jeux d’argent (RO 2018 5103; FF 2015 7627). Nouvelle teneur selon l’art. 6 al. 2 de l’O du DFF du 1er sept. 2023 sur la progression à froid, en vigueur depuis le 1er janv. 2024 (RO 2023 493).
 [^60]: Introduite par l’annexe ch. II 5 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^61]: Introduite le ch. I 1 de la LF du 15 juin 2012 sur les simplifications de l’imposition des gains faits dans les loteries (RO 2012 5977; FF 2011 6035 6059). Nouvelle teneur selon l’art. 6 al. 3 de l’O du DFF du 1er sept. 2023 sur la progression à froid, en vigueur depuis le 1er janv. 2024 (RO 2023 493).
+[^61]: Introduite le ch. I 1 de la LF du 15 juin 2012 sur les simplifications de l’imposition des gains faits dans les loteries (RO 2012 5977; FF 2011 6035 6059). Nouvelle teneur selon l’art. 6 al. 3 de l’O du DFF du 1er sept. 2023 sur la progression à froid, en vigueur depuis le 1er janv. 2024 (RO 2023 493). Erratum de la CdR de l’Ass. féd. du 14 mai 2024, publié le 16 mai 2024 (RO 2024 215).
 [^62]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er juil. 2021 (RO 2021 373; FF 2019 7797).
 [^63]: RS 837.2
 [^64]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
