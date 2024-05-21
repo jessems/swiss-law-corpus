@@ -4,12 +4,14 @@ sr: "0.748.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296"
 title: "Protocole du 24 septembre 1968 concernant le texte authentique trilingue de la Convention relative à l'Aviation civile internationale (Chicago, 1944)"
 lang: "fr"
-version: "2019-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20190618/fr/xml/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20190618-fr-xml-2.xml"
+version: "2024-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20240522/fr/xml/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20240522-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.748.01
+
+RO **1971** 1296
 
 Texte original
 
@@ -21,7 +23,7 @@ Instrument d’approbation déposé par la Suisse le 22 janvier 1969
 
 Entré en vigueur pour la Suisse le 22 janvier 1969
 
-(Etat le 18 juin 2019)
+(État le 22 mai 2024)
 
 Les gouvernements soussignés,
 
@@ -95,7 +97,7 @@ Fait à Buenos Aires le vingt-quatre septembre mil neuf cent soixante-huit.
 
 (Suivent les signatures)
 
-Champ d’application le 18 juin 2019*
+Champ d’application le 22 mai 2024
 
 Le protocole est en vigueur pour les États suivants:
 
@@ -170,6 +172,8 @@ Colombie
 
 Comores
 
+Corée (Nord)
+
 Corée (Sud)
 
 Costa Rica
@@ -186,13 +190,15 @@ Djibouti
 
 Dominique
 
-Egypte
+Égypte
 
-Equateur
+Émirats arabes unis
+
+Équateur
 
 El Salvador
 
-Erythrée
+Érythrée
 
 Espagne
 
@@ -224,6 +230,10 @@ Guinée équatoriale
 
 Hongrie
 
+Îles Cook
+
+Îles Marshall
+
 Îles Salomon
 
 Inde
@@ -235,6 +245,8 @@ Iran
 Irlande
 
 Israël
+
+Italie
 
 Jamaïque
 
@@ -272,6 +284,8 @@ Maldives
 
 Mexique
 
+Micronésie
+
 Moldova
 
 Monaco
@@ -293,8 +307,6 @@ Nigéria
 Norvège
 
 Nouvelle-Zélande
-
-- Îles Cook
 
 Oman
 
@@ -342,6 +354,8 @@ Saint-Marin
 - [tab] Saint-Vincent-<br>et-Grenadines
 
 Sainte-Lucie
+
+Samoa
 
 Sao Tomé-et-Principe
 
@@ -401,6 +415,4 @@ Zambie
 
 Zimbabwe
 
-<sup>*</sup> RO **1973** 1620, **1976** 495, **1977** 1300, **1978** 191, **1981** 1439, **1985** 772, **1987** 1074, <br>**1990** 1567, **2005** 1605, **2010** 3495, **2014** 2615, **2019** 2373. <br>Une version du champ d’application mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
-
-[^1]: RO 1971 1296 RS 0.748.0
+[^1]: RS 0.748.0

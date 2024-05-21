@@ -4,8 +4,8 @@ sr: "0.748.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296"
 title: "Protokoll vom 24. September 1968 betreffend den authentischen dreisprachigen Wortlaut des Übereinkommens über die internationale Zivilluftfahrt (Chicago, 1944)"
 lang: "de"
-version: "2019-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20190618/de/xml/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20190618-de-xml-2.xml"
+version: "2024-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20240522/de/xml/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20240522-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Protokoll <br>betreffend den authentischen dreisprachigen Wortlaut <br>des Über
 
 Abgeschlossen in Buenos Aires am 24. September 1968 <br>Schweizerische Annahmeurkunde hinterlegt am 22. Januar 1969 <br>In Kraft getreten für die Schweiz am 22. Januar 1969
 
-(Stand am 18. Juni 2019)
+(Stand am 22. Mai 2024)
 
 Die unterzeichneten Regierungen,
 
@@ -91,7 +91,7 @@ Dieses Protokoll, abgefasst in französischer, englischer und spanischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. Juni 2019
+Geltungsbereich am 22. Mai 2024
 
 Das Protokoll ist für die folgenden Staaten in Kraft getreten:
 
@@ -151,6 +151,8 @@ Hongkong
 
 Macau
 
+Cook-Inseln
+
 Costa Rica
 
 Côte d’Ivoire
@@ -201,6 +203,8 @@ Irland
 
 Israel
 
+Italien
+
 Jamaika
 
 Jemen
@@ -224,6 +228,8 @@ Kiribati
 Kolumbien
 
 Komoren
+
+Korea (Nord-)
 
 Korea (Süd-)
 
@@ -249,11 +255,15 @@ Malediven
 
 Mali
 
+Marshallinseln
+
 Mauretanien
 
 Mauritius
 
 Mexiko
+
+Mikronesien
 
 Moldau
 
@@ -270,8 +280,6 @@ Namibia
 Nauru
 
 - [tab] Neuseeland
-
-Cook-Inseln
 
 Niederlande
 
@@ -321,9 +329,11 @@ Salomoninseln
 
 Sambia
 
+Samoa
+
 San Marino
 
-- [tab] Sao Tomé und Principe
+- [tab] Sao Tomé und <br>Principe
 
 Saudi-Arabien
 
@@ -393,6 +403,7 @@ Vanuatu
 
 Venezuela
 
+- [tab] Vereinigte <br>Arabische Emirate
 - [tab] Vereinigtes <br>Königreich
 - [tab] Vereinigte Staaten
 
