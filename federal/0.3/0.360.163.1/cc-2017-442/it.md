@@ -4,14 +4,14 @@ sr: "0.360.163.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/442"
 title: "Accordo del 4 giugno 2012 tra la Confederazione Svizzera, la Repubblica d'Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera in materia di polizia"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-442-20220101-it-xml-2.xml"
+version: "2024-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20240522/it/xml/fedlex-data-admin-ch-eli-cc-2017-442-20240522-it-xml-2.xml"
 format: "akn"
 ---
 
 0.360.163.1
 
-RU **2017** 3753; FF **2013** 663
+<sup></sup> RU **2017** 3753; FF **2013** 663
 
 Traduzione
 
@@ -21,7 +21,7 @@ Concluso il 4 giugno 2012<br>Approvato dall’Assemblea federale il 21 marzo 201
 
 Entrato in vigore il 1° luglio 2017
 
-(Stato 1° gennaio 2022)
+(Stato 22 maggio 2024)
 
 La Confederazione Svizzera,<br>la Repubblica d’Austria<br>e<br>il Principato del Liechtenstein,
 
@@ -613,7 +613,7 @@ Gli agenti degli Stati contraenti sottostanno alle disposizioni nazionali per qu
 
 <sup>1</sup> Se gli agenti di uno Stato contraente durante l’esecuzione delle attività previste dal presente Accordo provocano danni sul territorio dell’altro Stato contraente, quest’ultimo risponde nei confronti di terzi danneggiati alle stesse condizioni e nella stessa misura come se il danno fosse stato provocato dai suoi agenti competenti per materia e per territorio.
 
-<sup>2</sup> Lo Stato contraente che ha risarcito il danno ai danneggiati o ai loro aventi diritto ne ottiene il rimborso dall’altro Stato contraente, a meno che l’intervento sia avvenuto su sua richiesta o che gli agenti abbiano causato il danno intenzionalmente o per negligenza grave. In caso di danni nei confronti degli Stati contraenti, questi ultimi rinunciano a far valere il danno subito, a meno che gli agenti abbiano causato il danno intenzionalmente o per negligenza grave.
+<sup>2</sup> Lo Stato contraente che ha risarcito il danno ai danneggiati o ai loro aventi diritto ne ottiene il rimborso dall’altro Stato contraente, a meno che l’intervento sia avvenuto su sua richiesta o che gli agenti abbiano causato il danno per negligenza lieve. In caso di danni nei confronti degli Stati contraenti, questi ultimi rinunciano a far valere il danno subito, a meno che gli agenti abbiano causato il danno intenzionalmente o per negligenza grave.[^11]
 
 <sup>3</sup> In caso di subordinazione di agenti ai sensi degli articoli 19, 20 e 22 e nel quadro di eventi contemplati dall’articolo 24, lo Stato contraente sul cui territorio si svolge l’intervento è responsabile dei danni provocati da terzi intenzionalmente o per negligenza grave all’equipaggiamento o ai veicoli degli agenti inviati. Tale responsabilità è estesa anche all’equipaggiamento messo a loro disposizione.
 
@@ -628,7 +628,7 @@ Gli agenti che conformemente al presente Accordo operano sul territorio dell’a
 Per infrazioni alle norme sulla circolazione stradale s’intendono:
 
 - <sup>–</sup> per la Repubblica d’Austria: le infrazioni alle norme in materia di polizia stradale e circolazione di veicoli a motore;
-- <sup>–</sup> per la Confederazione Svizzera: le infrazioni alla legge federale del 19 dicembre 1958[^11] sulla circolazione stradale e alle relative disposizioni di esecuzione;
+- <sup>–</sup> per la Confederazione Svizzera: le infrazioni alla legge federale del 19 dicembre 1958[^12] sulla circolazione stradale e alle relative disposizioni di esecuzione;
 - <sup>–</sup> per il Principato del Liechtenstein: le infrazioni alle norme sulla circolazione stradale compresa la violazione dei tempi di guida e di riposo e del diritto in materia di merce pericolosa.
 
 ###### Art. 40 Ricerche di detentori e conducenti di veicoli
@@ -806,11 +806,11 @@ La comunicazione tra le autorità competenti degli Stati contraenti ai sensi del
 
 <sup>1</sup> Il presente Accordo dev’essere ratificato. Gli strumenti di ratifica sono depositati presso il governo della Repubblica d’Austria (Stato depositario), che notifica il deposito ai governi degli altri Stati contraenti. L’Accordo entra in vigore il primo giorno del secondo mese successivo al mese di deposito dell’ultimo strumento di ratifica presso il depositario.
 
-<sup>2</sup> Con l’entrata in vigore del presente Accordo, l’Accordo del 27 aprile 1999[^12] tra la Confederazione Svizzera, la Repubblica d’Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera delle autorità preposte alla sicurezza e alla dogana è abrogato.
+<sup>2</sup> Con l’entrata in vigore del presente Accordo, l’Accordo del 27 aprile 1999[^13] tra la Confederazione Svizzera, la Repubblica d’Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera delle autorità preposte alla sicurezza e alla dogana è abrogato.
 
 <sup>3</sup> Il presente Accordo è concluso a tempo indeterminato. Può essere disdetto in ogni momento da ciascuno Stato contraente mediante una notifica al depositario. La disdetta è notificata immediatamente agli altri Stati contraenti. L’Accordo perde la validità, nei confronti dello Stato contraente che lo ha disdetto, sei mesi dopo che il depositario ha ricevuto la disdetta.
 
-<sup>4</sup> La registrazione dell’Accordo presso il Segretariato generale delle Nazioni Unite secondo l’articolo 102 dello Statuto delle Nazioni Unite[^13] è curata dalla parte austriaca.
+<sup>4</sup> La registrazione dell’Accordo presso il Segretariato generale delle Nazioni Unite secondo l’articolo 102 dello Statuto delle Nazioni Unite[^14] è curata dalla parte austriaca.
 
 Fatto a Vaduz, il 4 giugno 2012, in tre originali in lingua tedesca.
 
@@ -855,6 +855,7 @@ Quali autorità competenti per l’attuazione del capitolo VI ai sensi dell’ar
 [^8]: RS 0.351.926.81
 [^9]: RS 0.631.112.514
 [^10]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
-[^11]: RS 741.01
-[^12]: [RU 2002 2730]
-[^13]: RS 0.120
+[^11]: Nuovo testo giusta lo Scambio di note del 29 mag. 2024, in vigore dal 22 mag. 2024 (RU 2024 290).
+[^12]: RS 741.01
+[^13]: [RU 2002 2730]
+[^14]: RS 0.120
