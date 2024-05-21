@@ -4,8 +4,8 @@ sr: "0.360.163.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/442"
 title: "Accord du 4 juin 2012 entre la Confédération suisse, la République d'Autriche et la Principauté de Liechtenstein concernant la coopération policière transfrontalière"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-442-20220101-fr-xml-2.xml"
+version: "2024-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20240522/fr/xml/fedlex-data-admin-ch-eli-cc-2017-442-20240522-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 9 septembre 2014
 
 Entré en vigueur le 1<sup>er</sup> juillet 2017
 
-(Etat le 1<sup>er</sup> janvier 2022)
+(État le 22 mai 2024)
 
 La Confédération suisse,<br>la République d’Autriche<br>et<br>la Principauté de Liechtenstein,
 
@@ -617,7 +617,7 @@ Les fonctionnaires des États contractants restent soumis aux prescriptions de l
 
 <sup>1</sup> En cas de dommage causé à un tiers par des fonctionnaires d’un État contractant en mission au titre du présent accord sur le territoire d’un autre État contractant, ce dernier répond du dommage aux mêmes conditions et dans la même mesure que s’il avait été causé par ses propres fonctionnaires compétents à raison du lieu et de la matière.
 
-<sup>2</sup> L’État contractant qui a versé à la personne lésée ou à ses successeurs légaux une indemnité à titre de réparation est remboursé par l’autre État contractant, à moins qu’il ait lui-même sollicité l’intervention ou que les fonctionnaires aient causé le dommage intentionnellement ou aient fait preuve d’une négligence grave. En cas de préjudice subi par les États contractants, ceux-ci renoncent à en demander la réparation, à moins que les fonctionnaires aient causé le dommage intentionnellement ou qu’ils aient fait preuve d’une négligence grave.
+<sup>2</sup> L’État contractant qui a versé à la personne lésée ou à ses successeurs légaux une indemnité à titre de réparation est remboursé par l’autre État contractant, à moins qu’il ait lui-même sollicité l’intervention ou que les fonctionnaires ont causé le dommage par une négligence légère. En cas de préjudice subi par les États contractants, ceux-ci renoncent à en demander la réparation, à moins que les fonctionnaires aient causé le dommage intentionnellement ou qu’ils aient fait preuve d’une négligence grave.[^11]
 
 <sup>3</sup> Lors du rattachement de fonctionnaires conformément aux art. 19, 20 et 22 dans le cadre d’événements au sens de l’art. 24, l’État contractant sur le territoire duquel la mission a lieu est responsable des dommages causés intentionnellement par des tiers aux équipements ou aux véhicules des fonctionnaires détachés ou qui résultent d’une négligence grave de ces tiers. Cette disposition s’applique également lorsque du matériel d’équipement a été mis à leur disposition.
 
@@ -632,7 +632,7 @@ Les fonctionnaires qui accomplissent une mission sur le territoire d’un autre 
 Par infractions aux prescriptions sur la circulation routière, on entend:
 
 - – pour la République d’Autriche: les infractions aux dispositions relatives à la police de la circulation et à la législation sur les véhicules;
-- – pour la Confédération suisse: les infractions à la loi fédérale du 19 décembre 1958 sur la circulation routière[^11] et à ses dispositions d’application;
+- – pour la Confédération suisse: les infractions à la loi fédérale du 19 décembre 1958 sur la circulation routière[^12] et à ses dispositions d’application;
 - – pour la Principauté de Liechtenstein: les infractions aux dispositions de la circulation routière, y compris aux temps de conduite et de repos et à la législation sur les matières dangereuses.
 
 ###### Art. 40 Recherches de détenteurs de véhicules et de conducteurs
@@ -814,7 +814,7 @@ Les autorités compétentes des États contractants au sens du présent accord c
 
 <sup>3</sup> Il est conclu pour une durée indéterminée. Chaque État contractant peut le dénoncer à tout moment par notification à l’État dépositaire. La dénonciation est immédiatement communiquée aux autres États contractants. La validité du présent accord expire, pour la partie qui le dénonce, six mois après réception de la dénonciation par l’État dépositaire.
 
-<sup>4</sup> La Partie autrichienne se chargera de faire enregistrer le présent accord auprès du Secrétariat général des Nations Unies, conformément à l’art. 102 de la Charte des Nations Unies[^12].
+<sup>4</sup> La Partie autrichienne se chargera de faire enregistrer le présent accord auprès du Secrétariat général des Nations Unies, conformément à l’art. 102 de la Charte des Nations Unies[^13].
 
 Fait à Vaduz, le 4 juin 2012, en trois originaux rédigés en langue allemande.
 
@@ -859,5 +859,6 @@ Les autorités mentionnées à l’art. 46 de l’Accord chargées de la mise en
 [^8]: RS 0.351.926.81
 [^9]: RS 0.631.112.514
 [^10]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
-[^11]: RS 741.01
-[^12]: RS 0.120
+[^11]: Nouvelle teneur selon l’échange de notes du 29 mai 2024, en vigueur depuis le 22 mai 2024 (RO 2024 290).
+[^12]: RS 741.01
+[^13]: RS 0.120
