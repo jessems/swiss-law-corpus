@@ -1,40 +1,40 @@
 ---
 jurisdiction: "TG"
 number: "171.1"
-title: "Geschäftsordnung des Grossen Rates des Kantons Thurgau"
+title: "Geschäftsordnung des Grossen Rats des Kantons Thurgau"
 lang: "de"
-version: "2022-05-18"
-source: "https://www.lexfind.ch/tolv/215647/de"
+version: "2024-05-22"
+source: "https://www.lexfind.ch/tolv/259065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17723"
 format: "pdf"
 ---
 
 171.1
 
-Geschäftsordnung des Grossen Rates des Kantons Thurgau
-(GOGR)
-vom 22. März 2000 (Stand 18. Mai 2022)
+Geschäftsordnung des Grossen Rats des Kantons
+Thurgau * (GOGR)
+vom 22. März 2000 (Stand 22. Mai 2024)
 
 1. Konstituierung und Organisation
 § 1
 Eröffnungssitzung einer neuen Amtsperiode
 1 Zur Eröffnungssitzung einer Amtsperiode wird der Grosse Rat in der zweiten Hälfte des Monats Mai durch das amtsälteste oder bei gleich langer Amtszeit durch das
-ältere Mitglied eingeladen. Der Alterspräsident oder die Alterspräsidentin eröffnet
-die Sitzung, bezeichnet vorläufig einen Sekretär oder eine Sekretärin sowie vier
+ältere Mitglied eingeladen. Die Alterspräsidentin oder der Alterspräsident eröffnet
+die Sitzung, bezeichnet vorläufig eine Sekretärin oder einen Sekretär sowie vier
 Stimmenzählende, lässt über die Ergebnisse der Wahlen befinden, nimmt die Amtsgelübde der neu eintretenden Ratsmitglieder ab und leitet die Wahl des Präsidiums. *
-2 Der neue Präsident oder die neue Präsidentin übernimmt den Vorsitz und lässt die
-weiteren Mitglieder des Büros wählen.
+2 Die neue Präsidentin oder der neue Präsident übernimmt den Vorsitz und lässt die
+weiteren Mitglieder des Ratsbüros wählen. *
 § 2
 Wahlgenehmigung
 1 Auf die Eröffnungssitzung hin stellt der Regierungsrat dem Grossen Rat eine Botschaft über die Wahlergebnisse mit den Wahlprotokollen sowie allfällige Wahlrekurse mit den Akten zu. *
 2 Der Grosse Rat befindet über die Ergebnisse der Wahlen, bei Unstimmigkeiten
-oder Wahlrekursen auf Antrag des Büros.
-3 Mitglieder, deren Wahl bestritten ist, nehmen bis zum Entscheid des Grossen Rates
-über die Gültigkeit ihres Mandates nicht an den Verhandlungen teil. *
+oder Wahlrekursen auf Antrag des Ratsbüros. *
+3 Mitglieder, deren Wahl bestritten ist, nehmen bis zum Entscheid des Grossen Rats
+über die Gültigkeit ihres Mandats nicht an den Verhandlungen teil. *
 § 2a *
 Unvereinbarkeit
-1 Das Büro erlässt zur Umsetzung von § 29 Abs. 2 der Kantonsverfassung (KV) 1)
-betreffend Unvereinbarkeit Richtlinien und sorgt für deren Anwendung. *
+1 Das Ratsbüro erlässt zur Umsetzung von § 29 Abs. 2 der Kantonsverfassung
+(KV)1) betreffend Unvereinbarkeit Richtlinien und sorgt für deren Anwendung. *
 2 In streitigen Fällen entscheidet der Grosse Rat.
 
 1)
@@ -46,40 +46,36 @@ RB 101
 1
 
 171.1
-§ 3
 
 GOGR
 
+§ 3
 Amtsgelübde
-
-Mitglieder, die erstmals gewählt worden sind, legen, namentlich aufgerufen, an ihrer ersten Sitzung vor dem Ratsbüro das im Anhang zu dieser Geschäftsordnung
-festgelegte Amtsgelübde ab. Die Ratsmitglieder erheben sich von den Sitzen.
-2 Regierungsräte oder Regierungsrätinnen, der Staatsschreiber oder die Staatsschreiberin, der Generalstaatsanwalt oder die Generalstaatsanwältin und Richter oder
-Richterinnen der kantonalen Gerichte, die erstmals gewählt worden sind, legen, namentlich aufgerufen, vor dem Ratsbüro das im Anhang zu dieser Geschäftsordnung
-festgelegte Amtsgelübde ab. Die Ratsmitglieder erheben sich von den Sitzen. *
-1
-
+1 Mitglieder, die erstmals gewählt worden sind, werden namentlich aufgerufen und
+legen an ihrer ersten Sitzung das im Anhang zu dieser Geschäftsordnung festgelegte
+Amtsgelübde ab. Die Ratsmitglieder erheben sich von den Sitzen. *
+2 Regierungsrätinnen oder Regierungsräte, die Staatsschreiberin oder der Staatsschreiber, die Generalstaatsanwältin oder der Generalstaatsanwalt und Richterinnen
+oder Richter der kantonalen Gerichte, die erstmals gewählt worden sind, werden namentlich aufgerufen und legen das im Anhang zu dieser Geschäftsordnung festgelegte Amtsgelübde ab. Die Ratsmitglieder erheben sich von den Sitzen. *
 § 4
 Offenlegung von Interessenbindungen
 1 Beim Amtsantritt unterrichtet jedes Ratsmitglied unter Vorbehalt des Berufsgeheimnisses die Parlamentsdienste schriftlich über:
-1.
-seine berufliche Tätigkeit;
-2.
-die Tätigkeit in Führungs- und Aufsichtsgremien in- und ausländischer Unternehmen, Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechtes;
-3.
-die Ausübung wichtiger politischer Ämter.
+1. * seine berufliche Tätigkeit
+2. * die Tätigkeit in Führungs- und Aufsichtsgremien in- und ausländischer Unternehmen, Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechtes
+3. * die Ausübung wichtiger politischer Ämter
 2 Die Parlamentsdienste erstellen ein Register über die Angaben der Ratsmitglieder.
 Dieses ist öffentlich.
 3 Ratsmitglieder geben Änderungen den Parlamentsdiensten bekannt.
 § 5
 Ordentliche Wahlen
-1 Für jedes weitere Amtsjahr innerhalb einer Legislaturperiode werden die Büromitglieder an der Wahlsitzung in der zweiten Hälfte des Monats Mai gewählt. *
-2 An dieser Sitzung finden weitere ordentliche Wahlen statt.
+1 An der Wahlsitzung in der zweiten Hälfte des Monats Mai finden die Wahlen für
+das Amtsjahr sowie weitere ordentliche Wahlen statt. Das Präsidium und das Vizepräsidium werden für die Dauer des Amtsjahrs, die übrigen Ratsbüromitglieder für
+die Dauer der Legislatur gewählt. *
+2 Die Wahlen gemäss § 58 Abs. 1 Ziff. 3 bis Ziff. 11 finden im Januar vor der Eröffnungssitzung statt. *
 § 6
 Ratsbüro
-1 Das Büro besteht aus dem Ratspräsidium mit dem Präsidenten oder der Präsidentin,
-dem Ratsvizepräsidium mit dem Vizepräsidenten oder der Vizepräsidentin, dem
-Ratssekretariat mit zwei Mitgliedern sowie vier Stimmenzählenden.
+1 Das Ratsbüro besteht aus dem Präsidium, dem Vizepräsidium, dem Ratssekretariat
+mit zwei Mitgliedern, vier Stimmenzählenden und je einem Mitglied (Beisitzende)
+der noch nicht im Ratsbüro vertretenen Fraktionen. *
 2 … *
 
 2
@@ -88,18 +84,21 @@ GOGR
 
 171.1
 
-Das Büro stellt die administrative Leitung und die Geschäftsführung des Grossen
-Rates sicher. Es behandelt die Geschäfte, die nicht einem anderen Organ des
-Grossen Rates zugewiesen sind, und beschliesst insbesondere die Stellungnahmen
-des Grossen Rates in Verwaltungs- und Gerichtsverfahren, an denen der Grosse Rat
-beteiligt ist. Es beschliesst über Gesuche auf Entbindung vom Amtsgeheimnis oder
-Ermächtigungen zur Strafverfolgung gemäss § 15 Verantwortlichkeitsgesetz1); der
-Entscheid ist endgültig. Das Büro kann die Geschäftserledigung in besonderen Fällen auch einer Kommission, namentlich der Justizkommission, übertragen. *
+Das Ratsbüro stellt die administrative Leitung und die Geschäftsführung des
+Grossen Rats sicher. Es behandelt die Geschäfte, die nicht einem anderen Organ des
+Grossen Rats zugewiesen sind, und beschliesst insbesondere die Stellungnahmen des
+Grossen Rats in Verwaltungs- und Gerichtsverfahren, an denen der Grosse Rat beteiligt ist. Es beschliesst über Gesuche auf Entbindung vom Amtsgeheimnis oder Ermächtigungen zur Strafverfolgung gemäss § 15 Verantwortlichkeitsgesetz1). Der
+Entscheid ist endgültig. Das Ratsbüro kann die Geschäftserledigung in besonderen
+Fällen auch einer Kommission übertragen, namentlich der Justizkommission. *
+4 Bei grosser Not oder schwerer Störung der öffentlichen Ordnung und Sicherheit
+kann das Ratsbüro zur Sicherstellung und Gewährleistung des Ratsbetriebs von der
+Geschäftsordnung abweichen. Es hat den Rat darüber unverzüglich zu informieren. *
+5 Stimmt der Grosse Rat den Notstandsmassnahmen zu, bleiben sie gültig. Spätestens nach einem Jahr treten sie ausser Kraft. *
 3
 
 § 7
 Ratspräsidium
-1 Das Präsidium leitet die Geschäfte des Grossen Rates.
+1 Das Präsidium leitet die Geschäfte des Grossen Rats. *
 2 Das Präsidium stellt für jede Sitzung eine Tagesordnung auf und erlässt mit Aus nahme der Eröffnungssitzung die Sitzungseinladungen. *
 3 Zur Vorbereitung der Ratsverhandlungen können die Präsidien der Fraktionen oder
 der vorberatenden Kommissionen beigezogen werden.
@@ -110,19 +109,12 @@ das letzte Präsidium innehatte.
 Verfügung.
 § 8*
 Ratssekretariat
-1 Die Mitglieder des Sekretariates unterzeichnen mit dem Präsidenten oder der Präsidentin die Protokolle und alle vom Grossen Rat ausgehenden Schriftstücke.
+1 Die Mitglieder des Sekretariats unterzeichnen mit dem Präsidium die Protokolle
+und alle vom Grossen Rat ausgehenden Schriftstücke. *
 § 9*
 Stimmenzählende
 1 Die Stimmenzählenden ermitteln zusammen mit dem Ratssekretariat die Abstimmungsresultate.
-§ 10
-Parlamentsdienste
-1 Die Parlamentsdienste stehen dem Grossen Rat und seinen Organen für Dienstleistungen zur Verfügung.
-2 Sie führen die Geschäftsstelle des Büros, der Kommissionen und der Fraktionspräsidienkonferenz.
-3 Sie erfüllen insbesondere folgende Aufgaben:
-1.
-Planung und Organisation des Ratsbetriebes;
-2.
-Beratung der Ratsmitglieder in Verfahrensfragen;
+
 1)
 
 RB 170.3
@@ -130,19 +122,26 @@ RB 170.3
 3
 
 171.1
-3.
-4. *
-5. *
-6. *
-7. *
 
 GOGR
 
-Information und Dokumentation der Ratsmitglieder;
-Führung des Protokolls der Ratssitzungen;
-Führung des Protokolls des Büros (wird den Fraktionspräsidien und dem Regierungsrat zur Verfügung gestellt);
-Führung des Protokolls der Fraktionspräsidienkonferenz (wird den Büromitgliedern und dem Regierungsrat zur Verfügung gestellt);
-Erledigung der administrativen Sachgeschäfte.
+§ 9a *
+Beisitzende
+1 Die Beisitzenden können Stellvertretungsaufgaben und besondere Aufgaben im
+Ratsbüro wahrnehmen.
+§ 10
+Parlamentsdienste
+1 Die Parlamentsdienste stehen dem Grossen Rat und seinen Organen für Dienstleistungen zur Verfügung.
+2 Sie führen die Geschäftsstelle des Ratsbüros, der Kommissionen und der Fraktionspräsidienkonferenz. *
+3 Sie erfüllen insbesondere folgende Aufgaben:
+1. * Planung und Organisation des Ratsbetriebes
+2. * Beratung der Ratsmitglieder in Verfahrensfragen
+3. * Information und Dokumentation der Ratsmitglieder
+4. * Führung des Protokolls der Ratssitzungen
+5. * Führung des Protokolls des Ratsbüros (wird den Fraktionspräsidien und dem
+Regierungsrat zur Verfügung gestellt)
+6. * Führung des Protokolls der Fraktionspräsidienkonferenz (wird den Ratsbüromitgliedern und dem Regierungsrat zur Verfügung gestellt)
+7. * Erledigung der administrativen Sachgeschäfte
 
 2. Sitzungen
 § 11
@@ -151,14 +150,20 @@ Ort, Zeit
 2 Der Sitzungsbeginn wird am Sitzungsort durch Glockengeläute bekanntgegeben.
 § 12 *
 Sitzordnung
-1 Das Büro erstellt eine Sitzordnung. Es nimmt Rücksicht auf die bisherige Praxis
-sowie auf Wünsche der Fraktionen. *
+1 Das Ratsbüro erstellt eine Sitzordnung. Es nimmt Rücksicht auf die bisherige Praxis sowie auf Wünsche der Fraktionen. *
 § 13
 Einladung
-1 Die Sitzungseinladung erfolgt nach Rücksprache mit dem Präsidium des Regierungsrates. *
+1 Die Sitzungseinladung erfolgt nach Rücksprache mit dem Präsidium des Regierungsrats. *
 2 Der Regierungsrat oder 30 Mitglieder können unter Angabe der Gründe die Einberufung einer Sitzung verlangen.
 3 Unter Vorbehalt dringlicher Fälle soll jedes Mitglied mindestens zehn Tage vor der
 Sitzung im Besitz der Einladung mit der Tagesordnung sein.
+
+4
+
+GOGR
+
+171.1
+
 § 14
 Teilnahmepflicht, Entschuldigung
 1 Die Mitglieder sind verpflichtet, an den Sitzungen teilzunehmen.
@@ -166,38 +171,43 @@ Teilnahmepflicht, Entschuldigung
 möglichst frühzeitig schriftlich unter Angabe des Grundes zu entschuldigen. *
 3 … *
 § 15
-Besucher und Besucherinnen
-1 Besuchern und Besucherinnen steht eine Tribüne zur Verfügung.
+Besucherinnen und Besucher *
+1 Besucherinnen und Besuchern steht eine Tribüne zur Verfügung. *
 2 Wer die Verhandlungen stört, wird auf Anordnung des Präsidiums aus dem Saal
 gewiesen und wenn nötig polizeilich weggeführt. Bei störender Unruhe auf der Tribüne kann das Präsidium die Räumung anordnen. *
+§ 16
+Berichterstattung
+1 Medien, die sich bei den Parlamentsdiensten anmelden, erhalten Einladungen und
+Vorlagen. Es wird ihnen ein geeigneter Arbeitsplatz zur Verfügung gestellt. *
+2 Bei Bild- und Tonaufnahmen aus dem Sitzungssaal darf der Ratsbetrieb nicht gestört werden. Der Rat kann in Ausnahmefällen ein zeitlich befristetes Bild- und Tonaufnahmeverbot beschliessen.
+3 Medien, die zu den Sitzungen zugelassen sind, übernehmen damit die Verpflichtung, auf Begehren der Votantin oder des Votanten oder des Präsidiums unzutreffende Angaben über die Verhandlungen unverzüglich kostenlos zu berichtigen. Wird
+diese Verpflichtung nicht erfüllt, kann die Zulassung für eine bestimmte Zeit entzogen werden. Über den Ausschluss von einzelnen Medien, Berichterstatterinnen oder
+Berichterstattern entscheidet das Ratsbüro. *
+§ 16a * Elektronische Übertragung der Ratsdebatten
+1 Die Ratsdebatten werden mit Bild und Ton aufgenommen und als Live-Übertragung veröffentlicht. Bei den Aufnahmen dürfen keine persönlichen Unterlagen oder
+Materialien der Ratsmitglieder erkennbar sein.
+2 Die Aufnahmen sind ein Jahr lang verfügbar und danach dauerhaft durch das
+Staatsarchiv zu archivieren.
+3 Über Anträge auf vorzeitige Löschung des Bild- oder Tonmaterials entscheidet das
+Ratsbüro.
+§ 17 *
+Propagandamaterial, Kundgebungen *
+1 Wer zuhanden der Ratsmitglieder vor, während oder nach einer Sitzung im Sitzungsgebäude oder unmittelbar vor dessen Eingang Propagandamaterial verteilen
+oder auflegen lassen will, bedarf einer vorherigen Bewilligung des Ratsbüros. Dies
+gilt auch für die Durchführung von Kundgebungen oder ähnlichen Aktionen. *
 
-4
+5
 
 171.1
 
 GOGR
 
-§ 16
-
-Berichterstattung
-
-Medien, die sich bei den Parlamentsdiensten anmelden, erhalten Einladungen und
-Vorlagen. Es wird ihnen ein geeigneter Arbeitsplatz zur Verfügung gestellt. *
-2 Bei Bild- und Tonaufnahmen aus dem Sitzungssaal darf der Ratsbetrieb nicht gestört werden. Der Rat kann in Ausnahmefällen ein zeitlich befristetes Bild- und Ton aufnahmeverbot beschliessen.
-3 Medien, die zu den Sitzungen zugelassen sind, übernehmen damit die Verpflichtung, auf Begehren des Votanten oder der Votantin oder des Präsidiums unzutreffende Angaben über die Verhandlungen unverzüglich kostenlos zu berichtigen. Wird
-diese Verpflichtung nicht erfüllt, kann die Zulassung für eine bestimmte Zeit entzogen werden. Über den Ausschluss von einzelnen Medien, Berichterstattern oder Berichterstatterinnen entscheidet das Büro.
-1
-
-§ 17 *
-Propagandamaterial
-1 Wer an die Ratsmitglieder vor, während oder nach einer Sitzung im Sitzungsgebäude oder unmittelbar vor dessen Eingang Material, insbesondere Schriftstücke, verteilen oder auflegen lassen will, bedarf einer vorherigen Bewilligung des Büros. *
-
 3. Verhandlungen
 3.1. Allgemeines
 § 18
-Namensaufruf, Präsenz *
-1 Nach Eröffnung der Sitzung erfolgt der Namensaufruf.
-2 Wer verspätet erscheint oder vorzeitig weggehen muss, hat sich beim Ratssekretariat zu melden. *
+Präsenzerfassung *
+1 Nach Eröffnung der Sitzung wird die Präsenz erfasst. *
+2 Wer verspätet erscheint oder die Sitzung vorzeitig verlässt, hat sich beim Ratssekretariat zu melden. *
 § 18a * Beschlussfähigkeit
 1 Der Rat ist beschlussfähig, wenn mindestens 95 Mitglieder an der Sitzung teilnehmen. *
 § 19
@@ -205,45 +215,19 @@ Tagesordnung
 1 Das Präsidium stellt die Tagesordnung zur Diskussion.
 2 Geschäfte, die nicht unter Beachtung der Frist von § 13, aber spätestens bis am
 Vortag durch Ergänzung der Tagesordnung angekündigt worden sind, dürfen nur behandelt werden, wenn der Rat zustimmt.
-
-5
-
-171.1
 § 20
-
-GOGR
-
 Dringlichkeit
-
-Wird für ein Geschäft, das nicht auf der Tagesordnung steht, dringliche Behandlung beantragt, ist der Vorstoss zuhanden des Präsidiums und des Regierungsrates
-möglichst frühzeitig, spätestens jedoch gemäss § 19 Abs. 2, einzureichen. Stimmt
-der Rat der Dringlichkeit zu, ist das Geschäft an der gleichen Sitzung abschliessend
-zu behandeln. *
-1
-
+1 Wird für ein Geschäft, das nicht auf der Tagesordnung steht, dringliche Behandlung beantragt, ist der Vorstoss zuhanden des Präsidiums und des Regierungsrats
+möglichst frühzeitig einzureichen, spätestens jedoch gemäss § 19 Abs. 2. Stimmt der
+Rat der Dringlichkeit zu, ist das Geschäft an der gleichen Sitzung abschliessend zu
+behandeln. *
 § 21
-Vorlagen des Regierungsrates
+Vorlagen des Regierungsrats *
 1 Entwürfe für Gesetze, Verordnungen oder Beschlüsse sowie Voranschlag, Staatsrechnung und spezielle Kreditbegehren sind den Mitgliedern mit einer erläuternden
 Botschaft zuzustellen.
-2 Das Büro überweist die Vorlage an eine ständige oder an eine Spezialkommission
-zur Vorberatung. *
-3 Berichte können durch das Büro einer Kommission zur Vorberatung zugewiesen
-werden. *
-§ 21a * Kommissionsbericht
-1 Das Kommissionspräsidium erstattet zuhanden des Rates einen schriftlichen Bericht über die Kommissionsberatung. Dieser wird den Ratsmitgliedern vorgängig zugestellt.
-2 Der schriftliche Bericht ist nur ausnahmsweise im Rat zu verlesen. Das Kommissionspräsidium kann ergänzende mündliche Ausführungen machen.
-§ 22
-Eintreten, Rückweisung, Detailberatung *
-1 Bei jeder Vorlage ist zuerst über die Frage des Eintretens zu beraten und, sofern
-Eintreten nicht obligatorisch ist, zu beschliessen. Wird Eintreten beschlossen, folgt
-die Detailberatung. Beschliesst der Rat Nichteintreten, gilt das Geschäft als erle digt. *
-2 Nach dem Eintretensbeschluss oder in der Detailberatung kann der Rat ein Geschäft ganz oder teilweise zur Überarbeitung an den Regierungsrat oder an die vorberatende Kommission zurückweisen oder an eine neue Kommission zuweisen. *
-3 In der Detailberatung kann jedes Mitglied Änderungen, Streichungen oder Ergänzungen beantragen. *
-§ 23
-Wortbegehren
-1 Wer zu einem Geschäft sprechen oder einen Antrag stellen will, hat beim Präsidium das Wort zu verlangen. *
-2 Dieses erteilt das Wort in der Reihenfolge der Anmeldungen, unter diesen zuerst
-den Sprechern oder Sprecherinnen der Fraktionen. *
+2 Das Ratsbüro überweist die Vorlage an eine ständige Kommission oder an eine
+Spezialkommission zur Vorberatung. *
+3 Berichte können durch das Ratsbüro einer Kommission zur Vorberatung zugewiesen werden. *
 
 6
 
@@ -251,11 +235,26 @@ GOGR
 
 171.1
 
-Will sich das Präsidium an der Diskussion beteiligen, ist dies anzukündigen. Das
-Wort wird nach den bereits angemeldeten Rednern oder Rednerinnen ergriffen. Wird
-dabei ein Antrag gestellt oder ein Kommissionsbericht erstattet, übernimmt das Vizepräsidium die Leitung der Verhandlung.
-3
-
+§ 21a * Kommissionsbericht
+1 Das Kommissionspräsidium erstattet zuhanden des Rats einen schriftlichen Bericht
+über die Kommissionsberatung. Dieser wird den Ratsmitgliedern vorgängig zugestellt. *
+2 Der schriftliche Bericht ist nur ausnahmsweise im Rat zu verlesen. Das Kommissionspräsidium kann ergänzende mündliche Ausführungen machen.
+§ 22
+Eintreten, Rückweisung, Detailberatung *
+1 Bei Vorlagen, auf die nicht obligatorisch eingetreten werden muss, ist zuerst über
+die Frage des Eintretens zu beraten und zu beschliessen. Berichte können ohne Eintreten behandelt werden. Wird Eintreten nicht bestritten oder beschlossen, folgt die
+Detailberatung. Beschliesst der Rat Nichteintreten, gilt das Geschäft als erledigt. *
+2 Nach dem Eintretensbeschluss oder in der Detailberatung kann der Rat ein Geschäft ganz oder teilweise zur Überarbeitung an den Regierungsrat oder an die vorberatende Kommission zurückweisen oder an eine neue Kommission zuweisen. *
+3 In der Detailberatung kann jedes Mitglied Änderungen, Streichungen oder Ergänzungen beantragen. *
+4 Über Geschäfte, die dem Rat zur Kenntnisnahme vorgelegt werden, wird kein Beschluss gefasst. *
+§ 23
+Wortbegehren
+1 Wer zu einem Geschäft sprechen oder einen Antrag stellen will, hat beim Präsidium das Wort zu verlangen. *
+2 Dieses erteilt das Wort in der Reihenfolge der Anmeldungen, unter diesen zuerst
+den Sprecherinnen oder Sprechern der Fraktionen. *
+3 Will sich das Präsidium an der Diskussion beteiligen, ist dies anzukündigen. Das
+Wort wird nach den bereits angemeldeten Rednerinnen oder Rednern ergriffen. Wird
+dabei ein Antrag gestellt oder ein Kommissionsbericht erstattet, übernimmt das Vizepräsidium die Leitung der Verhandlung. *
 § 24
 Anträge
 1 Materielle Anträge sind dem Präsidium schriftlich einzureichen.
@@ -266,6 +265,13 @@ Verletzt ein Ratsmitglied diese Regel, wird es vom Präsidium ermahnt.
 2 Verletzt ein Ratsmitglied die dem Grossen Rat, dem Regierungsrat oder einzelnen
 Mitgliedern gebührende Achtung oder den Anstand, wird es vom Präsidium zur
 Ordnung gerufen.
+
+7
+
+171.1
+
+GOGR
+
 § 26
 Beschränkung der Redezeit
 1 Der Rat kann für Diskussionen die Dauer der Voten beschränken.
@@ -281,27 +287,18 @@ falls der Rat nicht anders beschliesst.
 § 29
 Schluss der Diskussion
 1 Wird das Wort nicht mehr verlangt, erklärt das Präsidium die Diskussion als geschlossen.
-2 Wird aufgrund eines Ordnungsantrages Schluss der Diskussion beschlossen, kann
+2 Wird aufgrund eines Ordnungsantrags Schluss der Diskussion beschlossen, kann
 eine Fraktion, die in der abgeschlossenen Diskussion noch nicht zu Wort gekommen
 ist, ihren Standpunkt noch einbringen. Ebenso erhält noch das Wort, wer es schon
-vorher verlangt hat und einen neuen Antrag stellen will. Der Sprecher oder die Spre cherin der vorberatenden Kommission und des Regierungsrates haben Anrecht auf
+vorher verlangt hat und einen neuen Antrag stellen will. Die Sprecherin oder der
+Sprecher der vorberatenden Kommission und der Regierungsrat haben Anrecht auf
 ein Schlusswort. *
-
-7
-
-171.1
 § 30
-
-GOGR
-
 Abstimmungsvorbereitung
-
-Nach Schluss der Diskussion stellt das Präsidium die Anträge zusammen und legt
+1 Nach Schluss der Diskussion stellt das Präsidium die Anträge zusammen und legt
 dar, wie abgestimmt wird. Wird ein anderes Verfahren beantragt und vom Präsidium
 bestritten, entscheidet der Rat. Dem Begehren, über eine teilbare Frage getrennt
 abzustimmen, soll grundsätzlich entsprochen werden.
-1
-
 § 31
 Abstimmungsverfahren *
 1 Über Unterabänderungsanträge ist vor den Abänderungsanträgen und über diese
@@ -313,58 +310,39 @@ ins Mehr gesetzt; jedes Mitglied kann nur für einen Antrag stimmen. Erhält in 
 ersten Abstimmung kein Hauptantrag die absolute Mehrheit der Stimmenden, wird
 darüber abgestimmt, welcher von den zwei Anträgen, die am wenigsten Stimmen erhielten, aus der Abstimmung fällt. Dann wird die Abstimmung in gleicher Weise
 über die verbliebenen Anträge fortgesetzt, bis einer von ihnen obsiegt. *
+
+8
+
+GOGR
+
+171.1
+
 § 32 *
-Durchführung der Abstimmung
+Durchführung der Wahlen und Abstimmungen *
 1 Wahlen und Abstimmungen erfolgen offen, wenn nicht eine besondere Rechtsgrundlage das geheime Abstimmungsverfahren verlangt.
-2 Die Ratsmitglieder geben ihre Stimme ab, indem sie sich von ihren Sitzen erheben.
-Sie können sich der Stimme enthalten. In Schlussabstimmungen und bei Beschlüssen von erheblicher Tragweite sind die Ergebnisse auszuzählen.
+2 Die Ratsmitglieder geben ihre Stimme bei offenen Wahlen und offenen Abstimmungen über das elektronische Abstimmungssystem ab. Das Stimmverhalten der
+einzelnen Ratsmitglieder und das Gesamtergebnis werden im Ratssaal angezeigt und
+mit dem Protokoll öffentlich gemacht. *
+2bis Kann nicht elektronisch abgestimmt werden, geben die Ratsmitglieder ihre Stimme ab, indem sie sich von ihren Sitzen erheben. In Schlussabstimmungen und bei
+Beschlüssen von erheblicher Tragweite sind die Abstimmungen durch Namensaufruf durchzuführen. Zudem sind die Abstimmungen durch Namensaufruf durchzuführen, wenn mindestens 30 Mitglieder einem entsprechenden Antrag zustimmen. *
 3 Bei offenen Wahlen oder offenen Abstimmungen ohne Auszählungserfordernis
 stellt das Ratspräsidium bei offensichtlichem Ergebnis die Mehrheit fest. Bestehen
 darüber Zweifel oder verlangt es ein Ratsmitglied, lässt das Präsidium die Stimmen
 auszählen. Auf Anordnung des Präsidiums oder auf Begehren aus dem Rat wird das
-Gegenmehr ermittelt. Werden Unstimmigkeiten geltend gemacht, kann die Abstimmung wiederholt werden.
-4 Bei geheimen Wahlen oder geheimen Abstimmungen ermitteln die Stimmenzählenden mit den Sekretariatsmitgliedern das Ergebnis und erstellen darüber ein Protokoll.
-5 Die Abstimmung ist durch Namensaufruf durchzuführen, wenn 30 Mitglieder einem entsprechenden Antrag zustimmen. Die Ratsmitglieder geben ihre Stimme sitzend ab. Name und Stimmabgabe werden protokolliert. Als gültige Stimmen zählen
-nur Antworten, die unmittelbar nach Verlesen des Namens erteilt werden.
-
-8
-
-171.1
-
-GOGR
-
+Gegenmehr ermittelt. Werden Unstimmigkeiten geltend gemacht, kann die Wahl
+oder die Abstimmung wiederholt werden. *
+4 Bei geheimen Wahlen oder geheimen Abstimmungen ermitteln die Stimmenzählenden mit den Sekretariatsmitgliedern das Ergebnis und erstellen darüber ein Protokoll. Das Protokoll wird veröffentlicht. *
+5 Bei Abstimmungen durch Namensaufruf geben die Ratsmitglieder ihre Stimme sitzend ab. Name und Stimmabgabe werden protokolliert. Als gültige Stimmen zählen
+nur Antworten, die unmittelbar nach Verlesen des Namens erteilt werden. Das Protokoll wird veröffentlicht. *
 § 33
-
 Rückkommensanträge *
-
-Am Schluss einer Lesung können Rückkommensanträge gestellt werden. Stimmt
+1 Am Schluss einer Lesung können Rückkommensanträge gestellt werden. Stimmt
 der Rat zu, findet die Detailberatung über die Bestimmungen, auf welche zurückgekommen wird, nochmals statt. *
 2 … *
-1
-
 § 33a * Schlussabstimmung
 1 Über die gesamte Vorlage wird in einer Schlussabstimmung entschieden.
 2 Weist die angenommene Vorlage gegenüber dem Entwurf wesentliche Änderungen
 auf, ist sie in der bereinigten Fassung zuzustellen.
-§ 34
-Stimme des Präsidenten oder der Präsidentin
-1 Bei Abstimmungen übt das Präsidium das Stimmrecht wie die übrigen Ratsmitglieder aus. Ergibt sich bei offenen Abstimmungen Stimmengleichheit, gilt jener Antrag
-als angenommen, für den der Präsident oder die Präsidentin gestimmt hat. Bei vor heriger Stimmenthaltung fällt er oder sie den Stichentscheid. *
-2 Ergibt sich bei geheimen Abstimmungen Stimmengleichheit, ist der Antrag abgelehnt.
-§ 35 *
-Protokoll
-1 Das Protokoll gibt Aufschluss über Ort und Zeit der Sitzung, die Teilnehmenden
-und den Gang der Verhandlungen. Anträge sind im Wortlaut aufzunehmen. Abstimmungen werden mit ihrem Ergebnis, bei Auszählung mit den Stimmenzahlen protokolliert.
-2 Die Verwendung von Aufnahmegeräten als Hilfsmittel zur Protokollführung ist erlaubt. Massgeblich ist das schriftliche Protokoll. Für einzelne Verhandlungsgegenstände kann der Rat die Aufnahme eines wörtlichen Protokolls beschliessen.
-3 Das Protokoll wird durch das Büro genehmigt und liegt in der folgenden, ausnahmsweise in der übernächsten Sitzung im Ratssaal auf. Protokollberichtigungen
-können innert fünf Tagen nach der Auflage schriftlich beim Präsidium beantragt
-werden. Über die Berichtigung entscheidet das Büro.
-4 Das Protokoll ist öffentlich. Es kann bei den Parlamentsdiensten bezogen oder im
-Internet eingesehen werden. *
-§ 36
-Besondere Beratungsformen
-1 Erscheinen Beratungsformen am Platz, die von den in diesem Reglement vorgesehenen Verfahren abweichen, beschliesst darüber der Rat von Fall zu Fall. Er kann
-insbesondere Augenscheine oder Besichtigungen durchführen.
 
 9
 
@@ -372,9 +350,26 @@ insbesondere Augenscheine oder Besichtigungen durchführen.
 
 GOGR
 
-Das Büro kann in besonderen Fällen den Einsatz geeigneter Präsentationsmittel zur
-Unterstützung der Beratungen bewilligen. *
-2
+§ 34
+Stimme des Präsidenten oder der Präsidentin
+1 Bei Abstimmungen übt das Präsidium das Stimmrecht wie die übrigen Ratsmitglieder aus. Ergibt sich bei offenen Abstimmungen Stimmengleichheit, gilt jener Antrag
+als angenommen, für den der Präsident oder die Präsidentin gestimmt hat. Bei vorheriger Stimmenthaltung fällt er oder sie den Stichentscheid. *
+2 Ergibt sich bei geheimen Abstimmungen Stimmengleichheit, ist der Antrag abgelehnt.
+§ 35 *
+Protokoll
+1 Das Protokoll gibt Aufschluss über Ort und Zeit der Sitzung, die Teilnehmenden
+und den Gang der Verhandlungen. Anträge sind im Wortlaut aufzunehmen. Abstimmungen werden gemäss § 32 protokolliert. *
+2 Die Verwendung von Aufnahmegeräten als Hilfsmittel zur Protokollführung ist erlaubt. Massgeblich ist das schriftliche Wortprotokoll. *
+3 Das Protokoll wird durch das Ratsbüro genehmigt und auf der Internetseite des
+Grossen Rats in der Regel am Vortag der Folgesitzung veröffentlicht. Protokollberichtigungen können innert fünf Tagen nach der elektronischen Publikation schriftlich beim Präsidium beantragt werden. Über die Berichtigung entscheidet das Ratsbüro abschliessend. *
+4 Das Protokoll ist öffentlich. Es kann bei den Parlamentsdiensten bezogen oder im
+Internet eingesehen werden. *
+§ 36
+Besondere Beratungsformen
+1 Erscheinen Beratungsformen am Platz, die von den in diesem Reglement vorgesehenen Verfahren abweichen, beschliesst darüber der Rat von Fall zu Fall. Er kann
+insbesondere Augenscheine oder Besichtigungen durchführen.
+2 Das Ratsbüro kann in besonderen Fällen den Einsatz geeigneter Präsentationsmittel
+zur Unterstützung der Beratungen bewilligen. *
 
 3.2. Gesetze, Verordnungen und weitere Erlasse
 § 37 *
@@ -383,14 +378,23 @@ Vorberatende Kommission
 durch eine Kommission vorzuberaten.
 1bis Zur konsultativen Mitwirkung bei interkantonalen Verträgen, die der Beschlussfassung durch den Grossen Rat unterliegen, beantragt der Regierungsrat rechtzeitig
 die vorgezogene Bildung einer Spezialkommission. *
-2 Eine Ausweitung über den Bereich der Vorlage hinaus ist unter Wahrung der Mitwirkungsrechte des Regierungsrates gemäss § 42 der Kantonsverfassung zulässig.
+
+10
+
+GOGR
+
+171.1
+
+Eine Ausweitung über den Bereich der Vorlage hinaus ist unter Wahrung der Mitwirkungsrechte des Regierungsrats gemäss § 42 der Kantonsverfassung zulässig. *
+2
+
 § 38
 Erste und zweite Lesung
 1 Vorlagen für Gesetze und Verordnungen werden, unter Vorbehalt von § 53a, zweimal durchberaten. Nach jeder Lesung ist die entsprechende Fassung zuzustellen, sofern Änderungen beschlossen wurden. Die vorberatende Kommission kann für die
 zweite Lesung neue Anträge stellen, die vorgängig ebenfalls zugestellt werden. Die
 zweite Lesung findet, sofern keine Dringlichkeit besteht, in einer späteren Sitzung
 statt. *
-2 Bei Beschlüssen über Staatsverträge und Konkordate sowie bei Erlassen, die lediglich der Genehmigung des Grossen Rates bedürfen, findet nur eine Lesung statt.
+2 Bei Beschlüssen über Staatsverträge und Konkordate sowie bei Erlassen, die lediglich der Genehmigung des Grossen Rats bedürfen, findet nur eine Lesung statt. *
 § 39
 Bereinigung
 1 Nach der letzten Lesung wird, Dringlichkeit vorbehalten, jeder Erlass der Gesetzgebungs- und Redaktionskommission zur Bereinigung übergeben. Diese umfasst die
@@ -399,51 +403,17 @@ redaktionelle Korrektur sowie die Beseitigung von Widersprüchen oder Unstimmigk
 § 40
 Redaktionslesung, Schlussabstimmung
 1 Über die Fassung der Gesetzgebungs- und Redaktionskommission wird eine Redaktionslesung durchgeführt. Im Anschluss daran erfolgt die Schlussabstimmung.
-
-10
-
-171.1
-
-GOGR
-
 § 41 *
-
 Behördenreferendum
-
-Wird ein Erlass, welcher der fakultativen Volksabstimmung unterliegt, in der
+1 Wird ein Erlass, welcher der fakultativen Volksabstimmung unterliegt, in der
 Schlussabstimmung angenommen, stellt das Präsidium die Frage, wer sich für eine
-Volksabstimmung ausspreche. Eine Diskussion findet nicht statt. Das Ergebnis ist
-auszuzählen.
-1
-
+Volksabstimmung ausspreche. Eine Diskussion findet nicht statt. Das Ergebnis wird
+ermittelt. *
 § 42 *
 Botschaft an die Stimmberechtigten
 1 Abstimmungsvorlagen sind den Stimmberechtigten mit einer erläuternden Botschaft zu unterbreiten. Diese wird in der Regel durch den Regierungsrat verfasst.
-Ausnahmsweise kann der Grosse Rat das Büro oder die vorberatende Kommission
-mit der Abfassung der Botschaft beauftragen; diese wird als Botschaft des Grossen
-Rates veröffentlicht.
-
-3.3. Persönliche Vorstösse
-§ 43
-Parlamentarische Initiative
-1 Mit der Parlamentarischen Initiative wird dem Rat der Auftrag erteilt, aufgrund eines ausgearbeiteten Entwurfes den Erlass, die Abänderung oder die Aufhebung einer
-Verfassungsvorschrift, eines Gesetzes, einer grossrätlichen Verordnung oder eines
-Grossratsbeschlusses zu prüfen.
-2 Eine Parlamentarische Initiative kann von einem Mitglied, mehreren Mitgliedern
-oder von einer Kommission des Rates vorgelegt werden. Der ausgearbeitete Entwurf
-ist mit einer Begründung zu versehen und mit den Unterschriften der Mitglieder,
-welche sie unterstützen, zuhanden des Präsidiums einzureichen. *
-3 Das Präsidium gibt dem Rat vom Eingang der Parlamentarischen Initiative Kenntnis. Die Parlamentsdienste teilen den Wortlaut, die Namen der Unterzeichnenden
-und die Begründung schriftlich mit.
-4 Das Büro lädt den Regierungsrat zu einer Stellungnahme zum Verfahren und zum
-Inhalt ein. Die Stellungnahme des Regierungsrates ist in der Regel innert zwei Monaten zu erstatten und erfolgt zuhanden des Rates. *
-5 Der oder die Erstunterzeichnende kann die Parlamentarische Initiative bis zum Abschluss der Beratung mit einer kurzen Begründung zurückziehen. Wer mitunterzeichnet hat, kann an der Parlamentarischen Initiative festhalten. *
-§ 44
-Rückweisung einer Parlamentarischen Initiative
-1 Das Büro weist nach Anhören des Regierungsrates eine Parlamentarische Initiative
-zurück, wenn sie sich auf einen Gegenstand bezieht, welcher schon als Ratsgeschäft
-anhängig ist, oder wenn der Gegenstand vom Regierungsrat als Vorlage vorbereitet
-und innerhalb eines halben Jahres dem Grossen Rat vorgelegt wird.
+Ausnahmsweise kann der Grosse Rat das Ratsbüro oder die vorberatende Kommission mit der Abfassung der Botschaft beauftragen. Diese wird als Botschaft des
+Grossen Rats veröffentlicht. *
 
 11
 
@@ -451,13 +421,46 @@ und innerhalb eines halben Jahres dem Grossen Rat vorgelegt wird.
 
 GOGR
 
-Wird die Rückweisung aus der Mitte des Rates angefochten, beschliesst der Rat
-ohne vorgängige Diskussion über die Entgegennahme der Initiative.
-2
+3.3. Persönliche Vorstösse
+§ 42a * Datum der Einreichung
+1 Persönliche Vorstösse tragen das Datum der Ratssitzung, an der sie eingereicht
+werden. Werden sie früher eingereicht, gilt das Datum der nächstfolgenden Ratssitzung. Vorstösse mit Antrag auf Dringlichkeit tragen das Datum der Einreichung.
+§ 42b * Form
+1 Persönliche Vorstösse werden in Papierform mit Originalunterschrift an einer Ratssitzung, elektronisch oder postalisch bei den Parlamentsdiensten zuhanden des Präsidiums eingereicht.
+2 Elektronisch eingereichte Vorstösse müssen mit einer anerkannten elektronischen
+Signatur versehen sein. Der Vorstoss muss bis Sitzungsbeginn bei den Parlamentsdiensten eingetroffen sein.
+3 Die Einreichung per Post setzt voraus, dass der Vorstoss in Papierform mit Origi nalunterschrift eingeht. Der Vorstoss muss bis am Vortag vor einer Ratssitzung bei
+den Parlamentsdiensten eingetroffen sein.
+4 Die Parlamentsdienste lassen den Vorstoss bei den Ratsmitgliedern zur Mitunterzeichnung zirkulieren mit Ausnahme der Einfachen Anfrage.
+§ 43
+Parlamentarische Initiative
+1 Mit der Parlamentarischen Initiative wird dem Rat der Auftrag erteilt, aufgrund eines ausgearbeiteten Entwurfes den Erlass, die Abänderung oder die Aufhebung einer
+Verfassungsvorschrift, eines Gesetzes, einer grossrätlichen Verordnung oder eines
+Grossratsbeschlusses zu prüfen.
+2 Eine Parlamentarische Initiative kann von einem Mitglied, mehreren Mitgliedern
+oder von einer Kommission des Rats vorgelegt werden. Der ausgearbeitete Entwurf
+ist mit einer Begründung zu versehen und mit den Unterschriften der Mitglieder,
+welche sie unterstützen, einzureichen. *
+3 Das Präsidium gibt dem Rat vom Eingang der Parlamentarischen Initiative Kenntnis. Die Parlamentsdienste teilen den Wortlaut, die Namen der Unterzeichnenden
+und die Begründung schriftlich mit.
+4 Das Ratsbüro lädt den Regierungsrat zu einer Stellungnahme zum Verfahren und
+zum Inhalt ein. Die Stellungnahme des Regierungsrats ist in der Regel innert zwei
+Monaten zu erstatten und erfolgt zuhanden des Rats. *
+5 Die oder der Erstunterzeichnende kann die Parlamentarische Initiative bis zum Abschluss der Beratung mit einer kurzen Begründung zurückziehen. Wer mitunterzeichnet hat, kann an der Parlamentarischen Initiative festhalten. *
 
+12
+
+GOGR
+
+171.1
+
+§ 44
+Rückweisung einer Parlamentarischen Initiative
+1 Das Ratsbüro weist nach Anhören des Regierungsrats eine Parlamentarische Initiative zurück, wenn sie sich auf einen Gegenstand bezieht, welcher schon als Ratsgeschäft anhängig ist, oder wenn der Gegenstand vom Regierungsrat als Vorlage vorbereitet und innerhalb eines halben Jahrs dem Grossen Rat vorgelegt wird. *
+2 Wird die Rückweisung aus der Mitte des Rats angefochten, beschliesst der Rat ohne vorgängige Diskussion über die Entgegennahme der Initiative. *
 § 45
 Erledigung einer Parlamentarischen Initiative
-1 Das Präsidium stellt durch Abstimmung fest, ob der Rat die Parlamentarische Initiative vorläufig unterstützt. Trifft dies zu, überweist das Büro die Initiative einer
+1 Das Präsidium stellt durch Abstimmung fest, ob der Rat die Parlamentarische Initiative vorläufig unterstützt. Trifft dies zu, überweist das Ratsbüro die Initiative einer
 Kommission gemäss § 60 oder § 60a zu Bericht und Antrag. *
 2 Die Kommission berät den Entwurf. Sie kann Zwischenergebnisse ihrer Beratungen dem Regierungsrat und allenfalls interessierten Kreisen zur Stellungnahme unterbreiten. Sie kann Änderungen, einen Gegenvorschlag oder die Ablehnung der
 Parlamentarischen Initiative beantragen. *
@@ -467,51 +470,64 @@ Motion
 1 Mit einer Motion wird dem Regierungsrat der Auftrag erteilt, für den Erlass, die
 Abänderung oder die Aufhebung einer Verfassungsvorschrift, eines Gesetzes, einer
 grossrätlichen Verordnung oder eines Grossratsbeschlusses einen formulierten Entwurf zu unterbreiten.
-2 Eine Motion kann von einem Mitglied, mehreren Mitgliedern oder von einer Kommission des Rates vorgelegt werden. Sie ist mit einem Antrag und einer Begründung
-zu versehen und mit den Unterschriften der Mitglieder, welche sie unterstützen, zuhanden des Präsidiums einzureichen. *
+2 Eine Motion kann von einem Mitglied, mehreren Mitgliedern oder von einer Kommission des Rats vorgelegt werden. Sie ist mit einem Antrag und einer Begründung
+zu versehen und mit den Unterschriften der Mitglieder, welche sie unterstützen, einzureichen. *
 3 Das Präsidium gibt dem Rat vom Eingang einer Motion Kenntnis. Die Parlamentsdienste teilen den Wortlaut, die Namen der Unterzeichnenden und die Begründung
 schriftlich mit.
-4 Die Antwort des Regierungsrates erfolgt innert Jahresfrist schriftlich. Aus triftigen
-Gründen kann das Büro auf Antrag des Regierungsrates und nach Anhörung des
-Motionärs oder der Motionärin eine Fristerstreckung bewilligen. Die Antwort wird
+4 Die Antwort des Regierungsrats erfolgt innert Jahresfrist schriftlich. Aus triftigen
+Gründen kann das Ratsbüro auf Antrag des Regierungsrats und nach Anhörung der
+Motionärin oder des Motionärs eine Fristerstreckung bewilligen. Die Antwort wird
 den Ratsmitgliedern spätestens mit der Sitzungseinladung zugestellt. Nach der Diskussion wird abgestimmt, ob die Motion erheblich erklärt wird. *
 5 Enthält eine Motion verschiedene Forderungen, kann der oder die Erstunterzeichnende oder der Regierungsrat eine Erheblicherklärung nur einzelner Forderungen
 verlangen, sofern dies ohne Änderung des Motionsantrags möglich ist. Es ist in diesem Fall über jede Forderung der Motion einzeln abzustimmen. *
-6 Der oder die Erstunterzeichnende kann die Motion bis zum Abschluss der Beratung
-mit einer kurzen Begründung zurückziehen. Wer mitunterzeichnet hat, kann an der
-Motion festhalten. *
 
-12
+13
 
 171.1
 
 GOGR
 
+Die oder der Erstunterzeichnende kann die Motion bis zum Abschluss der Beratung
+mit einer kurzen Begründung zurückziehen. Wer mitunterzeichnet hat, kann an der
+Motion festhalten. *
+6
+
 § 47
-
 Erledigung einer Motion
-
-Erklärt der Rat eine Motion erheblich, hat der Regierungsrat über den Auftrag in nert zwei Jahren Bericht zu erstatten und Antrag zu stellen. Damit ist der Motions auftrag erfüllt.
+1 Erklärt der Rat eine Motion erheblich, hat der Regierungsrat über den Auftrag innert zwei Jahren Bericht zu erstatten und Antrag zu stellen. Damit ist der Motionsauftrag erfüllt.
 2 Wird der Motionsauftrag erfüllt, bevor der Regierungsrat Bericht erstattet, stellt der
 Regierungsrat Antrag auf Erledigung durch Abschreibung.
 3 Kann ein Motionsauftrag innert Frist nicht erfüllt werden, legt der Regierungsrat
-vor Ablauf der Frist die Gründe dar und stellt dem Büro Antrag auf eine Nachfrist. *
+vor Ablauf der Frist die Gründe dar und stellt dem Ratsbüro Antrag auf eine Nachfrist. *
 4 Erachtet der Regierungsrat einen Motionsauftrag als nicht erfüllbar, stellt er dem
 Rat Antrag auf Entlastung. *
-1
-
 § 47a * Standesinitiative
 1 Ein Antrag auf Überweisung einer Standesinitiative wird auf dem Motionsweg eingereicht.
+§ 47b * Kantonsreferendum
+1 Wer ein Kantonsreferendum im Sinne von Art. 141 Abs. 1 der Bundesverfassung
+(BV)1) ergreifen will, hat den Erlass und einen Entwurf des Beschlusses des Grossen
+Rats mit einer kurzen Begründung bis am Vortag der vorletzten Ratssitzung vor Ablauf der eidgenössischen Referendumsfrist vorzulegen.
 § 48
 Leistungsmotion
-1 Mit einer Leistungsmotion wird dem Regierungsrat der Auftrag erteilt, in Verwaltungsbereichen mit Globalbudgets bei bestimmten Leistungsgruppen ein vorgegebenes alternatives Leistungsniveau oder ein vorgegebenes neues Leistungsziel ins Globalbudget aufzunehmen oder ein bestehendes Leistungsziel zu streichen. Besteht für
+1 Mit einer Leistungsmotion wird dem Regierungsrat der Auftrag erteilt, in Verwaltungsbereichen mit Globalbudgets bei bestimmten Produktegruppen ein vorgegebenes alternatives Leistungsniveau oder ein vorgegebenes neues Leistungsziel ins Globalbudget aufzunehmen oder ein bestehendes Leistungsziel zu streichen. Besteht für
 das alternative Leistungsniveau oder das neue Leistungsziel keine genügende
-Grundlage im Gesetz, oder basiert ein zu streichendes Leistungsziel auf einem konkreten Auftrag des Gesetzes, ist der Weg der Motion zur Anpassung der gesetzlichen
-Grundlage vorweg zu beschreiten. *
-2 Eine Leistungsmotion kann von der Geschäftsprüfungs- und Finanzkommission
+Grundlage im Gesetz oder ist ein zu streichendes Leistungsziel in einem Gesetz festgelegt, ist statt einer Leistungsmotion eine Motion zur Anpassung der gesetzlichen
+Grundlage einzureichen. *
+
+1)
+
+14
+
+SR 101
+
+GOGR
+
+171.1
+
+Eine Leistungsmotion kann von der Geschäftsprüfungs- und Finanzkommission
 oder mindestens 30 Ratsmitgliedern vorgelegt werden. Sie ist mit einem Antrag und
 einer Begründung zu versehen und mit den Unterschriften der Mitglieder, welche sie
-unterstützen, zuhanden des Präsidiums einzureichen. *
+unterstützen, einzureichen. *
 3 Das Präsidium gibt dem Rat vom Eingang einer Leistungsmotion Kenntnis. Die
 Parlamentsdienste teilen den Wortlaut, die Namen der Unterzeichnenden und die
 Begründung schriftlich mit.
@@ -521,57 +537,48 @@ Stellung.
 6 Die Kommission oder der oder die Erstunterzeichnende kann die Leistungsmotion
 bis zum Abschluss der Beratungen mit einer kurzen Begründung zurückziehen. Wer
 mitunterzeichnet hat, kann an der Leistungsmotion festhalten. *
+2
 
-13
-
-171.1
 § 49
-
-GOGR
-
 Erledigung einer Leistungsmotion
-
-Erklärt der Rat eine Leistungsmotion erheblich, unterbreitet ihm der Regierungsrat
+1 Erklärt der Rat eine Leistungsmotion erheblich, unterbreitet ihm der Regierungsrat
 spätestens im übernächsten Globalbudget die verlangte Vorlage. Wird die Leistungsmotion bis Ende Januar eingereicht und in der Folge erheblich erklärt, ist sie mit
 dem nächsten Globalbudget umzusetzen. *
 2 Wird der Auftrag der Leistungsmotion erfüllt, bevor der Regierungsrat Bericht erstattet, stellt der Regierungsrat Antrag auf Erledigung durch Abschreibung.
-3 Gelangt der Regierungsrat zur Ansicht, der Auftrag lasse sich nicht innert der vor gesehenen Frist erreichen, so legt er dar, mit welchen Massnahmen und innert welcher Frist die Vorgabe erreicht werden kann.
-1
-
+3 Gelangt der Regierungsrat zur Ansicht, der Auftrag lasse sich nicht innert der vorgesehenen Frist erreichen, so legt er dar, mit welchen Massnahmen und innert welcher Frist die Vorgabe erreicht werden kann.
 § 50
 Interpellation
 1 Mit einer Interpellation wird vom Regierungsrat Auskunft über eine zu seinem Geschäftsbereich gehörende kantonale Angelegenheit verlangt.
-2 Eine Interpellation kann von einem Mitglied oder mehreren Mitgliedern des Rates
+2 Eine Interpellation kann von einem Mitglied oder mehreren Mitgliedern des Rats
 zuhanden des Präsidiums eingereicht werden. Sie ist zu begründen und kann von
 weiteren Ratsmitgliedern unterzeichnet werden. *
 3 Das Präsidium gibt dem Rat vom Eingang einer Interpellation Kenntnis. Die Parlamentsdienste teilen den Wortlaut, die Namen der Unterzeichnenden und die Begründung schriftlich mit.
-4 Die Antwort des Regierungsrates erfolgt innert Jahresfrist schriftlich. Sie wird den
+4 Die Antwort des Regierungsrats erfolgt innert Jahresfrist schriftlich. Sie wird den
 Ratsmitgliedern spätestens mit der Sitzungseinladung zugestellt. Eine Interpellation,
-für die dringliche Behandlung beschlossen wird, kann mündlich beantwortet werden.
-5 Im Rat erhält der oder die Erstunterzeichnende das Wort zu einer kurzen Erklärung, ob er oder sie mit der Antwort zufrieden ist. Eine Diskussion findet statt, wenn
-sie von einer Mehrheit auf Antrag beschlossen wird. Sie ist in der Regel in derselben
-Sitzung durchzuführen. *
-§ 51
-Einfache Anfrage
-1 Eine Auskunft, die durch eine Interpellation verlangt werden kann, ist vom Regierungsrat auch auf eine Einfache Anfrage hin zu erteilen. Eine solche kann von einem
-Mitglied oder von mehreren Mitgliedern des Rates ausgehen und ist dem Präsidium
-unterzeichnet einzureichen. Dieses überweist die Einfache Anfrage dem Regierungsrat und teilt zu Beginn der nächsten Sitzung den Eingang mit.
-2 Der Regierungsrat beantwortet Einfache Anfragen schriftlich, in der Regel innerhalb von zwei Monaten. Einfache Anfragen werden den Ratsmitgliedern mit der
-Antwort des Regierungsrates zugestellt. Eine Diskussion findet nicht statt.
+für die dringliche Behandlung beschlossen wird, kann mündlich beantwortet werden. *
 
-14
+15
 
 171.1
 
 GOGR
 
+Im Rat erhält der oder die Erstunterzeichnende das Wort zu einer kurzen Erklärung, ob er oder sie mit der Antwort zufrieden ist. Eine Diskussion findet statt, wenn
+sie von einer Mehrheit auf Antrag beschlossen wird. Sie ist in der Regel in derselben
+Sitzung durchzuführen. *
+5
+
+§ 51
+Einfache Anfrage
+1 Eine Auskunft, die durch eine Interpellation verlangt werden kann, ist vom Regierungsrat auch auf eine Einfache Anfrage hin zu erteilen. Eine solche kann von einem
+Mitglied oder von mehreren Mitgliedern des Rats ausgehen und ist unterzeichnet
+einzureichen. *
+1bis Eine Einfache Anfrage darf höchstens fünf Fragen ohne zusätzliche Teilfragen
+umfassen. *
+2 Der Regierungsrat beantwortet Einfache Anfragen schriftlich, in der Regel innerhalb von zwei Monaten. Eine Diskussion findet nicht statt. *
 § 52 *
-
 Andere Anträge
-
-Für Anträge von Kommissionen oder Ratsmitgliedern an den Regierungsrat, welche die Einhaltung geltenden Rechtes, die Einholung von Berichten oder die Anordnung einer Untersuchung betreffen, gilt das Verfahren für Motionen sinngemäss. *
-1
-
+1 Für Anträge von Kommissionen oder Ratsmitgliedern an den Regierungsrat, welche die Einhaltung geltenden Rechtes, die Einholung von Berichten oder die Anordnung einer Untersuchung betreffen, gilt das Verfahren für Motionen sinngemäss. *
 § 52a * Fragestunde
 1 Mit einer Frage wird vom Regierungsrat Auskunft über eine zu seinem Geschäftsbereich gehörende kantonale Angelegenheit verlangt.
 2 Pro traktandierte Fragestunde darf von einem Ratsmitglied maximal eine Frage gestellt werden. Sie ist kurz und klar zu formulieren und zu begründen.
@@ -585,45 +592,52 @@ traktandiert werden.
 6 Eine sachbezogene Verständnis- oder Nachfrage ist zulässig.
 7 Es findet keine Diskussion statt.
 
+16
+
+GOGR
+
+171.1
+
 3.4. Volksinitiativen, Petitionen und andere Eingaben
 § 53
 Volksinitiativen
-1 Begehren gemäss § 26 der Kantonsverfassung werden vom Büro zu Bericht und
-Antrag einer Kommission überwiesen. Das Kommissionspräsidium holt beim Regierungsrat einen Bericht über die Gültigkeit und zum Inhalt des Begehrens ein. *
+1 Begehren gemäss § 26 der Kantonsverfassung werden vom Ratsbüro zu Bericht
+und Antrag einer Kommission überwiesen. Das Kommissionspräsidium holt beim
+Regierungsrat einen Bericht über die Gültigkeit und zum Inhalt des Begehrens ein. *
 2 Die Kommission kann dem Grossen Rat auch einen Gegenvorschlag beantragen.
 Liegt kein solcher Antrag vor, kann der Grosse Rat die Kommission mit der Ausar beitung eines solchen beauftragen. *
 § 53a * Beschlussfassung über Volksinitiativen
 1 Die Beratungen über Begehren nach § 26 der Kantonsverfassung und über allfällige Gegenvorschläge erfolgen in einer Lesung.
 2 Ein allfälliger Gegenvorschlag ist vom Rat vor der Beschlussfassung zum Initiativbegehren zu bereinigen.
-
-15
-
-171.1
-
-GOGR
-
-Der Rat entscheidet zuerst über die Zustimmung zum Initiativbegehren. Stimmt er
+3 Der Rat entscheidet zuerst über die Zustimmung zum Initiativbegehren. Stimmt er
 ihm zu, entfällt der Gegenvorschlag. Lehnt er es ab, so beschliesst er anschliessend
 über den Gegenvorschlag.
 4 Für den Fall des Rückzugs der Initiative beschliesst der Rat im Rahmen der
 Schlussabstimmung über einen ausformulierten Gegenvorschlag auf Gesetzesstufe
 in einer Eventualabstimmung über das Behördenreferendum.
-3
-
 § 54 *
 Petitionen
 1 Petitionen an den Grossen Rat nimmt das Präsidium entgegen und überweist sie an
 die Justizkommission. Petitionen, auf die § 5 des Gesetzes über die Ausübung des
-Petitionsrechtes1) anwendbar ist, werden von der Justizkommission abschliessend
-behandelt. In den anderen Fällen kann die Justizkommission die Stellungnahme des
-Regierungsrates einholen. Sie erstattet dem Grossen Rat Bericht und stellt Antrag.
-Die Antwort im Sinne von § 4 des Gesetzes über die Ausübung des Petitionsrechts
-erfolgt durch Protokollauszug.
+Petitionsrechts1) anwendbar ist, werden von der Justizkommission abschliessend behandelt. Bei Bedarf kann die Justizkommission eine Stellungnahme des Regierungsrats einholen. Sie erstattet dem Grossen Rat Bericht und stellt Antrag. Die Antwort
+im Sinne von § 4 des Gesetzes über die Ausübung des Petitionsrechts erfolgt durch
+Protokollauszug. *
 § 55
 Andere Eingaben
-1 Andere Eingaben an den Grossen Rat legt das Präsidium dem Büro zur Erledigung
-vor. Das Büro kann die Eingabe ad acta legen, dem Rat unter Auflage der Akten im
-Ratssaal Antrag stellen oder eine Stellungnahme der Justizkommission, des Regierungsrates oder der davon betroffenen Behörde einholen. *
+1 Andere Eingaben an den Grossen Rat legt das Präsidium dem Ratsbüro zur Erledigung vor. Das Ratsbüro kann die Eingabe ad acta legen, dem Rat Antrag stellen oder
+eine Stellungnahme der Justizkommission, des Regierungsrats oder der davon
+betroffenen Behörde einholen. *
+
+1)
+
+RB 162
+
+17
+
+171.1
+
+GOGR
+
 § 56 *
 Bürgerrechtsgesuche, Begnadigungsgesuche
 1 Der Grosse Rat entscheidet über Gesuche um Erteilung des Kantonsbürgerrechtes
@@ -634,153 +648,63 @@ oder um Begnadigung auf Antrag der Justizkommission.
 Verfahrensarten, Bekanntgabe
 1 Wahlen sind offen oder geheim. Entscheidend ist in jedem Wahlgang das absolute
 Mehr der massgebenden Stimmen. *
-1bis Bei Wahlen mit ausschliesslichem Vorschlagsrecht des Regierungsrates gemäss
+1bis Bei Wahlen mit ausschliesslichem Vorschlagsrecht des Regierungsrats gemäss
 § 58 Abs. 1 Ziff. 8 werden zur Ermittlung des absoluten Mehrs die leeren Wahlzettel
 nicht ausgeschieden. *
 2 Das Präsidium gibt den Wahlgang, die Wahlart und die Wahlvorschläge bekannt.
+§ 58
+Geheime Wahl
+1 In geheimer Wahl werden gewählt: *
+1. * die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident des Grossen Rats
+2. * die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident des Regierungsrats
+3. * die Staatsschreiberin oder der Staatsschreiber
+4. * die Präsidentin oder der Präsident, die Mitglieder und die Ersatzmitglieder des
+Obergerichts
+5. * die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident,
+die Mitglieder und die Ersatzmitglieder des Verwaltungsgerichts
+6. * die Präsidentin oder der Präsident und die Mitglieder des Zwangsmassnahmengerichts
+7. * die Generalstaatsanwältin oder der Generalstaatsanwalt
+8. * die Präsidentin oder der Präsident und die Mitglieder des Bankrats der Kantonalbank
+9. * die Mitglieder des Verwaltungsrats der Gebäudeversicherung
+10. * die Präsidentin oder der Präsident, die Mitglieder und die Ersatzmitglieder der
+Rekurskommission in Anwaltssachen
+11. * die Leiterin oder der Leiter der kantonalen Finanzkontrolle
+12. * die ausserordentlichen Berufsrichterinnen oder ausserordentlichen Berufsrichter der Bezirksgerichte
+2 Bei Listenwahl kann höchstens für so viele Personen gestimmt werden, als zu wählen sind; jeder Name darf nur einmal geschrieben werden. *
 
-1)
-
-16
-
-RB 162
-
-171.1
+18
 
 GOGR
 
-§ 58
+171.1
 
-Geheime Wahl
-
-In geheimer Wahl werden gewählt: *
-1.
-der Präsident oder die Präsidentin und der Vizepräsident oder die Vizepräsidentin des Grossen Rates;
-2.
-der Präsident oder die Präsidentin und der Vizepräsident oder die Vizepräsidentin des Regierungsrates;
-3.
-der Staatsschreiber oder die Staatsschreiberin;
-4.
-der Präsident oder die Präsidentin, die Mitglieder und die Ersatzmitglieder des
-Obergerichtes;
-5.
-der Präsident oder die Präsidentin, der Vizepräsident oder die Vizepräsidentin,
-die Mitglieder und die Ersatzmitglieder des Verwaltungsgerichtes;
-6.
-der Präsident oder die Präsidentin und die Mitglieder des Zwangsmassnahmengerichtes;
-7.
-der Generalstaatsanwalt oder die Generalstaatsanwältin;
-8.
-der Präsident oder die Präsidentin und die Mitglieder des Bankrates der
-Kantonalbank;
-9.
-die Mitglieder des Verwaltungsrates der Gebäudeversicherung;
-10. der Präsident oder die Präsidentin, die Mitglieder und die Ersatzmitglieder der
-Rekurskommission in Anwaltssachen.
-2 Bei Listenwahl kann höchstens für so viele Personen gestimmt werden, als zu wählen sind; jeder Name darf nur einmal geschrieben werden. *
-3 Die Wahlzettel werden durch die Stimmenzählenden eingesammelt und vom Büro
-ausgezählt. Finden mehrere geheime Wahlgänge in der gleichen Sitzung statt, kann
-das Präsidium das Büro so aufteilen, dass je zwei Stimmenzählende mit einem Mitglied des Ratssekretariates ein Wahlresultat ermitteln und protokollieren. Das Büro
-kann auch erweitert werden. Die Auszählung erfolgt unter gegenseitiger Kontrolle.
-Stimmen für nicht wählbare Personen und solche, die eine kandidierende Person
-nicht unmissverständlich bezeichnen, sind ungültig. Erreichen bei einer Listenwahl
-mehr Kandidierende, als zu wählen sind, das absolute Mehr, fallen jene mit den
-kleinsten Stimmenzahlen aus der Wahl.
+Die Wahlzettel werden durch die Stimmenzählenden eingesammelt und vom Ratsbüro ausgezählt. Finden mehrere geheime Wahlgänge in der gleichen Sitzung statt,
+kann das Präsidium das Ratsbüro so aufteilen, dass je zwei Stimmenzählende mit einem Mitglied des Ratssekretariats ein Wahlresultat ermitteln und protokollieren. Das
+Ratsbüro kann auch erweitert werden. Die Auszählung erfolgt unter gegenseitiger
+Kontrolle. Stimmen für nicht wählbare Personen und solche, die eine kandidierende
+Person nicht unmissverständlich bezeichnen, sind ungültig. Erreichen bei einer Listenwahl mehr Kandidierende, als zu wählen sind, das absolute Mehr, fallen jene mit
+den kleinsten Stimmenzahlen aus der Wahl. *
 4 Das Präsidium stellt eine zustande gekommene Wahl mit Nennung der gewählten
 Person fest oder ordnet einen neuen Wahlgang an. Die Wahlzettel eines abgeschlossenen Wahlganges werden nach Bekanntgabe des Wahlresultats, spätestens jedoch
 unmittelbar nach der Sitzung, durch die Parlamentsdienste vernichtet. *
 5 Für gemeinsame Wahlvorschläge der Fraktionen sind bei Listenwahlen gedruckte
 Wahlzettel der Parlamentsdienste zulässig. Die Mitglieder können Streichungen oder
 Abänderungen vornehmen.
-1
+3
 
-17
-
-171.1
 § 59
-
-GOGR
-
 Offene Wahl
-
-Offene Wahl ist zulässig, sofern ein gemeinsamer Wahlvorschlag der Fraktionen
+1 Offene Wahl ist zulässig, sofern ein gemeinsamer Wahlvorschlag der Fraktionen
 vorliegt, der nicht mehr Personen aufführt als zu wählen sind. Eine Wahl muss jedoch geheim durchgeführt werden, wenn 30 Ratsmitglieder einem entsprechenden
 Antrag zustimmen.
 2 Offene Wahl ist möglich für:
-1. * die Mitglieder des Sekretariates und die Stimmenzählenden des Rates;
+1. * die Mitglieder des Sekretariats und die Stimmenzählenden des Rats sowie die
+Beisitzenden des Ratsbüros
 2. * die Mitglieder der ständigen Kommissionen gemäss § 60 Abs. 1 und aus deren
-Mitte die Präsidenten oder die Präsidentinnen;
-3.
-die Revisionsstelle der Kantonalbank;
-4.
-die Kontrollstelle der Gebäudeversicherung.
+Mitte die Präsidentinnen oder die Präsidenten
+3. * die Revisionsstelle der Kantonalbank
+4. * die Kontrollstelle der Gebäudeversicherung
 3 Bei offener Wahl gilt § 32. Die Wahl mehrerer Kommissionsmitglieder kann gesamthaft erfolgen, wenn kein Mitglied opponiert. Die Resultate sind wie bei Abstimmungen zu protokollieren.
-1
-
-4. Kommissionen
-§ 60 *
-Ständige Kommissionen
-1 Zur Vorberatung seiner Geschäfte wählt der Grosse Rat ständige Kommissionen
-für die Dauer von vier Jahren:
-1.
-eine Geschäftsprüfungs- und Finanzkommission von einundzwanzig Mitgliedern;
-2.
-eine Justizkommission von elf Mitgliedern;
-3.
-eine Raumplanungskommission von dreizehn Mitgliedern;
-4.
-eine Gesetzgebungs- und Redaktionskommission von neun Mitgliedern.
-2 Die Kommissionsmitglieder sind in Listenwahl, die Präsidenten oder Präsidentinnen in Einzelwahl zu wählen.
-§ 60a * Spezialkommissionen
-1 Zur Vorberatung bestimmter Vorlagen oder Geschäfte wählt das Büro Spezialkommissionen von sieben bis fünfzehn Mitgliedern. Es kann vor der Bildung der Kommission eine Empfehlung zur Zusammensetzung abgeben. *
-§ 60b * Verzeichnis und Konstituierung
-1 Die Parlamentsdienste veröffentlichen die Zusammensetzung der Kommissionen.
-Sie führen ein Verzeichnis aller Kommissionen.
-2 Die Kommissionen konstituieren sich mit Ausnahme des Präsidiums selbst.
-
-18
-
-171.1
-
-GOGR
-
-§ 60c *
-
-Protokollführung
-
-Die Kantonale Verwaltung sorgt in der Regel für die Protokollführung, sofern nicht
-ein Kommissionsmitglied diese Aufgabe übernimmt.
-2 Die Gesetzgebungs- und Redaktionskommission kann auf die Protokollführung
-verzichten. In diesem Fall gilt die Gesetzesfassung der Kommission als Protokoll. *
-1
-
-§ 61
-Vertretung der Fraktionen
-1 Bei der Bestellung der Kommissionen sind die Fraktionen ihrer Stärke entsprechend zu berücksichtigen. Das Büro legt auf Antrag der Fraktionspräsidienkonferenz
-zu Beginn einer Legislaturperiode den Verteilschlüssel für die Zuteilung der Kommissionssitze an die Fraktionen fest. Es wendet dabei sinngemäss die Bestimmungen
-über die Verteilung der Nationalratsmandate an. In der Geschäftsprüfungs- und Finanzkommission steht jeder Fraktion mindestens ein Sitz zu. *
-1bis Fraktionen, denen kein Sitz zusteht, können in alle Kommissionen einen Beobachter oder eine Beobachterin delegieren. Kommissionsmitglieder mit diesem Status
-haben Antragsrecht und sind wie die Mitglieder zur Teilnahme an den Sitzungen
-verpflichtet. Ein Stimmrecht steht ihnen nur zu, wenn sie das Präsidium einer Kommission innehaben. *
-1ter Bestandesänderungen einer Fraktion innerhalb der Legislatur haben keinen Einfluss auf den Verteilschlüssel. *
-2 Scheidet ein Mitglied einer Kommission gemäss § 60 Abs. 1 während der Amtsdauer aus der delegierenden Fraktion aus, erlischt sein Kommissionsmandat. *
-§ 62 *
-Geschäftsprüfungs- und Finanzkommission
-1 Die Geschäftsprüfungs- und Finanzkommission (GFK) erfüllt folgende Aufgaben:
-1.
-parlamentarische Aufsicht über den gesamten Finanzhaushalt, insbesondere
-Prüfung des Voranschlages, der Nachtragskreditgesuche und der Staatsrechnung;
-2.
-parlamentarische Aufsicht über die gesamte Kantonale Verwaltung und die
-selbständigen Anstalten, unter Einbezug der öffentlich-rechtlichen Vereinbarungen beziehungsweise Leistungsaufträgen mit selbständigen juristischen
-Personen, welchen der Kanton öffentliche Aufgaben überträgt;
-3.
-Prüfung der Geschäftsberichte der Regierung und der selbständigen Anstalten.
-2 Die GFK erstattet dem Grossen Rat über ihre Tätigkeit und die Ergebnisse ihrer
-Prüfung Bericht und stellt die erforderlichen Anträge.
-3 Die GFK kann zur Wahrnehmung ihrer Aufgaben Subkommissionen bilden und
-diesen Aufgaben und Kompetenzen übertragen. Gegenüber dem Grossen Rat bleibt
-die GFK verantwortlich.
 
 19
 
@@ -788,40 +712,122 @@ die GFK verantwortlich.
 
 GOGR
 
+4. Kommissionen
+§ 60 *
+Ständige Kommissionen
+1 Zur Vorberatung von Geschäften gemäss § 62 bis § 66 wählt der Grosse Rat ständige Kommissionen für die Dauer einer Legislatur: *
+1. * eine Geschäftsprüfungs- und Finanzkommission von einundzwanzig Mitgliedern
+2. * eine Justizkommission von fünfzehn Mitgliedern
+3. * eine Raumplanungskommission von fünfzehn Mitgliedern
+4. * eine Gesetzgebungs- und Redaktionskommission von neun Mitgliedern
+5. * eine Kommission für Klima, Energie und Umwelt von fünfzehn Mitgliedern
+2 Die Kommissionsmitglieder sind in Listenwahl, die Präsidentinnen oder Präsidenten in Einzelwahl zu wählen. *
+§ 60a * Spezialkommissionen
+1 Spezialkommissionen sind nichtständige Kommissionen von neun bis fünfzehn
+Mitgliedern. Das Ratsbüro wählt sie zur Vorberatung bestimmter Vorlagen oder Geschäfte, insbesondere von Gesetzesvorlagen. Es kann vor der Bildung der Kommission eine Empfehlung zur Zusammensetzung abgeben. *
+2 Das Ratsbüro kann Spezialkommissionen mit weiteren Aufgaben beauftragen. *
+§ 60b * Verzeichnis und Konstituierung
+1 Die Parlamentsdienste veröffentlichen die Zusammensetzung der Kommissionen.
+Sie führen ein Verzeichnis aller Kommissionen.
+2 Die Kommissionen konstituieren sich mit Ausnahme des Präsidiums selbst.
+§ 60c *
+Protokollführung
+1 Die kantonale Verwaltung sorgt für die Protokollführung. *
+2 Die Gesetzgebungs- und Redaktionskommission kann auf die Protokollführung
+verzichten. In diesem Fall gilt die Gesetzesfassung der Kommission als Protokoll. *
+
+20
+
+GOGR
+
+171.1
+
+§ 61
+Vertretung der Fraktionen
+1 Bei der Bestellung der Kommissionen sind die Fraktionen ihrer Stärke entsprechend zu berücksichtigen. Das Ratsbüro legt auf Antrag der Fraktionspräsidienkonferenz zu Beginn einer Legislaturperiode den Verteilschlüssel für die Zuteilung der
+Kommissionssitze an die Fraktionen fest. Es wendet dabei bei der Geschäftsprüfungs- und Finanzkommission sinngemäss das mathematische Verfahren für die
+Verteilung der Nationalratsmandate auf die Kantone gemäss Art. 17 des Bundesgesetzes über die politischen Rechte (BPR) 1) an, womit jeder Fraktion mindestens ein
+Sitz zusteht. Bei den übrigen Kommissionen wendet das Ratsbüro sinngemäss das
+mathematische Verfahren für die Verteilung der Nationalratsmandate gemäss
+Art. 40 und Art. 41 BPR an. *
+1bis Fraktionen, denen kein Sitz zusteht, können in alle Kommissionen einen Beobachter oder eine Beobachterin delegieren. Kommissionsmitglieder mit diesem Status
+haben Antragsrecht und sind wie die Mitglieder zur Teilnahme an den Sitzungen
+verpflichtet. Ein Stimmrecht steht ihnen nur zu, wenn sie das Präsidium einer Kommission innehaben. *
+1ter Bestandsänderungen einer Fraktion innerhalb der Legislatur haben keinen Einfluss auf den Verteilschlüssel. *
+2 Scheidet ein Mitglied einer Kommission gemäss § 60 Abs. 1 im Verlauf der Legislatur aus der delegierenden Fraktion aus, erlischt sein Kommissionsmandat. *
+§ 62 *
+Geschäftsprüfungs- und Finanzkommission
+1 Die Geschäftsprüfungs- und Finanzkommission (GFK) erfüllt folgende Aufgaben:
+1. * parlamentarische Aufsicht über den gesamten Finanzhaushalt, insbesondere
+Prüfung des Voranschlages, der Nachtragskreditgesuche und der Staatsrechnung
+2. * parlamentarische Aufsicht über die gesamte kantonale Verwaltung und die
+selbständigen Anstalten, unter Einbezug der öffentlich-rechtlichen Vereinbarungen beziehungsweise Leistungsaufträgen mit selbständigen juristischen
+Personen, welchen der Kanton öffentliche Aufgaben überträgt
+3. * Prüfung der Geschäftsberichte des Regierungsrats und der selbständigen Anstalten
+2 Die GFK erstattet dem Grossen Rat über ihre Tätigkeit und die Ergebnisse ihrer
+Prüfung Bericht und stellt die erforderlichen Anträge.
+3 Die GFK kann zur Wahrnehmung ihrer Aufgaben Subkommissionen bilden und
+diesen Aufgaben und Kompetenzen übertragen. Gegenüber dem Grossen Rat bleibt
+die GFK verantwortlich.
+
+1)
+
+SR 161.1
+
+21
+
+171.1
+
+GOGR
+
 Die GFK bestimmt im Einvernehmen mit dem Regierungsrat die Grundsätze für
-die Durchführung der Prüfungen und legt die näheren Bestimmungen über ihre Organisation und Befugnisse fest.
+die Durchführung der Prüfungen und legt die näheren Bestimmungen über ihre
+Organisation und Befugnisse fest.
 5 Die Amtsdauer des Präsidiums der GFK ist auf zwei Jahre beschränkt.
 4
 
 § 63
 Justizkommission
 1 Die Justizkommission erfüllt folgende Aufgaben:
-1.
-parlamentarische Aufsicht über die Organisation und Geschäftsführung der
-richterlichen Behörden;
+1. * parlamentarische Aufsicht über die Organisation und Geschäftsführung der
+richterlichen Behörden
 2.
 Prüfung der Rechenschaftsberichte der kantonalen Gerichte;
-3.
-Tätigkeit und Befugnisse gemäss Reglement des Grossen Rates über das Begnadigungsverfahren1);
-4.
-Tätigkeit und Befugnisse gemäss Gesetz über die Ausübung des Petitionsrechtes;
-5.
-Vorberatung der Gesuche um Erteilung des Kantonsbürgerrechtes.
+3. * Tätigkeit und Befugnisse gemäss Reglement des Grossen Rats über das Begnadigungsverfahren1)
+4. * Tätigkeit und Befugnisse gemäss Gesetz über die Ausübung des Petitionsrechtes
+5. * Vorberatung der Gesuche um Erteilung des Kantonsbürgerrechtes
 2 Die Kommission erstattet dem Grossen Rat über ihre Tätigkeit und die Ergebnisse
 ihrer Prüfung Bericht und stellt die erforderlichen Anträge in den einzelnen Sachbereichen.
+3 Die Justizkommission kann zur Wahrnehmung ihrer Aufgaben Subkommissionen
+bilden und diesen Aufgaben und Kompetenzen übertragen. Gegenüber dem Grossen
+Rat bleibt die Justizkommission verantwortlich. *
 § 64
 Raumplanungskommission
 1 Die Raumplanungskommission ist zuständig für die Vorberatung der vom Rat zu
-behandelnden Vorlagen über die Raumplanung und die erforderliche Antragstellung.
+behandelnden Berichte, Konzepte und Beschlüsse über die Raumplanung, insbesondere über den Kantonalen Richtplan, und für die erforderliche Antragstellung. *
+§ 64a * Kommission für Klima, Energie und Umwelt
+1 Die Kommission für Klima, Energie und Umwelt ist zuständig für die Vorberatung
+der vom Rat zu behandelnden Berichte, Konzepte und Beschlüsse über Klima-,
+Energie- und Umweltthemen und für die erforderliche Antragstellung.
 § 65 *
 
+1)
+
+22
+
 …
+
+RB 171.12
+
+GOGR
+
+171.1
 
 § 66
 Gesetzgebungs- und Redaktionskommission
 1 Die Gesetzgebungs- und Redaktionskommission bereinigt die Vorlagen gemäss
 § 39. Sie zieht zu ihren Sitzungen eine Vertretung der vorberatenden Kommission
-und des Regierungsrates bei.
+und des Regierungsrats bei. *
 2 … *
 § 67
 Spezialkommissionen
@@ -830,49 +836,41 @@ Spezialkommissionen
 Kommissionssitzungen
 1 Die Kommissionen werden zu den Sitzungen auf Anordnung des Präsidiums durch
 die Parlamentsdienste eingeladen.
-1)
-
-20
-
-RB 171.12
-
-GOGR
-
-171.1
-
-Die Kommissionen ziehen, soweit erforderlich, jene Mitglieder des Regierungsrates bei, welche die Vorlage vor dem Rat vertreten werden. Sie können sich durch
-Sachverständige beraten lassen, die dem Rat nicht angehören.
+2 Die Kommissionen ziehen, soweit erforderlich, jene Mitglieder des Regierungsrats
+bei, welche die Vorlage vor dem Rat vertreten werden. Sie können sich durch Sachverständige beraten lassen, die dem Rat nicht angehören. *
+2bis Beschliesst die Kommission Nichteintreten, erfolgt trotzdem die Detailberatung. *
 3 Für Kommissionssitzungen gelten die Vorschriften dieser Geschäftsordnung sinngemäss.
 4 Die Kommissionen genehmigen ihre Protokolle selber. Eine Ausfertigung wird den
 Parlamentsdiensten zur Aufbewahrung im Staatsarchiv übergeben.
-5 Die Ratsmitglieder sind berechtigt, Einsicht in Protokolle der vorberatenden Kommissionen zu nehmen. Protokolle werden ihnen auf Wunsch zugestellt. Die Kommissionen können beschliessen, dass Protokolle oder Teile davon ausnahmsweise
-vertraulich zu behandeln sind oder erst nach Abschluss der Beratungen freigegeben
-werden. Nach Abschluss der Beratungen im Rat sind Kommissionsprotokolle grundsätzlich zugänglich. *
-6 Die Kommissionen beschliessen, ob und wie sie die Öffentlichkeit über die Ergebnisse der Beratungen informieren wollen.
-2
+5 Ratsmitglieder sind nach Vorliegen des Kommissionsberichts berechtigt, Einsicht
+in alle Protokolle zu nehmen. Davon ausgenommen sind Protokolle kommunaler
+und kantonaler Aufsichtskommissionen. Die Kommission kann ausnahmsweise in
+weiteren Fällen beschliessen, die Einsicht aufzuschieben oder auszuschliessen. In
+strittigen Fällen entscheidet das Ratsbüro abschliessend. *
+6 Die Kommissionen beschliessen, ob und wie sie die Öffentlichkeit über die Ergebnisse der Beratungen informieren. *
 
 5. Fraktionen
 § 69
 Konstituierung
 1 Zur Bildung einer Fraktion sind mindestens fünf Mitglieder erforderlich. Die Fraktionen haben ihre Konstituierung und die Namen ihrer Mitglieder dem Ratspräsidium mitzuteilen.
-§ 70
-Fraktionspräsidienkonferenz
-1 Die Präsidien der Fraktionen bilden zusammen mit dem Ratspräsidium und dem
-Ratsvizepräsidium die Fraktionspräsidienkonferenz. Sie steht unter der Leitung eines
-Fraktionspräsidenten oder einer Fraktionspräsidentin. Er oder sie wird von den Konferenzmitgliedern für eine Legislaturperiode gewählt.
-2 Die Fraktionspräsidienkonferenz stellt den Kontakt unter den Fraktionen sicher und
-bereitet insbesondere die Wahlgeschäfte vor.
-3 Sie kann auch durch das Ratspräsidium oder auf Antrag eines der übrigen Mitglieder einberufen werden.
-§ 71
-Fraktionssitzungen
-1 Für die Teilnahme an den Fraktionssitzungen werden den Mitgliedern des Grossen
-Rates Sitzungsgelder und Reiseentschädigungen gemäss § 72 ausgerichtet.
 
-21
+23
 
 171.1
 
 GOGR
+
+§ 70
+Fraktionspräsidienkonferenz
+1 Die Präsidien der Fraktionen bilden zusammen mit dem Präsidium und Vizepräsidium die Fraktionspräsidienkonferenz. Sie steht unter der Leitung einer Fraktionspräsidentin oder eines Fraktionspräsidenten. Diese oder dieser wird von den Konferenzmitgliedern für eine Legislaturperiode gewählt. *
+2 Die Fraktionspräsidienkonferenz stellt den Kontakt unter den Fraktionen sicher und
+bereitet insbesondere die Wahlgeschäfte vor.
+3 Sie kann auch durch das Präsidium oder auf Antrag eines der übrigen Mitglieder
+einberufen werden. *
+§ 71
+Fraktionssitzungen
+1 Für die Teilnahme an den Fraktionssitzungen werden den Mitgliedern des Grossen
+Rats Sitzungsgelder und Reiseentschädigungen gemäss § 72 ausgerichtet. *
 
 6. Entschädigungen
 § 72
@@ -886,26 +884,24 @@ kostenlos zugestellt. *
 Rechnungsführung
 1 Die Parlamentsdienste erstellen die Abrechnung über die Entschädigungen der
 Ratsmitglieder. Für die Teilnahme an den Ratssitzungen ist das Protokoll, für Kommissions- oder Fraktionssitzungen die Meldung des jeweiligen Präsidiums massgebend. Die kantonale Finanzkontrolle überprüft die Abrechnung. In Streitfällen über
-Entschädigungen entscheidet das Büro.
+Entschädigungen entscheidet das Ratsbüro. *
 2 Die Entschädigungen werden den Mitgliedern halbjährlich überwiesen. Die Parlamentsdienste stellen eine detaillierte Abrechnung zu.
+
+24
+
+GOGR
+
+171.1
 
 7. Schlussbestimmung *
 § 75 *
 Revision
-1 Mit einer Motion kann dem Büro des Rates der Auftrag erteilt werden, eine Vorlage zur Abänderung dieser Geschäftsordnung zu unterbreiten. Das Büro kann auch
-von sich aus eine Botschaft zur Änderung an den Grossen Rat richten.
-§ 76 *
+1 Mit einer Motion kann dem Ratsbüro der Auftrag erteilt werden, eine Vorlage zur
+Abänderung dieser Geschäftsordnung zu unterbreiten. Das Ratsbüro kann auch von
+sich aus eine Botschaft zur Änderung an den Grossen Rat richten. *
+§ 76–78 * …
 
-…
-
-§ 77
-Aufhebung bisherigen Rechtes
-1 Die Geschäftsordnung vom 3. Juli 1991 und das Dekret über den Amtseid der Behörden und Beamten des Kantons Thurgau vom 4. September 1865 werden aufgehoben.
-§ 78
-Inkrafttreten
-1 Diese Geschäftsordnung tritt am 24. Mai 2000 in Kraft.
-
-22
+25
 
 171.1
 
@@ -914,141 +910,143 @@ GOGR
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 1
 § 1 Abs. 1
+§ 1 Abs. 1
+§ 1 Abs. 2
 § 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
 § 2 Abs. 3
 § 2a
 § 2a Abs. 1
+§ 2a Abs. 1
+§ 3 Abs. 1
 § 3 Abs. 2
+§ 3 Abs. 2
+§ 4 Abs. 1, 1.
+§ 4 Abs. 1, 2.
+§ 4 Abs. 1, 3.
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 1
 § 6 Abs. 2
 § 6 Abs. 3
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 6 Abs. 5
+§ 7 Abs. 1
 § 7 Abs. 2
 § 7 Abs. 2, 1.
 § 7 Abs. 2, 2.
 § 7 Abs. 2, 3.
 § 7 Abs. 2, 4.
 §8
+§ 8 Abs. 1
 §9
+§ 9a
+§ 10 Abs. 2
+§ 10 Abs. 3, 1.
+§ 10 Abs. 3, 2.
+§ 10 Abs. 3, 3.
 § 10 Abs. 3, 4.
 § 10 Abs. 3, 4.
-§ 10 Abs. 3, 5.
-§ 10 Abs. 3, 6.
-§ 10 Abs. 3, 7.
-§ 11 Abs. 1
-§ 12
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 3
-§ 15 Abs. 2
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 17
-§ 17 Abs. 1
-§ 18
-§ 18 Abs. 2
-§ 18a
-§ 18a
-§ 18a Abs. 1
-§ 20 Abs. 1
-§ 21 Abs. 2
-§ 21 Abs. 3
-§ 21 Abs. 3
-§ 21a
+
+26
 
 Beschluss
 22.03.2000
+17.04.2024
 14.05.2008
 09.03.2016
+17.04.2024
+17.04.2024
 09.03.2016
+17.04.2024
 14.05.2008
+17.04.2024
 14.05.2008
 14.03.2012
+17.04.2024
+17.04.2024
 14.03.2012
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
 14.05.2008
+17.04.2024
+17.04.2024
+17.04.2024
 14.05.2008
 09.03.2016
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
 09.03.2016
 09.03.2016
 09.03.2016
 09.03.2016
 09.03.2016
 14.05.2008
+17.04.2024
 14.05.2008
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
 14.05.2008
 14.03.2012
-14.05.2008
-14.05.2008
-14.05.2008
-09.03.2016
-14.03.2012
-09.03.2016
-09.03.2016
-14.05.2008
-14.05.2008
-14.05.2008
-14.03.2012
-14.05.2008
-14.05.2008
-09.03.2016
-14.05.2008
-14.05.2008
-14.05.2008
-14.03.2012
-09.03.2016
-09.03.2016
-14.05.2008
-14.05.2008
-09.03.2016
-14.05.2008
 
 Inkrafttreten
 24.05.2000
+22.05.2024
 28.05.2008
 01.05.2016
+22.05.2024
+22.05.2024
 01.05.2016
+22.05.2024
 28.05.2008
+22.05.2024
 28.05.2008
 30.05.2012
+22.05.2024
+22.05.2024
 30.05.2012
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 28.05.2008
+22.05.2024
+22.05.2024
+22.05.2024
 28.05.2008
 01.05.2016
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 01.05.2016
 01.05.2016
 01.05.2016
 01.05.2016
 01.05.2016
 28.05.2008
+22.05.2024
 28.05.2008
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 28.05.2008
 30.05.2012
-28.05.2008
-28.05.2008
-28.05.2008
-01.05.2016
-30.05.2012
-01.05.2016
-01.05.2016
-28.05.2008
-28.05.2008
-28.05.2008
-30.05.2012
-28.05.2008
-28.05.2008
-01.05.2016
-28.05.2008
-28.05.2008
-28.05.2008
-30.05.2012
-01.05.2016
-01.05.2016
-28.05.2008
-28.05.2008
-01.05.2016
-28.05.2008
 
 Änderung
 Erstfassung
@@ -1056,108 +1054,363 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Amtsblatt
+13/2000
+17/2024
+21/2008
+11/2016
+17/2024
+17/2024
+11/2016
+17/2024
+21/2008
+17/2024
+21/2008
+12/2012
+17/2024
+17/2024
+12/2012
+17/2024
+17/2024
+17/2024
+17/2024
+21/2008
+17/2024
+17/2024
+17/2024
+21/2008
+11/2016
+17/2024
+17/2024
+17/2024
+17/2024
+11/2016
+11/2016
+11/2016
+11/2016
+11/2016
+21/2008
+17/2024
+21/2008
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+21/2008
+12/2012
+
+171.1
+
+GOGR
+
+Element
+§ 10 Abs. 3, 4.
+§ 10 Abs. 3, 5.
+§ 10 Abs. 3, 5.
+§ 10 Abs. 3, 5.
+§ 10 Abs. 3, 6.
+§ 10 Abs. 3, 6.
+§ 10 Abs. 3, 6.
+§ 10 Abs. 3, 7.
+§ 10 Abs. 3, 7.
+§ 11 Abs. 1
+§ 12
+§ 12 Abs. 1
+§ 12 Abs. 1
+§ 13 Abs. 1
+§ 13 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 2
+§ 16 Abs. 1
+§ 16 Abs. 3
+§ 16a
+§ 17
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 1
+§ 18
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 2
+§ 18a
+§ 18a
+§ 18a Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 1
+§ 21
+§ 21 Abs. 2
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 21 Abs. 3
+§ 21 Abs. 3
+§ 21a
+§ 21a Abs. 1
+
+Beschluss
+17.04.2024
+14.05.2008
+17.04.2024
+17.04.2024
+14.05.2008
+17.04.2024
+17.04.2024
+14.05.2008
+17.04.2024
+09.03.2016
+14.03.2012
+09.03.2016
+17.04.2024
+09.03.2016
+17.04.2024
+14.05.2008
+14.05.2008
+17.04.2024
+17.04.2024
+14.05.2008
+14.03.2012
+14.05.2008
+17.04.2024
+17.04.2024
+14.05.2008
+17.04.2024
+09.03.2016
+17.04.2024
+14.05.2008
+17.04.2024
+17.04.2024
+14.05.2008
+17.04.2024
+14.05.2008
+14.03.2012
+09.03.2016
+09.03.2016
+17.04.2024
+17.04.2024
+14.05.2008
+17.04.2024
+14.05.2008
+09.03.2016
+17.04.2024
+14.05.2008
+17.04.2024
+
+Inkrafttreten
+22.05.2024
+28.05.2008
+22.05.2024
+22.05.2024
+28.05.2008
+22.05.2024
+22.05.2024
+28.05.2008
+22.05.2024
+01.05.2016
+30.05.2012
+01.05.2016
+22.05.2024
+01.05.2016
+22.05.2024
+28.05.2008
+28.05.2008
+22.05.2024
+22.05.2024
+28.05.2008
+30.05.2012
+28.05.2008
+22.05.2024
+22.05.2024
+28.05.2008
+22.05.2024
+01.05.2016
+22.05.2024
+28.05.2008
+22.05.2024
+22.05.2024
+28.05.2008
+22.05.2024
+28.05.2008
+30.05.2012
+01.05.2016
+01.05.2016
+22.05.2024
+22.05.2024
+28.05.2008
+22.05.2024
+28.05.2008
+01.05.2016
+22.05.2024
+28.05.2008
+22.05.2024
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
 
 Amtsblatt
-13/2000
+17/2024
 21/2008
-11/2016
-11/2016
+17/2024
+17/2024
 21/2008
+17/2024
+17/2024
 21/2008
-12/2012
-12/2012
-21/2008
-21/2008
-11/2016
-11/2016
-11/2016
-11/2016
-11/2016
-11/2016
-21/2008
-21/2008
-21/2008
-12/2012
-21/2008
-21/2008
-21/2008
+17/2024
 11/2016
 12/2012
 11/2016
+17/2024
 11/2016
+17/2024
 21/2008
 21/2008
+17/2024
+17/2024
 21/2008
 12/2012
 21/2008
+17/2024
+17/2024
 21/2008
+17/2024
 11/2016
+17/2024
 21/2008
+17/2024
+17/2024
 21/2008
+17/2024
 21/2008
 12/2012
 11/2016
 11/2016
+17/2024
+17/2024
 21/2008
+17/2024
 21/2008
 11/2016
+17/2024
 21/2008
+17/2024
 
-23
+27
 
 171.1
 Element
 § 22
 § 22 Abs. 1
+§ 22 Abs. 1
 § 22 Abs. 2
 § 22 Abs. 3
+§ 22 Abs. 4
 § 23 Abs. 1
 § 23 Abs. 2
+§ 23 Abs. 2
+§ 23 Abs. 3
 § 27 Abs. 2
+§ 29 Abs. 2
 § 29 Abs. 2
 § 31
 § 31 Abs. 2
 § 32
 § 32
+§ 32
+§ 32 Abs. 2
+§ 32 Abs. 2bis
+§ 32 Abs. 3
+§ 32 Abs. 4
+§ 32 Abs. 5
 § 33
 § 33 Abs. 1
 § 33 Abs. 1
@@ -1166,50 +1419,50 @@ Element
 § 33a
 § 34 Abs. 1
 § 35
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
 § 35 Abs. 4
+§ 36 Abs. 2
 § 36 Abs. 2
 § 37
 § 37 Abs. 1bis
+§ 37 Abs. 2
 § 38 Abs. 1
 § 38 Abs. 1
+§ 38 Abs. 2
 § 39 Abs. 2
 § 41
-§ 42
-§ 43 Abs. 2
-§ 43 Abs. 4
-§ 43 Abs. 5
-§ 45 Abs. 1
-§ 45 Abs. 2
-§ 46 Abs. 2
-§ 46 Abs. 4
-§ 46 Abs. 4
-§ 46 Abs. 5
-§ 46 Abs. 5
-§ 46 Abs. 5
-§ 46 Abs. 6
-§ 46 Abs. 6
-§ 47 Abs. 3
-§ 47 Abs. 4
-§ 47a
-§ 48 Abs. 1
+§ 41 Abs. 1
 
-24
+28
 
 GOGR
 
 Beschluss
 09.03.2016
 09.03.2016
+17.04.2024
 09.03.2016
 09.03.2016
+17.04.2024
 09.03.2016
 14.05.2008
+17.04.2024
+17.04.2024
 09.03.2016
 09.03.2016
+17.04.2024
 09.03.2016
 14.05.2008
 14.05.2008
 14.03.2012
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
 14.05.2008
 14.03.2012
 09.03.2016
@@ -1218,46 +1471,46 @@ Beschluss
 14.03.2012
 09.03.2016
 14.03.2012
+17.04.2024
+17.04.2024
+17.04.2024
 14.05.2008
 14.05.2008
+17.04.2024
 14.05.2008
 31.08.2011
+17.04.2024
 14.05.2008
 14.03.2012
+17.04.2024
 14.05.2008
 14.03.2012
-14.03.2012
-09.03.2016
-14.03.2012
-09.03.2016
-14.03.2012
-14.03.2012
-09.03.2016
-14.05.2008
-09.03.2016
-14.05.2008
-14.03.2012
-09.03.2016
-14.05.2008
-09.03.2016
-14.05.2008
-14.05.2008
-09.03.2016
-14.05.2008
+17.04.2024
 
 Inkrafttreten
 01.05.2016
 01.05.2016
+22.05.2024
 01.05.2016
 01.05.2016
+22.05.2024
 01.05.2016
 28.05.2008
+22.05.2024
+22.05.2024
 01.05.2016
 01.05.2016
+22.05.2024
 01.05.2016
 28.05.2008
 28.05.2008
 30.05.2012
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 28.05.2008
 30.05.2012
 01.05.2016
@@ -1266,32 +1519,21 @@ Inkrafttreten
 30.05.2012
 01.05.2016
 30.05.2012
+22.05.2024
+22.05.2024
+22.05.2024
 28.05.2008
 28.05.2008
+22.05.2024
 28.05.2008
 31.08.2011
+22.05.2024
 28.05.2008
 30.05.2012
+22.05.2024
 28.05.2008
 30.05.2012
-30.05.2012
-01.05.2016
-30.05.2012
-01.05.2016
-30.05.2012
-30.05.2012
-01.05.2016
-28.05.2008
-01.05.2016
-28.05.2008
-30.05.2012
-01.05.2016
-28.05.2008
-01.05.2016
-28.05.2008
-28.05.2008
-01.05.2016
-28.05.2008
+22.05.2024
 
 Änderung
 Titel geändert
@@ -1299,10 +1541,21 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1315,16 +1568,12 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1332,28 +1581,32 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 
 Amtsblatt
 11/2016
 11/2016
+17/2024
 11/2016
 11/2016
+17/2024
 11/2016
 21/2008
+17/2024
+17/2024
 11/2016
 11/2016
+17/2024
 11/2016
 21/2008
 21/2008
 12/2012
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
 21/2008
 12/2012
 11/2016
@@ -1362,180 +1615,660 @@ Amtsblatt
 12/2012
 11/2016
 12/2012
+17/2024
+17/2024
+17/2024
 21/2008
 21/2008
+17/2024
 21/2008
 36/2011
+17/2024
 21/2008
 12/2012
+17/2024
 21/2008
 12/2012
-12/2012
-11/2016
-12/2012
-11/2016
-12/2012
-12/2012
-11/2016
-21/2008
-11/2016
-21/2008
-12/2012
-11/2016
-21/2008
-11/2016
-21/2008
-21/2008
-11/2016
-21/2008
+17/2024
 
 171.1
 
 GOGR
 
 Element
+§ 42
+§ 42 Abs. 1
+§ 42a
+§ 42b
+§ 43 Abs. 2
+§ 43 Abs. 2
+§ 43 Abs. 4
+§ 43 Abs. 4
+§ 43 Abs. 5
+§ 43 Abs. 5
+§ 44 Abs. 1
+§ 44 Abs. 2
+§ 45 Abs. 1
+§ 45 Abs. 1
+§ 45 Abs. 2
+§ 46 Abs. 2
+§ 46 Abs. 2
+§ 46 Abs. 4
+§ 46 Abs. 4
+§ 46 Abs. 4
+§ 46 Abs. 5
+§ 46 Abs. 5
+§ 46 Abs. 5
+§ 46 Abs. 6
+§ 46 Abs. 6
+§ 46 Abs. 6
+§ 47 Abs. 3
+§ 47 Abs. 3
+§ 47 Abs. 4
+§ 47a
+§ 47b
+§ 48 Abs. 1
+§ 48 Abs. 1
+§ 48 Abs. 2
 § 48 Abs. 2
 § 48 Abs. 6
 § 49 Abs. 1
 § 50 Abs. 2
+§ 50 Abs. 2
+§ 50 Abs. 4
 § 50 Abs. 5
 § 50 Abs. 5
+§ 51 Abs. 1
+§ 51 Abs. 1bis
+§ 51 Abs. 2
 § 52
+
+Beschluss
+14.03.2012
+17.04.2024
+17.04.2024
+17.04.2024
+09.03.2016
+17.04.2024
+14.03.2012
+17.04.2024
+09.03.2016
+17.04.2024
+17.04.2024
+17.04.2024
+14.03.2012
+17.04.2024
+14.03.2012
+09.03.2016
+17.04.2024
+14.05.2008
+09.03.2016
+17.04.2024
+14.05.2008
+14.03.2012
+09.03.2016
+14.05.2008
+09.03.2016
+17.04.2024
+14.05.2008
+17.04.2024
+14.05.2008
+09.03.2016
+17.04.2024
+14.05.2008
+17.04.2024
+09.03.2016
+17.04.2024
+09.03.2016
+14.05.2008
+09.03.2016
+17.04.2024
+17.04.2024
+14.05.2008
+09.03.2016
+17.04.2024
+17.04.2024
+17.04.2024
+14.05.2008
+
+Inkrafttreten
+30.05.2012
+22.05.2024
+22.05.2024
+22.05.2024
+01.05.2016
+22.05.2024
+30.05.2012
+22.05.2024
+01.05.2016
+22.05.2024
+22.05.2024
+22.05.2024
+30.05.2012
+22.05.2024
+30.05.2012
+01.05.2016
+22.05.2024
+28.05.2008
+01.05.2016
+22.05.2024
+28.05.2008
+30.05.2012
+01.05.2016
+28.05.2008
+01.05.2016
+22.05.2024
+28.05.2008
+22.05.2024
+28.05.2008
+01.05.2016
+22.05.2024
+28.05.2008
+22.05.2024
+01.05.2016
+22.05.2024
+01.05.2016
+28.05.2008
+01.05.2016
+22.05.2024
+22.05.2024
+28.05.2008
+01.05.2016
+22.05.2024
+22.05.2024
+22.05.2024
+28.05.2008
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+Amtsblatt
+12/2012
+17/2024
+17/2024
+17/2024
+11/2016
+17/2024
+12/2012
+17/2024
+11/2016
+17/2024
+17/2024
+17/2024
+12/2012
+17/2024
+12/2012
+11/2016
+17/2024
+21/2008
+11/2016
+17/2024
+21/2008
+12/2012
+11/2016
+21/2008
+11/2016
+17/2024
+21/2008
+17/2024
+21/2008
+11/2016
+17/2024
+21/2008
+17/2024
+11/2016
+17/2024
+11/2016
+21/2008
+11/2016
+17/2024
+17/2024
+21/2008
+11/2016
+17/2024
+17/2024
+17/2024
+21/2008
+
+29
+
+171.1
+Element
 § 52 Abs. 1
 § 52a
+§ 53 Abs. 1
 § 53 Abs. 1
 § 53 Abs. 2
 § 53a
 § 54
+§ 54 Abs. 1
+§ 55 Abs. 1
 § 55 Abs. 1
 § 56
 § 57 Abs. 1
 § 57 Abs. 1bis
+§ 57 Abs. 1bis
 § 58 Abs. 1
 § 58 Abs. 1
+§ 58 Abs. 1, 1.
+§ 58 Abs. 1, 1.
+§ 58 Abs. 1, 2.
+§ 58 Abs. 1, 2.
+§ 58 Abs. 1, 3.
+§ 58 Abs. 1, 3.
+§ 58 Abs. 1, 4.
+§ 58 Abs. 1, 4.
+§ 58 Abs. 1, 5.
+§ 58 Abs. 1, 5.
+§ 58 Abs. 1, 6.
+§ 58 Abs. 1, 6.
+§ 58 Abs. 1, 7.
+§ 58 Abs. 1, 7.
+§ 58 Abs. 1, 8.
+§ 58 Abs. 1, 8.
+§ 58 Abs. 1, 9.
+§ 58 Abs. 1, 9.
+§ 58 Abs. 1, 10.
+§ 58 Abs. 1, 10.
+§ 58 Abs. 1, 11.
+§ 58 Abs. 1, 11.
+§ 58 Abs. 1, 12.
+§ 58 Abs. 1, 12.
 § 58 Abs. 2
+§ 58 Abs. 3
 § 58 Abs. 4
 § 58 Abs. 4
 § 59 Abs. 2, 1.
-§ 59 Abs. 2, 2.
-§ 60
-§ 60a
-§ 60a Abs. 1
-§ 60b
-§ 60c
-§ 60c Abs. 2
-§ 61 Abs. 1
-§ 61 Abs. 1bis
-§ 61 Abs. 1ter
-§ 61 Abs. 2
-§ 62
-§ 62
-§ 65
-§ 66 Abs. 2
-§ 68 Abs. 5
-§ 73
-§ 73 Abs. 1
-Titel 7.
-§ 75
-§ 76
-Anhang 1
-Anhang 1
+§ 59 Abs. 2, 1.
+
+30
+
+GOGR
 
 Beschluss
 09.03.2016
-09.03.2016
-14.05.2008
-09.03.2016
-14.05.2008
-09.03.2016
-14.05.2008
-09.03.2016
 27.10.2021
 14.03.2012
+17.04.2024
 14.05.2008
 14.03.2012
 14.03.2012
+17.04.2024
 09.03.2016
+17.04.2024
 14.03.2012
 14.03.2012
 09.03.2016
+17.04.2024
 14.05.2008
 14.03.2012
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
 09.03.2016
+17.04.2024
 14.05.2008
 14.03.2012
 14.05.2008
-14.03.2012
-14.05.2008
-14.05.2008
-09.03.2016
-14.05.2008
-14.05.2008
-09.03.2016
-09.03.2016
-09.03.2016
-09.03.2016
-14.05.2008
-14.05.2008
-14.03.2012
-14.05.2008
-09.03.2016
-09.03.2016
-14.03.2012
-09.03.2016
-09.03.2016
-14.03.2012
-14.05.2008
-14.03.2012
-14.03.2012
+17.04.2024
 
 Inkrafttreten
 01.05.2016
-01.05.2016
-28.05.2008
-01.05.2016
-28.05.2008
-01.05.2016
-28.05.2008
-01.05.2016
 18.05.2022
 30.05.2012
+22.05.2024
 28.05.2008
 30.05.2012
 30.05.2012
+22.05.2024
 01.05.2016
+22.05.2024
 30.05.2012
 30.05.2012
 01.05.2016
+22.05.2024
 28.05.2008
 30.05.2012
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 01.05.2016
+22.05.2024
 28.05.2008
 30.05.2012
 28.05.2008
+22.05.2024
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Amtsblatt
+11/2016
+44/2021
+12/2012
+17/2024
+21/2008
+12/2012
+12/2012
+17/2024
+11/2016
+17/2024
+12/2012
+12/2012
+11/2016
+17/2024
+21/2008
+12/2012
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+11/2016
+17/2024
+21/2008
+12/2012
+21/2008
+17/2024
+
+171.1
+
+GOGR
+
+Element
+§ 59 Abs. 2, 1.
+§ 59 Abs. 2, 2.
+§ 59 Abs. 2, 2.
+§ 59 Abs. 2, 2.
+§ 59 Abs. 2, 3.
+§ 59 Abs. 2, 4.
+§ 60
+§ 60 Abs. 1
+§ 60 Abs. 1, 1.
+§ 60 Abs. 1, 2.
+§ 60 Abs. 1, 2.
+§ 60 Abs. 1, 3.
+§ 60 Abs. 1, 3.
+§ 60 Abs. 1, 4.
+§ 60 Abs. 1, 4.
+§ 60 Abs. 1, 5.
+§ 60 Abs. 1, 5.
+§ 60 Abs. 2
+§ 60a
+§ 60a Abs. 1
+§ 60a Abs. 1
+§ 60a Abs. 2
+§ 60b
+§ 60c
+§ 60c Abs. 1
+§ 60c Abs. 2
+§ 61 Abs. 1
+§ 61 Abs. 1
+§ 61 Abs. 1bis
+§ 61 Abs. 1ter
+§ 61 Abs. 1ter
+§ 61 Abs. 2
+§ 61 Abs. 2
+§ 62
+§ 62
+§ 62 Abs. 1, 1.
+§ 62 Abs. 1, 2.
+§ 62 Abs. 1, 2.
+§ 62 Abs. 1, 3.
+§ 62 Abs. 1, 3.
+§ 63 Abs. 1, 1.
+§ 63 Abs. 1, 3.
+§ 63 Abs. 1, 3.
+§ 63 Abs. 1, 4.
+§ 63 Abs. 1, 5.
+§ 63 Abs. 3
+
+Beschluss
+17.04.2024
+14.03.2012
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+14.05.2008
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+14.05.2008
+09.03.2016
+17.04.2024
+17.04.2024
+14.05.2008
+14.05.2008
+17.04.2024
+09.03.2016
+09.03.2016
+17.04.2024
+09.03.2016
+09.03.2016
+17.04.2024
+14.05.2008
+17.04.2024
+14.05.2008
+14.03.2012
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+
+Inkrafttreten
+22.05.2024
 30.05.2012
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 28.05.2008
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 28.05.2008
 01.05.2016
+22.05.2024
+22.05.2024
 28.05.2008
 28.05.2008
+22.05.2024
 01.05.2016
 01.05.2016
+22.05.2024
 01.05.2016
 01.05.2016
+22.05.2024
 28.05.2008
+22.05.2024
 28.05.2008
 30.05.2012
-28.05.2008
-01.05.2016
-01.05.2016
-30.05.2012
-01.05.2016
-01.05.2016
-30.05.2012
-28.05.2008
-30.05.2012
-30.05.2012
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
 
 Änderung
 geändert
@@ -1546,16 +2279,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -1565,81 +2288,215 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Amtsblatt
+17/2024
+12/2012
+17/2024
+17/2024
+17/2024
+17/2024
+21/2008
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+21/2008
+11/2016
+17/2024
+17/2024
+21/2008
+21/2008
+17/2024
+11/2016
+11/2016
+17/2024
+11/2016
+11/2016
+17/2024
+21/2008
+17/2024
+21/2008
+12/2012
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
+
+31
+
+171.1
+Element
+§ 64 Abs. 1
+§ 64a
+§ 65
+§ 66 Abs. 1
+§ 66 Abs. 2
+§ 68 Abs. 2
+§ 68 Abs. 2bis
+§ 68 Abs. 5
+§ 68 Abs. 5
+§ 68 Abs. 6
+§ 70 Abs. 1
+§ 70 Abs. 3
+§ 71 Abs. 1
+§ 73
+§ 73 Abs. 1
+§ 74 Abs. 1
+Titel 7.
+§ 75
+§ 75 Abs. 1
+§ 76
+§ 77
+§ 78
+Anhang 1
+
+32
+
+GOGR
+
+Beschluss
+17.04.2024
+17.04.2024
+14.05.2008
+17.04.2024
+09.03.2016
+17.04.2024
+17.04.2024
+09.03.2016
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+17.04.2024
+14.03.2012
+09.03.2016
+17.04.2024
+09.03.2016
+14.03.2012
+17.04.2024
+14.05.2008
+17.04.2024
+17.04.2024
+14.03.2012
+
+Inkrafttreten
+22.05.2024
+22.05.2024
+28.05.2008
+22.05.2024
+01.05.2016
+22.05.2024
+22.05.2024
+01.05.2016
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+30.05.2012
+01.05.2016
+22.05.2024
+01.05.2016
+30.05.2012
+22.05.2024
+28.05.2008
+22.05.2024
+22.05.2024
+30.05.2012
+
+Änderung
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
-Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
-11/2016
-11/2016
+17/2024
+17/2024
 21/2008
+17/2024
 11/2016
-21/2008
+17/2024
+17/2024
 11/2016
-21/2008
-11/2016
-44/2021
-12/2012
-21/2008
-12/2012
-12/2012
-11/2016
-12/2012
+17/2024
+17/2024
+17/2024
+17/2024
+17/2024
 12/2012
 11/2016
-21/2008
-12/2012
-11/2016
-21/2008
-12/2012
-21/2008
-12/2012
-21/2008
-21/2008
-11/2016
-21/2008
-21/2008
-11/2016
-11/2016
-11/2016
-11/2016
-21/2008
-21/2008
-12/2012
-21/2008
-11/2016
+17/2024
 11/2016
 12/2012
-11/2016
-11/2016
-12/2012
+17/2024
 21/2008
+17/2024
+17/2024
 12/2012
-12/2012
-
-25
-
-171.1
-
-26
-
-GOGR
 
 GOGR
 
