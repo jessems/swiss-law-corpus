@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2022-03-22"
-source: "https://www.lexfind.ch/tolv/227576/fr"
+version: "2024-05-22"
+source: "https://www.lexfind.ch/tolv/239526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 mars 2023
+Dernières modifications au 22 mai 2024
 
 Règlement sur les agents de la
 police municipale
@@ -116,7 +116,8 @@ Compétence matérielle
 
 Art. 8
 Droit cantonal
-Les agents de la police municipale sont habilités à faire appliquer les dispositions suivantes de droit cantonal :
+Les agentes et agents de la police municipale sont habilités à faire appliquer les dispositions suivantes de droit
+cantonal :(20)
 a) loi pénale genevoise, du 17 novembre 2006, articles 11A à 11F;(13)
 b) règlement sur la salubrité et la tranquillité publiques, du 20 décembre 2017; (13)
 c) loi sur les procédés de réclame, du 9 juin 2000, et son règlement d'application; (13)
@@ -130,9 +131,9 @@ h) loi sur la restauration, le débit de boissons, l’hébergement et le divert
 règlement d’exécution, du 28 octobre 2015;(13)
 i) loi sur la remise à titre gratuit et la vente à l'emporter de boissons alcooliques, de produits du tabac et de
 produits assimilés au tabac, du 17 janvier 2020, et son règlement d'exécution;(18)
-j) loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, et son règlement d'application; (13)
+j) loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, et son règlement d'application;(13)
 k) règlement sur la protection contre le bruit et les vibrations, du 12 février 2003;(13)
-l) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'application; (13)
+l) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'application;(13)
 m) loi sur l'énergie, du 18 septembre 1986;(13)
 n) règlement d’application de la loi sur la police rurale, du 25 avril 2018; (14)
 o) règlement d'application de la loi fédérale sur les épizooties, du 11 novembre 2020;(17)
@@ -140,31 +141,33 @@ p) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 j
 fourrière cantonale, du 2 mai 1990;(13)
 q) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les
 chenilles processionnaires;(13)
-r) règlement de la plage publique des Eaux-Vives, du 29 mai 2019.(15)
 Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
-Art. 9(7)
-Droit fédéral
-1 Les agents de la police municipale sont habilités à traiter les délits et contraventions :
+r) règlement de la plage publique des Eaux-Vives, du 29 mai 2019;(15)
+s) loi sur les forêts, du 20 mai 1999, articles 16, 17, alinéa 3, 19 à 23, 40 et 41;(20)
+t) règlement d'application de la loi sur les forêts, du 18 septembre 2019, articles 20, 22, 23, 25, 26, 40 et
+44.(20)
+Art. 9(20) Droit fédéral
+1 Les agentes et agents de la police municipale sont habilités à traiter les délits et contraventions :
 a) à la loi fédérale sur la circulation routière, du 19 décembre 1958;
 b) aux articles 19a et 19b de la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre
 1951;
 c) à la loi fédérale sur les armes, les accessoires d'armes et les munitions, du 20 juin 1997;
 d) aux articles 115 à 120 de la loi fédérale sur les étrangers, du 16 décembre 2005, qui parviennent à leur
 connaissance dans l'exercice de leurs autres compétences matérielles;
-e) à la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008.(19)
-2 Les agents de la police municipale sont habilités à infliger les amendes d'ordre instaurées par la loi fédérale
-sur les amendes d'ordre, du 24 juin 1970 (art. 4, al. 1) et par la loi fédérale sur les stupéfiants et les substances
-psychotropes, du 3 octobre 1951.
-3 En matière de délits, la compétence des agents de la police municipale est subordonnée à l'agrément
-préalable du département, qui s'assure, commune par commune, que le corps de police municipale concerné
-dispose de l'effectif formé et de l'équipement nécessaires.
-4 Lorsqu'ils sont saisis d'une plainte ou d'une dénonciation portant sur une infraction qu'ils n'ont pas la
-compétence de traiter, les agents de la police municipale la transmettent à la police.
-5 Lorsqu'une personne qu'ils auditionnent souhaite déposer une plainte portant sur des faits en étroite connexité
-avec les faits qu'ils traitent, les agents de la police municipale, s'ils ne sont pas compétents pour traiter
-l'infraction faisant l'objet de la plainte, enregistrent cette dernière et la transmettent à la police.
+e) à la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008.
+2 Les agentes et agents de la police municipale sont habilités à infliger les amendes d'ordre instaurées par la
+loi fédérale sur les amendes d'ordre, du 18 mars 2016, dans le cadre de leurs prérogatives.
+3 En matière de délits, la compétence des agentes et agents de la police municipale est subordonnée à
+l'agrément préalable du département, qui s'assure, commune par commune, que le corps de police municipale
+concerné dispose de l'effectif formé et de l'équipement nécessaires.
+4 Lorsqu'elles et ils sont saisis d'une plainte ou d'une dénonciation portant sur une infraction qu'elles et ils n'ont
+pas la compétence de traiter, les agentes et agents de la police municipale la transmettent à la police.
+5 Lorsqu'une personne qu'elles et ils auditionnent souhaite déposer une plainte portant sur des faits en étroite
+connexité avec les faits qu'elles et ils traitent, les agentes et agents de la police municipale, si elles et ils ne
+sont pas compétents pour traiter l'infraction faisant l'objet de la plainte, enregistrent cette dernière et la
+transmettent à la police.
 Art. 10
 Enlèvement de véhicules
 Les agents de la police municipale peuvent procéder aux enlèvements de véhicules en application des
@@ -195,24 +198,27 @@ Chapitre VI
 
 Commission consultative de sécurité municipale
 
-Art. 14
-Composition
-1 La commission consultative de sécurité municipale (ci-après : la commission) est composée de 10 membres
-proposés à raison de 4 par le département, 4 par l'Association des communes genevoises et 2 par la Ville de
-Genève.(1)
-2 L'un des représentants proposés par l'Association des communes genevoises est un agent de la police
-municipale.
-Art. 15
-Organisation
-1 La commission organise son fonctionnement. Lorsque le chef du département siège dans la commission, il en
-assure la présidence. En pareil cas, la vice-présidence est assurée par un représentant des communes.(5)
-2 Les séances de la commission ne sont pas publiques.
-3 Lorsque le chef du département exerce la présidence de la commission, l’Association des communes
-genevoises délègue au département la charge du secrétariat; dans les autres cas, celui-ci est assuré par
-l’Association des communes genevoises.(7)
+Art. 14(20) Composition
+La commission consultative de sécurité municipale (ci-après : la commission) est composée :
+a) de la conseillère ou du conseiller d’Etat chargé du département;
+b) de la secrétaire générale adjointe ou du secrétaire général adjoint chargé de la police;
+c) de la commandante ou du commandant de la police;
+d) de la cheffe ou du chef de l'unité de proximité de la police;
+e) de 3 magistrates ou magistrats communaux désignés par l’Association des communes genevoises;
+f) d’une agente ou d’un agent issu des rangs d'une police municipale, désigné par l’Association des
+communes genevoises;
+g) de la conseillère administrative ou du conseiller administratif chargé du département chargé de la sécurité
+de la Ville de Genève;
 Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
+h) de la cheffe ou du chef de la police municipale de la Ville de Genève.
+Art. 15
+Organisation
+1 La présidence et la vice-présidence de la commission sont assurées, en alternance, par la conseillère ou le
+conseiller d’Etat chargé du département, respectivement par une magistrate ou un magistrat communal désigné
+par ses pairs au sein de la commission. La commission organise son fonctionnement.(20)
+2 Les séances de la commission ne sont pas publiques.
 Art. 16
 Rôle
 A la demande du département ou d'une commune, ou de sa propre initiative, la commission émet un avis ou
@@ -271,9 +277,6 @@ Modifications :
 14. n.t. : 8/n
 15. n. : 8/r
 16. n.t. : 8/f
-17. n.t. : 8/o
-18. n.t. : 8/i
-19. n. : 9/1e
 
 Date
 d'adoption
@@ -308,9 +311,6 @@ vigueur
 25.04.2018
 29.05.2019
 06.11.2019
-11.11.2020
-03.02.2021
-15.03.2023
 
 23.04.2014
 01.09.2015
@@ -323,8 +323,24 @@ vigueur
 01.05.2018
 22.06.2019
 15.01.2020
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
+17. n.t. : 8/o
+18. n.t. : 8/i
+19. n. : 9/1e
+20. n. : 8/s, 8/t;
+n.t. : 8 phr. 1, 9, 14, 15/1;
+a. : 15/3
+
+11.11.2020
+03.02.2021
+15.03.2023
+15.05.2024
+
 18.11.2020
 10.02.2021
 22.03.2023
+22.05.2024
 
-Source SILGENEVE PUBLIC, 4
+Source SILGENEVE PUBLIC, 5
