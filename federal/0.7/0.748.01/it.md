@@ -4,30 +4,26 @@ sr: "0.748.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296"
 title: "Protocollo del 24 settembre 1968 concernente il testo autentico trilingue della Convenzione relativa all'aviazione civile internazionale (Chicago, 1944)"
 lang: "it"
-version: "2019-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20190618/it/xml/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20190618-it-xml-2.xml"
+version: "2024-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20240522/it/xml/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20240522-it-xml-2.xml"
 format: "akn"
 ---
 
-[^1]RU RU
-
 0.748.01
+
+<sup></sup>RU **1971** 1296
 
 Traduzione
 
 Protocollo<br>concernente il testo autentico trilingue della Convenzione relativa all’aviazione civile internazionale (Chicago 1944)
 
-Conchiuso a Buenos Aires il 24 settembre 1968
+Conchiuso a Buenos Aires il 24 settembre 1968<br>Strumento d’approvazione depositato dalla Svizzera il 22 gennaio 1969<br>Entrato in vigore per la Svizzera il 22 gennaio 1969
 
-Strumento d’approvazione depositato dalla Svizzera il 22 gennaio 1969
-
-Entrato in vigore per la Svizzera il 22 gennaio 1969
-
-(Stato 18 giugno 2019)
+(Stato 22 maggio 2024)
 
 I Governi sottoscritti,
 
-*Considerando* che l’ultimo paragrafo della Convenzione relativa all’aviazione civile internazionale[^2], chiamata d’appresso «Convenzione», stabilisce che un testo della Convenzione redatto nelle lingue francese, inglese e stagnola, ciascuna facente parimente fede, è aperto alla firma;
+*Considerando* che l’ultimo paragrafo della Convenzione relativa all’aviazione civile internazionale[^1], chiamata d’appresso «Convenzione», stabilisce che un testo della Convenzione redatto nelle lingue francese, inglese e stagnola, ciascuna facente parimente fede, è aperto alla firma;
 
 *Considerando* che la Convenzione è stata aperta alla firma a Chicago, il sette dicembre millenovecentoquarantaquattro, in un testo in lingua inglese;
 
@@ -97,11 +93,9 @@ Fatto a Buenos Aires il ventiquattro settembre millenovecentosessantotto.
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 giugno 2019*
+Campo d’applicazione il 22 maggio 2024
 
 Il Protocollo è in vigore per gli Stati seguenti:
-
-- [tab]
 
 Albania
 
@@ -139,7 +133,9 @@ Bhutan
 
 Bielorussia
 
-Bosnia ed Erzegovina Botswana
+Bosnia ed Erzegovina
+
+Botswana
 
 Brasile
 
@@ -173,6 +169,8 @@ Colombia
 
 Comore
 
+Corea (Nord)
+
 Corea (Sud)
 
 Costa Rica
@@ -192,6 +190,8 @@ Ecuador
 Egitto
 
 El Salvador
+
+Emirati Arabi Uniti
 
 Eritrea
 
@@ -237,6 +237,12 @@ Irlanda
 
 Israele
 
+Italia
+
+Isole Cook
+
+Isole Marshall
+
 Kazakistan
 
 Kiribati
@@ -269,6 +275,8 @@ Maurizio
 
 Messico
 
+Micronesia
+
 Moldova
 
 Monaco
@@ -290,8 +298,6 @@ Nigeria
 Norvegia
 
 Nuovo Zelanda
-
-Isole Cook
 
 Oman
 
@@ -331,11 +337,15 @@ Ruanda
 
 Russia
 
-Saint Kitts e Nevis Saint Lucia
+Saint Kitts e Nevis
+
+Saint Lucia
 
 Saint Vincent e<br>Grenadine
 
 Salomone, Isole
+
+Samoa
 
 San Marino
 
@@ -405,7 +415,4 @@ Zambia
 
 Zimbabwe
 
-*****RU **1973** 1620, **1976** 495, **1977** 1300, **1978** 191, **1981** 1439, **1985** 772, **1987** 1074, **1990** 1567, **2005** 1605, **2010** 3495, **2014** 2615 e **2019** 2373.<br>Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
-
-[^1]: RU 1971 1296
-[^2]: RS 0.748.0
+[^1]: RS 0.748.0
