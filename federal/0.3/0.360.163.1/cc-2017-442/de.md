@@ -4,8 +4,8 @@ sr: "0.360.163.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/442"
 title: "Vertrag vom 4. Juni 2012 zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-442-20220101-de-xml-2.xml"
+version: "2024-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20240522/de/xml/fedlex-data-admin-ch-eli-cc-2017-442-20240522-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 9. September 2014
 
 In Kraft getreten am 1. Juli 2017
 
-(Stand am 1. Januar 2022)
+(Stand am 22. Mai 2024)
 
 Die Schweizerische Eidgenossenschaft, <br>die Republik Österreich <br>und <br>das Fürstentum Liechtenstein,
 
@@ -617,7 +617,7 @@ Die Beamten der Vertragsstaaten bleiben in Bezug auf ihr Dienst- oder Anstellung
 
 <sup>1</sup> Verursachen Beamte eines Vertragsstaates beim Vollzug dieses Abkommens auf dem Hoheitsgebiet eines anderen Vertragsstaates einen Schaden, haftet dieser gegenüber den geschädigten Dritten unter den gleichen Voraussetzungen und im gleichen Umfang, wie wenn eigene sachlich und örtlich zuständige Beamte den Schaden verursacht hätten.
 
-<sup>2</sup> Der Vertragsstaat, der an die Geschädigten oder ihre Rechtsnachfolger Schadenersatz geleistet hat, erhält diesen vom anderen Vertragsstaat erstattet, es sei denn, dass der Einsatz auf sein Ersuchen erfolgt ist oder dass die Beamten den Schaden vorsätzlich oder grob fahrlässig verursacht haben. Bei Schäden zu Lasten der Vertragsstaaten wird darauf verzichtet, den erlittenen Schaden geltend zu machen, es sei denn, dass die Beamten den Schaden vorsätzlich oder grob fahrlässig verursacht haben.
+<sup>2</sup> Der Vertragsstaat, der an die Geschädigten oder ihre Rechtsnachfolger Schadenersatz geleistet hat, erhält diesen vom anderen Vertragsstaat erstattet, es sei denn, dass der Einsatz auf sein Ersuchen erfolgt ist oder dass die Beamten den Schaden leicht fahrlässig verursacht haben. Bei Schäden zu Lasten der Vertragsstaaten wird darauf verzichtet, den erlittenen Schaden geltend zu machen, es sei denn, dass die Beamten den Schaden vorsätzlich oder grob fahrlässig verursacht haben.[^11]
 
 <sup>3</sup> Bei der Unterstellung von Beamten gemäss Artikeln 19, 20 und 22 und im Rahmen von Ereignissen nach Artikel 24 haftet der Vertragsstaat, auf dessen Hoheitsgebiet der Einsatz stattfindet, für Schäden, die von Dritten vorsätzlich oder grob fahrlässig an Ausrüstungsgegenständen oder Fahrzeugen der entsendeten Beamten verursacht wurden. Dies gilt auch im Falle der Bereitstellung von Ausrüstungsgegenständen.
 
@@ -632,7 +632,7 @@ Die Beamten, die nach diesem Vertrag auf dem Hoheitsgebiet eines anderen Vertrag
 Als Zuwiderhandlungen gegen Vorschriften des Strassenverkehrs gelten:
 
 - – für die Republik Österreich: Zuwiderhandlungen gegen strassenpolizeiliche und kraftfahrrechtliche Vorschriften;
-- – für die Schweizerische Eidgenossenschaft: Zuwiderhandlungen gegen das Strassenverkehrsgesetz vom 19. Dezember 1958[^11] und die entsprechenden Ausführungsbestimmungen;
+- – für die Schweizerische Eidgenossenschaft: Zuwiderhandlungen gegen das Strassenverkehrsgesetz vom 19. Dezember 1958[^12] und die entsprechenden Ausführungsbestimmungen;
 - – für das Fürstentum Liechtenstein: Zuwiderhandlungen gegen Vorschriften des Strassenverkehrs einschliesslich der Verstösse gegen Vorschriften über Lenk- und Ruhezeiten und des Gefahrgutrechts.
 
 ###### Art. 40 Halterausforschungen und Lenkerermittlungen
@@ -810,11 +810,11 @@ Der Verkehr zwischen den zuständigen Behörden der Vertragsstaaten nach diesem 
 
 <sup>1</sup> Dieser Vertrag bedarf der Ratifikation. Die Ratifikationsurkunden werden bei der Regierung der Republik Österreich (Depositar) hinterlegt, welche die Hinterlegung den Regierungen der anderen Vertragsstaaten notifiziert. Der Vertrag tritt am ersten Tag des zweiten Monats in Kraft, der auf den Monat folgt, in dem die letzte Ratifikationsurkunde beim Depositar hinterlegt wurde.
 
-<sup>2</sup> Mit Inkrafttreten dieses Vertrags tritt der Vertrag vom 27. April 1999[^12] zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende Zusammenarbeit der Sicherheits- und Zollbehörden ausser Kraft.
+<sup>2</sup> Mit Inkrafttreten dieses Vertrags tritt der Vertrag vom 27. April 1999[^13] zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende Zusammenarbeit der Sicherheits- und Zollbehörden ausser Kraft.
 
 <sup>3</sup> Der Vertrag wird auf unbestimmte Zeit geschlossen. Er kann von jedem Vertragsstaat durch eine an den Depositar gerichtete Notifikation jederzeit gekündigt werden. Die Kündigung wird den anderen Vertragsstaaten unverzüglich notifiziert. Der Vertrag tritt sechs Monate, nachdem die Kündigung beim Depositär eingetroffen ist, gegenüber dem kündigenden Vertragsstaat ausser Kraft.
 
-<sup>4</sup> Die Registrierung des Vertrages beim Generalsekretariat der Vereinten Nationen nach Artikel 102 der Charta der Vereinten Nationen[^13] wird von der österreichischen Seite wahrgenommen.
+<sup>4</sup> Die Registrierung des Vertrages beim Generalsekretariat der Vereinten Nationen nach Artikel 102 der Charta der Vereinten Nationen[^14] wird von der österreichischen Seite wahrgenommen.
 
 Geschehen zu Vaduz, am 4. Juni 2012, in drei Urschriften in deutscher Sprache.
 
@@ -854,11 +854,12 @@ Als für die Umsetzung von Kapitel VI zuständigen Behörden im Sinne von Artike
 [^3]: SR 0.101
 [^4]: SR 0.235.1
 [^5]: SR 0.235.11
-[^6]: Die Empfehlung kann beim Europarat unter www.coe.int > Organisation > Ministerkomitee > Adopted texts > All Recommendations abgerufen werden.
+[^6]: Die Empfehlung kann beim Europarat unter https://www.coe.int > Ministerkomitee > Documents > Adopted texts > Recommendations abgerufen werden.
 [^7]: SR 0.632.401.02
 [^8]: SR 0.351.926.81
 [^9]: SR 0.631.112.514
 [^10]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
-[^11]: SR 741.01
-[^12]: [AS 2002 2732]
-[^13]: SR 0.120
+[^11]: Fassung gemäss Notenaustausch vom 29. Mai 2024, in Kraft seit 22. Mai 2024 (AS 2024 290).
+[^12]: SR 741.01
+[^13]: [AS 2002 2732]
+[^14]: SR 0.120
