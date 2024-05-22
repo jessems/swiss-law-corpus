@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "291.400"
 title: "Reglement über das Honorar und die Entschädigung der berufsmässigen Vertretung im Gerichtsverfahren"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.400/versions/6231/show_as_json"
+version: "2024-05-23"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.400/versions/6267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4536"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das Honorar und die Entschädigung der berufsmässigen Vertretun
 
 (Honorarreglement, HoR)
 
-Vom 16. Juni 2020 (Stand 1. Januar 2021)
+Vom 16. Juni 2020 (Stand 23. Mai 2024)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -226,6 +226,14 @@ beschliesst:
 
 <sup>2</sup> Bei einem Honorar nach Zeitaufwand beträgt der Stundenansatz für die Honorare von Anwältinnen und Anwälte im Rahmen der amtlichen Verteidigung sowie der übrigen unentgeltlichen Rechtsvertretungen Fr. 200. Bei Verhandlungen und Einvernahmen an Sonn- und Feiertagen kann der Stundenansatz erhöht werden.
 
+###### § 20a \* Honorar bei unentgeltlicher Mediation
+
+<sup>1</sup> Das Honorar für unentgeltliche Mediation in familienrechtlichen Angelegenheiten vermögensrechtlicher und nicht vermögensrechtlicher Art richtet sich nach Zeitaufwand.
+
+<sup>2</sup> Für eine unentgeltliche Mediation kann eingesetzt werden, wer über eine Ausbildung verfügt, die von einer der folgenden Institutionen anerkannt ist: Schweizerischer Anwaltsverband (SAV), Schweizerischer Dachverband Mediation (FSM), Schweizerischer Verein für Familienmediation (SVFM) oder Schweizerische Kammer für Wirtschaftsmediation (SKWM).
+
+<sup>3</sup> Der Stundenansatz beträgt Fr. 180 bis Fr. 200, wenn die Mediation durch eine Person durchgeführt wird, die in einem kantonalen Anwaltsregister eingetragen ist, und ansonsten Fr. 100 bis Fr. 200.
+
 ###### § 21 Volontärinnen und Volontäre
 
 <sup>1</sup> Für Volontärinnen und Volontäre sind entsprechend ihrem Ausbildungsstand ein Drittel bis zwei Drittel des anwendbaren Stundenansatzes zu berechnen.
@@ -279,12 +287,14 @@ KB 04.07.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.06.2020 | 01.01.2021 | Erlass | Erstfassung | KB 04.07.2020 |
+| 15.04.2024 | 23.05.2024 | § 20a | eingefügt | KB 18.05.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.06.2020 | 01.01.2021 | Erstfassung | KB 04.07.2020 |
+| § 20a | 15.04.2024 | 23.05.2024 | eingefügt | KB 18.05.2024 |
 
 [^1]: SG 154.100
 [^2]: SG 291.100
