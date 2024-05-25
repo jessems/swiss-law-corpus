@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordonnance du DFI du 4 septembre 2013 sur le contrôle de la circulation des espèces de faune et de flore protégées (Ordonnance sur les contrôles CITES)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20240101-fr-xml-4.xml"
+version: "2024-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20240526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20240526-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur le contrôle de la circulation des espèces de faune et
 
 (Ordonnance sur les contrôles CITES)
 
-du 4 septembre 2013 (État le 1<sup>er</sup> janvier 2024)
+du 4 septembre 2013 (État le 26 mai 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -188,7 +188,7 @@ Annexe 1
 | ex 0307.7100 | tridacnidés (Tridacnidae) |
 | ex 0307.8200 | strombes géants (Queen conch, *Strombus gigas*) |
 | [tab]ex 0307.9100 | Nautilidae |
-| [tab]ex 0308.1100 | holothuries à mamelles (*Holothuria*[*Microthele*]*fuscogilva, Holothuria*[*Microthele*]*nobilis, Holothuria*[*Microthele*]*whitmaei*) et *Thelenota* spp.[^20] |
+| [tab]ex 0308.1100 | holothuries à mamelles (*Holothuria*[*Microthele*]*fuscogilva, Holothuria*[*Microthele*]*nobilis, Holothuria*[*Microthele*]*whitmaei*) et *Thelenota* spp. |
 | ex 0308.9000 | coraux bleus, coraux durs, coraux noirs, coraux rouges (*Corallium**elatius, C. japonicum, C. konjoi, C. secundum*) et autres espèces de coraux (entre autres *Scleractinia,**Antipatharia**, Tubiporidae, Milleporidae, Stylasteridae*) |
 | ex 9508.1000 | animaux sauvages vivants de cirques et de ménageries; animaux inscrits aux annexes CITES |
 | 1.2 Denrées alimentaires d’origine animale |  |
@@ -210,7 +210,7 @@ Annexe 1
 | ex 0307.7100; 0307.7200; 0307.7900 | tridacnidés (Tridacnidae) |
 | ex 0307.8200; 0307.8400; 0307.8800 | strombes géants (Queen conch, *Strombus gigas*) |
 | ex 0307.9100; 0307.9200; 0307.9900; 0309.9000 | Nautilidae |
-| ex 0308.1100; 0308.1200; 0308.1900; 0309.9000 | holothuries à mamelles (*Holothuria* [*Microthele*] *fuscogilva*, *Holothuria* [*Microthele*] *nobilis*, *Holothuria* [*Microthele*] *whitmaei*) et *Thelenota* spp.[^21] |
+| ex 0308.1100; 0308.1200; 0308.1900; 0309.9000 | holothuries à mamelles (*Holothuria* [*Microthele*] *fuscogilva*, *Holothuria* [*Microthele*] *nobilis*, *Holothuria* [*Microthele*] *whitmaei*) et *Thelenota* spp. |
 | ex 0407.1990; 0407.2990; 0407.9090 | œufs d’oiseaux sauvages |
 | ex 1602.9088 | préparations et conserves de crocodiles (*Crocodylia* spp.) |
 | ex 1604.1700 | préparations et conserves d’anguille européenne (*Anguilla anguilla*) |
@@ -342,7 +342,7 @@ Annexe 1
 | 2.4.5 Armes, parties et accessoires d’armes |  |
 | ex 9305.1000; 9305.2000 | poignées de revolvers ou de pistolets, crosses et parties de fusils en bois de rose ou palissandre de Rio (*Dalbergia nigra*) |
 | 2.4.6 Meubles |  |
-| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | acajou du Mexique ou du Honduras (*Swietenia humilis*), almendro (*Dipteryx panamensis*[^22] originaire du Costa Rica ou du Nicaragua), araucaria ou pin des Andes (*Araucaria araucana*), ayuque (*Balmea stormiae*), bois d’alerce ou alerce (*Fitzroya**cupressoides*), bois de rose ou palissandre de Rio (*Dalbergia**nigra*), bubinga (*Guibourtia demeusei*, *G.**pellegriniana*, *G. tessmannii*, sauf exceptions énumérées au ch. 3), *Cedrela*spp., cèdre du Chili (*Pilgerodendron uviferum*), cyprès de Mulange (*Widdringtonia whytei*), cyprès de Patagonie, espèces d’ifs asiatiques et leurs sous-espèces et hybrides (*Taxus**chinensis*, *T. fuana*, *T. cuspidata*, *T. x media*, *T. sumatrana*; ne concerne pas l’if de l’Himalaya [*Taxus wallichiana*] ni les espèces américaines et européennes [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), gavilan (*Oreomunnea pterocarpa*), macacauba (*Platymiscium parviflorum*), magnolia taungme (*Magnolia liliifera* var. *obovata*), palissandre (*Dalbergia* spp., sauf exceptions énumérées au ch. 3), pin du Népal (*Podocarpus neriifolius*), pin parlatore (*Podocarpus**parlatorei*), *Pinus koraiensis* d’origine russe, piquia (*Caryocar costaricense*), prunier d’Afrique ou pygeum (*Prunus africana*), ramin (*Gonystylus* spp.), sapin du Guatemala (*Abies guatemalensis*) |
+| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | acajou du Mexique ou du Honduras (*Swietenia humilis*), almendro (*Dipteryx panamensis*[^20] originaire du Costa Rica ou du Nicaragua), araucaria ou pin des Andes (*Araucaria araucana*), ayuque (*Balmea stormiae*), bois d’alerce ou alerce (*Fitzroya**cupressoides*), bois de rose ou palissandre de Rio (*Dalbergia**nigra*), bubinga (*Guibourtia demeusei*, *G.**pellegriniana*, *G. tessmannii*, sauf exceptions énumérées au ch. 3), *Cedrela*spp., cèdre du Chili (*Pilgerodendron uviferum*), cyprès de Mulange (*Widdringtonia whytei*), cyprès de Patagonie, espèces d’ifs asiatiques et leurs sous-espèces et hybrides (*Taxus**chinensis*, *T. fuana*, *T. cuspidata*, *T. x media*, *T. sumatrana*; ne concerne pas l’if de l’Himalaya [*Taxus wallichiana*] ni les espèces américaines et européennes [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), gavilan (*Oreomunnea pterocarpa*), macacauba (*Platymiscium parviflorum*), magnolia taungme (*Magnolia liliifera* var. *obovata*), palissandre (*Dalbergia* spp., sauf exceptions énumérées au ch. 3), pin du Népal (*Podocarpus neriifolius*), pin parlatore (*Podocarpus**parlatorei*), *Pinus koraiensis* d’origine russe, piquia (*Caryocar costaricense*), prunier d’Afrique ou pygeum (*Prunus africana*), ramin (*Gonystylus* spp.), sapin du Guatemala (*Abies guatemalensis*) |
 | 2.4.7 Jouets, jeux |  |
 | ex 9503.0000 | marchandises classées sous ce numéro, notamment jeux de construction et jouets musicaux, en bois de cactées (*Trichocereus* = *Echinopsis* spp., *Eulychnia* spp.) ou en combinaison avec du bois de rose ou palissandre de Rio (*Dalbergia* *nigra)*ou du macacauba (*Platymiscium parviflorum*) |
 | ex 9504.9000 | marchandises classées sous ce numéro, notamment jeux de quilles ou accessoires pour bowling en ou en combinaison avec de l’acajou du Mexique ou du Honduras (*Swietenia**humilis*) ou du ramin (*Gonystylus* spp.) |
@@ -377,7 +377,7 @@ Le ch. 2.4.2 comprend les espèces suivantes:
 | Afrormosia, afromosia, African Teak, teck d’Afrique, assamela | *Pericopsis elata* *(= Afrormosia elata)* | II |
 | Afzelias, African Mahogany, doussié | *Afzelia*spp. | II Populations de l’Afrique |
 | Alerce, bois d’alerce, cyprès de Patagonie | *Fitzroya cupressoides* | I |
-| Almendro, almendro de montaña | *Dipteryx panamensis*[^23] | III Populations du Costa Rica et du Nicaragua |
+| Almendro, almendro de montaña | *Dipteryx panamensis*[^21] | III Populations du Costa Rica et du Nicaragua |
 | Araucaria, pin des Andes | *Araucaria araucana**<br>(= A. imbricata, A. chilensis, A. dombeyi)* | I |
 | Argentine Lignum Vitae: cf. gaïac |  |  |
 | Assamela: cf. afrormosia |  |  |
@@ -408,13 +408,13 @@ Le ch. 2.4.2 comprend les espèces suivantes:
 | Cèdres, Cedrela, Cedro [tab]inclus les noms commerciaux suivants: cèdre des Andes, cèdre des Antilles, cèdre des Indes occidentales, cédrèle odorant, cèdre du Mexique | *Cedrela*spp. | II Populations néotropicales (Amérique centrale et Amérique du Sud) |
 | [tab]Chêne de Mongolie | *Quercus mongolica* | III Population de Russie |
 | Cocobolo: cf. palissandres |  |  |
-| Cumaru | *Dipteryx*spp.[^24] | II |
+| Cumaru | *Dipteryx*spp.[^22] | II |
 | Cyprès de Mulange | *Widdringtonia whytei* | II |
 | Doussié: cf. afzelias |  |  |
 | Ébène | *Diospyros*spp. | II Population de Madagascar |
-| Ébène verte, ipé | *Handroanthus* spp.[^25] | II |
-|  | *Roseodendron* spp.[^26] | II |
-|  | *Tabebuia* spp.[^27] | II |
+| Ébène verte, ipé | *Handroanthus* spp.[^23] | II |
+|  | *Roseodendron* spp.[^24] | II |
+|  | *Tabebuia* spp.[^25] | II |
 | Frêne de Mandchourie | *Fraxinus mandshurica* | III Population de Russie |
 | Gaïac, bois de vie d’Argentine, Lignum Vitae, palo santo, Pockholz | *Guaiacum*spp. | II |
 | Gaïacol, palo santo, Lignum Vitae du Paraguay | *Bulnesia sarmientoi* | II |
@@ -482,7 +482,7 @@ Annexe 3
 
 # Animaux et plantes, parties et produits dont l’importation est interdite
 
-| Pays | Animal, plante, produit | Notification[^28] |
+| Pays | Animal, plante, produit | Notification[^26] |
 |---|---|---|
 | Afghanistan | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2013/018 (17 mai 2013) |
 | Belize | Myrmecophila tibicinis | N<sup>o</sup> 2020/006 (20 janvier 2020) |
@@ -551,7 +551,7 @@ Annexe 4
 
 # Catégories de spécimens pour l’importation desquelles des autorisations de longue durée sont délivrées
 
-- 1. Fourrures et peaux d’espèces animales inscrites aux annexes II et III CITES[^29] et articles fabriqués à partir de ces fourrures et de ces peaux;
+- 1. Fourrures et peaux d’espèces animales inscrites aux annexes II et III CITES[^27] et articles fabriqués à partir de ces fourrures et de ces peaux;
 - 2. Peaux d’espèces animales inscrites aux annexes II et III CITES;
 - 3. Réactifs et médicaments contenant du venin de serpent;
 - 4. Tissus, échantillons de cellules ou de sang d’espèces inscrites aux annexes I à III CITES utilisés exclusivement à des fins de recherche dans les hautes écoles;
@@ -589,13 +589,11 @@ Annexe 5
 [^17]: [RO 2007 2677; 2008 2433; 2010 5389; 2012 583, 6479; 2013 2689]
 [^18]: [RO 1980 1878]
 [^19]: RS 0.453
-[^20]: Thelenota spp. en vigueur le 26 mai 2024.
-[^21]: Thelenota spp. en vigueur le 26 mai 2024.
-[^22]: A effet jusqu’au 25 nov. 2024.
-[^23]: A effet jusqu’au 25 nov. 2024.
+[^20]: A effet jusqu’au 25 nov. 2024.
+[^21]: A effet jusqu’au 25 nov. 2024.
+[^22]: En vigueur le 26 nov. 2024.
+[^23]: En vigueur le 26 nov. 2024.
 [^24]: En vigueur le 26 nov. 2024.
 [^25]: En vigueur le 26 nov. 2024.
-[^26]: En vigueur le 26 nov. 2024.
-[^27]: En vigueur le 26 nov. 2024.
-[^28]: Les notifications peuvent être consultées sur le site Internet du Secrétariat CITES: www.cites.org > Français > Documents > Notifications aux Parties
-[^29]: RS 0.453
+[^26]: Les notifications peuvent être consultées sur le site Internet du Secrétariat CITES: www.cites.org > Français > Documents > Notifications aux Parties
+[^27]: RS 0.453
