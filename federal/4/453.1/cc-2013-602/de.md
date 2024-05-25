@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Verordnung des EDI vom 4. September 2013 über die Kontrolle des Verkehrs mit Tieren und Pflanzen geschützter Arten (CITES-Kontrollverordnung)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2013-602-20240101-de-xml-4.xml"
+version: "2024-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20240526/de/xml/fedlex-data-admin-ch-eli-cc-2013-602-20240526-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über die Kontrolle des Verkehrs mit Tieren und Pflanzen g
 
 (CITES-Kontrollverordnung)
 
-vom 4. September 2013 (Stand am 1. Januar 2024)
+vom 4. September 2013 (Stand am 26. Mai 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -188,7 +188,7 @@ Anhang 1
 | ex 0307.7100 | Mördermuscheln (*Tridacnidae*) |
 | ex 0307.8200 | Fechterschnecken (Queen conch, *Strombus gigas*) |
 | ex 0307.9100 | *Nautilidae* |
-| ex 0308.1100 | Seegurken (*Holothuria*[*Microthele*]*fuscogilva, Holothuria*[*Microthele*]*nobilis, Holothuria*[*Microthele*]*whitmaei*) und *Thelenota* spp.[^20] |
+| ex 0308.1100 | Seegurken (*Holothuria*[*Microthele*]*fuscogilva, Holothuria*[*Microthele*]*nobilis, Holothuria*[*Microthele*]*whitmaei*) und *Thelenota* spp. |
 | ex 0308.9000 | Blaue Korallen, Rote Korallen (*Corallium elatius*, *C. japonicum*, *C. konjoi*, *C. secundum*), Schwarze Korallen, Steinkorallen und andere Korallenarten (wie *Scleractinia, Anthipataria,**Tubiporidae**, Milleporidae, Stylasteridae*) |
 | ex 9508.1000 | lebende Wildtiere für Zirkusse und Tierschauen; Tiere der CITES-Anhänge |
 | 1.2 Lebensmittel tierischer Herkunft |  |
@@ -210,7 +210,7 @@ Anhang 1
 | ex 0307.7100; 0307.7200; 0307.7900; | Mördermuscheln (*Tridacnidae*) |
 | ex 0307.8200; 0307.8400; 0307.8800 | Fechterschnecken (Queen conch,*Strombus gigas*) |
 | ex 0307.9100; 0307.9200; 0307.9900; 0309.9000 | *Nautilidae* |
-| ex 0308.1100; 0308.1200; 0308.1900; 0309.9000 | Seegurken (*Holothuria* [*Microthele*] *fuscogilva*, *Holothuria* [*Microthele*] *nobilis*, *Holothuria* [*Microthele*] *whitmaei*) und *Thelenota* spp.[^21] |
+| ex 0308.1100; 0308.1200; 0308.1900; 0309.9000 | Seegurken (*Holothuria* [*Microthele*] *fuscogilva*, *Holothuria* [*Microthele*] *nobilis*, *Holothuria* [*Microthele*] *whitmaei*) und *Thelenota* spp. |
 | ex 0407.1990; 0407.2990; 0407.9090 | Eier von Wildvögeln |
 | ex 1602.9088 | Zubereitungen und Konserven von Krokodilen (*Crocodylia*spp.) |
 | ex 1604.1700 | Zubereitungen und Konserven von: Europäischem Aal (*Anguilla anguilla*) |
@@ -342,7 +342,7 @@ Anhang 1
 | 2.4.5 Waffen, Teile und Zubehör von Waffen |  |
 | ex 9305.1000; 9305.2000 | Griffschalen von Revolvern oder Pistolen sowie Schäfte und Teile von Gewehren aus Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*) |
 | 2.4.6 Möbel |  |
-| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | Afrikanisches Stinkholz oder Pygeum (*Prunus africana*), Afrikanische Zeder (*Widdringtonia whytei*), Almendro (*Dipteryx panamensis*[^22] mit Ursprung Costa Rica und Nicaragua), Araukarie oder Andentanne (*Araucaria araucana*), Ayuque (*Balmea stormiae*), asiatische Eibenarten und deren Unterarten und Hybriden (*Taxus chinensis*, *T. fuana*, *T. cuspidata*, *T. x media*, *T. sumatrana*; betrifft nicht die Himalaya-Eibe [*Taxus**wallichiana*] sowie europäische und amerikanische Eibenarten [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), Bubinga (*Guibourtia demeusei*, *G. pellegriniana*, *G. tessmannii*; ausgenommen die in Ziffer 3 aufgeführten Ausnahmen), *Cedrela*spp., Chilenische Zeder (*Pilgerodendron uviferum*), Gavilan (*Oreomunnea pterocarpa*), Guatemala-Tanne (*Abies guatemalensis*), Macacauba (*Platymiscium parviflorum*), Mexikanisches oder Honduras-Mahagoni (*Swietenia humilis*), Oleanderblättrige Steineibe (*Podocarpus neriifolius*), Palisander (*Dalbergia* spp.; ausgenommen die in Ziffer 3 aufgeführten Ausnahmen), Rio-Palisander oder Brasilianisches Rosenholz (*Dalbergia nigra*) oder Patagonische Zypresse oder Alerchholz oder Alerce (*Fitzroya cupressoides*), Pinoholzbaum (*Podocarpus parlatorei*), Piquia (*Caryocar**costaricense*), *Pinus koraiensis* mit Ursprung Russland, Ramin (*Gonystylus* spp.), Taungme-Baum (*Magnolia liliifera* var. *obovata*) |
+| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | Afrikanisches Stinkholz oder Pygeum (*Prunus africana*), Afrikanische Zeder (*Widdringtonia whytei*), Almendro (*Dipteryx panamensis*[^20] mit Ursprung Costa Rica und Nicaragua), Araukarie oder Andentanne (*Araucaria araucana*), Ayuque (*Balmea stormiae*), asiatische Eibenarten und deren Unterarten und Hybriden (*Taxus chinensis*, *T. fuana*, *T. cuspidata*, *T. x media*, *T. sumatrana*; betrifft nicht die Himalaya-Eibe [*Taxus**wallichiana*] sowie europäische und amerikanische Eibenarten [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), Bubinga (*Guibourtia demeusei*, *G. pellegriniana*, *G. tessmannii*; ausgenommen die in Ziffer 3 aufgeführten Ausnahmen), *Cedrela*spp., Chilenische Zeder (*Pilgerodendron uviferum*), Gavilan (*Oreomunnea pterocarpa*), Guatemala-Tanne (*Abies guatemalensis*), Macacauba (*Platymiscium parviflorum*), Mexikanisches oder Honduras-Mahagoni (*Swietenia humilis*), Oleanderblättrige Steineibe (*Podocarpus neriifolius*), Palisander (*Dalbergia* spp.; ausgenommen die in Ziffer 3 aufgeführten Ausnahmen), Rio-Palisander oder Brasilianisches Rosenholz (*Dalbergia nigra*) oder Patagonische Zypresse oder Alerchholz oder Alerce (*Fitzroya cupressoides*), Pinoholzbaum (*Podocarpus parlatorei*), Piquia (*Caryocar**costaricense*), *Pinus koraiensis* mit Ursprung Russland, Ramin (*Gonystylus* spp.), Taungme-Baum (*Magnolia liliifera* var. *obovata*) |
 | 2.4.7 Spielzeug, Spiele |  |
 | ex 9503.0000 | Waren dieser Nummer, insbesondere Baukastenspielzeug und Musikspielzeug, aus Kakteenholz (*Trichocereus*=*Echinopsis*spp., *Eulychnia*spp.) oder in Verbindung mit Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*) oder Macacauba (*Platymiscium**parviflorum*) |
 | ex 9504.9000 | Waren dieser Nummer, insbesondere Kegelspiele oder Bowlingzubehör, aus oder in Verbindung mit Mexikanischem oder Honduras-Mahagoni (*Swietenia humilis*) oder Ramin (*Gonystylus* spp.) |
@@ -374,7 +374,7 @@ Ziffer 2.4.2 umfasst die folgenden Arten:
 | Ährenblütiger Scheinjudasbaum | *Tetracentron sinense* | III Population von Nepal |
 | Alerce, Alerchholz, Patagonische Zypresse | *Fitzroya cupressoides* | I |
 | Alerchholz: siehe Alerce |  |  |
-| Almendro, Almendro de montaña | *Dipteryx panamensis*[^23] | III Populationen von Costa Rica und Nicaragua |
+| Almendro, Almendro de montaña | *Dipteryx panamensis*[^21] | III Populationen von Costa Rica und Nicaragua |
 | Amazonas-Mahagoni: siehe Mahagony |  |  |
 | Amerikanisches Mahagoni: siehe Mahagony |  |  |
 | Andentanne: siehe Araukarie |  |  |
@@ -398,7 +398,7 @@ Ziffer 2.4.2 umfasst die folgenden Arten:
 | Chilenische Zeder | *Pilgerodendron uviferum* | I |
 | Chinesische Eibe: siehe Eiben |  |  |
 | Cocobolo: siehe Palisander |  |  |
-| [tab]Cumaru, Tonka | *Dipteryx*spp.[^24] | II |
+| [tab]Cumaru, Tonka | *Dipteryx*spp.[^22] | II |
 | Doussié: siehe Afrikanischer Mahagoni |  |  |
 | Ebenholz | *Diospyros*spp. | II Population von Madagaskar |
 | Echter Mahagoni: siehe Mahagony |  |  |
@@ -481,10 +481,10 @@ Ziffer 2.4.2 umfasst die folgenden Arten:
 | Taungme-Baum | *Magnolia liliifera* var. <br>*obovata*(= *Talauma hodgsonii*, *M. hodgsonii,**M. candolii*var.*obovata*) | III Population von Nepal |
 | Teak: siehe Afromosia |  |  |
 | Thailändisches Palisander: siehe Palisander |  |  |
-| [tab]Tonka, Cumaru | *Dipteryx*spp.[^25] | II |
-| Trompetenbäume, Ipé | *Handroanthus* spp.[^26] | II |
-|  | *Roseodendron* spp.[^27] | II |
-|  | *Tabebuia*spp.[^28] | II |
+| [tab]Tonka, Cumaru | *Dipteryx*spp.[^23] | II |
+| Trompetenbäume, Ipé | *Handroanthus* spp.[^24] | II |
+|  | *Roseodendron* spp.[^25] | II |
+|  | *Tabebuia*spp.[^26] | II |
 | Westindischer Mahagoni: siehe Mahagony |  |  |
 | Westindische Zeder: siehe Cedro |  |  |
 | Wohlriechender Cedrobaum: siehe Cedro |  |  |
@@ -498,7 +498,7 @@ Anhang 3
 
 # Tiere und Pflanzen, Teile und Erzeugnisse, deren Einfuhr verboten ist
 
-| Land | Tier, Pflanze, Erzeugnis | Notifikation[^29] |
+| Land | Tier, Pflanze, Erzeugnis | Notifikation[^27] |
 |---|---|---|
 | Afghanistan | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2013/018 (17. Mai 2013) |
 | Äquatorialguinea | Prunus africana | Nr. 2020/006 (20. Januar 2020) |
@@ -569,7 +569,7 @@ Anhang 4
 
 # Kategorien von Exemplaren, für deren Einfuhr Dauerbewilligungen erteilt werden
 
-- 1. Pelze und Felle von Tierarten nach den Anhängen II und III CITES[^30] und aus diesen Pelzen und Fellen hergestellte Waren;
+- 1. Pelze und Felle von Tierarten nach den Anhängen II und III CITES[^28] und aus diesen Pelzen und Fellen hergestellte Waren;
 - 2. Häute von Tierarten nach den Anhängen II und III CITES;
 - 3. Schlangengift enthaltende Reagenzien und Medikamente;
 - 4. Gewebe, Zell- und Blutproben von Arten nach den Anhängen I–III CITES ausschliesslich zu Forschungszwecken an Hochschulen;
@@ -607,14 +607,12 @@ Anhang 5
 [^17]: [AS 2007 2677; 2008 2433; 2010 5389; 2012 583, 6479; 2013 2689]
 [^18]: [AS 1980 1878]
 [^19]: SR 0.453
-[^20]: «Thelenota spp.» gilt ab dem 26. Mai 2024
-[^21]: «Thelenota spp.» gilt ab dem 26. Mai 2024
-[^22]: Gilt bis zum 25. Nov. 2024.
-[^23]: Gilt bis zum 25. Nov. 2024.
+[^20]: Gilt bis zum 25. Nov. 2024.
+[^21]: Gilt bis zum 25. Nov. 2024.
+[^22]: Gilt ab dem 26. Nov. 2024.
+[^23]: Gilt ab dem 26. Nov. 2024.
 [^24]: Gilt ab dem 26. Nov. 2024.
 [^25]: Gilt ab dem 26. Nov. 2024.
 [^26]: Gilt ab dem 26. Nov. 2024.
-[^27]: Gilt ab dem 26. Nov. 2024.
-[^28]: Gilt ab dem 26. Nov. 2024.
-[^29]: Die Notifikationen sind einsehbar auf den Internetseiten des CITES-Sekretariats: www.cites.org > Français > Documents > Notifications aux Parties
-[^30]: SR 0.453
+[^27]: Die Notifikationen sind einsehbar auf den Internetseiten des CITES-Sekretariats: www.cites.org > Français > Documents > Notifications aux Parties
+[^28]: SR 0.453
