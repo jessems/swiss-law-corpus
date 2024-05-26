@@ -4,28 +4,30 @@ sr: "0.784.601"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/813_813_814"
 title: "Übereinkommen vom 20. August 1971 über die Internationale Fernmeldesatellitenorganisation (mit Anhang)"
 lang: "de"
-version: "2017-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/813_813_814/20170116/de/xml/fedlex-data-admin-ch-eli-cc-1973-813_813_814-20170116-de-xml-2.xml"
+version: "2024-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/813_813_814/20240527/de/xml/fedlex-data-admin-ch-eli-cc-1973-813_813_814-20240527-de-xml-6.xml"
 format: "akn"
 ---
 
 0.784.601
 
-[^1]as Übersetzung*<sup>[^2]</sup>*
+AS **1973** 813; BBl **1972** I 281
+
+Übersetzung
 
 Übereinkommen <br>über die Internationale Fernmeldesatellitenorganisation
 
 Abgeschlossen in Washington am 20. August 1971
 
-Von der Bundesversammlung genehmigt am 27. Juni 1972<sup>[^3]</sup>
+Von der Bundesversammlung genehmigt am 27. Juni 1972<sup>[^1]</sup>
 
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Juli 1972
 
 In Kraft getreten für die Schweiz am 12. Februar 1973
 
-Änderung angenommen am 17. November 2000 und in Kraft getreten für die Schweiz <br>am 30. November 2004<sup>[^4]</sup>
+Änderung angenommen am 17. November 2000 und in Kraft getreten für die Schweiz <br>am 30. November 2004<sup>[^2]</sup>
 
-(Stand am 16. Januar 2017)
+(Stand am 27. Mai 2024)
 
 *Präambel*
 
@@ -33,7 +35,7 @@ Die Vertragsstaaten dieses Übereinkommens,
 
 in Anbetracht des in der Entschliessung 1721 (XVI) der Generalversammlung der Vereinten Nationen niedergelegten Grundsatzes, dass Satelliten-Fernmeldeverbindungen so bald wie möglich allen Völkern auf der Grundlage der Nichtdiskriminierung weltweit zur Verfügung stehen sollen;
 
-in Anbetracht der einschlägigen Bestimmungen des Vertrages über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper[^5], insbesondere des Artikels I, der besagt, dass der Weltraum zum Vorteil und im Interesse aller Länder genutzt werden soll;
+in Anbetracht der einschlägigen Bestimmungen des Vertrages über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper[^3], insbesondere des Artikels I, der besagt, dass der Weltraum zum Vorteil und im Interesse aller Länder genutzt werden soll;
 
 in der Erkenntnis, dass die Internationale Fernmeldesatellitenorganisation entsprechend ihrem ursprünglichen Zweck ein globales Satellitensystem zur Versorgung aller Gebiete der Erde mit Fernmeldediensten errichtet hat, das zum Weltfrieden und zur internationalen Verständigung beigetragen hat;
 
@@ -51,43 +53,25 @@ sind wie folgt übereingekommen:
 
 In diesem Übereinkommen haben die nachstehenden Ausdrücke folgende Bedeutung:
 
-a. «Übereinkommen» bezeichnet das vorliegende, am 20. August 1971<sup>[^6]</sup> in Washington zur Unterzeichnung durch die Regierungen aufgelegte Übereinkommen, durch das die Internationale Fernmeldesatellitenorganisation gegründet wird, einschliesslich des Anhangs und aller dazugehörigen Änderungen, aber ausschliesslich aller Artikelüberschriften;
-
-b. «Weltraumsegment» bezeichnet die Fernmeldesatelliten sowie die für ihren Betrieb erforderlichen Bahnverfolgungs-, Telemetrie-, Befehls-, Steuerungs-, Überwachungs- und zugehörigen Einrichtungen und Ausrüstungsgegenstände;
-
-c. «Fernmeldeverkehr» bezeichnet jede Übermittlung, jede Aussendung oder jeden Empfang von Zeichen, Signalen, Schriftzeichen, Bildern, Tönen oder Nachrichten jeder Art über Draht, Funk, auf optischem Wege oder über andere elektromagnetische Systeme;
-
-d. «Unternehmen» bezeichnet den oder die auf der Grundlage des Rechts eines oder mehrerer Staaten gegründeten privaten Rechtsträger, auf die die Internationale Fernmeldesatellitenorganisation ihr Weltraumsystem überträgt, und schliesst deren Rechtsnachfolger ein;
-
-e. «auf kommerzieller Grundlage» heisst gemäss den handels- und geschäftsüblichen Gepflogenheiten in der Fernmeldeindustrie;
-
-f. «öffentliche Fernmeldedienste» bezeichnet feste oder bewegliche Fernmeldedienste, die durch Satelliten erbracht werden können und der Öffentlichkeit zur Benutzung zur Verfügung stehen, z.<sup></sup>B. Telephon, Telegraph, Fernschreiber. Faksimile, Datenübermittlung, Übermittlung von zur Weitergabe an die Öffentlichkeit bestimmten Rundfunk- und Fernsehprogrammen zwischen zugelassenen Bodenstationen, die Zugang zum Weltraumsegment des Unternehmens haben, sowie Mietleitungen für einen dieser Zwecke; ausgenommen sind jedoch bewegliche Dienste solcher Art, die auf Grund des Vorläufigen Übereinkommens und des Spezialübereinkommens nicht erbracht wurden, bevor dieses Übereinkommen zur Unterzeichnung aufgelegt wurde, und die über bewegliche Funkstellen abgewickelt werden, die unmittelbar mit einem Satelliten arbeiten, der ganz oder teilweise dazu bestimmt ist, Dienste im Zusammenhang mit der Sicherheit oder der Flugkontrolle von Luftfahrzeugen oder mit dem Navigationsfunk für die Luft oder Seeschiffahrt zu erbringen;
-
-g. «Vorläufiges Übereinkommen» bezeichnet das von den Regierungen am 20. August 1964<sup>[^7]</sup> in Washington unterzeichnete Übereinkommen betreffend vorläufige Regeln für ein weltweites kommerzielles Satelliten-Fernmeldesystem;
-
-h. «Lifeline Connectivity Obligation» (Verpflichtung zur Sicherstellung des lebensnotwendigen Anschlusses) oder «LCO» bezeichnet die im LCO-Vertrag festgelegte von dem Unternehmen übernommene Verpflichtung, dem LCO-Nutzniesser kontinuierlich Fernmeldedienste bereitzustellen;
-
-i. «Spezialübereinkommen» bezeichnet das von den Regierungen oder den von den Regierungen bestimmten Fernmeldebetrieben gemäss dem Vorläufigen Übereinkommen am 20. August 1964<sup>[^8]</sup> unterzeichnete Übereinkommen;
-
-j. «Übereinkommen über Öffentliche Dienste» bezeichnet das rechtlich verbindliche Instrument, durch das die ITSO sicherstellt, dass das Unternehmen die Kerngrundsätze einhält;
-
-k. «Kerngrundsätze» bezeichnet die in Artikel III festgelegten Grundsätze;
-
-l. «gemeinsames Erbe» bezeichnet die zu einer bestimmten Umlaufbahnposition gehörenden Frequenzzuteilungen, die sich gemäss den von der Internationalen Fernmeldeunion (ITU) niedergelegten Bestimmungen der Vollzugsordnung für den Funkdienst im Stadium der vorzeitigen Veröffentlichung oder in der Koordination befinden oder im Namen der Vertragsparteien bei der ITU registriert sind, und die nach Artikel XII einer oder mehreren Vertragsparteien übertragen werden;
-
-m. «Weltweite Abdeckung» (global coverage) bezeichnet den maximalen geografischen Erfassungsbereich der Erde bis zu den nördlichsten und südlichsten Parallelen, die von in geostationären Umlaufpositionen stationierten Satelliten aus sichtbar sind;
-
-n. «Weltweiter Anschluss» (global connectivity) bezeichnet die Zusammenschaltbarkeit, die den Nutzniessern des Unternehmens durch die weltweite Abdeckung zur Verfügung steht, die das Unternehmen bereitstellt, um so die Verbindung innerhalb und zwischen den fünf Regionen der Internationalen Fernmeldeunion (ITU) zu ermöglichen, die auf der Bevollmächtigtenkonferenz der ITU 1965 in Montreux definiert wurden;
-
-o. «nichtdiskriminierender Zugang» bezeichnet die angemessene und gleichberechtigte Möglichkeit des Zugangs zum System des Unternehmens;
-
-p. «Vertragspartei» bezeichnet einen Staat, für den das Übereinkommen in Kraft getreten ist oder auf den es vorläufig angewendet wird;
-
-q. «Vermögenswert» bezeichnet jeden wie auch immer gearteten Gegenstand, der Eigentum sein kann sowie vertragliche Rechte;
-
-r. «LCO-Nutzniesser» bezeichnet alle Nutzniesser, die für LCO-Verträge in Frage kommen und solche abschliessen;
-
-s. «Verwaltung» bezeichnet alle offiziellen Abteilungen oder Dienste, die für die Einhaltung der Verpflichtungen aus der Konstitution der Internationalen Fernmeldeunion, der Konvention der Internationalen Fernmeldeunion und ihren Vollzugsordnungen zuständig sind.
+- a. «Übereinkommen» bezeichnet das vorliegende, am 20. August 1971<sup>[^4]</sup> in Washington zur Unterzeichnung durch die Regierungen aufgelegte Übereinkommen, durch das die Internationale Fernmeldesatellitenorganisation gegründet wird, einschliesslich des Anhangs und aller dazugehörigen Änderungen, aber ausschliesslich aller Artikelüberschriften;
+- b. «Weltraumsegment» bezeichnet die Fernmeldesatelliten sowie die für ihren Betrieb erforderlichen Bahnverfolgungs-, Telemetrie-, Befehls-, Steuerungs-, Überwachungs- und zugehörigen Einrichtungen und Ausrüstungsgegenstände;
+- c. «Fernmeldeverkehr» bezeichnet jede Übermittlung, jede Aussendung oder jeden Empfang von Zeichen, Signalen, Schriftzeichen, Bildern, Tönen oder Nachrichten jeder Art über Draht, Funk, auf optischem Wege oder über andere elektromagnetische Systeme;
+- d. «Unternehmen» bezeichnet den oder die auf der Grundlage des Rechts eines oder mehrerer Staaten gegründeten privaten Rechtsträger, auf die die Internationale Fernmeldesatellitenorganisation ihr Weltraumsystem überträgt, und schliesst deren Rechtsnachfolger ein;
+- e. «auf kommerzieller Grundlage» heisst gemäss den handels- und geschäftsüblichen Gepflogenheiten in der Fernmeldeindustrie;
+- f. «öffentliche Fernmeldedienste» bezeichnet feste oder bewegliche Fernmeldedienste, die durch Satelliten erbracht werden können und der Öffentlichkeit zur Benutzung zur Verfügung stehen, z.<sup></sup>B. Telephon, Telegraph, Fernschreiber. Faksimile, Datenübermittlung, Übermittlung von zur Weitergabe an die Öffentlichkeit bestimmten Rundfunk- und Fernsehprogrammen zwischen zugelassenen Bodenstationen, die Zugang zum Weltraumsegment des Unternehmens haben, sowie Mietleitungen für einen dieser Zwecke; ausgenommen sind jedoch bewegliche Dienste solcher Art, die auf Grund des Vorläufigen Übereinkommens und des Spezialübereinkommens nicht erbracht wurden, bevor dieses Übereinkommen zur Unterzeichnung aufgelegt wurde, und die über bewegliche Funkstellen abgewickelt werden, die unmittelbar mit einem Satelliten arbeiten, der ganz oder teilweise dazu bestimmt ist, Dienste im Zusammenhang mit der Sicherheit oder der Flugkontrolle von Luftfahrzeugen oder mit dem Navigationsfunk für die Luft oder Seeschiffahrt zu erbringen;
+- g. «Vorläufiges Übereinkommen» bezeichnet das von den Regierungen am 20. August 1964<sup>[^5]</sup> in Washington unterzeichnete Übereinkommen betreffend vorläufige Regeln für ein weltweites kommerzielles Satelliten-Fernmeldesystem;
+- h. «Lifeline Connectivity Obligation» (Verpflichtung zur Sicherstellung des lebensnotwendigen Anschlusses) oder «LCO» bezeichnet die im LCO-Vertrag festgelegte von dem Unternehmen übernommene Verpflichtung, dem LCO-Nutzniesser kontinuierlich Fernmeldedienste bereitzustellen;
+- i. «Spezialübereinkommen» bezeichnet das von den Regierungen oder den von den Regierungen bestimmten Fernmeldebetrieben gemäss dem Vorläufigen Übereinkommen am 20. August 1964<sup>[^6]</sup> unterzeichnete Übereinkommen;
+- j. «Übereinkommen über Öffentliche Dienste» bezeichnet das rechtlich verbindliche Instrument, durch das die ITSO sicherstellt, dass das Unternehmen die Kerngrundsätze einhält;
+- k. «Kerngrundsätze» bezeichnet die in Artikel III festgelegten Grundsätze;
+- l. «gemeinsames Erbe» bezeichnet die zu einer bestimmten Umlaufbahnposition gehörenden Frequenzzuteilungen, die sich gemäss den von der Internationalen Fernmeldeunion (ITU) niedergelegten Bestimmungen der Vollzugsordnung für den Funkdienst im Stadium der vorzeitigen Veröffentlichung oder in der Koordination befinden oder im Namen der Vertragsparteien bei der ITU registriert sind, und die nach Artikel XII einer oder mehreren Vertragsparteien übertragen werden;
+- m. «Weltweite Abdeckung» (global coverage) bezeichnet den maximalen geografischen Erfassungsbereich der Erde bis zu den nördlichsten und südlichsten Parallelen, die von in geostationären Umlaufpositionen stationierten Satelliten aus sichtbar sind;
+- n. «Weltweiter Anschluss» (global connectivity) bezeichnet die Zusammenschaltbarkeit, die den Nutzniessern des Unternehmens durch die weltweite Abdeckung zur Verfügung steht, die das Unternehmen bereitstellt, um so die Verbindung innerhalb und zwischen den fünf Regionen der Internationalen Fernmeldeunion (ITU) zu ermöglichen, die auf der Bevollmächtigtenkonferenz der ITU 1965 in Montreux definiert wurden;
+- o. «nichtdiskriminierender Zugang» bezeichnet die angemessene und gleichberechtigte Möglichkeit des Zugangs zum System des Unternehmens;
+- p. «Vertragspartei» bezeichnet einen Staat, für den das Übereinkommen in Kraft getreten ist oder auf den es vorläufig angewendet wird;
+- q. «Vermögenswert» bezeichnet jeden wie auch immer gearteten Gegenstand, der Eigentum sein kann sowie vertragliche Rechte;
+- r. «LCO-Nutzniesser» bezeichnet alle Nutzniesser, die für LCO-Verträge in Frage kommen und solche abschliessen;
+- s. «Verwaltung» bezeichnet alle offiziellen Abteilungen oder Dienste, die für die Einhaltung der Verpflichtungen aus der Konstitution der Internationalen Fernmeldeunion, der Konvention der Internationalen Fernmeldeunion und ihren Vollzugsordnungen zuständig sind.
 
 ###### Art. II Gründung der ITSO
 
@@ -107,9 +91,8 @@ b. Die Kerngrundsätze lauten wie folgt:
 
 Für Zwecke der Anwendung des Artikels III wird den internationalen öffentlichen Fernmeldediensten folgende Dienste gleichgestellt:
 
-a. nationale öffentliche Fernmeldedienste zwischen Gebieten, die durch nicht der Hoheitsgewalt des betreffenden Staates unterliegende Gebiete oder durch die Hohe See getrennt sind;
-
-b. nationale öffentliche Fernmeldedienste zwischen Gebieten, die nicht durch terrestrische Breitband-Übertragungseinrichtungen verbunden und die durch natürliche Hindernisse so aussergewöhnlicher Art getrennt sind, dass sie die existenzfähige Anlage von terrestrischen Breitband-Übertragungseinrichtungen zwischen diesen Gebieten verhindern, sofern die entsprechende Genehmigung erteilt worden ist.
+- a. nationale öffentliche Fernmeldedienste zwischen Gebieten, die durch nicht der Hoheitsgewalt des betreffenden Staates unterliegende Gebiete oder durch die Hohe See getrennt sind;
+- b. nationale öffentliche Fernmeldedienste zwischen Gebieten, die nicht durch terrestrische Breitband-Übertragungseinrichtungen verbunden und die durch natürliche Hindernisse so aussergewöhnlicher Art getrennt sind, dass sie die existenzfähige Anlage von terrestrischen Breitband-Übertragungseinrichtungen zwischen diesen Gebieten verhindern, sofern die entsprechende Genehmigung erteilt worden ist.
 
 ###### Art. V Aufsicht
 
@@ -117,11 +100,11 @@ Die ITSO ergreift geeignete Massnahmen, einschliesslich des Abschlusses eines Ü
 
 ###### Art. VI Rechtspersönlichkeit
 
-a. Die ITSO besitzt Rechtspersönlichkeit. Sie besitzt die zur Wahrnehmung ihrer Aufgaben und zur Erreichung ihrer Ziele erforderliche volle Rechtsfähigkeit, einschliesslich der Fähigkeit,
+a. Die ITSO besitzt Rechtspersönlichkeit. Sie besitzt die zur Wahrnehmung ihrer Aufgaben und zur Erreichung ihrer Ziele erforderliche volle Rechtsfähigkeit, einschliesslich der Fähigkeit:
 
 - i. Abkommen mit Staaten oder internationalen Organisationen zu schliessen;
 - ii. Verträge zu schliessen;
-- iii. Vermögenswerte zu erwerben und darüber zu verfügen und
+- iii. Vermögenswerte zu erwerben und darüber zu verfügen; und
 - iv. Prozesspartei zu sein.
 
 b. Jede Vertragspartei trifft alle erforderlichen Massnahmen im Rahmen ihrer Hoheitsgewalt, um diesem Artikel nach ihrem innerstaatlichen Recht Wirksamkeit zu verleihen.
@@ -136,9 +119,8 @@ b. Wenn die ITSO länger als zwölf Jahre existiert, so erhält sie eine Finanzi
 
 Die ITSO hat folgende Organe:
 
-a. die Versammlung der Vertragsparteien; und
-
-b. ein dem Generaldirektor unterstehendes geschäftsführendes Organ, das der Versammlung der Vertragsparteien verantwortlich ist.
+- a. die Versammlung der Vertragsparteien; und
+- b. ein dem Generaldirektor unterstehendes geschäftsführendes Organ, das der Versammlung der Vertragsparteien verantwortlich ist.
 
 ###### Art. IX Versammlung der Vertragsparteien
 
@@ -186,10 +168,10 @@ i. Jede Vertragspartei trägt die Kosten ihrer Vertretung auf einer Tagung der V
 
 a. An der Spitze des geschäftsführenden Organs steht der Generaldirektor, der der Versammlung der Vertragsparteien unmittelbar verantwortlich ist.
 
-b. Der Generaldirektor
+b. Der Generaldirektor:
 
 - i. ist der höchste leitende Beamte der ITSO und vertritt diese nach aussen; er ist verantwortlich für die Wahrnehmung aller Geschäftsführungsaufgaben einschliesslich der Ausübung von Vertragsrechten;
-- ii. handelt im Einklang mit den Zielsetzungen und Richtlinien der Versammlung der Vertragsparteien und
+- ii. handelt im Einklang mit den Zielsetzungen und Richtlinien der Versammlung der Vertragsparteien; und
 - iii. wird von der Versammlung der Vertragsparteien für eine Amtszeit von vier Jahren oder einen anderen, von der Versammlung der Vertragsparteien beschlossenen, Zeitraum ernannt. Der Generaldirektor kann aus triftigem Grund von der Versammlung der Vertragsparteien abgesetzt werden. Ein Generaldirektor kann nicht für einen Zeitraum von mehr als acht Jahren ernannt werden.
 
 c. Bei der Ernennung des Generaldirektors und der Auswahl des sonstigen Personals des geschäftsführenden Organs ist vor allem darauf zu achten, dass die höchsten Anforderungen im Hinblick auf Integrität, Eignung und Tüchtigkeit erfüllt sind. Mögliche Vorteile der Personaleinstellung und des Personaleinsatzes auf regionaler und geografisch unterschiedlicher Basis sind zu prüfen. Der Generaldirektor und das Personal des geschäftsführenden Organs haben sich aller Handlungen zu enthalten, die mit ihren Verantwortlichkeiten gegenüber der ITSO unvereinbar sind.
@@ -198,11 +180,11 @@ d. Vorbehaltlich der Richtlinien und Weisungen der Versammlung der Vertragsparte
 
 e. Der Generaldirektor beaufsichtigt die Einhaltung der Kerngrundsätze durch das Unternehmen.
 
-f. Der Generaldirektor
+f. Der Generaldirektor:
 
 - i. überwacht die Einhaltung des Kerngrundsatzes durch das Unternehmen, LCO-Nutzniesser durch Erfüllung der LCO-Verträge zu bedienen;
 - ii. prüft die Entscheidungen des Unternehmens hinsichtlich von Anträgen auf Zulassung zum Abschluss eines LCO-Vertrags;
-- iii. unterstützt LCO-Nutzniesser durch Vermittlungsdienste bei der Beilegung von Streitigkeiten mit dem Unternehmen und
+- iii. unterstützt LCO-Nutzniesser durch Vermittlungsdienste bei der Beilegung von Streitigkeiten mit dem Unternehmen; und
 - iv. berät bei der Auswahl von Beratern und Schiedsrichtern, wenn ein LCO-Nutzniesser beschliesst, ein Schiedsverfahren gegen das Unternehmen einzuleiten.
 
 g. Der Generaldirektor erstattet den Vertragsparteien über die in den Buchstaben d–f aufgeführten Fragen Bericht.
@@ -234,7 +216,7 @@ b. Wenn die Vertragspartei, die gemäss Buchstabe a zur Vertretung sämtlicher V
 c. Jede als Notifizierungsgeschäftsstelle des Unternehmens gewählte Vertragspartei wird gemäss geltendem nationalem Verfahren:
 
 - i. die Nutzung der betreffenden Frequenzzuteilung durch das Unternehmen genehmigen, um die Einhaltung der Kerngrundsätze zu ermöglichen; und
-- ii.[^9] falls das Unternehmen, oder irgend eine zukünftige Entität, das die Frequenzzuteilungen verwendet, die dem gemeinsamen Erbe angehören, auf die betreffende(n) Frequenzzuteilung(en) verzichtet, diese betreffende(n) Frequenzzuteilung(en) auf eine andere Weise verwendet als von diesem Übereinkommen bestimmt, oder Konkurs anmeldet, erlauben die Notifizierungsgeschäftsstellen die Nutzung der betreffenden Frequenzzuteilung(en) nur durch Entitäten, die ein Übereinkommen über Öffentliche Dienste unterschrieben haben, was ITSO ermöglichen wird sicherzustellen, dass die ausgewählten Entitäten die Kerngrundsätze respektieren.
+- ii.[^7] falls das Unternehmen, oder irgend eine zukünftige Entität, das die Frequenzzuteilungen verwendet, die dem gemeinsamen Erbe angehören, auf die betreffende(n) Frequenzzuteilung(en) verzichtet, diese betreffende(n) Frequenzzuteilung(en) auf eine andere Weise verwendet als von diesem Übereinkommen bestimmt, oder Konkurs anmeldet, erlauben die Notifizierungsgeschäftsstellen die Nutzung der betreffenden Frequenzzuteilung(en) nur durch Entitäten, die ein Übereinkommen über Öffentliche Dienste unterschrieben haben, was ITSO ermöglichen wird sicherzustellen, dass die ausgewählten Entitäten die Kerngrundsätze respektieren.
 
 d. Ungeachtet jeder anderen Bestimmung dieses Übereinkommens ist eine als Notifizierungsgeschäftsstelle für das Unternehmen gewählte Vertragspartei, die nach Artikel XIV aufhört, Mitglied der ITSO zu sein, durch alle einschlägigen Bestimmungen dieses Übereinkommens und der Vollzugsordnung für den Funkdienst der ITU gebunden und bleibt diesen verpflichtet, bis die Frequenzzuteilungen nach den Verfahren der ITU einer anderen Vertragspartei übertragen worden sind.
 
@@ -292,10 +274,10 @@ c. Alle Rechtsstreitigkeiten, die sich aus Vereinbarungen zwischen der ITSO und 
 
 ###### Art. XVII Unterzeichnung
 
-a. Dieses Übereinkommen liegt vom 20. August 1971 bis zu seinem Inkrafttreten, längstens jedoch neun Monate, in Washington
+a. Dieses Übereinkommen liegt vom 20. August 1971 bis zu seinem Inkrafttreten, längstens jedoch neun Monate, in Washington:
 
-- i. für die Regierung jedes Vertragsstaates des Vorläufigen Übereinkommens,
-- ii. für die Regierung jedes anderen Mitgliedstaats der Vereinten Nationen oder der Internationalen Fernmeldeunion
+- i. für die Regierung jedes Vertragsstaates des Vorläufigen Übereinkommens;
+- ii. für die Regierung jedes anderen Mitgliedstaats der Vereinten Nationen oder der Internationalen Fernmeldeunion,
 
 zur Unterzeichnung auf.
 
@@ -467,9 +449,9 @@ c. Bei Streitigkeiten über den Sinn oder die Tragweite seiner Entscheidung legt
 
 Sofern nicht das Gericht wegen der besonderen Umstände des Falles etwas anderes beschliesst, werden die Kosten des Gerichts einschliesslich der Bezüge seiner Mitglieder zu gleichen Teilen von den Streitparteien getragen. Besteht eine Partei aus mehreren Klägern bzw. Beklagten, so wird der Kostenanteil dieser Partei vom Gericht unter die einzelnen Kläger bzw. Beklagten dieser Partei aufgeteilt. Ist die ITSO Partei, so gelten ihre mit dem Schiedsverfahren verbundenen Kosten als Verwaltungskosten der ITSO.
 
-Geltungsbereich am 5. November 2015
+Geltungsbereich am 27. Mai 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 26. März | 1973 B | 26. März | 1973 |
 | Ägypten | 3. Januar | 1973 | 12. Februar | 1973 |
@@ -504,12 +486,13 @@ Geltungsbereich am 5. November 2015
 | Ecuador | 14. März | 1972 | 12. Februar | 1973 |
 | El Salvador | 19. Januar | 1977 B | 19. Januar | 1977 |
 | Estland | 10. April | 2007 B | 10. April | 2007 |
+| Eswatini | 18. Mai | 1988 B | 18. Mai | 1988 |
 | Fidschi | 4. Mai | 1978 B | 4. Mai | 1978 |
 | Finnland | 17. Januar | 1973 | 12. Februar | 1973 |
 | Frankreich | 18. September | 1972 | 12. Februar | 1973 |
 | Gabun | 20. April | 1972 U | 12. Februar | 1973 |
-| Gambia | 18. Juli | 2001 B | 18. Juli | 2001 |
-| Georgien | 28. Juni | 2001 B | 28. Juni | 2001 |
+| Gambia | 13. Juli | 2001 B | 13. Juli | 2001 |
+| Georgien | 9. November | 2000 B | 9. November | 2000 |
 | Ghana | 12. Dezember | 1973 B | 12. Dezember | 1973 |
 | Griechenland | 29. November | 1972 | 12. Februar | 1973 |
 | Guatemala | 20. Dezember | 1972 | 12. Februar | 1973 |
@@ -570,7 +553,7 @@ Geltungsbereich am 5. November 2015
 | [tab]Niederlande | 23. Mai | 1973 | 23. Mai | 1973 |
 | Aruba | 25. Mai | 1973 | 23. Mai | 1973 |
 | Curaçao | 25. Mai | 1973 | 23. Mai | 1973 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 25. Mai | 1973 | 23. Mai | 1973 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 25. Mai | 1973 | 23. Mai | 1973 |
 | Sint Maarten | 25. Mai | 1973 | 23. Mai | 1973 |
 | Niger | 14. April | 1980 B | 14. April | 1980 |
 | Nigeria | 25. Oktober | 1972 B | 12. Februar | 1973 |
@@ -601,7 +584,6 @@ Geltungsbereich am 5. November 2015
 | Sri Lanka | 15. Dezember | 1972 B | 12. Februar | 1973 |
 | Südafrika | 20. August | 1971 U | 12. Februar | 1973 |
 | Sudan | 20. August | 1971 U | 12. Februar | 1973 |
-| Swasiland | 18. Mai | 1988 B | 18. Mai | 1988 |
 | Syrien | 20. August | 1971 U | 12. Februar | 1973 |
 | Tadschikistan | 22. Februar | 1996 B | 22. Februar | 1996 |
 | Tansania | 9. Januar | 1973 | 12. Februar | 1973 |
@@ -626,12 +608,10 @@ Geltungsbereich am 5. November 2015
 | Zypern | 1. März | 1974 B | 1. März | 1974 |
 | <sup>a</sup> Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen Volksrepublik Jemen zur Republik Jemen. |  |  |  |  |
 
-[^1]: AS 1973 813; BBl 1972 I 281
-[^2]: Übersetzung des französischen Originaltextes.
-[^3]: AS 1973 812
-[^4]: AS 2010 3593
-[^5]: SR 0.790
-[^6]: SR 0.784.601.1
-[^7]: [AS 1965 758]. Das vorläufige Übereink. ist mit Wirkung ab 12. Febr. 1973 durch das vorliegende Übereink. ausser Kraft gesetzt worden.
-[^8]: [AS 1965 768]
-[^9]: Fassung gemäss Änd. vom 23. März 2007, in Kraft seit 16. Jan. 2017 (AS 2017 3337).
+[^1]: AS 1973 812
+[^2]: AS 2010 3593
+[^3]: SR 0.790
+[^4]: SR 0.784.601.1
+[^5]: [AS 1965 758]. Das vorläufige Übereink. ist mit Wirkung ab 12. Febr. 1973 durch das vorliegende Übereink. ausser Kraft gesetzt worden.
+[^6]: [AS 1965 768]
+[^7]: Fassung gemäss Änd. vom 23. März 2007, in Kraft seit 16. Jan. 2017 (AS 2017 3337).
