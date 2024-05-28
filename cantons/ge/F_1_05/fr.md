@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231694/fr"
+version: "2024-05-29"
+source: "https://www.lexfind.ch/tolv/239719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05: Loi sur la police (LPol)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 29 mai 2024
 
 Loi sur la police
 (LPol)
@@ -581,7 +581,7 @@ seraient excessivement difficiles.
 3 La police dote l’agent infiltré d’une identité d’emprunt. (2)
 4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du Tribunal des mesures de
 contrainte auquel le Ministère public transmet, dans les 24 heures, la décision ordonnant l’enquête sous
-couverture et un exposé des motifs accompagné des pièces nécessaires à l’autorisation.(2)
+couverture et un exposé des motifs accompagné des pièces nécessaires à l’autorisation. (2)
 5 Les articles 151 et 288 à 298 du code de procédure pénale s’appliquent par analogie. (2)
 
 Section 10
@@ -614,14 +614,16 @@ utilisés exclusivement par le personnel de police.
 autorité compétente par laquelle ce délai est prolongé.
 Art. 62
 Organe de médiation
-1 L’organe de médiation de la police se compose du médiateur principal et de ses adjoints.
+1 L’organe de médiation indépendante entre la population et la police (10) se compose du médiateur principal et
+de ses adjoints.
 2 Il est chargé :
 a) d’entendre les justiciables qui s’estiment lésés par l’action de la police;
 b) d’entendre les membres de la police qui s’estiment lésés dans l’exercice de leur fonction;
 c) de procéder à des tentatives de médiation;
 d) d’assurer une bonne compréhension par le public du travail de la police.
-3 La confidentialité préside aux activités de l’organe de médiation, qui peut faire part de recommandations
-adressées au commandant et rend compte de son activité au chef du département.
+3 La confidentialité préside aux activités de l’organe de médiation indépendante entre la population et la police (10),
+qui peut faire part de recommandations adressées au commandant et rend compte de son activité au chef du
+département.
 Art. 63
 Inspection générale des services
 1 Une inspection générale des services (IGS), administrativement rattachée au commandant, est notamment
@@ -638,11 +640,12 @@ Règlements d’exécution
 Le Conseil d’Etat édicte les règlements nécessaires à l’application de la présente loi, ainsi que les tarifs relatifs
 aux émoluments et frais découlant de l’intervention des services de police.
 Art. 65
+
 Clause abrogatoire
-La loi sur la police, du 26 octobre 1957, est abrogée.
 Source SILGENEVE PUBLIC, 9
 
 rsGE F 1 05: Loi sur la police (LPol)
+La loi sur la police, du 26 octobre 1957, est abrogée.
 Art. 66
 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
@@ -701,6 +704,8 @@ n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1,
 a. : 13, 14, 15, 22
 8. n.t. : 49/3
 9. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+10. n.t. : rectification selon 7C/1, B 2 05
+(62/1, 62/3)
 
 Date
 d'adoption
@@ -735,8 +740,13 @@ vigueur
 
 23.03.2023
 29.08.2023
+29.05.2024
 
 01.07.2023
 29.08.2023
-
+29.05.2024
 Source SILGENEVE PUBLIC, 10
+
+rsGE F 1 05: Loi sur la police (LPol)
+
+Source SILGENEVE PUBLIC, 11
