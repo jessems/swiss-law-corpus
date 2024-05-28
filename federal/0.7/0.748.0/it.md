@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2023-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20231102/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20231102-it-xml-3.xml"
+version: "2024-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20240529/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20240529-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>relativa all’aviazione civile internazionale<sup>[^1]</sup>
 
 Conchiusa a Chicago il 7 dicembre 1944<br>Approvata dall’Assemblea federale il 13 dicembre 1946<br>Ratificazione depositata dalla Svizzera il 6 febbraio 1947<br>Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 2 novembre 2023)
+(Stato 29 maggio 2024)
 
 *Preambolo*
 
@@ -284,8 +284,7 @@ L’Organizzazione ha per scopi e obiettivi di elaborare i principi e la tecnica
 - a) garantire lo sviluppo ordinato e sicuro dell’aviazione civile internazionale nel mondo intero;
 - b) promuovere le tecniche di costruzione e di utilizzazione degli aeromobili a scopi pacifici;
 - c) incoraggiare lo sviluppo delle aviolinee, degli aeroporti, degli impianti e dei servizi di navigazione aerea destinati all’aviazione civile internazionale;
-- d) mettere a disposizione dei popoli del mondo trasporti aerei sicuri,
-- regolari, efficaci ed economici di cui hanno bisogno;
+- d) mettere a disposizione dei popoli del mondo trasporti aerei sicuri, regolari, efficaci ed economici di cui hanno bisogno;
 - e) evitare lo sperpero economico derivante da una smodata concorrenza;
 - f) garantire il pieno rispetto dei diritti degli Stati contraenti e un’equa possibilità, per tutti questi Stati, di accedere all’esercizio delle imprese di trasporti aerei internazionali;
 - g) evitare qualsiasi discriminazione tra Stati contraenti;
@@ -325,7 +324,7 @@ I poteri e gli obblighi dell’Assemblea sono i seguenti:
 - g) adire il Consiglio, le sottocommissioni e tutti gli altri organi per ogni questione di sua competenza che stimasse opportuno di deferire loro;
 - h) delegare al Consiglio i poteri e l’autorità necessari od utili all’esercizio delle funzioni dell’Organizzazione, e revocare o modificare in qualsiasi momento tali delegazioni di potere;
 - i) far eseguire le disposizioni risultanti dal Capo XIII;
-- esaminare tutte le proposte intese a modificare o ad emendare le disposizioni della presente Convenzione e, in caso di approvazione, raccomandarle agli Stati contraenti conformemente alle disposizioni del Capo XXI;
+- j) esaminare tutte le proposte intese a modificare o ad emendare le disposizioni della presente Convenzione e, in caso di approvazione, raccomandarle agli Stati contraenti conformemente alle disposizioni del Capo XXI;
 - k) trattare tutte le questioni di competenza dell’Organizzazione, di cui il Consiglio non è espressamente incaricato.
 
 ## Capo IX: Il Consiglio
@@ -837,9 +836,9 @@ Ultimo emendamento: –
 
 3. Il testo degli allegati e dei loro emendamenti è accessibile sul sito Internet dell’Ufficio federale dell’aviazione civile (UFAC)[^17]. Può essere anche acquistato presso l’OACI.
 
-Campo d’applicazione il 18 giugno 2019
+Campo d’applicazione il 29 maggio 2024
 
-| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 4 aprile | 1947 | 4 maggio | 1947 |
 | Albania | 28 marzo | 1991 A | 27 aprile | 1991 |
@@ -874,12 +873,11 @@ Campo d’applicazione il 18 giugno 2019
 | Camerun | 15 gennaio | 1960 A | 14 febbraio | 1960 |
 | Canada | 13 febbraio | 1946 | 4 aprile | 1947 |
 | Capo Verde | 19 agosto | 1976 A | 18 settembre | 1976 |
-| Ceca, Repubblica | 4 marzo | 1993 A | 3 aprile | 1993 |
 | Ciad | 3 luglio | 1962 A | 2 agosto | 1962 |
 | Cile | 11 marzo | 1947 | 10 aprile | 1947 |
 | Cina* | 20 febbraio | 1946 | 4 aprile | 1947 |
-| Hong Kong <sup>a</sup> | 3 giugno | 1997 | 1° luglio | 1997 |
-| Macao <sup>b</sup> | 6 ottobre | 1999 | 20 dicembre | 1999 |
+| Hong Kong <sup>a</sup> * | 3 giugno | 1997 | 1° luglio | 1997 |
+| Macao <sup>b</sup> * | 6 ottobre | 1999 | 20 dicembre | 1999 |
 | Cipro | 17 gennaio | 1961 A | 16 febbraio | 1961 |
 | Colombia | 31 ottobre | 1947 | 30 novembre | 1947 |
 | Comore | 15 gennaio | 1985 A | 14 febbraio | 1985 |
@@ -930,7 +928,7 @@ Campo d’applicazione il 18 giugno 2019
 | Iraq | 2 giugno | 1947 | 2 luglio | 1947 |
 | Irlanda | 31 ottobre | 1946 | 4 aprile | 1947 |
 | Islanda | 21 marzo | 1947 | 20 aprile | 1947 |
-| Isole Cook | 29 agosto | 2005 A | 28 settembre | 2005 |
+| Isole Cook | 20 agosto | 1986 A | 19 settembre | 1986 |
 | Isole Marshall | 18 marzo | 1988 A | 17 aprile | 1988 |
 | Israele | 24 maggio | 1949 A | 23 giugno | 1949 |
 | Italia | 31 ottobre | 1947 A | 30 novembre | 1947 |
@@ -972,7 +970,7 @@ Campo d’applicazione il 18 giugno 2019
 | Niger | 29 maggio | 1961 A | 28 giugno | 1961 |
 | Nigeria | 14 novembre | 1960 A | 14 dicembre | 1960 |
 | Norvegia | 5 maggio | 1947 | 4 giugno | 1947 |
-| Nuova Zelanda<sup>*</sup> | 7 marzo | 1947 | 6 aprile | 1947 |
+| Nuova Zelanda | 7 marzo | 1947 | 6 aprile | 1947 |
 | Oman | 24 gennaio | 1973 A | 23 febbraio | 1973 |
 | Paesi Bassi | 26 marzo | 1947 | 25 aprile | 1947 |
 | Aruba | 1° gennaio | 1986 | 1° gennaio | 1986 |
@@ -981,15 +979,16 @@ Campo d’applicazione il 18 giugno 2019
 | Sint Maarten | 1° ottobre | 2010 | 1° ottobre | 2010 |
 | Pakistan | 6 novembre | 1947 A | 6 dicembre | 1947 |
 | Palau | 4 ottobre | 1995 A | 3 novembre | 1995 |
-| Panama<sup>*</sup> | 18 gennaio | 1960 A | 17 febbraio | 1960 |
+| Panama* | 18 gennaio | 1960 A | 17 febbraio | 1960 |
 | Papua Nuova Guinea | 15 dicembre | 1975 A | 14 gennaio | 1976 |
 | Paraguay | 21 gennaio | 1946 | 4 aprile | 1947 |
 | Perù | 8 aprile | 1946 | 4 aprile | 1947 |
 | Polonia | 6 aprile | 1945 | 4 aprile | 1947 |
 | Portogallo | 27 febbraio | 1947 | 4 aprile | 1947 |
 | Qatar | 5 settembre | 1971 A | 5 ottobre | 1971 |
-| Regno Unito<sup>*</sup> | 1<sup>o</sup> marzo | 1947 | 4 aprile | 1947 |
-| Rep. Centrafricana | 28 giugno | 1961 A | 28 luglio | 1961 |
+| Regno Unito* | 1<sup>o</sup> marzo | 1947 | 4 aprile | 1947 |
+| Repubblica Ceca | 4 marzo | 1993 S | 3 aprile | 1993 |
+| Repepubblica Centrafricana | 28 giugno | 1961 A | 28 luglio | 1961 |
 | Romania | 30 aprile | 1965 A | 30 maggio | 1965 |
 | Ruanda | 3 febbraio | 1964 A | 4 marzo | 1964 |
 | Russia | 15 ottobre | 1970 A | 14 novembre | 1970 |
@@ -1002,11 +1001,11 @@ Campo d’applicazione il 18 giugno 2019
 | São Tomé e Príncipe | 28 febbraio | 1977 A | 30 marzo | 1977 |
 | Seicelle | 25 aprile | 1977 A | 25 maggio | 1977 |
 | Senegal | 11 novembre | 1960 A | 11 dicembre | 1960 |
-| Serbia | 14 dicembre | 2000 | 13 gennaio | 2001 |
+| Serbia | 14 dicembre | 2000 A | 13 gennaio | 2001 |
 | Sierra Leone | 22 novembre | 1961 A | 22 dicembre | 1961 |
 | Singapore | 20 maggio | 1966 A | 19 giugno | 1966 |
 | Siria | 21 dicembre | 1949 | 20 gennaio | 1950 |
-| Slovacchia | 15 marzo | 1993 A | 14 aprile | 1993 |
+| Slovacchia | 15 marzo | 1993 S | 14 aprile | 1993 |
 | Slovenia | 9 aprile | 1992 A | 9 maggio | 1992 |
 | Somalia | 2 marzo | 1964 A | 1° aprile | 1964 |
 | Spagna | 5 marzo | 1947 | 4 aprile | 1947 |
@@ -1017,7 +1016,7 @@ Campo d’applicazione il 18 giugno 2019
 | Sudan del Sud | 11 ottobre | 2011 A | 10 novembre | 2011 |
 | Suriname | 5 marzo | 1976 A | 4 aprile | 1976 |
 | Svezia | 7 novembre | 1946 | 4 aprile | 1947 |
-| Svizzera<sup>*</sup> | 6 febbraio | 1947 | 4 aprile | 1947 |
+| Svizzera* | 6 febbraio | 1947 | 4 aprile | 1947 |
 | Tagikistan | 3 settembre | 1993 A | 3 ottobre | 1993 |
 | Tanzania | 23 aprile | 1962 A | 23 maggio | 1962 |
 | Thailandia | 4 aprile | 1947 | 4 maggio | 1947 |
@@ -1040,7 +1039,7 @@ Campo d’applicazione il 18 giugno 2019
 | Yemen | 17 aprile | 1964 A | 17 maggio | 1964 |
 | Zambia | 30 ottobre | 1964 A | 29 novembre | 1964 |
 | Zimbabwe | 11 febbraio | 1981 A | 13 marzo | 1981 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in inglese può essere consultato sul sito Internet del Governo degli Stati Uniti: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in inglese può essere consultato sul sito Internet del Governo degli Stati Uniti: www.state.gov/convention-on-international-civil-aviation-chicago, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 4 apr. 1947 al 30 giu. 1997, la Conv. era applicabile a Hong Kong che faceva parte del territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong. |  |  |  |  |
 | <sup>b</sup> In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal <br>20 dic. 1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
