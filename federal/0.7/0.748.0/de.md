@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2023-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20231102/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20231102-de-xml-3.xml"
+version: "2024-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20240529/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20240529-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 2. November 2023)
+(Stand am 29. Mai 2024)
 
 # Einleitung
 
@@ -394,7 +394,7 @@ Die Luftfahrtkommission setzt sich aus 19 Mitgliedern zusammen, die vom Rat aus 
 
 ###### Art. 57 Aufgaben der Kommission
 
-Die Luftfahrtkommission hat
+Die Luftfahrtkommission hat:
 
 - a) Änderungen der Anhänge zu diesem Übereinkommen zu prüfen und dem Rat zur Annahme zu empfehlen;
 - b) technische Unterkommissionen zu bilden, in denen jeder Vertragsstaat auf Wunsch vertreten sein kann;
@@ -840,9 +840,9 @@ Letzte Änderung: –
 
 3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL) publiziert[^16]. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation (ICAO) kostenpflichtig bezogen werden.
 
-Geltungsbereich am 18. Juni 2019
+Geltungsbereich am 29. Mai 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 4. April | 1947 | 4. Mai | 1947 |
 | Ägypten | 13. März | 1947 | 12. April | 1947 |
@@ -878,7 +878,7 @@ Geltungsbereich am 18. Juni 2019
 | China* | 20. Februar | 1946 | 4. April | 1947 |
 | Hongkong <sup>a</sup>* | 3. Juni | 1997 | 1. Juli | 1997 |
 | Macau <sup>b</sup>* | 6. Oktober | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln | 29. August | 2005 B | 28. September | 2005 |
+| Cook-Inseln | 20. August | 1986 B | 19. September | 1986 |
 | Costa Rica | 1. Mai | 1958 | 31. Mai | 1958 |
 | Côte d’Ivoire | 31. Oktober | 1960 B | 30. November | 1960 |
 | Dänemark | 28. Februar | 1947 | 4. April | 1947 |
@@ -965,7 +965,7 @@ Geltungsbereich am 18. Juni 2019
 | Namibia | 30. April | 1991 B | 30. Mai | 1991 |
 | Nauru | 25. August | 1975 B | 24. September | 1975 |
 | Nepal | 29. Juni | 1960 B | 29. Juli | 1960 |
-| Neuseeland* | 7. März | 1947 | 6. April | 1947 |
+| Neuseeland | 7. März | 1947 | 6. April | 1947 |
 | Nicaragua | 28. Dezember | 1945 | 4. April | 1947 |
 | Niederlande | 26. März | 1947 | 25. April | 1947 |
 | Aruba | 1. Januar | 1986 | 1. Januar | 1986 |
@@ -1007,7 +1007,7 @@ Geltungsbereich am 18. Juni 2019
 | Sierra Leone | 22. November | 1961 B | 22. Dezember | 1961 |
 | Simbabwe | 11. Februar | 1981 B | 13. März | 1981 |
 | Singapur | 20. Mai | 1966 B | 19. Juni | 1966 |
-| Slowakei | 15. März | 1993 B | 14. April | 1993 |
+| Slowakei | 15. März | 1993 N | 14. April | 1993 |
 | Slowenien | 9. April | 1992 B | 9. Mai | 1992 |
 | Somalia | 2. März | 1964 B | 1. April | 1964 |
 | Spanien | 5. März | 1947 | 4. April | 1947 |
@@ -1025,7 +1025,7 @@ Geltungsbereich am 18. Juni 2019
 | Tonga | 2. November | 1984 B | 2. Dezember | 1984 |
 | Trinidad und Tobago | 14. März | 1963 B | 13. April | 1963 |
 | Tschad | 3. Juli | 1962 B | 2. August | 1962 |
-| Tschechische Republik | 4. März | 1993 B | 3. April | 1993 |
+| Tschechische Republik | 4. März | 1993 N | 3. April | 1993 |
 | Tunesien | 18. November | 1957 B | 18. Dezember | 1957 |
 | Türkei | 20. Dezember | 1945 | 4. April | 1947 |
 | Turkmenistan | 15. März | 1993 B | 14. April | 1993 |
@@ -1043,7 +1043,7 @@ Geltungsbereich am 18. Juni 2019
 | Vietnam | 13. März | 1980 B | 12. April | 1980 |
 | Zentralafrikanische Republik | 28. Juni | 1961 B | 28. Juli | 1961 |
 | Zypern | 17. Januar | 1961 B | 16. Februar | 1961 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der <br>Vereinigten Staaten: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 4. April 1947 bis zum 30. Juni 1997 war das Übereink. auf Grund der Zugehörigkeit zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> 1. März 1947: Inkrafttreten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der <br>Vereinigten Staaten: www.state.gov/convention-on-international-civil-aviation-chicago <br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 4. April 1947 bis zum 30. Juni 1997 war das Übereink. auf Grund der Zugehörigkeit zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> 1. März 1947: Inkrafttreten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -1056,7 +1056,7 @@ Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerisch
 [^1]: Konsolidierte Version (AS 1971 1301).
 [^2]: Eingefügt durch das Prot. vom 10. Mai 1984, von der BVers genehmigt am 2. Dez. 1985, für die Schweiz in Kraft seit 1. Okt. 1998 (AS 2004 3999 3997; BBl 1985 II 185).
 [^3]: SR 0.120
-[^4]: SR 0.232.01, SR0.232.02
+[^4]: SR 0.232.01, SR 0.232.02
 [^5]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 16. Mai 1958 (AS 1958 283; BBl 1955 II 495).
 [^6]: Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch die BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496, BBl 1963 II 192).
 [^7]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).

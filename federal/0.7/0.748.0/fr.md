@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2023-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20231102/fr/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20231102-fr-xml-3.xml"
+version: "2024-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20240529/fr/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20240529-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instruments de ratification déposés par la Suisse le 6 février 1947
 
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(État le 2 novembre 2023)
+(État le 29 mai 2024)
 
 *Préambule*
 
@@ -117,7 +117,7 @@ Chaque État contractant convient de prendre des mesures efficaces pour préveni
 
 Tout aéroport situé dans un État contractant et ouvert aux aéronefs de cet État aux fins d’usage public est aussi, sous réserve des dispositions de l’art. 68, ouvert dans des conditions uniformes aux aéronefs de tous les autres États contractants. De même, des conditions uniformes s’appliquent à l’utilisation, par les aéronefs de chaque État contractant, de toutes installations et tous services de navigation aérienne, y compris les services radioélectriques et météorologiques, mis en place aux fins d’usage public pour la sécurité et la rapidité de la navigation aérienne.
 
-Les redevances qu’un État contractant peut imposer ou permettre d’imposer pour l’utilisation desdits aéroports et installations et services de navigation aérienne par les aéronefs de tout autre État contractant ne doivent pas;
+Les redevances qu’un État contractant peut imposer ou permettre d’imposer pour l’utilisation desdits aéroports et installations et services de navigation aérienne par les aéronefs de tout autre État contractant ne doivent pas:
 
 - a) Pour les aéronefs qui n’assurent pas de services aériens internationaux réguliers, être supérieures aux redevances qui seraient payées par ses aéronefs nationaux de même classe assurant des services similaires;
 - b) Pour les aéronefs qui assurent des services aériens internationaux réguliers, être supérieures aux redevances qui seraient payées par ses aéronefs nationaux assurant des services internationaux similaires.
@@ -593,7 +593,9 @@ Les États autres que ceux auxquels s’appliquent les art. 91 et 92 a) peuvent,
 
 ## Chapitre XXII Définitions
 
-###### Art. 96 Aux fins de la présente Convention
+###### Art. 96
+
+Aux fins de la présente Convention, il faut entendre par:
 
 - a) «Service aérien» signifie tout service aérien régulier assuré par aéronef pour le transport public de passagers, de courrier ou de marchandises;
 - b) «Service aérien international» signifie un service aérien qui traverse l’espace aérien au‑dessus du territoire de deux ou plusieurs États;
@@ -838,13 +840,13 @@ Dernier amendement: –
 
 3. Le texte des annexes et de leurs amendements est accessible sur le site web de l’office fédéral de l’aviation civile (OFAC)[^18]. Il peut d’autre part être obtenu contre paiement auprès de l’OACI.
 
-Champ d’application le 18 juin 2019
+Champ d’application le 29 mai 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 4 avril | 1947 | 4 mai | 1947 |
 | Afrique du Sud | 1<sup>er</sup> mars | 1947 | 4 avril | 1947 |
-| Albanie | 28 mars | 1991 | 27 avril | 1991 |
+| Albanie | 28 mars | 1991 A | 27 avril | 1991 |
 | Algérie | 7 mai | 1963 A | 6 juin | 1963 |
 | Allemagne | 9 mai | 1956 A | 8 juin | 1956 |
 | Andorre | 26 janvier | 2001 A | 25 février | 2001 |
@@ -860,7 +862,7 @@ Champ d’application le 18 juin 2019
 | Bahreïn | 20 août | 1971 A | 19 septembre | 1971 |
 | Bangladesh | 22 décembre | 1972 A | 21 janvier | 1973 |
 | Barbade | 21 mars | 1967 A | 20 avril | 1967 |
-| Bélarus | 4 juin | 1993 | 4 juillet | 1993 |
+| Bélarus | 4 juin | 1993 A | 4 juillet | 1993 |
 | Belgique | 5 mai | 1947 | 4 juin | 1947 |
 | Belize | 7 décembre | 1990 A | 6 janvier | 1991 |
 | Bénin | 29 mai | 1961 A | 28 juin | 1961 |
@@ -878,7 +880,7 @@ Champ d’application le 18 juin 2019
 | Canada | 13 février | 1946 | 4 avril | 1947 |
 | Cap-Vert | 19 août | 1976 A | 18 septembre | 1976 |
 | Chili | 11 mars | 1947 | 10 avril | 1947 |
-| Chine | 20 février | 1946 | 4 avril | 1947 |
+| Chine* | 20 février | 1946 | 4 avril | 1947 |
 | [tab] Hong Kong* <sup>a</sup> | 3 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | [tab] Macao* <sup>b</sup> | 6 octobre | 1999 | 20 décembre | 1999 |
 | Chypre | 17 janvier | 1961 A | 16 février | 1961 |
@@ -922,7 +924,7 @@ Champ d’application le 18 juin 2019
 | Haïti | 25 mars | 1948 | 24 avril | 1948 |
 | Honduras | 7 mai | 1953 | 6 juin | 1953 |
 | Hongrie | 30 septembre | 1969 A | 30 octobre | 1969 |
-| Îles Cook | 29 août | 2005 A | 28 septembre | 2005 |
+| Îles Cook | 20 août | 1986 A | 19 septembre | 1986 |
 | Îles Marshall | 18 mars | 1988 A | 17 avril | 1988 |
 | Inde | 1<sup>er</sup> mars | 1947 | 4 avril | 1947 |
 | Indonésie | 27 avril | 1950 A | 27 mai | 1950 |
@@ -937,7 +939,7 @@ Champ d’application le 18 juin 2019
 | Jordanie | 18 mars | 1947 A | 17 avril | 1947 |
 | Kazakhstan | 21 août | 1992 A | 20 septembre | 1992 |
 | Kenya | 1<sup>er</sup> mai | 1964 A | 31 mai | 1964 |
-| Kirghizistan | 25 février | 1993 | 27 mars | 1993 |
+| Kirghizistan | 25 février | 1993 A | 27 mars | 1993 |
 | Kiribati | 14 avril | 1981 A | 14 mai | 1981 |
 | Koweït | 18 mai | 1960 A | 17 juin | 1960 |
 | Laos | 13 juin | 1955 A | 13 juillet | 1955 |
@@ -973,8 +975,7 @@ Champ d’application le 18 juin 2019
 | Niger | 29 mai | 1961 A | 28 juin | 1961 |
 | Nigéria | 14 novembre | 1960 A | 14 décembre | 1960 |
 | Norvège | 5 mai | 1947 | 4 juin | 1947 |
-| Nouvelle-Zélande* | 7 mars | 1947 | 6 avril | 1947 |
-| [tab] Îles Cook | 20 août | 1986 A | 19 septembre | 1986 |
+| Nouvelle-Zélande | 7 mars | 1947 | 6 avril | 1947 |
 | Oman | 24 janvier | 1973 A | 23 février | 1973 |
 | Ouganda | 10 avril | 1967 A | 10 mai | 1967 |
 | Ouzbékistan | 13 octobre | 1992 A | 12 novembre | 1992 |
@@ -995,9 +996,9 @@ Champ d’application le 18 juin 2019
 | Qatar | 5 septembre | 1971 A | 5 octobre | 1971 |
 | République centrafricaine | 28 juin | 1961 A | 28 juillet | 1961 |
 | République dominicaine | 25 janvier | 1946 | 4 avril | 1947 |
-| République tchèque<sup>c</sup> | 4 mars | 1993 A | 3 avril | 1993 |
+| République tchèque | 4 mars | 1993 S | 3 avril | 1993 |
 | Roumanie | 30 avril | 1965 A | 30 mai | 1965 |
-| Royaume-Uni | 1<sup>er</sup> mars | 1947 | 4 avril | 1947 |
+| Royaume-Uni* | 1<sup>er</sup> mars | 1947 | 4 avril | 1947 |
 | Russie | 15 octobre | 1970 A | 14 novembre | 1970 |
 | Rwanda | 3 février | 1964 A | 4 mars | 1964 |
 | Saint-Kitts-et-Nevis | 21 mai | 2002 A | 20 juin | 2002 |
@@ -1008,11 +1009,11 @@ Champ d’application le 18 juin 2019
 | Samoa | 21 novembre | 1996 A | 21 décembre | 1996 |
 | Sao Tomé-et-Principe | 28 février | 1977 A | 30 mars | 1977 |
 | Sénégal | 11 novembre | 1960 A | 11 décembre | 1960 |
-| Serbie | 14 décembre | 2000 | 13 janvier | 2001 |
+| Serbie | 14 décembre | 2000 A | 13 janvier | 2001 |
 | Seychelles | 25 avril | 1977 A | 25 mai | 1977 |
 | Sierra Leone | 22 novembre | 1961 A | 22 décembre | 1961 |
 | Singapour | 20 mai | 1966 A | 19 juin | 1966 |
-| Slovaquie | 15 mars | 1993 A | 14 avril | 1993 |
+| Slovaquie | 15 mars | 1993 S | 14 avril | 1993 |
 | Slovénie | 9 avril | 1992 A | 9 mai | 1992 |
 | Somalie | 2 mars | 1964 A | 1<sup>er</sup> avril | 1964 |
 | Soudan | 29 juin | 1956 A | 29 juillet | 1956 |
@@ -1042,7 +1043,7 @@ Champ d’application le 18 juin 2019
 | Yémen | 17 avril | 1964 A | 17 mai | 1964 |
 | Zambie | 30 octobre | 1964 A | 29 novembre | 1964 |
 | Zimbabwe | 11 février | 1981 A | 13 mars | 1981 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique, dépositaire de cette convention: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne<sup>a</sup> Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son appartenance au territoire du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> 1<sup>er</sup> avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique, dépositaire de cette convention: www.state.gov/convention-on-international-civil-aviation-chicago, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son appartenance au territoire du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> 1<sup>er</sup> avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 Réserves et déclarations
 
