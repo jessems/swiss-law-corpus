@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234520/fr"
+version: "2024-05-29"
+source: "https://www.lexfind.ch/tolv/239718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 29 mai 2024
 
 Règlement sur les commissions
 officielles
@@ -179,7 +179,8 @@ f) la commission cantonale d'accès à la culture;(70)
 g) la commission consultative du Fonds cantonal d'art contemporain;(70)
 h) le conseil consultatif du sport;(70)
 i) la commission cantonale d’aide au sport;(70)
-j) l’organe genevois de répartition des bénéfices de la Loterie romande.(70)
+j) l’organe genevois de répartition des bénéfices de la Loterie romande;(70)
+k) la plateforme cantonale de prévention et de lutte contre le surendettement.(74)
 
 Chapitre II
 
@@ -195,7 +196,6 @@ la personne candidate. Sauf si elle est membre du personnel de l’administratio
 candidate adresse également un extrait de casier judiciaire à l’autorité compétente. (70)
 3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
 défaut, la candidature est radiée.
-
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
@@ -357,7 +357,7 @@ heure d'étude de dossiers et de séance.(67)
 département auquel la personne est rattachée par voie de convention pro rata temporis sur la base de son
 traitement.(72)
 14 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée.(72)
+commission au secrétariat général du département auquel la commission est rattachée. (72)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -680,6 +680,7 @@ a. : 8/d (d. : 8/e-k >> 8/d-j), 31/2
 72. n. : (d. : 24/13 >> 24/14) 24/13;
 n.t. : 25/4, 28/3
 73. a. : 2/a (d. : 2/b-i >> 2/a-h)
+74. n. : 8/k
 
 30.09.2020
 14.10.2020
@@ -732,7 +733,9 @@ n.t. : 25/4, 28/3
 01.01.2024
 
 20.12.2023
+22.05.2024
 
 01.01.2024
+29.05.2024
 
 Source SILGENEVE PUBLIC, 9
