@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238830/fr"
+version: "2024-05-29"
+source: "https://www.lexfind.ch/tolv/239720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er avril 2024
+Dernières modifications au 29 mai 2024
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -77,8 +77,8 @@ Finances, ressources humaines et affaires extérieures (DF)
 a) le secrétariat général, qui comprend :
 1° la direction financière,
 2° la direction des ressources humaines,
-3° la direction de l'organisation et de la sécurité de l'information, de la logistique et de la gestion des
-risques et de la qualité;
+3° la direction de l'organisation et de la sécurité de l'information, de la logistique et de la gestion des risques
+et de la qualité;
 b) la direction générale des finances de l’Etat, qui comprend :
 1° la direction finance et comptabilité de l’Etat de Genève,
 2° la direction de la trésorerie générale de l’Etat de Genève,
@@ -208,7 +208,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 5° la direction juridique,
 6° le délégué au numérique,
 7° le greffe de l'instance LAVI,
-8° l’organe de médiation de la police;
+8° l’organe de médiation indépendante entre la population et la police;(3)
 b) le corps de police, qui comprend :
 1° la commandante ou le commandant, qui inclut :
 – le centre de coopération policière et douanière,
@@ -357,7 +357,7 @@ a) le secrétariat général, qui comprend :
 2° la direction des ressources humaines,
 3° la direction de la gestion des risques et de la qualité,
 4° la direction de la logistique,
-5° la direction de l’organisation et de la sécurité de l’information;(1)
+5° la direction de l’organisation et de la sécurité de l’information; (1)
 b) l’office cantonal de la santé, qui comprend :(1)
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
@@ -482,10 +482,11 @@ Intitulé
 B 4 05.10 R sur l’organisation de
 l’administration cantonale
 Modifications :
-1. n.t. : 3/1d 3°, 3/1g 1°, 4/1e, 4/1g 3°, 7/1a,
+1. n.t. 3/1d 3°, 3/1g 1°, 4/1e, 4/1g 3°, 7/1a,
 7/1b phr. 1, 7/1b 4°, 8/2f, 9/1d 3°;
 a. : 7/1b 5°
 2. n.t. : 3/1d, 6/1j, 8/1
+3. n.t. : 5/1a 8°
 
 Date
 d'adoption
@@ -502,7 +503,9 @@ vigueur
 01.01.2024
 
 20.03.2024
+22.05.2024
 
 01.04.2024
+29.05.2024
 
 Source SILGENEVE PUBLIC, 8
