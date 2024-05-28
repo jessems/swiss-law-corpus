@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.58"
 title: "Règlement du centre de formation professionnelle commerce"
 lang: "fr"
-version: "2023-08-21"
-source: "https://www.lexfind.ch/tolv/231608/fr"
+version: "2024-05-29"
+source: "https://www.lexfind.ch/tolv/239580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32033"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFP
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 29 mai 2024
 
 Règlement du centre de
 formation professionnelle
@@ -284,7 +284,7 @@ Conditions de promotion en année préparatoire
 Est promu en 1re année de formation professionnelle initiale d'employée ou employé de commerce (certificat
 fédéral de capacité – CFC), l'apprentie ou l'apprenti qui obtient les résultats suivants :
 a) une moyenne générale égale ou supérieure à 4,0 pour l’ensemble des disciplines;
-b) un total égal ou supérieur à 16,0 pour les disciplines : français, mathématiques, allemand et bureautique;
+b) un total égal ou supérieur à 16,0 pour les disciplines : français, mathématiques, anglais et bureautique;(1)
 c) au maximum 2 notes inférieures à 4,0;
 d) une moyenne de français ou une moyenne de mathématiques supérieure ou égale à 4,0.
 Art. 24
@@ -607,7 +607,8 @@ Intitulé
 
 C 1 10.58 R du centre de formation
 professionnelle commerce
-Modification : néant
+Modification :
+1. n.t. : 23/b
 
 Date
 d'adoption
@@ -618,5 +619,9 @@ vigueur
 22.03.2023
 
 21.08.2023
+
+22.05.2024
+
+29.05.2024
 
 Source SILGENEVE PUBLIC, 8
