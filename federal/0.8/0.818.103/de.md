@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Internationale Gesundheitsvorschriften (2005) vom 23. Mai 2005 (mit Anlagen)"
 lang: "de"
-version: "2016-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20160711/de/xml/fedlex-data-admin-ch-eli-cc-2007-343-20160711-de-xml-2.xml"
+version: "2024-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20240531/de/xml/fedlex-data-admin-ch-eli-cc-2007-343-20240531-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,21 +13,21 @@ format: "akn"
 
 AS **2007** 2471
 
-Übersetzung*[^1]*
+Übersetzung
 
-Internationale Gesundheitsvorschriften (2005)**<sup>[^2]</sup>**
+Internationale Gesundheitsvorschriften (2005)<sup>[^1]</sup>
 
 Angenommen an der 58. Weltgesundheitsversammlung am 23. Mai 2005
 
 Für die Schweiz in Kraft getreten am 15. Juni 2007
 
-(Stand am 11. Juli 2016)
+(Stand am 31. Mai 2024)
 
 Die achtundfünfzigste Weltgesundheitsversammlung,
 
 nach Prüfung des Entwurfs der revidierten Internationalen Gesundheitsvorschriften;
 
-gestützt auf die Artikel 2 Buchstabe k, 21 Buchstabe a und 22 der Satzung der WHO[^3];
+gestützt auf die Artikel 2 Buchstabe k, 21 Buchstabe a und 22 der Satzung der WHO[^2];
 
 eingedenk dessen, dass in den Resolutionen WHA48.7 zur Revision und Aktualisierung der Internationalen Gesundheitsvorschriften, WHA54.14 zur globalen gesundheitlichen Sicherheit: Epidemiewarnung und Gegenmassnahmen, WHA55.16 zu globalen Gesundheitsschutzmassnahmen bei natürlichem Auftreten, unbeabsichtigter Freisetzung oder bewusstem Einsatz von biologischen und chemischen Wirkstoffen oder von radioaktivem Material, die die Gesundheit beeinträchtigen, WHA 56.28 zur Revision der Internationalen Gesundheitsvorschriften und WHA56.29 zum Schweren Akuten Respiratorischen Syndrom (SARS) darauf hingewiesen wird, dass eine Revision und Aktualisierung der Internationalen Gesundheitsvorschriften zur Sicherstellung der globalen öffentlichen Gesundheit nötig ist;
 
@@ -148,7 +148,7 @@ erfreut über den erfolgreichen Abschluss der Arbeiten der zwischenstaatlichen A
 
 «Hafen» bedeutet einen See- oder Binnenhafen, in den oder aus dem Schiffe auf internationaler Reise ein- oder auslaufen;
 
-«Erregerreservoir»[^4] bedeutet ein Tier, eine Pflanze oder einen Stoff, in dem oder in der Krankheitserreger in der Regel leben und deren Vorkommen eine Gefahr für die öffentliche Gesundheit darstellen kann;
+«Erregerreservoir»[^3] bedeutet ein Tier, eine Pflanze oder einen Stoff, in dem oder in der Krankheitserreger in der Regel leben und deren Vorkommen eine Gefahr für die öffentliche Gesundheit darstellen kann;
 
 «IGV-Kontaktstelle der WHO» bedeutet die Stelle in der WHO, die jederzeit für die Verständigung mit den nationalen IGV-Anlaufstellen erreichbar ist;
 
@@ -223,7 +223,7 @@ Zweck und Anwendungsbereich dieser Vorschriften bestehen darin, die grenzübersc
 
 <sup>(1)</sup> Die Durchführung dieser Vorschriften erfolgt unter uneingeschränkter Achtung der Würde des Menschen, der Menschenrechte und der Grundfreiheiten.
 
-<sup>(2)</sup> Die Durchführung dieser Vorschriften richtet sich nach der Charta der Vereinten Nationen[^5] und der Satzung der Weltgesundheitsorganisation.
+<sup>(2)</sup> Die Durchführung dieser Vorschriften richtet sich nach der Charta der Vereinten Nationen[^4] und der Satzung der Weltgesundheitsorganisation.
 
 <sup>(3)</sup> Die Durchführung dieser Vorschriften ist auf das Ziel ihrer weltweiten Anwendung zum Schutz der Weltbevölkerung vor der grenzüberschreitenden Ausbreitung von Krankheiten ausgerichtet.
 
@@ -309,7 +309,7 @@ Die WHO verwendet die aufgrund der Artikel 6 und 8 sowie des Artikels 9 Absatz 2
 - a) das Ereignis nach Artikel 12 als gesundheitliche Notlage von internationaler Tragweite festgestellt wird; oder
 - b) die eine grenzüberschreitende Ausbreitung der Infektion oder Verseuchung belegenden Informationen von der WHO nach anerkannten epidemiologischen Grundsätzen bestätigt worden sind; oder
 - c) es Anzeichen dafür gibt, dass
-  - i) Massnahmen zur Bekämpfung der grenzüberschreitenden Ausbreitung wegen der Art der Verseuchung, des Krankheitserregers, des Vektors oder des Erregerreservoirs[^6] wahrscheinlich keinen Erfolg haben, oder
+  - i) Massnahmen zur Bekämpfung der grenzüberschreitenden Ausbreitung wegen der Art der Verseuchung, des Krankheitserregers, des Vektors oder des Erregerreservoirs[^5] wahrscheinlich keinen Erfolg haben, oder
   - ii) es dem Vertragsstaat an der ausreichenden operativen Fähigkeit mangelt, die zur Verhinderung einer weiteren Ausbreitung der Krankheit notwendigen Massnahmen durchzuführen; oder
 - d) die Art und der Umfang der grenzüberschreitenden Bewegung von Reisenden, Gepäck, Fracht, Containern, Beförderungsmitteln, Gütern oder Postpaketen, die von der Infektion oder Verseuchung betroffen sein können, eine umgehende Anwendung internationaler Bekämpfungsmassnahmen erforderlich machen.
 
@@ -415,7 +415,7 @@ Von der WHO in Bezug auf Gepäck, Fracht, Container, Beförderungsmittel, Güter
 - – Ladeliste und Route überprüfen;
 - – Überprüfungen durchführen;
 - – den Nachweis von Massnahmen bei der Abreise oder bei der Durchfuhr zur Beseitigung von Infektionen oder Verseuchungen überprüfen;
-- – eine Behandlung von Gepäck, Fracht, Containern, Beförderungsmitteln, Gütern, Postpaketen oder menschlichen Überresten durchführen, um Infektionen oder Verseuchungen einschliesslich Vektoren und Erregerreservoirs[^7] zu beseitigen;
+- – eine Behandlung von Gepäck, Fracht, Containern, Beförderungsmitteln, Gütern, Postpaketen oder menschlichen Überresten durchführen, um Infektionen oder Verseuchungen einschliesslich Vektoren und Erregerreservoirs[^6] zu beseitigen;
 - – besondere Gesundheitsmassnahmen anwenden, um die sichere Handhabung und den sicheren Transport menschlicher Überreste zu gewährleisten;
 - – eine Absonderung oder Quarantäne durchführen;
 - – Beschlagnahme und Vernichtung infizierter oder verseuchter oder verdächtiger Gepäck- oder Frachtstücke, Container, Beförderungsmittel, Güter, oder Postpakete unter kontrollierten Bedingungen vornehmen, wenn andere verfügbare Behandlungen oder Verfahren sonst erfolglos bleiben würden; und
@@ -429,7 +429,7 @@ Jeder Vertragsstaat unternimmt über die nach diesen Vorschriften vorgesehenen V
 
 - a) Er trägt dafür Sorge, dass die in Anlage 1 für benannte Grenzübergangsstellen beschriebenen Kapazitäten in dem in Artikel 5 Absatz 1 und in Artikel 13 Absatz 1 genannten zeitlichen Rahmen geschaffen werden;
 - b) er bezeichnet die an jeder benannten Grenzübergangsstelle zu seinem Hoheitsgebiet zuständigen Behörden; und
-- c) er liefert der WHO nach Möglichkeit sachdienliche Angaben über Infektions- und Verseuchungsquellen, einschliesslich Vektoren und Erregerreservoirs[^8], an seinen Grenzübergangsstellen, die zur grenzüberschreitenden Ausbreitung von Krankheiten führen können, wenn darum als Reaktion auf eine bestimmte potentielle Gefahr für die öffentliche Gesundheit ersucht wird.
+- c) er liefert der WHO nach Möglichkeit sachdienliche Angaben über Infektions- und Verseuchungsquellen, einschliesslich Vektoren und Erregerreservoirs[^7], an seinen Grenzübergangsstellen, die zur grenzüberschreitenden Ausbreitung von Krankheiten führen können, wenn darum als Reaktion auf eine bestimmte potentielle Gefahr für die öffentliche Gesundheit ersucht wird.
 
 ###### Art. 20 Flughäfen und Häfen
 
@@ -464,7 +464,7 @@ Sofern dies aus Gründen der öffentlichen Gesundheit gerechtfertigt ist, kann e
 
 Vertragsstaaten mit gemeinsamen Grenzen sollen Folgendes in Erwägung ziehen:
 
-- a) den Abschluss bi- oder multilateraler[^9] Übereinkünfte oder Vereinbarungen über die Vorbeugung oder Bekämpfung der grenzüberschreitenden Übertragung von Krankheiten an Landübergängen nach Artikel 57; und
+- a) den Abschluss bi- oder multilateraler[^8] Übereinkünfte oder Vereinbarungen über die Vorbeugung oder Bekämpfung der grenzüberschreitenden Übertragung von Krankheiten an Landübergängen nach Artikel 57; und
 - b) im Hinblick auf die Kapazitäten nach Anlage 1 die gemeinsame Benennung angrenzender Landübergänge nach Absatz 1.
 
 ###### Art. 22 Aufgaben der zuständigen Behörden
@@ -473,8 +473,8 @@ Vertragsstaaten mit gemeinsamen Grenzen sollen Folgendes in Erwägung ziehen:
 
 Die zuständigen Behörden:
 
-- a) sind verantwortlich für die Überwachung von in betroffenen Gebieten ankommenden beziehungsweise daraus abgehenden Gepäck- und Frachtstücken, Containern, Beförderungsmitteln, Gütern, Postpaketen und menschlichen Überresten, so dass diese dauerhaft frei von Infektions- und Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs[^10] sind;
-- b) tragen nach Möglichkeit dafür Sorge, dass die von Reisenden an Grenzübergangsstellen genutzten Einrichtungen in hygienisch einwandfreiem Zustand und dauerhaft frei von Infektions- und Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs[^11] sind;
+- a) sind verantwortlich für die Überwachung von in betroffenen Gebieten ankommenden beziehungsweise daraus abgehenden Gepäck- und Frachtstücken, Containern, Beförderungsmitteln, Gütern, Postpaketen und menschlichen Überresten, so dass diese dauerhaft frei von Infektions- und Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs[^9] sind;
+- b) tragen nach Möglichkeit dafür Sorge, dass die von Reisenden an Grenzübergangsstellen genutzten Einrichtungen in hygienisch einwandfreiem Zustand und dauerhaft frei von Infektions- und Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs[^10] sind;
 - c) sind zuständig für die Aufsicht über die aufgrund dieser Vorschriften gegebenenfalls angebrachte Entrattung, Desinfektion, Befreiung von Insekten oder Entseuchung von Gepäck, Fracht, Containern, Beförderungsmitteln, Gütern, Postpaketen und menschlichen Überresten beziehungsweise für die Aufsicht über die aufgrund dieser Vorschriften gegebenenfalls angebrachten Hygienemassnahmen bei Personen;
 - d) setzen Beförderer möglichst frühzeitig von ihrer Absicht in Kenntnis, Bekämpfungsmassnahmen bei einem Beförderungsmittel anzuwenden, und liefern soweit verfügbar schriftliche Informationen über die dabei anzuwendenden Methoden;
 - e) sind für die Aufsicht über die Beseitigung und sichere Entsorgung von verseuchtem Wasser, verseuchten Lebensmitteln, menschlichen oder tierischen Ausscheidungen, Abwasser und anderen verseuchten Stoffen aus Beförderungsmitteln zuständig;
@@ -522,7 +522,7 @@ Die Vertragsstaaten treffen alle im Einklang mit diesen Vorschriften stehenden d
 
 - a) sich nach den von der WHO empfohlenen und von den Vertragsstaaten angenommenen Gesundheitsmassnahmen richten;
 - b) die Reisenden über die von der WHO empfohlenen und von den Vertragsstaaten angenommenen Gesundheitsmassnahmen zur Anwendung an Bord informieren; und
-- c) die Beförderungsmittel, für die sie verantwortlich sind, dauerhaft in einem solchen Zustand halten, dass sie frei von Infektions- oder Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs[^12] sind. Die Anwendung von Massnahmen zur Bekämpfung von Infektions- oder Verseuchungsquellen kann verlangt werden, wenn sich Anzeichen für ihr Vorhandensein gezeigt haben.
+- c) die Beförderungsmittel, für die sie verantwortlich sind, dauerhaft in einem solchen Zustand halten, dass sie frei von Infektions- oder Verseuchungsquellen einschliesslich Vektoren und Erregerreservoirs[^11] sind. Die Anwendung von Massnahmen zur Bekämpfung von Infektions- oder Verseuchungsquellen kann verlangt werden, wenn sich Anzeichen für ihr Vorhandensein gezeigt haben.
 
 <sup>(2)</sup> Besondere Bestimmungen über Beförderungsmittel und Beförderer nach diesem Artikel enthält Anlage 4. Besondere auf Beförderungsmittel und Beförderer anwendbare Massnahmen im Hinblick auf übertragbare (vektorinduzierte) Krankheiten enthält Anlage 5.
 
@@ -631,9 +631,9 @@ Vorbehaltlich des Artikels 43 oder wenn dies nicht durch geltende völkerrechtli
 
 ###### Art. 34 Container und Container-Verladeplätze
 
-<sup>(1)</sup> Die Vertragsstaaten tragen nach Möglichkeit dafür Sorge, dass Container-Verlader Container für den internationalen Verkehr benutzen, die insbesondere während des Beladens von Infektions- oder Verseuchungsquellen, einschliesslich Vektoren und Erregerreservoirs[^13], freigehalten werden.
+<sup>(1)</sup> Die Vertragsstaaten tragen nach Möglichkeit dafür Sorge, dass Container-Verlader Container für den internationalen Verkehr benutzen, die insbesondere während des Beladens von Infektions- oder Verseuchungsquellen, einschliesslich Vektoren und Erregerreservoirs[^12], freigehalten werden.
 
-<sup>(2)</sup> Die Vertragsstaaten tragen nach Möglichkeit dafür Sorge, dass Container-Verladeplätze von Infektions- oder Verseuchungsquellen, einschliesslich Vektoren und Erregerreservoirs[^14], freigehalten werden.
+<sup>(2)</sup> Die Vertragsstaaten tragen nach Möglichkeit dafür Sorge, dass Container-Verladeplätze von Infektions- oder Verseuchungsquellen, einschliesslich Vektoren und Erregerreservoirs[^13], freigehalten werden.
 
 <sup>(3)</sup> Ist der Umfang des internationalen Container-Verkehrs nach Auffassung eines Vertragsstaats gross genug, so ergreifen die zuständigen Behörden alle mit diesen Vorschriften vereinbaren und durchführbaren Massnahmen, einschliesslich der Durchführung von Überprüfungen, zur Bewertung des hygienischen Zustands von Container-Verladeplätzen und Containern, um zu gewährleisten, dass die in diesen Vorschriften enthaltenen Verpflichtungen erfüllt werden.
 
@@ -697,7 +697,7 @@ Der Vertragsstaat informiert die Betreiber von Luftfahrzeugen oder deren Vertret
 
 <sup>(5)</sup> Sind Bekämpfungsmassnahmen erforderlich und wurden sie zufrieden stellend durchgeführt, so stellt die zuständige Behörde eine Bescheinigung über die Schiffshygienekontrolle aus, in der die festgestellten Anzeichen und die durchgeführten Bekämpfungsmassnahmen vermerkt sind.
 
-<sup>(6)</sup> Die zuständige Behörde kann in jedem nach Artikel 20 benannten Hafen eine Bescheinigung über die Befreiung von der Schiffshygienekontrolle ausstellen, wenn sie sich vergewissert hat, dass das Schiff frei von Infektionen und Verseuchungen einschliesslich Vektoren und Erregerreservoirs[^15] ist. Eine solche Bescheinigung wird normalerweise nur dann ausgestellt, wenn die Überprüfung des Schiffes zu einem Zeitpunkt durchgeführt wurde, zu dem das Schiff und die Laderäume leer waren oder nur Ballast oder sonstige Stoffe enthielten, die so beschaffen oder gelagert waren, dass eine gründliche Überprüfung der Laderäume möglich war.
+<sup>(6)</sup> Die zuständige Behörde kann in jedem nach Artikel 20 benannten Hafen eine Bescheinigung über die Befreiung von der Schiffshygienekontrolle ausstellen, wenn sie sich vergewissert hat, dass das Schiff frei von Infektionen und Verseuchungen einschliesslich Vektoren und Erregerreservoirs[^14] ist. Eine solche Bescheinigung wird normalerweise nur dann ausgestellt, wenn die Überprüfung des Schiffes zu einem Zeitpunkt durchgeführt wurde, zu dem das Schiff und die Laderäume leer waren oder nur Ballast oder sonstige Stoffe enthielten, die so beschaffen oder gelagert waren, dass eine gründliche Überprüfung der Laderäume möglich war.
 
 <sup>(7)</sup> Kann unter den Bedingungen, unter denen die Bekämpfungsmassnahmen durchgeführt werden, nach Auffassung der zuständigen Behörde des Hafens, in dem die Massnahme vorgenommen wurde, kein zufrieden stellendes Ergebnis erzielt werden, so versieht die zuständige Behörde die Bescheinigung über die Schiffshygienekontrolle mit einem entsprechenden Vermerk.
 
@@ -806,7 +806,7 @@ Die WHO arbeitet auf Ersuchen und soweit möglich mit den Vertragsstaaten bei Fo
 - b) bei der Bereitstellung oder Erleichterung technischer Zusammenarbeit und logistischer Unterstützung den Vertragsstaaten gegenüber; und
 - c) bei der Erschliessung finanzieller Mittel, um Entwicklungsländer bei der Schaffung, der Stärkung und der Aufrechterhaltung der in Anlage 1 vorgesehenen Kapazitäten zu unterstützen.
 
-<sup>(3)</sup> Die Zusammenarbeit nach diesem Artikel kann auf mehreren Wegen erfolgen, beispielsweise auch bilateral[^16], über regionale Netzwerke und die WHO-Regionalbüros sowie über zwischenstaatliche Organisationen und internationale Organe.
+<sup>(3)</sup> Die Zusammenarbeit nach diesem Artikel kann auf mehreren Wegen erfolgen, beispielsweise auch bilateral[^15], über regionale Netzwerke und die WHO-Regionalbüros sowie über zwischenstaatliche Organisationen und internationale Organe.
 
 ###### Art. 45 Umgang mit personenbezogenen Daten
 
@@ -925,13 +925,13 @@ Ist der Generaldirektor der Auffassung, dass eine ständige Empfehlung in Bezug 
 
 <sup>(3)</sup> Die WHO führt regelmässig Untersuchungen durch, um die Wirksamkeit der Anlage 2 zu überprüfen und zu bewerten. Die erste derartige Überprüfung beginnt spätestens ein Jahr nach Inkrafttreten dieser Vorschriften. Die Ergebnisse dieser Überprüfungen werden gegebenenfalls der Gesundheitsversammlung zur Prüfung vorgelegt.
 
-###### Art. 55 Änderungen
+###### Art. 55[^16] Änderungen
 
 <sup>(1)</sup> Änderungen dieser Vorschriften können von jedem Vertragsstaat oder vom Generaldirektor vorgeschlagen werden. Diese Änderungsvorschläge werden der Gesundheitsversammlung zur Prüfung vorgelegt.
 
 <sup>(2)</sup> Der Wortlaut jedes Änderungsvorschlags wird allen Vertragsstaaten durch den Generaldirektor mindestens vier Monate vor der Gesundheitsversammlung, auf der er zur Beratung vorgeschlagen wird, übermittelt.
 
-<sup>(3)</sup> Änderungen dieser Vorschriften, die von der Gesundheitsversammlung nach diesem Artikel beschlossen werden, treten für alle Vertragsstaaten unter denselben Bedingungen und vorbehaltlich derselben Rechte und Pflichten in Kraft, wie sie in Artikel 22 der Satzung der WHO und in den Artikeln 59–64 dieser Vorschriften vorgesehen sind.
+<sup>(3)</sup> Änderungen dieser Vorschriften, die von der Gesundheitsversammlung nach diesem Artikel beschlossen werden, treten für alle Vertragsstaaten unter denselben Bedingungen und vorbehaltlich derselben Rechte und Pflichten in Kraft, wie sie in Artikel 22 der Satzung der WHO und in den Artikeln 59–64 dieser Vorschriften vorgesehen sind, und zwar nach Massgabe der in diesen Artikeln für Änderungen dieser Vorschriften vorgesehenen Fristen.
 
 ###### Art. 56 Beilegung von Streitigkeiten
 
@@ -981,59 +981,62 @@ Diese Vorschriften ersetzen vorbehaltlich des Artikels 62 und der nachstehend vo
 
 <sup>(2)</sup> Der in Havanna am 14. November 1924 unterzeichnete Panamerikanische Kodex des Gesundheitswesens bleibt mit Ausnahme der Artikel 2, 9, 10, 11, 16–53, 61 und 62, auf welche der einschlägige Teil des Absatzes 1 des vorliegenden Artikels Anwendung findet, in Kraft.
 
-###### Art. 59 Inkrafttreten; Frist für Ablehnungen oder Vorbehalte
+###### Art. 59[^19] Inkrafttreten; Frist für Ablehnungen oder Vorbehalte
 
-<sup>(1)</sup> Die nach Artikel 22 der Satzung der WHO vorgesehene Frist für die Ablehnung oder Änderung dieser Vorschriften oder für Vorbehalte zu diesen beträgt 18 Monate, gerechnet von dem Tag, an dem der Generaldirektor die Annahme dieser Vorschriften oder die Änderung dieser Vorschriften durch die Gesundheitsversammlung notifiziert. Ablehnungen oder Vorbehalte, die nach Ablauf dieser Frist beim Generaldirektor eingehen, sind unwirksam.
+<sup>(1)</sup> Die nach Artikel 22 der Satzung der WHO vorgesehene Frist für die Ablehnung dieser Vorschriften oder für Vorbehalte zu diesen beträgt 18 Monate, gerechnet von dem Tag, an dem der Generaldirektor die Annahme dieser Vorschriften durch die Gesundheitsversammlung notifiziert. Ablehnungen oder Vorbehalte, die nach Ablauf dieser Frist beim Generaldirektor eingehen, sind unwirksam.
+
+(1<sup>bis</sup>) Die nach Artikel 22 der Satzung der WHO vorgesehene Frist für die Ablehnung einer Änderung dieser Vorschriften oder für Vorbehalte zu einer solchen Änderung beträgt 10 Monate, gerechnet von dem Tag, an dem der Generaldirektor die Annahme einer Änderung dieser Vorschriften durch die Gesundheitsversammlung notifiziert. Ablehnungen oder Vorbehalte, die nach Ablauf dieser Frist beim Generaldirektor eingehen, sind unwirksam.
 
 <sup>(2)</sup>
 
-Diese Vorschriften treten 24 Monate nach dem in Absatz 1 genannten Tag der Notifikation in Kraft; dies gilt nicht für:
+Diese Vorschriften treten 24 Monate nach dem in Absatz 1 genannten Tag der Notifikation in Kraft und Änderungen dieser Vorschriften treten 12 Monate nach dem in Absatz 1<sup>bis</sup> genannten Tag der Notifikation in Kraft; dies gilt nicht für:
 
 - a) einen Staat, der die Vorschriften oder deren Änderung nach Artikel 61 abgelehnt hat;
-- b) einen Staat, der einen Vorbehalt gemacht hat; für ihn treten die Vorschriften wie in Artikel 62 vorgesehen in Kraft;
-- c) einen Staat, der nach dem in Absatz 1 genannten Tag der Notifikation durch den Generaldirektor Mitglied der WHO wird und nicht bereits Vertragspartei dieser Vorschriften ist; für ihn treten die Vorschriften wie in Artikel 60 vorgesehen in Kraft;
+- b) einen Staat, der einen Vorbehalt gemacht hat; für ihn treten die Vorschriften oder deren Änderung wie in Artikel 62 vorgesehen in Kraft;
+- c) einen Staat, der nach dem in Absatz 1 genannten Tag der Notifikation durch den Generaldirektor Mitglied der WHO wird und nicht bereits Vertragspartei dieser Vorschriften ist; für ihn treten die Vorschriften wie in Artikel 60 vorgesehen in Kraft; und
 - d) einen Staat, der nicht Mitglied der WHO ist und diese Vorschriften annimmt; für ihn treten sie nach Artikel 64 Absatz 1 in Kraft.
 
-<sup>(3)</sup> Ist ein Staat nicht in der Lage, seine innerstaatlichen Rechts- und Verwaltungsregelungen innerhalb der in Absatz 2 genannten Frist vollständig an diese Vorschriften anzupassen, so legt dieser Staat innerhalb der in Absatz 1 genannten Frist dem Generaldirektor eine Erklärung hinsichtlich der noch ausstehenden Anpassungen vor; diese nimmt er spätestens zwölf Monate nach Inkrafttreten dieser Vorschriften für diesen Vertragsstaat vor.
+<sup>(3)</sup> Ist ein Staat nicht in der Lage, seine innerstaatlichen Rechts- und Verwaltungsregelungen innerhalb der in Absatz 2 genannten Frist vollständig an diese Vorschriften anzupassen, so legt dieser Staat innerhalb der in Absatz 1 oder Absatz 1<sup>bis</sup> genannten Frist dem Generaldirektor eine Erklärung hinsichtlich der noch ausstehenden Anpassungen vor; diese nimmt er spätestens zwölf Monate nach Inkrafttreten dieser Vorschriften oder der Änderung derselben für diesen Vertragsstaat vor.
 
 ###### Art. 60 Neue Mitgliedstaaten der WHO
 
 Jeder Staat, der nach dem in Artikel 59 Absatz 1 genannten Tag der Notifikation durch den Generaldirektor Mitglied der WHO wird und der nicht bereits Vertragspartei dieser Vorschriften ist, kann, nachdem er Mitglied der WHO geworden ist, innerhalb von zwölf Monaten nach dem Tag der Notifikation durch den Generaldirektor an ihn seine Ablehnung der Vorschriften oder einen Vorbehalt dazu mitteilen. Werden die Vorschriften nicht abgelehnt, so treten sie vorbehaltlich der Artikel 62 und 63 nach Ablauf der genannten Frist in Bezug auf den betreffenden Staat in Kraft. Keinesfalls treten die Vorschriften in Bezug auf diesen Staat vor Ablauf von 24 Monaten nach dem in Artikel 59 Absatz 2 genannten Tag der Notifikation in Kraft.
 
-###### Art. 61 Ablehnung
+###### Art. 61[^20] Ablehnung
 
-Notifiziert ein Staat dem Generaldirektor seine Ablehnung dieser Vorschriften oder einer Änderung derselben innerhalb der in Artikel 59 Absatz 1 vorgesehenen Frist, so treten diese Vorschriften oder die betreffende Änderung in Bezug auf diesen Staat nicht in Kraft. Alle in Artikel 58 aufgeführten internationalen Sanitätsabkommen oder Gesundheitsvorschriften, deren Vertragspartei ein solcher Staat bereits ist, bleiben für diesen Staat in Kraft.
+Notifiziert ein Staat dem Generaldirektor seine Ablehnung dieser Vorschriften oder einer Änderung derselben innerhalb der in Artikel 59 Absatz 1 oder Absatz 1<sup>bis</sup> vorgesehenen Frist, so treten diese Vorschriften oder die betreffende Änderung in Bezug auf diesen Staat nicht in Kraft. Alle in Artikel 58 aufgeführten internationalen Sanitätsabkommen oder Gesundheitsvorschriften, deren Vertragspartei ein solcher Staat bereits ist, bleiben für diesen Staat in Kraft.
 
-###### Art. 62 Vorbehalte
+###### Art. 62[^21] Vorbehalte
 
-<sup>(1)</sup> Die Staaten können nach diesem Artikel Vorbehalte zu diesen Vorschriften anbringen. Solche Vorbehalte dürfen nicht mit Ziel und Zweck dieser Vorschriften unvereinbar sein.
+<sup>(1)</sup> Die Staaten können nach diesem Artikel Vorbehalte zu diesen Vorschriften oder der Änderung derselben anbringen. Solche Vorbehalte dürfen nicht mit Ziel und Zweck dieser Vorschriften unvereinbar sein.
 
-<sup>(2)</sup> Vorbehalte zu diesen Vorschriften werden dem Generaldirektor je nach Fall in Übereinstimmung mit Artikel 59 Absatz 1 und Artikel 60, Artikel 63 Absatz 1 oder Artikel 64 Absatz 1 notifiziert. Ein Staat, der nicht Mitglied der WHO ist, notifiziert dem Generaldirektor einen Vorbehalt zusammen mit der Notifikation seiner Annahme dieser Vorschriften. Staaten, die Vorbehalte anbringen, sollen diese dem Generaldirektor gegenüber begründen.
+<sup>(2)</sup> Vorbehalte zu diesen Vorschriften oder der Änderung derselben werden dem Generaldirektor je nach Fall in Übereinstimmung mit Artikel 59 Absatz 1 und 1<sup>bis</sup> sowie Artikel 60, Artikel 63 Absatz 1 oder Artikel 64 Absatz 1 notifiziert. Ein Staat, der nicht Mitglied der WHO ist, notifiziert dem Generaldirektor einen Vorbehalt zusammen mit der Notifikation seiner Annahme dieser Vorschriften. Staaten, die Vorbehalte anbringen, sollen diese dem Generaldirektor gegenüber begründen.
 
-<sup>(3)</sup> Die Ablehnung eines Teiles dieser Vorschriften gilt als Vorbehalt.
+<sup>(3)</sup> Die Ablehnung eines Teiles dieser Vorschriften oder eines Teils einer Änderung derselben gilt als Vorbehalt.
 
 <sup>(4)</sup>
 
 Der Generaldirektor notifiziert in Übereinstimmung mit Artikel 65 Absatz 2 jeden nach Absatz 2 dieses Artikels eingegangenen Vorbehalt. Der Generaldirektor ersucht:
 
 - a) diejenigen Mitgliedstaaten, welche diese Vorschriften nicht abgelehnt haben, ihm innerhalb von sechs Monaten einen etwaigen Einspruch gegen den Vorbehalt zu notifizieren, wenn der Vorbehalt vor Inkrafttreten dieser Vorschriften angebracht wurde; oder
-- b) die Vertragsstaaten, ihm innerhalb von sechs Monaten einen etwaigen Einspruch gegen den Vorbehalt zu notifizieren, wenn der Vorbehalt nach Inkrafttreten dieser Vorschriften angebracht wurde.
+- b) die Vertragsstaaten, ihm innerhalb von sechs Monaten einen etwaigen Einspruch gegen den Vorbehalt zu notifizieren, wenn der Vorbehalt nach Inkrafttreten dieser Vorschriften angebracht wurde; oder
+- c) die Vertragsstaaten, ihm innerhalb von drei Monaten einen etwaigen Einspruch gegen den Vorbehalt zu notifizieren, wenn der Vorbehalt zu einer Änderung dieser Vorschriften angebracht wurde.
 
-Staaten, die gegen einen Vorbehalt Einspruch erheben, sollen diesen Einspruch dem Generaldirektor gegenüber begründen.
+Vertragsstaaten, die gegen einen Vorbehalt zu einer Änderung Einspruch erheben, sollen diesen Einspruch dem Generaldirektor gegenüber begründen.
 
-<sup>(5)</sup> Nach Ablauf dieser Frist notifiziert der Generaldirektor allen Vertragsstaaten die bei ihm zu Vorbehalten eingegangenen Einsprüche. Wurde bis spätestens sechs Monate nach dem Tag der in Absatz 4 genannten Notifikation von einem Drittel der in Absatz 4 genannten Staaten kein Einspruch gegen einen Vorbehalt erhoben, so gilt dieser als angenommen; diese Vorschriften treten für den diesen Vorbehalt anbringenden Staat nach Massgabe dieses Vorbehalts in Kraft.
+<sup>(5)</sup> Nach Ablauf dieser Frist notifiziert der Generaldirektor allen Vertragsstaaten die bei ihm zu Vorbehalten eingegangenen Einsprüche. Wurde bis spätestens sechs Monate nach dem Tag der in Absatz 4 genannten Notifikation von einem Drittel der in Absatz 4 genannten Staaten kein Einspruch gegen einen Vorbehalt erhoben, so gilt dieser als angenommen; diese Vorschriften treten für den diesen Vorbehalt anbringenden Staat nach Massgabe dieses Vorbehalts in Kraft. Wurde bis spätestens drei Monate nach dem Tag der in Absatz 4 genannten Notifikation von einem Drittel der in Absatz 4 genannten Staaten kein Einspruch gegen einen Vorbehalt zu einer Änderung dieser Vorschriften erhoben, so gilt dieser als angenommen; die Änderung tritt für den diesen Vorbehalt anbringenden Staat nach Massgabe dieses Vorbehalts in Kraft.
 
-<sup>(6)</sup> Erhebt mindestens ein Drittel der in Absatz 4 genannten Staaten bis spätestens sechs Monate nach dem Tag der in Absatz 4 genannten Notifikation Einspruch gegen den Vorbehalt, so notifiziert der Generaldirektor dies dem den Vorbehalt anbringenden Staat mit dem Ziel, ihn zur Prüfung einer Rücknahme des Vorbehalts binnen drei Monaten nach der Notifikation durch den Generaldirektor zu veranlassen.
+<sup>(6)</sup> Erhebt mindestens ein Drittel der in Absatz 4 genannten Staaten bis spätestens sechs Monate nach dem Tag der in Absatz 4 genannten Notifikation Einspruch gegen den Vorbehalt zu diesen Vorschriften, oder im Falle eines Vorbehalts zu einer Änderung dieser Vorschriften bis spätestens drei Monate nach dem Tag der in Absatz 4 genannten Notifikation, so notifiziert der Generaldirektor dies dem den Vorbehalt anbringenden Staat mit dem Ziel, ihn zur Prüfung einer Rücknahme des Vorbehalts binnen drei Monaten nach der Notifikation durch den Generaldirektor zu veranlassen.
 
 <sup>(7)</sup> Der einen Vorbehalt anbringende Staat erfüllt weiterhin alle sich auf den Gegenstand des Vorbehalts beziehenden Verpflichtungen, die er aufgrund der in Artikel 58 aufgeführten internationalen Sanitätsabkommen oder Gesundheitsvorschriften übernommen hat.
 
 <sup>(8)</sup> Nimmt der den Vorbehalt anbringende Staat den Vorbehalt nicht binnen drei Monaten nach dem Tag der in Absatz 6 genannten Notifikation durch den Generaldirektor zurück, so fordert der Generaldirektor eine Stellungnahme des Prüfungsausschusses an, wenn der den Vorbehalt anbringende Staat darum ersucht. Der Prüfungsausschuss berät den Generaldirektor baldmöglichst nach Artikel 50 über die praktischen Auswirkungen des Vorbehalts auf die Wirkungsweise dieser Vorschriften.
 
-<sup>(9)</sup> Der Generaldirektor legt den Vorbehalt und gegebenenfalls die Stellungnahme des Prüfungsausschusses der Gesundheitsversammlung zur Prüfung vor. Erhebt die Gesundheitsversammlung mehrheitlich Einspruch gegen den Vorbehalt, weil er mit Ziel und Zweck dieser Vorschriften unvereinbar ist, so wird der Vorbehalt nicht angenommen; diese Vorschriften treten für den den Vorbehalt anbringenden Staat nur dann in Kraft, wenn er seinen Vorbehalt nach Artikel 63 zurücknimmt. Nimmt die Gesundheitsversammlung den Vorbehalt an, so treten diese Vorschriften für den den Vorbehalt anbringenden Staat nach Massgabe seines Vorbehalts in Kraft.
+<sup>(9)</sup> Der Generaldirektor legt den Vorbehalt und gegebenenfalls die Stellungnahme des Prüfungsausschusses der Gesundheitsversammlung zur Prüfung vor. Erhebt die Gesundheitsversammlung mehrheitlich Einspruch gegen den Vorbehalt, weil er mit Ziel und Zweck dieser Vorschriften unvereinbar ist, so wird der Vorbehalt nicht angenommen; diese Vorschriften oder die Änderung derselben treten für den den Vorbehalt anbringenden Staat nur dann in Kraft, wenn er seinen Vorbehalt nach Artikel 63 zurücknimmt. Nimmt die Gesundheitsversammlung den Vorbehalt an, so treten diese Vorschriften oder die Änderung derselben für den den Vorbehalt anbringenden Staat nach Massgabe seines Vorbehalts in Kraft.
 
-###### Art. 63 Rücknahme von Ablehnungen und Vorbehalten
+###### Art. 63[^22] Rücknahme von Ablehnungen und Vorbehalten
 
-<sup>(1)</sup> Ein Staat kann eine Ablehnung nach Artikel 61 jederzeit durch Notifikation an den Generaldirektor zurücknehmen. In diesen Fällen treten die Vorschriften in Bezug auf diesen Staat bei Eingang der Notifikation beim Generaldirektor in Kraft, es sei denn, der Staat bringt bei der Rücknahme seiner Ablehnung einen Vorbehalt an; in diesem Fall treten die Vorschriften wie in Artikel 62 vorgesehen in Kraft. Keinesfalls treten die Vorschriften in Bezug auf diesen Staat vor Ablauf von 24 Monaten nach dem in Artikel 59 Absatz 1 genannten Tag der Notifikation in Kraft.
+<sup>(1)</sup> Ein Staat kann eine Ablehnung nach Artikel 61 jederzeit durch Notifikation an den Generaldirektor zurücknehmen. In diesen Fällen treten die Vorschriften beziehungsweise die Änderung derselben in Bezug auf diesen Staat bei Eingang der Notifikation beim Generaldirektor in Kraft, es sei denn, der Staat bringt bei der Rücknahme seiner Ablehnung einen Vorbehalt an; in diesem Fall treten die Vorschriften beziehungsweise die Änderung derselben wie in Artikel 62 vorgesehen in Kraft. Keinesfalls treten die Vorschriften in Bezug auf diesen Staat vor Ablauf von 24 Monaten nach dem in Artikel 59 Absatz 1 genannten Tag der Notifikation in Kraft und keinesfalls tritt eine Änderung dieser Vorschriften in Bezug auf diesen Staat vor Ablauf von 12 Monaten nach dem in Artikel 59 Absatz 1<sup>bis</sup> genannten Tag der Notifikation in Kraft.
 
 <sup>(2)</sup> Ein Vorbehalt oder ein Teil eines Vorbehalts kann von dem betreffenden Vertragsstaat durch eine an den Generaldirektor gerichtete Notifikation jederzeit zurückgenommen werden. In diesen Fällen wird die Rücknahme mit dem Tag des Eingangs der Notifikation beim Generaldirektor wirksam.
 
@@ -1055,7 +1058,7 @@ Staaten, die gegen einen Vorbehalt Einspruch erheben, sollen diesen Einspruch de
 
 <sup>(2)</sup> Der Generaldirektor übermittelt zusammen mit der in Artikel 59 Absatz 1 vorgesehenen Notifikation allen Mitgliedern und assoziierten Mitgliedern sowie den anderen Vertragsparteien der in Artikel 58 aufgeführten Sanitätsabkommen oder Gesundheitsvorschriften beglaubigte Abschriften dieser Vorschriften.
 
-<sup>(3)</sup> Bei Inkrafttreten der Vorschriften übermittelt der Generaldirektor dem Generalsekretär der Vereinten Nationen beglaubigte Abschriften zur Registrierung nach Artikel 102 der Charta der Vereinten Nationen[^19].
+<sup>(3)</sup> Bei Inkrafttreten der Vorschriften übermittelt der Generaldirektor dem Generalsekretär der Vereinten Nationen beglaubigte Abschriften zur Registrierung nach Artikel 102 der Charta der Vereinten Nationen[^23].
 
 Anlage 1
 
@@ -1113,7 +1116,7 @@ Die Kapazität:
 - b) den Zugang zu Ausrüstung und Personal für den Transport erkrankter Reisender zu geeigneten medizinischen Einrichtungen sicherzustellen;
 - c) ausgebildetes Personal für die Überprüfung von Beförderungsmitteln bereitzustellen;
 - d) je nach Bedarf durch Überprüfungsprogramme eine sichere Umgebung für Reisende zu gewährleisten, die Einrichtungen von Grenzübergangsstellen nutzen, darunter die Trinkwasserversorgung, Speiseräume, Einrichtungen der Bordverpflegung, öffentliche Waschräume, geeignete Entsorgungseinrichtungen für feste und flüssige Abfälle und andere potentielle Risikobereiche; und
-- e) soweit durchführbar ein Programm und ausgebildetes Personal für die Bekämpfung von Vektoren und Erregerreservoirs[^20] in und in der Nähe von Grenzübergangsstellen bereitzustellen.
+- e) soweit durchführbar ein Programm und ausgebildetes Personal für die Bekämpfung von Vektoren und Erregerreservoirs[^24] in und in der Nähe von Grenzübergangsstellen bereitzustellen.
 
 (2) Für die Reaktion auf Ereignisse, die eine gesundheitliche Notlage von internationaler Tragweite darstellen können
 
@@ -1133,12 +1136,12 @@ Anlage 2
 
 | **Durch das nationale Überwachungssystem festgestellte Ereignisse (siehe Anlage 1)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Das Auftreten fo****l****gender Krankheiten ist ungewöh****n****lich oder unerwartet und kann schwerwiegende Auswirku****n****gen auf die öffentliche Gesun****d****heit <br>haben, weshalb es gemeldet werden muss****<sup>a, b</sup>****:****–****Pocken****–****Poliomyel****i****tis durch Wildtyp-Poliov****i****rus,****–****humane Influe****n****za, verursacht durch einen neuen Subtyp de****s****Virus****–**Schweres Akutes <br>**Atemwegssyndrom (SARS)** |  |  |  | **Ereignisse, die von interna****t****i****onaler Tragweite für die öffentliche Gesun****d****heit sein können, einschliesslich solcher, deren Urs****a****che oder Quelle unbekannt ist, und solcher, die andere Ereigni****s****se oder Krankheiten mit <br>sich bringen als diejen****i****gen, die in den Kästen links und rechts aufg****e****führt sind, führen zur Anwendung des Alg****o****rithmus** |  |  |  | **Ein Ereignis, das die folgenden Kran****k****heiten mit sich bringt, führt stets zur Anwendung des Algorit****h****mus, weil diese Krankheiten gezeigt haben, dass sie schwerwiegende Auswirku****n****gen auf die öffentliche Gesundheit haben und sich rasch grenzüberschreitend ausbreiten können****<sup>b</sup>****:****–****Cholera****–****Lungenpest****–****Gelbfieber****–****virale hämorrhag****i****sche Fieber (Ebola, Lassa, Marburg)****–****West-Nil-Fieber****–****andere Kran****k****heiten besonderer nation****a****ler oder regionaler Bede****u****tung, z.B. Dengue****‑<br>****Fieber, Rift-Tal-Fieber und Meningoko****k****ken-Krankheit** |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  | **Sind die Auswirkungen des Ereigni****s****ses auf die öffentliche Gesundheit schwerwiegend?** |  |  |  |  |  |  |  |  |  |  |
-|  |  | **Ist das Ereignis ungewöh****n****lich oder unerwartet?** |  |  |  |  | **Ist das Ereignis ung****e****wöhnlich oder unerwa****r****tet?** |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | **Besteht ein erhebliches Risiko einer grenzübe****r****schreitenden Ausbreitung?** |  |  |  |  | **Besteht ein erhebliches Risiko einer grenzüberschreitenden Ausbreitu****n****g?** |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  | **Besteht ein erhebliches Risiko der <br>B****e****schränkung internationaler Reisen <br>oder des internati****o****nalen Handels?** |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | **In diesem Stadium <br>nicht zu melden. <br>Erneut bewerten, <br>wenn weitere <br>Informationen verfü****g****bar.** |
+| **Das Auftreten folgender Krankheiten ist ungewöhn****lich oder unerwartet und kann schwerwiegende Auswirkungen auf die öffentliche Gesundheit****<br>haben, weshalb es gemeldet werden muss****<sup>a, b</sup>****:****–****Pocken****–****Poliomyelitis durch Wildtyp-Poliovirus,****–****humane Influenza, verursacht durch einen neuen Subtyp des Virus****–****Schweres Akutes****<br>****Atemwegssyndrom (SARS)** |  |  |  | **Ereignisse, die von interna****tionaler Tragweite für die öffentliche Gesundheit sein können, einschliesslich solcher, deren Ursache oder Quelle unbekannt ist, und solcher, die andere Ereignis****se oder Krankheiten mit****<br>sich bringen als diejenigen, die in den Kästen links und rechts aufgeführt sind, führen zur Anwendung des Algorithmus** |  |  |  | **Ein Ereignis, das die folgenden Krankheiten mit sich bringt, führt stets zur Anwendung des Algorith****mus, weil diese Krankheiten gezeigt haben, dass sie schwerwiegende Auswirkun****gen auf die öffentliche Gesundheit haben und sich rasch grenzüberschreitend ausbreiten können****<sup>b</sup>****:****–****Cholera****–****Lungenpest****–****Gelbfieber****–****virale hämorrhagische Fieber (Ebola, Lassa, Marburg)****–****West-Nil-Fieber****–****andere Krankheiten besonderer nationaler oder regionaler Bedeu****tung, z.B. Dengue****‑****<br>****Fieber, Rift-Tal-Fieber und Meningokokken-Krankheit** |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | **Sind die Auswirkungen des Ereignisses auf die öffentliche Gesundheit schwerwiegend?** |  |  |  |  |  |  |  |  |  |  |
+|  |  | **Ist das Ereignis ungewöhnlich oder unerwartet?** |  |  |  |  | **Ist das Ereignis ungewöhnlich oder unerwartet?** |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | **Besteht ein erhebliches Risiko einer grenzüberschreitenden Ausbreitung?** |  |  |  |  | **Besteht ein erhebliches Risiko einer grenzüberschreitenden Ausbreitung?** |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | **Besteht ein erhebliches Risiko der****<br>Beschränkung internationaler Reisen****<br>oder des internationalen Handels?** |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | **In diesem Stadium****<br>nicht zu melden.****<br>Erneut bewerten,****<br>wenn weitere****<br>Informationen verfügbar.** |
 | **Das Ereignis ist der WHO nach den Internationalen Gesundheitsvorschriften zu melden.** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>a</sup> | nach WHO-Falldefinition. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>b</sup> | diese Auflistung der Krankheiten wird nur für die Zwecke dieser Vorschriften verwendet. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1151,8 +1154,8 @@ Sind bei dem Ereignis mindestens zwei der folgenden Kriterien erfüllt?
 
 |  | **I. Sind die Auswirkungen des Ereignisses auf die öffentliche Gesundheit schwerwiegend?** |  |
 |---|---|---|
-| **Sind die Aus****wir****kun****gen des Er****eig****nis****ses auf die öf****fent****li****che Ge****sund****heit schwer****wi****e****gend?** | 1. | *Ist die Zahl der Fälle und/oder Todesfälle für diese Art von Ereignis und für den betre**f**fenden Ort und Zeit**punkt oder die betreffende Bevö**l**kerung gross?* |
-|  | 2. | *Kann das Ereignis erhebliche Auswirkungen auf die öffentliche G**e**sundheit haben?* |
+| **Sind die Aus****wir****kun****gen des Er****eig****nis****ses auf die öf****fent****li****che Ge****sund****heit schwer****wie****gend?** | 1. | *Ist die Zahl der Fälle und/oder Todesfälle für diese Art von Ereignis und für den betref**fenden Ort und Zeit**punkt oder die betreffende Bevölkerung gross?* |
+|  | 2. | *Kann das Ereignis erhebliche Auswirkungen auf die öffentliche Gesundheit haben?* |
 |  | Im folgenden sind Beispiele für Umstände aufgeführt, die zu erheblichen Auswirkungen auf die öffentliche Gesundheit beitragen: |  |
 |  | ✔ | Das Ereignis wurde durch einen Krankheitserreger mit hohem epidemischem Potential verursacht (Virulenz des Erregers, hohe Sterberate, mehrere Übertragungswege oder gesunder Überträger). |
 |  | ✔ | Anzeichen für Therapieversagen (neue oder im Entstehen begriffene Antibiotikaresistenz, Impfstoffversagen, Gegenmittelresistenz oder -versagen). |
@@ -1169,28 +1172,28 @@ Sind bei dem Ereignis mindestens zwei der folgenden Kriterien erfüllt?
 |  |  | – unzureichende Gegenmittel, Medikamente und/oder Impfstoffe und/oder Schutz-, Entseuchungs- oder Hilfsausstattung, um den geschätzten Bedarf zu decken, |
 |  |  | – das vorhandene Überwachungssystem ist ungeeignet, um neue Fälle rechtzeitig festzustellen. |
 |  | **Sind die Auswirkungen des Ereignisses auf die öffentliche Gesundheit schwer****wiegend?** |  |
-|  | **Mit «Ja» beantworten, wenn die Fragen 1, 2 oder 3 oben mit «Ja» bean****t****wortet wurden.** |  |
+|  | **Mit «Ja» beantworten, wenn die Fragen 1, 2 oder 3 oben mit «Ja» beantwortet wurden.** |  |
 
 | Ist das Ereignis ungewöhnlich oder unerwartet? |  |
 |---|---|
 |  | II. Ist das Ereignis ungewöhnlich oder unerwartet? |
-|  | 4. *Ist das Ereignis ungewöhnlich?* Im folgenden sind beispiele für ungewöhnliche ereignisse aufgeführt: ✔ Das Ereignis wurde durch einen unbekannten Erreger hervorgerufen oder die Quelle, die Trägersubstanz, der Übertragungsweg sind ungewöhnlich oder<br>unbekannt. ✔ Die Fallentwicklung verläuft ernster als erwartet (einschliesslich der<br>Erkrankungshäufigkeit oder Sterberate) oder mit ungewöhnlichen Symptomen. ✔ Das Eintreten des Ereignisses selbst ist für das Gebiet, die Jahreszeit oder die Bevölkerung ungewöhnlich. |
-|  | 5. *Ist das Ereignis aus der Perspektive der öffentlichen Gesundheit<br>une**r**wartet?* Im folgenden sind beispiele für unerwartete ereignisse aufgeführt: ✔ Das Ereignis wurde durch eine Krankheit/einen Erreger hervorgerufen, die/der im Vertragsstaat eliminiert oder ausgerottet oder noch nicht gemeldet war. |
+|  | 4. *Ist das Ereignis ungewöhnlich?* Im folgenden sind beispiele für ungewöhnliche ereignisse aufgeführt: ✔ Das Ereignis wurde durch einen unbekannten Erreger hervorgerufen oder die Quelle, die Trägersubstanz, der Übertragungsweg sind ungewöhnlich oder<br>unbekannt. ✔ Die Fallentwicklung verläuft ernster als erwartet (einschliesslich der <br>Erkrankungshäufigkeit oder Sterberate) oder mit ungewöhnlichen Symptomen. ✔ Das Eintreten des Ereignisses selbst ist für das Gebiet, die Jahreszeit oder die Bevölkerung ungewöhnlich. |
+|  | 5. *Ist das Ereignis aus der Perspektive der öffentlichen Gesundheit**<br>unerwartet?* Im folgenden sind beispiele für unerwartete ereignisse aufgeführt: ✔ Das Ereignis wurde durch eine Krankheit/einen Erreger hervorgerufen, die/der im Vertragsstaat eliminiert oder ausgerottet oder noch nicht gemeldet war. |
 |  | Ist das Ereignis ungewöhnlich oder unerwartet? Mit «Ja» beantworten, wenn die Fragen 4 oder 5 oben mit «Ja» beantwortet wurden. |
 
 | Besteht ein erhebliches Risiko der grenzüberschreitenden Ausbreitung? |  |
 |---|---|
 |  | III. Besteht ein erhebliches Risiko der grenzüberschreitenden Ausbreitung? |
 |  | 6. Gibt es Anzeichen für einen epidemiologischen Zusammenhang mit ähnlichen Ereignissen in anderen Staaten? |
-|  | 7. *Gibt es ein Warnsignal für die Möglichkeit der grenzüberschreitenden<br>Ausbre**i**tung des Erregers, der Trägersub**stanz oder des Wirts?* Im folgenden sind beispiele für umstände aufgeführt, die für eine grenzüberschreitende ausbreitung anfällig machen können: ✔ Bei Anzeichen für eine lokale Ausbreitung, einen Indexfall (oder andere zusammenhängende Fälle), bei dem/denen im vorangegangenen Monat – eine internationale Reise (oder ein Zeitraum, welcher der Inkubationszeit<br>entspricht, wenn der Krankheitserreger bekannt ist),– die Teilnahme an einer internationalen Zusammenkunft (Pilgerreise, Sportveranstaltung, Konferenz usw.),– enger Kontakt mit einem Auslandsreisenden oder einer hochmobilen<br>Bevölkerung[tab]vorgekommen ist. ✔ Das Ereignis wurde durch eine Verseuchung der Umwelt verursacht, die sich über internationale Grenzen hinweg ausbreiten kann. ✔ Das Ereignis trat in einem Gebiet mit starkem internationalem Verkehr und begrenzten Kapazitäten für Hygienekontrollen, für den Nachweis in der<br>Umwelt oder für die Entseuchung ein. |
+|  | 7. *Gibt es ein Warnsignal für die Möglichkeit der grenzüberschreitenden**<br>Ausbreitung des Erregers, der Trägersub**stanz oder des Wirts?* Im folgenden sind beispiele für umstände aufgeführt, die für eine grenzüberschreitende ausbreitung anfällig machen können: ✔ Bei Anzeichen für eine lokale Ausbreitung, einen Indexfall (oder andere zusammenhängende Fälle), bei dem/denen im vorangegangenen Monat – eine internationale Reise (oder ein Zeitraum, welcher der Inkubationszeit<br>entspricht, wenn der Krankheitserreger bekannt ist),– die Teilnahme an einer internationalen Zusammenkunft (Pilgerreise, Sportveranstaltung, Konferenz usw.),– enger Kontakt mit einem Auslandsreisenden oder einer hochmobilen<br>Bevölkerung[tab]vorgekommen ist. ✔ Das Ereignis wurde durch eine Verseuchung der Umwelt verursacht, die sich über internationale Grenzen hinweg ausbreiten kann. ✔ Das Ereignis trat in einem Gebiet mit starkem internationalem Verkehr und begrenzten Kapazitäten für Hygienekontrollen, für den Nachweis in der<br>Umwelt oder für die Entseuchung ein. |
 |  | Besteht ein erhebliches Risiko der grenzüberschreitenden Ausbreitung? Mit «Ja» beantworten, wenn die Fragen 6 oder 7 oben mit «Ja» beantwortet wurden. |
 
 | Besteht ein erhebliches Risiko der Beschränkung internationaler Reisen oder des internationalen Handels? |  |
 |---|---|
 |  | IV. Besteht ein erhebliches Risiko der Beschränkung internationaler Reisen oder des internationalen Handels? |
-|  | 8. *Führten ähnliche Ereignisse in der Vergangenheit zu internationalen<br>Ha**n**dels- und/oder Reisebeschränkun**gen?* |
-|  | 9. *Sind die Quellen vermutlich oder bekanntermassen verseuchte Nahrungs**g**ü**ter, verseuchtes Wasser oder an**dere verseuchte Güter, die in/aus andere/n Staaten ein-/ausgeführt wurden?* |
-|  | 10. *Ist das Ereignis im Zusammenhang mit einer internationalen Zusammenkunft oder in einem Gebiet mit starkem internationalem Fremdenverkehr<br>eingetr**e**ten?* |
+|  | 8. *Führten ähnliche Ereignisse in der Vergangenheit zu internationalen**<br>Handels- und/oder Reisebeschränkun**gen?* |
+|  | 9. *Sind die Quellen vermutlich oder bekanntermassen verseuchte Nahrungs**güter, verseuchtes Wasser oder an**dere verseuchte Güter, die in/aus andere/n Staaten ein-/ausgeführt wurden?* |
+|  | 10. *Ist das Ereignis im Zusammenhang mit einer internationalen Zusammenkunft oder in einem Gebiet mit starkem internationalem Fremdenverkehr**<br>eingetreten?* |
 |  | 11. *Hat das Ereignis zu Ersuchen ausländischer Amtsträger oder internationaler Medien um weitere Informatio**nen geführt?* |
 |  | Besteht ein erhebliches Risiko der Beschränkung des internationalen handels oder internationaler Reisen? Mit «Ja» beantworten, wenn die Fragen 8, 9, 10 oder 11 oben mit «Ja» beantwortet wurden. |
 
@@ -1200,14 +1203,14 @@ Anlage 3
 
 # Muster der Bescheinigung über die Befreiung von der Schiffshygienekontrolle/der Bescheinigung <br>über die Schiffshygienekontrolle
 
-| Hafen: …………….....…………… Datum: ……...…………………… |
+| Hafen: ………………..…………… Datum: …………………………… |
 |---|
 | Diese Bescheinigung dokumentiert die Überprüfung sowie: |
 | 1. die Befreiung von der Kontrolle oder |
 | 2. die angewandten Kontrollmassnahmen |
-| Name des Schiffes oder Binnenschiffs: ……………………..........…… Flagge: ……………….....….....…… Registrierungs-/IMO-Nr.: ………..…………........…… |
+| Name des Schiffes oder Binnenschiffs: …………………………….…… Flagge: …………………..……..…… Registrierungs-/IMO-Nr.: ………..………………..…… |
 | Zum Zeitpunkt der Überprüfung waren die Laderäume leer/beladen mit …..… Tonnen Fracht |
-| Name und Anschrift des überprüfenden Beamten ………….......……………… |
+| Name und Anschrift des überprüfenden Beamten ……………….……………… |
 
 | Bescheinigung über die Befreiung von der Schiffshygienekontrolle |  | Bescheinigung über die Schiffshygienekontrolle |
 |---|---|---|
@@ -1232,8 +1235,8 @@ Anlage 3
 | medizinische Einrichtungen |  |  |  |  |  |  |  |
 | sonstige spezifizierte Bereiche – siehe Anhang |  |  |  |  |  |  |  |
 | nicht zutreffende Bereiche mit «n.z.» markieren |  |  |  |  |  |  |  |
-|  | Keine Anzeichen festgestellt. Schiff ist von Kontrollmassnahmen befreit. Angegebene Kontrollmassnahmen am u.a. Tag angewandt. Name und Bezeichnung des ausstellenden Beamten: ……………..…………Unterschrift und Siegel: ………...……………… Datum: ………………………… |  |  |  |  |  |  |
-| 1 | a) Anzeichen für Infektionen oder Verseuchungen, darunter: Vektoren in allen Entwicklungsstadien; Tiere als Erregerreservoir[^21] für Vektoren; Nagetiere oder andere Arten, die beim Menschen auftretende Krankheiten, mikrobiologische, chemische und andere Gefahren für die menschliche Gesundheit in sich tragen könnten; Anzeichen für ungeeignete Hygienemassnahmen. |  |  |  |  |  |  |
+|  | Keine Anzeichen festgestellt. Schiff ist von Kontrollmassnahmen befreit. Angegebene Kontrollmassnahmen am u.a. Tag angewandt. Name und Bezeichnung des ausstellenden Beamten: ……………..…………Unterschrift und Siegel: ………………………… Datum: ………………………… |  |  |  |  |  |  |
+| 1 | a) Anzeichen für Infektionen oder Verseuchungen, darunter: Vektoren in allen Entwicklungsstadien; Tiere als Erregerreservoir[^25] für Vektoren; Nagetiere oder andere Arten, die beim Menschen auftretende Krankheiten, mikrobiologische, chemische und andere Gefahren für die menschliche Gesundheit in sich tragen könnten; Anzeichen für ungeeignete Hygienemassnahmen. |  |  |  |  |  |  |
 |  | b) Informationen über Fälle des Auftretens beim Menschen (in der Seegesundheitserklärung zu vermerken). |  |  |  |  |  |  |
 | <sup>2</sup> | Ergebnisse aus an Bord genommenen Proben. Die Analyse ist auf schnellstmöglichem Weg dem Kapitän und, wenn eine erneute Überprüfung erforderlich ist, dem nächsten geeigneten Anlaufhafen verfügbar zu machen, der aufgrund des in dieser Bescheinigung angegebenen Datums für die erneute Überprüfung in Betracht kommt. Bescheinigungen über die Befreiung von der Schiffshygienekontrolle und Bescheinigungen über die Schiffshygienekontrolle sind höchstens sechs Monate gültig, jedoch kann die Gültigkeitsdauer um einen Monat verlängert werden, wenn die Überprüfung in dem Hafen nicht durchgeführt werden kann und es keine Anzeichen für Infektionen oder Verseuchungen gibt. |  |  |  |  |  |  |
 
@@ -1304,7 +1307,7 @@ Anlage 5
 
 (5) Ist zur Feststellung des Erfolgs der angewandten Massnahmen zur Bekämpfung von Vektoren eine Nachüberprüfung erforderlich, so sind die zuständigen Behörden des nächsten bekannten Anlaufhafens oder Bestimmungsflughafens mit Überprüfungskapazität im Voraus durch die diese Überprüfung anratende zuständige Behörde über dieses Erfordernis zu unterrichten. Bei Schiffen ist dies in der Bescheinigung über die Schiffshygienekontrolle zu vermerken.
 
-(6) Ein Beförderungsmittel kann als verdächtig angesehen werden und soll auf Vektoren und Erregerreservoirs[^22] hin überprüft werden, wenn:
+(6) Ein Beförderungsmittel kann als verdächtig angesehen werden und soll auf Vektoren und Erregerreservoirs[^26] hin überprüft werden, wenn:
 
 - a) es an Bord einen möglichen Fall einer vektorinduzierten Krankheit gibt;
 - b) während einer internationalen Reise an Bord ein möglicher Fall einer vektorinduzierten Krankheit aufgetreten ist;
@@ -1478,9 +1481,9 @@ Zahl der Fahrgäste an Bord ………………………
 
 Hiermit erkläre ich, dass die in dieser Gesundheitserklärung (einschliesslich des Anhangs) enthaltenen Angaben und Antworten nach bestem Wissen und Gewissen richtig und der Wahrheit entsprechend gemacht worden sind.
 
-| Datum: …………… | Unterschrift: ……………...................………… Kapitän |
+| Datum: …………… | Unterschrift: …………………………….………… Kapitän |
 |---|---|
-|  | gegengezeichnet: …………….….........……..... <br> Schiffsarzt (sofern an Bord) |
+|  | gegengezeichnet: …………….………………….. <br> Schiffsarzt (sofern an Bord) |
 
 ## Anhang zum Muster einer Seegesundheitserklärung
 
@@ -1491,9 +1494,9 @@ Hiermit erkläre ich, dass die in dieser Gesundheitserklärung (einschliesslich 
 
 Anlage 9
 
-# Dieses Dokument[^23] ist Teil der allgemeinen Erklärung für <br>Luftfahrzeuge, bekanntgemacht von der internationalen <br>Zivilluftfahrt-Organisation
+# Dieses Dokument[^27] ist Teil der allgemeinen Erklärung für <br>Luftfahrzeuge, bekanntgemacht von der internationalen <br>Zivilluftfahrt-Organisation
 
-## Allgemeine Erklärung für Luftfahrzeuge, Abschnitt über Gesundheit[^24]
+## Allgemeine Erklärung für Luftfahrzeuge, Abschnitt über Gesundheit[^28]
 
 Gesundheitserklärung
 
@@ -1554,6 +1557,7 @@ Geltungsbereich am 11. August 2015
 | El Salvador |  |  | 15. Juni | 2007 |
 | Eritrea |  |  | 15. Juni | 2007 |
 | Estland |  |  | 15. Juni | 2007 |
+| Eswatini |  |  | 15. Juni | 2007 |
 | Fidschi |  |  | 15. Juni | 2007 |
 | Finnland |  |  | 15. Juni | 2007 |
 | Frankreich |  |  | 15. Juni | 2007 |
@@ -1572,7 +1576,7 @@ Geltungsbereich am 11. August 2015
 | Indien* |  |  | 8. Aug. | 2007 |
 | Indonesien |  |  | 15. Juni | 2007 |
 | Irak |  |  | 15. Juni | 2007 |
-| Iran* |  |  | 15. Juni | 2007 |
+| Iran** |  |  | 15. Juni | 2007 |
 | Irland |  |  | 15. Juni | 2007 |
 | Island |  |  | 15. Juni | 2007 |
 | Israel |  |  | 15. Juni | 2007 |
@@ -1617,7 +1621,6 @@ Geltungsbereich am 11. August 2015
 | Marshallinseln |  |  | 15. Juni | 2007 |
 | Mauretanien |  |  | 15. Juni | 2007 |
 | Mauritius |  |  | 15. Juni | 2007 |
-| Mazedonien |  |  | 15. Juni | 2007 |
 | Mexiko |  |  | 15. Juni | 2007 |
 | Mikronesien |  |  | 15. Juni | 2007 |
 | Moldau |  |  | 15. Juni | 2007 |
@@ -1635,6 +1638,7 @@ Geltungsbereich am 11. August 2015
 | Niger |  |  | 15. Juni | 2007 |
 | Nigeria |  |  | 15. Juni | 2007 |
 | Niue |  |  | 15. Juni | 2007 |
+| Nordmazedonien |  |  | 15. Juni | 2007 |
 | Norwegen |  |  | 15. Juni | 2007 |
 | Oman |  |  | 15. Juni | 2007 |
 | Österreich |  |  | 15. Juni | 2007 |
@@ -1676,7 +1680,6 @@ Geltungsbereich am 11. August 2015
 | Sudan |  |  | 15. Juni | 2007 |
 | Südsudan |  |  | 16. April | 2013 |
 | Suriname |  |  | 15. Juni | 2007 |
-| Swasiland |  |  | 15. Juni | 2007 |
 | Syrien |  |  | 15. Juni | 2007 |
 | Tadschikistan |  |  | 15. Juni | 2007 |
 | Tansania |  |  | 15. Juni | 2007 |
@@ -1704,30 +1707,38 @@ Geltungsbereich am 11. August 2015
 | Vietnam |  |  | 15. Juni | 2007 |
 | Zentralafrikanische Republik |  |  | 15. Juni | 2007 |
 | Zypern |  |  | 15. Juni | 2007 |
-| * Vorbehalte, Erklärungen und Einwendungen: <br> Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen oder französischen Texte können bei der Direktion für Völkerrecht, <br> Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
-| a Erklärungen der Präsidentschaft im Namen der Mitgliedsstaaten der Europäischen Union. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können eingesehen werden auf der Webseite der Weltgesundheitsorganisation: www.who.int/fr oder bezogen werden bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| <sup>a</sup> Erklärungen der Präsidentschaft im Namen der Mitgliedsstaaten der Europäischen Union. |  |  |  |  |
 
-[^1]: Übersetzung des französischen Originaltexts.
-[^2]: Totalrevision des Internationalen Sanitätsreglements vom 25. Juli 1969 (SR 0.818.102); Deutschland, Österreich und die Schweiz haben beschlossen, in Zukunft gemeinsam den Begriff «Internationale Gesundheitsvorschriften» (IGV) zu verwenden; diese Anpassung gilt für den ganzen Text der Vorschriften.
-[^3]: SR 0.810.1; Weltgesundheitsorganisation
-[^4]: Deutschland (D): Herd; Österreich (A): Herd
-[^5]: SR 0.120
+Änderung der Art. 55, 59, 61, 62 und 63 der Internationalen Gesundheitsvorschriften vom 28. Mai 2022
+
+Gemäss Artikel 61 der Internationalen Gesundheitsvorschriften haben die folgenden Vertragsstaaten dem Generalsekretär der WHO mitgeteilt, dass sie die vorliegenden Änderungen ablehnen: Iran, Neuseeland, Niederlande und Slowakei.
+
+[^1]: Totalrevision des Internationalen Sanitätsreglements vom 25. Juli 1969 (SR 0.818.102); Deutschland, Österreich und die Schweiz haben beschlossen, in Zukunft gemeinsam den Begriff «Internationale Gesundheitsvorschriften» (IGV) zu verwenden; diese Anpassung gilt für den ganzen Text der Vorschriften.
+[^2]: SR 0.810.1; Weltgesundheitsorganisation
+[^3]: Deutschland (D): Herd; Österreich (A): Herd
+[^4]: SR 0.120
+[^5]: D: Herd; A: Herd
 [^6]: D: Herd; A: Herd
 [^7]: D: Herd; A: Herd
-[^8]: D: Herd; A: Herd
-[^9]: Deutschland (D): zweiseitig, Österreich (A): zweiseitig, bzw. Deutschland (D): mehrseitig, Österreich (A): mehrseitig
+[^8]: Deutschland (D): zweiseitig, Österreich (A): zweiseitig, bzw. Deutschland (D): mehrseitig, Österreich (A): mehrseitig
+[^9]: D: Herd; A: Herd
 [^10]: D: Herd; A: Herd
 [^11]: D: Herd; A: Herd
 [^12]: D: Herd; A: Herd
 [^13]: D: Herd; A: Herd
 [^14]: D: Herd; A: Herd
-[^15]: D: Herd; A: Herd
-[^16]: D: zweiseitig, A: zweiseitig
+[^15]: D: zweiseitig, A: zweiseitig
+[^16]: Fassung gemäss Beschluss vom 28. Mai 2022, in Kraft seit 31. Mai 2024 (AS 2024 329).
 [^17]: SR 0.818.101
 [^18]: SR 0.818.102
-[^19]: SR 0.120
-[^20]: D: Herd; A: Herd
-[^21]: D: (Tier-)Herde; A: (Tier-)Herde
-[^22]: D: Herd; A: Herd
-[^23]: www.who.int/gb/ebwha/pdf_files/A61/A61_7-fr.pdf
-[^24]: Das vollständige Dokument kann auf der Internetseite der Internationalen Zivilluftfahrt-Organisation eingesehen oder bestellt werden, siehe: www.icao.int.
+[^19]: Fassung gemäss Beschluss vom 28. Mai 2022, in Kraft seit 31. Mai 2024 (AS 2024 329).
+[^20]: Fassung gemäss Beschluss vom 28. Mai 2022, in Kraft seit 31. Mai 2024 (AS 2024 329).
+[^21]: Fassung gemäss Beschluss vom 28. Mai 2022, in Kraft seit 31. Mai 2024 (AS 2024 329).
+[^22]: Fassung gemäss Beschluss vom 28. Mai 2022, in Kraft seit 31. Mai 2024 (AS 2024 329).
+[^23]: SR 0.120
+[^24]: D: Herd; A: Herd
+[^25]: D: (Tier-)Herde; A: (Tier-)Herde
+[^26]: D: Herd; A: Herd
+[^27]: www.who.int/gb/ebwha/pdf_files/A61/A61_7-fr.pdf
+[^28]: Das vollständige Dokument kann auf der Internetseite der Internationalen Zivilluftfahrt-Organisation eingesehen oder bestellt werden, siehe: www.icao.int/safety/aviation-medicine/Pages/default.aspx.
