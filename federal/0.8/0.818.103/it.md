@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Regolamento sanitario internazionale (2005) del 23 maggio 2005 (con allegati)"
 lang: "it"
-version: "2016-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20160711/it/xml/fedlex-data-admin-ch-eli-cc-2007-343-20160711-it-xml-2.xml"
+version: "2024-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20240531/it/xml/fedlex-data-admin-ch-eli-cc-2007-343-20240531-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,21 +13,19 @@ format: "akn"
 
 RU **2007**2471
 
-Traduzione*[^1]*
+Traduzione
 
-Regolamento sanitario internazionale (2005)**[^2]**
+Regolamento sanitario internazionale (2005)[^1]
 
-Adottato alla cinquantottesima Assemblea mondiale della Sanità il 23 maggio 2005
+Adottato alla cinquantottesima Assemblea mondiale della Sanità il 23 maggio 2005<br>Entrato in vigore per la Svizzera il 15 giugno 2007
 
-Entrato in vigore per la Svizzera il 15 giugno 2007
-
-(Stato 11 luglio 2016)
+(Stato 31 maggio 2024)
 
 La cinquantottesima Assemblea mondiale della Sanità,
 
 avendo esaminato la bozza di revisione del Regolamento sanitario internazionale;
 
-considerando gli articoli 2 *k*), 21 *a*) e 22 della Costituzione dell’OMS[^3];
+considerando gli articoli 2 *k*), 21 *a*) e 22 della Costituzione dell’OMS[^2];
 
 richiamando la necessità di revisionare e aggiornare il Regolamento sanitario internazionale, espressa dalle risoluzioni WHA48.7 su revisione e aggiornamento del Regolamento sanitario internazionale, WHA54.14 sulla sicurezza sanitaria globale: allerta e risposta alle epidemie, WHA55.16 sulla risposta globale di sanità pubblica al verificarsi naturale, rilascio accidentale o utilizzo deliberato di agenti biologici e chimici o materiale radionucleare dannoso per la salute, WHA56.28 sulla revisione del Regolamento sanitario internazionale e WHA56.29 sulla sindrome respiratoria acuta grave (SARS), tutto questo per proteggere la salute pubblica a livello globale;
 
@@ -223,7 +221,7 @@ Lo scopo e l’ambito del presente Regolamento mirano a prevenire, proteggere, t
 
 <sup>1.</sup> L’implementazione del presente Regolamento deve avvenire nel pieno rispetto della dignità, dei diritti e delle libertà fondamentali dell’uomo.
 
-<sup>2.</sup> L’implementazione del presente Regolamento deve essere guidata dallo Statuto delle Nazioni Unite[^4] e dalla Costituzione dell’Organizzazione mondiale della sanità.
+<sup>2.</sup> L’implementazione del presente Regolamento deve essere guidata dallo Statuto delle Nazioni Unite[^3] e dalla Costituzione dell’Organizzazione mondiale della sanità.
 
 <sup>3.</sup> L’implementazione del presente Regolamento deve avere come obiettivo la sua applicazione universale al fine di proteggere l’umanità dalla diffusione internazionale di malattie.
 
@@ -923,13 +921,13 @@ Qualora il Direttore generale consideri una raccomandazione permanente necessari
 
 <sup>3.</sup> Periodicamente, l’OMS deve condurre studi per verificare e valutare gli effetti prodotti dall’allegato 2. La prima verifica deve iniziare al più tardi un anno dopo l’entrata in vigore del presente Regolamento. I risultati di tali verifiche devono essere presentati all’Assemblea mondiale della Sanità affinché vengano presi in esame, ove ritenuto opportuno.
 
-###### Art. 55 Emendamenti
+###### Art. 55[^4] Emendamenti
 
 <sup>1.</sup> Gli emendamenti al presente Regolamento possono essere proposti da qualsiasi Stato Parte o dal Direttore generale. Tali proposte di emendamenti devono essere presentate all’Assemblea mondiale della Sanità affinché vengano prese in esame.
 
 <sup>2.</sup> Il testo degli emendamenti proposti deve essere comunicato a tutti gli Stati Parti dal Direttore generale almeno quattro mesi prima dell’Assemblea mondiale della Sanità in cui verranno sottoposti.
 
-<sup>3.</sup> Gli emendamenti al presente Regolamento adottati dall’Assemblea mondiale della Sanità ai sensi del presente articolo entreranno in vigore in tutti gli Stati Parti in base alle stesse condizioni e soggetti agli stessi diritti e doveri, come stabilito dall’articolo 22 della Costituzione dell’OMS e dagli articoli 59–64 del presente Regolamento.
+<sup>3.</sup> Gli emendamenti al presente Regolamento adottati dall’Assemblea mondiale della Sanità ai sensi del presente articolo entreranno in vigore in tutti gli Stati Parti in base alle stesse condizioni e soggetti agli stessi diritti e doveri, come stabilito dall’articolo 22 della Costituzione dell’OMS e dagli articoli 59–64 del presente Regolamento, a condizione che siano rispettati i periodi stabiliti da tali articoli per quanto riguarda gli emendamenti del presente Regolamento.
 
 ###### Art. 56 Composizione delle vertenze
 
@@ -979,59 +977,62 @@ Il presente Regolamento, ai sensi delle disposizioni dell’articolo 62 e delle 
 
 <sup>2.</sup> Il Codice sanitario panamericano, firmato a L’Avana il 14 novembre 1924, resta in vigore con l’eccezione degli articoli 2, 9, 10, 11, 16–53 inclusi, 61 e 62, a cui si applica la parte relativa del paragrafo 1 del presente articolo.
 
-###### Art. 59 Entrata in vigore; periodo per la presentazione di rifiuto o riserve
+###### Art. 59[^7] Entrata in vigore; periodo per la presentazione di rifiuto o riserve
 
-<sup>1.</sup> Il periodo individuato, ai sensi dell’articolo 22 della Costituzione dell’OMS, per il rifiuto o la presentazione di riserve al presente Regolamento o a un emendamento dello stesso, è di 18 mesi dalla data della notifica, da parte del Direttore generale, dell’adozione del presente Regolamento o di un emendamento del presente Regolamento da parte dell’Assemblea mondiale della Sanità. Qualsiasi rifiuto o riserva ricevuta dal Direttore generale dopo la scadenza di tale periodo non avrà validità.
+<sup>1.</sup> Il periodo previsto, ai sensi dell’articolo 22 della Costituzione dell’OMS, per il rifiuto del presente Regolamento o la presentazione di riserve allo stesso è di 18 mesi dalla data della notifica, da parte del Direttore generale, dell’adozione del presente Regolamento da parte dell’Assemblea mondiale della Sanità. Qualsiasi rifiuto o riserva ricevuta dal Direttore generale dopo la scadenza di tale periodo non avrà validità.
+
+1<sup>bis</sup>. Il periodo previsto, ai sensi dell’articolo 22 della Costituzione dell’OMS, per il rifiuto di un emendamento o la presentazione di riserve a un emendamento del presente Regolamento, è di 10 mesi dalla data della notifica, da parte del Direttore generale, dell’adozione di un emendamento del presente Regolamento da parte dell’Assemblea mondiale della Sanità. Qualsiasi rifiuto o riserva ricevuti dal Direttore generale dopo la scadenza di tale periodo non avrà validità.
 
 <sup>2.</sup>
 
-Il presente Regolamento deve entrare in vigore 24 mesi dopo la data di notifica di cui al paragrafo 1 del presente articolo, eccetto che nei casi seguenti:
+Il presente Regolamento entra in vigore 24 mesi dopo la data di notifica di cui al paragrafo 1 del presente articolo, e gli emendamenti del presente Regolamento entrano in vigore 12 mesi dopo la data di notifica di cui al paragrafo 1<sup>bis</sup> del presente articolo, eccetto che nei casi seguenti:
 
-- (a) nel caso in cui uno Stato abbia rifiutato il presente Regolamento o un emendamento dello stesso ai sensi dell’articolo 61;
-- (b) nel caso in cui uno Stato abbia avanzato una riserva per cui il presente Regolamento entri in vigore in base all’articolo 62;
-- (c) nel caso in cui uno Stato diventi Membro dell’OMS dopo la data di notifica da parte del Direttore generale di cui al paragrafo 1 del presente articolo, e non sia ancora parte del presente Regolamento, per cui il presente Regolamento entrerà in vigore come stabilito nell’articolo 60; e
-- (d) nel caso in cui uno Stato non Membro dell’OMS accetti il presente Regolamento, in modo che entri in vigore in base al paragrafo 1 dell’articolo 64.
+- a) nel caso in cui uno Stato abbia rifiutato il presente Regolamento o un emendamento dello stesso ai sensi dell’articolo 61;
+- b) nel caso in cui uno Stato abbia avanzato una riserva, per tale Stato il presente Regolamento o un emendamento dello stesso entra in vigore secondo quanto disposto dall’articolo 62;
+- c) nel caso in cui uno Stato diventi Membro dell’OMS dopo la data di notifica da parte del Direttore generale di cui al paragrafo 1 del presente articolo e non sia ancora parte del presente Regolamento, per cui il presente Regolamento entrerà in vigore come stabilito nell’articolo 60; e
+- d) nel caso in cui uno Stato non Membro dell’OMS accetti il presente Regolamento, in modo che entri in vigore in base al paragrafo 1 dell’articolo 64.
 
-<sup>3.</sup> Nel caso in cui uno Stato non sia in grado di adeguare le proprie disposizioni legislative e amministrative interne nel pieno rispetto del presente Regolamento entro il periodo stabilito nel paragrafo 2 del presente articolo, tale Stato deve presentare al Direttore generale, entro il periodo specificato nel paragrafo 1 del presente articolo, una dichiarazione relativa ai procedimenti in sospeso e portarli a termine entro 12 mesi dall’entrata in vigore del presente Regolamento per tale Stato Parte.
+<sup>3.</sup> Nel caso in cui uno Stato non sia in grado di adeguare le proprie disposizioni legislative e amministrative interne nel pieno rispetto del presente Regolamento o di un emendamento dello stesso entro il periodo stabilito nel paragrafo 2 del presente articolo, a seconda dei casi, tale Stato deve presentare al Direttore generale, entro il periodo specificato nel paragrafo 1 o 1<sup>bis</sup> del presente articolo, una dichiarazione relativa ai procedimenti in sospeso e portarli a termine entro 12 mesi dall’entrata in vigore del presente Regolamento o di un emendamento dello stesso per tale Stato Parte.
 
 ###### Art. 60 Nuovi Stati Membri dell’OMS
 
 Ogni Stato che diventi Membro dell’OMS dopo la data della notifica da parte del Direttore generale di cui al paragrafo 1 dell’articolo 59, e che non sia ancora parte del presente Regolamento, deve comunicare il proprio rifiuto o le proprie riserve al presente Regolamento entro un periodo di 12 mesi dalla data in cui gli è stato notificato da parte del Direttore generale, dopo essere diventato Membro dell’OMS. Salvo che non venga rifiutato, il presente Regolamento entrerà in vigore per tale Stato, ai sensi degli articoli 62 e 63, alla scadenza di tale periodo. In nessun caso il presente Regolamento entrerà in vigore in tale Stato prima di 24 mesi dopo la data di notifica di cui al paragrafo 2 dell’articolo 59.
 
-###### Art. 61 Rifiuto
+###### Art. 61[^8] Rifiuto
 
-Se uno Stato notifica al Direttore generale il proprio rifiuto del presente Regolamento o di un emendamento dello stesso entro il periodo stabilito dal paragrafo 1 dell’articolo 59, tale Regolamento o l’emendamento relativo non entrano in vigore in tale Stato. Qualsiasi accordo o regolamento sanitario internazionale elencato nell’articolo 58 di cui tale Stato faccia già parte rimane in vigore finché tale Stato ne sia interessato.
+Se uno Stato notifica al Direttore generale il proprio rifiuto del presente Regolamento o di un emendamento dello stesso entro il periodo applicabile stabilito dal paragrafo 1 o 1<sup>bis</sup> dell’articolo 59, tale Regolamento o l’emendamento relativo non entrano in vigore in tale Stato. Qualsiasi accordo o regolamento sanitario internazionale elencato nell’articolo 58 di cui tale Stato faccia già parte rimane in vigore finché tale Stato ne sia interessato.
 
-###### Art. 62 Riserve
+###### Art. 62[^9] Riserve
 
-<sup>1.</sup> Gli Stati possono avanzare riserve al presente Regolamento nel rispetto del presente articolo. Tali riserve non devono essere incompatibili con il fine e lo scopo del presente Regolamento.
+<sup>1.</sup> Gli Stati possono avanzare riserve al presente Regolamento o a un emendamento dello stesso nel rispetto del presente articolo. Tali riserve non devono essere incompatibili con il fine e lo scopo del presente Regolamento.
 
-<sup>2.</sup> Le riserve al presente Regolamento devono essere notificate al Direttore generale nel rispetto del paragrafo 1 dell’articolo 59, dell’articolo 60, del paragrafo 1 dell’articolo 63 o del paragrafo 1 dell’articolo 64, a seconda dei casi. Uno Stato non Membro dell’OMS deve notificare al Direttore generale qualsiasi riserva assieme alla notifica della sua accettazione del presente Regolamento. Gli Stati che avanzino riserve devono fornire al Direttore generale le ragioni per tali riserve.
+<sup>2.</sup> Le riserve al presente Regolamento o a un emendamento dello stesso devono essere notificate al Direttore generale nel rispetto dei paragrafi 1 e 1<sup>bis</sup> dell’articolo 59, dell’articolo 60, del paragrafo 1 dell’articolo 63 o del paragrafo 1 dell’articolo 64, a seconda dei casi. Uno Stato non Membro dell’OMS deve notificare al Direttore generale qualsiasi riserva assieme alla notifica della sua accettazione del presente Regolamento. Gli Stati che avanzino riserve devono fornire al Direttore generale le ragioni per tali riserve.
 
-<sup>3.</sup> Un rifiuto di parte del presente Regolamento deve essere considerato come una riserva.
+<sup>3.</sup> Un rifiuto di parte del presente Regolamento o di un emendamento dello stesso deve essere considerato come una riserva.
 
 <sup>4.</sup>
 
 Il Direttore generale deve, nel rispetto del paragrafo 2 dell’articolo 65, dare notifica di ogni riserva ricevuta ai sensi del paragrafo 2 del presente articolo. Il Direttore generale deve:
 
-- (a) se la riserva è stata avanzata prima dell’entrata in vigore del presente Regolamento, richiedere agli Stati Membri che non hanno rifiutato il presente Regolamento di notificargli entro sei mesi qualsiasi obiezione nei confronti di tale riserva; o
-- (b) se la riserva è stata avanzata dopo l’entrata in vigore del presente Regolamento, richiedere agli Stati di notificargli entro sei mesi ogni obiezione nei confronti di tale riserva.
+- a) se la riserva è stata avanzata prima dell’entrata in vigore del presente Regolamento, richiedere agli Stati Membri che non hanno rifiutato il presente Regolamento di notificargli entro sei mesi qualsiasi obiezione nei confronti di tale riserva; o
+- b) se la riserva è stata avanzata dopo l’entrata in vigore del presente Regolamento, richiedere agli Stati di notificargli entro sei mesi qualsiasi obiezione nei confronti di tale riserva; o
+- c) se la riserva è stata avanzata in relazione a un emendamento del presente Regolamento, richiedere agli Stati Parti di notificargli entro tre mesi qualsiasi obiezione nei confronti di tale riserva.
 
-Gli Stati che avanzino obiezioni a una riserva devono fornire al Direttore generale le ragioni per tali obiezioni.
+Gli Stati Parti che avanzino obiezioni a una riserva ad un emendamento devono fornire al Direttore generale le ragioni per tali obiezioni.
 
-<sup>5.</sup> Dopo questo periodo il Direttore generale deve notificare a tutti gli Stati Parti le obiezioni da lui ricevute relativamente alle riserve. Salvo che entro la fine dei sei mesi successivi alla data di notifica di cui al paragrafo 4 del presente articolo una riserva non venga obiettata da un terzo degli Stati di cui al paragrafo 4 del presente articolo, si considera accettata e il presente Regolamento entra in vigore per gli Stati che hanno avanzato la riserva, fatta salva tale riserva.
+<sup>5.</sup> Dopo questo periodo il Direttore generale deve notificare a tutti gli Stati Parti le obiezioni da lui ricevute relativamente alle riserve. Salvo che entro la fine dei sei mesi successivi alla data di notifica di cui al paragrafo 4 del presente articolo una riserva relativa al presente Regolamento non venga obiettata da un terzo degli Stati di cui al paragrafo 4 del presente articolo, la riserva si considera accettata e il presente Regolamento entra in vigore per gli Stati che hanno avanzato la riserva, fatta salva tale riserva. In caso di una riserva relativa a un emendamento del presente Regolamento, a meno che entro la fine dei tre mesi successivi alla data di notifica di cui al paragrafo 4 del presente articolo siano state avanzate obiezioni alla riserva da un terzo degli Stati di cui al paragrafo 4 del presente articolo, la riserva si considera accettata e il presente Regolamento entra in vigore per lo Stato che ha espresso la riserva, fatta salva tale riserva..
 
-<sup>6.</sup> Se almeno un terzo degli Stati di cui al paragrafo 4 del presente articolo avanza obiezioni relativamente alla riserva entro la fine dei sei mesi successivi alla data di notifica di cui al paragrafo 4 del presente articolo, il Direttore generale deve notificare tale situazione allo Stato che ha avanzato la riserva allo scopo di considerare la possibilità di ritirare la riserva entro tre mesi dalla data di notifica da parte del Direttore generale.
+<sup>6.</sup> Se almeno un terzo degli Stati di cui al paragrafo 4 del presente articolo avanza obiezioni relativamente alla riserva al presente Regolamento entro la fine dei sei mesi successivi alla data di notifica di cui al paragrafo 4 del presente articolo o, in caso di una riserva a un emendamento del presente Regolamento, entro la fine dei tre mesi successivi alla data di notifica di cui al paragrafo 4 del presente articolo, il Direttore generale deve notificare tale situazione allo Stato che ha avanzato la riserva allo scopo di considerare la possibilità di ritirare la sua riserva entro tre mesi dalla data di notifica da parte del Direttore generale.
 
 <sup>7.</sup> Lo Stato che avanza la riserva deve continuare ad adempiere gli obblighi derivanti dalla parte oggetto della riserva che lo Stato ha accettato in base a uno qualsiasi degli accordi o regolamenti sanitari internazionali elencati nell’articolo 58.
 
-<sup>8.</sup> Se lo Stato che avanza la riserva non la ritira entro tre mesi dalla data di notifica da parte del Direttore generale di cui al paragrafo 6 del presente articolo, il Direttore generale deve richiedere il parere del Comitato di revisione, se richiesto dallo Stato che avanza la riserva. Il Comitato di revisione deve fornire il proprio parere al Direttore generale il più presto possibile e nel rispetto dell’articolo 50 sull’impatto pratico della riserva sul presente Regolamento.
+<sup>8.</sup> Se lo Stato che avanza la riserva non la ritira entro tre mesi dalla data di notifica da parte del Direttore generale di cui al paragrafo 6 del presente articolo, il Direttore generale deve richiedere il parere del Comitato di revisione, se richiesto dallo Stato che avanza la riserva. Il Comitato di revisione deve fornire il proprio parere al Direttore generale il più presto possibile e nel rispetto dell’articolo 50 sull’impatto pratico della riserva sull’applicazione del presente Regolamento.
 
-<sup>9.</sup> Il Direttore generale deve presentare la riserva e il parere del Comitato di revisione, se applicabile, all’Assemblea mondiale della Sanità affinché vengano presi in esame. Se l’Assemblea mondiale della Sanità, a maggioranza dei voti, avanza obiezioni relativamente alla riserva adducendo la sua incompatibilità con il fine e lo scopo del presente Regolamento, la riserva non deve essere accettata e il presente Regolamento deve entrare in vigore nello Stato che ha avanzato la riserva solo dopo che abbia ritirato la riserva ai sensi dell’articolo 63. Se l’Assemblea mondiale della Sanità accetta la riserva, il presente Regolamento entra in vigore nello Stato che ha avanzato la riserva, fatta salva tale riserva.
+<sup>9.</sup> Il Direttore generale deve presentare la riserva e il parere del Comitato di revisione, se applicabile, all’Assemblea mondiale della Sanità affinché vengano presi in esame. Se l’Assemblea mondiale della Sanità, a maggioranza dei voti, avanza obiezioni relativamente alla riserva adducendo la sua incompatibilità con il fine e lo scopo del presente Regolamento, la riserva non deve essere accettata e il presente Regolamento o un emendamento dello stesso deve entrare in vigore nello Stato che ha avanzato la riserva solo dopo che esso abbia ritirato la riserva ai sensi dell’articolo 63. Se l’Assemblea mondiale della Sanità accetta la riserva, il presente Regolamento o un emendamento dello stesso entra in vigore nello Stato che ha avanzato la riserva, fatta salva tale riserva.
 
-###### Art. 63 Ritiro del rifiuto e della riserva
+###### Art. 63[^10] Ritiro del rifiuto e della riserva
 
-<sup>1.</sup> Un rifiuto opposto in base all’articolo 61 può essere ritirato in qualsiasi momento da uno Stato tramite notifica al Direttore generale. In questi casi, il presente Regolamento entra in vigore in tale Stato al ricevimento della notifica da parte del Direttore generale, tranne nel caso in cui uno Stato ritiri il rifiuto avanzando una riserva; in questo caso il presente Regolamento entra in vigore in base all’articolo 62. In nessun caso il presente Regolamento deve entrare in vigore in tale Stato prima di 24 mesi dalla data di notifica di cui al paragrafo 1 dell’articolo 59.
+<sup>1.</sup> Un rifiuto opposto in base all’articolo 61 può essere ritirato in qualsiasi momento da uno Stato tramite notifica al Direttore generale. In questi casi, il presente Regolamento o un emendamento dello stesso, entra in vigore in tale Stato al ricevimento della notifica da parte del Direttore generale, tranne nel caso in cui uno Stato ritiri il rifiuto avanzando una riserva; in questo caso il presente Regolamento o un emendamento dello stesso, a seconda dei casi, entra in vigore in base all’articolo 62. In nessun caso il presente Regolamento deve entrare in vigore in tale Stato prima di 24 mesi dalla data di notifica di cui al paragrafo 1 dell’articolo 59 e in nessun caso un emendamento del presente Regolamento entra in vigore nei confronti di tale Stato prima di 12 mesi dalla data di notifica di cui al paragrafo 1<sup>bis</sup> dell’articolo 59.
 
 <sup>2.</sup> Qualsiasi riserva può essere ritirata dallo Stato interessato per intero o in parte, in qualsiasi momento, tramite notifica al Direttore generale. In tali casi, il ritiro sarà effettivo dalla data del ricevimento della notifica da parte del Direttore generale.
 
@@ -1053,7 +1054,7 @@ Gli Stati che avanzino obiezioni a una riserva devono fornire al Direttore gener
 
 <sup>2.</sup> Il Direttore generale deve inviare, assieme alla notifica di cui al paragrafo 1 dell’articolo 59, copie certificate del presente Regolamento a tutti i Membri e Membri associati nonché alle altre Parti di un qualsiasi accordo o regolamento sanitario internazionale elencato nell’articolo 58.
 
-<sup>3.</sup> Al momento dell’entrata in vigore del presente Regolamento, il Direttore generale deve consegnare copie certificate dello stesso al Segretario generale delle Nazioni Unite affinché vengano registrate ai sensi dell’articolo 102 dello Statuto delle Nazioni Unite.[^7]
+<sup>3.</sup> Al momento dell’entrata in vigore del presente Regolamento, il Direttore generale deve consegnare copie certificate dello stesso al Segretario generale delle Nazioni Unite affinché vengano registrate ai sensi dell’articolo 102 dello Statuto delle Nazioni Unite.[^11]
 
 Allegato 1
 
@@ -1131,12 +1132,12 @@ Allegato 2
 
 | **Eventi rilevati da un sistema di sorveglianza nazionale (vedere allegato 1)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Un caso di una delle seguenti malattie è insolito o inaspe****t****tato e può avere un grave impatto sulla sanità pubblica, per questo deve essere notificat****o****<sup>ab</sup>****:****–****Vaiolo****–****Poliomielite dovuta a un poliovirus selvaggio****–****Influenza umana causata da un nuovo sottotipo****–****Sindrome respiratoria acuta grave (SARS)** |  |  |  | **Qualsiasi evento di potenzi****a****le interesse sanitario intern****a****zion****a****le, inclusi quelli con causa o fonte sconosci****u****ta e quelli relativi a eventi o malattie diversi da quelli elencati nel riquadro a sinistra e nel riquadro a destra richiedono l’utilizzo dell’algoritmo.** |  |  |  | **Qualsiasi evento relativo <br>alle seguenti malattie deve sempre dete****r****minare <br>l’utilizzo dell’alg****o****ritmo, in quanto tali malattie hanno dimostrato la capacità di causare un grave impatto sanitario e di diffondersi rapid****a****mente a livello internazionale****<sup>b</sup>****:****–****Colera****–****Peste polmonare****–****Febbre gialla****–**Febbri emorragiche <br>**virali (Ebola, Lassa, Marburg)****–****Febbre del Nilo Occide****n****tale (West Nile Fever)****–**Altre malattie di speciale interesse nazionale o regionale, ad esempio dengue, febbre della <br>**Rift Valley e malattia m****e****ningococcica.**[tab] |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  | **L’evento ha un impatto <br>sanitario grave?** |  |  |  |  |  |  |  |  |  |  |
+| **Un caso di una delle seguenti malattie è insolito o inaspettato e può avere un grave impatto sulla sanità pubblica, per questo deve essere notificato****<sup>ab</sup>****:****–****Vaiolo****–****Poliomielite dovuta a un poliovirus selvaggio****–****Influenza umana causata da un nuovo sottotipo****–****Sindrome respiratoria acuta grave (SARS)** |  |  |  | **Qualsiasi evento di potenziale interesse sanitario internazionale, inclusi quelli con causa o fonte sconosciuta e quelli relativi a eventi o malattie diversi da quelli elencati nel riquadro a sinistra e nel riquadro a destra richiedono l’utilizzo dell’algoritmo.** |  |  |  | **Qualsiasi evento relativo****<br>alle seguenti malattie deve sempre determinare****<br>l’utilizzo dell’algoritmo, in quanto tali malattie hanno dimostrato la capacità di causare un grave impatto sanitario e di diffondersi rapidamente a livello internazionale****<sup>b</sup>****:****–****Colera****–****Peste polmonare****–****Febbre gialla****–****Febbri emorragiche****<br>****virali (Ebola, Lassa, Marburg)****–****Febbre del Nilo Occidentale (West Nile Fever)****–****Altre malattie di speciale interesse nazionale o regionale, ad esempio dengue, febbre della****<br>****Rift Valley e malattia meningococcica.**[tab] |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | **L’evento ha un impatto****<br>sanitario grave?** |  |  |  |  |  |  |  |  |  |  |
 |  |  | **L’evento è insolito o inaspettato?** |  |  |  |  | **L’evento è insolito o inaspettato?** |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | **Esiste un rischio significativo <br>di diffusione internazionale?** |  |  |  |  | **Esiste un rischio significativo di diffusione internazionale?** |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  | **Esiste un rischio significativo di <br>restrizi****o****ni al commercio o al traffico internazion****a****li?** |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | **Non notificato in questa <br>fase. Eseguire una nuova valutazione quando <br>si rendano disponibili maggiori informazioni.** |
+|  |  |  |  |  | **Esiste un rischio significativo****<br>di diffusione internazionale?** |  |  |  |  | **Esiste un rischio significativo di diffusione internazionale?** |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | **Esiste un rischio significativo di****<br>restrizioni al commercio o al traffico internazionali?** |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | **Non notificato in questa****<br>fase. Eseguire una nuova valutazione quando****<br>si rendano disponibili maggiori informazioni.** |
 | **Gli eventi devono essere notificati all’OMS ai sensi del Regolamento sanitario internazionale.** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>a</sup> | In base alle definizioni del caso dell’OMS. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>b</sup> | L’elenco delle malattie deve essere utilizzato solamente ai fini del presente Regolamento. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1149,7 +1150,7 @@ L’evento soddisfa almeno due dei seguenti criteri?
 
 |  | **I. L’evento ha un impatto grave sulla sanità pubblica?** |  |
 |---|---|---|
-| **L’evento ha un impatto grave sulla sanità pubbl****i****ca?** | 1. | *Il numero di casi**e/o il numero di decessi per**questo**tipo di evento è elevato per tale luogo, momento o**popolazione?* |
+| **L’evento ha un impatto grave sulla sanità pubblica?** | 1. | *Il numero di casi**e/o il numero di decessi per**questo**tipo di evento è elevato per tale luogo, momento o**popolazione?* |
 |  | 2. | *L**’evento può potenzialmente avere un impatto grave sulla sanità**pubblica?* |
 |  | I seguenti esempi illustrano circostanze che contribuiscono a determinare un impatto grave sulla sanità pubblica: |  |
 |  | ✔ | Eventi causati da un agente patogeno con alto potenziale epidemico (infettività dell’agente, alta letalità, vie di trasmissione multiple o portatori sani). |
@@ -1180,13 +1181,13 @@ L’evento soddisfa almeno due dei seguenti criteri?
 |---|---|
 |  | III. Esiste un rischio significativo di diffusione internazionale? |
 |  | 6. *Esistono prove di un collegamento epidemiologico con eventi simili in altri Stati?* |
-|  | 7. *Esistono fattori che dovrebbero allertare sulla potenziale diffusione oltre<br>fronti**e**ra dell’agente, veicolo o ospite?* I seguenti esempi illustrano circostanze che possono indurre una diffusione internazionale: ✔ In caso di prove attestanti una diffusione a livello locale, un caso indice <br>(o altri casi collegati) con anamnesi entro il mese precedente:– soggetto che ha effettuato un viaggio internazionale in questo periodo<br>(o in un periodo corrispondente al periodo di incubazione in caso di agente patogeno conosciuto); o– soggetto che ha partecipato a un raduno internazionale (pellegrinaggio, evento sportivo, conferenza ecc.); o– soggetto che ha avuto un contatto ravvicinato con un viaggiatore internazionale o una popolazione ad alta mobilità. ✔ Evento causato da una contaminazione ambientale che può potenzialmente diffondersi a livello internazionale. ✔ Evento in un’area a intenso traffico internazionale con una limitata capacità di sanificazione o di rilevamento o decontaminazione ambientale. |
+|  | 7. *Esistono fattori che dovrebbero allertare sulla potenziale diffusione oltre**<br>frontiera dell’agente, veicolo o ospite?* I seguenti esempi illustrano circostanze che possono indurre una diffusione internazionale: ✔ In caso di prove attestanti una diffusione a livello locale, un caso indice <br>(o altri casi collegati) con anamnesi entro il mese precedente:– soggetto che ha effettuato un viaggio internazionale in questo periodo<br>(o in un periodo corrispondente al periodo di incubazione in caso di agente patogeno conosciuto); o– soggetto che ha partecipato a un raduno internazionale (pellegrinaggio, evento sportivo, conferenza ecc.); o– soggetto che ha avuto un contatto ravvicinato con un viaggiatore internazionale o una popolazione ad alta mobilità. ✔ Evento causato da una contaminazione ambientale che può potenzialmente diffondersi a livello internazionale. ✔ Evento in un’area a intenso traffico internazionale con una limitata capacità di sanificazione o di rilevamento o decontaminazione ambientale. |
 |  | Esiste un rischio significativo di diffusione internazionale? Rispondere «sì» se si è risposto «sì» ai precedenti quesiti 6 e 7. |
 
 | Esiste un rischio di restrizioni internazionali? |  |
 |---|---|
 |  | IV. Esiste un rischio significativo di restrizioni al commercio o al traffico internazionali? |
-|  | 8. *In passato, eventi simili hanno determinato restrizioni internazionali al<br>co**m**mercio e/o ai viaggi?* |
+|  | 8. *In passato, eventi simili hanno determinato restrizioni internazionali al**<br>commercio e/o ai viaggi?* |
 |  | 9. *La fonte sospetta o nota corrisponde a prodotti alimentari, acqua o qualsiasi altra merce che possa essere contaminata e che sia stata esportata/importata da altri Stati?* |
 |  | 10. *L’evento si è verificato in concomitanza con un raduno internazionale o in un’area a intenso turismo internazionale**?* |
 |  | 11. *L’evento ha causato richieste di ulteriori informazioni da parte di funzionari esteri o media internazionali?* |
@@ -1236,29 +1237,29 @@ Allegato 3
 
 Allegato al modello di certificato di esenzione dalla sanificazione della nave/certificato di sanificazione della nave
 
-| Aree/strutture/impianti ispezionati |  | Prove riscontrate | Risultati dei <br>campioni | Documenti verificati | Misure di controllo applicate | Data della nuova ispezione | Commenti relativi alle condizioni riscontrate |
-|---|---|---|---|---|---|---|---|
-| Alimenti |  |  |  |  |  |  |  |
-| Origine |  |  |  |  |  |  |  |
-| Conservazione |  |  |  |  |  |  |  |
-| Preparazione |  |  |  |  |  |  |  |
-| Servizio |  |  |  |  |  |  |  |
-| Acqua |  |  |  |  |  |  |  |
-| Origine |  |  |  |  |  |  |  |
-| Conservazione |  |  |  |  |  |  |  |
-| Distribuzione |  |  |  |  |  |  |  |
-| Rifiuti |  |  |  |  |  |  |  |
-| Conservazione |  |  |  |  |  |  |  |
-| Trattamento |  |  |  |  |  |  |  |
-| Smaltimento |  |  |  |  |  |  |  |
-| Piscine/terme |  |  |  |  |  |  |  |
-| Attrezzatura |  |  |  |  |  |  |  |
-| Funzionamento |  |  |  |  |  |  |  |
-| Strutture mediche |  |  |  |  |  |  |  |
-| Attrezzature e dispositivi medici |  |  |  |  |  |  |  |
-| Funzionamento |  |  |  |  |  |  |  |
-| Medicinali |  |  |  |  |  |  |  |
-| Altre aree ispezionate |  |  |  |  |  |  |  |
+| Aree/strutture/<br>impianti ispezionati | Prove riscontrate | Risultati dei <br>campioni | Documenti verificati | Misure di controllo <br>applicate | Data della nuova <br>ispezione | Commenti relativi alle condizioni riscontrate |
+|---|---|---|---|---|---|---|
+| Alimenti |  |  |  |  |  |  |
+| Origine |  |  |  |  |  |  |
+| Conservazione |  |  |  |  |  |  |
+| Preparazione |  |  |  |  |  |  |
+| Servizio |  |  |  |  |  |  |
+| Acqua |  |  |  |  |  |  |
+| Origine |  |  |  |  |  |  |
+| Conservazione |  |  |  |  |  |  |
+| Distribuzione |  |  |  |  |  |  |
+| Rifiuti |  |  |  |  |  |  |
+| Conservazione |  |  |  |  |  |  |
+| Trattamento |  |  |  |  |  |  |
+| Smaltimento |  |  |  |  |  |  |
+| Piscine/terme |  |  |  |  |  |  |
+| Attrezzatura |  |  |  |  |  |  |
+| Funzionamento |  |  |  |  |  |  |
+| Strutture mediche |  |  |  |  |  |  |
+| Attrezzature e dispositivi medici |  |  |  |  |  |  |
+| Funzionamento |  |  |  |  |  |  |
+| Medicinali |  |  |  |  |  |  |
+| Altre aree ispezionate |  |  |  |  |  |  |
 
 Contrassegnare le aree elencate non applicabili con N/A
 
@@ -1487,7 +1488,7 @@ Allegato 9
 
 # Il presente documento è parte della Dichiarazione generale di aeromobile, promulgata dall’Organizzazione dell’aviazione civile internazionale
 
-## Parte sanitaria della Dichiarazione generale di aeromobile[^8]
+## Parte sanitaria della Dichiarazione generale di aeromobile[^12]
 
 Dichiarazione di sanità
 
@@ -1560,6 +1561,7 @@ Campo d’applicazione l’11 agosto 2015
 | Emirati Arabi Uniti |  |  | 15 giugno | 2007 |
 | Eritrea |  |  | 15 giugno | 2007 |
 | Estonia |  |  | 15 giugno | 2007 |
+| Eswatini |  |  | 15 giugno | 2007 |
 | Etiopia |  |  | 15 giugno | 2007 |
 | Figi |  |  | 15 giugno | 2007 |
 | Filippine |  |  | 15 giugno | 2007 |
@@ -1607,7 +1609,7 @@ Campo d’applicazione l’11 agosto 2015
 | Liechtenstein |  |  | 28 marzo | 2012 |
 | Lituania |  |  | 15 giugno | 2007 |
 | Lussemburgo |  |  | 15 giugno | 2007 |
-| Macedonia |  |  | 15 giugno | 2007 |
+| Macedonia del Nord |  |  | 15 giugno | 2007 |
 | Madagascar |  |  | 15 giugno | 2007 |
 | Malawi |  |  | 15 giugno | 2007 |
 | Malaysia |  |  | 15 giugno | 2007 |
@@ -1675,7 +1677,6 @@ Campo d’applicazione l’11 agosto 2015
 | Suriname |  |  | 15 giugno | 2007 |
 | Svezia |  |  | 15 giugno | 2007 |
 | Svizzera |  |  | 15 giugno | 2007 |
-| Swaziland |  |  | 15 giugno | 2007 |
 | Tagikistan |  |  | 15 giugno | 2007 |
 | Tanzania |  |  | 15 giugno | 2007 |
 | Thailandia |  |  | 15 giugno | 2007 |
@@ -1698,14 +1699,22 @@ Campo d’applicazione l’11 agosto 2015
 | Yemen |  |  | 15 giugno | 2007 |
 | Zambia |  |  | 15 giugno | 2007 |
 | Zimbabwe |  |  | 15 giugno | 2007 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazionei ed obiezioni non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione Mondiale della Sanità (OMS): http://www.who.int/csr/ihr/states_parties/fr/index.html oppure ottenuto presso la<br>Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione Mondiale della Sanità (OMS): www.who.int/fr oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dichiarazioni della Presidenza nel nome degli Stati membri dell’Unione europea. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: Revisione totale del R sanitario internazionale del 25 lug. 1969 (RS 0.818.102).
-[^3]: RS 0.810.1; Organizzazione Mondiale della Sanità.
-[^4]: RS 0.120
+Emendamenti agli articoli 55, 59, 61, 62 e 63 del Regolamento sanitario internazionale del 28 maggio 2022
+
+In conformità con l’articolo 61 del Regolamento sanitario internazionale, i seguenti Stati contraenti hanno informato il Segretario generale dell'OMS di rifiutare i presenti emendamenti: Iran, Nuova Zelanda, Paesi Bassi e Slovacchia.
+
+[^1]: Revisione totale del R sanitario internazionale del 25 lug. 1969 (RS 0.818.102).
+[^2]: RS 0.810.1; Organizzazione Mondiale della Sanità.
+[^3]: RS 0.120
+[^4]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
 [^5]: RS 0.818.101
 [^6]: RS 0.818.102
-[^7]: RS 0.120
-[^8]: Il documento può essere consultato in versione integrale (solo in lingua francese) all’indirizzo dell’Organizzazione dell’aviazione civile internazionale, Direzione della navigazione aerea (ANB), Sezione della medicina aeronautica (MED): http://www.icao.int/icao/fr/med/guidelines_f.htm.
+[^7]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
+[^8]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
+[^9]: Nuovo testo giusta l’emendamento del 28 mag. 2022, in vigore dal 31 mag. 2024 (RU 2024 329).
+[^10]: Nuovo testo giusta l’em. adottato alla settantacinquesima Assemblea mondiale della Sanità il 28 mag. 2020, in vigore dal 31 mag. 2024 (RU 2024 329).
+[^11]: RS 0.120
+[^12]: Il documento può essere consultato in versione integrale (solo in lingua francese) all’indirizzo dell’Organizzazione dell’aviazione civile internazionale, Direzione della navigazione aerea (ANB), Sezione della medicina aeronautica (MED): https://www.icao.int/safety/aviation-medicine/Pages/default.aspx
