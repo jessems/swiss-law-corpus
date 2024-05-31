@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "178.710"
 title: "Verordnung über die öffentliche Beurkundung"
 lang: "de"
-version: "2021-11-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/178.710/versions/1957/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/178.710/versions/2277/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1248"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die öffentliche Beurkundung \*
 
-vom 01.06.1951 (Stand 01.11.2021)
+vom 01.06.1951 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -30,8 +30,8 @@ beschliesst:
 <sup>1</sup> Urkundspersonen sind:
 
 - a) die Grundbuchverwalter[^1] und ihre Stellvertreter;
-- b) \* die Leiter der für das Erbschaftswesen zuständigen Stellen und ihre Stellvertreter;
-- c) der Handelsregisterführer und seine Stellvertreter;
+- b) \* der Leiter der für das Erbschaftswesen zuständigen Stelle und seine Stellvertreter;
+- c) \* der Leiter der für das Handelsregister zuständigen Stelle und seine Stellvertreter;
 - d) die von der Standeskommission ermächtigten Personen.
 
 ###### Art. 1a \*
@@ -52,17 +52,17 @@ beschliesst:
 
 ###### Art. 1c \*
 
-<sup>1</sup> Der Grundbuchverwalter von Appenzell und der Leiter der für das Erbschaftswesen zuständigen Stelle von Appenzell nehmen öffentliche Beurkundungen im inneren Landesteil vor, der Grundbuchverwalter von Oberegg und der Leiter der für das Erbschaftswesen zuständigen Stelle von Oberegg im Bezirk Oberegg. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Die anderen Urkundspersonen dürfen öffentliche Beurkundungen im ganzen Kantonsgebiet vornehmen.
+<sup>2</sup> … \*
 
 ###### Art. 1d \*
 
 <sup>1</sup> Für die öffentliche Beurkundung sind zuständig:
 
 - a) die Grundbuchverwalter und ihre Stellvertreter in sämtlichen zivilrechtlichen Angelegenheiten;
-- b) \* die Leiter der für das Erbschaftswesen zuständigen Stellen und ihre Stellvertreter im Ehegüter- und Erbrecht, im Vermögensrecht von eingetragenen Partnern, im Erwachsenenschutzrecht und für Verpfründungsverträge;
-- c) der Handelsregisterführer und seine Stellvertreter in Handelsregistersachen;
+- b) \* der Leiter der für das Erbschaftswesen zuständigen Stelle und seine Stellvertreter im Ehegüter- und Erbrecht, im Vermögensrecht von eingetragenen Partnern, im Erwachsenenschutzrecht und für Verpfründungsverträge;
+- c) \* der Leiter der für das Handelsregisterwesen zuständigen Stelle und seine Stellvertreter in Handelsregistersachen;
 - d) die ermächtigten Rechtsanwälte in sämtlichen zivilrechtlichen Angelegenheiten, ausser in Grundbuchsachen;
 - e) die Mitarbeitenden der kantonalen Verwaltung in ihrem Tätigkeitsgebiet gemäss Ermächtigungsbeschluss der Standeskommission.
 
@@ -130,7 +130,7 @@ beschliesst:
 
 <sup>3</sup> Die entsprechende Beurkundungsformel kann vor oder nach den Parteiunterschriften stehen.
 
-<sup>4</sup> Die Urkundsperson kann die Niederschrift der Urkunde einem Angestellten übertragen und dieser auch mit der Verlesung von Urkunden über Rechtsgeschäfte über dingliche Rechte an Grundstücken und Verträgen über Errichtung oder Abänderung von Grundpfandrechten (Art. 8 Abs. 2 und 3) beauftragen.
+<sup>4</sup> Die Urkundsperson kann die Niederschrift der Urkunde einem Angestellten übertragen und diesen auch mit der Verlesung von Urkunden über Rechtsgeschäfte über dingliche Rechte an Grundstücken und Verträgen über Errichtung oder Abänderung von Grundpfandrechten (Art. 8 Abs. 2 und Abs. 3) beauftragen. \*
 
 ###### Art. 8
 
@@ -221,6 +221,13 @@ cGS -
 | 25.10.2021 | 01.11.2021 | Art. 1 Abs. 1, b) | geändert | 2021-35 |
 | 25.10.2021 | 01.11.2021 | Art. 1c Abs. 1 | geändert | 2021-35 |
 | 25.10.2021 | 01.11.2021 | Art. 1d Abs. 1, b) | geändert | 2021-35 |
+| 05.02.2024 | 01.06.2024 | Art. 1 Abs. 1, b) | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 1 Abs. 1, c) | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 1c Abs. 1 | aufgehoben | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 1c Abs. 2 | aufgehoben | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 1d Abs. 1, b) | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 1d Abs. 1, c) | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 7 Abs. 4 | geändert | 2024-11 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -239,17 +246,24 @@ cGS -
 | Art. 1 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 1 | 06.02.2017 | 01.01.2013 | geändert | - |
 | Art. 1 Abs. 1, b) | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
+| Art. 1 Abs. 1, b) | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 1 Abs. 1, c) | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 | Art. 1a | 06.02.2017 | 01.01.2013 | eingefügt | - |
 | Art. 1b | 06.02.2017 | 01.01.2013 | eingefügt | - |
 | Art. 1c | 06.02.2017 | 01.01.2013 | eingefügt | - |
 | Art. 1c Abs. 1 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
+| Art. 1c Abs. 1 | 05.02.2024 | 01.06.2024 | aufgehoben | 2024-11 |
+| Art. 1c Abs. 2 | 05.02.2024 | 01.06.2024 | aufgehoben | 2024-11 |
 | Art. 1d | 06.02.2017 | 01.01.2013 | eingefügt | - |
 | Art. 1d Abs. 1, b) | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
+| Art. 1d Abs. 1, b) | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 1d Abs. 1, c) | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 | Art. 1e | 06.02.2017 | 01.01.2013 | eingefügt | - |
 | Art. 3 | 15.06.1987 | 15.06.1987 | geändert | - |
 | Art. 3 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 4 Abs. 3 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 4 Abs. 3 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 7 Abs. 4 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 | Art. 10 Abs. 1 | 23.06.2003 | 23.06.2003 | geändert | - |
 | Art. 10 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 11 Abs. 1 | 23.06.2003 | 23.06.2003 | geändert | - |
