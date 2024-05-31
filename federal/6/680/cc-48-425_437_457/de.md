@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20220101/de/xml/fedlex-data-admin-ch-eli-cc-48-425_437_457-20220101-de-xml-4.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20240601/de/xml/fedlex-data-admin-ch-eli-cc-48-425_437_457-20240601-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz<br>über die gebrannten Wasser
 
-(Alkoholgesetz, AlkG)**<sup>[^1]</sup>**
+(Alkoholgesetz, AlkG)<sup>[^1]</sup>
 
-vom 21. Juni 1932 (Stand am 1. Januar 2022)
+vom 21. Juni 1932 (Stand am 1. Juni 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -26,23 +26,23 @@ beschliesst:
 
 # Erster Abschnitt: Allgemeine Bestimmungen
 
-## I. Geltungsbereich des <br>Gesetzes
+## I. Geltungsbereich des Gesetzes
 
 ###### Art. 1
 
 Den Vorschriften dieses Gesetzes sind unterstellt die Herstellung gebrannter Wasser, ihre Reinigung, ihre Einfuhr, Ausfuhr und Durchfuhr, ihr Verkauf und ihre fiskalische Belastung. Vorbehalten bleibt die Gesetzgebung über das Zollwesen und den Verkehr mit Lebensmitteln und Gebrauchsgegenständen, soweit nicht dieses Gesetz davon abweichende Bestimmungen aufstellt.
 
-## II. Begriffs-<br>umschreibung
+## II. Begriffsumschreibung
 
 ###### Art. 2
 
-<sup>1</sup> Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt der Äthylalkohol in jeder Form und ohne Rücksicht auf die Art seiner Herstellung.
+<sup>1</sup> Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt der Ethylalkohol in jeder Form und ohne Rücksicht auf die Art seiner Herstellung.
 
 <sup>2</sup> Die ausschliesslich durch Vergärung gewonnenen alkoholischen Erzeugnisse sind, unter Vorbehalt der Vorschrift in Absatz 3, den Bestimmungen dieses Gesetzes nicht unterworfen, sofern ihr Alkoholgehalt 15 Volumenprozente, bei Naturweinen aus frischen Weintrauben 18 Volumenprozente nicht übersteigt.[^5]
 
 <sup>3</sup> Auf Erzeugnisse, die neben andern Stoffen gebrannte Wasser enthalten, werden die Bestimmungen dieses Gesetzes entsprechend angewendet.
 
-<sup>4</sup> Jede andere Alkoholart, die zu Trinkzwecken dienen kann und den Äthylalkohol zu ersetzen vermag, wird durch Verordnung des Bundesrates diesem Gesetz unterstellt.
+<sup>4</sup> Jede andere Alkoholart, die zu Trinkzwecken dienen kann und den Ethylalkohol zu ersetzen vermag, wird durch Verordnung des Bundesrates diesem Gesetz unterstellt.
 
 # Zweiter Abschnitt: Herstellung gebrannter Wasser im Inland
 
@@ -113,7 +113,7 @@ Die Konzessionen ohne Übernahmerecht werden erteilt:[^12]
 
 <sup>3</sup> Werden Konzessionsbedingungen nicht eingehalten oder fällt eine Voraussetzung der Konzessionserteilung weg, so kann das BAZG die Konzession nach Anhörung des Inhabers vor Ablauf der Konzessionsdauer entziehen.
 
-<sup>4</sup> ...[^14]
+<sup>4</sup> …[^14]
 
 ### 3. Kontrolle
 
@@ -167,7 +167,7 @@ Die Konzessionen ohne Übernahmerecht werden erteilt:[^12]
 
 <sup>3</sup> Die Preise für gebrannte Wasser, welche das BAZG zur Marktentlastung übernimmt, werden nach der Menge gestaffelt festgesetzt. Sie müssen tiefer sein als die nach Absatz 2 festgesetzten Preise.[^23]
 
-<sup>4–5</sup> ...[^24]
+<sup>4–5</sup> …[^24]
 
 <sup>6</sup> Der den Industriebrennereien und Alkoholfabriken zu bezahlende Übernahmepreis soll in der Regel den mittleren Einstandskosten des vom BAZG eingeführten Auslandethanols gleicher Qualität entsprechen. Dabei können die nachgewiesenen Herstellungskosten einschliesslich Verzinsung und Abschreibung des Anlagekapitals angemessen berücksichtigt werden.[^25]
 
@@ -187,9 +187,9 @@ Die Konzessionen ohne Übernahmerecht werden erteilt:[^12]
 
 <sup>3</sup> Die aus inländischen Rohstoffen hergestellten Erzeugnisse der Spezialitätenbrennereien unterliegen der Besteuerung gemäss den Artikeln 20–23.
 
-<sup>4</sup> ...[^28]
+<sup>4</sup> …[^28]
 
-<sup>5</sup> ...[^29]
+<sup>5</sup> …[^29]
 
 #### b. Lohnbrennerei
 
@@ -201,7 +201,7 @@ Die Konzessionen ohne Übernahmerecht werden erteilt:[^12]
 
 <sup>3</sup> Das Brennerzeugnis ist dem Auftraggeber auszuhändigen.[^30]
 
-<sup>4</sup> ...[^31]
+<sup>4</sup> …[^31]
 
 ## III. Hausbrennerei
 
@@ -213,15 +213,15 @@ Die Konzessionen ohne Übernahmerecht werden erteilt:[^12]
 
 <sup>2</sup> Das BAZG kann Hausbrennern, die durch Hagel oder andere Naturschäden einen erheblichen Ausfall an Eigengewächs erlitten haben, auf die Dauer eines Brennjahres eine Konzession zum Brennen eigener und zugekaufter Rohstoffe erteilen, ohne dass deshalb das Recht auf den steuerfreien Eigenbedarf gemäss Artikel 16 verloren geht.
 
-<sup>3</sup> ...[^33]
+<sup>3</sup> …[^33]
 
-<sup>4</sup> ...[^34]
+<sup>4</sup> …[^34]
 
 <sup>5</sup> Die Brennereianlage kann in der Regel nur zusammen mit der Liegenschaft ihres Standortes (Brennereiliegenschaft) auf Dritte übertragen werden. Wird die Brennereiliegenschaft zerstückelt, so darf die Hausbrennerei nur auf dem Teil weiterbetrieben werden, auf welchem sie bisher bestand.
 
 <sup>6</sup> Die Brennapparate oder ‑anlagen dürfen nur mit Bewilligung des BAZG ersetzt, anders als in Verbindung mit der Liegenschaft übertragen oder so umgeändert werden, dass sich eine Erhöhung der Leistungsfähigkeit ergibt. In der Bewilligung kann vorgeschrieben werden, auf welche Weise der Ersatz oder die Umänderung vorzunehmen ist.
 
-<sup>7</sup> ...[^35]
+<sup>7</sup> …[^35]
 
 ### 2. Aufsicht
 
@@ -286,7 +286,7 @@ Die Steuer ist zu entrichten:
 - a. vom Inhaber der konzessionierten Spezialitätenbrennerei (Art. 12);
 - b. vom Hausbrenner (Art. 18 Abs. 2) oder vom Brennauftraggeber (Art. 19).
 
-<sup>3</sup> ...[^41]
+<sup>3</sup> …[^41]
 
 ### 2. Veranlagung
 
@@ -322,7 +322,7 @@ Die Steuer ist zu entrichten:
 
 <sup>4</sup> Der Zeitpunkt der Fälligkeit der Steuer wird durch das BAZG festgesetzt.
 
-## Va. Besteuerung von alkoholhaltigen <br>Erzeugnissen <br>zu Trink- und <br>Genusszwecken
+## Va. Besteuerung von alkoholhaltigen Erzeugnissen zu Trink- und Genusszwecken
 
 ###### Art. 23<sup>bis</sup>[^47]
 
@@ -346,7 +346,7 @@ Die Steuer wird um 50 Prozent ermässigt für:
 
 <sup>3</sup> Der Bundesrat regelt die Steuerpflicht sowie die Rückerstattung oder Anrechnung der fiskalischen Belastung, die aufgrund dieses Gesetzes auf den Ausgangsstoffen erhoben worden ist.
 
-## VI. ...
+## VI. …
 
 ###### Art. 24[^51]
 
@@ -360,7 +360,7 @@ Das BAZG kann anordnen, dass Brennereieinrichtungen, die nicht mehr konzessionsb
 
 # Dritter Abschnitt: Einfuhr, Ausfuhr und Durchfuhr gebrannter Wasser
 
-## I. ...
+## I. …
 
 ###### Art. 27[^54]
 
@@ -380,7 +380,7 @@ Auf gebrannten Wassern ist bei der Einfuhr eine Steuer zu entrichten; sie entspr
 
 Alkoholhaltige Esswaren werden nach dem Ansatz des darin enthaltenen alkoholischen Erzeugnisses besteuert. Im Übrigen richten sich die Steuern auf der Einfuhr von alkoholhaltigen Erzeugnissen zu Trink- und Genusszwecken nach Artikel 23<sup>bis</sup>.
 
-#### c. ...
+#### c. …
 
 ###### Art. 30[^57]
 
@@ -426,7 +426,7 @@ Der Inhaber der Bewilligung darf unversteuertes, nicht denaturiertes Ethanol:
 
 <sup>3</sup> Er regelt die Voraussetzungen, unter denen ein Steuerlager bewilligt werden kann und zu betreiben ist.
 
-## III. ...
+## III. …
 
 ### 4. Kontrolle
 
@@ -450,7 +450,7 @@ Der Inhaber der Bewilligung darf unversteuertes, nicht denaturiertes Ethanol:
 
 <sup>5</sup> Die Durchfuhr von Alkohol und alkoholhaltigen Erzeugnissen unterliegt keiner fiskalischen Belastung im Sinne dieses Gesetzes. Für die Sicherstellung der in diesem Gesetz vorgesehenen Abgaben gelten die Bestimmungen der Zollgesetzgebung.[^65]
 
-# Vierter Abschnitt: ...
+# Vierter Abschnitt: …
 
 ###### Art. 37[^66]
 
@@ -470,23 +470,23 @@ Der Inhaber der Bewilligung darf unversteuertes, nicht denaturiertes Ethanol:
 
 <sup>4</sup> Jeder andere Handel, einschliesslich des Ausschankes, gilt als Kleinhandel.
 
-## II. ...
+## II. …
 
 ###### Art. 39a[^70]
 
-## III. ...
+## III. …
 
 ###### Art. 40[^71]
 
-<sup>1</sup> ...[^72]
+<sup>1</sup> …[^72]
 
-<sup>2</sup> ...[^73]
+<sup>2</sup> …[^73]
 
-<sup>3</sup> ...[^74]
+<sup>3</sup> …[^74]
 
-<sup>3bis</sup> ...[^75]
+<sup>3bis</sup> …[^75]
 
-<sup>4</sup> und <sup>5</sup>...[^76]
+<sup>4 und <sup>5</sup></sup> …[^76]
 
 ###### Art. 40a[^77]
 
@@ -525,7 +525,7 @@ Der Inhaber der Bewilligung darf unversteuertes, nicht denaturiertes Ethanol:
 
 <sup>3</sup> Zum Kleinhandel mit gebrannten Wassern können zugelassen werden Produzenten gebrannter Wasser[^80], Betriebe des Gastgewerbes, einschliesslich der Verpflegungsdienste in Flugzeugen, Zügen und auf Schiffen, Betriebe des Wein- und Spirituosenhandels, Zollfreiläden, Apotheken und Drogerien sowie Geschäfte mit einem breiten Sortiment an Lebensmitteln, das auch alkoholfreie Getränke umfasst.
 
-<sup>4</sup> ...[^81]
+<sup>4</sup> …[^81]
 
 <sup>5</sup> Die Befugnis der Kantone, den Kleinhandel weiteren durch das öffentliche Wohl geforderten Beschränkungen zu unterwerfen, bleibt vorbehalten.
 
@@ -539,7 +539,7 @@ Der Inhaber der Bewilligung darf unversteuertes, nicht denaturiertes Ethanol:
 
 Wer Handel mit gebrannten Wassern betreibt, muss den zuständigen Kontrollorganen den Zutritt zu den Geschäfts- und Lagerräumen gestatten, ihnen jegliche erforderliche Auskunft erteilen, die Vorräte vorzeigen und Einsicht in die Geschäftsbücher und Belege gewähren.
 
-## VI. Beschränkung der <br>Werbung
+## VI. Beschränkung der Werbung
 
 ###### Art. 42b[^84]
 
@@ -694,7 +694,7 @@ Verfügungen gestützt auf Artikel 42*b* können ohne Einsprache innert 30 Tagen
 
 ## A. Widerhandlungen
 
-### I. Gegen die <br>Hoheitsrechte <br>des Bundes
+### I. Gegen die Hoheitsrechte des Bundes
 
 #### 1. Verletzung der Hoheitsrechte
 
@@ -741,7 +741,7 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>6</sup> Die Absätze 1–5 finden nur Anwendung, sofern nicht die Strafbestimmung von Artikel 14 VStrR[^103] zutrifft.
 
-### III. ...
+### III. …
 
 ###### Art. 55[^104]
 
@@ -754,7 +754,7 @@ Wer gebrannte Wasser erwirbt, sich schenken lässt, zum Pfand oder sonst wie in 
 - a. die gebrannten Wasser unbefugterweise hergestellt oder gereinigt worden sind; oder
 - b. die auf ihnen geschuldete Fiskalabgabe hinterzogen worden ist.
 
-### V. Missachtung der Handels- <br>und Werbevorschriften
+### V. Missachtung der Handels- und Werbevorschriften
 
 ###### Art. 57[^106]
 
@@ -773,7 +773,7 @@ Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>5</sup> Der Erlass von Strafbestimmungen wegen Widerhandlungen gegen die Vorschriften des Artikels 41*a* Absätze 1 und 2 sowie die Verfolgung und die Beurteilung dieser Widerhandlungen und der im kantonalen Kleinhandel begangenen Verletzungen der Handelsverbote nach Artikel 41 sind Sache der Kantone.
 
-### VI. Andere<br>Widerhandlungen
+### VI. Andere Widerhandlungen
 
 ###### Art. 58
 
@@ -843,7 +843,7 @@ Wer dem BAZG durch eine Widerhandlung in anderer Weise einen Vermögensschaden z
 
 <sup>1</sup> Die in diesem Gesetze vorgesehenen Abgaben werden mit ihrer Festsetzung vollstreckbar. Die Zahlungspflicht geht auf die Erben des Pflichtigen über, auch wenn die Abgabe noch nicht festgesetzt ist. Die Erben haften solidarisch für die Abgaben, jedoch nicht über den Betrag des Nachlasses hinaus. Ihnen stehen die nämlichen Beschwerden zu wie dem Erblasser.
 
-<sup>2</sup> ...[^122]
+<sup>2</sup> …[^122]
 
 ## II. Schuldbetreibung<sup>[^123]</sup>
 
@@ -853,7 +853,7 @@ Wer dem BAZG durch eine Widerhandlung in anderer Weise einen Vermögensschaden z
 
 <sup>2</sup> Die rechtskräftig gewordenen Verfügungen und Entscheide der Verwaltungsbehörden, die eine Forderung feststellen, stehen einem vollstreckbaren gerichtlichen Urteil im Sinne des Artikels 80 des Schuldbetreibungs- und Konkursgesetzes (SchKG)[^124] gleich.
 
-<sup>3</sup> ...[^125]
+<sup>3</sup> …[^125]
 
 ## III. Sicherstellungsverfügung
 
@@ -877,11 +877,11 @@ Das BAZG kann Steuern und sonstige Geldforderungen, unabhängig davon, ob sie re
 
 <sup>5</sup> Die Beschwerde gegen eine Sicherstellungsverfügung hat keine aufschiebende Wirkung.
 
-## IV. ...
+## IV. …
 
 ###### Art. 68[^128]
 
-## V. Rückforderung. <br>Nachforderung. Stundung. Erlass
+## V. Rückforderung. Nachforderung. Stundung. Erlass
 
 ###### Art. 69
 
@@ -909,43 +909,31 @@ Das BAZG kann Steuern und sonstige Geldforderungen, unabhängig davon, ob sie re
 
 <sup>2</sup> Das Eidgenössische Finanzdepartement stellt dem Bundesrat Antrag und vollzieht dessen Beschlüsse.[^132] Es überwacht die Amtsführung des BAZG und erlässt die ihm durch dieses Gesetz übertragenen Verfügungen und Entscheidungen.
 
-### 2. EAV
+### 2. BAZG und Bundesamt für Landwirtschaft
 
-###### Art. 71
+###### Art. 71[^133]
 
-<sup>1</sup> Die aus der Durchführung der Alkoholgesetzgebung sich ergebenden Geschäfte werden durch die EAV besorgt. Sie hat das Recht der Persönlichkeit.
+<sup>1</sup> Das BAZG ist um die Geschäfte besorgt, die sich aus der Durchführung der Alkoholgesetzgebung ergeben.
 
-<sup>1bis</sup> Die aus der brennlosen Verwendung von Brennereirohstoffen sich ergebenden Geschäfte werden durch das Bundesamt für Landwirtschaft besorgt.[^133]
-
-<sup>2</sup> Die Beamten und Angestellten der EAV unterstehen dem Beamtengesetz vom 30. Juni 1927[^134].[^135]
-
-<sup>3</sup> Die EAV hat eine eigene Rechnung zu führen. Der Bund hat der EAV die zur Durchführung dieses Gesetzes erforderlichen Summen vorzuschiessen.[^136]
-
-<sup>4</sup> Die EAV ist von jeder Besteuerung durch Bund, Kantone oder Gemeinden befreit, soweit es sich nicht um Steuern für Grundeigentum handelt, das mit dem Geschäftsbetrieb der EAV keine unmittelbaren Beziehungen hat.
-
-<sup>5</sup> ...[^137]
-
-<sup>6</sup> Für die Ausübung der Kontrolle der konzessionspflichtigen Brennereien und der Aufsicht über die Hausbrennerei, für die Übernahme gebrannter Wasser oder die Mitwirkung dabei sowie für die Veranlagung und Erhebung der Steuer auf Spezialitätenbrand werden von der EAV örtliche Brennereiaufsichtstellen geschaffen. Der Bundesrat wird die Aufgabe und die Verantwortlichkeit dieser Organe sowie die Entschädigung für ihren Mühewalt festsetzen. Die Kosten trägt die EAV.
-
-<sup>7</sup> ...[^138]
+<sup>2</sup> Das Bundesamt für Landwirtschaft ist um die Geschäfte besorgt, die sich aus der brennlosen Verwendung von Brennereirohstoffen ergeben.
 
 ### 3. Ethanolregister
 
-###### Art. 72[^139]
+###### Art. 72[^134]
 
 Das BAZG führt ein öffentliches Register der Inhaber von Bewilligungen nach den Artikeln 32 und 34.
 
-### 4. Mitwirkung anderer<br>Behörden
+### 4. Mitwirkung anderer Behörden
 
 ###### Art. 73
 
-<sup>1</sup> Der Bundesrat kann mit der Durchführung bestimmter Aufgaben auch andere Verwaltungsabteilungen des Bundes sowie die Behörden der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge fest, welche das BAZG dafür zu leisten hat. ...[^140].[^141]
+<sup>1</sup> Der Bundesrat kann mit der Durchführung bestimmter Aufgaben auch andere Verwaltungsabteilungen des Bundes sowie die Behörden der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge fest, welche das BAZG dafür zu leisten hat. …[^135].[^136]
 
 <sup>2</sup> Überdies haben die Amtsstellen des Bundes, der Kantone, Bezirke, Kreise und Gemeinden im Rahmen ihres Wirkungskreises das BAZG bei der Durchführung ihrer Aufgaben zu unterstützen. Insbesondere haben sie Widerhandlungen, die ihnen amtlich zur Kenntnis gelangen, dem BAZG anzuzeigen und diesem bei der Feststellung des Tatbestandes und der Verfolgung des Täters beizustehen.
 
-## II. ...
+## II. …
 
-###### Art. 74[^142]
+###### Art. 74[^137]
 
 ## III. Geheimhaltungspflicht
 
@@ -959,17 +947,17 @@ Die Beamten und Angestellten des Bundes sowie alle andern mit der Durchführung 
 
 ###### Art. 76
 
-<sup>1</sup> Alle aus der Alkoholgesetzgebung des Bundes herrührenden Rechte und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. ...[^143]
+<sup>1</sup> Alle aus der Alkoholgesetzgebung des Bundes herrührenden Rechte und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. …[^138]
 
-<sup>2</sup> Die aus der Anwendung von Artikel 18 des Bundesgesetzes vom 23. Dezember 1886[^144] betreffend gebrannte Wasser und die seither durch Abfindung von Losbrennereien entstandenen Rechtsverhältnisse bleiben bestehen.
+<sup>2</sup> Die aus der Anwendung von Artikel 18 des Bundesgesetzes vom 23. Dezember 1886[^139] betreffend gebrannte Wasser und die seither durch Abfindung von Losbrennereien entstandenen Rechtsverhältnisse bleiben bestehen.
 
-<sup>3</sup> Für die Durchführung der behördlichen Obliegenheiten gilt vom Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene Verfahren. ...[^145]
+<sup>3</sup> Für die Durchführung der behördlichen Obliegenheiten gilt vom Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene Verfahren. …[^140]
 
-<sup>4</sup> Beim Inkrafttreten dieses Gesetzes werden die verfügbaren Reserven der EAV gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900[^146] über gebrannte Wasser unter die Kantone verteilt. Der Betrag wird durch Bundesbeschluss festgesetzt. Das übrige Vermögen gilt als Betriebsfonds der EAV.
+<sup>4</sup> Beim Inkrafttreten dieses Gesetzes werden die verfügbaren Reserven der Eidgenössischen Alkoholverwaltung (EAV) gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900[^141] über gebrannte Wasser unter die Kantone verteilt. Der Betrag wird durch Bundesbeschluss festgesetzt. Das übrige Vermögen gilt als Betriebsfonds der EAV.
 
-## Ia. Übergangsbestimmungen <br>zur Änderung <br>vom <br>4. Oktober 1996
+## Ia. Übergangsbestimmungen zur Änderung vom 4. Oktober 1996
 
-###### Art. 76a[^147]
+###### Art. 76a[^142]
 
 <sup>1</sup> Bis zur Einführung eines einheitlichen Steuersatzes für die im Inland produzierten gebrannten Wasser kann der Bundesrat für Kernobstbrand einen gegenüber Spezialitätenbrand höheren Steuersatz festlegen.
 
@@ -977,13 +965,17 @@ Die Beamten und Angestellten des Bundes sowie alle andern mit der Durchführung 
 
 ## Ib. Übergangsbestimmungen zur Änderung vom 30. September 2016
 
-### 1. ...
+### 1. Aufhebung der EAV
 
-###### Art. 76b[^148]
+###### Art. 76b[^143]
+
+<sup>1</sup> Die EAV wird aufgelöst. Ihre Rechtspersönlichkeit erlischt.
+
+<sup>2</sup> Mit der Aufhebung der Rechtspersönlichkeit der EAV gehen sämtliche Rechte und Pflichten sowie die damit verbundenen Verträge auf den Bund über.
 
 ### 2. Privatisierung des Profitcenters Alcosuisse der EAV
 
-###### Art. 76c[^149]
+###### Art. 76c[^144]
 
 <sup>1</sup> Der Bundesrat überführt die dem Profitcenter zugeordneten Teile der EAV in die «alcosuisse ag» und veräussert die Beteiligungen der EAV an der «alcosuisse ag» spätestens 18 Monate nach der Überführung.
 
@@ -997,7 +989,7 @@ Der Bundesrat regelt die Einzelheiten und fasst die für die Überführung und d
 - d. genehmigt er mit der Inkraftsetzung von Artikel 76*b* die letzte Rechnung und den letzten Geschäftsbericht der EAV, regelt die Übertragung der verbleibenden Rechte und Pflichten sowie der damit verbundenen Verträge auf den Bund und passt die Staatsrechnung des Bundes an;
 - e. kann er Vermögenswerte, die nicht in die «alcosuisse ag» überführt werden, direkt auf Dritte übertragen.
 
-<sup>3</sup> Auf die Überführung nach Absatz 1 sind die Bestimmungen des Fusionsgesetzes vom 3. Oktober 2003[^150] nicht anwendbar. Von der Überführung betroffene privatrechtliche Rechtsverhältnisse werden dadurch nicht verändert.
+<sup>3</sup> Auf die Überführung nach Absatz 1 sind die Bestimmungen des Fusionsgesetzes vom 3. Oktober 2003[^145] nicht anwendbar. Von der Überführung betroffene privatrechtliche Rechtsverhältnisse werden dadurch nicht verändert.
 
 <sup>4</sup> Die Rechtsgeschäfte nach den Absätzen 1 und 2 Buchstabe e sowie nach Artikel 76*b* Absatz 2 sind von jeglichen direkten und indirekten Steuern des Bundes, der Kantone und der Gemeinden befreit.
 
@@ -1007,13 +999,13 @@ Der Bundesrat regelt die Einzelheiten und fasst die für die Überführung und d
 
 ### 3. Überführung öffentlich-rechtlicher in privatrechtliche Arbeitsverhältnisse
 
-###### Art. 76d[^151]
+###### Art. 76d[^146]
 
 <sup>1</sup> Die öffentlich-rechtlichen Arbeitsverhältnisse des Personals des Profitcenters gehen mit dem Tag der Betriebsübernahme auf die «alcosuisse ag» über, sofern sie im Zeitpunkt der Übernahme nicht gekündigt sind. Sie werden mit der Übernahme zu privatrechtlichen Arbeitsverhältnissen und unterstehen den personalrechtlichen Bestimmungen, die auf die neue Arbeitgeberin anwendbar sind.
 
 <sup>2</sup> Während eines Jahres nach der Übernahme besteht Anspruch auf den bisherigen Lohn. Die neuen Arbeitsverträge können durch die neue Arbeitgeberin frühestens nach Ablauf eines Jahres aufgelöst werden.
 
-<sup>3</sup> Die vor der Übernahme des Arbeitsverhältnisses bei der EAV und bei Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe a Bundespersonalgesetz vom 24. März 2000[^152] ununterbrochen geleisteten Dienstjahre werden angerechnet.
+<sup>3</sup> Die vor der Übernahme des Arbeitsverhältnisses bei der EAV und bei Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe a Bundespersonalgesetz vom 24. März 2000[^147] ununterbrochen geleisteten Dienstjahre werden angerechnet.
 
 <sup>4</sup> Die übrigen im Zeitpunkt der Aufhebung der Rechtspersönlichkeit der EAV nicht gekündigten öffentlich-rechtlichen Arbeitsverhältnisse gehen auf die übernehmende Verwaltungseinheit des Bundes über.
 
@@ -1021,13 +1013,13 @@ Der Bundesrat regelt die Einzelheiten und fasst die für die Überführung und d
 
 ### 4. Rentenbeziehende des Profitcenters Alcosuisse der EAV
 
-###### Art. 76e[^153]
+###### Art. 76e[^148]
 
 Der Bundesrat wird ermächtigt, aus dem Vermögen der EAV die Finanzierung der Arbeitgeberpflichten für die Rentenbeziehenden des Profitcenter zu übernehmen, die Anspruch auf Leistungen aus dem Vorsorgewerk Bund haben, wenn die Vorsorgeeinrichtung der «alcosuisse ag» die Rentenbeziehenden nicht übernimmt oder deren Verbleib im Vorsorgewerk Bund im finanziellen Interesse des Bundes liegt.
 
 ## II. Anpassung der Bewilligungen zur Verwendung von fiskalisch nicht belastetem Ethanol nach bisherigem Recht
 
-###### Art. 76f[^154]
+###### Art. 76f[^149]
 
 <sup>1</sup> Inhaber einer Bewilligung zur Verwendung von fiskalisch nicht belastetem Ethanol nach bisherigem Recht müssen bis spätestens drei Monate nach Inkrafttreten der Änderung vom 30. September 2016 beim BAZG um eine neue Verwendungsbewilligung nachsuchen.
 
@@ -1035,19 +1027,19 @@ Der Bundesrat wird ermächtigt, aus dem Vermögen der EAV die Finanzierung der A
 
 ## III. Auf laufende Verfahren anwendbares Recht
 
-###### Art. 77[^155]
+###### Art. 77[^150]
 
 <sup>1</sup> Beschwerdeverfahren, die im Zeitpunkt des Inkrafttretens dieser Änderung vom 30. September 2016 laufen, welche die Steuerfestsetzung zum Gegenstand haben und denen eine nach bisherigem Recht ergangene Verfügung zugrunde liegt, werden nach bisherigem Recht zu Ende geführt.
 
 <sup>2</sup> Auf die übrigen Beschwerdeverfahren ist das neue Recht anwendbar.
 
-## IV. Inkrafttreten und Vollzug[^156]
+## IV. Inkrafttreten und Vollzug[^151]
 
 ###### Art. 78
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die zum Vollzug erforderlichen Vorschriften.
 
-Datum des Inkrafttretens: 1. Januar 1933[^157]
+Datum des Inkrafttretens: 1. Januar 1933[^152]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 777 5159; BBl 2016 3649).
 [^2]: SR 101
@@ -1181,28 +1173,23 @@ Datum des Inkrafttretens: 1. Januar 1933[^157]
 [^130]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369).
 [^131]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369).
 [^132]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369).
-[^133]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369).
-[^134]: [BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II 1853, 2001 894 Art. 39 Abs. 1 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]. Siehe heute: das Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1).
-[^135]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369).
-[^136]: Fassung gemäss Anhang Ziff. II 8 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-[^137]: Aufgehoben durch Ziff. III Abs. 2 Bst. a des BG vom 21. Dez. 1966 über die Änderung des Postverkehrsgesetzes vom 2. Okt. 1924, mit Wirkung seit 1. Nov. 1967 (AS 1967 1485 am Schluss, SchlB Änd. vom 21. Dez. 1966; BBl 1966 I 1047).
-[^138]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996, mit Wirkung seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369).
-[^139]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 777 5159; BBl 2016 3649).
-[^140]: Dritter Satz aufgehoben durch Ziff. II 13 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^141]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1969, in Kraft seit 1. April 1970 (AS 1970 529; BBl 1969 I 995).
-[^142]: Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977, mit Wirkung seit 1. Mai 1978 (9. AHV-Revision) (AS 1978 391; BBl 1976 III 1).
-[^143]: Gegenstandslose UeB.
-[^144]: [AS 10 60. AS 18 297 Art. 31]
-[^145]: Gegenstandslose UeB.
-[^146]: [AS 18 297, 23 663]
-[^147]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369).
-[^148]: Noch nicht in Kraft.
+[^133]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Juni 2024 (AS 2017 777; 2024 128; BBl 2016 3649).
+[^134]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 777 5159; BBl 2016 3649).
+[^135]: Dritter Satz aufgehoben durch Ziff. II 13 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^136]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1969, in Kraft seit 1. April 1970 (AS 1970 529; BBl 1969 I 995).
+[^137]: Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977, mit Wirkung seit 1. Mai 1978 (9. AHV-Revision) (AS 1978 391; BBl 1976 III 1).
+[^138]: Gegenstandslose UeB.
+[^139]: [AS 10 60. AS 18 297 Art. 31]
+[^140]: Gegenstandslose UeB.
+[^141]: [AS 18 297, 23 663]
+[^142]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369).
+[^143]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Juni 2024 (AS 2017 777; 2024 128; BBl 2016 3649).
+[^144]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
+[^145]: SR 221.301
+[^146]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
+[^147]: SR 172.220.1
+[^148]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
 [^149]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
-[^150]: SR 221.301
-[^151]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
-[^152]: SR 172.220.1
-[^153]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
-[^154]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
-[^155]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
-[^156]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
-[^157]: Art. 160 der VV vom 19. Dez. 1932 [BS 6 887].
+[^150]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
+[^151]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777 5159; BBl 2016 3649).
+[^152]: Art. 160 der VV vom 19. Dez. 1932 [BS 6 887].
