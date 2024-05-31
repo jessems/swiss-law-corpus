@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2810/show_as_json"
+version: "2024-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsgesetz
 
 (WNG)
 
-vom 25.08.1999 (Stand 01.01.2018)
+vom 25.08.1999 (Stand 01.06.2024)
 
 # 1. Allgemeine Bestimmungen
 
@@ -23,9 +23,9 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 <sup>1</sup> Als öffentliches Wasser hinsichtlich der Nutzung gelten:
 
-- 1. die Grundwasservorkommen mit einer mittleren Ergiebigkeit von gesamthaft über 500 Litern pro Minute;
-- 2. das als See-, Fluss- oder Bachquelle natürlich zu Tage tretende Grundwasser, wenn dieses ein stehendes oder fliessendes Oberflächengewässer mit ständiger Wasserführung und einem festen Gerinne bildet oder massgeblich speist. Die Speisung gilt als massgeblich, wenn diese allein ein Oberflächengewässer bilden würde und eine mittlere Ergiebigkeit von gesamthaft über 300 Litern pro Minute aufweist;
-- 3. die offenen und eingedolten Oberflächengewässer, soweit an ihnen oder an Teilen von ihnen nicht Privateigentum nachgewiesen wird. In Leitungen oder Kanälen abgeleitetes Wasser bleibt öffentliches Wasser.
+- 1. Die Grundwasservorkommen mit einer mittleren Ergiebigkeit von gesamthaft über 500 Litern pro Minute.
+- 2. Das als See-, Fluss- oder Bachquelle natürlich zu Tage tretende Grundwasser, wenn dieses ein stehendes oder fliessendes Oberflächengewässer mit ständiger Wasserführung und einem festen Gerinne bildet oder massgeblich speist. Die Speisung gilt als massgeblich, wenn diese allein ein Oberflächengewässer bilden würde und eine mittlere Ergiebigkeit von gesamthaft über 300 Litern pro Minute aufweist.
+- 3. Die offenen und eingedolten Oberflächengewässer, soweit an ihnen oder an Teilen von ihnen nicht Privateigentum nachgewiesen wird. In Leitungen oder Kanälen abgeleitetes Wasser bleibt öffentliches Wasser.
 - 4. \* …
 
 <sup>2</sup> Das öffentliche Wasser steht unter der Hoheit des Kantons. Die Nutzung steht dem Kanton zu.
@@ -36,7 +36,7 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 <sup>1</sup> Oberflächengewässer wie Seen, Teiche, Flüsse, Bäche oder Kanäle umfassen das Bett mit Uferböschung, Vorland und Damm einschliesslich des darin stehenden oder fliessenden Wassers, das darunter liegende Erdreich und die Luftsäule darüber.
 
-<sup>2</sup> Das Gewässerbett besteht aus der dauernd oder regelmässig von Wasser überdeckten Landoberfläche; es reicht bis zum festgelegten Hochwasserprofil gemäss § 36 Abs. 1 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren[^1]. \*
+<sup>2</sup> Das Gewässerbett besteht aus der dauernd oder regelmässig von Wasser überdeckten Landoberfläche; es reicht bis zum festgelegten Hochwasserprofil gemäss § 36 Abs. 1 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG)[^1]. \*
 
 <sup>3</sup> Der Kanton kann öffentliche Oberflächengewässer nach Massgabe der öffentlichen Interessen als selbständige Grundstücke ausscheiden.
 
@@ -93,9 +93,9 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 <sup>1</sup> Die Konzessions- oder Bewilligungsbehörde kann von den Nutzungsberechtigten mit Ausnahme von Gemeinden oder Gemeindezweckverbänden eine Sicherheitsleistung verlangen für:
 
-- 1. die Kosten der Durchsetzung von Auflagen und Bedingungen;
-- 2. die Kosten der Wiederherstellung des Gewässerzustandes im Falle des Widerrufs oder des Erlöschens des Rechtes;
-- 3. die Deckung allfälliger Kosten zur Behebung von Schäden, die der Bau, Bestand oder Betrieb einer Anlage verursachen könnte.
+- 1. die Kosten der Durchsetzung von Auflagen und Bedingungen
+- 2. die Kosten der Wiederherstellung des Gewässerzustandes im Falle des Widerrufs oder des Erlöschens des Rechtes
+- 3. die Deckung allfälliger Kosten zur Behebung von Schäden, die der Bau, Bestand oder Betrieb einer Anlage verursachen könnte
 
 ###### § 11 Gemeinsame Nutzungen für Bewässerungen
 
@@ -134,20 +134,20 @@ vom 25.08.1999 (Stand 01.01.2018)
 <sup>1</sup> Die Errichtung, Änderung oder Erweiterung von Bauten oder Anlagen, die für die Ausübung einer konzessions- oder bewilligungspflichtigen Nutzung erforderlich sind, bedarf einer Bewilligung des Kantons und wird ausschliesslich im Verfahren nach § 13 und § 14 beurteilt, wenn
 
 - 1. die Bauten oder Anlagen ganz oder teilweise innerhalb eines Oberflächengewässers gemäss § 2 liegen oder erstellt werden sollen oder
-- 2. die für die Erteilung der Baubewilligung gemäss Planungs- und Baugesetz[^3] zuständige Gemeindebehörde zustimmt.
+- 2. die für die Erteilung der Baubewilligung gemäss Planungs- und Baugesetz (PBG)[^3] zuständige Gemeindebehörde zustimmt.
 
 <sup>2</sup> Die Bewilligung enthält insbesondere die Beurteilung nach:
 
-- 1. Art. 21 und Art. 22 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz[^4];
-- 2. Art. 24 des Bundesgesetzes über die Raumplanung[^5];
-- 3. Art. 39 des Bundesgesetzes über den Gewässerschutz[^6];
-- 4. \* § 75 in Verbindung mit § 93 des Planungs- und Baugesetzes;
-- 5. \* § 35 Abs. 2 und § 37 Abs. 1 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren[^7];
-- 6. Art. 8 des Bundesgesetzes über die Fischerei[^8].
+- 1. Art. 21 und Art. 22 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz[^4]
+- 2. Art. 24 des Bundesgesetzes über die Raumplanung[^5]
+- 3. Art. 39 des Bundesgesetzes über den Gewässerschutz[^6]
+- 4. \* § 75 in Verbindung mit § 93 PBG
+- 5. \* § 35 Abs. 2 und § 37 Abs. 1 WBSNG
+- 6. Art. 8 des Bundesgesetzes über die Fischerei[^7]
 
 <sup>3</sup> Die betroffenen Gemeinden und die kantonalen Fachstellen sind vorgängig anzuhören.
 
-<sup>4</sup> Mit der Beurteilung können Pflichtstrecken im Sinne von § 38 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren festgelegt werden. \*
+<sup>4</sup> Mit der Beurteilung können Pflichtstrecken im Sinne von § 38 WBSNG festgelegt werden. \*
 
 ###### § 16 Vorentscheid
 
@@ -163,15 +163,15 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 <sup>1</sup> Für die Verleihung von Nutzungsrechten an öffentlichem Wasser erhebt die Konzessions- oder Bewilligungsbehörde für jedes volle Jahr der konzessionierten oder bewilligten Nutzungsdauer folgende Gebühren:
 
-- 1. \* Fr. 0.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trink- oder Brauchwasser;
-- 2. Fr. 0.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und mit 150 kW und Fr. 0.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
-- 3. \* Fr. 3.50 bis Fr. 13 pro m² der beanspruchten Bruttofläche für die räumliche Nutzung von Oberflächengewässern durch Bauten oder Anlagen;
-- 4. \* Fr. 3 pro m² der beanspruchten Bruttofläche für Bootsstationierungen und zugehörige Anlagen der Gemeinde;
-- 5. \* Fr. 150 pro Bojenplatz der Gemeinde.
+- 1. \* Fr. 0.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trink- oder Brauchwasser
+- 2. Fr. 0.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und mit 150 kW und Fr. 0.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen
+- 3. \* Fr. 3.50 bis Fr. 13 pro m² der beanspruchten Bruttofläche für die räumliche Nutzung von Oberflächengewässern durch Bauten oder Anlagen
+- 4. \* Fr. 3 pro m² der beanspruchten Bruttofläche für Bootsstationierungen und zugehörige Anlagen der Gemeinde
+- 5. \* Fr. 150 pro Bojenplatz der Gemeinde
 
 <sup>2</sup> Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.
 
-<sup>3</sup> Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^9] geschützt sind, werden lediglich Verfahrensgebühren erhoben. \*
+<sup>3</sup> Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^8] geschützt sind, werden lediglich Verfahrensgebühren erhoben. \*
 
 # 3. Wasserversorgung
 
@@ -181,7 +181,7 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 ###### § 19 Begriff
 
-<sup>1</sup> Wasserversorgungen im Sinne dieses Gesetzes sind alle Wasserversorgungen, die Erschliessungsanlagen gemäss Planungs- und Baugesetz[^10] erstellen oder betreiben und das Wasser gegen Beiträge und Gebühren abgeben.
+<sup>1</sup> Wasserversorgungen im Sinne dieses Gesetzes sind alle Wasserversorgungen, die Erschliessungsanlagen gemäss PBG erstellen oder betreiben und das Wasser gegen Beiträge und Gebühren abgeben.
 
 ###### § 20 Aufgaben der Gemeinden
 
@@ -194,6 +194,8 @@ vom 25.08.1999 (Stand 01.01.2018)
 <sup>4</sup> Sie erlassen ein Reglement über die Wasserversorgung.
 
 <sup>5</sup> Sie führen die direkte Aufsicht über die weiteren Trägerschaften nach § 21, soweit die Verordnung diese Aufgabe nicht anderen Stellen überträgt.
+
+<sup>6</sup> Es gilt das gesetzliche Vorkaufsrecht gemäss § 36a und § 36b PBG. \*
 
 ###### § 21 Weitere Trägerschaften
 
@@ -220,7 +222,7 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 <sup>1</sup> Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die Träger der Wasserversorgungen Beiträge und Gebühren.
 
-<sup>2</sup> Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich nach den Bestimmungen des Planungs- und Baugesetzes[^11].
+<sup>2</sup> Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich nach den Bestimmungen des PBG.
 
 # 4. Räumliche Nutzung der Oberflächengewässer
 
@@ -230,9 +232,9 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 <sup>1</sup> Als räumliche Nutzung der Oberflächengewässer gelten:
 
-- 1. Bauten und Anlagen wie Gebäude, Bootsstationierungen und zugehörige Anlagen, Stege, Flösse, Brücken, Leitungen;
-- 2. Auffüllungen von Gewässergebiet;
-- 3. Materialentnahmen.
+- 1. Bauten und Anlagen wie Gebäude, Bootsstationierungen und zugehörige Anlagen, Stege, Flösse, Brücken, Leitungen
+- 2. Auffüllungen von Gewässergebiet
+- 3. Materialentnahmen
 
 ###### § 26 Materialentnahme
 
@@ -254,9 +256,9 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 <sup>1</sup> Für Bodensee, Untersee und Rhein, und soweit erforderlich für weitere Gewässer, erarbeitet der Regierungsrat im Rahmen der Richtplanung ein Konzept über die Bootsstationierung. Das Konzept ist behördenverbindlich und legt insbesondere fest:
 
-- 1. Ort und zulässige Flächenbeanspruchung der Bootsstationierung;
-- 2. die zulässigen Hafenbauten;
-- 3. die übrigen erforderlichen Infrastrukturanlagen.
+- 1. Ort und zulässige Flächenbeanspruchung der Bootsstationierung
+- 2. die zulässigen Hafenbauten
+- 3. die übrigen erforderlichen Infrastrukturanlagen
 
 <sup>2</sup> Innerhalb konzessionierter Stationierungsflächen ist die konkrete Nutzung Sache der Gemeinde.
 
@@ -293,13 +295,13 @@ vom 25.08.1999 (Stand 01.01.2018)
 
 <sup>1</sup> Konzessionen oder Bewilligungen, die vor Inkrafttreten dieses Gesetzes auf unbestimmte Dauer erteilt wurden, sind bis Ende 2010 befristet.
 
-###### § 33 ...[^12]
+###### § 33 ...[^9]
 
-###### § 34 ...[^13]
+###### § 34 ...[^10]
 
 ###### § 35 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^11].
 
 ABl. 35/1999
 
@@ -319,6 +321,7 @@ ABl. 35/1999
 | § 17 Abs. 1, 4. | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
 | § 17 Abs. 1, 5. | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
 | § 17 Abs. 3 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 20 Abs. 6 | 24.01.2024 | 01.06.2024 | eingefügt | 5/2024 |
 
 [^1]: RB 721.1
 [^2]: SR 721.80
@@ -326,11 +329,8 @@ ABl. 35/1999
 [^4]: SR 451
 [^5]: SR 700
 [^6]: SR 814.20
-[^7]: RB 721.1
-[^8]: SR 923.0
-[^9]: RB 450.1
-[^10]: RB 700
-[^11]: RB 700
-[^12]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
-[^13]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
-[^14]: In Kraft gesetzt auf den 1. Januar 2000.
+[^7]: SR 923.0
+[^8]: RB 450.1
+[^9]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
+[^10]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
+[^11]: In Kraft gesetzt auf den 1. Januar 2000.
