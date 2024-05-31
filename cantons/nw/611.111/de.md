@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.111"
 title: "Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233483/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/241450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13627"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regierungsratsbeschluss
 über das Inkrafttreten der Planungs- und
 Baugesetzgebung
-vom 12. Dezember 2023 (Stand 1. Januar 2024)
+vom 12. Dezember 2023 (Stand 1. Juni 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 178
@@ -80,7 +80,7 @@ noch nicht in Kraft
 
 Ennetmoos
 
-noch nicht in Kraft
+1. Juni 2024 *
 
 Hergiswil
 
@@ -114,49 +114,50 @@ NG 611.01
 NG 611.011
 
 611.111
+
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
-Fundstelle
-
-12.12.2023
-
-01.01.2024
+12.12.2023 01.01.2024
 
 Erlass
 
-Erstfassung
+Erstfassung 2023-050
 
-2023-050
+Fundstelle
+
+02.07.2024 01.06.2024
+
+Ziff. 2 Abs. 1, Tabelle, "Ennetmoos" / "Inkrafttreten"
+
+geändert
+
+2024-020
 
 3
 
 611.111
+
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
+Beschluss Inkrafttreten Änderung
 
 Erlass
 
-12.12.2023
+12.12.2023 01.01.2024
 
-01.01.2024
+Erstfassung 2023-050
 
-Erstfassung
+Ziff. 2 Abs. 1, Tabelle, "Ennetmoos" / "Inkrafttreten"
 
-2023-050
+02.07.2024 01.06.2024
+
+geändert
 
 4
+
+Fundstelle
+2024-020
