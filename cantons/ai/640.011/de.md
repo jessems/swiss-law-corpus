@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/2257/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/2363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung \*
 
 (StKB Steuern)
 
-vom 05.12.2000 (Stand 01.01.2024)
+vom 05.12.2000 (Stand 01.06.2024)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -290,12 +290,12 @@ beschliesst:
 
 - a) die Einwohnerämter: alle Veränderungen im Einwohnerbestand, die Zu- und Wegzüge, Berufs-, Ausweis- und Adressänderungen;
 - b) die Zivilstandsämter: jede Geburt, Heirat, Scheidung und Todesfall;
-- c) die Grundbuchämter: jede Handänderung von Grundstücken unter Beilage des Kauf- oder Übernahmevertrages sowie jede Abtrennung, Parzellierung und Stockwerkeigentumsbegründung;
+- c) \* die für das Grundbuchwesen zuständige Stelle: jede Handänderung von Grundstücken unter Beilage des Kauf- oder Übernahmevertrags sowie jede Abtrennung, Parzellierung und Stockwerkeigentumsbegründung;
 - d) das Schatzungsamt: jede Schätzung von Grundstücken;
 - e) das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister;
 - f) das Amt für Ausländerfragen: alle Bewilligungen, die ausländischen Staatsangehörigen erteilt werden;
 - g) die zuständigen Amtsstellen: alle Bewilligungen, die sie für die Ausübung einer quellensteuerpflichtigen Erwerbstätigkeit erteilen oder bearbeiten;
-- h) die Erbschaftsämter: die Verfügungen von Todes wegen;
+- h) \* die für das Erbschaftswesen zuständige Stelle: die Verfügungen von Todes wegen;
 - i) Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die Anlass für die Einleitung eines Nachsteuerverfahrens sein können.
 
 ###### Art. 21<sup>bis</sup> \* Elektronische Steuerdeklarationslösung (Art. 123<sup>ter</sup> StG)
@@ -403,7 +403,7 @@ Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
 
 <sup>1</sup> Inventarbehörde ist die kantonale Steuerverwaltung. Die Standeskommission bestimmt auf Vorschlag des zuständigen Bezirksrates eine Amtsperson, die bei jeder Inventaraufnahme und bei jeder Siegelung mitwirkt.
 
-<sup>2</sup> Wird ein zivilrechtliches Inventar aufgenommen, ist die Erbschaftsbehörde (Art. 3 und 29 ff. EG ZGB) Inventarbehörde im Sinne des Steuergesetzes. Die von dieser erstellten Inventare sind der Steuerverwaltung umgehend zur Kontrolle zuzustellen. \*
+<sup>2</sup> Wird ein zivilrechtliches Inventar aufgenommen, ist die für das Erbschaftswesen zuständige Stelle (Art. 3 und 29 ff. EG ZGB) Inventarbehörde im Sinne des Steuergesetzes. Die von dieser erstellten Inventare sind der Steuerverwaltung umgehend zur Kontrolle zuzustellen. \*
 
 ###### Art. 30 Zinsen und Bezugsuntergrenze (Art. 160 StG)
 
@@ -539,6 +539,9 @@ cGS -
 | 17.11.2020 | 01.01.2021 | Art. 19 | Titel geändert | 2020-56 |
 | 17.11.2020 | 01.01.2021 | Art. 23 Abs. 1 | geändert | 2020-56 |
 | 07.12.2021 | 01.01.2022 | Art. 3<sup>bis</sup> | eingefügt | 2021-42 |
+| 26.09.2023 | 01.06.2024 | Art. 21 Abs. 1, c) | geändert | 2025-16 |
+| 26.09.2023 | 01.06.2024 | Art. 21 Abs. 1, h) | geändert | 2025-16 |
+| 26.09.2023 | 01.06.2024 | Art. 29 Abs. 2 | geändert | 2025-16 |
 | 19.12.2023 | 01.01.2024 | Erlasstitel | geändert | 2023-25 |
 | 19.12.2023 | 01.01.2024 | Art. 8 Abs. 2 | geändert | 2023-25 |
 | 19.12.2023 | 01.01.2024 | Art. 12<sup>ter</sup> Abs. 3 | aufgehoben | 2023-25 |
@@ -628,6 +631,8 @@ cGS -
 | Art. 18 | 12.11.2013 | 01.01.2014 | geändert | - |
 | Art. 18 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
 | Art. 19 | 17.11.2020 | 01.01.2021 | Titel geändert | 2020-56 |
+| Art. 21 Abs. 1, c) | 26.09.2023 | 01.06.2024 | geändert | 2025-16 |
+| Art. 21 Abs. 1, h) | 26.09.2023 | 01.06.2024 | geändert | 2025-16 |
 | Art. 21<sup>bis</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
 | Art. 21<sup>bis</sup> Abs. 1 | 23.01.2024 | 01.01.2024 | geändert | 2024-1 |
 | Art. 21<sup>ter</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
@@ -645,6 +650,7 @@ cGS -
 | Art. 24 Abs. 2, a) | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 27 Abs. 4 | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 29 Abs. 2 | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 29 Abs. 2 | 26.09.2023 | 01.06.2024 | geändert | 2025-16 |
 | Art. 30 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | 2023-25 |
 | Art. 30 Abs. 1<sup>bis</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
 | Art. 30a | 17.09.2019 | 01.01.2020 | eingefügt | 2019-23 |
