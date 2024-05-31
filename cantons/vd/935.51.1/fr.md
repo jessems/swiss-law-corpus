@@ -3,741 +3,364 @@ jurisdiction: "VD"
 number: "935.51.1"
 title: "RÈGLEMENT sur les jeux de petite envergure"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/210423/fr"
+version: "2024-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/935.51.1?id=670332c7-c866-4b53-b51a-d41498f4309e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33538"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 11.11.2021
-
 RÈGLEMENT
+
 sur les jeux de petite envergure
+
 (RJPE)
 
-935.51.1
-
 du 7 juillet 2021
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 106 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst.) [A]
-vu la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr) [B]
-vu l'ordonnance du 7 novembre 2018 sur les jeux d'argent (OJAr) [C]
-vu le concordat du 20 mai 2019 sur les jeux d'argent au niveau suisse (CJA) [D]
-vu la convention romande du 25 novembre 2019 sur les jeux d'argent (CORJA) [E]
-vu la loi du 26 janvier 2021 relative à la mise en vigueur, dans le canton, de la loi fédérale du 29
-septembre 2017 sur jeux d'argent (LVLJAr) [F]
+
+vu l'article 106 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst.)[^1]
+
+vu la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)[^2]
+
+vu l'ordonnance du 7 novembre 2018 sur les jeux d'argent (OJAr)[^3]
+
+vu le concordat du 20 mai 2019 sur les jeux d'argent au niveau suisse (CJA)[^4]
+
+vu la convention romande du 25 novembre 2019 sur les jeux d'argent (CORJA)[^5]
+
+vu la loi du 26 janvier 2021 relative à la mise en vigueur, dans le canton, de la loi fédérale du 29 septembre 2017 sur jeux d'argent (LVLJAr)[^6]
+
 vu le préavis du Département de l'économie, de l'innovation et du sport
+
 arrête
-[A] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[B] Loi fédérale du 29.09.2017 sur les jeux d'argent (RS 935.51)
-[C] Ordonnance du 07.11.2018 sur les jeux d’argent (RS 935.511)
-[D] Concordat du 20.05.2019 sur les jeux d’argent au niveau suisse (BLV 935.97)
-[E] Convention du 25.11.2019 romande sur les jeux d’argent (BLV 935.98)
-[F]
 
-Loi du 26.01.2021 d'application de la loi fédérale du 29 septembre 2017 sur les jeux d'argent (BLV
-935.51)
+# Chapitre I Dispositions générales
 
-Chapitre I
-Art. 1
+###### Art. 1 Champ d'application
 
-Dispositions générales
-Champ d'application
+<sup>1</sup> Le présent règlement régit les modalités d'exécution de la loi du 26 janvier 2021 d'application de la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)[^2] (ci-après : la loi) dans le domaine des jeux de petite envergure.
 
-1 Le présent règlement régit les modalités d'exécution de la loi du 26 janvier 2021 d'application de la loi
+###### Art. 2 Portée des autorisations communales et cantonales[^7]
 
-fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)[B] (ci-après : la loi) dans le domaine des jeux
-de petite envergure.
-[B] Loi fédérale du 29.09.2017 sur les jeux d'argent (RS 935.51)
+<sup>1</sup> Les tombolas au sens de l'article 41, alinéa 2 LJAr[^2] :
 
-1
+- a. ne sont pas soumises à autorisation, si la valeur d'émission est inférieure à<br>CHF 10'000.- ;
+- b. sont soumises à autorisation de la commune si la valeur d'émission est comprise entre CHF 10'000.- et CHF 100'000.-.
 
-Art. 2
+<sup>2</sup> Les lotos au sens de l'article 2, alinéa 2, lettre a de la loi :
 
-Portée des autorisations communales et cantonales
+- a. ne sont pas soumis à autorisation s'ils ne proposent que des lots en nature et que leur valeur d'émission est inférieure à CHF 10'000.- ;
+- b. sont soumis à autorisation de la commune et aux dispositions de la section II du chapitre II du présent règlement si
+  - 1. ils proposent des lots en espèces ou
+  - 2. leur valeur d'émission est comprise entre CHF 10'000.- et CHF 100'000.-.
 
-1 Les tombolas au sens de l'article 41, alinéa 2 LJAr[B] :
+<sup>3</sup> Les paris sportifs locaux pour des événements sportifs exceptionnels présentant un intérêt culturel ou patrimonial particulier sont soumis à autorisation du Conseil d'Etat.
 
-a.
+<sup>4</sup> Tous les autres jeux de petite envergure sont soumis à autorisation du département en charge de la Police cantonale du commerce[^8] (ci-après : le département), soit notamment :
 
-ne sont pas soumises à autorisation, si la valeur d'émission est inférieure à
-CHF 10'000.- ;
+- a. les petites loteries qui n'ont pas lieu à l'occasion d'une réunion récréative ;
+- b. les petits tournois de poker.
 
-b.
+<sup>5</sup> La valeur unitaire maximale d'un lot en nature, délivré sous la forme d'un bon d'achat, est fixée à 500 francs.
 
-sont soumises à autorisation de la commune si la valeur d'émission est comprise entre CHF 10'000.et CHF 100'000.-.
+<sup>6</sup> Un quart au moins de l'ensemble de la valeur des lots en nature ne doit pas consister en la remise de bons d'achat.
 
-2 Les lotos au sens de l'article 2, alinéa 2, lettre a de la loi :
+###### Art. 3 Obligation d'annonce
 
-a.
+<sup>1</sup> A des fins de surveillance, les tombolas et lotos qui ne sont pas soumis à autorisation doivent dans tous les cas être annoncés préalablement auprès de la commune sur le territoire de laquelle ils auront lieu.
 
-ne sont pas soumis à autorisation s'ils ne proposent que des lots en nature et que leur valeur
-d'émission est inférieure à CHF 10'000.- ;
+###### Art. 4 Garanties
 
-b.
+<sup>1</sup> Toute demande d'autorisation doit comprendre les éléments suffisants pour déterminer si l'exploitant garantit une gestion et une exploitation des jeux transparentes et irréprochables, et si le jeu est conçu de manière à présenter un risque faible de jeu excessif.
 
-sont soumis à autorisation de la commune et aux dispositions de la section II du chapitre II du
-présent règlement si
-1.
+# Chapitre II Partie spéciale
 
-ils proposent des lots en espèces ou
+## Section I Tombolas
 
-2.
+###### Art. 5 Demande
 
-leur valeur d'émission est comprise entre CHF 10'000.- et CHF 100'000.-.
+<sup>1</sup> Toute demande d'autorisation de tombola doit être adressée au plus tard deux mois avant le début de l'exploitation auprès de la municipalité de la commune où aura lieu la manifestation, au moyen du formulaire officiel prévu à cet effet. Les demandes tardives peuvent être refusées.
 
-3 Les paris sportifs locaux pour des événements sportifs exceptionnels présentant un intérêt culturel
+<sup>2</sup> La demande indique :
 
-ou patrimonial particulier sont soumis à autorisation du Conseil d'Etat.
+- a. la raison sociale de la personne morale sollicitant l'autorisation ;
+- b. le cas échéant, le numéro fédéral d'entreprise de la personne morale (IDE) ;
+- c. le nombre total et le prix des billets ;
+- d. le nombre total et la valeur des lots ;
+- e. la valeur du lot le plus cher ;
+- f. le lieu et la date de la manifestation à l'occasion de laquelle aura lieu la tombola ;
+- g. la date de la tombola ;
+- h. les conditions du tirage ;
+- i. la destination du produit de la tombola.
 
-4 Tous les autres jeux de petite envergure sont soumis à autorisation du département en charge de la
+###### Art. 6 Validité
 
-Police cantonale du commerce[G] (ci-après : le département), soit notamment :
-a.
+<sup>1</sup> L'autorisation de tombola n'est valable que dans la commune où se déroule la manifestation pour laquelle elle a été autorisée.
 
-les petites loteries qui n'ont pas lieu à l'occasion d'une réunion récréative ;
+###### Art. 7 Lots
 
-b.
+<sup>1</sup> L'enjeu consistera en lots en nature ou en prestations de service. Les lots en espèces (monnaie, pièces d'or, carnets d'épargne, chèques) sont interdits, ainsi que ceux constitués de marchandises usagées. Les marchandises devront porter l'indication de leur valeur et le nom du fournisseur.
 
-les petits tournois de poker.
-[B] Loi fédérale du 29.09.2017 sur les jeux d'argent (RS 935.51)
-[G] Voir l'organigramme de l'Etat de Vaud
+<sup>2</sup> La municipalité a le droit d'exiger la preuve de la valeur réelle des lots.
 
-Art. 3
+###### Art. 8 Tirage
 
-Obligation d'annonce
+<sup>1</sup> En règle générale, le tirage doit avoir lieu au cours de la réunion récréative.
 
-1 A des fins de surveillance, les tombolas et lotos qui ne sont pas soumis à autorisation doivent dans
+<sup>2</sup> Lorsque le tirage n'a pas lieu au cours de la réunion, le résultat détaillé doit être publié par voie de presse ou par voie électronique, au plus tard dans les 30 jours. Les acheteurs de billets devront en être informés.
 
-tous les cas être annoncés préalablement auprès de la commune sur le territoire de laquelle ils auront
-lieu.
+###### Art. 9 Lots non réclamés
 
-Art. 4
+<sup>1</sup> Le droit de réclamer un lot est périmé un mois après la réunion récréative. Si le tirage n'a pas lieu au cours de la réunion, le délai expire un mois après la publication du tirage.
 
-Garanties
+<sup>2</sup> Les lots non réclamés sont utilisés au profit de l'œuvre à laquelle est destinée le bénéfice de la tombola ou d'une œuvre d'utilité publique locale.
 
-1 Toute demande d'autorisation doit comprendre les éléments suffisants pour déterminer si l'exploitant
+###### Art. 10 Contrôle des billets
 
-garantit une gestion et une exploitation des jeux transparentes et irréprochables, et si le jeu est conçu
-de manière à présenter un risque faible de jeu excessif.
+<sup>1</sup> La municipalité peut procéder en tout temps au contrôle des billets.
 
-2
+<sup>2</sup> Elle peut renoncer à ces contrôles lorsque les billets sont produits par un imprimeur qui est en mesure de garantir que les billets sont imprimés conformément aux dispositions légales en vigueur.
 
-Chapitre II
+## Section II Lotos
 
-Partie spéciale
+###### Art. 11 Demande
 
-Section I
+<sup>1</sup> La demande d'autorisation de loto est adressée au plus tard deux mois avant le début de l'exploitation auprès de la municipalité de la commune du siège de la personne morale organisatrice, au moyen du formulaire officiel prévu à cet effet. Les demandes tardives peuvent être refusées.
 
-Tombolas
+<sup>2</sup> La demande indique:
 
-Art. 5
+- a. la raison sociale de la personne morale sollicitant l'autorisation ;
+- b. le cas échéant, le numéro fédéral d'entreprise de la personne morale (IDE) ;
+- c. le plan d'organisation du loto avec : le genre, le nombre et le prix des cartons ;
+- d. le nombre total, le genre et la valeur des lots ;
+- e. le lieu et la date de la manifestation à l'occasion de laquelle aura lieu le loto ;
+- f. la destination du produit du loto.
 
-Demande
+###### Art. 12 Lieu de la manifestation
 
-1 Toute demande d'autorisation de tombola doit être adressée au plus tard deux mois avant le début de
+<sup>1</sup> La personne morale qui organise le loto doit avoir son siège dans la commune où est situé le local choisi.
 
-l'exploitation auprès de la municipalité de la commune où aura lieu la manifestation, au moyen du
-formulaire officiel prévu à cet effet. Les demandes tardives peuvent être refusées.
-2 La demande indique :
+<sup>2</sup> A titre exceptionnel, elle peut organiser le loto dans un local d'une autre commune du canton si la municipalité de cette commune donne son accord. Le département en est avisé.
 
-a.
+###### Art. 13 Lots
 
-la raison sociale de la personne morale sollicitant l'autorisation ;
+<sup>1</sup> Les lots constitués par des marchandises usagées sont interdits.
 
-b.
+<sup>2</sup> Les marchandises devront porter l'indication de leur valeur et le nom du fournisseur.
 
-le cas échéant, le numéro fédéral d'entreprise de la personne morale (IDE) ;
+<sup>3</sup> Conformément aux dispositions légales applicables en matière de denrées alimentaires, l'organisateur du loto est responsable de s'assurer que :
 
-c.
+- a. les denrées alimentaires sont emballées et étiquetées de manière conforme aux exigences légales ;
+- b. les températures de conservation sont respectées jusqu'au départ de la personne ayant remporté le lot.
 
-le nombre total et le prix des billets ;
+<sup>4</sup> Les autres exigences légales en matière d'hygiène et de droit alimentaire sont réservées.
 
-d.
+###### Art. 14 Prix des cartons
 
-le nombre total et la valeur des lots ;
+<sup>1</sup> Le prix maximum des cartons de lotos et fixé à CHF 5.-
 
-e.
+<sup>2</sup> Le prix de vente devra figurer sur tous les cartons officiels à usage unique, qu'ils soient fournis par les préfectures ou par les communes.
 
-la valeur du lot le plus cher ;
+<sup>3</sup> Les cartons officiels à usage unique porteront le numéro de la série à laquelle ils sont destinés.
 
-f.
+<sup>4</sup> Les couleurs employées pour les cartons officiels à usage unique seront les suivantes :
 
-le lieu et la date de la manifestation à l'occasion de laquelle aura lieu la tombola ;
+- a. vert, blanc et rose : série normale au prix de CHF 1.- ;
+- b. brun et rouge brique : série royale au prix de CHF 2.- ;
+- c. bleu et jaune : série super-royale au prix de CHF 3.- ;
+- d. violet : série impériale au prix de CHF 5.-.
 
-g.
+###### Art. 15 Cartons autorisés
 
-la date de la tombola ;
+<sup>1</sup> Peuvent seuls être mis en vente :
 
-h.
+- a. les cartons officiels à usage unique fournis par les préfectures ;
+- b. les cartons officiels à usage unique ou ceux à usages multiples émis par les communes et sur lesquels figurent obligatoirement le nom ou les armoiries de la commune.
 
-les conditions du tirage ;
+<sup>2</sup> L'utilisation de cartons officiels à usages multiples pour un loto exclut la possibilité de jouer au moyen de cartons officiels à usage unique.
 
-i.
+<sup>3</sup> Lors de l'utilisation de cartons officiels à usages multiples, les règles suivantes doivent être appliquées :
 
-la destination du produit de la tombola.
+- a. ils doivent être détenus ou délivrés par le greffe municipal et restent propriété de la commune ;
+- b. la date du loto pour lequel ils sont délivrés doit figurer au verso ;
+- c. le nombre de séries pour lequel le carton est valable et son prix doivent être indiqués clairement ;
+- d. toutes les séries annoncées doivent être tirées.
 
-Art. 6
+###### Art. 16 Types de cartons
 
-Validité
+<sup>1</sup> Par carton officiel à usage unique, il faut entendre la feuille de participation où l'on biffe les numéros sortants et qui ne peut être utilisée qu'une seule fois.
 
-1 L'autorisation de tombola n'est valable que dans la commune où se déroule la manifestation pour
+<sup>2</sup> Par carton officiel à usages multiples, il faut entendre les cartons en papier fort pouvant être utilisés pour plusieurs séries.
 
-laquelle elle a été autorisée.
+###### Art. 17 Contrôle des cartons
 
-Art. 7
+<sup>1</sup> La municipalité peut, en toute temps, procéder au contrôle des cartons.
 
-Lots
+<sup>2</sup> Elle peut renoncer à ces contrôles lorsque les cartons sont produits par un imprimeur qui est en mesure de garantir que les cartons sont imprimés conformément aux dispositions légales en vigueur.
 
-1 L'enjeu consistera en lots en nature ou en prestations de service. Les lots en espèces (monnaie,
+## Section III Petites loteries soumises à autorisation cantonale
 
-pièces d'or, carnets d'épargne, chèques) sont interdits, ainsi que ceux constitués de marchandises
-usagées. Les marchandises devront porter l'indication de leur valeur et le nom du fournisseur.
-2 La municipalité a le droit d'exiger la preuve de la valeur réelle des lots.
+###### Art. 18 Demande
 
-Art. 8
+<sup>1</sup> Toute demande d'autorisation de petite loterie doit être adressée au département au moyen du formulaire officiel prévu à cet effet, au moins deux mois avant le début de l'exploitation. Les demandes tardives peuvent être refusées.
 
-Tirage
+<sup>2</sup> La demande indique :
 
-1 En règle générale, le tirage doit avoir lieu au cours de la réunion récréative.
-2 Lorsque le tirage n'a pas lieu au cours de la réunion, le résultat détaillé doit être publié par voie de
+- a. la raison sociale de la personne morale sollicitant l'autorisation ;
+- b. le cas échéant, le numéro fédéral d'entreprise de la personne morale (IDE) ;
+- c. le nombre total et le prix des billets ;
+- d. le nombre total, le genre et la valeur des lots ;
+- e. la valeur du lot le plus cher ;
+- f. le lieu où se déroulera la petite loterie, si celle-ci est organisée dans le cadre d'un événement se déroulant en un lieu défini ;
+- g. la durée d'exploitation de la loterie ;
+- h. des indications précises sur le type de billets, l'organisation, le tirage et la date de ce dernier ;
+- i. la destination du produit de la petite loterie.
 
-presse ou par voie électronique, au plus tard dans les 30 jours. Les acheteurs de billets devront en être
-informés.
+###### Art. 19 Consignation et expertise
 
-3
+<sup>1</sup> La département peut exiger des garanties telles que la consignation préalable des lots et l'expertise de ceux-ci, aux frais de l'organisateur.
 
-Art. 9
+###### Art. 20 Tirage préalable
 
-Lots non réclamés
+<sup>1</sup> Sous réserve des loteries à tirage préalable, les billets indiquent la date du tirage. Celui-ci a lieu au plus tard un mois après la fin de l'exploitation de la loterie. Le résultat détaillé doit être publié par voie de presse ou par voie électronique, au plus tard dans les 30 jours. Les acheteurs de billets devront en être informés.
 
-1 Le droit de réclamer un lot est périmé un mois après la réunion récréative. Si le tirage n'a pas lieu au
+<sup>2</sup> Les billets de loterie à tirage préalable sont conformes au modèle reconnu par le département. Le tirage des billets gagnants ne peut se faire qu'une fois les billets imprimés, fermés et en mains des organisateurs.
 
-cours de la réunion, le délai expire un mois après la publication du tirage.
+###### Art. 21 Contrôles des billets
 
-2 Les lots non réclamés sont utilisés au profit de l'œuvre à laquelle est destinée le bénéfice de la
+<sup>1</sup> La département peut procéder en tout temps au contrôle des billets.
 
-tombola ou d'une œuvre d'utilité publique locale.
+<sup>2</sup> Il peut renoncer à ces contrôles lorsque les billets sont produits par un imprimeur qui est en mesure de garantir que les billets sont imprimés conformément aux dispositions légales en vigueur.
 
-Art. 10
+###### Art. 22 Lots non réclamés
 
-Contrôle des billets
+<sup>1</sup> Le droit de réclamer un lot est périmé après 6 mois. Le délai court dès la publication du résultat du tirage.
 
-1 La municipalité peut procéder en tout temps au contrôle des billets.
-2 Elle peut renoncer à ces contrôles lorsque les billets sont produits par un imprimeur qui est en mesure
+<sup>2</sup> Les lots non réclamés sont utilisés au profit de l'œuvre à laquelle est destinée la loterie ou d'une autre œuvre d'utilité publique du canton.
 
-de garantir que les billets sont imprimés conformément aux dispositions légales en vigueur.
+## Section IV Petits tournois de poker
 
-Section II
-Art. 11
+###### Art. 23 Demande
 
-Lotos
-Demande
+<sup>1</sup> La demande d'autorisation pour l'organisation d'un petit tournoi de poker est adressée au département au plus tard deux mois avant le début du tournoi, au moyen du formulaire officiel prévu à cet effet. Les demandes tardives ne seront pas prises en considération.
 
-1 La demande d'autorisation de loto est adressée au plus tard deux mois avant le début de l'exploitation
+<sup>2</sup> La documentation requise doit fournir les éléments suffisants pour déterminer si l'exploitant garantit le respect des exigences fixées par la législation fédérale et la réglementation cantonale.
 
-auprès de la municipalité de la commune du siège de la personne morale organisatrice, au moyen du
-formulaire officiel prévu à cet effet. Les demandes tardives peuvent être refusées.
-2 La demande indique:
+<sup>3</sup> La demande indique :
 
-a.
+- a. la raison sociale de la personne morale sollicitant l'autorisation ;
+- b. le cas échéant, le numéro fédéral d'entreprise de la personne morale (IDE) ;
+- c. la ou les dates prévues ;
+- d. le nombre de joueurs ;
+- e. le montant de la mise de départ ;
+- f. la somme des gains ;
+- g. le lieu du tournoi ;
+- h. la durée du tournoi ;
+- i. les règles de jeu appliquées ;
+- j. les informations sur la protection des joueurs contre le jeu excessif.
 
-la raison sociale de la personne morale sollicitant l'autorisation ;
+###### Art. 24 Vidéo-surveillance
 
-b.
+<sup>1</sup> Chaque exploitant de tournois de poker réguliers s'équipe d'un système de vidéo-surveillance et en assure la bonne marche.
 
-le cas échéant, le numéro fédéral d'entreprise de la personne morale (IDE) ;
+<sup>2</sup> Il veille à ce que seules aient accès aux enregistrements les personnes qui en ont besoin pour accomplir leurs tâches.
 
-c.
+<sup>3</sup> Les enregistrements du système de vidéo-surveillance sont mémorisés sous une forme appropriée et conservés en lieu sûr pendant quatre semaines au moins.
 
-le plan d'organisation du loto avec : le genre, le nombre et le prix des cartons ;
+<sup>4</sup> L'exploitant de tournois de poker réguliers informe le département en cas de dysfonctionnement du système de vidéo-surveillance si la surveillance des jeux ne peut plus être assurée en raison de cette perturbation.
 
-d.
+<sup>5</sup> Lorsque des infractions ou des irrégularités de jeu sont observées et filmées, ces dernières sont consignées dans un procès-verbal. L'exploitant de tournois de poker réguliers en informe le département.
 
-le nombre total, le genre et la valeur des lots ;
+<sup>6</sup> Le département décide de l'utilisation qui sera faite des enregistrements dans les cas prévus à l'al. 5. Aucun enregistrement ne doit être effacé ni détruit avant cette décision.
 
-e.
+<sup>7</sup> Le département en charge de la Police cantonale du commerce édicte par voie de directive des dispositions supplémentaires sur les exigences auxquelles le système de vidéo-surveillance et son exploitation doivent satisfaire.
 
-le lieu et la date de la manifestation à l'occasion de laquelle aura lieu le loto ;
+# Chapitre III Protection des données
 
-f.
+###### Art. 25 Protection des données
 
-la destination du produit du loto.
+<sup>1</sup> Les autorités cantonales et communales compétentes pour traiter les données personnelles s'assurent de l'utilité de la démarche dans le cadre de l'accomplissement de leurs tâches.
 
-Art. 12
+<sup>2</sup> Elles recourent au numéro AVS à 13 chiffres (NAVS 13) aux conditions de l'article 9 de la loi du 2 février 2010 d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (LVLHR).
 
-Lieu de la manifestation
+###### Art. 26 Catégories de données personnelles non sensibles
 
-1 La personne morale qui organise le loto doit avoir son siège dans la commune où est situé le local
+<sup>1</sup> Les catégories de données personnelles non sensibles traitées sont :
 
-choisi.
+- a. Les noms, prénoms, date de naissance, lieu de naissance, état civil, nationalités ;
+- b. le numéro AVS à 13 chiffres (NAVS 13) ;
+- c. les filiations ascendante et descendante ;
+- d. les adresses postales et coordonnées de contact (courriel, téléphone) ;
+- e. les professions, employeurs, formations ou l'acquisition d'une formation.
 
-2 A titre exceptionnel, elle peut organiser le loto dans un local d'une autre commune du canton si la
+###### Art. 27 Système d'information
 
-municipalité de cette commune donne son accord. Le département en est avisé.
+<sup>1</sup> Les données, y compris sensibles, sont traitées via un système d'information du département.
 
-Art. 13
+<sup>2</sup> Seules les personnes autorisées du département y ont accès.
 
-Lots
+<sup>3</sup> Pour le surplus, les exigences de la Direction générale du numérique et des systèmes d'information (DGNSI) en matière de sécurité informatique et de droits d'accès aux systèmes d'information de l'Etat de Vaud sont applicables.
 
-1 Les lots constitués par des marchandises usagées sont interdits.
-2 Les marchandises devront porter l'indication de leur valeur et le nom du fournisseur.
-3 Conformément aux dispositions légales applicables en matière de denrées alimentaires,
+###### Art. 28 Conservation, archivage et effacement des données
 
-l'organisateur du loto est responsable de s'assurer que :
+<sup>1</sup> Les données sont conservées 10 ans après la clôture du dossier.
 
-4
+<sup>2</sup> A l'échéance de ce délai de 10 ans, les données à archiver sont versées aux archives cantonales selon les règles définies dans le calendrier de conservation.
 
-a.
+<sup>3</sup> Les données qui ne sont pas versées aux archives cantonales à l'échéance de leur délai de conservation sont effacées.
 
-les denrées alimentaires sont emballées et étiquetées de manière conforme aux exigences légales ;
+# Chapitre IV Emoluments
 
-b.
+###### Art. 29 Principe
 
-les températures de conservation sont respectées jusqu'au départ de la personne ayant remporté le
-lot.
+<sup>1</sup> Toute personne qui sollicite de l'administration ou occasionne à cette dernière une prestation ou une décision liée à l'exécution de la législation en matière de jeux d'argent doit s'acquitter d'un émolument.
 
-4 Les autres exigences légales en matière d'hygiène et de droit alimentaire sont réservées.
+<sup>2</sup> Lorsque plusieurs personnes sont débitrices d'un émolument relatif à une prestation ou à une décision, elles en répondent solidairement, à moins que l'administration ne procède à une répartition différente des frais.
 
-Art. 14
+###### Art. 30 Émoluments de délivrance
 
-Prix des cartons
+<sup>1</sup> Les émoluments suivants sont perçus pour la délivrance des autorisations :
 
-1 Le prix maximum des cartons de lotos et fixé à CHF 5.2 Le prix de vente devra figurer sur tous les cartons officiels à usage unique, qu'ils soient fournis par les
+- a. loterie, loto ou tombola : CHF 150.- ;
+- b. petit tournoi de poker occasionnel : CHF 150.- ;
+- c. tournois de poker réguliers semestriellement : CHF 1000.-.
 
-préfectures ou par les communes.
+###### Art. 31 Frais supplémentaires d'intervention
 
-3 Les cartons officiels à usage unique porteront le numéro de la série à laquelle ils sont destinés.
-4 Les couleurs employées pour les cartons officiels à usage unique seront les suivantes :
+<sup>1</sup> Les interventions supplémentaires sollicitées ou occasionnées donnent lieu à la perception d'émoluments.
 
-a.
+<sup>2</sup> Entrent notamment dans la catégorie des interventions supplémentaires les courriers, les convocations, les attestations, les avertissements, les inspections et les décisions.
 
-vert, blanc et rose : série normale au prix de CHF 1.- ;
+<sup>3</sup> Les émoluments perçus à titre de frais supplémentaires d'intervention sont calculés sur la base de l'échelle suivante :
 
-b.
+- a. moins d'une demi-journée de travail : CHF 300.- ;
+- b. une demi-journée de travail : CHF 500.- ;
+- c. une journée de travail : CHF 800.-.
 
-brun et rouge brique : série royale au prix de CHF 2.- ;
+###### Art. 32 Majoration
 
-c.
+<sup>1</sup> L'administration peut percevoir des émoluments majorés de 50 % au plus pour des prestations ou des décisions :
 
-bleu et jaune : série super-royale au prix de CHF 3.- ;
+- a. fournies ou arrêtées d'urgence suite à une demande ;
+- b. fournies ou arrêtées en dehors des horaires de travail ordinaires.
 
-d.
+# Chapitre V Dispositions finales
 
-violet : série impériale au prix de CHF 5.-.
+###### Art. 33 Disposition finale
 
-Art. 15
+<sup>1</sup> Le règlement du 21 juin 1995 sur les loteries, tombolas et lotos (RLoto)[^9] est abrogé dès l'entrée en vigueur du présent règlement.
 
-Cartons autorisés
+###### Art. 34 Entrée en vigueur
 
-1 Peuvent seuls être mis en vente :
+<sup>1</sup> Le Département de l'économie, de l'innovation et du sport est chargé de l'exécution du présent règlement qui entre en vigueur avec effet au 1er janvier 2021.
 
-a.
-
-les cartons officiels à usage unique fournis par les préfectures ;
-
-b.
-
-les cartons officiels à usage unique ou ceux à usages multiples émis par les communes et sur
-lesquels figurent obligatoirement le nom ou les armoiries de la commune.
-
-2 L'utilisation de cartons officiels à usages multiples pour un loto exclut la possibilité de jouer au
-
-moyen de cartons officiels à usage unique.
-
-3 Lors de l'utilisation de cartons officiels à usages multiples, les règles suivantes doivent être
-
-appliquées :
-a.
-
-ils doivent être détenus ou délivrés par le greffe municipal et restent propriété de la commune ;
-
-b.
-
-la date du loto pour lequel ils sont délivrés doit figurer au verso ;
-
-c.
-
-le nombre de séries pour lequel le carton est valable et son prix doivent être indiqués clairement ;
-
-d.
-
-toutes les séries annoncées doivent être tirées.
-
-Art. 16
-
-Types de cartons
-
-1 Par carton officiel à usage unique, il faut entendre la feuille de participation où l'on biffe les numéros
-
-sortants et qui ne peut être utilisée qu'une seule fois.
-
-5
-
-2 Par carton officiel à usages multiples, il faut entendre les cartons en papier fort pouvant être utilisés
-
-pour plusieurs séries.
-
-Art. 17
-
-Contrôle des cartons
-
-1 La municipalité peut, en toute temps, procéder au contrôle des cartons.
-2 Elle peut renoncer à ces contrôles lorsque les cartons sont produits par un imprimeur qui est en
-
-mesure de garantir que les cartons sont imprimés conformément aux dispositions légales en vigueur.
-
-Section III
-Art. 18
-
-Petites loteries soumises à autorisation cantonale
-Demande
-
-1 Toute demande d'autorisation de petite loterie doit être adressée au département au moyen du
-
-formulaire officiel prévu à cet effet, au moins deux mois avant le début de l'exploitation. Les demandes
-tardives peuvent être refusées.
-2 La demande indique :
-
-a.
-
-la raison sociale de la personne morale sollicitant l'autorisation ;
-
-b.
-
-le cas échéant, le numéro fédéral d'entreprise de la personne morale (IDE) ;
-
-c.
-
-le nombre total et le prix des billets ;
-
-d.
-
-le nombre total, le genre et la valeur des lots ;
-
-e.
-
-la valeur du lot le plus cher ;
-
-f.
-
-le lieu où se déroulera la petite loterie, si celle-ci est organisée dans le cadre d'un événement se
-déroulant en un lieu défini ;
-
-g.
-
-la durée d'exploitation de la loterie ;
-
-h.
-
-des indications précises sur le type de billets, l'organisation, le tirage et la date de ce dernier ;
-
-i.
-
-la destination du produit de la petite loterie.
-
-Art. 19
-
-Consignation et expertise
-
-1 La département peut exiger des garanties telles que la consignation préalable des lots et l'expertise
-
-de ceux-ci, aux frais de l'organisateur.
-
-Art. 20
-
-Tirage préalable
-
-1 Sous réserve des loteries à tirage préalable, les billets indiquent la date du tirage. Celui-ci a lieu au
-
-plus tard un mois après la fin de l'exploitation de la loterie. Le résultat détaillé doit être publié par voie
-de presse ou par voie électronique, au plus tard dans les 30 jours. Les acheteurs de billets devront en
-être informés.
-
-6
-
-2 Les billets de loterie à tirage préalable sont conformes au modèle reconnu par le département. Le
-
-tirage des billets gagnants ne peut se faire qu'une fois les billets imprimés, fermés et en mains des
-organisateurs.
-
-Art. 21
-
-Contrôles des billets
-
-1 La département peut procéder en tout temps au contrôle des billets.
-2 Il peut renoncer à ces contrôles lorsque les billets sont produits par un imprimeur qui est en mesure
-
-de garantir que les billets sont imprimés conformément aux dispositions légales en vigueur.
-
-Art. 22
-
-Lots non réclamés
-
-1 Le droit de réclamer un lot est périmé après 6 mois. Le délai court dès la publication du résultat du
-
-tirage.
-
-2 Les lots non réclamés sont utilisés au profit de l'œuvre à laquelle est destinée la loterie ou d'une autre
-
-œuvre d'utilité publique du canton.
-
-Section IV
-Art. 23
-
-Petits tournois de poker
-Demande
-
-1 La demande d'autorisation pour l'organisation d'un petit tournoi de poker est adressée au
-
-département au plus tard deux mois avant le début du tournoi, au moyen du formulaire officiel prévu à
-cet effet. Les demandes tardives ne seront pas prises en considération.
-2 La documentation requise doit fournir les éléments suffisants pour déterminer si l'exploitant garantit
-
-le respect des exigences fixées par la législation fédérale et la réglementation cantonale.
-3 La demande indique :
-
-a.
-
-la raison sociale de la personne morale sollicitant l'autorisation ;
-
-b.
-
-le cas échéant, le numéro fédéral d'entreprise de la personne morale (IDE) ;
-
-c.
-
-la ou les dates prévues ;
-
-d.
-
-le nombre de joueurs ;
-
-e.
-
-le montant de la mise de départ ;
-
-f.
-
-la somme des gains ;
-
-g.
-
-le lieu du tournoi ;
-
-h.
-
-la durée du tournoi ;
-
-i.
-
-les règles de jeu appliquées ;
-
-j.
-
-les informations sur la protection des joueurs contre le jeu excessif.
-
-7
-
-Art. 24
-
-Vidéo-surveillance
-
-1 Chaque exploitant de tournois de poker réguliers s'équipe d'un système de vidéo-surveillance et en
-
-assure la bonne marche.
-
-2 Il veille à ce que seules aient accès aux enregistrements les personnes qui en ont besoin pour
-
-accomplir leurs tâches.
-
-3 Les enregistrements du système de vidéo-surveillance sont mémorisés sous une forme appropriée et
-
-conservés en lieu sûr pendant quatre semaines au moins.
-
-4 L'exploitant de tournois de poker réguliers informe le département en cas de dysfonctionnement du
-
-système de vidéo-surveillance si la surveillance des jeux ne peut plus être assurée en raison de cette
-perturbation.
-5 Lorsque des infractions ou des irrégularités de jeu sont observées et filmées, ces dernières sont
-
-consignées dans un procès-verbal. L'exploitant de tournois de poker réguliers en informe le
-département.
-
-6 Le département décide de l'utilisation qui sera faite des enregistrements dans les cas prévus à l'al. 5.
-
-Aucun enregistrement ne doit être effacé ni détruit avant cette décision.
-
-7 Le département en charge de la Police cantonale du commerce édicte par voie de directive des
-
-dispositions supplémentaires sur les exigences auxquelles le système de vidéo-surveillance et son
-exploitation doivent satisfaire.
-
-Chapitre III
-Art. 25
-
-Protection des données
-
-Protection des données
-
-1 Les autorités cantonales et communales compétentes pour traiter les données personnelles
-
-s'assurent de l'utilité de la démarche dans le cadre de l'accomplissement de leurs tâches.
-
-2 Elles recourent au numéro AVS à 13 chiffres (NAVS 13) aux conditions de l'article 9 de la loi du 2
-
-février 2010 d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des
-habitants et d'autres registres officiels de personnes (LVLHR).
-
-Art. 26
-
-Catégories de données personnelles non sensibles
-
-1 Les catégories de données personnelles non sensibles traitées sont :
-
-a.
-
-Les noms, prénoms, date de naissance, lieu de naissance, état civil, nationalités ;
-
-b.
-
-le numéro AVS à 13 chiffres (NAVS 13) ;
-
-c.
-
-les filiations ascendante et descendante ;
-
-d.
-
-les adresses postales et coordonnées de contact (courriel, téléphone) ;
-
-e.
-
-les professions, employeurs, formations ou l'acquisition d'une formation.
-
-8
-
-Art. 27
-
-Système d'information
-
-1 Les données, y compris sensibles, sont traitées via un système d'information du département.
-2 Seules les personnes autorisées du département y ont accès.
-3 Pour le surplus, les exigences de la Direction générale du numérique et des systèmes d'information
-
-(DGNSI) en matière de sécurité informatique et de droits d'accès aux systèmes d'information de l'Etat
-de Vaud sont applicables.
-
-Art. 28
-
-Conservation, archivage et effacement des données
-
-1 Les données sont conservées 10 ans après la clôture du dossier.
-2 A l'échéance de ce délai de 10 ans, les données à archiver sont versées aux archives cantonales selon
-
-les règles définies dans le calendrier de conservation.
-
-3 Les données qui ne sont pas versées aux archives cantonales à l'échéance de leur délai de
-
-conservation sont effacées.
-
-Chapitre IV
-Art. 29
-
-Emoluments
-
-Principe
-
-1 Toute personne qui sollicite de l'administration ou occasionne à cette dernière une prestation ou une
-
-décision liée à l'exécution de la législation en matière de jeux d'argent doit s'acquitter d'un émolument.
-2 Lorsque plusieurs personnes sont débitrices d'un émolument relatif à une prestation ou à une
-
-décision, elles en répondent solidairement, à moins que l'administration ne procède à une répartition
-différente des frais.
-
-Art. 30
-
-Émoluments de délivrance
-
-1 Les émoluments suivants sont perçus pour la délivrance des autorisations :
-
-a.
-
-loterie, loto ou tombola : CHF 150.- ;
-
-b.
-
-petit tournoi de poker occasionnel : CHF 150.- ;
-
-c.
-
-tournois de poker réguliers semestriellement : CHF 1000.-.
-
-Art. 31
-
-Frais supplémentaires d'intervention
-
-1 Les interventions supplémentaires sollicitées ou occasionnées donnent lieu à la perception
-
-d'émoluments.
-
-2 Entrent notamment dans la catégorie des interventions supplémentaires les courriers, les
-
-convocations, les attestations, les avertissements, les inspections et les décisions.
-
-3 Les émoluments perçus à titre de frais supplémentaires d'intervention sont calculés sur la base de
-
-l'échelle suivante :
-a.
-
-moins d'une demi-journée de travail : CHF 300.- ;
-
-9
-
-b.
-
-une demi-journée de travail : CHF 500.- ;
-
-c.
-
-une journée de travail : CHF 800.-.
-
-Art. 32
-
-Majoration
-
-1 L'administration peut percevoir des émoluments majorés de 50 % au plus pour des prestations ou des
-
-décisions :
-a.
-
-fournies ou arrêtées d'urgence suite à une demande ;
-
-b.
-
-fournies ou arrêtées en dehors des horaires de travail ordinaires.
-
-Chapitre V
-Art. 33
-
-Dispositions finales
-
-Disposition finale
-
-1 Le règlement du 21 juin 1995 sur les loteries, tombolas et lotos (RLoto)[H] est abrogé dès l'entrée en
-
-vigueur du présent règlement.
-
-[H] Règlement du 21.06.1955 sur les loteries, tombolas et lotos (BLV 935.53.1)
-
-Art. 34
-
-Entrée en vigueur
-
-1 Le Département de l'économie, de l'innovation et du sport est chargé de l'exécution du présent
-
-règlement qui entre en vigueur avec effet au 1er janvier 2021.
-
-10
+[^1]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^2]: Loi fédérale du 29.09.2017 sur les jeux d'argent (RS 935.51)
+[^3]: Ordonnance du 07.11.2018 sur les jeux d’argent (RS 935.511)
+[^4]: Concordat du 20.05.2019 sur les jeux d’argent au niveau suisse (BLV 935.97)
+[^5]: Convention du 25.11.2019 romande sur les jeux d’argent (BLV 935.98)
+[^6]: Loi du 26.01.2021 d'application de la loi fédérale du 29 septembre 2017 sur les jeux d'argent (BLV 935.51)
+[^7]: Historique: Modif. 1 du 05.06.2024 (Introduction Al. 5-6; entrée en vigueur au 01.06.2024)
+[^8]: Voir l'organigramme de l'Etat de Vaud
+[^9]: Règlement du 21.06.1955 sur les loteries, tombolas et lotos (BLV 935.53.1)
