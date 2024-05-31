@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/5/versions/2408/show_as_json"
+version: "2024-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/5/versions/2455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7566"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Viehsteuer \*
 
 (Viehsteuerverordnung, ViehStV)
 
-Vom 22.04.2014 (Stand 01.01.2023)
+Vom 22.04.2014 (Stand 01.06.2024)
 
 Der Regierungsrat,
 
@@ -38,9 +38,13 @@ verordnet:
 
 <sup>2</sup> Je Bienenvolk beträgt die Steuer 1.00 Franken. \*
 
+<sup>3</sup> Für Schafe wird während der Dauer des nationalen Programms zur Bekämpfung der Moderhinke gemäss Artikel 229 ff. Tierseuchenverordnung[^2] in Ergänzung zur Abgabe gemäss Absatz 1 Buchstabe e eine Abgabe von 1.00 Franken pro Tier erhoben. \*
+
 ###### Art. 2 Einzug
 
-<sup>1</sup> Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung[^2] vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher Betriebsdatenerhebung und für ausserkantonale Alptiere der Tag der Alpfahrt. \*
+<sup>1</sup> Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung[^3] vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher Betriebsdatenerhebung und für ausserkantonale Alptiere der Tag der Alpfahrt. \*
+
+<sup>2</sup> Viehsteuern gemäss Artikel 1 und Entsorgungsbeiträge gemäss Absatz 1, die sich zusammen auf weniger als 20 Franken belaufen, werden nicht bezogen. \*
 
 ###### Art. 3 Kostentragung im Schadenfall
 
@@ -65,6 +69,8 @@ SBE 2014 10
 | 24.01.2023 | 01.01.2023 | Erlasstitel | geändert | SBE 2023 06 |
 | 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, c. | geändert | SBE 2023 06 |
 | 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, e. | geändert | SBE 2023 06 |
+| 14.11.2023 | 01.06.2024 | Art. 1 Abs. 3 | eingefügt | SBE 2023 40 |
+| 14.11.2023 | 01.06.2024 | Art. 2 Abs. 2 | eingefügt | SBE 2023 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -76,7 +82,10 @@ SBE 2014 10
 | Art. 1 Abs. 1, c. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
 | Art. 1 Abs. 1, e. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
 | Art. 1 Abs. 2 | 26.06.2018 | 01.01.2018 | geändert | SBE 2018 18 |
+| Art. 1 Abs. 3 | 14.11.2023 | 01.06.2024 | eingefügt | SBE 2023 40 |
 | Art. 2 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 2 Abs. 2 | 14.11.2023 | 01.06.2024 | eingefügt | SBE 2023 40 |
 
 [^1]: GS IV G/3/2
-[^2]: GS IX D/633/2
+[^2]: SR 916.401
+[^3]: GS IX D/633/2
