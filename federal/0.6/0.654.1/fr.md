@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accord multilatéral du 27 janvier 2016 entre autorités compétentes portant sur l'échange des déclarations pays par pays"
 lang: "fr"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-785-20240501-fr-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-785-20240601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 16 juin 2017[^1]
 
 Entré en vigueur le 1<sup>er</sup> décembre 2017
 
-(État le 1<sup>er</sup> mai 2024)
+(État le 1<sup>er</sup> juin 2024)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange de déclarations pays par pays (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à cette même Convention concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le Protocole (la «Convention»)[^2], ou des territoires couverts par cette Convention, ou ont signé ou exprimé leur intention de signer la Convention et reconnu que la Convention doit être en vigueur et avoir pris effet à leur égard avant le début de l’échange automatique des déclarations pays par pays,
 
@@ -156,7 +156,7 @@ Champ d’application le 1
 
 er
 
-mai 2024
+juin 2024
 
 La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays à l’égard des États et territoires suivants en vertu de la section 8, par. 2, de cet accord:
 
@@ -187,7 +187,7 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Colombie | 1<sup>er</sup> janvier 2018** |
 | Costa Rica | 1<sup>er</sup> janvier 2018**[^3] |
 | Croatie | 1<sup>er</sup> janvier 2018 |
-| Curaçao | 1<sup>er</sup> janvier 2018* |
+| Curaçao | 1<sup>er</sup> janvier 2018**[^4] |
 | Danemark | 1<sup>er</sup> janvier 2018** |
 | Émirats arabes unis | 1<sup>er</sup> janvier 2019* |
 | Espagne | 1<sup>er</sup> janvier 2018** |
@@ -253,9 +253,10 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Tunisie | 1<sup>er</sup> janvier 2018* |
 | Turquie | 1<sup>er</sup> janvier 2019 |
 | Uruguay | 1<sup>er</sup> janvier 2018** |
-| * Ces États et territoires appliquent l’échange automatique de renseignements de manière non-réciproque permanente sur la base d’une notification selon l’al. 1 b) de la section 8 de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de déclarations pays par pays de la part de la Suisse, mais lui transfèrent de telles déclarations.** Y inclus les déclarations pays par pays qui ont été fournies volontairement en Suisse pour les périodes fiscales 2016 et 2017 conformément à la déclaration relative à la date d’effet pour l’échange de renseignements prévus par l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays[^4]. |  |
+| * Ces États et territoires appliquent l’échange automatique de renseignements de manière non-réciproque permanente sur la base d’une notification selon l’al. 1 b) de la section 8 de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de déclarations pays par pays de la part de la Suisse, mais lui transfèrent de telles déclarations.** Y inclus les déclarations pays par pays qui ont été fournies volontairement en Suisse pour les périodes fiscales 2016 et 2017 conformément à la déclaration relative à la date d’effet pour l’échange de renseignements prévus par l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays[^5]. |  |
 
 [^1]: RO 2017 7243
 [^2]: RS 0.652.1
 [^3]: Jusqu’à et y compris la période fiscale 2022, le Costa Rica transmet uniquement et ne reçoit pas de déclarations pays par pays. À partir de la période fiscale 2023 (échange à partir de 2025), la Suisse et le Costa Rica échangent réciproquement des déclarations pays par pays.
-[^4]: RO 2018 25
+[^4]: Jusqu’à et y compris la période fiscale 2022, Curaçao transmet uniquement et ne reçoit pas de déclarations pays par pays. À partir de la période fiscale 2023 (échange à partir de 2025), la Suisse et Curaçao échangent réciproquement des déclarations pays par pays.
+[^5]: RO 2018 25
