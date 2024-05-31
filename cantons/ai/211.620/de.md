@@ -3,1831 +3,596 @@ jurisdiction: "AI"
 number: "211.620"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210007/de"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.620/versions/2275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/885"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Appenzell Innerrhoden
 
 211.620
 
 Verordnung über das Grundbuch
+
 (VGB)
-vom 31. Oktober 2005 (Stand 1. November 2021)
+
+vom 31.10.2005 (Stand 01.06.2024)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 97 und 99 des Einführungsgesetzes zum Zivilgesetzbuch
-vom 29. April 2012 (EG ZGB), *
+
+gestützt auf Art. 97 und 99 des Einführungsgesetzes zum Zivilgesetzbuch vom 29. April 2012 (EG ZGB), \*
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-Art. 1
-1
+# A. Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Diese Verordnung regelt:
+<sup>1</sup> Diese Verordnung regelt:
 
-a)
-b)
-c)
-d)
-e)
-f)
+- a) die Einführung des eidgenössischen Grundbuches;
+- b) die kantonalen Grundbucheinrichtungen;
+- c) die laufende Grundbuchführung;
+- d) die Führung des Grundbuches mit elektronischer Datenverarbeitung;
+- e) die Organisation des Grundbuchwesens;
+- f) die Veröffentlichung des Erwerbs des Eigentums an Grundstücken.
 
-die Einführung des eidgenössischen Grundbuches;
-die kantonalen Grundbucheinrichtungen;
-die laufende Grundbuchführung;
-die Führung des Grundbuches mit elektronischer Datenverarbeitung;
-die Organisation des Grundbuchwesens;
-die Veröffentlichung des Erwerbs des Eigentums an Grundstücken.
+###### Art. 1a \* …
 
-Art. 1a *
-1
+# B. Einführung des eidgenössischen Grundbuches
 
-Begriffsbestimmung
+## B.I. Allgemeine Bestimmungen
 
-In dieser Verordnung gilt als Grundbuchamt
+###### Art. 2 Grundsatz
 
-a)
-b)
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle führt das eidgenössische Grundbuch ein. \*
 
-im inneren Landesteil das Grundbuch- und Erbschaftsamt Appenzell;
-im äusseren Landesteil das Grundbuchamt Oberegg.
+<sup>2</sup> Hierzu hat sie eine umfassende Bereinigung der Rechtsverhältnisse an den einbezogenen Grundstücken vorzunehmen. \*
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 3 Zweck der Bereinigung
 
-211.620
+<sup>1</sup> Die Bereinigung bezweckt:
 
-Kanton Appenzell Innerrhoden
+- a) die Feststellung und Eintragung nicht protokollierter Rechte, insbesondere der vor dem 1. Januar 1912 entstandenen Rechtsverhältnisse, die nach den Bestimmungen des ZGB eintragungspflichtig sind;
+- b) die Überprüfung der in den kantonalen Registern eingetragenen Rechte, die Behebung bestehender Mängel und die Überführung der bereinigten Rechte in das eidgenössische Grundbuch;
+- c) die Löschung der nicht eintragungsfähigen und der untergegangenen Rechte.
 
-B. Einführung des eidgenössischen Grundbuches
-B.I. Allgemeine Bestimmungen
-Art. 2
+###### Art. 4 Durchführung
 
-Grundsatz
+<sup>1</sup> Die Bereinigung wird unter der Leitung des Grundbuchverwalters[^1] oder eines seiner Stellvertreter durchgeführt. \*
 
-Das Grundbuchamt Appenzell und das Grundbuchamt Oberegg führen das
-eidgenössische Grundbuch ein.
-1
+<sup>2</sup> Die Standeskommission kann kantonale Bereinigungsbeamte, welchen Stellvertreterfunktion zukommt, ernennen. Sie unterstützen den mit der Leitung der Bereinigung betrauten Grundbuchverwalter oder Grundbuchverwalter-Stellvertreter.
 
-Hierzu haben sie eine umfassende Bereinigung der Rechtsverhältnisse an
-den einbezogenen Grundstücken vorzunehmen.
-2
+###### Art. 5 Mitwirkungspflicht der Beteiligten und der Behörden
 
-Art. 3
-1
+<sup>1</sup> Die Grundstückseigentümer und die weiteren Beteiligten sind zur Mitwirkung im Bereinigungsverfahren verpflichtet. Wird zweimal unentschuldigt einer Vorladung oder Aufforderung zur Mitwirkung nicht nachgekommen, so wird das Verfahren trotzdem fortgesetzt.
 
-Zweck der Bereinigung
+<sup>2</sup> Die Behörden sind verpflichtet, den Bereinigungsorganen die für die Durchführung der Bereinigung erforderlichen Auskünfte kostenlos zu erteilen.
 
-Die Bereinigung bezweckt:
+<sup>3</sup> In gleicher Weise sind die Vermessungsorgane verpflichtet, die für die Bereinigung erforderlichen und vorhandenen Daten und Auskünfte den Bereinigungsorganen kostenlos zu überlassen.
 
-a)
-b)
-c)
+###### Art. 6 \* …
 
-Art. 4
+###### Art. 7 Gebühren
 
-die Feststellung und Eintragung nicht protokollierter Rechte, insbesondere der vor dem 1. Januar 1912 entstandenen Rechtsverhältnisse, die nach den Bestimmungen des ZGB eintragungspflichtig sind;
-die Überprüfung der in den kantonalen Registern eingetragenen
-Rechte, die Behebung bestehender Mängel und die Überführung der
-bereinigten Rechte in das eidgenössische Grundbuch;
-die Löschung der nicht eintragungsfähigen und der untergegangenen
-Rechte.
-Durchführung
+<sup>1</sup> Die Kosten des Bereinigungsverfahrens trägt der Staat.
 
-Die Bereinigung wird unter der Leitung des Grundbuchverwalters1) oder einer seiner Stellvertreter durchgeführt.
-1
+<sup>2</sup> Für die den bisherigen öffentlichen Büchern entnommenen Eintragungen in das Grundbuch dürfen keine Gebühren erhoben werden.
 
-Die Standeskommission kann kantonale Bereinigungsbeamte, welchen
-Stellvertreterfunktion zukommt, ernennen. Sie unterstützen den mit der Leitung der Bereinigung betrauten Grundbuchverwalter oder Grundbuchverwalter-Stellvertreter.
-2
+## B.II. Bereinigungsverfahren
 
-1)
+### B.II.1. Einvernehmliche Erledigung
 
-2
+###### Art. 8 Vorprüfung
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle stellt vor jeder Bereinigungsverhandlung durch Vorprüfung fest: \*
 
-Kanton Appenzell Innerrhoden
-Art. 5
+- a) Einträge, die nicht zu bereinigen sind;
+- b) Einträge, Vermerke und Ansprüche, die zu bereinigen sind und einer Vereinbarung bedürfen;
+- c) unzulässige und offensichtlich bedeutungslose Einträge, die zu löschen sind.
 
-211.620
+###### Art. 9 Bereinigungsverhandlung
 
-Mitwirkungspflicht der Beteiligten und der Behörden
+<sup>1</sup> Mit den Grundstückseigentümern und soweit erforderlich mit den weiteren Beteiligten ist über bestehende Einträge, Vermerke und Ansprüche, die nach dem Ergebnis der Vorprüfung zu bereinigen sind, zu verhandeln.
 
-Die Grundstückseigentümer und die weiteren Beteiligten sind zur Mitwirkung im Bereinigungsverfahren verpflichtet. Wird zweimal unentschuldigt einer Vorladung oder Aufforderung zur Mitwirkung nicht nachgekommen, so
-wird das Verfahren trotzdem fortgesetzt.
-1
+<sup>2</sup> Dabei ist ihre Bereitschaft zur Erledigung der Bereinigungsfälle abzuklären und gleichzeitig die Bereinigung nach Möglichkeit durchzuführen.
 
-Die Behörden sind verpflichtet, den Bereinigungsorganen die für die Durchführung der Bereinigung erforderlichen Auskünfte kostenlos zu erteilen.
-2
+<sup>3</sup> Bedürfen eingetragene Rechtsverhältnisse einer vertraglichen Erneuerung, Änderung oder Ergänzung und können sich die Beteiligten hierüber nicht einigen, so verweist die für das Grundbuchwesen zuständige Stelle den Fall zur gerichtlichen Erledigung nach Art. 17 Abs. 1 dieser Verordnung. \*
 
-In gleicher Weise sind die Vermessungsorgane verpflichtet, die für die Bereinigung erforderlichen und vorhandenen Daten und Auskünfte den Bereinigungsorganen kostenlos zu überlassen.
-3
+### B.II.2. Behandlung der eingetragenen und angemeldeten Rechte und Lasten
 
-Art. 6 *
+###### Art. 10 Altrechtliche Verhältnisse
 
-…
+<sup>1</sup> Eingetragene altrechtliche Zeddel, die nicht nach Art. 13 dieser Verordnung gelöscht oder umgewandelt werden können, sind im Grundbuch in der Kolumne der Grundpfandrechte mit der Bezeichnung "altrechtlicher Zeddel" einzutragen.
 
-Art. 7
+###### Art. 11 Eigentum
 
-Gebühren
+<sup>1</sup> Die Eigentumsverhältnisse sind zu überprüfen und die Eigentümerbezeichnungen zu vervollständigen.
 
-1
+<sup>2</sup> Ist ein Eigentumseintrag infolge ausserbuchlichen Erwerbs nicht nachgeführt, so veranlasst die für das Grundbuchwesen zuständige Stelle den Erwerber zur Beschaffung der notwendigen Ausweise und zur Anmeldung. Wird dieser Aufforderung keine Folge geleistet, so kann die Eintragung von Amtes wegen auf Kosten des Erwerbers erfolgen. \*
 
-Die Kosten des Bereinigungsverfahrens trägt der Staat.
+<sup>3</sup> Für Grundstücke, über die bisher kein Eigentumseintrag besteht, hat der Erwerber den Eigentumserwerb gestützt auf ein Ersitzungsverfahren gemäss Art. 662 ZGB nachzuweisen.
 
-Für die den bisherigen öffentlichen Büchern entnommenen Eintragungen in
-das Grundbuch dürfen keine Gebühren erhoben werden.
-2
+<sup>4</sup> … \*
 
-B.II. Bereinigungsverfahren
-B.II.1. Einvernehmliche Erledigung
-Art. 8
+<sup>5</sup> … \*
 
-Vorprüfung
+###### Art. 12 Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen
 
-Das Grundbuchamt stellt vor jeder Bereinigungsverhandlung durch Vorprüfung fest:
-1
+<sup>1</sup> Eingetragene Rechtsverhältnisse, die keiner Änderung bedürfen, sind mit ihrem ursprünglichen Eintragungsdatum zu übertragen.
 
-a)
-b)
-c)
+<sup>2</sup> Von Amtes wegen werden gelöscht:
 
-Einträge, die nicht zu bereinigen sind;
-Einträge, Vermerke und Ansprüche, die zu bereinigen sind und einer
-Vereinbarung bedürfen;
-unzulässige und offensichtlich bedeutungslose Einträge, die zu
-löschen sind.
+- a) Nutzniessung und Wohnrecht infolge Todes des Berechtigten;
+- b) befristete Dienstbarkeiten und Grundlasten infolge Zeitablaufs;
+- c) \* …
 
-3
+<sup>2<sup>bis</sup></sup> Wird ein altrechtlicher Eintrag von einem Beteiligten als hinfällig bezeichnet oder vom Grundbuchverwalter als bedeutungslos erkannt, und weigert sich der aus den Büchern ersichtliche Berechtigte, die Löschungsbewilligung zu erteilen, ist das Klageverfahren nach Art. 17 durchzuführen. \*
 
-211.620
-Art. 9
+<sup>2<sup>ter</sup></sup> In den Büchern eingetragene Dienstbarkeiten und Grundlasten und vorgemerkte Rechte, die nicht bedeutungslos, aber nach geltendem Recht nicht eintragungsfähig sind und nicht durch Vereinbarung in eine eintragungsfähige Form überführt werden können, sind im Grundbuch anzumerken (Art. 45 SchlT ZGB). \*
 
-Kanton Appenzell Innerrhoden
-Bereinigungsverhandlung
+<sup>3</sup> Andere Einträge, die jede rechtliche Bedeutung verloren haben oder nicht eintragungsfähig sind, werden nach Art. 964 ZGB oder nötigenfalls nach Art. 976 ZGB gelöscht.
 
-Mit den Grundstückseigentümern und soweit erforderlich mit den weiteren
-Beteiligten ist über bestehende Einträge, Vermerke und Ansprüche, die nach
-dem Ergebnis der Vorprüfung zu bereinigen sind, zu verhandeln.
-1
+<sup>4</sup> Ist der Berechtigte nicht feststellbar, so wird die Löschungsverfügung während der öffentlichen Auflage der Fertigstellung der Grundbucheinführung bei der für das Grundbuchwesen zuständigen Stelle aufgelegt. \*
 
-Dabei ist ihre Bereitschaft zur Erledigung der Bereinigungsfälle abzuklären
-und gleichzeitig die Bereinigung nach Möglichkeit durchzuführen.
-2
+###### Art. 13 Grundpfandrechte
 
-Bedürfen eingetragene Rechtsverhältnisse einer vertraglichen Erneuerung,
-Änderung oder Ergänzung und können sich die Beteiligten hierüber nicht einigen, so verweist das Grundbuchamt den Fall zur gerichtlichen Erledigung
-nach Art. 17 Abs. 1 dieser Verordnung.
-3
+<sup>1</sup> Anlässlich der Bereinigung der Grundpfandrechte wirken die Bereinigungsorgane darauf hin, dass altrechtliche Pfandrechte gelöscht und durch die Neuerrichtung eines Pfandrechtes nach den Vorschriften des ZGB ersetzt werden.
 
-B.II.2. Behandlung der eingetragenen und angemeldeten Rechte und
-Lasten
-Art. 10
+<sup>2</sup> Die für das Grundbuchwesen zuständige Stelle verlangt alle Pfandtitel ein, soweit sie zu entkräften, nachzuführen oder zu kontrollieren sind. Wird dieser Aufforderung nicht nachgekommen, so ist die für das Grundbuchwesen zuständige Stelle von der Verantwortung entlastet, die sich aus der Nichteintragung der Änderung ergeben könnte. \*
 
-Altrechtliche Verhältnisse
+<sup>3</sup> Werden Pfandtitel vermisst, sind die dazu Berechtigten zur Einleitung des Verfahrens auf Kraftloserklärung gemäss den Bestimmungen des ZGB aufzufordern. \*
 
-Eingetragene altrechtliche Zeddel, die nicht nach Art. 13 dieser Verordnung
-gelöscht oder umgewandelt werden können, sind im Grundbuch in der Kolumne der Grundpfandrechte mit der Bezeichnung "altrechtlicher Zeddel"
-einzutragen.
-1
+###### Art. 14 Hauptbuchblatt und Grundstücksnummer
 
-Art. 11
+<sup>1</sup> Die Aufnahme der Grundstücke in das eidgenössische Grundbuch erfolgt durch Anlegung der vorgeschriebenen Hauptbuchblätter.
 
-Eigentum
+<sup>2</sup> Die Hauptbuchblattnummern müssen mit den im Vermessungswerk zugeteilten Grundstücknummern übereinstimmen.
 
-Die Eigentumsverhältnisse sind zu überprüfen und die Eigentümerbezeichnungen zu vervollständigen.
-1
+<sup>3</sup> Für Grundstücke, die zum Finanzvermögen gehören, sowie für die zum Verwaltungsvermögen und zu den öffentlichen Sachen im Gemeingebrauch gehörenden Grundstücke (Art. 944 ZGB) sind Hauptbuchblätter anzulegen. \*
 
-Ist ein Eigentumseintrag infolge ausserbuchlichen Erwerbs nicht nachgeführt, so veranlasst das Grundbuchamt den Erwerber zur Beschaffung der
-notwendigen Ausweise und zur Anmeldung. Wird dieser Aufforderung keine
-Folge geleistet, so kann die Eintragung von Amtes wegen auf Kosten des
-Erwerbers erfolgen.
-2
+### B.II.3. Anmeldung und Behandlung noch nicht eingetragener Rechte
 
-Für Grundstücke, über die bisher kein Eigentumseintrag besteht, hat der
-Erwerber den Eigentumserwerb gestützt auf ein Ersitzungsverfahren gemäss Art. 662 ZGB nachzuweisen.
-3
+###### Art. 15 Publikation des Aufrufes zur Anmeldung von Rechten
 
-4
+<sup>1</sup> Nach erfolgter Bereinigung der eingetragenen und angemeldeten Rechte erlassen die Bereinigungsorgane eine direkte Information (Zustellung eines Grundbuchauszuges) an die beteiligten Grundstückseigentümer. Zusätzlich publizieren sie unter Hinweis auf Art. 44 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 (SchlT ZGB) einen öffentlichen Aufruf im amtlichen Publikationsorgan.
 
-…*
+<sup>2</sup> In der Publikation fordern die Bereinigungsorgane die Beteiligten auf,
 
-5
+- a) allfällig bestehende, aber noch nicht eingetragene Rechte an Grundstücken zur Eintragung sowie
+- b) bereits eingetragene, aber tatsächlich untergegangene Rechte zur Löschung anzumelden.
 
-…*
+<sup>3</sup> Die Anmeldefrist beträgt 30 Tage ab der Publikation.
 
-4
+<sup>4</sup> Nach unbenütztem Ablauf der Anmeldefrist im Sinne von Abs. 3 dieses Artikels sind altrechtliche Ansprüche gemäss Abs. 2 lit. a dieses Artikels verwirkt.
 
-Kanton Appenzell Innerrhoden
-Art. 12
+###### Art. 16 Anmeldung und Erledigung
 
-211.620
+<sup>1</sup> Die Anmeldung muss enthalten:
 
-Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen
+- a) die genaue Bezeichnung und Umschreibung des Anspruches;
+- b) die Bezeichnung des Rechtstitels – oder wenn ein solcher nicht bekannt ist – die Angabe, seit wann das Recht nachweisbar ausgeübt wird;
+- c) die Bezeichnung des belasteten Grundstückes;
+- d) die Bezeichnung des berechtigten Grundstückes oder der berechtigten Person;
+- e) bei Grundlasten den mutmasslichen Gesamtwert;
+- f) bei Grundpfandrechten die Angabe von Pfandsumme, Schuldner und Gläubiger.
 
-Eingetragene Rechtsverhältnisse, die keiner Änderung bedürfen, sind mit
-ihrem ursprünglichen Eintragungsdatum zu übertragen.
-1
+<sup>2</sup> Die Anmeldungen sind mit einem Eingangsvermerk und einer fortlaufenden Nummer zu versehen und geordnet zu sammeln.
 
-2
+<sup>3</sup> Die Bereinigungsorgane erledigen zusammen mit den Beteiligten die eingegangenen Anmeldungen nach den vorstehenden Bestimmungen.
 
-Von Amtes wegen werden gelöscht:
+### B.II.4. Gerichtliche Behandlung
 
-a)
-b)
-c) *
+###### Art. 17 Klagefristansetzung
 
-Nutzniessung und Wohnrecht infolge Todes des Berechtigten;
-befristete Dienstbarkeiten und Grundlasten infolge Zeitablaufs;
-…
+<sup>1</sup> Kann im Bereinigungsverfahren zwischen den Beteiligten über Bestand, Inhalt, Umfang oder Rang eines Rechtes keine gütliche Einigung erzielt werden, so setzen die Bereinigungsorgane den Beteiligten eine Frist von 60 Tagen an, um die Sache gerichtlich anhängig zu machen. Das Verfahren richtet sich nach der Zivilprozessgesetzgebung. \*
 
-Wird ein altrechtlicher Eintrag von einem Beteiligten als hinfällig bezeichnet oder vom Grundbuchverwalter als bedeutungslos erkannt, und weigert
-sich der aus den Büchern ersichtliche Berechtigte, die Löschungsbewilligung
-zu erteilen, ist das Klageverfahren nach Art. 17 durchzuführen. *
-2bis
+<sup>2</sup> In der Klagefristansetzung ist darauf hinzuweisen, dass nach unbenütztem Fristablauf der geltend gemachte Anspruch im Bereinigungsverfahren nicht mehr berücksichtigt wird.
 
-In den Büchern eingetragene Dienstbarkeiten und Grundlasten und vorgemerkte Rechte, die nicht bedeutungslos, aber nach geltendem Recht nicht
-eintragungsfähig sind und nicht durch Vereinbarung in eine eintragungsfähige Form überführt werden können, sind im Grundbuch anzumerken (Art. 45
-SchlT ZGB). *
-2ter
+###### Art. 18 Zuweisung der Klägerrolle
 
-Andere Einträge, die jede rechtliche Bedeutung verloren haben oder nicht
-eintragungsfähig sind, werden nach Art. 964 ZGB oder nötigenfalls nach Art.
-976 ZGB gelöscht.
-3
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle weist die Klägerrolle zu: \*
 
-Ist der Berechtigte nicht feststellbar, so wird die Löschungsverfügung während der öffentlichen Auflage der Fertigstellung der Grundbucheinführung
-beim Grundbuchamt aufgelegt.
-4
+- a) jedem Ansprecher, der ein nicht eingetragenes Recht geltend macht oder die Änderung eines Eintrages beantragt;
+- b) jedem Ansprecher, der ein in der kantonalen Grundbucheinrichtung eingetragenes Recht ganz oder teilweise bestreitet;
+- c) dem Berechtigten, wenn beide Parteien oder die Bereinigungsorgane im Bereinigungsverfahren die Änderung eines eingetragenen Rechtes verlangen oder wenn über den Gesamtwert einer Grundlast, welcher für deren Eintragung Voraussetzung ist, keine Verständigung erzielt werden kann.
 
-Art. 13
+### B.II.5. Bereinigungsabschluss und Inkraftsetzung
 
-Grundpfandrechte
+###### Art. 19 Publikation des Abschlusses der Bereinigungsarbeiten
 
-Anlässlich der Bereinigung der Grundpfandrechte wirken die Bereinigungsorgane darauf hin, dass altrechtliche Pfandrechte gelöscht und durch die
-Neuerrichtung eines Pfandrechtes nach den Vorschriften des ZGB ersetzt
-werden.
-1
+<sup>1</sup> Der Abschluss der Bereinigungsarbeiten ist durch die Bereinigungsorgane im amtlichen Publikationsorgan anzuzeigen.
 
-Das Grundbuchamt verlangt alle Pfandtitel ein, soweit sie zu entkräften,
-nachzuführen oder zu kontrollieren sind. Wird dieser Aufforderung nicht
-nachgekommen, so ist das Grundbuchamt von der Verantwortung entlastet,
-die sich aus der Nichteintragung der Änderung ergeben könnte.
-2
+<sup>2</sup> In der Publikation ist darauf hinzuweisen, dass:
 
-Werden Pfandtitel vermisst, sind die dazu Berechtigten zur Einleitung des
-Verfahrens auf Kraftloserklärung gemäss den Bestimmungen des ZGB aufzufordern. *
-3
+- a) \* das bereinigte Grundbuch während 60 Tagen zur öffentlichen Einsicht auf der für das Grundbuchwesen zuständigen Stelle aufliegt;
+- b) innert der Auflagefrist bei den Bereinigungsorganen Einwendungen wegen Mängeln und Unrichtigkeiten erhoben werden können;
+- c) eintragungsbedürftige, noch nicht eingetragene Rechte anzumelden sind, andernfalls sie vom Zeitpunkt der Inkraftsetzung des Grundbuches an gegenüber gutgläubigen Dritten nicht mehr geltend gemacht werden können.
 
-5
+###### Art. 20 Behandlung der Einwendungen und der angemeldeten Rechte
 
-211.620
-Art. 14
+<sup>1</sup> Die Bereinigungsorgane erledigen zusammen mit den Beteiligten die neuen Ansprüche nach den Bestimmungen dieser Verordnung.
 
-Kanton Appenzell Innerrhoden
-Hauptbuchblatt und Grundstücksnummer
+<sup>2</sup> Auf bereits behandelte Begehren tritt die für das Grundbuchwesen zuständige Stelle nicht mehr ein und erlässt eine anfechtbare Verfügung. \*
 
-Die Aufnahme der Grundstücke in das eidgenössische Grundbuch erfolgt
-durch Anlegung der vorgeschriebenen Hauptbuchblätter.
-1
+###### Art. 21 Offene Rechtsverhältnisse
 
-Die Hauptbuchblattnummern müssen mit den im Vermessungswerk zugeteilten Grundstücknummern übereinstimmen.
-2
+<sup>1</sup> Die noch streitigen dinglichen Rechte bleiben bzw. werden von Amtes wegen durch eine vorläufige Eintragung (Art. 961 ZGB) gesichert.
 
-Für Grundstücke, die zum Finanzvermögen gehören, sowie für die zum
-Verwaltungsvermögen und zu den öffentlichen Sachen im Gemeingebrauch
-gehörenden Grundstücke (Art. 944 ZGB) sind Hauptbuchblätter anzulegen. *
-3
+<sup>2</sup> Nach rechtskräftiger Erledigung des Streites wird die vorläufige Eintragung gelöscht und gegebenenfalls durch die definitive ersetzt. \*
 
-B.II.3. Anmeldung und Behandlung noch nicht eingetragener Rechte
-Art. 15
+###### Art. 22 Verifikation und Inkraftsetzung
 
-Publikation des Aufrufes zur Anmeldung von Rechten
+<sup>1</sup> Die Bereinigungsorgane teilen der Standeskommission mit:
 
-Nach erfolgter Bereinigung der eingetragenen und angemeldeten Rechte
-erlassen die Bereinigungsorgane eine direkte Information (Zustellung eines
-Grundbuchauszuges) an die beteiligten Grundstückseigentümer. Zusätzlich
-publizieren sie unter Hinweis auf Art. 44 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 (SchlT ZGB) einen öffentlichen Aufruf im amtlichen Publikationsorgan.
-1
+- a) die Erledigung aller Anmeldungen;
+- b) die Erledigung der Einwendungen;
+- c) die vor dem Zivilrichter hängigen und im Grundbuch durch eine vorläufige Eintragung gesicherten dinglichen Rechte (Art. 961 ZGB).
 
-2
+<sup>2</sup> Die Standeskommission prüft die Richtigkeit der Grundbuchanlage und setzt das eidgenössische Grundbuch in Kraft.
 
-In der Publikation fordern die Bereinigungsorgane die Beteiligten auf,
+<sup>3</sup> Hängige Rechtsstreitigkeiten über Rechtsverhältnisse an Grundstücken schliessen die Inkraftsetzung nicht aus, sofern eine Sicherung durch vorläufige Eintragung stattgefunden hat.
 
-a)
-b)
-3
+###### Art. 23 Publikation der Inkraftsetzung
 
-allfällig bestehende, aber noch nicht eingetragene Rechte an Grundstücken zur Eintragung sowie
-bereits eingetragene, aber tatsächlich untergegangene Rechte zur
-Löschung anzumelden.
+<sup>1</sup> Die Bereinigungsorgane veröffentlichen die Inkraftsetzung im amtlichen Publikationsorgan. In der Anzeige ist auf den Gutglaubensschutz des eidgenössischen Grundbuches hinzuweisen.
 
-Die Anmeldefrist beträgt 30 Tage ab der Publikation.
+# C. Kantonale Grundbucheinrichtungen
 
-Nach unbenütztem Ablauf der Anmeldefrist im Sinne von Abs. 3 dieses Artikels sind altrechtliche Ansprüche gemäss Abs. 2 lit. a dieses Artikels verwirkt.
-4
+###### Art. 24 Grundsatz
 
-Art. 16
-1
+<sup>1</sup> Die Bestimmungen über die Führung des eidgenössischen Grundbuches gelten für die kantonalen Grundbucheinrichtungen sinngemäss.
 
-Die Anmeldung muss enthalten:
+###### Art. 24a \* Elektronische Führung
 
-a)
-b)
-c)
-6
+<sup>1</sup> Wird das kantonale Grundbuch mittels elektronischer Datenverarbeitung geführt, werden die Einträge für ein Grundstück aus dem Servituten-, Handänderungs- und Pfandprotokoll auf ein Hauptbuchblatt übertragen. Die entsprechenden Protokolleinträge werden geschlossen.
 
-Anmeldung und Erledigung
+<sup>2</sup> Das Hauptbuchblatt wird mit dem Hinweis versehen, dass es sich um das kantonale Grundbuch handelt.
 
-die genaue Bezeichnung und Umschreibung des Anspruches;
-die Bezeichnung des Rechtstitels – oder wenn ein solcher nicht bekannt ist – die Angabe, seit wann das Recht nachweisbar ausgeübt
-wird;
-die Bezeichnung des belasteten Grundstückes;
+###### Art. 25 Servitutenprotokoll
 
-Kanton Appenzell Innerrhoden
-d)
-e)
-f)
+<sup>1</sup> Die Eintragung und Änderung der Dienstbarkeiten und Grundlasten erfolgt mittels Wiedergabe des wesentlichen Inhalts des Rechtsgrundausweises im Servitutenprotokoll.
 
-211.620
+<sup>2</sup> Die Löschung erfolgt unter Angabe von Datum und Beleg der Löschungsbewilligung.
 
-die Bezeichnung des berechtigten Grundstückes oder der berechtigten Person;
-bei Grundlasten den mutmasslichen Gesamtwert;
-bei Grundpfandrechten die Angabe von Pfandsumme, Schuldner und
-Gläubiger.
+# D. Laufende Grundbuchführung
 
-Die Anmeldungen sind mit einem Eingangsvermerk und einer fortlaufenden
-Nummer zu versehen und geordnet zu sammeln.
-2
+###### Art. 26 Rechtliche Grundlagen
 
-Die Bereinigungsorgane erledigen zusammen mit den Beteiligten die eingegangenen Anmeldungen nach den vorstehenden Bestimmungen.
-3
+<sup>1</sup> Für die Grundbuchführung gelten insbesondere die Vorschriften des ZGB und der GBV sowie die nachfolgenden Bestimmungen.
 
-B.II.4. Gerichtliche Behandlung
-Art. 17
+###### Art. 27 Grundstücksnummern
 
-Klagefristansetzung
+<sup>1</sup> Die Nummer für selbständige und dauernde Rechte ist mit dem Geometer festzulegen und darf im Vermessungswerk für Liegenschaften nicht mehr verwendet werden.
 
-Kann im Bereinigungsverfahren zwischen den Beteiligten über Bestand, Inhalt, Umfang oder Rang eines Rechtes keine gütliche Einigung erzielt werden, so setzen die Bereinigungsorgane den Beteiligten eine Frist von 60 Tagen an, um die Sache gerichtlich anhängig zu machen. Das Verfahren richtet sich nach der Zivilprozessgesetzgebung. *
-1
+###### Art. 28 Belege
 
-In der Klagefristansetzung ist darauf hinzuweisen, dass nach unbenütztem
-Fristablauf der geltend gemachte Anspruch im Bereinigungsverfahren nicht
-mehr berücksichtigt wird.
-2
+<sup>1</sup> Sämtliche Belege sind in chronologischer Reihenfolge aufzubewahren und entsprechend der Ordnungsnummer des Tagebuches zu nummerieren.
 
-Art. 18
-1
+###### Art. 29 Grundpfandrechte
 
-Zuweisung der Klägerrolle
+<sup>1</sup> Anlässlich der Errichtung sind Schuldbriefe und Grundpfandverschreibungen fortlaufend zu nummerieren und in ein Verzeichnis einzutragen. \*
 
-Das Grundbuchamt weist die Klägerrolle zu:
+<sup>2</sup> Im Verzeichnis sind insbesondere anzugeben:
 
-a)
-b)
-c)
+- a) die Art des Grundpfandrechts;
+- b) die Pfandsumme;
+- c) das Datum der Ausstellung;
+- d) der Name des Eigentümers;
+- e) der Name des Gläubigers.
 
-jedem Ansprecher, der ein nicht eingetragenes Recht geltend macht
-oder die Änderung eines Eintrages beantragt;
-jedem Ansprecher, der ein in der kantonalen Grundbucheinrichtung
-eingetragenes Recht ganz oder teilweise bestreitet;
-dem Berechtigten, wenn beide Parteien oder die Bereinigungsorgane
-im Bereinigungsverfahren die Änderung eines eingetragenen Rechtes verlangen oder wenn über den Gesamtwert einer Grundlast, welcher für deren Eintragung Voraussetzung ist, keine Verständigung erzielt werden kann.
+<sup>3</sup> Die Einwilligung des Schuldners und des Eigentümers des belasteten Grundstückes zur Aushändigung von Schuldbriefen und Grundpfandverschreibungen sowie die Bescheinigung über deren Aushändigung sind bei den Belegen aufzubewahren. \*
 
-7
+###### Art. 30 Pfandhaftverteilung und Hinterlegung
 
-211.620
+<sup>1</sup> Die Verteilung der Pfandhaft gemäss Art. 833 und Art. 852 ZGB erfolgt durch den Grundbuchverwalter.
 
-Kanton Appenzell Innerrhoden
+<sup>2</sup> Ebenso kann, wenn der Wohnsitz eines Gläubigers unbekannt ist oder zum Nachteil eines Schuldners verlegt wird, die Hinterlegung einer Zahlung bei der Landesbuchhaltung erfolgen, sofern der Schuldner Wohnsitz im Kanton hat. \*
 
-B.II.5. Bereinigungsabschluss und Inkraftsetzung
-Art. 19
+<sup>3</sup> Werden mehrere Grundstücke für die nämliche Forderung verpfändet, ohne dass ein Gesamtpfandrecht errichtet werden soll, und haben die Parteien über die Verteilung nichts bestimmt, so weist der Grundbuchverwalter die Anmeldung ab.
 
-Publikation des Abschlusses der Bereinigungsarbeiten
+###### Art. 31 Aktenaufbewahrung
 
-Der Abschluss der Bereinigungsarbeiten ist durch die Bereinigungsorgane
-im amtlichen Publikationsorgan anzuzeigen.
-1
+<sup>1</sup> Sämtliche Akten sind dauernd und geeignet aufzubewahren.
 
-2
+<sup>2</sup> Die Belege sind fortlaufend elektronisch zu erfassen und zu sichern. Die Registereinträge sind, soweit für sie noch kein Hauptbuchblatt im informatisierten Grundbuch eröffnet wurde, mindestens alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern zu sichern und aufzubewahren. \*
 
-In der Publikation ist darauf hinzuweisen, dass:
+# E. Führung des Grundbuches mit elektronischer Datenverarbeitung
 
-a)
-b)
-c)
+## E.I. Allgemeine Bestimmungen
 
-das bereinigte Grundbuch während 60 Tagen zur öffentlichen Einsicht auf dem Grundbuchamt aufliegt;
-innert der Auflagefrist bei den Bereinigungsorganen Einwendungen
-wegen Mängeln und Unrichtigkeiten erhoben werden können;
-eintragungsbedürftige, noch nicht eingetragene Rechte anzumelden
-sind, andernfalls sie vom Zeitpunkt der Inkraftsetzung des Grundbuches an gegenüber gutgläubigen Dritten nicht mehr geltend gemacht
-werden können.
+###### Art. 32 Grundsatz
 
-Art. 20
+<sup>1</sup> Das Grundbuch wird mittels Informatik geführt (informatisiertes Grundbuch). \*
 
-Behandlung der Einwendungen und der angemeldeten Rechte
+<sup>2</sup> Vorbehalten bleibt die Überführung des kantonalen Grundbuchs in das eidgenössische Grundbuch. \*
 
-Die Bereinigungsorgane erledigen zusammen mit den Beteiligten die neuen Ansprüche nach den Bestimmungen dieser Verordnung.
-1
+###### Art. 33 Personendaten
 
-Auf bereits behandelte Begehren tritt das Grundbuchamt nicht mehr ein
-und erlässt eine anfechtbare Verfügung.
-2
+<sup>1</sup> Die Personendaten, welche in jedem Fall mindestens in den Anmeldungsbelegen enthalten sein müssen (Art. 51 GBV), werden elektronisch gespeichert. \*
 
-Art. 21
+<sup>2</sup> Weitere Personendaten können elektronisch erfasst werden, wenn sie für die Identifikation der berechtigten Person oder für die Erfüllung der Aufgaben des Grundbuchamtes nötig sind.
 
-Offene Rechtsverhältnisse
+###### Art. 34 \* Aufnahme von Grundstücken
 
-Die noch streitigen dinglichen Rechte bleiben bzw. werden von Amtes wegen durch eine vorläufige Eintragung (Art. 961 ZGB) gesichert.
-1
+<sup>1</sup> … \*
 
-Nach rechtskräftiger Erledigung des Streites wird die vorläufige Eintragung
-gelöscht und gegebenenfalls durch die definitive ersetzt. *
-2
+## E.II. Datensicherheit
 
-Art. 22
-1
+###### Art. 35 Grundsatz
 
-Die Bereinigungsorgane teilen der Standeskommission mit:
+<sup>1</sup> Die Datensicherung umfasst alle technischen und organisatorischen Massnahmen, damit die Daten vor Verlust, Entwendung sowie unbefugter Bearbeitung und Kenntnisnahme gesichert sind.
 
-a)
-b)
-c)
+<sup>2</sup> … \*
 
-8
+<sup>3</sup> Das Amt für Informatik ist für die technische und organisatorische Datensicherung sowie für die Verhinderung
 
-Verifikation und Inkraftsetzung
-
-die Erledigung aller Anmeldungen;
-die Erledigung der Einwendungen;
-die vor dem Zivilrichter hängigen und im Grundbuch durch eine vorläufige Eintragung gesicherten dinglichen Rechte (Art. 961 ZGB).
-
-Kanton Appenzell Innerrhoden
-
-211.620
-
-Die Standeskommission prüft die Richtigkeit der Grundbuchanlage und
-setzt das eidgenössische Grundbuch in Kraft.
-2
-
-Hängige Rechtsstreitigkeiten über Rechtsverhältnisse an Grundstücken
-schliessen die Inkraftsetzung nicht aus, sofern eine Sicherung durch vorläufige Eintragung stattgefunden hat.
-3
-
-Art. 23
-
-Publikation der Inkraftsetzung
-
-Die Bereinigungsorgane veröffentlichen die Inkraftsetzung im amtlichen
-Publikationsorgan. In der Anzeige ist auf den Gutglaubensschutz des eidgenössischen Grundbuches hinzuweisen.
-1
-
-C. Kantonale Grundbucheinrichtungen
-Art. 24
-
-Grundsatz
-
-Die Bestimmungen über die Führung des eidgenössischen Grundbuches
-gelten für die kantonalen Grundbucheinrichtungen sinngemäss.
-1
-
-Art. 24a * Elektronische Führung
-Wird das kantonale Grundbuch mittels elektronischer Datenverarbeitung
-geführt, werden die Einträge für ein Grundstück aus dem Servituten-, Handänderungs- und Pfandprotokoll auf ein Hauptbuchblatt übertragen. Die entsprechenden Protokolleinträge werden geschlossen.
-1
-
-Das Hauptbuchblatt wird mit dem Hinweis versehen, dass es sich um das
-kantonale Grundbuch handelt.
-2
-
-Art. 25
-
-Servitutenprotokoll
-
-Die Eintragung und Änderung der Dienstbarkeiten und Grundlasten erfolgt
-mittels Wiedergabe des wesentlichen Inhalts des Rechtsgrundausweises im
-Servitutenprotokoll.
-1
-
-Die Löschung erfolgt unter Angabe von Datum und Beleg der Löschungsbewilligung.
-2
-
-9
-
-211.620
-
-Kanton Appenzell Innerrhoden
-
-D. Laufende Grundbuchführung
-Art. 26
-
-Rechtliche Grundlagen
-
-Für die Grundbuchführung gelten insbesondere die Vorschriften des ZGB
-und der GBV sowie die nachfolgenden Bestimmungen.
-1
-
-Art. 27
-
-Grundstücksnummern
-
-Die Nummer für selbständige und dauernde Rechte ist mit dem Geometer
-festzulegen und darf im Vermessungswerk für Liegenschaften nicht mehr
-verwendet werden.
-1
-
-Art. 28
-
-Belege
-
-Sämtliche Belege sind in chronologischer Reihenfolge aufzubewahren und
-entsprechend der Ordnungsnummer des Tagebuches zu nummerieren.
-1
-
-Art. 29
-
-Grundpfandrechte
-
-Anlässlich der Errichtung sind Schuldbriefe und Grundpfandverschreibungen fortlaufend zu nummerieren und in ein Verzeichnis einzutragen. *
-1
-
-2
-
-Im Verzeichnis sind insbesondere anzugeben:
-
-a)
-b)
-c)
-d)
-e)
-
-die Art des Grundpfandrechts;
-die Pfandsumme;
-das Datum der Ausstellung;
-der Name des Eigentümers;
-der Name des Gläubigers.
-
-Die Einwilligung des Schuldners und des Eigentümers des belasteten
-Grundstückes zur Aushändigung von Schuldbriefen und Grundpfandverschreibungen sowie die Bescheinigung über deren Aushändigung sind bei
-den Belegen aufzubewahren. *
-3
-
-Art. 30
-
-Pfandhaftverteilung und Hinterlegung
-
-Die Verteilung der Pfandhaft gemäss Art. 833 und Art. 852 ZGB erfolgt
-durch den Grundbuchverwalter.
-1
-
-10
-
-Kanton Appenzell Innerrhoden
-
-211.620
-
-Ebenso kann, wenn der Wohnsitz eines Gläubigers unbekannt ist oder zum
-Nachteil eines Schuldners verlegt wird, die Hinterlegung einer Zahlung bei
-der Landesbuchhaltung erfolgen, sofern der Schuldner Wohnsitz im Kanton
-hat. *
-2
-
-Werden mehrere Grundstücke für die nämliche Forderung verpfändet,
-ohne dass ein Gesamtpfandrecht errichtet werden soll, und haben die Parteien über die Verteilung nichts bestimmt, so weist der Grundbuchverwalter
-die Anmeldung ab.
-3
-
-Art. 31
-1
-
-Aktenaufbewahrung
-
-Sämtliche Akten sind dauernd und geeignet aufzubewahren.
-
-Die Belege sind fortlaufend elektronisch zu erfassen und zu sichern. Die
-Registereinträge sind, soweit für sie noch kein Hauptbuchblatt im informatisierten Grundbuch eröffnet wurde, mindestens alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern zu sichern und aufzubewahren. *
-2
-
-E. Führung des Grundbuches mit elektronischer
-Datenverarbeitung
-E.I. Allgemeine Bestimmungen
-Art. 32
-
-Grundsatz
-
-Das Grundbuch wird mittels Informatik geführt (informatisiertes Grundbuch). *
-1
-
-Vorbehalten bleibt die Überführung des kantonalen Grundbuchs in das eidgenössische Grundbuch. *
-2
-
-Art. 33
-
-Personendaten
-
-Die Personendaten, welche in jedem Fall mindestens in den Anmeldungsbelegen enthalten sein müssen (Art. 51 GBV), werden elektronisch gespeichert. *
-1
-
-Weitere Personendaten können elektronisch erfasst werden, wenn sie für
-die Identifikation der berechtigten Person oder für die Erfüllung der Aufgaben des Grundbuchamtes nötig sind.
-2
-
-11
-
-211.620
-Art. 34 *
-1
-
-Kanton Appenzell Innerrhoden
-Aufnahme von Grundstücken
-
-…*
-
-E.II. Datensicherheit
-Art. 35
-
-Grundsatz
-
-Die Datensicherung umfasst alle technischen und organisatorischen Massnahmen, damit die Daten vor Verlust, Entwendung sowie unbefugter Bearbeitung und Kenntnisnahme gesichert sind.
-1
-
-2
-
-…*
-
-Das Amt für Informatik ist für die technische und organisatorische Datensicherung sowie für die Verhinderung
-3
-
-a)
-b)
-c)
-d)
-e)
-
-von Datenverlusten,
-der Entwendung elektronischer Grundbuchdaten,
-der unbefugten Bearbeitung über Arbeitsplätze und Schnittstellen, die
-keinen direkten Zugriff auf die Grundbuchsoftware haben,
-des Zugriffs auf Grundbuchdaten durch nicht autorisierte Personen
-und
-von Viren und dergleichen bei den Grundbuchdaten
+- a) von Datenverlusten,
+- b) der Entwendung elektronischer Grundbuchdaten,
+- c) der unbefugten Bearbeitung über Arbeitsplätze und Schnittstellen, die keinen direkten Zugriff auf die Grundbuchsoftware haben,
+- d) des Zugriffs auf Grundbuchdaten durch nicht autorisierte Personen und
+- e) von Viren und dergleichen bei den Grundbuchdaten
 
 verantwortlich.
-4
 
-…*
+<sup>4</sup> … \*
 
-Art. 36
+###### Art. 36 Datensicherung
 
-Datensicherung
+<sup>1</sup> Sämtliche Daten sind täglich, wöchentlich, monatlich und jährlich nach den Weisungen der Standeskommission zu sichern. Die Monats- und Jahressicherung ist vom Amt für Informatik ausserhalb der Gebäulichkeiten der für das Grundbuchwesen zuständigen Stelle aufzubewahren. \*
 
-Sämtliche Daten sind täglich, wöchentlich, monatlich und jährlich nach den
-Weisungen der Standeskommission zu sichern. Die Monats- und Jahressicherung ist vom Amt für Informatik ausserhalb der Gebäulichkeiten des
-Grundbuchamtes aufzubewahren.
-1
+<sup>2</sup> Die für das Grundbuchwesen zuständige Stelle stellt dem Bund die Daten für die langfristige Sicherung zur Verfügung. \*
 
-Das Grundbuchamt stellt dem Bund die Daten für die langfristige Sicherung
-zur Verfügung. *
-2
+###### Art. 37 Erweiterter Zugriff im Abrufverfahren \*
 
-12
+<sup>1</sup> Der im eidgenössischen Geometerregister für Appenzell I.Rh. eingetragene Ingenieur-Geometer, die kantonale Steuerverwaltung und das Schatzungsamt dürfen direkt oder mittelbar auf die Daten des Hauptbuches (Grundstücksbeschrieb, Anmerkungen, Vormerkungen, Dienstbarkeiten, Grundlasten, Personendaten) greifen, die sie zur Erfüllung ihrer Aufgaben benötigen. \*
 
-Kanton Appenzell Innerrhoden
-Art. 37
+<sup>2</sup> Die Standeskommission entscheidet über den Zugriff weiterer Personen auf Grundbuchdaten, die sie zur Erfüllung ihrer Aufgaben benötigen. Sie erlässt über die Erteilung der Zugriffsberechtigung einen Beschluss mit den erforderlichen Auflagen oder schliesst mit den Benutzern Vereinbarungen über die Zugriffsberechtigung ab oder ermächtigt damit eine Trägerorganisation. \*
 
-211.620
+<sup>3</sup> Die Protokolle über die erfolgten Zugriffe sind für die für das Grundbuchwesen zuständigen Stelle jederzeit einsehbar. Die Standeskommission entzieht die Zugriffsberechtigung unverzüglich, wenn der begründete Verdacht besteht, dass Daten missbräuchlich bearbeitet werden, insbesondere bei Verwendung der Daten für Kundenwerbung. \*
 
-Erweiterter Zugriff im Abrufverfahren *
+###### Art. 37a \* Elektronischer Geschäftsverkehr
 
-Der im eidgenössischen Geometerregister für Appenzell I.Rh. eingetragene
-Ingenieur-Geometer, die kantonale Steuerverwaltung und das Schatzungsamt dürfen direkt oder mittelbar auf die Daten des Hauptbuches (Grundstücksbeschrieb, Anmerkungen, Vormerkungen, Dienstbarkeiten, Grundlasten, Personendaten) greifen, die sie zur Erfüllung ihrer Aufgaben benötigen. *
-1
+<sup>1</sup> Die Standeskommission entscheidet über die Zulassung des elektronischen Geschäftsverkehrs mit der für das Grundbuchwesen zuständigen Stelle und dem Grundbuchkreis und veröffentlicht ein entsprechendes Verzeichnis im Internet. \*
 
-Die Standeskommission entscheidet über den Zugriff weiterer Personen
-auf Grundbuchdaten, die sie zur Erfüllung ihrer Aufgaben benötigen. Sie erlässt über die Erteilung der Zugriffsberechtigung einen Beschluss mit den erforderlichen Auflagen oder schliesst mit den Benutzern Vereinbarungen über
-die Zugriffsberechtigung ab oder ermächtigt damit eine Trägerorganisation. *
-2
+<sup>2</sup> Im elektronischen Geschäftsverkehr sind sämtliche für die Anmeldung erforderlichen Belege elektronisch einzureichen. Pfandtitel sind der für das Grundbuchwesen zuständigen Stelle vorgängig einzureichen. \*
 
-Die Protokolle über die erfolgten Zugriffe sind für das Grundbuchamt jederzeit einsehbar. Die Standeskommission entzieht die Zugriffsberechtigung
-unverzüglich, wenn der begründete Verdacht besteht, dass Daten missbräuchlich bearbeitet werden, insbesondere bei Verwendung der Daten für
-Kundenwerbung. *
-3
+<sup>3</sup> Die Standeskommission bestimmt erforderlichenfalls die Plattform für die sichere Zustellung von elektronischen Dokumenten.
 
-Art. 37a * Elektronischer Geschäftsverkehr
-Die Standeskommission entscheidet, für welches Grundbuchamt oder welchen Grundbuchkreis der elektronische Geschäftsverkehr zugelassen ist
-und veröffentlicht ein entsprechendes Verzeichnis im Internet.
-1
+###### Art. 37b \* Qualifizierte Zertifikate
 
-Im elektronischen Geschäftsverkehr sind sämtliche für die Anmeldung erforderlichen Belege elektronisch einzureichen. Pfandtitel sind dem Grundbuchamt vorgängig einzureichen.
-2
+<sup>1</sup> Die Standeskommission bestätigt die Funktionsbezeichnung des Zertifikatsinhabers und die Bezeichnung der Organisation.
 
-Die Standeskommission bestimmt erforderlichenfalls die Plattform für die
-sichere Zustellung von elektronischen Dokumenten.
-3
+<sup>2</sup> Sie sorgt dafür, dass ein qualifiziertes Zertifikat für ungültig erklärt wird, wenn der Zertifikatsinhaber die Funktion nicht mehr ausübt.
 
-Art. 37b * Qualifizierte Zertifikate
-Die Standeskommission bestätigt die Funktionsbezeichnung des Zertifikatsinhabers und die Bezeichnung der Organisation.
-1
+###### Art. 37c \* Elektronische Auskunft und Einsichtnahme
 
-Sie sorgt dafür, dass ein qualifiziertes Zertifikat für ungültig erklärt wird,
-wenn der Zertifikatsinhaber die Funktion nicht mehr ausübt.
-2
+<sup>1</sup> Die Standeskommission beschliesst, ob und in welchem Umfang ohne Interessennachweis einsehbare Daten des Hauptbuchs im Internet öffentlich zugänglich gemacht werden.
 
-13
+<sup>2</sup> Sie kann Serienabfragen einschränken und hierfür das Erforderliche regeln.
 
-211.620
+## E.III. Datenschutz
 
-Kanton Appenzell Innerrhoden
+###### Art. 38 Grundsatz
 
-Art. 37c * Elektronische Auskunft und Einsichtnahme
-Die Standeskommission beschliesst, ob und in welchem Umfang ohne Interessennachweis einsehbare Daten des Hauptbuchs im Internet öffentlich
-zugänglich gemacht werden.
-1
+<sup>1</sup> Der Datenschutz beinhaltet den Schutz von Personen vor der widerrechtlichen Bearbeitung und Bekanntgabe von Grundbuchdaten.
 
-Sie kann Serienabfragen einschränken und hierfür das Erforderliche regeln.
-2
+<sup>2</sup> Der Datenschutz obliegt der für das Grundbuchwesen zuständigen Stelle. \*
 
-E.III. Datenschutz
-Art. 38
+###### Art. 39 Richtlinien
 
-Grundsatz
+<sup>1</sup> Für alle Organe der Grundbuchführung gelten für die Bearbeitung von Personendaten die Bestimmungen des ZGB und der GBV.
 
-Der Datenschutz beinhaltet den Schutz von Personen vor der widerrechtlichen Bearbeitung und Bekanntgabe von Grundbuchdaten.
-1
+###### Art. 40 \* …
 
-2
+###### Art. 41 \* …
 
-Der Datenschutz obliegt dem Grundbuchamt.
+###### Art. 42 Datenschutzgesetzgebung
 
-Art. 39
+<sup>1</sup> Im Übrigen richten sich Datenschutz und Datensicherheit nach den Bestimmungen der kantonalen Datenschutzgesetzgebung. \*
 
-Richtlinien
+<sup>2</sup> Subsidiär gelangen die Bestimmungen der Bundesgesetzgebung über den Datenschutz zur Anwendung.
 
-Für alle Organe der Grundbuchführung gelten für die Bearbeitung von Personendaten die Bestimmungen des ZGB und der GBV.
-1
+# F. Organisation
 
-Art. 40 *
+###### Art. 43 Ausstand
 
-…
+<sup>1</sup> Für den Grundbuchverwalter und die Stellvertreter gelten die Ausstandsgründe gemäss dem Verwaltungsverfahrensgesetz. \*
 
-Art. 41 *
+<sup>2</sup> Will eine Partei gegen den Grundbuchverwalter oder die Stellvertreter einen Ausstandsgrund geltend machen, so hat sie ihm bzw. diesen rechtzeitig davon Kenntnis zu geben. Lässt dieser oder lassen diese den Ausstandsgrund nicht gelten, so erlässt er eine bei der Standeskommission anfechtbare Verfügung.
 
-…
+<sup>3</sup> Befinden sich Grundbuchverwalter und Stellvertreter gleichzeitig im Ausstand, bezeichnet die Standeskommission einen ausserordentlichen Stellvertreter.
 
-Art. 42
+###### Art. 44 Haftpflichtversicherung
 
-Datenschutzgesetzgebung
+<sup>1</sup> Der Kanton versichert die Angestellten der für das Grundbuchwesen zuständigen Stelle gegen Schadenersatzansprüche aus fehlerhafter Grundbuchführung. \*
 
-Im Übrigen richten sich Datenschutz und Datensicherheit nach den Bestimmungen der kantonalen Datenschutzgesetzgebung. *
-1
+###### Art. 45 Aufsicht
 
-Subsidiär gelangen die Bestimmungen der Bundesgesetzgebung über den
-Datenschutz zur Anwendung.
-2
+<sup>1</sup> Die Aufsicht über das Grundbuchwesen obliegt der Standeskommission. Sie kann Weisungen erlassen. \*
 
-14
+<sup>2</sup> Sie unterstellt die Geschäftsführung der für das Grundbuchwesen zuständigen Stelle einer regelmässigen Aufsicht und Inspektion, trifft die geeigneten Massnahmen und ahndet Amtspflichtverletzungen der Angestellten der für das Grundbuchwesen zuständigen Stelle nach Massgabe des kantonalen Personalrechts. \*
 
-Kanton Appenzell Innerrhoden
+<sup>3</sup> Die Grundbuchinspektion hat im Wesentlichen folgende Aufgaben: \*
 
-211.620
+- a) \* Überprüfung der Organisation und der Führung der für das Grundbuchwesen zuständigen Stelle;
+- b) Überprüfung der Einhaltung der für die Grundbuchführung und der mit dieser verbundenen Beurkundungstätigkeit massgebenden Vorschriften des Bundes und des Kantons, insbesondere durch die stichprobenweise Prüfung von Belegen und deren Verarbeitung im Grundbuch;
+- c) Überprüfung der sachgerechten Archivierung der Grundbuchdaten;
+- d) Erteilen von allgemeinen Fachauskünften zu Grundbuchfragen.
 
-F. Organisation
-Art. 43
+# G. Veröffentlichung des Erwerbs des Eigentums an Grundstücken
 
-Ausstand
+###### Art. 46 Grundsatz
 
-Für den Grundbuchverwalter und die Stellvertreter gelten die Ausstandsgründe gemäss dem Verwaltungsverfahrensgesetz. *
-1
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle veröffentlicht innert angemessener Frist den Erwerb des Eigentums an Grundstücken. \*
 
-Will eine Partei gegen den Grundbuchverwalter oder die Stellvertreter
-einen Ausstandsgrund geltend machen, so hat sie ihm bzw. diesen rechtzeitig davon Kenntnis zu geben. Lässt dieser oder lassen diese den Ausstandsgrund nicht gelten, so erlässt er eine bei der Standeskommission anfechtbare Verfügung.
-2
+<sup>2</sup> Die Veröffentlichung erfolgt mittels Publikation im Internet und im amtlichen Publikationsorgan. Die Dauer der Veröffentlichung beträgt im Internet 20 Tage.
 
-Befinden sich Grundbuchverwalter und Stellvertreter gleichzeitig im Ausstand, bezeichnet die Standeskommission einen ausserordentlichen Stellvertreter.
-3
+###### Art. 47 Inhalt
 
-Art. 44
+<sup>1</sup> Die Veröffentlichung umfasst:
 
-Haftpflichtversicherung
-
-Der Kanton versichert die Angestellten der Grundbuchämter gegen Schadenersatzansprüche aus fehlerhafter Grundbuchführung.
-1
-
-Art. 45
-
-Aufsicht
-
-Die Aufsicht über das Grundbuchwesen obliegt der Standeskommission.
-Sie kann Weisungen erlassen. *
-1
-
-Sie unterstellt die Geschäftsführung der Grundbuchämter einer regelmässigen Aufsicht und Inspektion, trifft die geeigneten Massnahmen und ahndet
-Amtspflichtverletzungen der Angestellten des Grundbuchamtes nach Massgabe des kantonalen Personalrechts. *
-2
-
-3
-
-Die Grundbuchinspektion hat im Wesentlichen folgende Aufgaben: *
-
-a)
-b)
-
-c)
-d)
-
-Überprüfung der Organisation und der Führung der Grundbuchämter;
-Überprüfung der Einhaltung der für die Grundbuchführung und der
-mit dieser verbundenen Beurkundungstätigkeit massgebenden Vorschriften des Bundes und des Kantons, insbesondere durch die stichprobenweise Prüfung von Belegen und deren Verarbeitung im Grundbuch;
-Überprüfung der sachgerechten Archivierung der Grundbuchdaten;
-Erteilen von allgemeinen Fachauskünften zu Grundbuchfragen.
-
-15
-
-211.620
-
-Kanton Appenzell Innerrhoden
-
-G. Veröffentlichung des Erwerbs des Eigentums an
-Grundstücken
-Art. 46
-
-Grundsatz
-
-Das Grundbuchamt Appenzell und das Grundbuchamt Oberegg veröffentlichen innert angemessener Frist den Erwerb des Eigentums an Grundstücken.
-1
-
-Die Veröffentlichung erfolgt mittels Publikation im Internet und im amtlichen
-Publikationsorgan. Die Dauer der Veröffentlichung beträgt im Internet 20
-Tage.
-2
-
-Art. 47
-1
-
-Die Veröffentlichung umfasst:
-
-a)
-b)
-c)
-2
-
-Inhalt
-
-die Nummer, die Fläche, die Art und die Ortsbezeichnung des Grundstücks sowie die Art der in der Liegenschaftsbeschreibung aufgeführten Gebäude;
-die Namen und den Wohnort oder den Sitz der Personen, die das
-Eigentum veräussern und derjenigen, die es erwerben;
-bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote.
-
-Nicht veröffentlicht werden namentlich:
-
-a)
-b)
-
-die Gegenleistung;
-der Erwerb kleiner Flächen sowie geringfügiger Anteile oder Wertquoten.
-
-H. Schluss- und Übergangsbestimmungen
-Art. 48 *
-
-…
-
-Art. 49
-
-Grundbucheinführung
-
-In Bearbeitung stehende Grundbuchanlagen sind ab Inkrafttreten dieser
-Verordnung nach neuem Recht fortzuführen.
-1
-
-16
-
-Kanton Appenzell Innerrhoden
-Art. 50
-
-211.620
-
-Inkrafttreten
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat mit der Genehmigung des Bundes in Kraft1). Die Art. 32 - 42 bedürfen zusätzlich der
-Ermächtigung des Eidg. Justiz- und Polizeidepartementes.
-1
-
-*
-
-1)
-
-Vom Eidg. Justiz- und Polizeidepartement genehmigt am 30. November 2005.
-
-17
-
-211.620
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-31.10.2005
-
-31.10.2005
-
-Erlass
-
-Erstfassung
-
--
-
-20.11.2006
-
-01.01.2007
-
-Art. 34
-
-geändert
-
--
-
-20.11.2006
-
-01.01.2007
-
-Art. 48
-
-aufgehoben
-
--
-
-02.12.2013
-
-01.09.2014
-
-Art. 24a
-
-eingefügt
-
--
-
-01.12.2014
-
-01.12.2014
-
-Ingress
-
-geändert
-
--
-
-01.12.2014
-
-01.12.2014
-
-Art. 17 Abs. 1
-
-geändert
-
--
-
-01.12.2014
-
-01.12.2014
-
-Art. 43 Abs. 1
-
-geändert
-
--
-
-24.06.2019
-
-24.06.2019
-
-Art. 6
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 11 Abs. 4
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 11 Abs. 5
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 12 Abs. 2, c)
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 12 Abs. 2bis
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 12 Abs. 2ter
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 13 Abs. 3
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 14 Abs. 3
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 21 Abs. 2
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 29 Abs. 1
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 29 Abs. 3
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 30 Abs. 2
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 31 Abs. 2
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 32 Abs. 1
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 32 Abs. 2
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 33 Abs. 1
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 34 Abs. 1
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 35 Abs. 2
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 35 Abs. 4
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 36 Abs. 2
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 37
-
-Titel geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 37 Abs. 1
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 37 Abs. 2
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 37 Abs. 3
-
-eingefügt
-
-2019-12
-
-18
-
-211.620
-
-Kanton Appenzell Innerrhoden
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-24.06.2019
-
-24.06.2019
-
-Art. 37a
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 37b
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 37c
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 40
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 41
-
-aufgehoben
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 42 Abs. 1
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 45 Abs. 1
-
-geändert
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 45 Abs. 2
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 45 Abs. 3
-
-eingefügt
-
-2019-12
-
-24.06.2019
-
-24.06.2019
-
-Art. 50 Abs. 1
-
-geändert
-
-2019-12
-
-25.10.2021
-
-01.11.2021
-
-Art. 1a
-
-eingefügt
-
-2021-35
-
-19
-
-211.620
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-31.10.2005
-
-31.10.2005
-
-Erstfassung
-
--
-
-Ingress
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Art. 1a
-
-25.10.2021
-
-01.11.2021
-
-eingefügt
-
-2021-35
-
-Art. 6
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 11 Abs. 4
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 11 Abs. 5
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 12 Abs. 2, c)
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 12 Abs. 2bis
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 12 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 13 Abs. 3
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 14 Abs. 3
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 17 Abs. 1
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Art. 21 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 24a
-
-02.12.2013
-
-01.09.2014
-
-eingefügt
-
--
-
-Art. 29 Abs. 1
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 29 Abs. 3
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 30 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 31 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 32 Abs. 1
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 32 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 33 Abs. 1
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 34
-
-20.11.2006
-
-01.01.2007
-
-geändert
-
--
-
-Art. 34 Abs. 1
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 35 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 35 Abs. 4
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 36 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 37
-
-24.06.2019
-
-24.06.2019
-
-Titel geändert
-
-2019-12
-
-Art. 37 Abs. 1
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 37 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 37 Abs. 3
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 37a
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-20
-
-ter
-
-211.620
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Art. 37b
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 37c
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 40
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 41
-
-24.06.2019
-
-24.06.2019
-
-aufgehoben
-
-2019-12
-
-Art. 42 Abs. 1
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 43 Abs. 1
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Art. 45 Abs. 1
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-Art. 45 Abs. 2
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 45 Abs. 3
-
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-Art. 48
-
-20.11.2006
-
-01.01.2007
-
-aufgehoben
-
--
-
-Art. 50 Abs. 1
-
-24.06.2019
-
-24.06.2019
-
-geändert
-
-2019-12
-
-21
+- a) die Nummer, die Fläche, die Art und die Ortsbezeichnung des Grundstücks sowie die Art der in der Liegenschaftsbeschreibung aufgeführten Gebäude;
+- b) die Namen und den Wohnort oder den Sitz der Personen, die das Eigentum veräussern und derjenigen, die es erwerben;
+- c) bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote.
+
+<sup>2</sup> Nicht veröffentlicht werden namentlich:
+
+- a) die Gegenleistung;
+- b) der Erwerb kleiner Flächen sowie geringfügiger Anteile oder Wertquoten.
+
+# H. Schluss- und Übergangsbestimmungen
+
+###### Art. 48 \* …
+
+###### Art. 49 Grundbucheinführung
+
+<sup>1</sup> In Bearbeitung stehende Grundbuchanlagen sind ab Inkrafttreten dieser Verordnung nach neuem Recht fortzuführen.
+
+###### Art. 50 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat mit der Genehmigung des Bundes in Kraft[^2]. Die Art. 32 - 42 bedürfen zusätzlich der Ermächtigung des Eidg. Justiz- und Polizeidepartementes.
+
+\*
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 31.10.2005 | 31.10.2005 | Erlass | Erstfassung | - |
+| 20.11.2006 | 01.01.2007 | Art. 34 | geändert | - |
+| 20.11.2006 | 01.01.2007 | Art. 48 | aufgehoben | - |
+| 02.12.2013 | 01.09.2014 | Art. 24a | eingefügt | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 17 Abs. 1 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 43 Abs. 1 | geändert | - |
+| 24.06.2019 | 24.06.2019 | Art. 6 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 11 Abs. 4 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 11 Abs. 5 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 12 Abs. 2, c) | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 12 Abs. 2<sup>bis</sup> | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 12 Abs. 2<sup>ter</sup> | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 13 Abs. 3 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 14 Abs. 3 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 21 Abs. 2 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 29 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 29 Abs. 3 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 30 Abs. 2 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 31 Abs. 2 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 32 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 32 Abs. 2 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 33 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 34 Abs. 1 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 35 Abs. 2 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 35 Abs. 4 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 36 Abs. 2 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37 | Titel geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37 Abs. 2 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37 Abs. 3 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37a | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37b | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37c | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 40 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 41 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 42 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 45 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 45 Abs. 2 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 45 Abs. 3 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 50 Abs. 1 | geändert | 2019-12 |
+| 25.10.2021 | 01.11.2021 | Art. 1a | eingefügt | 2021-35 |
+| 05.02.2024 | 01.06.2024 | Art. 1a | aufgehoben | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 2 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 2 Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 4 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 8 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 9 Abs. 3 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 11 Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 12 Abs. 4 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 13 Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 18 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 19 Abs. 2, a) | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 20 Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 36 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 36 Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 37 Abs. 3 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 37a Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 37a Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 38 Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 44 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 45 Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 45 Abs. 3, a) | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 46 Abs. 1 | geändert | 2024-11 |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 31.10.2005 | 31.10.2005 | Erstfassung | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1a | 25.10.2021 | 01.11.2021 | eingefügt | 2021-35 |
+| Art. 1a | 05.02.2024 | 01.06.2024 | aufgehoben | 2024-11 |
+| Art. 2 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 2 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 4 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 6 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 8 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 9 Abs. 3 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 11 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 11 Abs. 4 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 11 Abs. 5 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 12 Abs. 2, c) | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 12 Abs. 2<sup>bis</sup> | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 12 Abs. 2<sup>ter</sup> | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 12 Abs. 4 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 13 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 13 Abs. 3 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 14 Abs. 3 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 17 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 18 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 19 Abs. 2, a) | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 20 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 21 Abs. 2 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 24a | 02.12.2013 | 01.09.2014 | eingefügt | - |
+| Art. 29 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 29 Abs. 3 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 30 Abs. 2 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 31 Abs. 2 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 32 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 32 Abs. 2 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 33 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 34 | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 34 Abs. 1 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 35 Abs. 2 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 35 Abs. 4 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 36 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 36 Abs. 2 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 36 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 37 | 24.06.2019 | 24.06.2019 | Titel geändert | 2019-12 |
+| Art. 37 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 37 Abs. 2 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 37 Abs. 3 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 37 Abs. 3 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 37a | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 37a Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 37a Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 37b | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 37c | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 38 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 40 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 41 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 42 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 43 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 44 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 45 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 45 Abs. 2 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 45 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 45 Abs. 3 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 45 Abs. 3, a) | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 46 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 48 | 20.11.2006 | 01.01.2007 | aufgehoben | - |
+| Art. 50 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Eidg. Justiz- und Polizeidepartement genehmigt am 30. November 2005.
