@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordinanza dell'UFCOM del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUUS)"
 short: "OUUS"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240101-it-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sull’utilizzazione dello spettro delle radiofrequenz
 
 (OUUS)
 
-del 18 novembre 2020 (Stato 1° gennaio 2024)
+del 18 novembre 2020 (Stato 1° giugno 2024)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -90,7 +90,7 @@ Se esercita il suo impianto di radiocomunicazione nel Principato del Liechtenste
 
 <sup>2</sup> Il luogo, la data e l’ora degli esami sono stabiliti dall’UFCOM.
 
-<sup>3</sup> All’esame è necessario portare con sé un documento personale ufficiale e una foto passaporto per il certificato di capacità di cui all’articolo 51 capoverso 1 lettere a–e OUS.
+<sup>3</sup> All’esame è necessario portare con sé un documento personale ufficiale.[^5]
 
 <sup>4</sup> Gli apparecchi e i simulatori per effettuare gli esami pratici per l’ottenimento dei certificati di capacità di cui all’articolo 1 capoverso 1 lettere a e b OUS sono messi a disposizione dall’UFCOM.
 
@@ -104,19 +104,19 @@ Chi dispone di un certificato di capacità in un ambito dell’esame, può prese
 
 I mezzi ausiliari ammessi sono elencati nelle prescrizioni d’esame. Chi utilizza mezzi ausiliari non ammessi è escluso dall’esame.
 
-###### Art. 11 Condizione per superare l’esame
+###### Art. 11[^6] Condizione per superare l’esame
 
-Supera l’esame il candidato che ottiene almeno 70 punti su 100 in ogni materia.
+Supera l’esame il candidato che ottiene almeno il 70 per cento del numero massimo di punti. Se l’esame consiste in una parte teorica e una pratica, è necessario ottenere almeno il 70 per cento del numero massimo di punti per ciascuna parte dell’esame.
 
 ###### Art. 12 Prescrizioni d’esame
 
 Le prescrizioni per l’esame volto all’ottenimento dei certificati di capacità di cui all’articolo 51 capoverso 1 OUS sono disciplinate nell’allegato 5.
 
-###### Art. 13 Esame di riparazione
+###### Art. 13[^7] Esame di riparazione
 
-<sup>1</sup> I candidati che non hanno superato l’esame possono sostenere un esame di riparazione entro un anno dallo svolgimento dell’esame. Essi sono esaminati nelle materie in cui non hanno ottenuto un risultato sufficiente.
+<sup>1</sup> Se l’esame consiste in una parte teorica e una pratica, la parte in cui non è stato ottenuto un risultato sufficiente può essere ripetuta entro un anno.
 
-<sup>2</sup> I candidati che non superano l’esame di riparazione possono ripetere l’esame. Essi sono esaminati in tutte le materie.
+<sup>2</sup> I candidati che non superano l’esame di riparazione possono ripetere l’intero esame.
 
 ###### Art. 14 Tasse d’esame
 
@@ -130,7 +130,7 @@ Le prescrizioni per l’esame volto all’ottenimento dei certificati di capacit
 
 ###### Art. 15 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’UFCOM del 9 marzo 2007[^5] sulla gestione delle frequenze e sulle concessioni di radiocomunicazione è abrogata.
+L’ordinanza dell’UFCOM del 9 marzo 2007[^8] sulla gestione delle frequenze e sulle concessioni di radiocomunicazione è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -140,7 +140,7 @@ Allegato 1
 
 (art. 1 cpv. 1)
 
-# Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS<sup>[^6]</sup>
+# Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS<sup>[^9]</sup>
 
 Versione 6 del 6 novembre 2023
 
@@ -259,19 +259,22 @@ Allegato 5
 
 (art. 12)
 
-# Prescrizioni per l’esame volto all’ottenimento dei certificati di capacità secondo l’articolo 51 capoverso 1 OUS<sup>[^7]</sup>
+# Prescrizioni per l’esame volto all’ottenimento dei certificati di capacità secondo l’articolo 51 capoverso 1 OUS<sup>[^10]</sup>
 
-|  | Certificato di capacità | Edizione delle prescrizioni per l’esame |
+|  | Certificato di capacità | Edizione <br>delle prescrizioni <br>per l’esame |
 |---|---|---|
-| 1 | Certificato limitato per la navigazione da diporto<br>(*Short Range* *Certificate*) | 2 |
-| 2 | Certificato generale per la navigazione da diporto<br>(*Long Range* *Certificate*) | 3 |
-| 3 | Certificato di radiotelefonista OUC per le radiocomunicazioni della navigazione interna | 2 |
-| 4 | Certificato di capacità per radioamatori e certificato <br>per radioamatori principianti | 3 |
+| 1 | Certificato limitato per la navigazione da diporto <br>(*Short Range Certificate*) | 3 |
+| 2 | Certificato generale per la navigazione da diporto<br>(*Long Range Certificate*) | 4 |
+| 3 | Certificato di radiotelefonista OUC per le radiocomunicazioni della navigazione interna | 3 |
+| 4 | Certificato di capacità per radioamatori e certificato per radioamatori principianti | 4 |
 
 [^1]: RS 784.102.1
 [^2]: RS 784.106
 [^3]: RS 784.10
 [^4]: RS 784.104
-[^5]: [RU 2007 1023 7087, 2009 1089 4231, 2011 5267, 2012 6573, 2015 2775 4979, 2016 1685, 2017 3203 7145, 2018 2689, 2019 989 2573 4247, 2020 1223 3565]
-[^6]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. È possibile consultarlo su https://fedlex.data.admin.ch/eli/oc/2023/666 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
-[^7]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo: www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.
+[^5]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
+[^6]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
+[^7]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
+[^8]: [RU 2007 1023, 7087; 2009 1089, 4231; 2011 5267: 2012 6573: 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
+[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. È possibile consultarlo su https://fedlex.data.admin.ch/eli/oc/2023/666 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
+[^10]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Verordnung des BAKOM vom 18. November 2020 über die Nutzung des Funkfrequenzspektrums (VVNF)"
 short: "VVNF"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240101-de-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über die Nutzung des Funkfrequenzspektrums
 
 (VVNF)
 
-vom 18. November 2020 (Stand am 1. Januar 2024)
+vom 18. November 2020 (Stand am 1. Juni 2024)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -90,7 +90,7 @@ Betreibt die Inhaberin oder der Inhaber eines der folgenden Fähigkeitszeugnisse
 
 <sup>2</sup> Ort, Datum und Zeit der Prüfungen werden vom BAKOM festgelegt.
 
-<sup>3</sup> An die Prüfung sind ein amtlicher persönlicher Ausweis sowie ein Passfoto für ein Fähigkeitszeugnis nach Artikel 51 Absatz 1 Buchstaben a–e VNF mitzubringen.
+<sup>3</sup> An die Prüfung ist ein amtlicher persönlicher Ausweis mitzubringen.[^5]
 
 <sup>4</sup> Die Geräte und Simulatoren für die Durchführung der praktischen Prüfungen für den Erwerb der Fähigkeitszeugnisse nach Artikel 51 Absatz 1 Buchstaben a und b VNF werden vom BAKOM zur Verfügung gestellt.
 
@@ -104,19 +104,19 @@ Wer über ein Fähigkeitszeugnis in einem Prüfbereich verfügt, kann dem BAKOM 
 
 Die zulässigen Hilfsmittel sind in den Prüfungsvorschriften festgelegt. Wer unerlaubte Hilfsmittel verwendet, wird von der Prüfung ausgeschlossen.
 
-###### Art. 11 Voraussetzung für das Bestehen der Prüfung
+###### Art. 11[^6] Voraussetzung für das Bestehen der Prüfung
 
-Die Prüfung hat bestanden, wer in jedem Fach mindestens 70 von 100 Punkten erreicht.
+Die Prüfung hat bestanden, wer mindestens 70 Prozent der maximalen Punktzahl erreicht. Besteht die Prüfung aus einem theoretischen und einem praktischen Teil, so müssen für jeden Prüfungsteil mindestens 70 Prozent der maximalen Punktzahl erreicht werden.
 
 ###### Art. 12 Prüfungsvorschriften
 
 Die Vorschriften für die Prüfung zum Erwerb der Fähigkeitszeugnisse nach Artikel 51 Absatz 1 VNF sind in Anhang 5 geregelt.
 
-###### Art. 13 Nachprüfung
+###### Art. 13[^7] Nachprüfung
 
-<sup>1</sup> Wer die Prüfung nicht bestanden hat, kann innerhalb eines Jahres, nachdem die Prüfung abgelegt wurde, eine Nachprüfung ablegen. Geprüft werden die Fächer, in denen das Resultat ungenügend war.
+<sup>1</sup> Besteht die Prüfung aus einem theoretischen und einem praktischen Teil, so kann der Teil, in welchem das Resultat ungenügend war, innerhalb eines Jahres wiederholt werden.
 
-<sup>2</sup> Wer die Nachprüfung nicht bestanden hat, kann die Prüfung erneut ablegen. Es werden alle Fächer geprüft.
+<sup>2</sup> Wer die Nachprüfung nicht bestanden hat, kann die gesamte Prüfung erneut ablegen.
 
 ###### Art. 14 Prüfungsgebühren
 
@@ -130,7 +130,7 @@ Die Vorschriften für die Prüfung zum Erwerb der Fähigkeitszeugnisse nach Arti
 
 ###### Art. 15 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BAKOM vom 9. März 2007[^5] über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
+Die Verordnung des BAKOM vom 9. März 2007[^8] über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
 
 ###### Art. 16 Inkrafttreten
 
@@ -140,7 +140,7 @@ Anhang 1
 
 (Art. 1 Abs. 1)
 
-# Frequenznutzungen, für die keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis nach Artikel 8 Absatz 2 Buchstaben a, b und d VNF erforderlich sind<sup>[^6]</sup>
+# Frequenznutzungen, für die keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis nach Artikel 8 Absatz 2 Buchstaben a, b und d VNF erforderlich sind<sup>[^9]</sup>
 
 Fassung 6 vom 6. November 2023
 
@@ -259,19 +259,22 @@ Anhang 5
 
 (Art. 12)
 
-# Vorschriften für die Prüfungen zum Erwerb der Fähigkeitszeugnisse nach Artikel 51 Absatz 1 VNF<sup>[^7]</sup>
+# Vorschriften für die Prüfungen zum Erwerb der Fähigkeitszeugnisse nach Artikel 51 Absatz 1 VNF<sup>[^10]</sup>
 
-|  | Fähigkeitszeugnis | Ausgabe der Prüfungsvorschriften |
+|  | Fähigkeitszeugnis | Ausgabe der <br>Prüfungsvorschriften |
 |---|---|---|
-| 1 | Beschränkt gültiges Betriebszeugnis für die Sportschifffahrt (*Short Range Certificate*) | 2 |
-| 2 | Allgemeines Betriebszeugnis für die Sportschifffahrt <br>(*Long Range Certificate*) | 3 |
-| 3 | UKW-Sprechfunkausweis für den Binnenschifffahrtsfunk | 2 |
-| 4 | Fähigkeitszeugnis für den Amateurfunk und Einsteigerausweis für Funkamateurinnen und Funkamateure | 3 |
+| 1 | Beschränkt gültiges Betriebszeugnis für die Sportschifffahrt (*Short Range Certificate*) | 3 |
+| 2 | Allgemeines Betriebszeugnis für die Sportschifffahrt <br>(*Long Range Certificate*) | 4 |
+| 3 | UKW-Sprechfunkausweis für den Binnenschifffahrtsfunk | 3 |
+| 4 | Fähigkeitszeugnis für den Amateurfunk und Einsteigerausweis für Funkamateurinnen und Funkamateure | 4 |
 
 [^1]: SR 784.102.1
 [^2]: SR 784.106
 [^3]: SR 784.10
 [^4]: SR 784.104
-[^5]: [AS 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^6]: Der Inhalt des Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/666 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Separatdrucke können gegen Bezahlung bezogen werden beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.admin.ch).
-[^7]: Der Text der Prüfungsvorschriften kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel oder unter www.bakom.admin.ch > Frequenzen und Antennen > Funkerprüfungen bezogen werden.
+[^5]: Fassung gemäss Ziff. I der V des BAKOM vom 18. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 179).
+[^6]: Fassung gemäss Ziff. I der V des BAKOM vom 18. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 179).
+[^7]: Fassung gemäss Ziff. I der V des BAKOM vom 18. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 179).
+[^8]: [AS 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
+[^9]: Der Inhalt des Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/666 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Separatdrucke können gegen Bezahlung bezogen werden beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.admin.ch).
+[^10]: Der Text der Prüfungsvorschriften kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.admin.ch > Frequenzen und Antennen > Funkerprüfungen bezogen werden.
