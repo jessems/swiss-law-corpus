@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.000"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-05-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.000/versions/1948/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.000/versions/2271/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1349"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EG ZGB)
 
-vom 29.04.2012 (Stand 01.05.2018)
+vom 29.04.2012 (Stand 01.06.2024)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -45,20 +45,24 @@ beschliesst:
 
 - a) ZGB Art. 720a Abs. 2: Fundanzeigen bei verlorenen Tieren.
 
-###### Art. 3 Erbschaftsbehörde
+###### Art. 3 Amtsstelle für das Erbschaftswesen \*
 
-<sup>1</sup> Die Erbschaftsbehörde ist, soweit das Gesetz keine Ausnahme vorsieht, zuständige Behörde in Erbschaftssachen, insbesondere für:
+<sup>1</sup> Soweit das Gesetz keine Ausnahme vorsieht, ist die für das Erbschaftswesen als zuständig bezeichnete Stelle für amtliche Verrichtungen im Erbschaftsbereich zuständig, insbesondere für: \*
 
-- a) ZGB Art. 581 Abs. 1: Anordnung des öffentlichen Inventars;
-- b) ZGB Art. 595 Abs. 1: Amtliche Liquidation;
-- c) ZGB Art. 618: Bestellung des Sachverständigen.
+- a) \* ZGB Art. 490 Abs. 1: Aufnahme des Inventars bei Nacherbeneinsetzung;
+- b) \* ZGB Art. 551 Abs. 1: Sicherung des Erbgangs;
+- c) \* ZGB Art. 553: Aufnahme des Inventars;
+- d) \* ZGB Art. 580 Abs. 2: Entgegennahme des Begehrens auf öffentliches Inventar;
+- e) \* ZGB Art. 581 Abs. 1: Anordnung des öffentlichen Inventars;
+- f) \* ZGB Art. 595 Abs. 1: Amtliche Liquidation;
+- g) \* ZGB Art. 618: Bestellung des Sachverständigen.
 
-<sup>2</sup> Der Präsident der Erbschaftsbehörde oder ein beauftragtes Mitglied leitet die Verfahren, trifft von Amtes wegen oder auf Parteibegehren hin die notwendigen vorsorglichen Massnahmen und ist zuständige Behörde für:
+<sup>2</sup> Die Leitung der für das Erbschaftswesen zuständigen Stelle trifft von Amtes wegen oder auf Parteibegehren hin die notwendigen vorsorglichen Massnahmen. \*
 
-- a) ZGB Art. 490 Abs. 1: Aufnahme des Inventars bei Nacherbeneinsetzung;
-- b) ZGB Art. 551 Abs. 1: Sicherung des Erbganges;
-- c) ZGB Art. 553: Aufnahme des Inventars;
-- d) ZGB Art. 580 Abs. 2: Entgegennahme des Begehrens auf öffentliches Inventar.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
 ###### Art. 4 \* Kindes- und Erwachsenenschutzbehörde
 
@@ -143,11 +147,11 @@ beschliesst:
 - k) ZGB Art. 907: Bewilligung des Pfandleihgewerbes;
 - l) PartG Art. 9 Abs. 2: Klage auf Ungültigkeit der eingetragenen Partnerschaft.
 
-<sup>2</sup> Die Standeskommission ist Aufsichtsbehörde über das Erbschafts-, Zivilstands- und Grundbuchwesen.
+<sup>2</sup> Die Standeskommission ist Aufsichtsbehörde über das Erbschafts-, Zivilstands- und Grundbuchwesen. Sie bezeichnet die für diese Bereiche zuständigen amtlichen Stellen. \*
 
 <sup>3</sup> Sie bezeichnet in sinngemässer Anwendung der Zuständigkeitsordnung gemäss diesem Titel die zuständige Behörde, Amtsstelle oder Ersatzpersonen in den Fällen, in denen die zur Ausführung des Zivilgesetzbuches und des kantonalen Einführungsgesetzes erforderliche Zuständigkeit nicht oder nicht vollständig geregelt ist.
 
-<sup>4</sup> Sie wählt die Erbschaftsbehörden sowie die Kindes- und Erwachsenenschutzbehörde.
+<sup>4</sup> Sie wählt die Kindes- und Erwachsenenschutzbehörde. \*
 
 ###### Art. 7 Sozialhilfegesetzgebung
 
@@ -264,7 +268,7 @@ beschliesst:
 
 ###### Art. 18 Güterrechtsregister
 
-<sup>1</sup> Das Güterrechtsregister und die Verzeichnisse nach Art. 9 ff. und Art. 10 ff. Schlusstitel ZGB werden im inneren Landesteil durch das Grundbuchamt und im äusseren Landesteil durch die Bezirkskanzlei Oberegg zur Einsichtnahme aufbewahrt.
+<sup>1</sup> Das Güterrechtsregister und die Verzeichnisse nach Art. 9 ff. und Art. 10 ff. Schlusstitel ZGB werden durch die für das Grundbuchwesen zuständige Stelle zur Einsichtnahme aufbewahrt. \*
 
 ## B.III. Kindes- und Erwachsenenschutzrecht
 
@@ -351,19 +355,19 @@ beschliesst:
 
 <sup>1</sup> Das Erbschaftswesen ist Sache des Kantons.
 
-<sup>2</sup> Der innere und der äussere Landesteil bilden je einen Erbschaftskreis, wobei das Sekretariat durch den Kanton gestellt wird.
+<sup>2</sup> Der Kanton bildet einen Erbschaftskreis. \*
 
-<sup>3</sup> Die Erbschaftsbehörden bestehen aus einem Präsidenten und mindestens zwei weiteren Mitgliedern.
+<sup>3</sup> … \*
 
 ###### Art. 30 \* Aufbewahrung von Erbverträgen und letztwilligen Verfügungen
 
-<sup>1</sup> Die Erbschaftsbehörden Appenzell und Oberegg bewahren letztwillige Verfügungen (Art. 504 und 505 ZGB) und Erbverträge (Art. 512 ZGB) sicher auf.
+<sup>1</sup> Die für das Erbschaftswesen zuständige Stelle bewahrt letztwillige Verfügungen (Art. 504 und Art. 505 ZGB) und Erbverträge (Art. 512 ZGB) sicher auf. \*
 
-<sup>2</sup> Sie führen über Aus- und Eingänge ein Verzeichnis.
+<sup>2</sup> Sie führt über Aus- und Eingänge ein Verzeichnis. \*
 
 ###### Art. 31 Erbschaftsverwaltung und Rechnungsruf bei öffentlichem Inventar
 
-<sup>1</sup> Die Erbschaftsbehörde verwaltet die Erbschaft bei öffentlichem Inventar gemäss Art. 580 ff. ZGB bis zu deren Übernahme durch die Erben.
+<sup>1</sup> Die für das Erbschaftswesen zuständige Stelle verwaltet die Erbschaft bei öffentlichem Inventar gemäss Art. 580 ff. ZGB bis zu deren Übernahme durch die Erben. \*
 
 <sup>2</sup> Der Rechnungsruf bei öffentlichem Inventar gemäss Art. 583 ZGB ist in den amtlichen Publikationsorganen am Wohnsitz und der Heimat des Erblassers und, wo es notwendig erscheint, in weiteren Publikationsorganen zu veröffentlichen.
 
@@ -371,11 +375,11 @@ beschliesst:
 
 ###### Art. 32a \* Amtliche Teilung
 
-<sup>1</sup> Jeder Erbe ist berechtigt, das Erbschaftsamt schriftlich um amtliche Mitwirkung bei der Erbteilung zu ersuchen (Art. 609 Abs. 2 ZGB). Dieses Recht gilt nicht, wenn ein Willensvollstrecker eingesetzt oder eine Erbteilungsklage erhoben ist.
+<sup>1</sup> Jeder Erbe ist berechtigt, die für das Erbschaftwesen zuständige Stelle schriftlich um amtliche Mitwirkung bei der Erbteilung zu ersuchen (Art. 609 Abs. 2 ZGB). Dieses Recht gilt nicht, wenn ein Willensvollstrecker eingesetzt oder eine Erbteilungsklage erhoben ist. \*
 
-<sup>2</sup> Das Erbschaftsamt entwirft aufgrund der Akten und der Ergebnisse allfälliger Erbenverhandlungen einen Teilungsvertrag.
+<sup>2</sup> Die für das Erbschaftswesen zuständige Stelle entwirft aufgrund der Akten und der Ergebnisse allfälliger Erbenverhandlungen einen Teilungsvertrag. \*
 
-<sup>3</sup> Erachtet das Erbschaftsamt eine Einigung als aussichtslos oder stimmen seinem Teilungsvorschlag innert gesetzter Frist nicht alle Erben schriftlich zu, wird das Verfahren eingestellt.
+<sup>3</sup> Erachtet sie eine Einigung als aussichtslos oder stimmen ihrem Teilungsvorschlag innert gesetzter Frist nicht alle Erben schriftlich zu, wird das Verfahren eingestellt. \*
 
 ## B.V. Sachenrecht
 
@@ -424,7 +428,7 @@ beschliesst:
 
 ###### Art. 40 Viehverpfändung
 
-<sup>1</sup> Das Betreibungsamt führt das Verschreibungsprotokoll bei Viehverpfändung (Art. 885 Abs. 3 ZGB).
+<sup>1</sup> Die für das Betreibungswesen zuständige Stelle führt das Verschreibungsprotokoll bei Viehverpfändung (Art. 885 Abs. 3 ZGB). \*
 
 ### B.V.2. Nachbarrecht
 
@@ -725,15 +729,15 @@ beschliesst:
 
 ###### Art. 87 Grundbuchführung
 
-<sup>1</sup> Der innere und der äussere Landesteil bilden je einen Grundbuchkreis.
+<sup>1</sup> Der Kanton bildet einen Grundbuchkreis. \*
 
 <sup>2</sup> Die Kosten der Grundbuchführung trägt der Kanton.
 
-###### Art. 88 Anstellung der Grundbuchverwalter
+###### Art. 88 Ernennung der Grundbuchverwalter \*
 
-<sup>1</sup> Die Anstellung der Grundbuchverwalter und ihrer Stellvertreter erfolgt durch die Standeskommission.
+<sup>1</sup> Die Ernennung des Leiters der für das Grundbuchwesen zuständigen Stelle und seiner Stellvertreter erfolgt durch die Standeskommission. \*
 
-<sup>2</sup> Im äusseren Landesteil hat der Bezirksrat Oberegg das Vorschlagsrecht.
+<sup>2</sup> … \*
 
 ###### Art. 89 Gebühren
 
@@ -759,7 +763,7 @@ beschliesst:
 
 ###### Art. 92 Grundstückversteigerung
 
-<sup>1</sup> Vor jeder Grundstückversteigerung ist das anzufertigende Gantprotokoll während wenigstens dreier Werktage zu jedermanns Einsicht aufzulegen und danach genehmigen zu lassen, im inneren Landesteil von der Standeskommission, im äusseren Landesteil vom Bezirksrat Oberegg.
+<sup>1</sup> Vor jeder Grundstückversteigerung ist das anzufertigende Gantprotokoll während wenigstens dreier Werktage zu jedermanns Einsicht aufzulegen und danach von der Standeskommission genehmigen zu lassen. \*
 
 <sup>2</sup> Beim Gantakt selbst ist das genehmigte Gantprotokoll zu verlesen.
 
@@ -804,11 +808,15 @@ beschliesst:
 <sup>1</sup> Für Alpen und Weiden, die Eigentum
 
 - a) von Alpgenossenschaften mit selbständigen Anteilrechten oder
-- b) des Kantons Appenzell I.Rh. mit selbständigen Anteilrechten an denselben stehen, wird vom Grundbuchamt ein Alpregister geführt, das einen Bestandteil des Grundbuches bildet und in das alle Anteilrechte aufzunehmen sind.
+- b) \* des Kantons Appenzell I.Rh. mit selbständigen Anteilrechten an denselben stehen, wird von der für das Grundbuchwesen zuständigen Stelle ein Alpregister geführt, das einen Bestandteil des Grundbuchs bildet und in das alle Anteilrechte aufzunehmen sind.
 
 <sup>2</sup> Zum Erwerb der Anteilrechte und dinglichen Rechte an solchen bedarf es der Eintragung in das Alpregister. Diese Eintragungen haben für die Anteilrechte die gleiche Wirkung wie die Eintragungen im Grundbuch.
 
 <sup>3</sup> Über die Einrichtung und Führung des Alpregisters erlässt der Grosse Rat die erforderlichen Bestimmungen.
+
+###### Art. 98a \* Übergang Erbschaftsbehörden
+
+<sup>1</sup> Laufende Verfahren und Aufträge der Erbschaftsbehörden gehen mit Inkrafttreten der Revision vom 28. April 2024 auf die für das Erbschaftswesen zuständige kantonale Stelle über.
 
 ###### Art. 99 Ausführungsbestimmungen
 
@@ -867,25 +875,84 @@ cGS -
 | 29.04.2018 | 01.05.2018 | Art. 84 Abs. 1 | geändert | - |
 | 29.04.2018 | 01.05.2018 | Art. 99 Abs. 1 | geändert | - |
 | 29.04.2018 | 01.05.2018 | Art. 99 Abs. 3 | eingefügt | - |
+| 28.04.2024 | 01.06.2024 | Art. 3 | Titel geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1, a) | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1, b) | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1, c) | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1, d) | eingefügt | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1, e) | eingefügt | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1, f) | eingefügt | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1, g) | eingefügt | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 2, a) | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 2, b) | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 2, c) | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 2, d) | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 6 Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 6 Abs. 4 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 18 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 29 Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 29 Abs. 3 | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 30 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 30 Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 31 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 32a Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 32a Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 32a Abs. 3 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 40 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 87 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 88 | Titel geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 88 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 88 Abs. 2 | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 92 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 98 Abs. 1, b) | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 98a | eingefügt | 2024-10 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 29.04.2012 | 01.01.2013 | Erstfassung | - |
+| Art. 3 | 28.04.2024 | 01.06.2024 | Titel geändert | 2024-10 |
+| Art. 3 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 3 Abs. 1, a) | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 3 Abs. 1, b) | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 3 Abs. 1, c) | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 3 Abs. 1, d) | 28.04.2024 | 01.06.2024 | eingefügt | 2024-10 |
+| Art. 3 Abs. 1, e) | 28.04.2024 | 01.06.2024 | eingefügt | 2024-10 |
+| Art. 3 Abs. 1, f) | 28.04.2024 | 01.06.2024 | eingefügt | 2024-10 |
+| Art. 3 Abs. 1, g) | 28.04.2024 | 01.06.2024 | eingefügt | 2024-10 |
+| Art. 3 Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 3 Abs. 2, a) | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
+| Art. 3 Abs. 2, b) | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
+| Art. 3 Abs. 2, c) | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
+| Art. 3 Abs. 2, d) | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
 | Art. 4 | 29.04.2018 | 01.05.2018 | geändert | - |
 | Art. 5a | 29.04.2018 | 01.05.2018 | eingefügt | - |
 | Art. 6 Abs. 1 | 29.04.2018 | 01.05.2018 | geändert | - |
+| Art. 6 Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 6 Abs. 4 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 7a | 29.04.2018 | 01.05.2018 | eingefügt | - |
 | Art. 7b | 29.04.2018 | 01.05.2018 | eingefügt | - |
 | Art. 10 Abs. 4 | 29.04.2018 | 01.05.2018 | eingefügt | - |
 | Art. 11 Abs. 3 | 29.04.2018 | 01.05.2018 | eingefügt | - |
 | Art. 12a | 29.04.2018 | 01.05.2018 | eingefügt | - |
 | Art. 12b | 29.04.2018 | 01.05.2018 | eingefügt | - |
+| Art. 18 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 19 Abs. 3 | 29.04.2018 | 01.05.2018 | geändert | - |
+| Art. 29 Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 29 Abs. 3 | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
 | Art. 30 | 29.04.2018 | 01.05.2018 | geändert | - |
+| Art. 30 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 30 Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 31 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 32 | 29.04.2018 | 01.05.2018 | aufgehoben | - |
 | Art. 32a | 29.04.2018 | 01.05.2018 | eingefügt | - |
+| Art. 32a Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 32a Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 32a Abs. 3 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 40 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 60 Abs. 2 | 29.04.2018 | 01.05.2018 | geändert | - |
 | Art. 62 Abs. 3 | 29.04.2018 | 01.05.2018 | geändert | - |
 | Art. 64 Abs. 1, b) | 29.04.2018 | 01.05.2018 | geändert | - |
@@ -901,7 +968,14 @@ cGS -
 | Art. 83 | 29.04.2018 | 01.05.2018 | Titel geändert | - |
 | Art. 83 Abs. 1 | 29.04.2018 | 01.05.2018 | geändert | - |
 | Art. 84 Abs. 1 | 29.04.2018 | 01.05.2018 | geändert | - |
+| Art. 87 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 88 | 28.04.2024 | 01.06.2024 | Titel geändert | 2024-10 |
+| Art. 88 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 88 Abs. 2 | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
+| Art. 92 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 97 | 27.04.2014 | 01.09.2014 | geändert | - |
+| Art. 98 Abs. 1, b) | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 98a | 28.04.2024 | 01.06.2024 | eingefügt | 2024-10 |
 | Art. 99 Abs. 1 | 29.04.2018 | 01.05.2018 | geändert | - |
 | Art. 99 Abs. 3 | 29.04.2018 | 01.05.2018 | eingefügt | - |
 | Art. 101 | 11.03.2014 | 11.03.2014 | aufgehoben | - |
