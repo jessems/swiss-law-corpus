@@ -4,8 +4,8 @@ sr: "412.101.222.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/643"
 title: "Ordonnance du SEFRI du 3 octobre 2017 sur la formation professionnelle initiale de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240401-fr-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC)*
 
-du 3 octobre 2017 (État le 1<sup>er</sup> avril 2024)
+du 3 octobre 2017 (État le 1<sup>er</sup> juin 2024)
 
 | 87101 | Technologue en dispositifs médicaux CFC Medizinproduktetechnologin EFZ / Medizinproduktetechnologe EFZ Tecnologa per dispositivi medici AFC / Tecnologo per dispositivi medici AFC |
 |---|---|
@@ -368,7 +368,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Disposition transitoire et première application de dispositions particulières
 
-<sup>1</sup> Les personnes justifiant d’une formation de niveau II d’assistant technique en stérilisation SSSH/H<sup>+</sup> et d’au moins 5 ans d’expérience dans le domaine de la formation des technologues en dispositifs médicaux CFC sont autorisées à former des personnes pendant 6 ans au plus à compter de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Les personnes justifiant d’une formation de niveau II d’assistant technique en stérilisation SSSH/H+ et d’au moins 5 ans d’expérience dans le domaine de la formation des technologues en dispositifs médicaux CFC sont autorisées à former des personnes pendant 10 ans au plus à compter de l’entrée en vigueur de la présente ordonnance.[^9]
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 15 à 21) sont applicables au 1<sup>er</sup> janvier 2021.
 
@@ -384,3 +384,4 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^6]: RS 412.101.241
 [^7]: Plan de formation du 3 octobre 2017 relatif à l’ordonnance du SEFRI sur la formation professionnelle initiale de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC), disponible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
 [^8]: RS 412.101.241
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 29 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 193).
