@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.26"
 title: "Einführungsverordnung zur Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/236245/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/253352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23031"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de l'ordonnance fédérale sur les émoluments perçus
 en application de la loi sur les étrangers et l'intégration * (Oi Oem-LEI)
-du 16.12.1987 (état au 01.01.2021)
+du 16.12.1987 (état au 01.06.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 2, alinéa 3 de l'annexe I à l'accord du 21 juin 1999 entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération
@@ -31,8 +31,7 @@ la loi fédérale sur l'asile et de la loi fédérale sur les étrangers et l'in
 (Oi LFAE)6),
 sur proposition de la Direction de la police et des affaires militaires, *
 arrête:
-Art. 1
-Objet *
+Art. 1 Objet *
 1
 La présente ordonnance fixe de manière exhaustive les émoluments perçus
 par le canton et les communes pour les décisions rendues et les prestations
@@ -61,8 +60,7 @@ RSB 122.201
 
 2
 
-Art. 1a *
-Droit applicable
+Art. 1a * Droit applicable
 1
 L'Oem-LEI est applicable dans la mesure où la présente ordonnance ne
 contient pas de réglementation particulière. Les autres dispositions de la législation spéciale de la Confédération sont réservées.
@@ -81,16 +79,14 @@ Assujettissement aux émoluments *
 
 Lorsque plusieurs personnes requièrent ensemble une même prestation, leur
 responsabilité est solidaire.
-Art. 3 *
-Calcul de l’émolument
+Art. 3 * Calcul de l’émolument
 1
 L’émolument est individuel.
 Art. 4–9 *
 
 …*
 
-Art. 10 *
-Tarifs *
+Art. 10 * Tarifs *
 1
 L’Office de la population (OPOP) et les communes perçoivent les émoluments globaux suivants et se les répartissent comme suit:
 Emolument de 95 francs *
@@ -145,7 +141,7 @@ Prolongation d'une autorisation de séjour de courte durée, d'une autorisation 
 Emolument de 65 francs
 a * Octroi, renouvellement et prolongation d'une autorisation de séjour de
 courte durée, d'une autorisation de séjour ou d'une autorisation pour frontalier pour les étrangers qui peuvent se prévaloir de l'ALCP ou de la
-convention du 4 janvier 1960 instituant l'Association Européenne de LibreÉchange1), ci-après convention AELE
+convention du 4 janvier 1960 instituant l'Association Européenne de LibreÉchange8), ci-après convention AELE
 1. Emolument global: CHF 65
 2. Canton: CHF 45
 3. Commune: CHF 20
@@ -161,7 +157,7 @@ la convention AELE
 1. Emolument global: CHF 65
 2. Canton: CHF 65
 3. Commune: CHF 0
-1)
+8)
 
 RS 0.632.31
 
@@ -339,7 +335,11 @@ Les autorités de migration perçoivent des émoluments en fonction du temps
 consacré et du coût pour *
 a * les informations par écrit, au maximum 60 francs,
 b * les procédures relevant du droit des étrangers, au maximum 500 francs.
-Art. 10a * Prestations gratuites
+7
+Elles ne perçoivent pas les émoluments visés à l'alinéa 6 lorsqu'elles prononcent un renvoi de Suisse dans le cadre d'une procédure relevant du droit
+des étrangers. *
+Art. 10a *
+Prestations gratuites
 1
 Les personnes auxquelles s'applique l'ALCP ou la convention AELE et qui
 produisent une promesse d'octroi d'une autorisation au sens de l'article 10, alinéa 1, lettre a peuvent recevoir gratuitement une autorisation pour séjour de
@@ -352,23 +352,20 @@ Art. 10b *
 
 …
 
-Art. 11
-Accord particulier *
+Art. 11 Accord particulier *
 1
 L'OPOP conclut un accord particulier avec les villes de Berne, de Bienne et
 de Thoune concernant la répartition des émoluments. *
-Art. 12
-Abrogation d'un texte législatif
-1
-L'ordonnance du 29 juin 1983 concernant les taxes perçues en matière de police des étrangers est abrogée. Sont abrogées aussi toutes les dispositions tarifaires édicitées par le Conseil-exécutif ou par les communes qui lui seraient
-contraires.
 
 122.26
 
 8
 
-Art. 13
-Entrée en vigueur
+Art. 12 Abrogation d'un texte législatif
+1
+L'ordonnance du 29 juin 1983 concernant les taxes perçues en matière de police des étrangers est abrogée. Sont abrogées aussi toutes les dispositions tarifaires édicitées par le Conseil-exécutif ou par les communes qui lui seraient
+contraires.
+Art. 13 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1988.
 
@@ -624,6 +621,7 @@ Décision
 18.11.2020
 18.11.2020
 18.11.2020
+24.04.2024
 
 10
 Entrée en vigueur
@@ -649,6 +647,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.06.2024
 
 Elément
 
@@ -678,6 +677,7 @@ Art. 10a al. 1
 Art. 10b
 Art. 11
 Art. 11 al. 1
+Art. 10 al. 7
 
 modifié
 modifié
@@ -701,6 +701,7 @@ modifié
 abrogé
 titre modifié
 modifié
+introduit
 
 20-125
 20-125
@@ -724,6 +725,7 @@ modifié
 20-125
 20-125
 20-125
+24-019
 
 11
 
@@ -970,6 +972,7 @@ Art. 10 al. 5
 Art. 10 al. 6
 Art. 10 al. 6, a
 Art. 10 al. 6, b
+Art. 10 al. 7
 Art. 10a
 Art. 10a al. 1
 Art. 10a al. 1
@@ -993,6 +996,7 @@ Art. 11 al. 1
 18.11.2020
 18.11.2020
 18.11.2020
+24.04.2024
 18.12.2002
 24.10.2007
 18.11.2020
@@ -1017,6 +1021,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.06.2024
 01.01.2003
 01.01.2008
 01.01.2021
@@ -1045,6 +1050,7 @@ modifié
 introduit
 introduit
 introduit
+introduit
 modifié
 modifié
 introduit
@@ -1067,6 +1073,7 @@ modifié
 20-125
 20-125
 20-125
+24-019
 03-12
 07-123
 20-125

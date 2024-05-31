@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.26"
 title: "Einführungsverordnung zur Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/236245/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/253352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23031"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zur Verordnung über die Gebühren zum
 Ausländer- und Integrationsgesetz * (EV GebV-AIG)
-vom 16.12.1987 (Stand 01.01.2021)
+vom 16.12.1987 (Stand 01.06.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 3 Anhang I des Abkommens vom 21. Juni 1999
@@ -28,8 +28,7 @@ Artikel 1 Absatz 1, Artikel 3 Absatz 1 und Artikel 4 Absatz 1 der Einführungsve
 zum Asylgesetz (EV AIG und AsylG)6),
 auf Antrag der Polizei- und Militärdirektion, *
 beschliesst:
-Art. 1
-Gegenstand *
+Art. 1 Gegenstand *
 1
 Diese Verordnung regelt die Gebühren des Kantons und der Gemeinden abschliessend für Verfügungen und Dienstleistungen im Geltungsbereich der
 GebV-AIG. *
@@ -57,8 +56,7 @@ BSG 122.201
 
 2
 
-Art. 1a *
-Anwendbares Recht
+Art. 1a * Anwendbares Recht
 1
 Es gilt die GebV-AIG, soweit diese Verordnung keine besondere Regelung
 enthält. Die weitere Spezialgesetzgebung des Bundes bleibt vorbehalten.
@@ -76,16 +74,14 @@ Gebührenpflicht *
 3
 
 Haben mehrere Personen gemeinsam eine Dienstleistung veranlasst, so haften sie solidarisch.
-Art. 3 *
-Gebührenbemessung
+Art. 3 * Gebührenbemessung
 1
 Die Gebühren gelten für Einzelpersonen.
 Art. 4–9 *
 
 …*
 
-Art. 10 *
-Tarife *
+Art. 10 * Tarife *
 1
 Das Amt für Bevölkerungsdienste (ABEV) und die Gemeinden erheben folgende Gebühren bzw. teilen die Gesamtgebühr wie folgt untereinander auf:
 Gebühr von 95 Franken *
@@ -139,7 +135,7 @@ Verlängerung der Kurzaufenthalts-, Aufenthalts- und Grenzgängerbewilligung
 2
 Gebühr von 65 Franken
 a * Erteilung, Erneuerung und Verlängerung der Kurzaufenthalts-, Aufenthalts- und Grenzgängerbewilligung für Ausländerinnen und Ausländer, die
-sich auf das FZA oder das Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation1), im Folgenden EFTAÜbereinkommen genannt, berufen können
+sich auf das FZA oder das Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation8), im Folgenden EFTAÜbereinkommen genannt, berufen können
 1. Gesamtgebühr: CHF 65
 2. Kanton: CHF 45
 3. Gemeinde: CHF 20
@@ -153,7 +149,7 @@ EFTA-Übereinkommen berufen können
 1. Gesamtgebühr: CHF 65
 2. Kanton: CHF 65
 3. Gemeinde: CHF 0
-1)
+8)
 
 SR 0.632.31
 
@@ -324,7 +320,11 @@ Die Migrationsbehörden erheben Gebühren nach Aufwand für *
 
 a * schriftliche Auskünfte, höchstens jedoch 60 Franken,
 b * ausländerrechtliche Verfahren, höchstens jedoch 500 Franken.
-Art. 10a * Kostenlose Dienstleistungen
+7
+Sie erheben bei ausländerrechtlichen Verfahren, bei denen eine Wegweisung
+aus der Schweiz angeordnet wird, keine Gebühren gemäss Absatz 6. *
+Art. 10a *
+Kostenlose Dienstleistungen
 1
 Legen Ausländerinnen und Ausländer, die sich auf das FZA oder das EFTAÜbereinkommen berufen können, eine Zusicherung der Bewilligung gemäss
 Artikel 10 Absatz 1 Buchstabe a vor, ist die Kurzaufenthalts-, Aufenthalts- oder
@@ -337,8 +337,7 @@ Art. 10b *
 
 …
 
-Art. 11
-Besondere Vereinbarung *
+Art. 11 Besondere Vereinbarung *
 1
 Das ABEV trifft mit den Städten Bern, Biel und Thun eine besondere Vereinbarung über die Gebührenaufteilung. *
 
@@ -346,12 +345,10 @@ Das ABEV trifft mit den Städten Bern, Biel und Thun eine besondere Vereinbarung
 
 8
 
-Art. 12
-Aufhebung bisherigen Rechtes
+Art. 12 Aufhebung bisherigen Rechtes
 1
 Die Verordnung vom 29. Juni 1983 über die Gebühren in Fremdenpolizeisachen wird aufgehoben. Ebenfalls sind alle im Widerspruch zur neuen Verordnung stehenden, vom Regierungsrat und von den Gemeindebehörden erlassenen Tarife in Fremdenpolizeisachen aufgehoben.
-Art. 13
-Inkrafttreten
+Art. 13 Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Januar 1988 in Kraft.
 
@@ -625,6 +622,7 @@ Inkrafttreten
 18.11.2020
 18.11.2020
 18.11.2020
+24.04.2024
 
 01.01.2021
 01.01.2021
@@ -635,6 +633,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.06.2024
 
 Element
 Art. 10 Abs. 2a, a
@@ -658,6 +657,7 @@ Art. 10a Abs. 1
 Art. 10b
 Art. 11
 Art. 11 Abs. 1
+Art. 10 Abs. 7
 
 Änderung
 geändert
@@ -694,6 +694,7 @@ geändert
 aufgehoben
 Titel geändert
 geändert
+eingefügt
 
 20-125
 20-125
@@ -704,6 +705,7 @@ geändert
 20-125
 20-125
 20-125
+24-019
 
 11
 
@@ -945,6 +947,7 @@ Art. 10 Abs. 5
 Art. 10 Abs. 6
 Art. 10 Abs. 6, a
 Art. 10 Abs. 6, b
+Art. 10 Abs. 7
 Art. 10a
 Art. 10a Abs. 1
 Art. 10a Abs. 1
@@ -996,6 +999,7 @@ BAG-Fundstelle
 18.11.2020
 18.11.2020
 18.11.2020
+24.04.2024
 18.12.2002
 24.10.2007
 18.11.2020
@@ -1010,6 +1014,7 @@ BAG-Fundstelle
 01.01.2021
 01.01.2021
 01.01.2021
+01.06.2024
 01.01.2003
 01.01.2008
 01.01.2021
@@ -1022,6 +1027,7 @@ BAG-Fundstelle
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1038,6 +1044,7 @@ geändert
 20-125
 20-125
 20-125
+24-019
 03-12
 07-123
 20-125
