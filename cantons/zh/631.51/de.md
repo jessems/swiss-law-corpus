@@ -3,334 +3,214 @@ jurisdiction: "ZH"
 number: "631.51"
 title: "Verordnung über die Organisation des kantonalen Steueramtes"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193164/de"
+version: "2024-06-01"
+source: "https://zh.odat.ch/cc/631.51-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22800"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Organisation des kantonalen Steueramtes
+Verordnung über die Organisation des kantonalen Steueramtes (OV KStA)
 
-631.51
+(vom 27. März 2024)[^1][^2]
 
-Verordnung
-über die Organisation des kantonalen Steueramtes
-(vom 17. Dezember 2008)1
 Der Regierungsrat,
-gestützt auf § 106 Abs. 2 des Steuergesetzes vom 8. Juni 1997 (StG)2,8
+
+gestützt auf § 106 Abs. 2 des Steuergesetzes vom 8. Juni 1997 (StG)[^3],
+
 beschliesst:
 
-A. Auftrag und Gliederung
-§ 1. Das kantonale Steueramt vollzieht die kantonalen und eid- Auftrag
-genössischen Steuergesetze.
-a.
-b.
-c.
-d.
-e.
-f.
-g.
+# A. Auftrag, Gliederung und Leitung
 
-§ 2.8 Das Steueramt ist wie folgt gegliedert:
-Bereich Finanzen,
-Bereich Produktion,
-Bereich Logistik,
-Bereich Recht und Gesetzgebung,
-Bereich Gemeinden,
-Management Support und Stab,
-Interne Revision.
+###### § 1 Auftrag
 
-Gliederung
+Das kantonale Steueramt vollzieht die kantonalen und eidgenössischen Steuergesetze.
 
-§ 3. 1 Das Amt steht unter der Leitung der Chefin oder des Chefs Leitung
-des Steueramtes, welche oder welcher die Verantwortung für die Geschäftsführung trägt.
-2 . . .9
+###### § 2 Gliederung
 
-B. Geschäftsleitung und Kommission Rechtsetzung
-§ 4. 1 Die Chefin oder der Chef des Steueramtes und die folgen- Geschäftsden Direktunterstellten bilden die Geschäftsleitung des Steueramtes:8 leitung
-a. die Chefin oder der Chef des Bereichs Finanzen,
-b. die Chefin oder der Chef des Bereichs Produktion,
-c. die Chefin oder der Chef des Bereichs Logistik,
-d. die Chefin oder der Chef des Bereichs Recht und Gesetzgebung,
-e. die Chefin oder der Chef des Bereichs Gemeinden,
-1. 1. 21 - 111
+Das Steueramt ist wie folgt gegliedert:
 
-1
+- a. Bereich Unternehmensentwicklung und Gemeinden,
+- b. Bereich Privatpersonen,
+- c. Bereich Unternehmen,
+- d. Bereich Recht und Gesetzgebung,
+- e. Bereich Ressourcen,
+- f. Stab.
 
-631.51
+###### § 3 Leitung
 
-Verordnung über die Organisation des kantonalen Steueramtes
+Das Amt steht unter der Leitung der Chefin oder des Chefs des Steueramtes.
 
-f. die Stabschefin oder der Stabschef,
-g. die Konsulentin oder der Konsulent Unternehmenssteuern.
-2 Die Geschäftsleitung unterstützt die Chefin oder den Chef des
-Steueramtes bei der Geschäftsführung des Steueramtes.
-Kommission
-Rechtsetzung
+# B. Geschäftsleitung und Audit Committee
 
-§ 5. 1 Die Kommission Rechtsetzung wird gebildet durch5
-a. die Chefin oder den Chef des Steueramtes,
-b. die stellvertretende Chefin oder den stellvertretenden Chef des
-Steueramtes,
-c. die Chefin oder den Chef des Bereichs Produktion,
-d. die Chefin oder den Chef des Bereichs Recht und Gesetzgebung,
-e. die Konsulentin oder den Konsulenten Unternehmenssteuern.
-2 Die Kommission Rechtsetzung berät die Chefin oder den Chef
-des Steueramtes bei grundlegenden Praxisfestlegungen sowie bei Gesetzesvorlagen und parlamentarischen Geschäften.
+###### § 4 Geschäftsleitung
 
-C. Zuständigkeiten
-Bereich
-Finanzen
-a. Dienstabteilung Rechnungswesen und
-Controlling
-b. Dienstabteilung
-Inkasso
+<sup>1</sup> Die Chefin oder der Chef des Steueramtes und die direktunterstellten Bereichsleitenden gemäss § 2 sowie die Leiterin oder der Leiter des Stabs bilden die Geschäftsleitung des Steueramtes.
 
-§ 6.8 Die Dienstabteilung Rechnungswesen und Controlling nimmt
-die Steuerteilung für die vom Kanton bezogenen Steuern vor.
+<sup>2</sup> Die Geschäftsleitung unterstützt die Chefin oder den Chef des Steueramtes bei der Geschäftsführung des Steueramtes.
 
-a.
-b.
-c.
-d.
-e.
+###### § 5 Audit Committee
 
-§ 7.5 Die Dienstabteilung Inkasso erfüllt folgende Aufgaben:
-Eröffnung von Steuerveranlagungen der direkten Bundessteuer,
-Bezug der direkten Bundessteuer und von allen weiteren Steuern,
-für deren Bezug das kantonale Steueramt zuständig ist,
-Bezug von Bussen wegen Steuerhinterziehung und Verletzung von
-Verfahrenspflichten sowie von Verfahrenskosten,
-Vertretung des Kantons in Inkassoverfahren, unter Vorbehalt von
-§ 8 lit. a,
-Meldung der Daten für den Ressourcenausgleich des NFA.
-§ 7 a.6
+Das Audit Committee erfüllt überwachende Aufgaben im Risikobereich und der Berichterstattung. Es wird dabei von der internen Revision unterstützt.
 
-c. Gruppe
-Bezugsdienste
+###### § 6 Interne Revision
 
-§ 8.8 Die Gruppe Bezugsdienste erfüllt folgende Aufgaben:
-a. Vertretung des Kantons in zugewiesenen Inkassoverfahren,
-b. Durchführung von Sicherungsmassnahmen für die vom Kanton bezogenen Steuern,
+Die interne Revision beaufsichtigt die Aufgabenerfüllung des Steueramtes.
 
-2
+# C. Zuständigkeiten
 
-Verordnung über die Organisation des kantonalen Steueramtes
+###### § 7 Bereich Unternehmensentwicklung und Gemeinden – a. Digital Services
 
-631.51
+Die Abteilung Digital Services gewährleistet den fachlichen Betrieb und die Weiterentwicklung der Fachapplikationen des Steueramtes.
 
-c. Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten
-gemäss § 234 StG,
-d. Entscheid über Rekurse hinsichtlich des Bezugs der Staats- und
-Gemeindesteuern,
-e. Entscheid über den Steuererlass hinsichtlich der vom Kanton bezogenen Steuern,
-f. Entscheid über von Steuerpflichtigen erhobene Rekurse hinsichtlich des Erlasses der vom Kanton und von den Gemeinden bezogenen Steuern sowie Erhebung von Rekursen gegen Erlassentscheide
-der Gemeinden,
-g. Entscheid über Einsprachen hinsichtlich der Bussen wegen Verletzung von Verfahrenspflichten und des Bezugs der vom Kanton bezogenen Steuern,
-h. Erlass von Haftungsverfügungen hinsichtlich der vom Kanton bezogenen Steuern.
-a.
-b.
-c.
-d.
+###### § 8 b. Gemeinden
 
-e.
-f.
+Die Abteilung Gemeinden erfüllt folgende Aufgaben:
 
-§ 9.8 Die Division Quellensteuer erfüllt folgende Aufgaben:
-d. Division
-Vollzug der Bestimmungen über die Quellensteuern mit Ausnahme Quellensteuer
-des Steuerbezugs,
-Entscheid in Streitigkeiten über Steuerpflicht und Steuerabzug bei
-den Quellensteuern,
-Entscheid über Einsprachen gegen die Festsetzung der Quellensteuern,
-Einschätzung der nachträglich ordentlich zu veranlagenden Steuerpflichtigen für die Staats- und Gemeindesteuern sowie die direkte
-Bundessteuer,
-Entscheid über die Einsprachen gegen Einschätzungen zur nachträglichen ordentlichen Veranlagung,
-Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Quellensteuern und hinsichtlich Einschätzungen zur nachträglichen ordentlichen Veranlagung.
+- a. Aufsicht über die Gemeindesteuerämter gemäss § 110 StG,
+- b. Durchführung von Gemeindesteuerausscheidungen,
+- c. Entscheid über Einsprachen hinsichtlich der Gemeindesteuerausscheidungen.
 
-§ 10. 1 Die Divisionen Nord, Süd, Stadt Zürich, Bau, Dienstleis- Bereich
-Produktion
-tungen und Konsum erfüllen folgende Aufgaben:
-Divisionen
-a. Einschätzung der ihnen zugeteilten Steuerpflichtigen für Staats- a.
-Nord, Süd,
-und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung Stadt Zürich,
-Bau, Dienstdes Rückerstattungsanspruchs bei der Verrechnungssteuer,
-leistungen und
-b. Entscheid über Einsprachen gegen die Einschätzung und die Fest- Konsum
-setzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-c.4 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der
-direkten Bundessteuer und der Verrechnungssteuer.
-1. 1. 21 - 111
+###### § 9 c. Register
 
-3
+Die Abteilung Register erfüllt folgende Aufgaben:
 
-631.51
+- a. Führung des zentralen kantonalen Steuerregisters und des Treuhandregisters, einschliesslich Sicherstellung der Datenkonsistenz im Austausch zwischen Kanton und Gemeinden und den verschiedenen IT-Applikationen,
+- b. Durchführung des Steuererklärungsverfahrens für juristische Personen,
+- c. Erfassung und Verteilung der ein- und ausgehenden Rechtsmittel.
 
-Verordnung über die Organisation des kantonalen Steueramtes
+###### § 10 Bereich Privatpersonen – a. Zürich Nord, Zürich Süd und Zürich City
 
-2 Die Ausarbeitung von Meldungen an die Ausgleichskassen obliegt der Division Bau.7
+Die Abteilungen Zürich Nord, Zürich Süd und Zürich City erfüllen folgende Aufgaben:
 
-b. Division
-Bücherrevision
+- a. Einschätzung der ihnen zugeteilten Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
+- b. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
+- c. Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
+- d. Bezeichnung des Einschätzungsortes für die Staatssteuer.
 
-§ 11. Die Division Bücherrevision erfüllt folgende Aufgaben:
-a. Durchführung von Buchprüfungen im Einschätzungsverfahren,
-b. Einschätzung der von den Divisionen zugewiesenen Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer
-sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-c. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-d.4 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der
-direkten Bundessteuer und der Verrechnungssteuer.
+###### § 11 b. Quellensteuer
 
-c. Dienstabteilung
-Wertschriften
+Die Abteilung Quellensteuer erfüllt folgende Aufgaben:
 
-§ 12. Die Dienstabteilung Wertschriften erfüllt folgende Aufgaben:
-a. Bewertung nicht kotierter Wertpapiere,
-b. Ermittlung der Erträge und Steuerwerte von Wertpapieren sowie
-die Berechnung des Verrechnungssteueranspruchs in den zugewiesenen Fällen,
-c. Rückerstattung vom Bund erhobener Steuern auf Erträgnissen
-amerikanischer Wertpapiere (Steuerrückbehalt USA),
-d. Entscheid über die Anrechnung von auf Kapitalerträgen oder
-Lizenzen erhobenen ausländischen Steuern,
-e. Beurteilung von Mitarbeiterbeteiligungsplänen und -reglementen.
+- a. Vollzug der Bestimmungen über die Quellensteuern mit Ausnahme des Steuerbezugs,
+- b. Entscheid in Streitigkeiten über Steuerpflicht und Steuerabzug bei den Quellensteuern,
+- c. Entscheid über Einsprachen gegen die Festsetzung der Quellensteuern,
+- d. Einschätzung der nachträglich ordentlich zu veranlagenden Steuerpflichtigen für die Staats- und Gemeindesteuern sowie die direkte Bundessteuer,
+- e. Entscheid über Einsprachen gegen Einschätzungen zur nachträglichen ordentlichen Veranlagung,
+- f. Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Quellensteuern und hinsichtlich Einschätzungen zur nachträglichen ordentlichen Veranlagung,
+- g. Bezeichnung des Einschätzungsortes für die Staatssteuer.
 
-d. Dienstabteilung
-Inventarkontrolle
-und Erbschaftssteuer
+###### § 12 c. Nachlass
 
-§ 13.8 Die Dienstabteilung Inventarkontrolle und Erbschaftssteuer erfüllt folgende Aufgaben:
-a. Vertretung des Kantons bei der Inventarisation und die Prüfung
-der Inventare der Gemeindebehörden,
-b. Einschätzung von verstorbenen Steuerpflichtigen und deren Ehegatten sowie von Erbengemeinschaften für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-c. Einschätzung der ergänzenden Vermögenssteuer bei mehreren
-Steuerpflichtigen,
-d. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-e.4 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der
-direkten Bundessteuer und der Verrechnungssteuer,
-4
+Die Abteilung Nachlass erfüllt folgende Aufgaben:
 
-Verordnung über die Organisation des kantonalen Steueramtes
+- a. Vertretung des Kantons bei der Inventarisation und Prüfung der Inventare der Gemeindebehörden,
+- b. Einschätzung von verstorbenen Steuerpflichtigen und von deren Ehegattinnen oder Ehegatten sowie von Erbengemeinschaften für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
+- c. Einschätzung der ergänzenden Vermögenssteuer bei mehreren Steuerpflichtigen,
+- d. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
+- e. Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
+- f. Vollzug des Erbschafts- und Schenkungssteuergesetzes vom 28. September 1986[^4] für die Finanzdirektion,
+- g. Entscheid über Einsprachen gegen Erbschafts- und Schenkungssteuern,
+- h. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der Erbschafts- und Schenkungssteuern,
+- i. Bezeichnung des Einschätzungsortes für die Staatssteuer.
 
-631.51
+###### § 13 d. Wertschriften
 
-f. Durchführung von Gemeindesteuerausscheidungen,
-g. Entscheid über Einsprachen hinsichtlich der Gemeindesteuerausscheidungen,
-h. Bezeichnung des Einschätzungsortes für die Staatssteuer in Streitfällen,
-i. Vollzug des Erbschafts- und Schenkungssteuergesetzes für die
-Finanzdirektion,
-j. Entscheid über Einsprachen gegen Erbschafts- und Schenkungssteuern,
-k. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der
-Erbschafts- und Schenkungssteuern.
-§ 14.10 Die Dienstabteilung Akten- und Datenpflege erfüllt fol- Bereich Logistik
-gende Aufgaben:
-a. Diensta. Bewirtschaftung der Steuerakten sowohl in Papierform als auch in abteilung
-Akten- und
-elektronischer Form,
-Datenpflege8
-b. Durchführung des Steuererklärungsverfahrens für juristische Personen,
-c. Verarbeitung von eingehenden Informationen und Meldungen,
-d. Scanning von Steuerdokumenten,
-e. Führung des zentralen kantonalen Steuerregisters sowie des Treuhandregisters, einschliesslich Sicherstellung der Datenkonsistenz
-im Austausch zwischen Kanton und Gemeinden und den verschiedenen IT-Applikationen,
-f. Erfassung und Verteilung der ein- und ausgehenden Rechtsmittel,
-g. Führung der Telefonzentrale und des Postdienstes,
-h. Ausstellung von Wohnsitzbestätigungen.
-§§ 14 a und 14 b.9
-§ 15.7 Der Bereich Logistik ist für den Betrieb und die Weiterent- b. Fachwicklung der Fachapplikationen des Steueramtes einschliesslich Steuer- applikationen
-register gemäss § 109 b StG zuständig.
-§ 16.8 Die Dienstabteilung Recht erfüllt folgende Aufgaben:
-Bereich Recht
-und Gesetza. Entscheid über Steuerbefreiungen,
-gebung
-b. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der a. Dienstabteilung
-Steuerbefreiung,
-c. Durchführung von Verständigungsverfahren zur Vermeidung in- Recht
-terkantonaler und internationaler Doppelbesteuerung, soweit das
-Steueramt dafür zuständig ist,
+Die Abteilung Wertschriften erfüllt folgende Aufgaben:
 
-1. 1. 21 - 111
+- a. Bewertung nicht kotierter Wertpapiere,
+- b. Ermittlung der Erträge und Steuerwerte von Wertpapieren sowie Berechnung des Verrechnungssteueranspruchs in den zugewiesenen Fällen,
+- c. Rückerstattung der vom Bund erhobenen Steuern auf Erträgnissen amerikanischer Wertpapiere (Steuerrückbehalt USA),
+- d. Entscheid über die Anrechnung von auf Kapitalerträgen oder Lizenzen erhobenen ausländischen Steuern,
+- e. Beurteilung von Mitarbeiterbeteiligungsplänen und -reglementen.
 
-5
+###### § 14 Bereich Unternehmen – a. Bau, Dienstleistungen und Konsum
 
-631.51
+<sup>1</sup> Die Abteilungen Bau, Dienstleistungen und Konsum erfüllen folgende Aufgaben:
 
-Verordnung über die Organisation des kantonalen Steueramtes
+- a. Einschätzung der ihnen zugeteilten Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
+- b. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
+- c. Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
+- d. Bezeichnung des Einschätzungsortes für die Staatssteuer.
 
-d. Vertretung des Kantons in Beschwerdeverfahren vor Verwaltungsgericht und Bundesgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
-vorbehältlich §§ 13 lit. k und 17 lit. b,
-e. Vertretung des Steueramtes in Aufsichtsbeschwerdeverfahren gegen
-das kantonale Steueramt und Entscheid über Aufsichtsbeschwerden gegen Gemeindesteuerämter,
-f. Entscheid über Gesuche um Akteneinsicht und Aktenherausgabe
-sowie Vorbereitung des Entscheids über die Entbindung vom Amtsgeheimnis,
-g. Entscheid über Rekurse betreffend Ausstellung von Steuerausweisen,
-h. Koordination oder Durchführung der dem Steueramt aufgrund des
-Bundesgesetzes über die internationale Amtshilfe in Steuersachen3
-obliegenden Aufgaben.
-b. Dienstabteilung
-Spezialdienste
+<sup>2</sup> Die Ausarbeitung von Meldungen an die Ausgleichskassen obliegt der Abteilung Bau.
 
-§ 17. Die Dienstabteilung Spezialdienste erfüllt folgende Aufgaben:
-a. Untersuchung und Entscheid in Nachsteuer- und Steuerhinterziehungsverfahren hinsichtlich der Staats- und Gemeindesteuern und
-der direkten Bundessteuer,
-b. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der
-Nachsteuern und der Steuerhinterziehung,
-c.5 Einreichen von Strafanzeigen an die Strafuntersuchungsbehörden
-in Fällen von Steuerbetrug und Veruntreuung von Quellensteuern
-und Vertretung des Kantons vor Strafuntersuchungsbehörden und
-Gerichten.
+###### § 15 b. Bücherrevision
 
-Aufsicht über
-die Gemeindesteuerämter
+Die Abteilung Bücherrevision erfüllt folgende Aufgaben:
 
-§ 18.8 Der Bereich Gemeinden und die interne Revision erfüllen
-Aufgaben im Rahmen der Aufsicht der Finanzdirektion über die Gemeindesteuerämter gemäss § 110 StG.
+- a. Durchführung von Buchprüfungen im Einschätzungsverfahren und im Quellensteuerverfahren,
+- b. Einschätzung der von den Abteilungen zugewiesenen Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
+- c. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
+- d. Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
+- e. Bezeichnung des Einschätzungsortes für die Staatssteuer.
 
-Weitere
-Aufgaben und
-Organisation
+###### § 16 Bereich Recht und Gesetzgebung – a. Rechtsdienst
 
-§ 19.8 Weitere Aufgaben und die Organisation der Bereiche und
-Organisationseinheiten des Steueramtes regelt das Organisationsreglement des Steueramtes.
+Die Abteilung Rechtsdienst erfüllt folgende Aufgaben:
 
-D. Schlussbestimmungen
-Finanzdirektion
+- a. Entscheid über Steuerbefreiungen,
+- b. Entscheid über Einsprachen hinsichtlich der Steuerbefreiungen,
+- c. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der Steuerbefreiungen,
+- d. Durchführung von Verständigungsverfahren zur Vermeidung interkantonaler und internationaler Doppelbesteuerung, soweit das Steueramt dafür zuständig ist,
+- e. Vertretung des Kantons in Beschwerdeverfahren vor Verwaltungsgericht und Bundesgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer, vorbehältlich §§ 12 lit. h und 17 lit. c,
+- f. Vertretung des Steueramtes in Aufsichtsbeschwerdeverfahren gegen das Steueramt und Entscheid über Aufsichtsbeschwerden gegen Gemeindesteuerämter,
+- g. Entscheid über Gesuche um Akteneinsicht und Aktenherausgabe sowie Vorbereitung des Entscheids über die Entbindung vom Amtsgeheimnis,
+- h. Entscheid über Rekurse betreffend Ausstellung von Steuerausweisen,
+- i. Koordination oder Durchführung der dem Steueramt aufgrund des Bundesgesetzes vom 28. September 2012 über die internationale Amtshilfe in Steuersachen[^5] obliegenden Aufgaben.
 
-§ 20.10 Die Finanzdirektion kann Aufgaben und Befugnisse der
-einzelnen Organisationseinheiten des Steueramtes näher umschreiben
-und ihnen besondere Aufgaben oder neue Geschäfte zuweisen.
+###### § 17 b. Spezialdienst
 
-6
+Die Abteilung Spezialdienst erfüllt folgende Aufgaben:
 
-Verordnung über die Organisation des kantonalen Steueramtes
+- a. Untersuchung und Entscheid in Nachsteuer- und Steuerhinterziehungsverfahren hinsichtlich der Staats- und Gemeindesteuern und der direkten Bundessteuer,
+- b. Entscheid über Einsprachen hinsichtlich der Nachsteuern und der Steuerhinterziehung,
+- c. Vertretung des Kantons in Rechtsmittelverfahren hinsichtlich der Nachsteuern und der Steuerhinterziehung,
+- d. Einreichung von Strafanzeigen an die Strafuntersuchungsbehörden in Fällen von Steuerbetrug und Veruntreuung von Quellensteuern und Vertretung des Kantons vor Strafuntersuchungsbehörden und Gerichten.
 
-§ 21.10
+###### § 18 c. Bezugsdienst
 
-631.51
+Die Abteilung Bezugsdienst erfüllt folgende Aufgaben:
 
-Diese Verordnung tritt am 1. Februar 2009 in Kraft.
+- a. Vertretung des Kantons in zugewiesenen Inkassoverfahren,
+- b. Durchführung von Sicherungsmassnahmen und Arrestverfahren für die vom Kanton bezogenen Steuern,
+- c. Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten gemäss § 234 StG,
+- d. Entscheid über Rekurse hinsichtlich des Bezugs der Staats- und Gemeindesteuern,
+- e. Entscheid über den Steuererlass und -nachlass hinsichtlich der vom Kanton bezogenen Steuern,
+- f. Entscheid über von Steuerpflichtigen erhobene Rekurse hinsichtlich des Erlasses der vom Kanton und von den Gemeinden bezogenen Steuern sowie Erhebung von Rekursen gegen Erlassentscheide der Gemeinden,
+- g. Entscheid über Einsprachen hinsichtlich der Bussen wegen Verletzung von Verfahrenspflichten und des Bezugs der vom Kanton bezogenen Steuern,
+- h. Erlass von Haftungsverfügungen hinsichtlich der vom Kanton bezogenen Steuern.
 
-Inkrafttreten
+###### § 19 Bereich Ressourcen – a. Rechnungswesen und Controlling
 
-1
+Die Abteilung Rechnungswesen und Controlling nimmt die Steuerteilung für die vom Kanton bezogenen Steuern vor.
 
-OS 64, 16; Begründung siehe ABl 2009, 46.
-LS 631.1.
-3 SR 651.1.
-4 Fassung gemäss RRB vom 28. August 2013 (OS 68, 379; ABl 2013-09-13). In
-Kraft seit 1. Januar 2014.
-5 Fassung gemäss RRB vom 24. August 2016 (OS 71, 387; ABl 2016-09-09). In
-Kraft seit 1. Oktober 2016.
-6 Aufgehoben durch RRB vom 24. August 2016 (OS 71, 387; ABl 2016-09-09).
-In Kraft seit 1. Oktober 2016.
-7 Eingefügt durch RRB vom 18. November 2020 (OS 75, 620; ABl 2020-11-20).
-In Kraft seit 1. Januar 2021.
-8 Fassung gemäss RRB vom 18. November 2020 (OS 75, 620; ABl 2020-11-20).
-In Kraft seit 1. Januar 2021.
-9 Aufgehoben durch RRB vom 18. November 2020 (OS 75, 620; ABl 2020-1120). In Kraft seit 1. Januar 2021.
-10 Nummerierung gemäss RRB vom 18. November 2020 (OS 75, 620; ABl 202011-20). In Kraft seit 1. Januar 2021.
-2
+###### § 20 b. Steuerbezug
 
-1. 1. 21 - 111
+Die Abteilung Steuerbezug erfüllt folgende Aufgaben:
 
-7
+- a. Eröffnung von Steuerveranlagungen der direkten Bundessteuer,
+- b. Bezug der direkten Bundessteuer und von allen weiteren Steuern, für deren Bezug das Steueramt zuständig ist,
+- c. Bezug von Bussen wegen Steuerhinterziehung und Verletzung von Verfahrenspflichten sowie von Verfahrenskosten,
+- d. Vertretung des Kantons in Inkassoverfahren, unter Vorbehalt von § 18 lit. a,
+- e. Meldung der Daten für den Ressourcenausgleich des nationalen Finanzausgleichs.
+
+###### § 21 c. Services
+
+Die Abteilung Services stellt Wohnsitzbestätigungen aus.
+
+###### § 22 Weitere Aufgaben und Organisation
+
+Weitere Aufgaben und die Organisation der Bereiche und Organisationseinheiten des Steueramtes regelt das Organisationsreglement des Steueramtes.
+
+# D. Schlussbestimmung
+
+###### § 23 Finanzdirektion
+
+Die Finanzdirektion kann Aufgaben und Befugnisse der einzelnen Organisationseinheiten des Steueramtes näher umschreiben und ihnen besondere Aufgaben oder neue Geschäfte zuweisen.
+
+[^1]: OS 79, 177; Begründung siehe ABl 2024-04-12.
+[^2]: Inkrafttreten: 1. Juni 2024.
+[^3]: LS 631.1.
+[^4]: LS 632.1.
+[^5]: SR 651.1.
