@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238920/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.04.2024)
+vom 22.02.1995 (Stand 01.06.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -824,7 +824,7 @@ Aufgehoben durch BAG 03–121
 
 154.21
 
-52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 4):
+52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 7):
 53. Verordnung vom 30. Juli 1968 über die Ausübung des KlauenpflegerGewerbes (BSG 935.991.1):
 54. Verordnung vom 19. Mai 1993 über das Wandergewerbe (BSG
 935.993.4):
@@ -832,7 +832,7 @@ Aufgehoben durch BAG 03–121
 56. Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen
 (BSG 941.11):
 57. Vollziehungsverordnung vom 28. Februar 1961 zum Konkordat über den
-Handel mit Waffen und Munition vom 20. Juli 19445):
+Handel mit Waffen und Munition vom 20. Juli 19448):
 Art. 38
 Aufhebung von Erlassen
 1
@@ -852,9 +852,9 @@ Verordnung vom 9. September 1992 über die Gebühren der Staatskanzlei
 der Baudirektion (BSG 154.219)
 10. Verordnung vom 13. März 1991 über die Gebühren der Direktion für Verkehr, Energie und Wasser (BSG 154.220)
 
-4)
+7)
 
-5)
+8)
 
 Aufgehoben durch Änderung vom 26. 10. 2005 der V über die beruflichen Tätigkeiten im Ge sundheitswesen, BSG 811.111; BAG 05–124
 Aufgehoben, jetzt V vom 15. 12. 2004 über den Vollzug des eidg. Waffenrechts; BSG 943.511.1
@@ -1238,8 +1238,8 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
 01.01.2002
+01.08.2001
 01.01.2001
 01.01.2002
 01.01.2002
@@ -2485,8 +2485,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2924,6 +2924,7 @@ Anhang 02H
 15.11.2023
 22.11.2023
 20.03.2024
+24.04.2024
 
 01.10.2022
 01.01.2023
@@ -2938,6 +2939,7 @@ Anhang 02H
 01.01.2024
 01.01.2024
 01.04.2024
+01.06.2024
 
 Anhang 02I
 Anhang 01
@@ -2952,6 +2954,13 @@ Anhang 01
 Anhang 03A
 Anhang 03A
 Anhang 07
+Anhang 05A
+
+24.04.2024
+
+01.06.2024
+
+Anhang 05B
 
 Änderung
 Inhalt geändert
@@ -2972,6 +2981,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 22-040
@@ -2991,6 +3004,8 @@ BAG-Fundstelle
 23-077
 23-087
 24-015
+24-019
+24-019
 
 154.21
 
@@ -3926,8 +3941,8 @@ Name und Inhalt
 geändert
 eingefügt
 Inhalt geändert
-Inhalt geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4364,19 +4379,22 @@ Anhang 05A
 01.01.2022
 
 Anhang 05A
-Anhang 05B
-Anhang 05B
-Anhang 05B
+Anhang 05A
 
 23.11.2022
-20.12.1995
-24.04.1996
-20.11.1996
+24.04.2024
 
 01.01.2023
+01.06.2024
+
+Anhang 05B
+Anhang 05B
+
+20.12.1995
+24.04.1996
+
 01.03.1996
 01.07.1996
-01.01.1997
 
 Änderung
 Inhalt geändert
@@ -4421,7 +4439,8 @@ geändert
 Name und Inhalt
 geändert
 Inhalt geändert
-Inhalt geändert
+Name und Inhalt
+geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -4463,11 +4482,14 @@ BAG-Fundstelle
 20-133
 21-127
 22-109
+24-019
 96-10
 96-35
-97-1
 
 35
+
+154.21
+
 Element
 Anhang 05B
 Anhang 05B
@@ -4485,38 +4507,11 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 07
-Anhang 07
-Anhang 07
+Anhang 05B
+Anhang 05B
 
-154.21
 Beschluss
+20.11.1996
 28.10.1998
 24.10.2001
 22.01.2003
@@ -4533,6 +4528,55 @@ Beschluss
 25.04.2018
 20.11.2019
 01.12.2021
+24.04.2024
+
+Inkrafttreten
+01.01.1997
+01.01.1999
+01.01.2002
+01.04.2003
+01.05.2003
+01.01.2005
+01.01.2007
+01.11.2006
+01.11.2008
+01.11.2009
+01.04.2012
+01.05.2014
+01.02.2015
+01.04.2016
+01.06.2018
+01.01.2020
+01.01.2022
+01.06.2024
+
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+
 26.02.1997
 17.09.2003
 23.03.2005
@@ -4559,27 +4603,7 @@ Beschluss
 17.11.2021
 01.12.2021
 02.03.2022
-09.08.1995
-09.10.1996
-18.12.1996
 
-Inkrafttreten
-01.01.1999
-01.01.2002
-01.04.2003
-01.05.2003
-01.01.2005
-01.01.2007
-01.11.2006
-01.11.2008
-01.11.2009
-01.04.2012
-01.05.2014
-01.02.2015
-01.04.2016
-01.06.2018
-01.01.2020
-01.01.2022
 01.05.1997
 01.01.2004
 01.06.2005
@@ -4606,9 +4630,6 @@ Inkrafttreten
 01.02.2022
 01.01.2022
 01.02.2022
-01.10.1995
-01.01.1997
-01.04.1997
 
 Änderung
 Inhalt geändert
@@ -4627,10 +4648,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
 Name geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4658,6 +4679,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+97-1
 98-77
 01-81
 03-19
@@ -4674,6 +4696,7 @@ BAG-Fundstelle
 18-036
 19-076
 21-127
+24-019
 97-28
 03-88
 05-25
@@ -4700,9 +4723,6 @@ BAG-Fundstelle
 21-111
 21-127
 22-022
-95-48
-96-85
-97-16
 
 154.21
 
@@ -4725,8 +4745,14 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
 
 Beschluss
+09.08.1995
+09.10.1996
+18.12.1996
 08.10.1997
 25.10.2000
 27.11.2002
@@ -4745,6 +4771,9 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.10.1995
+01.01.1997
+01.04.1997
 01.01.1998
 01.01.2001
 01.01.2003
@@ -4764,9 +4793,6 @@ Inkrafttreten
 
 Anhang 07
 Anhang 07
-Anhang 08
-Anhang 08
-Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4816,9 +4842,6 @@ Anhang 08
 17.10.2012
 04.09.2013
 18.09.2013
-29.10.2014
-29.10.2014
-05.11.2014
 
 01.01.2022
 01.04.2024
@@ -4845,11 +4868,11 @@ Anhang 08
 01.01.2013
 01.01.2014
 01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4892,11 +4915,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+95-48
+96-85
+97-16
 97-76
 00-112
 03-5
@@ -4938,12 +4961,12 @@ BAG-Fundstelle
 12-86
 13-72
 13-80
-14-100
-14-101
-14-109
 
 37
 Element
+Anhang 08
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4966,6 +4989,9 @@ Anhang 10
 
 154.21
 Beschluss
+29.10.2014
+29.10.2014
+05.11.2014
 21.10.2015
 11.11.2015
 23.10.2019
@@ -4987,6 +5013,9 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2016
 01.01.2016
 01.01.2020
@@ -5010,6 +5039,9 @@ Inkrafttreten
 Änderung
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -5029,6 +5061,9 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+14-100
+14-101
+14-109
 15-82
 15-95
 19-062
@@ -7714,7 +7749,7 @@ BSG 215.326.2
 
 Anhang 5A: Gebührentarif der Sicherheitsdirektion
 (ohne SVSA und Kapo)
-(Stand 01.01.2023)
+(Stand 01.06.2024)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -7748,7 +7783,7 @@ Nichtigerklärung der ordentlichen Einbürgerung (Art. 36 Abs. 3 BüG2)
 Entlassung aus dem Schweizer Bürgerrecht pro Gesuch
 (Art. 37 Abs. 1 BüG)
 Entlassung aus dem Gemeindebürgerrecht pro Gesuch (Art. 23 Abs. 1 KBüG)
-Feststellungsverfahren Schweizer Bürgerrecht pro Gesuch (Art. 44 BüG)
+Feststellungsverfahren Schweizer Bürgerrecht pro Gesuch (Art. 43 BüG)
 
 3.1.1.10
 
@@ -8017,17 +8052,19 @@ Taxpunkte
 5.16.2.2
 5.16.2.3
 5.16.2.4
-
 5.16.2.5
 5.17
 5.17.1
 5.17.2
 5.17.3
+5.17.4
 5.18
 5.18.1
 5.18.2
 5.18.3
 5.19
+5.19.1
+5.19.2
 5.20
 5.20.1
 5.20.2
@@ -8039,17 +8076,15 @@ Taxpunkte
 
 Die Gebühren für die Parkplätze auf dem Kasernenareal richten sich nach der Preisliste «Kurzvermietungen armasuisse Immobilien, Eidgenössisches Departement für
 Verteidigung, Bevölkerungsschutz und Sport VBS».
-Parkplätze Zeughausareal und Kasernenstrasse
-Gebühren Parkticket (1-11 Stunden), pro Stunde
-Gebühren Parkticket (12-15 Stunden), insgesamt
-Jahresgebühr Parkkarte Mitarbeiterinnen und Mitarbeiter mit Arbeitsplatz auf dem
-Areal, pro Jahr
-Jahresgebühr Parkkarte Mitarbeiterinnen und Mitarbeiter mit Arbeitsplatz auf dem
-Areal, die Pikettdienst leisten oder mit persönlich zugewiesenem Dienstfahrzeug, pro
-Jahr
-Jahresgebühr Parkkarte Dritte, pro Jahr
+…
+…
+…
+…
+…
+…
 Weitere Gebühren Kasernenareal
-Aufwandgebühren bei Badgeverlust, pro Badge
+Aufwandgebühren bei Verlust einer Badgekarte weiss, pro Karte
+Aufwandgebühren bei Verlust eines Rondo Badge blau, pro Badge
 Aufwandgebühren bei Verlust eines mechatronischen Schlüssels, pro Schlüssel
 Aufwandgebühren bei Verlust eines mechanischen Schlüssels, für 1 Zylinder und 3
 Schlüssel
@@ -8057,7 +8092,10 @@ Kantonale Militäraufgaben: Gebühren für Duplikate
 Duplikat des Dienstbüchleins vor der Rekrutenschule
 Duplikat des Dienstbüchleins nach der Rekrutenschule
 Duplikat des militärischen Leistungsausweises
+Mobile Sportanlagen
 Pumptrack Miet- und Transportkosten, pro Miete à 4 Wochen, exkl. MwSt.
+Street Floorball Anlage Miet- und Transportkosten, pro Miete à 4 Wochen, exkl.
+MwSt.
 Sportanhänger
 Miete Sportanhänger, Grundpauschale, exkl. MwSt.
 Miete Sportanhänger, pro Halbtag, exkl. MwSt.; der Übergabehalbtag wird dabei nicht
@@ -8072,13 +8110,8 @@ Kanton Bern, inkl. Spesen, exkl. MwSt.
 Referat oder Vortrag, Einsatzdauer ab einer Stunde bis zu vier Stunden, Einsatzort
 übrige Schweiz, inkl. Spesen, exkl. MwSt.
 
-2
-24
-600
-300
-
-960
 30
+50
 100
 200
 
@@ -8086,6 +8119,8 @@ Referat oder Vortrag, Einsatzdauer ab einer Stunde bis zu vier Stunden, Einsatzo
 200
 20
 1‘000
+600
+
 80
 10
 
@@ -8100,7 +8135,7 @@ Referat oder Vortrag, Einsatzdauer ab einer Stunde bis zu vier Stunden, Einsatzo
 
 Anhang 5B: Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes
 (SVSA)
-(Stand 01.01.2022)
+(Stand 01.06.2024)
 Die nachstehenden Gebühren sind in Franken angegeben.
 Franken
 1.
@@ -8652,26 +8687,10 @@ oder einen Anhänger um ein Jahr
 Franken
 3.4.4
 
-Gebühr für die administrative Übertragung einer Kontrollschildnummer unter Motorfahrzeughalterinnen und Motorfahrzeughaltern oder die Übertragung auf ein
-anderes Schiff
-a bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer
-b in allen übrigen Fällen
-c Die Gebühr wird nicht erhoben bei der Übertragung von Kontrollschildern für
-landwirtschaftliche Fahrzeuge, Arbeits- und Ausnahmefahrzeuge sowie bei der
-Übertragung von Kontrollschildern infolge Erbgangs bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer.
-
 3.4.5
 3.4.6
 3.4.7
-
-...
-...
-Zuschlag bei Expressbehandlung von Kontrollschilderbestellungen
-
 3.4.8
-
-Rücktritt nach einem Online-Kontrollschildererwerb (Art. 26a StrVV) bei einem Erwerbsbetrag ab CHF 100.–
-
 3.4.9
 3.5
 3.6
@@ -8690,7 +8709,19 @@ Rücktritt nach einem Online-Kontrollschildererwerb (Art. 26a StrVV) bei einem E
 4.1.6
 4.1.7
 4.2
+4.2.1
 
+Gebühr für die administrative Übertragung einer Kontrollschildnummer unter Motorfahrzeughalterinnen und Motorfahrzeughaltern oder die Übertragung auf ein
+anderes Schiff
+a …
+b…
+c Die Gebühr wird nicht erhoben bei der Übertragung von Kontrollschildern für
+landwirtschaftliche Fahrzeuge, Arbeits- und Ausnahmefahrzeuge sowie bei der
+Übertragung von Kontrollschildern infolge Erbgangs.
+...
+...
+Zuschlag bei Expressbehandlung von Kontrollschilderbestellungen
+Rücktritt nach einem Online-Kontrollschildererwerb (Art. 26a StrVV) bei einem Erwerbsbetrag ab CHF 100.–
 Bewilligung zur Weiterverwendung des bisherigen Schiffskontrollschildes
 ...
 Bewilligung von technischen Änderungen an Fahrzeugen und Schiffen
@@ -8713,9 +8744,9 @@ b Ausbleibegebühr
 Behandlung eines Gesuchs um Rückgabe eines entzogenen Lernfahr- oder Führerausweises oder um Aufhebung eines Fahrverbotes oder einer Verweigerungsverfügung.
 Alle übrigen, in Ziffer 4.1 nicht ausdrücklich erwähnten Verfügungen und Massnahmen nach SVG, VZV und BSG
 Massnahmen gegenüber Fahrlehrerinnen und Fahrlehrern
+Verwarnungen gemäss Artikel 26 Absatz 1 der eidgenössischen Fahrlehrerverordnung
 
-100.– bis 300.–
-50.– bis 250.–
+100.- bis 300.-
 
 10.– bis 50.–
 5 bis 15 Prozent
@@ -8739,11 +8770,11 @@ gebührenfrei
 80.– bis 400.–
 100.– bis 500.–
 
+100.– bis 500.–
+
 8
 
 154.21-A5B
-Franken
-4.2.1
 4.2.2
 4.2.3
 4.2.4
@@ -8760,7 +8791,6 @@ Franken
 5.
 5.1
 
-Verwarnungen gemäss Artikel 26 Absatz 1 der eidgenössischen Fahrlehrerverordnung
 Entzug der Fahrlehrerbewilligung
 Anordnung einer Kontrollprüfung gegenüber Fahrlehrerinnen und Fahrlehrern
 Andere Verfügungen und Massnahmen gegenüber Fahrschulen, Fahrlehrerinnen
@@ -8806,8 +8836,8 @@ Zugriff auf Daten im elektronischen Abrufverfahren
 5.2.4
 
 Halterauskünfte aufgrund von Nachschlagungen durch die Behörde
-a geringe Anzahl gleichzeitiger, einfacher Abfragen (pauschal)
-b grosse Anzahl einfacher Abfragen und komplexe Abfragen
+a einfache Abfragen (pro Fall)
+b komplexe Abfragen
 Erstellen von Datenauszügen aus Fahrzeugregistern (z.B. für eine Wiederinverkehrsetzung)
 Besonderer Bezugsaufwand bei Verkehrssteuern und Gebühren
 a Halbjährliche Steuerveranlagung je Halbjahr und je Kontrollschild
@@ -8818,7 +8848,11 @@ c schriftliche Androhung einer Betreibung
 5.2.5
 5.3
 
-100.– bis 500.–
+5.4
+
+Verkauf von Drucksachen und Material
+
+Franken
 200.– bis 1000.–
 150.– bis 750.–
 100.– bis 500.––
@@ -8842,29 +8876,24 @@ Vereinbarung
 je Auskunft
 nach vertraglicher
 Vereinbarung
-20.– bis 100.–
+10.– bis 100.–
 nach Aufwand
 50.- bis 250.-
 
 10.– bis 50.–
 100.– bis 500.–
 30.– bis 150.–
+nach vertraglicher
+Vereinbarung
 
 9
 
 154.21-A5B
-
-5.4
-
-Verkauf von Drucksachen und Material
-
 5.5
+5.6
 
 Expressporti, Nachnahmegebühren, Frachtkosten
 Reisekosten (Führer-, Fahrzeugprüfungen, Inspektionen und Instruktionen ausserhalb der Verkehrsprüfzentren, Schiffs- und Schiffsführerprüfungen je nach Prüfungsort, Augenscheine, Ortsbesichtigungen usw.)
-
-5.6
-
 a Fahrt zu einem Kunden oder einer Kundin (inkl. Rückfahrt)
 
 b Fahrt zu mehreren Kundinnen oder Kunden
@@ -8891,8 +8920,6 @@ Anzahl gleichartiger Leistungen gleichzeitig, kann der untere Gebührenrahmen f�
 die einzelne Leistung um bis zu 75 Prozent reduziert werden.
 
 Franken
-nach vertraglicher
-Vereinbarung
 nach Aufwand
 
 2.– bis 5.–
