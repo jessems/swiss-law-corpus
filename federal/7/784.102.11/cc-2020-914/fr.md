@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordonnance de l'OFCOM du 18 novembre 2020 sur l'utilisation du spectre des fréquences de radiocommunication (OOUS)"
 short: "OOUS"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240101-fr-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM <br>sur l’utilisation du spectre des fréquences <br>d
 
 (OOUS)
 
-du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2024)
+du 18 novembre 2020 (État le 1<sup>er</sup> juin 2024)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -32,7 +32,7 @@ arrête:
 
 <sup>2</sup> Les fréquences inférieures à 8,3 kHz peuvent être utilisées librement, dans le respect des dispositions applicables.
 
-###### Art. 2 Emission de l’indicatif d’appel ou de l’identification
+###### Art. 2 Émission de l’indicatif d’appel ou de l’identification
 
 <sup>1</sup> Les utilisateurs du spectre des fréquences de radiocommunication soumis à une restriction au sens de l’art. 22, al. 2, de la loi du 30 avril 1997 sur les télécommunications (LTC)[^3] doivent émettre l’indicatif d’appel ou l’identification au moment où la liaison est établie, puis toutes les dix minutes.
 
@@ -90,7 +90,7 @@ Si le titulaire d’un des certificats de capacité suivants exploite son instal
 
 <sup>2</sup> L’OFCOM fixe le lieu, la date et l’heure des examens.
 
-<sup>3</sup> Une pièce d’identité personnelle officielle ainsi qu’une photo passeport pour un certificat de capacité au sens de l’art. 51, al. 1, let. a à e, OUS doivent être fournies lors de l’examen.
+<sup>3</sup> Une pièce d’identité officielle doit être présentée lors de l’examen.[^5]
 
 <sup>4</sup> Les appareils et les simulateurs nécessaires au déroulement des examens pratiques pour l’obtention des certificats de capacité au sens de l’art. 51, al. 1, let. a et b, OUS sont mis à disposition par l’OFCOM.
 
@@ -104,21 +104,21 @@ Quiconque dispose d’un certificat de capacité dans une matière d’examen pe
 
 Les moyens auxiliaires autorisés sont définis dans les prescriptions d’examen. Les candidats qui utilisent d’autres moyens auxiliaires sont exclus de l’examen.
 
-###### Art. 11 Condition requise pour réussir l’examen
+###### Art. 11[^6] Condition requise pour réussir l’examen
 
-L’examen est réussi lorsque le candidat obtient au moins 70 points sur 100 dans chaque matière.
+L’examen est réussi lorsque le candidat obtient au moins 70 % du maximum de points. Si l’examen se compose d’une partie théorique et d’une partie pratique, le candidat doit obtenir au moins 70 % du maximum de points pour chaque partie d’examen.
 
 ###### Art. 12 Prescriptions d’examen
 
 Les prescriptions d’examen pour l’obtention des certificats au sens de l’art. 51, al. 1, OUS figurent à l’annexe 5.
 
-###### Art. 13 Examen de rattrapage
+###### Art. 13[^7] Examen de rattrapage
 
-<sup>1</sup> Toute personne qui a échoué à l’examen peut passer un examen de rattrapage dans le délai d’un an. Elle sera réexaminée dans les matières où elle n’a pas obtenu un résultat suffisant.
+<sup>1</sup> Si l’examen se compose d’une partie théorique et d’une partie pratique, la partie de l’examen pour laquelle le résultat n’était pas suffisant peut être repassée dans un délai d’un an.
 
-<sup>2</sup> Toute personne qui échoue à l’examen de rattrapage peut repasser l’examen. Elle sera réexaminée dans toutes les matières.
+<sup>2</sup> Le candidat qui échoue à l’examen de rattrapage peut repasser tout l’examen.
 
-###### Art. 14 Emoluments d’examen
+###### Art. 14 Émoluments d’examen
 
 <sup>1</sup> Les montants correspondant aux émoluments visés aux art. 39 à 42 OREDT doivent être crédités au plus tard huit jours avant l’examen sur le compte de l’OFCOM.
 
@@ -130,7 +130,7 @@ Les prescriptions d’examen pour l’obtention des certificats au sens de l’a
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance de l’OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication[^5] est abrogée.
+L’ordonnance de l’OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication[^8] est abrogée.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -140,7 +140,7 @@ Annexe 1
 
 (art. 1, al. 1)
 
-# Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité<sup>[^6]</sup>
+# Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité<sup>[^9]</sup>
 
 Version 6 du 6 novembre 2023
 
@@ -259,19 +259,22 @@ Annexe 5
 
 (art. 12)
 
-# Prescriptions d’examen pour l’obtention des certificats <br>de capacité selon l’art. 51, al. 1, OUS[^7]
+# Prescriptions d’examen pour l’obtention des certificats de capacité selon l’art. 51, al. 1, OUS<sup>[^10]</sup>
 
-|  | Certificat de capacité | Edition <br>des prescriptions d’examen: |
+|  | Certificat de capacité | Édition <br>des prescriptions <br>d’examen |
 |---|---|---|
-| 1 | Certificat restreint d’opérateur pour la navigation de plaisance (*Short Range Certificate*); | 2 |
-| 2 | Certificat général d’opérateur pour la navigation de plaisance (*Long Range Certificate*); | 3 |
-| 3 | Certificat de radiotéléphoniste OUC de la navigation <br>intérieure | 2 |
-| 4 | Certificat de capacité pour radioamateur et certificat de radioamateur novice | 3 |
+| 1 | Certificat restreint d’opérateur pour la navigation de plaisance (*Short Range Certificate*) | 3 |
+| 2 | Certificat général d’opérateur pour la navigation de plaisance (*Long Range Certificate*) | 4 |
+| 3 | Certificat de radiotéléphoniste OUC de la navigation intérieure | 3 |
+| 4 | Certificat de capacité pour radioamateur et certificat de radioamateur novice | 4 |
 
 [^1]: RS 784.102.1
 [^2]: RS 784.106
 [^3]: RS 784.10
 [^4]: RS 784.104
-[^5]: [RO 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^6]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/666 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (www.publicationsfederales.admin.ch).
-[^7]: Le texte des prescriptions d’examen peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet www.ofcom.admin.ch > Fréquences et antennes > Examens de radiocommunication.
+[^5]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 179).
+[^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 179).
+[^7]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 179).
+[^8]: [RO 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
+[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/666 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (www.publicationsfederales.admin.ch).
+[^10]: Le texte des prescriptions d’examen peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet www.ofcom.admin.ch > Fréquences et antennes > Examens de radiocommunication.
