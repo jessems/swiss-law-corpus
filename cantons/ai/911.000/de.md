@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "911.000"
 title: "Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "2015-04-26"
-source: "https://ai.clex.ch/api/de/texts_of_law/911.000/versions/1662/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/911.000/versions/2274/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/680"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
 
-vom 24.04.1994 (Stand 26.04.2015)
+vom 24.04.1994 (Stand 01.06.2024)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -31,9 +31,9 @@ beschliesst:
 
 <sup>1</sup> Das Land- und Forstwirtschaftsdepartement (nachfolgend Departement genannt) ist die zuständige Bewilligungsbehörde im Sinne von Art. 90 BGBB.
 
-<sup>2</sup> Ausserdem trifft das Departement auf Antrag einer Partei, die daran ein schutzwürdiges Interesse hat oder auf Antrag des Grundbuchamtes Feststellungsverfügungen im Rahmen seiner Zuständigkeit nach Abs. 1 dieses Artikels (Art. 84 BGBB).
+<sup>2</sup> Ausserdem trifft das Departement auf Antrag einer Partei, die daran ein schutzwürdiges Interesse hat oder auf Antrag der für das Grundbuchwesen zuständigen Stelle Feststellungsverfügungen im Rahmen seiner Zuständigkeit nach Abs. 1 dieses Artikels (Art. 84 BGBB). \*
 
-<sup>3</sup> Das Departement teilt den Grundbuchämtern von Amtes wegen mit, ob die von ihr erteilten Bewilligungen in Rechtskraft erwachsen sind.
+<sup>3</sup> Das Departement teilt der für das Grundbuchwesen zuständigen Stelle von Amtes wegen mit, ob die von ihm erteilten Bewilligungen in Rechtskraft erwachsen sind. \*
 
 <sup>4</sup> Über Anmerkungen im Grundbuch bei landwirtschaftlichen Grundstücken in der Bauzone und bei nichtlandwirtschaftlichen Grundstücken ausserhalb der Bauzonen im Sinne von Art. 86 Abs. 1 BGBB sowie über die Erteilung von Bewilligungen für Darlehen, die durch ein die Belastungsgrenze übersteigendes Pfandrecht gesichert sind, entscheidet ebenfalls das Departement.
 
@@ -113,6 +113,8 @@ cGS -
 | 30.04.2006 | 01.01.2007 | Art. 7 | geändert | - |
 | 26.04.2009 | 26.04.2009 | Art. 9 | geändert | - |
 | 26.04.2015 | 26.04.2015 | Art. 5 | geändert | - |
+| 28.04.2024 | 01.06.2024 | Art. 2 Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 2 Abs. 3 | geändert | 2024-10 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -121,6 +123,8 @@ cGS -
 | Erlass | 24.04.1994 | 24.04.1994 | Erstfassung | - |
 | Ingress | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 2 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 2 Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 2 Abs. 3 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 3 | 27.04.2003 | 27.04.2003 | geändert | - |
 | Art. 3 | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 4 | 24.04.2005 | 24.04.2005 | geändert | - |
