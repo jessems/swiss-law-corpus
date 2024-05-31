@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20230601-it-xml-3.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20240601-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulla cartella informatizzata del paziente
 
 (OCIP-DFI)
 
-del 22 marzo 2017 (Stato 1° giugno 2023)
+del 22 marzo 2017 (Stato 1° giugno 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -94,6 +94,10 @@ Fino al 31 dicembre 2023 le comunità e le comunità di riferimento non sono ten
 
 Fino al 31 maggio 2024 le comunità e le comunità di riferimento non sono tenute ad attuare la modifica del 4 maggio 2023.
 
+###### Art. 8d[^11] Disposizione transitoria della modifica del 24 aprile 2024
+
+Fino al 31 maggio 2025 le comunità e le comunità di riferimento non sono tenute ad attuare la modifica del 24 aprile 2024.
+
 ###### Art. 9 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 aprile 2017.
@@ -144,19 +148,19 @@ Allegato 2
 
 (art. 2)
 
-# Condizioni tecniche e organizzative di certificazione per le comunità e le comunità di riferimento[^11]
+# Condizioni tecniche e organizzative di certificazione per le comunità e le comunità di riferimento[^12]
 
 Allegato 3
 
 (art. 3)
 
-# Metadati per lo scambio di dati medici<sup>[^12]</sup>
+# Metadati per lo scambio di dati medici<sup>[^13]</sup>
 
 Allegato 4
 
 (art. 4)
 
-# Formati di scambio<sup>[^13]</sup>
+# Formati di scambio<sup>[^14]</sup>
 
 Allegato 5
 
@@ -164,36 +168,37 @@ Allegato 5
 
 # Profili d’integrazione
 
-## 1 Profili d’integrazione IHE[^14]
+## 1 Profili d’integrazione IHE[^15]
 
-| Profilo d’integrazione | Documento tecnico | Attori | Transazioni | Adeguamenti nazionali |
+| Profilo <br>d’integrazione | Documento tecnico | Attori | Transazioni | Adeguamenti <br>nazionali |
 |---|---|---|---|---|
-| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Secure Application Secure Node Audit Record Repository | Authenticate Node [ITI-19] Record Audit Event [ITI-20] | Allegato 5 complemen-to 1[^15] OCIP‑DFI, edizione 6 |
-|  | IHE IT Infrastructure Technical Framework Supplement, Add RESTful ATNA (Query and Feed), Revision 3.3, July 2, 2021 | Audit Consumer Audit Record Repository | Retrieve ATNA Audit Event [ITI-81] | Allegato 5 complemento 2.2[^16] OCIP-DFI, profilo d’integrazione Audit Trail Consumption (CH:ATC), edizione 4 |
+| ATNA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Secure Application Secure Node Audit Record Repository | Authenticate Node [ITI‑19] Record Audit Event [ITI‑20] | Allegato 5 complemento 1[^16] OCIP‑DFI, edizione 7 |
+|  | IHE IT Infrastructure Technical Framework Supplement, Add RESTful ATNA (Query and Feed), Revision 3.3, July 2, 2021 | Audit Consumer Audit Record Repository | Retrieve ATNA Audit Event [ITI‑81] | Allegato 5 complemento 2.2[^17] OCIP‑DFI, profilo d’integrazione Audit Trail Consumption (CH:ATC), edizione 5 |
 | CT | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Time Client Time Server | Maintain Time [ITI‑1] | No |
-| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.8, August 28, 2020 | Provider Information Source Provider Information Consumer Provider Information Directory | Provider Information Query [ITI‑58] Provider Information Feed [ITI-59] Provider Information Delta Download (CH:PIDD) | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
-| IUA | IHE IT Infrastructure Technical Framework, Supplement Internet User Authorization (IUA), Revision 2.2, June 17, 2022 | Authorization Client Resource Server | Incorporate Authorization Token [ITI-72] | No |
-| PDQV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Demographics Consumer Patient Demographics Supplier | Patient Demographics Query HL7 V3 [ITI-47] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
-| PIXV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Identity Source Patient Identifier Cross- reference Consumer Patient Identifier Cross-reference Manager | Patient Identity Feed HL7 V3 [ITI‑44] PIXV3 Query [ITI‑45] PIXV3 Update Notification [ITI-46] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
-| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update (RMU), Revision 1.3, July 2, 2021 | Update Initiator Update Responder | Restricted Update Document Set [ITI‑92] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
-| SVS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Value Set Consumer Value Set Repository | Retrieve Value Set [ITI-48] | No |
-| XCA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Query [ITI-38] Cross Gateway Retrieve [ITI-39] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
-| XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD‑TF-3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Initiating Imaging Gateway Responding Imaging Gateway | Cross Gateway Retrieve Image Document Set [RAD-75] | No |
-| XCPD | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Patient Discovery [ITI-55] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
+| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.8, August 28, 2020 | Provider Information Source Provider Information Consumer Provider Information Directory | Provider Information Query [ITI‑58] Provider Information Feed [ITI‑59] Provider Information Delta Download (CH:PIDD) | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
+| IUA | IHE IT Infrastructure Technical Framework, Supplement Internet User Authorization (IUA), Revision 2.2, June 17, 2022 | Authorization Client Resource Server | Incorporate Authorization Token [ITI‑72] | No |
+| PCC | IHE Patient Care Coordination (PCC) Technical Framework, Volume 2, Revision 11.1, April 14, 2021 | Content Creator Content Consumer |  | No |
+| PDQV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Demographics Consumer Patient Demographics Supplier | Patient Demographics Query HL7 V3 [ITI‑47] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
+| PIXV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Identity Source Patient Identifier Cross-reference Consumer Patient Identifier Cross-reference Manager | Patient Identity Feed HL7 V3 [ITI‑44] PIXV3 Query [ITI‑45] PIXV3 Update Notification [ITI‑46] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
+| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update (RMU), Revision 1.3, July 2, 2021 | Update Initiator Update Responder | Restricted Update Document Set [ITI‑92] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
+| SVS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Value Set Consumer Value Set Repository | Retrieve Value Set [ITI‑48] | No |
+| XCA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Query [ITI‑38] Cross Gateway Retrieve [ITI‑39] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
+| XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD‑TF‑3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Initiating Imaging Gateway Responding Imaging Gateway | Cross Gateway Retrieve Image Document Set [RAD‑75] | No |
+| XCPD | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Patient Discovery [ITI‑55] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
 | XDM | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Portable Media Creator Portable Media Importer | Distribute Document Set on Media [ITI‑32] | No |
-| XDS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Document Consumer Document Source Document Repository Document Registry Patient Identity Source | Registry Stored Query [ITI-18] Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
-| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD‑TF-3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Imaging Document Source Imaging Document Consumer | Provide & Register Imaging Document Set – MTOM/XOP [RAD-68] Retrieve Imaging Document Set [RAD-69] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
-| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.13, June 17, 2022 | Document Administrator Document Registry | Update Document Set [ITI-57] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
-| XUA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | X-Service User X-Service Provider X-Assertion Provider User Authentication Provider | Authenticate User Get X-User Assertion Provide X-User Assertion [ITI-40] | Allegato 5 complemen-to 1 OCIP-DFI, edizione 6 |
+| XDS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Document Consumer Document Source Document Repository Document Registry Patient Identity Source | Registry Stored Query [ITI‑18] Provide and Register Document Set‑b [ITI‑41] Register Document Set‑b [ITI‑42] Retrieve Document Set [ITI‑43] Patient Identity Feed HL7v3 [ITI‑44] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
+| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD‑TF 3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Imaging Document Source Imaging Document Consumer | Provide & Register Imaging Document Set – MTOM/XOP [RAD‑68] Retrieve Imaging Document Set [RAD‑69] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
+| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.13, June 17, 2022 | Document Administrator Document Registry | Update Document Set [ITI‑57] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
+| XUA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | X-Service User X-Service Provider X-Assertion Provider User Authentication Provider | Authenticate User Get X‑User Assertion Provide X‑User Assertion [ITI‑40] | Allegato 5 complemento 1 OCIP‑DFI, edizione 7 |
 
 ## 2 Profili d’integrazione nazionali
 
-| Profilo d’integrazione | Documento tecnico | Attori | Transazioni |
+| Profilo <br>d’integrazione | Documento tecnico | Attori | Transazioni |
 |---|---|---|---|
-| CH:ADR | Allegato 5 complemento 2.1[^17] OCIP-DFI, profilo d’integrazione Authorization Decision Request (CH:ADR), edizione 5 | Authorization Decision Provider Authorization Decision Consumer | Authorization Decision Request (CH:ADR) |
-| CH:ATC | Allegato 5 complemento 2.2 OCIP-DFI, profilo d’integrazione Audit Trail Consumption (CH:ATC), edizione 4 | Patient Audit Consumer Patient Audit Record Repository | Retrieve ATNA Audit Event [ITI-81] |
-| CH:CPI | Allegato 5 complemento 2.3[^18] OCIP-DFI, profilo d’integrazione Community Portal Index (CH:CPI), edizione 5 | CH:CPI Consumer CH:CPI Provider | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
-| CH:PPQ | Allegato 5 comple-mento 2.1 OCIP-DFI, profilo d’integrazione Privacy Policy Query (CH:PPQ), edizione 5 | Policy Source Policy Repository Policy Consumer | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve (CH:PPQ-2) |
+| CH:ADR | Allegato 5 complemento 2.1[^18] OCIP‑DFI, profilo d’integrazione Authorization Decision Request (CH:ADR), edizione 6 | Authorization Decision Provider Authorization Decision Consumer | Authorization Decision Request (CH:ADR) |
+| CH:ATC | Allegato 5 complemento 2.2 OCIP‑DFI, profilo d’integrazione Audit Trail Consumption (CH:ATC), edizione 5 | Patient Audit Consumer Patient Audit Record Repository | Retrieve ATNA Audit Event [ITI‑81] |
+| CH:CPI | Allegato 5 complemento 2.3[^19] OCIP‑DFI, profilo d’integrazione Community Portal Index (CH:CPI), edizione 6 | CH:CPI Consumer CH:CPI Provider | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
+| CH:PPQ | Allegato 5 complemento 2.1 OCIP‑DFI, profilo d’integrazione Privacy Policy Query (CH:PPQ), edizione 6 | Policy Source Policy Repository Policy Consumer | Privacy Policy Feed (CH:PPQ‑1) Privacy Policy Retrieve (CH:PPQ‑2) |
 
 Allegato 6
 
@@ -204,12 +209,12 @@ Allegato 6
 ## 1 Disposizioni generali
 
 - 1.1
-  I metadati devono essere utilizzati secondo l’allegato 3 per:
-  - a. tipo di organizzazione della struttura sanitaria (n. 2.3);
-  - b. classe di documenti (n. 2.5);
-  - c. tipo di documenti (n. 2.6);
-  - d. ruolo dell’autore (n. 2.1).
-- 1.2 Sono applicate le classi di età quinquennali (0-4; 5-9; 10-14 … 95-99; 100+ anni).
+  I metadati di cui all’allegato 3 devono essere utilizzati per:
+  - a. il tipo di organizzazione della struttura sanitaria (n. 2.3);
+  - b. la classe di documenti (n. 2.5);
+  - c. il tipo di documenti (n. 2.6);
+  - d. il ruolo della persona responsabile della messa a disposizione iniziale (n. 2.14).
+- 1.2 Sono applicate le classi di età quinquennali (0–4; 5–9; 10–14 … 95–99; 100+ anni).
 
 ## 2 Dati che devono essere raccolti dalle comunità
 
@@ -218,19 +223,19 @@ Allegato 6
   - a. tipo di organizzazione della struttura sanitaria;
   - b. classe di documenti;
   - c. tipo di documenti;
-  - d. ruolo dell’autore.
+  - d. ruolo della persona responsabile della messa a disposizione iniziale.
 - 2.2 Numero dei documenti registrati in un formato standardizzato di scambio secondo l’allegato 4, suddivisi per tipo di struttura sanitaria.
 - 2.3
-  Numero di documenti per grado di riservatezza secondo l’articolo 1 OCIP, suddivisi per:
+  Numero dei documenti per grado di riservatezza secondo l’articolo 1 OCIP, suddivisi per:
   - a. tipo di organizzazione della struttura sanitaria;
   - b. classe di documenti;
   - c. tipo di documenti;
-  - d. ruolo dell’autore.
+  - d. ruolo della persona responsabile della messa a disposizione iniziale.
 - 2.4
-  Numero delle consultazioni di documenti messi a disposizione, suddivise per:
+  Numero delle consultazioni dei documenti messi a disposizione, suddivise per:
   - a. numero di accessi in situazioni di emergenza medica;
   - b. tipo di organizzazione della struttura sanitaria che accede ai documenti;
-  - c. ruolo dell’autore.
+  - c. ruolo della persona responsabile della messa a disposizione iniziale che accede ai documenti.
 
 ## 3 Dati supplementari che devono essere raccolti dalle comunità di riferimento
 
@@ -252,7 +257,7 @@ Allegato 6
   - f. negare l’accesso in caso di situazioni di emergenza medica secondo l’articolo 4 lettera e OCIP;
   - g. autorizzare un professionista della salute della sua comunità di riferimento a trasferire i diritti d’accesso ad esso accordati secondo l’articolo 4 lettera g OCIP ad altri professionisti della salute o gruppi di professionisti della salute.
 - 3.4 Numero di pazienti che non hanno effettuato adeguamenti ai diritti d’accesso, suddivisi per sesso in combinazione con la classe di età.
-- 3.5 Numero dei professionisti della salute e gruppi di professionisti della salute con diritti d’accesso per cartella informatizzata del paziente.
+- 3.5 Numero dei professionisti della salute e gruppi di professionisti della salute con diritti d’accesso, suddivisi per cartella informatizzata del paziente.
 - 3.6 Numero delle persone che hanno nominato un rappresentante secondo l’articolo 4 lettera f OCIP, suddivise per sesso in combinazione con la classe di età.
 
 Allegato 7
@@ -268,8 +273,8 @@ Allegato 7
   - 1.1.1 conoscenze in materia di informatica medica: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore dell’informatica medica oppure una formazione completa di almeno un anno, con approfondimento nell’informatica medica, presso una scuola universitaria o una scuola universitaria professionale;
   - 1.1.2 conoscenze del diritto in materia di protezione dei dati: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della protezione dei dati oppure una formazione completa di almeno un anno, con approfondimento nel diritto sulla protezione dei dati, presso una scuola universitaria o una scuola universitaria professionale;
   - 1.1.3 conoscenze in materia di sicurezza informatica: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della sicurezza informatica oppure una formazione completa di almeno un anno, con approfondimento nella sicurezza informatica, presso una scuola universitaria o una scuola universitaria professionale;
-  - 1.1.4 formazione come certificatore secondo la norma ISO/IEC 17021:2015[^19];
-  - 1.1.5 formazione come certificatore secondo la norma ISO/IEC 27006:2015[^20].
+  - 1.1.4 formazione come certificatore secondo la norma ISO/IEC 17021:2015[^20];
+  - 1.1.5 formazione come certificatore secondo la norma ISO/IEC 27006:2015[^21].
 - 1.2 L’organismo di certificazione deve provare di disporre di personale qualificato per i singoli settori. La perizia da parte di un gruppo interdisciplinare è autorizzata.
 
 ## 2 Certificazione degli emittenti di strumenti d’identificazione
@@ -279,21 +284,21 @@ Allegato 7
   - 2.1.1 conoscenze in materia di identificazione e autenticazione: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore dell’identificazione e autenticazione oppure una formazione completa di almeno un anno, con approfondimento nell’identificazione e autenticazione, presso una scuola universitaria o una scuola universitaria professionale;
   - 2.1.2 conoscenze del diritto in materia di protezione dei dati: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della protezione dei dati oppure una formazione completa di almeno un anno, con approfondimento nel diritto sulla protezione dei dati, presso una scuola universitaria o una scuola universitaria professionale;
   - 2.1.3 conoscenze in materia di sicurezza informatica: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della sicurezza informatica oppure una formazione completa di almeno un anno, con approfondimento nella sicurezza informatica, presso una scuola universitaria o una scuola universitaria professionale;
-  - 2.1.4 formazione come certificatore secondo la norma ISO/IEC 17021:2015[^21];
-  - 2.1.5 formazione come certificatore secondo la norma ISO/IEC 27006:2015[^22].
+  - 2.1.4 formazione come certificatore secondo la norma ISO/IEC 17021:2015[^22];
+  - 2.1.5 formazione come certificatore secondo la norma ISO/IEC 27006:2015[^23].
 - 2.2 L’organismo di certificazione deve provare di disporre di personale qualificato per i singoli settori. La perizia da parte di un gruppo interdisciplinare è autorizzata.
 
 Allegato 8
 
 (art. 8)
 
-# Requisiti di certificazione tecnici e organizzativi per emittenti di strumenti d'identificazione<sup>[^23]</sup>
+# Requisiti di certificazione tecnici e organizzativi per emittenti di strumenti d'identificazione<sup>[^24]</sup>
 
 Allegato 9
 
 (art. 8*a*)
 
-# Metadati per il servizio di ricerca di dati delle strutture sanitarie e dei professionisti della salute[^24]
+# Metadati per il servizio di ricerca di dati delle strutture sanitarie e dei professionisti della salute[^25]
 
 [^1]: RS 816.11
 [^2]: Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019 (RU 2019 2075).
@@ -305,17 +310,18 @@ Allegato 9
 [^8]: RS 431.903
 [^9]: Introdotto dal n. I dell’O del DFI del 28 ott. 2022, in vigore dal 1° dic. 2022 (RU 2022 657).
 [^10]: Introdotto dal n. I dell’O del DFI del 4 mag. 2023, in vigore dal 1° giu. 2023 (RU 2023 221).
-[^11]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^12]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^13]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^14]: Integrating the Healthcare Enterprise.
-[^15]: Il contenuto dell’allegato 5 complemento 1 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^16]: Il contenuto dell’allegato 5 complemento 2.2 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^17]: Il contenuto dell’allegato 5 complemento 2.1 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^18]: Il contenuto dell’allegato 5 complemento 2.3 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^19]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+[^11]: Introdotto dal n. I dell’O del DFI del 24 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 194).
+[^12]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^13]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^14]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^15]: Integrating the Healthcare Enterprise.
+[^16]: Il contenuto dell’allegato 5 complemento 1 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^17]: Il contenuto dell’allegato 5 complemento 2.2 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^18]: Il contenuto dell’allegato 5 complemento 2.1 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^19]: Il contenuto dell’allegato 5 complemento 2.3 può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^20]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
 [^21]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
 [^22]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
-[^23]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^24]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^23]: La norma menzionata può essere richiesta previo pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+[^24]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2024/194 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^25]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
