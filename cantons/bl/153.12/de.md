@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.12"
 title: "Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls"
 lang: "de"
-version: "2019-12-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.12/versions/3924/show_as_json"
+version: "2024-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.12/versions/3925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3041"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls
 
-Vom 27.06.2000 (Stand 01.12.2019)
+Vom 27.06.2000 (Stand 01.06.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -87,7 +87,7 @@ beschliesst:
 
 ###### § 6 Anspruch bei Beendigung des unbefristeten Arbeitsverhältnisses
 
-<sup>1</sup> Endet ein Arbeitsverhältnis durch Kündigung seitens der Anstellungsbehörde und dauert die Arbeitsunfähigkeit fort, erlischt der Lohnanspruch erst bei Wiedereintritt der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht gemäss § 3 und § 4.
+<sup>1</sup> Endet ein Arbeitsverhältnis durch ordentliche Kündigung seitens der Anstellungsbehörde und dauert die Arbeitsunfähigkeit fort, erlischt der Lohnanspruch erst bei Wiedereintritt der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht gemäss § 3 und § 4. \*
 
 ###### § 7 Härtefälle
 
@@ -103,10 +103,7 @@ beschliesst:
 
 <sup>1</sup> Bei Beendigung des Arbeitsverhältnisses bleibt die Versicherungsdeckung der Unfallversicherung bis zum Antritt einer neuen Stelle, längstens jedoch während 31 Kalendertagen, vollumfänglich bestehen. \*
 
-<sup>2</sup> Bei unbezahltem Urlaub von bis zu 31 Kalendertagen bleiben Mitarbeiterinnen und Mitarbeiter gegen die Folgen von Unfall versichert. Dauert der unbezahlte Urlaub länger als 31 Kalendertage, schliesst die Anstellungsbehörde im Namen und auf Rechnung der Mitarbeiterin oder des Mitarbeiters folgende Versicherungen ab: \*
-
-- a. \* ab dem 32. Kalendertag für maximal weitere 180 Tage (bis zum 211. Tag) eine Abredeversicherung;
-- b. \* ab dem 212. Tag bis zum letzten Tag des unbezahlten Urlaubs eine Zusatzversicherung.
+<sup>2</sup> Bei unbezahltem Urlaub von bis zu 31 Kalendertagen bleiben Mitarbeiterinnen und Mitarbeiter gegen die Folgen von Unfall versichert. Dauert der unbezahlte Urlaub länger als 31 Kalendertage, schliesst die Anstellungsbehörde im Namen und auf Rechnung der Mitarbeiterin oder des Mitarbeiters ab dem 32. Kalendertag bis zum letzten Tag des unbezahlten Urlaubs, längstens jedoch bis 730 Tage, eine kollektive Abredeversicherung nach VVG[^3] ab.
 
 # 4 Leistungen Dritter
 
@@ -156,11 +153,13 @@ beschliesst:
 
 <sup>3</sup> Gelangt die Vertrauensärztin oder der Vertrauensarzt zu einer anderen medizinischen Beurteilung der Arbeitsunfähigkeit als die von der Mitarbeiterin oder dem Mitarbeiter beigezogene Ärztin oder der beigezogene Arzt, so ist der Befund der Vertrauensärztin bzw. des Vertrauensarztes massgebend.
 
+<sup>4</sup> Vertrauensärztliche Untersuchungen können während der Dauer der Lohnfortzahlung auch nach Beendigung des Arbeitsverhältnisses veranlasst werden. \*
+
 ###### § 17 Ärztliche Geheimhaltungspflicht
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben auf Verlangen die behandelnden Ärzte und Ärztinnen von der Geheimhaltungspflicht gegenüber den Vertrauensärztinnen und -ärzten zu entbinden.
 
-<sup>2</sup> Der Vertrauensarzt ist zur Verschwiegenheit verpflichtet und hat das Berufsgeheimnis im Sinne von Art. 321 des Schweizerischen Strafgesetzbuches[^3] gegenüber den Mitarbeitenden der Anstellungsbehörde zu wahren.
+<sup>2</sup> Der Vertrauensarzt ist zur Verschwiegenheit verpflichtet und hat das Berufsgeheimnis im Sinne von Art. 321 des Schweizerischen Strafgesetzbuches[^4] gegenüber den Mitarbeitenden der Anstellungsbehörde zu wahren.
 
 ###### § 18 Unterbruch der Ferien
 
@@ -186,8 +185,8 @@ beschliesst:
 
 <sup>1</sup> Durch diese Verordnung werden aufgehoben:
 
-- a. Die Regierungsratsverordnung vom 24. Mai 1977[^4] über die Lohnansprüche der Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls;
-- b. Die Verordnung vom 1. März 1988[^5] über die Aushilfsangestellten.
+- a. Die Regierungsratsverordnung vom 24. Mai 1977[^5] über die Lohnansprüche der Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls;
+- b. Die Verordnung vom 1. März 1988[^6] über die Aushilfsangestellten.
 
 ###### § 21 Inkrafttreten
 
@@ -210,9 +209,9 @@ GS 33.1289
 | 28.06.2016 | 01.01.2016 | § 13 Abs. 1<sup>bis</sup> | eingefügt | GS 2016.025 |
 | 28.06.2016 | 01.01.2016 | § 19a | eingefügt | GS 2016.025 |
 | 05.11.2019 | 01.12.2019 | § 9 Abs. 1 | geändert | GS 2019.060 |
-| 05.11.2019 | 01.12.2019 | § 9 Abs. 2 | geändert | GS 2019.060 |
-| 05.11.2019 | 01.12.2019 | § 9 Abs. 2, Bst. a. | eingefügt | GS 2019.060 |
-| 05.11.2019 | 01.12.2019 | § 9 Abs. 2, Bst. b. | eingefügt | GS 2019.060 |
+| 21.05.2024 | 01.06.2024 | § 6 Abs. 1 | geändert | GS 2024.020 |
+| 21.05.2024 | 01.06.2024 | § 9 Abs. 2 | totalrevidiert | GS 2024.020 |
+| 21.05.2024 | 01.06.2024 | § 16 Abs. 4 | eingefügt | GS 2024.020 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -226,15 +225,16 @@ GS 33.1289
 | § 3a | 07.07.2009 | 01.08.2009 | eingefügt | GS 36.1164 |
 | § 4 Abs. 1<sup>bis</sup> | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
 | § 5a | 23.04.2013 | 01.04.2013 | totalrevidiert | GS 38.114 |
+| § 6 Abs. 1 | 21.05.2024 | 01.06.2024 | geändert | GS 2024.020 |
 | § 9 Abs. 1 | 05.11.2019 | 01.12.2019 | geändert | GS 2019.060 |
-| § 9 Abs. 2 | 05.11.2019 | 01.12.2019 | geändert | GS 2019.060 |
-| § 9 Abs. 2, Bst. a. | 05.11.2019 | 01.12.2019 | eingefügt | GS 2019.060 |
-| § 9 Abs. 2, Bst. b. | 05.11.2019 | 01.12.2019 | eingefügt | GS 2019.060 |
+| § 9 Abs. 2 | 21.05.2024 | 01.06.2024 | totalrevidiert | GS 2024.020 |
 | § 13 Abs. 1<sup>bis</sup> | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
+| § 16 Abs. 4 | 21.05.2024 | 01.06.2024 | eingefügt | GS 2024.020 |
 | § 19a | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
 
 [^1]: SGS 150
 [^2]: SR 832.20
-[^3]: SR 311.0
-[^4]: GS 26.404, SGS 157.71
-[^5]: GS 29.587, SGS 152.21
+[^3]: SR 221.229.1
+[^4]: SR 311.0
+[^5]: GS 26.404, SGS 157.71
+[^6]: GS 29.587, SGS 152.21
