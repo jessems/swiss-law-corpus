@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.300"
 title: "Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230383/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17465"
 format: "pdf-layout"
 ---
@@ -142,13 +142,7 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Errichtungen f�
 
 <sup>3</sup> Diese Beratungsangebote sind mit anderen Angeboten zu koordinieren.
 
-###### § 13[^19] 7. Familienergänzende Kinderbetreuung
-
-<sup>1</sup> Die Gemeinden können bei Bedarf private Einrichtungen für die familienergänzende Kinderbetreuung unterstützen oder eigene Angebote führen.
-
-<sup>2</sup> Bei Gewährung von finanziellen Beiträgen schliesst der Gemeinderat mit dem Träger der Einrichtung eine Leistungsvereinbarung ab.
-
-<sup>3</sup> Darin sind mindestens das Angebot, die Beiträge der Benützer und die Beitragsleistung der Gemeinde zu regeln.
+###### § 13[^19]
 
 # III. Bewilligung
 
@@ -354,7 +348,7 @@ Die Finanzierung von stationären Einrichtungen gemäss § 20a dauert bis zum vo
 
 §§ 28 bis 32 und 33 Abs. 1 Bst. c werden aufgehoben.
 
-§ 39a (neu) Übergangsbestimmung zur Änderung vom … Sind Baubeiträge nach diesem Gesetz geleistet worden, so sind bei Zweckentfremdung eines Heims die Beiträge der öffentlichen Hand durch den Beitragsempfänger zurückzuerstatten. Die Rückerstattungspflicht erlischt nach 20 Jahren seit Baubeginn. Die Höhe der Rückerstattung richtet sich nach der Dauer der zweckentfremdeten Benützung.
+§ 39a (neu) Übergangsbestimmung zur Änderung vom 28. März 2007 Sind Baubeiträge nach diesem Gesetz geleistet worden, so sind bei Zweckentfremdung eines Heims die Beiträge der öffentlichen Hand durch den Beitragsempfänger zurückzuerstatten. Die Rückerstattungspflicht erlischt nach 20 Jahren seit Baubeginn. Die Höhe der Rückerstattung richtet sich nach der Dauer der zweckentfremdeten Benützung.
 
 ###### § 27[^44] 4. Referendum, Publikation, Inkrafttreten
 
@@ -364,7 +358,7 @@ Die Finanzierung von stationären Einrichtungen gemäss § 20a dauert bis zum vo
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^45]
 
-[^1]: GS 21-124 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aj), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 30. Juni 2022 (GS 26-85).
+[^1]: GS 21-124 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aj), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. April 2022 (KiBeG, GS 26-77a) und vom 30. Juni 2022 (GS 26-85).
 [^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 20 537 Ja gegen 9004 Nein (Abl 2007 1088).
 [^3]: Abs. 1 und 3 in der Fassung vom 30. Juni 2022.
 [^4]: SRSZ 571.110.
@@ -382,7 +376,7 @@ Die Finanzierung von stationären Einrichtungen gemäss § 20a dauert bis zum vo
 [^16]: Neu eingefügt am 30. Juni 2022.
 [^17]: Überschrift in der Fassung vom 30. Juni 2022.
 [^18]: Überschrift in der Fassung vom 30. Juni 2022.
-[^19]: Überschrift in der Fassung vom 30. Juni 2022.
+[^19]: Aufgehoben am 27. April 2022.
 [^20]: Art. 13 Abs. 1 Bst. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977 (SR 211.222.338).
 [^21]: Bundesgesetz über die Krankenversicherung vom 18. März 1994 (SR 832.10).
 [^22]: Abs. 1 in der Fassung vom 30. Juni 2022.
@@ -408,4 +402,4 @@ Die Finanzierung von stationären Einrichtungen gemäss § 20a dauert bis zum vo
 [^42]: SRSZ 362.400; GS 17-240.
 [^43]: SRSZ 380.100.
 [^44]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^45]: 1. Januar 2008 (Abl 2007 2051); Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 30. Juni 2022 am 1. Januar 2023 (Abl 2022 2898) in Kraft getreten.
+[^45]: 1. Januar 2008 (Abl 2007 2051); Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 30. Juni 2022 am 1. Januar 2023 (Abl 2022 2898) und vom 27. April 2022 am 1. Juni 2024 (Abl 2023 2178) in Kraft getreten.
