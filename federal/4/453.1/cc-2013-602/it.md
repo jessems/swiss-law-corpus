@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2024-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20240526/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20240526-it-xml-3.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20240601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sui controlli della circolazione delle specie di fauna<br>e
 
 (Ordinanza sui controlli CITES)
 
-del 4 settembre 2013 (Stato 26 maggio 2024)
+del 4 settembre 2013 (Stato 1° giugno 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -473,67 +473,65 @@ Allegato 3
 
 # Animali e piante, parti e prodotti la cui importazione è vietata
 
-| Paese | Animale, pianta, prodotto | Notifica<sup>[^27]</sup> |
+| Paese | Animale, pianta, prodotto | Notifica<sup>a</sup> |
 |---|---|---|
 | Afghanistan | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2013/018 (17 mag. 2013) |
-| Belize | Myrmecophila tibicinis | N. 2020/006 (20 gen. 2020) |
-| Benin | Chamaeleo gracilis | N. 2020/006 (20 gen. 2020) |
-|  | Chamaeleo senegalensis | N. 2020/006 (20 gen. 2020) |
-|  | Klinixys homeana | N. 2020/006 (20 gen. 2020) |
-|  | Pandinus imperator | N. 2020/006 (20 gen. 2020) |
+| Angola | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2024/033 (7 feb. 2024) |
+| Bangladesh | *Aves* spp. di cui agli allegati I–III CITES per scopi commerciali | N. 2023/129 (23 nov. 2023) |
+| Belize | Myrmecophila tibicinis | N. 2023/034 (23 mar. 2023) |
+| Benin | Chamaeleo gracilis | N. 2023/034 (23 mar. 2023) |
+|  | Chamaeleo senegalensis | N. 2023/034 (23 mar. 2023) |
+|  | Klinixys homeana | N. 2023/034 (23 mar. 2023) |
+|  | Pandinus imperator | N. 2023/034 (23 mar. 2023) |
 | Camerun | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
-|  | Trioceros quadricornis | N. 2020/006 (20 gen. 2020) |
-|  | Trioceros montium | N. 2020/006 (20 gen. 2020) |
 | Ciad | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
-| Congo (Repubblica democratica del) | Manis spp. | N. 2018/082 (1 nov. 2018) |
-|  | Poicephalus fuscicollis <br>(nome precedente P. robustus) | N. 2020/006 (20 gen. 2020) |
-|  | Psittacus erithacus | N. 2018/081 (1 nov. 2018) |
-| Costa d’Avorio | Pericopsis elata | N. 2020/006 (20 gen. 2020) |
-| Figi | Plerogyra simplex | N. 2020/006 (20 gen. 2020) |
-|  | Plerogyra sinuosa | N. 2020/006 (20 gen. 2020) |
+| Congo (Repubblica democratica del) | Manis spp. | N. 2018/082 (1° nov. 2018) |
+|  | Poicephalus fuscicollis <br>(nome precedente P. robustus) | N. 2023/034 (23 mar. 2023) |
+|  | Psittacus erithacus | N. 2022/017 (18 mar. 2022) |
+| Costa d’Avorio | Pericopsis elata | N. 2023/034 (23 mar. 2023) |
+| Dominica | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2024/030 (2 feb. 2024) |
 | Gambia | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
-| Ghana | Chamaeleo gracilis | N. 2020/006 (20 gen. 2020) |
-|  | Chamaeleo senegalensis | N. 2020/006 (20 gen. 2020) |
-|  | Pandinus imperator | N. 2020/006 (20 gen. 2020) |
+| Ghana | Chamaeleo gracilis | N. 2023/034 (23 mar. 2023) |
+|  | Chamaeleo senegalensis | N. 2023/034 (23 mar. 2023) |
+|  | Pandinus imperator | N. 2023/034 (23 mar. 2023) |
 | Gibuti | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2018/015 (30 gen. 2018) |
-| Grenada | Strombus gigas | N. 2020/006 (20 gen. 2020) |
+| Grenada | Strombus gigas | N. 2023/034 (23 mar. 2023) |
 |  | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2016/022 (16 mar. 2016) |
-| Guinea | Hippocampus algiricus | N. 2020/006 (20 gen. 2020) |
-|  | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2022/023 (5 apr. 2022) |
+| Guinea | Hippocampus algiricus | N. 2023/034 (23 mar. 2023) |
+|  | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2023/128 (23 nov. 2023) |
 | Guinea-Bissau | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
-| Guinea Equatoriale | Prunus africana | N. 2020/006 (20 gen. 2020) |
-|  | Trioceros feae <br>(nome precedente Chamaeleo spp.) | N. 2020/006 (20 gen. 2020) |
-| Haiti (Stato non contraente) | Strombus gigas | N. 2020/006 (20 gen. 2020) |
-| Isole Salomone | Corucia zebrata | N. 2020/006 (20 gen. 2020) |
-|  | Ornithoptera priamus <br>(nome precedente O. urvillianus) | N. 2020/006 (20 gen. 2020) |
-|  | Ornithoptera victoriae | N. 2020/006 (20 gen. 2020) |
-|  | Tridacna derasa, T. crocea, <br>T. gigas, T. maxima, T. squamosa | N. 2020/006 (20 gen. 2020) |
-| Laos | Dalbergia spp. | N. 2022/030 (12 mag. 2022) |
-|  | Dendrobium nobile | N. 2020/006 (20 gen. 2020) |
-|  | Elephas maximus | N. 2022/030 (12 mag. 2022) |
+| Guinea Equatoriale | Prunus africana | N. 2023/034 (23 mar. 2023) |
+| Haiti (Stato non contraente) | Strombus gigas | N. 2023/034 (23 mar. 2023) |
+| Isole Salomone | Corucia zebrata | N. 2023/034 (23 mar. 2023) |
+|  | Ornithoptera priamus <br>(nome precedente O. urvillianus) | N. 2023/034 (23 mar. 2023) |
+|  | Ornithoptera victoriae | N. 2023/034 (23 mar. 2023) |
+|  | Tridacna derasa, T. crocea, T. gigas, T. maxima, T. noae e T. squamosa | N. 2023/034 (23 mar. 2023) |
+| Laos | Dendrobium nobile | N. 2023/034 (23 mar. 2023) |
+|  | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2023/127 (21 nov. 2023) |
 | Liberia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2018/012 (22 gen. 2018) |
-| Libia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2022/033 (13 mag. 2022) |
-| Madagascar | Coracopis vasa | N. 2020/006 (20 gen. 2020) |
-|  | Furcifer labordi | N. 2020/006 (20 gen. 2020) |
-|  | Phelsuma borai, P. gouldi, <br>P. hoeschi, P. ravenala | N. 2020/006 (20 gen. 2020) |
-|  | *Dalbergia*spp. | N. 2022/031 (12 mag. 2022) |
-|  | *Diospyros*spp. | N. 2022/031 (12 mag. 2022) |
+| Libia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2024/031 (2 feb. 2024) |
+| Madagascar | Coracopis vasa | N. 2023/034 (23 mar. 2023) |
+|  | Furcifer labordi | N. 2023/034 (23 mar. 2023) |
+|  | Phelsuma borai, P. gouldi, P. hoeschi, P. ravenala | N. 2023/034 (23 mar. 2023) |
+|  | Dalbergia spp. | N. 2022/031 (12 mag. 2022) |
+|  | Diospyros spp. | N. 2022/031 (12 mag. 2022) |
 | Mali | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
-|  | Uromastyx dispar | N. 2020/006 (20 gen. 2020) |
-| Mozambico | Smaug mossambicus | N. 2020/006 (20 gen. 2020) |
-|  | Cordylus tropidosternum | N. 2020/006 (20 gen. 2020) |
-| Niger | Chamaeleo africanus | N. 2020/006 (20 gen. 2020) |
-| Nigeria | Pterocarpus erinaceus | N. 2018/084 (1 nov. 2018) |
+|  | Uromastyx dispar | N. 2023/034 (23 mar. 2023) |
+|  | Uromastyx geyri | N. 2024/023 (24 gen. 2024) |
+| Mozambico | Smaug mossambicus | N. 2023/034 (23 mar. 2023) |
+|  | Cordylus tropidosternum | N. 2023/034 (23 mar. 2023) |
+| Niger | Chamaeleo africanus | N. 2023/034 (23 mar. 2023) |
+| Nigeria | Pterocarpus erinaceus | N. 2018/084 (1° nov. 2018) |
+| Oman | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2024/032 (2 feb. 2024) |
 | Repubblica Centrafricana | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
 | São Tomé e Príncipe | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2022/038 (17 mag. 2022) |
-| Senegal | Hippocampus algiricus | N. 2020/006 (20 gen. 2020) |
-| Somalia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2019/035 (4 lug. 2019) |
-| Tanzania | Kinyongia fischeri | N. 2020/006 (20 gen. 2020) |
-|  | *Kinyongia tavetana* | N. 2020/006 (20 gen. 2020) |
-|  | Balearica regulorum | N. 2020/006 (20 gen. 2020) |
-| Togo | Poicephalus fuscicollis <br>(nome precedente P. robustus) | N. 2019/027 (20 gen. 2020) |
-|  | Pandinus imperator | N. 2020/006 (20 gen. 2020) |
+| Senegal | Hippocampus algiricus | N. 2023/034 (23 mar. 2023) |
+| Somalia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2024/016 (12 gen. 2024) |
+| Tanzania | Balearica regulorum | N. 2023/034 (23 mar. 2023) |
+| Togo | Poicephalus fuscicollis <br>(nome precedente P. robustus) | N. 2023/034 (23 mar. 2023) |
+|  | Pandinus imperator | N. 2023/034 (23 mar. 2023) |
 |  | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
+| a Le notifiche sono consultabili sul sito Internet del Segretariato CITES: <br>www.cites.org > Français > Documents > Notifications aux Parties. |  |  |
 
 Allegato 4
 
@@ -541,7 +539,7 @@ Allegato 4
 
 # Categorie di esemplari per la cui importazione sono rilasciate autorizzazioni permanenti
 
-- 1. Pelami e pellicce delle specie di fauna di cui agli allegati II e III CITES[^28] e prodotti ricavati da questi pelami e pellicce.
+- 1. Pelami e pellicce delle specie di fauna di cui agli allegati II e III CITES[^27] e prodotti ricavati da questi pelami e pellicce.
 - 2. Pelli delle specie di fauna di cui agli allegati II e III CITES.
 - 3. Reagenti e medicamenti contenenti veleno di serpente.
 - 4. Tessuti, campioni di cellule e di sangue delle specie di cui agli allegati I–III CITES esclusivamente per scopi di ricerca nelle scuole universitarie.
@@ -586,5 +584,4 @@ Allegato 5
 [^24]: Ha effetto sino al 25 nov. 2024.
 [^25]: In vigore del 26 nov. 2024.
 [^26]: In vigore del 26 nov. 2024.
-[^27]: Le notifiche sono consultabili sul sito Internet del Segretariato CITES: www.cites.org > Français > Documents > Notifications aux Parties.
-[^28]: RS 0.453
+[^27]: RS 0.453
