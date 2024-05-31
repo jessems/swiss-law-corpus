@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Lescha federala dals 13 da december 2002 davart l'Assamblea federala (Lescha dal parlament, LParl)"
 short: "LParl"
 lang: "rm"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240101-rm-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/rm/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart l’Assamblea federala
 
 (Lescha dal parlament, LParl)
 
-dals 13 da december 2002 (versiun dals 1. da schaner 2024)
+dals 13 da december 2002 (versiun dals 1. da zercladur 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1711,6 +1711,8 @@ Ils reglaments da las chombras pon prevair che:
 
 <sup>3bis</sup> El rapporta periodicamain a l’Assamblea federala davart la realisaziun da las finamiras strategicas ch’èn vegnidas fixadas per las unitads autonomas en il senn da l’artitgel 8 alinea 5 da la Lescha dals 21 da mars 1997[^164] davart l’organisaziun da la regenza e da l’administraziun.[^165]
 
+<sup>3ter</sup> Suenter che la proposta legislativa da la Cumissiun europeica davart il rom finanzial pluriannual da l’Uniun europeica è avant maun, suttametta il Cussegl federal a l’Assamblea federala in rapport da planisaziun davart tut sias intenziuns da s’associar als programs ed a las agenturas da l’Uniun europeica en ils secturs che n’han nagin access al martgà intern.[^166]
+
 <sup>4</sup> L’Assamblea federala po prender conclus da princip e conclus da planisaziun davart ulteriuras planisaziuns impurtantas e davart auters rapports impurtants en la furma d’in conclus federal simpel u d’in conclus federal.
 
 ###### Art. 149 Consegna da missivas e da rapports dal Cussegl federal
@@ -1736,7 +1738,7 @@ Per pudair ademplir lur incumbensas han las cumissiuns e lur sutcumissiuns il dr
 Ellas n’han nagin dretg da survegnir infurmaziuns:
 
 - a. da las proceduras da cunrapport e da las tractativas da las sesidas dal Cussegl federal;
-- b. ch’èn classifitgadas sco secretas en l’interess da la protecziun dal stadi u dals servetschs d’infurmaziun, ubain che pudessan chaschunar in grev donn als interess da la Svizra en ils mauns da persunas betg autorisadas.[^166]
+- b. ch’èn classifitgadas sco secretas en l’interess da la protecziun dal stadi u dals servetschs d’infurmaziun, ubain che pudessan chaschunar in grev donn als interess da la Svizra en ils mauns da persunas betg autorisadas.[^167]
 
 <sup>3</sup> Ellas prendan tut las mesiras adattadas per garantir la protecziun dal secret. Ellas pon prevair en spezial che infurmaziuns, che suttastattan al secret d’uffizi tenor l’artitgel 8, vegnan communitgadas mo ad ina sutcumissiun.
 
@@ -1754,7 +1756,7 @@ Ellas n’han nagin dretg da survegnir infurmaziuns:
 
 <sup>2</sup> Sch’ina ordinaziun sto vegnir midada u decretada directamain suenter ina decisiun da l’Assamblea federala, decida la cumissiun a chaschun da la votaziun generala davart il sboz dal decret, sch’ella vul vegnir consultada u betg.
 
-<sup>2bis</sup> Il Cussegl federal consultescha las cumissiuns cumpetentas davart ils sbozs d’ordinaziuns e da midadas d’ordinaziuns, ch’el decretescha sin basa da l’artitgel 185 alinea 3 da la Constituziun federala u sin basa d’ina autorisaziun legala per dumagnar ina crisa tenor l’agiunta 2. Sch’il sboz cuntegna infurmaziuns ch’èn classifitgadas sco confidenzialas u secretas, na consultescha el betg las cumissiuns cumpetentas, mabain infurmescha la Delegaziun da finanzas e la Delegaziun da las Cumissiuns da gestiun.[^167]
+<sup>2bis</sup> Il Cussegl federal consultescha las cumissiuns cumpetentas davart ils sbozs d’ordinaziuns e da midadas d’ordinaziuns, ch’el decretescha sin basa da l’artitgel 185 alinea 3 da la Constituziun federala u sin basa d’ina autorisaziun legala per dumagnar ina crisa tenor l’agiunta 2. Sch’il sboz cuntegna infurmaziuns ch’èn classifitgadas sco confidenzialas u secretas, na consultescha el betg las cumissiuns cumpetentas, mabain infurmescha la Delegaziun da finanzas e la Delegaziun da las Cumissiuns da gestiun.[^168]
 
 <sup>3</sup> Il Cussegl federal infurmescha l’Assamblea federala davart la preparaziun d’ordinaziuns.
 
@@ -1764,28 +1766,28 @@ Ellas n’han nagin dretg da survegnir infurmaziuns:
 
 <sup>2</sup> Il Cussegl federal infurmescha regularmain, ad ura ed en moda cumplessiva ils presidis da las Chombras federalas e las cumissiuns cumpetentas per la politica exteriura davart svilups impurtants en la politica exteriura. Las cumissiuns cumpetentas per la politica exteriura transmettan questas infurmaziuns ad autras cumissiuns cumpetentas.
 
-<sup>3</sup> Il Cussegl federal consultescha las cumissiuns cumpetentas per la politica exteriura en cas da projects essenzials, davart midadas planisadas da la rait da represchentanzas diplomaticas e consularas da la Svizra a l’exteriur sco er davart la strategia e las directivas tar il mandat per tractativas internaziunalas impurtantas avant che fixar u midar quest mandat. El infurmescha questas cumissiuns davart il stadi da la realisaziun da quests projects e davart la cuntinuaziun da las tractativas.<sup>[^168]</sup>
+<sup>3</sup> Il Cussegl federal consultescha las cumissiuns cumpetentas per la politica exteriura en cas da projects essenzials, davart midadas planisadas da la rait da represchentanzas diplomaticas e consularas da la Svizra a l’exteriur sco er davart la strategia e las directivas tar il mandat per tractativas internaziunalas impurtantas avant che fixar u midar quest mandat. El infurmescha questas cumissiuns davart il stadi da la realisaziun da quests projects e davart la cuntinuaziun da las tractativas.<sup>[^169]</sup>
 
 <sup>3bis</sup>
 
 Il Cussegl federal consultescha las cumissiuns cumpetentas avant ch’el:
 
 - a. applitgescha provisoricamain in contract internaziunal, dal qual la conclusiun u la midada sto vegnir approvada da l’Assamblea federala; u
-- b. disdescha urgentamain in contract internaziunal, sche la disditga stuess vegnir approvada da l’Assamblea federala.[^169]
+- b. disdescha urgentamain in contract internaziunal, sche la disditga stuess vegnir approvada da l’Assamblea federala.[^170]
 
-<sup>3ter</sup> Il Cussegl federal desista d’ina applicaziun provisorica u d’ina disditga urgenta, sche las cumissiuns cumpetentas da tuttas duas chombras s’opponan a tala.[^170]
+<sup>3ter</sup> Il Cussegl federal desista d’ina applicaziun provisorica u d’ina disditga urgenta, sche las cumissiuns cumpetentas da tuttas duas chombras s’opponan a tala.[^171]
 
 <sup>4</sup> En cas urgents consultescha il Cussegl federal ils presidents da las cumissiuns cumpetentas per la politica exteriura. Quels infurmeschan immediatamain lur cumissiuns.
 
 <sup>5</sup> Las cumissiuns cumpetentas per la politica exteriura u autras cumissiuns cumpetentas pon pretender dal Cussegl federal ch’el las infurmeschia u ch’el las consulteschia.
 
-###### Art. 153[^171] Dretg da la Cumissiun da surveglianza da survegnir infurmaziuns
+###### Art. 153[^172] Dretg da la Cumissiun da surveglianza da survegnir infurmaziuns
 
 <sup>1</sup> Las Cumissiuns da surveglianza han – ultra dal dretg da survegnir infurmaziuns tenor l’artitgel 150 – er il dretg da communitgar directamain cun tut las autoritads, cun tut ils uffizis e cun tut ils auters gremis ch’adempleschan incumbensas federalas e da survegnir dad els tenor l’artitgel 156 infurmaziuns e documents necessaris per lur lavur. Il scleriment da singuls fatgs pon ellas surdar a lur secretariat.
 
-<sup>2</sup> Da persunas e d’uffizis ordaifer l’administraziun federala pon ellas dumandar infurmaziuns e documents, sche quai è necessari per ademplir la surveglianza suprema. Sche persunas ordaifer l’administraziun federala han lavurà avant per la Confederaziun, po vegnir applitgà l’artitgel 156. Il dretg da refusar da dar perditga tenor l’artitgel 42 da la Lescha federala dals 4 da december 1947[^172] davart la procedura civila è applitgabla tenor il senn.
+<sup>2</sup> Da persunas e d’uffizis ordaifer l’administraziun federala pon ellas dumandar infurmaziuns e documents, sche quai è necessari per ademplir la surveglianza suprema. Sche persunas ordaifer l’administraziun federala han lavurà avant per la Confederaziun, po vegnir applitgà l’artitgel 156. Il dretg da refusar da dar perditga tenor l’artitgel 42 da la Lescha federala dals 4 da december 1947[^173] davart la procedura civila è applitgabla tenor il senn.
 
-<sup>3</sup> A basa d’ina disposiziun dal president da la cumissiun pon ellas citar – applitgond tenor il senn ils artitgels 49, 50 e 201–209 dal Cudesch da procedura penala svizzer[^173] – persunas ch’èn obligadas da dar infurmaziuns ed ellas han il dretg da las laschar manar davant la cumissiun tras organs da la Polizia federala e chantunala, en cas ch’ellas na cumparan betg senza inditgar in motiv.
+<sup>3</sup> A basa d’ina disposiziun dal president da la cumissiun pon ellas citar – applitgond tenor il senn ils artitgels 49, 50 e 201–209 dal Cudesch da procedura penala svizzer[^174] – persunas ch’èn obligadas da dar infurmaziuns ed ellas han il dretg da las laschar manar davant la cumissiun tras organs da la Polizia federala e chantunala, en cas ch’ellas na cumparan betg senza inditgar in motiv.
 
 <sup>4</sup> Cunter las disposiziuns davart la citaziun e davart la preschentaziun po vegnir protestà entaifer 10 dis tar il president da la chombra, a la quala appartegna il president da la cumissiun che ha decretà la disposiziun. La protesta n’ha betg in effect suspensiv. Sch’il president da la chombra constatescha che la disposiziun è illegala u sproporziunada, po el conceder ina indemnisaziun al protestader. La decisiun da protesta è definitiva.
 
@@ -1812,11 +1814,11 @@ Per ademplir lur incumbensas han las delegaziuns da las Cumissiuns da surveglian
   da survegnir:
   - 1. ils protocols da las sesidas dal Cussegl federal,
   - 2. ils documents ch’èn classifitgads sco secrets en l’interess da la protecziun dal stadi u dals servetschs d’infurmaziun u che pon chaschunar in grev donn als interess da la Svizra en ils mauns da persunas betg autorisadas;
-- b. d’interrogar persunas sco perditgas; per citar questas persunas e per las manar davant la delegaziun vala l’artitgel 153 alineas 3 e 4 tenor il senn.[^174]
+- b. d’interrogar persunas sco perditgas; per citar questas persunas e per las manar davant la delegaziun vala l’artitgel 153 alineas 3 e 4 tenor il senn.[^175]
 
-<sup>3</sup> La Delegaziun da finanzas e la Delegaziun da las Cumissiuns da gestiun survegnan adina tut ils conclus dal Cussegl federal inclusiv las dumondas ed ils cunrapports. Ellas fixeschan ensemen ils detagls da la consegna, dal prender invista e da l’archivaziun.[^175]
+<sup>3</sup> La Delegaziun da finanzas e la Delegaziun da las Cumissiuns da gestiun survegnan adina tut ils conclus dal Cussegl federal inclusiv las dumondas ed ils cunrapports. Ellas fixeschan ensemen ils detagls da la consegna, dal prender invista e da l’archivaziun.[^176]
 
-###### Art. 154a[^176] Consequenzas da las examinaziuns da la Delegaziun da las Cumissiuns da gestiun per autras proceduras ed auters scleriments
+###### Art. 154a[^177] Consequenzas da las examinaziuns da la Delegaziun da las Cumissiuns da gestiun per autras proceduras ed auters scleriments
 
 <sup>1</sup> Examinaziuns disciplinaras u administrativas da la Confederaziun che pertutgan fatgs u persunas, ch’èn l’object d’ina examinaziun da la Delegaziun da las Cumissiuns da gestiun, dastgan vegnir cumenzadas u cuntinuadas mo cun l’autorisaziun da questa delegaziun.
 
@@ -1834,7 +1836,7 @@ Per ademplir lur incumbensas han las delegaziuns da las Cumissiuns da surveglian
 
 <sup>3</sup> Ina persuna, cunter la quala sa drizza in’examinaziun dal tuttafatg u per gronda part, dastga vegnir interrogada mo sco persuna che dat infurmaziuns.
 
-<sup>4</sup> Perditgas ston vegnir rendidas attentas a l’obligaziuns da dar perditga e da dir la vardad, las persunas che dattan infurmaziuns a lur dretg da refusar da far deposiziuns. Resalvà resta il dretg da refusar da dar perditga tenor l’artitgel 42 alinea 1 da la Lescha federala dals 4 da december 1947<sup>[^177]</sup> davart la procedura civila.
+<sup>4</sup> Perditgas ston vegnir rendidas attentas a l’obligaziuns da dar perditga e da dir la vardad, las persunas che dattan infurmaziuns a lur dretg da refusar da far deposiziuns. Resalvà resta il dretg da refusar da dar perditga tenor l’artitgel 42 alinea 1 da la Lescha federala dals 4 da december 1947<sup>[^178]</sup> davart la procedura civila.
 
 <sup>5</sup> Per la protocollaziun vegn l’interrogaziun da persunas registrada sin in portatun. Ils protocols vegnan suttamess a las persunas interrogadas per als suttascriver.
 
@@ -1844,7 +1846,7 @@ Per ademplir lur incumbensas han las delegaziuns da las Cumissiuns da surveglian
 
 <sup>1</sup> Las persunas che lavuran tar la Confederaziun èn obligadas da dar infurmaziuns en moda cumpletta e vardaivla sco er da numnar tut ils documents utils.
 
-<sup>2</sup> Il dretg da refusar da dar perditga tenor l’artitgel 42 alinea 1 da la Lescha federala dals 4 da december 1947[^178] davart la procedura civila è applitgabla tenor il senn.
+<sup>2</sup> Il dretg da refusar da dar perditga tenor l’artitgel 42 alinea 1 da la Lescha federala dals 4 da december 1947[^179] davart la procedura civila è applitgabla tenor il senn.
 
 <sup>3</sup> Per las persunas che lavuran tar la Confederaziun na dastgi dar nagin dischavantatg, sch’ellas èn s’exprimidas en moda vardaivla davant ina cumissiun. Pervia da deposiziuns fatgas davant ina cumissiun dastga vegnir averta ina procedura cunter questas persunas mo suenter avair tadlà la cumissiun respectiva.
 
@@ -1882,7 +1884,7 @@ L’autoritad pertutgada survegn la pussaivladad da prender posiziun avant ch’
 
 Il chancelier federal represchenta las fatschentas da la Chanzlia federala en las chombras ed en las cumissiuns.
 
-# 8. titel Relaziun da l’Assamblea federala cun ils tribunals da la Confederaziun e cun l’Autoritad da surveglianza da la Procura publica federala[^179]
+# 8. titel Relaziun da l’Assamblea federala cun ils tribunals da la Confederaziun e cun l’Autoritad da surveglianza da la Procura publica federala[^180]
 
 ###### Art. 162
 
@@ -1901,7 +1903,7 @@ Per la relaziun uffiziala tranter l’Assamblea federala ed ils tribunals da la 
 
 <sup>4</sup> Las cumissiuns dattan als tribunals da la Confederaziun l’occasiun da prender posiziun, sche sbozs per decrets ch’ellas predelibereschan pertutgan las cumpetenzas, l’organisaziun u l’administraziun dals tribunals da la Confederaziun.
 
-<sup>5</sup> Ils alineas 1–4 valan tenor il senn per l’Autoritad da surveglianza da la Procura publica federala.[^180]
+<sup>5</sup> Ils alineas 1–4 valan tenor il senn per l’Autoritad da surveglianza da la Procura publica federala.[^181]
 
 # 9. titel Cumissiun parlamentara d’inquisiziun
 
@@ -1937,7 +1939,7 @@ Per la relaziun uffiziala tranter l’Assamblea federala ed ils tribunals da la 
 
 <sup>4</sup> Las persunas che vegnan interrogadas d’incumbensads d’inquisiziun han il dretg da refusar da far deposiziuns sco er da consegnar documents. En quest cas vegnan las persunas interrogadas da la Cumissiun d’inquisiziun.
 
-<sup>5</sup> Per registrar las cumprovas vegnan applitgads tenor il senn ils artitgels 42–48 e 51–54 da la Lescha federala dals 4 da december 1947[^181] davart la procedura civila, uschenavant che questa lescha na dispona nagut auter.
+<sup>5</sup> Per registrar las cumprovas vegnan applitgads tenor il senn ils artitgels 42–48 e 51–54 da la Lescha federala dals 4 da december 1947[^182] davart la procedura civila, uschenavant che questa lescha na dispona nagut auter.
 
 ###### Art. 167 Status dal Cussegl federal
 
@@ -1967,11 +1969,11 @@ Per la relaziun uffiziala tranter l’Assamblea federala ed ils tribunals da la 
 
 <sup>2</sup> Suenter la preschentaziun dal rapport valan las disposiziuns generalas davart il caracter confidenzial da las sesidas da las cumissiuns.
 
-<sup>3</sup> Davart las dumondas da prender invista da las actas durant il termin da protecziun tenor ils artitgels 9–12 da la Lescha d’archivaziun dals 26 da zercladur 1998[^182] decidan il president ed il vicepresident da la Cumissiun d’inquisiziun ubain – sche quels na fan betg pli part da la chombra – il president ed il vicepresident da la Delegaziun da las Cumissiuns da gestiun.
+<sup>3</sup> Davart las dumondas da prender invista da las actas durant il termin da protecziun tenor ils artitgels 9–12 da la Lescha d’archivaziun dals 26 da zercladur 1998[^183] decidan il president ed il vicepresident da la Cumissiun d’inquisiziun ubain – sche quels na fan betg pli part da la chombra – il president ed il vicepresident da la Delegaziun da las Cumissiuns da gestiun.
 
 ###### Art. 170 Faussa perditga, faussa expertisa
 
-<sup>1</sup> Tgi che fa en la procedura davant la Cumissiun d’inquisiziun sco perditga ina faussa deposiziun, tgi che dat sco expert in fauss resultat u fa ina faussa expertisa, vegn chastià tenor l’artitgel 307 dal Cudesch penal[^183].
+<sup>1</sup> Tgi che fa en la procedura davant la Cumissiun d’inquisiziun sco perditga ina faussa deposiziun, tgi che dat sco expert in fauss resultat u fa ina faussa expertisa, vegn chastià tenor l’artitgel 307 dal Cudesch penal[^184].
 
 <sup>2</sup> Tgi che refusa senza motiv legal da far ina deposiziun u da consegnar documents, vegn chastià tenor l’artitgel 292 dal Cudesch penal.
 
@@ -1983,7 +1985,7 @@ Per la relaziun uffiziala tranter l’Assamblea federala ed ils tribunals da la 
 
 <sup>2</sup> L’installaziun d’ina Cumissiun d’inquisiziun n’impedescha betg la realisaziun da proceduras da dretg civil e da dretg administrativ sco er d’examinaziuns preliminaras e da proceduras giudizialas en chaussas penalas.
 
-<sup>3</sup> Examinaziuns disciplinaras[^184] u administrativas da la Confederaziun che pertutgan fatgs u persunas, ch’èn u ch’èn stads l’object da l’inquisiziun parlamentara, dastgan vegnir cumenzadas mo cun l’autorisaziun da la Cumissiun d’inquisiziun. Proceduras currentas ston vegnir interruttas fin che la Cumissiun d’inquisiziun permetta ch’ellas vegnian cuntinuadas.
+<sup>3</sup> Examinaziuns disciplinaras[^185] u administrativas da la Confederaziun che pertutgan fatgs u persunas, ch’èn u ch’èn stads l’object da l’inquisiziun parlamentara, dastgan vegnir cumenzadas mo cun l’autorisaziun da la Cumissiun d’inquisiziun. Proceduras currentas ston vegnir interruttas fin che la Cumissiun d’inquisiziun permetta ch’ellas vegnian cuntinuadas.
 
 <sup>4</sup> Sch’igl è dispitaivel, sch’i dovra in’autorisaziun u betg, decida la Cumissiun d’inquisiziun en chaussa. Sche la Cumissiun d’inquisiziun è abolida, decidan il president ed il vicepresident da la Delegaziun da las Cumissiuns da gestiun.
 
@@ -1991,7 +1993,7 @@ Per la relaziun uffiziala tranter l’Assamblea federala ed ils tribunals da la 
 
 ###### Art. 172 Aboliziun e midada dal dretg vertent
 
-L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta[^185].
+L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta[^186].
 
 ###### Art. 173 Disposiziuns transitoricas
 
@@ -2013,17 +2015,17 @@ Per objects da tractativa ch’èn pendents en ina chombra il mument che questa 
 
 Ils artitgels 163–171 vegnan applitgads per las Cumissiuns parlamentaras d’inquisiziun che vegnan installadas suenter l’entrada en vigur da questa lescha.
 
-### 5.[^186] Disposiziun transitorica da l’art. 40a (Cumissiun giudiziala)
+### 5.[^187] Disposiziun transitorica da l’art. 40a (Cumissiun giudiziala)
 
 <sup>1</sup> La Cumissiun giudiziala è cumpetenta per constituir per l’emprima giada las partiziuns dal Tribunal administrativ federal.
 
 <sup>2</sup> Tar la nominaziun ston vegnir resguardadas adequatamain las enconuschientschas spezialas dals derschaders sco er las linguas uffizialas.
 
-### 6.[^187] Disposiziun transitorica dals art. 86 al. 4, 97 al. 2 e 101 al. 2 e 3 (Iniziativas dal pievel)
+### 6.[^188] Disposiziun transitorica dals art. 86 al. 4, 97 al. 2 e 101 al. 2 e 3 (Iniziativas dal pievel)
 
 Las midadas dals artitgels 86 alinea 4, 97 alinea 2 e 101 alineas 2 e 3 valan per iniziativas dal pievel, per las qualas il Cussegl federal n’ha betg anc suttamess a l’Assamblea federala in sboz per in conclus federal davart l’iniziativa dal pievel il mument che la midada dals 3 d’october 2008 da questa lescha entra en vigur.
 
-### 7.[^188] Disposiziun transitorica da l’art. 105 al. 1<sup>bis</sup> tenor la midada dals 25 da settember 2009 (Prolungaziun dal termin per tractar ina iniziativa dal pievel)
+### 7.[^189] Disposiziun transitorica da l’art. 105 al. 1<sup>bis</sup> tenor la midada dals 25 da settember 2009 (Prolungaziun dal termin per tractar ina iniziativa dal pievel)
 
 Per las iniziativas federalas dal pievel ch’èn pendentas il mument che la midada dals 25 da settember 2009 entra en vigur vala il dretg nov.
 
@@ -2033,19 +2035,19 @@ Per las iniziativas federalas dal pievel ch’èn pendentas il mument che la mid
 
 <sup>2</sup> La Conferenza da coordinaziun fixescha l’entrada en vigur.
 
-<sup>3</sup> Ils artitgels 14, 15 e 61 entran en vigur cun il cumenzament da l’emprima sessiun che suonda la renovaziun totala dal Cussegl naziunal che ha lieu suenter l’entrada en vigur da questa lescha.[^189] Il medem mument vegn abolì l’artitgel 18 da la Lescha federala dals 17 da december 1976[^190] davart ils dretgs politics (agiunta[^191] cifra II 1).
+<sup>3</sup> Ils artitgels 14, 15 e 61 entran en vigur cun il cumenzament da l’emprima sessiun che suonda la renovaziun totala dal Cussegl naziunal che ha lieu suenter l’entrada en vigur da questa lescha.[^190] Il medem mument vegn abolì l’artitgel 18 da la Lescha federala dals 17 da december 1976[^191] davart ils dretgs politics (agiunta[^192] cifra II 1).
 
-Data da l’entrada en vigur: 1. da december 2003[^192]
+Data da l’entrada en vigur: 1. da december 2003[^193]
 
-# Disposiziun transitorica da la midada dals 5 d’october 2007[^193]
+# Disposiziun transitorica da la midada dals 5 d’october 2007[^194]
 
 L’artitgel 122 vala en la versiun nova dals 5 d’october 2007 per moziuns che n’èn anc betg vegnidas acceptadas da las duas chombras il mument da l’entrada en vigur da questa midada.
 
-# Disposiziun transitorica da la midada dals 17 da zercladur 2011[^194]
+# Disposiziun transitorica da la midada dals 17 da zercladur 2011[^195]
 
 Per tractar dumondas per abolir l’immunitad e dumondas sumegliantas ch’èn pendentas il mument che la midada dals 17 da zercladur 2011 da questa lescha entra en vigur, vala il dretg vertent.
 
-# Disposiziun transitorica dals artitgels 109 alineas 2 e 3<sup>bis</sup> e 116 alinea 3<sup>bis</sup> tenor la midada dals 21 da zercladur 2013[^195]
+# Disposiziun transitorica dals artitgels 109 alineas 2 e 3<sup>bis</sup> e 116 alinea 3<sup>bis</sup> tenor la midada dals 21 da zercladur 2013[^196]
 
 Iniziativas parlamentaras ed iniziativas dals chantuns ch’èn gia vegnidas attribuidas ad ina cumissiun per la predeliberaziun cura che questa midada è entrada en vigur, vegnan regladas tenor il dretg vertent.
 
@@ -2059,15 +2061,15 @@ I
 
 Ils suandants decrets vegnan abolids:
 
-- 1. Lescha da garanzia dals 26 da mars 1934[^196]
-- 2. Decret da l’Assamblea federala dals 15 da november 1848[^197] concernent il sarament che sto vegnir fatg da las autoritads federalas supremas
-- 3. Lescha dals 23 da mars 1962[^198] davart las relaziuns tranter las chombras. L’artitgel 8<sup>septies</sup> resta en vigur fin che l’artitgel 61 da la Lescha dal parlament vegn mess en vigur (art. 174 al. 3).
+- 1. Lescha da garanzia dals 26 da mars 1934[^197]
+- 2. Decret da l’Assamblea federala dals 15 da november 1848[^198] concernent il sarament che sto vegnir fatg da las autoritads federalas supremas
+- 3. Lescha dals 23 da mars 1962[^199] davart las relaziuns tranter las chombras. L’artitgel 8<sup>septies</sup> resta en vigur fin che l’artitgel 61 da la Lescha dal parlament vegn mess en vigur (art. 174 al. 3).
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-...[^199]
+...[^200]
 
 Agiunta 2
 
@@ -2075,215 +2077,216 @@ Agiunta 2
 
 Las suandantas disposiziuns cuntegnan autorisaziuns legalas per dumagnar ina crisa:
 
-- 1. artitgel 55 da la Lescha d’asil dals 26 da zercladur 1998[^200],
-- 2. artitgel 62 da la Lescha federala dals 11 d’avrigl 1889[^201] davart la scussiun ed il concurs,
-- 3. artitgels 31–34 da la Lescha dals 17 da zercladur 2016 davart il provediment dal pajais[^202],
-- 4. artitgels 6 e 7 da la Lescha dals 9 d’october 1986[^203] davart las tariffas da dazi,
-- 5. artitgel 48 da la Lescha da telecommunicaziun dals 30 d’avrigl 1997[^204],
-- 6. artitgels 6 e 7 da la Lescha d’epidemias dals 28 da settember 2012[^205].
+- 1. artitgel 55 da la Lescha d’asil dals 26 da zercladur 1998[^201],
+- 2. artitgel 62 da la Lescha federala dals 11 d’avrigl 1889[^202] davart la scussiun ed il concurs,
+- 3. artitgels 31–34 da la Lescha dals 17 da zercladur 2016 davart il provediment dal pajais[^203],
+- 4. artitgels 6 e 7 da la Lescha dals 9 d’october 1986[^204] davart las tariffas da dazi,
+- 5. artitgel 48 da la Lescha da telecommunicaziun dals 30 d’avrigl 1997[^205],
+- 6. artitgels 6 e 7 da la Lescha d’epidemias dals 28 da settember 2012[^206].
 
 [^1]: SR 101
 [^2]: BBl 2001 3467
 [^3]: BBl 2001 5428
 [^4]: Da princip vegnan duvradas en quest text sulettamain las furmas masculinas per designar funcziuns uffizialas. Questa furma grammaticalmain neutrala includa sa chapescha tant persunas femininas sco er persunas masculinas che pon occupar questas funcziuns.
-[^5]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^5]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^6]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^7]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^8]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^9]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da survegnir infurmaziuns da las cumissiuns da surveglianza), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
+[^7]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^8]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^9]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da survegnir infurmaziuns da las cumissiuns da surveglianza), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
 [^10]: SR 171.21
-[^11]: Integrà tras la cifra I da la LF dals 10 da dec. 2020 (COVID-19: participaziun a las votaziuns en il Cussegl naziunal; interrupziun u spustament da la sessiun) (AS 2020 5375; BBl 2020 9271 9283). Versiun tenor la cifra III 1 da la LF dals 17 da dec. 2021, en vigur dals 18 da dec. 2021 fin ils 31 da dec. 2022 (AS 2021 878; BBl 2021 2515), prolungà fin ils 30 da zer. 2024 tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2022 (AS 2022 817; BBl 2022 1549).
-[^12]: Integrà tras la cifra I da la LF dals 10 da dec. 2020 (COVID-19: participaziun a las votaziuns en il Cussegl naziunal; interrupziun u spustament da la sessiun), en vigur dals 11 da dec. 2020 fin maximalmain il 1. d’oct. 2021 (AS 2020 5375; BBl 2020 9271 9283).
-[^13]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 2 da dec. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^14]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 2 da dec. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^15]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 2 da dec. 2019 (AS 2018 3461; BBl 2017 6797 6865).
+[^11]: Integrà tras la cifra I da la LF dals 10 da dec. 2020 (COVID-19: participaziun a las votaziuns en il Cussegl naziunal; interrupziun u spustament da la sessiun) (AS 2020 5375; BBl 2020 9271, 9283). Versiun tenor la cifra III 1 da la LF dals 17 da dec. 2021, en vigur dals 18 da dec. 2021 fin ils 31 da dec. 2022 (AS 2021 878; BBl 2021 2515), prolungà fin ils 30 da zer. 2024 tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2022 (AS 2022 817; BBl 2022 1549).
+[^12]: Integrà tras la cifra I da la LF dals 10 da dec. 2020 (COVID-19: participaziun a las votaziuns en il Cussegl naziunal; interrupziun u spustament da la sessiun), en vigur dals 11 da dec. 2020 fin maximalmain il 1. d’oct. 2021 (AS 2020 5375; BBl 2020 9271, 9283).
+[^13]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 2 da dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^14]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 2 da dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^15]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 2 da dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
 [^16]: SR 311.0
-[^17]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da survegnir infurmaziuns da las cumissiuns da surveglianza), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
+[^17]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da survegnir infurmaziuns da las cumissiuns da surveglianza), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
 [^18]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^19]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^20]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^21]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^22]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^19]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^20]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^21]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^22]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
 [^23]: SR 311.0
-[^24]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^25]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^24]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^25]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
 [^26]: Versiun tenor la cifra 1 da l’agiunta 1 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468, BBl 2019 6697).
-[^27]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^28]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^29]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^30]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008 (dretg parlamentar, differentas midadas), en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^27]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^28]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^29]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), en vigur dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^30]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008 (dretg parlamentar, differentas midadas), en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^31]: SR 170.32
 [^32]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^33]: SR 172.010
-[^34]: Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^35]: Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^34]: Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^35]: Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
 [^36]: Versiun tenor l’art. 65 cifra 1 da la Lescha da finanzas dals 7 d’oct. 2005, en vigur dapi il 1. da matg 2006 (AS 2006 1275; BBl 2005 5).
 [^37]: Integrà tras l’art. 65 cifra 1 da la Lescha da finanzas dals 7 d’oct. 2005, en vigur dapi il 1. da matg 2006 (AS 2006 1275; BBl 2005 5).
 [^38]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^39]: SR 614.0
 [^40]: Versiun da la segunda frasa tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^41]: SR 172.010
-[^42]: Versiun tenor la cifra I 1 da la LF dals 17 da dec. 2010 davart la participaziun da l’AF a la determinaziun da l’orientaziun strategica da las unitads daventadas autonomas, en vigur dapi il 1. da schan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
-[^43]: Integrà tras la cifra I 1 da la LF dals 17 da dec. 2010 davart la participaziun da l’AF a la determinaziun da l’orientaziun strategica da las unitads daventadas autonomas, en vigur dapi il 1. da schan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
+[^42]: Versiun tenor la cifra I 1 da la LF dals 17 da dec. 2010 davart la participaziun da l’AF a la determinaziun da l’orientaziun strategica da las unitads daventadas autonomas, en vigur dapi il 1. da schan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
+[^43]: Integrà tras la cifra I 1 da la LF dals 17 da dec. 2010 davart la participaziun da l’AF a la determinaziun da l’orientaziun strategica da las unitads daventadas autonomas, en vigur dapi il 1. da schan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
 [^44]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^45]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^46]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^46]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^47]: Abolì tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), cun effect dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^48]: Abolì tras la cifra I da la LF dals 15 da zer. 2018, cun effect dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^48]: Abolì tras la cifra I da la LF dals 15 da zer. 2018, cun effect dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^49]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^50]: Integrà tras la cifra II da la LF dals 13 da dec. 2002, en vigur dapi il 1. d’avust 2003 (AS 2003 2119; BBl 2001 4202, 2002 1181).
+[^50]: Integrà tras la cifra II da la LF dals 13 da dec. 2002, en vigur dapi il 1. d’avust 2003 (AS 2003 2119; BBl 2001 4202; 2002 1181).
 [^51]: Integrà tras la cifra II 12 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^52]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^53]: Versiun tenor la cifra II 12 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^54]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^55]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^56]: Versiun tenor la cifra II 12 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^57]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^58]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^57]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^58]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^59]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^60]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^61]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^62]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 2 da dec. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^63]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^64]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^61]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^62]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 2 da dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^63]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^64]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^65]: Integrà tras la cifra 1 da l’agiunta da la LF dals 26 da sett. 2014 (nov model da gestiun per l’administraziun federala), en vigur dapi il 1. da fan. 2015 (AS 2015 1583; BBl 2014 767).
-[^66]: Versiun tenor la cifra I 2 da la LF dals 17 da dec. 2010 davart il mantegniment da la democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur dapi il 1. da matg 2011 (AS 2011 1381; BBl 2010 1563 2803).
+[^66]: Versiun tenor la cifra I 2 da la LF dals 17 da dec. 2010 davart il mantegniment da la democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur dapi il 1. da matg 2011 (AS 2011 1381; BBl 2010 1563, 2803).
 [^67]: SR 614.0
-[^68]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da survegnir infurmaziuns da las cumissiuns da surveglianza), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^69]: Integrà tras la cifra I 2 da la LF dals 17 da dec. 2010 davart il mantegniment da la democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur dapi il 1. da matg 2011 (AS 2011 1381; BBl 2010 1563 2803).
-[^70]: Versiun tenor la cifra I 2 da la LF dals 17 da dec. 2010 davart il mantegniment da la democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur dapi il 1. da matg 2011 (AS 2011 1381; BBl 2010 1563 2803).
-[^71]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^72]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^73]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^74]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^68]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da survegnir infurmaziuns da las cumissiuns da surveglianza), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^69]: Integrà tras la cifra I 2 da la LF dals 17 da dec. 2010 davart il mantegniment da la democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur dapi il 1. da matg 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^70]: Versiun tenor la cifra I 2 da la LF dals 17 da dec. 2010 davart il mantegniment da la democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur dapi il 1. da matg 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^71]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^72]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^73]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^74]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^75]: SR 171.21
-[^76]: Integrà tras la cifra I da la LF dals 16 da mars 2018 (purschidas modernas d’infurmaziun e da documentaziun dal parlament), en vigur dapi ils 26 da nov. 2018 (AS 2018 3547; BBl 2017 6877 6889).
-[^77]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dals 2 d’oct. 2021 fin ils 31 da dec. 2022 (AS 2021 588; BBl 2021 2181 2183).
+[^76]: Integrà tras la cifra I da la LF dals 16 da mars 2018 (purschidas modernas d’infurmaziun e da documentaziun dal parlament), en vigur dapi ils 26 da nov. 2018 (AS 2018 3547; BBl 2017 6877, 6889).
+[^77]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dals 2 d’oct. 2021 fin ils 31 da dec. 2022 (AS 2021 588; BBl 2021 2181, 2183).
 [^78]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 26 da sett. 2014 (nov model da gestiun per l’administraziun federala), en vigur dapi il 1. da schan. 2016 (AS 2015 1583; BBl 2014 767).
-[^79]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^80]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^81]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^82]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^83]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^84]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^85]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^86]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^87]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^88]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^89]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^90]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^91]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^92]: Integrà tenor la cifra I da la LF dals 22 da zer. 2007 (planisaziun da la legislatura), en vigur dapi il 1. da dec. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^79]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^80]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^81]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^82]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^83]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^84]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^85]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^86]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^87]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^88]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^89]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^90]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^91]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^92]: Integrà tenor la cifra I da la LF dals 22 da zer. 2007 (planisaziun da la legislatura), en vigur dapi il 1. da dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
 [^93]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 26 da sett. 2014 (nov model da gestiun per l’administraziun federala), en vigur dapi il 1. da schan. 2016 (AS 2015 1583; BBl 2014 767).
 [^94]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 26 da sett. 2014 (nov model da gestiun per l’administraziun federala), en vigur dapi il 1. da schan. 2016 (AS 2015 1583; BBl 2014 767).
-[^95]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^96]: Abolì tras la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), cun effect dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^97]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^98]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^99]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^100]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^101]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^102]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^103]: Integrà tras la cifra II da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel) (AS 2010 271; BBl 2009 3591 3609). Abolì tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), cun effect dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^104]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^105]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Guardar er la disp. trans. da questa midada a la fin da questa lescha.
-[^106]: Integrà la quarta frasa tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^107]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Guardar er la disp. trans. da questa midada a la fin da questa lescha.
-[^108]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^109]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^95]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^96]: Abolì tras la cifra I da la LF dals 17 da zer. 2011 (dumondas d’abolir l’immunitad), cun effect dapi ils 5 da dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^97]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^98]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^99]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^100]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^101]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^102]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^103]: Integrà tras la cifra II da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel) (AS 2010 271; BBl 2009 3591, 3609). Abolì tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), cun effect dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^104]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^105]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). Guardar er la disp. trans. da questa midada a la fin da questa lescha.
+[^106]: Integrà la quarta frasa tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^107]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). Guardar er la disp. trans. da questa midada a la fin da questa lescha.
+[^108]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^109]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^110]: La rectificaziun da la Cumissiun da redacziun da l’AF dals 17 da favr. 2016, publitgada il 1. da mars 2016, concerna mo il text talian (AS 2016 657).
-[^111]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^111]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^112]: SR 172.061
 [^113]: Versiun tenor l’art. 12 cifra 1 da la LF dals 18 da mars 2005 davart la procedura da consultaziun, en vigur dapi il 1. da sett. 2005 (AS 2005 4099; BBl 2004 533).
-[^114]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^114]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^115]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^116]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^117]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^118]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^119]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Guardar er la disp. trans. da questa midada a la fin da questa lescha.
-[^120]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^116]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^117]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^118]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^119]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). Guardar er la disp. trans. da questa midada a la fin da questa lescha.
+[^120]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (meglieraziuns da l’organisaziun e da las proceduras dal parlament), en vigur dapi ils 25 da nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^121]: La rectificaziun da la Cumissiun da redacziun da l’AF dal 15 da favr. 2018, publitgada il 27 da favr. 2018, concerna mo il text franzos (AS 2018 935).
-[^122]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^123]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^124]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^125]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^126]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^122]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^123]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^124]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^125]: Abolì tras la cifra I da la LF dals 3 d’oct. 2008, cun effect dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^126]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^127]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^128]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^129]: Versiun tenor la cifra I da la LF dals 18 da zer. 2021 (procedura d’eliminaziun da las differenzas per las moziuns), en vigur dapi il 1. da nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
 [^130]: Integrà tras la cifra I da la LF dals 18 da zer. 2021 (procedura d’eliminaziun da las differenzas per las moziuns), en vigur dapi il 1. da nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
-[^131]: Versiun tenor la cifra I da la LF dals 5 d’oct. 2007 (effect liant da la moziun), en vigur dapi ils 26 da matg 2008 (AS 2008 2113; BBl 2007 1457 2149). Guardar er la disp. trans. da questa midada a la fin da questa lescha.
+[^131]: Versiun tenor la cifra I da la LF dals 5 d’oct. 2007 (effect liant da la moziun), en vigur dapi ils 26 da matg 2008 (AS 2008 2113; BBl 2007 1457, 2149). Guardar er la disp. trans. da questa midada a la fin da questa lescha.
 [^132]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^133]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^134]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^135]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^136]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^137]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^138]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^139]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^140]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^135]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^136]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^137]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^138]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^139]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^140]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^141]: Integrà tras la cifra II da la LF dals 7 d’oct. 2005, en vigur dapi il 1. da zer. 2006 (AS 2006 1265; BBl 2004 7103).
-[^142]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^143]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^144]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^145]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^146]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^147]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^148]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^149]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008 (dretg parlamentar, differentas midadas), en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^150]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^151]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^152]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^153]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^142]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^143]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^144]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^145]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^146]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^147]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^148]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^149]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008 (dretg parlamentar, differentas midadas), en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^150]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^151]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^152]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^153]: Integrà tras la cifra I da la LF dals 15 da zer. 2018, en vigur dapi ils 26 da nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^154]: Versiun tenor l’art. 65 cifra 1 da la Lescha da finanzas dals 7 d’oct. 2005, en vigur dapi il 1. da matg 2006 (AS 2006 1275; BBl 2005 5).
 [^155]: Versiun tenor la cifra II 12 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^156]: Integrà la terza frasa tenor la cifra II 12 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^157]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^158]: Integrà tras l’art. 65 cifra 1 da la Lescha da finanzas dals 7 d’oct. 2005, en vigur dapi il 1. da matg 2006 (AS 2006 1275; BBl 2005 5).
 [^159]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 26 da sett. 2014 (nov model da gestiun per l’administraziun federala), en vigur dapi il 1. da schan. 2016 (AS 2015 1583; BBl 2014 767).
-[^160]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007 (planisaziun da la legislatura), en vigur dapi il 1. da dec. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^161]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008 (rapport da gestiun dal Cussegl federal), en vigur dapi il 1. da mars 2009 (AS 2009 697; BBl 2008 1095 1105).
-[^162]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007 (planisaziun da la legislatura), en vigur dapi il 1. da dec. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^163]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007 (planisaziun da la legislatura), en vigur dapi il 1. da dec. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^160]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007 (planisaziun da la legislatura), en vigur dapi il 1. da dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^161]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2008 (rapport da gestiun dal Cussegl federal), en vigur dapi il 1. da mars 2009 (AS 2009 697; BBl 2008 1095, 1105).
+[^162]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007 (planisaziun da la legislatura), en vigur dapi il 1. da dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^163]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007 (planisaziun da la legislatura), en vigur dapi il 1. da dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
 [^164]: SR 172.010
-[^165]: Integrà tras la cifra I 1 da la LF dals 17 da dec. 2010 davart la participaziun da l’AF tar la direcziun da las unitads daventadas autonomas, en vigur dapi il 1. da schan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
-[^166]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da las cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^167]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^168]: Versiun tenor la cifra III 1 da l’agiunta da la LF dals 26 da sett. 2014 davart ils Svizzers a l’exteriur, en vigur dapi il 1. da nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
-[^169]: Integrà tras la cifra I 2 da la LF dals 8 d’oct. 2004 davart l’applicaziun provisorica da contracts internaziunals (AS 2005 1245; BBl 2004 761 1017). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^170]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^171]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da las cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^172]: SR 273
-[^173]: SR 312.0
-[^174]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da las cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^175]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da las cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^176]: Integrà tras la cifra I da la LF dals 17 da dec. 2004, en vigur dapi il 1. da matg 2005 (AS 2005 4793; BBl 2004 1469 1477).
-[^177]: SR 273
+[^165]: Integrà tras la cifra I 1 da la LF dals 17 da dec. 2010 davart la participaziun da l’AF tar la direcziun da las unitads daventadas autonomas, en vigur dapi il 1. da schan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
+[^166]: Integrà tras la cifra I da la LF dals 22 da dec. 2023 (rapport da planisaziun), en vigur dapi il 1. da zer. 2024 (AS 2024 200; BBl 2023 1081, 1482).
+[^167]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da las cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^168]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziuns dal funcziunament dal Parlament, en spezial en situaziuns da crisa), en vigur dapi ils 4 da dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^169]: Versiun tenor la cifra III 1 da l’agiunta da la LF dals 26 da sett. 2014 davart ils Svizzers a l’exteriur, en vigur dapi il 1. da nov. 2015 (AS 2015 3857; BBl 2014 1915, 2617).
+[^170]: Integrà tras la cifra I 2 da la LF dals 8 d’oct. 2004 davart l’applicaziun provisorica da contracts internaziunals (AS 2005 1245; BBl 2004 761, 1017). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^171]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart las cumpetenzas per la conclusiun, la midada e la disditga da contracts internaziunals, en vigur dapi ils 2 da dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^172]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da las cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^173]: SR 273
+[^174]: SR 312.0
+[^175]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da las cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^176]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (precisaziun dals dretgs da las cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^177]: Integrà tras la cifra I da la LF dals 17 da dec. 2004, en vigur dapi il 1. da matg 2005 (AS 2005 4793; BBl 2004 1469, 1477).
 [^178]: SR 273
-[^179]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^180]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^181]: SR 273
-[^182]: SR 152.1
-[^183]: SR 311.0
-[^184]: Expressiun tenor la cifra I da la LF dals 17 da dec. 2004, en vigur dapi il 1. da matg 2005 (AS 2005 4793; BBl 2004 1469 1477).
-[^185]: Ussa: Agiunta 1.
-[^186]: Integrà tras l’art. 5 cifra 1 da la LF dals 18 da mars 2005 davart l’instituziun dal TAF, en vigur dal 1. d’oct. 2005 fin ils 31 da dec. 2006 (AS 2005 4603; BBl 2004 4787).
-[^187]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^188]: Integrà tras la cifra II da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favr. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^189]: 1. di da la sessiun d’enviern 2007 (3 da dec. 2007).
-[^190]: SR 161.1
-[^191]: Ussa: Agiunta 1.
-[^192]: Decretà da la Conferenza da coordinaziun da la AF dals 16 da sett. 2002.
-[^193]: AS 2008 2113; BBl 2007 1457 2149
-[^194]: AS 2011 4627; BBl 2010 7345 7385
-[^195]: AS 2013 3687; BBl 2011 6793 6829
-[^196]: [BS 1 152; AS 1962 773 art. 60 al. 2; 1977 2249 cifra I 121; 1987 226; 2000 273 agiunta cifra I 414; 2003 2133 agiunta cifra 3]
-[^197]: [BS 1 461]
-[^198]: [AS 1962 811; 1984 768; 1985 452; 1987 600 art. 16 cifra 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
-[^199]: Las midadas pon vegnir consultadas en la AS 2003 3543.
-[^200]: SR 142.31
-[^201]: SR 281.1
-[^202]: SR 531
-[^203]: SR 632.10
-[^204]: SR 784.10
-[^205]: SR 818.101
+[^179]: SR 273
+[^180]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^181]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^182]: SR 273
+[^183]: SR 152.1
+[^184]: SR 311.0
+[^185]: Expressiun tenor la cifra I da la LF dals 17 da dec. 2004, en vigur dapi il 1. da matg 2005 (AS 2005 4793; BBl 2004 1469, 1477).
+[^186]: Ussa: Agiunta 1.
+[^187]: Integrà tras l’art. 5 cifra 1 da la LF dals 18 da mars 2005 davart l’instituziun dal TAF, en vigur dal 1. d’oct. 2005 fin ils 31 da dec. 2006 (AS 2005 4603; BBl 2004 4787).
+[^188]: Integrà tras la cifra I da la LF dals 3 d’oct. 2008, en vigur dapi ils 2 da mars 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^189]: Integrà tras la cifra II da la LF dals 25 da sett. 2009 (retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favr. 2010 (AS 2010 271; BBl 2009 3591, 3609).
+[^190]: 1. di da la sessiun d’enviern 2007 (3 da dec. 2007).
+[^191]: SR 161.1
+[^192]: Ussa: Agiunta 1.
+[^193]: Decretà da la Conferenza da coordinaziun da la AF dals 16 da sett. 2002.
+[^194]: AS 2008 2113; BBl 2007 1457, 2149
+[^195]: AS 2011 4627; BBl 2010 7345, 7385
+[^196]: AS 2013 3687; BBl 2011 6793, 6829
+[^197]: [BS 1 152; AS 1962 773 art. 60 al. 2; 1977 2249 cifra I 121; 1987 226; 2000 273 agiunta cifra I 414; 2003 2133 agiunta cifra 3]
+[^198]: [BS 1 461]
+[^199]: [AS 1962 811; 1984 768; 1985 452; 1987 600 art. 16 cifra 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
+[^200]: Las midadas pon vegnir consultadas en la AS 2003 3543.
+[^201]: SR 142.31
+[^202]: SR 281.1
+[^203]: SR 531
+[^204]: SR 632.10
+[^205]: SR 784.10
+[^206]: SR 818.101
