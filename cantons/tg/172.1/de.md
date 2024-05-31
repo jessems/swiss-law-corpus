@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Geschäftsreglement des Regierungsrates"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227483/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Geschäftsreglement des Regierungsrates * (GRR)
-vom 19. Dezember 1989 (Stand 1. Januar 2023)
+vom 19. Dezember 1989 (Stand 1. Juni 2024)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -22,7 +22,7 @@ Präsidium
 2 Ist die Präsidentin oder der Präsident verhindert, tritt das Vizepräsidium und nachfolgend das amtsälteste Mitglied des Regierungsrates an seine Stelle. *
 § 2
 Verteilung der Departemente
-1 Der Regierungsrat entscheidet über die Verteilung und Gliederung der Departe mente sowie über die Stellvertretung unter seinen Mitgliedern. Keinem Mitglied soll
+1 Der Regierungsrat entscheidet über die Verteilung und Gliederung der Departemente sowie über die Stellvertretung unter seinen Mitgliedern. Keinem Mitglied soll
 dabei das bisher geleitete Departement gegen seinen Willen entzogen werden. *
 2 Die Verteilung der Departemente und die Regelung der Stellvertretungen sind im
 Anhang 1 festgehalten.
@@ -53,7 +53,7 @@ GRR
 Anträge
 1 Die Departemente und die Staatskanzlei unterbreiten dem Rat ihre Anträge formuliert als Regierungsratsbeschlüsse.
 2 Die Anträge mit den Akten sind bei der Staatskanzlei einzureichen. *
-3 Die Staatskanzlei kann Weisungen erlassen und elektronische Vorlagen als ver bindlich erklären. *
+3 Die Staatskanzlei kann Weisungen erlassen und elektronische Vorlagen als verbindlich erklären. *
 § 6*
 Dringliche Beschlüsse *
 1 Dringliche Beschlüsse können auf Anordnung der Präsidentin oder des Präsidenten
@@ -66,16 +66,12 @@ Korrespondenzen
 Regierungsrat werden von den Departementen oder der Staatskanzlei elektronisch
 eingegeben. *
 § 8
-
 Unterzeichnung der Beschlüsse
-
-Rechtsetzende Erlasse des Regierungsrates, Botschaften an das Volk und an den
+1 Rechtsetzende Erlasse des Regierungsrates, Botschaften an das Volk und an den
 Grossen Rat sowie Missive werden von der Präsidentin oder vom Präsidenten und
 von der Staatsschreiberin oder vom Staatsschreiber unterschrieben. Die übrigen Regierungsratsbeschlüsse unterzeichnet die Staatsschreiberin oder der Staatsschreiber
 allein. *
 2 Betroffene erhalten Kopien des Originalprotokolls.
-1
-
 § 8a *
 Information des Regierungsrates
 1 Die Departementschefinnen und Departementschefs sowie die Staatsschreiberin
@@ -87,20 +83,17 @@ den Willen der zuständigen Departementschefin, des zuständigen Departementsche
 
 2
 
-172.1
-
 GRR
 
+172.1
+
 § 9*
-
 Rechtsprechung
-
-Im Beschwerdeverfahren vor dem Regierungsrat instruiert die Staatskanzlei. Hat
+1 Im Beschwerdeverfahren vor dem Regierungsrat instruiert die Staatskanzlei. Hat
 sie in einer Sache bereits gehandelt, erfolgt die Instruktion durch das Präsidialdepartement oder ausnahmsweise durch ein anderes Departement. *
 2 Bis zum Entscheid des Regierungsrates übt die Staatskanzlei oder das instruierende
 Departement die gemäss Gesetz über die Verwaltungsrechtspflege 1) dem Regierungsrat zustehenden Befugnisse aus.
 3 Erledigt sich eine Streitsache durch Vergleich, Rückzug, Anerkennung oder Gegenstandslosigkeit, wird das Geschäft am Protokoll abgeschrieben.
-1
 
 1.3. Sitzungen
 § 10
@@ -129,21 +122,18 @@ RB 170.1
 3
 
 172.1
-§ 14
 
 GRR
 
+§ 14
 Traktanden
-
-Unter der Leitung der Präsidentin oder des Präsidenten behandelt der Rat seine Geschäfte wie folgt:
+1 Unter der Leitung der Präsidentin oder des Präsidenten behandelt der Rat seine Geschäfte wie folgt:
 1.
 Protokoll der letzten Sitzung
 2. * Anträge
 3. * Korrespondenzen
 2 Am Schluss eröffnet die Präsidentin oder der Präsident die Umfrage unter den Mitgliedern. Diese dient der Orientierung des Rates über Geschäfte von allgemeinem
 Interesse und zur Vorbereitung zukünftiger Entscheide. *
-1
-
 § 15
 Erledigung der Anträge
 1 Die Anträge werden unverändert oder mit Änderungen zum Beschluss erhoben, in
@@ -473,6 +463,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -505,6 +496,7 @@ Beschluss
 23.03.2016
 24.03.2020
 22.02.2022
+23.04.2024
 10.12.2013
 29.04.2014
 08.12.2015
@@ -533,6 +525,7 @@ Inkrafttreten
 01.06.2016
 01.06.2020
 01.06.2022
+01.06.2024
 01.01.2014
 01.06.2014
 01.01.2016
@@ -567,6 +560,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
 ABl. 26/2020
@@ -589,6 +583,7 @@ ABl. 14/2015
 ABl. 13/2016
 ABl. 13/2020
 ABl. 8/2022
+ABl. 17/2024
 ABl. 50/2013
 ABl. 19/2014
 ABl. 50/2015
@@ -607,20 +602,20 @@ Chef:
 Stellvertreterin:
 
 Walter Schönholzer
-Monika Knill
+Denise Neuweiler
 
 Departement für Erziehung und Kultur (DEK)
 Chefin:
 Stellvertreter:
 
-Monika Knill
+Denise Neuweiler
 Urs Martin
 
 Departement für Justiz und Sicherheit (DJS)
 Chefin:
 Stellvertreter:
 
-Cornelia Komposch
+Sonja Wiesmann
 Dominik Diezi
 
 Departement für Bau und Umwelt (DBU)
@@ -635,7 +630,7 @@ Chef:
 Stellvertreterin:
 
 Urs Martin
-Cornelia Komposch
+Sonja Wiesmann
 
 1
 
