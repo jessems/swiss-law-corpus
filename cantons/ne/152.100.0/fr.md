@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238369/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/241438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-1er mars 2024
+1er juin 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -78,7 +78,7 @@ FO 2013 No 31
 1) RSN 152.100
 2) Teneur selon A du 25 mai 2021 (FO 2021 N° 21) avec effet immédiat et A du 6 mars 2024 (FO
 2024 N° 10) avec effet au 1er mars 2024
-3) Teneur selon A du 11 février 2015 (FO 2015 N° 6) avec effet au 1 er mars 2015
+3) Teneur selon A du 11 février 2015 (FO 2015 N° 6) avec effet au 1er mars 2015
 
 1
 
@@ -333,9 +333,9 @@ Service de la sécurité civile et militaire
 Service de la culture
 25)
 
-Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1 er janvier 2022, A du 21
-décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 et A du 6 mars 2024 (FO 2024
-N° 10) avec effet au 1er mars 2024
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023, A du 6
+mars 2024 (FO 2024 N° 10) avec effet au 1 er mars 2024 et A du 19 février 2024 (FO 2024 N°
+8) avec effet au 1er juin 2024
 
 5
 
@@ -361,7 +361,7 @@ Office de l'insertion des jeunes de moins de 35 ans en formation
 professionnelle
 Office cantonal de l'orientation scolaire et professionnelle
 Service financier
-Office du recouvrement
+Office du contentieux et du désendettement
 Service des contributions
 Service informatique de l'Entité neuchâteloise
 Département du développement territorial et de l’environnement
