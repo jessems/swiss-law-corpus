@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240101-fr-xml-6.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240601-fr-xml-18.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> janvier 2024)
+du 18 mai 2005 (État le 1<sup>er</sup> juin 2024)
 
 Le Conseil fédéral suisse,
 
@@ -91,7 +91,7 @@ Les usages suivants requièrent une autorisation délivrée par les autorités m
 | Usage: | Autorité délivrant l’autorisation: |
 |---|---|
 | a. l’usage, à titre professionnel ou commercial, de produits destinés à protéger les plantes contre les rongeurs (rodenticides), appliqués mécaniquement ou dans le cadre d’actions inter-entreprises | les autorités cantonales, d’entente avec l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV), l’Office fédéral de l’agriculture (OFAG) et l’Office fédéral de l’environnement (OFEV) en cas d’usage régional ou suprarégional |
-| [tab]b.[^16] la pulvérisation et l’épandage de produits phytosanitaires, de produits biocides et d’engrais par voie aérienne | l’Office fédéral de l’aviation civile, en accord avec l’Office fédéral de la santé publique (OFSP), l’OSAV, l’OFAG, le Secrétariat d’État à l’économie (SECO) et l’OFEV |
+| b.[^16] la pulvérisation et l’épandage de produits phytosanitaires, de produits biocides et d’engrais par voie aérienne | l’Office fédéral de l’aviation civile, en accord avec l’Office fédéral de la santé publique (OFSP), l’OSAV, l’OFAG, le Secrétariat d’État à l’économie (SECO) et l’OFEV |
 | c. l’usage de produits phytosanitaires et d’engrais en forêt, s’il n’est pas inclus dans une autorisation au sens de la lettre a ou b | les autorités cantonales |
 
 ###### Art. 4a[^17] Usage non soumis à autorisation
@@ -1438,7 +1438,7 @@ La demande doit contenir au moins les éléments suivants:
 - a. le nom et l’adresse du requérant;
 - b. le nom et l’adresse de l’importateur étranger;
 - c. l’usage prévu;
-- c. la quantité exportée, en kilogrammes;
+- d. la quantité exportée, en kilogrammes;
 - e. une déclaration écrite du destinataire dans laquelle ce dernier s’engage à n’utiliser le mercure (n<sup>o</sup> CAS 7439-97-6) qu’à l’une des fins mentionnées à l’al. 1;
 - f. les attestations définies aux al. 1 et 2.
 
@@ -3435,7 +3435,7 @@ Les exigences de qualité définies au chiffre 2.2.1.10 s’appliquent égalemen
 
 <sup>2</sup> Il est interdit de les épandre sur des surfaces maraîchères ou de les entreposer dans des fosses à purin; les prescriptions détaillées au ch. 3.3 sont réservées.
 
-## 3.2.4 Produits issus de la pyrolyse
+#### 3.2.4 Produits issus de la pyrolyse
 
 <sup>1</sup> L’épandage maximal autorisé en une année de matières issues de la pyrolyse ou de la gazéification est de 1 t par hectare et de 10 t par hectare sur vingt années.
 
@@ -4087,7 +4087,15 @@ Il est interdit d’exporter:
 
 ## 4 Emploi
 
-Les agents d’extinction appauvrissant la couche d’ozone ou stables dans l’air ne doivent pas parvenir dans l’environnement, sauf en cas de lutte contre les incendies. Il est notamment interdit d’employer ces produits lors d’exercices et d’essais.
+### 4.1 Interdictions
+
+<sup>1</sup> Il est interdit d’employer des agents d’extinction appauvrissant la couche d’ozone.
+
+<sup>2</sup> Il est interdit d’employer des agents d’extinction stables dans l’air lors d’exercices ou d’essais.
+
+### 4.2 Exceptions
+
+Les agents d’extinction appauvrissant la couche d’ozone peuvent être employés dans les avions, dans les véhicules spéciaux de l’armée ou dans les installations atomiques si, selon l’état de la technique en matière de prévention des incendies, la protection des personnes n’est pas suffisamment garantie sans recourir à ces agents.
 
 ## 4<sup>bis</sup> Élimination
 
