@@ -3,2439 +3,543 @@ jurisdiction: "VS"
 number: "177.1"
 title: "Gesetz über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden"
 lang: "de"
-version: "2022-01-07"
-source: "https://www.lexfind.ch/tolv/213485/de"
+version: "2024-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/3312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19188"
-format: "pdf"
+format: "lexwork"
 ---
 
 177.1
 
-Gesetz
-über den Anwaltsberuf zur Vertretung von
-Parteien vor den Gerichtsbehörden
+Gesetz<br>über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden
+
 (Gesetz über den Anwaltsberuf, AnwG)
-vom 06.02.2001 (Stand 07.01.2022)
+
+vom 06.02.2001 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen die Artikel 95, 122 Absatz 2 und 123 Absatz 3 der Bundesverfassung;
-eingesehen das Bundesgesetz über die Freizügigkeit der Anwältinnen und
-Anwälte vom 23. Juni 2000 (BGFA);
+
+eingesehen das Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 (BGFA);
+
 eingesehen das Abkommen zwischen einerseits der Schweizerischen Eidgenossenschaft und andererseits der Europäischen Union und Ihrer Mitgliedstaaten über den freien Personenverkehr vom 21. Juni 1999;
-eingesehen die Artikel 10, 31 Absatz 1 Buchstabe a und 42 Absatz 1 und 2
-der Kantonsverfassung;
+
+eingesehen die Artikel 10, 31 Absatz 1 Buchstabe a und 42 Absatz 1 und 2 der Kantonsverfassung;
+
 auf Vorschlag des Staatsrates,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
-1
+# 1 Allgemeine Bestimmungen
 
-Unter Vorbehalt gegenteiliger Bestimmungen gilt das vorliegende Gesetz: *
+###### Art. 1 Geltungsbereich
 
-a)
+<sup>1</sup> Unter Vorbehalt gegenteiliger Bestimmungen gilt das vorliegende Gesetz: \*
 
-b)
-2
+- a) für Personen, die über ein Anwaltspatent verfügen und in der Schweiz im Rahmen des Anwaltsmonopols Parteien vor Gerichtsbehörden vertreten;
+- b) für Personen, die gemäss dem BGFA und dem vorliegenden Gesetz als Anwaltspraktikanten zugelassen sind.
 
-Geltungsbereich
+<sup>2</sup> … \*
 
-für Personen, die über ein Anwaltspatent verfügen und in der Schweiz
-im Rahmen des Anwaltsmonopols Parteien vor Gerichtsbehörden vertreten;
-für Personen, die gemäss dem BGFA und dem vorliegenden Gesetz
-als Anwaltspraktikanten zugelassen sind.
+###### Art. 2 Anwaltsmonopol
 
-…*
+<sup>1</sup> Unter Vorbehalt von anderslautenden Gesetzesbestimmungen kann nur der im kantonalen Register oder in einer öffentlichen Liste eingetragene Anwalt den Auftrag übernehmen, die Parteien vor den Zivil- und Strafgerichten zu vertreten oder ihnen beizustehen.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Der zuständige Richter überprüft von Amtes wegen die Eintragung des vor ihm handelnden Anwaltes im kantonalen Register oder in der öffentlichen Liste. Bei fehlender Eintragung gewährt der Richter der Partei eine angemessene Frist um die Prozesshandlung oder Eingabe zu unterzeichnen oder sich durch einen eingetragenen Anwalt vertreten zu lassen; er macht sie darauf aufmerksam, dass im Unterlassungsfalle die Prozesshandlung oder Eingabe unbeachtet bleibt.
 
-1
+# 1a Administrative Aufsichtsbehörde \*
 
-177.1
-Art. 2
+###### Art. 3 \*
 
-Anwaltsmonopol
+<sup>1</sup> Die administrative Aufsichtsbehörde der Anwälte ist das für die Sicherheit zuständige Departement. \*
 
-Unter Vorbehalt von anderslautenden Gesetzesbestimmungen kann nur
-der im kantonalen Register oder in einer öffentlichen Liste eingetragene Anwalt den Auftrag übernehmen, die Parteien vor den Zivil- und Strafgerichten
-zu vertreten oder ihnen beizustehen.
-1
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
 
-Der zuständige Richter überprüft von Amtes wegen die Eintragung des vor
-ihm handelnden Anwaltes im kantonalen Register oder in der öffentlichen
-Liste. Bei fehlender Eintragung gewährt der Richter der Partei eine angemessene Frist um die Prozesshandlung oder Eingabe zu unterzeichnen oder
-sich durch einen eingetragenen Anwalt vertreten zu lassen; er macht sie
-darauf aufmerksam, dass im Unterlassungsfalle die Prozesshandlung oder
-Eingabe unbeachtet bleibt.
-2
+<sup>1<sup>bis</sup></sup> Die administrative Aufsichtsbehörde führt das kantonale Anwaltsregister sowie die öffentliche Liste der Anwälte aus Mitgliedsstaaten der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA), die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen. Zu diesem Zweck: \*
 
-1a Administrative Aufsichtsbehörde *
-Art. 3
+- a) untersucht sie die Gesuche und entscheidet darüber;
+- b) entscheidet sie über die Zulassung eines Anwalts aus einem Mitgliedsstaat der EU oder der EFTA zur Eignungsprüfung oder zum Gespräch zur Prüfung der erforderlichen Fähigkeiten;
+- c) nimmt sie die notwendigen Eintragungen, Publikationen und Löschungen vor;
+- d) bewilligt sie die Einsichtnahme ins Register und bearbeitet Auskunftsgesuche;
+- e) ordnet sie die anderen vom Bundesrecht vorgesehenen Massnahmen betreffend die administrative Aufsicht an;
+- e<sup>bis</sup>) \* prüft sie die Fähigkeit des Anwalts, Parteien in Fällen des Verwaltungsverfahrens zu vertreten;
+- f) \* publiziert sie im Amtsblatt jede Eintragung im Register und zu Beginn des Jahres die Liste der im Anwaltsregister oder in der öffentlichen Liste eingetragenen Anwälte;
+- g) \* bezeichnet einen oder mehrere stellvertretende Anwälte.
 
-*
+<sup>2</sup> … \*
 
-Die administrative Aufsichtsbehörde der Anwälte ist das für die Sicherheit
-zuständige Departement. *
-1
+<sup>2<sup>bis</sup></sup> Die administrative Aufsichtsbehörde ist befugt, einen Anwalt zu ermächtigen, ein Geheimnis zu offenbaren, das ihm im Rahmen seiner beruflichen Tätigkeit anvertraut wurde. \*
 
-a) *
-b) *
-c) *
-d) *
-e) *
-f) *
+<sup>3</sup> Die Entscheide der administrativen Aufsichtsbehörde sind mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht anfechtbar. Das Beschwerderecht des Anwaltsverbandes gegen eine Eintragung im Register beginnt mit deren Publikation im Amtsblatt (Art. 6 Abs. 4 BGFA). \*
 
-…
-…
-…
-…
-…
-…
+# 1b Stellvertretung des Anwalts \*
 
-Die administrative Aufsichtsbehörde führt das kantonale Anwaltsregister
-sowie die öffentliche Liste der Anwälte aus Mitgliedsstaaten der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA),
-die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig
-Parteien vor Gerichtsbehörden vertreten dürfen. Zu diesem Zweck: *
-1bis
+###### Art. 3a \* Bezeichnung eines stellvertretenden Anwalts
 
-a)
-b)
+<sup>1</sup> Falls der Anwalt keine ausdrücklichen Vorkehrungen getroffen hat und wenn es die Interessen der Mandanten erfordern, bezeichnet die administrative Aufsichtsbehörde einen oder mehrere im Anwaltsregister eingetragene Stellvertreter für den Anwalt, der
 
-c)
+- a) einem befristeten oder dauernden Berufsverbot unterworfen ist;
+- b) verstorben ist, aus dem Anwaltsregister gelöscht wurde oder der dauerhaft an der Ausübung seines Berufs verhindert ist.
 
-2
+###### Art. 3b \* Aufgaben des stellvertretenden Anwalts, der durch die administrative Aufsichtsbehörde bezeichnet wurde
 
-untersucht sie die Gesuche und entscheidet darüber;
-entscheidet sie über die Zulassung eines Anwalts aus einem Mitgliedsstaat der EU oder der EFTA zur Eignungsprüfung oder zum Gespräch
-zur Prüfung der erforderlichen Fähigkeiten;
-nimmt sie die notwendigen Eintragungen, Publikationen und Löschungen vor;
+<sup>1</sup> Unter Vorbehalt dringender Sicherungsmassnahmen hat der stellvertretende Anwalt die Zustimmung der Klienten einzuholen.
 
-177.1
-d)
+<sup>2</sup> Er führt alle Handlungen aus, die zur Wahrung der Interessen der Klienten erforderlich sind.
 
-bewilligt sie die Einsichtnahme ins Register und bearbeitet Auskunftsgesuche;
-e)
-ordnet sie die anderen vom Bundesrecht vorgesehenen Massnahmen
-betreffend die administrative Aufsicht an;
-f) * publiziert sie im Amtsblatt jede Eintragung im Register und zu Beginn
-des Jahres die Liste der im Anwaltsregister oder in der öffentlichen Liste eingetragenen Anwälte;
-g) * bezeichnet einen oder mehrere stellvertretende Anwälte.
-2
+<sup>3</sup> Er hat dafür zu sorgen, dass die Akten des vertretenen Anwalts aufbewahrt werden.
 
-…*
+<sup>4</sup> Die administrative Aufsichtsbehörde kann den stellvertretenden Anwalt mit weiteren Aufgaben betrauen.
 
-Die administrative Aufsichtsbehörde ist befugt, einen Anwalt zu ermächtigen, ein Geheimnis zu offenbaren, das ihm im Rahmen seiner beruflichen
-Tätigkeit anvertraut wurde. *
-2bis
+###### Art. 3c \* Vergütung des stellvertretenden Anwalts, der durch die administrative Aufsichtsbehörde bezeichnet wurde
 
-Die Entscheide der administrativen Aufsichtsbehörde sind mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht anfechtbar. Das Beschwerderecht
-des Anwaltsverbandes gegen eine Eintragung im Register beginnt mit deren
-Publikation im Amtsblatt (Art. 6 Abs. 4 BGFA). *
-3
+<sup>1</sup> Der vertretene Anwalt oder seine Rechtsnachfolger entschädigen den stellvertretenden Anwalt und tragen die anderen Kosten der Stellvertretung.
 
-1b Stellvertretung des Anwalts *
-Art. 3a *
+<sup>2</sup> Im Streitfall setzt die administrative Aufsichtsbehörde die Höhe der dem stellvertretenden Anwalt zustehenden Entschädigung fest.
 
-Bezeichnung eines stellvertretenden Anwalts
+# 2 Praktikum und Prüfung
 
-Falls der Anwalt keine ausdrücklichen Vorkehrungen getroffen hat und
-wenn es die Interessen der Mandanten erfordern, bezeichnet die
-administrative Aufsichtsbehörde einen oder mehrere im Anwaltsregister eingetragene Stellvertreter für den Anwalt, der
-1
+###### Art. 4 Anwaltspatent
 
-a)
-b)
+<sup>1</sup> Für die Erlangung des Anwaltspatentes muss ein Praktikum absolviert und eine Schlussprüfung bestanden werden.
 
-einem befristeten oder dauernden Berufsverbot unterworfen ist;
-verstorben ist, aus dem Anwaltsregister gelöscht wurde oder der dauerhaft an der Ausübung seines Berufs verhindert ist.
+<sup>2</sup> Unter Vorbehalt der Bestimmungen dieses Abschnitts bestimmt der Staatsrat in einem Reglement die Voraussetzungen und die Organisation des Praktikums und der Prüfung sowie den Prüfungsstoff.
 
-Art. 3b *
+###### Art. 5 Praktikum a) Zulassung und Dauer
 
-Aufgaben des stellvertretenden Anwalts, der durch die
-administrative Aufsichtsbehörde bezeichnet wurde
+<sup>1</sup> Das Praktikum kann antreten, wer ein juristisches Studium absolviert und abgeschlossen hat mit: \*
 
-Unter Vorbehalt dringender Sicherungsmassnahmen hat der stellvertretende Anwalt die Zustimmung der Klienten einzuholen.
-1
+- a) \* einem Lizenziat oder einem Bachelor in Recht einer Schweizerischen Universität oder einem als gleichwertig anerkannten Titel;
+- b) \* einem gleichwertigen Hochschuldiplom eines Staates, der mit der Schweiz die gegenseitige Anerkennung vereinbart hat.
 
-Er führt alle Handlungen aus, die zur Wahrung der Interessen der Klienten
-erforderlich sind.
-2
+<sup>2</sup> Im Übrigen muss der Anwaltspraktikant die persönlichen Voraussetzungen von Artikel 8 Absatz 1 Buchstaben a bis c BGFA erfüllen.
 
-Er hat dafür zu sorgen, dass die Akten des vertretenen Anwalts aufbewahrt
-werden.
-3
+<sup>3</sup> Die Dauer des Praktikums beträgt mindestens 18 Monate. \*
 
-3
+###### Art. 5a \* Frist für das Bestehen der Abschlussprüfung
 
-177.1
-Die administrative Aufsichtsbehörde kann den stellvertretenden Anwalt mit
-weiteren Aufgaben betrauen.
-4
+<sup>1</sup> Nur vollständig innerhalb der 5 Jahre vor der Prüfung absolvierte Praktika werden für die Zulassung zur Prüfung berücksichtigt.
 
-Art. 3c *
+<sup>2</sup> Ein Praktikum bei einer Anwaltskanzlei darf nicht länger als 5 Jahre dauern.
 
-Vergütung des stellvertretenden Anwalts, der durch die
-administrative Aufsichtsbehörde bezeichnet wurde
+###### Art. 6 b) Praktikumsmeister
 
-Der vertretene Anwalt oder seine Rechtsnachfolger entschädigen den stellvertretenden Anwalt und tragen die anderen Kosten der Stellvertretung.
-1
+<sup>1</sup> Das Praktikum ist mindestens während eines Jahres im Büro eines im kantonalen Anwaltsregister eingetragenen Anwalts zu absolvieren.
 
-Im Streitfall setzt die administrative Aufsichtsbehörde die Höhe der dem
-stellvertretenden Anwalt zustehenden Entschädigung fest.
-2
+<sup>2</sup> Der andere Teil des Praktikums kann, vor oder nach dem im Absatz 1 erwähnten Praktikum, absolviert werden: \*
 
-2 Praktikum und Prüfung
-Art. 4
+- a) \* im Wallis auf der Kanzlei einer Gerichtsbehörde oder der Staatsanwaltschaft, bei einer Dienstelle der Kantonsverwaltung oder einer Gemeindeverwaltung oder bei einer Dienstelle eines anderen Walliser Organismus, die eine für die Anwaltsausbildung nützliche juristische Tätigkeit anbietet;
+- b) \* in einem anderen Kanton bei einem im kantonalen Register eingetragenen Anwalt, auf der Kanzlei einer Gerichtsbehörde oder der Staatsanwaltschaft, bei einer Dienstelle der Kantonsverwaltung oder einer Gemeindeverwaltung oder bei einer Dienstelle eines anderen Organismus, die eine für die Anwaltsausbildung nützliche juristische Tätigkeit anbietet, oder
+- c) \* in einer Dienstelle der Bundesverwaltung, die eine für die Anwaltsausbildung nützliche juristische Tätigkeit anbietet oder bei einer eidgenössischen Gerichtsbehörde.
 
-Anwaltspatent
+<sup>3</sup> Bei der Anmeldung zur Prüfung sorgt der Anwaltspraktikant dafür, dass er mit Unterlagen belegen kann, dass er die vom Gesetz vorgeschriebene Praktikumsdauer absolviert hat. \*
 
-Für die Erlangung des Anwaltspatentes muss ein Praktikum absolviert und
-eine Schlussprüfung bestanden werden.
-1
+###### Art. 7 c) Stellung des Praktikanten
 
-Unter Vorbehalt der Bestimmungen dieses Abschnitts bestimmt der Staatsrat in einem Reglement die Voraussetzungen und die Organisation des
-Praktikums und der Prüfung sowie den Prüfungsstoff.
-2
+<sup>1</sup> Der Anwaltspraktikant übt seine Tätigkeit unter der Leitung und Verantwortung seines Praktikumsmeisters aus. Er kann in dessen Namen Parteien allein vor den kantonalen Behörden vertreten und verbeiständen. Diese Befugnis umfasst die Unterzeichnung kantonaler Prozessakten. \*
 
-Art. 5
+<sup>2</sup> Die gesetzlichen und reglementarischen Bestimmungen über die Anwälte gelten auch für die Anwaltspraktikanten.
 
-Praktikum
-a) Zulassung und Dauer
+###### Art. 8 Prüfung a) Grundsätze
 
-Das Praktikum kann antreten, wer ein juristisches Studium absolviert und
-abgeschlossen hat mit: *
-1
+<sup>1</sup> Zweck der Prüfung ist festzustellen, ob der Kandidat die für die Ausübung des Anwaltsberufes erforderlichen Kenntnisse und Fähigkeiten besitzt.
 
-a) * einem Lizenziat oder einem Bachelor in Recht einer Schweizerischen
-Universität oder einem als gleichwertig anerkannten Titel;
-b) * einem gleichwertigen Hochschuldiplom eines Staates, der mit der
-Schweiz die gegenseitige Anerkennung vereinbart hat.
-Im Übrigen muss der Anwaltspraktikant die persönlichen Voraussetzungen
-von Artikel 8 Absatz 1 Buchstaben a bis c BGFA erfüllen.
-2
+<sup>2</sup> Die Prüfung erstreckt sich auf die theoretischen und praktischen Rechtskenntnisse, namentlich der Hauptgebiete des materiellen Rechts und des Verfahrens sowie auf die Standespflichten. Sie besteht aus schriftlichen und mündlichen Examen vor einer kantonalen Anwaltsprüfungskommission.
 
-3
+<sup>3</sup> Das dritte Nichtbestehen der Prüfung ist endgültig. \*
 
-Die Dauer des Praktikums beträgt mindestens 18 Monate. *
+###### Art. 8a \* b) Öffentlichkeit der mündlichen Examen
 
-Art. 5a *
+<sup>1</sup> Das mündliche Examen ist öffentlich.
 
-Frist für das Bestehen der Abschlussprüfung
+###### Art. 9 c) Gebühr \*
 
-Nur vollständig innerhalb der 5 Jahre vor der Prüfung absolvierte Praktika
-werden für die Zulassung zur Prüfung berücksichtigt.
-1
+<sup>1</sup> Es wird eine Prüfungsgebühr laut einem vom Staatsrat beschlossenen Tarif erhoben. Diese Gebühr wird jedoch nicht höher sein als die von einem Departement erhobene Siegelgebühr in einer nicht vermögensrechtlichen Verwaltungssache.
 
-4
+###### Art. 10 Kantonale Anwaltsprüfungskommission a) Grundsätze
 
-177.1
-Ein Praktikum bei einer Anwaltskanzlei darf nicht länger als 5 Jahre dauern.
-2
+<sup>1</sup> Es wird eine kantonale Anwaltsprüfungskommission geschaffen, die erstinstanzlich zuständig ist:
 
-Art. 6
+- a) sich über das Resultat der schriftlichen und mündlichen Examen des Anwaltskandidaten auszusprechen;
+- b) den Inhalt der Eignungsprüfung (Art. 31 Abs. 3 BGFA) oder den Rahmen des Gesprächs zur Prüfung der beruflichen Fähigkeiten (Art. 32 BGFA) festzulegen;
+- c) \* einem Anwalt aus den Mitgliedsstaaten der EU oder der EFTA, der sich ins kantonale Register eintragen will, die Eignungsprüfung abzunehmen (Art. 30 Abs. 1 Bst. a BGFA) oder seine Fähigkeiten anlässlich eines Gesprächs zu beurteilen (Art. 30 Abs. 1 Bst. b Ziff. 2 BGFA).
 
-b) Praktikumsmeister
+<sup>2</sup> Der Entscheid der Kommission kann beim Kantonsgericht mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
 
-Das Praktikum ist mindestens während eines Jahres im Büro eines im
-kantonalen Anwaltsregister eingetragenen Anwalts zu absolvieren.
-1
+- a) \* …
+- b) \* …
 
-Der andere Teil des Praktikums kann, vor oder nach dem im Absatz 1 erwähnten Praktikum, absolviert werden: *
-2
+<sup>3</sup> Im Übrigen wird das Verfahren durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 
-a) * im Wallis auf der Kanzlei eines Walliser Gerichtes oder der Staatsanwaltschaft, bei einem Rechtsdienst der Kantonsverwaltung oder einer
-Gemeindeverwaltung oder beim Rechtsdienst eines anderen Walliser
-Organismus;
-b) * in einem anderen Kanton bei einem im kantonalen Register eingetragenen Anwalt, auf der Kanzlei einer Gerichtsbehörde oder der Staatsanwaltschaft, bei einem Rechtsdienst der Kantonsverwaltung oder einer Gemeindeverwaltung oder beim Rechtsdienst eines anderen Organismus, oder
-c) * ei einem Rechtsdienst der Bundesverwaltung oder bei einer eidgenössischen Gerichtsbehörde.
-Bei der Anmeldung zur Prüfung sorgt der Anwaltspraktikant dafür, dass er
-mit Unterlagen belegen kann, dass er die vom Gesetz vorgeschriebene
-Praktikumsdauer absolviert hat. *
-3
+###### Art. 11 b) Zusammensetzung
 
-Art. 7
+<sup>1</sup> Die Prüfungskommission besteht aus mindestens 15 Mitgliedern und 4 Ersatzmitgliedern, die vom Staatsrat für 4 Jahre ernannt werden. Sie vertreten einerseits die Walliser Anwälte und andererseits die Gerichtsbehörden und die Staatsanwaltschaft angemessen. \*
 
-c) Stellung des Praktikanten
+<sup>2</sup> Die Mitglieder werden auf Vorschlag des Kantonsgerichts, des Büros der Staatsanwaltschaft oder des Walliser Anwaltsverbandes ernannt. Die ernannten Kommissionsmitglieder müssen während des Zeitraums, für den sie ernannt wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen bleiben vorbehalten. \*
 
-Der Anwaltspraktikant übt seine Tätigkeit unter der Leitung und Verantwortung seines Praktikumsmeisters aus. Er kann in dessen Namen Parteien allein vor den kantonalen Behörden vertreten und verbeiständen. Diese Befugnis umfasst die Unterzeichnung kantonaler Prozessakten. *
-1
+<sup>3</sup> In ihr müssen beide Landessprachen vertreten sein. Die Prüfungen müssen von Kommissionsmitgliedern, welche dieselbe Amtssprache sprechen wie der Kandidat, abgenommen respektive korrigiert werden. \*
 
-Die gesetzlichen und reglementarischen Bestimmungen über die Anwälte
-gelten auch für die Anwaltspraktikanten.
-2
+- a) \* …
+- b) \* …
 
-Art. 8
+<sup>4</sup> Als Mitglieder der Kommission dürfen nicht amten: \*
 
-Prüfung
-a) Grundsätze
+- a) \* Verwandte oder Verschwägerte des Kandidaten bis zum vierten Grad einschliesslich;
+- b) \* Personen, bei welchen der Kandidat sein Praktikum gemacht hat.
 
-Zweck der Prüfung ist festzustellen, ob der Kandidat die für die Ausübung
-des Anwaltsberufes erforderlichen Kenntnisse und Fähigkeiten besitzt.
-1
+###### Art. 12 c) Organisation
 
-5
+<sup>1</sup> Die Kommission organisiert sich selbständig. Sie kann insbesondere:
 
-177.1
-Die Prüfung erstreckt sich auf die theoretischen und praktischen
-Rechtskenntnisse, namentlich der Hauptgebiete des materiellen Rechts und
-des Verfahrens sowie auf die Standespflichten. Sie besteht aus schriftlichen
-und mündlichen Examen vor einer kantonalen Anwaltsprüfungskommission.
-2
+- a) sich in Unterkommissionen von je drei Mitgliedern aufteilen;
+- b) eines ihrer Mitglieder mit der Vorbereitung der Prüfungsthemen beauftragen;
+- c) einen Berichterstatter zur Bewertung der schriftlichen Aufgaben ernennen.
 
-3
+<sup>2</sup> Das Sekretariat der Kommission wird durch das Departement gewährleistet.
 
-Das dritte Nichtbestehen der Prüfung ist endgültig. *
+# 3 Disziplinarische Aufsicht über die Anwälte \*
 
-Art. 8a *
-1
+###### Art. 13 Grundsätze und Organisation
 
-b) Öffentlichkeit der mündlichen Examen
+<sup>1</sup> Die disziplinarische Aufsicht über die Anwälte wird ausgeübt durch: \*
 
-Das mündliche Examen ist öffentlich.
+- a) die Aufsichtskammer der Anwälte in erster Instanz;
+- b) \* das Kantonsgericht als Beschwerdeinstanz.
 
-Art. 9
+<sup>2</sup> Die Aufsichtskammer setzt sich aus sechs Mitgliedern und drei Suppleanten zusammen, die vom Staatsrat für vier Jahre ernannt werden. Die ernannten Mitglieder der Kammer müssen während des Zeitraums, für den sie ernannt wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen bleiben vorbehalten. \*
 
-c) Gebühr *
+- a) \* Ein Mitglied und ein Suppleant werden auf Vorschlag des Kantonsgerichts aus den erstinstanzlichen Richtern bezeichnet.
+- b) \* Ein Mitglied und ein Suppleant werden auf Vorschlag des Büros der Staatsanwaltschaft aus den Staatsanwälten bezeichnet.
+- c) \* Vier Mitglieder und ein Suppleant werden auf Vorschlag des Walliser Anwaltsverbandes aus den Anwälten, die im kantonalen Register eingetragen sind, bezeichnet.
+- d) \* Ein Anwalt führt den Vorsitz der Aufsichtskammer.
 
-Es wird eine Prüfungsgebühr laut einem vom Staatsrat beschlossenen Tarif erhoben. Diese Gebühr wird jedoch nicht höher sein als die von einem
-Departement erhobene Siegelgebühr in einer nicht vermögensrechtlichen
-Verwaltungssache.
-1
+<sup>3</sup> … \*
 
-Art. 10
+<sup>4</sup> Die Aufsichtskammer tagt gültig mit drei Mitgliedern. In allen Fällen besteht die Mehrheit der tagenden Mitglieder der Kammer aus Anwälten.
 
-Kantonale Anwaltsprüfungskommission
-a) Grundsätze
+<sup>5</sup> Kann die Aufsichtskammer infolge Verhinderung oder Ausstand ihrer Mitglieder und Suppleanten nicht gültig tagen, ernennt der Staatsrat ein oder mehrere ausserordentliche Mitglieder unter Berücksichtigung des Grundsatzes in Absatz 4.
 
-Es wird eine kantonale Anwaltsprüfungskommission geschaffen, die erstinstanzlich zuständig ist:
-1
+<sup>6</sup> In disziplinarischen Fällen führt das Departement die Instruktion durch und unterbreitet seine Entscheidanträge der Aufsichtskammer. \*
 
-a)
-b)
+<sup>7</sup> Der Staatsrat setzt die Entschädigung der Anwälte für ihre Tätigkeit im Rahmen der Aufsichtskammer fest; im Übrigen organisiert sich diese selbständig.
 
-c) *
+###### Art. 14 Zuständigkeit und Verfahren
 
-sich über das Resultat der schriftlichen und mündlichen Examen des
-Anwaltskandidaten auszusprechen;
-den Inhalt der Eignungsprüfung (Art. 31 Abs. 3 BGFA) oder den Rahmen des Gesprächs zur Prüfung der beruflichen Fähigkeiten (Art. 32
-BGFA) festzulegen;
-einem Anwalt aus den Mitgliedsstaaten der EU oder der EFTA, der
-sich ins kantonale Register eintragen will, die Eignungsprüfung abzunehmen (Art. 30 Abs. 1 Bst. a BGFA) oder seine Fähigkeiten anlässlich eines Gesprächs zu beurteilen (Art. 30 Abs. 1 Bst. b Ziff. 2 BGFA).
+<sup>1</sup> Die Aufsichtskammer:
 
-Der Entscheid der Kommission kann beim Kantonsgericht mit Verwaltungsgerichtsbeschwerde angefochten werden. *
-2
+- a) kontrolliert die berufliche Tätigkeit der Anwälte die im Kanton Parteien vor Gerichtsbehörden vertreten;
+- b) eröffnet Disziplinarverfahren und ordnet disziplinarische Sanktionen an;
+- c) veranlasst die nützlichen Informationen und Meldungen.
 
-a) * …
-b) * …
-Im Übrigen wird das Verfahren durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-3
+<sup>2</sup> Das Kantonsgericht: \*
 
-6
+- a) entscheidet endgültig Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtskammer;
+- b) \* …
 
-177.1
-Art. 11
+<sup>3</sup> Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist anwendbar.
 
-b) Zusammensetzung
+###### Art. 15 Gebühr
 
-Die Prüfungskommission besteht aus mindestens 15 Mitgliedern und 4
-Ersatzmitgliedern, die vom Staatsrat für 4 Jahre ernannt werden. Sie vertreten einerseits die Walliser Anwälte und andererseits die Gerichtsbehörden
-und die Staatsanwaltschaft angemessen. *
-1
+<sup>1</sup> Die Aufsichtskammer erhebt eine Entscheidgebühr gemäss dem Gesetz betreffend den Tarif der Kosten und Entschädigungen von Gerichts- oder Verwaltungsbehörden (TarG). Diese Gebühr ist jedoch nicht höher als die von einem Departement erhobene Gerichtsgebühr in einer nicht vermögensrechtlichen Verwaltungssache. \*
 
-Die Mitglieder werden auf Vorschlag des Kantonsgerichts, des Büros der
-Staatsanwaltschaft oder des Walliser Anwaltsverbandes ernannt. Die ernannten Kommissionsmitglieder müssen während des Zeitraums, für den sie
-ernannt wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen
-bleiben vorbehalten. *
-2
+###### Art. 15a \* Missbräuchliche Anzeige
 
-In ihr müssen beide Landessprachen vertreten sein. Die Prüfungen müssen von Kommissionsmitgliedern, welche dieselbe Amtssprache sprechen
-wie der Kandidat, abgenommen respektive korrigiert werden. *
-3
+<sup>1</sup> Endet ein Verfahren damit, dass der Präsident der Aufsichtskammer verfügt, es einzustellen, und wurde das Verfahren aufgrund eines unüberlegten, verwerflichen oder streitsüchtigen Verhaltens des Anzeigers eröffnet, so kann dieser mit einer Busse von bis zu 5'000 Franken bestraft werden.
 
-a) * …
-b) * …
-4
+###### Art. 15b \* Fähigkeit des Anwalts, Parteien zu vertreten
 
-Als Mitglieder der Kommission dürfen nicht amten: *
+<sup>1</sup> Ausgenommen in Angelegenheiten des Verwaltungsverfahrens, liegt es an der Behörde, die mit einer hängigen Angelegenheit befasst ist, zu prüfen, ob ein Anwalt in dieser Angelegenheit Parteien vertreten kann. \*
 
-a) * Verwandte oder Verschwägerte des Kandidaten bis zum vierten Grad
-einschliesslich;
-b) * Personen, bei welchen der Kandidat sein Praktikum gemacht hat.
-Art. 12
-1
+<sup>2</sup> Rechtsmittel können gemäss dem Verfahren, das für diese Angelegenheit gilt, eingelegt werden.
 
-c) Organisation
+###### Art. 15c \* Berufsgeheimnis
 
-Die Kommission organisiert sich selbständig. Sie kann insbesondere:
+<sup>1</sup> Mittels vorgängigem Entscheid kann die Aufsichtskammer oder das Kantonsgericht als Beschwerdeinstanz das Berufsgeheimnis des Anwalts für die Belange des Disziplinarverfahrens aufheben. \*
 
-a)
-b)
-c)
+###### Art. 15d \* Zugang zu den Unterlagen
 
-sich in Unterkommissionen von je drei Mitgliedern aufteilen;
-eines ihrer Mitglieder mit der Vorbereitung der Prüfungsthemen beauftragen;
-einen Berichterstatter zur Bewertung der schriftlichen Aufgaben ernennen.
+<sup>1</sup> Wenn kein überwiegendes öffentliches oder privates Interesse entgegensteht, können die Aufsichtskammer und das Kantonsgericht als Beschwerdeinstanz Unterlagen von Zivil-, Straf- und Verwaltungsverfahren einsehen, wenn sie diese brauchen, um ein Disziplinarverfahren durchzuführen. \*
 
-Das Sekretariat der Kommission wird durch das Departement gewährleistet.
-2
+# 4 Schluss- und Übergangsbestimmungen
 
-7
+###### Art. 16 Berufshaftpflichtversicherung
 
-177.1
-3 Disziplinarische Aufsicht über die Anwälte *
-Art. 13
-1
+<sup>1</sup> Eine mit Blick auf die Natur und Tragweite der Risiken genügende Berufshaftpflichtversicherung liegt vor, wenn die vom Anwalt abgeschlossene Haftpflichtversicherung mindestens eine Garantiesumme von einer Million Franken pro Schadenfall aufweist.
 
-Grundsätze und Organisation
+###### Art. 17 \* …
 
-Die disziplinarische Aufsicht über die Anwälte wird ausgeübt durch: *
+###### Art. 18 Strafbestimmungen \*
 
-a)
-die Aufsichtskammer der Anwälte in erster Instanz;
-b) * das Kantonsgericht als Beschwerdeinstanz.
-Die Aufsichtskammer setzt sich aus sechs Mitgliedern und drei Suppleanten zusammen, die vom Staatsrat für vier Jahre ernannt werden. Die ernannten Mitglieder der Kammer müssen während des Zeitraums, für den sie
-ernannt wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen
-bleiben vorbehalten. *
-2
+<sup>1</sup> Mit Busse bis zu 20'000 Franken wird bestraft, wer: \*
 
-a) * Ein Mitglied und ein Suppleant werden auf Vorschlag des Kantonsgerichts aus den erstinstanzlichen Richtern bezeichnet.
-b) * Ein Mitglied und ein Suppleant werden auf Vorschlag des Büros der
-Staatsanwaltschaft aus den Staatsanwälten bezeichnet.
-c) * Vier Mitglieder und ein Suppleant werden auf Vorschlag des Walliser
-Anwaltsverbandes aus den Anwälten, die im kantonalen Register eingetragen sind, bezeichnet.
-d) * Ein Anwalt führt den Vorsitz der Aufsichtskammer.
-3
+- a) \* ohne Berechtigung den Anwaltsberuf ausübt;
+- b) \* die Berufsbezeichnung als Anwalt verwendet, ohne über ein Anwaltspatent zu verfügen oder gemäss den Artikeln 11 und 33 BGFA berechtigt zu sein, diese Berufsbezeichnung zu verwenden;
+- c) \* eine andere Berufsbezeichnung als Anwalt verwendet, ohne dazu in Anwendung der Artikel 11, 24, 27 Absatz 2 und 33 BGFA berechtigt zu sein;
+- d) \* zu Unrecht in seinen Geschäftsbeziehungen die Eintragung in das Anwaltsregister erwähnt.
 
-…*
+<sup>2</sup> Das Departement entscheidet gemäss dem für administrative Strafentscheide anwendbaren Verfahren.
 
-Die Aufsichtskammer tagt gültig mit drei Mitgliedern. In allen Fällen besteht
-die Mehrheit der tagenden Mitglieder der Kammer aus Anwälten.
-4
+<sup>3</sup> Der Entscheid kann veröffentlicht werden.
 
-Kann die Aufsichtskammer infolge Verhinderung oder Ausstand ihrer Mitglieder und Suppleanten nicht gültig tagen, ernennt der Staatsrat ein oder
-mehrere ausserordentliche Mitglieder unter Berücksichtigung des Grundsatzes in Absatz 4.
-5
+###### Art. 19 Änderung des geltenden Rechts
 
-In disziplinarischen Fällen führt das Departement die Instruktion durch und
-unterbreitet seine Entscheidanträge der Aufsichtskammer. *
-6
+<sup>1</sup> Die Artikel 33 und 34 Absatz 1 und 186 Buchstabe c der Zivilprozessordnung vom 24. März 1998 werden geändert.
 
-Der Staatsrat setzt die Entschädigung der Anwälte für ihre Tätigkeit im
-Rahmen der Aufsichtskammer fest; im Übrigen organisiert sich diese selbständig.
-7
+<sup>2</sup> Der Artikel 49 Ziffer 4 der Strafprozessordnung vom 2 Februar 1962 wird geändert.
 
-Art. 14
-1
+<sup>3</sup> Der Artikel 9 Absatz 4 der Ausführungsverordnung zur Gesetzgebung über Schuldbetreibung und Konkurs vom 18. September 1996 wird geändert.
 
-Die Aufsichtskammer:
+###### Art. 20 Aufhebung
 
-a)
-8
+<sup>1</sup> Alle dem vorliegenden Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere:
 
-Zuständigkeit und Verfahren
+- a) die Artikel 1 bis 26, 33 bis 40, 41 Absatz 1 und 2, 42 und 43 des Gesetzes über den Anwaltsberuf und den gerichtlichen und administrativen Rechtsbeistand vom 29. Januar 1988;
+- b) das Ausführungsreglement zum Gesetz über den Anwaltsberuf und den gerichtlichen und administrativen Rechtsbeistand vom 14. Juni 1989.
 
-kontrolliert die berufliche Tätigkeit der Anwälte die im Kanton Parteien
-vor Gerichtsbehörden vertreten;
+###### Art. 21 Gerichtlicher und administrativer Rechtsbeistand
 
-177.1
-b)
-c)
-2
+<sup>1</sup> Die nicht aufgehobenen Bestimmungen des Gesetzes über den Anwaltsberuf und den gerichtlichen und administrativen Rechtsbeistand vom 29. Januar 1988 bleiben in folgender Form weiter bestehen: (s. GS/VS 177.7).
 
-eröffnet Disziplinarverfahren und ordnet disziplinarische Sanktionen
-an;
-veranlasst die nützlichen Informationen und Meldungen.
+###### Art. 22 Übergangsbestimmung
 
-Das Kantonsgericht: *
+<sup>1</sup> Der ausserhalb des Kantons niedergelassene Anwalt mit allgemeiner Berufsausübungsbewilligung im Wallis muss auf Verlangen des Präsidenten der kantonalen Aufsichtsbehörde seine Eintragung im kantonalen Register, innert der Frist von 30 Tagen, verlangen. Bei unterlassenem Eintragungsgesuch innert dieser Frist, wird vermutet, dass er auf die Eintragung verzichtet; der Gegenbeweis ist zulässig.
 
-a)
+<sup>2</sup> Vor dem Inkrafttreten des vorliegenden Gesetzes eröffnete Verfahren werden nach neuem Recht weiterbehandelt.
 
-entscheidet endgültig Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtskammer;
-b) * …
-Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist anwendbar.
-3
+###### Art. 23 Inkrafttreten
 
-Art. 15
+<sup>1</sup> Das vorliegende Gesetz ist dem fakultativen Referendum unterstellt.
 
-Gebühr
+<sup>2</sup> Der Staatsrat ist mit dem Vollzug des vorliegenden Gesetzes beauftragt und bestimmt das Datum seines Inkrafttretens.
 
-Die Aufsichtskammer erhebt eine Entscheidgebühr gemäss dem Gesetz
-betreffend den Tarif der Kosten und Entschädigungen von Gerichts- oder
-Verwaltungsbehörden (TarG). Diese Gebühr ist jedoch nicht höher als die
-von einem Departement erhobene Gerichtsgebühr in einer nicht vermögensrechtlichen Verwaltungssache. *
-1
+# T1 Übergangsbestimmungen der Änderung vom 16.02.2017 \*
 
-Art. 15a * Missbräuchliche Anzeige
-Endet ein Verfahren damit, dass der Präsident der Aufsichtskammer verfügt, es einzustellen, und wurde das Verfahren aufgrund eines unüberlegten,
-verwerflichen oder streitsüchtigen Verhaltens des Anzeigers eröffnet, so
-kann dieser mit einer Busse von bis zu 5'000 Franken bestraft werden.
-1
+###### Art. T1-1 \*
 
-Art. 15b * Fähigkeit des Anwalts, Parteien zu vertreten
-Es liegt an der Behörde, die mit einer hängigen Angelegenheit befasst ist,
-zu prüfen, ob ein Anwalt in dieser Angelegenheit Parteien vertreten kann.
-1
+<sup>1</sup> Alle gegenteiligen oder anders lautenden Bestimmungen des Gesetzes über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden sind sistiert.
 
-Rechtsmittel können gemäss dem Verfahren, das für diese Angelegenheit
-gilt, eingelegt werden.
-2
+# T2 Übergangsbestimmungen der Änderungen vom 9. September 2021 \*
 
-Art. 15c * Berufsgeheimnis
-Mittels vorgängigem Entscheid kann die Aufsichtskammer oder das
-Kantonsgericht als Beschwerdeinstanz das Berufsgeheimnis des Anwalts für
-die Belange des Disziplinarverfahrens aufheben. *
-1
+###### Art. T2-1 \* Zulassungen zum Praktikum vor der Änderung vom 9. September 2021
 
-9
+<sup>1</sup> Zulassungen zum Praktikum, die vor Inkrafttreten dieser Änderung erteilt wurden, unterliegen dem bisherigen Recht.
 
-177.1
-Art. 15d * Zugang zu den Unterlagen
-Wenn kein überwiegendes öffentliches oder privates Interesse entgegensteht, können die Aufsichtskammer und das Kantonsgericht als Beschwerdeinstanz Unterlagen von Zivil-, Straf- und Verwaltungsverfahren einsehen,
-wenn sie diese brauchen, um ein Disziplinarverfahren durchzuführen. *
-1
+###### Art. T2-2 \* Frist für das Bestehen der Prüfung
 
-4 Schluss- und Übergangsbestimmungen
-Art. 16
+<sup>1</sup> Personen, die vor Inkrafttreten der Gesetzesänderung zum Praktikum zugelassen wurden, können während einer Übergangsfrist von 5 Jahren das alte Recht in Anspruch nehmen, um die Prüfung zu bestehen.
 
-Berufshaftpflichtversicherung
+# T3 Übergangsbestimmung der Änderung vom 16. November 2023 \*
 
-Eine mit Blick auf die Natur und Tragweite der Risiken genügende Berufshaftpflichtversicherung liegt vor, wenn die vom Anwalt abgeschlossene Haftpflichtversicherung mindestens eine Garantiesumme von einer Million Franken pro Schadenfall aufweist.
-1
+###### Art. T3-1 \* Verfahren betreffend die Fähigkeit des Anwalts, Parteien in Verwaltungsverfahren zu vertreten, vor der Änderung vom 16. November 2023
 
-Art. 17 *
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens der vorliegenden Änderung hängigen Verfahren betreffend die Fähigkeit des Anwalts, Parteien in Verwaltungsverfahren zu vertreten, unterstehen dem alten Recht.
 
-…
+CSW BO/Abl. 11/2001, 19/2002
 
-Art. 18
+# Änderungstabelle - Nach Beschluss
 
-Strafbestimmungen *
-
-1
-
-Mit Busse bis zu 20'000 Franken wird bestraft, wer: *
-
-a) * ohne Berechtigung den Anwaltsberuf ausübt;
-b) * die Berufsbezeichnung als Anwalt verwendet, ohne über ein Anwaltspatent zu verfügen oder gemäss den Artikeln 11 und 33 BGFA
-berechtigt zu sein, diese Berufsbezeichnung zu verwenden;
-c) * eine andere Berufsbezeichnung als Anwalt verwendet, ohne dazu in
-Anwendung der Artikel 11, 24, 27 Absatz 2 und 33 BGFA berechtigt zu
-sein;
-d) * zu Unrecht in seinen Geschäftsbeziehungen die Eintragung in das Anwaltsregister erwähnt.
-Das Departement entscheidet gemäss dem für administrative Strafentscheide anwendbaren Verfahren.
-2
-
-3
-
-Der Entscheid kann veröffentlicht werden.
-
-Art. 19
-
-Änderung des geltenden Rechts
-
-Die Artikel 33 und 34 Absatz 1 und 186 Buchstabe c der Zivilprozessordnung vom 24. März 1998 werden geändert.
-1
-
-10
-
-177.1
-Der Artikel 49 Ziffer 4 der Strafprozessordnung vom 2 Februar 1962 wird
-geändert.
-2
-
-Der Artikel 9 Absatz 4 der Ausführungsverordnung zur Gesetzgebung über
-Schuldbetreibung und Konkurs vom 18. September 1996 wird geändert.
-3
-
-Art. 20
-
-Aufhebung
-
-Alle dem vorliegenden Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere:
-1
-
-a)
-
-b)
-
-die Artikel 1 bis 26, 33 bis 40, 41 Absatz 1 und 2, 42 und 43 des Ge setzes über den Anwaltsberuf und den gerichtlichen und administrativen Rechtsbeistand vom 29. Januar 1988;
-das Ausführungsreglement zum Gesetz über den Anwaltsberuf und
-den gerichtlichen und administrativen Rechtsbeistand vom 14. Juni
-1989.
-
-Art. 21
-
-Gerichtlicher und administrativer Rechtsbeistand
-
-Die nicht aufgehobenen Bestimmungen des Gesetzes über den Anwaltsberuf und den gerichtlichen und administrativen Rechtsbeistand vom 29. Januar 1988 bleiben in folgender Form weiter bestehen: (s. GS/VS 177.7).
-1
-
-Art. 22
-
-Übergangsbestimmung
-
-Der ausserhalb des Kantons niedergelassene Anwalt mit allgemeiner Berufsausübungsbewilligung im Wallis muss auf Verlangen des Präsidenten
-der kantonalen Aufsichtsbehörde seine Eintragung im kantonalen Register,
-innert der Frist von 30 Tagen, verlangen. Bei unterlassenem Eintragungsgesuch innert dieser Frist, wird vermutet, dass er auf die Eintragung verzichtet;
-der Gegenbeweis ist zulässig.
-1
-
-Vor dem Inkrafttreten des vorliegenden Gesetzes eröffnete Verfahren werden nach neuem Recht weiterbehandelt.
-2
-
-Art. 23
-1
-
-Inkrafttreten
-
-Das vorliegende Gesetz ist dem fakultativen Referendum unterstellt.
-
-Der Staatsrat ist mit dem Vollzug des vorliegenden Gesetzes beauftragt
-und bestimmt das Datum seines Inkrafttretens.
-2
-
-11
-
-177.1
-T1 Übergangsbestimmungen der Änderung vom 16.02.2017 *
-Art. T1-1 *
-Alle gegenteiligen oder anders lautenden Bestimmungen des Gesetzes
-über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden sind sistiert.
-1
-
-T2 Übergangsbestimmungen der Änderungen vom 9.
-September 2021 *
-Art. T2-1 * Zulassungen zum Praktikum vor der Änderung vom 9. September 2021
-Zulassungen zum Praktikum, die vor Inkrafttreten dieser Änderung erteilt
-wurden, unterliegen dem bisherigen Recht.
-1
-
-Art. T2-2 * Frist für das Bestehen der Prüfung
-Personen, die vor Inkrafttreten der Gesetzesänderung zum Praktikum zugelassen wurden, können während einer Übergangsfrist von 5 Jahren das
-alte Recht in Anspruch nehmen, um die Prüfung zu bestehen.
-1
-
-12
-
-177.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-06.02.2001
-
-Inkrafttreten
-01.06.2002
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-09.11.2006
-
-01.07.2007
-
-Art. 10 Abs. 2
-
-geändert
-
-09.11.2006
-
-01.07.2007
-
-Art. 10 Abs. 2, a)
-
-aufgehoben
-
-09.11.2006
-
-01.07.2007
-
-Art. 10 Abs. 2, b)
-
-aufgehoben
-
-15.11.2013
-
-01.03.2014
-
-Art. 1 Abs. 1
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 1 Abs. 2
-
-aufgehoben
-
-15.11.2013
-
-01.03.2014
-
-Art. 3 Abs. 1
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 3 Abs. 1, b)
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 5 Abs. 1
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 5 Abs. 1, a)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 5 Abs. 1, b)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 5 Abs. 3
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 6 Abs. 2
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 6 Abs. 2, a)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 6 Abs. 2, b)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 6 Abs. 2, c)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 6 Abs. 3
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 8a
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 9
-
-Titel geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 10 Abs. 1, c)
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 10 Abs. 2
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 11 Abs. 1
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 11 Abs. 2
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 11 Abs. 3
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 11 Abs. 3, a)
-
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 11/2001,
-19/2002
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-
-13
-
-177.1
-Beschluss
-15.11.2013
-
-Inkrafttreten
-01.03.2014
-
-Element
-Art. 11 Abs. 3, b)
-
-Änderung
-aufgehoben
-
-15.11.2013
-
-01.03.2014
-
-Art. 11 Abs. 4
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 11 Abs. 4, a)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 11 Abs. 4, b)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 13 Abs. 2
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 13 Abs. 2, a)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 13 Abs. 2, b)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 13 Abs. 2, c)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 13 Abs. 2, d)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 13 Abs. 6
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 15 Abs. 1
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 15a
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 15b
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 15c
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 15d
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 18
-
-Titel geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 18 Abs. 1
-
-geändert
-
-15.11.2013
-
-01.03.2014
-
-Art. 18 Abs. 1, a)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 18 Abs. 1, b)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 18 Abs. 1, c)
-
-eingefügt
-
-15.11.2013
-
-01.03.2014
-
-Art. 18 Abs. 1, d)
-
-eingefügt
-
-16.02.2017
-16.02.2017
-16.02.2017
-16.02.2017
-09.05.2019
-
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2017
-01.03.2020
-
-Art. 7 Abs. 1
-Art. 11 Abs. 1
-Titel T1
-Art. T1-1
-Titel 1a
-
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-09.05.2019
-
-01.03.2020
-
-Art. 3
-
-Titel geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 1
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 1, a)
-
-aufgehoben
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 1, b)
-
-aufgehoben
-
-14
-
-Quelle Publikation
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 9/2017
-BO/Abl. 9/2017
-BO/Abl. 9/2017
-BO/Abl. 9/2017
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-
-177.1
-Beschluss
-09.05.2019
-
-Inkrafttreten
-01.03.2020
-
-Element
-Art. 3 Abs. 1, c)
-
-Änderung
-aufgehoben
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 1, d)
-
-aufgehoben
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 1, e)
-
-aufgehoben
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 1, f)
-
-aufgehoben
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 1bis
-
-eingefügt
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 2
-
-aufgehoben
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 2bis
-
-eingefügt
-
-09.05.2019
-
-01.03.2020
-
-Art. 3 Abs. 3
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 7 Abs. 1
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 10 Abs. 1, c)
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 11 Abs. 1
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Titel 3
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 13 Abs. 1
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 13 Abs. 1, b)
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 13 Abs. 3
-
-aufgehoben
-
-09.05.2019
-
-01.03.2020
-
-Art. 14 Abs. 2
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 14 Abs. 2, b)
-
-aufgehoben
-
-09.05.2019
-
-01.03.2020
-
-Art. 15c Abs. 1
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 15d Abs. 1
-
-geändert
-
-09.05.2019
-
-01.03.2020
-
-Art. 17
-
-aufgehoben
-
-09.09.2021
-
-07.01.2022
-
-Art. 3 Abs. 1 , f)
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Art. 3 Abs. 1 , g)
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Titel 1b
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. 3a
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. 3b
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. 3c
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. 5 Abs. 1, a)
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Art. 5 Abs. 3
-
-geändert
-
-bis
-
-bis
-
-Quelle Publikation
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-
-15
-
-177.1
-Beschluss
-09.09.2021
-
-Inkrafttreten
-07.01.2022
-
-Element
-Art. 5a
-
-Änderung
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. 8 Abs. 3
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Art. 11 Abs. 1
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Titel T2
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. T2-1
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. T2-2
-
-eingefügt
-
-16
-
-Quelle Publikation
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-
-177.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-06.02.2001
-
-Inkrafttreten
-01.06.2002
-
-Änderung
-Erstfassung
-
-Art. 1 Abs. 1
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 1 Abs. 2
-
-15.11.2013
-
-01.03.2014
-
-aufgehoben
-
-Titel 1a
-
-09.05.2019
-
-01.03.2020
-
-eingefügt
-
-Art. 3
-
-09.05.2019
-
-01.03.2020
-
-Titel geändert
-
-Art. 3 Abs. 1
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 3 Abs. 1
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Art. 3 Abs. 1, a)
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 3 Abs. 1, b)
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 3 Abs. 1, b)
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 3 Abs. 1, c)
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 3 Abs. 1, d)
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 3 Abs. 1, e)
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 3 Abs. 1, f)
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 3 Abs. 1
-
-09.05.2019
-
-01.03.2020
-
-eingefügt
-
-Art. 3 Abs. 1 , f)
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 3 Abs. 1bis, g)
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. 3 Abs. 2
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 3 Abs. 2bis
-
-09.05.2019
-
-01.03.2020
-
-eingefügt
-
-Art. 3 Abs. 3
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Titel 1b
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. 3a
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. 3b
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. 3c
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. 5 Abs. 1
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-bis
-
-bis
-
-Quelle Publikation
-BO/Abl. 11/2001,
-19/2002
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-BO/Abl. 48/2013,
-9/2014
-
-17
-
-177.1
-Element
-Art. 5 Abs. 1, a)
-
-Beschluss
-15.11.2013
-
-Inkrafttreten
-01.03.2014
-
-Änderung
-eingefügt
-
-Art. 5 Abs. 1, a)
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 5 Abs. 1, b)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 5 Abs. 3
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 5 Abs. 3
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 5a
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. 6 Abs. 2
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 6 Abs. 2, a)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 6 Abs. 2, b)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 6 Abs. 2, c)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 6 Abs. 3
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-
-16.02.2017
-09.05.2019
-
-01.03.2017
-01.03.2020
-
-geändert
-geändert
-
-Art. 8 Abs. 3
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 8a
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 9
-
-15.11.2013
-
-01.03.2014
-
-Titel geändert
-
-Art. 10 Abs. 1, c)
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 10 Abs. 1, c)
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Art. 10 Abs. 2
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
-Art. 10 Abs. 2
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 10 Abs. 2, a)
-
-09.11.2006
-
-01.07.2007
-
-aufgehoben
-
-Art. 10 Abs. 2, b)
-
-09.11.2006
-
-01.07.2007
-
-aufgehoben
-
-Art. 11 Abs. 1
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 11 Abs. 1
-Art. 11 Abs. 1
-
-16.02.2017
-09.05.2019
-
-01.03.2017
-01.03.2020
-
-geändert
-geändert
-
-Art. 11 Abs. 1
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 11 Abs. 2
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 11 Abs. 3
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 11 Abs. 3, a)
-
-15.11.2013
-
-01.03.2014
-
-aufgehoben
-
-18
-
-Quelle Publikation
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2022-005,
-2022-006
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 9/2017
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2022-005,
-2022-006
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 9/2017
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2022-005,
-2022-006
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-
-177.1
-Element
-Art. 11 Abs. 3, b)
-
-Beschluss
-15.11.2013
-
-Inkrafttreten
-01.03.2014
-
-Änderung
-aufgehoben
-
-Art. 11 Abs. 4
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 11 Abs. 4, a)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 11 Abs. 4, b)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Titel 3
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Art. 13 Abs. 1
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Art. 13 Abs. 1, b)
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Art. 13 Abs. 2
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 13 Abs. 2, a)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 13 Abs. 2, b)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 13 Abs. 2, c)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 13 Abs. 2, d)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 13 Abs. 3
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 13 Abs. 6
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 14 Abs. 2
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Art. 14 Abs. 2, b)
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 15 Abs. 1
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 15a
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 15b
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 15c
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 15c Abs. 1
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Art. 15d
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 15d Abs. 1
-
-09.05.2019
-
-01.03.2020
-
-geändert
-
-Art. 17
-
-09.05.2019
-
-01.03.2020
-
-aufgehoben
-
-Art. 18
-
-15.11.2013
-
-01.03.2014
-
-Titel geändert
-
-Art. 18 Abs. 1
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 18 Abs. 1, a)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Art. 18 Abs. 1, b)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Quelle Publikation
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-
-19
-
-177.1
-Element
-Art. 18 Abs. 1, c)
-
-Beschluss
-15.11.2013
-
-Inkrafttreten
-01.03.2014
-
-Änderung
-eingefügt
-
-Art. 18 Abs. 1, d)
-
-15.11.2013
-
-01.03.2014
-
-eingefügt
-
-Titel T1
-Art. T1-1
-Titel T2
-
-16.02.2017
-16.02.2017
-09.09.2021
-
-01.03.2017
-01.03.2017
-07.01.2022
-
-eingefügt
-eingefügt
-eingefügt
-
-Art. T2-1
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. T2-2
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-20
-
-Quelle Publikation
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 9/2017
-BO/Abl. 9/2017
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 06.02.2001 | 01.06.2002 | Erlass | Erstfassung | BO/Abl. 11/2001, 19/2002 |
+| 09.11.2006 | 01.07.2007 | Art. 10 Abs. 2 | geändert | BO/Abl. 48/2006, 22/2007 |
+| 09.11.2006 | 01.07.2007 | Art. 10 Abs. 2, a) | aufgehoben | BO/Abl. 48/2006, 22/2007 |
+| 09.11.2006 | 01.07.2007 | Art. 10 Abs. 2, b) | aufgehoben | BO/Abl. 48/2006, 22/2007 |
+| 15.11.2013 | 01.03.2014 | Art. 1 Abs. 1 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 1 Abs. 2 | aufgehoben | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 3 Abs. 1 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 3 Abs. 1, b) | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 5 Abs. 1 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 5 Abs. 1, a) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 5 Abs. 1, b) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 5 Abs. 3 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 6 Abs. 2 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 6 Abs. 2, a) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 6 Abs. 2, b) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 6 Abs. 2, c) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 6 Abs. 3 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 8a | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 9 | Titel geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 10 Abs. 1, c) | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 10 Abs. 2 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 11 Abs. 1 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 11 Abs. 2 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 11 Abs. 3 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 11 Abs. 3, a) | aufgehoben | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 11 Abs. 3, b) | aufgehoben | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 11 Abs. 4 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 11 Abs. 4, a) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 11 Abs. 4, b) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 13 Abs. 2 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 13 Abs. 2, a) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 13 Abs. 2, b) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 13 Abs. 2, c) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 13 Abs. 2, d) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 13 Abs. 6 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 15 Abs. 1 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 15a | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 15b | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 15c | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 15d | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 18 | Titel geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 18 Abs. 1 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 18 Abs. 1, a) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 18 Abs. 1, b) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 18 Abs. 1, c) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 15.11.2013 | 01.03.2014 | Art. 18 Abs. 1, d) | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| 16.02.2017 | 01.03.2017 | Art. 7 Abs. 1 | geändert | BO/Abl. 9/2017 |
+| 16.02.2017 | 01.03.2017 | Art. 11 Abs. 1 | geändert | BO/Abl. 9/2017 |
+| 16.02.2017 | 01.03.2017 | Titel T1 | eingefügt | BO/Abl. 9/2017 |
+| 16.02.2017 | 01.03.2017 | Art. T1-1 | eingefügt | BO/Abl. 9/2017 |
+| 09.05.2019 | 01.03.2020 | Titel 1a | eingefügt | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 | Titel geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 1 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 1, a) | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 1, b) | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 1, c) | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 1, d) | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 1, e) | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 1, f) | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 2 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 3 Abs. 3 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 7 Abs. 1 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 10 Abs. 1, c) | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 11 Abs. 1 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Titel 3 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 13 Abs. 1 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 13 Abs. 1, b) | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 13 Abs. 3 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 14 Abs. 2 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 14 Abs. 2, b) | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 15c Abs. 1 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 15d Abs. 1 | geändert | RO/AGS 2019-077, 2019-078 |
+| 09.05.2019 | 01.03.2020 | Art. 17 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.09.2021 | 07.01.2022 | Art. 3 Abs. 1<sup>bis</sup>, f) | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 3 Abs. 1<sup>bis</sup>, g) | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Titel 1b | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 3a | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 3b | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 3c | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 5 Abs. 3 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 5a | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 8 Abs. 3 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 11 Abs. 1 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Titel T2 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T2-1 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T2-2 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 16.11.2023 | 01.06.2024 | Art. 3 Abs. 1<sup>bis</sup>, e<sup>bis</sup>) | eingefügt | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 Abs. 2, a) | geändert | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 Abs. 2, b) | geändert | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 Abs. 2, c) | geändert | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 15b Abs. 1 | geändert | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Titel T3 | eingefügt | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. T3-1 | eingefügt | RO/AGS 2024-053 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 06.02.2001 | 01.06.2002 | Erstfassung | BO/Abl. 11/2001, 19/2002 |
+| Art. 1 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 1 Abs. 2 | 15.11.2013 | 01.03.2014 | aufgehoben | BO/Abl. 48/2013, 9/2014 |
+| Titel 1a | 09.05.2019 | 01.03.2020 | eingefügt | RO/AGS 2019-077, 2019-078 |
+| Art. 3 | 09.05.2019 | 01.03.2020 | Titel geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 3 Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1, a) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1, b) | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 3 Abs. 1, b) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1, c) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1, d) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1, e) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1, f) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1<sup>bis</sup> | 09.05.2019 | 01.03.2020 | eingefügt | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1<sup>bis</sup>, e<sup>bis</sup>) | 16.11.2023 | 01.06.2024 | eingefügt | RO/AGS 2024-053 |
+| Art. 3 Abs. 1<sup>bis</sup>, f) | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 3 Abs. 1<sup>bis</sup>, g) | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 3 Abs. 2 | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 2<sup>bis</sup> | 09.05.2019 | 01.03.2020 | eingefügt | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 3 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Titel 1b | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 3a | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 3b | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 3c | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 5 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 5 Abs. 1, a) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 5 Abs. 1, a) | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 5 Abs. 1, b) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 5 Abs. 3 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 5 Abs. 3 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 5a | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 6 Abs. 2 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 Abs. 2, a) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 Abs. 2, a) | 16.11.2023 | 01.06.2024 | geändert | RO/AGS 2024-053 |
+| Art. 6 Abs. 2, b) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 Abs. 2, b) | 16.11.2023 | 01.06.2024 | geändert | RO/AGS 2024-053 |
+| Art. 6 Abs. 2, c) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 Abs. 2, c) | 16.11.2023 | 01.06.2024 | geändert | RO/AGS 2024-053 |
+| Art. 6 Abs. 3 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 7 Abs. 1 | 16.02.2017 | 01.03.2017 | geändert | BO/Abl. 9/2017 |
+| Art. 7 Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 8 Abs. 3 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 8a | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 9 | 15.11.2013 | 01.03.2014 | Titel geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 10 Abs. 1, c) | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 10 Abs. 1, c) | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 10 Abs. 2 | 09.11.2006 | 01.07.2007 | geändert | BO/Abl. 48/2006, 22/2007 |
+| Art. 10 Abs. 2 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 10 Abs. 2, a) | 09.11.2006 | 01.07.2007 | aufgehoben | BO/Abl. 48/2006, 22/2007 |
+| Art. 10 Abs. 2, b) | 09.11.2006 | 01.07.2007 | aufgehoben | BO/Abl. 48/2006, 22/2007 |
+| Art. 11 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 11 Abs. 1 | 16.02.2017 | 01.03.2017 | geändert | BO/Abl. 9/2017 |
+| Art. 11 Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 11 Abs. 1 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 11 Abs. 2 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 11 Abs. 3 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 11 Abs. 3, a) | 15.11.2013 | 01.03.2014 | aufgehoben | BO/Abl. 48/2013, 9/2014 |
+| Art. 11 Abs. 3, b) | 15.11.2013 | 01.03.2014 | aufgehoben | BO/Abl. 48/2013, 9/2014 |
+| Art. 11 Abs. 4 | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 11 Abs. 4, a) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 11 Abs. 4, b) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Titel 3 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 13 Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 13 Abs. 1, b) | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 13 Abs. 2 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 13 Abs. 2, a) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 13 Abs. 2, b) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 13 Abs. 2, c) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 13 Abs. 2, d) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 13 Abs. 3 | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 13 Abs. 6 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 14 Abs. 2 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 14 Abs. 2, b) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 15 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 15a | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 15b | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 15b Abs. 1 | 16.11.2023 | 01.06.2024 | geändert | RO/AGS 2024-053 |
+| Art. 15c | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 15c Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 15d | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 15d Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 17 | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| Art. 18 | 15.11.2013 | 01.03.2014 | Titel geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 18 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 18 Abs. 1, a) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 18 Abs. 1, b) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 18 Abs. 1, c) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 18 Abs. 1, d) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Titel T1 | 16.02.2017 | 01.03.2017 | eingefügt | BO/Abl. 9/2017 |
+| Art. T1-1 | 16.02.2017 | 01.03.2017 | eingefügt | BO/Abl. 9/2017 |
+| Titel T2 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. T2-1 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. T2-2 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Titel T3 | 16.11.2023 | 01.06.2024 | eingefügt | RO/AGS 2024-053 |
+| Art. T3-1 | 16.11.2023 | 01.06.2024 | eingefügt | RO/AGS 2024-053 |
