@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2024-03-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/2/versions/2478/show_as_json"
+version: "2024-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/2/versions/2483/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.03.2024)
+Vom 06.07.2017 (Stand 01.06.2024)
 
 Der Regierungsrat,
 
@@ -1306,6 +1306,7 @@ erlässt:
 - b. Staatsanwaltschaft: 250 Fr./Monat;
 - c. Umwelt und Energie: 200 Fr./Monat;
 - d. \* Wildhüter: 200 Fr./Monat für Pikettentschädigung, 200 Fr./Monat für Nacht- und Sonntagsarbeit;
+- d1. \* Fischereiaufseher: 120 Fr./Monat für Nacht- und Sonntagsarbeit;
 - e. Winterpikett Strassenunterhalt: 21 Fr./Tag;
 - f. Bereitschaftsdienst Lawinenzentrale (für die Monate November bis April): 200 Fr./Monat;
 - g. Gefängnisaufsicht: 21 Fr./Tag;
@@ -1436,6 +1437,7 @@ SBE 2017 12
 | 20.02.2024 | 01.03.2024 | Art. A1-2 Abs. 1, d. | geändert | SBE 2024 06 |
 | 20.02.2024 | 01.03.2024 | Titel A2. | eingefügt | SBE 2024 06 |
 | 20.02.2024 | 01.03.2024 | Art. A2-1 | eingefügt | SBE 2024 06 |
+| 30.04.2024 | 01.06.2024 | Art. A1-2 Abs. 1, d1. | eingefügt | SBE 2024 08 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1539,6 +1541,7 @@ SBE 2017 12
 | Art. A1-1 Abs. 1, a., 3. | 10.12.2019 | 01.01.2020 | eingefügt | SBE 2019 39 |
 | Art. A1-1 Abs. 1, c. | 20.02.2024 | 01.03.2024 | aufgehoben | SBE 2024 06 |
 | Art. A1-2 Abs. 1, d. | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
+| Art. A1-2 Abs. 1, d1. | 30.04.2024 | 01.06.2024 | eingefügt | SBE 2024 08 |
 | Titel A2. | 20.02.2024 | 01.03.2024 | eingefügt | SBE 2024 06 |
 | Art. A2-1 | 20.02.2024 | 01.03.2024 | eingefügt | SBE 2024 06 |
 
