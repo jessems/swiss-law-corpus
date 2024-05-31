@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20220101/it/xml/fedlex-data-admin-ch-eli-cc-48-425_437_457-20220101-it-xml-4.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20240601/it/xml/fedlex-data-admin-ch-eli-cc-48-425_437_457-20240601-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>sulle bevande distillate
 
-(Legge sull’alcool, LAlc)**[^1]**
+(Legge sull’alcool, LAlc)[^1]
 
-del 21 giugno 1932 (Stato 1° gennaio 2022)
+del 21 giugno 1932 (Stato 1° giugno 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -167,7 +167,7 @@ Le concessioni che non prevedono un diritto di presa in consegna sono accordate:
 
 <sup>3</sup> I prezzi delle bevande distillate che l’UDSC prende in consegna per assorbire le eccedenze del mercato sono fissati secondo le quantità. Essi devono essere inferiori a quelli fissati secondo il capoverso 2.[^20]
 
-<sup>4</sup> e <sup>5</sup> ...[^21]
+<sup>4 e <sup>5</sup></sup> ...[^21]
 
 <sup>6</sup> Il prezzo pagato alle distillerie industriali e alle fabbriche d’alcool deve, di regola, corrispondere al prezzo medio di costo dell’etanolo della stessa qualità importato dall’UDSC. Per fissare questo prezzo, si potrà tenere equamente conto delle spese effettive di produzione, comprendendo l’interesse e l’ammortamento del capitale investito.[^22]
 
@@ -486,7 +486,7 @@ Il titolare dell’autorizzazione d’impiego può:
 
 <sup>3bis</sup> ...[^71]
 
-<sup>4</sup> e <sup>5</sup> ...[^72]
+<sup>4 e <sup>5</sup></sup> ...[^72]
 
 ###### Art. 40a[^73]
 
@@ -571,7 +571,7 @@ La pubblicità per le bevande distillate è vietata:
 
 L’UDSC promuove il coordinamento fra i Cantoni nel disciplinamento del commercio al minuto.
 
-# Capo quintoa: Altri provvedimenti per diminuire il consumo delle bevande distillate[^82]
+# Capo quinto a: Altri provvedimenti per diminuire il consumo delle bevande distillate[^82]
 
 ###### Art. 43a[^83]
 
@@ -605,7 +605,7 @@ L’UDSC promuove il coordinamento fra i Cantoni nel disciplinamento del commerc
 
 <sup>3</sup> Il Consiglio federale sottopone ogni tre anni all’Assemblea federale un rapporto sull’impiego delle quote cantonali.
 
-# Capo sestoa: Pegno fiscale[^86]
+# Capo sesto a: Pegno fiscale[^86]
 
 ## I. Diritto di pegno fiscale
 
@@ -897,7 +897,7 @@ LʼUDSC può esigere garanzie per le imposte e altri crediti pecuniari, anche se
 
 <sup>2</sup> Se, per errore, una tassa dovuta non è stata determinata o lo è stata insufficientemente, l’UDSC può rivendicarne l’intero ammontare o la differenza dal contribuente entro il termine di un anno dal giorno in cui si è verificato l’obbligo del pagamento o in cui è stata determinata la tassa. L’UDSC può rivendicare, entro il termine di un anno, anche le somme rimborsate in più.
 
-<sup>3</sup> L’UDSC può prorogare il termine di pagamento o condonare in tutto o in parte la tassa o la multa od ammenda, allorchè la riscossione costituirebbe, date le particolari circostanze, un eccessivo aggravio per il contribuente.
+<sup>3</sup> L’UDSC può prorogare il termine di pagamento o condonare in tutto o in parte la tassa o la multa od ammenda, allorché la riscossione costituirebbe, date le particolari circostanze, un eccessivo aggravio per il contribuente.
 
 <sup>4</sup> Essa può parimente accordare una proroga per il pagamento dell’imposta sulle specialità, affine di tener conto delle condizioni di vendita di questi prodotti.
 
@@ -917,29 +917,17 @@ LʼUDSC può esigere garanzie per le imposte e altri crediti pecuniari, anche se
 
 <sup>2</sup> A questo scopo, il Dipartimento federale delle finanze sottopone al Consiglio federale delle proposte ed esegue le risoluzioni prese.[^128] Esso invigila la gestione dell’UDSC e prende i provvedimenti e le decisioni che gli sono riservati dalla presente legge.
 
-### 2. RFA
+### 2. UDSC e Ufficio federale dell’agricoltura
 
-###### Art. 71
+###### Art. 71[^129]
 
-<sup>1</sup> La gestione degli affari attinenti all’esecuzione della legislazione sull’alcool è affidata alla RFA. Questa ha la personalità giuridica.
+<sup>1</sup> All’UDSC è affidata la gestione degli affari attinenti all’esecuzione della legislazione sull’alcool.
 
-<sup>1bis</sup> La gestione degli affari attinenti alla valorizzazione analcolica delle materie prime distillabili è affidata all’Ufficio federale dell’agricoltura.[^129]
-
-<sup>2</sup> I funzionari e gli impiegati della RFA sono sottoposti all’ordinamento dei funzionari del 30 giugno 1927[^130].[^131]
-
-<sup>3</sup> La RFA tiene una contabilità indipendente. La Confederazione le anticipa le somme necessarie all’esecuzione della presente legge.[^132]
-
-<sup>4</sup> La RFA è esentata da qualsiasi imposta federale, cantonale e comunale, eccetto che si tratti d’imposta su beni immobili non destinati direttamente all’esercizio.
-
-<sup>5</sup> ...[^133]
-
-<sup>6</sup> La RFA istituisce degli uffici locali di vigilanza che controllano le distillerie sottoposte a concessione e sorvegliano le distillerie domestiche, prendono consegna o coadiuvano alla consegna delle bevande distillate, determinano e riscuotono le imposte sulle specialità. Il Consiglio federale delimita le competenze e la responsabilità di questi uffici e fissa l’indennità alla quale hanno diritto per l’esercizio delle loro funzioni. Queste spese sono a carico della Regìa.
-
-<sup>7</sup> ...[^134]
+<sup>2</sup> All’Ufficio federale dell’agricoltura è affidata la gestione degli affari attinenti alla valorizzazione analcolica delle materie prime distillabili.
 
 ### 3. Registro dellʼetanolo
 
-###### Art. 72[^135]
+###### Art. 72[^130]
 
 L’UDSC tiene un registro pubblico dei titolari di un’autorizzazione ai sensi degli articoli 32 e 34.
 
@@ -947,13 +935,13 @@ L’UDSC tiene un registro pubblico dei titolari di un’autorizzazione ai sensi
 
 ###### Art. 73
 
-<sup>1</sup> Il Consiglio federale può delegare l’esercizio di certe funzioni ad altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere versato dall’UDSC. ... [^136]. [^137]
+<sup>1</sup> Il Consiglio federale può delegare l’esercizio di certe funzioni ad altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere versato dall’UDSC. ... [^131]. [^132]
 
 <sup>2</sup> Inoltre, gli uffici della Confederazione, dei Cantoni, dei distretti o circoli e dei Comuni, devono, nel limite delle loro attribuzioni, coadiuvare l’UDSC. In particolare, essi devono denunciargli le contravvenzioni di cui avessero ufficialmente conoscenza e aiutarla ad accertare i fatti e a perseguire i colpevoli.
 
 ## II. ...
 
-###### Art. 74[^138]
+###### Art. 74[^133]
 
 ## III. Segreto d’ufficio
 
@@ -967,31 +955,35 @@ I funzionari e impiegati federali nonché tutte le altre persone incaricate dell
 
 ###### Art. 76
 
-<sup>1</sup> Tutti i diritti e gli obblighi derivanti dalla legislazione sull’alcool sono retti dalle disposizioni della presente legge. ...[^139]
+<sup>1</sup> Tutti i diritti e gli obblighi derivanti dalla legislazione sull’alcool sono retti dalle disposizioni della presente legge. ...[^134]
 
-<sup>2</sup> I rapporti di diritto derivanti dall’applicazione dell’articolo 18 della legge federale del 23 dicembre 1886[^140] sulle bevande spiritose e dall’assegnazione d’indennità globali alle distillerie concessionarie continueranno ad avere vigore.
+<sup>2</sup> I rapporti di diritto derivanti dall’applicazione dell’articolo 18 della legge federale del 23 dicembre 1886[^135] sulle bevande spiritose e dall’assegnazione d’indennità globali alle distillerie concessionarie continueranno ad avere vigore.
 
-<sup>3</sup> Dal giorno dell’entrata in vigore della presente legge, le autorità eserciteranno le loro mansioni secondo le disposizioni della legge stessa. ...[^141]
+<sup>3</sup> Dal giorno dell’entrata in vigore della presente legge, le autorità eserciteranno le loro mansioni secondo le disposizioni della legge stessa. ...[^136]
 
-<sup>4</sup> Al momento dell’entrata in vigore della presente legge, le riserve disponibili della RFA, il cui ammontare sarà fissato mediante decreto federale, dovranno essere ripartite fra i Cantoni in conformità dell’articolo 22 della legge federale del 29 giugno 1900[^142] sulle bevande spiritose. La somma restante servirà come fondo d’esercizio della RFA.
+<sup>4</sup> Al momento dell’entrata in vigore della presente legge, le riserve disponibili della Regìa federale degli alcool (RFA), il cui ammontare sarà fissato mediante decreto federale, dovranno essere ripartite fra i Cantoni in conformità dell’articolo 22 della legge federale del 29 giugno 1900[^137] sulle bevande spiritose. La somma restante servirà come fondo d’esercizio della RFA.
 
-## Ia. Disposizioni transitorie della revisione del <br>4 ottobre 1996
+## Ia. Disposizioni transitorie della revisione del 4 ottobre 1996
 
-###### Art. 76a[^143]
+###### Art. 76a[^138]
 
 <sup>1</sup> Fino all’entrata in vigore di un’aliquota d’imposta unica applicabile alle bevande distillate prodotte nel Paese, il Consiglio federale può fissare per l’acquavite di frutta a granelli un’aliquota d’imposta superiore a quella per l’acquavite di specialità.
 
 <sup>2</sup> Fino all’entrata in vigore di un’aliquota d’imposta unica applicabile alle bevande distillate indigene ed estere, il Consiglio federale può fissare per l’alcool venduto dalla RFA e destinato all’uso come bevanda o alla fabbricazione di generi voluttuari, un’aliquota d’imposta superiore a quella per l’acquavite di specialità.
 
-## Ib. Disposizioni transitorie della modifica del 30 settembre 2016
+## Ib . Disposizioni transitorie della modifica del 30 settembre 2016
 
-### 1. ...
+### 1. Scioglimento della RFA
 
-###### Art. 76b[^144]
+###### Art. 76b[^139]
+
+<sup>1</sup> La RFA è sciolta. La sua personalità giuridica si estingue.
+
+<sup>2</sup> Con l’estinzione della personalità giuridica della RFA, tutti i suoi diritti e i suoi obblighi, nonché i relativi contratti, sono trasferiti alla Confederazione.
 
 ### 2. Privatizzazione del centro di profitto Alcosuisse della RFA
 
-###### Art. 76c[^145]
+###### Art. 76c[^140]
 
 <sup>1</sup> Il Consiglio federale trasferisce in «alcosuisse SA» le parti della RFA aggregate al centro di profitto e vende la partecipazione della RFA in «alcosuisse SA» al più tardi 18 mesi dopo il trasferimento.
 
@@ -1005,7 +997,7 @@ Il Consiglio federale disciplina i dettagli e adotta le decisioni necessarie per
 - d. approva, con l’entrata in vigore dell’articolo 76*b*, la chiusura dei conti e l’ultimo rapporto di gestione della RFA, disciplina il trasferimento alla Confederazione dei rimanenti diritti e obblighi e dei relativi contratti e adegua il consuntivo della Confederazione;
 - e. può trasferire direttamente a terzi i valori patrimoniali che non sono trasferiti in «alcosuisse SA».
 
-<sup>3</sup> Le disposizioni della legge del 3 ottobre 2003[^146] sulla fusione non si applicano al trasferimento di cui al capoverso 1. I rapporti di diritto privato interessati dal trasferimento non sono modificati.
+<sup>3</sup> Le disposizioni della legge del 3 ottobre 2003[^141] sulla fusione non si applicano al trasferimento di cui al capoverso 1. I rapporti di diritto privato interessati dal trasferimento non sono modificati.
 
 <sup>4</sup> I negozi giuridici secondo i capoversi 1 e 2 lettera e nonché secondo l’articolo 76*b* capoverso 2 sono esentati da qualsiasi imposta diretta e indiretta della Confederazione, dei Cantoni e dei Comuni.
 
@@ -1015,13 +1007,13 @@ Il Consiglio federale disciplina i dettagli e adotta le decisioni necessarie per
 
 ### 3. Trasformazione dei rapporti di lavoro di diritto pubblico in rapporti di lavoro di dritto privato
 
-###### Art. 76d[^147]
+###### Art. 76d[^142]
 
 <sup>1</sup> I rapporti di lavoro di diritto pubblico del personale del centro di profitto sono trasferiti in «alcosuisse SA» il giorno in cui l’azienda è rilevata, se in tale momento non risultano disdetti. Sono trasformati in rapporti di lavoro di diritto privato e sottostanno alle disposizioni sul personale applicabili al nuovo datore di lavoro.
 
 <sup>2</sup> Durante un anno dal rilevamento dell’azienda il diritto al salario precedente è garantito. Il nuovo datore di lavoro può risolvere i nuovi contratti di lavoro al più presto dopo un anno.
 
-<sup>3</sup> Gli anni di servizio prestati ininterrottamente presso la RFA e le unità amministrative secondo l’articolo 2 capoverso 1 lettera a della legge del 24 marzo 2000[^148] sul personale federale prima del trasferimento del rapporto di lavoro sono computati.
+<sup>3</sup> Gli anni di servizio prestati ininterrottamente presso la RFA e le unità amministrative secondo l’articolo 2 capoverso 1 lettera a della legge del 24 marzo 2000[^143] sul personale federale prima del trasferimento del rapporto di lavoro sono computati.
 
 <sup>4</sup> Gli altri rapporti di lavoro di diritto pubblico non risolti al momento dell’estinzione della personalità giuridica della RFA sono trasferiti all’unità amministrativa della Confederazione che li rileva.
 
@@ -1029,13 +1021,13 @@ Il Consiglio federale disciplina i dettagli e adotta le decisioni necessarie per
 
 ### 4. Beneficiari di rendite del centro di profitto Alcosuisse della RFA
 
-###### Art. 76e[^149]
+###### Art. 76e[^144]
 
 Il Consiglio federale ha la facoltà di finanziare mediante il patrimonio della RFA gli obblighi del datore di lavoro nei confronti dei beneficiari di rendite del centro di profitto che hanno diritto a prestazioni della cassa di previdenza della Confederazione, se l’istituto di previdenza di «alcosuisse SA» non riprende i beneficiari di rendite o se la loro permanenza nella cassa di previdenza della Confederazione è nell’interesse finanziario della Confederazione.
 
 ## II. Adeguamento delle licenze per utilizzare etanolo esente dall’onere fiscale secondo il diritto anteriore
 
-###### Art. 76f[^150]
+###### Art. 76f[^145]
 
 <sup>1</sup> I titolari di una licenza per utilizzare etanolo esente dall’onere fiscale secondo il diritto anteriore devono richiedere all’UDSC una nuova autorizzazione d’impiego al più tardi tre mesi dopo l’entrata in vigore della modifica del 30 settembre 2016.
 
@@ -1043,19 +1035,19 @@ Il Consiglio federale ha la facoltà di finanziare mediante il patrimonio della 
 
 ## III. Diritto applicabile ai procedimenti in corso
 
-###### Art. 77[^151]
+###### Art. 77[^146]
 
 <sup>1</sup> Nell’ambito della procedura di ricorso, i procedimenti pendenti al momento dell’entrata in vigore della modifica del 30 settembre 2016 che hanno per oggetto la fissazione dell’imposta e alla base dei quali vi è una decisione pronunciata in virtù del diritto anteriore sono portati a termine secondo il diritto anteriore.
 
 <sup>2</sup> Alle altre procedure di ricorso si applica il nuovo diritto.
 
-## IV. Entrata in vigore ed esecuzione[^152]
+## IV. Entrata in vigore ed esecuzione[^147]
 
 ###### Art. 78
 
 Il Consiglio federale fissa il giorno dell’entrata in vigore della presente legge. Esso emana le disposizioni esecutive necessarie.
 
-Data dell’entrata in vigore: 1° gennaio 1933[^153]
+Data dell’entrata in vigore: 1° gennaio 1933[^148]
 
 [^1]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
 [^2]: RS 101
@@ -1185,28 +1177,23 @@ Data dell’entrata in vigore: 1° gennaio 1933[^153]
 [^126]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329).
 [^127]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329).
 [^128]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329).
-[^129]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329).
-[^130]: [CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853, 2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1).
-[^131]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329).
-[^132]: Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-[^133]: Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio delle poste, con effetto dal 1° nov. 1967 (RU 1967 1527; FF 1966 I 811).
-[^134]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329).
-[^135]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
-[^136]: Per. abrogato dal n. II 13 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^137]: Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970 (RU 1970 529; FF 1969 I 711).
-[^138]: Abrogato dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1).
-[^139]: Disp. trans. priva d’oggetto.
-[^140]: [RU 10 60. RU 18 291 art. 31]
-[^141]: Disp. trans. priva d’oggetto.
-[^142]: [RU 18 291, 23 632. RS 680 art. 77]
-[^143]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329).
-[^144]: Entra in vigore in un secondo tempo.
-[^145]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217).
-[^146]: RS 221.301
-[^147]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217).
-[^148]: RS 172.220.1
-[^149]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217).
-[^150]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
-[^151]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
-[^152]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
-[^153]: Art. 160 del RE del 19 dic. 1932 [CS 6 892].
+[^129]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° giu. 2024 (RU 2017 777, 2024 128; FF 2016 3217).
+[^130]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
+[^131]: Per. abrogato dal n. II 13 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^132]: Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970 (RU 1970 529; FF 1969 I 711).
+[^133]: Abrogato dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1).
+[^134]: Disp. trans. priva d’oggetto.
+[^135]: [RU 10 60. RU 18 291 art. 31]
+[^136]: Disp. trans. priva d’oggetto.
+[^137]: [RU 18 291, 23 632. RS 680 art. 77]
+[^138]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379; FF 1996 I 329).
+[^139]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° giu. 2024 (RU 2017 777, 2024 128; FF 2016 3217).
+[^140]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217).
+[^141]: RS 221.301
+[^142]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217).
+[^143]: RS 172.220.1
+[^144]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777; FF 2016 3217).
+[^145]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
+[^146]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
+[^147]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 777 5159; FF 2016 3217).
+[^148]: Art. 160 del RE del 19 dic. 1932 [CS 6 892].
