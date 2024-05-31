@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.300"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/3356/show_as_json"
+version: "2024-06-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/3413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1806"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EG ZGB)
 
-Vom 27.06.2017 (Stand 01.01.2024)
+Vom 27.06.2017 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -381,6 +381,8 @@ beschliesst:
 
 <sup>2</sup> Sie informiert weitere Amtsstellen und Behörden gemäss Absatz 1, soweit dies zur Erfüllung deren gesetzlicher Aufgaben erforderlich ist.
 
+<sup>3</sup> Stehen keine überwiegenden Interessen entgegen, gewährt die Kindes- und Erwachsenenschutzbehörde der Kantonspolizei auf begründetes Gesuch hin Einsicht in Entscheide, Gutachten und weitere Unterlagen eines Verfahrens, soweit dies zur Erfüllung deren Aufgaben im Bereich des Bedrohungsmanagements gemäss § 3 Abs. 1 lit. m des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^13] erforderlich ist. \*
+
 ###### § 41 r) Rechtsmittelinstanz
 
 <sup>1</sup> Das Obergericht (Zivilgericht) beurteilt unter Vorbehalt von § 59 Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde.
@@ -574,7 +576,7 @@ beschliesst:
 
 <sup>2</sup> Bei widerrechtlichen Handlungen einer von einer Gemeinde oder einem Gemeindeverband angestellten oder beauftragten Person oder weiteren Stelle kann der Kanton auch dann Rückgriff auf das betroffene Gemeinwesen nehmen, wenn die Person oder weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Gemeinwesens auf die Person oder weitere Stelle richtet sich nach kantonalem Haftungsrecht.
 
-<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^13] sind Rückgriffsansprüche beim Obergericht (Verwaltungsgericht) geltend zu machen.
+<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^14] sind Rückgriffsansprüche beim Obergericht (Verwaltungsgericht) geltend zu machen.
 
 ###### § 65 Interkantonale Zuständigkeitskonflikte
 
@@ -748,7 +750,7 @@ beschliesst:
 
 ###### § 90 Kauf und Tausch a) Mängelrüge beim Viehhandel
 
-<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ordnet auf Gesuch bei einer Mängelrüge im Viehhandel die Untersuchung des Tieres durch eine sachverständige Person an (Art. 202 OR[^14]).
+<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ordnet auf Gesuch bei einer Mängelrüge im Viehhandel die Untersuchung des Tieres durch eine sachverständige Person an (Art. 202 OR[^15]).
 
 ###### § 91 b) Verfahren bei Übersendung
 
@@ -756,7 +758,7 @@ beschliesst:
 
 ###### § 92 c) Freiwillige öffentliche Versteigerung
 
-<sup>1</sup> Urkundspersonen gemäss Beurkundungs- und Beglaubigungsgesetz (BeurG) vom 30. August 2011[^15] protokollieren freiwillige öffentliche Versteigerungen von Liegenschaften (Art. 229 Abs. 2 OR).
+<sup>1</sup> Urkundspersonen gemäss Beurkundungs- und Beglaubigungsgesetz (BeurG) vom 30. August 2011[^16] protokollieren freiwillige öffentliche Versteigerungen von Liegenschaften (Art. 229 Abs. 2 OR).
 
 <sup>2</sup> Die gesetzlichen Ausschliessungsgründe der Urkundsperson gemäss BeurG beziehen sich nur auf das Verhältnis zur veräussernden Person.
 
@@ -821,7 +823,7 @@ beschliesst:
 <sup>1</sup> Das Handelsregisteramt bewahrt die
 
 - a) auf den 31. Dezember 1987 abgeschlossenen Güterrechtsregister gemäss Art. 10e Schlusstitel ZGB und die Verzeichnisse gemäss den Art. 9e Abs. 1 und Art. 10b Abs. 1 Schlusstitel ZGB auf,
-- b) Erklärungen gemäss Art. 20 Abs. 1 des Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter, Fassung gemäss Ziff. II/1 des Bundesgesetzes vom 5. Oktober 1984[^16] auf.
+- b) Erklärungen gemäss Art. 20 Abs. 1 des Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter, Fassung gemäss Ziff. II/1 des Bundesgesetzes vom 5. Oktober 1984[^17] auf.
 
 ###### § 106 Pflanzen
 
@@ -905,6 +907,7 @@ Ommerli
 | 23.03.2021 | 01.01.2022 | § 103 Abs. 1 | geändert | 2021/12-11 |
 | 23.03.2021 | 01.01.2022 | § 103 Abs. 2 | aufgehoben | 2021/12-11 |
 | 27.06.2023 | 01.01.2024 | § 16 Abs. 1 | geändert | 2023/10-03 |
+| 12.12.2023 | 01.06.2024 | § 40 Abs. 3 | eingefügt | 2024/03-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -915,6 +918,7 @@ Ommerli
 | § 16 Abs. 1 | 27.06.2023 | 01.01.2024 | geändert | 2023/10-03 |
 | § 24 Abs. 1, lit. q) | 23.03.2021 | 01.01.2022 | geändert | 2021/12-12 |
 | § 30 Abs. 1, lit. d) | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 40 Abs. 3 | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 65a | 19.11.2019 | 01.01.2020 | eingefügt | 2019/7-18 |
 | § 103 Abs. 1 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-11 |
 | § 103 Abs. 2 | 23.03.2021 | 01.01.2022 | aufgehoben | 2021/12-11 |
@@ -931,7 +935,8 @@ Ommerli
 [^10]: SR 211.223.11
 [^11]: SR 831.101
 [^12]: SR 272
-[^13]: SAR 150.200
-[^14]: SR 220 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911
-[^15]: SAR 295.200
-[^16]: Bereinigte Sammlung, BS 2 737
+[^13]: SAR 531.200
+[^14]: SAR 150.200
+[^15]: SR 220 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911
+[^16]: SAR 295.200
+[^17]: Bereinigte Sammlung, BS 2 737
