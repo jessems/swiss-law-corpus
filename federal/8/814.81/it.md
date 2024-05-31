@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240101-it-xml-6.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240601-it-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell'utilizzazione di determina
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 1° gennaio 2024)
+del 18 maggio 2005 (Stato 1° giugno 2024)
 
 Il Consiglio federale svizzero,
 
@@ -91,7 +91,7 @@ Per i seguenti impieghi è necessaria lʼautorizzazione delle autorità sottoind
 | Impiego | Autorità che rilascia lʼautorizzazione |
 |---|---|
 | a. lʼimpiego a titolo professionale o commerciale di prodotti fitosanitari per la lotta contro i roditori (rodenticidi) a livello interaziendale o con lʼuso di macchine | autorità cantonale; per impieghi regionali e transregionali, dʼintesa con lʼUfficio federale della sicurezza alimentare e di veterinaria (USAV), lʼUfficio federale dellʼagricoltura (UFAG) e lʼUfficio federale dellʼambiente (UFAM) |
-| [tab]b.[^18] lo spruzzamento e lo spargimento di prodotti fitosanitari, biocidi e concimi dall’aria | Ufficio federale dell’aviazione civile d’intesa con l’Ufficio federale della sanità pubblica (UFSP), l’USAV, l’UFAG, la Segreteria di Stato dell’economia (SECO) e l’UFAM |
+| b.[^18] lo spruzzamento e lo spargimento di prodotti fitosanitari, biocidi e concimi dall’aria | Ufficio federale dell’aviazione civile d’intesa con l’Ufficio federale della sanità pubblica (UFSP), l’USAV, l’UFAG, la Segreteria di Stato dell’economia (SECO) e l’UFAM |
 | c. lʼimpiego di prodotti fitosanitari e di concimi nel bosco se essi non sono inclusi in unʼautorizzazione secondo le lettere a o b | autorità cantonale |
 
 ###### Art. 4a[^19] Impieghi non soggetti ad autorizzazione
@@ -476,7 +476,7 @@ Allegato 1.2
 - d. *Fenoli policlorurati e loro derivati*
   - – composti pentaclorofenossici;
   - – tetraclorofenoli (TeCP), i loro sali e i composti tetraclorofenossici.
-- c. *Bifenili, terfenili e naftaline alogenati*
+- e. *Bifenili, terfenili e naftaline alogenati*
   - – bifenili alogenati con formula C<sub>12</sub>H<sub>n</sub>X<sub>10-n</sub>;
   - X = alogeno, 0 ≤ n ≤ 9;
   - – terfenili alogenati con formula C<sub>18</sub>H<sub>n</sub>X<sub>14-n</sub>;
@@ -1719,7 +1719,8 @@ Allegato 1.13
 - b. 4-aminobifenile (n. CAS 92-67-1) e i suoi sali;
 - c. benzidina (n. CAS 92-87-5) e i suoi sali;
 - d. 4-nitrobifenile (n. CAS 92-93-3).
-- [tab] <sup>2</sup> Sono inoltre vietati l’immissione sul mercato e l’impiego di sostanze e preparati con un contenuto in massa di sostanze di cui al paragrafo 1 pari o superiore allo 0,1 per cento.
+
+<sup>2</sup> Sono inoltre vietati l’immissione sul mercato e l’impiego di sostanze e preparati con un contenuto in massa di sostanze di cui al paragrafo 1 pari o superiore allo 0,1 per cento.
 
 <sup>3</sup> Il colorante blu come pure le sostanze e i preparati con un contenuto in massa di colorante blu pari o superiore allo 0,1 per cento non possono essere immessi sul mercato o impiegati per colorare prodotti tessili o in pelle.
 
@@ -1891,7 +1892,7 @@ I divieti di cui al numero 1.2 non si applicano alla fabbricazione, all’immiss
 
 Sono considerate sostanze correlate dell’acido perfluoroesano sulfonico sotto forma dei suoi isomeri lineari o ramificati e dei suoi sali (PFHxS) le sostanze, compresi i polimeri con un gruppo perfluoroesilico lineare o ramificato con la formula C6F13 direttamente collegato a un atomo di zolfo come elemento strutturale, che vengono degradate a PFHxS.
 
-#### 2.2 Divieti
+### 2.2 Divieti
 
 <sup>1</sup> Sono vietati la fabbricazione, l’immissione sul mercato e l’impiego di:
 
@@ -1906,7 +1907,7 @@ Sono considerate sostanze correlate dell’acido perfluoroesano sulfonico sotto 
 - a. un contenuto in massa di PFHxS dello 0,0000025 per cento (25 ppb); o
 - b. un contenuto in massa della somma delle sostanze correlate del PFHxS dello 0,0001 per cento (1000 ppb).
 
-#### 2.3 Deroghe
+### 2.3 Deroghe
 
 I divieti di cui al numero 2.2 non si applicano alla fabbricazione, all’immissione sul mercato e agli impieghi a scopo di analisi e di ricerca.
 
@@ -1987,7 +1988,7 @@ I divieti di cui al numero 2.2 non si applicano alla fabbricazione, all’immiss
 
 Sull’imballaggio di preparati che rientrano nei divieti di cui al numero 4.2 devono figurare le seguenti diciture: «Solo per utilizzatori professionali» e «Letale se inalato».
 
-#### 5 Disposizioni transitorie
+## 5 Disposizioni transitorie
 
 <sup>1</sup> I divieti di cui al numero 1.2 capoverso 1 non si applicano fino al 1° aprile 2024 all’impiego di prodotti contenenti PFOS per l’abbattimento di nebbie per la cromatura dura (cromo VI) a carattere non decorativo utilizzati in sistemi a ciclo chiuso nonché alle sostanze e ai preparati per la loro fabbricazione se nella fabbricazione dei prodotti e nel loro impiego le emissioni di PFOS nell’ambiente sono limitate al minimo.
 
@@ -3379,7 +3380,7 @@ I compost e digestati presenti in un concime devono rispettare i valori limite d
 | Diossine (PCDD) e furani (PCDF) | 120 nanogrammi OMC<sub>2005</sub>-TEQ per chilogrammo di fosforo (P)<sup>3</sup> |
 | <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene.<sup>2</sup> Somma dei 7 isomeri secondo l’IRMM (Institute for Reference Materials and Measurements), IUPAC n<sup>.</sup> 28, 52, 101, 118, 138, 153 e 180<sup>3</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055. |  |
 
-### 2.2.2.3 Materiali di pirolisi e gassificazione (CMC 14)
+##### 2.2.2.3 Materiali di pirolisi e gassificazione (CMC 14)
 
 <sup>1</sup> Il tenore di inquinanti nei materiali di pirolisi e gassificazione non deve superare i seguenti valori limite:
 
@@ -3438,7 +3439,7 @@ I compost e digestati presenti in un concime devono rispettare i valori limite d
 
 <sup>2</sup> Sono vietati la loro utilizzazione su superfici coltivate a ortaggi e il deposito in fosse per il colaticcio; sono inoltre fatte salve le prescrizioni di cui al numero 3.3.
 
-## 3.2.4 Materiali di pirolisi
+#### 3.2.4 Materiali di pirolisi
 
 <sup>1</sup> È consentito spargere al massimo 1 tonnellata l’ettaro l’anno e 10 tonnellate l’ettaro nel corso di 20 anni di materiali di pirolisi e gassificazione.
 
@@ -3464,7 +3465,7 @@ I compost e digestati presenti in un concime devono rispettare i valori limite d
 
 #### 3.3.2 Deroghe
 
-<sup>1</sup> In deroga al divieto di cui al numero 3.3.1 capoverso 2, l’autorità cantonale può permettere che, in ogni periodo vegetativo, nella zona S2 di protezione delle acque sotterranee i concimi aziendali fluidi e i concimi ottenuti dal riciclaggio fluidi vengano sparsi fino a tre volte e a intervalli adeguati, per una quantità di 20 m<sup>3</sup> per ha al massimo se grazie alla configurazione del suolo è garantito che microrganismi patogeni non pervengano negli impianti di captazione o di ravvenamento delle acque sotterranee.
+<sup>1</sup> In deroga al divieto di cui al numero 3.3.1 capoverso 2, l’autorità cantonale può permettere che, in ogni periodo vegetativo, nella zona S2 di protezione delle acque sotterranee i concimi aziendali fluidi e i concimi ottenuti dal riciclaggio fluidi vengano sparsi fino a tre volte e a intervalli adeguati, per una quantità di 20 m<sup>3</sup> per ha al massimo se grazie alla configurazione del suolo è garantito che microrganismi
 
 <sup>2</sup> In deroga al divieto di cui al numero 3.3.1 capoverso 5 e fatto salvo il numero 3.3.1 capoversi 1–4, l’utilizzazione di concimi nel bosco e in una striscia larga tre metri lungo il suo margine può essere autorizzata (art. 4–6) al di fuori di zone di protezione delle acque sotterranee per:
 
@@ -4090,7 +4091,15 @@ I divieti di cui al numero 2.1 non si applicano:
 
 ## 4 Impiego
 
-Tranne che in caso di lotta contro gli incendi, è vietato immettere nell’ambiente i prodotti estinguenti che impoveriscono lo strato di ozono o che sono stabili nell’aria. Il divieto si applica in particolare a esercitazioni e prove.
+### 4.1 Divieti
+
+<sup>1</sup> È vietato l’impiego di prodotti estinguenti che impoveriscono lo strato di ozono.
+
+<sup>2</sup> È vietato utilizzare prodotti estinguenti per esercitazioni e prove.
+
+### 4.2 Deroghe
+
+L’impiego di prodotti estinguenti che impoveriscono lo strato di ozono è consentito negli aeroplani, nei veicoli speciali dell’esercito e negli impianti nucleari, quando la sicurezza delle persone, tenendo conto dello stato della tecnica in materia di prevenzione degli incendi, non è sufficientemente garantita senza l’impiego di prodotti estinguenti che impoveriscono lo strato di ozono.
 
 ## 4<sup>bis</sup> Smaltimento
 
@@ -4775,7 +4784,7 @@ Allegato 2.18
 
 <sup>2</sup> Per garantire la conformità ai valori massimi di concentrazione di cui al capoverso 1 si applicano le prescrizioni tecniche di cui all’articolo 4 paragrafo 2 frase 2 della direttiva 2011/65/UE.
 
-### 3 Deroghe
+## 3 Deroghe
 
 I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed elettroniche, ai cavi e alle parti di ricambio che contengono le sostanze menzionate negli allegati III e IV della direttiva 2011/65/UE[^189] per le applicazioni ivi riportate.
 
