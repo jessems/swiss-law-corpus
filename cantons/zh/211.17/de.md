@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.17"
 title: "Sprachdienstleistungsverordnung"
 lang: "de"
-version: "2023-05-01"
-source: "https://zh.odat.ch/cc/211.17-121.html"
+version: "2024-06-01"
+source: "https://zh.odat.ch/cc/211.17-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22390"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,15 +40,13 @@ beschliessen:
 
 <sup>1</sup> Obergericht und Regierungsrat setzen als strategisches Leitungs- und Entscheidungsorgan im Bereich der Sprachdienstleistungen eine Fachgruppe ein. Diese besteht aus:
 
-- a. einer Vertreterin oder einem Vertreter des Obergerichts als Vorsitzender bzw. Vorsitzendem,
+- a. [^4] zwei Vertreterinnen oder Vertretern des Obergerichts als Vorsitzende bzw. Vorsitzender und Stellvertreterin bzw. Stellvertreter,
 - b. zwei Vertreterinnen oder Vertretern der Bezirksgerichte,
 - c. zwei Vertreterinnen oder Vertretern der Direktion der Justiz und des Innern,
 - d. zwei Vertreterinnen oder Vertretern der Sicherheitsdirektion,
 - e. einer Vertreterin oder einem Vertreter der Finanzdirektion.
 
-<sup>2</sup> Das Obergericht wählt die Mitglieder nach Abs. 1 lit. a und
-
-- b. Der Regierungsrat wählt die übrigen Mitglieder. Die Wahl erfolgt auf eine Amtsdauer von vier Jahren.
+<sup>2</sup> Das Obergericht wählt die Mitglieder nach Abs. 1 lit. a und b und bestimmt die Vorsitzende oder den Vorsitzenden sowie deren bzw. dessen Stellvertreterin oder Stellvertreter. Der Regierungsrat wählt die übrigen Mitglieder. Die Wahl erfolgt auf eine Amtsdauer von vier Jahren.[^4]
 
 <sup>3</sup> Die Fachgruppe kann Vertreterinnen und Vertreter anderer Behörden des Kantons oder der Gemeinden als ständige Teilnehmerinnen und Teilnehmer an ihre Sitzungen einladen. Diese haben beratende Stimme.
 
@@ -223,13 +221,13 @@ Folgende Entscheide werden den betroffenen Personen schriftlich mitgeteilt:
 
 ###### § 19 Rechtsschutz
 
-Entscheide der Fachgruppe, ihrer Ausschüsse oder ihrer Mitglieder können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^4] bei der Verwaltungskommission des Obergerichts angefochten werden.
+Entscheide der Fachgruppe, ihrer Ausschüsse oder ihrer Mitglieder können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^5] bei der Verwaltungskommission des Obergerichts angefochten werden.
 
 # D. Aufträge für Sprachdienstleistungen
 
 ###### § 20 Rechtsnatur
 
-<sup>1</sup> Aufträge für Sprachdienstleistungen werden durch Vertrag begründet und unterstehen dem öffentlichen Recht. Soweit diese Verordnung keine abweichenden Bestimmungen enthält, richtet sich das Auftragsverhältnis sinngemäss nach den Bestimmungen des Obligationenrechts[^5] über den einfachen Auftrag.
+<sup>1</sup> Aufträge für Sprachdienstleistungen werden durch Vertrag begründet und unterstehen dem öffentlichen Recht. Soweit diese Verordnung keine abweichenden Bestimmungen enthält, richtet sich das Auftragsverhältnis sinngemäss nach den Bestimmungen des Obligationenrechts[^6] über den einfachen Auftrag.
 
 <sup>2</sup> Personen, die im Auftrag von Gerichts- und Verwaltungsbehörden Sprachdienstleistungen erbringen, gelten für diese Tätigkeit als Unselbstständigerwerbende. Der Nachweis, dass sie von der zuständigen Ausgleichskasse dafür als Selbstständigerwerbende anerkannt worden sind, bleibt vorbehalten.
 
@@ -239,7 +237,7 @@ Entscheide der Fachgruppe, ihrer Ausschüsse oder ihrer Mitglieder können mit R
 
 <sup>2</sup> Sie erfüllt den Auftrag persönlich. Sie darf nur mit vorgängiger Zustimmung der auftraggebenden Behörde Hilfspersonen beiziehen oder den Auftrag Dritten übertragen.
 
-<sup>3</sup> Sie dolmetscht und übersetzt wahrheitsgemäss (Art. 307 StGB[^6]), wahrt das Amtsgeheimnis (Art. 320 StGB[^6]) und tätigt die notwendigen Vorkehrungen zum Schutz von personenbezogenen Daten, insbesondere im Bereich der Datensicherung, Datenaufbewahrung und Datenübermittlung.
+<sup>3</sup> Sie dolmetscht und übersetzt wahrheitsgemäss (Art. 307 StGB[^7]), wahrt das Amtsgeheimnis (Art. 320 StGB[^7]) und tätigt die notwendigen Vorkehrungen zum Schutz von personenbezogenen Daten, insbesondere im Bereich der Datensicherung, Datenaufbewahrung und Datenübermittlung.
 
 <sup>4</sup> Sie informiert die auftraggebende Behörde umgehend, wenn Umstände vorliegen, die den Anschein einer Befangenheit erwecken können.
 
@@ -300,7 +298,7 @@ Die Entschädigung für besondere Sprachdienstleistungen, insbesondere länger d
 
 # E. Übergangsbestimmung
 
-###### § 28[^7]
+###### § 28[^8]
 
 <sup>1</sup> Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung gestützt auf die Dolmetscherverordnung vom 26./27. November 2003 im Dolmetscherverzeichnis eingetragen sind, gelten im bisherigen Umfang wie folgt als akkreditiert:
 
@@ -317,28 +315,29 @@ Die Entschädigung für besondere Sprachdienstleistungen, insbesondere länger d
 
 ## 1. Ansätze mit Akkreditierung
 
-| 1.1 Dolmetschen | Fr. 90 pro Stunde |
-|---|---|
-| 1.2 besonders schwierige Dolmetsch-einsätze | Fr. 120 pro Stunde |
-| 1.3 Übersetzungen | Fr. 90 pro Standardseite |
-| 1.4 besonders schwierige Übersetzungen | Fr. 120 pro Standardseite |
-| 1.5 Sprachmittlung im Bereich der Kommunikationsüberwachung | Fr. 75 pro Stunde |
-| 2. Ansätze ohne Akkreditierung |  |
-| 2.1 Dolmetschen | Fr. 75 pro Stunde |
-| 2.2 Übersetzungen | Fr. 75 pro Standardseite |
-| 2.3 Sprachmittlung im Bereich der Kommunikationsüberwachung | Fr. 60 pro Stunde |
-| 3. Zuschläge |  |
-| 3.1 für Dolmetschen und Sprachmittlung zwischen 20.00 Uhr und 06.00 Uhr | 50% |
-| 3.2 für Dolmetschen und Sprachmittlung an Samstagen, Sonntagen und Feiertagen zwischen 06.00 Uhr und 20.00 Uhr | 25% |
-| 3.3 für ausserordentlich dringende Übersetzungen | 25% |
-| 4. Wegpauschalen |  |
-| 4.1 für Dolmetschen | pauschal Fr. 75 pro Einsatz |
-| 4.2 für Sprachmittlung im Bereich der Kommunikationsüberwachung | pauschal Fr. 40 pro Einsatztag |
+| 1.1 Dolmetschen |  | Fr. 90 pro Stunde |
+|---|---|---|
+| 1.2 besonders schwierige Dolmetsch-einsätze |  | Fr. 120 pro Stunde |
+|  | 1.3 Übersetzungen | Fr. 90 pro Standardseite |
+| 1.4 besonders schwierige Übersetzungen |  | Fr. 120 pro Standardseite |
+|  | 1.5 Sprachmittlung im Bereich der Kommunikationsüberwachung | Fr. 75 pro Stunde |
+| 2. Ansätze ohne Akkreditierung |  |  |
+| 2.1 | Dolmetschen | Fr. 75 pro Stunde |
+|  | 2.2 Übersetzungen | Fr. 75 pro Standardseite |
+|  | 2.3 Sprachmittlung im Bereich der Kommunikationsüberwachung | Fr. 60 pro Stunde |
+| 3. Zuschläge |  |  |
+| 3.1 | für Dolmetschen und Sprachmittlung zwischen 20.00 Uhr und 06.00 Uhr | 50% |
+| 3.2 | für Dolmetschen und Sprachmittlung an Samstagen, Sonntagen und Feiertagen zwischen 06.00 Uhr und 20.00 Uhr | 25% |
+| 3.3 | für ausserordentlich dringende Übersetzungen | 25% |
+| 4. Wegpauschalen |  |  |
+| 4.1 | für Dolmetschen | pauschal Fr. 75 pro Einsatz |
+| 4.2 | für Sprachmittlung im Bereich der Kommunikationsüberwachung | pauschal Fr. 40 pro Einsatztag |
 
 [^1]: OS 74, 176; Begründung siehe ABl 2019-02-01.
 [^2]: Inkrafttreten: 1. Juli 2019.
 [^3]: LS 211.1.
-[^4]: LS 175.2.
-[^5]: SR 220.
-[^6]: SR 311.0.
-[^7]: Fassung gemäss Änderung vom 1./6. Februar 2023 (OS 78, 137; ABl 2023-02-10). In Kraft seit 1. Mai 2023.
+[^4]: Fassung gemäss Änderung vom 28. Februar / 25. März 2024 (OS 79, 167; ABl 2024-03-28). In Kraft seit 1. Juni 2024.
+[^5]: LS 175.2.
+[^6]: SR 220.
+[^7]: SR 311.0.
+[^8]: Fassung gemäss Änderung vom 1./6. Februar 2023 (OS 78, 137; ABl 2023-02-10). In Kraft seit 1. Mai 2023.
