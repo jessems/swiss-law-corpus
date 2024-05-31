@@ -3,616 +3,301 @@ jurisdiction: "VD"
 number: "222.105.1"
 title: "ARRÊTÉ établissant un contrat-type de travail pour le personnel des ménages privés"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/239564/fr"
+version: "2024-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/222.105.1?id=e6192eb5-73ad-4bf0-87dc-0783298b6e8d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22557"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.08.2015 jusqu'au 31.05.2024 (Actuelle)
-Document généré le : 24.05.2024
-
 ARRÊTÉ
-222.105.1
-établissant un contrat-type de travail pour le personnel des
-ménages privés
+
+établissant un contrat-type de travail pour le personnel des ménages privés
+
 (ACTT-mpr)
+
 du 18 janvier 2006
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 359 du Code des obligations [A]
-vu l'article 63 de la loi du 5 juillet 2005 sur l'emploi [B]
+
+vu l'article 359 du Code des obligations[^1]
+
+vu l'article 63 de la loi du 5 juillet 2005 sur l'emploi[^2]
+
 vu le préavis du Département de l'économie
+
 arrête
-[A] Code des obligations du 30 mars 1911, RS 220
-[B] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
-Chapitre I
-Art. 1
+# Chapitre I Champ d'application et effets
 
-Champ d'application et effets
-Champ d'application
+###### Art. 1 Champ d'application
 
-1 Le présent contrat-type s'applique sur tout le territoire du canton de Vaud.
-2 Il régit les rapports de travail entre les employeurs privés et toutes les personnes (ci-après : le
+<sup>1</sup> Le présent contrat-type s'applique sur tout le territoire du canton de Vaud.
 
-travailleur), logées ou non par l'employeur, qui occupent un emploi à plein temps ou à temps partiel,
-notamment en qualité de gouvernante, cuisinière, aide de cuisine, femme de chambre, aide de ménage,
-lingère, employé de maison, maître d'hôtel, cuisinier, valet de chambre, chauffeur.
-3 Le présent contrat-type ne s'applique pas :
+<sup>2</sup> Il régit les rapports de travail entre les employeurs privés et toutes les personnes (ci-après : le travailleur), logées ou non par l'employeur, qui occupent un emploi à plein temps ou à temps partiel, notamment en qualité de gouvernante, cuisinière, aide de cuisine, femme de chambre, aide de ménage, lingère, employé de maison, maître d'hôtel, cuisinier, valet de chambre, chauffeur.
 
--
+<sup>3</sup> Le présent contrat-type ne s'applique pas :
 
-au conjoint de l'employeur,
+- au conjoint de l'employeur,
+- à ses parents par le sang en ligne ascendante et descendante ainsi qu'à leur conjoint,
+- aux enfants de son conjoint,
+- au personnel de maison s'occupant exclusivement de la garde d'enfant et aux jeunes gens au pair,
+- aux apprenties et apprentis liés par un contrat conforme à la législation sur la formation professionnelle et
+- au personnel occupé dans une exploitation agricole.
 
--
+###### Art. 2 Effets
 
-à ses parents par le sang en ligne ascendante et descendante ainsi qu'à leur conjoint,
+<sup>1</sup> Le présent contrat-type est réputé exprimer la volonté des parties contractantes, à moins qu'elles n'y dérogent par une convention écrite dans la mesure permise par les articles 361 et 362 du Code des obligations[^1] .
 
--
+# Chapitre II Dispositions générales
 
-aux enfants de son conjoint,
+###### Art. 3 Devoir de diligence
 
--
+<sup>1</sup> Le travailleur est tenu d'accomplir consciencieusement son travail. Il doit se conformer à l'ordre de la maison et avoir soin du matériel mis à sa disposition. Le travailleur répond du dommage qu'il cause à l'employeur intentionnellement ou par négligence grave.
 
-au personnel de maison s'occupant exclusivement de la garde d'enfant et aux jeunes gens au pair,
+###### Art. 4 Protection de la personnalité
 
--
+<sup>1</sup> L'employeur protège et respecte, dans les rapports de travail, la personnalité du travailleur. Il est tenu d'exiger la même attitude de ses proches.
 
-aux apprenties et apprentis liés par un contrat conforme à la législation sur la formation
-professionnelle et
+<sup>2</sup> Il manifeste les égards voulus pour la santé du travailleur et veille au maintien de la moralité. En particulier, il est tenu d'empêcher toute forme de harcèlement sexuel du travailleur.
 
--
+<sup>3</sup> Il prend, pour protéger la vie, la santé et la dignité du travailleur, les mesures nécessaires et adaptées aux conditions du ménage, dans la mesure où les rapports de travail et la nature du travail permettent équitablement de l'exiger de lui.
 
-au personnel occupé dans une exploitation agricole.
+# Chapitre III Durée et fin du contrat de travail
 
-1
+###### Art. 5 Temps d'essai et durée
 
-Art. 2
+<sup>1</sup> Les deux premiers mois des rapports de travail sont considérés comme temps d'essai. Après l'expiration du temps d'essai, le contrat est réputé conclu pour une durée indéterminée, sauf accord contraire.
 
-Effets
+###### Art. 6 Délai de résiliation
 
-1 Le présent contrat-type est réputé exprimer la volonté des parties contractantes, à moins qu'elles n'y
+<sup>1</sup> Chaque partie peut résilier le contrat de travail :
 
-dérogent par une convention écrite dans la mesure permise par les articles 361 et 362 du Code des
-obligations [A] .
-[A] Code des obligations du 30 mars 1911, RS 220
+- a. pendant le temps d'essai, pour la fin du septième jour qui suit la notification du congé;
+- b. après l'expiration du temps d'essai, moyennant un congé donné un mois d'avance pour la fin d'un mois; pour les travailleurs disposant d'un appartement de l'employeur, ce délai est porté à deux mois pour la fin d'un mois.
 
-Chapitre II
-Art. 3
+###### Art. 7 Résiliation pour de justes motifs
 
-Dispositions générales
+<sup>1</sup> L'employeur et le travailleur peuvent résilier immédiatement le contrat en tout temps pour de justes motifs; la partie qui résilie immédiatement le contrat doit motiver sa décision par écrit si l'autre partie le demande.
 
-Devoir de diligence
+<sup>2</sup> Sont notamment considérées comme de justes motifs toutes les circonstances qui, selon les règles de la bonne foi, ne permettent pas d'exiger de celui qui a donné le congé la continuation des rapports de travail.
 
-1 Le travailleur est tenu d'accomplir consciencieusement son travail. Il doit se conformer à l'ordre de la
+<sup>3</sup> Le juge apprécie librement s'il existe de justes motifs, mais en aucun cas il ne peut considérer comme tel le fait que le travailleur a été sans sa faute empêché de travailler.
 
-maison et avoir soin du matériel mis à sa disposition. Le travailleur répond du dommage qu'il cause à
-l'employeur intentionnellement ou par négligence grave.
+<sup>4</sup> Si les justes motifs de la résiliation immédiate du contrat consistent dans son inobservation par l'une des parties, celle-ci doit réparer intégralement le dommage causé, compte tenu de toutes les prétentions découlant des rapports de travail.
 
-Art. 4
+<sup>5</sup> Dans les autres cas, le juge apprécie librement les conséquences pécuniaires de la résiliation immédiate en tenant compte de toutes les circonstances.
 
-Protection de la personnalité
+###### Art. 8 Résiliation injustifiée
 
-1 L'employeur protège et respecte, dans les rapports de travail, la personnalité du travailleur. Il est tenu
+<sup>1</sup> Lorsque l'employeur résilie immédiatement le contrat sans justes motifs, le travailleur a droit à ce qu'il aurait gagné, si les rapports de travail avaient pris fin à l'échéance du délai de congé ou à la cessation du contrat conclu pour une durée déterminée.
 
-d'exiger la même attitude de ses proches.
+<sup>2</sup> Le travailleur impute sur ce montant ce qu'il a épargné par suite de la cessation du contrat de travail ainsi que le revenu qu'il a tiré d'un autre travail ou le revenu auquel il a intentionnellement renoncé.
 
-2 Il manifeste les égards voulus pour la santé du travailleur et veille au maintien de la moralité. En
+<sup>3</sup> Le juge peut condamner l'employeur à verser au travailleur une indemnité dont il fixera librement le montant, compte tenu de toutes les circonstances; elle ne peut toutefois dépasser le montant correspondant à six mois de salaire du travailleur.
 
-particulier, il est tenu d'empêcher toute forme de harcèlement sexuel du travailleur.
+###### Art. 9 Non-entrée en service ou abandon injustifié de l'emploi
 
-3 Il prend, pour protéger la vie, la santé et la dignité du travailleur, les mesures nécessaires et adaptées
+<sup>1</sup> Lorsque le travailleur n'entre pas en service ou abandonne son emploi abruptement sans justes motifs, l'employeur a droit à une indemnité égale au quart du salaire mensuel; il a en outre droit à la réparation du dommage supplémentaire.
 
-aux conditions du ménage, dans la mesure où les rapports de travail et la nature du travail permettent
-équitablement de l'exiger de lui.
+<sup>2</sup> Le juge peut réduire l'indemnité selon sa libre appréciation si l'employeur ne subit aucun dommage ou si le dommage est inférieur à l'indemnité prévue à l'alinéa précédent.
 
-Chapitre III
-Art. 5
+<sup>3</sup> Si le droit à l'indemnité ne s'éteint pas par compensation, il doit, sous peine de péremption, être exercé par voie d'action en justice ou de poursuites dans les 30 jours à compter de la non-entrée en place ou de l'abandon de l'emploi.
 
-Durée et fin du contrat de travail
+###### Art. 10 Résiliation en temps inopportun
 
-Temps d'essai et durée
+<sup>1</sup> Après le temps d'essai, l'employeur ne peut pas résilier le contrat :
 
-1 Les deux premiers mois des rapports de travail sont considérés comme temps d'essai. Après
+- a. pendant que le travailleur accomplit un service obligatoire, militaire ou dans la protection civile, ou un service civil, en vertu de la législation fédérale, ou encore pendant les quatre semaines qui précèdent et qui suivent ce service pour autant qu'il ait duré plus de onze jours;
+- b. pendant une incapacité de travail totale ou partielle résultant d'une maladie ou d'un accident non imputables à la faute du travailleur, et cela, durant 30 jours au cours de la première année de service, durant 90 jours de la deuxième à la cinquième année de service et durant 180 jours à partir de la sixième année de service;
+- c. pendant la grossesse et au cours des seize semaines qui suivent l'accouchement;
+- d. pendant que le travailleur participe, avec l'accord de l'employeur, à un service d'aide à l'étranger ordonné par l'autorité fédérale.
 
-l'expiration du temps d'essai, le contrat est réputé conclu pour une durée indéterminée, sauf accord
-contraire.
+<sup>2</sup> Le congé donné pendant une des périodes prévues à l'alinéa précédent est nul; si le congé a été donné avant l'une de ces périodes et si le délai de congé n'a pas expiré avant cette période, ce délai est suspendu et ne continue à courir qu'après la fin de la période.
 
-Art. 6
+<sup>3</sup> Lorsque les rapports de travail doivent cesser à un terme, tel que la fin d'un mois ou d'une semaine de travail, et que ce terme ne coïncide pas avec la fin du délai de congé qui a recommencé à courir, ce délai est prolongé jusqu'au prochain terme.
 
-Délai de résiliation
+###### Art. 11 Recherche d'un nouvel emploi
 
-1 Chaque partie peut résilier le contrat de travail :
+<sup>1</sup> Une fois le contrat dénoncé, l'employeur doit accorder au travailleur le temps nécessaire pour chercher un autre emploi. En pareil cas, le travailleur aura égard aux intérêts de l'employeur.
 
-a.
+<sup>2</sup> Lorsque l'employeur résilie le contrat, le travailleur occupé à plein temps a droit au paiement de son salaire pour le temps passé à la recherche d'un nouvel emploi, pour autant que l'employeur ait été averti suffisamment à l'avance.
 
-pendant le temps d'essai, pour la fin du septième jour qui suit la notification du congé;
+# Chapitre IV Durée du travail et du repos
 
-b.
+###### Art. 12 Durée du travail
 
-après l'expiration du temps d'essai, moyennant un congé donné un mois d'avance pour la fin d'un
-mois; pour les travailleurs disposant d'un appartement de l'employeur, ce délai est porté à deux mois
-pour la fin d'un mois.
+<sup>1</sup> Pour le personnel à plein temps, la durée hebdomadaire du travail est de 48 heures en moyenne sur l'année; elle ne peut excéder 51 heures par semaine, sous réserve des heures supplémentaires compensées ou payées conformément à l'article 13, alinéa 2.
 
-Art. 7
+###### Art. 13 Heures supplémentaires - Travail de nuit
 
-Résiliation pour de justes motifs
+<sup>1</sup> Lors de circonstances spéciales, le travailleur peut être appelé à prêter ses services en dehors de l'horaire habituel jusqu'à concurrence d'une durée hebdomadaire totale de travail de 60 heures.
 
-1 L'employeur et le travailleur peuvent résilier immédiatement le contrat en tout temps pour de justes
+<sup>2</sup> Les heures supplémentaires doivent être compensées par un congé de même durée au minimum, qui doit être accordé dans une période de trois mois. Les heures supplémentaires non compensées donnent droit au salaire majoré d'un quart.
 
-motifs; la partie qui résilie immédiatement le contrat doit motiver sa décision par écrit si l'autre partie le
-demande.
-2
+<sup>3</sup> Les heures de travail occasionnelles effectuées entre 23 heures et 6 heures donnent droit au salaire majoré de 25% ou d'un congé majoré de 25%. Cette disposition ne s'applique pas au personnel engagé pour effectuer exclusivement du travail de nuit.
 
-2 Sont notamment considérées comme de justes motifs toutes les circonstances qui, selon les règles
+###### Art. 14 Décompte
 
-de la bonne foi, ne permettent pas d'exiger de celui qui a donné le congé la continuation des rapports
-de travail.
+<sup>1</sup> L'employeur doit tenir un décompte précis :
 
-3 Le juge apprécie librement s'il existe de justes motifs, mais en aucun cas il ne peut considérer comme
+- des heures de travail en cas d'horaire de travail irrégulier;
+- lorsque des heures supplémentaires sont effectuées;
+- des jours et demi-jours de congé.
 
-tel le fait que le travailleur a été sans sa faute empêché de travailler.
+# Chapitre V Congés
 
-4 Si les justes motifs de la résiliation immédiate du contrat consistent dans son inobservation par l'une
+###### Art. 15 Congés ordinaires
 
-des parties, celle-ci doit réparer intégralement le dommage causé, compte tenu de toutes les
-prétentions découlant des rapports de travail.
+<sup>1</sup> Le personnel a droit à un jour et demi de congé par semaine. Avec l'accord du travailleur, l'employeur peut accorder les demi-journées de congé hebdomadaires en une seule fois et pour une période convenue d'au maximum deux mois.
 
-5 Dans les autres cas, le juge apprécie librement les conséquences pécuniaires de la résiliation
+<sup>2</sup> Un jour entier de congé par mois au moins doit coïncider avec un dimanche ou un jour férié.
 
-immédiate en tenant compte de toutes les circonstances.
+<sup>3</sup> L'employeur et le travailleur tiennent équitablement compte de leurs intérêts réciproques pour fixer les jours et demi-jours de congé.
 
-Art. 8
+###### Art. 16 Absences justifiées
 
-Résiliation injustifiée
+<sup>1</sup> Le travailleur a droit, au surplus, aux congés minimaux ci-après :
 
-1 Lorsque l'employeur résilie immédiatement le contrat sans justes motifs, le travailleur a droit à ce qu'il
+- à trois jours lors de son mariage ou du décès de son enfant, de son conjoint ou de proches parents en ligne ascendante et descendante;
+- à deux jours en cas de naissance de son enfant ou de déménagement;
+- à un jour lors du baptême de son enfant, du mariage d'un enfant et du décès de frères et soeurs, de beaux-parents ou de beaux-frères et belles-soeurs.
 
-aurait gagné, si les rapports de travail avaient pris fin à l'échéance du délai de congé ou à la cessation
-du contrat conclu pour une durée déterminée.
-2 Le travailleur impute sur ce montant ce qu'il a épargné par suite de la cessation du contrat de travail
+###### Art. 17 Responsabilités familiales
 
-ainsi que le revenu qu'il a tiré d'un autre travail ou le revenu auquel il a intentionnellement renoncé.
+<sup>1</sup> L'employeur donne congé, sur présentation d'un certificat médical, au travailleur ayant des responsabilités familiales, pour le temps nécessaire à la garde d'un enfant malade, jusqu'à concurrence de trois jours.
 
-3 Le juge peut condamner l'employeur à verser au travailleur une indemnité dont il fixera librement le
+# Chapitre VI Vacances
 
-montant, compte tenu de toutes les circonstances; elle ne peut toutefois dépasser le montant
-correspondant à six mois de salaire du travailleur.
+###### Art. 18
 
-Art. 9
+<sup>1</sup> L'employeur accorde au travailleur, chaque année de service, quatre semaines de vacances au moins et cinq semaines au moins aux travailleurs jusqu'à l'âge de 20 ans révolus.
 
-Non-entrée en service ou abandon injustifié de l'emploi
+<sup>2</sup> Le travailleur comptant au moins vingt ans de service chez le même employeur ou 50 ans d'âge et cinq ans de service chez le même employeur a droit à cinq semaines de vacances.
 
-1 Lorsque le travailleur n'entre pas en service ou abandonne son emploi abruptement sans justes
+<sup>3</sup> En cas d'horaire variable, l'employeur verse au travailleur le salaire afférent aux vacances correspondant à 8,33% du salaire brut pour quatre semaines de vacances et à 10,64% du salaire brut pour cinq semaines de vacances.
 
-motifs, l'employeur a droit à une indemnité égale au quart du salaire mensuel; il a en outre droit à la
-réparation du dommage supplémentaire.
-2 Le juge peut réduire l'indemnité selon sa libre appréciation si l'employeur ne subit aucun dommage ou
+<sup>4</sup> Les vacances sont fixées proportionnellement à la durée des rapports de travail lorsque l'année de service n'est pas complète.
 
-si le dommage est inférieur à l'indemnité prévue à l'alinéa précédent.
+# Chapitre VII Salaires
 
-3 Si le droit à l'indemnité ne s'éteint pas par compensation, il doit, sous peine de péremption, être exercé
+###### Art. 19 Salaire en général
 
-par voie d'action en justice ou de poursuites dans les 30 jours à compter de la non-entrée en place ou
-de l'abandon de l'emploi.
+<sup>1</sup> Les parties fixent le salaire en espèces avant l'entrée en service.
 
-Art. 10
+<sup>2</sup> Le salaire en nature est calculé selon les prescriptions de la législation fédérale sur l'assurance-vieillesse et survivants.
 
-Résiliation en temps inopportun
+<sup>3</sup> Le salaire net mensuel est versé en espèces au plus tard le dernier jour du mois et, en cas de résiliation du contrat de travail, à la fin des rapports de service. Dans la mesure du travail déjà exécuté, l'employeur accorde au travailleur dans le besoin les avances qu'il peut raisonnablement faire.
 
-1 Après le temps d'essai, l'employeur ne peut pas résilier le contrat :
+<sup>4</sup> Un décompte est remis chaque mois au travailleur. Il mentionne le salaire brut, les prestations en nature et l'impôt à la source, le cas échéant, ainsi que toute autre déduction devant être effectuée sur une base légale ou contractuelle. Il précise également les indemnités versées pour les vacances, les heures supplémentaires et les heures de travail de nuit, payées et majorées en fonction de l'article 13, alinéas 2 et 3.
 
-a.
+<sup>5</sup> Lorsque les composantes du salaire ne subissent pas de variations et sont par conséquent identiques d'un mois à l'autre, le décompte ne doit être obligatoirement établi que pour le premier mois d'activité.
 
-pendant que le travailleur accomplit un service obligatoire, militaire ou dans la protection civile, ou
-un service civil, en vertu de la législation fédérale, ou encore pendant les quatre semaines qui
-précèdent et qui suivent ce service pour autant qu'il ait duré plus de onze jours;
+###### Art. 20 Salaires minimaux[^3]
 
-b.
+<sup>1</sup> Les salaires bruts minimaux sont les suivants:
 
-pendant une incapacité de travail totale ou partielle résultant d'une maladie ou d'un accident non
-imputables à la faute du travailleur, et cela, durant 30 jours au cours de la première année de service,
-durant 90 jours de la deuxième à la cinquième année de service et durant 180 jours à partir de la
-sixième année de service;
+| - employé qualifié avec CFC (ou titre équivalent) | Fr. 24.05/h |
+|---|---|
+| - employé qualifié avec AFP | Fr. 21.85/h |
+| - employé non qualifié avec au moins 4 ans d'expérience professionnelle dans la branche | Fr. 21.85/h |
+| - employé non qualifié | Fr. 19.95/h |
 
-3
+<sup>2</sup> …
 
-c.
+###### Art. 21 Empêchement du travailleur
 
-pendant la grossesse et au cours des seize semaines qui suivent l'accouchement;
+<sup>1</sup> Si le travailleur est empêché de travailler sans faute de sa part pour des causes inhérentes à sa personne, telles que maladie, accident, accomplissement d'une obligation légale ou d'une fonction publique, l'employeur lui verse le salaire pour un temps limité, y compris une indemnité équitable pour le salaire en nature perdu, dans la mesure où les rapports de travail ont duré plus de trois mois ou ont été conclus pour plus de trois mois.
 
-d.
+<sup>2</sup> Lorsque l'employeur occupe un travailleur moins de vingt heures par semaine, il paie le salaire en fonction de la durée des rapports de travail, soit :
 
-pendant que le travailleur participe, avec l'accord de l'employeur, à un service d'aide à l'étranger
-ordonné par l'autorité fédérale.
+- trois semaines pendant la première année de service;
+- un mois pendant la deuxième année de service;
+- deux mois de la troisième à la quatrième année de service;
+- trois mois de la cinquième à la neuvième année de service;
+- quatre mois de la dixième à la quatorzième année de service;
+- cinq mois de la quinzième à la dix-neuvième année de service;
+- six mois de la vingtième à la vingt-quatrième année de service;
+- etc...
 
-2 Le congé donné pendant une des périodes prévues à l'alinéa précédent est nul; si le congé a été
+<sup>3</sup> Lorsque l'employeur occupe un travailleur au moins vingt heures par semaine, il paie le salaire en fonction de la durée des rapports de travail, soit :
 
-donné avant l'une de ces périodes et si le délai de congé n'a pas expiré avant cette période, ce délai est
-suspendu et ne continue à courir qu'après la fin de la période.
-3 Lorsque les rapports de travail doivent cesser à un terme, tel que la fin d'un mois ou d'une semaine de
+- trois semaines pendant la première année de service;
+- deux mois pendant la deuxième année de service;
+- trois mois de la troisième à la quatrième année de service;
+- quatre mois de la cinquième à la neuvième année de service;
+- cinq mois de la dixième à la quatorzième année de service;
+- six mois de la quinzième à la dix-neuvième année de service;
+- sept mois de la vingtième à la vingt-quatrième année de service;
+- etc...
 
-travail, et que ce terme ne coïncide pas avec la fin du délai de congé qui a recommencé à courir, ce
-délai est prolongé jusqu'au prochain terme.
+<sup>4</sup> Lorsque le travailleur vit dans le ménage de l'employeur et qu'il est empêché de travailler sans sa faute pour cause de maladie ou d'accident, l'employeur lui accorde en outre les soins et secours médicaux pour le temps limité sus-indiqué.
 
-Art. 11
+<sup>5</sup> En cas de grossesse de la travailleuse, l'employeur est tenu de lui verser le salaire dans la même mesure qu'aux alinéas précédents.
 
-Recherche d'un nouvel emploi
+<sup>6</sup> L'employeur qui a conclu en faveur du travailleur une assurance d'indemnités journalières en cas d'incapacité de travail pour cause de maladie couvrant, dès le 3ème jour d'arrêt de travail, le 80% du salaire pendant 720 jours dans une période de 900 jours, est libéré des obligations prévues aux alinéas 1, 2 et 3, y compris pendant le délai d'attente de 2 jours. Les prestations doivent correspondre au moins à celles de l'assurance d'indemnités journalières de la législation fédérale sur l'assurance-maladie (LAMal)[^4] .
 
-1 Une fois le contrat dénoncé, l'employeur doit accorder au travailleur le temps nécessaire pour
+<sup>7</sup> L'employeur et le travailleur supportent chacun la moitié de la prime.
 
-chercher un autre emploi. En pareil cas, le travailleur aura égard aux intérêts de l'employeur.
+###### Art. 22 Décès du travailleur
 
-2 Lorsque l'employeur résilie le contrat, le travailleur occupé à plein temps a droit au paiement de son
+<sup>1</sup> Le contrat prend fin au décès du travailleur.
 
-salaire pour le temps passé à la recherche d'un nouvel emploi, pour autant que l'employeur ait été
-averti suffisamment à l'avance.
+<sup>2</sup> Toutefois, l'employeur doit payer le salaire, à partir du jour du décès, pour un mois encore et, si les rapports de travail ont duré plus de cinq ans, pour deux mois encore, si le travailleur laisse un conjoint ou des enfants mineurs ou, à défaut, d'autres personnes en faveur desquelles il remplissait une obligation d'entretien.
 
-Chapitre IV
-Art. 12
+###### Art. 23 Décès de l'employeur
 
-Durée du travail et du repos
+<sup>1</sup> A la mort de l'employeur, le contrat passe aux héritiers; les dispositions relatives au transfert des rapports de travail en cas de transfert de l'entreprise sont applicables par analogie.
 
-Durée du travail
+<sup>2</sup> Le contrat conclu essentiellement en considération de la personne de l'employeur prend fin à son décès; toutefois, le travailleur peut réclamer une indemnité équitable pour le dommage causé par l'extinction prématurée du contrat.
 
-1 Pour le personnel à plein temps, la durée hebdomadaire du travail est de 48 heures en moyenne sur
+# Chapitre VIII Assurance en cas de maladie et d'accident
 
-l'année; elle ne peut excéder 51 heures par semaine, sous réserve des heures supplémentaires
-compensées ou payées conformément à l'article 13, alinéa 2.
+###### Art. 24 Assurance-maladie
 
-Art. 13
+<sup>1</sup> L'employeur informe le travailleur sur l'obligation de s'assurer contre les conséquences économiques de la maladie.
 
-Heures supplémentaires - Travail de nuit
+<sup>2</sup> Les frais médicaux, pharmaceutiques et d'hospitalisation doivent être assurés conformément à la loi fédérale sur l'assurance-maladie (LAMal)[^4] .
 
-1 Lors de circonstances spéciales, le travailleur peut être appelé à prêter ses services en dehors de
+# Chapitre IX Hygiène, prévention des accidents, logement, nourriture
 
-l'horaire habituel jusqu'à concurrence d'une durée hebdomadaire totale de travail de 60 heures.
+###### Art. 25
 
-2 Les heures supplémentaires doivent être compensées par un congé de même durée au minimum, qui
+<sup>1</sup> L'employeur doit prendre des mesures suffisantes pour assurer l'hygiène du travail, prévenir les accidents et sauvegarder la sécurité, la santé et la vie du travailleur. Les mesures d'hygiène s'étendent aux locaux d'habitation du travailleur logé par l'employeur .
 
-doit être accordé dans une période de trois mois. Les heures supplémentaires non compensées
-donnent droit au salaire majoré d'un quart.
+<sup>2</sup> L'employeur veille à respecter le règlement cantonal concernant le logement du personnel par les employeurs.
 
-3 Les heures de travail occasionnelles effectuées entre 23 heures et 6 heures donnent droit au salaire
+<sup>3</sup> La nourriture servie doit être saine, variée et en quantité suffisante.
 
-majoré de 25% ou d'un congé majoré de 25%. Cette disposition ne s'applique pas au personnel engagé
-pour effectuer exclusivement du travail de nuit.
+# Chapitre X Conflits individuels
 
-Art. 14
+###### Art. 26
 
-Décompte
+<sup>1</sup> Les contestations de droit civil auxquelles donnent lieu le présent contrat-type ou les contrats individuels de même nature sont réglées conformément à la loi du 17 mai 1999 sur la juridiction du travail[^5] .
 
-1 L'employeur doit tenir un décompte précis :
+# Chapitre XI Dispositions transitoires
 
--
+###### Art. 27 Situations acquises
 
-des heures de travail en cas d'horaire de travail irrégulier;
+<sup>1</sup> L'entrée en vigueur du présent contrat-type ne modifie en rien les situations acquises plus favorables au travailleur.
 
--
+# Chapitre XII Dispositions finales
 
-lorsque des heures supplémentaires sont effectuées;
+###### Art. 28
 
--
+<sup>1</sup> Le Code des obligations[^1] s'applique aux rapports de travail que le présent contrat-type ne règle pas.
 
-des jours et demi-jours de congé.
+###### Art. 29
 
-4
+<sup>1</sup> L'arrêté du 16 mars 1973 sur le même objet est abrogé.
 
-Chapitre V
-Art. 15
+###### Art. 30
 
-Congés
+<sup>1</sup> Le présent arrêté entrera en vigueur le 1er mars 2006.
 
-Congés ordinaires
-
-1 Le personnel a droit à un jour et demi de congé par semaine. Avec l'accord du travailleur, l'employeur
-
-peut accorder les demi-journées de congé hebdomadaires en une seule fois et pour une période
-convenue d'au maximum deux mois.
-2 Un jour entier de congé par mois au moins doit coïncider avec un dimanche ou un jour férié.
-
-3 L'employeur et le travailleur tiennent équitablement compte de leurs intérêts réciproques pour fixer
-
-les jours et demi-jours de congé.
-
-Art. 16
-
-Absences justifiées
-
-1 Le travailleur a droit, au surplus, aux congés minimaux ci-après :
-
--
-
-à trois jours lors de son mariage ou du décès de son enfant, de son conjoint ou de proches parents
-en ligne ascendante et descendante;
-
--
-
-à deux jours en cas de naissance de son enfant ou de déménagement;
-
--
-
-à un jour lors du baptême de son enfant, du mariage d'un enfant et du décès de frères et soeurs, de
-beaux-parents ou de beaux-frères et belles-soeurs.
-
-Art. 17
-
-Responsabilités familiales
-
-1 L'employeur donne congé, sur présentation d'un certificat médical, au travailleur ayant des
-
-responsabilités familiales, pour le temps nécessaire à la garde d'un enfant malade, jusqu'à concurrence
-de trois jours.
-
-Chapitre VI
-
-Vacances
-
-Art. 18
-1 L'employeur accorde au travailleur, chaque année de service, quatre semaines de vacances au moins
-
-et cinq semaines au moins aux travailleurs jusqu'à l'âge de 20 ans révolus.
-
-2 Le travailleur comptant au moins vingt ans de service chez le même employeur ou 50 ans d'âge et
-
-cinq ans de service chez le même employeur a droit à cinq semaines de vacances.
-
-3 En cas d'horaire variable, l'employeur verse au travailleur le salaire afférent aux vacances
-
-correspondant à 8,33% du salaire brut pour quatre semaines de vacances et à 10,64% du salaire brut
-pour cinq semaines de vacances.
-4 Les vacances sont fixées proportionnellement à la durée des rapports de travail lorsque l'année de
-
-service n'est pas complète.
-
-5
-
-Chapitre VII
-Art. 19
-
-Salaires
-
-Salaire en général
-
-1 Les parties fixent le salaire en espèces avant l'entrée en service.
-2 Le salaire en nature est calculé selon les prescriptions de la législation fédérale sur l'assurance-
-
-vieillesse et survivants.
-
-3 Le salaire net mensuel est versé en espèces au plus tard le dernier jour du mois et, en cas de
-
-résiliation du contrat de travail, à la fin des rapports de service. Dans la mesure du travail déjà exécuté,
-l'employeur accorde au travailleur dans le besoin les avances qu'il peut raisonnablement faire.
-4 Un décompte est remis chaque mois au travailleur. Il mentionne le salaire brut, les prestations en
-
-nature et l'impôt à la source, le cas échéant, ainsi que toute autre déduction devant être effectuée sur
-une base légale ou contractuelle. Il précise également les indemnités versées pour les vacances, les
-heures supplémentaires et les heures de travail de nuit, payées et majorées en fonction de l'article 13,
-alinéas 2 et 3.
-5 Lorsque les composantes du salaire ne subissent pas de variations et sont par conséquent identiques
-
-d'un mois à l'autre, le décompte ne doit être obligatoirement établi que pour le premier mois d'activité.
-
-Art. 20
-
-Salaires minimaux 1
-
-1 Les salaires bruts minimaux sont les suivants :
-
--employé qualifié avec CFC (ou titre équivalent)
-
-Fr. 22.40/h.
-
--employé qualifié avec AFP
-
-Fr. 20.35/h.
-
--employé non qualifié avec au moins 4 ans d'expérience Fr. 20.35/h.
-professionnelle dans la branche
--employé non qualifié
-
-Fr. 18.55/h.
-
-2…
-
-Art. 21
-
-Empêchement du travailleur
-
-1 Si le travailleur est empêché de travailler sans faute de sa part pour des causes inhérentes à sa
-
-personne, telles que maladie, accident, accomplissement d'une obligation légale ou d'une fonction
-publique, l'employeur lui verse le salaire pour un temps limité, y compris une indemnité équitable pour
-le salaire en nature perdu, dans la mesure où les rapports de travail ont duré plus de trois mois ou ont
-été conclus pour plus de trois mois.
-2 Lorsque l'employeur occupe un travailleur moins de vingt heures par semaine, il paie le salaire en
-
-fonction de la durée des rapports de travail, soit :
-1
-
-trois semaines pendant la première année de service;
-Modifié par le arrêté du 24.06.2015 entré en vigueur le 01.08.2015
-
-6
-
--
-
-un mois pendant la deuxième année de service;
-
--
-
-deux mois de la troisième à la quatrième année de service;
-
--
-
-trois mois de la cinquième à la neuvième année de service;
-
--
-
-quatre mois de la dixième à la quatorzième année de service;
-
--
-
-cinq mois de la quinzième à la dix-neuvième année de service;
-
--
-
-six mois de la vingtième à la vingt-quatrième année de service;
-
--
-
-etc...
-
-3 Lorsque l'employeur occupe un travailleur au moins vingt heures par semaine, il paie le salaire en
-
-fonction de la durée des rapports de travail, soit :
--
-
-trois semaines pendant la première année de service;
-
--
-
-deux mois pendant la deuxième année de service;
-
--
-
-trois mois de la troisième à la quatrième année de service;
-
--
-
-quatre mois de la cinquième à la neuvième année de service;
-
--
-
-cinq mois de la dixième à la quatorzième année de service;
-
--
-
-six mois de la quinzième à la dix-neuvième année de service;
-
--
-
-sept mois de la vingtième à la vingt-quatrième année de service;
-
--
-
-etc...
-
-4 Lorsque le travailleur vit dans le ménage de l'employeur et qu'il est empêché de travailler sans sa
-
-faute pour cause de maladie ou d'accident, l'employeur lui accorde en outre les soins et secours
-médicaux pour le temps limité sus-indiqué.
-
-5 En cas de grossesse de la travailleuse, l'employeur est tenu de lui verser le salaire dans la même
-
-mesure qu'aux alinéas précédents.
-
-6 L'employeur qui a conclu en faveur du travailleur une assurance d'indemnités journalières en cas
-
-d'incapacité de travail pour cause de maladie couvrant, dès le 3ème jour d'arrêt de travail, le 80% du
-salaire pendant 720 jours dans une période de 900 jours, est libéré des obligations prévues aux
-alinéas 1, 2 et 3, y compris pendant le délai d'attente de 2 jours. Les prestations doivent correspondre
-au moins à celles de l'assurance d'indemnités journalières de la législation fédérale sur l'assurancemaladie (LAMal) [C] .
-7 L'employeur et le travailleur supportent chacun la moitié de la prime.
-
-[C] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 22
-
-Décès du travailleur
-
-1 Le contrat prend fin au décès du travailleur.
-
-7
-
-2 Toutefois, l'employeur doit payer le salaire, à partir du jour du décès, pour un mois encore et, si les
-
-rapports de travail ont duré plus de cinq ans, pour deux mois encore, si le travailleur laisse un conjoint
-ou des enfants mineurs ou, à défaut, d'autres personnes en faveur desquelles il remplissait une
-obligation d'entretien.
-
-Art. 23
-
-Décès de l'employeur
-
-1 A la mort de l'employeur, le contrat passe aux héritiers; les dispositions relatives au transfert des
-
-rapports de travail en cas de transfert de l'entreprise sont applicables par analogie.
-
-2 Le contrat conclu essentiellement en considération de la personne de l'employeur prend fin à son
-
-décès; toutefois, le travailleur peut réclamer une indemnité équitable pour le dommage causé par
-l'extinction prématurée du contrat.
-
-Chapitre VIII
-Art. 24
-
-Assurance en cas de maladie et d'accident
-
-Assurance-maladie
-
-1 L'employeur informe le travailleur sur l'obligation de s'assurer contre les conséquences économiques
-
-de la maladie.
-
-2 Les frais médicaux, pharmaceutiques et d'hospitalisation doivent être assurés conformément à la loi
-
-fédérale sur l'assurance-maladie (LAMal) [C] .
-
-[C] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Chapitre IX
-
-Hygiène, prévention des accidents, logement, nourriture
-
-Art. 25
-1 L'employeur doit prendre des mesures suffisantes pour assurer l'hygiène du travail, prévenir les
-
-accidents et sauvegarder la sécurité, la santé et la vie du travailleur. Les mesures d'hygiène s'étendent
-aux locaux d'habitation du travailleur logé par l'employeur .
-2 L'employeur veille à respecter le règlement cantonal concernant le logement du personnel par les
-
-employeurs.
-
-3 La nourriture servie doit être saine, variée et en quantité suffisante.
-
-Chapitre X
-
-Conflits individuels
-
-Art. 26
-1 Les contestations de droit civil auxquelles donnent lieu le présent contrat-type ou les contrats
-
-individuels de même nature sont réglées conformément à la loi du 17 mai 1999 sur la juridiction du
-travail[D] .
-[D] Loi du 12.01.2010 sur la juridiction du travail ( BLV 173.61)
-
-8
-
-Chapitre XI
-Art. 27
-
-Dispositions transitoires
-
-Situations acquises
-
-1 L'entrée en vigueur du présent contrat-type ne modifie en rien les situations acquises plus favorables
-
-au travailleur.
-
-Chapitre XII
-
-Dispositions finales
-
-Art. 28
-1 Le Code des obligations [A] s'applique aux rapports de travail que le présent contrat-type ne règle pas.
-
-[A] Code des obligations du 30 mars 1911, RS 220
-
-Art. 29
-1 L'arrêté du 16 mars 1973 sur le même objet est abrogé.
-
-Art. 30
-1 Le présent arrêté entrera en vigueur le 1er mars 2006.
-
-9
+[^1]: Code des obligations du 30 mars 1911, RS 220
+[^2]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[^3]: Historique: Modif. 1 du 24.06.2015 (Modification Al. 1; entrée en vigueur au 01.08.2015; Abrogation Al. 2; entrée en vigueur au 01.08.2015) / Modif. 2 du 15.05.2024 (Modification Al. 1; entrée en vigueur au 01.06.2024)
+[^4]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^5]: Loi du 12.01.2010 sur la juridiction du travail ( BLV 173.61)
+[^6]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^7]: Règlement du 01.07.2002 sur le logement du personnel par les employeurs (BLV 822.01.1)
