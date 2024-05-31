@@ -4,8 +4,8 @@ sr: "412.101.222.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/643"
 title: "Ordinanza della SEFRI del 3 ottobre 2017 sulla formazione professionale di base. Tecnologa per dispositivi medici/Tecnologo per dispositivi medici con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240401-it-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Tecnologa per dispositivi medici/Tecnologo per dispositivi medici <br>con attestato federale di capacità (AFC)
 
-del 3 ottobre 2017 (Stato 1° aprile 2024)
+del 3 ottobre 2017 (Stato 1° giugno 2024)
 
 | 87101 | Tecnologa per dispositivi medici AFC Tecnologo per dispositivi medici AFC Medizinproduktetechnologin EFZ Medizinproduktetechnologe EFZ Technologue en dispositifs médicaux CFC |
 |---|---|
@@ -368,7 +368,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Disposizioni transitorie
 
-<sup>1</sup> I titolari di un attestato di un corso di livello II di assistente tecnico/a di sterilizzazione SSSO/H<sup>+</sup> con almeno cinque anni di esperienza professionale nel campo d’insegnamento del tecnologo per dispositivi medici AFC sono autorizzati a istruire le persone in formazione fino a sei anni dopo l’entrata in vigore della presente ordinanza.
+<sup>1</sup> I titolari di un attestato di un corso di livello II di assistente tecnico/a di sterilizzazione SSSO/H+ con almeno cinque anni di esperienza professionale nel campo d’insegnamento del tecnologo per dispositivi medici AFC sono autorizzati a istruire le persone in formazione fino a dieci anni dopo l’entrata in vigore della presente ordinanza.[^9]
 
 <sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 15–21) si applicano dal 1° gennaio 2021.
 
@@ -384,3 +384,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^6]: RS 412.101.241
 [^7]: Il piano di formazione del [data di approvazione SEFRI] relativo all’ordinanza della SEFRI sulla formazione professionale di base Tecnologa per dispositivi medici/Tecnologo per dispositivi medici con attestato federale di capacità (AFC) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
 [^8]: RS 412.101.241
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 29 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 192).

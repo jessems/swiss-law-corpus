@@ -4,8 +4,8 @@ sr: "412.101.222.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/643"
 title: "Verordnung des SBFI vom 3. Oktober 2017 über die berufliche Grundbildung. Medizinproduktetechnologin/Medizinproduktetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240401-de-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Medizinproduktetechnologin/Medizinproduktetechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 3. Oktober 2017 (Stand am 1. April 2024)
+vom 3. Oktober 2017 (Stand am 1. Juni 2024)
 
 | 87101 | Medizinproduktetechnologin EFZ / Medizinproduktetechnologe EFZ Technologue en dispositifs médicaux CFC Tecnologa per dispositivi medici AFC / Tecnologo per dispositivi medici AFC |
 |---|---|
@@ -368,7 +368,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Übergangsbestimmung und erstmalige Anwendung einzelner Bestimmungen
 
-<sup>1</sup> Personen mit Fachkundelehrgang II als Technische Sterilisationsassistentin/-assistent SGSV/H<sup>+</sup> und mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet der Medizinproduktetechnologin EFZ/des Medizinproduktetechnologen EFZ sind berechtigt, bis sechs Jahre nach Inkrafttreten dieser Verordnung Lernende auszubilden.
+<sup>1</sup> Personen mit Fachkundelehrgang II als Technische Sterilisationsassistentin/-assistent SGSV/H+ und mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet der Medizinproduktetechnologin EFZ / des Medizinproduktetechnologen EFZ sind berechtigt, bis zehn Jahre nach Inkrafttreten dieser Verordnung Lernende auszubilden.[^9]
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21) kommen ab dem 1. Januar 2021 zur Anwendung.
 
@@ -384,3 +384,4 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^6]: SR 412.101.241
 [^7]: Bildungsplan vom 3. Oktober 2017 zur Verordnung des SBFI über die berufliche Grundbildung für Medizinproduktetechnologin/Medizinproduktetechnologe mit eidgenössischem Fähigkeitszeugnis EFZ, zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
 [^8]: SR 412.101.241
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 29. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 193).
