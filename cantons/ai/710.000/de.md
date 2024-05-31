@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "710.000"
 title: "Enteignungsgesetz"
 lang: "de"
-version: "2004-04-25"
-source: "https://ai.clex.ch/api/de/texts_of_law/710.000/versions/1490/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/710.000/versions/2273/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1377"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Enteignungsgesetz \*
 
 (EntG)
 
-vom 30.04.1961 (Stand 25.04.2004)
+vom 30.04.1961 (Stand 01.06.2024)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -288,23 +288,23 @@ beschliesst:
 
 ###### Art. 39 Geld- und Sachleistungen
 
-<sup>1</sup> Die Entschädigung ist unter gleichzeitiger Vorlage der sie endgültig festsetzenden Urkunde beim Grundbuchamt der gelegenen Sache zu deponieren. Sofern die genaue Höhe der Entschädigung vor Abschluss des Unternehmens nicht ausgemittelt werden kann, sind vorerst 80% der voraussichtlichen Summe zu bezahlen. Der Rest ist sofort nach der Vermarkung fällig. Nachforderungen gemäss Art. 29 dieses Gesetzes bleiben vorbehalten. \*
+<sup>1</sup> Die Entschädigung ist unter gleichzeitiger Vorlage der sie endgültig festsetzenden Urkunde bei der für das Grundbuchwesen zuständigen Stelle zu deponieren. Sofern die genaue Höhe der Entschädigung vor Abschluss des Unternehmens nicht ausgemittelt werden kann, sind vorerst 80% der voraussichtlichen Summe zu bezahlen. Der Rest ist sofort nach der Vermarkung fällig. Nachforderungen gemäss Art. 29 dieses Gesetzes bleiben vorbehalten. \*
 
 <sup>2</sup> Bei Säumnis in der Erbringung von Sachleistungen verfügt die Standeskommission die erforderlichen Massnahmen.
 
 ###### Art. 40 Einsprache
 
-<sup>1</sup> Das Grundbuchamt benachrichtigt die Berechtigten von der Zahlung und fordert sie auf, allfällige Einsprachen gegen deren Richtigkeit innert zehn Tagen zu erheben. \*
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle benachrichtigt die Berechtigten von der Zahlung und fordert sie auf, allfällige Einsprachen gegen deren Richtigkeit innert zehn Tagen zu erheben. \*
 
 <sup>2</sup> Einsprachen werden von jener Instanz entschieden, welche die Entschädigungen rechtskräftig festgesetzt hat.
 
 ###### Art. 41 Auszahlung
 
-<sup>1</sup> Der Grundbuchverwalter darf die für das enteignete Grundstück und den Minderwert eines nicht enteigneten Grundstückes bezahlte Entschädigung dem Eigentümer nur mit Zustimmung allfälliger Berechtigten aus beschränkten dinglichen und vorgemerkten persönlichen Rechten auszahlen.
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle darf die für das enteignete Grundstück und den Minderwert eines nicht enteigneten Grundstücks bezahlte Entschädigung dem Eigentümer nur mit Zustimmung allfälliger Berechtigten aus beschränkten dinglichen und vorgemerkten persönlichen Rechten auszahlen. \*
 
-<sup>2</sup> Sofern es ungewiss ist, ob noch weitere Rechtsansprüche bestehen, kann der Grundbuchverwalter öffentlich auffordern, allfällige Ansprüche innert 20 Tagen anzumelden und die dafür ausgestellten Urkunden einzusenden. Die Aufforderung ist mit der Androhung zu versehen, dass die Nichtangemeldeten von der Verteilung der Entschädigung insoweit ausgeschlossen werden, als ihre Rechte nicht durch die öffentlichen Bücher festgestellt sind, und dass bis zur Vorlegung der Urkunden ihre Betreffnisse hinterlegt werden. Im übrigen erfolgt das Pfandentlassungsverfahren nach den Vorschriften des ZGB. \*
+<sup>2</sup> Sofern es ungewiss ist, ob noch weitere Rechtsansprüche bestehen, kann die für das Grundbuchwesen zuständige Stelle öffentlich auffordern, allfällige Ansprüche innert 20 Tagen anzumelden und die dafür ausgestellten Urkunden einzusenden. Die Aufforderung ist mit der Androhung zu versehen, dass die Nichtangemeldeten von der Verteilung der Entschädigung insoweit ausgeschlossen werden, als ihre Rechte nicht durch die öffentlichen Bücher festgestellt sind, und dass bis zur Vorlegung der Urkunden ihre Betreffnisse hinterlegt werden. Im übrigen erfolgt das Pfandentlassungsverfahren nach den Vorschriften des ZGB. \*
 
-<sup>3</sup> Können sich die Berechtigten über einen vom Grundbuchamt aufgestellten Verteilungsplan nicht einigen, so setzt der Grundbuchverwalter eine Frist von zehn Tagen zur Klageerhebung beim Kantonsgericht an. Bei Nichteinhaltung der Frist wird die Verteilung nach dem vorgesehenen Plan vorgenommen. \*
+<sup>3</sup> Können sich die Berechtigten über einen von der für das Grundbuchwesen zuständigen Stelle aufgestellten Verteilungsplan nicht einigen, so setzt die für das Grundbuchwesen zuständige Stelle eine Frist von zehn Tagen zur Klageerhebung beim Kantonsgericht an. Bei Nichteinhaltung der Frist wird die Verteilung nach dem vorgesehenen Plan vorgenommen. \*
 
 ###### Art. 42 Wirkung der Leistung
 
@@ -409,6 +409,11 @@ cGS -
 | 25.04.2004 | 25.04.2004 | Art. 49 | geändert | - |
 | 25.04.2004 | 25.04.2004 | Art. 50 | aufgehoben | - |
 | 25.04.2004 | 25.04.2004 | Art. 52 | geändert | - |
+| 28.04.2024 | 01.06.2024 | Art. 39 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 40 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 41 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 41 Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 41 Abs. 3 | geändert | 2024-10 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -438,9 +443,14 @@ cGS -
 | Art. 34 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 37 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 39 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 39 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 40 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 40 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 41 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 41 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 41 Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 41 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 41 Abs. 3 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 42 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 44 Abs. 1, a) | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 45 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
