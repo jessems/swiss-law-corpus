@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233345/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/252353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. Januar 2024)
+Vom 21. November 1994 (Stand 1. Juni 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Abs. 2 der Kantonsverfassung1),
 beschliesst:
@@ -270,7 +270,7 @@ GS 32.77
 § 21
 Unterlagen
 1
-Der Regierungsrat (in der Regel die zuständige Direktion) hat den Kommis sionen auf deren Verlangen insbesondere die Vorentwürfe zu Rechtssetzungsarbeiten, die Vernehmlassungseingaben und die Gutachten von Sachverständigen vorzulegen.
+Der Regierungsrat (in der Regel die zuständige Direktion) hat den Kommissionen auf deren Verlangen insbesondere die Vorentwürfe zu Rechtssetzungsarbeiten, die Vernehmlassungseingaben und die Gutachten von Sachverständigen vorzulegen.
 2
 …*
 3
@@ -361,7 +361,7 @@ Die Kommissionen können Medienkonferenzen durchführen. *
 Berichterstattung
 1
 Die Kommissionen bestimmen für jeden Beratungsgegenstand einen Berichterstatter oder eine Berichterstatterin. Liegen Minderheitsanträge vor, so sind
-sie mit Begründung in die Berichte aufzunehmen. Sie können durch einen Be richterstatter oder eine Berichterstatterin der Minderheit vor dem Landrat vertreten werden.
+sie mit Begründung in die Berichte aufzunehmen. Sie können durch einen Berichterstatter oder eine Berichterstatterin der Minderheit vor dem Landrat vertreten werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -713,7 +713,7 @@ Wenn der Antragsteller oder die Antragstellerin abwesend ist oder dem
 Landrat nicht mehr angehört, kann das entsprechende Fraktionspräsidium eine
 Motion in ein Postulat umwandeln. *
 6
-Ein Antrag auf Verkürzung der Behandlungsfrist einer Motion oder eines Pos tulats muss bei der Einreichung im Wortlaut des Vorstosses enthalten sein.
+Ein Antrag auf Verkürzung der Behandlungsfrist einer Motion oder eines Postulats muss bei der Einreichung im Wortlaut des Vorstosses enthalten sein.
 Über den Antrag ist unmittelbar nach dem Überweisungsbeschluss abzustimmen. *
 2
 
@@ -1061,7 +1061,7 @@ kann das Landratspräsidium eine Verlängerung um höchstens eine halbe Stunde a
 Verhandlungsfähigkeit
 1
 Wird während der Landratssitzung die Verhandlungsfähigkeit bezweifelt, so
-muss sie das Landratspräsidium feststellen lassen. Ist der Landrat nicht ver handlungsfähig, so beendet das Landratspräsidium die Sitzung. *
+muss sie das Landratspräsidium feststellen lassen. Ist der Landrat nicht verhandlungsfähig, so beendet das Landratspräsidium die Sitzung. *
 2
 Die Präsenz und die Verhandlungsfähigkeit werden durch den Landschreiber
 oder die Landschreiberin festgestellt.
@@ -1206,7 +1206,11 @@ Protokoll der Landratssitzungen
 Das Protokoll soll unter Hinweis auf die Akten der beratenen Geschäfte die
 Hauptgesichtspunkte der Diskussionsvoten, die Anträge, die Abstimmungsund Wahlergebnisse, die Beschlüsse sowie die Mitteilungen des Landratspräsidiums enthalten. *
 2
-Der Landrat kann die vollständige Ton-Aufzeichnung der Verhandlungen beschliessen. *
+Von den Verhandlungen werden Ton- und Bildaufzeichnungen angefertigt,
+gespeichert, öffentlich zugänglich gemacht und archiviert. Massgebend ist die
+schriftliche Fassung des Protokolls gemäss Abs. 1. *
+2bis
+Zur Wahrung schützenswerter Interessen gemäss § 55 Abs. 2 des Landratsgesetzes3) kann im Einzelfall von einer Veröffentlichung der Aufzeichnungen abgesehen werden. *
 3
 Das Protokoll wird in der Regel vor der nächsten Landratssitzung veröffentlicht. Einsprachen sind unverzüglich bei der Geschäftsleitung einzureichen.
 Wenn die Geschäftsleitung einen Änderungsantrag abgelehnt hat, so hat sie
@@ -1239,12 +1243,8 @@ Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer Namensliste im
 Durch Handerheben wird abgestimmt:
 a. * in besonderen Fällen auf Anordnung des Landratspräsidiums;
 b. * wenn die elektronische Abstimmungsanlage ihren Dienst versagt.
-7
-In den Fällen gemäss Abs. 6 stellt das Landratspräsidium fest, ob das Mehr
-unzweifelhaft ist oder ob die Stimmen gezählt werden müssen. Jedes Ratsmitglied kann die Zählung verlangen. *
-8
-Das Landratspräsidium kann mitstimmen und gibt bei Stimmengleichheit den
-Stichentscheid. *
+3) SGS 131
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1252,6 +1252,13 @@ GS 32.77
 24
 
 131.1
+
+In den Fällen gemäss Abs. 6 stellt das Landratspräsidium fest, ob das Mehr
+unzweifelhaft ist oder ob die Stimmen gezählt werden müssen. Jedes Ratsmitglied kann die Zählung verlangen. *
+8
+Das Landratspräsidium kann mitstimmen und gibt bei Stimmengleichheit den
+Stichentscheid. *
+7
 
 § 86 *
 Abstimmungen mit Namensliste
@@ -1292,13 +1299,6 @@ auch dann die Stimmen gleich, so entscheidet das vom Landratspräsidium gezogene
 2
 Sind mehrere gleichartige Einzelwahlen vorzunehmen, so kann der Landrat
 die Durchführung aller Wahlen in einem Wahlakt beschliessen.
-§ 89
-Listenwahl
-1
-Die Wahl mehrerer Mitglieder eines Organs erfolgt gleichzeitig auf einer Liste.
-Diese darf höchstens so viele Namen aufweisen, als Personen zu wählen sind.
-Überzählige Namen werden am Ende der Liste gestrichen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1307,19 +1307,23 @@ GS 32.77
 
 131.1
 
+§ 89
+Listenwahl
+1
+Die Wahl mehrerer Mitglieder eines Organs erfolgt gleichzeitig auf einer Liste.
+Diese darf höchstens so viele Namen aufweisen, als Personen zu wählen sind.
+Überzählige Namen werden am Ende der Liste gestrichen.
+2
 Das absolute Mehr wird errechnet, indem die Zahl der gültigen Stimmen
 durch die doppelte Zahl der zu Wählenden geteilt wird. Die auf den Quotienten
 folgende höhere ganze Zahl ist das absolute Mehr.
 3
-Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so sind
-jene mit der höheren Stimmenzahl gewählt. Ergeben sich wegen gleicher Stimmenzahl überzählige Gewählte, so findet ein 2. Wahlgang statt, bei dem das
+Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so sind jene mit der höheren Stimmenzahl gewählt. Ergeben sich wegen gleicher Stimmenzahl überzählige Gewählte, so findet ein 2. Wahlgang statt, bei dem das
 relative Mehr gilt. Ergibt sich erneut Stimmengleichheit, so entscheidet das
 vom Landratspräsidium gezogene Los. *
 4
 Erreichen weniger Personen, als zu wählen sind, das absolute Mehr, so findet
 ein 2. Wahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei Stimmengleichheit, so entscheidet das vom Landratspräsidium gezogene Los. *
-2
-
 5.5 Medien
 § 90
 Unterstützung der Medien
@@ -1344,10 +1348,6 @@ Diese dürfen nicht im Widerspruch zum Landratsgesetz stehen. *
 Revision der Geschäftsordnung
 1
 Die Geschäftsleitung, die Kommissionen, die Fraktionen und die Ratsmitglieder können jederzeit mit einem Verfahrenspostulat die Änderung der Geschäftsordnung beantragen. *
-2
-Die Geschäftsleitung oder eine Spezialkommission hat eine entsprechende
-Vorlage zu unterbreiten. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1356,12 +1356,16 @@ GS 32.77
 
 131.1
 
+Die Geschäftsleitung oder eine Spezialkommission hat eine entsprechende
+Vorlage zu unterbreiten. *
+2
+
 § 93
 Inkrafttreten
 1
-Die Geschäftsordnung tritt zusammen mit dem Landratsgesetz in Kraft3).
+Die Geschäftsordnung tritt zusammen mit dem Landratsgesetz in Kraft4).
 
-3) In Kraft seit 1. Juli 1995.
+4) In Kraft seit 1. Juli 1995.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1371,8 +1375,8 @@ GS 32.77
 
 27
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1396,7 +1400,7 @@ GS 32.77
 
 01.02.2001
 
-§ 33 Abs. 1, lit. c.
+§ 33 Abs. 1, Bst. c.
 
 geändert
 
@@ -1446,7 +1450,7 @@ GS 34.329
 
 01.07.2002
 
-§ 13 Abs. 1, lit. e.
+§ 13 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -1466,7 +1470,7 @@ GS 34.521
 
 01.01.2005
 
-§ 16 Abs. 2, lit. i.
+§ 16 Abs. 2, Bst. i.
 
 eingefügt
 
@@ -1536,7 +1540,7 @@ GS 35.762
 
 01.01.2006
 
-§ 30 Abs. 1, lit. b.
+§ 30 Abs. 1, Bst. b.
 
 geändert
 
@@ -1596,7 +1600,7 @@ GS 35.762
 
 01.01.2006
 
-§ 36 Abs. 1, lit. b.
+§ 36 Abs. 1, Bst. b.
 
 geändert
 
@@ -1626,7 +1630,7 @@ GS 35.762
 
 01.01.2006
 
-§ 39 Abs. 1, lit. c.
+§ 39 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -1676,7 +1680,7 @@ GS 35.762
 
 01.01.2006
 
-§ 58 Abs. 1, lit. h.
+§ 58 Abs. 1, Bst. h.
 
 eingefügt
 
@@ -1716,7 +1720,7 @@ GS 35.762
 
 01.01.2006
 
-§ 80 Abs. 1, lit. e.
+§ 80 Abs. 1, Bst. e.
 
 geändert
 
@@ -1769,7 +1773,7 @@ GS 32.77
 131.1
 
 28
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1783,7 +1787,7 @@ Publiziert mit
 
 01.01.2008
 
-§ 58 Abs. 1, lit. ebis.
+§ 58 Abs. 1, Bst. ebis.
 
 eingefügt
 
@@ -1813,7 +1817,7 @@ GS 36.393
 
 01.07.2008
 
-§ 30 Abs. 1, lit. e.
+§ 30 Abs. 1, Bst. e.
 
 geändert
 
@@ -1853,7 +1857,7 @@ GS 36.1130
 
 01.07.2011
 
-§ 34 Abs. 1bis, lit. b.
+§ 34 Abs. 1bis, Bst. b.
 
 geändert
 
@@ -1903,7 +1907,7 @@ GS 38.61
 
 01.07.2014
 
-§ 33 Abs. 1, lit. a.
+§ 33 Abs. 1, Bst. a.
 
 geändert
 
@@ -1913,7 +1917,7 @@ GS 2014.027
 
 01.07.2014
 
-§ 33 Abs. 1, lit. d.
+§ 33 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -1923,7 +1927,7 @@ GS 2014.027
 
 01.07.2014
 
-§ 34 Abs. 1bis, lit. a.
+§ 34 Abs. 1bis, Bst. a.
 
 aufgehoben
 
@@ -1953,7 +1957,7 @@ GS 2014.027
 
 01.07.2014
 
-§ 85 Abs. 6, lit. b.
+§ 85 Abs. 6, Bst. b.
 
 eingefügt
 
@@ -2123,7 +2127,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 geändert
 
@@ -2143,7 +2147,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 12 Abs. 1, lit. a.
+§ 12 Abs. 1, Bst. a.
 
 geändert
 
@@ -2153,7 +2157,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 geändert
 
@@ -2163,7 +2167,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 12 Abs. 1, lit. c.
+§ 12 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -2173,7 +2177,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 12 Abs. 1, lit. d.
+§ 12 Abs. 1, Bst. d.
 
 geändert
 
@@ -2196,7 +2200,7 @@ GS 32.77
 131.1
 
 29
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2220,7 +2224,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 geändert
 
@@ -2230,7 +2234,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 geändert
 
@@ -2240,7 +2244,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 13 Abs. 1, lit. c.
+§ 13 Abs. 1, Bst. c.
 
 geändert
 
@@ -2250,7 +2254,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 13 Abs. 1, lit. d.
+§ 13 Abs. 1, Bst. d.
 
 geändert
 
@@ -2260,7 +2264,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 13 Abs. 1, lit. e.
+§ 13 Abs. 1, Bst. e.
 
 geändert
 
@@ -2420,7 +2424,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 26 Abs. 1, lit. a.
+§ 26 Abs. 1, Bst. a.
 
 geändert
 
@@ -2430,7 +2434,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 26 Abs. 1, lit. b.
+§ 26 Abs. 1, Bst. b.
 
 geändert
 
@@ -2440,7 +2444,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 26 Abs. 1, lit. c.
+§ 26 Abs. 1, Bst. c.
 
 geändert
 
@@ -2470,7 +2474,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 31 Abs. 1, lit. a.
+§ 31 Abs. 1, Bst. a.
 
 geändert
 
@@ -2500,7 +2504,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 39 Abs. 1, lit. g.
+§ 39 Abs. 1, Bst. g.
 
 geändert
 
@@ -2510,7 +2514,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 43 Abs. 2, lit. b.
+§ 43 Abs. 2, Bst. b.
 
 geändert
 
@@ -2623,7 +2627,7 @@ GS 32.77
 131.1
 
 30
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2787,7 +2791,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 76 Abs. 1, lit. a.
+§ 76 Abs. 1, Bst. a.
 
 geändert
 
@@ -2897,7 +2901,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 85 Abs. 6, lit. a.
+§ 85 Abs. 6, Bst. a.
 
 geändert
 
@@ -2907,7 +2911,7 @@ GS 2014.100
 
 01.07.2015
 
-§ 85 Abs. 6, lit. b.
+§ 85 Abs. 6, Bst. b.
 
 geändert
 
@@ -3037,7 +3041,7 @@ GS 2015.011
 
 01.07.2015
 
-§ 39 Abs. 1, lit. g.
+§ 39 Abs. 1, Bst. g.
 
 geändert
 
@@ -3050,7 +3054,7 @@ GS 32.77
 131.1
 
 31
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3234,7 +3238,7 @@ GS 2017.058
 
 01.11.2017
 
-§ 79 Abs. 1, lit. a.
+§ 79 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -3244,7 +3248,7 @@ GS 2017.058
 
 01.11.2017
 
-§ 79 Abs. 1, lit. b.
+§ 79 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -3414,7 +3418,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 26 Abs. 1, lit. b.
+§ 26 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -3444,7 +3448,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 34 Abs. 1bis, lit. b.
+§ 34 Abs. 1bis, Bst. b.
 
 aufgehoben
 
@@ -3477,7 +3481,7 @@ GS 32.77
 131.1
 
 32
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3491,7 +3495,7 @@ Publiziert mit
 
 01.07.2017
 
-§ 43 Abs. 2, lit. a.
+§ 43 Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -3501,7 +3505,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 43 Abs. 2, lit. b.
+§ 43 Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -3511,7 +3515,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 43 Abs. 2, lit. c.
+§ 43 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -3631,7 +3635,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 80 Abs. 1, lit. dbis.
+§ 80 Abs. 1, Bst. dbis.
 
 eingefügt
 
@@ -3641,7 +3645,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 80 Abs. 1, lit. f.
+§ 80 Abs. 1, Bst. f.
 
 geändert
 
@@ -3681,7 +3685,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 90 Abs. 2, lit. a.
+§ 90 Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -3691,7 +3695,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 90 Abs. 2, lit. b.
+§ 90 Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -3701,7 +3705,7 @@ GS 2017.035
 
 01.07.2017
 
-§ 90 Abs. 2, lit. c.
+§ 90 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -3721,7 +3725,7 @@ GS 2017.035
 
 17.05.2018
 
-§ 58 Abs. 1, lit. e.
+§ 58 Abs. 1, Bst. e.
 
 geändert
 
@@ -3801,7 +3805,7 @@ GS 2019.046
 
 01.07.2020
 
-§ 58 Abs. 1, lit. e.
+§ 58 Abs. 1, Bst. e.
 
 geändert
 
@@ -3904,7 +3908,7 @@ GS 32.77
 131.1
 
 33
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3918,7 +3922,7 @@ Publiziert mit
 
 01.01.2024
 
-§ 58 Abs. 1, lit. g.
+§ 58 Abs. 1, Bst. g.
 
 geändert
 
@@ -3928,7 +3932,7 @@ GS 2023.090
 
 01.01.2024
 
-§ 58 Abs. 1, lit. h.
+§ 58 Abs. 1, Bst. h.
 
 geändert
 
@@ -3938,7 +3942,7 @@ GS 2023.090
 
 01.01.2024
 
-§ 58 Abs. 1, lit. i.
+§ 58 Abs. 1, Bst. i.
 
 eingefügt
 
@@ -3978,7 +3982,7 @@ GS 2023.101
 
 01.01.2024
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 geändert
 
@@ -3988,7 +3992,7 @@ GS 2023.101
 
 01.01.2024
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 geändert
 
@@ -4004,6 +4008,36 @@ Inhalt geändert
 
 GS 2023.101
 
+21.03.2024
+
+01.06.2024
+
+§ 83 Abs. 2
+
+geändert
+
+GS 2024.015
+
+21.03.2024
+
+01.06.2024
+
+§ 83 Abs. 2bis
+
+eingefügt
+
+GS 2024.015
+
+21.03.2024
+
+01.06.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.015
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -4012,10 +4046,10 @@ GS 32.77
 
 34
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4363,7 +4397,7 @@ totalrevidiert
 
 GS 35.762
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -4373,7 +4407,7 @@ geändert
 
 GS 2014.100
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 14.12.2023
 
@@ -4383,7 +4417,7 @@ geändert
 
 GS 2023.101
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 14.12.2023
 
@@ -4412,7 +4446,7 @@ GS 32.77
 35
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4430,7 +4464,7 @@ geändert
 
 GS 2014.100
 
-§ 12 Abs. 1, lit. a.
+§ 12 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -4440,7 +4474,7 @@ geändert
 
 GS 2014.100
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -4450,7 +4484,7 @@ geändert
 
 GS 2014.100
 
-§ 12 Abs. 1, lit. c.
+§ 12 Abs. 1, Bst. c.
 
 10.04.2014
 
@@ -4460,7 +4494,7 @@ aufgehoben
 
 GS 2014.100
 
-§ 12 Abs. 1, lit. d.
+§ 12 Abs. 1, Bst. d.
 
 10.04.2014
 
@@ -4490,7 +4524,7 @@ geändert
 
 GS 2014.100
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -4500,7 +4534,7 @@ geändert
 
 GS 2014.100
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -4510,7 +4544,7 @@ geändert
 
 GS 2014.100
 
-§ 13 Abs. 1, lit. c.
+§ 13 Abs. 1, Bst. c.
 
 10.04.2014
 
@@ -4520,7 +4554,7 @@ geändert
 
 GS 2014.100
 
-§ 13 Abs. 1, lit. d.
+§ 13 Abs. 1, Bst. d.
 
 10.04.2014
 
@@ -4530,7 +4564,7 @@ geändert
 
 GS 2014.100
 
-§ 13 Abs. 1, lit. e.
+§ 13 Abs. 1, Bst. e.
 
 07.02.2002
 
@@ -4540,7 +4574,7 @@ eingefügt
 
 GS 34.515
 
-§ 13 Abs. 1, lit. e.
+§ 13 Abs. 1, Bst. e.
 
 10.04.2014
 
@@ -4610,7 +4644,7 @@ aufgehoben
 
 GS 2014.100
 
-§ 16 Abs. 2, lit. i.
+§ 16 Abs. 2, Bst. i.
 
 23.09.2004
 
@@ -4760,7 +4794,7 @@ geändert
 
 GS 2016.041
 
-§ 26 Abs. 1, lit. a.
+§ 26 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -4770,7 +4804,7 @@ geändert
 
 GS 2014.100
 
-§ 26 Abs. 1, lit. b.
+§ 26 Abs. 1, Bst. b.
 
 10.04.2014
 
@@ -4780,7 +4814,7 @@ geändert
 
 GS 2014.100
 
-§ 26 Abs. 1, lit. b.
+§ 26 Abs. 1, Bst. b.
 
 15.06.2017
 
@@ -4790,7 +4824,7 @@ aufgehoben
 
 GS 2017.035
 
-§ 26 Abs. 1, lit. c.
+§ 26 Abs. 1, Bst. c.
 
 10.04.2014
 
@@ -4839,7 +4873,7 @@ GS 32.77
 36
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4867,7 +4901,7 @@ geändert
 
 GS 35.762
 
-§ 30 Abs. 1, lit. b.
+§ 30 Abs. 1, Bst. b.
 
 01.12.2005
 
@@ -4877,7 +4911,7 @@ geändert
 
 GS 35.762
 
-§ 30 Abs. 1, lit. e.
+§ 30 Abs. 1, Bst. e.
 
 10.04.2008
 
@@ -4897,7 +4931,7 @@ geändert
 
 GS 38.61
 
-§ 31 Abs. 1, lit. a.
+§ 31 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -4947,7 +4981,7 @@ geändert
 
 GS 35.762
 
-§ 33 Abs. 1, lit. a.
+§ 33 Abs. 1, Bst. a.
 
 13.02.2014
 
@@ -4957,7 +4991,7 @@ geändert
 
 GS 2014.027
 
-§ 33 Abs. 1, lit. c.
+§ 33 Abs. 1, Bst. c.
 
 25.01.2001
 
@@ -4967,7 +5001,7 @@ geändert
 
 GS 34.29
 
-§ 33 Abs. 1, lit. d.
+§ 33 Abs. 1, Bst. d.
 
 13.02.2014
 
@@ -4997,7 +5031,7 @@ eingefügt
 
 GS 35.762
 
-§ 34 Abs. 1bis, lit. a.
+§ 34 Abs. 1bis, Bst. a.
 
 13.02.2014
 
@@ -5007,7 +5041,7 @@ aufgehoben
 
 GS 2014.027
 
-§ 34 Abs. 1bis, lit. b.
+§ 34 Abs. 1bis, Bst. b.
 
 28.10.2010
 
@@ -5017,7 +5051,7 @@ geändert
 
 GS 37.384
 
-§ 34 Abs. 1bis, lit. b.
+§ 34 Abs. 1bis, Bst. b.
 
 15.06.2017
 
@@ -5077,7 +5111,7 @@ totalrevidiert
 
 GS 36.632
 
-§ 36 Abs. 1, lit. b.
+§ 36 Abs. 1, Bst. b.
 
 01.12.2005
 
@@ -5127,7 +5161,7 @@ geändert
 
 GS 2015.011
 
-§ 39 Abs. 1, lit. c.
+§ 39 Abs. 1, Bst. c.
 
 01.12.2005
 
@@ -5137,7 +5171,7 @@ aufgehoben
 
 GS 35.762
 
-§ 39 Abs. 1, lit. g.
+§ 39 Abs. 1, Bst. g.
 
 10.04.2014
 
@@ -5147,7 +5181,7 @@ geändert
 
 GS 2014.100
 
-§ 39 Abs. 1, lit. g.
+§ 39 Abs. 1, Bst. g.
 
 12.02.2015
 
@@ -5167,7 +5201,7 @@ geändert
 
 GS 2017.035
 
-§ 43 Abs. 2, lit. a.
+§ 43 Abs. 2, Bst. a.
 
 15.06.2017
 
@@ -5177,7 +5211,7 @@ aufgehoben
 
 GS 2017.035
 
-§ 43 Abs. 2, lit. b.
+§ 43 Abs. 2, Bst. b.
 
 10.04.2014
 
@@ -5187,7 +5221,7 @@ geändert
 
 GS 2014.100
 
-§ 43 Abs. 2, lit. b.
+§ 43 Abs. 2, Bst. b.
 
 15.06.2017
 
@@ -5197,7 +5231,7 @@ aufgehoben
 
 GS 2017.035
 
-§ 43 Abs. 2, lit. c.
+§ 43 Abs. 2, Bst. c.
 
 15.06.2017
 
@@ -5266,7 +5300,7 @@ GS 32.77
 37
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5574,7 +5608,7 @@ geändert
 
 GS 2014.100
 
-§ 58 Abs. 1, lit. e.
+§ 58 Abs. 1, Bst. e.
 
 17.05.2018
 
@@ -5584,7 +5618,7 @@ geändert
 
 GS 2018.034
 
-§ 58 Abs. 1, lit. e.
+§ 58 Abs. 1, Bst. e.
 
 13.02.2020
 
@@ -5594,7 +5628,7 @@ geändert
 
 GS 2020.015
 
-§ 58 Abs. 1, lit. ebis.
+§ 58 Abs. 1, Bst. ebis.
 
 21.06.2007
 
@@ -5604,7 +5638,7 @@ eingefügt
 
 GS 36.263
 
-§ 58 Abs. 1, lit. g.
+§ 58 Abs. 1, Bst. g.
 
 26.01.2023
 
@@ -5614,7 +5648,7 @@ geändert
 
 GS 2023.090
 
-§ 58 Abs. 1, lit. h.
+§ 58 Abs. 1, Bst. h.
 
 01.12.2005
 
@@ -5624,7 +5658,7 @@ eingefügt
 
 GS 35.762
 
-§ 58 Abs. 1, lit. h.
+§ 58 Abs. 1, Bst. h.
 
 26.01.2023
 
@@ -5634,7 +5668,7 @@ geändert
 
 GS 2023.090
 
-§ 58 Abs. 1, lit. i.
+§ 58 Abs. 1, Bst. i.
 
 26.01.2023
 
@@ -5693,7 +5727,7 @@ GS 32.77
 38
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5981,7 +6015,7 @@ geändert
 
 GS 2014.100
 
-§ 76 Abs. 1, lit. a.
+§ 76 Abs. 1, Bst. a.
 
 10.04.2014
 
@@ -6051,7 +6085,7 @@ geändert
 
 GS 2017.058
 
-§ 79 Abs. 1, lit. a.
+§ 79 Abs. 1, Bst. a.
 
 01.06.2017
 
@@ -6061,7 +6095,7 @@ aufgehoben
 
 GS 2017.058
 
-§ 79 Abs. 1, lit. b.
+§ 79 Abs. 1, Bst. b.
 
 01.06.2017
 
@@ -6120,7 +6154,7 @@ GS 32.77
 39
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -6128,7 +6162,7 @@ Wirkung
 
 Publiziert mit
 
-§ 80 Abs. 1, lit. dbis.
+§ 80 Abs. 1, Bst. dbis.
 
 15.06.2017
 
@@ -6138,7 +6172,7 @@ eingefügt
 
 GS 2017.035
 
-§ 80 Abs. 1, lit. e.
+§ 80 Abs. 1, Bst. e.
 
 01.12.2005
 
@@ -6148,7 +6182,7 @@ geändert
 
 GS 35.762
 
-§ 80 Abs. 1, lit. f.
+§ 80 Abs. 1, Bst. f.
 
 15.06.2017
 
@@ -6187,6 +6221,26 @@ GS 2014.100
 geändert
 
 GS 2017.035
+
+§ 83 Abs. 2
+
+21.03.2024
+
+01.06.2024
+
+geändert
+
+GS 2024.015
+
+§ 83 Abs. 2bis
+
+21.03.2024
+
+01.06.2024
+
+eingefügt
+
+GS 2024.015
 
 § 83 Abs. 3
 
@@ -6268,7 +6322,7 @@ geändert
 
 GS 36.26
 
-§ 85 Abs. 6, lit. a.
+§ 85 Abs. 6, Bst. a.
 
 10.04.2014
 
@@ -6278,7 +6332,7 @@ geändert
 
 GS 2014.100
 
-§ 85 Abs. 6, lit. b.
+§ 85 Abs. 6, Bst. b.
 
 13.02.2014
 
@@ -6288,7 +6342,7 @@ eingefügt
 
 GS 2014.027
 
-§ 85 Abs. 6, lit. b.
+§ 85 Abs. 6, Bst. b.
 
 10.04.2014
 
@@ -6388,7 +6442,7 @@ geändert
 
 GS 2017.035
 
-§ 90 Abs. 2, lit. a.
+§ 90 Abs. 2, Bst. a.
 
 15.06.2017
 
@@ -6398,7 +6452,7 @@ aufgehoben
 
 GS 2017.035
 
-§ 90 Abs. 2, lit. b.
+§ 90 Abs. 2, Bst. b.
 
 15.06.2017
 
@@ -6408,7 +6462,7 @@ aufgehoben
 
 GS 2017.035
 
-§ 90 Abs. 2, lit. c.
+§ 90 Abs. 2, Bst. c.
 
 15.06.2017
 
@@ -6518,6 +6572,23 @@ Inhalt geändert
 
 GS 2017.058
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+40
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 01.06.2017
@@ -6537,23 +6608,6 @@ Anhang 1
 Inhalt geändert
 
 GS 2017.035
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-40
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Anhang 1
 
@@ -6645,6 +6699,16 @@ Inhalt geändert
 
 GS 2023.101
 
+Anhang 1
+
+21.03.2024
+
+01.06.2024
+
+Inhalt geändert
+
+GS 2024.015
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -6687,6 +6751,11 @@ GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
+21.03.2024 2024.015
+
+01.06.2024 2024/58, Änderung der Geschäftsordnung des
+Landrats: Ton- und Bildaufzeichnungen
+
 14.12.2023 2023.101
 
 01.01.2024 2023/331, Anpassung Landratsentschädigung
@@ -6710,14 +6779,14 @@ Ombudsman – Einführung des JobsharingModells
 20.05.2021 2021.068
 
 23.07.2021 2021/159, Abstimmungen in Abwesenheit bei
-Krisensituationen
-
-13.02.2020 2020.015
-
-01.07.2020 2019/589, Berücksichtigung Klima in Vorlagen
 1/3
 
 Vademecum SGS 131.1
+
+Krisensituationen
+13.02.2020 2020.015
+
+01.07.2020 2019/589, Berücksichtigung Klima in Vorlagen
 
 29.08.2019 2019.046
 
@@ -6813,6 +6882,12 @@ und Berichtswesen
 
 01.07.2009 2008/052, Finanzkontrollgesetz
 
+Fraktionspräsi-
+
+2/3
+
+Vademecum SGS 131.1
+
 10.04.2008
 
 36.632
@@ -6824,12 +6899,6 @@ und Berichtswesen
 36.393
 
 01.07.2007 2007/186, Anpassungen Entschädigungen LR
-
-Fraktionspräsi-
-
-2/3
-
-Vademecum SGS 131.1
 
 21.06.2007
 
