@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.5"
 title: "Organisationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/172.110.5-123.html"
+version: "2024-06-01"
+source: "https://zh.odat.ch/cc/172.110.5-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23844"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -249,13 +249,27 @@ Die Ämter erfüllen in den Zuständigkeitsbereichen gemäss Anhang 2 folgende A
 - i. Personalgeschäfte, soweit sie dem Amt übertragen sind,
 - j. Vertretung des Amts gegen aussen unter Beachtung der Vorgaben gemäss §§ 30–32.
 
+###### § 13a[^7] Amtliche Medizinalpersonen und andere Leitungspersonen mit Fachaufsicht
+
+<sup>1</sup> Das Amt für Gesundheit beschäftigt folgende amtliche Medizinalpersonen:
+
+- a. Kantonsärztin oder Kantonsarzt,
+- b. Kantonszahnärztin oder Kantonszahnarzt,
+- c. Kantonspsychiaterin oder Kantonspsychiater.
+
+<sup>2</sup> Die Kantonale Heilmittelkontrolle beschäftigt die Kantonsapothekerin oder den Kantonsapotheker.
+
+<sup>3</sup> Das Kantonale Labor beschäftigt die Kantonschemikerin oder den Kantonschemiker.
+
+<sup>4</sup> Das Veterinäramt beschäftigt die Kantonstierärztin oder den Kantonstierarzt.
+
 ###### § 14 Organisationsreglement
 
 <sup>1</sup> Die Amtsleiterin oder der Amtsleiter regelt für das Amt schriftlich und nachvollziehbar:
 
 - a. Gliederung und Organisation,
 - b. Unterstellungsverhältnisse,
-- c. Aufgaben der Organisationseinheiten des Amts und der Direktunterstellten,
+- c. [^8] Aufgaben der Organisationseinheiten des Amts, der Direktunterstellten sowie der amtlichen Medizinalpersonen und anderer Leitungspersonen nach § 13 a,
 - d. Aufgaben, Entscheidbefugnisse und Ausgabenkompetenzen der Organisationseinheiten,
 - e. Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen, unter Berücksichtigung von §§ 30 und 31.
 
@@ -296,7 +310,7 @@ Die Ämter handeln und entscheiden in den Zuständigkeitsbereichen gemäss Anhan
 
 - a. neue oder gebundene einmalige Ausgaben bis Fr. 250 000,
 - b. neue oder gebundene wiederkehrende Ausgaben bis jährlich Fr. 50 000,
-- c. gebundene Ausgaben in unbegrenzter Höhe, sofern sie zulasten eines der in Anhang 1 der Finanzcontrollingverordnung vom 5. März 2008 (FCV)[^7] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind,
+- c. gebundene Ausgaben in unbegrenzter Höhe, sofern sie zulasten eines der in Anhang 1 der Finanzcontrollingverordnung vom 5. März 2008 (FCV)[^9] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind,
 - d. gebundene Ausgaben in unbegrenzter Höhe, sofern sie aufgrund einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden.
 
 <sup>3</sup> Die Ausgabenkompetenzen gelten sinngemäss auch für folgende Geschäfte:
@@ -525,7 +539,7 @@ Das Veterinäramt (VETA) ist wie folgt gegliedert:
 
 | Amt | Zuständigkeitsbereich |
 |---|---|
-| 1. Amt für Gesundheit | a. Versorgungsplanung: Planung und Controlling der stationären und ambulanten Gesundheitsversorgung in der Akutsomatik, Psychiatrie und Rehabilitation (einschliesslich Definition der Leistungsgruppen, Versorgungsanalysen, Leistungscontrolling, Qualitätsentwicklung und -controlling); Versorgungsanalysen sowie Berechnung der Normdefizite und Kennzahlen im Langzeitbereich; Optimierung Rettungswesen; Prüfung von Subventionsanträgen gemäss § 11 SPFG; Durchführung von Kodierrevisionen b. Kantonsärztlicher Dienst: übertragbare Krankheiten einschliesslich Impfwesen und Epidemien; Gesundheitsversorgung in besonderen und ausserordentlichen Lagen und im Bereich Bevölkerungsschutz; Prävention und Gesundheitsförderung; Mitwirkung bei Aufsicht über Ärztinnen und Ärzte; Spezialbewilligungen insbesondere in den Bereichen Fortpflanzungsmedizin, Betäubungsmittel und Schwangerschaftsabbruch c. Bewilligungen und Aufsicht: Gesundheitspolizeiliche Be-Bewilligungen sowie Zulassungen nach KVG für Institutionen des Gesundheitswesens und für Medizinal- und Gesundheitsfachpersonen unter Vorbehalt der Zuständigkeit der Kantonalen Heilmittelkontrolle und des Veterinäramts; (Ober-)Aufsicht über diese Institutionen und Personen einschliesslich Schulzahnpflege d. Tarife und Rechnungskontrolle: Tarife nach KVG; Mitwirkung am Prämiengenehmigungsprozess nach KVG; Wirtschaftlichkeitsvergleiche; Kontraktmanagement mit Leistungserbringern; Abrechnung und Kontrolle des Kantonsanteils für stationäre Leistungen e. Datenanalyse: Datenerhebung und Datenmanagement ment; Bedarfsprognosen; Kostenvergleiche; SPLG-Grouper f. Recht: juristische Unterstützung der Amtsleitung und Abteilungen; Rechtsetzung bei weniger komplexen Rechtsetzungsvorhaben; Führung förmlicher Aufsichts- und Beschwerdeverfahren gegenüber Medizinal- und Gesundheitsfachpersonen sowie Institutionen des Gesundheitswesens; Befreiung von der beruflichen Schweigepflicht nach Art. 321 StGB bei allen Medizinal- und Gesundheitsfachpersonen g. Amtsstab: administrative Unterstützung des Amts und des Amtschefs |
+| 1. Amt für Gesundheit | a.<sup>[^8]</sup> Versorgungsplanung: Planung und Controlling der stationären und ambulanten Gesundheitsversorgung in der Akutsomatik, Psychiatrie und Rehabilitation (einschliesslich Definition der Leistungsgruppen, Versorgungsanalysen, Leistungscontrolling, Qualitätsentwicklung und -controlling); Versorgungsanalysen sowie Berechnung der Normdefizite und Kennzahlen im Langzeitbereich; Optimierung Rettungswesen; Prüfung von Subventionsanträgen gemäss § 11 SPFG; Durchführung von Kodierrevisionen; kantonspsychiatrische Tätigkeit b. Kantonsärztlicher Dienst: übertragbare Krankheiten einschliesslich Impfwesen und Epidemien; Gesundheitsversorgung in besonderen und ausserordentlichen Lagen und im Bereich Bevölkerungsschutz; Prävention und Gesundheitsförderung; Mitwirkung bei Aufsicht über Ärztinnen und Ärzte; Spezialbewilligungen insbesondere in den Bereichen Fortpflanzungsmedizin, Betäubungsmittel und Schwangerschaftsabbruch c. Bewilligungen und Aufsicht: Gesundheitspolizeiliche Be-Bewilligungen sowie Zulassungen nach KVG für Institutionen des Gesundheitswesens und für Medizinal- und Gesundheitsfachpersonen unter Vorbehalt der Zuständigkeit der Kantonalen Heilmittelkontrolle und des Veterinäramts; (Ober-)Aufsicht über diese Institutionen und Personen einschliesslich Schulzahnpflege d. Tarife und Rechnungskontrolle: Tarife nach KVG; Mitwirkung am Prämiengenehmigungsprozess nach KVG; Wirtschaftlichkeitsvergleiche; Kontraktmanagement mit Leistungserbringern; Abrechnung und Kontrolle des Kantonsanteils für stationäre Leistungen e. Datenanalyse: Datenerhebung und Datenmanagement ment; Bedarfsprognosen; Kostenvergleiche; SPLG-Grouper f. Recht: juristische Unterstützung der Amtsleitung und Abteilungen; Rechtsetzung bei weniger komplexen Rechtsetzungsvorhaben; Führung förmlicher Aufsichts- und Beschwerdeverfahren gegenüber Medizinal- und Gesundheitsfachpersonen sowie Institutionen des Gesundheitswesens; Befreiung von der beruflichen Schweigepflicht nach Art. 321 StGB bei allen Medizinal- und Gesundheitsfachpersonen g. Amtsstab: administrative Unterstützung des Amts und des Amtschefs |
 | 2.<sup>[^3]</sup> |  |
 | 3. Kantonale Heilmittelkontrolle | a. Vollzug der Heilmittelgesetzgebung: Bewilligungsertei-erteilung für Herstellung, Abgabe und Versandhandel von Arzneimitteln sowie für Lagerung von Blut und Blutprodukten; Kontrolle der Arzneimittelherstellung, des Arzneimittelgrosshandels und der Heilmittelabgabe; Marktüberwachung von Heilmitteln b. Vollzug der Betäubungsmittelgesetzgebung: Bewilligungserteilung für Umgang mit Betäubungsmitteln, Betriebskontrollen, Abgabe amtlicher Formulare für Betäubungsmittelrezepte c. Vollzug der Medizinalberufegesetzgebung: Bewilligungserteilung an Apothekerinnen und Apotheker, Drogistinen und Drogisten, Optometristinnen und Optometristen sowie deren Aufsicht |
 | 4. Kantonales Labor | a. Vollzug der Lebensmittelgesetzgebung: Chemische, mikrobiologische und physikalische Untersuchung von Lebensmitteln und Gebrauchsgegenständen; Betriebskontrollen in den der Lebensmittelgesetzgebung unterstellten Betrieben b. Koordination des kantonalen Vollzugs und Vollzug von Teilen der Chemikaliengesetzgebung: Sicherheit von Chemikalien durch Betriebs- und Marktkontrollen c. Kontrolle des Badewassers in Oberflächengewässern d. Vollzug der rechtlichen Werbebeschränkungen für Suchtmittel e. Kontrolle der Solarien nach NISSG |
@@ -537,4 +551,6 @@ Das Veterinäramt (VETA) ist wie folgt gegliedert:
 [^4]: Fassung gemäss Vfg. vom 25. August 2023 (OS 78, 379; ABl 2023-09-15). In Kraft seit 1. September 2023.
 [^5]: Eingefügt durch Vfg. vom 25. August 2023 (OS 78, 379; ABl 2023-09-15). In Kraft seit 1. September 2023.
 [^6]: LS 170.4.
-[^7]: LS 611.2.
+[^7]: Eingefügt durch Vfg. vom 4. April 2024 (OS 79, 165; ABl 2024-04-12). In Kraft seit 1. Juni 2024.
+[^8]: Fassung gemäss Vfg. vom 4. April 2024 (OS 79, 165; ABl 2024-04-12). In Kraft seit 1. Juni 2024.
+[^9]: LS 611.2.
