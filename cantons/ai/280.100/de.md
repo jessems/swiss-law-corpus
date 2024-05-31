@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "280.100"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2022-05-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/280.100/versions/2029/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/280.100/versions/2272/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/780"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-vom 28.04.1996 (Stand 01.05.2022)
+vom 28.04.1996 (Stand 01.06.2024)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -25,30 +25,30 @@ beschliesst:
 
 # l. Organisation
 
-###### Art. 1 Betreibungskreise
+###### Art. 1 Betreibungskreis \*
 
-<sup>1</sup> Der Kanton Appenzell I. Rh. bildet für die Durchführung der Schuldbetreibung zwei Betreibungskreise, nämlich
+<sup>1</sup> Der Kanton Appenzell I.Rh. bildet für die Durchführung der Schuldbetreibung einen Betreibungskreis. \*
 
-- a) \* den Betreibungskreis Appenzell mit den Bezirken Appenzell, Schwende-Rüte, Schlatt-Haslen und Gonten;
-- b) den Betreibungskreis Oberegg mit dem Bezirk Oberegg.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Die Betreibungsämter haben ihren Sitz in Appenzell bzw. Oberegg.
+<sup>2</sup> Der Sitz der für das Betreibungswesen zuständigen Stelle ist Appenzell. \*
 
 ###### Art. 2 Konkurskreis
 
-<sup>1</sup> Der Kanton Appenzell I. Rh. bildet für die Durchführung der Konkurse einen Konkurskreis. Der Sitz des Konkursamtes befindet sich in Appenzell.
+<sup>1</sup> Der Kanton Appenzell I.Rh. bildet für die Durchführung der Konkurse einen Konkurskreis. \*
+
+<sup>2</sup> Der Sitz der für das Konkurswesen zuständigen Stelle ist Appenzell. \*
 
 ###### Art. 3 Betreibungsbeamter und Stellvertreter
 
-<sup>1</sup> Für jeden Betreibungskreis wird von der Standeskommission ein Betreibungsbeamter[^1] gewählt. Der Betreibungsbeamte des Betreibungskreises Appenzell ist gleichzeitig Konkursbeamter für den ganzen Kanton. Zudem bestimmt die Standeskommission für die beiden Ämter je einen Stellvertreter.
+<sup>1</sup> Die Standeskommission wählt den Leiter[^1] der für das Betreibungswesen zuständigen Stelle und den Leiter der für das Konkurswesen zuständigen Stelle sowie die erforderlichen Stellvertreter. \*
 
-<sup>2</sup> Für Schuldbetreibungen gegen den Kanton, die Bezirke oder andere Körperschaften des kantonalen öffentlichen Rechts ist das Betreibungs- und Konkursamt Appenzell zuständig. \*
+<sup>2</sup> Bei Verhinderung oder Ausstand der Betreibungs- und Konkursbeamten und ihrer Stellvertretungen ernennt die Standeskommission eine ausserordentliche Stellvertretung. \*
 
-###### Art. 3a \* Ausserordentliche Stellvertretung
+<sup>3</sup> Die für das Betreibungs- und Konkurswesen zuständige Stelle kann andere Personen als Hilfspersonen beiziehen. \*
 
-<sup>1</sup> Bei Verhinderung oder Ausstand des Betreibungsbeamten und ihrer Stellvertretung amtet der Betreibungsbeamte des anderen Betreibungskreises, in dessen Verhinderung seine Stellvertretung.
-
-<sup>2</sup> Bei Verhinderung oder Ausstand aller Betreibungsbeamten und ihrer Stellvertretungen ernennt die Standeskommission eine ausserordentliche Stellvertretung.
+###### Art. 3a \* …
 
 ###### Art. 4 Depositenanstalt
 
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### Art. 8 Eigentumsvorbehaltsregister und Viehverschreibungsprotokolle
 
-<sup>1</sup> Die Betreibungsämter haben auch die Register über Eigentumsvorbehalte und die Viehverschreibungsprotokolle zu führen.
+<sup>1</sup> Die für das Betreibungswesen zuständige Stelle hat auch die Register über Eigentumsvorbehalte und die Viehverschreibungsprotokolle zu führen. \*
 
 ###### Art. 9 Anzeigepflicht
 
@@ -120,6 +120,18 @@ cGS -
 | 28.04.2019 | 01.05.2019 | Art. 9 Abs. 1 | geändert | 2019-6 |
 | 28.04.2019 | 01.05.2019 | Art. 11 Abs. 1 | geändert | 2019-6 |
 | 24.04.2022 | 01.05.2022 | Art. 1 Abs. 1, a) | geändert | 2022-14 |
+| 28.04.2024 | 01.06.2024 | Art. 1 | Titel geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 1 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 1 Abs. 1, a) | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 1 Abs. 1, b) | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 1 Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 2 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 2 Abs. 2 | eingefügt | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 1 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 2 | geändert | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3 Abs. 3 | eingefügt | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 3a | aufgehoben | 2024-10 |
+| 28.04.2024 | 01.06.2024 | Art. 8 Abs. 1 | geändert | 2024-10 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -127,13 +139,25 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 28.04.1996 | 01.01.1997 | Erstfassung | - |
 | Ingress | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 1 | 28.04.2024 | 01.06.2024 | Titel geändert | 2024-10 |
+| Art. 1 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 1 Abs. 1, a) | 24.04.2022 | 01.05.2022 | geändert | 2022-14 |
+| Art. 1 Abs. 1, a) | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
+| Art. 1 Abs. 1, b) | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
+| Art. 1 Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 2 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 2 Abs. 2 | 28.04.2024 | 01.06.2024 | eingefügt | 2024-10 |
+| Art. 3 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 3 Abs. 2 | 28.04.2019 | 01.05.2019 | eingefügt | 2019-6 |
+| Art. 3 Abs. 2 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
+| Art. 3 Abs. 3 | 28.04.2024 | 01.06.2024 | eingefügt | 2024-10 |
 | Art. 3a | 28.04.2019 | 01.05.2019 | eingefügt | 2019-6 |
+| Art. 3a | 28.04.2024 | 01.06.2024 | aufgehoben | 2024-10 |
 | Art. 4 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 2019-6 |
 | Art. 5a | 28.04.2019 | 01.05.2019 | eingefügt | 2019-6 |
 | Art. 7 | 28.04.2019 | 01.05.2019 | aufgehoben | 2019-6 |
 | Art. 7 Abs. 1, a) | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 8 Abs. 1 | 28.04.2024 | 01.06.2024 | geändert | 2024-10 |
 | Art. 9 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 2019-6 |
 | Art. 10 | 25.04.2010 | 01.01.2011 | geändert | - |
 | Art. 11 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 2019-6 |
