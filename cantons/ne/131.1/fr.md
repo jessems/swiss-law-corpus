@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "131.1"
 title: "Règlement d’exécution de la loi sur le droit de cité neuchâtelois"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225921/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/241430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10508"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution de la loi sur le droit de cité neuchâtelois
 (RLDCN)1)
 
 État au
-1er janvier 2023
+1er juin 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la nationalité (LN), du 20 juin 20142) ;
@@ -161,7 +161,8 @@ exigée dans le canton ;
 
 Anciennement service de la justice
 Teneur selon A du 9 novembre 2022 (FO 2022 N° 45) avec effet au1er janvier 2023
-Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1er novembre 2019
+Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1er novembre 2019 et A du
+19 février 2024 (FO 2024 N° 8) avec effet au 1 er juin 2024
 
 131.1
 d) certificats permettant de vérifier la durée du séjour en Suisse et précisant au
@@ -174,7 +175,7 @@ h) si la personne requérante est mariée ou partenaire enregistrée: extraits d
 poursuites délivrés par les offices compétents des domiciles des cinq
 dernières années pour son ou sa conjoint-e ou pour son ou sa partenaire
 enregistré-e, même si cette personne ne demande pas la naturalisation ;
-i) attestation de l'office de recouvrement de l'État ;
+i) attestation du service financier ;
 j) abrogée ;
 k) passeport des langues délivré par le Secrétariat fide sur mandat du
 Secrétariat d’État aux migrations (SEM) ou certificat de langue reconnu pour
