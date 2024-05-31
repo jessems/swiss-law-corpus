@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "751.01"
 title: "Règlement d'exécution de la loi cantonale sur la géoinformation"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/207729/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/241445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12472"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution de la loi cantonale sur la géoinformation
 (RLCGéo)
 
 État au
-1er mai 2021
+1er juin 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la géoinformation (LGéo), du 5 octobre 20071) et ses
@@ -132,9 +132,9 @@ Catalogue des géodonnées de base relevant du droit cantonal et de
 la réglementation communale
 Catalogues
 
-Art. 11 1Sur proposition du service compétent avec la collaboration des
-services partenaires, le Conseil d’État définit les géodonnées de base relevant
-du droit cantonal.
+Art. 114) 1Le Conseil d’État délègue au chef du département la compétence de
+définir les géodonnées de base relevant du droit cantonal, sur proposition du
+service compétent avec la collaboration des services partenaires.
 
 a) cantonal
 
@@ -151,13 +151,18 @@ Le service compétent les recense ensuite dans un catalogue et le publie.
 
 Elles transmettent au service compétent le catalogue de géodonnées de base
 relevant de leur réglementation aux fins de publication.
+
+4)
+
+2
+
+Teneur selon A du 30 avril 2024 (FO 2024 N° 18) avec effet au 1 er juin 2024
+
+751.01
 3
 
 Elles définissent les modalités de publication de leur catalogue.
 
-2
-
-751.01
 c) accès
 
 Art. 13 L’accès aux catalogues des géodonnées de base est public et gratuit,
@@ -165,7 +170,7 @@ dans les limites définies par la loi et le présent règlement.
 
 Niveau d'accès
 
-Art. 144) 1Chaque géodonnée de base dispose d’un des niveaux d’accès (A.
+Art. 145) 1Chaque géodonnée de base dispose d’un des niveaux d’accès (A.
 public, B. partiellement public et C. verrouillé), prévu par le droit fédéral.
 Les niveaux d’accès sont définis par le Conseil d’État pour les géodonnées
 cantonales, et par la commune pour les géodonnées communales, avant la
@@ -179,7 +184,7 @@ consulté avant la publication.
 Autorisation
 d’accès
 
-Art. 155) 1La procédure d’accès à un document officiel définie par la législation
+Art. 156) 1La procédure d’accès à un document officiel définie par la législation
 sur la protection des données et la transparence est applicable à l’accès aux
 géodonnées de base.
 La personne requérant l’accès à une géodonnée de base adresse sa demande
@@ -199,7 +204,7 @@ demande à la personne requérante cas échéant une confirmation de
 l’acceptation des motifs.
 Refus d'accès
 
-Art. 166) 1Le service partenaire, respectivement la commune, refuse l'accès
+Art. 167) 1Le service partenaire, respectivement la commune, refuse l'accès
 aux géodonnées de base lorsque :
 a) le niveau C est attribué aux géodonnées concernées ;
 b) le niveau B est attribué aux géodonnées concernées et que le requérant ne
@@ -215,23 +220,21 @@ c) le titulaire de l'autorisation ne s'acquitte plus des émoluments dus ;
 d) le titulaire de l'autorisation contrevient à ses obligations.
 Décisions
 
-Art. 177) Une fois les questions d’accès définitivement réglées, le service
-partenaire, respectivement la commune rend les éventuelles décisions formelles
-relatives aux conditions financières, émoluments et frais.
-
-4)
 5)
 6)
 7)
 
-Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
-Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1er mai 2021
 Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
 Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
 
 3
 
 751.01
+Art. 178) Une fois les questions d’accès définitivement réglées, le service
+partenaire, respectivement la commune rend les éventuelles décisions formelles
+relatives aux conditions financières, émoluments et frais.
+
 CHAPITRE 5
 Archivage et historisation
 Archivage
@@ -290,15 +293,18 @@ b) des communes Art. 22
 
 Les communes définissent si et à quelles conditions elles offrent des
 prestations commerciales sur les géodonnées de base communales.
+8)
 
+4
+
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
+
+751.01
 CHAPITRE 8
 Cadastre des restrictions de droit public à la propriété foncière
 (cadastre RDPPF)
 Nature et objet
 
-4
-
-751.01
 Art. 23 1Le cadastre RDPPF doit proposer, au sens de la législation fédérale
 sur la géoinformation un service de recherche, de consultation et de
 téléchargement.
@@ -373,14 +379,14 @@ dispositions juridiques qui la décrivent et le renvoi aux bases légales topiqu
 
 L'autorité confirme au service compétent que les données transmises :
 
+5
+
+751.01
 a) représentent correctement les restrictions à la propriété foncière, entrées en
 force, dans le respect des procédures prescrites ;
 b) sont en vigueur ;
 c) ont fait l'objet d'un examen de conformité avec la décision prise, sous sa
 responsabilité.
-5
-
-751.01
 Tâches du service
 compétent
 
@@ -455,21 +461,21 @@ La mensuration officielle constitue la géodonnée de référence pour le cadast
 des conduites.
 Contenu
 
+6
+
 Art. 34
 
 1
 
 Figurent notamment au cadastre des conduites les éléments suivants :
 
+751.01
 a) de distribution d'eau ;
 b) d'évacuation des eaux usées (séparées, claires ou mixtes) ;
 c) d'électricité ;
 d) de gaz ;
 e) de chauffage à distance ;
 f) de communication (téléphone, fibre optique, réseaux Internet, câble, etc.) ;
-6
-
-751.01
 g) de transport de matière combustible ;
 h) de transport de matériaux.
 2
@@ -535,14 +541,14 @@ Consultation
 
 Art. 40 1La consultation du cadastre des conduites se fait par le géoportail du
 SITN en fonction des accès attribués par les propriétaires de réseaux.
+7
+
+751.01
 L’accès à l’ensemble des conduites pour les autorités cantonales et
 communales responsables pour la gestion du cadastre des conduites est
 attribuée d’office.
 2
 
-7
-
-751.01
 CHAPITRE 10
 Rues et adresses de bâtiments
 Principes
@@ -566,7 +572,7 @@ Dispositions finales
 Protection des
 données
 
-Art. 438) Les prises de positions des autorités compétentes relatives aux
+Art. 439) Les prises de positions des autorités compétentes relatives aux
 articles 15 à 16 ci-dessus indiquent la possibilité de saisir le PPDT pour
 conciliation.
 
@@ -582,11 +588,11 @@ Tribunal cantonal.
 3
 
 Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19799), sont applicables.
+(LPJA), du 27 juin 197910), sont applicables.
 Modification
 
 Art. 45 Le règlement d’exécution de la loi cantonale sur la mensuration
-officielle (RLCMO), du 18 décembre 199510), est modifié comme suit :
+officielle (RLCMO), du 18 décembre 199511), est modifié comme suit :
 Art. 15, al. 2 (nouveau)
 2
 
@@ -595,10 +601,21 @@ les travaux de mises à jour.
 Abrogation
 
 Art. 46 L'arrêté relatif aux systèmes et aux cadres de référence géodésiques,
-du 30 novembre 201611), est abrogé.
+du 30 novembre 201612), est abrogé.
 
 Entrée en vigueur
 
+9)
+
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1er mai 2021
+RSN 152.130
+11) RSN 215.421
+12) FO 2016 N° 48
+10)
+
+8
+
+751.01
 Art. 47
 2019.
 
@@ -611,12 +628,4 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er juillet
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
-
-Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
-RSN 152.130
-10) RSN 215.421
-11) FO 2016 N° 48
-9)
-
-8
+9
