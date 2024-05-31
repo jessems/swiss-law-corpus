@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/235225/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16781"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ sowie für verantwortungsvolles Verhalten gegenüber der Umwelt.
 Im Rahmen ihres Bildungsauftrages unterstützt sie die Erziehungsberechtigten
 auf partnerschaftliche Weise in der Erziehung.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 1
 
@@ -193,7 +193,7 @@ die Volksschule fest.
 2
 Die Schulen werden durch das zuständige Amt beaufsichtigt und unterstützt.
 Das Amt kann Schulbeurteilungen durchführen und mit anderen Institutionen zusammenarbeiten.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 3
 
@@ -315,7 +315,7 @@ unterrichtliche Massnahmen in der Klasse;
 schulorganisatorische Massnahmen wie frühzeitige Einschulung, Angebot von
 Förderstunden, Überspringen einer Klasse, vorzeitiger Eintritt in die Mittelschule, Dispensation von gewissen Fächern;
 Schulung in Sonderklassen.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 5
 
@@ -332,20 +332,20 @@ Schulträger fest.
 4
 Der Kanton beteiligt sich im Rahmen des Pauschalbeitrags an den Schulkosten
 des Schulträgers.
-§ 19
+
+§ 19 23
 
 Tagesstrukturen
 
 1
 
-Die Schulträger können einen Mittagstisch oder weitere familienunterstützende
-Tagesstrukturen anbieten oder entsprechende Angebote privater Institutionen mit
-Beiträgen unterstützen.
-2
+Die Schulträger können Tagesschulstrukturen anbieten.
 Für die Benützung dieser Angebote sind von den Erziehungsberechtigten angemessene Beiträge zu erheben.
+2
 
 C. Organisation
-§ 20 23
+
+§ 20 24
 
 Schulträger
 
@@ -360,7 +360,8 @@ Der Kanton ist Träger der Heilpädagogischen Zentren. Er kann weitere Sondersch
 4
 Die Schulträger erbringen das Volksschulangebot selbst oder in Zusammenarbeit
 mit anderen Schulträgern.
-§ 21 24
+
+§ 21 25
 1
 
 Schulkreise, Schulort
@@ -380,7 +381,7 @@ die Schulorte fest.
 6
 
 611.210
-§ 22 25
+§ 22 26
 
 Schule als pädagogische Organisation
 
@@ -423,7 +424,7 @@ Schuljahr
 
 Das Schuljahr beginnt am 1. August und endet am 31. Juli des folgenden Kalenderjahres.
 
-§ 25 26
+§ 25 27
 
 Klassenzuteilung und –grösse
 
@@ -435,12 +436,12 @@ Die zuständigen Schulleitungspersonen legen die Klassenzuteilung für die Schü
 3
 Der Regierungsrat legt nach Anhören des Erziehungsrates Richtzahlen für die
 Klassengrössen in den einzelnen Schularten fest.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 7
 
 611.210
-§ 26 27
+§ 26 28
 
 Blockzeiten
 
@@ -456,13 +457,13 @@ Unterrichtsbetrieb
 Der Erziehungsrat erlässt weitere Bestimmungen zum Unterrichtsbetrieb (Lehrplan, Lehrmittel, Lektionentafel, Beurteilung, jährliche und wöchentliche Unterrichtszeit, Ferien, Dispenswesen usw.).
 
 III. Sonderpädagogisches Angebot
-§ 28 28
+§ 28 29
 
 Trägerschaft und Zweck
 
 Die Bezirke und Gemeinden sorgen für das sonderpädagogische Angebot. Dieses
 dient der Schulung von Schülerinnen und Schülern mit besonderem Bildungsbedarf.
-§ 29 29
+§ 29 30
 
 Arten
 
@@ -482,8 +483,8 @@ Kleinklassen.
 5
 Der Regierungsrat regelt nach Anhören des Erziehungsrates Art und Umfang der
 einzelnen Angebote sowie das Zuweisungsverfahren durch Verordnung.
-IV. Verstärkte sonderpädagogische Massnahmen 30
-§ 30 31
+IV. Verstärkte sonderpädagogische Massnahmen 31
+§ 30 32
 1
 
 Grundsatz
@@ -504,7 +505,7 @@ Invalidenversicherung bis zum 20. Altersjahr verlängert werden.
 4
 Kinder im Vorschulalter werden bis zum Schuleintritt im Rahmen der Heilpädagogischen Früherziehung pädagogisch-therapeutisch gefördert. Der Kanton beteiligt sich an den Kosten der Frühberatungs- und Therapiestellen, soweit deren Aufwendungen nicht durch Dritte gedeckt werden. Einzelheiten regelt der Regierungsrat.
 
-§ 31 32
+§ 31 33
 
 Arten und Verfahren
 
@@ -527,7 +528,7 @@ Verfügung, ist der kostengünstigeren Lösung der Vorzug zu geben.
 Der Regierungsrat regelt nach Anhören des Erziehungsrates das Verfahren und
 die Zuweisung zu verstärkten Massnahmen durch Verordnung.
 
-§ 32 33
+§ 32 34
 
 Kostentragung
 
@@ -550,13 +551,13 @@ Unterkunft, Diese werden vom Regierungsrat festgelegt.
 5
 Der Kanton trägt die Kosten der verstärkten Massnahmen, die nach Abzug aller
 Beiträge verbleiben.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 9
 
 611.210
 V. Spezialdienste
-§ 33 34
+§ 33 35
 
 Kantonale Spezialdienste
 
@@ -568,7 +569,7 @@ b) Logopädie;
 c) Schulgesundheit.
 2
 Der Regierungsrat legt die Organisation und die Aufgaben dieser Dienste fest.
-§ 34 35
+§ 34 36
 
 Schulärztlicher und schulzahnärztlicher Dienst
 
@@ -581,7 +582,7 @@ Die Untersuchungen und Impfungen der Schülerinnen und Schüler sind freiwillig.
 -impfungen durchgeführt werden.
 3
 Die Bereitstellung der Impfstoffe übernimmt der Kanton.
-§ 34a 36
+§ 34a 37
 
 Medizinische Daten
 a) Bearbeitung
@@ -604,7 +605,7 @@ Informationen und Aussagen des Schulkindes.
 Der Zugriff auf die schützenswerten Personendaten ist auf den zuständigen Spezialdienst beschränkt. Er kann diese Daten an die von den Erziehungsberechtigten
 gemeldeten Medizinalpersonen und bei Schulwechsel an die neu zuständigen
 Dienste weitergeben. Der Datenaustausch mit anderen Spezialdiensten ist im Einzelfall zulässig.
-§ 34b 37
+§ 34b 38
 1
 
 b) Verantwortliches Organ
@@ -620,7 +621,7 @@ Form für statistische Erhebungen nutzen.
 10
 
 611.210
-§ 35 38
+§ 35 39
 
 Schulsozialdienst
 
@@ -663,7 +664,7 @@ sich anständig und rücksichtsvoll zu verhalten, so dass der Lernprozess der an
 nicht behindert wird.
 3
 Sie haben Weisungen und Anordnungen von Lehrpersonen und Behörden zu befolgen.
-§ 39 39
+§ 39 40
 
 Disziplinarordnung
 a) Disziplinarmassnahmen
@@ -682,7 +683,7 @@ g) Ausschluss von einer besonderen Veranstaltung;
 h) Versetzung in eine andere Klasse oder in eine andere Schule;
 i) Vorübergehender Ausschluss vom Unterricht;
 j) Ausschluss aus der Schule.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 11
 
@@ -713,7 +714,7 @@ verfügen.
 3
 Der Schulrat kann die Disziplinarmassnahme gemäss § 39 Abs. 1 Bst. j verfügen.
 
-§ 41 40
+§ 41 41
 
 c) Verfahren
 
@@ -795,13 +796,13 @@ Verfügung zu stehen. Sie können Einsicht in die Schulakten ihres Kindes verlan
 3
 Die Erziehungsberechtigten können nach Absprache mit der Lehrperson oder der
 Schulleitung Besuche im Unterricht ihrer Kinder abhalten, soweit der Schulbetrieb dadurch nicht beeinträchtigt wird.
-§ 47 41
+§ 47 42
 
 Verletzung der Pflichten
 
 Vom Schulrat verwarnt oder mit Ordnungsbusse von Fr. 300.-- bis Fr. 5000.-bestraft wird, wer vorsätzlich oder fahrlässig:
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 13
 
@@ -824,7 +825,7 @@ VIII. Lehrpersonen
 Anstellung
 
 Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird
-im Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule42
+im Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule43
 geregelt.
 § 49
 
@@ -839,7 +840,7 @@ Der Erziehungsrat kann weitere Ausbildungsabschlüsse anerkennen.
 Der Erziehungsrat bestimmt, welche Ausbildungsabschlüsse für die einzelnen
 Schularten und für die Schulung von Schülerinnen und Schülern mit besonderen
 pädagogischen Bedürfnissen vorausgesetzt sind.
-§ 50 43
+§ 50 44
 
 Lehrbewilligung
 
@@ -936,12 +937,12 @@ c) Kommissionen
 
 Der Erziehungsrat kann ständige oder nicht ständige Kommissionen für besondere
 Aufgaben bestellen.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 15
 
 611.210
-§ 58 44
+§ 58 45
 
 3. Departement und Amt
 
@@ -956,7 +957,7 @@ trifft die erforderlichen Anordnungen.
 2
 Das zuständige Amt vollzieht die Volksschulgesetzgebung, soweit dieses Gesetz
 oder die Vollzugsbestimmungen nichts anderes vorsehen.
-§ 59 45
+§ 59 46
 
 4. Schulleitung
 
@@ -968,7 +969,7 @@ Schulleitung an. Es legt deren Aufgaben und Kompetenzen fest.
 Die Schulleitung hat die Lehrpersonen in wichtigen Schulplanungs- und Schulentwicklungsfragen anzuhören.
 
 X. Organe der Gemeinden und Bezirke
-§ 60 46
+§ 60 47
 
 1. Bezirks- und Gemeinderat
 
@@ -991,7 +992,7 @@ a) Wahl
 
 Der Bezirksrat wählt für den Bezirk und der Gemeinderat wählt für die Gemeinde
 einen Schulrat, dem mindestens fünf Mitglieder angehören.
-§ 62 47
+§ 62 48
 1
 
 b) Vertretungen
@@ -1006,7 +1007,7 @@ Die Lehrerschaft ist im Schulrat mit Sitz und Stimme vertreten.
 Die hauptverantwortliche Schulleitung hat mit beratender Stimme Einsitz im
 Schulrat. Sie hat das Recht, dem Schulrat in allen das Schulwesen betreffenden
 Angelegenheiten Antrag zu stellen.
-§ 63 48
+§ 63 49
 
 c) Aufgaben und Kompetenzen
 
@@ -1040,7 +1041,7 @@ d) Schulratspräsidium
 In dringenden Fällen kann das Schulratspräsidium Verfügungen und Entscheide
 treffen. Diese sind dem Schulrat an der nächsten Sitzung zur Genehmigung zu
 unterbreiten.
-§ 65 49
+§ 65 50
 
 3. Schulleitung
 a) Hauptverantwortliche Schulleitung
@@ -1060,7 +1061,7 @@ Erstellung des Budgetentwurfs zuhanden des Schulrates und Verwaltung der
 zugeteilten finanziellen Mittel;
 2
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 17
 
@@ -1073,7 +1074,7 @@ Beurteilung und Förderung der weiteren Schulleitungspersonen, der unterstellten
 Koordination der Weiterbildung der Lehrpersonen;
 Erarbeitung und Umsetzung des Qualitätskonzepts;
 Aufsicht über die Einhaltung der Schulpflicht.
-§ 65a 50
+§ 65a 51
 
 b) Weitere Schulleitungspersonen
 
@@ -1125,7 +1126,7 @@ Berechnung des Pauschalbeitrages sinngemäss. Der Regierungsrat setzt den Pausch
 Halten die Bezirke und Gemeinden die vom Kanton erlassenen Vorgaben bei
 ihrer Aufgabenerfüllung nicht ein, kann der Regierungsrat den Pauschalbeitrag
 herabsetzen.
-§ 68 51
+§ 68 52
 
 Beiträge der Bezirke und Gemeinden
 
@@ -1178,7 +1179,7 @@ Der Beitrag der Schulträger pro Schulkind darf die Hälfte des gewichteten Durc
 Weitere Leistungen
 
 Schülerinnen und Schüler, die eine private Volksschule besuchen oder privat unterrichtet werden, haben in gleichem Mass Anspruch auf Leistungen der kantonalen Spezialdienste wie die Schülerinnen und Schüler der öffentlichen Volksschule.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 19
 
@@ -1191,7 +1192,7 @@ XIII. Verfahrens-, Übergangs- und Schlussbestimmungen
 1
 
 Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des
-Erziehungsrates, der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes52 bezeichneten Instanzen sowie der Schulräte.
+Erziehungsrates, der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes53 bezeichneten Instanzen sowie der Schulräte.
 2
 Der Schulrat ist Beschwerdeinstanz gegen Entscheide der Schulleitung.
 3
@@ -1235,7 +1236,7 @@ Die Bezirke und Gemeinden haben ab dem Schuljahr 2010/2011 die Legasthenie- und 
 3. Aufhebung und Änderung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Volksschulen
-vom 25. Januar 197353 aufgehoben.
+vom 25. Januar 197354 aufgehoben.
 20
 
 611.210
@@ -1243,12 +1244,12 @@ vom 25. Januar 197353 aufgehoben.
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-a) Verordnung über die Bibliotheken vom 20. Oktober 1983 54
+a) Verordnung über die Bibliotheken vom 20. Oktober 1983 55
 
 §7
 wird aufgehoben.
 b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule
-vom 27. Juni 200255
+vom 27. Juni 200256
 
 § 26
 
@@ -1290,12 +1291,12 @@ Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen Depart
 Abs. 2 wird aufgehoben.
 § 48
 wird aufgehoben.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 21
 
 611.210
-§ 79 56
+§ 79 57
 
 5. Referendum, Publikation, Inkrafttreten
 
@@ -1306,7 +1307,7 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.57
+des Inkrafttretens.58
 
 Übergangsbestimmungen zur Änderung vom 28. Juni 2012
 Die Gemeinden haben spätestens ab dem Schuljahr 2017/18 den Zweijahreskindergarten gemäss § 11 Abs. 2 anzubieten.
@@ -1315,7 +1316,8 @@ Die Gemeinden haben spätestens ab dem Schuljahr 2017/18 den Zweijahreskindergar
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 21-38 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115g), vom 18. November
-2009 (JV, GS 22-82ak), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14k), vom 28. Juni 2012 (GS 23-45), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. Mai 2020 (GS 26-15) und vom 23. November 2022 (GS 26-92).
+2009 (JV, GS 22-82ak), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14k), vom 28. Juni 2012 (GS 23-45), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. Mai 2020 (GS 26-15), vom 23. November
+2022 (GS 26-92) vom 30. Juni 2022 (GS 26-85) und vom 27. April 2022 (KiBeG, GS 26-77b).
 2
 Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 23. November 2022.
 3
@@ -1360,10 +1362,10 @@ Gliederungstitel in der Fassung vom 23. November 2022.
 22
 Abs. 1 bis 3 in der Fassung vom 23. November 2022.
 23
+Abs. 1 in der Fassung vom 27. April 2022.
+24
 Abs. 3 in der Fassung vom 28. Juni 2012; Abs. 1 und 2 in der Fassung vom 23. November
 2022.
-24
-Abs. 1 und 2 in der Fassung vom 23. November 2022.
 25
 Abs. 1 und 2 in der Fassung vom 23. November 2022.
 26
@@ -1371,77 +1373,79 @@ Abs. 1 und 2 in der Fassung vom 23. November 2022.
 27
 Abs. 1 und 2 in der Fassung vom 23. November 2022.
 28
-Abs. 1 in der Fassung vom 23. November 2022.
+Abs. 1 und 2 in der Fassung vom 23. November 2022.
 22
 
 611.210
 29
 
+Abs. 1 in der Fassung vom 23. November 2022.
 Abs. 2 in der Fassung vom 23. November 2022.
-Haupttitel in der Fassung vom 23. November 2022.
 31
-Abs. 1, 2 und 4 in der Fassung vom 23. November 2022.
+Haupttitel in der Fassung vom 23. November 2022.
 32
+Abs. 1, 2 und 4 in der Fassung vom 23. November 2022.
+33
 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 23. November
 2022.
-33
-Überschrift, Abs. 1 bis 5 in der Fassung vom, Abs. 6 aufgehoben am 23. November 2022.
 34
-Abs. 1 in der Fassung vom 28. Juni 2012.
+Überschrift, Abs. 1 bis 5 in der Fassung vom, Abs. 6 aufgehoben am 23. November 2022.
 35
-Abs. 2 in der Fassung vom 23. November 2022.
+Abs. 1 in der Fassung vom 28. Juni 2012.
 36
-Neu eingefügt am 23. November 2022.
+Abs. 2 in der Fassung vom 23. November 2022.
 37
 Neu eingefügt am 23. November 2022.
 38
-Abs. 2 in der Fassung vom 23. November 2022.
+Neu eingefügt am 23. November 2022.
 39
-Abs.1 Bst. e aufgehoben am 23. November 2022.
+Abs. 2 in der Fassung vom 23. November 2022.
 40
-Abs. 4 in der Fassung vom 18. November 2009; Abs. 3 in der Fassung vom 23. November 2022.
+Abs.1 Bst. e aufgehoben am 23. November 2022.
 41
-Abs. 1 in der Fassung vom 23. November 2022.
+Abs. 4 in der Fassung vom 18. November 2009; Abs. 3 in der Fassung vom 23. November 2022.
 42
-SRSZ 612.110.
-43
-Abs. 2 neu eingefügt am 23. November 2022.
-44
 Abs. 1 in der Fassung vom 23. November 2022.
+43
+SRSZ 612.110.
+44
+Abs. 2 neu eingefügt am 23. November 2022.
 45
-Fassung vom 28. Juni 2012.
+Abs. 1 in der Fassung vom 23. November 2022.
 46
+Fassung vom 28. Juni 2012.
+47
 Abs. 2 Bst. c und d, Abs. 3 in der Fassung vom, Abs. 2 Bst. e aufgehoben am 23. November
 2022.
-47
-Abs. 2 in der Fassung vom 23. November 2022.
 48
-Abs. 3 Bst. c bis j in der Fassung vom, Bst. k und l neu eingefügt am 23. November 2022.
+Abs. 2 in der Fassung vom 23. November 2022.
 49
-Überschrift, Abs. 1 bis 3 in der Fassung vom 23. November 2022.
+Abs. 3 Bst. c bis j in der Fassung vom, Bst. k und l neu eingefügt am 23. November 2022.
 50
-Neu eingefügt am 23. November 2022.
+Überschrift, Abs. 1 bis 3 in der Fassung vom 23. November 2022.
 51
-Abs. 1 in der Fassung vom 28. Juni 2012.
+Neu eingefügt am 23. November 2022.
 52
-SRSZ 234.110.
+Abs. 1 in der Fassung vom 28. Juni 2012.
 53
-GS 16-221.
+SRSZ 234.110.
 54
-SRSZ 672.110 (GS 17-743).
+GS 16-221.
 55
-SRSZ 612.110 (GS 20-306).
+SRSZ 672.110 (GS 17-743).
 56
-Überschrift, Abs.1 und 2 in der Fassung vom 17. Dezember 2013.
+SRSZ 612.110 (GS 20-306).
 57
+Überschrift, Abs.1 und 2 in der Fassung vom 17. Dezember 2013.
+58
 1. August 2006 (Abl 2006 1058); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl
 2007 2398), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September
 2011 am 1. Januar 2013 (Abl 2012 2962), vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012
 2124), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 27. Mai 2020 am 1.
-Januar 2021 (Abl 2020 2154) und vom 23. November 2022 am 1. August 2023 (Abl 2023 659)
-in Kraft getreten.
+Januar 2021 (Abl 2020 2154), vom 23. November 2022 am 1. August 2023 (Abl 2023 659) und
+vom 27. April 2022 am 1. Juni 2024 (Abl 2023 2178) in Kraft getreten.
 30
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 23
