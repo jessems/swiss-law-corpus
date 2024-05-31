@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.10"
 title: "Arrêté d'exécution de la loi du 10 novembre 1920 concernant les émoluments"
 lang: "fr"
-version: "2024-02-09"
-source: "https://www.lexfind.ch/tolv/238363/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/241429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10118"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté d'exécution
 de la loi du 10 novembre 1920 concernant les émoluments
 
 Etat au
-9 février 2024
+1er juin 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 arrête:
@@ -157,7 +157,7 @@ et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1 er juillet 2018
 9) Teneur selon A du 13 décembre 2006 (FO 2006 N° 96) et A du 2 mai 2018 (FO 2018 N° 18)
 avec effet au 1er juillet 2018
 10) RSN 224.3
-11) Teneur selon A du 13 décembre 1993 (FO 1993 No 98), A du 13 décembre 2006 (FO 2006 N°
+11) Teneur selon A du 13 décembre 1993 (FO 1993 N o 98), A du 13 décembre 2006 (FO 2006 N°
 96) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1er juillet 2018
 12) RSN 215.111
 7)
@@ -442,8 +442,9 @@ b) pour les techniques d’épandage diminuant les émissions de 200 à 400 fran
 selon leur complexité.
 Recouvrement
 
-Art. 1h19) 1L'office du recouvrement, dans le cadre de ses activités de
-recouvrement, est habilité à facturer au débiteur les émoluments suivants:
+Art. 1h19) 1Le service financier, dans le cadre de ses activités de recouvrement
+et de désendettement, est habilité à facturer au débiteur les émoluments
+suivants:
 a. Pour chaque introduction d'une réquisition de poursuite
 
 32.–
@@ -487,25 +488,23 @@ travail ........................................................................
 
 160.–
 
-h. Pour chaque décompte hors procédure dont le montant cumulé
-de créances est inférieur à Fr. 5.000.- ...................................
-
-53.–
-
 18)
 19)
 
 Introduit par A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1er juillet 2018
-Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
-dans la FO, soit le 5 mai 2018, A du 1er juillet 2020 (FO 2020 N° 27) avec effet immédiat et A
-du 1er décembre 2021 (RSN 831.30; FO 2021 N° 48) avec effet au 1er janvier 2022
+Teneur selon A du 1er juillet 2020 (FO 2020 N° 27) avec effet immédiat, A du 1er décembre
+2021 (RSN 831.30; FO 2021 N° 48) avec effet au 1er janvier 2022 et A du 19 février 2024 (FO
+2024 N° 8) avec effet au 1er juin 2024
 
 5
 
 152.150.10
+h. Pour chaque décompte hors procédure dont le montant cumulé
+de créances est inférieur à Fr. 5.000.- ...................................
 i. Pour chaque décompte hors procédure dont le montant cumulé
 de créances est supérieur ou égal à Fr. 5.000.- ....................
 
+53.–
 105.–
 
 j. Dans le cadre du traitement de la convention de désendettement,
@@ -521,7 +520,7 @@ k. Pour la délivrance d’une attestation .....................................
 
 2
 
-L'office du recouvrement peut percevoir les émoluments par avance.
+Le service financier peut percevoir les émoluments par avance.
 
 3
 
@@ -551,7 +550,7 @@ particulièrement important.
 Art. 3a24) Lorsqu'un émolument comprend un minimum et un maximum, il est
 fixé dans chaque cas selon les instructions émises par le département
 compétent.
-Art. 3b à 3g25)
+
 20)
 
 Introduit par A du 7 février 2024 (FO 2024 N° 6) avec effet au 9 février 2024
@@ -562,13 +561,12 @@ Abrogé par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1
 71) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO,
 soit le 5 mai 2018
 24) Introduit par A du 30 décembre 1977 (RLN VI 824)
-25) Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1er janvier
-2014
 21)
 
 6
 
 152.150.10
+Art. 3b à 3g25)
 Art. 426)
 Art. 4a27)
 Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
@@ -601,11 +599,12 @@ Le présent arrêté entre en vigueur:
 – dans les cas des articles 1 et 3, le 1er janvier 1984;
 – dans le cas de l'article 2, le 1er mai 1984.
 
-26)
+25)
 
-Abrogé par A du 13 décembre 1993 (FO 1993 No 98)
-Abrogé par A du 4 mars 1985 (RLN XI 15)
+Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1er janvier
+2014
+26) Abrogé par A du 13 décembre 1993 (FO 1993 N o 98)
+27) Abrogé par A du 4 mars 1985 (RLN XI 15)
 28) RLN X 158
-27)
 
 7
