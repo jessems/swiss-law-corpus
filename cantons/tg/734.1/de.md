@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "734.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Stromversorgung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/734.1/versions/2224/show_as_json"
+version: "2024-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/734.1/versions/2781/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18509"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über die Stromversorgung
 
-vom 27.01.2010 (Stand 01.07.2010)
+vom 27.01.2010 (Stand 01.06.2024)
 
 # 1. Allgemeine Bestimmungen
 
@@ -54,6 +54,8 @@ vom 27.01.2010 (Stand 01.07.2010)
 <sup>1</sup> Bei veränderten Verhältnissen im Netzbetrieb oder im Netzeigentum ist die Zuteilung des betreffenden Netzgebietes entsprechend anzupassen.
 
 <sup>2</sup> Netzbetreiber und Netzeigentümer sind verpflichtet, dem Kanton Änderungen im Betrieb oder Eigentum zu melden.
+
+<sup>3</sup> Es gilt das gesetzliche Vorkaufsrecht gemäss § 36a und § 36b des Planungs- und Baugesetzes (PBG)[^2]. \*
 
 ###### § 7 Zusammenschlüsse
 
@@ -109,13 +111,13 @@ vom 27.01.2010 (Stand 01.07.2010)
 
 ###### § 15 Strafbestimmung
 
-<sup>1</sup> Verletzungen der Anschlusspflicht im Sinne von § 10 bis § 12 unterstehen der Strafandrohung von Art. 29 des Bundesgesetzes[^2].
+<sup>1</sup> Verletzungen der Anschlusspflicht im Sinne von § 10 bis § 12 unterstehen der Strafandrohung von Art. 29 des Bundesgesetzes[^3].
 
 <sup>2</sup> Entscheide zum Vollzug dieses Gesetzes, insbesondere im Zusammenhang mit der Erfüllung von Betriebs- und Unterhaltspflichten, können mit dem Hinweis auf die Strafandrohung von Art. 29 des Bundesgesetzes verbunden werden.
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^3].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^4].
 
 5/2010
 
@@ -124,7 +126,9 @@ vom 27.01.2010 (Stand 01.07.2010)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 27.01.2010 | 01.07.2010 | Erstfassung | 5/2010 |
+| § 6 Abs. 3 | 24.01.2024 | 01.06.2024 | eingefügt | 5/2024 |
 
 [^1]: SR 734.7
-[^2]: SR 734.7
-[^3]: In Kraft gesetzt auf den 1. Juli 2010.
+[^2]: RB 700
+[^3]: SR 734.7
+[^4]: In Kraft gesetzt auf den 1. Juli 2010.
