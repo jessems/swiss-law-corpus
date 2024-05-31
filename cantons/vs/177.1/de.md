@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.1"
 title: "Gesetz über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden"
 lang: "de"
-version: "2022-01-07"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/3009/show_as_json"
+version: "2024-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/3312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19188"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbeh
 
 (Gesetz über den Anwaltsberuf, AnwG)
 
-vom 06.02.2001 (Stand 07.01.2022)
+vom 06.02.2001 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -68,6 +68,7 @@ verordnet:
 - c) nimmt sie die notwendigen Eintragungen, Publikationen und Löschungen vor;
 - d) bewilligt sie die Einsichtnahme ins Register und bearbeitet Auskunftsgesuche;
 - e) ordnet sie die anderen vom Bundesrecht vorgesehenen Massnahmen betreffend die administrative Aufsicht an;
+- e<sup>bis</sup>) \* prüft sie die Fähigkeit des Anwalts, Parteien in Fällen des Verwaltungsverfahrens zu vertreten;
 - f) \* publiziert sie im Amtsblatt jede Eintragung im Register und zu Beginn des Jahres die Liste der im Anwaltsregister oder in der öffentlichen Liste eingetragenen Anwälte;
 - g) \* bezeichnet einen oder mehrere stellvertretende Anwälte.
 
@@ -133,9 +134,9 @@ verordnet:
 
 <sup>2</sup> Der andere Teil des Praktikums kann, vor oder nach dem im Absatz 1 erwähnten Praktikum, absolviert werden: \*
 
-- a) \* im Wallis auf der Kanzlei eines Walliser Gerichtes oder der Staatsanwaltschaft, bei einem Rechtsdienst der Kantonsverwaltung oder einer Gemeindeverwaltung oder beim Rechtsdienst eines anderen Walliser Organismus;
-- b) \* in einem anderen Kanton bei einem im kantonalen Register eingetragenen Anwalt, auf der Kanzlei einer Gerichtsbehörde oder der Staatsanwaltschaft, bei einem Rechtsdienst der Kantonsverwaltung oder einer Gemeindeverwaltung oder beim Rechtsdienst eines anderen Organismus, oder
-- c) \* ei einem Rechtsdienst der Bundesverwaltung oder bei einer eidgenössischen Gerichtsbehörde.
+- a) \* im Wallis auf der Kanzlei einer Gerichtsbehörde oder der Staatsanwaltschaft, bei einer Dienstelle der Kantonsverwaltung oder einer Gemeindeverwaltung oder bei einer Dienstelle eines anderen Walliser Organismus, die eine für die Anwaltsausbildung nützliche juristische Tätigkeit anbietet;
+- b) \* in einem anderen Kanton bei einem im kantonalen Register eingetragenen Anwalt, auf der Kanzlei einer Gerichtsbehörde oder der Staatsanwaltschaft, bei einer Dienstelle der Kantonsverwaltung oder einer Gemeindeverwaltung oder bei einer Dienstelle eines anderen Organismus, die eine für die Anwaltsausbildung nützliche juristische Tätigkeit anbietet, oder
+- c) \* in einer Dienstelle der Bundesverwaltung, die eine für die Anwaltsausbildung nützliche juristische Tätigkeit anbietet oder bei einer eidgenössischen Gerichtsbehörde.
 
 <sup>3</sup> Bei der Anmeldung zur Prüfung sorgt der Anwaltspraktikant dafür, dass er mit Unterlagen belegen kann, dass er die vom Gesetz vorgeschriebene Praktikumsdauer absolviert hat. \*
 
@@ -253,7 +254,7 @@ verordnet:
 
 ###### Art. 15b \* Fähigkeit des Anwalts, Parteien zu vertreten
 
-<sup>1</sup> Es liegt an der Behörde, die mit einer hängigen Angelegenheit befasst ist, zu prüfen, ob ein Anwalt in dieser Angelegenheit Parteien vertreten kann.
+<sup>1</sup> Ausgenommen in Angelegenheiten des Verwaltungsverfahrens, liegt es an der Behörde, die mit einer hängigen Angelegenheit befasst ist, zu prüfen, ob ein Anwalt in dieser Angelegenheit Parteien vertreten kann. \*
 
 <sup>2</sup> Rechtsmittel können gemäss dem Verfahren, das für diese Angelegenheit gilt, eingelegt werden.
 
@@ -332,6 +333,12 @@ verordnet:
 ###### Art. T2-2 \* Frist für das Bestehen der Prüfung
 
 <sup>1</sup> Personen, die vor Inkrafttreten der Gesetzesänderung zum Praktikum zugelassen wurden, können während einer Übergangsfrist von 5 Jahren das alte Recht in Anspruch nehmen, um die Prüfung zu bestehen.
+
+# T3 Übergangsbestimmung der Änderung vom 16. November 2023 \*
+
+###### Art. T3-1 \* Verfahren betreffend die Fähigkeit des Anwalts, Parteien in Verwaltungsverfahren zu vertreten, vor der Änderung vom 16. November 2023
+
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens der vorliegenden Änderung hängigen Verfahren betreffend die Fähigkeit des Anwalts, Parteien in Verwaltungsverfahren zu vertreten, unterstehen dem alten Recht.
 
 CSW BO/Abl. 11/2001, 19/2002
 
@@ -428,6 +435,13 @@ CSW BO/Abl. 11/2001, 19/2002
 | 09.09.2021 | 07.01.2022 | Titel T2 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | 09.09.2021 | 07.01.2022 | Art. T2-1 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | 09.09.2021 | 07.01.2022 | Art. T2-2 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 16.11.2023 | 01.06.2024 | Art. 3 Abs. 1<sup>bis</sup>, e<sup>bis</sup>) | eingefügt | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 Abs. 2, a) | geändert | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 Abs. 2, b) | geändert | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 Abs. 2, c) | geändert | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 15b Abs. 1 | geändert | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Titel T3 | eingefügt | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. T3-1 | eingefügt | RO/AGS 2024-053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -448,6 +462,7 @@ CSW BO/Abl. 11/2001, 19/2002
 | Art. 3 Abs. 1, e) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
 | Art. 3 Abs. 1, f) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
 | Art. 3 Abs. 1<sup>bis</sup> | 09.05.2019 | 01.03.2020 | eingefügt | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1<sup>bis</sup>, e<sup>bis</sup>) | 16.11.2023 | 01.06.2024 | eingefügt | RO/AGS 2024-053 |
 | Art. 3 Abs. 1<sup>bis</sup>, f) | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
 | Art. 3 Abs. 1<sup>bis</sup>, g) | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | Art. 3 Abs. 2 | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
@@ -466,8 +481,11 @@ CSW BO/Abl. 11/2001, 19/2002
 | Art. 5a | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | Art. 6 Abs. 2 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 6 Abs. 2, a) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 Abs. 2, a) | 16.11.2023 | 01.06.2024 | geändert | RO/AGS 2024-053 |
 | Art. 6 Abs. 2, b) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 Abs. 2, b) | 16.11.2023 | 01.06.2024 | geändert | RO/AGS 2024-053 |
 | Art. 6 Abs. 2, c) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 Abs. 2, c) | 16.11.2023 | 01.06.2024 | geändert | RO/AGS 2024-053 |
 | Art. 6 Abs. 3 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 7 Abs. 1 | 16.02.2017 | 01.03.2017 | geändert | BO/Abl. 9/2017 |
 | Art. 7 Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
@@ -506,6 +524,7 @@ CSW BO/Abl. 11/2001, 19/2002
 | Art. 15 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 15a | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
 | Art. 15b | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 15b Abs. 1 | 16.11.2023 | 01.06.2024 | geändert | RO/AGS 2024-053 |
 | Art. 15c | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
 | Art. 15c Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
 | Art. 15d | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
@@ -522,3 +541,5 @@ CSW BO/Abl. 11/2001, 19/2002
 | Titel T2 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | Art. T2-1 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | Art. T2-2 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Titel T3 | 16.11.2023 | 01.06.2024 | eingefügt | RO/AGS 2024-053 |
+| Art. T3-1 | 16.11.2023 | 01.06.2024 | eingefügt | RO/AGS 2024-053 |

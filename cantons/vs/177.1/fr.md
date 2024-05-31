@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.1"
 title: "Gesetz über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden"
 lang: "fr"
-version: "2022-01-07"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/3009/show_as_json"
+version: "2024-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/3312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19188"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la profession d'avocat pratiquant la représentation en justice
 
 (Loi sur la profession d'avocat, LPAv)
 
-du 06.02.2001 (état 07.01.2022)
+du 06.02.2001 (état 01.06.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -68,6 +68,7 @@ ordonne:
 - c) procède aux inscriptions, publications, communications et radiations utiles;
 - d) autorise la consultation du registre et traite des demandes de renseignement;
 - e) prend les autres mesures prévues par le droit fédéral se rapportant à la surveillance administrative;
+- e<sup>bis</sup>) \* examine la capacité de postuler de l'avocat lors des affaires qui se déroulent en procédure administrative;
 - f) \* publie dans le Bulletin officiel toute inscription dans le registre et, au début de chaque année, la liste des avocats inscrits au registre cantonal ou au tableau public;
 - g) \* désigne un ou plusieurs avocats suppléants.
 
@@ -133,9 +134,9 @@ ordonne:
 
 <sup>2</sup> L'autre partie du stage, qui peut être exécutée avant ou après le stage mentionné à l'alinéa 1, peut se dérouler: \*
 
-- a) \* en Valais, auprès d'un greffe d'une autorité judiciaire ou du Ministère public, d'un service juridique de l'Administration cantonale ou communale ou d'un service juridique d'un autre organisme valaisan;
-- b) \* dans un autre canton, auprès d'un avocat inscrit au registre cantonal, d'un greffe d'une autorité judiciaire ou du Ministère public, d'un service juridique de l'Administration cantonale ou communale ou d'un service juridique d'un autre organisme, ou
-- c) \* dans un service juridique de l'Administration fédérale ou auprès d'une autorité judiciaire fédérale.
+- a) \* en Valais, auprès d'un greffe d'une autorité judiciaire ou du Ministère public, d'un service de l'Administration cantonale ou communale ou d'un service d'un autre organisme valaisan qui offre une activité juridique utile à la formation d'avocat;
+- b) \* dans un autre canton, auprès d'un avocat inscrit au registre cantonal, d'un greffe d'une autorité judiciaire ou du Ministère public, d'un service de l'Administration cantonale ou communale ou d'un service d'un autre organisme qui offre une activité juridique utile à la formation d'avocat, ou
+- c) \* dans un service de l'Administration fédérale qui offre une activité juridique utile à la formation d'avocat ou auprès d'une autorité judiciaire fédérale.
 
 <sup>3</sup> Lors de son inscription à l'examen, l'avocat-stagiaire veille à démontrer, par pièces, qu'il a effectué la durée de stage requise par la loi. \*
 
@@ -253,7 +254,7 @@ ordonne:
 
 ###### Art. 15b \* Capacité de postuler de l'avocat
 
-<sup>1</sup> L'examen de la capacité de postuler de l'avocat, dans une affaire pendante, appartient à l'autorité qui en est saisie.
+<sup>1</sup> A l’exception des affaires qui se déroulent en procédure administrative, l'examen de la capacité de postuler de l'avocat, dans une affaire pendante, appartient à l'autorité qui en est saisie. \*
 
 <sup>2</sup> Les voies de droit sont celles prévues par la procédure applicable à cette affaire.
 
@@ -332,6 +333,12 @@ ordonne:
 ###### Art. T2-2 \* Délai pour réussir l’examen
 
 <sup>1</sup> Les personnes admises au stage avant l'entrée en vigueur de la modification de la loi peuvent bénéficier de l'ancien régime pendant une période transitoire de 5 ans pour réussir l'examen.
+
+# T3 Disposition transitoire de la modification du 16 novembre 2023 \*
+
+###### Art. T3-1 \* Procédures concernant la capacité de postuler de l’avocat en procédure administrative antérieures à la modification du 16 novembre 2023
+
+<sup>1</sup> Les procédures concernant la capacité de postuler de l’avocat en procédure administrative pendantes lors de l’entrée en vigueur de la présente modification sont régies par l'ancien droit.
 
 RCV BO/Abl. 11/2001, 19/2002
 
@@ -428,6 +435,13 @@ RCV BO/Abl. 11/2001, 19/2002
 | 09.09.2021 | 07.01.2022 | Titre T2 | introduit | RO/AGS 2022-005, 2022-006 |
 | 09.09.2021 | 07.01.2022 | Art. T2-1 | introduit | RO/AGS 2022-005, 2022-006 |
 | 09.09.2021 | 07.01.2022 | Art. T2-2 | introduit | RO/AGS 2022-005, 2022-006 |
+| 16.11.2023 | 01.06.2024 | Art. 3 al. 1<sup>bis</sup>, e<sup>bis</sup>) | introduit | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 al. 2, a) | modifié | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 al. 2, b) | modifié | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 6 al. 2, c) | modifié | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. 15b al. 1 | modifié | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Titre T3 | introduit | RO/AGS 2024-053 |
+| 16.11.2023 | 01.06.2024 | Art. T3-1 | introduit | RO/AGS 2024-053 |
 
 # Tableau des modifications par disposition
 
@@ -448,6 +462,7 @@ RCV BO/Abl. 11/2001, 19/2002
 | Art. 3 al. 1, e) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
 | Art. 3 al. 1, f) | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
 | Art. 3 al. 1<sup>bis</sup> | 09.05.2019 | 01.03.2020 | introduit | RO/AGS 2019-077, 2019-078 |
+| Art. 3 al. 1<sup>bis</sup>, e<sup>bis</sup>) | 16.11.2023 | 01.06.2024 | introduit | RO/AGS 2024-053 |
 | Art. 3 al. 1<sup>bis</sup>, f) | 09.09.2021 | 07.01.2022 | modifié | RO/AGS 2022-005, 2022-006 |
 | Art. 3 al. 1<sup>bis</sup>, g) | 09.09.2021 | 07.01.2022 | introduit | RO/AGS 2022-005, 2022-006 |
 | Art. 3 al. 2 | 09.05.2019 | 01.03.2020 | abrogé | RO/AGS 2019-077, 2019-078 |
@@ -466,8 +481,11 @@ RCV BO/Abl. 11/2001, 19/2002
 | Art. 5a | 09.09.2021 | 07.01.2022 | introduit | RO/AGS 2022-005, 2022-006 |
 | Art. 6 al. 2 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 6 al. 2, a) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 al. 2, a) | 16.11.2023 | 01.06.2024 | modifié | RO/AGS 2024-053 |
 | Art. 6 al. 2, b) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 al. 2, b) | 16.11.2023 | 01.06.2024 | modifié | RO/AGS 2024-053 |
 | Art. 6 al. 2, c) | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
+| Art. 6 al. 2, c) | 16.11.2023 | 01.06.2024 | modifié | RO/AGS 2024-053 |
 | Art. 6 al. 3 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 7 al. 1 | 16.02.2017 | 01.03.2017 | modifié | BO/Abl. 9/2017 |
 | Art. 7 al. 1 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
@@ -506,6 +524,7 @@ RCV BO/Abl. 11/2001, 19/2002
 | Art. 15 al. 1 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 15a | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 15b | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
+| Art. 15b al. 1 | 16.11.2023 | 01.06.2024 | modifié | RO/AGS 2024-053 |
 | Art. 15c | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
 | Art. 15c al. 1 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 15d | 15.11.2013 | 01.03.2014 | introduit | BO/Abl. 48/2013, 9/2014 |
@@ -522,3 +541,5 @@ RCV BO/Abl. 11/2001, 19/2002
 | Titre T2 | 09.09.2021 | 07.01.2022 | introduit | RO/AGS 2022-005, 2022-006 |
 | Art. T2-1 | 09.09.2021 | 07.01.2022 | introduit | RO/AGS 2022-005, 2022-006 |
 | Art. T2-2 | 09.09.2021 | 07.01.2022 | introduit | RO/AGS 2022-005, 2022-006 |
+| Titre T3 | 16.11.2023 | 01.06.2024 | introduit | RO/AGS 2024-053 |
+| Art. T3-1 | 16.11.2023 | 01.06.2024 | introduit | RO/AGS 2024-053 |
