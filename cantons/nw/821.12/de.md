@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.12"
 title: "Vollzugsverordnung über die kontrollierte Ursprungsbezeichnung für Weine"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/821.12/versions/700/show_as_json"
+version: "2024-06-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/821.12/versions/1276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13463"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>über die kontrollierte Ursprungsbezeichnung für Weine
 
 (Weinverordnung)
 
-vom 26.05.2009 (Stand 01.01.2009)
+vom 26.05.2009 (Stand 01.06.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ###### § 9 Methoden der Weinbereitung
 
-<sup>1</sup> AOC-Weine müssen nach den anerkannten Methoden der guten önologischen Herstellungspraxis gemäss Anhang 1 der Verordnung des EDI über alkoholische Getränke[^8] hergestellt werden.
+<sup>1</sup> AOC-Weine müssen nach den zulässigen önologischen Verfahren und Behandlungen gemäss Anhang 9 der Verordnung des EDI über Getränke[^8] hergestellt werden. \*
 
 ###### § 10 Analyse und sensorische Prüfung
 
@@ -114,12 +114,14 @@ A 2009, 1030
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.05.2009 | 01.01.2009 | Erlass | Erstfassung | A 2009, 1030 |
+| 07.05.2024 | 01.06.2024 | § 9 Abs. 1 | geändert | 2024-014 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.05.2009 | 01.01.2009 | Erstfassung | A 2009, 1030 |
+| § 9 Abs. 1 | 07.05.2024 | 01.06.2024 | geändert | 2024-014 |
 
 [^1]: SR 910.1
 [^2]: SR 916.140
@@ -128,4 +130,4 @@ A 2009, 1030
 [^5]: SR 916.151.7
 [^6]: SR 916.140
 [^7]: SR 916.140
-[^8]: SR 817.022.110
+[^8]: SR 817.022.12
