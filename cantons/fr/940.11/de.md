@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/7456/show_as_json"
+version: "2024-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/8008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausübung des Handels
 
 (HAR)
 
-vom 14.09.1998 (Fassung in Kraft getreten am 01.02.2022)
+vom 14.09.1998 (Fassung in Kraft getreten am 01.06.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -61,13 +61,14 @@ beschliesst:
 - b) im Sensebezirk: Schwarzsee (Gemeinde Plaffeien);
 - c) im Greyerzbezirk: Gruyères, Jaun und Val-de-Charmey;
 - d) im Vivisbachbezirk: Les Paccots (Gemeinde Châtel-Saint-Denis).
+- e) im Seebezirk: Stadt Murten (Altstadt mit Stadtmauer und Seeufern, mit Ausdehnung im Süden bis zur Bahnlinie inkl. Bahnhofareal, im Westen bis zum Strandbad Murten und im Osten bis zum Strandbad Muntelier).
 
 ###### Art. 4 Saisonale touristische Gebiete
 
 <sup>1</sup> Als touristische Gebiete während der Sommersaison, d.h. von April bis Oktober, gelten:
 
-- a) im Seebezirk: Greng, Meyriez, Mont-Vully, Muntelier und Murten;
-- b) im Broyebezirk: Châbles, Cheyres, Delley-Portalban, Estavayer-le-Lac und Gletterens.
+- a) im Seebezirk: Greng, Meyriez, Mont-Vully und Muntelier;
+- b) im Broyebezirk: Cheyres-Châbles, Delley-Portalban, Estavayer-le-Lac (Gemeinde Estavayer) und Gletterens.
 
 ###### Art. 5 Nächtliche Öffnungszeit – Lebensmittelgeschäfte
 
@@ -308,6 +309,9 @@ BL/AGS 1998 f 434 / d 439
 | 23.02.2021 | Art. 36b | eingefügt | 01.01.2021 | 2021_026 |
 | 08.04.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
 | 08.04.2022 | Art. 9 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
+| 30.04.2024 | Art. 3 Abs. 1, e) | eingefügt | 01.06.2024 | 2024_035 |
+| 30.04.2024 | Art. 4 Abs. 1, a) | geändert | 01.06.2024 | 2024_035 |
+| 30.04.2024 | Art. 4 Abs. 1, b) | geändert | 01.06.2024 | 2024_035 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -325,7 +329,10 @@ BL/AGS 1998 f 434 / d 439
 | Art. 3 Abs. 1, b) | geändert | 04.09.2018 | 01.10.2018 | 2018_072 |
 | Art. 3 Abs. 1, c) | geändert | 04.09.2018 | 01.10.2018 | 2018_072 |
 | Art. 3 Abs. 1, d) | eingefügt | 04.09.2018 | 01.10.2018 | 2018_072 |
+| Art. 3 Abs. 1, e) | eingefügt | 30.04.2024 | 01.06.2024 | 2024_035 |
 | Art. 4 | geändert | 16.02.2016 | 16.02.2016 | 2016_019 |
+| Art. 4 Abs. 1, a) | geändert | 30.04.2024 | 01.06.2024 | 2024_035 |
+| Art. 4 Abs. 1, b) | geändert | 30.04.2024 | 01.06.2024 | 2024_035 |
 | Art. 9 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 9 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
