@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordonnance du 19 décembre 1966 sur l'impôt anticipé (OIA)"
 short: "OIA"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20230901-fr-xml-3.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20240601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’impôt anticipé
 
 (OIA)[^1]
 
-du 19 décembre 1966 (État le 1<sup>er</sup> septembre 2023)
+du 19 décembre 1966 (État le 1<sup>er</sup> juin 2024)
 
 Le Conseil fédéral suisse,
 
@@ -569,7 +569,7 @@ L’institut doit confirmer par écrit dans la déclaration:[^63]
 
 ###### Art. 41a[^76]
 
-Les gains en nature de plus d’un million de francs issus de la participation à des jeux d’argent doivent être déclarés spontanément sur formule officielle à l’AFC dans les 90 jours suivant l’obtention du résultat. Une attestation valable du domicile du gagnant doit être jointe à la déclaration. L’art. 41, al. 2, s’applique par analogie.
+Les gains en nature qui, provenant de jeux d’argent, sont imposables en vertu de l’art. 6, al. 1, LIA doivent être déclarés spontanément sur formule officielle à l’AFC dans les 90 jours suivant l’obtention du résultat. Une attestation valable du domicile du gagnant doit être jointe à la déclaration. L’art. 41, al. 2, s’applique par analogie.
 
 #### 2. Gains provenant de jeux d’adresse et de loteries destinés à promouvoir les ventes
 
@@ -577,13 +577,13 @@ Les gains en nature de plus d’un million de francs issus de la participation �
 
 ###### Art. 41b[^77]
 
-L’impôt est calculé sur les gains en argent unitaires provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes qui dépassent 1000 francs; il doit être payé spontanément à l’AFC dans les trente jours après l’obtention du résultat, sur la base d’un relevé sur formule officielle.
+L’impôt est calculé sur les gains en argent unitaires qui, provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes, sont imposables en vertu de l’art. 6, al. 1, LIA; il doit être payé spontanément à l’AFC dans les trente jours après l’obtention du résultat, sur la base d’un relevé sur formule officielle.
 
 ##### b. Gains en nature
 
 ###### Art. 41c[^78]
 
-Les gains en nature de plus de 1000 francs provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes doivent être déclarés spontanément sur formule officielle à l’AFC dans les 90 jours suivant l’obtention du résultat. Une attestation valable du domicile du gagnant doit être jointe à la déclaration.
+Les gains en nature qui, provenant de jeux d’adresse ou de loteries destinés à promouvoir les ventes, sont imposables en vertu de l’art. 6, al. 2, LIA doivent être déclarés spontanément sur formule officielle à l’AFC dans les 90 jours suivant l’obtention du résultat. Une attestation valable du domicile du gagnant doit être jointe à la déclaration.
 
 ### IV. Remboursement de l’impôt perçu sur des lots non réclamés
 
@@ -1012,9 +1012,9 @@ L’art. 26*a*, al. 1 et 3, de l’ancien droit s’applique aux demandes qui so
 [^73]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 305).
 [^74]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
 [^75]: Abrogé par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, avec effet au 1er janv. 2019 (RO 2018 5155).
-[^76]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^77]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^78]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^76]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent (RO 2018 5155). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 161).
+[^77]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent (RO 2018 5155). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 161).
+[^78]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent (RO 2018 5155). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 161).
 [^79]: Abrogé par le ch. I de l’O du 3 fév. 2021, avec effet au 1er janv. 2022 (RO 2021 77).
 [^80]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 3471).
 [^81]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 3471).
