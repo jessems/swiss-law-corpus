@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "923.01.1"
 title: "RÈGLEMENT d'application de la loi du 29 novembre 1978 sur la pêche"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/209536/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21850"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2019 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 01.06.2024 (Actuelle)
+Document généré le : 01.06.2024
 
 RÈGLEMENT
 923.01.1
@@ -70,15 +70,24 @@ les mesures de repeuplement et de revitalisation des eaux.
 
 Art. 3
 
-Exploitation rationnelle des peuplements de poissons (3)
+Exploitation rationnelle des peuplements de poissons (3) 3
 
 1 La pêche et la capture d'organismes aquatiques se font selon le principe du développement durable,
 
 soit de manière rationnelle, en respectant en priorité le renouvellement naturel des espèces indigènes
 de poissons et d'écrevisses et en assurant par des mesures de protection leur développement à long
 terme.
+2 Les poissons et écrevisses indigènes qui figurent à l'annexe 1 de l'ordonnance relative à la loi fédérale
+
+sur la pêche, avec un statut de menace compris entre 0 et 3 et pour lesquels il n'existe ni période de
+protection, ni longueur minimale sont interdits de capture.
+3 Le département peut prolonger la période de protection ou
+
+espèces.
 
 Art. 4
+
+prescrire de telles périodes pour d'autres
 
 Conservation de la diversité des espèces (3)
 
@@ -106,6 +115,13 @@ mesure où ils ne sont pas contraires aux concordats et règlements mentionnés 
 Dans les lacs de Joux, Brenet et Ter, ainsi que dans le canal reliant le lac de Joux au lac Brenet, la
 pêche est régie par la loi sur la pêche, le présent règlement et les directives sur l'exercice de la pêche
 dans les lacs de Joux, Brenet et Ter [H] .
+
+3
+
+Modifié par le règlement du 22.05.2024 entré en vigueur le 01.06.2024
+
+2
+
 [A] Loi du 29.11.1978 sur la pêche (BLV 923.01)
 [C] Concordat du 24.04.1968 sur l'exercice de la pêche (BLV 923.91)
 [D] Directives du 01.12.2015 sur l'exercice de la pêche dans les rivières, petits lacs et étangs
@@ -117,8 +133,6 @@ en 2016, 2017 et 2018 (FAO 08.12.2015)
 [H] Directives sur l'exercice de la pêche dans les lacs de Joux, Brenet et Ter
 
 du 10 décembre 2010 (FAO 17.12.2010)
-
-2
 
 Art. 6
 
@@ -136,13 +150,16 @@ Art. 7
 
 Concession du droit de pêche
 
-Permis de pêche (LPêche, art. 21) 1
+Permis de pêche (LPêche, art. 21) 1, 3
 
 1 Les permis de pêche journaliers et hebdomadaires peuvent être délivrés par voie électronique, par les
 
 préfectures ou les points de vente agréés par le service.
 
 2 Les permis mensuels et annuels sont délivrés par les préfectures ou le service.
+3 Un montant de vingt pour cent sur le prix des permis est versé par le service aux points de vente
+
+objets du présent article.
 
 Art. 8
 
@@ -167,18 +184,24 @@ prendre connaissance de la législation et des documents officiels concernant l'
 
 captures par année selon les modalités fixées par une directive de service.
 
+2
+1
+3
+
+Modifié par le règlement du 26.06.2019 entré en vigueur le 01.07.2019
+Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
+Modifié par le règlement du 22.05.2024 entré en vigueur le 01.06.2024
+
+3
+
 Art. 9
 
-Retrait du permis de pêche (18, let. e)
+Retrait du permis de pêche (18, let. e) 3
 
 1 Le service peut retirer le permis ainsi que le droit de pêche, en vertu de l'article 18, alinéa 1, lettre e) de
 
 la loi sur la pêche[A], lorsque le titulaire a été condamné pour l'une des infractions suivantes à la
 législation sur la pêche ou sur la faune [I] :
-
-2
-1
-
 a.
 
 violation des articles 47 ou 55 de la loi sur la pêche ;
@@ -190,22 +213,17 @@ autorisés selon les dispositions édictées par le département ;
 
 c.
 
-pêche dans les réserves de pêche ou pendant les périodes de protection définies dans les
-dispositions édictées par le département ;
+pêche dans les réserves de pêche et autres lieux désignés par le département ou pendant les
+périodes de protection définies par lui ;
 
 d.
 
-pêche de poissons ou d'écrevisses dont la longueur est inférieure de 10 % au moins de la dimension
-minimale de capture ;
-
-Modifié par le règlement du 26.06.2019 entré en vigueur le 01.07.2019
-Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
-
-3
+...
 
 e.
 
-capture de poissons ou d'écrevisses en nombre supérieur à celui qui est autorisé ;
+capture de poissons ou d'écrevisses en nombre supérieur à celui qui est autorisé, au-delà de ce qui
+est sanctionné par une amende d'ordre ;
 
 f.
 
@@ -241,26 +259,32 @@ tiers.
 
 tiers.
 
+3
+
+Modifié par le règlement du 22.05.2024 entré en vigueur le 01.06.2024
+
+4
+
 Chapitre IV
 Art. 11
 
 Fonds cantonal d'aménagement piscicole
 
-Fonds cantonal d'aménagement piscicole (LPêche, art. 58) 1
+Fonds cantonal d'aménagement piscicole (LPêche, art. 58) 1, 3
 
 1 La compétence pour décider du financement d'une opération appartient :
 
 a.
 
-au service jusqu'à CHF 50'000.- ;
+au service jusqu'à CHF 200'000.- ;
 
 b.
 
-au département si le montant est compris entre CHF 50'001.- et CHF 250'000.- ;
+au département si le montant dépasse CHF 200'000.- ;
 
 c.
 
-au Conseil d'Etat si le montant dépasse CHF 250'000.-.
+...
 
 2 Le service est compétent pour prélever les fonds nécessaires à l'exécution des décisions prises.
 
@@ -269,15 +293,9 @@ Art. 12
 
 Surveillance de la pêche
 
-Droit des agents (60)
+Droit des agents de police faune-nature 3
 
-1 Les agents chargés de la police de la pêche ont notamment le droit en tout temps :
-
-1
-
-Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
-
-4
+1 Les agents de police faune-nature ont notamment le droit en tout temps.
 
 a.
 
@@ -310,21 +328,30 @@ g.
 de procéder à la saisie des permis de pêche et des carnets ou formules de pêche, en cas d'infraction
 par leur titulaire. Ces documents doivent être remis à l'autorité judiciaire avec la dénonciation.
 
-2 Les gardes-pêche permanents et les gardes-pêche auxiliaires sont assermentés par le préfet du
-
-district de leur domicile.
+2 Ils sont assermentés par le préfet du district de leur domicile.
 
 Art. 13
 
-Gardiennage auxiliaire (60) 2
+Agents de police faune-nature auxiliaires (60) 2, 3
 
-1 Le garde-pêche auxiliaire exerce ses fonctions toute l'année. Dans le cadre de son mandat, il est
+1 L'agent de police faune-nature auxiliaire exerce ses fonctions toute l'année. Dans le cadre de son
 
-subordonné au garde-pêche permanent, qu'il est tenu d'informer de toutes les actions importantes qu'il
-entreprend.
+mandat, il est subordonné à l'agent de police faune-nature permanent, qu'il est tenu d'informer de
+toutes les actions importantes qu'il entreprend.
+
 2 Après avoir entendu les milieux intéressés, le service désigne un délégué cantonal au gardiennage
 
-parmi les gardes-pêche auxiliaires et définit son rôle et ses tâches.
+parmi les agents de police faune-nature auxiliaires et définit son rôle et ses tâches.
+1
+3
+2
+
+Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
+Modifié par le règlement du 22.05.2024 entré en vigueur le 01.06.2024
+Modifié par le règlement du 26.06.2019 entré en vigueur le 01.07.2019
+
+5
+
 a.
 
 ...
@@ -343,12 +370,9 @@ d.
 
 Art. 14
 
-Police judiciaire (61)
+... 3
 
-1 Les gardes-pêche permanents ayant subi avec succès une formation appropriée ont la compétence
-
-d'exercer la fonction de police judiciaire dans le cadre d'enquêtes et de procédures découlant de leur
-cahier des charges.
+1 ...
 
 Art. 15
 
@@ -362,11 +386,14 @@ restitués au délinquant qu'après paiement de l'amende et des frais.
 3 Les poissons et écrevisses confisqués sont vendus ou donnés à des institutions sociales dans les
 
 meilleurs délais. Le produit de la vente est affecté au fonds d'aménagement piscicole.
-2
 
-Modifié par le règlement du 26.06.2019 entré en vigueur le 01.07.2019
+Art. 15a
 
-5
+Amendes d'ordre 3
+
+1 La liste des infractions punissables par une amende d'ordre est fixée à l'annexe 1. Elle précise le
+
+montant de l'amende.
 
 Art. 16
 
@@ -386,4 +413,69 @@ Entrée en vigueur
 
 qui entre en vigueur le 1er janvier 2008.
 
+Annexes 3
+1. Annexe I
+
+3
+
+Modifié par le règlement du 22.05.2024 entré en vigueur le 01.06.2024
+
 6
+
+Annexe I
+
+Annexe I
+Contraventions aux règles du droit cantonal (art. 15a RLPêche)
+
+Liste des amendes d’ordre
+
+N°
+LP.01
+LP.02
+LP.03
+LP.04
+
+LP.05
+
+LP.06
+LP.07
+LP.08
+LP.09
+
+LP.10
+
+LP.11
+
+Infraction
+Montant
+Pêche sans permis (art. 13 LPêche)
+Fr. 200.Pêche sans être porteur de permis ou d'une pièce d'identité
+Fr. 20.(art. 21 LPêche)
+Surnombre d'engin excepté hameçon (art. 23 al. 2 LPêche; Fr. 100.- par
+art. 25 Directives – Droit des titulaires de permis)
+engin autorisé
+Utilisation illicite d'un hameçon avec ardillon (art. 23 al. 2
+Fr. 100.LPêche ; art. 26 Directives)
+Non-respect du type et/ou du nombre d'hameçons et de
+leurres (art. 23 al. 2 LPêche; art. 27, 28, 29 Directives Fr. 100.- par
+Ligne flottante, dormante, plongeante, au lancer, gambe et engin autorisé
+ligne trainante)
+Non-indication du nom et prénom (art. 23 al. 2 LPêche; art.
+Fr. 50.- par
+30, 31, 32 Directives – Fil dormant, nasse à vairons et
+engin autorisé
+bouteille à vairons ou gobe-mouches)
+Non-respect des appâts autorisés (art. 23 LPêche; art. 37
+Fr. 50.Directives)
+Pêche en dehors des heures autorisées (art. 28 LPêche; art.
+Fr. 50.40 Directives)
+Non-respect de l'usage d'une embarcation (art. 30 LPêche;
+Fr. 100.art. 39 Directives)
+Fr. 100.- par
+brochet;
+Non-respect du nombre de brochet, perche et vairon
+autorisés à la pêche (art. 35 LPêche)
+Fr. 20.- par
+perche et vairon.
+Non-inscription d’un poisson pêché, immédiatement après
+Fr. 100.sa capture (art. 5 al. 1 et 3 RLPêche; art. 15 Directives)
