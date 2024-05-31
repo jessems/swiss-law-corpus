@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218983/it"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239674/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge sugli aiuti allo studio
 (RLASt)
-(del 15 aprile 2015)
+del 15 aprile 2015 (stato 1° giugno 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sugli aiuti allo studio del 23 febbraio 2015 (LASt),
@@ -59,60 +59,88 @@ delle spese da parte del Cantone rilasciati dall’autorità competente.
 Capitolo secondo
 Calcolo e criteri determinanti
 Costi di formazione
+1I costi di formazione di cui all’art. 7 della legge sono determinati sommando i seguenti
 Art. 4
-I costi di formazione di cui all’art. 7 della legge sono determinati sommando i seguenti
 fattori:
-
+a) il minimo vitale definito dalle direttive riguardanti gli importi delle prestazioni assistenziali
+cantonali emanate dal Dipartimento della sanità e della socialità (di seguito direttive DSS) per
 1
 
 Denominazione modificata come da RG del 23 febbraio 2016; in vigore dal 1.5.2016.
 1
 
 431.110
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-il minimo vitale definito dalle direttive riguardanti gli importi delle prestazioni assistenziali
-cantonali emanate dal Dipartimento della sanità e della socialità (di seguito direttive DSS) per
-il richiedente che durante la formazione vive fuori dall’abitazione familiare;
-il supplemento d’integrazione definito dalle direttive DSS se il richiedente è coniugato,
+il richiedente che durante la formazione vive fuori dall’abitazione familiare. In caso di studi
+all’estero il dato di riferimento è percentualmente ridotto in base al confronto tra prodotto interno
+lordo pro capite del Paese estero e svizzero, ma al massimo in ragione del 20%;2
+b) il supplemento d’integrazione definito dalle direttive DSS se il richiedente è coniugato,
 convivente o vincolato da un’unione domestica registrata, per il richiedente che durante la
-formazione vive fuori dall’abitazione familiare;
-la spesa per l’alloggio (importo forfettario) pari alla media del massimale della legge
+formazione vive fuori dall’abitazione familiare. In caso di studi all’estero il dato di riferimento è
+percentualmente ridotto in base al confronto tra prodotto interno lordo pro capite del Paese
+estero e svizzero, ma al massimo in ragione del 20%;3
+c) la spesa per l’alloggio (importo forfettario) pari alla media del massimale della legge
 sull’armonizzazione e il coordinamento delle prestazioni sociali del 5 giugno 2000 (massimale
-Laps) per la quota parte di un alloggio occupato da tre persone nella Regione 3;2
-la spesa per il pranzo fuori casa pari a fr. 2’000.–, ritenuto un tragitto casa-scuola superiore a
+Laps) per la quota parte di un alloggio occupato da tre persone nella Regione 3. In caso di studi
+all’estero il dato di riferimento è percentualmente ridotto in base al confronto tra prodotto interno
+lordo pro capite del Paese estero e svizzero, ma al massimo in ragione del 20%;4
+d) la spesa per il pranzo fuori casa pari a fr. 2’000.–, ritenuto un tragitto casa-scuola superiore a
 20 minuti;
-le spese di viaggio secondo la modalità più conveniente con i mezzi pubblici, al massimo di fr.
+e) le spese di viaggio secondo la modalità più conveniente con i mezzi pubblici, al massimo di fr.
 1’000.– per studi all’estero;
-la tassa scolastica, al massimo di fr. 2’000.– per studi all’estero e per la frequenza di scuole
-private;3
-le spese per libri e materiale scolastico pari a fr. 500.– per scuole di grado secondario II e
+f) la tassa scolastica, al massimo di fr. 2’000.– per studi all’estero e per la frequenza di scuole
+private;5
+g) le spese per libri e materiale scolastico pari a fr. 500.– per scuole di grado secondario II e
 formazioni preparatorie e a fr. 1’000.– per studi di grado terziario.
-
+2I dati del PIL pro capite di cui alle lett. a), b) e c) del capoverso 1 sono quelli definiti dalla Banca
+Mondiale. Per l’anno scolastico di riferimento si applicano i dati estrapolati il primo giorno lavorativo
+del mese di giugno del primo anno civile.6
 Quota di partecipazione
 1Al fine di calcolare la quota di partecipazione della famiglia in base all’art. 8 cpv. 1 della
 Art. 5
 legge:
-a) il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS;
+a) il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS. Se i genitori
+risiedono all’estero, il dato di riferimento è percentualmente ridotto in base al confronto tra
+prodotto interno lordo pro capite del Paese estero e svizzero, ma al massimo in ragione del
+20%;7
 b) la spesa per l’alloggio (importo forfettario) per le unità di riferimento composte da una sola
 persona è pari al massimale Laps per la persona sola, quello per le unità di riferimento di due
 persone è pari al massimale Laps per due persone, quello per le unità di riferimento di tre o più
 persone è pari al massimale Laps per tre o più persone ritenuti i costi della Regione 2 per le
-persone che vivono in Svizzera e i costi della Regione 3 per le persone che vivono all’estero.4
-2Nel caso di genitori divorziati, separati o mai stati sposati appartenenti a due economie domestiche,
+persone che vivono in Svizzera e i costi della Regione 3 per le persone che vivono all’estero.
+Se i genitori risiedono all’estero, il dato di riferimento è percentualmente ridotto in base al
+confronto tra prodotto interno lordo pro capite del Paese estero e svizzero, ma al massimo in
+ragione del 20%.8
+2I dati del PIL pro capite di cui alle lett. a) e b) del cpv. 1 sono quelli definiti dalla Banca Mondiale.
+Per l’anno scolastico di riferimento si applicano i dati estrapolati il primo giorno lavorativo del mese
+di giugno del primo anno civile.9
+3Nel caso di genitori divorziati, separati o mai stati sposati appartenenti a due economie domestiche,
 la quota di cui all’art. 8 cpv. 2 della legge che il genitore che non vive con il richiedente può destinare
 a quest’ultimo corrisponde:
 a) al 70% per il genitore che vive in modo indipendente senza il legame di una nuova unione
 matrimoniale;
 b) al 50% per il genitore risposato;
-c) al 20% per il genitore che ha figli dal secondo matrimonio; il restante 80% è destinato ai figli
-nati dalla nuova unione.
+
+Lett. modificata dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86.
+Lett. modificata dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86.
+4 Lett. modificata dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86; precedente modifica: BU 2021,
+84.
+5 Lett. modificata dal R 16.6.2021; in vigore dal 18.6.2021 - BU 2021, 193.
+6 Cpv. modificato dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86.
+7 Lett. modificata dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86.
+8 Lett. modificata dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86; precedente modifica: BU 2021,
+84.
+9 Cpv. modificato dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86.
+2
+3
+
+2
+
+431.110
+c)
+
+al 20% per il genitore che ha figli dal secondo matrimonio; il restante 80% è destinato ai figli
+nati dalla nuova unione.10
+
 Reddito disponibile di riferimento
 1Nell’ambito del calcolo del reddito di riferimento di cui all’art. 9 della legge, le spese
 Art. 6
@@ -122,8 +150,8 @@ netti conseguiti con l’attività dipendente è inferiore all’importo forfett
 riconosciute unicamente fino all’ammontare di tale reddito.
 2Le spese per interessi passivi privati ed aziendali sono riconosciute per un importo annuo forfettario
 massimo di fr. 3’000.-.
-3...5
-4…6
+3...11
+4…12
 Calcolo provvisorio
 1Quando non è ancora disponibile una tassazione determinante, il calcolo può essere
 Art. 7
@@ -134,22 +162,10 @@ separazione per sentenza giudiziaria o di fatto, scioglimento dell’unione dome
 decesso;
 b) in presenza di persone domiciliate che, al momento dell’inoltro della richiesta, non dispongono
 di alcuna tassazione relativa al periodo fiscale determinante.
-Lett. modificata dal R 3.3.2021; in vigore dal 1.6.2021 - BU 2021, 84.
-Lett. modificata dal R 16.6.2021; in vigore dal 18.6.2021 - BU 2021, 193.
-4 Lett. modificata dal R 3.3.2021; in vigore dal 1.6.2021 - BU 2021, 84.
-5 Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
-6 Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
-2
-3
-
-2
-
-431.110
 3La decisione provvisoria determina il periodo fiscalmente determinante o le entrate determinanti
 che saranno alla base della decisione definitiva.
-
 Indipendenza economica dai genitori
-Art. 7a7 Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
+Art. 7a13 Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
 netti mensili per 12 mensilità).
 Reddito ipotetico
 Art. 8
@@ -163,9 +179,9 @@ a) vi sono figli in comune;
 b) la convivenza procura gli stessi vantaggi di un matrimonio;
 c) la convivenza dura da almeno sei mesi.
 Capitolo terzo
-Sostegni allo studio8
+Sostegni allo studio14
 Prestiti di studio
-Art. 9a9 In deroga all’art. 16 cpv. 4 della legge, tenuto conto dei costi di formazione riconosciuti,
+Art. 9a15 In deroga all’art. 16 cpv. 4 della legge, tenuto conto dei costi di formazione riconosciuti,
 può essere riconosciuto il prestito di studio per un importo che considera solo metà dell’importo a
 disposizione della famiglia per il finanziamento dell’istruzione dei figli.
 Criteri di calcolo per l’assegno di riqualificazione professionale
@@ -174,13 +190,25 @@ Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio profes
 dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla tassazione
 determinante.
 Capitolo quarto
-Sostegni della formazione professionale10
+Cpv. modificato dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86.
+Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
+12 Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
+13 Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
+14 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+15 Art. introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+10
+11
+
+3
+
+431.110
+Sostegni della formazione professionale16
 Preavvisi vincolanti
 1Per la concessione dell’aiuto sociale speciale di cui all’art. 24 della legge è necessario
 Art. 11
 il preavviso positivo di una commissione composta dai direttori dalla Sezione delle scuole comunali,
 dalla Sezione dell’insegnamento medio e dell’Ufficio dell’aiuto e della protezione del Dipartimento
-sanità e socialità.11
+sanità e socialità.17
 2Per l’accertamento della necessità di uno studio fuori Cantone per gli sportivi d’élite e i talenti
 artistici è necessario il preavviso positivo del Dipartimento.
 Decisione provvisoria per l’aiuto al perfezionamento professionale
@@ -197,31 +225,24 @@ sua situazione economica.
 mutata situazione finanziaria, oppure qualora il richiedente interrompa la frequenza della
 formazione, oppure ancora non ottenga il certificato finale, la decisione provvisoria potrà essere
 riconsiderata, con l’eventuale revoca dell’aiuto e successiva richiesta di restituzione.
-Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
-Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-9 Art. introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-10 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-11 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-7
-8
-
-3
-
-431.110
 Minimo vitale per il calcolo dell’aiuto al perfezionamento professionale
-Art. 13
-Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS.
+Art. 1318 1Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS. In caso
+di studi all’estero il dato di riferimento è percentualmente ridotto in base al confronto tra prodotto
+interno lordo pro capite del Paese estero e svizzero, ma al massimo in ragione del 20%.
+2I dati del PIL pro capite di cui al capoverso 1 sono quelli definiti dalla Banca Mondiale. Per l’anno
+scolastico di riferimento si applicano i dati estrapolati il primo giorno lavorativo del mese di giugno
+del primo anno civile.
 Scambio individuale di allievi
-Art. 13a12 È riconosciuta la metà della spesa dell’alloggio in base all’importo comunicato dal
+Art. 13a19 È riconosciuta la metà della spesa dell’alloggio in base all’importo comunicato dal
 Servizio mobilità e scambi.
 Formazioni terziarie sociosanitarie riconosciute
-Art. 13b13 Le formazioni riconosciute di cui all’art. 32b cpv. 3 della legge sono elencate nell’allegato.
+Art. 13b20 Le formazioni riconosciute di cui all’art. 32b cpv. 3 della legge sono elencate nell’allegato.
 Criteri di calcolo per l’assegno di formazione terziaria sociosanitaria
-Art. 13c14 Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio professionale
+Art. 13c21 Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio professionale
 dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla tassazione
 determinante.
 Capitolo quinto
-Aiuti particolari15
+Aiuti particolari22
 Richiesta
 Art. 14
 La richiesta di aiuto allo studio è presentata mediante l’apposito formulario dal
@@ -229,6 +250,19 @@ richiedente e dev’essere sottoscritta, oltre che dal richiedente, anche dai su
 coniuge, partner registrato o partner convivente e altro rappresentante legale. Se il richiedente è
 minorenne, la richiesta è presentata in sua vece dai suoi genitori o da chi ne detiene l’autorità
 parentale oppure, in caso di tutela, dal tutore.
+Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+18 Art. modificato dal R 13.3.2024; in vigore dal 1.6.2024 - BU 2024, 86.
+19 Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+20 Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+21 Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+22 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+16
+17
+
+4
+
+431.110
 Elaborazione dei dati
 1Allo scopo di garantire l’elaborazione razionale dei dati, l’ufficio riceverà, singolarmente
 Art. 15
@@ -239,7 +273,7 @@ realizzata dal Centro sistemi informativi secondo le indicazioni della Divisione
 3Con l’inoltro della richiesta l’ufficio è autorizzato a consultare i dati fiscali necessari a determinare
 il diritto alla prestazione.
 Capitolo sesto
-Procedura16
+Procedura23
 Commissione
 1È istituita la Commissione sugli aiuti allo studio, composta da 5 membri nominati dal
 Art. 16
@@ -251,36 +285,22 @@ c) assicura per quanto possibile le sinergie tra gli aiuti allo studio pubblici 
 2Per il resto l’attività della Commissione è disciplinata dalle norme del regolamento concernente le
 commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato del
 6 maggio 2008.
-Capitolo settimo17
+Capitolo settimo24
 Norme finali e transitorie
 Norma abrogativa e transitoria
 Art. 17
 Il regolamento delle borse di studio del 17 aprile 2012 è abrogato. Rimane applicabile
 per il solo anno scolastico 2015/2016 l’art. 34 relativo al prestito speciale di transizione.
-Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
-Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
-14 Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
-15 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-16 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-17 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-12
-13
-
-4
-
-431.110
 Entrata in vigore
 Art. 18
 Il presente regolamento, insieme al suo allegato di modifica di altri regolamenti, è
 pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° giugno 2015,
 con effetto per l’anno scolastico 2015/2016.
 Pubblicato nel BU 2015, 195.
-Allegato18
+Allegato25
 (art. 13b)
 Formazioni riconosciute
 Scuola
-
-18
 
 Formazione
 
@@ -305,9 +325,21 @@ medico-tecnica Lugano
 Specialista in attivazione dipl. SSS
 
 5 Scuola specializzata superiore
-medico-tecnica Locarno
 
 Tecnico dipl. SSS in analisi biomediche
+
+Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+25 Allegato introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+23
+24
+
+5
+
+431.110
+medico-tecnica Locarno
+
+6
 
 6 Scuola specializzata superiore
 medico-tecnica Locarno
@@ -333,6 +365,3 @@ Bachelor in fisioterapia
 Svizzera italiana
 
 Bachelor in ergoterapia
-
-Allegato introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
-5
