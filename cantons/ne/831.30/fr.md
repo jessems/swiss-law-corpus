@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.30"
 title: "Règlement d’exécution de la loi sur la lutte et la prévention contre le surendettement"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238655/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/247443/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11548"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’exécution de la loi sur la lutte et la prévention contre le
 surendettement (RLLPS)
 
 État au
-1er mars 2024
+1er juin 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la lutte et la prévention contre le surendettement (LLPS), du 24 juin
@@ -30,9 +30,10 @@ arrête :
 
 Définitions
 
-Article premier Au sens du présent règlement, on entend par :
-a) créancier privé : tout créancier que l'office de recouvrement de l'État (OREE)
-n’est pas habilité à représenter, s'agissant de la créance concernée ;
+Article premier2) Au sens du présent règlement, on entend par :
+a) créancier privé : tout créancier que l'office du contentieux et du
+désendettement (OCD) n’est pas habilité à représenter, s'agissant de la
+créance concernée ;
 b) minimum vital augmenté : le minimum vital au sens de la loi fédérale sur la
 poursuite pour dettes et la faillite (LP), du 11 avril 1889, augmenté du montant
 des acomptes d'impôts fédéraux, cantonaux et communaux courants ;
@@ -53,24 +54,25 @@ Compétences
 Art. 2 1Le service financier (SFIN) est compétent pour accorder des aides
 financières individuelles sous forme de prêt aux fins de permettre le
 désendettement du requérant ou de la requérante.
-2
+2Il est également compétent pour accorder, au nom de l'État, des communes et
 
-Il est également compétent pour accorder, au nom de l'État, des communes et
 des entités autonomes qui l'ont mandaté, des remises de dettes et des
 arrangements de paiement aux personnes surendettées.
-3
+3Les dispositions légales concernant les remises d'impôt et la compétence y
 
-Les dispositions légales concernant les remises d'impôt et la compétence y
 relative demeurent réservées.
-Remises de dettes
 
 FO 2021 No 48
 1) RSN 831.3
+2) Teneur selon A du 19 février 2024 (FO 2024 N° 8), avec effet au 1er juin 2024
 
 1
 
 831.30
-Art. 32) 1Le SFIN peut accorder au requérant ou à la requérante des remises
+Remises de dettes Art. 33)
+
+1Le SFIN peut accorder au requérant ou à la requérante des remises
+
 de dette partielles si les conditions suivantes sont remplies :
 a) le requérant ou la requérante a fourni au SFIN tous les renseignements requis
 au sujet de ses revenus, sa fortune, ses charges courantes, ses dettes
@@ -85,24 +87,22 @@ d) le requérant ou la requérante établit avoir requis des remises de dettes d
 chacun de ses créanciers privés ;
 e) des remises de dette sont à même de permettre au requérant ou à la
 requérante d'éteindre toutes ses dettes échues dans un délai de 48 mois.
-2
+2La remise de dette est accordée à la condition suspensive que le débiteur ou
 
-La remise de dette est accordée à la condition suspensive que le débiteur ou
 la débitrice ait payé à temps à l'État les montants stipulés dans la convention
 mentionnée à l'article 6.
-3
+3Le chef du Département de la formation, des finances et de la digitalisation peut
 
-Le chef du Département de la formation, des finances et de la digitalisation peut
 fixer, de manière générale, un taux maximal de la remise par rapport au montant
 total des créances de droit public à l’exception de celle découlant d’un prêt au
 sens de l’article 4.
 Prêt
 1. conditions
 
-Art. 4 Le SFIN peut accorder une aide financière individuelle sous forme de
+Art. 44) Le SFIN peut accorder une aide financière individuelle sous forme de
 prêt si les conditions cumulatives suivantes sont remplies :
-a) le requérant ou la requérante a fourni à l'OREE tous les renseignements
-requis au sujet de ses revenus, sa fortune, ses charges courantes, ses dettes
+a) le requérant ou la requérante a fourni à l'OCD tous les renseignements requis
+au sujet de ses revenus, sa fortune, ses charges courantes, ses dettes
 échues et les éventuels arrangements de paiement ou remises de dette
 obtenus de ses créanciers ;
 b) à défaut de l'octroi d'un prêt, le requérant ou la requérante ne peut parvenir
@@ -112,20 +112,19 @@ dans les délais prévus à l'article 5 et est effectivement en mesure de le fai
 
 2. remboursement Art. 5
 
-1
+1Un prêt au sens de l'article 4 doit être remboursé dans un délai maximal
 
-Un prêt au sens de l'article 4 doit être remboursé dans un délai maximal
 de 36 mois.
-2
+2Exceptionnellement, le SFIN peut accorder un prêt remboursable dans un délai
 
-Exceptionnellement, le SFIN peut accorder un prêt remboursable dans un délai
 maximal de 48 mois si le requérant ou la requérante fournit une garantie.
-3
+3Le prêt ne porte pas intérêt. Toutefois, en cas de dénonciation du prêt en vertu
 
-Le prêt ne porte pas intérêt. Toutefois, en cas de dénonciation du prêt en vertu
 de l'alinéa 5, le solde à rembourser donne lieu à un intérêt annuel de 5%.
 
-2)
+3)
+
+4)
 
 2
 
@@ -134,16 +133,15 @@ attributions et l'organisation des départements et de la chancellerie d'État, 
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
 mars 2024
+Teneur selon A du 19 février 2024 (FO 2024 N° 8), avec effet au 1er juin 2024
 
 831.30
-4
+4Le montant prêté, le délai dans lequel il doit être intégralement remboursé, le
 
-Le montant prêté, le délai dans lequel il doit être intégralement remboursé, le
 montant des acomptes mensuels et le taux d'intérêt sont stipulés dans la
 convention prévue à l’article 6.
-5
+5En cas de retard dans le paiement d'un acompte et après avoir entendu le
 
-En cas de retard dans le paiement d'un acompte et après avoir entendu le
 débiteur, le SFIN dénonce le prêt et le solde est immédiatement exigible. En cas
 de circonstances exceptionnelles indépendantes de la volonté du débiteur ayant
 des conséquences significatives sur sa situation financière et sur requête du
@@ -153,11 +151,9 @@ communes
 1. signature de la
 convention
 
-Art. 6 1Le requérant ou la requérante s'engage par convention à respecter le
-plan de désendettement mis en place par l'OREE.
-2
-
-La convention stipule s'il y a lieu :
+Art. 65) 1Le requérant ou la requérante s'engage par convention à respecter le
+plan de désendettement mis en place par l'OCD.
+2La convention stipule s'il y a lieu :
 
 a) les termes des arrangements de paiements accordés par le SFIN ;
 b) les montants des remises de dette accordées par le SFIN ;
@@ -165,61 +161,61 @@ c) le montant du prêt accordé par le SFIN, son taux d'intérêt, le montant de
 acomptes de remboursement, leur échéance ;
 d) les conséquences d'un retard des acomptes de remboursement d'un prêt ou
 des dettes échues selon l'arrangement de paiement convenu.
-3
+3En
 
-En cas de non-respect des termes de la convention, cette dernière est
+cas de non-respect des termes de la convention, cette dernière est
 dénoncée et le solde des créances de l'État sur laquelle elle porte deviennent à
 nouveau immédiatement exigible pour le tout.
 2. émolument
 
-Art. 7 1Lorsque les analyses effectuées permettent d’établir la viabilité d’une
+Art. 76) 1Lorsque les analyses effectuées permettent d’établir la viabilité d’une
 solution de désendettement, le requérant ou la requérante doit s'acquitter d'un
 émolument sous forme d’avance de frais avant que toute décision lui accordant
 un arrangement de paiement, une remise de dette ou une aide financière
 individuelle sous forme de prêt ne soit rendue par le SFIN et qu'une convention
 au sens de l'article 6 lui soit proposée.
-Le montant de l’émolument est fixé conformément à l’article 1h, alinéa 1, lettre
+2Le montant de l’émolument est fixé conformément à l’article 1h, alinéa 1, lettre
+
 j de l’arrêté d'exécution de la loi du 10 novembre 1920 concernant les
-émoluments du 7 janvier 19213).
-2
+émoluments du 7 janvier 19217).
+3Si le requérant ou la requérante s’acquitte intégralement du montant dû à l’OCD
 
-Si le requérant ou la requérante s’acquitte intégralement du montant dû à
-l’OREE en vertu du plan de désendettement, il ou elle ne doit pas d’émolument
-et l’avance de frais lui est restituée. À défaut, l’avance de frais est acquise à
-l’OREE.
-3
-
+en vertu du plan de désendettement, il ou elle ne doit pas d’émolument et
+l’avance de frais lui est restituée. À défaut, l’avance de frais est acquise à l’OCD.
 Procédure
 
-Art. 8 1Saisi d'une demande de soutien, l'OREE examine si la situation
+Art. 88) 1Saisi d'une demande de soutien, l'OCD examine si la situation
 financière du requérant ou de la requérante permet d'envisager son complet
 désendettement.
-2
+2Si le dossier n'est pas complet, l'OCD invite le débiteur ou la débitrice à le
 
-Si le dossier n'est pas complet, l'OREE invite le débiteur ou la débitrice à le
 compléter avant de statuer, en lui conseillant au besoin de faire appel au soutien
 d'un organisme agréé.
-3
+3Est réputé complet un dossier qui comprend toutes les informations et pièces
 
-Est réputé complet un dossier qui comprend toutes les informations et pièces
-requises permettant à l'OREE de vérifier que les conditions posées à l'octroi d'un
-arrangement de paiement, une remise de dette ou un prêt au sens du présent
-règlement sont remplies.
+requises permettant à l'OCD de vérifier que les conditions posées à l'octroi d'un
 
-3)
+5)
+6)
+7)
+8)
 
+Teneur selon A du 19 février 2024 (FO 2024 N° 8), avec effet au 1er juin 2024
+Teneur selon A du 19 février 2024 (FO 2024 N° 8), avec effet au 1er juin 2024
 RSN 152.150
+Teneur selon A du 19 février 2024 (FO 2024 N° 8), avec effet au 1er juin 2024
 
 3
 
 831.30
+arrangement de paiement, une remise de dette ou un prêt au sens du présent
+règlement sont remplies.
 Voies de droit
 
 Art. 9 1Les décisions du SFIN peuvent faire l’objet d’un recours auprès du
 département, puis auprès du Tribunal cantonal.
-2
+2La loi sur la procédure et la juridiction administratives, du 27 juin 1979 9), est
 
-La loi sur la procédure et la juridiction administratives, du 27 juin 19794), est
 applicable.
 Modification du
 droit en vigueur
@@ -227,7 +223,7 @@ droit en vigueur
 émoluments
 
 Art. 10 L’arrêté d'exécution de la loi du 10 novembre 1920 concernant les
-émoluments, du 7 janvier 19215), est modifié comme suit :
+émoluments, du 7 janvier 192110), est modifié comme suit :
 Art. 1h, al. 1, let. j
 j) Dans le cadre du traitement de la convention de désendettement, une
 avance de frais forfaitaire de 630 francs sera demandée pour les
@@ -240,7 +236,7 @@ inférieur à 30’000 francs.
 2. remise impôts
 
 Art. 11 1Le règlement concernant le traitement des demandes en remise des
-impôts directs cantonal et communal, du 1er novembre 20006), est modifié
+impôts directs cantonal et communal, du 1er novembre 200011), est modifié
 comme suit :
 Art. 15
 Abrogé.
@@ -249,34 +245,28 @@ Abrogation
 
 Art. 12 Sont abrogés :
 a) le règlement du fonds de désendettement et de prévention à l'endettement,
-du 11 août 19997) ;
+du 11 août 199912) ;
 b) l’arrêté concernant le fonds de désendettement et de prévention à
-l'endettement, du 7 mars 20128).
+l'endettement, du 7 mars 201213).
 
 Entrée en vigueur
 et publication
 
 Art. 13
 
-1
+1Le présent règlement entre en vigueur le 1er janvier 2022.
 
-Le présent règlement entre en vigueur le 1er janvier 2022.
+2Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-5)
-6)
-7)
-8)
-
-4
+9)
 
 RSN 152.130
 RSN 152.150.10
-RSN 631.011
-FO 1999 N° 63
-FO 2012 N° 10
+11) RSN 631.011
+12) FO 1999 N° 63
+13) FO 2012 N° 10
+10)
+
+4
