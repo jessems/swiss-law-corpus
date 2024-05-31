@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.30"
 title: "Règlement du service financier"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235019/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/241433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10803"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 du service financier
 
 État au
-1er janvier 2024
+1er juin 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur les finances de l'État et des communes (LFinEC), du 24 juin 20141) ;
@@ -134,24 +134,28 @@ incombe aux services détenteurs.
 
 Organisation
 
-Art. 2 1Le service financier relève du département en charge des finances (ciaprès : le département).
+Art. 25) 1Le service financier relève du département en charge des finances (ciaprès : le département).
 2
 
 Il comprend :
 
 a) le domaine Planification, analyses et risques (PAR) ;
 b) le domaine Comptabilité financière et analytique (CFA) ;
-c) l’Office du Recouvrement de l'État (OREE) ;
+c) l’office du contentieux et du désendettement (OCD) ;
 d) le domaine Systèmes de gestion (SDG) ;
 e) le domaine Finances communales et gestion fiduciaire (FCGF).
-Généralités
+
+5)
 
 2
 
-Art. 3 1Le service financier coordonne et met en œuvre la politique financière
-de l'État. À cet effet, il collabore étroitement avec la chancellerie et les
+Teneur selon A du 19 février 2024 (FO 2024 N° 8) avec effet au 1 er juin 2024
 
 601.30
+Généralités
+
+Art. 3 1Le service financier coordonne et met en œuvre la politique financière
+de l'État. À cet effet, il collabore étroitement avec la chancellerie et les
 secrétariats généraux des départements. Il coordonne le colloque des finances
 de l'État qui réunit les responsables financiers des départements et de la
 chancellerie.
@@ -205,15 +209,20 @@ Comptabilité
 financière et
 analytique (CFA)
 
-Art. 5 Le domaine Comptabilité financière et analytique :
+Art. 56) Le domaine Comptabilité financière et analytique :
 a) gère les comptes de l'État et leur bouclement ;
+
+6)
+
+Teneur selon A du 19 février 2024 (FO 2024 N° 8) avec effet au 1 er juin 2024
+
+3
+
+601.30
 b) établit les comptes de résultat et des investissements consolidés ainsi que le
 bilan de l'État ;
 c) produit le rapport de gestion financière ;
 d) gère les opérations comptables liées au patrimoine de l'État ;
-3
-
-601.30
 e) assure la gestion comptable des débiteurs et fournisseurs ;
 f) surveille l'application et met à jour le modèle comptable harmonisé (MCH) et
 les procédures comptables ;
@@ -247,57 +256,62 @@ q) assure un reporting périodique de la dette pour le Conseil d’État ;
 r) administre la fortune mobilière de l'État (titres, prêts et participations), les
 cautions et garanties de l'État, ainsi que la fortune mobilière des fonds
 spéciaux appartenant à l'État ou qui sont gérés par lui ;
-s) gère en collaboration tous les flux financiers entre l’État et les communes.
-Office du
-Recouvrement de
-l’État (OREE)
-
-Art. 6
-
-1
-
-L'office du Recouvrement de l'État :
-
-a) dirige et est seul compétent au sein de l’administration de la mise en place
+s) gère en collaboration tous les flux financiers entre l’État et les communes ;
+t) dirige et est seul compétent au sein de l’administration de la mise en place
 de la stratégie de recouvrement et de la gestion du recouvrement, y compris
 par la voie d’exécution forcée, pour les personnes physiques et morales des
 impôts communaux, cantonal et fédéral direct ainsi que des amendes, frais
 judiciaires, assistance judiciaire et toutes autres créances émises par l’État
-et les mandants ; pour ce faire l’OREE est habilité à déposer toutes les
-actions judiciaires nécessaires au recouvrement ;
-b) est compétent pour le recouvrement des créances par le biais de
-l’hypothèque légale ou de la saisie immobilière des personnes physiques et
-morales propriétaires de biens immobiliers ;
+et les mandants ; pour ce faire il est habilité à déposer toutes les actions
+judiciaires nécessaires au recouvrement ;
 
 4
 
 601.30
-c) est également chargé de l’application de la partie curative du dispositif
-cantonal de désendettement, en particulier de définir des solutions de
-paiement global permettant le désendettement du débiteur sur une période
-définie, pour toutes les créances ouvertes et échues au sein de
-l'administration, incluant également les charges fiscales courantes durant la
-période de désendettement sur la base de directives départementales ;
-d) analyse, prépare et gère les dossiers pour le compte du SFIN, lequel octroie
+u) est compétent pour le recouvrement des créances par le biais de
+l’hypothèque légale ou de la saisie immobilière des personnes physiques et
+morales propriétaires de biens immobiliers ;
+v) gère la compensation de créances et de factures ouvertes auprès de ses
+partenaires liées à l’octroi de subventions cantonales ou communales.
+Office du
+contentieux et du
+désendettement
+(OCD)
+
+Art. 67)
+
+1
+
+L’office du contentieux et du désendettement :
+
+a) dirige l’application de la partie curative du dispositif cantonal de
+désendettement, en particulier il définit des solutions de paiement global
+permettant le désendettement du débiteur sur une période définie, pour
+toutes les créances ouvertes et échues au sein de l'administration, incluant
+également les charges fiscales courantes durant la période de
+désendettement sur la base de directives départementales ;
+b) analyse, prépare et gère les dossiers pour le compte du SFIN, lequel octroie
 des aides financières sous forme de prêt pour permettre le désendettement
 du requérant ou de la requérante ;
-e) prépare et gère les dossiers pour le compte du SFIN, lequel octroie des
+c) prépare et gère les dossiers pour le compte du SFIN, lequel octroie des
 remises de dettes au nom de l’État, des communes et des entités autonomes
 qui l’ont mandaté ;
-f) gère les successions dévolues à l'État ;
-g) gère la compensation de créances et de factures ouvertes auprès de ses
-partenaires liées à l’octroi de subventions cantonales ou communales ;
-h) relance et gère les créances « selon lettre a » qui avaient précédemment fait
-l’objet d’un acte de défaut de biens ;
-i) relance et gère les actes de défaut de biens et les titres jugés équivalents
+d) gère les successions dévolues à l'État ;
+e) relance et gère les créances mentionnées à l’article 5, lettre t qui avaient
+précédemment fait l’objet d’un acte de défaut de biens ;
+f) relance et gère les actes de défaut de biens et les titres jugés équivalents
 transmis par l’office cantonal de l'assurance-maladie et des bourses
 d'études ;
-j) peut proposer ses prestations à d'autres entités publiques ou parapubliques,
-notamment les communes, par le biais de conventions de prestations.
+g) peut proposer ses prestations à d'autres entités publiques ou parapubliques,
+notamment les communes, par le biais de conventions de prestations ;
+h) abrogée ;
+i) abrogée ;
+j) abrogée.
 2
 
 Il intervient également sous forme de directives et de conseils auprès de ses
-partenaires pour toutes questions liées au recouvrement de leurs impayés.
+partenaires pour toutes questions liées à la relance et la gestion des actes de
+défaut de biens.
 3
 
 Dans le cadre de l'exécution de ses tâches, il peut traiter toutes les données
@@ -314,6 +328,13 @@ système d’information et de gestion de l’État (SIGE) sous l’angle des fl
 métiers impactant la gestion financière selon la stratégie du Conseil d’État ;
 b) assure une standardisation des processus financiers transversaux en lien
 avec les systèmes de gestion et une intégration des outils métiers vers SIGE ;
+7)
+
+Teneur selon A du 19 février 2024 (FO 2024 N° 8) avec effet au 1 er juin 2024
+
+5
+
+601.30
 c) assure la fourniture des plateformes nécessaires à une gestion financière
 intégrée ;
 d) propose des simplifications des procédures internes dans les services de
@@ -321,7 +342,6 @@ l’administration et organise le support nécessaire aux services de
 l’administration dans le cadre des changements d’organisation liés à SIGE ;
 e) assure un accompagnement au changement et une communication en lien
 avec les changements des systèmes de gestion.
-
 Finances
 communales et
 gestion fiduciaire
@@ -329,9 +349,6 @@ gestion fiduciaire
 Art. 8 Le domaine Finances communales et gestion fiduciaire :
 a) conduit des mandats de gestion financière pour le compte d’autres unités
 administratives de l’État ainsi que pour des entités externes, dans une
-5
-
-601.30
 optique de mutualisation de la fonction finance. Il assure la surveillance et le
 contrôle de la gestion financière des communes, s’assurant de la conformité
 aux exigences légales, et examine les rapports de révision ainsi que les
@@ -350,6 +367,7 @@ financier ;
 g) fournit un appui et une expertise administrative générale ;
 h) assure un service financier professionnel conforme aux référentiels
 comptables ainsi qu’une permanence dans les tâches effectuées.
+
 Outils
 
 Art. 9 Le service financier prend toutes les dispositions nécessaires à la bonne
@@ -366,11 +384,15 @@ service informatique de l'entité neuchâteloise.
 
 Compétences
 
+6
+
 Art. 10 1Les fonctions de chef-fe du service financier, d'adjoint-e au/à la cheffe de service, ainsi que le/la responsable de la trésorerie disposent de la
 signature collective à deux auprès des établissements financiers, permettant la
 signature des contrats d'emprunts, des actes de cautionnement, des documents
 de gestion des signatures et accès aux comptes bancaires et postaux, et tout
 autres documents relatifs à la relation d’affaire.
+
+601.30
 2
 
 Les emprunts à long terme (durée supérieure à 12 mois) sont ratifiés par un
@@ -388,15 +410,13 @@ Les contrats d'assurance soumis aux marchés publics sont ratifiés par un arrê
 du Conseil d'État.
 Délégation
 
-6
-
-601.30
 Art. 11 Le service financier peut, avec l'accord du/de la chef-fe du
 département, déléguer l'accomplissement de certaines tâches à d'autres
 services ou institutions.
+
 Abrogation
 
-Art. 12 Le règlement du service financier, du 17 août 20165), est abrogé.
+Art. 12 Le règlement du service financier, du 17 août 20168), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -412,7 +432,7 @@ Le présent règlement entre en vigueur le 1er janvier 2024.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+8)
 
 FO 2016 N° 33
 
