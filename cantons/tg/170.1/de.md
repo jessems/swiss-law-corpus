@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/2691/show_as_json"
+version: "2024-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/2774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 23.02.1981 (Stand 01.01.2022)
+vom 23.02.1981 (Stand 01.06.2024)
 
 # 1. Abschnitt: Geltungsbereich und Begriffe
 
@@ -478,7 +478,7 @@ vom 23.02.1981 (Stand 01.01.2022)
 <sup>1</sup> Mit Beschwerde beim Verwaltungsgericht können Entscheide der folgenden Behörden angefochten werden: \*
 
 - 1. \* Amtsstelle, die für die Handelsregisterführung verantwortlich ist
-- 2. \* Zwangsmassnahmengericht im Bereich der ausländerrechtlichen Zwangsmassnahmen, wobei der Beschwerde keine aufschiebende Wirkung zukommt
+- 2. \* Zwangsmassnahmengericht im Bereich der ausländerrechtlichen und polizeilichen Zwangsmassnahmen, wobei der Beschwerde keine aufschiebende Wirkung zukommt
 - 3. \* Rekursinstanzen
 - 4. \* Enteignungskommission
 - 5. \* Departemente.
@@ -895,6 +895,7 @@ ABl. 41/1981
 | § 54 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 54 Abs. 1, 1. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 54 Abs. 1, 2. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 54 Abs. 1, 2. | 22.11.2023 | 01.06.2024 | geändert | ABl. 48/2023 |
 | § 54 Abs. 1, 3. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 54 Abs. 1, 4. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 54 Abs. 1, 5. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
