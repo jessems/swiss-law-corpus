@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften und Bebauungspläne"
 lang: "de"
-version: "2024-05-10"
-source: "https://www.lexfind.ch/tolv/239586/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Spezielle Bauvorschriften / Bebauungspläne: Vorbemerkung
 730.150
 
 Spezielle Bauvorschriften und Bebauungspläne
-
 Inhalt
 Vorbemerkung I
 Inhaltsverzeichnis (Originaltitel der Erlasse)
@@ -1090,22 +1089,22 @@ Beschlüsse des Einwohnerrates Riehen betreffend spezielle Nutzungsvorschriften
 für Pflanz- und Kleingärten. Im Brühl, Auf Hutzlen und In den Wenkenmatten. Vom
 27. November 2014 und 24. September 2015
 
-240
+241
 
 GRB betreffend Areal Eisenbahnweg. Festsetzung eines Bebauungsplans, Änderung
 von Baulinien sowie Abweisung von Einsprachen im Bereich Grenzacherstrasse und
 Eisenbahnweg (Areal Eisenbahnweg). Vom 18. September 2019
 
-242
+243
 
 GRB betreffend Zonenplanänderungen Achsen St. Alban-Anlage und Nauenstrasse,
 Festsetzung eines Bebauungsplans Nordseite St. Alban-Anlage. Vom 24. Juni 2020
 
-244
+245
 
 GRB betreffend Aufhebung der Bebauungspläne Nr. 18 und Nr. 83, sowie Festsetzung eines Bebauungsplans im Bereich nördliches Gellert. Vom 25. Juni 2020
 
-245
+246
 
 XI
 
@@ -1126,48 +1125,54 @@ Nr.
 
 241
 
+242
+
 Seite
 GRB betreffend Zonenplan- und Wohnanteilplanänderungen sowie Festsetzung eines Bebauungsplans im Gebiet Riehenstrasse, Peter Rot-Strasse. Vom 24. Juni 2020
 
-247
+248
 
 GRB betreffend Aufhebung der Bebauungspläne Nr. 41, Nr. 130 und Nr. 147 im
 Gebiet nördlich und westlich des Bahnhofs SBB, sowie Zonenänderungen und Festsetzung eines Bebauungsplans im Bereich Küchengasse, Elisabethenanlage sowie
 Abweisung einer Einsprache. Vom 25. Juni 2021
 
-248
+249
 
 RRB betreffend Bebauungsplan im Bereich Kohlenberggasse (Blindenheim). Vom
 12. Januar 2021
 
-250
+251
 
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Aufhebung
 des Bebauungsplans Nr. 109 sowie Änderung des Bebauungsplans Nr. 160 im Bereich Gartenstrasse, Nauenstrasse, Peter Merian-Strasse, Peter Merian-Brücke,
 Hochstrasse, Solothurnerstrasse, Meret Oppenheim-Strasse, Bahnhof Basel SBB
 (Areal Nauentor). Vom 17. März 2021
 
-252
+253
 
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Zuweisung der
 Lärmempfindlichkeitsstufe, Änderung des Wohnanteilplans, Änderung von Bauund Strassenlinien sowie Abweisung von Einsprachen im Bereich Steinenvorstadt,
 Steinentorstrasse und Birsig-Parkplatz (Hochhaus Heuwaage). Vom 14. April 2021
 
-255
+256
 
 GRB betreffend Festsetzung eines Bebauungsplans, Zonenänderung, Änderung
 Lärmempfindlichkeitsstufe, Änderung Wohnanteilplan sowie Änderungen Bau- und
 Strassenlinien im Bereich St. Jakobs-Strasse, Güberbahnhof Wolf (Areal Wolf).
 Vom 15. März 2023
 
-257
+258
 
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Änderung
 Lärmempfindlichkeitsstufenplan, Änderung Wohnanteilplan sowie neue Bau- und
 Strassenlinien und neue Baugrenzen im Bereich Innerer Egliseeweg, Riehenstrasse,
 Säckingerstrasse, Laufenburgerstrasse (Areal Zur Eiche). Vom 6. Dezember 2024
 
-261
+263
+
+Beschluss des Einwohnerrats betreffend Zonenplanrevision Autal, Festsetzung spezielle Nutzungsvorschriften Autal. Vom 25. Oktober 2023
+
+265
 
 XII
 
@@ -1656,7 +1661,8 @@ Für Anbauten gelten die gleichen Beschränkungen.
 3)
 g)
 Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
-2. 4) In dem der Zone 2a zugewiesenen Gebiet zwischen Allmendstrasse, Grenzacherstrasse und Landauerstrasse kann das zuständige Departement aus besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl bewilligen, sofern dadurch die Ausnützungsziffer,
+4)
+2. In dem der Zone 2a zugewiesenen Gebiet zwischen Allmendstrasse, Grenzacherstrasse und Landauerstrasse kann das zuständige Departement aus besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl bewilligen, sofern dadurch die Ausnützungsziffer,
 die sich bei einer üblichen zonenmässigen Überbauung ergeben würde, nicht überschritten wird.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
@@ -1994,7 +2000,8 @@ mit sieben Geschossen und einem zurückgesetzten Dachgeschoss zu erstellen, wobe
 5.
 Auf der grün angelegten Fläche dürfen mit Ausnahme eines Kindergartens keine oberirdischen
 Gebäude erstellt werden.
-6. 3)
+3)
+6.
 Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der vorgesehenen Bebauung nicht beeinträchtigt
 wird.
 
@@ -2919,10 +2926,7 @@ Die Erstellung eines Hanggeschosses, das höchstens 3 m über die hintere Bauflu
 vorragen darf, ist zugelassen. Beim vom Eisenbahnweg abgesetzten Baukörper auf Parzelle VIII 4134 ist
 auch ein zweites Hanggeschoss zulässig. Es gelten die diesbezüglichen Profile gemäss Plan Nr. 11’133
 des Amtes für Kantons- und Stadtplanung vom 4. Januar 1983.
-7.
-Längs des Rheins sind Möglichkeiten zur Erstellung einer 3 m breiten Uferpromenade offen zu lassen.
-Im westlichen Teil des Gebietes auf Parzelle VIII 4134 und im östlichen Teil auf Parzelle VIII 592 sind
-Möglichkeiten zur Erstellung von Fusswegverbindungen zwischen der Uferpromenade und dem Eisenbahnweg offenzuhalten.
+
 1)
 
 Ziff. 1 in der Fassung des GRB vom 25. 6. 2020 (in Kraft seit 27. 8. 2020).
@@ -2933,6 +2937,10 @@ Ziff. 1 in der Fassung des GRB vom 25. 6. 2020 (in Kraft seit 27. 8. 2020).
 
 Spezielle Bauvorschriften / Bebauungspläne
 
+7.
+Längs des Rheins sind Möglichkeiten zur Erstellung einer 3 m breiten Uferpromenade offen zu lassen.
+Im westlichen Teil des Gebietes auf Parzelle VIII 4134 und im östlichen Teil auf Parzelle VIII 592 sind
+Möglichkeiten zur Erstellung von Fusswegverbindungen zwischen der Uferpromenade und dem Eisenbahnweg offenzuhalten.
 8. 2)
 9.
 Das zuständige Departement wird ermächtigt, Ausnahmen von den Ziff. 1 7 hievor zu gewähren, sofern
@@ -4250,16 +4258,17 @@ sowie Wintergärten / Orangerien / Dependancen, die einen funktionellen Zusammen
 den Wohnhäusern aufweisen, erstellt werden.
 Im Baufeld B1 (Villa) ist Wohnen sowie eine gewerbliche Nutzung als Tagungs- und Veranstaltungsräume zulässig. Als Neubauten für gewerbliche Nutzung dürfen im Baufeld B2 (Gartenhaus) ein Restaurant, im Baufeld B3 (Parkpavillon) Tagungs- und Veranstaltungsräume, im
 Baufeld B4 (Bassinpavillon) ein Gartenpavillon, im Baufeld B5 eine Remise erstellt werden.
+Pro Baubereich A1 - A4 ist nur ein Einzelhaus zulässig. Die überbaubare Fläche beträgt in den
+Baufeldern A1 - A4 200 m², im Baufeld B2 (Gartenhaus) 350 m², im Baufeld B3 (Parkpavillon)
+400 m², im Baufeld B4 (Bassinpavillon) 30 m² und im Baufeld B5 (Remise) 45 m². Pro Einzelhaus der Baufelder A1 - A4 werden zwei Garagen von je 20 m² Grundfläche nicht zur überbauten Fläche gerechnet.
 
 c)
 
 d)
 
-Pro Baubereich A1 - A4 ist nur ein Einzelhaus zulässig. Die überbaubare Fläche beträgt in den
-Baufeldern A1 - A4 200 m², im Baufeld B2 (Gartenhaus) 350 m², im Baufeld B3 (Parkpavillon)
-400 m², im Baufeld B4 (Bassinpavillon) 30 m² und im Baufeld B5 (Remise) 45 m². Pro Einzelhaus der Baufelder A1 - A4 werden zwei Garagen von je 20 m² Grundfläche nicht zur überbauten Fläche gerechnet.
-
 e)
+
+f)
 
 In den Baufeldern A1 - A4 beträgt die zulässige Wandhöhe der Bauten 6,0 m, die Firsthöhe
 11,0 m. Im Baufeld B2 (Gartenhaus) beträgt die zulässige Wandhöhe der Bauten 6,0 m, die
@@ -4269,8 +4278,6 @@ sich nach den bestehenden First- und Wandhöhen. Für die Gebäude B2 - B5 sind 
 Nr. 114.01.001 vom 19. Septem ber 2023 Messpunkte für das gewachsene Terrain angegeben.
 Über das Baufeld B2 ragende Dachvorsprünge sind zulässig und im Bebauungsplan schematisch dargestellt.
 Die Neubauten der Baufelder B2 und B3 haben den Minergie A-Standard oder einen vergleichbaren Standard zu erfüllen. Innerhalb der schraffierten Baufelder E ist die unterirdische Nutzung zur Energiegewinnung und -verteilung zulässig.
-
-f)
 
 1) Vom Bau- und Verkehrsdepartement genehmigt am 30. 4. 2024.
 2)
@@ -5767,7 +5774,6 @@ Für die Bebauung ist mit dem Baubegehren der Minergie-P-Standard nachzuweisen.
 3.
 Das zuständige Departement kann geringfügige Abweichungen vom Bebauungsplan ausnahmsweise
 zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
-
 1)
 
 SG 730.100.
@@ -7019,8 +7025,6 @@ verbindlich erklärt. 4)
 2.
 a) 5)
 
-1)
-
 Im Bereich A sind kulturelle und gastronomische Nutzungen erlaubt. Neubauten haben sich in
 die Parkumgebung einzuordnen. Die maximale Höhe beträgt 12 m.
 Im Bereich A1 ist eine parkorientierte gastronomische Nutzung zulässig.
@@ -7030,13 +7034,10 @@ gastronomische Nutzung erlaubt. Die Bauten müssen jeweils spätestens eine Woch
 dem 15. April abgebaut und entfernt sein. Unbeachtliche Bauteile gemäss § 33 BPG sind
 auch über den Bereich A4 hinaus zulässig. Ausstattungselemente des Aussenraums sind
 nicht durch die Vorschrift für Bereich A4 mitgemeint und unabhängig davon zu beurteilen.
-Im öffentlichen Fussweg entlang Bereich A4 muss eine Durchfahrtsbreite von 3 m dauerhaft
-freigehalten werden. Auch von der Parkseite muss ein Zugang zur Nutzung im Bereich A4
-sichergestellt werden.
 
-Linienänderung und Änderung eines Bebauungsplans im Bereich Binningerstrasse, Viaduktstrasse und Heuwaage (Areal Nachtigallenwäldeli)
+1) Linienänderung und Änderung eines Bebauungsplans im Bereich Binningerstrasse, Viaduktstrasse und Heuwaage (Areal Nachtigallenwäldeli)
+
 vom 2. Mai 2023, in Kraft seit 11. Mai 2023 (KB 06.05.2023)
-
 2) SG 730.100.
 3)
 
@@ -7051,10 +7052,13 @@ Fassung vom 2. Mai 2023, in Kraft seit 11. Mai 2023 (KB 06.05.2023)
 
 Spezielle Bauvorschriften / Bebauungspläne
 
+730.150
+
+Im öffentlichen Fussweg entlang Bereich A4 muss eine Durchfahrtsbreite von 3 m dauerhaft
+freigehalten werden. Auch von der Parkseite muss ein Zugang zur Nutzung im Bereich A4
+sichergestellt werden.
 b)
 c)
-
-730.150
 
 Im Bereich B sind Nutzungen im öffentlichen Interesse mit Publikumsverkehr erlaubt.
 Die Gestaltung der Freiflächen in den Bereichen A und B hat sich in die Parkumgebung zu
@@ -7807,8 +7811,6 @@ Nutzungsübertragungen zwischen den Baufeldern sind zulässig, soweit dadurch au
 Baufeld die zulässige Bruttogeschossfläche um mehr als 10% überschritten wird und eine gute
 städtebauliche Lösung erreicht wird.
 
-1.2 Bauhöhen Baufelder 1, 2 und 3
-Es gelten folgende maximalen Gebäude- und Wandhöhen:
 1) SG 730.100.
 2)
 
@@ -7818,18 +7820,17 @@ Ziff. I: Die korrekte Nummer des Zonenänderungsplans lautet 13'662.
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-a)
-b)
-
-c)
-
 730.150
 
+1.2 Bauhöhen Baufelder 1, 2 und 3
+Es gelten folgende maximalen Gebäude- und Wandhöhen:
+a)
 Baufeld 1: Die maximale Gebäudehöhe ist 333,00 m ü. M.
+b)
 Baufeld 2: Die maximale Wandhöhe ist unter Berücksichtigung eines 45° Lichteinfallswinkels
 283,50 m ü. M. entlang der Klingelberg- und Schanzenstrasse; sonst gilt eine maximale Gebäudehöhe von 297,00 m ü. M.
+c)
 Baufeld 3: Die maximale Gebäudehöhe ist unter Berücksichtigung eines 50° Lichteinfallswinkels zur Klingelbergstrasse 299,50 m ü. M.
-
 1.3 Besondere Bestimmungen
 a)
 b)
@@ -7870,7 +7871,6 @@ c)
 
 d)
 e)
-f)
 
 Die maximal zulässige Zahl auf der Parzelle 238/1 für ober- und unterirdische Parkplätze ist
 beschränkt auf 200. Ein Teiltransfer auf die Parzelle 240/1 ist möglich.
@@ -7883,13 +7883,16 @@ Zwischen Schanzenstrasse und Pestalozzistrasse ist in der Mitte des Areals eine 
 öffentliche Fuss- und Velowegverbindung vorzusehen.
 Im Bereich der Pestalozzi-/Klingelbergstrasse soll eine Haltestelle für den Busverkehr geprüft
 werden.
-Für die unterirdische Erschliessung ist im gekennzeichneten Bereich eine Untertunnelung der
-Pestalozzistrasse zulässig.
 170
 
 Spezielle Bauvorschriften / Bebauungspläne
 
+f)
+
 730.150
+
+Für die unterirdische Erschliessung ist im gekennzeichneten Bereich eine Untertunnelung der
+Pestalozzistrasse zulässig.
 
 2. Geringfügige Abweichungen, Ausnahme
 Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
@@ -8253,8 +8256,6 @@ Folgewohnnutzung zulässig.
 c)
 Bauliche Anlagen haben sensibel auf die schützenswerten Bestände in Perimeter und
 Nachbarschaft zu reagieren.
-2.5.
-Teilperimeter «Zone 4» mit Bebauungsplanpflicht gemäss Ziff. 3
 1)
 
 SG 730.100.
@@ -8275,8 +8276,10 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
+2.5.
 a)
 
+Teilperimeter «Zone 4» mit Bebauungsplanpflicht gemäss Ziff. 3
 Art der Nutzung: Die Hauptnutzungsart ist Wohnen. Dem Quartierleben und der Quartierversorgung dienende Nebennutzungen sowie die erforderlichen sozialen Infrastruktureinrichtungen sind zulässig. Insbesondere in den Randbereichen des Teilperimeters sind auch
 andere nicht störende Nutzungen zulässig. Die Nutzung der Freiräume ist im Konzept gemäss Ziff.
 2.3 zu berücksichtigen.
@@ -8321,6 +8324,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 Basel
 Walkeweg / Münchensteinerstrasse
 (Areal Walkeweg)
+
 RRB vom 15. Dezember 2020
 
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und
@@ -8841,15 +8845,12 @@ realisiert werden können. Grundlage ist das überarbeitete Wettbewerbsprojekt d
 2.2
 2.3
 
-2.4
-
 Bis an die Fassade der Erdgeschosse des Hochbaus und mit Ausnahme des Zufahrtsbereichs
 zur Einstellhalle des Hochbaus sind alle Flächen, die planungsrechtlich einer Zone zugewiesen
 sind, öffentlich zugänglich und in ihrer Nutzung wie Allmend zu behandeln. Dies ist grundbuchlich zu sichern. Die zonenrechtlich verbindlichen Freiflächenanteile gelten damit im Perimeter als erfüllt.
 Im Bereich des Platzes sind ebenerdig mindestens 50 öffentlich zugängliche Veloplätze zu erstellen.
 Gemäss Planeintrag sind unterirdische, halboffene und öffentlich zugängliche Parkierungsanlagen für mindestens 20 Zweiräder (Bereich Z1) und je 100 Velos (Bereiche V1, V2) zu errichten. Die Zufahrten erfolgen über die Punkte A respektive B. Diese Anlagen sind rechtlich
 ausreichend zu sichern.
-In den Bereichen P1 und P2 sind weitere Zu- und Abgänge zu den Perrons zu errichten.
 
 1) SG 730.100
 2)
@@ -8860,10 +8861,12 @@ SG 780.100
 
 Spezielle Bauvorschriften / Bebauungspläne
 
+2.4
 2.5
 
 730.150
 
+In den Bereichen P1 und P2 sind weitere Zu- und Abgänge zu den Perrons zu errichten.
 Der gesamte Platzbereich ist frei von motorisiertem Verkehr zu gestalten. Unterirdische Bauten sind so zu dimensionieren, dass die Platznutzung im Sinne von Ziff. 2.1 schadlos möglich
 ist. Die Befahrbarkeit ist insbesondere für Fahrzeuge für Unterhalt, Rettung und Bespielung
 des Platzes zu gewährleisten. Er ist mit Bäumen und gemäss Planeintrag mit einer Mindestüberdeckung von 1,50 m auszubilden.
@@ -8921,7 +8924,6 @@ als lärmbelastet. An lärmbelasteten Fassaden dürfen keine lärmempfindlichen 
 organisatorische Massnahmen geschützt.
 Die naturschutzrechtliche Kompensation der Eingriffe ist anteilig bei der Entwicklung des
 unmittelbar benachbarten Perimeters «Am Walkeweg» zu berücksichtigen.
-
 193
 
 Spezielle Bauvorschriften / Bebauungspläne
@@ -8979,9 +8981,7 @@ Zonenänderung Baufeld B
 Der Regierungsrat wird ermächtigt, im Baufeld B eine Zonenänderung zu beschliessen.
 2.4
 Überbauungsziffer
-a)
-Innerhalb der Baufelder darf die oberirdische Ausnutzung frei verteilt werden, sofern folgende Überbauungsziffern eingehalten sind: In den Baufeldern B, C und D je maximal 80 %
-und in Baufeld E 60 %.
+
 1) SG 730.100
 2)
 
@@ -8994,8 +8994,11 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-b)
+a)
 
+Innerhalb der Baufelder darf die oberirdische Ausnutzung frei verteilt werden, sofern folgende Überbauungsziffern eingehalten sind: In den Baufeldern B, C und D je maximal 80 %
+und in Baufeld E 60 %.
+b)
 Im Rahmen von Wettbewerbsverfahren darf die südöstliche Baufeldgrenze mit untergeordneten Bauten (An- und Nebenbauten) überschritten werden, sofern die erforderlichen Abstände zur Nachbarbebauung eingehalten sind.
 2.5
 Bauvolumen
@@ -9042,15 +9045,15 @@ erfolgen ausschliesslich von der Friedrich Miescher-Strasse her in die Erschlies
 Abstellplätze und Parkierung Personenwagen
 Die Parkplätze für Personenwagen sind unterirdisch, möglichst unter den Gebäuden anzuordnen; für eine vorübergehend oberirdische Anordnung sind Abweichungen zulässig. Besucherund Behindertenparkplätze dürfen innerhalb der Erschliessungszone oberirdisch angeordnet
 werden.
-2.15
-Gesamtwirkung Gesamtanlage
-
 196
 
 Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
+2.15
+
+Gesamtwirkung Gesamtanlage
 Die Bebauung und die begrünten Aussenräume sind so weiterzuentwickeln, dass sie eine hervorragende Gesamtwirkung der Gesamtanlage erzielen. Neubauten haben sich mit ihren Aussenräumen gut zu integrieren. Auf die Weiterentwicklung der parkartigen Freiraumqualitäten
 ist besonders zu achten.
 3. Ausnahmen
@@ -9393,7 +9396,6 @@ Sektion 7 («Warteck»-Gebäude, Bau 1009) 26 Parkplätze auf die Parzelle Nr. 3
 § 10 PPV 46 Autoabstellplätze auf dem Areal erstellt werden. Diese Parkplätze sind ihrer
 speziellen Nutzungsbestimmung entsprechend zu markieren und dürfen ausschliesslich im
 Rahmen dieser Nutzungsbestimmung genutzt werden.
-
 1)
 
 SG 730.100
@@ -9629,9 +9631,6 @@ Bei sämtlichen Wohnungen ist sicherzustellen, ass sie ohne zusätzlichen baulic
 an das Kommunikationsnetz der Gemeinde angeschlossen werden können.
 Die Fläche zwischen Bau- und Strassenlinie darf soweit versiegelt werden, als dies für die Zugänge und Zufahrten nötig ist. Im Bereich A darf die Fläche - abgestimmt auf die Erdgeschossnutzung - als versiegelter Vorplatz gestaltet werden. Mit dem Baubegehren ist ein Umgebungsgestaltungsplan für die Bereiche A, B und C einzureichen.
 
-Geringfügige Abweichungen, Ausnahmen
-3. Der Gemeinderat wird ermächtigt, geringfügige Abweichungen von den Bebauungsplanvor-schriften
-zuzulassen, sofern dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
 1) Vom Bau- und Verkehrsdepartement genehmigt am 15. 4. 2014.
 2)
 
@@ -9642,6 +9641,10 @@ SG 730.100
 Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
+
+Geringfügige Abweichungen, Ausnahmen
+3. Der Gemeinderat wird ermächtigt, geringfügige Abweichungen von den Bebauungsplanvor-schriften
+zuzulassen, sofern dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
 
 Dieser Beschluss wird mit Rechtsmittelbelehrung publiziert; er unterliegt der Genehmigung durch das
 Bau- und Verkehrsdepartement.
@@ -10769,7 +10772,6 @@ j)
 Die notwendige Anzahl Veloabstellplätze für Besucherinnen und Besucher darf auch ausserhalb des Areals angeordnet werden.
 3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
 Gesamtkonzeption nicht beeinträchtigt wird.
-
 1) SG 730.100
 2)
 
@@ -10839,18 +10841,29 @@ f)
 Die Wärmeversorgung ist als Nahwärmeverbund mit erneuerbaren Energiequellen auszuführen.
 3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
 Gesamtkonzeption nicht beeinträchtigt wird.
+
+1)
+
+SG 730.100
+
+239
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
 III.
 IV.
 V. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
 Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
 fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 2)
-1) SG 730.100
+
 2)
 
 In Kraft seit 15. 6. 2020.
 
-239
+240
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10906,12 +10919,10 @@ Die Bauten sind in Holzbauweise zu erstellen.
 
 Gestaltung und ökologische Funktion der Pflanz- und Nutzgärten:
 4.1
-4.2
+
 1)
 
 Die Bewirtschaftung soll naturnah erfolgen.
-Terrainveränderungen sind so gering wie möglich zu halten; Bodenbefestigungen sind auf ein
-absolutes Minimum zu reduzieren.
 
 SG 730.100
 
@@ -10919,16 +10930,19 @@ SG 730.100
 
 5. Juni 2018 (VD.2016.22) aufgehoben.
 
-240
+241
 
 Spezielle Bauvorschriften / Bebauungspläne
 
+4.2
 4.3
 
 4.4
 
 730.150
 
+Terrainveränderungen sind so gering wie möglich zu halten; Bodenbefestigungen sind auf ein
+absolutes Minimum zu reduzieren.
 Grundstückbegrenzende Hecken sind so anzulegen und zu pflegen, dass sie den Landschaftscharakter nicht beeinträchtigen und dem ökologischen Ausgleich dienen; bauliche Einfriedungen und Sichtschutzinstallationen sind bewilligungspflichtig.
 Im Bereich der überlagernden Schraffur «Nutzungseinschränkungen (Uferschutz entlang von
 Bächen / Wässergräben, Grundwasserschutz und Schutz von Natur- / Kulturwerten gemäss
@@ -10941,7 +10955,7 @@ Dieser Beschluss wird publiziert; er unterliegt dem Referendum und der Genehmigu
 
 Wirksam seit 1. 1. 2017.
 
-241
+242
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11001,7 +11015,7 @@ Gesamtkonzeption nicht beeinträchtigt wird.
 
 SG 780.100
 
-242
+243
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11018,7 +11032,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 14. 11. 2019.
 
-243
+244
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11054,7 +11068,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 27. 8. 2020.
 
-244
+245
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11101,7 +11115,7 @@ Sofern die Berechnung nach bebauungsplangemässem Vergleichsprojekt keine höher
 
 SG 730.100
 
-245
+246
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11116,7 +11130,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 27. 8. 2020.
 
-246
+247
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11154,7 +11168,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 27.08.2020.
 
-247
+248
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11187,7 +11201,7 @@ Der Grossratsbeschluss betreffend Erlass spezieller Bauvorschriften für die Kü
 
 SG 730.100
 
-248
+249
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11203,7 +11217,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 27.08.2020.
 
-249
+250
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11260,7 +11274,7 @@ die Gesamtkonzeption nicht beeinträchtigt wird.
 
 SG 730.100
 
-250
+251
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11273,7 +11287,7 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. Er tritt am fünf
 
 In Kraft seit 21. 1. 2021.
 
-251
+252
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11322,7 +11336,7 @@ und den besonderen klimatischen Anforderungen Beachtung zu schenken.
 
 SG 780.100
 
-252
+253
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11357,7 +11371,7 @@ von der Hochstrasse/Solothurnerstrasse und der Gartenstrasse aus fahrbar erreich
 r. Es ist eine attraktive Aussenraumgestaltung der Eingangsbereiche Hochstrasse/Solothurnerstrasse und Nauenstrasse zu gewährleisten. Im Zugangsbereich Süd sind bauliche Massnahmen wie z.B. Rampen und Treppen zulässig.
 s. Innerhalb der Baufelder muss nicht an die Baulinie angebaut werden.
 
-253
+254
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11390,7 +11404,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 13. 5. 2021.
 
-254
+255
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11449,7 +11463,7 @@ SG 780.100
 
 Die korrekte Nummer lautet: 14'210
 
-255
+256
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11485,7 +11499,7 @@ Die korrekte Nummer lautet: 14’211
 
 Gegen diesen GRB ist noch ein Rekurs hängig.
 
-256
+257
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11540,7 +11554,13 @@ werden.
 
 SG 730.100
 
-257
+258
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+259
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11591,7 +11611,7 @@ hindernisfrei sein.
 h. Der Arealzugang von der Fuss- und Velobrücke «Güterbahnhof Wolf» ist mittels Rampenbauwerken und ergänzenden Erschliessungsanlagen innerhalb der Gebäude oder auf dem
 Areal sicherzustellen.
 
-258
+260
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11635,7 +11655,7 @@ verbindlich erklärt.
 V. Lärmempfindlichkeitsplanänderung
 Der Lärmempfindlichkeitsstufenänderungsplan Nr. 14’296 von ‹Städtebau & Architektur› vom 21. Dezember 2020 wird verbindlich erklärt.
 
-259
+261
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11650,7 +11670,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 11. 5. 2023 (KB 6. 5. 2023).
 
-260
+262
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11690,7 +11710,7 @@ Der Linienplan Nr. 14’398 von Städtebau & Architektur vom 7. November 2022 wi
 
 SG 730.100
 
-261
+263
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -11705,4 +11725,91 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 8. 2. 2024 (KB 3. 2. 2024).
 
-262
+264
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+242
+Riehen
+Spezielle Nutzungsvorschriften Autal
+Einwohnerratsbeschluss vom 25. Oktober 2023
+Der Einwohnerrat Riehen, gestützt auf §§ 40c, 95, 103 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1) und auf Antrag des Gemeinderats, beschliesst:
+
+I. Festsetzung Spezielle Nutzungsvorschriften
+1. Der Plan Nr. 112.02.002 Spezielle Nutzungsvorschriften für Pflanz- und Nutzgärten Autal vom
+22. Februar 2022 wird genehmigt und für verbindlich erklärt.
+2. Für das im Plan Nr. 112.02.002 vom 22. Februar 2022 gekennzeichnete Gebiet werden folgende Vorschriften erlassen:
+Zweck der Vorschriften; Nutzungsart
+a)
+
+b)
+c)
+
+Übergeordneter Zweck der Vorschriften ist der Erhalt und die Weiterentwicklung des heterogenen, kleinteiligen Landschaftscharakters des Autals mit Obstgärten, Hochstammobstbäumen,
+Weiden, sowie Pflanz- und Nutzgärten. Dies unter der Beachtung ökologischer Werte und unter
+besonderer Rücksichtnahme auf das Grundwasser sowie auf Oberflächengewässer.
+Zulässige Nutzungen sind Obstgärten, Pflanz- und Nutzgärten sowie die Nutzung als Weideland.
+Nicht erlaubt sind eine bodenunabhängige landwirtschaftliche und gartenbauliche Nutzung,
+Autoabstellflächen, Lagerplätze, Treibhäuser und weitere Nutzungen, die nicht dem Gebietscharakter bzw. dem Zweck der Bestimmungen entsprechen.
+
+Bewirtschaftungsgrundsätze
+d)
+e)
+
+Die Bewirtschaftung der Parzellen soll naturnah erfolgen. Landwirtschaftliche und gartenbauliche Nutzung hat bodenabhängig zu erfolgen.
+Terrainveränderungen sind so gering wie möglich zu halten; Bodenbefestigungen sind auf ein
+absolutes Minimum zu reduzieren.
+
+Grundstücksbegrenzungen
+f)
+g)
+
+Grundstücksbegrenzende Hecken sind so anzulegen und zu pflegen, dass sie den Landschaftscharakter nicht beeinträchtigen und dem ökologischen Ausgleich dienen.
+Einfriedungen und Sichtschutzinstallationen sind bewilligungspflichtig.
+
+Bauliche Nutzung
+h)
+
+i)
+j)
+
+1)
+
+Pro Parzelle mit mindestens 800 m2 Parzellenfläche darf ein für die bodenabhängige gartenbauliche Nutzung zweckmässiges Gartenhaus in Holzbauweise erstellt werden. Untergeordnete
+zweckdienliche Nebenbauten sind zulässig.
+Die Grundrissprojektion der Überdachungen sämtlicher Bauten darf 1,5 % der Parzellenfläche
+nicht überschreiten und beträgt maximal 25 m2.
+Gartenhäuser dürfen eine Gebäudehöhe von 3.5 m, Nebenbauten eine solche von 2.3 m nicht
+überschreiten.
+
+SG 730.100
+
+265
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+k) Der Anbau von ungedeckten Pergolen und Sitzplätzen ist bis insgesamt 12 m2 zulässig.
+l) Bauliche Massnahmen unterliegen der Baubewilligungspflicht.
+m) Solaranlagen sind bis zu einer Gesamtleistung von 180 Watt und einer Betriebsspannung von
+24 Volt zulässig.
+n) Nicht erlaubt sind der Bau von Wohn- und Arbeitsgebäuden, Unterkellerungen, mehrgeschossige Bauten, Ver- und Entsorgungsleitungen sowie Heizungen. Ebenso ist der Betrieb von Familiengartenanlagen untersagt.
+o) Im Bereich der Schraffur «Nutzungseinschränkungen – Schutz von Natur-/Kulturwerten» des
+Plans 112.02.002 vom 22. Februar 2022 sind keine Bauten erlaubt und bestehende Obstgärten
+zu erhalten.
+
+II. Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und bedarf der Genehmigung
+durch das Bau- und Verkehrsdepartement des Kantons Basel-Stadt. 2) Der Gemeinderat bestimmt den
+Zeitpunkt des Inkrafttretens. 3)
+
+2)
+
+Genehmigt am 11. 3. 2024
+
+3) In Kraft seit 1. 6. 2024
+
+266
