@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240101-en-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240601/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240601-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Status as of 1 January 2024)
+of 18 May 2005 (Status as of 1 June 2024)
 
 The Swiss Federal Council,
 
@@ -377,7 +377,7 @@ Annex 1.1
 
 ## 3 List of prohibited persistent organic pollutants
 
-- a. *Halogenated**aliphates*
+- a. *Halogenated aliphates*
   - – Hexachlorobutadine (CAS no 87-68-3);
   - – Alkanes C<sub>10</sub>–C<sub>13</sub>, chloro (CAS no 85535-84-8);
   - – Perfluorooctane sulfonic acid and its derivatives (PFOS);
@@ -393,11 +393,11 @@ Annex 1.1
   - – Mirex (CAS no 2385-85-5);
   - – Toxaphene (CAS no 8001-35-2).
   - – Perfluorooctanoic acid (PFOA) and its precursor compounds.
-- b. *Halogenated**Monoaromaten*
+- b. *Halogenated Monoaromaten*
   - – Pentachlorobenzene (CAS no 608-93-5);
   - – Hexachlorobenzene (CAS no 118-74-1).
   - – Pentachlorphenol (PCP, CAS no 87-86-5), its salts and esters.
-- c. *Halogenated biphenyls and**naphthalenes*
+- c. *Halogenated biphenyls and naphthalenes*
   - – Polychlorinated biphenyls (CAS no 1336-36-3 and others);
   - – Hexabrombifenyl (CAS no 36355-01-8);
   - – Polychlorinated naphthalenes with the formula C<sub>10</sub>H<sub>n</sub>Cl<sub>8–n</sub> where 0 ≤ n ≤ 7.
@@ -464,7 +464,7 @@ Annex 1.2
 
 ## 3 List of prohibited halogenated organic substances
 
-- a. *Aliphatic polycyclic**systems*
+- a. *Aliphatic polycyclic systems*
   - – isodrin (CAS no 465-73-6);
   - – kelevan (CAS no 4234-79-1);
   - – strobane (CAS no 8001-50-1);
@@ -478,19 +478,19 @@ Annex 1.2
 - d. *Polychlorinated phenols and their derivatives*
   - – pentachlorophenoxy compounds;
   - – tetrachlorphenols (TeCP) and their salts, and tetrachlorophenoxy compounds.
-- e. *Halogenated biphenyls, t**erphenyls and**naphthalenes*
+- e. *Halogenated biphenyls, terphenyls and naphthalenes*
   - – halogenated biphenyls with the formula C<sub>12</sub>H<sub>n</sub>X<sub>10-n</sub>;
   - X = halogen, 0 ≤ n ≤ 9;
   - – halogenated terphenyls with the formula C<sub>18</sub>H<sub>n</sub>X<sub>14–n</sub>;
   - X = halogen, 0 ≤ n ≤ 13;
   - – halogenated naphthalenes with the formula C<sub>10</sub>H<sub>n</sub>X<sub>8–n</sub>;
   - X = halogen, 0 ≤ n ≤ 7.
-- f. *Halogenated* *diarylalkanes*
+- f. *Halogenated diarylalkanes*
   - – monomethyl-tetrachloro-diphenyl methane (CAS no 76253-60-6);
   - – monomethyl-dichloro-diphenyl methane;
   - – monomethyl-dibromo-diphenyl methane (CAS no 99688-47-8).
-- g. *Octabromodiphenyl**ether with the molec**ular formula C**<sub>12</sub>**H**<sub>2</sub>**Br**<sub>8</sub>**O.*
-- h. *Trichlorophenoxy**fatty acids and their derivatives*
+- g. *Octabromodiphenyl ether with the molecular formula C**<sub>12</sub>**H**<sub>2</sub>**Br**<sub>8</sub>**O.*
+- h. *Trichlorophenoxy fatty acids and their derivatives*
   - – 2,4,5-trichlorophenoxyacetic acid (CAS no 93-76-5) and its salts and 2,4,5-trichlorphenoxyacetyl compounds;
   - – 2-(2,4,5-Trichlorphenoxy) propionic acid (CAS no 93-72-1) and its salts, and 2-(2,4,5-trichlorophenoxy) propionyl compounds.
 - i. *1,2,4-trichlorobenzene (CAS no 120-82-1).*
@@ -1741,9 +1741,9 @@ Annex 1.14
 
 ### 1.1 Definitions
 
-<sup>1</sup>*Preparations containing dibutyltin compounds or**dioctyltin**compounds* are preparations which contain dibutyltin compounds or dioctyltin compounds and have a tin content of 0.1% or more by mass.
+<sup>1</sup>*Preparations containing dibutyltin compounds or dioctyltin compounds* are preparations which contain dibutyltin compounds or dioctyltin compounds and have a tin content of 0.1% or more by mass.
 
-- [tab] <sup>2</sup> *Articles containing dibutyltin compounds or**dioctyltin**compounds* are articles which contain dibutyltin compounds or dioctyltin compounds and where the tin content in the article, or part thereof, is 0.1% or more by mass.
+- [tab] <sup>2</sup> *Articles containing dibutyltin compounds or dioctyltin compounds* are articles which contain dibutyltin compounds or dioctyltin compounds and where the tin content in the article, or part thereof, is 0.1% or more by mass.
 
 ### 1.2 Prohibitions
 
@@ -2691,7 +2691,7 @@ It is prohibited:
 
 ### 5.1 Definitions
 
-*Halogen**ated solvents* are solvents containing in total more than 1% of the following substances by weight:
+*Halogenated solvents* are solvents containing in total more than 1% of the following substances by weight:
 
 - a. dichloromethane (CAS no 75-09-2);
 - b. 1,1-dichloroethane (CAS no 75-34-3);
@@ -2744,7 +2744,7 @@ Annex 2.4
 
 ### 1.1 Definitions
 
-<sup>1</sup> *Wood pres**ervatives* are biocidal products of product type 8 as defined in Annex 10 to the OBP[^129].
+<sup>1</sup> *Wood preservatives* are biocidal products of product type 8 as defined in Annex 10 to the OBP[^129].
 
 <sup>2</sup> *Tar oils* refers in particular to:
 
@@ -3427,9 +3427,9 @@ The quality requirements stipulated in Number 2.2.1.10 also apply to compost and
 
 #### 3.2.2 Compost and digestate
 
-<sup>1</sup> Over a three-year period, up to 25 tonnes of compost or solid digestate (based on dry matter) may be applied as fertiliser per hectare, or 200m<sup>3</sup> liquid digestate per hectare, provided that these quantities do not exceed the nitrogen and phosphorus requirements of the plants.
+<sup>1</sup> It is prohibited to use, over a ten-year period, more than 100 tonnes of soil improvers with a C<sub>org</sub> content of over 7.5 %, compost or solid digestate per hectare, either for soil improvement, as a substrate, for erosion protection, for recultivation purposes or for artificial topsoil mixtures.
 
-<sup>2</sup> It is prohibited to use, over a ten-year period, more than 100 tonnes of soil improvers with a C<sub>org</sub> content of over 7.5 %, compost or solid digestate per hectare, either for soil improvement, as a substrate, for erosion protection, for recultivation purposes or for artificial topsoil mixtures.
+<sup>2</sup> It is prohibited to use, over a ten-year period, more than 100 tonnes of organic and organic-mineral soil improvers, compost or solid digestate per hectare, either for soil improvement, as a substrate, for erosion protection, for recultivation purposes or for artificial topsoil mixtures.
 
 #### 3.2.3 Residues from small wastewater treatment plants and from non‑agricultural sealed cesspools
 
@@ -4016,7 +4016,7 @@ Annex 2.11
 
 <sup>1</sup> *Ozone-depleting extinguishing agents* are extinguishing agents containing substances that deplete the ozone layer (Annex 1.4).
 
-<sup>2</sup> *Extinguishing agents stable in the atmosp**here* are extinguishing agents containing substances stable in the atmosphere (Annex 1.5).
+<sup>2</sup> *Extinguishing agents stable in the atmosphere* are extinguishing agents containing substances stable in the atmosphere (Annex 1.5).
 
 <sup>3</sup> A system is equipment permanently installed in a building (stationary system) or on a vehicle (mobile system) which distributes the extinguishing agent by means of a pipe system to the places where a fire is being tackled.
 
@@ -4041,7 +4041,7 @@ The prohibitions specified in Number 2.1 do not apply:
 - a. to supply for purposes of recycling;
 - b. to the import of portable extinguishers for use in one's own vehicle;
 - c. to the re-import of extinguishing agents for which there is proof that they were exported for recycling;
-- d. if, according to the state of the art of fire prevention, the safety of persons in aeroplanes, special-purpose military vehicles or nuclear installations cannot be adequately ensured without the use of ozone-depleting extinguishing agents or extinguishing agents stable in the atmosphere; the FOEN may in other similar cases grant temporary exemptions for the owners of individual items of property.
+- d. if, according to the state of the art for fire prevention, the safety of persons in aircraft, special-purpose military vehicles or nuclear installations cannot be adequately ensured without the use of ozone-depleting extinguishing agents or extinguishing agents stable in the atmosphere; the FOEN may in other similar cases grant temporary exemptions for the owners of individual items of property.
 
 ## 3 Export
 
@@ -4086,9 +4086,17 @@ It is prohibited to export:
 
 <sup>6</sup> The exporter must retain the export licence for five years from the time of export of the ozone-depleting extinguishing agent.
 
-## 4 Use
+## 4[^163] Use
 
-Ozone-depleting extinguishing agents and extinguishing agents stable in the atmosphere must not enter the environment, except when used in fire-fighting. In particular, use in exercises and tests is prohibited.
+### 4.1 Prohibitions
+
+<sup>1</sup>The use of ozone-depleting extinguishing agents is prohibited.
+
+<sup>2</sup>The use of extinguishing agents stable in the atmosphere in exercises and tests is prohibited.
+
+### 4.2 Exceptions
+
+Ozone-depleting extinguishing agents may be used in aircraft, in special-purpose military vehicles and in nuclear installations, provided, according to the state of the art for fire prevention, the safety of persons cannot be sufficiently guaranteed without using ozone-depleting extinguishing agents.
 
 ## 4<sup>bis</sup> Disposal
 
@@ -4137,7 +4145,7 @@ Owners of appliances containing more than 8kg of ozone-depleting extinguishing a
 
 ## 8 Special labelling
 
-<sup>1</sup> Extinguishing appliances and systems containing or designed to contain extinguishing agents listed in Annex I to Regulation (EU) No 517/2014[^163] must be labelled by manufacturers with the following information:
+<sup>1</sup> Extinguishing appliances and systems containing or designed to contain extinguishing agents listed in Annex I to Regulation (EU) No 517/2014[^164] must be labelled by manufacturers with the following information:
 
 - a. the text: «Contains fluorinated greenhouse gases»;
 - b. the abbreviated chemical names for the fluorinated greenhouse gases contained or designed to be contained, using the industry nomenclature accepted for the area concerned;
@@ -4147,7 +4155,7 @@ Owners of appliances containing more than 8kg of ozone-depleting extinguishing a
 
 ## 9 Transitional provision
 
-For extinguishing appliances and systems containing or designed to contain extinguishing agents stable in the atmosphere which are listed in Annex A to the Kyoto Protocol to the United Nations Framework Convention on Climate Change of 11 December 1997[^164] (Kyoto Protocol), labelling as specified in Number 8 of the ORRChem in the version of 10 December 2010[^165] remains permitted until 31 May 2020.
+For extinguishing appliances and systems containing or designed to contain extinguishing agents stable in the atmosphere which are listed in Annex A to the Kyoto Protocol to the United Nations Framework Convention on Climate Change of 11 December 1997[^165] (Kyoto Protocol), labelling as specified in Number 8 of the ORRChem in the version of 10 December 2010[^166] remains permitted until 31 May 2020.
 
 Annex 2.12
 
@@ -4180,7 +4188,7 @@ Annex 2.12
 
 - a. vinyl chloride; or
 - b.
-  bases or acids in liquid phase, or solvents, and must be labelled as follows in accordance with Annex III to Directive 67/548/EEC[^166] or Annex III to Regulation (EC) No 1272/2008[^167]:
+  bases or acids in liquid phase, or solvents, and must be labelled as follows in accordance with Annex III to Directive 67/548/EEC[^167] or Annex III to Regulation (EC) No 1272/2008[^168]:
   - 1. R23, R26, or
   - 2. H330, H331.
 
@@ -4207,7 +4215,7 @@ Annex 2.12
 - a. according to the state of the art, no substitute is available for the substances stable in the atmosphere, or for the preparations and articles containing such substances; and
 - b. the quantity and the global warming potential of the substances stable in the atmosphere being used are no greater than is required for the intended purpose according to the state of the art.
 
-<sup>3</sup> The prohibition on supply to the general public specified in Number 2 paragraph 3 does not apply to aerosol dispensers which are referred to in Article 8 paragraph 1 letter a of Directive 75/324/EEC[^168] and which meet the requirements specified therein.
+<sup>3</sup> The prohibition on supply to the general public specified in Number 2 paragraph 3 does not apply to aerosol dispensers which are referred to in Article 8 paragraph 1 letter a of Directive 75/324/EEC[^169] and which meet the requirements specified therein.
 
 ## 4 Special labelling
 
@@ -4240,7 +4248,7 @@ Thermal fuel additives are substances or preparations added to thermal fuels, in
 
 ## 3 Addition to thermal fuels
 
-For the addition of additives to thermal fuels, the requirements specified in Annex 5 to the Air Pollution Control Ordinance of 16 December 1985[^169] apply.
+For the addition of additives to thermal fuels, the requirements specified in Annex 5 to the Air Pollution Control Ordinance of 16 December 1985[^170] apply.
 
 Annex 2.14
 
@@ -4268,7 +4276,7 @@ Annex 2.14
 
 ## 3 Monitoring
 
-<sup>1</sup> The inspection bodies specified in Article 26 paragraph 1 of the Ordinance of 7 November 2001[^170] on Low-Voltage Electrical Installations shall also check, as part of the enforcement responsibilities assigned to them, whether pollutant-containing capacitors with a total mass in excess of 1kg are being used.
+<sup>1</sup> The inspection bodies specified in Article 26 paragraph 1 of the Ordinance of 7 November 2001[^171] on Low-Voltage Electrical Installations shall also check, as part of the enforcement responsibilities assigned to them, whether pollutant-containing capacitors with a total mass in excess of 1kg are being used.
 
 <sup>2</sup> If the inspection bodies suspect or determine that such capacitors are being used, they shall notify the owner of the installation and the authority of the canton in whose territory the installation is located.
 
@@ -4299,7 +4307,7 @@ Annex 2.15
 
 <sup>5</sup> *Industrial batteries* are batteries designed exclusively for industrial or professional uses or for powering any type of electrical vehicle, or other batteries not classified as portable or automotive batteries.
 
-<sup>6</sup> *Appliances* are electrical and electronic equipment, as defined in Article 3 letter a of Directive 2002/96/EC[^171], which is fully or partly powered by batteries or is capable of being so.
+<sup>6</sup> *Appliances* are electrical and electronic equipment, as defined in Article 3 letter a of Directive 2002/96/EC[^172], which is fully or partly powered by batteries or is capable of being so.
 
 ## 2 Prohibitions
 
@@ -4323,11 +4331,11 @@ Annex 2.15
 
 <sup>1</sup> Manufacturers of batteries, and of vehicles or appliances containing batteries, must ensure that information on disposal via separate collection is displayed on the batteries in a visible, clearly legible and indelible form. Batteries containing more than 5 mg mercury, more than 20 mg cadmium, or more than 40 mg lead per kilogram must also be marked with the chemical symbol Hg, Cd or Pb for the metal concerned.
 
-<sup>2</sup> The markings required in accordance with paragraph 1 must take the form specified in Article 21 of Directive 2006/66/EC[^172].
+<sup>2</sup> The markings required in accordance with paragraph 1 must take the form specified in Article 21 of Directive 2006/66/EC[^173].
 
 <sup>3</sup> Manufacturers of automotive batteries and portable rechargeable batteries, and of vehicles or appliances containing such batteries, must ensure that the automotive and portable batteries are provided with labelling indicating their capacity in a visible, clearly legible and indelible form.
 
-<sup>4</sup> Paragraph 3 does not apply to the portable rechargeable batteries specified in Annex I to Regulation (EU) No 1103/2010[^173].
+<sup>4</sup> Paragraph 3 does not apply to the portable rechargeable batteries specified in Annex I to Regulation (EU) No 1103/2010[^174].
 
 <sup>5</sup> The determination of capacity as specified in paragraph 3 and the capacity label design are governed by Articles 2–4 of Regulation (EU) No 1103/2010.
 
@@ -4345,7 +4353,7 @@ Annex 2.15
 
 ### 5.1 Bring-back obligation
 
-Consumers must hand over batteries to a trader or manufacturer with a take‑back obligation or dispose of them via a battery collection scheme or collection point. Automotive batteries may also be submitted to disposal companies that are entitled to receive batteries on the basis of an authorisation granted under Article 10 of the Ordinance of 22 June 2005[^174] on the Movement of Wastes, provided that these disposal companies agree to accept them.
+Consumers must hand over batteries to a trader or manufacturer with a take‑back obligation or dispose of them via a battery collection scheme or collection point. Automotive batteries may also be submitted to disposal companies that are entitled to receive batteries on the basis of an authorisation granted under Article 10 of the Ordinance of 22 June 2005[^175] on the Movement of Wastes, provided that these disposal companies agree to accept them.
 
 ### 5.2 Take-back obligation
 
@@ -4489,7 +4497,7 @@ The prohibitions specified in Number 1.1 do not apply to placing on the market f
 
 <sup>1</sup> Cement and cement-containing preparations which contain more than 0.0002% soluble chromium(VI) of the total dry mass of the cement must be labelled as follows: «Contains chromium(VI). May produce an allergic reaction».
 
-<sup>2</sup> Paragraph 1 does not apply to cement or cement-containing preparations which are classified as sensitising in accordance with the criteria specified in Annex I to Regulation (EC) No 1272/2008[^175] or in Part A of Annex II to Directive 1999/45/EC[^176] and must be labelled with H317 in accordance with Annex III to Regulation (EC) No 1272/2008 or with R43 in accordance with Annex III to Directive 67/548/EEC[^177].
+<sup>2</sup> Paragraph 1 does not apply to cement or cement-containing preparations which are classified as sensitising in accordance with the criteria specified in Annex I to Regulation (EC) No 1272/2008[^176] or in Part A of Annex II to Directive 1999/45/EC[^177] and must be labelled with H317 in accordance with Annex III to Regulation (EC) No 1272/2008 or with R43 in accordance with Annex III to Directive 67/548/EEC[^178].
 
 <sup>3</sup> The packaging of cement or cement-containing preparations which contain reducing agents must be marked with the following information:
 
@@ -4582,7 +4590,7 @@ The prohibitions specified in Number 3<sup>bis</sup>.2 do not apply to brazing f
 
 <sup>2</sup> For the placing on the market of packaging with articles treated with paints and varnishes, wood-based materials and electrical and electronic equipment that contain lead or compounds, Number 4 and Annexes 2.8, 2.17 and 2.18 apply.
 
-### 3<sup>ter</sup>.3 Relationship to the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^178] (FUAO)
+### 3<sup>ter</sup>.3 Relationship to the Foodstuffs and Utility Articles Ordinance of 16 December 2016[^179] (FUAO)
 
 For the placing on the market of consumer articles, toys, jewellery and candle wicks containing lead or lead compounds, intended for sale to the general public and which, or their accessible parts, can be put into the mouth by children under normal or reasonably foreseeable conditions of use, the FUAO applies.
 
@@ -4590,7 +4598,7 @@ For the placing on the market of consumer articles, toys, jewellery and candle w
 
 <sup>1</sup> Exempted from the prohibition specified in Number 3<sup>ter</sup>.2 are:
 
-- a. crystal glass in accordance with Annex I (crystal glass types 1, 2, 3 and 4) under Directive 69/493/ EEC[^179];
+- a. crystal glass in accordance with Annex I (crystal glass types 1, 2, 3 and 4) under Directive 69/493/ EEC[^180];
 - b. non-synthetic or reconstituted precious or semi-precious stones (customs tariff number 7103), insofar as they are not treated with lead or lead compounds or preparations containing these substances;
 - c. enamel, defined as vitrifiable mixtures from the melting, vitrification or sintering of minerals at temperatures of at least 500°C;
 - d. keys and locks, including padlocks;
@@ -4631,13 +4639,13 @@ It is prohibited for the manufacturer to place on the market packaging or packag
   - 3. the introduction of material other than that specified in Number 2 is limited to the minimum technically necessary and, in any case, does not exceed 20% by mass, and
   - 4. heavy metals were not intentionally introduced during recycling.
 
-<sup>2</sup> On receipt of a justified request, with the agreement of the FOPH, the FOEN may grant exemptions for other packaging. It shall take account of decisions made by the European Commission in accordance with Article 11 paragraph 3 of European Parliament and Council Directive 94/62/EC of 20 December 1994[^180] on packaging and packaging waste, and the state of the art.
+<sup>2</sup> On receipt of a justified request, with the agreement of the FOPH, the FOEN may grant exemptions for other packaging. It shall take account of decisions made by the European Commission in accordance with Article 11 paragraph 3 of European Parliament and Council Directive 94/62/EC of 20 December 1994[^181] on packaging and packaging waste, and the state of the art.
 
 ## 5 Heavy metals in vehicles
 
 ### 5.1 Definition
 
-Vehicles are cars and light duty vehicles in accordance with Directive 2000/53/EC[^181], covered by the categories M<sub>1</sub> or N<sub>1</sub> of Annex II A number 1 to Directive 2007/46/EC[^182].
+Vehicles are cars and light duty vehicles in accordance with Directive 2000/53/EC[^182], covered by the categories M<sub>1</sub> or N<sub>1</sub> of Annex II A number 1 to Directive 2007/46/EC[^183].
 
 ### 5.2 Prohibitions
 
@@ -4649,7 +4657,7 @@ Vehicles are cars and light duty vehicles in accordance with Directive 2000/53/E
 
 <sup>1</sup> The prohibition specified in Number 5.2 paragraph 1 does not apply to:
 
-- a. the vehicle materials and components listed without an exemption expiry date in Annex II to the Directive 2000/53/EC[^183], subject to the conditions stated in this Annex;
+- a. the vehicle materials and components listed without an exemption expiry date in Annex II to the Directive 2000/53/EC[^184], subject to the conditions stated in this Annex;
 - b.
   spare parts for vehicles placed on the market for the first time before 1 August 2006, with the exception of:
   - 1. wheel balance weights,
@@ -4660,11 +4668,11 @@ Vehicles are cars and light duty vehicles in accordance with Directive 2000/53/E
 
 ### 5.4 Special labelling
 
-Vehicle materials and components must be labelled or made identifiable by other means in accordance with Annex II to Directive 2000/53/EC[^184].
+Vehicle materials and components must be labelled or made identifiable by other means in accordance with Annex II to Directive 2000/53/EC[^185].
 
 ### 5.5 Adaptation of the exemptions and labelling
 
-<sup>1</sup> On receipt of a justified request, with the agreement of the FOPH, the FOEN may adapt Number 5.3 paragraph 1, Number 5.4 and Number 7 paragraph 2 to the version of Annex II to Directive 2000/53/EC[^185] in force.
+<sup>1</sup> On receipt of a justified request, with the agreement of the FOPH, the FOEN may adapt Number 5.3 paragraph 1, Number 5.4 and Number 7 paragraph 2 to the version of Annex II to Directive 2000/53/EC[^186] in force.
 
 <sup>2</sup> If the expiry date of an original material or component specified in Annex II to Directive 2000/53/EC is before 1 August 2006, the provision specified in Number 5.3 paragraph 1 letter b shall apply to placing it on the market as spare parts.
 
@@ -4676,9 +4684,9 @@ Vehicle materials and components must be labelled or made identifiable by other 
 
 <sup>1bis</sup> The prohibition specified in Number 3<sup>ter</sup>.2 paragraph 1 does not apply to articles that are placed on the market for the first time before 1 January 2019.
 
-<sup>2</sup> The prohibition specified in Number 5.2 paragraph 1 does not apply to vehicles and components, if they are listed in Annex II to Directive 2000/53/EC[^186] and were placed on the market for the first time within the dates specified in this Annex and under the conditions specified there.
+<sup>2</sup> The prohibition specified in Number 5.2 paragraph 1 does not apply to vehicles and components, if they are listed in Annex II to Directive 2000/53/EC[^187] and were placed on the market for the first time within the dates specified in this Annex and under the conditions specified there.
 
-<sup>3</sup> The prohibition specified in Number 5.2 paragraph 2 does not apply to vehicles placed on the market for the first time in Switzerland or a Member State of the EU or EFTA, which contain materials or components that may be placed on the market in accordance with Paragraph 2.
+<sup>3</sup> The prohibition specified in Number 5.2 paragraph 2 does not apply to vehicles placed on the market for the first time in Switzerland or a Member State of the EU or EFTA, which contain materials or components that may be placed on the market in accordance with paragraph 2.
 
 Annex 2.17
 
@@ -4726,7 +4734,7 @@ Annex 2.18
 
 ## 1 Definitions
 
-<sup>1</sup> *Electrical and electronic equipment* means equipment as defined in Article 3 point 1 in conjunction with point 2 of Directive 2011/65/EU[^187], if it falls within the categories listed in Annex I to this Directive. Electrical and electronic equipment does not include equipment which is necessary for the protection of the essential interests of the security of Switzerland, including arms, munitions and war material intended for military purposes, or the equipment, devices, large-scale tools, large-scale installations, means of transport, machinery, photovoltaic panels and pipe organs referred to in Article 2 paragraph 4 letters b to k of Directive 2011/65/EU, as defined in Article 3 of this Directive.
+<sup>1</sup> *Electrical and electronic equipment* means equipment as defined in Article 3 point 1 in conjunction with point 2 of Directive 2011/65/EU[^188], if it falls within the categories listed in Annex I to this Directive. Electrical and electronic equipment does not include equipment which is necessary for the protection of the essential interests of the security of Switzerland, including arms, munitions and war material intended for military purposes, or the equipment, devices, large-scale tools, large-scale installations, means of transport, machinery, photovoltaic panels and pipe organs referred to in Article 2 paragraph 4 letters b to k of Directive 2011/65/EU, as defined in Article 3 of this Directive.
 
 <sup>2</sup> *Cables* means all cables with a rated voltage of less than 250 volts that serve as a connection or an extension to connect electrical or electronic equipment to the electrical outlet or to connect two or more items of electrical or electronic equipment to each other.
 
@@ -4754,7 +4762,7 @@ Annex 2.18
 
 ## 2 Prohibitions
 
-<sup>1</sup> It is prohibited to place on the market electrical and electronic equipment, cables or spare parts if the concentration by mass of the following substances listed in Annex II to Directive 2011/65/EU[^188] exceeds the specified maximum concentration value in the homogeneous material:
+<sup>1</sup> It is prohibited to place on the market electrical and electronic equipment, cables or spare parts if the concentration by mass of the following substances listed in Annex II to Directive 2011/65/EU[^189] exceeds the specified maximum concentration value in the homogeneous material:
 
 | No | Substances | Maximum concentration values (by mass) |
 |---|---|---|
@@ -4773,7 +4781,7 @@ Annex 2.18
 
 ## 3 Exemptions
 
-The prohibitions specified in Number 2 do not apply to electrical and electronic equipment, cables and spare parts which contain substances included in Annexes III and IV to Directive 2011/65/EU[^189] in the applications listed therein.
+The prohibitions specified in Number 2 do not apply to electrical and electronic equipment, cables and spare parts which contain substances included in Annexes III and IV to Directive 2011/65/EU[^190] in the applications listed therein.
 
 ## 4 Requirements for economic operators
 
@@ -4781,11 +4789,11 @@ The prohibitions specified in Number 2 do not apply to electrical and electronic
 
 <sup>1</sup> Without prejudice to Numbers 3 and 8, the manufacturer placing electrical and electronic equipment on the market must ensure that it has been designed and manufactured in accordance with the requirements specified in Number 2.
 
-<sup>2</sup> The manufacturer must draw up the required technical documentation; he must carry out the internal production control procedure in line with module A of Annex II to Decision No 768/2008/EC[^190] or have it carried out.
+<sup>2</sup> The manufacturer must draw up the required technical documentation; he must carry out the internal production control procedure in line with module A of Annex II to Decision No 768/2008/EC[^191] or have it carried out.
 
 <sup>3</sup> Where compliance of electrical or electronic equipment with the requirements specified in Number 2 has been demonstrated by the procedure referred to in paragraph 2, the manufacturer shall draw up a declaration of conformity in accordance with paragraph 4. Where other Swiss or EU legislation requires the application of a conformity assessment procedure which is at least as stringent, compliance with the requirements of Number 2 may be demonstrated within the context of that procedure. A single technical documentation may be drawn up.
 
-<sup>4</sup> The declaration of conformity shall have the model structure and shall contain the elements specified in Annex VI to Directive 2011/65/EU[^191] and shall be updated. It must be written in an official language of Switzerland or in English.
+<sup>4</sup> The declaration of conformity shall have the model structure and shall contain the elements specified in Annex VI to Directive 2011/65/EU[^192] and shall be updated. It must be written in an official language of Switzerland or in English.
 
 <sup>5</sup>The manufacturer must ensure that procedures are in place to ensure that, with series production, the requirements specified in this Annex are complied with. Changes in product design or characteristics and changes in the harmonised standards or in technical specifications by reference to which conformity of the electrical or electronic equipment is declared shall be adequately taken into account.
 
@@ -4851,7 +4859,7 @@ The prohibitions specified in Number 2 do not apply to electrical and electronic
 
 <sup>1</sup> The FOEN, with the agreement of the Federal Office of Public Health (FOPH) and SECO, shall adapt the provisions of this Annex as follows:
 
-- a. Number 2 in accordance with amendments of Annex II to Directive 2011/65/EU[^192];
+- a. Number 2 in accordance with amendments of Annex II to Directive 2011/65/EU[^193];
 - b. Number 3 in accordance with the currently applicable version of Annexes III and IV to Directive 2011/65/EU.
 
 <sup>2</sup>The FOEN shall publish in the Federal Gazette the titles of the harmonised standards referred to in Number 5 paragraph 2 letter b, also indicating the references or where the standards may be obtained.
@@ -4872,7 +4880,7 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 | monitoring and control instruments | 22 July 2014 |
 | in vitro diagnostic medical devices | 22 July 2016 |
 | industrial monitoring and control instruments | 22 July 2017 |
-| equipment not falling within the scope of Directive 2002/95/EC[^193] and which would not comply with the requirements of Directive 2011/65/EU[^194] (Art. 2 para. 2 Directive 2011/65/EU) | 22 July 2019 |
+| equipment not falling within the scope of Directive 2002/95/EC[^194] and which would not comply with the requirements of Directive 2011/65/EU[^195] (Art. 2 para. 2 Directive 2011/65/EU) | 22 July 2019 |
 
 - b. to other electrical and electronic equipment placed on the market in Switzerland or a Member State of the EU or EFTA before 1 July 2006.
 
@@ -5058,35 +5066,36 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 [^160]: SR 0.814.021.2
 [^161]: SR 0.814.021.3
 [^162]: SR 0.814.021.4
-[^163]: Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April 2014 on fluorinated greenhouse gases and repealing Regulation (EC) No 842/2006 of the European Parliament and of the Council, version in accordance with OJ L 150 of 20.5.2014, p. 195.
-[^164]: SR 0.814.011
-[^165]: AS 2011 113
-[^166]: Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations and administrative provisions relating to the classification, packaging and labelling of dangerous substances, OJ L 196, 16.8.1967, p. 1, last amended by Directive 2009/2/EC, OJ L 11, 16.1.2009, p. 6.
-[^167]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; in the version referred to Annex 2, No 1, of the Chemicals Ordinance of 5 June 2015 (ChemO).
-[^168]: Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the Member States relating to aerosol dispensers, OJ L 147, 9.6.1975, p. 40; last amended by Regulation (EC) No 219/2009, OJ L 87, 31.3.2009, p. 109.
-[^169]: SR 814.318.142.1
-[^170]: SR 734.27
-[^171]: Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003 on waste electrical and electronic equipment, OJ L 37, 13.2.2003, p. 24. The texts of the European Union legal documents mentioned in this Annex may be accessed at: www.cheminfo.ch
-[^172]: Directive 2006/66/EC of the European Parliament and of the Council of 6 September 2006 on batteries and accumulators and waste batteries and accumulators and repealing Directive 91/157/EEC, OJ L 266, 26.9.2006, p. 1; last amended by Directive 2008/103/EC, OJ L 327, 5.12.2008, p. 7.
-[^173]: Commission Regulation (EU) No 1103/2010 of 29 November 2010 establishing, pursuant to Directive 2006/66/EC of the European Parliament and of the Council, rules as regards capacity labelling of portable secondary (rechargeable) and automotive batteries and accumulators, OJ L 313, 30.11.2010, p. 3.
-[^174]: SR 814.610
-[^175]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) No 618/2012, OJ L 179, 11.7.2012, p. 3.
-[^176]: Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on the approximation of the laws, regulations and administrative provisions of the Member States relating to the classification, packaging and labelling of dangerous preparations, OJ L 200, 30.7.1999, p. 1; last amended by Regulation (EC) No 1272/2008, OJ L 353, 31.12.2008, p. 1.
-[^177]: Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations and administrative provisions relating to the classification, packaging and labelling of dangerous substances, OJ L 196, 16.8.1967, p. 1; last amended by Directive 2009/2/EC, OJ L 11, 16.1.2009, p. 6.
-[^178]: SR 817.02
-[^179]: Council Directive 69/493/EEC of 15 December 1969 on the approximation of the laws of the Member States relating to crystal glass, OJ L 326 of 29.12.1969, p. 36; last amended by Directive 2006/96/EG, OJ L 363 of 20.12.2006, p. 81.
-[^180]: OJ L 365 of 31.12.1994, p. 10. The texts of the European Union legal documents mentioned in this Annex may be obtained against payment or consulted free of charge at the Chemicals Notification Authority, 3003 Bern; they may also be accessed on the Internet at www.cheminfo.ch.
-[^181]: Directive 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of-life vehicles, version in accordance with OJ L 269, 21.10.2000, p. 34.
-[^182]: Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), OJ L 263, 9.10.2007, p. 1; last amended by Commission Regulation (EU) 2015/45, OJ L 9, 15.1.2015, p. 1.
-[^183]: Directive 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of-life vehicles, OJ L 269, 21.10.2000, p. 34; last amended by Delegated Directive (EU) 2023/544, OJ L 73 of 10.3.2023, p. 5.
-[^184]: See footnote to No 5.3 para. 1.
+[^163]: In force since 1 June 2024 (AS 2019 1495).
+[^164]: Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April 2014 on fluorinated greenhouse gases and repealing Regulation (EC) No 842/2006 of the European Parliament and of the Council, version in accordance with OJ L 150 of 20.5.2014, p. 195.
+[^165]: SR 0.814.011
+[^166]: AS 2011 113
+[^167]: Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations and administrative provisions relating to the classification, packaging and labelling of dangerous substances, OJ L 196, 16.8.1967, p. 1, last amended by Directive 2009/2/EC, OJ L 11, 16.1.2009, p. 6.
+[^168]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; in the version referred to Annex 2, No 1, of the Chemicals Ordinance of 5 June 2015 (ChemO).
+[^169]: Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the Member States relating to aerosol dispensers, OJ L 147, 9.6.1975, p. 40; last amended by Regulation (EC) No 219/2009, OJ L 87, 31.3.2009, p. 109.
+[^170]: SR 814.318.142.1
+[^171]: SR 734.27
+[^172]: Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003 on waste electrical and electronic equipment, OJ L 37, 13.2.2003, p. 24. The texts of the European Union legal documents mentioned in this Annex may be accessed at: www.cheminfo.ch
+[^173]: Directive 2006/66/EC of the European Parliament and of the Council of 6 September 2006 on batteries and accumulators and waste batteries and accumulators and repealing Directive 91/157/EEC, OJ L 266, 26.9.2006, p. 1; last amended by Directive 2008/103/EC, OJ L 327, 5.12.2008, p. 7.
+[^174]: Commission Regulation (EU) No 1103/2010 of 29 November 2010 establishing, pursuant to Directive 2006/66/EC of the European Parliament and of the Council, rules as regards capacity labelling of portable secondary (rechargeable) and automotive batteries and accumulators, OJ L 313, 30.11.2010, p. 3.
+[^175]: SR 814.610
+[^176]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) No 618/2012, OJ L 179, 11.7.2012, p. 3.
+[^177]: Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on the approximation of the laws, regulations and administrative provisions of the Member States relating to the classification, packaging and labelling of dangerous preparations, OJ L 200, 30.7.1999, p. 1; last amended by Regulation (EC) No 1272/2008, OJ L 353, 31.12.2008, p. 1.
+[^178]: Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations and administrative provisions relating to the classification, packaging and labelling of dangerous substances, OJ L 196, 16.8.1967, p. 1; last amended by Directive 2009/2/EC, OJ L 11, 16.1.2009, p. 6.
+[^179]: SR 817.02
+[^180]: Council Directive 69/493/EEC of 15 December 1969 on the approximation of the laws of the Member States relating to crystal glass, OJ L 326 of 29.12.1969, p. 36; last amended by Directive 2006/96/EG, OJ L 363 of 20.12.2006, p. 81.
+[^181]: OJ L 365 of 31.12.1994, p. 10. The texts of the European Union legal documents mentioned in this Annex may be obtained against payment or consulted free of charge at the Chemicals Notification Authority, 3003 Bern; they may also be accessed on the Internet at www.cheminfo.ch.
+[^182]: Directive 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of-life vehicles, version in accordance with OJ L 269, 21.10.2000, p. 34.
+[^183]: Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), OJ L 263, 9.10.2007, p. 1; last amended by Commission Regulation (EU) 2015/45, OJ L 9, 15.1.2015, p. 1.
+[^184]: Directive 2000/53/EC of the European Parliament and of the Council of 18 September 2000 on end-of-life vehicles, OJ L 269, 21.10.2000, p. 34; last amended by Delegated Directive (EU) 2023/544, OJ L 73 of 10.3.2023, p. 5.
 [^185]: See footnote to No 5.3 para. 1.
 [^186]: See footnote to No 5.3 para. 1.
-[^187]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Directive (EU) 2017/2102 of the European Parliament and of the Council, OJ L 305 of 21.11.2017, p. 8.
-[^188]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174 of 1.7.2011, p. 88; last amended by Delegated Directive (EU) (EU) 2015/863, OJ L 137 of 4.6.2015, p. 10.
-[^189]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Commission Delegated Directive (EU) 2023/1526, OJ L 185 of 24.7.2023, p. 26.
-[^190]: Decision No 768/2008/EC of the European Parliament and of the Council of 9 July 2008 on a common framework for the marketing of products, and repealing Council Decision 93/465/EEC, OJ L 218, 13.8.2008, p. 82.
-[^191]: See footnote to No 1 para. 1.
+[^187]: See footnote to No 5.3 para. 1.
+[^188]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Directive (EU) 2017/2102 of the European Parliament and of the Council, OJ L 305 of 21.11.2017, p. 8.
+[^189]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174 of 1.7.2011, p. 88; last amended by Delegated Directive (EU) (EU) 2015/863, OJ L 137 of 4.6.2015, p. 10.
+[^190]: Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 174, 1.7.2011, p. 88; last amended by Commission Delegated Directive (EU) 2023/1526, OJ L 185 of 24.7.2023, p. 26.
+[^191]: Decision No 768/2008/EC of the European Parliament and of the Council of 9 July 2008 on a common framework for the marketing of products, and repealing Council Decision 93/465/EEC, OJ L 218, 13.8.2008, p. 82.
 [^192]: See footnote to No 1 para. 1.
-[^193]: Directive 2002/95/EC of the European Parliament and of the Council of 27 January 2003 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 37, 13.2.2003, p. 19; last amended by Decision 2011/534/EU, OJ L 234, 10.9.2011, p. 44; repealed by Directive 2011/65/EU, OJ L 174, 1.7.2011, p. 88.
-[^194]: See footnote to No 1 para. 1.
+[^193]: See footnote to No 1 para. 1.
+[^194]: Directive 2002/95/EC of the European Parliament and of the Council of 27 January 2003 on the restriction of the use of certain hazardous substances in electrical and electronic equipment, OJ L 37, 13.2.2003, p. 19; last amended by Decision 2011/534/EU, OJ L 234, 10.9.2011, p. 44; repealed by Directive 2011/65/EU, OJ L 174, 1.7.2011, p. 88.
+[^195]: See footnote to No 1 para. 1.
