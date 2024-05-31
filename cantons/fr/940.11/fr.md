@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/7456/show_as_json"
+version: "2024-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/8008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'exercice du commerce
 
 (RCom)
 
-du 14.09.1998 (version entrée en vigueur le 01.02.2022)
+du 14.09.1998 (version entrée en vigueur le 01.06.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -60,14 +60,15 @@ Arrête:
 - a) dans le district de la Sarine: la Vieille-Ville de Fribourg (quartiers du Bourg, de l'Auge et de la Neuveville);
 - b) dans le district de la Singine: le Lac-Noir (commune de Plaffeien);
 - c) dans le district de la Gruyère: Gruyères, Jaun et Val-de-Charmey;
-- d) dans le district de la Veveyse: Les Paccots (commune de Châtel-Saint-Denis).
+- d) dans le district de la Veveyse: Les Paccots (commune de Châtel-Saint-Denis);
+- e) dans le district du Lac: Ville de Morat (vieille ville avec son mur d'enceinte et les rives du lac, s'étendant au sud jusqu'aux voies de chemin de fer, y compris l'aire de la gare, avec pour limite ouest la plage de Morat et pour limite est la plage de Muntelier).
 
 ###### Art. 4 Sites touristiques saisonniers
 
 <sup>1</sup> Sont réputés sites touristiques durant la saison estivale, soit d'avril à octobre:
 
-- a) dans le district du Lac: Greng, Meyriez, Mont-Vully, Morat et Muntelier;
-- b) dans le district de la Broye; Châbles, Cheyres, Delley-Portalban, Estavayer-le-Lac et Gletterens.
+- a) dans le district du Lac: Greng, Meyriez, Mont-Vully et Muntelier;
+- b) dans le district de la Broye; Cheyres-Châbles, Delley-Portalban, Estavayer-le-Lac (commune d'Estavayer) et Gletterens.
 
 ###### Art. 5 Ouverture nocturne – Commerces de denrées alimentaires
 
@@ -308,6 +309,9 @@ BL/AGS 1998 f 434 / d 439
 | 23.02.2021 | Art. 36b | introduit | 01.01.2021 | 2021_026 |
 | 08.04.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_046 |
 | 08.04.2022 | Art. 9 al. 1 | modifié | 01.02.2022 | 2022_046 |
+| 30.04.2024 | Art. 3 al. 1, e) | introduit | 01.06.2024 | 2024_035 |
+| 30.04.2024 | Art. 4 al. 1, a) | modifié | 01.06.2024 | 2024_035 |
+| 30.04.2024 | Art. 4 al. 1, b) | modifié | 01.06.2024 | 2024_035 |
 
 # Tableau des modifications – Par article
 
@@ -325,7 +329,10 @@ BL/AGS 1998 f 434 / d 439
 | Art. 3 al. 1, b) | modifié | 04.09.2018 | 01.10.2018 | 2018_072 |
 | Art. 3 al. 1, c) | modifié | 04.09.2018 | 01.10.2018 | 2018_072 |
 | Art. 3 al. 1, d) | introduit | 04.09.2018 | 01.10.2018 | 2018_072 |
+| Art. 3 al. 1, e) | introduit | 30.04.2024 | 01.06.2024 | 2024_035 |
 | Art. 4 | modifié | 16.02.2016 | 16.02.2016 | 2016_019 |
+| Art. 4 al. 1, a) | modifié | 30.04.2024 | 01.06.2024 | 2024_035 |
+| Art. 4 al. 1, b) | modifié | 30.04.2024 | 01.06.2024 | 2024_035 |
 | Art. 9 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 9 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
