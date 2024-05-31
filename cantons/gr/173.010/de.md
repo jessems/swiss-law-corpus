@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.010"
 title: "Übergangsverordnung des Obergerichts"
 lang: "de"
-version: "2024-02-15"
-source: "https://www.lexfind.ch/tolv/235714/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34552"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.010
 
 Übergangsverordnung des Obergerichts (ÜVOG)
-Vom 13. Februar 2024 (Stand 15. Februar 2024)
+Vom 13. Februar 2024 (Stand 1. Juni 2024)
 
 Gestützt auf Art. 51a Abs. 3 der Kantonsverfassung1) und Art. 40 Abs. 2 lit. a sowie
 Art. 43 des Gerichtsorganisationsgesetzes2)
@@ -459,44 +459,243 @@ Vereinbarkeit mit der amtlichen Stellung.
 Die Bewilligung kann mit Auflagen, Bedingungen und Befristungen verknüpft
 werden.
 
+3.7. PRÄSIDIALKONFERENZ DER REGIONALGERICHTE *
+Art. 19 *
+Aufgaben
+1
+Die Regionalgerichte bilden zur Beschlussfassung über Geschäfte der Justizverwaltung, welche sie gemäss Gesetz oder Verordnung gemeinsam zu besorgen haben,
+die Präsidialkonferenz der Regionalgerichte.
+2
+In ihre Zuständigkeit fallen insbesondere folgende Geschäfte:
+a)
+Wahl der fünf Mitglieder der erweiterten Verwaltungskommission
+(Art. 117 Abs. 2 des Gerichtsorganisationsgesetzes1));
+b)
+Bezeichnung des Regionalgerichts, dem die Stabsstelle für die Regionalgerichte administrativ angegliedert ist;
+1)
+
+BR 173.000
+
 9
+
+173.010
+c)
+d)
+e)
+
+Verabschiedung des Reglements über die Organisation der Stabsstelle;
+Verabschiedung der Stellenbeschreibung und des Pflichtenhefts der Stabsstelle;
+Besetzung der Stabsstelle (Anstellung und Kündigung).
+
+Art. 20 *
+Zusammensetzung und Einberufung
+1
+Der Präsidialkonferenz gehören die Präsidentinnen und Präsidenten der Regionalgerichte an. Diese werden bei Verhinderung durch die Vizepräsidentinnen oder Vizepräsidenten vertreten.
+2
+Die Mitglieder der Präsidialkonferenz wählen für die verbleibende Dauer der
+Amtsperiode aus ihrer Mitte eine Vorsitzende oder einen Vorsitzenden sowie eine
+Stellvertreterin oder einen Stellvertreter. Eine Ersatzwahl für die verbleibende Dauer
+einer Amtsperiode ist möglich.
+3
+Die Vorsitzende oder der Vorsitzende vertritt die Präsidialkonferenz nach aussen
+und leitet deren Sitzungen. Sie oder er beruft eine Sitzung ein, sobald ein Geschäft
+zur Beurteilung ansteht oder mindestens drei Mitglieder dies verlangen, jedenfalls
+aber einmal pro Jahr.
+4
+Die Einladungen erfolgen schriftlich oder auf elektronischem Weg und unter Angabe der Traktanden. Allfällige Unterlagen werden der Einladung beigelegt oder zur
+Einsicht aufgelegt.
+Art. 21 *
+Beschlussfassung
+1
+Beschlüsse der Präsidialkonferenz sind gültig, wenn an der Sitzung oder am Zirkularverfahren mindestens sieben Mitglieder mitwirken.
+2
+Jedes Mitglied hat eine Stimme und ist zur Stimmabgabe verpflichtet.
+3
+Die Präsidialkonferenz fasst ihre Beschlüsse mit der Mehrheit der Stimmen der anwesenden Mitglieder. Bei Wahlen entscheidet die Mehrheit der Stimmen der anwesenden Mitglieder; bei Stimmengleichheit entscheidet das Los.
+4
+Eine Beschlussfassung im Zirkularverfahren bedarf der Einstimmigkeit; jedes Mitglied kann eine mündliche Beratung verlangen.
+5
+Im Übrigen gilt für die Beschlussfassung Artikel 3 Absatz 2 des Gerichtsorganisationsgesetzes1) sinngemäss.
+
+1)
+
+10
+
+BR 173.000
+
+173.010
+3.8. STABSSTELLE FÜR DIE REGIONALGERICHTE *
+Art. 22 *
+Aufgaben
+1
+Unter Vorbehalt der Bewilligung der Stellenschaffung durch den Grossen Rat erhalten die Regionalgerichte eine Stabsstelle, welche sie bei der Wahrnehmung der
+Aufsicht über die Vermittlerämter und die Schlichtungsbehörden für Mietsachen sowie bei der Erfüllung ihrer Aufgaben der Justizverwaltung unterstützt.
+2
+Der Stabsstelle obliegen insbesondere folgende Aufgaben:
+a)
+Erarbeitung eines Konzepts für die einheitliche Durchführung der Aufsichtstätigkeit der Regionalgerichte und der Hilfsmittel, die zur Umsetzung des Konzepts erforderlich sind (z.B. Checklisten, Formulare, Vorlagen für Weisungen
+und Berichterstattung);
+b)
+Begleitung von periodischen Aussprachen und Kontrollen der beaufsichtigten
+Behörden sowie Verfassen der diesbezüglichen Berichte;
+c)
+Beratung der Regionalgerichte bei der Behandlung von Aufsichtsbeschwerden
+oder dienstaufsichtsrechtlichen Verfahren, die in deren Zuständigkeit fallen;
+d)
+Teilnahme an den Sitzungen der erweiterten Verwaltungskommission des
+Obergerichts und Unterstützung der fünf Mitglieder der Regionalgerichte bei
+der Vorbereitung der traktandierten Geschäfte;
+e)
+Teilnahme an der Regionalgerichtskonferenz samt Protokollführung und Unterstützung ihrer Präsidentin oder ihres Präsidenten bei der Vorbereitung und
+Umsetzung der an der Konferenz behandelten Geschäfte;
+f)
+Unterstützung der Präsidentin oder des Präsidenten der Regionalgerichtskonferenz bei der Erfüllung von weiteren Aufgaben, welche sie oder er für die
+Gesamtheit der Regionalgerichte wahrnimmt;
+g)
+Beratung der Regionalgerichte in der Erfüllung ihrer administrativen Aufgaben und Bereitstellung der dazu erforderlichen Informationen;
+h)
+Entwicklung von Organisationshandbüchern, standardisierten Gerichtsverwaltungsprozessen und weiteren Hilfsmitteln zur Vereinheitlichung der Geschäftsführung der Regionalgerichte;
+i)
+Unterstützung der Informationsstelle des Obergerichts bei der Gestaltung des
+Internetauftritts der Regionalgerichte, der Vermittlerämter und der Schlichtungsbehörden für Mietsachen sowie bei der Publikation von Entscheiden der
+Regionalgerichte;
+j)
+Unterstützung der IT-verantwortlichen Person des Obergerichts bei der Organisation der Informatik für die Regionalgerichte;
+k)
+Organisation von periodischen Treffen mit justiznahen Verwaltungsbehörden,
+Verbänden und Fachstellen.
+3
+Der Stabsstelle können weitere Aufgaben übertragen werden, namentlich im Bereich des Datenschutzes, der Weiterbildung und Schulung von Mitgliedern und Mitarbeitenden der Regionalgerichte, der Unterstützung bei Aufgaben der Rechtsprechung oder der Mitwirkung bei Projekten.
+
+11
+
+173.010
+Art. 23 *
+Organisation
+1
+Die Stabsstelle untersteht der Leitung und der Aufsicht der Vorsitzenden oder des
+Vorsitzenden der Präsidialkonferenz.
+2
+Administrativ ist die Stabsstelle dem von der Präsidialkonferenz bezeichneten Regionalgericht angegliedert. Sie verfügt dort über einen Arbeitsplatz und kann zur
+Verrichtung administrativer Arbeiten die Hilfe der Gerichtskanzlei in Anspruch nehmen. Die Kosten der Stabsstelle (unter Einschluss allfälliger projektbezogener
+Kosten) bilden Bestandteil des Budgets und der Jahresrechnung des betreffenden
+Regionalgerichts.
+3
+Unter Vorbehalt der Befugnisse der Präsidialkonferenz übt ihre Vorsitzende oder
+ihr Vorsitzender die aus dem öffentlich-rechtlichen Arbeitsvertrag fliessenden Rechte und Pflichten aus. Soweit erforderlich spricht sie oder er sich dabei vorgängig mit
+der Präsidentin oder dem Präsidenten des Regionalgerichts ab, dem die Stabsstelle
+administrativ angegliedert ist.
+4
+Die Einzelheiten der administrativen Angliederung und der Organisation der Stabsstelle regelt die Präsidialkonferenz in einem Reglement.
+
+12
 
 173.010
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 13.02.2024
-
-10
+21.05.2024
+21.05.2024
+21.05.2024
+21.05.2024
+21.05.2024
+21.05.2024
+21.05.2024
 
 Inkrafttreten
 15.02.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
 
 Element
 Erlass
+Titel 3.7.
+Art. 19
+Art. 20
+Art. 21
+Titel 3.8.
+Art. 22
+Art. 23
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2024-004
+2024-010
+2024-010
+2024-010
+2024-010
+2024-010
+2024-010
+2024-010
+
+13
 
 173.010
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Titel 3.7.
+Art. 19
+Art. 20
+Art. 21
+Titel 3.8.
+Art. 22
+Art. 23
+
+14
 
 Beschluss
 13.02.2024
+21.05.2024
+21.05.2024
+21.05.2024
+21.05.2024
+21.05.2024
+21.05.2024
+21.05.2024
 
 Inkrafttreten
 15.02.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2024-004
-
-11
+2024-010
+2024-010
+2024-010
+2024-010
+2024-010
+2024-010
+2024-010
