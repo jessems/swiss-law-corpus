@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.430"
 title: "Verordnung über die Viehverpfändung"
 lang: "de"
-version: "2020-10-19"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.430/versions/2118/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.430/versions/2278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/958"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Viehverpfändung \*
 
 (VVP)
 
-vom 03.06.1918 (Stand 19.10.2020)
+vom 03.06.1918 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -35,12 +35,12 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Im Kanton werden zwei Verschreibungsämter gebildet:
+<sup>1</sup> Im Kanton wird ein Verschreibungsamt geführt. \*
 
-- a) eines für die Bezirke des innern Landesteiles,
-- b) eines für den Bezirk Oberegg.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Mit den Funktionen des Verschreibungsamtes werden die betreffenden Betreibungsämter betraut.
+<sup>2</sup> Mit den Funktionen des Verschreibungsamts wird die für das Betreibungswesen zuständige Stelle betraut. \*
 
 ###### Art. 3 \*
 
@@ -73,6 +73,10 @@ cGS -
 | 19.10.2020 | 19.10.2020 | Art. 1 Abs. 1 | geändert | 2020-35 |
 | 19.10.2020 | 19.10.2020 | Art. 3 Abs. 1 | geändert | 2020-35 |
 | 19.10.2020 | 19.10.2020 | Art. 3 Abs. 2 | aufgehoben | 2020-35 |
+| 05.02.2024 | 01.06.2024 | Art. 2 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 2 Abs. 1, a) | aufgehoben | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 2 Abs. 1, b) | aufgehoben | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 2 Abs. 2 | geändert | 2024-11 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -85,6 +89,10 @@ cGS -
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 1 Abs. 1 | 19.10.2020 | 19.10.2020 | geändert | 2020-35 |
 | Art. 1 Abs. 2 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
+| Art. 2 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 2 Abs. 1, a) | 05.02.2024 | 01.06.2024 | aufgehoben | 2024-11 |
+| Art. 2 Abs. 1, b) | 05.02.2024 | 01.06.2024 | aufgehoben | 2024-11 |
+| Art. 2 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 | Art. 3 | 23.06.2003 | 23.06.2003 | geändert | - |
 | Art. 3 Abs. 1 | 19.10.2020 | 19.10.2020 | geändert | 2020-35 |
 | Art. 3 Abs. 2 | 19.10.2020 | 19.10.2020 | aufgehoben | 2020-35 |
