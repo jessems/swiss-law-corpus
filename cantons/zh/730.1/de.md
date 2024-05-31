@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232432/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Lieferung ab. Der Verkauf zu Tagespreisen ist zulässig, um überschüssige Ener
 2 Bei der Festsetzung der Gebühren werden nach Möglichkeit die
 tatsächlichen Kosten und die Art des Energiebezugs berücksichtigt.
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 1
 
@@ -132,7 +132,7 @@ d. Erbringung von Energiedienstleistungen, insbesondere zur Bereitstellung von W
 und Anschlussber berechtigt, Netzanschlüsse für Endverbraucher zu erstellen.
 pflicht
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 3
 
@@ -215,7 +215,7 @@ d. die Ausnahmen.
 wasser, Lüftung und Klimatisierung muss ohne CO2-Emissionen aus a. Grundsatz
 fossilen Brennstoffen gedeckt werden.
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 5
 
@@ -292,7 +292,7 @@ Energienutzung getroffen werden.
 3 Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der Ersatz und die wesentliche Änderung der technischen
 Einrichtungen zu deren Beheizung sind nur zulässig, wenn die Beheizung ausschliesslich mit erneuerbarer Energie oder mit nicht anderweitig nutzbarer Abwärme erfolgt.
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 7
 
@@ -367,22 +367,27 @@ b. mit Abwärme aus industriellen Prozessen, die nicht hauptsächlich
 der Energieproduktion dienen.
 
 3.27 Förderung7
-§ 15. Die Gemeinden fördern die Information und die Beratung Gemeinden9
+§ 15. 1 Die Gemeinden fördern die Information und die Beratung Gemeinden9
 in Energiefragen.
-§ 16.34 1 Der Kanton kann die Energieplanung, Massnahmen und Kanton16
-Pilotprojekte zur rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen
-für die Energieversorgung sowie die Information, die Beratung und
-die berufliche Weiterbildung auf den Gebieten der Energieversorgung
-und -nutzung fördern.
+2 Sie können kommunale Fonds schaffen zur Förderung37
+a. der rationellen Energienutzung,
+b. der Energiespeicherung,
+c. der Nutzung von regionaler Abwärme und regionalen erneuerbaren Energien.
 
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 9
 
 730.1
+Kanton16
 
 Energiegesetz (EnerG)
 
+§ 16.34 1 Der Kanton kann die Energieplanung, Massnahmen und
+Pilotprojekte zur rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen
+für die Energieversorgung sowie die Information, die Beratung und
+die berufliche Weiterbildung auf den Gebieten der Energieversorgung
+und -nutzung fördern.
 2 Der Kantonsrat bewilligt mindestens alle vier Jahre einen Rahmenkredit, aus dem der Regierungsrat oder die Direktion Subventionen gemäss Abs. 1 gewährt.
 3 Aus den Globalbeiträgen des Bundes aus der Teilzweckbindung
 der CO2-Abgabe zur Verminderung der CO2-Emissionen und der Verbesserung der Energieeffizienz bei Gebäuden können Subventionen
@@ -410,7 +415,8 @@ b.
 c.
 d.
 e.
-Strafbestimmung
+
+10
 
 § 17 a.33 Die Direktion kann
 Wärmedämmvorschriften erlassen,
@@ -419,17 +425,14 @@ Formvorschriften und Berechnungsregeln aufstellen,
 das Förderprogramm im Sinne von § 16 festlegen,
 den Dritten gemäss § 11 a Abs. 4 bezeichnen.
 
-§ 18. 1 Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b,
-10 c, 11, 11 a, 12, 13 a Abs. 1 und 14 a dieses Gesetzes, den dazugehörigen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.34
-2 Bei Gewinnsucht kann Busse in unbeschränkter Höhe ausgefällt
-werden.
-
-10
-
 Energiegesetz (EnerG)
 
 730.1
 
+§ 18. 1 Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, Straf10 c, 11, 11 a, 12, 13 a Abs. 1 und 14 a dieses Gesetzes, den dazugehöri- bestimmung
+gen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.34
+2 Bei Gewinnsucht kann Busse in unbeschränkter Höhe ausgefällt
+werden.
 3 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft. In
 besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 4 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
@@ -437,7 +440,6 @@ besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 sowie Inhaberinnen und Inhaber von Einzelfirmen haften solidarisch
 für Bussen und Kosten, die ihren Organen oder Hilfspersonen auferlegt werden. Im Verfahren stehen ihnen die gleichen Rechte wie den
 Beschuldigten zu.
-
 § 19. Das Gesetz über die Raumplanung und das öffentliche Bau- Änderung
 recht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt bisherigen
 Rechts
@@ -456,8 +458,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor dem Inkrafttreten des neuen Rechts zu laufen begonnen
 hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf
 hängige Verfahren Anwendung.
-
-1. 10. 23 - 122
+1. 7. 24 - 125
 
 11
 
@@ -549,6 +550,8 @@ seit 1. September 2022.
 seit 1. September 2022.
 36 Eingefügt durch G vom 5. Dezember 2022 (OS 78, 376; ABl 2022-07-08). In
 Kraft seit 1. Oktober 2023.
-1. 10. 23 - 122
+37 Eingefügt durch G vom 23. Oktober 2023 (OS 79, 189; ABl 2023-04-28). In Kraft
+seit 1. Juni 2024.
+1. 7. 24 - 125
 
 13
