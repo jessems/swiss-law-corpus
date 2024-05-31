@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2023-09-28"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/3349/show_as_json"
+version: "2024-06-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/3412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeigesetz, PolG)
 
-Vom 06.12.2005 (Stand 28.09.2023)
+Vom 06.12.2005 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -56,9 +56,21 @@ beschliesst:
 - g) der Betrieb von Notrufzentralen,
 - h) die Unterstützung und Beratung der Behörden, Amtsstellen und Gemeinden in Sicherheitsfragen,
 - i) die Aufsicht über private Sicherheitsdienste,
-- k) \* die Antragstellung für Ausreisebeschränkungen gemäss Art. 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^1],
+- k) \* im Anwendungsbereich des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^1]:
+  -  die Antragstellung für Massnahmen zur Verhinderung terroristischer Aktivitäten gemäss Art. 23i BWIS,
+  -  die Erstattung von Stellungnahmen zuhanden des Bundesamts für Polizei (fedpol) gemäss Art. 23j Abs. 1 BWIS,
+  -  der Vollzug und die Kontrolle der Melde- und Gesprächsteilnahmepflichten gemäss Art. 23k BWIS,
+  -  der Vollzug und die Kontrolle der Kontaktverbote gemäss Art. 23l BWIS,
+  -  der Vollzug und die Kontrolle der Ein- und Ausgrenzungen gemäss Art. 23m BWIS,
+  -  der Vollzug und die Kontrolle der Eingrenzungen auf eine Liegenschaft gemäss Art. 23o BWIS,
+  -  der Vollzug und die Kontrolle der Mobilfunklokalisierungen gemäss Art. 23q BWIS,
+  -  der Vollzug und die Kontrolle der elektronischen Überwachungen gemäss Art. 23q BWIS in Zusammenarbeit mit dem Amt für Justizvollzug,
+  -  die Antragstellung für Ausreisebeschränkungen gemäss Art. 24c BWIS,
 - l) \* die Bewilligungen und Massnahmen gemäss Art. 13 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^2],
-- m) \* die Ergreifung von beratenden und präventiven Schutzmassnahmen im Rahmen des Bedrohungsmanagements.
+- m) \* die Ergreifung von beratenden und präventiven Schutzmassnahmen im Rahmen des Bedrohungsmanagements,
+- n) \* im Anwendungsbereich des Bundesgesetzes über die Luftfahrt (Luftfahrtgesetz, LFG) vom 21. Dezember 1948[^3]:
+  -  die Datenbearbeitung im Rahmen von Zuverlässigkeitsüberprüfungen gemäss Art. 108c LFG,
+  -  die Abgabe von Empfehlungen im Rahmen von Zuverlässigkeitsüberprüfungen gemäss Art. 108d LFG.
 
 <sup>2</sup> Die Kantonspolizei erfüllt im Rahmen von mehrjährigen Vereinbarungen gegen kostendeckende Entschädigung qualifizierte und definierte polizeiliche Aufgaben der Gemeinden.
 
@@ -154,6 +166,7 @@ beschliesst:
 - e) präventive verdeckte Fahndung gemäss § 35c Abs. 1,
 - f) präventive verdeckte Ermittlung gemäss § 35d Abs. 1,
 - g) optisch-elektronische Überwachung gemäss § 36a Abs. 1,
+- g<sup>bis</sup>) \* automatische Fahrzeugfahndung und Verkehrsüberwachung gemäss § 36b Abs. 1,
 - h) Datenabgleich gemäss § 36b Abs. 4.
 
 <sup>2</sup> Der Regierungsrat bezeichnet die für die Anordnungen gemäss Absatz 1 zuständigen polizeilichen Kaderfunktionen durch Verordnung.
@@ -163,7 +176,8 @@ beschliesst:
 <sup>1</sup> Die Anordnung folgender Massnahmen ist Kaderangehörigen der Polizeikräfte der Gemeinden vorbehalten:
 
 - a) Dokumentation von Einsätzen mit mobilen Bild- und Tonaufnahmegeräten gemäss § 25 Abs. 4,
-- b) Polizeigewahrsam gemäss § 31 Abs. 1, der länger als drei Stunden dauert.
+- b) \* Polizeigewahrsam gemäss § 31 Abs. 1, der länger als drei Stunden dauert,
+- c) \* automatische Fahrzeugfahndung und Verkehrsüberwachung gemäss § 36b Abs. 1.
 
 <sup>2</sup> Die zuständigen politischen Organe der Polizeikräfte der Gemeinden bezeichnen die für die Anordnungen gemäss Absatz 1 zuständigen Kaderfunktionen in einem Reglement.
 
@@ -179,7 +193,7 @@ beschliesst:
 
 ###### § 14 Dienstrecht
 
-<sup>1</sup> Für das Dienstverhältnis der Angehörigen der Kantonspolizei gelten die Bestimmungen des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^3]. Der Regierungsrat kann für Korpsangehörige abweichende Vorschriften erlassen, insbesondere über die Dienstpflichten, die Versetzung, die Rotation im Korps, das Disziplinarwesen, die Dienstbeschwerde und die Pflichten ausser Dienst.
+<sup>1</sup> Für das Dienstverhältnis der Angehörigen der Kantonspolizei gelten die Bestimmungen des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^4]. Der Regierungsrat kann für Korpsangehörige abweichende Vorschriften erlassen, insbesondere über die Dienstpflichten, die Versetzung, die Rotation im Korps, das Disziplinarwesen, die Dienstbeschwerde und die Pflichten ausser Dienst.
 
 <sup>2</sup> Bei Eröffnung eines Strafverfahrens gegen Korpsangehörige wegen einer Handlung, die sie in Ausübung ihres Dienstes begangen haben, kann ihnen die Polizeikommandantin oder der Polizeikommandant auf Kosten des Kantons einen Rechtsbeistand zur Verfügung stellen.
 
@@ -222,6 +236,56 @@ beschliesst:
 - a) 1/60 der Ausbildungskosten für jeden im abgebenden Polizeikorps bereits vollständig geleisteten Monat und
 - b) den Betrag, den die ausgebildete Person dem abgebenden Polizeikorps bereits gemäss § 18 oder aufgrund einer arbeitsvertraglichen Verpflichtung zurückerstattet hat.
 
+###### § 18b \* Personensicherheitsprüfung a) Allgemeines
+
+<sup>1</sup> Die Personensicherheitsprüfung bezweckt die Abklärung des Leumunds der Angehörigen der Kantonspolizei und der Polizeikräfte der Gemeinden.
+
+<sup>2</sup> Die Kantonspolizei und die Polizeikräfte der Gemeinden können Personensicherheitsprüfungen während der Dauer des Anstellungsverhältnisses bei begründetem Anlass jederzeit durchführen.
+
+<sup>3</sup> Die Kantonspolizei und die Polizeikräfte der Gemeinden müssen zu folgenden Zeitpunkten eine Personensicherheitsprüfung durchführen:
+
+- a) vor der Zulassung zur Polizeiausbildung gemäss § 17,
+- b) vor der Anstellung als Angehörige oder Angehöriger der Kantonspolizei beziehungsweise der Polizeikräfte der Gemeinden, wenn keine Personensicherheitsprüfung gemäss Litera a durchgeführt worden ist.
+
+<sup>4</sup> Die zu überprüfenden Personen müssen der Durchführung einer Personensicherheitsprüfung gemäss den Absätzen 2 und 3 zustimmen.
+
+<sup>5</sup> Die zu überprüfenden Personen sind im Rahmen einer Personensicherheitsprüfung gemäss den Absätzen 2 und 3 zur Mitwirkung bei der Feststellung des Sachverhalts verpflichtet.
+
+###### § 18c \* b) Abklärungen und Beizug von Unterlagen
+
+<sup>1</sup> Folgende Abklärungen sind im Rahmen der Personensicherheitsprüfung von Polizistinnen und Polizisten sowie von Bewerberinnen und Bewerbern zur Polizeiausbildung vorzunehmen:
+
+- a) Abfrage des Behördenauszugs 2 gemäss Art. 46 lit. j des Bundesgesetzes über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG) vom 17. Juni 2016[^5],
+- b) Abfrage der polizeilichen Datenbearbeitungs- und Informationssysteme der Kantonspolizei gemäss den §§ 50 Abs. 1 und 51a,
+- c) Abfrage der polizeilichen Datenbearbeitungs- und Informationssysteme des Bundes und anderer Kantone, soweit die Kantonspolizei zugriffsberechtigt ist,
+- d) Einholen von Referenzen bei früheren Arbeitgebenden der zu prüfenden Person, wenn eine Personensicherheitsprüfung gemäss § 18b Abs. 3 durchgeführt wird.
+
+<sup>2</sup> Im Rahmen der Personensicherheitsprüfung gemäss Absatz 1 haben die Polizistinnen und Polizisten sowie die Bewerberinnen und Bewerber zur Polizeiausbildung zusätzlich folgende Unterlagen beizubringen:
+
+- a) Selbstdeklaration von im Behördenauszug 2 gemäss Art. 46 lit. j StReG nicht aufgeführten Strafurteilen und laufenden Strafverfahren,
+- b) aktueller Auszug gemäss Art. 8a des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^6],
+- c) aktueller Auszug gemäss Art. 89f des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958[^7].
+
+<sup>3</sup> Im Rahmen der Personensicherheitsprüfung von weiteren Angehörigen der Kantonspolizei und der Polizeikräfte der Gemeinden haben diese Personen anstelle der gemäss den Absätzen 1 lit. a und 2 lit. a erforderlichen Abklärung beziehungsweise Unterlage folgende Unterlagen beizubringen:
+
+- a) Privatauszug gemäss Art. 41 StReG,
+- b) Selbstdeklaration von im Privatauszug gemäss Art. 41 StReG nicht aufgeführten Strafurteilen und laufenden Strafverfahren.
+
+<sup>4</sup> Die Polizeikräfte der Gemeinden sind verpflichtet, bei der Kantonspolizei einen Bericht betreffend Abfragen gemäss Absatz 1 lit. b und c einzuholen.
+
+<sup>5</sup> Die Kantonspolizei und die Polizeikräfte der Gemeinden können mit Zustimmung der zu prüfenden Person weitere Abklärungen betreffend den Leumund vornehmen. Die zu prüfende Person ist zur Mitwirkung bei der Feststellung des Sachverhalts verpflichtet.
+
+###### § 18d \* c) Einsichtnahme und Berichtigung
+
+<sup>1</sup> Die geprüfte Person kann Einsicht in die Unterlagen der Personensicherheitsprüfung nehmen und die Berichtigung falscher Daten verlangen.
+
+###### § 18e \* d) Massnahmen
+
+<sup>1</sup> Ergeben sich aus der Personensicherheitsprüfung Erkenntnisse, die dem Leumund der geprüften Person entgegenstehen, beziehungsweise verweigert die zu prüfende Person die Zustimmung zur oder die Mitwirkung bei der Personensicherheitsprüfung,
+
+- a) ist auf die Zulassung zur Polizeiausbildung beziehungsweise auf die Anstellung zu verzichten,
+- b) können bei einem bestehenden Arbeitsverhältnis personalrechtliche Massnahmen ergriffen werden.
+
 ## 1.4. Öffentliche Sicherheit in den Gemeinden
 
 ###### § 19 Grundsatz
@@ -262,7 +326,7 @@ beschliesst:
 
 <sup>1</sup> Bei Zuständigkeitskonflikten zwischen Kantonspolizei und Gemeindepolizei entscheidet das zuständige Departement. Der Rechtsweg an den Regierungsrat bleibt vorbehalten.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4]. \*
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^8]. \*
 
 <sup>3</sup> Bis zum Entscheid gilt die Anweisung der Kantonspolizei.
 
@@ -375,7 +439,7 @@ beschliesst:
 - d) \* sie vermisst werden,
 - e) \* ihnen ein amtliches Dokument polizeilich zugestellt werden muss.
 
-<sup>1<sup>bis</sup></sup> Die Polizei kann Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container gemäss den Bestimmungen der Verordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) vom 8. März 2013[^5] zur verdeckten Registrierung und gezielten Kontrolle im Schengener Informationssystem ausschreiben. \*
+<sup>1<sup>bis</sup></sup> Die Polizei kann Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container gemäss den Bestimmungen der Verordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) vom 8. März 2013[^9] zur verdeckten Registrierung, zur gezielten Kontrolle und zur Ermittlungsanfrage im Schengener Informationssystem ausschreiben. \*
 
 <sup>2</sup> Die Ausschreibung wird von Amtes wegen oder auf Antrag widerrufen, sobald der Grund dafür weggefallen ist.
 
@@ -388,7 +452,7 @@ beschliesst:
 - c) Aufzeichnungen der Person einsehen, wenn zu vermuten ist, dass darin Angaben über deren Aufenthaltsort zu finden sind,
 - d) die Herausgabe von Aufzeichnungen von öffentlichen oder privaten Videoüberwachungsgeräten verlangen,
 - e) Daten erheben, die Aufschlüsse über den Zahlungsverkehr der Person geben können, oder
-- f) die Überwachung des Post- und Fernmeldeverkehrs ausserhalb eines Strafverfahrens gemäss den Bestimmungen des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) vom 18. Oktober 2016[^6] anordnen.
+- f) die Überwachung des Post- und Fernmeldeverkehrs ausserhalb eines Strafverfahrens gemäss den Bestimmungen des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) vom 18. Oktober 2016[^10] anordnen.
 
 <sup>2</sup> Als vermisst gilt eine Person, deren Aufenthalt unbekannt oder unverhältnismässig schwer zu ermitteln ist und bei der begründete Anhaltspunkte für eine Gefährdung ihrer Gesundheit oder ihres Lebens bestehen.
 
@@ -460,7 +524,7 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei kann im Rahmen einer präventiven Observation Überwachungsgeräte zur Feststellung des Standorts von Personen und Sachen einsetzen, wenn
 
-- a) ernsthafte Anhaltspunkte bestehen, dass eine Straftat gemäss Art. 269 Abs. 2 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^7] vor der Ausführung steht,
+- a) ernsthafte Anhaltspunkte bestehen, dass eine Straftat gemäss Art. 269 Abs. 2 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^11] vor der Ausführung steht,
 - b) die Schwere der Straftat den Einsatz von Überwachungsgeräten zur Standortfeststellung rechtfertigt, und
 - c) andere polizeiliche Massnahmen erfolglos geblieben sind oder die polizeilichen Vorermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 
@@ -546,7 +610,7 @@ beschliesst:
 
 <sup>2</sup> Die Überwachung mit Bildaufnahmegeräten von Vorgängen und Einrichtungen, die der geschützten Privatsphäre zuzurechnen sind, ist unzulässig. Entsprechende Bildaufnahmen, die aus technischen Gründen nicht verhindert werden können, sind umgehend zu vernichten.
 
-<sup>3</sup> Vor der Anordnung einer Überwachung gemäss Absatz 1 ist eine Datenschutz-Folgenabschätzung gemäss § 17a Abs. 1 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^8] durchzuführen. Sind die Voraussetzungen gemäss § 17b Abs. 1 lit. a und b IDAG erfüllt, ist die vorgesehene Überwachung der beauftragten Person für Öffentlichkeit und Datenschutz zur Vorab-Konsultation vorzulegen.
+<sup>3</sup> Vor der Anordnung einer Überwachung gemäss Absatz 1 ist eine Datenschutz-Folgenabschätzung gemäss § 17a Abs. 1 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^12] durchzuführen. Sind die Voraussetzungen gemäss § 17b Abs. 1 lit. a und b IDAG erfüllt, ist die vorgesehene Überwachung der beauftragten Person für Öffentlichkeit und Datenschutz zur Vorab-Konsultation vorzulegen.
 
 <sup>4</sup> Die Öffentlichkeit ist durch Hinweistafeln, Anzeigen auf Bildschirmen oder in anderer geeigneter Weise vor Ort auf den Einsatz der Bildaufnahmegeräte aufmerksam zu machen.
 
@@ -712,13 +776,13 @@ beschliesst:
 
 <sup>1</sup> Kantonale, regionale und kommunale Behördenmitglieder und Mitarbeitende dürfen der Polizei Gefährdungsmeldungen betreffend Personen erstatten, bei denen eine erhöhte, gegen Drittpersonen gerichtete Gewaltbereitschaft vorliegen könnte.
 
-<sup>2</sup> Das Melderecht gemäss Absatz 1 steht auch Personen zu, die gemäss § 19 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^9] dem Berufsgeheimnis unterstehen.
+<sup>2</sup> Das Melderecht gemäss Absatz 1 steht auch Personen zu, die gemäss § 19 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^13] dem Berufsgeheimnis unterstehen.
 
 <sup>3</sup> Die Polizei prüft die Meldungen gemäss den Absätzen 1 und 2 und ergreift die notwendigen Massnahmen.
 
 ###### § 46c \* Gefährderermahnung
 
-<sup>1</sup> Geben Personen Anlass zur Annahme, dass sie eine schwere Straftat begehen werden, kann die Kantonspolizei sie auf ihr Verhalten ansprechen und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren. Zu diesem Zweck kann sie Personen unter Hinweis auf die Strafandrohung des Art. 292 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^10] vorladen.
+<sup>1</sup> Geben Personen Anlass zur Annahme, dass sie eine schwere Straftat begehen werden, kann die Kantonspolizei sie auf ihr Verhalten ansprechen und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren. Zu diesem Zweck kann sie Personen unter Hinweis auf die Strafandrohung des Art. 292 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^14] vorladen.
 
 <sup>2</sup> Die Ermahnung kann auch schriftlich erfolgen.
 
@@ -814,7 +878,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Die Hauptverantwortung für Datenbearbeitungs- und Informationssysteme, die von der Kantonspolizei und den Polizeikräften der Gemeinden gemeinsam betrieben werden, liegt bei der Kantonspolizei. \*
 
-<sup>1<sup>ter</sup></sup> Für den Betrieb von Datenbearbeitungs- und Informationssystemen durch Strafverfolgungs- und Strafvollzugsbehörden sowie weiterer beteiligter Behörden mit gemeinsamer Datenhaltung gilt § 55d des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^11]. \*
+<sup>1<sup>ter</sup></sup> Für den Betrieb von Datenbearbeitungs- und Informationssystemen durch Strafverfolgungs- und Strafvollzugsbehörden sowie weiterer beteiligter Behörden mit gemeinsamer Datenhaltung gilt § 55d des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^15]. \*
 
 <sup>2</sup> Die Daten der Kriminalpolizei und des präventiven Staatsschutzes sind getrennt zu halten.
 
@@ -978,19 +1042,19 @@ beschliesst:
 
 ###### § 63 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der Kantonspolizei vom 8. März 1955[^12] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der Kantonspolizei vom 8. März 1955[^16] aufgehoben.
 
 ###### § 64 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^13] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^17] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>2</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^14] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^18] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997[^15] wird wie folgt geändert:
+<sup>3</sup> Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997[^19] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1008,7 +1072,7 @@ Schmid
 
 *Angenommen in der Volksabstimmung vom 21. Mai 2006 zusammen mit der Volksinitiative «Mehr Sicherheit für alle!»*
 
-*Inkrafttreten: 1. Januar 2007*[^16]
+*Inkrafttreten: 1. Januar 2007*[^20]
 
 2006 S. 77
 
@@ -1165,6 +1229,26 @@ Schmid
 | 08.12.2020 | 01.07.2021 | § 65 | aufgehoben | 2021/07-03 |
 | 28.09.2023 | 28.09.2023 | § 35c Abs. 8 | aufgehoben | 2023/09-06 |
 | 28.09.2023 | 28.09.2023 | § 36b Abs. 2, lit. a) | aufgehoben | 2023/09-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k) | geändert | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 1. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 2. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 3. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 4. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 5. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 6. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 7. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 8. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k), 9. | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. m) | geändert | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. n) | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 12a Abs. 1, lit. g<sup>bis</sup>) | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 12b Abs. 1, lit. b) | geändert | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 12b Abs. 1, lit. c) | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 18b | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 18c | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 18d | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 18e | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 33 Abs. 1<sup>bis</sup> | geändert | 2024/03-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1175,9 +1259,21 @@ Schmid
 | § 3 Abs. 1, lit. b) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 3 Abs. 1, lit. k) | 30.06.2009 | 01.01.2010 | geändert | 2009 S. 314 |
 | § 3 Abs. 1, lit. k) | 05.03.2013 | 01.07.2013 | geändert | 2013/3-04 |
+| § 3 Abs. 1, lit. k) | 12.12.2023 | 01.06.2024 | geändert | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 1. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 2. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 3. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 4. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 5. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 6. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 7. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 8. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 9. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 3 Abs. 1, lit. l) | 05.03.2013 | 01.07.2013 | eingefügt | 2013/3-04 |
 | § 3 Abs. 1, lit. l) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 3 Abs. 1, lit. m) | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 3 Abs. 1, lit. m) | 12.12.2023 | 01.06.2024 | geändert | 2024/03-06 |
+| § 3 Abs. 1, lit. n) | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 3 Abs. 3 | 05.03.2013 | 01.07.2013 | eingefügt | 2013/3-04 |
 | § 4 Abs. 3 | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 6 Abs. 1 | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
@@ -1185,7 +1281,10 @@ Schmid
 | § 7a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | Titel 1.3. | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 12a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 12a Abs. 1, lit. g<sup>bis</sup>) | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 12b | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 12b Abs. 1, lit. b) | 12.12.2023 | 01.06.2024 | geändert | 2024/03-06 |
+| § 12b Abs. 1, lit. c) | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 16 | 08.12.2020 | 01.07.2021 | Titel geändert | 2021/07-03 |
 | § 16 Abs. 1 | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 16 Abs. 2 | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
@@ -1200,6 +1299,10 @@ Schmid
 | § 18 Abs. 1, lit. c) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 18 Abs. 2 | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 18a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 18b | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 18c | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 18d | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 18e | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 23 Abs. 2 | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 24 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
 | § 25 | 08.12.2020 | 01.07.2021 | Titel geändert | 2021/07-03 |
@@ -1231,6 +1334,7 @@ Schmid
 | § 33 Abs. 1, lit. d) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 33 Abs. 1, lit. e) | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 33 Abs. 1<sup>bis</sup> | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 33 Abs. 1<sup>bis</sup> | 12.12.2023 | 01.06.2024 | geändert | 2024/03-06 |
 | § 33a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 34 | 08.12.2020 | 01.07.2021 | Titel geändert | 2021/07-03 |
 | § 34 Abs. 1 | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
@@ -1322,17 +1426,21 @@ Schmid
 
 [^1]: SR 120
 [^2]: SAR 533.100
-[^3]: SAR 165.100
-[^4]: SAR 271.200
-[^5]: SR 362.0
-[^6]: SR 780.1
-[^7]: SR 312.0
-[^8]: SAR 150.700
-[^9]: SAR 301.100
-[^10]: SR 311.0
-[^11]: SAR 251.200
-[^12]: AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
-[^13]: AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
-[^14]: AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
-[^15]: AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
-[^16]: RRB vom 3. Mai 2006
+[^3]: SR 748.0
+[^4]: SAR 165.100
+[^5]: SR 330
+[^6]: SR 281.1
+[^7]: SR 741.01
+[^8]: SAR 271.200
+[^9]: SR 362.0
+[^10]: SR 780.1
+[^11]: SR 312.0
+[^12]: SAR 150.700
+[^13]: SAR 301.100
+[^14]: SR 311.0
+[^15]: SAR 251.200
+[^16]: AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
+[^17]: AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
+[^18]: AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
+[^19]: AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
+[^20]: RRB vom 3. Mai 2006
