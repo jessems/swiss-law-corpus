@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.621"
 title: "Standeskommissionsbeschluss über den Zugriff auf Grundbuchdaten"
 lang: "de"
-version: "2022-08-30"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.621/versions/2091/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.621/versions/2362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über den Zugriff auf Grundbuchdaten
 
 (StKB Grundbuchdaten)
 
-vom 21.12.2021 (Stand 30.08.2022)
+vom 21.12.2021 (Stand 01.06.2024)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>2</sup> Die zuständigen Stellen haben nur auf diejenigen Daten Zugriff, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
-<sup>3</sup> Der Umfang der Zugriffsrechte richtet sich nach den jeweiligen gesetzlichen Grundlagen. Das Grundbuch- und Erbschaftsamt Appenzell legt den Zugang für die berechtigten Personen anhand von Benutzerrollen fest und erlässt im Streitfall eine Verfügung.
+<sup>3</sup> Der Umfang der Zugriffsrechte richtet sich nach den jeweiligen gesetzlichen Grundlagen. Die für das Grundbuchwesen zuständige Stelle legt den Zugang für die berechtigten Personen anhand von Benutzerrollen fest und erlässt im Streitfall eine Verfügung. \*
 
 <sup>4</sup> Übernehmen Empfängerinnen und Empfänger Daten in eine Applikation oder Datenbank, dürfen diese Dritten nicht zugänglich gemacht werden, soweit die Gesetzgebung nicht etwas anderes bestimmt.
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Mit der Einrichtung des Zugangs werden Benutzerkonten vergeben. Diese lauten auf natürliche Personen und dürfen nur von diesen genutzt werden.
 
-<sup>2</sup> Das Grundbuch- und Erbschaftsamt Appenzell führt ein Verzeichnis, aus dem ersichtlich ist, welche Benutzerinnen und Benutzer über welche Einsichtsrechte verfügen. Die Angaben über ausgeschiedene Benutzerinnen und Benutzer sind während mindestens zwei Jahren aufzubewahren.
+<sup>2</sup> Die für das Grundbuchwesen zuständige Stelle führt ein Verzeichnis, aus dem ersichtlich ist, welche Benutzerinnen und Benutzer über welche Einsichtsrechte verfügen. Die Angaben über ausgeschiedene Benutzerinnen und Benutzer sind während mindestens zwei Jahren aufzubewahren. \*
 
 ###### Art. 3 Erweiterter Zugriff im Abrufverfahren
 
@@ -46,8 +46,8 @@ beschliesst:
 - a) Amt für Geoinformation
 - b) Bauverwaltung Inneres Land AI
 - c) Bauverwaltung Oberegg
-- d) Betreibungs- und Konkursamt Appenzell
-- e) Betreibungsamt Oberegg
+- d) \* Betreibungs- und Konkursamt
+- e) \* …
 - f) Bodenrechtskommission
 - g) Meliorationsamt
 - h) Schätzungskommission für Bodenmehrwert
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### Art. 5 Meldung von Handänderungen
 
-<sup>1</sup> Die für das Grundbuch zuständigen Stellen melden erfolgte Handänderungen ohne Angabe des Kaufpreises an folgende Stellen:
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle meldet erfolgte Handänderungen ohne Angabe des Kaufpreises an folgende Stellen: \*
 
 - a) Amt für Geoinformation
 - b) kantonaler Ingenieur-Geometer
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### Art. 6 Meldepflicht bei Änderungen
 
-<sup>1</sup> Die zugriffsberechtigten Stellen melden dem Grundbuch- und Erbschaftsamt Appenzell umgehend Änderungen wie Austritte von Benutzerinnen und Benutzern.
+<sup>1</sup> Die zugriffsberechtigten Stellen melden der für das Grundbuchwesen zuständigen Stelle umgehend Änderungen wie Austritte von Benutzerinnen und Benutzern. \*
 
 ###### Art. 7 Publikation im Internet
 
@@ -97,10 +97,22 @@ cGS 2021-47
 |---|---|---|---|---|
 | 21.12.2021 | 01.01.2022 | Erlass | Erstfassung | 2021-47 |
 | 30.08.2022 | 30.08.2022 | Art. 4 Abs. 1, c) | eingefügt | 2022-32 |
+| 26.09.2023 | 01.06.2024 | Art. 1 Abs. 3 | geändert | 2025-16 |
+| 26.09.2023 | 01.06.2024 | Art. 2 Abs. 2 | geändert | 2025-16 |
+| 26.09.2023 | 01.06.2024 | Art. 3 Abs. 1, d) | geändert | 2025-16 |
+| 26.09.2023 | 01.06.2024 | Art. 3 Abs. 1, e) | aufgehoben | 2025-16 |
+| 26.09.2023 | 01.06.2024 | Art. 5 Abs. 1 | geändert | 2025-16 |
+| 26.09.2023 | 01.06.2024 | Art. 6 Abs. 1 | geändert | 2025-16 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.12.2021 | 01.01.2022 | Erstfassung | 2021-47 |
+| Art. 1 Abs. 3 | 26.09.2023 | 01.06.2024 | geändert | 2025-16 |
+| Art. 2 Abs. 2 | 26.09.2023 | 01.06.2024 | geändert | 2025-16 |
+| Art. 3 Abs. 1, d) | 26.09.2023 | 01.06.2024 | geändert | 2025-16 |
+| Art. 3 Abs. 1, e) | 26.09.2023 | 01.06.2024 | aufgehoben | 2025-16 |
 | Art. 4 Abs. 1, c) | 30.08.2022 | 30.08.2022 | eingefügt | 2022-32 |
+| Art. 5 Abs. 1 | 26.09.2023 | 01.06.2024 | geändert | 2025-16 |
+| Art. 6 Abs. 1 | 26.09.2023 | 01.06.2024 | geändert | 2025-16 |
