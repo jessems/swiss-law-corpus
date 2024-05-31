@@ -3,23 +3,25 @@ jurisdiction: "VS"
 number: "800.300"
 title: "Verordnung über die Versorgungsqualität und Patientensicherheit"
 lang: "fr"
-version: "2014-09-26"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.300/versions/2059/show_as_json"
+version: "2024-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.300/versions/3319/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19415"
 format: "lexwork"
 ---
 
 800.300
 
-Ordonnance<br>sur la qualité des soins et la sécurité des patients
+Ordonnance<br>sur la qualité des soins et la sécurité des patients \*
 
-du 03.09.2014 (état 26.09.2014)
+(OQSSP)
+
+du 03.09.2014 (état 01.06.2024)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les articles 40 à 48, ainsi que 90 à 91b de la loi sur la santé du 14 février 2008 (LS);
+vu les articles 41 à 44, ainsi que 78 et 85 de la loi sur la santé du 12 mars 2020 (LS);
 
-sur la proposition du Département de la santé, des affaires sociales et de la culture,
+sur la proposition du département en charge de la santé, \*
 
 ordonne:
 
@@ -29,7 +31,7 @@ ordonne:
 
 <sup>1</sup> La présente ordonnance précise la composition, les compétences et le fonctionnement de la Commission cantonale pour la sécurité des patients et la qualité des soins (ci-après: la CSPQS).
 
-<sup>2</sup> Elle précise les rôles et attributions de la CSPQS, des responsables des établissements sanitaires au sens de l’article 85 de la loi sur la santé du 14 février 2008 (ci-après: LS) et du secteur ambulatoire.
+<sup>2</sup> Elle précise les rôles et attributions de la CSPQS, des responsables des établissements sanitaires au sens de l’article 73 de la loi sur la santé (LS) et du secteur ambulatoire. \*
 
 <sup>3</sup> Elle définit les principes de la surveillance de la qualité des soins et de la sécurité des patients, notamment par la mise en place d’indicateurs.
 
@@ -53,7 +55,7 @@ ordonne:
 
 <sup>3</sup> La CSPQS peut au besoin faire appel à des experts externes.
 
-<sup>4</sup> Pour le surplus, la CSPQS s’organise elle-même de façon indépendante. Son secrétariat est assuré par l’Observatoire Valaisan de la santé (ci-après: OVS) en tant qu’activité déléguée au sens de l’article 6 LS.
+<sup>4</sup> Pour le surplus, la CSPQS s’organise elle-même de façon indépendante. Son secrétariat est assuré par l’Observatoire Valaisan de la santé (ci-après: OVS) en tant qu’activité déléguée au sens de l’article 8 LS. \*
 
 ###### Art. 5 Composition de la CSPQS
 
@@ -115,11 +117,11 @@ ordonne:
 
 ###### Art. 11 Déclaration des incidents
 
-<sup>1</sup> Chaque établissement ou institution sanitaire met en place un système de déclaration et de gestion des incidents au sens de l’article 43 LS.
+<sup>1</sup> Chaque établissement ou institution sanitaire met en place un système de déclaration et de gestion des incidents au sens de l’article 44 LS. \*
 
 <sup>2</sup> Chaque établissement et institution sanitaire adoptent des directives internes qui mettent en œuvre les principes fixés par la loi sur la santé et la présente ordonnance concernant le système de déclaration et de gestion des incidents.
 
-<sup>3</sup> Tous les incidents et les mesures correctrices sont annoncés à la CSPQS dans le cadre d’un rapport de synthèse annuel qui alimente la base de données prévue à l’article 47 LS.
+<sup>3</sup> … \*
 
 <sup>4</sup> Les incidents graves et les mesures correctrices sont annoncés sans délai au département.
 
@@ -127,7 +129,7 @@ ordonne:
 
 ###### Art. 12 Mesures disciplinaires
 
-<sup>1</sup> Les responsables des établissements et institutions sanitaires ainsi que les professionnels de la santé qui ne respectent pas les obligations découlant de la présente ordonnance sont passibles des mesures disciplinaires prévues par l'article 133 LS.
+<sup>1</sup> Les responsables des établissements et institutions sanitaires ainsi que les professionnels de la santé qui ne respectent pas les obligations découlant de la présente ordonnance sont passibles des mesures disciplinaires prévues par l'article 154 LS. \*
 
 # 5 Dispositions finales
 
@@ -146,9 +148,23 @@ RCV BO/Abl. 39/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 03.09.2014 | 26.09.2014 | Acte législatif | première version | BO/Abl. 39/2014 |
+| 05.06.2024 | 01.06.2024 | Titre de l'acte législatif | modifié | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Préambule | modifié | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 1 al. 2 | modifié | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 4 al. 4 | modifié | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 11 al. 1 | modifié | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 11 al. 3 | abrogé | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 12 al. 1 | modifié | RO/AGS 2024-061 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 03.09.2014 | 26.09.2014 | première version | BO/Abl. 39/2014 |
+| Titre de l'acte législatif | 05.06.2024 | 01.06.2024 | modifié | RO/AGS 2024-061 |
+| Préambule | 05.06.2024 | 01.06.2024 | modifié | RO/AGS 2024-061 |
+| Art. 1 al. 2 | 05.06.2024 | 01.06.2024 | modifié | RO/AGS 2024-061 |
+| Art. 4 al. 4 | 05.06.2024 | 01.06.2024 | modifié | RO/AGS 2024-061 |
+| Art. 11 al. 1 | 05.06.2024 | 01.06.2024 | modifié | RO/AGS 2024-061 |
+| Art. 11 al. 3 | 05.06.2024 | 01.06.2024 | abrogé | RO/AGS 2024-061 |
+| Art. 12 al. 1 | 05.06.2024 | 01.06.2024 | modifié | RO/AGS 2024-061 |

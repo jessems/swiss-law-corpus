@@ -3,23 +3,25 @@ jurisdiction: "VS"
 number: "800.300"
 title: "Verordnung über die Versorgungsqualität und Patientensicherheit"
 lang: "de"
-version: "2014-09-26"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.300/versions/2059/show_as_json"
+version: "2024-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.300/versions/3319/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19415"
 format: "lexwork"
 ---
 
 800.300
 
-Verordnung<br>über die Versorgungsqualität und Patientensicherheit
+Verordnung<br>über die Versorgungsqualität und Patientensicherheit \*
 
-vom 03.09.2014 (Stand 26.09.2014)
+(VVQPS)
+
+vom 03.09.2014 (Stand 01.06.2024)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Artikel 40 bis 48 sowie Artikel 90 bis 91b des Gesundheitsgesetzes vom 14. Februar 2008 (GG);
+eingesehen die Artikel 40 bis 44 sowie Artikel 78 und 85 des Gesundheitsgesetzes vom 12. März 2020 (GG);
 
-auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+auf Antrag des für die Gesundheit zuständigen Departements, \*
 
 verordnet:
 
@@ -29,7 +31,7 @@ verordnet:
 
 <sup>1</sup> Die vorliegende Verordnung regelt die Zusammensetzung, die Zuständigkeit und die Arbeitsweise der kantonalen Kommission für die Patientensicherheit und die Pflegequalität (nachfolgend: die KPSPQ).
 
-<sup>2</sup> Sie legt die Rolle und den Kompetenzbereich der KPSPQ sowie der Verantwortlichen der Krankenanstalten und -institutionen im Sinne von Artikel 85 des Gesundheitsgesetzes vom 14. Februar 2008 (nachfolgend: GG) und dem ambulanten Sektor fest.
+<sup>2</sup> Sie legt die Rolle und den Kompetenzbereich der KPSPQ sowie der Verantwortlichen der Krankenanstalten und -institutionen im Sinne von Artikel 73 des Gesundheitsgesetzes (GG) und dem ambulanten Sektor fest. \*
 
 <sup>3</sup> Sie legt die Grundsätze für die Aufsicht über die Versorgungsqualität und Patientensicherheit fest, insbesondere die Verwendung von Qualitätsindikatoren.
 
@@ -53,7 +55,7 @@ verordnet:
 
 <sup>3</sup> Die KPSPQ kann bei Bedarf externe Expertinnen und Experten hinzuziehen.
 
-<sup>4</sup> Im Übrigen organisiert sich die KPSPQ eigenständig. Das Walliser Gesundheitsobservatorium (WGO) gewährleistet im Sinne einer delegierten Tätigkeit gemäss Artikel 6 GG das Sekretariat.
+<sup>4</sup> Im Übrigen organisiert sich die KPSPQ eigenständig. Das Walliser Gesundheitsobservatorium (WGO) gewährleistet im Sinne einer delegierten Tätigkeit gemäss Artikel 8 GG das Sekretariat. \*
 
 ###### Art. 5 Zusammensetzung
 
@@ -115,11 +117,11 @@ verordnet:
 
 ###### Art. 11 Meldung von Zwischenfällen
 
-<sup>1</sup> Jede Gesundheitseinrichtung und Gesundheitsinstitution führt ein System für die Meldung und den Umgang mit Zwischenfällen nach Artikel 43 GG ein.
+<sup>1</sup> Jede Gesundheitseinrichtung und Gesundheitsinstitution führt ein System für die Meldung und den Umgang mit Zwischenfällen nach Artikel 44 GG ein. \*
 
 <sup>2</sup> Jede Gesundheitseinrichtung oder Gesundheitsinstitution muss für den Vollzug der Grundsätze des Gesundheitsgesetzes und der vorliegenden Verordnung bezüglich des Systems für die Meldung und den Umgang mit Zwischenfällen über interne Richtlinien verfügen.
 
-<sup>3</sup> Alle Zwischenfälle und Korrekturmassnahmen werden der KPSPQ im Rahmen einer jährlichen Berichts übermittelt, der in die in Artikel 47 GG vorgesehene Datenbank einfliesst.
+<sup>3</sup> … \*
 
 <sup>4</sup> Schwere Zwischenfälle und Korrekturmassnahmen werden dem Departement unverzüglich mitgeteilt.
 
@@ -127,7 +129,7 @@ verordnet:
 
 ###### Art. 12 Disziplinarmassnahmen
 
-<sup>1</sup> Gegen Gesundheitseinrichtungen, Gesundheitsinstitutionen sowie Gesundheitsfachpersonen, die die Pflichten aus der vorliegenden Verordnung nicht einhalten, können die in Artikel 133 GG vorgesehenen Disziplinarmassnahmen ergriffen werden.
+<sup>1</sup> Gegen Gesundheitseinrichtungen, Gesundheitsinstitutionen sowie Gesundheitsfachpersonen, die die Pflichten aus der vorliegenden Verordnung nicht einhalten, können die in Artikel 154 GG vorgesehenen Disziplinarmassnahmen ergriffen werden. \*
 
 # 5 Übergangs- und Schlussbestimmungen
 
@@ -146,9 +148,23 @@ CSW BO/Abl. 39/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 03.09.2014 | 26.09.2014 | Erlass | Erstfassung | BO/Abl. 39/2014 |
+| 05.06.2024 | 01.06.2024 | Erlasstitel | geändert | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Ingress | geändert | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 1 Abs. 2 | geändert | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 4 Abs. 4 | geändert | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 11 Abs. 1 | geändert | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 11 Abs. 3 | aufgehoben | RO/AGS 2024-061 |
+| 05.06.2024 | 01.06.2024 | Art. 12 Abs. 1 | geändert | RO/AGS 2024-061 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 03.09.2014 | 26.09.2014 | Erstfassung | BO/Abl. 39/2014 |
+| Erlasstitel | 05.06.2024 | 01.06.2024 | geändert | RO/AGS 2024-061 |
+| Ingress | 05.06.2024 | 01.06.2024 | geändert | RO/AGS 2024-061 |
+| Art. 1 Abs. 2 | 05.06.2024 | 01.06.2024 | geändert | RO/AGS 2024-061 |
+| Art. 4 Abs. 4 | 05.06.2024 | 01.06.2024 | geändert | RO/AGS 2024-061 |
+| Art. 11 Abs. 1 | 05.06.2024 | 01.06.2024 | geändert | RO/AGS 2024-061 |
+| Art. 11 Abs. 3 | 05.06.2024 | 01.06.2024 | aufgehoben | RO/AGS 2024-061 |
+| Art. 12 Abs. 1 | 05.06.2024 | 01.06.2024 | geändert | RO/AGS 2024-061 |
