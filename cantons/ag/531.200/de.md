@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2023-09-28"
-source: "https://www.lexfind.ch/tolv/232605/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Gewährleistung der öffentlichen Sicherheit
 (Polizeigesetz, PolG)
-Vom 6. Dezember 2005 (Stand 28. September 2023)
+Vom 6. Dezember 2005 (Stand 1. Juni 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 27 und 89 Abs. 2 lit. a der Verfassung des Kantons Aargau vom
@@ -67,15 +67,44 @@ die Unterstützung und Beratung der Behörden, Amtsstellen und Gemeinden in
 Sicherheitsfragen,
 i)
 die Aufsicht über private Sicherheitsdienste,
-k) * die Antragstellung für Ausreisebeschränkungen gemäss Art. 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom
-21. März 1997 1),
-l) * die Bewilligungen und Massnahmen gemäss Art. 13 des Konkordats über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 2),
+k) * im Anwendungsbereich des Bundesgesetzes über Massnahmen zur Wahrung
+der inneren Sicherheit (BWIS) vom 21. März 1997 1):
+1. * die Antragstellung für Massnahmen zur Verhinderung terroristischer Aktivitäten gemäss Art. 23i BWIS,
+2. * die Erstattung von Stellungnahmen zuhanden des Bundesamts für Polizei
+(fedpol) gemäss Art. 23j Abs. 1 BWIS,
+3. * der Vollzug und die Kontrolle der Melde- und Gesprächsteilnahmepflichten gemäss Art. 23k BWIS,
+4. * der Vollzug und die Kontrolle der Kontaktverbote gemäss Art. 23l
+BWIS,
+5. * der Vollzug und die Kontrolle der Ein- und Ausgrenzungen gemäss
+Art. 23m BWIS,
+6. * der Vollzug und die Kontrolle der Eingrenzungen auf eine Liegenschaft
+gemäss Art. 23o BWIS,
+7. * der Vollzug und die Kontrolle der Mobilfunklokalisierungen gemäss
+Art. 23q BWIS,
+8. * der Vollzug und die Kontrolle der elektronischen Überwachungen gemäss Art. 23q BWIS in Zusammenarbeit mit dem Amt für Justizvollzug,
+9. * die Antragstellung für Ausreisebeschränkungen gemäss Art. 24c BWIS,
+
+1)
+
+2
+
+SR 120
+
+531.200
+l) *
+
+die Bewilligungen und Massnahmen gemäss Art. 13 des Konkordats über
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 1),
 m) * die Ergreifung von beratenden und präventiven Schutzmassnahmen im Rahmen
-des Bedrohungsmanagements.
+des Bedrohungsmanagements,
+n) * im Anwendungsbereich des Bundesgesetzes über die Luftfahrt (Luftfahrtgesetz, LFG) vom 21. Dezember 1948 2):
+1.
+die Datenbearbeitung im Rahmen von Zuverlässigkeitsüberprüfungen
+gemäss Art. 108c LFG,
+2.
+die Abgabe von Empfehlungen im Rahmen von Zuverlässigkeitsüberprüfungen gemäss Art. 108d LFG.
 2 Die Kantonspolizei erfüllt im Rahmen von mehrjährigen Vereinbarungen gegen kostendeckende Entschädigung qualifizierte und definierte polizeiliche Aufgaben der Gemeinden.
-3
-Der Regierungsrat regelt das Verfahren der Bewilligungen gemäss Absatz 1 lit. l
+3 Der Regierungsrat regelt das Verfahren der Bewilligungen gemäss Absatz 1 lit. l
 durch Verordnung. *
 § 4
 Aufgaben der Gemeinden
@@ -91,19 +120,7 @@ die Überwachung und Kontrolle des ruhenden Strassenverkehrs auf dem ganzen Geme
 Gemeindestrassen ausserorts,
 d)
 verwaltungspolizeiliche Aufgaben.
-
-1)
-2)
-
-2
-
-SR 120
-SAR 533.100
-
-531.200
-3 Die Kantonspolizei kann durch Vereinbarung den einzelnen Polizeikorps der Ge-
-
-meinden kriminalpolizeiliche Aufgaben übertragen, wenn die Gemeinde die Aufgaben gemäss Absatz 2 umfassend erfüllt und die notwendigen personellen Kräfte zur
+3 Die Kantonspolizei kann durch Vereinbarung den einzelnen Polizeikorps der Gemeinden kriminalpolizeiliche Aufgaben übertragen, wenn die Gemeinde die Aufgaben gemäss Absatz 2 umfassend erfüllt und die notwendigen personellen Kräfte zur
 Verfügung stehen. *
 4 Der Grosse Rat legt den Inhalt der lokalen Sicherheit und den Katalog der übertragbaren Aufgaben abschliessend durch Dekret fest.
 § 5
@@ -111,7 +128,17 @@ Unterstützung der Gemeinden durch die Kantonspolizei
 1 Die Kantonspolizei berät die Gemeinden in Fragen der lokalen Sicherheit und leistet
 subsidiäre Unterstützung. Sie stellt die notwendige Koordination der Einsätze mit den
 Polizeikräften der Gemeinden sicher und unterstützt die Gemeinden bei deren Ausund Weiterbildung sowie bei der Materialbeschaffung.
+1)
+2)
+
+SAR 533.100
+SR 748.0
+
+3
+
+531.200
 2 Der Regierungsrat bezeichnet nach Anhörung der Gemeinden durch Verordnung die
+
 kostenpflichtigen Unterstützungsleistungen zu Gunsten der Gemeinden und bestimmt
 den kostendeckenden Verrechnungsansatz.
 § 6
@@ -134,21 +161,24 @@ die Bevölkerung, wenn öffentliche Interessen dies gebieten und keine überwieg
 schützenswerten privaten Interessen entgegenstehen.
 2 Für die Informationstätigkeit im Rahmen des Strafverfahrens gelten die Bestimmungen des Strafprozessrechts.
 
-3
-
-531.200
 1.2. Innerkantonale und überkantonale Zusammenarbeit
 § 8
 Grundsatz
 1 Die Kantonspolizei arbeitet mit den Polizeikräften der Gemeinden und mit den übrigen Sicherheitsorganen des Kantons, der anderen Kantone, des Bundes sowie des
 Auslands zusammen.
-2 Der Regierungsrat ist im Rahmen der Finanzhoheit des Grossen Rats zuständig für
+2
+Der Regierungsrat ist im Rahmen der Finanzhoheit des Grossen Rats zuständig für
 den Abschluss von Polizeiverträgen mit anderen Kantonen und mit dem Bund.
 § 9
 Innerkantonale Zusammenarbeit
 1 Soweit es die Situation erfordert, unterstützen sich die Kantonspolizei und die Polizeikräfte der Gemeinden gegenseitig. Besondere Unterstützungsleistungen können
 nach Aufwand in Rechnung gestellt werden.
-2 Zur Bewältigung ausserordentlicher Situationen kann der Regierungsrat die Kantonspolizei ermächtigen, Polizeikräfte der Gemeinden gegen Entschädigung des Aufwands in Anspruch zu nehmen.
+4
+
+531.200
+2 Zur Bewältigung ausserordentlicher Situationen kann der Regierungsrat die Kan-
+
+tonspolizei ermächtigen, Polizeikräfte der Gemeinden gegen Entschädigung des Aufwands in Anspruch zu nehmen.
 § 10
 Interkantonaler Polizeieinsatz
 1 Der Regierungsrat stellt bei Bedarf das Gesuch um polizeiliche Hilfe zu Gunsten des
@@ -156,7 +186,8 @@ Kantons. Er erteilt auf Gesuch und gegen Aufwandentschädigung die Bewilligung f
 polizeiliche Hilfe zu Gunsten anderer Kantone.
 2 In dringenden Fällen entscheidet die Polizeikommandantin oder der Polizeikommandant nach Rücksprache mit der Vorsteherin oder dem Vorsteher des zuständigen
 Departements.
-3 Bei interkantonalen Polizeieinsätzen im Aargau gilt das Recht des Einsatzortes.
+3
+Bei interkantonalen Polizeieinsätzen im Aargau gilt das Recht des Einsatzortes.
 § 11
 Amts- und Vollzugshilfe
 1 Die Kantonspolizei und die Polizeikräfte der Gemeinden leisten den Verwaltungsund Justizbehörden Amts- und Vollzugshilfe.
@@ -169,12 +200,7 @@ oder das kantonale Recht die Unentgeltlichkeit vorsehen.
 § 12
 Grundsatz
 1 Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des zuständigen Departements unterstellt. Sie wird von der Polizeikommandantin oder dem Polizeikommandanten geführt.
-4
-
-531.200
-2 Die Polizeikommandantin oder der Polizeikommandant ist zuständig für die admi-
-
-nistrative Leitung, den Einsatz sowie die Aus- und Weiterbildung der Kantonspolizei.
+2 Die Polizeikommandantin oder der Polizeikommandant ist zuständig für die administrative Leitung, den Einsatz sowie die Aus- und Weiterbildung der Kantonspolizei.
 § 12a * Zuständigkeit der Kaderangehörigen der Kantonspolizei
 1 Die Anordnung folgender Massnahmen ist Kaderangehörigen der Kantonspolizei
 vorbehalten:
@@ -186,12 +212,18 @@ c)
 präventive Observation gemäss § 35a Abs. 1,
 d)
 präventive Observation mit Überwachungsgeräten zur Standortfeststellung gemäss § 35b Abs. 1,
+
+5
+
+531.200
 e)
 präventive verdeckte Fahndung gemäss § 35c Abs. 1,
 f)
 präventive verdeckte Ermittlung gemäss § 35d Abs. 1,
 g)
 optisch-elektronische Überwachung gemäss § 36a Abs. 1,
+gbis) * automatische Fahrzeugfahndung und Verkehrsüberwachung gemäss § 36b
+Abs. 1,
 h)
 Datenabgleich gemäss § 36b Abs. 4.
 2 Der Regierungsrat bezeichnet die für die Anordnungen gemäss Absatz 1 zuständigen
@@ -201,8 +233,9 @@ polizeilichen Kaderfunktionen durch Verordnung.
 Gemeinden vorbehalten:
 a)
 Dokumentation von Einsätzen mit mobilen Bild- und Tonaufnahmegeräten gemäss § 25 Abs. 4,
-b)
-Polizeigewahrsam gemäss § 31 Abs. 1, der länger als drei Stunden dauert.
+b) * Polizeigewahrsam gemäss § 31 Abs. 1, der länger als drei Stunden dauert,
+c) * automatische Fahrzeugfahndung und Verkehrsüberwachung gemäss § 36b
+Abs. 1.
 2 Die zuständigen politischen Organe der Polizeikräfte der Gemeinden bezeichnen die
 für die Anordnungen gemäss Absatz 1 zuständigen Kaderfunktionen in einem Reglement.
 § 13
@@ -214,12 +247,11 @@ Gemeindezweckverbänden, sofern sie über die anerkannte Berufsausbildung als Po
 Zahl von Normalarbeitszeitpensen ermittelt.
 3 Den Korpsangehörigen werden entsprechend ihrer Funktion Dienstgrade zugeteilt.
 Der Regierungsrat erlässt dazu eine Verordnung.
-5
+4 Aufgaben, für die eine eingeschränkte oder keine polizeiliche Ausbildung erforderlich ist, können Angestellten mit eingeschränkter oder ohne Polizeibefugnis übertragen werden.
+
+6
 
 531.200
-4 Aufgaben, für die eine eingeschränkte oder keine polizeiliche Ausbildung erforder-
-
-lich ist, können Angestellten mit eingeschränkter oder ohne Polizeibefugnis übertragen werden.
 § 14
 Dienstrecht
 1 Für das Dienstverhältnis der Angehörigen der Kantonspolizei gelten die Bestimmungen des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
@@ -248,9 +280,9 @@ oder der Polizeikommandant. *
 
 1)
 
-6
-
 SAR 165.100
+
+7
 
 531.200
 § 18
@@ -276,6 +308,88 @@ a)
 b)
 den Betrag, den die ausgebildete Person dem abgebenden Polizeikorps bereits
 gemäss § 18 oder aufgrund einer arbeitsvertraglichen Verpflichtung zurückerstattet hat.
+§ 18b * Personensicherheitsprüfung
+a) Allgemeines
+1 Die Personensicherheitsprüfung bezweckt die Abklärung des Leumunds der Angehörigen der Kantonspolizei und der Polizeikräfte der Gemeinden.
+2 Die Kantonspolizei und die Polizeikräfte der Gemeinden können Personensicherheitsprüfungen während der Dauer des Anstellungsverhältnisses bei begründetem Anlass jederzeit durchführen.
+3
+Die Kantonspolizei und die Polizeikräfte der Gemeinden müssen zu folgenden Zeitpunkten eine Personensicherheitsprüfung durchführen:
+a)
+vor der Zulassung zur Polizeiausbildung gemäss § 17,
+b)
+vor der Anstellung als Angehörige oder Angehöriger der Kantonspolizei beziehungsweise der Polizeikräfte der Gemeinden, wenn keine Personensicherheitsprüfung gemäss Litera a durchgeführt worden ist.
+
+8
+
+531.200
+4 Die zu überprüfenden Personen müssen der Durchführung einer Personensicher-
+
+heitsprüfung gemäss den Absätzen 2 und 3 zustimmen.
+5 Die zu überprüfenden Personen sind im Rahmen einer Personensicherheitsprüfung
+gemäss den Absätzen 2 und 3 zur Mitwirkung bei der Feststellung des Sachverhalts
+verpflichtet.
+§ 18c * b) Abklärungen und Beizug von Unterlagen
+1 Folgende Abklärungen sind im Rahmen der Personensicherheitsprüfung von Polizistinnen und Polizisten sowie von Bewerberinnen und Bewerbern zur Polizeiausbildung vorzunehmen:
+a)
+Abfrage des Behördenauszugs 2 gemäss Art. 46 lit. j des Bundesgesetzes über
+das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG)
+vom 17. Juni 2016 1),
+b)
+Abfrage der polizeilichen Datenbearbeitungs- und Informationssysteme der
+Kantonspolizei gemäss den §§ 50 Abs. 1 und 51a,
+c)
+Abfrage der polizeilichen Datenbearbeitungs- und Informationssysteme des
+Bundes und anderer Kantone, soweit die Kantonspolizei zugriffsberechtigt ist,
+d)
+Einholen von Referenzen bei früheren Arbeitgebenden der zu prüfenden Person, wenn eine Personensicherheitsprüfung gemäss § 18b Abs. 3 durchgeführt
+wird.
+2 Im Rahmen der Personensicherheitsprüfung gemäss Absatz 1 haben die Polizistinnen und Polizisten sowie die Bewerberinnen und Bewerber zur Polizeiausbildung zusätzlich folgende Unterlagen beizubringen:
+a)
+Selbstdeklaration von im Behördenauszug 2 gemäss Art. 46 lit. j StReG nicht
+aufgeführten Strafurteilen und laufenden Strafverfahren,
+b)
+aktueller Auszug gemäss Art. 8a des Bundesgesetzes über Schuldbetreibung
+und Konkurs (SchKG) vom 11. April 1889 2),
+c)
+aktueller Auszug gemäss Art. 89f des Strassenverkehrsgesetzes (SVG) vom
+19. Dezember 1958 3).
+3 Im Rahmen der Personensicherheitsprüfung von weiteren Angehörigen der Kantonspolizei und der Polizeikräfte der Gemeinden haben diese Personen anstelle der
+gemäss den Absätzen 1 lit. a und 2 lit. a erforderlichen Abklärung beziehungsweise
+Unterlage folgende Unterlagen beizubringen:
+a)
+Privatauszug gemäss Art. 41 StReG,
+b)
+Selbstdeklaration von im Privatauszug gemäss Art. 41 StReG nicht aufgeführten Strafurteilen und laufenden Strafverfahren.
+4
+Die Polizeikräfte der Gemeinden sind verpflichtet, bei der Kantonspolizei einen Bericht betreffend Abfragen gemäss Absatz 1 lit. b und c einzuholen.
+
+1)
+2)
+3)
+
+SR 330
+SR 281.1
+SR 741.01
+
+9
+
+531.200
+5 Die Kantonspolizei und die Polizeikräfte der Gemeinden können mit Zustimmung
+
+der zu prüfenden Person weitere Abklärungen betreffend den Leumund vornehmen.
+Die zu prüfende Person ist zur Mitwirkung bei der Feststellung des Sachverhalts verpflichtet.
+§ 18d * c) Einsichtnahme und Berichtigung
+1 Die geprüfte Person kann Einsicht in die Unterlagen der Personensicherheitsprüfung
+nehmen und die Berichtigung falscher Daten verlangen.
+§ 18e * d) Massnahmen
+1 Ergeben sich aus der Personensicherheitsprüfung Erkenntnisse, die dem Leumund
+der geprüften Person entgegenstehen, beziehungsweise verweigert die zu prüfende
+Person die Zustimmung zur oder die Mitwirkung bei der Personensicherheitsprüfung,
+a)
+ist auf die Zulassung zur Polizeiausbildung beziehungsweise auf die Anstellung
+zu verzichten,
+b)
+können bei einem bestehenden Arbeitsverhältnis personalrechtliche Massnahmen ergriffen werden.
 
 1.4. Öffentliche Sicherheit in den Gemeinden
 § 19
@@ -289,10 +403,6 @@ c)
 durch Einkauf bei der Kantonspolizei nach Massgabe von § 3 Abs. 2.
 2 Sie können qualifizierte private Sicherheitsdienste beiziehen, soweit es sich nicht
 um die Erfüllung hoheitlicher polizeilicher Aufgaben im Sinne von § 27 Abs. 2 handelt.
-
-7
-
-531.200
 § 20
 Anforderungen an Polizeikräfte und Sicherheitsdienste
 1 Polizeikräfte der Gemeinden, die hoheitliche Aufgaben wahrnehmen, weisen eine
@@ -301,6 +411,10 @@ vom Bund anerkannte polizeiliche Grundausbildung auf und werden durch die Gemein
 unzulässig.
 3 Der Beizug privater Sicherheitsdienste durch die Gemeinden bedarf der Zustimmung durch das zuständige Departement. Dieses prüft, ob die Tätigkeit durch Private
 wahrgenommen werden darf und ob die privaten Sicherheitskräfte die gestellten Anforderungen erfüllen.
+
+10
+
+531.200
 § 21
 Einsatz von Zivilschutz und Feuerwehr
 1 Organe des Zivilschutzes und der Feuerwehr dürfen, soweit dies im Einzelfall geboten ist, subsidiär für polizeiliche Einsätze eingesetzt werden.
@@ -324,26 +438,30 @@ Zuständigkeitskonflikte
 2007 1). *
 3 Bis zum Entscheid gilt die Anweisung der Kantonspolizei.
 
-1)
-
-8
-
-SAR 271.200
-
-531.200
 2. Materielle Bestimmungen
 2.1. Grundsätze des polizeilichen Handelns
 § 25
 Aufgabenerfüllung und Dokumentationspflicht *
 1 Die Polizei erfüllt ihre Aufgaben gemäss den gesetzlichen Grundlagen, im öffentlichen Interesse und nach dem Grundsatz der Verhältnismässigkeit.
-2 Fehlen besondere gesetzliche Grundlagen, handelt die Polizei im Sinne der polizeilichen Generalklausel; sie trifft jene Massnahmen, die zur Beseitigung einer erheblichen Störung oder zur Abwehr einer unmittelbar drohenden, erheblichen Gefährdung
+
+1)
+
+SAR 271.200
+
+11
+
+531.200
+2 Fehlen besondere gesetzliche Grundlagen, handelt die Polizei im Sinne der polizei-
+
+lichen Generalklausel; sie trifft jene Massnahmen, die zur Beseitigung einer erheblichen Störung oder zur Abwehr einer unmittelbar drohenden, erheblichen Gefährdung
 der öffentlichen Sicherheit und Ordnung sowie für Mensch, Tier und Umwelt notwendig sind.
 3 Die Polizei dokumentiert ihr Handeln nachvollziehbar. *
 4 Zur Dokumentation von Einsätzen kann die Polizei mobile Bild- und Tonaufnahmegeräte verwenden. Die Aufzeichnungen sind sofort auszuwerten. Datenaufbewahrung
 und -vernichtung richten sich nach § 54. *
 § 26
 Störerprinzip
-1 Das polizeiliche Handeln richtet sich gegen
+1
+Das polizeiliche Handeln richtet sich gegen
 a)
 Personen oder Tiere, welche die öffentliche Sicherheit und Ordnung durch ihr
 Verhalten stören oder unmittelbar gefährden,
@@ -364,14 +482,12 @@ polizeilichen Massnahmen und Zwangsmitteln im Sinne der §§ 29–46, ist nicht 
 2 Hoheitliche Befugnisse übt aus, wer den betroffenen Personen ein Handeln, Unterlassen oder Dulden vorschreibt und dieses Verhalten rechtmässig durchsetzen kann.
 3 Transport, Bewachung und Betreuung von bereits festgenommenen oder inhaftierten
 Personen können an private Sicherheitsdienste delegiert werden. *
-
-9
-
-531.200
 4 Private Sicherheitsdienste, die Aufgaben gemäss Absatz 3 wahrnehmen, unterstehen
-
 der Aufsicht und dem Weisungsrecht der Kantonspolizei und sind von dieser auszubilden. *
 
+12
+
+531.200
 2.2. Polizeiliche Massnahmen, polizeilicher Zwang und
 Bedrohungsmanagement *
 § 28
@@ -400,10 +516,6 @@ b) * Anhaltspunkte bestehen, dass die Personen unrichtige Angaben machen.
 c) * …
 4 Die notwendigen Abklärungen sind rasch vorzunehmen. Die angehaltenen Personen
 müssen nach erfolgter Abklärung unverzüglich, spätestens aber nach 5 Stunden, entlassen werden.
-
-10
-
-531.200
 § 30
 Vorladung und Vorführung
 1 Die Polizei kann Personen schriftlich oder mündlich und unter Angabe des Zwecks
@@ -411,7 +523,11 @@ vorladen, wenn dies für die Durchführung einer Befragung oder einer erkennungs
 2 Leistet die Person der Vorladung ohne hinreichenden Grund keine Folge, kann die
 Polizei sie vorführen. In der Vorladung muss auf die Möglichkeit der Vorführung
 hingewiesen werden.
+13
+
+531.200
 3 Die Vorführung kann ohne vorherige Vorladung angeordnet werden, wenn Gefahr
+
 im Verzug ist und befürchtet werden muss, dass der Vorladung nicht Folge geleistet
 wird.
 § 31
@@ -434,10 +550,6 @@ Sicherung oder Fortsetzung der Massnahme erforderlich ist. *
 Befragung
 1 Die Polizei kann Personen befragen, soweit dies zur Erfüllung einer polizeilichen
 Aufgabe von Bedeutung ist.
-
-11
-
-531.200
 § 33
 Ausschreibung
 1 Die Polizei kann Personen mit unbekanntem Aufenthaltsort ausschreiben, wenn
@@ -449,9 +561,14 @@ c) * sie aus einer Anstalt oder Einrichtung entwichen sind, in der sie sich aus 
 cbis) * sie sich einer strafrechtlichen oder zivilrechtlichen Massnahme entziehen,
 d) * sie vermisst werden,
 e) * ihnen ein amtliches Dokument polizeilich zugestellt werden muss.
-1bis Die Polizei kann Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container gemäss den Bestimmungen der Verordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) vom
-8. März 2013 1) zur verdeckten Registrierung und gezielten Kontrolle im Schengener
-Informationssystem ausschreiben. *
+
+14
+
+531.200
+1bis Die Polizei kann Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Con-
+
+tainer gemäss den Bestimmungen der Verordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung) vom
+8. März 2013 1) zur verdeckten Registrierung, zur gezielten Kontrolle und zur Ermittlungsanfrage im Schengener Informationssystem ausschreiben. *
 2 Die Ausschreibung wird von Amtes wegen oder auf Antrag widerrufen, sobald der
 Grund dafür weggefallen ist.
 § 33a * Fahndung nach entwichenen oder vermissten Personen
@@ -473,21 +590,20 @@ die Überwachung des Post- und Fernmeldeverkehrs ausserhalb eines Strafverfahren
 2 Als vermisst gilt eine Person, deren Aufenthalt unbekannt oder unverhältnismässig
 schwer zu ermitteln ist und bei der begründete Anhaltspunkte für eine Gefährdung
 ihrer Gesundheit oder ihres Lebens bestehen.
+3 Daten gemäss Absatz 1 lit. e dürfen bei Drittpersonen nur erhoben werden, wenn
+konkreter Verdacht besteht, dass sie eine entwichene oder vermisste Person finanziell
+unterstützen.
+4 Die Massnahmen gemäss Absatz 1 lit. b–f bedürfen der Genehmigung des Zwangsmassnahmengerichts.
 
 1)
 2)
 
-12
-
 SR 362.0
 SR 780.1
 
-531.200
-3 Daten gemäss Absatz 1 lit. e dürfen bei Drittpersonen nur erhoben werden, wenn
+15
 
-konkreter Verdacht besteht, dass sie eine entwichene oder vermisste Person finanziell
-unterstützen.
-4 Die Massnahmen gemäss Absatz 1 lit. b–f bedürfen der Genehmigung des Zwangsmassnahmengerichts.
+531.200
 § 34
 Wegweisung und Fernhaltung; Allgemeines *
 1 Die Polizei kann Personen von einem bestimmten Gebiet wegweisen oder fernhalten, wenn *
@@ -515,19 +631,18 @@ gemeinsamen Haushalts dringend verdächtigt werden oder die mit Gewaltanwendung
 drohen, den Aufenthalt in den gemeinsam bewohnten Räumlichkeiten und deren unmittelbaren Umgebung vorübergehend verbieten und die zur Durchsetzung des Verbots erforderlichen Massnahmen treffen. Die betroffenen Personen sind vor der Anordnung anzuhören, soweit dies möglich ist.
 2 Die Wegweisung und Fernhaltung bei häuslicher Gewalt wird durch Verfügung eröffnet und dauert bis zu einem richterlichen Entscheid über eine Schutzmassnahme,
 längstens aber 20 Tage.
-
-13
-
-531.200
 § 34b * Kontakt- und Annäherungsverbot
-1 Die Polizei kann gegenüber einer Person, die einer anderen Person wiederholt nachstellt, sie belästigt oder bedroht, ein Kontakt- oder Annäherungsverbot aussprechen.
+1
+Die Polizei kann gegenüber einer Person, die einer anderen Person wiederholt nachstellt, sie belästigt oder bedroht, ein Kontakt- oder Annäherungsverbot aussprechen.
 2 Ein Kontakt- und Annäherungsverbot darf nur so lange dauern, als dies zum Schutz
 der betroffenen Rechtsgüter erforderlich ist, längstens aber drei Monate. Dauert es
 länger als 24 Stunden, ist die Massnahme durch Verfügung zu eröffnen.
 § 35 *
+16
 
 …*
 
+531.200
 § 35a * Präventive Observation; Allgemeines
 1 Die Kantonspolizei kann zur Verhinderung und Erkennung von Verbrechen und
 Vergehen sowie zur Gefahrenabwehr Personen an öffentlichen oder allgemein zugänglichen Orten präventiv observieren, wenn
@@ -540,8 +655,7 @@ die polizeilichen Vorermittlungen sonst aussichtslos wären oder unverhältnism�
 3 Die präventive Observation von Vorgängen und Einrichtungen, die der geschützten
 Privatsphäre zuzurechnen sind, ist unzulässig. Entsprechende Bild- und Tonaufnahmen, die aus technischen Gründen nicht verhindert werden können, sind umgehend
 zu vernichten.
-4
-Hat eine präventive Observation 30 Tage gedauert, bedarf die Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht.
+4 Hat eine präventive Observation 30 Tage gedauert, bedarf die Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht.
 5 Die Kantonspolizei bringt den Antrag auf Genehmigung gemäss Absatz 4 der Oberstaatsanwaltschaft beziehungsweise bei Minderjährigen der Jugendanwaltschaft zur
 Kenntnis.
 6 Das Zwangsmassnahmengericht bringt den Genehmigungsentscheid gemäss Absatz
@@ -554,7 +668,7 @@ b)
 der Aufschub oder die Unterlassung zum Schutz überwiegender öffentlicher
 oder privater Interessen notwendig ist.
 
-14
+17
 
 531.200
 § 35b * Präventive Observation mit Überwachungsgeräten zur Standortfeststellung
@@ -596,9 +710,9 @@ Vorermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert
 würden.
 1)
 
-SR 312.0
+18
 
-15
+SR 312.0
 
 531.200
 2 Als verdeckte Fahnderinnen und Fahnder können Angehörige schweizerischer oder
@@ -643,7 +757,7 @@ durch das Zwangsmassnahmengericht. Vorbehältlich der Absätze 6 und 7 gilt für
 Verfahren Art. 289 StPO sinngemäss, wobei die Einholung der Genehmigung der
 Kantonspolizei obliegt.
 
-16
+19
 
 531.200
 6 Die Kantonspolizei bringt den Antrag auf Genehmigung gemäss Absatz 5 der Ober-
@@ -679,7 +793,7 @@ von Dritten zugreifen.
 2 Die Überwachung mit Bildaufnahmegeräten von Vorgängen und Einrichtungen, die
 der geschützten Privatsphäre zuzurechnen sind, ist unzulässig. Entsprechende Bildaufnahmen, die aus technischen Gründen nicht verhindert werden können, sind umgehend zu vernichten.
 
-17
+20
 
 531.200
 3 Vor der Anordnung einer Überwachung gemäss Absatz 1 ist eine Datenschutz-Fol-
@@ -732,9 +846,9 @@ g)
 weitere wissenschaftlich anerkannte Methoden.
 1)
 
-18
-
 SAR 150.700
+
+21
 
 531.200
 § 38
@@ -774,7 +888,7 @@ in Gewahrsam genommen werden darf.
 3 Die Durchsuchung wird soweit möglich in Anwesenheit jener Personen durchgeführt, welche die Sachherrschaft ausüben. Sind diese Personen abwesend, muss eine
 Ersatzperson beigezogen werden.
 
-19
+22
 
 531.200
 § 40
@@ -825,7 +939,7 @@ Sache verwertet und die Kosten vom Erlös in Abzug gebracht werden.
 § 43a * Berichterstattung *
 1 Die Kantonspolizei und die Polizeikräfte der Gemeinden erstatten dem Regierungsrat regelmässig Bericht über die durch sie angeordneten polizeilichen Massnahmen.
 2 Der Regierungsrat regelt die Einzelheiten der Berichterstattung durch Verordnung.
-20
+23
 
 531.200
 2.2.2. Polizeilicher Zwang
@@ -834,7 +948,8 @@ Unmittelbarer Zwang
 1 Die Polizei kann zur Erfüllung ihrer Aufgaben unmittelbaren Zwang gegen Personen
 oder Sachen ausüben und geeignete Hilfsmittel einsetzen.
 2 Der Ausübung des unmittelbaren Zwangs hat eine Androhung vorauszugehen. Die
-Androhung kann unterbleiben, wenn die Abwehr der Gefahr oder der Zweck der Massnahme dadurch vereitelt würde.
+Androhung kann unterbleiben, wenn die Abwehr der Gefahr oder der Zweck der
+Massnahme dadurch vereitelt würde.
 § 45
 Fesselung
 1 Die Polizei darf Personen fesseln, wenn sie polizeilich angehalten, in polizeilichem
@@ -869,7 +984,7 @@ zur Verhinderung einer unmittelbar drohenden schweren Straftat.
 und die Umstände es zulassen. Ein Warnschuss darf nur abgegeben werden, wenn die
 Umstände die Wirkung eines Warnrufs vereiteln.
 3 Der durch den Gebrauch der Waffe verletzten Person ist die nötige Hilfe zu leisten.
-21
+24
 
 531.200
 4 Über den Gebrauch der Waffe ist der zuständigen Polizeikommandantin beziehungs-
@@ -909,9 +1024,9 @@ der Polizei Gefährdungsmeldungen betreffend Personen erstatten, bei denen eine 
 
 1)
 
-22
-
 SAR 301.100
+
+25
 
 531.200
 3 Die Polizei prüft die Meldungen gemäss den Absätzen 1 und 2 und ergreift die not-
@@ -942,9 +1057,9 @@ teilt dem Zwangsmassnahmengericht die Aufhebung einer Massnahme gemäss Absatz 2
 
 1)
 
-SR 311.0
+26
 
-23
+SR 311.0
 
 531.200
 2.2.3. Strafbestimmungen
@@ -983,7 +1098,7 @@ Verwaltungsgericht ihre Stellungnahme mit den Verfahrensakten innert drei Werkta
 3 Die Beschwerde hat unter Vorbehalt anderweitiger Anordnungen keine aufschiebende Wirkung.
 4 Auf die Erhebung eines Kostenvorschusses wird verzichtet.
 5 Es gelten keine Rechtsstillstandsfristen.
-24
+27
 
 531.200
 6 Im Übrigen richtet sich das Verfahren nach den Bestimmungen des VRPG.
@@ -1027,9 +1142,9 @@ Strafprozessordnung (EG StPO) vom 16. März 2010 1). *
 halten.
 1)
 
-SAR 251.200
+28
 
-25
+SAR 251.200
 
 531.200
 3 Der Regierungsrat regelt die in den Datenbearbeitungs- und Informationssystemen
@@ -1066,7 +1181,7 @@ gewährleistet.
 2 Die Auskunft darf nur verweigert werden, wenn dies auf Grund eines überwiegenden
 öffentlichen oder privaten Interesses erforderlich ist und eine eingeschränkte Bekanntgabe nicht möglich oder nicht zumutbar ist.
 
-26
+29
 
 531.200
 § 53
@@ -1109,7 +1224,7 @@ Verantwortlichkeit
 4 Die Gemeinde haftet für Schädigungen durch Einsätze von beauftragten privaten
 Sicherheitsdiensten sowie von Organen des Zivilschutzes und der Feuerwehr für die
 Gewährleistung der lokalen Sicherheit.
-27
+30
 
 531.200
 5 Personen, die den Polizeiorganen Hilfe geleistet haben und dabei Schaden erleiden,
@@ -1156,7 +1271,7 @@ Verhältnis zur Polizei
 1 Private Sicherheitskräfte verfügen vorbehältlich § 27 Abs. 3 über keine hoheitlichen
 Befugnisse. *
 
-28
+31
 
 531.200
 2 Sie sind bei gemeinsamen Einsätzen zur zumutbaren Zusammenarbeit mit der Poli-
@@ -1192,7 +1307,7 @@ Rechts erhalten, die nicht gewinnorientiert sind und deren regelmässige Aktivit
 im Kanton Aargau Schutz bedürfen.
 5 Im Rahmen der Gesuchstellung haben die Organisationen ihre Finanzen vollumfänglich offen zu legen. Ausgeschlossen sind finanzielle Unterstützungen für Organisationen, die unter massgeblichem Einfluss anderer Staaten, ausländischer Organisationen oder Personen stehen.
 
-29
+32
 
 531.200
 4. Schlussbestimmungen *
@@ -1232,8 +1347,6 @@ SCHMID
 
 4)
 
-30
-
 AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
 AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000
 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
@@ -1241,15 +1354,17 @@ AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 
 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
 AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
 
+33
+
 531.200
 Angenommen in der Volksabstimmung vom 21. Mai 2006 zusammen mit der Volksinitiative «Mehr Sicherheit für alle!»
 Inkrafttreten: 1. Januar 2007 1)
 
 1)
 
-RRB vom 3. Mai 2006
+34
 
-31
+RRB vom 3. Mai 2006
 
 531.200
 Änderungstabelle - Nach Beschluss
@@ -1319,8 +1434,6 @@ Beschluss
 08.12.2020
 08.12.2020
 
-32
-
 Inkrafttreten
 01.01.2009
 01.01.2009
@@ -1551,784 +1664,6 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-
-531.200
-Beschluss
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-
-Inkrafttreten
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.01.2022
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-
-Element
-§ 31 Abs. 1, lit. a)
-§ 31 Abs. 1, lit. b)
-§ 31 Abs. 1, lit. c)
-§ 31 Abs. 1, lit. d)
-§ 31 Abs. 1, lit. e)
-§ 31 Abs. 2
-§ 31 Abs. 2bis
-§ 31 Abs. 3
-§ 31 Abs. 4
-§ 31 Abs. 5
-§ 31 Abs. 6
-§ 33 Abs. 1, lit. c)
-§ 33 Abs. 1, lit. cbis)
-§ 33 Abs. 1, lit. d)
-§ 33 Abs. 1, lit. e)
-§ 33 Abs. 1bis
-§ 33a
-§ 34
-§ 34 Abs. 1
-§ 34 Abs. 1, lit. a)
-§ 34 Abs. 1, lit. b)
-§ 34 Abs. 1, lit. c)
-§ 34 Abs. 1, lit. d)
-§ 34 Abs. 1, lit. e)
-§ 34 Abs. 1bis
-§ 34 Abs. 1ter
-§ 34 Abs. 1quater
-§ 34 Abs. 1quinquies
-§ 34 Abs. 2
-§ 34 Abs. 3
-§ 34a
-§ 34b
-§ 35
-§ 35a
-§ 35b
-§ 35c
-§ 35d
-§ 35e
-§ 36a
-§ 36b
-§ 38 Abs. 1
-§ 38 Abs. 1, lit. c)
-§ 38 Abs. 1, lit. d)
-§ 38 Abs. 1, lit. e)
-§ 38 Abs. 3
-§ 39 Abs. 1, lit. c)
-§ 39 Abs. 1, lit. d)
-§ 40 Abs. 1
-§ 40 Abs. 1, lit. c)
-§ 40 Abs. 1, lit. d)
-§ 43a
-§ 43a
-§ 45 Abs. 1
-§ 45 Abs. 1, lit. a)
-§ 45 Abs. 1, lit. b)
-§ 45 Abs. 1, lit. c)
-§ 45 Abs. 2
-Titel 2.2.2bis
-§ 46a
-§ 46b
-§ 46c
-§ 46d
-§ 46e
-§ 47 Abs. 1
-§ 47a
-§ 48a
-§ 48b
-
-Änderung
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-
-33
-
-531.200
-Beschluss
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-28.09.2023
-28.09.2023
-
-34
-
-Inkrafttreten
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-28.09.2023
-28.09.2023
-
-Element
-§ 48bis
-§ 50
-§ 50 Abs. 1
-§ 50 Abs. 1bis
-§ 50 Abs. 1ter
-§ 50 Abs. 3
-§ 51 Abs. 2
-§ 51 Abs. 2ter
-§ 51a
-§ 54a Abs. 2, lit. b)
-§ 59 Abs. 1
-Titel 3bis
-§ 61a
-Titel 4.
-§ 65
-§ 35c Abs. 8
-§ 36b Abs. 2, lit. a)
-
-Änderung
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-
-AGS Fundstelle
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2023/09-06
-2023/09-06
-
-531.200
-Änderungstabelle - Nach Paragraph
-Element
-§ 2 Abs. 4
-§ 3 Abs. 1, lit. b)
-§ 3 Abs. 1, lit. k)
-§ 3 Abs. 1, lit. k)
-§ 3 Abs. 1, lit. l)
-§ 3 Abs. 1, lit. l)
-§ 3 Abs. 1, lit. m)
-§ 3 Abs. 3
-§ 4 Abs. 3
-§ 6 Abs. 1
-§ 6 Abs. 1bis
-§ 7a
-Titel 1.3.
-§ 12a
-§ 12b
-§ 16
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 17
-§ 17 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 18
-§ 18 Abs. 1
-§ 18 Abs. 1, lit. a)
-§ 18 Abs. 1, lit. b)
-§ 18 Abs. 1, lit. c)
-§ 18 Abs. 2
-§ 18a
-§ 23 Abs. 2
-§ 24 Abs. 2
-§ 25
-§ 25 Abs. 3
-§ 25 Abs. 4
-§ 27 Abs. 3
-§ 27 Abs. 4
-Titel 2.2.
-§ 28 Abs. 1
-§ 28a
-§ 29 Abs. 1
-§ 29 Abs. 3
-§ 29 Abs. 3, lit. b)
-§ 29 Abs. 3, lit. c)
-§ 31 Abs. 1
-§ 31 Abs. 1, lit. a)
-§ 31 Abs. 1, lit. b)
-§ 31 Abs. 1, lit. c)
-§ 31 Abs. 1, lit. d)
-§ 31 Abs. 1, lit. e)
-§ 31 Abs. 2
-§ 31 Abs. 2bis
-§ 31 Abs. 3
-§ 31 Abs. 4
-§ 31 Abs. 5
-§ 31 Abs. 6
-§ 33 Abs. 1, lit. c)
-§ 33 Abs. 1, lit. cbis)
-§ 33 Abs. 1, lit. d)
-§ 33 Abs. 1, lit. e)
-§ 33 Abs. 1bis
-§ 33a
-§ 34
-§ 34 Abs. 1
-§ 34 Abs. 1, lit. a)
-
-Beschluss
-16.03.2010
-08.12.2020
-30.06.2009
-05.03.2013
-05.03.2013
-08.12.2020
-08.12.2020
-05.03.2013
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-06.12.2011
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-04.12.2007
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-
-Inkrafttreten
-01.01.2011
-01.07.2021
-01.01.2010
-01.07.2013
-01.07.2013
-01.07.2021
-01.07.2021
-01.07.2013
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.01.2013
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.01.2009
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-
-AGS Fundstelle
-2010/5-03
-2021/07-03
-2009 S. 314
-2013/3-04
-2013/3-04
-2021/07-03
-2021/07-03
-2013/3-04
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2012/6-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2008 S. 367
 2021/07-03
 2021/07-03
 2021/07-03
@@ -2366,7 +1701,907 @@ AGS Fundstelle
 35
 
 531.200
+Beschluss
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+
+36
+
+Inkrafttreten
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.01.2022
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
 Element
+§ 31 Abs. 1, lit. a)
+§ 31 Abs. 1, lit. b)
+§ 31 Abs. 1, lit. c)
+§ 31 Abs. 1, lit. d)
+§ 31 Abs. 1, lit. e)
+§ 31 Abs. 2
+§ 31 Abs. 2bis
+§ 31 Abs. 3
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 31 Abs. 6
+§ 33 Abs. 1, lit. c)
+§ 33 Abs. 1, lit. cbis)
+§ 33 Abs. 1, lit. d)
+§ 33 Abs. 1, lit. e)
+§ 33 Abs. 1bis
+§ 33a
+§ 34
+§ 34 Abs. 1
+§ 34 Abs. 1, lit. a)
+§ 34 Abs. 1, lit. b)
+§ 34 Abs. 1, lit. c)
+§ 34 Abs. 1, lit. d)
+§ 34 Abs. 1, lit. e)
+§ 34 Abs. 1bis
+§ 34 Abs. 1ter
+§ 34 Abs. 1quater
+§ 34 Abs. 1quinquies
+§ 34 Abs. 2
+§ 34 Abs. 3
+§ 34a
+§ 34b
+§ 35
+§ 35a
+§ 35b
+§ 35c
+§ 35d
+§ 35e
+§ 36a
+§ 36b
+§ 38 Abs. 1
+§ 38 Abs. 1, lit. c)
+§ 38 Abs. 1, lit. d)
+§ 38 Abs. 1, lit. e)
+§ 38 Abs. 3
+§ 39 Abs. 1, lit. c)
+§ 39 Abs. 1, lit. d)
+§ 40 Abs. 1
+§ 40 Abs. 1, lit. c)
+§ 40 Abs. 1, lit. d)
+§ 43a
+§ 43a
+§ 45 Abs. 1
+§ 45 Abs. 1, lit. a)
+§ 45 Abs. 1, lit. b)
+§ 45 Abs. 1, lit. c)
+§ 45 Abs. 2
+Titel 2.2.2bis
+§ 46a
+§ 46b
+§ 46c
+§ 46d
+§ 46e
+§ 47 Abs. 1
+§ 47a
+§ 48a
+§ 48b
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+
+531.200
+Beschluss
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+28.09.2023
+28.09.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+
+Inkrafttreten
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+28.09.2023
+28.09.2023
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+
+Element
+§ 48bis
+§ 50
+§ 50 Abs. 1
+§ 50 Abs. 1bis
+§ 50 Abs. 1ter
+§ 50 Abs. 3
+§ 51 Abs. 2
+§ 51 Abs. 2ter
+§ 51a
+§ 54a Abs. 2, lit. b)
+§ 59 Abs. 1
+Titel 3bis
+§ 61a
+Titel 4.
+§ 65
+§ 35c Abs. 8
+§ 36b Abs. 2, lit. a)
+§ 3 Abs. 1, lit. k)
+§ 3 Abs. 1, lit. k), 1.
+§ 3 Abs. 1, lit. k), 2.
+§ 3 Abs. 1, lit. k), 3.
+§ 3 Abs. 1, lit. k), 4.
+§ 3 Abs. 1, lit. k), 5.
+§ 3 Abs. 1, lit. k), 6.
+§ 3 Abs. 1, lit. k), 7.
+§ 3 Abs. 1, lit. k), 8.
+§ 3 Abs. 1, lit. k), 9.
+§ 3 Abs. 1, lit. m)
+§ 3 Abs. 1, lit. n)
+§ 12a Abs. 1, lit. gbis)
+§ 12b Abs. 1, lit. b)
+§ 12b Abs. 1, lit. c)
+§ 18b
+§ 18c
+§ 18d
+§ 18e
+§ 33 Abs. 1bis
+
+Änderung
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+AGS Fundstelle
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2023/09-06
+2023/09-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+
+37
+
+531.200
+Änderungstabelle - Nach Paragraph
+Element
+§ 2 Abs. 4
+§ 3 Abs. 1, lit. b)
+§ 3 Abs. 1, lit. k)
+§ 3 Abs. 1, lit. k)
+§ 3 Abs. 1, lit. k)
+§ 3 Abs. 1, lit. k), 1.
+§ 3 Abs. 1, lit. k), 2.
+§ 3 Abs. 1, lit. k), 3.
+§ 3 Abs. 1, lit. k), 4.
+§ 3 Abs. 1, lit. k), 5.
+§ 3 Abs. 1, lit. k), 6.
+§ 3 Abs. 1, lit. k), 7.
+§ 3 Abs. 1, lit. k), 8.
+§ 3 Abs. 1, lit. k), 9.
+§ 3 Abs. 1, lit. l)
+§ 3 Abs. 1, lit. l)
+§ 3 Abs. 1, lit. m)
+§ 3 Abs. 1, lit. m)
+§ 3 Abs. 1, lit. n)
+§ 3 Abs. 3
+§ 4 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 7a
+Titel 1.3.
+§ 12a
+§ 12a Abs. 1, lit. gbis)
+§ 12b
+§ 12b Abs. 1, lit. b)
+§ 12b Abs. 1, lit. c)
+§ 16
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 1, lit. a)
+§ 18 Abs. 1, lit. b)
+§ 18 Abs. 1, lit. c)
+§ 18 Abs. 2
+§ 18a
+§ 18b
+§ 18c
+§ 18d
+§ 18e
+§ 23 Abs. 2
+§ 24 Abs. 2
+§ 25
+§ 25 Abs. 3
+§ 25 Abs. 4
+§ 27 Abs. 3
+§ 27 Abs. 4
+Titel 2.2.
+§ 28 Abs. 1
+§ 28a
+§ 29 Abs. 1
+§ 29 Abs. 3
+§ 29 Abs. 3, lit. b)
+§ 29 Abs. 3, lit. c)
+§ 31 Abs. 1
+§ 31 Abs. 1, lit. a)
+
+38
+
+Beschluss
+16.03.2010
+08.12.2020
+30.06.2009
+05.03.2013
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+05.03.2013
+08.12.2020
+08.12.2020
+12.12.2023
+12.12.2023
+05.03.2013
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+12.12.2023
+08.12.2020
+12.12.2023
+12.12.2023
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+06.12.2011
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+08.12.2020
+04.12.2007
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+
+Inkrafttreten
+01.01.2011
+01.07.2021
+01.01.2010
+01.07.2013
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.07.2013
+01.07.2021
+01.07.2021
+01.06.2024
+01.06.2024
+01.07.2013
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.06.2024
+01.07.2021
+01.06.2024
+01.06.2024
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.01.2013
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.07.2021
+01.01.2009
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+AGS Fundstelle
+2010/5-03
+2021/07-03
+2009 S. 314
+2013/3-04
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2013/3-04
+2021/07-03
+2021/07-03
+2024/03-06
+2024/03-06
+2013/3-04
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2024/03-06
+2021/07-03
+2024/03-06
+2024/03-06
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2012/6-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2021/07-03
+2008 S. 367
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+
+531.200
+Element
+§ 31 Abs. 1, lit. b)
+§ 31 Abs. 1, lit. c)
+§ 31 Abs. 1, lit. d)
+§ 31 Abs. 1, lit. e)
+§ 31 Abs. 2
+§ 31 Abs. 2bis
+§ 31 Abs. 3
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 31 Abs. 6
+§ 33 Abs. 1, lit. c)
+§ 33 Abs. 1, lit. cbis)
+§ 33 Abs. 1, lit. d)
+§ 33 Abs. 1, lit. e)
+§ 33 Abs. 1bis
+§ 33 Abs. 1bis
+§ 33a
+§ 34
+§ 34 Abs. 1
+§ 34 Abs. 1, lit. a)
 § 34 Abs. 1, lit. b)
 § 34 Abs. 1, lit. c)
 § 34 Abs. 1, lit. d)
@@ -2414,28 +2649,6 @@ Titel 2.2.2bis
 § 46b
 § 46c
 § 46d
-§ 46e
-§ 47 Abs. 1
-§ 47a
-§ 48
-§ 48 Abs. 1bis
-§ 48 Abs. 2
-§ 48a
-§ 48b
-§ 48bis
-§ 48bis
-§ 48bis Abs. 1
-§ 48bis Abs. 1
-§ 49 Abs. 1
-§ 50
-§ 50 Abs. 1
-§ 50 Abs. 1bis
-§ 50 Abs. 1bis
-§ 50 Abs. 1ter
-§ 50 Abs. 3
-§ 50 Abs. 3
-
-36
 
 Beschluss
 08.12.2020
@@ -2450,6 +2663,26 @@ Beschluss
 08.12.2020
 08.12.2020
 08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+12.12.2023
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
 16.03.2010
 08.12.2020
 16.03.2010
@@ -2484,29 +2717,29 @@ Beschluss
 08.12.2020
 08.12.2020
 08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-30.06.2009
-05.03.2013
-04.12.2007
-08.12.2020
-08.12.2020
-30.06.2009
-08.12.2020
-06.12.2011
-05.03.2013
-09.01.2018
-08.12.2020
-08.12.2020
-09.01.2018
-08.12.2020
-08.12.2020
-09.01.2018
 08.12.2020
 
 Inkrafttreten
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.06.2024
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2554,6 +2787,229 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2024/03-06
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2010/5-03
+2021/07-03
+2010/5-03
+2010/5-03
+2021/07-03
+2021/07-03
+2021/07-03
+2023/09-06
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2023/09-06
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+2021/07-03
+
+39
+
+531.200
+Element
+§ 46e
+§ 47 Abs. 1
+§ 47a
+§ 48
+§ 48 Abs. 1bis
+§ 48 Abs. 2
+§ 48a
+§ 48b
+§ 48bis
+§ 48bis
+§ 48bis Abs. 1
+§ 48bis Abs. 1
+§ 49 Abs. 1
+§ 50
+§ 50 Abs. 1
+§ 50 Abs. 1bis
+§ 50 Abs. 1bis
+§ 50 Abs. 1ter
+§ 50 Abs. 3
+§ 50 Abs. 3
+§ 50a
+§ 51 Abs. 2
+§ 51 Abs. 2
+§ 51 Abs. 2bis
+§ 51 Abs. 2ter
+§ 51a
+§ 54 Abs. 3
+§ 54a
+§ 54a Abs. 2, lit. b)
+§ 56 Abs. 1
+§ 56 Abs. 2
+§ 56 Abs. 3
+§ 59 Abs. 1
+Titel 3bis
+§ 61a
+Titel 4.
+§ 65
+
+40
+
+Beschluss
+08.12.2020
+08.12.2020
+08.12.2020
+30.06.2009
+05.03.2013
+04.12.2007
+08.12.2020
+08.12.2020
+30.06.2009
+08.12.2020
+06.12.2011
+05.03.2013
+09.01.2018
+08.12.2020
+08.12.2020
+09.01.2018
+08.12.2020
+08.12.2020
+09.01.2018
+08.12.2020
+09.01.2018
+09.01.2018
+08.12.2020
+08.01.2008
+08.12.2020
+08.12.2020
+09.01.2018
+09.01.2018
+08.12.2020
+24.03.2009
+24.03.2009
+24.03.2009
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+
+Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2574,185 +3030,6 @@ Inkrafttreten
 01.07.2021
 01.08.2018
 01.07.2021
-
-Änderung
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-
-AGS Fundstelle
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2010/5-03
-2021/07-03
-2010/5-03
-2010/5-03
-2021/07-03
-2021/07-03
-2021/07-03
-2023/09-06
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2023/09-06
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2021/07-03
-2009 S. 314
-2013/3-04
-2008 S. 367
-2021/07-03
-2021/07-03
-2009 S. 314
-2021/07-03
-2012/5-02
-2013/3-04
-2018/4-10
-2021/07-03
-2021/07-03
-2018/4-10
-2021/07-03
-2021/07-03
-2018/4-10
-2021/07-03
-
-531.200
-Element
-§ 50a
-§ 51 Abs. 2
-§ 51 Abs. 2
-§ 51 Abs. 2bis
-§ 51 Abs. 2ter
-§ 51a
-§ 54 Abs. 3
-§ 54a
-§ 54a Abs. 2, lit. b)
-§ 56 Abs. 1
-§ 56 Abs. 2
-§ 56 Abs. 3
-§ 59 Abs. 1
-Titel 3bis
-§ 61a
-Titel 4.
-§ 65
-
-Beschluss
-09.01.2018
-09.01.2018
-08.12.2020
-08.01.2008
-08.12.2020
-08.12.2020
-09.01.2018
-09.01.2018
-08.12.2020
-24.03.2009
-24.03.2009
-24.03.2009
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-
-Inkrafttreten
 01.08.2018
 01.08.2018
 01.07.2021
@@ -2774,6 +3051,26 @@ Inkrafttreten
 Änderung
 eingefügt
 geändert
+eingefügt
+Titel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -2791,6 +3088,26 @@ geändert
 aufgehoben
 
 AGS Fundstelle
+2021/07-03
+2021/07-03
+2021/07-03
+2009 S. 314
+2013/3-04
+2008 S. 367
+2021/07-03
+2021/07-03
+2009 S. 314
+2021/07-03
+2012/5-02
+2013/3-04
+2018/4-10
+2021/07-03
+2021/07-03
+2018/4-10
+2021/07-03
+2021/07-03
+2018/4-10
+2021/07-03
 2018/4-10
 2018/4-10
 2021/07-03
@@ -2808,5 +3125,3 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 2021/07-03
-
-37
