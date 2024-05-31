@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.111"
 title: "Verordnung über die Jagdvorschriften"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.111/versions/2400/show_as_json"
+version: "2024-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.111/versions/3636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17277"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Jagdvorschriften
 
-vom 31.03.2016 (Stand 01.06.2018)
+vom 31.03.2016 (Stand 01.06.2024)
 
 Das Volkswirtschaftsdepartement des Kantons St.Gallen
 
@@ -33,25 +33,27 @@ als Verordnung:[^3]
 - b) Schneehase;
 - c) Schneehuhn;
 - d) Waldschnepfe;
-- e) alle Wildenten, ausser der Stock-, Krick-, Tafel- und Reiherente.
+- e)\* in Federwildschongebieten Haubentaucher und Blässhuhn sowie alle Wildenten.
 
 ###### Art. 2 Jagd- und Schonzeiten
 
 <sup>1</sup> Es gelten folgende Jagdzeiten:
 
-- a) Rotwild: 15. August bis 15. Dezember;
-- b) Rehbock, Schmalreh, nicht tragende und nicht führende Rehgeiss: 1. Mai bis 15. Dezember;
-- c) führende Rehgeiss und Rehkitz: 15. August bis 15. Dezember;
-- d) Gämsbock: 15. August bis 31. Oktober;
-- e) Gämsgeiss, Gämsjährling und Gämskitz: 15. August bis 15. Dezember.
+- a)\* Rotwild: dritter Samstag im August bis dritter Samstag im Dezember;
+- b)\* Rehbock, Schmalreh, nicht tragende und nicht führende Rehgeiss: 1. Mai bis dritter Samstag im Dezember;
+- c)\* führende Rehgeiss und Rehkitz: dritter Samstag im August bis dritter Samstag im Dezember;
+- d)\* Gämsbock: dritter Samstag im August bis 31. Oktober;
+- e)\* Gämsgeiss, Gämsjährling und Gämskitz: dritter Samstag im August bis dritter Samstag im Dezember.
 
 <sup>2</sup> Nicht einheimische Tiere nach Art. 8<sup>bis</sup> der eidgenössischen Jagdverordnung vom 29. Februar 1988[^4], die in die freie Wildbahn gelangt sind, dürfen das ganze Jahr über gejagt werden.
 
 <sup>3</sup> Für die übrigen jagdbaren Tiere gelten die Jagd- und Schonzeiten nach der Bundesgesetzgebung.[^5]
 
+<sup>4</sup> Das Amt für Natur, Jagd und Fischerei kann für einzelne Tierarten Schonphasen während der Jagdzeit oder Jagdzeitverlängerungen anordnen. Es hört beim Rothirsch die Hegegemeinschaft an. Jagdzeitverlängerungen sind nur ausserhalb der bundesrechtlichen Schonzeiten zulässig.\*
+
 ###### Art. 3 Besondere Vorschriften a) markierte Wildtiere
 
-<sup>1</sup> Markierte Tiere dürfen nur mit Bewilligung des Amtes für Natur, Jagd und Fischerei gejagt werden.
+<sup>1</sup> Markierte Tiere jagdbarer Tierarten dürfen gejagt werden. Das Amt für Natur, Jagd und Fischerei kann den Abschuss markierter Tiere jagdbarer Tierarten in Ausnahmefällen verbieten.\*
 
 <sup>2</sup> Abschüsse und Fallwild markierter Tiere werden der Wildhut innert 24 Stunden gemeldet und zur Begutachtung bereitgehalten.
 
@@ -63,27 +65,31 @@ als Verordnung:[^3]
 
 <sup>1</sup> Erlegte Wildschweine werden der Wildhut innert 24 Stunden gemeldet und zur Begutachtung bereitgehalten.
 
+###### Art. 5a\* d) Meldung im elektronischen Wildbuch
+
+<sup>1</sup> Abschüsse und Fallwild werden innert 48 Stunden im elektronischen Wildbuch erfasst. Kürzere Meldefristen bleiben vorbehalten.
+
 # (2.) II. Jagdarten
 
 ###### Art. 6 Zulässige Jagdarten
 
-<sup>1</sup> Zugelassen sind alle Arten von Einzel- und Gemeinschaftsjagd.
+<sup>1</sup> Zugelassen sind alle bundesgesetzlich erlaubten Formen der Jagd.\*
 
-###### Art. 7 Gemeinschaftsjagd
+###### Art. 7\* …
 
-<sup>1</sup> Bei einer Gemeinschaftsjagd wird eine Jagdleiterin oder ein Jagdleiter bestimmt. Die Jagdleiterin oder der Jagdleiter:
+###### Art. 8 Bewegungsjagd\*
 
-- a) bereitet die Gemeinschaftsjagd vor;
-- b) teilt den Teilnehmenden der Gemeinschaftsjagd die Aufgaben zu;
+<sup>1</sup> Als Bewegungsjagd gilt eine Jagd, bei der Treiberinnen und Treiber oder jagende Hunde eingesetzt werden.\*
+
+<sup>2</sup> Die Bewegungsjagd ist vom 1. Oktober bis zum dritten Samstag im Dezember gestattet.\*
+
+<sup>3</sup> Die Wildhüterin oder der Wildhüter kann die Bewegungsjagd auf Wildschweine während des ganzen Jahres zulassen, wenn es zur Wildschadenverhütung erforderlich ist. Das Amt für Natur, Jagd und Fischerei kann weitere Ausnahmen bewilligen.\*
+
+<sup>4</sup> Nimmt mehr als eine Person an der Bewegungsjagd teil, wird eine Jagdleiterin oder ein Jagdleiter bestimmt. Die Jagdleiterin oder der Jagdleiter:\*
+
+- a) bereitet die Bewegungsjagd vor;
+- b) teilt den Teilnehmenden der Bewegungsjagd die Aufgaben zu;
 - c) ist für die vorgeschriebenen Meldungen verantwortlich.
-
-###### Art. 8 Treibjagd
-
-<sup>1</sup> Als Treibjagd gilt eine Gemeinschaftsjagd, bei der jagende Hunde eingesetzt werden.
-
-<sup>2</sup> Die Treibjagd ist in der Zeit zwischen dem 1. Oktober und dem 15. Dezember auf Wildschweine, Rotwild, Rehe und Füchse gestattet. Feldhasen und Gämsen dürfen miterlegt werden.
-
-<sup>3</sup> Die Wildhüterin oder der Wildhüter kann die Treibjagd auf Wildschweine während des ganzen Jahres zulassen, wenn es zur Schadenabwehr erforderlich ist. Das Amt für Natur, Jagd und Fischerei kann weitere Ausnahmen bewilligen.
 
 ###### Art. 9 Beizjagd
 
@@ -139,13 +145,13 @@ als Verordnung:[^3]
 
 ###### Art. 16 b) für die Abwehr von Vögeln
 
-<sup>1</sup> Im überbauten Gebiet darf zur Abwehr von Vögeln, die Schaden anrichten, auch Kugelmunition des Kalibers .22 long rifle verwendet werden.
+<sup>1</sup> Zur Abwehr von Vögeln, gegen die Selbsthilfemassnahmen zulässig sind, darf auch Kugelmunition des Kalibers .17 und .22 verwendet werden.\*
 
 ###### Art. 17 c) für Selbsthilfemassnahmen
 
 <sup>1</sup> Personen ohne jagdlichen Fähigkeitsausweis ist es verboten, für Selbsthilfemassnahmen Kugelmunition mit einer Energie von mehr als 600 Joule auf 100 Meter oder Flintenlaufgeschosse zu verwenden[^7].
 
-# (4.) IV. Verbotene Hilfsmittel[^8]
+# (4.) IV. Hilfsmittel[^8]\*
 
 ###### Art. 18 Luftfahrzeuge
 
@@ -153,7 +159,7 @@ als Verordnung:[^3]
 
 - a) Helikopter;
 - b) Hängegleiter und Fallschirme;
-- c) Drohnen und andere unbemannte Fluggeräte.
+- c)\* Drohnen und andere unbemannte Fluggeräte. Das Verbot gilt nicht für die Rehkitzrettung.
 
 <sup>2</sup> Erlegtes Rot- und Steinwild darf mit dem Helikopter geborgen werden.\*
 
@@ -161,12 +167,20 @@ als Verordnung:[^3]
 
 <sup>1</sup> Scheinwerfer sind zur Ausübung der Jagd verboten. Mit Zustimmung der Wildhüterin oder des Wildhüters dürfen sie für Bestandeserhebungen verwendet werden.
 
+###### Art. 19a\* Fotofallen
+
+<sup>1</sup> Fotofallen sind für die Jagd erlaubt, wenn sie mit dem Namen der Jagdgesellschaft, einer Telefonnummer und dem Vermerk «Wildtiermonitoring» versehen sind.
+
+###### Art. 19b\* Schalldämpfer
+
+<sup>1</sup> Schalldämpfer sind für die Jagd erlaubt.
+
 ###### Art. 20 Weitere Hilfsmittel
 
 <sup>1</sup> Das Verfolgen von Wild ist verboten mit:
 
 - a) Quads und Motorschlitten;
-- b) Skis und Schneeschuhen;
+- b)\* Schneesportgeräten, insbesondere Skis und Schneeschuhen;
 - c) anderen Geräten, die das Verfolgen von Wild erleichtern.
 
 # (5.) V. Ausbildung und Einsatz von Jagdhunden[^9]
@@ -193,13 +207,13 @@ als Verordnung:[^3]
 
 <sup>1</sup> Für die Jagd auf Wasservögel werden so viele Apportierhunde mitgeführt, wie für das Bergen der erlegten Wasservögel erforderlich ist.
 
-###### Art. 24 c) zur Gemeinschaftsjagd
+###### Art. 24 c) zur Bewegungsjagd\*
 
-<sup>1</sup> Zur Treibjagd sind nur spurlautjagende Bracken und Erdhunde, Kreuzungen von Bracke und Erdhund sowie Stöberhunde zugelassen.
+<sup>1</sup> Zur Bewegungsjagd sind nur spurlautjagende Bracken, Laufhunde, Stöberhunde, Dachshunde, Terrier und typenähnliche Mischlingshunde zugelassen.\*
 
-<sup>1<sup>bis</sup></sup> Zur Treibjagd auf Wildschweine sind zusätzlich spurlautjagende Vorstehhunde zugelassen, die eine Verbandsstöberprüfung oder eine Verbandsgebrauchsprüfung bestanden haben. Vorstehhunde werden bei der Treibjagd auf Wildschweine im Trieb geführt.\*
+<sup>1<sup>bis</sup></sup> …\*
 
-<sup>2</sup> Zur Drückjagd sind keine jagenden Hunde zugelassen. Schweisshunde dürfen zur Nachsuche eingesetzt werden.
+<sup>2</sup> Das Amt für Natur, Jagd und Fischerei kann weitere Hunde zur Bewegungsjagd zulassen.\*
 
 # (6.) VI. Weitere Bestimmungen
 
@@ -216,24 +230,30 @@ als Verordnung:[^3]
 - a) alle Geweihe und Unterkiefer von erlegten männlichen Rothirschen;
 - b) alle Unterkiefer von erlegtem Kahlwild.
 
-<sup>3</sup> Die Hegegemeinschaften organisieren die Abgabe und den Transport der Geweihe und Unterkiefer an die Hegeschau. Geweihe und Unterkiefer von ausserhalb der Hegegebiete erlegtem Rotwild werden bis Ende Februar der Wildhüterin oder dem Wildhüter übergeben.
+<sup>3</sup> Die Hegegemeinschaften organisieren die Abgabe und den Transport der Geweihe und Unterkiefer an die Hegeschau. Geweihe und Unterkiefer von ausserhalb der Hegegebiete erlegtem Rotwild werden bis 15. Februar der Wildhüterin oder dem Wildhüter übergeben.\*
 
-<sup>4</sup> Das Amt für Natur, Jagd und Fischerei kann die Hegeschau für weitere Wildarten einführen. Sie hört zuvor die Jagdkommission an.
+<sup>4</sup> Das Amt für Natur, Jagd und Fischerei kann das Vorlegen weiterer Wildarten an der kantonalen Hegeschau anordnen. Es hört zuvor die Jagdkommission an.\*
 
 ###### Art. 27 Strafbestimmungen
 
 <sup>1</sup> Der Verstoss gegen eine der folgenden Bestimmungen wird als Übertretung nach Art. 65 Abs. 1 Bst. g des Jagdgesetzes vom 17. November 1994[^11] geahndet:
 
-- a) Missachten der Bewilligungspflicht für den Abschuss markierter Tiere nach Art. 3 Abs. 1 dieses Erlasses;
-- b) Missachten der Meldepflichten nach Art. 3 Abs. 2 und Art. 5 dieses Erlasses;
+- a)\* Missachten des Verbots zum Abschuss markierter Tiere nach Art. 3 Abs. 1 dieses Erlasses;
+- b)\* Missachten der Meldepflichten nach Art. 3 Abs. 2, Art. 5 und Art. 5a dieses Erlasses;
 - c) Missachten der Vorschriften über Munition und Schussdistanzen nach Art. 11 bis 17 dieses Erlasses;
-- d) Missachten der Vorschriften über das Vorlegen von Geweih und Unterkiefer an der Hegeschau nach Art. 26 Abs. 2 und 3 dieses Erlasses.
+- d)\* Missachten der Vorschriften über das Vorlegen von Geweih und Unterkiefer sowie weiterer Wildarten an der Hegeschau nach Art. 26 Abs. 2, 3 und 4 dieses Erlasses.
 
 # (7.) VII. Schlussbestimmungen
 
 ###### Art. 28 Übergangsbestimmung
 
 <sup>1</sup> Die Anforderungen an die Ausbildung von Jagdhunden zur Baujagd und zur Spezialjagd auf Wildschweine nach Art. 21 Abs. 1 Bst. d und e dieses Erlasses sind nach Ablauf von 24 Monaten, nachdem die entsprechenden Prüfungen in der Schweiz erstmals angeboten werden, einzuhalten. Das Amt für Natur, Jagd und Fischerei teilt den Jagdgesellschaften den genauen Zeitpunkt in geeigneter Form mit.
+
+###### Art. 29\* Übergangsbestimmung des II. Nachtrags vom 6. Mai 2024
+
+<sup>1</sup> Art. 5a dieses Erlasses wird ab Einführung der mobilen Wildbuch-Applikation angewendet. Das Amt für Natur, Jagd und Fischerei teilt den Jagdgesellschaften den genauen Zeitpunkt in geeigneter Form mit.
+
+<sup>2</sup> Art. 19b dieses Erlasses wird ab Streichung des Schalldämpfers aus der eidgenössischen Liste der verbotenen Hilfsmittel[^12] angewendet oder wenn es den Kantonen ermöglicht wird, Schalldämpfer ohne Auflagen zu bewilligen. Das Amt für Natur, Jagd und Fischerei teilt den Jagdgesellschaften den genauen Zeitpunkt in geeigneter Form mit.
 
 nGS 2016-051
 
@@ -242,10 +262,42 @@ nGS 2016-051
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2016-051 | 31.03.2016 | 01.04.2016 |
+| Art. 1, Abs. 1, e) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 2, Abs. 1, a) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 2, Abs. 1, b) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 2, Abs. 1, c) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 2, Abs. 1, d) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 2, Abs. 1, e) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 2, Abs. 4 | eingefügt | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 3, Abs. 1 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 5a | eingefügt | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 6, Abs. 1 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 7 | aufgehoben | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 8 | Artikeltitel geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 8, Abs. 1 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 8, Abs. 2 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 8, Abs. 3 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 8, Abs. 4 | eingefügt | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 16, Abs. 1 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Gliederungstitel 4. | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 18, Abs. 1, c) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
 | Art. 18, Abs. 2 | eingefügt | 2018-037 | 19.03.2018 | 01.06.2018 |
+| Art. 19a | eingefügt | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 19b | eingefügt | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 20, Abs. 1, b) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
 | Art. 21, Abs. 2 | geändert | 2018-037 | 19.03.2018 | 01.06.2018 |
 | Art. 22, Abs. 1 | aufgehoben | 2018-037 | 19.03.2018 | 01.06.2018 |
+| Art. 24 | Artikeltitel geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 24, Abs. 1 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
 | Art. 24, Abs. 1<sup>bis</sup> | eingefügt | 2018-037 | 19.03.2018 | 01.06.2018 |
+| Art. 24, Abs. 1<sup>bis</sup> | aufgehoben | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 24, Abs. 2 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 26, Abs. 3 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 26, Abs. 4 | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 27, Abs. 1, a) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 27, Abs. 1, b) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 27, Abs. 1, d) | geändert | 2024-013 | 06.05.2024 | 01.06.2024 |
+| Art. 29 | eingefügt | 2024-013 | 06.05.2024 | 01.06.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -256,6 +308,38 @@ nGS 2016-051
 | 19.03.2018 | 01.06.2018 | Art. 21, Abs. 2 | geändert | 2018-037 |
 | 19.03.2018 | 01.06.2018 | Art. 22, Abs. 1 | aufgehoben | 2018-037 |
 | 19.03.2018 | 01.06.2018 | Art. 24, Abs. 1<sup>bis</sup> | eingefügt | 2018-037 |
+| 06.05.2024 | 01.06.2024 | Art. 1, Abs. 1, e) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 2, Abs. 1, a) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 2, Abs. 1, b) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 2, Abs. 1, c) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 2, Abs. 1, d) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 2, Abs. 1, e) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 2, Abs. 4 | eingefügt | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 3, Abs. 1 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 5a | eingefügt | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 6, Abs. 1 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 7 | aufgehoben | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 8 | Artikeltitel geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 8, Abs. 1 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 8, Abs. 2 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 8, Abs. 3 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 8, Abs. 4 | eingefügt | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 16, Abs. 1 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Gliederungstitel 4. | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 18, Abs. 1, c) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 19a | eingefügt | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 19b | eingefügt | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 20, Abs. 1, b) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 24 | Artikeltitel geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 24, Abs. 1 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 24, Abs. 1<sup>bis</sup> | aufgehoben | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 24, Abs. 2 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 26, Abs. 3 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 26, Abs. 4 | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 27, Abs. 1, a) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 27, Abs. 1, b) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 27, Abs. 1, d) | geändert | 2024-013 |
+| 06.05.2024 | 01.06.2024 | Art. 29 | eingefügt | 2024-013 |
 
 [^1]: sGS 853.1.
 [^2]: sGS 853.11.
@@ -268,3 +352,4 @@ nGS 2016-051
 [^9]: Art. 2 Abs. 2<sup>bis</sup> Bst. d der eidg Jagdverordnung vom 29. Februar 1988, SR 922.01.
 [^10]: Art. 59 ff. des Jagdgesetzes vom 17. November 1994, sGS 853.1.
 [^11]: sGS 853.1.
+[^12]: Art. 2 Abs. 1 Bst. i Ziff. 4 der eidg Jagdverordnung vom 29. Februar 1988, SR 922.01.
