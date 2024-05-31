@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214970/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EG StPO)
-Vom 16. März 2010 (Stand 1. Januar 2022)
+Vom 16. März 2010 (Stand 1. Juni 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung,
@@ -60,7 +60,8 @@ e)
 Brugg und Zurzach,
 f)
 Baden.
-3 Die Staatsanwaltschaften für die Bezirke führen unter dem Vorbehalt von § 5 alle
+3
+Die Staatsanwaltschaften für die Bezirke führen unter dem Vorbehalt von § 5 alle
 Strafverfahren in ihren Bezirken. Die Oberstaatsanwaltschaft kann ein Strafverfahren
 abweichend von der örtlichen Zuständigkeit einer anderen Staatsanwaltschaft für die
 Bezirke zur Behandlung zuweisen.
@@ -79,7 +80,8 @@ bei einer Staatsanwaltschaft hängig sind, an sich ziehen oder einer anderen Sta
 6 Sie regelt die Zusammenarbeit mit der Polizei und erlässt dafür in Absprache mit der
 Leitung der Jugendanwaltschaft und nach Anhörung der Kantonspolizei Weisungen
 und Richtlinien.
-7 Bis zum Abschluss des Vorverfahrens bestellt die Oberstaatsanwaltschaft die notwendige und die amtliche Verteidigung.
+7
+Bis zum Abschluss des Vorverfahrens bestellt die Oberstaatsanwaltschaft die notwendige und die amtliche Verteidigung.
 
 2
 
@@ -114,7 +116,8 @@ oder leitenden Staatsanwälte.
 Grosse Rat auf Antrag des Regierungsrats die Stellvertretung. *
 4 Gewählt oder angestellt werden kann, wer ein juristisches Studium abgeschlossen
 und das Anwaltspatent erworben hat sowie stimmberechtigt ist.
-5 Der Leitung obliegen neben den ordentlichen Tätigkeiten einer Staatsanwältin oder
+5
+Der Leitung obliegen neben den ordentlichen Tätigkeiten einer Staatsanwältin oder
 eines Staatsanwalts die Umsetzung der Weisungen der Oberstaatsanwaltschaft, die
 interne Geschäftszuteilung, die Geschäftskontrolle sowie die administrative Aufsicht.
 
@@ -192,8 +195,7 @@ Obergericht
 2.3. Vollzugsbehörden
 § 14
 Allgemein
-1
-Vollzugsbehörde ist das zuständige Departement.
+1 Vollzugsbehörde ist das zuständige Departement.
 2 Der Regierungsrat kann durch Verordnung andere Behörden mit dem Vollzug von
 Strafen und Massnahmen sowie mit der Einforderung der Kosten beauftragen.
 3…*
@@ -302,19 +304,18 @@ oder bei der Fahndung nach tatverdächtigen Personen, die aus der Staatskasse zu
 2 Der Regierungsrat kann dafür Weisungen erlassen.
 § 24
 Mitteilung an andere Behörden und Dritte *
-1 Die urteilende Behörde teilt rechtskräftige Entscheide, die gestützt auf die Strafbestimmungen in der Tier- und Umweltschutzgesetzgebung ergangen sind, den dafür
-zuständigen Vollzugsbehörden mit.
+1 Die urteilende Behörde teilt rechtskräftige Entscheide, die gestützt auf die Strafbestimmungen in der Tier- und Umweltschutzgesetzgebung sowie der Waffengesetzgebung ergangen sind, den dafür zuständigen Vollzugsbehörden mit. *
 2 Sie teilt der zuständigen Behörde Entscheide betreffend Personen mit, die eine bewilligungsbedürftige Tätigkeit gemäss § 57 des Gesetzes über die Gewährleistung der
 öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 1) ausüben.
 2bis Die urteilende Behörde kann den rechtskräftigen Entscheid der sachverständigen
 Person zustellen, die im Rahmen des Verfahrens ein Gutachten gemäss den Art. 182–
 191 StPO erstattet hat. *
 3 Die Staatsanwaltschaften informieren andere Behörden über Strafverfahren und verfahrensabschliessende Entscheide, wenn diese für die Erfüllung ihrer Aufgaben darauf angewiesen sind und dieser Mitteilung kein überwiegendes privates Interesse entgegensteht.
-4 Die Staatsanwaltschaften können medizinischen Hilfskräften, Ärzten und Spitälern
-Einsicht in Obduktionsgutachten gewähren, wenn sie die das Gutachten betreffende
-Person vor dem Tod medizinisch betreut haben. *
-4bis Die Kantonspolizei ist die für Fälle häuslicher Gewalt zuständige Stelle gemäss
-Art. 55a Abs. 2 StGB. *
+3bis Die Staatsanwaltschaften, die Gerichte und die Strafvollzugsbehörden gewähren
+der Kantonspolizei auf begründetes Gesuch hin Einsicht in Entscheide, Gutachten und
+weitere Unterlagen des Straf- und Strafvollzugsverfahrens, soweit dies zur Erfüllung
+deren Aufgaben im Bereich des Bedrohungsmanagements gemäss § 3 Abs. 1 lit. m
+PolG erforderlich ist. *
 
 1)
 
@@ -323,10 +324,19 @@ Art. 55a Abs. 2 StGB. *
 SAR 531.200
 
 251.200
-5 Die Staatsanwaltschaften und die Gerichte informieren die Fachstellen gemäss § 41a
+4 Die Staatsanwaltschaften können medizinischen Hilfskräften, Ärzten und Spitälern
 
-Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 1) über Sistierungen und Einstellungen von Verfahren gemäss Art. 55a StGB.
-*
+Einsicht in Obduktionsgutachten gewähren, wenn sie die das Gutachten betreffende
+Person vor dem Tod medizinisch betreut haben. *
+4bis Die Kantonspolizei ist die für Fälle häuslicher Gewalt zuständige Stelle gemäss
+Art. 55a Abs. 2 StGB. *
+5 Die Staatsanwaltschaften und die Gerichte informieren die Fachstellen gemäss § 41a
+Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 1) über Sistierungen und Einstellungen von Verfahren gemäss Art. 55a StGB. *
+6 Die Staatsanwaltschaften stellen die Anklageschriften, in denen Ausländerinnen und
+Ausländer als beschuldigte Personen bezeichnet sind, zum Zeitpunkt der Anklageerhebung dem Amt für Migration und Integration Kanton Aargau (MIKA) zu. *
+7 Die Gerichte stellen Urteilsdispositive, in denen eine Landesverweisung gemäss
+Art. 66a oder 66abis StGB angeordnet wird, zum Zeitpunkt der Eröffnung dem MIKA
+zu. *
 § 25
 Bekanntmachung von Entscheiden
 1 Die öffentliche Bekanntmachung von Gerichtsentscheiden erfolgt im Amtsblatt.
@@ -347,6 +357,14 @@ Einvernahme von Zeuginnen und Zeugen beauftragen.
 3 Bei schweren Verbrechen und Vergehen sind die wichtigen Beweiserhebungen und
 Schlusseinvernahmen von der zuständigen Staatsanwältin oder vom zuständigen
 Staatsanwalt vorzunehmen.
+
+1)
+
+SAR 851.200
+
+9
+
+251.200
 § 28
 Einvernahmen; Abklärungen der persönlichen Verhältnisse
 1 Die kantonalen und kommunalen Behörden erteilen den Strafverfolgungsbehörden
@@ -358,13 +376,7 @@ Personen und Leichen, die Legalinspektion oder die Legalobduktion vorzunehmen
 haben.
 2 Er regelt die Durchführung der ärztlichen Untersuchung, der Legalinspektion und
 der Legalobduktion durch Verordnung.
-1)
 
-SAR 851.200
-
-9
-
-251.200
 7. Zwangsmassnahmen
 § 30
 Zuständigkeit der Polizei
@@ -396,16 +408,18 @@ Vollzug der Untersuchungs- und Sicherheitshaft
 1 Der Regierungsrat regelt durch Verordnung die Rechte und Pflichten der Inhaftierten, ihre Beschwerdemöglichkeiten, die Disziplinarmassnahmen sowie die Aufsicht
 über die Haftanstalten.
 2 Die verhaftete Person ist berechtigt, sich auf eigene Kosten zu verpflegen.
+
+10
+
+251.200
 3 Im Einverständnis mit der verhafteten Person oder, falls die öffentliche Sicherheit
+
 es gebietet, auch gegen ihren Willen, kann die Verfahrensleitung die Durchführung
 von Untersuchungs- oder Sicherheitshaft in einer Strafanstalt anordnen.
 § 33
 Schutz von Berufsgeheimnissen bei Überwachung
 1 Das Zwangsmassnahmengericht, das die geheime Überwachung genehmigt hat, leitet die Aussonderung der Berufsgeheimnisse gemäss Art. 271 Abs. 1 StPO.
 
-10
-
-251.200
 8. Vorverfahren
 § 34
 Melde- und Anzeigepflicht
@@ -431,6 +445,10 @@ Strafbefehlsverfahren; Zuständigkeit
 und Assistenz-Staatsanwälte, die namens einer Staatsanwaltschaft Strafbefehle für
 Übertretungen oder Vergehen erlassen können.
 3 Die Oberstaatsanwaltschaft kann Einsprachen gegen Strafbefehle erheben.
+
+11
+
+251.200
 § 37
 Übertretungsstrafverfahren
 1 Für Strafbefehle der Gemeinderäte und anderer Verwaltungsbehörden für Zuwiderhandlungen gegen kantonale Strafbestimmungen gelten die Verfahrensbestimmungen
@@ -439,9 +457,6 @@ gemäss den Art. 355–357 StPO sinngemäss, wenn keine kantonalrechtliche Spezi
 
 …
 
-11
-
-251.200
 § 38a * Ordnungsbussenverfahren; Allgemeines
 1 Die Durchführung des Ordnungsbussenverfahrens richtet sich nach den Bestimmungen des Ordnungsbussengesetzes (OBG) vom 18. März 2016 1).
 2 Die Einleitung eines ordentlichen Strafverfahrens bleibt in allen Fällen vorbehalten.
@@ -449,31 +464,49 @@ gemäss den Art. 355–357 StPO sinngemäss, wenn keine kantonalrechtliche Spezi
 1 Der Regierungsrat legt durch Verordnung die Polizeiorgane und Behörden fest, die
 zur Erhebung von Ordnungsbussen für die bundesrechtlichen Übertretungstatbestände gemäss Art. 2 Abs. 1 OBG zuständig sind.
 2 Er legt zudem durch Verordnung fest, unter welchen Voraussetzungen die Gemeinden private Sicherheitsdienste zur Erhebung von Ordnungsbussen im ruhenden Verkehr beiziehen können.
+
+1)
+
+12
+
+SR 314.1
+
+251.200
 § 38c * Übertretungstatbestände des kantonalen Rechts
 1 Mit Ordnungsbusse wird bestraft, wer eine Übertretung begeht, die
 a)
 in einem der folgenden Gesetze aufgeführt ist:
 1.
-Gesundheitsgesetz (GesG) vom 20. Januar 2009 2),
+Gesundheitsgesetz (GesG) vom 20. Januar 2009 1),
 2.
-Hundegesetz (HuG) vom 15. März 2011 3),
+Hundegesetz (HuG) vom 15. März 2011 2),
 3.
-Gesetz über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 4),
+Gesetz über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 3),
 4.
 Gesetz über den vorbeugenden Brandschutz (Brandschutzgesetz) vom
-21. Februar 1989 5),
+21. Februar 1989 4),
 5.
 Gesetz über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom
-19. Januar 1993 6),
+19. Januar 1993 5),
 6.
 Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern (EG Umweltrecht, EG UWR) vom 4. September
-2007 7),
+2007 6),
 7.
 Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen
-Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997 8).
+Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997 7).
 b)
 in einem Dekret oder einer Verordnung aufgeführt ist, das beziehungsweise die
 sich auf ein Gesetz gemäss Absatz 1 lit. a Ziff. 1–7 stützt.
+2 Der Regierungsrat legt durch Verordnung fest:
+a)
+die zur Erhebung von Ordnungsbussen für die kantonalrechtlichen Übertretungstatbestände zuständigen Polizeiorgane und Behörden,
+b)
+die kantonalrechtlichen Übertretungstatbestände, die gemäss Absatz 1 mit Ordnungsbusse zu belegen sind, und
+c)
+die Bussenhöhe.
+§ 38d * Übertretungstatbestände des kommunalen Rechts
+1 Die Gemeinderäte können im Bereich der Strafbestimmungen der kommunalen Reglemente einen Ordnungsbussenkatalog erlassen, der ihre Polizeiorgane ermächtigt, die
+festgesetzten Ordnungsbussen zu erheben.
 
 1)
 2)
@@ -482,11 +515,7 @@ sich auf ein Gesetz gemäss Absatz 1 lit. a Ziff. 1–7 stützt.
 5)
 6)
 7)
-8)
 
-12
-
-SR 314.1
 SAR 301.100
 SAR 393.400
 SAR 531.200
@@ -495,20 +524,9 @@ SAR 713.100
 SAR 781.200
 SAR 970.100
 
+13
+
 251.200
-2 Der Regierungsrat legt durch Verordnung fest:
-
-a)
-b)
-c)
-
-die zur Erhebung von Ordnungsbussen für die kantonalrechtlichen Übertretungstatbestände zuständigen Polizeiorgane und Behörden,
-die kantonalrechtlichen Übertretungstatbestände, die gemäss Absatz 1 mit Ordnungsbusse zu belegen sind, und
-die Bussenhöhe.
-
-§ 38d * Übertretungstatbestände des kommunalen Rechts
-1 Die Gemeinderäte können im Bereich der Strafbestimmungen der kommunalen Reglemente einen Ordnungsbussenkatalog erlassen, der ihre Polizeiorgane ermächtigt, die
-festgesetzten Ordnungsbussen zu erheben.
 § 39
 Nachträgliche Entscheide
 1 Das Präsidium des Gerichts, welches das erstinstanzliche Urteil gefällt hat, ist für
@@ -539,17 +557,14 @@ einer Ersatzfreiheitsstrafe.
 § 40
 Legitimation der Staatsanwaltschaft
 1 Die zuständige Staatsanwältin oder der zuständige Staatsanwalt können die kantonalen Rechtsmittel und die Bundesrechtsmittel ergreifen.
-
-13
-
-251.200
-2 Dasselbe Recht steht der Oberstaatsanwaltschaft zu. Macht sie von ihrem Recht Ge-
-
-brauch, vertritt sie den Fall vor der Rechtsmittelinstanz.
+2 Dasselbe Recht steht der Oberstaatsanwaltschaft zu. Macht sie von ihrem Recht Gebrauch, vertritt sie den Fall vor der Rechtsmittelinstanz.
 3 Die zuständige Staatsanwältin oder der zuständige Staatsanwalt verlangt eine
 schriftliche Urteilsbegründung, wenn das Gericht eine stationäre oder ambulante therapeutische Massnahme ausgesprochen hat und die Vollzugsbehörde für den korrekten Vollzug der Massnahme und die Beurteilung der Gefährlichkeit der verurteilten
 Person Kenntnis von den Überlegungen des Gerichts haben muss.
 
+14
+
+251.200
 11. Kosten
 § 41
 Verfahrens- und Parteikosten
@@ -561,24 +576,19 @@ und Entscheide der Strafbehörden sowie der Parteikosten.
 12.1. Allgemeine Bestimmungen
 § 42
 Aufschub und Unterbruch
-1
-Der Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen ist aufzuschieben oder zu unterbrechen, wenn
+1 Der Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen ist aufzuschieben oder zu unterbrechen, wenn
 a)
 die Strafe wegen psychischen Störungen der verurteilten Person nicht zweckmässig vollzogen werden kann,
 b)
 mit dem Vollzug wegen Krankheit Gefahr für die verurteilte Person oder für
 eine Schwangere Gefahr für sie oder ihr Kind verbunden wäre.
 2 Im Übrigen ist ein Aufschub oder ein Unterbruch des Vollzugs aus wichtigen Gründen zulässig.
-3 Der Aufschub oder der Unterbruch des Vollzugs ist ausgeschlossen bei Gemeingefährlichkeit der verurteilten Person.
+3
+Der Aufschub oder der Unterbruch des Vollzugs ist ausgeschlossen bei Gemeingefährlichkeit der verurteilten Person.
 § 43
 Bedingte Entlassung
-1
-Die Prüfung der bedingten Entlassung erfolgt von Amtes wegen.
+1 Die Prüfung der bedingten Entlassung erfolgt von Amtes wegen.
 2 Die Leitung der Anstalt oder Einrichtung unterbreitet der Entlassungsbehörde rechtzeitig und unaufgefordert Bericht und Antrag über die bedingte Entlassung.
-
-14
-
-251.200
 § 44
 Sicherheitshaft bei Rückversetzung
 1 Um der dringenden Gefahr von Straftaten gemäss Art. 64 Abs. 1 StGB zu begegnen,
@@ -588,7 +598,13 @@ zur Verhaftung auszuschreiben und dem Zwangsmassnahmengericht zur Anordnung
 der Sicherheitshaft zu überweisen, wenn die Rückversetzung in den Straf- oder
 Massnahmenvollzug beziehungsweise eine entsprechende Anordnung ernsthaft zu erwarten ist.
 2 Die Vollzugsbehörde übergibt der Staatsanwaltschaft zusammen mit dem begründeten Antrag alle notwendigen Vollzugsakten.
-3 Im Übrigen gelten die Vorschriften über die Untersuchungs- und Sicherheitshaft gemäss den Art. 220–240 StPO sinngemäss.
+
+15
+
+251.200
+3 Im Übrigen gelten die Vorschriften über die Untersuchungs- und Sicherheitshaft ge-
+
+mäss den Art. 220–240 StPO sinngemäss.
 § 45
 
 Geldstrafen, Bussen, Verfügung über eingezogene und verfallene Gegenstände
@@ -613,15 +629,7 @@ Vollzugsziels eingesetzt werden können (Vollzugsplan).
 b)
 Das für die Leistung zugewiesener Arbeit ausgerichtete Arbeitsentgelt gemäss
 Art. 83 StGB ist für besondere Bedürfnisse während des Anstaltsaufenthalts sowie nach Möglichkeit zur Erfüllung finanzieller Verpflichtungen und zur Bildung einer Rücklage zu verwenden.
-1)
-
-SR 312.4
-
-15
-
-251.200
 c)
-
 Der Verkehr mit der Aussenwelt, insbesondere mit den Angehörigen und anderen geeigneten Personen, ist zu fördern; wenn es verantwortbar ist, wird er ohne
 Überwachung gestattet. Behördenmitglieder, Vormünder, Sozialarbeiterinnen
 und Sozialarbeiter sowie Seelsorgerinnen und Seelsorger können mit den Eingewiesenen in der Regel unbeaufsichtigt verkehren.
@@ -629,7 +637,16 @@ d) * Schuldhafte Pflichtverletzungen der eingewiesenen Person werden mit Arrest
 bis zu 20 Tagen oder anderen durch Verordnung festgelegten Disziplinarstrafen
 oder Disziplinarmassnahmen geahndet. Die disziplinarische Bestrafung ist auf
 die Erreichung des Vollzugszwecks auszurichten.
+
+1)
+
+16
+
+SR 312.4
+
+251.200
 2 Der Regierungsrat kann durch Verordnung vom Bund zugelassene Vollzugsformen
+
 einführen und regeln.
 § 47
 Medizinische Behandlungen
@@ -661,16 +678,17 @@ b)
 Betreuung von inhaftierten erwachsenen Personen und ihren Angehörigen, namentlich die Milderung unerwünschter Nebenwirkungen des Strafverfahrens,
 die Erleichterung der Wiedereingliederung durch die planmässige Vorbereitung
 der Entlassung sowie die Hilfe bei der Regelung der finanziellen Verhältnisse.
-16
+2 Der Regierungsrat regelt durch Verordnung die Ausgestaltung von Organisation und
+Ausübung der Bewährungshilfe und der freiwilligen sozialen Betreuung.
+
+17
 
 251.200
-2 Der Regierungsrat regelt durch Verordnung die Ausgestaltung von Organisation und
-
-Ausübung der Bewährungshilfe und der freiwilligen sozialen Betreuung.
 § 49
 Information am Vollzug mitwirkender Dritter und anderer Behörden
 1 Die mit der Behandlung, Betreuung oder Kontrolle von Personen im Straf- oder
-Massnahmenvollzug oder mit dem Schutz der Öffentlichkeit vor Straftätern und -täterinnen betrauten Personen, Institutionen und Amtsstellen *
+Massnahmenvollzug oder mit dem Schutz der Öffentlichkeit vor Straftätern und
+-täterinnen betrauten Personen, Institutionen und Amtsstellen *
 a) * erhalten von der Vollzugsbehörde und der Bewährungshilfe Informationen über
 diese Personengruppen, soweit sie für die korrekte Aufgabenerfüllung darauf
 angewiesen sind. In diesem Rahmen sind ihnen die erforderlichen Akten zur
@@ -699,22 +717,23 @@ Freiheitsstrafen
 die Strafe angerechneten Untersuchungshaft, trägt der Staat. Die Berechtigung der
 verhafteten Person, sich in der Untersuchungshaft auf eigene Kosten zu verpflegen,
 bleibt vorbehalten.
+2 Das zuständige Departement verpflichtet die verurteilte Person nach Massgabe ihrer
+Vermögens- und Einkommensverhältnisse ganz oder teilweise zum Ersatz, wenn sie
+eine ihr zugewiesene Arbeit verweigert oder ausserhalb der Vollzugseinrichtung arbeitet.
 
 1)
 
+18
+
 SR 312.5
 
-17
-
 251.200
-2 Das zuständige Departement verpflichtet die verurteilte Person nach Massgabe ihrer
+3 Wird ein Urteil tageweise, durch elektronische Überwachung, in Form der Halbge-
 
-Vermögens- und Einkommensverhältnisse ganz oder teilweise zum Ersatz, wenn sie
-eine ihr zugewiesene Arbeit verweigert oder ausserhalb der Vollzugseinrichtung arbeitet.
-3 Wird ein Urteil tageweise, durch elektronische Überwachung, in Form der Halbgefangenschaft oder in einem Arbeits- beziehungsweise Arbeits- und Wohnexternat
+fangenschaft oder in einem Arbeits- beziehungsweise Arbeits- und Wohnexternat
 vollzogen, hat die verurteilte Person einen vom Regierungsrat festzulegenden Kostenanteil pro Vollzugstag zu tragen. *
 § 52
-Massnahmen (Art. 59-61 und 63 StGB)
+Massnahmen (Art. 59–61 und 63 StGB)
 1 Die Vollzugskosten von Behandlungsmassnahmen werden wie folgt gedeckt:
 a)
 entsprechende Versicherungsleistungen sind stets für Kosten des Massnahmenvollzugs zu verwenden,
@@ -732,26 +751,33 @@ Verwahrung (Art. 64 StGB)
 12.3. Strafregister
 § 54
 Zuständigkeit
-1 Kantonale Koordinationsstelle für die Bearbeitung der Daten im Strafregister gemäss Art. 367 Abs. 5 StGB ist die Oberstaatsanwaltschaft.
+1 Kantonale Koordinationsstelle für die Bearbeitung der Daten im Strafregister gemäss Art. 4 Abs. 1 des Bundesgesetzes über das Strafregister-Informationssystem
+VOSTRA (Strafregistergesetz, StReG) vom 17. Juni 2016 1) ist die Oberstaatsanwaltschaft. *
 § 55
 Verordnung
-1 Der Regierungsrat regelt durch Verordnung die Zusammenarbeit der kantonalen Behörden, die gemäss Art. 367 Abs. 1 StGB im Strafregister Personendaten über Verurteilungen bearbeiten, und die Aufgaben der Koordinationsstelle.
+1 Der Regierungsrat regelt durch Verordnung die Zusammenarbeit der kantonalen Behörden, die gemäss Art. 6 Abs. 1 StReG im Strafregister Personendaten über Verurteilungen bearbeiten, und die Aufgaben der Koordinationsstelle. *
 
-18
-
-251.200
 12.4 Rechtsmittel im Straf- und Massnahmenvollzug *
 § 55a * Beschwerderecht
 1 Das Beschwerdeverfahren gegen Entscheide der Vollzugsbehörden betreffend den
-Straf- und Massnahmenvollzug richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
+Straf- und Massnahmenvollzug richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2).
+1)
+2)
+
+SR 330
+SAR 271.200
+
+19
+
+251.200
 2 Für die Beurteilung von Beschwerden gegen Entscheide betreffend die Kosten des
+
 Vollzugs, die Aufhebung einer Massnahme (Art. 59–61, 63 und 64 Abs. 1 StGB), die
 Entlassung aus dem Straf- und Massnahmenvollzug oder den Aufschub der Landesverweisung ist das Verwaltungsgericht zuständig.
 3 Der Entscheid über die Durchführung von Zwangsmassnahmen gemäss § 47 kann
 innert 10 Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden. Die
 Beschwerde hat nur aufschiebende Wirkung, wenn das Verwaltungsgericht diese verfügt. Es gelten keine Gerichtsferien.
-4 Die Frist für Beschwerden gegen Disziplinarentscheide der Vollzugsanstalten und
--einrichtungen beträgt drei Tage.
+4 Die Frist für Beschwerden gegen Disziplinarentscheide der Vollzugsanstalten und einrichtungen beträgt drei Tage.
 
 12.bis Bearbeitung von Personendaten *
 § 55b * Register über Datenbearbeitungstätigkeiten
@@ -766,19 +792,9 @@ Bearbeitung von Personendaten hinsichtlich der Einhaltung der Datenschutzvorschr
 b)
 sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über
 die Information der Öffentlichkeit, den Datenschutz und das Archivwesen
-(IDAG) vom 24. Oktober 2006 2) vor,
+(IDAG) vom 24. Oktober 2006 1) vor,
 c)
 sie ist Ansprechperson der beauftragten Person für Öffentlichkeit und Datenschutz.
-
-1)
-2)
-
-SAR 271.200
-SAR 150.700
-
-19
-
-251.200
 § 55d * Datenbearbeitungs- und Informationssysteme
 1 Die Strafverfolgungs- und Strafvollzugsbehörden sowie weitere beteiligte Behörden
 können Datenbearbeitungs- und Informationssysteme mit gemeinsamer Datenhaltung
@@ -786,7 +802,17 @@ betreiben.
 2 Die beteiligten Behörden können dabei Daten und Prozessinformationen, die sie zur
 Erfüllung ihrer Aufgaben benötigen, elektronisch austauschen.
 3 Die Oberstaatsanwaltschaft trägt die Hauptverantwortung für den Datenschutz gemäss § 29 Abs. 2 IDAG.
-4 Die Löschung der Daten, die sich auf Strafverfahren beziehen, erfolgt nach den Aktenaufbewahrungsvorschriften gemäss Art. 103 StPO.
+
+1)
+
+20
+
+SAR 150.700
+
+251.200
+4 Die Löschung der Daten, die sich auf Strafverfahren beziehen, erfolgt nach den Ak-
+
+tenaufbewahrungsvorschriften gemäss Art. 103 StPO.
 5 Der Regierungsrat regelt Betrieb, Organisation, Datenbearbeitung, Datenzugriff und
 Aufbewahrung durch Verordnung.
 
@@ -798,8 +824,7 @@ weiterhin Funktionen der Strafverfolgungsbehörden wahr. Im Rahmen dieser Tätig
 2 Der Regierungsrat bestimmt die Dauer der organisatorischen Übergangslösung.
 § 57
 Personal
-1
-Die im Zeitpunkt des Inkrafttretens dieses Gesetzes in der Strafverfolgung tätigen
+1 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes in der Strafverfolgung tätigen
 Personen können bei entsprechender Eignung folgende Funktionen ausüben:
 a)
 Bezirksamtmann sowie Bezirksamtmann-Stellvertreterin und -Stellvertreter:
@@ -815,17 +840,17 @@ Untersuchungsrichterin und Untersuchungsrichter der Bezirke: AssistenzStaatsanw�
 der im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsperiode Anspruch
 auf die gleiche Entlöhnung wie nach altem Recht, wenn für die von ihnen neu übernommene Funktion neurechtlich ein tieferer Lohn vorgesehen ist. Ist der Lohn für die
 neu übernommene Funktion höher, gilt dieser.
-
-20
-
-251.200
 § 57a * Konkordate
 1 Der Regierungsrat ist zuständig, den Beitritt zu interkantonalen Konkordaten, welche die Strafrechtspflege betreffen, zu erklären.
 § 58
 Publikation und Inkrafttreten
 1 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+21
+
+251.200
 2 § 4 dieses Gesetzes ist in der Gesetzessammlung zu publizieren und tritt am 1. Mai
+
 2010 in Kraft. Er untersteht nach den Voraussetzungen der Kantonsverfassung der
 nachträglichen Volksabstimmung.
 
@@ -842,9 +867,9 @@ Inkrafttreten: 1. Januar 2011 1)
 
 1)
 
-RRB vom 23. Juni 2010
+22
 
-21
+RRB vom 23. Juni 2010
 
 251.200
 Änderungstabelle - Nach Beschluss
@@ -889,8 +914,12 @@ Beschluss
 08.12.2020
 23.03.2021
 23.03.2021
-
-22
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 
 Inkrafttreten
 01.01.2013
@@ -933,6 +962,12 @@ Inkrafttreten
 01.07.2021
 01.01.2022
 01.01.2022
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
 
 Element
 § 6 Abs. 3
@@ -975,6 +1010,12 @@ Titel 12.4
 § 55d
 § 24 Abs. 4bis
 § 24 Abs. 5
+§ 24 Abs. 1
+§ 24 Abs. 3bis
+§ 24 Abs. 6
+§ 24 Abs. 7
+§ 54 Abs. 1
+§ 55 Abs. 1
 
 Änderung
 geändert
@@ -1017,6 +1058,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2012/5-02
@@ -1059,6 +1106,14 @@ AGS Fundstelle
 2021/07-03
 2021/12-12
 2021/12-12
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+2024/03-06
+
+23
 
 251.200
 Änderungstabelle - Nach Paragraph
@@ -1077,10 +1132,14 @@ Element
 § 16 Abs. 5
 § 17 Abs. 2
 § 24
+§ 24 Abs. 1
 § 24 Abs. 2bis
+§ 24 Abs. 3bis
 § 24 Abs. 4
 § 24 Abs. 4bis
 § 24 Abs. 5
+§ 24 Abs. 6
+§ 24 Abs. 7
 § 30 Abs. 1, lit. e)
 § 30 Abs. 1, lit. f)
 § 38
@@ -1096,6 +1155,8 @@ Titel 10.
 § 49 Abs. 1, lit. a)
 § 49 Abs. 1, lit. b)
 § 51 Abs. 3
+§ 54 Abs. 1
+§ 55 Abs. 1
 Titel 12.4
 § 55a
 Titel 12.bis
@@ -1103,6 +1164,8 @@ Titel 12.bis
 § 55c
 § 55d
 § 57a
+
+24
 
 Beschluss
 06.12.2011
@@ -1119,10 +1182,14 @@ Beschluss
 08.12.2020
 06.12.2011
 08.12.2020
+12.12.2023
 08.12.2020
+12.12.2023
 08.12.2020
 23.03.2021
 23.03.2021
+12.12.2023
+12.12.2023
 08.12.2020
 08.12.2020
 08.12.2020
@@ -1138,6 +1205,8 @@ Beschluss
 09.01.2018
 09.01.2018
 20.03.2018
+12.12.2023
+12.12.2023
 20.03.2018
 20.03.2018
 09.01.2018
@@ -1161,10 +1230,14 @@ Inkrafttreten
 01.07.2021
 01.01.2013
 01.07.2021
+01.06.2024
 01.07.2021
+01.06.2024
 01.07.2021
 01.01.2022
 01.01.2022
+01.06.2024
+01.06.2024
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1180,6 +1253,8 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.10.2018
+01.06.2024
+01.06.2024
 01.10.2018
 01.10.2018
 01.08.2018
@@ -1203,6 +1278,10 @@ eingefügt
 eingefügt
 eingefügt
 Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1221,6 +1300,8 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1245,10 +1326,14 @@ AGS Fundstelle
 2021/07-03
 2012/5-02
 2021/07-03
+2024/03-06
 2021/07-03
+2024/03-06
 2021/07-03
 2021/12-12
 2021/12-12
+2024/03-06
+2024/03-06
 2021/07-03
 2021/07-03
 2021/07-03
@@ -1264,6 +1349,8 @@ AGS Fundstelle
 2018/4-09
 2018/4-09
 2018/5-01
+2024/03-06
+2024/03-06
 2018/5-01
 2018/5-01
 2018/4-09
@@ -1271,5 +1358,3 @@ AGS Fundstelle
 2018/4-09
 2021/07-03
 2012/5-02
-
-23
