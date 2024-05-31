@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.322"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231252/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1831"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 20. März 2019 (Stand 1. August 2023)
+Vom 20. März 2019 (Stand 1. Juni 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des Schulgesetzes vom
@@ -140,8 +140,8 @@ Substanzielle Veränderungen
 1 Erhöht sich die Schülerzahl im Kindergarten und in der Primarschule oder auf der
 Oberstufe gegenüber den für die Berechnung relevanten statistischen Werten des
 Vorjahrs um mehr als 5 % der Ressourcenkontingente, mindestens aber um fünf Schülerinnen und Schüler, teilt das BKS dem betroffenen Schulträger auf Gesuch diesbezüglich zusätzliche Ressourcen zu.
-2 Es kann nur auf Gesuche eingetreten werden, die im Rahmen der Schuljahresplanung zwischen dem 1. März und dem 31. Mai beim BKS mit plausibler Begründung
-eingereicht worden sind.
+2 Es kann nur auf Gesuche eingetreten werden, die im Rahmen der Schuljahresplanung zwischen dem 1. März und dem 31. Juli beim BKS mit plausibler Begründung
+eingereicht worden sind. *
 3 Aus dem Vorjahr übertragene Lektionen werden bei der Beurteilung des Gesuchs
 nicht berücksichtigt.
 4 Bei organisatorischen Veränderungen aufgrund einer Schulschliessung oder Schulfusion ist eine Neubeurteilung der Ressourcenzuteilung zu beantragen. Diese hat frühzeitig zu erfolgen, spätestens bis 31. Dezember im Hinblick auf den Beginn des neuen
@@ -149,18 +149,22 @@ Schuljahrs.
 § 10
 Härtefall
 1 Das BKS kann auf begründetes Gesuch des Schulträgers im Härtefall ausnahmsweise für eine beschränkte Zeit situationsadäquat zusätzliche Ressourcen zu den Ressourcenkontingenten zuteilen.
-2 Die Zuteilung bedarf einer vorgängigen detaillierten Überprüfung der Situation
-durch das BKS und einer Klärung, ob alle Handlungsmöglichkeiten der Schule ausgeschöpft wurden.
-3 Das BKS teilt den Schulträgern ab dem 24. Februar 2022 bis Ende Schuljahr
+2 Die Zuteilung bedarf grundsätzlich einer vorgängigen detaillierten Überprüfung der
+Situation durch das BKS und einer Klärung, ob alle Handlungsmöglichkeiten der
+Schule ausgeschöpft wurden. In den Fällen von Absatz 3 und 4 wird darauf verzichtet. *
+3
+Das BKS teilt den Schulträgern ab dem 24. Februar 2022 bis Ende Schuljahr
 2023/2024 für schutzbedürftige Schülerinnen und Schüler aus der Ukraine zusätzliche
-Ressourcen zu. Absatz 2 kommt dabei nicht zur Anwendung. *
-§ 10a * Mentorat "Begleiteter Berufseinstieg"
-1 Das BKS teilt auf Gesuch des Schulträgers die für das Mentorat im Rahmen der
-Pilotierung "Begleiteter Berufseinstieg" erforderlichen, zusätzlichen Ressourcen zu.
+Ressourcen zu. *
+4 Es teilt den Schulträgern, die Kinder und Jugendliche aus Kantonalen Asylunterkünften beschulen, jeweils für das laufende Schulhalbjahr zusätzliche Ressourcen
+zu. *
 
 4
 
 421.322
+§ 10a * Mentorat "Begleiteter Berufseinstieg"
+1 Das BKS teilt auf Gesuch des Schulträgers die für das Mentorat im Rahmen der
+Pilotierung "Begleiteter Berufseinstieg" erforderlichen, zusätzlichen Ressourcen zu.
 § 11
 Instrumentalunterricht
 1 Die Ressourcierung des Instrumentalunterrichts erfolgt gemäss der Verordnung über
@@ -191,8 +195,6 @@ Ressourcentransfer
 1 Schulträger, deren Schülerinnen und Schüler pädagogische Leistungen bei anderen
 Schulträgern oder bei öffentlichen, im schulischen Bereich tätigen Verbänden beziehen, können die damit verbundenen Ressourcen der jeweiligen Kontingentskategorien
 auf die betreffenden Schulträger beziehungsweise Verbände transferieren.
-2 Die Menge der zu transferierenden Ressourcen ist zwischen den beteiligten Schulträgern beziehungsweise zwischen dem beteiligten Schulträger und dem beteiligten
-Verband zu vereinbaren. Das BKS gibt dazu entsprechende Empfehlungen ab.
 
 1)
 
@@ -201,8 +203,11 @@ SAR 421.391
 5
 
 421.322
-3 Vorbehalten bleiben die in der Verordnung über das Schulgeld vom 16. Dezember
+2 Die Menge der zu transferierenden Ressourcen ist zwischen den beteiligten Schul-
 
+trägern beziehungsweise zwischen dem beteiligten Schulträger und dem beteiligten
+Verband zu vereinbaren. Das BKS gibt dazu entsprechende Empfehlungen ab.
+3 Vorbehalten bleiben die in der Verordnung über das Schulgeld vom 16. Dezember
 1985 1) geregelten Schulgelder, mit denen im Wesentlichen die Anlage- und Betriebskosten der Schulinfrastruktur abgegolten werden.
 § 15
 Uneinigkeit
@@ -228,8 +233,7 @@ Externe Fachperson II
 d) * …
 § 17
 Ressourcenübertragung
-1
-Nach Abschluss des Schuljahrs werden in den beiden Ressourcenkontingenten die
+1 Nach Abschluss des Schuljahrs werden in den beiden Ressourcenkontingenten die
 zugeteilten und die effektiv eingesetzten Ressourcen miteinander abgeglichen.
 2 Nicht genutzte Ressourcen werden den neuen Ressourcenkontingenten des folgenden Schuljahrs hinzugefügt. Die Grenze liegt bei 5 % der Ressourcenkontingente des
 abgeschlossenen Schuljahrs ohne Übertrag, Ressourcentransfers und Härtefallressourcen.
@@ -331,18 +335,30 @@ Anhang 4
 15.02.2023
 21.06.2023
 21.06.2023
+24.01.2024
+24.01.2024
+24.01.2024
+24.01.2024
 
 01.01.2022
 08.04.2022
 10.03.2023
 01.08.2023
 01.08.2023
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
 
 § 16 Abs. 2, lit. d)
 § 10 Abs. 3
 § 10 Abs. 3
 § 10a
 § 24 Abs. 3
+§ 9 Abs. 2
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 4
 
 Änderung
 Inhalt geändert
@@ -357,6 +373,10 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -373,14 +393,22 @@ AGS Fundstelle
 2023/03-05
 2023/06-01
 2023/06-01
+2024/01-11
+2024/01-11
+2024/01-11
+2024/01-11
 
 9
 
 421.322
 Änderungstabelle - Nach Paragraph
 Element
+§ 9 Abs. 2
+§ 10 Abs. 2
 § 10 Abs. 3
 § 10 Abs. 3
+§ 10 Abs. 3
+§ 10 Abs. 4
 § 10a
 § 12 Abs. 1
 § 12 Abs. 3
@@ -396,8 +424,12 @@ Anhang 4
 10
 
 Beschluss
+24.01.2024
+24.01.2024
 06.04.2022
 15.02.2023
+24.01.2024
+24.01.2024
 21.06.2023
 22.04.2020
 22.04.2020
@@ -411,8 +443,12 @@ Beschluss
 22.04.2020
 
 Inkrafttreten
+01.06.2024
+01.06.2024
 08.04.2022
 10.03.2023
+01.06.2024
+01.06.2024
 01.08.2023
 01.08.2021
 01.08.2021
@@ -426,8 +462,12 @@ Inkrafttreten
 01.08.2021
 
 Änderung
+geändert
+geändert
 eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -441,8 +481,12 @@ Inhalt geändert
 Name und Inhalt geändert
 
 AGS Fundstelle
+2024/01-11
+2024/01-11
 2022/09-01
 2023/03-05
+2024/01-11
+2024/01-11
 2023/06-01
 2021/04-03
 2021/04-03
