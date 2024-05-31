@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "322.2"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/322.2/versions/863/show_as_json"
+version: "2024-06-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/322.2/versions/1278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12776"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Schutz der Kulturdenkmäler \*
 
 (Denkmalschutzgesetz, DSchG)
 
-vom 04.02.2004 (Stand 01.01.2021)
+vom 04.02.2004 (Stand 01.06.2024)
 
 Der Landrat von Nidwalden,
 
@@ -36,6 +36,7 @@ beschliesst:
 <sup>2</sup> Sie erfüllen diese Pflicht, indem sie:
 
 - 1. eigene Bauten und Anlagen entsprechend gestalten und unterhalten oder gänzlich auf ihre Errichtung verzichten;
+- 1a. \* sich im Rahmen ihrer Aufgaben für eine hohe Baukultur einsetzen;
 - 2. Konzessionen und Bewilligungen nur unter Bedingungen oder Auflagen erteilen oder aber verweigern;
 - 3. Beiträge nur bedingt gewähren oder ablehnen.
 
@@ -44,6 +45,8 @@ beschliesst:
 <sup>1</sup> Der Kanton und die Gemeinden informieren die Bevölkerung über die Notwendigkeit des Denkmalschutzes, über Ziele und Inhalt der Schutzmassnahmen und über die Möglichkeiten der Eigeninitiative.
 
 <sup>2</sup> Sie arbeiten bei der Information sowie bei der Vorbereitung und beim Vollzug von Schutzmassnahmen untereinander und mit Dritten zusammen.
+
+<sup>3</sup> Sie veröffentlichen ihre Richtlinien und Merkblätter für den Vollzug. \*
 
 # 2 Schutzobjekte
 
@@ -57,13 +60,13 @@ beschliesst:
 
 ###### Art. 5 Inventare 1. Aufnahme der Objekte
 
-<sup>1</sup> Zur Bestandesaufnahme erarbeiten der Kanton und die Gemeinden gemeinsam Inventare der schutzwürdigen und der unter Schutz gestellten Objekte. Inventare der schutzwürdigen Objekte entfalten keine Rechtswirkung gegenüber Eigentümerinnen und Eigentümern. \*
+<sup>1</sup> Zur Bestandesaufnahme erarbeiten der Kanton und die Gemeinden gemeinsam Inventare der schutzwürdigen und der unter Schutz gestellten Objekte. \*
 
 <sup>2</sup> Die Inventare werden je separat für den Ortsbildschutz, den Denkmalschutz und die Bodenaltertümer erstellt.
 
 <sup>3</sup> Sie sind regelmässig nachzuführen. \*
 
-###### Art. 6 \* 2. Inhalt, Einsichtnahme
+###### Art. 6 \* 2. Inhalt \*
 
 <sup>1</sup> Die Inventare enthalten:
 
@@ -77,7 +80,7 @@ beschliesst:
 - 2. Gebäudefluchten und Firstrichtungen;
 - 3. Freiräume und Bäume.
 
-<sup>3</sup> Die Inventare können bei der zuständigen Direktion sowie bei der örtlichen Gemeindekanzlei eingesehen werden.
+<sup>3</sup> … \*
 
 ###### Art. 7 \* 3. Einstufung der geschützten Objekte
 
@@ -87,26 +90,36 @@ beschliesst:
 
 <sup>3</sup> Geschützte Objekte von nationaler Bedeutung werden vom Bund bezeichnet.
 
+###### Art. 7a \* 4. Einstufung der schutzwürdigen Objekte
+
+<sup>1</sup> Die als schutzwürdig in einem Inventar enthaltenen Objekte werden gestützt auf die Schutzvermutung in drei Stufen unterteilt (A, B, C). Die Schutzvermutung richtet sich nach dem Eigen- und Situationswert der Objekte.
+
+<sup>2</sup> Der Regierungsrat regelt die Einstufung in einer Verordnung.
+
+<sup>3</sup> Inventare der schutzwürdigen Objekte entfalten keine Rechtswirkung gegenüber Eigentümerinnen und Eigentümern. Sie sind von den Behörden zu beachten.
+
 # 3 Schutz der Ortsbilder
 
 ###### Art. 8 Ortsbildschutz
 
-<sup>1</sup> Der Ortsbildschutz richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung[^3]. \*
+<sup>1</sup> Der Ortsbildschutz wird sichergestellt: \*
 
-<sup>2</sup> Der Ortsbildschutz wird sichergestellt durch:
+- 1. \* durch Schutzzonen in den kommunalen Zonenplänen und Vorschriften in den kommunalen Bau- und Zonenreglementen (Ortsbildschutzzonen); und
+- 2. \* bei der Erfüllung von Bundesaufgaben durch das Bundesinventar ISOS[^3] (geschützte Ortsbilder).
 
-- 1. den kantonalen Richtplan;
-- 2. Schutzzonen in den Zonenplänen und Vorschriften in den Bau- und Zonenreglementen der Gemeinden.
+<sup>2</sup> Bei der Ausscheidung der Ortsbildschutzzonen sind insbesondere die eidgenössischen und kantonalen Inventare sowie der kantonale Richtplan zu berücksichtigen. \*
 
-<sup>3</sup> Die Baubewilligungsbehörde darf im Bereich von geschützten Ortsbildern Neubauten und wesentliche Umbauten nur gestützt auf eine Stellungnahme der Kommission für Denkmalpflege bewilligen. \*
+<sup>3–5</sup> … \*
 
-<sup>4</sup> Für Bauten und Anlagen in geschützten Ortsbildern ist vor dem Entscheid über die Bewilligung eines Abbruchs die Genehmigung der Kommission für Denkmalpflege einzuholen. \*
+###### Art. 8a \* Bauvorhaben in Ortsbildschutzzonen und geschützten Ortsbildern
 
-<sup>5</sup> Die Abbruchbewilligung ist zu verweigern, wenn berechtigte Interessen der Denkmalpflege entgegenstehen. \*
+<sup>1</sup> Die Fachstelle für Denkmalpflege nimmt Stellung zu baubewilligungspflichtigen Veränderungen in Ortsbildschutzzonen und geschützten Ortsbildern. Sie kann auf eine Stellungnahme verzichten.
+
+<sup>2</sup> Sie nimmt Stellung zu Abbruchgesuchen von Bauten und Anlagen. Die Baubewilligungsbehörde verweigert die Abbruchbewilligung, wenn dieser berechtigte Interessen der Denkmalpflege entgegenstehen.
 
 ###### Art. 9 Beiträge
 
-<sup>1</sup> Bei Objekten, die Teil geschützter Ortsbilder sind, jedoch nicht unter Denkmalschutz stehen, kann der Kanton Beiträge an denkmalpflegerische Massnahmen leisten, wenn diese im Interesse des Ortsbildschutzes erfolgen und fachgerecht ausgeführt werden.
+<sup>1</sup> Bei Objekten, die Teil von Ortsbildschutzzonen sind, jedoch nicht unter Denkmalschutz stehen, kann der Kanton Beiträge an denkmalpflegerische Massnahmen leisten, wenn diese im Interesse des Ortsbildschutzes erfolgen und fachgerecht ausgeführt werden. \*
 
 <sup>2</sup> Die Gewährung von Beiträgen ist mit Bedingungen und Auflagen zu verbinden, welche die bestimmungsgemässe Verwendung der Beiträge sicherstellen.
 
@@ -114,18 +127,21 @@ beschliesst:
 
 ## 4.1 Unterschutzstellung
 
-###### Art. 10 Zuständigkeit, Antragsberechtigung
+###### Art. 10 Rechtsformen, Zuständigkeiten \*
 
-<sup>1</sup> Der Regierungsrat ist zuständig, Kulturdenkmäler durch Verfügung unter Schutz zu stellen.
+<sup>1</sup> Kulturdenkmäler werden unter Schutz gestellt durch: \*
 
-<sup>2</sup> Der Entscheid über die Unterschutzstellung erfolgt von Amtes wegen oder auf Antrag; antragsberechtigt sind: \*
+- 1. \* Verfügung des Regierungsrats; oder
+- 2. \* Schutzvertrag des Regierungsrats mit der Eigentümerschaft.
+
+<sup>2</sup> Die Unterschutzstellung erfolgt von Amtes wegen oder auf Antrag hin. Antragsberechtigt sind: \*
 
 - 1. die Eigentümerinnen und Eigentümer;
 - 2. die Kommission für Denkmalpflege;
 - 3. die Gemeinden;
 - 4. die beschwerdeberechtigten Organisationen gemäss Art. 46 Abs. 2.
 
-<sup>3</sup> Eigentümerinnen und Eigentümer, die ein aktuelles Interesse glaubhaft machen, können beantragen, dass ein Kulturdenkmal nicht unter Schutz gestellt wird; binnen Jahresfrist ist der negative Feststellungsentscheid zu treffen oder das Unterschutzstellungsverfahren einzuleiten. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Regierungsrat kann von der Unterschutzstellung absehen, wenn diese im Hinblick auf die Bedeutung des zu schützenden Objektes unverhältnismässig hohe Aufwendungen erfordern würde. \*
 
@@ -133,7 +149,7 @@ beschliesst:
 
 <sup>1</sup> Die Unterschutzstellung sichert die Erhaltung des Schutzobjektes, verhindert Beeinträchtigungen, stellt dessen Pflege und Unterhalt sicher und ordnet nötigenfalls die Restaurierung an.
 
-<sup>2</sup> Die Verfügung enthält:
+<sup>2</sup> Die Verfügung oder der Schutzvertrag enthält: \*
 
 - 1. die genaue Bezeichnung des Schutzobjektes;
 - 2. den Schutzzweck und die Beschreibung des Schutzwertes;
@@ -141,13 +157,15 @@ beschliesst:
 
 ###### Art. 12 \* Verfahren
 
-<sup>1</sup> Vor der Unterschutzstellung ist den betroffenen und den weiteren Eigentümerinnen und Eigentümern von im näheren Sichtbereich gelegenen Grundstücken, der Gemeinde sowie den beschwerdeberechtigten Organisationen gemäss Art. 46 Abs. 2 Gelegenheit zu geben, sich zu der beabsichtigten Massnahme schriftlich zu äussern.
+<sup>1</sup> Die Direktion veröffentlicht die beabsichtigte Schutzmassnahme unter Hinweis auf die Möglichkeit zur Einwendung im Amtsblatt. Sie legt den Entwurf der Verfügung oder des Schutzvertrags mit Beilagen während 30 Tagen zur öffentlichen Einsicht auf. \*
 
-<sup>2</sup> Den am Verfahren Beteiligten ist ein begründeter Entscheid zuzustellen.
+<sup>2</sup> Während der Auflagefrist kann bei der Direktion schriftlich und begründet Einwendung erhoben werden. \*
+
+<sup>2a</sup> Kann eine Einwendung nicht bereinigt werden, erfolgt die Unterschutzstellung durch Verfügung. \*
 
 <sup>3</sup> Die Organe der Denkmalpflege sind befugt, die zu schützenden und die geschützten Objekte nach vorheriger Benachrichtigung der Eigentümerin oder des Eigentümers und der Besitzerin oder des Besitzers zu besichtigen.
 
-<sup>4</sup> Die Unterschutzstellung ist im Amtsblatt zu veröffentlichen.
+<sup>4</sup> Die rechtskräftige Unterschutzstellung ist im Amtsblatt zu veröffentlichen. \*
 
 ###### Art. 13 Vorsorgliche Massnahmen
 
@@ -174,7 +192,7 @@ beschliesst:
 
 ###### Art. 17 Aufhebung des Schutzes
 
-<sup>1</sup> Fallen die massgebenden Gründe für den Schutz dahin, hebt der Regierungsrat die Unterschutzstellung auf.
+<sup>1</sup> Fallen die massgebenden Gründe für den Schutz dahin, hebt der Regierungsrat die Verfügung oder gemeinsam mit der Eigentümerschaft den Schutzvertrag auf. Können sich die Parteien über die Aufhebung eines Schutzvertrages nicht einigen, erlässt der Regierungsrat eine Verfügung. \*
 
 <sup>2</sup> Er veranlasst die Streichung im Inventar, die Löschung der Anmerkung im Grundbuch und die Veröffentlichung des Aufhebungsbeschlusses im Amtsblatt.
 
@@ -186,7 +204,9 @@ beschliesst:
 
 <sup>2</sup> Geschützte Kulturdenkmäler dürfen durch bauliche Veränderungen in der Umgebung in ihrer Wirkung nicht beeinträchtigt werden. Als Umgebung gilt der nähere Sichtbereich des Objektes beziehungsweise die in der Nutzungsplanung festgesetzte Schutzzone.
 
-<sup>3</sup> Veränderungen am Schutzobjekt oder in dessen näherem Sichtbereich setzen die Zustimmung der Kommission für Denkmalpflege oder eines Fachausschusses dieser Kommission voraus. Die Kommission kann für bestimmte Aufgaben diese Kompetenz der Fachstelle für Denkmalpflege übertragen. \*
+<sup>3</sup> Die Fachstelle für Denkmalpflege erteilt eine Bewilligung für baubewilligungspflichtige Veränderungen an einem Schutzobjekt. Zu Veränderungen im näheren Sichtbereich eines Schutzobjektes nimmt sie zuhanden der Baubewilligungsbehörde Stellung. \*
+
+<sup>3a</sup> Übrige Veränderungen an einem Schutzobjekt bedürfen der Bewilligung der Fachstelle für Denkmalpflege. \*
 
 <sup>4</sup> Bei Mobilien kann die Aufbewahrung des Gegenstandes an einem geeigneten, wenn möglich allgemein zugänglichen Ort angeordnet werden.
 
@@ -278,6 +298,25 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt durch Verordnung das Verfahren für die Ausrichtung von Beiträgen, bezeichnet die beitragsberechtigten Kosten, bestimmt die mindestens zu verfügenden Bedingungen und Auflagen und die Voraussetzungen für eine Beitragserhöhung.
 
+# 4a Schutzwürdige Objekte \*
+
+###### Art. 30a \* 1. Zuständigkeiten
+
+<sup>1</sup> Die Fachstelle für Denkmalpflege nimmt Stellung zu:
+
+- 1. baubewilligungspflichtigen Veränderungen an schutzwürdigen Objekten mit Einstufung A;
+- 2. Abbruchgesuchen zu schutzwürdigen Objekten.
+
+<sup>2</sup> In allen übrigen Fällen entscheidet die Gemeinde ohne Einbezug der Fachstelle. Die Gemeinde stellt der Fachstelle ihren Entscheid zu.
+
+###### Art. 30b \* 2. Überprüfung der Schutzwürdigkeit
+
+<sup>1</sup> Eigentümerinnen und Eigentümer, die ein aktuelles Interesse nachweisen, können beantragen, dass die Schutzwürdigkeit eines Objekts überprüft wird.
+
+<sup>2</sup> Die Fachstelle für Denkmalpflege klärt die Schutzwürdigkeit des Objekts innert Jahresfrist ab und entscheidet über die Beibehaltung oder die Entlassung aus dem Inventar. Sie hört die Gemeinde und die Kommission für Denkmalpflege an. Sie informiert die Eigentümerinnen und Eigentümer über ihren Entscheid.
+
+<sup>3</sup> Ist ein hoher Schutzanspruch durch den Eigen- und Situationswert des Objekts ausgewiesen, hat die Kommission für Denkmalpflege die Unterschutzstellung zu beantragen.
+
 # 5 Bodenaltertümer
 
 ###### Art. 31 Zuständigkeit und Meldepflicht
@@ -298,7 +337,7 @@ beschliesst:
 
 <sup>1</sup> Werden bei Bau- und Grabarbeiten Bodenaltertümer entdeckt, ist dies unverzüglich der Fachstelle zu melden.
 
-<sup>2</sup> Die Arbeiten an der Fundstelle sind sofort einzustellen. Der Fund ist bis zum Eintreffen einer von der Fachstelle autorisierten Fachkraft unverändert in seiner ursprünglichen Lage zu belassen. Diese Verpflichtung erlischt nach Ablauf von drei Arbeitstagen seit der Anzeige, sofern die Fachstelle die Fundstelle nicht schon vorher freigegeben hat.
+<sup>2</sup> Die Arbeiten an der Fundstelle sind sofort einzustellen. Der Fund ist bis zum Eintreffen einer von der Fachstelle autorisierten Fachkraft unverändert in seiner ursprünglichen Lage zu belassen. Diese Verpflichtung erlischt nach Ablauf von fünf Arbeitstagen seit der Anzeige, sofern die Fachstelle die Fundstelle nicht schon vorher freigegeben hat. \*
 
 <sup>3</sup> Binnen dieser Frist trifft die Fachstelle die zur Bergung, Verwahrung und Dokumentation des Fundes notwendigen Vorkehrungen und es können vorsorgliche Schutzmassnahmen gemäss Art. 33a verfügt werden. \*
 
@@ -318,7 +357,7 @@ beschliesst:
 
 ###### Art. 35 Grabungen
 
-<sup>1</sup> Für das Forschen und Graben nach Bodenaltertümern ist der Kanton zuständig. Die zuständige Direktion kann ausgewiesene Fachpersonen und Organisationen mit Grabungen beauftragen.
+<sup>1</sup> Für das Forschen und Graben nach Bodenaltertümern ist der Kanton zuständig. \*
 
 <sup>2</sup> Das Forschen und Graben nach Bodenaltertümern durch Dritte bedarf der Bewilligung der Fachstelle.
 
@@ -342,13 +381,13 @@ beschliesst:
 
 ###### Art. 39 \* Kommission für Denkmalpflege 1. Wahl
 
-<sup>1</sup> Der Regierungsrat wählt eine Kommission für Denkmalpflege mit sieben bis neun Mitgliedern und bezeichnet das Präsidium.
+<sup>1</sup> Der Regierungsrat wählt eine Fachkommission für Denkmalpflege mit drei bis fünf Mitgliedern und bezeichnet das Präsidium. \*
 
-<sup>2</sup> Die Denkmalpflegekommission wird paritätisch zusammengesetzt aus einem Präsidium mit Stichentscheid und je einer Gruppe aus Fachpersonen (Denkmalpflege, Architektur und Archäologie) und Vertretern (von Kanton, Gemeinden und Bausachverständigen).
+<sup>2</sup> … \*
 
 ###### Art. 39a 2. Aufgaben
 
-<sup>1</sup> Die Kommission erteilt die Zustimmung und Bewilligung gemäss Art. 18 Abs. 3.
+<sup>1</sup> Die Kommission oder einzelne Mitglieder der Kommission können von der Fachstelle in fachlichen Fragen konsultiert werden. \*
 
 <sup>2</sup> Sie stellt Antrag zu:
 
@@ -376,6 +415,7 @@ beschliesst:
 
 - 1. die Pflege geschützter Kulturobjekte;
 - 2. freiwillige Leistungen gemäss Art. 9 und Art. 42;
+- 2a. \* Dokumentationen und Forschungsvorhaben im Sinne dieses Gesetzes;
 - 3. ausserordentliche archäologische Aufwendungen für Grabungen und Baubegleitungen.
 
 <sup>2</sup> Dem Fonds werden zugewiesen: \*
@@ -389,8 +429,10 @@ beschliesst:
 
 <sup>3</sup> Im Rahmen der verfügbaren Mittel sind zuständig: \*
 
-- 1. die für die Denkmalpflege zuständige Direktion für Beitragszusicherungen gemäss Abs. 1 Ziff. 1 und 2 bis Fr. 100'000.–;
-- 2. der Regierungsrat für Beitragszusicherungen gemäss Abs. 1 Ziff. 1 und 2 über Fr. 100'000.– sowie für Beitragszusicherungen gemäss Abs. 1 Ziff. 3.
+- 1. \* aus dem Bereich der Denkmalpflege:
+  -  die für die Denkmalpflege zuständige Direktion für Beitragszusicherungen bis Fr. 100'000;
+  -  der Regierungsrat für Beitragszusicherungen über Fr. 100‘000.
+- 2. \* aus dem Bereich der Archäologie: der Regierungsrat.
 
 ###### Art. 42 \* Beiträge an freiwillige Leistungen
 
@@ -452,9 +494,7 @@ beschliesst:
 
 <sup>5</sup> Die Strafverfolgung verjährt mit Ablauf von drei Jahren nach Kenntnis der Tat, spätestens aber nach 10 Jahren seit der letzten strafbaren Handlung.
 
-###### Art. 49a \* Strafantrag
-
-<sup>1</sup> Das Antragsrecht im Sinne von Art. 217 StGB[^11] steht den zuständigen Direktionen und den Fachstellen gemäss Art. 38 zu.
+###### Art. 49a \* …
 
 # 9 Übergangs- und Schlussbestimmungen
 
@@ -468,17 +508,25 @@ beschliesst:
 
 <sup>2</sup> Beim Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem Recht zu entscheiden.
 
-<sup>3</sup> Die Regelung des Denkmalpflegefonds gemäss Art. 41 und des Kulturförderungsfonds gemäss dem Kulturförderungsgesetz[^12] findet erstmals auf das Rechnungsjahr 2004 Anwendung.
+<sup>3</sup> Die Regelung des Denkmalpflegefonds gemäss Art. 41 und des Kulturförderungsfonds gemäss dem Kulturförderungsgesetz[^11] findet erstmals auf das Rechnungsjahr 2004 Anwendung.
+
+###### Art. 51a \* Übergangsbestimmungen zur Änderung vom 28. Februar 2024
+
+<sup>1</sup> In Verfahren, die beim Inkrafttreten der Änderung vom 28. Februar 2024 hängig sind, ist das neue Recht anwendbar.
+
+<sup>2</sup> Das bisherige Recht ist anwendbar in Rechtsmittelverfahren zu Entscheiden nach bisherigem Recht. Ist in einem solchen Verfahren ein Entscheid der Kommission für Denkmalpflege erforderlich, richtet sich deren Zusammensetzung nach dem neuen Recht.
+
+<sup>3</sup> Der Regierungsrat wählt innert eines Monats nach Inkrafttreten dieser Änderung eine neue Kommission für Denkmalpflege für den Rest der Legislaturperiode 2022-2026.
 
 ###### Art. 52 Änderung des Baugesetzes
 
-<sup>1</sup> Das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz)[^13] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz)[^12] wird wie folgt geändert: …
 
 ###### Art. 53 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt unter Vorbehalt der Genehmigung des Bundes den Zeitpunkt des Inkrafttretens[^14].
+<sup>2</sup> Der Regierungsrat bestimmt unter Vorbehalt der Genehmigung des Bundes den Zeitpunkt des Inkrafttretens[^13].
 
 A 2004, 213, 1111
 
@@ -523,6 +571,52 @@ A 2004, 213, 1111
 | 28.09.2016 | 01.01.2017 | Art. 41 Abs. 2 | geändert | A 2016, 1649, 2078 |
 | 28.09.2016 | 01.01.2017 | Art. 41 Abs. 3 | geändert | A 2016, 1649, 2078 |
 | 27.05.2020 | 01.01.2021 | Art. 41 Abs. 2, 1. | geändert | A 2020, 1119, 1846 |
+| 28.02.2024 | 01.06.2024 | Art. 2 Abs. 2, 1a. | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 3 Abs. 3 | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 5 Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 6 | Titel geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 6 Abs. 3 | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 7a | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 1, 1. | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 1, 2. | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 2 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 2, 1. | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 2, 2. | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 3 | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 4 | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8 Abs. 5 | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 8a | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 9 Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 10 | Titel geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 10 Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 10 Abs. 1, 1. | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 10 Abs. 1, 2. | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 10 Abs. 2 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 10 Abs. 3 | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 11 Abs. 2 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 12 Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 12 Abs. 2 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 12 Abs. 2a | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 12 Abs. 4 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 17 Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 18 Abs. 3 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 18 Abs. 3a | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Titel 4a | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 30a | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 30b | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 33 Abs. 2 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 35 Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 39 Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 39 Abs. 2 | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 39a Abs. 1 | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 41 Abs. 1, 2a. | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 41 Abs. 3, 1. | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 41 Abs. 3, 1., a) | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 41 Abs. 3, 1., b) | eingefügt | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 41 Abs. 3, 2. | geändert | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 49a | aufgehoben | 2024-016 |
+| 28.02.2024 | 01.06.2024 | Art. 51a | eingefügt | 2024-016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -530,34 +624,78 @@ A 2004, 213, 1111
 |---|---|---|---|---|
 | Erlass | 04.02.2004 | 01.07.2004 | Erstfassung | A 2004, 213, 1111 |
 | Erlasstitel | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 2 Abs. 2, 1a. | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 3 Abs. 3 | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
 | Art. 5 Abs. 1 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 5 Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 5 Abs. 3 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
 | Art. 6 | 21.05.2014 | 01.09.2014 | totalrevidiert | A 2014, 964, 1489 |
+| Art. 6 | 28.02.2024 | 01.06.2024 | Titel geändert | 2024-016 |
+| Art. 6 Abs. 3 | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
 | Art. 7 | 21.05.2014 | 01.09.2014 | totalrevidiert | A 2014, 964, 1489 |
+| Art. 7a | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
 | Art. 8 Abs. 1 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 8 Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 8 Abs. 1, 1. | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 8 Abs. 1, 2. | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 8 Abs. 2 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 8 Abs. 2, 1. | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
+| Art. 8 Abs. 2, 2. | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
 | Art. 8 Abs. 3 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 8 Abs. 3 | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
 | Art. 8 Abs. 4 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 8 Abs. 4 | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
 | Art. 8 Abs. 5 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 8 Abs. 5 | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
+| Art. 8a | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 9 Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 10 | 28.02.2024 | 01.06.2024 | Titel geändert | 2024-016 |
+| Art. 10 Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 10 Abs. 1, 1. | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 10 Abs. 1, 2. | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
 | Art. 10 Abs. 2 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 10 Abs. 2 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 10 Abs. 3 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 10 Abs. 3 | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
 | Art. 10 Abs. 4 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 11 Abs. 2 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 12 | 21.05.2014 | 01.09.2014 | totalrevidiert | A 2014, 964, 1489 |
+| Art. 12 Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 12 Abs. 2 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 12 Abs. 2a | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 12 Abs. 4 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 14 | 21.05.2014 | 01.09.2014 | aufgehoben | A 2014, 964, 1489 |
+| Art. 17 Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 18 Abs. 3 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 18 Abs. 3 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 18 Abs. 3a | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
 | Art. 22 Abs. 3 | 23.01.2008 | 01.05.2008 | geändert | A 2008, 179, 694 |
 | Art. 26 Abs. 1 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
 | Art. 27 | 24.10.2007 | 01.01.2008 | totalrevidiert | A 2007, 1734, A 2008, 92 |
 | Art. 27 Abs. 6 | 21.05.2014 | 01.09.2014 | aufgehoben | A 2014, 964, 1489 |
+| Titel 4a | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 30a | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 30b | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
 | Art. 31 Abs. 3 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 33 Abs. 2 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 33 Abs. 3 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
 | Art. 33a | 21.05.2014 | 01.09.2014 | eingefügt | A 2014, 964, 1489 |
 | Art. 34 Abs. 1 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
 | Art. 34 Abs. 3 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 35 Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 39 | 21.05.2014 | 01.09.2014 | totalrevidiert | A 2014, 964, 1489 |
+| Art. 39 Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 39 Abs. 2 | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
+| Art. 39a Abs. 1 | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 41 Abs. 1 | 21.05.2014 | 01.09.2014 | geändert | A 2014, 964, 1489 |
+| Art. 41 Abs. 1, 2a. | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
 | Art. 41 Abs. 2 | 28.09.2016 | 01.01.2017 | geändert | A 2016, 1649, 2078 |
 | Art. 41 Abs. 2, 1. | 27.05.2020 | 01.01.2021 | geändert | A 2020, 1119, 1846 |
 | Art. 41 Abs. 3 | 28.09.2016 | 01.01.2017 | geändert | A 2016, 1649, 2078 |
+| Art. 41 Abs. 3, 1. | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
+| Art. 41 Abs. 3, 1., a) | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 41 Abs. 3, 1., b) | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
+| Art. 41 Abs. 3, 2. | 28.02.2024 | 01.06.2024 | geändert | 2024-016 |
 | Art. 42 | 21.05.2014 | 01.09.2014 | totalrevidiert | A 2014, 964, 1489 |
 | Art. 44 | 21.05.2014 | 01.09.2014 | totalrevidiert | A 2014, 964, 1489 |
 | Art. 45 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
@@ -565,10 +703,12 @@ A 2004, 213, 1111
 | Art. 49 | 25.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1705, A 2007 |
 | Art. 49 | 21.05.2014 | 01.09.2014 | totalrevidiert | A 2014, 964, 1489 |
 | Art. 49a | 21.05.2014 | 01.09.2014 | eingefügt | A 2014, 964, 1489 |
+| Art. 49a | 28.02.2024 | 01.06.2024 | aufgehoben | 2024-016 |
+| Art. 51a | 28.02.2024 | 01.06.2024 | eingefügt | 2024-016 |
 
 [^1]: SR 210
 [^2]: SR 451
-[^3]: NG 611.1
+[^3]: Bundesinventar der schützenswerten Ortsbilder der Schweiz von nationaler Bedeutung
 [^4]: NG 266.1
 [^5]: NG 266.1
 [^6]: NG 266.1
@@ -576,7 +716,6 @@ A 2004, 213, 1111
 [^8]: SR 210
 [^9]: SR 451
 [^10]: NG 265.1
-[^11]: SR 311.0
-[^12]: NG 321.1
-[^13]: NG 611.1
-[^14]: Vom Bund genehmigt am 5. März 2004; Datum des Inkrafttretens: 1. Juli 2004
+[^11]: NG 321.1
+[^12]: NG 611.1
+[^13]: Vom Bund genehmigt am 5. März 2004; Datum des Inkrafttretens: 1. Juli 2004
