@@ -3,441 +3,205 @@ jurisdiction: "AI"
 number: "211.640"
 title: "Verordnung über das Alpregister im Grundbuch"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210004/de"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.640/versions/2280/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1309"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 211.640
 
-Verordnung über das Alpregister im
-Grundbuch
-vom 22. November 2004 (Stand 1. November 2021)
+Verordnung über das Alpregister im Grundbuch
+
+vom 22.11.2004 (Stand 01.06.2024)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 59 Abs. 3 und Art. 949 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) sowie Art. 99 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 29. April 2012 (EG
-ZGB), *
+
+gestützt auf Art. 59 Abs. 3 und Art. 949 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) sowie Art. 99 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 29. April 2012 (EG ZGB), \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# I. Allgemeine Bestimmungen
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Das zuständige Grundbuchamt führt ein Alpregister über Alpen und Weiden, die im Eigentum
-1
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle führt ein Alpregister über Alpen und Weiden, die im Eigentum \*
 
-a)
-b)
-
-des Kantons Appenzell I.Rh. mit selbständigen Anteilrechten Dritter
-(Gemeine Alpen) oder
-von Alpgenossenschaften mit selbständigen Anteilrechten
+- a) des Kantons Appenzell I.Rh. mit selbständigen Anteilrechten Dritter (Gemeine Alpen) oder
+- b) von Alpgenossenschaften mit selbständigen Anteilrechten
 
 stehen.
-Art. 1a *
-1
 
-Begriffsbestimmung
+###### Art. 1a \* …
 
-In dieser Verordnung gilt als Grundbuchamt
+###### Art. 2 Anteilrechte
 
-a)
-b)
+<sup>1</sup> Die Anteilrechte (Hüttenrechte) sind von Gesetzes wegen den Grundstücken im Sinne von Art. 655 Abs. 2 Ziff. 2. ZGB gleichgestellt. Die Anteilrechte umfassen:
 
-im inneren Landesteil das Grundbuch- und Erbschaftsamt Appenzell;
-im äusseren Landesteil das Grundbuchamt Oberegg.
+- a) die anteilmässigen Nutzungsrechte (Bruchteile der Gesamtnutzung der Alp) im Sinne des Alpgesetzes vom 30. April 1995 an einer Gemeinen Alp;
+- b) Nutzungsrechte im Sinne der Statuten der Alpgenossenschaften an einer bestimmten Privaten Alp aufgrund der zugeteilten Anzahl Stösse (1 Stoss = 1 Kuhrecht);
+- c) Rechte, als Eigentümer[^1] landwirtschaftliche Bauten (Alphütte, Stallbauten usw.) zu erstellen und zu betreiben.
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>2</sup> Die Veräusserung von Anteilrechten und die Begründung von beschränkten dinglichen Rechten an ihnen bedarf zu ihrer Gültigkeit der Eintragung in das Alpregister.
 
-211.640
-Art. 2
+<sup>3</sup> Sind Anteilrechte verpfändet, darf die Alpgenossenschaft das Grundeigentum nur mit Bewilligung der Standeskommission verpfänden. Diese kann insbesondere erteilt werden, wenn die Verpfändung zur Durchführung von Bodenverbesserungen oder zur Erstellung und Verbesserung von Gebäuden sowie von Wegen erfolgt.
 
-Kanton Appenzell Innerrhoden
-Anteilrechte
+<sup>4</sup> Die Verträge über Kauf, Tausch, Schenkung oder Verpfändung von Anteilrechten, die Begründung eines Nutzniessungsrechtes an solchen und die Begründung eines Kaufs- oder Rückkaufsrechtes bedürfen der öffentlichen Beurkundung durch den Grundbuchverwalter.
 
-Die Anteilrechte (Hüttenrechte) sind von Gesetzes wegen den Grundstücken im Sinne von Art. 655 Abs. 2 Ziff. 2. ZGB gleichgestellt. Die Anteilrechte umfassen:
-1
+<sup>5</sup> Die Bestimmungen des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) finden auf die Anteilrechte sinngemässe Anwendung.
 
-a)
-b)
-c)
+###### Art. 3 Alpregister
 
-die anteilmässigen Nutzungsrechte (Bruchteile der Gesamtnutzung
-der Alp) im Sinne des Alpgesetzes vom 30. April 1995 an einer
-Gemeinen Alp;
-Nutzungsrechte im Sinne der Statuten der Alpgenossenschaften an
-einer bestimmten Privaten Alp aufgrund der zugeteilten Anzahl Stösse (1 Stoss = 1 Kuhrecht);
-Rechte, als Eigentümer1) landwirtschaftliche Bauten (Alphütte, Stallbauten usw.) zu erstellen und zu betreiben.
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle legt über die Anteilrechte ein Alpregister an und führt dieses nach. \*
 
-Die Veräusserung von Anteilrechten und die Begründung von beschränkten dinglichen Rechten an ihnen bedarf zu ihrer Gültigkeit der Eintragung in
-das Alpregister.
-2
+<sup>2</sup> Das Alpregister bildet einen Bestandteil des Grundbuches. Es kann auf Papier oder mittels elektronischer Datenverarbeitung (EDV-Grundbuch) geführt werden.
 
-Sind Anteilrechte verpfändet, darf die Alpgenossenschaft das Grundeigentum nur mit Bewilligung der Standeskommission verpfänden. Diese kann
-insbesondere erteilt werden, wenn die Verpfändung zur Durchführung von
-Bodenverbesserungen oder zur Erstellung und Verbesserung von Gebäuden sowie von Wegen erfolgt.
-3
+<sup>3</sup> In das Alpregister sind einzutragen:
 
-Die Verträge über Kauf, Tausch, Schenkung oder Verpfändung von Anteilrechten, die Begründung eines Nutzniessungsrechtes an solchen und die
-Begründung eines Kaufs- oder Rückkaufsrechtes bedürfen der öffentlichen
-Beurkundung durch den Grundbuchverwalter.
-4
+- a) die anteilmässigen Nutzungsrechte sowie die dazugehörenden Gebäulichkeiten (Alphütte, Stallbauten usw.);
+- b) das Eigentum an den Anteilrechten;
+- c) die Grundpfandrechte an den Anteilrechten;
+- d) die Nutzniessungsrechte.
 
-Die Bestimmungen des Bundesgesetzes über das bäuerliche Bodenrecht
-vom 4. Oktober 1991 (BGBB) finden auf die Anteilrechte sinngemässe Anwendung.
-5
+<sup>4</sup> Andere Dienstbarkeiten als Nutzniessungsrechte können an Anteilrechten nicht begründet werden.
 
-Art. 3
+###### Art. 4 Eintragung des Kantons bzw. der Alpgenossenschaft
 
-Alpregister
+<sup>1</sup> Nach Inkrafttreten dieser Verordnung sind der Kanton Appenzell I.Rh. (Gemeine Alpen) bzw. die Alpgenossenschaft (Private Alpen) innert 12 Monaten als Eigentümer des Grundeigentums (Stammliegenschaft) in das Grundbuch einzutragen und die Hauptbuchblätter über den Umfang der Anteilrechte anzulegen.
 
-Das Grundbuchamt legt über die Anteilrechte ein Alpregister an und führt
-dieses nach.
-1
+<sup>2</sup> Im Grundbuch ist nach Massgabe der Statuten bzw. der Verordnung betreffend die Gemeinen Alpen (Alpbüchlein) vom 12. Februar 1996 auf den Bestand von Anteilrechten und auf deren Umfang hinzuweisen.
 
-Das Alpregister bildet einen Bestandteil des Grundbuches. Es kann auf Papier oder mittels elektronischer Datenverarbeitung (EDV-Grundbuch) geführt
-werden.
-2
+<sup>3</sup> Die Alpgenossenschaftsverwaltungen sind verpflichtet, von jeder bei ihnen angemeldeten Änderung von Anteilrechten der für das Grundbuchwesen zuständigen Stelle sofort schriftliche Mitteilung zu machen. Es ist ein genehmigter Versammlungsbeschluss einzureichen. \*
 
-1)
+<sup>4</sup> Das Land- und Forstwirtschaftsdepartement ist verpflichtet, von einer allfälligen Änderung der zulässigen Stosszahlen im Sinne von Art. 2 Abs. 1 des Alpbüchleins der für das Grundbuchwesen zuständigen Stelle sofort schriftliche Mitteilung zu machen. Der diesbezügliche Beschluss des Grossen Rates ist der für das Grundbuchwesen zuständigen Stelle einzureichen. \*
 
-2
+# II. Anlage der Hauptbuchblätter über die Anteilrechte
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 5 Aufruf
 
-Kanton Appenzell Innerrhoden
-3
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle erlässt innert sechs Monaten nach Inkrafttreten dieser Verordnung einen öffentlichen Aufruf im amtlichen Publikationsorgan, in welchem \*
 
-211.640
+- a) \* der Kanton Appenzell I.Rh. bzw. die Alpgenossenschaften aufzufordern sind, die vorhandenen genehmigten und rechtsgültigen Statuten und Protokolle sowie das Mitgliederverzeichnis und andere sachdienliche Unterlagen bei der für das Grundbuchwesen zuständigen Stelle einzureichen;
+- b) die Inhaber von Anteilrechten und andere Personen, deren Berechtigungen aus den Unterlagen des Kantons Appenzell I.Rh. bzw. der Alpgenossenschaft nicht hervorgehen, aufzufordern sind, ihre Rechte zur Aufnahme in die Hauptbuchblätter der Anteilrechte geltend zu machen.
 
-In das Alpregister sind einzutragen:
+<sup>2</sup> Die Eingabefrist beträgt einen Monat ab Datum der Publikation.
 
-a)
-b)
-c)
-d)
+###### Art. 6 Bereinigung der Anmeldungen
 
-die anteilmässigen Nutzungsrechte sowie die dazugehörenden Gebäulichkeiten (Alphütte, Stallbauten usw.);
-das Eigentum an den Anteilrechten;
-die Grundpfandrechte an den Anteilrechten;
-die Nutzniessungsrechte.
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle erledigt hinsichtlich der Gemeinen Alpen zusammen mit dem Vorsteher des Land- und Forstwirtschaftsdepartements und hinsichtlich der Privaten Alpen mit dem Vorstand der betroffenen Alpgenossenschaft die eingegangenen Begehren im Sinne von Art. 5 dieser Verordnung. \*
 
-Andere Dienstbarkeiten als Nutzniessungsrechte können an Anteilrechten
-nicht begründet werden.
-4
+<sup>2</sup> Können sich die Beteiligten (betroffener Anteilrechtseigentümer und Vorstand der Alpgenossenschaft) nicht gütlich einigen, so setzt die für das Grundbuchwesen zuständige Stelle eine Frist von 30 Tagen zur Einreichung der Klage beim Zivilgericht an. In der Regel wird das Gericht die Klägerrolle zuweisen: \*
 
-Art. 4
+- a) dem Ansprecher, der ein nicht im Grundbuch vollzogenes Recht geltend macht oder die Änderung eines Eintrages beantragt;
+- b) demjenigen, der ein im Grundbuch eingetragenes Recht ganz oder teilweise bestreitet.
 
-Eintragung des Kantons bzw. der Alpgenossenschaft
+<sup>3</sup> Nach Erledigung der strittigen Fälle meldet der Vorsteher des Land- und Forstwirtschaftsdepartementes bezüglich der Gemeinen Alpen bzw. der Vorstand der Alpgenossenschaft bezüglich der Privaten Alpen das Verzeichnis der Anteilrechtseigentümer und die an den Anteilrechten bestehenden Rechte und Lasten zur grundbuchlichen Behandlung an.
 
-Nach Inkrafttreten dieser Verordnung sind der Kanton Appenzell I.Rh.
-(Gemeine Alpen) bzw. die Alpgenossenschaft (Private Alpen) innert 12 Monaten als Eigentümer des Grundeigentums (Stammliegenschaft) in das
-Grundbuch einzutragen und die Hauptbuchblätter über den Umfang der Anteilrechte anzulegen.
-1
+###### Art. 7 Einrichtung des Alpregisters
 
-Im Grundbuch ist nach Massgabe der Statuten bzw. der Verordnung
-betreffend die Gemeinen Alpen (Alpbüchlein) vom 12. Februar 1996 auf den
-Bestand von Anteilrechten und auf deren Umfang hinzuweisen.
-2
+<sup>1</sup> Über die bereinigten Anteilrechte und pro Stammliegenschaft legt die für das Grundbuchwesen zuständige Stelle ein Hauptbuchblatt (Alpregister) an. \*
 
-Die Alpgenossenschaftsverwaltungen sind verpflichtet, von jeder bei ihnen
-angemeldeten Änderung von Anteilrechten dem Grundbuchamt sofort
-schriftliche Mitteilung zu machen. Es ist ein genehmigter Versammlungsbeschluss einzureichen.
-3
+###### Art. 8 Hauptbuchblatt über die Anteilrechte
 
-Das Land- und Forstwirtschaftsdepartement ist verpflichtet, von einer allfälligen Änderung der zulässigen Stosszahlen im Sinne von Art. 2 Abs. 1 des
-Alpbüchleins dem Grundbuchamt sofort schriftliche Mitteilung zu machen.
-Der diesbezügliche Beschluss des Grossen Rates ist dem Grundbuchamt
-einzureichen.
-4
+<sup>1</sup> Die Blätter über die Anteilrechte sind als Hauptbuchblätter anzulegen (Art. 945 Abs. 1 ZGB). Sie enthalten:
 
-3
+- a) die Bezeichnung des Eigentümers;
+- b) die Art des Eigentums (Grundstücksbeschrieb): Umfang der Anteilrechte (Gemeine Alpen), Anzahl Stösse (Private Alpen), Bauten mit Gebäude-Nummern;
+- c) die Erwerbsart;
+- d) die Nutzniessungsrechte;
+- e) die Grundpfandrechte.
 
-211.640
+<sup>2</sup> Die Hauptbuchblätter über die Anteilrechte sind zu nummerieren. Sie haben einen Hinweis auf die Stammliegenschaft zu enthalten. Die Hauptbuchblätter der Stammliegenschaften haben zusätzlich zu enthalten:
 
-Kanton Appenzell Innerrhoden
+- a) den Kanton Appenzell I.Rh. für die Gemeinen Alpen bzw. den Namen und den Sitz der Alpgenossenschaft (Private Alp);
+- b) das Datum der Inkraftsetzung der Hauptbuchblätter der Anteilrechte;
+- c) die Gesamtzahl der Anteilrechte (Stösse).
 
-II. Anlage der Hauptbuchblätter über die Anteilrechte
-Art. 5
+###### Art. 9 Schlusspublikation und Einspracherecht
 
-Aufruf
+<sup>1</sup> Der Abschluss der Bereinigungsarbeiten wird zur Einsichtnahme im amtlichen Publikationsorgan veröffentlicht.
 
-Das Grundbuchamt erlässt innert sechs Monaten nach Inkrafttreten dieser
-Verordnung einen öffentlichen Aufruf im amtlichen Publikationsorgan, in welchem
-1
+<sup>2</sup> Die Auflagefrist beträgt im Sinne von Abs. 1 dieses Artikels einen Monat.
 
-a)
+<sup>3</sup> Innert dieser Frist kann gegen die Eintragungen auf den Hauptbuchblättern bei der für das Grundbuchwesen zuständigen Stelle schriftlich Einsprache erhoben werden. Die Einsprachen sind in sinngemässer Anwendung von Art. 6 dieser Verordnung zu erledigen. \*
 
-b)
+###### Art. 10 Verifikation und Inkraftsetzung
 
-2
+<sup>1</sup> Nach Erledigung allfälliger Einsprachen unterbreitet die für das Grundbuchwesen zuständige Stelle die Hauptbuchblätter über die Anteilrechte der Standeskommission zur Prüfung. \*
 
-der Kanton Appenzell I.Rh. bzw. die Alpgenossenschaften aufzufordern sind, die vorhandenen genehmigten und rechtsgültigen Statuten
-und Protokolle sowie das Mitgliederverzeichnis und andere sachdienliche Unterlagen beim Grundbuchamt einzureichen;
-die Inhaber von Anteilrechten und andere Personen, deren Berechtigungen aus den Unterlagen des Kantons Appenzell I.Rh. bzw. der
-Alpgenossenschaft nicht hervorgehen, aufzufordern sind, ihre Rechte
-zur Aufnahme in die Hauptbuchblätter der Anteilrechte geltend zu
-machen.
+<sup>2</sup> Gestützt auf die vorgenommene Verifikation setzt die Standeskommission die Hauptbuchblätter über die Anteilrechte in Kraft und meldet dieselben zur Eintragung im Grundbuch an.
 
-Die Eingabefrist beträgt einen Monat ab Datum der Publikation.
+<sup>3</sup> Die für das Grundbuchwesen zuständige Stelle veröffentlicht die Inkraftsetzung im amtlichen Publikationsorgan. \*
 
-Art. 6
+###### Art. 11 Gebühren
 
-Bereinigung der Anmeldungen
+<sup>1</sup> Für die erstmalige Anlage der Hauptbuchblätter über die Anteilrechte werden keine Gebühren erhoben.
 
-Das Grundbuchamt erledigt hinsichtlich der Gemeinen Alpen zusammen
-mit dem Vorsteher des Land- und Forstwirtschaftsdepartementes und hinsichtlich der Privaten Alpen mit dem Vorstand der betroffenen Alpgenossenschaft die eingegangenen Begehren im Sinne von Art. 5 dieser Verordnung.
-1
+# III. Führung der Hauptbuchblätter über die Anteilrechte
 
-Können sich die Beteiligten (betroffener Anteilrechtseigentümer und Vorstand der Alpgenossenschaft) nicht gütlich einigen, so setzt das Grundbuchamt eine Frist von 30 Tagen zur Einreichung der Klage beim Zivilgericht
-an. In der Regel wird das Gericht die Klägerrolle zuweisen:
-2
+###### Art. 12 Grundsatz
 
-a)
-b)
+<sup>1</sup> Für die Führung der Hauptbuchblätter über die Anteilrechte gelten sinngemäss die Bestimmungen über die Führung des eidgenössischen Grundbuches.
 
-dem Ansprecher, der ein nicht im Grundbuch vollzogenes Recht geltend macht oder die Änderung eines Eintrages beantragt;
-demjenigen, der ein im Grundbuch eingetragenes Recht ganz oder
-teilweise bestreitet.
+<sup>2</sup> Die Standeskommission kann ergänzende Weisungen erlassen.
 
-Nach Erledigung der strittigen Fälle meldet der Vorsteher des Land- und
-Forstwirtschaftsdepartementes bezüglich der Gemeinen Alpen bzw. der Vorstand der Alpgenossenschaft bezüglich der Privaten Alpen das Verzeichnis
-der Anteilrechtseigentümer und die an den Anteilrechten bestehenden Rechte und Lasten zur grundbuchlichen Behandlung an.
-3
+###### Art. 13 Belege
 
-4
+<sup>1</sup> Die zur Führung der Hauptbuchblätter über die Anteilrechte gehörenden Belege gelten als Grundbuchbelege.
 
-Kanton Appenzell Innerrhoden
-Art. 7
+###### Art. 14 Gebühren
 
-211.640
+<sup>1</sup> Die Gebühren für die Führung der Hauptbuchblätter über die Anteilrechte bemessen sich nach der Verordnung über die Gebühren der kantonalen Verwaltung (GebV).
 
-Einrichtung des Alpregisters
+# IV. Schlussbestimmungen
 
-Über die bereinigten Anteilrechte und pro Stammliegenschaft legt das
-Grundbuchamt ein Hauptbuchblatt (Alpregister) an.
-1
+###### Art. 15 Inkrafttreten
 
-Art. 8
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat unter Vorbehalt der Genehmigung des Bundes[^2] in Kraft.
 
-Hauptbuchblatt über die Anteilrechte
+cGS -
 
-Die Blätter über die Anteilrechte sind als Hauptbuchblätter anzulegen (Art.
-945 Abs. 1 ZGB). Sie enthalten:
-1
+# Änderungstabelle – Nach Beschluss
 
-a)
-b)
-c)
-d)
-e)
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 22.11.2004 | 22.11.2004 | Erlass | Erstfassung | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 25.10.2021 | 01.11.2021 | Art. 1a | eingefügt | 2021-35 |
+| 05.02.2024 | 01.06.2024 | Art. 1 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 1a | aufgehoben | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 3 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 4 Abs. 3 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 4 Abs. 4 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 5 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 5 Abs. 1, a) | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 6 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 6 Abs. 2 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 7 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 9 Abs. 3 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 10 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 10 Abs. 3 | geändert | 2024-11 |
 
-die Bezeichnung des Eigentümers;
-die Art des Eigentums (Grundstücksbeschrieb): Umfang der Anteilrechte (Gemeine Alpen), Anzahl Stösse (Private Alpen), Bauten mit
-Gebäude-Nummern;
-die Erwerbsart;
-die Nutzniessungsrechte;
-die Grundpfandrechte.
+# Änderungstabelle – Nach Artikel
 
-Die Hauptbuchblätter über die Anteilrechte sind zu nummerieren. Sie haben einen Hinweis auf die Stammliegenschaft zu enthalten. Die Hauptbuchblätter der Stammliegenschaften haben zusätzlich zu enthalten:
-2
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 22.11.2004 | 22.11.2004 | Erstfassung | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 1a | 25.10.2021 | 01.11.2021 | eingefügt | 2021-35 |
+| Art. 1a | 05.02.2024 | 01.06.2024 | aufgehoben | 2024-11 |
+| Art. 3 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 4 Abs. 3 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 4 Abs. 4 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 5 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 5 Abs. 1, a) | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 6 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 6 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 7 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 9 Abs. 3 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 10 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
+| Art. 10 Abs. 3 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 
-a)
-b)
-c)
-
-den Kanton Appenzell I.Rh. für die Gemeinen Alpen bzw. den Namen
-und den Sitz der Alpgenossenschaft (Private Alp);
-das Datum der Inkraftsetzung der Hauptbuchblätter der Anteilrechte;
-die Gesamtzahl der Anteilrechte (Stösse).
-
-Art. 9
-
-Schlusspublikation und Einspracherecht
-
-Der Abschluss der Bereinigungsarbeiten wird zur Einsichtnahme im amtlichen Publikationsorgan veröffentlicht.
-1
-
-2
-
-Die Auflagefrist beträgt im Sinne von Abs. 1 dieses Artikels einen Monat.
-
-Innert dieser Frist kann gegen die Eintragungen auf den Hauptbuchblättern
-beim Grundbuchamt schriftlich Einsprache erhoben werden. Die Einsprachen sind in sinngemässer Anwendung von Art. 6 dieser Verordnung zu erledigen.
-3
-
-Art. 10
-
-Verifikation und Inkraftsetzung
-
-Nach Erledigung allfälliger Einsprachen unterbreitet das Grundbuchamt die
-Hauptbuchblätter über die Anteilrechte der Standeskommission zur Prüfung.
-1
-
-5
-
-211.640
-
-Kanton Appenzell Innerrhoden
-
-Gestützt auf die vorgenommene Verifikation setzt die Standeskommission
-die Hauptbuchblätter über die Anteilrechte in Kraft und meldet dieselben zur
-Eintragung im Grundbuch an.
-2
-
-Das Grundbuchamt veröffentlicht die Inkraftsetzung im amtlichen Publikationsorgan.
-3
-
-Art. 11
-
-Gebühren
-
-Für die erstmalige Anlage der Hauptbuchblätter über die Anteilrechte werden keine Gebühren erhoben.
-1
-
-III. Führung der Hauptbuchblätter über die Anteilrechte
-Art. 12
-
-Grundsatz
-
-Für die Führung der Hauptbuchblätter über die Anteilrechte gelten sinngemäss die Bestimmungen über die Führung des eidgenössischen Grundbuches.
-1
-
-2
-
-Die Standeskommission kann ergänzende Weisungen erlassen.
-
-Art. 13
-
-Belege
-
-Die zur Führung der Hauptbuchblätter über die Anteilrechte gehörenden
-Belege gelten als Grundbuchbelege.
-1
-
-Art. 14
-
-Gebühren
-
-Die Gebühren für die Führung der Hauptbuchblätter über die Anteilrechte
-bemessen sich nach der Verordnung über die Gebühren der kantonalen
-Verwaltung (GebV).
-1
-
-6
-
-Kanton Appenzell Innerrhoden
-
-211.640
-
-IV. Schlussbestimmungen
-Art. 15
-
-Inkrafttreten
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat unter Vorbehalt der Genehmigung des Bundes1) in Kraft.
-1
-
-1)
-
-Vom Eidg. Justiz- und Polizeidepartement genehmigt am 16. Dezember 2004.
-
-7
-
-211.640
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-22.11.2004
-
-22.11.2004
-
-Erlass
-
-Erstfassung
-
--
-
-01.12.2014
-
-01.12.2014
-
-Ingress
-
-geändert
-
--
-
-25.10.2021
-
-01.11.2021
-
-Art. 1a
-
-eingefügt
-
-2021-35
-
-8
-
-211.640
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-22.11.2004
-
-22.11.2004
-
-Erstfassung
-
--
-
-Ingress
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Art. 1a
-
-25.10.2021
-
-01.11.2021
-
-eingefügt
-
-2021-35
-
-9
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Eidg. Justiz- und Polizeidepartement genehmigt am 16. Dezember 2004.
