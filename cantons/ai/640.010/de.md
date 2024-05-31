@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.010"
 title: "Steuerverordnung"
 lang: "de"
-version: "2021-11-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.010/versions/1961/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.010/versions/2281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 20.11.2000 (Stand 01.11.2021)
+vom 20.11.2000 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -312,7 +312,7 @@ beschliesst:
 
 ###### Art. 45 Steuererhebung (Art. 116 und 158 Abs. 2 StG)
 
-<sup>1</sup> Die Rechnung der für das Grundbuch zuständigen Stelle gilt als Veranlagungsverfügung im Sinne von Art. 127 StG. \*
+<sup>1</sup> Die Rechnung der für das Grundbuchwesen zuständigen Stelle gilt als Veranlagungsverfügung im Sinne von Art. 127 StG. \*
 
 <sup>2</sup> Die Steuerpflicht obliegt ausschliesslich dem Erwerber des Grundstücks, auch wenn sich der Veräusserer zur teilweisen oder vollständigen Bezahlung der Handänderungssteuer verpflichtet hat. Der Erwerber ist Steuersubjekt. Ihm ist die Veranlagungsverfügung zu eröffnen.
 
@@ -388,9 +388,9 @@ beschliesst:
 
 ###### Art. 56 Gesetzliches Pfandrecht (Art. 166 StG)
 
-<sup>1</sup> Die für das Grundbuch zuständigen Stellen melden der kantonalen Steuerverwaltung vor dem Eintrag ins Grundbuch den mutmasslichen Veräusserungserlös. Gestützt darauf stellt diese den provisorischen Grundstückgewinnsteuerbetrag als Depot in Rechnung. \*
+<sup>1</sup> Die für das Grundbuchwesen zuständige Stelle meldet der kantonalen Steuerverwaltung vor dem Eintrag ins Grundbuch den mutmasslichen Veräusserungserlös. Gestützt darauf stellt diese den provisorischen Grundstückgewinnsteuerbetrag als Depot in Rechnung. \*
 
-<sup>2</sup> Die für das Grundbuch zuständigen Stellen machen die Vertragsparteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Pfandrechtes für die Liegenschafts- und Grundstückgewinnsteuern aufmerksam. Sie erwähnen insbesondere, dass das Grundstück des Erwerbers allenfalls für sämtliche noch nicht beglichene Forderungen haftet und dass der Erwerber bei der Steuerbehörde schriftlich Auskunft über noch nicht bezahlte Grundsteuern verlangen kann. Die Tatsache, dass die Hinweise erfolgt sind, ist in der Urkunde festzuhalten. \*
+<sup>2</sup> Die für das Grundbuchwesen zuständige Stelle macht die Vertragsparteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Pfandrechts für die Liegenschafts- und Grundstückgewinnsteuern aufmerksam. Sie erwähnen insbesondere, dass das Grundstück des Erwerbers allenfalls für sämtliche noch nicht beglichene Forderungen haftet und dass der Erwerber bei der Steuerbehörde schriftlich Auskunft über noch nicht bezahlte Grundsteuern verlangen kann. Die Tatsache, dass die Hinweise erfolgt sind, ist in der Urkunde festzuhalten. \*
 
 # X. Steuerstrafrecht
 
@@ -475,6 +475,9 @@ cGS -
 | 25.10.2021 | 01.11.2021 | Art. 45 Abs. 1 | geändert | 2021-35 |
 | 25.10.2021 | 01.11.2021 | Art. 56 Abs. 1 | geändert | 2021-35 |
 | 25.10.2021 | 01.11.2021 | Art. 56 Abs. 2 | geändert | 2021-35 |
+| 05.02.2024 | 01.06.2024 | Art. 45 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 56 Abs. 1 | geändert | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 56 Abs. 2 | geändert | 2024-11 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -507,13 +510,16 @@ cGS -
 | Art. 40 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 42 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 45 Abs. 1 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
+| Art. 45 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 | Art. 46 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 52 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 53 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 53 Abs. 7 | 19.10.2020 | 01.01.2021 | geändert | 2020-42 |
 | Art. 56 Abs. 1 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 56 Abs. 1 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
+| Art. 56 Abs. 1 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 | Art. 56 Abs. 2 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
+| Art. 56 Abs. 2 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 | Art. 58<sup>bis</sup> | 22.06.2020 | 01.01.2020 | eingefügt | 2020-24 |
 | Art. 59 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 60 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
