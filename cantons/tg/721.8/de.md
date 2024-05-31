@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/237340/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/241508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "pdf"
 ---
@@ -12,23 +12,23 @@ format: "pdf"
 721.8
 
 Wassernutzungsgesetz (WNG)
-vom 25. August 1999 (Stand 1. Januar 2018)
+vom 25. August 1999 (Stand 1. Juni 2024)
 
 1. Allgemeine Bestimmungen
 § 1
 Öffentliches Wasser
 1 Als öffentliches Wasser hinsichtlich der Nutzung gelten:
 1.
-die Grundwasservorkommen mit einer mittleren Ergiebigkeit von gesamthaft
-über 500 Litern pro Minute;
+Die Grundwasservorkommen mit einer mittleren Ergiebigkeit von gesamthaft
+über 500 Litern pro Minute.
 2.
-das als See-, Fluss- oder Bachquelle natürlich zu Tage tretende Grundwasser,
+Das als See-, Fluss- oder Bachquelle natürlich zu Tage tretende Grundwasser,
 wenn dieses ein stehendes oder fliessendes Oberflächengewässer mit ständiger
 Wasserführung und einem festen Gerinne bildet oder massgeblich speist. Die
 Speisung gilt als massgeblich, wenn diese allein ein Oberflächengewässer bilden würde und eine mittlere Ergiebigkeit von gesamthaft über 300 Litern pro
-Minute aufweist;
+Minute aufweist.
 3.
-die offenen und eingedolten Oberflächengewässer, soweit an ihnen oder an
+Die offenen und eingedolten Oberflächengewässer, soweit an ihnen oder an
 Teilen von ihnen nicht Privateigentum nachgewiesen wird. In Leitungen oder
 Kanälen abgeleitetes Wasser bleibt öffentliches Wasser.
 4. * …
@@ -41,7 +41,7 @@ Oberflächengewässer
 Bett mit Uferböschung, Vorland und Damm einschliesslich des darin stehenden oder
 fliessenden Wassers, das darunter liegende Erdreich und die Luftsäule darüber.
 2 Das Gewässerbett besteht aus der dauernd oder regelmässig von Wasser überdeckten Landoberfläche; es reicht bis zum festgelegten Hochwasserprofil gemäss
-§ 36 Abs. 1 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren1). *
+§ 36 Abs. 1 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG)1). *
 3 Der Kanton kann öffentliche Oberflächengewässer nach Massgabe der öffentlichen
 Interessen als selbständige Grundstücke ausscheiden.
 
@@ -124,11 +124,11 @@ Sicherheitsleistung
 1 Die Konzessions- oder Bewilligungsbehörde kann von den Nutzungsberechtigten
 mit Ausnahme von Gemeinden oder Gemeindezweckverbänden eine Sicherheitsleistung verlangen für:
 1.
-die Kosten der Durchsetzung von Auflagen und Bedingungen;
+die Kosten der Durchsetzung von Auflagen und Bedingungen
 2.
-die Kosten der Wiederherstellung des Gewässerzustandes im Falle des Widerrufs oder des Erlöschens des Rechtes;
+die Kosten der Wiederherstellung des Gewässerzustandes im Falle des Widerrufs oder des Erlöschens des Rechtes
 3.
-die Deckung allfälliger Kosten zur Behebung von Schäden, die der Bau, Bestand oder Betrieb einer Anlage verursachen könnte.
+die Deckung allfälliger Kosten zur Behebung von Schäden, die der Bau, Bestand oder Betrieb einer Anlage verursachen könnte
 § 11
 Gemeinsame Nutzungen für Bewässerungen
 1 Nutzen mehrere Berechtigte in einem hydrologisch klar umgrenzten Raum öffentliches Wasser für Bewässerungen, kann die Konzessionsbehörde verlangen, dass sich
@@ -182,23 +182,22 @@ nach § 13 und § 14 beurteilt, wenn
 1.
 die Bauten oder Anlagen ganz oder teilweise innerhalb eines Oberflächengewässers gemäss § 2 liegen oder erstellt werden sollen oder
 2.
-die für die Erteilung der Baubewilligung gemäss Planungs- und Baugesetz 1)
-zuständige Gemeindebehörde zustimmt.
+die für die Erteilung der Baubewilligung gemäss Planungs- und Baugesetz
+(PBG)1) zuständige Gemeindebehörde zustimmt.
 2 Die Bewilligung enthält insbesondere die Beurteilung nach:
 1.
-Art. 21 und Art. 22 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz2);
+Art. 21 und Art. 22 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz2)
 2.
-Art. 24 des Bundesgesetzes über die Raumplanung3);
+Art. 24 des Bundesgesetzes über die Raumplanung3)
 3.
-Art. 39 des Bundesgesetzes über den Gewässerschutz4);
-4. * § 75 in Verbindung mit § 93 des Planungs- und Baugesetzes;
-5. * § 35 Abs. 2 und § 37 Abs. 1 des Gesetzes über den Wasserbau und den Schutz
-vor gravitativen Naturgefahren5);
+Art. 39 des Bundesgesetzes über den Gewässerschutz4)
+4. * § 75 in Verbindung mit § 93 PBG
+5. * § 35 Abs. 2 und § 37 Abs. 1 WBSNG
 6.
-Art. 8 des Bundesgesetzes über die Fischerei6).
+Art. 8 des Bundesgesetzes über die Fischerei5)
 3 Die betroffenen Gemeinden und die kantonalen Fachstellen sind vorgängig anzuhören.
-4 Mit der Beurteilung können Pflichtstrecken im Sinne von § 38 des Gesetzes über
-den Wasserbau und den Schutz vor gravitativen Naturgefahren festgelegt werden. *
+4 Mit der Beurteilung können Pflichtstrecken im Sinne von § 38 WBSNG festgelegt
+werden. *
 § 16
 Vorentscheid
 1 Über grundlegende Fragen der Nutzung von öffentlichem Wasser können bei der
@@ -212,13 +211,11 @@ höchstens fünf Jahre.
 3)
 4)
 5)
-6)
 
 RB 700
 SR 451
 SR 700
 SR 814.20
-RB 721.1
 SR 923.0
 
 5
@@ -232,15 +229,15 @@ WNG
 Verleihungsgebühren
 1 Für die Verleihung von Nutzungsrechten an öffentlichem Wasser erhebt die Konzessions- oder Bewilligungsbehörde für jedes volle Jahr der konzessionierten oder
 bewilligten Nutzungsdauer folgende Gebühren:
-1 * Fr. 0.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als
-Trink- oder Brauchwasser;
+1. * Fr. 0.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als
+Trink- oder Brauchwasser
 2.
 Fr. 0.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und
-mit 150 kW und Fr. 0.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
+mit 150 kW und Fr. 0.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen
 3. * Fr. 3.50 bis Fr. 13 pro m² der beanspruchten Bruttofläche für die räumliche
-Nutzung von Oberflächengewässern durch Bauten oder Anlagen;
-4. * Fr. 3 pro m² der beanspruchten Bruttofläche für Bootsstationierungen und zugehörige Anlagen der Gemeinde;
-5. * Fr. 150 pro Bojenplatz der Gemeinde.
+Nutzung von Oberflächengewässern durch Bauten oder Anlagen
+4. * Fr. 3 pro m² der beanspruchten Bruttofläche für Bootsstationierungen und zugehörige Anlagen der Gemeinde
+5. * Fr. 150 pro Bojenplatz der Gemeinde
 2 Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.
 3 Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach
 § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat 1) geschützt
@@ -253,26 +250,23 @@ Zweck
 § 19
 Begriff
 1 Wasserversorgungen im Sinne dieses Gesetzes sind alle Wasserversorgungen, die
-Erschliessungsanlagen gemäss Planungs- und Baugesetz 2) erstellen oder betreiben
-und das Wasser gegen Beiträge und Gebühren abgeben.
-
+Erschliessungsanlagen gemäss PBG erstellen oder betreiben und das Wasser gegen
+Beiträge und Gebühren abgeben.
+§ 20
+Aufgaben der Gemeinden
+1 Die öffentliche Wasserversorgung ist Sache der Gemeinden, soweit dieses Gesetz
+bestimmte Aufgaben nicht anderen Stellen überträgt.
 1)
-2)
 
 6
 
 RB 450.1
-RB 700
 
 WNG
 
 721.8
 
-§ 20
-Aufgaben der Gemeinden
-1 Die öffentliche Wasserversorgung ist Sache der Gemeinden, soweit dieses Gesetz
-bestimmte Aufgaben nicht anderen Stellen überträgt.
-2 Die Gemeinden erstellen ein generelles Wasserversorgungsprojekt als Grundlage
+Die Gemeinden erstellen ein generelles Wasserversorgungsprojekt als Grundlage
 für den Ausbau der Wasserversorgung. Sie berücksichtigen dabei die Vorgaben des
 kantonalen Richtplans und der Regionalstudien des Kantons. Das Projekt bedarf der
 Genehmigung des zuständigen Departementes des Regierungsrates.
@@ -280,6 +274,9 @@ Genehmigung des zuständigen Departementes des Regierungsrates.
 4 Sie erlassen ein Reglement über die Wasserversorgung.
 5 Sie führen die direkte Aufsicht über die weiteren Trägerschaften nach § 21, soweit
 die Verordnung diese Aufgabe nicht anderen Stellen überträgt.
+6 Es gilt das gesetzliche Vorkaufsrecht gemäss § 36a und § 36b PBG. *
+2
+
 § 21
 Weitere Trägerschaften
 1 Die Aufgaben der Gemeinden gemäss § 20 Abs. 1 bis Abs. 3 können durch Vertrag
@@ -300,6 +297,10 @@ Anschlusspflicht
 Ausnahmen bewilligen, sofern eine anderweitige einwandfreie Wasserversorgung
 zur Verfügung steht und der öffentlichen Wasserversorgung kein unzumutbarer
 Nachteil entsteht.
+§ 24
+Finanzierung
+1 Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die
+Träger der Wasserversorgungen Beiträge und Gebühren.
 
 7
 
@@ -307,12 +308,9 @@ Nachteil entsteht.
 
 WNG
 
-§ 24
-Finanzierung
-1 Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die
-Träger der Wasserversorgungen Beiträge und Gebühren.
-2 Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich
-nach den Bestimmungen des Planungs- und Baugesetzes1).
+Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich
+nach den Bestimmungen des PBG.
+2
 
 4. Räumliche Nutzung der Oberflächengewässer
 4.1. Allgemeines
@@ -320,11 +318,11 @@ nach den Bestimmungen des Planungs- und Baugesetzes1).
 Begriff und Umfang
 1 Als räumliche Nutzung der Oberflächengewässer gelten:
 1.
-Bauten und Anlagen wie Gebäude, Bootsstationierungen und zugehörige Anlagen, Stege, Flösse, Brücken, Leitungen;
+Bauten und Anlagen wie Gebäude, Bootsstationierungen und zugehörige Anlagen, Stege, Flösse, Brücken, Leitungen
 2.
-Auffüllungen von Gewässergebiet;
+Auffüllungen von Gewässergebiet
 3.
-Materialentnahmen.
+Materialentnahmen
 § 26
 Materialentnahme
 1 Das Recht, Material wie Sand, Kies oder Steine aus den öffentlichen Oberflächengewässern zur Verwertung zu entnehmen, steht dem Kanton zu.
@@ -338,11 +336,7 @@ Neues Land und öffentlicher Grund
 der Übertragung.
 3 Die durch Bauten und Anlagen beanspruchten Oberflächengewässer bleiben öffentlich.
 
-1)
-
 8
-
-RB 700
 
 WNG
 
@@ -355,11 +349,11 @@ Konzept
 erarbeitet der Regierungsrat im Rahmen der Richtplanung ein Konzept über die
 Bootsstationierung. Das Konzept ist behördenverbindlich und legt insbesondere fest:
 1.
-Ort und zulässige Flächenbeanspruchung der Bootsstationierung;
+Ort und zulässige Flächenbeanspruchung der Bootsstationierung
 2.
-die zulässigen Hafenbauten;
+die zulässigen Hafenbauten
 3.
-die übrigen erforderlichen Infrastrukturanlagen.
+die übrigen erforderlichen Infrastrukturanlagen
 2 Innerhalb konzessionierter Stationierungsflächen ist die konkrete Nutzung Sache
 der Gemeinde.
 3 Die Gemeinden regeln die Bootsstationierung auf ihrem Gebiet durch ein Reglement.
@@ -434,11 +428,12 @@ Erlass
 § 15 Abs. 2, 4.
 § 15 Abs. 2, 5.
 § 15 Abs. 4
-§ 17 Abs. 1, 1
+§ 17 Abs. 1, 1.
 § 17 Abs. 1, 3.
 § 17 Abs. 1, 4.
 § 17 Abs. 1, 5.
 § 17 Abs. 3
+§ 20 Abs. 6
 
 Beschluss
 25.08.1999
@@ -453,6 +448,7 @@ Beschluss
 22.04.2015
 22.04.2015
 22.04.2015
+24.01.2024
 
 Inkrafttreten
 01.01.2000
@@ -467,6 +463,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.06.2024
 
 Änderung
 Erstfassung
@@ -481,6 +478,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 
 Amtsblatt
 ABl. 35/1999
@@ -495,5 +493,6 @@ ABl. 35/1999
 18/2015
 18/2015
 18/2015
+5/2024
 
 11
