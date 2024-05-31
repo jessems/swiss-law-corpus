@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "551.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/551.11/versions/2542/show_as_json"
+version: "2024-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/551.11/versions/2772/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18545"
 format: "lexwork"
 ---
@@ -15,29 +15,19 @@ Polizeiverordnung \*
 
 (PolV)
 
-vom 19.06.2012 (Stand 01.01.2020)
+vom 19.06.2012 (Stand 01.06.2024)
 
 # 1. Allgemeine Bestimmungen
 
 ###### § 1 Zuständigkeit, Vorbehalt besonderer Regelungen
 
-<sup>1</sup> Das Departement für Justiz und Sicherheit ist zuständiges Departement im Sinne des Gesetzes.
+<sup>1</sup> Das Departement für Justiz und Sicherheit ist zuständiges Departement im Sinne des Polizeigesetzes (PolG)[^1]. \*
 
 <sup>2</sup> Soweit diese Verordnung und die gestützt darauf erlassenen Weisungen, Dienstvorschriften und innerbetrieblichen Erlassen keine besonderen Regelungen enthalten, gelangen die Bestimmungen über die Besoldung und die Rechtsstellung des Staatspersonals zur Anwendung.
 
 ###### § 2 Leistungsauftrag
 
-<sup>1</sup> Die Kantonspolizei erhält vom Departement einen jährlich zu überprüfenden Leistungsauftrag. Dieser enthält insbesondere folgende Produktegruppen und Produkte:
-
-- 1. Bewahrung der öffentlichen Ordnung und Sicherheit:
-  -  vorsorgliche Betreuung von Personen und Objekten;
-  -  vorsorgliche Betreuung des Verkehrs;
-  -  Bewilligungs- und Zulassungswesen;
-- 2. Ereignisbewältigung:
-  -  Bearbeitung von strafbaren Handlungen;
-  -  Bearbeitung von Unfällen;
-  -  Bearbeitung von Störungen der öffentlichen Ordnung und Sicherheit;
-  -  Dienstleistungen an Dritte.
+<sup>1</sup> Die Kantonspolizei erhält vom Departement einen jährlich zu überprüfenden Leistungsauftrag. \*
 
 ###### § 3 Aufträge anderer Amtsstellen
 
@@ -55,21 +45,21 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Die Kantonspolizei ist nach polizeilichen und betriebswirtschaftlichen Grundsätzen organisiert.
 
-###### § 6 Postennetz
+###### § 6 Standortstrategie \*
 
-<sup>1</sup> Das Departement legt das Postennetz auf Antrag des Polizeikommandos fest.
+<sup>1</sup> Das Departement legt die Standortstrategie, inklusive das Postennetz, auf Antrag des Polizeikommandos fest. \*
 
 ###### § 7 Führung
 
 <sup>1</sup> Die Kantonspolizei wird von einer Polizeikommandantin oder einem Polizeikommandanten geführt.
 
-<sup>2</sup> Die Abteilungen und Regionen werden von Polizeioffizieren geführt.
+<sup>1<sup>bis</sup></sup> Das Polizeikommando legt die Abteilungsstruktur nach Rücksprache mit dem Departement fest. \*
 
-<sup>3</sup> Eine Abteilung kann auch von Zivilangestellten geleitet werden.
+<sup>2–3</sup> … \*
 
 ###### § 8 Stellenbesetzung
 
-<sup>1</sup> Die Stellenbesetzung erfolgt durch die Polizeikommandantin oder den Polizeikommandanten.
+<sup>1</sup> Die Stellenbesetzung erfolgt durch das Polizeikommando. \*
 
 <sup>2</sup> Die Besetzung von Offiziersstellen und Abteilungsleitungen ist vorgängig vom Departement zu genehmigen.
 
@@ -87,27 +77,31 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 ###### § 11 Kantonale Notrufzentrale
 
-<sup>1</sup> Die Kantonspolizei betreibt die kantonale Notrufzentrale.
+<sup>1</sup> Die Kantonspolizei betreibt die kantonale Notrufzentrale und unterhält deren Infrastruktur. \*
 
-<sup>2</sup> Diese arbeitet mit dem Feuerschutzamt und dem kantonsärztlichen Dienst zusammen.
+<sup>1<sup>bis</sup></sup> Die kantonale Notrufzentrale übernimmt und koordiniert die Einsatzführung der Blaulichtorganisationen in der ersten Phase bis zur Etablierung der Führungsstruktur vor Ort. \*
 
-<sup>3</sup> Die Kosten werden von der Kantonspolizei, vom Feuerschutzamt und vom kantonsärztlichen Dienst gemeinsam getragen.
+<sup>2</sup> Die Kantonspolizei arbeitet mit der Gebäudeversicherung Thurgau und dem kantonsärztlichen Dienst zusammen. \*
 
-###### § 12 Kantonales Funknetz
+<sup>3</sup> Die Kosten werden von der Kantonspolizei, von der Gebäudeversicherung und vom kantonsärztlichen Dienst gemeinsam getragen. \*
 
-<sup>1</sup> Die Kantonspolizei betreibt das Sicherheitsfunknetz POLYCOM.
+###### § 12 Sichere Kommunikationssysteme \*
 
-<sup>2</sup> Sie stellt die Nutzung durch die Partnerorganisationen gemäss Art. 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz[^1] sicher.
+<sup>1</sup> Die Kantonspolizei betreibt das Sicherheitsfunksystem. Sie stellt gemeinsam mit dem Bund die gesicherte Datenkommunikation sicher. \*
+
+<sup>1<sup>bis</sup></sup> Sie ist Ansprechpartner des Bundes und entscheidet nach Anhörung der kantonsinternen Partnerorganisationen über die eingesetzten Systeme. \*
+
+<sup>2</sup> Sie stellt die Nutzung durch die Partnerorganisationen gemäss Art. 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz[^2] sicher.
 
 <sup>3</sup> Die Kosten werden von den Nutzern anteilsmässig getragen.
 
-###### § 13 Seepolizei
+###### § 13 Seepolizei und Schifffahrtskontrolle \*
 
-<sup>1</sup> Die Kantonspolizei betreibt eine Seepolizei.
+<sup>1</sup> Die Kantonspolizei hat eine Seepolizei und führt die Schifffahrtskontrolle. \*
 
-<sup>2</sup> Die Seepolizei überwacht die Gewässer und ist für die Rettung und Bergung von Personen und Sachen auf und in den Gewässern zuständig.
+<sup>2</sup> Die Seepolizei überwacht die Gewässer und ist für die Rettung und Bergung von Personen und Sachen auf und in den Gewässern zuständig. Sie kann mit Partnerorganisationen Leistungsvereinbarungen für die Suche und Rettung von Personen abschliessen. \*
 
-<sup>3</sup> Sie betreibt die Schifffahrtskontrolle und betreut die Schifffahrtssignalisation.
+<sup>3</sup> Die Schifffahrtskontrolle sorgt für die Zulassung der Wasserfahrzeuge, die Schiffsführerprüfungen sowie die Erhebung der entsprechenden Steuern und Gebühren. Sie betreut die Schifffahrtssignalisation und erteilt die nautischen Bewilligungen. \*
 
 <sup>4</sup> Sie führt den kantonalen Ölwehrstützpunkt.
 
@@ -117,23 +111,23 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Die Arbeitszeit der Mitarbeiterinnen und Mitarbeiter der Kantonspolizei berücksichtigt die besonderen Verhältnisse des polizeilichen Betriebes.
 
-<sup>2</sup> Das Arbeitszeitmodell für die Polizistinnen und Polizisten sowie die Zivilangestellten mit polizeilichen Aufgaben trägt den Besonderheiten des Polizeidienstes mit Nacht-, Wochenend- und Feiertagsdienst Rechnung.
+<sup>2</sup> Die Arbeitszeitmodelle für die Polizistinnen und Polizisten sowie die Zivilangestellten mit polizeilichen Aufgaben tragen den Besonderheiten des Polizeidienstes mit Nacht-, Wochenend- und Feiertagsdienst Rechnung. \*
 
 ###### § 15 Versetzung
 
 <sup>1</sup> Polizistinnen und Polizisten sowie Zivilangestellte mit polizeilichen Aufgaben können aus dienstlichen Gründen innerhalb der Kantonspolizei versetzt werden.
 
-###### § 16 Nebenerwerb
+###### § 16 Nebenbeschäftigungen und öffentliche Ämter \*
 
-<sup>1</sup> Die Ausübung eines Nebenerwerbes ist der vorgesetzten Stelle mitzuteilen und bedarf der schriftlichen Bewilligung der Polizeikommandantin oder des Polizeikommandanten.
+<sup>1</sup> Die Informations- und Bewilligungspflicht für Nebenbeschäftigungen und öffentliche Ämter richtet sich nach § 74 und § 75 der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^3]. \*
 
-<sup>2</sup> Die Bewilligung wird nicht erteilt, wenn der Nebenerwerb mit dem Anstellungsverhältnis bei der Kantonspolizei nicht vereinbar ist oder den Polizeidienst beeinträchtigt.
+<sup>2</sup> Die Information und das Ersuchen sind an das Polizeikommando zu richten. \*
 
 ###### § 17 Dienstweg
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei halten sich in dienstlichen Angelegenheiten an den Dienstweg.
 
-<sup>2</sup> In persönlichen Belangen können sie direkt an die Polizeikommandantin oder den Polizeikommandanten gelangen.
+<sup>2</sup> In persönlichen Belangen können sie direkt an die entsprechende Fachperson oder Fachstelle, an die Abteilungsleiterin oder den Abteilungsleiter oder auch an die Polizeikommandantin oder den Polizeikommandanten gelangen. \*
 
 ###### § 18 Beschwerden
 
@@ -149,28 +143,34 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Als Polizistin oder Polizist können Personen angestellt werden, die
 
-- 1. mündig sind,
+- 1. \* voll handlungsfähig sind,
 - 2. das Schweizer Bürgerrecht besitzen,
 - 3. die Polizeiausbildung mit dem eidgenössischen Fachausweis abgeschlossen haben oder über andere besondere fachliche Qualitäten verfügen,
 - 4. für die Erfüllung der polizeilichen Aufgaben geeignet sind.
 
-<sup>2</sup> Die Anstellung als Polizistin oder Polizist erfolgt durch das Departement.
+<sup>2</sup> … \*
 
 ###### § 20 Versprechen
 
-<sup>1</sup> Wer als Polizistin oder Polizist angestellt werden will, gibt der Chefin oder dem Chef des Departementes folgendes Versprechen ab:
+<sup>1</sup> Bei der Vereidigung oder der Inpflichtnahme wird folgendes Versprechen abgegeben:
 
-«Ich verspreche, die Verfassung und die Gesetze zu achten, der Regierung des Kantons und den Vorgesetzten Gehorsam zu leisten, meine Pflichten ohne Ansehen der Person, unbestechlich, nach bestem Wissen und Gewissen zu erfüllen, mich streng an die Wahrheit zu halten, die Rechte der Bürgerinnen und Bürger zu achten und zu schützen, über dienstliche Verrichtungen und Wahrnehmungen verschwiegen zu sein und meine ganze Kraft zur Erledigung meiner Aufgaben einzusetzen.»
+«Ich verspreche, die Verfassung und die Gesetze zu achten, der Regierung des Kantons und den Vorgesetzten Gehorsam zu leisten, meine Pflichten ohne Ansehen der Person, unbestechlich, nach bestem Wissen und Gewissen zu erfüllen, mich streng an die Wahrheit zu halten, die Rechte der Bevölkerung zu achten und zu schützen, über dienstliche Verrichtungen und Wahrnehmungen verschwiegen zu sein und meine ganze Kraft zur Erledigung meiner Aufgaben einzusetzen.» \*
 
-###### § 21 Zivilangestellte mit polizeilichen Aufgaben und Polizistinnen und Polizisten in Ausbildung \*
+###### § 21 Vereidigung und Inpflichtnahme \*
 
-<sup>1</sup> Zivilangestellte mit polizeilichen Aufgaben und Polizistinnen und Polizisten in Ausbildung werden von der Polizeikommandantin oder vom Polizeikommandanten in Pflicht genommen. \*
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant nimmt in Pflicht: \*
+
+- 1. \* Polizistinnen und Polizisten bis zu deren Vereidigung
+- 2. \* Polizistinnen und Polizisten in Ausbildung und
+- 3. \* Zivilangestellte mit polizeilichen Aufgaben
+
+<sup>2</sup> Die Chefin oder der Chef des Departementes vereidigt die Polizistinnen und Polizisten. \*
 
 ###### § 22 Altersbedingte Beendigung des Dienstverhältnisses
 
 <sup>1</sup> Das Dienstverhältnis von Polizistinnen und Polizisten endet auf Ende desjenigen Monats, in dem das 62. Altersjahr vollendet wird. \*
 
-<sup>2</sup> Auf Wunsch der Polizistinnen oder Polizisten und im Einvernehmen mit dem Polizeikommando endet das Dienstverhältnis spätestens auf Ende desjenigen Monats, in dem das 65. Altersjahr vollendet wird. Das Departement kann auf Antrag ausnahmsweise eine abweichende Regelung treffen. \*
+<sup>2</sup> Auf Antrag der Polizistinnen oder Polizisten und im Einverständnis des Polizeikommandos endet das Dienstverhältnis spätestens auf Ende desjenigen Monats, in dem das 65. Altersjahr vollendet wird. Das Departement kann auf Antrag des Polizeikommandos ausnahmsweise eine abweichende Regelung treffen. \*
 
 <sup>3</sup> Der Zeitpunkt für die Beendigung des Dienstverhältnisses ist dem Polizeikommando mindestens drei Monate im Voraus schriftlich mitzuteilen.
 
@@ -178,15 +178,15 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 ###### § 23 Verbot zur Annahme von Geschenken und anderen Vorteilen
 
-<sup>1</sup> Das Verbot zur Annahme von Geschenken und anderen Vorteilen richtet sich nach § 78 der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^2].
+<sup>1</sup> Das Verbot zur Annahme von Geschenken und anderen Vorteilen richtet sich nach § 78 RSV. \*
 
 <sup>2</sup> Werden Geschenke, Zuwendungen oder andere Vorteile angeboten, ist dies dem Polizeikommando mitzuteilen.
 
 ###### § 24 Amtsgeheimnis und Ausstandspflicht
 
-<sup>1</sup> Das Amtsgeheimnis und die Ausstandspflicht richten sich nach § 76 und § 77 RSV.
+<sup>1</sup> Das Amtsgeheimnis und die Ausstandspflicht richten sich nach § 76 und § 77 RSV. \*
 
-<sup>2</sup> Aussagen als Partei, Zeuge, Sachverständige oder Auskunftsperson sind nur mit Ermächtigung des Polizeikommandos erlaubt.
+<sup>2</sup> Aussagen als Partei, Zeugin oder Zeuge, Sachverständige oder Auskunftsperson sind nur mit Ermächtigung des Polizeikommandos erlaubt. Ausgenommen sind Zeugeneinvernahmen bei der Staatsanwaltschaft Thurgau und Gerichten des Kantons Thurgau. \*
 
 <sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei äussern sich nur mit ausdrücklicher Ermächtigung des Polizeikommandos zu dienstlichen Angelegenheiten.
 
@@ -224,15 +224,16 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Pflichtverletzungen werden mit personalrechtlichen Massnahmen geahndet.
 
-<sup>2</sup> Das Polizeikommando klärt den Sachverhalt ab, gewährt den Betroffenen das rechtliche Gehör und stellt dem Departement Antrag, soweit es nicht selber zum Entscheid befugt ist.
+<sup>2</sup> Das Polizeikommando klärt den Sachverhalt ab und gewährt den Betroffenen das rechtliche Gehör. Die Polizeikommandantin oder der Polizeikommandant entscheidet über die beantragte personalrechtliche Massnahme. \*
 
 <sup>3</sup> Als personalrechtliche Massnahmen gelten:
 
-- 1. Verweis;
-- 2. Versetzung;
-- 3. Entlassung.
+- 1. \* Verweis
+- 2. \* Versetzung
+- 2<sup>bis</sup>. \* Degradierung und Funktionsänderung
+- 3. \* Entlassung
 
-<sup>4</sup> Das Polizeikommando entscheidet über Verweise und Versetzungen, das Departement über Entlassungen.
+<sup>4</sup> … \*
 
 ## 5.3. Rechte
 
@@ -240,7 +241,9 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Das Polizeikommando gewährt den Mitarbeiterinnen und Mitarbeitern der Kantonspolizei unentgeltlichen Rechtsschutz, wenn sie in Erfüllung dienstlicher Aufgaben für Folgen aus rechtmässigen Handlungen verantwortlich gemacht werden.
 
-<sup>2</sup> Der Rechtsschutz beschränkt sich dabei in der Regel auf das erstinstanzliche Verfahren.
+<sup>1<sup>bis</sup></sup> Das Polizeikommando kann den Mitarbeiterinnen oder Mitarbeitern der Kantonspolizei unentgeltlichen Rechtsschutz gewähren, wenn sie aufgrund dienstlicher Aufgaben geschädigt worden sind. \*
+
+<sup>2</sup> Der Rechtsschutz beschränkt sich dabei in der Regel auf das erstinstanzliche Verfahren. Das Polizeikommando kann den Rechtsschutz auch in nachfolgenden Verfahren gewähren. \*
 
 <sup>3</sup> Das Polizeikommando regelt die Einzelheiten.
 
@@ -254,14 +257,13 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 ###### § 33 Aufnahme als Aspirantin oder Aspirant
 
-<sup>1</sup> Als Aspirantin oder Aspirant werden Personen aufgenommen, die:
+<sup>1</sup> Als Aspirantin oder Aspirant werden Personen aufgenommen, die \*
 
-- 1. mündig sind,
-- 2. das Schweizer Bürgerrecht besitzen,
-- 3. zwischen 20 und 30 Jahre alt sind,
-- 4. über eine abgeschlossene Berufslehre oder eine gleichwertige Ausbildung verfügen,
-- 5. körperlich und geistig leistungsfähig und charakterlich geeignet sind,
-- 6. die Eintrittsprüfung bestanden haben.
+- 1. \* voll handlungsfähig sind,
+- 2. \* über eine abgeschlossene Berufsausbildung oder eine gleichwertige Ausbildung mit entsprechender Berufspraxis oder eine Matura verfügen,
+- 3. \* körperlich und geistig leistungsfähig und charakterlich geeignet sind,
+- 4. \* die Eintrittstests bestanden haben.
+- 5.–6. \* …
 
 ###### § 34 Anstellung
 
@@ -277,7 +279,7 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Aspirantinnen und Aspiranten, welche die Polizeischule nach Ablauf der ersten drei Monate verlassen, haben die bis zum Zeitpunkt des Austrittes entstandenen Ausbildungskosten zurückzuerstatten.
 
-<sup>2</sup> Polizistinnen und Polizisten, die nach erfolgreicher Ausbildung aus eigenem Antrieb nicht in den Dienst der Kantonspolizei treten, haben die ganzen Ausbildungskosten zurückzuerstatten.
+<sup>2</sup> Polizistinnen und Polizisten in Ausbildung, die nach erfolgreichem Abschluss der Polizeischule aus eigenem Antrieb nicht in den Dienst der Kantonspolizei Thurgau treten, haben die ganzen Ausbildungskosten zurückzuerstatten. \*
 
 <sup>3</sup> Polizistinnen und Polizisten, die während der polizeilichen Grundausbildung bei der Kantonspolizei angestellt waren und innerhalb von drei Jahren nach Abschluss der Polizeischule die Kantonspolizei verlassen oder deren Anstellungsverhältnis in dieser Zeit aufgelöst wird, haben die Ausbildungskosten wie folgt teilweise zurückzuerstatten: \*
 
@@ -287,7 +289,7 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>4</sup> Bei einer Reduktion des Beschäftigungsgrades verlängert sich die Dauer der Rückzahlungspflicht anteilsmässig bis maximal vier Jahre.
 
-<sup>5</sup> Die Rückzahlungspflicht entfällt, wenn die Beendigung des Anstellungsverhältnisses oder die Reduktion des Beschäftigungsgrades wegen Schwangerschaft, Krankheit oder Unfall erfolgt. Das Departement kann aus anderen wichtigen Gründen von einer Kostenrückerstattung ganz absehen oder den zurückzuzahlenden Betrag reduzieren. \*
+<sup>5</sup> Die Rückzahlungspflicht entfällt, wenn die Beendigung des Anstellungsverhältnisses oder die Reduktion des Beschäftigungsgrades wegen Schwangerschaft, Krankheit oder Unfall erfolgt. Das Departement kann aus anderen wichtigen Gründen auf Antrag des Polizeikommandos von einer Rückzahlungspflicht ganz absehen oder diese reduzieren. \*
 
 # 6. Kostenersatz
 
@@ -295,9 +297,9 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Das Departement legt die Berechnungsgrundlage für den Kostenersatz in folgenden Fällen fest:
 
-- 1. bei ausserordentlichen Polizeieinsätzen;
-- 2. bei vorsätzlich oder fahrlässig verursachten Polizeieinsätzen;
-- 3. für das Ausrücken bei Fehlalarm.
+- 1. \* bei ausserordentlichen Polizeieinsätzen
+- 2. \* bei vorsätzlich oder grobfahrlässig verursachten Polizeieinsätzen
+- 3. \* für Vor-, Zu- und Rückführungen sowie das Ausrücken bei Fehlalarm
 
 <sup>2</sup> Es berücksichtigt dabei die Personal-, Material- und Fahrzeugkosten und legt, wo möglich, Pauschalbeträge fest.
 
@@ -305,37 +307,40 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Das Departement legt die Gebühren fest für:
 
-- 1. polizeiliche Dienstleistungen;
-- 2. polizeiliche Prüfungen und Bewilligungen;
-- 3. Leistungen der Seepolizei;
-- 4. Leistungen des kriminaltechnischen und forensischen Dienstes;
-- 5. den Betrieb von privaten Alarmanlagen (gemäss § 65 des Gesetzes)[^3] sowie die Alarmübermittlung zur kantonalen Notrufzentrale.
+- 1. \* polizeiliche Dienstleistungen
+- 2. \* polizeiliche Prüfungen und Bewilligungen
+- 3. \* Leistungen der Seepolizei und der Schifffahrtskontrolle
+- 4. \* …
+- 5. \* den Betrieb von privaten Alarmanlagen gemäss § 65 PolG sowie die Alarmübermittlung zur kantonalen Notrufzentrale
 
 # 7. Polizeilicher Assistenzdienst
 
 ###### § 38 Auftrag
 
-<sup>1</sup> Der polizeiliche Assistenzdienst sorgt zugunsten der Gemeinden durch sichtbare Präsenz sowie präventive und repressive Massnahmen für die öffentliche Sicherheit und Ordnung.
+<sup>1</sup> Der polizeiliche Assistenzdienst unterstützt die Kantonspolizei bei hoheitlichen Aufgaben und kann zugunsten der Gemeinden durch sichtbare Präsenz sowie präventive und repressive Massnahmen für die öffentliche Sicherheit und Ordnung sorgen. \*
 
 ###### § 39 Aufgaben
 
 <sup>1</sup> Der polizeiliche Assistenzdienst nimmt insbesondere folgende Aufgaben wahr:
 
-- 1. Patrouillieren im öffentlichen Raum;
-- 2. Personenkontrollen und Kontrollen mitgeführter Sachen;
-- 3. Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz[^4] und der Ordnungsbussenverordnung[^5];
-- 4. Überwachung des fahrenden Verkehrs auf den Gemeindestrassen, -wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz und der Ordnungsbussenverordnung;
-- 5. Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden[^6];
-- 6. Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung[^7];
-- 7. Rapportierung und Verzeigung von geringfügigen Widerhandlungen gegen das Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe[^8];
-- 8. Ausstellen von Hausverboten und Wegweisungen bei Widerhandlungen gegen die Benutzungsanordnungen im Auftrag der Berechtigten;
-- 9. Intervention bei Ruhestörungen;
-- 10. Durchführung von Polizeitransporten;
-- 11. Unterstützung der Kantonspolizei bei ausserordentlichen Lagen.
+- 1. \* Patrouillieren im öffentlichen Raum
+- 2. \* Personenkontrollen und Kontrollen mitgeführter Sachen
+- 3. \* Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz (OBG)[^4] und der Ordnungsbussenverordnung (OBV)[^5]
+- 4. \* Überwachung des fahrenden Verkehrs inklusive Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss OBG und OBV sowie der Rapportierung zuhanden der Staatsanwaltschaft
+- 5. \* Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden (HundeG)[^6]
+- 6. \* Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung (Abfallgesetz)[^7]
+- 7. \* Rapportierung und Verzeigung von geringfügigen Widerhandlungen gegen das Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe (BetmG)[^8]
+- 8. \* Ausstellen von Hausverboten und Wegweisungen bei Widerhandlungen gegen die Benutzungsanordnungen im Auftrag der Berechtigten
+- 9. \* Intervention bei Ruhestörungen
+- 10. \* Durchführung von Vor-, Zu- und Rückführungen sowie die Bewachung von Gefangenen und in Gewahrsam genommenen Personen
+- 11. \* Unterstützung der Kantonspolizei bei ausserordentlichen Lagen
+- 12. \* Zustellung von Entscheiden und amtlichen Urkunden
+- 13. \* Einzug von Kontrollschildern
+- 14. \* Erstellen von Amtsberichten sowie Entgegennahme von Anzeigen inklusive der Rapportierung zuhanden der Staatsanwaltschaft
 
 ###### § 40 Leistungsvereinbarung
 
-<sup>1</sup> Die Gemeinden schliessen mit der Kantonspolizei Leistungsvereinbarungen ab.
+<sup>1</sup> Will eine Gemeinde den Assistenzdienst in Anspruch nehmen, schliesst sie mit der Kantonspolizei eine Leistungsvereinbarung dafür ab. \*
 
 <sup>2</sup> Das Departement regelt die Einzelheiten.
 
@@ -353,13 +358,13 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Die Gemeinden erhalten auf Ersuchen folgende Aufgaben und Kompetenzen übertragen:
 
-- 1. Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss dem Ordnungsbussengesetz[^9] und der Ordnungsbussenverordnung[^10] (Ziff. 200 bis Ziff. 259);
-- 2. Überwachung des fahrenden Verkehrs auf den definierten Gemeindestrassen, -wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss der Ordnungsbussenverordnung (Ziff. 301, Ziff. 304, Ziff. 605, Ziff. 611, Ziff. 612, Ziff. 613, Ziff. 620, Ziff. 621, Ziff. 902 und Ziff. 906);
-- 3. Verkehrsdienst, sofern eine Bewilligung im Sinne von Art. 67 Abs. 3 der Signalisationsverordnung[^11] vorliegt;
-- 4. Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über das Halten von Hunden[^12];
-- 5. Überwachung der Bestimmungen und Ahndung von Übertretungen des Gesetzes über die Abfallbewirtschaftung[^13];
-- 6. Überwachung der öffentlichen Ordnung und Sicherheit auf durch die Gemeinde definierten Wegen und Plätzen;
-- 7. Wegweisung bei Missachtung von Benutzerordnungen.
+- 1. \* Überwachung des ruhenden Verkehrs und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss OBG und OBV (Ziff. 200 bis Ziff. 259)
+- 2. \* Überwachung des fahrenden Verkehrs auf den definierten Gemeindestrassen, -wegen und -plätzen und Bestrafung von Übertretungen im Ordnungsbussenverfahren gemäss OBV (Ziff. 301, Ziff. 304, Ziff. 316, Ziff. 605, Ziff. 611, Ziff. 612, Ziff. 613, Ziff. 620, Ziff. 621, Ziff. 902 und Ziff. 906)
+- 3. \* Verkehrsdienst, sofern eine Bewilligung im Sinne von Art. 67 Abs. 3 der Signalisationsverordnung (SSV)[^9] vorliegt
+- 4. \* Überwachung der Bestimmungen und Ahndung von Übertretungen des HundeG
+- 5. \* Überwachung der Bestimmungen und Ahndung von Übertretungen des Abfallgesetzes
+- 6. \* Überwachung der öffentlichen Ordnung und Sicherheit auf durch die Gemeinde definierten Wegen und Plätzen
+- 7. \* Wegweisung bei Missachtung von Benutzerordnungen
 
 <sup>2</sup> Die Aufgaben und Kompetenzen beschränken sich auf das jeweilige Gemeindegebiet.
 
@@ -373,19 +378,15 @@ vom 19.06.2012 (Stand 01.01.2020)
 
 <sup>1</sup> Die Sicherheitsorgane der Gemeinden dürfen zur Erfüllung ihrer Aufgaben keinen Zwang anwenden.
 
-<sup>2</sup> Ihnen ist es untersagt, Waffen im Sinne des Bundesgesetzes über Waffen, Waffenzubehör und Munition[^14] zu tragen und mit sich zu führen.
+<sup>2</sup> Ihnen ist es untersagt, Waffen im Sinne des Bundesgesetzes über Waffen, Waffenzubehör und Munition[^10] zu tragen und mit sich zu führen.
 
 ###### § 45 Einsatz von Privaten
 
 <sup>1</sup> Die Gemeinden sorgen für die notwendigen rechtlichen Grundlagen zur Delegation der übertragenen Aufgaben und Kompetenzen an Private.
 
-# 9. Übergangs- und Schlussbestimmungen
+# 9. … \*
 
-###### § 46 Sicherheitsorgane der Gemeinden
-
-<sup>1</sup> Die Gemeinden passen die Vereinbarungen mit ihren Sicherheitsorganen innert zwei Jahren seit Inkrafttreten dieser Verordnung an die Bestimmungen des Polizeigesetzes[^15] und dieser Verordnung an.
-
-###### § 47–49 \* …
+###### § 46–49 \* …
 
 ABl. 25/2012
 
@@ -395,36 +396,123 @@ ABl. 25/2012
 |---|---|---|---|---|
 | Erlass | 19.06.2012 | 01.07.2012 | Erstfassung | ABl. 25/2012 |
 | Erlasstitel | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 1 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 2 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 2 Abs. 1, 1. | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 2 Abs. 1, 2. | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 6 | 28.05.2024 | 01.06.2024 | Titel geändert | 22/2024 |
+| § 6 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 7 Abs. 1<sup>bis</sup> | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 7 Abs. 2 | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 7 Abs. 3 | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 8 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 11 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 11 Abs. 1<sup>bis</sup> | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 11 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 11 Abs. 3 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 12 | 28.05.2024 | 01.06.2024 | Titel geändert | 22/2024 |
+| § 12 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 12 Abs. 1<sup>bis</sup> | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 13 | 28.05.2024 | 01.06.2024 | Titel geändert | 22/2024 |
+| § 13 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 13 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 13 Abs. 3 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 14 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 16 | 28.05.2024 | 01.06.2024 | Titel geändert | 22/2024 |
+| § 16 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 16 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 17 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 19 Abs. 1, 1. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 19 Abs. 2 | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 20 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
 | § 21 | 24.09.2019 | 01.10.2019 | Titel geändert | 39/2019 |
+| § 21 | 28.05.2024 | 01.06.2024 | Titel geändert | 22/2024 |
 | § 21 Abs. 1 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 21 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 21 Abs. 1, 1. | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 21 Abs. 1, 2. | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 21 Abs. 1, 3. | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 21 Abs. 2 | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
 | § 22 Abs. 1 | 27.08.2019 | 01.01.2020 | geändert | 35/2019 |
 | § 22 Abs. 2 | 27.08.2019 | 01.01.2020 | geändert | 35/2019 |
+| § 22 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 23 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 24 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 24 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 30 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 30 Abs. 3, 1. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 30 Abs. 3, 2. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 30 Abs. 3, 2<sup>bis</sup>. | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 30 Abs. 3, 3. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 30 Abs. 4 | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 31 Abs. 1<sup>bis</sup> | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 31 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 33 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 33 Abs. 1, 1. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 33 Abs. 1, 2. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 33 Abs. 1, 3. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 33 Abs. 1, 4. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 33 Abs. 1, 5. | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 33 Abs. 1, 6. | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
 | § 34 Abs. 1 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
 | § 34 Abs. 2 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
 | § 34 Abs. 3 | 24.09.2019 | 01.10.2019 | eingefügt | 39/2019 |
 | § 34 Abs. 4 | 24.09.2019 | 01.10.2019 | eingefügt | 39/2019 |
+| § 35 Abs. 2 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
 | § 35 Abs. 3 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
 | § 35 Abs. 3, 1. | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 35 Abs. 3, 1. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
 | § 35 Abs. 3, 2. | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 35 Abs. 3, 2. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
 | § 35 Abs. 3, 3. | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
+| § 35 Abs. 3, 3. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
 | § 35 Abs. 5 | 24.09.2019 | 01.10.2019 | geändert | 39/2019 |
 | § 35 Abs. 5 | 24.09.2019 | 01.10.2019 | geändert | 40/2019 |
+| § 35 Abs. 5 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 36 Abs. 1, 1. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 36 Abs. 1, 2. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 36 Abs. 1, 3. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 37 Abs. 1, 1. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 37 Abs. 1, 2. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 37 Abs. 1, 3. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 37 Abs. 1, 4. | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 37 Abs. 1, 5. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 38 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 1. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 2. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 3. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 4. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 5. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 6. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 7. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 8. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 9. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 10. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 11. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 39 Abs. 1, 12. | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 39 Abs. 1, 13. | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 39 Abs. 1, 14. | 28.05.2024 | 01.06.2024 | eingefügt | 22/2024 |
+| § 40 Abs. 1 | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 42 Abs. 1, 1. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 42 Abs. 1, 2. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 42 Abs. 1, 3. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 42 Abs. 1, 4. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 42 Abs. 1, 5. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 42 Abs. 1, 6. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| § 42 Abs. 1, 7. | 28.05.2024 | 01.06.2024 | geändert | 22/2024 |
+| Titel 9. | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
+| § 46 | 28.05.2024 | 01.06.2024 | aufgehoben | 22/2024 |
 | § 47 | 24.09.2019 | 01.10.2019 | aufgehoben | 39/2019 |
 | § 48 | 24.09.2019 | 01.10.2019 | aufgehoben | 39/2019 |
 | § 49 | 24.09.2019 | 01.10.2019 | aufgehoben | 39/2019 |
 
-[^1]: SR 520.1
-[^2]: RB 177.112
-[^3]: RB 551.1
+[^1]: RB 551.1
+[^2]: SR 520.1
+[^3]: RB 177.112
 [^4]: SR 314.1
 [^5]: SR 314.11
 [^6]: RB 641.2
 [^7]: RB 814.04
 [^8]: SR 812.121
-[^9]: SR 314.1
-[^10]: SR 314.11
-[^11]: SR 741.21
-[^12]: RB 641.2
-[^13]: RB 814.04
-[^14]: SR 514.54
-[^15]: RB 551.1
+[^9]: SR 741.21
+[^10]: SR 514.54
