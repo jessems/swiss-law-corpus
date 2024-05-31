@@ -3,842 +3,292 @@ jurisdiction: "BE"
 number: "103.11"
 title: "Publikationsverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/236242/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/253342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23105"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur les publications officielles (OPO)
 
-103.11
-
-Ordonnance
-sur les publications officielles (OPO)
-du 23.06.1993 (état au 01.01.2020)
+du 23.06.1993 (état au 01.06.2024)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 13, 20 et 29 de la loi du 18 janvier 1993 sur les publications officielles (LPO)1),
-sur proposition de la Chancellerie d'Etat, *
+
+vu les articles 13, 20 et 29 de la loi du 18 janvier 1993 sur les publications officielles (LPO)[^1],
+
+sur proposition de la Chancellerie d'Etat, \*
+
 arrête:
 
-1 Recueil officiel des lois bernoises (ROB)
-Art. 1 *
-Publication
-1
-Le Recueil officiel des lois bernoises est publié sur Internet dans les deux
-langues officielles l’avant-dernier mercredi de chaque mois.
-2
+# 1 Recueil officiel des lois bernoises (ROB)
 
-Sa consultation sur Internet est gratuite.
+###### Art. 1 \* Publication
 
-3
+<sup>1</sup> Le Recueil officiel des lois bernoises est publié sur Internet dans les deux langues officielles l’avant-dernier mercredi de chaque mois.
 
-Les actes législatifs sont numérotés par année dans l'ordre de leur publication.
-4
+<sup>2</sup> Sa consultation sur Internet est gratuite.
 
-Chaque publication est accompagnée d’un répertoire.
+<sup>3</sup> Les actes législatifs sont numérotés par année dans l'ordre de leur publication.
 
-Art. 1a *
-Authenticité
-1
-Pour garantir l’authenticité du Recueil officiel des lois bernoises, le personnel
-compétent désigné dans le règlement de la Chancellerie d’Etat signe les documents électroniques au moyen d’un certificat de classe B de l’infrastructure
-cryptographique de l’administration fédérale.
-Art. 2
-Date de la publication
-1
-Les modifications de la Constitution cantonale sont publiées dans le Recueil
-officiel des lois bernoises le plus rapidement possible après leur acceptation
-par le peuple. Lorsque la date d’entrée en vigueur doit encore être fixée, la publication a lieu le plus rapidement possible après l’adoption de l’arrêté y relatif. *
+<sup>4</sup> Chaque publication est accompagnée d’un répertoire.
 
-1)
+###### Art. 1a \* Authenticité
 
-RSB 103.1
-* Tableaux des modifications à la fin du document
-1993 d 443 | f 464
+<sup>1</sup> Pour garantir l’authenticité du Recueil officiel des lois bernoises, le personnel compétent désigné dans le règlement de la Chancellerie d’Etat appose le cachet électronique réglementé de l'administration cantonale sur les documents. \*
 
-103.11
-2
+###### Art. 2 Date de la publication
 
-2
+<sup>1</sup> Les modifications de la Constitution cantonale sont publiées dans le Recueil officiel des lois bernoises le plus rapidement possible après leur acceptation par le peuple. Lorsque la date d’entrée en vigueur doit encore être fixée, la publication a lieu le plus rapidement possible après l’adoption de l’arrêté y relatif. \*
 
-Les lois sont publiées dans le Recueil officiel des lois bernoises, *
+<sup>2</sup> Les lois sont publiées dans le Recueil officiel des lois bernoises, \*
 
-a
+- a lorsqu’il y a eu vote populaire, le plus rapidement possible après leur acceptation par le peuple;
+- b lorsqu’il n’a pas été fait usage du droit de référendum, le plus rapidement possible après l’adoption de l’arrêté y relatif;
+- c lorsque la date d'entrée en vigueur doit encore être fixée, le plus rapidement possible après l'adoption de l'arrêté y relatif.
 
-lorsqu’il y a eu vote populaire, le plus rapidement possible après leur acceptation par le peuple;
-b
-lorsqu’il n’a pas été fait usage du droit de référendum, le plus rapidement
-possible après l’adoption de l’arrêté y relatif;
-c
-lorsque la date d'entrée en vigueur doit encore être fixée, le plus rapidement possible après l'adoption de l'arrêté y relatif.
-3
-Les décrets dont l'entrée en vigueur doit encore être fixée sont publiés dans
-le Recueil officiel des lois bernoises le plus rapidement possible après l'adoption de l'arrêté y relatif.
-4
+<sup>3</sup> Les décrets dont l'entrée en vigueur doit encore être fixée sont publiés dans le Recueil officiel des lois bernoises le plus rapidement possible après l'adoption de l'arrêté y relatif.
 
-Les actes législatifs qui sont publiés sous la forme d'un renvoi (art. 5 LPO 1))
-sont disponibles dans les deux langues officielles à la date où ils sont publiés.
-Art. 3
-Date d'entrée en vigueur
-1
-La publication mentionne la date d'entrée en vigueur de l'acte législatif.
+<sup>4</sup> Les actes législatifs qui sont publiés sous la forme d'un renvoi (art. 5 LPO[^2]) sont disponibles dans les deux langues officielles à la date où ils sont publiés.
 
-2 Feuille officielle du canton de Berne *
-2.1 … *
-Art. 4 *
-Parution
-1
-La Feuille officielle du canton de Berne (Feuille officielle) paraît une fois par
-semaine. *
-2
+###### Art. 3 Date d'entrée en vigueur
 
-Elle est exclusivement publiée sous forme électronique. *
+<sup>1</sup> La publication mentionne la date d'entrée en vigueur de l'acte législatif.
 
-3
+# 2 Feuille officielle du canton de Berne \*
 
-Sa consultation sur Internet est gratuite. *
+## 2.1 … \*
 
-4
+###### Art. 4 \* Parution
 
-La Feuille officielle est publiée sur la plateforme de publication exploitée par
-la Confédération en vertu de l'article 5, alinéa 3 de l'ordonnance fédérale du 15
-février 2006 sur la Feuille officielle suisse du commerce (ordonnance FOSC,
-OFOSC)2). *
-Art. 4a *
-Langues
-1
-La Feuille officielle comprend des publications en allemand et en français.
-2
+<sup>1</sup> La Feuille officielle du canton de Berne (Feuille officielle) paraît une fois par semaine. \*
 
-Les avis (art. 4b) sont publiés dans la langue officielle dans laquelle ils parviennent à la plateforme de publication.
+<sup>2</sup> Elle est exclusivement publiée sous forme électronique. \*
 
-1)
-2)
+<sup>3</sup> Sa consultation sur Internet est gratuite. \*
 
-RSB 103.1
-RS 221.415
+<sup>4</sup> La Feuille officielle est publiée sur la plateforme de publication exploitée par la Confédération en vertu de l'article 5, alinéa 3 de l'ordonnance fédérale du 15 février 2006 sur la Feuille officielle suisse du commerce (ordonnance FOSC, OFOSC)[^3]. \*
 
-3
+###### Art. 4a \* Langues
 
-103.11
+<sup>1</sup> La Feuille officielle comprend des publications en allemand et en français.
 
-3
+<sup>2</sup> Les avis (art. 4b) sont publiés dans la langue officielle dans laquelle ils parviennent à la plateforme de publication.
 
-Une publication dans les deux langues officielles nécessite un avis par
-langue.
-Art. 4b *
-Avis
-1
-Est réputé avis un texte officiel, en allemand ou en français, qui forme un tout
-à publier en tant que tel.
-Art. 5–7 *
+<sup>3</sup> Une publication dans les deux langues officielles nécessite un avis par langue.
 
-…
+###### Art. 4b \* Avis
 
-2.2 … *
-Art. 7a *
-Services d'annonce
-1
-Les services d'annonce sont des organes publics ou des personnes privées
-habilités à publier des avis dans la Feuille officielle ou tenus de le faire. En font
-partie
-a
-b
-c
-d
+<sup>1</sup> Est réputé avis un texte officiel, en allemand ou en français, qui forme un tout à publier en tant que tel.
 
-les organes du canton, de ses établissements et de ses collectivités,
-les organes des communes, de leurs établissements et d'autres collectivités, pour autant qu'elles soient soumises à la loi du 16 mars 1998 sur les
-communes (LCo)2),
-les organes de la Confédération, d'autres cantons ou de communes extracantonales,
-les personnes privées, lorsqu'elles agissent dans l'accomplissement de
-tâches de droit public à elles confiées par le canton ou par les communes
-ou lorsqu'elles sont tenues, en vertu du droit fédéral, du droit cantonal ou
-du droit communal, d'effectuer des publications.
+###### Art. 5–7 \*…
 
-Art. 7b *
-Responsabilité
-1
-Les services d'annonce sont responsables du contenu et de la forme des
-avis.
-Art. 7c *
+## 2.2 … \*
 
-Procédure d'annonce
-1. Principe de l'enregistrement
-1
-Les services d'annonce s'enregistrent eux-mêmes sur la plateforme de publication.
-2
+###### Art. 7a \* Services d'annonce
 
-L'exploitant de la plateforme habilite les services d'annonce à accéder à la
-plateforme. En cas de doute, il consulte préalablement le service compétent de
-la Chancellerie d'Etat.
-2)
+<sup>1</sup> Les services d'annonce sont des organes publics ou des personnes privées habilités à publier des avis dans la Feuille officielle ou tenus de le faire. En font partie
 
-RSB 170.11
+- a les organes du canton, de ses établissements et de ses collectivités,
+- b les organes des communes, de leurs établissements et d'autres collectivités, pour autant qu'elles soient soumises à la loi du 16 mars 1998 sur les communes (LCo)[^4],
+- c les organes de la Confédération, d'autres cantons ou de communes extracantonales,
+- d les personnes privées, lorsqu'elles agissent dans l'accomplissement de tâches de droit public à elles confiées par le canton ou par les communes ou lorsqu'elles sont tenues, en vertu du droit fédéral, du droit cantonal ou du droit communal, d'effectuer des publications.
 
-103.11
+###### Art. 7b \* Responsabilité
 
-4
+<sup>1</sup> Les services d'annonce sont responsables du contenu et de la forme des avis.
 
-3
+###### Art. 7c \* Procédure d'annonce 1. Principe de l'enregistrement
 
-Les services d'annonce enregistrés déposent leurs avis électroniquement sur
-la plateforme de publication.
-Art. 7d *
-2. Exception
-1
-Les services d'annonce qui n'effectuent que sporadiquement des publications
-dans la Feuille officielle peuvent déroger au principe de l'enregistrement et, ainsi, se passer d'un accès à la plateforme.
-2
+<sup>1</sup> Les services d'annonce s'enregistrent eux-mêmes sur la plateforme de publication.
 
-Ils remettent leurs avis au service compétent de la Chancellerie d'Etat.
+<sup>2</sup> L'exploitant de la plateforme habilite les services d'annonce à accéder à la plateforme. En cas de doute, il consulte préalablement le service compétent de la Chancellerie d'Etat.
 
-Art. 7e *
-Sécurité des données
-1
-Les données de la Feuille officielle sont pourvues d'une signature ou d'un cachet électroniques en vertu de l'article 8, alinéa 2 OFOSC.
-2
+<sup>3</sup> Les services d'annonce enregistrés déposent leurs avis électroniquement sur la plateforme de publication.
 
-La Chancellerie d'Etat conserve en lieu sûr les données des avis publiés que
-l'exploitant de la plateforme lui remet régulièrement.
-Art. 7f *
-Emolument
-1
-L'émolument de publication est de 20 francs par avis.
-2
+###### Art. 7d \* 2. Exception
 
-a
-b
-c
+<sup>1</sup> Les services d'annonce qui n'effectuent que sporadiquement des publications dans la Feuille officielle peuvent déroger au principe de l'enregistrement et, ainsi, se passer d'un accès à la plateforme.
 
-Il est perçu auprès
-des services d'annonce selon l'article 7a, alinéa 1, lettres b à d,
-des organes des établissements et des collectivités du canton selon l'article 7a, alinéa 1, lettre a,
-des organes du canton selon l'article 7a, alinéa 1, lettre a, lorsqu'ils
-peuvent répercuter l'émolument sur un tiers.
+<sup>2</sup> Ils remettent leurs avis au service compétent de la Chancellerie d'Etat.
 
-Art. 7g *
-Accès aux avis
-1
-L'accès aux avis sur Internet au moyen de la fonction de recherche est possible pour une durée indéterminée, pour autant que les services d'annonce ne
-la limitent pas.
-2
+###### Art. 7e \* Sécurité des données
 
-Si un avis est publié dans la Feuille officielle suisse du commerce (FOSC) et
-dans la Feuille officielle, la durée d'accès est régie par l'article 11 OFOSC.
-Art. 7h *
-Accès aux avis contenant des données personnelles
-1
-Si l'avis contient des données personnelles, le service d'annonce réduit la durée de l'accès sur Internet au moyen de la fonction de recherche, cette durée
-ne devant toutefois pas être inférieure à un mois. Les avis restent accessibles
-au moyen de la fonction de recherche jusqu'à ce que la publication ait atteint
-son but.
+<sup>1</sup> Les données de la Feuille officielle sont pourvues d'une signature ou d'un cachet électroniques en vertu de l'article 8, alinéa 2 OFOSC.
 
-5
+<sup>2</sup> La Chancellerie d'Etat conserve en lieu sûr les données des avis publiés que l'exploitant de la plateforme lui remet régulièrement.
 
-103.11
+###### Art. 7f \* Emolument
 
-Art. 8–10 * …
+<sup>1</sup> L'émolument de publication est de 20 francs par avis.
 
-2.3 … *
-Art. 11–15 *
+<sup>2</sup> Il est perçu auprès
 
-…
+- a des services d'annonce selon l'article 7a, alinéa 1, lettres b à d,
+- b des organes des établissements et des collectivités du canton selon l'article 7a, alinéa 1, lettre a,
+- c des organes du canton selon l'article 7a, alinéa 1, lettre a, lorsqu'ils peuvent répercuter l'émolument sur un tiers.
 
-3 Recueil systématique des lois bernoises (RSB)
-Art. 16 *
-Mise à jour
-1
-Le Recueil systématique des lois bernoises est mis à jour chaque mois.
-Art. 17 *
-Publication
-1
-Le Recueil systématique est publié sur Internet.
-2
+###### Art. 7g \* Accès aux avis
 
-Sa consultation sur Internet est gratuite.
+<sup>1</sup> L'accès aux avis sur Internet au moyen de la fonction de recherche est possible pour une durée indéterminée, pour autant que les services d'annonce ne la limitent pas.
 
-Art. 18 *
+<sup>2</sup> Si un avis est publié dans la Feuille officielle suisse du commerce (FOSC) et dans la Feuille officielle, la durée d'accès est régie par l'article 11 OFOSC.
 
-…
+###### Art. 7h \* Accès aux avis contenant des données personnelles
 
-4…*
-Art. 19 *
+<sup>1</sup> Si l'avis contient des données personnelles, le service d'annonce réduit la durée de l'accès sur Internet au moyen de la fonction de recherche, cette durée ne devant toutefois pas être inférieure à un mois. Les avis restent accessibles au moyen de la fonction de recherche jusqu'à ce que la publication ait atteint son but.
 
-…
+###### Art. 8–10 \*…
 
-5 Dispositions transitoires et finales
-Art. 20
-Contrats existants
-1
-Les contrats valables au moment de l'entrée en vigueur de la présente ordonnance le restent jusqu'au 31 décembre 1994.
-2
+## 2.3 … \*
 
-Ils peuvent être prolongés conformément à l'article 6, 2e alinéa.
+###### Art. 11–15 \*…
 
-Art. 21
-Abrogation d'un acte législatif
-1
-L'ordonnance du 6 décembre 1978 concernant les Feuilles officielles cantonales et les feuilles officielles d'avis des districts est abrogée.
-Art. 22
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 1994.
+# 3 Recueil systématique des lois bernoises (RSB)
 
-Berne, le 23 juin 1993
+###### Art. 16 \* Mise à jour
 
-Au nom du Conseil-exécutif,
-le président: Fehr
-le chancelier: Nuspliger
+<sup>1</sup> Le Recueil systématique des lois bernoises est mis à jour chaque mois.
 
-103.11
+###### Art. 17 \* Publication
 
-6
+<sup>1</sup> Le Recueil systématique est publié sur Internet.
+
+<sup>2</sup> Sa consultation sur Internet est gratuite.
+
+###### Art. 18 \*…
+
+# 4 … \*
+
+###### Art. 19 \*…
+
+# 5 Dispositions transitoires et finales
+
+###### Art. 20 Contrats existants
+
+<sup>1</sup> Les contrats valables au moment de l'entrée en vigueur de la présente ordonnance le restent jusqu'au 31 décembre 1994.
+
+<sup>2</sup> Ils peuvent être prolongés conformément à l'article 6, 2e alinéa.
+
+###### Art. 21 Abrogation d'un acte législatif
+
+<sup>1</sup> L'ordonnance du 6 décembre 1978 concernant les Feuilles officielles cantonales et les feuilles officielles d'avis des districts est abrogée.
+
+###### Art. 22 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1994.
+
+Berne, le 23 juin 1993 Au nom du Conseil-exécutif, le président: Fehr le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-23.06.1993
-18.10.2006
-18.10.2006
-29.10.2008
-29.10.2008
-29.10.2008
-14.10.2009
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
 
-Entrée en vigueur
-01.01.1994
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 6
-Art. 8
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 12 al. 1, c
-Art. 1
-Art. 1a
-Art. 2 al. 1
-Art. 2 al. 2
-Titre 2.1
-Art. 4
-Art. 5
-Art. 7
-Art. 16
-Art. 17
-Art. 18
-Titre 4
-Art. 19
-Préambule
-Titre 2
-Titre 2.1
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 4 al. 4
-Art. 4a
-Art. 4b
-Art. 5
-Titre 2.2
-Art. 7a
-Art. 7b
-Art. 7c
-Art. 7d
-Art. 7e
-Art. 7f
-Art. 7g
-Art. 7h
-Art. 8
-Art. 9
-
-première version
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-abrogé
-
-1993 d 443 | f 464
-06-107
-06-107
-08-122
-08-122
-08-122
-09-119
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-14-49
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-
-7
-Décision
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-
-103.11
-Entrée en vigueur
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 10
-Titre 2.3
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-
-103.11
-
-8
+| Décision |  | Entrée en vigueur |  | Elément |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 23.06.1993 |  | 01.01.1994 |  | Texte législatif |  | première version |  | 1993 d 443 \| f 464 |  |
+| 18.10.2006 |  | 01.01.2007 |  | Art. 6 |  | abrogé |  | 06-107 |  |
+| 18.10.2006 |  | 01.01.2007 |  | Art. 8 |  | modifié |  | 06-107 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 15 al. 1 |  | modifié |  | 08-122 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 15 al. 2 |  | abrogé |  | 08-122 |  |
+| 29.10.2008 |  | 01.01.2009 |  | Art. 15 al. 3 |  | modifié |  | 08-122 |  |
+| 14.10.2009 |  | 01.01.2010 |  | Art. 12 al. 1, c |  | modifié |  | 09-119 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 1 |  | modifié |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 1a |  | introduit |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 2 al. 1 |  | modifié |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 2 al. 2 |  | modifié |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Titre 2.1 |  | modifié |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 4 |  | modifié |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 5 |  | modifié |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 7 |  | abrogé |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 16 |  | modifié |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 17 |  | modifié |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 18 |  | abrogé |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Titre 4 |  | abrogé |  | 14-49 |  |
+| 14.05.2014 |  | 01.07.2014 |  | Art. 19 |  | abrogé |  | 14-49 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Préambule |  | modifié |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Titre 2 |  | modifié |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Titre 2.1 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 4 al. 1 |  | modifié |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 4 al. 2 |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 4 al. 3 |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 4 al. 4 |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 4a |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 4b |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 5 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Titre 2.2 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 7a |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 7b |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 7c |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 7d |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 7e |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 7f |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 7g |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 7h |  | introduit |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 8 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 9 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 10 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Titre 2.3 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 11 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 12 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 13 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 14 |  | abrogé |  | 19-051 |  |
+| 18.09.2019 |  | 01.01.2020 |  | Art. 15 |  | abrogé |  | 19-051 |  |
+| 01.05.2024 |  | 01.06.2024 |  | Art. 1a al. 1 |  | modifié |  | 24-020 |  |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément |  | Décision |  | Entrée en vigueur |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Texte législatif |  | 23.06.1993 |  | 01.01.1994 |  | première version |  | 1993 d 443 \| f 464 |  |
+| Préambule |  | 18.09.2019 |  | 01.01.2020 |  | modifié |  | 19-051 |  |
+| Art. 1 |  | 14.05.2014 |  | 01.07.2014 |  | modifié |  | 14-49 |  |
+| Art. 1a |  | 14.05.2014 |  | 01.07.2014 |  | introduit |  | 14-49 |  |
+| Art. 1a al. 1 |  | 01.05.2024 |  | 01.06.2024 |  | modifié |  | 24-020 |  |
+| Art. 2 al. 1 |  | 14.05.2014 |  | 01.07.2014 |  | modifié |  | 14-49 |  |
+| Art. 2 al. 2 |  | 14.05.2014 |  | 01.07.2014 |  | modifié |  | 14-49 |  |
+| Titre 2 |  | 18.09.2019 |  | 01.01.2020 |  | modifié |  | 19-051 |  |
+| Titre 2.1 |  | 14.05.2014 |  | 01.07.2014 |  | modifié |  | 14-49 |  |
+| Titre 2.1 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 4 |  | 14.05.2014 |  | 01.07.2014 |  | modifié |  | 14-49 |  |
+| Art. 4 al. 1 |  | 18.09.2019 |  | 01.01.2020 |  | modifié |  | 19-051 |  |
+| Art. 4 al. 2 |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 4 al. 3 |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 4 al. 4 |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 4a |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 4b |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 5 |  | 14.05.2014 |  | 01.07.2014 |  | modifié |  | 14-49 |  |
+| Art. 5 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 6 |  | 18.10.2006 |  | 01.01.2007 |  | abrogé |  | 06-107 |  |
+| Art. 7 |  | 14.05.2014 |  | 01.07.2014 |  | abrogé |  | 14-49 |  |
+| Titre 2.2 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 7a |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 7b |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 7c |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 7d |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 7e |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 7f |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 7g |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 7h |  | 18.09.2019 |  | 01.01.2020 |  | introduit |  | 19-051 |  |
+| Art. 8 |  | 18.10.2006 |  | 01.01.2007 |  | modifié |  | 06-107 |  |
+| Art. 8 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 9 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 10 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Titre 2.3 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 11 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 12 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 12 al. 1, c |  | 14.10.2009 |  | 01.01.2010 |  | modifié |  | 09-119 |  |
+| Art. 13 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 14 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 15 |  | 18.09.2019 |  | 01.01.2020 |  | abrogé |  | 19-051 |  |
+| Art. 15 al. 1 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-122 |  |
+| Art. 15 al. 2 |  | 29.10.2008 |  | 01.01.2009 |  | abrogé |  | 08-122 |  |
+| Art. 15 al. 3 |  | 29.10.2008 |  | 01.01.2009 |  | modifié |  | 08-122 |  |
+| Art. 16 |  | 14.05.2014 |  | 01.07.2014 |  | modifié |  | 14-49 |  |
+| Art. 17 |  | 14.05.2014 |  | 01.07.2014 |  | modifié |  | 14-49 |  |
+| Art. 18 |  | 14.05.2014 |  | 01.07.2014 |  | abrogé |  | 14-49 |  |
+| Titre 4 |  | 14.05.2014 |  | 01.07.2014 |  | abrogé |  | 14-49 |  |
+| Art. 19 |  | 14.05.2014 |  | 01.07.2014 |  | abrogé |  | 14-49 |  |
 
-Texte législatif
-Préambule
-Art. 1
-Art. 1a
-Art. 2 al. 1
-Art. 2 al. 2
-Titre 2
-Titre 2.1
-Titre 2.1
-Art. 4
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 4 al. 4
-Art. 4a
-Art. 4b
-Art. 5
-Art. 5
-Art. 6
-Art. 7
-Titre 2.2
-Art. 7a
-Art. 7b
-Art. 7c
-Art. 7d
-Art. 7e
-Art. 7f
-Art. 7g
-Art. 7h
-Art. 8
-Art. 8
-Art. 9
-Art. 10
-Titre 2.3
-Art. 11
-Art. 12
-Art. 12 al. 1, c
-Art. 13
-Art. 14
-Art. 15
-Art. 15 al. 1
-
-23.06.1993
-18.09.2019
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-18.09.2019
-14.05.2014
-18.09.2019
-14.05.2014
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-14.05.2014
-18.09.2019
-18.10.2006
-14.05.2014
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.10.2006
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-14.10.2009
-18.09.2019
-18.09.2019
-18.09.2019
-29.10.2008
-
-Entrée en vigueur
-01.01.1994
-01.01.2020
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.01.2020
-01.07.2014
-01.01.2020
-01.07.2014
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.07.2014
-01.01.2020
-01.01.2007
-01.07.2014
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2010
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2009
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-
-1993 d 443 | f 464
-19-051
-14-49
-14-49
-14-49
-14-49
-19-051
-14-49
-19-051
-14-49
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-14-49
-19-051
-06-107
-14-49
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-06-107
-19-051
-19-051
-19-051
-19-051
-19-051
-19-051
-09-119
-19-051
-19-051
-19-051
-08-122
-
-9
-
-103.11
-
-Elément
-
-Décision
-
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 16
-Art. 17
-Art. 18
-Titre 4
-Art. 19
-
-29.10.2008
-29.10.2008
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-
-Entrée en vigueur
-01.01.2009
-01.01.2009
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-
-Modification
-
-Référence ROB
-
-abrogé
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-
-08-122
-08-122
-14-49
-14-49
-14-49
-14-49
-14-49
+[^1]: RSB 103.1
+[^2]: RSB 103.1
+[^3]: RS 221.415
+[^4]: RSB 170.11
