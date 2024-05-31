@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/3168/show_as_json"
+version: "2024-06-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/3414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 16.03.2010 (Stand 01.01.2022)
+Vom 16.03.2010 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -255,7 +255,7 @@ beschliesst:
 
 ###### § 24 Mitteilung an andere Behörden und Dritte \*
 
-<sup>1</sup> Die urteilende Behörde teilt rechtskräftige Entscheide, die gestützt auf die Strafbestimmungen in der Tier- und Umweltschutzgesetzgebung ergangen sind, den dafür zuständigen Vollzugsbehörden mit.
+<sup>1</sup> Die urteilende Behörde teilt rechtskräftige Entscheide, die gestützt auf die Strafbestimmungen in der Tier- und Umweltschutzgesetzgebung sowie der Waffengesetzgebung ergangen sind, den dafür zuständigen Vollzugsbehörden mit. \*
 
 <sup>2</sup> Sie teilt der zuständigen Behörde Entscheide betreffend Personen mit, die eine bewilligungsbedürftige Tätigkeit gemäss § 57 des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^4] ausüben.
 
@@ -263,13 +263,17 @@ beschliesst:
 
 <sup>3</sup> Die Staatsanwaltschaften informieren andere Behörden über Strafverfahren und verfahrensabschliessende Entscheide, wenn diese für die Erfüllung ihrer Aufgaben darauf angewiesen sind und dieser Mitteilung kein überwiegendes privates Interesse entgegensteht.
 
+<sup>3<sup>bis</sup></sup> Die Staatsanwaltschaften, die Gerichte und die Strafvollzugsbehörden gewähren der Kantonspolizei auf begründetes Gesuch hin Einsicht in Entscheide, Gutachten und weitere Unterlagen des Straf- und Strafvollzugsverfahrens, soweit dies zur Erfüllung deren Aufgaben im Bereich des Bedrohungsmanagements gemäss § 3 Abs. 1 lit. m PolG erforderlich ist. \*
+
 <sup>4</sup> Die Staatsanwaltschaften können medizinischen Hilfskräften, Ärzten und Spitälern Einsicht in Obduktionsgutachten gewähren, wenn sie die das Gutachten betreffende Person vor dem Tod medizinisch betreut haben. \*
 
 <sup>4<sup>bis</sup></sup> Die Kantonspolizei ist die für Fälle häuslicher Gewalt zuständige Stelle gemäss Art. 55a Abs. 2 StGB. \*
 
-<sup>5</sup> Die Staatsanwaltschaften und die Gerichte informieren die Fachstellen gemäss § 41a Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^5] über Sistierungen und Einstellungen von Verfahren gemäss Art. 55a StGB.
+<sup>5</sup> Die Staatsanwaltschaften und die Gerichte informieren die Fachstellen gemäss § 41a Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^5] über Sistierungen und Einstellungen von Verfahren gemäss Art. 55a StGB. \*
 
-\*
+<sup>6</sup> Die Staatsanwaltschaften stellen die Anklageschriften, in denen Ausländerinnen und Ausländer als beschuldigte Personen bezeichnet sind, zum Zeitpunkt der Anklageerhebung dem Amt für Migration und Integration Kanton Aargau (MIKA) zu. \*
+
+<sup>7</sup> Die Gerichte stellen Urteilsdispositive, in denen eine Landesverweisung gemäss Art. 66a oder 66a<sup>bis</sup> StGB angeordnet wird, zum Zeitpunkt der Eröffnung dem MIKA zu. \*
 
 ###### § 25 Bekanntmachung von Entscheiden
 
@@ -537,7 +541,7 @@ beschliesst:
 
 <sup>3</sup> Wird ein Urteil tageweise, durch elektronische Überwachung, in Form der Halbgefangenschaft oder in einem Arbeits- beziehungsweise Arbeits- und Wohnexternat vollzogen, hat die verurteilte Person einen vom Regierungsrat festzulegenden Kostenanteil pro Vollzugstag zu tragen. \*
 
-###### § 52 Massnahmen (Art. 59-61 und 63 StGB)
+###### § 52 Massnahmen (Art. 59–61 und 63 StGB)
 
 <sup>1</sup> Die Vollzugskosten von Behandlungsmassnahmen werden wie folgt gedeckt:
 
@@ -553,17 +557,17 @@ beschliesst:
 
 ###### § 54 Zuständigkeit
 
-<sup>1</sup> Kantonale Koordinationsstelle für die Bearbeitung der Daten im Strafregister gemäss Art. 367 Abs. 5 StGB ist die Oberstaatsanwaltschaft.
+<sup>1</sup> Kantonale Koordinationsstelle für die Bearbeitung der Daten im Strafregister gemäss Art. 4 Abs. 1 des Bundesgesetzes über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG) vom 17. Juni 2016[^16] ist die Oberstaatsanwaltschaft. \*
 
 ###### § 55 Verordnung
 
-<sup>1</sup> Der Regierungsrat regelt durch Verordnung die Zusammenarbeit der kantonalen Behörden, die gemäss Art. 367 Abs. 1 StGB im Strafregister Personendaten über Verurteilungen bearbeiten, und die Aufgaben der Koordinationsstelle.
+<sup>1</sup> Der Regierungsrat regelt durch Verordnung die Zusammenarbeit der kantonalen Behörden, die gemäss Art. 6 Abs. 1 StReG im Strafregister Personendaten über Verurteilungen bearbeiten, und die Aufgaben der Koordinationsstelle. \*
 
 ## 12.4 Rechtsmittel im Straf- und Massnahmenvollzug \*
 
 ###### § 55a \* Beschwerderecht
 
-<sup>1</sup> Das Beschwerdeverfahren gegen Entscheide der Vollzugsbehörden betreffend den Straf- und Massnahmenvollzug richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^16].
+<sup>1</sup> Das Beschwerdeverfahren gegen Entscheide der Vollzugsbehörden betreffend den Straf- und Massnahmenvollzug richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^17].
 
 <sup>2</sup> Für die Beurteilung von Beschwerden gegen Entscheide betreffend die Kosten des Vollzugs, die Aufhebung einer Massnahme (Art. 59–61, 63 und 64 Abs. 1 StGB), die Entlassung aus dem Straf- und Massnahmenvollzug oder den Aufschub der Landesverweisung ist das Verwaltungsgericht zuständig.
 
@@ -584,7 +588,7 @@ beschliesst:
 <sup>2</sup> Die für den Datenschutz zuständige Person hat folgende Aufgaben:
 
 - a) sie berät und unterstützt die Mitarbeitenden der Organisationseinheit bei der Bearbeitung von Personendaten hinsichtlich der Einhaltung der Datenschutzvorschriften und der Datensicherheit,
-- b) sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^17] vor,
+- b) sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^18] vor,
 - c) sie ist Ansprechperson der beauftragten Person für Öffentlichkeit und Datenschutz.
 
 ###### § 55d \* Datenbearbeitungs- und Informationssysteme
@@ -641,7 +645,7 @@ Datum der Veröffentlichung: 26. April 2010
 
 Ablauf der Referendumsfrist: 26. Juli 2010
 
-Inkrafttreten: 1. Januar 2011[^18]
+Inkrafttreten: 1. Januar 2011[^19]
 
 2010/5-03
 
@@ -690,6 +694,12 @@ Inkrafttreten: 1. Januar 2011[^18]
 | 08.12.2020 | 01.07.2021 | § 55d | eingefügt | 2021/07-03 |
 | 23.03.2021 | 01.01.2022 | § 24 Abs. 4<sup>bis</sup> | eingefügt | 2021/12-12 |
 | 23.03.2021 | 01.01.2022 | § 24 Abs. 5 | eingefügt | 2021/12-12 |
+| 12.12.2023 | 01.06.2024 | § 24 Abs. 1 | geändert | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 24 Abs. 3<sup>bis</sup> | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 24 Abs. 6 | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 24 Abs. 7 | eingefügt | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 54 Abs. 1 | geändert | 2024/03-06 |
+| 12.12.2023 | 01.06.2024 | § 55 Abs. 1 | geändert | 2024/03-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -710,10 +720,14 @@ Inkrafttreten: 1. Januar 2011[^18]
 | § 16 Abs. 5 | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 24 | 08.12.2020 | 01.07.2021 | Titel geändert | 2021/07-03 |
+| § 24 Abs. 1 | 12.12.2023 | 01.06.2024 | geändert | 2024/03-06 |
 | § 24 Abs. 2<sup>bis</sup> | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 24 Abs. 3<sup>bis</sup> | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 24 Abs. 4 | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 24 Abs. 4<sup>bis</sup> | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-12 |
 | § 24 Abs. 5 | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-12 |
+| § 24 Abs. 6 | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 24 Abs. 7 | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 30 Abs. 1, lit. e) | 08.12.2020 | 01.07.2021 | aufgehoben | 2021/07-03 |
 | § 30 Abs. 1, lit. f) | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 38 | 08.12.2020 | 01.07.2021 | aufgehoben | 2021/07-03 |
@@ -729,6 +743,8 @@ Inkrafttreten: 1. Januar 2011[^18]
 | § 49 Abs. 1, lit. a) | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
 | § 49 Abs. 1, lit. b) | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
 | § 51 Abs. 3 | 20.03.2018 | 01.10.2018 | geändert | 2018/5-01 |
+| § 54 Abs. 1 | 12.12.2023 | 01.06.2024 | geändert | 2024/03-06 |
+| § 55 Abs. 1 | 12.12.2023 | 01.06.2024 | geändert | 2024/03-06 |
 | Titel 12.4 | 20.03.2018 | 01.10.2018 | eingefügt | 2018/5-01 |
 | § 55a | 20.03.2018 | 01.10.2018 | eingefügt | 2018/5-01 |
 | Titel 12.<sup>bis</sup> | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
@@ -752,6 +768,7 @@ Inkrafttreten: 1. Januar 2011[^18]
 [^13]: SAR 970.100
 [^14]: SR 312.4
 [^15]: SR 312.5
-[^16]: SAR 271.200
-[^17]: SAR 150.700
-[^18]: RRB vom 23. Juni 2010
+[^16]: SR 330
+[^17]: SAR 271.200
+[^18]: SAR 150.700
+[^19]: RRB vom 23. Juni 2010
