@@ -3,238 +3,163 @@ jurisdiction: "NE"
 number: "861.104"
 title: "Arrêté sur le standard de sécurité cantonal en matière de missions de secours"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/225863/fr"
+version: "2024-06-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/861.104.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12412"
-format: "pdf"
+format: "portal-html"
 ---
 
-861.104
-16
-février
-2015
+16 février 2015
 
-Arrêté
-sur le standard de sécurité cantonal en matière de
-missions de secours
+Arrêté sur le standard de sécurité cantonal en matière de missions de secours
 
-Etat au
-1er janvier 2015
+[^1]
+
+Etat au 1<sup>er</sup> juin 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la prévention et la défense contre les incendies et les éléments
-naturels, ainsi que les secours (LPDIENS), du 27 juin 20121) et son règlement
-d'application (RALPDIENS), du 24 mars 20142);
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et de la culture,
+
+vu la loi sur la prévention et la défense contre les incendies et les éléments naturels, ainsi que les secours (LPDIENS), du 27 juin 2012[^2] et son règlement d'application (RALPDIENS), du 24 mars 2014[^3];
+
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la sécurité et de la culture,
+
 arrête:
 
-CHAPITRE 1
-Généralités
-Définition
+# Chapitre 1 Généralités
 
-Article premier 1La liste et le périmètre des missions de secours sont
-déterminés dans le contrat de prestations établi entre l'Etat et l'Etablissement
-cantonal d'assurance et de prévention (ECAP).
-2
+###### Article premier[^4] Définition
 
-Les principales missions font l'objet d'un standard de sécurité défini par le
-présent arrêté. Il s'agit:
-a) du secours routier;
-b) de la défense atomique, biologique et chimique (ABC);
-c) de la défense contre les hydrocarbures;
-d) de l'intervention en milieu périlleux.
-3
+<sup>1</sup> La liste et le périmètre des missions de secours sont déterminés dans le contrat de prestations établi entre l'Etat et l'Etablissement cantonal d'assurance et de prévention (ECAP).
 
-Les standards de sécurité des missions imposées ou déléguées par la
-Confédération demeurent réservés.
-4
+<sup>2</sup> Les principales missions font l'objet d'un standard de sécurité défini par le présent arrêté. Il s'agit:
 
-Les standards fédéraux sont appliqués par analogie pour les interventions
-dans les tunnels du domaine cantonal.
-Responsabilités
+- a) du secours routier;
+- b) de la défense atomique, biologique et chimique (ABC);
+- c) de la défense contre les hydrocarbures;
+- d) de l’intervention en milieu périlleux et de l’assistance aux secours sanitaires.
 
-Art. 2 Ces missions sont accomplies sous l'égide et la responsabilité du
-commandement unique des missions de secours (ci-après: CMS), tel que
-défini à l'article 8 LPDIENS.
+<sup>3</sup> Les standards de sécurité des missions imposées ou déléguées par la Confédération demeurent réservés.
 
-Conduite
+<sup>4</sup> Les standards fédéraux sont appliqués par analogie pour les interventions dans les tunnels du domaine cantonal.
 
-Art. 3 1Chaque intervention réalisée dans le cadre des missions de secours
-est conduite par un officier de piquet professionnel, quelle que soit l'unité
-engagée sur le terrain.
-2
+###### Art. 2 Responsabilités
 
-L'officier de piquet est responsable:
+Ces missions sont accomplies sous l'égide et la responsabilité du commandement unique des missions de secours (ci-après: CMS), tel que défini à l'article 8 LPDIENS.
 
-a) de déterminer les moyens adaptés à l'intervention;
+###### Art. 3 Conduite
 
-FO 2015 No 7
-1) RSN 861.10
-2) RSN 861.100
+<sup>1</sup> Chaque intervention réalisée dans le cadre des missions de secours est conduite par un officier de piquet professionnel, quelle que soit l'unité engagée sur le terrain.
 
-1
+<sup>2</sup> L'officier de piquet est responsable:
 
-861.104
-b) d'alerter et déclencher des moyens d'intervention complémentaires adaptés
-au besoin et à la situation;
-c) de superviser et coordonner l'élaboration du rapport d'intervention par les
-différents intervenants.
-Formation
+- a) de déterminer les moyens adaptés à l'intervention;
+- b) d'alerter et déclencher des moyens d'intervention complémentaires adaptés au besoin et à la situation;
+- c) de superviser et coordonner l'élaboration du rapport d'intervention par les différents intervenants.
 
-Art. 4 Les sapeurs-pompiers neuchâtelois intervenant dans le cadre des
-missions de secours, quelle que soit leur unité d'incorporation, doivent
-disposer d'une formation reconnue par le commandement unique des missions
-de secours, validée par l'inspectorat cantonal.
+###### Art. 4 Formation
 
-Taux de respect
+Les sapeurs-pompiers neuchâtelois intervenant dans le cadre des missions de secours, quelle que soit leur unité d'incorporation, doivent disposer d'une formation reconnue par le commandement unique des missions de secours, validée par l'inspectorat cantonal.
 
-Art. 5 Compte tenu de circonstances exceptionnelles, telles que problèmes
-de circulation sur le trajet menant au lieu de l’intervention, influences
-météorologiques sur l’état des routes ou interventions simultanées, les
-objectifs de protection définis par les articles 9, 12, 15 et 18 du présent arrêté
-doivent être respectés dans 80% des interventions.
+###### Art. 5 Taux de respect
 
-Premières
-mesures
+Compte tenu de circonstances exceptionnelles, telles que problèmes de circulation sur le trajet menant au lieu de l’intervention, influences météorologiques sur l’état des routes ou interventions simultanées, les objectifs de protection définis par les articles 9, 12, 15 et 18 du présent arrêté doivent être respectés dans 80% des interventions.
 
-Art. 6 Sur décision de l'officier de piquet des missions de secours, les
-premières mesures sont prises par les sapeurs-pompiers de la région
-concernée dans les conditions fixées par le CMS.
+###### Art. 6 Premières mesures
 
-CHAPITRE 2
-Secours routier
-Effectif
+Sur décision de l'officier de piquet des missions de secours, les premières mesures sont prises par les sapeurs-pompiers de la région concernée dans les conditions fixées par le CMS.
 
-Art. 7 Chaque unité en charge de cette mission doit être à même d'intervenir
-en tout temps avec un effectif d'au minimum 3 sapeurs-pompiers.
+# Chapitre 2 Secours routier
 
-Moyens
+###### Art. 7 Effectif
 
-Art. 8 En cas de sinistre, les moyens suivants doivent pouvoir être engagés:
-a) véhicule de désincarcération;
-b) moyens d'extinction.
+Chaque unité en charge de cette mission doit être à même d'intervenir en tout temps avec un effectif d'au minimum 3 sapeurs-pompiers.
 
-Délais
-d'intervention
+###### Art. 8 Moyens
 
-Art. 9 Dans leur secteur, les intervenants doivent être en mesure d’arriver sur
-le lieu du sinistre avec les moyens définis ci-dessus dans un délai maximum
-de:
-a) 20 minutes sur le réseau des routes nationales;
-b) 26 minutes sur le reste du réseau routier cantonal.
-Ces délais s'entendent dès la réception de l'alarme par les intervenants
-sapeurs-pompiers.
-La délimitation des zones se réfère à la classification établie par l'office fédéral
-des routes (OFROU).
+En cas de sinistre, les moyens suivants doivent pouvoir être engagés:
 
-CHAPITRE 3
-Défense atomique, biologique et chimique (ABC)
-Effectif
+- a) véhicule de désincarcération;
+- b) moyens d'extinction.
 
-2
+###### Art. 9 Délais d'intervention
 
-Art. 10 Le CMS doit être à même d'engager en tout temps un effectif d'au
-minimum 12 sapeurs-pompiers formés aux interventions ABC.
+Dans leur secteur, les intervenants doivent être en mesure d’arriver sur le lieu du sinistre avec les moyens définis ci-dessus dans un délai maximum de:
 
-861.104
-Moyens
+- a) 20 minutes sur le réseau des routes nationales;
+- b) 26 minutes sur le reste du réseau routier cantonal.
 
-Art. 11 1En cas de sinistre, un matériel spécifique permettant le sauvetage,
-l'évacuation et le bouclage du périmètre doit pouvoir être engagé comme
-moyens de premières mesures.
-2
+Ces délais s'entendent dès la réception de l'alarme par les intervenants sapeurs-pompiers.
 
-Si la nature du sinistre requiert le recours à de moyens lourds, le matériel
-engagé devra permettre l'intervention à l'épicentre et la décontamination.
-3
+La délimitation des zones se réfère à la classification établie par l'office fédéral des routes (OFROU).
 
-Aux besoins et selon le type d'intervention, l'officier de piquet doit pouvoir
-s'appuyer sur les services spécialisés de l'Etat.
-4
+# Chapitre 3 Défense atomique, biologique et chimique (ABC)
 
-En fonction des moyens nécessaires qui devraient être engagés et dont les
-services de l'Etat ne disposeraient pas, l'officier de piquet peut faire appel à
-d'autres partenaires (publics ou privés).
-Délais
-d'intervention
+###### Art. 10 Effectif
 
-Art. 12 L'engagement de moyens lourds, tels que définis à l'article 11, alinéa
-2 devra intervenir dans les 55 minutes après réception de l'alarme ABC.
+Le CMS doit être à même d'engager en tout temps un effectif d'au minimum 12 sapeurs-pompiers formés aux interventions ABC.
 
-CHAPITRE 4
-Défense contre les hydrocarbures
-Effectif
+###### Art. 11 Moyens
 
-Art. 13 Chaque unité en charge de cette mission doit être à même d'intervenir
-en tout temps avec un effectif d'au minimum 2 sapeurs-pompiers.
+<sup>1</sup> En cas de sinistre, un matériel spécifique permettant le sauvetage, l'évacuation et le bouclage du périmètre doit pouvoir être engagé comme moyens de premières mesures.
 
-Moyens
+<sup>2</sup> Si la nature du sinistre requiert le recours à de moyens lourds, le matériel engagé devra permettre l'intervention à l'épicentre et la décontamination.
 
-Art. 14 1Les moyens engagés incluent un lot de matériel spécifique
-permettant le sauvetage, l'évacuation et le bouclage du périmètre comme
-moyens de premières mesures.
-2
+<sup>3</sup> Aux besoins et selon le type d'intervention, l'officier de piquet doit pouvoir s'appuyer sur les services spécialisés de l'Etat.
 
-Si la nature du sinistre requiert le recours à de moyens lourds, le matériel
-engagé devra permettre d'endiguer, colmater et récupérer.
-3
+<sup>4</sup> En fonction des moyens nécessaires qui devraient être engagés et dont les services de l'Etat ne disposeraient pas, l'officier de piquet peut faire appel à d'autres partenaires (publics ou privés).
 
-Aux besoins et selon le type d'intervention, l'officier de piquet doit pouvoir
-s'appuyer sur les services spécialisés de l'Etat.
-4
+###### Art. 12 Délais d'intervention
 
-En fonction des moyens nécessaires qui devraient être engagés et dont les
-services de l'Etat ne disposeraient pas, l'officier de piquet peut faire appel à
-d'autres partenaires (publics ou privés).
-Délais
-d'intervention
+L'engagement de moyens lourds, tels que définis à l'article 11, alinéa 2 devra intervenir dans les 55 minutes après réception de l'alarme ABC.
 
-Art. 15 L'engagement de moyens lourds, tels que définis à l'article 14, alinéa
-2 devra intervenir dans les 55 minutes après réception de l'alarme.
+# Chapitre 4 Défense contre les hydrocarbures
 
-CHAPITRE 5
-Intervention en milieu périlleux
-Effectif
+###### Art. 13 Effectif
 
-Art. 16 Chaque unité doit être à même d'intervenir en tout temps avec un
-effectif d'au minimum 2 sapeurs-pompiers.
+Chaque unité en charge de cette mission doit être à même d'intervenir en tout temps avec un effectif d'au minimum 2 sapeurs-pompiers.
 
-Moyens
+###### Art. 14 Moyens
 
-Art. 17 Le choix du matériel à engager dépend de la nature de la mission et
-sera déterminé au cas par cas par l'officier de piquet.
+<sup>1</sup> Les moyens engagés incluent un lot de matériel spécifique permettant le sauvetage, l'évacuation et le bouclage du périmètre comme moyens de premières mesures.
 
-Délais
-d'intervention
+<sup>2</sup> Si la nature du sinistre requiert le recours à de moyens lourds, le matériel engagé devra permettre d'endiguer, colmater et récupérer.
 
-Art. 18 Dans leur secteur, les intervenants doivent être en mesure d'assurer
-un départ de caserne avec les moyens requis dans un délai maximum de 15
-minutes dès la réception de l'alarme.
+<sup>3</sup> Aux besoins et selon le type d'intervention, l'officier de piquet doit pouvoir s'appuyer sur les services spécialisés de l'Etat.
 
-3
+<sup>4</sup> En fonction des moyens nécessaires qui devraient être engagés et dont les services de l'Etat ne disposeraient pas, l'officier de piquet peut faire appel à d'autres partenaires (publics ou privés).
 
-861.104
-CHAPITRE 6
-Dispositions transitoires et finales
-Dispositions
-transitoires
+###### Art. 15 Délais d'intervention
 
-Art. 19 Le CMS est tenu de prendre les dispositions nécessaires au respect
-du présent arrêté, d'ici au 31 décembre 2017.
+L'engagement de moyens lourds, tels que définis à l'article 14, alinéa 2 devra intervenir dans les 55 minutes après réception de l'alarme.
 
-Entrée en vigueur
-et publication
+# Chapitre 5 Intervention en milieu périlleux et assistance aux secours sanitaires (évacuation sanitaire, relevage, aide au portage)[^5]
 
-Art. 20
-2015.
-2
+###### Art. 16 Effectif
 
-1
+Chaque unité doit être à même d'intervenir en tout temps avec un effectif d'au minimum 2 sapeurs-pompiers.
 
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
+###### Art. 17 Moyens
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Le choix du matériel à engager dépend de la nature de la mission et sera déterminé au cas par cas par l'officier de piquet.
 
-4
+###### Art. 18 Délais d'intervention
+
+Dans leur secteur, les intervenants doivent être en mesure d'assurer un départ de caserne avec les moyens requis dans un délai maximum de 15 minutes dès la réception de l'alarme.
+
+# Chapitre 6 Dispositions transitoires et finales
+
+###### Art. 19 Dispositions transitoires
+
+Le CMS est tenu de prendre les dispositions nécessaires au respect du présent arrêté, d'ici au 31 décembre 2017.
+
+###### Art. 20 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier 2015.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2015 No 7
+[^2]: RSN 861.10
+[^3]: RSN 861.100
+[^4]: Teneur selon A du 27 mai 2024 (FO 2024 N° 22) avec effet au 1<sup>er</sup> juin 2024
+[^5]: Teneur selon A du 27 mai 2024 (FO 2024 N° 22) avec effet au 1<sup>er</sup> juin 2024
