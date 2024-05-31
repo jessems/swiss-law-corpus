@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244114/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/253060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zum
 Steuergesetz und zur Steuerverordnung *
 (StKB Steuern)
-vom 5. Dezember 2000 (Stand 1. Januar 2024)
+vom 5. Dezember 2000 (Stand 1. Juni 2024)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf verschiedene Bestimmungen des Steuergesetzes (StG) vom
 25. April 1999 und der dazugehörenden Steuerverordnung (StV) vom
@@ -741,40 +741,42 @@ Der kantonalen Steuerverwaltung sind insbesondere unverzüglich zu melden durch:
 
 a)
 b)
-c)
+c) *
+
 d)
 e)
 f)
 g)
-h)
+h) *
 i)
 
 die Einwohnerämter: alle Veränderungen im Einwohnerbestand, die
 Zu- und Wegzüge, Berufs-, Ausweis- und Adressänderungen;
 die Zivilstandsämter: jede Geburt, Heirat, Scheidung und Todesfall;
-die Grundbuchämter: jede Handänderung von Grundstücken unter
-Beilage des Kauf- oder Übernahmevertrages sowie jede Abtrennung,
-Parzellierung und Stockwerkeigentumsbegründung;
+die für das Grundbuchwesen zuständige Stelle: jede Handänderung
+von Grundstücken unter Beilage des Kauf- oder Übernahmevertrags
+sowie jede Abtrennung, Parzellierung und Stockwerkeigentumsbegründung;
 das Schatzungsamt: jede Schätzung von Grundstücken;
 das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister;
 das Amt für Ausländerfragen: alle Bewilligungen, die ausländischen
 Staatsangehörigen erteilt werden;
 die zuständigen Amtsstellen: alle Bewilligungen, die sie für die Ausübung einer quellensteuerpflichtigen Erwerbstätigkeit erteilen oder
 bearbeiten;
-die Erbschaftsämter: die Verfügungen von Todes wegen;
+die für das Erbschaftswesen zuständige Stelle: die Verfügungen von
+Todes wegen;
 Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die
 Anlass für die Einleitung eines Nachsteuerverfahrens sein können.
-
-Art. 21bis * Elektronische Steuerdeklarationslösung (Art. 123ter StG)
-Die elektronische Eingabe von Steuererklärungen muss mit einer von der
-Steuerverwaltung zur Verfügung gestellten Steuerdeklarationslösung vorgenommen werden. *
-1
 
 13
 
 640.011
 
 Kanton Appenzell Innerrhoden
+
+Art. 21bis * Elektronische Steuerdeklarationslösung (Art. 123ter StG)
+Die elektronische Eingabe von Steuererklärungen muss mit einer von der
+Steuerverwaltung zur Verfügung gestellten Steuerdeklarationslösung vorgenommen werden. *
+1
 
 Das Finanzdepartement kann die Verwendung anderer elektronischer Lösungen bewilligen. Es kann für deren Einsatz Auflagen anordnen und das
 Erforderliche festlegen.
@@ -816,16 +818,16 @@ Die Bestimmungen über die verspätete Einreichung und die Fristerstreckung für
 elektronisch eingereichte Steuererklärung.
 3
 
-Art. 21quinquies * Übermittlung und Übermittlungsquittung
-Nach erfolgreicher Übermittlung der Steuererklärung erhalten die Steuerpflichtigen auf elektronischem Weg umgehend eine Meldung über den Eingang und eine Übermittlungsquittung. Die Meldung und die Quittung sind zu
-kontrollieren. *
-1
-
 14
 
 Kanton Appenzell Innerrhoden
 
 640.011
+
+Art. 21quinquies * Übermittlung und Übermittlungsquittung
+Nach erfolgreicher Übermittlung der Steuererklärung erhalten die Steuerpflichtigen auf elektronischem Weg umgehend eine Meldung über den Eingang und eine Übermittlungsquittung. Die Meldung und die Quittung sind zu
+kontrollieren. *
+1
 
 Ist die Übermittlung fehlgeschlagen und danach die Einreichungsfrist abgelaufen, gilt die Frist auch dann noch als gewahrt, wenn die Steuererklärung
 innert zehn Arbeitstagen nach dem fristgerechten Übermittlungsversuch mit
@@ -869,19 +871,19 @@ Religionszugehörigkeit oder den Austritt aus der bisherigen Kirchgemeinde
 beizulegen.
 1
 
+15
+
+640.011
 Art. 23
 
+Kanton Appenzell Innerrhoden
 Nachsteuerzins (Art. 153 StG)
 
 Auf der Nachsteuer werden ab Fälligkeitstermin (Art. 53 StV) der nicht erhobenen Steuern Verzugszinsen geschuldet. *
 1
 
-15
-
-640.011
 Art. 24
 
-Kanton Appenzell Innerrhoden
 Inventarpflicht (Art. 156 StG)
 
 Die Inventarbehörde entscheidet nach dem Tod eines Steuerpflichtigen
@@ -930,7 +932,12 @@ verwahren, dürfen über dieses vor Aufnahme des Inventars nur mit Zustimmung de
 Zur Sicherung des Inventars kann die Inventarbehörde die sofortige Siegelung vornehmen.
 2
 
+16
+
+Kanton Appenzell Innerrhoden
 Art. 27
+
+640.011
 
 b) Mitwirkungspflichten
 
@@ -939,19 +946,12 @@ und die Willensvollstrecker sind verpflichtet:
 1
 
 a)
-
-16
+b)
+c)
 
 über alle Verhältnisse, die für die Feststellung der Steuerfaktoren des
 Erblassers von Bedeutung sein können, wahrheitsgemäss Auskunft
 zu erteilen;
-
-Kanton Appenzell Innerrhoden
-b)
-c)
-
-640.011
-
 alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über den
 Nachlass Aufschluss verschaffen können, vorzuweisen;
 alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur
@@ -996,18 +996,17 @@ Inventarbehörde ist die kantonale Steuerverwaltung. Die Standeskommission besti
 die bei jeder Inventaraufnahme und bei jeder Siegelung mitwirkt.
 1
 
-Wird ein zivilrechtliches Inventar aufgenommen, ist die Erbschaftsbehörde
-(Art. 3 und 29 ff. EG ZGB) Inventarbehörde im Sinne des Steuergesetzes.
-Die von dieser erstellten Inventare sind der Steuerverwaltung umgehend zur
-Kontrolle zuzustellen. *
-2
-
 17
 
 640.011
-Art. 30
 
 Kanton Appenzell Innerrhoden
+
+Wird ein zivilrechtliches Inventar aufgenommen, ist die für das Erbschaftswesen zuständige Stelle (Art. 3 und 29 ff. EG ZGB) Inventarbehörde im Sinne des Steuergesetzes. Die von dieser erstellten Inventare sind der Steuerverwaltung umgehend zur Kontrolle zuzustellen. *
+2
+
+Art. 30
+
 Zinsen und Bezugsuntergrenze (Art. 160 StG)
 
 Der Ausgleichszins zugunsten und zulasten der Steuerpflichtigen beträgt
@@ -2003,6 +2002,36 @@ eingefügt
 
 2021-42
 
+26.09.2023
+
+01.06.2024
+
+Art. 21 Abs. 1, c)
+
+geändert
+
+2025-16
+
+26.09.2023
+
+01.06.2024
+
+Art. 21 Abs. 1, h)
+
+geändert
+
+2025-16
+
+26.09.2023
+
+01.06.2024
+
+Art. 29 Abs. 2
+
+geändert
+
+2025-16
+
 19.12.2023
 
 01.01.2024
@@ -2077,7 +2106,9 @@ eingefügt
 
 01.01.2024
 
-Art. 21sexies
+Art. 21
+
+sexies
 
 eingefügt
 
@@ -2107,9 +2138,7 @@ geändert
 
 01.01.2024
 
-Art. 30 Abs. 1
-
-bis
+Art. 30 Abs. 1bis
 
 eingefügt
 
@@ -2889,6 +2918,26 @@ Titel geändert
 
 2020-56
 
+Art. 21 Abs. 1, c)
+
+26.09.2023
+
+01.06.2024
+
+geändert
+
+2025-16
+
+Art. 21 Abs. 1, h)
+
+26.09.2023
+
+01.06.2024
+
+geändert
+
+2025-16
+
 Art. 21bis
 
 19.12.2023
@@ -2985,7 +3034,9 @@ eingefügt
 
 2023-25
 
-Art. 21sexies Abs. 1
+Art. 21
+
+Abs. 1
 
 23.01.2024
 
@@ -3005,7 +3056,7 @@ geändert
 
 2024-1
 
-Art. 21
+Art. 21septies
 
 19.12.2023
 
@@ -3055,6 +3106,16 @@ geändert
 
 -
 
+Art. 29 Abs. 2
+
+26.09.2023
+
+01.06.2024
+
+geändert
+
+2025-16
+
 Art. 30 Abs. 1
 
 19.12.2023
@@ -3085,6 +3146,6 @@ eingefügt
 
 2019-23
 
-septies
+sexies
 
 27
