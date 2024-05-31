@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Verordnung des EDI vom 22. März 2017 über das elektronische Patientendossier (EPDV-EDI)"
 short: "EPDV-EDI"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2017-205-20230601-de-xml-3.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2017-205-20240601-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über das elektronische Patientendossier
 
 (EPDV-EDI)
 
-vom 22. März 2017 (Stand am 1. Juni 2023)
+vom 22. März 2017 (Stand am 1. Juni 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -94,6 +94,10 @@ Bis zum 31. Dezember 2023 müssen Gemeinschaften und Stammgemeinschaften die Än
 
 Bis zum 31. Mai 2024 müssen Gemeinschaften und Stammgemeinschaften die Änderung vom 4. Mai 2023 nicht umsetzen.
 
+###### Art. 8d[^11] Übergangsbestimmung zur Änderung vom 24. April 2024
+
+Bis zum 31. Mai 2025 müssen Gemeinschaften und Stammgemeinschaften die Änderung vom 24. April 2024 nicht umsetzen.
+
 ###### Art. 9 Inkrafttreten
 
 Diese Verordnung tritt am 15. April 2017 in Kraft.
@@ -124,12 +128,8 @@ Anhang 1
 - 2.1
   Die Prüfziffer ist die letzte Ziffer (N<sub>18</sub>) der Patientenidentifikationsnummer. Sie wird wie folgt berechnet:
   - 2.1.1 In einem ersten Schritt werden die Ziffern von rechts nach links, beginnend mit der vorletzten (N<sub>n-1</sub>), abwechselnd mit 3 und 1 multipliziert;
-  - 2.1.2 In einem zweiten Schritt werden die Produkte aus 2.1.1 addiert:
-
-Zwischensumme = (3∙N<sub>n-1</sub>) + (1∙N<sub>n-2</sub>) + (3∙N<sub>n-3</sub>) ...;
-
-- 2.1.3 In einem dritten Schritt wird die Zwischensumme so ergänzt, dass die Gesamtsumme dem nächsthöheren Vielfachen der Zahl 10 entspricht: Die ergänzende Zahl ist die Prüfziffer x<sub>n</sub>.
-
+  - 2.1.2 In einem zweiten Schritt werden die Produkte aus 2.1.1 addiert:<br> Zwischensumme = (3∙N<sub>n-1</sub>) + (1∙N<sub>n-2</sub>) + (3∙N<sub>n-3</sub>) ...;
+  - 2.1.3 In einem dritten Schritt wird die Zwischensumme so ergänzt, dass die Gesamtsumme dem nächsthöheren Vielfachen der Zahl 10 entspricht: Die ergänzende Zahl ist die Prüfziffer x<sub>n</sub>.
 - 2.2 Ist die Zwischensumme ein Vielfaches von 10, so ist die Prüfziffer 0.
 
 ## 3 Illustration des Prinzips
@@ -148,19 +148,19 @@ Anhang 2
 
 (Art. 2)
 
-# Technische und organisatorische Zertifizierungsvoraussetzungen für Gemeinschaften und Stammgemeinschaften<sup>[^11]</sup>
+# Technische und organisatorische Zertifizierungsvoraussetzungen für Gemeinschaften und Stammgemeinschaften<sup>[^12]</sup>
 
 Anhang 3
 
 (Art. 3)
 
-# Metadaten für den Austausch medizinischer Daten<sup>[^12]</sup>
+# Metadaten für den Austausch medizinischer Daten<sup>[^13]</sup>
 
 Anhang 4
 
 (Art. 4)
 
-# Austauschformate<sup>[^13]</sup>
+# Austauschformate<sup>[^14]</sup>
 
 Anhang 5
 
@@ -168,36 +168,37 @@ Anhang 5
 
 # Integrationsprofile
 
-## 1 IHE[^14] Integrationsprofile
+## 1 IHE[^15] Integrationsprofile
 
-| Integrationsprofil | Technisches Dokument | Akteure | Transaktionen | Nationale Anpassungen |
+| Integrationsprofil | Technisches <br>Dokument | Akteure | Transaktionen | Nationale<br>Anpassungen |
 |---|---|---|---|---|
-| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Secure Application Secure Node Audit Record Repository | Authenticate Node [ITI-19] Record Audit Event [ITI-20] | Ergänzung 1[^15] zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-|  | IHE IT Infrastructure Technical Framework Supplement, Add RESTful ATNA (Query and Feed), Revision 3.3, July 2, 2021 | Audit Consumer Audit Record Repository | Retrieve ATNA Audit Event [ITI-81] | Ergänzung 2.2[^16] zu Anhang 5 EPDV-EDI, Integrationsprofil Audit Trail Consumption (CH:ATC), Ausgabe 4 |
+| ATNA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Secure Application Secure Node Audit Record Repository | Authenticate Node [ITI‑19] Record Audit Event [ITI‑20] | Ergänzung 1[^16] zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+|  | IHE IT Infrastructure Technical Framework Supplement, Add RESTful ATNA (Query and Feed), Revision 3.3, July 2, 2021 | Audit Consumer Audit Record Repository | Retrieve ATNA Audit Event [ITI‑81] | Ergänzung 2.2[^17] zu Anhang 5 der EPDV-EDI, Integrationsprofil Audit Trail Consumption (CH:ATC), Ausgabe 5 |
 | CT | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Time Client Time Server | Maintain Time [ITI‑1] | Nein |
-| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.8, August 28, 2020 | Provider Information Source Provider Information Consumer Provider Information Directory | Provider Information Query [ITI‑58] Provider Information Feed [ITI‑59] Provider Information Delta Download (CH:PIDD) | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-| IUA | IHE IT Infrastructure Technical Framework, Supplement Internet User Authorization (IUA), Revision 2.2, June 17, 2022 | Authorization Client Resource Server | Incorporate Authorization Token [ITI-72] | Nein |
-| PDQV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Demographics Consumer Patient Demographics Supplier | Patient Demographics Query HL7 V3 [ITI‑47] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-| PIXV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Identity Source Patient Identifier Cross- reference Consumer Patient Identifier Cross-reference Manager | Patient Identity Feed HL7 V3 [ITI‑44] PIXV3 Query [ITI‑45] PIXV3 Update Notification [ITI-46] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update (RMU), Revision 1.3, July 2, 2021 | Update Initiator Update Responder | Restricted Update Document Set [ITI‑92] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-| SVS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Value Set Consumer Value Set Repository | Retrieve Value Set [ITI-48] | Nein |
-| XCA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Query [ITI-38] Cross Gateway Retrieve [ITI-39] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-| XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Initiating Imaging Gateway Responding Imaging Gateway | Cross Gateway Retrieve Image Document Set [RAD-75] | Nein |
-| XCPD | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Patient Discovery [ITI-55] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
+| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.8, August 28, 2020 | Provider Information Source Provider Information Consumer Provider Information Directory | Provider Information Query [ITI‑58] Provider Information Feed [ITI‑59] Provider Information Delta Download (CH:PIDD) | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+| IUA | IHE IT Infrastructure Technical Framework, Supplement Internet User Authorization (IUA), Revision 2.2, June 17, 2022 | Authorization Client Resource Server | Incorporate Authorization Token [ITI‑72] | Nein |
+| PCC | IHE Patient Care Coordination (PCC) Technical Framework, Volume 2, Revision 11.1, April 14, 2021 | Content Creator Content Consumer |  | Nein |
+| PDQV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Demographics Consumer Patient Demographics Supplier | Patient Demographics Query HL7 V3 [ITI‑47] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+| PIXV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Identity Source Patient Identifier Cross-reference Consumer Patient Identifier Cross-reference Manager | Patient Identity Feed HL7 V3 [ITI‑44] PIXV3 Query [ITI‑45] PIXV3 Update Notification [ITI‑46] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update (RMU), Revision 1.3, July 2, 2021 | Update Initiator Update Responder | Restricted Update Document Set [ITI‑92] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+| SVS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Value Set Consumer Value Set Repository | Retrieve Value Set [ITI‑48] | Nein |
+| XCA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Query [ITI‑38] Cross Gateway Retrieve [ITI‑39] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+| XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD‑TF‑3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Initiating Imaging Gateway Responding Imaging Gateway | Cross Gateway Retrieve Image Document Set [RAD‑75] | Nein |
+| XCPD | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Patient Discovery [ITI‑55] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
 | XDM | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Portable Media Creator Portable Media Importer | Distribute Document Set on Media [ITI‑32] | Nein |
-| XDS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Document Consumer Document Source Document Repository Document Registry Patient Identity Source | Registry Stored Query [ITI-18] Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD‑TF-3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Imaging Document Source Imaging Document Consumer | Provide & Register Imaging Document Set – MTOM/XOP [RAD-68] Retrieve Imaging Document Set [RAD-69] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.13, June 17, 2022 | Document Administrator Document Registry | Update Document Set [ITI-57] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
-| XUA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | X-Service User X-Service Provider X-Assertion Provider User Authentication Provider | Authenticate User Get X-User Assertion Provide X-User Assertion [ITI-40] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 6 |
+| XDS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Document Consumer Document Source Document Repository Document Registry Patient Identity Source | Registry Stored Query [ITI‑18] Provide and Register Document Set‑b [ITI‑41] Register Document Set‑b [ITI‑42] Retrieve Document Set [ITI‑43] Patient Identity Feed HL7v3 [ITI‑44] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD‑TF‑3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Imaging Document Source Imaging Document Consumer | Provide & Register Imaging Document Set – MTOM/XOP [RAD‑68] Retrieve Imaging Document Set [RAD‑69] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.13, June 17, 2022 | Document Administrator Document Registry | Update Document Set [ITI‑57] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
+| XUA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | X-Service User X-Service Provider X-Assertion Provider User Authentication Provider | Authenticate User Get X‑User Assertion Provide X‑User Assertion [ITI‑40] | Ergänzung 1 zu Anhang 5 der EPDV‑EDI, Ausgabe 7 |
 
 ## 2 Nationale Integrationsprofile
 
 | Integrationsprofil | Technisches Dokument | Akteure | Transaktionen |
 |---|---|---|---|
-| CH:ADR | Ergänzung 2.1[^17] zu Anhang 5 EPDV-EDI, Integrationsprofil Authorization Decision Request (CH:ADR), Ausgabe 5 | Authorization Decision Provider Authorization Decision Consumer | Authorization Decision Request (CH:ADR) |
-| CH:ATC | Ergänzung 2.2 zu Anhang 5 EPDV-EDI, Integrationsprofil Audit Trail Consumption (CH:ATC), Ausgabe 4 | Patient Audit Consumer Patient Audit Record Repository | Retrieve ATNA Audit Event [ITI‑81] |
-| CH:CPI | Ergänzung 2.3[^18] zu Anhang 5 EPDV-EDI, Integrationsprofil Community Portal Index (CH:CPI), Ausgabe 5 | CH:CPI Consumer CH:CPI Provider | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
-| CH:PPQ | Ergänzung 2.1 zu Anhang 5 EPDV-EDI, Integrationsprofil Privacy Policy Query (CH:PPQ), Ausgabe 5 | Policy Source Policy Repository Policy Consumer | Privacy Policy Feed (CH:PPQ‑1) Privacy Policy Retrieve (CH:PPQ‑2) |
+| CH:ADR | Ergänzung 2.1[^18] zu Anhang 5 EPDV‑EDI, Integrationsprofil Authorization Decision Request (CH:ADR), Ausgabe 6 | Authorization Decision Provider Authorization Decision Consumer | Authorization Decision Request (CH:ADR) |
+| CH:ATC | Ergänzung 2.2 zu Anhang 5 EPDV‑EDI, Integrationsprofil Audit Trail Consumption (CH:ATC), Ausgabe 5 | Patient Audit Consumer Patient Audit Record Repository | Retrieve ATNA Audit Event [ITI‑81] |
+| CH:CPI | Ergänzung 2.3[^19] zu Anhang 5 EPDV‑EDI, Integrationsprofil Community Portal Index (CH:CPI), Ausgabe 6 | CH:CPI Consumer CH:CPI Provider | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
+| CH:PPQ | Ergänzung 2.1 zu Anhang 5 EPDV‑EDI, Integrationsprofil Privacy Policy Query (CH:PPQ), Ausgabe 6 | Policy Source Policy Repository Policy Consumer | Privacy Policy Feed (CH:PPQ‑1) Privacy Policy Retrieve (CH:PPQ‑2) |
 
 Anhang 6
 
@@ -212,8 +213,8 @@ Anhang 6
   - a. organisatorischen Typ der Gesundheitseinrichtung (Ziff. 2.3);
   - b. Dokumentenklasse (Ziff. 2.5);
   - c. Dokumententyp (Ziff. 2.6);
-  - d. Rolle der Autorin oder des Autors (Ziff. 2.1).
-- 1.2 Es gelten die 5-Jahres-Altersklassen (0-4; 5-9; 10-14 ... 95-99; 100+ Jahre).
+  - d. Rolle der initial bereitstellenden Person (Ziff. 2.14).
+- 1.2 Es gelten die 5-Jahres-Altersklassen (0–4; 5–9; 10–14 … 95–99; 100+ Jahre).
 
 ## 2 Von Gemeinschaften zu erhebende Daten
 
@@ -222,24 +223,24 @@ Anhang 6
   - a. organisatorischem Typ der Gesundheitseinrichtung;
   - b. Dokumentenklasse;
   - c. Dokumententyp;
-  - d. Rolle der Autorin oder des Autors.
+  - d. Rolle der initial bereitstellenden Person.
 - 2.2 Anzahl der Dokumente, die in einem standardisierten Austauschformat nach Anhang 4 erfasst sind, aufgeschlüsselt nach Typ der Gesundheitseinrichtung.
 - 2.3
   Anzahl der Dokumente je Vertraulichkeitsstufe nach Artikel 1 EPDV, aufgeschlüsselt nach:
   - a. organisatorischem Typ der Gesundheitseinrichtung;
   - b. Dokumentenklasse;
   - c. Dokumententyp;
-  - d. Rolle der Autorin oder des Autors.
+  - d. Rolle der initial bereitstellenden Person.
 - 2.4
   Anzahl der Abrufe von bereitgestellten Dokumenten, aufgeschlüsselt nach:
   - a. Anzahl Zugriffe in medizinischen Notfallsituationen;
   - b. organisatorischem Typ der Gesundheitseinrichtung, die auf die Dokumente zugreift;
-  - c. Rolle der Autorin oder des Autors.
+  - c. Rolle der initial bereitstellenden Person, die auf die Dokumente zugreift.
 
 ## 3 Von Stammgemeinschaften zusätzlich zu erhebende Daten
 
-- 3.1
-  Anzahl der Personen, die über ein elektronisches Patientendossier verfügen, aufgeschlüsselt nach:
+- 3.1 Anzahl der Personen, die über ein elektronisches Patientendossier verfügen, aufgeschlüsselt nach
+  :
   - a. Kanton;
   - b. Geschlecht in Kombination mit der Altersklasse.
 - 3.2
@@ -272,8 +273,8 @@ Anhang 7
   - 1.1.1 Kenntnissen der Medizininformatik: Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit im Bereich der Medizininformatik oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit Schwerpunkt Medizininformatik;
   - 1.1.2 Kenntnissen des Datenschutzrechts: Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit im Bereich des Datenschutzes oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit Schwerpunkt Datenschutzrecht;
   - 1.1.3 Kenntnissen im Bereich der Informatiksicherheit: Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit im Bereich der Informatiksicherheit oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit Schwerpunkt Informatiksicherheit;
-  - 1.1.4 Ausbildung als Auditorin oder Auditor nach ISO/IEC 17021:2015[^19];
-  - 1.1.5 Ausbildung als Auditorin oder Auditor nach ISO/IEC 27006:2015[^20].
+  - 1.1.4 Ausbildung als Auditorin oder Auditor nach ISO/IEC 17021:2015[^20];
+  - 1.1.5 Ausbildung als Auditorin oder Auditor nach ISO/IEC 27006:2015[^21].
 - 1.2 Die Zertifizierungsstelle muss nachweisen, dass sie jeweils für die einzelnen Teilbereiche über qualifiziertes Personal verfügt. Die Begutachtung durch ein interdisziplinäres Team ist zulässig.
 
 ## 2 Zertifizierung von Herausgebern von Identifikationsmitteln
@@ -283,21 +284,21 @@ Anhang 7
   - 2.1.1 Kenntnissen im Bereich von Identifikation und Authentifizierung: Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit im Bereich der Identifikation und Authentifizierung oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit Schwerpunkt Identifikation und Authentifizierung;
   - 2.1.2 Kenntnissen des Datenschutzrechts: Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit im Bereich des Datenschutzes oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit Schwerpunkt Datenschutzrecht;
   - 2.1.3 Kenntnissen im Bereich der Informatiksicherheit: Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit im Bereich der Informatiksicherheit oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit Schwerpunkt Informatiksicherheit;
-  - 2.1.4 Ausbildung als Auditorin oder Auditor nach ISO/IEC 17021:2015[^21];
-  - 2.1.5 Ausbildung als Auditorin oder Auditor nach ISO/IEC 27006:2015[^22].
+  - 2.1.4 Ausbildung als Auditorin oder Auditor nach ISO/IEC 17021:2015[^22];
+  - 2.1.5 Ausbildung als Auditorin oder Auditor nach ISO/IEC 27006:2015[^23].
 - 2.2 Die Zertifizierungsstelle muss nachweisen, dass sie jeweils für die einzelnen Teilbereiche über qualifiziertes Personal verfügt. Die Begutachtung durch ein interdisziplinäres Team ist zulässig.
 
 Anhang 8
 
 (Art. 8)
 
-# Technische und organisatorische Zertifizierungsvoraussetzungen für Herausgeber von Identifikationsmitteln[^23]
+# Technische und organisatorische Zertifizierungsvoraussetzungen für Herausgeber von Identifikationsmitteln[^24]
 
 Anhang 9
 
 (Art. 8*a*)
 
-# Metadaten für den Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen<sup>[^24]</sup>
+# Metadaten für den Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen<sup>[^25]</sup>
 
 [^1]: SR 816.11
 [^2]: Fassung gemäss Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli 2019 (AS 2019 2075).
@@ -309,17 +310,18 @@ Anhang 9
 [^8]: SR 431.903
 [^9]: Eingefügt durch Ziff. I der V des EDI vom 28. Okt. 2022, in Kraft seit 1. Dez. 2022 (AS 2022 657).
 [^10]: Eingefügt durch Ziff. I der V des EDI vom 4. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 221).
-[^11]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^12]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^13]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^14]: Integrating the Healthcare Enterprise
-[^15]: Der Inhalt der Ergänzung 1 zu Anhang 5 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^16]: Der Inhalt der Ergänzung 2.2 zu Anhang 5 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^17]: Der Inhalt der Ergänzung 2.1 zu Anhang 5 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^18]: Der Inhalt der Ergänzung 2.3 zu Anhang 5 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^19]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
-[^20]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
+[^11]: Eingefügt durch Ziff. I der V des EDI vom 24. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 194).
+[^12]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^13]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^14]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^15]: Integrating the Healthcare Enterprise.
+[^16]: Der Inhalt der Ergänzung 1 zu Anhang 5 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^17]: Der Inhalt der Ergänzung 2.2 zu Anhang 5 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^18]: Der Inhalt der Ergänzung 2.1 zu Anhang 5 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^19]: Der Inhalt der Ergänzung 2.3 zu Anhang 5 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^20]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 [^21]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 [^22]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
-[^23]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^24]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^23]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
+[^24]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/194 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^25]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/221 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
