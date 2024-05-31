@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/230377/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/255152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf-layout"
 ---
@@ -42,7 +42,7 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 - 1. Aufsicht über den Willensvollstrecker (Art. 517 und 518 ZGB);
 - 2. Eröffnung der Verfügungen von Todes wegen (Art. 557 ZGB);
 - 3. Ausstellung der Erbbescheinigung (Art. 559 ZGB);
-- 4. Entgegennahme von Ausschlagungserklärungen und erforderliche Anordnungen (Art. 570 und 574-576 ZGB);
+- 4. Entgegennahme von Ausschlagungserklärungen und erforderliche Anordnungen (Art. 570 und 574 bis 576 ZGB);
 - 5. Anordnung des öffentlichen Inventars (Art. 580 ZGB);
 - 6. Sicherstellung der Ansprüche von Miterben bei Fortsetzung des Geschäftes des Erblassers (Art. 585 Abs. 2 ZGB);
 - 7. Aufforderung zur Erklärung über den Erwerb der Erbschaft und Einräumung einer weiteren Frist (Art. 587 ZGB);
@@ -51,7 +51,7 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 - 10. Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken vor Anhebung des Erbteilungsprozesses (Art. 618 ZGB).
 - d) Sachenrecht:
 - 1. Festlegung einer ungewissen Grenze (Art. 669 ZGB);
-- 2. Bewilligung der Durchleitung und Verlegung von Röhren und Leitungen durch ein fremdes Grundstück (Art. 691-693 ZGB);
+- 2. Bewilligung der Durchleitung und Verlegung von Röhren und Leitungen durch ein fremdes Grundstück (Art. 69 bis 693 ZGB);
 - 3. Verbot des Betretens von Wald und Weide (Art. 699 ZGB);
 - 4. Fristansetzung zur Sicherstellung bei Nutzniessung, Entzug des Besitzes und Anordnung des Inventars (Art. 760, 762 und 763 ZGB);
 - 5. Anordnung der Abtretung von Nutzniessungsforderungen (Art. 775 ZGB);
@@ -101,7 +101,7 @@ Der Gemeinderat ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fäll
 
 <sup>1</sup> Die kantonalen Kindes- und Erwachsenenschutzbehörden sind Fachbehörden und bestehen aus je drei bis fünf Mitgliedern (Art. 440 ZGB).
 
-<sup>2</sup> Sie nehmen die ihnen im Zivilgesetzbuch und im übrigen Bundesrecht zugewiesenen Aufgaben im Kindesschutz, im Erwachsenenschutz und bei der fürsorgerischen Unterbringung wahr.
+<sup>2</sup> Sie nehmen die ihnen im Zivilgesetzbuch und im übrigen Bundesrecht zugewiesenen Aufgaben im Kindesschutz, im Erwachsenenschutz und bei der fürsorgerischen Unterbringung wahr, soweit nach kantonalem Recht keine andere Regelung vorgesehen ist.
 
 <sup>3</sup> Der Regierungsrat unterteilt für die Kindes- und Erwachsenenschutzbehörden das Kantonsgebiet in Zuständigkeitskreise.
 
@@ -167,7 +167,7 @@ Für die öffentliche Beurkundung sind zuständig:
 
 ###### § 11[^22] I. Begriff
 
-Die amtliche Beglaubigung besteht in der Bescheinigung der Beglaubigungsperson über die Echtheit einer Unterschrift oder eines Handzeichens, die Übereinstimmung einer Abschrift, eines Auszuges oder einer andern Wiedergabe mit dem vorgelegten Schrift stück sowie die korrekte Vornahme einer Übersetzung.
+Die amtliche Beglaubigung besteht in der Bescheinigung der Beglaubigungsperson über die Echtheit einer Unterschrift oder eines Handzeichens, die Übereinstimmung einer Abschrift, eines Auszuges oder einer andern Wiedergabe mit dem vorgelegten Schriftstück sowie die korrekte Vornahme einer Übersetzung.
 
 ###### § 12[^23] II. Zuständigkeit
 
@@ -192,7 +192,7 @@ Die Urkundsperson ist von der Ausübung ihres Amtes ausgeschlossen, wenn an der 
 
 - a) die Urkundsperson selber;
 - b) eine Person, als deren Vertreter die Urkundsperson im Rahmen der Beurkundung handelt;
-- d) eine Person, mit der die Urkundsperson verheiratet ist oder war, in eingetragener Partnerschaft lebt oder gelebt hat, verlobt ist oder in faktischer Lebensgemeinschaft lebt;
+- c) eine Person, mit der die Urkundsperson verheiratet ist oder war, in eingetragener Partnerschaft lebt oder gelebt hat, verlobt ist oder in faktischer Lebensgemeinschaft lebt;
 - d) eine Person, welche mit der Urkundsperson in gerader Linie oder bis zum 3. Grad der Seitenlinie durch Abstammung oder Adoption verwandt oder verschwägert ist, die Stiefeltern und -kinder sowie die Pflegeeltern und -kinder der Urkundsperson;
 - e) der Arbeitgeber der Urkundsperson gemäss § 10 Bst. b dieses Gesetzes;
 - f) eine juristische Person, deren leitendem Organ eine der in diesem Absatz genannten Personen angehört;
@@ -291,8 +291,7 @@ Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter 
 
 <sup>2</sup> Sie ist sachlich zuständig, wo ihr das Zivilgesetzbuch oder ein anderes Gesetz eine Aufgabe zuweist. Insbesondere ist dies:
 
-- a) die Regelung des persönlichen Verkehrs zwischen Eltern und Kindern (Art. 273
-  - – 275a ZGB) sowie die Anordnung von Massnahmen zum Schutze des Kindes und des Kindesvermögens (Art. 307 – 325 ZGB);
+- a) die Regelung des persönlichen Verkehrs zwischen Eltern und Kindern (Art. 27 – 275a ZGB) sowie die Anordnung von Massnahmen zum Schutze des Kindes und des Kindesvermögens (Art. 307 – 325 ZGB);
 - b) die Förderung der eigenen Vorsorge (Art. 360 – 373 ZGB);
 - c) die Abklärung und Anordnung von Massnahmen von Gesetzes wegen für urteilsunfähige Personen (Art. 374 – 387 ZGB);
 - d) die Errichtung und Aufhebung von Beistandschaften (Art. 390 – 399 ZGB);
@@ -319,7 +318,7 @@ Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter 
 - g) Entgegennahme der Erklärung über die gemeinsame elterliche Sorge (Art. 298a Abs. 4 ZGB);
 - h) Zuweisung der elterlichen Sorge an den Vater (Art. 298b Abs. 4 ZGB);
 - i) Erteilung der Bewilligung zur Aufnahme eines Pflegekindes und Ausübung der Pflegekinderaufsicht (Art. 316 Abs. 1 ZGB);
-- j) Anordnung der Inventaraufnahme sowie der periodischen Rechnungs stellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB);
+- j) Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB);
 - k) Entgegennahme des Kindsvermögensinventars nach Tod eines Elternteils (Art. 318 Abs. 2 ZGB);
 - l) Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
 - m) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB);
@@ -441,7 +440,7 @@ Hinterlässt der Erblasser keine erbberechtigten Personen, so fällt die Erbscha
 
 ###### § 38a[^59] II. Sicherung des Erbganges – 1. Zuständigkeit und Verfahren
 
-<sup>1</sup> Das Erbschaftsamt trifft die zur Sicherung des Erbganges erforderlichen Massnahmen (Art. 490, 546, 548 und 551-556 ZGB).
+<sup>1</sup> Das Erbschaftsamt trifft die zur Sicherung des Erbganges erforderlichen Massnahmen (Art. 490, 546, 548 und 551 bis 556 ZGB).
 
 <sup>2</sup> Der Regierungsrat ordnet das Verfahren zur Sicherung des Erbganges.
 
@@ -479,7 +478,7 @@ Das Erbschaftsamt ordnet die Siegelung an, wenn es diese als notwendig erachtet 
 
 ###### § 42[^65] III. Öffentliches Inventar – 1. Zuständigkeit
 
-Der Einzelrichter beauftragt mit der Errichtung des öffentlichen Inventars den Notar (Art. 580-584 ZGB).
+Der Einzelrichter beauftragt mit der Errichtung des öffentlichen Inventars den Notar (Art. 580 bis 584 ZGB).
 
 ###### § 43[^66] 2. Verfahren
 
@@ -685,7 +684,7 @@ Wassermangel trifft zuerst die jüngste oder, wenn das Alter nicht feststeht, di
 
 Üblicher Zinstag ist der 11. November (St. Martinstag).
 
-###### §§ 74–76[^73]
+###### §§ 74 bis 76[^73]
 
 ###### § 77[^74] II. Versicherung
 
@@ -735,7 +734,7 @@ Wer das Pfandleihgewerbe im Sinne der Art. 907 ff. ZGB betreiben will, bedarf ei
 
 ###### § 78d[^82] 4. Höchstzinssatz
 
-Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoch 12 % nicht überschreiten.
+Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoch 12% nicht überschreiten.
 
 ###### § 78e[^83] 5. Zustimmung des gesetzlichen Vertreters
 
@@ -911,7 +910,7 @@ Der Bezirksrat übt die Dienstaufsicht über die Notare aus.
 
 ###### § 94[^106] VII. Eidgenössisches Grundbuch
 
-Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten die in den §§ 91-93 enthaltenen Übergangsbestimmungen ausser Kraft.
+Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten die in den §§ 91 bis 93 enthaltenen Übergangsbestimmungen ausser Kraft.
 
 ###### § 95[^107] VIII. Güterrechtsregister
 
@@ -961,7 +960,7 @@ Mit Inkrafttreten der vollständigen Änderung vom 14. September 2011 wird § 36
 
 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14), vom 23. November 2011 (GS 23-18a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80i), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9f), vom 14. März 2018 (KRB betr. die Zusammenarbeit der Gemeinden und Bezirke, GS 25-25d), vom 18. September 2019 (KRB betr. Organisation des Grundbuch- sowie des Betreibungs- und Konkursinspektorats, GS 25-61a), vom 27. Mai 2020 (PolG, GS 26-14b) und vom 23. Juni 2021 (Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen, GS 26-50a).
+[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14), vom 23. November 2011 (GS 23-18a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80i), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9f), vom 14. März 2018 (KRB betr. die Zusammenarbeit der Gemeinden und Bezirke, GS 25-25d), vom 18. September 2019 (KRB betr. Organisation des Grundbuch- sowie des Betreibungs- und Konkursinspektorats, GS 25-61a), vom 27. Mai 2020 (PolG, GS 26-14b), vom 23. Juni 2021 (Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen, GS 26-50a) ) und vom 27. April 2022 (KiBeG, GS 26-77c).
 [^2]: Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein (Abl 1978 1075); Änderungen vom 4. Februar 1998 in der Volksabstimmung vom 7. Juni 1998 mit 18 117 Ja gegen 7100 Nein (Abl 1998 784), vom 28. Juni 2007 in der Volksabstimmung vom 24. Februar 2008 mit 25 360 Ja gegen 7965 Nein (Abl 2008 485).
 [^3]: Fassung vom 18. November 2009.
 [^4]: Fassung vom 18. November 2009; Abs. 1 Bst. b in der Fassung vom, Bst. c, Ziff. 2 und 3 neu eingefügt (bisherige Ziff. 2 bis 8 werden zu Ziff. 4 bis 10) am, Abs. 2 in der Fassung vom 14. September 2011; Abs. 1 Bst. d Ziff. 2, 6 und 7 in der Fassung vom sowie Ziff. 9 und 10 neu eingefügt am 23. November 2011; Abs. 1 Bst. a in der Fassung vom 27. Mai 2020.
@@ -974,7 +973,7 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 [^11]: Überschrift in der Fassung vom 14. September 2011.
 [^12]: Fassung vom 23. November 2011.
 [^13]: Fassung vom 14. September 2011.
-[^14]: Fassung vom 14. September 2011.
+[^14]: Abs. 1 und 3 in der Fassung vom 14. September 2011; Abs. 2 in der Fassung vom 27. April 2022.
 [^15]: Fassung vom 14. September 2011.
 [^16]: SR 211.221.31.
 [^17]: Abs. 3 Bst. b und c aufgehoben am 16. Februar 2005; Abs. 1 und 2 in der Fassung vom 14. September 2011.
@@ -1071,4 +1070,4 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 [^108]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
 [^109]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
 [^110]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
-[^111]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236), vom 14. November 2011 (mit Ausnahme von § 36a Abs. 3) am 1. Januar 2013 (Abl 2012 2962), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83), vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836), vom 18. September 2019 am 1. Juni 2020 (Abl 2020 1252), vom 27. Mai 2020 am 1. Januar 2021 (Abl 2020 2835) und vom 23. Juni 2021 am 1. Januar 2022 (Abl 2021 2579) in Kraft getreten.
+[^111]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236), vom 14. November 2011 (mit Ausnahme von § 36a Abs. 3) am 1. Januar 2013 (Abl 2012 2962), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83), vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836), vom 18. September 2019 am 1. Juni 2020 (Abl 2020 1252), vom 27. Mai 2020 am 1. Januar 2021 (Abl 2020 2835), vom 23. Juni 2021 am 1. Januar 2022 (Abl 2021 2579) und vom 27. April 2022 am 1. Juni 2024 (Abl 2023 2178) in Kraft getreten.
