@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.300"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233182/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1806"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 (EG ZGB)
-Vom 27. Juni 2017 (Stand 1. Januar 2024)
+Vom 27. Juni 2017 (Stand 1. Juni 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuchs vom
@@ -563,6 +563,10 @@ Erfüllung deren gesetzlicher Aufgaben erforderlich ist.
 13
 
 210.300
+3 Stehen keine überwiegenden Interessen entgegen, gewährt die Kindes- und Erwach-
+
+senenschutzbehörde der Kantonspolizei auf begründetes Gesuch hin Einsicht in Entscheide, Gutachten und weitere Unterlagen eines Verfahrens, soweit dies zur Erfüllung deren Aufgaben im Bereich des Bedrohungsmanagements gemäss § 3 Abs. 1
+lit. m des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 1) erforderlich ist. *
 § 41
 r) Rechtsmittelinstanz
 1 Das Obergericht (Zivilgericht) beurteilt unter Vorbehalt von § 59 Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde.
@@ -593,7 +597,15 @@ Fürsorgerische Unterbringung
 a) Zuständigkeit bei Zurückbehaltung
 1 In Einrichtungen mit ärztlicher Leitung gelten die diensthabenden Kaderärztinnen
 und Kaderärzte als ärztliche Leitung (Art. 427 Abs. 1 ZGB).
+1)
+
+14
+
+SAR 531.200
+
+210.300
 2 In Einrichtungen ohne ärztliche Leitung kann eine freiwillig eingetretene Person nur
+
 mittels eines Unterbringungsentscheids am Verlassen der Einrichtung gehindert werden.
 § 45
 b) Vorsorglich angeordnete Unterbringung
@@ -601,12 +613,10 @@ b) Vorsorglich angeordnete Unterbringung
 vorsorgliche Massnahme angeordnete fürsorgerische Unterbringung entscheidet die
 Behörde in ordentlicher Besetzung spätestens innert 96 Stunden seit dem Entzug der
 Bewegungsfreiheit.
-14
-
-210.300
 § 46
 c) Zuständigkeit bei ärztlicher Unterbringung
-1 Alle im Kanton zur Berufsausübung berechtigten Ärztinnen und Ärzte, die Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte der überweisenden
+1
+Alle im Kanton zur Berufsausübung berechtigten Ärztinnen und Ärzte, die Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte der überweisenden
 Einrichtung können eine fürsorgerische Unterbringung einer volljährigen Person für
 längstens sechs Wochen anordnen (Art. 429 ZGB).
 2 Das Gleiche gilt für die fürsorgerische Unterbringung einer minderjährigen Person
@@ -615,7 +625,8 @@ zur Behandlung einer psychischen Störung (Art. 314b ZGB).
 fürsorgerischen Unterbringungen. Es kann zu diesem Zweck Leistungsverträge abschliessen.
 § 47
 d) Verfahren bei ärztlicher Unterbringung
-1 Je ein Exemplar des ärztlichen Unterbringungsentscheids ist der betroffenen Person,
+1
+Je ein Exemplar des ärztlichen Unterbringungsentscheids ist der betroffenen Person,
 der Einrichtung, der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls
 einer der betroffenen Person nahestehenden Person und der Beiständin oder dem Beistand zukommen zu lassen.
 2 Im Fall einer aus ärztlicher Sicht notwendigen Verlängerung der Unterbringung hat
@@ -629,16 +640,16 @@ Wochen ab dem ärztlichen Unterbringungsentscheid die Einrichtung und danach die
 Kindes- und Erwachsenenschutzbehörde für die Entlassung der betroffenen Person
 zuständig. Die betroffene Person wird mit dem gerichtlichen Urteil schriftlich darüber
 informiert, welche Stelle in welchem Zeitraum für die Behandlung eines Entlassungsgesuchs zuständig ist.
+
+15
+
+210.300
 § 48
 
 e) Beizug einer Vertrauensperson und Einschreiten der Kindes- und Erwachsenenschutzbehörde
 1 Jede in eine Einrichtung eingewiesene Person hat das Recht, eine Vertrauensperson
 beizuziehen. Sie ist sofort nach dem Eintritt in geeigneter Form auf dieses Recht aufmerksam zu machen.
 2 Die Kindes- und Erwachsenenschutzbehörde entscheidet über Anträge der Einrichtung auf Ablehnung oder auf Widerruf einer Vertrauensperson sowie auf Beschränkung ihrer Funktionen, wenn sie die Interessen der eingewiesenen Person gefährdet.
-
-15
-
-210.300
 § 49
 f) Mitteilung von Entscheiden
 1 Je ein Exemplar des Entscheids betreffend Zurückbehaltung durch die Einrichtung,
@@ -661,10 +672,15 @@ erlassen.
 Heimärztinnen und Heimärzte der überweisenden Einrichtung zur Anordnung der
 Verlegung befugt.
 3 Die gesamte Dauer der ärztlichen Einweisung darf sechs Wochen nicht übersteigen.
-4 Ist die Kindes- und Erwachsenenschutzbehörde zuständig und erfolgt die Unterbringung in einer forensischen Abteilung, ist deren ärztliche Leitung befugt, eine vorsorgliche Verlegung in eine andere geeignete Einrichtung anzuordnen, wenn Gefahr im
+4
+Ist die Kindes- und Erwachsenenschutzbehörde zuständig und erfolgt die Unterbringung in einer forensischen Abteilung, ist deren ärztliche Leitung befugt, eine vorsorgliche Verlegung in eine andere geeignete Einrichtung anzuordnen, wenn Gefahr im
 Verzug ist. Die Kindes- und Erwachsenenschutzbehörde entscheidet in ordentlicher
 Besetzung spätestens innert 96 Stunden seit der vorsorglichen Anordnung über die
 Verlegung.
+
+16
+
+210.300
 § 52
 i) Entlassung
 1 Ist die Einrichtung nicht selbst für die Entlassung zuständig, erstattet sie der Kindesund Erwachsenenschutzbehörde unverzüglich Meldung, sobald die Voraussetzungen
@@ -672,15 +688,10 @@ für die Unterbringung nicht mehr erfüllt sind.
 2 Entlassungsgesuche der betroffenen oder einer ihr nahe stehenden Person sind an
 die Einrichtung zu richten. Ist diese nicht selbst zuständig, leitet sie das Gesuch mit
 einem begründeten Antrag ohne Verzug an die Kindes- und Erwachsenenschutzbehörde weiter.
-
-16
-
-210.300
-3 Ist die Einrichtung für die Entlassung zuständig, hört sie die betroffene Person per-
-
-sönlich an, bevor sie einen Entscheid fällt. Der schriftliche Entlassungsentscheid ist
+3 Ist die Einrichtung für die Entlassung zuständig, hört sie die betroffene Person persönlich an, bevor sie einen Entscheid fällt. Der schriftliche Entlassungsentscheid ist
 mit einer Rechtsmittelbelehrung zu versehen.
-4 Die für die Entlassung zuständige Stelle hat die Beiständin oder den Beistand rechtzeitig über die bevorstehende Entlassung zu orientieren.
+4
+Die für die Entlassung zuständige Stelle hat die Beiständin oder den Beistand rechtzeitig über die bevorstehende Entlassung zu orientieren.
 § 53
 j) Nachbetreuung im Allgemeinen
 1 Bei Rückfallgefahr ist beim Austritt eine Nachbetreuung vorzusehen. Im Rahmen
@@ -693,7 +704,8 @@ Anweisung, bestimmte Medikamente einzunehmen,
 c)
 Anweisung, sich alkoholischer Getränke oder anderer Suchtmittel zu enthalten
 und dies gegebenenfalls mittels entsprechender Untersuchungen nachzuweisen.
-2 Stimmt die betroffene Person der Nachbetreuung zu, trifft die Einrichtung mit ihr im
+2
+Stimmt die betroffene Person der Nachbetreuung zu, trifft die Einrichtung mit ihr im
 Rahmen des Austrittsgesprächs eine schriftliche Vereinbarung über die Durchführung
 der Nachbetreuung. Ist diese Vereinbarung sachgerecht, wird sie im Entlassungsentscheid genehmigt.
 3 Fehlt die Zustimmung der betroffenen Person oder ist die Nachbetreuungsvereinbarung gemäss Absatz 2 nicht sachgerecht, entscheidet die für die Entlassung zuständige
@@ -702,18 +714,21 @@ Stelle über die Nachbetreuung.
 k) Nachbetreuung bei Entlassung durch die Einrichtung
 1 Ist die Einrichtung für die Entlassung zuständig, legen in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärztinnen und Kaderärzte die Nachbetreuung
 fest.
-2 Die Nachbetreuung ist auf höchstens sechs Monate zu befristen. Sie fällt spätestens
+2
+Die Nachbetreuung ist auf höchstens sechs Monate zu befristen. Sie fällt spätestens
 mit Ablauf der festgelegten Dauer dahin, wenn keine Anordnung der Kindes- und
 Erwachsenenschutzbehörde vorliegt.
 3 Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls der Beiständin oder dem Beistand eine Kopie des Entlassungsentscheids, einschliesslich der vorgesehenen Nachbetreuung, zukommen.
 4 In Einrichtungen ohne ärztliche Leitung richtet sich die Nachbetreuung nach § 55.
-5 Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig.
-6 Erachtet eine Einrichtung mit ärztlicher Leitung die Nachbetreuung in der eigenen
-Einrichtung angezeigt, entscheidet die Kindes- und Erwachsenenschutzbehörde gestützt auf einen schriftlichen Antrag der Einrichtung.
 
 17
 
 210.300
+5 Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kin-
+
+des- und Erwachsenenschutzbehörde zuständig.
+6 Erachtet eine Einrichtung mit ärztlicher Leitung die Nachbetreuung in der eigenen
+Einrichtung angezeigt, entscheidet die Kindes- und Erwachsenenschutzbehörde gestützt auf einen schriftlichen Antrag der Einrichtung.
 § 55
 
 l) Nachbetreuung bei Entlassung durch die Kindes- und Erwachsenenschutzbehörde
@@ -722,8 +737,7 @@ zukommen.
 2 Die Nachbetreuung ist auf höchstens zwölf Monate zu befristen. Sie fällt spätestens
 mit Ablauf der festgelegten Dauer dahin, wenn keine neue Anordnung der Kindesund Erwachsenenschutzbehörde vorliegt.
 3 Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde ihren begründeten Antrag bezüglich der Entlassung und der Nachbetreuung zukommen.
-4
-Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig.
+4 Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig.
 § 56
 m) Ambulante Massnahmen
 1 Um die Einweisung in eine Einrichtung zu vermeiden, kann die Kindes- und Erwachsenenschutzbehörde bei einer Person, die an einer psychischen Störung oder an
@@ -741,16 +755,15 @@ n) Rückmeldung der Durchführungsstelle
 Stelle hat der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten, sobald
 sich die betroffene Person nicht an die Anordnungen hält oder die Nachbetreuung
 beziehungsweise die ambulanten Massnahmen die gewünschte Wirkung nicht erzielen.
-§ 58
-o) Vollstreckung der Nachbetreuung und ambulanten Massnahmen
-1
-Für das Vollstreckungsverfahren der angeordneten Nachbetreuung und ambulanten
-Massnahmen ist die Kindes- und Erwachsenenschutzbehörde zuständig.
-2 Die polizeiliche Zuführung ist möglich, falls sie verhältnismässig erscheint. Im Übrigen ist die Anwendung von körperlichem Zwang unzulässig.
 
 18
 
 210.300
+§ 58
+o) Vollstreckung der Nachbetreuung und ambulanten Massnahmen
+1 Für das Vollstreckungsverfahren der angeordneten Nachbetreuung und ambulanten
+Massnahmen ist die Kindes- und Erwachsenenschutzbehörde zuständig.
+2 Die polizeiliche Zuführung ist möglich, falls sie verhältnismässig erscheint. Im Übrigen ist die Anwendung von körperlichem Zwang unzulässig.
 § 59
 
 p) Besondere Bestimmungen im Beschwerdeverfahren bei fürsorgerischer
@@ -791,14 +804,14 @@ q) Kosten
 Behandlung sowie der Nachbetreuung gehen zu Lasten der betroffenen Person.
 2 Subsidiär werden die Kosten gemäss der Gesetzgebung über die öffentliche Sozialhilfe und die soziale Prävention von der Wohnsitzgemeinde der betroffenen Person
 getragen.
-§ 61
-Erfahrungsaustausch und Praxisentwicklung
-1 Die Kindes- und Erwachsenenschutzbehörde sorgt für eine effiziente und wirkungsvolle Zusammenarbeit zwischen ihr, den Gemeinden, den mit den Abklärungen betrauten Personen sowie den Beiständinnen und Beiständen.
-2 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
 19
 
 210.300
+§ 61
+Erfahrungsaustausch und Praxisentwicklung
+1 Die Kindes- und Erwachsenenschutzbehörde sorgt für eine effiziente und wirkungsvolle Zusammenarbeit zwischen ihr, den Gemeinden, den mit den Abklärungen betrauten Personen sowie den Beiständinnen und Beiständen.
+2 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 § 62
 Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen
 1 In Wohn- oder Pflegeeinrichtungen sind Massnahmen zur Einschränkung der Bewegungsfreiheit bei urteilsunfähigen volljährigen Personen von Kaderpersonen primär
@@ -825,10 +838,6 @@ weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Gemeinwes
 auf die Person oder weitere Stelle richtet sich nach kantonalem Haftungsrecht.
 3 Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009 1) sind
 Rückgriffsansprüche beim Obergericht (Verwaltungsgericht) geltend zu machen.
-§ 65
-Interkantonale Zuständigkeitskonflikte
-1
-Die Aufsichtsbehörde vertritt den Kanton Aargau in interkantonalen Zuständigkeitskonflikten im Kindes- und Erwachsenenschutzrecht.
 
 1)
 
@@ -837,6 +846,10 @@ Die Aufsichtsbehörde vertritt den Kanton Aargau in interkantonalen Zuständigke
 SAR 150.200
 
 210.300
+§ 65
+Interkantonale Zuständigkeitskonflikte
+1 Die Aufsichtsbehörde vertritt den Kanton Aargau in interkantonalen Zuständigkeitskonflikten im Kindes- und Erwachsenenschutzrecht.
+
 5. Erbrecht
 § 65a * Anfall der Erbschaft an das Gemeinwesen
 1 Hinterlässt die Erblasserin oder der Erblasser keine Erben, so fällt die Erbschaft zu
@@ -867,6 +880,10 @@ den Entscheid über Höhe, Art, Dauer und Rückgabe der geleisteten Sicherheit,
 d)
 das Gesuch um Durchführung der Verschollenerklärung, wenn die gesetzlichen
 Voraussetzungen erfüllt sind (Art. 550 ZGB).
+
+21
+
+210.300
 § 68
 Zuständigkeit des Gemeinderats
 1 Der Gemeinderat am Wohnsitz der Erblasserin oder des Erblassers
@@ -877,10 +894,6 @@ müssen (Art. 553 Abs. 1 und 2, Art. 554 Abs. 1–3, Art. 555 und 592 ZGB),
 b)
 nimmt auf Anordnung der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten das erbrechtliche Inventar auf (Art. 490, 552, 553, 581 und 595
 ZGB).
-
-21
-
-210.300
 § 69
 Ausführungsbestimmungen
 1 Der Regierungsrat regelt durch Verordnung die Anordnung der Siegelung (Art. 552
@@ -905,6 +918,10 @@ Grenzabstand über 1,8 m ab Stockmitte ist eine Höhe bis zum Mass des Grenzabst
 Grenze wachsen.
 2 Gegenüber Grundstücken in der Landwirtschaftszone müssen Grünhecken einen
 Grenzabstand von 0,6 m ab Heckenrand einhalten.
+
+22
+
+210.300
 § 73
 Grenzabstände von anderen Pflanzen
 1 Gemessen ab Stockmitte gelten folgende Grenzabstände:
@@ -924,12 +941,7 @@ b)
 3 Gegenüber Waldboden beträgt der Grenzabstand für alle Pflanzen 0,5 m.
 4 Gegenüber Rebland erhöhen sich die in Absatz 1 genannten Grenzabstände für alle
 Pflanzen um je 2 m.
-22
-
-210.300
-5 In Ergänzung zu den Absätzen 1 und 2 sind gegenüber Grundstücken in der Land-
-
-wirtschaftszone sämtliche Pflanzen auf einen Abstand von 0,6 m von der Grenze zurückzuschneiden, soweit dies für die landwirtschaftliche Bewirtschaftung erforderlich
+5 In Ergänzung zu den Absätzen 1 und 2 sind gegenüber Grundstücken in der Landwirtschaftszone sämtliche Pflanzen auf einen Abstand von 0,6 m von der Grenze zurückzuschneiden, soweit dies für die landwirtschaftliche Bewirtschaftung erforderlich
 ist.
 § 74
 
@@ -952,6 +964,10 @@ Betreten von Wald und Weide
 1 Das zuständige Departement erlässt die im Interesse der Kulturen vorbehaltenen
 Verbote betreffend Wald und Weide (Art. 699 ZGB).
 2 Gegen ein Verbot kann jederzeit Beschwerde geführt werden.
+
+23
+
+210.300
 § 78
 Fundsachen
 1 Die Gemeinde des Fundorts ist zur Auskündigung, Aufbewahrung und Versteigerung gefundener Sachen zuständig (Art. 720 und 721 ZGB).
@@ -964,12 +980,7 @@ Naturkörper und Altertümer
 1 Das zuständige Departement kann mit Zustimmung des Regierungsrats herrenlose
 Naturkörper und Altertümer von wissenschaftlichem Wert im Eigentum des Kantons
 ausnahmsweise veräussern (Art. 724 ZGB).
-
-23
-
-210.300
 2 Das zuständige Departement stellt Legalitätsbescheinigungen für Besitzerinnen und
-
 Besitzer von Sachen gemäss Absatz 1 aus.
 
 6.2. Beschränkte dingliche Rechte
@@ -994,16 +1005,15 @@ wenn die Betreiberin oder der Betreiber für eine ordnungsgemässe Geschäftsfü
 Gewähr bietet.
 2 Er regelt die Anforderungen an eine ordnungsgemässe Geschäftsführung durch Verordnung.
 
+24
+
+210.300
 6.3. Besitz und Grundbuch
 § 85
 Grundbuchführung
 1 Der Regierungsrat regelt die Organisation und die technischen Einzelheiten der
 Grundbuchführung durch Verordnung.
 2 Das Grundbuch kann mittels Informatik geführt werden.
-
-24
-
-210.300
 § 86
 Leitung Grundbuchamt
 1 Die Leiterin oder der Leiter eines Grundbuchamts verfügt über
@@ -1030,6 +1040,9 @@ Aufnahme im Grundbuch
 1 Der Regierungsrat kann das öffentliche Bereinigungsverfahren (Art. 976c ZGB) einführen und das Verfahren durch Verordnung regeln. Dabei kann er gemäss Art. 976c
 Abs. 3 ZGB weitere Erleichterungen und Abweichungen vom Bundesrecht vorsehen.
 
+25
+
+210.300
 7. Obligationenrecht
 § 90
 
@@ -1037,22 +1050,13 @@ Kauf und Tausch
 a) Mängelrüge beim Viehhandel
 1 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ordnet auf Gesuch
 bei einer Mängelrüge im Viehhandel die Untersuchung des Tieres durch eine sachverständige Person an (Art. 202 OR 1)).
-
-1)
-
-SR 220 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-(Fünfter Teil: Obligationenrecht) vom 30. März 1911
-
-25
-
-210.300
 § 91
 b) Verfahren bei Übersendung
 1 Das Betreibungsamt wirkt beim Verkauf übersandter, schnell in Verderbnis geratender Sachen mit (Art. 204 Abs. 3 OR).
 § 92
 c) Freiwillige öffentliche Versteigerung
 1 Urkundspersonen gemäss Beurkundungs- und Beglaubigungsgesetz (BeurG) vom
-30. August 2011 1) protokollieren freiwillige öffentliche Versteigerungen von Liegenschaften (Art. 229 Abs. 2 OR).
+30. August 2011 2) protokollieren freiwillige öffentliche Versteigerungen von Liegenschaften (Art. 229 Abs. 2 OR).
 2 Die gesetzlichen Ausschliessungsgründe der Urkundsperson gemäss BeurG beziehen sich nur auf das Verhältnis zur veräussernden Person.
 3 Die Bezeichnung der Leitung (Art. 229 Abs. 3 OR) steht der veräussernden Person
 frei.
@@ -1070,6 +1074,18 @@ Ehe- und Partnerschaftsvermittlung
 1 Der Regierungsrat bestimmt die zum Vollzug der Aufsicht über die berufsmässige
 Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland
 notwendigen Behörden durch Verordnung (Art. 406c Abs. 1 OR).
+
+1)
+
+2)
+
+26
+
+SR 220 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911
+SAR 295.200
+
+210.300
 § 96
 
 Kommission
@@ -1078,14 +1094,6 @@ a) Versteigerung des Kommissionsguts
 § 97
 b) Bewilligung zur Versteigerung des Kommissionsguts
 1 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident erteilt die Bewilligung zur Versteigerung des Kommissionsguts (Art. 435 OR).
-
-1)
-
-26
-
-SAR 295.200
-
-210.300
 § 98
 
 Frachtvertrag
@@ -1170,6 +1178,10 @@ Grundbuchs (Art. 955 Abs. 2 ZGB).
 3 Das Rückgriffsrecht für Schadenfälle richtet sich nach den §§ 12–17 HG.
 § 113 Ausführungsbestimmungen zu Interimregister
 1 Die näheren Vorschriften über die Führung der Interimregister, über das bei der Bereinigung zu beachtende Verfahren, über die Anlegung des Grundbuchs und den Zeitpunkt seines Inkrafttretens erlässt der Grosse Rat durch Dekret.
+
+29
+
+210.300
 § 114 Inkrafttreten
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -1179,9 +1191,7 @@ Präsident des Grossen Rats
 GIEZENDANNER
 Protokollführerin
 OMMERLI
-29
 
-210.300
 Datum der Veröffentlichung: 1. September 2017
 Ablauf der Referendumsfrist: 30. November 2017
 Inktrafttreten: 1. Januar 2018
@@ -1198,6 +1208,7 @@ Beschluss
 23.03.2021
 23.03.2021
 27.06.2023
+12.12.2023
 
 Inkrafttreten
 01.01.2020
@@ -1207,6 +1218,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2024
+01.06.2024
 
 Element
 § 65a
@@ -1216,6 +1228,7 @@ Element
 § 103 Abs. 1
 § 103 Abs. 2
 § 16 Abs. 1
+§ 40 Abs. 3
 
 Änderung
 eingefügt
@@ -1225,6 +1238,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 AGS Fundstelle
 2019/7-18
@@ -1234,6 +1248,7 @@ AGS Fundstelle
 2021/12-11
 2021/12-11
 2023/10-03
+2024/03-06
 
 31
 
@@ -1244,6 +1259,7 @@ Element
 § 16 Abs. 1
 § 24 Abs. 1, lit. q)
 § 30 Abs. 1, lit. d)
+§ 40 Abs. 3
 § 65a
 § 103 Abs. 1
 § 103 Abs. 2
@@ -1255,6 +1271,7 @@ Beschluss
 27.06.2023
 23.03.2021
 10.12.2019
+12.12.2023
 19.11.2019
 23.03.2021
 23.03.2021
@@ -1264,6 +1281,7 @@ Inkrafttreten
 01.01.2024
 01.01.2022
 01.01.2022
+01.06.2024
 01.01.2020
 01.01.2022
 01.01.2022
@@ -1274,6 +1292,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 aufgehoben
 
@@ -1282,6 +1301,7 @@ AGS Fundstelle
 2023/10-03
 2021/12-12
 2021/12-03
+2024/03-06
 2019/7-18
 2021/12-11
 2021/12-11
