@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev)"
 short: "OIPrev"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20230901-it-xml-3.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20240601/it/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20240601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’imposta preventiva
 
 (OIPrev)[^1]
 
-del 19 dicembre 1966 (Stato 1° settembre 2023)
+del 19 dicembre 1966 (Stato 1° giugno 2024)
 
 Il Consiglio federale svizzero,
 
@@ -567,7 +567,7 @@ Nella dichiarazione l’istituto è tenuto ad attestare per iscritto che:[^64]
 
 ###### Art. 41a[^78]
 
-Le vincite in natura superiori a un milione di franchi risultanti dalla partecipazione a giochi in denaro devono essere dichiarate spontaneamente su modulo ufficiale all’AFC entro 90 giorni dalla determinazione del risultato. Al modulo va allegato un certificato di domicilio valido del vincitore. L’articolo 41 capoverso 2 è applicabile per analogia.
+Le vincite in natura ai giochi in denaro imponibili secondo l’articolo 6 capoverso 1 LIP devono essere dichiarate spontaneamente su modulo ufficiale all’AFC entro 90 giorni dalla determinazione del risultato. Al modulo va allegato un certificato di domicilio valido del vincitore. L’articolo 41 capoverso 2 è applicabile per analogia.
 
 #### 2. Vincite alle lotterie e ai giochi di destrezza destinati a promuovere le vendite
 
@@ -575,13 +575,13 @@ Le vincite in natura superiori a un milione di franchi risultanti dalla partecip
 
 ###### Art. 41b[^79]
 
-L’imposta è calcolata sulle singole vincite in denaro di oltre 1000 franchi a lotterie e giochi di destrezza destinati a promuovere le vendite. Essa deve essere pagata spontaneamente all’AFC entro 30 giorni dalla determinazione del risultato sulla base di un rendiconto su modulo ufficiale.
+L’imposta è calcolata sulle singole vincite in denaro a lotterie e giochi di destrezza destinati a promuovere le vendite imponibili secondo l’articolo 6 capoverso 2 LIP; essa deve essere pagata spontaneamente all’AFC entro 30 giorni dalla determinazione del risultato sulla base di un rendiconto su modulo ufficiale.
 
 ##### b. Vincite in natura
 
 ###### Art. 41c[^80]
 
-Le vincite in natura superiori a 1000 franchi a giochi di destrezza o lotterie destinati a promuovere le vendite devono essere dichiarate spontaneamente su modulo ufficiale all’AFC entro 90 giorni dalla determinazione del risultato. Al modulo va allegato un certificato di domicilio valido del vincitore.
+Le vincite in natura a lotterie e giochi di destrezza destinati a promuovere le vendite imponibili secondo l’articolo 6 capoverso 2 LIP devono essere dichiarate spontaneamente su modulo ufficiale all’AFC entro 90 giorni dalla determinazione del risultato. Al modulo va allegato un certificato di domicilio valido del vincitore.
 
 ### IV. Rimborso dell’imposta <br>riscossa sui premi non ritirati
 
@@ -1012,9 +1012,9 @@ Alle istanze pendenti al momento dell’entrata in vigore della modifica del 4 m
 [^75]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
 [^76]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
 [^77]: Abrogato dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
-[^78]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^79]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^80]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^78]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
+[^79]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
+[^80]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
 [^81]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° gen 2022 (RU 2021 77).
 [^82]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
 [^83]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
