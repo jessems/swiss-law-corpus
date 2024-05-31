@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Loi fédérale du 21 juin 1932 sur l'alcool (LAlc)"
 short: "LAlc"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-48-425_437_457-20220101-fr-xml-2.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-48-425_437_457-20240601-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale<br>sur l’alcool
 
-(LAlc)**[^1]**
+(LAlc)[^1]
 
-du 21 juin 1932 (Etat le 1<sup>er</sup> janvier 2022)
+du 21 juin 1932 (État le 1<sup>er</sup> juin 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -167,7 +167,7 @@ Les concessions ne prévoyant pas de droit de prise en charge sont accordées:[^
 
 <sup>3</sup> Pour les boissons distillées que l’OFDF prend en charge pour absorber les excédents du marché, des prix échelonnés sont fixés selon les quantités. Ils doivent être inférieurs à ceux fixés selon l’al. 3.[^22]
 
-<sup>4</sup> et <sup>5</sup> ...[^23]
+<sup>4 et <sup>5</sup></sup> ...[^23]
 
 <sup>6</sup> Le prix payé aux distilleries industrielles et aux fabriques d’alcool doit, en règle générale, correspondre au prix de revient moyen de l’alcool de même qualité importé par l’OFDF. Pour fixer ce prix, il pourra être tenu équitablement compte des frais de production effectifs, y compris l’intérêt et l’amortissement du capital investi.
 
@@ -486,7 +486,7 @@ Le détenteur d’une autorisation d’utilisation pour de l’alcool non dénat
 
 <sup>3bis</sup> ...[^73]
 
-<sup>4</sup> et <sup>5</sup>...[^74]
+<sup>4 et <sup>5</sup></sup> ...[^74]
 
 ###### Art. 40a[^75]
 
@@ -917,29 +917,17 @@ L’OFDF peut demander des sûretés pour l’impôt et les autres créances, m�
 
 <sup>2</sup> Le Département fédéral des finances lui soumet à cet effet des propositions et exécute les décisions prises.[^132] Il surveille la gestion de l’OFDF et prend les mesures et décisions qui lui sont réservées par la présente loi.
 
-### 2. RFA
+### 2. OFDF et Office fédéral de l’agriculture
 
-###### Art. 71
+###### Art. 71[^133]
 
-<sup>1</sup> Les affaires en rapport avec l’exécution de la législation sur l’alcool sont gérées par la RFA. Celle-ci possède la personnalité civile.
+<sup>1</sup> L’OFDF gère les affaires en rapport avec l’exécution de la législation sur l’alcool.
 
-<sup>1</sup> <sup>bis</sup> Les affaires en rapport avec l’utilisation sans distillation des matières premières relèvent de l’Office fédéral de l’agriculture.[^133]
-
-<sup>2</sup> Les fonctionnaires et les employés de la RFA sont soumis au statut des fonctionnaires du 30 juin 1927[^134].[^135]
-
-<sup>3</sup> La Régie fédérale des alcools tient une comptabilité indépendante. La Confédération doit avancer à la RFA les sommes nécessaires à l’exécution de la présente loi.[^136]
-
-<sup>4</sup> La RFA est exonérée de tout impôt fédéral, cantonal et communal, à moins qu’il ne s’agisse d’impôt sur des immeubles n’ayant aucun rapport direct avec l’exploitation.
-
-<sup>5</sup> ...[^137]
-
-<sup>6</sup> La RFA crée des offices locaux de surveillance qui contrôlent les distilleries soumises à concession et surveillent la distillerie domestique, prennent livraison ou collaborent à la livraison des boissons distillées, déterminent et perçoivent les impôts sur les eaux-de-vie de spécialités. Le Conseil fédéral délimite les compétences et la responsabilité de ces offices et fixe l’indemnité à laquelle ils ont droit pour l’exercice de leurs fonctions. Ces frais sont à la charge de la RFA.
-
-<sup>7</sup> ...[^138]
+<sup>2</sup> L’Office fédéral de l’agriculture gère les affaires en rapport avec l’utilisation sans distillation des matières premières des distilleries.
 
 ### 3. Registre de l’éthanol
 
-###### Art. 72[^139]
+###### Art. 72[^134]
 
 L’OFDF tient un registre public des détenteurs d’une autorisation au sens des art. 32 et 34.
 
@@ -947,13 +935,13 @@ L’OFDF tient un registre public des détenteurs d’une autorisation au sens d
 
 ###### Art. 73
 
-<sup>1</sup> Le Conseil fédéral peut déléguer l’exécution de certaines tâches à d’autres services de l’administration fédérale, ainsi qu’aux autorités cantonales et communales. Il fixe les contributions aux frais qui doivent être versées par l’OFDF. ...[^140].[^141]
+<sup>1</sup> Le Conseil fédéral peut déléguer l’exécution de certaines tâches à d’autres services de l’administration fédérale, ainsi qu’aux autorités cantonales et communales. Il fixe les contributions aux frais qui doivent être versées par l’OFDF. ...[^135].[^136]
 
 <sup>2</sup> En outre, les offices de la Confédération, des cantons, des districts, des cercles et des communes doivent, dans les limites de leurs attributions, prêter leur concours à l’OFDF. Ils doivent entre autres lui dénoncer toute contravention dont ils auraient officiellement connaissance et l’aider à constater les faits et à poursuivre les coupables.
 
 ## II. ...
 
-###### Art. 74[^142]
+###### Art. 74[^137]
 
 ## III. Secret de fonction
 
@@ -967,17 +955,17 @@ Les fonctionnaires et employés fédéraux, de même que toutes les autres perso
 
 ###### Art. 76
 
-<sup>1</sup> Tous les droits et obligations dérivant de la législation sur l’alcool sont régis par les dispositions de la présente loi. ...[^143]
+<sup>1</sup> Tous les droits et obligations dérivant de la législation sur l’alcool sont régis par les dispositions de la présente loi. ...[^138]
 
-<sup>2</sup> Les rapports de droit découlant de l’application de l’art. 18 de la loi fédérale du 23 décembre 1886 concernant les spiritueux et de l’allocation d’indemnités forfaitaires à des distilleries concessionnaires[^144] demeurent en vigueur.
+<sup>2</sup> Les rapports de droit découlant de l’application de l’art. 18 de la loi fédérale du 23 décembre 1886 concernant les spiritueux et de l’allocation d’indemnités forfaitaires à des distilleries concessionnaires[^139] demeurent en vigueur.
 
-<sup>3</sup> L’activité des autorités est réglée par les prescriptions de la présente loi, dès son entrée en vigueur. ...[^145]
+<sup>3</sup> L’activité des autorités est réglée par les prescriptions de la présente loi, dès son entrée en vigueur. ...[^140]
 
-<sup>4</sup> Lors de l’entrée en vigueur de la présente loi, les réserves disponibles de la RFA, dont le montant sera fixé par arrêté fédéral, devront être réparties entre les cantons conformément à l’art. 22 de la loi fédérale du 29 juin 1900 sur l’alcool[^146]. Le solde sera converti en un fonds d’exploitation de la RFA.
+<sup>4</sup> Lors de l’entrée en vigueur de la présente loi, les réserves disponibles de la Régie fédérale des alcools (RFA), dont le montant sera fixé par arrêté fédéral, devront être réparties entre les cantons conformément à l’art. 22 de la loi fédérale du 29 juin 1900 sur l’alcool[^141]. Le solde sera converti en un fonds d’exploitation de la RFA.
 
 ## Ia. Dispositions transitoires de la révision du 4 octobre 1996
 
-###### Art. 76a[^147]
+###### Art. 76a[^142]
 
 <sup>1</sup> D’ici à la date de l’entrée en vigueur d’un taux unique d’imposition applicable aux boissons distillées produites dans le pays, le Conseil fédéral peut fixer pour l’eau-de-vie de fruits à pépins un taux d’imposition supérieur à celui appliqué à l’eau-de-vie de spécialités.
 
@@ -985,13 +973,17 @@ Les fonctionnaires et employés fédéraux, de même que toutes les autres perso
 
 ## Ib. Dispositions transitoires de la modification du 30 septembre 2016
 
-### 1. ...
+### 1. Suppression de la RFA
 
-###### Art. 76b[^148]
+###### Art. 76b[^143]
+
+<sup>1</sup> La RFA est supprimée. Sa personnalité juridique s’éteint.
+
+<sup>2</sup> Avec la suppression de sa personnalité juridique, tous les droits et devoirs de la RFA, ainsi que les contrats qui y sont liés, sont transférés à la Confédération.
 
 ### 2. Privatisation du centre de profit Alcosuisse de la RFA
 
-###### Art. 76c[^149]
+###### Art. 76c[^144]
 
 <sup>1</sup> Le Conseil fédéral transfère les parties de la RFA qui sont rattachées au centre de profit dans «alcosuisse sa» et vend les participations de la RFA dans «alcosuisse sa» au plus tard 18 mois après le transfert.
 
@@ -1005,7 +997,7 @@ Le Conseil fédéral règle les détails et prend les décisions nécessaires po
 - d. il approuve, au moment de l’entrée en vigueur de l’art. 76*b*, le dernier compte et le dernier rapport de gestion de la RFA, règle le transfert à la Confédération des droits et devoirs restants ainsi que des contrats correspondants et adapte le compte d’État de la Confédération;
 - e. il peut transférer directement à des tiers les valeurs patrimoniales qui n’ont pas été transférées dans «alcosuisse sa».
 
-<sup>3</sup> Les dispositions de la loi du 3 octobre 2003 sur la fusion[^150] ne s’appliquent pas au transfert selon l’al. 1. Les rapports de droit privé concernés ne sont ainsi pas modifiés par le transfert.
+<sup>3</sup> Les dispositions de la loi du 3 octobre 2003 sur la fusion[^145] ne s’appliquent pas au transfert selon l’al. 1. Les rapports de droit privé concernés ne sont ainsi pas modifiés par le transfert.
 
 <sup>4</sup> Les actes juridiques mentionnés aux al. 1 et 2, let. e, ainsi qu’à l’art. 76*b*, al. 2, sont exonérés de tout impôt direct ou indirect de la Confédération, des cantons ou des communes.
 
@@ -1015,13 +1007,13 @@ Le Conseil fédéral règle les détails et prend les décisions nécessaires po
 
 ### 3. Transfert des rapports de travail du droit public au droit privé
 
-###### Art. 76d[^151]
+###### Art. 76d[^146]
 
 <sup>1</sup> Les rapports de travail de droit public du personnel du centre de profit passent à «alcosuisse sa» s’ils n’ont pas été résiliés au jour de la reprise de l’entreprise. Ils sont transformés en rapports de travail de droit privé et sont soumis au droit du personnel applicable au nouvel employeur.
 
 <sup>2</sup> L’ancien salaire est garanti durant une année après le transfert. Les nouveaux contrats de travail ne peuvent être résiliés avant l’écoulement d’une année au plus tôt.
 
-<sup>3</sup> Les années de service accomplies de manière ininterrompue au sein de la RFA et des unités administratives selon l’art. 2, al. 1, let. a, de la loi du 24 mars 2000 sur le personnel de la Confédération[^152], avant le transfert des rapports de travail, sont prises en compte.
+<sup>3</sup> Les années de service accomplies de manière ininterrompue au sein de la RFA et des unités administratives selon l’art. 2, al. 1, let. a, de la loi du 24 mars 2000 sur le personnel de la Confédération[^147], avant le transfert des rapports de travail, sont prises en compte.
 
 <sup>4</sup> Les autres rapports de travail de droit public qui n’ont pas été résiliés au moment de la suppression de la personnalité juridique de la RFA sont transférés à l’unité administrative reprenante de la Confédération.
 
@@ -1029,13 +1021,13 @@ Le Conseil fédéral règle les détails et prend les décisions nécessaires po
 
 ### 4. Bénéficiaires de rentes du centre de profit Alcosuisse de la RFA
 
-###### Art. 76e[^153]
+###### Art. 76e[^148]
 
 Le Conseil fédéral est habilité à reprendre, sur la fortune de la RFA, le financement des obligations patronales pour les bénéficiaires de rentes du centre de profit Alcosuisse restés dans la caisse de prévoyance de la Confédération, si l’institution de prévoyance d’«alcosuisse sa» ne désire pas reprendre les bénéficiaires de rentes ou si leur maintien dans la caisse de prévoyance de la Confédération est dans l’intérêt financier de la Confédération.
 
 ## II. Adaptation des licences d’utilisation d’éthanol non imposé selon l’ancien droit
 
-###### Art. 76f[^154]
+###### Art. 76f[^149]
 
 <sup>1</sup> Les détenteurs d’une licence d’utilisation d’éthanol non imposé selon l’ancien droit doivent requérir une nouvelle autorisation d’utilisation auprès de l’OFDF au plus tard trois mois après l’entrée en vigueur de la modification du 30 septembre 2016.
 
@@ -1043,25 +1035,25 @@ Le Conseil fédéral est habilité à reprendre, sur la fortune de la RFA, le fi
 
 ## III. Droit applicable aux procédures pendantes
 
-###### Art. 77[^155]
+###### Art. 77[^150]
 
 <sup>1</sup> Les procédures de recours pendantes à l’entrée en vigueur de la modification du 30 septembre 2016 ayant pour objet la fixation de l’impôt et qui sont fondées sur une décision prise selon l’ancien droit, sont menées à terme conformément à l’ancien droit.
 
 <sup>2</sup> Le nouveau droit est applicable aux autres procédures de recours.
 
-## IV. Mise en vigueur et exécution[^156]
+## IV. Mise en vigueur et exécution[^151]
 
 ###### Art. 78
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi. Il édicte les prescriptions nécessaires à son exécution.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1933[^157]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1933[^152]
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^2]: RS 101
 [^3]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^4]: FF 1931 I 729
-[^5]: Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^5]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
 [^6]: Nouvelle teneur selon l’art. 12 al. 2 de la LF du 23 juin 1944 sur la concession des distilleries domestiques, en vigueur depuis le 6 avr. 1945 (RO 60 687; FF 1943 1323).
 [^7]: Nouvelle teneur selon l’art. 12 al. 2 de la LF du 23 juin 1944 sur la concession des distilleries domestiques, en vigueur depuis le 6 avr. 1945 (RO 60 687; FF 1943 1323).
 [^8]: Nouvelle teneur selon l’art. 12 al. 2 de la LF du 23 juin 1944 sur la concession des distilleries domestiques, en vigueur depuis le 6 avr. 1945 (RO 60 687; FF 1943 1323).
@@ -1102,10 +1094,10 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1933[^157]
 [^43]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^44]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^45]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er juil. 1999 (RO 1997 379, 1999 1730; FF 1996 I 341).
-[^46]: Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^47]: Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^46]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^47]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
 [^48]: Introduit par le le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 455; FF 2003 1980).
-[^49]: Abrogé par le ch. 4 de l’annexe à la loi du 29 avr. 1998 sur l’agriculture, avec effet au 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
+[^49]: Abrogé par l’annexe ch. 4 de la loi du 29 avr. 1998 sur l’agriculture, avec effet au 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
 [^50]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
 [^51]: Abrogé par le ch. I de la LF du 4 oct. 1996, avec effet au 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
 [^52]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er janv. 2019 (RO 2017 777, 2018 3501; FF 2016 3493).
@@ -1150,17 +1142,17 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1933[^157]
 [^91]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^92]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^93]: RS 631.0
-[^94]: Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^94]: Nouvelle teneur selon l’annexe ch. 11 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
 [^95]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
 [^96]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, avec effet au 1er janv. 2019 (RO 2017 777, 2018 3501; FF 2016 3493).
 [^97]: RS 313.0
 [^98]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^99]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^100]: RS 313.0
-[^101]: Abrogé par le ch. 13 de l’annexe à la loi du 5 oct. 1990 sur les subventions, avec effet au 1er avr. 1991 (RO 1991 857; FF 1987 I 369).
+[^101]: Abrogé par l’annexe ch. 13 de la loi du 5 oct. 1990 sur les subventions, avec effet au 1er avr. 1991 (RO 1991 857; FF 1987 I 369).
 [^102]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^103]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
-[^104]: Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^104]: Nouvelle teneur selon l’annexe ch. 11 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
 [^105]: RS 311.0
 [^106]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^107]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
@@ -1171,46 +1163,41 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1933[^157]
 [^112]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^113]: RS 313.0
 [^114]: Abrogé par le ch. I de la LF du 4 oct. 1996, avec effet au 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
-[^115]: Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avr. 1991 (RO 1991 857; FF 1987 I 369).
-[^116]: Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^115]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avr. 1991 (RO 1991 857; FF 1987 I 369).
+[^116]: Nouvelle teneur selon l’annexe ch. 11 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
 [^117]: RS 313.0
 [^118]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
-[^119]: Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avr. 1991 (RO 1991 857; FF 1987 I 369).
+[^119]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avr. 1991 (RO 1991 857; FF 1987 I 369).
 [^120]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
-[^121]: Abrogé par le ch. 11 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^122]: Abrogé par le ch. 11 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^123]: Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^121]: Abrogé par l’annexe ch. 11 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^122]: Abrogé par l’annexe ch. 11 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^123]: Nouvelle teneur selon l’annexe ch. 11 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
 [^124]: RS 281.1
-[^125]: Abrogé par le ch. 11 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^125]: Abrogé par l’annexe ch. 11 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
 [^126]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
 [^127]: RS 281.1
-[^128]: Abrogé par le ch. 11 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^128]: Abrogé par l’annexe ch. 11 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
 [^129]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
 [^130]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
 [^131]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
 [^132]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
-[^133]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
-[^134]: [RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853, 2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1]. Voir actuellement la loi du 24 mars 2000 sur le personnel de la Confédération (RS 172.220.1).
-[^135]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
-[^136]: Nouvelle teneur selon le ch. II 8 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-[^137]: Abrogé par le ch. III al. 2 let. a de la LF du 21 déc. 1966 modifiant la loi sur le Service des postes, avec effet au 1er nov. 1967 (RO 1967 1533; FF 1966 I 1071).
-[^138]: Abrogé par le ch. I de la LF du 4 oct. 1996, avec effet au 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
-[^139]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
-[^140]: Phrase abrogée par le ch. II 13 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
-[^141]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1969, en vigueur depuis le 1er avr. 1970 (RO 1970 529; FF 1969 I 1006).
-[^142]: Abrogé par le ch. II 4 de la LF du 24 juin 1977, avec effet au 1er mai 1978 (9e revision de l’AVS; RO 1978 391; FF 1976 III 1).
-[^143]: Disp. trans. sans objet.
-[^144]: [RO 10 60. RO 18 273 art. 31]
-[^145]: Disp. trans. sans objet.
-[^146]: [RO 18 273, 23 588]
-[^147]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
-[^148]: Pas encore en vigueur.
-[^149]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 777; FF 2016 3493).
-[^150]: RS 221.301
-[^151]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 777; FF 2016 3493).
-[^152]: RS 172.220.1
-[^153]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 777; FF 2016 3493).
-[^154]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
-[^155]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
-[^156]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
-[^157]: Art. 160 du R d’ex. du 19 déc. 1932 [RS 6 881]
+[^133]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er juin 2024 (RO 2017 777; 2024 128; FF 2016 3493).
+[^134]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
+[^135]: Phrase abrogée par le ch. II 13 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
+[^136]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1969, en vigueur depuis le 1er avr. 1970 (RO 1970 529; FF 1969 I 1006).
+[^137]: Abrogé par le ch. II 4 de la LF du 24 juin 1977, avec effet au 1er mai 1978 (9e revision de l’AVS; RO 1978 391; FF 1976 III 1).
+[^138]: Disp. trans. sans objet.
+[^139]: [RO 10 60. RO 18 273 art. 31]
+[^140]: Disp. trans. sans objet.
+[^141]: [RO 18 273, 23 588]
+[^142]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997 (RO 1997 379; FF 1996 I 341).
+[^143]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er juin 2024 (RO 2017 777; 2024 128; FF 2016 3493).
+[^144]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 777; FF 2016 3493).
+[^145]: RS 221.301
+[^146]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 777; FF 2016 3493).
+[^147]: RS 172.220.1
+[^148]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 777; FF 2016 3493).
+[^149]: Introduit par le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
+[^150]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
+[^151]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 777 5159; FF 2016 3493).
+[^152]: Art. 160 du R d’ex. du 19 déc. 1932 [RS 6 881]
