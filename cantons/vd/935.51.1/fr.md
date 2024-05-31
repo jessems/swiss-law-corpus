@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.51.1"
 title: "RÈGLEMENT sur les jeux de petite envergure"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2064319/html"
+version: "2024-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/935.51.1?id=670332c7-c866-4b53-b51a-d41498f4309e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33538"
 format: "portal-html"
 ---
@@ -61,6 +61,10 @@ arrête
 
 - a. les petites loteries qui n'ont pas lieu à l'occasion d'une réunion récréative ;
 - b. les petits tournois de poker.
+
+<sup>5</sup> La valeur unitaire maximale d'un lot en nature, délivré sous la forme d'un bon d'achat, est fixée à 500 francs.
+
+<sup>6</sup> Un quart au moins de l'ensemble de la valeur des lots en nature ne doit pas consister en la remise de bons d'achat.
 
 ###### Art. 3 Obligation d'annonce
 
