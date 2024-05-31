@@ -3,247 +3,177 @@ jurisdiction: "FR"
 number: "220.3"
 title: "Gesetz über das Handelsregisteramt"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213883/de"
+version: "2024-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/220.3/versions/8470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6149"
-format: "pdf"
+format: "lexwork"
 ---
 
 220.3
-Gesetz über das Handelsregisteramt (HRAG)
-vom 07.03.2001 (Fassung in Kraft getreten am 01.01.2022)
+
+Gesetz über das Handelsregisteramt
+
+(HRAG)
+
+vom 07.03.2001 (Fassung in Kraft getreten am 01.06.2024)
 
 Der Grosse Rat des Kantons Freiburg
+
 gestützt auf die Artikel 927 ff. des Obligationenrechts (OR);
-gestützt auf die Verordnung des Bundesrates vom 7. Juni 1937 über das Handelsregister (HRegV);
+
+gestützt auf das Bundesgesetz vom 17. März 2017 zur Änderung des Obligationenrechts (Handelsregisterrecht);
+
+gestützt auf die Verordnung des Bundesrates vom 17. Oktober 2007 über das Handelsregister (HRegV);
+
 nach Einsicht in die Botschaft des Staatsrates vom 21. November 2000;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-Art. 1
-Territoriale Organisation
-1
-Es besteht ein zentrales Handelsregister für das gesamte Gebiet des
-Kantons.
-Art. 2
-Unterstellung und Aufsicht
-1
-Das Handelsregisteramt (das Amt) untersteht der Direktion, der es angehört 1) (die Direktion).
-2
-Die Direktion ist Aufsichtsbehörde im Sinne der Bundesgesetzgebung.
-Art. 3
-Leitung und Personal des Amtes
-1
-Das Amt wird von einer Registerführerin oder einem Registerführer geleitet, der oder dem eine oder mehrere Substitutinnen oder Substitute beigegeben werden.
-2
-Das Personal des Amtes untersteht der Gesetzgebung über das Staatspersonal.
-Art. 4
-Aufgaben der Leitung
-1
-Die Registerführerin oder der Registerführer erfüllt alle Aufgaben, die mit
-der Führung des Handelsregisters zusammenhängen und die nicht durch die
-Bundes- oder die kantonale Gesetzgebung einer anderen Behörde übertragen
-werden.
-1)
 
-Heute: Volkswirtschafts- und Berufsbildungsdirektion.
+###### Art. 1 Territoriale Organisation
 
-1
+<sup>1</sup> Es besteht ein zentrales Handelsregister für das gesamte Gebiet des Kantons.
 
-220.3
+###### Art. 2 Unterstellung und Aufsicht
 
-Handelsregisteramt – G
+<sup>1</sup> Das Handelsregisteramt (das Amt) untersteht der Direktion, der es angehört[^1] (die Direktion).
 
-Sie oder er spricht die Bussen im Sinne der Artikel 943 OR und 2 HRegV
-aus. Die Beschwerde an die Aufsichtsbehörde bleibt vorbehalten.
-2
+<sup>2</sup> Die Direktion ist Aufsichtsbehörde im Sinne der Bundesgesetzgebung.
 
-Art. 5
-Sprache der Anmeldungen und Eintragungen
-1
-Die Anmeldungen und die Eintragungen ins Handelsregister können auf
-französisch oder deutsch abgefasst werden, unabhängig davon, in welcher
-Gemeinde die einzutragende Firma oder Person ihren Sitz oder Wohnsitz hat.
-Art. 6
-Beglaubigung von Unterschriften
-1
-Unter Vorbehalt der Zuständigkeit der Registerführerin oder des Registerführers können die Gerichtsschreiberinnen und die Gerichtsschreiber der Bezirksgerichte sowie die Notarinnen und Notare ebenfalls die Unterschriften
-von Personen beglaubigen und den Nachweis ihrer Identität im Sinne von Artikel 23 Abs. 2 HRegV entgegennehmen.
-Art. 7
-Hauptregister
-1
-Das Hauptregister wird nach Artikel 15a Abs. 2 HRegV auf einem elektronischen Datenträger geführt.
-Art. 8
-Verfügungen der Registerführerin oder des Registerführers
-1
-Verfügungen, auf ein Eintragungsbegehren nicht einzutreten oder ein solches Begehren abzuweisen, sowie Bussenverfügungen werden dem Gesuchsteller zugestellt. Sie müssen eine Begründung enthalten und die Beschwerdeinstanz und -frist erwähnen.
-Art. 9
-Beschwerde
-1
-Die Verfügungen der Registerführerin oder des Registerführers, die die
-Handelsregisterführung betreffen, können innert 30 Tagen nach ihrer Zustellung mit Beschwerde an das Kantonsgericht weitergezogen werden (Art. 165
-HRegV).
-2
-Das Verfahren vor dem Kantonsgericht richtet sich nach dem Gesetz über
-die Verwaltungsrechtspflege.
-Art. 10
-Haftbarkeit
-1
-Die Haftbarkeit der Registerführerinnen und -führer, der Substitutinnen und
-Substituten sowie der Aufsichtsbehörde richtet sich nach Bundesrecht. Sind
-die Voraussetzungen für die Anwendung des kantonalen Gesetzes über die
-Haftung der Gemeinwesen und ihrer Amtsträger erfüllt, so ist jedoch der
-Staat gegenüber dem Geschädigten solidarisch haftbar.
+###### Art. 3 Leitung und Personal des Amtes
 
-2
+<sup>1</sup> Das Amt wird von einer Registerführerin oder einem Registerführer geleitet, der oder dem eine oder mehrere Substitutinnen oder Substitute zur Seite gestellt werden, die von der Direktion gestützt auf die Artikel 8 Abs. 1 und 9 Abs. 1 des Gesetzes vom 17. Oktober 2001 über das Staatspersonal[^2] und 3 Abs. 1 Bst. c des Reglements vom 17. Dezember 2002 über das Staatspersonal[^3] ernannt werden.
 
-220.3
+<sup>2</sup> Das Personal des Amtes untersteht der Gesetzgebung über das Staatspersonal.
 
-Handelsregisteramt – G
+###### Art. 4 Aufgaben der Leitung
 
-Die Haftbarkeit des übrigen Personals des Amtes richtet sich nach dem
-kantonalen Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger.
-2
+<sup>1</sup> Die Registerführerin oder der Registerführer erfüllt alle Aufgaben, die mit der Führung des Handelsregisters zusammenhängen und die nicht durch die Bundes- oder die kantonale Gesetzgebung einer anderen Behörde übertragen werden.
 
-Art. 11
-Mitteilungspflicht
-1
-Die Gemeinderäte, die Oberämter, die Gerichte und das Konkursamt müssen der Registerführerin oder dem Registerführer sämtliche Tatsachen zur
-Kenntnis bringen, von denen sie in der Ausübung ihres Amtes erfahren und
-die eine Eintragung, eine Änderung oder eine Löschung im Handelsregister
-bedingen.
-Art. 12
-Gebühren und Bussen
-1
-Der Anteil an den Gebühren, der dem Kanton auf Grund der bundesrechtlichen Bestimmungen über die Verteilung der Gebühren zwischen dem Bund
-und den Kantonen zusteht, sowie die Bussenerträge fallen in die Staatskasse.
-Art. 13
-Aufhebung
-1
-Das Einführungsgesetz vom 2. Februar 1938 zum revidierten Obligationenrecht und zur eidgenössischen Verordnung vom 7. Juni 1937 über das Handelsregister (SGF 220.3) wird aufgehoben.
-Art. 14
-Änderung
-1
-Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird wie folgt geändert:
-...
-Art. 15
-Vollzug und Inkrafttreten
-1
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
-Datum des Inkrafttretens fest. 2)
+<sup>2</sup> Sie oder er spricht die Bussen im Sinne von Artikel 940 OR[^4] und 153 HRegV[^5] aus.
 
-Genehmigung
+###### Art. 5 Sprache der Anmeldungen und Eintragungen
+
+<sup>1</sup> Die Anmeldungen und die Eintragungen ins Handelsregister können auf französisch oder deutsch abgefasst werden, unabhängig davon, in welcher Gemeinde die einzutragende Firma oder Person ihren Sitz oder Wohnsitz hat.
+
+###### Art. 6 Beglaubigung von Unterschriften
+
+<sup>1</sup> Unter Vorbehalt der Zuständigkeit des Amts können die Gerichtsschreiberinnen und die Gerichtsschreiber der Bezirksgerichte sowie die Notarinnen und Notare ebenfalls die Unterschriften von Personen beglaubigen und den Nachweis ihrer Identität im Sinne der Artikel 18 Abs. 2 und 3 sowie 21 Abs. 1 und 2 HRegV[^6] entgegennehmen.
+
+<sup>2</sup> Die Direktion kann den Gemeindebehörden, die dies beantragen, die Befugnis für die Beglaubigung von Unterschriften übertragen. Diese Befugnis ist auf Beglaubigungen in Anwesenheit der Unterzeichnerin oder des Unterzeichners beschränkt.
+
+<sup>3</sup> Bei nachweislicher Missachtung der Anforderungen gemäss HRegV[^7] kann die Direktion die Befugnis auf Empfehlung des Amts entziehen.
+
+###### Art. 7 …
+
+###### Art. 8 Verfügungen
+
+<sup>1</sup> Verfügungen, auf ein Eintragungsbegehren nicht einzutreten oder ein solches Begehren abzuweisen, sowie Bussenverfügungen werden dem Gesuchsteller zugestellt. Sie müssen eine Begründung enthalten und die Beschwerdeinstanz und -frist erwähnen.
+
+###### Art. 9 Beschwerde
+
+<sup>1</sup> Die Verfügungen des Amts können innert dreissig Tagen nach ihrer Eröffnung mit Beschwerde an das Kantonsgericht angefochten werden (Art. 942 Abs. 2 OR[^8]).
+
+<sup>2</sup> Das Verfahren vor dem Kantonsgericht richtet sich nach dem Gesetz über die Verwaltungsrechtspflege.
+
+###### Art. 10 Haftbarkeit
+
+<sup>1</sup> Die Haftbarkeit der Registerführerin oder des Registerführers, der Substitutinnen und Substituten sowie der Aufsichtsbehörde richtet sich nach Bundesrecht. Sind die Voraussetzungen für die Anwendung des kantonalen Gesetzes über die Haftung der Gemeinwesen und ihrer Amtsträger (HGG)[^9] erfüllt, so ist jedoch der Staat gegenüber dem Geschädigten solidarisch haftbar.
+
+<sup>2</sup> Die Haftbarkeit des übrigen Personals des Amtes richtet sich nach dem HGG[^10].
+
+###### Art. 11 Mitteilungspflicht
+
+<sup>1</sup> Die Gerichte und die Verwaltungsbehörden des Staats, der Bezirke und der Gemeinden müssen dem Amt sämtliche Tatsachen zur Kenntnis bringen, von denen sie in Ausübung ihres Amtes erfahren und die eine Eintragung, eine Änderung oder eine Löschung im Handelsregister bedingen. Artikel 157 HRegV[^11] bleibt vorbehalten.
+
+<sup>2</sup> Für Auskünfte und Mitteilungen an das Amt werden keine Gebühren erhoben.
+
+###### Art. 12 Gebühren und Bussen
+
+<sup>1</sup> Der Anteil an den Gebühren, der dem Kanton aufgrund der bundesrechtlichen Bestimmungen über die Verteilung der Gebühren zwischen dem Bund und den Kantonen zusteht, sowie die Bussenerträge fallen dem Staat zu.
+
+###### Art. 13 …
+
+###### Art. 14 …
+
+###### Art. 15 Vollzug und Inkrafttreten
+
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das Datum des Inkrafttretens fest.[^12]
+
+**Genehmigung**
+
 Dieses Gesetz ist vom Justiz- und Polizeidepartement am 02.04.2001 genehmigt worden.
 
-2)
-
-Datum des Inkrafttretens: 1. Januar 2003 (StRB 18.06.2001).
-
-3
-
-220.3
-
-Handelsregisteramt – G
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-07.03.2001
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-09.10.2008
-06.10.2021
-
-Berührtes Element
-Erlass
-Erlasstitel
-Art. 1
-Art. 2
-Art. 3
-Art. 10
-Art. 9
-Art. 4 Abs. 2
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2009
-01.01.2022
-
-Quelle (ASF seit 2002)
 BL/AGS 2001 f 63 / d 63
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2008_118
-2021_120
 
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2022
-01.01.2009
-01.01.2003
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-BL/AGS 2001 f 63 / d 63
-2002_120
-2002_120
-2002_120
-2002_120
-2021_120
-2008_118
-2002_120
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 07.03.2001 | Erlass | Grunderlass | 01.01.2003 | BL/AGS 2001 f 63 / d 63 |
+| 14.11.2002 | Erlasstitel | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 |
+| 09.10.2008 | Art. 9 | geändert | 01.01.2009 | 2008_118 |
+| 06.10.2021 | Art. 4 Abs. 2 | geändert | 01.01.2022 | 2021_120 |
+| 07.02.2024 | Ingress | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 3 Abs. 1 | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 4 Abs. 2 | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 6 Abs. 1 | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 6 Abs. 2 | eingefügt | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 6 Abs. 3 | eingefügt | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 7 | aufgehoben | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 8 | Titel geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 9 Abs. 1 | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 10 Abs. 1 | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 10 Abs. 2 | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 11 Abs. 1 | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 11 Abs. 2 | eingefügt | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 12 Abs. 1 | geändert | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 13 | aufgehoben | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 14 | aufgehoben | 01.06.2024 | 2024_008 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Erlasstitel
-Art. 1
-Art. 2
-Art. 3
-Art. 4 Abs. 2
-Art. 9
-Art. 10
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 07.03.2001 | 01.01.2003 | BL/AGS 2001 f 63 / d 63 |
+| Erlasstitel | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Ingress | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 Abs. 1 | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 4 Abs. 2 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 4 Abs. 2 | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 6 Abs. 1 | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 6 Abs. 2 | eingefügt | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 6 Abs. 3 | eingefügt | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 7 | aufgehoben | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 8 | Titel geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 9 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
+| Art. 9 Abs. 1 | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 Abs. 1 | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 10 Abs. 2 | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 11 Abs. 1 | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 11 Abs. 2 | eingefügt | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 12 Abs. 1 | geändert | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 13 | aufgehoben | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 14 | aufgehoben | 07.02.2024 | 01.06.2024 | 2024_008 |
 
-Beschluss
-07.03.2001
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-06.10.2021
-09.10.2008
-14.11.2002
-
-4
+[^1]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
+[^2]: SGF 122.70.1
+[^3]: SGF 122.70.11
+[^4]: SR 220
+[^5]: SR 221.411
+[^6]: SR 221.411
+[^7]: SR 221.411
+[^8]: SR 220
+[^9]: SGF 16.1
+[^10]: SGF 16.1
+[^11]: SR 221.411
+[^12]: Datum des Inkrafttretens: 1. Januar 2003 (StRB 18.06.2001).

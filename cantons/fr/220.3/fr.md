@@ -3,257 +3,177 @@ jurisdiction: "FR"
 number: "220.3"
 title: "Gesetz über das Handelsregisteramt"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213883/fr"
+version: "2024-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/220.3/versions/8470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6149"
-format: "pdf"
+format: "lexwork"
 ---
 
 220.3
-Loi sur le Service du registre du commerce (LSRC)
-du 07.03.2001 (version entrée en vigueur le 01.01.2022)
+
+Loi sur le Service du registre du commerce
+
+(LSRC)
+
+du 07.03.2001 (version entrée en vigueur le 01.06.2024)
 
 Le Grand Conseil du canton de Fribourg
+
 Vu les articles 927 et suivants du code des obligations (CO);
-Vu l'ordonnance du Conseil fédéral du 7 juin 1937 sur le registre du commerce (ORC);
+
+Vu la loi fédérale du 17 mars 2017 modifiant le code des obligations (Droit du registre du commerce);
+
+Vu l'ordonnance du Conseil fédéral du 17 octobre 2007 sur le registre du commerce (ORC);
+
 Vu le message du Conseil d'Etat du 21 novembre 2000;
+
 Sur la proposition de cette autorité,
 
 Décrète:
-Art. 1
-Organisation territoriale
-1
-Le registre du commerce est tenu de manière centralisée pour l'ensemble du
-canton.
-Art. 2
-Subordination et surveillance
-1
-Le Service du registre du commerce (ci-après: le Service) est subordonné à
-la Direction dont il relève 1) (ci-après: la Direction).
-2
-La Direction est l'autorité cantonale de surveillance au sens de la législation
-fédérale.
-Art. 3
-Préposé-e et personnel du Service
-1
-Le Service est dirigé par un ou une préposé-e, assisté-e de substituts ou substitutes.
-2
-Le personnel du Service est soumis à la législation sur le personnel de l'Etat.
-Art. 4
-Attributions du ou de la préposé-e
-1
-Le ou la préposé-e exerce toutes les attributions relevant de la tenue du re gistre du commerce qui, aux termes de la législation fédérale ou cantonale, ne
-sont pas du ressort d'une autre autorité.
-2
-Il ou elle inflige les amendes conformément aux articles 943 CO et 2 ORC.
-Le recours à l'autorité de surveillance est réservé.
-1)
 
-Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
+###### Art. 1 Organisation territoriale
 
-1
+<sup>1</sup> Le registre du commerce est tenu de manière centralisée pour l'ensemble du canton.
 
-220.3
+###### Art. 2 Subordination et surveillance
 
-Service du registre du commerce – L
+<sup>1</sup> Le Service du registre du commerce (ci-après: le Service) est subordonné à la Direction dont il relève[^1] (ci-après: la Direction).
 
-Art. 5
-Langue des réquisitions et inscriptions
-1
-Les réquisitions et les inscriptions au registre du commerce peuvent être rédigées en français ou en allemand, quelle que soit la commune de siège ou de
-domicile de l'entité à inscrire.
-Art. 6
-Légalisation de signature
-1
-Sous réserve des compétences du ou de la préposé-e, les greffiers et greffières des tribunaux d'arrondissement et les notaires peuvent aussi légaliser la
-signature des personnes requérantes et recevoir la justification de leur identité
-conformément à l'article 23 al. 2 ORC.
-Art. 7
-Registre principal
-1
-Le registre principal est tenu sur un support informatique conformément à
-l'article 15a al. 2 ORC.
-Art. 8
-Décisions du ou de la préposé-e
-1
-La décision qui déclare irrecevable ou rejette une réquisition ou celle qui inflige une amende est notifiée à la personne requérante. Elle mentionne les
-motifs, l'autorité et le délai de recours.
-Art. 9
-Recours
-1
-Les décisions du ou de la préposé-e concernant la tenue du registre du commerce peuvent faire l'objet d'un recours au Tribunal cantonal, dans les trente
-jours dès leur notification (art. 165 ORC).
-2
-La procédure devant le Tribunal cantonal est régie par le code de procédure
-et de juridiction administrative.
-Art. 10
-Responsabilité
-1
-La responsabilité du ou de la préposé-e, des substituts ou substitutes et de
-l'autorité de surveillance est régie par le droit fédéral. Toutefois, l'Etat répond
-solidairement envers la personne lésée si les conditions d'application des dispositions de la loi cantonale sur la responsabilité civile des collectivités publiques et de leurs agents sont réunies.
-2
-La responsabilité des autres membres du personnel du Service est régie par
-la loi cantonale sur la responsabilité civile des collectivités publiques et de
-leurs agents.
+<sup>2</sup> La Direction est l'autorité cantonale de surveillance au sens de la législation fédérale.
 
-2
+###### Art. 3 Préposé-e et personnel du Service
 
-220.3
+<sup>1</sup> Le Service est dirigé par un ou une préposé-e, assisté-e de substituts ou substitutes nommés par la Direction conformément aux articles 8 al. 1 et 9 al.1 de la loi du 17 octobre 2001 sur le personnel de l'Etat[^2] et 3 al. 1 let. c du règlement du personnel de l'Etat du 17 décembre 2002[^3].
 
-Service du registre du commerce – L
+<sup>2</sup> Le personnel du Service est soumis à la législation sur le personnel de l'Etat.
 
-Art. 11
-Obligation de renseigner
-1
-Les conseils communaux, les préfectures, les tribunaux ainsi que l'Office
-des faillites sont tenus de signaler au ou à la préposé-e tout fait parvenu à leur
-connaissance dans l'exercice de leur fonction et nécessitant une inscription,
-modification ou radiation au registre du commerce.
-Art. 12
-Emoluments et amendes
-1
-La part des émoluments revenant au canton, conformément aux dispositions
-fédérales régissant la répartition des émoluments entre la Confédération et les
-cantons, et le produit des amendes sont versés à la caisse de l'Etat.
-Art. 13
-Abrogation
-1
-La loi du 2 février 1938 d'application du code des obligations revisé et de
-l'ordonnance fédérale du 7 juin 1937 sur le registre du commerce (RSF
-220.3) est abrogée.
-Art. 14
-Modification
-1
-La loi du 22 novembre 1911 d'application du code civil suisse pour le canton de Fribourg (RSF 210.1) est modifiée comme il suit:
-...
-Art. 15
-Exécution et entrée en vigueur
-1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la
-date d'entrée en vigueur. 2)
+###### Art. 4 Attributions du ou de la préposé-e
 
-Approbation
-Cette loi a été approuvée par le Département fédéral de justice et police le
-02.04.2001.
+<sup>1</sup> Le ou la préposé-e exerce toutes les attributions relevant de la tenue du registre du commerce qui, aux termes de la législation fédérale ou cantonale, ne sont pas du ressort d'une autre autorité.
 
-2)
+<sup>2</sup> Il ou elle inflige les amendes conformément aux articles 940 CO[^4] et 153 ORC[^5].
 
-Date d'entrée en vigueur: 1er janvier 2003 (ACE 18.06.2001).
+###### Art. 5 Langue des réquisitions et inscriptions
 
-3
+<sup>1</sup> Les réquisitions et les inscriptions au registre du commerce peuvent être rédigées en français ou en allemand, quelle que soit la commune de siège ou de domicile de l'entité à inscrire.
 
-220.3
+###### Art. 6 Légalisation de signature
 
-Service du registre du commerce – L
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> Sous réserve des compétences du Service, les greffiers et greffières des tribunaux d'arrondissement et les notaires peuvent aussi légaliser la signature des personnes requérantes et recevoir la justification de leur identité conformément aux articles 18 al. 2 et 3 et 21 al. 1 et 2 ORC[^6].
 
-Elément touché
+<sup>2</sup> La Direction peut octroyer la compétence de légalisation à l'autorité communale qui en fait la demande. Cette compétence ne peut s'exercer que pour les légalisations effectuées en présence du signataire.
 
-07.03.2001
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-09.10.2008
-06.10.2021
+<sup>3</sup> En cas de non-respect avéré des exigences de l'ORC[^7], la compétence peut être retirée par la Direction sur recommandation du Service.
 
-Acte
-Titre de l'acte
-Art. 1
-Art. 2
-Art. 3
-Art. 10
-Art. 9
-Art. 4 al. 2
+###### Art. 7 …
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+###### Art. 8 Décisions
 
-Entrée en
-vigueur
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2009
-01.01.2022
+<sup>1</sup> La décision qui déclare irrecevable ou rejette une réquisition ou celle qui inflige une amende est notifiée à la personne requérante. Elle mentionne les motifs, l'autorité et le délai de recours.
 
-Source (ROF depuis 2002)
+###### Art. 9 Recours
 
-Entrée en
-vigueur
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2022
-01.01.2009
-01.01.2003
+<sup>1</sup> Les décisions du Service peuvent faire l'objet d'un recours au Tribunal cantonal, dans les trente jours dès leur notification (art. 942 al. 2 CO[^8]).
 
-Source (ROF depuis 2002)
+<sup>2</sup> La procédure devant le Tribunal cantonal est régie par le code de procédure et de juridiction administrative.
+
+###### Art. 10 Responsabilité
+
+<sup>1</sup> La responsabilité du ou de la préposé-e, des substituts ou substitutes et de l'autorité de surveillance est régie par le droit fédéral. Toutefois, l'Etat répond solidairement envers la personne lésée si les conditions d'application des dispositions de la loi cantonale sur la responsabilité civile des collectivités publiques et de leurs agents (LResp)[^9] sont réunies.
+
+<sup>2</sup> La responsabilité des autres membres du personnel du Service est régie par la LResp[^10].
+
+###### Art. 11 Obligation de renseigner
+
+<sup>1</sup> Les tribunaux et les autorités administratives cantonales, des districts et des communes sont tenus de signaler au Service tout fait parvenu à leur connaissance dans l'exercice de leur fonction et nécessitant une inscription, une modification ou une radiation au registre du commerce. L'article 157 ORC[^11] demeure réservé.
+
+<sup>2</sup> Les renseignements et les communications transmis au Service ne sont pas soumis à émolument.
+
+###### Art. 12 Emoluments et amendes
+
+<sup>1</sup> La part des émoluments revenant au canton, conformément aux dispositions fédérales régissant la répartition des émoluments entre la Confédération et les cantons, et le produit des amendes sont versés à l'Etat.
+
+###### Art. 13 …
+
+###### Art. 14 …
+
+###### Art. 15 Exécution et entrée en vigueur
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^12]
+
+**Approbation**
+
+Cette loi a été approuvée par le Département fédéral de justice et police le 02.04.2001.
 
 BL/AGS 2001 f 63 / d 63
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2008_118
-2021_120
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Titre de l'acte
-Art. 1
-Art. 2
-Art. 3
-Art. 4 al. 2
-Art. 9
-Art. 10
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 07.03.2001 | Acte | acte de base | 01.01.2003 | BL/AGS 2001 f 63 / d 63 |
+| 14.11.2002 | Titre de l'acte | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 |
+| 09.10.2008 | Art. 9 | modifié | 01.01.2009 | 2008_118 |
+| 06.10.2021 | Art. 4 al. 2 | modifié | 01.01.2022 | 2021_120 |
+| 07.02.2024 | Préambule | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 3 al. 1 | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 4 al. 2 | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 6 al. 1 | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 6 al. 2 | introduit | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 6 al. 3 | introduit | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 7 | abrogé | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 8 | titre modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 9 al. 1 | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 10 al. 1 | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 10 al. 2 | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 11 al. 1 | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 11 al. 2 | introduit | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 12 al. 1 | modifié | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 13 | abrogé | 01.06.2024 | 2024_008 |
+| 07.02.2024 | Art. 14 | abrogé | 01.06.2024 | 2024_008 |
 
-Adoption
-07.03.2001
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-06.10.2021
-09.10.2008
-14.11.2002
+# Tableau des modifications – Par article
 
-4
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 07.03.2001 | 01.01.2003 | BL/AGS 2001 f 63 / d 63 |
+| Titre de l'acte | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Préambule | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 al. 1 | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 4 al. 2 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 4 al. 2 | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 6 al. 1 | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 6 al. 2 | introduit | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 6 al. 3 | introduit | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 7 | abrogé | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 8 | titre modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 9 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
+| Art. 9 al. 1 | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 al. 1 | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 10 al. 2 | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 11 al. 1 | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 11 al. 2 | introduit | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 12 al. 1 | modifié | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 13 | abrogé | 07.02.2024 | 01.06.2024 | 2024_008 |
+| Art. 14 | abrogé | 07.02.2024 | 01.06.2024 | 2024_008 |
 
-BL/AGS 2001 f 63 / d 63
-2002_120
-2002_120
-2002_120
-2002_120
-2021_120
-2008_118
-2002_120
+[^1]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
+[^2]: RSF 122.70.1
+[^3]: RSF 122.70.11
+[^4]: RS 220
+[^5]: RS 221.411
+[^6]: RS 221.411
+[^7]: RS 221.411
+[^8]: RS 220
+[^9]: RSF 16.1
+[^10]: RSF 16.1
+[^11]: RS 221.411
+[^12]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2003 (ACE 18.06.2001).
