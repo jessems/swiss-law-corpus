@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "722.11"
 title: "Loi sur la construction et l'entretien des routes"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/49725/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9394"
 format: "pdf"
 ---
@@ -143,8 +143,9 @@ jonction et les routes secondaires.
 Les routes principales assurent le trafic général de transit avec les
 cantons et les pays avoisinants. Le cas échéant, elles peuvent, après avoir
 subi les aménagements nécessaires, être déclarées autoroutes.
-3 Les routes de jonction relient certaines régions du Canton aux routes
+3 Les routes de jonction
 
+relient certaines régions du Canton aux routes
 principales. Elles peuvent également constituer des voies de liaison moins
 importantes avec des cantons ou des pays avoisinants.
 4 Les autres routes cantonales sont dites routes secondaires.
@@ -587,12 +588,7 @@ en sécurité.
 
 localité, la charge de l'éclairage incombe à la commune. À l'extérieur des
 localités, cette charge incombe aux propriétaires de la route.
-3 L'Etat accorde une subvention allant jusqu'à 50 % pour les frais liés à la
-
-construction de nouvelles installations d'éclairage situées le long d'une
-route cantonale et à l'assainissement de celles déjà existantes. Le taux
-de subvention, spécifique à chaque commune, est basé sur l'indice des
-ressources des communes.
+3 …27)
 4
 
 Les communes peuvent, par voie de règlement, astreindre les
@@ -606,17 +602,17 @@ publiques sont assimilées à des croisements.
 2 Les croisements à même niveau seront autant que possible évités dans
 
 la construction des routes à grande circulation.
-
-11
-
-722.11
-
 3 Les frais de construction de nouveaux croisements vont à la charge du
 
 compte de la nouvelle route. Si des croisements existants doivent être
 corrigés, les frais iront au compte de chacune des routes dans la mesure
 où ces améliorations sont exigées par le développement de leur trafic
 respectif.
+
+11
+
+722.11
+
 4 Les frais d'entretien des croisements se répartissent comme suit :
 
 a) en cas de croisement à niveau, ils sont mis à la charge de la route
@@ -657,10 +653,6 @@ Art. 29 Les routes publiques ne devront être ouvertes à la circulation
 qu'au moment où l'état des travaux et des mesures de sécurité prises le
 permettront.
 
-12
-
-722.11
-
 II. Construction
 et aménagement
 des routes
@@ -669,6 +661,11 @@ nationales
 Art. 30 1 Les dispositions de la présente loi concernant la construction et
 l'aménagement des routes principales sont applicables par analogie aux
 routes nationales.
+
+12
+
+722.11
+
 2
 
 Celles qui concernent les routes communales sont applicables par
@@ -710,11 +707,6 @@ des points de jonction déterminés;
 d) les voies d'accès ainsi que les emplacements des carrières et des
 gravières, des chantiers et des dépôts de matériaux qu'exigent la
 construction et l'aménagement des routes.
-
-13
-
-722.11
-
 2 Le plan de route fixera en règle générale les alignements à observer,
 
 notamment dans les endroits où la visibilité est restreinte, tels que
@@ -724,6 +716,11 @@ constructions mobilières ou de peu d'importance. Pour l'établissement
 des alignements, on tiendra compte notamment des exigences de la
 sécurité du trafic, de l'hygiène, de l'habitat, ainsi que de l'éventualité d'un
 élargissement futur de la route.
+
+13
+
+722.11
+
 3 Le plan de route indiquera en outre le terrain de référence dont il faudra
 
 tenir compte pour de nouveaux bâtiments, installations et clôtures qui
@@ -762,11 +759,6 @@ dans les 30 jours au Service des ponts et chaussées.
 
 Les plans pour la construction de nouvelles routes doivent être
 sanctionnés par le Parlement, les autres par le Département.
-
-14
-
-722.11
-
 4 Les autorités désignées à l'alinéa ci-dessus statuent sur les oppositions.
 
 Les décisions du Département peuvent être attaquées auprès du
@@ -776,6 +768,11 @@ demeurent expressément réservés.
 5 Les plans approuvés peuvent être consultés par les intéressés dans les
 
 administrations communales.
+
+14
+
+722.11
+
 bb) Modifications
 
 Art. 34 1 Les dispositions de l'article 33 s'appliquent par analogie à toute
@@ -810,15 +807,15 @@ l'Etat ou aux communes (art. 36), notamment en ce qui concerne
 l'acquisition des terrains prévus par le plan pour la construction,
 l'entretien et l'exploitation de la route et les travaux d'adaptation sur des
 fonds voisins.
+4 Les effets des plans spéciaux sont déterminés par les dispositions en
+
+matière de police de construction; demeure réservée la législation sur les
+routes nationales.3)
 
 15
 
 722.11
 
-4 Les effets des plans spéciaux sont déterminés par les dispositions en
-
-matière de police de construction; demeure réservée la législation sur les
-routes nationales.3)
 5 Toute construction nouvelle dans la zone prévue par des plans de route
 
 généraux selon l'article 32, alinéa 4, nécessite une autorisation au sens
@@ -858,10 +855,6 @@ concurrence des trois quarts;
 b) dans une mesure équitable, les autres dépenses faites pour
 l'acquisition de terrain lorsque :
  la commune a de lourdes charges financières
-
-16
-
-722.11
  ou lorsque l'engagement financier de la commune en matière
 d'acquisition de terrain, déduction faite des contributions des
 propriétaires fonciers, à prélever selon l'alinéa 6, est en disproportion
@@ -871,6 +864,10 @@ route.20)
 
 Les contributions et prestations des communes peuvent être
 exceptionnellement encore réduites en application de l'alinéa 2, chiffre 2.
+16
+
+722.11
+
 4
 
 Sont comptés comme frais d'acquisition du terrain les montants dus
@@ -900,32 +897,7 @@ servant à la protection des piétons incombent aux communes.
 des localités. Des passages inférieurs ou supérieurs pour piétons seront
 établis aux endroits où l'intensité du trafic rend pareille mesure
 nécessaire.
-3
-
-L'Etat supporte le tiers des frais de construction des trottoirs et des
-chemins pour piétons construits le long des routes cantonales à l'intérieur
-des localités, la moitié à l'extérieur des localités, acquisition de terrains
-non comprise. En application par analogie de l'article 36, alinéa 2, chiffre
-2, l'Etat peut accorder des montants plus élevés. Pour la construction de
-passages inférieurs et supérieurs pour piétons, il supporte la moitié des
-frais, aussi bien dans les localités qu'à l'extérieur de celles-ci.
-
-17
-
-722.11
-
-4
-
-Pour l'aménagement de trottoirs le long des routes principales
-reconnues comme telles par la Confédération, l'Etat supporte les trois
-quarts des frais de construction, acquisition de terrains non comprise.20)
-5 Lorsque des places d'évitement ou de parcage sont établies le long des
-
-routes cantonales à l'extérieur des localités, l'Etat peut accorder des
-subventions allant jusqu'au tiers des dépenses. Quand il s'agit
-d'emplacements d'arrêt destinés exclusivement aux transports publics, la
-subvention de l'Etat peut aller jusqu'aux trois quarts des frais
-d'établissement.
+3 à 5 …27)
 6
 
 Les trottoirs construits par l'Etat le long de routes nationales non
@@ -950,48 +922,16 @@ analogie.
 
 établissent des plans spéciaux conformément à la loi sur les
 constructions et l'aménagement du territoire4).
+
+17
+
+722.11
+
 3
 
 La procédure du plan spécial cantonal peut être utilisée pour la
 construction et l'aménagement d'une route cantonale.
-2. Subventions
-de l'Etat
-
-Art. 39 1 L'Etat peut subventionner la construction et l'aménagement des
-routes communales :
-a) lorsque la commune a de lourdes charges financières
-b) ou lorsqu'il s'agit de routes communales importantes; sont
-considérées comme telles notamment :
-1. les routes constituant l'unique accès d'importance à une localité,
-notamment lorsqu'elles traversent le territoire d'une autre
-commune;
-2. les routes utilisées par un service postal régulier;
-3. les routes assurant un trafic général de transit;
-18
-
-722.11
-4. les routes de tourisme très fréquentées;
-5. les routes utilisées régulièrement par les véhicules à moteur de
-l'armée.
-2
-
-En règle générale, une subvention ne sera accordée que lorsque la
-chaussée aura une largeur minimum de 4 m 20. Pour les routes à trafic
-général de transit ne seront pas subventionnées les parties de route
-nécessitées par le trafic local.
-3 Des subventions sont accordées pour la construction, acquisition des
-
-terrains non comprise. Aucune subvention ne sera accordée lorsque la
-commune aura commencé les travaux avant que la décision de
-subventionner la construction ne soit prise.
-4 Les subventions cantonales sont calculées selon les dispositions de la
-
-loi concernant la péréquation financière17).18)
-5
-
-La part du Canton aux frais d'établissement des routes nationales
-urbaines à fixer par la législation en la matière est de 50 %, déduction
-faite de la part fédérale.
+Art. 3927)
 3. Collaboration
 entre communes
 voisines et
@@ -1009,7 +949,7 @@ intéressées.
 4. Contributions
 des propriétaires
 fonciers
-a) Délimitation
+Délimitation
 
 Art. 413) 1 A l'intérieur des localités, la commune peut, par voie de
 règlement, imposer le nettoyage et le déneigement de trottoirs, d'escaliers
@@ -1022,15 +962,7 @@ l'entretien des routes, lorsque cela correspond aux usages locaux.
 Sont réservées les dispositions de la loi sur les constructions et
 l'aménagement du territoire4) qui concernent la contribution des
 propriétaires fonciers à l'équipement.
-
-19
-
-722.11
-
-b) Procédure
-
 Art. 426)
-
 V. Construction
 et aménagement
 de routes privées
@@ -1051,6 +983,9 @@ d'intérêt public le justifient.
 3 La concession réglera notamment :
 
 1. la construction, l'entretien et l'exploitation de l'ouvrage;
+18
+
+722.11
 2. le financement de l'ouvrage, plus spécialement la perception de
 péages, sous réserve des dispositions fédérales;
 3. le droit d'expropriation de l'entreprise.
@@ -1084,11 +1019,6 @@ cantonales
 Art. 45 1 Le nettoyage des routes cantonales, à l'intérieur des localités,
 incombe aux communes dans la mesure où le nettoyage périodique par
 les services de l'Etat n'est pas suffisant.
-
-20
-
-722.11
-
 2 En ce qui concerne les prestations des communes pour maintenir les
 
 routes cantonales praticables en hiver, il est fait renvoi à l'article 47.
@@ -1099,9 +1029,22 @@ routes
 communales
 
 Art. 46 1 L'Etat peut accorder des subventions pour l'entretien des routes
-communales, y compris pour le traitement superficiel, lorsque les
-conditions indiquées à l'article 39, alinéa 1, sont remplies. Au traitement
-superficiel s'appliquent également les alinéas 3 et 4 de l'article 39.
+communales, y compris pour le traitement superficiel :
+a) lorsque la commune a de lourdes charges financières; ou
+b) lorsqu’il s’agit de routes communales importantes; sont considérées
+comme telles notamment :
+1. les routes constituant l’unique accès d’importance à une localité,
+notamment lorsqu’elles traversent le territoire d’une autre
+commune;
+2. les routes utilisées par une ligne de transport public régulière;
+3. les routes assurant un trafic général de transit;
+4. les routes de tourisme très fréquentées;
+5. les routes utilisées régulièrement par les véhicules à moteur de
+l’armée.28)
+19
+
+722.11
+
 2 L'Etat accorde une subvention équitable aux frais d'entretien des routes
 
 communales qui, en tant que routes principales, assurent la jonction au
@@ -1140,10 +1083,6 @@ mesure nécessaire, marquer de façon appropriée la chaussée des routes
 communales et poser les pare-neige. L'Etat en fait de même pour les
 routes cantonales ainsi que pour les routes communales dont il assume
 entièrement l'entretien.10)
-21
-
-722.11
-
 5
 
 Le Département désigne le réseau des routes cantonales dont le
@@ -1152,6 +1091,11 @@ routes cantonales est le fait des communes, qui y pourvoient aux frais de
 l'Etat, ce dernier fournissant les services d'entretien des routes. Les
 communes mettent à disposition le personnel auxiliaire nécessaire. Des
 conventions particulières demeurent réservées.
+
+20
+
+722.11
+
 6
 
 Les voies d'accès aux routes cantonales sont, dans la mesure
@@ -1191,10 +1135,6 @@ Art. 49 En ce qui concerne l'entretien et l'exploitation des installations
 d'éclairage font règle les dispositions de l'article 26. L'article 27 est
 applicable à l'entretien des croisements et des jonctions de routes.
 
-22
-
-722.11
-
 Entretien courant
 des routes
 nationales
@@ -1206,6 +1146,11 @@ faisant pas l'objet d'un projet.
 2 Il peut créer, au moyen d'un contrat passé avec d'autres cantons, un
 
 organisme pour exécuter cette tâche en commun.
+
+21
+
+722.11
+
 CHAPITRE IV : Dispositions concernant la route et son utilisation
 I. L'usage
 général
@@ -1248,16 +1193,17 @@ que toute détérioration de la chaussée est exclue.
 
 celui à qui incombe l'entretien pourra faire procéder au nettoyage aux
 frais de la personne responsable.
-23
-
-722.11
-
 3 Le déversement d'eau, d'eaux usées, de purin et le déblaiement de la
 
 neige de places, toits et autres installations privées sur les routes
 publiques sont interdits. Les toits à la limite de la route ou surplombant
 celle-ci seront munis de chéneaux prolongés jusqu'à terre par des tuyaux
 de descente et des pare-neige nécessaires.24)
+
+22
+
+722.11
+
 4 Après les marchés tenus sur une route ou sur une place, le nettoyage
 
 des voies publiques utilisées incombe aux organisateurs.
@@ -1267,7 +1213,7 @@ l'usage général
 Art. 52 1 Le Département est autorisé, après avoir requis le corapport du
 Département de la Police12), à interdire et à restreindre la circulation de
 manière durable dans tous les cas prévus à l'article 3, alinéas 2 à 5, de la
-loi fédérale du 19 décembre 1958 sur la circulation routière13), ainsi qu'à
+loi fédérale du 19 décembre 1958 sur la circulation routière 13), ainsi qu'à
 interdire ou à limiter l'accès à certaines routes. Il peut autoriser des
 dérogations sur demande écrite et motivée.
 2
@@ -1301,17 +1247,17 @@ l'égard de l'autre.22)
 
 utile pour prévenir les accidents et de signaliser les installations selon les
 prescriptions édictées par la Confédération.3)
-
-24
-
-722.11
-
 5 Le bénéficiaire de l'autorisation doit payer tous les frais supplémentaires
 
 occasionnés au propriétaire de la route. Il est responsable à l'égard du
 propriétaire et des tiers de tout dommage résultant de l'utilisation de la
 route. Le propriétaire de la route peut exiger des avances convenables ou
 des garanties.
+
+23
+
+722.11
+
 6 L'autorisation peut être retirée en tout temps sans indemnité.
 7 Par décision du Parlement, les communes et les propriétaires de routes
 
@@ -1349,17 +1295,17 @@ convenue, elle est fixée par le juge compétent en matière d'expropriation.
 que les installations sont endommagées ou leur utilisation entravée par la
 faute de tierces personnes, le bénéficiaire de l'autorisation ne peut exiger
 aucune indemnité du propriétaire de la route.
-
-25
-
-722.11
-
 5 Le bénéficiaire d'une autorisation est tenu d'établir et d'entretenir ses
 
 installations selon les dispositions légales en vigueur et les règles de la
 technique généralement admises. Il répond de tout dommage occasionné
 par la construction et l'exploitation des installations conformément aux
 dispositions légales.
+
+24
+
+722.11
+
 6 Sauf disposition contraire du présent article, l'article 53 est applicable
 
 par analogie à l'autorisation spéciale d'utiliser une route.
@@ -1398,11 +1344,6 @@ raisons d'urbanisme l'exigent, le stationnement des véhicules à moteur
 est interdit sur des routes publiques, des chemins et des places qui ne
 sont pas expressément réservés à cet usage. Au besoin, des signaux
 d'interdiction seront posés.
-
-26
-
-722.11
-
 4. Emplacements
 d'arrêt
 
@@ -1415,6 +1356,11 @@ déposer des colis postaux et des marchandises.
 
 Les emplacements d'arrêt se trouveront si possible en dehors de la
 chaussée.
+
+25
+
+722.11
+
 3 En vue d'assurer la fluidité du trafic, l'autorité de surveillance de la route
 
 peut exiger la suppression ou le déplacement de certains arrêts.
@@ -1453,11 +1399,6 @@ causer un danger pour la circulation. Demeure réservé l'article 59.
 
 suivants) les plantations, les clôtures et les dépôts, comme toute autre
 installation diminuant la visibilité.
-
-27
-
-722.11
-
 3 Les arbres, les poteaux, les constructions de tout genre menaçant ruine,
 
 qui n'offrent pas une résistance suffisante aux vents et aux agents
@@ -1469,6 +1410,11 @@ La personne qui met en danger la sécurité de la route ainsi que le
 propriétaire foncier responsable doivent prendre sur-le-champ les
 mesures propres à garantir la sécurité de la route. Ils répondent
 solidairement de tout dommage. Le juge civil tranche en cas de litige.
+
+26
+
+722.11
+
 b) Autorisation
 
 Art. 59 1 Les travaux suivants ne peuvent entre autres être entrepris
@@ -1484,9 +1430,7 @@ proximité de la route; l'autorisation ne peut être accordée que si la
 sécurité du trafic n'est pas mise en danger;
 3.
 la construction et la modification importante d'accès (art. 72);
-24)
-4.
-les constructions et installations dans la zone d'interdiction de bâtir,
+4.24) les constructions et installations dans la zone d'interdiction de bâtir,
 notamment les murs de soutènement et de revêtement, ainsi que
 les constructions et installations souterraines de n'importe quel
 genre;
@@ -1498,7 +1442,7 @@ ou devant être aménagées.
 autorisations au sens de l'alinéa 1. Des modifications de la configuration
 du terrain ne peuvent être autorisées qu'avec l'assentiment du
 propriétaire de la route. Pour une construction tombant sous le coup de la
-loi sur les constructions et l'aménagement du territoire3), l'autorité de
+loi sur les constructions et l'aménagement du territoire 3), l'autorité de
 surveillance de la route accorde l'autorisation en accord avec l'autorité
 compétente pour l'octroi du permis de construire.
 3. Amélioration
@@ -1509,17 +1453,16 @@ Art. 60 1 Le propriétaire de la route peut exiger que les installations
 existantes et conformes à la loi qui font obstacle à une amélioration des
 conditions du trafic soient supprimées contre versement d'une indemnité
 appropriée.
-
-28
-
-722.11
-
 2 Lorsque l'indemnité ne peut être convenue, elle sera fixée par le juge
 
 compétent en matière d'expropriation. Demeure réservée la procédure en
 matière d'établissement de plans de routes selon les articles 32 et
 suivants.
 3 Demeurent réservés en outre les articles 58, 59 et 72.
+
+27
+
+722.11
 
 II. Ecoulement
 des eaux
@@ -1563,10 +1506,6 @@ doivent être établies de façon à résister à la poussée du terrain ainsi
 qu'aux effets de l'utilisation et de l'entretien de la chaussée, en particulier
 à ceux du déblaiement de la neige.
 
-29
-
-722.11
-
 IV. Distance des
 constructions
 aux routes
@@ -1578,6 +1517,11 @@ autres constructions semblables par rapport aux routes publiques
 comportent, sous réserve des dispositions du présent article :
 a) 5 m au moins le long des routes cantonales;
 b) 3 m 60 au moins le long des autres routes publiques.
+
+28
+
+722.11
+
 2 A part l'entretien usuel, toute modification de construction aux bâtiments
 
 ou parties de bâtiments empiétant sur ces distances est interdite.
@@ -1613,10 +1557,6 @@ route peut procéder à l'expropriation du terrain nécessaire pour le nouvel
 emplacement.
 3 Demeurent réservés les articles 60 et 68.
 
-30
-
-722.11
-
 3. Utilisation de
 la zone
 d'interdiction
@@ -1626,6 +1566,11 @@ bâtiment)
 Art. 65 1 Lorsque les distances de construction (art. 63) ne dépassent
 pas 5 m, ou 3 m 60, aucun bâtiment ou installation ne devra empiéter sur
 la zone d'interdiction.24)
+
+29
+
+722.11
+
 2 Sont autorisés exceptionnellement, sous réserve des dispositions des
 
 articles 58 et 59 :
@@ -1672,7 +1617,7 @@ particulières. Les dispositions de la loi sur les constructions et
 l'aménagement du territoire3) concernant les revers de maintien et de
 plus-value sont applicables par analogie.
 
-31
+30
 
 722.11
 
@@ -1718,7 +1663,7 @@ parties de bâtiments en saillie et les objets mobiles fixés aux bâtiments.
 aucune porte, aucun portail, aucun volet ne doit pouvoir s'ouvrir dans le
 gabarit d'espace libre de la route publique.
 
-32
+31
 
 722.11
 
@@ -1768,7 +1713,7 @@ devra être plus long. En règle générale, la visibilité devra être complèt
 des deux côtés à une distance de 3 m de la chaussée et sous un angle
 de 45 degrés.
 
-33
+32
 
 722.11
 
@@ -1820,7 +1765,7 @@ jusqu'à une hauteur de 4 m 50 de la chaussée et de 2 m 50 d'un chemin
 pour piétons ou d'une piste cyclable, et lorsqu'il s'agit de garantir un bon
 éclairage public, jusqu'à la hauteur des lampes.
 
-34
+33
 
 722.11
 
@@ -1871,7 +1816,7 @@ publiques
 Art. 76 1 On ne pourra construire de nouvelles clôtures dépassant une
 hauteur de 1 m 20 sans l'autorisation de l'autorité de surveillance de la
 route.
-35
+34
 
 722.11
 
@@ -1896,7 +1841,7 @@ projetées
 
 Art. 77 1 Les dispositions relatives aux restrictions de la propriété
 foncière contenues dans le présent chapitre sont en principe valables dès
-la mise à l'enquête publique des plans de route ou des plans spéciaux. 3)
+la mise à l'enquête publique des plans de route ou des plans spéciaux.3)
 2
 
 Pour l'établissement de clôtures fixes et de talus, ainsi que pour la
@@ -1931,7 +1876,7 @@ l'entretien des routes cantonales.
 
 L'autorité communale compétente dirige la construction et l'entretien
 des routes communales.
-36
+35
 
 722.11
 
@@ -1982,7 +1927,7 @@ territoire, à l'exception des routes cantonales.
 construction et de l'entretien des routes remplissent leurs obligations; elle
 prend les mesures nécessaires.
 
-37
+36
 
 722.11
 
@@ -1990,7 +1935,7 @@ prend les mesures nécessaires.
 
 dans le cadre d'une procédure d'octroi du permis de construire sont
 susceptibles d'opposition et de recours conformément aux articles 22 et
-23 de la loi sur les constructions et l'aménagement du territoire.14)
+23 de la loi sur les constructions et l'aménagement du territoire. 14)
 3. Police
 a) Construction
 des routes
@@ -2036,7 +1981,7 @@ pas suite aux décisions qui leur sont notifiées en vertu de la présente loi,
 des ordonnances d'exécution ou des règlements communaux s'y
 rapportant, l'autorité de surveillance prend toute mesure utile en lieu et
 place et aux frais des contrevenants (exécution par substitution).
-38
+37
 
 722.11
 
@@ -2089,7 +2034,7 @@ ainsi que les infractions aux autorisations données et aux décisions prises
 en vertu de la législation précitée. Peuvent être infligées dans les cas
 graves des amendes de 70 000 francs au plus.19)
 
-39
+38
 
 722.11
 
@@ -2114,16 +2059,21 @@ au rétablissement de l'état légal.
 Dans la procédure pénale, l'Etat et les communes intéressées ont
 qualité de partie. Ils peuvent se faire représenter par leurs organes dans
 les débats principaux et en procédure de recours.
-CHAPITRE IX : Dispositions finales
+CHAPITRE IX : Dispositions transitoire et finales28)
+Disposition
+transitoire
+
+Art. 86a29)
+Les demandes de subvention relatives à l’aménagement
+d’installations d’éclairage, de trottoirs et de places de stationnement le
+long des routes cantonales ainsi qu’à la construction et l’aménagement
+de routes communales, pendantes au jour de l’entrée en vigueur de la
+modification du 6 mars 2024, sont soumises au nouveau droit.
+
 1. Application de
 la loi
 
-Art. 87 1 Le Parlement édicte, par voie de décret, des dispositions de
-détail concernant le genre et le calcul des subventions et prestations de
-l'Etat en faveur des frais de construction de routes des communes. Ces
-subventions et prestations sont fixées dans chaque cas particulier par le
-Gouvernement. Celui-ci peut déléguer tout ou partie de ses attributions
-au Département.
+Art. 87 1 …27)
 2
 
 Pour autant que la loi ne prévoie pas un décret du Parlement, le
@@ -2139,7 +2089,7 @@ décisions relatives à la propriété foncière qui découlent d'un plan de
 lotissement ou d'un plan spécial et qui rendent l'acquisition du sol plus
 difficile ou plus onéreuse.3)
 
-40
+39
 
 722.11
 
@@ -2176,7 +2126,7 @@ Le secrétaire général : Joseph Boinay
 
 Approuvée par le Conseil fédéral le 11 août 1980
 
-41
+40
 
 722.11
 
@@ -2226,6 +2176,14 @@ domaine des constructions, en vigueur depuis le 1er juillet 2019
 25) Nouvelle teneur du titre selon le ch. I de la loi du 2 octobre 2019, en vigueur depuis le
 1er janvier 2020
 26) Introduit par le ch. I de la loi du 2 octobre 2019, en vigueur depuis le 1 er janvier 2020
+27) Abrogé(s) par le ch. I de la loi du 6 mars 2024, en vigueur depuis le 1er juin 2024
+28) Nouvelle teneur selon le ch. I de la loi du 6 mars 2024, en vigueur depuis le 1 er juin
+2024
+29) Introduit par le ch. I de la loi du 6 mars 2024, en vigueur depuis le 1er juin 2024
 2)
+
+41
+
+722.11
 
 42
