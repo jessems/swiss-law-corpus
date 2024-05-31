@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/236419/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/242873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/6/2
 Personalverordnung
 (PV)
-Vom 6. Juli 2017 (Stand 1. März 2024)
+Vom 6. Juli 2017 (Stand 1. Juni 2024)
 
 Der Regierungsrat,
 gestützt auf das Personalgesetz1) und die Lohnverordnung2),
@@ -334,7 +334,7 @@ f.
 einen Tag für die Stellensuche im Zusammenhang mit der Beendigung des Arbeitsverhältnisses;
 g.
 die für das Stillen im ersten Lebensjahr der eigenen Kinder erforderliche Zeit, maximal jedoch die Zeit gemäss Artikel 60 Absatz 2
-der Verordnung 1 zum Arbeitsgesetz1);
+der Verordnung 1 zum Arbeitsgesetz4);
 h.
 bis vier Tage für die Dauer der militärischen Rekrutierung und Inspektionen inklusive obligatorischem Orientierungstag.
 3
@@ -359,7 +359,7 @@ Der Versicherungsschutz der Krankentaggeldversicherung richtet sich
 nach den Versicherungsbedingungen. Ein Übertritt in die Einzelversicherung
 ist nicht möglich.
 5
-Die Ausrichtung der Kinder- und Ausbildungszulagen während eines unbezahlten Urlaubs richtet sich nach der Verordnung über die Familienzulagen2).
+Die Ausrichtung der Kinder- und Ausbildungszulagen während eines unbezahlten Urlaubs richtet sich nach der Verordnung über die Familienzulagen5).
 1
 
 Art. 18
@@ -369,8 +369,8 @@ Unbezahlter Urlaub, b. Geburt eigener Kinder
 Wird das Arbeitsverhältnis nach der Geburt fortgesetzt, so kann die Angestellte im Anschluss an den bezahlten Mutterschaftsurlaub einen unbezahlten Urlaub beziehen.
 1
 
-1)
-2)
+4)
+5)
 
 6
 
@@ -843,7 +843,7 @@ Nebenbeschäftigungen oder die Ausübung öffentlicher Ämter sind in der
 Freizeit zu verrichten. Die dafür aufgewendete Zeit ist nicht an die bezahlte
 Arbeitszeit anrechenbar.
 2
-Davon ausgenommen ist die Mitwirkung in externen Behörden, Kommissionen oder anderen Institutionen, wenn die Tätigkeit zur Funktionsausübung gehört oder wenn die angestellte Person die Tätigkeit als Vertretender des Kantons im Sinne von Artikel 21 des Regierungs- und Verwaltungsorganisationsgesetzes1) ausübt. Die dafür aufgewendete Zeit gilt als Arbeitszeit, die dafür erhaltenen Honorare und Vergütungen sind dem Kanton abzuliefern, davon ausgenommen sind Sitzungsgelder und Spesen.
+Davon ausgenommen ist die Mitwirkung in externen Behörden, Kommissionen oder anderen Institutionen, wenn die Tätigkeit zur Funktionsausübung gehört oder wenn die angestellte Person die Tätigkeit als Vertretender des Kantons im Sinne von Artikel 21 des Regierungs- und Verwaltungsorganisationsgesetzes6) ausübt. Die dafür aufgewendete Zeit gilt als Arbeitszeit, die dafür erhaltenen Honorare und Vergütungen sind dem Kanton abzuliefern, davon ausgenommen sind Sitzungsgelder und Spesen.
 3
 Wird für Nebenbeschäftigungen oder die Ausübung öffentlicher Ämter ausnahmsweise bezahlte, nicht durch Mehrarbeit kompensierte Arbeitszeit beansprucht, sind die dafür erhaltenen Honorare und Vergütungen abzuliefern.
 4
@@ -875,7 +875,7 @@ Arbeitsabsenzen infolge Krankheit und Unfalls sind der vorgesetzten Stelle
 unverzüglich zu melden.
 1
 
-1)
+6)
 
 GS II A/3/2
 
@@ -965,7 +965,7 @@ Für die Berechnung der Höhe ist der durchschnittliche Beschäftigungsgrad
 der letzten fünf Jahre massgebend.
 3
 Die Übergangsrenten sind gemäss Artikel 7 Buchstabe q der Verordnung
-über die Alters- und Hinterlassenenversicherung1) beitragspflichtig. Die Beiträge werden im Zeitpunkt des Antritts einer vorzeitigen Pensionierung fällig.
+über die Alters- und Hinterlassenenversicherung7) beitragspflichtig. Die Beiträge werden im Zeitpunkt des Antritts einer vorzeitigen Pensionierung fällig.
 Die angestellte Person übernimmt die eigenen Beiträge für die AHV und ALV.
 4
 Die Übergangsrente wird gekürzt, soweit das Gesamteinkommen aufgrund
@@ -991,7 +991,7 @@ Auf die Gewährung einer teil- oder schrittweisen Pensionierung und die
 finanzielle Beteiligung des Kantons besteht kein Anspruch.
 1
 
-1)
+7)
 
 SR 831.101
 
@@ -1673,7 +1673,7 @@ Polizeifunktionäre und Sicherheitsassistenten
 
 Der Anspruch von Polizeifunktionären und Sicherheitsassistenten der
 Kantonspolizei auf Inkonvenienzentschädigung richtet sich nach den Bestimmungen der Verordnung über die Vergütung von Inkonvenienzen bei der
-Kantonspolizei1).
+Kantonspolizei8).
 1
 
 4.3.4. Sozialzulagen
@@ -1699,7 +1699,7 @@ Die übrigen Angestellten müssen sie speziell beantragen. *
 Änderungen in der Anspruchsberechtigung sind der Hauptabteilung Personal und Organisation unverzüglich zu melden. Verspätet gemeldeten Ansprüchen wird rückwirkend für höchstens fünf Jahre entsprochen. *
 1
 
-1)
+8)
 
 GS V A/11/4
 
@@ -1928,10 +1928,10 @@ gewissen Zeit geleistete besondere Dienste gemäss Artikel 88 bilden Teil
 des für die Lohnfortzahlung anrechenbaren Lohns.
 3
 Im Übrigen gelten für die Lohnfortzahlung während des Mutterschaftsurlaubs nach Artikel 24 des Personalgesetzes die Bestimmungen über die
-Mutterschaftsentschädigung in der Bundesgesetzgebung über die Erwerbsersatzordnung1) sinngemäss.
+Mutterschaftsentschädigung in der Bundesgesetzgebung über die Erwerbsersatzordnung9) sinngemäss.
 1
 
-1)
+9)
 
 SR 834
 
@@ -2026,7 +2026,7 @@ Art. 115
 Unfallversicherung
 
 Die Angestellten sind nach den Bestimmungen des Bundesgesetzes über
-die Unfallversicherung1) gegen die Folgen von Berufs- und Nichtberufsunfall
+die Unfallversicherung10) gegen die Folgen von Berufs- und Nichtberufsunfall
 versichert.
 2
 Die Prämien tragen:
@@ -2050,7 +2050,7 @@ Der Kanton trägt die Prämien.
 Die Leistungen richten sich nach dem Versicherungsvertrag.
 1
 
-1)
+10)
 
 SR 832.20
 
@@ -2243,13 +2243,13 @@ Art. 126
 Übergangsbestimmungen
 
 Die Bestimmungen über die Feiertage und arbeitsfreien Tage (Art. 19) sowie die Arbeitszeit (Art. 56–79) sind erst ab dem 1. Januar 2018 rechtswirksam. Bis dahin richtet sich die Regelung der Arbeitszeit nach den Bestimmungen der Verordnung über die Arbeitszeit der Kantonsangestellten vom
-28. September 2004 (Stand 1. Januar 2016)1).
+28. September 2004 (Stand 1. Januar 2016)11).
 2
 Die Bestimmungen über die Entlöhnung (Art. 80–93), die Treueprämie (Art.
 106–108), die Leistungen im Todesfall (Art. 117) und über das Bewertungsteam (Art. 120) werden mit Inkrafttreten der neuen Lohnverordnung rechtswirksam. Bis dahin gelten die Bestimmungen der Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals vom
-21. November 2007 (Stand 1. Januar 2016)2), der Verordnung über den
-Vollzug der Lohnverordnung vom 2. Juli 2009 (Stand 1. September 2014)3)
-sowie der Verordnung über die Entschädigung von Spesen und Inkonvenienzen vom 19. März 2013 (Stand 1. Juli 2016)4).
+21. November 2007 (Stand 1. Januar 2016)12), der Verordnung über den
+Vollzug der Lohnverordnung vom 2. Juli 2009 (Stand 1. September 2014) 13)
+sowie der Verordnung über die Entschädigung von Spesen und Inkonvenienzen vom 19. März 2013 (Stand 1. Juli 2016)14).
 1
 
 Art. 127 * Übergangsbestimmungen zur Änderung vom 20. Februar 2024
@@ -2286,15 +2286,14 @@ Mittagessen: 25 Fr.;
 Abendessen: 25 Fr.;
 1
 
-1)
-2)
-3)
-4)
-
 SBE IX/3 160
 GS II C/1/1
+13)
 SBE XI/4 259
+14)
 SBE 2013 10
+11)
+12)
 
 38
 
@@ -2318,6 +2317,8 @@ Umwelt und Energie: 200 Fr./Monat;
 d. *
 Wildhüter: 200 Fr./Monat für Pikettentschädigung, 200 Fr./Monat
 für Nacht- und Sonntagsarbeit;
+d1. *
+Fischereiaufseher: 120 Fr./Monat für Nacht- und Sonntagsarbeit;
 e.
 Winterpikett Strassenunterhalt: 21 Fr./Tag;
 f.
@@ -3399,6 +3400,16 @@ eingefügt
 
 SBE 2024 06
 
+30.04.2024
+
+01.06.2024
+
+Art. A1-2 Abs. 1, d1.
+
+eingefügt
+
+SBE 2024 08
+
 43
 
 II A/6/2
@@ -4411,6 +4422,16 @@ Art. A1-2 Abs. 1, d.
 geändert
 
 SBE 2024 06
+
+Art. A1-2 Abs. 1, d1.
+
+30.04.2024
+
+01.06.2024
+
+eingefügt
+
+SBE 2024 08
 
 Titel A2.
 
