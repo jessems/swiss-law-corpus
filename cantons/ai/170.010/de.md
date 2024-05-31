@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "170.010"
 title: "Behördenverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/170.010/versions/2158/show_as_json"
+version: "2024-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/170.010/versions/2458/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/751"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Behördenverordnung \*
 
 (BehV)
 
-vom 15.06.1998 (Stand 01.01.2022)
+vom 15.06.1998 (Stand 01.06.2024)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -77,8 +77,8 @@ beschliesst:
 - 2. \* Übrige Behördenmitglieder:
   -  Kantonsgerichtspräsident
   -  …
-  -  Präsident Erbschaftsbehörde innerer Landesteil
-  -  Präsident Erbschaftsbehörde äusserer Landesteil
+  -  …
+  -  …
   -  Präsident Fachkommission Heimatschutz
   -  Mitglieder Fachkommission Heimatschutz
 
@@ -117,7 +117,7 @@ beschliesst:
 
 <sup>3</sup> Für das Verfassen eines Amtsberichts erhält das verantwortliche Mitglied der Staatswirtschaftlichen Kommission eine Entschädigung von Fr. 100.--. \*
 
-<sup>4</sup> Besondere Beanspruchung von Behördemitgliedern (wie Gutachtertätigkeit, Erstellung von gesetzgeberischen Entwürfen usw.) wird nach Massgabe der aufgewendeten Zeit angemessen entschädigt. Diesbezügliche Rechnungen sind vom Säckelmeister zu visieren. Ist der Rechnungssteller der Säckelmeister selbst, obliegt das Visumsrecht dem regierenden Landammann.
+<sup>4</sup> Besondere Beanspruchung von Behördenmitgliedern (wie Gutachtertätigkeit, Erstellung von gesetzgeberischen Entwürfen usw.) wird nach Massgabe der aufgewendeten Zeit angemessen entschädigt. Diesbezügliche Rechnungen sind vom Säckelmeister zu visieren. Ist der Rechnungssteller der Säckelmeister selbst, obliegt das Visumsrecht dem regierenden Landammann. \*
 
 ###### Art. 8a \* Gerichte
 
@@ -199,6 +199,9 @@ cGS -
 | 19.10.2020 | 01.01.2021 | Art. 6 Abs. 3 | geändert | 2020-39 |
 | 19.10.2020 | 01.01.2021 | Art. 8 Abs. 2 | geändert | 2020-39 |
 | 06.12.2021 | 01.01.2022 | Art. 2a | eingefügt | 2021-45 |
+| 05.02.2024 | 01.06.2024 | Art. 6 Abs. 1, 2., c) | aufgehoben | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 6 Abs. 1, 2., d) | aufgehoben | 2024-11 |
+| 05.02.2024 | 01.06.2024 | Art. 8 Abs. 4 | geändert | 2024-11 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -225,7 +228,9 @@ cGS -
 | Art. 6 Abs. 1, 2., b) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 1, 2., b) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-39 |
 | Art. 6 Abs. 1, 2., c) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
+| Art. 6 Abs. 1, 2., c) | 05.02.2024 | 01.06.2024 | aufgehoben | 2024-11 |
 | Art. 6 Abs. 1, 2., d) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
+| Art. 6 Abs. 1, 2., d) | 05.02.2024 | 01.06.2024 | aufgehoben | 2024-11 |
 | Art. 6 Abs. 1, 2., e) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 1, 2., f) | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Art. 6 Abs. 2 | 24.06.2013 | 01.01.2014 | aufgehoben | - |
@@ -252,6 +257,7 @@ cGS -
 | Art. 8 Abs. 2 | 19.10.2020 | 01.01.2021 | geändert | 2020-39 |
 | Art. 8 Abs. 3 | 05.12.2011 | 01.01.2012 | geändert | - |
 | Art. 8 Abs. 3 | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
+| Art. 8 Abs. 4 | 05.02.2024 | 01.06.2024 | geändert | 2024-11 |
 | Art. 8a | 02.12.2019 | 01.01.2020 | eingefügt | 2019-45 |
 | Art. 9 | 20.10.2008 | 01.01.2009 | geändert | - |
 | Art. 9 Abs. 2 | 22.10.2012 | 01.01.2013 | eingefügt | - |
