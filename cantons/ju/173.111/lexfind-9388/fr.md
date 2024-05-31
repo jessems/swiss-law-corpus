@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/239348/fr"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -207,6 +207,10 @@ services
 
 Art. 16 1 Le Service des ressources humaines recueille les postulations et
 gère la procédure de recrutement sur le plan administratif.
+1bis
+
+Pour ce faire, il procède au moyen d'un outil informatique de
+recrutement.39)
 2 Il
 
 peut déléguer ces tâches à l'unité administrative concernée pour des
@@ -217,12 +221,61 @@ emplois rémunérés à l'heure et dans des cas particuliers.
 
 173.111
 
+Outil
+informatique de
+recrutement
+
+Art. 16a39) 1 Dans le cadre de la procédure de recrutement, le Service des
+ressources humaines, les unités administratives, les autorités judiciaires ainsi
+que le préposé à la protection des données et à la transparence peuvent
+exploiter une base de données commune permettant, de manière
+informatisée, de se transmettre les données et les documents relatifs aux
+candidatures ainsi que d’établir des statistiques.
+2 Le Service des ressources humaines est l’entité responsable de la base de
+
+données commune visée à l’alinéa 1.
+3 La base de données répertorie notamment les coordonnées personnelles du
+
+candidat, y compris l’identité complète, le sexe, la date de naissance et le lieu
+d’origine de celui-ci ainsi que les éléments et documents le concernant
+transmis dans le dossier de postulation conformément à l’article 15, alinéa 1,
+lettres f et g. Parmi ceux-ci se trouvent la lettre de motivation, les copies de
+diplômes ainsi que les attestations et certificats de travail.
+4 La base de données ne contient aucune donnée personnelle sensible.
+5
+
+Les personnes en charge du recrutement au sein des entités visées à
+l’alinéa 1 accèdent uniquement aux données qui leur sont nécessaires dans le
+cadre des procédures qui les concernent.
+6 Les données mentionnées à l’alinéa 3 sont conservées tant qu’elles
+
+sont
+nécessaires. Dans tous les cas, elles sont effacées quatre mois après la fin
+de la procédure de recrutement.
+En dérogation à l’alinéa 6, les données relatives à un candidat peuvent,
+moyennant l’accord exprès de ce dernier, être conservées durant deux ans au
+maximum après la fin de la procédure de recrutement.
+7
+
+8 Sur demande, tout candidat peut accéder à ses données auprès de l’entité
+
+responsable de la base de données.
+9 Les dispositions de la convention intercantonale des 8 et 9 mai 2012 relative
+
+à la protection des données et à la transparence dans les cantons du Jura et
+de Neuchâtel (CPDT-JUNE)41) s’appliquent pour le surplus.
 Examen des
 candidatures
 
 Art. 17 1 Le Service des ressources humaines procède, en collaboration avec
-l’unité administrative concernée, à l’examen des candidatures, ainsi qu’aux
-présélections et aux auditions des candidats.
+l’unité administrative concernée et, le cas échéant, à l'aide de l'outil
+informatique de recrutement visé à l'article 16a, à l’examen des candidatures,
+ainsi qu’aux présélections et aux auditions des candidats.40)
+
+5
+
+173.111
+
 2 Il
 
 peut déléguer ces tâches à l'unité administrative concernée pour des
@@ -268,7 +321,7 @@ de la procédure de recrutement.30)
 l'unité administrative concernée, cette dernière informe les candidats non
 retenus et procède à l'élimination du dossier.32)
 
-5
+6
 
 173.111
 
@@ -333,7 +386,7 @@ semaine à l'avance auprès de la direction donne lieu à l'engagement d'un
 remplaçant afin de garantir, dans toute la mesure du possible, le suivi du
 programme pédagogique.
 
-6
+7
 
 173.111
 
@@ -385,7 +438,7 @@ revues spécialisées.
 
 circulaire interne.
 
-7
+8
 
 173.111
 
@@ -422,7 +475,7 @@ présélections et aux auditions.
 3 Le Service de l'enseignement recueille les postulations pour les enseignants
 
 de la pédagogie spécialisée et pour les autres postes dans l'enseignement. Il
-procède à l'examen des candidatures, aux présélections et aux auditions. 23)
+procède à l'examen des candidatures, aux présélections et aux auditions.23)
 b) Service de la
 formation
 postobligatoire
@@ -447,7 +500,7 @@ Art. 32 1 A l’issue de la procédure d'évaluation des candidatures pour
 l'enseignement de la scolarité obligatoire, la commission d’école adresse une
 proposition motivée d'engagement au Service de l'enseignement. 23)
 
-8
+9
 
 173.111
 
@@ -497,7 +550,7 @@ c) il s'assure du respect des dispositions légales et réglementaires, ainsi qu
 de ses instructions;
 d) il soutient et motive les employés dans l'accomplissement de leurs tâches;
 
-9
+10
 
 173.111
 e) il contrôle l'exécution du travail;
@@ -555,7 +608,7 @@ programme de formation en relation avec leur fonction.
 Les correspondants en matière de ressources humaines donnent les
 informations complémentaires et s'assurent de la bonne intégration des
 nouveaux employés.
-10
+11
 
 173.111
 
@@ -569,9 +622,8 @@ des nouveaux enseignants.23)
 
 et les informent des droits et devoirs définis dans la description de poste des
 enseignants.
-3 Avant son entrée en fonction, le remplaçant
+3 Avant son entrée en fonction, le remplaçant doit être informé de manière
 
-doit être informé de manière
 détaillée de sa tâche par l'enseignant remplacé. Dans les cas de force
 majeure, la responsabilité en incombe au directeur de l'établissement ou au
 collègue le plus apte à informer le remplaçant.13)
@@ -614,7 +666,7 @@ c) de s'abstenir de tout acte mettant en péril la sécurité ou le bon
 fonctionnement des systèmes ou des réseaux de télécommunication de
 l'Etat;
 
-11
+12
 
 173.111
 d) de veiller à protéger les informations professionnelles et les données
@@ -663,7 +715,7 @@ réservé.
 réservés les cas dans lesquels les employés sont soumis à des
 obligations d'horaires particuliers.
 
-12
+13
 
 173.111
 
@@ -721,7 +773,7 @@ vaut pour une année.
 Le traitement de l'employé est réduit dans les mêmes proportions. Cette
 réduction est prélevée sur le treizième salaire.
 
-13
+14
 
 173.111
 
@@ -784,7 +836,7 @@ confier cette tâche à un tiers.
 panne du système d'enregistrement, l'employé enregistre manuellement ses
 arrivées et départs
 
-14
+15
 
 173.111
 
@@ -843,14 +895,14 @@ Art. 61 1 Le solde positif des heures variables ne peut excéder deux
 semaines de travail au 30 septembre. En cas de dépassement des limites
 précitées à cette date, l'excédent est perdu pour l'intéressé. 33)
 
-15
+16
 
 173.111
 
 2 Le solde négatif des heures variables ne peut excéder deux semaines de
 
 travail au 30 septembre. En cas de dépassement des limites précitées à cette
-date, l'excédent est compensé sur les vacances de l'intéressé.33)
+date, l'excédent est compensé sur les vacances de l'intéressé. 33)
 3
 
 Pour des raisons particulières, le Service des ressources humaines peut
@@ -868,9 +920,7 @@ congés.
 
 Le solde positif des heures variables peut être utilisé pour des
 
-2 L'employé qui entend obtenir des congés d'un jour ou plus en
-
-informe à
+2 L'employé qui entend obtenir des congés d'un jour ou plus en informe à
 
 l'avance son supérieur hiérarchique.
 3 La période du congé est décidée d'entente entre l'employé et le supérieur
@@ -916,7 +966,7 @@ autoriser
 
 une
 
-16
+17
 
 173.111
 
@@ -987,7 +1037,7 @@ Art. 70 1 Un éventuel solde positif est compensé, avant la cessation des
 rapports de service, par une réduction d'horaire ou par une libération anticipée
 de l'obligation de travailler.
 
-17
+18
 
 173.111
 
@@ -1047,7 +1097,7 @@ avec l'accord du Service de l'enseignement ou du Service de la formation
 postobligatoire, le supérieur hiérarchique peut requérir la présentation d'un
 certificat médical dès le premier jour d'absence.23)
 
-18
+19
 
 173.111
 
@@ -1102,7 +1152,7 @@ le Service des ressources humaines.
 
 à compenser ou à imputer sur les vacances.
 
-19
+20
 
 173.111
 
@@ -1158,7 +1208,7 @@ de présenter au chef de son unité administrative une attestation de son
 responsable du service de défense contre l'incendie et de secours, précisant
 la durée de l'intervention.
 
-20
+21
 
 173.111
 
@@ -1218,7 +1268,7 @@ participent à titre de moniteurs ou de personnes d'encadrement pour des
 activités soutenues par cet office, peuvent bénéficier d'un congé payé d'une
 durée maximale de cinq jours ouvrables par année civile.
 
-21
+22
 
 173.111
 
@@ -1268,7 +1318,7 @@ Le Gouvernement invite, sous peine de résiliation du contrat de travail,
 l’employé à cesser une activité accessoire incompatible avec l'exercice de sa
 fonction ou qui porte préjudice à l'image du service public.
 
-22
+23
 
 173.111
 
@@ -1326,7 +1376,7 @@ enseignants
 Art. 87 1 Les personnes désignées par le Département de la Formation, de la
 Culture et des Sports organisent l'entretien de développement et d’évaluation.
 
-23
+24
 
 173.111
 
@@ -1381,7 +1431,7 @@ décidées;
 c) le cas échéant, des divergences d'appréciation;
 d) le cas échéant, des descriptions de poste modifiées.
 
-24
+25
 
 173.111
 
@@ -1431,7 +1481,7 @@ vacances
 Art. 97 Les vacances sont fixées en principe au début de l'année d'entente
 entre le supérieur hiérarchique et l'intéressé, de telle sorte que le bon
 fonctionnement du service soit assuré.
-25
+26
 
 173.111
 
@@ -1492,7 +1542,7 @@ conformément à un échéancier annuel.23)
 3 La participation aux séances relatives à l'organisation de la rentrée scolaire
 
 est requise uniquement sur le lieu d'enseignement principal.
-26
+27
 
 173.111
 
@@ -1540,7 +1590,7 @@ l'accouchement.
 Le congé est payé, au prorata du taux d'occupation. Les indemnités de
 l'assurance pour perte de gain sont acquises à l'Etat.
 
-27
+28
 
 173.111
 
@@ -1592,7 +1642,7 @@ semaines de congés est possible entre eux.
 L'adoption des enfants du conjoint, de même que l'adoption d'un enfant
 placé, ne donne pas droit à un congé d'adoption.
 
-28
+29
 
 173.111
 
@@ -1650,7 +1700,7 @@ b) l'employé se verrait confronté à des conflits d'intérêts;
 c) la crédibilité de l'employé ou de l'administration en serait atteinte;
 d) la pleine capacité de travail de l'employé ne serait plus assurée.
 
-29
+30
 
 173.111
 
@@ -1711,7 +1761,7 @@ a) des congés non payés;
 b) une réduction temporaire de son taux d'activité, avec une diminution de
 salaire correspondante;
 
-30
+31
 
 173.111
 
@@ -1770,7 +1820,7 @@ Art. 120 1 Tout comportement qui va à l'encontre de la volonté d'une
 personne et qui est de nature à porter atteinte à sa dignité, à son intégrité
 physique ou psychique ou qui l’empêche d’exercer sa fonction est interdit.
 
-31
+32
 
 173.111
 
@@ -1832,7 +1882,7 @@ membre.
 médiation en vue de poursuivre la relation de travail dans un esprit de respect
 durable et mutuel.
 
-32
+33
 
 173.111
 
@@ -1878,9 +1928,9 @@ Non-ingérence
 Art. 128 1 Les membres du groupe de confiance s'abstiennent d'intervenir si
 une procédure impliquant la personne plaignante est en cours auprès du
 supérieur hiérarchique ou du Service des ressources humaines.
-2 Lorsque la bonne marche de l'administration ou de l'école ne
+2 Lorsque la bonne marche de
 
-risque pas
+l'administration ou de l'école ne risque pas
 d'être compromise, l'autorité compétente s'abstient d'intervenir par l'ouverture
 d'une procédure tant et aussi longtemps qu'une procédure de médiation est
 en cours.26)
@@ -1892,7 +1942,7 @@ l'encontre de l'employé responsable.
 2 Des faits de harcèlement avérés peuvent, selon leur fréquence, leur durée
 
 ou leur gravité, constituer un motif justifié de licenciement.
-33
+34
 
 173.111
 
@@ -1948,7 +1998,7 @@ parents d'élèves et aux autorités, de prendre de la distance et de trouver de
 solutions face aux difficultés quotidiennes (organisation, tensions,
 découragement, lassitude, etc.).
 
-34
+35
 
 173.111
 
@@ -2000,7 +2050,7 @@ des élèves et des étudiants.
 prescriptions sur l'hygiène, la protection de la santé et la prévention des
 accidents et maladies professionnels.
 
-35
+36
 
 173.111
 
@@ -2055,7 +2105,7 @@ Art. 138 1 L'employé qui entend participer à un cours sollicite l'autorisation
 préalable de son supérieur hiérarchique, au moyen de la formule établie par le
 Service des ressources humaines, et transmet la demande à ce dernier.
 
-36
+37
 
 173.111
 
@@ -2116,7 +2166,7 @@ l'Etat :
 a) les finances de cours;
 b) les taxes d'examen;
 c) les frais de déplacement, de repas et d'hébergement.
-37
+38
 
 173.111
 
@@ -2132,7 +2182,9 @@ Décompte
 
 Art. 142 1 Les frais engendrés par des cours de perfectionnement et de
 formation sont portés sur les décomptes de frais de l'employé.
-2 Pour les cours qui ont fait l'objet d'une décision du département, ils sont
+2 Pour les cours qui ont fait l'objet d'une décision du département,
+
+ils sont
 
 portés sur un décompte particulier au moyen d'un formulaire ad hoc.
 Comptabilisation
@@ -2182,7 +2234,7 @@ l’employeur proportionnellement à la durée de travail non effectuée.
 L'employé qui interrompt son perfectionnement professionnel sans juste
 motif est tenu au remboursement des frais engagés par l’employeur.
 
-38
+39
 
 173.111
 
@@ -2233,7 +2285,7 @@ appelés à consacrer une partie des vacances scolaires à leur formation.
 
 dehors du temps scolaire.
 
-39
+40
 
 173.111
 
@@ -2300,7 +2352,7 @@ ce montant. Les montants sont prélevés sur le budget de la formation
 continue du service concerné.
 3 Les dépenses prises en charge sont celles figurant à l'article 141, alinéa 1.
 
-40
+41
 
 173.111
 
@@ -2350,7 +2402,7 @@ certificats de travail et les attestations des membres des directions des école
 ou des divisions du Service de la formation postobligatoire.23).
 4 La requête est traitée dans un délai de 15 jours dans la mesure du possible
 
-41
+42
 
 173.111
 
@@ -2384,7 +2436,8 @@ l'autorité d'engagement compétente.
 b) dans
 l'enseignement
 
-Art. 155 En cas de suppression de postes d'enseignant, en raison
+Art. 155
+En cas de suppression de postes d'enseignant, en raison
 notamment de la fermeture de classes, tout poste vacant d'un ordre
 d'enseignement correspondant peut être proposé à l'enseignant concerné,
 avant sa mise au concours.
@@ -2401,7 +2454,7 @@ L'enseignant ainsi que les commissions d'écoles et les directions de
 divisions concernées sont préalablement entendus.
 Art. 15718)
 
-42
+43
 
 173.111
 
@@ -2453,12 +2506,12 @@ ou, en cas de délégation, par le conseiller en matière de ressources humaines
 de l'unité administrative concernée, pour les employés de l'administration
 cantonale. Il est organisé par le Service de l’enseignement ou par le Service
 de la formation postobligatoire ou, en cas de délégation, par la direction du
-cercle scolaire ou de la division concernée, pour les enseignants. 23)
+cercle scolaire ou de la division concernée, pour les enseignants.23)
 3 L'entretien porte notamment sur les conditions de travail générales au sein
 
 de l'unité administrative ou de l'école concernée.
 
-43
+44
 
 173.111
 
@@ -2524,7 +2577,7 @@ mêmes modalités que les juges suppléants du Tribunal cantonal,
 conformément au décret concernant les indemnités journalières et de
 déplacement dans l'administration de la justice et des tribunaux7).
 
-44
+45
 
 173.111
 
@@ -2585,7 +2638,7 @@ applicable
 Art. 169 Le Code de procédure administrative8) s'applique à la procédure
 devant l'autorité de conciliation.
 
-45
+46
 
 173.111
 
@@ -2639,7 +2692,7 @@ d) fournir les informations utiles en matière de ressources humaines;
 e) proposer toutes mesures pour prévenir et résoudre les conflits;
 f) informer et soutenir les employés au sein de leurs unités.
 
-46
+47
 
 173.111
 
@@ -2691,7 +2744,7 @@ ressources humaines demeurent applicables jusqu'à la cessation des rapports
 de service.
 2 Les conventions ne peuvent pas être modifiées.
 
-47
+48
 
 173.111
 
@@ -2744,7 +2797,7 @@ Abrogé
 Article 204
 Abrogé
 
-48
+49
 
 173.111
 
@@ -2764,7 +2817,7 @@ des maîtres aux
 professionnelles
 
 Art. 179 L'ordonnance du 6 décembre 1983 sur les conditions d'engagement
-et de rémunération des maîtres aux écoles professionnelles 10) est modifiée
+et de rémunération des maîtres aux écoles professionnelles10) est modifiée
 comme il suit :
 TITRE
 Ordonnance sur les conditions d'engagement et de rémunération des
@@ -2786,7 +2839,7 @@ Abrogés
 Article 26
 …11)
 
-49
+50
 
 173.111
 
@@ -2836,7 +2889,7 @@ personnel de l’Etat;
 l'ordonnance du 1er février 1994 sur les mutations d’agents de
 l’administration jurassienne;
 
-50
+51
 
 173.111
 7. les directives du 26 août 2008 concernant l'octroi de congés
@@ -2877,6 +2930,8 @@ Le chancelier : Sigismond Jacquod
 5)
 6)
 7)
+8)
+9)
 
 RSJU 173.11
 RSJU 172.111
@@ -2885,17 +2940,17 @@ RSJU 410.252.5
 RSJU 555.1
 RSJU 173.461.111
 RSJU 186.1
+RSJU 175.1
+RSJU 410.111
 
-51
+52
 
 173.111
 
-8)
+10)
 
-RSJU 175.1
-RSJU 410.111
-10) RSJU 413.254
-11) Texte inséré dans ladite ordonnance
+RSJU 413.254
+Texte inséré dans ladite ordonnance
 12) Nouvelle teneur selon le ch. I de l'ordonnance du 27 novembre 2012, en vigueur depuis le
 1er janvier 2013. Nouvelle teneur selon le ch. I de l'ordonnance du 3 décembre 2013, en
 vigueur depuis le 1er janvier 2014. Nouvelle teneur selon le ch. I de l'ordonnance du
@@ -2906,7 +2961,7 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 du personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 15) Abrogé par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
-16) Nouvelle teneur selon le ch. I de l'ordonnance du 1 er décembre 2015, en vigueur depuis le
+16) Nouvelle teneur selon le ch. I de l'ordonnance du 1er décembre 2015, en vigueur depuis le
 1er janvier 2016
 17) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le
 1er août 2016
@@ -2921,7 +2976,7 @@ le 15 juillet 2019
 15 juillet 2019
 24) Introduit par le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le 15 juillet 2019
 25) Introduit par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1er août 2019
-26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1er juin
+26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin
 2021
 27) Abrogé par le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin 2021
 28) Nouvelle teneur selon le ch. I de l'ordonnance du 10 mai 2022, en vigueur depuis le
@@ -2935,7 +2990,7 @@ le 15 juillet 2019
 2022
 33) Nouvelle teneur selon le ch. I de l'ordonnance du 29 août 2023, en vigueur depuis le
 1er janvier 2024
-34) Introduit par le ch. I de l'ordonnance du 29 août 2023, en vigueur depuis le 1er janvier 2024
+34) Introduit par le ch. I de l'ordonnance du 29 août 2023, en vigueur depuis le 1 er janvier 2024
 35) Abrogé(e)(s) par le ch. I de l'ordonnance du 13 février 2024, en vigueur depuis le 1er avril
 2024
 36) Nouvelle teneur le ch. I de l'ordonnance du 13 février 2024, en vigueur depuis le 1er avril
@@ -2944,6 +2999,14 @@ le 15 juillet 2019
 2024
 38) Introduit par le ch. I de l'ordonnance du 26 mars 2024, en vigueur depuis le 1 er janvier
 2024
-9)
+39) Introduit par le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le 1 er juin 2024
+40) Nouvelle teneur selon le ch. I de l'ordonnance du 12 mars 2024, en vigueur depuis le
+1er juin 2024
+41) RSJU 170.41
+11)
 
-52
+53
+
+173.111
+
+54
