@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "731.11"
 title: "Verordnung zum Bevölkerungsschutzgesetz im Kanton Basel-Landschaft"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/221919/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/252448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3610"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ format: "pdf"
 
 Verordnung
 zum Bevölkerungsschutzgesetz im Kanton BaselLandschaft (Vo BSG BL)
-Vom 31. Mai 2022 (Stand 1. Juli 2022)
+Vom 31. Mai 2022 (Stand 1. Juni 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über den Bevölkerungsschutz im Kanton BaselLandschaft vom 20. Mai 20212),
 beschliesst:
+
 1 Allgemeine Bestimmung
 § 1
 Zuständiges Amt
@@ -40,7 +41,7 @@ im Einsatz beim Gemeinderat sowie in dringenden Fällen beim kommunalen Führung
 b.
 für die Vorsorge, die Ausbildung und die Übungen beim Gemeinderat.
 2
-Ist der Kanton für die Bewältigung eines Ereignisses zuständig, liegt die An ordnungskompetenz für die Verpflichtung von Dritten bei den folgenden Behörden:
+Ist der Kanton für die Bewältigung eines Ereignisses zuständig, liegt die Anordnungskompetenz für die Verpflichtung von Dritten bei den folgenden Behörden:
 a.
 im Einsatz beim Regierungsrat sowie in dringenden Fällen beim Kantonalen Führungsstab;
 1) SGS 100
@@ -141,7 +142,7 @@ und Abs. 2 fest.
 Einsatz der kantonalen Mittel bei Ereignisarten im Sinne des
 Bevölkerungsschutzgesetzes BL
 1
-Die kantonalen Mittel nach § 5 Abs. 1 und 2 werden zur Bewältigung von Er eignisarten im Sinne des Bevölkerungsschutzgesetzes BL eingesetzt.
+Die kantonalen Mittel nach § 5 Abs. 1 und 2 werden zur Bewältigung von Ereignisarten im Sinne des Bevölkerungsschutzgesetzes BL eingesetzt.
 2
 Das Aufgebot erfolgt durch den KFS.
 § 7
@@ -192,8 +193,7 @@ werden.
 5
 Kommt kein einvernehmlicher Entscheid zustande, entscheidet die Stabsleitung des KFS.
 6
-Jede Vertreterin resp. jeder Vertreter der Polizei Basel-Landschaft, der Feuerwehr und der Sanität, die resp. der vor Ort für die Führung des Einsatzes seiner Organisation verantwortlich ist, sowie die Stabsleitung des KFS können
-eine Absprache einberufen.
+Jede Vertreterin resp. jeder Vertreter der Polizei Basel-Landschaft, der Feuerwehr und der Sanität, die resp. der vor Ort für die Führung des Einsatzes seiner Organisation verantwortlich ist, sowie die Stabsleitung des KFS können eine Absprache einberufen.
 7
 An der Absprache nimmt jeweils 1 Vertreterin oder 1 Vertreter einer der in
 Abs. 6 erwähnten Organisationen sowie der Stabsleitung des KFS teil.
@@ -530,6 +530,16 @@ Erstfassung
 
 GS 2022.057
 
+16.04.2024
+
+01.06.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.016
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.057
@@ -538,7 +548,7 @@ GS 2022.057
 
 12
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -559,110 +569,136 @@ Erstfassung
 
 GS 2022.057
 
+Anhang 1
+
+16.04.2024
+
+01.06.2024
+
+Inhalt geändert
+
+GS 2024.016
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.057
 
 SGS 731.11 – Anhang 1
+Stand 01.06.2024
 Anhang 1 zur Verordnung zum Bevölkerungsschutzgesetz BL
 Bevölkerungsschutz Gradabzeichen
 Offiziere
 Stabsoffiziere
 
+Oberst
+
+Die Funktion Gesamtverantwortliche/r
+LeiGesamtverantwortliche/r Leiter/in Einter/in EVB gehört zur
+satzverband Bevölkerungsschutz (EVB)
+Aufgabe
+des/der
+Dienststellenleiters/in
+AMB
+
 Oberstleutnant
-Chef Operationen Einsatzverband
-Bevölkerungsschutz (EVB)
+Chef/in Operationen EVB
 
-Ausbildungschef Bevölkerungsschutz
-
-Major
-Einsatzoffizier Bevölkerungsschutz
-
-Stv Ausbildungschef Bevölkerungsschutz
+Ausbildungschef/in Bevölkerungsschutz
 
 Ausbildungslehrgang
 Schpl Kdt
 Ausbildungslehrgang
-Führen von
-Grossereignissen FKS
-Instruktor
-Bevölkerungsschutz
-mehrjährige Erfahrung
-als Instr BevS
+Führen von Grossereignissen Feuerwehrkoordination Schweiz
+Instruktor/in
+rungsschutz
 
-Führungsstufe 2 einer
-Partnerorganisation
-Ausbildungslehrgang
-Schpl Kdt
-Instruktor BevS (mit
-Abschluss BABS),
-mehrjährige Erfahrung
-als Instr BevS oder
+Bevölke-
+
+oder
+äquivalente Ausbildung
+oder
+Offizier/in BevS oder
 Armee
-
-Subalternoffiziere
-Hauptmann
-Instruktor Bevölkerungsschutz
-(mit Abschluss BABS)
-
-Abschluss
-Ausbildungslehrgang
-für Instruktoren BABS
+jeweils mit mehrjähriger
+Ausbildungserfahrung
 
 1/3
 
 SGS 731.11 – Anhang 1
-Oberleutnant
-Instruktor Bevölkerungsschutz in
-Ausbildung
+Stand 01.06.2024
+Major
+Einsatzoffizier/in Bevölkerungsschutz
 
-Leiter Personenmanagement
+Stv Ausbildungschef/in
+schutz
 
-Leiter Einsatzlogistik
-
-Leutnant
-Instruktor Bevölkerungsschutz im
-Probedienst
-
-Offiziere Personenmanagement
-
-In Ausbildung zum
-Instruktor BevS (1
-abgeschlossene
-Fachrichtung)
 Ausbildungslehrgang
-Führen von
-Grossereignissen BL
-Abteilungsleiter
-Ausbildungs- und
-Einsatzlogistik AMB
+Führen von Grossereignissen Feuerwehrkoordination Schweiz
 
-In Ausbildung zum
-Instruktor BevS (noch
-ohne abgeschlossene
-Fachrichtung)
-Ausbildung zum
-Systemführer IES
+Bevölkerungs- Instruktor/in BevS oder
+Armee und mehrjährige
+Erfahrung als Instruktor/in
 
-Unteroffiziere
-Feldweibel
+Subalternoffiziere
+Hauptmann
+Einsatzoffizier/in Bevölkerungsschutz in Offiziersgrad in einer
+Ausbildung
+Organisation des Bevölkerungsschutzes oder
+Armee sowie Führungserfahrung
+Instruktor/in Bevölkerungsschutz
+(mit Abschluss BABS)
 
-Leiter Einsatzlogistik AMB
+Instruktor/in BevS oder
+Armee mit Abschuss
 
-Materialwart Einsatzlogistik
+Oberleutnant
 
-Oder vergleichbare Funktion
-Zivilschutz
+In Ausbildung zum/zur
+Instruktor/in
+BevS
+Instruktor/in Bevölkerungsschutz in AusSVEB-Zertifikat Ausbilbildung
+der/in - Durchführung
+von Lernveranstaltungen
+Leiter/in Personenmanagement
+
+Leiter/in Einsatzlogistik
+
+Ausbildungslehrgang
+Führen von Grossereignissen Führungsstufe 2
+Abteilungsleiter/in Ausbildungs- und Einsatzlogistik AMB
 
 2/3
 
 SGS 731.11 – Anhang 1
-Korporal
-Stv. Materialwart Einsatzlogistik
+Stand 01.06.2024
+Leutnant
 
-Stv. Leiter Einsatzlogistik
-AMB
-Oder Vergleichbare
+In Ausbildung zum/zur
+Instruktor/in BevS (noch
+Instruktor/in Bevölkerungsschutz im Proohne abgeschlossene
+bedienst
+Fachrichtung)
+
+Stv. Leiter/in Personenmanagement
+
+Ausbildungslehrgang
+Führen von Grossereignissen Führungsstufe 2
+
+Unteroffiziere
+Feldweibel
+Materialwart/in Einsatzlogistik
+
+Korporal
+Stv. Materialwart/in Einsatzlogistik
+
+Mitarbeiter/in Einsatzlogistik AMB
+oder
+vergleichbare
+Funktion Zivilschutz
+
+Mitarbeiter/in Einsatzlogistik AMB
+oder
+vergleichbare
 Funktion Zivilschutz
 
 3/3
