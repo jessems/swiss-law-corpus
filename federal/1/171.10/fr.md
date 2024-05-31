@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240101-fr-xml-14.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi*<br>*sur l’Assemblée fédérale
 
 (Loi sur le Parlement, LParl)
 
-du 13 décembre 2002 (État le 1<sup>er</sup> janvier 2024)
+du 13 décembre 2002 (État le 1<sup>er</sup> juin 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1705,6 +1705,8 @@ Les règlements des conseils peuvent prévoir:
 
 <sup>3bis</sup> Le Conseil fédéral adresse périodiquement à l’Assemblée fédérale un rapport sur la réalisation des objectifs stratégiques qui ont été fixés pour les entités devenues autonomes au sens de l’art. 8, al. 5, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^168].[^169]
 
+<sup>3ter</sup> Une fois que la Commission européenne a présenté sa proposition législative relative au cadre financier pluriannuel de l’Union européenne, il soumet à l’Assemblée fédérale un rapport de planification portant sur toutes les associations qu’il envisage de faire aux programmes et aux agences de l’Union européenne dans les domaines ne relevant pas de l’accès au marché intérieur.[^170]
+
 <sup>4</sup> L’Assemblée fédérale peut prendre les arrêtés de principe et de planification concernant d’autres planifications ou rapports importants, sous la forme d’arrêtés fédéraux simples ou d’arrêtés fédéraux.
 
 ###### Art. 149 Transmission des messages ou rapports du Conseil fédéral aux députés
@@ -1730,7 +1732,7 @@ Dans la mesure où l’exercice de leurs attributions l’exige, les commissions
 Elles peuvent se voir refuser des informations:
 
 - a. qui concernent les procédures de co-rapport et les séances du Conseil fédéral;
-- b. qui sont classées secrètes pour des raisons relevant de la sécurité de l’État ou du renseignement, ou dont la prise de connaissance par des personnes non autorisées peut porter un grave préjudice aux intérêts du pays.[^170]
+- b. qui sont classées secrètes pour des raisons relevant de la sécurité de l’État ou du renseignement, ou dont la prise de connaissance par des personnes non autorisées peut porter un grave préjudice aux intérêts du pays.[^171]
 
 <sup>3</sup> Elles prennent toutes mesures appropriées pour garantir le maintien du secret. Elles peuvent notamment prévoir que les informations soumises au secret de fonction conformément à l’art. 8 sont communiquées uniquement à une sous-commission.
 
@@ -1748,7 +1750,7 @@ Elles peuvent se voir refuser des informations:
 
 <sup>2</sup> Lorsqu’une ordonnance doit être édictée ou modifiée en application directe d’un acte adopté par l’Assemblée fédérale, la commission décide, lors du vote sur l’ensemble de l’acte, si elle veut être consultée.
 
-<sup>2bis</sup> Le Conseil fédéral consulte les commissions compétentes sur les projets d’ordonnance et de modification d’ordonnance qu’il édicte en se fondant sur l’art. 185, al. 3, de la Constitution ou sur une compétence conférée par une base légale relative à la gestion d’une crise selon l’annexe 2. Si le projet contient des informations classées confidentielles ou secrètes, il informe la Délégation des finances et la Délégation des Commissions de gestion au lieu de consulter les commissions compétentes.[^171]
+<sup>2bis</sup> Le Conseil fédéral consulte les commissions compétentes sur les projets d’ordonnance et de modification d’ordonnance qu’il édicte en se fondant sur l’art. 185, al. 3, de la Constitution ou sur une compétence conférée par une base légale relative à la gestion d’une crise selon l’annexe 2. Si le projet contient des informations classées confidentielles ou secrètes, il informe la Délégation des finances et la Délégation des Commissions de gestion au lieu de consulter les commissions compétentes.[^172]
 
 <sup>3</sup> Le Conseil fédéral informe l’Assemblée fédérale de la préparation d’ordonnances.
 
@@ -1758,28 +1760,28 @@ Elles peuvent se voir refuser des informations:
 
 <sup>2</sup> Le Conseil fédéral informe de façon régulière, rapide et complète les collèges présidentiels des conseils et les commissions compétentes en matière de politique extérieure des événements importants survenus dans ce domaine. Les commissions compétentes en matière de politique extérieure transmettent ces informations aux autres commissions compétentes.
 
-<sup>3</sup> Le Conseil fédéral consulte les commissions compétentes en matière de politique extérieure sur les orientations principales, sur les modifications prévues de la configuration du réseau diplomatique et consulaire suisse à l’étranger et sur les directives ou lignes directrices concernant un mandat pour des négociations internationales importantes avant d’adopter ou de modifier ce mandat. Le Conseil fédéral informe ces commissions de l’état d’avancement des travaux dans la perspective des orientations prises et de l’avancement des négociations.[^172]
+<sup>3</sup> Le Conseil fédéral consulte les commissions compétentes en matière de politique extérieure sur les orientations principales, sur les modifications prévues de la configuration du réseau diplomatique et consulaire suisse à l’étranger et sur les directives ou lignes directrices concernant un mandat pour des négociations internationales importantes avant d’adopter ou de modifier ce mandat. Le Conseil fédéral informe ces commissions de l’état d’avancement des travaux dans la perspective des orientations prises et de l’avancement des négociations.[^173]
 
 <sup>3bis</sup>
 
 Le Conseil fédéral consulte les commissions compétentes avant:
 
 - a. d’appliquer à titre provisoire un traité international dont la conclusion ou la modification doit être approuvée par l’Assemblée fédérale;
-- b. de procéder à la dénonciation urgente d’un traité international, lorsque la dénonciation devrait être approuvée par l’Assemblée fédérale.[^173]
+- b. de procéder à la dénonciation urgente d’un traité international, lorsque la dénonciation devrait être approuvée par l’Assemblée fédérale.[^174]
 
-<sup>3ter</sup> Le Conseil fédéral renonce à l’application à titre provisoire ou à la dénonciation urgente d’un traité si les commissions compétentes des deux conseils s’y opposent.[^174]
+<sup>3ter</sup> Le Conseil fédéral renonce à l’application à titre provisoire ou à la dénonciation urgente d’un traité si les commissions compétentes des deux conseils s’y opposent.[^175]
 
 <sup>4</sup> En cas d’urgence, le Conseil fédéral consulte les présidents des commissions compétentes en matière de politique extérieure. Ceux-ci informent immédiatement leurs commissions respectives.
 
 <sup>5</sup> Les commissions compétentes en matière de politique extérieure ou d’autres commissions compétentes peuvent demander au Conseil fédéral qu’il les informe ou les consulte.
 
-###### Art. 153[^175] Droit à l’information des commissions de surveillance
+###### Art. 153[^176] Droit à l’information des commissions de surveillance
 
 <sup>1</sup> En plus du droit général à l’information prévu à l’art. 150, les commissions de surveillance ont le droit d’interroger directement tous services, autorités ou personnes assumant des tâches pour le compte de la Confédération et d’obtenir, en application de l’art. 156, qu’ils leur remettent tous documents dont elles ont besoin. Elles peuvent charger leur secrétariat d’éclaircir des états de fait particuliers.
 
-<sup>2</sup> Dans la mesure où l’exercice de leurs attributions en matière de haute surveillance l’exige, les commissions de surveillance peuvent également demander à des personnes ou des services extérieurs à l’administration fédérale qu’ils leur fournissent des renseignements ou des documents. L’art. 156 s’applique aux personnes extérieures à l’administration fédérale qui ont été au service de la Confédération. L’art. 42 de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^176] relatif au droit de refuser de témoigner est applicable par analogie.
+<sup>2</sup> Dans la mesure où l’exercice de leurs attributions en matière de haute surveillance l’exige, les commissions de surveillance peuvent également demander à des personnes ou des services extérieurs à l’administration fédérale qu’ils leur fournissent des renseignements ou des documents. L’art. 156 s’applique aux personnes extérieures à l’administration fédérale qui ont été au service de la Confédération. L’art. 42 de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^177] relatif au droit de refuser de témoigner est applicable par analogie.
 
-<sup>3</sup> Par analogie avec les art. 49 et 50 ainsi que 201 à 209 du code de procédure pénale[^177], les commissions de surveillance peuvent, sur décision de leurs présidents respectifs, citer à comparaître des personnes assujetties à l’obligation de donner des renseignements et les faire amener par des organes de police fédéraux ou cantonaux si elles omettent de comparaître sans fournir de motif valable.
+<sup>3</sup> Par analogie avec les art. 49 et 50 ainsi que 201 à 209 du code de procédure pénale[^178], les commissions de surveillance peuvent, sur décision de leurs présidents respectifs, citer à comparaître des personnes assujetties à l’obligation de donner des renseignements et les faire amener par des organes de police fédéraux ou cantonaux si elles omettent de comparaître sans fournir de motif valable.
 
 <sup>4</sup> Il est possible de déposer un recours contre les citations à comparaître et les mandats d’amener dans un délai de 10 jours auprès du président du conseil dont fait partie le président de la commission qui a pris la décision en question. Le recours n’a pas d’effet suspensif. Si le président du conseil constate que la décision prise est illégale ou excessive, il peut accorder une réparation à l’auteur du recours. La décision sur recours est définitive.
 
@@ -1806,11 +1808,11 @@ Outre le droit à l’information prévu aux art. 150 et 153, les délégations 
   que leur soient remis:
   - 1. les procès-verbaux des séances du Conseil fédéral,
   - 2. les documents qui sont classés secrets pour des raisons relevant de la sécurité de l’État ou du renseignement, ou dont la prise de connaissance par des personnes non autorisées peut porter un grave préjudice aux intérêts du pays;
-- b. d’entendre des personnes en qualité de témoins; s’agissant des citations à comparaître et des mandats d’amener, l’art. 153, al. 3 et 4, est applicable par analogie.[^178]
+- b. d’entendre des personnes en qualité de témoins; s’agissant des citations à comparaître et des mandats d’amener, l’art. 153, al. 3 et 4, est applicable par analogie.[^179]
 
-<sup>3</sup> Toutes les décisions du Conseil fédéral sont communiquées au fur et à mesure à la Délégation des finances et à la Délégation des Commissions de gestion, accompagnées des propositions et des co-rapports correspondants. Les délégations concernées fixent ensemble les modalités de la transmission, de la consultation et de l’archivage des documents.[^179]
+<sup>3</sup> Toutes les décisions du Conseil fédéral sont communiquées au fur et à mesure à la Délégation des finances et à la Délégation des Commissions de gestion, accompagnées des propositions et des co-rapports correspondants. Les délégations concernées fixent ensemble les modalités de la transmission, de la consultation et de l’archivage des documents.[^180]
 
-###### Art. 154a[^180] Effets des enquêtes de la délégation des Commissions de gestion sur d’autres procédures ou investigations
+###### Art. 154a[^181] Effets des enquêtes de la délégation des Commissions de gestion sur d’autres procédures ou investigations
 
 <sup>1</sup> Une enquête disciplinaire ou administrative de la Confédération ne peut être engagée ou poursuivie qu’avec l’autorisation de la délégation des Commissions de gestion, si elle concerne des affaires ou des personnes qui sont visées par une enquête de cette même délégation.
 
@@ -1828,7 +1830,7 @@ Outre le droit à l’information prévu aux art. 150 et 153, les délégations 
 
 <sup>3</sup> Lorsque l’enquête est dirigée uniquement ou essentiellement contre une personne en particulier, celle-ci ne peut être entendue qu’en qualité de personne appelée à fournir des renseignements.
 
-<sup>4</sup> Les témoins sont informés de leur obligation de déposer et de dire la vérité, et les personnes appelées à fournir des renseignements, de leur droit de refuser de déposer. L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^181] relatif au droit de refuser de témoigner est réservé.
+<sup>4</sup> Les témoins sont informés de leur obligation de déposer et de dire la vérité, et les personnes appelées à fournir des renseignements, de leur droit de refuser de déposer. L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^182] relatif au droit de refuser de témoigner est réservé.
 
 <sup>5</sup> Les dépositions sont enregistrées en vue de l’établissement du procès-verbal. Celui-ci est soumis pour signature à la personne entendue.
 
@@ -1838,7 +1840,7 @@ Outre le droit à l’information prévu aux art. 150 et 153, les délégations 
 
 <sup>1</sup> Toute personne au service de la Confédération est tenue de donner des renseignements complets et véridiques et de donner toutes les références aux documents utiles.
 
-<sup>2</sup> L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^182] relatif au droit de refuser de témoigner est applicable par analogie.
+<sup>2</sup> L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^183] relatif au droit de refuser de témoigner est applicable par analogie.
 
 <sup>3</sup> Il est interdit de faire subir un quelconque préjudice à une personne au service de la Confédération en raison d’une déposition véridique qu’elle a faite devant une commission. Celle-ci est entendue avant qu’une procédure soit engagée contre la personne concernée en raison d’une telle déposition.
 
@@ -1876,7 +1878,7 @@ L’autorité concernée a le droit de s’exprimer avant qu’une commission de
 
 Le chancelier de la Confédération défend devant les conseils et les commissions les objets qui relèvent de la Chancellerie fédérale.
 
-# Titre 8 Relations entre l’Assemblée fédérale, les tribunaux fédéraux et l’Autorité de surveillance du Ministère public de la Confédération[^183]
+# Titre 8 Relations entre l’Assemblée fédérale, les tribunaux fédéraux et l’Autorité de surveillance du Ministère public de la Confédération[^184]
 
 ###### Art. 162
 
@@ -1895,7 +1897,7 @@ Les dispositions suivantes relatives aux relations entre l’Assemblée fédéra
 
 <sup>4</sup> Les commissions donnent aux tribunaux fédéraux la possibilité de se prononcer lorsqu’elles procèdent à l’examen préalable d’actes qui concernent les compétences, lon organisation ou l’administration de ceux-ci.
 
-<sup>5</sup> Les al. 1 à 4 s’appliquent par analogie à l’Autorité de surveillance du Ministère public de la Confédération.[^184]
+<sup>5</sup> Les al. 1 à 4 s’appliquent par analogie à l’Autorité de surveillance du Ministère public de la Confédération.[^185]
 
 # Titre 9 Commission d’enquête parlementaire
 
@@ -1911,7 +1913,7 @@ Les dispositions suivantes relatives aux relations entre l’Assemblée fédéra
 
 <sup>2</sup> La désignation des membres de la commission d’enquête et de son collège présidentiel, d’une part, et les modalités de la procédure décisionnelle de la commission, d’autre part, sont régies respectivement par les art. 43, al. 1 à 3, et 92, al. 1 et 2, qui s’appliquent par analogie.
 
-<sup>3</sup> La commission d’enquête dispose de son propre secrétariat. Les Services du Parlement mettent à sa disposition le personnel dont elle a besoin. La commission peut engager du personnel supplémentaire sur la base de rapports de travail régis par le code des obligations[^185].
+<sup>3</sup> La commission d’enquête dispose de son propre secrétariat. Les Services du Parlement mettent à sa disposition le personnel dont elle a besoin. La commission peut engager du personnel supplémentaire sur la base de rapports de travail régis par le code des obligations[^186].
 
 ###### Art. 165 Procédure
 
@@ -1931,7 +1933,7 @@ Les dispositions suivantes relatives aux relations entre l’Assemblée fédéra
 
 <sup>4</sup> Les personnes interrogées par le chargé d’enquête ont le droit de refuser de répondre aux questions qui leur sont posées ou de remettre certains documents. Dans le cas où elles refusent, elles sont interrogées par la commission d’enquête.
 
-<sup>5</sup> Sauf disposition contraire de la présente loi, les art. 42 à 48 et 51 à 54 de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^186] s’appliquent par analogie à l’administration des preuves.
+<sup>5</sup> Sauf disposition contraire de la présente loi, les art. 42 à 48 et 51 à 54 de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^187] s’appliquent par analogie à l’administration des preuves.
 
 ###### Art. 167 Droits du Conseil fédéral
 
@@ -1961,11 +1963,11 @@ Les dispositions suivantes relatives aux relations entre l’Assemblée fédéra
 
 <sup>2</sup> Après que le rapport a été présenté aux conseils, les dispositions générales relatives à la confidentialité des séances de commission restent applicables.
 
-<sup>3</sup> Le président et le vice-président de la commission d’enquête, ou, s’ils ont quitté le conseil, le président et le vice-président de la délégation des Commissions de gestion, statuent sur les demandes de consultation des dossiers faites pendant les délais de protection prévus aux art. 9 à 12 de la loi du 26 juin 1998 sur l’archivage[^187].
+<sup>3</sup> Le président et le vice-président de la commission d’enquête, ou, s’ils ont quitté le conseil, le président et le vice-président de la délégation des Commissions de gestion, statuent sur les demandes de consultation des dossiers faites pendant les délais de protection prévus aux art. 9 à 12 de la loi du 26 juin 1998 sur l’archivage[^188].
 
 ###### Art. 170 Faux témoignage et faux rapport
 
-<sup>1</sup> Celui qui, étant témoin, aura fait un faux témoignage devant une commission d’enquête ou, étant expert, aura fourni un constat ou un rapport faux sera puni des peines prévues à l’art. 307 du code pénal[^188].
+<sup>1</sup> Celui qui, étant témoin, aura fait un faux témoignage devant une commission d’enquête ou, étant expert, aura fourni un constat ou un rapport faux sera puni des peines prévues à l’art. 307 du code pénal[^189].
 
 <sup>2</sup> Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des documents sera puni des peines prévues à l’art. 292 du code pénal.
 
@@ -1985,7 +1987,7 @@ Les dispositions suivantes relatives aux relations entre l’Assemblée fédéra
 
 ###### Art. 172 Abrogation et modification du droit en vigueur
 
-L’abrogation et la modification du droit en vigueur sont réglées en annexe[^189].
+L’abrogation et la modification du droit en vigueur sont réglées en annexe[^190].
 
 ###### Art. 173 Dispositions transitoires
 
@@ -2007,17 +2009,17 @@ Les objets soumis à délibération qui sont pendants devant l’un des conseils
 
 Les art. 163 à 171 ne sont applicables qu’aux commissions instituées après l’entrée en vigueur de la présente loi.
 
-### 5.[^190] Disposition transitoire concernant l’art. 40a (Commission judiciaire)
+### 5.[^191] Disposition transitoire concernant l’art. 40a (Commission judiciaire)
 
 <sup>1</sup> La commission judiciaire est chargée de la constitution initiale des cours du Tribunal administratif fédéral.
 
 <sup>2</sup> Lors de la constitution des cours, elle tient compte des compétences des juges et de la représentation des langues officielles.
 
-### 6.[^191] Disposition transitoire concernant les art. 86, al. 4, 97, al. 2, et 101, al. 2 et 3 (Initiative populaire)
+### 6.[^192] Disposition transitoire concernant les art. 86, al. 4, 97, al. 2, et 101, al. 2 et 3 (Initiative populaire)
 
 Les modifications apportées aux art. 86, al. 4, 97, al. 2, et 101, al. 2 et 3, s’appliquent aux initiatives populaires pour lesquelles le Conseil fédéral, au moment de l’entrée en vigueur de la modification du 3 octobre 2008, n’a pas encore présenté à l’Assemblée fédérale de projet d’arrêté fédéral concernant l’initiative.
 
-### 7.[^192] Disposition transitoire relative à la modification du 25 septembre 2009 concernant l’art. 105, al. 1<sup>bis</sup> (prorogation du délai imparti pour traiter une initiative populaire)
+### 7.[^193] Disposition transitoire relative à la modification du 25 septembre 2009 concernant l’art. 105, al. 1<sup>bis</sup> (prorogation du délai imparti pour traiter une initiative populaire)
 
 Les initiatives populaires qui sont pendantes à l’entrée en vigueur de la modification du 25 septembre 2009 de la présente loi sont traitées conformément au nouveau droit.
 
@@ -2027,19 +2029,19 @@ Les initiatives populaires qui sont pendantes à l’entrée en vigueur de la mo
 
 <sup>2</sup> La Conférence de coordination fixe la date de l’entrée en vigueur.
 
-<sup>3</sup> Les art. 14, 15 et 61 entrent en vigueur le premier jour de la session qui suit le premier renouvellement intégral du Conseil national intervenant après l’entrée en vigueur de la présente loi[^193]. Simultanément, l’art. 18 de la loi fédérale du 17 décembre 1976 sur les droits politiques[^194] (annexe[^195] ch. II 1) est abrogé.
+<sup>3</sup> Les art. 14, 15 et 61 entrent en vigueur le premier jour de la session qui suit le premier renouvellement intégral du Conseil national intervenant après l’entrée en vigueur de la présente loi[^194]. Simultanément, l’art. 18 de la loi fédérale du 17 décembre 1976 sur les droits politiques[^195] (annexe[^196] ch. II 1) est abrogé.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2003[^196]
+Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2003[^197]
 
-# Disposition transitoire de la modification du 5 octobre 2007[^197]
+# Disposition transitoire de la modification du 5 octobre 2007[^198]
 
 L’art. 122 dans sa version du 5 octobre 2007 ne s’applique qu’aux motions qui n’ont pas encore été adoptées par les deux conseils au moment de l’entrée en vigueur de la présente loi.
 
-# Disposition transitoire relative à la modification du 17 juin 2011[^198]
+# Disposition transitoire relative à la modification du 17 juin 2011[^199]
 
 Les requêtes visant à lever l’immunité, ainsi que les requêtes de nature analogue qui sont pendantes au moment de l’entrée en vigueur de la modification du 17 juin 2011 sont régies par l’ancien droit.
 
-# Disposition transitoire concernant les art. 109, al. 2 et 3<sup>bis</sup>, et 116, al. 3<sup>bis</sup>, selon la modification du 21 juin 2013[^199]
+# Disposition transitoire concernant les art. 109, al. 2 et 3<sup>bis</sup>, et 116, al. 3<sup>bis</sup>, selon la modification du 21 juin 2013[^200]
 
 Les initiatives parlementaires et les initiatives des cantons qui, au moment de l’entrée en vigueur de la présente modification, avaient déjà été transmises à une commission aux fins d’examen préalable sont régies par l’ancien droit.
 
@@ -2053,15 +2055,15 @@ I
 
 Sont abrogés:
 
-- 1. La loi du 26 mars 1934 sur les garanties politiques[^200].
-- 2. Le décret de l’Assemblée fédérale du 15 novembre 1848 concernant le serment à prêter par les autorités supérieures de la Confédération[^201].
-- 3. La loi du 23 mars 1962 sur les rapports entre les conseils[^202]. L’art. 8<sup>septies</sup> reste en vigueur jusqu’à l’entrée en vigueur de l’art. 61 de la loi sur le Parlement (art. 174, al. 3).
+- 1. La loi du 26 mars 1934 sur les garanties politiques[^201].
+- 2. Le décret de l’Assemblée fédérale du 15 novembre 1848 concernant le serment à prêter par les autorités supérieures de la Confédération[^202].
+- 3. La loi du 23 mars 1962 sur les rapports entre les conseils[^203]. L’art. 8<sup>septies</sup> reste en vigueur jusqu’à l’entrée en vigueur de l’art. 61 de la loi sur le Parlement (art. 174, al. 3).
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^203]
+…[^204]
 
 Annexe 2
 
@@ -2069,12 +2071,12 @@ Annexe 2
 
 Les dispositions suivantes prévoient une compétence relative à la gestion d’une crise:
 
-- 1. art. 55 de la loi du 26 juin 1998 sur l’asile[^204],
-- 2. art. 62 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^205],
-- 3. art. 31 à 34 de la loi du 17 juin 2016 sur l’approvisionnement du pays[^206],
-- 4. art. 6 et 7 de la loi du 9 octobre 1986 sur le tarif des douanes[^207],
-- 5. art. 48 de la loi du 30 avril 1997 sur les télécommunications[^208],
-- 6. art. 6 et 7 de la loi du 28 septembre 2012 sur les épidémies[^209].
+- 1. art. 55 de la loi du 26 juin 1998 sur l’asile[^205],
+- 2. art. 62 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^206],
+- 3. art. 31 à 34 de la loi du 17 juin 2016 sur l’approvisionnement du pays[^207],
+- 4. art. 6 et 7 de la loi du 9 octobre 1986 sur le tarif des douanes[^208],
+- 5. art. 48 de la loi du 30 avril 1997 sur les télécommunications[^209],
+- 6. art. 6 et 7 de la loi du 28 septembre 2012 sur les épidémies[^210].
 
 [^1]: RS 101
 [^2]: FF 2001 3298
@@ -2245,43 +2247,44 @@ Les dispositions suivantes prévoient une compétence relative à la gestion d�
 [^167]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en vigueur depuis le 1er déc. 2007 (RO 2007 5231; FF 2006 1803 1825).
 [^168]: RS 172.010
 [^169]: Introduit par le ch. I 1 de la LF du 17 déc. 2010 relative à la participation de l’Ass. féd. au pilotage des entités devenues autonomes, en vigueur depuis le 1er janv. 2012 (RO 2011 5859;FF 2010 3057 3095).
-[^170]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
-[^171]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 4 déc. 2023 (RO 2023 483; FF 2022 301, 433).
-[^172]: Nouvelle teneur selon l’annexe ch. III 1 de la L du 26 sept. 2014 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
-[^173]: Introduit par le ch. I 2 de la LF du 8 oct. 2004 sur l’application à titre provisoire de traités internationaux (RO 2005 1245; FF 2004 703 939). Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
-[^174]: Introduit par le ch. I 1 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
-[^175]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
-[^176]: RS 273
-[^177]: RS 312.0
-[^178]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
+[^170]: Introduit par le ch. I de la LF du 22 déc. 2023 (Rapport de planification), en vigueur depuis le 1er juin 2024 (RO 2024 200; FF 2023 1081, 1482).
+[^171]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
+[^172]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 4 déc. 2023 (RO 2023 483; FF 2022 301, 433).
+[^173]: Nouvelle teneur selon l’annexe ch. III 1 de la L du 26 sept. 2014 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+[^174]: Introduit par le ch. I 2 de la LF du 8 oct. 2004 sur l’application à titre provisoire de traités internationaux (RO 2005 1245; FF 2004 703 939). Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
+[^175]: Introduit par le ch. I 1 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
+[^176]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
+[^177]: RS 273
+[^178]: RS 312.0
 [^179]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
-[^180]: Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er mai 2005 (RO 2005 4793; FF 2004 1347 1355).
-[^181]: RS 273
+[^180]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537; FF 2011 1727 1749).
+[^181]: Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er mai 2005 (RO 2005 4793; FF 2004 1347 1355).
 [^182]: RS 273
-[^183]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^184]: Introduit par l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^185]: RS 220
-[^186]: RS 273
-[^187]: RS 152.1
-[^188]: RS 311.0
-[^189]: Actuellement: annexe 1.
-[^190]: Introduit par l’art. 5 ch. 1 de la LF du 18 mars 2005 concernant la mise en place du TAF, avec effet du 1er oct. 2005 au 31 déc. 2006 (RO 2005 4603; FF 2004 4481).
-[^191]: Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-[^192]: Introduit par le ch. II de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
-[^193]: Premier jour de la session d’hiver 2007, le 3 déc. 2007.
-[^194]: RS 161.1
-[^195]: Actuellement: annexe 1.
-[^196]: A de la Conférence de coordination de l’Ass. féd. du 16 sept. 2002
-[^197]: RO 2008 2113; FF 2007 1379 2025
-[^198]: RO 2011 4627; FF 2010 6719 6759
-[^199]: RO 2013 3687; FF 2011 6261 6297
-[^200]: [RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe ch. 1 414, 2003 2133 annexe ch. 3]
-[^201]: [RS 1 433]
-[^202]: [RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642, 1992 2344, 2000 273]
-[^203]: Les mod. peuvent être consultées au RO 2003 3543.
-[^204]: RS 142.31
-[^205]: RS 281.1
-[^206]: RS 531
-[^207]: RS 632.10
-[^208]: RS 784.10
-[^209]: RS 818.101
+[^183]: RS 273
+[^184]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^185]: Introduit par l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^186]: RS 220
+[^187]: RS 273
+[^188]: RS 152.1
+[^189]: RS 311.0
+[^190]: Actuellement: annexe 1.
+[^191]: Introduit par l’art. 5 ch. 1 de la LF du 18 mars 2005 concernant la mise en place du TAF, avec effet du 1er oct. 2005 au 31 déc. 2006 (RO 2005 4603; FF 2004 4481).
+[^192]: Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
+[^193]: Introduit par le ch. II de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
+[^194]: Premier jour de la session d’hiver 2007, le 3 déc. 2007.
+[^195]: RS 161.1
+[^196]: Actuellement: annexe 1.
+[^197]: A de la Conférence de coordination de l’Ass. féd. du 16 sept. 2002
+[^198]: RO 2008 2113; FF 2007 1379 2025
+[^199]: RO 2011 4627; FF 2010 6719 6759
+[^200]: RO 2013 3687; FF 2011 6261 6297
+[^201]: [RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe ch. 1 414, 2003 2133 annexe ch. 3]
+[^202]: [RS 1 433]
+[^203]: [RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642, 1992 2344, 2000 273]
+[^204]: Les mod. peuvent être consultées au RO 2003 3543.
+[^205]: RS 142.31
+[^206]: RS 281.1
+[^207]: RS 531
+[^208]: RS 632.10
+[^209]: RS 784.10
+[^210]: RS 818.101

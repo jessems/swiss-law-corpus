@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240101-de-xml-14.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bundesversammlung
 
 (Parlamentsgesetz, ParlG)
 
-vom 13. Dezember 2002 (Stand am 1. Januar 2024)
+vom 13. Dezember 2002 (Stand am 1. Juni 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1709,6 +1709,8 @@ Die Ratsreglemente können vorsehen, dass:
 
 <sup>3bis</sup> Er berichtet der Bundesversammlung periodisch über die Erreichung der strategischen Ziele, die für die verselbstständigten Einheiten nach Artikel 8 Absatz 5 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^163] festgelegt worden sind.[^164]
 
+<sup>3ter</sup> Nach Vorliegen des Legislativvorschlages der Europäischen Kommission zum mehrjährigen Finanzrahmen der Europäischen Union unterbreitet er der Bundesversammlung einen Planungsbericht über alle von ihm beabsichtigten Assoziierungen an die Programme und Agenturen der Europäischen Union in den Bereichen ausserhalb des Binnenmarktzugangs.[^165]
+
 <sup>4</sup> Die Bundesversammlung kann zu weiteren wichtigen Planungen und Berichten Grundsatz- und Planungsbeschlüsse in der Form des einfachen Bundesbeschlusses oder des Bundesbeschlusses fassen.
 
 ###### Art. 149 Überweisung von Botschaften und Berichten des Bundesrates
@@ -1734,7 +1736,7 @@ Die Kommissionen und die von ihnen eingesetzten Subkommissionen sind zur Erfüll
 Sie haben keinen Anspruch auf Informationen:
 
 - a. aus den Mitberichtsverfahren und den Verhandlungen der Bundesratssitzungen;
-- b. die im Interesse des Staatsschutzes oder der Nachrichtendienste als geheim klassifiziert sind oder deren Kenntnisnahme durch Unberechtigte den Landesinteressen einen schweren Schaden zufügen kann.[^165]
+- b. die im Interesse des Staatsschutzes oder der Nachrichtendienste als geheim klassifiziert sind oder deren Kenntnisnahme durch Unberechtigte den Landesinteressen einen schweren Schaden zufügen kann.[^166]
 
 <sup>3</sup> Sie treffen geeignete Vorkehren für den Geheimnisschutz. Sie können insbesondere vorsehen, dass Informationen, die dem Amtsgeheimnis gemäss Artikel 8 unterstehen, nur einer Subkommission zukommen.
 
@@ -1752,7 +1754,7 @@ Sie haben keinen Anspruch auf Informationen:
 
 <sup>2</sup> Ist eine Verordnung unmittelbar im Anschluss an einen Erlass der Bundesversammlung zu ändern oder zu erlassen, so beschliesst die Kommission bei der Gesamtabstimmung über den Erlassentwurf, ob sie konsultiert werden will.
 
-<sup>2bis</sup> Der Bundesrat konsultiert die zuständigen Kommissionen zu den Entwürfen für Verordnungen und Verordnungsänderungen, die er gestützt auf Artikel 185 Absatz 3 der Bundesverfassung oder gestützt auf eine gesetzliche Ermächtigung zur Bewältigung einer Krise nach Anhang 2 erlässt. Enthält der Entwurf als «vertraulich» oder «geheim» klassifizierte Informationen, so informiert er stattdessen die Finanzdelegation und die Geschäftsprüfungsdelegation.[^166]
+<sup>2bis</sup> Der Bundesrat konsultiert die zuständigen Kommissionen zu den Entwürfen für Verordnungen und Verordnungsänderungen, die er gestützt auf Artikel 185 Absatz 3 der Bundesverfassung oder gestützt auf eine gesetzliche Ermächtigung zur Bewältigung einer Krise nach Anhang 2 erlässt. Enthält der Entwurf als «vertraulich» oder «geheim» klassifizierte Informationen, so informiert er stattdessen die Finanzdelegation und die Geschäftsprüfungsdelegation.[^167]
 
 <sup>3</sup> Der Bundesrat setzt die Bundesversammlung von der Vorbereitung von Verordnungen in Kenntnis.
 
@@ -1762,28 +1764,28 @@ Sie haben keinen Anspruch auf Informationen:
 
 <sup>2</sup> Der Bundesrat informiert die Ratspräsidien und die für die Aussenpolitik zuständigen Kommissionen regelmässig, frühzeitig und umfassend über wichtige aussenpolitische Entwicklungen. Die für die Aussenpolitik zuständigen Kommissionen leiten diese Informationen an andere zuständige Kommissionen weiter.
 
-<sup>3</sup> Der Bundesrat konsultiert die für die Aussenpolitik zuständigen Kommissionen zu wesentlichen Vorhaben, zu geplanten Änderungen im Bestand der diplomatischen und konsularischen Vertretungen der Schweiz im Ausland sowie zu den Richt- und Leitlinien zum Mandat für bedeutende internationale Verhandlungen, bevor er dieses festlegt oder abändert. Er informiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben und über den Fortgang der Verhandlungen.[^167]
+<sup>3</sup> Der Bundesrat konsultiert die für die Aussenpolitik zuständigen Kommissionen zu wesentlichen Vorhaben, zu geplanten Änderungen im Bestand der diplomatischen und konsularischen Vertretungen der Schweiz im Ausland sowie zu den Richt- und Leitlinien zum Mandat für bedeutende internationale Verhandlungen, bevor er dieses festlegt oder abändert. Er informiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben und über den Fortgang der Verhandlungen.[^168]
 
 <sup>3bis</sup>
 
 Der Bundesrat konsultiert die zuständigen Kommissionen, bevor er:
 
 - a. einen völkerrechtlichen Vertrag vorläufig anwendet, dessen Abschluss oder Änderung durch die Bundesversammlung genehmigt werden muss; oder
-- b. einen völkerrechtlichen Vertrag dringlich kündigt, wenn die Kündigung durch die Bundesversammlung genehmigt werden müsste.[^168]
+- b. einen völkerrechtlichen Vertrag dringlich kündigt, wenn die Kündigung durch die Bundesversammlung genehmigt werden müsste.[^169]
 
-<sup>3ter</sup> Sprechen sich die zuständigen Kommissionen beider Räte gegen die vorläufige Anwendung oder die dringliche Kündigung aus, so verzichtet der Bundesrat darauf.[^169]
+<sup>3ter</sup> Sprechen sich die zuständigen Kommissionen beider Räte gegen die vorläufige Anwendung oder die dringliche Kündigung aus, so verzichtet der Bundesrat darauf.[^170]
 
 <sup>4</sup> Der Bundesrat konsultiert in dringlichen Fällen die Präsidentinnen oder die Präsidenten der für die Aussenpolitik zuständigen Kommissionen. Diese informieren umgehend ihre Kommissionen.
 
 <sup>5</sup> Die für die Aussenpolitik zuständigen Kommissionen oder andere zuständige Kommissionen können vom Bundesrat verlangen, dass er sie informiert oder konsultiert.
 
-###### Art. 153[^170] Informationsrechte der Aufsichtskommissionen
+###### Art. 153[^171] Informationsrechte der Aufsichtskommissionen
 
 <sup>1</sup> Die Aufsichtskommissionen haben neben den Informationsrechten nach Artikel 150 das Recht, mit allen Behörden, Amtsstellen und übrigen Trägern von Aufgaben des Bundes direkt zu verkehren und von ihnen in Anwendung von Artikel 156 zweckdienliche Auskünfte und Unterlagen zu erhalten. Sie können einzelne Sachverhaltsabklärungen ihrem Sekretariat übertragen.
 
-<sup>2</sup> Sie können von Personen und Amtsstellen ausserhalb der Bundesverwaltung Auskünfte einholen und Unterlagen erhalten, sofern es für die Wahrnehmung der Oberaufsicht notwendig ist. Soweit Personen ausserhalb der Bundesverwaltung früher im Dienste des Bundes gestanden sind, bleibt Artikel 156 für sie anwendbar. Das Recht zur Zeugnisverweigerung nach Artikel 42 des Bundesgesetzes vom 4. Dezember 1947[^171] über den Bundeszivilprozess ist sinngemäss anwendbar.
+<sup>2</sup> Sie können von Personen und Amtsstellen ausserhalb der Bundesverwaltung Auskünfte einholen und Unterlagen erhalten, sofern es für die Wahrnehmung der Oberaufsicht notwendig ist. Soweit Personen ausserhalb der Bundesverwaltung früher im Dienste des Bundes gestanden sind, bleibt Artikel 156 für sie anwendbar. Das Recht zur Zeugnisverweigerung nach Artikel 42 des Bundesgesetzes vom 4. Dezember 1947[^172] über den Bundeszivilprozess ist sinngemäss anwendbar.
 
-<sup>3</sup> Sie können auskunftspflichtige Personen durch Verfügung der Kommissionspräsidentin oder des Kommissionspräsidenten in sinngemässer Anwendung der Artikel 49, 50 und 201–209 der Strafprozessordnung[^172] vorladen und im Fall eines unbegründeten Fernbleibens durch Polizeiorgane des Bundes und der Kantone vorführen lassen.
+<sup>3</sup> Sie können auskunftspflichtige Personen durch Verfügung der Kommissionspräsidentin oder des Kommissionspräsidenten in sinngemässer Anwendung der Artikel 49, 50 und 201–209 der Strafprozessordnung[^173] vorladen und im Fall eines unbegründeten Fernbleibens durch Polizeiorgane des Bundes und der Kantone vorführen lassen.
 
 <sup>4</sup> Gegen die Verfügungen über Vorladungen und Vorführungen kann innert zehn Tagen bei der Präsidentin oder beim Präsidenten desjenigen Rates Einsprache erhoben werden, dem die verfügende Kommissionspräsidentin beziehungsweise der verfügende Kommissionspräsident angehört. Die Einsprache hat keine aufschiebende Wirkung. Stellt die Ratspräsidentin oder der Ratspräsident fest, dass die Verfügung rechtswidrig oder unverhältnismässig ist, kann sie oder er der Einsprecherin oder dem Einsprecher eine Genugtuung zusprechen. Der Einspracheentscheid ist endgültig.
 
@@ -1810,11 +1812,11 @@ Die Delegationen der Aufsichtskommissionen haben zur Erfüllung ihrer Aufgaben n
   auf Herausgabe von:
   - 1. Protokollen der Bundesratssitzungen,
   - 2. Unterlagen, die im Interesse des Staatsschutzes oder der Nachrichtendienste als geheim klassifiziert sind oder deren Kenntnisnahme durch Unberechtigte den Landesinteressen einen schweren Schaden zufügen kann;
-- b. Personen als Zeuginnen oder Zeugen einzuvernehmen; für die Vorladung und die Vorführung gilt Artikel 153 Absätze 3 und 4 sinngemäss.[^173]
+- b. Personen als Zeuginnen oder Zeugen einzuvernehmen; für die Vorladung und die Vorführung gilt Artikel 153 Absätze 3 und 4 sinngemäss.[^174]
 
-<sup>3</sup> Die Finanzdelegation und die Geschäftsprüfungsdelegation erhalten laufend sämtliche Beschlüsse des Bundesrates einschliesslich der Anträge und der Mitberichte. Sie legen gemeinsam die Einzelheiten der Zustellung, der Einsichtnahme und der Aufbewahrung fest.[^174]
+<sup>3</sup> Die Finanzdelegation und die Geschäftsprüfungsdelegation erhalten laufend sämtliche Beschlüsse des Bundesrates einschliesslich der Anträge und der Mitberichte. Sie legen gemeinsam die Einzelheiten der Zustellung, der Einsichtnahme und der Aufbewahrung fest.[^175]
 
-###### Art. 154a[^175] Wirkungen von Untersuchungen der Geschäftsprüfungsdelegation auf andere Verfahren und Abklärungen
+###### Art. 154a[^176] Wirkungen von Untersuchungen der Geschäftsprüfungsdelegation auf andere Verfahren und Abklärungen
 
 <sup>1</sup> Disziplinaruntersuchungen oder Administrativuntersuchungen des Bundes, die Sachverhalte oder Personen betreffen, welche Gegenstand einer Untersuchung durch die Geschäftsprüfungsdelegation sind, dürfen nur mit Ermächtigung der Geschäftsprüfungsdelegation angehoben oder weitergeführt werden.
 
@@ -1832,7 +1834,7 @@ Die Delegationen der Aufsichtskommissionen haben zur Erfüllung ihrer Aufgaben n
 
 <sup>3</sup> Eine Person, gegen die sich eine Untersuchung ganz oder vorwiegend richtet, darf nur als Auskunftsperson befragt werden.
 
-<sup>4</sup> Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunftspersonen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947<sup>[^176]</sup> über den Bundeszivilprozess.
+<sup>4</sup> Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunftspersonen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947<sup>[^177]</sup> über den Bundeszivilprozess.
 
 <sup>5</sup> Für die Protokollierung wird die Befragung von Personen auf einem Tonträger aufgenommen. Die Protokolle werden den befragten Personen zur Unterzeichnung vorgelegt.
 
@@ -1842,7 +1844,7 @@ Die Delegationen der Aufsichtskommissionen haben zur Erfüllung ihrer Aufgaben n
 
 <sup>1</sup> Personen im Dienst des Bundes sind verpflichtet, vollständig und wahrheitsgemäss Auskunft zu erteilen sowie alle zweckdienlichen Unterlagen zu nennen.
 
-<sup>2</sup> Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947[^177] über den Bundeszivilprozess ist sinngemäss anwendbar.
+<sup>2</sup> Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947[^178] über den Bundeszivilprozess ist sinngemäss anwendbar.
 
 <sup>3</sup> Personen im Dienst des Bundes darf auf Grund ihrer wahrheitsgemässen Äusserungen gegenüber einer Kommission keinerlei Nachteil erwachsen. Infolge von Aussagen gegenüber einer Kommission darf gegen sie nur nach Anhörung der betreffenden Kommission ein Verfahren eröffnet werden.
 
@@ -1880,7 +1882,7 @@ Die betroffene Behörde erhält Gelegenheit zur Stellungnahme, bevor eine Aufsic
 
 Die Bundeskanzlerin oder der Bundeskanzler vertritt die Geschäfte der Bundeskanzlei in den Räten und in den Kommissionen.
 
-# 8. Titel: Verkehr zwischen der Bundesversammlung und den eidgenössischen Gerichten sowie der Aufsichtsbehörde über die Bundesanwaltschaft[^178]
+# 8. Titel: Verkehr zwischen der Bundesversammlung und den eidgenössischen Gerichten sowie der Aufsichtsbehörde über die Bundesanwaltschaft[^179]
 
 ###### Art. 162
 
@@ -1899,7 +1901,7 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 <sup>4</sup> Die Kommissionen geben den eidgenössischen Gerichten Gelegenheit zur Stellungnahme, wenn von ihnen vorberatene Erlassentwürfe die Zuständigkeiten, die Organisation oder die Verwaltung der eidgenössischen Gerichte betreffen.
 
-<sup>5</sup> Die Absätze 1–4 gelten für die Aufsichtsbehörde über die Bundesanwaltschaft sinngemäss.[^179]
+<sup>5</sup> Die Absätze 1–4 gelten für die Aufsichtsbehörde über die Bundesanwaltschaft sinngemäss.[^180]
 
 # 9. Titel: Parlamentarische Untersuchungskommission
 
@@ -1935,7 +1937,7 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 <sup>4</sup> Die durch Untersuchungsbeauftragte befragten Personen haben das Recht, die Aussage sowie die Übergabe von Unterlagen zu verweigern. In diesem Fall werden die Personen von der Untersuchungskommission befragt.
 
-<sup>5</sup> Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgesetzes vom 4. Dezember 1947[^180] über den Bundeszivilprozess sinngemäss Anwendung, soweit dieses Gesetz nichts anderes regelt.
+<sup>5</sup> Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgesetzes vom 4. Dezember 1947[^181] über den Bundeszivilprozess sinngemäss Anwendung, soweit dieses Gesetz nichts anderes regelt.
 
 ###### Art. 167 Stellung des Bundesrates
 
@@ -1965,11 +1967,11 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 <sup>2</sup> Nach der Berichterstattung gelten die allgemeinen Bestimmungen über die Vertraulichkeit der Kommissionssitzungen.
 
-<sup>3</sup> Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des Archivierungsgesetzes vom 26. Juni 1998[^181] entscheiden die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungskommission oder nach deren Ausscheiden aus dem Rat die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
+<sup>3</sup> Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des Archivierungsgesetzes vom 26. Juni 1998[^182] entscheiden die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungskommission oder nach deren Ausscheiden aus dem Rat die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
 
 ###### Art. 170 Falsches Zeugnis, falsches Gutachten
 
-<sup>1</sup> Wer im Verfahren vor der Untersuchungskommission als Zeugin oder Zeuge zur Sache falsch aussagt oder als Sachverständige oder Sachverständiger einen falschen Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches[^182] bestraft.
+<sup>1</sup> Wer im Verfahren vor der Untersuchungskommission als Zeugin oder Zeuge zur Sache falsch aussagt oder als Sachverständige oder Sachverständiger einen falschen Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches[^183] bestraft.
 
 <sup>2</sup> Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von Unterlagen verweigert, wird nach Artikel 292 des Strafgesetzbuches bestraft.
 
@@ -1981,7 +1983,7 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 <sup>2</sup> Die Einsetzung einer Untersuchungskommission hindert die Durchführung von zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und Gerichtsverfahren in Strafsachen nicht.
 
-<sup>3</sup> Disziplinaruntersuchungen[^183] oder Administrativuntersuchungen des Bundes, die Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen, bis die Untersuchungskommission die Fortsetzung bewilligt.
+<sup>3</sup> Disziplinaruntersuchungen[^184] oder Administrativuntersuchungen des Bundes, die Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen, bis die Untersuchungskommission die Fortsetzung bewilligt.
 
 <sup>4</sup> Ist streitig, ob die Ermächtigung erforderlich ist, so entscheidet darüber die Untersuchungskommission. Ist die Untersuchungskommission aufgelöst, so entscheiden die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
 
@@ -1989,7 +1991,7 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 ###### Art. 172 Aufhebung und Änderung bisherigen Rechts
 
-Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang[^184] geregelt.
+Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang[^185] geregelt.
 
 ###### Art. 173 Übergangsbestimmungen
 
@@ -2011,17 +2013,17 @@ Für Beratungsgegenstände, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 
 Die Artikel 163–171 werden auf die parlamentarischen Untersuchungskommissionen angewendet, die nach Inkrafttreten des Gesetzes eingesetzt werden.
 
-### 5.[^185] Übergangsbestimmung zu Art. 40a (Gerichtskommission)
+### 5.[^186] Übergangsbestimmung zu Art. 40a (Gerichtskommission)
 
 <sup>1</sup> Die Gerichtskommission ist zuständig für die erstmalige Bestellung der Abteilungen des Bundesverwaltungsgerichts.
 
 <sup>2</sup> Bei der Bestellung sind die fachlichen Kenntnisse der Richter und Richterinnen sowie die Amtssprachen angemessen zu berücksichtigen.
 
-### 6.[^186] Übergangsbestimmung zu Art. 86 Abs. 4, 97 Abs. 2 und 101 Abs. 2 und 3 <br>(Volksinitiativen)
+### 6.[^187] Übergangsbestimmung zu Art. 86 Abs. 4, 97 Abs. 2 und 101 Abs. 2 und 3 <br>(Volksinitiativen)
 
 Die Änderungen der Artikel 86 Absatz 4, 97 Absatz 2 und 101 Absätze 2 und 3 gelten für Volksinitiativen, zu welchen der Bundesrat zum Zeitpunkt des Inkrafttretens der Änderung vom 3. Oktober 2008 dieses Gesetzes der Bundesversammlung noch keinen Entwurf eines Bundesbeschlusses über die Volksinitiative unterbreitet hat.
 
-### 7.[^187] Übergangsbestimmung zu Art. 105 Abs. 1<sup>bis</sup> gemäss Änderung vom <br>25. September 2009 (Verlängerung der Behandlungsfrist für eine Volksinitiative)
+### 7.[^188] Übergangsbestimmung zu Art. 105 Abs. 1<sup>bis</sup> gemäss Änderung vom <br>25. September 2009 (Verlängerung der Behandlungsfrist für eine Volksinitiative)
 
 Für eidgenössische Volksinitiativen, die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2009 dieses Gesetzes hängig sind, gilt das neue Recht.
 
@@ -2031,19 +2033,19 @@ Für eidgenössische Volksinitiativen, die im Zeitpunkt des Inkrafttretens der �
 
 <sup>2</sup> Die Koordinationskonferenz bestimmt das Inkrafttreten.
 
-<sup>3</sup> Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in Kraft.[^188] Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom 17. Dezember 1976[^189] über die politischen Rechte (Anhang[^190] Ziff. II 1) aufgehoben.
+<sup>3</sup> Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in Kraft.[^189] Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom 17. Dezember 1976[^190] über die politischen Rechte (Anhang[^191] Ziff. II 1) aufgehoben.
 
-Datum des Inkrafttretens: 1. Dezember 2003[^191]
+Datum des Inkrafttretens: 1. Dezember 2003[^192]
 
-# Übergangsbestimmung der Änderung vom 5. Oktober 2007[^192]
+# Übergangsbestimmung der Änderung vom 5. Oktober 2007[^193]
 
 Artikel 122 gilt in der neuen Fassung vom 5. Oktober 2007 für Motionen, welche zum Zeitpunkt des Inkrafttretens dieser Änderung noch nicht von beiden Räten angenommen worden sind.
 
-# Übergangsbestimmung zur Änderung vom 17. Juni 2011[^193]
+# Übergangsbestimmung zur Änderung vom 17. Juni 2011[^194]
 
 Für die Behandlung von Gesuchen um die Aufhebung der Immunität und von ähnlichen Gesuchen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 17. Juni 2011 dieses Gesetzes hängig sind, gilt das bisherige Recht.
 
-# Übergangsbestimmung zu den Artikeln 109 Absätze 2 und 3<sup>bis</sup> und 116 Absatz 3<sup>bis</sup> gemäss der Änderung vom 21. Juni 2013[^194]
+# Übergangsbestimmung zu den Artikeln 109 Absätze 2 und 3<sup>bis</sup> und 116 Absatz 3<sup>bis</sup> gemäss der Änderung vom 21. Juni 2013[^195]
 
 Für parlamentarische Initiativen und Standesinitiativen, die zum Zeitpunkt des Inkrafttretens dieser Änderung bereits einer Kommission zur Vorberatung zugewiesen worden sind, gilt das bisherige Recht.
 
@@ -2057,9 +2059,9 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Garantiegesetz vom 26. März 1934[^195]
-- 2. Dekret der Bundesversammlung vom 15. November 1848[^196] betreffend den von den obersten Bundesbehörden zu leistenden Amtseid
-- 3. Geschäftsverkehrsgesetz vom 23. März 1962[^197]. Artikel 8<sup>septies</sup> bleibt in Kraft, bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174 Abs. 3).
+- 1. Garantiegesetz vom 26. März 1934[^196]
+- 2. Dekret der Bundesversammlung vom 15. November 1848[^197] betreffend den von den obersten Bundesbehörden zu leistenden Amtseid
+- 3. Geschäftsverkehrsgesetz vom 23. März 1962[^198]. Artikel 8<sup>septies</sup> bleibt in Kraft, bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174 Abs. 3).
 
 II
 
@@ -2071,213 +2073,214 @@ Anhang 2
 
 In den nachfolgenden Bestimmungen sind gesetzliche Ermächtigungen zur Bewältigung einer Krise enthalten:
 
-- 1. Artikel 55 des Asylgesetzes vom 26. Juni 1998[^198],
-- 2. Artikel 62 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^199],
-- 3. Artikel 31–34 des Landesversorgungsgesetzes vom 17. Juni 2016[^200],
-- 4. Artikel 6 und 7 des Zolltarifgesetzes vom 9. Oktober 1986[^201],
-- 5. Artikel 48 des Fernmeldegesetzes vom 30. April 1997[^202],
-- 6. Artikel 6 und 7 des Epidemiengesetzes vom 28. September 2012[^203].
+- 1. Artikel 55 des Asylgesetzes vom 26. Juni 1998[^199],
+- 2. Artikel 62 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^200],
+- 3. Artikel 31–34 des Landesversorgungsgesetzes vom 17. Juni 2016[^201],
+- 4. Artikel 6 und 7 des Zolltarifgesetzes vom 9. Oktober 1986[^202],
+- 5. Artikel 48 des Fernmeldegesetzes vom 30. April 1997[^203],
+- 6. Artikel 6 und 7 des Epidemiengesetzes vom 28. September 2012[^204].
 
 [^1]: SR 101
 [^2]: BBl 2001 3467
 [^3]: BBl 2001 5428
-[^4]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^4]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^5]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^6]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^7]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^8]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
+[^6]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^7]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^8]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
 [^9]: SR 171.21
-[^10]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session) (AS 2020 5375; BBl 2020 9271 9283). Fassung gemäss Ziff. III 1 des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515), verlängert bis zum 30. Juni 2024 durch Anhang Ziff. 1 des BG vom 16. Dez. 2022 (AS 2022 817; BBl 2022 1549).
-[^11]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session), in Kraft vom 11. Dez. 2020 bis längstens zum 1. Okt. 2021 (AS 2020 5375; BBl 2020 9271 9283).
-[^12]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^13]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^14]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797 6865).
+[^10]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session) (AS 2020 5375; BBl 2020 9271, 9283). Fassung gemäss Ziff. III 1 des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515), verlängert bis zum 30. Juni 2024 durch Anhang Ziff. 1 des BG vom 16. Dez. 2022 (AS 2022 817; BBl 2022 1549).
+[^11]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session), in Kraft vom 11. Dez. 2020 bis längstens zum 1. Okt. 2021 (AS 2020 5375; BBl 2020 9271, 9283).
+[^12]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^13]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^14]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
 [^15]: SR 311.0
-[^16]: Eingefügt gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
+[^16]: Eingefügt gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
 [^17]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^18]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^19]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^20]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^21]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^18]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^19]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^20]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^21]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
 [^22]: SR 311.0
-[^23]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^24]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^23]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^24]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
 [^25]: Fassung gemäss Anhang 1 Ziff. 1 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^26]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^27]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^28]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^29]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene Änderungen), in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^26]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^27]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^28]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^29]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene Änderungen), in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^30]: SR 170.32
 [^31]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^32]: SR 172.010
-[^33]: Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^34]: Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^33]: Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^34]: Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
 [^35]: Fassung gemäss Art. 65 Ziff. 1 des Finanzhaushaltsgesetzes vom 7. Okt. 2005, in Kraft seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
 [^36]: Eingefügt durch Art. 65 Ziff. 1 des Finanzhaushaltsgesetzes vom 7. Okt. 2005, in Kraft seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
 [^37]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^38]: SR 614.0
 [^39]: Fassung des zweiten Satzes gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^40]: SR 172.010
-[^41]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Mitwirkung der Bundesversammlung bei der Steuerung der verselbstständigten Einheiten, in Kraft seit 1. Jan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
-[^42]: Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Mitwirkung der Bundesversammlung bei der Steuerung der verselbstständigten Einheiten, in Kraft seit 1. Jan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
+[^41]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2010 über die Mitwirkung der Bundesversammlung bei der Steuerung der verselbstständigten Einheiten, in Kraft seit 1. Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
+[^42]: Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Mitwirkung der Bundesversammlung bei der Steuerung der verselbstständigten Einheiten, in Kraft seit 1. Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
 [^43]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^44]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^45]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^45]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^46]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), mit Wirkung seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^47]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^47]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^48]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^49]: Eingefügt durch Ziff. II des BG vom 13. Dez. 2002, in Kraft seit 1. Aug. 2003 (AS 2003 2119; BBl 2001 4202, 2002 1181).
+[^49]: Eingefügt durch Ziff. II des BG vom 13. Dez. 2002, in Kraft seit 1. Aug. 2003 (AS 2003 2119; BBl 2001 4202; 2002 1181).
 [^50]: Eingefügt durch Anhang 1 Ziff. II 12 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^51]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^52]: Fassung gemäss Anhang 1 Ziff. II 12 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^53]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^54]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^55]: Fassung gemäss Anhang 1 Ziff. II 12 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^56]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^57]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^56]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^57]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^58]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^59]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^60]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^61]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^62]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^63]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^60]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^61]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^62]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^63]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^64]: Eingefügt durch Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Juli 2015 (AS 2015 1583; BBl 2014 767).
-[^65]: Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563 2803).
+[^65]: Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563, 2803).
 [^66]: SR 614.0
-[^67]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^68]: Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563 2803).
-[^69]: Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563 2803).
-[^70]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^71]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^72]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^73]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^67]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^68]: Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^69]: Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^70]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^71]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^72]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^73]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^74]: SR 171.21
-[^75]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Zeitgemässe Informations- und Dokumentationsangebote des Parlamentes), in Kraft seit 26. Nov. 2018 (AS 2018 3547; BBl 2017 6877 6889).
-[^76]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft vom 2. Okt. 2021 bis zum 31. Dez. 2022 (AS 2021 588; BBl 2021 2181 2183).
+[^75]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Zeitgemässe Informations- und Dokumentationsangebote des Parlamentes), in Kraft seit 26. Nov. 2018 (AS 2018 3547; BBl 2017 6877, 6889).
+[^76]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft vom 2. Okt. 2021 bis zum 31. Dez. 2022 (AS 2021 588; BBl 2021 2181, 2183).
 [^77]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^78]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^79]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^80]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^81]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^82]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^83]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^84]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^85]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^86]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^87]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^88]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^89]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^90]: Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^91]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^78]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^79]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^80]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^81]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^82]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^83]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^84]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^85]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^86]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^87]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^88]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^89]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^90]: Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^91]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
 [^92]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
 [^93]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^94]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^95]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^96]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^97]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^98]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^99]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^100]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^101]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^102]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative) (AS 2010 271; BBl 2009 3591 3609). Aufgehoben durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^103]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^104]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^105]: Vierter Satz eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^106]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^107]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^108]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^94]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^95]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^96]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^97]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^98]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^99]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^100]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^101]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^102]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative) (AS 2010 271; BBl 2009 3591, 3609). Aufgehoben durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^103]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^104]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^105]: Vierter Satz eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^106]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^107]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^108]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^109]: Die Berichtigung der RedK der BVers vom 17. Febr. 2016, veröffentlicht am 1. März 2016, betrifft nur den italienischen Text (AS 2016 657).
-[^110]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^110]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^111]: SR 172.061
 [^112]: Fassung gemäss Art. 12 Ziff. 1 des Vernehmlassungsgesetzes vom 18. März 2005, in Kraft seit 1. Sept. 2005 (AS 2005 4099; BBl 2004 533).
-[^113]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^113]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^114]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^115]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^116]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^117]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^118]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^119]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^115]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^116]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^117]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^118]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^119]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^120]: Die Berichtigung der RedK der BVers vom 15. Febr. 2018, veröffentlicht am 27. Febr. 2018, betrifft nur den französischen Text (AS 2018 935).
-[^121]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^122]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^123]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^124]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^125]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^121]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^122]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^123]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^124]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^125]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^126]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^127]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^128]: Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Differenzbereinigungsverfahren bei Motionen), in Kraft seit 1. Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
 [^129]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Differenzbereinigungsverfahren bei Motionen), in Kraft seit 1. Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
-[^130]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 (Verbindliche Wirkung der Motion), in Kraft seit 26. Mai 2008 (AS 2008 2113; BBl 2007 1457 2149). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^130]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 (Verbindliche Wirkung der Motion), in Kraft seit 26. Mai 2008 (AS 2008 2113; BBl 2007 1457, 2149). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 [^131]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^132]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^133]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^134]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^135]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^136]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^137]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^138]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^139]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^134]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^135]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^136]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^137]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^138]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^139]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^140]: Eingefügt durch Ziff. II des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-[^141]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^142]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^143]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^144]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^145]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^146]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^147]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^148]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^149]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^150]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^151]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^152]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^141]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^142]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^143]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^144]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^145]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^146]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^147]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^148]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^149]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^150]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^151]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^152]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^153]: Fassung gemäss Art. 65 Ziff. 1 des Finanzhaushaltsgesetzes vom 7. Okt. 2005, in Kraft seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
 [^154]: Fassung gemäss Anhang 1 Ziff. II 12 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^155]: Dritter Satz eingefügt gemäss Anhang 1 Ziff. II 12 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^156]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^157]: Eingefügt durch Art. 65 Ziff. 1 des Finanzhaushaltsgesetzes vom 7. Okt. 2005, in Kraft seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
 [^158]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^159]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^160]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Geschäftsbericht des Bundesrates), in Kraft seit 1. März 2009 (AS 2009 697; BBl 2008 1095 1105).
-[^161]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^162]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^159]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^160]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Geschäftsbericht des Bundesrates), in Kraft seit 1. März 2009 (AS 2009 697; BBl 2008 1095, 1105).
+[^161]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^162]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
 [^163]: SR 172.010
-[^164]: Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Mitwirkung der Bundesversammlung bei der Steuerung der verselbstständigten Einheiten, in Kraft seit 1. Jan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
-[^165]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^166]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^167]: Fassung gemäss Anhang Ziff. III 1 des Auslandschweizergesetzes vom 26. Sept. 2014, in Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
-[^168]: Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 2004 über die vorläufige Anwendung von völkerrechtlichen Verträgen (AS 2005 1245; BBl 2004 761 1017). Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^169]: Eingefügt Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^170]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^171]: SR 273
-[^172]: SR 312.0
-[^173]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^174]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^175]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005 (AS 2005 4793; BBl 2004 14691477).
-[^176]: SR 273
+[^164]: Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Mitwirkung der Bundesversammlung bei der Steuerung der verselbstständigten Einheiten, in Kraft seit 1. Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
+[^165]: Eingefügt durch Ziff. I des BG vom 22. Dez. 2023 (Planungsbericht), in Kraft seit 1. Juni 2024 (AS 2024 200; BBl 2023 1081, 1482).
+[^166]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^167]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 4. Dez. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^168]: Fassung gemäss Anhang Ziff. III 1 des Auslandschweizergesetzes vom 26. Sept. 2014, in Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915, 2617).
+[^169]: Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 2004 über die vorläufige Anwendung von völkerrechtlichen Verträgen (AS 2005 1245; BBl 2004 761, 1017). Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^170]: Eingefügt Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^171]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^172]: SR 273
+[^173]: SR 312.0
+[^174]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^175]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^176]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005 (AS 2005 4793; BBl 2004 1469, 1477).
 [^177]: SR 273
-[^178]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^179]: Eingefügt durch Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^180]: SR 273
-[^181]: SR 152.1
-[^182]: SR 311.0
-[^183]: Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005 (AS 2005 4793; BBl 2004 1469 1477).
-[^184]: Heute: Anhang 1.
-[^185]: Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des Bundesverwaltungsgerichts, in Kraft vom 1. Okt. 2005 bis zum 31. Dez. 2006 (AS 2005 4603; BBl 2004 4787).
-[^186]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^187]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^188]: 1. Tag der Wintersession 2007 (3. Dez. 2007)
-[^189]: SR 161.1
-[^190]: Heute: Anhang 1.
-[^191]: Verfügt durch die Koordinationskonferenz der BVers vom 16. Sept. 2002
-[^192]: AS 2008 2113; BBl 2007 1457 2149
-[^193]: AS 2011 4627; BBl 2010 7345 7385
-[^194]: AS 2013 3687; BBl 2011 6793 6829
-[^195]: [BS 1 152; AS 1962 773 Art. 60 Abs. 2; 1977 2249 Ziff. I 121; 1987 226; 2000 273 Anhang Ziff. I 414; 2003 2133 Anhang Ziff. 3]
-[^196]: [BS 1 461]
-[^197]: [AS 1962 811; 1984 768; 1985 452; 1987 600 Art. 16 Ziff. 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
-[^198]: SR 142.31
-[^199]: SR 281.1
-[^200]: SR 531
-[^201]: SR 632.10
-[^202]: SR 784.10
-[^203]: SR 818.101
+[^178]: SR 273
+[^179]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^180]: Eingefügt durch Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^181]: SR 273
+[^182]: SR 152.1
+[^183]: SR 311.0
+[^184]: Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005 (AS 2005 4793; BBl 2004 1469, 1477).
+[^185]: Heute: Anhang 1.
+[^186]: Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des Bundesverwaltungsgerichts, in Kraft vom 1. Okt. 2005 bis zum 31. Dez. 2006 (AS 2005 4603; BBl 2004 4787).
+[^187]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^188]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591, 3609).
+[^189]: 1. Tag der Wintersession 2007 (3. Dez. 2007)
+[^190]: SR 161.1
+[^191]: Heute: Anhang 1.
+[^192]: Verfügt durch die Koordinationskonferenz der BVers vom 16. Sept. 2002
+[^193]: AS 2008 2113; BBl 2007 1457, 2149
+[^194]: AS 2011 4627; BBl 2010 7345, 7385
+[^195]: AS 2013 3687; BBl 2011 6793, 6829
+[^196]: [BS 1 152; AS 1962 773 Art. 60 Abs. 2; 1977 2249 Ziff. I 121; 1987 226; 2000 273 Anhang Ziff. I 414; 2003 2133 Anhang Ziff. 3]
+[^197]: [BS 1 461]
+[^198]: [AS 1962 811; 1984 768; 1985 452; 1987 600 Art. 16 Ziff. 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
+[^199]: SR 142.31
+[^200]: SR 281.1
+[^201]: SR 531
+[^202]: SR 632.10
+[^203]: SR 784.10
+[^204]: SR 818.101

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Federal Act of 13 December 2002 on the Federal Assembly (Parliament Act, ParlA)"
 short: "ParlA"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240101-en-xml-8.xml"
+version: "2024-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/en/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Federal Assembly
 
 (Parliament Act, ParlA)
 
-of 13 December 2002 (Status as of 1 January 2024)
+of 13 December 2002 (Status as of 1 June 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1711,6 +1711,8 @@ The Standing Orders of the Councils may provide that:
 
 <sup>3bis</sup> It shall report regularly to the Federal Assembly on the achievement of the strategic goals laid down for the units that have become autonomous in accordance with Article 8 paragraph 5 of the Government and Administration Organisation Act of 21 March 1997[^163].[^164]
 
+<sup>3ter</sup> Once the European Commission’s legislative proposal for the multiannual financial framework of the European Union has been made available, the Federal Council shall submit a planning report to the Federal Assembly on all its intended associations with the programmes and agencies of the European Union in areas outside of access to the internal market.[^165]
+
 <sup>4</sup> The Federal Assembly may also take decisions in principle and planning decisions on important plans and reports in the form of a simple federal decree or a federal decree.
 
 ###### Art. 149 Submission of dispatches and reports by the Federal Council
@@ -1736,7 +1738,7 @@ The committees and the sub-committees appointed by them are, for the fulfilment 
 They have no right to information:
 
 - a. from the joint reporting procedure or the deliberations in Federal Council meetings;
-- b. that is classified as secret in the interests of state security or the intelligence services or the disclosure of which to unauthorised persons may be seriously detrimental to national interests.[^165]
+- b. that is classified as secret in the interests of state security or the intelligence services or the disclosure of which to unauthorised persons may be seriously detrimental to national interests.[^166]
 
 <sup>3</sup> They shall take appropriate precautions to ensure the preservation of secrecy. They may in particular provide that information that is subject to official secrecy in terms of Article 8 is passed on to only one sub-committee.
 
@@ -1754,7 +1756,7 @@ They have no right to information:
 
 <sup>2</sup> If an ordinance requires to be amended or enacted following the adoption of an enactment of the Federal Assembly, the committee shall decide in the vote on the bill in its entirety whether it wishes to be consulted.
 
-<sup>2bis</sup> The Federal Council shall consult the relevant committees on the draft ordinances and amendments to ordinances that it issues on the basis of Article 185 paragraph 3 of the Federal Constitution or on the basis of a statutory authorisation to deal with a crisis in accordance with Annex 2. If the draft contains information classified as ‘confidential’ or ‘secret’, it shall inform the Finance Delegation and the Control Delegation instead.[^166]
+<sup>2bis</sup> The Federal Council shall consult the relevant committees on the draft ordinances and amendments to ordinances that it issues on the basis of Article 185 paragraph 3 of the Federal Constitution or on the basis of a statutory authorisation to deal with a crisis in accordance with Annex 2. If the draft contains information classified as ‘confidential’ or ‘secret’, it shall inform the Finance Delegation and the Control Delegation instead.[^167]
 
 <sup>3</sup> The Federal Council shall inform the Federal Assembly of the ordinances that it is preparing.
 
@@ -1764,28 +1766,28 @@ They have no right to information:
 
 <sup>2</sup> The Federal Council shall inform the Presiding Colleges of the Councils and the committees responsible for foreign policy regularly, comprehensively and in good time of important foreign policy developments. The committees responsible for foreign policy shall also pass on this information to other committees involved in foreign policy related matters.
 
-<sup>3</sup> The Federal Council shall consult the committees responsible for foreign policy on important plans, on planned changes to the number of Switzerland’s diplomatic and consular representations abroad, and on the guidelines and directives relating to mandates for important international negotiations before it decides on or amends the same. It shall inform these committees of the status of its plans and of the progress made in negotiations.[^167]
+<sup>3</sup> The Federal Council shall consult the committees responsible for foreign policy on important plans, on planned changes to the number of Switzerland’s diplomatic and consular representations abroad, and on the guidelines and directives relating to mandates for important international negotiations before it decides on or amends the same. It shall inform these committees of the status of its plans and of the progress made in negotiations.[^168]
 
 <sup>3bis</sup>
 
 The Federal Council shall consult the committees responsible before it:
 
 - a. provisionally applies an international treaty that must be concluded or approved by the Federal Assembly; or
-- b. urgently withdraws from an international treaty when any withdrawal should be approved by the Federal Assembly.[^168]
+- b. urgently withdraws from an international treaty when any withdrawal should be approved by the Federal Assembly.[^169]
 
-<sup>3ter</sup> If the committees of both chambers are against provisional application or immediate withdrawal, the Federal Council shall refrain therefrom.[^169]
+<sup>3ter</sup> If the committees of both chambers are against provisional application or immediate withdrawal, the Federal Council shall refrain therefrom.[^170]
 
 <sup>4</sup> In urgent cases, the Federal Council shall consult the presidents of the committees responsible for foreign policy. The presidents shall inform their committees without delay.
 
 <sup>5</sup> The committees responsible for foreign policy or other relevant committees may request that they be informed or consulted by the Federal Council.
 
-###### Art. 153[^170] Rights to information of the supervisory committees
+###### Art. 153[^171] Rights to information of the supervisory committees
 
 <sup>1</sup> In addition to the rights to information under Article 150, the supervisory committees have the right to deal directly with any authorities, offices and other agencies entrusted with the tasks of the Confederation and to obtain the information and documents from them that they require in application of Article 156. They may assign the responsibility for individual investigations to their secretariat.
 
-<sup>2</sup> They may obtain information and documents from persons and offices outside the Federal Administration, provided this is necessary for the fulfilment of their supervisory control. Persons outside the Federal Administration who were previously in the service of the Confederation remain subject to Article 156. The right to refuse to testify under Article 42 of the Federal Act of 4 December 1947[^171] on Federal Civil Procedure applies by analogy.
+<sup>2</sup> They may obtain information and documents from persons and offices outside the Federal Administration, provided this is necessary for the fulfilment of their supervisory control. Persons outside the Federal Administration who were previously in the service of the Confederation remain subject to Article 156. The right to refuse to testify under Article 42 of the Federal Act of 4 December 1947[^172] on Federal Civil Procedure applies by analogy.
 
-<sup>3</sup> They may summon persons required to provide information by means of a ruling issued by the committee president in analogous application of the Article 49, 50 and 201–209 the Criminal Procedure Code[^172] and, in the event that such persons fail to appear without excuse, have them brought before the committees by federal or cantonal police officers.
+<sup>3</sup> They may summon persons required to provide information by means of a ruling issued by the committee president in analogous application of the Article 49, 50 and 201–209 the Criminal Procedure Code[^173] and, in the event that such persons fail to appear without excuse, have them brought before the committees by federal or cantonal police officers.
 
 <sup>4</sup> An objection may be filed against rulings on summonses or enforced appearances within ten days with the president of the council to which the committee president making the decision belongs. The objection has no suspensive effect. If the council president holds that the ruling is unlawful or unreasonable, he or she may award the person making the objection compensation in satisfaction. The decision on the objection is final.
 
@@ -1812,11 +1814,11 @@ For the purpose of fulfilling their duties, the delegations to the supervisory c
   to obtain:
   - 1. minutes of Federal Council meetings,
   - 2. documents that are classified as secret in the interests of state security or the intelligence services or the disclosure of which to unauthorised persons may be seriously detrimental to national interests;
-- b. to question persons as witnesses; Article 153 paragraphs 3 and 4 applies by analogy to summonses and enforced appearances.[^173]
+- b. to question persons as witnesses; Article 153 paragraphs 3 and 4 applies by analogy to summonses and enforced appearances.[^174]
 
-<sup>3</sup> All Federal Council decisions including the proposals and accompanying reports shall be notified to the Finance Delegation and the Control Delegation as they are made. They shall jointly specify the details on service, inspection and safekeeping.[^174]
+<sup>3</sup> All Federal Council decisions including the proposals and accompanying reports shall be notified to the Finance Delegation and the Control Delegation as they are made. They shall jointly specify the details on service, inspection and safekeeping.[^175]
 
-###### Art. 154a[^175] Effect of investigations by the Control Delegation on other procedures and enquiries
+###### Art. 154a[^176] Effect of investigations by the Control Delegation on other procedures and enquiries
 
 <sup>1</sup> Federal disciplinary or administrative investigations relating to persons or circumstances that are the subject of an investigation by the Control Delegation may only be commenced or continued with the authorisation of the Control Delegation.
 
@@ -1834,7 +1836,7 @@ For the purpose of fulfilling their duties, the delegations to the supervisory c
 
 <sup>3</sup> If an investigation is directed solely or mainly towards one person, that person may be interviewed only as a person providing information.
 
-<sup>4</sup> Witnesses must be reminded of their duty to give evidence and their obligation to tell the truth, and persons providing information of their right to refuse to give information. The right to refuse to testify in terms of Article 42 paragraph 1 of the Federal Act of 4 December 1947<sup>[^176]</sup> on Federal Civil Procedure is reserved.
+<sup>4</sup> Witnesses must be reminded of their duty to give evidence and their obligation to tell the truth, and persons providing information of their right to refuse to give information. The right to refuse to testify in terms of Article 42 paragraph 1 of the Federal Act of 4 December 1947<sup>[^177]</sup> on Federal Civil Procedure is reserved.
 
 <sup>5</sup> In order to maintain a record of the proceedings, the hearings shall be recorded on audio tape. The transcript of the tape shall be signed by the persons interviewed.
 
@@ -1844,7 +1846,7 @@ For the purpose of fulfilling their duties, the delegations to the supervisory c
 
 <sup>1</sup> Persons in the service of the Confederation are obliged to provide information completely and truthfully and to indicate all useful documents.
 
-<sup>2</sup> The right to refuse to testify in terms of Article 42 Paragraph 1 of the Federal Act of 4 December 1947[^177] on Federal Civil Procedure is applicable by analogy.
+<sup>2</sup> The right to refuse to testify in terms of Article 42 Paragraph 1 of the Federal Act of 4 December 1947[^178] on Federal Civil Procedure is applicable by analogy.
 
 <sup>3</sup> Persons in the service of the Confederation may not suffer any prejudice as a result of making truthful statements to a committee. No proceedings may be taken against them based on statements made to a committee without the prior consultation of the committee concerned.
 
@@ -1882,7 +1884,7 @@ The authority concerned shall have the opportunity to express its opinion before
 
 The Federal Chancellor is responsible for matters relating to the business of the Federal Chancellery in the Assembly and in the committees.
 
-# Title 8 Procedural Relations between the Federal Assembly and the Federal Courts and Supervisory Authority for the Office of the Attorney General of Switzerland[^178]
+# Title 8 Procedural Relations between the Federal Assembly and the Federal Courts and Supervisory Authority for the Office of the Attorney General of Switzerland[^179]
 
 ###### Art. 162
 
@@ -1901,7 +1903,7 @@ The following provisions on procedural relations between the Federal Assembly an
 
 <sup>4</sup> The committees shall allow the federal courts the opportunity to express their views where a bill subject to their preliminary examination relates to the competencies, the organisation or the administration of the federal courts.
 
-<sup>5</sup> Paragraphs 1–4 apply by analogy to the Supervisory Authority for the Office of the Attorney General of Switzerland.[^179]
+<sup>5</sup> Paragraphs 1–4 apply by analogy to the Supervisory Authority for the Office of the Attorney General of Switzerland.[^180]
 
 # Title 9 Parliamentary Investigation Committee
 
@@ -1937,7 +1939,7 @@ The following provisions on procedural relations between the Federal Assembly an
 
 <sup>4</sup> Persons questioned by the investigating officer have the right to refuse to make a statement or to hand over documents. In such cases, such persons shall be interviewed by the investigation committee.
 
-<sup>5</sup> For the gathering of evidence, Articles 42–48 and 51–54 of the Federal Act of 4 December 1947[^180] on Federal Civil Procedure apply by analogy, provided there is no provision to the contrary in this Act.
+<sup>5</sup> For the gathering of evidence, Articles 42–48 and 51–54 of the Federal Act of 4 December 1947[^181] on Federal Civil Procedure apply by analogy, provided there is no provision to the contrary in this Act.
 
 ###### Art. 167 Rights of the Federal Council
 
@@ -1967,11 +1969,11 @@ The following provisions on procedural relations between the Federal Assembly an
 
 <sup>2</sup> After the submission of the report, the general provisions on the confidentiality of committee meetings apply.
 
-<sup>3</sup> The president and the vice-president of the investigation committee, or if they are no longer members of the council, the president and the vice-president of the Control Delegation shall decide on applications to inspect files during the protective period that applies in terms of Articles 9–12 of the Archiving Act of 26 June 1998[^181].
+<sup>3</sup> The president and the vice-president of the investigation committee, or if they are no longer members of the council, the president and the vice-president of the Control Delegation shall decide on applications to inspect files during the protective period that applies in terms of Articles 9–12 of the Archiving Act of 26 June 1998[^182].
 
 ###### Art. 170 Perjury by witnesses and expert witnesses
 
-<sup>1</sup> Any person who appears as a witness in proceedings before the investigation committee and gives false evidence or appears as an expert witness and provides a false report or a false expert opinion shall be liable to the penalties provided under Article 307 of the Swiss Criminal Code[^182].
+<sup>1</sup> Any person who appears as a witness in proceedings before the investigation committee and gives false evidence or appears as an expert witness and provides a false report or a false expert opinion shall be liable to the penalties provided under Article 307 of the Swiss Criminal Code[^183].
 
 <sup>2</sup> Any person who refuses without lawful reason to make a statement or to hand over documents shall be liable to the penalties provided under Article 292 of the Swiss Criminal Code.
 
@@ -1983,7 +1985,7 @@ The following provisions on procedural relations between the Federal Assembly an
 
 <sup>2</sup> The appointment of an investigation committee shall not prevent the conduct of civil or administrative court proceedings or of preliminary investigations and court proceedings under criminal law.
 
-<sup>3</sup> Disciplinary[^183] or administrative inquiries at federal level that relate to matters or persons that are or have been the subject of a parliamentary investigation may only be initiated with the authorisation of the investigation committee. Ongoing proceedings must be suspended until the investigation committee authorises their continuation.
+<sup>3</sup> Disciplinary[^184] or administrative inquiries at federal level that relate to matters or persons that are or have been the subject of a parliamentary investigation may only be initiated with the authorisation of the investigation committee. Ongoing proceedings must be suspended until the investigation committee authorises their continuation.
 
 <sup>4</sup> In the event of any dispute as to whether authorisation is required, the investigation committee decides. If the investigation committee has been disbanded, the president and the vice-president of the Control Delegation decide.
 
@@ -1991,7 +1993,7 @@ The following provisions on procedural relations between the Federal Assembly an
 
 ###### Art. 172 Repeal and amendment of current legislation
 
-The repeal and the amendment of the current legislation are regulated in the Annex[^184].
+The repeal and the amendment of the current legislation are regulated in the Annex[^185].
 
 ###### Art. 173 Transitional provisions
 
@@ -2013,17 +2015,17 @@ The previous law also applies to business that is pending in either chamber on t
 
 Articles 163–171 apply to parliamentary investigation committees that are appointed after the date on which this Act comes into force.
 
-### 5.[^185] Transitional provision relating to Art. 40a (Judiciary Committee)
+### 5.[^186] Transitional provision relating to Art. 40a (Judiciary Committee)
 
 <sup>1</sup> The Judiciary Committee is responsible for the initial appointment of judges to the divisions of the Federal Administrative Court.
 
 <sup>2</sup> In making the appointments, appropriate account shall be taken of the specialist knowledge of the judges and the official languages shall be taken.
 
-### 6. [^186] Transitional provision relating to Art. 86 para. 4, 97 para. 2 and 101 para. 2 and 3 (Popular Initiatives)
+### 6. [^187] Transitional provision relating to Art. 86 para. 4, 97 para. 2 and 101 para. 2 and 3 (Popular Initiatives)
 
 The amendments to Articles 86 paragraph 4, 97 paragraph 2 and 101 paragraphs 2 and 3 apply to popular initiatives in respect of which the Federal Council has yet to submit a draft federal decree on the popular initiative to the Federal Assembly as of the commencement of the amendment to this Act of 3 October 2008.
 
-### 7.[^187] Transitional provision relating to Art. 105 para. 1<sup>bi</sup> in accordance with the Amendment of 25 September 2009 (Extension of the period for dealing with a Popular Initiative)
+### 7.[^188] Transitional provision relating to Art. 105 para. 1<sup>bi</sup> in accordance with the Amendment of 25 September 2009 (Extension of the period for dealing with a Popular Initiative)
 
 The new law applies to federal popular initiatives that are pending when the Amendment to this Act of 25 September 2009 comes into force.
 
@@ -2033,19 +2035,19 @@ The new law applies to federal popular initiatives that are pending when the Ame
 
 <sup>2</sup> The Conference for Coordination shall determine the date on which this Act comes into force.
 
-<sup>3</sup> Articles 14, 15 and 61 shall come into force at the start of the first session following the first general election to the National Council to take place after the date on which this Act comes into force.[^188] On the same date, Article 18 of the Federal Act of 17 December 1976[^189] on Political Rights (Annex[^190] No II 1) shall be repealed.
+<sup>3</sup> Articles 14, 15 and 61 shall come into force at the start of the first session following the first general election to the National Council to take place after the date on which this Act comes into force.[^189] On the same date, Article 18 of the Federal Act of 17 December 1976[^190] on Political Rights (Annex[^191] No II 1) shall be repealed.
 
-Commencement Date: 1 Dec. 2003[^191]
+Commencement Date: 1 Dec. 2003[^192]
 
-# Transitional Provision relating to the Amendment of 5 October 2007[^192]
+# Transitional Provision relating to the Amendment of 5 October 2007[^193]
 
 Article 122 applies in its new version of 5 October 2007 to motions that have not yet been adopted by both chambers at the time at which this amendment takes effect.
 
-# Transitional Provision relating to the Amendment of 17 June 2011[^193]
+# Transitional Provision relating to the Amendment of 17 June 2011[^194]
 
 The previous law applies when dealing with applications to lift immunity and similar applications that were pending when the Amendment to this Act of 17 June 2011 came into force.
 
-# Transitional Provision relating to Articles 109 paragraphs 2 and 3<sup>bis</sup> and 116 paragraph 3<sup>bis</sup> in accordance with the Amendment of 21 June 2013[^194]
+# Transitional Provision relating to Articles 109 paragraphs 2 and 3<sup>bis</sup> and 116 paragraph 3<sup>bis</sup> in accordance with the Amendment of 21 June 2013[^195]
 
 The previous law applies to parliamentary initiatives and cantonal initiatives that have already been assigned to a committee for preliminary examination when this amendment comes into force.
 
@@ -2059,9 +2061,9 @@ I
 
 Following enactments are repealed:
 
-- 1. Guarantee Act of 26 March 1934[^195].
-- 2. Decree the Federal Assembly of 15 November 1848[^196] relating to Oath of Office sworn by the Supreme Federal Authorities.
-- 3. Parliamentary Procedure Act of 23 March 1962[^197]. Article 8<sup>septies</sup> remains in force until Article 61 of the Parliament Act comes into force (Art. 174 para. 3).
+- 1. Guarantee Act of 26 March 1934[^196].
+- 2. Decree the Federal Assembly of 15 November 1848[^197] relating to Oath of Office sworn by the Supreme Federal Authorities.
+- 3. Parliamentary Procedure Act of 23 March 1962[^198]. Article 8<sup>septies</sup> remains in force until Article 61 of the Parliament Act comes into force (Art. 174 para. 3).
 
 II
 
@@ -2073,60 +2075,60 @@ Annex 2
 
 The following provisions contain legal authorisations to deal with a crisis:
 
-- 1. Article 55 of the Asylum Act of 26 June 1998[^198],
-- 2. Article 62 of the Debt Enforcement and Bankruptcy Act of 11 April 1889[^199],
-- 3. Articles 31–34 of the National Economic Supply Act of 17 June 2016[^200],
-- 4. Articles 6 and 7 of the Customs Tariff Act of 9 October 1986[^201],
-- 5. Article 48 of the Telecommunications Act of 30 April 1997[^202],
-- 6. Articles 6 and 7 of the Epidemics Act of 28 September 2012[^203].
+- 1. Article 55 of the Asylum Act of 26 June 1998[^199],
+- 2. Article 62 of the Debt Enforcement and Bankruptcy Act of 11 April 1889[^200],
+- 3. Articles 31–34 of the National Economic Supply Act of 17 June 2016[^201],
+- 4. Articles 6 and 7 of the Customs Tariff Act of 9 October 1986[^202],
+- 5. Article 48 of the Telecommunications Act of 30 April 1997[^203],
+- 6. Articles 6 and 7 of the Epidemics Act of 28 September 2012[^204].
 
 [^1]: SR 101
 [^2]: BBl 2001 3467
 [^3]: BBl 2001 5428
-[^4]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^4]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^5]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^6]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^7]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^8]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
+[^6]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^7]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^8]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
 [^9]: SR 171.21
-[^10]: Inserted by No I of the FA of 10 Dec. 2020 (COVID-19: Voting in the National Council; Suspension or Postponement of the Session) (AS 2020 5375; BBl 2020 9271 9283). Amended by No III 1 of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515) extended until 30 June 2024 by Annex No 1 of the FA of 16 Dec. 2022 (AS 2022 817; BBl 2022 1549).
-[^11]: Inserted by No I of the FA of 10. Dec. 2020 (COVID-19: Voting in the National Council; Suspension or Postponement of the Session), in force from 11. Dec. 2020 until 1 Oct. 2021 at the latest (AS 2020 5375; BBl 2020 9271 9283).
-[^12]: Amended by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^13]: Amended by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^14]: Inserted by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797 6865).
+[^10]: Inserted by No I of the FA of 10 Dec. 2020 (COVID-19: Voting in the National Council; Suspension or Postponement of the Session) (AS 2020 5375; BBl 2020 9271, 9283). Amended by No III 1 of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515) extended until 30 June 2024 by Annex No 1 of the FA of 16 Dec. 2022 (AS 2022 817; BBl 2022 1549).
+[^11]: Inserted by No I of the FA of 10. Dec. 2020 (COVID-19: Voting in the National Council; Suspension or Postponement of the Session), in force from 11. Dec. 2020 until 1 Oct. 2021 at the latest (AS 2020 5375; BBl 2020 9271, 9283).
+[^12]: Amended by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^13]: Amended by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^14]: Inserted by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
 [^15]: SR 311.0
-[^16]: Inserted by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
+[^16]: Inserted by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
 [^17]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^18]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^19]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^20]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^21]: Inserted by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^18]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^19]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^20]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^21]: Inserted by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
 [^22]: SR 311.0
-[^23]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^24]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^23]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^24]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
 [^25]: Amended by annex 1 No 1 of the FA of 17 June 2022, in force since 1 Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^26]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^27]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^28]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^29]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^26]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^27]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^28]: Amended by No I of the FA of 17 June 2011 (Requests to lift Immunity), in force since 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^29]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^30]: SR 170.32
 [^31]: Second sentence inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^32]: SR 172.010
-[^33]: Amended by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend or Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^34]: Amended by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend or Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^33]: Amended by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend or Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^34]: Amended by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend or Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
 [^35]: Amended by Art. 65 No 1 of the Financial Budget Act of 7 Oct. 2005, in force since 1 May 2006 (AS 2006 1275; BBl 2005 5).
 [^36]: Inserted by Art. 65 No 1 of the Financial Budget Act of 7 Oct. 2005, in force since 1 May 2006 (AS 2006 1275; BBl 2005 5).
 [^37]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^38]: SR 614.0
 [^39]: Second sentence amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^40]: SR 172.010
-[^41]: Amended by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
-[^42]: Inserted by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
+[^41]: Amended by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
+[^42]: Inserted by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
 [^43]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^44]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^45]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^45]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^46]: Repealed by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), with effect from 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^47]: Repealed by No I of the FA of 15 June 2018, with effect from 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^47]: Repealed by No I of the FA of 15 June 2018, with effect from 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^48]: Amended by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^49]: Inserted by No II of the FA of 13 Dec 2003, in force since 1 Aug. 2003 (AS 2003 2119; BBl 2001 4202, 2002 1181).
 [^50]: Inserted by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
@@ -2135,151 +2137,152 @@ The following provisions contain legal authorisations to deal with a crisis:
 [^53]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^54]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^55]: Amended by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^56]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^57]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^56]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^57]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^58]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^59]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^60]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^61]: Inserted by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797 6865).
-[^62]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^63]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^60]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^61]: Inserted by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^62]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^63]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^64]: Inserted by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 July 2015 (AS 2015 1583; BBl 2014 767).
-[^65]: Amended by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563 2803).
+[^65]: Amended by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
 [^66]: SR 614.0
-[^67]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^68]: Inserted by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563 2803).
-[^69]: Amended by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563 2803).
-[^70]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^71]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^72]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^73]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^67]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^68]: Inserted by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^69]: Amended by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^70]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^71]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^72]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^73]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^74]: SR 171.21
-[^75]: Inserted by No I of the FA of 16 March 2018 (Up-to-date parliamentary information and documentation services), in force since 26 Nov. 2018 (AS 2018 3547; BBl 2017 6877 6889).
+[^75]: Inserted by No I of the FA of 16 March 2018 (Up-to-date parliamentary information and documentation services), in force since 26 Nov. 2018 (AS 2018 3547; BBl 2017 6877, 6889).
 [^76]: Inserted by No I of the FA of 1 Oct. 2021, in force from 2 Oct. 2021 to 31 Dec. 2022 (AS 2021 588; BBl 2021 2181, 2183).
 [^77]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^78]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^79]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^80]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^81]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^82]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^83]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^84]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^85]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^86]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^87]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^88]: Inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^89]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^90]: Second sentence inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^91]: Inserted by No I of the FA of 22 June 2007 (Legislature Plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^78]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^79]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^80]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^81]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^82]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^83]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^84]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^85]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^86]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^87]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^88]: Inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^89]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^90]: Second sentence inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^91]: Inserted by No I of the FA of 22 June 2007 (Legislature Plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
 [^92]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
 [^93]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^94]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^95]: Repealed by No I of the FA of 17 June 2011 (Requests to lift Immunity), with effect from 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^96]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^97]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^98]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^99]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^100]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^101]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^102]: Inserted by No II of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative) (AS 2010 271; BBl 2009 3591 3609). Repealed by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), with effect from 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^103]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^104]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). See also the transitional provision for this amendment at the end of this text.
-[^105]: Fourth sentence inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^106]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). See also the transitional provision for this amendment at the end of this text.
-[^107]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^108]: Inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^94]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^95]: Repealed by No I of the FA of 17 June 2011 (Requests to lift Immunity), with effect from 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
+[^96]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^97]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^98]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^99]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^100]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^101]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^102]: Inserted by No II of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative) (AS 2010 271; BBl 2009 3591, 3609). Repealed by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), with effect from 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^103]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^104]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
+[^105]: Fourth sentence inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^106]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
+[^107]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^108]: Inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^109]: The correction made by the Federal Assembly Drafting Committee dated 17 Feb. 2016, published 1 March 2016, relates to the Italian text only (AS 2016 657).
-[^110]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^110]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^111]: SR 172.061
 [^112]: Amended by Art. 12 No 1 of the Consultation Procedure Act of 18 March 2005, in force since 1 Sept. 2005 (AS 2005 4099; BBl 2004 533).
-[^113]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^113]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^114]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^115]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^116]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^117]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^118]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). See also the transitional provision for this amendment at the end of this text.
-[^119]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^115]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^116]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^117]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^118]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
+[^119]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
 [^120]: The correction by the Federal Assembly Drafting Committee of 15 Feb. 2018, published 27 Feb. 2018, relates to the French text only (AS 2018 935).
-[^121]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^122]: Repealed by No I of the FA of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^123]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^124]: Repealed by No I of the FA of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^125]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^121]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^122]: Repealed by No I of the FA of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^123]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^124]: Repealed by No I of the FA of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^125]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^126]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^127]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^128]: Amended by No I of the FA of 18 June 2021 (Resolution of Differences in the case of Motions), in force since 1 Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
 [^129]: Inserted by No I of the FA of 18 June 2021 (Resolution of Differences in the case of Motions), in force since 1 Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
-[^130]: Amended by No I of the FA of 5 Oct. 2007 (Binding effect of the motion), in force since 26 May 2008 (AS 2008 2113; BBl 2007 1457 2149). See also the transitional provision for this amendment at the end of this text.
+[^130]: Amended by No I of the FA of 5 Oct. 2007 (Binding effect of the motion), in force since 26 May 2008 (AS 2008 2113; BBl 2007 1457, 2149). See also the transitional provision for this amendment at the end of this text.
 [^131]: Amended by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^132]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^133]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^134]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^135]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^136]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^137]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^138]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^139]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^134]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^135]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^136]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^137]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^138]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^139]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^140]: Inserted by No II of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^141]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^142]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^143]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^144]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^145]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^146]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^147]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^148]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^149]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^150]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^151]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^152]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^141]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^142]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^143]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^144]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^145]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^146]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^147]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^148]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^149]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^150]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^151]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^152]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^153]: Amended by Art. 65 No 1 of the Financial Budget Act of 7 Oct. 2005, in force since 1 May 2006 (AS 2006 1275; BBl 2005 5).
 [^154]: Amended by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^155]: Third sentence inserted by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^156]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^157]: Inserted by Art. 65 No 1 of the Financial Budget Act of 7 Oct. 2005, in force since 1 May 2006 (AS 2006 1275; BBl 2005 5).
 [^158]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^159]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^160]: Amended by No I of the FA of 3 Oct. 2008 (Annual Report of the Federal Council), in force since 1 March 2009 (AS 2009 697; BBl 2008 1095 1105).
-[^161]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^162]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^159]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^160]: Amended by No I of the FA of 3 Oct. 2008 (Annual Report of the Federal Council), in force since 1 March 2009 (AS 2009 697; BBl 2008 1095, 1105).
+[^161]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^162]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
 [^163]: SR 172.010
-[^164]: Inserted by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
-[^165]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^166]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^167]: Amended by Annex No III 1 of the Swiss Abroad Act of 26 Sept. 2014, in force since 1 Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
-[^168]: Inserted by No I 2 of the FA of 8 Oct. 2004 on the Provisional Application of International Treaties (AS 2005 1245; BBl 2004 761 1017). Amended by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend and Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^169]: Inserted by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend and Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^170]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^171]: SR 273
-[^172]: SR 312.0
-[^173]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^174]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^175]: Inserted by No I of the FA of 17 Dec. 2004, in force since 1 May 2005 (AS 2005 4793; BBl 2004 14691477).
-[^176]: SR 273
+[^164]: Inserted by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
+[^165]: Inserted by No I of the FA of 22 Dec. 2023 (Planning Report), in force since 1 June 2024 (AS 2024 200; BBl 2023 1081, 1482).
+[^166]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^167]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^168]: Amended by Annex No III 1 of the Swiss Abroad Act of 26 Sept. 2014, in force since 1 Nov. 2015 (AS 2015 3857; BBl 2014 1915, 2617).
+[^169]: Inserted by No I 2 of the FA of 8 Oct. 2004 on the Provisional Application of International Treaties (AS 2005 1245; BBl 2004 761 1017). Amended by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend and Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^170]: Inserted by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend and Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^171]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^172]: SR 273
+[^173]: SR 312.0
+[^174]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^175]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^176]: Inserted by No I of the FA of 17 Dec. 2004, in force since 1 May 2005 (AS 2005 4793; BBl 2004 1469, 1477).
 [^177]: SR 273
-[^178]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^179]: Inserted by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^180]: SR 273
-[^181]: SR 152.1
-[^182]: SR 311.0
-[^183]: Term in accordance with No I of the FA of 17 Dec. 2004, in force since 1 May 2005 (AS 2005 4793; BBl 2004 1469 1477).
-[^184]: Today: Annex 1.
-[^185]: Inserted by Art. 5 No 1 of the FA of 18 March 2005 on the Establishment of the Federal Administrative Court, in force from 1 Oct. 2005 until 31 Dec. 2006 (AS 2005 4603; BBl 2004 4787).
-[^186]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^187]: Inserted by No II of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^188]: First day of the winter session 2007 (3 Dec. 2007).
-[^189]: SR 161.1
-[^190]: Today: Annex 1.
-[^191]: Ordained by the Coordination Conference of the FA of 16 Sept. 2002 (AS 2003 3593).
-[^192]: AS 2008 2113; BBl 2007 1457 2149
-[^193]: AS 2011 4627; BBl 2010 7345 7385
-[^194]: AS 2013 3687; BBl 2011 6793 6829
-[^195]: [BS 1 152; AS 1962 773 Art. 60 para. 2; 1977 2249 No I 121; 1987 226,2000 273 Annex No I 414; 2003 2133 Annex No 3]
-[^196]: [BS 1 461]
-[^197]: [AS 1962 811; 1984 768, 1985 452; 1987 600 Art. 16 No 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
-[^198]: SR 142.31
-[^199]: SR 281.1
-[^200]: SR 531
-[^201]: SR 632.10
-[^202]: SR 784.10
-[^203]: SR 818.101
+[^178]: SR 273
+[^179]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^180]: Inserted by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^181]: SR 273
+[^182]: SR 152.1
+[^183]: SR 311.0
+[^184]: Term in accordance with No I of the FA of 17 Dec. 2004, in force since 1 May 2005 (AS 2005 4793; BBl 2004 1469, 1477).
+[^185]: Today: Annex 1.
+[^186]: Inserted by Art. 5 No 1 of the FA of 18 March 2005 on the Establishment of the Federal Administrative Court, in force from 1 Oct. 2005 until 31 Dec. 2006 (AS 2005 4603; BBl 2004 4787).
+[^187]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^188]: Inserted by No II of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591, 3609).
+[^189]: First day of the winter session 2007 (3 Dec. 2007).
+[^190]: SR 161.1
+[^191]: Today: Annex 1.
+[^192]: Ordained by the Coordination Conference of the FA of 16 Sept. 2002 (AS 2003 3593).
+[^193]: AS 2008 2113; BBl 2007 1457, 2149
+[^194]: AS 2011 4627; BBl 2010 7345, 7385
+[^195]: AS 2013 3687; BBl 2011 6793, 6829
+[^196]: [BS 1 152; AS 1962 773 Art. 60 para. 2; 1977 2249 No I 121; 1987 226,2000 273 Annex No I 414; 2003 2133 Annex No 3]
+[^197]: [BS 1 461]
+[^198]: [AS 1962 811; 1984 768, 1985 452; 1987 600 Art. 16 No 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
+[^199]: SR 142.31
+[^200]: SR 281.1
+[^201]: SR 531
+[^202]: SR 632.10
+[^203]: SR 784.10
+[^204]: SR 818.101
