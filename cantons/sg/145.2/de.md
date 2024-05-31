@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.2"
 title: "Verordnung über die Höhe, Ausrichtung und Ablieferung von Vergütungen im Zusammenhang mit der Einsitznahme in Organe von Organisationen mit kantonaler Beteiligung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/85196/de"
+version: "2024-06-01"
+source: "https://www.lexfind.ch/tolv/239673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17278"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung
 im Zusammenhang mit der Einsitznahme in Organe von
 Organisationen mit kantonaler Beteiligung
 (Vergütungsverordnung)*
-vom 6. Oktober 2015 (Stand 1. Januar 2020)
+vom 6. Oktober 2015 (Stand 1. Juni 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -36,24 +36,17 @@ Abschnitt II dieses Erlasses gelten für Mitglieder oberster Leitungsorgane der 
 1
 
 Die Bestimmungen über die Ablieferungspflicht von Vergütungen nach
-Abschnitt III dieses Erlasses gelten für von der Regierung oder dem Kantonsrat
-gewählte Mitglieder der Organe von Organisationen mit kantonaler Beteiligung,
-die nach Art. 2 des Personalgesetzes vom 25. Januar 20112 dem kantonalen Personalrecht unterstehen und eine Vergütung erhalten.*
+Abschnitt III dieses Erlasses gelten für Mitglieder der Organe von Organisationen
+mit kantonaler Beteiligung, die:*
+a)* nach Art. 2 des Personalgesetzes vom 25. Januar 2011 2 dem kantonalen Personalrecht unterstehen und eine Vergütung erhalten und
+b)* gewählt oder mandatiert werden:
+1. vom Kantonsrat oder
+2. von der Regierung oder
+3. von einer der Regierung nachgeordneten Behörde oder Dienststelle.
 2
-
-II. Höhe und Ausrichtung von Vergütungen für Mitglieder oberster
-Leitungsorgane selbständiger öffentlich-rechtlicher Anstalten*
-(2.)
-Art. 2
-1
 
 1
 2
-
-Vergütungsarten
-a) Grundsatz
-
-Die Vergütung besteht aus einer festen Vergütung je Jahr und Taggeldern.*
 
 In Vollzug ab 1. Juni 2016.
 sGS 143.1.
@@ -61,6 +54,18 @@ sGS 143.1.
 nGS 2016-040
 
 145.2
+
+II. Höhe und Ausrichtung von Vergütungen für Mitglieder oberster
+Leitungsorgane selbständiger öffentlich-rechtlicher Anstalten*
+(2.)
+Art. 2
+1
+
+Vergütungsarten
+a) Grundsatz
+
+Die Vergütung besteht aus einer festen Vergütung je Jahr und Taggeldern.*
+
 In ausserordentlichen Situationen kann die Regierung eine zusätzliche Vergütung beschliessen.*
 2
 
@@ -106,15 +111,15 @@ c) Taggeld
 Taggelder werden ausgerichtet für:
 a)* die Teilnahme an Sitzungen des obersten Leitungsorgans sowie an Sitzungen
 zu deren Vor- und Nachbereitung;
-abis)* die Teilnahme an Sitzungen von Ausschüssen nach Art. 3a Abs. 1 Bst. b dieses Erlasses sowie an Sitzungen zu deren Vor- und Nachbereitung;
-b)* die Tätigkeit in Arbeitsgruppen;
-c) die Teilnahme an funktionsbezogenen und notwendigen Fort- und Weiterbildungen;
-d)* die funktionsbezogene und notwendige Teilnahme an Sitzungen und Veranstaltungen;
 1
 
 2
 
 145.2
+abis)* die Teilnahme an Sitzungen von Ausschüssen nach Art. 3a Abs. 1 Bst. b dieses Erlasses sowie an Sitzungen zu deren Vor- und Nachbereitung;
+b)* die Tätigkeit in Arbeitsgruppen;
+c) die Teilnahme an funktionsbezogenen und notwendigen Fort- und Weiterbildungen;
+d)* die funktionsbezogene und notwendige Teilnahme an Sitzungen und Veranstaltungen;
 e)* gesondert vergütete Aufträge.
 Art. 5
 1
@@ -156,6 +161,13 @@ oder den Präsidenten sowie für die Mitglieder von höchstens jeweils Fr. 1'000
 Jahr beschliessen.*
 2
 
+3
+
+sGS 143.11.
+
+3
+
+145.2
 Art. 8
 
 Abrechnung
@@ -170,13 +182,6 @@ Die Abrechnung enthält Angaben zum Zeitaufwand der Mitglieder für die Tätigke
 Die rechnungsführende Stelle der Anstalt übermittelt dem Personaldienst des zuständigen Departementes eine Kopie der Abrechnung.*
 3
 
-3
-
-sGS 143.11.
-
-3
-
-145.2
 Art. 9
 
 Auszahlung
@@ -214,6 +219,13 @@ der Arbeitszeit ausgeübt werden kann;
 b)* zum Fachbereich des betroffenen Mitglieds gehört.
 2
 
+4
+
+4
+
+sGS 143.1.
+
+145.2
 Art. 12
 
 Ausschluss von bezahltem Urlaub und von
@@ -227,17 +239,6 @@ Für die Tätigkeit von Mitgliedern der Organe von Organisationen mit kantonaler
 Beteiligung werden keine Inkonvenienzentschädigungen nach Art. 87 ff. der Personalverordnung vom 13. Dezember 20116 gewährt.*
 2
 
-4
-5
-6
-
-4
-
-sGS 143.1.
-sGS 143.11.
-sGS 143.11.
-
-145.2
 Art. 13
 
 Abrechnung
@@ -274,6 +275,19 @@ mit kantonaler Beteiligung, die nach Art. 2 des Personalgesetzes vom 25. Januar 
 2. abgelieferte Vergütungen.
 1
 
+5
+6
+7
+8
+
+sGS 143.11.
+sGS 143.11.
+sGS 143.1.
+sGS 143.1.
+
+5
+
+145.2
 2
 
 Die Regierung nimmt die Übersicht zur Kenntnis.
@@ -288,13 +302,7 @@ Die Regierung erstattet dem Kantonsrat jährlich mit der Botschaft zur Staatsrec
 Die Regierung erstattet der Kommission des Kantonsrates, die Geschäfte des Finanzhaushalts behandelt, einmal je Amtsdauer Bericht über den Vollzug dieses Erlasses und Anpassungen in Anhang 1 zu diesem Erlass.
 2
 
-7
-8
-
-sGS 143.1.
-sGS 143.1.
-
-5
+6
 
 145.2
 
@@ -304,6 +312,9 @@ Erlass
 Erlasstitel
 Art. 1, Abs. 1
 Art. 1, Abs. 2
+Art. 1, Abs. 2
+Art. 1, Abs. 2, a)
+Art. 1, Abs. 2, b)
 Gliederungstitel 2.
 Art. 2, Abs. 1
 Art. 2, Abs. 2
@@ -337,11 +348,6 @@ Art. 13, Abs. 1, a)
 Art. 13, Abs. 1, b)
 Art. 13, Abs. 2
 Art. 14, Abs. 1, a)
-Art. 14, Abs. 1, a), 2.
-Art. 14, Abs. 1, a), 3.
-Art. 14, Abs. 1, b)
-
-6
 
 Änderungstyp
 Grunderlass
@@ -349,40 +355,40 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 
 nGS-Fundstelle
@@ -390,9 +396,9 @@ nGS-Fundstelle
 2019-051
 2019-051
 2019-051
-2019-051
-2019-051
-2019-051
+2023-022
+2023-022
+2023-022
 2019-051
 2019-051
 2019-051
@@ -432,9 +438,9 @@ Erlassdatum
 02.07.2019
 02.07.2019
 02.07.2019
-02.07.2019
-02.07.2019
-02.07.2019
+21.03.2023
+21.03.2023
+21.03.2023
 02.07.2019
 02.07.2019
 02.07.2019
@@ -474,9 +480,9 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
+01.06.2024
+01.06.2024
+01.06.2024
 01.08.2019
 01.08.2019
 01.08.2019
@@ -511,20 +517,33 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 
+7
+
 145.2
 Bestimmung
+Art. 14, Abs. 1, a), 2.
+Art. 14, Abs. 1, a), 3.
+Art. 14, Abs. 1, b)
 Art. 14, Abs. 1, b), 1.
 Art. 15, Abs. 1
+Anhang 1
 Anhang 1
 Anhang 1
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2019-051
+2019-051
+2019-051
 2019-051
 2019-051
 2019-076
@@ -533,86 +552,26 @@ nGS-Fundstelle
 Erlassdatum
 02.07.2019
 02.07.2019
+02.07.2019
+02.07.2019
+02.07.2019
 02.04.2019
 02.07.2019
 
 Vollzugsbeginn
 01.08.2019
 01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.01.2020
 01.08.2019
 
-Änderungstyp
-Grunderlass
-Inhalt geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
+2023-022
 
-nGS-Fundstelle
-2016-040
-2019-076
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
-2019-051
+21.03.2023
+
+01.06.2024
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -646,18 +605,12 @@ Erlassdatum
 02.07.2019
 02.07.2019
 02.07.2019
-02.07.2019
-02.07.2019
-02.07.2019
-02.07.2019
+
+8
 
 Vollzugsbeginn
 01.06.2016
 01.01.2020
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -718,12 +671,70 @@ Art. 9, Abs. 1
 Art. 11, Abs. 1
 Art. 11, Abs. 2
 Art. 11, Abs. 2, a)
-Art. 11, Abs. 2, b)
-Art. 12, Abs. 1
-Art. 12, Abs. 2
-Art. 13, Abs. 1
 
-7
+Änderungstyp
+Grunderlass
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2016-040
+2019-076
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2019-051
 
 145.2
 Erlassdatum
@@ -737,8 +748,10 @@ Erlassdatum
 02.07.2019
 02.07.2019
 02.07.2019
-
-8
+02.07.2019
+02.07.2019
+02.07.2019
+02.07.2019
 
 Vollzugsbeginn
 01.08.2019
@@ -751,8 +764,16 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Bestimmung
+Art. 11, Abs. 2, b)
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 13, Abs. 1
 Art. 13, Abs. 1, a)
 Art. 13, Abs. 1, b)
 Art. 13, Abs. 2
@@ -764,7 +785,26 @@ Art. 14, Abs. 1, b), 1.
 Art. 15, Abs. 1
 Anhang 1
 
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+
+01.06.2024
+01.06.2024
+01.06.2024
+01.06.2024
+
+Art. 1, Abs. 2
+Art. 1, Abs. 2, a)
+Art. 1, Abs. 2, b)
+Anhang 1
+
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -775,6 +815,10 @@ geändert
 geändert
 geändert
 Name und Inhalt geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
 2019-051
@@ -787,6 +831,16 @@ nGS-Fundstelle
 2019-051
 2019-051
 2019-051
+2019-051
+2019-051
+2019-051
+2019-051
+2023-022
+2023-022
+2023-022
+2023-022
+
+9
 
 145.2
 Anhang 11
@@ -799,8 +853,8 @@ Leitung Ausschuss
 Mitglied in einem Ausschuss
 
 Feste Vergütung
-Fr. 15 000.–
-Fr. 7 500.–
+Fr. 30 000.–
+Fr. 10 000.–
 Fr. 5 000.–
 Fr. 3 500.–
 
@@ -826,7 +880,7 @@ Mitglied in einem Ausschuss
 
 Feste Vergütung
 Fr. 60 000.–
-Fr. 25 000.–
+Fr. 20 000.–
 Fr. 5 000.–
 Fr. 3 500.–
 
@@ -840,17 +894,17 @@ Mitglied in einem Ausschuss
 1
 2
 
-Geändert durch II. Nachtrag vom 2. Juli 2019, nGS 2019-051.
-Eingefügt durch Nachtrag vom 2. April 2019, nGS 2019-076.
-
 Feste Vergütung
-Fr. 15 000.–
-Fr. 7 500.–
+Fr. 30 000.–
+Fr. 10 000.–
 Fr. 5 000.–
 Fr. 3 500.–
 
+Geändert durch III. Nachtrag vom 21. März 2023, nGS 2023-022.
+Eingefügt durch Nachtrag vom 2. April 2019, nGS 2019-076.
+
 145.2
-Psychiatrieverbunde
+Psychiatrie St.Gallen
 Funktion
 Präsidentin oder Präsident
 Mitglied
@@ -858,7 +912,7 @@ Leitung Ausschuss
 Mitglied in einem Ausschuss
 
 Feste Vergütung
-Fr. 40 000.–
+Fr. 60 000.–
 Fr. 20 000.–
 Fr. 5 000.–
 Fr. 3 500.–
@@ -884,8 +938,8 @@ Leitung Ausschuss
 Mitglied in einem Ausschuss
 
 Feste Vergütung
-Fr. 15 000.–
-Fr. 7 500.–
+Fr. 30 000.–
+Fr. 10 000.–
 Fr. 5 000.–
 Fr. 3 500.–
 
@@ -910,8 +964,8 @@ Leitung Ausschuss
 Mitglied in einem Ausschuss
 
 Feste Vergütung
-Fr. 25 000.–
-Fr. 12 500.–
+Fr. 60 000.–
+Fr. 20 000.–
 Fr. 5 000.–
 Fr. 3 500.–
 
@@ -924,7 +978,7 @@ Leitung Ausschuss
 Mitglied in einem Ausschuss
 
 Feste Vergütung
-Fr. 15 000.–
-Fr. 7 500.–
+Fr. 30 000.–
+Fr. 10 000.–
 Fr. 5 000.–
 Fr. 3 500.–
