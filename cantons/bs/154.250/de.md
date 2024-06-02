@@ -3,169 +3,128 @@ jurisdiction: "BS"
 number: "154.250"
 title: "Reglement des Sozialversicherungsgerichts und des Schiedsgerichts in Sozialversicherungssachen"
 lang: "de"
-version: "2016-07-31"
-source: "https://www.lexfind.ch/tolv/223353/de"
+version: "2024-06-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.250/versions/6310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5256"
-format: "pdf"
+format: "lexwork"
 ---
 
-Sozialversicherungsgericht und Schiedsgericht: Reglement
-
 154.250
 
-Reglement des Sozialversicherungsgerichts und des Schiedsgerichts in
-Sozialversicherungssachen
-1)
+Reglement des Sozialversicherungsgerichts und des Schiedsgerichts in Sozialversicherungssachen[^1]
 
-Vom 31. Juli 2016 (Stand 31. Juli 2016)
+Vom 31. Juli 2016 (Stand 3. Juni 2024)
+
 Das Gesamtgericht des Sozialversicherungsgerichts des Kantons Basel-Stadt,
-gestützt auf die §§ 10, 32, 35, 36, 47, 48, 50 des Gesetzes betreffend die Organisation der Gerichte
-und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 2),
+
+gestützt auf die §§ 10, 32, 35, 36, 47, 48, 50 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015[^2],
+
 beschliesst:
 
-A. Sozialversicherungsgericht
-§ 1
+# A. Sozialversicherungsgericht
 
-Gesamtgericht (§ 34 GOG)
+###### § 1 Gesamtgericht (§ 34 GOG)
 
-Das Gesamtgericht erlässt die ihm gesetzlich zugewiesenen Reglemente.
-Das Gesamtgericht wählt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten und deren
-beziehungsweise dessen Stellvertretung für die jeweilige Amtsdauer. Wiederwahlen sind möglich. Bei
-einer Neuwahl hat die oder der im Amte und bei gleicher Amtsdauer die oder der nach dem Lebensal ter älteste Präsidentin oder Präsident den Vorrang.
-3
-Das Gesamtgericht ist bei Anwesenheit von zwei Dritteln seiner stimmberechtigten Mitglieder be schlussfähig.
-4
-Die Beschlüsse werden mit einfachem Mehr gefasst.
-5
-Die Beschlussfassung auf dem Zirkulationsweg ist nur bei Einstimmigkeit möglich.
-1
-2
+<sup>1</sup> Das Gesamtgericht erlässt die ihm gesetzlich zugewiesenen Reglemente.
 
-§ 2
+<sup>2</sup> Das Gesamtgericht wählt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten und deren beziehungsweise dessen Stellvertretung für eine Periode von drei Jahren. Die unmittelbare Wiederwahl ist ausnahmsweise möglich. Bei einer Neuwahl ist das Anciennitätsprinzip in der Regel zu beachten. \*
 
-Präsidienkonferenz (§ 35 GOG)
+<sup>3</sup> Das Gesamtgericht ist bei Anwesenheit von zwei Dritteln seiner stimmberechtigten Mitglieder beschlussfähig.
 
-Die Präsidienkonferenz wählt die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber und
-die Verwaltungschefin oder den Verwaltungschef sowie die Gerichtsschreiberinnen und Gerichtsschreiber.
-2
-Die Präsidienkonferenz ist bei Anwesenheit aller stimmberechtigten Mitglieder beschlussfähig.
-3
-Die Beschlüsse werden mit einfachem Mehr gefasst.
-4
-Die Beschlussfassung auf dem Zirkulationsweg ist nur bei Einstimmigkeit möglich.
-1
+<sup>4</sup> Die Beschlüsse werden mit einfachem Mehr gefasst.
 
-§ 3
-1
+<sup>5</sup> Die Beschlussfassung auf dem Zirkulationsweg ist nur bei Einstimmigkeit möglich.
 
-Die Vorsitzende Präsidentin oder der Vorsitzende Präsident
-a)
-ist besorgt für die Zusammenarbeit mit den anderen Gerichten des Kantons;
-b)
-beaufsichtigt die Tätigkeit der Ersten Gerichtsschreiberin oder des Ersten Gerichtsschreibers sowie der Verwaltungschefin oder des Verwaltungschefs;
-c)
-kann Aufgaben im Einzelnen an die Erste Gerichtsschreiberin oder den Ersten Gerichts schreiber sowie an die Verwaltungschefin oder den Verwaltungschef übertragen.
+###### § 2 Präsidienkonferenz (§ 35 GOG)
 
-§ 4
-1
+<sup>1</sup> Die Präsidienkonferenz wählt die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber und die Verwaltungschefin oder den Verwaltungschef sowie die Gerichtsschreiberinnen und Gerichtsschreiber.
 
-1)
-2)
+<sup>2</sup> Die Präsidienkonferenz ist bei Anwesenheit aller stimmberechtigten Mitglieder beschlussfähig.
 
-Vorsitzende Präsidentin, Vorsitzender Präsident (§ 36 GOG)
+<sup>3</sup> Die Beschlüsse werden mit einfachem Mehr gefasst.
 
-Verwaltungschefin, Verwaltungschef / Erste Gerichtschreiberin, Erster Gerichtsschreiber
+<sup>4</sup> Die Beschlussfassung auf dem Zirkulationsweg ist nur bei Einstimmigkeit möglich.
 
-Die Verwaltungschefin oder der Verwaltungschef
-a)
-leitet die Gerichtsverwaltung;
+###### § 3 Vorsitzende Präsidentin, Vorsitzender Präsident (§ 36 GOG)
 
-Dieser Erlass trägt ein Doppeldatum und zwar 31. 7. 2016 und 18. 5. 2017. Systembedingt kann nur ein Datum angezeigt werden.
-SG 154.100.
+<sup>1</sup> Die Vorsitzende Präsidentin oder der Vorsitzende Präsident
 
-1
+- a) ist besorgt für die Zusammenarbeit mit den anderen Gerichten des Kantons;
+- b) beaufsichtigt die Tätigkeit der Ersten Gerichtsschreiberin oder des Ersten Gerichtsschreibers sowie der Verwaltungschefin oder des Verwaltungschefs;
+- c) kann Aufgaben im Einzelnen an die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber sowie an die Verwaltungschefin oder den Verwaltungschef übertragen.
 
-Sozialversicherungsgericht und Schiedsgericht: Reglement
+###### § 4 Verwaltungschefin, Verwaltungschef / Erste Gerichtschreiberin, Erster Gerichtsschreiber
 
-b)
-c)
-d)
-e)
-2
+<sup>1</sup> Die Verwaltungschefin oder der Verwaltungschef
 
-154.250
+- a) leitet die Gerichtsverwaltung;
+- b) wählt mit Ausnahme der Gerichtsschreiberinnen und Gerichtsschreiber die Mitarbeitenden sowie das Aushilfspersonal des Gerichts;
+- c) übt die Aufsicht über die Gerichtskanzlei aus;
+- d) besorgt die personellen Belange aller Mitarbeitenden;
+- e) erstellt das Budget und ist für die Koordinierung der finanziellen Belange mit den anderen Gerichten besorgt.
 
-wählt mit Ausnahme der Gerichtsschreiberinnen und Gerichtsschreiber die Mitarbeitenden sowie das Aushilfspersonal des Gerichts;
-übt die Aufsicht über die Gerichtskanzlei aus;
-besorgt die personellen Belange aller Mitarbeitenden;
-erstellt das Budget und ist für die Koordinierung der finanziellen Belange mit den anderen Gerichten besorgt.
+<sup>2</sup> Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber
 
-Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber
-a)
-bereitet die Geschäfte der Konferenz des Präsidiums vor;
-b)
-unterstützt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten;
-c)
-betreut und führt die Gerichtsschreiberinnen und Gerichtsschreiber in fachlicher und organisatorischer Hinsicht.
+- a) bereitet die Geschäfte der Konferenz des Präsidiums vor;
+- b) unterstützt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten;
+- c) betreut und führt die Gerichtsschreiberinnen und Gerichtsschreiber in fachlicher und organisatorischer Hinsicht.
 
-Sie oder er hat beratende Stimme an der Konferenz des Präsidiums und an den Sitzungen des Gesamt gerichts.
-§ 5
-1
+Sie oder er hat beratende Stimme an der Konferenz des Präsidiums und an den Sitzungen des Gesamtgerichts.
 
-Die Gerichtsschreiberinnen und Gerichtsschreiber (§ 47 GOG)
+###### § 5 Die Gerichtsschreiberinnen und Gerichtsschreiber (§ 47 GOG)
 
-Die Gerichtsschreiberinnen und Gerichtsschreiber
-a)
-motivieren die an den Gerichtssitzungen getroffenen Urteile;
-b)
-können an der Instruktion beteiligt werden;
-c)
-erteilen Rechtsauskünfte;
-d)
-erledigen weitere, ihnen zugewiesene Aufgaben.
+<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber
 
-§ 6
+- a) motivieren die an den Gerichtssitzungen getroffenen Urteile;
+- b) können an der Instruktion beteiligt werden;
+- c) erteilen Rechtsauskünfte;
+- d) erledigen weitere, ihnen zugewiesene Aufgaben.
 
-Spruchköprer
+###### § 6 Spruchköprer
 
-Das Sozialversicherungsgericht gliedert sich in drei Kammern.
-Jede Präsidentin oder jeder Präsident leitet eine Kammer im jährlichen Turnus.
-3
-Die Präsidienkonferenz beschliesst über die Zuteilung der einzelnen Richterinnen und Richter zu den
-Kammern.
-1
-2
+<sup>1</sup> Das Sozialversicherungsgericht gliedert sich in drei Kammern.
 
-§ 7
+<sup>2</sup> Jede Präsidentin oder jeder Präsident leitet eine Kammer im jährlichen Turnus.
 
-Geschäftsverteilung
+<sup>3</sup> Die Präsidienkonferenz beschliesst über die Zuteilung der einzelnen Richterinnen und Richter zu den Kammern.
 
-Eingehende Fälle werden dem zutreffenden Versicherungszweig zugeordnet.
-Jeder Fall eines Versicherungszweigs wird im regelmässigen Turnus einer Präsidentin oder einem
-Präsidenten zur Instruktion zugewiesen.
-1
-2
+###### § 7 Geschäftsverteilung
 
-§ 8
-1
+<sup>1</sup> Eingehende Fälle werden dem zutreffenden Versicherungszweig zugeordnet.
 
-Zeichnungsberechtigung
+<sup>2</sup> Jeder Fall eines Versicherungszweigs wird im regelmässigen Turnus einer Präsidentin oder einem Präsidenten zur Instruktion zugewiesen.
 
-Die Präsidienkonferenz erlässt eine Visums- und Unterschriftenregelung.
+###### § 8 Zeichnungsberechtigung
 
-B. Schiedsgericht in Sozialversicherungssachen
-§ 9
+<sup>1</sup> Die Präsidienkonferenz erlässt eine Visums- und Unterschriftenregelung.
 
-Ordentliche Kosten
+# B. Schiedsgericht in Sozialversicherungssachen
 
-Die ordentlichen Kosten bestimmen sich nach der Regelung der Gerichtsgebühren in Zivilsachen.
-Zu den ordentlichen Kosten kommen die Vergütungen an die von den Parteien ernannten Mitglieder
-des Schiedsgerichts hinzu. Diese entsprechen dem Doppelten der für die Richterinnen und Richter des
-Sozialversicherungsgerichts geltenden Entschädigungen. In ausserordentlichen Fällen kann das
-Schiedsgericht höhere Vergütungen festlegen.
-1
-2
+###### § 9 Ordentliche Kosten
 
-Schlussbestimmung
+<sup>1</sup> Die ordentlichen Kosten bestimmen sich nach der Regelung der Gerichtsgebühren in Zivilsachen.
+
+<sup>2</sup> Zu den ordentlichen Kosten kommen die Vergütungen an die von den Parteien ernannten Mitglieder des Schiedsgerichts hinzu. Diese entsprechen dem Doppelten der für die Richterinnen und Richter des Sozialversicherungsgerichts geltenden Entschädigungen. In ausserordentlichen Fällen kann das Schiedsgericht höhere Vergütungen festlegen.
+
+*Schlussbestimmung*
+
 Dieses Reglement ist zu publizieren. Es tritt rückwirkend am 31. Juli 2016 in Kraft.
-2
+
+KB 02.09.2017
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 31.07.2016 | 31.07.2016 | Erlass | Erstfassung | KB 02.09.2017 |
+| 20.03.2024 | 03.06.2024 | § 1 Abs. 2 | geändert | KB 29.05.2024 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.07.2016 | 31.07.2016 | Erstfassung | KB 02.09.2017 |
+| § 1 Abs. 2 | 20.03.2024 | 03.06.2024 | geändert | KB 29.05.2024 |
+
+[^1]: Dieser Erlass trägt ein Doppeldatum und zwar 31. 7. 2016 und 18. 5. 2017. Systembedingt kann nur ein Datum angezeigt werden.
+[^2]: SG 154.100.
