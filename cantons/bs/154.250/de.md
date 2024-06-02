@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.250"
 title: "Reglement des Sozialversicherungsgerichts und des Schiedsgerichts in Sozialversicherungssachen"
 lang: "de"
-version: "2016-07-31"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.250/versions/4277/show_as_json"
+version: "2024-06-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.250/versions/6310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5256"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement des Sozialversicherungsgerichts und des Schiedsgerichts in Sozialversicherungssachen[^1]
 
-Vom 31. Juli 2016 (Stand 31. Juli 2016)
+Vom 31. Juli 2016 (Stand 3. Juni 2024)
 
 Das Gesamtgericht des Sozialversicherungsgerichts des Kantons Basel-Stadt,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Das Gesamtgericht erlässt die ihm gesetzlich zugewiesenen Reglemente.
 
-<sup>2</sup> Das Gesamtgericht wählt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten und deren beziehungsweise dessen Stellvertretung für die jeweilige Amtsdauer. Wiederwahlen sind möglich. Bei einer Neuwahl hat die oder der im Amte und bei gleicher Amtsdauer die oder der nach dem Lebensalter älteste Präsidentin oder Präsident den Vorrang.
+<sup>2</sup> Das Gesamtgericht wählt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten und deren beziehungsweise dessen Stellvertretung für eine Periode von drei Jahren. Die unmittelbare Wiederwahl ist ausnahmsweise möglich. Bei einer Neuwahl ist das Anciennitätsprinzip in der Regel zu beachten. \*
 
 <sup>3</sup> Das Gesamtgericht ist bei Anwesenheit von zwei Dritteln seiner stimmberechtigten Mitglieder beschlussfähig.
 
@@ -117,12 +117,14 @@ KB 02.09.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 31.07.2016 | 31.07.2016 | Erlass | Erstfassung | KB 02.09.2017 |
+| 20.03.2024 | 03.06.2024 | § 1 Abs. 2 | geändert | KB 29.05.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.07.2016 | 31.07.2016 | Erstfassung | KB 02.09.2017 |
+| § 1 Abs. 2 | 20.03.2024 | 03.06.2024 | geändert | KB 29.05.2024 |
 
 [^1]: Dieser Erlass trägt ein Doppeldatum und zwar 31. 7. 2016 und 18. 5. 2017. Systembedingt kann nur ein Datum angezeigt werden.
 [^2]: SG 154.100.
