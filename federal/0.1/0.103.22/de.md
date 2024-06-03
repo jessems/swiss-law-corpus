@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20200129/de/xml/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20200129-de-xml-2.xml"
+version: "2024-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20240604/de/xml/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20240604-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Zweites Fakultativprotokoll <br>zum Internationalen Pakt über bürgerliche <br>
 
 Abgeschlossen in New York am 15. Dezember 1989 <br>Von der Bundesversammlung genehmigt am 17. Dezember 1993[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994 <br>In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 29. Januar 2020)
+(Stand am 4. Juni 2024)
 
 Die Vertragsstaaten dieses Protokolls,
 
@@ -106,7 +106,7 @@ Der Generalsekretär der Vereinten Nationen unterrichtet alle in Artikel 48 Absa
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. Januar 2020
+Geltungsbereich am 4. Juni 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -114,6 +114,7 @@ Geltungsbereich am 29. Januar 2020
 | Andorra | 22. September | 2006 | 22. Dezember | 2006 |
 | Angola | 2. Oktober | 2019 | 2. Januar | 2020 |
 | Argentinien | 2. September | 2008 | 2. Dezember | 2008 |
+| Armenien | 18. März | 2021 | 18. Juni | 2021 |
 | Aserbaidschan* | 22. Januar | 1999 B | 22. April | 1999 |
 | Australien | 2. Oktober | 1990 B | 11. Juli | 1991 |
 | Belgien | 8. Dezember | 1998 | 8. März | 1999 |
@@ -124,6 +125,7 @@ Geltungsbereich am 29. Januar 2020
 | Bulgarien | 10. August | 1999 | 10. November | 1999 |
 | Chile* | 26. September | 2008 | 26. Dezember | 2008 |
 | Costa Rica | 5. Juni | 1998 | 5. September | 1998 |
+| Côte d’Ivoire | 3. Mai | 2024 B | 3. August | 2024 |
 | Dänemark | 24. Februar | 1994 | 24. Mai | 1994 |
 | Deutschland** | 18. August | 1992 | 18. November | 1992 |
 | Dominikanische Republik | 21. September | 2016 B | 21. Dezember | 2016 |
@@ -144,6 +146,7 @@ Geltungsbereich am 29. Januar 2020
 | Italien** | 14. Februar | 1995 | 14. Mai | 1995 |
 | Kanada | 25. November | 2005 B | 25. Februar | 2006 |
 | Kap Verde | 19. Mai | 2000 B | 19. August | 2000 |
+| Kasachstan | 24. März | 2022 | 24. Juni | 2022 |
 | Kirgisistan | 6. Dezember | 2010 B | 6. März | 2011 |
 | Kolumbien | 5. August | 1997 B | 5. November | 1997 |
 | Kroatien | 12. Oktober | 1995 B | 12. Januar | 1996 |
@@ -205,7 +208,7 @@ Geltungsbereich am 29. Januar 2020
 | Insel Man | 10. Dezember | 1999 | 10. März | 2000 |
 | Jersey | 10. Dezember | 1999 | 10. März | 2000 |
 | Zypern | 10. September | 1999 B | 10. Dezember | 1999 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1994 2201
 [^2]: SR 0.103.2
