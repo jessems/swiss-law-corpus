@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "fr"
-version: "2023-06-06"
-source: "https://www.lexfind.ch/tolv/230629/fr"
+version: "2024-06-04"
+source: "https://www.lexfind.ch/tolv/239736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 612.21
 Ordonnance précisant certains montants
 liés aux derniers comptes de l'Etat
-du 06.06.2023 (version entrée en vigueur le 06.06.2023)
+du 04.06.2024 (version entrée en vigueur le 04.06.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 45 et 46 de la Constitution du canton de Fribourg du
@@ -23,8 +23,8 @@ Vu l'article 134b de la loi du 6 avril 2001 sur l'exercice des droits politiques
 (LEDP);
 Vu les articles 30, 43 et 44 de la loi du 25 novembre 1994 sur les finances de
 l'Etat (LFE);
-Vu le décret du 24 mai 2023 relatif au compte d'Etat du canton de Fribourg
-pour l'année 2022;
+Vu le décret du 22 mai 2024 relatif au compte d'Etat du canton de Fribourg
+pour l'année 2023;
 Considérant:
 Tant la Constitution cantonale que les lois susmentionnées se réfèrent au total
 des dépenses ou des charges des comptes pour déclencher le referendum financier, pour entraîner un vote à la majorité des membres du Grand Conseil
@@ -41,6 +41,7 @@ Art. 1
 Les comptes de référence pour le calcul des montants mentionnés à l'article 2 sont les derniers comptes arrêtés par le Grand Conseil avant l'adoption
 du projet de loi ou de décret par le Conseil d'Etat ou avant la décision du
 Conseil d'Etat.
+
 1
 
 612.21
@@ -49,8 +50,8 @@ Montants liés aux derniers comptes de l'Etat – O
 
 Art. 2
 1
-Sur la base des comptes 2022 de l'Etat de Fribourg adoptés par le Grand
-Conseil le 24 mai 2023, les montants déterminants à prendre en considération
+Sur la base des comptes 2023 de l'Etat de Fribourg adoptés par le Grand
+Conseil le 22 mai 2024, les montants déterminants à prendre en considération
 sont les suivants:
 Bases constitutionnelles et légales
 
@@ -64,13 +65,13 @@ Montants
 
 Total des dépenses *
 
-> Fr. 47'455'818
+> Fr. 44'683'182
 
 – Referendum financier facultatif > ¼ %
 
 Total des dépenses *
 
-> Fr. 11'863'954
+> Fr. 11'170'796
 
 ♦ Constitution du canton de Fribourg du 16 mai 2004 (art. 45 et
 46)
@@ -84,13 +85,13 @@ Grand Conseil (art. 141)
 
 Total des dépenses *
 
-> Fr. 5'931'977
+> Fr. 5'585'398
 
 – Dépenses périodiques
 
 > 1/40 % Total des dépenses *
 
-> Fr. 1'186'395
+> Fr. 1'117'080
 
 – Diminution de recettes
 
@@ -98,13 +99,13 @@ Total des dépenses *
 
 Total des dépenses *
 
-> Fr. 5'931'977
+> Fr. 5'585'398
 
 >½‰
 
 Total des dépenses *
 
-> Fr. 2'372'791
+> Fr. 2'234'159
 
 – Art. 30: crédit d'engagement
 >⅛%
@@ -113,7 +114,7 @@ d'investissements
 
 Total des dépenses *
 
-> Fr. 5'931'977
+> Fr. 5'585'398
 
 ♦ Loi du 6 avril 2001 sur l'exercice des droits politiques
 (art. 134b)
@@ -123,6 +124,7 @@ Total des dépenses *
 les finances de l'Etat
 
 – Art. 43: compétences financières du Grand Conseil
+
 2
 
 612.21
@@ -143,7 +145,7 @@ Montants
 Total des
 charges **
 
-> Fr. 22'584'217
+> Fr. 21'110'944
 
 • autres compétences financières
 
@@ -152,7 +154,7 @@ charges **
 Total des
 charges **
 
-> Fr. 903'369
+> Fr. 844'438
 
 • achat et aliénation du patrimoine financier
 
@@ -161,7 +163,7 @@ charges **
 Total des
 charges **
 
-≤ Fr. 22'584'217
+≤ Fr. 21'110'944
 
 • autres compétences financières
 
@@ -170,14 +172,14 @@ charges **
 Total des
 charges **
 
-≤ Fr. 903'369
+≤ Fr. 844'438
 
 – Art. 44: compétences financières du Conseil d'Etat
 
-* Total des charges et dépenses 2022: page 2 du fascicule des comptes de
-l'Etat de Fribourg 2022.
-** Total des charges du compte de résultat 2022: page 2 du fascicule des
-comptes de l'Etat de Fribourg 2022.
+* Total des charges et dépenses 2023: page 2 du fascicule des comptes de
+l'Etat de Fribourg 2023.
+** Total des charges du compte de résultat 2023: page 2 du fascicule des
+comptes de l'Etat de Fribourg 2023.
 
 3
 
@@ -189,7 +191,7 @@ Adoption
 
 Elément touché
 
-06.06.2023
+04.06.2024
 
 Acte
 
@@ -199,17 +201,17 @@ acte de base
 
 Entrée en
 vigueur
-06.06.2023
+04.06.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-06.06.2023
+04.06.2024
 
 Source (ROF depuis 2002)
 
-2023_050
+2024_042
 
 Tableau des modifications – Par article
 Elément touché
@@ -220,8 +222,8 @@ modification
 acte de base
 
 Adoption
-06.06.2023
+04.06.2024
 
 4
 
-2023_050
+2024_042
