@@ -4,12 +4,14 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
 lang: "fr"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20200129/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20200129-fr-xml-2.xml"
+version: "2024-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20240604/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20240604-fr-xml-5.xml"
 format: "akn"
 ---
 
 0.103.22
+
+RO **1994** 2202; FF **1993** I 943
 
 Texte original
 
@@ -23,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 16 juin 1994
 
 Entré en vigueur pour la Suisse le 16 septembre 1994
 
-(Etat le 29 janvier 2020)
+(État le 4 juin 2024)
 
 Les États parties au présent Protocole,
 
@@ -110,9 +112,9 @@ Le Secrétaire général de l’Organisation des Nations Unies informera tous le
 
 (Suivent les signatures)
 
-Champ d’application le 29 janvier 2020
+Champ d’application le 4 juin 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 28 août | 2002 A | 28 novembre | 2002 |
 | Albanie | 17 octobre | 2007 A | 17 janvier | 2008 |
@@ -120,6 +122,7 @@ Champ d’application le 29 janvier 2020
 | Andorre | 22 septembre | 2006 | 22 décembre | 2006 |
 | Angola | 2 octobre | 2019 | 2 janvier | 2020 |
 | Argentine | 2 septembre | 2008 | 2 décembre | 2008 |
+| Arménie | 18 mars | 2021 | 18 juin | 2021 |
 | Australie | 2 octobre | 1990 A | 11 juillet | 1991 |
 | Autriche** | 2 mars | 1993 | 2 juin | 1993 |
 | Azerbaïdjan* | 22 janvier | 1999 A | 22 avril | 1999 |
@@ -135,6 +138,7 @@ Champ d’application le 29 janvier 2020
 | Chypre | 10 septembre | 1999 A | 10 décembre | 1999 |
 | Colombie | 5 août | 1997 A | 5 novembre | 1997 |
 | Costa Rica | 5 juin | 1998 | 5 septembre | 1998 |
+| Côte d’Ivoire | 3 mai | 2024 A | 3 août | 2024 |
 | Croatie | 12 octobre | 1995 A | 12 janvier | 1996 |
 | Danemark | 24 février | 1994 | 24 mai | 1994 |
 | Djibouti | 5 novembre | 2002 A | 5 février | 2003 |
@@ -154,6 +158,7 @@ Champ d’application le 29 janvier 2020
 | Irlande** | 18 juin | 1993 A | 18 septembre | 1993 |
 | Islande | 2 avril | 1991 | 11 juillet | 1991 |
 | Italie** | 14 février | 1995 | 14 mai | 1995 |
+| Kazakhstan | 24 mars | 2022 | 24 juin | 2022 |
 | Kirghizistan | 6 décembre | 2010 A | 6 mars | 2011 |
 | Lettonie | 19 avril | 2013 A | 19 juillet | 2013 |
 | Libéria | 16 septembre | 2005 A | 16 décembre | 2005 |
@@ -181,7 +186,7 @@ Champ d’application le 29 janvier 2020
 | Pays-Bas** <sup>a</sup> | 26 mars | 1991 | 11 juillet | 1991 |
 | [tab] Aruba | 26 mars | 1991 | 11 juillet | 1991 |
 | Curaçao | 26 mars | 1991 | 11 juillet | 1991 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 26 mars | 1991 | 11 juillet | 1991 |
+| Partie caraïbe (Bonaire, Sint<br> Eustatius et Saba) | 26 mars | 1991 | 11 juillet | 1991 |
 | Sint Maarten | 26 mars | 1991 | 11 juillet | 1991 |
 | Philippines | 20 novembre | 2007 | 20 février | 2008 |
 | Pologne** | 25 avril | 2014 | 25 juillet | 2014 |
@@ -209,7 +214,7 @@ Champ d’application le 29 janvier 2020
 | Ukraine | 25 juillet | 2007 A | 25 octobre | 2007 |
 | Uruguay | 21 janvier | 1993 | 21 avril | 1993 |
 | Venezuela | 22 février | 1993 | 22 mai | 1993 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-[^1]: RO 1994 2202; FF 1993 I 943 RO 1994 2201
+[^1]: RO 1994 2201
 [^2]: RS 0.103.2
