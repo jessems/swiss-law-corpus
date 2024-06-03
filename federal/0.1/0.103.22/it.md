@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
 lang: "it"
-version: "2020-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20200129/it/xml/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20200129-it-xml-2.xml"
+version: "2024-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20240604/it/xml/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20240604-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Secondo Protocollo facoltativo<br>al Patto internazionale relativo ai diritti civili<br>e politici, volto ad abolire la pena di morte
 
-Concluso a Nuova York il 15 dicembre 1989
+Concluso a Nuova York il 15 dicembre 1989<br>Approvato dall’Assemblea federale il 17 dicembre 1993[^1]<br>Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994<br>Entrato in vigore per la Svizzera il 16 settembre 1994
 
-Approvato dall’Assemblea federale il 17 dicembre 1993[^1]
-
-Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
-
-Entrato in vigore per la Svizzera il 16 settembre 1994
-
-(Stato 29 gennaio 2020)
+(Stato 4 giugno 2024)
 
 Gli Stati parte al presente Protocollo,
 
@@ -101,7 +95,7 @@ Il Segretario generale delle Nazioni Unite informerà tutti gli Stati indicati a
 
 - a) delle riserve, comunicazioni e notifiche ricevute secondo l’articolo 2 del presente Protocollo;
 - b) delle dichiarazioni fatte in virtù degli articoli 4 e 5 del presente Protocollo;
-- e) delle firme apposte al presente Protocollo e degli strumenti di ratifica e d’adesione depositati conformemente all’articolo 7 del presente Protocollo;
+- c) delle firme apposte al presente Protocollo e degli strumenti di ratifica e d’adesione depositati conformemente all’articolo 7 del presente Protocollo;
 - d) della data in cui il presente Protocollo entrerà in vigore in conformità all’articolo 8.
 
 ###### Art. 11
@@ -112,14 +106,15 @@ Il Segretario generale delle Nazioni Unite informerà tutti gli Stati indicati a
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 gennaio 2020
+Campo d’applicazione il 4 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di<br> successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Albania | 17 ottobre | 2007 A | 17 gennaio | 2008 |
+| Albania | 17 ottobre | 2007 A | 17 ottobre | 2008 |
 | Andorra | 22 settembre | 2006 | 22 dicembre | 2006 |
 | Angola | 2 ottobre | 2019 | 2 gennaio | 2020 |
 | Argentina | 2 settembre | 2008 | 2 dicembre | 2008 |
+| Armenia | 18 marzo | 2021 | 18 giugno | 2021 |
 | Australia | 2 ottobre | 1990 A | 11 luglio | 1991 |
 | Austria<sup>**</sup> | 2 marzo | 1993 | 2 giugno | 1993 |
 | Azerbaigian<sup>*</sup> | 22 gennaio | 1999 A | 22 aprile | 1999 |
@@ -135,6 +130,7 @@ Campo d’applicazione il 29 gennaio 2020
 | Cile<sup>*</sup> | 26 settembre | 2008 | 26 dicembre | 2008 |
 | Cipro | 10 settembre | 1999 A | 10 dicembre | 1999 |
 | Colombia | 5 agosto | 1997 A | 5 novembre | 1997 |
+| Costa d’Avorio | 3 maggio | 2024 A | 3 agosto | 2024 |
 | Costa Rica | 5 giugno | 1998 | 5 settembre | 1998 |
 | Croazia | 12 ottobre | 1995 A | 12 gennaio | 1996 |
 | Danimarca | 24 febbraio | 1994 | 24 maggio | 1994 |
@@ -156,6 +152,7 @@ Campo d’applicazione il 29 gennaio 2020
 | Irlanda<sup>**</sup> | 18 giugno | 1993 A | 18 settembre | 1993 |
 | Islanda | 2 aprile | 1991 | 11 luglio | 1991 |
 | Italia<sup>**</sup> | 14 febbraio | 1995 | 14 maggio | 1995 |
+| Kazakistan | 24 marzo | 2022 | 24 giugno | 2022 |
 | Kirghizistan | 6 dicembre | 2010 A | 6 marzo | 2011 |
 | Lettonia | 19 aprile | 2013 A | 19 luglio | 2013 |
 | Liberia | 16 settembre | 2005 A | 16 dicembre | 2005 |
@@ -178,7 +175,7 @@ Campo d’applicazione il 29 gennaio 2020
 | Nuova Zelanda | 22 febbraio | 1990 | 11 luglio | 1991 |
 | Paesi Bassi<sup>**</sup> <sup>a</sup> | 26 marzo | 1991 | 11 luglio | 1991 |
 | Curaçao | 26 marzo | 1991 | 11 luglio | 1991 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 26 marzo | 1991 | 11 luglio | 1991 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 26 marzo | 1991 | 11 luglio | 1991 |
 | Sint Maarten | 26 marzo | 1991 | 11 luglio | 1991 |
 | Palestina | 18 marzo | 2019 A | 18 giugno | 2019 |
 | Panama | 21 gennaio | 1993 A | 21 aprile | 1993 |
@@ -210,7 +207,7 @@ Campo d’applicazione il 29 gennaio 2020
 | Uruguay | 21 gennaio | 1993 | 21 aprile | 1993 |
 | Uzbekistan | 23 dicembre | 2008 A | 23 marzo | 2009 |
 | Venezuela | 22 febbraio | 1993 | 22 maggio | 1993 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup>Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1994 2201
