@@ -4,12 +4,14 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai fini della registrazione dei marchi, riveduto a Ginevra il 13 maggio 1977"
 lang: "it"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20211005/it/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20211005-it-xml-2.xml"
+version: "2024-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20240605/it/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20240605-it-xml-13.xml"
 format: "akn"
 ---
 
 0.232.112.9
+
+RU **1986** 532; FF **1985** I 481
 
 Traduzione
 
@@ -17,9 +19,9 @@ Accordo di Nizza<br>sulla classificazione internazionale<br>dei prodotti e dei s
 
 Concluso a Ginevra il 13 maggio 1977<br>Approvato dall’Assemblea federale il 16 settembre 1985[^1]<br>Istrumenti di ratificazione depositati dalla Svizzera il 22 gennaio 1986<br>Entrato in vigore per la Svizzera il 22 aprile 1986
 
-(Stato 5 ottobre 2021)
+(Stato 5 giugno 2024)
 
-###### Art. 1 Costituzione di una Unione particolare;<br>adozione di una classificazione internazionale;<br>definizione e lingue della classificazione
+###### Art. 1 Costituzione di una Unione particolare; adozione di una classificazione internazionale; definizione e lingue della classificazione
 
 1) I Paesi ai quali si applica il presente Accordo sono costituiti in Unione particolare e adottano una classificazione comune dei prodotti e dei servizi ai fini della registrazione dei marchi (qui di seguito denominata «classificazione»).
 
@@ -178,7 +180,7 @@ Concluso a Ginevra il 13 maggio 1977<br>Approvato dall’Assemblea federale il 1
 
 1) Ciascun Paese dell’Unione particolare che ha firmato il presente Atto può ratificarlo e, se non l’ha firmato, può aderirvi.
 
-2) Ogni Paese estraneo all’Unione particolare, che fa parte della Convenzione di Parigi per la protezione della proprietà industriale 1), può aderire al presente Atto e divenire così membro dell’Unione particolare.
+2) Ogni Paese estraneo all’Unione particolare, che fa parte della Convenzione di Parigi per la protezione della proprietà industriale[^6] può aderire al presente Atto e divenire così membro dell’Unione particolare.
 
 3) Gli strumenti di ratifica e d’adesione devono essere depositati presso il Direttore generale.
 
@@ -195,7 +197,7 @@ Concluso a Ginevra il 13 maggio 1977<br>Approvato dall’Assemblea federale il 1
 
 ###### Art. 10 Durata
 
-Il presente Accordo ha la stessa durata della Convenzione di Parigi per la protezione della proprietà industriale[^6].
+Il presente Accordo ha la stessa durata della Convenzione di Parigi per la protezione della proprietà industriale[^7].
 
 ###### Art. 11 Revisione
 
@@ -215,12 +217,12 @@ Il presente Accordo ha la stessa durata della Convenzione di Parigi per la prote
 
 ###### Art. 13 Rinvio all’articolo 24 della Convenzione di Parigi
 
-Sono applicabili al presente Accordo le disposizioni dell’articolo 24 dell’Atto di Stoccolma del 1967[^7] della Convenzione di Parigi per la protezione della proprietà industriale; tuttavia, se tali disposizioni verranno modificate in futuro, l’ultima modificazione si applicherà al presente Accordo nei confronti di quei Paesi dell’Unione particolare che sono vincolati da tale modificazione.
+Sono applicabili al presente Accordo le disposizioni dell’articolo 24 dell’Atto di Stoccolma del 1967[^8] della Convenzione di Parigi per la protezione della proprietà industriale; tuttavia, se tali disposizioni verranno modificate in futuro, l’ultima modificazione si applicherà al presente Accordo nei confronti di quei Paesi dell’Unione particolare che sono vincolati da tale modificazione.
 
 ###### Art. 14 Firma; lingue; funzioni di depositario; notificazioni
 
 - 1) a) Il presente Atto è firmato in un solo esemplare originale nelle lingue francese e inglese, i due testi facendo ugualmente fede, ed è depositato presso il Direttore generale.
-- b) Testi ufficiali del presente Atto sono preparati a cura del Direttore generale, previa consultazione dei governi interessati e nei due mesi che seguono la firma del presente Atto, nelle altre due lingue, il russo e lo spagnolo, nelle quali, insieme alle lingue di cui al comma a), sono stati firmati i testi autentici della Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale[^8].
+- b) Testi ufficiali del presente Atto sono preparati a cura del Direttore generale, previa consultazione dei governi interessati e nei due mesi che seguono la firma del presente Atto, nelle altre due lingue, il russo e lo spagnolo, nelle quali, insieme alle lingue di cui al comma a), sono stati firmati i testi autentici della Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale[^9].
 - c) Testi ufficiali del presente Atto sono preparati a cura del Direttore generale, previa consultazione dei governi interessati, nelle lingue araba, italiana, portoghese e tedesca, e nelle altre lingue che l’Assemblea può indicare.
 
 2) Il presente Atto rimane aperto alla firma fino al 31 dicembre 1977.
@@ -229,7 +231,7 @@ Sono applicabili al presente Accordo le disposizioni dell’articolo 24 dell’A
 
 4) Il Direttore generale fa registrare il presente Atto presso il Segretariato dell’Organizzazione delle Nazioni Unite.
 
-5) Il Direttore generale notifica ai governi di tutti i Paesi che fanno parte della convenzione di Parigi per la protezione della proprietà industriale[^9]:
+5) Il Direttore generale notifica ai governi di tutti i Paesi che fanno parte della convenzione di Parigi per la protezione della proprietà industriale[^10]:
 
 - i) le firme apposte secondo il paragrafo 1;
 - ii) il deposito di strumenti di ratifica o di adesione secondo l’articolo 9.3);
@@ -244,9 +246,9 @@ Fatto a Ginevra il 13 maggio 1977.
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 ottobre 2021
+Campo d’applicazione il 5 giugno 2024
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 giugno | 2003 A | 19 settembre | 2003 |
 | Antigua e Barbuda | 25 marzo | 2019 A | 25 giugno | 2019 |
@@ -275,10 +277,11 @@ Campo d’applicazione il 5 ottobre 2021
 | Danimarca | 3 marzo | 1981 A | 3 giugno | 1981 |
 | Dominica | 8 giugno | 2000 A | 8 settembre | 2000 |
 | Egitto | 18 marzo | 2005 A | 18 giugno | 2005 |
+| Emirati Arabi Uniti | 18 gennaio | 2022 A | 18 aprile | 2022 |
 | Estonia | 24 febbraio | 1996 A | 27 maggio | 1996 |
 | Finlandia | 12 luglio | 1978 | 6 febbraio | 1979 |
 | Francia | 18 gennaio | 1980 | 22 aprile | 1980 |
-| Dipartimenti e territori d'oltre<br> mare | 18 gennaio | 1980 | 22 aprile | 1980 |
+| Dipartimenti e territori d’oltre<br> mare | 18 gennaio | 1980 | 22 aprile | 1980 |
 | Georgia | 29 novembre | 2002 A | 28 febbraio | 2003 |
 | Germania | 28 settembre | 1981 | 12 gennaio | 1982 |
 | Giamaica | 7 novembre | 2005 A | 7 febbraio | 2006 |
@@ -287,6 +290,7 @@ Campo d’applicazione il 5 ottobre 2021
 | Grecia | 7 agosto | 1998 A | 7 novembre | 1998 |
 | Guinea | 5 agosto | 1996 A | 5 novembre | 1996 |
 | India | 7 giugno | 2019 A | 7 settembre | 2019 |
+| Indonesia | 7 luglio | 2023 A | 7 ottobre | 2023 |
 | Iran | 12 aprile | 2018 A | 12 luglio | 2018 |
 | Irlanda | 31 ottobre | 1978 | 6 febbraio | 1979 |
 | Islanda | 23 dicembre | 1994 A | 9 aprile | 1995 |
@@ -312,6 +316,7 @@ Campo d’applicazione il 5 ottobre 2021
 | Paesi Bassi | 11 maggio | 1979 | 15 agosto | 1979 |
 | Aruba | 2 febbraio | 1994 | 28 febbraio | 1994 |
 | Paraguay | 31 maggio | 2021 A | 31 agosto | 2021 |
+| Perù* | 18 luglio | 2022 A | 18 ottobre | 2022 |
 | Polonia | 4 dicembre | 1996 A | 4 marzo | 1997 |
 | Portogallo | 30 aprile | 1982 | 30 luglio | 1982 |
 | Regno Unito | 30 marzo | 1979 | 3 luglio | 1979 |
@@ -341,14 +346,15 @@ Campo d’applicazione il 5 ottobre 2021
 | Ungheria | 19 maggio | 1982 | 21 agosto | 1982 |
 | Uruguay | 19 ottobre | 1999 A | 19 gennaio | 2000 |
 | Uzbekistan | 12 ottobre | 2001 A | 12 gennaio | 2002 |
-| <sup>a</sup> L’Acc. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/classification/nice/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’Acc. non si applica a Tokelau.[tab] |  |  |  |  |
 
-[^1]: RU 1986 532; FF 1985 I 481 RU 1986 531
+[^1]: RU 1986 531
 [^2]: RS 0.230
 [^3]: RS 0.232.112.7
 [^4]: RS 0.232.112.8
-[^5]: RS 0.232.01/.04
-[^6]: RS 0.232.01/.04
-[^7]: RS 0.232.04
-[^8]: RS 0.230
-[^9]: RS 0.232.01/.04
+[^5]: RS 0.232.01,0.232.02,0.232.03, 0.232.04
+[^6]: RS 0.232.01,0.232.02,0.232.03, 0.232.04
+[^7]: RS 0.232.01,0.232.02,0.232.03, 0.232.04
+[^8]: RS 0.232.04
+[^9]: RS 0.230
+[^10]: RS 0.232.01,0.232.02,0.232.03, 0.232.04
