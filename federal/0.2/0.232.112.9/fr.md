@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Arrangement de Nice concernant la classification internationale des produits et des services aux fins de l'enregistrement des marques, révisé à Genève le 13 mai 1977"
 lang: "fr"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20211005/fr/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20211005-fr-xml-2.xml"
+version: "2024-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20240605/fr/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20240605-fr-xml-13.xml"
 format: "akn"
 ---
 
@@ -25,16 +25,19 @@ Instrument de ratification déposé par la Suisse le 22 janvier 1986
 
 Entré en vigueur pour la Suisse le 22 avril 1986
 
-(Etat le 5 octobre 2021)
+(État le 5 juin 2024)
 
 ###### Art. 1 Constitution d’une Union particulière; adoption d’une classification internationale, définition et langues de la classification
 
 1) Les pays auxquels s’applique le présent Arrangement sont constitués à l’état d’Union particulière et adoptent une classification commune des produits et des services aux fins de l’enregistrement des marques (ci‑après dénommée «classification»).
 
-- [tab] 2) La classification comprend:
+2) La classification comprend:
+
 - i) une liste des classes, accompagnée, le cas échéant, de notes explicatives;
 - ii) une liste alphabétique des produits et des services (ci‑après dénommée «liste alphabétique»), avec l’indication de la classe dans laquelle chaque produit ou service est rangé.
-- [tab] 3) La classification est constituée par:
+
+3) La classification est constituée par:
+
 - i) la classification qui a été publiée en 1971 par le Bureau international de la propriété intellectuelle (ci‑après dénommé «Bureau international») visé dans la Convention instituant l’Organisation Mondiale de la Propriété Intellectuelle[^2], étant entendu, toutefois, que les notes explicatives de la liste des classes qui figurent dans cette publication seront considérées comme provisoires et comme étant des recommandations jusqu’à ce que des notes explicatives de la liste des classes soient établies par le Comité d’experts visé à l’art. 3,
 - ii) les modifications et compléments qui sont entrés en vigueur, conformément à l’art. 4. 1) de l’Arrangement de Nice du 15 juin 1957[^3] et de l’Acte de Stockholm du 14 juillet 1967[^4] de cet Arrangement, avant l’entrée en vigueur du présent Acte;
 - iii) les changements apportés par la suite en vertu de l’art. 3 du présent Acte et qui entrent en vigueur conformément à l’art. 4.1) du présent Acte.
@@ -251,7 +254,7 @@ Fait à Genève, le 13 mai 1977.
 
 (Suivent les signatures)
 
-Champ d’application le 5 octobre 2021
+Champ d’application le 5 juin 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -282,6 +285,7 @@ Champ d’application le 5 octobre 2021
 | Danemark | 3 mars | 1981 A | 3 juin | 1981 |
 | Dominique | 8 juin | 2000 A | 8 septembre | 2000 |
 | Égypte | 18 mars | 2005 A | 18 juin | 2005 |
+| Émirats arabes unis | 18 janvier | 2022 A | 18 avril | 2022 |
 | Espagne | 2 février | 1979 | 9 mai | 1979 |
 | Estonie | 24 février | 1996 A | 27 mai | 1996 |
 | États-Unis | 29 novembre | 1983 | 29 février | 1984 |
@@ -293,6 +297,7 @@ Champ d’application le 5 octobre 2021
 | Guinée | 5 août | 1996 A | 5 novembre | 1996 |
 | Hongrie | 19 mai | 1982 | 21 août | 1982 |
 | Inde | 7 juin | 2019 A | 7 septembre | 2019 |
+| Indonésie | 7 juillet | 2023 A | 7 octobre | 2023 |
 | Iran | 12 avril | 2018 A | 12 juillet | 2018 |
 | Irlande | 31 octobre | 1978 | 6 février | 1979 |
 | Islande | 23 décembre | 1994 A | 9 avril | 1995 |
@@ -322,6 +327,7 @@ Champ d’application le 5 octobre 2021
 | Paraguay | 31 mai | 2021 A | 31 août | 2021 |
 | Pays-Bas | 11 mai | 1979 | 15 août | 1979 |
 | [tab]Aruba | 2 février | 1994 | 28 février | 1994 |
+| Pérou* | 18 juillet | 2022 A | 18 octobre | 2022 |
 | Pologne | 4 décembre | 1996 A | 4 mars | 1997 |
 | Portugal | 30 avril | 1982 | 30 juillet | 1982 |
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
@@ -348,17 +354,17 @@ Champ d’application le 5 octobre 2021
 | Turquie | 1<sup>er</sup> octobre | 1995 A | 1<sup>er</sup> janvier | 1996 |
 | Ukraine | 29 septembre | 2000 A | 29 décembre | 2000 |
 | Uruguay | 19 octobre | 1999 A | 19 janvier | 2000 |
-| <sup>a</sup>L’Arrangement ne s’applique pas à Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int > Français > Trouver et découvrir > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Arrangement ne s’applique pas à Tokélaou. |  |  |  |  |
 
 [^1]: RO 1986 531
 [^2]: RS 0.230
 [^3]: RS 0.232.112.7
 [^4]: RS 0.232.112.8
-[^5]: RS 0.232.01,0.232.04
+[^5]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
 [^6]: Modification du 2 oct. 1979.
 [^7]: Modification du 2 oct. 1979.
-[^8]: RS 0.232.01/.04
-[^9]: RS 0.232.01/.04
+[^8]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
+[^9]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
 [^10]: RS 0.232.04
 [^11]: RS 0.230
-[^12]: RS 0.232.01/.04
+[^12]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
