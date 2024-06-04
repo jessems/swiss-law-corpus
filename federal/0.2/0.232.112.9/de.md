@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Abkommen von Nizza über die internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, revidiert in Genf am 13. Mai 1977"
 lang: "de"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20211005/de/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20211005-de-xml-2.xml"
+version: "2024-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20240605/de/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20240605-de-xml-13.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen von Nizza <br>über die internationale Klassifikation von Waren <br>und
 
 Abgeschlossen in Genf am 13. Mai 1977 <br>Von der Bundesversammlung genehmigt am 16. September 1985[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1986 <br>In Kraft getreten für die Schweiz am 22. April 1986
 
-(Stand am 5. Oktober 2021)
+(Stand am 5. Juni 2024)
 
 ###### Art. 1 Bildung eines besonderen Verbandes; <br>Annahme einer internationalen Klassifikation, <br>Begriffsbestimmung und Sprachen der Klassifikation
 
@@ -246,7 +246,7 @@ Geschehen in Genf am 13. Mai 1977.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Oktober 2021
+Geltungsbereich am 5. Juni 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -268,7 +268,7 @@ Geltungsbereich am 5. Oktober 2021
 | Hongkong | 22. November | 2012 | 27. Februar | 2013 |
 | Macau | 1. November | 1999 | 20. Dezember | 1999 |
 | Dänemark | 3. März | 1981 B | 3. Juni | 1981 |
-| Deutschland* | 28. September | 1981 | 12. Januar | 1982 |
+| Deutschland | 28. September | 1981 | 12. Januar | 1982 |
 | Dominica | 8. Juni | 2000 B | 8. September | 2000 |
 | Estland | 24. Februar | 1996 B | 27. Mai | 1996 |
 | Finnland | 12. Juli | 1978 | 6. Februar | 1979 |
@@ -278,6 +278,7 @@ Geltungsbereich am 5. Oktober 2021
 | Griechenland | 7. August | 1998 B | 7. November | 1998 |
 | Guinea | 5. August | 1996 B | 5. November | 1996 |
 | Indien | 7. Juni | 2019 B | 7. September | 2019 |
+| Indonesien | 7. Juli | 2023 B | 7. Oktober | 2023 |
 | Iran | 12. April | 2018 B | 12. Juli | 2018 |
 | Irland | 31. Oktober | 1978 | 6. Februar | 1979 |
 | Island | 23. Dezember | 1994 B | 9. April | 1995 |
@@ -312,6 +313,7 @@ Geltungsbereich am 5. Oktober 2021
 | Norwegen | 6. April | 1981 | 7. Juli | 1981 |
 | Österreich | 19. Mai | 1982 | 21. August | 1982 |
 | Paraguay | 31. Mai | 2021 B | 31. August | 2021 |
+| Peru* | 18. Juli | 2022 B | 18. Oktober | 2022 |
 | Polen | 4. Dezember | 1996 B | 4. März | 1997 |
 | Portugal | 30. April | 1982 | 30. Juli | 1982 |
 | Rumänien | 31. März | 1998 B | 30. Juni | 1998 |
@@ -338,22 +340,24 @@ Geltungsbereich am 5. Oktober 2021
 | Ungarn | 19. Mai | 1982 | 21. August | 1982 |
 | Uruguay | 19. Oktober | 1999 B | 19. Januar | 2000 |
 | Usbekistan | 12. Oktober | 2001 B | 12. Januar | 2002 |
+| Vereinigte Arabische Emirate | 18. Januar | 2022 B | 18. April | 2022 |
 | Vereinigte Staaten | 29. November | 1983 | 29. Februar | 1984 |
 | Vereinigtes Königreich | 30. März | 1979 | 3. Juli | 1979 |
 | Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
 | Guernsey | 23. Dezember | 2020 | 23. März | 2021 |
 | Insel Man | 23. Dezember | 2020 | 23. März | 2021 |
-| <sup>a</sup>Das Abkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/treaties/fr/classification/nice/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
+| <sup>a</sup> Das Abkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 1986 531
 [^2]: SR 0.230
 [^3]: SR 0.232.112.7
 [^4]: SR 0.232.112.8
-[^5]: SR 0.232.01/.04
+[^5]: SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
 [^6]: Gemäss Beschluss der Versammlung vom 2. Okt. 1979.
 [^7]: Gemäss Beschluss der Versammlung vom 2. Okt. 1979.
-[^8]: SR 0.232.01/.04
-[^9]: SR 0.232.01/.04
+[^8]: SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
+[^9]: SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
 [^10]: SR 0.232.04
 [^11]: SR 0.230
-[^12]: SR 0.232.01/.04
+[^12]: SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
