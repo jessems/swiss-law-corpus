@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/5424/show_as_json"
+version: "2024-06-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/6279/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulordnung)
 
-Vom 25. März 2009 (Stand 1. Januar 2022)
+Vom 25. März 2009 (Stand 6. Juni 2024)
 
 Der Einwohnerrat Riehen
 
@@ -113,7 +113,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 11 Mitglieder der Schulräte
 
-<sup>1</sup> Jeder Schulrat besteht aus einer externen Präsidentin oder einem externen Präsidenten, fünf bis sieben externen Mitgliedern und zwei internen Mitgliedern. \*
+<sup>1</sup> Jeder Schulrat besteht aus einer externen Präsidentin oder einem externen Präsidenten, fünf bis sieben externen Mitgliedern und drei internen Mitgliedern. \*
 
 <sup>2</sup> Der Gemeinderat regelt die Zusammensetzung in einem Reglement.
 
@@ -597,6 +597,7 @@ KB 01.04.2009
 | 24.11.2021 | 01.01.2022 | § 12 Abs. 5, lit. a) | geändert | KB 27.11.2021 |
 | 24.11.2021 | 01.01.2022 | § 12a | eingefügt | KB 27.11.2021 |
 | 24.11.2021 | 01.01.2022 | § 12b | eingefügt | KB 27.11.2021 |
+| 24.04.2024 | 06.06.2024 | § 11 Abs. 1 | geändert | KB 27.04.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -618,6 +619,7 @@ KB 01.04.2009
 | § 9 Abs. 3 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
 | § 10 Abs. 1 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 11 Abs. 1 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 11 Abs. 1 | 24.04.2024 | 06.06.2024 | geändert | KB 27.04.2024 |
 | § 11 Abs. 2<sup>bis</sup> | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
 | § 11 Abs. 3 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
 | § 11 Abs. 4 | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
