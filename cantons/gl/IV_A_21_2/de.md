@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/2"
 title: "Geschäftsreglement der Synode"
 lang: "de"
-version: "2021-06-03"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/2/versions/2510/show_as_json"
+version: "2024-06-06"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/2/versions/2512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV A/21/2
 
 Geschäftsreglement der Synode
 
-Vom 09.11.1995 (Stand 03.06.2021)
+Vom 09.11.1995 (Stand 06.06.2024)
 
 (Beschlossen an der Synode vom 9. November 1995)
 
@@ -78,6 +78,8 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 <sup>3</sup> Das Büro versammelt sich auf Einladung des Präsidenten oder der Präsidentin. Ueber die Verhandlungen wird ein Kurzprotokoll erstellt[^1]. \*
 
 <sup>4</sup> … \*
+
+<sup>5</sup> Das Büro der Synode bereitet die Wahlgeschäfte der Synode vor. Es kann den kantonalen Kirchenrat anhören, Fachpersonen beiziehen und Auskünfte von Dritten einholen. \*
 
 ###### Art. 8 Geschäftsprüfungskommission (GPK)
 
@@ -220,6 +222,8 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 
 <sup>4</sup> Der Präsident oder die Präsidentin der Synode stimmt bei den Abstimmungen nicht mit, hat aber bei Stimmengleichheit den Stichentscheid.
 
+<sup>5</sup> Anstelle der Stimmabgabe durch Handaufheben werden die Stimmen in der Regel elektronisch ausgezählt. Bei offenen Abstimmungen wird das Abstimmungsverhalten der einzelnen Mitglieder der Synode angezeigt. Bei geheimen Abstimmungen wird das Ergebnis lediglich als Summe dargestellt. Abstimmungen mit Namensaufruf werden nicht elektronisch ausgezählt. \*
+
 ###### Art. 28 Wahlen
 
 <sup>1</sup> Sämtliche Wahlen, die gemäss Artikel 44 KV der Synode übertragen sind, erfolgen durch das offene Handmehr.
@@ -305,6 +309,8 @@ SBE VI/2 160
 | 28.05.2015 | 28.05.2015 | Art. 10 Abs. 1 | geändert | SBE 2024 31 |
 | 28.05.2015 | 28.05.2015 | Art. 10 Abs. 2 | eingefügt | SBE 2024 31 |
 | 03.06.2021 | 03.06.2021 | Art. 6a | eingefügt | SBE 2021 22 |
+| 16.11.2023 | 16.11.2023 | Art. 7 Abs. 5 | eingefügt | SBE 2024 32 |
+| 06.06.2024 | 06.06.2024 | Art. 27 Abs. 5 | eingefügt | SBE 2024 33 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -314,8 +320,10 @@ SBE VI/2 160
 | Art. 6a | 03.06.2021 | 03.06.2021 | eingefügt | SBE 2021 22 |
 | Art. 7 Abs. 3 | 28.05.2015 | 28.05.2015 | geändert | SBE 2024 31 |
 | Art. 7 Abs. 4 | 28.05.2015 | 28.05.2015 | aufgehoben | SBE 2024 31 |
+| Art. 7 Abs. 5 | 16.11.2023 | 16.11.2023 | eingefügt | SBE 2024 32 |
 | Art. 10 Abs. 1 | 28.05.2015 | 28.05.2015 | geändert | SBE 2024 31 |
 | Art. 10 Abs. 2 | 28.05.2015 | 28.05.2015 | eingefügt | SBE 2024 31 |
+| Art. 27 Abs. 5 | 06.06.2024 | 06.06.2024 | eingefügt | SBE 2024 33 |
 
 [^1]: Nachträgliche Publikation, da Beschluss nicht gemeldet wurde
 [^2]: GS IV A/1/4
