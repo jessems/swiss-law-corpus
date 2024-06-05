@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 153.170"
 title: "Reglement über den Gemeindeführungsstab Riehen"
 lang: "de"
-version: "2020-06-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.170/versions/4903/show_as_json"
+version: "2024-06-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.170/versions/6292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32664"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Gemeindeführungsstab Riehen
 
 (Reglement GFS)
 
-Vom 19. Mai 2020 (Stand 11. Juni 2020)
+Vom 19. Mai 2020 (Stand 6. Juni 2024)
 
 Der Gemeinderat Riehen,
 
@@ -35,15 +35,17 @@ beschliesst,
 
 ###### § 2 Zusammensetzung
 
-<sup>1</sup> Der Gemeinderat wählt auf seine eigene Amtsdauer die Chefin oder den Chef des GFS aus den Mitgliedern des Gemeinderats.
+<sup>1</sup> Die Gemeindepräsidentin oder der Gemeindepräsident ist ex officio Mitglied des GFS. \*
 
-<sup>2</sup> Weitere Mitglieder des GFS sind ex officio die Gemeindepräsidentin oder der Gemeindepräsident, die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitung Publikums- und Behördendienste.
+<sup>1<sup>bis</sup></sup> Auf seine eigene Amtsdauer wählt der Gemeinderat aus seinen Mitgliedern ein weiteres Mitglied des GFS und bestimmt den Chef oder die Chefin des GFS und deren oder dessen Stellvertretung. \*
+
+<sup>2</sup> Weitere Mitglieder des GFS sind die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär und die Leiterin oder der Leiter Integrale Sicherheit. \*
 
 <sup>3</sup> Die fachlich zuständigen Mitarbeitenden der Gemeinde Riehen können verpflichtet werden, eine Funktion im GFS zu übernehmen und sich dafür im Ereignisfall auf Abruf bereit zu halten.
 
 ###### § 3 Organisation
 
-<sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter leitet als Stabschefin oder Stabschef den GFS. Er oder sie untersteht der Chefin oder dem Chef GFS.
+<sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter leitet als Stabschefin oder Stabschef den GFS, die Stellvertretung liegt bei der Leiterin oder dem Leiter Integrale Sicherheit. Sie unterstehen der Chefin oder dem Chef GFS. \*
 
 <sup>2</sup> In normalen Lagen legt die Stabschefin oder der Stabschef die Organisation des GFS fest, in besonderen oder ausserordentlichen Lagen die Chefin oder der Chef GFS.
 
@@ -52,14 +54,15 @@ beschliesst,
 <sup>1</sup> Befugt, den GFS oder Teile davon in besonderen und ausserordentlichen Lagen aufzubieten, sind:
 
 - a) die kantonale Krisenorganisation;
-- b) der Gemeinderat oder
-- c) die Chefin oder der Chef GFS.
+- b) \* der Gemeinderat;
+- c) \* die Chefin oder der Chef GFS oder
+- d) \* die Stabschefin oder der Stabschef.
 
 <sup>2</sup> Die Auslösung des Sirenenalarms gilt als Aufgebot für den GFS.
 
 <sup>3</sup> Die aufbietende Stelle ist befugt, das Aufgebot zu beenden, sobald die Tätigkeit des GFS nicht mehr erforderlich ist.
 
-<sup>4</sup> In normalen Lagen kann die Stabschefin oder der Stabschef GFS den GFS für Übungszwecke aufbieten.
+<sup>4</sup> In normalen Lagen kann die Stabschefin oder der Stabschef GFS sowie die Leiterin oder der Leiter Integrale Sicherheit den GFS in Absprache mit der Chefin oder dem Chef GFS für Übungszwecke aufbieten. \*
 
 ###### § 5 Aufgaben
 
@@ -75,6 +78,8 @@ beschliesst,
 - h) er stellt die Erfüllung der kommunalen Aufgaben auf dem Gemeindegebiet sicher;
 - i) soweit in der Verwaltung verfügbar, stellt er Verstärkungen, Ablösungen und spezielle Ressourcen, z.B. aus dem Werkhof, zur Verfügung und
 - j) leitet alle Massnahmen für die Instandstellung der kommunalen und privaten Infrastruktur.
+
+<sup>2</sup> Ausserdem erstellt und pflegt er ein Führungshandbuch, welches insbesondere die Pflichtenhefte sowie die Organisations- und Planungsgrundlagen beinhaltet. \*
 
 ###### § 6 Informationspflicht
 
@@ -99,11 +104,29 @@ KB 06.06.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.05.2020 | 11.06.2020 | Erlass | Erstfassung | KB 06.06.2020 |
+| 28.05.2024 | 06.06.2024 | § 2 Abs. 1 | geändert | KB 01.06.2024 |
+| 28.05.2024 | 06.06.2024 | § 2 Abs. 1<sup>bis</sup> | eingefügt | KB 01.06.2024 |
+| 28.05.2024 | 06.06.2024 | § 2 Abs. 2 | geändert | KB 01.06.2024 |
+| 28.05.2024 | 06.06.2024 | § 3 Abs. 1 | geändert | KB 01.06.2024 |
+| 28.05.2024 | 06.06.2024 | § 4 Abs. 1, lit. b) | geändert | KB 01.06.2024 |
+| 28.05.2024 | 06.06.2024 | § 4 Abs. 1, lit. c) | geändert | KB 01.06.2024 |
+| 28.05.2024 | 06.06.2024 | § 4 Abs. 1, lit. d) | eingefügt | KB 01.06.2024 |
+| 28.05.2024 | 06.06.2024 | § 4 Abs. 4 | geändert | KB 01.06.2024 |
+| 28.05.2024 | 06.06.2024 | § 5 Abs. 2 | eingefügt | KB 01.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.05.2020 | 11.06.2020 | Erstfassung | KB 06.06.2020 |
+| § 2 Abs. 1 | 28.05.2024 | 06.06.2024 | geändert | KB 01.06.2024 |
+| § 2 Abs. 1<sup>bis</sup> | 28.05.2024 | 06.06.2024 | eingefügt | KB 01.06.2024 |
+| § 2 Abs. 2 | 28.05.2024 | 06.06.2024 | geändert | KB 01.06.2024 |
+| § 3 Abs. 1 | 28.05.2024 | 06.06.2024 | geändert | KB 01.06.2024 |
+| § 4 Abs. 1, lit. b) | 28.05.2024 | 06.06.2024 | geändert | KB 01.06.2024 |
+| § 4 Abs. 1, lit. c) | 28.05.2024 | 06.06.2024 | geändert | KB 01.06.2024 |
+| § 4 Abs. 1, lit. d) | 28.05.2024 | 06.06.2024 | eingefügt | KB 01.06.2024 |
+| § 4 Abs. 4 | 28.05.2024 | 06.06.2024 | geändert | KB 01.06.2024 |
+| § 5 Abs. 2 | 28.05.2024 | 06.06.2024 | eingefügt | KB 01.06.2024 |
 
 [^1]: RiE 111.100
