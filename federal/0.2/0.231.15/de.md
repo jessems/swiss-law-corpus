@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Paris am 24. Juli 1971 (mit Anhang)"
 lang: "de"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20210924/de/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20210924-de-xml-2.xml"
+version: "2024-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20240606/de/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20240606-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,13 +19,13 @@ Berner Übereinkunft <br>zum Schutz von Werken der Literatur und Kunst <br>revid
 
 Abgeschlossen in Paris am 24. Juli 1971 <br>Von der Bundesversammlung genehmigt am 4. Juni 1992[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 25. Juni 1993 <br>In Kraft getreten für die Schweiz am 25. September 1993
 
-(Stand am 24. September 2021)
+(Stand am 6. Juni 2024)
 
 Die Verbandsländer,
 
 gleichermassen von dem Wunsch geleitet, die Rechte der Urheber an ihren Werken der Literatur und Kunst in möglichst wirksamer und gleichmässiger Weise zu schützen,
 
-in Anerkennung der Bedeutung der Arbeitsergebnisse der 1967 in Stockholm abgehaltenen Revisionskonferenz
+in Anerkennung der Bedeutung der Arbeitsergebnisse der 1967 in Stockholm abgehaltenen Revisionskonferenz,
 
 haben beschlossen, die von der Stockholmer Konferenz angenommene Fassung dieser Übereinkunft[^2] unter unveränderter Beibehaltung der Artikel 1–20 und 22–26 zu revidieren.
 
@@ -93,7 +93,8 @@ Auch wenn die Voraussetzungen des Artikels 3 nicht vorliegen, sind durch diese �
 
 - a) für die zum ersten Mal in einem Verbandsland veröffentlichten Werke dieses Land; handelt es sich jedoch um Werke, die gleichzeitig in mehreren Verbandsländern mit verschiedener Schutzdauer veröffentlicht wurden, das Land, dessen innerstaatliche Rechtsvorschriften die kürzeste Schutzdauer gewähren;
 - b) für die gleichzeitig in einem verbandsfremden Land und in einem Verbandsland veröffentlichten Werke dieses letzte Land;
-- c) für die nicht veröffentlichten oder die zum ersten Mal in einem verbandsfremden Land veröffentlichten Werke, die nicht gleichzeitig in einem Verbandsland veröffentlicht wurden, das Verbandsland, dem der Urheber angehört, jedoch ist Ursprungsland,
+- c)
+  für die nicht veröffentlichten oder die zum ersten Mal in einem verbandsfremden Land veröffentlichten Werke, die nicht gleichzeitig in einem Verbandsland veröffentlicht wurden, das Verbandsland, dem der Urheber angehört, jedoch ist Ursprungsland:
   - i) wenn es sich um Filmwerke handelt, deren Hersteller seinen Sitz oder seinen gewöhnlichen Aufenthalt in einem Verbandsland hat, dieses Land und,
   - ii) wenn es sich um Werke der Baukunst, die in einem Verbandsland errichtet sind, oder um Werke der graphischen und plastischen Künste handelt, die Bestandteile eines in einem Verbandsland gelegenen Grundstücks sind, dieses Land.
 
@@ -165,7 +166,7 @@ Die Urheber von Werken der Literatur und Kunst, die durch diese Übereinkunft ge
 
 1) Die Urheber von dramatischen, dramatisch‑musikalischen und musikalischen Werken geniessen das ausschliessliche Recht zu erlauben:
 
-- 1. die öffentliche Aufführung ihrer Werke einschliesslich der öffentlichen Aufführung durch irgendein Mittel oder Verfahren,
+- 1. die öffentliche Aufführung ihrer Werke einschliesslich der öffentlichen Aufführung durch irgendein Mittel oder Verfahren;
 - 2. die öffentliche Übertragung der Aufführung ihrer Werke durch irgendein Mittel.
 
 2) Die gleichen Rechte werden den Urhebern dramatischer oder dramatisch-musikalischer Werke während der ganzen Dauer ihrer Rechte am Originalwerk hinsichtlich der Übersetzung ihrer Werke gewährt.
@@ -174,8 +175,8 @@ Die Urheber von Werken der Literatur und Kunst, die durch diese Übereinkunft ge
 
 1) Die Urheber von Werken der Literatur und Kunst geniessen das ausschliessliche Recht zu erlauben:
 
-- 1. die Rundfunksendung ihrer Werke oder die öffentliche Wiedergabe der Werke durch irgendein anderes Mittel zur drahtlosen Verbreitung von Zeichen, Tönen oder Bildern,
-- 2. jede öffentliche Wiedergabe des durch Rundfunk gesendeten Werkes mit oder ohne Draht, wenn diese Wiedergabe von einem anderen als dem ursprünglichen Sendeunternehmen vorgenommen wird,
+- 1. die Rundfunksendung ihrer Werke oder die öffentliche Wiedergabe der Werke durch irgendein anderes Mittel zur drahtlosen Verbreitung von Zeichen, Tönen oder Bildern;
+- 2. jede öffentliche Wiedergabe des durch Rundfunk gesendeten Werkes mit oder ohne Draht, wenn diese Wiedergabe von einem anderen als dem ursprünglichen Sendeunternehmen vorgenommen wird;
 - 3. die öffentliche Wiedergabe des durch Rundfunk gesendeten Werkes durch Lautsprecher oder irgendeine andere ähnliche Vorrichtung zur Übertragung von Zeichen, Tönen oder Bildern.
 
 2) Der Gesetzgebung der Verbandsländer bleibt vorbehalten, die Voraussetzungen für die Ausübung der in Absatz 1) erwähnten Rechte festzulegen, doch beschränkt sich die Wirkung dieser Voraussetzungen ausschliesslich auf das Hoheitsgebiet des Landes, das sie festgelegt hat. Sie dürfen in keinem Fall das Urheberpersönlichkeitsrecht oder den Anspruch des Urhebers auf eine angemessene Vergütung beeinträchtigen, die mangels gütlicher Einigung durch die zuständige Behörde festgesetzt wird.
@@ -186,7 +187,7 @@ Die Urheber von Werken der Literatur und Kunst, die durch diese Übereinkunft ge
 
 1) Die Urheber von Werken der Literatur geniessen das ausschliessliche Recht zu erlauben:
 
-- 1. den öffentlichen Vortrag ihrer Werke einschliesslich des öffentlichen Vortrags durch irgendein Mittel oder Verfahren,
+- 1. den öffentlichen Vortrag ihrer Werke einschliesslich des öffentlichen Vortrags durch irgendein Mittel oder Verfahren;
 - 2. die öffentliche Übertragung des Vortrags ihrer Werke durch irgendein Mittel.
 
 2) Die gleichen Rechte werden den Urhebern von Werken der Literatur während der ganzen Dauer ihrer Rechte am Originalwerk hinsichtlich der Übersetzung ihrer Werke gewährt.
@@ -207,7 +208,7 @@ Die Urheber von Werken der Literatur oder Kunst geniessen das ausschliessliche R
 
 1) Die Urheber von Werken der Literatur oder Kunst haben das ausschliessliche Recht zu erlauben:
 
-- 1. die filmische Bearbeitung und Vervielfältigung dieser Werke und das Inverkehrbringen der auf diese Weise bearbeiteten oder vervielfältigten Werke,
+- 1. die filmische Bearbeitung und Vervielfältigung dieser Werke und das Inverkehrbringen der auf diese Weise bearbeiteten oder vervielfältigten Werke;
 - 2. die öffentliche Vorführung und die Übertragung mittels Draht an die Öffentlichkeit der auf diese Weise bearbeiteten oder vervielfältigten Werke.
 
 2) Die Bearbeitung von Filmwerken, die auf Werken der Literatur oder Kunst beruhen, in irgendeine andere künstlerische Form bedarf, unbeschadet der Erlaubnis ihrer Urheber, der Erlaubnis der Urheber der Originalwerke.
@@ -220,7 +221,7 @@ Die Urheber von Werken der Literatur oder Kunst geniessen das ausschliessliche R
 
 - 2) a) Der Gesetzgebung des Landes, in dem der Schutz beansprucht wird, bleibt vorbehalten, die Inhaber des Urheberrechts am Filmwerk zu bestimmen.
 - b) In den Verbandsländern jedoch, deren innerstaatliche Rechtsvorschriften als solche Inhaber auch Urheber anerkennen, die Beiträge zur Herstellung des Filmwerks geleistet haben, können sich diese, wenn sie sich zur Leistung solcher Beiträge verpflichtet haben, mangels gegenteiliger oder besonderer Vereinbarung der Vervielfältigung, dem Inverkehrbringen, der öffentlichen Vorführung, der Übertragung mittels Draht an die Öffentlichkeit, der Rundfunksendung, der öffentlichen Wiedergabe, dem Versehen mit Untertiteln und der Textsynchronisation des Filmwerks nicht widersetzen.
-- c) Die Frage, ob für die Anwendung des Buchstaben b) die Form der dort genannten Verpflichtung in einem schriftlichen Vertrag oder in einem gleichwertigen Schriftstück bestehen muss, wird durch die Rechtsvorschriften des Verbandslands geregelt, in dem der Hersteller des Filmwerks seinen Sitz oder seinen gewöhnlichen Aufenthalt hat. Die Rechtsvorschriften des Verbandslands, in dem der Schutz beansprucht wird, können jedoch vorsehen, dass diese Verpflichtung durch einen schriftlichen Vertrag oder durch ein gleichwertiges Schriftstück begründet sein muss. Die Länder, die von dieser Befugnis Gebrauch machen, müssen dies dem Generaldirektor durch eine schriftliche Erklärung notifizieren, der sie unverzüglich allen anderen Verbandsländern mitteilt.
+- c) Die Frage, ob für die Anwendung des Buchstaben b) die Form der dort genannten Verpflichtung in einem schriftlichen Vertrag oder in einem gleichwertigen Schriftstück bestehen muss, wird durch die Rechtsvorschriften des Verbandslands geregelt, in dem der Hersteller des Filmwerks seinen Sitz oder seinen gewöhnlichen Aufenthalt hat. Die Rechtsvorschriften des Verbandslands, in dem der Schutz beansprucht wird, können jedoch vorsehen, dass diese Verpflichtung durch einen schriftlichen Vertrag oder durch ein gleichwertiges Schriftstück begründet sein muss. Die Länder, die von dieser <br> Befugnis Gebrauch machen, müssen dies dem Generaldirektor durch eine schriftliche Erklärung notifizieren, der sie unverzüglich allen anderen Verbandsländern mitteilt.
 - d) Als «gegenteilige oder besondere Vereinbarung» gilt jede einschränkende Bestimmung, die in der vorgenannten Verpflichtung gegebenenfalls enthalten ist.
 
 3) Sofern die innerstaatlichen Rechtsvorschriften nichts anderes vorsehen, ist Absatz 2) Buchstabe b) weder auf die Urheber der Drehbücher, der Dialoge und der musikalischen Werke anwendbar, die für die Herstellung des Filmwerks geschaffen worden sind, noch auf dessen Hauptregisseur. Die Verbandsländer jedoch, deren Rechtsvorschriften keine Bestimmungen über die Anwendung des Absatzes 2) Buchstabe b) auf den Hauptregisseur vorsehen, müssen dies dem Generaldirektor durch eine schriftliche Erklärung notifizieren, der sie unverzüglich allen anderen Verbandsländern mitteilt.
@@ -285,7 +286,8 @@ Die Regierungen der Verbandsländer behalten sich das Recht vor, Sonderabkommen 
 - 1) a) Der Verband hat eine Versammlung, die sich aus den durch die Artikel 22–26 gebundenen Verbandsländern zusammensetzt.
 - b) Die Regierung jedes Landes wird durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann.
 - c) Die Kosten jeder Delegation werden von der Regierung getragen, die sie entsandt hat.
-- 2) a) Die Versammlung
+- 2) a)
+  Die Versammlung:
   - i) behandelt alle Fragen betreffend die Erhaltung und die Entwicklung des Verbands sowie die Anwendung dieser Übereinkunft;
   - ii) erteilt dem Internationalen Büro für geistiges Eigentum (im folgenden als «das Internationale Büro» bezeichnet), das in dem Übereinkommen zur Errichtung der Weltorganisation für geistiges Eigentum[^6] (im folgenden als «die Organisation» bezeichnet) vorgesehen ist, Weisungen für die Vorbereitung der Revisionskonferenzen unter gebührender Berücksichtigung der Stellungnahmen der Verbandsländer, die durch die Artikel 22–26 nicht gebunden sind;
   - iii) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors der Organisation betreffend den Verband und erteilt ihm alle zweckdienlichen Weisungen in Fragen, die in die Zuständigkeit des Verbands fallen;
@@ -327,7 +329,8 @@ Die Regierungen der Verbandsländer behalten sich das Recht vor, Sonderabkommen 
 - 5) a) Die Mitglieder des Exekutivausschusses üben ihr Amt vom Schluss der Tagung der Versammlung, in deren Verlauf sie gewählt worden sind, bis zum Ende der darauf folgenden ordentlichen Tagung der Versammlung aus.
 - b) Höchstens zwei Drittel der Mitglieder des Exekutivausschusses können wieder gewählt werden.
 - c) Die Versammlung regelt die Einzelheiten der Wahl und der etwaigen Wiederwahl der Mitglieder des Exekutivausschusses.
-- 6) a) Der Exekutivausschuss
+- 6) a)
+  Der Exekutivausschuss:
   - i) bereitet den Entwurf der Tagesordnung der Versammlung vor;
   - ii) unterbreitet der Versammlung Vorschläge zu den vom Generaldirektor vorbereiteten Entwürfen des Programms und des Zweijahres-Haushaltsplans des Verbands;
   - iii) unterbreitet der Versammlung mit entsprechenden Bemerkungen die periodischen Berichte des Generaldirektors und die jährlichen Berichte über die Rechnungsprüfung;
@@ -475,9 +478,9 @@ Die Ratifikation dieser Fassung der Übereinkunft oder der Beitritt zu ihr durch
 
 1) Diese Fassung der Übereinkunft ersetzt in den Beziehungen zwischen den Verbandsländern und in dem Umfang, in dem sie anwendbar ist, die Berner Übereinkunft vom 9. September 1886[^13] und die folgenden revidierten Fassungen dieser Übereinkunft[^14]. Die früheren Fassungen bleiben in ihrer Gesamtheit oder in dem Umfang, in dem diese Fassung sie nicht gemäss dem ersten Satz ersetzt, in den Beziehungen zu den Verbandsländern anwendbar, die diese Fassung der Übereinkunft weder ratifizieren noch ihr beitreten.
 
-2) Die verbandsfremden Länder, die Vertragsparteien dieser Fassung der Übereinkunft werden, wenden sie vorbehaltlich des Absatzes 3) im Verhältnis zu jedem Verbandsland an, das nicht durch diese Fassung der Übereinkunft gebunden ist oder das zwar durch diese Fassung gebunden ist, aber die in Artikel 28 Absatz 1) Buchstabe b) vorgesehene Erklärung abgegeben hat. Diese Länder lassen es zu, dass ein solches Verbandsland in seinen Beziehungen zu ihnen
+2) Die verbandsfremden Länder, die Vertragsparteien dieser Fassung der Übereinkunft werden, wenden sie vorbehaltlich des Absatzes 3) im Verhältnis zu jedem Verbandsland an, das nicht durch diese Fassung der Übereinkunft gebunden ist oder das zwar durch diese Fassung gebunden ist, aber die in Artikel 28 Absatz 1) Buchstabe b) vorgesehene Erklärung abgegeben hat. Diese Länder lassen es zu, dass ein solches Verbandsland in seinen Beziehungen zu ihnen:
 
-- i) die Bestimmungen der jüngsten Fassung der Übereinkunft, durch die es gebunden ist, anwendet und
+- i) die Bestimmungen der jüngsten Fassung der Übereinkunft, durch die es gebunden ist, anwendet; und
 - ii) vorbehaltlich des Artikels 1 Absatz 6) des Anhangs befugt ist, den Schutz dem in dieser Fassung der Übereinkunft vorgesehenen Stand anzupassen.
 
 3) Jedes Land, das eine der im Anhang vorgesehenen Befugnisse in Anspruch genommen hat, kann die diese Befugnis betreffenden Bestimmungen des Anhangs in seinen Beziehungen zu jedem anderen Verbandsland anwenden, das nicht durch diese Fassung der Übereinkunft gebunden ist, aber die Anwendung dieser Bestimmungen zugelassen hat.
@@ -560,7 +563,7 @@ Anhang
 - b) Eine Lizenz kann aufgrund dieses Artikels auch erteilt werden, wenn alle Ausgaben der in der betreffenden Sprache veröffentlichten Übersetzung vergriffen sind.
 - 3) a) Für Übersetzungen in eine Sprache, die nicht in einem oder mehreren der entwickelten Länder, die Mitglieder des Verbands sind, allgemein gebräuchlich ist, wird die in Absatz 2) Buchstabe a) genannte Frist von drei Jahren durch eine Frist von einem Jahr ersetzt.
 - b) Jedes in Absatz 1) bezeichnete Land kann aufgrund einer einstimmigen Vereinbarung mit den entwickelten Ländern, die Mitglieder des Verbands sind und in denen dieselbe Sprache allgemein gebräuchlich ist, für Übersetzungen in diese Sprache die in Absatz 2) Buchstabe a) genannte Frist von drei Jahren durch eine kürzere, in der Vereinbarung festgelegte Frist ersetzen, die aber nicht weniger als ein Jahr betragen darf. Der erste Satz ist jedoch auf Übersetzungen in die englische, französische oder spanische Sprache nicht anwendbar. Jede derartige Vereinbarung wird dem Generaldirektor von den Regierungen, die sie getroffen haben, notifiziert.
-- 4) a) Nach diesem Artikel darf eine nach drei Jahren erwirkbare Lizenz erst nach Ablauf einer weiteren Frist von sechs Monaten und eine nach einem Jahr erwirkbare Lizenz erst nach Ablauf einer weiteren Frist von neun Monaten erteilt werden, beginnend
+- 4) a) Nach diesem Artikel darf eine nach drei Jahren erwirkbare Lizenz erst nach Ablauf einer weiteren Frist von sechs Monaten und eine nach einem Jahr erwirkbare Lizenz erst nach Ablauf einer weiteren Frist von neun Monaten erteilt werden, beginnend;
   - i) in dem Zeitpunkt, in dem der Antragsteller die in Artikel IV Absatz 1) vorgesehenen Erfordernisse erfüllt, oder,
   - ii) sofern der Inhaber des Übersetzungsrechts oder seine Anschrift unbekannt ist, in dem Zeitpunkt, in dem der Antragsteller, wie in Artikel IV Absatz 2) vorgesehen, Abschriften seines bei der zuständigen Behörde gestellten Lizenzantrags absendet.
 - b) Wird vom Inhaber des Übersetzungsrechts oder mit seiner Erlaubnis innerhalb der genannten Frist von sechs oder neun Monaten eine Übersetzung in die Sprache veröffentlicht, für die die Lizenz beantragt worden ist, so darf keine Lizenz nach diesem Artikel erteilt werden.
@@ -587,26 +590,28 @@ Anhang
 
 1) Jedes Land, das erklärt hat, es werde die in diesem Artikel vorgesehene Befugnis in Anspruch nehmen, ist berechtigt, das in Artikel 9 vorgesehene ausschliessliche Vervielfältigungsrecht durch ein System nicht ausschliesslicher und unübertragbarer Lizenzen zu ersetzen, die von der zuständigen Behörde unter den folgenden Voraussetzungen und gemäss Artikel IV erteilt werden.
 
-- 2) a) Sind Werkstücke einer bestimmten Ausgabe eines Werkes, auf das dieser Artikel gemäss Absatz 7) anwendbar ist, innerhalb
-  - i) der in Absatz 3) festgelegten und vom Zeitpunkt der ersten Veröffentlichung einer bestimmten Ausgabe an zu berechnenden Frist oder
+- 2) a)
+  Sind Werkstücke einer bestimmten Ausgabe eines Werkes, auf das dieser Artikel gemäss Absatz 7) anwendbar ist, innerhalb:
+  - i) der in Absatz 3) festgelegten und vom Zeitpunkt der ersten Veröffentlichung einer bestimmten Ausgabe an zu berechnenden Frist, oder
   - ii) einer längeren, in den innerstaatlichen Rechtsvorschriften des in Absatz 1) bezeichneten Landes festgelegten und von demselben Zeitpunkt an zu berechnenden Frist in diesem Land vom Inhaber des Vervielfältigungsrechts oder mit seiner Erlaubnis zu einem Preis, der dem dort für vergleichbare Werke üblichen Preis entspricht, der Allgemeinheit oder für den Gebrauch im Zusammenhang mit systematischem Unterricht nicht zum Kauf angeboten worden, so kann jeder Angehörige dieses Landes eine Lizenz erhalten, die Ausgabe zu diesem oder einem niedrigeren Preis für den Gebrauch im Zusammenhang mit systematischem Unterricht zu vervielfältigen und zu veröffentlichen.
 - b) Eine Lizenz zur Vervielfältigung und Veröffentlichung einer Ausgabe, die, wie in Buchstabe a) beschrieben, in Verkehr gebracht worden ist, kann unter den in diesem Artikel vorgesehenen Voraussetzungen auch erteilt werden, wenn nach Ablauf der massgebenden Frist in dem Land mit Erlaubnis des Rechtsinhabers hergestellte Werkstücke dieser Ausgabe zu einem Preis, der dem dort für vergleichbare Werke üblichen Preis entspricht, sechs Monate lang für die Allgemeinheit oder für den Gebrauch im Zusammenhang mit systematischem Unterricht nicht mehr zum Verkauf standen.
 
-3) Die in Absatz 2) Buchstabe a) Ziffer i) bezeichnete Frist beträgt fünf Jahre; dagegen beträgt sie
+3) Die in Absatz 2) Buchstabe a) Ziffer i) bezeichnete Frist beträgt fünf Jahre; dagegen beträgt sie:
 
-- i) drei Jahre für Werke aus den Bereichen der Naturwissenschaften, Mathematik und Technik und
+- i) drei Jahre für Werke aus den Bereichen der Naturwissenschaften, Mathematik und Technik, und
 - ii) sieben Jahre für Romane, Gedichte und Dramen sowie für musikalische Werke und Kunstbücher.
 
-- 4) a) Eine nach drei Jahren erwirkbare Lizenz darf nach diesem Artikel erst nach Ablauf einer Frist von sechs Monaten erteilt werden, beginnend
+- 4) a)
+  Eine nach drei Jahren erwirkbare Lizenz darf nach diesem Artikel erst nach Ablauf einer Frist von sechs Monaten erteilt werden, beginnend:
   - i) in dem Zeitpunkt, in dem der Antragsteller die in Artikel IV Absatz 1) vorgesehenen Erfordernisse erfüllt, oder
   - ii) sofern der Inhaber des Vervielfältigungsrechts oder seine Anschrift unbekannt ist, in dem Zeitpunkt, in dem der Antragsteller, wie in Artikel IV Absatz 2) vorgesehen, Abschriften seines bei der zuständigen Behörde gestellten Lizenzantrags absendet.
 - b) Sind Lizenzen nach anderen Fristen erwirkbar und ist Artikel IV Absatz 2) anzuwenden, so darf eine Lizenz nicht vor Ablauf einer Frist von drei Monaten seit Absendung der Abschriften des Lizenzantrags erteilt werden.
 - c) Werden innerhalb der in den Buchstaben a) und b) genannten Fristen von sechs oder drei Monaten Werkstücke der Ausgabe, wie in Absatz 2) Buchstabe a) beschrieben, zum Kauf angeboten, so darf keine Lizenz nach diesem Artikel erteilt werden.
 - d) Keine Lizenz wird erteilt, wenn der Urheber alle Werkstücke der Ausgabe, die für eine Lizenz zur Vervielfältigung und Veröffentlichung beantragt worden ist, aus dem Verkehr gezogen hat.
 
-5) Eine Lizenz zur Vervielfältigung und Veröffentlichung der Übersetzung eines Werkes wird nach diesem Artikel nicht erteilt,
+5) Eine Lizenz zur Vervielfältigung und Veröffentlichung der Übersetzung eines Werkes wird nach diesem Artikel nicht erteilt:
 
-- i) wenn die Übersetzung nicht vom Inhaber des Übersetzungsrechts oder mit seiner Erlaubnis veröffentlicht worden ist oder
+- i) wenn die Übersetzung nicht vom Inhaber des Übersetzungsrechts oder mit seiner Erlaubnis veröffentlicht worden ist, oder
 - ii) wenn die Übersetzung nicht in einer Sprache abgefasst ist, die in dem Land, in dem die Lizenz beantragt worden ist, allgemein gebräuchlich ist.
 
 6) Werden vom Inhaber des Vervielfältigungsrechts oder mit seiner Erlaubnis Werkstücke der Ausgabe eines Werkes in dem in Absatz 1) bezeichneten Land der Allgemeinheit oder für den Gebrauch im Zusammenhang mit systematischem Unterricht zu einem Preis, der dem für vergleichbare Werke dort üblichen Preis entspricht, zum Kauf angeboten, so erlischt jede nach diesem Artikel erteilte Lizenz, sofern diese Ausgabe in derselben Sprache abgefasst ist und im wesentlichen den gleichen Inhalt hat wie die aufgrund der Lizenz veröffentlichte Ausgabe. Werkstücke, die bereits vor Erlöschen der Lizenz hergestellt worden sind, dürfen weiterhin in Verkehr gebracht werden, bis der Vorrat erschöpft ist.
@@ -633,14 +638,16 @@ Anhang
 
 5) Alle Werkstücke, die aufgrund einer nach Artikel II oder III erteilten Lizenz veröffentlicht werden, haben in der betreffenden Sprache einen Vermerk zu tragen, dass sie nur in dem Land oder Gebiet, auf das sich die Lizenz bezieht, in Verkehr gebracht werden dürfen.
 
-- 6) a) Auf nationaler Ebene ist dafür zu sorgen, dass
+- 6) a)
+  Auf nationaler Ebene ist dafür zu sorgen, dass:
   - i) die Lizenz zugunsten des Inhabers des Übersetzungsrechts oder des Inhabers des Vervielfältigungsrechts eine angemessene Vergütung vorsieht, die der bei frei vereinbarten Lizenzen zwischen Personen in den beiden betreffenden Ländern üblichen Vergütung entspricht, und
   - ii) Zahlung und Transfer der Vergütung sichergestellt werden; bestehen nationale Devisenbeschränkungen, so hat die zuständige Behörde unter Zuhilfenahme internationaler Einrichtungen alles ihr Mögliche zu tun, um den Transfer der Vergütung in international konvertierbarer Währung oder gleichgestellten Zahlungsmitteln sicherzustellen.
 - b) Die innerstaatliche Gesetzgebung hat eine getreue Übersetzung des Werkes oder eine genaue Wiedergabe der Ausgabe zu gewährleisten.
 
 ###### Art. V
 
-- 1) a) Jedes Land, das zu erklären berechtigt ist, es werde die in Artikel II vorgesehene Befugnis in Anspruch nehmen, kann stattdessen bei der Ratifikation oder beim Beitritt zu dieser Fassung,
+- 1) a)
+  Jedes Land, das zu erklären berechtigt ist, es werde die in Artikel II vorgesehene Befugnis in Anspruch nehmen, kann stattdessen bei der Ratifikation oder beim Beitritt zu dieser Fassung:
   - i) sofern es ein Land ist, auf das Artikel 30 Absatz 2) Buchstabe a) zutrifft, hinsichtlich des Übersetzungsrechts eine Erklärung nach dieser Bestimmung abgeben;
   - ii) sofern es ein Land ist, auf das Artikel 30 Absatz 2) Buchstabe a) nicht zutrifft, und selbst wenn es sich nicht um ein verbandsfremdes Land handelt, die in Artikel 30 Absatz 2) Buchstabe b) erster Satz vorgesehene Erklärung abgeben.
 - b) Eine nach diesem Absatz abgegebene Erklärung bleibt für ein Land, das nicht länger als Entwicklungsland im Sinn von Artikel I Absatz 1) angesehen wird, bis zu dem Zeitpunkt wirksam, in dem die nach Artikel 1 Absatz 3) massgebende Frist abläuft.
@@ -652,7 +659,7 @@ Anhang
 
 ###### Art. VI
 
-1) Ein Verbandsland kann vom Zeitpunkt der Unterzeichnung dieser Fassung der Übereinkunft an jederzeit, bevor es durch die Artikel 1–21 und diesen Anhang gebunden ist,
+1) Ein Verbandsland kann vom Zeitpunkt der Unterzeichnung dieser Fassung der Übereinkunft an jederzeit, bevor es durch die Artikel 1–21 und diesen Anhang gebunden ist:
 
 - i) erklären – sofern es berechtigt wäre, die in Artikel I Absatz 1) bezeichneten Befugnisse in Anspruch zu nehmen, wenn es durch die Artikel 1–21 und diesen Anhang gebunden wäre ‑, dass es die Artikel II oder III oder beide Artikel auf Werke anwenden wird, deren Ursprungsland ein Land ist, das gemäss Ziffer ii) die Anwendung dieser Artikel auf solche Werke zulässt oder das durch die Artikel 1–21 und diesen Anhang gebunden ist; die Erklärung kann sich statt auf Artikel II auf Artikel V beziehen;
 - ii) erklären, dass es die Anwendung dieses Anhangs auf Werke, deren Ursprungsland es ist, durch die Länder zulässt, die eine Erklärung nach Ziffer i) abgegeben oder eine Notifikation nach Artikel I hinterlegt haben.
@@ -665,7 +672,7 @@ Geschehen zu Paris am 24. Juli 1971.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 24. September 2021
+Geltungsbereich am 6. Juni 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -702,7 +709,7 @@ Geltungsbereich am 24. September 2021
 | China* | 10. Juli | 1992 B | 15. Oktober | 1992 |
 | Hongkong | 7. Juli | 1997 | 1. Juli | 1997 |
 | Macau | 1. November | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln | 3. Mai | 2017 | 3. August | 2018 |
+| Cook-Inseln | 3. Mai | 2017 B | 3. August | 2017 |
 | Costa Rica | 3. März | 1978 B | 10. Juni | 1978 |
 | Côte d’Ivoire | 1. Februar | 1974 | 4. Mai | 1974<sup>a</sup> |
 |  |  |  | 10. Oktober | 1974<sup>b</sup> |
@@ -744,6 +751,7 @@ Geltungsbereich am 24. September 2021
 | Japan | 20. Januar | 1975 | 24. April | 1975 |
 | Jemen* | 14. April | 2008 B | 14. Juli | 2008 |
 | Jordanien* | 28. April | 1999 B | 28. Juli | 1999 |
+| Kambodscha* | 9. Dezember | 2021 B | 9. März | 2022 |
 | Kamerun | 3. August | 1973 | 10. November | 1973<sup>a</sup> |
 |  |  |  | 10. Oktober | 1974<sup>b</sup> |
 | Kanada | 26. März | 1998 B | 26. Juni | 1998 |
@@ -785,8 +793,8 @@ Geltungsbereich am 24. September 2021
 | Montenegro | 4. Dezember | 2006 N | 3. Juni | 2006 |
 | Mosambik | 22. August | 2013 B | 22. November | 2013 |
 | Namibia | 21. September | 1993 B | 24. Dezember | 1993 |
-| Nauru | 11. Februar | 2020 B | 11. Mai | 2020 |
-| Nepal | 11. Oktober | 2005 B | 11. Januar | 2006 |
+| Nauru* | 11. Februar | 2020 B | 11. Mai | 2020 |
+| Nepal* | 11. Oktober | 2005 B | 11. Januar | 2006 |
 | Neuseeland | 17. Dezember | 2018 B | 17. März | 2019 |
 | Tokelau | 17. Dezember | 2018 B | 17. März | 2019 |
 | Nicaragua | 23. Mai | 2000 B | 23. August | 2000 |
@@ -820,7 +828,7 @@ Geltungsbereich am 24. September 2021
 | Samoa* | 21. April | 2006 B | 21. Juli | 2006 |
 | San Marino | 2. Juni | 2020 B | 2. September | 2020 |
 | São Tomé und Príncipe | 14. März | 2016 B | 14. Juni | 2016 |
-| Saudi-Arabien | 11. Dezember | 2003 B | 11. März | 2004 |
+| Saudi-Arabien* | 11. Dezember | 2003 B | 11. März | 2004 |
 | Schweden | 14. Juni | 1973 | 20. September | 1973<sup>a</sup> |
 |  |  |  | 10. Oktober | 1974<sup>b</sup> |
 | Schweiz | 25. Juni | 1993 | 25. September | 1993 |
@@ -853,6 +861,7 @@ Geltungsbereich am 24. September 2021
 | Türkei | 1. Oktober | 1995 B | 1. Januar | 1996 |
 | Turkmenistan* | 29. Februar | 2016 B | 29. Mai | 2016 |
 | Tuvalu | 2. März | 2017 B | 2. Juni | 2017 |
+| Uganda | 28. Januar | 2022 B | 28. April | 2022 |
 | Ukraine | 25. Juli | 1995 B | 25. Oktober | 1995 |
 | Ungarn | 11. September | 1972 | 15. Dezember | 1972<sup>a</sup> |
 |  |  |  | 10. Oktober | 1974<sup>b</sup> |
@@ -864,11 +873,13 @@ Geltungsbereich am 24. September 2021
 | Vereinigte Staaten | 16. November | 1988 B | 1. März | 1989 |
 | Vereinigtes Königreich* | 29. September | 1989 | 2. Januar | 1990 |
 | Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Guernsey | 21. August | 2014 | 21. November | 2014 |
 | Insel Man | 13. Dezember | 1995 | 18. März | 1996 |
+| Jersey | 31. Oktober | 2013 | 31. Januar | 2014 |
 | Vietnam* | 26. Juni | 2004 B | 26. Oktober | 2004 |
 | Zentralafrikanische Republik | 31. Mai | 1977 B | 3. September | 1977 |
 | Zypern* | 22. April | 1983 | 27. Juli | 1983 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/treaties/fr/ip/berne/index.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Die Ratifikation oder der Beitritt erstreckt sich auf die Artikel 22–38. |  |  |  |  |
 | <sup>b</sup> Die Ratifikation oder der Beitritt erstreckt sich auf die Artikel 1–21. |  |  |  |  |
 
@@ -878,13 +889,13 @@ Geltungsbereich am 24. September 2021
 [^4]: SR 0.231.12
 [^5]: SR 0.231.13
 [^6]: SR 0.230
-[^7]: SR 0.232.01/.04
+[^7]: SR 0.232.01,0.232.02,0.232.03,0.232.04
 [^8]: SR 0.231.01
 [^9]: SR 0.231.13
 [^10]: SR 0.231.14
 [^11]: SR 0.230
 [^12]: [AS 10 219; 16 611; BS 11 931, 945]
 [^13]: [AS 10 219; 16 611, BS 11 931, 945]
-[^14]: SR 0.231.12/.14
+[^14]: SR 0.231.12, 0.231.13, 0.231.14
 [^15]: SR 0.231.14
 [^16]: SR 0.231.14

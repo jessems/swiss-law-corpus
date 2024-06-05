@@ -4,28 +4,22 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Convention de Berne pour la protection des œuvres littéraires et artistiques, révisée à Paris le 24 juillet 1971 (avec annexe)"
 lang: "fr"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20210924/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20210924-fr-xml-2.xml"
+version: "2024-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20240606/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20240606-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.231.15
 
-RO **1993** 2659; FF **1989** III 465
+<sup></sup>RO **1993** 2659; FF **1989** III 465
 
 Texte original
 
 Convention de Berne<br>pour la protection des œuvres littéraires et artistiques révisée à Paris le 24 juillet 1971
 
-Conclue à Paris le 24 juillet 1971
+Conclue à Paris le 24 juillet 1971<br>Approuvée par l’Assemblée fédérale le 4 juin 1992[^1]<br>Instrument de ratification déposé par la Suisse le 25 juin 1993<br>Entrée en vigueur pour la Suisse le 25 septembre 1993
 
-Approuvée par l’Assemblée fédérale le 4 juin 1992[^1]
-
-Instrument de ratification déposé par la Suisse le 25 juin 1993
-
-Entrée en vigueur pour la Suisse le 25 septembre 1993
-
-(Etat le 24 septembre 2021)
+(État le 6 juin 2024)
 
 Les pays de l’Union,
 
@@ -492,7 +486,7 @@ La ratification du présent Acte ou l’adhésion à cet Acte par tout pays qui 
 
 2) Les pays étrangers à l’Union qui deviennent parties au présent Acte l’appliquent, sous réserve des dispositions de l’al. 3), à l’égard de tout pays de l’Union qui n’est pas lié par cet Acte ou qui, bien qu’en étant lié par celui-ci, a fait la déclaration prévue à l’art. 28.1b). Lesdits pays admettent que le pays de l’Union considéré, dans ses relations avec eux:
 
-- i) applique les dispositions de l’Acte le plus récent par lequel il est lié; et
+- i) applique les dispositions de l’Acte le plus récent par lequel il est lié, et
 - ii) sous réserve de l’art. 1.6) de l’Annexe, a la faculté d’adapter la protection au niveau prévu par le présent Acte.
 
 3) Tout pays qui a invoqué le bénéfice de l’une quelconque des facultés prévues par l’Annexe peut appliquer les dispositions de l’Annexe qui concernent la ou les facultés dont il a invoqué le bénéfice dans ses relations avec tout autre pays de l’Union qui n’est pas lié par le présent Acte, à condition que ce dernier pays ait accepté l’application desdites dispositions.
@@ -641,13 +635,13 @@ Annexe
   Lorsqu’un organisme gouvernemental ou tout autre organisme public d’un pays qui a accordé, conformément à l’art. II, une licence de faire une traduction dans une langue autre que l’anglais, l’espagnol ou le français envoie des exemplaires de la traduction publiée en vertu d’une telle licence à un autre pays, une telle expédition ne sera pas considérée, aux fins du sous-al. a), comme étant une exportation si toutes les conditions suivantes sont remplies:
   - i) les destinataires sont des particuliers ressortissants du pays dont l’autorité compétente a accordé la licence, ou des organisations groupant de tels ressortissants;
   - ii) les exemplaires ne sont utilisés que pour l’usage scolaire, universitaire ou de la recherche;
-  - iii) l’envoi des exemplaires et leur distribution ultérieure aux destinataires n’ont aucun caractère lucratif; et
+  - iii) l’envoi des exemplaires et leur distribution ultérieure aux destinataires n’ont aucun caractère lucratif, et
   - iv) le pays auquel les exemplaires ont été envoyés a conclu un accord avec le pays dont l’autorité compétente a délivré la licence pour en autoriser la réception, ou la distribution, ou ces deux opérations, et le Gouvernement de ce dernier pays a notifié au Directeur général un tel accord.
 
 5) Tout exemplaire publié sous l’empire d’une licence accordée en vertu de l’art. II ou de l’art. III doit contenir une mention dans la langue appropriée précisant que l’exemplaire n’est mis en circulation que dans le pays ou le territoire auquel ladite licence s’applique.
 
 - 6) a) Des mesures appropriées seront prises sur le plan national pour que
-  - i) la licence comporte en faveur du titulaire du droit de traduction ou de reproduction, selon le cas, une rémunération équitable et conforme à l’échelle des redevances normalement versées dans le cas de licences librement négociées entre les intéressés dans les deux pays concernés; et
+  - i) la licence comporte en faveur du titulaire du droit de traduction ou de reproduction, selon le cas, une rémunération équitable et conforme à l’échelle des redevances normalement versées dans le cas de licences librement négociées entre les intéressés dans les deux pays concernés, et
   - ii) soient assurés le paiement et le transfert de cette rémunération; s’il existe une réglementation nationale en matière de devises, l’autorité compétente ne ménagera aucun effort, en recourant aux mécanismes internationaux, pour assurer le transfert de la rémunération en monnaie internationalement convertible ou en son équivalent.
 - b) Des mesures appropriées seront prises dans le cadre de la législation nationale pour que soit garantie une traduction correcte de l’œuvre ou une reproduction exacte de l’édition dont il s’agit, selon le cas.
 
@@ -678,9 +672,9 @@ Fait à Paris, le 24 juillet 1971.
 
 (Suivent les signatures)
 
-Champ d’application le 24 septembre 2021
+Champ d’application le 6 juin 2024
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 2 mars | 2018 A | 2 juin | 2018 |
 | Afrique du Sud* | 23 décembre | 1974 | 24 mars | 1975<sup>a</sup> |
@@ -690,7 +684,7 @@ Champ d’application le 24 septembre 2021
 |  |  |  | 10 octobre | 1974<sup>b</sup> |
 | Andorre | 2 mars | 2004 A | 2 juin | 2004 |
 | Antigua-et-Barbuda | 17 décembre | 1999 A | 17 mars | 2000 |
-| Arabie saoudite | 11 décembre | 2003 A | 11 mars | 2004 |
+| Arabie saoudite* | 11 décembre | 2003 A | 11 mars | 2004 |
 | Argentine | 8 juillet | 1980 A | 8 octobre | 1980<sup>a</sup> |
 |  |  |  | 19 février | 2000<sup>b</sup> |
 | Arménie | 19 juillet | 2000 A | 19 octobre | 2000 |
@@ -714,14 +708,15 @@ Champ d’application le 24 septembre 2021
 | Bulgarie | 30 août | 1974 | 4 décembre | 1974 |
 | Burkina Faso | 20 octobre | 1975 A | 24 janvier | 1976 |
 | Burundi | 12 janvier | 2016 A | 12 avril | 2016 |
+| Cambodge* | 9 décembre | 2021 A | 9 mars | 2022 |
 | Cameroun | 3 août | 1973 | 10 novembre | 1973<sup>a</sup> |
 |  |  |  | 10 octobre | 1974<sup>b</sup> |
 | Canada | 26 mars | 1998 A | 26 juin | 1998 |
 | Cap-Vert | 7 avril | 1997 A | 7 juillet | 1997 |
 | Chili | 25 mars | 1975 A | 10 juillet | 1975 |
 | Chine* | 10 juillet | 1992 A | 15 octobre | 1992 |
-| [tab] Hong Kong | 7 juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab] Macao | 1<sup>er</sup> novembre | 1999 | 20 décembre | 1999 |
+| Hong Kong | 7 juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao | 1<sup>er</sup> novembre | 1999 | 20 décembre | 1999 |
 | Chypre* | 22 avril | 1983 | 27 juillet | 1983 |
 | Colombie | 4 décembre | 1987 A | 7 mars | 1988 |
 | Comores | 17 janvier | 2005 A | 17 avril | 2005 |
@@ -764,7 +759,7 @@ Champ d’application le 24 septembre 2021
 | Honduras | 24 octobre | 1989 A | 25 janvier | 1990 |
 | Hongrie | 11 septembre | 1972 | 15 décembre | 1972<sup>a</sup> |
 |  |  |  | 10 octobre | 1974<sup>b</sup> |
-| Îles Cook | 3 mai | 2017 | 3 août | 2018 |
+| Îles Cook | 3 mai | 2017 A | 3 août | 2017 |
 | Îles Salomon | 4 avril | 2019 A | 4 juillet | 2019 |
 | Inde* | 7 octobre | 1974 | 10 janvier | 1975<sup>a</sup> |
 |  |  |  | 6 mai | 1984<sup>b</sup> |
@@ -806,8 +801,8 @@ Champ d’application le 24 septembre 2021
 | Monténégro | 4 décembre | 2006 S | 3 juin | 2006 |
 | Mozambique | 22 août | 2013 A | 22 novembre | 2013 |
 | Namibie | 21 septembre | 1993 A | 24 décembre | 1993 |
-| Nauru | 11 février | 2020 A | 11 mai | 2020 |
-| Népal | 11 octobre | 2005 A | 11 janvier | 2006 |
+| Nauru* | 11 février | 2020 A | 11 mai | 2020 |
+| Népal* | 11 octobre | 2005 A | 11 janvier | 2006 |
 | Nicaragua | 23 mai | 2000 A | 23 août | 2000 |
 | Niger | 18 février | 1975 A | 21 mai | 1975 |
 | Nigéria | 10 juin | 1993 A | 14 septembre | 1993 |
@@ -817,6 +812,7 @@ Champ d’application le 24 septembre 2021
 | Nouvelle-Zélande | 17 décembre | 2018 A | 17 mars | 2019 |
 | Tokelau | 17 décembre | 2018 A | 17 mars | 2019 |
 | Oman* | 14 avril | 1999 A | 14 juillet | 1999 |
+| Ouganda | 28 janvier | 2022 A | 28 avril | 2022 |
 | Ouzbékistan* | 19 janvier | 2005 A | 19 avril | 2005 |
 | Panama | 8 mars | 1996 A | 8 juin | 1996 |
 | Paraguay | 9 septembre | 1991 A | 2 janvier | 1992 |
@@ -839,7 +835,9 @@ Champ d’application le 24 septembre 2021
 | Roumanie | 9 juin | 1998 | 9 septembre | 1998 |
 | Royaume-Uni* | 29 septembre | 1989 | 2 janvier | 1990 |
 | Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Guernesey | 21 août | 2014 | 21 novembre | 2014 |
 | Île de Man | 13 décembre | 1995 | 18 mars | 1996 |
+| Jersey | 31 octobre | 2013 | 31 janvier | 2014 |
 | Russie | 9 décembre | 1994 A | 13 mars | 1995 |
 | Rwanda | 3 novembre | 1983 A | 1<sup>er</sup> mars | 1984 |
 | Sainte-Lucie* | 21 mai | 1993 A | 24 août | 1993 |
@@ -881,9 +879,7 @@ Champ d’application le 24 septembre 2021
 | Yémen* | 14 avril | 2008 A | 14 juillet | 2008 |
 | Zambie | 13 septembre | 1991 A | 2 janvier | 1992 |
 | Zimbabwe | 29 septembre | 1981 A | 30 décembre | 1981<sup>a</sup> |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> La ratification ou l’adhésion est applicable aux art. 22 à 38. |  |  |  |  |
-| <sup>b</sup> La ratification ou l’adhésion est applicable aux art. 1 à 21. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La ratification ou l’adhésion est applicable aux art. 22 à 38.<sup>b</sup> La ratification ou l’adhésion est applicable aux art. 1 à 21. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 4 juin 1992 (RO 1993 2634).
 [^2]: RS 0.231.14
@@ -897,4 +893,4 @@ Champ d’application le 24 septembre 2021
 [^10]: RS 0.230
 [^11]: [RO 10 202, 16 586; RS 11 879 893]
 [^12]: [RO 10 202, 16 586; RS 11 879 893]
-[^13]: RS 0.231.12/.14
+[^13]: RS 0.231.12, 0.231.13,0.231.14
