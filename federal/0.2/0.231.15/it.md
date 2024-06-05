@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Convenzione di Berna per la protezione delle opere letterarie e artistiche, riveduta a Parigi il 24 luglio 1971 (con annesso)"
 lang: "it"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20210924/it/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20210924-it-xml-2.xml"
+version: "2024-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20240606/it/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20240606-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **1993** 2659; FF **1989** III 413
 
-Testo ufficiale italiano*[^1]*
+Testo ufficiale italiano[^1]
 
 Convenzione di Berna<br>per la protezione delle opere letterarie<br>e artistiche riveduta a Parigi il 24 luglio 1971
 
 Conclusa a Parigi il 24 luglio 1971<br>Approvata dall’Assemblea federale il 4 giugno 1992[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 25 giugno 1993<br>Entrata in vigore per la Svizzera il 25 settembre 1993
 
-(Stato 24 settembre 2021)
+(Stato 6 giugno 2024)
 
 I Paesi dell’Unione,
 
@@ -659,16 +659,16 @@ Fatto a Parigi, il 24 luglio 197 1.
 
 (Seguono le firme)
 
-Campo d’applicazione il 24 settembre 2021
+Campo d’applicazione il 6 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di<br> successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 2 marzo | 2018 A | 2 giugno | 2018 |
 | Albania | 2 dicembre | 1993 A | 6 marzo | 1994 |
 | Algeria<sup>*</sup> | 19 gennaio | 1998 A | 19 aprile | 1998 |
 | Andorra | 2 marzo | 2004 A | 2 giugno | 2004 |
 | Antigua e Barbuda | 17 dicembre | 1999 A | 17 marzo | 2000 |
-| Arabia Saudita | 11 dicembre | 2003 A | 11 marzo | 2004 |
+| Arabia Saudita<sup>*</sup> | 11 dicembre | 2003 A | 11 marzo | 2004 |
 | Argentina | 8 luglio | 1980 A | 8 ottobre | 1980<sup>a</sup> |
 |  |  |  | 19 febbraio | 2000<sup>b</sup> |
 | Armenia | 19 luglio | 2000 A | 19 ottobre | 2000 |
@@ -692,6 +692,7 @@ Campo d’applicazione il 24 settembre 2021
 | Bulgaria | 30 agosto | 1974 | 4 dicembre | 1974 |
 | Burkina Faso | 20 ottobre | 1975 A | 24 gennaio | 1976 |
 | Burundi | 12 gennaio | 2016 A | 12 aprile | 2016 |
+| Cambogia<sup>*</sup> | 9 dicembre | 2021 A | 9 marzo | 2022 |
 | Camerun | 3 agosto | 1973 | 10 novembre | 1973<sup>a</sup> |
 |  |  |  | 10 ottobre | 1974<sup>b</sup> |
 | Canada | 26 marzo | 1998 A | 26 giugno | 1998 |
@@ -707,7 +708,7 @@ Campo d’applicazione il 24 settembre 2021
 | Comore | 17 gennaio | 2005 A | 17 aprile | 2005 |
 | Congo (Brazzaville) | 2 settembre | 1975 | 5 dicembre | 1975 |
 | Congo (Kinshasa) | 28 ottobre | 1974 A | 31 gennaio | 1975 |
-| Cook, Isole | 3 maggio | 2017 | 3 agosto | 2018 |
+| Cook, Isole | 3 maggio | 2017 A | 3 agosto |  |
 | Corea del Nord | 28 gennaio | 2003 A | 28 aprile | 2003 |
 | Corea del Sud | 21 maggio | 1996 A | 21 agosto | 1996 |
 | Costa Rica | 3 marzo | 1978 A | 10 giugno | 1978 |
@@ -785,8 +786,8 @@ Campo d’applicazione il 24 settembre 2021
 | Montenegro | 4 dicembre | 2006 S | 3 giugno | 2006 |
 | Mozambico | 22 agosto | 2013 A | 22 novembre | 2013 |
 | Namibia | 21 settembre | 1993 A | 24 dicembre | 1993 |
-| Nauru | 11 febbraio | 2020 A | 11 maggio | 2020 |
-| Nepal | 11 ottobre | 2005 A | 11 gennaio | 2006 |
+| Nauru<sup>*</sup> | 11 febbraio | 2020 A | 11 maggio | 2020 |
+| Nepal<sup>*</sup> | 11 ottobre | 2005 A | 11 gennaio | 2006 |
 | Nicaragua | 23 maggio | 2000 A | 23 agosto | 2000 |
 | Niger | 18 febbraio | 1975 A | 21 maggio | 1975 |
 | Nigeria | 10 giugno | 1993 A | 14 settembre | 1993 |
@@ -800,7 +801,7 @@ Campo d’applicazione il 24 settembre 2021
 |  |  |  | 30 gennaio | 1986<sup>b</sup> |
 | Aruba | 9 ottobre | 1974 | 1° gennaio | 1975<sup>a</sup> |
 | Curaçao | 9 ottobre | 1974 | 1° gennaio | 1975<sup>a</sup> |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 9 ottobre | 1974 | 1° gennaio | 1975<sup>a</sup> |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 9 ottobre | 1974 | 1° gennaio | 1975<sup>a</sup> |
 | Sint Maarten | 9 ottobre | 1974 | 1° gennaio | 1975<sup>a</sup> |
 | Panama | 8 marzo | 1996 A | 8 giugno | 1996 |
 | Paraguay | 9 settembre | 1991 A | 2 gennaio | 1992 |
@@ -811,6 +812,8 @@ Campo d’applicazione il 24 settembre 2021
 | Qatar | 5 aprile | 2000 A | 5 luglio | 2000 |
 | Regno Unito<sup>*</sup> | 29 settembre | 1989 | 2 gennaio | 1990 |
 | Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Guernsey | 21 agosto | 2014 | 21 novembre | 2014 |
+| Jersey | 31 ottobre | 2013 | 31 gennaio | 2014 |
 | Man, Isola di | 13 dicembre | 1995 | 18 marzo | 1996 |
 | Romania | 9 giugno | 1998 | 9 settembre | 1998 |
 | Ruanda | 3 novembre | 1983 A | 1° marzo | 1984 |
@@ -852,6 +855,7 @@ Campo d’applicazione il 24 settembre 2021
 | Turkmenistan<sup>*</sup> | 29 febbraio | 2016 A | 29 maggio | 2016 |
 | Tuvalu | 2 marzo | 2017 A | 2 giugno | 2017 |
 | Ucraina | 25 luglio | 1995 A | 25 ottobre | 1995 |
+| Uganda | 28 gennaio | 2022 A | 28 aprile | 2022 |
 | Ungheria | 11 settembre | 1972 | 15 dicembre | 1972<sup>a</sup> |
 |  |  |  | 10 ottobre | 1974<sup>b</sup> |
 | Uruguay | 21 settembre | 1979 | 28 dicembre | 1979 |
@@ -862,9 +866,9 @@ Campo d’applicazione il 24 settembre 2021
 | Yemen<sup>*</sup> | 14 aprile | 2008 A | 14 luglio | 2008 |
 | Zambia | 13 settembre | 1991 A | 2 gennaio | 1992 |
 | Zimbabwe | 29 settembre | 1981 A | 30 dicembre | 1981<sup>a</sup> |
-| * Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La ratificazione o l’adesione è applicabile agli art. 22–38. |  |  |  |  |
-| <sup>b</sup>La ratificazione o l’adesione è applicabile agli art. 1–21. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, oppure richiesto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> La ratificazione o l’adesione è applicabile agli art. 22–38. |  |  |  |  |
+| <sup>b</sup> La ratificazione o l’adesione è applicabile agli art. 1–21. |  |  |  |  |
 
 [^1]: Stabilito in virtù dell’art. 37 par. 1 lett. b).
 [^2]: Art. 1 cpv. 1 lett. a del DF del 4 giu. 1992 (RU 1993 2634).
@@ -880,6 +884,6 @@ Campo d’applicazione il 24 settembre 2021
 [^12]: RS 0.230
 [^13]: [RU 10 219 16 632; CS 11 895 909]
 [^14]: [RU 10 219 16 632; CS 11 895 909]
-[^15]: RS 0.231.12/.14
+[^15]: RS 0.231.12, 0.231.13,0.231.14
 [^16]: RS 0.231.14
 [^17]: RS 0.231.14
