@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convenzione internazionale del 9 dicembre 1999 per la repressione del finanziamento del terrorismo (con all.)"
 lang: "it"
-version: "2020-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20200911/it/xml/fedlex-data-admin-ch-eli-cc-2004-303-20200911-it-xml-2.xml"
+version: "2024-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20240607/it/xml/fedlex-data-admin-ch-eli-cc-2004-303-20240607-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione internazionale<br>per la repressione del finanziamento del terrorismo
 
-Conclusa a New York il 9 dicembre 1999
+Conclusa a New York il 9 dicembre 1999<br>Approvata dall’Assemblea federale il 12 marzo 2003[^1]<br>Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 
-Approvata dall’Assemblea federale il 12 marzo 2003[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
-
-Entrata in vigore per la Svizzera il 23 ottobre 2003
-
-(Stato 11 settembre 2020)
+(Stato 7 giugno 2024)
 
 *Preambolo*
 
@@ -355,9 +349,9 @@ Allegato
 - 8. Protocollo per la repressione di atti illeciti diretti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale (Roma, 10 marzo 1988[^10]).
 - 9. Convenzione internazionale per la repressione degli attentati terroristici con esplosivo, adottata dall’Assemblea generale delle Nazioni Unite il 15 dicembre 1997[^11].
 
-Campo d’applicazione l’11 settembre 2020
+Campo d’applicazione il 7 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 24 settembre | 2003 A | 24 ottobre | 2003 |
 | Albania | 10 aprile | 2002 | 10 maggio | 2002 |
@@ -493,7 +487,7 @@ Campo d’applicazione l’11 settembre 2020
 | Paesi Bassi<sup>* **</sup> | 7 febbraio | 2002 | 10 aprile | 2002 |
 | Aruba<sup>*</sup> | 23 marzo | 2005 | 23 marzo | 2005 |
 | Curaçao<sup>*</sup> | 22 marzo | 2010 | 22 marzo | 2010 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)<sup>*</sup> | 22 marzo | 2010 | 22 marzo | 2010 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba)<sup>*</sup> | 22 marzo | 2010 | 22 marzo | 2010 |
 | Sint Maarten<sup>*</sup> | 22 marzo | 2010 | 22 marzo | 2010 |
 | Pakistan<sup>*</sup> | 17 giugno | 2009 A | 17 luglio | 2009 |
 | Palau | 14 novembre | 2001 A | 10 aprile | 2002 |
@@ -510,6 +504,7 @@ Campo d’applicazione l’11 settembre 2020
 | Gibilterra | 23 marzo | 2020 | 23 marzo | 2020 |
 | Guernesey | 25 settembre | 2008 | 25 settembre | 2008 |
 | Isola di Man | 25 settembre | 2008 | 25 settembre | 2008 |
+| Isole Cayman | 12 agosto | 2021 | 12 agosto | 2021 |
 | Jersey | 25 settembre | 2008 | 25 settembre | 2008 |
 | Vergini Britanniche, Isole | 17 maggio | 2012 | 16 giugno | 2012 |
 | Repubblica Centrafricana | 19 febbraio | 2008 | 20 marzo | 2008 |
@@ -537,6 +532,7 @@ Campo d’applicazione l’11 settembre 2020
 | Stati Uniti<sup>* **</sup> | 26 giugno | 2002 | 26 luglio | 2002 |
 | Sudafrica | 1° maggio | 2003 | 31 maggio | 2003 |
 | Sudan | 5 maggio | 2003 | 4 giugno | 2003 |
+| Sudan del Sud | 20 ottobre | 2023 A | 19 novembre | 2023 |
 | Suriname<sup>*</sup> | 19 luglio | 2013 A | 18 agosto | 2013 |
 | Svezia<sup>**</sup> | 6 giugno | 2002 | 6 luglio | 2002 |
 | Svizzera<sup>**</sup> | 23 settembre | 2003 | 23 ottobre | 2003 |
@@ -561,7 +557,7 @@ Campo d’applicazione l’11 settembre 2020
 | Yemen<sup>*</sup> | 3 marzo | 2010 A | 2 aprile | 2010 |
 | Zambia | 7 aprile | 2017 A | 7 maggio | 2017 |
 | Zimbabwe<sup>*</sup> | 30 gennaio | 2013 A | 1° marzo | 2013 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: http://treaties.un.org, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non s’applica né alle Isole Faeröer né alla Groenlandia. |  |  |  |  |
 | <sup>b</sup> La Conv. non vale per Tokelau. |  |  |  |  |
 
