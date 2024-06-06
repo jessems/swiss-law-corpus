@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2020-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20200911/fr/xml/fedlex-data-admin-ch-eli-cc-2004-303-20200911-fr-xml-2.xml"
+version: "2024-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20240607/fr/xml/fedlex-data-admin-ch-eli-cc-2004-303-20240607-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 23 septembre 2003
 
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 11 septembre 2020)
+(État le 7 juin 2024)
 
 *Préambule*
 
@@ -355,7 +355,7 @@ Annexe
 - 8. Protocole pour la répression d’actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental[^10] (Rome, 10 mars 1988).
 - 9. Convention internationale pour la répression des attentats terroristes à l’explosif,[^11] adoptée par l’Assemblée générale des Nations Unies le 15 décembre 1997.
 
-Champ d’application le 11 septembre 2020
+Champ d’application le 7 juin 2024
 
 | États parties | Ratification Adhésion (A) Succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -518,6 +518,7 @@ Champ d’application le 11 septembre 2020
 | Bermudes | 3 octobre | 2014 | 3 octobre | 2014 |
 | Gibraltar | 23 mars | 2020 | 23 mars | 2020 |
 | Guernesey | 25 septembre | 2008 | 25 septembre | 2008 |
+| Îles Cayman | 12 août | 2021 | 12 août | 2021 |
 | Île de Man | 25 septembre | 2008 | 25 septembre | 2008 |
 | Îles Vierges britanniques | 17 mai | 2012 | 16 juin | 2012 |
 | Jersey | 25 septembre | 2008 | 25 septembre | 2008 |
@@ -538,6 +539,7 @@ Champ d’application le 11 septembre 2020
 | Slovaquie<sup>*</sup> <sup>**</sup> | 13 septembre | 2002 | 13 octobre | 2002 |
 | Slovénie** | 23 septembre | 2004 | 23 octobre | 2004 |
 | Soudan | 5 mai | 2003 | 4 juin | 2003 |
+| Soudan du Sud | 20 octobre | 2023 A | 19 novembre | 2023 |
 | Sri Lanka | 8 septembre | 2000 | 10 avril | 2002 |
 | Suède<sup>**</sup> | 6 juin | 2002 | 6 juillet | 2002 |
 | Suisse<sup>**</sup> | 23 septembre | 2003 | 23 octobre | 2003 |
@@ -561,7 +563,7 @@ Champ d’application le 11 septembre 2020
 | Yémen<sup>*</sup> | 3 mars | 2010 A | 2 avril | 2010 |
 | Zambie | 7 avril | 2017 A | 7 mai | 2017 |
 | Zimbabwe<sup>*</sup> | 30 janvier | 2013 A | 1<sup>er</sup> mars | 2013 |
-| <sup>*</sup> Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La convention ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup>La convention ne s’applique pas aux Tokélau. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup> La convention ne s’applique pas aux Tokélau. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 12 mars 2003 (RO 2004 2519)
 [^2]: RS 0.120
