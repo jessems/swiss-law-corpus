@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convenzione di Vienna del 18 aprile 1961 sulle relazioni diplomatiche"
 lang: "it"
-version: "2020-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20200507/it/xml/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20200507-it-xml-2.xml"
+version: "2024-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20240607/it/xml/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20240607-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione di Vienna<br>sulle relazioni diplomatiche
 
-Conchiusa a Vienna il 18 aprile 1961
+Conchiusa a Vienna il 18 aprile 1961<br>Approvata dall’Assemblea federale il 21 giugno 1963[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 30 ottobre 1963<br>Entrata in vigore per la Svizzera il 24 aprile 1964
 
-Approvata dall’Assemblea federale il 21 giugno 1963[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 30 ottobre 1963
-
-Entrata in vigore per la Svizzera il 24 aprile 1964
-
-(Stato 7 maggio 2020)
+(Stato 7 giugno 2024)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -428,9 +422,9 @@ Fatto a Vienna, il diciotto aprile millenovecentosessantuno.
 
 (Seguono le firme)
 
-Campo d’applicazione il 7 maggio 2020
+Campo d’applicazione il 7 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 6 ottobre | 1965 A | 5 novembre | 1965 |
 | Albania | 8 febbraio | 1988 | 9 marzo | 1988 |
@@ -520,6 +514,7 @@ Campo d’applicazione il 7 maggio 2020
 | Irlanda<sup>**</sup> | 10 maggio | 1967 | 9 giugno | 1967 |
 | Islanda | 18 maggio | 1971 A | 17 giugno | 1971 |
 | Isole Marshall | 9 agosto | 1991 A | 8 settembre | 1991 |
+| Isole Salomone | 3 giugno | 2021 A | 3 luglio | 2021 |
 | Israele<sup>*</sup> | 11 agosto | 1970 | 10 settembre | 1970 |
 | Italia | 25 giugno | 1969 | 25 luglio | 1969 |
 | Kazakstan | 5 gennaio | 1994 A | 4 febbraio | 1994 |
@@ -566,7 +561,7 @@ Campo d’applicazione il 7 maggio 2020
 | Paesi Bassi <sup>a</sup> |  |  |  |  |
 | Aruba | 7 settembre | 1984 A | 7 ottobre | 1984 |
 | Curaçao | 7 settembre | 1984 A | 7 ottobre | 1984 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 7 settembre | 1984 A | 7 ottobre | 1984 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 7 settembre | 1984 A | 7 ottobre | 1984 |
 | Sint Maarten | 7 settembre | 1984 A | 7 ottobre | 1984 |
 | Pakistan | 29 marzo | 1962 | 24 aprile | 1964 |
 | Palestina | 2 aprile | 2014 A | 2 maggio | 2014 |
@@ -629,7 +624,7 @@ Campo d’applicazione il 7 maggio 2020
 | Yemen | 24 novembre | 1976 A | 24 dicembre | 1976 |
 | Zambia | 16 giugno | 1975 S | 24 ottobre | 1964 |
 | Zimbabwe | 13 maggio | 1991 A | 12 giugno | 1991 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 - [tab]
 
