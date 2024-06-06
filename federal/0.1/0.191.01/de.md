@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen"
 lang: "de"
-version: "2020-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20200507/de/xml/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20200507-de-xml-2.xml"
+version: "2024-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20240607/de/xml/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20240607-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Wiener Übereinkommen <br>über diplomatische Beziehungen
 
 Abgeschlossen in Wien am 18. April 1961 <br>Von der Bundesversammlung genehmigt am 21. Juni 1963[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Oktober 1963 <br>In Kraft getreten für die Schweiz am 24. April 1964
 
-(Stand am 7. Mai 2020)
+(Stand am 7. Juni 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -416,7 +416,7 @@ Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. Mai 2020
+Geltungsbereich am 7. Juni 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -566,6 +566,7 @@ Geltungsbereich am 7. Mai 2020
 | Ruanda | 15. April | 1964 B | 15. Mai | 1964 |
 | Rumänien | 15. November | 1968 | 15. Dezember | 1968 |
 | Russland** | 25. März | 1964 | 24. April | 1964 |
+| Salomoninseln | 3. Juni | 2021 B | 3. Juli | 2021 |
 | Sambia | 16. Juni | 1975 N | 24. Oktober | 1964 |
 | Samoa | 26. Oktober | 1987 B | 25. November | 1987 |
 | San Marino | 8. September | 1965 | 8. Oktober | 1965 |
@@ -618,7 +619,7 @@ Geltungsbereich am 7. Mai 2020
 | Zentralafrikanische Republik | 19. März | 1973 | 18. April | 1973 |
 | Zypern | 10. September | 1968 B | 10. Oktober | 1968 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1964 433
 [^2]: SR 0.120
