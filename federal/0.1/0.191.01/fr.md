@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convention de Vienne du 18 avril 1961 sur les relations diplomatiques"
 lang: "fr"
-version: "2020-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20200507/fr/xml/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20200507-fr-xml-2.xml"
+version: "2024-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20240607/fr/xml/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20240607-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention de Vienne<br>sur les relations diplomatiques
 
 Conclue à Vienne le 18 avril 1961<br>Approuvée par l’Assemblée fédérale le 21 juin 1963[^1]<br>Instrument de ratification déposé par la Suisse le 30 octobre 1963<br>Entrée en vigueur pour la Suisse le 24 avril 1964
 
-(Etat le 7 mai 2020)
+(État le 7 juin 2024)
 
 Les États Parties à la présente Convention,
 
@@ -424,7 +424,7 @@ Fait à Vienne, le dix-huit avril mil neuf cent soixante et un.
 
 (Suivent les signatures)
 
-Champ d’application le 7 mai 2020
+Champ d’application le 7 juin 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -506,6 +506,8 @@ Champ d’application le 7 mai 2020
 | Haïti** | 2 février | 1978 A | 4 mars | 1978 |
 | Honduras | 13 février | 1968 A | 14 mars | 1968 |
 | Hongrie** | 24 septembre | 1965 | 24 octobre | 1965 |
+| Îles Marshall | 9 août | 1991 A | 8 septembre | 1991 |
+| Îles Salomon | 3 juin | 2021 A | 3 juillet | 2021 |
 | Inde | 15 octobre | 1965 A | 14 novembre | 1965 |
 | Indonésie | 4 juin | 1982 A | 4 juillet | 1982 |
 | Iran | 3 février | 1965 | 5 mars | 1965 |
@@ -539,7 +541,6 @@ Champ d’application le 7 mai 2020
 | Mali | 28 mars | 1968 A | 27 avril | 1968 |
 | Malte* ** | 7 mars | 1967 S | 1<sup>er</sup> octobre | 1964 |
 | Maroc* | 19 juin | 1968 A | 19 juillet | 1968 |
-| Marshall, Îles | 9 août | 1991 A | 8 septembre | 1991 |
 | Maurice | 18 juillet | 1969 S | 12 mars | 1968 |
 | Mauritanie | 16 juillet | 1962 A | 24 avril | 1964 |
 | Mexique | 16 juin | 1965 | 16 juillet | 1965 |
@@ -571,7 +572,6 @@ Champ d’application le 7 mai 2020
 | Curaçao | 7 septembre | 1984 A | 7 octobre | 1984 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 7 septembre | 1984 A | 7 octobre | 1984 |
 | Sint Maarten | 7 septembre | 1984 A | 7 octobre | 1984 |
-| Saint-Kitts-et-Nevis | 6 juillet | 2010 A | 5 août | 2010 |
 | Pérou | 18 décembre | 1968 A | 17 janvier | 1969 |
 | Philippines | 15 novembre | 1965 | 15 décembre | 1965 |
 | Pologne** | 19 avril | 1965 | 19 mai | 1965 |
@@ -584,10 +584,11 @@ Champ d’application le 7 mai 2020
 | Royaume-Uni** | 1<sup>er</sup> septembre | 1964 | 1<sup>er</sup> octobre | 1964 |
 | Russie** | 25 mars | 1964 | 24 avril | 1964 |
 | Rwanda | 15 avril | 1964 A | 15 mai | 1964 |
-| Sainte-Lucie | 27 août | 1986 S | 22 février | 1978 |
+| Saint-Kitts-et-Nevis | 6 juillet | 2010 A | 5 août | 2010 |
 | Saint-Marin | 8 septembre | 1965 | 8 octobre | 1965 |
 | Saint-Siège | 17 avril | 1964 | 17 mai | 1964 |
 | [tab]Saint-Vincent-et-les Grenadines | 27 avril | 1999 S | 27 octobre | 1979 |
+| Sainte-Lucie | 27 août | 1986 S | 22 février | 1978 |
 | Samoa | 26 octobre | 1987 A | 25 novembre | 1987 |
 | Sao Tomé-et-Principe | 3 mai | 1983 A | 2 juin | 1983 |
 | Sénégal | 12 octobre | 1972 | 11 novembre | 1972 |
@@ -605,7 +606,7 @@ Champ d’application le 7 mai 2020
 | Suriname | 28 octobre | 1992 A | 27 novembre | 1992 |
 | Syrie* | 4 août | 1978 A | 3 septembre | 1978 |
 | Tadjikistan | 6 mai | 1996 A | 5 juin | 1996 |
-| Taiwan (Taipei chinois) | 19 décembre | 1969 | 18 janvier | 1970 |
+| Taipei chinois (Taiwan) | 19 décembre | 1969 | 18 janvier | 1970 |
 | Tanzanie** | 5 novembre | 1962 | 24 avril | 1964 |
 | Tchad | 3 novembre | 1977 A | 3 décembre | 1977 |
 | Thaïlande** | 23 janvier | 1985 | 22 février | 1985 |
@@ -625,7 +626,7 @@ Champ d’application le 7 mai 2020
 | Yémen | 24 novembre | 1976 A | 24 décembre | 1976 |
 | Zambie | 16 juin | 1975 S | 24 octobre | 1964 |
 | Zimbabwe | 13 mai | 1991 A | 12 juin | 1991 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1964 429
 [^2]: RS 0.120
