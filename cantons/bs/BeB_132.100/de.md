@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeB 132.100"
 title: "Ordnung über Wahlen und Abstimmungen der Bürgergemeinde Bettingen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeB%20132.100/versions/4516/show_as_json"
+version: "2024-06-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeB%20132.100/versions/6297/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5084"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BeB 132.100
 
 Ordnung über Wahlen und Abstimmungen der Bürgergemeinde Bettingen
 
-Vom 17. April 1997 (Stand 1. Januar 2011)
+Vom 17. April 1997 (Stand 10. Juni 2024)
 
 Die Versammlung der Bürgergemeinde Bettingen,
 
@@ -133,9 +133,9 @@ beschliesst folgende Ordnung über Wahlen und Abstimmungen:
 
 <sup>1</sup> Der Bürgerrat beschliesst über die Gültigkeit der Abstimmungen und stellt das Ergebnis fest.
 
-<sup>2</sup> Die Prüfung der Wahlen wird durch die Wahlprüfungskommission vorgenommen. Der Bürgerrat entscheidet über die Gültigkeit der Wahlen auf den Bericht dieser Kommission hin.
+<sup>2</sup> Die Prüfung der Wahlen wird in Fällen der ausserordentlichen Gemeindeorganisation (Urnenwahl) durch die Wahlprüfungskommission vorgenommen, in Fällen der ordentlichen Gemeindeorganisation (Wahl durch die Bürgergemeindeversammlung) durch das Wahlbüro. Der Bürgerrat entscheidet über die Gültigkeit der Wahlen auf den Bericht dieser Organe hin. \*
 
-<sup>3</sup> Die Validierung der Bürgerratswahlen nimmt der Regierungsrat nach Erhalt des Berichtes der Wahlprüfungskommission sowie der Genehmigung durch den Bürgerrat vor.
+<sup>3</sup> Die Validierung der Bürgerratswahlen nimmt der Regierungsrat nach Erhalt des Berichtes der Wahlprüfungskommission bzw. des Wahlbüros sowie der Genehmigung durch den Bürgerrat vor. \*
 
 <sup>4</sup> Die Beschlüsse über die Gültigkeit der Wahlen und Abstimmungen sind im Kantonsblatt zu veröffentlichen.
 
@@ -211,6 +211,8 @@ KB 21.06.1997
 | 17.04.1997 | 01.05.1997 | Erlass | Erstfassung | KB 21.06.1997 |
 | 01.12.2010 | 01.01.2011 | § 7 Abs. 1 | geändert | - |
 | 01.12.2010 | 01.01.2011 | § 8a | eingefügt | - |
+| 29.04.2024 | 10.06.2024 | § 16 Abs. 2 | geändert | KB 05.06.2024 |
+| 29.04.2024 | 10.06.2024 | § 16 Abs. 3 | geändert | KB 05.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -219,6 +221,8 @@ KB 21.06.1997
 | Erlass | 17.04.1997 | 01.05.1997 | Erstfassung | KB 21.06.1997 |
 | § 7 Abs. 1 | 01.12.2010 | 01.01.2011 | geändert | - |
 | § 8a | 01.12.2010 | 01.01.2011 | eingefügt | - |
+| § 16 Abs. 2 | 29.04.2024 | 10.06.2024 | geändert | KB 05.06.2024 |
+| § 16 Abs. 3 | 29.04.2024 | 10.06.2024 | geändert | KB 05.06.2024 |
 
 [^1]: SG 170.100.
 [^2]: Publiziert am 21. 6. 1997.
