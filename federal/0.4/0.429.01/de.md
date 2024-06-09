@@ -4,8 +4,8 @@ sr: "0.429.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1952/222_222_226"
 title: "Übereinkommen vom 11. Oktober 1947 über die Weltorganisation für Meteorologie (mit Anhänge I, II)"
 lang: "de"
-version: "2013-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20130702/de/xml/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20130702-de-xml-8.xml"
+version: "2024-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20240610/de/xml/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20240610-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1990** 1175; BBl **1948** III 1126
 
 Abgeschlossen in Washington am 11. Oktober 1947 <br>Von der Bundesversammlung genehmigt am 21. Dezember 1948[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Februar 1949 <br>In Kraft getreten für die Schweiz am 23. März 1950 <br>Geändert mit Wirkung am 11. und 27. April 1963, 11., 26. und 28. April 1967, 20. Mai 1975, 14. Mai 1979, 11. und 28. Mai 1983
 
-(Stand am 2. Juli 2013)
+(Stand am 10. Juni 2024)
 
 In Anbetracht der Notwendigkeit, im Interesse der heutigen und zukünftigen Generationen alles zu unternehmen für eine nachhaltige Entwicklung, eine Verringerung der Verluste an Menschenleben und Schäden durch Naturkatastrophen und andere extreme wetter-, klima- und wasserbedingte Phänomene sowie für den Schutz der Umwelt und des Weltklimas;
 
@@ -622,7 +622,7 @@ Surinam
 
 Tunesien
 
-Geltungsbereich am 2. Juli 2013
+Geltungsbereich am 10. Juni 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -630,6 +630,7 @@ Geltungsbereich am 2. Juli 2013
 | Ägypten | 10. Januar | 1950 | 23. März | 1950 |
 | Albanien | 29. Juli | 1957 B | 28. August | 1957 |
 | Algerien | 4. April | 1963 B | 4. Mai | 1963 |
+| Andorra | 17. Oktober | 2018 B | 16. November | 2018 |
 | Angola | 16. März | 1977 B | 15. April | 1977 |
 | Antigua und Barbuda | 16. November | 1988 B | 16. Dezember | 1988 |
 | Argentinien | 2. Januar | 1951 | 1. Februar | 1951 |
@@ -637,7 +638,8 @@ Geltungsbereich am 2. Juli 2013
 | Aserbaidschan | 27. Dezember | 1993 B | 26. Januar | 1994 |
 | Äthiopien | 3. Dezember | 1953 B | 2. Januar | 1954 |
 | Australien | 14. März | 1949 | 23. März | 1950 |
-| Norfolk-Insel | 14. März | 1949 | 23. März | 1950 |
+| Australisches Antarktis-<br>Territorium | 20. Juni | 1955 | 20. Juni | 1955 |
+| Norfolk-Insel | 26. Oktober | 1950 | 26. Oktober | 1950 |
 | Bahamas | 29. November | 1973 B | 29. Dezember | 1973 |
 | Bahrain | 21. April | 1980 B | 21. Mai | 1980 |
 | Bangladesch | 24. August | 1973 B | 23. September | 1973 |
@@ -646,7 +648,7 @@ Geltungsbereich am 2. Juli 2013
 | Belgien | 2. Februar | 1951 | 4. März | 1951 |
 | Belize | 25. Mai | 1982 B | 24. Juni | 1982 |
 | Benin | 14. April | 1961 B | 14. Mai | 1961 |
-| Bhutan | 11. Februar | 2003 B | 14. März | 2003 |
+| Bhutan | 11. März | 2003 B | 10. April | 2003 |
 | Bolivien | 15. Mai | 1954 B | 14. Juni | 1954 |
 | Bosnien und Herzegowina | 1. Juni | 1994 B | 1. Juli | 1994 |
 | Botsuana | 16. Oktober | 1967 B | 15. November | 1967 |
@@ -656,11 +658,13 @@ Geltungsbereich am 2. Juli 2013
 | Burkina Faso | 31. Oktober | 1960 B | 30. November | 1960 |
 | Burundi | 30. Oktober | 1962 B | 29. November | 1962 |
 | Chile | 9. Mai | 1957 | 8. Juni | 1957 |
-| China* | 27. April | 1973 | 27. Mai | 1973 |
+| China | 27. April | 1973 | 27. Mai | 1973 |
+| Hongkong | 17. Juli | 1996 | 1. Juli | 1997 |
 | Cook-Inseln | 18. Oktober | 1995 B | 17. November | 1995 |
 | Costa Rica | 16. Dezember | 1960 B | 15. Januar | 1961 |
-| Côte d'Ivoire | 31. Oktober | 1960 B | 30. November | 1960 |
+| Côte d’Ivoire | 31. Oktober | 1960 B | 30. November | 1960 |
 | Dänemark | 10. Juli | 1951 | 9. August | 1951 |
+| Grönland | 25. Januar | 1952 | 25. Januar | 1952 |
 | Deutschland | 10. Juni | 1954 B | 10. Juli | 1954 |
 | Dominica | 21. Februar | 1980 B | 22. März | 1980 |
 | Dominikanische Republik | 15. September | 1949 | 23. März | 1950 |
@@ -673,6 +677,9 @@ Geltungsbereich am 2. Juli 2013
 | Fidschi | 18. März | 1980 B | 17. April | 1980 |
 | Finnland | 7. Januar | 1949 | 23. März | 1950 |
 | Frankreich | 5. Dezember | 1949 | 23. März | 1950 |
+| Französisch Guyana | 5. Dezember | 1949 | 23. März | 1950 |
+| Réunion | 5. Dezember | 1949 | 23. März | 1950 |
+| St. Pierre und Miquelon | 28. September | 1977 | 28. September | 1977 |
 | Gabun | 5. Juni | 1961 B | 5. Juli | 1961 |
 | Gambia | 2. Oktober | 1978 B | 1. November | 1978 |
 | Georgien | 1. September | 1993 B | 1. Oktober | 1993 |
@@ -704,7 +711,7 @@ Geltungsbereich am 2. Juli 2013
 | Katar | 4. April | 1975 B | 4. Mai | 1975 |
 | Kenia | 2. Juni | 1964 B | 2. Juli | 1964 |
 | Kirgisistan | 20. Juli | 1994 B | 19. August | 1994 |
-| Kiribati | 26. März | 2003 B | 25. April | 2003 |
+| Kiribati | 24. April | 2003 B | 24. Mai | 2003 |
 | Kolumbien | 5. Januar | 1962 | 4. Februar | 1962 |
 | Komoren | 19. März | 1976 B | 18. April | 1976 |
 | Kongo (Brazzaville) | 21. November | 1960 B | 21. Dezember | 1960 |
@@ -715,7 +722,7 @@ Geltungsbereich am 2. Juli 2013
 | Kuba | 4. März | 1952 | 3. April | 1952 |
 | Kuwait | 1. Dezember | 1962 B | 31. Dezember | 1962 |
 | Laos | 1. Juni | 1955 B | 1. Juli | 1955 |
-| Lesotho | 2. August | 1979 B | 1. September | 1979 |
+| Lesotho | 3. August | 1979 B | 2. September | 1979 |
 | Lettland | 15. Mai | 1992 B | 14. Juni | 1992 |
 | Libanon | 22. Dezember | 1948 B | 23. März | 1950 |
 | Liberia | 7. Februar | 1974 B | 9. März | 1974 |
@@ -736,7 +743,7 @@ Geltungsbereich am 2. Juli 2013
 | Moldau | 21. November | 1994 B | 21. Dezember | 1994 |
 | Monaco | 9. April | 1996 B | 9. Mai | 1996 |
 | Mongolei | 4. April | 1963 B | 4. Mai | 1963 |
-| Montenegro | 6. Dezember | 2006 | 5. Januar | 2007 |
+| Montenegro | 6. Dezember | 2006 B | 5. Januar | 2007 |
 | Mosambik | 21. Juni | 1976 B | 21. Juli | 1976 |
 | Myanmar | 19. August | 1949 | 23. März | 1950 |
 | Namibia | 6. Februar | 1991 B | 8. März | 1991 |
@@ -745,6 +752,9 @@ Geltungsbereich am 2. Juli 2013
 | Neuseeland | 2. April | 1948 | 23. März | 1950 |
 | Nicaragua | 27. Februar | 1959 B | 29. März | 1959 |
 | Niederlande | 12. September | 1951 | 12. Oktober | 1951 |
+| Aruba | 12. September | 1951 | 12. Oktober | 1951 |
+| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 12. September | 1951 | 12. Oktober | 1951 |
+| Sint Maarten | 12. September | 1951 | 12. Oktober | 1951 |
 | Niger | 28. Oktober | 1960 B | 27. November | 1960 |
 | Nigeria | 30. November | 1960 B | 30. Dezember | 1960 |
 | Niue | 31. Mai | 1996 B | 30. Juni | 1996 |
@@ -760,6 +770,7 @@ Geltungsbereich am 2. Juli 2013
 | Philippinen | 5. April | 1949 | 23. März | 1950 |
 | Polen | 16. Mai | 1950 | 15. Juni | 1950 |
 | Portugal | 15. Januar | 1951 | 14. Februar | 1951 |
+| Azoren und Madeira | 15. Januar | 1951 | 15. Januar | 1951 |
 | Ruanda | 4. Februar | 1963 B | 6. März | 1963 |
 | Rumänien | 18. August | 1948 B | 23. März | 1950 |
 | Russland | 2. April | 1948 B | 23. März | 1950 |
@@ -768,11 +779,11 @@ Geltungsbereich am 2. Juli 2013
 | Sambia | 28. Dezember | 1964 B | 27. Januar | 1965 |
 | Samoa | 11. Juli | 1995 B | 10. August | 1995 |
 | São Tomé und Príncipe | 23. November | 1976 B | 23. Dezember | 1976 |
-| Saudi-Arabien | 10. Januar | 1950 | 23. März | 1950 |
+| Saudi-Arabien | 26. Februar | 1959 B | 28. März | 1959 |
 | Schweden | 10. November | 1948 | 23. März | 1950 |
 | Schweiz | 23. Februar | 1949 | 23. März | 1950 |
 | Senegal | 11. November | 1960 B | 11. Dezember | 1960 |
-| Serbien | 7. Dezember | 1948 | 23. März | 1950 |
+| Serbien | 7. Dezember | 1948 B | 23. März | 1950 |
 | Seychellen | 15. Februar | 1977 B | 17. März | 1977 |
 | Sierra Leone | 30. März | 1962 B | 29. April | 1962 |
 | Simbabwe | 12. Januar | 1981 B | 11. Februar | 1981 |
@@ -790,15 +801,16 @@ Geltungsbereich am 2. Juli 2013
 | Tadschikistan | 10. August | 1993 B | 9. September | 1993 |
 | Tansania | 14. September | 1962 B | 14. Oktober | 1962 |
 | Thailand | 11. Juli | 1949 | 23. März | 1950 |
+| Timor-Leste | 4. November | 2009 B | 4. Dezember | 2009 |
 | Togo | 28. Oktober | 1960 B | 27. November | 1960 |
-| Tonga | 25. Februar | 1996 B | 27. März | 1996 |
+| Tonga | 26. Februar | 1996 B | 27. März | 1996 |
 | Trinidad und Tobago | 1. Februar | 1963 B | 3. März | 1963 |
 | Tschad | 2. Februar | 1961 B | 4. März | 1961 |
 | Tschechische Republik | 25. Januar | 1993 B | 24. Februar | 1993 |
 | Tunesien | 22. Januar | 1957 B | 21. Februar | 1957 |
 | Türkei | 5. August | 1949 | 23. März | 1950 |
 | Turkmenistan | 4. Dezember | 1992 B | 3. Januar | 1993 |
-| Tuvalu | 23. August | 2012 B | 23. September | 2012 |
+| Tuvalu | 23. August | 2012 B | 22. September | 2012 |
 | Uganda | 15. März | 1963 B | 14. April | 1963 |
 | Ukraine | 12. April | 1948 B | 23. März | 1950 |
 | Ungarn | 15. Februar | 1951 | 17. März | 1951 |
@@ -808,8 +820,10 @@ Geltungsbereich am 2. Juli 2013
 | Venezuela | 16. Juni | 1950 B | 16. Juli | 1950 |
 | Vereinigte Arabische Emirate | 17. Dezember | 1986 B | 16. Januar | 1987 |
 | Vereinigtes Königreich | 14. Dezember | 1948 | 23. März | 1950 |
+| Falklandinseln | 14. Dezember | 1948 | 23. März | 1950 |
+| Gibraltar | 14. Dezember | 1948 | 23. März | 1950 |
 | Vereinigte Staaten | 4. Mai | 1949 | 23. März | 1950 |
-| Vietnam* | 8. Juli | 1975 B | 7. August | 1975 |
+| Vietnam | 8. Juli | 1975 B | 7. August | 1975 |
 | Zentralafrikanische Republik | 28. Juni | 1961 B | 28. Juli | 1961 |
 | Zypern | 11. April | 1963 B | 11. Mai | 1963 |
 | * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten Staaten von Amerika, dem Depositar dieses Übereinkommens, eingesehen werden: www.state.gov/convention-of-the-world-meteorological-organization, oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
@@ -820,9 +834,8 @@ Gebiete oder Gruppen von solchen, die gemäss Artikel 3 Absatz d oder Artikel 3 
 |---|---|
 | Hongkong | 14. Dezember 1948 |
 | Französisch Polynesien, Neukaledonien | 5. Dezember 1949 |
-| Niederländische Antillen (Curaçao) | 12. September 1951 |
+| Curaçao | 12. September 1951 |
 | Britische Gebiete der Karaiben | 24. September 1953 |
-| China-Macau | 24. Januar 1996 |
 
 [^1]: AS 1952 222
 [^2]: Fassung der Präambel gemäss Resolution vom 25. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2013 1325).

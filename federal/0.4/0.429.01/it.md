@@ -4,30 +4,22 @@ sr: "0.429.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1952/222_222_226"
 title: "Convenzione dell'11 ottobre 1947 per l'organizzazione meteorologica mondiale (con All. I, II)"
 lang: "it"
-version: "2013-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20130702/it/xml/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20130702-it-xml-8.xml"
+version: "2024-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20240610/it/xml/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20240610-it-xml-2.xml"
 format: "akn"
 ---
 
 0.429.01
 
-RU **1990** 1175
+RU **1990** 1175; FF **1948** III 1126 ediz. ted., **1948** III 1142 ediz. fr.
 
 Traduzione
 
 Convenzione <br>per l’Organizzazione meteorologica mondiale<sup>[^1]</sup>
 
-Conclusa a Washington l’11 ottobre 1947
+Conclusa a Washington l’11 ottobre 1947<br>Approvata dall’Assemblea federale il 21 dicembre 1948[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 23 febbraio 1949 <br>Entrata in vigore per la Svizzera il 23 marzo 1950<br>Emendata con effetto dall’11 e 27 aprile 1963, 11, 26 e 28 aprile 1967, 20 maggio 1975, 14 maggio 1979, 11 e 28 maggio 1983
 
-Approvata dall’Assemblea federale il 21 dicembre 1948[^2]
-
-Istrumento di ratificazione depositato dalla Svizzera il 23 febbraio 1949
-
-Entrata in vigore per la Svizzera il 23 marzo 1950
-
-Emendata con effetto dall’11 e 27 aprile 1963, 11, 26 e 28 aprile 1967, 20 maggio 1975, 14 maggio 1979, 11 e 28 maggio 1983
-
-(Stato 2 luglio 2013)
+(Stato 10 giugno 2024)
 
 Considerando la necessità di operare per lo sviluppo sostenibile, di ridurre le perdite in vite umane e i danni causati dalle catastrofi naturali e da altri fenomeni meteorologici, climatici e idrologici estremi, nonché di proteggere l’ambiente e il clima mondiale nell’interesse delle generazioni presenti e future;
 
@@ -623,20 +615,23 @@ Togo Francese
 
 Tunisia
 
-Campo d’applicazione il 2 luglio 2013
+Campo d’applicazione il 10 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 11 settembre | 1956 A | 11 ottobre | 1956 |
 | Albania | 29 luglio | 1957 A | 28 agosto | 1957 |
 | Algeria | 4 aprile | 1963 A | 4 maggio | 1963 |
+| Andorra | 17 ottobre | 2018 A | 16 novembre | 2018 |
 | Angola | 16 marzo | 1977 A | 15 aprile | 1977 |
 | Antigua e Barbuda | 16 novembre | 1988 A | 16 dicembre | 1988 |
-| Arabia Saudita | 10 gennaio | 1950 | 23 marzo | 1950 |
+| Arabia Saudita | 26 febbraio | 1959 A | 28 marzo | 1959 |
 | Argentina | 2 gennaio | 1951 | 1° febbraio | 1951 |
 | Armenia | 16 settembre | 1992 A | 16 ottobre | 1992 |
 | Australia | 14 marzo | 1949 | 23 marzo | 1950 |
+| Isola di Norfolk | 26 ottobre | 1950 | 26 ottobre | 1950 |
 | Isola di Norfolk | 14 marzo | 1949 | 23 marzo | 1950 |
+| Territorio australiano dell’Antartico | 20 giugno | 1955 | 20 giugno | 1955 |
 | Austria | 23 febbraio | 1955 A | 25 marzo | 1955 |
 | Azerbaigian | 27 dicembre | 1993 A | 26 gennaio | 1994 |
 | Bahamas | 29 novembre | 1973 A | 29 dicembre | 1973 |
@@ -647,7 +642,7 @@ Campo d’applicazione il 2 luglio 2013
 | Belgio | 2 febbraio | 1951 | 4 marzo | 1951 |
 | Belize | 25 maggio | 1982 A | 24 giugno | 1982 |
 | Benin | 14 aprile | 1961 A | 14 maggio | 1961 |
-| Buthan | 11 febbraio | 2003 A | 14 marzo | 2003 |
+| Bhutan | 11 marzo | 2003 A | 10 aprile | 2003 |
 | Bolivia | 15 maggio | 1954 A | 14 giugno | 1954 |
 | Bosnia e Erzegovina | 1° giugno | 1994 A | 1° luglio | 1994 |
 | Botswana | 16 ottobre | 1967 A | 15 novembre | 1967 |
@@ -663,7 +658,8 @@ Campo d’applicazione il 2 luglio 2013
 | Ceca, Repubblica | 25 gennaio | 1993 A | 24 febbraio | 1993 |
 | Ciad | 2 febbraio | 1961 A | 4 marzo | 1961 |
 | Cile | 9 maggio | 1957 | 8 giugno | 1957 |
-| Cina* | 27 aprile | 1973 | 27 maggio | 1973 |
+| Cina | 27 aprile | 1973 | 27 maggio | 1973 |
+| Hong Kong | 17 luglio | 1996 | 1° luglio | 1997 |
 | Cipro | 11 aprile | 1963 A | 11 maggio | 1963 |
 | Colombia | 5 gennaio | 1962 | 4 febbraio | 1962 |
 | Comore | 19 marzo | 1976 A | 18 aprile | 1976 |
@@ -676,6 +672,7 @@ Campo d’applicazione il 2 luglio 2013
 | Croazia | 9 ottobre | 1992 A | 8 novembre | 1992 |
 | Cuba | 4 marzo | 1952 | 3 aprile | 1952 |
 | Danimarca | 10 luglio | 1951 | 9 agosto | 1951 |
+| Groenlandia | 25 gennaio | 1952 | 25 gennaio | 1952 |
 | Dominica | 21 febbraio | 1980 A | 22 marzo | 1980 |
 | Dominicana, Repubblica | 15 settembre | 1949 | 23 marzo | 1950 |
 | Ecuador | 7 giugno | 1951 | 7 luglio | 1951 |
@@ -690,6 +687,9 @@ Campo d’applicazione il 2 luglio 2013
 | Filippine | 5 aprile | 1949 | 23 marzo | 1950 |
 | Finlandia | 7 gennaio | 1949 | 23 marzo | 1950 |
 | Francia | 5 dicembre | 1949 | 23 marzo | 1950 |
+| Guayana francese | 5 dicembre | 1949 | 23 marzo | 1950 |
+| Réunion | 5 dicembre | 1949 | 23 marzo | 1950 |
+| St. Pierre e Miquelon | 28 settembre | 1977 | 28 settembre | 1977 |
 | Gabon | 5 giugno | 1961 A | 5 luglio | 1961 |
 | Gambia | 2 ottobre | 1978 A | 1° novembre | 1978 |
 | Georgia | 1° settembre | 1993 A | 1° ottobre | 1993 |
@@ -718,10 +718,10 @@ Campo d’applicazione il 2 luglio 2013
 | Kazakstan | 5 maggio | 1993 A | 4 giugno | 1993 |
 | Kenya | 2 giugno | 1964 A | 2 luglio | 1964 |
 | Kirghizistan | 20 luglio | 1994 A | 19 agosto | 1994 |
-| Kiribati | 23 marzo | 2003 A | 25 aprile | 2003 |
+| Kiribati | 24 aprile | 2003 A | 24 maggio | 2003 |
 | Kuwait | 1° dicembre | 1962 A | 31 dicembre | 1962 |
 | Laos | 1° giugno | 1955 A | 1° luglio | 1955 |
-| Lesotho | 2 agosto | 1979 A | 1° settembre | 1979 |
+| Lesotho | 3 agosto | 1979 A | 2 settembre | 1979 |
 | Lettonia | 15 maggio | 1992 A | 14 giugno | 1992 |
 | Libano | 22 dicembre | 1948 A | 23 marzo | 1950 |
 | Liberia | 7 febbraio | 1974 A | 9 marzo | 1974 |
@@ -743,7 +743,7 @@ Campo d’applicazione il 2 luglio 2013
 | Moldova | 21 novembre | 1994 A | 21 dicembre | 1994 |
 | Monaco | 9 aprile | 1996 A | 9 aprile | 1996 |
 | Mongolia | 4 aprile | 1963 A | 4 maggio | 1963 |
-| Montenegro | 6 dicembre | 2006 | 5 gennaio | 2007 |
+| Montenegro | 6 dicembre | 2006 A | 5 gennaio | 2007 |
 | Mozambico | 21 giugno | 1976 A | 21 luglio | 1976 |
 | Myanmar | 19 agosto | 1949 | 23 marzo | 1950 |
 | Namibia | 6 febbraio | 1991 A | 8 marzo | 1991 |
@@ -757,6 +757,9 @@ Campo d’applicazione il 2 luglio 2013
 | Nuova Zelanda | 2 aprile | 1948 | 23 marzo | 1950 |
 | Oman | 3 gennaio | 1975 A | 2 febbraio | 1975 |
 | Paesi Bassi | 12 settembre | 1951 | 12 ottobre | 1951 |
+| Aruba | 12 settembre | 1951 | 12 ottobre | 1951 |
+| Parte caraibica (Bonaire, Sint Eustatius e Saba) | 12 settembre | 1951 | 12 ottobre | 1951 |
+| Sint Maarten | 12 settembre | 1951 | 12 ottobre | 1951 |
 | Pakistan | 11 aprile | 1950 | 11 maggio | 1950 |
 | Panama | 12 settembre | 1967 A | 12 ottobre | 1967 |
 | Papua Nuova Guinea | 15 dicembre | 1975 A | 14 gennaio | 1976 |
@@ -764,8 +767,11 @@ Campo d’applicazione il 2 luglio 2013
 | Perù | 30 dicembre | 1949 A | 23 marzo | 1950 |
 | Polonia | 16 maggio | 1950 | 15 giugno | 1950 |
 | Portogallo | 15 gennaio | 1951 | 14 febbraio | 1951 |
+| Azzorre e Madera | 15 gennaio | 1951 | 15 gennaio | 1951 |
 | Qatar | 4 aprile | 1975 A | 4 maggio | 1975 |
 | Regno Unito | 14 dicembre | 1948 | 23 marzo | 1950 |
+| Gibilterra | 14 dicembre | 1948 | 23 marzo | 1950 |
+| Isole Falkland | 14 dicembre | 1948 | 23 marzo | 1950 |
 | Rep. Centrafricana | 28 giugno | 1961 A | 28 luglio | 1961 |
 | Romania | 18 agosto | 1948 A | 23 marzo | 1950 |
 | Ruanda | 4 febbraio | 1963 A | 6 marzo | 1963 |
@@ -776,7 +782,7 @@ Campo d’applicazione il 2 luglio 2013
 | São Tomé e Príncipe | 23 novembre | 1976 A | 23 dicembre | 1976 |
 | Seicelle | 15 febbraio | 1977 A | 17 marzo | 1977 |
 | Senegal | 11 novembre | 1960 A | 11 dicembre | 1960 |
-| Serbia | 7 dicembre | 1948 | 23 marzo | 1950 |
+| Serbia | 7 dicembre | 1948 A | 23 marzo | 1950 |
 | Sierra Leone | 30 marzo | 1962 A | 29 aprile | 1962 |
 | Singapore | 24 gennaio | 1966 A | 23 febbraio | 1966 |
 | Siria | 16 luglio | 1952 A | 15 agosto | 1952 |
@@ -795,13 +801,14 @@ Campo d’applicazione il 2 luglio 2013
 | Tagikistan | 10 agosto | 1993 A | 9 settembre | 1993 |
 | Tanzania | 14 settembre | 1962 A | 14 ottobre | 1962 |
 | Thailandia | 11 luglio | 1949 | 23 marzo | 1950 |
+| Timor Est | 4 novembre | 2009 A | 4 dicembre | 2009 |
 | Togo | 28 ottobre | 1960 A | 27 novembre | 1960 |
-| Tonga | 25 febbraio | 1996 A | 26 marzo | 1996 |
+| Tonga | 26 febbraio | 1996 A | 27 marzo | 1996 |
 | Trinidad e Tobago | 1° febbraio | 1963 A | 3 marzo | 1963 |
 | Tunisia | 22 gennaio | 1957 A | 21 febbraio | 1957 |
 | Turchia | 5 agosto | 1949 | 23 marzo | 1950 |
 | Turkmenistan | 4 dicembre | 1992 A | 3 gennaio | 1993 |
-| Tuvalu | 23 agosto | 2012 A | 23 settembre | 2012 |
+| Tuvalu | 23 agosto | 2012 A | 22 settembre | 2012 |
 | Ucraina | 12 aprile | 1948 A | 23 marzo | 1950 |
 | Uganda | 15 marzo | 1963 A | 14 aprile | 1963 |
 | Ungheria | 15 febbraio | 1951 | 17 marzo | 1951 |
@@ -809,24 +816,20 @@ Campo d’applicazione il 2 luglio 2013
 | Uzbekistan | 23 dicembre | 1992 A | 22 gennaio | 1993 |
 | Vanuatu | 24 giugno | 1982 A | 24 luglio | 1982 |
 | Venezuela | 16 giugno | 1950 A | 16 luglio | 1950 |
-| Vietnam* | 8 luglio | 1975 A | 7 agosto | 1975 |
+| Vietnam | 8 luglio | 1975 A | 7 agosto | 1975 |
 | Yemen | 28 gennaio | 1969 A | 27 febbraio | 1969 |
 | Zambia | 28 dicembre | 1964 A | 27 gennaio | 1965 |
 | Zimbabwe | 12 gennaio | 1981 A | 11 febbraio | 1981 |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in inglese può essere consultato sul sito Internet del Governo degli Stati Uniti: www.state.gov/convention-of-the-world-meteorological-organization, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-- * Riserve e dichiarazioni.<br> Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in inglese può essere consultato sul sito Internet del Governo degli Stati Uniti: www.state.gov/convention-of-the-world-meteorological-organization, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.»
-
-Territori o gruppi di territori membri dell’Organizzazione meteorologica mondiale in virtù dell’articolo 3d) o 3e)
-
-della Convenzione
+Territori o gruppi di territori membri dell’Organizzazione meteorologica mondiale in virtù dell’articolo 3d) o 3e) della Convenzione:
 
 | Territori | Membri dal |
 |---|---|
-| Hong‑Kong | 14 dicembre 1948 |
+| Hong Kong | 14 dicembre 1948 |
 | Polinesia francese, Nuova Caledonia | 5 dicembre 1949 |
-| Antille olandesi (Curaçao) | 12 settembre 1951 |
+| Curaçao | 12 settembre 1951 |
 | Territori britannici dei Caraibi | 24 settembre 1953 |
-| Cina-Macao | 24 gennaio 1996 |
 
 [^1]: Sostituisce il testo che figura nella RU 1971 1264.
 [^2]: RU 1952 225
