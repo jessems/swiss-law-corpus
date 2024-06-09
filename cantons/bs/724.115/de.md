@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.115"
 title: "Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2023-05-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.115/versions/6065/show_as_json"
+version: "2024-06-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.115/versions/7142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5263"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung des öffent
 
 (ANöRV)
 
-Vom 4. Dezember 2018 (Stand 29. Mai 2023)
+Vom 4. Dezember 2018 (Stand 10. Juni 2024)
 
 Das Bau- und Verkehrsdepartement des Kantons Basel-Stadt,
 
@@ -131,7 +131,7 @@ beschliesst:
 - o) Gerüste, Gerüsttreppentürme, Fussverkehrstunnels, Gerüstlifte und Hebeeinrichtungen;
 - p) Beläge, Entwässerungen und Beleuchtungsanlagen mit Kandelabern von öffentlichen Strassen, Wegen und Plätzen;
 - q) Bojen und Dalben;
-- r) Kleinstbauten, die der Ausstattung und Möblierung des öffentlichen Raumes dienen wie insbesondere Sitzbänke, Blumentröge, Billetautomaten;
+- r) \* Kleinstbauten, die der Ausstattung und Möblierung des öffentlichen Raumes dienen wie insbesondere Sitzbänke, Pflanzentröge, Billetautomaten;
 - s) Sonnenstoren mit einer Ausragung von mehr als 1,50 Metern, sofern diese der Deckung einer bestehenden, bewilligten Nutzfläche, wie insbesondere Boulevardrestaurants oder Trottoirauslagen, dienen;
 - t) Haltestellentafeln und -stelen, soweit nicht mit Reklame versehen;
 - u) einzelne, einstöckige, provisorische Verkaufscontainer und -anhänger gemäss § 45 Abs. 1 NöRV;
@@ -165,7 +165,8 @@ beschliesst:
 - h) Informationsstände nach § 49 Abs. 1 NöRV;
 - i) Kuchenverkaufsstände und gemeinnützige Verkaufsstände;
 - j) Präventionsplakatkampagnen kantonaler Fachinstanzen;
-- k) Erneuerung bzw. Ersatz bestehender Materialien an Fischergalgen bei gleichbleibender Qualität.
+- k) \* Erneuerung bzw. Ersatz bestehender Materialien an Fischergalgen bei gleichbleibender Qualität;
+- l) \* Pflanzentröge direkt an der eigenen Liegenschaft mit einer Breite von bis zu 80 cm, einer Tiefe von bis zu 60 cm und einer Höhe von bis zu 50 cm.
 
 <sup>2</sup> Das Meldeverfahren wird nach § 11 Abs. 4 NöRV abgeschlossen. Auf jeden Fall sind die Vorschriften des materiellen Rechts und Richtlinien einzuhalten.
 
@@ -192,7 +193,8 @@ beschliesst:
 - a) Bagatelländerungen und Lageänderungen von Sendeantennen im öffentlichen Raum innerhalb des Toleranzbereichs gemäss der Vollzugshilfe des Bau- und Gastgewerbeinspektorats;
 - b) öffentliche Abfalleimer und Salzboxen;
 - c) städtische Fahnenmasten und -burgen;
-- d) Bauinformationstafeln bis zu einer Grösse von 10 m².
+- d) \* Bauinformationstafeln bis zu einer Grösse von 10 m²;
+- e) \* Pflanzentöpfe direkt an der eigenen Liegenschaft mit einem Durchmesser von bis zu 50 cm oder einer jeweiligen Breite und Tiefe von bis zu 50 cm.
 
 ###### § 11 Reservationen für Nutzungen gemäss § 14 NöRV
 
@@ -436,7 +438,7 @@ beschliesst:
 
 ###### § 39 Emissionen
 
-<sup>1</sup> Grundsätzlich ist jegliche Art von Beschallung untersagt. Dies gilt auch für die indirekte Beschallung aus offenen Fenstern oder Türen. Für Beschallungen an Ruhetagen oder von 22.00 Uhr bis 07.00 Uhr ist § 5 Abs. 1 lit. b des Übertretungsstrafgesetzes vom 13. Dezember 2019 anwendbar.[^6] \*
+<sup>1</sup> Grundsätzlich ist jegliche Art von Beschallung untersagt. Dies gilt auch für die indirekte Beschallung aus offenen Fenstern oder Türen. Für Beschallungen an Ruhetagen oder von 22.00 Uhr bis 07.00 Uhr ist § 5 Abs. 1 lit. b des Übertretungsstrafgesetzes (ÜstG) vom 13. Dezember 2019[^6] anwendbar.[^7] \*
 
 <sup>2</sup> Das Tiefbauamt kann Ausnahmen vorsehen, insbesondere bei Geschäftseröffnung oder Jubiläen.
 
@@ -475,7 +477,7 @@ beschliesst:
 
 <sup>1</sup> Pro Standort wird ein Verkaufsstand zugelassen. Es ist nicht möglich, dass eine Betreiberin oder ein Betreiber an einem Tag mehrere Standorte bespielt.
 
-<sup>2</sup> Die Fläche darf, an der Aussenkante des Wetterschutzes gemessen, in der Regel 10 m² betragen. Die effektiven Masse richten sich nach den örtlichen Begebenheiten und werden mit der Bewilligung verfügt. Der Stand funktioniert grundsätzlich autark und ohne Anschlüsse.[^7] \*
+<sup>2</sup> Die Fläche darf, an der Aussenkante des Wetterschutzes gemessen, in der Regel 10 m² betragen. Die effektiven Masse richten sich nach den örtlichen Begebenheiten und werden mit der Bewilligung verfügt. Der Stand funktioniert grundsätzlich autark und ohne Anschlüsse.[^8] \*
 
 <sup>3</sup> Dazugehöriges Mobiliar im Sinne von § 39 Abs. 2 NöRV sind insbesondere Menütafeln und Sonnenschirme.
 
@@ -627,11 +629,11 @@ beschliesst:
 
 ###### § 58 Begriffe
 
-<sup>1</sup> Als kleine Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche bis zu 10 m² und einer Installationszeit von weniger als 20 Tagen. Sie können insbesondere Schuttmulden, Bautoiletten, Gerüste und einzelne Container beinhalten.[^8] \*
+<sup>1</sup> Als kleine Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche bis zu 10 m² und einer Installationszeit von weniger als 20 Tagen. Sie können insbesondere Schuttmulden, Bautoiletten, Gerüste und einzelne Container beinhalten.[^9] \*
 
-<sup>2</sup> Als Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und/oder einer Installationszeit von mehr als 20 Tagen, soweit diese keine Kranböcke oder doppelstöckige Container beinhalten oder werkhofähnlich sind.[^9] \*
+<sup>2</sup> Als Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und/oder einer Installationszeit von mehr als 20 Tagen, soweit diese keine Kranböcke oder doppelstöckige Container beinhalten oder werkhofähnlich sind.[^10] \*
 
-<sup>3</sup> Als Bauplatzinstallationen gelten feste oder werkhofähnliche Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und einer Installationszeit von mehr als 20 Tagen, die insbesondere Kranböcke, Fundamente, doppelstöckige Container oder grosse Materiallager beinhalten können. Bauplatzinstallationen können gleichzeitig mehrere Bauinstallationen umfassen.[^10] \*
+<sup>3</sup> Als Bauplatzinstallationen gelten feste oder werkhofähnliche Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und einer Installationszeit von mehr als 20 Tagen, die insbesondere Kranböcke, Fundamente, doppelstöckige Container oder grosse Materiallager beinhalten können. Bauplatzinstallationen können gleichzeitig mehrere Bauinstallationen umfassen.[^11] \*
 
 ###### § 59 Generelles
 
@@ -719,13 +721,23 @@ KB 15.12.2018
 | 19.05.2023 | 29.05.2023 | § 58 Abs. 1 | geändert | KB 24.05.2023 |
 | 19.05.2023 | 29.05.2023 | § 58 Abs. 2 | geändert | KB 24.05.2023 |
 | 19.05.2023 | 29.05.2023 | § 58 Abs. 3 | geändert | KB 24.05.2023 |
+| 31.05.2024 | 10.06.2024 | § 6 Abs. 1, lit. r) | geändert | KB 05.06.2024 |
+| 31.05.2024 | 10.06.2024 | § 7 Abs. 1, lit. k) | geändert | KB 05.06.2024 |
+| 31.05.2024 | 10.06.2024 | § 7 Abs. 1, lit. l) | eingefügt | KB 05.06.2024 |
+| 31.05.2024 | 10.06.2024 | § 10 Abs. 1, lit. d) | geändert | KB 05.06.2024 |
+| 31.05.2024 | 10.06.2024 | § 10 Abs. 1, lit. e) | eingefügt | KB 05.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2018 | 20.12.2018 | Erstfassung | KB 15.12.2018 |
+| § 6 Abs. 1, lit. r) | 31.05.2024 | 10.06.2024 | geändert | KB 05.06.2024 |
 | § 7 Abs. 1, lit. e) | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
+| § 7 Abs. 1, lit. k) | 31.05.2024 | 10.06.2024 | geändert | KB 05.06.2024 |
+| § 7 Abs. 1, lit. l) | 31.05.2024 | 10.06.2024 | eingefügt | KB 05.06.2024 |
+| § 10 Abs. 1, lit. d) | 31.05.2024 | 10.06.2024 | geändert | KB 05.06.2024 |
+| § 10 Abs. 1, lit. e) | 31.05.2024 | 10.06.2024 | eingefügt | KB 05.06.2024 |
 | § 39 Abs. 1 | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
 | § 44 Abs. 2 | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
 | § 49 Abs. 1 | 23.06.2020 | 01.01.2021 | geändert | KB 27.06.2020 |
@@ -738,8 +750,9 @@ KB 15.12.2018
 [^3]: unter Verweis auf die Erläuterungen des Tiefbauamtes
 [^4]: Formulare des Tiefbauamtes
 [^5]: Internetportal Kantonsblatt des Kantons Basel Stadt
-[^6]: unter Verweis auf die Erläuterungen des Tiefbauamtes
+[^6]: SG 253.100
 [^7]: unter Verweis auf die Erläuterungen des Tiefbauamtes
 [^8]: unter Verweis auf die Erläuterungen des Tiefbauamtes
 [^9]: unter Verweis auf die Erläuterungen des Tiefbauamtes
 [^10]: unter Verweis auf die Erläuterungen des Tiefbauamtes
+[^11]: unter Verweis auf die Erläuterungen des Tiefbauamtes
