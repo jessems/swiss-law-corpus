@@ -4,14 +4,14 @@ sr: "0.429.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1952/222_222_226"
 title: "Convention du 11 octobre 1947 de l'Organisation météorologique mondiale (avec annexes I et II)"
 lang: "fr"
-version: "2013-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20130702/fr/xml/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20130702-fr-xml-8.xml"
+version: "2024-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/222_222_226/20240610/fr/xml/fedlex-data-admin-ch-eli-cc-1952-222_222_226-20240610-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.429.01
 
-<sup></sup>RO **1990** 1175
+<sup></sup>RO **1990** 1175; FF **1948** III 1142
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 23 février 1949 <br>Entré
 
 Amendée avec effet les 11 et 27 avril 1963, 11, 26 et 28 avril 1967, 20 mai 1975, 14 mai 1979, 11 et 28 mai 1983
 
-(État le 2 juillet 2013)
+(État le 10 juin 2024)
 
 Considérant la nécessité d’œuvrer pour le développement durable, de réduire les pertes en vies humaines et les dommages causés par les catastrophes naturelles et autres phénomènes extrêmes liés au temps, au climat et à l’eau et de protéger l’environnement et le climat mondial dans l’intérêt des générations présentes et futures,
 
@@ -47,9 +47,9 @@ considérant que la meilleure façon de coordonner les activités météorologiq
 
 considérant en outre la nécessité de collaborer étroitement avec d’autres organisations internationales travaillant aussi dans les domaines de l’hydrologie, du climat et de l’environnement,
 
-les Etats contractants ont d’un commun accord arrêté la Convention suivante:[^3]
+les États contractants ont d’un commun accord arrêté la Convention suivante:[^3]
 
-# Partie I Etablissement
+# Partie I Établissement
 
 ###### Art. 1
 
@@ -65,7 +65,7 @@ Les buts de l’Organisation sont les suivants:
 - b) encourager l’établissement et le maintien de systèmes pour l’échange rapide des renseignements météorologiques et connexes;
 - c) encourager la normalisation des observations météorologiques et connexes et assurer la publication uniforme d’observations et de statistiques;
 - d) encourager les applications de la météorologie à l’aviation, à la navigation maritime, aux problèmes de l’eau, à l’agriculture et à d’autres activités humaines;
-- e) encourager les activités dans le domaine de l’hydrologie opérationnelle et favoriser une étroite coopération entre services météorologiques et services hydrologiques; et
+- e) encourager les activités dans le domaine de l’hydrologie opérationnelle et favoriser une étroite coopération entre services météorologiques et services hydrologiques, et
 - f) encourager les recherches et l’enseignement en météorologie et, selon les besoins, dans des domaines connexes, et concourir à la coordination des aspects internationaux de ces activités.
 
 # Partie III Composition
@@ -74,10 +74,10 @@ Les buts de l’Organisation sont les suivants:
 
 Peuvent devenir Membres de l’Organisation, aux termes de la présente Convention:
 
-- a) tout Etat représenté à la Conférence des directeurs de l’Organisation météorologique internationale, réunie à Washington, D. C., le 22 septembre 1947, qui figure à l’annexe I ci‑jointe et qui signe la présente Convention et la ratifie conformément à l’art. 32, ou y adhère conformément à l’article 33;
+- a) tout État représenté à la Conférence des directeurs de l’Organisation météorologique internationale, réunie à Washington, D. C., le 22 septembre 1947, qui figure à l’annexe I ci‑jointe et qui signe la présente Convention et la ratifie conformément à l’art. 32, ou y adhère conformément à l’article 33;
 - b) tout membre des Nations Unies qui a un service météorologique, en adhérant à la présente Convention conformément à l’art. 33;
-- c) tout Etat pleinement responsable de la conduite de ses relations internationales qui a un service météorologique, mais ne figure pas à l’annexe I à la présente Convention et n’est pas membre des Nations Unies, après qu’une demande d’admission aura été soumise au Secrétariat de l’Organisation et que cette demande aura été approuvée par les deux tiers des Membres de l’Organisation spécifiés aux al. a), b) et c) du présent article, en adhérant à la présente Convention conformément à l’art. 33;
-- d) tout territoire ou groupe de territoires qui maintient son propre service météorologique et figure à l’annexe II ci‑jointe, au nom duquel la présente Convention est appliquée, conformément à l’al. a) de l’art. 34, par l’Etat ou les Etats responsable(s) de ses relations internationales représenté(s) à la Conférence des directeurs de l’Organisation météorologique internationale, réunie à Washington, D. C., le 22 septembre 1947, et dont le nom figure à l’annexe 1 à la présente Convention;
+- c) tout État pleinement responsable de la conduite de ses relations internationales qui a un service météorologique, mais ne figure pas à l’annexe I à la présente Convention et n’est pas membre des Nations Unies, après qu’une demande d’admission aura été soumise au Secrétariat de l’Organisation et que cette demande aura été approuvée par les deux tiers des Membres de l’Organisation spécifiés aux al. a), b) et c) du présent article, en adhérant à la présente Convention conformément à l’art. 33;
+- d) tout territoire ou groupe de territoires qui maintient son propre service météorologique et figure à l’annexe II ci‑jointe, au nom duquel la présente Convention est appliquée, conformément à l’al. a) de l’art. 34, par l’État ou les États responsable(s) de ses relations internationales représenté(s) à la Conférence des directeurs de l’Organisation météorologique internationale, réunie à Washington, D. C., le 22 septembre 1947, et dont le nom figure à l’annexe 1 à la présente Convention;
 - e) tout territoire ou groupe de territoires, ne figurant pas à l’annexe II à la présente Convention, qui maintient son propre service météorologique, mais n’est pas responsable de la conduite de ses relations internationales, au nom duquel la présente Convention est appliquée conformément à l’al. b) de l’art. 34, sous réserve que la demande d’admission soit présentée par le Membre responsable de ses relations internationales et obtienne l’approbation des deux tiers des Membres de l’Organisation spécifiés aux al. a), b) et c) du présent article;
 - f) tout territoire ou groupe de territoires sous tutelle maintenant son propre service météorologique et administré par les Nations Unies, auquel les Nations Unies appliquent la présente Convention conformément à l’art. 34.
 
@@ -157,7 +157,7 @@ c) Après réception d’une demande de convocation d’un Congrès extraordinai
 
 ###### Art. 11 Vote
 
-a) Dans un vote du Congrès, chaque Membre dispose d’une seule voix. Toutefois, seuls les Membres de l’Organisation qui sont des Etats (ci‑après appelés «Membres qui sont des Etats») ont le droit de voter ou de prendre des décisions sur les sujets suivants:
+a) Dans un vote du Congrès, chaque Membre dispose d’une seule voix. Toutefois, seuls les Membres de l’Organisation qui sont des États (ci‑après appelés «Membres qui sont des États») ont le droit de voter ou de prendre des décisions sur les sujets suivants:
 
 - 1) modification ou interprétation de la Convention ou propositions pour une nouvelle Convention;
 - 2) demandes d’admission comme Membres de l’Organisation;
@@ -168,7 +168,7 @@ b) Les décisions sont prises à la majorité des deux tiers des voix exprimées
 
 ###### Art. 12 Quorum
 
-La présence de délégués représentant la majorité des Membres est nécessaire pour qu’il y ait quorum aux séances du Congrès. Pour les séances du Congrès où des décisions sont prises sur les sujets énumérés à l’al. a) de l’art. 11, la présence de la majorité des Membres qui sont des Etats est nécessaire pour qu’il y ait quorum.
+La présence de délégués représentant la majorité des Membres est nécessaire pour qu’il y ait quorum aux séances du Congrès. Pour les séances du Congrès où des décisions sont prises sur les sujets énumérés à l’al. a) de l’art. 11, la présence de la majorité des Membres qui sont des États est nécessaire pour qu’il y ait quorum.
 
 # Partie VII Le Conseil exécutif
 
@@ -282,17 +282,17 @@ Les dépenses de l’Organisation sont réparties entre les Membres de l’Organ
 
 ###### Art. 25
 
-Les relations entre l’Organisation et l’Organisation des Nations Unies sont régies par les termes de l’art. 57 de la Charte des Nations Unies[^5]. Tout accord sur les relations entre les deux organisations nécessite l’approbation des deux tiers des Membres qui sont des Etats.
+Les relations entre l’Organisation et l’Organisation des Nations Unies sont régies par les termes de l’art. 57 de la Charte des Nations Unies[^5]. Tout accord sur les relations entre les deux organisations nécessite l’approbation des deux tiers des Membres qui sont des États.
 
 # Partie XIII Relations avec d’autres organisations
 
 ###### Art. 26
 
-a) L’Organisation établira des relations effectives et travaillera en collaboration étroite avec d’autres organisations intergouvernementales chaque fois qu’elle l’estimera opportun. Tout accord officiel qui serait établi avec de telles organisations devra être conclu par le Conseil exécutif, sous réserve de l’approbation des deux tiers des Membres qui sont des Etats, soit au Congrès, soit par correspondance.
+a) L’Organisation établira des relations effectives et travaillera en collaboration étroite avec d’autres organisations intergouvernementales chaque fois qu’elle l’estimera opportun. Tout accord officiel qui serait établi avec de telles organisations devra être conclu par le Conseil exécutif, sous réserve de l’approbation des deux tiers des Membres qui sont des États, soit au Congrès, soit par correspondance.
 
 b) L’Organisation peut, sur toute question de sa compétence, prendre toutes dispositions utiles pour agir en consultation et collaboration avec les organisations internationales non gouvernementales et, si le gouvernement intéressé y consent, avec des organisations nationales, gouvernementales ou non.
 
-c) Sous réserve d’approbation par les deux tiers des Membres qui sont des Etats, l’Organisation peut accepter d’autres institutions ou organismes internationaux, dont les buts et l’activité relèvent de la compétence de l’Organisation, toutes fonctions, ressources et obligations qui pourraient être transférées à l’Organisation par accord international ou par arrangement mutuel intervenu entre les autorités compétentes des organisations respectives.
+c) Sous réserve d’approbation par les deux tiers des Membres qui sont des États, l’Organisation peut accepter d’autres institutions ou organismes internationaux, dont les buts et l’activité relèvent de la compétence de l’Organisation, toutes fonctions, ressources et obligations qui pourraient être transférées à l’Organisation par accord international ou par arrangement mutuel intervenu entre les autorités compétentes des organisations respectives.
 
 # Partie XIV Statut légal, privilèges et immunités
 
@@ -303,7 +303,7 @@ a) L’Organisation jouit, sur le territoire de chacun de ses Membres, de la cap
 - b) i) L’Organisation jouit, sur le territoire de chacun des Membres auxquels s’applique la présente Convention, des privilèges et des immunités qui lui sont nécessaires pour atteindre ses buts et exercer ses fonctions;
 - ii) les représentants des Membres, les titulaires de fonctions et les fonctionnaires de l’Organisation, ainsi que les membres du Conseil exécutif, jouissent également des privilèges et immunités qui leur sont nécessaires pour exercer en toute indépendance les fonctions qu’ils détiennent de l’Organisation.
 
-c) Sur le territoire de tout Etat Membre qui a adhéré à la Convention sur les privilèges et immunités des institutions spécialisées adoptée par l’Assemblée générale des Nations Unies le 21 novembre 1947, ce statut juridique, ces privilèges et ces immunités sont ceux qui sont définis dans ladite Convention.
+c) Sur le territoire de tout État Membre qui a adhéré à la Convention sur les privilèges et immunités des institutions spécialisées adoptée par l’Assemblée générale des Nations Unies le 21 novembre 1947, ce statut juridique, ces privilèges et ces immunités sont ceux qui sont définis dans ladite Convention.
 
 # Partie XV Amendements
 
@@ -311,9 +311,9 @@ c) Sur le territoire de tout Etat Membre qui a adhéré à la Convention sur les
 
 a) Tout projet d’amendement à la présente Convention sera communiqué par le Secrétaire général aux Membres de l’Organisation, six mois au moins avant d’être soumis à l’examen du Congrès.
 
-b) Tout amendement à la présente Convention comportant de nouvelles obligations pour les Membres de l’Organisation sera approuvé par le Congrès, conformément aux dispositions de l’art. 11 de la présente Convention, à la majorité des deux tiers, et entrera en vigueur, sur acceptation par les deux tiers des Membres qui sont des Etats, pour chacun de ces Membres qui accepte ledit amendement et, par la suite, pour chaque Membre restant, sur acceptation par celui‑ci. De tels amendements entreront en vigueur, pour tout Membre qui n’est pas responsable de ses propres relations internationales, après acceptation en son nom par le Membre responsable de la conduite de ses relations internationales.
+b) Tout amendement à la présente Convention comportant de nouvelles obligations pour les Membres de l’Organisation sera approuvé par le Congrès, conformément aux dispositions de l’art. 11 de la présente Convention, à la majorité des deux tiers, et entrera en vigueur, sur acceptation par les deux tiers des Membres qui sont des États, pour chacun de ces Membres qui accepte ledit amendement et, par la suite, pour chaque Membre restant, sur acceptation par celui‑ci. De tels amendements entreront en vigueur, pour tout Membre qui n’est pas responsable de ses propres relations internationales, après acceptation en son nom par le Membre responsable de la conduite de ses relations internationales.
 
-c) Les autres amendements entreront en vigueur après avoir été approuvés par les deux tiers des Membres qui sont des Etats.
+c) Les autres amendements entreront en vigueur après avoir été approuvés par les deux tiers des Membres qui sont des États.
 
 # Partie XVI Interprétation et litiges
 
@@ -339,31 +339,31 @@ Si un Membre manque à ses obligations financières vis‑à‑vis de l’Organi
 
 ###### Art. 32
 
-La présente Convention sera ratifiée par les Etats signataires et les instruments de ratification seront déposés auprès du gouvernement des Etats‑Unis d’Amérique qui notifiera la date de leur dépôt à tous les Etats signataires et adhérents.
+La présente Convention sera ratifiée par les États signataires et les instruments de ratification seront déposés auprès du gouvernement des États‑Unis d’Amérique qui notifiera la date de leur dépôt à tous les États signataires et adhérents.
 
 ###### Art. 33
 
-Sous réserve des dispositions de l’art. 3 de la présente Convention, l’adhésion pourra s’effectuer par le dépôt d’un instrument d’adhésion auprès du gouvernement des Etats‑Unis d’Amérique, lequel le notifiera à tous les Membres de l’Organisation.
+Sous réserve des dispositions de l’art. 3 de la présente Convention, l’adhésion pourra s’effectuer par le dépôt d’un instrument d’adhésion auprès du gouvernement des États‑Unis d’Amérique, lequel le notifiera à tous les Membres de l’Organisation.
 
 ###### Art. 34
 
-a) Sous réserve des dispositions de l’art. 3 de la Convention, tout Etat contractant peut, au moment de sa ratification ou de son adhésion, déclarer que la présente Convention est valable pour tel territoire ou groupe de territoires pour lequel il assume la responsabilité des relations internationales.
+a) Sous réserve des dispositions de l’art. 3 de la Convention, tout État contractant peut, au moment de sa ratification ou de son adhésion, déclarer que la présente Convention est valable pour tel territoire ou groupe de territoires pour lequel il assume la responsabilité des relations internationales.
 
-b) La présente Convention peut à tout moment par la suite être appliquée à un territoire ou groupe de territoires, sur notification par écrit au gouvernement des Etats‑Unis d’Amérique, et vaudra à l’égard dudit territoire à la date de réception de la notification par ce gouvernement qui la notifiera à tous les Etats signataires et adhérents.
+b) La présente Convention peut à tout moment par la suite être appliquée à un territoire ou groupe de territoires, sur notification par écrit au gouvernement des États‑Unis d’Amérique, et vaudra à l’égard dudit territoire à la date de réception de la notification par ce gouvernement qui la notifiera à tous les États signataires et adhérents.
 
-c) Les Nations Unies pourront appliquer la présente Convention à tout territoire ou groupe de territoires sous tutelle dont l’administration leur incombe. Le gouvernement des Etats‑Unis d’Amérique notifiera cette application à tous les Etats signataires et adhérents.
+c) Les Nations Unies pourront appliquer la présente Convention à tout territoire ou groupe de territoires sous tutelle dont l’administration leur incombe. Le gouvernement des États‑Unis d’Amérique notifiera cette application à tous les États signataires et adhérents.
 
 # Partie XX Entrée en vigueur
 
 ###### Art. 35
 
-La présente Convention entrera en vigueur trente jours après la date du dépôt du trentième instrument de ratification ou d’adhésion. La présente Convention entrera en vigueur pour chaque Etat qui la ratifie ou y adhère après cette date, trente jours après le dépôt de son instrument de ratification ou d’adhésion.
+La présente Convention entrera en vigueur trente jours après la date du dépôt du trentième instrument de ratification ou d’adhésion. La présente Convention entrera en vigueur pour chaque État qui la ratifie ou y adhère après cette date, trente jours après le dépôt de son instrument de ratification ou d’adhésion.
 
 La présente Convention portera la date à laquelle elle sera ouverte aux signatures et restera ensuite ouverte aux signatures pendant une période de cent vingt jours.
 
 *En foi de quoi,* les soussignés, étant dûment autorisés à cet effet par leurs gouvernements respectifs, ont signé la présente Convention.
 
-Fait à Washington le 11 octobre 1947, en anglais et en français, les deux textes faisant également foi, dont l’original sera déposé aux archives du gouvernement des Etats‑Unis d’Amérique, qui en transmettra des copies certifiées conformes à tous les Etats signataires et adhérents.
+Fait à Washington le 11 octobre 1947, en anglais et en français, les deux textes faisant également foi, dont l’original sera déposé aux archives du gouvernement des États‑Unis d’Amérique, qui en transmettra des copies certifiées conformes à tous les États signataires et adhérents.
 
 (Suivent les signatures)
 
@@ -397,11 +397,11 @@ Danemark
 
 République Dominicaine
 
-Egypte
+Égypte
 
-Equateur
+Équateur
 
-Etats‑Unis d’Amérique
+États‑Unis d’Amérique
 
 Finlande
 
@@ -461,7 +461,7 @@ Yougoslavie
 
 Annexe I
 
-Etats représentés à la Conférence des directeurs de l’Organisation météorologique internationale réunie à Washington, D. C., le 22 septembre 1947
+États représentés à la Conférence des directeurs de l’Organisation météorologique internationale réunie à Washington, D. C., le 22 septembre 1947
 
 Argentine
 
@@ -485,11 +485,11 @@ Cuba
 
 Danemark
 
-Egypte
+Égypte
 
-Equateur
+Équateur
 
-Etats‑Unis d’Amérique
+États‑Unis d’Amérique
 
 Finlande
 
@@ -557,9 +557,9 @@ Yougoslavie
 
 Annexe II
 
-Territoires ou groupes de territoires qui maintiennent leurs propres services météorologiques et dont les Etats responsables pour leurs relations internationales sont représentés à la Conférence des directeurs de l’Organisation météorologique internationale réunie à Washington, D. C., le 22 septembre 1947
+Territoires ou groupes de territoires qui maintiennent leurs propres services météorologiques et dont les États responsables pour leurs relations internationales sont représentés à la Conférence des directeurs de l’Organisation météorologique internationale réunie à Washington, D. C., le 22 septembre 1947
 
-Afrique Equatoriale Française
+Afrique Équatoriale Française
 
 Afrique Occidentale Anglaise
 
@@ -581,15 +581,15 @@ Congo Belge
 
 Curaçao
 
-Etablissements Français de l’Océanie
+Établissements Français de l’Océanie
 
 Guyane Anglaise
 
 Hong Kong
 
-Ile Maurice
+Île Maurice
 
-Iles du Cap‑Vert
+Îles du Cap‑Vert
 
 Indes Néerlandaises
 
@@ -611,7 +611,7 @@ Rhodésie
 
 Somalie Française
 
-Soudan Anglo‑Egyptien
+Soudan Anglo‑Égyptien
 
 Surinam
 
@@ -619,22 +619,24 @@ Togo Français
 
 Tunisie
 
-Champ d’application le 2 juillet 2013
+Champ d’application le 10 juin 2024
 
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 11 septembre | 1956 A | 11 octobre | 1956 |
 | Afrique du Sud | 17 janvier | 1950 | 23 mars | 1950 |
 | Albanie | 29 juillet | 1957 A | 28 août | 1957 |
 | Algérie | 4 avril | 1963 A | 4 mai | 1963 |
 | Allemagne | 10 juin | 1954 A | 10 juillet | 1954 |
+| Andorre | 17 octobre | 2018 A | 16 novembre | 2018 |
 | Angola | 16 mars | 1977 A | 15 avril | 1977 |
 | Antigua-et-Barbuda | 16 novembre | 1988 A | 16 décembre | 1988 |
-| Arabie Saoudite | 10 janvier | 1950 | 23 mars | 1950 |
+| Arabie Saoudite | 26 février | 1959 A | 28 mars | 1959 |
 | Argentine | 2 janvier | 1951 | 1<sup>er</sup> février | 1951 |
 | Arménie | 16 septembre | 1992 A | 16 octobre | 1992 |
 | Australie | 14 mars | 1949 | 23 mars | 1950 |
-| [tab] Ile Norfolk | 14 mars | 1949 | 23 mars | 1950 |
+| Territoire antarctique australien | 20 juin | 1955 | 20 juin | 1955 |
+| Île Norfolk | 26 octobre | 1950 | 26 octobre | 1950 |
 | Autriche | 23 février | 1955 A | 25 mars | 1955 |
 | Azerbaïdjan | 27 décembre | 1993 A | 26 janvier | 1994 |
 | Bahamas | 29 novembre | 1973 A | 29 décembre | 1973 |
@@ -645,7 +647,7 @@ Champ d’application le 2 juillet 2013
 | Belgique | 2 février | 1951 | 4 mars | 1951 |
 | Belize | 25 mai | 1982 A | 24 juin | 1982 |
 | Bénin | 14 avril | 1961 A | 14 mai | 1961 |
-| Bhoutan | 11 février | 2003 A | 14 mars | 2003 |
+| Bhoutan | 11 mars | 2003 A | 10 avril | 2003 |
 | Bolivie | 15 mai | 1954 A | 14 juin | 1954 |
 | Bosnie et Herzégovine | 1<sup>er</sup> juin | 1994 A | 1<sup>er</sup> juillet | 1994 |
 | Botswana | 16 octobre | 1967 A | 15 novembre | 1967 |
@@ -659,7 +661,8 @@ Champ d’application le 2 juillet 2013
 | Canada | 28 juillet | 1950 | 27 août | 1950 |
 | Cap-Vert | 21 octobre | 1975 A | 20 novembre | 1975 |
 | Chili | 9 mai | 1957 | 8 juin | 1957 |
-| Chine* | 27 avril | 1973 | 27 mai | 1973 |
+| Chine | 27 avril | 1973 | 27 mai | 1973 |
+| Hong Kong | 17 juillet | 1996 | 1<sup>er</sup> juillet | 1997 |
 | Chypre | 11 avril | 1963 A | 11 mai | 1963 |
 | Colombie | 5 janvier | 1962 | 4 février | 1962 |
 | Comores | 19 mars | 1976 A | 18 avril | 1976 |
@@ -672,21 +675,25 @@ Champ d’application le 2 juillet 2013
 | Croatie | 9 octobre | 1992 A | 8 novembre | 1992 |
 | Cuba | 4 mars | 1952 | 3 avril | 1952 |
 | Danemark | 10 juillet | 1951 | 9 août | 1951 |
+| Groenland | 25 janvier | 1952 | 25 janvier | 1952 |
 | Djibouti | 30 juin | 1978 A | 30 juillet | 1978 |
 | Dominique | 21 février | 1980 A | 22 mars | 1980 |
-| Egypte | 10 janvier | 1950 | 23 mars | 1950 |
+| Égypte | 10 janvier | 1950 | 23 mars | 1950 |
 | El Salvador | 27 mai | 1955 A | 26 juin | 1955 |
-| Emirats arabes unis | 17 décembre | 1986 A | 16 janvier | 1987 |
-| Equateur | 7 juin | 1951 | 7 juillet | 1951 |
-| Erythrée | 8 juillet | 1993 A | 7 août | 1993 |
+| Émirats arabes unis | 17 décembre | 1986 A | 16 janvier | 1987 |
+| Équateur | 7 juin | 1951 | 7 juillet | 1951 |
+| Érythrée | 8 juillet | 1993 A | 7 août | 1993 |
 | Espagne | 27 février | 1951 A | 29 mars | 1951 |
 | Estonie | 21 août | 1992 A | 20 septembre | 1992 |
 | Eswatini | 2 novembre | 1982 A | 2 décembre | 1982 |
-| Etats-Unis | 4 mai | 1949 | 23 mars | 1950 |
-| Ethiopie | 3 décembre | 1953 A | 2 janvier | 1954 |
+| États-Unis | 4 mai | 1949 | 23 mars | 1950 |
+| Éthiopie | 3 décembre | 1953 A | 2 janvier | 1954 |
 | Fidji | 18 mars | 1980 A | 17 avril | 1980 |
 | Finlande | 7 janvier | 1949 | 23 mars | 1950 |
 | France | 5 décembre | 1949 | 23 mars | 1950 |
+| Guyana (française) | 5 décembre | 1949 | 23 mars | 1950 |
+| Réunion | 5 décembre | 1949 | 23 mars | 1950 |
+| Saint-Pierre-et-Miquelon | 28 septembre | 1977 | 28 septembre | 1977 |
 | Gabon | 5 juin | 1961 A | 5 juillet | 1961 |
 | Gambie | 2 octobre | 1978 A | 1<sup>er</sup> novembre | 1978 |
 | Géorgie | 1<sup>er</sup> septembre | 1993 A | 1<sup>er</sup> octobre | 1993 |
@@ -699,8 +706,8 @@ Champ d’application le 2 juillet 2013
 | Haïti | 14 août | 1951 A | 13 septembre | 1951 |
 | Honduras | 10 octobre | 1960 A | 9 novembre | 1960 |
 | Hongrie | 15 février | 1951 | 17 mars | 1951 |
-| Iles Cook | 18 octobre | 1995 A | 17 novembre | 1995 |
-| Iles Salomon | 6 mai | 1985 A | 5 juin | 1985 |
+| Îles Cook | 18 octobre | 1995 A | 17 novembre | 1995 |
+| Îles Salomon | 6 mai | 1985 A | 5 juin | 1985 |
 | Inde | 27 avril | 1949 | 23 mars | 1950 |
 | Indonésie | 16 novembre | 1950 A | 16 décembre | 1950 |
 | Iran | 30 septembre | 1959 A | 30 octobre | 1959 |
@@ -715,10 +722,10 @@ Champ d’application le 2 juillet 2013
 | Kazakhstan | 5 mai | 1993 A | 4 juin | 1993 |
 | Kenya | 2 juin | 1964 A | 2 juillet | 1964 |
 | Kirghizistan | 20 juillet | 1994 A | 19 août | 1994 |
-| Kiribati | 26 mars | 2003 A | 25 avril | 2003 |
+| Kiribati | 24 avril | 2003 A | 24 mai | 2003 |
 | Koweït | 1<sup>er</sup> décembre | 1962 A | 31 décembre | 1962 |
 | Laos | 1<sup>er</sup> juin | 1955 A | 1<sup>er</sup> juillet | 1955 |
-| Lesotho | 2 août | 1979 A | 1<sup>er</sup> septembre | 1979 |
+| Lesotho | 3 août | 1979 A | 2 septembre | 1979 |
 | Lettonie | 15 mai | 1992 A | 14 juin | 1992 |
 | Liban | 22 décembre | 1948 A | 23 mars | 1950 |
 | Libéria | 7 février | 1974 A | 9 mars | 1974 |
@@ -740,12 +747,11 @@ Champ d’application le 2 juillet 2013
 | Moldova | 21 novembre | 1994 A | 21 décembre | 1994 |
 | Monaco | 9 avril | 1996 A | 9 avril | 1996 |
 | Mongolie | 4 avril | 1963 A | 4 mai | 1963 |
-| Monténégro | 6 décembre | 2006 | 5 janvier | 2007 |
+| Monténégro | 6 décembre | 2006 A | 5 janvier | 2007 |
 | Mozambique | 21 juin | 1976 A | 21 juillet | 1976 |
 | Myanmar | 19 août | 1949 | 23 mars | 1950 |
 | Namibie | 6 février | 1991 A | 8 mars | 1991 |
-| [tab]Nauru | 16 avril | 2019 A | 16 mai | 2019 |
-| Népal | 12 août | 1966 A | 11 septembre | 1966 |
+| Nauru | 16 avril | 2019 A | 16 mai | 2019 |
 | Nicaragua | 27 février | 1959 A | 29 mars | 1959 |
 | Niger | 28 octobre | 1960 A | 27 novembre | 1960 |
 | Nigéria | 30 novembre | 1960 A | 30 décembre | 1960 |
@@ -760,23 +766,29 @@ Champ d’application le 2 juillet 2013
 | Papouasie-Nouvelle-Guinée | 15 décembre | 1975 A | 14 janvier | 1976 |
 | Paraguay | 15 septembre | 1950 | 15 octobre | 1950 |
 | Pays-Bas | 12 septembre | 1951 | 12 octobre | 1951 |
+| Aruba | 12 septembre | 1951 | 12 octobre | 1951 |
+| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 12 septembre | 1951 | 12 octobre | 1951 |
+| Sint Maarten | 12 septembre | 1951 | 12 octobre | 1951 |
 | Pérou | 30 décembre | 1949 A | 23 mars | 1950 |
 | Philippines | 5 avril | 1949 | 23 mars | 1950 |
 | Pologne | 16 mai | 1950 | 15 juin | 1950 |
 | Portugal | 15 janvier | 1951 | 14 février | 1951 |
+| Açores et Madère | 15 janvier | 1951 | 15 janvier | 1951 |
 | Qatar | 4 avril | 1975 A | 4 mai | 1975 |
 | République centrafricaine | 28 juin | 1961 A | 28 juillet | 1961 |
 | République dominicaine | 15 septembre | 1949 | 23 mars | 1950 |
 | République tchèque | 25 janvier | 1993 A | 24 février | 1993 |
 | Roumanie | 18 août | 1948 A | 23 mars | 1950 |
 | Royaume-Uni | 14 décembre | 1948 | 23 mars | 1950 |
+| Gibraltar | 14 décembre | 1948 | 23 mars | 1950 |
+| Îles Falkland | 14 décembre | 1948 | 23 mars | 1950 |
 | Russie | 2 avril | 1948 A | 23 mars | 1950 |
 | Rwanda | 4 février | 1963 A | 6 mars | 1963 |
-| Serbie | 7 décembre | 1948 | 23 mars | 1950 |
 | Sainte-Lucie | 2 mars | 1981 A | 1<sup>er</sup> avril | 1981 |
 | Samoa | 11 juillet | 1995 A | 10 août | 1995 |
 | Sao Tomé-et-Principe | 23 novembre | 1976 A | 23 décembre | 1976 |
 | Sénégal | 11 novembre | 1960 A | 11 décembre | 1960 |
+| Serbie | 7 décembre | 1948 A | 23 mars | 1950 |
 | Seychelles | 15 février | 1977 A | 17 mars | 1977 |
 | Sierra Leone | 30 mars | 1962 A | 29 avril | 1962 |
 | Singapour | 24 janvier | 1966 A | 23 février | 1966 |
@@ -794,36 +806,36 @@ Champ d’application le 2 juillet 2013
 | Tanzanie | 14 septembre | 1962 A | 14 octobre | 1962 |
 | Tchad | 2 février | 1961 A | 4 mars | 1961 |
 | Thaïlande | 11 juillet | 1949 | 23 mars | 1950 |
+| Timor-Leste | 4 novembre | 2009 A | 4 décembre | 2009 |
 | Togo | 28 octobre | 1960 A | 27 novembre | 1960 |
-| Tonga | 25 février | 1996 A | 26 mars | 1996 |
+| Tonga | 26 février | 1996 A | 27 mars | 1996 |
 | Trinité-et-Tobago | 1<sup>er</sup> février | 1963 A | 3 mars | 1963 |
 | Tunisie | 22 janvier | 1957 A | 21 février | 1957 |
 | Turkménistan | 4 décembre | 1992 A | 3 janvier | 1993 |
 | Turquie | 5 août | 1949 | 23 mars | 1950 |
-| Tuvalu | 23 août | 2012 A | 23 septembre | 2012 |
+| Tuvalu | 23 août | 2012 A | 22 septembre | 2012 |
 | Ukraine | 12 avril | 1948 A | 23 mars | 1950 |
 | Uruguay | 11 janvier | 1951 | 10 février | 1951 |
 | Vanuatu | 24 juin | 1982 A | 24 juillet | 1982 |
 | Venezuela | 16 juin | 1950 A | 16 juillet | 1950 |
-| Vietnam* | 8 juillet | 1975 A | 7 août | 1975 |
+| Vietnam | 8 juillet | 1975 A | 7 août | 1975 |
 | Yémen | 28 janvier | 1969 A | 27 février | 1969 |
 | Zambie | 28 décembre | 1964 A | 27 janvier | 1965 |
 | Zimbabwe | 12 janvier | 1981 A | 11 février | 1981 |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique, dépositaire de cette convention: www.state.gov/convention-of-the-world-meteorological-organization, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-- * Réserves et déclarations.<br> Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique, dépositaire de cette convention: www.state.gov/convention-of-the-world-meteorological-organization, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-# Territoires ou groupes de Territoires <br>membres de l’Organisation météorologique mondiale <br>en vertu de l’art. 3 d) ou 3 e) de la convention
+# Territoires ou groupes de Territoires membres de l’Organisation météorologique mondiale en vertu de l’art. 3 d) ou 3 e) de la convention[^6]:
 
 | Territoires | Membres dès le |
 |---|---|
 | Hong‑Kong | 14 décembre 1948 |
 | Polynésie française, Nouvelle Calédonie | 5 décembre 1949 |
-| Antilles néerlandaises (Curaçao) | 12 septembre 1951 |
+| Curaçao | 12 septembre 1951 |
 | Territoires britanniques des Caraïbes | 24 septembre 1953 |
-| Chine-Macao | 24 janvier 1996 |
 
 [^1]: Le texte amendé ci‑après de la convention remplace celui qui figure au RO 1971 1265.
 [^2]: RO 1952 221
 [^3]: Nouvelle teneur du préamb. selon la résolution du 25 mai 2007, en vigueur depuis le 1er juin 2007 (RO 2013 1325.
 [^4]: Non publié au RO.
 [^5]: RS 0.120
+[^6]: RO 2024 274
