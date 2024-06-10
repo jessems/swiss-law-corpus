@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Verordnung vom 24. Oktober 2007 über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG)"
 short: "GebV-AIG"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2007-763-20240301-de-xml-2.xml"
+version: "2024-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20240611/de/xml/fedlex-data-admin-ch-eli-cc-2007-763-20240611-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren<br>zum Ausländer- und Integrationsgesetz
 
 (Gebührenverordnung AIG, GebV-AIG)
 
-vom 24. Oktober 2007 (Stand am 1. März 2024)
+vom 24. Oktober 2007 (Stand am 11. Juni 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -153,8 +153,8 @@ Die Gebühr für Datenbearbeitungen im ZEMIS ist in den Gebührenansätzen nach 
 
 |  | EUR |
 |---|---|
-| a. für Visumgesuche nach den Artikeln 8–10 der Verordnung vom 15. August 2018[^18] über die Einreise und die Visumerteilung | 80 |
-| b. für ein Visum für Kinder im Alter zwischen 6 und 12 Jahren | 40[^19] |
+| a. für Visumgesuche nach den Artikeln 8–10 der Verordnung vom 15. August 2018[^18] über die Einreise und die Visumerteilung | 90 |
+| b. für ein Visum für Kinder im Alter zwischen 6 und 12 Jahren | 45.[^19] |
 
 <sup>2</sup>
 
@@ -248,7 +248,7 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^16]: SR 142.201
 [^17]: Fassung gemäss Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
 [^18]: SR 142.204
-[^19]: Fassung gemäss Anhang Ziff. 1 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
+[^19]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 11. Juni 2024 (AS 2024 258).
 [^20]: Fassung gemäss Anhang Ziff. 1 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
 [^21]: Fassung gemäss Ziff. I der V vom 14. Febr. 2024, in Kraft seit 1. März 2024 (AS 2024 76).
 [^22]: SR 192.12

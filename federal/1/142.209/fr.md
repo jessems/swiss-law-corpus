@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI)"
 short: "Oem-LEI"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-763-20240301-fr-xml-2.xml"
+version: "2024-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20240611/fr/xml/fedlex-data-admin-ch-eli-cc-2007-763-20240611-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments perçus en application <br>de la loi sur les �
 
 (Tarif des émoluments LEI, Oem-LEI)
 
-du 24 octobre 2007 (État le 1<sup>er</sup> mars 2024)
+du 24 octobre 2007 (État le 11 juin 2024)
 
 Le Conseil fédéral,
 
@@ -153,8 +153,8 @@ Pour le traitement des données dans le SYMIC, l’émolument est compris dans l
 
 |  | Euros |
 |---|---|
-| a. pour toute demande de visa au sens des art. 8 à 10 de l’ordonnance du 15 août 2018 sur l’entrée et l’octroi de visas[^17] | 80 |
-| b. pour un visa pour enfant âgé de 6 à 12 ans | 40.[^18] |
+| a. pour toute demande de visa au sens des art. 8 à 10 de l’ordonnance du 15 août 2018 sur l’entrée et l’octroi de visas[^17] | 90 |
+| b. pour un visa pour enfant âgé de 6 à 12 ans | 45.[^18] |
 
 <sup>2</sup>
 
@@ -247,7 +247,7 @@ Les accords d’association à Schengen comprennent les accords suivants:
 [^15]: RS 142.201
 [^16]: Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
 [^17]: RS 142.204
-[^18]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020 (RO 2019 2633).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2024, en vigueur depuis le 11 juin 2024 (RO 2024 258).
 [^19]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020 (RO 2019 2633).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 14 fév. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 76).
 [^21]: RS 192.12
