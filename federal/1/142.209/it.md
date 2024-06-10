@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2007-763-20240301-it-xml-2.xml"
+version: "2024-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20240611/it/xml/fedlex-data-admin-ch-eli-cc-2007-763-20240611-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti della legge federale <br>sugli stranieri e la loro
 
 (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)
 
-del 24 ottobre 2007 (Stato 1° marzo 2024)
+del 24 ottobre 2007 (Stato 11 giugno 2024)
 
 Il Consiglio federale svizzero,
 
@@ -153,8 +153,8 @@ L’emolumento per il trattamento dei dati nel SIMIC è compreso nell’ammontar
 
 |  | EUR |
 |---|---|
-| a. per una domanda di visto ai sensi degli articoli 8–10 dell’ordinanza del 15 agosto 2018[^18] concernente l’entrata e il rilascio del visto | 80 |
-| b. per un visto per bambini di età tra i sei e i 12 anni | 40. [^19] |
+| a. per una domanda di visto ai sensi degli articoli 8–10 dell’ordinanza del 15 agosto 2018[^18] concernente l’entrata e il rilascio del visto | 90 |
+| b. per un visto per bambini di età tra i sei e i 12 anni | 45. [^19] |
 
 <sup>2</sup>
 
@@ -248,7 +248,7 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^16]: RS 142.201
 [^17]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
 [^18]: RS 142.204
-[^19]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
+[^19]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dall’11 giu. 2024 (RU 2024 258).
 [^20]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
 [^21]: Nuovo testo giusta il n. I dell’O del 14 feb. 2024, in vigore dal 1° mar. 2024 (RU 2024 76).
 [^22]: RS 192.12
