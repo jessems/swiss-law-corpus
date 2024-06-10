@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 short: "VISV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240101-de-xml-3.xml"
+version: "2024-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240611/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240611-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das zentrale Visa-Informationssystem und<br>das nationale Vi
 
 (Visa-Informationssystem-Verordnung, VISV)
 
-vom 18. Dezember 2013 (Stand am 1. Januar 2024)
+vom 18. Dezember 2013 (Stand am 11. Juni 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -89,7 +89,7 @@ ORBIS dient folgenden Zwecken:
 
 <sup>1</sup> Die gesuchstellende Person kann ihre für ein Visumgesuch erforderlichen Personendaten einem externen Dienstleistungserbringer, der mit Aufgaben im Rahmen des Visumverfahrens betraut ist, übermitteln.
 
-<sup>2</sup> Der externe Dienstleistungserbringer erfasst die Personendaten unter Einhaltung der Bestimmungen von Anhang X der Verordnung (EG) Nr. 810/2009<sup>[^12]</sup> (Visakodex) und leitet diese der Visumbehörde weiter.[^13]
+<sup>2</sup> Der externe Dienstleistungserbringer erfasst die Personendaten unter Einhaltung der Bestimmungen von Anhang X der Verordnung (EG) Nr. 810/2009[^12] (Visakodex) und leitet diese der Visumbehörde weiter.[^13]
 
 ###### Art. 6 Erfassung der Daten durch die Visumbehörden im ORBIS[^14]
 
@@ -792,8 +792,8 @@ Anhang 4
 [^9]: Siehe Fussnote zu Art. 2 Bst. a.
 [^10]: Eingefügt durch Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
 [^11]: Eingefügt durch Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^12]: Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 188 vom 12.7.2019, S. 25.
-[^13]: Fassung gemäss Anhang Ziff. 2 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
+[^12]: Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2024/1415, ABl. L, 2024/1415, 22.05.2024.
+[^13]: Fassung gemäss Ziff. II 2 der V vom 7. Juni 2024, in Kraft seit 11. Juni 2024 (AS 2024 258).
 [^14]: Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
 [^15]: Siehe Fussnote zu Art. 5b Abs. 2.
 [^16]: Ausdruck gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2551). Diese Änd. wurde im ganzen Erlass berücksichtigt.
