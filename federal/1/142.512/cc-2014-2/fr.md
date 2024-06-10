@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordonnance du 18 décembre 2013 sur le système central d'information sur les visas et sur le système national d'information sur les visas (Ordonnance VIS, OVIS)"
 short: "OVIS"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240101-fr-xml-3.xml"
+version: "2024-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240611/fr/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240611-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système central d’information sur les visas et sur le sy
 
 (Ordonnance VIS, OVIS)
 
-du 18 décembre 2013 (État le 1<sup>er</sup> janvier 2024)
+du 18 décembre 2013 (État le 11 juin 2024)
 
 Le Conseil fédéral suisse,
 
@@ -89,7 +89,7 @@ ORBIS sert les buts suivants:
 
 <sup>1</sup> Le demandeur peut transmettre les données personnelles requises dans le cadre de sa demande de visa à un prestataire de services externe auquel des tâches sont déléguées dans le cadre de la procédure d’octroi de visa.
 
-<sup>2</sup> Le prestataire de services externe saisit les données personnelles conformément à l’annexe X du règlement (CE) n<sup>o</sup> 810/2009 (code des visas)<sup>[^11]</sup> et transmet celles-ci à l’autorité compétente en matière de visas.[^12]
+<sup>2</sup> Le prestataire de services externe saisit les données personnelles conformément à l’annexe X du règlement (CE) n<sup>o</sup> 810/2009 (code des visas)[^11] et transmet celles-ci à l’autorité compétente en matière de visas.[^12]
 
 ###### Art. 6 Saisie des données dans ORBIS par les autorités compétentes en matière de visas[^13]
 
@@ -793,8 +793,8 @@ Annexe 4
 [^8]: Cf. note de bas de page relative à l’art. 2, let. a.
 [^9]: Introduit par le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
 [^10]: Introduit par le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
-[^11]: Règlement (CE) no 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1155, JO L 188 du 12.7.2019, p. 25.
-[^12]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020 (RO 2019 2633).
+[^11]: Règlement (CE) no 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2024/1415, JO L, 2024/1415, 22.05.2024.
+[^12]: Nouvelle teneur selon le ch. II 2 de l’O du 7 juin 2024, en vigueur depuis le 11 juin 2024 (RO 2024 258).
 [^13]: Nouvelle teneur selon le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
 [^14]: Cf. note de bas de page relative à l’art. 5b, al. 2. Nouvelle expression selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2551). Il a été tenu compte de cette mod. dans tout le texte.
 [^15]: Cf. note de bas de page relative à l’art. 2, let. a.
