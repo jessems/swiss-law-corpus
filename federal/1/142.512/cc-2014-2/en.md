@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinance of 18 December 2013 on the Central Visa Information System and the National Visa System (Visa Information System-Ordinance, VISO)"
 short: "VISO"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240101-en-xml-2.xml"
+version: "2024-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240611/en/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240611-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Central Visa Information System and the National Visa System
 
 (Visa Information System Ordinance, VISO)
 
-of 18 December 2013 (Status as of 1 January 2024)
+of 18 December 2013 (Status as of 11 June 2024)
 
 The Swiss Federal Council,
 
@@ -797,8 +797,8 @@ Annex 4
 [^9]: See footnote to Art. 2 let. a.
 [^10]: Inserted by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 3047).
 [^11]: Inserted by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 3047).
-[^12]: Regulation (EC) No 810/2009 of the European Parliament and of the Council of 13 July 2009 establishing a Community Code on Visas (Visa Code), OJ L 243 of 15.9.2009, p. 1; last amended by Regulation (EC) 2019/1155, OJ L 188 of 12.7.2019, p. 25.
-[^13]: Amended by Annex No 2 of the O of 14 Aug. 2019, in force since 2 Feb. 2020 (AS 2019 2633).
+[^12]: Regulation (EC) No 810/2009 of the European Parliament and of the Council of 13 July 2009 establishing a Community Code on Visas (Visa Code), OJ L 243 of 15.9.2009, p. 1; last amended by Regulation (EC) 2024/1415, OJ L 024/1415, 22.05.2024.
+[^13]: Amended by No II 2 of the O of 7 June 2024, in force since 11 June 2024 (AS 2024 258).
 [^14]: Amended by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 3047).
 [^15]: See footnote to Art. 5b para. 2.
 [^16]: Term in accordance with No I of the O of 5 April 2017, in force since 1 May 2017 (AS 2017 2551). This amendment has been made throughout the text.
