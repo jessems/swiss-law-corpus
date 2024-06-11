@@ -3,13 +3,14 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/238370/fr"
+version: "2024-06-12"
+source: "https://www.lexfind.ch/tolv/241441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
 
 141
+
 17
 octobre
 1984
@@ -18,7 +19,7 @@ Loi
 sur les droits politiques (LDP)
 
 Etat au
-1er février 2024
+12 juin 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission législative,
@@ -150,9 +151,9 @@ novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier 2013
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003, L du 31
 octobre 2006 (FO 2006 N° 85) et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec
 effet au 1er janvier 2013
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et modifié
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié
 par L du 25 mars 2003 (FO 2003 No 27)
 
 141
@@ -539,7 +540,7 @@ novembre 2003 (FO 2003 N° 87)
 27) Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 30 mai 2006 (FO 2006 N° 42), L
 du 4 septembre 2007 (FO 2007 N° 68) et L du 6 décembre 2023 (FO 2023 N° 51) avec effet
 au 1er février 2024, approuvée par la Chancellerie fédérale le 17 janvier 2024 (réf : BK-AF0D63401/2)
-28) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
+28) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 29) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 
 7
@@ -1109,10 +1110,8 @@ bulletin porte une dénomination ou un numéro d'ordre.
 2Le nom des candidats en surnombre est biffé, à commencer par les derniers inscrits.
 
 Utilisation de
-plusieurs bulletins
-
 Art. 58a62)
-
+plusieurs bulletins
 Procès-verbal du
 scrutin
 
@@ -1367,7 +1366,7 @@ listes définitives
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du
 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
 72) Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
-73) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 23
+73) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
 74) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
@@ -1603,13 +1602,13 @@ Publication
 
 Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
-86) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+86) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
 87) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011 et modifié
 par L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1 er novembre 2015
-88) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et modifié
+88) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011 et modifié
 par L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1 er novembre 2015
 89) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
-90) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
+90) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 
 21
 
@@ -1774,7 +1773,7 @@ Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1 er
 novembre 2015
 99) Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 30
-septembre 1996 (FO 1996 No 75) et L du 26 juin 2019 (FO 2019 N° 28) avec effet dès le 1 er
+septembre 1996 (FO 1996 No 75) et L du 26 juin 2019 (FO 2019 N° 28) avec effet dès le 1er
 janvier 2020
 100) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et teneur selon
 L du 4 novembre 2003 (FO 2003 N° 87)
@@ -1857,7 +1856,7 @@ la personne élue qui la précède immédiatement sur la liste qui cède sa plac
 
 du 21 mars 2016 (FO 2016 N° 14) avec effet au 1 er juin 2016
 102) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
-103) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+103) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 104) Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 février 2007 (FO
 
 2007 N° 18)
@@ -2139,7 +2138,7 @@ Contre-projet
 
 Art. 111a116) 1Dans la présente loi, on entend par contre-projet un contre-projet direct,
 à savoir celui soumis au vote du peuple en même temps que l’initiative.
-114) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 24 mai
+114) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 24 mai
 
 2022 (FO 2022 N° 21) avec effet au 1er juillet 2022
 115) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 24 mai
@@ -2286,7 +2285,7 @@ du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N�
 avec effet au 28 mai 2013
 124) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 125) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
-126) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
+126) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
 du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 30
@@ -2421,7 +2420,7 @@ préalable du référendum, signée par cinq électrices ou
 électeurs, doit être déposée à la chancellerie d'Etat dans les vingt jours à compter de la
 publication de l'acte attaqué.
 
-135) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
+135) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
 136) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 137) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 21
 
@@ -2579,9 +2578,8 @@ novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
 Art. 130144) 1La demande de référendum doit être déposée auprès du Conseil
 communal dans les quarante jours qui suivent la publication de l'acte contesté dans la
 Feuille officielle.
-2Lorsque le délai référendaire expire entre
+2Lorsque le délai référendaire expire entre le 15 juillet et le 15 août ou entre le 20
 
-le 15 juillet et le 15 août ou entre le 20
 décembre et le 10 janvier, il est prolongé de dix jours.
 Renvoi
 
@@ -2839,11 +2837,49 @@ jours avant le jour de la votation.
 3Les frais de la publication sont à la charge de l'Etat.
 4Les listes peuvent être consultées auprès de la chancellerie d'Etat.
 
+CHAPITRE 5169)
+Liens d’intérêts des candidat-e-s à l’élection au Conseil d’Etat et au
+Conseil des Etats
+Art. 133q170) 1Au plus tard au moment du dépôt des listes, les candidat-e-s au Conseil
+d’Etat et au Conseil des Etats annoncent à la chancellerie d’Etat leurs liens d’intérêts
+suivants:
+a) les activités professionnelles, salariées ou indépendantes, en précisant leur fonction
+et, le cas échéant, leur employeur;
+b) les fonctions occupées au sein d’organes de direction, de surveillance, de conseil ou
+autres dans des sociétés, établissements ou fondations suisses ou étrangers, de
+droit privé ou de droit public;
+c) les fonctions de conseil ou d’expert exercées pour le compte de collectivités
+publiques;
+d) les fonctions permanentes de direction ou de conseil exercées pour le compte de
+groupes d’intérêts suisses ou étrangers;
+e) les fonctions exercées au sein de commissions ou d’autres organes émanant de
+collectivités publiques.
+
+166) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+167) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+168) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+169) Introduit par L du 23 avril 2024 (FO 2024 N° 20) avec effet au 12 juin 2024
+170) Introduit par L du 23 avril 2024 (FO 2024 N° 20) avec effet au 12 juin 2024
+
+38
+
+141
+2Pour chacun des liens d’intérêts listés à l’alinéa 1, lettres b à e, il est précisé si les
+
+montants annuels perçus représentent une somme:
+a) entre 5'000 et 25'000 francs;
+b) entre 25'001 et 75'000 francs;
+c) supérieure à 75'000 francs.
+Les défraiements ne sont pas pris en compte.
+3La chancellerie d’Etat publie ces informations dans la Feuille officielle au plus tard le
+
+vendredi de la cinquième semaine qui précède l’élection.
+
 TITRE V
 Voies de droit
 Objet et autorités
 
-Art. 134169) 1Toutes contestations relatives à l'organisation du scrutin, aux élections et
+Art. 134171) 1Toutes contestations relatives à l'organisation du scrutin, aux élections et
 votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum
 dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
 – par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie
@@ -2861,7 +2897,7 @@ recourir ou
 déposer une
 réclamation
 
-Art. 135170)
+Art. 135172)
 électorale.
 
 1Le
@@ -2872,23 +2908,13 @@ droit de recourir appartient à tout électeur de la circonscription
 
 Conseil communal refuse d'inscrire une personne dans le registre des
 électeurs, le droit de recourir est réservé à cette personne.
-
-166) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-167) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-168) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-169) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-170) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-
-38
-
-141
 3Le droit de recourir au Tribunal cantonal est reconnu aux autorités qui ont participé à la
 
 procédure de première instance.
 4Le droit de déposer une réclamation obéit à la règle de l'alinéa 1.
 
 Délai de recours
-Art. 136171) 1Le recours ou la réclamation à la chancellerie d'Etat doivent être interjetés
+Art. 136173) 1Le recours ou la réclamation à la chancellerie d'Etat doivent être interjetés
 ou de réclamation dans les six jours qui suivent la découverte des motifs du recours ou de la réclamation
 
 mais au plus tard six jours après la publication des résultats de la votation ou de
@@ -2910,22 +2936,30 @@ doit être rendue aussi vite que faire se peut afin de déployer ses effets lors
 
 les irrégularités alléguées ont influencé de manière déterminante le résultat du scrutin.
 
+171) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+172) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+173) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+
+39
+
+141
 TITRE VI
 Dispositions pénales
 Renvoi
 
-Art. 138172) Sont applicables les articles 279 à 283 du code pénal suisse et 53 à 55 du
+Art. 138174) Sont applicables les articles 279 à 283 du code pénal suisse et 53 à 55 du
 code pénal neuchâtelois.
 
 Contraventions
 
-Art. 138a173)
+Art. 138a175)
 
 1La personne qui, intentionnellement ou par négligence, notamment:
 
 a) aura accepté des dons anonymes ou sous pseudonymes;
-b) n'aura pas annoncé à la chancellerie d'Etat les dons ou les promesses de dons;
-c) n'aura pas respecté le délai d'annonce des dons;
+b) n’aura pas annoncé à la chancellerie d’Etat les liens d’intérêts, les dons ou les
+promesses de don;
+c) n’aura pas respecté le délai d'annonce des liens d’intérêts ou des dons;
 d) aura organisé ou fait organiser une récolte de signatures contre rémunération pour
 une initiative ou un référendum communal, cantonal ou fédéral;
 e) ou aura, de n’importe quelle manière, contrevenu aux dispositions du Titre IV A de la
@@ -2935,23 +2969,10 @@ sera passible de l'amende jusqu'à 40.000 francs.
 
 Confiscation
 
-Art. 138b174) La confiscation au profit de l'Etat des dons qui n'auront pas été annoncés
+Art. 138b176) La confiscation au profit de l'Etat des dons qui n'auront pas été annoncés
 à la chancellerie d'Etat et des gains provenant de contrats visés par l’article 138a, alinéa
-1, lettre d, est régie par le code de procédure pénale suisse (CPP), du 5 octobre 2007175).
+1, lettre d, est régie par le code de procédure pénale suisse (CPP), du 5 octobre 2007177).
 
-171) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-172) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2015
-173) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
-
-par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
-174) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
-
-par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
-175) RS 312.0
-
-39
-
-141
 TITRE VII
 Dispositions finales
 CHAPITRE PREMIER
@@ -2959,51 +2980,53 @@ Modification du droit antérieur
 Code pénal
 neuchâtelois
 
-Art. 139 Le code pénal neuchâtelois, du 20 novembre 1940 176), est modifié comme il
+Art. 139 Le code pénal neuchâtelois, du 20 novembre 1940 178), est modifié comme il
 suit:
-Art. 53177)
-Art. 140178)
+Art. 53179)
+Art. 140180)
 
-Art. 141179)
+Art. 141181)
 Loi sur les
 communes
 
-Art. 142 La loi sur les communes, du 21 décembre 1964180), est modifiée comme il suit:
-Art. 17, al. 2181)
-Art. 20 – Abrogé.
-Art. 21 – Abrogé.
-Art. 143182)
-Art. 144183)
+Art. 142 La loi sur les communes, du 21 décembre 1964182), est modifiée comme il suit:
 
-CHAPITRE 2
-Abrogation du droit antérieur
-Art. 145 Sont abrogées toutes les dispositions contraires à la présente loi, notamment
-la loi sur l'exercice des droits politiques, du 21 novembre 1944 184), et la loi sur
-l'organisation du Conseil d'Etat, du 23 juin 1924 185).
+174) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2015
+175) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015, modifié
 
-CHAPITRE 3
-Entrée en vigueur
-Art. 146 1La présente loi ne peut être publiée dans la Feuille officielle et entrer en
-vigueur qu'après l'adoption par le peuple des décrets du 19 décembre 1984 186) portant
-révision des articles 30, 31 et 33 de la Constitution cantonale, du 21 novembre 1858 187).
-2Le Conseil d'Etat fixe la date de son entrée en vigueur.
-
-176) RSN 312.0
-177) Texte inséré dans ledit code
-178) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
-179) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
-180) RSN 171.1
-181) Texte inséré dans ladite loi
-182) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
-183) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
-184) RLN I 862
-185) RLN I 453
-186) RLN XI 34, 35, 36
-187) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
+par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er septembre 2021 et L du 23 avril
+2024 (FO 2024 N° 20) avec effet au 12 juin 2024
+176) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
+par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er septembre 2021
+177) RS 312.0
+178) RSN 312.0
+179) Texte inséré dans ledit code
+180) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
+181) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
+182) RSN 171.1
 
 40
 
 141
+Art. 17, al. 2183)
+Art. 20 – Abrogé.
+Art. 21 – Abrogé.
+Art. 143184)
+Art. 144185)
+
+CHAPITRE 2
+Abrogation du droit antérieur
+Art. 145 Sont abrogées toutes les dispositions contraires à la présente loi, notamment
+la loi sur l'exercice des droits politiques, du 21 novembre 1944 186), et la loi sur
+l'organisation du Conseil d'Etat, du 23 juin 1924 187).
+
+CHAPITRE 3
+Entrée en vigueur
+Art. 146 1La présente loi ne peut être publiée dans la Feuille officielle et entrer en
+vigueur qu'après l'adoption par le peuple des décrets du 19 décembre 1984 188) portant
+révision des articles 30, 31 et 33 de la Constitution cantonale, du 21 novembre 1858 189).
+2Le Conseil d'Etat fixe la date de son entrée en vigueur.
+
 CHAPITRE 4
 Référendum, promulgation et exécution
 Art. 147
@@ -3015,27 +3038,39 @@ Art. 147
 Loi promulguée par arrêté du 15 mai 1985.
 L'entrée en vigueur est fixée avec effet au 1er octobre 1985.
 Loi approuvée par le Conseil fédéral le 2 août 1985.
-Disposition transitoire à la modification du 1 er octobre 2013188)
+Disposition transitoire à la modification du 1 er octobre 2013190)
 Pour l'année de législature 2013-2014, l'indemnité annuelle prévue à l'article 133b est
 de 2.000 francs par siège au Grand Conseil.
 
-Disposition transitoire à la modification législative du 21 février 2017 189)
+Disposition transitoire à la modification législative du 21 février 2017 191)
+
+183) Texte inséré dans ladite loi
+184) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
+185) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
+186) RLN I 862
+187) RLN I 453
+188) RLN XI 34, 35, 36
+189) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
+190) FO 2013 N° 42
+191) FO 2017 N° 14
+
+41
+
+141
 Les modifications du 21 février 2017 s’appliquent pour la première fois à l’élection
 générale du Grand Conseil de 2021, respectivement à l’élection générale des conseils
 généraux de 2020.
 
-Dispositions transitoires à la modification du 1er décembre 2020 190)
+Dispositions transitoires à la modification du 1er décembre 2020 192)
 La modification de l’article 44a s’applique pour la première fois à l’élection générale du
 Grand Conseil de 2021.
 Les causes pendantes devant le Tribunal régional des Montagnes et du Val-de-Ruz au
 1er janvier 2021 restent de sa compétence à raison du lieu, et ce jusqu’à la clôture de
 l’instance.
 
-188) FO 2013 N° 42
-189) FO 2017 N° 14
-190) FO 2020 N° 51
+192) FO 2020 N° 51
 
-41
+42
 
 141
 Annexe
@@ -3043,7 +3078,7 @@ Annexe
 
 Liste des fonctions de l'administration cantonale incompatibles
 avec la qualité de député-e ou de député-e suppléant-e du Grand
-Conseil191)
+Conseil193)
 1.
 
 Les chef-fe-s de service, les chef-fe-s d'office, leurs adjoint-e-s, ainsi que les
@@ -3087,11 +3122,11 @@ Le personnel de direction des établissements de détention.
 
 10. Les juristes du service juridique.
 
-191) Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1) avec
+193) Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1) avec
 
 effet au 1er septembre 2007
 
-42
+43
 
 141
 LOI SUR LES DROITS POLITIQUES
@@ -3124,14 +3159,6 @@ Votation communale
 
 CHAPITRE 2
 
-6a
-6b
-6c
-6d
-6e
-6f
-6g
-
 7
 8
 9
@@ -3144,6 +3171,36 @@ CHAPITRE 2
 14
 15
 16
+
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
+Résultats
+
+Bulletins blancs et bulletins nuls
+Non-prise en compte d'un vote
+1. En général
+2. Dans le vote par correspondance
+3. Dans le vote au bureau de vote
+Procès-verbal du scrutin
+Publication du résultat des scrutins
+
+44
+
+6a
+6b
+6c
+6d
+6e
+6f
+6g
 
 Exercice du droit de vote
 
@@ -3184,34 +3241,12 @@ CHAPITRE 3
 
 1
 
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-Résultats
-
-Bulletins blancs et bulletins nuls
-Non-prise en compte d'un vote
-1. En général
-2. Dans le vote par correspondance
-3. Dans le vote au bureau de vote
-Procès-verbal du scrutin
-Publication du résultat des scrutins
-
 26
 26a
 26b
 26c
 27
 28
-
-43
 
 141
 Validation du résultat des scrutins
@@ -3242,6 +3277,9 @@ Affichage
 
 CHAPITRE 2
 
+30
+31
+32
 33
 33a
 34
@@ -3253,49 +3291,6 @@ CHAPITRE 2
 40
 41
 42
-
-43
-44
-44a
-44b
-44c
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-58a
-59
-60
-61
-62
-63
-63a
-63b
-63c
-63d
-64
-65
-66
-
-Élection du Conseil d'Etat
-
-Système majoritaire à deux tours
-
-44
-
-30
-31
-32
 
 Élection du Grand Conseil
 
@@ -3337,7 +3332,45 @@ CHAPITRE 3
 
 29
 
+43
+44
+44a
+44b
+44c
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+58a
+59
+60
+61
+62
+63
+63a
+63b
+63c
+63d
+64
+65
+66
+
+Élection du Conseil d'Etat
+
+Système majoritaire à deux tours
+
 67
+45
 
 141
 Dépôt des listes de candidats
@@ -3377,6 +3410,31 @@ Renvoi
 Abrogé
 
 CHAPITRE 5
+
+90
+91
+92
+93
+94
+95
+95a
+95b
+95c
+95d
+
+Élections dans les communes issues d'une
+fusion
+
+Règles générales
+Garantie d'un siège aux anciennes communes
+Attribution des sièges garantis
+1. Système de la représentation proportionnelle
+a) en général
+b) cas particulier
+2. Système majoritaire à un tour
+Vacance dans les deux systèmes
+
+46
 
 87
 88
@@ -3425,29 +3483,6 @@ CHAPITRE 6
 85
 86
 
-90
-91
-92
-93
-94
-95
-95a
-95b
-95c
-95d
-
-Élections dans les communes issues d'une
-fusion
-
-Règles générales
-Garantie d'un siège aux anciennes communes
-Attribution des sièges garantis
-1. Système de la représentation proportionnelle
-a) en général
-b) cas particulier
-2. Système majoritaire à un tour
-Vacance dans les deux systèmes
-
 95e
 95f
 
@@ -3455,8 +3490,6 @@ Vacance dans les deux systèmes
 95h
 95i
 95j
-
-45
 
 141
 TITRE III
@@ -3572,9 +3605,9 @@ Référendum en matière cantonale
 Section 1: Référendum obligatoire
 Délai
 
-46
-
 118
+
+47
 
 141
 Section 2: Référendum facultatif
@@ -3634,8 +3667,10 @@ Renvoi
 
 TITRE IV A
 
-Transparence du financement des partis politiques,
-des campagnes électorales et des votations
+133q
+Transparence du financement des partis
+politiques, des campagnes électorales et des
+votations
 
 CHAPITRE 1
 
@@ -3675,10 +3710,10 @@ votation
 Principe et définition
 Droit applicable à ces groupements de personnes
 
+48
+
 133k
 133l
-
-47
 
 141
 CHAPITRE 4
@@ -3694,7 +3729,26 @@ Dons à des comités d'initiative et à des référendaires
 1. Principe de l'annonce
 2. Délai d'annonce et publication
 
+133m
+133n
+133o
+133p
+
+CHAPITRE 4
+
+Liens d’intérêts des candidat-e-s à l’élection au
+Conseil d’Etat et au Conseil des Etats
+
 TITRE V
+
+Voies de droit
+
+Objet et autorités
+Qualité pour recourir ou déposer une réclamation
+Délai de recours ou de réclamation
+Décision sur recours ou réclamation
+
+TITRE VI
 
 134
 135
@@ -3706,23 +3760,6 @@ Dispositions pénales
 Renvoi
 Contraventions
 Confiscation
-
-48
-
-133o
-133p
-
-Voies de droit
-
-Objet et autorités
-Qualité pour recourir ou déposer une réclamation
-Délai de recours ou de réclamation
-Décision sur recours ou réclamation
-
-TITRE VI
-
-133m
-133n
 
 138
 138a
@@ -3739,13 +3776,12 @@ Modification du droit antérieur
 Code pénal neuchâtelois
 Loi sur les communes
 
-139
-142
-
 CHAPITRE 2
 
 Abrogation du droit antérieur
 
+139
+142
 145
 
 CHAPITRE 3
@@ -3766,3 +3802,5 @@ Liste des fonctions de l'administration
 cantonale incompatibles avec la qualité de
 député-e ou de député-e suppléant-e du
 Grand Conseil (art. 33, al. 3)
+
+49
