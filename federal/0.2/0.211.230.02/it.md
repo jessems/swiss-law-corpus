@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista)"
 lang: "it"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20200903/it/xml/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20200903-it-xml-2.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20240613/it/xml/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20240613-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione <br>sugli aspetti civili del rapimento internazionale<br>di minori
 
-Conchiusa a La Haye il 25 ottobre 1980
+Conchiusa a La Haye il 25 ottobre 1980<br>Approvata dall’Assemblea federale il 21 giugno 1983[^1]<br>Strumento di ratificazione depositato dalla Svizzera l’11 ottobre 1983<br>Entrata in vigore per la Svizzera il 1° gennaio 1984
 
-Approvata dall’Assemblea federale il 21 giugno 1983[^1]
-
-Strumento di ratificazione depositato dalla Svizzera l’11 ottobre 1983
-
-Entrata in vigore per la Svizzera il 1° gennaio 1984
-
-(Stato 3 settembre 2020)
+(Stato 13 giugno 2024)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -403,7 +397,7 @@ Le seguenti rubriche devono essere compilate nel modo più completo possibile.
 |  | telefono |  |
 | b. | accomodamenti proposti per il ritorno |  |
 | VIII. | Altre osservazioni |  |
-| IX. | Enumerazione dei documenti prodotti**[^3]** |  |
+| IX. | Enumerazione dei documenti prodotti[^3] |  |
 |  | Fatto a |  |
 |  | il |  |
 |  | Firma o sigillo dell’Autorità centrale richiedente o del richiedente |  |
@@ -426,15 +420,15 @@ Faxe: +41 58 462 78 64
 
 E-mail: kindesschutz@bj.admin.ch
 
-URL: www.ofj.admin.ch/ (for child abduction, see:
+URL: www.ofj.admin.ch / (for child abduction, see:
 
-www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_<br>kindesentfuehrung.html)
+www.bj.admin.ch/en/internatio n al-child-abduction-exercise-of-rights-of-access )
 
 (Lingue di comunicazione: tedesco, francese, inglese, italiano, spagnolo)
 
-Campo d’applicazione il 3 settembre 2020
+Campo d’applicazione il 13 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore<sup>[^5]</sup> |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania<sup>*</sup> <sup>a</sup> | 4 maggio | 2007 A | 1° gennaio | 2012 |
 | Andorra<sup>*</sup> <sup>a</sup> | 6 aprile | 2011 A | 1° gennaio | 2012 |
@@ -452,6 +446,7 @@ Campo d’applicazione il 3 settembre 2020
 | Bulgaria<sup>*</sup> <sup>a</sup> | 20 maggio | 2003 A | 1° marzo | 2005 |
 | Burkina Faso <sup>a</sup> | 25 maggio | 1992 A | 1° ottobre | 1994 |
 | Canada<sup>*</sup> | 2 giugno | 1983 | 1° dicembre | 1983 |
+| Capo Verde <sup>a</sup> | 4 ottobre | 2022 A | 1° dicembre | 2023 |
 | Ceca, Repubblica<sup>*</sup> | 15 dicembre | 1997 | 1° marzo | 1998 |
 | Cile<sup>*</sup> <sup>a</sup> | 23 febbraio | 1994 A | 1° ottobre | 1994 |
 | Cina<sup>*</sup> |  |  |  |  |
@@ -470,11 +465,9 @@ Campo d’applicazione il 3 settembre 2020
 | El Salvador<sup>*</sup> <sup>a</sup> | 5 febbraio | 2001 A | 1° novembre | 2009 |
 | Estonia<sup>*</sup> <sup>a</sup> | 18 aprile | 2001 A | 1° novembre | 2003 |
 | Figi<sup>a</sup> | 16 marzo | 1999 | 1° novembre | 2003 |
+| Filippine<sup>*</sup> <sup>a</sup> | 16 marzo | 2016 A | 1° settembre | 2023 |
 | Finlandia<sup>*</sup> | 25 maggio | 1994 | 1° agosto | 1994 |
 | Francia<sup>*</sup> | 16 settembre | 1982 | 1° dicembre | 1983 |
-
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
-|---|---|---|---|---|
 | Georgia<sup>*</sup> <sup>a</sup> | 24 luglio | 1997 A | 1° novembre | 2003 |
 | Germania<sup>*</sup> | 27 settembre | 1990 | 1° dicembre | 1990 |
 | Giamaica<sup>*</sup> <sup>a</sup> | 24 febbraio | 2017 A | 1° agosto | 2018 |
@@ -503,6 +496,7 @@ Campo d’applicazione il 3 settembre 2020
 | Norvegia<sup>*</sup> | 9 gennaio | 1989 | 1° aprile | 1989 |
 | Nuova Zelanda<sup>*</sup> <sup>a</sup> | 31 maggio | 1991 A | 1° settembre | 1992 |
 | Paesi Bassi<sup>*</sup> | 12 giugno | 1990 | 1° settembre | 1990 |
+| Curaçao | 27 novembre | 2023 | 1° febbraio | 2024 |
 | Paesi Bassi-Parte caraibica <br> (Bonaire, Sant'Eustachio e <br> Saba) | 18 novembre | 2010 | 1° gennaio | 2011 |
 | Panama<sup>*</sup> <sup>a</sup> | 2 febbraio | 1994 A | 1° ottobre | 1994 |
 | Paraguay <sup>a</sup> | 13 maggio | 1998 A | 1° novembre | 2003 |
@@ -543,11 +537,9 @@ Campo d’applicazione il 3 settembre 2020
 | Uzbekistan<sup>*</sup> <sup>a</sup> | 31 maggio | 1999 A | 1° febbraio | 2001 |
 | Venezuela<sup>*</sup> | 16 ottobre | 1996 | 1° gennaio | 1997 |
 | Zimbabwe<sup>*</sup> <sup>a</sup> | 4 aprile | 1995 A | 1° maggio | 1997 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza dell’Aja: www.hcch.net/ > Français > Instruments > Conventions, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>In virtù dell’art. 38 l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e <br>gli Stati contraenti che hanno dichiarato di accettarla. Una tavola riassuntiva delle date <br>di entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti <br>può essere consultata sul sito Internet della Conferenza dell’Aja: www.hcch.net/Français > Instruments > Conventions > ch. 28 > Acceptations d’adhésions |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/000692.html oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli Stati contraenti che hanno dichiarato di accettarla.<br>Una tavola riassuntiva delle date di entrata in vigore dei rapporti tra i singoli Stati Parte può essere consultata sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/000692.html . |  |  |  |  |
 
 [^1]: Art. 1 lett. b del DF del 21 giu. 1983 (RU 1983 1680).
 [^2]: RS 0.211.231.01
 [^3]: P. es. copia certificata conforme di una decisione o di un accordo riguardo alla custodia o al diritto di visita; certificato d’uso o dichiarazione asseverata riguardo alla legge applicabile; informazione sulla situazione sociale del minore; procura conferita all’Autorità centrale.
 [^4]: RU 2009 5375. Gli elenchi integrali, in francese e in inglese, delle autorità centrali degli Stati parti alla Convenzione possono essere consultati nel sito Internet della conferenza dell’Aja: www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
-[^5]: Data dell’entrata in vigore tra la Svizzera e questo Paese.

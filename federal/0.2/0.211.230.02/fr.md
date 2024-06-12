@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20200903/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20200903-fr-xml-2.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20240613/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20240613-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 octobre 1983
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1984
 
-(Etat le 3 septembre 2020)
+(État le 13 juin 2024)
 
 Les États signataires de la présente
 
@@ -405,7 +405,7 @@ Les rubriques suivantes doivent être remplies de la façon la plus complète po
 |  | téléphone |  |  |
 | b. | arrangements proposés pour le retour |  |  |
 | VIII. | Autres observations |  |  |
-| IX. | Énumération des pièces produites**[^3]** |  |  |
+| IX. | Énumération des pièces produites[^3] |  |  |
 |  | Fait à |  |  |
 |  | le |  |  |
 |  | Signature et/ou cachet de l’Autorité centrale requérante ou du requérant |  |  |
@@ -428,11 +428,9 @@ Fax: +41 58 462 78 64
 
 E-mail: kindesschutz@bj.admin.ch
 
-URL: www.ofj.admin.ch (for child abduction, see:
+URL: www.ofj.admin.ch > Société > Enlèvement international d’enfants – exercice du droit de visite (Langues de communication: allemand, français, anglais, italien, espagnol)
 
-www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_<br>kindesentfuehrung.html) <br>(Langues de communication: allemand, français, anglais, italien, espagnol)
-
-Champ d’application le 3 septembre 2020
+Champ d’application le 13 juin 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur<sup>[^5]</sup> |  |
 |---|---|---|---|---|
@@ -454,6 +452,7 @@ Champ d’application le 3 septembre 2020
 | Bulgarie* <sup>a</sup> | 20 mai | 2003 A | 1<sup>er</sup> mars | 2005 |
 | Burkina Faso <sup>a</sup> | 25 mai | 1992 A | 1<sup>er</sup> octobre | 1994 |
 | Canada* | 2 juin | 1983 | 1<sup>er</sup> décembre | 1983 |
+| Cap-Vert <sup>a</sup> | 4 octobre | 2023 A | 1<sup>er</sup> décembre | 2023 |
 | Chili* <sup>a</sup> | 23 février | 1994 A | 1<sup>er</sup> octobre | 1994 |
 | Chine* |  |  |  |  |
 | Hong Kong* | 16 juin | 1997 | 1<sup>er</sup> septembre | 1997 |
@@ -505,8 +504,10 @@ Champ d’application le 3 septembre 2020
 | Panama* <sup>a</sup> | 2 février | 1994 A | 1<sup>er</sup> octobre | 1994 |
 | Paraguay <sup>a</sup> | 13 mai | 1998 A | 1<sup>er</sup> novembre | 2003 |
 | Pays-Bas* | 12 juin | 1990 | 1<sup>er</sup> septembre | 1990 |
+| Curaçao | 27 novembre | 2023 | 1<sup>er</sup> février | 2024 |
 | Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 18 octobre | 2010 | 1<sup>er</sup> janvier | 2011 |
 | Pérou <sup>a</sup> | 28 mai | 2001 A | 1<sup>er</sup> août | 2001 |
+| Philippines* <sup>a</sup> | 16 mars | 2016 A | 1<sup>er</sup> septembre | 2023 |
 | Pologne* <sup>a</sup> | 10 août | 1992 A | 1<sup>er</sup> octobre | 1994 |
 | Portugal* | 29 septembre | 1983 | 1<sup>er</sup> décembre | 1983 |
 | République dominicaine <sup>a</sup> | 11 août | 2004 A | 1<sup>er</sup> avril | 2008 |
@@ -540,10 +541,10 @@ Champ d’application le 3 septembre 2020
 | Uruguay <sup>a</sup> | 16 novembre | 1999 A | 1<sup>er</sup> février | 2001 |
 | Venezuela* | 16 octobre | 1996 | 1<sup>er</sup> janvier | 1997 |
 | Zimbabwe* <sup>a</sup> | 4 avril | 1995 A | 1<sup>er</sup> mai | 1997 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’État adhérant et les États contractants qui auront déclaré accepter cette adhésion. Un tableau concernant les rapports individuels d’entrée en vigueur entre les États parties à la convention est disponible à l’adresse du site Internet de la Conférence de La Haye <br>http://hcch.net/ Français > Instruments > Conventions > ch. 28 > Acceptations d’adhésions. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site internet du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/000692.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’État adhérant et les États contractants qui auront déclaré accepter cette adhésion.<br>Un tableau concernant les rapports individuels d’entrée en vigueur entre les États parties à la convention est disponible à l’adresse du site internet du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/000692.html. |  |  |  |  |
 
 [^1]: Art. 1 let. b de l’AF du 21 juin 1983 (RO 1983 1680)
 [^2]: RS 0.211.231.01
 [^3]: P. ex. copie certifiée conforme d’une décision ou d’un accord relatif à la garde ou au droit de visite; certificat de coutume ou déclaration avec affirmation relatif à la loi applicable; information sur la situation sociale de l’enfant; procuration conférée à l’Autorité centrale.
-[^4]: RO 2009 5375. La liste des autorités centrales de tous les Etats parties à la convention en français et en anglais pourra être consultée à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
+[^4]: RO 2009 5375. La liste des autorités centrales de tous les Etats parties à la convention en français et en anglais pourra être consultée à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/
 [^5]: Date d’entrée en vigueur entre la Suisse et ce pays.
