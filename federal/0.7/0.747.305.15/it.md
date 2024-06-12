@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convenzione delle Nazioni Unite del 10 dicembre 1982 sul diritto del mare (con allegati)"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20200706/it/xml/fedlex-data-admin-ch-eli-cc-2009-416-20200706-it-xml-2.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20240613/it/xml/fedlex-data-admin-ch-eli-cc-2009-416-20240613-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione delle Nazioni Unite<br>sul diritto del mare
 
-Conclusa a Montego Bay il 10 dicembre 1982
+Conclusa a Montego Bay il 10 dicembre 1982<br>Approvata dall’Assemblea federale il 19 dicembre 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009<br>Entrata in vigore per la Svizzera il 31 maggio 2009
 
-Approvata dall’Assemblea federale il 19 dicembre 2008[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009
-
-Entrata in vigore per la Svizzera il 31 maggio 2009
-
-(Stato 6 luglio 2020)
+(Stato 13 giugno 2024)
 
 Gli Stati contraenti della presente Convenzione,
 
@@ -1845,7 +1839,7 @@ I rappresentanti degli Stati contraenti che partecipano alle riunioni dell’Ass
 
 <sup>3.</sup> Gli Stati contraenti non percepiscono alcuna imposta diretta o indiretta sulle retribuzioni o emolumenti né su altre somme, versate in pagamento dall’Autorità al Segretario generale e ai membri del personale dell’Autorità, e così anche agli esperti che compiono missioni per l’Autorità, a meno che essi non siano loro cittadini.
 
-### Sottosezione H: Sospensione dell’esercizio di diritti e privilegi dei membri
+### Sottosezione H: <br>Sospensione dell’esercizio di diritti e privilegi dei membri
 
 ###### Art. 184 Sospensione del diritto di voto
 
@@ -2941,10 +2935,10 @@ Allegato I
 - 8. *Thunnus maccoyii*
 - 9. *Auxis thazard*; *Auxis rochei* (Tombarello)
 - 10. *Bramidae* (Bramidi, fam.)
-- 11. *Tetrapturus angustirostris*; *Tetrapturus belone*; *Tetrapturus pfluegeri*; *Tetrapturus albidus* (Aguglia imperiale); *Tetrapturus audax*; *Tetrapturus georgei*; *Makaira maz**a**ra*; *Makaira indica*; *Makaira nigricans*
+- 11. *Tetrapturus angustirostris*; *Tetrapturus belone*; *Tetrapturus pfluegeri*; *Tetrapturus albidus* (Aguglia imperiale); *Tetrapturus audax*; *Tetrapturus georgei*; *Makaira mazara*; *Makaira indica*; *Makaira nigricans*
 - 12. *Istiophorus platypterus*; *Istiophorus albicans*
 - 13. *Xiphias gladius* (Pesce spada)
-- 14. *Scomberesox saurus* (Costardella o Gastodella); *Cololabis saira*; *Cololabis adoc**e**tus*; *Scomberesox* saurus scombroides
+- 14. *Scomberesox saurus* (Costardella o Gastodella); *Cololabis saira*; *Cololabis adocetus*; *Scomberesox* saurus scombroides
 - 15. *Coryphaena hippurus*; *Coryphaena equiselis* (Corifena)
 - 16. *Hexanchus griseus* (Notidano grigio o pesce vacca); *Cethorinus maximus* (Cetorino o pesce elefante); *Alopiidae* (Alopidi, fam.); *Rhincodon typus* (Squalo balena); *Carcharhinidae* (Carcarinidi, fam.); *Sphyrnidae* (Sfirnidi, fam.); *Isuridae* (Isuridi, fam.)
 - 17. *Physeteridae* (Fiseteredi, fam.); *Balaenopteridae* (Balenotteridi, fam.); *Balaenidae* (Balenidi, fam.); *Eschrichtiidae* (Escrittidi, fam.); *Monodontidae* (Monodontidi, fam.); *Ziphiidae* (Zifidi, fam.); *Delphinidae* (Delfinidi, fam.).
@@ -4135,9 +4129,9 @@ La Parte XVII si applica *mutatis mutandis* alle organizzazioni internazionali s
 - c) i) una organizzazione internazionale non può denunciare la presente Convenzione conformemente all’articolo 317 se qualcuno dei suoi Stati membri è uno Stato contraente e se essa continua a rispondere ai requisiti specificati nell’articolo 1 del presente allegato;
   - ii) una organizzazione internazionale deve denunciare la presente Convenzione quando nessuno dei suoi Stati membri è Stato contraente o se l’organizzazione internazionale cessa di rispondere alle condizioni previste dall’articolo 1 del presente allegato. La denuncia ha effetto immediatamente.
 
-Campo d’applicazione il 6 luglio 2020
+Campo d’applicazione il 13 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 23 giugno | 2003 A | 23 luglio | 2003 |
 | Algeria<sup>*</sup> | 11 giugno | 1996 | 11 luglio | 1996 |
@@ -4156,7 +4150,7 @@ Campo d’applicazione il 6 luglio 2020
 | Belarus<sup>* **</sup> | 30 agosto | 2006 | 29 settembre | 2006 |
 | Belgio<sup>* **</sup> | 13 novembre | 1998 | 13 dicembre | 1998 |
 | Belize<sup>**</sup> | 13 agosto | 1983 | 16 novembre | 1994 |
-| Benin | 16 ottobre | 1997 | 15 novembre | 1997 |
+| Benin* | 16 ottobre | 1997 | 15 novembre | 1997 |
 | Bolivia<sup>*</sup> | 28 aprile | 1995 | 28 maggio | 1995 |
 | Bosnia ed Erzegovina | 12 gennaio | 1994 S | 16 novembre | 1994 |
 | Botswana | 2 maggio | 1990 | 16 novembre | 1994 |
@@ -4173,7 +4167,7 @@ Campo d’applicazione il 6 luglio 2020
 | Cina<sup>*</sup> | 7 giugno | 1996 | 7 luglio | 1996 |
 | Cipro | 12 dicembre | 1988 | 16 novembre | 1994 |
 | Comore | 21 giugno | 1994 | 16 novembre | 1994 |
-| Congo (Brazzaville) | 9 luglio | 2008 | 8 agosto | 2008 |
+| Congo (Brazzaville)* | 9 luglio | 2008 | 8 agosto | 2008 |
 | Congo (Kinshasa)<sup>*</sup> | 17 febbraio | 1989 | 16 novembre | 1994 |
 | Corea (Sud)<sup>*</sup> | 29 gennaio | 1996 | 28 febbraio | 1996 |
 | Costa Rica<sup>*</sup> | 21 settembre | 1992 | 16 novembre | 1994 |
@@ -4210,11 +4204,10 @@ Campo d’applicazione il 6 luglio 2020
 | Haiti | 31 luglio | 1996 | 30 agosto | 1996 |
 | Honduras<sup>*</sup> | 5 ottobre | 1993 | 16 novembre | 1994 |
 | India<sup>*</sup> | 29 giugno | 1995 | 29 luglio | 1995 |
-| Indonesia | 3 febbraio | 1986 | 16 novembre | 1994 |
+| Indonesia* | 3 febbraio | 1986 | 16 novembre | 1994 |
 | Iraq | 30 luglio | 1985 | 16 novembre | 1994 |
 | Irlanda<sup>* **</sup> | 21 giugno | 1996 | 21 luglio | 1996 |
 | Islanda<sup>*</sup> | 21 giugno | 1985 | 16 novembre | 1994 |
-| Isole Cook | 15 febbraio | 1995 | 17 marzo | 1995 |
 | Italia<sup>* **</sup> | 13 gennaio | 1995 | 12 febbraio | 1995 |
 | Kenya<sup>*</sup> | 2 marzo | 1989 | 16 novembre | 1994 |
 | Kiribati<sup>*</sup> | 24 febbraio | 2003 A | 26 marzo | 2003 |
@@ -4251,14 +4244,15 @@ Campo d’applicazione il 6 luglio 2020
 | Nicaragua<sup>*</sup> | 3 maggio | 2000 | 2 giugno | 2000 |
 | Niger | 7 agosto | 2013 | 6 settembre | 2013 |
 | Nigeria* | 14 agosto | 1986 | 16 novembre | 1994 |
-| Niue | 11 ottobre | 2006 | 10 novembre | 2006 |
 | Norvegia<sup>*</sup> | 24 giugno | 1996 | 24 luglio | 1996 |
 | Nuova Zelanda | 19 luglio | 1996 | 18 agosto | 1996 |
+| Isole Cook | 15 febbraio | 1995 | 17 marzo | 1995 |
+| Niue | 11 ottobre | 2006 | 10 novembre | 2006 |
 | Oman<sup>*</sup> | 17 agosto | 1989 | 16 novembre | 1994 |
 | Peasi Bassi <sup>*</sup> <sup>**</sup> | 28 giugno | 1996 | 28 luglio | 1996 |
 | Aruba | 23 luglio | 2014 | 23 luglio | 2014 |
 | Curaçao<sup>*</sup> | 13 febbraio | 2009 | 13 febbraio | 2009 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)<sup>*</sup> | 13 febbraio | 2009 | 13 febbraio | 2009 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba)<sup>*</sup> | 13 febbraio | 2009 | 13 febbraio | 2009 |
 | Sint Maarten<sup>*</sup> | 13 febbraio | 2009 | 13 febbraio | 2009 |
 | Pakistan<sup>*</sup> | 26 febbraio | 1997 | 28 marzo | 1997 |
 | Palau<sup>*</sup> | 30 settembre | 1996 A | 30 ottobre | 1996 |
@@ -4279,13 +4273,14 @@ Campo d’applicazione il 6 luglio 2020
 | Isole Falkland e dipendenze Sud<br> e isole Sandwich del Sud) | 25 luglio | 1997 | 24 agosto | 1997 |
 | Jersey | 25 luglio | 1997 | 24 agosto | 1997 |
 | Montserrat | 25 luglio | 1997 | 24 agosto | 1997 |
-| Pitcairn, Isole (Ducie, Oeno, Henderson e Pitcairn) | 25 luglio | 1997 | 24 agosto | 1997 |
+| Pitcairn, Isole (Ducie, Oeno, <br> Henderson e Pitcairn) | 25 luglio | 1997 | 24 agosto | 1997 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 25 luglio | 1997 | 24 agosto | 1997 |
 | Territorio Antartico Britannico | 25 luglio | 1997 | 24 agosto | 1997 |
-| Territorio Britannico dell’Oceano Indiano | 25 luglio | 1997 | 24 agosto | 1997 |
+| Territorio Britannico <br> dell’Oceano Indiano | 25 luglio | 1997 | 24 agosto | 1997 |
 | Turks e Caicos, Isole | 25 luglio | 1997 | 24 agosto | 1997 |
 | Vergini Britanniche, Isole | 25 luglio | 1997 | 24 agosto | 1997 |
 | Romania<sup>*</sup> | 17 dicembre | 1996 | 16 gennaio | 1997 |
+| Ruanda | 18 maggio | 2023 | 17 giugno | 2023 |
 | Russia<sup>* **</sup> | 12 marzo | 1997 | 11 aprile | 1997 |
 | Saint Kitts e Nevis | 7 gennaio | 1993 | 16 novembre | 1994 |
 | Saint Vincent e Grenadine<sup>*</sup> | 1° ottobre | 1993 | 16 novembre | 1994 |
@@ -4327,7 +4322,7 @@ Campo d’applicazione il 6 luglio 2020
 | Zambia | 7 marzo | 1983 | 16 novembre | 1994 |
 | Zimbabwe | 24 febbraio | 1993 | 16 novembre | 1994 |
 | * Riserve e dichiarazioni. |  |  |  |  |
-| ** Obiezioni.<br>Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| ** Obiezioni.<br>Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
