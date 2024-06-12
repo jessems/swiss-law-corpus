@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "230.100"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/230.100/versions/3825/show_as_json"
+version: "2024-06-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/230.100/versions/6303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3481"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs
 
-Vom 22. Juni 1891 (Stand 1. Juli 2016)
+Vom 22. Juni 1891 (Stand 13. Juni 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt
 
@@ -27,9 +27,7 @@ hat zur Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11
 
 ###### § 2 \*
 
-###### § 3
-
-<sup>1</sup> In den Landgemeinden können die Gemeinderäte bei Pfändungen, Konkursen und Versteigerungen als Gehilfen des Betreibungs- und Konkursamtes verwendet werden.
+###### § 3 \* …
 
 ###### § 4 \*
 
@@ -59,11 +57,7 @@ hat zur Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11
 
 ###### § 10 \*
 
-###### § 11 \*
-
-<sup>1</sup> Für das Nachlassverfahren (BG Art. 293–332) ist das Dreiergericht als einzige Instanz zuständig.
-
-<sup>2</sup> Für Begehren betreffend eine einvernehmliche private Schuldenbereinigung gemäss Art. 333 ff. des Bundesgesetzes ist der Einzelrichter als einzige Instanz zuständig.
+###### § 11 \* …
 
 ###### § 12
 
@@ -166,6 +160,10 @@ hat zur Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11
 
 ###### § 45 [^17]
 
+###### § 45a \*
+
+<sup>1</sup> Nach Inkrafttreten der Aufhebung von § 11 werden hängige Nachlassverfahren, einschliesslich Begehren betreffend einvernehmliche private Schuldenbereinigung, nach neuem Recht weitergeführt.
+
 ###### § 46
 
 <sup>1</sup> Dieses Gesetz tritt mit dem 1. Januar 1892 in Kraft.
@@ -218,6 +216,9 @@ KB 04.07.1891
 | 13.10.2010 | 01.01.2011 | § 15 | aufgehoben | - |
 | 03.06.2015 | 01.07.2016 | § 5 Abs. 3 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 6 Abs. 1 | geändert | KB 06.06.2015 |
+| 10.04.2024 | 13.06.2024 | § 3 | aufgehoben | KB 13.04.2024 |
+| 10.04.2024 | 13.06.2024 | § 11 | aufgehoben | KB 13.04.2024 |
+| 10.04.2024 | 13.06.2024 | § 45a | eingefügt | KB 13.04.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -225,6 +226,7 @@ KB 04.07.1891
 |---|---|---|---|---|
 | Erlass | 22.06.1891 | 01.01.1892 | Erstfassung | KB 04.07.1891 |
 | § 2 | 18.09.1996 | 01.01.1997 | aufgehoben | - |
+| § 3 | 10.04.2024 | 13.06.2024 | aufgehoben | KB 13.04.2024 |
 | § 4 | 18.09.1996 | 01.01.1997 | aufgehoben | - |
 | § 5 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
 | § 5 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
@@ -237,6 +239,7 @@ KB 04.07.1891
 | § 9 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
 | § 10 | 08.02.1995 | 01.06.1995 | aufgehoben | - |
 | § 11 | 18.09.1996 | 01.01.1997 | totalrevidiert | - |
+| § 11 | 10.04.2024 | 13.06.2024 | aufgehoben | KB 13.04.2024 |
 | § 13 | 27.06.1895 | *keine Angabe* | aufgehoben | - |
 | § 14 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
 | § 15 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
@@ -259,6 +262,7 @@ KB 04.07.1891
 | § 39 | 10.06.1915 | *keine Angabe* | aufgehoben | - |
 | § 40 | 10.06.1915 | *keine Angabe* | aufgehoben | - |
 | § 41 | 10.06.1915 | *keine Angabe* | aufgehoben | - |
+| § 45a | 10.04.2024 | 13.06.2024 | eingefügt | KB 13.04.2024 |
 
 [^1]: SR 281.1.
 [^2]: § 16: Dieses Gesetz ist aufgehoben.
