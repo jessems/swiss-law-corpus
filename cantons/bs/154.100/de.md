@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.100"
 title: "Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.100/versions/5567/show_as_json"
+version: "2024-06-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.100/versions/6304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 3. Juni 2015 (Stand 1. Januar 2021)
+Vom 3. Juni 2015 (Stand 13. Juni 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -809,7 +809,7 @@ beschliesst:
 
 ###### § 75
 
-<sup>1</sup> Das Strafgericht besteht aus sieben Präsidentinnen oder Präsidenten mit je einem Pensum von 100 Stellenprozent, zwei Präsidentinnen oder Präsidenten mit je einem Pensum von 50 Stellenprozent und einer Präsidentin oder einem Präsidenten mit einem Pensum von 85 Stellenprozent sowie aus mindestens 30 Richterinnen und Richtern.
+<sup>1</sup> Das Strafgericht besteht aus sieben Präsidentinnen oder Präsidenten mit je einem Pensum von 100 Stellenprozent, drei Präsidentinnen oder Präsidenten mit je einem Pensum von 50 Stellenprozent, einer Präsidentin oder einem Präsidenten mit einem Pensum von 85 Stellenprozent und einer Präsidentin oder einem Präsidenten mit einem Pensum von 80 Stellenprozent sowie aus mindestens 30 Richterinnen und Richtern. \*
 
 ### 3.1.2. Jugendgericht
 
@@ -1151,6 +1151,7 @@ KB 06.06.2015
 | 03.06.2015 | 01.07.2016 | Erlass | Erstfassung | KB 06.06.2015 |
 | 18.09.2019 | 01.01.2021 | § 3 Abs. 2 | eingefügt | KB 19.10.2019 |
 | 16.10.2019 | 23.12.2019 | § 87 Abs. 1 | geändert | KB 23.10.2019 |
+| 10.04.2024 | 13.06.2024 | § 75 Abs. 1 | geändert | KB 13.04.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1158,6 +1159,7 @@ KB 06.06.2015
 |---|---|---|---|---|
 | Erlass | 03.06.2015 | 01.07.2016 | Erstfassung | KB 06.06.2015 |
 | § 3 Abs. 2 | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
+| § 75 Abs. 1 | 10.04.2024 | 13.06.2024 | geändert | KB 13.04.2024 |
 | § 87 Abs. 1 | 16.10.2019 | 23.12.2019 | geändert | KB 23.10.2019 |
 
 [^1]: SG 111.100.
