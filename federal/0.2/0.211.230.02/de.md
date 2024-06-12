@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20200903/de/xml/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20200903-de-xml-2.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20240613/de/xml/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20240613-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 3. September 2020)
+(Stand am 13. Juni 2024)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -406,7 +406,7 @@ Die folgenden Spalten sollen so ausführlich wie möglich ausgefüllt werden.
 |  | Telefonnummer |  |  |  |
 | b) | Vorschläge, wie die Rückgabe des Kindes <br>durchgeführt werden soll |  |  |  |
 | VIII. | Sonstige Bemerkungen |  |  |  |
-| IX. | Verzeichnis der beigefügten Schriftstücke**[^3]** |  |  |  |
+| IX. | Verzeichnis der beigefügten Schriftstücke[^3] |  |  |  |
 |  |  | Datum |  |  |
 |  |  | Ort |  |  |
 |  |  | Unterschrift und/oder Siegel der ersuchenden zentralen Behörde oder <br>des Antragstellers |  |  |
@@ -415,11 +415,11 @@ Die folgenden Spalten sollen so ausführlich wie möglich ausgefüllt werden.
 
 **Schweiz**
 
-Bundesamt für Justiz <br>Fachbereich Internationales Privatrecht <br>Bundesrain 20 <br>CH-3003 BERN <br>Tel.: Sekretariat: +41 58 463 88 64 <br>Fax: +41 58 462 78 64 <br>E-Mail: kindesschutz@bj.admin.ch <br>URL: http://www.ofj.admin.ch/ (for child abduction, see: http://www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_kindesentfuehrung.html <br>(Kommunikationssprache: deutsch, französisch, englisch, italienisch und spanisch)
+Bundesamt für Justiz <br>Fachbereich Internationales Privatrecht <br>Bundesrain 20 <br>CH-3003 BERN <br>Tel.: Sekretariat: +41 58 463 88 64 <br>Fax: +41 58 462 78 64 <br>E-Mail: kindesschutz@bj.admin.ch <br>URL: http://www.ofj.admin.ch/ (for child abduction, see: www.bj.a d min.ch/en/international-child-abduction-exercise-of-rights-of-access <br>(Kommunikationssprache: deutsch, französisch, englisch, italienisch und spanisch)
 
-Geltungsbereich am 3. September 2020
+Geltungsbereich am 13. Juni 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien* <sup>a</sup> | 4. Mai | 2007 B | 1. Januar | 2012 |
 | Andorra* <sup>a</sup> | 6. April | 2011 B | 1. Januar | 2012 |
@@ -462,6 +462,7 @@ Geltungsbereich am 3. September 2020
 | Jamaika* <sup>a</sup> | 24. Februar | 2017 B | 1. August | 2018 |
 | Japan* | 24. Januar | 2014 | 1. April | 2014 |
 | Kanada* | 2. Juni | 1983 | 1. Dezember | 1983 |
+| Kap Verde <sup>a</sup> | 4. Oktober | 2022 B | 1. Dezember | 2023 |
 | Kasachstan* <sup>a</sup> | 3. Juni | 2013 B | 1. Juni | 2016 |
 | Kolumbien <sup>a</sup> | 13. Dezember | 1995 B | 1. Mai | 1997 |
 | Korea (Süd-) <sup>a</sup> | 13. Dezember | 2012 B | 1. Juni | 2015 |
@@ -480,6 +481,7 @@ Geltungsbereich am 3. September 2020
 | Neuseeland* <sup>a</sup> | 31. Mai | 1991 B | 1. September | 1992 |
 | Nicaragua <sup>a</sup> | 14. Dezember | 2000 B | 1. April | 2008 |
 | Niederlande* | 12. Juni | 1990 | 1. September | 1990 |
+| Curaçao | 27. November | 2023 | 1. Februar | 2024 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 18. Oktober | 2010 | 1. Januar | 2011 |
 | Nordmazedonien | 23. September | 1993 N | 1. Dezember | 1991 |
 | Norwegen* | 9. Januar | 1989 | 1. April | 1989 |
@@ -487,6 +489,7 @@ Geltungsbereich am 3. September 2020
 | Panama* <sup>a</sup> | 2. Februar | 1994 B | 1. Oktober | 1994 |
 | Paraguay <sup>a</sup> | 13. Mai | 1998 B | 1. November | 2003 |
 | Peru <sup>a</sup> | 28. Mai | 2001 B | 1. August | 2001 |
+| Philippinen* <sup>a</sup> | 16. März | 2016 B | 1. September | 2023 |
 | Polen* <sup>a</sup> | 10. August | 1992 B | 1. Oktober | 1994 |
 | Portugal* | 29. September | 1983 | 1. Dezember | 1983 |
 | Rumänien <sup>a</sup> | 20. November | 1992 B | 1. Oktober | 1994 |
@@ -525,9 +528,9 @@ Geltungsbereich am 3. September 2020
 | Kaimaninseln | 8. Mai | 1998 | 1. August | 1998 |
 | Montserrat | 10. Dezember | 1998 | 1. März | 1999 |
 | Zypern <sup>a</sup> | 4. November | 1994 B | 1. Mai | 1997 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: www.hcch.net > de > instruments > conventions > 28 eingesehen oder bei der <br>Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben. Eine Übersicht der Vertragsbeziehungen zwischen den einzelnen Vertragsstaaten können auf der Internetseite der Haager Konferenz bezogen werden <br>http://hcch.net > de > instruments > conventions > 28 > Annahme der Beitritte |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf der Internetseite des Ministeriums für Auswärtige Angelegenheiten des Königreichs der Niederlande: https://treatydatabase.overheid.nl/en/Treaty/Details/000692.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben. Eine Übersicht der Vertragsbeziehungen zwischen den einzelnen Vertragsstaaten können auf der Internetseite der Haager Konferenz bezogen werden: <br> https://treatydatabase.overheid.nl/en/Treaty/Details/000692.html . |  |  |  |  |
 
 [^1]: Art. 1 Bst. b des BB vom 21. Juni 1983 (AS 1983 1680).
 [^2]: SR 0.211.231.01
 [^3]: Z. B. beglaubigte Ausfertigung einer für die Sache erheblichen Entscheidung oder Vereinbarung über das Sorgerecht oder das Besuchsrecht; Bescheinigung oder eidesstattliche Erklärung (Affidavit) über das anzuwendende Recht; Auskunft über die soziale Lage des Kindes; Vollmacht für die zentrale Behörde, für den Antragsteller tätig zu werden.
-[^4]: AS 2009 5375. Das französische und englische Verzeichnis der Zentralen Behörden der andern Vertragsstaaten können auf der Internet-Seite der Haager Konferenz: http://www.hcch.net/index_de.php?act=conventions.authorities&cid=24 eingesehen werden.
+[^4]: AS 2009 5375. Das englische Verzeichnis der Zentralen Behörden der andern Vertragsstaaten kann eingesehen werden: https://treatydatabase.overheid.nl/en/Treaty/Details/000692.html .
