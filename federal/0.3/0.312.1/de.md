@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2023-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20230921/de/xml/fedlex-data-admin-ch-eli-cc-2002-586-20230921-de-xml-3.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20240613/de/xml/fedlex-data-admin-ch-eli-cc-2002-586-20240613-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Römer Statut <br>des Internationalen Strafgerichtshofs<sup>[^1]</sup> <sup>[^2]
 
 Abgeschlossen in Rom am 17. Juli 1998 <br>Von der Bundesversammlung genehmigt am 22. Juni 2001[^3] <br>Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001 <br>In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 21. September 2023)
+(Stand am 13. Juni 2024)
 
 *Präambel*
 
@@ -624,7 +624,8 @@ Der Präsident sowie der Erste und der Zweite Vizepräsident bilden das Präsidi
 <sup>1.</sup> Nach der Wahl der Richter bildet der Gerichtshof so bald wie möglich die in Artikel 34 Buchstabe b genannten Abteilungen. Die Berufungsabteilung setzt sich aus dem Präsidenten und vier weiteren Richtern, die Hauptverfahrensabteilung aus mindestens sechs Richtern und die Vorverfahrensabteilung aus mindestens sechs Richtern zusammen. Die Zuteilung der Richter zu den Abteilungen richtet sich nach der Art der von jeder Abteilung wahrzunehmenden Aufgaben sowie nach der Befähigung und der Erfahrung der in den Gerichtshof gewählten Richter, sodass in jeder Abteilung eine angemessene Mischung von Fachwissen auf dem Gebiet des Straf- und des Strafverfahrensrechts sowie des Völkerrechts vorhanden ist. Die Hauptverfahrensabteilung und die Vorverfahrensabteilung sollen überwiegend aus Richtern mit Erfahrung auf dem Gebiet der Verhandlung von Strafsachen bestehen.
 
 - 2. a) Die richterlichen Aufgaben des Gerichtshofs werden in jeder Abteilung von Kammern wahrgenommen.
-- b) i) Die Berufungskammer setzt sich aus allen Richtern der Berufungsabteilung zusammen;
+- b) Unbeschadet der in Verfahrens- und Beweisordnung vorgesehenen Ersetzung eines Richters gilt Folgendes:[^37]
+- i) Die Berufungskammer setzt sich aus allen Richtern der Berufungsabteilung zusammen;
   - ii) die Aufgaben der Hauptverfahrenskammer werden von drei Richtern der Hauptverfahrensabteilung wahrgenommen;
   - iii) die Aufgaben der Vorverfahrenskammer werden entweder von drei Richtern der Vorverfahrensabteilung oder in Übereinstimmung mit diesem Statut sowie mit der Verfahrens- und Beweisordnung von einem einzelnen Richter dieser Abteilung wahrgenommen;
 - c) dieser Absatz schliesst die gleichzeitige Bildung von mehr als einer Hauptverfahrenskammer oder Vorverfahrenskammer nicht aus, wenn die wirksame Erledigung der beim Gerichtshof anfallenden Arbeit dies verlangt.
@@ -792,7 +793,7 @@ Stellt der Ankläger fest, dass es für die Verfahrenseinleitung keine hinreiche
 
 <sup>2.</sup> Gelangt der Ankläger nach den Ermittlungen zu dem Schluss, dass es für eine Strafverfolgung keine hinreichende Grundlage gibt, weil
 
-- a) keine hinreichende rechtliche oder sachliche Grundlage für die Beantragung eines Haftbefehls oder einer Vorladung[^37] nach Artikel 58 besteht,
+- a) keine hinreichende rechtliche oder sachliche Grundlage für die Beantragung eines Haftbefehls oder einer Vorladung[^38] nach Artikel 58 besteht,
 - b) die Sache nach Artikel 17 unzulässig ist oder
 - c) eine Strafverfolgung unter Berücksichtigung aller Umstände, einschliesslich der Schwere des Verbrechens, der Interessen der Opfer, des Alters oder der Gebrechlichkeit des angeblichen Täters sowie seiner Rolle bei dem angeblichen Verbrechen, nicht im Interesse der Gerechtigkeit liegt,
 
@@ -821,7 +822,7 @@ Der Ankläger kann Ermittlungen im Hoheitsgebiet eines Staates durchführen:
 <sup>3.</sup> Der Ankläger kann
 
 - a) Beweismittel sammeln und prüfen,
-- b) die Anwesenheit von Personen, gegen die ermittelt wird, von Opfern und von Zeugen verlangen und diese einvernehmen[^38],
+- b) die Anwesenheit von Personen, gegen die ermittelt wird, von Opfern und von Zeugen verlangen und diese einvernehmen[^39],
 - c) einen Staat oder eine zwischenstaatliche Organisation oder Stelle entsprechend ihrer jeweiligen Zuständigkeit beziehungsweise ihrem Mandat um Zusammenarbeit ersuchen,
 - d) alle diesem Statut nicht entgegenstehenden Abmachungen und Übereinkünfte eingehen, die notwendig sind, um einem Staat, einer zwischenstaatlichen Organisation oder einer Person die Zusammenarbeit zu erleichtern,
 - e) einwilligen, in keiner Phase des Verfahrens Dokumente oder Informationen offen zu legen, die er unter der Bedingung der Vertraulichkeit und ausschliesslich zum Zweck der Erlangung neuer Beweismittel erhält, sofern nicht der Informant sein Einverständnis erklärt, und
@@ -833,23 +834,23 @@ Der Ankläger kann Ermittlungen im Hoheitsgebiet eines Staates durchführen:
 
 - a) darf eine Person nicht gezwungen werden, sich selbst zu belasten oder sich schuldig zu bekennen;
 - b) darf eine Person nicht Zwang, Nötigung oder Drohung, Folter oder einer anderen Form grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden;
-- c) werden einer Person, deren Einvernahme[^39] in einer Sprache erfolgt, die sie nicht vollständig versteht und spricht, unentgeltlich ein sachkundiger Dolmetscher und die Übersetzungen zur Verfügung gestellt, die erforderlich sind, um dem Gebot der Fairness Genüge zu tun, und
+- c) werden einer Person, deren Einvernahme[^40] in einer Sprache erfolgt, die sie nicht vollständig versteht und spricht, unentgeltlich ein sachkundiger Dolmetscher und die Übersetzungen zur Verfügung gestellt, die erforderlich sind, um dem Gebot der Fairness Genüge zu tun, und
 - d) darf eine Person nicht willkürlich festgenommen oder in Haft gehalten werden und darf einer Person die Freiheit nur aus Gründen und in Übereinstimmung mit Verfahren entzogen werden, die in diesem Statut vorgesehen sind.
 
 <sup>2.</sup>
 
-Bestehen Verdachtsgründe, dass eine Person ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen begangen hat, und steht ihre Einvernahme[^40] entweder durch den Ankläger oder durch einzelstaatliche Behörden entsprechend einem Ersuchen nach Teil 9 unmittelbar bevor, so hat sie ausserdem folgende Rechte, über die sie vor der Einvernahme[^41] zu belehren ist:
+Bestehen Verdachtsgründe, dass eine Person ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen begangen hat, und steht ihre Einvernahme[^41] entweder durch den Ankläger oder durch einzelstaatliche Behörden entsprechend einem Ersuchen nach Teil 9 unmittelbar bevor, so hat sie ausserdem folgende Rechte, über die sie vor der Einvernahme[^42] zu belehren ist:
 
-- a) das Recht, vor der Einvernahme[^42] darüber belehrt zu werden, dass Verdachtsgründe bestehen, wonach sie ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen begangen hat;
+- a) das Recht, vor der Einvernahme[^43] darüber belehrt zu werden, dass Verdachtsgründe bestehen, wonach sie ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen begangen hat;
 - b) das Recht, zu schweigen, ohne dass dieses Schweigen bei der Feststellung von Schuld oder Unschuld in Betracht gezogen wird;
 - c) das Recht, sich durch einen Verteidiger ihrer Wahl verteidigen zu lassen oder, falls sie keinen Verteidiger hat, auf Bestellung eines Verteidigers, wenn dies im Interesse der Rechtspflege erforderlich ist; fehlen ihr die Mittel zur Bezahlung eines Verteidigers, so ist ihr in einem solchen Fall ein Verteidiger unentgeltlich zu bestellen, und
-- d) das Recht, in Anwesenheit eines Rechtsbeistands einvernommen[^43] zu werden, sofern sie nicht freiwillig auf ihr Recht auf Rechtsbeistand verzichtet hat.
+- d) das Recht, in Anwesenheit eines Rechtsbeistands einvernommen[^44] zu werden, sofern sie nicht freiwillig auf ihr Recht auf Rechtsbeistand verzichtet hat.
 
 ###### Art. 56 Rolle der Vorverfahrenskammer bei einer einmaligen Gelegenheit <br>zu Ermittlungsmassnahmen
 
 - 1. a) Ist der Ankläger der Auffassung, dass Ermittlungen eine einmalige Gelegenheit darstellen, mündliche oder schriftliche Zeugenaussagen zu erhalten oder Beweismittel zu prüfen, zu sammeln oder auf ihre Beweiskraft zu untersuchen, die für die Zwecke einer Verhandlung später möglicherweise nicht mehr verfügbar sein werden, so unterrichtet er die Vorverfahrenskammer dahingehend.
 - b) In diesem Fall kann die Vorverfahrenskammer auf Antrag des Anklägers die notwendigen Massnahmen ergreifen, um die Wirksamkeit und Ordnungsmässigkeit des Verfahrens zu gewährleisten und insbesondere die Rechte der Verteidigung zu wahren.
-- c) Sofern die Vorverfahrenskammer nichts anderes anordnet, stellt der Ankläger der festgenommenen oder der nach Vorladung[^44] im Zusammenhang mit den unter Buchstabe a genannten Ermittlungen erschienenen Person die sachdienlichen Informationen zur Verfügung, damit sie in der Angelegenheit gehört werden kann.
+- c) Sofern die Vorverfahrenskammer nichts anderes anordnet, stellt der Ankläger der festgenommenen oder der nach Vorladung[^45] im Zusammenhang mit den unter Buchstabe a genannten Ermittlungen erschienenen Person die sachdienlichen Informationen zur Verfügung, damit sie in der Angelegenheit gehört werden kann.
 
 <sup>2.</sup>
 
@@ -858,8 +859,8 @@ Die in Absatz 1 Buchstabe b genannten Massnahmen können Folgendes um-<br>fassen
 - a) die Abgabe von Empfehlungen oder Anordnungen betreffend die anzuwendenden Verfahren;
 - b) die Anordnung, ein Verfahrensprotokoll zu führen;
 - c) die Bestellung eines Sachverständigen zur Unterstützung;
-- d) die Ermächtigung des Rechtsbeistands einer festgenommenen oder einer nach Vorladung[^45] vor dem Gerichtshof erschienenen Person zur Teilnahme oder, falls eine Festnahme noch nicht erfolgt ist, die Person noch nicht erschienen ist oder kein Rechtsbeistand benannt wurde, die Bestellung eines anderen Rechtsbeistands, der die Interessen der Verteidigung wahrnimmt und vertritt;
-- e) die Benennung eines ihrer Mitglieder oder erforderlichenfalls eines anderen verfügbaren Richters der Vorverfahrensabteilung oder der Hauptverfahrensabteilung, der hinsichtlich der Sammlung und Sicherung von Beweismitteln und der Einvernahme[^46] von Personen als Beobachter tätig wird und Empfehlungen abgibt oder Anordnungen erlässt;
+- d) die Ermächtigung des Rechtsbeistands einer festgenommenen oder einer nach Vorladung[^46] vor dem Gerichtshof erschienenen Person zur Teilnahme oder, falls eine Festnahme noch nicht erfolgt ist, die Person noch nicht erschienen ist oder kein Rechtsbeistand benannt wurde, die Bestellung eines anderen Rechtsbeistands, der die Interessen der Verteidigung wahrnimmt und vertritt;
+- e) die Benennung eines ihrer Mitglieder oder erforderlichenfalls eines anderen verfügbaren Richters der Vorverfahrensabteilung oder der Hauptverfahrensabteilung, der hinsichtlich der Sammlung und Sicherung von Beweismitteln und der Einvernahme[^47] von Personen als Beobachter tätig wird und Empfehlungen abgibt oder Anordnungen erlässt;
 - f) das Ergreifen etwaiger anderer zur Sammlung oder Sicherung von Beweismitteln erforderlicher Massnahmen.
 - 3. a) Hat der Ankläger keine Massnahmen nach diesem Artikel beantragt, ist die Vorverfahrenskammer jedoch der Auffassung, dass es solcher Massnahmen bedarf, um Beweismittel zu sichern, die sie für die Verteidigung im Hauptverfahren als wesentlich erachtet, so konsultiert sie den Ankläger bezüglich der Frage, ob er diese Massnahmen aus gutem Grund nicht beantragt hat. Gelangt die Vorverfahrenskammer auf Grund der Konsultation zu dem Schluss, dass die Nichtbeantragung dieser Massnahmen durch den Ankläger nicht gerechtfertigt ist, so kann die Vorverfahrenskammer diese Massnahmen aus eigener Initiative ergreifen.
 - b) Der Ankläger kann gegen die Entscheidung der Vorverfahrenskammer, nach diesem Absatz aus eigener Initiative tätig zu werden, Beschwerde einlegen. Über die Beschwerde wird beschleunigt verhandelt.
@@ -876,12 +877,12 @@ Die in Absatz 1 Buchstabe b genannten Massnahmen können Folgendes um-<br>fassen
 <sup>3.</sup> Neben ihren anderen Aufgaben auf Grund dieses Statuts kann die Vorverfahrenskammer
 
 - a) auf Antrag des Anklägers die für die Zwecke der Ermittlungen erforderlichen Anordnungen und Befehle erlassen;
-- b) auf Antrag einer festgenommenen oder einer auf Grund einer Vorladung[^47] nach Artikel 58 erschienenen Person die notwendigen Anordnungen erlassen, einschliesslich der in Artikel 56 beschriebenen Massnahmen, und sich um die notwendige Zusammenarbeit nach Teil 9 bemühen, um ihr bei der Vorbereitung ihrer Verteidigung behilflich zu sein;
-- c) erforderlichenfalls für den Schutz von Opfern und Zeugen und die Wahrung ihrer Privatsphäre, die Sicherung von Beweismitteln, den Schutz der festgenommenen oder auf Grund einer Vorladung[^48] erschienenen Personen sowie den Schutz von Informationen, welche die nationale Sicherheit betreffen, Sorge tragen;
+- b) auf Antrag einer festgenommenen oder einer auf Grund einer Vorladung[^48] nach Artikel 58 erschienenen Person die notwendigen Anordnungen erlassen, einschliesslich der in Artikel 56 beschriebenen Massnahmen, und sich um die notwendige Zusammenarbeit nach Teil 9 bemühen, um ihr bei der Vorbereitung ihrer Verteidigung behilflich zu sein;
+- c) erforderlichenfalls für den Schutz von Opfern und Zeugen und die Wahrung ihrer Privatsphäre, die Sicherung von Beweismitteln, den Schutz der festgenommenen oder auf Grund einer Vorladung[^49] erschienenen Personen sowie den Schutz von Informationen, welche die nationale Sicherheit betreffen, Sorge tragen;
 - d) den Ankläger ermächtigen, bestimmte Ermittlungsmassnahmen im Hoheitsgebiet eines Vertragsstaats vorzunehmen, ohne sich der Zusammenarbeit dieses Staates nach Teil 9 versichert zu haben, wenn die Vorverfahrenskammer, nach Möglichkeit unter Berücksichtigung der Auffassungen des betreffenden Staates, in dieser Sache entschieden hat, dass der Staat eindeutig nicht in der Lage ist, ein Ersuchen um Zusammenarbeit nach Teil 9 zu erledigen, weil keine zuständige Behörde beziehungsweise kein zuständiger Teil seines Justizsystems für die Erledigung eines solchen Ersuchens zur Verfügung steht;
-- e) die Staaten nach Artikel 93 Absatz 1 Buchstabe k um ihre Zusammenarbeit im Hinblick auf vorsorgliche Massnahmen für die Zwecke der Einziehung ersuchen, insbesondere zum letztendlichen Nutzen der Opfer, wenn nach Artikel 58 ein Haftbefehl oder eine Vorladung[^49] ergangen ist und unter gebührender Berücksichtigung der Beweiskraft der Beweismittel und der Rechte der betroffenen Parteien, wie in diesem Statut und der Verfahrens- und Beweisordnung vorgesehen.
+- e) die Staaten nach Artikel 93 Absatz 1 Buchstabe k um ihre Zusammenarbeit im Hinblick auf vorsorgliche Massnahmen für die Zwecke der Einziehung ersuchen, insbesondere zum letztendlichen Nutzen der Opfer, wenn nach Artikel 58 ein Haftbefehl oder eine Vorladung[^50] ergangen ist und unter gebührender Berücksichtigung der Beweiskraft der Beweismittel und der Rechte der betroffenen Parteien, wie in diesem Statut und der Verfahrens- und Beweisordnung vorgesehen.
 
-###### Art. 58 Erlass eines Haftbefehls oder einer Vorladung[^50] durch die <br>Vorverfahrenskammer
+###### Art. 58 Erlass eines Haftbefehls oder einer Vorladung[^51] durch die <br>Vorverfahrenskammer
 
 <sup>1.</sup> Jederzeit nach Einleitung der Ermittlungen erlässt die Vorverfahrenskammer auf Antrag des Anklägers einen Haftbefehl gegen eine Person, wenn sie nach Prüfung des Antrags und der Beweismittel oder anderer vom Ankläger beigebrachter Informationen zu der Überzeugung gelangt ist,
 
@@ -911,14 +912,14 @@ Die in Absatz 1 Buchstabe b genannten Massnahmen können Folgendes um-<br>fassen
 
 <sup>6.</sup> Der Ankläger kann bei der Vorverfahrenskammer die Änderung des Haftbefehls durch Änderung der darin aufgeführten Verbrechen oder Aufnahme zusätzlicher Verbrechen beantragen. Die Vorverfahrenskammer ändert den Haftbefehl entsprechend, wenn ihrer Überzeugung nach begründeter Verdacht besteht, dass die Person diese anderen oder zusätzlichen Verbrechen begangen hat.
 
-<sup>7.</sup> An Stelle eines Haftbefehls kann der Ankläger beantragen, dass die Vorverfahrenskammer die Person vorlädt[^51]. Besteht nach Überzeugung der Vorverfahrenskammer begründeter Verdacht, dass die Person das ihr zur Last gelegte Verbrechen begangen hat und dass eine Vorladung[^52] ausreicht, um ihr Erscheinen vor dem Gerichtshof sicherzustellen, so erlässt sie die Vorladung[^53], mit der freiheitsbeschränkende Bedingungen (ausser Freiheitsentzug) verknüpft sein können, wenn das einzelstaatliche Recht dies vorsieht. Die Vorladung[^54] enthält
+<sup>7.</sup> An Stelle eines Haftbefehls kann der Ankläger beantragen, dass die Vorverfahrenskammer die Person vorlädt[^52]. Besteht nach Überzeugung der Vorverfahrenskammer begründeter Verdacht, dass die Person das ihr zur Last gelegte Verbrechen begangen hat und dass eine Vorladung[^53] ausreicht, um ihr Erscheinen vor dem Gerichtshof sicherzustellen, so erlässt sie die Vorladung[^54], mit der freiheitsbeschränkende Bedingungen (ausser Freiheitsentzug) verknüpft sein können, wenn das einzelstaatliche Recht dies vorsieht. Die Vorladung[^55] enthält
 
 - a) den Namen der Person und alle anderen sachdienlichen Angaben zu ihrer Identifizierung,
 - b) den Termin, an dem die Person zu erscheinen hat,
 - c) eine konkrete Bezugnahme auf die der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechen, welche die Person begangen haben soll, und
 - d) eine knappe Darstellung des Sachverhalts, der angeblich die Tatbestandsmerkmale des Verbrechens erfüllt.
 
-Die Vorladung[^55] ist der Person zuzustellen.
+Die Vorladung[^56] ist der Person zuzustellen.
 
 ###### Art. 59 Festnahmeverfahren im Gewahrsamsstaat
 
@@ -942,47 +943,47 @@ Die Vorladung[^55] ist der Person zuzustellen.
 
 ###### Art. 60 Einleitende Verfahrensschritte vor dem Gerichtshof
 
-<sup>1.</sup> Nach Überstellung einer Person an den Gerichtshof oder ihrem freiwilligen oder auf Grund einer Vorladung[^56] erfolgten Erscheinen vor dem Gerichtshof überzeugt sich die Vorverfahrenskammer davon, dass die Person über die ihr zur Last gelegten Verbrechen sowie über ihre Rechte auf Grund dieses Statuts belehrt worden ist, einschliesslich des Rechts, ihre vorläufige Haftentlassung bis zum Hauptverfahren zu beantragen.
+<sup>1.</sup> Nach Überstellung einer Person an den Gerichtshof oder ihrem freiwilligen oder auf Grund einer Vorladung[^57] erfolgten Erscheinen vor dem Gerichtshof überzeugt sich die Vorverfahrenskammer davon, dass die Person über die ihr zur Last gelegten Verbrechen sowie über ihre Rechte auf Grund dieses Statuts belehrt worden ist, einschliesslich des Rechts, ihre vorläufige Haftentlassung bis zum Hauptverfahren zu beantragen.
 
-<sup>2.</sup> Eine Person, gegen die ein Haftbefehl ergangen ist, kann ihre vorläufige Haftentlassung bis zum Hauptverfahren beantragen. Liegen nach Überzeugung der Vorverfahrenskammer die in Artikel 58 Absatz 1 genannten Voraussetzungen vor, so bleibt die Person weiterhin in Haft. Andernfalls wird sie mit oder ohne Auflagen[^57] auf freien Fuss gesetzt.
+<sup>2.</sup> Eine Person, gegen die ein Haftbefehl ergangen ist, kann ihre vorläufige Haftentlassung bis zum Hauptverfahren beantragen. Liegen nach Überzeugung der Vorverfahrenskammer die in Artikel 58 Absatz 1 genannten Voraussetzungen vor, so bleibt die Person weiterhin in Haft. Andernfalls wird sie mit oder ohne Auflagen[^58] auf freien Fuss gesetzt.
 
-<sup>3.</sup> Die Vorverfahrenskammer überprüft regelmässig ihre Entscheidung über die Haftentlassung der Person oder die Aufrechterhaltung der Haft; sie kann dies jederzeit auf Antrag des Anklägers oder der Person tun. Nach dieser Überprüfung kann sie ihre Entscheidung über die Aufrechterhaltung der Haft, die Haftentlassung oder Auflagen[^58] für die Haftentlassung ändern, wenn sie überzeugt ist, dass veränderte Umstände dies erfordern.
+<sup>3.</sup> Die Vorverfahrenskammer überprüft regelmässig ihre Entscheidung über die Haftentlassung der Person oder die Aufrechterhaltung der Haft; sie kann dies jederzeit auf Antrag des Anklägers oder der Person tun. Nach dieser Überprüfung kann sie ihre Entscheidung über die Aufrechterhaltung der Haft, die Haftentlassung oder Auflagen[^59] für die Haftentlassung ändern, wenn sie überzeugt ist, dass veränderte Umstände dies erfordern.
 
-<sup>4.</sup> Die Vorverfahrenskammer stellt sicher, dass eine Person nicht wegen unentschuldbarer Verzögerungen seitens des Anklägers unangemessen lange in Untersuchungshaft gehalten wird. Tritt eine solche Verzögerung ein, so erwägt der Gerichtshof die Haftentlassung der Person mit oder ohne Auflagen[^59].
+<sup>4.</sup> Die Vorverfahrenskammer stellt sicher, dass eine Person nicht wegen unentschuldbarer Verzögerungen seitens des Anklägers unangemessen lange in Untersuchungshaft gehalten wird. Tritt eine solche Verzögerung ein, so erwägt der Gerichtshof die Haftentlassung der Person mit oder ohne Auflagen[^60].
 
 <sup>5.</sup> Bei Bedarf kann die Vorverfahrenskammer einen Haftbefehl erlassen, um die Anwesenheit einer auf freien Fuss gesetzten Person sicherzustellen.
 
 ###### Art. 61 Bestätigung der Anklage vor dem Hauptverfahren
 
-<sup>1.</sup> Vorbehaltlich des Absatzes 2 hält die Vorverfahrenskammer innerhalb einer angemessenen Frist nach Überstellung der Person oder ihrem freiwilligen Erscheinen vor dem Gerichtshof eine mündliche Verhandlung ab, um die Anklagepunkte zu bestätigen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen beabsichtigt. Die mündliche Verhandlung findet in Anwesenheit des Anklägers und des Angeschuldigten[^60] sowie seines Rechtsbeistands statt.
+<sup>1.</sup> Vorbehaltlich des Absatzes 2 hält die Vorverfahrenskammer innerhalb einer angemessenen Frist nach Überstellung der Person oder ihrem freiwilligen Erscheinen vor dem Gerichtshof eine mündliche Verhandlung ab, um die Anklagepunkte zu bestätigen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen beabsichtigt. Die mündliche Verhandlung findet in Anwesenheit des Anklägers und des Angeschuldigten[^61] sowie seines Rechtsbeistands statt.
 
-<sup>2.</sup> Die Vorverfahrenskammer kann auf Ersuchen des Anklägers oder aus eigener Initiative in Abwesenheit des Angeschuldigten[^61] eine mündliche Verhandlung abhalten, um die Anklagepunkte zu bestätigen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen beabsichtigt, wenn der Angeschuldigte[^62]
+<sup>2.</sup> Die Vorverfahrenskammer kann auf Ersuchen des Anklägers oder aus eigener Initiative in Abwesenheit des Angeschuldigten[^62] eine mündliche Verhandlung abhalten, um die Anklagepunkte zu bestätigen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen beabsichtigt, wenn der Angeschuldigte[^63]
 
 - a) auf sein Anwesenheitsrecht verzichtet hat oder
 - b) flüchtig oder unauffindbar ist und alle angemessenen Massnahmen ergriffen worden sind, um sein Erscheinen vor dem Gerichtshof sicherzustellen und ihn über die Anklagepunkte sowie über die bevorstehende Verhandlung betreffend deren Bestätigung zu unterrichten.
 
-In diesem Fall wird der Angeschuldigte[^63] durch einen Rechtsbeistand vertreten, wenn die Vorverfahrenskammer entscheidet, dass dies im Interesse der Rechtspflege liegt.
+In diesem Fall wird der Angeschuldigte[^64] durch einen Rechtsbeistand vertreten, wenn die Vorverfahrenskammer entscheidet, dass dies im Interesse der Rechtspflege liegt.
 
 <sup>3.</sup> Innerhalb einer angemessenen Frist vor der mündlichen Verhandlung
 
-- a) erhält der Angeschuldigte[^64] eine Abschrift des Schriftstücks, aus dem die Anklagepunkte hervorgehen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen beabsichtigt, und
-- b) wird der Angeschuldigte[^65] von den Beweismitteln in Kenntnis gesetzt, auf die sich der Ankläger bei der mündlichen Verhandlung zu stützen beabsichtigt.
+- a) erhält der Angeschuldigte[^65] eine Abschrift des Schriftstücks, aus dem die Anklagepunkte hervorgehen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen beabsichtigt, und
+- b) wird der Angeschuldigte[^66] von den Beweismitteln in Kenntnis gesetzt, auf die sich der Ankläger bei der mündlichen Verhandlung zu stützen beabsichtigt.
 
 Die Vorverfahrenskammer kann die Offenlegung von Informationen für die Zwecke der Verhandlung anordnen.
 
-<sup>4.</sup> Vor der mündlichen Verhandlung kann der Ankläger die Ermittlungen fortsetzen, und er kann Anklagepunkte ändern oder zurücknehmen. Der Angeschuldigte[^66] wird unter Wahrung einer angemessenen Frist vor der mündlichen Verhandlung von der Änderung oder Rücknahme von Anklagepunkten in Kenntnis gesetzt. Werden Anklagepunkte zurückgenommen, so teilt der Ankläger der Vorverfahrenskammer die Gründe dafür mit.
+<sup>4.</sup> Vor der mündlichen Verhandlung kann der Ankläger die Ermittlungen fortsetzen, und er kann Anklagepunkte ändern oder zurücknehmen. Der Angeschuldigte[^67] wird unter Wahrung einer angemessenen Frist vor der mündlichen Verhandlung von der Änderung oder Rücknahme von Anklagepunkten in Kenntnis gesetzt. Werden Anklagepunkte zurückgenommen, so teilt der Ankläger der Vorverfahrenskammer die Gründe dafür mit.
 
-<sup>5.</sup> Bei der mündlichen Verhandlung belegt der Ankläger jeden Anklagepunkt durch ausreichende Beweise, um den dringenden Verdacht zu begründen, dass der Angeschuldigte[^67] das ihm zur Last gelegte Verbrechen begangen hat. Der Ankläger kann sich auf schriftliche oder summarische Beweise stützen und ist nicht gehalten, die Zeugen aufzurufen, deren Aussage bei dem Verfahren erwartet wird.
+<sup>5.</sup> Bei der mündlichen Verhandlung belegt der Ankläger jeden Anklagepunkt durch ausreichende Beweise, um den dringenden Verdacht zu begründen, dass der Angeschuldigte[^68] das ihm zur Last gelegte Verbrechen begangen hat. Der Ankläger kann sich auf schriftliche oder summarische Beweise stützen und ist nicht gehalten, die Zeugen aufzurufen, deren Aussage bei dem Verfahren erwartet wird.
 
-<sup>6.</sup> Bei der Verhandlung kann der Angeschuldigte[^68]
+<sup>6.</sup> Bei der Verhandlung kann der Angeschuldigte[^69]
 
 - a) Einwendungen gegen die Anklagepunkte vorbringen,
 - b) die vom Ankläger beigebrachten Beweismittel anfechten und
 - c) Beweismittel beibringen.
 
-<sup>7.</sup> Die Vorverfahrenskammer stellt auf der Grundlage der mündlichen Verhandlung fest, ob ausreichende Beweise für den dringenden Verdacht vorliegen, dass der Angeschuldigte[^69] jedes der ihm zur Last gelegten Verbrechen begangen hat. Auf der Grundlage ihrer Feststellungen
+<sup>7.</sup> Die Vorverfahrenskammer stellt auf der Grundlage der mündlichen Verhandlung fest, ob ausreichende Beweise für den dringenden Verdacht vorliegen, dass der Angeschuldigte[^70] jedes der ihm zur Last gelegten Verbrechen begangen hat. Auf der Grundlage ihrer Feststellungen
 
-- a) bestätigt die Vorverfahrenskammer diejenigen Anklagepunkte, bezüglich deren sie entschieden hat, dass ausreichende Beweise vorliegen, und weist den Angeschuldigten[^70] einer Hauptverfahrenskammer zu, die das Hauptverfahren hinsichtlich der bestätigten Anklagepunkte durchführt;
+- a) bestätigt die Vorverfahrenskammer diejenigen Anklagepunkte, bezüglich deren sie entschieden hat, dass ausreichende Beweise vorliegen, und weist den Angeschuldigten[^71] einer Hauptverfahrenskammer zu, die das Hauptverfahren hinsichtlich der bestätigten Anklagepunkte durchführt;
 - b) lehnt die Vorverfahrenskammer die Bestätigung derjenigen Anklagepunkte ab, bezüglich deren sie entschieden hat, dass keine ausreichenden Beweise vorliegen;
 - c) vertagt die Vorverfahrenskammer die mündliche Verhandlung und ersucht den Ankläger zu erwägen,
   - i) zu einem bestimmten Anklagepunkt weitere Beweismittel beizubringen oder weitere Ermittlungen durchzuführen oder
@@ -1085,7 +1086,7 @@ Der Angeklagte hat Anspruch darauf, dass über die gegen ihn erhobene Anklage ö
 - b) er muss hinreichend Zeit und Gelegenheit zur Vorbereitung seiner Verteidigung und zum freien und vertraulichen Verkehr mit einem Verteidiger seiner Wahl haben,
 - c) es muss ohne unangemessene Verzögerung ein Urteil gegen ihn ergehen,
 - d) vorbehaltlich des Artikels 63 Absatz 2 muss er bei der Verhandlung anwesend sein und sich selbst verteidigen dürfen oder durch einen Verteidiger seiner Wahl verteidigen lassen; falls er keinen Verteidiger hat, ist er über das Recht, einen Verteidiger in Anspruch zu nehmen, zu unterrichten; ihm ist vom Gerichtshof ein Verteidiger beizuordnen, wenn dies im Interesse der Rechtspflege erforderlich ist, und zwar unentgeltlich, wenn ihm die Mittel zur Bezahlung eines Verteidigers fehlen,
-- e) er darf Fragen an die Belastungszeugen stellen oder stellen lassen und das Erscheinen und die Einvernahme[^71] der Entlastungszeugen unter den für die Belastungszeugen geltenden Bedingungen erwirken. Er darf auch Gründe, welche die Strafbarkeit ausschliessen, geltend machen und sonstige auf Grund dieses Statuts zulässige Beweismittel beibringen,
+- e) er darf Fragen an die Belastungszeugen stellen oder stellen lassen und das Erscheinen und die Einvernahme[^72] der Entlastungszeugen unter den für die Belastungszeugen geltenden Bedingungen erwirken. Er darf auch Gründe, welche die Strafbarkeit ausschliessen, geltend machen und sonstige auf Grund dieses Statuts zulässige Beweismittel beibringen,
 - f) er kann die unentgeltliche Beiziehung eines sachkundigen Dolmetschers und die Übersetzungen verlangen, die erforderlich sind, um dem Gebot der Fairness Genüge zu tun, wenn Teile des Verfahrens oder dem Gerichtshof vorgelegte Schriftstücke nicht in einer Sprache gehalten sind, die der Angeklagte vollständig versteht und spricht,
 - g) er darf nicht gezwungen werden, gegen sich selbst als Zeuge auszusagen oder sich schuldig zu bekennen, und er darf schweigen, ohne dass sein Schweigen bei der Feststellung von Schuld oder Unschuld in Betracht gezogen wird,
 - h) er kann eine unbeeidigte mündliche oder schriftliche Erklärung zu seiner Verteidigung abgeben, und
@@ -1134,7 +1135,7 @@ Der Angeklagte hat Anspruch darauf, dass über die gegen ihn erhobene Anklage ö
 
 Der Gerichtshof hat Gerichtsbarkeit über folgende Straftaten gegen seine Rechtspflege, wenn diese vorsätzlich verübt werden:
 
-- a) Falschaussage[^72], wenn nach Artikel 69 Absatz 1 die Verpflichtung bestand, die Wahrheit zu sagen;
+- a) Falschaussage[^73], wenn nach Artikel 69 Absatz 1 die Verpflichtung bestand, die Wahrheit zu sagen;
 - b) Vorlage von Beweismitteln, von denen die Partei weiss, dass sie falsch, ge- oder verfälscht sind;
 - c) Beeinflussung eines Zeugen durch Vorteilsgewährung, Behinderung oder Störung des Erscheinens oder des Zeugnisses eines Zeugen, Vergeltungsmassnahmen gegen einen Zeugen wegen seines Zeugnisses, Vernichtung oder Fälschung von Beweismitteln oder Störung der Beweisaufnahme;
 - d) Behinderung oder Einschüchterung eines Bediensteten des Gerichtshofs oder Beeinflussung desselben durch Vorteilsgewährung mit dem Ziel, ihn zu zwingen oder zu veranlassen, seine Pflichten gar nicht oder nicht ordnungsgemäss wahrzunehmen;
@@ -1476,7 +1477,7 @@ Die Vertragsstaaten entsprechen in Übereinstimmung mit diesem Teil und nach den
 
 - a) Identifizierung und Feststellung des Verbleibs von Personen oder Lokalisierung von Gegenständen,
 - b) Beweisaufnahme, einschliesslich beeideter Zeugenaussagen, und Beibringung von Beweismitteln, einschliesslich Sachverständigengutachten und Berichten, die der Gerichtshof benötigt,
-- c) Einvernahme[^73] von Personen, gegen die ermittelt wird oder die strafrechtlich verfolgt werden,
+- c) Einvernahme[^74] von Personen, gegen die ermittelt wird oder die strafrechtlich verfolgt werden,
 - d) Zustellung von Unterlagen, einschliesslich gerichtlicher Schriftstücke,
 - e) Erleichterung des freiwilligen Erscheinens von Personen als Zeugen oder Sachverständige vor dem Gerichtshof,
 - f) zeitweilige Übergabe von Personen nach Absatz 7,
@@ -1498,7 +1499,7 @@ Die Vertragsstaaten entsprechen in Übereinstimmung mit diesem Teil und nach den
 <sup>6.</sup> Wird ein Rechtshilfeersuchen abgelehnt, so setzt der ersuchte Vertragsstaat den Gerichtshof oder den Ankläger umgehend von den Gründen für die Ablehnung in Kenntnis.
 
 - 7. a)
-  Der Gerichtshof kann um zeitweilige Übergabe eines Häftlings zum Zweck der Identifizierung, der Einvernahme[^74] oder einer sonstigen Form der Rechtshilfe ersuchen. Der Häftling kann unter den folgenden Bedingungen übergeben werden:
+  Der Gerichtshof kann um zeitweilige Übergabe eines Häftlings zum Zweck der Identifizierung, der Einvernahme[^75] oder einer sonstigen Form der Rechtshilfe ersuchen. Der Häftling kann unter den folgenden Bedingungen übergeben werden:
   - i) er gibt aus freien Stücken in Kenntnis sämtlicher Umstände seine Zustimmung zur Übergabe, und
   - ii) der ersuchte Staat stimmt der Übergabe unter den zwischen ihm und dem Gerichtshof vereinbarten Bedingungen zu.
 - b) Die übergebene Person bleibt in Haft. Sind die Zwecke der Übergabe erfüllt, so sorgt der Gerichtshof für ihre unverzügliche Rücküberstellung an den ersuchten Staat.
@@ -1511,7 +1512,7 @@ Die Vertragsstaaten entsprechen in Übereinstimmung mit diesem Teil und nach den
 - 10. a) Der Gerichtshof kann auf entsprechendes Ersuchen mit einem Vertragsstaat zusammenarbeiten und ihm Rechtshilfe leisten, wenn dieser Staat Ermittlungen oder ein Verfahren durchführt wegen eines Verhaltens, das den Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens oder eines schweren Verbrechens nach dem innerstaatlichen Recht des ersuchenden Staates erfüllt.
 - b) i) Die nach Buchstabe a geleistete Rechtshilfe umfasst unter anderem
 - a. die Übermittlung von Erklärungen, Unterlagen oder sonstigen Beweismitteln, die im Lauf der Ermittlungen oder des Verfahrens erlangt worden sind, welche der Gerichtshof durchgeführt hat, und
-- b. die Einvernahme[^75] einer auf Anordnung des Gerichtshofs inhaftierten Person;
+- b. die Einvernahme[^76] einer auf Anordnung des Gerichtshofs inhaftierten Person;
 
   - ii)
     im Fall der Rechtshilfe nach Ziffer i Unterabsatz a gilt Folgendes:
@@ -1575,7 +1576,7 @@ Unbeschadet anderer Artikel dieses Teiles kann der Ankläger, sofern dies für d
 - a) Wenn der ersuchte Vertragsstaat der Staat ist, in dessen Hoheitsgebiet das Verbrechen begangen worden sein soll, und nach Artikel 18 oder 19 eine Entscheidung ergangen ist, dass die Sache zulässig ist, kann der Ankläger das Ersuchen nach sämtlichen möglichen Konsultationen mit dem ersuchten Vertragsstaat unmittelbar erledigen;
 - b) in anderen Fällen kann der Ankläger das Ersuchen nach Konsultationen mit dem ersuchten Vertragsstaat und unter allen sinnvollen Bedingungen oder Anliegen dieses Vertragsstaats erledigen. Stellt der ersuchte Vertragsstaat Probleme bei der Erledigung eines Ersuchens nach diesem Buchstaben fest, so konsultiert er unverzüglich den Gerichtshof, um die Angelegenheit zu regeln.
 
-<sup>5.</sup> Die Bestimmungen, auf Grund deren es einer vom Gerichtshof angehörten oder einvernommenen[^76] Person nach Artikel 72 gestattet ist, Einschränkungen geltend zu machen, um die Offenlegung vertraulicher Informationen im Zusammenhang mit der nationalen Sicherheit zu verhindern, finden auch auf die Erledigung von Rechtshilfeersuchen nach diesem Artikel Anwendung.
+<sup>5.</sup> Die Bestimmungen, auf Grund deren es einer vom Gerichtshof angehörten oder einvernommenen[^77] Person nach Artikel 72 gestattet ist, Einschränkungen geltend zu machen, um die Offenlegung vertraulicher Informationen im Zusammenhang mit der nationalen Sicherheit zu verhindern, finden auch auf die Erledigung von Rechtshilfeersuchen nach diesem Artikel Anwendung.
 
 ###### Art. 100 Kosten
 
@@ -1976,11 +1977,11 @@ Geltungsbereich am 12. Mai 2022
 | Turks- und Caicosinseln | 11. März | 2010 | 11. März | 2010 |
 | Zentralafrikanische Republik | 3. Oktober | 2001 | 1. Juli | 2002 |
 | Zypern<sup>*</sup> | 7. März | 2002 | 1. Juli | 2002 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Statut gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Statut gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-Schweiz[^77]
+Schweiz[^78]
 
 Erklärungen der Schweiz auf Grund des Artikels 87 Absätze 1 und 2
 
@@ -2030,44 +2031,45 @@ Die Schweiz erklärt ihre Bereitschaft, nach Artikel 103 Absatz 1 des Statuts Pe
 [^34]: Eingefügt durch Anhang 1 Ziff. 5 der Änderungen betreffend das Verbrechen der Aggression vom 11. Juni 2010, von der BVers genehmigt am 20. März 2015 und in Kraft getreten für die Schweiz am 10. Sept. 2016 (AS 2015 3825; BBl 2014 2045).
 [^35]: D: Eigentum
 [^36]: D: Eigentum
-[^37]: D, A: Ladung
-[^38]: D, A: vernehmen
-[^39]: D, A: Vernehmung
+[^37]: Eingefügt durch die Änd. vom 13. Dez. 2023, in Kraft getreten für die Schweiz am 13. Juni 2024 (AS 2024 319).
+[^38]: D, A: Ladung
+[^39]: D, A: vernehmen
 [^40]: D, A: Vernehmung
 [^41]: D, A: Vernehmung
 [^42]: D, A: Vernehmung
-[^43]: D, A: vernommen
-[^44]: D, A: Ladung
+[^43]: D, A: Vernehmung
+[^44]: D, A: vernommen
 [^45]: D, A: Ladung
-[^46]: D, A: Vernehmung
-[^47]: D, A: Ladung
+[^46]: D, A: Ladung
+[^47]: D, A: Vernehmung
 [^48]: D, A: Ladung
 [^49]: D, A: Ladung
 [^50]: D, A: Ladung
-[^51]: D, A: lädt
-[^52]: D, A: Ladung
+[^51]: D, A: Ladung
+[^52]: D, A: lädt
 [^53]: D, A: Ladung
 [^54]: D, A: Ladung
 [^55]: D, A: Ladung
 [^56]: D, A: Ladung
-[^57]: A: Anwendung gelinderer Mittel
+[^57]: D, A: Ladung
 [^58]: A: Anwendung gelinderer Mittel
 [^59]: A: Anwendung gelinderer Mittel
-[^60]: A: Beschuldigten
+[^60]: A: Anwendung gelinderer Mittel
 [^61]: A: Beschuldigten
-[^62]: A: Beschuldigte
-[^63]: A. Beschuldigte
-[^64]: A: Beschuldigte
+[^62]: A: Beschuldigten
+[^63]: A: Beschuldigte
+[^64]: A. Beschuldigte
 [^65]: A: Beschuldigte
 [^66]: A: Beschuldigte
 [^67]: A: Beschuldigte
 [^68]: A: Beschuldigte
 [^69]: A: Beschuldigte
 [^70]: A: Beschuldigte
-[^71]: D, A: Vernehmung
-[^72]: A: falsche Beweisaussage
-[^73]: D, A: Vernehmung
+[^71]: A: Beschuldigte
+[^72]: D, A: Vernehmung
+[^73]: A: falsche Beweisaussage
 [^74]: D, A: Vernehmung
 [^75]: D, A: Vernehmung
-[^76]: D, A: vernommenen
-[^77]: Art. 1 Abs. 3 des BB vom 22. Juni 2001 (AS 2002 3741)
+[^76]: D, A: Vernehmung
+[^77]: D, A: vernommenen
+[^78]: Art. 1 Abs. 3 des BB vom 22. Juni 2001 (AS 2002 3741)

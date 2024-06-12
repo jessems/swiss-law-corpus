@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2023-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20230921/fr/xml/fedlex-data-admin-ch-eli-cc-2002-586-20230921-fr-xml-3.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20240613/fr/xml/fedlex-data-admin-ch-eli-cc-2002-586-20240613-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 octobre 2001
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2002
 
-(État le 21 septembre 2023)
+(État le 13 juin 2024)
 
 *Préambule*
 
@@ -656,9 +656,11 @@ Le Président, le Premier Vice-Président et le Second Vice-Président composent
 <sup>1.</sup> Dès que possible après l’élection des juges, la Cour s’organise en sections comme le prévoit l’art. 34, par. b). La Section des appels est composée du Président et de quatre autres juges; la Section de première instance et la Section préliminaire sont composées chacune de six juges au moins. L’affectation des juges aux sections est fondée sur la nature des fonctions assignées à chacune d’elles et sur les compétences et l’expérience des juges élus à la Cour, de telle sorte que chaque section comporte la proportion voulue de spécialistes du droit pénal et de la procédure pénale et de spécialistes du droit international. La Section préliminaire et la Section de première instance sont principalement composées de juges ayant l’expérience des procès pénaux.
 
 - 2. a) Les fonctions judiciaires de la Cour sont exercées dans chaque section par des Chambres.
-- b) i) La Chambre d’appel est composée de tous les juges de la Section des appels.
-  - ii) Les fonctions de la Chambre de première instance sont exercées par trois juges de la Section de première instance.
-  - iii) Les fonctions de la Chambre préliminaire sont exercées soit par trois juges de la Section préliminaire soit par un seul juge de cette Section conformément au présent Statut et au Règlement de procédure et de preuve.
+- b)
+  Sans préjudice du remplacement d’un juge, tel que prévu par le Règlement de procédure et de preuve:[^23]
+  - i) la Chambre d’appel est composée de tous les juges de la Section des appels;
+  - ii) les fonctions de la Chambre de première instance sont exercées par trois juges de la Section de première instance;
+  - iii) les fonctions de la Chambre préliminaire sont exercées soit par trois juges de la Section préliminaire soit par un seul juge de cette Section conformément au présent Statut et au Règlement de procédure et de preuve.
 - c) Aucune disposition du présent paragraphe n’interdit la constitution simultanée de plus d’une chambre de première instance ou chambre préliminaire lorsque le travail de la Cour l’exige.
 - 3. a) Les juges affectés à la Section préliminaire et à la Section de première instance y siègent pendant trois ans; ils continuent d’y siéger au-delà de ce terme, jusqu’au règlement de toute affaire dont ils ont eu à connaître dans ces sections.
 - b) Les juges affectés à la Section des appels y siègent pendant toute la durée de leur mandat.
@@ -2102,7 +2104,7 @@ Champ d’application le 12 mai 2022
 
 Réserves et déclarations
 
-**Suisse**[^23]
+**Suisse**[^24]
 
 Déclarations en vertu des par. 1 et 2 de l’art. 87
 
@@ -2116,7 +2118,7 @@ Déclarations en vertu de l’art. 103, par. 1
 
 Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
 
-[^1]: Les Am. du 10 juin 2010 (RS 0.312.12; RO 2015 3833) et du 11 juin 2010 (RS 0.312.11; RO 2015 3825) sont insérés dans ce texte, mais ils sont applicables uniquement aux Etats les ayant ratifiés. Voir en conséquence leur propre champ d’application.
+[^1]: Les Am. du 10 juin 2010 (RS 0.312.12; RO 2015 3833) et du 11 juin 2010 (RS 0.312.11; RO 2015 3825) sont insérés dans ce texte, mais ils sont applicables uniquement aux États les ayant ratifiés. Voir en conséquence leur propre champ d’application.
 [^2]: Art. 1 al. 1 de l’AF du 22 juin 2001 (RO 2002 3741)
 [^3]: RS 0.120
 [^4]: Abrogé par le ch. 1 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, avec effet pour la Suisse au 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
@@ -2138,4 +2140,5 @@ Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête
 [^20]: Introduit par le ch. 4 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
 [^21]: Nouvelle teneur selon le ch. 7 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
 [^22]: Introduit par le ch. 5 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
-[^23]: Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
+[^23]: Introduite par l’Am. du 13 déc. 2023, en vigueur pour la Suisse depuis le 13 juin 2024 (RO 2024 319).
+[^24]: Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
