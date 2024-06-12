@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convention des Nations Unies du 10 décembre 1982 sur le droit de la mer (avec annexes)"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20200706/fr/xml/fedlex-data-admin-ch-eli-cc-2009-416-20200706-fr-xml-2.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20240613/fr/xml/fedlex-data-admin-ch-eli-cc-2009-416-20240613-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 1<sup>er</sup> mai 2009
 
 Entrée en vigueur pour la Suisse le 31 mai 2009
 
-(Etat le 6 juillet 2020)
+(État le 13 juin 2024)
 
 Les États Parties à la Convention,
 
@@ -2941,11 +2941,11 @@ Annexe I
 - 8. Thon à nageoire bleue: *Thunnus maccoyii*
 - 9. Auxide: *Auxis thazard; Auxis rochei*
 - 10. Brème de mer: Familie *Bramidae*
-- 11. Martin: *Tetrapturus angustirostris; Tetrapturus belone; Tetrapturus pflu**e**geri; Tetrapturus albidus; Tetrapturus audax; Tetrapturus georgei; Makaira maz**a**ra; Makaira indica; Makaira nigricans*
+- 11. Martin: *Tetrapturus angustirostris; Tetrapturus belone; Tetrapturus pfluegeri; Tetrapturus albidus; Tetrapturus audax; Tetrapturus georgei; Makaira mazara; Makaira indica; Makaira nigricans*
 - 12. Voilier: *Istiophorus platypterus; Istiophorus albicans*
 - 13. Espadon: *Xiphias gladius*
 - 14. Sauri ou balaou: *Scomberesox saurus; Cololabis saira; Cololabis adocetus; Scomberesox saurus scombroides*
-- 15. Coryphène ou dorade tropicale: *Coryphaena hippurus; Coryphaena equis**e**lis*
+- 15. Coryphène ou dorade tropicale: *Coryphaena hippurus; Coryphaena equiselis*
 - 16. Requin: *Hexanchus griseus; Cetorhinus maximus; Alopiidae; Rhincodon typus; Carcharhinidae; Sphyrnidae; Isurida*
 - 17. Cétacés (baleines et marsouins): *Physeteridae; Balaenopteridae; Balaenidae Eschrichtiidae; Monodontidae; Ziphiidae; Delphinidae*
 
@@ -4133,7 +4133,7 @@ La partie XVII s’applique *mutatis mutandis*aux organisations internationales,
 - c) i) aux fins de l’art. 317, une organisation internationale qui compte parmi ses membres un État Partie à la Convention et qui continue de remplir les conditions prévues à l’art. 1 de la présente annexe ne peut pas dénoncer la Convention,
   - ii) une organisation internationale doit dénoncer la Convention si elle ne compte plus parmi ses membres aucun État Partie ou si elle a cessé de remplir les conditions prévues à l’art. 1 de la présente annexe. La dénonciation prend effet immédiatement.
 
-Champ d’application le 6 juillet 2020
+Champ d’application le 13 juin 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -4156,7 +4156,7 @@ Champ d’application le 6 juillet 2020
 | Bélarus<sup>* **</sup> | 30 août | 2006 | 29 septembre | 2006 |
 | Belgique<sup>*</sup><sup></sup><sup>**</sup> | 13 novembre | 1998 | 13 décembre | 1998 |
 | Belize<sup>**</sup> | 13 août | 1983 | 16 novembre | 1994 |
-| Bénin | 16 octobre | 1997 | 15 novembre | 1997 |
+| Bénin<sup>*</sup> | 16 octobre | 1997 | 15 novembre | 1997 |
 | Bolivie<sup>*</sup> | 28 avril | 1995 | 28 mai | 1995 |
 | Bosnie et Herzégovine | 12 janvier | 1994 S | 16 novembre | 1994 |
 | Botswana | 2 mai | 1990 | 16 novembre | 1994 |
@@ -4171,7 +4171,7 @@ Champ d’application le 6 juillet 2020
 | Chine<sup>*</sup> | 7 juin | 1996 | 7 juillet | 1996 |
 | Chypre | 12 décembre | 1988 | 16 novembre | 1994 |
 | Comores | 21 juin | 1994 | 16 novembre | 1994 |
-| Congo (Brazzaville) | 9 juillet | 2008 | 8 août | 2008 |
+| Congo (Brazzaville)<sup>*</sup> | 9 juillet | 2008 | 8 août | 2008 |
 | Congo (Kinshasa)<sup>*</sup> | 17 février | 1989 | 16 novembre | 1994 |
 | Corée (Sud)<sup>*</sup> | 29 janvier | 1996 | 28 février | 1996 |
 | Costa Rica<sup>*</sup> | 21 septembre | 1992 | 16 novembre | 1994 |
@@ -4203,11 +4203,10 @@ Champ d’application le 6 juillet 2020
 | Haïti | 31 juillet | 1996 | 30 août | 1996 |
 | Honduras<sup>*</sup> | 5 octobre | 1993 | 16 novembre | 1994 |
 | Hongrie<sup>*</sup> | 5 février | 2002 | 7 mars | 2002 |
-| Îles Cook | 15 février | 1995 | 17 mars | 1995 |
 | Îles Marshall | 9 août | 1991 A | 16 novembre | 1994 |
 | Îles Salomon | 23 juin | 1997 | 23 juillet | 1997 |
 | Inde<sup>*</sup> | 29 juin | 1995 | 29 juillet | 1995 |
-| Indonésie | 3 février | 1986 | 16 novembre | 1994 |
+| Indonésie<sup>*</sup> | 3 février | 1986 | 16 novembre | 1994 |
 | Iraq | 30 juillet | 1985 | 16 novembre | 1994 |
 | Irlande<sup>*</sup><sup></sup><sup>**</sup> | 21 juin | 1996 | 21 juillet | 1996 |
 | Islande<sup>*</sup> | 21 juin | 1985 | 16 novembre | 1994 |
@@ -4249,9 +4248,10 @@ Champ d’application le 6 juillet 2020
 | Nicaragua<sup>*</sup> | 3 mai | 2000 | 2 juin | 2000 |
 | Niger | 7 août | 2013 | 6 septembre | 2013 |
 | Nigéria<sup>*</sup> | 14 août | 1986 | 16 novembre | 1994 |
-| Nioué | 11 octobre | 2006 | 10 novembre | 2006 |
 | Norvège<sup>*</sup> | 24 juin | 1996 | 24 juillet | 1996 |
 | Nouvelle-Zélande | 19 juillet | 1996 | 18 août | 1996 |
+| Îles Cook | 15 février | 1995 | 17 mars | 1995 |
+| Nioué | 11 octobre | 2006 | 10 novembre | 2006 |
 | Oman<sup>*</sup> | 17 août | 1989 | 16 novembre | 1994 |
 | Ouganda | 9 novembre | 1990 | 16 novembre | 1994 |
 | Pakistan<sup>*</sup> | 26 février | 1997 | 28 mars | 1997 |
@@ -4289,9 +4289,10 @@ Champ d’application le 6 juillet 2020
 | Territoire antarctique britannique | 25 juillet | 1997 | 24 août | 1997 |
 | Territoire britannique de l’Océan Indien | 25 juillet | 1997 | 24 août | 1997 |
 | Russie<sup>* **</sup> | 12 mars | 1997 | 11 avril | 1997 |
-| Sainte-Lucie | 27 mars | 1985 | 16 novembre | 1994 |
+| Rwanda | 18 mai | 2023 | 17 juin | 2023 |
 | Saint-Kitts-et-Nevis | 7 janvier | 1993 | 16 novembre | 1994 |
 | Saint-Vincent-et-les Grenadines<sup>*</sup> | 1<sup>er</sup> octobre | 1993 | 16 novembre | 1994 |
+| Sainte-Lucie | 27 mars | 1985 | 16 novembre | 1994 |
 | Samoa | 14 août | 1995 | 13 septembre | 1995 |
 | Sao Tomé-et-Principe<sup>*</sup> | 3 novembre | 1987 | 16 novembre | 1994 |
 | Sénégal | 25 octobre | 1984 | 16 novembre | 1994 |
@@ -4324,7 +4325,7 @@ Champ d’application le 6 juillet 2020
 | Yémen<sup>*</sup> | 21 juillet | 1987 | 16 novembre | 1994 |
 | Zambie | 7 mars | 1983 | 16 novembre | 1994 |
 | Zimbabwe | 24 février | 1993 | 16 novembre | 1994 |
-| * [tab]Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * [tab]Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 

@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 (mit Anlagen)"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20200706/de/xml/fedlex-data-admin-ch-eli-cc-2009-416-20200706-de-xml-2.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20240613/de/xml/fedlex-data-admin-ch-eli-cc-2009-416-20240613-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Seerechtsübereinkommen <br>der Vereinten Nationen
 
 Abgeschlossen in Montego Bay am 10. Dezember 1982 <br>Von der Bundesversammlung genehmigt am 19. Dezember 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Mai 2009 <br>In Kraft getreten für die Schweiz am 31. Mai 2009
 
-(Stand am 6. Juli 2020)
+(Stand am 13. Juni 2024)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -2934,13 +2934,13 @@ Anlage I
 - 8. Südlicher Roter Thunfisch: *Thunnus maccoyii*
 - 9. Fregattmakrele: *Auxis thazard*; *Auxis rochei*
 - 10. Brachsenmakrelen: Familie *Bramidae*
-- 11. Speerfische: *Tetrapturus angustirostris*; *Tetrapturus belone*; *Tetrapturus pfluegeri*; *Tetrapturus albidus*; *Tetrapturus audax*; *Tetrapturus georgei*; *M**a**kaira mazara*; *M**a**kaira indica*; *Makaira nigricans*
+- 11. Speerfische: *Tetrapturus angustirostris*; *Tetrapturus belone*; *Tetrapturus pfluegeri*; *Tetrapturus albidus*; *Tetrapturus audax*; *Tetrapturus georgei*; *Makaira mazara*; *Makaira indica*; *Makaira nigricans*
 - 12. Segelfische: *Istiophorus platypterus*; *Istiophorus albicans*
 - 13. Schwertfisch: *Xiphias gladius*
 - 14. Makrelenhechte: *Scomberesox saurus*; *Cololabis saira*; *Cololabis adocetus*; *Scomberesox saurus scombroides*
 - 15. Goldmakrele: *Coryphaena hippurus*; *Coryphaena equiselis*
-- 16. Meereshaie: *Hexanchus griseus*; *Cetorhinus maximus*; Familie *Alopiidae*; *Rhincodon* *typus*; Familie *Carcharhinidae*; Familie *Sphyrnidae*; Familie *Is**u**rida*
-- 17. Wale: Familie *Physeteridae*; Familie *Balaenopteridae*; Familie *Balaenidae*; Familie *Eschrichtiidae*; Familie *Monodontidae*; Familie *Ziphiidae*; Familie *Delph**i**nidae*
+- 16. Meereshaie: *Hexanchus griseus*; *Cetorhinus maximus*; Familie *Alopiidae*; *Rhincodon* *typus*; Familie *Carcharhinidae*; Familie *Sphyrnidae*; Familie *Isurida*
+- 17. Wale: Familie *Physeteridae*; Familie *Balaenopteridae*; Familie *Balaenidae*; Familie *Eschrichtiidae*; Familie *Monodontidae*; Familie *Ziphiidae*; Familie *Delphinidae*
 
 Anlage II
 
@@ -4129,180 +4129,181 @@ Teil XVII findet sinngemäss auf internationale Organisationen mit folgenden Aus
 - c) i) Eine internationale Organisation darf dieses Übereinkommen nicht in Übereinstimmung mit Artikel 317 kündigen, wenn einer ihrer Mitgliedstaaten Vertragsstaat ist und sie weiterhin die in Artikel 1 dieser Anlage genannten Voraussetzungen erfüllt.
   - ii) Eine internationale Organisation muss dieses Übereinkommen kündigen, wenn keiner ihrer Mitgliedstaaten Vertragsstaat ist oder wenn sie die in Artikel 1 dieser Anlage genannten Voraussetzungen nicht mehr erfüllt. Die Kündigung wird sofort wirksam.
 
-Geltungsbereich am 6. Juli 2020
+Geltungsbereich am 13. Juni 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
-| Ägypten* | 26. August | 1983 | 16. November | 1994 |
-| Albanien | 23. Juni | 2003 B | 23. Juli | 2003 |
-| Algerien* | 11. Juni | 1996 | 11. Juli | 1996 |
-| Angola* | 5. Dezember | 1990 | 16. November | 1994 |
-| Antigua und Barbuda | 2. Februar | 1989 | 16. November | 1994 |
-| Äquatorialguinea* | 21. Juli | 1997 | 20. August | 1997 |
-| Argentinien* | 1. Dezember | 1995 | 31. Dezember | 1995 |
-| Armenien | 9. Dezember | 2002 B | 8. Januar | 2003 |
-| Aserbaidschan | 16. Juni | 2016 B | 16. Juli | 2016 |
-| Australien* ** | 5. Oktober | 1994 | 16. November | 1994 |
-| Bahamas | 29. Juli | 1983 | 16. November | 1994 |
-| Bahrain | 30. Mai | 1985 | 16. November | 1994 |
-| Bangladesch* | 27. Juli | 2001 | 26. August | 2001 |
-| Barbados | 12. Oktober | 1993 | 16. November | 1994 |
-| Belarus* ** | 30. August | 2006 | 29. September | 2006 |
-| Belgien<sup>* **</sup> | 13. November | 1998 | 13. Dezember | 1998 |
-| Belize** | 13. August | 1983 | 16. November | 1994 |
-| Benin | 16. Oktober | 1997 | 15. November | 1997 |
-| Bolivien* | 28. April | 1995 | 28. Mai | 1995 |
-| Bosnien und Herzegowina | 12. Januar | 1994 N | 16. November | 1994 |
-| Botsuana | 2. Mai | 1990 | 16. November | 1994 |
-| Brasilien* | 22. Dezember | 1988 | 16. November | 1994 |
-| Brunei | 5. November | 1996 | 5. Dezember | 1996 |
-| Bulgarien* ** | 15. Mai | 1996 | 14. Juni | 1996 |
-| Burkina Faso | 25. Januar | 2005 | 24. Februar | 2005 |
-| Chile* | 25. August | 1997 | 24. September | 1997 |
-| China* | 7. Juni | 1996 | 7. Juli | 1996 |
-| Cook-Inseln | 15. Februar | 1995 | 17. März | 1995 |
-| Costa Rica* | 21. September | 1992 | 16. November | 1994 |
-| Côte d’Ivoire | 26. März | 1984 | 16. November | 1994 |
-| Dänemark* | 16. November | 2004 | 16. Dezember | 2004 |
-| Deutschland<sup>* **</sup> | 14. Oktober | 1994 B | 16. November | 1994 |
-| Dominica | 24. Oktober | 1991 | 16. November | 1994 |
-| Dominikanische Republik | 10. Juli | 2009 | 9. August | 2009 |
-| Dschibuti | 8. Oktober | 1991 | 16. November | 1994 |
-| Ecuador<sup>*</sup> | 24. September | 2012 B | 24. Oktober | 2012 |
-| Estland* | 26. August | 2005 B | 25. September | 2005 |
-| Eswatini | 24. September | 2012 | 24. Oktober | 2012 |
+| [tab]Ägypten* | 26. August | 1983 | 16. November | 1994 |
+| [tab]Albanien | 23. Juni | 2003 B | 23. Juli | 2003 |
+| [tab]Algerien* | 11. Juni | 1996 | 11. Juli | 1996 |
+| [tab]Angola* | 5. Dezember | 1990 | 16. November | 1994 |
+| [tab]Antigua und Barbuda | 2. Februar | 1989 | 16. November | 1994 |
+| [tab]Äquatorialguinea* | 21. Juli | 1997 | 20. August | 1997 |
+| [tab]Argentinien* | 1. Dezember | 1995 | 31. Dezember | 1995 |
+| [tab]Armenien | 9. Dezember | 2002 B | 8. Januar | 2003 |
+| [tab]Aserbaidschan | 16. Juni | 2016 B | 16. Juli | 2016 |
+| [tab]Australien* ** | 5. Oktober | 1994 | 16. November | 1994 |
+| [tab]Bahamas | 29. Juli | 1983 | 16. November | 1994 |
+| [tab]Bahrain | 30. Mai | 1985 | 16. November | 1994 |
+| [tab]Bangladesch* | 27. Juli | 2001 | 26. August | 2001 |
+| [tab]Barbados | 12. Oktober | 1993 | 16. November | 1994 |
+| [tab]Belarus* ** | 30. August | 2006 | 29. September | 2006 |
+| [tab]Belgien* ** | 13. November | 1998 | 13. Dezember | 1998 |
+| [tab]Belize** | 13. August | 1983 | 16. November | 1994 |
+| [tab]Benin* | 16. Oktober | 1997 | 15. November | 1997 |
+| [tab]Bolivien* | 28. April | 1995 | 28. Mai | 1995 |
+| [tab]Bosnien und Herzegowina | 12. Januar | 1994 N | 16. November | 1994 |
+| [tab]Botsuana | 2. Mai | 1990 | 16. November | 1994 |
+| [tab]Brasilien* | 22. Dezember | 1988 | 16. November | 1994 |
+| [tab]Brunei | 5. November | 1996 | 5. Dezember | 1996 |
+| [tab]Bulgarien* ** | 15. Mai | 1996 | 14. Juni | 1996 |
+| [tab]Burkina Faso | 25. Januar | 2005 | 24. Februar | 2005 |
+| [tab]Chile* | 25. August | 1997 | 24. September | 1997 |
+| [tab]China* | 7. Juni | 1996 | 7. Juli | 1996 |
+| [tab]Costa Rica* | 21. September | 1992 | 16. November | 1994 |
+| [tab]Côte d’Ivoire | 26. März | 1984 | 16. November | 1994 |
+| [tab]Dänemark* | 16. November | 2004 | 16. Dezember | 2004 |
+| [tab]Deutschland* ** | 14. Oktober | 1994 B | 16. November | 1994 |
+| [tab]Dominica | 24. Oktober | 1991 | 16. November | 1994 |
+| [tab]Dominikanische Republik | 10. Juli | 2009 | 9. August | 2009 |
+| [tab]Dschibuti | 8. Oktober | 1991 | 16. November | 1994 |
+| [tab]Ecuador* | 24. September | 2012 B | 24. Oktober | 2012 |
+| [tab]Estland* | 26. August | 2005 B | 25. September | 2005 |
+| [tab]Eswatini | 24. September | 2012 | 24. Oktober | 2012 |
 | [tab]Europäische Union* | 1. April | 1998 | 1. Mai | 1998 |
-| Fidschi<sup>*</sup> | 10. Dezember | 1982 | 16. November | 1994 |
-| Finnland<sup>* **</sup> | 21. Juni | 1996 | 21. Juli | 1996 |
-| Frankreich* ** | 11. April | 1996 | 11. Mai | 1996 |
-| Gabun* | 11. März | 1998 | 10. April | 1998 |
-| Gambia | 22. Mai | 1984 | 16. November | 1994 |
-| Georgien | 21. März | 1996 | 20. April | 1996 |
-| Ghana | 7. Juni | 1983 | 16. November | 1994 |
-| Grenada | 25. April | 1991 | 16. November | 1994 |
-| Griechenland* | 21. Juli | 1995 | 20. August | 1995 |
-| Guatemala* | 11. Februar | 1997 | 13. März | 1997 |
-| Guinea | 6. September | 1985 | 16. November | 1994 |
-| Guinea-Bissau* | 25. August | 1986 | 16. November | 1994 |
-| Guyana | 16. November | 1993 | 16. November | 1994 |
-| Haiti | 31. Juli | 1996 | 30. August | 1996 |
-| Honduras* | 5. Oktober | 1993 | 16. November | 1994 |
-| Indien* | 29. Juni | 1995 | 29. Juli | 1995 |
-| Indonesien | 3. Februar | 1986 | 16. November | 1994 |
-| Irak | 30. Juli | 1985 | 16. November | 1994 |
-| Irland<sup>* **</sup> | 21. Juni | 1996 | 21. Juli | 1996 |
-| Island* | 21. Juni | 1985 | 16. November | 1994 |
-| Italien* ** | 13. Januar | 1995 | 12. Februar | 1995 |
-| Jamaika | 21. März | 1983 | 16. November | 1994 |
-| Japan* | 20. Juni | 1996 | 20. Juli | 1996 |
-| Jemen* | 21. Juli | 1987 | 16. November | 1994 |
-| Jordanien | 27. November | 1995 B | 27. Dezember | 1995 |
-| Kamerun | 19. November | 1985 | 16. November | 1994 |
-| Kanada* | 7. November | 2003 | 7. Dezember | 2003 |
-| Kap Verde* | 10. August | 1987 | 16. November | 1994 |
-| Katar | 9. Dezember | 2002 | 8. Januar | 2003 |
-| Kenia* | 2. März | 1989 | 16. November | 1994 |
-| Kiribati* | 24. Februar | 2003 B | 26. März | 2003 |
-| Komoren | 21. Juni | 1994 | 16. November | 1994 |
-| Kongo (Brazzaville) | 9. Juli | 2008 | 8. August | 2008 |
-| Kongo (Kinshasa)* | 17. Februar | 1989 | 16. November | 1994 |
-| Korea (Süd-)* | 29. Januar | 1996 | 28. Februar | 1996 |
-| Kroatien* | 5. April | 1995 N | 16. November | 1994 |
-| Kuba* | 15. August | 1984 | 16. November | 1994 |
-| Kuwait | 2. Mai | 1986 | 16. November | 1994 |
-| Laos | 5. Juni | 1998 | 5. Juli | 1998 |
-| Lesotho | 31. Mai | 2007 | 30. Juni | 2007 |
-| Lettland<sup>* **</sup> | 23. Dezember | 2004 B | 22. Januar | 2005 |
-| Libanon | 5. Januar | 1995 | 4. Februar | 1995 |
-| Liberia | 25. September | 2008 | 25. Oktober | 2008 |
-| Litauen* | 12. November | 2003 B | 12. Dezember | 2003 |
-| Luxemburg* | 5. Oktober | 2000 | 4. November | 2000 |
-| Madagaskar<sup>*</sup> | 22. August | 2001 | 21. September | 2001 |
-| Malawi | 28. September | 2010 | 28. Oktober | 2010 |
-| Malaysia* | 14. Oktober | 1996 | 13. November | 1996 |
-| Malediven | 7. September | 2000 | 7. Oktober | 2000 |
-| Mali* | 16. Juli | 1985 | 16. November | 1994 |
-| Malta* | 20. Mai | 1993 | 16. November | 1994 |
-| Marokko* | 31. Mai | 2007 | 30. Juni | 2007 |
-| Marshallinseln | 9. August | 1991 B | 16. November | 1994 |
-| Mauretanien | 17. Juli | 1996 | 16. August | 1996 |
-| Mauritius* | 4. November | 1994 | 4. Dezember | 1994 |
-| Mexiko* | 18. März | 1983 | 16. November | 1994 |
-| Mikronesien | 29. April | 1991 B | 16. November | 1994 |
-| Moldau* | 6. Februar | 2007 B | 8. März | 2007 |
-| Monaco | 20. März | 1996 | 19. April | 1996 |
-| Mongolei | 13. August | 1996 | 12. September | 1996 |
-| Montenegro* | 23. Oktober | 2006 N | 3. Juni | 2006 |
-| Mosambik | 13. März | 1997 | 12. April | 1997 |
-| Myanmar | 21. Mai | 1996 | 20. Juni | 1996 |
-| Namibia | 18. April | 1983 | 16. November | 1994 |
-| Nauru | 23. Januar | 1996 | 22. Februar | 1996 |
-| Nepal | 2. November | 1998 | 2. Dezember | 1998 |
-| Neuseeland | 19. Juli | 1996 | 18. August | 1996 |
-| Nicaragua* | 3. Mai | 2000 | 2. Juni | 2000 |
-| Niederlande* ** | 28. Juni | 1996 | 28. Juli | 1996 |
+| [tab]Fidschi* | 10. Dezember | 1982 | 16. November | 1994 |
+| [tab]Finnland* ** | 21. Juni | 1996 | 21. Juli | 1996 |
+| [tab]Frankreich* ** | 11. April | 1996 | 11. Mai | 1996 |
+| [tab]Gabun* | 11. März | 1998 | 10. April | 1998 |
+| [tab]Gambia | 22. Mai | 1984 | 16. November | 1994 |
+| [tab]Georgien | 21. März | 1996 | 20. April | 1996 |
+| [tab]Ghana | 7. Juni | 1983 | 16. November | 1994 |
+| [tab]Grenada | 25. April | 1991 | 16. November | 1994 |
+| [tab]Griechenland* | 21. Juli | 1995 | 20. August | 1995 |
+| [tab]Guatemala* | 11. Februar | 1997 | 13. März | 1997 |
+| [tab]Guinea | 6. September | 1985 | 16. November | 1994 |
+| [tab]Guinea-Bissau* | 25. August | 1986 | 16. November | 1994 |
+| [tab]Guyana | 16. November | 1993 | 16. November | 1994 |
+| [tab]Haiti | 31. Juli | 1996 | 30. August | 1996 |
+| [tab]Honduras* | 5. Oktober | 1993 | 16. November | 1994 |
+| [tab]Indien* | 29. Juni | 1995 | 29. Juli | 1995 |
+| [tab]Indonesien* | 3. Februar | 1986 | 16. November | 1994 |
+| [tab]Irak | 30. Juli | 1985 | 16. November | 1994 |
+| [tab]Irland* ** | 21. Juni | 1996 | 21. Juli | 1996 |
+| [tab]Island* | 21. Juni | 1985 | 16. November | 1994 |
+| [tab]Italien* ** | 13. Januar | 1995 | 12. Februar | 1995 |
+| [tab]Jamaika | 21. März | 1983 | 16. November | 1994 |
+| [tab]Japan* | 20. Juni | 1996 | 20. Juli | 1996 |
+| [tab]Jemen* | 21. Juli | 1987 | 16. November | 1994 |
+| [tab]Jordanien | 27. November | 1995 B | 27. Dezember | 1995 |
+| [tab]Kamerun | 19. November | 1985 | 16. November | 1994 |
+| [tab]Kanada* | 7. November | 2003 | 7. Dezember | 2003 |
+| [tab]Kap Verde* | 10. August | 1987 | 16. November | 1994 |
+| [tab]Katar | 9. Dezember | 2002 | 8. Januar | 2003 |
+| [tab]Kenia* | 2. März | 1989 | 16. November | 1994 |
+| [tab]Kiribati* | 24. Februar | 2003 B | 26. März | 2003 |
+| [tab]Komoren | 21. Juni | 1994 | 16. November | 1994 |
+| [tab]Kongo (Brazzaville)* | 9. Juli | 2008 | 8. August | 2008 |
+| [tab]Kongo (Kinshasa)* | 17. Februar | 1989 | 16. November | 1994 |
+| [tab]Korea (Süd-)* | 29. Januar | 1996 | 28. Februar | 1996 |
+| [tab]Kroatien* | 5. April | 1995 N | 16. November | 1994 |
+| [tab]Kuba* | 15. August | 1984 | 16. November | 1994 |
+| [tab]Kuwait | 2. Mai | 1986 | 16. November | 1994 |
+| [tab]Laos | 5. Juni | 1998 | 5. Juli | 1998 |
+| [tab]Lesotho | 31. Mai | 2007 | 30. Juni | 2007 |
+| [tab]Lettland* ** | 23. Dezember | 2004 B | 22. Januar | 2005 |
+| [tab]Libanon | 5. Januar | 1995 | 4. Februar | 1995 |
+| [tab]Liberia | 25. September | 2008 | 25. Oktober | 2008 |
+| [tab]Litauen* | 12. November | 2003 B | 12. Dezember | 2003 |
+| [tab]Luxemburg* | 5. Oktober | 2000 | 4. November | 2000 |
+| [tab]Madagaskar* | 22. August | 2001 | 21. September | 2001 |
+| [tab]Malawi | 28. September | 2010 | 28. Oktober | 2010 |
+| [tab]Malaysia* | 14. Oktober | 1996 | 13. November | 1996 |
+| [tab]Malediven | 7. September | 2000 | 7. Oktober | 2000 |
+| [tab]Mali* | 16. Juli | 1985 | 16. November | 1994 |
+| [tab]Malta* | 20. Mai | 1993 | 16. November | 1994 |
+| [tab]Marokko* | 31. Mai | 2007 | 30. Juni | 2007 |
+| [tab]Marshallinseln | 9. August | 1991 B | 16. November | 1994 |
+| [tab]Mauretanien | 17. Juli | 1996 | 16. August | 1996 |
+| [tab]Mauritius* | 4. November | 1994 | 4. Dezember | 1994 |
+| [tab]Mexiko* | 18. März | 1983 | 16. November | 1994 |
+| [tab]Mikronesien | 29. April | 1991 B | 16. November | 1994 |
+| [tab]Moldau* | 6. Februar | 2007 B | 8. März | 2007 |
+| [tab]Monaco | 20. März | 1996 | 19. April | 1996 |
+| [tab]Mongolei | 13. August | 1996 | 12. September | 1996 |
+| [tab]Montenegro* | 23. Oktober | 2006 N | 3. Juni | 2006 |
+| [tab]Mosambik | 13. März | 1997 | 12. April | 1997 |
+| [tab]Myanmar | 21. Mai | 1996 | 20. Juni | 1996 |
+| [tab]Namibia | 18. April | 1983 | 16. November | 1994 |
+| [tab]Nauru | 23. Januar | 1996 | 22. Februar | 1996 |
+| [tab]Nepal | 2. November | 1998 | 2. Dezember | 1998 |
+| [tab]Neuseeland | 19. Juli | 1996 | 18. August | 1996 |
+| Cook-Inseln | 15. Februar | 1995 | 17. März | 1995 |
+| Niue | 11. Oktober | 2006 | 10. November | 2006 |
+| [tab]Nicaragua* | 3. Mai | 2000 | 2. Juni | 2000 |
+| [tab]Niederlande* ** | 28. Juni | 1996 | 28. Juli | 1996 |
 | Aruba | 23. Juli | 2014 | 23. Juli | 2014 |
 | Curaçao* | 13. Februar | 2009 | 13. Februar | 2009 |
 | Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba)* | 13. Februar | 2009 | 13. Februar | 2009 |
 | Sint Maarten* | 13. Februar | 2009 | 13. Februar | 2009 |
-| Niger | 7. August | 2013 | 6. September | 2013 |
-| Nigeria* | 14. August | 1986 | 16. November | 1994 |
-| Niue | 11. Oktober | 2006 | 10. November | 2006 |
-| Nordmazedonien | 19. August | 1994 N | 17. November | 1991 |
-| Norwegen* | 24. Juni | 1996 | 24. Juli | 1996 |
-| Oman* | 17. August | 1989 | 16. November | 1994 |
-| Österreich* | 14. Juli | 1995 | 13. August | 1995 |
-| Pakistan* | 26. Februar | 1997 | 28. März | 1997 |
-| Palästina | 2. Januar | 2015 B | 1. Februar | 2015 |
-| Palau* | 30. September | 1996 B | 30. Oktober | 1996 |
-| Panama* | 1. Juli | 1996 | 31. Juli | 1996 |
-| Papua-Neuguinea | 14. Januar | 1997 | 13. Februar | 1997 |
-| Paraguay | 26. September | 1986 | 16. November | 1994 |
-| Philippinen* | 8. Mai | 1984 | 16. November | 1994 |
-| Polen | 13. November | 1998 | 13. Dezember | 1998 |
-| Portugal* | 3. November | 1997 | 3. Dezember | 1997 |
-| Rumänien* | 17. Dezember | 1996 | 16. Januar | 1997 |
-| Russland* ** | 12. März | 1997 | 11. April | 1997 |
-| Salomoninseln | 23. Juni | 1997 | 23. Juli | 1997 |
-| Sambia | 7. März | 1983 | 16. November | 1994 |
-| Samoa | 14. August | 1995 | 13. September | 1995 |
-| São Tomé und Príncipe* | 3. November | 1987 | 16. November | 1994 |
-| Saudi-Arabien* | 24. April | 1996 | 24. Mai | 1996 |
-| Schweden<sup>* **</sup> | 25. Juni | 1996 | 25. Juli | 1996 |
-| Schweiz* | 1. Mai | 2009 | 31. Mai | 2009 |
-| Senegal | 25. Oktober | 1984 | 16. November | 1994 |
-| Serbien* | 12. März | 2001 N | 27. April | 1992 |
-| Seychellen | 16. September | 1991 | 16. November | 1994 |
-| Sierra Leone | 12. Dezember | 1994 | 11. Januar | 1995 |
-| Simbabwe | 24. Februar | 1993 | 16. November | 1994 |
-| Singapur* | 17. November | 1994 | 17. Dezember | 1994 |
-| Slowakei | 8. Mai | 1996 | 7. Juni | 1996 |
-| Slowenien* | 16. Juni | 1995 N | 16. November | 1994 |
-| Somalia | 24. Juli | 1989 | 16. November | 1994 |
-| Spanien* | 15. Januar | 1997 | 14. Februar | 1997 |
-| Sri Lanka* | 19. Juli | 1994 | 16. November | 1994 |
-| St. Kitts und Nevis | 7. Januar | 1993 | 16. November | 1994 |
-| St. Lucia | 27. März | 1985 | 16. November | 1994 |
-| St. Vincent und die Grenadinen* | 1. Oktober | 1993 | 16. November | 1994 |
-| Südafrika* | 23. Dezember | 1997 | 22. Januar | 1998 |
-| Sudan* | 23. Januar | 1985 | 16. November | 1994 |
-| Suriname | 9. Juli | 1998 | 8. August | 1998 |
-| Tansania* | 30. September | 1985 | 16. November | 1994 |
-| Thailand* | 15. Mai | 2011 | 14. Juni | 2011 |
-| Timor-Leste<sup>*</sup> | 8. Januar | 2013 B | 7. Februar | 2013 |
-| Togo* | 16. April | 1985 | 16. November | 1994 |
-| Tonga | 2. August | 1995 B | 1. September | 1995 |
-| Trinidad und Tobago* | 25. April | 1986 | 16. November | 1994 |
-| Tschad | 14. August | 2009 | 13. September | 2009 |
-| Tschechische Republik | 21. Juni | 1996 | 21. Juli | 1996 |
-| Tunesien* | 24. April | 1985 | 16. November | 1994 |
-| Tuvalu | 9. Dezember | 2002 | 8. Januar | 2003 |
-| Uganda | 9. November | 1990 | 16. November | 1994 |
-| Ukraine* ** | 26. Juli | 1999 | 25. August | 1999 |
-| Ungarn* | 5. Februar | 2002 | 7. März | 2002 |
-| Uruguay* | 10. Dezember | 1992 | 16. November | 1994 |
-| Vanuatu | 10. August | 1999 | 9. September | 1999 |
-| Vereinigtes Königreich* ** | 25. Juli | 1997 B | 24. August | 1997 |
+| [tab]Niger | 7. August | 2013 | 6. September | 2013 |
+| [tab]Nigeria* | 14. August | 1986 | 16. November | 1994 |
+| [tab]Nordmazedonien | 19. August | 1994 N | 17. November | 1991 |
+| [tab]Norwegen* | 24. Juni | 1996 | 24. Juli | 1996 |
+| [tab]Oman* | 17. August | 1989 | 16. November | 1994 |
+| [tab]Österreich* | 14. Juli | 1995 | 13. August | 1995 |
+| [tab]Pakistan* | 26. Februar | 1997 | 28. März | 1997 |
+| [tab]Palästina | 2. Januar | 2015 B | 1. Februar | 2015 |
+| [tab]Palau* | 30. September | 1996 B | 30. Oktober | 1996 |
+| [tab]Panama* | 1. Juli | 1996 | 31. Juli | 1996 |
+| [tab]Papua-Neuguinea | 14. Januar | 1997 | 13. Februar | 1997 |
+| [tab]Paraguay | 26. September | 1986 | 16. November | 1994 |
+| [tab]Philippinen* | 8. Mai | 1984 | 16. November | 1994 |
+| [tab]Polen | 13. November | 1998 | 13. Dezember | 1998 |
+| [tab]Portugal* | 3. November | 1997 | 3. Dezember | 1997 |
+| [tab]Ruanda | 18. Mai | 2023 | 17. Juni | 2023 |
+| [tab]Rumänien* | 17. Dezember | 1996 | 16. Januar | 1997 |
+| [tab]Russland* ** | 12. März | 1997 | 11. April | 1997 |
+| [tab]Salomoninseln | 23. Juni | 1997 | 23. Juli | 1997 |
+| [tab]Sambia | 7. März | 1983 | 16. November | 1994 |
+| [tab]Samoa | 14. August | 1995 | 13. September | 1995 |
+| [tab]São Tomé und Príncipe* | 3. November | 1987 | 16. November | 1994 |
+| [tab]Saudi-Arabien* | 24. April | 1996 | 24. Mai | 1996 |
+| [tab]Schweden* ** | 25. Juni | 1996 | 25. Juli | 1996 |
+| [tab]Schweiz* | 1. Mai | 2009 | 31. Mai | 2009 |
+| [tab]Senegal | 25. Oktober | 1984 | 16. November | 1994 |
+| [tab]Serbien* | 12. März | 2001 N | 27. April | 1992 |
+| [tab]Seychellen | 16. September | 1991 | 16. November | 1994 |
+| [tab]Sierra Leone | 12. Dezember | 1994 | 11. Januar | 1995 |
+| [tab]Simbabwe | 24. Februar | 1993 | 16. November | 1994 |
+| [tab]Singapur* | 17. November | 1994 | 17. Dezember | 1994 |
+| [tab]Slowakei | 8. Mai | 1996 | 7. Juni | 1996 |
+| [tab]Slowenien* | 16. Juni | 1995 N | 16. November | 1994 |
+| [tab]Somalia | 24. Juli | 1989 | 16. November | 1994 |
+| [tab]Spanien* | 15. Januar | 1997 | 14. Februar | 1997 |
+| [tab]Sri Lanka* | 19. Juli | 1994 | 16. November | 1994 |
+| [tab]St. Kitts und Nevis | 7. Januar | 1993 | 16. November | 1994 |
+| [tab]St. Lucia | 27. März | 1985 | 16. November | 1994 |
+| [tab]St. Vincent und die Grenadinen* | 1. Oktober | 1993 | 16. November | 1994 |
+| [tab]Südafrika* | 23. Dezember | 1997 | 22. Januar | 1998 |
+| [tab]Sudan* | 23. Januar | 1985 | 16. November | 1994 |
+| [tab]Suriname | 9. Juli | 1998 | 8. August | 1998 |
+| [tab]Tansania* | 30. September | 1985 | 16. November | 1994 |
+| [tab]Thailand* | 15. Mai | 2011 | 14. Juni | 2011 |
+| [tab]Timor-Leste* | 8. Januar | 2013 B | 7. Februar | 2013 |
+| [tab]Togo* | 16. April | 1985 | 16. November | 1994 |
+| [tab]Tonga | 2. August | 1995 B | 1. September | 1995 |
+| [tab]Trinidad und Tobago* | 25. April | 1986 | 16. November | 1994 |
+| [tab]Tschad | 14. August | 2009 | 13. September | 2009 |
+| [tab]Tschechische Republik | 21. Juni | 1996 | 21. Juli | 1996 |
+| [tab]Tunesien* | 24. April | 1985 | 16. November | 1994 |
+| [tab]Tuvalu | 9. Dezember | 2002 | 8. Januar | 2003 |
+| [tab]Uganda | 9. November | 1990 | 16. November | 1994 |
+| [tab]Ukraine* ** | 26. Juli | 1999 | 25. August | 1999 |
+| [tab]Ungarn* | 5. Februar | 2002 | 7. März | 2002 |
+| [tab]Uruguay* | 10. Dezember | 1992 | 16. November | 1994 |
+| [tab]Vanuatu | 10. August | 1999 | 9. September | 1999 |
+| [tab]Vereinigtes Königreich* ** | 25. Juli | 1997 B | 24. August | 1997 |
 | Anguilla | 25. Juli | 1997 | 24. August | 1997 |
 | Bermudas | 25. Juli | 1997 | 24. August | 1997 |
 | Britische Jungferninseln | 25. Juli | 1997 | 24. August | 1997 |
@@ -4318,9 +4319,9 @@ Geltungsbereich am 6. Juli 2020
 | Pitcairn-Inseln (Ducie, Oeno, <br>Henderson und Pitcairn) | 25. Juli | 1997 | 24. August | 1997 |
 | St. Helena und Nebengebiete <br>(Ascension und <br>Tristan da Cunha) | 25. Juli | 1997 | 24. August | 1997 |
 | Turks- und Caicosinseln | 25. Juli | 1997 | 24. August | 1997 |
-| Vietnam* | 25. Juli | 1994 | 16. November | 1994 |
-| Zypern | 12. Dezember | 1988 | 16. November | 1994 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| [tab]Vietnam* | 25. Juli | 1994 | 16. November | 1994 |
+| [tab]Zypern | 12. Dezember | 1988 | 16. November | 1994 |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
