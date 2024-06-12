@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2023-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20230921/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20230921-it-xml-3.xml"
+version: "2024-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20240613/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20240613-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Statuto di Roma<br>della Corte penale internazionale[^1]
 
 Concluso a Roma il 17 luglio 1998<br>Approvato dall’Assemblea federale il 22 giugno 2001[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001<br>Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 21 settembre 2023)
+(Stato 13 giugno 2024)
 
 *Preambolo*
 
@@ -652,7 +652,10 @@ Il Presidente, il primo Vicepresidente ed il Secondo Vicepresidente compongono l
 <sup>1.</sup> Il prima possibile dopo l’elezione dei giudici, la Corte si organizza in sezioni come previsto dall’articolo 34 paragrafo b). La Sezione degli appelli è composta dal presidente e da altri quattro giudici; la Sezione di primo grado e la Sezione preliminare sono ciascuna composte da almeno sei giudici. L’assegnazione dei giudici alle Sezioni è fondata sulla natura delle funzioni attribuite a ciascuna di esse e sulle competenze ed esperienza dei giudici eletti alla Corte, in modo tale che ciascuna sezione includa in misura adeguata membri con competenze specializzate in diritto e procedura penale, ed in diritto internazionale. La Sezione preliminare e la Sezione di primo grado sono composte in prevalenza da giudici aventi esperienza in materia di procedimenti penali.
 
 - 2. a) Le funzioni giudiziarie della Corte sono esercitate in ciascuna sezione dalle Camere.
-- b) i) La Camera di appello è composta da tutti i giudici della sezione degli appelli.
+-
+- [tab]
+- b) Fatta salva la sostituzione di un giudice ai sensi del Regolamento di procedura e di prova:[^23]
+- i) La Camera di appello è composta da tutti i giudici della sezione degli appelli.
   - ii) Le funzioni della Camera di primo grado sono esercitate da tre giudici della Sezione di primo grado.
   - iii) Le funzioni della Camera preliminare sono esercitate sia da tre giudici della Sezione preliminare, sia da un solo giudice di tale Sezione secondo il presente Statuto e il Regolamento di procedura e di prova.
 - c) Nessuna disposizione del presente paragrafo vieta la costituzione concomitante di più di una camera di primo grado o camera preliminare quando il carico di lavoro della Corte lo esiga.
@@ -2093,11 +2096,11 @@ Campo d’applicazione il 12 maggio 2022
 | Vanuatu | 2 dicembre | 2011 A | 1° febbraio | 2012 |
 | Venezuela | 7 giugno | 2000 | 1° luglio | 2002 |
 | Zambia | 13 novembre | 2002 | 1° febbraio | 2003 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Lo Statuto non vale per Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Lo Statuto non vale per Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
-**Svizzera**[^23]
+**Svizzera**[^24]
 
 Dichiarazione in virtù dell’articolo 87 paragrafi 1 e 2
 
@@ -2109,7 +2112,7 @@ La Corte può notificare per posta direttamente al destinatario in Svizzera le p
 
 Dichiarazione in virtù dell’articolo 103 paragrafo 1
 
-# Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale in Svizzera.
+Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale in Svizzera.
 
 [^1]: Le mod. del 10 giu. 2010 (RS 0.312.12; RU 2015 3833) e dell’11 giu. 2010 (RS 0.312.11; RU 2015 3825) sono introdotte nel presente testo. Le stesse valgono comunque unicamente nei rapporti con gli Stati parte. Vedi pertanto il loro specifico campo d’applicazione.
 [^2]: Art. 1 cpv. 1 del DF del 22 giu. 2001 (RU 2002 3741).
@@ -2133,4 +2136,5 @@ Dichiarazione in virtù dell’articolo 103 paragrafo 1
 [^20]: Introdotto dall’all. I n. 4 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2015 6(RU 2015 3825 3823; FF 2014 1827).
 [^21]: Nuovo testo giusta l’all. I n. 7 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).
 [^22]: Introdotto dall’all. I n. 5 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).
-[^23]: Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741).
+[^23]: Introdotto dall’emendamento del 13 dic. 2023, in vigore per la Svizzera dal 13 giu. 2024 (RU 2023 319).
+[^24]: Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741).
