@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2021-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20210218/it/xml/fedlex-data-admin-ch-eli-cc-2006-863-20210218-it-xml-2.xml"
+version: "2024-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20240614/it/xml/fedlex-data-admin-ch-eli-cc-2006-863-20240614-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo addizionale <br>della Convenzione delle Nazioni Unite contro <br>la Criminalità organizzata transnazionale per combattere <br>il traffico di migranti via terra, via mare e via aria
 
-Concluso a New York il 15 novembre 2000
+Concluso a New York il 15 novembre 2000<br>Approvato dall’Assemblea federale il 23 giugno 2006[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006<br>Entrato in vigore per la Svizzera il 26 novembre 2006
 
-Approvato dall’Assemblea federale il 23 giugno 2006[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
-
-Entrato in vigore per la Svizzera il 26 novembre 2006
-
-(Stato 18 febbraio 2021)
+(Stato 14 giugno 2024)
 
 *Preambolo*
 
@@ -329,39 +323,39 @@ Gli Stati Parte prendono in considerazione la conclusione di accordi bilaterali 
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 febbraio 2021
+Campo d’applicazione il 14 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A)<br>Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Afghanistan<sup>*</sup> | 2 febbraio | 2017 A | 4 marzo | 2017 |
+| Afghanistan* | 2 febbraio | 2017 A | 4 marzo | 2017 |
 | Albania | 21 agosto | 2002 | 28 gennaio | 2004 |
-| Algeria<sup>*</sup> | 9 marzo | 2004 | 8 aprile | 2004 |
+| Algeria* | 9 marzo | 2004 | 8 aprile | 2004 |
 | Angola | 19 settembre | 2014 A | 19 ottobre | 2014 |
 | Antigua e Barbuda | 17 febbraio | 2010 A | 19 marzo | 2010 |
-| Arabia Saudita<sup>*</sup> | 20 luglio | 2007 | 19 agosto | 2007 |
+| Arabia Saudita* | 20 luglio | 2007 | 19 agosto | 2007 |
 | Argentina | 19 novembre | 2002 | 28 gennaio | 2004 |
 | Armenia | 1° luglio | 2003 | 28 gennaio | 2004 |
 | Australia | 27 maggio | 2004 | 26 giugno | 2004 |
-| Austria<sup>**</sup> | 30 novembre | 2007 | 30 dicembre | 2007 |
-| Azerbaigian<sup>*</sup> | 30 ottobre | 2003 | 28 gennaio | 2004 |
-| Bahamas<sup>*</sup> | 26 settembre | 2008 | 26 ottobre | 2008 |
-| Bahrein<sup>*</sup> | 7 giugno | 2004 A | 7 luglio | 2004 |
+| Austria** | 30 novembre | 2007 | 30 dicembre | 2007 |
+| Azerbaigian* | 30 ottobre | 2003 | 28 gennaio | 2004 |
+| Bahamas* | 26 settembre | 2008 | 26 ottobre | 2008 |
+| Bahrein* | 7 giugno | 2004 A | 7 luglio | 2004 |
 | Barbados | 11 novembre | 2014 | 11 dicembre | 2014 |
-| Belarus | 25 giugno | 2003 | 28 gennaio | 2004 |
-| Belgio<sup>* **</sup> | 11 agosto | 2004 | 10 settembre | 2004 |
+| Belgio* ** | 11 agosto | 2004 | 10 settembre | 2004 |
 | Belize | 14 settembre | 2006 A | 14 ottobre | 2006 |
 | Benin | 30 agosto | 2004 | 29 settembre | 2004 |
+| Bielorussia* | 25 giugno | 2003 | 28 gennaio | 2004 |
 | Bosnia e Erzegovina | 24 aprile | 2002 | 28 gennaio | 2004 |
 | Botswana | 29 agosto | 2002 | 28 gennaio | 2004 |
 | Brasile | 29 gennaio | 2004 | 28 febbraio | 2004 |
-| Bulgaria<sup>**</sup> | 5 dicembre | 2001 | 28 gennaio | 2004 |
+| Bulgaria** | 5 dicembre | 2001 | 28 gennaio | 2004 |
 | Burkina Faso | 15 maggio | 2002 | 28 gennaio | 2004 |
 | Burundi | 24 maggio | 2012 | 23 giugno | 2012 |
 | Cambogia | 12 dicembre | 2005 | 11 gennaio | 2006 |
 | Camerun | 6 febbraio | 2006 | 8 marzo | 2006 |
 | Canada | 13 maggio | 2002 | 28 gennaio | 2004 |
 | Capo Verde | 15 luglio | 2004 | 14 agosto | 2004 |
-| Ceca, Repubblica<sup>**</sup> | 24 settembre | 2013 | 24 ottobre | 2013 |
+| Ceca, Repubblica** | 24 settembre | 2013 | 24 ottobre | 2013 |
 | Cile | 29 novembre | 2004 | 29 dicembre | 2004 |
 | Cipro | 6 agosto | 2003 | 28 gennaio | 2004 |
 | Comore | 15 dicembre | 2020 A | 14 gennaio | 2021 |
@@ -369,30 +363,30 @@ Campo d’applicazione il 18 febbraio 2021
 | Corea del Sud | 5 novembre | 2015 | 5 dicembre | 2015 |
 | Costa d’Avorio | 8 giugno | 2017 A | 8 luglio | 2017 |
 | Costa Rica | 7 agosto | 2003 | 28 gennaio | 2004 |
-| Croazia<sup>**</sup> | 24 gennaio | 2003 | 28 gennaio | 2004 |
-| Cuba<sup>*</sup> | 20 giugno | 2013 A | 20 luglio | 2013 |
+| Croazia** | 24 gennaio | 2003 | 28 gennaio | 2004 |
+| Cuba* | 20 giugno | 2013 A | 20 luglio | 2013 |
 | Danimarca <sup>a</sup> | 8 dicembre | 2006 | 7 gennaio | 2007 |
 | Dominica | 17 maggio | 2013 A | 16 giugno | 2013 |
 | Dominicana, Repubblica | 10 dicembre | 2007 | 9 gennaio | 2008 |
-| Ecuador<sup>*</sup> | 17 settembre | 2002 | 28 gennaio | 2004 |
+| Ecuador* | 17 settembre | 2002 | 28 gennaio | 2004 |
 | Egitto | 1° marzo | 2005 A | 31 marzo | 2005 |
-| El Salvador<sup>*</sup> | 18 marzo | 2004 | 17 aprile | 2004 |
-| Estonia<sup>**</sup> | 12 maggio | 2004 | 11 giugno | 2004 |
+| El Salvador* | 18 marzo | 2004 | 17 aprile | 2004 |
+| Estonia** | 12 maggio | 2004 | 11 giugno | 2004 |
 | Eswatini | 24 settembre | 2012 | 24 ottobre | 2012 |
-| Etiopia<sup>*</sup> | 22 giugno | 2012 A | 22 luglio | 2012 |
-| Figi<sup>*</sup> | 19 settembre | 2017 A | 19 ottobre | 2017 |
+| Etiopia* | 22 giugno | 2012 A | 22 luglio | 2012 |
+| Figi* | 19 settembre | 2017 A | 19 ottobre | 2017 |
 | Filippine | 28 maggio | 2002 | 28 gennaio | 2004 |
-| Finlandia<sup>**</sup> | 7 settembre | 2006 | 7 ottobre | 2006 |
+| Finlandia** | 7 settembre | 2006 | 7 ottobre | 2006 |
 | Francia | 29 ottobre | 2002 | 28 gennaio | 2004 |
 | Gabon | 10 maggio | 2019 A | 9 giugno | 2019 |
 | Gambia | 5 maggio | 2003 | 28 gennaio | 2004 |
 | Georgia | 5 settembre | 2006 | 5 ottobre | 2006 |
-| Germania<sup>**</sup> | 14 giugno | 2006 | 14 luglio | 2006 |
+| Germania** | 14 giugno | 2006 | 14 luglio | 2006 |
 | Ghana | 21 agosto | 2012 A | 20 settembre | 2012 |
 | Giamaica | 29 settembre | 2003 | 28 gennaio | 2004 |
 | Giappone | 11 luglio | 2017 | 10 agosto | 2017 |
 | Gibuti | 20 aprile | 2005 A | 20 maggio | 2005 |
-| Grecia<sup>* **</sup> | 11 gennaio | 2011 | 10 febbraio | 2011 |
+| Grecia* ** | 11 gennaio | 2011 | 10 febbraio | 2011 |
 | Grenada | 21 maggio | 2004 A | 20 giugno | 2004 |
 | Guatemala | 1° aprile | 2004 A | 1° maggio | 2004 |
 | Guinea | 8 giugno | 2005 A | 8 luglio | 2005 |
@@ -400,57 +394,58 @@ Campo d’applicazione il 18 febbraio 2021
 | Haiti | 19 aprile | 2011 | 19 maggio | 2011 |
 | Honduras | 18 novembre | 2008 A | 18 dicembre | 2008 |
 | India | 5 maggio | 2011 | 4 giugno | 2011 |
-| Indonesia<sup>*</sup> | 28 settembre | 2009 | 28 ottobre | 2009 |
+| Indonesia* | 28 settembre | 2009 | 28 ottobre | 2009 |
 | Iraq | 9 febbraio | 2009 A | 11 marzo | 2009 |
-| Italia<sup>**</sup> | 2 agosto | 2006 | 1° settembre | 2006 |
+| Italia** | 2 agosto | 2006 | 1° settembre | 2006 |
 | Kazakistan | 31 luglio | 2008 A | 30 agosto | 2008 |
 | Kenya | 5 gennaio | 2005 A | 4 febbraio | 2005 |
 | Kirghizistan | 2 ottobre | 2003 | 28 gennaio | 2004 |
 | Kiribati | 15 settembre | 2005 A | 15 ottobre | 2005 |
 | Kuwait | 12 maggio | 2006 A | 11 giugno | 2006 |
-| Laos<sup>*</sup> | 26 settembre | 2003 A | 28 gennaio | 2004 |
+| Laos* | 26 settembre | 2003 A | 28 gennaio | 2004 |
 | Lesotho | 24 settembre | 2004 | 24 ottobre | 2004 |
 | Lettonia | 23 aprile | 2003 | 28 gennaio | 2004 |
 | Libano | 5 ottobre | 2005 | 4 novembre | 2005 |
 | Liberia | 22 settembre | 2004 A | 22 ottobre | 2004 |
 | Libia | 24 settembre | 2004 | 24 ottobre | 2004 |
 | Liechtenstein | 20 febbraio | 2008 | 21 marzo | 2008 |
-| Lituania<sup>* **</sup> | 12 maggio | 2003 | 28 gennaio | 2004 |
+| Lituania** | 12 maggio | 2003 | 28 gennaio | 2004 |
 | Lussemburgo | 24 settembre | 2012 | 24 ottobre | 2012 |
 | Macedonia del Nord | 12 gennaio | 2005 | 11 febbraio | 2005 |
 | Madagascar | 15 settembre | 2005 | 15 ottobre | 2005 |
-| Malawi<sup>*</sup> | 17 marzo | 2005 A | 16 aprile | 2005 |
+| Malawi* | 17 marzo | 2005 A | 16 aprile | 2005 |
 | Mali | 12 aprile | 2002 | 28 gennaio | 2004 |
 | Malta | 24 settembre | 2003 | 28 gennaio | 2004 |
 | Mauritania | 22 luglio | 2005 A | 21 agosto | 2005 |
 | Maurizio | 24 settembre | 2003 A | 28 gennaio | 2004 |
-| Messico<sup>**</sup> | 4 marzo | 2003 | 28 gennaio | 2004 |
-| Moldova<sup>*</sup> | 16 settembre | 2005 | 16 ottobre | 2005 |
+| Messico** | 4 marzo | 2003 | 28 gennaio | 2004 |
+| Moldova* | 16 settembre | 2005 | 16 ottobre | 2005 |
 | Monaco | 5 giugno | 2001 | 28 gennaio | 2004 |
 | Mongolia | 27 giugno | 2008 A | 27 luglio | 2008 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Mozambico | 20 settembre | 2006 | 20 ottobre | 2006 |
-| Myanmar<sup>*</sup> | 30 marzo | 2004 A | 29 aprile | 2004 |
+| Myanmar* | 30 marzo | 2004 A | 29 aprile | 2004 |
 | Namibia | 16 agosto | 2002 | 28 gennaio | 2004 |
 | Nauru | 12 luglio | 2012 | 11 agosto | 2012 |
 | Nicaragua | 15 febbraio | 2006 A | 17 marzo | 2006 |
 | Niger | 18 marzo | 2009 A | 17 aprile | 2009 |
 | Nigeria | 27 settembre | 2001 | 28 gennaio | 2004 |
-| Norvegia<sup>**</sup> | 23 settembre | 2003 | 28 gennaio | 2004 |
+| Norvegia** | 23 settembre | 2003 | 28 gennaio | 2004 |
 | Nuova Zelanda <sup>b</sup> | 19 luglio | 2002 | 28 gennaio | 2004 |
 | Oman | 13 maggio | 2005 A | 12 giugno | 2005 |
-| Paesi Bassi<sup>**</sup><sup>c</sup> | 27 luglio | 2005 | 26 agosto | 2005 |
+| Paesi Bassi** <sup>c</sup> | 27 luglio | 2005 | 26 agosto | 2005 |
 | Aruba | 18 gennaio | 2007 | 18 gennaio | 2007 |
+| Curaçao | 13 giugno | 2024 | 13 giugno | 2024 |
 | Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Palau | 27 maggio | 2019 A | 26 giugno | 2019 |
 | Panama | 18 agosto | 2004 | 17 settembre | 2004 |
 | Paraguay | 23 settembre | 2008 A | 23 ottobre | 2008 |
 | Perù | 23 gennaio | 2002 | 28 gennaio | 2004 |
-| Polonia<sup>**</sup> | 26 settembre | 2003 | 28 gennaio | 2004 |
-| Portogallo<sup>**</sup> | 10 maggio | 2004 | 9 giugno | 2004 |
+| Polonia** | 26 settembre | 2003 | 28 gennaio | 2004 |
+| Portogallo** | 10 maggio | 2004 | 9 giugno | 2004 |
 | Regno Unito | 9 febbraio | 2006 | 11 marzo | 2006 |
 | Rep. Centrafricana | 6 ottobre | 2006 A | 5 novembre | 2006 |
-| Romania<sup>**</sup> | 4 dicembre | 2002 | 28 gennaio | 2004 |
+| Romania** | 4 dicembre | 2002 | 28 gennaio | 2004 |
 | Ruanda | 4 ottobre | 2006 | 3 novembre | 2006 |
 | Russia | 26 maggio | 2004 | 25 giugno | 2004 |
 | Saint Kitts e Nevis | 21 maggio | 2004 A | 20 giugno | 2004 |
@@ -461,34 +456,35 @@ Campo d’applicazione il 18 febbraio 2021
 | Senegal | 27 ottobre | 2003 | 28 gennaio | 2004 |
 | Serbia | 6 settembre | 2001 | 28 gennaio | 2004 |
 | Sierra Leone | 12 agosto | 2014 | 11 settembre | 2014 |
-| Siria<sup>*</sup> | 8 aprile | 2009 | 8 maggio | 2009 |
-| Slovacchia<sup>**</sup> | 21 settembre | 2004 | 21 ottobre | 2004 |
-| Slovenia<sup>**</sup> | 21 maggio | 2004 | 20 giugno | 2004 |
-| Spagna<sup>**</sup> | 1° marzo | 2002 | 28 gennaio | 2004 |
-| Stati Uniti<sup>*</sup> | 3 novembre | 2005 | 3 dicembre | 2005 |
-| Sudafrica<sup>*</sup> | 20 febbraio | 2004 | 21 marzo | 2004 |
-| Sudan<sup>*</sup> | 9 ottobre | 2018 | 8 novembre | 2018 |
+| Siria* | 8 aprile | 2009 | 8 maggio | 2009 |
+| Slovacchia** | 21 settembre | 2004 | 21 ottobre | 2004 |
+| Slovenia** | 21 maggio | 2004 | 20 giugno | 2004 |
+| Spagna** | 1° marzo | 2002 | 28 gennaio | 2004 |
+| Stati Uniti* | 3 novembre | 2005 | 3 dicembre | 2005 |
+| Sudafrica* | 20 febbraio | 2004 | 21 marzo | 2004 |
+| Sudan* | 9 ottobre | 2018 | 8 novembre | 2018 |
 | Suriname | 25 maggio | 2007 A | 24 giugno | 2007 |
-| Svezia<sup>**</sup> | 6 settembre | 2006 | 6 ottobre | 2006 |
+| Svezia** | 6 settembre | 2006 | 6 ottobre | 2006 |
 | Svizzera | 27 ottobre | 2006 | 26 novembre | 2006 |
 | Tagikistan | 8 luglio | 2002 A | 28 gennaio | 2004 |
 | Tanzania | 24 maggio | 2006 | 23 giugno | 2006 |
 | Timor–Leste | 9 novembre | 2009 A | 9 dicembre | 2009 |
 | Togo | 28 settembre | 2010 | 28 ottobre | 2010 |
 | Trinidad e Tobago | 6 novembre | 2007 | 6 dicembre | 2007 |
-| Tunisia<sup>*</sup> | 14 luglio | 2003 | 28 gennaio | 2004 |
+| Tunisia* | 14 luglio | 2003 | 28 gennaio | 2004 |
 | Turchia | 25 marzo | 2003 | 28 gennaio | 2004 |
 | Turkmenistan | 28 marzo | 2005 A | 27 aprile | 2005 |
-| Ucraina<sup>*</sup> | 21 maggio | 2004 | 20 giugno | 2004 |
-| Ungheria<sup>**</sup> | 22 dicembre | 2006 | 21 gennaio | 2007 |
-| [tab]Unione europea<sup>*</sup> | 6 settembre | 2006 | 6 ottobre | 2006 |
+| Ucraina* | 21 maggio | 2004 | 20 giugno | 2004 |
+| Uganda | 27 marzo | 2024 | 26 aprile | 2024 |
+| Ungheria** | 22 dicembre | 2006 | 21 gennaio | 2007 |
+| [tab]Unione europea* | 6 settembre | 2006 | 6 ottobre | 2006 |
 | Uruguay | 4 marzo | 2005 | 3 aprile | 2005 |
-| Venezuela<sup>*</sup> | 19 aprile | 2005 | 19 maggio | 2005 |
+| Venezuela* | 19 aprile | 2005 | 19 maggio | 2005 |
 | Zambia | 24 aprile | 2005 A | 24 maggio | 2005 |
-| * Riserve e dichiarazioni.** Obiezioni.Le * del campo d’applicazione qui sopra non comprendono le notifiche concernenti le autorità designate dagli Stati Parte ai sensi dell’art. 8 cpv. 6.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le * del campo d’applicazione qui sopra non comprendono le notifiche concernenti le autorità designate dagli Stati Parte ai sensi dell’art. 8 cpv. 6.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
 | <sup>b</sup> Il Prot. non vale per Tokelau. |  |  |  |  |
-| <sup>c</sup>Per il Regno in Europa. |  |  |  |  |
+| <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 Designazione dell’autorità Svizzera
 

@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2021-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20210218/fr/xml/fedlex-data-admin-ch-eli-cc-2006-863-20210218-fr-xml-2.xml"
+version: "2024-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20240614/fr/xml/fedlex-data-admin-ch-eli-cc-2006-863-20240614-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 27 octobre 2006
 
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 18 février 2021)
+(État le 14 juin 2024)
 
 *Préambule*
 
@@ -329,7 +329,7 @@ Les États parties envisagent la conclusion d’accords bilatéraux ou régionau
 
 (Suivent les signatures)
 
-Champ d’application le 18 février 2021
+Champ d’application le 14 juin 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -349,7 +349,7 @@ Champ d’application le 18 février 2021
 | Bahamas* | 26 septembre | 2008 | 26 octobre | 2008 |
 | Bahreïn* | 7 juin | 2004 A | 7 juillet | 2004 |
 | Barbade | 11 novembre | 2014 | 11 décembre | 2014 |
-| Bélarus | 25 juin | 2003 | 28 janvier | 2004 |
+| Bélarus* | 25 juin | 2003 | 28 janvier | 2004 |
 | Belgique* ** | 11 août | 2004 | 10 septembre | 2004 |
 | Belize | 14 septembre | 2006 A | 14 octobre | 2006 |
 | Bénin | 30 août | 2004 | 29 septembre | 2004 |
@@ -416,7 +416,7 @@ Champ d’application le 18 février 2021
 | Libéria | 22 septembre | 2004 A | 22 octobre | 2004 |
 | Libye | 24 septembre | 2004 | 24 octobre | 2004 |
 | Liechtenstein | 20 février | 2008 | 21 mars | 2008 |
-| Lituanie* ** | 12 mai | 2003 | 28 janvier | 2004 |
+| Lituanie** | 12 mai | 2003 | 28 janvier | 2004 |
 | Luxembourg | 24 septembre | 2012 | 24 octobre | 2012 |
 | Macédoine du Nord | 12 janvier | 2005 | 11 février | 2005 |
 | Madagascar | 15 septembre | 2005 | 15 octobre | 2005 |
@@ -440,11 +440,13 @@ Champ d’application le 18 février 2021
 | Norvège** | 23 septembre | 2003 | 28 janvier | 2004 |
 | Nouvelle-Zélande <sup>b</sup> | 19 juillet | 2002 | 28 janvier | 2004 |
 | Oman | 13 mai | 2005 A | 12 juin | 2005 |
+| Ouganda | 27 mars | 2024 | 26 avril | 2024 |
 | Palaos | 27 mai | 2019 A | 26 juin | 2019 |
 | Panama | 18 août | 2004 | 17 septembre | 2004 |
 | Paraguay | 23 septembre | 2008 A | 23 octobre | 2008 |
 | Pays-Bas** <sup>c</sup> | 27 juillet | 2005 | 26 août | 2005 |
 | Aruba | 18 janvier | 2007 | 18 janvier | 2007 |
+| Curaçao | 13 juin | 2024 | 13 juin | 2024 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pérou | 23 janvier | 2002 | 28 janvier | 2004 |
 | Philippines | 28 mai | 2002 | 28 janvier | 2004 |
@@ -485,10 +487,10 @@ Champ d’application le 18 février 2021
 | Uruguay | 4 mars | 2005 | 3 avril | 2005 |
 | Venezuela* | 19 avril | 2005 | 19 mai | 2005 |
 | Zambie | 24 avril | 2005 A | 24 mai | 2005 |
-| * Réserves et déclarations.<sup>**</sup> Objections.Les * du champ d’application ci-dessus ne comprennent pas les notifications concernant les autorités désignées des États parties, en vertu de l’art. 8, par. 6.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne |  |  |  |  |
-| <sup>a</sup>Le protocole ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
-| <sup>b</sup>Le protocole ne s’applique pas à Tokélaou. |  |  |  |  |
-| <sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.<sup>**</sup> Objections.Les * du champ d’application ci-dessus ne comprennent pas les notifications concernant les autorités désignées des États parties, en vertu de l’art. 8, par. 6.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> Le protocole ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
+| <sup>b</sup> Le protocole ne s’applique pas à Tokélaou. |  |  |  |  |
+| <sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Déclaration
 
@@ -502,7 +504,7 @@ Elisabethenstrasse 33
 
 Case postale
 
-4010 Basel
+4010 Bâle
 
 Tél. +41 (0)58 467 11 20
 

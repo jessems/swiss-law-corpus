@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2021-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20210218/de/xml/fedlex-data-admin-ch-eli-cc-2006-863-20210218-de-xml-2.xml"
+version: "2024-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20240614/de/xml/fedlex-data-admin-ch-eli-cc-2006-863-20240614-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2006**5899; BBl **2005** 6693
 
 Übersetzung
 
-Zusatzprotokoll <br>gegen die Schleusung**[^1]** von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität
+Zusatzprotokoll <br>gegen die Schleusung[^1] von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität
 
 Abgeschlossen in New York am 15. November 2000
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 18. Februar 2021)
+(Stand am 14. Juni 2024)
 
 *Präambel*
 
@@ -329,7 +329,7 @@ Die Vertragsstaaten erwägen den Abschluss zweiseitiger oder regionaler Überein
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. Februar 2021
+Geltungsbereich am 14. Juni 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -347,7 +347,7 @@ Geltungsbereich am 18. Februar 2021
 | Bahamas* | 26. September | 2008 | 26. Oktober | 2008 |
 | Bahrain* | 7. Juni | 2004 B | 7. Juli | 2004 |
 | Barbados | 11. November | 2014 | 11. Dezember | 2014 |
-| Belarus | 25. Juni | 2003 | 28. Januar | 2004 |
+| Belarus* | 25. Juni | 2003 | 28. Januar | 2004 |
 | Belgien* ** | 11. August | 2004 | 10. September | 2004 |
 | Belize | 14. September | 2006 B | 14. Oktober | 2006 |
 | Benin | 30. August | 2004 | 29. September | 2004 |
@@ -411,7 +411,7 @@ Geltungsbereich am 18. Februar 2021
 | Liberia | 22. September | 2004 B | 22. Oktober | 2004 |
 | Libyen | 24. September | 2004 | 24. Oktober | 2004 |
 | Liechtenstein | 20. Februar | 2008 | 21. März | 2008 |
-| Litauen* ** | 12. Mai | 2003 | 28. Januar | 2004 |
+| Litauen** | 12. Mai | 2003 | 28. Januar | 2004 |
 | Luxemburg | 24. September | 2012 | 24. Oktober | 2012 |
 | Madagaskar | 15. September | 2005 | 15. Oktober | 2005 |
 | Malawi* | 17. März | 2005 B | 16. April | 2005 |
@@ -432,6 +432,7 @@ Geltungsbereich am 18. Februar 2021
 | Nicaragua | 15. Februar | 2006 B | 17. März | 2006 |
 | Niederlande** <sup>c</sup> | 27. Juli | 2005 | 26. August | 2005 |
 | Aruba | 18. Januar | 2007 | 18. Januar | 2007 |
+| Curaçao | 13. Juni | 2024 | 13. Juni | 2024 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Niger | 18. März | 2009 B | 17. April | 2009 |
 | Nigeria | 27. September | 2001 | 28. Januar | 2004 |
@@ -477,6 +478,7 @@ Geltungsbereich am 18. Februar 2021
 | Tunesien* | 14. Juli | 2003 | 28. Januar | 2004 |
 | Türkei | 25. März | 2003 | 28. Januar | 2004 |
 | Turkmenistan | 28. März | 2005 B | 27. April | 2005 |
+| Uganda | 27. März | 2024 | 26. April | 2024 |
 | Ukraine<sup>*</sup> | 21. Mai | 2004 | 20. Juni | 2004 |
 | Ungarn** | 22. Dezember | 2006 | 21. Januar | 2007 |
 | Uruguay | 4. März | 2005 | 3. April | 2005 |
@@ -485,7 +487,7 @@ Geltungsbereich am 18. Februar 2021
 | Vereinigtes Königreich | 9. Februar | 2006 | 11. März | 2006 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 B | 5. November | 2006 |
 | Zypern | 6. August | 2003 | 28. Januar | 2004 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die von den Vertragsstaaten gemäss Artikel 8 Absatz 6 bestimmten Behörden sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die von den Vertragsstaaten gemäss Artikel 8 Absatz 6 bestimmten Behörden sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll findet keine Anwendung auf die Färöer und Grönland. |  |  |  |  |
 | <sup>b</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 | <sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
