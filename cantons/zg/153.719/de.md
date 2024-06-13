@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.719"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2019-01-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.719/versions/1921/show_as_json"
+version: "2024-06-14"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.719/versions/2580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21513"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Kindes- und Erwachsenenschutz \*
 
-Vom 24. Januar 2013 (Stand 5. Januar 2019)
+Vom 24. Januar 2013 (Stand 14. Juni 2024)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -27,10 +27,10 @@ verfügt:
 
 - a) Beratung adoptierter Personen bei der Auskunftssuche nach den Personalien der leiblichen Eltern (Art. 268c Abs. 3 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 [ZGB][^6]);
 - b) Mitwirkung bei der Abklärung der Bewilligungsvoraussetzungen und bei der Aufsicht im Rahmen der Adoptivkindervermittlung (Art. 269c Abs. 3 ZGB);
-- c) Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen vom 19. Oktober 1996 (HKsÜ)[^7] sowie das Haager Erwachsenenschutzübereinkommen vom 13. Januar 2000 (HEsÜ)[^8] und als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 2007 [BG-KKE][^9]);
-- d) Zuständigkeit für die Aufnahme eines Pflegekindes zum Zweck der späteren Adoption (Art. 316 Abs. 1<sup>bis</sup> ZGB);
-- e) Verbindungsstelle zur kantonalen Migrationsbehörde (Art. 8 der Verordnung über die Adoption vom 29. Juni 2011 [Adoptionsverordnung, AdoV][^10]);
-- f) Erstellung von Mustern für Pflegeverträge und Formulare für Gesuche und Meldungen, Erlass von Richtlinien für die Festsetzung von Pflegegeldern und Herausgabe von Merkblättern über die Rechte und Pflichten von Eltern und Pflegeeltern (§ 4 Abs. 3 PAKV[^11]).
+- c) \* Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen vom 19. Oktober 1996 (HKsÜ)[^7], das Haager Erwachsenenschutzübereinkommen vom 13. Januar 2000 (HEsÜ)[^8], das Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen vom 22. Juni 2001 (BG-HAÜ)[^9] sowie als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 2007 [BG-KKE][^10]);
+- d) \* Zuständigkeit für die Aufnahme eines Pflegekindes zum Zweck der späteren Adoption (Art. 316 Abs. 1<sup>bis</sup> ZGB) sowie das Verfahren bzw. Ausstellen der Eignungsbescheinigung zur Adoption und der Fortsetzung des Adoptionsverfahrens (Matching Entscheid);
+- e) Verbindungsstelle zur kantonalen Migrationsbehörde (Art. 8 der Verordnung über die Adoption vom 29. Juni 2011 [Adoptionsverordnung, AdoV][^11]);
+- f) Erstellung von Mustern für Pflegeverträge und Formulare für Gesuche und Meldungen, Erlass von Richtlinien für die Festsetzung von Pflegegeldern und Herausgabe von Merkblättern über die Rechte und Pflichten von Eltern und Pflegeeltern (§ 4 Abs. 3 PAKV[^12]).
 
 ###### § 2
 
@@ -45,6 +45,8 @@ GS 2013/006
 | 24.01.2013 | 01.01.2013 | Erlass | Erstfassung | GS 2013/006 |
 | 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
 | 14.12.2018 | 05.01.2019 | Erlasstitel | geändert | GS 2019/005 |
+| 07.06.2024 | 14.06.2024 | § 1 Abs. 1, c) | geändert | GS 2024/038 |
+| 07.06.2024 | 14.06.2024 | § 1 Abs. 1, d) | geändert | GS 2024/038 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -53,6 +55,8 @@ GS 2013/006
 | Erlass | 24.01.2013 | 01.01.2013 | Erstfassung | GS 2013/006 |
 | Erlasstitel | 14.12.2018 | 05.01.2019 | geändert | GS 2019/005 |
 | Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
+| § 1 Abs. 1, c) | 07.06.2024 | 14.06.2024 | geändert | GS 2024/038 |
+| § 1 Abs. 1, d) | 07.06.2024 | 14.06.2024 | geändert | GS 2024/038 |
 
 [^1]: BGS 153.1
 [^2]: BGS 211.1
@@ -62,6 +66,7 @@ GS 2013/006
 [^6]: SR 210
 [^7]: SR 0.211.231.011
 [^8]: SR 0.211.232.1
-[^9]: SR 211.222.32
-[^10]: SR 211.221.36
-[^11]: BGS 213.41
+[^9]: SR 211.221.31
+[^10]: SR 211.222.32
+[^11]: SR 211.221.36
+[^12]: BGS 213.41
