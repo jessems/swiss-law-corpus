@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240101-de-xml-4.xml"
+version: "2024-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240615/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240615-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Inverkehrbringen von und den Umgang <br>mit Biozidproduk
 
 (Biozidprodukteverordnung, VBP)
 
-vom 18. Mai 2005 (Stand am 1. Januar 2024)
+vom 18. Mai 2005 (Stand am 15. Juni 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1413,7 +1413,7 @@ Ergibt die Kontrolle, dass Verstösse gegen die in Artikel 58 Absatz 2 genannten
 Soweit der Vollzug des Gesundheitsschutzes betroffen ist, ist die Übertragung eingeschränkt auf:
 
 - a. die analytische Überprüfung von Stichproben (Art. 53 Abs. 1 Bst. c);
-- [tab] b.[^252] die Prüfung von Gesuchen auf Vollständigkeit nach Artikel 16 Absatz 2 und die Bewertung der Unterlagen nach Artikel 17.
+- b.[^252] die Prüfung von Gesuchen auf Vollständigkeit nach Artikel 16 Absatz 2 und die Bewertung der Unterlagen nach Artikel 17.
 
 ## 4. Abschnitt: Weitergabe von Daten
 
@@ -1488,7 +1488,7 @@ Anhang 2
 
 (Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1 und 3, 10 Abs. 1, 11 Abs. 2 und 3, 22,<br>31 Abs. 1, 62 Abs. 2 und 62*c*Abs. 1)
 
-# Unionsliste genehmigter Wirkstoffe[^268]
+# Unionsliste genehmigter Wirkstoffe<sup>[^268]</sup>
 
 Anhang 3
 
@@ -1991,7 +1991,7 @@ Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder v
 [^63]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
 [^64]: Berichtigung vom 24. Sept. 2019 (AS 2019 3037).
 [^65]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 15. Dez. 2020 (AS 2020 5125).
-[^66]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[^66]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 [^67]: Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
 [^68]: Aufgehoben durch Ziff. I der V vom 31. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 817).
 [^69]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
@@ -2193,7 +2193,7 @@ Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder v
 [^265]: Eingefügt durch Anhang Ziff. 1 der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220).
 [^266]: SR 813.11
 [^267]: Der Inhalt der Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 1. Sie gilt in der Fassung vom 1. September 2021.
-[^268]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/518 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Unionsliste der genehmigten Wirkstoffe gilt in der Fassung vom 1. Oktober 2023.
+[^268]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/211 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Die Unionsliste der genehmigten Wirkstoffe gilt in der Fassung vom 15. Juni 2024.
 [^269]: Siehe Fussnote zu Art. 1b Abs. 3.
 [^270]: SR 814.600
 [^271]: SR 814.610

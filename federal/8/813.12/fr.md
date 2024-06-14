@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240101-fr-xml-4.xml"
+version: "2024-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20240615/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20240615-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la mise sur le marché et l’utilisation<br>des produi
 
 (Ordonnance sur les produits biocides, OPBio)
 
-du 18 mai 2005 (État le 1<sup>er</sup> janvier 2024)
+du 18 mai 2005 (État le 15 juin 2024)
 
 Le Conseil fédéral suisse,
 
@@ -1824,7 +1824,7 @@ Annexe 10
 
 # Types de produits
 
-## Groupe 1:Désinfectants
+## Groupe 1: Désinfectants
 
 Ces types de produits ne comprennent pas les produits nettoyants qui ne sont pas destinés à avoir un effet biocide, notamment la lessive liquide, la lessive en poudre et les produits similaires.
 
@@ -1847,7 +1847,7 @@ Les produits de cette catégorie sont des produits biocides utilisés pour l’h
 
 Produits utilisés pour désinfecter l’eau potable destinée aux hommes et aux animaux.
 
-## Groupe 2:Produits de protection
+## Groupe 2: Produits de protection
 
 Sauf indication contraire, ces types de produits ne concernent que des produits visant à prévenir le développement microbien et le développement des algues.
 
@@ -1883,7 +1883,7 @@ Produits utilisés pour prévenir ou lutter contre la formation de moisissures s
 
 Produits utilisés pour protéger les fluides utilisés pour le travail ou la coupe du métal, du verre ou d’autres matériaux contre les altérations microbiennes.
 
-## Groupe 3:Produits antiparasitaires
+## Groupe 3: Produits antiparasitaires
 
 - *Type de produits 14:* Rodenticides
 
@@ -1913,7 +1913,7 @@ Produits utilisés pour lutter contre les organismes nuisibles (qu’il s’agis
 
 Produits utilisés pour lutter contre les vertébrés autres que ceux déjà couverts par les autres types de produits de ce groupe, par d’autres moyens qu’en les repoussant ou en les attirant.
 
-## Groupe 4:Autres produits biocides
+## Groupe 4: Autres produits biocides
 
 - *Type de produits 21:* Produits antisalissure
 
@@ -2189,7 +2189,7 @@ Produits utilisés pour désinfecter et préserver la totalité ou certaines par
 [^264]: Introduit par l’annexe ch. 1 de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
 [^265]: RS 813.11
 [^266]: Le contenu de la liste des substances actives qui se prêtent à la procédure simplifiée n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 1. La version en vigueur est celle du 1er septembre 2021.
-[^267]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/518 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste de l’Union des substances actives approuvées a effet dans la version du 1er octobre 2023.
+[^267]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/211 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste de l’Union des substances actives approuvées a effet dans la version du 15 juin 2024.
 [^268]: Cf. note de bas de page relative à l’art. 1b, al. 3.
 [^269]: RS 814.600
 [^270]: RS 814.610
