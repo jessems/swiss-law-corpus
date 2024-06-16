@@ -4,14 +4,14 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen"
 lang: "de"
-version: "2021-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20210219/de/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20210219-de-xml-5.xml"
+version: "2024-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20240617/de/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20240617-de-xml-2.xml"
 format: "akn"
 ---
 
 0.274.132
 
-AS **1994**2824, **1995**1085; BBl **1993**III 1261
+AS **1994**2824; **1995**1085; BBl **1993**III 1261
 
 Übersetzung
 
@@ -19,7 +19,7 @@ AS **1994**2824, **1995**1085; BBl **1993**III 1261
 
 Abgeschlossen in Den Haag am 18. März 1970 <br>Von der Bundesversammlung genehmigt am 9. Juni 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994 <br>Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 19. Februar 2021)
+(Stand am 17. Juni 2024)
 
 Die Unterzeichnerstaaten dieses Übereinkommens
 
@@ -339,7 +339,7 @@ Geschehen in Den Haag am 18. März 1970 in englischer und französischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 19. Februar 2021
+Geltungsbereich am 17. Juni 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -362,6 +362,7 @@ Geltungsbereich am 19. Februar 2021
 | Estland* <sup>a</sup> | 2. Februar | 1996 B | 11. Juli | 1998 |
 | Finnland* | 7. April | 1976 | 6. Juni | 1976 |
 | Frankreich* | 7. August | 1974 | 6. Oktober | 1974 |
+| Georgien* <sup>a</sup> | 31. Mai | 2021 B | 20. August | 2022 |
 | Griechenland* | 18. Januar | 2005 | 19. März | 2005 |
 | Indien* <sup>a</sup> | 7. Februar | 2007 B | 23. November | 2009 |
 | Island* <sup>a</sup> | 10. November | 2008 B | 23. November | 2009 |
@@ -381,6 +382,7 @@ Geltungsbereich am 19. Februar 2021
 | Mexiko* <sup>a</sup> | 27. Juli | 1989 B | 13. Januar | 1995 |
 | Monaco* <sup>a</sup> | 17. Januar | 1986 B | 13. Januar | 1995 |
 | Montenegro* <sup>a</sup> | 16. Januar | 2012 B | 19. Mai | 2015 |
+| Nicaragua* <sup>a</sup> | 27. Februar | 2019 B | 20. August | 2022 |
 | Niederlande* | 8. April | 1981 | 7. Juni | 1981 |
 | Aruba* | 28. Mai | 1986 | 27. Juli | 1986 |
 | Nordmazedonien* <sup>a</sup> | 19. März | 2009 B | 2. November | 2020 |
@@ -417,8 +419,9 @@ Geltungsbereich am 19. Februar 2021
 | Insel Man* | 16. April | 1980 B | 15. Juni | 1980 |
 | Jersey* | 6. Januar | 1987 B | 7. März | 1987 |
 | Kaimaninseln* | 16. September | 1980 B | 15. November | 1980 |
+| Vietnam* <sup>a</sup> | 4. März | 2020 B | 20. August | 2022 |
 | Zypern* <sup>a</sup> | 13. Januar | 1983 B | 13. Januar | 1995 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: www.hcch.net > Français > Instruments > Conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.<sup>b</sup> Bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abkommen, welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der SAR anwendbar.<sup>c</sup> Auf Grund einer Erklärung der Volksrepublik China vom 16. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite des Ministeriums für Auswärtige Angelegenheiten des Königreichs der Niederlande: <br>https://treatydatabase.overheid.nl/en/Treaty/Details/002883.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Datum des Inkrafttretens ist jenes zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.<sup>b</sup> Bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abkommen, welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der SAR anwendbar.<sup>c</sup> Auf Grund einer Erklärung der Volksrepublik China vom 16. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 

@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale"
 lang: "fr"
-version: "2021-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20210219/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20210219-fr-xml-5.xml"
+version: "2024-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20240617/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20240617-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur l’obtention des preuves à l’étranger <br>en matière civ
 
 Conclue à La Haye le 18 mars 1970<br>Approuvée par l’Assemblée fédérale le 9 juin 1994[^1]<br>Instrument de ratification déposé par la Suisse le 2 novembre 1994<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1995
 
-(État le 19 février 2021)
+(État le 17 juin 2024)
 
 Les États signataires de la présente Convention,
 
@@ -339,7 +339,7 @@ Fait à La Haye, le 18 mars 1970, en français et en anglais, les deux textes fa
 
 (Suivent les signatures)
 
-Champ d’application le 19 février 2021
+Champ d’application le 17 juin 2024
 
 | États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -360,9 +360,9 @@ Champ d’application le 19 février 2021
 | Macao* <sup>c</sup> | 16 décembre | 1999 | 20 décembre | 1999 |
 | Chypre* <sup>a</sup> | 13 janvier | 1983 A | 13 janvier | 1995 |
 | Colombie<sup>a</sup> | 13 janvier | 2012 A | 19 mai | 2015 |
+| Corée (Sud)* <sup>a</sup> | 14 décembre | 2009 A | 22 novembre | 2011 |
 | Costa Rica<sup>a</sup> | 16 mars | 2016 A | 31 janvier | 2017 |
 | Croatie* <sup>a</sup> | 1<sup>er</sup> octobre | 2009 A | 22 novembre | 2011 |
-| Corée (Sud)* <sup>a</sup> | 14 décembre | 2009 A | 22 novembre | 2011 |
 | Danemark* | 20 juin | 1972 | 7 octobre | 1972 |
 | Espagne* | 22 mai | 1987 | 21 juillet | 1987 |
 | Estonie* <sup>a</sup> | 2 février | 1996 A | 11 juillet | 1998 |
@@ -372,6 +372,7 @@ Champ d’application le 19 février 2021
 | Porto Rico | 9 février | 1973 A | 10 avril | 1973 |
 | Finlande* | 7 avril | 1976 | 6 juin | 1976 |
 | France* | 7 août | 1974 | 6 octobre | 1974 |
+| Géorgie* <sup>a</sup> | 31 mai | 2021 A | 20 août | 2022 |
 | Grèce* | 18 janvier | 2005 | 19 mars | 2005 |
 | Hongrie* <sup>a</sup> | 13 juillet | 2004 A | 11 novembre | 2005 |
 | Inde* <sup>a</sup> | 7 février | 2007 A | 23 novembre | 2009 |
@@ -390,6 +391,7 @@ Champ d’application le 19 février 2021
 | Mexique* <sup>a</sup> | 27 juillet | 1989 A | 13 janvier | 1995 |
 | Monaco* <sup>a</sup> | 17 janvier | 1986 A | 13 janvier | 1995 |
 | Monténégro<sup>* a</sup> | 16 janvier | 2012 A | 19 mai | 2015 |
+| Nicaragua* <sup>a</sup> | 27 février | 2019 A | 20 août | 2022 |
 | Norvège* | 3 août | 1972 | 7 octobre | 1972 |
 | Pays-Bas* | 8 avril | 1981 | 7 juin | 1981 |
 | Aruba* | 28 mai | 1986 | 27 juillet | 1986 |
@@ -418,7 +420,8 @@ Champ d’application le 19 février 2021
 | Turquie* | 13 août | 2004 | 12 octobre | 2004 |
 | Ukraine* <sup>a</sup> | 1<sup>er</sup> février | 2001 A | 12 mars | 2002 |
 | Venezuela* <sup>a</sup> | 1<sup>er</sup> novembre | 1993 A | 11 juillet | 1998 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’adhésion est soumise à une procédure d’acceptation. La date d’entrée en vigueur est celle entre la Suisse et cet État partie ou ce territoire.<sup>b</sup> Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une <br>déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997,<br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,<br>les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.<sup>c</sup> Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,<br>la convention est applicable à la Région administrative spéciale de Macao à partir du<br>20 déc. 1999. |  |  |  |  |
+| Vietnam* <sup>a</sup> | 4 mars | 2020 A | 20 août | 2022 |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/002883.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’adhésion est soumise à une procédure d’acceptation. La date d’entrée en vigueur est celle entre la Suisse et cet État partie ou ce territoire.<sup>b</sup> Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une <br>déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997,<br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,<br>les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.<sup>c</sup> Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,<br>la convention est applicable à la Région administrative spéciale de Macao à partir du<br>20 déc. 1999. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -457,7 +460,7 @@ Conformément à l’art. 23, la Suisse déclare que les commissions rogatoires 
 
 a) Autorités centrales cantonales
 
-Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut être consultée en ligne à l’adresse suivante: https://www.rhf.admin.ch > Droit civil > autorités > Liste des autorités centrales cantonales
+Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut être consultée en ligne à l’adresse suivante: www.rhf.admin.ch > Droit civil > autorités > Liste des autorités centrales cantonales
 
 Pour déterminer l’autorité centrale compétente à raison du lieu, on peut consulter en ligne la banque de données des localités et tribunaux suisses à l’adresse suivante: www.elorge.admin.ch
 

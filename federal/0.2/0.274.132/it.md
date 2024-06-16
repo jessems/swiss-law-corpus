@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale"
 lang: "it"
-version: "2021-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20210219/it/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20210219-it-xml-5.xml"
+version: "2024-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20240617/it/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20240617-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>sull’assunzione all’estero delle prove<br>in materia civile o commerciale
 
-Conclusa all’Aja il 18 marzo 1970
+Conclusa all’Aja il 18 marzo 1970<br>Approvata dall’Assemblea federale il 9 giugno 1994[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994<br>Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-Approvata dall’Assemblea federale il 9 giugno 1994[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
-
-Entrata in vigore per la Svizzera il 1° gennaio 1995
-
-(Stato 19 febbraio 2021)
+(Stato 17 giugno 2024)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -345,9 +339,9 @@ Fatto all’Aja, il 18 marzo 1970, in francese ed in inglese, i due testi facent
 
 (Seguono le firme)
 
-Campo d’applicazione il 19 febbraio 2021
+Campo d’applicazione il 17 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania* <sup>a</sup> | 16 luglio | 2010 A | 22 novembre | 2011 |
 | Andorra <sup>a</sup> | 26 aprile | 2017 A | 2 novembre | 2020 |
@@ -372,6 +366,7 @@ Campo d’applicazione il 19 febbraio 2021
 | Estonia* <sup>a</sup> | 2 febbraio | 1996 A | 11 luglio | 1998 |
 | Finlandia* | 7 aprile | 1976 | 6 giugno | 1976 |
 | Francia* | 7 agosto | 1974 | 6 ottobre | 1974 |
+| Georgia*<sup>a</sup> | 31 maggio | 2021 A | 20 agosto | 2022 |
 | Germania* | 27 aprile | 1979 | 26 giugno | 1979 |
 | Grecia* | 18 gennaio | 2005 | 19 marzo | 2005 |
 | India* <sup>a</sup> | 7 febbraio | 2007 A | 23 novembre | 2009 |
@@ -390,6 +385,7 @@ Campo d’applicazione il 19 febbraio 2021
 | Messico* <sup>a</sup> | 27 luglio | 1989 A | 13 gennaio | 1995 |
 | Monaco* <sup>a</sup> | 17 gennaio | 1986 A | 13 gennaio | 1995 |
 | Montenegro* <sup>a</sup> | 16 gennaio | 2012 A | 19 maggio | 2015 |
+| Nicaragua* <sup>a</sup> | 27 febbraio | 2019 A | 20 agosto | 2022 |
 | Norvegia* | 3 agosto | 1972 | 7 ottobre | 1972 |
 | Paesi Bassi* | 8 aprile | 1981 | 7 giugno | 1981 |
 | Aruba* | 28 maggio | 1986 | 27 luglio | 1986 |
@@ -424,7 +420,8 @@ Campo d’applicazione il 19 febbraio 2021
 | Ucraina* <sup>a</sup> | 1° febbraio | 2001 A | 12 marzo | 2002 |
 | Ungheria* <sup>a</sup> | 13 luglio | 2004 A | 11 novembre | 2005 |
 | Venezuela* <sup>a</sup> | 1° novembre | 1993 A | 11 luglio | 1998 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet della Conferenza dell’Aja: www.hcch.net > Français > Instruments > Conventions, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella tra la Svizzera e questo Stato parte o questo territorio.<sup>b</sup> Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione d’estensione territoriale della Gran Bretagna. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi che erano applicabili ad Hong Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano applicabili alla RAS.<sup>c</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
+| Vietnam* <sup>a</sup> | 4 marzo | 2020 A | 20 agosto | 2022 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo in inglese può essere consultato sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/002883.html oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella tra la Svizzera e questo Stato parte o questo territorio.<sup>b</sup> Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione d’estensione territoriale della Gran Bretagna. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi che erano applicabili ad Hong Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano applicabili alla RAS.<sup>c</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -463,7 +460,7 @@ Conformemente all’articolo 23, la Svizzera dichiara che le rogatorie aventi pe
 
 a) Autorità centrali cantonali
 
-Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può essere consultata all’indirizzo seguente: https://www.rhf.admin.ch > Diritto civile > autorità > Lista delle autorità centrali cantonali
+Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può essere consultata all’indirizzo seguente: www.rhf.admin.ch > Diritto civile > autorità > Lista delle autorità centrali cantonali
 
 Per determinare l’autorità svizzera competente per luogo si può consultare la banca dati delle località e dei tribunali svizzeri all’indirizzo seguente:
 
