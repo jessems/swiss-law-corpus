@@ -4,8 +4,8 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Übereinkommen vom 18. November 1974 über ein Internationales Energieprogramm (mit Anlage)"
 lang: "de"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20200708/de/xml/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20200708-de-xml-2.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20240618/de/xml/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20240618-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen in Paris am 18. November 1974 <br>Von der Bundesversammlung genehmigt am 12. März 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 8. Dezember 1975 <br>In Kraft getreten für die Schweiz am 19. Januar 1976
 
-(Stand am 8. Juli 2020)
+(Stand am 18. Juni 2024)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark, <br>der Bundesrepublik Deutschland, Irlands, der Italienischen Republik, Japans, <br>Kanadas, des Grossherzogtums Luxemburg, des Königreichs der Niederlande, <br>der Republik Österreich, des Königreichs Schweden, der Schweizerischen <br>Eidgenossenschaft, Spaniens, der Republik Türkei, des Vereinigten Königreichs Grossbritannien und Nordirland und der Vereinigten Staaten von Amerika,
 
@@ -485,11 +485,12 @@ Die Agentur hat folgende Organe:
 
 - – einen Verwaltungsrat,
 - – einen Geschäftsführenden Ausschuss,
-- – Ständige Gruppen für
-- – Notstandsfragen
-- – den Ölmarkt
-- – langfristige Zusammenarbeit
-- – die Beziehungen zu Förderländern und zu anderen Verbraucherländern.
+- –
+  Ständige Gruppen für:
+  - – Notstandsfragen
+  - – den Ölmarkt
+  - – langfristige Zusammenarbeit
+  - – die Beziehungen zu Förderländern und zu anderen Verbraucherländern.
 
 <sup>2.</sup> Der Verwaltungsrat oder der Geschäftsführende Ausschuss kann mit Stimmenmehrheit jedes andere für die Durchführung des Programms erforderliche Organ einsetzen.
 
@@ -864,7 +865,7 @@ Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsfü
 
 Die Berichte der Ständigen Gruppe für Notstandsfragen über die in dieser Anlage genannten Angelegenheiten werden dem Geschäftsführenden Ausschuss bis zum 1. April 1975 vorgelegt. Der Geschäftsführende Ausschuss unterbreitet dem Verwaltungsrat gegebenenfalls Vorschläge; dieser beschliesst darüber bis zum 1. Juli 1975 mit Stimmenmehrheit, sofern nicht Artikel 7 Absatz 2 dieser Anlage etwas anderes bestimmt.
 
-Geltungsbereich am 8. Juli 2020
+Geltungsbereich am 18. Juni 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -881,6 +882,7 @@ Geltungsbereich am 8. Juli 2020
 | Japan | 18. November | 1974 U | 19. Januar | 1976 |
 | Kanada | 17. Dezember | 1975 | 19. Januar | 1976 |
 | Korea (Süd-) | 18. März | 2002 B | 28. März | 2002 |
+| Litauen | 10. Februar | 2022 B | 20. Februar | 2022 |
 | Luxemburg | 24. April | 1975 | 19. Januar | 1976 |
 | Mexiko | 7. Februar | 2018 B | 17. Februar | 2018 |
 | Neuseeland | 29. Dezember | 1976 B | 8. Januar | 1977 |
@@ -900,7 +902,7 @@ Geltungsbereich am 8. Juli 2020
 | [tab]Guernsey | 15. Februar | 1980 | 15. Februar | 1980 |
 | [tab]Insel Man | 15. Februar | 1980 | 15. Februar | 1980 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup>Für das Königreich in Europa. |  |  |  |  |
+| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärungen
 
