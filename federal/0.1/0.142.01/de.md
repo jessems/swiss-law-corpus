@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Satzung vom 19. Oktober 1953 der Internationalen Organisation für Migrationen"
 lang: "de"
-version: "2024-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20240403/de/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20240403-de-xml-5.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20240618/de/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20240618-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Satzung <br>der Internationalen Organisation für Migrationen<sup>[^1]</sup>
 
 Angenommen am 19. Oktober 1953[^2] und geändert am 20. Mai 1987 <br>Änderungen genehmigt von der Bundesversammlung am 29. September 1988[^3], <br>angenommen von der Schweiz am 2. Dezember 1988 und <br>in Kraft getreten am 14. November 1989
 
-(Stand am 3. April 2024)
+(Stand am 18. Juni 2024)
 
 *Präambel*
 
@@ -271,7 +271,7 @@ Die Mitgliedsregierungen des Zwischenstaatlichen Komitees für Europäische Ausw
 
 Der französische, englische und spanische Wortlaut dieser Satzung ist gleichermassen verbindlich.
 
-Geltungsbereich am 3. April 2024
+Geltungsbereich am 18. Juni 2024
 
 | Vertragsstaaten | Annahme Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -328,6 +328,7 @@ Geltungsbereich am 3. April 2024
 | Guinea-Bissau | 23. November | 1998 | 23. November | 1998 |
 | Guyana | 5. Dezember | 2011 | 5. Dezember | 2011 |
 | Haiti | 28. November | 1995 | 28. November | 1995 |
+| Heiliger Stuhl | 5. Dezember | 2011 | 5. Dezember | 2011 |
 | Honduras | 13. November | 1967 | 13. November | 1967 |
 | Indien | 18. Juni | 2008 | 18. Juni | 2008 |
 | Iran | 27. November | 2001 | 27. November | 2001 |
@@ -435,6 +436,7 @@ Geltungsbereich am 3. April 2024
 | Tschechische Republik | 28. November | 1995 | 28. November | 1995 |
 | Tunesien | 3. Juni | 1999 | 3. Juni | 1999 |
 | Türkei | 30. November | 2004 | 30. November | 2004 |
+| Turkmenistan | 26. November | 2013 | 26. November | 2013 |
 | Tuvalu | 30. Juni | 2016 | 30. Juni | 2016 |
 | Uganda | 27. Mai | 1992 | 27. Mai | 1992 |
 | Ukraine | 27. November | 2001 | 27. November | 2001 |

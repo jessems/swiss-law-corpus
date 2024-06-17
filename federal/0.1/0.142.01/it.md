@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Costituzione del 19 ottobre 1953 dell'Organizzazione internazionale per le migrazioni"
 lang: "it"
-version: "2024-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20240403/it/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20240403-it-xml-5.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20240618/it/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20240618-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Costituzione<br>dell’Organizzazione internazionale<br>per le migrazioni<sup>[^1]</sup>
 
-Accettata il 19 ottobre 1953[^2] ed emendata il 20 maggio 1987
+Accettata il 19 ottobre 1953[^2] ed emendata il 20 maggio 1987<br>Emendamenti approvati dall’Assemblea federale il 29 settembre 1988[^3]<br>Accettati dalla Svizzera il 2 dicembre 1988 ed entrati in vigore il 14 novembre 1989
 
-Emendamenti approvati dall’Assemblea federale il 29 settembre 1988[^3]
-
-accettati dalla Svizzera il 2 dicembre 1988 ed entrati in vigore il 14 novembre 1989
-
-(Stato 3 aprile 2024)
+(Stato 18 giugno 2024)
 
 *Preambolo*
 
@@ -277,9 +273,9 @@ I Governi membri del comitato intergovernativo per le migrazioni europee i quali
 
 I testi francese, inglese e spagnolo della presente Costituzione sono considerati come ugualmente autentici.
 
-Campo d’applicazione il 3 aprile 2024
+Campo d’applicazione il 18 giugno 2024
 
-| Stati partecipanti | Accettazione Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Accettazione<br>Adesione (A)<br>Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 4 giugno | 2004 | 4 giugno | 2004 |
 | Albania | 26 maggio | 1993 | 26 maggio | 1993 |
@@ -416,6 +412,7 @@ Campo d’applicazione il 3 aprile 2024
 | Salomone, Isole | 30 giugno | 2016 | 30 giugno | 2016 |
 | Samoa | 25 novembre | 2014 | 25 novembre | 2014 |
 | Santa Lucia | 24 novembre | 2015 | 24 novembre | 2015 |
+| Santa Sede | 5 dicembre | 2011 | 5 dicembre | 2011 |
 | São Tomé e Príncipe | 24 novembre | 2015 | 24 novembre | 2015 |
 | Seicelle | 5 dicembre | 2011 | 5 dicembre | 2011 |
 | Senegal | 29 novembre | 1994 | 29 novembre | 1994 |
@@ -442,6 +439,7 @@ Campo d’applicazione il 3 aprile 2024
 | Trinidad e Tobago | 29 giugno | 2009 | 29 giugno | 2009 |
 | Tunisia | 3 giugno | 1999 | 3 giugno | 1999 |
 | Turchia | 30 novembre | 2004 | 30 novembre | 2004 |
+| Turkmenistan | 26 novembre | 2013 | 26 novembre | 2013 |
 | Tuvalu | 30 giugno | 2016 | 30 giugno | 2016 |
 | Ucraina | 27 novembre | 2001 | 27 novembre | 2001 |
 | Uganda | 27 maggio | 1992 | 27 maggio | 1992 |

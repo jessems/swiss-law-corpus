@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Constitution du 19 octobre 1953 de l'Organisation internationale pour les migrations"
 lang: "fr"
-version: "2024-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20240403/fr/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20240403-fr-xml-5.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20240618/fr/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20240618-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Amendements approuvés par l’Assemblée fédérale le 29 septembre 1988[^3]
 
 Acceptés par la Suisse le 2 décembre 1988 et entrés en vigueur le 14 novembre 1989
 
-(État le 3 avril 2024)
+(État le 18 juin 2024)
 
 *Préambule*
 
@@ -275,7 +275,7 @@ Les gouvernements membres du Comité intergouvernemental pour les migrations eur
 
 Les textes français, anglais et espagnol de la présente Constitution sont considérés comme également authentiques.
 
-Champ d’application le 3 avril 2024
+Champ d’application le 18 juin 2024
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -416,6 +416,7 @@ Champ d’application le 3 avril 2024
 | Russie | 19 avril | 2021 | 19 avril | 2021 |
 | Rwanda | 2 décembre | 2002 | 2 décembre | 2002 |
 | Saint-Kitts-et-Nevis | 24 novembre | 2015 | 24 novembre | 2015 |
+| Saint-Siège | 5 décembre | 2011 | 5 décembre | 2011 |
 | Saint-Vincent-et-les Grenadines | 27 novembre | 2012 | 27 novembre | 2012 |
 | Sainte-Lucie | 24 novembre | 2015 | 24 novembre | 2015 |
 | Samoa | 25 novembre | 2014 | 25 novembre | 2014 |
@@ -442,6 +443,7 @@ Champ d’application le 3 avril 2024
 | Tonga | 5 décembre | 2016 | 5 décembre | 2016 |
 | Trinité-et-Tobago | 29 juin | 2009 | 29 juin | 2009 |
 | Tunisie | 3 juin | 1999 | 3 juin | 1999 |
+| Turkménistan | 26 novembre | 2013 | 26 novembre | 2013 |
 | Turquie | 30 novembre | 2004 | 30 novembre | 2004 |
 | Tuvalu | 30 juin | 2016 | 30 juin | 2016 |
 | Ukraine | 27 novembre | 2001 | 27 novembre | 2001 |
