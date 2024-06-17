@@ -4,8 +4,8 @@ sr: "0.142.115.981"
 eli: "https://fedlex.data.admin.ch/eli/cc/41/464_470_450"
 title: "Traité du 9 février 1920 concernant le Spitzberg (Norvège) (avec annexe)"
 lang: "fr"
-version: "2019-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20190308/fr/xml/fedlex-data-admin-ch-eli-cc-41-464_470_450-20190308-fr-xml-2.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20240618/fr/xml/fedlex-data-admin-ch-eli-cc-41-464_470_450-20240618-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,9 +19,9 @@ Traité<br>concernant le Spitzberg
 
 Conclu à Paris le 9 février 1920<br>Instrument d’adhésion déposé par la Suisse le 30 juin 1925<br>Entré en vigueur pour la Suisse le 14 août 1925
 
-(Etat le 8 mars 2019)
+(État le 18 juin 2024)
 
-Le Président des Etats‑Unis d’Amérique, Sa Majesté le Roi de Grande-Bretagne et d’Irlande et des Territoires britanniques au delà des Mers, Empereur des Indes,<br>Sa Majesté le Roi de Danemark, le Président de la République française, Sa Majesté le Roi d’Italie, Sa Majesté l’Empereur du Japon, Sa Majesté le Roi de Norvège,<br>Sa Majesté la Reine des Pays‑Bas, Sa Majesté le Roi de Suède,
+Le Président des États‑Unis d’Amérique, Sa Majesté le Roi de Grande-Bretagne et d’Irlande et des Territoires britanniques au delà des Mers, Empereur des Indes,<br>Sa Majesté le Roi de Danemark, le Président de la République française, Sa Majesté le Roi d’Italie, Sa Majesté l’Empereur du Japon, Sa Majesté le Roi de Norvège,<br>Sa Majesté la Reine des Pays‑Bas, Sa Majesté le Roi de Suède,
 
 désireux, en reconnaissant la souveraineté de la Norvège sur l’archipel du Spitzberg, y compris l’île aux Ours, de voir ces régions pourvues d’un régime équitable propre à en assurer la mise en valeur et l’utilisation pacifique,
 
@@ -41,7 +41,7 @@ Les navires et ressortissants de toutes les Hautes Parties Contractantes seront 
 
 Il appartiendra à la Norvège de maintenir, prendre ou édicter les mesures propres à assurer la conservation et, s’il y a lieu, la reconstitution de la faune et de la flore dans lesdites régions et leurs eaux territoriales, étant entendu que ces mesures devront toujours être également applicables aux ressortissants de toutes les Hautes Parties Contractantes sans exemptions, privilèges et faveurs quelconques, directs ou indirects, au profit de l’une quelconque d’entre elles.
 
-Les occupants dont les droits seront reconnus selon les termes des art. 6 et 7 jouiront du droit exclusif de chasse sur leurs fonds de terre: 1° à proximité des habitations, des maisons, des magasins, des usines, des installations aménagées aux fins de l’exploitation du fonds de terre, dans les conditions fixées par les règlements de la police locale; 2° dans un rayon de 10 kilomètres autour du siège principal des entreprises ou exploitations; et dans les deux cas sous réserve de l’observation des règlements édictés par le gouvernement norvégien dans les conditions énoncées au présent article.
+Les occupants dont les droits seront reconnus selon les termes des art. 6 et 7 jouiront du droit exclusif de chasse sur leurs fonds de terre: 1° à proximité des habitations, des maisons, des magasins, des usines, des installations aménagées aux fins de l’exploitation du fonds de terre, dans les conditions fixées par les règlements de la police locale; 2° dans un rayon de 10 kilomètres autour du siège principal des entreprises ou exploitations, et dans les deux cas sous réserve de l’observation des règlements édictés par le gouvernement norvégien dans les conditions énoncées au présent article.
 
 ###### Art. 3
 
@@ -81,7 +81,7 @@ Il ne pourra être effectué d’expropriation que pour cause d’utilité publi
 
 ###### Art. 8
 
-La Norvège s’engage à pourvoir les régions visées à l’article premier d’un régime minier qui, notamment au point de vue des impôts, taxes ou redevances de toutes natures, des conditions générales et particulières du travail, devra exclure tous privilèges, monopoles ou faveurs tant au profit de l’Etat qu’au profit des ressortissants d’une des Hautes Parties Contractantes, y compris la Norvège, et assurer au personnel salarié de toute catégorie les garanties de salaires et de protection nécessaires à leur bien‑être physique, moral et intellectuel.
+La Norvège s’engage à pourvoir les régions visées à l’article premier d’un régime minier qui, notamment au point de vue des impôts, taxes ou redevances de toutes natures, des conditions générales et particulières du travail, devra exclure tous privilèges, monopoles ou faveurs tant au profit de l’État qu’au profit des ressortissants d’une des Hautes Parties Contractantes, y compris la Norvège, et assurer au personnel salarié de toute catégorie les garanties de salaires et de protection nécessaires à leur bien‑être physique, moral et intellectuel.
 
 Les impôts, taxes et droits qui seront perçus devront être exclusivement consacrés auxdites régions et ne pourront être établis que dans la mesure où ils seront justifiés par leur objet.
 
@@ -127,7 +127,7 @@ Annexe
 
 <sup>4.</sup> Le Commissaire pourra requérir des réclamants la production de tous autres documents, actes ou informations qu’il jugerait nécessaires.
 
-<sup>5.</sup> Le Commissaire examinera les revendications ainsi notifiées. A cette fin, il pourra recourir à telle assistance technique qu’il jugerait nécessaire et, le cas échéant, faire procéder à une enquête sur place.
+<sup>5.</sup> Le Commissaire examinera les revendications ainsi notifiées. À cette fin, il pourra recourir à telle assistance technique qu’il jugerait nécessaire et, le cas échéant, faire procéder à une enquête sur place.
 
 <sup>6.</sup> La rémunération du Commissaire sera fixée d’un commun accord par le Gouvernement danois et les autres Gouvernements intéressés. Le Commissaire fixera lui‑même la rémunération des adjoints‑qu’il jugera nécessaire d’employer.
 
@@ -173,7 +173,7 @@ Dans l’examen des revendications, le Tribunal devra prendre en considération:
   Les circonstances suivantes:
   - 1) La date à laquelle le terrain revendiqué a été occupé pour la première fois par le réclamant ou ses auteurs;
   - 2) La date à laquelle la revendication a été notifiée au Gouvernement du réclamant;
-  - 3) La mesure dans laquelle le réclamant ou ses auteurs ont développé et exploité le terrain revendiqué par le réclamant. A cet égard, le Tribunal devra tenir compte des circonstances ou des entraves qui, par suite de l’existence de l’état de guerre de 1914 à 1919, ont pu empêcher les réclamants de poursuivre leur réclamation.
+  - 3) La mesure dans laquelle le réclamant ou ses auteurs ont développé et exploité le terrain revendiqué par le réclamant. À cet égard, le Tribunal devra tenir compte des circonstances ou des entraves qui, par suite de l’existence de l’état de guerre de 1914 à 1919, ont pu empêcher les réclamants de poursuivre leur réclamation.
 
 <sup>10.</sup> Toutes les dépenses du Tribunal seront partagées entre les réclamants dans la proportion fixée par le Tribunal. Dans le cas où le montant des sommes déposées selon les stipulations de l’al. 6 viendrait à dépasser celui des frais du Tribunal, le solde en serait remboursé aux personnes dont les réclamations ont été admises, et cela dans la proportion jugée équitable par le Tribunal.
 
@@ -185,9 +185,9 @@ Le Gouvernement norvégien, dans un délai de trois mois après qu’il aura re�
 
 Toute réclamation qui n’aura pas été notifiée au Commissaire conformément à l’al. 1 du par. 1 ou qui, n’ayant pas été admise par lui, n’aura pas été soumise au Tribunal conformément au par. 2, sera considérée comme définitivement éteinte.
 
-Champ d’application le 8 mars 2019
+Champ d’application le 18 juin 2024
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entreé en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entreé en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 23 novembre | 1925 A | 23 novembre | 1925 |
 | Afrique du Sud | 29 décembre | 1923 | 14 août | 1925 |
@@ -205,10 +205,10 @@ Champ d’application le 8 mars 2019
 | Corée (Nord) | 16 mars | 2016 A | 16 mars | 2016 |
 | Corée (Sud) | 7 septembre | 2012 A | 7 septembre | 2012 |
 | Danemark | 24 janvier | 1924 | 14 août | 1925 |
-| Egypte | 13 septembre | 1925 A | 13 septembre | 1925 |
+| Égypte | 13 septembre | 1925 A | 13 septembre | 1925 |
 | Espagne | 12 novembre | 1925 A | 12 novembre | 1925 |
 | Estonie | 7 avril | 1930 A | 7 avril | 1930 |
-| Etats-Unis | 2 avril | 1924 | 14 août | 1925 |
+| États-Unis | 2 avril | 1924 | 14 août | 1925 |
 | Finlande | 12 août | 1925 A | 14 août | 1925 |
 | France | 6 septembre | 1924 | 14 août | 1925 |
 | Grèce | 21 octobre | 1925 A | 21 octobre | 1925 |
@@ -234,6 +234,7 @@ Champ d’application le 8 mars 2019
 | Slovaquie | 21 février | 2017 S | 1<sup>er</sup> janvier | 1993 |
 | Suède | 15 septembre | 1924 | 14 août | 1925 |
 | Suisse | 30 juin | 1925 A | 14 août | 1925 |
+| Turquie | 11 avril | 2024 A | 11 avril | 2024 |
 | Venezuela | 8 février | 1928 A | 8 février | 1928 |
 
 [^1]: [RO 39 102. RO 50 802]. Actuellement «les conv. internationales des télécommunications du 25 oct. 1973 (RO 1976 994) et du 6 nov. 1982 (RS 0.784.16) et les constitution et conv. de l’Union internationale des télécommunications, du 22 déc. 1992 (RS 0.784.01/02)».

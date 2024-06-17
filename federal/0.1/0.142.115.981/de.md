@@ -4,8 +4,8 @@ sr: "0.142.115.981"
 eli: "https://fedlex.data.admin.ch/eli/cc/41/464_470_450"
 title: "Vertrag vom 9. Februar 1920 über Spitzbergen (mit Beilage)"
 lang: "de"
-version: "2019-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20190308/de/xml/fedlex-data-admin-ch-eli-cc-41-464_470_450-20190308-de-xml-2.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20240618/de/xml/fedlex-data-admin-ch-eli-cc-41-464_470_450-20240618-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 30. Juni 1925
 
 In Kraft getreten für die Schweiz am 14. August 1925
 
-(Stand am 8. März 2019)
+(Stand am 18. Juni 2024)
 
 Der Präsident der Vereinigten Staaten von Amerika; Seine Majestät der König <br>von Grossbritannien und Irland und der Überseeischen Britischen Lande, <br>Kaiser von Indien; Seine Majestät der König von Dänemark; der Präsident <br>der Französischen Republik; Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan; Seine Majestät der König von Norwegen; Ihre Majestät <br>die Königin der Niederlande; Seine Majestät der König von Schweden,
 
@@ -191,7 +191,7 @@ Binnen drei Monaten nach Empfang eines Beschlusses trifft die Norwegische Regier
 
 Jede Forderung, die nicht gemäss Ziffer 1 des Paragraphen 1 beim Kommissar angemeldet oder, wenn er sie nicht anerkannt hat, gemäss Paragraph 2 dem Gerichtshof überwiesen worden ist, gilt als endgültig erloschen.
 
-Geltungsbereich am 8. März 2019
+Geltungsbereich am 18. Juni 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -237,9 +237,10 @@ Geltungsbereich am 8. März 2019
 | Spanien | 12. November | 1925 B | 12. November | 1925 |
 | Südafrika | 29. Dezember | 1923 | 14. August | 1925 |
 | Tschechische Republik | 21. Juni | 2006 N | 1. Januar | 1993 |
+| Türkei | 11. April | 2024 B | 11. April | 2024 |
 | Ungarn | 29. Oktober | 1927 B | 29. Oktober | 1927 |
 | Venezuela | 8. Februar | 1928 B | 8. Februar | 1928 |
 | Vereinigte Staaten | 2. April | 1924 | 4. August | 1925 |
 | Vereinigtes Königreich | 29. Dezember | 1923 | 14. August | 1925 |
 
-[^1]: [AS 39 98. AS 50 774]. Heute: Internationaler Fernmeldevertrag vom 25. Okt. 1973 (AS 1976 993) und vom 6. Nov. 1982 (SR 0.784.16), sowie die Konstitution und die Konvention der Internationalen Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.01/02).
+[^1]: [AS 39 98. AS 50 774]. Heute: Internationaler Fernmeldevertrag vom 25. Okt. 1973 (AS 1976 993) und vom 6. Nov. 1982 (SR 0.784.16), sowie die Konstitution und die Konvention der Internationalen Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.01, 0.784.02).

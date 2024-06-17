@@ -4,26 +4,22 @@ sr: "0.142.115.981"
 eli: "https://fedlex.data.admin.ch/eli/cc/41/464_470_450"
 title: "Trattato del 9 febbraio 1920 concernente lo Spitzberg (Norvegia) (con Annesso)"
 lang: "it"
-version: "2019-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20190308/it/xml/fedlex-data-admin-ch-eli-cc-41-464_470_450-20190308-it-xml-2.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20240618/it/xml/fedlex-data-admin-ch-eli-cc-41-464_470_450-20240618-it-xml-2.xml"
 format: "akn"
 ---
 
 0.142.115.981
 
-CS **11** 678
+<sup></sup>CS **11** 678
 
 Traduzione
 
 Trattato<br>concernente lo Spitzberg
 
-Conchiuso a Parigi il 9 febbraio 1920
+Conchiuso a Parigi il 9 febbraio 1920<br>Istrumento d’adesione depositato dalla Svizzera il 30 giugno 1925<br>Entrato in vigore per la Svizzera il 14 agosto 1925
 
-Istrumento d’adesione depositato dalla Svizzera il 30 giugno 1925
-
-Entrato in vigore per la Svizzera il 14 agosto 1925
-
-(Stato 8 marzo 2019)
+(Stato 18 giugno 2024)
 
 Il Presidente degli Stati Uniti d’America, Sua Maestà il Re di Gran Bretagna <br>e Irlanda e dei Territori Britannici di là dai Mari, Imperatore delle Indie, <br>Sua Maestà il Re di Danimarca, il Presidente della Repubblica Francese, <br>Sua Maestà il Re d’Italia, Sua Maestà l’Imperatore del Giappone, Sua Maestà<br>il Re di Norvegia, Sua Maestà la Regina dei Paesi Bassi, Sua Maestà il Re di Svezia,
 
@@ -189,9 +185,9 @@ Il Governo norvegese, in un termine di tre mesi da che avrà ricevuto una decisi
 
 Ogni reclamo che non sarà stato notificato al Commissario conformemente al paragrafo primo numero 1°, o che, non essendo stato ammesso da lui, non sarà stato sottoposto al Tribunale in conformità al paragrafo 2, sarà considerato come definitivamente estinto.
 
-Campo d’applicazione l’8 marzo 2019
+Campo d’applicazione il 18 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 23 novembre | 1925 A | 23 novembre | 1925 |
 | Albania | 29 aprile | 1930 A | 29 aprile | 1930 |
@@ -237,6 +233,7 @@ Campo d’applicazione l’8 marzo 2019
 | Sudafrica | 29 dicembre | 1923 | 14 agosto | 1925 |
 | Svezia | 15 settembre | 1924 | 14 agosto | 1925 |
 | Svizzera | 30 giugno | 1925 A | 14 agosto | 1925 |
+| Turchia | 11 aprile | 2024 A | 11 aprile | 2024 |
 | Ungheria | 29 ottobre | 1927 A | 29 ottobre | 1927 |
 | Venezuela | 8 febbraio | 1928 A | 8 febbraio | 1928 |
 
