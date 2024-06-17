@@ -4,8 +4,8 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Accordo del 18 novembre 1974 istitutivo di un programma internazionale dell'energia (con All.)"
 lang: "it"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20200708/it/xml/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20200708-it-xml-2.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20240618/it/xml/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20240618-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 Traduzione
 
-Accordo istitutivo<br>di un programma internazionale dell’energia
+Accordo istitutivo <br>di un programma internazionale dell’energia
 
-Conchiuso a Parigi il 18 novembre 1974<br>Approvato dall’Assemblea federale il 12 marzo 1975[^1]<br>Istrumenti di ratificazione depositati dalla Svizzera l’8 dicembre 1975<br>Entrato in vigore per la Svizzera il 19 gennaio 1976
+Conchiuso a Parigi il 18 novembre 1974 <br>Approvato dall’Assemblea federale il 12 marzo 1975[^1] <br>Istrumenti di ratificazione depositati dalla Svizzera l’8 dicembre 1975 <br>Entrato in vigore per la Svizzera il 19 gennaio 1976
 
-(Stato 8 luglio 2020)
+(Stato 18 giugno 2024)
 
-I Governi della Repubblica d’Austria, del Regno del Belgio, del Canada,<br>del Regno di Danimarca, della Repubblica federale di Germania, del Giappone,<br>del Regno Unito della Gran Bretagna e dell’Irlanda del Nord, dell’Irlanda,<br>della Repubblica italiana, del Granducato del Lussemburgo, del Regno dei<br>Paesi Bassi, della Spagna, degli Stati Uniti d’America, del Regno di Svezia,<br>della Confederazione Svizzera e della Repubblica Turca,
+I Governi della Repubblica d’Austria, del Regno del Belgio, del Canada, <br>del Regno di Danimarca, della Repubblica federale di Germania, del Giappone, <br>del Regno Unito della Gran Bretagna e dell’Irlanda del Nord, dell’Irlanda, <br>della Repubblica italiana, del Granducato del Lussemburgo, del Regno dei <br>Paesi Bassi, della Spagna, degli Stati Uniti d’America, del Regno di Svezia, <br>della Confederazione Svizzera e della Repubblica Turca,
 
 Desiderando assicurare rifornimenti petroliferi a condizioni ragionevoli ed eque;
 
@@ -35,7 +35,7 @@ Decisi a ridurre la loro dipendenza dalle importazioni petrolifere attraverso sf
 
 Convinti che questi obiettivi possono essere raggiunti soltanto con sforzi comuni e continui nell’ambito di organismi efficienti;
 
-Manifestando l’intenzione che tali organismi siano creati nel quadro dell’Organizzazione per la Cooperazione e lo Sviluppo Economici;,
+Manifestando l’intenzione che tali organismi siano creati nel quadro dell’Organizzazione per la Cooperazione e lo Sviluppo Economici;
 
 Riconoscendo che altri Paesi Membri dell’Organizzazione per la Cooperazione e lo Sviluppo Economici possono manifestare l’intenzione di collaborare a tali sforzi;
 
@@ -500,11 +500,12 @@ L’Agenzia ha i seguenti organi:
 
 - – un Consiglio direttivo
 - – un Comitato di Gestione
-- – Gruppi Permanenti per
-- – problemi di emergenza
-- – mercatistica
-- – cooperazione a lungo termine
-- – relazioni con i Paesi produttori e altri Paesi consumatori.
+- –
+  Gruppi Permanenti per:
+  - – problemi di emergenza
+  - – mercatistica
+  - – cooperazione a lungo termine
+  - – relazioni con i Paesi produttori e altri Paesi consumatori.
 
 <sup>2.</sup> Il Consiglio direttivo o il Comitato di Gestione può decidere, a maggioranza, di istituire qualsiasi altro organo necessario per l’esecuzione del Programma.
 
@@ -890,9 +891,9 @@ Il Gruppo Permanente per i problemi di emergenza vaglierà gli elementi dei Capi
 
 I rapporti del Gruppo Permanente per i problemi di emergenza, relativi agli argomenti menzionati nel presente Allegato, saranno sottoposti al Comitato di Gestione entro il 1° aprile 1975. Il Comitato avanzerà, ove occorra, sue proposte al Consiglio direttivo il quale, a maggioranza, deciderà su queste proposte entro il 1° luglio 1975, fatto salvo quanto previsto nell’Articolo 7 paragrafo 2 del presente Allegato.
 
-Campo d’applicazione l’8 luglio 2020
+Campo d’applicazione il 18 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 17 maggio | 1979 A | 27 maggio | 1979 |
 | Austria<sup>*</sup> | 30 giugno | 1976 | 10 luglio | 1976 |
@@ -909,6 +910,7 @@ Campo d’applicazione l’8 luglio 2020
 | Grecia | 15 luglio | 1977 A | 25 luglio | 1977 |
 | Irlanda | 28 luglio | 1975 | 19 gennaio | 1976 |
 | Italia | 3 febbraio | 1978 | 13 febbraio | 1978 |
+| Lituania | 10 febbraio | 2022 A | 20 febbraio | 2022 |
 | Lussemburgo | 24 aprile | 1975 | 19 gennaio | 1976 |
 | Messico | 7 febbraio | 2018 A | 17 febbraio | 2018 |
 | Nuova Zelanda | 29 dicembre | 1976 A | 8 gennaio | 1977 |
@@ -926,7 +928,7 @@ Campo d’applicazione l’8 luglio 2020
 | Turchia | 24 aprile | 1981 | 4 maggio | 1981 |
 | Ungheria | 23 maggio | 1997 A | 2 giugno | 1997 |
 | * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni, non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>L’Acc. s’applica unicamente al Regno in Europa. |  |  |  |  |
+| <sup>a</sup> L’Acc. s’applica unicamente al Regno in Europa. |  |  |  |  |
 
 Dichiarazioni
 

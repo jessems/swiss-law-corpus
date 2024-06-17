@@ -4,8 +4,8 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Accord du 18 novembre 1974 relatif à un programme international de l'énergie (avec annexe)"
 lang: "fr"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20200708/fr/xml/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20200708-fr-xml-2.xml"
+version: "2024-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20240618/fr/xml/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20240618-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 8 décembre 1975
 
 Entré en vigueur pour la Suisse le 19 janvier 1976
 
-(Etat le 8 juillet 2020)
+(État le 18 juin 2024)
 
 Les Gouvernements de la République fédérale d’Allemagne, de la République d’Autriche, du Royaume de Belgique, du Canada, du royaume de Danemark, de l’Espagne, des États‑Unis d’Amérique, de l’Irlande, de la République italienne, du Japon, du Grand‑Duché de Luxembourg, du Royaume des Pays‑Bas, du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord, du Royaume de Suède, de la Confédération suisse et de la République turque,
 
@@ -503,11 +503,12 @@ L’Agence comprend les organes suivants:
 
 - – un Conseil de Direction
 - – un Comité de Gestion
-- – des Groupes Permanents sur
-- – les questions urgentes
-- – le marché pétrolier
-- – la coopération à long terme
-- – les relations avec les pays producteurs et les autres pays consommateurs.
+- –
+  des Groupes Permanents sur:
+  - – les questions urgentes
+  - – le marché pétrolier
+  - – la coopération à long terme
+  - – les relations avec les pays producteurs et les autres pays consommateurs.
 
 <sup>2.</sup> Le Conseil de Direction ou le Comité de Gestion, se prononçant à la majorité, peuvent créer tout autre organe nécessaire à la mise en œuvre du Programme.
 
@@ -900,7 +901,7 @@ Le Groupe Permanent sur les questions urgentes examinera tous les éléments des
 
 Les rapports du Groupe Permanent sur les questions urgentes, relatifs aux sujets mentionnés dans la présente Annexe, seront soumis au Comité de Gestion avant le 1<sup>er</sup> avril 1975. Le Comité de Gestion soumettra, le cas échéant, des propositions au Conseil de Direction qui, se prononçant à la majorité et le 1<sup>er</sup> juillet 1975 au plus tard, prendra une décision au sujet de ces propositions, sous réserve des dispositions de l’Art. 7, al. 2, de la présente Annexe.
 
-Champ d'application le 8 juillet 2020
+Champ d’application le 18 juin 2024
 
 | États parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -921,6 +922,7 @@ Champ d'application le 8 juillet 2020
 | Irlande | 28 juillet | 1975 | 19 janvier | 1976 |
 | Italie | 3 février | 1978 | 13 février | 1978 |
 | Japon | 18 novembre | 1974 Si | 19 janvier | 1976 |
+| Lituanie | 10 février | 2022 A | 20 février | 2022 |
 | Luxembourg | 24 avril | 1975 | 19 janvier | 1976 |
 | Mexique | 7 février | 2018 A | 17 février | 2018 |
 | Nouvelle-Zélande | 29 décembre | 1976 A | 8 janvier | 1977 |
@@ -935,7 +937,7 @@ Champ d'application le 8 juillet 2020
 | Suède* | 18 décembre | 1975 | 19 janvier | 1976 |
 | Suisse* | 8 décembre | 1975 | 19 janvier | 1976 |
 | Turquie | 24 avril | 1981 | 4 mai | 1981 |
-| * Réserves et déclarationsLes réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au ROLes textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe |  |  |  |  |
 
 Déclarations
 
