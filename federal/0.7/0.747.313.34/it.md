@@ -4,20 +4,22 @@ sr: "0.747.313.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/716_772_780"
 title: "Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole concernenti la competenza penale in materia di urto fra navi e altri avvenimenti di navigazione"
 lang: "it"
-version: "2010-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/716_772_780/20100812/it/xml/fedlex-data-admin-ch-eli-cc-1956-716_772_780-20100812-it-xml-2.xml"
+version: "2024-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/716_772_780/20240620/it/xml/fedlex-data-admin-ch-eli-cc-1956-716_772_780-20240620-it-xml-4.xml"
 format: "akn"
 ---
 
 0.747.313.34
 
-Traduzione*[^1]*
+<sup></sup>RU **195****6** 780; FF **1953** III pag. 781 ediz. franc., pag. 749 ediz. ted.
+
+Traduzione
 
 Convenzione internazionale<br>per l’unificazione di alcune regole concernenti<br>la competenza penale in materia di urto fra navi e altri<br>avvenimenti di navigazione
 
-Conchiusa a Bruxelles il 10 maggio 1952<br>Approvata dall’Assemblea federale il 17 marzo 1954[^2]<br>Strumento di adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 20 novembre 1955
+Conchiusa a Bruxelles il 10 maggio 1952<br>Approvata dall’Assemblea federale il 17 marzo 1954[^1]<br>Strumento di adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 20 novembre 1955
 
-(Stato 12 agosto 2010)
+(Stato 20 giugno 2024)
 
 Le Alte Parti contraenti,
 
@@ -89,38 +91,60 @@ Fatto a Bruxelles, in un solo esemplare, il 10 maggio 1952, nelle lingue frances
 
 (Seguono le firme)
 
-Campo d'applicazione il 12 agosto 2010
+Campo d’applicazione il 20 giugno 2024
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Antigua e Barbuda | 12 maggio | 1965 A | 12 novembre | 1968 |
 | Argentina<sup>*</sup> | 19 aprile | 1961 A | 19 ottobre | 1961 |
+| Bahamas | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Belgio<sup>*</sup> | 10 aprile | 1961 | 10 ottobre | 1961 |
+| Belize | 21 settembre | 1965 A | 21 marzo | 1966 |
+| Benin | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Burkina Faso | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Cambogia<sup>*</sup> | 12 novembre | 1956 A | 12 maggio | 1957 |
 | Camerun | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Ciad | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Cina |  |  |  |  |
-| [tab]Hong Kong<sup>a</sup> | 10 giugno | 1997 | 1° luglio | 1997 |
+| [tab]Hong Kong <sup>a</sup> | 10 giugno | 1997 | 1° luglio | 1997 |
 | [tab]Macao<sup>*</sup> <sup>b</sup> | 6 dicembre | 1999 | 20 dicembre | 1999 |
 | Cipro | 17 marzo | 1994 | 17 settembre | 1994 |
+| Comore | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Congo (Brazzaville) | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Congo (Kinshasa) | 17 luglio | 1967 A | 17 gennaio | 1968 |
+| Costa d’Avorio | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Costa Rica<sup>*</sup> | 13 luglio | 1955 A | 13 gennaio | 1956 |
 | Croazia | 30 luglio | 1992 S | 8 ottobre | 1991 |
+| Dominica | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Egitto<sup>*</sup> | 24 agosto | 1955 | 24 febbraio | 1956 |
 | Figi<sup>*</sup> | 22 agosto | 1972 S | 10 ottobre | 1970 |
 | Francia<sup>*</sup> | 20 maggio | 1955 | 20 novembre | 1955 |
-| [tab]Territori francesi d’oltremare, Togo, Camerun | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Territori francesi <br> d’oltremare, Togo, Camerun | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Gabon | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Germania<sup>*</sup> | 6 ottobre | 1972 | 6 aprile | 1973 |
+| Gibuti | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Grecia | 15 marzo | 1965 | 15 settembre | 1965 |
+| Grenada | 12 maggio | 1965 A | 12 novembre | 1965 |
+| Guinea | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Guyana | 29 marzo | 1963 A | 29 settembre | 1963 |
 | Haiti | 17 settembre | 1954 A | 20 novembre | 1955 |
 | Italia<sup>*</sup> | 9 novembre | 1979 | 9 maggio | 1980 |
+| Kiribati | 21 settembre | 1965 A | 21 marzo | 1966 |
 | Libano | 19 luglio | 1975 | 19 gennaio | 1976 |
 | Lussemburgo | 18 febbraio | 1991 A | 18 agosto | 1991 |
 | Madagascar | 13 luglio | 1965 S | 26 giugno | 1960 |
+| Mali | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Marocco | 11 luglio | 1990 A | 11 gennaio | 1991 |
+| Mauritania | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Maurizio | 29 marzo | 1963 A | 29 settembre | 1963 |
 | Myanmar | 8 luglio | 1953 A | 20 novembre | 1955 |
+| Niger | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Nigeria<sup>*</sup> | 7 novembre | 1963 A | 7 maggio | 1964 |
 | Paesi Bassi<sup>*</sup> | 25 giugno | 1971 | 25 dicembre | 1971 |
-| [tab]Antille olandesi | 25 giugno | 1971 | 25 dicembre | 1971 |
 | [tab]Aruba | 23 dicembre | 1985 | 1° gennaio | 1986 |
+| [tab]Curaçao | 25 giugno | 1971 | 25 dicembre | 1971 |
+| [tab]Parte caraibica (Bonaire, <br>Sint Eustatius e Saba) | 25 giugno | 1971 | 25 dicembre | 1971 |
+| [tab]Sint Maarten | 25 giugno | 1971 | 25 dicembre | 1971 |
 | Paraguay | 22 novembre | 1967 A | 22 maggio | 1968 |
 | Portogallo<sup>*</sup> | 4 maggio | 1957 | 4 novembre | 1957 |
 | Regno Unito<sup>*</sup> | 18 marzo | 1959 | 18 settembre | 1959 |
@@ -136,12 +160,16 @@ Campo d'applicazione il 12 agosto 2010
 | [tab]Isole Vergini britanniche<sup>*</sup> | 29 maggio | 1963 A | 29 novembre | 1963 |
 | [tab]Montserrat<sup>*</sup> | 12 maggio | 1965 A | 12 novembre | 1965 |
 | [tab]Sant'Elena<sup>*</sup> | 12 maggio | 1965 A | 12 novembre | 1965 |
+| Rep. Centrafricana | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Romania | 28 novembre | 1995 A | 28 maggio | 1996 |
+| Saint Kitts e Nevis | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Saint Lucia | 21 marzo | 1990 S | 22 febbraio | 1979 |
 | Saint Vincent e Grenadine<sup>*</sup> | 29 ottobre | 2001 S | 28 ottobre | 1979 |
 | Salomone, Isole<sup>*</sup> | 17 settembre | 1981 S | 7 luglio | 1978 |
 | Santa Sede | 10 agosto | 1956 | 10 febbraio | 1957 |
+| Senegal | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Serbia<sup>*</sup> | 21 aprile | 1956 | 21 ottobre | 1956 |
+| Seychelles | 29 marzo | 1963 A | 29 settembre | 1963 |
 | Siria | 10 luglio | 1972 A | 10 gennaio | 1973 |
 | Slovenia | 13 ottobre | 1993 S | 25 giugno | 1991 |
 | Spagna<sup>*</sup> | 8 dicembre | 1953 | 20 novembre | 1955 |
@@ -149,10 +177,10 @@ Campo d'applicazione il 12 agosto 2010
 | Svizzera | 28 maggio | 1954 A | 20 novembre | 1955 |
 | Togo | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Tonga<sup>*</sup> | 13 giugno | 1978 A | 13 dicembre | 1978 |
+| Tuvalu | 21 settembre | 1965 A | 21 marzo | 1966 |
 | Vietnam<sup>*</sup> | 26 novembre | 1955 A | 26 maggio | 1956 |
-| * | Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si possono consultare sul Sito Internet del Governo belga: http://www.diplobel.fgov.be/fr/treaties od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Dal 29 set. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |
-| <sup>b</sup> | Dal 23 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal <br>20 dic. 1999. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in francese può essere consultato sul sito internet del Ministero degli affari esteri del Belgio: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, o oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Dal 29 set. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Dal 23 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao <br>dal 20 dic. 1999. |  |  |  |  |
 
-[^1]: RU 1956 780 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: N. 6 del DF del 17 mar. 1954 (RU 1954 663).
+[^1]: N. 6 del DF del 17 mar. 1954 (RU 1954 663).
