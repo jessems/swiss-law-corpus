@@ -4,22 +4,22 @@ sr: "0.747.313.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/719_775_783"
 title: "Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole concernenti la competenza civile in materia di urto fra navi"
 lang: "it"
-version: "2005-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/719_775_783/20050621/it/xml/fedlex-data-admin-ch-eli-cc-1956-719_775_783-20050621-it-xml-2.xml"
+version: "2024-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/719_775_783/20240620/it/xml/fedlex-data-admin-ch-eli-cc-1956-719_775_783-20240620-it-xml-2.xml"
 format: "akn"
 ---
 
 0.747.313.24
 
-<sup></sup>RU **1956** 783; FF **1953** III 749 ediz. ted. **1953** III 781
+RU **1956** 783; FF **1953** III 749 ediz. ted. **1953** III 781
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione internazionale<br>per l’unificazione di alcune regole concernenti<br>la competenza civile in materia di urto fra navi
 
-Conchiusa a Bruxelles il 10 maggio 1952<br>Approvata dall’Assemblea federale il 17 marzo 1954[^2]<br>Strumento di adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 14 settembre 1955
+Conchiusa a Bruxelles il 10 maggio 1952<br>Approvata dall’Assemblea federale il 17 marzo 1954[^1]<br>Strumento di adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 14 settembre 1955
 
-(Stato 16 agosto 2005)
+(Stato 20 giugno 2024)
 
 Le Alte Parti contraenti,
 
@@ -65,7 +65,7 @@ La presente convenzione non regge le azioni fondate su contratti di trasporto od
 
 ###### Art. 7
 
-La presente convenzione non si applica ai casi contemplati dalle disposizioni della convenzione riveduta, del 17 ottobre 1868,[^3] concernente la navigazione sul Reno.
+La presente convenzione non si applica ai casi contemplati dalle disposizioni della convenzione riveduta, del 17 ottobre 1868,[^2] concernente la navigazione sul Reno.
 
 ###### Art. 8
 
@@ -124,33 +124,53 @@ Fatto a Bruxelles, in un solo esemplare, il 10 maggio 1952, nelle lingue frances
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 giugno 2005
+Campo d’applicazione il 20 giugno 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 18 agosto | 1964 A | 18 febbraio | 1965 |
+| Antigua e Barbuda | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Argentina | 19 aprile | 1961 A | 19 ottobre | 1961 |
+| Bahamas | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Belgio | 10 aprile | 1961 | 10 ottobre | 1961 |
-| Cambogia* | 12 novembre | 1956 A | 12 maggio | 1957 |
+| Belize | 21 settembre | 1965 A | 21 marzo | 1966 |
+| Benin | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Burkina Faso | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Cambogia<sup>*</sup> | 12 novembre | 1956 A | 12 maggio | 1957 |
 | [tab]Camerun | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Ciad | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | [tab]Cina |  |  |  |  |
-| [tab]Hong Kong<sup>a</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
-| [tab]Macao<sup>b</sup> | 18 ottobre | 1999 | 20 dicembre | 1999 |
+| [tab]Hong Kong <sup>a</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
+| [tab]Macao <sup>b</sup> | 18 ottobre | 1999 | 20 dicembre | 1999 |
 | Cipro | 17 marzo | 1994 A | 17 settembre | 1994 |
+| Comore | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Congo (Brazzaville) | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Congo (Kinshasa) | 17 luglio | 1967 A | 17 gennaio | 1968 |
-| Costa Rica* | 13 luglio | 1955 A | 13 gennaio | 1956 |
+| Costa d’Avorio | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Costa Rica<sup>*</sup> | 13 luglio | 1955 A | 13 gennaio | 1956 |
 | Croazia | 30 luglio | 1992 S | 8 ottobre | 1991 |
+| Dominica | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Egitto | 24 agosto | 1955 | 24 febbraio | 1956 |
 | Figi | 22 agosto | 1972 S | 10 ottobre | 1970 |
 | Francia | 25 maggio | 1957 | 25 novembre | 1957 |
 | [tab]Territori francesi d’oltremare | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Gabon | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Germania | 6 ottobre | 1972 | 6 aprile | 1973 |
+| Gibuti | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Grecia | 15 marzo | 1965 | 15 settembre | 1965 |
+| Grenada | 12 maggio | 1965 A | 12 novembre | 1965 |
+| Guinea | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Guyana | 29 marzo | 1963 A | 29 marzo | 1963 |
 | Irlanda | 17 ottobre | 1989 A | 17 aprile | 1990 |
 | Italia | 9 novembre | 1979 | 9 maggio | 1980 |
+| Kiribati | 21 settembre | 1965 A | 21 marzo | 1966 |
 | Lussemburgo | 18 febbraio | 1991 A | 18 agosto | 1991 |
 | Madagascar | 13 luglio | 1965 S | 26 giugno | 1960 |
+| Mali | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Marocco | 11 luglio | 1990 A | 11 gennaio | 1991 |
+| Mauritania | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Maurizio | 29 marzo | 1963 A | 29 settembre | 1963 |
+| Niger | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Nigeria | 7 novembre | 1963 A | 7 maggio | 1964 |
 | Paraguay | 22 novembre | 1967 A | 22 maggio | 1968 |
 | Polonia | 14 marzo | 1986 A | 14 settembre | 1986 |
@@ -162,40 +182,31 @@ Campo d’applicazione il 21 giugno 2005
 | [tab]Guernesey | 8 dicembre | 1966 A | 8 giugno | 1967 |
 | [tab]Isola di Man | 14 aprile | 1993 | 14 ottobre | 1993 |
 | [tab]Isole Caimane | 12 maggio | 1965 A | 12 novembre | 1965 |
-| [tab]Isole Falkland e dipendenze<br>(Georgia del Sud e Isole<br>Sandwich del Sud) | 17 ottobre | 1969 A | 17 aprile | 1970 |
+| Isole Falkland e dipendenze<br> (Georgia del Sud e Isole<br> Sandwich del Sud) | 17 ottobre | 1969 A | 17 aprile | 1970 |
 | [tab]Isole Turche e Caicos | 21 settembre | 1965 A | 21 marzo | 1966 |
 | [tab]Isole Vergini britanniche | 29 marzo | 1963 A | 29 settembre | 1963 |
 | [tab]Montserrat | 12 maggio | 1965 A | 12 novembre | 1965 |
 | [tab]Sant’Elena | 12 maggio | 1965 A | 12 novembre | 1965 |
+| Rep. Centrafricana | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Romania | 28 novembre | 1995 A | 28 maggio | 1996 |
+| Saint Kitts e Nevis | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Saint Lucia | 21 marzo | 1990 S | 22 febbraio | 1979 |
 | Saint Vincent e Grenadine | 29 ottobre | 2001 S | 28 ottobre | 1979 |
 | Salomone, Isole | 17 settembre | 1981 S | 7 luglio | 1978 |
 | Santa Sede | 10 agosto | 1956 | 10 febbraio | 1957 |
-| Serbia e Montenegro | 14 marzo | 1955 | 14 settembre | 1955 |
+| Senegal | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Serbia | 14 marzo | 1955 | 14 settembre | 1955 |
+| Seychelles | 29 marzo | 1963 A | 29 settembre | 1963 |
 | Siria | 1° agosto | 1974 A | 1° febbraio | 1975 |
+| Slovenia | 13 ottobre | 1993 S | 25 giugno | 1991 |
 | Spagna | 8 dicembre | 1953 | 14 settembre | 1955 |
 | Svizzera | 28 maggio | 1954 A | 14 settembre | 1955 |
 | Togo | 23 aprile | 1958 | 23 ottobre | 1958 |
 | Tonga | 13 giugno | 1978 A | 13 dicembre | 1978 |
-| * | Riserve e dichiarazioni, vedi qui appresso. |  |  |  |
-| <sup>a</sup> | Dal 29 set. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una <br>dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |
-| <sup>b</sup> | Dal 23 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 18 ott. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |
+| Tuvalu | 21 settembre | 1965 A | 21 marzo | 1966 |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in francese può essere consultato sul sito internet del Ministero degli affari esteri del Belgio: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, o oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Dal 29 set. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una <br>dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Dal 23 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 18 ott. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 
-# Riserve e dichiarazioni
-
-Cambogia
-
-In sostanza le stesse riserve del Costarica.
-
-Costarica
-
-Il Governo del Costarica, aderendo a detta convenzione, formula la riserva che l’azione civile per titolo di abbordaggio tra navi in mare o tra navi di mare e battelli di navigazione interna, potrà essere intentata unicamente davanti al tribunale della residenza abituale del convenuto o dello Stato di cui la nave batte bandiera.
-
-Di conseguenza, il Costarica, non riconosce obbligatorie le lettere b) e c) del primo paragrafo nell’articolo primo.
-
-Conformemente al Codice del diritto internazionale privato approvato dalla sesta Conferenza internazionale americana, tenutasi alla Avana (Cuba), il Governo del Costarica, accettando detta convenzione, formula l’espressa riserva che in alcun caso, rinuncerà alla propria competenza o giurisdizione per applicare la legge costaricana in materia d’urto tra navi avvenuto in altro mare o nelle acque territoriali a pregiudizio di una nave costaricana.
-
-[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: N. 7 del DF del 17 mar. 1954 (RU 1954 663)
-[^3]: RS 0.747.224.101
+[^1]: N. 7 del DF del 17 mar. 1954 (RU 1954 663)
+[^2]: RS 0.747.224.101
