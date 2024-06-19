@@ -4,20 +4,22 @@ sr: "0.747.313.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/716_772_780"
 title: "Internationales Übereinkommen vom 10. Mai 1952 zur einheitlichen Feststellung einzelner Regeln über die strafrechtliche Zuständigkeit bei Schiffszusammenstössen und anderen Ereignissen der Seeschifffahrt"
 lang: "de"
-version: "2010-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/716_772_780/20100812/de/xml/fedlex-data-admin-ch-eli-cc-1956-716_772_780-20100812-de-xml-2.xml"
+version: "2024-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/716_772_780/20240620/de/xml/fedlex-data-admin-ch-eli-cc-1956-716_772_780-20240620-de-xml-4.xml"
 format: "akn"
 ---
 
 0.747.313.34
 
-Übersetzung*[^1]*
+<sup></sup>AS **1956** 716; BBl **1953** III 749
 
-Internationales Übereinkommen<br>zur einheitlichen Feststellung einzelner Regeln über die<br>strafrechtliche Zuständigkeit bei Schiffszusammenstössen<br>und anderen Ereignissen der Seeschifffahrt
+Übersetzung
 
-Abgeschlossen in Brüssel am 10. Mai 1952<br>Von der Bundesversammlung genehmigt am 17. März 1954[^2]<br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954<br>In Kraft getreten für die Schweiz am 20. November 1955
+Internationales Übereinkommen <br>zur einheitlichen Feststellung einzelner Regeln über die <br>strafrechtliche Zuständigkeit bei Schiffszusammenstössen <br>und anderen Ereignissen der Seeschifffahrt
 
-(Stand am 12. August 2010)
+Abgeschlossen in Brüssel am 10. Mai 1952 <br>Von der Bundesversammlung genehmigt am 17. März 1954[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954 <br>In Kraft getreten für die Schweiz am 20. November 1955
+
+(Stand am 20. Juni 2024)
 
 Die Hohen vertragschliessenden Parteien
 
@@ -89,71 +91,96 @@ Ausgefertigt in Brüssel, am 10. Mai 1952, in französischer und englischer Spra
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 12. August 2010
+Geltungsbereich am 20. Juni 2024
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten* | 24. August | 1955 | 24. Februar | 1956 |
+| Antigua und Barbuda | 12. Mai | 1965 B | 12. November | 1968 |
 | Argentinien* | 19. April | 1961 B | 19. Oktober | 1961 |
+| Bahamas | 12. Mai | 1965 B | 12. November | 1965 |
 | Belgien* | 10. April | 1961 | 10. Oktober | 1961 |
+| Belize | 21. September | 1965 B | 21. März | 1966 |
+| Benin | 23. April | 1958 B | 23. Oktober | 1958 |
+| Burkina Faso | 23. April | 1958 B | 23. Oktober | 1958 |
 | China |  |  |  |  |
-| [tab]Hongkong <sup>a</sup> | 10. Juni | 1997 | 1. Juli | 1997 |
-| [tab]Macau* <sup>b</sup> | 6. Dezember | 1999 | 20. Dezember | 1999 |
+| Hongkong <sup>a</sup> | 10. Juni | 1997 | 1. Juli | 1997 |
+| Macau* <sup>b</sup> | 6. Dezember | 1999 | 20. Dezember | 1999 |
 | Costa Rica* | 13. Juli | 1955 B | 13. Januar | 1956 |
+| Côte d’Ivoire | 23. April | 1958 B | 23. Oktober | 1958 |
 | Deutschland* | 6. Oktober | 1972 | 6. April | 1973 |
+| Dominica | 12. Mai | 1965 B | 12. November | 1965 |
+| Dschibuti | 23. April | 1958 B | 23. Oktober | 1958 |
 | Fidschi* | 22. August | 1972 N | 10. Oktober | 1970 |
 | Frankreich* | 20. Mai | 1955 | 20. November | 1955 |
-| [tab]Überseegebiete | 23. April | 1958 B | 23. Oktober | 1958 |
+| Überseegebiete | 23. April | 1958 B | 23. Oktober | 1958 |
+| Gabun | 23. April | 1958 B | 23. Oktober | 1958 |
+| Grenada | 12. Mai | 1965 B | 12. November | 1965 |
 | Griechenland | 15. März | 1965 | 15. September | 1965 |
+| Guinea | 23. April | 1958 B | 23. Oktober | 1958 |
+| Guyana | 29. März | 1963 B | 29. September | 1963 |
 | Haiti | 17. September | 1954 B | 20. November | 1955 |
 | Heiliger Stuhl | 10. August | 1956 | 10. Februar | 1957 |
 | Italien* | 9. November | 1979 | 9. Mai | 1980 |
 | Kambodscha* | 12. November | 1956 B | 12. Mai | 1957 |
 | Kamerun | 23. April | 1958 B | 23. Oktober | 1958 |
+| Kiribati | 21. September | 1965 B | 21. März | 1966 |
+| Komoren | 23. April | 1958 B | 23. Oktober | 1958 |
+| Kongo (Brazzaville) | 23. April | 1958 B | 23. Oktober | 1958 |
 | Kongo (Kinshasa) | 17. Juli | 1967 B | 17. Januar | 1968 |
 | Kroatien | 30. Juli | 1992 N | 8. Oktober | 1991 |
 | Libanon | 19. Juli | 1975 | 19. Januar | 1976 |
 | Luxemburg | 18. Februar | 1991 B | 18. August | 1991 |
 | Madagaskar | 13. Juli | 1965 N | 26. Juni | 1960 |
+| Mali | 23. April | 1958 B | 23. Oktober | 1958 |
 | Marokko | 11. Juli | 1990 B | 11. Januar | 1991 |
+| Mauretanien | 23. April | 1958 B | 23. Oktober | 1958 |
+| Mauritius | 29. März | 1963 B | 29. September | 1963 |
 | Myanmar | 8. Juli | 1953 B | 20. November | 1955 |
 | Niederlande* | 25. Juni | 1971 | 25. Dezember | 1971 |
-| [tab]Aruba | 23. Dezember | 1985 | 1. Januar | 1986 |
-| [tab]Niederländische Antillen | 25. Juni | 1971 | 25. Dezember | 1971 |
+| Aruba | 23. Dezember | 1985 | 1. Januar | 1986 |
+| Curaçao | 25. Juni | 1971 | 25. Dezember | 1971 |
+| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 25. Juni | 1971 | 25. Dezember | 1971 |
+| Sint Maarten | 25. Juni | 1971 | 25. Dezember | 1971 |
+| Niger | 23. April | 1958 B | 23. Oktober | 1958 |
 | Nigeria* | 7. November | 1963 B | 7. Mai | 1964 |
 | Paraguay | 22. November | 1967 B | 22. Mai | 1968 |
 | Portugal* | 4. Mai | 1957 | 4. November | 1957 |
 | Rumänien | 28. November | 1995 B | 28. Mai | 1996 |
 | Salomoninseln* | 17. September | 1981 N | 7. Juli | 1978 |
 | Schweiz | 28. Mai | 1954 B | 20. November | 1955 |
+| Senegal | 23. April | 1958 B | 23. Oktober | 1958 |
 | Serbien* | 21. April | 1956 | 21. Oktober | 1956 |
+| Seychellen | 29. März | 1963 B | 29. September | 1963 |
 | Slowenien | 13. Oktober | 1993 N | 25. Juni | 1991 |
 | Spanien* | 8. Dezember | 1953 | 20. November | 1955 |
+| St. Kitts und Nevis | 12. Mai | 1965 B | 12. November | 1965 |
 | St. Lucia | 21. März | 1990 N | 22. Februar | 1979 |
 | St. Vincent und die Grenadinen* | 29. Oktober | 2001 N | 28. Oktober | 1979 |
 | Suriname | 25. Juni | 1971 | 25. Dezember | 1971 |
 | Syrien | 10. Juli | 1972 B | 10. Januar | 1973 |
 | Togo | 23. April | 1958 B | 23. Oktober | 1958 |
 | Tonga* | 13. Juni | 1978 B | 13. Dezember | 1978 |
+| Tschad | 23. April | 1958 B | 23. Oktober | 1958 |
+| Tuvalu | 21. September | 1965 B | 21. März | 1966 |
 | Vereinigtes Königreich* | 18. März | 1959 | 18. September | 1959 |
-| [tab]Anguilla* | 12. Mai | 1965 B | 12. November | 1965 |
-| [tab]Bermudas* | 30. Mai | 1963 B | 30. November | 1963 |
-| [tab]Britische Jungferninseln* | 29. Mai | 1963 B | 29. November | 1963 |
-| [tab]Falkland-Inseln und abhängige |  |  |  |  |
-| [tab]Gebiete (Südgeorgien und |  |  |  |  |
-| [tab]Südliche Sandwich-Inseln)* | 17. Oktober | 1969 B | 17. April | 1970 |
-| [tab]Gibraltar* | 29. März | 1963 B | 29. September | 1963 |
-| [tab]Guernsey* | 8. Dezember | 1966 B | 8. Juni | 1967 |
-| [tab]Insel Man* | 14. April | 1993 | 14. Oktober | 1993 |
-| [tab]Kaimaninseln* | 12. Mai | 1965 B | 12. November | 1965 |
-| [tab]Montserrat* | 12. Mai | 1965 B | 12. November | 1965 |
-| [tab]St. Helena* | 12. Mai | 1965 B | 12. November | 1965 |
-| [tab]Turks- und Caicosinseln* | 21. September | 1965 B | 21. März | 1966 |
+| Anguilla* | 12. Mai | 1965 B | 12. November | 1965 |
+| Bermudas* | 30. Mai | 1963 B | 30. November | 1963 |
+| Britische Jungferninseln* | 29. Mai | 1963 B | 29. November | 1963 |
+| Falkland-Inseln und abhängige <br> Gebiete (Südgeorgien und |  |  |  |  |
+| Südliche Sandwich-Inseln)* | 17. Oktober | 1969 B | 17. April | 1970 |
+| Gibraltar* | 29. März | 1963 B | 29. September | 1963 |
+| Guernsey* | 8. Dezember | 1966 B | 8. Juni | 1967 |
+| Insel Man* | 14. April | 1993 | 14. Oktober | 1993 |
+| Kaimaninseln* | 12. Mai | 1965 B | 12. November | 1965 |
+| Montserrat* | 12. Mai | 1965 B | 12. November | 1965 |
+| St. Helena* | 12. Mai | 1965 B | 12. November | 1965 |
+| Turks- und Caicosinseln* | 21. September | 1965 B | 21. März | 1966 |
 | Vietnam* | 26. November | 1955 B | 26. Mai | 1956 |
+| Zentralafrikanische Republik | 23. April | 1958 B | 23. Oktober | 1958 |
 | Zypern | 17. März | 1994 | 17. September | 1994 |
-| * | Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Belgischen Regierung: http://www.diplobel.fgov.be/fr/treaties/ eingesehen oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Vom 29. Sept. 1963 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das <br>Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
-| <sup>b</sup> | Vom 23. Sept. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
+| * Vorbehalte und Erklärungen <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen Texte können auf der Internetseite des belgischen Aussenministeriums eingesehen werden: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Vom 29. Sept. 1963 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| <sup>b</sup> Vom 23. Sept. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 18. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-[^1]: AS 1956 716; BBl 1953 III 749 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Zitt. 6 des BB vom 17. März 1954 (AS 1954 749)
+[^1]: Zitt. 6 des BB vom 17. März 1954 (AS 1954 749)
