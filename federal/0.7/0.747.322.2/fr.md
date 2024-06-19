@@ -4,12 +4,14 @@ sr: "0.747.322.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/751_769_665"
 title: "Convention internationale du 10 avril 1926 pour l'unification de certaines règles relatives aux privilèges et hypothèques maritimes (avec protocole de signature)"
 lang: "fr"
-version: "2012-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/751_769_665/20120513/fr/xml/fedlex-data-admin-ch-eli-cc-1954-751_769_665-20120513-fr-xml-2.xml"
+version: "2024-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/751_769_665/20240620/fr/xml/fedlex-data-admin-ch-eli-cc-1954-751_769_665-20240620-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.747.322.2
+
+<sup></sup>RO **1954** 769; FF **1953** III 781
 
 Texte original
 
@@ -17,7 +19,7 @@ Convention Internationale<br>pour l’unification de certaines règles relatives
 
 Conclueà Bruxelles le 10 avril 1926<br>Approuvée par l’Assemblée fédérale le 17 mars 1954[^1]<br>Instrument d’adhésion déposé par la Suisse le 28 mai 1954<br>Entrée en vigueur pour la Suisse le 28 novembre 1954
 
-(Etat le 13 mai 2012)
+(État le 20 juin 2024)
 
 ###### Art. 1
 
@@ -173,7 +175,7 @@ Fait à Bruxelles, en un seul exemplaire, le 10 avril 1926.
 
 (Suivent les signatures)
 
-Champ d’application le 13 mai 2012
+Champ d’application le 20 juin 2024
 
 | Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -194,24 +196,12 @@ Champ d’application le 13 mai 2012
 | Monaco | 15 mai | 1931 A | 15 novembre | 1931 |
 | Pologne | 26 octobre | 1936 | 26 avril | 1937 |
 | Roumanie | 4 août | 1937 | 4 février | 1938 |
+| Saint-Marin | 6 mai | 2021 A | 6 novembre | 2021 |
 | Suisse | 28 mai | 1954 A | 28 novembre | 1954 |
 | Syrie | 14 février | 1951 A | 14 août | 1951 |
 | Turquie | 4 juillet | 1955 A | 4 janvier | 1956 |
 | Uruguay | 15 septembre | 1970 A | 15 mars | 1971 |
-| * | Réserves et déclarations, voir ci-après. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français peuvent être consultés à l’adresse du site internet du Ministère des Affaires étrangères de Belgique: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-Réserve et déclaration
-
-Belgique
-
-Lors de la ratification, la Belgique a déclaré conformément aux stipulations de l’art. 19 de la convention que la ratification ne vaut que pour la Belgique, à l’exclusion du Congo belge et du Ruanda‑Urundi, territoires sous mandat.
-
-Italie
-
-L’Etat italien se réserve le droit de ne pas conformer son droit interne à la convention sur les points où ce droit établit actuellement:
-
-- – l’extention des privilèges, dont il est question à l’art. 2 de la convention, également aux dépendances du navire, au lieu qu’aux seuls accessoires tels qu’ils sont indiqués à l’art. 4;
-- – la prise de rang, après la seconde catégorie de privilèges prévus par l’art. 2 de la convention, des privilèges qui couvrent les créances pour les sommes avancées par l’Administration de la Marine marchande ou de la Navigation intérieure, ou bien par l’Autorité consulaire, pour l’entretien et le rapatriement des membres de l’équipage.
-
-[^1]: RO 1954 769; FF 1953 III 781 Ch. 1 de l’AF du 17 mars 1954 (RO 1954 767)
+[^1]: Ch. 1 de l’AF du 17 mars 1954 (RO 1954 767)
 [^2]: RS 0.747.331.52

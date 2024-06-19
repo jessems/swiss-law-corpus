@@ -4,20 +4,22 @@ sr: "0.747.322.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/751_769_665"
 title: "Convenzione internazionale del 10 aprile 1926 per l'unificazione di alcune regole relative ai privilegi e alle ipoteche navali (con Protocollo di firma)"
 lang: "it"
-version: "2012-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/751_769_665/20120513/it/xml/fedlex-data-admin-ch-eli-cc-1954-751_769_665-20120513-it-xml-2.xml"
+version: "2024-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/751_769_665/20240620/it/xml/fedlex-data-admin-ch-eli-cc-1954-751_769_665-20240620-it-xml-3.xml"
 format: "akn"
 ---
 
 0.747.322.2
 
-Traduzione*[^1]*
+RU **1954** 665; FF **1953** III pag. 781 ediz. franc., pag. 749 ediz. ted.
+
+Traduzione
 
 Convenzione internazionale<br>per l’unificazione di alcune regole relative ai privilegi<br>e alle ipoteche navali
 
-Conchiusa a Bruxelles il 10 aprile 1926<br>Approvata dall’Assemblea federale il 17 marzo 1954[^2]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 28 novembre 1954
+Conchiusa a Bruxelles il 10 aprile 1926<br>Approvata dall’Assemblea federale il 17 marzo 1954[^1]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 28 novembre 1954
 
-(Stato 13 maggio 2012)
+(Stato 20 giugno 2024)
 
 ###### Art. 1
 
@@ -47,7 +49,7 @@ Sono reputati accessori della nave e del nolo per l’esercizio dei privilegi di
 - 2. le indennità spettanti al proprietario per avarie comuni, in quanto le stesse costituiscono sia danni materiali sofferti dalla nave e non riparati, sia perdita di nolo;
 - 3. le rimunerazioni spettanti al proprietario per assistenza prestata o salvamento eseguito fino, al termine del viaggio, sotto la deduzione delle somme attribuite al capitano e alle altre persone al servizio della nave.
 
-Sono assimilati al nolo il prezzo di passaggio ed eventualmente le somme dovute in sostituzione del nolo, per virtù delle disposizioni che vengono stabilite in ordine alle limitazioni di responsabilità dei proprietari di navi[^3].
+Sono assimilati al nolo il prezzo di passaggio ed eventualmente le somme dovute in sostituzione del nolo, per virtù delle disposizioni che vengono stabilite in ordine alle limitazioni di responsabilità dei proprietari di navi[^2].
 
 Non sono considerati, per gli effetti di questa disposizione, come accessori della nave o del nolo le indennità spettanti al proprietario in virtù di contratto di assicurazione, né premi, sovvenzioni od altri sussidi dello Stato.
 
@@ -173,9 +175,9 @@ Fatto a Bruxelles, in un solo esemplare, il 10 aprile 1926.
 
 (Seguono le firme)
 
-Campo d’applicazione il 13 maggio 2012
+Campo d’applicazione il 20 giugno 2024
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione <br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 13 aprile | 1964 A | 13 ottobre | 1964 |
 | Argentina | 19 aprile | 1961 A | 19 ottobre | 1961 |
@@ -193,26 +195,13 @@ Campo d’applicazione il 13 maggio 2012
 | Monaco | 15 maggio | 1931 A | 15 novembre | 1931 |
 | Polonia | 26 ottobre | 1936 | 26 aprile | 1937 |
 | Romania | 4 agosto | 1937 | 4 febbraio | 1938 |
+| San Marino | 6 maggio | 2021 A | 6 novembre | 2021 |
 | Siria | 14 febbraio | 1951 A | 14 agosto | 1951 |
 | Svizzera | 28 maggio | 1954 A | 28 novembre | 1954 |
 | Turchia | 4 luglio | 1955 A | 4 gennaio | 1956 |
 | Ungheria | 2 giugno | 1930 | 2 giugno | 1931 |
 | Uruguay | 15 settembre | 1970 A | 15 marzo | 1971 |
-| * | Riserve e dichiarazioni, vedi qui appresso. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi possono essere consultati sul sito web del Ministero degli Affari Esteri belga: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, o richiesti alla Direzione del <br>Diritto Internazionale Pubblico (DDIP), Sezione Trattati Internazionali, 3003 Berna. |  |  |  |  |
 
-# Riserva e dichiarazione
-
-Belgio
-
-All’atto della ratificazione, il Belgio ha dichiarato, giusta il disposto dell’articolo 19 della convenzione, che la ratificazione vale unicamente per il Belgio ad esclusione del Congo Belga e del Ruanda‑Urundi territori sotto mandato.
-
-Italia
-
-Lo Stato italiano si riserva la facoltà di non conformare il proprio diritto interno alla convenzione sui punti ove detto diritto stabilisce attualmente:
-
-- – l’estensione dei privilegi, di cui è menzione nell’articolo 2 della convenzione, anche agli annessi della nave, in luogo dei soli accessori quali sono indicati nell’articolo 4;
-- – il collocamento, in un grado immediatamente successivo alla seconda categoria di privilegi previsti nell’articolo 2 della convenzione, dei privilegi concernenti i crediti per le somme anticipate dall’Amministrazione, della Marina Mercantile o della Navigazione interna, oppure dall’Autorità consolare, per il mantenimento ed il rimpatrio dei membri dell’equipaggio.
-
-[^1]: RU 1954 665; FF 1953 III 781 ediz. franc., 749 ediz. ted. Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: DF del 17 marzo 1954 (RU 1954 663)
-[^3]: RS 0.747.331.52
+[^1]: DF del 17 mar. 1954 (RU 1954 663).
+[^2]: RS 0.747.331.52

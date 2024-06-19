@@ -4,20 +4,22 @@ sr: "0.747.322.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/751_769_665"
 title: "Internationales Übereinkommen vom 10. April 1926 zur einheitlichen Feststellung einzelner Regeln über Privilegien und Hypotheken an Seeschiffen (mit Schlussprotokoll)"
 lang: "de"
-version: "2012-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/751_769_665/20120513/de/xml/fedlex-data-admin-ch-eli-cc-1954-751_769_665-20120513-de-xml-2.xml"
+version: "2024-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/751_769_665/20240620/de/xml/fedlex-data-admin-ch-eli-cc-1954-751_769_665-20240620-de-xml-3.xml"
 format: "akn"
 ---
 
 0.747.322.2
 
-Übersetzung*[^1]*
+<sup></sup>AS **195****4** 751; BBl **1953** III 749
+
+Übersetzung
 
 Internationales Übereinkommen<br>zur einheitlichen Feststellung einzelner Regeln<br>über Privilegien und Hypotheken an Seeschiffen
 
-Abgeschlossen in Brüssel am 10. April 1926 <br>Von der Bundesversammlung genehmigt am 17. März 1954[^2] <br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954 <br>In Kraft getreten für die Schweiz am 28. November 1954
+Abgeschlossen in Brüssel am 10. April 1926 <br>Von der Bundesversammlung genehmigt am 17. März 1954[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954 <br>In Kraft getreten für die Schweiz am 28. November 1954
 
-(Stand am 13. Mai 2012)
+(Stand am 20. Juni 2024)
 
 ###### Art. 1
 
@@ -47,7 +49,7 @@ Unter Zubehör von Schiff und Fracht im Sinne des Artikels 2 sind zu verstehen:
 - 2. die dem Schiffseigentümer geschuldeten Vergütungen für grosse Havarie, soweit der Schaden in einem Sachschaden, der dem Schiffe zugestossen und noch nicht ausgebessert ist, oder in Frachtverlust besteht;
 - 3. die dem Eigentümer des Schiffes geschuldeten Beträge für eine vor Beendigung der Reise erfolgte Hilfeleistung oder Bergung unter Abzug der Summen, die dem Kapitän und den anderen im Dienste des Schiffes stehenden Personen zukommen.
 
-Überfahrtsgelder und gegebenenfalls die Beträge, welche auf Grund des Artikels 4 des Übereinkommens über die Beschränkung der Haftung der Eigentümer von Seeschiffen[^3] geschuldet werden, stehen der Fracht gleich.
+Überfahrtsgelder und gegebenenfalls die Beträge, welche auf Grund des Artikels 4 des Übereinkommens über die Beschränkung der Haftung der Eigentümer von Seeschiffen[^2] geschuldet werden, stehen der Fracht gleich.
 
 Als Zubehör von Schiff oder Fracht gelten nicht die dem Eigentümer auf Grund eines Versicherungsvertrags geschuldeten Beträge sowie die staatlichen Prämien, Beihilfen und anderen Staatsunterstützungen.
 
@@ -173,7 +175,7 @@ Ausgefertigt in Brüssel, in einem Exemplar, am 10. April 1926
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 13. Mai 2012
+Geltungsbereich am 20. Juni 2024
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -193,26 +195,13 @@ Geltungsbereich am 13. Mai 2012
 | Monaco | 15. Mai | 1931 B | 15. November | 1931 |
 | Polen | 26. Oktober | 1936 | 26. April | 1937 |
 | Rumänien | 4. August | 1937 | 4. Februar | 1938 |
+| San Marino | 6. Mai | 2021 B | 6. November | 2021 |
 | Schweiz | 28. Mai | 1954 B | 28. November | 1954 |
 | Syrien | 14. Februar | 1951 B | 14. August | 1951 |
 | Türkei | 4. Juli | 1955 B | 4. Januar | 1956 |
 | Ungarn | 2. Juni | 1930 | 2. Juni | 1931 |
 | Uruguay | 15. September | 1970 B | 15. März | 1971 |
-| * | Vorbehalte und Erklärungen siehe hiernach. |  |  |  |
+| * | Vorbehalte und Erklärungen<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen Texte können auf der Internetseite des belgischen Aussenministeriums eingesehen werden: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
 
-# Vorbehalte und Erklärungen
-
-Belgien
-
-Bei der Hinterlegung der Ratifikationsurkunde hat Belgien gemäss Artikel 19 des Übereinkommens erklärt, dass die Ratifikation nur für Belgien, unter Ausschluss von Belgisch Kongo und der Mandatgebiete Ruanda Urundi gültig sei.
-
-Italien
-
-Der italienische Staat behält sich das Recht vor, sein internes Recht in den Punkten dem Übereinkommen nicht anzupassen, wo dieses Recht folgendes bestimmt:
-
-- – die Ausdehnung der Privilegien, von denen in Artikel 2 des Übereinkommens die Rede ist, auf weiteres Zubehör des Schiffes als das in Artikel 4 erwähnte;
-- – die Einreihung nach der zweiten Privilegienkategorie gemäss Artikel 2 des Übereinkommens der Privilegien für Forderungen betreffend Vorschussbeträge der Verwaltungen der Handelsmarine oder der Binnenschifffahrt oder der Konsularbehörden für Unterhalt und Heimschaffung der Schiffsmannschaft.
-
-[^1]: AS 1954 751; BBl 1953 III 749 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Ziff. 1 des BB vom 17. März 1954 (AS 1954 749).
-[^3]: SR 0.747.331.52
+[^1]: Ziff. 1 des BB vom 17. März 1954 (AS 1954 749).
+[^2]: SR 0.747.331.52
