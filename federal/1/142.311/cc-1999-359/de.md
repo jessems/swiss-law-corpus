@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240201/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240201-de-xml-2.xml"
+version: "2024-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240621/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240621-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1*<br>*über Verfahrensfragen
 
 (Asylverordnung 1, AsylV 1)
 
-vom 11. August 1999 (Stand am 1. Februar 2024)
+vom 11. August 1999 (Stand am 21. Juni 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -272,13 +272,13 @@ Das EJPD erlässt in einer Verordnung Bestimmungen über den Betrieb der Zentren
 
 <sup>2</sup> Das SEM erlässt unter Einbezug des Bundesamtes für Gesundheit (BAG) die notwendigen Weisungen über die Abgrenzung der Untersuchung nach Artikel 26*a* Absatz 2 AsylG zu den Massnahmen nach dem Bundesgesetz vom 28. September 2012[^66] über die Bekämpfung übertragbarer Krankheiten des Menschen.
 
-###### Art. 20b[^67] Dublin-Verfahren (Art. 26b und 31 Abs. 1 Bst. b AsylG)
+###### Art. 20b[^67] Dublin-Verfahren (Art. 26b und 31a Abs. 1 Bst. b AsylG)[^68]
 
 <sup>1</sup> Zusätzlich zu den Verfahrensschritten gemäss Artikel 26 Absätze 2 und 4 AsylG wird während der Vorbereitungsphase anlässlich der Befragung nach Artikel 26 Absatz 3 AsylG das rechtliche Gehör zur Rückkehr in einen Dublin-Staat gewährt, wenn von dessen Zuständigkeit für das Asylverfahren ausgegangen werden kann.
 
 <sup>2</sup> Nach Abschluss der Vorbereitungsphase richtet sich das weitere Verfahren sinngemäss nach Artikel 20*c* Buchstaben g und h.
 
-###### Art. 20c[^68] Beschleunigtes Verfahren (Art. 26c AsylG)
+###### Art. 20c[^69] Beschleunigtes Verfahren (Art. 26c AsylG)
 
 Nach Abschluss der Vorbereitungsphase folgt das beschleunigte Verfahren. Dabei werden insbesondere folgende Verfahrensschritte vorgenommen:
 
@@ -291,7 +291,7 @@ Nach Abschluss der Vorbereitungsphase folgt das beschleunigte Verfahren. Dabei w
 - g. Schlussredaktion des Asylentscheids;
 - h. Eröffnung des Asylentscheids.
 
-###### Art. 21[^69] Zuweisung an die Kantone (Art. 27 Abs. 1–3 AsylG)
+###### Art. 21[^70] Zuweisung an die Kantone (Art. 27 Abs. 1–3 AsylG)
 
 <sup>1</sup> Die Kantone verständigen sich über die Verteilung der Asylsuchenden und über die Anrechnung besonderer Leistungen der Standortkantone von Zentren des Bundes oder der Flughafenkantone. Können sie sich nicht einigen, nimmt das SEM die Verteilung und Zuweisung unter Anrechnung der besonderen Leistungen nach den Absätzen 2 bis 6 vor.
 
@@ -319,61 +319,61 @@ Bei der Zuweisung von Asylsuchenden, deren Asylgesuch im erweiterten Verfahren b
 
 <sup>6</sup> Jeder Kanton hat mindestens zehn Prozent seines Anteils gemäss Anhang 3 an Personen im erweiterten Verfahren zu übernehmen.
 
-###### Art. 22 Zuweisung durch das SEM (Art. 27 Abs. 3 AsylG) <sup>[^70]</sup>
+###### Art. 22 Zuweisung durch das SEM (Art. 27 Abs. 3 AsylG) <sup>[^71]</sup>
 
-<sup>1</sup> Das SEM weist die Asylsuchenden unter Berücksichtigung bereits in der Schweiz lebender Familienangehöriger, der Staatsangehörigkeiten und besonders betreuungsintensiver Fälle bevölkerungsproportional den Kantonen zu.[^71]
+<sup>1</sup> Das SEM weist die Asylsuchenden unter Berücksichtigung bereits in der Schweiz lebender Familienangehöriger, der Staatsangehörigkeiten und besonders betreuungsintensiver Fälle bevölkerungsproportional den Kantonen zu.[^72]
 
 <sup>2</sup> Ein Kantonswechsel wird vom SEM nur bei Zustimmung beider Kantone, bei Anspruch auf Einheit der Familie oder bei schwerwiegender Gefährdung der asylsuchenden Person oder anderer Personen verfügt.
 
-###### Art. 23[^72] Zuteilung zum Vollzug der Wegweisung (Art. 22 Abs. 6, 27 Abs. 2 und 4 AsylG)
+###### Art. 23[^73] Zuteilung zum Vollzug der Wegweisung (Art. 22 Abs. 6, 27 Abs. 2 und 4 AsylG)
 
 Das SEM teilt Personen, bei denen der Vollzug der Wegweisung angeordnet worden ist und deren Asylentscheid in einem Zentrum des Bundes oder am Flughafen in Rechtskraft erwachsen ist oder deren Asylgesuch in einem Zentrum des Bundes oder am Flughafen abgeschrieben wurde, dem Standortkanton zum Vollzug der Wegweisung zu. Vorbehalten bleibt Artikel 34 Absatz 2.
 
-###### Art. 23a[^73]
+###### Art. 23a[^74]
 
-###### Art. 24[^74] Meldung im Kanton (Art. 27 Abs. 3 und 4 AsylG)
+###### Art. 24[^75] Meldung im Kanton (Art. 27 Abs. 3 und 4 AsylG)
 
 Die Kantone bezeichnen die Stelle, bei der sich die Person, welche einem Kanton zugewiesen oder zugeteilt wurde, nach Verlassen des Zentrums des Bundes oder des Flughafens zu melden hat. Die Asylsuchenden müssen sich dort innerhalb von 24 Stunden melden.
 
-###### Art. 25 und 26[^75]
+###### Art. 25 und 26[^76]
 
 ###### Art. 27 Vorbereitung von Asylentscheiden durch die Kantone (Art. 31 AsylG)
 
-<sup>1</sup> Das EJPD regelt die inhaltlichen und organisatorischen Grundsätze für die Vorbereitung von Asylentscheiden sowie den Informationsaustausch zwischen dem SEM und den Kantonen.[^76]
+<sup>1</sup> Das EJPD regelt die inhaltlichen und organisatorischen Grundsätze für die Vorbereitung von Asylentscheiden sowie den Informationsaustausch zwischen dem SEM und den Kantonen.[^77]
 
-<sup>2</sup> Wird gegen den Entscheid, den ein Kanton vorbereitet hat, Beschwerde erhoben und ordnet das Bundesverwaltungsgericht einen Schriftenwechsel an, so kann das SEM beim Kanton eine Stellungnahme einholen.[^77]
+<sup>2</sup> Wird gegen den Entscheid, den ein Kanton vorbereitet hat, Beschwerde erhoben und ordnet das Bundesverwaltungsgericht einen Schriftenwechsel an, so kann das SEM beim Kanton eine Stellungnahme einholen.[^78]
 
 <sup>3</sup> Alle Personen, die vom Kanton mit der Vorbereitung von Asylentscheiden betraut werden, unterliegen der gleichen Sorgfalts- und Verschwiegenheitspflicht wie das Bundespersonal. In fachlicher Hinsicht sind sie an die Anordnungen des SEM gebunden.
 
-###### Art. 28[^78] Stellungnahme des UNHCR (Art. 31a AsylG)
+###### Art. 28[^79] Stellungnahme des UNHCR (Art. 31a AsylG)
 
 Zur Abklärung von Asylgesuchen kann das SEM die Stellungnahme des UNHCR einholen.
 
-###### Art. 28a[^79]
+###### Art. 28a[^80]
 
-###### Art. 28b[^80] Zusammenarbeit bei der Ermittlung des Sachverhalts (Art. 29a AsylG)[^81]
+###### Art. 28b[^81] Zusammenarbeit bei der Ermittlung des Sachverhalts (Art. 29a AsylG)[^82]
 
 Vereinbarungen über die Zusammenarbeit bei der Ermittlung des Sachverhaltes gewährleisten die Einhaltung von Artikel 98 AsylG.
 
-###### Art. 29[^82]
+###### Art. 29[^83]
 
-###### Art. 29a[^83] Zuständigkeitsprüfung nach Dublin (Art. 31a Absatz 1 Bst. b AsylG)[^84]
+###### Art. 29a[^84] Zuständigkeitsprüfung nach Dublin (Art. 31a Absatz 1 Bst. b AsylG)[^85]
 
-<sup>1</sup> Das SEM prüft die Zuständigkeit zur Behandlung eines Asylgesuchs nach den Kriterien, die in der Verordnung (EU) Nr. 604/2013[^85] geregelt sind.[^86]
+<sup>1</sup> Das SEM prüft die Zuständigkeit zur Behandlung eines Asylgesuchs nach den Kriterien, die in der Verordnung (EU) Nr. 604/2013[^86] geregelt sind.[^87]
 
 <sup>2</sup> Ergibt die Prüfung, dass ein anderer Staat für die Behandlung des Asylgesuches zuständig ist, und hat dieser Staat der Aufnahme oder Wiederaufnahme der asylsuchenden Person zugestimmt, so fällt das SEM einen Nichteintretensentscheid.
 
 <sup>3</sup> Das SEM kann aus humanitären Gründen das Gesuch auch dann behandeln, wenn die Prüfung ergeben hat, dass ein anderer Staat dafür zuständig ist.
 
-<sup>4</sup> Das Verfahren für die Aufnahme oder Wiederaufnahme der asylsuchenden Person durch den zuständigen Staat richtet sich nach der Verordnung (EG) Nr. 1560/2003[^87].[^88]
+<sup>4</sup> Das Verfahren für die Aufnahme oder Wiederaufnahme der asylsuchenden Person durch den zuständigen Staat richtet sich nach der Verordnung (EG) Nr. 1560/2003[^88].[^89]
 
-###### Art. 29b[^89] Wiederaufnahme des Asylverfahrens aufgrund der Zuständigkeit nach Dublin (Art. 35a AsylG)
+###### Art. 29b[^90] Wiederaufnahme des Asylverfahrens aufgrund der Zuständigkeit nach Dublin (Art. 35a AsylG)
 
 <sup>1</sup> Die Wiederaufnahme des Asylverfahrens ist in einer Zwischenverfügung festzustellen.
 
 <sup>2</sup> Wurde eine asylsuchende Person bei einem früheren Asylverfahren bereits einem Kanton zugewiesen, so bleibt dieser bei einer Wiederaufnahme des Asylverfahrens weiterhin zuständig.
 
-###### Art. 29c[^90] Anerkennung von Asyl- und Wegweisungsentscheiden (Art. 31a Abs. 1 Bst. f und Art. 31b AsylG)
+###### Art. 29c[^91] Anerkennung von Asyl- und Wegweisungsentscheiden (Art. 31a Abs. 1 Bst. f und Art. 31b AsylG)
 
 <sup>1</sup>
 
@@ -382,13 +382,13 @@ Das SEM kann einen Nichteintretensentscheid nach Artikel 31*a* Absatz 1 Buchstab
 - a. der Asyl- und Wegweisungsentscheid feststellt, dass die Voraussetzungen für die Schutzgewährung nicht erfüllt sind; oder
 - b. es sich um einen Nichteintretensentscheid handelt aufgrund eines Folgeantrags, der kein neues Element enthält.
 
-<sup>2</sup> Die Kosten für den Wegweisungsvollzug werden nach Artikel 7 der Richtlinie 2001/40/EG[^91] und nach der Entscheidung 2004/191/EG[^92] zurückerstattet. Das SEM ist die Kontaktstelle im Sinne dieser Entscheidung.
+<sup>2</sup> Die Kosten für den Wegweisungsvollzug werden nach Artikel 7 der Richtlinie 2001/40/EG[^92] und nach der Entscheidung 2004/191/EG[^93] zurückerstattet. Das SEM ist die Kontaktstelle im Sinne dieser Entscheidung.
 
 ## 4. Abschnitt: Stellung während des Asylverfahrens (Art. 42 Abs. 1 AsylG)
 
 ###### Art. 30
 
-<sup>1</sup> Asylsuchenden Personen, die einem Kanton zugewiesen wurden, stellt die kantonale Behörde einen Ausweis N aus; dieser hat eine Gültigkeitsdauer von höchstens einem Jahr und ist verlängerbar. In den übrigen Fällen erhalten asylsuchende Personen eine Bestätigung. Der Ausweis N und die Bestätigung bescheinigen ausschliesslich die Einreichung des Asylgesuchs und gelten gegenüber allen eidgenössischen und kantonalen Behörden als Ausweispapier. Sie berechtigen nicht zum Grenzübertritt.[^93]
+<sup>1</sup> Asylsuchenden Personen, die einem Kanton zugewiesen wurden, stellt die kantonale Behörde einen Ausweis N aus; dieser hat eine Gültigkeitsdauer von höchstens einem Jahr und ist verlängerbar. In den übrigen Fällen erhalten asylsuchende Personen eine Bestätigung. Der Ausweis N und die Bestätigung bescheinigen ausschliesslich die Einreichung des Asylgesuchs und gelten gegenüber allen eidgenössischen und kantonalen Behörden als Ausweispapier. Sie berechtigen nicht zum Grenzübertritt.[^94]
 
 <sup>2</sup> Aus der Gültigkeitsdauer des Ausweises N kann kein Anwesenheitsrecht abgeleitet werden.
 
@@ -396,24 +396,24 @@ Das SEM kann einen Nichteintretensentscheid nach Artikel 31*a* Absatz 1 Buchstab
 
 ## 5. Abschnitt: Wegweisung
 
-###### Art. 31[^94]
+###### Art. 31[^95]
 
-###### Art. 32 Nichtverfügen der Wegweisung (Art. 44 AsylG)[^95]
+###### Art. 32 Nichtverfügen der Wegweisung (Art. 44 AsylG)[^96]
 
 <sup>1</sup>
 
-Die Wegweisung wird nicht verfügt, wenn die asylsuchende Person:[^96]
+Die Wegweisung wird nicht verfügt, wenn die asylsuchende Person:[^97]
 
 - a. im Besitze einer gültigen Aufenthalts- oder Niederlassungsbewilligung ist;
 - b. von einer Auslieferungsverfügung betroffen ist;
-- c.[^97] von einer Ausweisungsverfügung nach Artikel 121 Absatz 2 der Bundesverfassung[^98] oder nach Artikel 68 AIG[^99] betroffen ist; oder
-- d.[^100] von einer rechtskräftigen Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^101] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^102] betroffen ist.
+- c.[^98] von einer Ausweisungsverfügung nach Artikel 121 Absatz 2 der Bundesverfassung[^99] oder nach Artikel 68 AIG[^100] betroffen ist; oder
+- d.[^101] von einer rechtskräftigen Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^102] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^103] betroffen ist.
 
-<sup>2</sup> In den Fällen nach Absatz 1 Buchstaben c und d kann die kantonale Behörde beim SEM eine Stellungnahme zu allfälligen Vollzugshindernissen einholen.[^103]
+<sup>2</sup> In den Fällen nach Absatz 1 Buchstaben c und d kann die kantonale Behörde beim SEM eine Stellungnahme zu allfälligen Vollzugshindernissen einholen.[^104]
 
-###### Art. 33[^104]
+###### Art. 33[^105]
 
-###### Art. 34[^105] Bezeichnung des Vollzugskantons (Art. 45 Abs. 1 Bst. f und 46 Abs. 1<sup>bis</sup> AsylG)
+###### Art. 34[^106] Bezeichnung des Vollzugskantons (Art. 45 Abs. 1 Bst. f und 46 Abs. 1<sup>bis</sup> AsylG)
 
 <sup>1</sup> Das SEM bezeichnet in der Wegweisungsverfügung den nach Artikel 46 Absatz 1<sup>bis</sup> AsylG für den Vollzug zuständigen Kanton.
 
@@ -421,19 +421,19 @@ Die Wegweisung wird nicht verfügt, wenn die asylsuchende Person:[^96]
 
 <sup>3</sup> In Fällen nach Absatz 2 können Kantone einer Region andere Zuständigkeiten für den Wegweisungsvollzug vereinbaren. Nach der Zustimmung der anderen Kantone der Region meldet der neue Vollzugskanton dem SEM, in welchem Umfang und für welche Dauer er zuständig ist.
 
-<sup>4</sup> Der Bund erstattet dem anstelle des Standorkantons bezeichneten Vollzugskanton die Ausreisekosten nach Artikel 54–61 der Asylverordnung 2 vom 11. August 1999[^106] über Finanzierungsfragen (AsylV 2), die Nothilfepauschale nach Artikel 28 AsylV 2 sowie den Pauschalbetrag nach Artikel 15 der Verordnung vom 11. August 1999[^107] über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen.
+<sup>4</sup> Der Bund erstattet dem anstelle des Standorkantons bezeichneten Vollzugskanton die Ausreisekosten nach Artikel 54–61 der Asylverordnung 2 vom 11. August 1999[^107] über Finanzierungsfragen (AsylV 2), die Nothilfepauschale nach Artikel 28 AsylV 2 sowie den Pauschalbetrag nach Artikel 15 der Verordnung vom 11. August 1999[^108] über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen.
 
 <sup>5</sup> Den für den Wegweisungsvollzug neu zuständigen Kantonen wird der Abzug nach Artikel 21 Absatz 5 gewährt.
 
-###### Art. 34a[^108] Gegenseitige Unterstützung von Kantonen (Art. 45 Abs. 1 Bst. f und 46 Abs. 1<sup>bis</sup> AsylG)
+###### Art. 34a[^109] Gegenseitige Unterstützung von Kantonen (Art. 45 Abs. 1 Bst. f und 46 Abs. 1<sup>bis</sup> AsylG)
 
 Bei einer überdurchschnittlichen Belastung des Standortkantons aufgrund einer konstant hohen Anzahl zu vollziehender Wegweisungen, können sich die Kantone einer Region gegenseitig unterstützen, wobei der Standortkanton für den Vollzug der Wegweisung zuständig bleibt. Sofern die Abzüge nach Artikel 21 Absatz 5 an die unterstützenden Kantone abgetreten werden sollen, melden die Kantone der Region dem SEM frühzeitig den Umfang und die Dauer der Abtretung.
 
-###### Art. 34b[^109] Meldung der kantonalen Behörden
+###### Art. 34b[^110] Meldung der kantonalen Behörden
 
 Die kantonale Behörde meldet dem SEM den Vollzug einer Wegweisung oder einer Landesverweisung, die kontrollierte Ausreise, die Feststellung der unkontrollierten Abreise oder die Regelung des Anwesenheitsverhältnisses innerhalb von 14 Tagen.
 
-###### Art. 35 Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL)[^110] (Art. 47 AsylG)
+###### Art. 35 Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL)[^111] (Art. 47 AsylG)
 
 Die Kantone richten ihre Gesuche um polizeiliche Ausschreibung direkt an das Bundesamt für Polizeiwesen.
 
@@ -447,15 +447,15 @@ Die Kantone richten ihre Gesuche um polizeiliche Ausschreibung direkt an das Bun
 
 <sup>2</sup> Der Aufenthalt gilt als ununterbrochen, wenn die Flüchtlinge in den letzten zwei Jahren insgesamt nicht länger als sechs Monate im Ausland weilten. Bei längerer Abwesenheit gilt der Aufenthalt nur dann als ununterbrochen, wenn zwingende Gründe für die Abwesenheit vorliegen.
 
-###### Art. 37[^111] Einbezug in die Flüchtlingseigenschaft (Art. 17 Abs. 2 und Art. 51 AsylG)
+###### Art. 37[^112] Einbezug in die Flüchtlingseigenschaft (Art. 17 Abs. 2 und Art. 51 AsylG)
 
 Ein Einbezug in die Flüchtlingseigenschaft eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners oder eines Elternteils nach Artikel 51 Absatz 1 AsylG erfolgt erst, wenn in Anwendung von Artikel 5 festgestellt wurde, dass die einzubeziehende Person die Flüchtlingseigenschaft nicht selbstständig nach Artikel 3 AsylG erfüllt.
 
-###### Art. 38[^112]
+###### Art. 38[^113]
 
-###### Art. 39[^113]
+###### Art. 39[^114]
 
-###### Art. 40[^114]
+###### Art. 40[^115]
 
 ## 2. Abschnitt: Rechtsstellung der Flüchtlinge
 
@@ -463,9 +463,9 @@ Ein Einbezug in die Flüchtlingseigenschaft eines Ehegatten, einer eingetragenen
 
 <sup>1</sup> Die Anwesenheit einer Person, der die Schweiz Asyl gewährt hat, wird von dem Kanton geregelt, dem sie als asylsuchende Person nach ihrer Einreise zugewiesen wurde. Wurde sie während des Asylverfahrens vom SEM nach Artikel 22 Absatz 2 einem anderen Kanton zugewiesen, so ist dieser Kanton zuständig.
 
-<sup>2</sup> …[^115]
+<sup>2</sup> …[^116]
 
-###### Art. 42[^116]
+###### Art. 42[^117]
 
 ## 3. Abschnitt: Beendigung des Asyls (Art. 64 AsylG)
 
@@ -473,7 +473,7 @@ Ein Einbezug in die Flüchtlingseigenschaft eines Ehegatten, einer eingetragenen
 
 <sup>1</sup> Das Erlöschen des Asyls geht dem Widerruf vor.
 
-<sup>2</sup> Die kantonale Behörde kann vor dem Vollzug der Ausweisung oder der Landesverweisung beim SEM eine Stellungnahme zu allfälligen Vollzugshindernissen einholen.[^117]
+<sup>2</sup> Die kantonale Behörde kann vor dem Vollzug der Ausweisung oder der Landesverweisung beim SEM eine Stellungnahme zu allfälligen Vollzugshindernissen einholen.[^118]
 
 # 4. Kapitel: Gewährung vorübergehenden Schutzes an Schutzbedürftige
 
@@ -495,7 +495,7 @@ Neu eingereiste Personen, denen nach Artikel 68 Absatz 1 oder Artikel 69 Absatz 
 
 ###### Art. 46 Aufenthaltsbewilligung (Art. 74 Abs. 2 AsylG)
 
-Schutzbedürftige mit einer Aufenthaltsbewilligung nach Artikel 33 AIG[^118] erhalten einen auf höchstens ein Jahr befristeten Ausweis B. Der Aufenthaltskanton verlängert ihn unter Vorbehalt von Absatz 2 in der Regel um jeweils höchstens ein Jahr.[^119]
+Schutzbedürftige mit einer Aufenthaltsbewilligung nach Artikel 33 AIG[^119] erhalten einen auf höchstens ein Jahr befristeten Ausweis B. Der Aufenthaltskanton verlängert ihn unter Vorbehalt von Absatz 2 in der Regel um jeweils höchstens ein Jahr.[^120]
 
 <sup>2</sup> Die Aufenthaltsbewilligung ist nur so lange gültig, wie der vorübergehende Schutz besteht. Sie erlischt in dem Zeitpunkt, den der Bundesrat für die Aufhebung des vorübergehenden Schutzes festlegt.
 
@@ -507,7 +507,7 @@ Schutzbedürftige mit einer Aufenthaltsbewilligung nach Artikel 33 AIG[^118] erh
 
 Die Allgemeinverfügung über die Aufhebung des vorübergehenden Schutzes wird im Bundesblatt veröffentlicht.
 
-###### Art. 48 Gewährung des rechtlichen Gehörs bei Aufhebung des vorübergehenden Schutzes (Art. 76 Abs. 2 AsylG)[^120]
+###### Art. 48 Gewährung des rechtlichen Gehörs bei Aufhebung des vorübergehenden Schutzes (Art. 76 Abs. 2 AsylG)[^121]
 
 Die Gewährung des rechtlichen Gehörs erfolgt in der Regel schriftlich.
 
@@ -525,11 +525,11 @@ Längere Zeit bedeutet in der Regel 15 Tage.
 
 ###### Art. 52 Verzicht auf die Anhörung bei Widerruf des vorübergehenden Schutzes (Art. 78 Abs. 4 AsylG)
 
-Wurde die ausländische Person bereits vor der Gewährung des vorübergehenden Schutzes nach Artikel 29 AsylG angehört, so wird ihr an Stelle einer weiteren Anhörung das rechtliche Gehör gewährt. Die Gewährung des rechtlichen Gehörs erfolgt in der Regel schriftlich.[^121]
+Wurde die ausländische Person bereits vor der Gewährung des vorübergehenden Schutzes nach Artikel 29 AsylG angehört, so wird ihr an Stelle einer weiteren Anhörung das rechtliche Gehör gewährt. Die Gewährung des rechtlichen Gehörs erfolgt in der Regel schriftlich.[^122]
 
-# 5. Kapitel: Rechtsschutz und Beschwerdeverfahren[^122]
+# 5. Kapitel: Rechtsschutz und Beschwerdeverfahren[^123]
 
-## 1. Abschnitt:[^123] Grundsätze des Rechtsschutzes
+## 1. Abschnitt:[^124] Grundsätze des Rechtsschutzes
 
 ###### Art. 52a Zugang und Qualität (Art. 102f–102l AsylG)
 
@@ -539,13 +539,13 @@ Wurde die ausländische Person bereits vor der Gewährung des vorübergehenden S
 
 <sup>3</sup> Wurden mehrere Leistungserbringer beauftragt und mehrere Rechtsberatungsstellen zugelassen, ist die Qualität der Beratung und Rechtsvertretung insbesondere durch eine angemessene Koordination sicherzustellen.
 
-## 2. Abschnitt:[^124] Rechtsschutz am Flughafen und in den Zentren des Bundes
+## 2. Abschnitt:[^125] Rechtsschutz am Flughafen und in den Zentren des Bundes
 
-###### Art. 52a<sup>bis</sup>[^125] Information zum Beschwerdeverfahren bei der für die Überwachung der Schengen-Aussengrenzen zuständigen Agentur der Europäischen Union (Art. 102g Abs. 3 AsylG)
+###### Art. 52a<sup>bis</sup>[^126] Information zum Beschwerdeverfahren bei der für die Überwachung der Schengen-Aussengrenzen zuständigen Agentur der Europäischen Union (Art. 102g Abs. 3 AsylG)
 
 <sup>1</sup> Während des Aufenthaltes in den Zentren des Bundes oder am Flughafen werden die Asylsuchenden im Rahmen der Beratung nach Artikel 102*g* AsylG zu den Beschwerdemöglichkeiten bei der Europäischen Agentur für die Grenz- und Küstenwache (Agentur) in Bezug auf Grundrechtsverletzungen im Zusammenhang mit Einsätzen der Agentur informiert.
 
-<sup>2</sup> Die Information umfasst namentlich den Beschwerdemechanismus bei der Agentur gemäss Artikel 111 der Verordnung (EU) 2019/1896[^126] sowie die Aufklärung hinsichtlich möglicher Verletzungen der Grundrechte gemäss der Charta der Grundrechte der Europäischen Union[^127].
+<sup>2</sup> Die Information umfasst namentlich den Beschwerdemechanismus bei der Agentur gemäss Artikel 111 der Verordnung (EU) 2019/1896[^127] sowie die Aufklärung hinsichtlich möglicher Verletzungen der Grundrechte gemäss der Charta der Grundrechte der Europäischen Union[^128].
 
 <sup>3</sup> Die beauftragten Leistungserbringer stellen sicher, dass die Information den Bedürfnissen der Betroffenen angemessen ist und so früh wie möglich nach der Einreichung des Asylgesuchs erfolgt.
 
@@ -563,15 +563,15 @@ Wurde die ausländische Person bereits vor der Gewährung des vorübergehenden S
 
 <sup>6</sup>
 
-Zusätzlich zu den Aufgaben gemäss Artikel 102*k* Absatz 1 Buchstaben a–g AsylG erfüllt die Rechtsvertretung am Flughafen namentlich folgende Aufgaben:[^128]
+Zusätzlich zu den Aufgaben gemäss Artikel 102*k* Absatz 1 Buchstaben a–g AsylG erfüllt die Rechtsvertretung am Flughafen namentlich folgende Aufgaben:[^129]
 
 - a. Teilnahme an der summarischen Befragung gemäss Artikel 22 Absatz 1 AsylG;
 - b. Wahrnehmung der Rechtsvertretung bei der Gewährung des rechtlichen Gehörs gemäss Artikel 22 Absatz 4 AsylG;
 - c. Stellungnahme zum Entwurf eines ablehnenden Asylentscheids gemäss Artikel 52*d*.
 
-###### Art. 52b<sup>bis</sup>[^129] Beratung und Unterstützung bei der Einreichung einer Beschwerde bei der Agentur (Art. 102k Abs. 1 Bst. g AsylG)
+###### Art. 52b<sup>bis</sup>[^130] Beratung und Unterstützung bei der Einreichung einer Beschwerde bei der Agentur (Art. 102k Abs. 1 Bst. g AsylG)
 
-<sup>1</sup> Macht eine asylsuchende Person geltend, aufgrund von Tätigkeiten oder Unterlassungen des an einem Einsatz der Agentur beteiligten Personals in ihren Grundrechten verletzt worden zu sein, wird diese in den Zentren des Bundes und am Flughafen durch die zugewiesene Rechtsvertretung bei der Einreichung einer schriftlichen Beschwerde gemäss Artikel 111 der Verordnung (EU) 2019/1896[^130] beraten und unterstützt.
+<sup>1</sup> Macht eine asylsuchende Person geltend, aufgrund von Tätigkeiten oder Unterlassungen des an einem Einsatz der Agentur beteiligten Personals in ihren Grundrechten verletzt worden zu sein, wird diese in den Zentren des Bundes und am Flughafen durch die zugewiesene Rechtsvertretung bei der Einreichung einer schriftlichen Beschwerde gemäss Artikel 111 der Verordnung (EU) 2019/1896[^131] beraten und unterstützt.
 
 <sup>2</sup> Die Beratung und Unterstützung nach Absatz 1 dauert bis zum Zeitpunkt der abschliessenden Übermittlung der Beschwerde an die Agentur.
 
@@ -591,15 +591,15 @@ Zusätzlich zu den Aufgaben gemäss Artikel 102*k* Absatz 1 Buchstaben a–g Asy
 
 Ist die zugewiesene Rechtvertretung in den Zentren des Bundes und am Flughafen wegen Aussichtslosigkeit nicht gewillt, eine Beschwerde einzureichen, so informiert sie die asylsuchende Person über weitere Möglichkeiten der Beratung und Rechtsvertretung.
 
-## 3. Abschnitt:[^131] Rechtsschutz im erweiterten Verfahren nach Zuweisung auf die Kantone
+## 3. Abschnitt:[^132] Rechtsschutz im erweiterten Verfahren nach Zuweisung auf die Kantone
 
-###### Art. 52f Beratung und Rechtsvertretung im erweiterten Verfahren (Art. 102l Abs. 1, 1<sup>bis</sup> und 3 AsylG)[^132]
+###### Art. 52f Beratung und Rechtsvertretung im erweiterten Verfahren (Art. 102l Abs. 1, 1<sup>bis</sup> und 3 AsylG)[^133]
 
 <sup>1</sup> Vor der Zuweisung auf den Kanton zur Durchführung des erweiterten Verfahrens informiert die zugewiesene Rechtsvertretung die asylsuchende Person im Rahmen des Austrittsgesprächs über den weiteren Verlauf des Asylverfahrens und über die Möglichkeiten der Beratung und Rechtsvertretung im erweiterten Verfahren.
 
 <sup>2</sup> Nach der Zuweisung auf den Kanton zur Durchführung des erweiterten Verfahrens kann sich die asylsuchende Person für die Beratung und Rechtsvertretung bei entscheidrelevanten Schritten im erstinstanzlichen Verfahren an die im Zuweisungskanton zugelassene Rechtsberatungsstelle wenden.
 
-<sup>2bis</sup> Nach der Zuweisung auf den Kanton kann sich die asylsuchende Person für die Beratung und Unterstützung nach Artikel 52*b*<sup>bis</sup> an die im Zuweisungskanton zugelassene Rechtsberatungsstelle wenden.[^133]
+<sup>2bis</sup> Nach der Zuweisung auf den Kanton kann sich die asylsuchende Person für die Beratung und Unterstützung nach Artikel 52*b*<sup>bis</sup> an die im Zuweisungskanton zugelassene Rechtsberatungsstelle wenden.[^134]
 
 <sup>3</sup>
 
@@ -653,9 +653,9 @@ Bei der Beurteilung der Voraussetzungen gemäss Absatz 2 berücksichtigt das SEM
 
 Zwischen den Rechtsberatungsstellen und dem SEM findet ein regelmässiger Informationsaustausch statt, namentlich zur Koordination der Aufgaben und zur Qualitätssicherung.
 
-## 4. Abschnitt: Beschwerdeverfahren auf Bundesebene[^134]
+## 4. Abschnitt: Beschwerdeverfahren auf Bundesebene[^135]
 
-###### Art. 53[^135] Anforderungen an die amtliche Verbeiständung im Beschwerdeverfahren (Art. 102m Abs. 3 AsylG)
+###### Art. 53[^136] Anforderungen an die amtliche Verbeiständung im Beschwerdeverfahren (Art. 102m Abs. 3 AsylG)
 
 Personen nach Artikel 102*m* Absatz 3 können zur amtlichen Verbeiständung insbesondere zugelassen werden, wenn:
 
@@ -672,33 +672,33 @@ Verfügt die unbegleitete minderjährige asylsuchende Person nicht über einen V
 
 ###### Art. 54 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 1 vom 22. Mai 1991[^136] wird aufgehoben.
+Die Asylverordnung 1 vom 22. Mai 1991[^137] wird aufgehoben.
 
 ###### Art. 55 Übergangsbestimmung
 
 Bis zum Inkrafttreten von Artikel 21 gilt betreffend dieser Bestimmung das bisherige Recht.
 
-###### Art. 55<sup>bis</sup>[^137] Übergangsbestimmung zur Änderung vom 4. September 2013
+###### Art. 55<sup>bis</sup>[^138] Übergangsbestimmung zur Änderung vom 4. September 2013
 
-Für alle Asylgesuche, die vor dem 29. September 2012 bei einer schweizerischen Vertretung im Ausland eingereicht wurden gilt, Artikel 10 in der Fassung vom 12. Dezember 2008[^138].
+Für alle Asylgesuche, die vor dem 29. September 2012 bei einer schweizerischen Vertretung im Ausland eingereicht wurden gilt, Artikel 10 in der Fassung vom 12. Dezember 2008[^139].
 
-###### Art. 55<sup>ter</sup>[^139] Übergangsbestimmung zur Änderung vom 20. September 2019
+###### Art. 55<sup>ter</sup>[^140] Übergangsbestimmung zur Änderung vom 20. September 2019
 
 Ausweise N, die bis zum 30. Juni 2021 ausgestellt werden, haben abweichend von Artikel 30 Absatz 1 eine Gültigkeitsdauer von höchstens sechs Monaten.
 
-###### Art. 56 Inkrafttreten und Geltungsdauer[^140]
+###### Art. 56 Inkrafttreten und Geltungsdauer[^141]
 
 <sup>1</sup> Diese Verordnung tritt mit Ausnahme von Artikel 21 am 1. Oktober 1999 in Kraft.
 
 <sup>2</sup> Artikel 21 tritt am 1. Januar 2000 in Kraft.
 
-<sup>3</sup> Die Geltungsdauer der folgenden, bisher bis zum 28. September 2015[^141] befristeten Artikel wird bis zum 28. September 2019 verlängert: die Artikel 7*a* Absätze 2 und 3, 12 Absatz 2, 16*b*, 16*c*, 17, 18, 19 Absatz 1, 21 Absatz 3, 23 und 55<sup>bis</sup>.[^142]
+<sup>3</sup> Die Geltungsdauer der folgenden, bisher bis zum 28. September 2015[^142] befristeten Artikel wird bis zum 28. September 2019 verlängert: die Artikel 7*a* Absätze 2 und 3, 12 Absatz 2, 16*b*, 16*c*, 17, 18, 19 Absatz 1, 21 Absatz 3, 23 und 55<sup>bis</sup>.[^143]
 
-<sup>4</sup> Die bisher bis zum 28. September 2015 gültige Aufhebung der Artikel 9, 10 und 21 Absatz 2 wird bis zum 28. September 2019 verlängert.[^143]
+<sup>4</sup> Die bisher bis zum 28. September 2015 gültige Aufhebung der Artikel 9, 10 und 21 Absatz 2 wird bis zum 28. September 2019 verlängert.[^144]
 
-# Schlussbestimmung zur Änderung vom 13. Dezember 1999[^144]
+# Schlussbestimmung zur Änderung vom 13. Dezember 1999[^145]
 
-Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt 8,6 Prozent der in den Zentren des Bundes[^145] oder in schweizerischen Flughäfen registrierten Asylsuchenden zugeteilt.
+Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt 8,6 Prozent der in den Zentren des Bundes[^146] oder in schweizerischen Flughäfen registrierten Asylsuchenden zugeteilt.
 
 Anhang 1
 
@@ -708,10 +708,10 @@ Anhang 1
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^146] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
-- b. Übereinkommen vom 17. Dezember 2004[^147] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^148] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^149] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^147] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+- b. Übereinkommen vom 17. Dezember 2004[^148] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^149] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^150] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 Anhang 2
 
@@ -836,85 +836,86 @@ Anhang 3
 [^65]: Eingefügt durch Ziff. I der V vom 13. Dez. 2013 (AS 2013 5347). Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^66]: SR 818.101
 [^67]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^68]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^69]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^68]: Berichtigung vom 21. Juni 2024 (AS 2024 296).
+[^69]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^70]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^71]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^72]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^73]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5577). Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2857).
-[^74]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^75]: Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2857).
-[^76]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^77]: Fassung gemäss Ziff. II 4 der V über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^78]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1873).
-[^79]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5577). Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014 (AS 2013 5347).
-[^80]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
-[^81]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2013 5347).
-[^82]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014 (AS 2013 5347).
-[^83]: Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^84]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2013 5347).
-[^85]: Siehe Fussnote zu Art. 1a Bst. e.
-[^86]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
-[^87]: Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist, ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Verordnung (EU) Nr. 118/2014, ABl. L 39 vom 8.2.2014, S. 1.
-[^88]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
-[^89]: Eingefügt durch Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
+[^73]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^74]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5577). Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2857).
+[^75]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^76]: Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2857).
+[^77]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^78]: Fassung gemäss Ziff. II 4 der V über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^79]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1873).
+[^80]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5577). Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014 (AS 2013 5347).
+[^81]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
+[^82]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2013 5347).
+[^83]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014 (AS 2013 5347).
+[^84]: Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^85]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2013 5347).
+[^86]: Siehe Fussnote zu Art. 1a Bst. e.
+[^87]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
+[^88]: Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist, ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Verordnung (EU) Nr. 118/2014, ABl. L 39 vom 8.2.2014, S. 1.
+[^89]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
 [^90]: Eingefügt durch Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
-[^91]: Richtlinie 2001/40/EG des Rates vom 28. Mai 2001 über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss ABl. L 149 vom 2.6.2001, S. 34.
-[^92]: Entscheidung 2004/191/EG des Rates vom 23. Februar 2004 zur Festlegung der Kriterien und praktischen Einzelheiten zum Ausgleich finanzieller Ungleichgewichte aufgrund der Anwendung der Richtlinie 2001/40/EG über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss ABl. L 60 vom 27.2.2004, S. 55.
-[^93]: Fassung gemäss Anhang Ziff. 3 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
-[^94]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5577).
-[^95]: Fassung gemäss Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^96]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
-[^97]: Fassung gemäss Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^98]: SR 101
-[^99]: SR 142.20
-[^100]: Eingefügt durch Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^101]: SR 311.0
-[^102]: SR 321.0
-[^103]: Eingefügt durch Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^104]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5577).
-[^105]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^106]: SR 142.312
-[^107]: SR 142.281
-[^108]: Eingefügt durch Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung (AS 2017 563). Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^109]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^110]: Fassung gemäss Ziff. I 5 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^111]: Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit 1. Jan. 2007 (AS 2006 4869).
-[^112]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014 (AS 2013 5347).
-[^113]: Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV, mit Wirkung seit 1. Jan. 2007 (AS 2006 4739).
-[^114]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5577).
+[^91]: Eingefügt durch Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
+[^92]: Richtlinie 2001/40/EG des Rates vom 28. Mai 2001 über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss ABl. L 149 vom 2.6.2001, S. 34.
+[^93]: Entscheidung 2004/191/EG des Rates vom 23. Februar 2004 zur Festlegung der Kriterien und praktischen Einzelheiten zum Ausgleich finanzieller Ungleichgewichte aufgrund der Anwendung der Richtlinie 2001/40/EG über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss ABl. L 60 vom 27.2.2004, S. 55.
+[^94]: Fassung gemäss Anhang Ziff. 3 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^95]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5577).
+[^96]: Fassung gemäss Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^97]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
+[^98]: Fassung gemäss Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^99]: SR 101
+[^100]: SR 142.20
+[^101]: Eingefügt durch Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^102]: SR 311.0
+[^103]: SR 321.0
+[^104]: Eingefügt durch Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^105]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5577).
+[^106]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^107]: SR 142.312
+[^108]: SR 142.281
+[^109]: Eingefügt durch Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung (AS 2017 563). Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^110]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^111]: Fassung gemäss Ziff. I 5 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^112]: Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit 1. Jan. 2007 (AS 2006 4869).
+[^113]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014 (AS 2013 5347).
+[^114]: Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV, mit Wirkung seit 1. Jan. 2007 (AS 2006 4739).
 [^115]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5577).
-[^116]: Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2857).
-[^117]: Fassung gemäss Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^118]: SR 142.20
-[^119]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
-[^120]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^121]: Ursprüngllich vor Art. 53. Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^122]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^123]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^116]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5577).
+[^117]: Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2857).
+[^118]: Fassung gemäss Ziff. I 4 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^119]: SR 142.20
+[^120]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
+[^121]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^122]: Ursprüngllich vor Art. 53. Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^123]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^124]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^125]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
-[^126]: Verordnung (EU) 2019/1896 des Europäischen Parlaments und des Rates vom 13. November 2019 über die Europäische Grenz- und Küstenwache und zur Aufhebung der Verordnung (EU) 1052/2013 des Europäischen Parlaments und des Rates und der Verordnung (EU) 2016/1624 des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 295 vom 14.11.2019, S. 1.
-[^127]: Charta der Grundrechte der Europäischen Union, ABl. C 326 vom 26.10.2012, S. 391.
-[^128]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
-[^129]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
-[^130]: Siehe Fussnote zu Art. 52abis Abs. 2.
-[^131]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^132]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
-[^133]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
-[^134]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^135]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^136]: [AS 1991 1138; 1992 1618; 1995 5043; 1997 2775]
-[^137]: Eingefügt durch Ziff. I der V vom 4. Sept. 2013 (AS 2013 3065). Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^138]: AS 2008 5421
-[^139]: Eingefügt durch Anhang Ziff. 3 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
-[^140]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
-[^141]: AS 2013 3065
-[^142]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
+[^125]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^126]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
+[^127]: Verordnung (EU) 2019/1896 des Europäischen Parlaments und des Rates vom 13. November 2019 über die Europäische Grenz- und Küstenwache und zur Aufhebung der Verordnung (EU) 1052/2013 des Europäischen Parlaments und des Rates und der Verordnung (EU) 2016/1624 des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 295 vom 14.11.2019, S. 1.
+[^128]: Charta der Grundrechte der Europäischen Union, ABl. C 326 vom 26.10.2012, S. 391.
+[^129]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
+[^130]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
+[^131]: Siehe Fussnote zu Art. 52abis Abs. 2.
+[^132]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^133]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
+[^134]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 460).
+[^135]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^136]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^137]: [AS 1991 1138; 1992 1618; 1995 5043; 1997 2775]
+[^138]: Eingefügt durch Ziff. I der V vom 4. Sept. 2013 (AS 2013 3065). Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^139]: AS 2008 5421
+[^140]: Eingefügt durch Anhang Ziff. 3 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^141]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
+[^142]: AS 2013 3065
 [^143]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
-[^144]: AS 2000 64
-[^145]: Ausdruck gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^146]: SR 0.142.392.68
-[^147]: SR 0.362.32
-[^148]: SR 0.142.393.141
-[^149]: SR 0.142.395.141
+[^144]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
+[^145]: AS 2000 64
+[^146]: Ausdruck gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^147]: SR 0.142.392.68
+[^148]: SR 0.362.32
+[^149]: SR 0.142.393.141
+[^150]: SR 0.142.395.141
