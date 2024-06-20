@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2024-05-11"
-source: "https://www.lexfind.ch/tolv/239436/fr"
+version: "2024-06-21"
+source: "https://www.lexfind.ch/tolv/239879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 11 mai 2024
+Dernières modifications au 21 juin 2024
 
 Loi sur l’organisation judiciaire
 (LOJ)
@@ -412,15 +412,16 @@ loi s’entend en autant de pleines charges.
 Art. 28
 Pleines charges et demi-charges
 1 Les fonctions suivantes doivent être exercées à pleine charge :
-a) magistrat du Ministère public;
+a) procureur général et premier procureur;(50)
 b) président et vice-président des tribunaux.
 2 A concurrence de 20% de la dotation de la juridiction, les autres fonctions peuvent être exercées à demicharge.
-3 Dans les limites fixées à l’alinéa 2 et après avoir recueilli le préavis du président du tribunal concerné et de la
-commission de gestion du pouvoir judiciaire, le conseil supérieur de la magistrature peut autoriser les juges
-titulaires exerçant une pleine charge à réduire leur taux d’activité de moitié. Il détermine la date à laquelle cette
-réduction prend effet si cela s’avère nécessaire pour assurer le bon fonctionnement du tribunal.
-4 En cas de vacance au sein d’un tribunal, les juges titulaires y exerçant une demi-charge peuvent, dans l’ordre
-de leur rang, revendiquer un poste à pleine charge.
+3 Dans les limites fixées à l’alinéa 2 et après avoir recueilli le préavis du président de la juridiction concernée et
+de la commission de gestion du pouvoir judiciaire, le conseil supérieur de la magistrature peut autoriser les
+magistrats titulaires exerçant une pleine charge à réduire leur taux d’activité de moitié. Il détermine la date à
+laquelle cette réduction prend effet si cela s’avère nécessaire pour assurer le bon fonctionnement de la
+juridiction.(50)
+4 En cas de vacance dans une juridiction, les magistrats titulaires y exerçant une demi-charge peuvent, dans
+l’ordre de leur rang, revendiquer un poste à pleine charge.(50)
 Art. 29
 Présidence et vice-présidence des tribunaux
 1 Siégeant en séance plénière, les tribunaux élisent parmi leurs membres titulaires un président et un viceprésident.
@@ -487,7 +488,7 @@ gestion.
 2 Au besoin, les juridictions peuvent être dotées d’un ou de plusieurs greffiers de juridiction adjoints. (11)
 3 Un greffier de juridiction peut être affecté à plusieurs juridictions. (11)
 4 Après consultation du secrétaire général du pouvoir judiciaire, les magistrats titulaires de la juridiction
-concernée choisissent le greffier de juridiction et ses adjoints. (11)
+concernée choisissent le greffier de juridiction et ses adjoints.(11)
 5 Après consultation du secrétaire général du pouvoir judiciaire, le président de la juridiction arrête le cahier des
 charges du greffier de juridiction et de ses adjoints.(11)
 6 Les greffiers de juridiction et leurs adjoints sont assermentés par la commission de gestion du pouvoir
@@ -552,7 +553,7 @@ personnel administratif;
 d) détermine les qualifications du personnel du pouvoir judiciaire et le recrute dans le cadre de son budget
 de fonctionnement tel qu’approuvé par le Grand Conseil;
 e) surveille le fonctionnement des greffes et des services centraux;
-f) organise le contrôle de gestion, le contrôle interne et l’audit interne; (20)
+f) organise le contrôle de gestion, le contrôle interne et l’audit interne;(20)
 g) établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand
 Conseil;
 h) valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs,
@@ -564,7 +565,7 @@ k) convient, sur demande des juridictions, d’une activité et d’une rémuné
 des juges suppléants et des juges assesseurs.(14)
 2 En outre, la commission de gestion :
 a) exerce les autres attributions que la loi lui confère;
-b) remplit toutes les tâches de gestion qui ne relèvent pas de la compétence d’un autre organe.(11)
+b) remplit toutes les tâches de gestion qui ne relèvent pas de la compétence d’un autre organe. (11)
 Art. 42
 Fonctionnement
 1 Les délibérations et les opérations de la commission de gestion sont soumises au secret de fonction.
@@ -699,7 +700,7 @@ Inscription au budget de l’Etat
 1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l’objet d’une inscription
 annuelle au budget de l’Etat.
 2 Cette inscription est votée par le Grand Conseil dans le cadre et selon la procédure de l’approbation du budget
-de l’Etat, conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013(29).
+de l’Etat, conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013 (29).
 Art. 56
 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à
@@ -885,7 +886,7 @@ Art. 76
 Dotation
 Le Ministère public est doté :
 a) d’un poste de procureur général;
-b) de 43 postes de procureur;(15)
+b) de 48 postes de procureur;(50)
 c) de 4 procureurs extraordinaires.(38)
 Art. 77
 Compétence
@@ -974,7 +975,7 @@ Dotation
 3 36 juges assesseurs, soit 18 représentants des groupements de locataires et 18 représentants des bailleurs,
 sont rattachés au Tribunal des baux et loyers.(16)
 4 60 juges assesseurs, soit 30 représentants des groupements de locataires et 30 représentants des bailleurs,
-sont rattachés à la commission de conciliation en matière de baux et loyers. (6)
+sont rattachés à la commission de conciliation en matière de baux et loyers.(6)
 Art. 84
 Allocation des postes
 Siégeant en séance plénière, le Tribunal civil alloue aux différents tribunaux qui le composent les postes de
@@ -1053,9 +1054,9 @@ Dispositions générales
 
 Art. 91
 Dotation
-1 Le Tribunal pénal est doté de 24 postes de juge titulaire. (39)
+1 Le Tribunal pénal est doté de 25 postes de juge titulaire. (50)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal.
-3 20 juges assesseurs sont rattachés au Tribunal criminel.(24)
+3 20 juges assesseurs sont rattachés au Tribunal criminel. (24)
 Art. 92
 Allocation des postes
 Siégeant en séance plénière, le Tribunal pénal alloue aux différents tribunaux qui le composent les postes de
@@ -1140,7 +1141,7 @@ a) dans les procédures postérieures aux jugements rendus par le Tribunal corre
 criminel, relatives aux mesures thérapeutiques et à l’internement (art. 56 à 65 CP) ainsi qu’à la libération
 conditionnelle de l’exécution d’une peine privative de liberté (art. 86 à 89 CP);
 b) lorsque la peine d’ensemble à prononcer dans une procédure postérieure au jugement (art. 34, al. 3, CPP;
-art. 12A LaCP) est une peine privative de liberté susceptible d’excéder 2 ans.(46)
+art. 12A LaCP) est une peine privative de liberté susceptible d’excéder 2 ans. (46)
 Art. 102 Compétence
 Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
 
@@ -1157,7 +1158,7 @@ Chapitre I
 Tribunal de protection de l’adulte et de l’enfant
 
 Art. 103(12) Dotation
-1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 9 postes de juge titulaire. (32)
+1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 11 postes de juge titulaire. (49)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de
 l’enfant.
 3 Des juges assesseurs sont rattachés au Tribunal de protection de l'adulte et de l'enfant. Ils sont :
@@ -1242,7 +1243,7 @@ Titre VII
 Tribunal administratif de première instance
 
 Art. 114 Dotation
-1 Le Tribunal administratif de première instance est doté de 5 postes de juge titulaire.(11)
+1 Le Tribunal administratif de première instance est doté de 5 postes de juge titulaire. (11)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal administratif de première
 instance.
 3 Des juges assesseurs sont rattachés au Tribunal administratif de première instance. Ils sont pris en dehors
@@ -1277,7 +1278,7 @@ Chapitre I
 Dispositions générales
 
 Art. 117 Dotation
-1 La Cour de justice est dotée de 38 postes de juge titulaire. (48)
+1 La Cour de justice est dotée de 39 postes de juge titulaire. (50)
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux
 immobiliers, sont rattachés à la chambre des baux et loyers.
@@ -1290,7 +1291,7 @@ la chambre de surveillance.(11)
 d’appel et de révision.
 7 20 juges assesseurs, représentant paritairement les partenaires sociaux, sont rattachés à la chambre des
 assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et
-d’assurances sociales, dont les modalités sont fixées dans un règlement. (11)
+d’assurances sociales, dont les modalités sont fixées dans un règlement.(11)
 Art. 118 Allocation des postes et répartition des juges(11)
 1 Siégeant en séance plénière, la Cour de justice alloue aux chambres qui la composent les postes de juge
 titulaire nécessaires à leur fonctionnement.(11)
@@ -1544,12 +1545,12 @@ octobre 2006,
 4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994,
 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981,
 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992,
-7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952, (41)
+7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,(41)
 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982,
 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952,
 10° la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales,
 du 24 mars 2006,(34)
-11° la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020; (37)
+11° la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;(37)
 b) des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance,
 employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi
 qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la
@@ -1566,7 +1567,7 @@ b) des contestations prévues à l’article 49, alinéa 3, de la loi en matièr
 en matière de prestations cantonales complémentaires;
 c) des contestations prévues à l’article 66, alinéa 1, de la loi sur la formation professionnelle, du 15 juin 2007;
 d) (9)
-e) des contestations prévues à l’article 38A de la loi sur les allocations familiales, du 1 er mars 1996;
+e) des contestations prévues à l’article 38A de la loi sur les allocations familiales, du 1er mars 1996;
 f) des contestations prévues à l’article 20 de la loi instituant une assurance en cas de maternité et d’adoption,
 du 21 avril 2005.
 Source SILGENEVE PUBLIC, 23
@@ -1658,10 +1659,10 @@ présente loi sont reprises par la Cour d’appel du pouvoir judiciaire.
 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61.
 Modification du 29 juin 2012
 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux
-affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant. (12)
+affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.(12)
 Modification du 11 avril 2014
 11 La chambre administrative est compétente pour connaître des recours en matière de votations et élections
-dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril 2014. (21)
+dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril 2014.(21)
 12 Dès l’entrée en vigueur de la modification du 11 avril 2014, les procédures de recours contre les lois
 constitutionnelles, les lois et les règlements du Conseil d’Etat, ainsi que les procédures de recours en matière
 de validité des initiatives populaires sont reprises par la chambre constitutionnelle de la Cour de justice. (21)
@@ -1727,7 +1728,7 @@ Modification du 25 novembre 2016
 Tribunal des prud’hommes en activité lors de son entrée en vigueur. (28)
 Modification du 3 novembre 2022
 11 Le Grand Conseil procède, en 2023, à l’élection des 14 juges assesseurs, représentant paritairement les
-partenaires sociaux, rattachés à la chambre des prud’hommes, afin de permettre une entrée en fonction au 1 er
+partenaires sociaux, rattachés à la chambre des prud’hommes, afin de permettre une entrée en fonction au 1er
 janvier 2024.(40)
 12 Peuvent être élus lors de l’élection visée à l’alinéa 11, les employeurs et salariés désignés comme tels par
 les organisations professionnelles :
@@ -1741,7 +1742,7 @@ rapport de travail, n’ont pas d’incidence sur l’éligibilité.(40)
 13 Les personnes candidates lors de l’élection visée à l’alinéa 11 doivent, en outre, cumulativement :
 a) jouir d’une bonne réputation et ne faire l’objet d’aucune condamnation pour un crime ou un délit relatif à
 des faits portant atteinte à la probité ou à l’honneur;
-b) ne pas faire l’objet d’un acte de défaut de biens et ne pas être en état de faillite. (40)
+b) ne pas faire l’objet d’un acte de défaut de biens et ne pas être en état de faillite.(40)
 Art. 145 Autres dispositions transitoires
 1 A l’entrée en vigueur de la présente loi, sont maintenus de plein droit dans leurs fonctions :
 a) les membres du conseil supérieur de la magistrature;
@@ -2028,6 +2029,8 @@ a. : 69, 70, 71, 72, 73, 74, 75
 46. n.t. : 96/1, 96/3, 101/2
 47. n.t. : 83/1
 48. n. : 134A; n.t. : 117/1
+49. n.t. : 103/1
+50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1
 
 24.11.2022
 27.01.2023
@@ -2046,9 +2049,13 @@ a. : 69, 70, 71, 72, 73, 74, 75
 26.01.2024
 01.03.2024
 01.03.2024
+21.06.2024
+21.06.2024
 
 26.01.2024
 11.05.2024
 11.05.2024
+21.06.2024
+21.06.2024
 
 Source SILGENEVE PUBLIC, 29
