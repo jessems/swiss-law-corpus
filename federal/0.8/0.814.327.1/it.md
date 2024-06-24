@@ -4,8 +4,8 @@ sr: "0.814.327.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/512"
 title: "Decisione 2012/2 del 4 maggio 2012 di modifica del Protocollo del 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2021-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20210715/it/xml/fedlex-data-admin-ch-eli-cc-2019-512-20210715-it-xml-2.xml"
+version: "2024-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20240625/it/xml/fedlex-data-admin-ch-eli-cc-2019-512-20240625-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Accettata con strumento depositato dalla Svizzera il 24 luglio 2019
 
 Entrata in vigore per la Svizzera il 22 ottobre 2019
 
-(Stato 15 luglio 2021)
+(Stato 25 giugno 2024)
 
 Traduzione
 
@@ -933,7 +933,7 @@ Valori limite per le emissioni di NO<sub>x</sub> prodotte da motori fissi nuovi
 | In modalità liquida (per tutti i combustibili liquidi) <sup>d</sup> |  |
 | 1–20 MW<sub>th</sub> | 225 |
 | > 20 MW<sub>th</sub> | 225 |
-| Motori diesel > 5 MW<sub>th</sub> (accensione spontanea) *Regime basso (< 300 giri/min) / medio <br>(300–1 200 giri/min)* |  |
+| Motori diesel > 5 MW<sub>th</sub> (accensione spontanea) *Regime basso (< 300 giri/min) / medio**<br>(300–1 200 giri/min)* |  |
 | 5–20 MW<sub>th</sub> |  |
 | Olio combustibile pesante (HFO) e bio-oli | 225 |
 | Olio combustibile leggero (LFO) e gas naturale (GN) | 190 |
@@ -2334,10 +2334,12 @@ Contenuto massimo di COV nei prodotti per carrozzeria
 - c) Architectural coatings – 40 C.F.R., parte 59, sottoparte D; e
 - d) Aerosol coatings – 40 C.F.R., parte 59, sottoparte E.»
 
-Campo d’applicazione il 10 agosto 2020
+Campo d’applicazione il 25 giugno 2024
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Austria | 13 giugno | 2024 | 11 settembre | 2024 |
+| Belgio | 25 giugno | 2024 | 23 settembre | 2024 |
 | Bulgaria | 7 giugno | 2018 | 7 ottobre | 2019 |
 | Canada | 28 novembre | 2017 | 7 ottobre | 2019 |
 | Ceca, Repubblica | 22 novembre | 2017 | 7 ottobre | 2019 |
@@ -2346,22 +2348,27 @@ Campo d’applicazione il 10 agosto 2020
 | Danimarca <sup>a</sup> | 8 ottobre | 2019 | 6 gennaio | 2020 |
 | Estonia | 7 ottobre | 2019 | 5 gennaio | 2020 |
 | Finlandia | 7 dicembre | 2017 | 7 ottobre | 2019 |
+| Francia | 6 dicembre | 2021 | 6 marzo | 2022 |
 | Germania | 22 settembre | 2017 | 7 ottobre | 2019 |
+| Grecia | 9 febbraio | 2023 | 10 maggio | 2023 |
 | Lettonia | 5 marzo | 2019 | 7 ottobre | 2019 |
 | Lituania | 15 ottobre | 2019 | 13 gennaio | 2020 |
 | Lussemburgo | 9 luglio | 2019 | 7 ottobre | 2019 |
+| Malta | 3 maggio | 2021 | 1° agosto | 2021 |
 | Norvegia* | 26 novembre | 2019 | 24 febbraio | 2020 |
 | Paesi Bassi | 18 ottobre | 2017 | 7 ottobre | 2019 |
 | Portogallo | 26 luglio | 2018 | 7 ottobre | 2019 |
 | Regno Unito | 9 maggio | 2019 | 7 ottobre | 2019 |
 | Romania | 15 maggio | 2018 | 7 ottobre | 2019 |
 | Slovacchia | 25 maggio | 2017 | 7 ottobre | 2019 |
+| Slovenia | 22 ottobre | 2021 | 20 gennaio | 2022 |
 | Spagna | 18 dicembre | 2017 | 7 ottobre | 2019 |
 | Stati Uniti* | 18 gennaio | 2017 | 7 ottobre | 2019 |
 | Svezia | 16 novembre | 2015 | 7 ottobre | 2019 |
 | Svizzera* | 24 luglio | 2019 | 22 ottobre | 2019 |
+| Ungheria | 28 luglio | 2023 | 26 ottobre | 2023 |
 | Unione europea | 30 agosto | 2017 | 7 ottobre | 2019 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La mod. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: : http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La mod. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
 
 Dichiarazione
 
