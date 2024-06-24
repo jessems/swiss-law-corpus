@@ -4,20 +4,22 @@ sr: "0.747.323.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/723_779_787"
 title: "Convenzione internazionale del 10 maggio 1952 per l'unificazione di alcune regole del sequestro conservativo delle navi di mare"
 lang: "it"
-version: "2012-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/723_779_787/20121026/it/xml/fedlex-data-admin-ch-eli-cc-1956-723_779_787-20121026-it-xml-2.xml"
+version: "2024-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/723_779_787/20240625/it/xml/fedlex-data-admin-ch-eli-cc-1956-723_779_787-20240625-it-xml-4.xml"
 format: "akn"
 ---
 
 0.747.323.1
 
-Traduzione*[^1]*
+RU **1956** 787; FF **1953** III pag. 781 ediz. franc., pag. 749 ediz. ted.
+
+Traduzione
 
 Convenzione internazionale<br>per l’unificazione di alcune regole del sequestro<br>conservativo delle navi di mare
 
-Conchiusa a Bruxelles il 10 maggio 1952<br>Approvata dall’Assemblea federale il 17 marzo 1954[^2]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 24 febbraio 1956
+Conchiusa a Bruxelles il 10 maggio 1952<br>Approvata dall’Assemblea federale il 17 marzo 1954[^1]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 24 febbraio 1956
 
-(Stato 26 ottobre 2012)
+(Stato 25 giugno 2024)
 
 Le Alte Parti contraenti,
 
@@ -31,22 +33,22 @@ Nella presente convenzione, le espressioni qui elencate sono usate con le compre
 
 «Credito marittimo» significa: allegazione di un diritto o di un credito fondati su una di queste cause:
 
-- a. danni provocati da una nave per urto o altrimenti;
-- b. perdite di vite umane o lesioni corporali provocate da una nave o provenienti dall’esercizio di una nave;
-- c. assistenza e salvataggio;
-- d. contratti relativi all’uso o alla locazione di una nave per noleggio o altrimenti;
-- e. contratti relativi al trasporto di merci per nave in virtù di un noleggio, di una polizza di carico o d’altro;
-- f. perdite o avarie delle merci e dei bagagli trasportati per nave;
-- g. avaria comune;
-- h. prestito navale;
-- i. rimorchio;
-- j. pilotaggio;
-- k. forniture di prodotti o di materiali, in qualsiasi luogo fatte a una nave per il suo esercizio o la sua manutenzione;
-- l. costruzione, riparazioni, attrezzatura di nave o spese di cantiere;
-- m. salari del capitano, degli ufficiali, dell’equipaggio;
-- n. esborsi del capitano, dei caricatori, dei noleggiatori o degli agenti per la nave o per conto del suo proprietario;
-- o. proprietà contestata di una nave;
-- p. comproprietà contestata di una nave, oppure possesso, esercizio o partecipazione agli utili d’esercizio, di una nave in comproprietà;
+- a. danni provocati da una nave per urto o altrimenti,
+- b. perdite di vite umane o lesioni corporali provocate da una nave o provenienti dall’esercizio di una nave,
+- c. assistenza e salvataggio,
+- d. contratti relativi all’uso o alla locazione di una nave per noleggio o altrimenti,
+- e. contratti relativi al trasporto di merci per nave in virtù di un noleggio, di una polizza di carico o d’altro,
+- f. perdite o avarie delle merci e dei bagagli trasportati per nave,
+- g. avaria comune,
+- h. prestito navale,
+- i. rimorchio,
+- j. pilotaggio,
+- k. forniture di prodotti o di materiali, in qualsiasi luogo fatte a una nave per il suo esercizio o la sua manutenzione,
+- l. costruzione, riparazioni, attrezzatura di nave o spese di cantiere,
+- m. salari del capitano, degli ufficiali, dell’equipaggio,
+- n. esborsi del capitano, dei caricatori, dei noleggiatori o degli agenti per la nave o per conto del suo proprietario,
+- o. proprietà contestata di una nave,
+- p. comproprietà contestata di una nave, oppure possesso, esercizio o partecipazione agli utili d’esercizio, di una nave in comproprietà,
 - q. ogni ipoteca navale e ogni pegno morto;
 
 <sup>2.</sup> «sequestro» significa: l’immobilizzazione – autorizzata dalla giurisdizione competente – di una nave per garanzia di un credito marittimo, esclusa però la detenzione di una nave per l’esecuzione di un titolo;
@@ -101,7 +103,7 @@ I tribunali dello Stato nel quale il sequestro è effettuato sono competenti per
   - a. se l’attore ha la sua residenza abituale o la sua sede principale nello Stato nel quale il sequestro è effettuato;
   - b. se il credito marittimo stesso sorge nello Stato contraente dal quale dipende il luogo di sequestro;
   - c. se il credito marittimo sorge nel corso di un viaggio durante il quale il sequestro è effettuato;
-  - d. se il credito marittimo deriva da un urto o da circostanze, di cui all’articolo 13 della convenzione internazionale per l’unificazione di alcune regole in materia di urto fra navi, conchiusa a Bruxelles il 23 settembre 1910[^3];
+  - d. se il credito marittimo deriva da un urto o da circostanze, di cui all’articolo 13 della convenzione internazionale per l’unificazione di alcune regole in materia di urto fra navi, conchiusa a Bruxelles il 23 settembre 1910[^2];
   - e. se il credito marittimo deriva da assistenza o da salvataggio;
   - f. se il credito marittimo è garantito da ipoteca navale o di pegno morto sulla nave sequestrata.
 
@@ -111,7 +113,7 @@ I tribunali dello Stato nel quale il sequestro è effettuato sono competenti per
 
 <sup>4.</sup> Nei casi previsti dai due capoversi precedenti, se l’azione non è intentata nel termine impartito, il convenuto può domandare la revoca del sequestro o la liberazione della cauzione prestata.
 
-<sup>5.</sup> Il presente articolo non è applicabile ai casi contemplati dalle disposizioni della convenzione riveduta del 17 ottobre 1868[^4] concernente la navigazione sul Reno.
+<sup>5.</sup> Il presente articolo non è applicabile ai casi contemplati dalle disposizioni della convenzione riveduta del 17 ottobre 1868[^3] concernente la navigazione sul Reno.
 
 ###### Art. 8
 
@@ -129,7 +131,7 @@ I tribunali dello Stato nel quale il sequestro è effettuato sono competenti per
 
 Le disposizioni della presente convenzione non creano diritti ad azioni, che, indipendentemente dalle norme della presente convenzione, non esisterebbero secondo la legge che il tribunale adito deve applicare.
 
-La presente convenzione non consente agli attori alcuna misura cautelare diversa da quella che detta legge e, ove sia applicabile, la convenzione internazionale sui privilegi e le ipoteche navali[^5], accordano.
+La presente convenzione non consente agli attori alcuna misura cautelare diversa da quella che detta legge e, ove sia applicabile, la convenzione internazionale sui privilegi e le ipoteche navali[^4], accordano.
 
 ###### Art. 10
 
@@ -186,46 +188,64 @@ Fatto a Bruxelles, in un solo esemplare, il 10 maggio 1952, nelle lingue frances
 
 (Seguono le firme)
 
-Campo d’applicazione il 26 ottobre 2012
+Campo d’applicazione il 25 giugno 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 18 agosto | 1964 A | 18 febbraio | 1965 |
+| Antigua e Barbuda | 12 maggio | 1965 A | 12 novembre | 1965 |
+| Bahamas | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Belgio | 10 aprile | 1961 | 10 ottobre | 1961 |
+| Belize | 21 settembre | 1965 A | 21 marzo | 1966 |
+| Benin | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Burkina Faso | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Cambogia* | 12 novembre | 1956 A | 12 maggio | 1957 |
 | Camerun | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Ciad | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Cina |  |  |  |  |
-| Hong Kong* | 10 giugno | 1997 | 1° luglio | 1997 |
-| Macao* | 10 giugno | 1997 | 1° luglio | 1997 |
+| Hong Kong* <sup>a</sup> | 10 giugno | 1997 | 1° luglio | 1997 |
+| Macao* <sup>b</sup> | 10 giugno | 1997 | 1° luglio | 1997 |
+| Comore | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Congo (Brazzaville) | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Congo (Kinshasa) | 17 luglio | 1967 A | 17 gennaio | 1968 |
 | Costa Rica* | 13 luglio | 1955 A | 24 febbraio | 1956 |
+| Côte d’Ivoire | 17 marzo | 1989 S | 7 agosto | 1960 |
 | Croazia | 30 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba* | 21 novembre | 1983 A | 21 maggio | 1984 |
-| Côte d’Ivoire | 17 marzo | 1989 S | 7 agosto | 1960 |
 | Danimarca* | 2 maggio | 1989 | 2 novembre | 1989 |
+| Dominica | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Egitto* | 24 agosto | 1955 | 24 febbraio | 1956 |
 | Figi* | 22 agosto | 1972 S | 10 ottobre | 1970 |
 | Finlandia | 21 dicembre | 1995 | 21 giugno | 1996 |
 | Francia | 25 maggio | 1957 | 25 novembre | 1957 |
 | Territori francesi d’oltremare | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Gabon | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Germania* | 6 ottobre | 1972 | 6 aprile | 1973 |
+| Gibuti | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Grecia | 27 febbraio | 1967 | 27 agosto | 1967 |
+| Grenada | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Guinea | 12 dicembre | 1994 A | 12 giugno | 1995 |
+| Guyana | 29 marzo | 1963 A | 29 settembre | 1963 |
 | Haiti | 4 novembre | 1954 A | 24 febbraio | 1956 |
 | Irlanda* | 17 ottobre | 1989 A | 17 aprile | 1990 |
 | Italia* | 9 novembre | 1979 | 9 maggio | 1980 |
+| Kiribati | 21 settembre | 1965 A | 21 marzo | 1966 |
 | Lettonia | 17 maggio | 1993 A | 17 novembre | 1993 |
 | Lituania | 29 aprile | 2002 A | 29 ottobre | 2002 |
 | Lussemburgo | 18 febbraio | 1991 A | 18 agosto | 1991 |
 | Madagascar | 13 luglio | 1965 S | 26 giugno | 1960 |
+| Mali | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Marocco | 11 luglio | 1990 A | 11 gennaio | 1991 |
+| Mauritania | 23 aprile | 1958 A | 23 ottobre | 1958 |
+| Maurizio | 29 marzo | 1963 A | 29 settembre | 1963 |
 | Namibia | 14 marzo | 2002 A | 14 settembre | 2002 |
+| Niger | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Nigeria* | 7 novembre | 1963 A | 7 maggio | 1964 |
 | Norvegia* | 1° novembre | 1994 | 1° maggio | 1995 |
 | Paesi Bassi* | 20 gennaio | 1983 | 20 luglio | 1983 |
 | Aruba | 20 gennaio | 1983 | 20 luglio | 1983 |
 | Curaçao | 20 gennaio | 1983 | 20 luglio | 1983 |
-| Parte caraibica<br> (Bonaire, Sant’Eustachio e Saba)<sup>2</sup> | 20 gennaio | 1983 | 20 luglio | 1983 |
+| Parte caraibica<br> (Bonaire, Sant’Eustachio e Saba) | 20 gennaio | 1983 | 20 luglio | 1983 |
 | Sint Maarten | 20 gennaio | 1983 | 20 luglio | 1983 |
 | Paraguay | 22 novembre | 1967 A | 22 maggio | 1968 |
 | Polonia | 16 luglio | 1976 A | 16 gennaio | 1977 |
@@ -242,26 +262,31 @@ Campo d’applicazione il 26 ottobre 2012
 | Isole Vergini britanniche* | 29 maggio | 1963 A | 29 novembre | 1963 |
 | Montserrat* | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Sant’Elena* | 12 maggio | 1965 A | 12 novembre | 1965 |
+| Rep. Centrafricana | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Romania | 28 novembre | 1995 A | 28 maggio | 1996 |
 | Russia* | 29 aprile | 1999 A | 29 ottobre | 1999 |
+| Saint Kitts e Nevis | 12 maggio | 1965 A | 12 novembre | 1965 |
 | Saint Lucia | 21 marzo | 1990 S | 22 febbraio | 1979 |
 | Saint Vincent e Grenadine* | 29 ottobre | 2001 S | 28 ottobre | 1979 |
 | Salomone, Isole* | 17 settembre | 1981 S | 7 luglio | 1978 |
+| San Marino | 6 maggio | 2021 A | 6 novembre | 2021 |
 | Santa Sede | 10 agosto | 1956 | 10 febbraio | 1957 |
+| Senegal | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Serbia* | 25 luglio | 1967 | 25 gennaio | 1968 |
+| Seychelles | 29 marzo | 1963 A | 29 settembre | 1963 |
 | Siria | 3 febbraio | 1972 A | 3 agosto | 1972 |
 | Slovenia | 13 ottobre | 1993 S | 25 giugno | 1991 |
 | Svezia | 30 aprile | 1993 A | 30 ottobre | 1993 |
 | Svizzera | 28 maggio | 1954 A | 24 febbraio | 1956 |
 | Togo | 23 aprile | 1958 A | 23 ottobre | 1958 |
 | Tonga* | 13 giugno | 1978 A | 13 dicembre | 1978 |
+| Tuvalu | 21 settembre | 1965 A | 21 marzo | 1966 |
 | Ucraina* | 16 novembre | 2011 A | 16 maggio | 2012 |
-| *Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Governo belga: http://diplomatie.belgium.be/fr/traites/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| * | Riserve e dichiarazioni. |  |  |  |
-|  | Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Governo belga: http://diplomatie.belgium.be/fr/traites/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in francese può essere consultato sul sito internet del Ministero degli affari esteri del Belgio: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, o oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Dal 29 set. 1963 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Dal 23 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao <br>dal 20 dic. 1999. |  |  |  |  |
 
-[^1]: RO 1956 787 AS 1956 723; FF 1953 III 781 BBl 1953 III 749 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: N. 8 del DF del 17 mar. 1954 (RU 1954 663).
-[^3]: RS 0.747.363.1
-[^4]: RS 0.747.224.101
-[^5]: RS 0.747.322.2
+[^1]: N. 8 del DF del 17 mar. 1954 (RU 1954 663).
+[^2]: RS 0.747.363.1
+[^3]: RS 0.747.224.101
+[^4]: RS 0.747.322.2
