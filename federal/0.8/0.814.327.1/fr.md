@@ -4,8 +4,8 @@ sr: "0.814.327.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/512"
 title: "Décision 2012/2 du 4 mai 2012 relative à l'amendement du Protocole de 1999 à la Convention sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexe)"
 lang: "fr"
-version: "2021-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20210715/fr/xml/fedlex-data-admin-ch-eli-cc-2019-512-20210715-fr-xml-2.xml"
+version: "2024-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20240625/fr/xml/fedlex-data-admin-ch-eli-cc-2019-512-20240625-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument d’acceptation déposé par la Suisse le 24 juillet 2019
 
 Entrée en vigueur pour la Suisse le 22 octobre 2019
 
-(Etat le 15 juillet 2021)
+(État le 25 juin 2024)
 
 Texte original
 
@@ -934,7 +934,7 @@ Valeurs limites pour les émissions de NO<sub>x</sub> provenant de moteurs fixes
 | En mode liquide (tous combustibles liquides) <sup>d</sup> |  |
 | 1–20 MW<sub>th</sub> | 225 |
 | > 20 MW<sub>th</sub> | 225 |
-| Moteurs diesel >5 MW<sub>th</sub> (allumage par compression) *Régime bas (< 300 tr/mn) ou <br>intermédiaire (300–1200 tr/mn)* |  |
+| Moteurs diesel >5 MW<sub>th</sub> (allumage par compression) *Régime bas (< 300 tr/mn) ou**<br>intermédiaire (300–1200 tr/mn)* |  |
 | 5–20 MW<sub>th</sub> |  |
 | Fioul lourd et biocarburants | 225 |
 | Fioul léger et gaz naturel | 190 |
@@ -2332,11 +2332,13 @@ Teneur maximale en COV pour les produits de retouche de véhicules
 - c) Revêtements pour bâtiments – C.F.R., titre 40, partie 59, section D;
 - d) Peintures aérosol – C.F.R., titre 40, partie 59, section E.»
 
-Champ d’application le 10 août 2020
+Champ d’application le 25 juin 2024
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 22 septembre | 2017 | 7 octobre | 2019 |
+| Autriche | 13 juin | 2024 | 11 septembre | 2024 |
+| Belgique | 25 juin | 2024 | 23 septembre | 2024 |
 | Bulgarie | 7 juin | 2018 | 7 octobre | 2019 |
 | Canada | 28 novembre | 2017 | 7 octobre | 2019 |
 | Chypre | 13 mars | 2019 | 7 octobre | 2019 |
@@ -2346,9 +2348,13 @@ Champ d’application le 10 août 2020
 | Estonie | 7 octobre | 2019 | 5 janvier | 2020 |
 | États-Unis* | 18 janvier | 2017 | 7 octobre | 2019 |
 | Finlande | 7 décembre | 2017 | 7 octobre | 2019 |
+| France | 6 décembre | 2021 | 6 mars | 2022 |
+| Grèce | 9 février | 2023 | 10 mai | 2023 |
+| Hongrie | 28 juillet | 2023 | 26 octobre | 2023 |
 | Lettonie | 5 mars | 2019 | 7 octobre | 2019 |
 | Lituanie | 15 octobre | 2019 | 13 janvier | 2020 |
 | Luxembourg | 9 juillet | 2019 | 7 octobre | 2019 |
+| Malte | 3 mai | 2021 | 1<sup>er</sup> août | 2021 |
 | Norvège* | 26 novembre | 2019 | 24 février | 2020 |
 | Pays-Bas | 18 octobre | 2017 | 7 octobre | 2019 |
 | Portugal | 26 juillet | 2018 | 7 octobre | 2019 |
@@ -2356,10 +2362,11 @@ Champ d’application le 10 août 2020
 | Roumanie | 15 mai | 2018 | 7 octobre | 2019 |
 | Royaume-Uni | 9 mai | 2019 | 7 octobre | 2019 |
 | Slovaquie | 25 mai | 2017 | 7 octobre | 2019 |
+| Slovénie | 22 octobre | 2021 | 20 janvier | 2022 |
 | Suède | 16 novembre | 2015 | 7 octobre | 2019 |
 | Suisse* | 24 juillet | 2019 | 22 octobre | 2019 |
 | Union européenne | 30 août | 2017 | 7 octobre | 2019 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement ne s’applique pas aux Îles Féroé et au Groenland. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement ne s’applique pas aux Îles Féroé et au Groenland. |  |  |  |  |
 
 Déclaration
 
