@@ -4,20 +4,22 @@ sr: "0.747.323.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/723_779_787"
 title: "Internationales Übereinkommen vom 10. Mai 1952 zur einheitlichen Feststellung einzelner Regeln über die vorsorgliche Beschlagnahme von Seeschiffen"
 lang: "de"
-version: "2012-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/723_779_787/20121026/de/xml/fedlex-data-admin-ch-eli-cc-1956-723_779_787-20121026-de-xml-2.xml"
+version: "2024-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/723_779_787/20240625/de/xml/fedlex-data-admin-ch-eli-cc-1956-723_779_787-20240625-de-xml-4.xml"
 format: "akn"
 ---
 
 0.747.323.1
 
-Übersetzung*[^1]*
+<sup></sup>AS **1956** 723; BBl **1953** III 749
+
+Übersetzung
 
 Internationales Übereinkommen <br>zur einheitlichen Feststellung einzelner Regeln über <br>die vorsorgliche Beschlagnahme von Seeschiffen
 
-Abgeschlossen in Brüssel am 10. Mai 1952 <br>Von der Bundesversammlung genehmigt am 17. März 1954[^2] <br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954 <br>In Kraft getreten für die Schweiz am 24. Februar 1956
+Abgeschlossen in Brüssel am 10. Mai 1952 <br>Von der Bundesversammlung genehmigt am 17. März 1954[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954 <br>In Kraft getreten für die Schweiz am 24. Februar 1956
 
-(Stand am 26. Oktober 2012)
+(Stand am 25. Juni 2024)
 
 Die Hohen vertragschliessenden Parteien
 
@@ -99,7 +101,7 @@ Die Gerichte desjenigen Staates, in dem die Beschlagnahme durchgeführt worden i
   - a. wenn der Kläger seinen Wohnsitz oder seine geschäftliche Hauptniederlassung in dem Staate, in welchem die Beschlagnahme durchgeführt wurde, hat;
   - b. wenn die maritime Forderung selber in demjenigen Staate entstanden ist, in welchem die Beschlagnahme durchgeführt wurde;
   - c. wenn die maritime Forderung während der Reise, während welcher das Seeschiff beschlagnahmt wurde, entstanden ist;
-  - d. wenn die Forderung aus einem Schiffszusammenstoss oder aus Umständen gemäss Artikel 13 des Internationalen Abkommens zur einheitlichen Feststellung einzelner Regeln über den Zusammenstoss von Schiffen, am 23. September 1910[^3] in Brüssel unterzeichnet, entstand;
+  - d. wenn die Forderung aus einem Schiffszusammenstoss oder aus Umständen gemäss Artikel 13 des Internationalen Abkommens zur einheitlichen Feststellung einzelner Regeln über den Zusammenstoss von Schiffen, am 23. September 1910[^2] in Brüssel unterzeichnet, entstand;
   - e. wenn die Forderung aus Hilfeleistung oder Bergung entstand;
   - f. wenn die Forderung durch eine Schiffshypothek an dem beschlagnahmten Schiffe oder eine Sicherheitsübereignung sichergestellt ist.
 
@@ -109,7 +111,7 @@ Die Gerichte desjenigen Staates, in dem die Beschlagnahme durchgeführt worden i
 
 <sup>4.</sup> Wird in den beiden Fällen der vorstehenden Absätze die Klage nicht innert der angesetzten Frist eingereicht, so kann der Beklagte die Aufhebung der Beschlagnahme oder die Freigabe der geleisteten Kaution oder Sicherheit verlangen.
 
-<sup>5.</sup> Dieser Artikel findet keine Anwendung auf Fälle, welche in der Revidierten Rheinschiffahrtsakte von 17. Oktober 1868[^4] geregelt sind.
+<sup>5.</sup> Dieser Artikel findet keine Anwendung auf Fälle, welche in der Revidierten Rheinschiffahrtsakte von 17. Oktober 1868[^3] geregelt sind.
 
 ###### Art. 8
 
@@ -127,7 +129,7 @@ Die Gerichte desjenigen Staates, in dem die Beschlagnahme durchgeführt worden i
 
 Keine Bestimmung dieses Übereinkommens hat die Bedeutung, dass sie irgendein Klagerecht gewähren würde das, abgesehen von den Bestimmungen dieses Übereinkommens, nach dem Recht, welches das zuständige Gericht anwendet, nicht besteht.
 
-Dieses Übereinkommen verschafft dem Kläger ein Verfolgungsrecht nur soweit ein solches nach Massgabe des Rechts, welches das zuständige Gericht anwendet, oder nach Massgabe des Internationalen Übereinkommens über die seerechtlichen Privilegien und Hypotheken an Seeschiffen[^5] besteht.
+Dieses Übereinkommen verschafft dem Kläger ein Verfolgungsrecht nur soweit ein solches nach Massgabe des Rechts, welches das zuständige Gericht anwendet, oder nach Massgabe des Internationalen Übereinkommens über die seerechtlichen Privilegien und Hypotheken an Seeschiffen[^4] besteht.
 
 ###### Art. 10
 
@@ -184,16 +186,23 @@ Ausgefertigt in Brüssel, am 10. Mai 1952, in französischer und englischer Spra
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Oktober 2012
+Geltungsbereich am 25. Juni 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten* | 24. August | 1955 | 24. Februar | 1956 |
 | Algerien | 18. August | 1964 B | 18. Februar | 1965 |
+| Antigua und Barbuda | 12. Mai | 1965 B | 12. November | 1965 |
+| Bahamas | 12. Mai | 1965 B | 12. November | 1965 |
 | Belgien | 10. April | 1961 | 10. Oktober | 1961 |
+| Belize | 21. September | 1965 B | 21. März | 1966 |
+| Benin | 23. April | 1958 B | 23. Oktober | 1958 |
+| Burkina Faso | 23. April | 1958 B | 23. Oktober | 1958 |
+| Dominica | 12. Mai | 1965 B | 12. November | 1965 |
+| Dschibuti | 23. April | 1958 B | 23. Oktober | 1958 |
 | [tab]China |  |  |  |  |
-| Hongkong<sup>a</sup>* | 10. Juni | 1997 | 1. Juli | 1997 |
-| Macau<sup>b</sup> * | 18. Oktober | 1999 | 20. Dezember | 1999 |
+| Hongkong* <sup>a</sup> | 10. Juni | 1997 | 1. Juli | 1997 |
+| Macau* <sup>b</sup> | 18. Oktober | 1999 | 20. Dezember | 1999 |
 | Costa Rica* | 13. Juli | 1955 B | 24. Februar | 1956 |
 | Côte d’Ivoire | 17. März | 1989 N | 7. August | 1960 |
 | Dänemark* | 2. Mai | 1989 | 2. November | 1989 |
@@ -202,14 +211,20 @@ Geltungsbereich am 26. Oktober 2012
 | Finnland | 21. Dezember | 1995 | 21. Juni | 1996 |
 | Frankreich | 25. Mai | 1957 | 25. November | 1957 |
 | Überseegebiete | 23. April | 1958 B | 23. Oktober | 1958 |
+| Gabun | 23. April | 1958 B | 23. Oktober | 1958 |
+| Grenada | 12. Mai | 1965 B | 12. November | 1965 |
 | Griechenland | 27. Februar | 1967 | 27. August | 1967 |
 | Guinea | 12. Dezember | 1994 B | 12. Juni | 1995 |
+| Guyana | 29. März | 1963 B | 29. September | 1963 |
 | Haiti | 4. November | 1954 B | 24. Februar | 1956 |
 | Heiliger Stuhl | 10. August | 1956 | 10. Februar | 1957 |
 | Irland* | 17. Oktober | 1989 B | 17. April | 1990 |
 | Italien* | 9. November | 1979 | 9. Mai | 1980 |
 | Kambodscha* | 12. November | 1965 B | 12. Mai | 1957 |
 | Kamerun | 23. April | 1958 B | 23. Oktober | 1958 |
+| Kiribati | 21. September | 1965 B | 21. März | 1966 |
+| Komoren | 23. April | 1958 B | 23. Oktober | 1958 |
+| Kongo (Brazzaville) | 23. April | 1958 B | 23. Oktober | 1958 |
 | Kongo (Kinshasa) | 17. Juli | 1967 B | 17. Januar | 1968 |
 | Kroatien | 30. Juli | 1992 N | 8. Oktober | 1991 |
 | Kuba* | 21. November | 1983 B | 21. Mai | 1984 |
@@ -217,13 +232,17 @@ Geltungsbereich am 26. Oktober 2012
 | Litauen | 29. April | 2002 B | 29. Oktober | 2002 |
 | Luxemburg | 18. Februar | 1991 B | 18. August | 1991 |
 | Madagaskar | 13. Juli | 1965 N | 26. Juni | 1960 |
+| Mali | 23. April | 1958 B | 23. Oktober | 1958 |
 | Marokko | 11. Juli | 1990 B | 11. Januar | 1991 |
+| Mauretanien | 23. April | 1958 B | 23. Oktober | 1958 |
+| Mauritius | 29. März | 1963 B | 29. September | 1963 |
 | Namibia | 14. März | 2002 B | 14. September | 2002 |
 | Niederlande* | 20. Januar | 1983 | 20. Juli | 1983 |
 | Aruba | 20. Januar | 1983 | 20. Juli | 1983 |
 | Curaçao | 20. Januar | 1983 | 20. Juli | 1983 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 20. Januar | 1983 | 20. Juli | 1983 |
 | Sint Maarten | 20. Januar | 1983 | 20. Juli | 1983 |
+| Niger | 23. April | 1958 B | 23. Oktober | 1958 |
 | Nigeria* | 7. November | 1963 B | 7. Mai | 1964 |
 | Norwegen* | 1. November | 1994 | 1. Mai | 1995 |
 | Paraguay | 22. November | 1967 B | 22. Mai | 1968 |
@@ -232,15 +251,21 @@ Geltungsbereich am 26. Oktober 2012
 | Rumänien | 28. November | 1995 B | 28. Mai | 1996 |
 | Russland* | 29. April | 1999 B | 29. Oktober | 1999 |
 | Salomon-Inseln* | 17. September | 1981 N | 7. Juli | 1978 |
+| San Marino | 6. Mai | 2021 B | 6. November | 2021 |
 | Schweden | 30. April | 1993 B | 30. Oktober | 1993 |
 | Schweiz | 28. Mai | 1954 B | 24. Februar | 1956 |
+| Senegal | 23. April | 1958 B | 23. Oktober | 1958 |
 | Serbien* | 25. Juli | 1967 | 25. Januar | 1968 |
+| Seychellen | 29. März | 1963 B | 29. September | 1963 |
 | Slowenien | 13. Oktober | 1993 N | 25. Juni | 1991 |
+| St. Kitts und Nevis | 12. Mai | 1965 B | 12. November | 1965 |
 | St. Lucia | 21. März | 1990 N | 22. Februar | 1979 |
 | St. Vincent und die Grenadinen* | 29. Oktober | 2001 N | 28. Oktober | 1979 |
 | Syrien | 3. Februar | 1972 B | 3. August | 1972 |
 | Togo | 23. April | 1958 B | 23. Oktober | 1958 |
 | Tonga* | 13. Juni | 1978 B | 13. Dezember | 1978 |
+| Tschad | 23. April | 1958 B | 23. Oktober | 1958 |
+| Tuvalu | 21. September | 1965 B | 21. März | 1966 |
 | Ukraine* | 16. November | 2011 B | 16. Mai | 2012 |
 | Vereinigtes Königreich* | 18. März | 1959 | 18. September | 1959 |
 | Anguilla* | 12. Mai | 1965 B | 12. November | 1965 |
@@ -254,13 +279,12 @@ Geltungsbereich am 26. Oktober 2012
 | Montserrat* | 12. Mai | 1965 B | 12. November | 1965 |
 | St. Helena* | 12. Mai | 1965 B | 12. November | 1965 |
 | Turks- und Caicos-Inseln* | 21. September | 1965 B | 21. März | 1966 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internet-Seite der Belgischen Regierung: http://diplomatie.belgium.be/fr/traites/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Vom 29. Sept. 1963 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
-| <sup>b</sup> | Vom 23. Sept. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 15. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
+| Zentralafrikanische Republik | 23. April | 1958 B | 23. Oktober | 1958 |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Belgischen Regierung: http://diplomatie.belgium.be/fr/traites/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Vom 29. Sept. 1963 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| <sup>b</sup> Vom 23. Sept. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 15. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-[^1]: AS 1956 723; BBl 1953 III 749 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Ziff. 8 des BB vom 17. März 1954 (AS 1954 749)
-[^3]: SR 0.747.363.1
-[^4]: SR 0.747.224.101
-[^5]: SR. 0.747.322.2
+[^1]: Ziff. 8 des BB vom 17. März 1954 (AS 1954 749)
+[^2]: SR 0.747.363.1
+[^3]: SR 0.747.224.101
+[^4]: SR. 0.747.322.2
