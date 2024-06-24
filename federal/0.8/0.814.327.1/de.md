@@ -4,8 +4,8 @@ sr: "0.814.327.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/512"
 title: "Beschluss 2012/2 vom 4. Mai 2012 zur Änderung des Protokolls von 1999 zum Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhang)"
 lang: "de"
-version: "2021-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20210715/de/xml/fedlex-data-admin-ch-eli-cc-2019-512-20210715-de-xml-2.xml"
+version: "2024-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20240625/de/xml/fedlex-data-admin-ch-eli-cc-2019-512-20240625-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Annahmeurkunde von der Schweiz hinterlegt am 24. Juli 2019
 
 In Kraft getreten für die Schweiz am 22. Oktober 2019
 
-(Stand am 15. Juli 2021)
+(Stand am 25. Juni 2024)
 
 Übersetzung
 
@@ -465,7 +465,7 @@ Emissionshöchstmengen für den Zeitraum 2010 bis 2020 für Vertragsparteien, di
 | 23 Vereinigtes Königreich Grossbritannien und Nordirland | 2005 | 625 | 1181 | 297 | 1200 |
 | 24 Vereinigte Staaten von Amerika | 2004 | <sup>b</sup> | <sup>c</sup> |  | <sup>d</sup> |
 | 25 Europäische Union | 2003 | 7832 | 8180 | 4294 | 7585 |
-| <sup>a</sup>Die Zahlen betreffen den europäischen Teil des Landes. |  |  |  |  |  |
+| <sup>a</sup> Die Zahlen betreffen den europäischen Teil des Landes. |  |  |  |  |  |
 | <sup>b</sup> Bei Annahme dieses Protokolls im Jahr 2004 haben die Vereinigten Staaten von Amerika für das Jahr 2010 einen Richtzielwert von 16 013 000 amerikanischen Tonnen für die gesamten Schwefelemissionen des PEMA für Schwefel vorgelegt, der die 48 zusammenhängenden Bundesstaaten und den District of Columbia umfasst. Dieser Wert ergibt umgerechnet 14 527 000 Tonnen. |  |  |  |  |  |
 | <sup>c</sup> Bei der Annahme dieses Protokolls im Jahr 2004 haben die Vereinigten Staaten von Amerika für das Jahr 2010 einen Richtzielwert von 6 897 000 amerikanischen Tonnen für die gesamten NOx-Emissionen des PEMA für NOx vorgelegt, der folgende Gebiete umfasst: Connecticut, Delaware, District of Columbia, Illinois, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, West Virginia und Wisconsin. Dieser Wert ergibt umgerechnet 6 257 000 Tonnen. |  |  |  |  |  |
 | <sup>d</sup> Bei der Annahme des vorliegenden Protokolls im Jahr 2004 haben die Vereinigten Staaten von Amerika für das Jahr 2010 einen Richtzielwert von 4 972 000 amerikanischen Tonnen für die gesamten VOC-Emissionen des PEMA für VOC vorgelegt, der folgende Gebiete umfasst: Connecticut, Delaware, District of Columbia, Illinois, Indiana, Kentucky, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, West Virginia und Wisconsin. Diese Zahl ergibt umgerechnet 4 511 000 Tonnen. |  |  |  |  |  |
@@ -2334,34 +2334,41 @@ VOC-Höchstgehalt von Produkten für die Fahrzeugreparaturlackierung
 - (c) Architectural coatings – 40 C.F.R. Part 59, Subpart D; und
 - (d) Aerosol coatings – 40 C.F.R. Part 59, Subpart E.»
 
-Geltungsbereich am 10. August 2020
+Geltungsbereich am 25. Juni 2024
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Belgien | 25. Juni | 2024 | 23. September | 2024 |
 | Bulgarien | 7. Juni | 2018 | 7. Oktober | 2019 |
 | Dänemark <sup>a</sup> | 8. Oktober | 2019 | 6. Januar | 2020 |
 | Deutschland | 22. September | 2017 | 7. Oktober | 2019 |
 | Estland | 7. Oktober | 2019 | 5. Januar | 2020 |
 | Europäische Union | 30. August | 2017 | 7. Oktober | 2019 |
 | Finnland | 7. Dezember | 2017 | 7. Oktober | 2019 |
+| Frankreich | 6. Dezember | 2021 | 6. März | 2022 |
+| Griechenland | 9. Februar | 2023 | 10. Mai | 2023 |
 | Kanada | 28. November | 2017 | 7. Oktober | 2019 |
 | Kroatien | 28. Januar | 2019 | 7. Oktober | 2019 |
 | Lettland | 5. März | 2019 | 7. Oktober | 2019 |
 | Litauen | 15. Oktober | 2019 | 13. Januar | 2020 |
 | Luxemburg | 9. Juli | 2019 | 7. Oktober | 2019 |
+| Malta | 3. Mai | 2021 | 1. August | 2021 |
 | Niederlande | 18. Oktober | 2017 | 7. Oktober | 2019 |
 | Norwegen* | 26. November | 2019 | 24. Februar | 2020 |
+| Österreich | 13. Juni | 2024 | 11. September | 2024 |
 | Portugal | 26. Juli | 2018 | 7. Oktober | 2019 |
 | Rumänien | 15. Mai | 2018 | 7. Oktober | 2019 |
 | Schweden | 16. November | 2015 | 7. Oktober | 2019 |
 | Schweiz* | 24. Juli | 2019 | 22. Oktober | 2019 |
 | Slowakei | 25. Mai | 2017 | 7. Oktober | 2019 |
+| Slowenien | 22. Oktober | 2021 | 20. Januar | 2022 |
 | Spanien | 18. Dezember | 2017 | 7. Oktober | 2019 |
 | Tschechische Republik | 22. November | 2017 | 7. Oktober | 2019 |
+| Ungarn | 28. Juli | 2023 | 26. Oktober | 2023 |
 | Vereinigte Staaten* | 18. Januar | 2017 | 7. Oktober | 2019 |
 | Vereinigtes Königreich | 9. Mai | 2019 | 7. Oktober | 2019 |
 | Zypern | 13. März | 2019 | 7. Oktober | 2019 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung gilt nicht für die Färöer und Grönland. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
 Erklärung
 
