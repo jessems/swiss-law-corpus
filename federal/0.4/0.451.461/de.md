@@ -4,8 +4,8 @@ sr: "0.451.461"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/481"
 title: "Abkommen vom 4. Dezember 1991 zur Erhaltung der europäischen Fledermauspopulationen (mit Anhang)"
 lang: "de"
-version: "2019-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/481/20190320/de/xml/fedlex-data-admin-ch-eli-cc-2013-481-20190320-de-xml-2.xml"
+version: "2024-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/481/20240626/de/xml/fedlex-data-admin-ch-eli-cc-2013-481-20240626-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2013** 2301
 
 Originaltext
 
-Abkommen<br>zur Erhaltung der europäischen Fledermauspopulationen**<sup>[^1]</sup>**
+Abkommen<br>zur Erhaltung der europäischen Fledermauspopulationen<sup>[^1]</sup>
 
 Abgeschlossen in London am 4. Dezember 1991
 
@@ -23,7 +23,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 27. Juni 2013
 
 In Kraft getreten für die Schweiz am 27. Juli 2013
 
-(Stand am 20. März 2019)
+(Stand am 26. Juni 2024)
 
 Die Vertragsparteien,
 
@@ -33,7 +33,7 @@ in Erkenntnis der ungünstigen Erhaltungssituation der Fledermäuse in Europa un
 
 in dem Bewusstsein, dass die Gefahren für Fledermäuse in Europa und aussereuropäischen Arealstaaten sowohl für die wandernden als auch für die nichtwandernden Arten bestehen und dass die Ruheplätze oft von wandernden und nichtwandernden Arten gemeinsam benutzt werden;
 
-unter Hinweis darauf, dass die erste Tagung der Konferenz der Vertragsparteien des Übereinkommens zur Erhaltung der wandernden wildlebenden Tierarten im Oktober 1985 in Bonn vereinbart hat, europäische Arten der *Microch**i**roptera* (*Molossidae*, *Rhinolophidae* und *Vespertilionidae*) in Anhang II des Übereinkommens aufzunehmen, und das Sekretariat des Übereinkommens angewiesen hat, geeignete Massnahmen zur Ausarbeitung eines Abkommens für diese Arten zu treffen;
+unter Hinweis darauf, dass die erste Tagung der Konferenz der Vertragsparteien des Übereinkommens zur Erhaltung der wandernden wildlebenden Tierarten im Oktober 1985 in Bonn vereinbart hat, europäische Arten der *Microchiroptera* (*Molossidae*, *Rhinolophidae* und *Vespertilionidae*) in Anhang II des Übereinkommens aufzunehmen, und das Sekretariat des Übereinkommens angewiesen hat, geeignete Massnahmen zur Ausarbeitung eines Abkommens für diese Arten zu treffen;
 
 überzeugt, dass der Abschluss eines Abkommens für diese Arten für die Erhaltung der Fledermäuse in Europa und in ihren aussereuropäischen Arealstaaten von grossem Vorteil wäre,
 
@@ -254,12 +254,13 @@ Anhang 1
 
 *Tadarida teniotis* (Rafinesque, 1814) – Bulldoggfledermaus
 
-Geltungsbereich am 20. März 2019
+Geltungsbereich am 26. Juni 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 22. März | 2001 B | 21. April | 2001 |
 | Belgien* | 14. Mai | 2003 | 13. Juni | 2003 |
+| Bosnien und Herzegowina | 22. Juli | 2021 B | 21. August | 2021 |
 | Bulgarien | 9. November | 1999 B | 9. Dezember | 1999 |
 | Deutschland | 18. Oktober | 1993 | 16. Januar | 1994 |
 | Dänemark | 6. Januar | 1994 | 5. Februar | 1994 |
@@ -292,6 +293,7 @@ Geltungsbereich am 20. März 2019
 | Serbien | 8. Februar | 2019 B | 10. März | 2019 |
 | Slowakei | 9. Juli | 1998 B | 8. August | 1998 |
 | Slowenien | 5. Dezember | 2003 B | 4. Januar | 2004 |
+| Spanien | 13. Juni | 2024 B | 13. Juli | 2024 |
 | Tschechische Republik | 24. Februar | 1994 B | 26. März | 1994 |
 | Ukraine | 30. September | 1999 B | 30. Oktober | 1999 |
 | Ungarn | 22. Juni | 1994 B | 22. Juli | 1994 |
@@ -301,7 +303,7 @@ Geltungsbereich am 20. März 2019
 | Insel Man | 9. September | 1992 | 16. Januar | 1994 |
 | Jersey | 29. Oktober | 2001 | 29. Oktober | 2001 |
 | Zypern | 13. November | 2012 B | 13. Dezember | 2012 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der britischer Regierung:<br>www.gov.uk/government/collections/treaties-for-which-the-uk-is-depositary<br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der britischer Regierung: <br>www.gov.uk/government/collections/treaties-for-which-the-uk-is-depositary <br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Text geändert gemäss Entschliessung angenommen an der Tagung der Vertragsparteien in Bristol vom 18.–20. Juli 1995 und Entschliessung 3.7, angenommen an der 3. Tagung der Vertragsparteien in Bristol vom 24.–26. Juli 2000.
 [^2]: SR 0.451.46
