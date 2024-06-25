@@ -4,8 +4,8 @@ sr: "0.451.461"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/481"
 title: "Accord du 4 décembre 1991 relatif à la conservation des populations de chauves-souris d'Europe (avec annexe)"
 lang: "fr"
-version: "2019-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/481/20190320/fr/xml/fedlex-data-admin-ch-eli-cc-2013-481-20190320-fr-xml-2.xml"
+version: "2024-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/481/20240626/fr/xml/fedlex-data-admin-ch-eli-cc-2013-481-20240626-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RO **2013** 2301
 
 Texte original
 
-Accord<br>relatif à la conservation des populations de chauves‑souris d’Europe**<sup>[^1]</sup>**
+Accord<br>relatif à la conservation des populations de chauves‑souris d’Europe<sup>[^1]</sup>
 
 Conclu à Londres le 4 décembre 1991
 
@@ -23,19 +23,19 @@ Instrument d’adhésion déposé par la Suisse le 27 juin 2013
 
 Entré en vigueur pour la Suisse le 27 juillet 2013
 
-(Etat le 20 mars 2019)
+(État le 26 juin 2024)
 
 Les Parties contractantes,
 
 rappelant la Convention sur la conservation des espèces migratrices appartenant à la faune sauvage[^2] ouverte à la signature à Bonn le 23 juin 1979;
 
-reconnaissant l’état défavorable de la conservation des chauves-souris en Europe et dans des Etats non Européens de leur aire de répartition et en particulier la sérieuse menace que font peser sur elles la dégradation des habitats, la perturbation de leurs gîtes et certains pesticides;
+reconnaissant l’état défavorable de la conservation des chauves-souris en Europe et dans des États non Européens de leur aire de répartition et en particulier la sérieuse menace que font peser sur elles la dégradation des habitats, la perturbation de leurs gîtes et certains pesticides;
 
-conscientes que les menaces auxquelles sont exposées les chauves-souris en Europe et dans des Etats non européens de leur aire de répartition, sont communes aux espèces migratrices et non migratrices et que les gîtes sont souvent partagés par des espèces migratrices et non migratrices;
+conscientes que les menaces auxquelles sont exposées les chauves-souris en Europe et dans des États non européens de leur aire de répartition, sont communes aux espèces migratrices et non migratrices et que les gîtes sont souvent partagés par des espèces migratrices et non migratrices;
 
-rappelant que la première session de la Conférence des Parties à la Convention sur la conservation des espèces migratrices appartenant à la faune sauvage, que s’est tenue à Bonn en octobre 1985, a convenu d’ajouter des espèces européennes de *Microch**i**roptera* (*Molossidae*, *Rhinolophidae* et *Vespertilionidae*) à l’annexe II de la Convention et a chargé le Secrétariat de la Convention de prendre les mesures voulues pour élaborer un Accord portant sur ces espèces;
+rappelant que la première session de la Conférence des Parties à la Convention sur la conservation des espèces migratrices appartenant à la faune sauvage, que s’est tenue à Bonn en octobre 1985, a convenu d’ajouter des espèces européennes de *Microchiroptera* (*Molossidae*, *Rhinolophidae* et *Vespertilionidae*) à l’annexe II de la Convention et a chargé le Secrétariat de la Convention de prendre les mesures voulues pour élaborer un Accord portant sur ces espèces;
 
-convaincues que la conclusion d’un Accord pour ces espèces serait dans le plus grand intérêt de la conservation des chauves-souris en Europe et dans les Etats non européens de leur aire de répartition;
+convaincues que la conclusion d’un Accord pour ces espèces serait dans le plus grand intérêt de la conservation des chauves-souris en Europe et dans les États non européens de leur aire de répartition;
 
 sont convenues de ce qui suit:
 
@@ -44,9 +44,9 @@ sont convenues de ce qui suit:
 Aux fins du présent Accord:
 
 - a) le terme «Convention» désigne la Convention sur la conservation des espèces;
-- b) le terme «Chauves-souris» désigne les populations européennes de *Chiro**p**tera* mentionnées dans l’Annexe 1 de cet Accord se trouvant en Europe ou dans des Etats non européens de leur aire de répartition;
-- c) les termes «Etat de l’aire de répartition» désignent tout Etat (qu’il soit ou non Partie à la Convention) qui exerce sa juridiction sur une partie quelconque de l’aire de répartition d’une espèce visée par le présent Accord;
-- d) les termes «Organisation d’intégration économique régionale» désignent une organisation constituée par des Etats souverains auxquels s’applique le présent Accord et qui a compétence dans les domaines sur lesquels porte le présent Accord et a été dûment autorisée, conformément à son règlement intérieur, à le signer, le ratifier, l’accepter, l’approuver ou y adhérer;
+- b) le terme «Chauves-souris» désigne les populations européennes de *Chiroptera* mentionnées dans l’Annexe 1 de cet Accord se trouvant en Europe ou dans des États non européens de leur aire de répartition;
+- c) les termes «État de l’aire de répartition» désignent tout État (qu’il soit ou non Partie à la Convention) qui exerce sa juridiction sur une partie quelconque de l’aire de répartition d’une espèce visée par le présent Accord;
+- d) les termes «Organisation d’intégration économique régionale» désignent une organisation constituée par des États souverains auxquels s’applique le présent Accord et qui a compétence dans les domaines sur lesquels porte le présent Accord et a été dûment autorisée, conformément à son règlement intérieur, à le signer, le ratifier, l’accepter, l’approuver ou y adhérer;
 - e) le terme «Parties» désigne, sauf indication contraire du contexte, les Parties au présent Accord;
 - f) les termes «en Europe» désignent le continent européen.
 
@@ -92,11 +92,11 @@ Aux fins du présent Accord:
 
 <sup>2.</sup> Lors de leurs réunions, les Parties peuvent, si elles jugent bon de le faire, établir des groupes scientifiques et d’autres groupes de travail.
 
-<sup>3.</sup> Toute Etat de l’aire de répartition ou toute Organisation d’intégration économique régionale qui n’est pas Partie au présent Accord, le Secrétariat de la Convention, le Conseil de l’Europe en sa qualité de Secrétariat de la Convention sur la conservation de la faune sauvage et du milieu naturel en Europe, et des organisation intergouvernementales similaires peuvent être représentées par des observateurs aux réunions des Parties. Toute agence ou tout organisme techniquement compétent en matière de conservation et de gestion des chauves-souris peut être représentée par des observateurs aux réunions des parties à moins qu’un tiers au moins des Parties présentes ne s’y oppose. Seules les Parties ont le droit de vote aux réunions des Parties.
+<sup>3.</sup> Toute État de l’aire de répartition ou toute Organisation d’intégration économique régionale qui n’est pas Partie au présent Accord, le Secrétariat de la Convention, le Conseil de l’Europe en sa qualité de Secrétariat de la Convention sur la conservation de la faune sauvage et du milieu naturel en Europe, et des organisation intergouvernementales similaires peuvent être représentées par des observateurs aux réunions des Parties. Toute agence ou tout organisme techniquement compétent en matière de conservation et de gestion des chauves-souris peut être représentée par des observateurs aux réunions des parties à moins qu’un tiers au moins des Parties présentes ne s’y oppose. Seules les Parties ont le droit de vote aux réunions des Parties.
 
 <sup>4.</sup> Sous réserve des dispositions du par. 5 ci-après, chaque partie au présent Accord dispose d’une voix.
 
-<sup>5.</sup> Les Organisations d’intégration économique régionale qui sont Parties au présent Accord exercent, dans les domaines qui sont de leur compétence, leur droit de vote avec un nombre de voix égal au nombre de leurs Etats membres qui sont Parties à l’Accord et présents au moment du vote. Une Organisation d’intégration économique régionale n’exerce pas son droit de vote si ses Etats membres exercent de leur, et vice versa.
+<sup>5.</sup> Les Organisations d’intégration économique régionale qui sont Parties au présent Accord exercent, dans les domaines qui sont de leur compétence, leur droit de vote avec un nombre de voix égal au nombre de leurs États membres qui sont Parties à l’Accord et présents au moment du vote. Une Organisation d’intégration économique régionale n’exerce pas son droit de vote si ses États membres exercent de leur, et vice versa.
 
 ###### Art. VI Rapports sur l’application
 
@@ -118,14 +118,14 @@ Chaque Partie soumet à chaque réunion de Parties un rapport à jour sur l’ap
 
 <sup>7.</sup>
 
-Tout Etat qui devient Partie à l’Accord après l’entrée en vigueur d’un amendement est, faute d’avoir exprimé une intention différente, considéré comme étant:
+Tout État qui devient Partie à l’Accord après l’entrée en vigueur d’un amendement est, faute d’avoir exprimé une intention différente, considéré comme étant:
 
-- a) Partie à l’Accord tel qu’il est amendé; et
+- a) Partie à l’Accord tel qu’il est amendé, et
 - b) Partie à l’Accord non amendé au regard de toute Partie à l’Accord qui n’est pas liée par l’accord portant l’amendement.
 
 ###### Art. VIII Réserves
 
-Les dispositions du présent Accord ne peuvent pas faire l’objet de réserves générales. Cependant, un Etat de l’aire de répartition ou une Organisation d’intégration économique régionale peut, au moment où il devient Partie conformément à l’art. X ou XI, émettre une réserve spécifique en ce qui concerne toute espèce particulière de chauve-souris.
+Les dispositions du présent Accord ne peuvent pas faire l’objet de réserves générales. Cependant, un État de l’aire de répartition ou une Organisation d’intégration économique régionale peut, au moment où il devient Partie conformément à l’art. X ou XI, émettre une réserve spécifique en ce qui concerne toute espèce particulière de chauve-souris.
 
 ###### Art. IX Règlement des différends
 
@@ -133,7 +133,7 @@ Tout différend qui pourra surgir entres les Parties au sujet de l’interpréta
 
 ###### Art. X Signature, ratification, acceptation et approbation
 
-Le présent Accord sera ouvert à la signature par les Etats de l’aire de répartition ou les organisations d’intégration économique régionale qui pourront en devenir Parties soit:
+Le présent Accord sera ouvert à la signature par les États de l’aire de répartition ou les organisations d’intégration économique régionale qui pourront en devenir Parties soit:
 
 - a) par signature sans réserves en ce qui concernera la ratification, l’acceptation ou l’approbation; soit
 - b) par signature avec des réserves en ce qui concernera la ratification, l’acceptation ou l’approbation, suivie d’une ratification, d’une acceptation ou d’une approbation.
@@ -144,11 +144,11 @@ Le présent Accord restera ouvert à la signature jusqu’à la date de son entr
 
 ###### Art. XI Adhésion
 
-Les Etats de l’aire de répartition ou les Organisations d’intégration économique régionale pourront adhérer au présent Accord après sa date d’entrée en vigueur. Les instruments d’adhésion seront déposés auprès du Dépositaire.
+Les États de l’aire de répartition ou les Organisations d’intégration économique régionale pourront adhérer au présent Accord après sa date d’entrée en vigueur. Les instruments d’adhésion seront déposés auprès du Dépositaire.
 
 ###### Art. XII Entrée en vigueur
 
-Le présent Accord entrera en vigueur le quatre-vingt-dixième jour après la date à laquelle cinq Etats de l’aire de répartition en seront devenus Parties conformément à l’art. X. Par la suite, il entrera en vigueur pour un Etat signataire ou adhérent le trentième jour après la date de dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+Le présent Accord entrera en vigueur le quatre-vingt-dixième jour après la date à laquelle cinq États de l’aire de répartition en seront devenus Parties conformément à l’art. X. Par la suite, il entrera en vigueur pour un État signataire ou adhérent le trentième jour après la date de dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
 ###### Art. XIII Dénonciation et cessation
 
@@ -156,9 +156,9 @@ Toute Partie pourra, à tout moment, dénoncer le présent Accord par notificati
 
 ###### Art. XIV Dépositaire
 
-Le texte original de l’Accord, en langues anglaise, française et allemande, chaque texte faisant également foi, sera déposé auprès du Gouvernement du Royaume-Uni, qui en sera le Dépositaire et adressera des copies certifiées confirmes dudit Accord à tous les Etats et à toutes les Organisations d’intégration économique régionale qui auront signé l’Accord ou auront déposé des instruments de ratification, d’acceptation, d’approbation ou d’adhésion.
+Le texte original de l’Accord, en langues anglaise, française et allemande, chaque texte faisant également foi, sera déposé auprès du Gouvernement du Royaume-Uni, qui en sera le Dépositaire et adressera des copies certifiées confirmes dudit Accord à tous les États et à toutes les Organisations d’intégration économique régionale qui auront signé l’Accord ou auront déposé des instruments de ratification, d’acceptation, d’approbation ou d’adhésion.
 
-Le Dépositaire informera tous les Etats de l’aire de répartition et toutes les Organisations d’intégration économique régionale des signatures, du dépôt d’instruments de ratification, d’acceptation, d’approbation ou d’adhésion, de l’entrée en vigueur du présent Accord, des amendements qui y seront apportés, des réserves et des notifications de dénonciation.
+Le Dépositaire informera tous les États de l’aire de répartition et toutes les Organisations d’intégration économique régionale des signatures, du dépôt d’instruments de ratification, d’acceptation, d’approbation ou d’adhésion, de l’entrée en vigueur du présent Accord, des amendements qui y seront apportés, des réserves et des notifications de dénonciation.
 
 *En**foi**de quoi,* les soussignés, dûment autorisés à cet effet, ont signé le présent Accord.
 
@@ -254,17 +254,19 @@ Annexe 1
 
 *Tadarida teniotis* (Rafinesque, 1814)
 
-Champ d’application le 20 mars 2019
+Champ d’application le 26 juin 2024
 
-| Etats parties | Ratification Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 22 mars | 2001 A | 21 avril | 2001 |
 | Allemagne | 18 octobre | 1993 | 16 janvier | 1994 |
 | Belgique* | 14 mai | 2003 | 13 juin | 2003 |
+| Bosnie et Herzégovine | 22 juillet | 2021 A | 21 août | 2021 |
 | Bulgarie | 9 novembre | 1999 A | 9 décembre | 1999 |
 | Chypre | 13 novembre | 2012 A | 13 décembre | 2012 |
 | Croatie | 8 août | 2000 A | 7 septembre | 2000 |
 | Danemark | 6 janvier | 1994 | 5 février | 1994 |
+| Espagne | 13 juin | 2024 A | 13 juillet | 2024 |
 | Estonie* | 11 novembre | 2004 A | 11 décembre | 2004 |
 | Finlande | 20 septembre | 1999 A | 20 octobre | 1999 |
 | France | 7 juillet | 1995 | 6 août | 1995 |
@@ -287,21 +289,21 @@ Champ d’application le 20 mars 2019
 | Portugal | 10 janvier | 1996 | 9 février | 1996 |
 | Açores | 20 septembre | 2010 | 20 septembre | 2010 |
 | Madère | 20 septembre | 2010 | 20 septembre | 2010 |
+| République tchèque | 24 février | 1994 A | 26 mars | 1994 |
 | Roumanie | 20 juillet | 2000 A | 19 août | 2000 |
 | Royaume-Uni | 9 septembre | 1992 | 16 janvier | 1994 |
 | Gibraltar | 9 septembre | 1992 | 16 janvier | 1994 |
 | Guernesey | 23 juin | 1999 | 23 juin | 1999 |
-| Ile de Man | 9 septembre | 1992 | 16 janvier | 1994 |
+| Île de Man | 9 septembre | 1992 | 16 janvier | 1994 |
 | Jersey | 29 octobre | 2001 | 29 octobre | 2001 |
-| République tchèque | 24 février | 1994 A | 26 mars | 1994 |
 | Saint-Marin | 9 avril | 2009 A | 9 mai | 2009 |
 | Serbie | 8 février | 2019 A | 10 mars | 2019 |
 | Slovaquie | 9 juillet | 1998 A | 8 août | 1998 |
 | Slovénie | 5 décembre | 2003 A | 4 janvier | 2004 |
-| Suisse | 27 juin | 2013 A | 27 juillet | 2013 |
 | Suède | 4 mars | 1992 Si | 16 janvier | 1994 |
+| Suisse | 27 juin | 2013 A | 27 juillet | 2013 |
 | Ukraine | 30 septembre | 1999 A | 30 octobre | 1999 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement du Royaume-Uni: www.gov.uk/government/collections/treaties-for-which-the-uk-is-depositary ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement du Royaume-Uni www.gov.uk ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Texte tel qu’amendé par la Résolution adoptée lors de la réunion des Parties contractantes à l’Accord, déroulée à Bristol du 18 au 20 juil. 1995 et par la Résolution 3.7 adoptée lors de la troisième session de la réunion des Parties contractantes à l’Accord, déroulée à Bristol du 24 au 26 juil. 2000.
 [^2]: RS 0.451.46
