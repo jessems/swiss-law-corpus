@@ -4,26 +4,22 @@ sr: "0.451.461"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/481"
 title: "Accordo del 4 dicembre 1991 sulla conservazione delle popolazioni dei pipistrelli europei (con all.)"
 lang: "it"
-version: "2019-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/481/20190320/it/xml/fedlex-data-admin-ch-eli-cc-2013-481-20190320-it-xml-2.xml"
+version: "2024-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/481/20240626/it/xml/fedlex-data-admin-ch-eli-cc-2013-481-20240626-it-xml-2.xml"
 format: "akn"
 ---
 
 0.451.461
 
-RU **2013** 2301
+<sup></sup>RU **2013** 2301
 
 Traduzione
 
-Accordo<br>sulla conservazione delle popolazioni dei pipistrelli europei**<sup>[^1]</sup>**
+Accordo<br>sulla conservazione delle popolazioni dei pipistrelli europei<sup>[^1]</sup>
 
-Concluso a Londra il 4 dicembre 1991
+Concluso a Londra il 4 dicembre 1991<br>Ratificato dalla Svizzera con strumento depositato il 27 giugno 2013<br>Entrato in vigore per la Svizzera il 27 luglio 2013
 
-Ratificato dalla Svizzera con strumento depositato il 27 giugno 2013
-
-Entrato in vigore per la Svizzera il 27 luglio 2013
-
-(Stato 20 marzo 2019)
+(Stato 26 giugno 2024)
 
 Le Parti Contraenti,
 
@@ -254,12 +250,13 @@ Allegato 1
 
 *Tadarida teniotis* (Rafinesque, 1814) – Molosso di Cestoni
 
-Campo d’applicazione il 20 marzo 2019
+Campo d’applicazione il 26 giugno 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Firma senza riserva di ratifica (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Firma senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 22 marzo | 2001 A | 21 aprile | 2001 |
 | Belgio* | 14 maggio | 2003 | 13 giugno | 2003 |
+| Bosnia ed Erzegovina | 22 luglio | 2021 A | 21 agosto | 2021 |
 | Bulgaria | 9 novembre | 1999 A | 9 dicembre | 1999 |
 | Ceca, Repubblica | 24 febbraio | 1994 A | 26 marzo | 1994 |
 | Cipro | 13 novembre | 2012 A | 13 dicembre | 2012 |
@@ -297,11 +294,12 @@ Campo d’applicazione il 20 marzo 2019
 | Serbia | 8 febbraio | 2019 A | 10 marzo |  |
 | Slovacchia | 9 luglio | 1998 A | 8 agosto | 1998 |
 | Slovenia | 5 dicembre | 2003 A | 4 gennaio | 2004 |
+| Spagna | 13 giugno | 2024 A | 13 luglio | 2024 |
 | Svezia | 4 marzo | 1992 Fi | 16 gennaio | 1994 |
 | Svizzera | 27 giugno | 2013 A | 27 luglio | 2013 |
 | Ucraina | 30 settembre | 1999 A | 30 ottobre | 1999 |
 | Ungheria | 22 giugno | 1994 A | 22 luglio | 1994 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Governo britannico: www.gov.uk/government/collections/treaties-for-which-the-uk-is-depositary <br>oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RUIl testo, in inglese, può essere consultato sul sito Internet del Governo britannico: www.gov.uk/government/collections/treaties-for-which-the-uk-is-depositary <br>oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Testo emendato conformemente alla Ris. adottata alla riunione delle Parti contraenti svoltasi a Bristol dal 18 al 20 lug. 1995 e alla Ris. 3.7 adottata nella terza riunione delle Parti contraenti, svoltasi a Bristol dal 24 al 26 lug. 2000.
 [^2]: RS 0.451.46
