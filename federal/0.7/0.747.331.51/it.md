@@ -4,22 +4,22 @@ sr: "0.747.331.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/778_795_691"
 title: "Convenzione internazionale del 10 aprile 1926 per l'unificazione di alcune regole concernenti le immunità delle navi di Stato (con Protocollo add.)"
 lang: "it"
-version: "2007-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/778_795_691/20071008/it/xml/fedlex-data-admin-ch-eli-cc-1954-778_795_691-20071008-it-xml-2.xml"
+version: "2024-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/778_795_691/20240627/it/xml/fedlex-data-admin-ch-eli-cc-1954-778_795_691-20240627-it-xml-2.xml"
 format: "akn"
 ---
 
-(Stato 8 ottobre 2007)0.747.331.51
-
 0.747.331.51
 
-Traduzione*[^1]*
+<sup></sup>RU **1954** 691; BBl **1953** III 749 ediz. ted., FF **1953** III 781 ediz. franc.
+
+Traduzione
 
 Convenzione internazionale<br>per l’unificazione di alcune regole concernenti<br>le immunità delle navi di Stato
 
-Conchiusa a Bruxelles il 10 aprile 1926<br>Protocollo addizionale conchiuso a Bruxelles il 24 maggio 1934<br>Approvati dall’Assemblea federale il 17 marzo 1954[^2]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 28 novembre 1954
+Conchiusa a Bruxelles il 10 aprile 1926<br>Protocollo addizionale conchiuso a Bruxelles il 24 maggio 1934<br>Approvati dall’Assemblea federale il 17 marzo 1954[^1]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 28 novembre 1954
 
-(Stato 8 ottobre 2007)
+(Stato 27 giugno 2024)
 
 Il Presidente del Reich Germanico; Sua Maestà il Re dei Belgi;<br>il Presidente della Repubblica del Brasile;<br>Sua Maestà il Re di Danimarca e d’Islanda; Sua Maestà il Re di Spagna;<br>il Presidente della Repubblica di Estonia; il Presidente della Repubblica francese; Sua Maestà il Re del Regno Unito della Gran Bretagna, d’Irlanda e<br>dei Territori britannici al di là dei mari, Imperatore delle Indie;<br>Sua Altezza Serenissima il Regente d’Ungheria; Sua Maestà il Re d’Italia;<br>Sua Maestà l’Imperatore del Giappone; il Presidente della Repubblica di Lettonia; il Presidente della Repubblica del Messico; Sua Maestà il Re di Norvegia;<br>Sua Maestà la Regina dei Paesi Bassi; il Presidente della Repubblica di Polonia;<br>il Presidente della Repubblica Portoghese; Sua Maestà il Re di Romania;<br>Sua Maestà il Re dei Serbi, Croati e Sloveni e Sua Maestà il Re di Svezia.
 
@@ -155,7 +155,7 @@ Fatto a Bruxelles il 24 maggio 1934, in un solo esemplare, che sarà depositato 
 
 (Seguono le firme)
 
-## Campo di applicazione l'8 ottobre 2007[^3]
+Campo d’applicazione il 27 giugno 2024
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -169,7 +169,7 @@ Fatto a Bruxelles il 24 maggio 1934, in un solo esemplare, che sarà depositato 
 | Egitto | 17 febbraio | 1960 A | 17 agosto | 1960 |
 | Estonia | 8 gennaio | 1936 | 8 gennaio | 1937 |
 | Francia | 27 luglio | 1955 | 27 gennaio | 1956 |
-| Germania<sup>a</sup> | 27 giugno | 1936 | 8 gennaio | 1937 |
+| Germania <sup>a</sup> | 27 giugno | 1936 | 8 gennaio | 1937 |
 | Grecia | 19 maggio | 1951 A | 19 novembre | 1951 |
 | Italia | 27 gennaio | 1937 | 27 luglio | 1937 |
 | Libia | 27 gennaio | 1937 | 27 luglio | 1937 |
@@ -177,9 +177,10 @@ Fatto a Bruxelles il 24 maggio 1934, in un solo esemplare, che sarà depositato 
 | Madagascar | 13 luglio | 1965 S | 26 giugno | 1960 |
 | Norvegia | 25 aprile | 1939 | 25 ottobre | 1939 |
 | Paesi Bassi | 8 luglio | 1936 | 8 gennaio | 1937 |
-| [tab]Antille olandesi | 8 luglio | 1936 | 8 gennaio | 1937 |
-| [tab]Aruba | 3 gennaio19861° gennaio1986 | 1986 | 1° gennaio | 1986 |
-| 3 gennaio | 1986 | 1° gennaio | 1986 |  |
+| Aruba | 8 luglio | 1936 | 8 gennaio | 1937 |
+| Curaçao | 8 luglio | 1936 | 8 gennaio | 1937 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 8 luglio | 1936 | 8 gennaio | 1937 |
+| Sint Maarten | 8 luglio | 1936 | 8 gennaio | 1937 |
 | Polonia | 16 luglio | 1976 | 16 gennaio | 1977 |
 | Portogallo | 27 giugno | 1938 | 27 dicembre | 1938 |
 | Regno Unito<sup>*</sup> | 3 luglio | 1979 | 3 gennaio | 1980 |
@@ -194,23 +195,6 @@ Fatto a Bruxelles il 24 maggio 1934, in un solo esemplare, che sarà depositato 
 | Turchia | 4 luglio | 1955 A | 4 gennaio | 1956 |
 | Ungheria | 8 gennaio | 1936 | 8 gennaio | 1937 |
 | Uruguay | 15 settembre | 1970 A | 15 marzo | 1971 |
-| <sup>*</sup> | [tab]Riserve e dichiarazioni,vedi qui appresso. |  |  |  |
-| <sup>a</sup> | [tab]Detta Conv. è stata rimessa in vigore a contare dal 1° nov. 1953 tra la Repubblica federale di Germania da una parte, e le Potenze Alleate dall’altra, ad eccezione dell’Ungheria, della Polonia e della Romania. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in francese può essere consultato sul sito internet del Ministero degli affari esteri del Belgio: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, o oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Detta Conv. è stata rimessa in vigore a contare dal 1° nov. 1953 tra la Repubblica federale di Germania da una parte, e le Potenze Alleate dall’altra, ad eccezione dell’Ungheria, della Polonia e della Romania. |  |  |  |  |
 
-### Riserve
-
-Regno Unito
-
-La Gran Bretagna si riserva il diritto di applicare l’articolo 1 della convenzione a ogni azione concernente una nave e di competenza dei suoi tribunali in materia marittima, oppure dei suoi tribunali su tutto il territorio da essa rappresentato nella convenzione.
-
-La Gran Bretagna si riserva il diritto, giusta l’articolo 2 della convenzione, di applicare, nelle procedure concernenti un’altra Alta Parte contraente, o una nave di un’altra Alta Parte contraente, le regole di procedura enunciate al capitolo II della Convenzione europea sull’immunità degli Stati del 16 maggio 1972.[^4]
-
-Al fine di applicare le disposizioni di qualsiasi accordo internazionale concluso con uno Stato non contraente, la Gran Bretagna si riserva il diritto di prendere disposizioni speciali:
-
-- a) per quanto riguarda il fermo o il sequestro di una nave o d’un carico appartenente al suddetto Stato, e
-- b) per impedire che la suddetta nave o il suddetto carico sia sequestrato o oggetto d’esecuzione.
-
-[^1]: RU 1954 691 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: N. 5 del DF del 17 marzo 1954 (RU 1954 663).
-[^3]: Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-[^4]: RS 0.273.1
+[^1]: N. 5 del DF del 17 mar. 1954 (RU 1954 663).

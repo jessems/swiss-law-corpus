@@ -4,8 +4,8 @@ sr: "0.747.331.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/778_795_691"
 title: "Internationales Übereinkommen vom 10. April 1926 zur einheitlichen Feststellung einzelner Regeln über die Immunität der staatlichen Schiffe (mit Zusatzprotokoll)"
 lang: "de"
-version: "2007-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/778_795_691/20071008/de/xml/fedlex-data-admin-ch-eli-cc-1954-778_795_691-20071008-de-xml-2.xml"
+version: "2024-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/778_795_691/20240627/de/xml/fedlex-data-admin-ch-eli-cc-1954-778_795_691-20240627-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 AS **1954** 778; BBl **1953** III 749
 
-Übersetzung*[^1]*
+Übersetzung
 
-Internationales Übereinkommen<br>zur einheitlichen Feststellung einzelner Regeln<br>über die Immunität der staatlichen Seeschiffe
+Internationales Übereinkommen <br>zur einheitlichen Feststellung einzelner Regeln <br>über die Immunität der staatlichen Seeschiffe
 
-Übereinkommen abgeschlossen in Brüssel am 10. April 1926<br>Zusatzprotokoll abgeschlossen in Brüssel am 24. Mai 1934<br>Von der Bundesversammlung genehmigt am 17. März 1954[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Mai 1954<br>In Kraft getreten für die Schweiz am 28. November 1954
+Übereinkommen abgeschlossen in Brüssel am 10. April 1926 <br>Zusatzprotokoll abgeschlossen in Brüssel am 24. Mai 1934 <br>Von der Bundesversammlung genehmigt am 17. März 1954[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Mai 1954 <br>In Kraft getreten für die Schweiz am 28. November 1954
 
-(Stand am 8. Oktober 2007)
+(Stand am 27. Juni 2024)
 
-Der Deutsche Reichspräsident, Seine Majestät der König der Belgier,<br>der Präsident der Republik Brasilien,<br>Seine Majestät der König von Dänemark und Island,<br>Seine Majestät der König von Spanien, der Chef des Estnischen Staates,<br>der Präsident der Französischen Republik,<br>Seine Majestät der König des Vereinigten Königreichs von Grossbritannien und<br>Irland und der britischen überseeischen Besitzungen, Kaiser von Indien,<br>Seine Durchlaucht der Reichsverweser des Königreichs Ungarn,<br>Seine Majestät der König von Italien, Seine Majestät der Kaiser von Japan,<br>der Präsident der Republik Lettland, der Präsident der Republik Mexiko,<br>Seine Majestät der König von Norwegen,<br>Ihre Majestät die Königin der Niederlande, der Präsident der Republik Polen,<br>der Präsident der Portugiesischen Republik,<br>Seine Majestät der König von Rumänien,<br>Seine Majestät der König der Serben, Kroaten und Slowenen und<br>Seine Majestät der König von Schweden.
+Der Deutsche Reichspräsident, Seine Majestät der König der Belgier, <br>der Präsident der Republik Brasilien, <br>Seine Majestät der König von Dänemark und Island, <br>Seine Majestät der König von Spanien, der Chef des Estnischen Staates, <br>der Präsident der Französischen Republik, <br>Seine Majestät der König des Vereinigten Königreichs von Grossbritannien und <br>Irland und der britischen überseeischen Besitzungen, Kaiser von Indien, <br>Seine Durchlaucht der Reichsverweser des Königreichs Ungarn, <br>Seine Majestät der König von Italien, Seine Majestät der Kaiser von Japan, <br>der Präsident der Republik Lettland, der Präsident der Republik Mexiko, <br>Seine Majestät der König von Norwegen, <br>Ihre Majestät die Königin der Niederlande, der Präsident der Republik Polen, <br>der Präsident der Portugiesischen Republik, <br>Seine Majestät der König von Rumänien, <br>Seine Majestät der König der Serben, Kroaten und Slowenen und <br>Seine Majestät der König von Schweden.
 
 In Anerkennung der Nützlichkeit, in gemeinsamem Übereinkommen gewisse einheitliche Regeln über die Immunitäten der Staatsschiffe festzulegen, haben beschlossen, ein Abkommen zu diesem Zwecke zu schliessen und haben zu ihren Bevollmächtigten ernannt:
 
@@ -157,9 +157,9 @@ Geschehen in Brüssel am 24. Mai 1934, in einer Ausfertigung, welche in den Arch
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. Oktober 2007
+Geltungsbereich am 27. Juni 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerkl. (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 17. Februar | 1960 B | 17. August | 1960 |
 | Argentinien | 19. April | 1961 B | 19. Oktober | 1961 |
@@ -178,7 +178,9 @@ Geltungsbereich am 8. Oktober 2007
 | Madagaskar | 13. Juli | 1965 N | 26. Juni | 1960 |
 | Niederlande | 8. Juli | 1936 | 8. Januar | 1937 |
 | Aruba | 3. Januar | 1986 | 1. Januar | 1986 |
-| Niederländische Antillen | 8. Juli | 1936 | 8. Januar | 1937 |
+| Curaçao | 8. Juli | 1936 | 8. Januar | 1937 |
+| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 8. Juli | 1936 | 8. Januar | 1937 |
+| Sint Maarten | 8. Juli | 1936 | 8. Januar | 1937 |
 | Norwegen | 25. April | 1939 | 25. Oktober | 1939 |
 | Polen | 16. Juli | 1976 | 16. Januar | 1977 |
 | Portugal | 27. Juni | 1938 | 27. Dezember | 1938 |
@@ -195,21 +197,6 @@ Geltungsbereich am 8. Oktober 2007
 | Insel Man* | 19. November | 1987 | 19. Mai | 1988 |
 | Jersey* | 19. November | 1987 | 19. Mai | 1988 |
 | Zypern | 19. Juli | 1988 B | 19. Januar | 1989 |
-| * Vorbehalt siehe hiernach.<sup>a</sup>Dieses Übereink. ist am 1. Nov. 1953 zwischen der Bundesrepublik Deutschland,<br>einerseits, und den alliierten Mächten, anderseits, mit Ausnahme von Ungarn, Polen und Rumänien, wieder in Kraft gesetzt worden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen Texte können auf der Internetseite des belgischen Aussenministeriums eingesehen werden: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieses Übereink. ist am 1. Nov. 1953 zwischen der Bundesrepublik Deutschland, <br>einerseits, und den alliierten Mächten, anderseits, mit Ausnahme von Ungarn, Polen und Rumänien, wieder in Kraft gesetzt worden. |  |  |  |  |
 
-Vorbehalt
-
-Vereinigtes Königreich
-
-Grossbritannien behält sich das Recht vor, Artikel 1 des Übereinkommens auf jeden Anspruch anzuwenden, der sich auf ein Schiff bezieht, das der Admiralitätsgerichtsbarkeit der britischen Gerichte oder der Gerichtsbarkeit derjenigen britischen Gerichte in jedem Territorium untersteht, auf welches das Übereinkommen Kraft des britischen Beitritts anwendbar ist.
-
-Mit Bezug auf Artikel 2 des Übereinkommens behält sich Grossbritannien das Recht vor, in Verfahren betreffend andere Hohe vertragschliessende Teile oder Schiffe anderer Hoher vertragschliessender Teile die Verfahrensvorschriften gemäss Kapitel II des Europäischen Übereinkommens über Staatenimmunität vom 16. Mai 1972[^3] zur Anwendung zu bringen.
-
-Um den Bestimmungen jeglichen internationalen Abkommens mit einem Nichtvertragsstaat Wirkung zu geben, behält sich Grossbritannien das Recht vor, spezielle Regelungen vorzusehen
-
-- a) betreffend das Anhalten oder Verarrestieren eines einem solchen Staat gehörenden Schiffes oder einer entsprechenden Ladung, sowie
-- b) betreffend das Verbot der Beschlagnahme von oder der Vornahme von Vollstreckungshandlungen gegenüber solchen Schiffen oder solcher Ladung.
-
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Ziff. 5 des BB vom 17. März 1954 (AS 1954 749).
-[^3]: SR 0.273.1
+[^1]: Ziff. 5 des BB vom 17. März 1954 (AS 1954 749).
