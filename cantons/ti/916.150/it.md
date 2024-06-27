@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento sulla viticoltura"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225039/it"
+version: "2024-06-28"
+source: "https://www.lexfind.ch/tolv/239880/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 916.150
 Regolamento
 sulla viticoltura
-dell’8 luglio 2015 (stato 1° gennaio 2023)
+dell’8 luglio 2015 (stato 28 giugno 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sull’agricoltura del 3 dicembre 2002;
@@ -359,17 +359,18 @@ Tecniche di vinificazione
 1I procedimenti di vinificazione sono disciplinati dalle disposizioni dell’ordinanza del DFI
 Art. 27
 sulle bevande del 16 dicembre 2016 e dal Codice delle buone pratiche enologiche svizzere.5
-2L’aumento del tenore alcolico è ammesso fino a un arricchimento massimo di 2,5% vol., purché
-non venga superato il tenore alcolico totale di 15% vol.
+2L’aumento del tenore alcolico è ammesso fino all’arricchimento massimo previsto dall’allegato 9
+dell’ordinanza del DFI sulle bevande del 16 dicembre 2016, purché non venga superato il tenore
+alcolico totale di 15% vol.6
 3I vini rossi DOC Ticino possono essere tagliati al 10% con vini di uguale colore e categoria; il taglio
 con vini provenienti da fuori cantone non è ammesso. I vini bianchi DOC Ticino possono essere
 tagliati al 10% con vini dello stesso colore e categoria. I vini rosati DOC Ticino possono essere
 tagliati al 10% con vini bianchi della stessa categoria; il taglio con vini provenienti da fuori cantone
 non è ammesso. L’aumento di volume, entro il limite massimo dell’8%, ottenuto con arricchimento
 mediante l’aggiunta di mosto d’uva concentrato (rettificato o non rettificato) è computato nel limite
-di taglio.6
+di taglio.7
 4L’uso dei trucioli, delle doghe (staves) e dei bastoncini (sticks) di rovere destinati
-all’aromatizzazione dei vini non è ammessa.7
+all’aromatizzazione dei vini non è ammessa.8
 5I vini DOC, oltre ai vitigni citati all’art. 23, possono contenere fino ad un 10% di qualsiasi vitigno a
 condizione che:
 a) il vitigno figuri nella «Lista internazionale delle varietà di vite» pubblicata dall’Organizzazione
@@ -383,20 +384,20 @@ e) il loro uso a tale scopo sia stato notificato nelle dichiarazioni della vende
 f) non figurino nell’allegato n. 1 al presente regolamento.
 6I vitigni complementari di cui al cpv. 5 non possono essere indicati sulle etichette.
 7I vini spumanti possono essere vini DOC unicamente qualora la fase di spumantizzazione sia
-eseguita all’interno delle zone di produzione di cui all’art. 22.8
+eseguita all’interno delle zone di produzione di cui all’art. 22.9
 8L’edulcorazione dei vini DOC è autorizzata fino ad un massimo di 8 g/l. di zucchero, unicamente
-con mosto d’uva concentrato e mosto d’uva concentrato e rettificato.9
+con mosto d’uva concentrato e mosto d’uva concentrato e rettificato.10
 9I vini dolci naturali ottenuti con l’appassimento in vigna, con l’appassimento in cassetta, la
-crioestrazione o bloccando la fermentazione possono essere DOC.10
-
+crioestrazione o bloccando la fermentazione possono essere DOC.11
 Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
-Cpv. modificato dal R 26.10.2022; in vigore dal 28.10.2022 - BU 2022, 252; precedenti modifiche: BU
+Cpv. modificato dal R 26.6.2024; in vigore dal 28.6.2024 - BU 2024, 155.
+7 Cpv. modificato dal R 26.10.2022; in vigore dal 28.10.2022 - BU 2022, 252; precedenti modifiche: BU
 2020, 213; BU 2021, 310 e 416.
-7 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
-8 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2023 - BU 2019, 382; precedente modifica: BU 2017,
+8 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
+9 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2023 - BU 2019, 382; precedente modifica: BU 2017,
 213.
-9 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
-10 Cpv. introdotto dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
+10 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
+11 Cpv. introdotto dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
 5
 6
 
@@ -406,7 +407,7 @@ Cpv. modificato dal R 26.10.2022; in vigore dal 28.10.2022 - BU 2022, 252; prece
 10I vini liquorosi detti anche fortificati, ottenuti con aggiunta di alcool, acquavite di vino, grappa o
 
 mosto concentrato, possono essere DOC. L’alcool utilizzato per bloccare la fermentazione deve
-essere unicamente di provenienza svizzera.11
+essere unicamente di provenienza svizzera.12
 Analisi e esame organolettico
 1L’esame organolettico dei vini è effettuato dall’IVVT.
 Art. 28
@@ -450,7 +451,7 @@ autorizzate le indicazioni geografiche di località previste dal cpv. 1.
 del Cantone Ticino con meno del 90% di uve ticinesi, non possono essere completate con altre
 indicazioni o riferimenti geografici.
 9Le indicazioni geografiche di località, i termini laudativi e le specificazioni quali superiore, crus,
-grand crus e simili sono riservate ai vini DOC.12
+grand crus e simili sono riservate ai vini DOC.13
 Registro delle indicazioni geografiche di località
 1L’IVVT tiene il registro delle indicazioni geografiche di località, nel quale devono essere
 Art. 30
@@ -461,8 +462,8 @@ iscritte le indicazioni di cui all’art. 29 cpv. 1 lett. b) e c).
 osservazioni motivate all’IVVT, entro il termine di 30 giorni dalla pubblicazione.
 5L’IVVT comunica alla Sezione ogni modifica del registro non appena cresciuta in giudicato.
 Iscrizione nel Registro delle indicazioni geografiche di località
-11
 12
+13
 
 Cpv. introdotto dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
 Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
@@ -665,7 +666,7 @@ Entrata in vigore
 916.150
 Art. 51
 Questo regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale delle
-leggi e degli atti esecutivi ed entra in vigore immediatamente.13
+leggi e degli atti esecutivi ed entra in vigore immediatamente.14
 Pubblicato nel BU 2015, 410.
 Allegato 1
 I seguenti vitigni non possono essere usati per il taglio di cui all’art. 27 cpv. 5:
@@ -719,7 +720,7 @@ BIANCA DA TERZA
 3R
 ROSSA DA TERZA
 
-13
+14
 
 Entrata in vigore: 10 luglio 2015 - BU 2015, 410.
 11
