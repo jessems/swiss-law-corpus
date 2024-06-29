@@ -4,8 +4,8 @@ sr: "131.227"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga"
 title: "Constitution du canton d'Argovie, du 25 juin 1980"
 lang: "fr"
-version: "2023-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20230920/fr/xml/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20230920-fr-xml-8.xml"
+version: "2024-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20240630/fr/xml/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20240630-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,11 @@ format: "akn"
 
 Traduction[^1]
 
-Constitution <br>du Canton d’Argovie
+Constitution <br>du canton d’Argovie
 
-du 25 juin 1980 (État le 20 septembre 2023)[^2]
+(Constitution cantonale, ConstC)[^2]
+
+du 25 juin 1980 (État le 30 juin 2024)[^3]
 
 Le peuple argovien,
 
@@ -137,7 +139,7 @@ Chacun peut adresser des requêtes et pétitions aux autorités, lesquelles sont
 
 ###### § 20 1. Liberté économique
 
-<sup>1</sup> Toute personne a le droit de choisir et d’exercer librement une profession et une activité économique.[^3]
+<sup>1</sup> Toute personne a le droit de choisir et d’exercer librement une profession et une activité économique.[^4]
 
 <sup>2</sup> Sont réservés les dispositions prises par la police, les droits régaliens cantonaux et les mesures de politique économique autorisées conformément au droit fédéral.
 
@@ -206,17 +208,17 @@ Le canton et les communes garantissent l’ordre et la sécurité publics. Ils p
 
 <sup>3</sup> Le régime scolaire est réglé par la loi.
 
-###### § 29[^4] b. Écoles primaires, écoles spéciales, foyers[^5]
+###### § 29[^5] b. Écoles primaires, écoles spéciales, foyers[^6]
 
-<sup>1</sup> Les communes ou les unions de communes sont responsables de l’enseignement primaire obligatoire.[^6]
+<sup>1</sup> Les communes ou les unions de communes sont responsables de l’enseignement primaire obligatoire.[^7]
 
-<sup>2</sup> Le canton aide les communes et les unions de communes dans l’accomplissement de ces tâches, en assumant notamment le salaire des enseignants et des membres de direction des écoles primaires.[^7]
+<sup>2</sup> Le canton aide les communes et les unions de communes dans l’accomplissement de ces tâches, en assumant notamment le salaire des enseignants et des membres de direction des écoles primaires.[^8]
 
-<sup>3</sup> Les communes et les unions de communes participent aux frais en personnel des écoles primaires. La loi détermine le cadre de cette participation.[^8]
+<sup>3</sup> Les communes et les unions de communes participent aux frais en personnel des écoles primaires. La loi détermine le cadre de cette participation.[^9]
 
 <sup>4</sup> Le canton aide ou gère les écoles spéciales et les foyers.
 
-<sup>5</sup> Il exerce la surveillance des écoles primaires, des écoles spéciales et des foyers.[^9]
+<sup>5</sup> Il exerce la surveillance des écoles primaires, des écoles spéciales et des foyers.[^10]
 
 ###### § 30 c. Écoles secondaires, formation professionnelle et perfectionnement
 
@@ -233,7 +235,7 @@ Le canton et les communes garantissent l’ordre et la sécurité publics. Ils p
 La loi détermine:
 
 - a. les pouvoirs de décision du conseil de l’éducation et ses compétences en tant qu’organe consultatif du Conseil d’État;
-- b.[^10] les compétences des conseils scolaires de district et des conseils communaux.
+- b.[^11] les compétences des conseils scolaires de district et des conseils communaux.
 
 ###### § 32 e. Universités
 
@@ -249,9 +251,9 @@ La loi détermine:
 
 ###### § 34 g. Prise en charge des frais
 
-<sup>1</sup> L’enseignement dispensé dans les écoles publiques et autres établissements de formation publics est gratuit pour les habitants du canton. La loi règle les exceptions.[^11]
+<sup>1</sup> L’enseignement dispensé dans les écoles publiques et autres établissements de formation publics est gratuit pour les habitants du canton. La loi règle les exceptions.[^12]
 
-<sup>2</sup> …[^12]
+<sup>2</sup> …[^13]
 
 <sup>3</sup> Les organes responsables des écoles prennent des mesures compensatoires en faveur des enfants qui sont désavantagés par la situation de leur domicile ou pour des raisons d’ordre social ou qui sont handicapés.
 
@@ -279,7 +281,7 @@ Le canton édicte une loi sur les moyens d’information de masse, dans le but n
 
 Le canton prend des mesures visant à maintenir et renforcer la famille.
 
-###### § 38<sup>bis</sup>[^13] a<sup>bis</sup>. Intérêts de la jeunesse
+###### § 38<sup>bis</sup>[^14] a<sup>bis</sup>. Intérêts de la jeunesse
 
 <sup>1</sup> Le canton et les communes prennent en considération, dans toutes leurs activités, les préoccupations et les besoins des jeunes.
 
@@ -323,7 +325,11 @@ Le canton règle par une loi ce qui caractérise les droits et les devoirs des p
 
 <sup>4</sup> Ils créent et entretiennent des zones protégées
 
-<sup>5</sup> Dans le délai de vingt ans dès l’entrée en vigueur de la présente disposition constitutionnelle, le canton d’Argovie crée une réserve alluviale protégée, aux fins de sauvegarder l’espace vital menacé des zones alluviales et de maintenir ce qui reste des anciennes zones alluviales d’importance nationale et d’un intérêt paysager et biologique unique en son genre. Cette réserve comprend, à partir du confluent des fleuves («Wassertor der Schweiz»., des aires jouxtant les rives de l’Aar, de la Reuss et de leurs affluents. Elle s’étend sur une surface d’un seul tenant représentant au maximum un pour cent de la surface du canton.[^14]
+<sup>5</sup> Dans le délai de vingt ans dès l’entrée en vigueur de la présente disposition constitutionnelle, le canton d’Argovie crée une réserve alluviale protégée, aux fins de sauvegarder l’espace vital menacé des zones alluviales et de maintenir ce qui reste des anciennes zones alluviales d’importance nationale et d’un intérêt paysager et biologique unique en son genre. Cette réserve comprend, à partir du confluent des fleuves («Wassertor der Schweiz»., des aires jouxtant les rives de l’Aar, de la Reuss et de leurs affluents. Elle s’étend sur une surface d’un seul tenant représentant au maximum un pour cent de la surface du canton.[^15]
+
+###### § 42a[^16] a<sup>bis</sup>. Climat
+
+Le canton et les communes s’efforcent, par leur législation et en assumant toutes leurs compétences, de protéger au mieux l’homme et son milieu naturel contre les nuisances.
 
 ###### § 43 b. Eaux minérales
 
@@ -367,7 +373,7 @@ Le canton peut, avec la collaboration des communes, mettre à la disposition des
 
 <sup>2</sup> L’économie doit être productive, maintenir l’emploi au plus haut niveau possible, établir des compensations régionales, se développer dans la diversité et le respect de l’environnement et permettre une large diffusion de la propriété.
 
-<sup>2bis</sup> Le canton prend les mesures nécessaires pour limiter autant que possible la densité réglementaire et le fardeau administratif du secteur économique. Il tient compte, ce faisant, des intérêts des petites et moyennes entreprises.[^15]
+<sup>2bis</sup> Le canton prend les mesures nécessaires pour limiter autant que possible la densité réglementaire et le fardeau administratif du secteur économique. Il tient compte, ce faisant, des intérêts des petites et moyennes entreprises.[^17]
 
 <sup>3</sup> Le canton règle ses propres activités économiquement importantes sur les buts de la politique économique cantonale.
 
@@ -375,11 +381,11 @@ Le canton peut, avec la collaboration des communes, mettre à la disposition des
 
 Le canton réglemente par la voie légale:
 
-- a.[^16] l’encouragement d’une agriculture productive, durable et compatible avec la sécurité de l’approvisionnement ainsi que les mesures à prendre pour préserver les ressources naturelles et sauvegarder le paysage rural,
-- b.[^17] la garantie que chaque forêt est exploitée de manière adaptée à ses fonctions,
-- c.[^18] …
-- d.[^19] …
-- e.[^20] …
+- a.[^18] l’encouragement d’une agriculture productive, durable et compatible avec la sécurité de l’approvisionnement ainsi que les mesures à prendre pour préserver les ressources naturelles et sauvegarder le paysage rural,
+- b.[^19] la garantie que chaque forêt est exploitée de manière adaptée à ses fonctions,
+- c.[^20] …
+- d.[^21] …
+- e.[^22] …
 
 ###### § 52 c. Prescriptions en matière économique
 
@@ -393,7 +399,7 @@ Le canton encourage et coordonne les mesures prises par les communes en vue d’
 
 <sup>1</sup> Le canton encourage un approvisionnement en énergie écologiquement et économiquement favorable ainsi qu’une utilisation mesurée de l’énergie. Il peut créer et entretenir des entreprises de production et de distribution d’énergie ou participer à de telles entreprises.
 
-<sup>2</sup> Le Grand Conseil peut, en l’absence de dispositions dans la loi, déterminer la forme juridique, les tâches et l’organisation des entreprises d’approvisionnement en énergie. Il décide des participations éventuelles du canton.[^21]
+<sup>2</sup> Le Grand Conseil peut, en l’absence de dispositions dans la loi, déterminer la forme juridique, les tâches et l’organisation des entreprises d’approvisionnement en énergie. Il décide des participations éventuelles du canton.[^23]
 
 ###### § 55 f. Droits régaliens
 
@@ -407,11 +413,11 @@ Est réservé au canton, au titre d’activité économique exclusive:
 - d. la vente du sel;
 - e. le captage et l’utilisation des cours d’eau et des sources d’eaux minérales et thermales publics;
 - f. l’assurance-incendie des bâtiments;
-- g.[^22] l’exploitation du sous-sol en profondeur.
+- g.[^24] l’exploitation du sous-sol en profondeur.
 
 <sup>2</sup> Le canton peut exercer ces attributions lui-même ou les transmettre à des tiers par une loi ou une concession. Les droits privés existants sur les biens régaliens demeurent réservés.
 
-###### § 55<sup>bis</sup>[^23]
+###### § 55<sup>bis</sup>[^25]
 
 ###### § 56 g. Assurances obligatoires
 
@@ -429,11 +435,11 @@ En vue de l’accomplissement de ses tâches, le canton peut, en se fondant sur 
 
 ###### § 59 Droit de vote
 
-<sup>1</sup> Le droit de vote appartient à tous les citoyens et citoyennes suisses âgés de 18 ans révolus, qui habitent le canton d’Argovie et ne sont pas sous curatelle de portée générale ou représentés par un mandataire pour cause d’inaptitude en raison d’une incapacité durable de discernement.[^24]
+<sup>1</sup> Le droit de vote appartient à tous les citoyens et citoyennes suisses âgés de 18 ans révolus, qui habitent le canton d’Argovie et ne sont pas sous curatelle de portée générale ou représentés par un mandataire pour cause d’inaptitude en raison d’une incapacité durable de discernement.[^26]
 
 <sup>2</sup> Le droit de vote autorise et oblige à prendre part aux élections et votations ainsi qu’aux assemblées communales.
 
-<sup>3</sup> Ont le droit d’élire les députés du Conseil des États, en dérogation à l’al. 1, les citoyens et citoyennes suisses domiciliés à l’étranger qui ont le droit de vote dans le canton d’Argovie pour les objets fédéraux.[^25]
+<sup>3</sup> Ont le droit d’élire les députés du Conseil des États, en dérogation à l’al. 1, les citoyens et citoyennes suisses domiciliés à l’étranger qui ont le droit de vote dans le canton d’Argovie pour les objets fédéraux.[^27]
 
 ###### § 60 Exercice du droit de vote
 
@@ -451,15 +457,15 @@ Les citoyens ayant le droit de vote élisent:
 - b. la Constituante;
 - c. le Conseil d’État;
 - d. les députés au Conseil des États;
-- e.[^26] les présidents des tribunaux de district et les juges de district, à l’exception des juges spécialisés des tribunaux de district;
-- f.[^27] les juges de paix;
-- g.[^28] …
+- e.[^28] les présidents des tribunaux de district et les juges de district, à l’exception des juges spécialisés des tribunaux de district;
+- f.[^29] les juges de paix;
+- g.[^30] …
 - h. les autorités communales conformément aux dispositions de la présente constitution et de la loi;
 - i. d’autres autorités et fonctionnaires désignés par la loi.
 
-<sup>2</sup> Le Grand Conseil, la Constituante et les conseils des habitants sont désignés selon le même système proportionnel. Un quorum peut être fixé par la loi pour l’élection du Grand Conseil et de la Constituante.[^29]
+<sup>2</sup> Le Grand Conseil, la Constituante et les conseils des habitants sont désignés selon le même système proportionnel. Un quorum peut être fixé par la loi pour l’élection du Grand Conseil et de la Constituante.[^31]
 
-<sup>3</sup> Toutes les autres autorités sont désignées selon le système majoritaire.[^30]
+<sup>3</sup> Toutes les autres autorités sont désignées selon le système majoritaire.[^32]
 
 ###### § 62 Votes populaires obligatoires
 
@@ -468,10 +474,10 @@ Les citoyens ayant le droit de vote élisent:
 Seront soumis de toute manière au vote populaire:
 
 - a. les modifications de la constitution;
-- b.[^31] les lois, lorsqu’elles n’auront pas été acceptées par la majorité absolue de tous les membres du Grand Conseil; si ce quorum est atteint, un quart de tous les membres du Grand Conseil peut néanmoins soumettre la loi au vote populaire;
+- b.[^33] les lois, lorsqu’elles n’auront pas été acceptées par la majorité absolue de tous les membres du Grand Conseil; si ce quorum est atteint, un quart de tous les membres du Grand Conseil peut néanmoins soumettre la loi au vote populaire;
 - c. les arrêtés du Grand Conseil et les initiatives populaires demandant une révision totale de la constitution;
 - d. les initiatives populaires demandant que des dispositions constitutionnelles ou des lois soient édictées, modifiées ou abrogées, lorsque le Grand Conseil ne veut pas leur donner suite ou leur oppose des contre-projets;
-- e.[^32] les arrêtés du Grand Conseil selon le § 63, al. 1, let. b à d et f, de la présente constitution, lorsqu’ils n’auront pas été acceptés par la majorité absolue de tous les membres du Grand Conseil; si ce quorum est atteint, un quart de tous les membres du Grand Conseil peut néanmoins soumettre l’arrêté du Grand Conseil au vote populaire.
+- e.[^34] les arrêtés du Grand Conseil selon le § 63, al. 1, let. b à d et f, de la présente constitution, lorsqu’ils n’auront pas été acceptés par la majorité absolue de tous les membres du Grand Conseil; si ce quorum est atteint, un quart de tous les membres du Grand Conseil peut néanmoins soumettre l’arrêté du Grand Conseil au vote populaire.
 
 <sup>2</sup> Les décisions de l’assemblée communale ou du conseil des habitants sont soumises au vote populaire obligatoire dans la mesure prévue par la loi et le règlement communal.
 
@@ -486,15 +492,15 @@ Sont soumis au vote populaire, à la demande de 3000 citoyens actifs:
 - c. les traités internationaux et intercantonaux approuvés par le Grand Conseil;
 - d. les arrêtés du Grand Conseil portant sur de nouvelles dépenses uniques de plus de 5 millions de francs ou sur de nouvelles dépenses annuelles de plus de 500 000 francs;
 - e. les arrêtés du Grand Conseil concernant le recours à des capitaux extérieurs, lorsqu’ils entraînent un endettement supplémentaire du canton;
-- f. d’autres arrêtés du Grand Conseil désignés par la loi.[^33]
+- f. d’autres arrêtés du Grand Conseil désignés par la loi.[^35]
 
 <sup>2</sup> Le vote populaire sur de nouvelles dépenses concernant des constructions ou des subventions à la construction ne peut être exclu et la compétence définitive ne peut être attribuée aux autorités que si, à la suite d’une loi ou d’un arrêté du Grand Conseil, lui-même soumis au vote populaire,
 
 - a. les coûts ont été déterminés;
 - b. pour des constructions cantonales, l’objet et le lieu ont été fixés;
-- c. pour les subventions à la construction, les objets sont désignés.[^34]
+- c. pour les subventions à la construction, les objets sont désignés.[^36]
 
-<sup>3</sup> Le Grand Conseil peut être autorisé à recourir à des capitaux extérieurs dans un but déterminé, à condition que le montant en soit fixé par une loi ou un arrêté du Grand Conseil, lequel est soumis au vote populaire.[^35]
+<sup>3</sup> Le Grand Conseil peut être autorisé à recourir à des capitaux extérieurs dans un but déterminé, à condition que le montant en soit fixé par une loi ou un arrêté du Grand Conseil, lequel est soumis au vote populaire.[^37]
 
 <sup>4</sup> Les décisions de l’assemblée communale ou du conseil des habitants sont soumises au vote populaire facultatif dans la mesure prévue par la loi et le règlement communal.
 
@@ -536,35 +542,35 @@ Sont soumis au vote populaire, à la demande de 3000 citoyens actifs:
 
 ###### § 69 Éligibilité, incompatibilité et récusation
 
-<sup>1</sup> Les personnes ayant le droit de vote dans le canton sont éligibles au Grand Conseil, au Conseil d’État, dans les tribunaux et aux charges instituées par la présente constitution. La loi détermine les exceptions applicables aux tribunaux.[^36]
+<sup>1</sup> Les personnes ayant le droit de vote dans le canton sont éligibles au Grand Conseil, au Conseil d’État, dans les tribunaux et aux charges instituées par la présente constitution. La loi détermine les exceptions applicables aux tribunaux.[^38]
 
 <sup>2</sup> Pour les charges exigeant des connaissances spéciales, il peut être prévu des conditions d’éligibilité supplémentaires,
 
-<sup>3</sup> Nul ne peut être en même temps membre du Grand Conseil et du Conseil d’État ou membre de l’une de ces autorités et du tribunal cantonal ou du tribunal de la magistrature. Les ’autres incompatibilités sont réglées par la loi.[^37]
+<sup>3</sup> Nul ne peut être en même temps membre du Grand Conseil et du Conseil d’État ou membre de l’une de ces autorités et du tribunal cantonal ou du tribunal de la magistrature. Les ’autres incompatibilités sont réglées par la loi.[^39]
 
 <sup>4</sup> Nul ne peut être membre du Grand Conseil s’il se trouve dans un rapport de service de droit public relevant du droit cantonal. Les exceptions compatibles avec le principe de la séparation des pouvoirs sont déterminées par la loi.
 
 <sup>5</sup> Les membres des autorités et les fonctionnaires doivent se récuser dans les affaires qui les concernent directement.
 
-###### § 70 Période administrative et rapports de travail[^38]
+###### § 70 Période administrative et rapports de travail[^40]
 
 <sup>1</sup> La durée des fonctions des autorités est de quatre ans.
 
-<sup>2</sup> La loi détermine, en tenant compte du § 61, les collaborateurs qui sont élus pour une période administrative et ceux qui sont engagés sur une base contractuelle.[^39]
+<sup>2</sup> La loi détermine, en tenant compte du § 61, les collaborateurs qui sont élus pour une période administrative et ceux qui sont engagés sur une base contractuelle.[^41]
 
 ###### § 71 Siège
 
 Le siège du Grand Conseil, du Conseil d’État et du Tribunal cantonal est Aarau.
 
-###### § 71a[^40]
+###### § 71a[^42]
 
 La langue officielle est l’allemand. Les autorités et les services officiels peuvent également utiliser une autre langue nationale ou l’anglais, à condition qu’il n’en résulte aucun préjudice pour d’autres parties à la procédure.
 
 ###### § 72 Caractère public
 
-<sup>1</sup> Toute personne a droit de consulter les dossiers administratifs.[^41]
+<sup>1</sup> Toute personne a droit de consulter les dossiers administratifs.[^43]
 
-<sup>2</sup> Les délibérations du Grand Conseil et des tribunaux sont publiques.[^42]
+<sup>2</sup> Les délibérations du Grand Conseil et des tribunaux sont publiques.[^44]
 
 <sup>3</sup> La loi fixe les exceptions qu’imposent les intérêts publics et privés.
 
@@ -580,45 +586,45 @@ Avant leur entrée en fonction, les membres des autorités et les fonctionnaires
 
 ###### § 75 Responsabilités
 
-<sup>1</sup> Le canton et les communes répondent du dommage causé sans droit à des tiers par leurs autorités ou par leurs fonctionnaires ou autres collaborateurs dans l’exercice de leur activité officielle. Ils répondent également des dommages causés de manière licite lorsque des particuliers en sont gravement lésés et qu’on ne peut leur demander de supporter eux-mêmes le dommage. La loi peut prévoir des exceptions et règle l’exercice du droit à la réparation du dommage.[^43]
+<sup>1</sup> Le canton et les communes répondent du dommage causé sans droit à des tiers par leurs autorités ou par leurs fonctionnaires ou autres collaborateurs dans l’exercice de leur activité officielle. Ils répondent également des dommages causés de manière licite lorsque des particuliers en sont gravement lésés et qu’on ne peut leur demander de supporter eux-mêmes le dommage. La loi peut prévoir des exceptions et règle l’exercice du droit à la réparation du dommage.[^45]
 
-<sup>2</sup> Les organisations et les personnes chargées d’exécuter des tâches publiques répondent du dommage qu’elles ont causé sans droit sur leur patrimoine; si celui-ci ne suffit pas à réparer le dommage, la commune qui leur a délégué les tâches répond de la somme restante. La loi peut prévoir des exceptions et règle l’exercice du droit à la réparation du dommage.[^44]
+<sup>2</sup> Les organisations et les personnes chargées d’exécuter des tâches publiques répondent du dommage qu’elles ont causé sans droit sur leur patrimoine; si celui-ci ne suffit pas à réparer le dommage, la commune qui leur a délégué les tâches répond de la somme restante. La loi peut prévoir des exceptions et règle l’exercice du droit à la réparation du dommage.[^46]
 
-<sup>3</sup> La loi règle le recours du canton et des communes envers la personne qui a causé le dommage aux sens des al. 1 et 2.[^45]
+<sup>3</sup> La loi règle le recours du canton et des communes envers la personne qui a causé le dommage aux sens des al. 1 et 2.[^47]
 
 <sup>4</sup> Les membres du Grand Conseil ne sont pas juridiquement responsables des déclarations faites au Grand Conseil ou dans ses commissions. Le Grand Conseil peut cependant lever l’impunité pour une déclaration, lorsqu’il est manifeste qu’il en a été fait un usage abusif.
 
 ## B. Le Grand Conseil
 
-###### § 76 1. Position, composition et suppléance[^46]
+###### § 76 1. Position, composition et suppléance[^48]
 
 <sup>1</sup> Le Grand Conseil est l’autorité législative et la plus haute autorité de surveillance du canton.
 
-<sup>2</sup> Il se compose de 140 membres.[^47]
+<sup>2</sup> Il se compose de 140 membres.[^49]
 
-<sup>3</sup> La loi règle la suppléance des membres empêchés à long terme.[^48]
+<sup>3</sup> La loi règle la suppléance des membres empêchés à long terme.[^50]
 
 ###### § 77 2. Élection
 
 <sup>1</sup> Le peuple nomme le Grand Conseil selon le système proportionnel.
 
-<sup>2</sup> Les districts forment les cercles électoraux. Les sièges sont répartis entre les groupements politiques en fonction de la force électorale de ces derniers dans le canton.[^49]
+<sup>2</sup> Les districts forment les cercles électoraux. Les sièges sont répartis entre les groupements politiques en fonction de la force électorale de ces derniers dans le canton.[^51]
 
-<sup>3</sup> Les mandats sont répartis entre les cercles électoraux proportionnellement à la population résidante.[^50]
+<sup>3</sup> Les mandats sont répartis entre les cercles électoraux proportionnellement à la population résidante.[^52]
 
 ###### § 78 3. Les attributions du Grand Conseil <br>a. Législation
 
-<sup>1</sup> Le Grand Conseil édicte sous forme de loi toutes les dispositions importantes, notamment celles qui définissent les droits et les devoirs des citoyens ou les grandes lignes de l’organisation du canton et des communes. Il règle l’exécution du droit fédéral sous la forme d’une loi, à moins que le droit fédéral, la présente constitution ou une loi n’en dispose autrement.[^51]
+<sup>1</sup> Le Grand Conseil édicte sous forme de loi toutes les dispositions importantes, notamment celles qui définissent les droits et les devoirs des citoyens ou les grandes lignes de l’organisation du canton et des communes. Il règle l’exécution du droit fédéral sous la forme d’une loi, à moins que le droit fédéral, la présente constitution ou une loi n’en dispose autrement.[^53]
 
 <sup>2</sup> Il peut édicter des décrets pour des dispositions d’exécution, dans la mesure où les lois l’y autorisent expressément. Les décrets ne sont pas soumis au vote populaire.
 
 <sup>3</sup> Les lois doivent faire l’objet d’une double délibération.
 
-<sup>4</sup> Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être mises en vigueur immédiatement, si la majorité absolue de tous les membres du Grand Conseil décide l’urgence. Ces lois seront soumises ultérieurement au vote populaire conformément aux § 62, al. 1, let. b, ou 63, al. 1, let. a, de la présente constitution.[^52]
+<sup>4</sup> Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être mises en vigueur immédiatement, si la majorité absolue de tous les membres du Grand Conseil décide l’urgence. Ces lois seront soumises ultérieurement au vote populaire conformément aux § 62, al. 1, let. b, ou 63, al. 1, let. a, de la présente constitution.[^54]
 
-<sup>5</sup> La loi peut prévoir l’applicabilité de dispositions d’exécution privées. Elle règle les conditions et les limites de cette applicabilité.[^53]
+<sup>5</sup> La loi peut prévoir l’applicabilité de dispositions d’exécution privées. Elle règle les conditions et les limites de cette applicabilité.[^55]
 
-###### § 79[^54] b. Planification
+###### § 79[^56] b. Planification
 
 <sup>1</sup> Le Grand Conseil approuve les plans des activités étatiques désignés par la loi.
 
@@ -628,9 +634,9 @@ Avant leur entrée en fonction, les membres des autorités et les fonctionnaires
 
 Le Grand Conseil exerce la haute surveillance sur toutes les autorités et tous les organes assumant des tâches cantonales.
 
-###### § 81 d. Établissement du budget et rapport[^55]
+###### § 81 d. Établissement du budget et rapport[^57]
 
-<sup>1</sup> Le Grand Conseil adopte le budget et approuve le rapport de gestion et les comptes annuels.[^56]
+<sup>1</sup> Le Grand Conseil adopte le budget et approuve le rapport de gestion et les comptes annuels.[^58]
 
 <sup>2</sup> Il décide, sous réserve des compétences du peuple, des nouvelles dépenses et du recours à des capitaux extérieurs.
 
@@ -641,20 +647,20 @@ Le Grand Conseil exerce la haute surveillance sur toutes les autorités et tous 
 Le Grand Conseil:
 
 - a. approuve les traités internationaux et intercantonaux, à moins que le Conseil d’État ne soit déclaré compétent par la loi pour conclure définitivement;
-- b. exerce les droits de participation à l’État fédéral accordés aux cantons par la constitution fédérale[^57] (art. 86, 89, 89<sup>bis</sup> et 93[^58]);
+- b. exerce les droits de participation à l’État fédéral accordés aux cantons par la constitution fédérale[^59] (art. 86, 89, 89<sup>bis</sup> et 93[^60]);
 - c. peut prendre position sur les réponses aux consultations que le Conseil d’État adresse aux autorités fédérales;
 - d. tranche les conflits de compétences entre les autorités cantonales;
 - e. règle les traitements, pensions, retraites et rentes éventuelles aux invalides et survivants versés par le canton;
 - f. fixe les émoluments à percevoir par le canton et ses établissements, à moins que la loi n’en dispose autrement;
 - g. édicte les plans cantonaux d’affectation du territoire ayant une portée générale;
-- h.[^59]
+- h.[^61]
   élit:
   - 1. les présidents et les membres des tribunaux compétents au niveau cantonal, à l’exception du tribunal des mesures de contrainte et de l’autorité de conciliation en matière d’égalité,
   - 2. le vice-président du tribunal cantonal,
   - 3. les membres de la direction de la magistrature ayant le droit de vote;
 - i. accorde le droit de cité cantonal aux étrangers;
 - k. exerce le droit de grâce;
-- l.[^60] réglemente les marchés publics par décret.
+- l.[^62] réglemente les marchés publics par décret.
 
 <sup>2</sup> La loi peut attribuer au Grand Conseil de plus amples compétences, à condition qu’elles ne soient pas de nature législative.
 
@@ -662,7 +668,7 @@ Le Grand Conseil:
 
 ###### § 83 4. Règlement de procédure <br>a. Constitution
 
-La présidence du Grand Conseil est constituée du président et de deux vice-présidents. Le président et les deux vice-présidents font chaque année l’objet d’une nouvelle élection.[^61]
+La présidence du Grand Conseil est constituée du président et de deux vice-présidents. Le président et les deux vice-présidents font chaque année l’objet d’une nouvelle élection.[^63]
 
 ###### § 84 b. Commissions et groupes
 
@@ -672,13 +678,13 @@ La présidence du Grand Conseil est constituée du président et de deux vice-pr
 
 <sup>3</sup> Les membres du Grand Conseil peuvent former des groupes, auxquels sont versées des subventions.
 
-###### § 85[^62] c. Droit de présentation
+###### § 85[^64] c. Droit de présentation
 
 <sup>1</sup> Le droit de soumettre au Grand Conseil de nouveaux objets pour qu’il en délibère appartient aux membres, aux groupes et aux commissions permanentes du Grand Conseil, au Conseil d’État et à la direction de la magistrature.
 
 ###### § 86 5. Droit d’organisation
 
-<sup>1</sup> Si la constitution ne contient aucune disposition à ce sujet, les grandes lignes de l’organisation du Grand Conseil et les relations que ce dernier entretient avec le Conseil d’État et la direction de la magistrature sont réglées par la loi.[^63]
+<sup>1</sup> Si la constitution ne contient aucune disposition à ce sujet, les grandes lignes de l’organisation du Grand Conseil et les relations que ce dernier entretient avec le Conseil d’État et la direction de la magistrature sont réglées par la loi.[^65]
 
 <sup>2</sup> Le Grand Conseil prend dans un règlement interne les autres dispositions relatives à la gestion.
 
@@ -716,11 +722,11 @@ Il incombe en outre au Conseil d’État:
 
 <sup>2</sup> Il veille à la conformité au droit et à l’efficacité de l’activité de l’administration et assure, dans les limites de la constitution et de la loi, l’organisation adéquate de l’administration.
 
-<sup>3</sup> Dans le cadre du budget concernant les domaines de gestion incombant au Grand Conseil, il adopte les budgets des domaines de gestion qui relèvent de sa compétence.[^64]
+<sup>3</sup> Dans le cadre du budget concernant les domaines de gestion incombant au Grand Conseil, il adopte les budgets des domaines de gestion qui relèvent de sa compétence.[^66]
 
-<sup>4</sup> Il statue dans la mesure prévue par la loi sur les recours administratifs.[^65]
+<sup>4</sup> Il statue dans la mesure prévue par la loi sur les recours administratifs.[^67]
 
-<sup>5</sup> Il refuse l’application d’actes normatifs contraires au droit fédéral, au droit constitutionnel cantonal ou aux lois cantonales.[^66]
+<sup>5</sup> Il refuse l’application d’actes normatifs contraires au droit fédéral, au droit constitutionnel cantonal ou aux lois cantonales.[^68]
 
 ###### § 91 c. Législation
 
@@ -733,7 +739,7 @@ Il incombe en outre au Conseil d’État:
 Le Conseil d’État peut édicter les dispositions nécessaires à l’exécution du droit fédéral:
 
 - a. lorsque le droit fédéral détermine le contenu du droit d’exécution au sens de l’al. 2;
-- b. dans les autres cas, lorsqu’il y a urgence; les dispositions des ordonnances perdent leur validité au plus tard deux ans après leur entrée en vigueur.[^67]
+- b. dans les autres cas, lorsqu’il y a urgence; les dispositions des ordonnances perdent leur validité au plus tard deux ans après leur entrée en vigueur.[^69]
 
 <sup>3</sup> Il édicte les ordonnances requises par les traités internationaux et intercantonaux, à moins que des lois cantonales ne soient nécessaires.
 
@@ -773,15 +779,15 @@ Le Conseil d’État peut édicter les dispositions nécessaires à l’exécuti
 
 <sup>2</sup> Ils sont tenus de refuser l’application d’actes normatifs contraires au droit fédéral, au droit constitutionnel cantonal ou aux lois cantonales.
 
-###### § 96 2. Administration de la justice[^68]
+###### § 96 2. Administration de la justice[^70]
 
-<sup>1</sup> L’administration de la justice est l’affaire des tribunaux. Sous réserve de la compétence d’autres autorités, la direction de la magistrature planifie l’activité des tribunaux, adopte leur budget et exerce la surveillance. Elle représente les tribunaux dans les relations avec d’autres autorités.[^69]
+<sup>1</sup> L’administration de la justice est l’affaire des tribunaux. Sous réserve de la compétence d’autres autorités, la direction de la magistrature planifie l’activité des tribunaux, adopte leur budget et exerce la surveillance. Elle représente les tribunaux dans les relations avec d’autres autorités.[^71]
 
 <sup>2</sup> Deux membres seulement du Tribunal cantonal peuvent faire partie de l’Assemblée fédérale.
 
 ###### § 97 3. Organisation judiciaire et procédure <br>a. Généralités
 
-<sup>1</sup> Les tribunaux seront organisés clairement et simplement par la loi. Il faut que le droit puisse être dit sûrement et rapidement.[^70]
+<sup>1</sup> Les tribunaux seront organisés clairement et simplement par la loi. Il faut que le droit puisse être dit sûrement et rapidement.[^72]
 
 <sup>2</sup> Le canton pourvoit à la création d’offices de renseignements juridiques gratuits.
 
@@ -789,7 +795,7 @@ Le Conseil d’État peut édicter les dispositions nécessaires à l’exécuti
 
 <sup>4</sup> La juridiction arbitrale est reconnue dans les différends en matière de droits patrimoniaux. Les jugements d’arbitrage peuvent être déférés à des tribunaux étatiques conformément à la loi.
 
-<sup>5</sup> La direction de la magistrature peut adopter en la forme d’un règlement des dispositions sur l’organisation des tribunaux. La loi ou un décret arrête le but et les principes d’organisation matérielle du règlement.[^71]
+<sup>5</sup> La direction de la magistrature peut adopter en la forme d’un règlement des dispositions sur l’organisation des tribunaux. La loi ou un décret arrête le but et les principes d’organisation matérielle du règlement.[^73]
 
 ###### § 98 b. Tribunaux civils
 
@@ -797,13 +803,13 @@ Le Conseil d’État peut édicter les dispositions nécessaires à l’exécuti
 
 La juridiction civile est exercée par:
 
-- a.[^72] les autorités de conciliation;
+- a.[^74] les autorités de conciliation;
 - b. les présidents des tribunaux de district;
 - c. les tribunaux de district;
-- c<sup>bis</sup>.[^73] les juges du Tribunal cantonal;
+- c<sup>bis</sup>.[^75] les juges du Tribunal cantonal;
 - d. le Tribunal cantonal.
 
-<sup>2</sup> Les différends relatifs au droit du travail, au droit commercial, au droit du bail et au droit des assurances peuvent être attribués à des tribunaux spéciaux.[^74]
+<sup>2</sup> Les différends relatifs au droit du travail, au droit commercial, au droit du bail et au droit des assurances peuvent être attribués à des tribunaux spéciaux.[^76]
 
 ###### § 99 c. Tribunaux pénaux
 
@@ -811,17 +817,17 @@ La juridiction civile est exercée par:
 
 La juridiction pénale est exercée par:
 
-- a.[^75] le Tribunal des mesures de contrainte;
-- a<sup>bis</sup>.[^76] les présidents des tribunaux de district;
+- a.[^77] le Tribunal des mesures de contrainte;
+- a<sup>bis</sup>.[^78] les présidents des tribunaux de district;
 - b. les tribunaux de district;
-- c.[^77] …
+- c.[^79] …
 - d. le Tribunal cantonal.
 
 <sup>2</sup> La loi peut autoriser des offices administratifs cantonaux et des autorités communales à infliger des amendes minimes.
 
-<sup>3</sup> La loi peut donner aux autorités fiscales et aux tribunaux administratifs la compétence d’infliger les amendes de droit pénal fiscal prévues par le droit fédéral pour violation des obligations de procédure et soustraction d’impôt.[^78]
+<sup>3</sup> La loi peut donner aux autorités fiscales et aux tribunaux administratifs la compétence d’infliger les amendes de droit pénal fiscal prévues par le droit fédéral pour violation des obligations de procédure et soustraction d’impôt.[^80]
 
-###### § 100[^79] d. Tribunaux administratifs
+###### § 100[^81] d. Tribunaux administratifs
 
 <sup>1</sup>
 
@@ -845,7 +851,7 @@ La loi peut créer l’office d’ombudsman cantonal.
 
 ## A. Les districts
 
-###### § 102[^80] Position et tâches
+###### § 102[^82] Position et tâches
 
 Les districts sont des organisations territoriales décentralisées du canton, chargées de tâches relevant de l’administration cantonale et de la justice ainsi que des élections. Il existe des tribunaux de district.
 
@@ -853,7 +859,7 @@ Les districts sont des organisations territoriales décentralisées du canton, c
 
 <sup>1</sup> Le canton comprend les districts d’Aarau, Baden, Bremgarten, Brougg, Kulm, Laufenbourg, Lenzbourg, Mûri, Rheinfelden, Zofingue et Zurzach.
 
-<sup>2</sup> Le Grand Conseil arrête par décret l’attribution des communes aux districts et les modifications de frontières, après avoir entendu les communes concernées. Lorsqu’une commune s’oppose à l’attribution, le décret du Grand Conseil est sujet au référendum.[^81]
+<sup>2</sup> Le Grand Conseil arrête par décret l’attribution des communes aux districts et les modifications de frontières, après avoir entendu les communes concernées. Lorsqu’une commune s’oppose à l’attribution, le décret du Grand Conseil est sujet au référendum.[^83]
 
 ## B. Les communes
 
@@ -883,9 +889,9 @@ Les districts sont des organisations territoriales décentralisées du canton, c
 
 <sup>2</sup> Les communes établissent, dans les limites fixées par la constitution et la loi, leur organisation dans un règlement communal.
 
-###### § 108 Collaboration des communes; fusions[^82]
+###### § 108 Collaboration des communes; fusions[^84]
 
-<sup>1</sup> Le canton encourage et règle la collaboration entre les communes. Il peut soutenir la fusion de communes.[^83]
+<sup>1</sup> Le canton encourage et règle la collaboration entre les communes. Il peut soutenir la fusion de communes.[^85]
 
 <sup>2</sup> En vue d’accomplir certaines tâches, plusieurs communes peuvent s’associer en unions de communes. L’organisation en est fixée dans des statuts, qui sont soumis à l’approbation du Conseil d’État.
 
@@ -1029,11 +1035,11 @@ La constitution révisée est soumise au vote du peuple.
 
 ###### § 126 Entrée en vigueur
 
-<sup>1</sup> La présente constitution entrera en vigueur le 1<sup>er</sup> janvier de l’année qui suivra l’octroi de la garantie par l’Assemblée fédérale.[^84]
+<sup>1</sup> La présente constitution entrera en vigueur le 1<sup>er</sup> janvier de l’année qui suivra l’octroi de la garantie par l’Assemblée fédérale.[^86]
 
-<sup>2</sup> À cette même date sera abrogée la Constitution du canton d’Argovie du 23 avril 1885.[^85]
+<sup>2</sup> À cette même date sera abrogée la Constitution du canton d’Argovie du 23 avril 1885.[^87]
 
-###### § 126a[^86] Désignation des personnes et des fonctions
+###### § 126a[^88] Désignation des personnes et des fonctions
 
 Dans la Constitution cantonale, la désignation des personnes et des fonctions s’adresse aux deux sexes.
 
@@ -1051,7 +1057,7 @@ Les dispositions du droit actuel qui sont incompatibles avec la présente consti
 
 <sup>4</sup> Le § 82, al. 3, de la présente constitution s’applique à la modification des traités internationaux et intercantonaux actuellement en vigueur.
 
-<sup>5</sup> Les propositions faites au Grand Conseil d’édicter des dispositions légales ou d’adopter des arrêtés selon le § 63 de la présente constitution sont traitées selon l’ancien droit si elles sont pendantes devant le Grand Conseil au moment de l’entrée en vigueur de la modification constitutionnelle du 18 décembre 2001.[^87]
+<sup>5</sup> Les propositions faites au Grand Conseil d’édicter des dispositions légales ou d’adopter des arrêtés selon le § 63 de la présente constitution sont traitées selon l’ancien droit si elles sont pendantes devant le Grand Conseil au moment de l’entrée en vigueur de la modification constitutionnelle du 18 décembre 2001.[^89]
 
 ###### § 129 Compétences accordées aux autorités: délais transitoires
 
@@ -1073,7 +1079,7 @@ Jusqu’à la promulgation de dispositions légales, on appliquera, en ce qui co
 
 - a. Le délai référendaire est de 90 jours à partir de la publication officielle des actes normatifs et arrêtés soumis au référendum facultatif.
 - b. L’adhésion à la demande de référendum s’exprime par la signature individuelle sur des listes de signatures.
-- c. Chaque liste de signatures doit contenir la désignation de l’acte normatif ou de l’arrêté soumis au référendum avec la date de son adoption par le Grand Conseil, la commune politique du signataire ayant le droit de vote et la mention que celui qui aura falsifié le chiffre de signatures recueillies à l’appui d’une demande de référendum est punissable (art. 282 CP[^88]).
+- c. Chaque liste de signatures doit contenir la désignation de l’acte normatif ou de l’arrêté soumis au référendum avec la date de son adoption par le Grand Conseil, la commune politique du signataire ayant le droit de vote et la mention que celui qui aura falsifié le chiffre de signatures recueillies à l’appui d’une demande de référendum est punissable (art. 282 CP[^90]).
 - d. L’électeur doit apposer de sa main et lisiblement son nom sur la liste de signatures et donner toutes les indications permettant de vérifier son identité, telles que prénom, année de naissance et adresse. Il ne peut signer qu’une fois la même demande de référendum.
 - e. Les listes de signatures doivent être adressées suffisamment tôt avant l’expiration du délai référendaire à la chancellerie de la commune politique où le signataire a le droit de vote. Le secrétaire communal atteste gratuitement que les signataires sont électeurs dans la commune et renvoie ensuite sans retard les listes aux expéditeurs.
 - f. L’attestation doit indiquer en toutes lettres ou en chiffres le nombre des signatures attestées; elle doit être datée, signée de sa propre main par le secrétaire communal et munie du timbre de celui qui délivre l’attestation.
@@ -1085,11 +1091,11 @@ Jusqu’à la promulgation de dispositions légales, on appliquera, en ce qui co
 
 ###### § 132 Dispositions transitoires diverses
 
-<sup>1</sup> à <sup>3</sup> …[^89]
+<sup>1 à <sup>3</sup></sup> …[^91]
 
-<sup>4</sup> La période administrative des membres des autorités cités au § 61, al. 1, let. a, c, e et f, des juges spécialisé des tribunaux de district et des conseillers scolaires, qui commence en 2013, dure jusqu’au 31 décembre 2016. La période administrative suivante dure quatre ans et commence le 1<sup>er</sup> janvier 2017.[^90]
+<sup>4</sup> La période administrative des membres des autorités cités au § 61, al. 1, let. a, c, e et f, des juges spécialisé des tribunaux de district et des conseillers scolaires, qui commence en 2013, dure jusqu’au 31 décembre 2016. La période administrative suivante dure quatre ans et commence le 1<sup>er</sup> janvier 2017.[^92]
 
-<sup>5</sup> La période administrative des autorités et collaborateurs du canton élus par la Grand Conseil, qui commence en 2013, dure jusqu’au 31 décembre 2018. La période administrative suivante dure quatre ans et commence le 1<sup>er</sup> janvier 2019.[^91]
+<sup>5</sup> La période administrative des autorités et collaborateurs du canton élus par la Grand Conseil, qui commence en 2013, dure jusqu’au 31 décembre 2018. La période administrative suivante dure quatre ans et commence le 1<sup>er</sup> janvier 2019.[^93]
 
 # Index des matières
 
@@ -1716,6 +1722,7 @@ Propriété
 
 Protection de l’environnement
 
+- – climat 42*a*
 - – généralités 42
 - – élimination des déchets 44
 - – sources d’eau minérales, stations thermales et espaces de repos 43
@@ -1902,93 +1909,95 @@ Vie
 **Zones protégées** v. Protection de l’environnement
 
 [^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
-[^3]: Accepté en votation populaire du 1er juin 2008, en vigueur depuis le 1er mars 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 3 981).
-[^4]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
-[^5]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er août 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^2]: Accepté en votation populaire du 9 juin 2024, en vigueur depuis le 30 juin 2024. Garantie de l’Ass. féd. du 17 mars 2025 (FF 2025 966 art. 6; 2024 2852).
+[^3]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
+[^4]: Accepté en votation populaire du 1er juin 2008, en vigueur depuis le 1er mars 2011. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 3 981).
+[^5]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
 [^6]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er août 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
 [^7]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er août 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
 [^8]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er août 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
 [^9]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er août 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^10]: Accepté en votation populaire du 29 nov. 2020, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 3 al. 1, 1414).
-[^11]: Accepté en votation populaire du 25 juin 1995, en vigueur depuis le 14 avril 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 6, I 1249).
-[^12]: Abrogé en votation populaire du 11 mars 2012, avec effet au 1er août 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^13]: Accepté en votation populaire du 13 juin 1999, en vigueur depuis le 1er oct. 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 6 4659).
-[^14]: Accepté en votation populaire du 6 juin 1993, en vigueur depuis le 4 oct. 1994. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 5; 1993 IV 473).
-[^15]: Accepté en votation populaire du 1er juin 2008, en vigueur depuis le 1er sept. 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 3 981).
-[^16]: Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^17]: Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^18]: Abrogée en votation populaire du 17 juin 2012, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^19]: Abrogée en votation populaire du 17 juin 2012, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^10]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er août 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^11]: Accepté en votation populaire du 29 nov. 2020, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 3 al. 1, 1414).
+[^12]: Accepté en votation populaire du 25 juin 1995, en vigueur depuis le 14 avril 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 6, I 1249).
+[^13]: Abrogé en votation populaire du 11 mars 2012, avec effet au 1er août 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^14]: Accepté en votation populaire du 13 juin 1999, en vigueur depuis le 1er oct. 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 6 4659).
+[^15]: Accepté en votation populaire du 6 juin 1993, en vigueur depuis le 4 oct. 1994. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 5; 1993 IV 473).
+[^16]: Accepté en votation populaire du 9 juin 2024, en vigueur depuis le 30 juin 2024. Garantie de l’Ass. féd. du 17 mars 2025 (FF 2025 966 art. 6; 2024 2852).
+[^17]: Accepté en votation populaire du 1er juin 2008, en vigueur depuis le 1er sept. 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309 art. 1 ch. 3 981).
+[^18]: Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^19]: Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
 [^20]: Abrogée en votation populaire du 17 juin 2012, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^21]: Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 1er sept. 1999. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 8 2299).
-[^22]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 23 sept. 2012. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 5 3447).
-[^23]: Abrogé en votation populaire du 29 nov. 2020, avec effet au 1er janv. 2021. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 3 al. 2, 1414).
-[^24]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^25]: Accepté en votation populaire du 25 nov. 2018, en vigueur depuis le 1er juil. 2019. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 3 3801).
+[^21]: Abrogée en votation populaire du 17 juin 2012, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^22]: Abrogée en votation populaire du 17 juin 2012, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^23]: Accepté en votation populaire du 27 sept. 1998, en vigueur depuis le 1er sept. 1999. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 8 2299).
+[^24]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 23 sept. 2012. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 5 3447).
+[^25]: Abrogé en votation populaire du 29 nov. 2020, avec effet au 1er janv. 2021. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 3 al. 2, 1414).
 [^26]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^27]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^28]: Abrogée en votation populaire du 13 juin 2010, avec effet au 1er janv. 2013. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7 4149).
-[^29]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 4, 2008 5497).
-[^30]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 4, 2008 5497).
-[^31]: Acceptée en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-[^32]: Acceptée en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-[^33]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-[^34]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
+[^27]: Accepté en votation populaire du 25 nov. 2018, en vigueur depuis le 1er juil. 2019. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 3 3801).
+[^28]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^29]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^30]: Abrogée en votation populaire du 13 juin 2010, avec effet au 1er janv. 2013. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7 4149).
+[^31]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 4, 2008 5497).
+[^32]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 4, 2008 5497).
+[^33]: Acceptée en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
+[^34]: Acceptée en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
 [^35]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-[^36]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^37]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^38]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 6 4659).
-[^39]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 6 4659).
-[^40]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7 4149).
-[^41]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 9, 2007 7197).
-[^42]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 9, 2007 7197).
-[^43]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 1er mars 2010. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 1, 2010 4463).
-[^44]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 1er mars 2010. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 1, 2010 4463).
+[^36]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
+[^37]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
+[^38]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^39]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^40]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 6 4659).
+[^41]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er juil. 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 6 4659).
+[^42]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7 4149).
+[^43]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 9, 2007 7197).
+[^44]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 9, 2007 7197).
 [^45]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 1er mars 2010. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 1, 2010 4463).
-[^46]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 1er janv. 2023. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 5 al. 2, 1495).
-[^47]: Accepté en votation populaire du 18 mai 2003, en vigueur depuis le 1er sept. 2004. Garantie de l’Ass. féd. du 10 mars 2004 (FF 2004 1273 art. 1 ch. 5, 2003 7377).
+[^46]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 1er mars 2010. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 1, 2010 4463).
+[^47]: Accepté en votation populaire du 27 sept. 2009, en vigueur depuis le 1er mars 2010. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 1, 2010 4463).
 [^48]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 1er janv. 2023. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 5 al. 2, 1495).
-[^49]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 4, 2008 5497).
-[^50]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 4, 2008 5497).
-[^51]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-[^52]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-[^53]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
-[^54]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
+[^49]: Accepté en votation populaire du 18 mai 2003, en vigueur depuis le 1er sept. 2004. Garantie de l’Ass. féd. du 10 mars 2004 (FF 2004 1273 art. 1 ch. 5, 2003 7377).
+[^50]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 1er janv. 2023. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 5 al. 2, 1495).
+[^51]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 4, 2008 5497).
+[^52]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er juil. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 4, 2008 5497).
+[^53]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
+[^54]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
 [^55]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
 [^56]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
-[^57]: RS 101
-[^58]: [RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avril 1999 (RS 101).
-[^59]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^60]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
-[^61]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
-[^62]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^63]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^64]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
-[^65]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
+[^57]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
+[^58]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
+[^59]: RS 101
+[^60]: [RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avril 1999 (RS 101).
+[^61]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^62]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
+[^63]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
+[^64]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^65]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
 [^66]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
-[^67]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-[^68]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^69]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^70]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7 4149).
+[^67]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
+[^68]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4 2725).
+[^69]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
+[^70]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
 [^71]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^72]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7 4149).
-[^73]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011(FF 2011 7019 art. 1 ch. 7, 4149).
-[^74]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011(FF 2011 7019 art. 1 ch. 7, 4149).
+[^72]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7 4149).
+[^73]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^74]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7 4149).
 [^75]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011(FF 2011 7019 art. 1 ch. 7, 4149).
-[^76]: En vigueur depuis le 1er janv. 2003.
-[^77]: Abrogée en votation populaire du 11 mars 2012, avec effet au 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^78]: Accepté en votation populaire du 18 avril 1999, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 5, 1048).
-[^79]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^80]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7, 4149).
-[^81]: Accepté en votation populaire du 13 fév. 2011, en vigueur depuis le 1er juil. 2011. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 4, 2011 7403).
-[^82]: Accepté en votation populaire du 30 nov. 2003, en vigueur depuis le 1er janv. 2004. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4, 2725).
-[^83]: Accepté en votation populaire du 30 nov. 2003, en vigueur depuis le 1er janv. 2004. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4, 2725).
-[^84]: L’octroi de la garantie a eu lieu le 15 déc. 1981 (FF 1981 III 1091).
-[^85]: [Recueil des lois du Canton d’Argovie, AGS 1 1]
-[^86]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4, 2725).
-[^87]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
-[^88]: RS 311.0
-[^89]: Abrogés en votation populaire du 27 nov. 2011, avec effet au 1er janv. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 3, 2012 7877).
-[^90]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
-[^91]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^76]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011(FF 2011 7019 art. 1 ch. 7, 4149).
+[^77]: Acceptée en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011(FF 2011 7019 art. 1 ch. 7, 4149).
+[^78]: En vigueur depuis le 1er janv. 2003.
+[^79]: Abrogée en votation populaire du 11 mars 2012, avec effet au 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^80]: Accepté en votation populaire du 18 avril 1999, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 5, 1048).
+[^81]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^82]: Accepté en votation populaire du 13 juin 2010, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 7, 4149).
+[^83]: Accepté en votation populaire du 13 fév. 2011, en vigueur depuis le 1er juil. 2011. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 4, 2011 7403).
+[^84]: Accepté en votation populaire du 30 nov. 2003, en vigueur depuis le 1er janv. 2004. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4, 2725).
+[^85]: Accepté en votation populaire du 30 nov. 2003, en vigueur depuis le 1er janv. 2004. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4, 2725).
+[^86]: L’octroi de la garantie a eu lieu le 15 déc. 1981 (FF 1981 III 1091).
+[^87]: [Recueil des lois du Canton d’Argovie, AGS 1 1]
+[^88]: Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 4, 2725).
+[^89]: Accepté en votation populaire du 2 juin 2002, en vigueur depuis le 1er janv. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 6, 2002 6213).
+[^90]: RS 311.0
+[^91]: Abrogés en votation populaire du 27 nov. 2011, avec effet au 1er janv. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 3, 2012 7877).
+[^92]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
+[^93]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 5 193).
