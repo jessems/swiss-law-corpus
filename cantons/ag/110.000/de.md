@@ -3,17 +3,19 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2024-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/3406/show_as_json"
+version: "2024-06-30"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/3543/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
 
 110.000
 
-Verfassung<br>des Kantons Aargau
+Verfassung<br>des Kantons Aargau \*
 
-Vom 25.06.1980 (Stand 01.05.2024)
+(Kantonsverfassung, KV)
+
+Vom 25.06.1980 (Stand 30.06.2024)
 
 Das Aargauer Volk,
 
@@ -332,6 +334,10 @@ gibt sich nachstehende Verfassung:
 <sup>4</sup> Sie schaffen und unterhalten Schutzgebiete.
 
 <sup>5</sup> Der Kanton Aargau schafft innert zwanzig Jahren nach Inkrafttreten dieser Verfassungsbestimmung zum Schutze des bedrohten Lebensraumes der Flussauen und zur Erhaltung der landschaftlich und biologisch einzigartigen, national bedeutsamen Reste der ehemaligen Auengebiete einen Auen-Schutzpark. Dieser setzt sich, ausgehend vom Wassertor der Schweiz, aus Teilflächen längs der Flüsse Aare und Reuss und ihrer Zuflüsse zusammen. Er weist eine Gesamtfläche von mindestens einem Prozent der Kantonsfläche auf. \*
+
+###### § 42a \* a<sup>bis</sup>) Klima
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung des Klimawandels ein und stärken ihre Fähigkeit zur Anpassung an dessen nachteilige Auswirkungen. Sie berücksichtigen dabei die Ziele des Bundes und der für die Schweiz verbindlichen internationalen Abkommen.
 
 ###### § 43 b) Heilquellen
 
@@ -1219,12 +1225,15 @@ Bd. 10 S. 561
 | 18.01.2022 | 01.01.2023 | § 76 Abs. 3 | eingefügt | 2022/18-02 |
 | 15.05.2022 | 01.05.2024 | § 69 | Titel geändert | 2024/03-01 |
 | 15.05.2022 | 01.05.2024 | § 69 Abs. 6 | eingefügt | 2024/03-01 |
+| 07.11.2023 | 30.06.2024 | Erlasstitel | geändert | 2024/05-02 |
+| 07.11.2023 | 30.06.2024 | § 42a | eingefügt | 2024/05-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.1980 | 01.01.1982 | Erstfassung | Bd. 10 S. 561 |
+| Erlasstitel | 07.11.2023 | 30.06.2024 | geändert | 2024/05-02 |
 | § 20 Abs. 1 | 04.02.2007 | 01.03.2011 | geändert | 2011/1-02 |
 | § 29 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 552 |
 | § 29 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-03 |
@@ -1237,6 +1246,7 @@ Bd. 10 S. 561
 | § 34 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-03 |
 | § 38<sup>bis</sup> | 16.03.1999 | 01.10.2002 | eingefügt | 2002 S. 197 |
 | § 42 Abs. 5 | 06.06.1993 | 04.10.1994 | eingefügt | Bd. 14 S. 647 |
+| § 42a | 07.11.2023 | 30.06.2024 | eingefügt | 2024/05-02 |
 | § 50 Abs. 2<sup>bis</sup> | 04.12.2007 | 01.09.2008 | geändert | 2008 S. 203 |
 | § 51 | 13.12.2011 | 01.08.2012 | Titel geändert | 2012/4-02 |
 | § 51 Abs. 1 | 13.12.2011 | 01.08.2012 | geändert | 2012/4-02 |
