@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "817.402"
 title: "Kantonale Weinverordnung"
 lang: "de"
-version: "2019-09-15"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/817.402/versions/1866/show_as_json"
+version: "2024-07-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/817.402/versions/1867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14051"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Weinverordnung
 
-Vom 03.11.2009 (Stand 15.09.2019)
+Vom 03.11.2009 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -121,7 +121,7 @@ beschliesst:
 
 <sup>1</sup> Zur Bereitung von Weinen mit kontrollierter Ursprungsbezeichnung erlaubt sind die im Anhang 9 der Verordnung des EDI über Getränke aufgelisteten önologischen Verfahren und Behandlungen.
 
-<sup>2</sup> Die Süssung von Weinen mit kontrollierter Ursprungsbezeichnung ist zugelassen, wenn die Bedingungen nach Anlage 11 zu Anhang 9 der Verordnung des EDI über Getränke erfüllt sind. \*
+<sup>2</sup> Die Süssung von Weinen mit kontrollierter Ursprungsbezeichnung ist zugelassen, wenn die Bedingungen nach Anhang 9 der Verordnung des EDI über Getränke erfüllt sind. \*
 
 ###### § 16a \* Grenzwerte flüchtiger Säure
 
@@ -137,7 +137,7 @@ beschliesst:
 
 ###### § 16b \* Anreicherungsgrenze
 
-<sup>1</sup> Der natürliche Alkoholgehalt von Weinen mit kontrollierter Ursprungsbezeichnung darf im Anreicherungsverfahren um maximal 2.5 Volumenprozent auf maximal 15 Volumenprozent erhöht werden.
+<sup>1</sup> Der natürliche Alkoholgehalt von Weinen mit kontrollierter Ursprungsbezeichnung darf im Anreicherungsverfahren um maximal 1.5 Volumenprozent auf maximal 15 Volumenprozent erhöht werden. \*
 
 ###### § 17 Analyse und sensorische Prüfung
 
@@ -327,6 +327,8 @@ Abl. 2009, S. 1631
 | 11.07.2017 | 01.08.2017 | § 28 | totalrevidiert | Abl. 2017, S. 1139 |
 | 11.07.2017 | 01.08.2017 | § A1-1 | totalrevidiert | Abl. 2017, S. 1139 |
 | 10.09.2019 | 15.09.2019 | § 16 Abs. 2 | eingefügt | Abl. 2019, S. 1531 |
+| 18.06.2024 | 01.07.2024 | § 16 Abs. 2 | geändert | Abl. 21.06.2024, S. 13 |
+| 18.06.2024 | 01.07.2024 | § 16b Abs. 1 | geändert | Abl. 21.06.2024, S. 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -349,8 +351,10 @@ Abl. 2009, S. 1631
 | § 15 Abs. 1 | 26.08.2014 | 01.09.2014 | geändert | Abl. 2014, S. 1255 |
 | § 16 | 11.07.2017 | 01.08.2017 | totalrevidiert | Abl. 2017, S. 1139 |
 | § 16 Abs. 2 | 10.09.2019 | 15.09.2019 | eingefügt | Abl. 2019, S. 1531 |
+| § 16 Abs. 2 | 18.06.2024 | 01.07.2024 | geändert | Abl. 21.06.2024, S. 13 |
 | § 16a | 26.08.2014 | 01.09.2014 | eingefügt | Abl. 2014, S. 1255 |
 | § 16b | 26.08.2014 | 01.09.2014 | eingefügt | Abl. 2014, S. 1255 |
+| § 16b Abs. 1 | 18.06.2024 | 01.07.2024 | geändert | Abl. 21.06.2024, S. 13 |
 | § 17 Abs. 1 | 26.08.2014 | 01.09.2014 | geändert | Abl. 2014, S. 1255 |
 | § 17 Abs. 3 | 26.08.2014 | 01.09.2014 | geändert | Abl. 2014, S. 1255 |
 | § 17 Abs. 4 | 26.08.2014 | 01.09.2014 | geändert | Abl. 2014, S. 1255 |
