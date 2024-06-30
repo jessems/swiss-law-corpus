@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/3033/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/3563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (GPR)
 
-Vom 10.03.1992 (Stand 01.01.2022)
+Vom 10.03.1992 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 ###### § 6 Wahlfähigkeitsausweis, Stimmrechtsbescheinigung
 
-<sup>1</sup> Die Gemeinden haben die erforderlichen Wahlfähigkeitsausweise und die Stimmrechtsbescheinigungen kostenlos auszustellen.
+<sup>1</sup> Die Gemeinden haben die erforderlichen Wahlfähigkeitsausweise und die Stimmrechtsbescheinigungen unentgeltlich auszustellen. \*
 
 ## 1.3. Wahl- und Abstimmungsorganisation
 
@@ -662,7 +662,7 @@ beschliesst:
 
 ###### § 65 Stimmrechtsbeschwerde
 
-<sup>1</sup> Mit der Stimmrechtsbeschwerde kann die Verletzung des Stimmrechts gemäss §§ 3–5, 7, 17, 44, 45 und 62f geltend gemacht werden. \*
+<sup>1</sup> Mit der Stimmrechtsbeschwerde kann die Verletzung des Stimmrechts gemäss den §§ 3–5, 7, 17, 44, 45 und 62f geltend gemacht werden. \*
 
 ###### § 66 Wahl- und Abstimmungsbeschwerde
 
@@ -894,6 +894,8 @@ Bd. 14 S. 169
 | 17.09.2019 | 01.04.2020 | § 36 Abs. 3 | eingefügt | 2020/1-04 |
 | 10.12.2019 | 01.01.2022 | § 13 Abs. 1, lit. 3., a) | geändert | 2021/12-03 |
 | 10.12.2019 | 01.01.2022 | § 27 Abs. 1, lit. 4., b) | aufgehoben | 2021/12-03 |
+| 19.09.2023 | 01.07.2024 | § 6 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 65 Abs. 1 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -902,6 +904,7 @@ Bd. 14 S. 169
 | Erlass | 10.03.1992 | 01.01.1993 | Erstfassung | Bd. 14 S. 169 |
 | § 1 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 3 Abs. 3 | 28.08.2018 | 01.07.2019 | eingefügt | 2019/3-03 |
+| § 6 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 9 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 Abs. 1 | 15.01.2013 | 01.06.2013 | geändert | 2013/2-02 |
 | § 9 Abs. 1<sup>bis</sup> | 15.01.2013 | 01.06.2013 | eingefügt | 2013/2-02 |
@@ -1011,6 +1014,7 @@ Bd. 14 S. 169
 | § 63 Abs. 2 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 64 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 65 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
+| § 65 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 68 | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
 | § 71 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 354 |
 | § 73 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
