@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://zh.odat.ch/cc/351-109.html"
+version: "2024-07-01"
+source: "https://zh.odat.ch/cc/351-125.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -151,17 +151,17 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 ###### § 15 Informations- und Mitteilungspflichten
 
-<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, so teilt die Polizei bei häuslicher Gewalt die angeordneten Schutzmassnahmen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) mit. Bei Stalking erfolgt nur eine Mitteilung, wenn das Kindeswohl gefährdet erscheint.[^3]
+<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, übermittelt die Polizei bei häuslicher Gewalt die Verfügung, mit der Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) und einer spezialisierten Beratungsstelle für mitbetroffene Minderjährige. Bei Stalking wird die Verfügung an die KESB übermittelt, wenn das Kindeswohl gefährdet erscheint.[^9]
 
 <sup>2</sup> Die Polizei informiert die gefährdete und die gefährdende Person über das weitere Verfahren und die spezialisierten Beratungsstellen. Sie übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen je einer Beratungsstelle für gefährdete und gefährdende Personen.
 
 <sup>3</sup> Die polizeilichen und haftrichterlichen Akten werden der KESB und den Organen der Zivilrechtspflege auf Anfrage zugestellt.
 
-###### § 16 Beratungsstellen
+###### § 16[^9] Beratungsstellen
 
-<sup>1</sup> Der Kanton bezeichnet spezialisierte Beratungsstellen für gefährdende und gefährdete Personen und unterstützt die Tätigkeit dieser Organisationen.
+<sup>1</sup> Der Kanton bezeichnet spezialisierte Beratungsstellen für gefährdete und gefährdende Personen sowie für mitbetroffene Minderjährige und unterstützt die Tätigkeit dieser Organisationen.
 
-<sup>2</sup> Nach Erhalt einer Verfügung gemäss § 15 Abs. 2 nehmen die Beratungsstellen mit den gefährdeten und den gefährdenden Personen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.[^3]
+<sup>2</sup> Nach Erhalt einer Verfügung gemäss § 15 Abs. 1 und 2 nehmen die Beratungsstellen mit den gefährdeten und den gefährdenden Personen sowie den mitbetroffenen Minderjährigen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.
 
 ###### § 17 Interventionsstelle
 
@@ -183,7 +183,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 Das
 
-Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^9]
+Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^10]
 
 [^1]: OS 61, 445. Inkrafttreten: 1. April 2007.
 [^2]: ABl 2005, 762.
@@ -193,5 +193,6 @@ Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^9]
 [^6]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^7]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^8]: SR 312.0.
-[^9]: Text siehe OS 61, 445.
-[^10]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^9]: Fassung gemäss G vom 3. Juli 2023 (OS 79, 47; ABl 2022-11-25). In Kraft seit 1. Juli 2024.
+[^10]: Text siehe OS 61, 445.
+[^11]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
