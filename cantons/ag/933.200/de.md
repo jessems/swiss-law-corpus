@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.200/versions/1763/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.200/versions/3470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1424"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender S
 
 (Jagdgesetz des Kantons Aargau, AJSG)
 
-Vom 24.02.2009 (Stand 01.08.2013)
+Vom 24.02.2009 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -147,7 +147,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt die Anerkennung ausserkantonaler Jagdpässe.
 
-<sup>4</sup> Er legt die Gebühren durch Verordnung fest. An Mitglieder von Jagdgesellschaften sowie Jagdaufseherinnen und Jagdaufseher wird der Jagdpass gebührenfrei abgegeben. Für ausserkantonale Jagdgäste kann die Gebühr höher angesetzt werden.
+<sup>4</sup> Der Regierungsrat kann die Gebühren der Jagdpässe für ausserkantonale Jagdgäste höher festsetzen als für aargauische Jagdgäste. An Mitglieder von Jagdgesellschaften sowie Jagdaufseherinnen und Jagdaufseher wird der Jagdpass unentgeltlich abgegeben. \*
 
 ###### § 12 Jagdgäste
 
@@ -401,6 +401,7 @@ i.V. Ommerli
 | 24.02.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 221 |
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 2, lit. a) | geändert | 2012/6-03 |
 | 05.06.2012 | 01.08.2013 | § 28 Abs. 2 | geändert | 2013/1-09 |
+| 19.09.2023 | 01.07.2024 | § 11 Abs. 4 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -408,6 +409,7 @@ i.V. Ommerli
 |---|---|---|---|---|
 | Erlass | 24.02.2009 | 01.01.2010 | Erstfassung | 2009 S. 221 |
 | § 8 Abs. 2, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 11 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 28 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 
 [^1]: SR 922.0
