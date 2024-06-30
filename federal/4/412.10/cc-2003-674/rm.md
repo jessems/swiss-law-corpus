@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Lescha federala dals 13 da december 2002 davart la furmaziun professiunala (LFPr)"
 short: "LFPr"
 lang: "rm"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/rm/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-rm-xml-12.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/rm/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la furmaziun professiunala
 
 (LFPr)
 
-dals 13 da december 2002 (versiun dal 1. d’avrigl 2022)
+dals 13 da december 2002 (versiun dal 1. da fanadur 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -800,13 +800,19 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
 <sup>4</sup> La participaziun als custs tras la Confederaziun vegn augmentada entaifer quatter onns progressivamain sin quella part ch’è fixada en l’artitgel 59 alinea 2.
 
+###### Art. 73a[^34] Disposiziuns transitoricas da la midada dals 16 da december 2022 (renconuschientscha da diploms chantunals ed interchantunals emess tenor il dretg vegl)
+
+<sup>1</sup> La Confederaziun è cumpetenta per renconuscher diploms chantunals ed interchantunals emess tenor il dretg vegl en secturs da la furmaziun professiunala ch’èn, tenor questa lescha, en la cumpetenza federala.
+
+<sup>2</sup> Il Cussegl federal po delegar questa incumbensa a terzas persunas. Quellas pon incassar taxas per lur prestaziuns. Il Cussegl federal regla las taxas.
+
 ###### Art. 74 Referendum ed entrada en vigur
 
 <sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2004[^34]
+Data da l’entrada en vigur: 1. da schaner 2004[^35]
 
 Agiunta
 
@@ -818,14 +824,14 @@ I
 
 Ils suandants decrets vegnan abolids:
 
-- 1. Lescha federala dals 19 d’avrigl 1978[^35] davart la furmaziun professiunala;
-- 2. Lescha federala dals 19 da zercladur 1992[^36] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala.
+- 1. Lescha federala dals 19 d’avrigl 1978[^36] davart la furmaziun professiunala;
+- 2. Lescha federala dals 19 da zercladur 1992[^37] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala.
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-…[^37]
+…[^38]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -860,7 +866,8 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^31]: Versiun tenor l’art. 13 da la LF dals 25 da sett. 2020 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, en vigur dapi il 1. d’avrigl 2022 (AS 2022 164; BBl 2019 8327).
 [^32]: Versiun tenor l’art. 13 da la LF dals 25 da sett. 2020 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, en vigur dapi il 1. d’avrigl 2022 (AS 2022 164; BBl 2019 8327).
 [^33]: Versiun tenor la cifra I 6.2 da l’O dals 9 da nov. 2011 (examinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2012 (AS 2011 5227).
-[^34]: COCF dals 19 da nov. 2003.
-[^35]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2]
-[^36]: [AS 1992 1973]
-[^37]: Las midadas pon vegnir consultadas en il AS 2003 4557.
+[^34]: Integrà tras la cifra 3 da l’agiunta da la LF dals 16 da dec. 2022 davart la promoziun da la scolaziun en il sectur da la tgira, en vigur dapi il 1. da fan. 2024 (AS 2024 212; BBl 2022 1498).
+[^35]: COCF dals 19 da nov. 2003.
+[^36]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2]
+[^37]: [AS 1992 1973]
+[^38]: Las midadas pon vegnir consultadas en il AS 2003 4557.

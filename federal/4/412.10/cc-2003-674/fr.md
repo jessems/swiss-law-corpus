@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-fr-xml-12.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la formation professionnelle
 
 (LFPr)
 
-du 13 décembre 2002 (État le 1<sup>er</sup> avril 2022)
+du 13 décembre 2002 (État le 1<sup>er</sup> juillet 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -798,32 +798,19 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>4</sup> La participation de la Confédération aux coûts de la formation professionnelle sera adaptée progressivement en vue d’atteindre, dans un délai de quatre ans, la part définie à l’art. 59, al. 2.
 
+###### Art. 73a[^36] Dispositions transitoires relatives à la modification du 16 décembre 2022 (Reconnaissance de diplômes cantonaux et intercantonaux délivrés selon l’ancien droit)
+
+<sup>1</sup> La Confédération a la compétence de reconnaître des diplômes cantonaux et intercantonaux délivrés selon l’ancien droit et obtenus dans un domaine de la formation professionnelle qui relève de la compétence de la Confédération conformément à la présente loi.
+
+<sup>2</sup> Le Conseil fédéral peut déléguer cette tâche à des tiers. Ces derniers peuvent percevoir des émoluments pour leurs prestations. Le Conseil fédéral règle les émoluments.
+
 ###### Art. 74 Référendum et entrée en vigueur
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^36]
-
-Annexe
-
-(art. 72)
-
-# Abrogation et modification du droit en vigueur
-
-I
-
-Sont abrogées:
-
-- 1. la loi fédérale du 19 avril 1978 sur la formation professionnelle[^37]
-- 2. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social[^38]
-
-II
-
-Les actes mentionnés ci-après sont modifiés comme suit:
-
-…[^39]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^37]
 
 [^1]: RS 101
 [^2]: FF 2000 5256
@@ -860,7 +847,5 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^33]: Nouvelle teneur selon l’art. 13 de la LF du 25 sept. 2020 sur la coopération et la mobilité internationales en matière de formation, en vigueur depuis le 1er avr. 2022 (RO 2022 164; FF 2019 7875).
 [^34]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 [^35]: Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^36]: ACF du 19 nov. 2003
-[^37]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 app. ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
-[^38]: [RO 1992 1973]
-[^39]: Les mod. peuvent être consultées au RO 2003 4557.
+[^36]: Introduit par l’annexe ch. 3 de la LF du 16 déc. 2022 relative à l’encouragement de la formation dans le domaine des soins infirmiers, en vigueur depuis le 1er juil. 2024 (RO 2024 212; FF 2022 1498).
+[^37]: ACF du 19 nov. 2003
