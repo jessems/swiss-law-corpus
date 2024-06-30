@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/4837/show_as_json"
+version: "2024-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/5466/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalgesetz
 
 (SpiG)
 
-Vom 12.05.2004 (Stand 01.09.2019)
+Vom 12.05.2004 (Stand 01.07.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -107,9 +107,14 @@ beschliesst:
 
 ###### § 3<sup>quinquies</sup>\* Aus- und Weiterbildung
 
-<sup>1</sup> Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem Standort sind verpflichtet, sich angemessen an der Aus- und Weiterbildung der nicht-universitären Gesundheitsberufe zu beteiligen.
+<sup>1</sup> Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem Standort sind verpflichtet, sich angemessen an der Aus- und Weiterbildung der nicht-universitären Gesundheitsberufe zu beteiligen. Der Regierungsrat kann beschliessen, dass der Vollzug der Aus- und Weiterbildungsverpflichtung für die Jahre 2024 und 2025 ganz oder teilweise ausgesetzt wird oder in bestimmten Bereichen von den rechtlichen Vorgaben betreffend die Aus- und Weiterbildungsverpflichtung abgewichen werden darf.\*
 
-<sup>2</sup> Der Umfang der Aus- und Weiterbildungsverpflichtung wird unter Berücksichtigung der Grösse und des Angebots des Betriebes, der Kosten der Aus- und Weiterbildungen sowie im Verhältnis zum Bedarf festgelegt.
+<sup>2</sup> Der Umfang der Aus- und Weiterbildungsverpflichtung wird insbesondere unter Berücksichtigung der Grösse und des Angebots des Betriebs sowie im Verhältnis zum Bedarf festgelegt.\*
+
+<sup>2<sup>bis</sup></sup> Wer Leistungen im Bereich der Aus- und Weiterbildung von nicht-universitären Gesundheitsberufen erbringt, muss ein Ausbildungskonzept erstellen. Das Konzept:\*
+
+- a) führt insbesondere den Rahmen, in dem die Aus- und Weiterbildung stattfindet, die Ziele und die Schwerpunkte der Aus- und Weiterbildung sowie die Anzahl der zur Verfügung stehenden Aus- und Weiterbildungsplätze auf;
+- b) weist allfällige Abweichungen vom gemäss Absatz 2 festgelegten Umfang der Aus- und Weiterbildungsverpflichtung aus.
 
 <sup>3</sup> Gesundheitlich beeinträchtigten Personen sind bei Möglichkeit zweckmässige Aus- und Weiterbildungsplätze anzubieten. Die Spitäler streben diesbezüglich eine enge Zusammenarbeit mit den zuständigen IV-Stellen an.
 
@@ -117,11 +122,21 @@ beschliesst:
 
 ###### § 3<sup>sexies</sup>\* Vollzug und Vollstreckung der Aus- und Weiterbildung
 
-<sup>1</sup> Der Regierungsrat kann den Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung an Fachorganisationen oder Branchenverbände delegieren. Er schliesst mit diesen eine Leistungsvereinbarung ab, welche die Pflichten und die Berichterstattung regelt.
+<sup>1</sup> Der Regierungsrat kann den Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung sowie zur Festlegung von Ausgleichszahlungen an Fachorganisationen oder Branchenverbände delegieren. Er schliesst mit diesen eine Leistungsvereinbarung ab, welche die Pflichten und die Berichterstattung regelt.\*
 
 <sup>2</sup> Gegen die Verfügungen von Fachorganisationen oder Branchenverbänden gemäss Absatz 1 kann innert 10 Tagen beim Departement Beschwerde geführt werden.
 
-<sup>3</sup> Bei Nichterfüllen der Aus- und Weiterbildungsverpflichtung ordnet das Departement die Ersatzvornahme an. Es kauft die entsprechenden Leistungen ein. Der säumige Betrieb hat die entstandenen Kosten (eingekaufte Leistungen zuzüglich Verwaltungsaufwand) zu tragen.
+<sup>3</sup> Erfüllt ein Spital die festgelegte Aus- und Weiterbildungsleistung nicht, hat es eine Ausgleichszahlung an den vom Departement oder von der gemäss Absatz 1 mit dem Vollzug der Aus- und Weiterbildungsverpflichtung betrauten Stelle geführten, zweckgebundenen Ausgleichsfonds für den Bonus-Malus-Ausgleich zu bezahlen.\*
+
+<sup>4</sup> Die Höhe der Ausgleichszahlung beträgt höchstens 300 Prozent der durchschnittlichen Kosten der nicht geleisteten Aus- oder Weiterbildung. Der Regierungsrat kann in einer Verordnung vorsehen, dass die Pflicht zur Leistung einer Ausgleichszahlung entfällt, wenn die Differenz zwischen festgelegter und erbrachter Aus- und Weiterbildungsleistung einen Toleranzwert von höchstens 10 Prozent nicht überschreitet.\*
+
+<sup>5</sup> Übertrifft ein Spital die festgelegte Aus- und Weiterbildungsleistung, erhält es einen Beitrag aus dem Ausgleichsfonds.\*
+
+<sup>6</sup> Überschüsse im Ausgleichsfonds können für die Finanzierung von Massnahmen und Projekten zugunsten der nicht-universitären Gesundheitsberufe im Kanton Solothurn eingesetzt werden.\*
+
+###### § 3<sup>septies</sup>\* Pflegefachpersonen der Tertiärstufe
+
+<sup>1</sup> Die Förderung der Ausbildung in Bezug auf den Bildungsgang Pflege an einer höheren Fachschule (HF) und den Bachelorstudiengang in Pflege an einer Fachhochschule (FH) richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (EG Ausbildungsfördergesetz Pflege) vom 15. Mai 2024[^4].
 
 ###### § 4\* …
 
@@ -135,7 +150,7 @@ beschliesst:
 
 ###### § 5<sup>bis</sup>\* Beiträge an Hospitalisationen in einem nicht auf der Spitalliste aufgeführten Spital\*
 
-<sup>1</sup> Das Departement entscheidet über Gutsprache- und Beitragsgesuche gemäss Artikel 41 Absatz 3 KVG[^4] zugunsten versicherter Personen, die aus medizinischen Gründen in einem nicht auf der Spitalliste aufgeführten Spital oder Geburtshaus hospitalisiert werden müssen.\*
+<sup>1</sup> Das Departement entscheidet über Gutsprache- und Beitragsgesuche gemäss Artikel 41 Absatz 3 KVG[^5] zugunsten versicherter Personen, die aus medizinischen Gründen in einem nicht auf der Spitalliste aufgeführten Spital oder Geburtshaus hospitalisiert werden müssen.\*
 
 <sup>2</sup> …\*
 
@@ -145,7 +160,7 @@ beschliesst:
 
 ###### § 5<sup>quater</sup>\* Kantonsanteil und Referenztarife
 
-<sup>1</sup> Der Regierungsrat setzt den für alle Kantonseinwohner und Kantonseinwohnerinnen geltenden Kantonsanteil gemäss Artikel 49a KVG[^5] fest.
+<sup>1</sup> Der Regierungsrat setzt den für alle Kantonseinwohner und Kantonseinwohnerinnen geltenden Kantonsanteil gemäss Artikel 49a KVG[^6] fest.
 
 <sup>2</sup> Der Regierungsrat bestimmt die Listenspitäler, deren Tarife für die anteilsmässige Abgeltung durch den Kanton massgebend sind, wenn versicherte Personen nicht aus medizinischen Gründen in einem auf der Spitalliste des Standortkantons aufgeführten Spital hospitalisiert werden (Referenztarife).
 
@@ -171,8 +186,8 @@ beschliesst:
 - b) die Überprüfung der Einhaltung der gesetzlichen Voraussetzungen für die Erteilung des Leistungsauftrags sowie der mit der Leistungsvereinbarung verbundenen Auflagen und Bedingungen;
 - c) die Überprüfung der Qualität und der Leistungskosten im Rahmen von Vergleichen;
 - d) die Rechnungskontrolle im Zusammenhang mit Referenz- und Standorttarifen;
-- e) die Prüfung des Kantonsanteils gemäss Art. 49a Absatz 1 KVG[^6];
-- f) die Ausübung des Rückgriffsrechts des Kantons gemäss Artikel 79a KVG[^7].
+- e) die Prüfung des Kantonsanteils gemäss Art. 49a Absatz 1 KVG[^7];
+- f) die Ausübung des Rückgriffsrechts des Kantons gemäss Artikel 79a KVG[^8].
 
 <sup>2</sup> Patientenbezogene Daten, wie insbesondere Name, Alter, Geschlecht, Wohnort, AHV-Nummer sowie Art und Umfang der bezogenen medizinischen Leistung, sind von den Spitälern vorgängig zu anonymisieren, sofern sie vom Departement nicht für die Rechnungskontrolle, die Prüfung des Kantonsanteils oder die Kodierrevision verwendet werden.
 
@@ -268,7 +283,7 @@ beschliesst:
 
 ###### § 19<sup>bis</sup>\* Haftung; Grundsatz
 
-<sup>1</sup> Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter (Verantwortlichkeitsgesetz) vom 26. Juni 1966[^8].
+<sup>1</sup> Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter (Verantwortlichkeitsgesetz) vom 26. Juni 1966[^9].
 
 ###### § 19<sup>ter</sup>\* Einreichung und Behandlung des Schadenersatzbegehrens
 
@@ -280,9 +295,9 @@ beschliesst:
 
 ###### § 19<sup>quater</sup>\* Weitere Verfahrensbestimmungen
 
-<sup>1</sup> Im Verfahren vor der Staatskanzlei und dem Verwaltungsgericht können Verfahrens- und Gerichtskosten auferlegt und Parteientschädigungen zugesprochen werden, wofür § 76<sup>bis</sup> und § 77 Satz 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^9] sinngemäss anwendbar sind und der Gebührentarif (GT) vom 8. März 2016[^10] massgebend ist. Der Aktiengesellschaft wird in der Regel keine Parteientschädigung zugesprochen.\*
+<sup>1</sup> Im Verfahren vor der Staatskanzlei und dem Verwaltungsgericht können Verfahrens- und Gerichtskosten auferlegt und Parteientschädigungen zugesprochen werden, wofür § 76<sup>bis</sup> und § 77 Satz 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^10] sinngemäss anwendbar sind und der Gebührentarif (GT) vom 8. März 2016[^11] massgebend ist. Der Aktiengesellschaft wird in der Regel keine Parteientschädigung zugesprochen.\*
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^11]. Danach richtet sich auch der Zugang zu amtlichen Dokumenten im hängigen und abgeschlossenen Haftungsverfahren.\*
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^12]. Danach richtet sich auch der Zugang zu amtlichen Dokumenten im hängigen und abgeschlossenen Haftungsverfahren.\*
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -306,9 +321,13 @@ beschliesst:
 
 <sup>1</sup> Auf alle zum Zeitpunkt des Inkrafttretens von §§ 19<sup>bis</sup>-19<sup>quater</sup> bei der Staatskanzlei hängigen Verfahren medizinischer Staatshaftung ist das neue Recht anwendbar, mit Ausnahme des Vorverfahrens gemäss § 19<sup>ter</sup> Absatz 1. Ist die Verwirkung nach dem bisherigen Recht bereits eingetreten, so ist sie weiterhin beachtlich.
 
+###### § 22<sup>ter</sup>\* Befristete Bestimmungen
+
+<sup>1</sup> Die §§ 3<sup>quinquies</sup> Absatz 1 Satz 2 und 3<sup>septies</sup> gelten bis zum Ausserkrafttreten des EG Ausbildungsfördergesetz Pflege[^13].
+
 ###### § 23 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Spitalvorlage IV vom 26. Mai 1963[^12] und die Spitalvorlage VI vom 23. Juni 1974[^13] sind aufgehoben.
+<sup>1</sup> Die Spitalvorlage IV vom 26. Mai 1963[^14] und die Spitalvorlage VI vom 23. Juni 1974[^15] sind aufgehoben.
 
 <sup>2</sup> Die unter dem bisherigen Recht zulasten des Fonds der Spezialfinanzierung Spitalbauten bewilligten Verpflichtungskredite und die entsprechenden Beschlüsse behalten ihre Gültigkeit. Der Aufwand wird ab Inkrafttreten des Gesetzes der allgemeinen Staatsrechnung belastet.
 
@@ -423,6 +442,16 @@ GS 99, 127
 | 19.12.2018 | 01.09.2019 | § 5<sup>bis</sup> Abs. 1 | geändert | GS 2018, 34 |
 | 19.12.2018 | 01.09.2019 | § 5<sup>quinquies</sup> | eingefügt | GS 2018, 34 |
 | 19.12.2018 | 01.09.2019 | § 5<sup>sexies</sup> | eingefügt | GS 2018, 34 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>quinquies</sup> Abs. 1 | geändert | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>quinquies</sup> Abs. 2 | geändert | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>quinquies</sup> Abs. 2<sup>bis</sup> | eingefügt | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>sexies</sup> Abs. 1 | geändert | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>sexies</sup> Abs. 3 | geändert | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>sexies</sup> Abs. 4 | eingefügt | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>sexies</sup> Abs. 5 | eingefügt | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>sexies</sup> Abs. 6 | eingefügt | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 3<sup>septies</sup> | eingefügt | GS 2024, 13 |
+| 15.05.2024 | 01.07.2024 | § 22<sup>ter</sup> | eingefügt | GS 2024, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -460,7 +489,16 @@ GS 99, 127
 | § 3<sup>ter</sup> Abs. 3 | 19.12.2018 | 01.09.2019 | aufgehoben | GS 2018, 34 |
 | § 3<sup>quater</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
 | § 3<sup>quinquies</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
+| § 3<sup>quinquies</sup> Abs. 1 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
+| § 3<sup>quinquies</sup> Abs. 2 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
+| § 3<sup>quinquies</sup> Abs. 2<sup>bis</sup> | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 3<sup>sexies</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
+| § 3<sup>sexies</sup> Abs. 1 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
+| § 3<sup>sexies</sup> Abs. 3 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
+| § 3<sup>sexies</sup> Abs. 4 | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
+| § 3<sup>sexies</sup> Abs. 5 | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
+| § 3<sup>sexies</sup> Abs. 6 | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
+| § 3<sup>septies</sup> | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 4 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
 | § 5 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
 | § 5 Abs. 1 | 19.12.2018 | 01.09.2019 | geändert | GS 2018, 34 |
@@ -513,17 +551,20 @@ GS 99, 127
 | § 19<sup>quater</sup> Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 19<sup>quater</sup> Abs. 2 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 22<sup>bis</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
+| § 22<sup>ter</sup> | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 
 [^1]: BGS 111.11.
 [^2]: SR 832.10.
 [^3]: SR 832.10.
-[^4]: SR 832.10.
+[^4]: BGS 811.17.
 [^5]: SR 832.10.
 [^6]: SR 832.10.
 [^7]: SR 832.10.
-[^8]: BGS 124.21.
-[^9]: BGS 124.11.
-[^10]: BGS 615.11.
-[^11]: BGS 124.11.
-[^12]: GS 82, 406 (BGS 817.12).
-[^13]: GS 86, 398 (BGS 817.11).
+[^8]: SR 832.10.
+[^9]: BGS 124.21.
+[^10]: BGS 124.11.
+[^11]: BGS 615.11.
+[^12]: BGS 124.11.
+[^13]: BGS 811.17.
+[^14]: GS 82, 406 (BGS 817.12).
+[^15]: GS 86, 398 (BGS 817.11).
