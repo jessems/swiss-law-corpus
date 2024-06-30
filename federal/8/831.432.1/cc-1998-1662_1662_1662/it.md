@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Ordinanza del 22 giugno 1998 sul «Fondo di garanzia LPP» (OFG)"
 short: "OFG"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20240101-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul «Fondo di garanzia LPP»
 
 (OFG)
 
-del 22 giugno 1998 (Stato 1° gennaio 2024)
+del 22 giugno 1998 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -94,13 +94,17 @@ Il fondo di garanzia è finanziato mediante i contributi annui degli istituti di
 
 ###### Art. 12a[^12] Finanziamento dell’Ufficio centrale del 2° pilastro
 
-<sup>1</sup> Il fondo di garanzia finanzia l’Ufficio centrale del 2° pilastro (art. 56 cpv. 1 lett. f LPP) mediante gli averi depositati su conti o polizze di libero passaggio secondo l’articolo 10 dell’ordinanza del 3 ottobre 1994[^13] sul libero passaggio e trasferiti nel fondo di garanzia secondo l’articolo 41 capoversi 3 e 4 LPP.
+<sup>1</sup> Il fondo di garanzia finanzia l’Ufficio centrale del 2° pilastro (art. 56 cpv. 1 lett. f e f<sup>bis</sup> LPP) mediante gli averi depositati su conti o polizze di libero passaggio secondo l’articolo 10 dell’ordinanza del 3 ottobre 1994[^13] sul libero passaggio e trasferiti nel fondo di garanzia secondo l’articolo 41 capoversi 3 e 4 LPP.[^14]
 
 <sup>2</sup> Se questi averi non sono sufficienti, il finanziamento avviene secondo l’articolo 12.
 
+###### Art. 12b[^15] Versamenti all’Ufficio centrale di compensazione dell’AVS
+
+Il fondo di garanzia versa ogni anno un contributo all’Ufficio centrale di compensazione dell’AVS a copertura delle spese che quest’ultimo deve sostenere per la ricerca di dati personali di beneficiari di rendita, la trasmissione di queste informazioni e l’utilizzo del suo sistema informatico a tal fine da parte dell’Ufficio centrale del 2° pilastro.
+
 ###### Art. 13 Investimento del patrimonio e contabilità
 
-Il patrimonio del fondo di garanzia è investito conformemente agli articoli 49 e seguenti dell’ordinanza del 18 aprile 1984[^14] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP2). Gli articoli 47 e 48 OPP2 sono applicabili alla contabilità e al rendiconto.
+Il patrimonio del fondo di garanzia è investito conformemente agli articoli 49 e seguenti dell’ordinanza del 18 aprile 1984[^16] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP2). Gli articoli 47 e 48 OPP2 sono applicabili alla contabilità e al rendiconto.
 
 ###### Art. 14 Sistema di contribuzione
 
@@ -110,23 +114,25 @@ Sono finanziati mediante contributi degli istituti di previdenza registrati:
 
 - a. le sovvenzioni per struttura d’età sfavorevole (art. 56 cpv. 1 lett. a LPP);
 - b. gli indennizzi all’istituto collettore per il controllo della riaffiliazione a un istituto di previdenza (art. 56 cpv. 1 lett. d LPP);
-- c. gli indennizzi alle casse di compensazione AVS (art. 56 cpv. 1 lett. h LPP).[^15]
+- c. gli indennizzi alle casse di compensazione AVS (art. 56 cpv. 1 lett. h LPP).[^17]
 
-<sup>1bis</sup> Le altre prestazioni (art. 56 cpv. 1 lett. b, c, d, e, f, g e i LPP) sono finanziate mediante contributi di tutti gli istituti di previdenza assoggettati alla LFLP.[^16]
+<sup>1bis</sup> Le altre prestazioni (art. 56 cpv. 1 lett. b, c, d, e, f, f<sup>bis</sup>, g e i LPP) sono finanziate mediante contributi di tutti gli istituti di previdenza assoggettati alla LFLP.[^18]
 
 <sup>2</sup> Le basi di calcolo dei contributi sono fissati per l’anno civile per il quale i contributi sono dovuti.
 
-###### Art. 15 Contributi per sovvenzioni e indennizzi[^17]
+###### Art. 15 Contributi per sovvenzioni e indennizzi[^19]
 
-<sup>1</sup> La base di calcolo dei contributi per sovvenzioni in caso di struttura d’età sfavorevole, per gli indennizzi all’istituto collettore per il controllo della riaffiliazione e per gli indennizzi alle casse di compensazione AVS è la somma dei salari coordinati di tutti gli assicurati secondo l’articolo 8 LPP tenuti a pagare contributi per le prestazioni di vecchiaia.[^18]
+<sup>1</sup> La base di calcolo dei contributi per sovvenzioni in caso di struttura d’età sfavorevole, per gli indennizzi all’istituto collettore per il controllo della riaffiliazione e per gli indennizzi alle casse di compensazione AVS è la somma dei salari coordinati di tutti gli assicurati secondo l’articolo 8 LPP tenuti a pagare contributi per le prestazioni di vecchiaia.[^20]
 
 <sup>2</sup> In caso d’entrata o d’uscita durante l’anno civile, il salario coordinato di un assicurato è calcolato *pro rata temporis*.
 
 ###### Art. 16 Contributi per prestazioni in caso d’insolvenza e per altre prestazioni
 
-<sup>1</sup> La base di calcolo dei contributi per prestazioni in caso d’insolvenza e per altre prestazioni è la somma
+<sup>1</sup>
 
-- a. delle prestazioni d’uscita regolamentari di tutti gli assicurati secondo l’articolo 2 LFLP[^19] calcolate al 31 dicembre e
+La base di calcolo dei contributi per prestazioni in caso d’insolvenza e per altre prestazioni è la somma:
+
+- a. delle prestazioni d’uscita regolamentari di tutti gli assicurati secondo l’articolo 2 LFLP[^21] calcolate al 31 dicembre e
 - b. delle rendite che risultano dal conto d’esercizio moltiplicate per dieci.
 
 <sup>2</sup> Se le prestazioni di uscita regolamentari non sono state calcolate al 31 dicembre, si utilizza l’ultimo valore calcolato secondo l’articolo 24 LFLP.
@@ -139,7 +145,7 @@ Gli istituti di previdenza registrati comunicano all’organo di direzione del f
 
 - a. la somma dei salari coordinati;
 - b. la somma degli accrediti di vecchiaia per un anno civile;
-- c. la somma delle prestazioni d’uscita regolamentari secondo l’articolo 2 LFLP[^20];
+- c. la somma delle prestazioni d’uscita regolamentari secondo l’articolo 2 LFLP[^22];
 - d. la somma delle rendite correnti secondo il conto d’esercizio.
 
 <sup>2</sup>
@@ -151,7 +157,7 @@ Gli istituti di previdenza che sono assoggettati alla LFLP ma non sono registrat
 
 <sup>3</sup> Le informazioni per l’anno civile devono essere notificate ogni anno entro il 30 giugno dell’anno civile successivo nella forma prescritta dall’organo di direzione.
 
-<sup>4</sup> L’ufficio di revisione dell’istituto di previdenza attesta l’esattezza e la completezza delle informazioni.[^21]
+<sup>4</sup> L’ufficio di revisione dell’istituto di previdenza attesta l’esattezza e la completezza delle informazioni.[^23]
 
 <sup>5</sup>
 
@@ -159,11 +165,11 @@ Per la determinazione delle aliquote di contribuzione, l’organo di direzione d
 
 - a. la quota degli averi di vecchiaia LPP rispetto alle prestazioni d’uscita;
 - b. il grado di copertura;
-- c. l’entità del tasso d’interesse tecnico.[^22]
+- c. l’entità del tasso d’interesse tecnico.[^24]
 
 ###### Art. 18 Aliquote di contribuzione
 
-<sup>1</sup> Il consiglio di fondazione determina ogni anno le aliquote di contribuzione e le sottopone per approvazione alla Commissione di alta vigilanza.[^23]
+<sup>1</sup> Il consiglio di fondazione determina ogni anno le aliquote di contribuzione e le sottopone per approvazione alla Commissione di alta vigilanza.[^25]
 
 <sup>2</sup> Esso comunica, entro il 31 ottobre, le aliquote di contribuzione per l’anno civile seguente agli istituti di previdenza.
 
@@ -189,7 +195,7 @@ Per la determinazione delle aliquote di contribuzione, l’organo di direzione d
 
 ###### Art. 21 Notifica e pagamento
 
-<sup>1</sup> Le domande di sovvenzioni per struttura d’età sfavorevole devono essere presentate entro il 30 giugno che segue l’anno civile determinante. L’ufficio di revisione dell’istituto di previdenza attesta l’esattezza e la completezza delle indicazioni.[^24]
+<sup>1</sup> Le domande di sovvenzioni per struttura d’età sfavorevole devono essere presentate entro il 30 giugno che segue l’anno civile determinante. L’ufficio di revisione dell’istituto di previdenza attesta l’esattezza e la completezza delle indicazioni.[^26]
 
 <sup>2</sup> L’organo di direzione del fondo di garanzia compensa le sovvenzioni con i contributi e versa l’eventuale saldo attivo.
 
@@ -205,7 +211,7 @@ Per la determinazione delle aliquote di contribuzione, l’organo di direzione d
 
 <sup>2</sup> Il datore di lavoro deve comunicare a tutti gli istituti di previdenza interessati che è affiliato a diversi istituti.
 
-<sup>3</sup> Gli istituti di previdenza comunicano al datore di lavoro la somma dei salari coordinati e gli accrediti di vecchiaia dei suoi lavoratori nella forma prescritta dall’organo di direzione del fondo di garanzia. L’ufficio di revisione dell’istituto di previdenza attesta l’esattezza e la completezza delle indicazioni.[^25]
+<sup>3</sup> Gli istituti di previdenza comunicano al datore di lavoro la somma dei salari coordinati e gli accrediti di vecchiaia dei suoi lavoratori nella forma prescritta dall’organo di direzione del fondo di garanzia. L’ufficio di revisione dell’istituto di previdenza attesta l’esattezza e la completezza delle indicazioni.[^27]
 
 <sup>4</sup> Se il personale di un datore di lavoro è affiliato a vari istituti di previdenza, la struttura d’età é determinata tenendo conto di tutto il personale.
 
@@ -228,7 +234,7 @@ Per la determinazione delle aliquote di contribuzione, l’organo di direzione d
 Il risanamento non è più possibile quando:
 
 - a. è stata aperta contro l’istituto di previdenza una procedura di liquidazione o di fallimento o una procedura analoga;
-- b.[^26] nel caso di un collettivo di assicurati, è stata aperta una procedura di fallimento o una procedura analoga nei confronti del datore di lavoro.
+- b.[^28] nel caso di un collettivo di assicurati, è stata aperta una procedura di fallimento o una procedura analoga nei confronti del datore di lavoro.
 
 <sup>3</sup> L’autorità di vigilanza informa l’organo di direzione del fondo di garanzia se contro un istituto di previdenza è stata aperta una procedura di liquidazione o di fallimento o una procedura analoga.
 
@@ -238,11 +244,11 @@ Il risanamento non è più possibile quando:
 
 <sup>2</sup> L’organo di direzione del fondo di garanzia stabilisce la forma di garanzia più appropriata nel singolo caso.
 
-<sup>3</sup> Il fondo di garanzia fornisce a favore dell’istituto divenuto insolvibile la garanzia a destinazione vincolata. L’amministrazione del fallimento o della liquidazione deve gestire le prestazioni di garanzia separatamente dalla massa fallimentare o in liquidazione. Se gli assicurati sono affiliati a un altro istituto di previdenza o a un istituto ai sensi dell’articolo 4 capoverso 1 LFLP[^27], l’amministrazione del fallimento o della liquidazione deve trasferire le prestazioni di garanzia al suddetto istituto.
+<sup>3</sup> Il fondo di garanzia fornisce a favore dell’istituto divenuto insolvibile la garanzia a destinazione vincolata. L’amministrazione del fallimento o della liquidazione deve gestire le prestazioni di garanzia separatamente dalla massa fallimentare o in liquidazione. Se gli assicurati sono affiliati a un altro istituto di previdenza o a un istituto ai sensi dell’articolo 4 capoverso 1 LFLP[^29], l’amministrazione del fallimento o della liquidazione deve trasferire le prestazioni di garanzia al suddetto istituto.
 
-<sup>4</sup> Il fondo di garanzia può riprendere i casi di prestazioni trattati da istituti di previdenza divenuti insolvibili. Il Consiglio di fondazione può emanare a questo proposito un regolamento che va sottoposto all’approvazione della Commissione di alta vigilanza.[^28]
+<sup>4</sup> Il fondo di garanzia può riprendere i casi di prestazioni trattati da istituti di previdenza divenuti insolvibili. Il Consiglio di fondazione può emanare a questo proposito un regolamento che va sottoposto all’approvazione della Commissione di alta vigilanza.[^30]
 
-###### Art. 26a[^29] Garanzia degli averi dimenticati
+###### Art. 26a[^31] Garanzia degli averi dimenticati
 
 Il Fondo di garanzia garantisce l’importo degli averi dimenticati lasciati presso istituti di previdenza liquidati soltanto se gli assicurati dimostrano l’esistenza dell’avere presso l’istituto di previdenza liquidato.
 
@@ -252,15 +258,15 @@ Il Fondo di garanzia garantisce l’importo degli averi dimenticati lasciati pre
 
 Sono abrogati:
 
-- a. l’ordinanza del 17 dicembre 1984[^30] istitutiva della fondazione «Fondo di garanzia LPP»;
-- b. l’ordinanza del 7 maggio 1986[^31] sull’amministrazione del fondo di garanzia LPP;
-- c. il regolamento del 23 giugno 1986[^32] dei contributi e delle prestazioni della Fondazione «Fondo di garanzia LPP».
+- a. l’ordinanza del 17 dicembre 1984[^32] istitutiva della fondazione «Fondo di garanzia LPP»;
+- b. l’ordinanza del 7 maggio 1986[^33] sull’amministrazione del fondo di garanzia LPP;
+- c. il regolamento del 23 giugno 1986[^34] dei contributi e delle prestazioni della Fondazione «Fondo di garanzia LPP».
 
 ###### Art. 28 Modifica del diritto vigente
 
-...[^33]
+...[^35]
 
-###### Art. 29[^34]
+###### Art. 29[^36]
 
 ###### Art. 30 Entrata in vigore
 
@@ -279,24 +285,26 @@ La presente ordinanza entra in vigore il 1° luglio 1998.
 [^11]: RS 831.42
 [^12]: Introdotto dall’all. n. 2 dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279, 4653).
 [^13]: RS 831.425
-[^14]: RS 831.441.1
-[^15]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^16]: Introdotto dall’all. n. 1 dell’O del 10 e 22 giu. 2011 (RU 2011 3435). Nuovo testo giusta l’all. n. 4 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^14]: Nuovo testo giusta l’all. n. 4 dell’O del 22 nov. 2023, in vigore dal 1° lug. 2024 (RU 2023 750).
+[^15]: Introdotto dall’all. n. 4 dell’O del 22 nov. 2023, in vigore dal 1° lug. 2024 (RU 2023 750).
+[^16]: RS 831.441.1
 [^17]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^18]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^19]: RS 831.42
-[^20]: RS 831.42
-[^21]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^22]: Introdotto dall’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^18]: Introdotto dall’all. n. 1 dell’O del 10 e 22 giu. 2011 (RU 2011 3435). Nuovo testo giusta l’all. n. 4 dell’O del 22 nov. 2023, in vigore dal 1° lug. 2024 (RU 2023 750).
+[^19]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^20]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^21]: RS 831.42
+[^22]: RS 831.42
 [^23]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^24]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^24]: Introdotto dall’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^25]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
 [^26]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^27]: RS 831.42
-[^28]: Introdotto dal n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^29]: Introdotto dal n. II dell’O del 19 apr. 1999 (RU 1999 1773).
-[^30]: [RU 1985 12]
-[^31]: [RU 1986 867; 1989 1900; 1996 2243 n. I 2.12, 3451]
-[^32]: [RU 1986 1703]
-[^33]: La mod. può essere consultata alla RU 1998 1662.
-[^34]: Abrogato dal n. IV 49 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^27]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^28]: Nuovo testo giusta l’all. n. 1 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^29]: RS 831.42
+[^30]: Introdotto dal n. 1 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^31]: Introdotto dal n. II dell’O del 19 apr. 1999, in vigore dal 1° mag. 1999 (RU 1999 1773).
+[^32]: [RU 1985 12]
+[^33]: [RU 1986 867; 1989 1900; 1996 2243 n. I 2.12, 3451]
+[^34]: [RU 1986 1703]
+[^35]: La mod. può essere consultata alla RU 1998 1662.
+[^36]: Abrogato dal n. IV 49 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
