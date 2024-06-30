@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/237634/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/248327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz
-Vom 9. Februar 1999 (Stand 1. Mai 2023)
+Vom 9. Februar 1999 (Stand 1. Juli 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -624,7 +624,7 @@ GS 37.289
 
 01.06.2011
 
-§ 5a Abs. 2, lit. c.
+§ 5a Abs. 2, Bst. c.
 
 eingefügt
 
@@ -634,7 +634,7 @@ GS 37.556
 
 01.06.2011
 
-§ 5a Abs. 2, lit. d.
+§ 5a Abs. 2, Bst. d.
 
 eingefügt
 
@@ -644,7 +644,7 @@ GS 37.556
 
 01.01.2013
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 geändert
 
@@ -784,7 +784,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -794,7 +794,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -804,7 +804,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -814,7 +814,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. d.
+§ 5 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -824,7 +824,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. e.
+§ 5 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -834,7 +834,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. f.
+§ 5 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -844,7 +844,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. g.
+§ 5 Abs. 1, Bst. g.
 
 eingefügt
 
@@ -854,7 +854,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. h.
+§ 5 Abs. 1, Bst. h.
 
 eingefügt
 
@@ -864,7 +864,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. i.
+§ 5 Abs. 1, Bst. i.
 
 eingefügt
 
@@ -874,7 +874,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. j.
+§ 5 Abs. 1, Bst. j.
 
 eingefügt
 
@@ -884,7 +884,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. k.
+§ 5 Abs. 1, Bst. k.
 
 eingefügt
 
@@ -894,7 +894,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. l.
+§ 5 Abs. 1, Bst. l.
 
 eingefügt
 
@@ -904,7 +904,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. m.
+§ 5 Abs. 1, Bst. m.
 
 eingefügt
 
@@ -914,7 +914,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. n.
+§ 5 Abs. 1, Bst. n.
 
 eingefügt
 
@@ -924,7 +924,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5 Abs. 1, lit. o.
+§ 5 Abs. 1, Bst. o.
 
 eingefügt
 
@@ -1003,7 +1003,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. a.
+§ 5a Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1013,7 +1013,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. b.
+§ 5a Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1023,7 +1023,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. c.
+§ 5a Abs. 1, Bst. c.
 
 eingefügt
 
@@ -1033,7 +1033,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. d.
+§ 5a Abs. 1, Bst. d.
 
 eingefügt
 
@@ -1043,7 +1043,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. e.
+§ 5a Abs. 1, Bst. e.
 
 eingefügt
 
@@ -1053,7 +1053,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. f.
+§ 5a Abs. 1, Bst. f.
 
 eingefügt
 
@@ -1063,7 +1063,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. g.
+§ 5a Abs. 1, Bst. g.
 
 eingefügt
 
@@ -1073,7 +1073,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. h.
+§ 5a Abs. 1, Bst. h.
 
 eingefügt
 
@@ -1083,7 +1083,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. i.
+§ 5a Abs. 1, Bst. i.
 
 eingefügt
 
@@ -1093,7 +1093,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 1, lit. j.
+§ 5a Abs. 1, Bst. j.
 
 eingefügt
 
@@ -1113,7 +1113,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 2, lit. a.
+§ 5a Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -1123,7 +1123,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 2, lit. b.
+§ 5a Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -1133,7 +1133,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 2, lit. c.
+§ 5a Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -1143,7 +1143,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 5a Abs. 2, lit. d.
+§ 5a Abs. 2, Bst. d.
 
 aufgehoben
 
@@ -1480,7 +1480,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 22 Abs. 1, lit. a.
+§ 22 Abs. 1, Bst. a.
 
 geändert
 
@@ -1600,7 +1600,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 29 Abs. 2, lit. a.
+§ 29 Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -1610,7 +1610,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 29 Abs. 2, lit. b.
+§ 29 Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -1620,7 +1620,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 29 Abs. 2, lit. c.
+§ 29 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -1630,7 +1630,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 29 Abs. 2, lit. d.
+§ 29 Abs. 2, Bst. d.
 
 aufgehoben
 
@@ -1730,7 +1730,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 34 Abs. 1, lit. a.
+§ 34 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -1740,7 +1740,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 34 Abs. 1, lit. b.
+§ 34 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -1750,7 +1750,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 34 Abs. 1, lit. c.
+§ 34 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -1760,7 +1760,7 @@ GS 2014.107
 
 01.01.2015
 
-§ 34 Abs. 1, lit. d.
+§ 34 Abs. 1, Bst. d.
 
 aufgehoben
 
@@ -1907,7 +1907,7 @@ GS 2014.107
 
 01.10.2015
 
-§ 6c Abs. 1, lit. 2a.
+§ 6c Abs. 1, Bst. 2a.
 
 eingefügt
 
@@ -2050,7 +2050,7 @@ GS 2022.036
 
 01.04.2022
 
-§ 22 Abs. 1, lit. a.
+§ 22 Abs. 1, Bst. a.
 
 geändert
 
@@ -2060,7 +2060,7 @@ GS 2022.036
 
 01.04.2022
 
-§ 22 Abs. 1, lit. b.
+§ 22 Abs. 1, Bst. b.
 
 geändert
 
@@ -2070,7 +2070,7 @@ GS 2022.036
 
 01.04.2022
 
-§ 22 Abs. 1, lit. c.
+§ 22 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -2145,6 +2145,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2023.026
+
+04.06.2024
+
+01.07.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.025
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2265,7 +2275,7 @@ geändert
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 28.10.2014
 
@@ -2275,7 +2285,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 28.10.2014
 
@@ -2285,7 +2295,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 28.10.2014
 
@@ -2295,7 +2305,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. d.
+§ 5 Abs. 1, Bst. d.
 
 28.10.2014
 
@@ -2305,7 +2315,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. e.
+§ 5 Abs. 1, Bst. e.
 
 28.10.2014
 
@@ -2315,7 +2325,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. f.
+§ 5 Abs. 1, Bst. f.
 
 28.10.2014
 
@@ -2325,7 +2335,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. g.
+§ 5 Abs. 1, Bst. g.
 
 28.10.2014
 
@@ -2335,7 +2345,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. h.
+§ 5 Abs. 1, Bst. h.
 
 28.10.2014
 
@@ -2345,7 +2355,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. i.
+§ 5 Abs. 1, Bst. i.
 
 28.10.2014
 
@@ -2355,7 +2365,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. j.
+§ 5 Abs. 1, Bst. j.
 
 28.10.2014
 
@@ -2365,7 +2375,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. k.
+§ 5 Abs. 1, Bst. k.
 
 28.10.2014
 
@@ -2375,7 +2385,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. l.
+§ 5 Abs. 1, Bst. l.
 
 28.10.2014
 
@@ -2385,7 +2395,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. m.
+§ 5 Abs. 1, Bst. m.
 
 28.10.2014
 
@@ -2395,7 +2405,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. n.
+§ 5 Abs. 1, Bst. n.
 
 28.10.2014
 
@@ -2405,7 +2415,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5 Abs. 1, lit. o.
+§ 5 Abs. 1, Bst. o.
 
 28.10.2014
 
@@ -2485,7 +2495,7 @@ geändert
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. a.
+§ 5a Abs. 1, Bst. a.
 
 28.10.2014
 
@@ -2495,7 +2505,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. b.
+§ 5a Abs. 1, Bst. b.
 
 28.10.2014
 
@@ -2505,7 +2515,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. c.
+§ 5a Abs. 1, Bst. c.
 
 28.10.2014
 
@@ -2515,7 +2525,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. d.
+§ 5a Abs. 1, Bst. d.
 
 28.10.2014
 
@@ -2525,7 +2535,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. e.
+§ 5a Abs. 1, Bst. e.
 
 28.10.2014
 
@@ -2535,7 +2545,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. f.
+§ 5a Abs. 1, Bst. f.
 
 28.10.2014
 
@@ -2562,7 +2572,7 @@ Wirkung
 
 Publiziert mit
 
-§ 5a Abs. 1, lit. g.
+§ 5a Abs. 1, Bst. g.
 
 28.10.2014
 
@@ -2572,7 +2582,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. h.
+§ 5a Abs. 1, Bst. h.
 
 28.10.2014
 
@@ -2582,7 +2592,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. i.
+§ 5a Abs. 1, Bst. i.
 
 28.10.2014
 
@@ -2592,7 +2602,7 @@ eingefügt
 
 GS 2014.107
 
-§ 5a Abs. 1, lit. j.
+§ 5a Abs. 1, Bst. j.
 
 28.10.2014
 
@@ -2612,7 +2622,7 @@ geändert
 
 GS 2014.107
 
-§ 5a Abs. 2, lit. a.
+§ 5a Abs. 2, Bst. a.
 
 28.10.2014
 
@@ -2622,7 +2632,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 5a Abs. 2, lit. b.
+§ 5a Abs. 2, Bst. b.
 
 28.10.2014
 
@@ -2632,7 +2642,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 5a Abs. 2, lit. c.
+§ 5a Abs. 2, Bst. c.
 
 31.05.2011
 
@@ -2642,7 +2652,7 @@ eingefügt
 
 GS 37.556
 
-§ 5a Abs. 2, lit. c.
+§ 5a Abs. 2, Bst. c.
 
 28.10.2014
 
@@ -2652,7 +2662,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 5a Abs. 2, lit. d.
+§ 5a Abs. 2, Bst. d.
 
 31.05.2011
 
@@ -2662,7 +2672,7 @@ eingefügt
 
 GS 37.556
 
-§ 5a Abs. 2, lit. d.
+§ 5a Abs. 2, Bst. d.
 
 28.10.2014
 
@@ -2762,7 +2772,7 @@ aufgehoben
 
 GS 2016.029
 
-§ 6c Abs. 1, lit. 2a.
+§ 6c Abs. 1, Bst. 2a.
 
 18.08.2015
 
@@ -3019,7 +3029,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 04.12.2012
 
@@ -3159,7 +3169,7 @@ geändert
 
 GS 2022.036
 
-§ 22 Abs. 1, lit. a.
+§ 22 Abs. 1, Bst. a.
 
 28.10.2014
 
@@ -3169,7 +3179,7 @@ geändert
 
 GS 2014.107
 
-§ 22 Abs. 1, lit. a.
+§ 22 Abs. 1, Bst. a.
 
 15.03.2022
 
@@ -3179,7 +3189,7 @@ geändert
 
 GS 2022.036
 
-§ 22 Abs. 1, lit. b.
+§ 22 Abs. 1, Bst. b.
 
 15.03.2022
 
@@ -3189,7 +3199,7 @@ geändert
 
 GS 2022.036
 
-§ 22 Abs. 1, lit. c.
+§ 22 Abs. 1, Bst. c.
 
 15.03.2022
 
@@ -3368,7 +3378,7 @@ geändert
 
 GS 2014.107
 
-§ 29 Abs. 2, lit. a.
+§ 29 Abs. 2, Bst. a.
 
 28.10.2014
 
@@ -3378,7 +3388,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 29 Abs. 2, lit. b.
+§ 29 Abs. 2, Bst. b.
 
 28.10.2014
 
@@ -3388,7 +3398,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 29 Abs. 2, lit. c.
+§ 29 Abs. 2, Bst. c.
 
 28.10.2014
 
@@ -3398,7 +3408,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 29 Abs. 2, lit. d.
+§ 29 Abs. 2, Bst. d.
 
 28.10.2014
 
@@ -3498,7 +3508,7 @@ geändert
 
 GS 2014.107
 
-§ 34 Abs. 1, lit. a.
+§ 34 Abs. 1, Bst. a.
 
 28.10.2014
 
@@ -3508,7 +3518,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 34 Abs. 1, lit. b.
+§ 34 Abs. 1, Bst. b.
 
 28.10.2014
 
@@ -3518,7 +3528,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 34 Abs. 1, lit. c.
+§ 34 Abs. 1, Bst. c.
 
 28.10.2014
 
@@ -3528,7 +3538,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 34 Abs. 1, lit. d.
+§ 34 Abs. 1, Bst. d.
 
 28.10.2014
 
@@ -3728,11 +3738,21 @@ Inhalt geändert
 
 GS 2023.026
 
+Anhang 1
+
+04.06.2024
+
+01.07.2024
+
+Inhalt geändert
+
+GS 2024.025
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
-SGS 700.11 - 01.05.2023
+SGS 700.11 - 01.07.2024
 Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
 § 7 Abs. 1 Bst. a Polizeigesetz
 § 7 Abs. 1 Bst. b Polizeigesetz
@@ -3931,7 +3951,7 @@ NEIN
 
 1/2
 
-SGS 700.11 - 01.05.2023
+SGS 700.11 - 01.07.2024
 Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
 § 7 Abs. 1 Bst. a Polizeigesetz
 § 7 Abs. 1 Bst. b Polizeigesetz
@@ -4009,7 +4029,7 @@ NEIN
 JA
 NEIN
 NEIN
-NEIN
+JA
 NEIN
 NEIN
 NEIN
