@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Reglement über die öffentlichen Gaststätten"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.11/versions/8602/show_as_json"
+version: "2024-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.11/versions/8603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die öffentlichen Gaststätten
 
 (ÖGR)
 
-vom 16.11.1992 (Fassung in Kraft getreten am 01.02.2022)
+vom 16.11.1992 (Fassung in Kraft getreten am 01.07.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -603,6 +603,12 @@ beschliesst:
 
 <sup>3</sup> Nach Gebrauch stellt er das Formular unverzüglich dem Oberamt zu; dieses sorgt dafür, dass jeder Betrieb die bewilligte Anzahl Stunden einhält.
 
+###### Art. 67a Benutzung der Räumlichkeiten
+
+<sup>1</sup> Ausserhalb der erlaubten Öffnungszeiten darf der Betriebsführer Speisen und Getränke nur an Personen abgeben, die in seinem Haushalt leben oder vertraglich für ihn arbeiten.
+
+Der Aufenthalt von Dritten in den Gasträumen ohne triftigen Grund, wie z. B. den Unterhalt der Einrichtungen, ist verboten.
+
 ###### Art. 68 …
 
 ###### Art. 69 Patent H – Öffnungsperiode und Betriebszeiten
@@ -945,6 +951,7 @@ BL/AGS 1992 f 470 / d 471
 | 29.06.2020 | Art. 3b | Titel geändert | 01.07.2020 | 2020_082 |
 | 29.06.2020 | Art. 3b Abs. 1 | geändert | 01.07.2020 | 2020_082 |
 | 08.04.2022 | Art. 44 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
+| 18.06.2024 | Art. 67a | eingefügt | 01.07.2024 | 2024_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1144,6 +1151,7 @@ BL/AGS 1992 f 470 / d 471
 | Art. 66 | geändert | 11.12.2012 | 01.01.2013 | 2012_124 |
 | Art. 67 | geändert | 02.12.1996 | 01.01.1997 | BL/AGS 1996 f 761 / d 772 |
 | Art. 67 | geändert | 21.12.1999 | 01.01.2000 | BL/AGS 1999 f 563 / d 577 |
+| Art. 67a | eingefügt | 18.06.2024 | 01.07.2024 | 2024_045 |
 | Art. 68 | geändert | 21.12.1999 | 01.01.2000 | BL/AGS 1999 f 563 / d 577 |
 | Art. 68 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_124 |
 | Art. 69 | geändert | 02.12.1996 | 01.01.1997 | BL/AGS 1996 f 761 / d 772 |
