@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "862.111"
 title: "Verordnung über die Entschädigung der Mitglieder des Verwaltungsrates der Assekuranz"
 lang: "de"
-version: "2020-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/862.111/versions/1291/show_as_json"
+version: "2024-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/862.111/versions/1538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2719"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Entschädigung der Mitglieder des Verwaltungsrates der Assekuranz
 
-vom 17.12.2019 (Stand 01.01.2020)
+vom 17.12.2019 (Stand 01.07.2024)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -23,40 +23,41 @@ verordnet:
 
 ###### Art. 1 Entschädigungsarten
 
-<sup>1</sup> Die Assekuranz richtet an die Mitglieder des Verwaltungsrates folgende Entschädigung aus:
+<sup>1</sup> Die Assekuranz richtet den Mitgliedern des Verwaltungsrates folgende Entschädigungen aus: \*
 
-- a) Jährliche Entschädigung;
+- a) \* jährliche Grundentschädigung;
 - b) Sitzungsgelder;
-- c) Spesen.
+- c) \* Entschädigungen für besonderen Aufwand;
+- d) \* Spesenabgeltungen.
 
-<sup>2</sup> Mit der jährlichen Entschädigung sowie den Sitzungsgeldern sind vor- und nachbearbeitende Tätigkeiten abgegolten.
+<sup>2</sup> Mit der jährlichen Grundentschädigung und den Sitzungsgeldern sind alle ordentlichen Tätigkeiten einschliesslich der jeweiligen Vor- und Nachbereitungen abgegolten. \*
 
-###### Art. 2 Jährliche Entschädigung
+###### Art. 2 Jährliche Grundentschädigung \*
 
-<sup>1</sup> Die jährliche Entschädigung beträgt:
+<sup>1</sup> Die jährliche Grundentschädigung beträgt: \*
 
-- a) für die Präsidentin oder den Präsidenten
-- b) für die übrigen Mitglieder je
+- a) \* für die Präsidentin oder den Präsidenten
+- b) \* für die Vizepräsidentin oder den Vizepräsidenten
+- c) \* für die übrigen Mitglieder je
 
-<sup>2</sup> Die jährliche Entschädigung wird bei unterjähriger Ausübung des Amtes pro rata temporis ausgerichtet.
+<sup>2</sup> Die jährliche Grundentschädigung wird bei unterjähriger Ausübung des Amtes pro rata temporis ausgerichtet. \*
 
-###### Art. 3 Ordentliche Sitzungsgelder
+###### Art. 3 Sitzungsgelder \*
 
-<sup>1</sup> Die ordentliche Sitzungsgelder betragen:
+<sup>1</sup> Für Sitzungen des Verwaltungsrates, seiner Kommissionen und Ausschüsse werden folgende Sitzungsgelder ausgerichtet: \*
 
-- a) für einen ganzen Tag (mehr als 4 Stunden)
-- b) für einen halben Tag (bis zu 4 Stunden)
+- a) \* ganzer Tag (mehr als 4 Stunden)
+- b) \* halber Tag (bis zu 4 Stunden)
 
-###### Art. 4 Ausserordentliche Sitzungsgelder für Telefonkonferenzen
+<sup>2</sup> Das Sitzungsgeld wird für alle protokollierten Sitzungen gewährt, unabhängig davon, ob die Teilnahme physisch oder virtuell erfolgt. Bei mehreren Sitzungen pro Tag wird maximal der Ansatz für einen ganzen Tag ausgerichtet. \*
 
-<sup>1</sup> Die Sitzungsgelder für die Teilnahme an Telefonkonferenzen betragen Fr. 500.–, sofern
+###### Art. 4 Entschädigungen für besonderen Aufwand \*
 
-- a) wenigstens drei Mitglieder beteiligt sind,
-- b) die Konferenz länger als eine Stunde dauert,
-- c) eine Traktandenliste vorliegt und
-- d) Protokoll geführt wird.
+<sup>1</sup> Der Verwaltungsrat kann einem Mitglied eine Entschädigung für besonderen Aufwand zusprechen. \*
 
-<sup>2</sup> Es werden pro Tag höchstens Sitzungsgelder für zwei Telefonkonferenzen oder für eine Telefonkonferenz und eine halbtägige Sitzung nach Art. 3 dieser Verordnung ausgerichtet.
+<sup>2</sup> Als besonderer Aufwand gelten Tätigkeiten, die der Aufgabenerfüllung im Verwaltungsrat, in seinen Kommissionen oder in seinen Ausschüssen dienen und zeitlich einen erheblichen Zusatzaufwand erfordern. \*
+
+<sup>3</sup> Die Entschädigung für besonderen Aufwand beträgt Fr. 100.- pro Stunde. \*
 
 ###### Art. 5 Spesen
 
@@ -69,7 +70,7 @@ verordnet:
 
 ###### Art. 6 Offenlegung
 
-<sup>1</sup> Im Geschäftsbericht der Assekuranz werden die Funktionen der Mitglieder des Verwaltungsrates, die jährlichen Entschädigungen und die Summen der im Berichtsjahr bezogenen Sitzungsgelder aufgeführt.
+<sup>1</sup> Im Geschäftsbericht der Assekuranz werden die Funktionen der Mitglieder des Verwaltungsrates, die jährlichen Grundentschädigungen sowie die Summen der im Berichtsjahr bezogenen Sitzungsgelder und der Entschädigungen für besonderen Aufwand aufgeführt. \*
 
 Lf. Nr. / Abl. 1391 / 2019, S. 1718
 
@@ -78,12 +79,62 @@ Lf. Nr. / Abl. 1391 / 2019, S. 1718
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 17.12.2019 | 01.01.2020 | Erlass | Erstfassung | 1391 / 2019, S. 1718 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 1 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 1, a) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 1, c) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 1, d) | eingefügt | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 2 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 | Titel geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 1 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 1, a) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 1, b) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 1, c) | eingefügt | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 2 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 | Titel geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 Abs. 1 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 Abs. 1, a) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 Abs. 1, b) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 Abs. 2 | eingefügt | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 | Titel geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1, a) | aufgehoben | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1, b) | aufgehoben | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1, c) | aufgehoben | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1, d) | aufgehoben | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 2 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 3 | eingefügt | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 6 Abs. 1 | geändert | 1506 / 07.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 17.12.2019 | 01.01.2020 | Erstfassung | 1391 / 2019, S. 1718 |
+| Art. 1 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 1 Abs. 1, a) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 1 Abs. 1, c) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 1 Abs. 1, d) | 04.06.2024 | 01.07.2024 | eingefügt | 1506 / 07.06.2024 |
+| Art. 1 Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 2 | 04.06.2024 | 01.07.2024 | Titel geändert | 1506 / 07.06.2024 |
+| Art. 2 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 2 Abs. 1, a) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 2 Abs. 1, b) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 2 Abs. 1, c) | 04.06.2024 | 01.07.2024 | eingefügt | 1506 / 07.06.2024 |
+| Art. 2 Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 3 | 04.06.2024 | 01.07.2024 | Titel geändert | 1506 / 07.06.2024 |
+| Art. 3 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 3 Abs. 1, a) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 3 Abs. 1, b) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 3 Abs. 2 | 04.06.2024 | 01.07.2024 | eingefügt | 1506 / 07.06.2024 |
+| Art. 4 | 04.06.2024 | 01.07.2024 | Titel geändert | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1, a) | 04.06.2024 | 01.07.2024 | aufgehoben | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1, b) | 04.06.2024 | 01.07.2024 | aufgehoben | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1, c) | 04.06.2024 | 01.07.2024 | aufgehoben | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1, d) | 04.06.2024 | 01.07.2024 | aufgehoben | 1506 / 07.06.2024 |
+| Art. 4 Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 4 Abs. 3 | 04.06.2024 | 01.07.2024 | eingefügt | 1506 / 07.06.2024 |
+| Art. 6 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
 
 [^1]: Assekuranzgesetz (bGS 862.1)
 [^2]: BVO (bGS 142.211)
