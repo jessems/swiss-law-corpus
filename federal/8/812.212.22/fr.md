@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220701-fr-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20240701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>de l’Institut suisse des produits thérapeutiques <br>sur les e
 
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
 
-du 9 novembre 2001 (Etat le 1<sup>er</sup> juillet 2022)
+du 9 novembre 2001 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -561,8 +561,7 @@ Annexe 1b
 ## 3 Étiquetage de la catégorie de remise
 
 - 3.1 La catégorie de remise attribuée par Swissmedic doit figurer sur l’emballage extérieur ou, à défaut, sur le récipient.
-
-3.2 La catégorie de remise doit figurer sur chaque emballage individuel.
+- 3.2 La catégorie de remise doit figurer sur chaque emballage individuel.
 
 Annexe 2
 
@@ -591,7 +590,7 @@ Annexe 3
 
 ## 2 Excipients revêtant un intérêt particulier
 
-- [tab] Les excipients au sens de l’annexe 3*a* revêtent un intérêt particulier. Les mises en garde à employer découlent également de l’annexe 3*a*.
+Les excipients au sens de l’annexe 3*a* revêtent un intérêt particulier. Les mises en garde à employer découlent également de l’annexe 3*a*.
 
 Annexe 3a
 
@@ -644,9 +643,9 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 | 11. | Effets indésirables «L’annonce d’effets secondaires présumés après l’autorisation est d’une grande importance. Elle permet un suivi continu du rapport bénéfice-risque du médicament. Les professionnels de santé sont tenus de déclarer toute suspicion d’effet secondaire nouveau ou grave via le portail d’annonce en ligne ElViS (*Electronic Vigilance System*). Vous trouverez des informations à ce sujet sur www.swissmedic.ch.» |
 | 12. | Surdosage |
 | 13. | Propriétés/Effets – code ATC– mécanisme d’action– pharmacodynamique– efficacité clinique– le cas échéant, approbation de Swissmedic en vertu de laquelle le requérant est libéré de l’obligation de soumettre les résultats d’études réalisées dans une ou plusieurs classes d’âge de la population pédiatrique ou pour une ou plusieurs indications, ou l’autorisant à introduire ou à achever la mise en place de certaines ou toutes les mesures du plan d’investigation pédiatrique à une date ultérieure– le cas échéant, remarque indiquant que le médicament a été autorisé pour une durée limitée et avec des charges particulières |
-| 14. | Pharmacocinétique *–**absorption, distribution, métabolisme, élimination**–**cinétique pour certains groupes de patients* |
+| 14. | Pharmacocinétique *–* *absorption, distribution, métabolisme, élimination**–* *cinétique pour certains groupes de patients* |
 | 15. | Données précliniques |
-| 16. | Remarques particulières *–**incompatibilités**–**influence sur les méthodes de diagnostic**–**stabilité**–**remarques concernant le stockage**–**remarques concernant la manipulation* |
+| 16. | Remarques particulières *–* *incompatibilités**–* *influence sur les méthodes de diagnostic**–* *stabilité**–* *remarques concernant le stockage**–* *remarques concernant la manipulation* |
 | 17. | Numéro d’autorisation (délivré par Swissmedic) |
 | 18. | Présentation *(avec mention de la catégorie de remise)* |
 | 19. | Titulaire de l’autorisation (raison sociale et siège selon extrait du registre du commerce) |
@@ -689,7 +688,7 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 | Ordre<br>d’énumération | Titre/texte obligatoire |
 |---|---|
 | 1. | «Information destinée aux patients» Médicaments soumis à ordonnance: «Lisez attentivement cette notice d’emballage avant de prendre ou d’utiliser ce médicament. Ce médicament vous a été remis personnellement sur ordonnance<br>médicale. Ne le remettez donc pas à d’autres personnes, même si elles semblent présenter les mêmes symptômes que vous. En effet,<br>ce médicament pourrait nuire à leur santé. Conservez cette notice d’emballage pour pouvoir la relire plus tard si nécessaire.» Médicaments non soumis à ordonnance: «Lisez attentivement cette notice d’emballage. Vous y trouverez tous<br>les renseignements importants concernant ce médicament. Ce médicament vous a été prescrit par votre médecin ou vous a été remis sans ordonnance par votre pharmacien ou votre droguiste. Pour en tirer le meilleur bénéfice, veuillez l’utiliser conformément à la notice d’emballage ou, le cas échéant, aux indications de votre médecin ou<br>de votre pharmacien (ou de votre droguiste*). Conservez cette notice d’emballage pour pouvoir la relire plus tard si nécessaire.» * uniquement pour les préparations de la catégorie de remise D |
-| 2. | … (Nom de la préparation) |
+| 2. | *… (Nom de la préparation)* |
 | 3. | «Qu’est-ce que le … et quand doit-il être utilisé?» Médicaments soumis à ordonnance: «Selon prescription du médecin.» |
 | 4. | «De quoi faut-il tenir compte en dehors du traitement?» |
 |  | Mise en garde pour les diabétiques: «Ce médicament contient … g d’hydrates de carbone digestibles par dose simple.» |
@@ -705,7 +704,7 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 | 12. | «Numéro d’autorisation» Numéro d’autorisation (délivré par Swissmedic) |
 | 13. | «Où obtenez-vous …? Quels sont les emballages à disposition<br>sur le marché?» – «En pharmacie, seulement sur ordonnance médicale non<br>renouvelable.»– «En pharmacie, sur ordonnance médicale.»– «En pharmacie, sans ordonnance médicale.»– «En pharmacie et en droguerie, sans ordonnance médicale.» |
 | 14. | «Titulaire de l’autorisation» (raison sociale et siège selon extrait du registre du commerce) Cette mention peut également figurer à la suite de l’information destinée aux patients dans les trois langues |
-| 15. | **«Fabricant»***(mention facultative)* |
+| 15. | «Fabricant»*(mention facultative)* |
 | 16. | «Cette notice d’emballage a été vérifiée pour la dernière fois en … (mois/année) par l’autorité de contrôle des médicaments<br>(Swissmedic).» |
 
 Annexe 5.2
@@ -751,7 +750,7 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 |  | Le cas échéant: «Sur la base des expériences faites à ce jour, aucun risque pour l’enfant n’est connu si ce médicament est utilisé conformément à l’usage auquel il est destiné. Toutefois, aucune étude scientifique systématique n’a été effectuée. Par mesure de précaution, vous devriez renoncer si possible à prendre des médicaments durant la grossesse et l’allaitement, ou<br>demander l’avis de votre médecin ou de votre pharmacien (ou de votre<br>droguiste*).» * seulement pour les préparations de la catégorie de remise D Sous réserve d’indications plus strictes dans certains cas, p. ex. pour les médicaments contenant de l’alcool |
 | 8. | «Comment utiliser …?» Médicaments soumis à ordonnance: «Ne changez pas de votre propre chef le dosage prescrit. Adressez-vous à votre médecin ou à votre pharmacien si vous estimez que l’efficacité du médicament est trop faible ou au contraire trop forte.» Préparations injectables soumises à ordonnance et administrées directement par le médecin: «Posologie / mode d’emploi: …» Médicaments soumis à ordonnance pour lesquels on ne dispose d’aucune donnée chez l’enfant et l’adolescent: «Posologie pour l’adulte / mode d’emploi chez l’adulte: …» «Pour l’enfant et l’adolescent, l’utilisation et la sécurité d’emploi de … n’ont pas été étudiées à ce jour.» Médicaments non soumis à ordonnance: «Veuillez vous conformer au dosage figurant sur la notice d’emballage ou prescrit par votre médecin. En l’absence de l’amélioration escomptée lors d’un traitement chez le petit enfant / l’enfant, veuillez consulter un médecin. Si vous estimez que l’efficacité du médicament est trop faible ou au contraire trop forte, veuillez vous adresser à votre médecin ou à votre pharmacien (ou à votre droguiste*).» Médicaments non soumis à ordonnance, lorsque des informations sont données pour l’enfant et l’adolescent ou que l’emploi est exclu pour ce groupe d’âge sur la base d’un champ d’application spécifique ou d’une substance particulière: «Veuillez vous conformer au dosage figurant sur la notice d’emballage ou prescrit par votre médecin. Si vous estimez que l’efficacité du médicament est trop faible ou au contraire trop forte, veuillez vous adresser à votre médecin, à votre pharmacien ou à votre droguiste.» * seulement pour les préparations de la catégorie de remise D |
 | 9. | «Quels effets secondaires … peut-il provoquer?» «Si vous remarquez des effets secondaires, veuillez en informer votre médecin, votre pharmacien (ou votre droguiste*). Ceci vaut en particulier pour les effets secondaires non mentionnés dans cette notice d’emballage.» *Médicaments homéopathiques:* «La prise de médicaments homéopathiques peut aggraver passagèrement les troubles (aggravation initiale). Si cette aggravation persiste, cessez le traitement avec … et informez-en votre médecin ou votre pharmacien (ou votre droguiste*).» Si aucun effet secondaire n’est connu, introduire la formule suivante: «Aucun effet secondaire de … n’a été constaté à ce jour en cas d’usage conforme à celui auquel le médicament est destiné.» «Si vous remarquez toutefois des effets secondaires, veuillez en informer votre médecin ou votre pharmacien (ou votre droguiste*).» * seulement pour les préparations de la catégorie de remise D |
-|  | Médicaments contenant un colorant azoïque<sup>1</sup>: «Peut déclencher des réactions d’hypersensibilité au niveau des organes cutanés et des organes respiratoires, en particulier chez les patients souffrant d’asthme, d’urticaire (chronique) ou d’hypersensibilité à l’acide acétylsalicylique ou à d’autres antirhumatismaux et<br>analgésiques.» <sup>1</sup> *Cette mention peut généralement être supprimée pour les produits<br>dermatolo**g**i**ques* |
+|  | Médicaments contenant un colorant azoïque<sup>1</sup>: «Peut déclencher des réactions d’hypersensibilité au niveau des organes cutanés et des organes respiratoires, en particulier chez les patients souffrant d’asthme, d’urticaire (chronique) ou d’hypersensibilité à l’acide acétylsalicylique ou à d’autres antirhumatismaux et<br>analgésiques.» <sup>1</sup> *Cette mention peut généralement être supprimée pour les produits**<br>dermatolo**giques* |
 |  | Si aucun effet secondaire n’est connu, introduire la formule suivante: «Aucun effet secondaire de … n’a été constaté à ce jour en cas d’usage conforme à celui auquel le médicament est destiné.» «Si vous remarquez toutefois des effets secondaires, veuillez en informer votre médecin ou votre pharmacien (ou votre droguiste*).» * seulement pour les préparations de la catégorie de remise D |
 | 10. | «À quoi faut-il encore faire attention?» «Ce médicament ne doit pas être utilisé au-delà de la date figurant après la mention ‹EXP› sur le récipient.»<sup>1</sup> Instructions de stockage. Mise en garde à propos des enfants. «Pour de plus amples renseignements, consultez votre médecin ou votre pharmacien (ou votre droguiste*), qui disposent d’une information détaillée destinée aux professionnels<sup>2</sup>.» * seulement pour les préparations de la catégorie de remise D<sup>1</sup> *Cette mention est supprimée lorsque l’indication «à utiliser jusqu’à …» figure sur le récipient.*<sup>2</sup> *sauf pour les préparations n’ayant que l’information destinée aux patients* |
 | 11. | «Que contient …?» *Principes actifs:* désignation des composants actifs dans les trois langues officielles. Déclaration en latin moderne possible dans les cas dûment justifiés. Forme pharmaceutique et quantité de principe actif par unité. Le cas échéant: Excipients *(désignation abrégée dans les trois langues officielles avec mention des numéros E)* |
@@ -843,11 +842,11 @@ Contenu du texte obligatoire:
 
 Information destinée aux patients
 
-Médicament issu de la médecine traditionnelle chinoise (*ou tibétaine ou ayurvéd**i**que*), à utiliser selon les principes thérapeutiques de la médecine chinoise (*ou tib**é**taine ou ayurvédique*); son emploi et sa sécurité reposent exclusivement sur l’expérience traditionnelle et n’ont fait l’objet d’aucun contrôle étatique. Le médicament doit donc être utilisé uniquement sur prescription ou recommandation d’un professionnel spécialement formé à la médecine chinoise [*ou tibétaine ou ayurvéd**i**que*].
+Médicament issu de la médecine traditionnelle chinoise (*ou tibétaine ou ayurvédique*), à utiliser selon les principes thérapeutiques de la médecine chinoise (*ou tibétaine ou ayurvédique*); son emploi et sa sécurité reposent exclusivement sur l’expérience traditionnelle et n’ont fait l’objet d’aucun contrôle étatique. Le médicament doit donc être utilisé uniquement sur prescription ou recommandation d’un professionnel spécialement formé à la médecine chinoise [*ou tibétaine ou ayurvédique*].
 
 Quand ce médicament doit-il être utilisé?
 
-Ce médicament vous a été remis sur prescription ou recommandation de votre médecin ou de votre thérapeute spécialement formé à la médecine chinoise *[ou tib**é**taine ou ayurvédique]*. Veillez à l’utiliser en respectant scrupuleusement les indications fournies par le spécialiste (médecin, thérapeute, pharmacien ou droguiste) qui vous l’a prescrit ou remis.
+Ce médicament vous a été remis sur prescription ou recommandation de votre médecin ou de votre thérapeute spécialement formé à la médecine chinoise *[ou tibétaine ou ayurvédique]*. Veillez à l’utiliser en respectant scrupuleusement les indications fournies par le spécialiste (médecin, thérapeute, pharmacien ou droguiste) qui vous l’a prescrit ou remis.
 
 De quoi faut-il tenir compte lors de son utilisation?
 
@@ -881,7 +880,7 @@ L’utilisation de médicaments, même issus de la médecine chinoise *[ou tibé
 
 Pour autant que votre médecin ou votre thérapeute n’en ait pas décidé autrement, ce médicament est destiné à une utilisation immédiate et ne doit donc pas être conservé en vue d’un traitement ultérieur. Tous les médicaments, y compris les granulés et les plantes, doivent être entreposés dans un endroit sec et à l’abri de la lumière, à température ambiante (15 à 25 °C) et hors de portée des enfants.
 
-Ce médicament ne doit pas être utilisé au-delà de la date figurant après la mention «EXP» sur le récipient. *[Cette mention est supprimée lorsque l’indication «à util**i**ser jusqu’à» figure sur tous les récipients].*
+Ce médicament ne doit pas être utilisé au-delà de la date figurant après la mention «EXP» sur le récipient. *[Cette mention est supprimée lorsque l’indication «à utiliser jusqu’à» figure sur tous les récipients].*
 
 Pour de plus amples renseignements, consultez le spécialiste qui vous suit ou qui vous a remis le médicament.
 
@@ -1038,7 +1037,7 @@ Annexes 8 et 9
 [^36]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3621).
 [^37]: RS 812.212.24
 [^38]: RS 812.212.24
-[^39]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
+[^39]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/209 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
 [^40]: RS 812.212.23
 [^41]: RS 812.212.23
 [^42]: RS 812.212.23
@@ -1046,4 +1045,4 @@ Annexes 8 et 9
 [^44]: RS 812.212.24
 [^45]: RS 812.212.23
 [^46]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
-[^47]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
+[^47]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/209 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi

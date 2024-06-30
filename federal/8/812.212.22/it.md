@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed)"
 short: "OOMed"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220701-it-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici<br>concernente 
 
 (Ordinanza per l’omologazione di medicamenti, OOMed)
 
-del 9 novembre 2001 (Stato 1° luglio 2022)
+del 9 novembre 2001 (Stato 1° luglio 2024)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -178,7 +178,11 @@ Se sono state compiute analisi su animali da reddito, devono essere valutati a t
 - a. i potenziali effetti nocivi sull’uomo di residui del principio attivo presente in derrate alimentari ottenute con animali trattati e le difficoltà che possono comportare tali residui nella fabbricazione industriale di derrate alimentari;
 - b. i rischi per l’ambiente che l’impiego del medicamento per uso veterinario può comportare;
 - c. i termini d’attesa necessari per il medicamento per uso veterinario.
-- [tab] <sup>2</sup> La documentazione sulla non nocività deve contenere inoltre dati e documenti su:
+
+<sup>2</sup>
+
+La documentazione sulla non nocività deve contenere inoltre dati e documenti su:
+
 - a. le proprietà microbiologiche dei residui;
 - b. la ecotossicità.
 
@@ -321,7 +325,7 @@ Swissmedic libera una partita se essa soddisfa le specifiche di qualità omologa
 
 # Sezione 5a:[^27] Modifiche dell’omologazione di medicamenti secondo gli articoli 21–24, 25a e 25b OM[^28]
 
-**Art. 22**a*[^29]* Classificazione delle modifiche
+###### Art. 22a[^29] Classificazione delle modifiche
 
 Le modifiche relative alle singole categorie secondo gli articoli 21–24, 25*a* e 25*b* OM[^30], le condizioni da soddisfare all’occorrenza e i documenti da presentare in ciascun caso sono riportati agli allegati 7 e 7*a*.
 
@@ -636,7 +640,7 @@ I testi devono essere pubblicati nella forma prescritta da Swissmedic.
 | 8. | Interazioni |
 | 9. | Gravidanza, allattamento |
 | 10. | Effetti sulla capacità di condurre veicoli e sull’impiego di macchine |
-| 11. | Effetti indesiderati «La notifica di effetti collaterali sospetti dopo l’omologazione del medicamento è molto importante. Consente una sorveglianza continua del rapporto rischio-beneficio del medicamento. Chi esercita una professione sanitaria è invitato a segnalare qualsiasi nuovo o grave effetto collaterale sospetto attraverso il portale online ElViS (Electronic Vigilance System). Maggiori informazioni sul sito www.swissmedic.ch.» |
+| 11. | Effetti indesiderati «La notifica di effetti collaterali sospetti dopo l’omologazione del medicamento è molto importante. Consente una sorveglianza continua del rapporto rischio-beneficio del medicamento. Chi esercita una professione sanitaria è invitato a segnalare qualsiasi nuovo o grave effetto collaterale sospetto attraverso il portale online ElViS (Electronic Vigilance System). Maggiori informazioni sul sito www.swissmedic.ch» |
 | 12. | Posologia eccessiva |
 | 13 | Proprietà / effetti – codice ATC– meccanismo d’azione– farmacodinamica– efficacia clinica– eventualmente l’approvazione da parte di Swissmedic secondo cui il richiedente ottiene una deroga all’obbligo di presentare i risultati degli studi in una o più fasce d’età della popolazione pediatrica o per una o più indicazioni, oppure debba avviare o concludere una o più misure del piano d’indagine pediatrica in un secondo momento– eventualmente l’informazione che il medicamento è stato omologato per un periodo limitato e a condizioni particolari. |
 | 14. | Farmacocinetica – assorbimento, distribuzione, metabolismo, eliminazione– cinetica di gruppi di pazienti speciali |
@@ -817,19 +821,19 @@ Contenuto del testo fisso:
 
 ### Informazione destinata ai pazienti
 
-Medicamento tradizionale cinese *[o tibetano oppure ayurvedico]* da usare secondo i principi terapeutici della medicina cinese *[o tibetana oppure ayurved**i**ca]*. L’uso e la sicurezza si basano esclusivamente sull’esperienza tradizionale e non sono esaminati da un’autorità. Il medicamento deve quindi essere utilizzato solo su prescrizione o raccomandazione di uno specialista qualificato appositamente nella medicina cinese *[o tibetana oppure ayurvedica]*.
+Medicamento tradizionale cinese *[o tibetano oppure ayurvedico]* da usare secondo i principi terapeutici della medicina cinese *[o tibetana oppure ayurvedica]*. L’uso e la sicurezza si basano esclusivamente sull’esperienza tradizionale e non sono esaminati da un’autorità. Il medicamento deve quindi essere utilizzato solo su prescrizione o raccomandazione di uno specialista qualificato appositamente nella medicina cinese *[o tibetana oppure ayurvedica]*.
 
-### Quando si usa questo medicamento?
+Quando si usa questo medicamento?
 
-Lei ha ricevuto questo medicamento su prescrizione o raccomandazione dal suo medico o terapeuta qualificato nella medicina cinese *[o tibetana oppure ayurved**i**ca]*. Segua attentamente le istruzioni dello specialista responsabile per la prescrizione o la dispensazione (medico, terapeuta, farmacista o droghiere).
+Lei ha ricevuto questo medicamento su prescrizione o raccomandazione dal suo medico o terapeuta qualificato nella medicina cinese *[o tibetana oppure ayurvedica]*. Segua attentamente le istruzioni dello specialista responsabile per la prescrizione o la dispensazione (medico, terapeuta, farmacista o droghiere).
 
-### Di che cosa occorre tener conto durante l’uso?
+Di che cosa occorre tener conto durante l’uso?
 
 Possono manifestarsi interazioni con altri medicamenti. Informi lo specialista curante o che le ha dispensato il medicamento se, oltre a questo medicamento, assume o usa altri medicamenti soggetti a prescrizione oppure acquistati di sua iniziativa o se soffre di altre malattie o allergie.
 
-### Quando non si può usare questo medicamento o quando il suo uso richiede prudenza?
+Quando non si può usare questo medicamento o quando il suo uso richiede prudenza?
 
-Per l’uso nei bambini la posologia deve essere fissata individualmente da un medico o da un terapeuta qualificato sia nella medicina cinese *[o tibetana oppure ayuverd**i**ca]* che nel trattamento di bambini. A tal proposito sono prese in considerazione la potenza del medicamento nonché l’età e il peso del bambino. Siccome l’organismo di un bambino reagisce con sensibilità alla somministrazione di medicamenti e potrebbero manifestarsi rapidamente cambiamenti, soprattutto un peggioramento dello stato morboso, la terapia deve essere controllata per tutta la sua durata dal medico o dal terapeuta responsabile, affinché si possa intervenire tempestivamente.
+Per l’uso nei bambini la posologia deve essere fissata individualmente da un medico o da un terapeuta qualificato sia nella medicina cinese *[o tibetana oppure ayuverdica]* che nel trattamento di bambini. A tal proposito sono prese in considerazione la potenza del medicamento nonché l’età e il peso del bambino. Siccome l’organismo di un bambino reagisce con sensibilità alla somministrazione di medicamenti e potrebbero manifestarsi rapidamente cambiamenti, soprattutto un peggioramento dello stato morboso, la terapia deve essere controllata per tutta la sua durata dal medico o dal terapeuta responsabile, affinché si possa intervenire tempestivamente.
 
 Gli effetti indesiderati meno severi negli adulti, come ad esempio nausea o diarrea, possono avere gravi conseguenze nei bambini e, pertanto, devono essere immediatamente segnalati al medico o al terapeuta curante.
 
@@ -837,29 +841,29 @@ Se si manifestano nuovi sintomi o i sintomi attuali peggiorano improvvisamente, 
 
 Se soffre di allergie conosciute dovrebbe usare questo medicamento solo dopo aver consultato il suo medico o il suo terapeuta. In caso di problemi epatici o renali, la somministrazione di questo medicamento deve essere raccomandata solo su controllo medico. Prima di un’operazione, informi il suo medico sul fatto che assume medicamenti cinesi *[o tibetani oppure ayuverdici]*.
 
-### Si può usare questo medicamento durante la gravidanza o l’allattamento?
+Si può usare questo medicamento durante la gravidanza o l’allattamento?
 
 Per prudenza dovrebbe rinunciare nella misura del possibile ad assumere medicamenti durante la gravidanza e il periodo di allattamento. Tuttavia, non sono ancora state eseguite indagini scientifiche sistematiche per provare la non nocività dei medicamenti tradizionali asiatici (cinesi, tibetani o ayurvedici) durante la gravidanza e l’allattamento. Informi il suo medico o il suo terapeuta se è in stato interessante di modo che non le siano prescritte o raccomandate erbe da non usare in questo periodo.
 
-### Come usare questo medicamento?
+Come usare questo medicamento?
 
 La posologia definita per lei dal suo medico o dal suo terapeuta figura separatamente sul testo della confezione del medicamento. Si attenga alla posologia prescritta o raccomandata e informi il medico o il terapeuta se ritiene che l’azione del medicamento sia troppo debole o troppo forte.
 
 Segua le istruzioni indicate dal suo medico o del suo terapeuta per l’uso delle singole preparazioni.
 
-### Quali effetti collaterali può avere questo medicamento?
+Quali effetti collaterali può avere questo medicamento?
 
 Possono manifestarsi effetti collaterali anche durante l’uso di medicamenti cinesi *[o tibetani oppure ayurvedici]*. Durante l’uso conforme alle disposizioni per certi preparati sono stati osservati finora segnatamente nausea, perdita dell’appetito, senso di pesantezza allo stomaco, riflussi gastrici, costipazione o diarrea, allergie, eruzioni cutanee e mal di testa. Gli effetti collaterali severi possono essere evitati perlopiù con l’uso corretto ed osservando le precauzioni descritte. È importante che lei segnali gli effetti collaterali manifestatisi allo specialista curante o che le ha dispensato il medicamento.
 
-### Di che altro occorre tener conto?
+Di che altro occorre tener conto?
 
 A condizione che il suo medico o il suo terapeuta non abbia disposto altrimenti, questo medicamento è destinato all’uso immediato e non dovrebbe essere conservato per malattie che si manifesteranno successivamente. Tutti i medicamenti, anche granulati ed erbe, devono essere conservati in luogo asciutto protetti dalla luce a temperatura ambiente (15–25 °C) e fuori dalla portata dei bambini.
 
-Il medicamento non deve essere utilizzato oltre la data indicata con «EXP» sul contenitore. *[Questa raccomandazione può essere tralasciata se sul contenit**o**re è stampata l’indicazione «*utilizzabile fino al …*»].*
+Il medicamento non deve essere utilizzato oltre la data indicata con «EXP» sul contenitore. *[Questa raccomandazione può essere tralasciata se sul contenitore è stampata l’indicazione «*utilizzabile fino al …*»].*
 
 Lo specialista curante o che le ha dispensato il medicamento può darle ulteriori informazioni.
 
-### Titolare dell’omologazione
+Titolare dell’omologazione
 
 [Ragione sociale e sede del titolare dell’omologazione]
 
@@ -978,7 +982,7 @@ Allegati 8 e 9
 [^2]: RS 946.51
 [^3]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^4]: RS 812.212.24
-[^5]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 22 giu. 2006 (RU 2006 3587). Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^5]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^6]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^7]: Introdotta fdal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^8]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2019.
@@ -1013,7 +1017,7 @@ Allegati 8 e 9
 [^37]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^38]: RS 812.212.24
 [^39]: RS 812.212.24
-[^40]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
+[^40]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/209 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^41]: RS 812.212.23
 [^42]: RS 812.212.23
 [^43]: RS 812.212.23
@@ -1021,4 +1025,4 @@ Allegati 8 e 9
 [^45]: RS 812.212.24
 [^46]: RS 812.212.23
 [^47]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch
-[^48]: Il testo del presente allegato non è pubblicato nella RU e nella RS (art. 5 LPubb, RS 170.512). È consultabile online all’indirizzo: www.swissmedic.ch.
+[^48]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/209 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
