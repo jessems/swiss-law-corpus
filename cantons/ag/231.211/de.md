@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.211"
 title: "Verordnung über die Prüfung zum Erwerb des Fähigkeitsausweises zur Führung eines Betreibungsamtes"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.211/versions/1297/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.211/versions/3486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/914"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfung zum Erwerb des Fähigkeitsausweises zur Führung eines Betreibungsamtes
 
-Vom 28.09.2005 (Stand 01.01.2011)
+Vom 28.09.2005 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -52,11 +52,11 @@ beschliesst:
 
 ###### § 5 II. Prüfungsgebühr
 
-<sup>1</sup> Die Prüfungsgebühr ist innert 10 Tagen nach Zustellung des Zulassungsentscheides einzuzahlen.
+<sup>1</sup> Die Prüfungsgebühr gemäss § 7 Abs. 2 lit. b der Gebührenverordnung (GebührV) vom 13. März 2024[^2] ist innert 10 Tagen nach Zustellung des Zulassungsentscheides einzuzahlen. \*
 
 <sup>2</sup> Wer die Gebühr trotz Mahnung nicht bezahlt, wird zur Prüfung nicht zugelassen.
 
-<sup>3</sup> Bei Nichtantreten der Prüfung wird die Gebühr unter Abzug der bis dahin angefallenen Kosten zurückbezahlt. Im Minimum wird eine Verwaltungskostenentschädigung von Fr. 100.– abgezogen.
+<sup>3</sup> … \*
 
 ###### § 6 III. Prüfungsstoff
 
@@ -109,13 +109,9 @@ beschliesst:
 
 <sup>3</sup> Wer die Prüfung nicht bestanden hat, muss bei einer Prüfungswiederholung die gesamte Prüfung absolvieren.
 
-# 2. Gebühren und Entschädigungen
+# 2. Entschädigungen \*
 
-###### § 13 I. Gebühren
-
-<sup>1</sup> Die Gebühr für die Prüfung beträgt Fr. 1'000.–.
-
-<sup>2</sup> Die Gebühr für das Ausstellen des provisorischen Fähigkeitsausweises beträgt Fr. 100.–.
+###### § 13 \* …
 
 ###### § 14 II. Entschädigung für Kommissionstätigkeit
 
@@ -149,12 +145,21 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | 28.09.2005 | 01.01.2006 | Erlass | Erstfassung | 2005 S. 648 |
 | 23.06.2010 | 01.01.2011 | § 6 Abs. 1, lit. b) | geändert | 2010/5-11 |
+| 13.03.2024 | 01.07.2024 | § 5 Abs. 1 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 5 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 2. | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 13 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.09.2005 | 01.01.2006 | Erstfassung | 2005 S. 648 |
+| § 5 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 5 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 6 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
+| Titel 2. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 13 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SAR 231.200
+[^2]: SAR 662.111
