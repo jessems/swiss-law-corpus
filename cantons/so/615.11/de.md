@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2024-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5431/show_as_json"
+version: "2024-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.04.2024)
+Vom 08.03.2016 (Stand 01.07.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -130,7 +130,7 @@ beschliesst:
 
 <sup>1</sup> Ist der Gebührenpflichtige durch besondere Verhältnisse wie Naturereignisse, Todesfall, Unglück, Krankheit, Arbeitslosigkeit, geschäftliche Rückschläge und dergleichen in seiner Zahlungsfähigkeit stark beeinträchtigt oder befindet er sich sonst in einer Lage, in der die Bezahlung einer Gebühr, eines Zinses oder des Auslagenersatzes zur grossen Härte würde, kann die Behörde oder Amtsstelle, welche die Forderung festgesetzt hat, die geschuldeten Beträge ganz oder teilweise erlassen, wenn der Rechnungsbetrag 1'500 Franken nicht übersteigt.
 
-<sup>2</sup> Der Erlass von Gebühren, Zinsen und Auslagenersatz nach Absatz 1 bedarf der Zustimmung durch die Finanzkontrolle.
+<sup>2</sup> …\*
 
 <sup>3</sup> Für den Erlass von Gerichtskosten ist der Vorsitzende desjenigen Gerichts zuständig, das sie festgesetzt hat, für den Erlass von Verfahrenskosten der Strafverfolgungsbehörden diejenige Behörde, die sie festgesetzt hat.
 
@@ -1361,17 +1361,40 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für Meldebestätigungen für entsandte Arbeitnehmer betragen 25 Franken.
 
+###### § 136 <sup>bis</sup>\* Eichamt
+
+<sup>1</sup> Die zusätzlich zu den eidgenössischen Eichgebühren erhobenen Auslagenentschädigungen im Messwesen betragen:
+
+- a) Wartezeit, soweit diese von der gebührenpflichtigen Person zu verantworten ist, nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 2005[^61]
+- b) Transport der nötigen Mess- und Hilfsmittel
+  -  für Waagen
+  -  für Tanksäulen
+  -  für Abgasprüfgeräte
+  -  weitere Mess- und Hilfsmittel
+- c) Mess- und Hilfsmittel, die gemietet werden müssen:
+  -  Eichlastenzug pro Stunde
+  -  Gasjustierung von Abgasprüfgeräten nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 2005[^62]
+  -  weitere Mess- und Hilfsmittel nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 2005[^63]
+- d) Justier- und Einstellungsarbeiten nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 2005[^64]
+- e) Einsatz von beigezogenen Dritten pro Stunde
+
 ###### § 137 Ausnahmebewilligung
 
-<sup>1</sup> Die Gebühren für Ausnahmebewilligungen von den Öffnungszeiten für Geschäfte nach dem Wirtschafts- und Arbeitsgesetz (WAG) vom 8. März 2015[^61] betragen 50-200 Franken.
+<sup>1</sup> Die Gebühren für Ausnahmebewilligungen von den Öffnungszeiten für Geschäfte nach dem Wirtschafts- und Arbeitsgesetz (WAG) vom 8. März 2015[^65] betragen 50-200 Franken.
 
-###### § 138 Lotterie
+###### § 138 Kleinspiele\*
 
-<sup>1</sup> Die Gebühren für die Bewilligung von Lotterien zu gemeinnützigen und wohltätigen Zwecken betragen 1 Prozent der Lossumme, mindestens aber 30 Franken und maximal 3'000 Franken.
+<sup>1</sup> Die Gebühren für die Bewilligung von Kleinspielen betragen:\*
+
+- a)\* Für Kleinlotterien wie Lottos und Tombolas
+- b)\* Für lokale Sportwetten
+- c)\* Für kleine Pokerturniere pro Veranstaltungsort
+
+<sup>2</sup> Für die aufsichtsrechtliche Tätigkeit im Bereich der Kleinspiele können ebenfalls Gebühren nach den Ansätzen gemäss Absatz 1 erhoben werden.\*
 
 ###### § 139 Ausnahmebewilligung
 
-<sup>1</sup> Die Gebühren für Ausnahmebewilligungen nach dem Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG) vom 18. Mai 2014[^62] betragen 50-1'000 Franken.
+<sup>1</sup> Die Gebühren für Ausnahmebewilligungen nach dem Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG) vom 18. Mai 2014[^66] betragen 50-1'000 Franken.
 
 ###### § 140 Bewilligung für Ehe- und Partnerschaftsvermittlungen mit dem Ausland
 
@@ -1383,7 +1406,7 @@ beschliesst:
 
 ###### § 140<sup>bis</sup>\* Submissionsrechtliche Sanktionen gegenüber Anbietern und Subunternehmern
 
-<sup>1</sup> Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019[^63] betragen 100-10'000 Franken.
+<sup>1</sup> Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019[^67] betragen 100-10'000 Franken.
 
 # 3. Gebühren der Gerichte
 
@@ -1459,7 +1482,7 @@ beschliesst:
 
 <sup>1</sup> Folgende Gebühren sind geschuldet für
 
-- a) Verfahren nach §§ 48 und 49 des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^64]
+- a) Verfahren nach §§ 48 und 49 des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^68]
 - b) übrige Verfahren
 
 ###### § 148 Versicherungsgericht
@@ -1484,10 +1507,10 @@ beschliesst:
   -  Gemeindesteuerrekurse
   -  Beschwerden betreffend direkte Bundessteuer, wenn nur die Bundessteuertaxation umstritten ist:
   -  Beschwerden betreffend direkte Bundessteuer, bei gleichzeitiger Beurteilung der Staatssteuerveranlagung
-  -  Militärpflichtersatz, Verrechnungssteuer sowie Nebensteuern und Gebühren nach § 56 Absatz 1 Buchstabe b GO[^65]
+  -  Militärpflichtersatz, Verrechnungssteuer sowie Nebensteuern und Gebühren nach § 56 Absatz 1 Buchstabe b GO[^69]
   -  Beschwerden gegen die Katasterschätzung
 
-<sup>2</sup> In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG[^66], Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
+<sup>2</sup> In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG[^70], Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
 
 <sup>3</sup> Die Gerichtsgebühr beträgt maximal 15'000 Franken.
 
@@ -1509,7 +1532,7 @@ beschliesst:
 - b) Gebühren in Strafsachen: Für den Erlass eines Strafbefehls oder einer Einstellungsverfügung
 - c) Gebühren für andere Tätigkeiten:
   -  Durchführung einer Steigerung von anderen Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von Waren, pro Stunde
-  -  Anzeige an den Verkäufer oder eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR[^67]
+  -  Anzeige an den Verkäufer oder eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR[^71]
 
 <sup>2</sup> Neben den Gebühren nach Absatz 1 können sie den Ersatz der Auslagen für die Zustellung von Strafbefehlen und Einstellungsverfügungen verlangen.
 
@@ -1563,7 +1586,7 @@ beschliesst:
 
 ###### § 159 Entschädigung Anwalt erster Stunde
 
-<sup>1</sup> Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^68] gelten sinngemäss.\*
+<sup>1</sup> Die Tätigkeiten des Anwalts der ersten Stunde werden durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist, obwohl zum Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^72] gelten sinngemäss.\*
 
 ## 3.8. Parteientschädigungen und Entschädigungen der unentgeltlichen Rechtsbeistände in Zivilverfahren
 
@@ -1701,12 +1724,20 @@ GS 2016, 8
 | 07.09.2022 | 01.01.2024 | § 123 Abs. 1, e) | geändert | GS 2022, 36 |
 | 07.09.2022 | 01.01.2024 | § 123 Abs. 1, f) | geändert | GS 2022, 36 |
 | 07.09.2022 | 01.01.2024 | § 126 Abs. 2 | geändert | GS 2022, 36 |
+| 07.11.2023 | 01.07.2024 | § 15 Abs. 2 | aufgehoben | GS 2023, 50 |
 | 07.11.2023 | 01.04.2024 | § 61 Abs. 1, e) | eingefügt | GS 2023, 49 |
 | 07.11.2023 | 01.04.2024 | § 65 | Sachüberschrift geändert | GS 2023, 49 |
 | 07.11.2023 | 01.04.2024 | § 65 Abs. 2 | eingefügt | GS 2023, 49 |
 | 07.11.2023 | 01.04.2024 | § 72 | Sachüberschrift geändert | GS 2023, 49 |
 | 07.11.2023 | 01.04.2024 | § 72 Abs. 1 | geändert | GS 2023, 49 |
 | 07.11.2023 | 01.04.2024 | § 72 Abs. 2 | eingefügt | GS 2023, 49 |
+| 07.11.2023 | 01.07.2024 | § 136 <sup>bis</sup> | eingefügt | GS 2023, 50 |
+| 07.11.2023 | 01.07.2024 | § 138 | Sachüberschrift geändert | GS 2023, 50 |
+| 07.11.2023 | 01.07.2024 | § 138 Abs. 1 | geändert | GS 2023, 50 |
+| 07.11.2023 | 01.07.2024 | § 138 Abs. 1, a) | eingefügt | GS 2023, 50 |
+| 07.11.2023 | 01.07.2024 | § 138 Abs. 1, b) | eingefügt | GS 2023, 50 |
+| 07.11.2023 | 01.07.2024 | § 138 Abs. 1, c) | eingefügt | GS 2023, 50 |
+| 07.11.2023 | 01.07.2024 | § 138 Abs. 2 | eingefügt | GS 2023, 50 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1715,6 +1746,7 @@ GS 2016, 8
 | Erlass | 08.03.2016 | 15.07.2016 | Erstfassung | GS 2016, 8 |
 | Ingress | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
 | § 9 Abs. 1<sup>bis</sup> | 07.05.2019 | 01.10.2019 | eingefügt | GS 2019, 15 |
+| § 15 Abs. 2 | 07.11.2023 | 01.07.2024 | aufgehoben | GS 2023, 50 |
 | § 29 | 07.05.2019 | 01.10.2019 | Sachüberschrift geändert | GS 2019, 15 |
 | § 29 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
 | § 30 | 07.05.2019 | 01.10.2019 | Sachüberschrift geändert | GS 2019, 15 |
@@ -1811,6 +1843,13 @@ GS 2016, 8
 | § 123 Abs. 4, a) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
 | § 125 Abs. 1, d) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
 | § 126 Abs. 2 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
+| § 136 <sup>bis</sup> | 07.11.2023 | 01.07.2024 | eingefügt | GS 2023, 50 |
+| § 138 | 07.11.2023 | 01.07.2024 | Sachüberschrift geändert | GS 2023, 50 |
+| § 138 Abs. 1 | 07.11.2023 | 01.07.2024 | geändert | GS 2023, 50 |
+| § 138 Abs. 1, a) | 07.11.2023 | 01.07.2024 | eingefügt | GS 2023, 50 |
+| § 138 Abs. 1, b) | 07.11.2023 | 01.07.2024 | eingefügt | GS 2023, 50 |
+| § 138 Abs. 1, c) | 07.11.2023 | 01.07.2024 | eingefügt | GS 2023, 50 |
+| § 138 Abs. 2 | 07.11.2023 | 01.07.2024 | eingefügt | GS 2023, 50 |
 | § 140<sup>bis</sup> | 31.08.2021 | 01.07.2022 | eingefügt | GS 2021, 39 |
 | Titel 3.1<sup>bis</sup>. | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
 | § 143<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
@@ -1879,11 +1918,15 @@ GS 2016, 8
 [^58]: SR 916.441.22.
 [^59]: SR 822.11.
 [^60]: SR 221.214.1.
-[^61]: BGS 940.11.
-[^62]: BGS 512.41.
-[^63]: BGS 721.532.
-[^64]: BGS 125.12.
-[^65]: BGS 125.12.
-[^66]: BGS 614.11.
-[^67]: SR 220.
-[^68]: SR 312.0.
+[^61]: SR 941.298.1.
+[^62]: SR 941.298.1.
+[^63]: SR 941.298.1.
+[^64]: SR 941.298.1.
+[^65]: BGS 940.11.
+[^66]: BGS 512.41.
+[^67]: BGS 721.532.
+[^68]: BGS 125.12.
+[^69]: BGS 125.12.
+[^70]: BGS 614.11.
+[^71]: SR 220.
+[^72]: SR 312.0.
