@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordonnance du 26 août 1998 sur l'assainissement des sites pollués (Ordonnance sur les sites contaminés, OSites)"
 short: "OSites"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20170501/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20170501-fr-xml-7.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20240701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assainissement des sites pollués
 
 (Ordonnance sur les sites contaminés, OSites[^1])
 
-du 26 août 1998 (État le 1<sup>er</sup> mai 2017)
+du 26 août 1998 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -57,7 +57,7 @@ On entend par *sites pollués* les emplacements d’une étendue limitée pollu�
 
 Les sites pollués ne peuvent être modifiés par la création ou la transformation de constructions et d’installations que:
 
-- a. s’ils ne nécessitent pas d’assainissement et si le projet n’engendre pas de besoin d’assainissement; ou
+- a. s’ils ne nécessitent pas d’assainissement et si le projet n’engendre pas de besoin d’assainissement, ou
 - b. si le projet n’entrave pas de manière considérable l’assainissement ultérieur des sites ou si ces derniers, dans la mesure où ils sont modifiés par le projet, sont assainis en même temps.
 
 ###### Art. 4 Exigences générales relatives aux mesures à prendre
@@ -66,11 +66,11 @@ Les mesures d’investigation, de surveillance et d’assainissement prises en v
 
 # Section 2 Cadastre des sites pollués
 
-###### Art. 5 Etablissement du cadastre
+###### Art. 5 Établissement du cadastre
 
 <sup>1</sup> L’autorité recense les sites pollués en dépouillant les données disponibles telles que cartes, inventaires et informations. Elle peut demander des renseignements aux détenteurs des sites ou à des tiers.
 
-<sup>2</sup> Elle communique au détenteur les données qu’elle prévoit d’inscrire au cadastre et lui donne la possibilité de se prononcer et de fournir des éclaircissements. A la demande du détenteur, elle rend une décision en constatation.
+<sup>2</sup> Elle communique au détenteur les données qu’elle prévoit d’inscrire au cadastre et lui donne la possibilité de se prononcer et de fournir des éclaircissements. À la demande du détenteur, elle rend une décision en constatation.
 
 <sup>3</sup>
 
@@ -150,7 +150,7 @@ Elle mentionne dans le cadastre que le site pollué:
 Un site pollué nécessite une surveillance du point de vue de la protection des eaux souterraines, sous réserve de l’al. 1<sup>bis</sup>:
 
 - a. si le lixiviat des matériaux présents sur le site dépasse la valeur de concentration mentionnée à l’annexe 1;
-- b. si, dans les eaux souterraines situées dans le secteur A<sub>u</sub> de protection des eaux, la concentration des substances s’écoulant du site dépasse, en aval à proximité du site, 10 % de la valeur de concentration mentionnée à l’annexe 1; ou
+- b. si, dans les eaux souterraines situées dans le secteur A<sub>u</sub> de protection des eaux, la concentration des substances s’écoulant du site dépasse, en aval à proximité du site, 10 % de la valeur de concentration mentionnée à l’annexe 1, ou
 - c. si, dans les eaux souterraines situées hors du secteur A<sub>u</sub> de protection des eaux, la concentration des substances s’écoulant du site dépasse, en aval à proximité du site, 40 % de la valeur de concentration mentionnée à l’annexe 1.[^5]
 
 <sup>1bis</sup> Si une surveillance de plusieurs années révèle que, en raison des caractéristiques du site et de l’évolution des concentrations de polluants au cours du temps, le site ne nécessitera très probablement pas d’assainissement selon l’al. 2, la surveillance du site n’est plus nécessaire.[^6]
@@ -161,7 +161,7 @@ Un site pollué nécessite un assainissement du point de vue de la protection de
 
 - a.[^7] si, dans les captages d’eaux souterraines destinés à l’usage public, on constate la présence, dans des concentrations dépassant le seuil de quantification, de substances provenant du site susceptibles de polluer les eaux;
 - b.[^8] si, dans les eaux souterraines situées dans le secteur A<sub>u</sub>[^9] de protection des eaux, la concentration des substances s’écoulant du site dépasse, en aval à proximité du site, la moitié de la valeur de concentration mentionnée dans l’annexe 1;
-- c.[^10] si, dans les eaux souterraines situées hors du secteur A<sub>u</sub> de protection des eaux, la concentration des substances s’écoulant du site dépasse, en aval à proximité du site, le double de la valeur de concentration mentionnée dans l’annexe 1; ou
+- c.[^10] si, dans les eaux souterraines situées hors du secteur A<sub>u</sub> de protection des eaux, la concentration des substances s’écoulant du site dépasse, en aval à proximité du site, le double de la valeur de concentration mentionnée dans l’annexe 1, ou
 - d. si, selon l’al. 1, let. a, le site nécessite une surveillance et qu’il présente un danger concret de pollution des eaux souterraines en raison d’une rétention ou d’une dégradation insuffisante des substances provenant du site.
 
 ###### Art. 10 Protection des eaux de surface
@@ -170,7 +170,7 @@ Un site pollué nécessite un assainissement du point de vue de la protection de
 
 Un site pollué nécessite une surveillance du point de vue de la protection des eaux de surface, sous réserve de l’al. 1<sup>bis</sup>:[^11]
 
-- a. si le lixiviat des matériaux présents sur le site, susceptible de porter atteinte à des eaux de surface, dépasse la valeur de concentration mentionnée à l’annexe 1; ou
+- a. si le lixiviat des matériaux présents sur le site, susceptible de porter atteinte à des eaux de surface, dépasse la valeur de concentration mentionnée à l’annexe 1, ou
 - b. si, dans l’eau qui s’écoule dans des eaux de surface, la concentration des substances provenant du site dépasse la valeur de concentration mentionnée à l’annexe 1.
 
 <sup>1bis</sup> Si une surveillance de plusieurs années révèle que, en raison des caractéristiques du site et de l’évolution des concentrations de polluants au cours du temps, le site ne nécessitera très probablement pas d’assainissement selon l’al. 2, la surveillance du site n’est plus nécessaire.[^12]
@@ -179,7 +179,7 @@ Un site pollué nécessite une surveillance du point de vue de la protection des
 
 Un site pollué nécessite un assainissement du point de vue de la protection des eaux de surface:
 
-- a. si, dans l’eau qui s’écoule dans des eaux de surface, la concentration des substances provenant du site dépasse dix fois la valeur de concentration mentionnée à l’annexe 1; ou
+- a. si, dans l’eau qui s’écoule dans des eaux de surface, la concentration des substances provenant du site dépasse dix fois la valeur de concentration mentionnée à l’annexe 1, ou
 - b. si, selon l’al. 1, let. a, le site nécessite une surveillance et qu’il présente un danger concret de pollution des eaux de surface en raison d’une rétention ou d’une dégradation insuffisante des substances provenant du site.
 
 ###### Art. 11[^13] Protection contre la pollution atmosphérique
@@ -228,7 +228,7 @@ Pour apprécier les buts et l’urgence de l’assainissement, les données suiv
 Quand l’assainissement vise à protéger les eaux souterraines, on s’écartera de ce but:
 
 - a. si, ce faisant, on réduit globalement la pollution de l’environnement;
-- b. si cela permet d’éviter des coûts disproportionnés; et
+- b. si cela permet d’éviter des coûts disproportionnés, et
 - c.[^17] si l’utilisation des eaux souterraines situées dans le secteur A<sub>u</sub> de protection des eaux est garantie ou si les eaux de surface en liaison hydraulique avec les eaux souterraines situées hors du secteur A<sub>u</sub> de protection des eaux satisfont aux exigences relatives à la qualité des eaux formulées dans la législation sur la protection des eaux.
 
 <sup>3</sup>
@@ -236,7 +236,7 @@ Quand l’assainissement vise à protéger les eaux souterraines, on s’écarte
 Quand l’assainissement vise à protéger les eaux de surface, on s’écartera du but:
 
 - a. si, ce faisant, on réduit globalement la pollution de l’environnement;
-- b. si cela permet d’éviter des coûts disproportionnés; et
+- b. si cela permet d’éviter des coûts disproportionnés, et
 - c. si les eaux satisfont aux exigences relatives à la qualité des eaux formulées dans la législation sur la protection des eaux.
 
 <sup>4</sup> Les assainissements sont particulièrement urgents lorsqu’une utilisation existante est entravée ou directement menacée.
@@ -251,7 +251,7 @@ Quand l’assainissement vise à protéger les eaux de surface, on s’écartera
 
 Le but de l’assainissement doit être atteint par des mesures qui permettent:
 
-- a. d’éliminer les substances dangereuses pour l’environnement (décontamination); ou
+- a. d’éliminer les substances dangereuses pour l’environnement (décontamination), ou
 - b. d’empêcher et de surveiller durablement la dissémination des substances dangereuses dans l’environnement (confinement).
 
 <sup>2</sup> …[^19]
@@ -285,7 +285,15 @@ Se basant sur l’évaluation, elle rend une décision fixant en particulier:
 - b. les mesures d’assainissement, le suivi ainsi que les délais à respecter;
 - c. les autres charges et conditions à remplir pour la protection de l’environnement.
 
-###### Art. 19[^21] Suivi
+<sup>3</sup>
+
+Dans des cas exceptionnels, elle peut, avec l’accord de l’Office fédéral de l’environnement (OFEV), approuver la remise en place de matériaux d’excavation pollués qui ne remplissent pas les exigences de valorisation visées à l’art. 19 de l’ordonnance du 4 décembre 2015 sur les déchets[^21] sur le site d’où proviennent ces matériaux:
+
+- a. si, ce faisant, on réduit globalement la pollution de l’environnement;
+- b. s’il est prouvé que les matériaux d’excavation remis en place n’engendrent pas d’atteintes nuisibles ou incommodantes et qu’il n’existe pas de danger concret que de telles atteintes apparaissent, et
+- c. si le site est surveillé à long terme.[^22]
+
+###### Art. 19[^23] Suivi
 
 Les personnes tenues d’assainir le site doivent informer l’autorité des mesures d’assainissement prises et prouver que les objectifs de l’assainissement ont été atteints. L’autorité prend position.
 
@@ -301,25 +309,25 @@ Les personnes tenues d’assainir le site doivent informer l’autorité des mes
 
 # Section 7 Dispositions finales
 
-###### Art. 21[^22] Exécution
+###### Art. 21[^24] Exécution
 
-<sup>1</sup> Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie l’exécution à la Confédération. Ils notifient à l’OFEV pour la fin de l’année civile les données mentionnées à l’art. 5, al. 3 et 5, et à l’art. 6, ainsi que celles mentionnées à l’art. 17 pour les sites assainis.[^23]<sup>,</sup>[^24]
+<sup>1</sup> Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie l’exécution à la Confédération. Ils notifient à l’OFEV pour la fin de l’année civile les données mentionnées à l’art. 5, al. 3 et 5, et à l’art. 6, ainsi que celles mentionnées à l’art. 17 pour les sites assainis.[^25]<sup>,</sup>[^26]
 
-<sup>1bis</sup> L’OFEV évalue les données et informe régulièrement le public sur l’état de la gestion des sites contaminés.[^25]
+<sup>1bis</sup> L’OFEV évalue les données et informe régulièrement le public sur l’état de la gestion des sites contaminés.[^27]
 
-<sup>2</sup> Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 41, al. 2 et 4, LPE; les dispositions légales sur l’obligation de garder le secret sont réservées. Lorsque les autorités fédérales renoncent à rendre une décision pour fixer des mesures d’assainissement (art. 23, al. 3), elles consultent les cantons concernés au sujet des mesures prévues.[^26]
+<sup>2</sup> Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’OFEV[^28] et des cantons est régie par l’art. 41, al. 2 et 4, LPE; les dispositions légales sur l’obligation de garder le secret sont réservées. Lorsque les autorités fédérales renoncent à rendre une décision pour fixer des mesures d’assainissement (art. 23, al. 3), elles consultent les cantons concernés au sujet des mesures prévues.[^29]
 
-<sup>3</sup> Les autorités fédérales définissent la marche à suivre pour le classement des sites pollués (art. 5, al. 4), l’établissement d’une liste de priorités (art. 5, al. 5) et la suppression d’une inscription au cadastre (art. 6, al. 2).[^27]
+<sup>3</sup> Les autorités fédérales définissent la marche à suivre pour le classement des sites pollués (art. 5, al. 4), l’établissement d’une liste de priorités (art. 5, al. 5) et la suppression d’une inscription au cadastre (art. 6, al. 2).[^30]
 
 <sup>4</sup> Elles renseignent régulièrement les cantons concernés sur les indications figurant dans le cadastre (art. 5 et 6). Ceux-ci inscrivent dans leur cadastre une annotation renvoyant aux sites pollués correspondants.
 
-###### Art. 22[^28]
+###### Art. 22[^31]
 
 ###### Art. 23 Collaboration avec les personnes concernées
 
 <sup>1</sup> Pour l’exécution de la présente ordonnance, les autorités collaborent avec les personnes directement concernées. Elles examinent en particulier l’opportunité d’appliquer, pour l’exécution de la présente ordonnance, les mesures prévues dans les accords conclus de plein gré par les secteurs économiques.
 
-<sup>2</sup> Les autorités s’attachent à s’entendre avec les personnes directement concernées sur les évaluations à effectuer et sur les mesures à prendre pour satisfaire aux exigences de la présente ordonnance. A cet effet, elles consultent le plus tôt possible les personnes directement concernées.
+<sup>2</sup> Les autorités s’attachent à s’entendre avec les personnes directement concernées sur les évaluations à effectuer et sur les mesures à prendre pour satisfaire aux exigences de la présente ordonnance. À cet effet, elles consultent le plus tôt possible les personnes directement concernées.
 
 <sup>3</sup> Elles peuvent renoncer à rendre des décisions si l’exécution des mesures d’investigation, de surveillance et d’assainissement requises est assurée d’une autre manière.
 
@@ -334,15 +342,15 @@ Il peut être dérogé à la procédure régie par la présente ordonnance lorsq
 
 ###### Art. 25 Directives
 
-Pour élaborer des directives concernant l’application de la présente ordonnance, l’office collabore avec les cantons et les organisations économiques concernées.
+Pour élaborer des directives concernant l’application de la présente ordonnance, l’OFEV collabore avec les cantons et les organisations économiques concernées.
 
-###### Art. 25a[^29] Géoinformation
+###### Art. 25a[^32] Géoinformation
 
-L’office prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^30].
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^33].
 
 ###### Art. 26 Modification du droit en vigueur
 
-…[^31]
+…[^34]
 
 ###### Art. 27 Disposition transitoire
 
@@ -368,11 +376,11 @@ Annexe 1
 
 <sup>3</sup> S’il est possible de prélever des échantillons de l’eau de percolation sur des sites à pollution particulièrement hétérogène (p. ex. les sites de stockage définitifs), ces échantillons pourront être considérés comme des lixiviats.
 
-<sup>4</sup> Pour évaluer les atteintes causées par des substances volatiles[^32], on considère l’eau de percolation comme lixiviat; s’il n’est pas possible de prélever des échantillons de l’eau de percolation, la concentration de cette dernière sera calculée à partir des mesures de la concentration de l’air interstitiel.
+<sup>4</sup> Pour évaluer les atteintes causées par des substances volatiles[^35], on considère l’eau de percolation comme lixiviat; s’il n’est pas possible de prélever des échantillons de l’eau de percolation, la concentration de cette dernière sera calculée à partir des mesures de la concentration de l’air interstitiel.
 
 <sup>5</sup> Il est possible de renoncer à une analyse du lixiviat selon l’al. 2 lorsque l’on peut constater, sur la base d’autres indications telles que la composition ou la provenance des matériaux présents sur le site, les paramètres totaux, les analyses écotoxicologiques ou les déductions mathématiques à partir des teneurs globales, que la valeur de concentration a été dépassée ou non.
 
-<sup>6</sup> L’office édicte des directives sur le prélèvement d’échantillons, la préparation des lixiviats et leur analyse ainsi que sur l’évaluation des atteintes par des substances volatiles.
+<sup>6</sup> L’OFEV édicte des directives sur le prélèvement d’échantillons, la préparation des lixiviats et leur analyse ainsi que sur l’évaluation des atteintes par des substances volatiles.
 
 | Substance | Valeur de concentration |
 |---|---|
@@ -388,7 +396,7 @@ Annexe 1
 | Mercure | 0,001 mg Hg/l |
 | Argent | 0,1 mg Ag/l |
 | Zinc | 5 mg Zn/l |
-| Etain | 20 mg Sn/l |
+| Étain | 20 mg Sn/l |
 | Ammonium** | 0,5 mg NH4+/l |
 | Cyanure (libre) | 0,05 mg CN<sup>-</sup>/l |
 | Fluorure | 1,5 mg F<sup>-</sup>/l |
@@ -452,7 +460,7 @@ Annexe 1
 | – Indéno(1,2,3-cd)pyrène | 0,5 µg/l <sup>c</sup> |
 | – Naphtalène | 1 mg/l |
 | – Pyrène | 1 mg/l <sup>c</sup> |
-| <sup>a.</sup> Seuil de quantification<sup>b.</sup> PCB: la somme des 6 isomères 28, 52, 101, 138, 153 et 180 multipliée par 4.3 ne doit pas dépasser la valeur de concentration.<sup>c.</sup> En principe indécelable dans le lixiviat à de telles concentrations.* Evalué selon l’al. 4** Ne s’<br>applique qu’aux eaux de surface. |  |
+| <sup>a.</sup> Seuil de quantification<sup>b.</sup> PCB: la somme des 6 isomères 28, 52, 101, 138, 153 et 180 multipliée par 4.3 ne doit pas dépasser la valeur de concentration.<sup>c.</sup> En principe indécelable dans le lixiviat à de telles concentrations.* Évalué selon l’al. 4** Ne s’<br>applique qu’aux eaux de surface. |  |
 
 Annexe 2
 
@@ -460,7 +468,7 @@ Annexe 2
 
 # Valeurs de concentration pour l’évaluation de l’air interstitiel des sites pollués
 
-<sup>1</sup> Pour évaluer l’air interstitiel des sites pollués, on se basera sur les valeurs de concentration du tableau ci-après. Si le site dégage des émissions pour lesquelles aucune valeur de concentration n’a été déterminée, par exemple des odeurs ou de la poussière, il nécessite un assainissement lorsque les émissions risquent de devenir des immissions excessives au sens de l’ordonnance du 16 décembre 1985[^33] sur la protection de l’air.
+<sup>1</sup> Pour évaluer l’air interstitiel des sites pollués, on se basera sur les valeurs de concentration du tableau ci-après. Si le site dégage des émissions pour lesquelles aucune valeur de concentration n’a été déterminée, par exemple des odeurs ou de la poussière, il nécessite un assainissement lorsque les émissions risquent de devenir des immissions excessives au sens de l’ordonnance du 16 décembre 1985[^36] sur la protection de l’air.
 
 <sup>2</sup> Le prélèvement d’échantillons et l’analyse de l’air interstitiel sont soumis aux exigences suivantes:
 
@@ -469,7 +477,7 @@ Annexe 2
 
 <sup>3</sup> Il est possible de renoncer au prélèvement d’air interstitiel si l’on dispose d’une autre preuve que les valeurs de concentration dans l’air interstitiel ne peuvent pas être dépassées, notamment si l’on connaît exactement la composition et la provenance des matériaux présents sur le site.
 
-<sup>4</sup> L’office édicte des directives sur le prélèvement d’échantillons et l’analyse de l’air interstitiel.
+<sup>4</sup> L’OFEV édicte des directives sur le prélèvement d’échantillons et l’analyse de l’air interstitiel.
 
 | Substance | Valeur de concentration |
 |---|---|
@@ -557,33 +565,36 @@ Pour évaluer le besoin d’assainissement de sols, on se basera sur les valeurs
 [^1]: RO 1998 2828
 [^2]: RS 814.01
 [^3]: RO 1999 2251
-[^4]: Introduit par le ch. 9 de l’annexe 6 à l’O du 4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
-[^5]: Nouvelle teneur selon le ch. I à l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
-[^6]: Introduit par le ch. I à l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
+[^4]: Introduit par l’annexe 6 ch. 9 de l’O du 4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
+[^6]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2589).
-[^8]: Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des eaux, en vigueur depuis le 1er janv. 1999 (RO 1998 2863).
-[^9]: Conformément à l’art. 29 al. 1 let. a à l’O du 28 oct. 1998 sur la protection des eaux (RS 814.201).
-[^10]: Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des eaux, en vigueur depuis le 1er janv. 1999 (RO 1998 2863).
-[^11]: Nouvelle teneur selon le ch. I à l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
-[^12]: Introduit par le ch. I à l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
+[^8]: Nouvelle teneur selon le ch. 5 de l’annexe 5 de l’O du 28 oct. 1998 sur la protection des eaux, en vigueur depuis le 1er janv. 1999 (RO 1998 2863).
+[^9]: Conformément à l’art. 29 al. 1 let. a de l’O du 28 oct. 1998 sur la protection des eaux (RS 814.201).
+[^10]: Nouvelle teneur selon le l’annexe 5 ch. 5 de l’O du 28 oct. 1998 sur la protection des eaux, en vigueur depuis le 1er janv. 1999 (RO 1998 2863).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
+[^12]: Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2589).
-[^14]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
+[^14]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
 [^15]: RS 814.12
-[^16]: Nouvelle teneur selon le ch. I à l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
-[^17]: Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des eaux, en vigueur depuis le 1er janv. 1999 (RO 1998 2863).
-[^18]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er août 2012 (RO 2012 2905).
+[^17]: Nouvelle teneur selon le l’annexe 5 ch. 5 de l’O du 28 oct. 1998 sur la protection des eaux, en vigueur depuis le 1er janv. 1999 (RO 1998 2863).
+[^18]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
 [^19]: Abrogé par le ch. I de l’O du 22 mars 2017, avec effet au 1er mai 2017 (RO 2017 2589).
 [^20]: Actuellement al. 4.
-[^21]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
-[^22]: Nouvelle teneur selon le ch. II 16 à l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^23]: Nouvelle teneur de la phrase selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2589).
-[^24]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
-[^25]: Introduit par le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
-[^26]: Nouvelle teneur selon le ch. I 2 à l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3379).
-[^27]: Nouvelle teneur selon le ch. I 2 à l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3379).
-[^28]: Abrogé par le ch. II 16 à l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^29]: Introduit par le ch. 11 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-[^30]: RS 510.620
-[^31]: Les mod. peuvent être consultées au RO 1998 2261.
-[^32]: Signalées par un * dans le tableau.
-[^33]: RS 814.318.142.1
+[^21]: RS 814.600
+[^22]: Introduit par le ch. I de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 253).
+[^23]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
+[^24]: Nouvelle teneur selon le ch. II 16 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^25]: Nouvelle teneur de la phrase selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2589).
+[^26]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
+[^27]: Introduit par l’annexe ch. II 2 de l’O du 26 sept. 2008 relative à la taxe pour l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RO 2008 4771).
+[^28]: Nouvelle expression selon le ch. I de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 253). Il a été tenu compte de cette mod. dans tout le texte.
+[^29]: Nouvelle teneur selon le ch. I 2 de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3379).
+[^30]: Nouvelle teneur selon le ch. I 2 de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3379).
+[^31]: Abrogé par le ch. II 16 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^32]: Introduit par l’annexe 2 ch. 11 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^33]: RS 510.620
+[^34]: Les mod. peuvent être consultées au RO 1998 2261.
+[^35]: Signalées par un * dans le tableau.
+[^36]: RS 814.318.142.1
