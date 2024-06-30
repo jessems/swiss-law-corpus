@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "553.1"
 title: "Gastwirtschaftsgesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/553.1/versions/3002/show_as_json"
+version: "2024-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/553.1/versions/3642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14049"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gastwirtschaftsgesetz
 
 (GWG)
 
-vom 26.11.1995 (Stand 01.11.2020)
+vom 26.11.1995 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -48,7 +48,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Dieses Gesetz wird nicht angewendet auf:
 
-- a) Spitäler, Alters-, Pflege-, Erziehungs- und andere Heime mit sozialem Zweck, Jugendherbergen sowie Schul- und Betriebskantinen, soweit Speisen und Getränke nicht an Dritte abgegeben werden. Besucher und Personal gelten nicht als Dritte;
+- a)\* Spitäler, Alters-, Pflege-, Erziehungs- und andere Heime mit sozialem Zweck, Jugendherbergen sowie Schul- und Betriebskantinen, soweit Speisen und Getränke nicht an Dritte abgegeben werden. Besucherinnen und Besucher sowie Personal gelten nicht als Dritte;
 - b) Lokale von Vereinen, wenn:
   -  sie ausschliesslich im Rahmen von Vereinsanlässen betrieben werden;
   -  sie nur Mitgliedern und einzelnen Gästen in deren Begleitung zugänglich sind;
@@ -77,9 +77,9 @@ als Gesetz:[^3]
 - a) für einen Betrieb;
 - b) für einen Anlass.
 
-###### Art. 5 Inhaber
+###### Art. 5 Inhaberin oder Inhaber\*
 
-<sup>1</sup> Das Patent lautet auf den verantwortlichen Betriebsleiter und ist nicht übertragbar.
+<sup>1</sup> Das Patent lautet auf die verantwortliche Betriebsleiterin oder den verantwortlichen Betriebsleiter und ist nicht übertragbar.\*
 
 ## (1.3.) 3. Zuständigkeit
 
@@ -91,9 +91,9 @@ als Gesetz:[^3]
 
 ## (2.1.) 1. Patent für einen Betrieb
 
-###### Art. 7 Voraussetzungen a) Gesuchsteller 1. allgemein
+###### Art. 7 Voraussetzungen a) Gesuchstellerin oder Gesuchsteller 1. allgemein\*
 
-<sup>1</sup> Das Patent für einen Betrieb wird erteilt, wenn der Gesuchsteller:
+<sup>1</sup> Das Patent für einen Betrieb wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:\*
 
 - a) handlungsfähig ist;[^6]
 - b) charakterlich geeignet ist;
@@ -107,7 +107,7 @@ als Gesetz:[^3]
 - a) Kenntnisse in der Lebensmittelhygiene und in der Suchtprävention hat;
 - b) in den letzten zwei Jahren nicht wiederholt oder in schwerwiegender Weise Vorschriften der Gesundheits-, der Lebensmittel-, der Fremden-, der Wirtschaftspolizei, des Arbeitsrechts oder der Betäubungsmittelgesetzgebung verletzt hat.
 
-<sup>2</sup> Kenntnisse in der Lebensmittelhygiene und in der Suchtprävention kann der Gesuchsteller nachweisen durch:
+<sup>2</sup> Kenntnisse in der Lebensmittelhygiene und in der Suchtprävention kann die Gesuchstellerin oder der Gesuchsteller nachweisen durch:\*
 
 - 1. einen eidgenössischen Fähigkeitsausweis über eine vom Bundesamt für Industrie, Gewerbe und Arbeit anerkannte Berufslehre in den Bereichen Gastwirtschaft/Hauswirtschaft oder Nahrung/Getränke;
 - 2. wenigstens drei Jahre Berufserfahrung auf dem Gebiet der Lebensmittelhygiene im Gastgewerbe;
@@ -133,7 +133,7 @@ als Gesetz:[^3]
 
 <sup>3</sup> Patente mit Berechtigung zum Alkoholausschank werden nicht erteilt:
 
-- a) für Betriebe in Schwimm- oder Strandbädern;
+- a)\* …
 - b) wenn wichtige polizeiliche Interessen, insbesondere jene des Jugendschutzes, erheblich gefährdet sind.
 
 ###### Art. 12 Verweigerung
@@ -162,7 +162,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Das Patent für einen Anlass wird erteilt, wenn:
 
-- a) der Gesuchsteller handlungsfähig[^8] und charakterlich geeignet ist und für eine einwandfreie Betriebsführung Gewähr bietet;
+- a)\* die Gesuchstellerin oder der Gesuchsteller handlungsfähig[^8] und charakterlich geeignet ist und für eine einwandfreie Betriebsführung Gewähr bietet;
 - b) der nachgesuchten gastgewerblichen Nutzung keine bau-, feuer- und lebensmittelpolizeilichen Vorschriften entgegenstehen.
 
 ###### Art. 15 Arten
@@ -180,7 +180,7 @@ als Gesetz:[^3]
 <sup>2</sup> In Beherbergungsbetrieben dürfen Speisen und Getränke ohne zeitliche Einschränkung abgegeben werden:
 
 - a) übernachtenden Gästen;
-- b) Teilnehmern von mehrtägigen Tagungen, die im Beherbergungsbetrieb stattfinden, wenn ein wesentlicher Teil der Teilnehmer im Beherberungsbetrieb übernachtet.
+- b)\* Teilnehmenden von mehrtägigen Tagungen, die im Beherbergungsbetrieb stattfinden, wenn ein wesentlicher Teil der Teilnehmerinnen und Teilnehmer im Beherberungsbetrieb übernachtet.
 
 ###### Art. 17 Änderung und Aufhebung a) für alle Betriebe
 
@@ -201,50 +201,50 @@ als Gesetz:[^3]
 
 ###### Art. 19 2. für bestimmte Anlässe
 
-<sup>1</sup> Für einen bestimmten Anlass kann die Schliessungszeit auf Gesuch des Patentinhabers verkürzt oder aufgehoben werden.
+<sup>1</sup> Für einen bestimmten Anlass kann die Schliessungszeit auf Gesuch der Patentinhaberin oder des Patentinhabers verkürzt oder aufgehoben werden.\*
 
-## (2.4.) 4. Pflichten des Patentinhabers
+## (2.4.) 4. Pflichten der Patentinhaberin oder des Patentinhabers\*
 
 ###### Art. 20\* Betriebsführung
 
-<sup>1</sup> Der Patentinhaber führt den Betrieb selbst.
+<sup>1</sup> Die Patentinhaberin oder der Patentinhaber führt den Betrieb selbst.\*
 
-<sup>2</sup> Er ist während der überwiegenden Dauer der Öffnungszeit, insbesondere während der Hauptbetriebszeiten, im Betrieb anwesend. Ist er verhindert, setzt er einen geeigneten Stellvertreter ein.
+<sup>2</sup> Diese Person ist während der überwiegenden Dauer der Öffnungszeit, insbesondere während der Hauptbetriebszeiten, im Betrieb anwesend. Ist sie verhindert, setzt sie eine geeignete Stellvertretung ein.\*
 
-<sup>3</sup> Er ist für die Einhaltung der Vorschriften dieses Gesetzes durch Personen, die im Betrieb mitwirken oder bewilligungsfrei Veranstaltungen durchführen, verantwortlich.
+<sup>3</sup> Sie ist für die Einhaltung der Vorschriften dieses Gesetzes durch Personen, die im Betrieb mitwirken oder bewilligungsfrei Veranstaltungen durchführen, verantwortlich.\*
 
 ###### Art. 21 Sorge für Ordnung a) allgemein
 
-<sup>1</sup> Der Patentinhaber sorgt für Ordnung.
+<sup>1</sup> Die Patentinhaberin oder der Patentinhaber sorgt für Ordnung.\*
 
-<sup>2</sup> Er hat insbesondere:
+<sup>2</sup> Diese Person hat insbesondere:\*
 
 - a) dafür zu sorgen, dass die Nachbarschaft nicht durch übermässige Einwirkungen belästigt wird;
 - b) den Beginn der Schliessungszeit eine Viertelstunde vorher anzukünden und die Gäste zum rechtzeitigen Verlassen des Betriebes aufzufordern;
 - c)\* …
 - d) Art und Preise der gastgewerblichen Leistungen gut sichtbar bekanntzugeben;
-- e) Gäste, die der Aufforderung zur Einhaltung der Ordnung keine Folge leisten, wegzuweisen. Kann er die Wegweisung nicht durchsetzen, nimmt er die Hilfe der Polizei in Anspruch.
+- e)\* Gäste, die der Aufforderung zur Einhaltung der Ordnung keine Folge leisten, wegzuweisen. Kann sie die Wegweisung nicht durchsetzen, nimmt sie die Hilfe der Polizei in Anspruch.
 
 ###### Art. 22 b) bei Berechtigung zum Alkoholausschank
 
-<sup>1</sup> Der Inhaber eines Patentes mit Berechtigung zum Alkoholausschank:
+<sup>1</sup> Die Inhaberin oder der Inhaber eines Patentes mit Berechtigung zum Alkoholausschank:\*
 
 - a) darf die Gäste nicht zu übermässigem Alkoholkonsum veranlassen;
 - b) hat wenigstens drei alkoholfreie Getränke billiger anzubieten als das günstigste alkoholische Getränk gleicher Menge.
 
-<sup>2</sup> Er darf keine alkoholischen Getränke abgeben:
+<sup>2</sup> Diese Person darf keine alkoholischen Getränke abgeben:\*
 
 - 1. Betrunkenen;
 - 2.\* …
 - 3. Jugendlichen unter 16 Jahren.[^9]
 
-<sup>3</sup> Er darf Jugendlichen unter 18 Jahren keine gebrannten Wasser[^10] abgeben.
+<sup>3</sup> Sie darf Jugendlichen unter 18 Jahren keine gebrannten Wasser[^10] abgeben.\*
 
 # (3.) III. Kleinhandel mit gebrannten Wassern[^11]
 
 ###### Art. 23 Patent für einen Betrieb a) Voraussetzungen
 
-<sup>1</sup> Das Patent für einen Betrieb wird erteilt, wenn der Gesuchsteller:
+<sup>1</sup> Das Patent für einen Betrieb wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:\*
 
 - a) handlungsfähig ist;[^12]
 - b) charakterlich geeignet ist und Gewähr für eine einwandfreie Betriebsführung bietet;
@@ -283,16 +283,16 @@ als Gesetz:[^3]
 
 <sup>1</sup> Mit Busse wird bestraft, wer ohne Patent eine gastgewerbliche Tätigkeit oder den Kleinhandel mit gebrannten Wassern[^15] ausübt.
 
-###### Art. 28 b) Patentinhaber
+###### Art. 28 b) Patentinhaberin oder Patentinhaber\*
 
-<sup>1</sup> Mit Busse wird der Patentinhaber bestraft, der:
+<sup>1</sup> Mit Busse wird die Patentinhaberin oder der Patentinhaber bestraft, die oder der:\*
 
 - a) Pflichten verletzt, soweit dies nicht nach besonderen Vorschriften geahndet wird;
 - b) während der Schliessungszeit Gäste bewirtet, deren Anwesenheit duldet oder den Kontrollorganen verheimlicht.
 
 ###### Art. 29 c) Gäste
 
-<sup>1</sup> Mit Busse werden Gäste bestraft, die den Anordnungen des Patentinhabers oder seines Stellvertreters zur Einhaltung der Ordnung keine Folge leisten.
+<sup>1</sup> Mit Busse werden Gäste bestraft, die den Anordnungen der Patentinhaberin oder des Patentinhabers oder ihrer oder seiner Stellvertretung zur Einhaltung der Ordnung keine Folge leisten.\*
 
 ###### Art. 29<sup>bis</sup>\* Kleinhandel
 
@@ -328,7 +328,7 @@ als Gesetz:[^3]
 
 ###### Art. 35 d) Dienstbarkeitsverträge
 
-<sup>1</sup> Bestehende Dienstbarkeitsverträge, die zugunsten des Staates Ausschank und Verkauf alkoholischer Getränke auf einem Grundstück verbieten, werden auf Begehren des Eigentümers aufgelöst.
+<sup>1</sup> Bestehende Dienstbarkeitsverträge, die zugunsten des Staates Ausschank und Verkauf alkoholischer Getränke auf einem Grundstück verbieten, werden auf Begehren der Eigentümerin oder des Eigentümers aufgelöst.\*
 
 <sup>2</sup> Die Regierung regelt durch Verordnung die Rückerstattung der Entschädigung und deren Verwendung.
 
@@ -350,14 +350,39 @@ nGS 37–63
 |---|---|---|---|---|
 | Erlass | Grunderlass | 37–63 | 26.11.1995 | 01.04.1996 |
 | Art. 2 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 2, Abs. 1, a) | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 5 | Artikeltitel geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 5, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 7 | Artikeltitel geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 7, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 8, Abs. 2 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 11, Abs. 3, a) | aufgehoben | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 14, Abs. 1, a) | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
 | Art. 16 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 16, Abs. 2, b) | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 19, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Gliederungstitel 2.4. | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
 | Art. 20 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 20, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 20, Abs. 2 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 20, Abs. 3 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 21, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 21, Abs. 2 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
 | Art. 21, Abs. 2, c) | aufgehoben | 2020-066 | 21.04.2020 | 01.11.2020 |
+| Art. 21, Abs. 2, e) | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 22, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 22, Abs. 2 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
 | Art. 22, Abs. 2, 2. | aufgehoben | 34-24 | 14.01.1999 | *keine Angabe* |
+| Art. 22, Abs. 3 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 23, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
 | Art. 26, Abs. 1, b) | aufgehoben | 34-24 | 14.01.1999 | *keine Angabe* |
 | Gliederungstitel 3<sup>bis</sup>. | eingefügt | 34-24 | 14.01.1999 | *keine Angabe* |
 | Art. 26<sup>bis</sup> | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 28 | Artikeltitel geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 28, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 29, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
 | Art. 29<sup>bis</sup> | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 35, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -373,6 +398,31 @@ nGS 37–63
 | 22.01.2008 | *keine Angabe* | Art. 26<sup>bis</sup> | geändert | 43-70 |
 | 22.01.2008 | *keine Angabe* | Art. 29<sup>bis</sup> | geändert | 43-70 |
 | 21.04.2020 | 01.11.2020 | Art. 21, Abs. 2, c) | aufgehoben | 2020-066 |
+| 25.06.2024 | 01.07.2024 | Art. 2, Abs. 1, a) | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 5 | Artikeltitel geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 5, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 7 | Artikeltitel geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 7, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 8, Abs. 2 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 11, Abs. 3, a) | aufgehoben | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 14, Abs. 1, a) | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 16, Abs. 2, b) | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 19, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Gliederungstitel 2.4. | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 20, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 20, Abs. 2 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 20, Abs. 3 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 21, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 21, Abs. 2 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 21, Abs. 2, e) | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 22, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 22, Abs. 2 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 22, Abs. 3 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 23, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 28 | Artikeltitel geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 28, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 29, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 35, Abs. 1 | geändert | 2024-022 |
 
 [^1]: ABl 1994, 2447.
 [^2]: Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874, SR 101.
@@ -383,7 +433,7 @@ nGS 37–63
 [^7]: VV zur Bundesgesetzgebung über die Betäubungsmittel, sGS 314.5.
 [^8]: Siehe Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 [^9]: Siehe Art. 136 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
-[^10]: Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^10]: Siehe Art. 41 Abs. 1 Bst. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
 [^11]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
 [^12]: Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 [^13]: Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
