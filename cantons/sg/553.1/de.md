@@ -3,741 +3,442 @@ jurisdiction: "SG"
 number: "553.1"
 title: "Gastwirtschaftsgesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/238069/de"
+version: "2024-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/553.1/versions/3642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14049"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 553.1
 
 Gastwirtschaftsgesetz
-vom 26. November 1995 (Stand 1. November 2020)
+
+(GWG)
+
+vom 26.11.1995 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 25. Oktober 19941 Kenntnis genommen und
+
+hat von der Botschaft des Regierungsrates vom 25. Oktober 1994[^1] Kenntnis genommen und
+
 erlässt
-gestützt auf Art. 31 Abs. 2 und Art. 32quater der Bundesverfassung vom 29. Mai
-18742
-als Gesetz:3
 
-I. Allgemeine Bestimmungen
-1. Geltungsbereich
-Art. 1
+gestützt auf Art. 31 Abs. 2 und Art. 32quater der Bundesverfassung vom 29. Mai 1874[^2]
 
-(1.)
-(1.1.)
+als Gesetz:[^3]
 
-Grundsatz
+# (1.) I. Allgemeine Bestimmungen
 
-Dieses Gesetz regelt:
-a) die gastgewerbliche Tätigkeit, soweit sie gewerbsmässig ausgeübt wird;
-b) den Kleinhandel mit gebrannten Wassern.4
-1
+## (1.1.) 1. Geltungsbereich
 
-Als gastgewerbliche Tätigkeit gilt:
-1. die Abgabe alkoholischer Getränke zum Genuss an Ort und Stelle;
-2. die Abgabe von Speisen und alkoholfreien Getränken zum Genuss an Ort und
-Stelle, wenn der Betrieb wenigstens sechs Steh- oder Sitzplätze hat;
-3. die Durchführung von Veranstaltungen, an denen mitgebrachte und angelieferte Speisen und Getränke konsumiert werden.
-2
+###### Art. 1 Grundsatz
 
-1
-2
-3
-4
+<sup>1</sup> Dieses Gesetz regelt:
 
-ABl 1994, 2447.
-Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874, SR 101.
-Abgekürzt GWG. nGS 31–14. Vom Grossen Rat erlassen am 11. Mai 1995; in der Volksabstimmung angenommen und rechtsgültig geworden am 26. November 1995; in Vollzug ab 1.
-April 1996.
-Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932,
-SR 680.
+- a) die gastgewerbliche Tätigkeit, soweit sie gewerbsmässig ausgeübt wird;
+- b) den Kleinhandel mit gebrannten Wassern.[^4]
+
+<sup>2</sup> Als gastgewerbliche Tätigkeit gilt:
+
+- 1. die Abgabe alkoholischer Getränke zum Genuss an Ort und Stelle;
+- 2. die Abgabe von Speisen und alkoholfreien Getränken zum Genuss an Ort und Stelle, wenn der Betrieb wenigstens sechs Steh- oder Sitzplätze hat;
+- 3. die Durchführung von Veranstaltungen, an denen mitgebrachte und angelieferte Speisen und Getränke konsumiert werden.
+
+###### Art. 2\* Ausnahmen
+
+<sup>1</sup> Dieses Gesetz wird nicht angewendet auf:
+
+- a)\* Spitäler, Alters-, Pflege-, Erziehungs- und andere Heime mit sozialem Zweck, Jugendherbergen sowie Schul- und Betriebskantinen, soweit Speisen und Getränke nicht an Dritte abgegeben werden. Besucherinnen und Besucher sowie Personal gelten nicht als Dritte;
+- b) Lokale von Vereinen, wenn:
+  -  sie ausschliesslich im Rahmen von Vereinsanlässen betrieben werden;
+  -  sie nur Mitgliedern und einzelnen Gästen in deren Begleitung zugänglich sind;
+  -  der Betrieb der Vereinswirtschaft innerhalb der Vereinstätigkeit eine untergeordnete Stellung einnimmt;
+- c) Warenverkaufsautomaten für Speisen und alkoholfreie Getränke;
+- d) Degustationen von Speisen sowie alkoholfreien und nichtgebrannten alkoholischen Getränken;
+- e) Beherbergungsbetriebe, in denen übernachtenden Gästen nur Getränke im Zimmer und nur Frühstück abgegeben werden;
+- f) Landwirtschaftsbetriebe, wenn durch die Abgabe von Speisen und Getränken an übernachtende Gäste Nebeneinkünfte erzielt werden;
+- g) den Handel mit im schweizerischen Arzneibuch aufgeführten alkoholischen Arzneizubereitungen;
+- h) gemeinnützige alkoholfreie Gelegenheitswirtschaften sowie alkoholfreie Jugendhäuser (Jugendcafés);
+- i) Sömmerungsbetriebe mit höchstens 18 Sitzplätzen, wenn die gastgewerbliche Tätigkeit zur Hauptsache der Direktvermarktung der Alpprodukte dient.
+
+## (1.2.) 2. Patent
+
+###### Art. 3 Grundsatz
+
+<sup>1</sup> Eines Patentes bedürfen:
+
+- a) die gastgewerbliche Tätigkeit;
+- b) der Kleinhandel mit gebrannten Wassern.[^5]
+
+###### Art. 4 Arten
+
+<sup>1</sup> Erteilt wird das Patent:
+
+- a) für einen Betrieb;
+- b) für einen Anlass.
+
+###### Art. 5 Inhaberin oder Inhaber\*
+
+<sup>1</sup> Das Patent lautet auf die verantwortliche Betriebsleiterin oder den verantwortlichen Betriebsleiter und ist nicht übertragbar.\*
+
+## (1.3.) 3. Zuständigkeit
+
+###### Art. 6 Politische Gemeinde
+
+<sup>1</sup> Die politische Gemeinde vollzieht die Gastwirtschaftsgesetzgebung.
+
+# (2.) II. Gastgewerbliche Tätigkeit
+
+## (2.1.) 1. Patent für einen Betrieb
+
+###### Art. 7 Voraussetzungen a) Gesuchstellerin oder Gesuchsteller 1. allgemein\*
+
+<sup>1</sup> Das Patent für einen Betrieb wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:\*
+
+- a) handlungsfähig ist;[^6]
+- b) charakterlich geeignet ist;
+- c) Gewähr für eine einwandfreie Betriebsführung bietet;
+- d) zur Nutzung des Betriebes berechtigt ist.
+
+###### Art. 8 2. Betriebsführung
+
+<sup>1</sup> Gewähr für eine einwandfreie Betriebsführung bietet insbesondere, wer:
+
+- a) Kenntnisse in der Lebensmittelhygiene und in der Suchtprävention hat;
+- b) in den letzten zwei Jahren nicht wiederholt oder in schwerwiegender Weise Vorschriften der Gesundheits-, der Lebensmittel-, der Fremden-, der Wirtschaftspolizei, des Arbeitsrechts oder der Betäubungsmittelgesetzgebung verletzt hat.
+
+<sup>2</sup> Kenntnisse in der Lebensmittelhygiene und in der Suchtprävention kann die Gesuchstellerin oder der Gesuchsteller nachweisen durch:\*
+
+- 1. einen eidgenössischen Fähigkeitsausweis über eine vom Bundesamt für Industrie, Gewerbe und Arbeit anerkannte Berufslehre in den Bereichen Gastwirtschaft/Hauswirtschaft oder Nahrung/Getränke;
+- 2. wenigstens drei Jahre Berufserfahrung auf dem Gebiet der Lebensmittelhygiene im Gastgewerbe;
+- 3. ein Diplom einer anerkannten höheren gastgewerblichen Fachschule;
+- 4. einen anerkannten Ausweis der Kantone;
+- 5. das Bestehen einer Prüfung in der Lebensmittelhygiene und in der Suchtprävention. Der Staat bietet Vorbereitungskurse an; er kann die Durchführung von Kursen und Prüfungen geeigneten Organisationen übertragen. Die Regierung regelt die Prüfung durch Verordnung.
+
+###### Art. 9 b) Nutzung
+
+<sup>1</sup> Der nachgesuchten gastgewerblichen Nutzung dürfen keine bau-, feuer- und lebensmittelpolizeilichen Vorschriften entgegenstehen.
+
+###### Art. 10 Dauer
+
+<sup>1</sup> Das Patent wird für längstens fünf Kalenderjahre erteilt.
+
+<sup>2</sup> Es kann erneuert werden.
+
+###### Art. 11 Alkoholausschank
+
+<sup>1</sup> Das Patent wird mit oder ohne Berechtigung zum Alkoholausschank erteilt.
+
+<sup>2</sup> Das Patent mit Berechtigung zum Alkoholausschank schliesst den Verkauf gebrannter Wasser über die Gasse ein.
+
+<sup>3</sup> Patente mit Berechtigung zum Alkoholausschank werden nicht erteilt:
+
+- a)\* …
+- b) wenn wichtige polizeiliche Interessen, insbesondere jene des Jugendschutzes, erheblich gefährdet sind.
+
+###### Art. 12 Verweigerung
+
+<sup>1</sup> Das Patent kann für einen bestimmten Betrieb auf angemessene Dauer verweigert werden, wenn:
+
+- a) Patente aufgrund gleichartiger Verstösse wiederholt entzogen worden sind;
+- b) im Betrieb Vorschriften der Betäubungsmittelgesetzgebung verletzt worden sind.
+
+###### Art. 13 Verlust
+
+<sup>1</sup> Das Patent erlischt:
+
+- a) durch Verzicht;
+- b) bei Abbruch oder Zweckänderung der Räume oder Betriebseinrichtungen;
+- c) wenn während mehr als zwei aufeinanderfolgenden Jahren davon kein Gebrauch gemacht wird.
+
+<sup>2</sup> Es wird entzogen, wenn:
+
+- 1. die Voraussetzungen der Erteilung nicht mehr erfüllt sind;
+- 2. im Betrieb Vorschriften der Betäubungsmittelgesetzgebung[^7] verletzt werden.
+
+## (2.2.) 2. Patent für einen Anlass
+
+###### Art. 14 Voraussetzungen
+
+<sup>1</sup> Das Patent für einen Anlass wird erteilt, wenn:
+
+- a)\* die Gesuchstellerin oder der Gesuchsteller handlungsfähig[^8] und charakterlich geeignet ist und für eine einwandfreie Betriebsführung Gewähr bietet;
+- b) der nachgesuchten gastgewerblichen Nutzung keine bau-, feuer- und lebensmittelpolizeilichen Vorschriften entgegenstehen.
+
+###### Art. 15 Arten
+
+<sup>1</sup> Das Patent wird mit oder ohne Berechtigung zum Alkoholausschank erteilt.
+
+<sup>2</sup> Patente mit Berechtigung zum Alkoholausschank werden nicht erteilt, wenn wichtige polizeiliche Interessen, insbesondere jene des Jugendschutzes, erheblich gefährdet sind.
+
+## (2.3.) 3. Schliessungszeit
+
+###### Art. 16\* Grundsatz
+
+<sup>1</sup> Die Schliessungszeit dauert von Mitternacht bis 05.00 Uhr.
+
+<sup>2</sup> In Beherbergungsbetrieben dürfen Speisen und Getränke ohne zeitliche Einschränkung abgegeben werden:
+
+- a) übernachtenden Gästen;
+- b)\* Teilnehmenden von mehrtägigen Tagungen, die im Beherbergungsbetrieb stattfinden, wenn ein wesentlicher Teil der Teilnehmerinnen und Teilnehmer im Beherberungsbetrieb übernachtet.
+
+###### Art. 17 Änderung und Aufhebung a) für alle Betriebe
+
+<sup>1</sup> Der Beginn der Schliessungszeit kann für Samstag und Sonntag auf 01.00 Uhr festgelegt werden.
+
+<sup>2</sup> Die Schliessungszeit kann für einzelne Veranstaltungen verkürzt oder aufgehoben werden.
+
+###### Art. 18 b) für einzelne Betriebe 1. allgemein
+
+<sup>1</sup> Die Schliessungszeit wird für einen einzelnen Betrieb auf Gesuch verkürzt oder aufgehoben, wenn:
+
+- a) der verlängerten Offenhaltung keine berechtigten Interessen der Nachbarschaft und des Jugendschutzes entgegenstehen. Das Mass der zulässigen Immissionen richtet sich nach den Zonenvorschriften und den bestehenden Verhältnissen;
+- b) geeignete Vor- und Parkplätze vorhanden sind.
+
+<sup>2</sup> Die Aufhebung der Schliessungszeit wird für eine Dauer von höchstens fünf Jahren bewilligt.
+
+<sup>3</sup> Die Bewilligung kann erneuert werden.
+
+###### Art. 19 2. für bestimmte Anlässe
+
+<sup>1</sup> Für einen bestimmten Anlass kann die Schliessungszeit auf Gesuch der Patentinhaberin oder des Patentinhabers verkürzt oder aufgehoben werden.\*
+
+## (2.4.) 4. Pflichten der Patentinhaberin oder des Patentinhabers\*
+
+###### Art. 20\* Betriebsführung
+
+<sup>1</sup> Die Patentinhaberin oder der Patentinhaber führt den Betrieb selbst.\*
+
+<sup>2</sup> Diese Person ist während der überwiegenden Dauer der Öffnungszeit, insbesondere während der Hauptbetriebszeiten, im Betrieb anwesend. Ist sie verhindert, setzt sie eine geeignete Stellvertretung ein.\*
+
+<sup>3</sup> Sie ist für die Einhaltung der Vorschriften dieses Gesetzes durch Personen, die im Betrieb mitwirken oder bewilligungsfrei Veranstaltungen durchführen, verantwortlich.\*
+
+###### Art. 21 Sorge für Ordnung a) allgemein
+
+<sup>1</sup> Die Patentinhaberin oder der Patentinhaber sorgt für Ordnung.\*
+
+<sup>2</sup> Diese Person hat insbesondere:\*
+
+- a) dafür zu sorgen, dass die Nachbarschaft nicht durch übermässige Einwirkungen belästigt wird;
+- b) den Beginn der Schliessungszeit eine Viertelstunde vorher anzukünden und die Gäste zum rechtzeitigen Verlassen des Betriebes aufzufordern;
+- c)\* …
+- d) Art und Preise der gastgewerblichen Leistungen gut sichtbar bekanntzugeben;
+- e)\* Gäste, die der Aufforderung zur Einhaltung der Ordnung keine Folge leisten, wegzuweisen. Kann sie die Wegweisung nicht durchsetzen, nimmt sie die Hilfe der Polizei in Anspruch.
+
+###### Art. 22 b) bei Berechtigung zum Alkoholausschank
+
+<sup>1</sup> Die Inhaberin oder der Inhaber eines Patentes mit Berechtigung zum Alkoholausschank:\*
+
+- a) darf die Gäste nicht zu übermässigem Alkoholkonsum veranlassen;
+- b) hat wenigstens drei alkoholfreie Getränke billiger anzubieten als das günstigste alkoholische Getränk gleicher Menge.
+
+<sup>2</sup> Diese Person darf keine alkoholischen Getränke abgeben:\*
+
+- 1. Betrunkenen;
+- 2.\* …
+- 3. Jugendlichen unter 16 Jahren.[^9]
+
+<sup>3</sup> Sie darf Jugendlichen unter 18 Jahren keine gebrannten Wasser[^10] abgeben.\*
+
+# (3.) III. Kleinhandel mit gebrannten Wassern[^11]
+
+###### Art. 23 Patent für einen Betrieb a) Voraussetzungen
+
+<sup>1</sup> Das Patent für einen Betrieb wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:\*
+
+- a) handlungsfähig ist;[^12]
+- b) charakterlich geeignet ist und Gewähr für eine einwandfreie Betriebsführung bietet;
+- c) zur Nutzung des Betriebes berechtigt ist.
+
+###### Art. 24 b) Dauer und Verlust
+
+<sup>1</sup> Für Dauer und Verlust des Patentes werden die Bestimmungen dieses Gesetzes über die gastgewerbliche Tätigkeit sachgemäss angewendet.
+
+###### Art. 25 Patent für einen Anlass
+
+<sup>1</sup> Für die Erteilung des Patentes für einen Anlass wird die Bestimmung dieses Gesetzes über die gastgewerbliche Tätigkeit sachgemäss angewendet.
+
+###### Art. 26 Betriebsführung
+
+<sup>1</sup> Gebrannte Wasser dürfen nicht abgegeben werden:
+
+- a) Betrunkenen;
+- b)\* …
+- c) Jugendlichen unter 18 Jahren;[^13]
+- d) zum Genuss an Ort und Stelle. Vorbehalten bleibt eine Ausnahmebewilligung für die unentgeltliche Abgabe zu Werbezwecken.[^14]
+
+# (3<sup>bis</sup>.) IIIbis. Kleinhandel mit alkoholischen Getränken\*
+
+###### Art. 26<sup>bis</sup>\* Abgabeverbot
+
+<sup>1</sup> Alkoholische Getränke dürfen nicht abgegeben werden:
+
+- a) Jugendlichen unter 16 Jahren;
+- b) Betrunkenen;
+- c) durch allgemein zugängliche Warenverkaufsautomaten.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 27 Strafbestimmungen bei Übertretungen a) allgemein
+
+<sup>1</sup> Mit Busse wird bestraft, wer ohne Patent eine gastgewerbliche Tätigkeit oder den Kleinhandel mit gebrannten Wassern[^15] ausübt.
+
+###### Art. 28 b) Patentinhaberin oder Patentinhaber\*
+
+<sup>1</sup> Mit Busse wird die Patentinhaberin oder der Patentinhaber bestraft, die oder der:\*
+
+- a) Pflichten verletzt, soweit dies nicht nach besonderen Vorschriften geahndet wird;
+- b) während der Schliessungszeit Gäste bewirtet, deren Anwesenheit duldet oder den Kontrollorganen verheimlicht.
+
+###### Art. 29 c) Gäste
+
+<sup>1</sup> Mit Busse werden Gäste bestraft, die den Anordnungen der Patentinhaberin oder des Patentinhabers oder ihrer oder seiner Stellvertretung zur Einhaltung der Ordnung keine Folge leisten.\*
+
+###### Art. 29<sup>bis</sup>\* Kleinhandel
+
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig im Kleinhandel alkoholische Getränke abgibt:
+
+- a) Jugendlichen unter 16 Jahren;
+- b) Betrunkenen;
+- c) durch allgemein zugängliche Warenverkaufsautomaten.
+
+###### Art. 30 [^16]
+
+###### Art. 31 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gastwirtschaftsgesetz vom 1. Dezember 1983[^17] wird aufgehoben.
+
+###### Art. 32 Übergangsbestimmungen a) Patent
+
+<sup>1</sup> Die politische Gemeinde ersetzt bestehende Patente innert drei Monaten seit Vollzugsbeginn dieses Gesetzes.
+
+<sup>2</sup> Bei Personen, die bei Vollzugsbeginn dieses Gesetzes im Besitz eines Patentes sind, gelten für die Weiterführung des Betriebes im bewilligten Umfang die Voraussetzungen nach Art. 8 Abs. 1 lit. a als erfüllt.
+
+###### Art. 33 b) Polizeistunde
+
+<sup>1</sup> Bestehende Bewilligungen zur Verlegung der Polizeistunde erlöschen spätestens nach Ablauf von zwei Jahren seit Vollzugsbeginn dieses Gesetzes.
+
+###### Art. 34 c) Reservefond
+
+<sup>1</sup> Der Reservefond wird aufgelöst.
+
+<sup>2</sup> Fr. 600 000.– werden einer Kreditreserve «Massnahmen zur Förderung der Aus- und Weiterbildung im Gastgewerbe» zugewiesen.
+
+<sup>3</sup> Die verbleibenden Mittel werden der Spezialfinanzierung für Tourismus zugeführt.
+
+###### Art. 35 d) Dienstbarkeitsverträge
+
+<sup>1</sup> Bestehende Dienstbarkeitsverträge, die zugunsten des Staates Ausschank und Verkauf alkoholischer Getränke auf einem Grundstück verbieten, werden auf Begehren der Eigentümerin oder des Eigentümers aufgelöst.\*
+
+<sup>2</sup> Die Regierung regelt durch Verordnung die Rückerstattung der Entschädigung und deren Verwendung.
+
+###### Art. 36 e) Wirtefachprüfung
+
+<sup>1</sup> Personen, die bei Vollzugsbeginn dieses Gesetzes einen Vorbereitungskurs des Wirteverbandes des Kantons St.Gallen besuchen oder deren Prüfungsverfahren hängig ist, können die Wirtefachprüfung nach bisherigem Recht ablegen.
+
+<sup>2</sup> Die Regierung regelt die Einzelheiten durch Verordnung.
+
+###### Art. 37 Vollzugsbeginn
+
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^18]
 
 nGS 37–63
 
-553.1
-Art. 2*
-
-Ausnahmen
-
-Dieses Gesetz wird nicht angewendet auf:
-a) Spitäler, Alters-, Pflege-, Erziehungs- und andere Heime mit sozialem Zweck,
-Jugendherbergen sowie Schul- und Betriebskantinen, soweit Speisen und Getränke nicht an Dritte abgegeben werden. Besucher und Personal gelten nicht
-als Dritte;
-b) Lokale von Vereinen, wenn:
-1. sie ausschliesslich im Rahmen von Vereinsanlässen betrieben werden;
-2. sie nur Mitgliedern und einzelnen Gästen in deren Begleitung zugänglich
-sind;
-3. der Betrieb der Vereinswirtschaft innerhalb der Vereinstätigkeit eine untergeordnete Stellung einnimmt;
-c) Warenverkaufsautomaten für Speisen und alkoholfreie Getränke;
-d) Degustationen von Speisen sowie alkoholfreien und nichtgebrannten alkoholischen Getränken;
-e) Beherbergungsbetriebe, in denen übernachtenden Gästen nur Getränke im
-Zimmer und nur Frühstück abgegeben werden;
-f) Landwirtschaftsbetriebe, wenn durch die Abgabe von Speisen und Getränken
-an übernachtende Gäste Nebeneinkünfte erzielt werden;
-g) den Handel mit im schweizerischen Arzneibuch aufgeführten alkoholischen
-Arzneizubereitungen;
-h) gemeinnützige alkoholfreie Gelegenheitswirtschaften sowie alkoholfreie Jugendhäuser (Jugendcafés);
-i) Sömmerungsbetriebe mit höchstens 18 Sitzplätzen, wenn die gastgewerbliche
-Tätigkeit zur Hauptsache der Direktvermarktung der Alpprodukte dient.
-1
-
-2. Patent
-Art. 3
-
-(1.2.)
-
-Grundsatz
-
-Eines Patentes bedürfen:
-a) die gastgewerbliche Tätigkeit;
-b) der Kleinhandel mit gebrannten Wassern.5
-1
-
-Art. 4
-
-Arten
-
-Erteilt wird das Patent:
-a) für einen Betrieb;
-b) für einen Anlass.
-1
-
-5
-
-2
-
-Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932,
-SR 680.
-
-553.1
-Art. 5
-
-Inhaber
-
-Das Patent lautet auf den verantwortlichen Betriebsleiter und ist nicht übertragbar.
-1
-
-3. Zuständigkeit
-Art. 6
-1
-
-(1.3.)
-
-Politische Gemeinde
-
-Die politische Gemeinde vollzieht die Gastwirtschaftsgesetzgebung.
-
-II. Gastgewerbliche Tätigkeit
-1. Patent für einen Betrieb
-Art. 7
-
-(2.)
-(2.1.)
-
-Voraussetzungen
-a) Gesuchsteller
-1. allgemein
-
-Das Patent für einen Betrieb wird erteilt, wenn der Gesuchsteller:
-a) handlungsfähig ist;6
-b) charakterlich geeignet ist;
-c) Gewähr für eine einwandfreie Betriebsführung bietet;
-d) zur Nutzung des Betriebes berechtigt ist.
-1
-
-Art. 8
-
-2. Betriebsführung
-
-Gewähr für eine einwandfreie Betriebsführung bietet insbesondere, wer:
-a) Kenntnisse in der Lebensmittelhygiene und in der Suchtprävention hat;
-b) in den letzten zwei Jahren nicht wiederholt oder in schwerwiegender Weise
-Vorschriften der Gesundheits-, der Lebensmittel-, der Fremden-, der
-Wirtschaftspolizei, des Arbeitsrechts oder der Betäubungsmittelgesetzgebung
-verletzt hat.
-1
-
-Kenntnisse in der Lebensmittelhygiene und in der Suchtprävention kann der Gesuchsteller nachweisen durch:
-1. einen eidgenössischen Fähigkeitsausweis über eine vom Bundesamt für Industrie, Gewerbe und Arbeit anerkannte Berufslehre in den Bereichen Gastwirtschaft/Hauswirtschaft oder Nahrung/Getränke;
-2. wenigstens drei Jahre Berufserfahrung auf dem Gebiet der Lebensmittelhygiene im Gastgewerbe;
-3. ein Diplom einer anerkannten höheren gastgewerblichen Fachschule;
-2
-
-6
-
-Siehe Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-
-3
-
-553.1
-4.
-5.
-
-einen anerkannten Ausweis der Kantone;
-das Bestehen einer Prüfung in der Lebensmittelhygiene und in der Suchtprävention. Der Staat bietet Vorbereitungskurse an; er kann die Durchführung
-von Kursen und Prüfungen geeigneten Organisationen übertragen. Die Regierung regelt die Prüfung durch Verordnung.
-
-Art. 9
-
-b) Nutzung
-
-Der nachgesuchten gastgewerblichen Nutzung dürfen keine bau-, feuer- und
-lebensmittelpolizeilichen Vorschriften entgegenstehen.
-1
-
-Art. 10
-
-Dauer
-
-1
-
-Das Patent wird für längstens fünf Kalenderjahre erteilt.
-
-2
-
-Es kann erneuert werden.
-
-Art. 11
-1
-
-Alkoholausschank
-
-Das Patent wird mit oder ohne Berechtigung zum Alkoholausschank erteilt.
-
-Das Patent mit Berechtigung zum Alkoholausschank schliesst den Verkauf gebrannter Wasser über die Gasse ein.
-2
-
-Patente mit Berechtigung zum Alkoholausschank werden nicht erteilt:
-a) für Betriebe in Schwimm- oder Strandbädern;
-b) wenn wichtige polizeiliche Interessen, insbesondere jene des Jugendschutzes,
-erheblich gefährdet sind.
-3
-
-Art. 12
-
-Verweigerung
-
-Das Patent kann für einen bestimmten Betrieb auf angemessene Dauer verweigert werden, wenn:
-a) Patente aufgrund gleichartiger Verstösse wiederholt entzogen worden sind;
-b) im Betrieb Vorschriften der Betäubungsmittelgesetzgebung verletzt worden
-sind.
-1
-
-Art. 13
-
-Verlust
-
-Das Patent erlischt:
-a) durch Verzicht;
-b) bei Abbruch oder Zweckänderung der Räume oder Betriebseinrichtungen;
-c) wenn während mehr als zwei aufeinanderfolgenden Jahren davon kein Gebrauch gemacht wird.
-1
-
-Es wird entzogen, wenn:
-1. die Voraussetzungen der Erteilung nicht mehr erfüllt sind;
-2
-
-4
-
-553.1
-2.
-
-im Betrieb Vorschriften der Betäubungsmittelgesetzgebung7 verletzt werden.
-
-2. Patent für einen Anlass
-Art. 14
-
-(2.2.)
-
-Voraussetzungen
-
-Das Patent für einen Anlass wird erteilt, wenn:
-a) der Gesuchsteller handlungsfähig8 und charakterlich geeignet ist und für eine
-einwandfreie Betriebsführung Gewähr bietet;
-b) der nachgesuchten gastgewerblichen Nutzung keine bau-, feuer- und lebensmittelpolizeilichen Vorschriften entgegenstehen.
-1
-
-Art. 15
-1
-
-Arten
-
-Das Patent wird mit oder ohne Berechtigung zum Alkoholausschank erteilt.
-
-Patente mit Berechtigung zum Alkoholausschank werden nicht erteilt, wenn
-wichtige polizeiliche Interessen, insbesondere jene des Jugendschutzes, erheblich
-gefährdet sind.
-2
-
-3. Schliessungszeit
-Art. 16*
-1
-
-(2.3.)
-
-Grundsatz
-
-Die Schliessungszeit dauert von Mitternacht bis 05.00 Uhr.
-
-In Beherbergungsbetrieben dürfen Speisen und Getränke ohne zeitliche Einschränkung abgegeben werden:
-a) übernachtenden Gästen;
-b) Teilnehmern von mehrtägigen Tagungen, die im Beherbergungsbetrieb stattfinden, wenn ein wesentlicher Teil der Teilnehmer im Beherberungsbetrieb
-übernachtet.
-2
-
-Art. 17
-
-Änderung und Aufhebung
-a) für alle Betriebe
-
-Der Beginn der Schliessungszeit kann für Samstag und Sonntag auf 01.00 Uhr
-festgelegt werden.
-1
-
-Die Schliessungszeit kann für einzelne Veranstaltungen verkürzt oder aufgehoben werden.
-2
-
-7
-8
-
-VV zur Bundesgesetzgebung über die Betäubungsmittel, sGS 314.5.
-Siehe Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-
-5
-
-553.1
-Art. 18
-
-b) für einzelne Betriebe
-1. allgemein
-
-Die Schliessungszeit wird für einen einzelnen Betrieb auf Gesuch verkürzt oder
-aufgehoben, wenn:
-a) der verlängerten Offenhaltung keine berechtigten Interessen der Nachbarschaft und des Jugendschutzes entgegenstehen. Das Mass der zulässigen Immissionen richtet sich nach den Zonenvorschriften und den bestehenden Verhältnissen;
-b) geeignete Vor- und Parkplätze vorhanden sind.
-1
-
-Die Aufhebung der Schliessungszeit wird für eine Dauer von höchstens fünf
-Jahren bewilligt.
-2
-
-3
-
-Die Bewilligung kann erneuert werden.
-
-Art. 19
-
-2. für bestimmte Anlässe
-
-Für einen bestimmten Anlass kann die Schliessungszeit auf Gesuch des Patentinhabers verkürzt oder aufgehoben werden.
-1
-
-4. Pflichten des Patentinhabers
-Art. 20*
-1
-
-(2.4.)
-
-Betriebsführung
-
-Der Patentinhaber führt den Betrieb selbst.
-
-Er ist während der überwiegenden Dauer der Öffnungszeit, insbesondere während der Hauptbetriebszeiten, im Betrieb anwesend. Ist er verhindert, setzt er
-einen geeigneten Stellvertreter ein.
-2
-
-Er ist für die Einhaltung der Vorschriften dieses Gesetzes durch Personen, die im
-Betrieb mitwirken oder bewilligungsfrei Veranstaltungen durchführen, verantwortlich.
-3
-
-Art. 21
-1
-
-Sorge für Ordnung
-a) allgemein
-
-Der Patentinhaber sorgt für Ordnung.
-
-Er hat insbesondere:
-a) dafür zu sorgen, dass die Nachbarschaft nicht durch übermässige Einwirkungen belästigt wird;
-b) den Beginn der Schliessungszeit eine Viertelstunde vorher anzukünden und
-die Gäste zum rechtzeitigen Verlassen des Betriebes aufzufordern;
-c)* …
-d) Art und Preise der gastgewerblichen Leistungen gut sichtbar bekanntzugeben;
-2
-
-6
-
-553.1
-e)
-
-Gäste, die der Aufforderung zur Einhaltung der Ordnung keine Folge leisten,
-wegzuweisen. Kann er die Wegweisung nicht durchsetzen, nimmt er die Hilfe
-der Polizei in Anspruch.
-
-Art. 22
-
-b) bei Berechtigung zum Alkoholausschank
-
-Der Inhaber eines Patentes mit Berechtigung zum Alkoholausschank:
-a) darf die Gäste nicht zu übermässigem Alkoholkonsum veranlassen;
-b) hat wenigstens drei alkoholfreie Getränke billiger anzubieten als das günstigste alkoholische Getränk gleicher Menge.
-1
-
-Er darf keine alkoholischen Getränke abgeben:
-1. Betrunkenen;
-2.* …
-3. Jugendlichen unter 16 Jahren.9
-2
-
-3
-
-Er darf Jugendlichen unter 18 Jahren keine gebrannten Wasser10 abgeben.
-
-III. Kleinhandel mit gebrannten Wassern11
-Art. 23
-
-(3.)
-
-Patent für einen Betrieb
-a) Voraussetzungen
-
-Das Patent für einen Betrieb wird erteilt, wenn der Gesuchsteller:
-a) handlungsfähig ist;12
-b) charakterlich geeignet ist und Gewähr für eine einwandfreie Betriebsführung
-bietet;
-c) zur Nutzung des Betriebes berechtigt ist.
-1
-
-Art. 24
-
-b) Dauer und Verlust
-
-Für Dauer und Verlust des Patentes werden die Bestimmungen dieses Gesetzes
-über die gastgewerbliche Tätigkeit sachgemäss angewendet.
-1
-
-Art. 25
-
-Patent für einen Anlass
-
-Für die Erteilung des Patentes für einen Anlass wird die Bestimmung dieses Gesetzes über die gastgewerbliche Tätigkeit sachgemäss angewendet.
-1
-
-9
-10
-11
-12
-
-Siehe Art. 136 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
-Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni
-1932, SR 680.
-Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932,
-SR 680.
-Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-
-7
-
-553.1
-Art. 26
-
-Betriebsführung
-
-Gebrannte Wasser dürfen nicht abgegeben werden:
-a) Betrunkenen;
-b)* …
-c) Jugendlichen unter 18 Jahren;13
-d) zum Genuss an Ort und Stelle. Vorbehalten bleibt eine Ausnahmebewilligung
-für die unentgeltliche Abgabe zu Werbezwecken.14
-1
-
-IIIbis. Kleinhandel mit alkoholischen Getränken*
-Art. 26bis*
-
-(3bis.)
-
-Abgabeverbot
-
-Alkoholische Getränke dürfen nicht abgegeben werden:
-a) Jugendlichen unter 16 Jahren;
-b) Betrunkenen;
-c) durch allgemein zugängliche Warenverkaufsautomaten.
-1
-
-IV. Schlussbestimmungen
-Art. 27
-
-(4.)
-
-Strafbestimmungen bei Übertretungen
-a) allgemein
-
-Mit Busse wird bestraft, wer ohne Patent eine gastgewerbliche Tätigkeit oder den
-Kleinhandel mit gebrannten Wassern15 ausübt.
-1
-
-Art. 28
-
-b) Patentinhaber
-
-Mit Busse wird der Patentinhaber bestraft, der:
-a) Pflichten verletzt, soweit dies nicht nach besonderen Vorschriften geahndet
-wird;
-b) während der Schliessungszeit Gäste bewirtet, deren Anwesenheit duldet oder
-den Kontrollorganen verheimlicht.
-1
-
-Art. 29
-
-c) Gäste
-
-Mit Busse werden Gäste bestraft, die den Anordnungen des Patentinhabers oder
-seines Stellvertreters zur Einhaltung der Ordnung keine Folge leisten.
-1
-
-13
-14
-15
-
-8
-
-Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni
-1932, SR 680.
-Siehe Art. 41 Abs. 2 lit. c des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni
-1932, SR 680.
-Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932,
-SR 680.
-
-553.1
-Art. 29bis*
-
-Kleinhandel
-
-Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig im Kleinhandel alkoholische Getränke abgibt:
-a) Jugendlichen unter 16 Jahren;
-b) Betrunkenen;
-c) durch allgemein zugängliche Warenverkaufsautomaten.
-1
-
-Art. 30
-
-16
-
-Art. 31
-
-Aufhebung bisherigen Rechts
-
-1
-
-Das Gastwirtschaftsgesetz vom 1. Dezember 198317 wird aufgehoben.
-
-Art. 32
-
-Übergangsbestimmungen
-a) Patent
-
-Die politische Gemeinde ersetzt bestehende Patente innert drei Monaten seit
-Vollzugsbeginn dieses Gesetzes.
-1
-
-Bei Personen, die bei Vollzugsbeginn dieses Gesetzes im Besitz eines Patentes
-sind, gelten für die Weiterführung des Betriebes im bewilligten Umfang die Voraussetzungen nach Art. 8 Abs. 1 lit. a als erfüllt.
-2
-
-Art. 33
-
-b) Polizeistunde
-
-Bestehende Bewilligungen zur Verlegung der Polizeistunde erlöschen spätestens
-nach Ablauf von zwei Jahren seit Vollzugsbeginn dieses Gesetzes.
-1
-
-Art. 34
-1
-
-c) Reservefond
-
-Der Reservefond wird aufgelöst.
-
-Fr. 600 000.– werden einer Kreditreserve «Massnahmen zur Förderung der Ausund Weiterbildung im Gastgewerbe» zugewiesen.
-2
-
-Die verbleibenden Mittel werden der Spezialfinanzierung für Tourismus zugeführt.
-3
-
-Art. 35
-
-d) Dienstbarkeitsverträge
-
-Bestehende Dienstbarkeitsverträge, die zugunsten des Staates Ausschank und
-Verkauf alkoholischer Getränke auf einem Grundstück verbieten, werden auf Begehren des Eigentümers aufgelöst.
-1
-
-16
-17
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 19–106 (sGS 553.1).
-
-9
-
-553.1
-Die Regierung regelt durch Verordnung die Rückerstattung der Entschädigung
-und deren Verwendung.
-2
-
-Art. 36
-
-e) Wirtefachprüfung
-
-Personen, die bei Vollzugsbeginn dieses Gesetzes einen Vorbereitungskurs des
-Wirteverbandes des Kantons St.Gallen besuchen oder deren Prüfungsverfahren
-hängig ist, können die Wirtefachprüfung nach bisherigem Recht ablegen.
-1
-
-2
-
-Die Regierung regelt die Einzelheiten durch Verordnung.
-
-Art. 37
-1
-
-Vollzugsbeginn
-
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.18
-
-18
-
-10
-
-1. April 1996.
-
-553.1
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 2
-Art. 16
-Art. 20
-Art. 21, Abs. 2, c)
-Art. 22, Abs. 2, 2.
-Art. 26, Abs. 1, b)
-Gliederungstitel 3bis.
-Art. 26bis
-Art. 29bis
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-
-nGS-Fundstelle
-37–63
-43-70
-43-70
-43-70
-2020-066
-34-24
-34-24
-34-24
-43-70
-43-70
-
-Erlassdatum
-26.11.1995
-22.01.2008
-22.01.2008
-22.01.2008
-21.04.2020
-14.01.1999
-14.01.1999
-14.01.1999
-22.01.2008
-22.01.2008
-
-Vollzugsbeginn
-01.04.1996
-keine Angabe
-keine Angabe
-keine Angabe
-01.11.2020
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Änderungstyp
-Grunderlass
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-nGS-Fundstelle
-37–63
-34-24
-34-24
-34-24
-43-70
-43-70
-43-70
-43-70
-43-70
-2020-066
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-26.11.1995
-14.01.1999
-14.01.1999
-14.01.1999
-22.01.2008
-22.01.2008
-22.01.2008
-22.01.2008
-22.01.2008
-21.04.2020
-
-Vollzugsbeginn
-01.04.1996
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.11.2020
-
-Bestimmung
-Erlass
-Art. 22, Abs. 2, 2.
-Art. 26, Abs. 1, b)
-Gliederungstitel 3bis.
-Art. 2
-Art. 16
-Art. 20
-Art. 26bis
-Art. 29bis
-Art. 21, Abs. 2, c)
-
-11
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 37–63 | 26.11.1995 | 01.04.1996 |
+| Art. 2 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 2, Abs. 1, a) | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 5 | Artikeltitel geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 5, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 7 | Artikeltitel geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 7, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 8, Abs. 2 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 11, Abs. 3, a) | aufgehoben | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 14, Abs. 1, a) | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 16 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 16, Abs. 2, b) | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 19, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Gliederungstitel 2.4. | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 20 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 20, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 20, Abs. 2 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 20, Abs. 3 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 21, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 21, Abs. 2 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 21, Abs. 2, c) | aufgehoben | 2020-066 | 21.04.2020 | 01.11.2020 |
+| Art. 21, Abs. 2, e) | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 22, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 22, Abs. 2 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 22, Abs. 2, 2. | aufgehoben | 34-24 | 14.01.1999 | *keine Angabe* |
+| Art. 22, Abs. 3 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 23, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 26, Abs. 1, b) | aufgehoben | 34-24 | 14.01.1999 | *keine Angabe* |
+| Gliederungstitel 3<sup>bis</sup>. | eingefügt | 34-24 | 14.01.1999 | *keine Angabe* |
+| Art. 26<sup>bis</sup> | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 28 | Artikeltitel geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 28, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 29, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+| Art. 29<sup>bis</sup> | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 35, Abs. 1 | geändert | 2024-022 | 25.06.2024 | 01.07.2024 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 26.11.1995 | 01.04.1996 | Erlass | Grunderlass | 37–63 |
+| 14.01.1999 | *keine Angabe* | Art. 22, Abs. 2, 2. | aufgehoben | 34-24 |
+| 14.01.1999 | *keine Angabe* | Art. 26, Abs. 1, b) | aufgehoben | 34-24 |
+| 14.01.1999 | *keine Angabe* | Gliederungstitel 3<sup>bis</sup>. | eingefügt | 34-24 |
+| 22.01.2008 | *keine Angabe* | Art. 2 | geändert | 43-70 |
+| 22.01.2008 | *keine Angabe* | Art. 16 | geändert | 43-70 |
+| 22.01.2008 | *keine Angabe* | Art. 20 | geändert | 43-70 |
+| 22.01.2008 | *keine Angabe* | Art. 26<sup>bis</sup> | geändert | 43-70 |
+| 22.01.2008 | *keine Angabe* | Art. 29<sup>bis</sup> | geändert | 43-70 |
+| 21.04.2020 | 01.11.2020 | Art. 21, Abs. 2, c) | aufgehoben | 2020-066 |
+| 25.06.2024 | 01.07.2024 | Art. 2, Abs. 1, a) | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 5 | Artikeltitel geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 5, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 7 | Artikeltitel geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 7, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 8, Abs. 2 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 11, Abs. 3, a) | aufgehoben | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 14, Abs. 1, a) | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 16, Abs. 2, b) | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 19, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Gliederungstitel 2.4. | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 20, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 20, Abs. 2 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 20, Abs. 3 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 21, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 21, Abs. 2 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 21, Abs. 2, e) | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 22, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 22, Abs. 2 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 22, Abs. 3 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 23, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 28 | Artikeltitel geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 28, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 29, Abs. 1 | geändert | 2024-022 |
+| 25.06.2024 | 01.07.2024 | Art. 35, Abs. 1 | geändert | 2024-022 |
+
+[^1]: ABl 1994, 2447.
+[^2]: Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874, SR 101.
+[^3]: Abgekürzt GWG. nGS 31–14. Vom Grossen Rat erlassen am 11. Mai 1995; in der Volksabstimmung angenommen und rechtsgültig geworden am 26. November 1995; in Vollzug ab 1. April 1996.
+[^4]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^5]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^6]: Siehe Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^7]: VV zur Bundesgesetzgebung über die Betäubungsmittel, sGS 314.5.
+[^8]: Siehe Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^9]: Siehe Art. 136 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
+[^10]: Siehe Art. 41 Abs. 1 Bst. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^11]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^12]: Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^13]: Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^14]: Siehe Art. 41 Abs. 2 lit. c des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^15]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: nGS 19–106 (sGS 553.1).
+[^18]: 1. April 1996.
