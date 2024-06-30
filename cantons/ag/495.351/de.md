@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.351"
 title: "Verordnung über die Verwaltung und Benutzung der Klosterkirche und das kulturtouristische Angebot auf der Klosterhalbinsel Wettingen"
 lang: "de"
-version: "2022-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.351/versions/3158/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.351/versions/3746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/145"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Verwaltung und Benutzung der Klosterkirche und das kultu
 
 (V Klosterkirche und Klosterhalbinsel Wettingen)
 
-Vom 19.03.1997 (Stand 01.04.2022)
+Vom 19.03.1997 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf §§ 5 und 27 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1] und § 2 des Dekretes über die vom Staat zu beziehenden Gebühren vom 23. November 1977[^2],
+gestützt auf die §§ 5 und 27 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1] sowie § 10 Abs. 2 und 3 des Allgemeinen Gebührengesetzes (GebührG) vom 19. September 2023[^2], \*
 
 beschliesst:
 
@@ -37,9 +37,9 @@ beschliesst:
 
 <sup>1</sup> Das Museum Aargau ist zuständig für: \*
 
-- a) \* Die Bewilligung von Veranstaltungen in der Klosterkirche, das Inkasso der Gebühren sowie alle organisatorischen Anordnungen bei der Benutzung der Klosterkirche im Rahmen dieser Verordnung und derjenigen über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001[^3];
+- a) \* Die Bewilligung von Veranstaltungen in der Klosterkirche, das Inkasso der Gebühren sowie alle organisatorischen Anordnungen bei der Benutzung der Klosterkirche im Rahmen dieser Verordnung und der Verordnung über die Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001[^3];
 - b) \* das operative Geschäft, die Vermittlungsarbeit und die Vermarktung des kulturtouristischen Angebots auf der Klosterhalbinsel Wettingen;
-- c) \* die Bewilligung von Veranstaltungen Dritter (in Absprache mit der Kantonsschule Wettingen) in der Westschöpfe, der Aula, im Brudersaal, in der Marienkapelle, auf dem Langbauplatz und dem Dreiröhrenbrunnenplatz, wobei in Bezug auf die Gebühren und die Benutzung der vorerwähnten Räume und Plätze die Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen anwendbar ist.
+- c) \* die Bewilligung von Veranstaltungen Dritter (in Absprache mit der Kantonsschule Wettingen) in den Westschöpfen, der Aula, im Brudersaal, in der Marienkapelle, auf dem Langbauplatz und dem Dreiröhrenbrunnenplatz, wobei in Bezug auf die Benutzung der vorerwähnten Räume und Plätze die Verordnung über die Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001 und in Bezug auf die Gebühren § 41 der Gebührenverordnung (GebührV) vom 13. März 2024[^4] anwendbar sind.
 
 <sup>2</sup> … \*
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Gegen Entscheide über die Benutzung der Klosterkirche kann innert 30 Tagen seit Zustellung beim Departement Bildung, Kultur und Sport Einsprache erhoben werden. \*
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4]. \*
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^5]. \*
 
 ###### § 8 Inkrafttreten
 
@@ -189,6 +189,9 @@ Pfirter
 | 12.01.2022 | 01.04.2022 | § 6 Abs. 1 | geändert | 2022/05-05 |
 | 12.01.2022 | 01.04.2022 | § 7 Abs. 1 | geändert | 2022/05-05 |
 | 12.01.2022 | 01.04.2022 | § 7 Abs. 2 | geändert | 2022/05-05 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 2 Abs. 1, lit. a) | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 2 Abs. 1, lit. c) | geändert | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -196,13 +199,16 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 19.03.1997 | 01.05.1997 | Erstfassung | 1997 S. 92 |
 | Erlasstitel | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 1 Abs. 2 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
 | § 1 Abs. 3 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
 | § 1 Abs. 4 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
 | § 2 Abs. 1 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
 | § 2 Abs. 1, lit. a) | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 2 Abs. 1, lit. a) | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 2 Abs. 1, lit. b) | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
 | § 2 Abs. 1, lit. c) | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 2 Abs. 1, lit. c) | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 2 Abs. 2 | 12.01.2022 | 01.04.2022 | aufgehoben | 2022/05-05 |
 | § 3 | 12.01.2022 | 01.04.2022 | aufgehoben | 2022/05-05 |
 | § 3a | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
@@ -220,6 +226,7 @@ Pfirter
 | § 7 Abs. 2 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
 
 [^1]: SAR 153.100
-[^2]: SAR 661.110
+[^2]: SAR 662.100
 [^3]: SAR 661.153
-[^4]: SAR 271.200
+[^4]: SAR 662.111
+[^5]: SAR 271.200
