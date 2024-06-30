@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230821/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/251685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -13,14 +13,14 @@ format: "pdf"
 
 Ausführungsreglement zum Jagdgesetz
 (ReKJSG)
-vom 16.06.2021 (Stand 01.07.2023)
+vom 16.06.2021 (Stand 01.07.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 1 der Kantonsverfassung;
 eingesehen den Artikel 53 Absatz 2 des Jagdgesetzes vom 30. Januar 1991
 (KJSG);
 auf Antrag des für die Jagd zuständigen Departements,
-beschliesst:1)
+verordnet:1)
 
 1 Ausbildung und Prüfung von Jungjägerkandidaten *
 Art. 1
@@ -162,9 +162,7 @@ Art. 6
 
 Prüfungssessionen und Einschreibung für die Prüfung
 
-Die Schiessprüfung findet am Ende des ersten Ausbildungsjahres statt.
-Eine Wiederholungsschiessprüfung wird vor Beginn des zweiten Ausbildungsjahres organisiert. Die Theorieprüfung findet am Ende des zweiten
-Ausbildungsjahres statt. *
+Die Schiessprüfung findet am Ende des ersten Ausbildungsjahres statt. Eine Wiederholungsschiessprüfung wird vor Beginn des zweiten Ausbildungsjahres organisiert. Die Theorieprüfung findet am Ende des zweiten Ausbildungsjahres statt. *
 1
 
 3
@@ -408,6 +406,7 @@ gleichen Bestimmungen wie der Wildhüter, unter Vorbehalt folgender Bestimmungen
 2
 
 a)
+
 b)
 c)
 
@@ -665,7 +664,7 @@ aus einer weiteren Entfernung als 250 Metern zu beschiessen. Für Murmeltiere gi
 Schätzfehler von höchstens 10 Prozent toleriert.
 1
 
-Ferner darf kein Wild näher als 100 Metern von einem Wohngebiet oder einem Gebäude, in dem sich Personen aufhalten, einem Friedhof, einem
+Ferner darf kein Wild näher als 100 Metern von einem Wohngebiet oder ei nem Gebäude, in dem sich Personen aufhalten, einem Friedhof, einem
 Sportplatz oder einer anderen öffentlichen Freizeitanlage erlegt werden. Dieselbe Sicherheitsdistanz gilt für die Benutzung eines Jagdpostens.
 2
 
@@ -687,9 +686,8 @@ sowie unbemannten zivilen Luftfahrzeugen, insbesondere Drohnen, sowohl
 für den Jäger als auch für Begleitpersonen verboten. *
 5bis
 
+Das Erstellen und/oder Benutzen von Hochsitzen zu Jagdzwecken ist verboten. *
 6
-
-Das Erstellen und Benutzen von Hochsitzen zu Jagdzwecken ist verboten.
 
 Während der Jagdausübung ist die Verwendung von Wildtierkameras (Fotofallen) verboten.
 7
@@ -697,21 +695,21 @@ Während der Jagdausübung ist die Verwendung von Wildtierkameras (Fotofallen) v
 12
 
 922.100
-Das Erstellen und Benutzen von festen Ansitzposten zu Jagdzwecken ist
-verboten. Unter Vorbehalt gegenteiliger Bestimmungen, ist die Benutzung
-eines Jagdpostens im Innern eines Gebäudes und/oder das Schiessen aus
-dem Innern eines Gebäudes verboten. Der Jäger darf zur Errichtung eines
-vorübergehenden Postens nur das vor Ort vorhandene natürliche Material
-verwenden (ohne Einsatz von Nägeln und Schrauben). Eine Blache darf nur
-als Abdeckung zum Schutz vor Witterungseinflüssen verwendet werden. Die
-Errichtung eines solchen Postens gibt keinerlei Anrecht auf dessen exklusive Nutzung. Dagegen ist der Jäger, der diesen erstellt hat, zum Rückbau
-des Postens nach Abschluss der Jagd verpflichtet. Vorbehalten bleiben im
-Übrigen die baupolizeilichen Vorschriften. *
+Unter Vorbehalt gegeteiliger Bestimmungen, ist das Erstellen und/oder Benutzen von festen Ansitzposten zu Jagdzwecken verboten. Der Jäger darf
+zur Errichtung eines vorübergehenden Postens nur das vor Ort vorhandene
+natürliche Material verwenden (ohne Einsatz von Nägeln und Schrauben).
+Eine Blache darf nur als Abdeckung zum Schutz vor Witterungseinflüssen
+verwendet werden. Die Errichtung eines solchen Postens gibt keinerlei Anrecht auf dessen exklusive Nutzung. Dagegen ist der Jäger, der diesen erstellt hat, zum Rückbau des Postens nach Abschluss der Jagd verpflichtet.
+Vorbehalten bleiben im Übrigen die baupolizeilichen Vorschriften. *
 8
 
 Das Mitführen und vorübergehende Aufstellen von Biwakzelten im freien
 Jagdgebiet ist gestattet. Vorbehalten bleiben andere diesbezügliche gesetzliche Bestimmungen (Forst, Raumplanung, Gemeindereglemente, usw.).
 9
+
+Unter Vorbehalt gegenteiliger Bestimmungen ist das Posten beziehen im
+Innern eines Gebäudes und/oder das Schiessen aus dem Innern eines Gebäudes verboten. *
+10
 
 Art. 33
 
@@ -805,6 +803,7 @@ der folgende Anforderungen erfüllt:
 
 a)
 b)
+
 c)
 
 im laufenden Jahr eine von der DJFW anerkannte Schweisshundeprüfung bestanden hat, oder
@@ -819,9 +818,7 @@ Technischen Kommission für das Jagdhundewesen (TKJ) über Schweissprüfungen en
 2
 
 Der KWJV führt die offizielle Liste der zur Nachsuche berechtigten
-Schweisshundeführer. Die Liste bezeichnet die Schweisshundeführer, die
-eine der Voraussetzungen für den Einsatz des Hundes gemäss Absatz 1
-dieses Artikels erfüllen. Die Liste wird auf den jeweiligen Internetseiten des
+Schweisshundeführer. Die Liste bezeichnet die Schweisshundeführer, die eine der Voraussetzungen für den Einsatz des Hundes gemäss Absatz 1 dieses Artikels erfüllen. Die Liste wird auf den jeweiligen Internetseiten des
 KWJV und der DJFW publiziert. Der Schweisshundeführer, der die Voraussetzungen erfüllt, muss beim KWJV ein entsprechendes Gesuch zur Aufnahme in die Liste stellen.
 3
 
@@ -922,8 +919,8 @@ Art. 43
 Geschütztes Wild
 
 Unter Vorbehalt ergänzender Bestimmungen im periodischen Beschluss
-oder Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gämsund Rehgeissen, melke Bachen, Gämskitze, das Murmeltierkätzchen, mit
-Ohrmarken markiertes Steinwild sowie sämtliches Wild, das einen Halsbandsender oder ein funktionell gleichartiges Gerät trägt. *
+oder Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gämsund Rehgeissen, melke Bachen, Gämskitze, mit Ohrmarken markiertes
+Steinwild sowie sämtliches Wild, das einen Halsbandsender oder ein funktionell gleichartiges Gerät trägt. *
 1
 
 Art. 44
@@ -970,7 +967,13 @@ und mit 5cm:
 6ter. * Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit
 15cm:
 
-Fr. 300.Fr. 200.Fr. 200.Fr. 200.Fr. 200.Fr. 250.Fr. 200.Fr. 250.Fr. 300.17
+Fr. 300.Fr. 200.Fr. 200.Fr. 200.Fr. 200.Fr. 250.Fr. 200.-
+
+Fr. 250.-
+
+Fr. 300.-
+
+17
 
 922.100
 
@@ -1061,7 +1064,7 @@ Art. 46
 Meldepflichtiges Wild
 
 Alle Rothirsche, Rehe, Wildschweine und Gämsen müssen gemäss den im
-Beschluss oder Nachtrag enthaltenen Bestimmungen vorgezeigt werden.
+periodischen Beschluss oder Nachtrag enthaltenen Bestimmungen vorgezeigt werden. *
 1
 
 Im Rahmen der Tierseuchenprävention muss alles kranke oder tot aufgefundene Wild dem zuständigen Wildhüter gemeldet werden.
@@ -1157,6 +1160,12 @@ unterschrieben innert 10 Tagen der DJFW abzugeben. Nach erfolgloser
 Mahnung spricht die Verwaltungsbehörde eine Busse aus.
 4
 
+Diese Bestimmungen gelten nicht für das elektronische Kontrollbüchlein.
+Falls ein Jäger ein Wildtier erlegt hat, ist er verpflichtet, sobald er sich beim
+Tier befindet, vor dem Aufbrechen und vor dem Abtransport alle verlangten
+Angaben in sein elektronisches Kontrollbüchlein einzutragen. *
+5
+
 Art. 50
 1
 
@@ -1187,6 +1196,9 @@ zu gegebener Zeit über diese Vorbeugungsmassnahmen und beraten regelmässig die
 Um eine Zunahme der Schäden zu vermeiden, sind abgenagte Bäume unverzüglich zu verkitten.
 2
 
+21
+
+922.100
 Die im KJSG vorgesehenen Vorbeugungsmassnahmen bleiben vorbehalten.
 3
 
@@ -1194,9 +1206,6 @@ Die forstwirtschaftlichen Vorbeugungsmassnahmen umfassen insbesondere die Verbes
 Besitzern und den zuständigen Dienststellen.
 4
 
-21
-
-922.100
 Art. 53
 
 Herabsetzung der Entschädigung
@@ -1236,6 +1245,8 @@ b)
 c)
 d)
 
+22
+
 es unterlässt, Vorbeugungsmassnahmen zu treffen, die sich unter denselben Umständen jeder vernünftigen Person aufgedrängt hätten;
 es unterlässt, Vorbeugungsmassnahmen zu treffen, die ihm die DJFW
 oder ein Wildschutzorgan empfiehlt, sofern ein vernünftiges Verhältnis
@@ -1244,6 +1255,7 @@ der Höhe des vorzubeugenden Schadens besteht;
 es unterlässt, die Vorbeugungsmittel zu unterhalten;
 es unterlässt, zur gegebenen Zeit die Ernten einzubringen.
 
+922.100
 Art. 55
 
 Vorsorgliche Beweisaufnahme
@@ -1261,9 +1273,6 @@ Vorbehalten bleibt die Möglichkeit des Geschädigten, auf eigene Kosten
 die vorläufige Beweisaufnahme beim ordentlichen Zivilrichter zu beantragen.
 3
 
-22
-
-922.100
 Der Staatsrat ernennt periodisch die Experten, die auf Gesuch der DJFW
 die Wildschadentaxation vornehmen. Für besondere Fälle erfolgt diese Ernennung von Fall zu Fall.
 4
@@ -1281,11 +1290,9 @@ Art. 57
 
 Sonderbewilligung
 
-Der Staatsrat setzt in einem Beschluss die Tarife einer Sonderbewilligung
-für die Regulierung von Stein- und Gämswild fest. Die Verwaltungskosten
-und Entscheidgebühren sind in dem vom Staatsrat festgelegten Tarif über
-die jeweilige Regalgebühr, die für die Wildart gilt, bereits enthalten. Für den
-im Wallis wohnhaften Antragsteller gilt ein vom Staatsrat festgesetzter ermässigter Tarif.
+Der Staatsrat setzt in einem Entscheid die Tarife einer Sonderbewilligung
+für die Regulierung von Steinwild fest. Die Verwaltungskosten und Entscheidgebühren sind in dem vom Staatsrat festgelegten Tarif über die jeweilige Regalgebühr, die für die Wildart gilt, bereits enthalten. Für den im Wallis
+wohnhaften Antragsteller gilt ein vom Staatsrat festgesetzter ermässigter Tarif. *
 1
 
 Die DJFW ist berechtigt, den Abschusspreis des erlegten Tieres zu senken, wenn dieses Missbildungen oder andere Mängel aufweist.
@@ -1296,6 +1303,9 @@ Trophäen aus Regulierungs- oder Hegeabschüssen fällt in die Zuständigkeit
 der DJFW.
 3
 
+23
+
+922.100
 Art. 58
 
 Beschlagnahme der Gegenstände und Fahrzeuge
@@ -1304,9 +1314,6 @@ Die Wildhüter richten sich nach den Bestimmungen der Strafprozessordnung, um Ge
 können.
 1
 
-23
-
-922.100
 Art. 59
 
 Einziehung von verbotenen Waffen
@@ -1344,7 +1351,7 @@ Die Jagdkarte ist integraler Bestandteil des periodischen Beschlusses und
 wird deshalb vom Staatsrat genehmigt.
 2
 
-Im Streitfall sind die Perimeter der Banngebiete wie auf der Jagdkarte festgelegt, massgebend.
+Im Streitfall sind die Perimeter der Banngebiete wie auf der Jagdkarte fest gelegt, massgebend.
 3
 
 4
@@ -1354,17 +1361,17 @@ Bei der Festlegung der Perimeter sind zu berücksichtigen:
 a)
 b)
 
+24
+
 die Ziele, die das Jagdgesetz durch die Banngebiete anstrebt;
 die Bestimmungen des kantonalen Richtplanes bezüglich der Sektoren, auf die sich die Banngebiete auswirken. Diese Sektoren werden
 durch das für die Raumentwicklung zuständige Departement bestimmt.
 
+922.100
 Für die Schaffung oder Aufhebung eines Banngebietes sind die in Artikel 8
 KJSG aufgeführten interessierten Kreise anzuhören.
 5
 
-24
-
-922.100
 Art. 62
 
 Bestandesregulierung von jagdbaren Wildtieren in Eidgenössischen Jagdbanngebieten und Wasser- und Zugvogelreservaten
@@ -1400,9 +1407,6 @@ c)
 d)
 e)
 
-f)
-g)
-
 das nicht sofortige Eintragen von erlegtem Wild;
 der Austausch von Abschussrechten, unter Vorbehalt besonderer Bestimmungen;
 das Eintragen von nicht selbst erlegtem Wild, unter Vorbehalt besonderer Bestimmungen;
@@ -1412,15 +1416,16 @@ das Nichteinhalten der Vorschriften zur Anschusskontrolle und der
 Nachsuche eines beschossenen Wildes. Namentlich das Unterlassen
 der Kontrolle des Anschussortes, der Nachsuche eines beschossenen
 und nicht an Ort und Stelle liegenden Wildtieres sowie das nicht Beiziehen eines Schweisshundes beim Vorliegen von Pirschzeichen;
-das Nichteinhalten der maximalen Schussdistanzen;
-das unerlaubte Benutzen eines Motorfahrzeugs im Wiederholungsfall;
-
 25
 
 922.100
+f)
+g)
 h)
 i)
 
+das Nichteinhalten der maximalen Schussdistanzen;
+das unerlaubte Benutzen eines Motorfahrzeugs im Wiederholungsfall;
 Drohungen oder tätliche Angriffe gegenüber anderen Jägern während
 der Jagdausübung;
 der nicht den erforderlichen Sicherheitsanforderungen entsprechende
@@ -1483,6 +1488,24 @@ Verbot dieser Munition tritt mit der Jagderöffnung 2024-2025 in Kraft.
 27
 
 922.100
+T3 Übergangsbestimmung der Änderung vom 19. Juni 2024 *
+Art. T3-1 * Anpassungen der Bestimmungen und Übergangsbestimmungen
+Während einer Übergangsfrist von 4 Jahren ab Inkrafttreten dieses Ausführungsreglements muss der Jäger mindestens alle 2 Jahre einen Treffsicherheitsnachweis über die Befähigung zum effizienten Umgang mit seiner Waffe vorlegen, die den Anforderungen der DJFW gemäss der Richtlinie über
+periodische Schiessübungen entspricht. Für das Jahr 2024 muss der Jäger,
+der 2023 keinen Treffsicherheitsnachweis vorgelegt hat, für die Erteilung eines Patentes zwingend einen Treffsicherheitsnachweis vorlegen. Ab dem
+Jahr 2025 muss der Jäger jährlich einen Treffsicherheitsnachweis vorlegen,
+welcher vom entsprechenden Kalenderjahr datiert ist.
+1
+
+Die Übergangsfrist für die Validierung der Mindestanforderungen an die
+von der DJFW anerkannten Fähigkeiten von Hunden gemäß den Bestimmungen von Artikel 33 dieser Verordnung wird um zwei Jahre verlängert.
+Die Umsetzung dieser Bestimmung tritt mit der Jagderöffnung 2026-2027 in
+Kraft.
+2
+
+28
+
+922.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1496,6 +1519,47 @@ Beschluss
 28.06.2022
 28.06.2022
 28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
+14.06.2023
 
 Inkrafttreten
 25.06.2021
@@ -1508,64 +1572,14 @@ Inkrafttreten
 08.07.2022
 08.07.2022
 08.07.2022
-
-28.06.2022
-
 08.07.2022
-
-28.06.2022
-
 08.07.2022
-
-28.06.2022
-
 08.07.2022
-
-28.06.2022
-
 08.07.2022
-
-28.06.2022
-
 08.07.2022
-
-28.06.2022
-
 08.07.2022
-
-28.06.2022
-
 08.07.2022
-
-28.06.2022
-
 08.07.2022
-
-28.06.2022
-28.06.2022
-28.06.2022
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-
 08.07.2022
 08.07.2022
 08.07.2022
@@ -1590,8 +1604,15 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.07.2023
-
-28
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
 Element
 Erlass
@@ -1603,24 +1624,15 @@ Art. 32 Abs. 5bis
 Art. 34 Abs. 1, b)
 Art. 34 Abs. 1, c)
 Art. 44 Abs. 3
-Art. 44 Abs. 3, a),
-6bis.
-Art. 44 Abs. 3, a),
-6ter.
-Art. 44 Abs. 3, a),
-6quater.
-Art. 44 Abs. 3, a),
-8.
-Art. 44 Abs. 3, a),
-9.
-Art. 44 Abs. 3, a),
-10.
-Art. 44 Abs. 3, c),
-2bis.
-Art. 44 Abs. 3, c),
-2ter.
-Art. 44 Abs. 3, c),
-2quater.
+Art. 44 Abs. 3, a), 6bis.
+Art. 44 Abs. 3, a), 6ter.
+Art. 44 Abs. 3, a), 6quater.
+Art. 44 Abs. 3, a), 8.
+Art. 44 Abs. 3, a), 9.
+Art. 44 Abs. 3, a), 10.
+Art. 44 Abs. 3, c), 2bis.
+Art. 44 Abs. 3, c), 2ter.
+Art. 44 Abs. 3, c), 2quater.
 Art. 64 Abs. 2
 Titel T1
 Art. T1-1
@@ -1645,6 +1657,15 @@ Art. 4 Abs. 3
 Art. 5 Abs. 2, a)
 Art. 5 Abs. 2, b)
 Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 5 Abs. 5
+Art. 5 Abs. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, c)
+Art. 25 Abs. 1
 
 Änderung
 Erstfassung
@@ -1657,51 +1678,14 @@ geändert
 eingefügt
 geändert
 eingefügt
-
-Quelle Publikation
-RO/AGS 2021-075
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-RO/AGS 2022-059
-
 eingefügt
-
-RO/AGS 2022-059
-
 eingefügt
-
-RO/AGS 2022-059
-
 geändert
-
-RO/AGS 2022-059
-
 geändert
-
-RO/AGS 2022-059
-
 geändert
-
-RO/AGS 2022-059
-
 eingefügt
-
-RO/AGS 2022-059
-
 eingefügt
-
-RO/AGS 2022-059
-
 eingefügt
-
-RO/AGS 2022-059
-
 geändert
 eingefügt
 eingefügt
@@ -1726,10 +1710,38 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
+Quelle Publikation
+RO/AGS 2021-075
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
+RO/AGS 2022-059
 RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2023-073
@@ -1751,6 +1763,17 @@ RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+RO/AGS 2023-073
+
+29
 
 922.100
 Beschluss
@@ -1761,13 +1784,17 @@ Beschluss
 14.06.2023
 14.06.2023
 14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
-14.06.2023
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+19.06.2024
+
+30
 
 Inkrafttreten
 01.07.2023
@@ -1777,53 +1804,50 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-
-14.06.2023
-14.06.2023
-
-01.07.2023
-01.07.2023
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
-Art. 5 Abs. 4
-Art. 5 Abs. 5
-Art. 5 Abs. 6
-Art. 6 Abs. 1
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 7 Abs. 1, a)
-Art. 7 Abs. 1, c)
-Art. 25 Abs. 1
 Art. 32 Abs. 8
 Art. 33
 Art. 33 Abs. 3
 Art. 43 Abs. 1
-Art. 44 Abs. 3, a),
-3bis.
+Art. 44 Abs. 3, a), 3bis.
 Titel T2
 Art. T2-1
+Art. 32 Abs. 6
+Art. 32 Abs. 8
+Art. 32 Abs. 10
+Art. 43 Abs. 1
+Art. 46 Abs. 1
+Art. 49 Abs. 5
+Art. 57 Abs. 1
+Titel T3
+Art. T3-1
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 Titel geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 
 Quelle Publikation
@@ -1834,21 +1858,15 @@ RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2023-073
 RO/AGS 2023-073
-RO/AGS 2023-073
-RO/AGS 2023-073
-RO/AGS 2023-073
-RO/AGS 2023-073
-RO/AGS 2023-073
-RO/AGS 2023-073
-RO/AGS 2023-073
-
-eingefügt
-eingefügt
-
-RO/AGS 2023-073
-RO/AGS 2023-073
-
-29
+RO/AGS 2024-070
+RO/AGS 2024-070
+RO/AGS 2024-070
+RO/AGS 2024-070
+RO/AGS 2024-070
+RO/AGS 2024-070
+RO/AGS 2024-070
+RO/AGS 2024-070
+RO/AGS 2024-070
 
 922.100
 
@@ -1890,23 +1908,21 @@ Art. 29 Abs. 2bis
 Art. 30 Abs. 1, a)
 Art. 32 Abs. 5
 Art. 32 Abs. 5bis
+Art. 32 Abs. 6
 Art. 32 Abs. 8
+Art. 32 Abs. 8
+Art. 32 Abs. 10
 Art. 33
 Art. 33 Abs. 3
 Art. 34 Abs. 1, b)
 Art. 34 Abs. 1, c)
 Art. 43 Abs. 1
+Art. 43 Abs. 1
 Art. 44 Abs. 3
-Art. 44 Abs. 3, a),
-3bis.
-Art. 44 Abs. 3, a),
-6bis.
-Art. 44 Abs. 3, a),
-6ter.
-Art. 44 Abs. 3, a),
-6quater.
-
-30
+Art. 44 Abs. 3, a), 3bis.
+Art. 44 Abs. 3, a), 6bis.
+Art. 44 Abs. 3, a), 6ter.
+Art. 44 Abs. 3, a), 6quater.
 
 Beschluss
 16.06.2021
@@ -1945,14 +1961,21 @@ Beschluss
 28.06.2022
 28.06.2022
 28.06.2022
+19.06.2024
 14.06.2023
+19.06.2024
+19.06.2024
 14.06.2023
 14.06.2023
 28.06.2022
 28.06.2022
 14.06.2023
+19.06.2024
 28.06.2022
 14.06.2023
+28.06.2022
+28.06.2022
+28.06.2022
 
 Inkrafttreten
 25.06.2021
@@ -1991,14 +2014,21 @@ Inkrafttreten
 08.07.2022
 08.07.2022
 08.07.2022
+01.07.2024
 01.07.2023
+01.07.2024
+01.07.2024
 01.07.2023
 01.07.2023
 08.07.2022
 08.07.2022
 01.07.2023
+01.07.2024
 08.07.2022
 01.07.2023
+08.07.2022
+08.07.2022
+08.07.2022
 
 Änderung
 Erstfassung
@@ -2038,12 +2068,19 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
 Titel geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 Quelle Publikation
@@ -2083,133 +2120,113 @@ RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
+RO/AGS 2024-070
+RO/AGS 2023-073
+RO/AGS 2024-070
+RO/AGS 2024-070
 RO/AGS 2023-073
 RO/AGS 2023-073
-RO/AGS 2023-073
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2023-073
+RO/AGS 2024-070
 RO/AGS 2022-059
 RO/AGS 2023-073
-
-28.06.2022
-
-08.07.2022
-
-eingefügt
-
+RO/AGS 2022-059
+RO/AGS 2022-059
 RO/AGS 2022-059
 
-28.06.2022
-
-08.07.2022
-
-eingefügt
-
-RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-eingefügt
-
-RO/AGS 2022-059
+31
 
 922.100
 Element
-Art. 44 Abs. 3, a),
-8.
-Art. 44 Abs. 3, a),
-9.
-Art. 44 Abs. 3, a),
-10.
-Art. 44 Abs. 3, c),
-2bis.
-Art. 44 Abs. 3, c),
-2ter.
-Art. 44 Abs. 3, c),
-2quater.
+Art. 44 Abs. 3, a), 8.
+Art. 44 Abs. 3, a), 9.
+Art. 44 Abs. 3, a), 10.
+Art. 44 Abs. 3, c), 2bis.
+Art. 44 Abs. 3, c), 2ter.
+Art. 44 Abs. 3, c), 2quater.
+Art. 46 Abs. 1
+Art. 49 Abs. 5
+Art. 57 Abs. 1
 Art. 64 Abs. 2
 Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1
+
+32
 
 Beschluss
 28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+19.06.2024
+19.06.2024
+19.06.2024
+28.06.2022
+28.06.2022
+28.06.2022
+14.06.2023
+14.06.2023
+19.06.2024
+19.06.2024
 
 Inkrafttreten
 08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+08.07.2022
+01.07.2024
+01.07.2024
+01.07.2024
+08.07.2022
+08.07.2022
+08.07.2022
+01.07.2023
+01.07.2023
+01.07.2024
+01.07.2024
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-geändert
-
 RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-geändert
-
 RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-eingefügt
-
 RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-eingefügt
-
 RO/AGS 2022-059
-
-28.06.2022
-
-08.07.2022
-
-eingefügt
-
 RO/AGS 2022-059
-
-28.06.2022
-28.06.2022
-28.06.2022
-14.06.2023
-14.06.2023
-
-08.07.2022
-08.07.2022
-08.07.2022
-01.07.2023
-01.07.2023
-
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
+RO/AGS 2024-070
+RO/AGS 2024-070
+RO/AGS 2024-070
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2022-059
 RO/AGS 2023-073
 RO/AGS 2023-073
-
-31
+RO/AGS 2024-070
+RO/AGS 2024-070
