@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "111.11"
 title: "Verordnung über die zivilrechtliche Bevölkerung"
 lang: "fr"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/220116/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5608"
 format: "pdf"
 ---
 
 111.11
 Ordonnance relative à la population dite légale
-du 16.08.2011 (version entrée en vigueur le 01.10.2017)
+du 16.08.2011 (version entrée en vigueur le 01.07.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 6 al. 1 de la loi du 7 février 2006 sur la statistique cantonale
@@ -30,21 +30,20 @@ Il y a cependant deux exceptions à ce principe:
 a) Premièrement, en cas d'erreur avérée dans les chiffres officiels publiés par
 la Confédération, le Conseil d'Etat se réserve la possibilité d'y apporter des
 corrections.
-b) Deuxièmement, les requérants et requérantes d'asile et les personnes admises à titre provisoire logés dans un centre d'hébergement de requérants
-d'asile ainsi que les réfugié-e-s habitant dans un centre d'hébergement, de formation et d'intégration ne sont pas pris en compte dans la population légale
-alors qu'ils le sont dans certains cas dans la population résidante permanente.
-Cette exception est motivée par le fait que la présence de ces personnes dans
-les centres en question revêt un caractère a priori provisoire, cela quel que
-soit le permis de séjour dont elles bénéficient et quelle que soit la durée effective de leur séjour en Suisse.
-Ce mode de calcul sera appliqué pour la première fois lors de l'établissement
-des effectifs au 31 décembre 2017.
-1
+b) Deuxièmement, les requérants et requérantes d'asile, les personnes admises
+à titre provisoire et les personnes à protéger logées dans un centre d'hébergement pour les personnes du domaine de l'asile ainsi que les réfugié-e-s habitant dans un centre d'hébergement, de formation et d'intégration ne sont pas
+pris en compte dans la population légale alors qu'ils le sont dans certains cas
+dans la population résidante permanente. Cette exception est motivée par le
+fait que la présence de ces personnes dans les centres en question revêt un caractère a priori provisoire, cela quel que soit le permis de séjour dont elles bénéficient et quelle que soit la durée effective de leur séjour en Suisse.
+Ce mode de calcul a été appliqué pour la première fois lors de l'établissement
+des effectifs au 31 décembre 2017. Il le sera dès le 31 décembre 2023 s'agis1
 
 111.11
 
 Population dite légale
 
-Sur la proposition de la Direction de l'économie et de l'emploi,
+sant des personnes à protéger logées dans l'un des centres cités ci-dessus.
+Sur la proposition de la Direction de l'économie, de l'emploi et de la formation professionnelle,
 
 Arrête:
 Art. 1
@@ -60,10 +59,9 @@ ou d'imprécisions avérées de la population résidante permanente portées à 
 connaissance du Service de la statistique du canton de Fribourg et ne pouvant
 plus être prises en compte par l'Office fédéral de la statistique.
 3
-Les requérants et requérantes d'asile et les personnes admises à titre provisoire logés dans un centre d'hébergement de requérants d'asile ainsi que les
-réfugié-e-s logés dans un centre d'hébergement, de formation et d'intégration
-ne sont pas comptés dans la population dite légale, cela quels que soient le
-type de permis dont ils bénéficient et la durée totale de leur séjour en Suisse.
+Les requérants et requérantes d'asile, les personnes admises à titre provisoire et les personnes à protéger logées dans un centre d'hébergement de requérants d'asile ainsi que les réfugié-e-s logés dans un centre d'hébergement,
+de formation et d'intégration ne sont pas comptés dans la population dite légale, cela quels que soient le type de permis dont ils bénéficient et la durée
+totale de leur séjour en Suisse.
 Art. 2
 Publication de la statistique annuelle
 1
@@ -122,14 +120,20 @@ Elément touché
 16.08.2011
 09.10.2017
 09.10.2017
+24.06.2024
+24.06.2024
 
 Acte
 Préambule
 Art. 1
+Préambule
+Art. 1 al. 3
 
 Type de
 modification
 acte de base
+modifié
+modifié
 modifié
 modifié
 
@@ -138,6 +142,8 @@ vigueur
 16.08.2011
 01.10.2017
 01.10.2017
+01.07.2024
+01.07.2024
 
 Source (ROF depuis 2002)
 
@@ -145,33 +151,45 @@ Entrée en
 vigueur
 16.08.2011
 01.10.2017
+01.07.2024
 01.10.2017
+01.07.2024
 
 Source (ROF depuis 2002)
 
 2011_066
 2017_079
 2017_079
+2024_049
+2024_049
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Préambule
+Préambule
 Art. 1
+Art. 1 al. 3
 
 Type de
 modification
 acte de base
+modifié
+modifié
 modifié
 modifié
 
 Adoption
 16.08.2011
 09.10.2017
+24.06.2024
 09.10.2017
+24.06.2024
 
 4
 
 2011_066
 2017_079
+2024_049
 2017_079
+2024_049
