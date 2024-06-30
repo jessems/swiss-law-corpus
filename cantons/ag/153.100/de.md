@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233169/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/245272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der
 kantonalen Verwaltung (Organisationsgesetz)
-Vom 26. März 1985 (Stand 1. Januar 2024)
+Vom 26. März 1985 (Stand 1. Juli 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -43,7 +43,6 @@ Sie dürfen auch nicht in der Verwaltung, Geschäftsleitung oder Kontrollstelle 
 Körperschaften mitwirken, die einen Erwerb bezwecken. Vorbehalten bleiben Mandate in öffentlichen oder gemeinnützigen Unternehmungen, die der Wahrnehmung
 besonderer öffentlicher Interessen von Kanton oder Bund dienen.
 * Änderungstabellen am Schluss des Erlasses
-Bd. 11 S. 565
 
 1
 
@@ -151,7 +150,7 @@ Die Oberaufsicht des Grossen Rates bleibt vorbehalten.
 § 9*
 Auslagerung von Vollzugsaufgaben
 1
-Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das öffentliche Beschaffungswesen 1) nicht zur
+Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das öffentliche Beschaffungswesen 2) nicht zur
 Anwendung kommen, gelten die entsprechenden Bestimmungen über die Arbeitsund Umweltschutzbedingungen sinngemäss.
 2
 Der Regierungsrat überwacht die Erfüllung solcher Aufgaben mittels Kontrolle der
@@ -181,11 +180,11 @@ oder in den Verträgen selbst. *
 
 § 12 * Information
 1
-Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 2) zu informieren.
-
-1)
+Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 3) zu informieren.
 
 2)
+
+3)
 
 4
 
@@ -245,15 +244,15 @@ Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
 5
 
 153.100
-Für das Zurückkommen auf einen Beschluss ist die Zustimmung von mindestens
-drei Mitgliedern erforderlich.
 5
 
+Für das Zurückkommen auf einen Beschluss ist die Zustimmung von mindestens
+drei Mitgliedern erforderlich.
 § 19
 Ausstand
 1
 Für die Verhandlungen des Regierungsrates gelten die Ausstandsvorschriften des
-Gesetzes über die Verwaltungsrechtspflege 1).
+Gesetzes über die Verwaltungsrechtspflege 4).
 2
 Die Mitglieder des Regierungsrates haben sich bei der Behandlung von Angelegenheiten von juristischen Personen, deren Verwaltungsrat sie von Amtes wegen angehören, nicht in den Ausstand zu begeben.
 § 20
@@ -288,7 +287,7 @@ administrativ der Staatskanzlei unterstellt.
 Der Rechtskonsulent ist der Berater des Regierungsrates in Rechtsfragen. Er bereitet für den Regierungsrat die Beschwerdenerledigung vor und prüft die Regierungsgeschäfte in rechtlicher Hinsicht.
 3
 Der Rechtsdienst instruiert Beschwerden gegen Entscheide der Departemente. *
-1)
+4)
 
 6
 
@@ -336,12 +335,13 @@ seinem Departement.
 § 30 * Generalsekretariate
 1
 Die allgemeinen Geschäfte eines Departements werden durch dessen Generalsekretariat geführt.
+
 7
 
 153.100
-Das Generalsekretariat steht unter der Leitung des Generalsekretärs oder der Generalsekretärin, der oder die als Stabschef oder Stabschefin bei der Führung mitwirkt.
 2
 
+Das Generalsekretariat steht unter der Leitung des Generalsekretärs oder der Generalsekretärin, der oder die als Stabschef oder Stabschefin bei der Führung mitwirkt.
 § 31 * Vertretung und Kompetenzaufteilung
 1
 Der Vorsteher oder die Vorsteherin des Departements und der Generalsekretär oder
@@ -438,7 +438,7 @@ Zofingen
 
 Zurzach
 
-Bad Zurzach 1) *
+Zurzach 5) *
 
 § 37
 Kreise
@@ -456,7 +456,7 @@ Der Grosse Rat legt die Anzahl der Grundbuchämter fest. *
 …*
 § 39 *
 
-1)
+5)
 
 …
 
@@ -473,7 +473,7 @@ Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rek
 § 40a * Stellvertretung Bezirksämter
 1
 Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können
-sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten 1). *
+sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten 6). *
 
 5. Zusammenarbeit in der Verwaltung
 § 41
@@ -501,12 +501,12 @@ In die Koordinationsstellen können auch Mitglieder berufen werden, die der Verw
 § 44
 Verwaltungsrechtspflegegesetz
 1
-Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) wird wie folgt ergänzt:
+Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 7) wird wie folgt ergänzt:
 Text im betreffenden Erlass eingefügt.
 
-1)
+6)
 
-2)
+7)
 
 10
 
@@ -524,15 +524,15 @@ Aufhebung bisherigen Rechts
 1
 …*
 2
-Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 1) ist aufgehoben.
+Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 8) ist aufgehoben.
 3
-Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969 2) ist aufgehoben.
+Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969 9) ist aufgehoben.
 4
 Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des
-Regierungsrates und seiner Departemente vom 17. März 1969 3) sind mit Ausnahme
-von § 23 4) aufgehoben.
+Regierungsrates und seiner Departemente vom 17. März 1969 10) sind mit Ausnahme
+von § 23 11) aufgehoben.
 5
-Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929 5) ist aufgehoben.
+Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929 12) ist aufgehoben.
 § 47 *
 
 …
@@ -545,22 +545,21 @@ Staatsschreiber
 i.V. SALM
 
 Angenommen in der Volksabstimmung vom 22. September 1985.
-Inkrafttreten: 1. Januar 1986 6)
+Inkrafttreten: 1. Januar 1986 13)
 
-1)
-2)
-3)
-4)
-
-5)
-6)
+8)
 
 AGS Bd. 1 S. 121
 AGS Bd. 7 S. 171
+10)
 AGS Bd. 7 S. 229, 795
-§ 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
+11)
+§ 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Fi nanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
+12)
 AGS Bd. 2 S. 407
+13)
 RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
+9)
 
 11
 
@@ -568,6 +567,7 @@ RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+26.03.1985
 16.09.1997
 16.09.1997
 09.03.1999
@@ -600,6 +600,7 @@ Beschluss
 21.09.2010
 
 Inkrafttreten
+01.01.1986
 01.01.1998
 01.01.1998
 01.08.1999
@@ -646,6 +647,7 @@ Inkrafttreten
 29.08.2023
 29.08.2023
 29.08.2023
+12.09.2023
 
 01.07.2011
 01.07.2011
@@ -662,10 +664,12 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
 
 12
 
 Element
+Erlass
 § 5b
 §9
 § 1a
@@ -712,8 +716,11 @@ Element
 § 5b Abs. 3
 § 5b Abs. 4
 § 5c
+§ 36 Abs. 2, Tabelle,
+"Zurzach" / "Gemeinde"
 
 Änderung
+Erstfassung
 eingefügt
 totalrevidiert
 eingefügt
@@ -746,6 +753,7 @@ aufgehoben
 geändert
 
 AGS Fundstelle
+Bd. 11 S. 565
 1997 S. 346
 1997 S. 346
 1999 S. 115
@@ -792,6 +800,7 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
 
 2011/3-04
 2011/3-04
@@ -808,11 +817,13 @@ aufgehoben
 2023/10-24
 2023/10-24
 2023/10-24
+2024/03-02
 
 153.100
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 2
 § 1a
 § 2a
@@ -847,6 +858,8 @@ Element
 § 36 Abs. 1
 § 36 Abs. 2, Tabelle,
 "Zurzach" / "Gemeinde"
+§ 36 Abs. 2, Tabelle,
+"Zurzach" / "Gemeinde"
 § 37 Abs. 1
 § 37 Abs. 2
 § 38
@@ -861,6 +874,7 @@ Element
 § 47
 
 Beschluss
+26.03.1985
 02.07.2002
 09.03.1999
 07.06.2011
@@ -896,6 +910,7 @@ Beschluss
 21.09.2010
 
 Inkrafttreten
+01.01.1986
 01.01.2003
 01.08.1999
 01.01.2012
@@ -931,6 +946,7 @@ Inkrafttreten
 01.07.2011
 
 Änderung
+Erstfassung
 aufgehoben
 eingefügt
 eingefügt
@@ -966,6 +982,7 @@ aufgehoben
 geändert
 
 AGS Fundstelle
+Bd. 11 S. 565
 2002 S. 384
 1999 S. 115
 2011/6-11
@@ -999,6 +1016,14 @@ AGS Fundstelle
 2015/6-10
 2011/3-04
 2011/3-04
+
+12.09.2023
+
+01.07.2024
+
+geändert
+
+2024/03-02
 
 21.09.2010
 21.09.2010
