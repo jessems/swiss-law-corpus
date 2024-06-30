@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "935.211"
 title: "Verordnung zum Fischereigesetz des Kantons Aargau"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211356/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1636"
 format: "pdf"
 ---
@@ -14,14 +14,12 @@ format: "pdf"
 Verordnung
 zum Fischereigesetz des Kantons Aargau (Aargauische
 Fischereiverordnung, AFV)
-Vom 12. Dezember 2012 (Stand 1. Januar 2022)
+Vom 12. Dezember 2012 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 6 Abs. 5, 11 Abs. 2 lit. a, 12 , 14 Abs. 4, 15 Abs. 2, 16 Abs. 1, 17
+gestützt auf die §§ 6 Abs. 5, 11 Abs. 2 lit. a, 12, 14 Abs. 4, 15 Abs. 2, 16 Abs. 1, 17
 Abs. 2, 19 Abs. 1 und 22 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die
-Fischerei (Fischereigesetz des Kantons Aargau, AFG) vom 20. November 2012 1) und
-§ 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
-23. November 1977 2),
+Fischerei (Fischereigesetz des Kantons Aargau, AFG) vom 20. November 2012 1), *
 beschliesst:
 
 1. Fischerei
@@ -38,12 +36,12 @@ b)
 Kontrolle der Fischereiberechtigungen,
 c)
 Mitwirkung bei Erhebungen des Fisch- und Krebsbestands.
+2 Fischereiaufseherinnen und -aufseher nehmen an den Weiterbildungskursen gemäss
+§ 27 Abs. 2 AFG teil.
 
 1)
-2)
 
 SAR 935.200
-SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
 2013/3-03
@@ -51,10 +49,6 @@ SAR 661.110
 1
 
 935.211
-2 Fischereiaufseherinnen und -aufseher nehmen an den Weiterbildungskursen gemäss
-
-§ 27 Abs. 2 AFG teil.
-
 1.2. Verpachtung staatlicher Fischereireviere
 § 3
 Verfahren der ordentlichen Verpachtung (§ 6 AFG)
@@ -82,26 +76,23 @@ Tagesbewilligungen zum Fischen in künstlichen, unter Aufsicht der Eigentümersc
 4 Teilnehmende an einem Jungfischerkurs brauchen für die Dauer des Kurses keinen
 Sachkundenachweis.
 
-2
-
-935.211
 1.4. Fischereikarten
 § 6
 Staatliche Fischereireviere (§ 14 AFG)
-1 Pächterinnen und Pächter staatlicher Fischereireviere können bei der Fachstelle Jahreskarten für die Angelfischerei gegen eine Gebühr von Fr. 10.–, Wochen- und Tageskarten für die Angelfischerei gegen 50 % der Gebühr gemäss Absatz 3 beziehen.
-2 Sie dürfen Fischereikarten für die Angelfischerei gegen Entgelt an fischereiberechtigte Personen abgeben. Auf den Jahreskarten ist das tatsächlich bezogene Entgelt einzutragen.
-3 Die Gebühr beträgt für eine
-a)
-Wochenkarte Fr. 60.–,
-b)
-Tageskarte Fr. 20.–,
-c)
-Hallwilersee-Jahreskarte Fr. 150.–.
+1 Pächterinnen und Pächter staatlicher Fischereireviere können bei der Fachstelle Jahres- Wochen, und Tageskarten für die Angelfischerei beziehen. *
+
+2
+
+935.211
+2 Sie dürfen Fischereikarten für die Angelfischerei gegen Entgelt an fischereiberech-
+
+tigte Personen abgeben. Auf den Jahreskarten ist das tatsächlich bezogene Entgelt einzutragen.
+3…*
 4 Aus der Bewirtschaftung des staatlichen Fischereireviers darf kein Gewinn resultieren.
-§ 7
-Gewässer mit Freianglerrecht (§ 15 AFG)
-1 Die Gebühr für eine Fischereikarte für Freianglerinnen und Freiangler beträgt
-Fr. 50.– pro Jahr. Davon gehen Fr. 10.– an den kantonalen Fischereiverband.
+§ 7*
+
+…
+
 § 8
 Gewässer mit bestehenden privaten Fischereirechten (§ 16 AFG)
 1 Fischereikarten für Gewässerabschnitte mit bestehenden privaten Fischereirechten
@@ -129,10 +120,6 @@ c)
 das Absperren oder Trockenlegen von Gewässerabschnitten,
 d)
 der absichtliche Fang von Fischen mit einer Angelrute an einem anderen Körperteil als dem Maul.
-
-3
-
-935.211
 § 10
 b) Allgemeine Einschränkungen
 1 Erlaubt sind
@@ -144,7 +131,12 @@ Schnüren mit je höchstens fünf Angeln (einfache Angel oder Dreiangel) vom
 1. März bis 30. September in Rhein, Aare, Reuss und Limmat,
 c) * die Verwendung von zwei Angelruten sowie höchstens zwei Hauptschnüren
 mit je höchstens fünf Anbissstellen für die Schleppfischerei ganzjährig im Hallwilersee,
+
+3
+
+935.211
 d)
+
 die Verwendung von Angeln mit Widerhaken für die Hegenen- und Schleppangelfischerei,
 e)
 der Fischfang von Brücken und von anderen erhöhten Standorten aus mit einem
@@ -179,10 +171,6 @@ b) * …
 3 Die lebenden Köderfische dürfen nur am Maul befestigt werden.
 4 Der Fang von Köderfischen mit Netzen ist verboten.
 5 Zur Schleppfischerei oder für die Fischerei mit anderen bewegten Fanggeräten dürfen keine lebenden Köderfische verwendet werden.
-
-4
-
-935.211
 § 13
 e) Elektrofanggeräte
 1 Das Fischen mit Elektrofanggeräten ist bewilligungspflichtig. Die Fachstelle kann
@@ -191,7 +179,12 @@ und für die Fischaufzucht Bewilligungen erteilen.
 § 14
 f) Netze und Reusen
 1 Der Fischfang mit Netzen und Reusen ist Pächterinnen und Pächtern staatlicher Fischereireviere sowie Eigentümerinnen und Eigentümern bestehender privater Fischereirechte im Hallwilersee mit einem Netzfischereipatent erlaubt. *
+
+4
+
+935.211
 2 Die Verwendung von Netzen, Handnetzen, Reusen und Fischergalgen in Rhein,
+
 Aare, Reuss und Limmat richtet sich gemäss dem Pachtvertrag oder dem Inhalt der
 privaten Fischereirechte.
 3 Alle anderen Einsätze von Netzen und Reusen sind bewilligungspflichtig. Die Fachstelle kann insbesondere für Bestandeserhebungen und Laichfischfang Bewilligungen
@@ -204,8 +197,7 @@ Fachstelle die entsprechenden Maschenweiten für eine Pachtperiode.
 
 2. Bestandesschutz (§ 17 AFG)
 a) Schonzeiten
-1
-Die Angelfischerei ist in Rhein, Aare, Reuss, Limmat und im Hallwilersee sowie in
+1 Die Angelfischerei ist in Rhein, Aare, Reuss, Limmat und im Hallwilersee sowie in
 der Suhre und im Aabach während des ganzen Jahrs, in den übrigen Fliessgewässern
 nur vom 1. März bis 30. September erlaubt.
 2 Es gelten folgende Schonzeiten:
@@ -225,12 +217,7 @@ e)
 Edel-, Dohlen- und Steinkrebs
 vom 1. Oktober bis 15. Juli.
 3 Mit Bewilligung der Fachstelle dürfen Fische während ihrer Schonzeit zur Gewinnung des für die Fischzucht erforderlichen Brutmaterials gefangen werden. Die Bewilligung nennt die erlaubten Fanggeräte.
-
-5
-
-935.211
 4 Für den Hallwilersee und die Aare, soweit sie die Grenze zwischen den Kantonen
-
 Aargau und Solothurn bildet, legen die beiden folgenden interkantonalen Verträge die
 Schonzeiten fest: *
 a)
@@ -238,6 +225,16 @@ a)
 b)
 Übereinkunft betreffend die Ausübung der Fischerei in der Aare, soweit diese
 die Grenze zwischen den Kantonen Aargau und Solothurn bildet, vom 3. Dezember 2008 / 16. Dezember 2008 2).
+
+1)
+2)
+
+SAR 935.040
+SAR 935.030
+
+5
+
+935.211
 § 16
 b) Fangmindestmasse
 1 Es gelten folgende Fangmindestmasse:
@@ -278,8 +275,7 @@ m) Edelkrebs
 n)
 Dohlen- und Steinkrebs
 9 cm.
-2
-Fische und Krebse, die das festgesetzte Fangmindestmass nicht erreichen, sind sofort und mit aller Sorgfalt ins Gewässer zurückzuversetzen. Die Angel ist von der
+2 Fische und Krebse, die das festgesetzte Fangmindestmass nicht erreichen, sind sofort und mit aller Sorgfalt ins Gewässer zurückzuversetzen. Die Angel ist von der
 Schnur abzuschneiden, wenn sie sich nicht ohne Verletzung des gefangenen Fisches
 entfernen lässt.
 3 Für den Hallwilersee und die Aare, soweit sie die Grenze zwischen den Kantonen
@@ -292,23 +288,17 @@ höchstens sechs Fische der Arten Forelle, Äsche und Hecht fangen. *
 1bis Für den Hallwilersee und die Aare, soweit sie die Grenze zwischen den Kantonen
 Aargau und Solothurn bildet, legen die beiden interkantonalen Verträge (§ 15 Abs. 4)
 die Fangbeschränkungen fest. *
-
-1)
-2)
-
-6
-
-SAR 935.040
-SAR 935.030
-
-935.211
 2 Pächterinnen und Pächter staatlicher Fischereireviere sowie Eigentümerinnen und
-
 Eigentümer bestehender privater Fischereirechte dürfen in ihrem Revier beziehungsweise Gewässerabschnitt Krebse fangen. Alle anderen Fischereiberechtigten dürfen
 den Krebsfang nur mit deren Einverständnis und mit Bewilligung der Fachstelle ausüben.
 3 Der Fang von Muscheln benötigt eine Bewilligung der Fachstelle.
 4 Der Fang von Fischnährtieren und die Gewinnung von Plankton sind den Pächterinnen und Pächtern staatlicher Fischereireviere sowie den Eigentümerinnen und Eigentümern bestehender privater Fischereirechte in ihrem Revier beziehungsweise Gewässerabschnitt erlaubt.
+
+6
+
+935.211
 5 Die Fachstelle kann auf begründetes Gesuch hin und mit dem Einverständnis der
+
 Pächterin beziehungsweise des Pächters des staatlichen Fischereireviers oder der Eigentümerin beziehungsweise des Eigentümers eines bestehenden privaten Fischereirechts weiteren Personen den Fang von Fischnährtieren oder die Gewinnung von
 Plankton bewilligen. Der Fang von Fischnährtieren beziehungsweise die Gewinnung
 von Plankton für wissenschaftliche Studien oder die Entnahme kleiner Mengen ist
@@ -331,9 +321,6 @@ Limmat trägt der Kanton.
 4. Schongebiete (§ 17 AFG)
 1 Die Fachstelle kann im Pachtvertrag Schongebiete insbesondere für Laich-, Jungfisch- oder Rückzugsgebiete gefährdeter Arten (Fische, Rundmäuler, Krebse und Muscheln) festlegen.
 
-7
-
-935.211
 2. Arten- und Lebensraumschutz
 § 20
 Artenförderung und Lebensraumaufwertung (§ 19 AFG)
@@ -342,7 +329,12 @@ wertvoll sind, lokale Fangverbote für einzelne gefährdete Fisch-, Krebs- und M
 2 Ein generelles Fangverbot gilt in und um Fischaufstiegshilfen. Die Fachstelle legt
 die lokalen Abgrenzungen fest.
 3 Die betroffenen Gewässerabschnitte sind mit Tafeln entsprechend zu markieren.
+
+7
+
+935.211
 4 Laichgebiete von Äsche und Forelle dürfen in den Monaten Dezember bis April,
+
 jene der Nase in den Monaten April und Mai nicht betreten werden.
 § 21
 Eingriffe in Gewässer (§ 20 AFG)
@@ -350,21 +342,9 @@ Eingriffe in Gewässer (§ 20 AFG)
 Fischereireviere beziehungsweise in Gewässerabschnitten mit bestehenden privaten
 Fischereirechten den jeweiligen Eigentümerinnen und Eigentümern zu melden.
 2 Die Kosten für fischereiliche Massnahmen tragen die Bewilligungsnehmenden.
-3 Für die Behandlung von Gesuchen um Erteilung einer fischereirechtlichen Bewilligung gemäss den Art. 8 und 9 des Bundesgesetzes über die Fischerei (BGF) vom
-21. Juni 1991 1) und die Ausübung der damit verbundenen Aufsichts- und Kontrollfunktionen wird eine Gebühr von Fr. 100.– bis Fr. 6'000.– erhoben. Die Gebühr bemisst sich nach Aufwand.
-4 Die Gebühr für die fischereirechtliche Behandlung von Baugesuchen wird von der
-Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt gestützt auf die Verordnung über die von der Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt zu erhebenden Gebühren (GebV AfB) vom
-17. August 1994 2) erhoben. *
+3…*
+4…*
 
-1)
-2)
-
-8
-
-SR 923.0
-SAR 713.125
-
-935.211
 3. Schlussbestimmung
 § 22
 Inkrafttreten
@@ -380,7 +360,7 @@ GRÜNENFELDER
 
 Genehmigung durch den Bund: 25. Juni 2013
 
-9
+8
 
 935.211
 Änderungstabelle - Nach Beschluss
@@ -397,8 +377,12 @@ Beschluss
 27.10.2021
 27.10.2021
 27.10.2021
-
-10
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
 30.06.2019
@@ -413,6 +397,12 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
 § 21 Abs. 4
@@ -427,6 +417,12 @@ Element
 § 16 Abs. 3
 § 17 Abs. 1
 § 17 Abs. 1bis
+Ingress
+§ 6 Abs. 1
+§ 6 Abs. 3
+§7
+§ 21 Abs. 3
+§ 21 Abs. 4
 
 Änderung
 eingefügt
@@ -441,6 +437,12 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2019/3-17
@@ -455,11 +457,23 @@ AGS Fundstelle
 2021/18-15
 2021/18-15
 2021/18-15
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+
+9
 
 935.211
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 § 4 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 3
+§7
 § 10 Abs. 1, lit. b)
 § 10 Abs. 1, lit. c)
 § 12 Abs. 1, lit. b)
@@ -470,9 +484,18 @@ Element
 § 16 Abs. 3
 § 17 Abs. 1
 § 17 Abs. 1bis
+§ 21 Abs. 3
+§ 21 Abs. 4
 § 21 Abs. 4
 
+10
+
 Beschluss
+13.03.2024
+27.10.2021
+13.03.2024
+13.03.2024
+13.03.2024
 27.10.2021
 27.10.2021
 27.10.2021
@@ -483,10 +506,16 @@ Beschluss
 27.10.2021
 27.10.2021
 27.10.2021
-27.10.2021
+13.03.2024
 29.05.2019
+13.03.2024
 
 Inkrafttreten
+01.07.2024
+01.01.2022
+01.07.2024
+01.07.2024
+01.07.2024
 01.01.2022
 01.01.2022
 01.01.2022
@@ -497,14 +526,19 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
+01.07.2024
 30.06.2019
+01.07.2024
 
 Änderung
 geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -512,9 +546,16 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 
 AGS Fundstelle
+2024/04-03
+2021/18-15
+2024/04-03
+2024/04-03
+2024/04-03
 2021/18-15
 2021/18-15
 2021/18-15
@@ -525,7 +566,6 @@ AGS Fundstelle
 2021/18-15
 2021/18-15
 2021/18-15
-2021/18-15
+2024/04-03
 2019/3-17
-
-11
+2024/04-03
