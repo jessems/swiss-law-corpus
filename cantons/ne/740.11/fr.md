@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.11"
 title: "Arrêté relatif au subventionnement des bornes de recharge"
 lang: "fr"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/227033/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33816"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif au subventionnement des bornes de recharge
 (ASBor)
 
 État au
-1er février 2023
+1er juillet 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l’article 5 du décret portant octroi, dans le cadre d’un programme d’impulsion
@@ -36,20 +36,20 @@ arrête :
 
 But
 
-Article premier L’arrêté règle les conditions et modalités d’octroi de la
-subvention pour les bornes de recharge partagées fixes des véhicules
-électriques, par l’intermédiaire du service de l’énergie et de l’environnement (ciaprès : le service).
+Article premier3) L’arrêté règle les conditions et modalités d’octroi de la
+subvention pour les bornes de recharge fixes des véhicules électriques, par
+l’intermédiaire du service de l’énergie et de l’environnement (ci-après : le
+service).
 
 Objet
 subventionné
 
-Art. 2 1L’objet de la subvention est la borne de recharge partagée fixe de
-véhicules électriques installée sur le territoire neuchâtelois.
+Art. 24) 1L’objet de la subvention est la borne de recharge fixe, destinée à la
+recharge de véhicules électriques, installée sur le territoire neuchâtelois.
 2
 
-Par partagée, on entend toute borne de recharge utilisable par plusieurs
-détentrices ou détenteurs distincts de véhicules électriques et, dans le cas d’une
-habitation, vivant dans des ménages distincts.
+Abrogé.
+
 Par fixe, on entend toute borne de recharge permanente, à l’exclusion des
 raccordements (câblages) depuis le tableau électrique sans borne.
 3
@@ -58,48 +58,56 @@ raccordements (câblages) depuis le tableau électrique sans borne.
 
 Ne sont pas éligibles à la subvention :
 
-a) toute borne de recharge à usage individuel ;
+a) abrogée ;
 b) toute borne installée sur des parcelles appartenant à l'État de Neuchâtel ou
 à la Confédération ;
 c) toute borne installée avant le 1er janvier 2022.
 Bénéficiaire de la
 subvention
 
-Art. 33)
+Art. 35)
 
 1
 
 Peuvent demander la subvention :
 
 a) une commune pour une borne ouverte au public ;
-
 FO 2021 No 47
 1) RSN 740.1
 2) RSN 601.8
-3) Teneur selon A du 1er février 2023 (FO 2023 N° 5) avec effet immédiat
+3) Teneur selon A du 22 mai 2024 (FO 2024 N° 21) avec effet au 1 er juillet 2024
+4) Teneur selon A du 22 mai 2024 (FO 2024 N° 21) avec effet au 1 er juillet 2024
+5) Teneur selon A du 1 er février 2023 (FO 2023 N° 5) avec effet immédiat et A du 22 mai 2024
+(FO 2024 N° 21) avec effet au 1er juillet 2024
 
 1
 
 740.11
-b) les propriétaires ou copropriétaires d’un bâtiment de deux logements ou plus
-pour une borne utilisable par ses habitant-e-s ou personnes en visite ;
-c) conjointement, plusieurs propriétaires de bâtiments individuels distincts pour
-une borne utilisable par leurs habitant-e-s ou personnes en visite ;
+b) le propriétaire ou les copropriétaires d’un bâtiment pour une borne utilisable
+par ses habitant-e-s ou personnes en visite ;
+c) abrogée ;
 d) une personne morale ou un établissement de droit public doté de la
 personnalité juridique pour une borne utilisable par son personnel, sa
 clientèle, ses hôtes ou partenaires commerciaux ;
 e) une personne morale qui investit pour l’installation d’une borne chez un-e
-propriétaire éligible selon les lettres a, b, c et d ;
-f) un-e locataire qui investit pour l’installation d’une borne avec l’accord d’un-e
-propriétaire éligible selon les lettres b, c et d.
+propriétaire éligible selon les lettres a, b et d ;
+f) un-e locataire qui investit pour l’installation d’une borne avec l’accord d’un
+propriétaire éligible selon les lettres a, b et d.
 Au maximum 30 bornes par requérant-e et par an peuvent bénéficier d’une
 subvention.
 2
 
+Lorsqu’une borne est liée à un bâtiment, elle est éligible à la subvention
+uniquement si la demande de permis de construire a été déposée avant le 1er
+juillet 2024 ou si la première estimation cadastrale a été déterminée au moins 2
+ans avant la demande de subvention.
+3
+
 Montant de la
 subvention
 
-Art. 4 Le montant de la subvention est un forfait de 800 francs par borne.
+Art. 46) Le montant de la subvention est un forfait de 800 francs par borne ou
+par point de recharge.
 
 Conditions d’octroi
 
@@ -151,24 +159,28 @@ Motifs de refus
 Art. 9 Le service refuse l’octroi de la subvention :
 a) lorsque le-la requérant-e ne complète pas sa demande dans les délais
 impartis ou ne respecte pas son obligation de collaboration ;
-b) lorsqu’une condition d’octroi n’est pas remplie.
 
+6)
+
+2
+
+Teneur selon A du 22 mai 2024 (FO 2024 N° 21) avec effet au 1er juillet 2024
+
+740.11
+b) lorsqu’une condition d’octroi n’est pas remplie.
 Décision et
 versement
 
 Art. 10
-2
 
 1
 
 Le service statue sur la demande par voie de décision.
 
-En cas de décision positive, la subvention est versée une fois la décision entrée
-en force.
-
 2
 
-740.11
+En cas de décision positive, la subvention est versée une fois la décision entrée
+en force.
 3
 
 Toutefois, le versement se fait dans les limites des dispositions budgétaires de
@@ -179,7 +191,7 @@ Art. 11 1La décision du service peut faire l’objet d’un recours auprès du
 Département du développement territorial et de l’environnement (DDTE).
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794)
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19797)
 est applicable.
 Sanctions
 
@@ -210,7 +222,7 @@ leur dépôt.
 Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-4)
+7)
 
 RSN 152.130
 
