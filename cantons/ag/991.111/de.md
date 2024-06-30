@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.111"
 title: "Verordnung über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211384/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/978"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug des Strassenverkehrsrechtes
 (Strassenverkehrsverordnung, SVV)
-Vom 12. November 1984 (Stand 1. Januar 2022)
+Vom 12. November 1984 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 2, 5 Abs. 2, 8 Abs. 1 sowie 10 Abs. 2 und 3 des Gesetzes
@@ -30,24 +30,12 @@ Inhalt
 § 1a * Personenbezeichnungen
 1 Die in dieser Verordnung verwendeten Personenbezeichnungen beziehen sich auf
 beide Geschlechter.
-§ 2
-Bezeichnungen
-1 Es werden folgende Abkürzungen verwendet:
-a)
-SVG für Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 3);
-b)
-VRV für Verordnung über die Strassenverkehrsregeln vom 13. November
-1962 4);
 
 1)
 2)
-3)
-4)
 
 SAR 991.100
 SAR 661.710
-SR 741.01
-SR 741.11
 
 * Änderungstabellen am Schluss des Erlasses
 Bd. 11 S. 405
@@ -55,22 +43,29 @@ Bd. 11 S. 405
 1
 
 991.111
+§ 2
+Bezeichnungen
+1 Es werden folgende Abkürzungen verwendet:
+a)
+SVG für Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 1);
+b)
+VRV für Verordnung über die Strassenverkehrsregeln vom 13. November
+1962 2);
 c)
-
 SSV für Verordnung über die Strassensignalisation (Signalisationsverordnung)
-vom 5. September 1979 1);
+vom 5. September 1979 3);
 d) * VZV für Verordnung über die Zulassung von Personen und Fahrzeugen zum
-Strassenverkehr (Verkehrszulassungsverordnung) vom 27. Oktober 1976 2);
+Strassenverkehr (Verkehrszulassungsverordnung) vom 27. Oktober 1976 4);
 e)
 GVS für Gesetz über den Vollzug des Strassenverkehrsrechtes vom 6. März
-1984 3);
+1984 5);
 f) * ARV 1 für Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (Chauffeurverordnung) vom 19. Juni
-1995 4);
+1995 6);
 g) * ARV 2 für Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen
-vom 6. Mai 1981 5);
+vom 6. Mai 1981 7);
 h) * SDR für Verordnung über die Beförderung gefährlicher Güter auf der Strasse
-vom 17. April 1985 6);
-i) * GGBV für Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung) vom 15. Juni 2001 7).
+vom 17. April 1985 8);
+i) * GGBV für Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung) vom 15. Juni 2001 9).
 
 2. Zuständigkeiten
 2.1. Departement Volkswirtschaft und Inneres *
@@ -80,15 +75,7 @@ Strassenverkehrsamt
 soweit nicht ausdrücklich eine andere Behörde als zuständig erklärt wird.
 2 Das Strassenverkehrsamt gibt die Kontrollschilder ab. Es kann besonders begehrte
 Kontrollschilder öffentlich versteigern. *
-§ 4
-Polizeikommando
-1 Das Polizeikommando ist zuständig für
-a) * …
-b) * …
-c) * …
-d)
-die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen und
-Anhängern;
+
 1)
 2)
 3)
@@ -96,9 +83,13 @@ Anhängern;
 5)
 6)
 7)
+8)
+9)
 
 2
 
+SR 741.01
+SR 741.11
 SR 741.21
 SR 741.51
 SAR 991.100
@@ -108,6 +99,15 @@ SR 741.621 vom 29. November 2002
 SR 741.622
 
 991.111
+§ 4
+Polizeikommando
+1 Das Polizeikommando ist zuständig für
+a) * …
+b) * …
+c) * …
+d)
+die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen und
+Anhängern;
 e) * die Bewilligung motorsportlicher Veranstaltungen auf allen öffentlichen Strassen gemäss Art. 52 SVG und Art. 94–95 VRV;
 ebis) * die Bewilligung anderer sportlicher sowie kultureller und kommerzieller Veranstaltungen auf Kantonsstrassen;
 eter) * Verkehrsanordnungen und Signalisationen von insgesamt max. 8 Tagen Dauer
@@ -141,6 +141,9 @@ q) * …
 
 …
 
+3
+
+991.111
 2.2. Departement Bau, Verkehr und Umwelt *
 § 6*
 Departement Bau, Verkehr und Umwelt *
@@ -151,13 +154,6 @@ die Zustimmung zu Strassenreklamen im Sinne von § 3 Abs. 3 GVS;
 c)
 die Aufsicht über Verkehrsanordnungen, Signalisationen, Markierungen und
 Strassenreklamen auf Gemeindestrassen und privaten Strassen;
-1)
-
-SAR 991.100
-
-3
-
-991.111
 d) * die Anschaffung, das Aufstellen, den Betrieb und die Erneuerung der Signale
 und Markierungen auf Kantonsstrassen;
 e)
@@ -169,11 +165,24 @@ b)
 der Unterhalt und der Betrieb der Signalisationen und Markierungen von Gehwegen innerorts sowie von Personenüber- und -unterführungen.
 
 2.2bis. Departement Gesundheit und Soziales *
-§ 6a * Kantonales Laboratorium 1)
-1 Das Kantonale Laboratorium 2) ist zuständig für den Vollzug der GGBV im Sinne
+§ 6a * Kantonales Laboratorium 2)
+1 Das Kantonale Laboratorium 3) ist zuständig für den Vollzug der GGBV im Sinne
 von Art. 25 Abs. 1 GGBV sowie für die Kontrollen im Sinne von Art. 34
-Abs. 2quinquies SDR 3).
+Abs. 2quinquies SDR 4).
 
+1)
+2)
+3)
+4)
+
+4
+
+SAR 991.100
+Heute: Amt für Verbraucherschutz
+Heute: Amt für Verbraucherschutz
+Heute: Art. 27 und 28 der Verordnung über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV) vom 28. März 2007 (SR 741.013)
+
+991.111
 2.3. Gemeinden
 § 7
 Gemeinderat
@@ -188,18 +197,6 @@ die Bewilligung für die Verwendung von Motorfahrzeugen und Motorfahrrädern abs
 d)
 die Bewilligung für das Abstellen von Fahrzeugen ohne Kontrollschilder auf
 Gemeindestrassen gemäss Art. 20 Abs. 2 VRV;
-
-1)
-2)
-3)
-
-4
-
-Heute: Amt für Verbraucherschutz
-Heute: Amt für Verbraucherschutz
-Heute: Art. 27 und 28 der Verordnung über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV) vom 28. März 2007 (SR 741.013)
-
-991.111
 e) * …
 f) * den Vollzug von ARV 1 und ARV 2 wie folgt:
 1.
@@ -226,16 +223,18 @@ Die Einwohnerkontrollen prüfen die Identität der Gesuchstellerinnen und Gesuch
 VZV, kleben deren Passfoto auf die Gesuchsunterlagen und leiten diese an das Strassenverkehrsamt weiter.
 2 Sie erheben dafür eine Gebühr gemäss § 15 Abs. 1 lit. h GGebD.
 3 Das Strassenverkehrsamt stellt den Einwohnerkontrollen Klebematerial und frankierte Antwortcouverts unentgeltlich zur Verfügung.
-4 Für die Auflage der Gesuchsformulare auf den Gemeinden kann das Strassenverkehrsamt eine angemessene Entschädigung ausrichten.
+5
+
+991.111
+4 Für die Auflage der Gesuchsformulare auf den Gemeinden kann das Strassenver-
+
+kehrsamt eine angemessene Entschädigung ausrichten.
 
 2.4. Private *
 § 7a * Begleitung von Ausnahmetransporten
 1 Der Regierungsrat kann die Begleitung von Ausnahmetransporten Privaten übertragen.
 2 Die Kantonspolizei ist zuständig für die Anerkennung von ausserkantonalen Bewilligungen von Privaten für die Begleitung von Ausnahmetransporten. *
 
-5
-
-991.111
 3. Verkehrsanordnungen, Signalisationen und Markierungen
 § 8
 
@@ -258,6 +257,10 @@ Meldungen der Gemeinden
 1 Die Gemeinden melden Verkehrsanordnungen, die gemäss Art. 107 SSV veröffentlicht werden müssen, vor der Publikation dem Departement Bau, Verkehr und Umwelt. *
 2 Bewilligungen für motorsportliche Veranstaltungen abseits öffentlicher Strassen
 sind jeweils auch dem Polizeikommando zuzustellen.
+
+6
+
+991.111
 § 11
 Veröffentlichung
 1 Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die Veröffentlichung. Sie trägt die Kosten mit Ausnahme der Kosten bei Verkehrsanordnungen
@@ -270,34 +273,30 @@ Amtsblatt.
 5 Den von einem Fahr- oder Parkierungsverbot direkt betroffenen Grundeigentümern
 ist die Publikation rechtzeitig anzuzeigen, sofern dies ohne übermässige Verzögerung
 oder Erschwerung des Verfahrens möglich ist.
-
-6
-
-991.111
 § 12
 Ausnahmen
 1 Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die Bewilligung von Ausnahmen im Sinne von Art. 17 Abs. 1 SSV.
 § 13 * Beratung
 1 Dem Departement Bau, Verkehr und Umwelt obliegt die Beratung der Gemeinden
 und Privaten. *
-2 Für die Kosten eines Verkehrsgutachtens gemäss Art. 108 Abs. 4 SSV und für die
-Beratung stellt das Departement Bau, Verkehr und Umwelt Gemeinden und Privaten
-Rechnung nach Aufwand. *
-3 Der Kostenansatz liegt nach Massgabe der Tätigkeit pro Stunde zwischen Fr. 75.–
-und Fr. 190.–. Die Auslagen richten sich nach der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001 1). *
+2
+…*
+3…*
 
 4. Strassenreklamen
 § 14 * Zustimmung des Departements Bau, Verkehr und Umwelt *
 1 Gesuche für Strassenreklamen im Bereiche von Kantonsstrassen und Gemeindestrassen im Verzweigungsbereich mit Kantonsstrassen gemäss § 3 des Gesetzes
 über den Vollzug des Strassenverkehrsrechtes sind vom Gemeinderat samt den erforderlichen Unterlagen dem Departement Bau, Verkehr und Umwelt zur Zustimmung
 weiterzuleiten.
-2
-Im Bereiche der Strassen nach Absatz 1 befinden sich Strassenreklamen, die der
+2 Im Bereiche der Strassen nach Absatz 1 befinden sich Strassenreklamen, die der
 Fahrzeugführer auf Kantonsstrassen wahrnehmen kann.
 § 14a * Ausnahmen von der Bewilligungspflicht
 1 Temporäre Strassenreklamen, die baurechtlich bewilligungsfrei sind, sind auch
 strassenverkehrsrechtlich nicht bewilligungspflichtig.
 
+7
+
+991.111
 5. Zulassung von Veteranenfahrzeugen *
 § 15 * Wechselkontrollschilder für Veteranenfahrzeuge
 1 Ein Wechselschild oder Wechselschilderpaar wird für maximal 20 Veteranenfahrzeuge erteilt.
@@ -309,13 +308,6 @@ strassenverkehrsrechtlich nicht bewilligungspflichtig.
 
 …
 
-1)
-
-SAR 165.171
-
-7
-
-991.111
 § 18 *
 
 …
@@ -341,7 +333,13 @@ gemäss Art. 151j Abs. 7 VZV. *
 Abs. 1 VZV elektronisch über das zu diesem Zweck zur Verfügung stehende Internetportal medtraffic.ch vor. *
 1ter Die Registrierung der Ärztinnen und Ärzte sowie der Psychologinnen und Psychologen im Internetportal medtraffic.ch gilt als Anerkennung gemäss Absatz 1. Dasselbe
 gilt für die Verlängerung der Registrierung um fünf Jahre gemäss Art. 5f VZV. *
-1quater Die Ärztinnen und Ärzte sowie die Psychologinnen und Psychologen sind verpflichtet, dem Strassenverkehrsamt die Erlangung der Anerkennungsvoraussetzungen
+
+8
+
+991.111
+1quater Die Ärztinnen und Ärzte sowie die Psychologinnen und Psychologen sind ver-
+
+pflichtet, dem Strassenverkehrsamt die Erlangung der Anerkennungsvoraussetzungen
 zu melden. *
 2…*
 3…*
@@ -351,10 +349,6 @@ der Stufen 1–4 und der anerkannten Psychologinnen und Psychologen jederzeit ei
 Überprüfung unterziehen. *
 2 Es kann bei Wegfall der Anerkennungsvoraussetzungen oder aus anderen triftigen
 Gründen die Anerkennung widerrufen. *
-
-8
-
-991.111
 § 19d * …
 § 19e * Mitwirkungs- und Meldepflichten
 1 Die zu untersuchende Person ist verpflichtet, Auskunft darüber zu erteilen, ob und
@@ -362,8 +356,7 @@ mit welchem Ergebnis sie zum gleichen Zweck schon von einer anderen Ärztin oder
 einem anderen Arzt untersucht worden ist. Sie hat die Namen und Adressen der vorbehandelnden Ärztinnen und Ärzte anzugeben und bei der Beschaffung der notwendigen Unterlagen über die Behandlungen und deren Ergebnisse mitzuwirken.
 2 Das Strassenverkehrsamt ist berechtigt, den Ärztinnen und Ärzten der Stufen 1–4
 sowie den Psychologinnen und Psychologen soweit wie nötig Akteneinsicht zu gewähren. *
-3
-…*
+3…*
 4 Fallen die Voraussetzungen für die Anerkennung nachträglich weg, benachrichtigt
 die Ärztin beziehungsweise der Arzt oder die Psychologin beziehungsweise der Psychologe umgehend das Strassenverkehrsamt. *
 § 19f * Untersuchungskosten
@@ -373,15 +366,15 @@ die Ärztin beziehungsweise der Arzt oder die Psychologin beziehungsweise der Ps
 1 Das Strassenverkehrsamt kann verlangen, dass ihm die Ergebnisse der verkehrsmedizinischen Abklärungen der Stufen 1 und 2 von den Ärztinnen und Ärzten in einer
 vorgegebenen elektronischen Form ausgestellt und übermittelt werden.
 
+9
+
+991.111
 7. Verkehrsunterricht für fehlbare Fahrzeuglenker
 § 20
 Anordnung
 1 Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, Verkehrsunterricht anordnen, insbesondere wegen Nichtbeherrschens des Fahrzeuges und wegen Fahrens in
 angetrunkenem Zustand (Art. 40 und 41 VZV).
 
-9
-
-991.111
 7bis. Weitergabe von Daten *
 § 20a * Zugriff auf Daten des Strassenverkehrsamtes
 1 Die Gemeindepolizeistellen mit verkehrspolizeilichen Funktionen erhalten für die
@@ -392,7 +385,8 @@ Zollämtern im Kanton den Lesezugriff gemäss Absatz 1 gewähren.
 Auftrag des Kantons amtliche Nachkontrollen von Fahrzeugen durchführen, zum
 Zwecke der Fahrzeugprüfung Daten gemäss den Ziffern 1, 2 und 4 des Anhangs im
 elektronischen Abrufverfahren zugänglich machen.
-4 Es kann zudem den Versicherungsunternehmen, die in der Schweiz als Anbieter der
+4
+Es kann zudem den Versicherungsunternehmen, die in der Schweiz als Anbieter der
 Motorfahrzeughaftpflichtversicherung zugelassen sind, für deren eigene Versicherte
 zur Kontrolle der Angaben in hinterlegten Versicherungsnachweisen sowie zur Kontrolle der In- und Ausserverkehrsetzungen von Fahrzeugen im elektronischen Abrufverfahren Lesezugriff auf die Daten gemäss den Ziffern 1, 2 und 4 des Anhangs gewähren. *
 
@@ -403,13 +397,13 @@ zur Kontrolle der Angaben in hinterlegten Versicherungsnachweisen sowie zur Kont
 Recht durchgeführt.
 2 Die Ärztinnen und Ärzte der Stufe 1 dürfen die entsprechenden Untersuchungen bis
 31. Dezember 2017 nach bisherigem Recht durchführen. *
-§ 22 * Weisungen
-1 Das Departement Volkswirtschaft und Inneres und das Departement Bau, Verkehr
-und Umwelt können für den Vollzug der Strassenverkehrsvorschriften interne Weisungen erlassen, insbesondere für die Ausnahmen von der Bewilligungspflicht gemäss § 3 Abs. 1 GVS, die Verkehrsanordnungen, Signalisationen und Markierungen.
 
 10
 
 991.111
+§ 22 * Weisungen
+1 Das Departement Volkswirtschaft und Inneres und das Departement Bau, Verkehr
+und Umwelt können für den Vollzug der Strassenverkehrsvorschriften interne Weisungen erlassen, insbesondere für die Ausnahmen von der Bewilligungspflicht gemäss § 3 Abs. 1 GVS, die Verkehrsanordnungen, Signalisationen und Markierungen.
 § 23
 Änderung geltenden Rechts *
 1 Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom
@@ -420,40 +414,10 @@ Text im betreffenden Erlass eingefügt.
 Text im betreffenden Erlass eingefügt. *
 3 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt. *
-§ 24
-Aufhebung bisherigen Rechts
-1 Es sind aufgehoben:
-a)
-die Vollziehungsverordnung zum Bundesgesetz über den Motorfahrzeug- und
-Fahrradverkehr vom 12. Dezember 1932 4), ausgenommen § 29 Abs. 2;
-b)
-die Verordnung über die Einführung des Verkehrsunterrichtes für Fahrzeugführer vom 13. März 1978 5);
-c) * die Vollziehungsverordnung zur bundesrätlichen Verordnung über die Arbeitsund Ruhezeit der berufsmässigen Motorfahrzeugführer vom 17. August
-1981 6).
+§ 24 *
 
-1)
+…
 
-2)
-3)
-
-4)
-5)
-6)
-
-AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109, 1996 S. 79; 1997 S. 69; 1998 S. 118;
-1999 S. 42, 77; 2000 S. 73, 273; 2001 S. 20, 83, 111; 2002 S. 402; 2003 S. 69, 238, 240; 2005
-S. 117, 345, 351, 742; 2007 S. 22, 381; 2008 S. 239, 448, 523; 2009 S. 75, 334, 378, 412;
-2010 S. 75 (SAR 153.111)
-AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
-AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381
-(SAR 301.151)
-aufgehoben (AGS 1996 S. 356)
-AGS Bd. 9 S. 554
-AGS Bd. 10 S. 413
-
-11
-
-991.111
 § 25
 Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
@@ -467,7 +431,20 @@ LAREIDA
 Staatsschreiber
 SIEBER
 
-12
+1)
+
+2)
+3)
+
+AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109, 1996 S. 79; 1997 S. 69; 1998 S. 118;
+1999 S. 42, 77; 2000 S. 73, 273; 2001 S. 20, 83, 111; 2002 S. 402; 2003 S. 69, 238, 240; 2005
+S. 117, 345, 351, 742; 2007 S. 22, 381; 2008 S. 239, 448, 523; 2009 S. 75, 334, 378, 412;
+2010 S. 75 (SAR 153.111)
+AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
+AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381 (SAR
+301.151)
+
+11
 
 991.111
 Änderungstabelle - Nach Beschluss
@@ -537,6 +514,8 @@ Beschluss
 07.11.2007
 07.11.2007
 
+12
+
 Inkrafttreten
 01.10.1989
 01.01.1990
@@ -801,8 +780,6 @@ Bd. 14 S. 658
 2007 S. 483
 2007 S. 483
 
-13
-
 991.111
 Beschluss
 18.11.2009
@@ -853,8 +830,9 @@ Beschluss
 15.03.2017
 10.11.2021
 10.11.2021
-
-14
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
 01.01.2010
@@ -905,6 +883,9 @@ Inkrafttreten
 01.05.2017
 01.01.2022
 01.01.2022
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
 § 14a
@@ -955,6 +936,9 @@ Anhang 2
 § 7a Abs. 2
 § 6 Abs. 1, lit. d)
 § 6 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 24
 
 Änderung
 eingefügt
@@ -1005,6 +989,9 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2009 S. 500
@@ -1055,6 +1042,11 @@ AGS Fundstelle
 2017/4-10
 2021/18-21
 2021/18-21
+2024/04-03
+2024/04-03
+2024/04-03
+
+13
 
 991.111
 Änderungstabelle - Nach Paragraph
@@ -1111,6 +1103,8 @@ Titel 2.4.
 § 13
 § 13 Abs. 1
 § 13 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 3
 § 13 Abs. 3
 § 14
 § 14
@@ -1121,8 +1115,8 @@ Titel 5.
 § 17
 § 18
 Titel 6.
-§ 19
-§ 19
+
+14
 
 Beschluss
 18.02.2003
@@ -1177,7 +1171,9 @@ Beschluss
 12.07.2000
 10.08.2005
 10.08.2005
+13.03.2024
 10.09.2003
+13.03.2024
 07.11.2007
 07.11.2007
 18.11.2009
@@ -1186,8 +1182,6 @@ Beschluss
 22.01.1990
 22.01.1990
 22.01.1990
-30.03.2016
-22.12.2010
 30.03.2016
 
 Inkrafttreten
@@ -1243,7 +1237,9 @@ Inkrafttreten
 01.09.2000
 01.09.2005
 01.09.2005
+01.07.2024
 01.01.2004
+01.07.2024
 01.01.2008
 01.01.2008
 01.01.2010
@@ -1252,8 +1248,6 @@ Inkrafttreten
 01.03.1990
 01.03.1990
 01.03.1990
-01.07.2016
-01.01.2012
 01.07.2016
 
 Änderung
@@ -1309,7 +1303,9 @@ geändert
 totalrevidiert
 geändert
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 totalrevidiert
 Titel geändert
 eingefügt
@@ -1319,8 +1315,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-Titel geändert
-aufgehoben
 
 AGS Fundstelle
 2003 S. 67
@@ -1375,7 +1369,9 @@ Bd. 13 S. 167
 2000 S. 146
 2005 S. 463
 2005 S. 463
+2024/04-03
 2003 S. 309
+2024/04-03
 2007 S. 483
 2007 S. 483
 2009 S. 500
@@ -1385,13 +1381,11 @@ Bd. 13 S. 215
 Bd. 13 S. 215
 Bd. 13 S. 215
 2016/3-23
-2011/5-01
-2016/3-23
-
-15
 
 991.111
 Element
+§ 19
+§ 19
 § 19 Abs. 1
 § 19 Abs. 1, lit. a)
 § 19 Abs. 1, lit. b)
@@ -1437,13 +1431,14 @@ Titel 7bis.
 § 23
 § 23 Abs. 2
 § 23 Abs. 3
+§ 24
 § 24 Abs. 1, lit. c)
 Anhang 2
 Anhang 2
 
-16
-
 Beschluss
+22.12.2010
+30.03.2016
 22.12.2010
 22.12.2010
 22.12.2010
@@ -1489,11 +1484,14 @@ Beschluss
 18.11.1998
 18.11.1998
 20.02.2002
+13.03.2024
 07.08.1989
 11.11.2015
 30.03.2016
 
 Inkrafttreten
+01.01.2012
+01.07.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1539,11 +1537,14 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.04.2002
+01.07.2024
 01.10.1989
 01.01.2016
 01.07.2016
 
 Änderung
+Titel geändert
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1589,11 +1590,14 @@ totalrevidiert
 Titel geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 aufgehoben
 
 AGS Fundstelle
+2011/5-01
+2016/3-23
 2011/5-01
 2011/5-01
 2011/5-01
@@ -1639,9 +1643,12 @@ AGS Fundstelle
 1998 S. 327
 1998 S. 327
 2002 S. 69
+2024/04-03
 Bd. 13 S. 89
 2015/6-26
 2016/3-23
+
+15
 
 Anhang
 
