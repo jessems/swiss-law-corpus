@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232449/it"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244968/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Costituzione del Cantone dei Grigioni
-del 14 settembre 2003 (stato 1 ottobre 2023)
+del 14 settembre 2003 (stato 1 luglio 2024)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -57,7 +57,7 @@ Lingue
 Il tedesco, il romancio e l'italiano sono le lingue cantonali e ufficiali equivalenti dei
 Grigioni.
 2
-Il Cantone e i comuni sostengono e prendono i provvedimenti necessari per la sal vaguardia e l'incentivazione delle lingue romancia e italiana. Essi promuovono la
+Il Cantone e i comuni sostengono e prendono i provvedimenti necessari per la salvaguardia e l'incentivazione delle lingue romancia e italiana. Essi promuovono la
 comprensione e gli scambi fra le comunità linguistiche.
 3
 I comuni determinano le loro lingue ufficiali e scolastiche nel quadro delle loro
@@ -106,7 +106,7 @@ Diritto di voto e di elezione
 Il diritto di voto e di elezione spetta a tutte le persone di cittadinanza svizzera che
 hanno compiuto il diciottesimo anno di età e che abitano nel Cantone.
 2
-Sono escluse dal diritto di voto e di elezione le persone che a causa di durevole in capacità di discernimento sono sottoposte a curatela generale o sono rappresentate
+Sono escluse dal diritto di voto e di elezione le persone che a causa di durevole incapacità di discernimento sono sottoposte a curatela generale o sono rappresentate
 da una persona che hanno designato con mandato precauzionale. *
 3
 La legge disciplina il diritto di voto e di elezione delle svizzere e degli svizzeri
@@ -150,14 +150,14 @@ un'iniziativa, la revisione totale o parziale della Costituzione cantonale.
 3
 
 110.100
+2
+
 3000 aventi diritto di voto o un ottavo dei comuni possono chiedere, mediante
 un'iniziativa:
 1.
 l'emanazione, la modifica o l'abrogazione di una legge o di un decreto sottoposto a votazione popolare ai sensi della Costituzione cantonale;
 2.
 l'inoltro di un'iniziativa cantonale all'Assemblea federale.
-2
-
 Art. 13
 Forma
 1
@@ -181,7 +181,7 @@ Una dichiarazione di nullità parziale è possibile solo se la volontà delle pr
 e dei promotori non viene in tal modo alterata e se la proposta rimane sensata nel
 suo insieme.
 3
-Il Gran Consiglio decide in merito alla nullità. Il relativo decreto può essere impu gnato dinanzi al Tribunale amministrativo.
+Il Gran Consiglio decide in merito alla nullità. Il relativo decreto può essere impugnato dinanzi al Tribunale amministrativo.
 Art. 15
 Procedura
 1
@@ -262,10 +262,11 @@ I partiti politici cooperano alla formazione dell'opinione e della volontà popo
 5
 
 110.100
+2
+
 A tale scopo essi possono essere sostenuti dal Cantone e dai comuni, se nei loro
 obiettivi e nella loro organizzazione rispecchiano i principi democratici e dello Stato
 di diritto.
-2
 
 4. Autorità e tribunali
 4.1. DISPOSIZIONI GENERALI
@@ -273,7 +274,7 @@ Art. 21
 Eleggibilità
 1
 Può essere eletto nelle autorità e nei tribunali cantonali nonché nel Consiglio degli
-Stati chiunque abbia diritto di voto nel Cantone. La legge può prevedere che il requi sito di eleggibilità debba essere soddisfatto soltanto al momento dell'assunzione della carica. *
+Stati chiunque abbia diritto di voto nel Cantone. La legge può prevedere che il requisito di eleggibilità debba essere soddisfatto soltanto al momento dell'assunzione della carica. *
 2
 Altri requisiti di eleggibilità per le autorità e i tribunali cantonali nonché le condizioni di assunzione del personale statale sono disciplinati tramite legge.
 3
@@ -390,7 +391,7 @@ esaminate circa la loro efficacia.
 Art. 32
 Ulteriori competenze normative
 1
-Qualora non sia prescritto un atto legislativo sotto forma di legge, il Gran Consi glio può emanare ordinanze nella misura in cui vi sia espressamente autorizzato dal la legge.
+Qualora non sia prescritto un atto legislativo sotto forma di legge, il Gran Consi glio può emanare ordinanze nella misura in cui vi sia espressamente autorizzato dalla legge.
 2
 Approva tutte le convenzioni intercantonali e internazionali, sempre che la loro approvazione non sia di esclusiva competenza del Governo.
 3
@@ -413,9 +414,9 @@ fondamentali del Governo.
 8
 
 110.100
-Può prendere decisioni sull'attuazione del programma e affidare mandati al Governo.
 3
 
+Può prendere decisioni sull'attuazione del programma e affidare mandati al Governo.
 Art. 35
 Finanze
 1
@@ -557,7 +558,7 @@ Altri enti che svolgono compiti pubblici
 1
 Il Cantone può affidare compiti pubblici a enti esterni all'Amministrazione cantonale.
 2
-Devono essere garantiti la vigilanza da parte del Governo, una cooperazione appro priata del Gran Consiglio e l'accesso ai rimedi giuridici.
+Devono essere garantiti la vigilanza da parte del Governo, una cooperazione appropriata del Gran Consiglio e l'accesso ai rimedi giuridici.
 3
 Qualora non sia prescritto un atto legislativo sotto forma di legge, gli istituti autonomi di diritto pubblico cantonale possono emanare ordinanze, nella misura in cui vi
 siano espressamente autorizzati dalla legge. *
@@ -580,11 +581,12 @@ un'attività accessoria. La legge può prevedere delle deroghe.
 Art. 51a *
 Finanze, cooperazione in Gran Consiglio e legislazione
 1
-Il Tribunale cantonale e il Tribunale amministrativo sottopongono al Gran Consiglio per approvazione il progetto di preventivo, nonché il conto annuale e il rapporto
-annuale.
+Il Tribunale d'appello sottopone al Gran Consiglio per approvazione il progetto di
+preventivo, nonché il conto annuale e il rapporto di gestione. *
 2
-Le e i presidenti prendono parte alle sedute del Gran Consiglio sul preventivo, sul
-conto annuale e sui rapporti annuali dei tribunali. Essi hanno voto consultivo e pos sono presentare proposte.
+La o il presidente del Tribunale d'appello prende parte alle sedute del Gran Consiglio sul preventivo, sul conto annuale e sul rapporto di gestione nonché su progetti
+normativi proposti dal Tribunale d'appello. La o il presidente ha voto consultivo e
+può presentare proposte. *
 3
 Qualora non sia prescritta la forma di legge, i tribunali possono emanare ordinanze
 nell'ambito dell'amministrazione della giustizia, se sono espressamente autorizzati
@@ -601,8 +603,7 @@ La vigilanza e l'alta vigilanza si limitano alla gestione delle pratiche e all'a
 Art. 53
 Carattere pubblico dei dibattimenti in tribunale
 1
-Per quanto la legge non preveda deroghe, i dibattimenti fra le parti in tribunale
-sono pubblici.
+Per quanto la legge non preveda deroghe, i dibattimenti fra le parti in tribunale sono pubblici.
 Art. 54
 Giurisdizione civile e penale
 1
@@ -611,6 +612,7 @@ La giurisdizione civile e penale è esercitata:
 dal Tribunale cantonale;
 2. * dai tribunali regionali quali tribunali cantonali inferiori;
 3. * …
+
 12
 
 110.100
@@ -673,13 +675,13 @@ Comuni patriziali
 I comuni patriziali sono costituiti dalle cittadine e dai cittadini originari del comune
 e ivi domiciliati.
 2
-Lo stato giuridico, i compiti e l'organizzazione dei comuni patriziali nonché l'unio ne con il comune politico sono stabiliti dalla legge.
+Lo stato giuridico, i compiti e l'organizzazione dei comuni patriziali nonché l'unione con il comune politico sono stabiliti dalla legge.
 
 5.1.2. Collaborazione e aggregazione fra comuni
 Art. 62
 Collaborazione fra comuni
 1
-Per assolvere i propri compiti, i comuni possono collaborare con altri comuni o al tre organizzazioni. La legge prevede che i comuni possano essere obbligati a collaborare fra di loro.
+Per assolvere i propri compiti, i comuni possono collaborare con altri comuni o altre organizzazioni. La legge prevede che i comuni possano essere obbligati a collaborare fra di loro.
 2
 La legge regola la collaborazione fra comuni nonché la delega di compiti all'esterno e garantisce i diritti politici di cogestione.
 Art. 63
@@ -796,9 +798,9 @@ Sostengono l'iniziativa privata fissando condizioni quadro favorevoli.
 16
 
 110.100
-Nell'adempimento di compiti pubblici devono essere rispettate le basi di vita naturali.
 4
 
+Nell'adempimento di compiti pubblici devono essere rispettate le basi di vita naturali.
 Art. 76
 Competenza e collaborazione
 1
@@ -841,18 +843,18 @@ del suo ambiente naturale da effetti nocivi e molesti. I costi di prevenzione e 
 17
 
 110.100
+2
+
 Il Cantone e i comuni provvedono alla salvaguardia e alla protezione della fauna e
 della flora nonché dei loro spazi vitali.
 3
 Definiscono misure per la salvaguardia e la protezione di paesaggi e insediamenti,
 di siti storici nonché di beni naturali e culturali di valore.
-2
-
 Art. 82
 Infrastruttura
 1
 Il Cantone e i comuni garantiscono un approvvigionamento idrico ed energetico del
-territorio cantonale, il collegamento con le vie di comunicazione nonché la teleco municazione adeguati.
+territorio cantonale, il collegamento con le vie di comunicazione nonché la telecomunicazione adeguati.
 2
 Promuovono un approvvigionamento di energia sicuro, sufficiente e rispettoso
 dell'ambiente, il suo impiego parsimonioso e razionale nonché l'utilizzazione di
@@ -902,7 +904,7 @@ la regalia della pesca.
 2
 La regalia delle miniere è un diritto di regalia dei comuni.
 3
-I diritti di regalia danno diritto esclusivo allo sfruttamento. Il Cantone rispettiva mente il comune può esercitare esso stesso il diritto allo sfruttamento o demandarlo
+I diritti di regalia danno diritto esclusivo allo sfruttamento. Il Cantone rispettivamente il comune può esercitare esso stesso il diritto allo sfruttamento o demandarlo
 a terzi.
 4
 Se l'interesse pubblico lo richiede, il Cantone può costituire ed esercitare monopoli
@@ -961,7 +963,7 @@ lo scambio culturale, tenendo in considerazione la molteplicità linguistica e l
 Art. 91
 Attività ricreative e sport
 1
-Il Cantone e i comuni sostengono le attività ricreative ragionevoli, le attività giova nili e lo sport.
+Il Cantone e i comuni sostengono le attività ricreative ragionevoli, le attività giovanili e lo sport.
 
 6.7. COLLABORAZIONE INTERNAZIONALE
 Art. 92
@@ -994,7 +996,7 @@ Competenze in materia fiscale
 1
 Le competenze del Cantone e dei comuni per la riscossione delle imposte sono stabilite dalla legge.
 2
-Le competenze in materia fiscale delle Chiese riconosciute dallo Stato e dei comu ni parrocchiali si conformano alle disposizioni sullo Stato e le Chiese.
+Le competenze in materia fiscale delle Chiese riconosciute dallo Stato e dei comuni parrocchiali si conformano alle disposizioni sullo Stato e le Chiese.
 Art. 95
 Principi dell'imposizione
 1
@@ -1062,13 +1064,13 @@ Revisione totale e parziale
 La Costituzione cantonale può essere sottoposta in qualsiasi momento a revisione
 totale o parziale.
 2
-Una revisione parziale può avere per oggetto una sola disposizione o più disposi zioni tra loro materialmente connesse.
+Una revisione parziale può avere per oggetto una sola disposizione o più disposizioni tra loro materialmente connesse.
 3
 L'avvio di una revisione totale della Costituzione cantonale è deciso dal Popolo a
 seguito di un'iniziativa popolare o di un decreto del Gran Consiglio.
 4
 In caso di una revisione totale il progetto costituzionale può contenere, al posto di
-una variante giusta l'articolo 19, una o più varianti sulle quali va votato in modo separato, precedentemente o contemporaneamente.
+una variante giusta l'articolo 19, una o più varianti sulle quali va votato in modo se parato, precedentemente o contemporaneamente.
 
 10. Disposizioni finali
 Art. 102
@@ -1076,13 +1078,13 @@ Entrata in vigore
 1
 La presente Costituzione cantonale entra in vigore il 1° gennaio 2004.
 2
-Da questa data la Costituzione del Cantone dei Grigioni del 2 ottobre 1892 1) è abrogata.
+Da questa data la Costituzione del Cantone dei Grigioni del 2 ottobre 1892 2) è abrogata.
 3
 Le modifiche della Costituzione cantonale del 2 ottobre 1892, che intervengono tra
 l'emanazione del decreto del Gran Consiglio concernente la Costituzione cantonale e
 la sua entrata in vigore, vengono integrate dal Gran Consiglio nella nuova Costituzione cantonale. Il relativo decreto non sottostà a referendum.
 
-1)
+2)
 
 22
 
@@ -1099,7 +1101,7 @@ La modifica di questi atti normativi si conforma alla presente Costituzione cant
 3
 Fino all'entrata in vigore delle relative disposizioni di legge continuano a fare stato
 le seguenti disposizioni della Costituzione del Cantone dei Grigioni del 2 ottobre
-1892:2)
+1892:3)
 1.
 Art. 27 cpv. 1 e 2
 2.
@@ -1108,7 +1110,7 @@ Art. 39 cpv. 4
 Art. 40 cpv. 5 frasi 2 e 3 nonché cpv. 6
 4
 Fino al più tardi al 31 dicembre 2008 l'articolo 38 capoverso 2 della Costituzione
-del Cantone dei Grigioni del 2 ottobre 1892 continua a fare stato: 3)
+del Cantone dei Grigioni del 2 ottobre 1892 continua a fare stato:4)
 Art. 104
 Adeguamento della legislazione
 1
@@ -1133,9 +1135,9 @@ fino al 25 novembre 2007.
 Nuove elezioni ed elezioni sostitutive sottostanno alle disposizioni della presente
 Costituzione cantonale.
 
-2)
-
 3)
+
+4)
 
 I testi non vengono qui riportati, ma possono essere consultati in AGS 2003 p. 4002 seg. (in
 tedesco)
@@ -1144,15 +1146,15 @@ Il testo non viene qui riportato, ma può essere consultato in AGS 2003 p. 4003.
 23
 
 110.100
+3
+
 Fino all'emanazione delle relative disposizioni legali, i membri impiegati a tempo
 pieno di un'autorità giudiziaria necessitano di un'autorizzazione della Commissione
 di giustizia del Gran Consiglio per l'esercizio di un'attività accessoria. Queste attività
 non devono pregiudicare l'adempimento illimitato dei doveri d'ufficio, l'indipendenza e la reputazione del Tribunale. La Commissione di giustizia può stabilire una riduzione adeguata del volume d'impiego o un obbligo di consegnare la retribuzione
 percepita per l'esercizio di un'attività accessoria. Le disposizioni per i membri impiegati a tempo pieno di un'autorità giudiziaria rimangono applicabili.
 4
-Fino all'emanazione delle relative disposizioni legali, per la procedura di diritto costituzionale vengono applicate per analogia le norme concernenti la procedura di nanzi al Tribunale amministrativo.
-3
-
+Fino all'emanazione delle relative disposizioni legali, per la procedura di diritto costituzionale vengono applicate per analogia le norme concernenti la procedura dinanzi al Tribunale amministrativo.
 Art. 106
 Diritti politici
 1
@@ -1189,13 +1191,14 @@ giurisdizione civile e penale. Il loro stato giuridico si conforma alla legge. *
 24
 
 110.100
+3
+
 A partire dall'entrata in vigore della suddivisione del Cantone in regioni, non sarà
 più ammesso assegnare compiti ai circoli e alle corporazioni regionali. *
 4
 La responsabilità dello Stato per i circoli, i distretti e le corporazioni regionali, nonché la vigilanza su di essi sono garantite per l'intera durata della loro esistenza nella
 misura prevista dalla Costituzione del Cantone dei Grigioni del 18 maggio 2003/14
 settembre 2003. *
-3
 
 25
 
@@ -1257,6 +1260,8 @@ Decisione
 13.06.2021
 27.11.2022
 27.11.2022
+27.11.2022
+27.11.2022
 
 26
 
@@ -1314,6 +1319,8 @@ Entrata in vigore
 01.11.2016
 01.10.2021
 01.10.2023
+01.07.2024
+01.07.2024
 01.04.2023
 
 Elemento
@@ -1370,6 +1377,8 @@ Art. 108 cpv. 4
 Art. 83a
 Art. 27 cpv. 2
 Art. 36 cpv. 1, 3.
+Art. 51a cpv. 1
+Art. 51a cpv. 2
 Art. 51a cpv. 3
 
 Cambiamento
@@ -1427,6 +1436,8 @@ introduzione
 modifica
 modifica
 modifica
+modifica
+modifica
 
 Rimando AGS
 2015-001
@@ -1471,6 +1482,8 @@ Rimando AGS
 2021-031
 2023-007
 2023-007
+2023-007
+2023-007
 
 110.100
 
@@ -1493,6 +1506,8 @@ Art. 35 cpv. 1
 Art. 36 cpv. 1, 3.
 Art. 50 cpv. 3
 Art. 51a
+Art. 51a cpv. 1
+Art. 51a cpv. 2
 Art. 51a cpv. 3
 Art. 54 cpv. 1, 2.
 Art. 54 cpv. 1, 3.
@@ -1550,6 +1565,8 @@ Decisione
 24.09.2006
 26.11.2006
 27.11.2022
+27.11.2022
+27.11.2022
 23.09.2012
 17.05.2009
 26.11.2006
@@ -1605,6 +1622,8 @@ Entrata in vigore
 01.10.2023
 01.01.2007
 01.01.2007
+01.07.2024
+01.07.2024
 01.04.2023
 01.01.2017
 01.01.2011
@@ -1663,6 +1682,8 @@ introduzione
 introduzione
 modifica
 modifica
+modifica
+modifica
 abrogazione
 modifica
 modifica
@@ -1708,6 +1729,8 @@ Rimando AGS
 2015-001
 2021-031
 2015-001
+2023-007
+2023-007
 2023-007
 2023-007
 2015-001
