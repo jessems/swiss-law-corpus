@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "111.211"
-title: "Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
+title: "Verordnung zum Migrationsgesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/82447/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/255137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16720"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (MigV)[^1]
+# Verordnung zum Migrationsgesetz (Migrationsverordnung, MigV)[^1][^2]
 
 (Vom 2. Dezember 2008)
 
 Der Regierungsrat des Kantons Schwyz
 
-gestützt auf §§ 2 Abs. 2, 5, 12 Abs. 2, 13 Abs. 3, 20 Abs. 2, 21 Abs. 2, 24 Abs. 3, 25 Abs. 2 sowie 28 Abs. 2 und 3 des Kantonalen Gesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz, MigG) vom 21. Mai 2008,[^2]
+gestützt auf §§ 2 Abs. 2, 5, 12 Abs. 2, 13 Abs. 3, 20 Abs. 2, 21 Abs. 2, 24 Abs. 3, 25 Abs. 2 sowie 28 Abs. 2 und 3 des Kantonalen Gesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz, MigG) vom 21. Mai 2008,[^3]
 
 beschliesst:
 
@@ -25,7 +25,7 @@ beschliesst:
 
 Diese Verordnung regelt den Vollzug des Kantonalen Gesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (MigG).
 
-###### § 2[^3] Begriffe
+###### § 2[^4] Begriffe
 
 <sup>1</sup> Asylsuchenden gleichgestellt sind:
 
@@ -42,12 +42,12 @@ Diese Verordnung regelt den Vollzug des Kantonalen Gesetzes zum Bundesgesetz üb
 
 # II. Zuständigkeiten
 
-###### § 3[^4] Regierungsrat
+###### § 3[^5] Regierungsrat
 
 Der Regierungsrat ist zuständig für:
 
-- a) den Abschluss von Vereinbarungen über Integrationsmassnahmen mit dem Bund (Art. 55 AuG[^5]);
-- b) den Abschluss von Vereinbarungen zur Errichtung von interkantonalen Stellen für die Erfüllung von Aufgaben nach dem Asylgesetz (Art. 15 AsylG[^6]);
+- a) den Abschluss von Vereinbarungen über Integrationsmassnahmen mit dem Bund (Art. 55 AIG[^6]);
+- b) den Abschluss von Vereinbarungen zur Errichtung von interkantonalen Stellen für die Erfüllung von Aufgaben nach dem Asylgesetz (Art. 15 AsylG[^7]);
 - c) die interkantonale Verständigung über die Verteilung von Asylsuchenden und grösseren Flüchtlingsgruppen auf die Kantone (Art. 27 und 57 AsylG);
 - d) die Festsetzung des innerkantonalen Verteilschlüssels für die Zuteilung von Asylsuchenden und Flüchtlingen auf die Gemeinden (§ 12 Abs. 2 MigG).
 
@@ -57,31 +57,31 @@ Der Regierungsrat ist zuständig für:
 
 <sup>2</sup> Es ist zuständig für:
 
-- a) die Erteilung von Aufenthaltsbewilligungen in Härtefällen (Art. 30 Abs 1 Bst. b und Art. 84 Abs. 5 AuG; Art. 14 Abs. 2 und 3 AsylG);
+- a) die Erteilung von Aufenthaltsbewilligungen in Härtefällen (Art. 30 Abs 1 Bst. b und Art. 84 Abs. 5 AIG; Art. 14 Abs. 2 und 3 AsylG);
 - b) die Anordnung der Ersatzvornahme gemäss § 13 MigG;
 - c) die Bezeichnung einer Rückkehrberatungsstelle (Art. 93 AsylG);
 - d) den Erlass von Weisungen für den Vollzug.
 
-###### § 5[^7] Amt für Migration
+###### § 5[^8] Amt für Migration
 
 <sup>1</sup> Das Amt für Migration ist das zuständige Amt gemäss § 4 MigG.
 
 <sup>2</sup> Es ist gemäss Ausländergesetzgebung insbesondere zuständig für:
 
-- a) die Bewilligung des Aufenthalts bis zum Bewilligungsentscheid (Art. 17 Abs. 2 AuG);
-- b) die Erteilung von Kurzaufenthalts-, Aufenthalts- und Niederlassungsbewilligungen (Art. 32 ff. AuG) sowie die Bewilligung des Kantonswechsels (Art. 37 ff. AuG) und des Familiennachzugs (Art. 42 ff. und 85 Abs. 7 AuG);
+- a) die Bewilligung des Aufenthalts bis zum Bewilligungsentscheid (Art. 17 Abs. 2 AIG);
+- b) die Erteilung von Kurzaufenthalts-, Aufenthalts- und Niederlassungsbewilligungen (Art. 32 ff. AIG) sowie die Bewilligung des Kantonswechsels (Art. 37 ff. AIG) und des Familiennachzugs (Art. 42 ff. und 85 Abs. 7 AIG);
 - c) den Abschluss von Integrationsvereinbarungen (§ 18 Abs. 2 MigG);
-- d) die Beantragung der Anordnung und Beendigung der vorläufigen Aufnahme bei der zuständigen Bundesbehörde (Art. 83 Abs. 6 und 84 Abs. 3 AuG);
-- e) die Erteilung von Aufenthaltsbewilligungen an vorläufig Aufgenommene (Art. 84 Abs. 5 AuG);
-- f) den Widerruf von Bewilligungen und anderen Verfügungen (Art. 62 und 63 AuG);
-- g) die formlose und ordentliche Wegweisung (Art. 64 und 66 AuG) sowie die Ausschaffung (Art. 69 AuG);
-- h) die Durchsuchung von Personen und Sachen (Art. 70 Abs. 1 AuG);
-- i) die kurzfristige Festhaltung (Art. 73 AuG), die Ein- und Ausgrenzung (Art. 74 AuG), die Vorbereitungshaft (Art. 75 AuG), die Ausschaffungshaft (Art. 76 f. AuG) und die Durchsetzungshaft (Art. 78 AuG);
-- j) den Antrag auf Verlängerung der Ausschaffungs- und der Durchsetzungshaft (Art. 76 und 78 AuG);
-- k) die Benachrichtigung der von der Verhafteten oder dem Verhafteten bezeichneten Person (Art. 81 AuG);
-- l) die Abrechnung der Betriebskosten für den Vollzug der Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft (Art. 82 AuG);
-- m) die Geltendmachung von Bundesbeiträgen für Ausschaffungs-, Ausreise- und Haftkosten (Art. 82 AuG);
-- n) die Einforderung der Kosten, die Kanton und Gemeinden durch ohne Bewilligung beschäftigte Personen entstanden sind, bei deren Arbeitgeberinnen und Arbeitgebern (Art. 122 Abs. 3 AuG).
+- d) die Beantragung der Anordnung und Beendigung der vorläufigen Aufnahme bei der zuständigen Bundesbehörde (Art. 83 Abs. 6 und 84 Abs. 3 AIG);
+- e) die Erteilung von Aufenthaltsbewilligungen an vorläufig Aufgenommene (Art. 84 Abs. 5 AIG);
+- f) den Widerruf von Bewilligungen und anderen Verfügungen (Art. 62 und 63 AIG);
+- g) die formlose und ordentliche Wegweisung (Art. 64 AIG) sowie die Ausschaffung (Art. 69 AIG);
+- h) die Durchsuchung von Personen und Sachen (Art. 70 Abs. 1 AIG);
+- i) die kurzfristige Festhaltung (Art. 73 AIG), die Ein- und Ausgrenzung (Art. 74 AIG), die Vorbereitungshaft (Art. 75 AIG), die Ausschaffungshaft (Art. 76 f. AIG) und die Durchsetzungshaft (Art. 78 AIG);
+- j) den Antrag auf Verlängerung der Ausschaffungs- und der Durchsetzungshaft (Art. 76 und 78 AIG);
+- k) die Benachrichtigung der von der Verhafteten oder dem Verhafteten bezeichneten Person (Art. 81 AIG);
+- l) die Abrechnung der Betriebskosten für den Vollzug der Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft (Art. 82 AIG);
+- m) die Geltendmachung von Bundesbeiträgen für Ausschaffungs-, Ausreise- und Haftkosten (Art. 82 AIG);
+- n) die Einforderung der Kosten, die Kanton und Gemeinden durch ohne Bewilligung beschäftigte Personen entstanden sind, bei deren Arbeitgeberinnen und Arbeitgebern (Art. 122 Abs. 3 AIG).
 
 <sup>3</sup> Es ist gemäss Asylgesetzgebung insbesondere zuständig für:
 
@@ -101,9 +101,9 @@ Der Regierungsrat ist zuständig für:
 
 <sup>2</sup> Es ist zuständig für:
 
-- a) den Erlass von arbeitsmarktlichen Vorentscheiden (Art. 40 Abs. 2 AuG);
-- b) die Erteilung von Bewilligungen zur Erwerbstätigkeit gemäss Asylgesetz (Art. 43, 61 und 75 AsylG) sowie an vorläufig Aufgenommene (Art. 85 Abs. 6 AuG);
-- c) die Anordnung von Sanktionen gegenüber Arbeitgeberinnen und Arbeitgebern gemäss Art. 122 Abs. 1 und 2 AuG.
+- a) den Erlass von arbeitsmarktlichen Vorentscheiden (Art. 40 Abs. 2 AIG);
+- b) die Erteilung von Bewilligungen zur Erwerbstätigkeit gemäss Asylgesetz (Art. 43, 61 und 75 AsylG) sowie an vorläufig Aufgenommene (Art. 85 Abs. 6 AIG);
+- c) die Anordnung von Sanktionen gegenüber Arbeitgeberinnen und Arbeitgebern gemäss Art. 122 Abs. 1 und 2 AIG.
 
 <sup>3</sup> Es unterstützt die Ansprechstelle für Integrationsfragen bei der Durchführung von Programmen zur beruflichen Integration von Flüchtlingen und vorläufig Aufgenommenen.
 
@@ -136,17 +136,17 @@ Der Regierungsrat ist zuständig für:
 
 ###### § 10 Kantonspolizei
 
-Die Kantonspolizei ist die zuständige kantonale Behörde nach Art. 16 AuG.
+Die Kantonspolizei ist die zuständige kantonale Behörde nach Art. 16 AIG.
 
-###### § 11[^8] Richterliche Behörde
+###### § 11[^9] Richterliche Behörde
 
 Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zuständig für:
 
-- a) die nachträgliche Beurteilung der kurzfristigen Festhaltung auf Gesuch hin (Art. 73 Abs. 5 AuG);
-- b) die Beurteilung einer angeordneten Ein- oder Ausgrenzung auf Beschwerde hin (Art. 74 Abs. 3 AuG);
-- c) die Überprüfung der Rechtmässigkeit und Angemessenheit der Haft (Art. 78 Abs. 4 und 80 Abs. 2 und 3 AuG);
-- d) die Zustimmung zur Verlängerung der Ausschaffungs- und Durchsetzungshaft (Art. 76 Abs. 3 und 78 Abs. 2 AuG);
-- e) die Beurteilung von Haftentlassungsgesuchen (Art. 80 Abs. 5 AuG) und die Überprüfung der Verlängerung der Durchsetzungshaft auf Gesuch hin (Art. 78 Abs. 4 AuG).
+- a) die nachträgliche Beurteilung der kurzfristigen Festhaltung auf Gesuch hin (Art. 73 Abs. 5 AIG);
+- b) die Beurteilung einer angeordneten Ein- oder Ausgrenzung auf Beschwerde hin (Art. 74 Abs. 3 AIG);
+- c) die Überprüfung der Rechtmässigkeit und Angemessenheit der Haft (Art. 78 Abs. 4 und 80 Abs. 2 und 3 AIG);
+- d) die Zustimmung zur Verlängerung der Ausschaffungs- und Durchsetzungshaft (Art. 76 Abs. 3 und 78 Abs. 2 AIG);
+- e) die Beurteilung von Haftentlassungsgesuchen (Art. 80 Abs. 5 AIG) und die Überprüfung der Verlängerung der Durchsetzungshaft auf Gesuch hin (Art. 78 Abs. 4 AIG).
 
 # III. Zuweisung von Asylsuchenden und Flüchtlingen an die Gemeinden
 
@@ -156,9 +156,9 @@ Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zustä
 
 <sup>2</sup> Dieses sorgt für deren Unterbringung in einem kantonalen Durchgangszentrum in der Regel während mindestens sechs Monaten.
 
-<sup>3,</sup> Das Durchgangszentrum vermittelt den Asylsuchenden und Flüchtlingen Grundinformationen über das Leben in der Schweiz sowie Deutschkenntnisse.
+<sup>3</sup> Das Durchgangszentrum vermittelt den Asylsuchenden und Flüchtlingen Grundinformationen über das Leben in der Schweiz sowie Deutschkenntnisse.
 
-###### § 13[^9] Verteilschlüssel
+###### § 13[^10] Verteilschlüssel
 
 <sup>1</sup> Die Zuweisung an die Gemeinden erfolgt proportional zur Wohnbevölkerung.
 
@@ -166,7 +166,7 @@ Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zustä
 
 <sup>3</sup> Der Regierungsrat kann Standortgemeinden von Durchgangszentren von der Zuweisung ausnehmen.
 
-###### § 14[^10] Zuweisung
+###### § 14[^11] Zuweisung
 
 <sup>1</sup> Das Amt für Migration beurteilt laufend die Lage im Asylwesen und legt die Ausnützungsziffern der Maximalzahlen fest.
 
@@ -181,17 +181,17 @@ Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zustä
 
 <sup>4</sup> Die Gemeinden haben die zugewiesenen Asylsuchenden und Flüchtlinge innert sechs Wochen aufzunehmen.
 
-<sup>5</sup> Die Zuweisungen gelten jeweils auch für die im Rahmen des Familiennachzugs einreisenden Angehörigen (Art. 42ff. und 85 Abs. 7 AuG).
+<sup>5</sup> Die Zuweisungen gelten jeweils auch für die im Rahmen des Familiennachzugs einreisenden Angehörigen (Art. 42ff. und 85 Abs. 7 AIG).
 
-<sup>6</sup> Für vorläufig Aufgenommene und Flüchtlinge gilt die Zuweisung nur bis sie von ihrem Recht Gebrauch machen, den Wohnsitz innerhalb des Kantons frei zu wählen (Art. 85 AuG).
+<sup>6</sup> Für vorläufig Aufgenommene und Flüchtlinge gilt die Zuweisung nur bis sie von ihrem Recht Gebrauch machen, den Wohnsitz innerhalb des Kantons frei zu wählen (Art. 85 AIG).
 
-###### § 15[^11] Ersatzvornahme
+###### § 15[^12] Ersatzvornahme
 
 Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen, erhebt er eine Ersatzabgabe (§ 13 MigG) wie folgt:
 
 (AS = Asylsuchende; T = Tag)
 
-| Anzahl Asylsuchende | Ersatzabgabe je AS/T 1. Mt. | Ersatzabgabe im je AS/T 2. Mt. | Ersatzabgabe im je AS/T 3. Mt. | Ersatzabgabe im je AS/T ab 4. Mt. |
+| Anzahl Asylsuchende | Ersatzabgabe je AS/T im 1. Mt. | Ersatzabgabe je AS/T im 2. Mt. | Ersatzabgabe je AS/T im 3. Mt. | Ersatzabgabe je AS/T ab 4. Mt. |
 |---|---|---|---|---|
 | 1 bis 5 | Fr. 55.-- | Fr. 66.-- | Fr. 77.-- | Fr. 88.-- |
 | 6 bis 10 | Fr. 66.-- | Fr. 77.-- | Fr. 88.-- | Fr. 99.-- |
@@ -199,7 +199,7 @@ Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen, erh
 
 # IV. Integration
 
-###### § 16[^12] Grundsatz
+###### § 16[^13] Grundsatz
 
 <sup>1</sup> Die Förderung der Integration von Ausländerinnen und Ausländern erfolgt primär über die Regelstrukturen, insbesondere über Schulen, Berufsbildung, Arbeitswelt, Gesundheitsförderung und öffentliche Stellenvermittlung. Spezifische Massnahmen für Ausländerinnen und Ausländer sind nur ergänzend und subsidiär zu ergreifen.
 
@@ -228,7 +228,7 @@ Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen, erh
 
 ###### § 19 Finanzierung
 
-<sup>1</sup> Die Gemeinden tragen die Kosten für kommunale Integrationsmassnahmen. Vorbehalten bleiben Bundesbeiträge (Art. 55 AuG).
+<sup>1</sup> Die Gemeinden tragen die Kosten für kommunale Integrationsmassnahmen. Vorbehalten bleiben Bundesbeiträge (Art. 55 AIG).
 
 <sup>2</sup> Der Kanton übernimmt die Kosten für kantonale Projekte. Er kann regionale Projekte mit Beiträgen unterstützen.
 
@@ -236,11 +236,11 @@ Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen, erh
 
 # V. Sozialhilfe für Asylsuchende
 
-###### § 20[^13] Grundsätze – a) Geltungsbereich
+###### § 20[^14] Grundsätze – a) Geltungsbereich
 
 <sup>1</sup> Diese Verordnung regelt die Sozialhilfe für Asylsuchende.
 
-<sup>2</sup> Für alle anderen Personen richtet sich die Sozialhilfe nach dem Gesetz über die Sozialhilfe (ShG) vom 18. Mai 1983[^14] und der Vollziehungsverordnung zum Gesetz über die Sozialhilfe (ShV) vom 30. Oktober 1984.[^15]
+<sup>2</sup> Für alle anderen Personen richtet sich die Sozialhilfe nach dem Gesetz über die Sozialhilfe (ShG) vom 18. Mai 1983[^15] und der Vollziehungsverordnung zum Gesetz über die Sozialhilfe (ShV) vom 30. Oktober 1984.[^16]
 
 ###### § 21 b) Gemeinden
 
@@ -264,18 +264,17 @@ Die Gemeinden bezeichnen die Stelle, welche die Sozialhilfe gewährt und erstatt
 
 <sup>3</sup> Für Asylsuchende, die in einem Durchgangszentrum leben, bestimmt das Amt für Migration Art und Mass der wirtschaftlichen Hilfe.
 
-###### § 24 c) Bemessung
+###### § 24[^17] c) Bemessung
 
 <sup>1</sup> Die wirtschaftliche Hilfe deckt die Kosten für eine angemessene Unterkunft (inklusive Hausrat- und Haftpflichtversicherungen) sowie die medizinische Grundversorgung (Krankenkassenprämien, Selbstbehalte und Franchisen, Zahnbehandlungen zur Schmerzbekämpfung und zum Erhalt der Kaufähigkeit).
 
-<sup>2</sup> Zur Deckung des Grundbedarfes für den Lebensunterhalt ist eine Pauschale zu entrichten. Diese deckt die Kosten für Nahrungsmittel, Getränke, Bekleidung und Schuhe, laufende Haushaltführung (Reinigung/Instandhaltung von Kleidern und Wohnung, Reinigungsmittel, Waschmittel, Kehrichtgebühren), Schulkosten, Haushaltartikel, Gesundheitspflege (selbstgekaufte Medikamente, inklusive Verhütungsmittel, ohne Selbstbehalte und Franchisen), Verkehrsauslagen, Nachrichtenübermittlung (Telefon, Post), Körperpflege (Toilettenartikel, Windeln), TV- und Radiogebühren und den persönlichen Bedarf.
+<sup>2</sup> Zur Deckung des Grundbedarfes für den Lebensunterhalt ist eine Pauschale zu entrichten. Diese deckt die Kosten für Nahrungsmittel, Getränke, Bekleidung und Schuhe, laufende Haushaltführung (Reinigung/Instandhaltung von Kleidern und Wohnung, Reinigungsmittel, Waschmittel, Kehrichtgebühren), Schulkosten, Haushaltartikel, Gesundheitspflege (selbstgekaufte Medikamente, ohne Selbstbehalte und Franchisen), Verkehrsauslagen, Nachrichtenübermittlung (Telefon, Post), Körperpflege (Toilettenartikel, Windeln) und den persönlichen Bedarf.
 
 <sup>3</sup> Die Pauschale bemisst sich wie folgt:
 
-Einzelpersonenhaushalte: Fr. 14.--;
-
-| Mehrpersonenhaushalte: | Erste Person: Fr. 14.--; jede weitere erwachsene Person Fr. 13.50; erstes Kind: Fr. 13.--; zweites Kind: Fr. 12.--; drittes Kind: Fr. 8.--: viertes Kind: Fr. 7.--; fünftes Kind: Fr. 6.--; sechstes und jedes weitere Kind: Fr. 5.--. |
+| Einzelpersonenhaushalte: | Fr. 14.--; |
 |---|---|
+| Mehrpersonenhaushalte: | Erste Person: Fr. 14.--; jede weitere erwachsene Person Fr. 13.50; erstes Kind: Fr. 13.--; zweites Kind: Fr. 12.--; drittes Kind: Fr. 8.--: viertes Kind: Fr. 7.--; fünftes Kind: Fr. 6.--; sechstes und jedes weitere Kind: Fr. 5.--. |
 
 <sup>4</sup> In Durchgangszentren und Kollektivunterkünften kann die Pauschale teilweise in Form von Sachleistungen ausgerichtet werden.
 
@@ -283,7 +282,7 @@ Einzelpersonenhaushalte: Fr. 14.--;
 
 ###### § 25 d) AHV-Minimalbeiträge
 
-Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum der Einreise der betroffenen Person (Art. 14 Abs. 2<sup>bis</sup> AHVG[^16]).
+Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum der Einreise der betroffenen Person (Art. 14 Abs. 2<sup>bis</sup> AHVG[^18]).
 
 ###### § 26 e) Einschränkungen der Sozialhilfe
 
@@ -295,63 +294,71 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 <sup>4</sup> Einschränkungen der Sozialhilfe sind immer zu befristen, um der betroffenen Person Gelegenheit zu geben, ihr Verhalten zu ändern.
 
-###### § 27[^17] Persönliche Hilfe
+###### § 27[^19] Persönliche Hilfe
 
 <sup>1</sup> Asylsuchende haben Anspruch auf persönliche Hilfe.
 
 <sup>2</sup> Diese umfasst insbesondere die Beratung und Betreuung, die Vermittlung von ärztlicher, pflegerischer oder psychologischer Behandlung, von Heimplätzen und von wirtschaftlicher Hilfe.
 
-<sup>3</sup> Anspruch auf Unterstützung bei der Suche nach Lehr- und Arbeitsstellen haben nur vorläufig aufgenommene Ausländer.
+<sup>3</sup> Anspruch auf Unterstützung bei der Suche nach Lehr- und Arbeitsstellen haben nur vorläufig aufgenommene Ausländer und Schutzbedürftige.
 
 <sup>4</sup> Nicht zur persönlichen Hilfe gehört die Beratung im Asylverfahren.
 
 # VI. Beiträge an die Gemeinden
 
-###### § 28 Grundsatz
+###### § 28[^20] Grundsatz
 
 <sup>1</sup> Die Gemeinden erhalten für ihre Aufwendungen in der Sozialhilfe pauschale Beiträge pro Tag und unterstützte Person (§ 24 MigG).
 
-<sup>2</sup> Für erwerbstätige Personen werden keine Beiträge entrichtet.
+<sup>2</sup> Keine Pauschalen werden ausgerichtet für:
 
-<sup>3</sup> Die Beitragsdauer entspricht der Dauer der Kostenerstattungspflicht des Bundes gemäss Art. 20 der Asylverordnung 2 über Finanzierungsfragen (AsylV 2[^18]).
+- a) erwerbstätige Personen bis zum 25. Geburtstag;
+- b) erwerbstätige Personen ab 25 Jahren bis zum 60. Geburtstag mit einem monatlichen Bruttoeinkommen von über Fr. 600.--;
+- c) erwerbstätige Asylsuchende mit dem Ausweis N (unabhängig von Alter und Nettoeinkommen).
 
-###### § 29 Pauschale für Asylsuchende
+<sup>3</sup> Nicht als Erwerbstätigkeit im Sinne von Abs. 2 Bst. a gelten Arbeitseinsätze, die im Rahmen von vom Amt für Migration genehmigten Systemen und Programmen geleistet werden, sofern sie ausbildungsorientiert sind und sie für die teilnehmende Person insgesamt eine Entschädigung von maximal Fr. 600.-- brutto pro Monat einbringen.
+
+<sup>4</sup> Die Beitragsdauer entspricht der Dauer der Kostenerstattungspflicht des Bundes gemäss Art. 20 der Asylverordnung 2 über Finanzierungsfragen (AsylV 2[^21]).
+
+###### § 29[^22] Pauschale für Asylsuchende
 
 <sup>1</sup> Die Tagespauschale für die Gemeinden pro erwachsenen Asylsuchenden setzt sich zusammen aus:
 
 - a) dem Tagessatz für den Lebensunterhalt einer Einzelperson gemäss § 24 Abs. 3;
-- b) den Anteilen für die Mietkosten und den Anteilen für die Krankenversicherungsprämien, Selbstbehalte und Franchisen gemäss Art. 22 Abs. 3 bis 5 AsylV 2.
+- b) Fr. 10.66 pro Tag/Asylsuchender für die Unterbringung;
+- c) Fr. 10.54 pro Tag/Asylsuchender für die Gesundheitskosten.
 
 <sup>2</sup> Die Tagespauschale für asylsuchende Kinder setzt sich zusammen aus:
 
 - a) dem Tagessatz für den Lebensunterhalt des zweiten Kindes gemäss § 24 Abs. 3;
-- b) den Anteilen für die Mietkosten und den Anteilen für die Krankenversicherungsprämien, Selbstbehalte und Franchisen gemäss Art. 22 Abs. 3 bis 5 AsylV 2.
+- b) Fr. 10.66 pro Tag/Kind für die Unterbringung
+- c) Fr. 4.07 pro Tag/Kind für die Gesundheitskosten.
 
-###### § 30 Pauschale für Flüchtlinge
+###### § 30[^23] Pauschale für Flüchtlinge
 
 <sup>1</sup> Die Tagespauschale für die Gemeinden pro erwachsenen Flüchtling setzt sich zusammen aus:
 
-- a) dem Betrag für den Grundbedarf für den Lebensunterhalt einer Einzelperson gemäss den Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für Sozialhilfe (SKOS Richtlinien) sowie einer Integrationszulage in der Höhe von Fr. 200.-- geteilt durch 30;
-- b) dem Anteil für die Mietkosten der Globalpauschale für Flüchtlinge gemäss Art. 26 Abs. 3 und 5 AsylV 2;
-- c) dem Anteil für die Mindestfranchise und die Selbstbehalte der Globalpauschale gemäss Art. 26 Abs. 4 AsylV 2;
+- a) Fr. 38.00 pro Tag/Flüchtling für den Lebensunterhalt;
+- b) Fr. 13.31 pro Tag/Flüchtling für die Unterbringung;
+- c) Fr. 2.03 pro Tag/Flüchtling für die Gesundheitskosten.
 
 <sup>2</sup> Die Tagespauschale für Flüchtlingskinder setzt sich zusammen aus:
 
-- a) dem Betrag für den Grundbedarf für den Lebensunterhalt einer Person auf der Basis eines Vierpersonenhaushaltes gemäss den Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für Sozialhilfe (SKOS Richtlinien) geteilt durch 30;
-- b) dem Anteil für die Mietkosten der Globalpauschale für Flüchtlinge gemäss Art. 26 Abs. 3 und 5 AsylV 2;
-- c) dem Anteil für die Mindestfranchise und die Selbstbehalte der Globalpauschale gemäss Art. 26 Abs. 4 AsylV 2.
+- a) Fr. 17.00 pro Tag/Flüchtlingskind für den Lebensunterhalt;
+- b) Fr. 13.31 pro Tag/Flüchtlingskind für die Unterbringung;
+- c) Fr. 2.03 pro Tag/Flüchtlingskind für die Gesundheitskosten.
 
 ###### § 31 Auszahlung der Beiträge
 
-<sup>1</sup> Die Gemeinden stellen für die entsprechenden Tagespauschalen (Art. 88 AsylG und 87 AuG) jeweils spätestens 30 Tage nach Quartalsende Rechnung.
+<sup>1</sup> Die Gemeinden stellen für die entsprechenden Tagespauschalen (Art. 88 AsylG und 87 AIG) jeweils spätestens 30 Tage nach Quartalsende Rechnung.
 
 <sup>2</sup> Das Amt für Migration prüft die Abrechnungen und überweist die Beträge spätestens 90 Tage nach Quartalsende.
 
 # VII. Nothilfe
 
-###### § 32[^19] Grundsatz
+###### § 32[^24] Grundsatz
 
-<sup>1</sup> Durch die Nothilfe ist das Recht auf Existenzsicherung (Art. 12 BV[^20]) zu wahren.
+<sup>1</sup> Durch die Nothilfe ist das Recht auf Existenzsicherung (Art. 12 BV[^25]) zu wahren.
 
 <sup>2</sup> Nothilfe erhalten bei Bedarf:
 
@@ -383,7 +390,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 35 Haftanordnung
 
-<sup>1</sup> Hält das Amt für Migration eine Person zwecks Anordnung einer ausländerrechtlichen Zwangsmassnahme (Art. 73 ff. AuG) fest, hört sie diese umgehend zum Grund der Festnahme an und befragt sie zu den persönlichen und familiären Verhältnissen sowie zum Gesundheitszustand.
+<sup>1</sup> Hält das Amt für Migration eine Person zwecks Anordnung einer ausländerrechtlichen Zwangsmassnahme (Art. 73 ff. AIG) fest, hört sie diese umgehend zum Grund der Festnahme an und befragt sie zu den persönlichen und familiären Verhältnissen sowie zum Gesundheitszustand.
 
 <sup>2</sup> Es eröffnet der festgehaltenen Person die Haftanordnung schriftlich mit Begründung. Wird von einer Inhaftierung abgesehen, ist die festgehaltene Person sofort freizulassen.
 
@@ -392,7 +399,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 - a) über ihre Rechte aufzuklären (§ 36);
 - b) zu befragen, welche Person in der Schweiz zu benachrichtigen ist;
 - c) über die richterliche Haftüberprüfung zu informieren;
-- d) zu befragen, ob sie mittels schriftlicher Einverständniserklärung auf eine mündliche Verhandlung verzichtet, wenn die Ausschaffung voraussichtlich innerhalb von acht Tagen nach der Haftanordnung erfolgen wird (Art. 80 Abs. 3 AuG).
+- d) zu befragen, ob sie mittels schriftlicher Einverständniserklärung auf eine mündliche Verhandlung verzichtet, wenn die Ausschaffung voraussichtlich innerhalb von acht Tagen nach der Haftanordnung erfolgen wird (Art. 80 Abs. 3 AIG).
 
 <sup>4</sup> Befindet sich eine Person bereits im Strafvollzug oder in Untersuchungshaft, sind bei der Anordnung der ausländerrechtlichen Haft die Vorkehren nach den Absätzen 1 bis 3 ebenfalls zu treffen.
 
@@ -406,7 +413,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 <sup>3</sup> Sie kann sich gegen die Nichteinhaltung der Haftbedingungen beschweren (§ 43 Abs. 2).
 
-<sup>4</sup> Bei einer kurzfristigen Festhaltung sind die Rechte gemäss Art. 73 Abs. 3 und 4 AuG zu gewährleisten.
+<sup>4</sup> Bei einer kurzfristigen Festhaltung sind die Rechte gemäss Art. 73 Abs. 3 und 4 AIG zu gewährleisten.
 
 ###### § 37 Kommunikation, Sprache und Protokollierung
 
@@ -425,7 +432,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 <sup>1</sup> Das Amt für Migration teilt der Einzelrichterin oder dem Einzelrichter die Festhaltung und die Haftanordnung, die voraussichtlich länger als 96 Stunden ab der ausländerrechtlich begründeten Festhaltung dauert, sofort mit. Es stellt ihr oder ihm die Akten sowie ein allfälliges schriftliches Einverständnis der inhaftierten Person zum Verzicht auf eine mündliche Verhandlung zu.
 
-<sup>2</sup> Die Einzelrichterin oder der Einzelrichter setzt Ort und Zeit der mündlichen Verhandlung fest, sofern nicht das schriftliche Verfahren durchzuführen ist (Art. 80 Abs. 2 Satz 2 i.V.m. Art. 77 AuG) oder die inhaftierte Person auf eine mündliche Verhandlung verzichtet hat (Art. 80 Abs. 3 AuG).
+<sup>2</sup> Die Einzelrichterin oder der Einzelrichter setzt Ort und Zeit der mündlichen Verhandlung fest, sofern nicht das schriftliche Verfahren durchzuführen ist (Art. 80 Abs. 2 Satz 2 i.V.m. Art. 77 AIG) oder die inhaftierte Person auf eine mündliche Verhandlung verzichtet hat (Art. 80 Abs. 3 AIG).
 
 <sup>3</sup> An der mündlichen Verhandlung haben die inhaftierte Person sowie eine Vertreterin oder ein Vertreter des Amtes für Migration teilzunehmen. Im Bedarfsfall ist eine Dolmetscherin oder ein Dolmetscher beizuziehen.
 
@@ -439,7 +446,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 39 Verlängerung der Ausschaffungs- und Durchsetzungshaft
 
-<sup>1</sup> Das Amt für Migration hat das begründete Gesuch um richterliche Zustimmung zur angeordneten Haftverlängerung (Art. 76 Abs. 3 und 78 Abs. 2 AuG) spätestens acht Arbeitstage vor Ablauf der bestätigten Haftdauer mit den Akten der Einzelrichterin oder dem Einzelrichter einzureichen.
+<sup>1</sup> Das Amt für Migration hat das begründete Gesuch um richterliche Zustimmung zur angeordneten Haftverlängerung (Art. 76 Abs. 3 und 78 Abs. 2 AIG) spätestens acht Arbeitstage vor Ablauf der bestätigten Haftdauer mit den Akten der Einzelrichterin oder dem Einzelrichter einzureichen.
 
 <sup>2</sup> Die Einzelrichterin oder der Einzelrichter setzt eine mündliche Verhandlung an, wenn dies das übergeordnete Recht verlangt oder wenn sie oder er dies für erforderlich hält.
 
@@ -447,7 +454,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 40 Haftentlassungsgesuch und Prüfung der Verlängerung der Durchsetzungshaft auf Gesuch hin
 
-<sup>1</sup> Das Haftentlassungsgesuch (Art. 80 Abs. 3 AuG) sowie das Gesuch um Überprüfung der Verlängerung der Durchsetzungshaft ist der Einzelrichterin oder dem Einzelrichter schriftlich einzureichen.
+<sup>1</sup> Das Haftentlassungsgesuch (Art. 80 Abs. 3 AIG) sowie das Gesuch um Überprüfung der Verlängerung der Durchsetzungshaft ist der Einzelrichterin oder dem Einzelrichter schriftlich einzureichen.
 
 <sup>2</sup> Ein dem Amt für Migration eingereichtes Haftentlassungsgesuch oder ein Gesuch um Überprüfung der verlängerten Durchsetzungshaft ist sofort mit den Akten und einer Stellungnahme an die Einzelrichterin oder den Einzelrichter weiterzuleiten, wenn das Amt für Migration dem Gesuch nicht stattgibt.
 
@@ -457,13 +464,13 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 41 Kurzfristige Festhaltung
 
-<sup>1</sup> Das Gesuch um Überprüfung der Rechtmässigkeit der kurzfristigen Festhaltung (Art. 73 Abs. 5 AuG) ist der Einzelrichterin oder dem Einzelrichter schriftlich einzureichen.
+<sup>1</sup> Das Gesuch um Überprüfung der Rechtmässigkeit der kurzfristigen Festhaltung (Art. 73 Abs. 5 AIG) ist der Einzelrichterin oder dem Einzelrichter schriftlich einzureichen.
 
 <sup>2</sup> Ein dem Amt für Migration eingereichtes Gesuch ist sofort mit den Akten und einer Stellungnahme an die Einzelrichterin oder den Einzelrichter weiterzuleiten.
 
 ###### § 42 Ein- und Ausgrenzung
 
-<sup>1</sup> Vor der Anordnung einer Ein- oder Ausgrenzung (Art. 74 AuG) ist der betroffenen Person das rechtliche Gehör zu gewähren.
+<sup>1</sup> Vor der Anordnung einer Ein- oder Ausgrenzung (Art. 74 AIG) ist der betroffenen Person das rechtliche Gehör zu gewähren.
 
 <sup>2</sup> § 37 ist sinngemäss anwendbar.
 
@@ -483,7 +490,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 44 Haftbeendigung
 
-<sup>1</sup> Das Amt für Migration überprüft fortlaufend, ob der Haftgrund entfallen oder der Vollzug der Weg- oder Ausweisung aus rechtlichen oder tatsächlichen Gründen undurchführbar geworden ist (Art. 80 Abs. 6 Bst. a AuG). Trifft dies zu, ist die Haft sofort aufzuheben.
+<sup>1</sup> Das Amt für Migration überprüft fortlaufend, ob der Haftgrund entfallen oder der Vollzug der Weg- oder Ausweisung aus rechtlichen oder tatsächlichen Gründen undurchführbar geworden ist (Art. 80 Abs. 6 Bst. a AIG). Trifft dies zu, ist die Haft sofort aufzuheben.
 
 <sup>2</sup> Die Haft ist auch aufzuheben, wenn sie unverhältnismässig geworden ist.
 
@@ -491,49 +498,54 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 45 Höhe
 
-<sup>1</sup> Für die in Art. 8 Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG[^21]) bezeichneten ausländerrechtlichen Verfügungen und Dienstleistungen werden die bundesrechtlichen Höchstansätze erhoben.
+<sup>1</sup> Für die in Art. 8 Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AIG[^26]) bezeichneten ausländerrechtlichen Verfügungen und Dienstleistungen werden die bundesrechtlichen Höchstansätze erhoben.
 
-<sup>2</sup> Die Gebühren für andere ausländerrechtliche Verfügungen und Dienstleistungen sowie für arbeitsmarktliche Verfügungen (Art. 9 GebV-AuG) richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^22]
+<sup>2</sup> Die Gebühren für andere ausländerrechtliche Verfügungen und Dienstleistungen sowie für arbeitsmarktliche Verfügungen (Art. 9 GebV-AIG) richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^27]
 
 ###### § 46 Gebühreneinzug und -anteil
 
-<sup>1</sup> Ein Fünftel der vom zuständigen Einwohneramt nach Art. 8 GebV-AuG erhobenen Gebühren fallen der Wohnsitzgemeinde der ausländischen Person zu.
+<sup>1</sup> Ein Fünftel der vom zuständigen Einwohneramt nach Art. 8 GebV-AIG erhobenen Gebühren fallen der Wohnsitzgemeinde der ausländischen Person zu.
 
-<sup>2</sup> Die Gebühren gemäss Art. 9 GebV-AuG stehen der einziehenden Instanz zu.
+<sup>2</sup> Die Gebühren gemäss Art. 9 GebV-AIG stehen der einziehenden Instanz zu.
 
 # X. Schlussbestimmungen
 
 ###### § 47 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Dezember 1989 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz[^23] wird auf den Zeitpunkt des Inkrafttretens dieser Vollzugsverordnung aufgehoben.
+Die Verordnung vom 19. Dezember 1989 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz[^28] wird auf den Zeitpunkt des Inkrafttretens dieser Vollzugsverordnung aufgehoben.
 
 ###### § 48 Inkraftsetzung
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2009 in Kraft.[^24]
+<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2009 in Kraft.[^29]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-47 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131e) und vom 26. Juni 2018 (GS 25-26).
-[^2]: SRSZ 111.210.
-[^3]: Fassung vom 26. Juni 2018.
-[^4]: Bst. d in der Fassung vom 26. Juni 2018.
-[^5]: SR 142.20.
-[^6]: SR 142.31.
-[^7]: Abs. 2 Bst. d, Abs. 3 Bst. a, b, c, e und f in der Fassung vom 26. Juni 2018.
-[^8]: Fassung vom 7. Dezember 2010.
-[^9]: Abs. 2 in der Fassung vom 26. Juni 2018.
-[^10]: Abs. 3 Bst. a bis d in der Fassung vom 26. Juni 2018.
-[^11]: Fassung vom 26. Juni 2018.
-[^12]: Abs. 2 in der Fassung vom 26. Juni 2018.
-[^13]: Abs. 1 in der Fassung vom 26. Juni 2018.
-[^14]: SRSZ 380.100.
-[^15]: SRSZ 380.111.
-[^16]: SR 831.10.
-[^17]: Abs. 3 in der Fassung vom 26. Juni 2018.
-[^18]: SR 142.312.
-[^19]: Abs. 2 Bst. c und d neu eingefügt am und Abs. 3 in der Fassung vom 26. Juni 2018.
-[^20]: SR 101.
-[^21]: SR 142.209.
-[^22]: SRSZ 173.111.
-[^23]: GS 18-70.
-[^24]: Abl 2008 2517. Änderungen vom 7. Dezember 2010 sind am 1. Januar 2011 (Abl 2010 2714) und vom 26. Juni 2018 am 1. Juli 2018 (Abl 2018 1493) in Kraft getreten.
+[^1]: GS 22-47 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131e), vom 26. Juni 2018 (GS 25-26) und vom 11. Juni 2024 (GS 27-38).
+[^2]: Erlasstitel in der Fassung vom 11. Juni 2024.
+[^3]: SRSZ 111.210.
+[^4]: Fassung vom 26. Juni 2018.
+[^5]: Bst. d in der Fassung vom 26. Juni 2018.
+[^6]: SR 142.20.
+[^7]: SR 142.31.
+[^8]: Abs. 2 Bst. d, Abs. 3 Bst. a, b, c, e und f in der Fassung vom 26. Juni 2018; Abs. 2 Bst. g in der Fassung vom 11. Juni 2024.
+[^9]: Fassung vom 7. Dezember 2010.
+[^10]: Abs. 2 in der Fassung vom 26. Juni 2018.
+[^11]: Abs. 3 Bst. a bis d in der Fassung vom 26. Juni 2018.
+[^12]: Fassung vom 26. Juni 2018.
+[^13]: Abs. 2 in der Fassung vom 26. Juni 2018.
+[^14]: Abs. 1 in der Fassung vom 26. Juni 2018.
+[^15]: SRSZ 380.100.
+[^16]: SRSZ 380.111.
+[^17]: Abs. 2 in der Fassung vom 11. Juni 2024.
+[^18]: SR 831.10.
+[^19]: Abs. 3 in der Fassung vom 11. Juni 2024.
+[^20]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 11. Juni 2024, bisheriger Abs. 3 wird zu Abs. 4.
+[^21]: SR 142.312.
+[^22]: Abs. 1 Bst. b und Abs. 2 Bst. b in der Fassung vom, Abs. 1 Bst. c und Abs. 2 Bst. c neu eingefügt am 11. Juni 2024.
+[^23]: Abs. 1 Bst. a bis c und Abs. 2 Bst. a bis c in der Fassung vom 11. Juni 2024.
+[^24]: Abs. 2 Bst. c und d neu eingefügt am und Abs. 3 in der Fassung vom 26. Juni 2018.
+[^25]: SR 101.
+[^26]: SR 142.209.
+[^27]: SRSZ 173.111.
+[^28]: GS 18-70.
+[^29]: Abl 2008 2517. Änderungen vom 7. Dezember 2010 sind am 1. Januar 2011 (Abl 2010 2714), vom 26. Juni 2018 am 1. Juli 2018 (Abl 2018 1493) und vom 11. Juni 2024 am 1. Juli 2024 (Abl 2024 1527) in Kraft getreten.
