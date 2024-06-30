@@ -3,144 +3,139 @@ jurisdiction: "AR"
 number: "862.111"
 title: "Verordnung über die Entschädigung der Mitglieder des Verwaltungsrates der Assekuranz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/9700/de"
+version: "2024-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/862.111/versions/1538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2719"
-format: "pdf"
+format: "lexwork"
 ---
 
 862.111
 
-Verordnung
-über die Entschädigung der Mitglieder des
-Verwaltungsrates der Assekuranz
-vom 17. Dezember 2019 (Stand 1. Januar 2020)
+Verordnung<br>über die Entschädigung der Mitglieder des Verwaltungsrates der Assekuranz
+
+vom 17.12.2019 (Stand 01.07.2024)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 4 Abs. 2 des Gesetzes über die Gebäude- und Grundstückversicherung vom 30. April 19951),
+
+gestützt auf Art. 4 Abs. 2 des Gesetzes über die Gebäude- und Grundstückversicherung vom 30. April 1995[^1],
+
 verordnet:
-Art. 1
 
-Entschädigungsarten
+###### Art. 1 Entschädigungsarten
 
-1
+<sup>1</sup> Die Assekuranz richtet den Mitgliedern des Verwaltungsrates folgende Entschädigungen aus: \*
 
-Die Assekuranz richtet an die Mitglieder des Verwaltungsrates folgende
-Entschädigung aus:
-a)
-b)
-c)
+- a) \* jährliche Grundentschädigung;
+- b) Sitzungsgelder;
+- c) \* Entschädigungen für besonderen Aufwand;
+- d) \* Spesenabgeltungen.
 
-Jährliche Entschädigung;
-Sitzungsgelder;
-Spesen.
+<sup>2</sup> Mit der jährlichen Grundentschädigung und den Sitzungsgeldern sind alle ordentlichen Tätigkeiten einschliesslich der jeweiligen Vor- und Nachbereitungen abgegolten. \*
 
-2
+###### Art. 2 Jährliche Grundentschädigung \*
 
-Mit der jährlichen Entschädigung sowie den Sitzungsgeldern sind vor- und
-nachbearbeitende Tätigkeiten abgegolten.
-Art. 2
-1
+<sup>1</sup> Die jährliche Grundentschädigung beträgt: \*
 
-Jährliche Entschädigung
+- a) \* für die Präsidentin oder den Präsidenten
+- b) \* für die Vizepräsidentin oder den Vizepräsidenten
+- c) \* für die übrigen Mitglieder je
 
-Die jährliche Entschädigung beträgt:
+<sup>2</sup> Die jährliche Grundentschädigung wird bei unterjähriger Ausübung des Amtes pro rata temporis ausgerichtet. \*
 
-a)
-b)
+###### Art. 3 Sitzungsgelder \*
 
-für die Präsidentin oder den Präsidenten
-für die übrigen Mitglieder je
+<sup>1</sup> Für Sitzungen des Verwaltungsrates, seiner Kommissionen und Ausschüsse werden folgende Sitzungsgelder ausgerichtet: \*
 
-Fr. 6'000.–
-Fr. 2'500.–
+- a) \* ganzer Tag (mehr als 4 Stunden)
+- b) \* halber Tag (bis zu 4 Stunden)
 
-2
+<sup>2</sup> Das Sitzungsgeld wird für alle protokollierten Sitzungen gewährt, unabhängig davon, ob die Teilnahme physisch oder virtuell erfolgt. Bei mehreren Sitzungen pro Tag wird maximal der Ansatz für einen ganzen Tag ausgerichtet. \*
 
-Die jährliche Entschädigung wird bei unterjähriger Ausübung des Amtes
-pro rata temporis ausgerichtet.
+###### Art. 4 Entschädigungen für besonderen Aufwand \*
 
-1)
+<sup>1</sup> Der Verwaltungsrat kann einem Mitglied eine Entschädigung für besonderen Aufwand zusprechen. \*
 
-Assekuranzgesetz (bGS 862.1)
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>2</sup> Als besonderer Aufwand gelten Tätigkeiten, die der Aufgabenerfüllung im Verwaltungsrat, in seinen Kommissionen oder in seinen Ausschüssen dienen und zeitlich einen erheblichen Zusatzaufwand erfordern. \*
+
+<sup>3</sup> Die Entschädigung für besonderen Aufwand beträgt Fr. 100.- pro Stunde. \*
+
+###### Art. 5 Spesen
+
+<sup>1</sup> Für Spesen werden Art. 12 der Besoldungsverordnung vom 30. Oktober 2006[^2] und Art. 6–10 des Reglements über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit vom 20. November 2007[^3] sinngemäss angewendet.
+
+<sup>2</sup> Die Entschädigung beträgt:
+
+- a) für Fahrten mit privatem Fahrzeug 70 Rappen je Kilometer;
+- b) bei Benützung öffentlicher Verkehrsmittel die Kosten für das Billett 1. Klasse.
+
+###### Art. 6 Offenlegung
+
+<sup>1</sup> Im Geschäftsbericht der Assekuranz werden die Funktionen der Mitglieder des Verwaltungsrates, die jährlichen Grundentschädigungen sowie die Summen der im Berichtsjahr bezogenen Sitzungsgelder und der Entschädigungen für besonderen Aufwand aufgeführt. \*
+
 Lf. Nr. / Abl. 1391 / 2019, S. 1718
 
-1
+# Änderungstabelle - Nach Beschluss
 
-862.111
-Art. 3
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 17.12.2019 | 01.01.2020 | Erlass | Erstfassung | 1391 / 2019, S. 1718 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 1 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 1, a) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 1, c) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 1, d) | eingefügt | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 1 Abs. 2 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 | Titel geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 1 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 1, a) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 1, b) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 1, c) | eingefügt | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 2 Abs. 2 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 | Titel geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 Abs. 1 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 Abs. 1, a) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 Abs. 1, b) | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 3 Abs. 2 | eingefügt | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 | Titel geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1, a) | aufgehoben | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1, b) | aufgehoben | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1, c) | aufgehoben | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 1, d) | aufgehoben | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 2 | geändert | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 4 Abs. 3 | eingefügt | 1506 / 07.06.2024 |
+| 04.06.2024 | 01.07.2024 | Art. 6 Abs. 1 | geändert | 1506 / 07.06.2024 |
 
-Ausserrhodische Gesetzessammlung
+# Änderungstabelle - Nach Artikel
 
-Ordentliche Sitzungsgelder
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 17.12.2019 | 01.01.2020 | Erstfassung | 1391 / 2019, S. 1718 |
+| Art. 1 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 1 Abs. 1, a) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 1 Abs. 1, c) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 1 Abs. 1, d) | 04.06.2024 | 01.07.2024 | eingefügt | 1506 / 07.06.2024 |
+| Art. 1 Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 2 | 04.06.2024 | 01.07.2024 | Titel geändert | 1506 / 07.06.2024 |
+| Art. 2 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 2 Abs. 1, a) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 2 Abs. 1, b) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 2 Abs. 1, c) | 04.06.2024 | 01.07.2024 | eingefügt | 1506 / 07.06.2024 |
+| Art. 2 Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 3 | 04.06.2024 | 01.07.2024 | Titel geändert | 1506 / 07.06.2024 |
+| Art. 3 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 3 Abs. 1, a) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 3 Abs. 1, b) | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 3 Abs. 2 | 04.06.2024 | 01.07.2024 | eingefügt | 1506 / 07.06.2024 |
+| Art. 4 | 04.06.2024 | 01.07.2024 | Titel geändert | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1, a) | 04.06.2024 | 01.07.2024 | aufgehoben | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1, b) | 04.06.2024 | 01.07.2024 | aufgehoben | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1, c) | 04.06.2024 | 01.07.2024 | aufgehoben | 1506 / 07.06.2024 |
+| Art. 4 Abs. 1, d) | 04.06.2024 | 01.07.2024 | aufgehoben | 1506 / 07.06.2024 |
+| Art. 4 Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
+| Art. 4 Abs. 3 | 04.06.2024 | 01.07.2024 | eingefügt | 1506 / 07.06.2024 |
+| Art. 6 Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | 1506 / 07.06.2024 |
 
-Die ordentliche Sitzungsgelder betragen:
-
-a)
-b)
-Art. 4
-
-für einen ganzen Tag (mehr als 4 Stunden)
-für einen halben Tag (bis zu 4 Stunden)
-
-Fr. 1'000.–
-Fr. 500.–
-
-Ausserordentliche Sitzungsgelder für Telefonkonferenzen
-
-1
-
-Die Sitzungsgelder für die Teilnahme an Telefonkonferenzen betragen
-Fr. 500.–, sofern
-a)
-b)
-c)
-d)
-
-wenigstens drei Mitglieder beteiligt sind,
-die Konferenz länger als eine Stunde dauert,
-eine Traktandenliste vorliegt und
-Protokoll geführt wird.
-
-2
-
-Es werden pro Tag höchstens Sitzungsgelder für zwei Telefonkonferenzen
-oder für eine Telefonkonferenz und eine halbtägige Sitzung nach Art. 3 dieser Verordnung ausgerichtet.
-Art. 5
-
-Spesen
-
-1
-
-Für Spesen werden Art. 12 der Besoldungsverordnung vom 30. Oktober
-20061) und Art. 6–10 des Reglements über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit vom
-20. November 20072) sinngemäss angewendet.
-2
-
-Die Entschädigung beträgt:
-
-a)
-b)
-
-Art. 6
-
-für Fahrten mit privatem Fahrzeug 70 Rappen je Kilometer;
-bei Benützung öffentlicher Verkehrsmittel die Kosten für das Billett
-1. Klasse.
-Offenlegung
-
-1
-
-Im Geschäftsbericht der Assekuranz werden die Funktionen der Mitglieder
-des Verwaltungsrates, die jährlichen Entschädigungen und die Summen der
-im Berichtsjahr bezogenen Sitzungsgelder aufgeführt.
-
-1)
-2)
-
-2
-
-BVO (bGS 142.211)
-REIS (bGS 142.211.1)
+[^1]: Assekuranzgesetz (bGS 862.1)
+[^2]: BVO (bGS 142.211)
+[^3]: REIS (bGS 142.211.1)
