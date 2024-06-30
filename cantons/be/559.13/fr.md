@@ -3,98 +3,53 @@ jurisdiction: "BE"
 number: "559.13"
 title: "Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL)"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/111376/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239996/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20727"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Arrêté du Conseil-exécutif concernant l’adhésion à la convention sur les engagements de police intercantonaux (IKAPOL)
 
-559.13
-
-Arrêté du Conseil-exécutif
-concernant l’adhésion à la convention sur les engagements de police
-intercantonaux (IKAPOL)
-du 17.05.2006 (état au 01.08.2006)
+du 17.05.2006 (état au 01.07.2024)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 88, alinéa 4 de la Constitution cantonale (ConstC) 1) et l’article 15 de
-la loi du 8 juin 1997 sur la police (LPol)2),
+
+vu l’article 88, alinéa 4 de la Constitution cantonale (ConstC)[^1] et l’article 15 de la loi du 8 juin 1997 sur la police (LPol)[^2],
+
 arrête:
-Art. 1
-1
-Le canton de Berne adhère à la convention du 6 avril 2006 sur les
-engagements de police intercantonaux (IKAPOL), qui est publié sous le
-numéro RSB 559.13-1.
-Art. 2
-1
-Le présent arrêté entre en vigueur le 1er août 2006.
-Art. 3
-1
-Le Conseil-exécutif charge la Direction de la police et des affaires militaires
-d’informer de l’adhésion la Conférence des directrices et directeurs des
-départements cantonaux de justice et police.
 
-Berne, le 17 mai 2006
+###### Art. 1
 
-1)
+<sup>1</sup> Le canton de Berne adhère à la convention du 6 avril 2006 sur les engagements de police intercantonaux (IKAPOL), qui est publiée sous le numéro RSB 559.13-1. \*
 
-Au nom du Conseil-exécutif,
-le président: Annoni
-le chancelier: Nuspliger
+<sup>2</sup> Il approuve la modification du 12 avril 2024 de l’IKAPOL. \*
 
-RSB 101.1
-RSB 551.1
-* Tableaux des modifications à la fin du document
-06-65
-2)
+###### Art. 2
 
-559.13
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> août 2006.
 
-2
+###### Art. 3
+
+<sup>1</sup> Le Conseil-exécutif charge la Direction de la police et des affaires militaires d’informer de l’adhésion la Conférence des directrices et directeurs des départements cantonaux de justice et police.
+
+Berne, le 17 mai 2006 Au nom du Conseil-exécutif, le président: Annoni le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-17.05.2006
 
-Entrée en
-vigueur
-01.08.2006
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-06-65
-
-3
-
-559.13
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 17.05.2006 | 01.08.2006 | Texte législatif | première version | 06-65 |
+| 29.05.2024 | 01.07.2024 | Art. 1 al. 1 | modifié | 24-031 |
+| 29.05.2024 | 01.07.2024 | Art. 1 al. 2 | introduit | 24-031 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 17.05.2006 | 01.08.2006 | première version | 06-65 |
+| Art. 1 al. 1 | 29.05.2024 | 01.07.2024 | modifié | 24-031 |
+| Art. 1 al. 2 | 29.05.2024 | 01.07.2024 | introduit | 24-031 |
 
-Texte législatif
-
-17.05.2006
-
-Entrée en
-vigueur
-01.08.2006
-
-Modification
-
-Référence ROB
-
-première version
-
-06-65
+[^1]: RSB 101.1
+[^2]: RSB 551.1
