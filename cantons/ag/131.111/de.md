@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.111"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2020-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.111/versions/2829/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.111/versions/3482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die politischen Rechte
 
 (VGPR)
 
-Vom 25.11.1992 (Stand 01.04.2020)
+Vom 25.11.1992 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -221,9 +221,9 @@ beschliesst:
 
 <sup>3</sup> Kann der Regierungsrat beziehungsweise der Gemeinderat die Argumente nicht oder nur teilweise übernehmen, teilt er dies dem Urheberkomitee unter Angabe der Gründe mit. \*
 
-###### § 21 Vorlagen \*
+###### § 21 Unterlagen \*
 
-<sup>1</sup> Die Staatskanzlei liefert den Gemeinden rechtzeitig und kostenlos die Vorlagen für die kantonalen Abstimmungen.
+<sup>1</sup> Die Staatskanzlei liefert den Gemeinden rechtzeitig und unentgeltlich die Unterlagen für die kantonalen Wahlen und Abstimmungen. \*
 
 <sup>2</sup> … \*
 
@@ -571,6 +571,8 @@ Bd. 14 S. 191
 | 30.05.2012 | 01.01.2013 | § 1 Abs. 1, lit. a) | geändert | 2012/6-07 |
 | 26.06.2019 | 01.04.2020 | § 21b Abs. 3 | eingefügt | 2020/1-02 |
 | 26.06.2019 | 01.04.2020 | § 37a | eingefügt | 2020/1-02 |
+| 13.03.2024 | 01.07.2024 | § 21 | Titel geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 21 Abs. 1 | geändert | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -603,6 +605,8 @@ Bd. 14 S. 191
 | § 20a Abs. 1 | 19.11.2008 | 01.01.2009 | geändert | 2008 S. 520 |
 | § 20a Abs. 3 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 21 | 19.11.2008 | 01.01.2009 | Titel geändert | 2008 S. 520 |
+| § 21 | 13.03.2024 | 01.07.2024 | Titel geändert | 2024/04-03 |
+| § 21 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 21 Abs. 2 | 19.11.2008 | 01.01.2009 | aufgehoben | 2008 S. 520 |
 | § 21a | 12.11.1997 | 01.01.1998 | eingefügt | 1997 S. 378 |
 | § 21b | 12.11.1997 | 01.01.1998 | eingefügt | 1997 S. 378 |
