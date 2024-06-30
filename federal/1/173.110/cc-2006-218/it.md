@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Legge del 17 giugno 2005 sul Tribunale federale (LTF)"
 short: "LTF"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2006-218-20240201-it-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2006-218-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sul Tribunale federale
 
 (LTF)
 
-del 17 giugno 2005 (Stato 1° febbraio 2024)
+del 17 giugno 2005 (Stato 1° luglio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -794,7 +794,7 @@ Il ricorso è inammissibile contro le decisioni della Corte dei reclami penali d
 
 <sup>1</sup> Il ricorso è ammissibile contro le decisioni delle autorità cantonali di ultima istanza e contro le decisioni della Corte dei reclami penali e della Corte d’appello del Tribunale penale federale.[^48]
 
-<sup>2</sup> I Cantoni istituiscono tribunali superiori quali autorità cantonali di ultima istanza. Tali tribunali giudicano su ricorso. Sono fatti salvi i casi in cui secondo il Codice di procedura penale del 5 ottobre 2007[^49] (CPP) si pronuncia, quale istanza cantonale unica, un giudice dei provvedimenti coercitivi o un altro giudice.[^50]
+<sup>2</sup> I Cantoni istituiscono tribunali superiori quali autorità cantonali di ultima istanza. Tali tribunali giudicano su ricorso. Sono fatti salvi i casi in cui secondo il Codice di procedura penale (CPP)[^49] si pronuncia, quale istanza cantonale unica, un tribunale superiore o un giudice dei provvedimenti coercitivi.[^50]
 
 ###### Art. 81 Diritto di ricorso
 
@@ -1388,70 +1388,70 @@ Allegato
 [^4]: Vedi anche l’art. 132 cpv. 4 qui apresso.
 [^5]: Abrogato dall’all. n. 3 della LF del 17 giu. 2011 (Richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
 [^6]: Nuovo testo giusta l’all. n. 5 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^7]: Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
-[^8]: Introdotto dal n. II 1 della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
+[^7]: Introdotto dalla cifra I n. 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
+[^8]: Introdotto dalla cifra II n. 1 della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
 [^9]: RS 172.010
 [^10]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^11]: RS 152.3
-[^12]: Nuovo testo giusta l’all. n. II 2 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^12]: Nuovo testo giusta l’all. cifra II n. 2 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 [^13]: RS 935.61
-[^14]: Nuovo testo del per. giusta il n. I 1 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
+[^14]: Nuovo testo del per. giusta la cifra I n. 1 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
 [^15]: Nuovo testo giusta l’all. n. 1 della L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^16]: RS 943.03
-[^17]: Nuovo testo giusta l’all. n. II 2 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
-[^18]: Nuovo testo giusta l’all. 7 n. II 2 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^19]: Nuovo testo giusta l’all. n. II 2 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^17]: Nuovo testo giusta l’all. cifra II n. 2 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^18]: Nuovo testo giusta l’all. 7 cifra II n. 2 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^19]: Nuovo testo giusta l’all. cifra II n. 2 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 [^20]: RS 273
 [^21]: RS 943.03
-[^22]: Nuovo testo giusta l’all. n. II 2 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^22]: Nuovo testo giusta l’all. cifra II n. 2 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 [^23]: RS 151.3
 [^24]: RS 281.1
 [^25]: RS 172.021
 [^26]: RS 273
 [^27]: RS 173.71
-[^28]: Nuovo testo giusta l’all. n. II 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-[^29]: Abrogato dall’all. n. II 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+[^28]: Nuovo testo giusta l’all. la cifra II n. 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+[^29]: Abrogato dall’all. la cifra II n. 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 [^30]: RS 273
 [^31]: Nuovo testo giusta l’all. n. 5 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 [^32]: Nuovo testo giusta l’all. n. 5 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 [^33]: Abrogato dall’all. n. 5 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^34]: Nuovo testo giusta l’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^34]: Nuovo testo giusta l’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^35]: Introdotta dall’all. n. 2 della LF del 20 mar. 2009 sul Tribunale federale dei brevetti, in vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
 [^36]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2009 sul Tribunale federale dei brevetti, in vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
-[^37]: Nuovo testo giusta l’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^38]: Nuovo testo giusta l’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^39]: Nuovo testo giusta l’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^40]: Nuovo testo giusta l’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^41]: Nuovo testo giusta l’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^37]: Nuovo testo giusta l’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^38]: Nuovo testo giusta l’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^39]: Nuovo testo giusta l’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^40]: Nuovo testo giusta l’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^41]: Nuovo testo giusta l’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^42]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^43]: RS 291
 [^44]: RS 272
-[^45]: Nuovo testo giusta l’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^46]: Nuovo testo giusta l’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^45]: Nuovo testo giusta l’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^46]: Nuovo testo giusta l’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^47]: Introdotto dall’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^48]: Nuovo testo giusta il n. II 1 della LF del 17 mar. 2017 (Istituzione di una corte d’appello in seno al Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013 6121, 2016 5587).
+[^48]: Nuovo testo giusta il cifra II n. 1 della LF del 17 mar. 2017 (Istituzione di una corte d’appello in seno al Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013 6121, 2016 5587).
 [^49]: RS 312.0
-[^50]: Per. introdotto dall’all. n. II 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+[^50]: Nuovo testo giusta la cifra II della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 (RU 2024 27; FF 2018 2345, 2022 687, 1011).
 [^51]: Nuovo testo giusta l’all. 1 n. 2 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
-[^52]: Abrogato dall’all. 1 n. II 3 del Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^53]: Nuovo testo giusta l’all. n. II 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-[^54]: Introdotto dal n. II 8 della L201F del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale (RU 2008 3437; FF 2007 5575). Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^52]: Abrogato dall’all. 1 cifra II n. 3 del Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^53]: Nuovo testo giusta l’all. la cifra II n. 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+[^54]: Introdotto dal n. II 8 della L201F del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale (RU 2008 3437; FF 2007 5575). Nuovo testo giusta l’all. 1 cifra II n. 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^55]: RS 313.0
 [^56]: Nuovo testo giusta l’all. 1 n. 2 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
-[^57]: Nuovo testo giusta il n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^58]: Introdotta dal n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^59]: Nuovo testo giusta il n. I 2 della LF del 1° ott. 2010 sul coordinamento tra la procedura d’asilo e la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925; FF 2010 1295).
-[^60]: Nuovo testo giusta l’all. 7 n. II 2 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^57]: Nuovo testo giusta la cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^58]: Introdotta dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^59]: Nuovo testo giusta la cifra I n.2 della LF del 1° ott. 2010 sul coordinamento tra la procedura d’asilo e la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925; FF 2010 1295).
+[^60]: Nuovo testo giusta l’all. 7 cifra II n. 2 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
 [^61]: RS 172.056.1
-[^62]: Introdotta dal n. I 2 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^62]: Introdotta dalla cifra I n. 2 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 [^63]: RS 745.1
 [^64]: Nuovo testo giusta l’all. n. 1 della L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^65]: Nuovo testo giusta l’all. 2 n. II 1 della L del 17 giu. 2016 sull’approvvigionamento del Paese, in vigore dal 1° giu. 2017 (RU 2017 3097; FF 2014 6105).
-[^66]: Nuovo testo giusta il n. I 1 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
+[^65]: Nuovo testo giusta l’all. 2 cifra II n. 1 della L del 17 giu. 2016 sull’approvvigionamento del Paese, in vigore dal 1° giu. 2017 (RU 2017 3097; FF 2014 6105).
+[^66]: Nuovo testo giusta la cifra I n. 1 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
 [^67]: Nuovo testo giusta l’art. 106 n. 3 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^68]: Nuovo testo giusta l’all. n. II 1 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
+[^68]: Nuovo testo giusta l’all. cifra II n. 1 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
 [^69]: RS 784.10
-[^70]: Introdotto dall’all. n. II 1 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
+[^70]: Introdotto dall’all. cifra II n. 1 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
 [^71]: RS 783.0
 [^72]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^73]: RS 173.32. Quest’art. è abrogato. Vedi ora: l’art. 33 lett. i LTAF in connessione con l’art. 53 cpv. 1 della LF del 18 marzo 1994 sull’assicurazione malattie (RS 832.10).
@@ -1460,50 +1460,50 @@ Allegato
 [^76]: Introdotta dall’all. n. 3 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Nuovo testo giusta l’all. n. 1 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^77]: RS 958.1
 [^78]: Introdotta dall’all. n. 3 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^79]: Introdotta dall’all. n. II 1 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^79]: Introdotta dall’all. cifra II n. 1 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 [^80]: Introdotta dall’art. 21 cpv. 2 della LF del 30 set. 2016 sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del1981, in vigore dal 1° apr. 2017 (RU 2017 753; FF 2016 73).
 [^81]: RS 211.223.13
 [^82]: Introdotta dall’art 36 cpv. 2 della LF del 18 giu. 2021 concernente l’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 703; FF 2020 8063).
-[^83]: Introdotta dal n. I 2 della LF del 16 giu. 2023 concernente l’accelerazione della procedura di autorizzazione degli impianti eolici, in vigore dal 1° feb. 2024 (RU 2023 804; FF 2023 344, 588).
+[^83]: Introdotta dalla cifra I n. 2 della LF del 16 giu. 2023 concernente l’accelerazione della procedura di autorizzazione degli impianti eolici, in vigore dal 1° feb. 2024 (RU 2023 804; FF 2023 344, 588).
 [^84]: RS 730.0
 [^85]: Introdotto dall’all. n. 1 della LF del 28 set. 2012 sull’assistenza amministrativa internazionale in materia fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^86]: Nuovo testo giusta il n. I 2 della LF del 1° ott. 2010 sul coordinamento tra la procedura d’asilo e la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925; FF 2010 1295).
-[^87]: Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
+[^86]: Nuovo testo giusta la cifra I n.2 della LF del 1° ott. 2010 sul coordinamento tra la procedura d’asilo e la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925; FF 2010 1295).
+[^87]: Nuovo testo giusta la cifra IV n. 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
 [^88]: Nuovo testo giusta l’all. n. 1 della L del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^89]: Nuovo testo giusta l’all. n. 1 della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 [^90]: RS 0.211.230.01
 [^91]: RS 0.211.230.02
 [^92]: Introdotta dall’all. n. 2 della LF del 20 mar. 2009 sul Tribunale federale dei brevetti, in vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
 [^93]: RS 232.14
-[^94]: Abrogato dall’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^95]: Introdotta dal n. II della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^96]: Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
+[^94]: Abrogato dall’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^95]: Introdotta dalla cifra II della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^96]: Nuovo testo giusta la cifra IV n. 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
 [^97]: Nuovo testo giusta l’all. n. 1 della LF del 28 set. 2012 sull’assistenza amministrativa internazionale in materia fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^98]: Introdotto dall’all. n. 2 della LF del 20 mar. 2009 sul Tribunale federale dei brevetti, in vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
-[^99]: Per. abrogato dall’all. 1 n. II 2 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^100]: Introdotto dall’all. n. II 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali (RU 2010 3267; FF 2008 7093). Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^99]: Per. abrogato dall’all. 1 cifra II n. 2 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^100]: Introdotto dall’all. la cifra II n. 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali (RU 2010 3267; FF 2008 7093). Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^101]: RS 291
-[^102]: Nuovo testo giusta l’all. n. II 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+[^102]: Nuovo testo giusta l’all. la cifra II n. 5 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 [^103]: RS 170.32
 [^104]: RS 273
 [^105]: RS 0.101
-[^106]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
-[^107]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^106]: Nuovo testo giusta la cifra I della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^107]: Nuovo testo giusta l’all. 1 cifra II n. 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^108]: RS 312.0
-[^109]: Introdotta dall’all. n. II 1 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicata il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
+[^109]: Introdotta dall’all. cifra II n. 1 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicata il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
 [^110]: RS 732.44
 [^111]: RS 0.101
 [^112]: RS 732.44
-[^113]: Introdotto dall’all. n. II 1 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
+[^113]: Introdotto dall’all. cifra II n. 1 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
 [^114]: RS 312.0
-[^115]: Nuovo testo giusta l’all. 1 n. II 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^116]: Nuovo testo giusta il n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
-[^117]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 lett. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7]
+[^115]: Nuovo testo giusta l’all. 1 cifra II n. 3 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^116]: Nuovo testo giusta la cifra I n. 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
+[^117]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b 784; 1977 237 cifra II n. 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 cifra II n. 1 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 lett. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. cifra II n. 1; 2004 1985 all. cifra II n. 1, 4719 all. cifra II n. 1; 2005 5685 all. n. 7]
 [^118]: Abrogato dal n. 1 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
 [^119]: CS 3 499
 [^120]: [RU 1984 748, 1992 339, 1993 879]
-[^121]: Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
-[^122]: Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
-[^123]: Introdotto dal n. I 1 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
+[^121]: Introdotto dalla cifra I n. 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
+[^122]: Introdotto dalla cifra I n. 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF 2006 2849).
+[^123]: Introdotto dalla cifra I n. 1 della L del 20 giu. 2014 sul condono dell’imposta, in vigore dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
 [^124]: Art. 1 lett. a dell’O del 1° mar. 2006 (RU 2006 1069).
 [^125]: Le mod. possono essere consultate alla RU 2006 1205.
