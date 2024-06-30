@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.11"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238070/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/242938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14688"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Planungs- und Baugesetz
-vom 27. Juni 2017 (Stand 1. Januar 2024)
+vom 27. Juni 2017 (Stand 1. Juli 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -138,9 +138,12 @@ Amt für Raumentwicklung und Geoinformation.
 731.11
 Art. 9a*
 
-Anlagen zur Gewinnung erneuerbarer Energien
+Regierung als Baubewilligungsbehörde (Art. 132 Abs. 4 und 135 PBG)*
 
-Zuständig für die Erteilung der Baubewilligung für Anlagen zur Gewinnung erneuerbarer Energien ist, sofern dem Kanton von Bundesrechts wegen die Bewilligungskompetenz zukommt, die Regierung.
+Die Regierung ist zuständig für die Erteilung der Baubewilligung:*
+a)* für Anlagen zur Gewinnung erneuerbarer Energien, sofern dem Kanton von
+Bundesrechts wegen die Bewilligungskompetenz zukommt;
+b)* bei Abbau- oder Deponievorhaben, die auf einem kantonalen Sondernutzungsplan beruhen. Sie eröffnet die Baubewilligung zusammen mit den weiteren kantonalen Bewilligungen und Verfügungen als Gesamtentscheid.
 1
 
 III. Natur- und Heimatschutz
@@ -401,6 +404,10 @@ Art. 3
 Art. 3, Abs. 2
 Art. 5, Abs. 1
 Art. 9a
+Art. 9a
+Art. 9a, Abs. 1
+Art. 9a, Abs. 1, a)
+Art. 9a, Abs. 1, b)
 Art. 20, Abs. 2
 Art. 21, Abs. 1
 Art. 24, Abs. 2
@@ -412,6 +419,10 @@ Grunderlass
 Artikeltitel geändert
 eingefügt
 geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -432,24 +443,39 @@ Erlassdatum Vollzugsbeginn
 2018-055
 2021-066
 2023-087
-2021-066
-2021-066
-2021-066
-2022-075
-2022-075
+2024-016
 
 03.07.2018
 29.06.2021
 12.12.2023
+21.05.2024
+
+01.07.2018
+01.10.2021
+01.01.2024
+01.07.2024
+
+2024-016
+2024-016
+2024-016
+2021-066
+2021-066
+2021-066
+2022-075
+2022-075
+
+21.05.2024
+21.05.2024
+21.05.2024
 29.06.2021
 29.06.2021
 29.06.2021
 13.12.2022
 13.12.2022
 
-01.07.2018
-01.10.2021
-01.01.2024
+01.07.2024
+01.07.2024
+01.07.2024
 01.10.2021
 01.10.2021
 01.10.2021
@@ -472,8 +498,7 @@ Art. 3
 13.12.2022
 13.12.2022
 12.12.2023
-
-8
+21.05.2024
 
 01.07.2018
 01.10.2021
@@ -483,6 +508,7 @@ Art. 3
 01.03.2023
 01.03.2023
 01.01.2024
+01.07.2024
 
 Art. 3, Abs. 2
 Art. 5, Abs. 1
@@ -492,6 +518,21 @@ Art. 24, Abs. 2
 Gliederungstitel 4.4.
 Art. 25
 Art. 9a
+Art. 9a
+
+21.05.2024
+21.05.2024
+21.05.2024
+
+01.07.2024
+01.07.2024
+01.07.2024
+
+Art. 9a, Abs. 1
+Art. 9a, Abs. 1, a)
+Art. 9a, Abs. 1, b)
+
+8
 
 Änderungstyp
 Grunderlass
@@ -502,6 +543,10 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
 eingefügt
 eingefügt
 
@@ -516,6 +561,10 @@ nGS-Fundstelle
 2022-075
 2022-075
 2023-087
+2024-016
+2024-016
+2024-016
+2024-016
 
 731.11
 Anhang 1
