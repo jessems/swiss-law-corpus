@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240101-it-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti per l’esecuzione della legislazione<br>in materi
 
 (Ordinanza sugli emolumenti in materia di prodotti chimici, <br>OEPChim)
 
-del 18 maggio 2005 (Stato 1° gennaio 2024)
+del 18 maggio 2005 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -168,12 +168,15 @@ Allegato
 | 2.2 Emolumento suppletivo per un’ulteriore sostanza di un gruppo di sostanze secondo l’allegato XI sezione 1.5 del regolamento (CE) n. 1907/2006[^9] | <br><br>1 000 – 10 000 |
 | 2.3 Emolumento suppletivo per un impiego supplementare | 1 000 – 10 000 |
 | 3 *Elaborazione di una notifica concernente il processo**di fabbricazione all’interno di un sistema chiuso secondo l’al**legato 1.17 numero 4* | [tab]500 – 3 000 |
+| 4 *Trattamento di una**domanda**di restituzione della tassa**secondo**l’allegato 2.15 numero 6.6**<sup>bis</sup>* | [tab] |
+| 4.1 per pile per apparecchiature | [tab]100 |
+| 4.2 per pile per veicoli e pile industriali | [tab]400 |
 
 # IV. Emolumenti secondo l’ordinanza del 18 maggio 2005[^10] sulla buona prassi di laboratorio (OBPL)
 
 |  | Fr. |
 |---|---|
-| Controllo della conformità della buona prassi di laboratorio; preparazione, esecuzione, stesura del rapporto per mezza giornata e per persona | <br><br>600– 900 |
+| Controllo della conformità della buona prassi di laboratorio; preparazione, esecuzione, stesura del rapporto per mezza giornata e per persona | <br><br>600 – 900 |
 
 Gli emolumenti riscossi dall’Istituto svizzero per gli agenti terapeutici sono definiti nel numero IV capoverso 3 dell’allegato all’ordinanza del 9 novembre 2001[^11] sugli emolumenti dell’Istituto svizzero per gli agenti terapeutici.
 
