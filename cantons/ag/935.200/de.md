@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "935.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 lang: "de"
-version: "2013-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.200/versions/1816/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.200/versions/3471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1632"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Fischerei
 
 (Fischereigesetz des Kantons Aargau, AFG)
 
-Vom 20.11.2012 (Stand 01.07.2013)
+Vom 20.11.2012 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -162,13 +162,13 @@ beschliesst:
 
 <sup>3</sup> Das zuständige Departement gibt für den Hallwilersee Fischereikarten in Form von Jahres-, Wochen- und Tageskarten ab. Es kann Dritte mit der Ausgabe der Fischereikarten beauftragen.
 
-<sup>4</sup> Der Regierungsrat legt die Gebühren für Fischereikarten durch Verordnung fest.
+<sup>4</sup> … \*
 
 ###### § 15 Gewässer mit Freianglerrecht
 
 <sup>1</sup> Fischereiberechtigte Personen können für Rhein, Aare, Reuss und Limmat sowie für den Hallwilersee beim zuständigen Departement Fischereikarten für Freianglerinnen und Freiangler beziehen. Dieses kann Dritte mit der Ausgabe der Fischereikarten beauftragen.
 
-<sup>2</sup> Der Regierungsrat legt die Gebühren für Fischereikarten durch Verordnung fest. Der kantonale Fischereiverband erhält einen Anteil am jährlichen Gebührenertrag, der vom Regierungsrat durch Verordnung festgelegt wird. Dieser ist im Rahmen einer Leistungsvereinbarung für die Förderung der Artenvielfalt oder für die Aufwertung der Wasserlebensräume zu verwenden.
+<sup>2</sup> Der kantonale Fischereiverband erhält einen Anteil am jährlichen Gebührenertrag, der vom Regierungsrat durch Verordnung festgelegt wird. Dieser ist im Rahmen einer Leistungsvereinbarung für die Förderung der Artenvielfalt oder für die Aufwertung der Wasserlebensräume zu verwenden. \*
 
 ###### § 16 Gewässer mit bestehenden privaten Fischereirechten
 
@@ -345,12 +345,16 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.11.2012 | 01.07.2013 | Erlass | Erstfassung | 2013/3-02 |
+| 19.09.2023 | 01.07.2024 | § 14 Abs. 4 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 15 Abs. 2 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2012 | 01.07.2013 | Erstfassung | 2013/3-02 |
+| § 14 Abs. 4 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 15 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 
 [^1]: SR 923.0
 [^2]: SAR 271.200
