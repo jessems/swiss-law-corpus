@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237936/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Krankenversicherung und die
 Prämienverbilligung (KPVG)
-Vom 26. November 1995 (Stand 1. Januar 2024)
+Vom 26. November 1995 (Stand 1. Juli 2024)
 
 Gestützt auf Art. 97 des Bundesgesetzes über die Krankenversicherung vom
 18. März 19941)
@@ -68,7 +68,7 @@ gewährleistet werden.
 Art. 4
 Subsidiäres Recht
 1
-Soweit in diesem Gesetz nichts Abweichendes bestimmt wird, gelten die Vorschriften des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 1)
+Soweit in diesem Gesetz nichts Abweichendes bestimmt wird, gelten die Vorschriften des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 3)
 sinngemäss.
 Art. 5
 Anspruchsberechtigte Personen
@@ -88,7 +88,7 @@ Art. 6
 Gesamtanspruch
 1
 Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung.
-1)
+3)
 
 2
 
@@ -337,7 +337,7 @@ Krankenpflegeversicherung *
 Art. 19c *
 Erteilung der Zulassung
 1
-Die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung gemäss Artikel 36 KVG1) wird vom zuständigen Amt erteilt.
+Die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung gemäss Artikel 36 KVG4) wird vom zuständigen Amt erteilt.
 2
 Die Zulassung verfällt:
 a)
@@ -354,7 +354,7 @@ mit Erfüllung des 70. Altersjahrs, sofern nicht der amtsärztliche Nachweis erb
 Art. 19d *
 Aufsicht
 1
-Das Amt übt die Aufsicht gemäss Artikel 38 KVG2) aus.
+Das Amt übt die Aufsicht gemäss Artikel 38 KVG5) aus.
 2
 Die ordentlichen Kontrollen erfolgen nach Terminabsprache. Dazu ist dem Amt
 oder den von ihm beauftragten Dritten der Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen Auskünfte zu erteilen.
@@ -365,34 +365,32 @@ betreffende Organisation dem Amt oder den von ihm beauftragten Dritten jederzeit
 und unangemeldet Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren.
 4
 Das Amt kann Akten oder Gegenstände beschlagnahmen.
-Art. 19e *
-Beschränkung der Zulassung von Ärztinnen und Ärzten
-1
-Die Regierung ist für die Beschränkung der Anzahl Ärztinnen und Ärzte gemäss
-Artikel 55a KVG3) und der Verordnung über die Festlegung der Höchstzahlen für
-Ärztinnen und Ärzte im ambulanten Bereich4) zuständig.
-1)
-2)
-3)
+
 4)
+5)
 
 8
 
 SR 832.10
 SR 832.10
-SR 832.10
-SR 832.107
 
 542.100
-2
+Art. 19e *
 
+Beschränkung der Zulassung von Leistungserbringerinnen und Leistungserbringern *
+1
+Die Regierung ist für die Beschränkung der Anzahl Leistungserbringerinnen und
+Leistungserbringer gemäss Artikel 55a f. KVG6) und der Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich 7) zuständig. *
+2
 Sie kann:
 a)
 in medizinischen Fachgebieten, die nicht zur Grundversorgung gehören,
 Höchstzahlen für die Zulassung von Ärztinnen und Ärzten festlegen;
-b)
-in medizinischen Fachgebieten mit einem überdurchschnittlichen Kostenwachstum nach Artikel 55a Absatz 6 KVG die Erteilung von Zulassungen an
-Ärztinnen und Ärzten des betroffenen Fachgebiets sistieren.
+b) * in medizinischen Fachgebieten mit einem überdurchschnittlichen Kostenwachstum nach Artikel 55a Absatz 6 KVG die Erteilung von Zulassungen an
+Ärztinnen und Ärzten des betroffenen Fachgebiets sistieren;
+c) * im Fall eines überdurchschnittlichen Anstiegs der jährlichen Kosten für die
+Pflegeleistungen nach Artikel 55b KVG die Erteilung von Zulassungen an
+Leistungserbringerinnen und Leistungserbringer nach Artikel 35 Absatz 2 Litera dbis KVG sistieren.
 3
 Vor der Festlegung der Höchstzahlen hört die Regierung die Verbände der Leistungserbringer, der Versicherer und der Versicherten sowie die betroffenen Gemeinden und Gesundheitsversorgungsregionen an.
 Art. 19f *
@@ -408,37 +406,37 @@ Sie kann die Höchstzahlen für Ärztinnen und Ärzte nach Koordination mit den
 betroffenen Kantonen kantonsübergreifend festlegen.
 4
 Sie legt den bei der Festlegung der Höchstzahlen zu berücksichtigenden Gewichtungsfaktor gemäss Artikel 5 Absatz 2 der Verordnung über die Festlegung der
-Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich 1) pro medizinisches
+Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich 8) pro medizinisches
 Fachgebiet und Gesundheitsversorgungsregion fest.
 
 4. Schluss- und Übergangsbestimmungen *
 Art. 20 *
 
+6)
+7)
+8)
+
 …
 
+SR 832.10
+SR 832.107
+SR 832.107
+
+9
+
+542.100
 Art. 21
 Aufhebung von Erlassen
 1
-Das Gesetz über die Krankenversicherung vom 26. September 19932) wird aufgehoben.
+Das Gesetz über die Krankenversicherung vom 26. September 19939) wird aufgehoben.
 Art. 21a *
 
-Änderung von Erlassen3)
+Änderung von Erlassen10)
 
 Art. 22 *
 
 …
 
-1)
-2)
-3)
-
-SR 832.107
-AGS 1993, 2860
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-9
-
-542.100
 Art. 22a *
 Anwendung bisherigen Rechts
 1
@@ -450,13 +448,17 @@ Art. 23
 Inkrafttreten
 1
 Das Gesetz wird nach der Annahme durch das Volk und der Genehmigung durch
-den Bund von der Regierung in Kraft gesetzt3).
+den Bund von der Regierung in Kraft gesetzt11).
 
-3)
+9)
+
+AGS 1993, 2860
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+11)
+Mit RB vom 5. Dezember 1995 auf den 1. Januar 1996 in Kraft gesetzt.
+10)
 
 10
-
-Mit RB vom 5. Dezember 1995 auf den 1. Januar 1996 in Kraft gesetzt.
 
 542.100
 
@@ -515,6 +517,10 @@ Beschluss
 13.06.2023
 13.06.2023
 13.06.2023
+14.02.2024
+14.02.2024
+14.02.2024
+14.02.2024
 
 Inkrafttreten
 01.01.1996
@@ -570,6 +576,10 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
 Erlass
@@ -625,6 +635,10 @@ Art. 19c
 Art. 19d
 Art. 19e
 Art. 19f
+Art. 19e
+Art. 19e Abs. 1
+Art. 19e Abs. 2, b)
+Art. 19e Abs. 2, c)
 
 Änderung
 Erstfassung
@@ -680,6 +694,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2006, 3318
@@ -688,6 +706,10 @@ AGS Fundstelle
 2023-035
 2023-035
 2023-035
+2024-019
+2024-019
+2024-019
+2024-019
 
 11
 
@@ -741,6 +763,10 @@ Titel 3a.
 Art. 19c
 Art. 19d
 Art. 19e
+Art. 19e
+Art. 19e Abs. 1
+Art. 19e Abs. 2, b)
+Art. 19e Abs. 2, c)
 Art. 19f
 Titel 4.
 Art. 20
@@ -798,6 +824,10 @@ Beschluss
 13.06.2023
 13.06.2023
 13.06.2023
+14.02.2024
+14.02.2024
+14.02.2024
+14.02.2024
 13.06.2023
 27.08.2009
 28.08.2013
@@ -853,6 +883,10 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 01.01.2024
 01.04.2010
 01.01.2014
@@ -908,6 +942,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -922,5 +960,9 @@ AGS Fundstelle
 2023-035
 2023-035
 2023-035
+2024-019
+2024-019
+2024-019
+2024-019
 2023-035
 -
