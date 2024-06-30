@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2910/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/3629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 20.01.2009 (Stand 01.01.2021)
+Vom 20.01.2009 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -156,7 +156,7 @@ beschliesst:
 
 <sup>4</sup> Die Einschränkung beziehungsweise der Entzug kann vorübergehend oder dauernd sowie für die ganze oder für einen Teil der Berufstätigkeit verfügt werden.
 
-<sup>5</sup> Die Kosten von Abklärungen und Expertisen in einem Verfahren gemäss dieser Bestimmung können den Betroffenen auferlegt werden.
+<sup>5</sup> … \*
 
 ###### § 11 Erlöschen der Bewilligung
 
@@ -664,11 +664,7 @@ beschliesst:
 - b) die Benützung von Räumen und Einrichtungen untersagen sowie Betriebe schliessen,
 - c) unzulässige Bekanntmachungen verbieten und beseitigen sowie hierzu verwendete Mittel beschlagnahmen.
 
-###### § 50 Kosten
-
-<sup>1</sup> Bei der Anordnung von Verwaltungs- und Disziplinarmassnahmen können der Adressatin oder dem Adressaten der Verfügung auch im erstinstanzlichen Verfahren Kosten, bestehend aus einer Gebühr und den Auslagen, auferlegt werden.
-
-<sup>2</sup> Die Gebühr beträgt Fr. 50.– bis Fr. 5'000.–, bei ausserordentlich hohem Aufwand bis Fr. 50'000.–.
+###### § 50 \* …
 
 ###### § 51 Informationspflicht anderer Behörden
 
@@ -700,7 +696,7 @@ beschliesst:
 <sup>1</sup> Mit Busse bis Fr. 10'000.– wird bestraft, wer vorsätzlich oder fahrlässig Widerhandlungen begeht gegen das
 
 - a) Verkaufsverbot von Tabakwaren gemäss § 37 Abs. 1 und 2,
-- b) Abgabeverbot von Tabakwaren und alkoholischen Getränken gemäss § 37 Abs. 4.
+- b) \* Abgabeverbot von Tabakwaren und alkoholischen Getränken gemäss § 37 Abs. 4.
 
 <sup>2</sup> Der Gemeinderat kann Bussen bis zu Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Bestimmungen der Gemeindegesetzgebung.
 
@@ -814,12 +810,16 @@ Schmid
 | 30.06.2020 | 01.01.2021 | § 39a | eingefügt | 2020/15-05 |
 | 30.06.2020 | 01.01.2021 | § 40 Abs. 2<sup>bis</sup> | eingefügt | 2020/15-05 |
 | 30.06.2020 | 01.01.2021 | § 40 Abs. 2<sup>ter</sup> | eingefügt | 2020/15-05 |
+| 19.09.2023 | 01.07.2024 | § 10 Abs. 5 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 50 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 54 Abs. 1, lit. b) | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.01.2009 | 01.01.2010 | Erstfassung | 2009 S. 194 |
+| § 10 Abs. 5 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 21 Abs. 2, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 28a | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-05 |
 | § 29 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
@@ -852,6 +852,8 @@ Schmid
 | § 40h | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
 | § 40i | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
 | § 48 Abs. 2 | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 50 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 54 Abs. 1, lit. b) | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 56b | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
 | § 56a | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
 
