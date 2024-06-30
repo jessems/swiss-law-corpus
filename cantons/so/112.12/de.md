@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.12"
 title: "Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/112.12/versions/5308/show_as_json"
+version: "2024-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/112.12/versions/5443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15065"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht
 
 (Bürgerrechtsverordnung)
 
-Vom 04.12.2006 (Stand 01.01.2024)
+Vom 04.12.2006 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>2</sup> Ausländische Staatsangehörige müssen überdies vorlegen:
 
-- a) Zivilstandsdokumente im Original (Geburtsurkunde, gegebenenfalls Eheurkunde, Todesurkunde, Scheidungsurteil mit Rechtskraftbescheinigung), nicht älter als 6 Monate, sowie sofern vorhanden, das ausländische Familienbüchlein; sind die Dokumente nicht in einer schweizerischen Amtssprache (deutsch, französisch, italienisch) ausgestellt, sind sie mit einer beglaubigten Übersetzung zu versehen;
+- a)\* Bestätigung über den registrierten Personenstand für ausländische Staatsangehörige und Staatenlose (für Einzelpersonen), Familienausweis (für Ehegatten) oder Partnerschaftsausweis (für eingetragene Partnerschaften), jeweils nicht älter als 6 Monate sowie eine Kopie des Ausländerausweises;
 - b)\* einen Lebenslauf;
 - c) Bestätigung über den Besuch eines staatsbürgerlichen Unterrichtes oder eines Neubürgerkurses;
 - d)\* sofern die Gesuchsteller anerkannte Flüchtlinge sind: den Asylentscheid der zuständigen Bundesbehörde und den Reiseausweis;
@@ -187,6 +187,7 @@ GS 101, 233
 | 10.01.2023 | 01.01.2024 | Titel 3.2. | eingefügt | GS 2023, 1 |
 | 10.01.2023 | 01.01.2024 | § 12<sup>bis</sup> | eingefügt | GS 2023, 1 |
 | 10.01.2023 | 01.01.2024 | Titel 3.3. | eingefügt | GS 2023, 1 |
+| 27.02.2024 | 01.07.2024 | § 5 Abs. 2, a) | geändert | GS 2024, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -202,6 +203,7 @@ GS 101, 233
 | § 2 Abs. 6 | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
 | § 5 Abs. 1, b) | 10.01.2023 | 01.01.2024 | geändert | GS 2023, 1 |
 | § 5 Abs. 1, c) | 10.01.2023 | 01.01.2024 | geändert | GS 2023, 1 |
+| § 5 Abs. 2, a) | 27.02.2024 | 01.07.2024 | geändert | GS 2024, 2 |
 | § 5 Abs. 2, b) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
 | § 5 Abs. 2, d) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
 | § 5 Abs. 2, e) | 23.10.2017 | 01.01.2018 | eingefügt | GS 2017, 48 |
