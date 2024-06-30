@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/243921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ format: "pdf"
 
 Verordnung
 zum Bundesgesetz über die direkte Bundessteuer
-Vom 7. Dezember 1994 (Stand 1. Januar 2013)
+Vom 7. Dezember 1994 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG) vom
-14. Dezember 1990 1) sowie gestützt auf § 2 des Dekretes über die durch den Staat
-zu beziehenden Gebühren vom 23. November 1977 2), *
+14. Dezember 1990 1), *
 beschliesst:
 
 1. Behörden
@@ -29,6 +28,7 @@ Das Kantonale Steueramt versieht alle Obliegenheiten der kantonalen Verwaltung
 für die direkte Bundessteuer im Sinne des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 (DBG).
 § 2
 Vollzug des Bundesgesetzes über die direkte Bundessteuer
+1
 Der Vollzug des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember
 1990 wird den folgenden Organen übertragen:
 a)
@@ -40,16 +40,12 @@ d)
 dem Verwaltungsgericht;
 e)
 den Gemeinderäten.
-1
 
 1)
-2)
 
 SR 642.11
-SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 14 S. 721
 
 1
 
@@ -65,24 +61,22 @@ Aufwendungen im Sinne von Art. 218 Abs. 5 DBG werden von den für die Steuerperi
 rechtskräftige Veranlagungen werden zu Gunsten der steuerpflichtigen Person revidiert.
 § 3
 Veranlagung der natürlichen Personen
+1
 Die natürlichen Personen werden von den Steuerkommissionen der Gemeinden
 veranlagt.
-1
-
 § 4
 Veranlagung der juristischen Personen
 1
-Die juristischen Personen, die Anlagefonds und die ausländischen Personengesamtheiten ohne juristische Persönlichkeit werden vom Kantonalen Steueramt
-veranlagt.
+Die juristischen Personen, die Anlagefonds und die ausländischen Personengesamtheiten ohne juristische Persönlichkeit werden vom Kantonalen Steueramt veranlagt.
 § 5
 Einspracheverfahren
+1
 Die Zustimmung des Einsprechers oder der Einsprecherin und der übrigen Antragsteller gemäss Art. 132 Abs. 2 DBG hat schriftlich zu erfolgen.
 2
 Die Einsprache ist zusammen mit den Zustimmungserklärungen von der Veranlagungsbehörde an das Spezialverwaltungsgericht weiterzuleiten. *
 3
 Die Veranlagungsbehörde hat die Einsprache in eine Kontrolle einzutragen und
 den Eingang dem Kantonalen Steueramt zu melden.
-1
 
 3. Beschwerdeverfahren
 § 6
@@ -91,10 +85,9 @@ Spezialverwaltungsgericht als untere Beschwerdeinstanz *
 Das Spezialverwaltungsgericht ist untere kantonale Beschwerdeinstanz. *
 § 7*
 Verwaltungsgericht als obere kantonale Beschwerdeinstanz
+1
 Beschwerdeentscheide des Spezialverwaltungsgerichts können an das kantonale
 Verwaltungsgericht weitergezogen werden. *
-
-1
 
 2
 
@@ -107,7 +100,7 @@ keine Bestimmungen enthält, gelten für das Verfahren die Bestimmungen des kant
 § 9
 Kosten
 1
-Die Kosten des Verfahrens vor dem Spezialverwaltungsgericht und dem Verwaltungsgericht bestimmen sich nach dem Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987 1). *
+Die Kosten des Verfahrens vor dem Spezialverwaltungsgericht und dem Verwaltungsgericht bestimmen sich nach dem Gebührendekret (GebührD) vom 19. September 2023 2). *
 
 4. Quellensteuer
 § 10
@@ -116,10 +109,9 @@ Verfahren
 Das Veranlagungs- und Rechtsmittelverfahren richtet sich nach den für die kantonalrechtlichen Quellensteuern massgebenden Verfahrensvorschriften.
 § 11
 Abrechnung
+1
 Das Kantonale Steueramt erstellt die Abrechnung über die an der Quelle erhobene
 direkte Bundessteuer.
-
-1
 
 5. Eröffnung der Veranlagung
 § 12
@@ -134,90 +126,72 @@ Bezugsbehörde
 Die direkte Bundessteuer wird vom Kantonalen Steueramt bezogen.
 § 14
 Steuerbezug
-Die Steuern der natürlichen und juristischen Personen werden jährlich bezogen.
-
 1
-
-1)
-
-SAR 221.150
-
-3
-
-621.111
+Die Steuern der natürlichen und juristischen Personen werden jährlich bezogen.
 § 15
 Fälligkeit
 1
 Das Kantonale Steueramt gibt die allgemeinen Fälligkeits- und Zahlungstermine
 durch Publikation im Amtsblatt und in aargauischen Tageszeitungen bekannt.
+2)
+
+SAR 662.110
+
+3
+
+621.111
 § 16
 Einzahlungsstellen
 1
 Kantonale Einzahlungsstellen sind sämtliche Poststellen.
 § 17
 Vertretung in der Eidgenössischen Erlasskommission
-Das Kantonale Steueramt bezeichnet den Vertreter oder die Vertreterin des Kantons in der Eidgenössischen Erlasskommission von Fall zu Fall.
-
 1
-
+Das Kantonale Steueramt bezeichnet den Vertreter oder die Vertreterin des
+Kantons in der Eidgenössischen Erlasskommission von Fall zu Fall.
 § 18
 Kantonale Erlassbehörde
-Für die Behandlung von Erlassgesuchen für Steuern bis zu der vom Eidgenössischen Finanzdepartement festgelegten Höhe ist das Kantonale Steueramt
-zuständig.
-
 1
-
+Für die Behandlung von Erlassgesuchen für Steuern bis zu der vom Eidgenössischen Finanzdepartement festgelegten Höhe ist das Kantonale Steueramt zuständig.
 § 18a * Beschwerdeverfahren
+1
 Soweit das Bundesrecht keine abweichenden Vorschriften kennt, richtet sich der
 Rechtsschutz gegen Entscheide des Kantonalen Steueramts nach den gleichen Bestimmungen wie für Erlassentscheide betreffend Kantons- und Gemeindesteuern
-(§ 231 Abs. 2–4 des Steuergesetzes vom 15. Dezember 1998 1)).
-
-1
-
+(§ 231 Abs. 2–4 des Steuergesetzes vom 15. Dezember 1998 3)).
 § 19
 Löschung im Handelsregister (Art. 171 DBG)
+1
 Das Handelsregisteramt gibt dem Kantonalen Steueramt von jeder Anmeldung der
 Löschung einer juristischen Person Kenntnis.
-
-1
-
 § 20
 Eintrag im Grundbuch (Art. 172 DBG)
+1
 Dem Kantonalen Steueramt sind der öffentlich beurkundete Kaufvertrag und eine
 Berechnung des steuerbaren Gewinnes einzureichen.
 2
-Im Ausland ansässige natürliche oder juristische Personen, die nicht ausschliesslich nach Art. 4 Abs. 1 Bst. c oder Art. 51 Abs. 1 Bst. c DBG steuerpflichtig sind,
-haben dafür eine Bescheinigung der zuständigen schweizerischen Veranlagungsbehörde beizubringen.
+Im Ausland ansässige natürliche oder juristische Personen, die nicht ausschliesslich
+nach Art. 4 Abs. 1 Bst. c oder Art. 51 Abs. 1 Bst. c DBG steuerpflichtig sind, haben
+dafür eine Bescheinigung der zuständigen schweizerischen Veranlagungsbehörde
+beizubringen.
 3
 Die freiwillige Sicherstellung hat in einer gemäss Art. 169 Abs. 2 DBG vorgesehenen Form zu erfolgen.
+§ 20a * …
+§ 21
+Haftungsverfügungen
 1
+Haftungsverfügungen sind von der für die Veranlagung zuständigen Behörde zu erlassen.
 
-1)
+3)
 
 4
 
 SAR 651.100
 
 621.111
-§ 20a * Gebühren
-1
-Für die Behandlung von Gesuchen um Zustimmung zum Eintrag im Grundbuch
-nach Art. 172 DBG erhebt das Kantonale Steueramt, je nach Aufwand, Gebühren
-zwischen Fr. 50.– und Fr. 200.–.
-2
-Rechtskräftige Verfügungen über Gebühren sind vollstreckbaren gerichtlichen
-Urteilen im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung
-und Konkurs (SchKG) vom 11. April 1889 1) gleichgestellt.
-§ 21
-Haftungsverfügungen
-1
-Haftungsverfügungen sind von der für die Veranlagung zuständigen Behörde zu
-erlassen.
 § 22
 Amtshilfe
 1
-Alle Behörden, denen bekannt wird, dass Steuerpflichtige wegziehen oder dass
-eine Gefährdung der Forderung besteht, haben dies unverzüglich dem Kantonalen
+Alle Behörden, denen bekannt wird, dass Steuerpflichtige wegziehen oder dass eine Gefährdung der Forderung besteht, haben dies unverzüglich dem Kantonalen
 Steueramt anzuzeigen.
 2
 Die Fremdenpolizeiorgane haben vor Herausgabe der Ausweisschriften an Ausländer und Ausländerinnen festzustellen, ob die Bezahlung der direkten Bundessteuer
@@ -240,32 +214,22 @@ Verfahrenspflichten und Steuerhinterziehung
 Zur Verfolgung von Steuerhinterziehungen und von Verletzungen von Verfahrenspflichten ist das Kantonale Steueramt zuständig.
 § 25
 Steuervergehen
+1
 Für die Verfolgung von Steuervergehen (Art. 186 und 187 DBG) sind die kantonalen Strafbehörden zuständig. *
 
+9. Schlussbestimmungen und Inkrafttreten
+§ 26 *
+
+…
+
+§ 27
+Inkrafttreten
 1
-
-1)
-
-SR 281.1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt am 1. Januar 1995 in Kraft. Sie gilt ab Steuerjahr 1995.
 
 5
 
 621.111
-9. Schlussbestimmungen und Inkrafttreten
-§ 26
-Bisheriges Recht
-1
-Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983 1) wird aufgehoben.
-2
-Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983 bleibt anwendbar, soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung der direkten Bundessteuer
-vom 9. Dezember 1940 mit seitherigen Änderungen anwendbar bleiben.
-§ 27
-Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt am
-1. Januar 1995 in Kraft. Sie gilt ab Steuerjahr 1995.
-
-1
-
 Aarau, den 7. Dezember 1994
 
 Regierungsrat Aargau
@@ -274,16 +238,13 @@ PFISTERER
 Staatsschreiber
 GUT
 
-1)
-
 6
-
-AGS Bd. 11 S. 89
 
 621.111
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+07.12.1994
 18.11.1998
 18.11.1998
 28.06.2000
@@ -296,8 +257,13 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.01.1995
 01.01.1999
 01.01.1999
 01.01.2001
@@ -310,8 +276,13 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 Ingress
 § 20a
 § 2a
@@ -324,8 +295,13 @@ Ingress
 § 6 Abs. 1
 § 7 Abs. 1
 § 9 Abs. 1
+Ingress
+§ 9 Abs. 1
+§ 20a
+§ 26
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 eingefügt
@@ -338,20 +314,29 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
-AGS 1998 S.315
-AGS 1998 S. 315
-AGS 2000 S.157
-AGS 2008 S. 467
-AGS2008 S. 515
-AGS 2010/5-12
-AGS 2012/5-9
-AGS 2012/5-9
-AGS 2012/5-9
-AGS 2012/5-9
-AGS 2012/5-9
-AGS 2012/5-9
+Bd. 14 S. 721
+1998 S.315
+1998 S. 315
+2000 S.157
+2008 S. 467
+2008 S. 515
+2010/5-12
+2012/5-09
+2012/5-09
+2012/5-09
+2012/5-09
+2012/5-09
+2012/5-09
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
 
 7
 
@@ -359,6 +344,8 @@ AGS 2012/5-9
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 Ingress
 § 2 Abs. 1, lit. c)
 § 2a
@@ -368,14 +355,19 @@ Ingress
 §7
 § 7 Abs. 1
 § 9 Abs. 1
+§ 9 Abs. 1
 § 18a
 § 20a
+§ 20a
 § 25 Abs. 1
+§ 26
 
 8
 
 Beschluss
+07.12.1994
 18.11.1998
+13.03.2024
 27.06.2012
 28.06.2000
 27.06.2012
@@ -384,12 +376,17 @@ Beschluss
 21.05.2008
 27.06.2012
 27.06.2012
+13.03.2024
 12.11.2008
 18.11.1998
+13.03.2024
 23.06.2010
+13.03.2024
 
 Inkrafttreten
+01.01.1995
 01.01.1999
+01.07.2024
 01.01.2013
 01.01.2001
 01.01.2013
@@ -398,11 +395,16 @@ Inkrafttreten
 01.01.2009
 01.01.2013
 01.01.2013
+01.07.2024
 01.01.2009
 01.01.1999
+01.07.2024
 01.01.2011
+01.07.2024
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -412,20 +414,28 @@ geändert
 totalrevidiert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
 
 AGS Fundstelle
-AGS 1998 S.315
-AGS 2012/5-9
-AGS 2000 S.157
-AGS 2012/5-9
-AGS 2012/5-9
-AGS 2012/5-9
-AGS 2008 S. 467
-AGS 2012/5-9
-AGS 2012/5-9
-AGS2008 S. 515
-AGS 1998 S. 315
-AGS 2010/5-12
+Bd. 14 S. 721
+1998 S.315
+2024/04-03
+2012/5-09
+2000 S.157
+2012/5-09
+2012/5-09
+2012/5-09
+2008 S. 467
+2012/5-09
+2012/5-09
+2024/04-03
+2008 S. 515
+1998 S. 315
+2024/04-03
+2010/5-12
+2024/04-03
