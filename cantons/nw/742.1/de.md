@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2023-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.1/versions/1157/show_as_json"
+version: "2024-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.1/versions/1284/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung \*
 
 (Krankenversicherungsgesetz, kKVG)
 
-vom 25.10.2006 (Stand 01.07.2023)
+vom 25.10.2006 (Stand 01.07.2024)
 
 Der Landrat von Nidwalden,
 
@@ -63,6 +63,7 @@ beschliesst:
 - 5a. \* den Entscheid über den Zulassungsstopp aufgrund einer Kostensteigerung (Art. 55a Abs. 6 KVG);
 - 6. \* die Bezeichnung der Revisionsstelle (Art. 64a Abs. 3 KVG);
 - 7. \* die Festlegung der Meldetermine für den Datenaustausch mit den Versicherern in der Prämienverbilligung gemäss Art. 106b Abs. 3 KVV[^6].
+- 8. \* den Entscheid über den Zulassungsstopp gemäss Art. 55a Abs. 6 und Art. 55b KVG.
 
 ###### Art. 6 Direktion
 
@@ -596,6 +597,7 @@ A 2006, 1761; A 2007, 5
 | 29.03.2023 | 01.07.2023 | Art. 5 Abs. 1, 5a. | eingefügt | 2023-022 |
 | 29.03.2023 | 01.07.2023 | Titel 3.3 | eingefügt | 2023-022 |
 | 29.03.2023 | 01.07.2023 | Art. 9b | eingefügt | 2023-022 |
+| 24.04.2024 | 01.07.2024 | Art. 5 Abs. 1, 8. | eingefügt | 2024-018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -611,6 +613,7 @@ A 2006, 1761; A 2007, 5
 | Art. 5 Abs. 1, 5a. | 29.03.2023 | 01.07.2023 | eingefügt | 2023-022 |
 | Art. 5 Abs. 1, 6. | 27.06.2012 | 01.01.2012 | geändert | A 2012, 1047, 1602 |
 | Art. 5 Abs. 1, 7. | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
+| Art. 5 Abs. 1, 8. | 24.04.2024 | 01.07.2024 | eingefügt | 2024-018 |
 | Art. 6a | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
 | Art. 7 Abs. 1, 3. | 13.12.2017 | 01.01.2019 | geändert | A 2017, 2183; 2018, 584 |
 | Art. 7 Abs. 1, 3a. | 27.06.2012 | 01.01.2012 | eingefügt | A 2012, 1047, 1602 |
