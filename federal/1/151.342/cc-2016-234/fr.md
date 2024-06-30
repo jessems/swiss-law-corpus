@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/234"
 title: "Ordonnance du DETEC du 23 mars 2016 concernant les exigences techniques sur les aménagements visant à assurer l'accès des personnes handicapées aux transports publics (OETHand)"
 short: "OETHand"
 lang: "fr"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/234/20201101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-234-20201101-fr-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/234/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-234-20240701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DETEC<br>concernant les exigences techniques sur les aménagements
 
 (OETHand)
 
-du 23 mars 2016 (État le 1<sup>er</sup> novembre 2020)
+du 23 mars 2016 (État le 1<sup>er</sup> juillet 2024)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et <br>de la communication (DETEC),
 
@@ -46,20 +46,20 @@ La présente ordonnance réglemente les exigences techniques sur les aménagemen
 
 <sup>1</sup> La norme SN 521 500/SIA 500 «Constructions sans obstacles», édition de 2009[^5], est déterminante pour les exigences générales auxquelles doivent satisfaire les constructions et les installations.
 
-<sup>2</sup> Le règlement (UE) n<sup>o</sup> 1300/2014[^6] est déterminant pour les exigences générales auxquelles doivent satisfaire les véhicules en ce qui concerne les besoins des personnes handicapées. Une évaluation de la conformité établie par un organisme d’évaluation de la conformité n’est requise que pour les véhicules circulant sur les tronçons interopérables visés à l’art. 15*a*, al. 1, let. a, OCF[^7]. Pour les autres véhicules, le requérant peut en démontrer la conformité moyennant une déclaration de conformité.[^8]
+<sup>2</sup> Le règlement (UE) n<sup>o</sup> 1300/2014[^6] est déterminant pour les exigences générales auxquelles doivent satisfaire les véhicules en ce qui concerne les besoins des personnes handicapées.[^7] Une évaluation de la conformité établie par un organisme d’évaluation de la conformité n’est requise que pour les véhicules circulant sur les tronçons interopérables visés à l’art. 15*a*, al. 1, let. a, OCF[^8]. Pour les autres véhicules, le requérant peut en démontrer la conformité moyennant une déclaration de conformité.[^9]
 
 <sup>3</sup>
 
 Les exigences concernant le transport par voie ferrée, par tramways et par bateau qui s’écartent de cette norme ou qui vont au-delà de celle-ci sont fixées de manière exhaustive dans les actes suivants:
 
-- a. dispositions d’exécution du 15 décembre 1983 de l’ordonnance sur les chemins de fer[^9];
-- b. art. 6, al. 2, de l’ordonnance du 14 mars 1994 sur la construction des bateaux[^10].
+- a. dispositions d’exécution du 15 décembre 1983 de l’ordonnance sur les chemins de fer[^10];
+- b. art. 6, al. 2, de l’ordonnance du 14 mars 1994 sur la construction des bateaux[^11].
 
 ###### Art. 3 Places de parc pour les handicapés moteurs
 
 <sup>1</sup>
 
-Si des places de parc sont disponibles aux points d’arrêt pour les voitures de tourisme, des places de parc pour handicapés moteurs doivent être aménagées conformément à l’art. 65, al. 5, de l’ordonnance du 5 septembre 1979 sur les règles de la signalisation routière[^11]. Le nombre des places de parcs pour les handicapés moteurs est:
+Si des places de parc sont disponibles aux points d’arrêt pour les voitures de tourisme, des places de parc pour handicapés moteurs doivent être aménagées conformément à l’art. 65, al. 5, de l’ordonnance du 5 septembre 1979 sur les règles de la signalisation routière[^12]. Le nombre des places de parcs pour les handicapés moteurs est:
 
 - a. de 1 place pour les parcs de 50 places et moins pour voitures de tourisme;
 - b. de 2 places pour les parcs de 51 à 150 places pour voitures de tourisme;
@@ -69,9 +69,9 @@ Si des places de parc sont disponibles aux points d’arrêt pour les voitures d
 
 <sup>2</sup> Les places de parc destinées aux handicapés moteurs doivent être situées à proximité de l’accès principal au point d’arrêt.
 
-###### Art. 4[^12] Contraste, propriétés antidérapantes et caractéristiques optiques
+###### Art. 4[^13] Contraste, propriétés antidérapantes et caractéristiques optiques
 
-<sup>1</sup> Les exigences matérielles quant au contraste sont régies par la norme SN EN 16584‑1:2017[^13].
+<sup>1</sup> Les exigences matérielles quant au contraste sont régies par la norme SN EN 16584‑1:2017[^14].
 
 <sup>2</sup> Les exigences quant aux propriétés antidérapantes et aux caractéristiques optiques sont régies par la norme SN EN 16584-3:2017.
 
@@ -79,7 +79,7 @@ Si des places de parc sont disponibles aux points d’arrêt pour les voitures d
 
 <sup>1</sup> Les informations acoustiques doivent être facilement compréhensibles pour les personnes malentendantes; il faut notamment veiller à garantir une sonorisation appropriée des espaces destinés aux voyageurs. Si nécessaire, elles doivent être répétées ou pouvoir l’être sur appel.
 
-<sup>2</sup> Les systèmes d’information et de communication pour les clients et les systèmes d’appel d’urgence doivent être détectables, reconnaissables et utilisables par les personnes malentendantes et les personnes malvoyantes. Les exigences matérielles quant à l’information et la communication pour les clients et aux systèmes d’appel d’urgence sont régies par la norme SN EN 16584-2:2017[^14].[^15]
+<sup>2</sup> Les systèmes d’information et de communication pour les clients et les systèmes d’appel d’urgence doivent être détectables, reconnaissables et utilisables par les personnes malentendantes et les personnes malvoyantes. Les exigences matérielles quant à l’information et la communication pour les clients et aux systèmes d’appel d’urgence sont régies par la norme SN EN 16584-2:2017[^15].[^16]
 
 <sup>3</sup> Les solutions de rechange en matière d’information et de communication pour les clients ainsi qu’en matière de systèmes d’appel d’urgence doivent être utilisables notamment par l’intermédiaire de petits appareils en vente dans le commerce tels que les téléphones portables.
 
@@ -97,7 +97,7 @@ Si des places de parc sont disponibles aux points d’arrêt pour les voitures d
 
 <sup>1</sup> Aux principaux points d’arrêt et aux points d’arrêt importants pour les correspondances, il convient de poser sur les mains courantes, aux endroits appropriés pour l’orientation, des informations écrites en relief et si possible aussi en braille concernant le numéro des voies, les secteurs des quais et, au besoin, d’autres localisations importantes telles que les sorties de gare.
 
-<sup>2</sup> Aux principaux points d’arrêt et aux points d’arrêts où les correspondances sont complexes, il convient de poser un système tactile de guidage conforme à la norme SN 640 852 «Marquages tactilo-visuels pour piétons aveugles et malvoyants» de l’Union des professionnels suisses de la route (UPSR), édition de mai 2005[^16] et de marquer un point de rencontre.
+<sup>2</sup> Aux principaux points d’arrêt et aux points d’arrêts où les correspondances sont complexes, il convient de poser un système tactile de guidage conforme à la norme SN 640 852 «Marquages tactilo-visuels pour piétons aveugles et malvoyants» de l’Union des professionnels suisses de la route (UPSR), édition de mai 2005[^17] et de marquer un point de rencontre.
 
 <sup>3</sup> Les présentoirs d’informations et les autres éléments saillants dans les zones destinées aux clients doivent être pourvus d’éléments appropriés pour les aveugles (par ex. socle ou barre métallique). Au besoin, les grandes surfaces vitrées doivent être pourvues d’un marquage conforme aux besoins des personnes malvoyantes.
 
@@ -117,9 +117,9 @@ Si c’est possible du point de vue de l’exploitation, les accès utilisables 
 
 ###### Art. 9 Boutons-poussoirs d’ouverture des portes des véhicules et de demande d’arrêt, avertissements sonores des portes extérieures
 
-<sup>1</sup> Les exigences auxquelles doivent satisfaire les boutons-poussoirs d’ouverture des portes des véhicules sont régies par la norme SN EN 16584‑2:2017[^17]. Une évaluation de la conformité établie par un organisme d’évaluation de la conformité n’est requise que pour les véhicules circulant sur les tronçons interopérables. Pour les autres véhicules soumis à autorisation, le requérant peut en démontrer la conformité moyennant une déclaration de conformité.[^18]
+<sup>1</sup> Les exigences auxquelles doivent satisfaire les boutons-poussoirs d’ouverture des portes des véhicules sont régies par la norme SN EN 16584‑2:2017[^18]. Une évaluation de la conformité établie par un organisme d’évaluation de la conformité n’est requise que pour les véhicules circulant sur les tronçons interopérables. Pour les autres véhicules soumis à autorisation, le requérant peut en démontrer la conformité moyennant une déclaration de conformité.[^19]
 
-<sup>2</sup> En cas de besoin, les boutons-poussoirs de demande d’arrêt doivent indiquer le souhait d’arrêt au personnel roulant et le confirmer par un signal optique et acoustique dans l’espace destiné aux voyageurs. Aux places pour chaises roulantes dans les véhicules autres que ceux du trafic ferroviaire, les dispositifs de demande d’aide visés dans le règlement (UE) n<sup>o</sup> 1300/2014[^19] peuvent être remplacés par un bouton-poussoir de demande d’arrêt.[^20]
+<sup>2</sup> En cas de besoin, les boutons-poussoirs de demande d’arrêt doivent indiquer le souhait d’arrêt au personnel roulant et le confirmer par un signal optique et acoustique dans l’espace destiné aux voyageurs. Aux places pour chaises roulantes dans les véhicules autres que ceux du trafic ferroviaire, les dispositifs de demande d’aide visés dans le règlement (UE) n<sup>o</sup> 1300/2014[^20] peuvent être remplacés par un bouton-poussoir de demande d’arrêt.[^21]
 
 <sup>3</sup> Si le personnel d’un véhicule circulant sur un tronçon non interopérable ne voit pas toutes les portes du véhicule à tous les arrêts, des signaux acoustiques discrets doivent permettre aux aveugles de trouver, lors du déblocage des portes, un nombre approprié de boutons-poussoirs situés sur les côtés extérieurs.
 
@@ -145,15 +145,15 @@ Si c’est possible du point de vue de l’exploitation, les accès utilisables 
 
 <sup>3</sup> Si les chaises roulantes munies de moteurs électriques amovibles ou si les scooters électriques pour personnes handicapées doivent pouvoir être emportés à bord du véhicule, la surface d’accès doit avoir une largeur d’au moins 200 cm.
 
-###### Art. 12[^21] Marquages au sol dans les transports par bus et trolleybus
+###### Art. 12[^22] Marquages au sol dans les transports par bus et trolleybus
 
-Aux points d’arrêt, des marques tactilo-visuelles d’au moins 90 cm de côté et distantes de 30 à 45 cm de la bordure du quai doivent être posées pour les personnes malvoyantes et les aveugles à la hauteur de la première porte du véhicule, conformément à la norme SN 640 852[^22].
+Aux points d’arrêt, des marques tactilo-visuelles d’au moins 90 cm de côté et distantes de 30 à 45 cm de la bordure du quai doivent être posées pour les personnes malvoyantes et les aveugles à la hauteur de la première porte du véhicule, conformément à la norme SN 640 852[^23].
 
 ###### Art. 13 Embarquement et débarquement des personnes en chaise roulante ou se servant d’un déambulateur
 
 Dans les transports par bus et trolleybus, l’embarquement et le débarquement doivent être garantis:
 
-- a.[^23] pour les personnes en chaise roulante ou se servant d’un déambulateur, entre le quai et la zone d’accès au compartiment passagers, par une différence de niveau et une largeur de l’espacement permettant l’accès de plain-pied conformément au ch. 2.3 de l’annexe au règlement (UE) n<sup>o</sup> 1300/2014[^24];
+- a.[^24] pour les personnes en chaise roulante ou se servant d’un déambulateur, entre le quai et la zone d’accès au compartiment passagers, par une différence de niveau et une largeur de l’espacement permettant l’accès de plain-pied conformément au ch. 2.3 de l’annexe au règlement (UE) n<sup>o</sup> 1300/2014[^25];
 - b. pour les personnes en chaise roulante, par une rampe mobile ou intégrée au véhicule, une plateforme élévatrice ou une autre solution technique.
 
 ###### Art. 14 Véhicules et équipements des véhicules
@@ -162,7 +162,7 @@ Dans les transports par bus et trolleybus, l’embarquement et le débarquement 
 
 <sup>2</sup>
 
-Les véhicules de toutes les classes doivent répondre aux exigences définies à l’annexe 8 du règlement n<sup>o</sup> 107 de la Commission économique pour l’Europe des Nations Unies (UNECE)[^25]. Les divergences suivantes sont réservées (les chiffres de l’annexe 8 sont entre parenthèses):[^26]
+Les véhicules de toutes les classes doivent répondre aux exigences définies à l’annexe 8 du règlement n<sup>o</sup> 107 de la Commission économique pour l’Europe des Nations Unies (UNECE)[^26]. Les divergences suivantes sont réservées (les chiffres de l’annexe 8 sont entre parenthèses):[^27]
 
 - a. les rampes pour chaises roulantes, mobiles ou intégrées au véhicule, peuvent avoir une pente allant jusqu’à 18 % si le personnel de l’entreprise offre son aide lors de l’embarquement ou du débarquement (3.11.4.1.3);
 - b. les sièges pour handicapés doivent également être utilisables par les personnes déficientes en raison de l’âge et doivent être signalés (3.2);
@@ -175,12 +175,13 @@ Les véhicules de toutes les classes doivent répondre aux exigences définies �
   - 5. la commande des portes est facultative (3.9);
 - d. dans les véhicules de la classe M3, un siège réservé aux personnes handicapées suffit (3.2);
 - e. la chaise roulante est assurée par une ceinture de sécurité fixée à l’aide d’un crochet à un endroit adéquat de la chaise roulante;
-- f.[^27] les véhicules de la classe M3 de plus de 12 m de long utilisés essentiellement dans le trafic d’agglomération ou dans le trafic grandes lignes en Suisse doivent disposer de deux emplacements prévus pour les chaises roulantes et du nombre de sièges réservés aux personnes handicapées conformément au ch. 7.7.8.5.3 de l’annexe 3 du règlement n° 107 de l’UNECE, mais dans tous les cas d’au moins deux sièges réservés aux personnes handicapées;
-- g. les boutons-poussoirs à l’intérieur des véhicules pour les personnes en chaise roulante doivent satisfaire à l’art. 9, al. 4 (3.9.1.2).
+- f.[^28] les véhicules de la classe M3 de plus de 12 m de long utilisés essentiellement dans le trafic d’agglomération ou dans le trafic grandes lignes en Suisse doivent disposer de deux emplacements prévus pour les chaises roulantes et du nombre de sièges réservés aux personnes handicapées conformément au ch. 7.7.8.5.3 de l’annexe 3 du règlement n° 107 de l’UNECE, mais dans tous les cas d’au moins deux sièges réservés aux personnes handicapées;
+- g. les boutons-poussoirs à l’intérieur des véhicules pour les personnes en chaise roulante doivent satisfaire à l’art. 9, al. 4 (3.9.1.2);
+- h.[^29] les pictogrammes relatifs aux personnes handicapées sont régis par l’art. 5, al. 2 (3.2.8, 3.6.6, 3.7.2, 3.7.4, 3.10.9); ils sont facultatifs à l’avant, côté passager (3.2.8, 3.6.6).
 
 <sup>3</sup> Les simples boutons-poussoirs de demande d’arrêt et les boutons-poussoirs à l’intérieur des véhicules sont régis par le ch. 7.7.9.1 de l’annexe 3 du règlement n<sup>o</sup> 107 de l’UNECE. De plus, les boutons-poussoirs de demande d’arrêt et les boutons-poussoirs doivent confirmer, au besoin, la demande d’arrêt par un signal acoustique dans l’espace destiné aux voyageurs.
 
-<sup>4</sup> Les toilettes dans les bus doivent être accessibles aux chaises roulantes et utilisables par les les personnes malvoyantes et les aveugles. Le respect des dimensions ainsi qu’un dispositif de demande d’aide conformément au règlement (UE) n<sup>o</sup> 1300/2014[^28] ne sont pas requis si l’aide à l’utilisation est garantie par le personnel de l’entreprise. Dans la mesure du possible, il faut garantir aux personnes en chaise roulante un accès frontal et latéral à la cuvette des toilettes.[^29]
+<sup>4</sup> Les toilettes dans les bus doivent être accessibles aux chaises roulantes et utilisables par les personnes malvoyantes et les aveugles. Le respect des dimensions ainsi qu’un dispositif de demande d’aide conformément au règlement (UE) n<sup>o</sup> 1300/2014[^30] ne sont pas requis si l’aide à l’utilisation est garantie par le personnel de l’entreprise. Dans la mesure du possible, il faut garantir aux personnes en chaise roulante un accès frontal et latéral à la cuvette des toilettes.[^31]
 
 ###### Art. 15 Contraste des portes dans les transports par bus et trolleybus
 
@@ -190,7 +191,7 @@ Les personnes malvoyantes doivent pouvoir reconnaître, sur le côté extérieur
 
 ###### Art. 16 Stations
 
-<sup>1</sup> Des places de stationnement doivent être aménagées pour les personnes handicapées près de l’accès principal aux stations de transport à câbles.[^30]
+<sup>1</sup> Des places de stationnement doivent être aménagées pour les personnes handicapées près de l’accès principal aux stations de transport à câbles.[^32]
 
 <sup>2</sup> La pente maximale des rampes non couvertes est de 10 %, celle des rampes chauffées ou couvertes de 12 %.
 
@@ -198,7 +199,7 @@ Les personnes malvoyantes doivent pouvoir reconnaître, sur le côté extérieur
 
 ###### Art. 17 Véhicules
 
-<sup>1</sup> Dans les transports à câbles, l’espace destiné aux voyageurs doit avoir une surface suffisante pour permettre aux chaises roulantes de manœuvrer. En application de la norme SN EN 13796-1:2017[^31], une aire de manœuvre de 1200 mm de diamètre est suffisante pour les cabines de dix places ou moins. Il n’est pas nécessaire de placer, à l’endroit prévu pour les chaises roulantes, un dispositif de demande d’aide conformément au règlement (UE) n<sup>o</sup> 1300/2014[^32].[^33]
+<sup>1</sup> Dans les transports à câbles, l’espace destiné aux voyageurs doit avoir une surface suffisante pour permettre aux chaises roulantes de manœuvrer. En application de la norme SN EN 13796-1:2017[^33], une aire de manœuvre de 1200 mm de diamètre est suffisante pour les cabines de dix places ou moins. Il n’est pas nécessaire de placer, à l’endroit prévu pour les chaises roulantes, un dispositif de demande d’aide conformément au règlement (UE) n<sup>o</sup> 1300/2014[^34].[^35]
 
 <sup>2</sup> Dans les funiculaires et les téléphériques à va-et-vient, la fermeture automatique des portes doit être annoncée optiquement et acoustiquement, de manière perceptible pour les personnes malvoyantes et les personnes malentendantes.
 
@@ -212,11 +213,11 @@ Dans les transports à câbles, l’embarquement et le débarquement des personn
   par une rampe intégrée au véhicule d’une inclinaison:
   - 1. de 18 % au maximum pour une différence de niveau de 50 mm au maximum,
   - 2. de 6 % au maximum pour une différence de niveau de plus de 50 mm;
-- b.[^34] par une différence de niveau et une largeur de l’espacement entre le quai et l’aire d’embarquement dans l’espace destiné aux voyageurs permettant l’accès de plain-pied conformément au ch. 2.3 de l’annexe au règlement (UE) n<sup>o</sup> 1300/2014[^35].
+- b.[^36] par une différence de niveau et une largeur de l’espacement entre le quai et l’aire d’embarquement dans l’espace destiné aux voyageurs permettant l’accès de plain-pied conformément au ch. 2.3 de l’annexe au règlement (UE) n<sup>o</sup> 1300/2014[^37].
 
 <sup>2</sup> Le personnel peut, à titre subsidiaire, aider à l’embarquement et au débarquement. Dans ce cas, l’accès pour les personnes en chaise roulante doit être garanti par une rampe mobile ou intégrée au véhicule, une plaque de transbordement ou une aide mobile. L’inclinaison de la rampe ou de la plaque de transbordement ne doit pas dépasser 18 %.
 
-###### Art. 19[^36] Information et communication pour les clients, <br>systèmes d’appel d’urgence
+###### Art. 19[^38] Information et communication pour les clients, <br>systèmes d’appel d’urgence
 
 <sup>1</sup> Dans les transports à câbles, l’art. 5 s’applique aux systèmes d’appel d’urgence.
 
@@ -230,7 +231,7 @@ L’Office fédéral des transports vérifie périodiquement si les exigences do
 
 ###### Art. 21 Abrogation d’un autre acte
 
-L’ordonnance du DETEC du 22 mai 2006 concernant les exigences techniques sur les aménagements visant à assurer l’accès des personnes handicapées aux transports publics[^37] est abrogée.
+L’ordonnance du DETEC du 22 mai 2006 concernant les exigences techniques sur les aménagements visant à assurer l’accès des personnes handicapées aux transports publics[^39] est abrogée.
 
 ###### Art. 22 Entrée en vigueur
 
@@ -241,35 +242,37 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2016.
 [^3]: RS 742.141.1
 [^4]: RS 151.3
 [^5]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch ou être consultée gratuitement auprès de l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen.
-[^6]: Règlement (UE) no 1300/2014 de la Commission du 18 novembre 2014 sur les spécifications techniques d’interopérabilité relatives à l’accessibilité du système ferroviaire de l’Union pour les personnes handicapées et les personnes à mobilité réduite, JO L 356 du 12.12.2014, p. 110; modifié par le règlement d’exécution (UE) 2019/772 de la Commission du 16.5.2019, JO L 139 I du 27.5.2019, p. 1.
-[^7]: RS 742.141.1
-[^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^9]: RS 742.141.11
-[^10]: RS 747.201.7
-[^11]: RS 741.21
-[^12]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^13]: La norme peut être obtenue à l’Association suisse de normalisation, Sulzerallee 70, 8404 Winterthour (www.snv.ch) ou consultée gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen.
-[^14]: Cf. note de bas de page relative à l’art. 4, al. 1
-[^15]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^16]: Cf. note de l’art. 2, al. 1
-[^17]: Cf. note de bas de page relative à l’art. 4, al. 1
-[^18]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^19]: Cf. note de bas de page relative à l’art. 2, al. 2
-[^20]: Nouvelle teneur de la phrase selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^21]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^22]: Cf. note de bas de page relative à l’art. 4, al. 1
-[^23]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^24]: Cf. note de bas de page relative à l’art. 2, al. 2
-[^25]: Règlement no 107 de l’UNECE du 7 mai 1998 sur les prescriptions uniformes relatives à l’homologation des véhicules des catégories M2 et M3 en ce qui concerne leurs caractéristiques générales de construction; modifié en dernier lieu par la série d’amendements 07, complément 1, en vigueur depuis le 22 juin 2017; version du JO L 52 du 23.2.2018, p. 1.
-[^26]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^6]: Règlement (UE) no 1300/2014 de la Commission du 18 novembre 2014 sur les spécifications techniques d’interopérabilité relatives à l’accessibilité du système ferroviaire de l’Union pour les personnes handicapées et les personnes à mobilité réduite, JO L 356 du 12.12.2014, p. 110; modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694 , JO L 222 du 8.9.2023, p. 88.
+[^7]: Nouvelle teneur selon le ch. I de l’O du DETEC du 29 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 199).
+[^8]: RS 742.141.1
+[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^10]: RS 742.141.11
+[^11]: RS 747.201.7
+[^12]: RS 741.21
+[^13]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^14]: La norme peut être obtenue à l’Association suisse de normalisation, Sulzerallee 70, 8404 Winterthour (www.snv.ch) ou consultée gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen.
+[^15]: Cf. note de bas de page relative à l’art. 4, al. 1
+[^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^17]: Cf. note de l’art. 2, al. 1
+[^18]: Cf. note de bas de page relative à l’art. 4, al. 1
+[^19]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^20]: Cf. note de bas de page relative à l’art. 2, al. 2
+[^21]: Nouvelle teneur de la phrase selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^23]: Cf. note de bas de page relative à l’art. 4, al. 1
+[^24]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^25]: Cf. note de bas de page relative à l’art. 2, al. 2
+[^26]: Règlement no 107 de l’UNECE du 7 mai 1998 sur les prescriptions uniformes relatives à l’homologation des véhicules des catégories M2 et M3 en ce qui concerne leurs caractéristiques générales de construction; modifié en dernier lieu par la série d’amendements 07, complément 1, en vigueur depuis le 22 juin 2017; version du JO L 52 du 23.2.2018, p. 1.
 [^27]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^28]: Cf. note de bas de page relative à l’art. 2, al. 2
-[^29]: Introduit par le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^30]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^31]: Cf. note de bas de page relative à l’art. 4, al. 1
-[^32]: Cf. note de bas de page relative à l’art. 2, al. 2
-[^33]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^34]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^35]: Cf. note de bas de page relative à l’art. 2, al. 2
+[^28]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^29]: Introduite par le ch. I de l’O du DETEC du 29 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 199).
+[^30]: Cf. note de bas de page relative à l’art. 2, al. 2.
+[^31]: Introduit par le ch. I de l’O du DETEC du 20 juil. 2020 (RO 2020 3509). Nouvelle teneur selon le ch. I de l’O du DETEC du 29 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 199).
+[^32]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^33]: Cf. note de bas de page relative à l’art. 4, al. 1
+[^34]: Cf. note de bas de page relative à l’art. 2, al. 2
+[^35]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
 [^36]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
-[^37]: [RO 2006 2309, 2010 1263, 2012 3411, 2014 559]
+[^37]: Cf. note de bas de page relative à l’art. 2, al. 2
+[^38]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 juil. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 3509).
+[^39]: [RO 2006 2309, 2010 1263, 2012 3411, 2014 559]
