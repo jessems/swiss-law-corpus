@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/842"
 title: "Ordinanza del DFI del 25 novembre 2013 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd)"
 short: "OAdd"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2013-842-20240201-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2013-842-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli additivi ammessi nelle derrate alimentari
 
 (Ordinanza sugli additivi, OAdd)
 
-del 25 novembre 2013 (Stato 1° febbraio 2024)
+del 25 novembre 2013 (Stato 1° luglio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -934,8 +934,8 @@ Allegato 7
 [^31]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2365).
 [^32]: Introdotto dal n. I dell’O dell’USAV del 14 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 124).
 [^33]: Introdotto dal n. I dell’O dell’USAV dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 827).
-[^34]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/827 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^35]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/827 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^36]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/827 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^34]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/248> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^35]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/248> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^36]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/248> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^37]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012 , che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1; modificato da ultimo dal regolamento (UE) 2018/1481, GU L 251 del 5.10.2018, pag. 13.
 [^38]: RS 817.022.108
