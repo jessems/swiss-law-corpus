@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240101-fr-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments perçus en application<br>de la législation s
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> janvier 2024)
+du 18 mai 2005 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -170,6 +170,9 @@ Annexe
 | 2.2 Émolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI, section 1.5, du règlement (CE) n<sup>o</sup> 1907/2006[^9] | <br><br>1 000–10 000 |
 | 2.3 Émolument supplémentaire pour un emploi supplémentaire | 1 000–10 000 |
 | *3* *Traitement d’une communication sur le procédé de fabrication en système fermé au sens de l’annexe 1.17, ch. 4* | <br>500–3 000 |
+| *4* *Traitement d**’**une demande de remboursement de la taxe**visée**à l**’**annexe 2.15, ch. 6.6**<sup>bis</sup>* |  |
+| 4.1 pour les piles portables | 100 |
+| 4.2 pour les piles automobiles et les piles industrielles | 400 |
 
 # IV. Émoluments perçus en application de l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire (OBPL)[^10]
 
