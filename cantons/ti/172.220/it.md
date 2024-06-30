@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233590/it"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240042/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 1° gennaio 2024)
+del 24 agosto 1994 (stato 1° luglio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -5150,15 +5150,9 @@ N.
 
 Art.
 
-Oggetto
+L
 
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
+173.100
 
 L
 
@@ -5172,19 +5166,35 @@ L
 
 20 e 16
 
-autorizzazione alla supplenza (interna, con colleghi) e
+L
+
+173.100
+
+L
+
+Oggetto
+
+Competenza
+originaria
+prolungamento e anticipo scadenza dell’incarico di CdS
+apprendisti
+autorizzazione alla supplenza (interna, con colleghi) e CdS
 relative retribuzioni e alla sostituzione (esterna, con
 personale ausiliario) degli impiegati
+
+Delega a
+
+Reclamo
+
+SRU e Direzione IAS
+
+no
 
 SRU,
 Direzione IAS e
 Direzione OSC
 
 no
-
-L
-
-173.100
 
 10
 
@@ -5197,8 +5207,6 @@ CdS
 SRU e Direzione IAS
 
 no
-
-L
 
 173.100
 
@@ -5235,7 +5243,8 @@ L
 
 16 lett. g
 
-definizione dei contratti di tirocinio per apprendisti
+definizione e modifica dei contratti di tirocinio per
+apprendisti
 
 CdS
 
@@ -5243,6 +5252,9 @@ SRU e Direzione IAS
 
 no
 
+35
+
+172.220
 L
 
 173.100
@@ -5258,9 +5270,6 @@ CdS
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
-35
-
-172.220
 L
 
 173.100
@@ -5281,7 +5290,7 @@ L
 
 173.100
 
-46-48
+46-49
 
 concessione congedi pagati
 
@@ -5297,10 +5306,8 @@ L
 
 59
 
-constatazione di rinunce/dimissioni di impiegati fino alla
-classe 38
-
-CdS
+constatazione di rinunce/dimissioni di impiegati fino alla CdS
+classe 16
 
 SRU e Direzione IAS
 
@@ -5310,12 +5317,14 @@ L
 
 173.100
 
-rettifiche alle condizioni d'impiego in conseguenza di
-modifiche del regolamento concernente le funzioni e le
-classificazioni dei dipendenti dello Stato o di errori
-amministrativi
-
+rettifiche alle condizioni d’impiego in conseguenza di
 CdS
+modifiche del regolamento concernente le funzioni e le
+classificazioni dei dipendenti dello Stato, di modifiche
+delle condizioni di nomina o incarico per intervenuti
+cambiamenti concernenti il rapporto d’impiego (ad es.
+modifica della data d’inizio del rapporto d’impiego ecc.)
+o di errori amministrativi
 
 SRU e Direzione IAS
 
@@ -5354,10 +5363,8 @@ L
 
 66 cpv. 1
 
-atti procedurali davanti al TRAM escluse le transazioni,
+atti procedurali davanti al TRAM escluse le transazioni, CdS
 le acquiescenze e le desistenze
-
-CdS
 
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
@@ -5372,8 +5379,6 @@ modificazione delle norme d’applicazione concernenti
 l’orario di lavoro degli impiegati (norme generali e
 assoggettamento individuale)
 
-CdS
-
 SRU e Direzione IAS
 
 sì
@@ -5384,11 +5389,9 @@ R
 
 4
 
-la responsabilità per l’assunzione, la gestione e la firma
+la responsabilità per l’assunzione, la gestione e la firma SRU
 di tutti i rapporti contrattuali di lavoro con il personale di
 pulizia
-
-SRU
 
 Sezione della logistica /
 Area di gestione
@@ -5399,45 +5402,16 @@ L
 
 173.300
 
-15
+richieste modifica delle funzioni senza cambiamenti di
+classe di stipendio
 
-concessione di gratificazioni per anzianità di servizio ai
-dipendenti dello Stato
-
-CdS
-
-SRU / Ufficio degli stipendi e delle
-assicurazioni e Direzione IAS
-
-sì
-
-L
-
-173.300
-
-22 cpv. 2
-
-fissazione della scadenza per il pagamento della 13.ma CdS
-mensilità
-
-DR
+SRU e Direzione IAS
 
 no
 
-L
-
-173.300
-
-22 cpv. 2
-
-concessioni di anticipo sullo stipendio mensile
-
-SRU / Ufficio degli stipendi e delle
-assicurazioni e Direzione IAS
-
-sì
-
 36
+
+CdS
 
 CdS
 
@@ -5446,7 +5420,51 @@ L
 
 173.300
 
-24 cpv. 3
+15
+
+concessione di gratificazioni per anzianità di servizio ai
+dipendenti dello Stato
+
+L
+
+173.300
+
+22 cpv. 2
+
+L
+
+173.300
+
+L
+
+CdS
+
+SRU / Ufficio degli stipendi e delle
+assicurazioni e Direzione IAS
+
+sì
+
+fissazione della scadenza per il pagamento della 13.ma CdS
+mensilità
+
+DR
+
+no
+
+19 cpv. 2
+
+concessioni di anticipo sullo stipendio mensile
+
+CdS
+
+SRU / Ufficio degli stipendi e delle
+assicurazioni e Direzione IAS
+
+sì
+
+173.300
+
+37
 
 computo di rendite d’invalidità sullo stipendio
 
@@ -5461,7 +5479,7 @@ L
 
 173.300
 
-32 cpv. 1
+40 cpv. 1
 
 compensazione in denaro di ore straordinarie o
 supplementari accumulate e di vacanze, congedo
@@ -5490,9 +5508,12 @@ L
 
 L
 
+L
+
 decisione di restituzione delle trattenute salariali (3%) e CdS
 rideterminazione della carriera; correzione della
-retribuzione a seguito di sentenze o errori amministrativi
+retribuzione a seguito di sentenze o errori
+amministrativi
 
 SRU
 
@@ -5542,8 +5563,6 @@ CdS
 
 no
 
-L
-
 600.100
 
 alienazione di materiale tecnico, apparecchiature
@@ -5557,6 +5576,11 @@ SL e CSI
 - fino a fr. 100'000: (valore
 d’acquisto) DR
 
+DFE
+
+37
+
+172.220
 L
 
 600.100
@@ -5574,18 +5598,15 @@ L
 
 600.100
 
-accettazione o rinuncia all’eredità per successioni senza CdS
-eredi
+accettazione o rinuncia all’eredità per successioni
+senza eredi
+
+CdS
 
 - fino a fr. 30’000: SF, oltre DR
 
 sì
 
-DFE
-
-37
-
-172.220
 L
 
 600.100
@@ -5610,9 +5631,10 @@ L
 600.100
 
 firma di contratti, accordi e convenzioni in materia di
+competenza del CSI in conformità a decisioni del CdS
+e del GC
+
 CdS
-competenza del CSI in conformità a decisioni del CdS e
-del GC
 
 CSI
 
@@ -5668,19 +5690,25 @@ CdS
 telecomunicazione, equipaggiamento personale,
 materiale di consumo e di riparazione, fornitura di
 prestazioni di manutenzione e di riparazione e
-attribuzione di mandati di consulenza tecnica per i Corpi
-pompieri, la lotta contro gli incendi e la polizia del fuoco
+attribuzione di mandati di consulenza tecnica per i
+Corpi pompieri, la lotta contro gli incendi e la polizia del
+fuoco
+
+38
 
 - fino a fr. 20’000: Ufficio della difesa no
 contro gli incendi
 - fino a fr. 50’000: DR
 
+172.220
 L
 
 600.100
 
 aggiudicazione di lavori e forniture nell’ambito della
 costruzione
+
+CdS
 
 - fino a fr. 5000: SL / Direttori di
 cantiere
@@ -5689,13 +5717,8 @@ costruzione / capi progetto
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
 
-38
-
-CdS
-
 no
 
-172.220
 L
 
 600.100
@@ -5768,10 +5791,11 @@ L
 3
 
 firma di contratti d’appalto e di mandato, di accordi e
-CdS
 convenzioni in materia di costruzione, manutenzione,
-pulizia e arredamento, in conformità a decisioni del CdS
-o del GC
+pulizia e arredamento, in conformità a decisioni del
+CdS o del GC
+
+CdS
 
 SL
 
@@ -5781,8 +5805,7 @@ L
 
 600.100
 
-33 lett. c e assunzione di impegni finanziari direttamente connessi CdS
-35
+33 lett. c e 35 assunzione di impegni finanziari direttamente connessi CdS
 con l’attività dell'Azienda Agraria Cantonale di Mezzana
 (AACM)
 
@@ -5818,6 +5841,9 @@ SF
 
 no
 
+39
+
+172.220
 L
 
 721.100
@@ -5874,9 +5900,6 @@ Ufficio dell’energia
 
 no
 
-39
-
-172.220
 L
 
 721.100
@@ -6045,15 +6068,16 @@ controlling
 
 no
 
+40
+
 no
+
+172.220
 
 Pubblicato nel BU 2000, 167.
 Modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997, 164; BU 1997,
 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU 1999, 65; BU
 1999, 151; BU 1999, 271; BU 2000, 5; BU 2000, 9; BU 2000, 29; BU 2000, 67; BU 2000, 96.
-40
-
-172.220
 Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU 2001, 103; BU 2001, 208; BU 2001, 209; BU 2001, 215; BU 2001,
 319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112; BU
 2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005, 45; BU
@@ -6067,6 +6091,6 @@ BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 47
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385.
+71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140.
 
 41
