@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "fr"
-version: "2021-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/7254/show_as_json"
+version: "2024-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/7989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant l'examen d'aptitude à la chasse
 
-du 12.10.2021 (version entrée en vigueur le 01.11.2021)
+du 12.10.2021 (version entrée en vigueur le 01.07.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -137,7 +137,7 @@ Arrête:
 - b) pour l'examen pratique:
 - c) pour l'examen complémentaire:
 
-<sup>2</sup> Les délais de versement des émoluments sont fixés par le Service.
+<sup>2</sup> Les délais de versement des émoluments sont fixés par le Service. Ces délais sont impératifs et leur non-respect entraîne l'exclusion du candidat ou de la candidate.
 
 <sup>3</sup> Les émoluments versés sont restitués si la personne n'est pas admise à l'examen, si elle renonce à s'y présenter et en informe le Service au moins dix jours à l'avance ou si elle en est empêchée pour cause de force majeure dûment établie (certificat médical ou autre équivalent).
 
@@ -163,7 +163,7 @@ Arrête:
 
 ###### Art. 15 Appréciation
 
-<sup>1</sup> L'appréciation de l'examen théorique est faite par la Commission; celle-ci transmet sa décision au candidat ou à la candidate.
+<sup>1</sup> L'appréciation des examens est faite par la Commission; celle-ci transmet sa décision au candidat ou à la candidate.
 
 ###### Art. 16 Conditions de réussite
 
@@ -244,11 +244,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.10.2021 | Acte | acte de base | 01.11.2021 | 2021_127 |
+| 05.03.2024 | Art. 12 al. 2 | modifié | 01.07.2024 | 2024_021 |
+| 05.03.2024 | Art. 15 al. 1 | modifié | 01.07.2024 | 2024_021 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.10.2021 | 01.11.2021 | 2021_127 |
+| Art. 12 al. 2 | modifié | 05.03.2024 | 01.07.2024 | 2024_021 |
+| Art. 15 al. 1 | modifié | 05.03.2024 | 01.07.2024 | 2024_021 |
 
 [^1]: Note d'auteur: dans le présent article, le masculin générique a dû être utilisé pour des raisons de lisibilité et désigne donc aussi les personnes de sexe féminin.
