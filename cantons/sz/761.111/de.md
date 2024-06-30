@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234496/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf-layout"
 ---
@@ -296,7 +296,9 @@ Gegen die Verfügungen der Jagdprüfungskommission kann nach Massgabe des Verwal
 
 <sup>1</sup> Die Treiberbewilligung berechtigt Personen nach vollendetem 14. Altersjahr, sich ohne anerkannte Jagdprüfung während der laufenden Jagdsaison als Gehilfe unter der Aufsicht des Patentinhabers an der Jagd zu beteiligen.
 
-<sup>2</sup> Das Gesuch für die Bewilligung ist mittels amtlichem Formular bei der Patentausgabestelle einzureichen. Mit der Unterschrift bestätigt der Patentinhaber, dass sämtliche Voraussetzungen erfüllt sind.
+<sup>2</sup> Der Patentinhaber füllt das Formular für die Treiberberechtigung aus. Mit seiner Unterschrift bestätigt dieser, dass sämtliche Voraussetzungen erfüllt sind.
+
+<sup>3</sup> Die Treiberberechtigung ist während der Jagd durch den Patentinhaber und den Treiber mitzuführen.
 
 ###### § 27a[^10] Örtliche Beschränkungen der Jagd
 
@@ -305,7 +307,7 @@ Gegen die Verfügungen der Jagdprüfungskommission kann nach Massgabe des Verwal
 <sup>2</sup> Im Umkreis von 100 Metern von ständig bewohnten Gebäuden ist die Jagd nur ausnahmsweise erlaubt:
 
 - a) wenn sich Wald, eine waldähnliche Bestockung oder eine sichtbehindernde Hecke zwischen dem Gebäude und dem Jäger befindet;
-- b) bei der Ausübung der Jagd auf Fuchs, Dachs, Steinmarder, Marderhund und Waschbär mit Einwilligung des am Grundstück Berechtigten.
+- b) mit Einwilligung des am Grundstück Berechtigten.
 
 <sup>3</sup> Für die Nachsuche, die Abgabe eines Fangschusses sowie für die Behändigung von verendetem oder rechtmässig erlegtem Wild gelten keine zeitlichen oder örtlichen Beschränkungen. Der Wildhüter ist über solche Handlungen unverzüglich zu benachrichtigen.
 
@@ -779,7 +781,7 @@ Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
 <sup>2</sup> Sie tritt am 1. Mai 2018 in Kraft[^39].
 
-[^1]: GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7k), vom 10. November 2020 (GS 26-27) und vom 28. November 2023 (GS 27-23).
+[^1]: GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7k), vom 10. November 2020 (GS 26-27), vom 28. November 2023 (GS 27-23) und vom 28. Mai 2024 (GS 27-36).
 [^2]: Überschrift und Abs. 1 in der Fassung vom 10. November 2020.
 [^3]: Abs. 1 Bst. f in der Fassung vom und Bst. h neu eingefügt am 28. November 2023, bisherige Bst. f und g werden zu Bst. g und h.
 [^4]: Bst. b in der Fassung vom 28. November 2023.
@@ -787,8 +789,8 @@ Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 [^6]: SRSZ 173.111.
 [^7]: SR 741.01.
 [^8]: SR 514.54.
-[^9]: Überschrift und Abs. 2 in der Fassung vom 28. November 2023.
-[^10]: Neu eingefügt am 28. November 2023.
+[^9]: Überschrift in der Fassung vom 28. November 2023; Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 28. Mai 2024.
+[^10]: Neu eingefügt am 28. November 2023; Abs. 2 Bst. b in der Fassung vom 28. Mai 2024.
 [^11]: Bst. b bis d in der Fassung vom und Bst. e aufgehoben am 28. November 2023, bisherige Bst. f bis j werden zu Bst. e bis i.
 [^12]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 28. November 2023.
 [^13]: Neu eingefügt am 28. November 2023.
@@ -817,4 +819,4 @@ Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 [^36]: SRSZ 313.111.
 [^37]: GS 18-156.
 [^38]: GS 18-120.
-[^39]: Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850) und vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2839) in Kraft getreten.
+[^39]: Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850), vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2839) und vom 28. Mai 2024 am 1. Juli 2024 (Abl 2024 1383) in Kraft getreten.
