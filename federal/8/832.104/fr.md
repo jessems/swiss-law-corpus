@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/418"
 title: "Ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l'assurance-maladie (OCP)"
 short: "OCP"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-418-20090101-fr-xml-7.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-418-20240701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le calcul des coûts et le classement des prestations par les
 
 (OCP)
 
-du 3 juillet 2002 (État le 1<sup>er</sup> janvier 2009)
+du 3 juillet 2002 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -44,7 +44,8 @@ Le calcul des coûts et le classement des prestations doivent être effectués d
 - d.[^8] de déterminer les prestations et les coûts de l’assurance obligatoire des soins en relation avec les traitements ambulatoires à l’hôpital et dans les maisons de naissance;
 - e. de déterminer les prestations et les coûts des soins ainsi que les autres prestations fournies dans les établissements médico-sociaux et lors de traitement de longue durée à l’hôpital qui sont prises en charge par l’assurance obligatoire des soins et leurs coûts;
 - f. de déterminer les prestations et les coûts des soins pour chaque niveau de soins requis dans les établissements médico-sociaux et lors de traitement de longue durée à l’hôpital;
-- g.[^9] d’exclure les prestations d’intérêt général selon l’art. 49, al. 3, de la loi et leurs coûts.
+- g.[^9] d’exclure les prestations d’intérêt général selon l’art. 49, al. 3, de la loi et leurs coûts;
+- h.[^10] d’exclure les coûts qui sont couverts par les contributions visées à l’art. 3 de l’ordonnance du 8 mai 2024 relative à l’encouragement de la formation dans le domaine des soins infirmiers[^11].
 
 <sup>2</sup>
 
@@ -60,7 +61,7 @@ La distinction et la détermination des coûts et des prestations susmentionnés
 
 # Section 2 Définitions
 
-###### Art. 3[^10] Traitement hospitalier
+###### Art. 3[^12] Traitement hospitalier
 
 Sont réputés traitements hospitaliers pour des examens, des traitements et des soins à l’hôpital ou dans une maison de naissance au sens de l’art. 49, al. 1, de la loi, les séjours:
 
@@ -70,30 +71,30 @@ Sont réputés traitements hospitaliers pour des examens, des traitements et des
 - d. dans une maison de naissance en cas de transfert dans un hôpital;
 - e. en cas de décès.
 
-###### Art. 4[^11]
+###### Art. 4[^13]
 
-###### Art. 5[^12] Traitement ambulatoire
+###### Art. 5[^14] Traitement ambulatoire
 
 Sont réputés traitements ambulatoires au sens de l’art. 49, al. 6, de la loi les traitements qui ne sont pas réputés hospitaliers. Les séjours répétés dans des cliniques de jour ou de nuit sont également réputés traitement ambulatoire.
 
-###### Art. 6[^13] Traitement de longue durée
+###### Art. 6[^15] Traitement de longue durée
 
 Sont réputés traitements de longue durée au sens des art. 49, al. 4, et 50 de la loi les séjours à l’hôpital ou dans un établissement médico-social ne nécessitant pas, selon l’indication médicale, un traitement et des soins ou une réadaptation médicale à l’hôpital.
 
-###### Art. 7[^14] Coûts de formation universitaire et de recherche
+###### Art. 7[^16] Coûts de formation universitaire et de recherche
 
 <sup>1</sup>
 
 Sont réputés coûts de formation universitaire au sens de l’art. 49, al. 3, let. b, de la loi les moyens engagés pour:
 
-- a. la formation de base théorique et pratique des étudiants des professions médicales réglées dans la loi du 23 juin 2006 sur les professions médicales[^15] jusqu’à l’obtention du diplôme fédéral;
+- a. la formation de base théorique et pratique des étudiants des professions médicales réglées dans la loi du 23 juin 2006 sur les professions médicales[^17] jusqu’à l’obtention du diplôme fédéral;
 - b. la formation postgrade des étudiants selon let. a jusqu’à l’obtention du titre postgrade fédéral.
 
 <sup>2</sup> Sont réputés coûts de recherche au sens de l’art. 49, al. 3, de la loi les moyens engagés pour les travaux de création entrepris de façon systématique et le développement expérimental visant à accroître le niveau des connaissances ainsi que leur utilisation pour permettre de nouvelles applications. En font partie les projets réalisés dans le but d’accroître les connaissances scientifiques et d’améliorer la prévention, le diagnostic ou le traitement de maladies.
 
 <sup>3</sup> Sont également réputés coûts de formation universitaire et de recherche les coûts indirects, ainsi que les moyens engagés pour des activités de formation et de recherche financées par des tiers.
 
-###### Art. 8[^16] Investissements
+###### Art. 8[^18] Investissements
 
 <sup>1</sup> Sont réputés investissements au sens de l’art. 49, al. 7, de la loi les biens meubles et immeubles ainsi que les autres immobilisations nécessaires pour remplir le mandat de prestations au sens de l’art. 39, al. 1, let. e, de la loi.
 
@@ -103,7 +104,7 @@ Sont réputés coûts de formation universitaire au sens de l’art. 49, al. 3, 
 
 ###### Art. 9 Exigences pour le calcul des coûts et le classement des prestations
 
-<sup>1</sup> Les hôpitaux, les maisons de naissance et les établissements médico-sociaux doivent tenir une comptabilité analytique dans laquelle les coûts sont justifiés de manière appropriée selon le lieu où la prestation est fournie et par rapport à la prestation.[^17]
+<sup>1</sup> Les hôpitaux, les maisons de naissance et les établissements médico-sociaux doivent tenir une comptabilité analytique dans laquelle les coûts sont justifiés de manière appropriée selon le lieu où la prestation est fournie et par rapport à la prestation.[^19]
 
 <sup>2</sup> La comptabilité analytique doit comprendre en particulier les charges par nature, les centres de coûts, les unités finales d’imputation et le classement des prestations.
 
@@ -115,11 +116,11 @@ Sont réputés coûts de formation universitaire au sens de l’art. 49, al. 3, 
 
 <sup>6</sup> Le Département fédéral de l’intérieur (département) peut édicter des dispositions plus détaillées pour la mise en place de la comptabilité analytique du point de vue technique. Il consulte à ce sujet les cantons, les fournisseurs de prestations et les assureurs.
 
-###### Art. 10[^18] Exigences pour les hôpitaux et les maisons de naissance
+###### Art. 10[^20] Exigences pour les hôpitaux et les maisons de naissance
 
 <sup>1</sup> Les hôpitaux et les maisons de naissance doivent tenir une comptabilité financière.
 
-<sup>2</sup> Les hôpitaux doivent calculer les coûts des centres de coûts en suivant la nomenclature de la statistique des hôpitaux établie selon l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^19].
+<sup>2</sup> Les hôpitaux doivent calculer les coûts des centres de coûts en suivant la nomenclature de la statistique des hôpitaux établie selon l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^21].
 
 <sup>3</sup> Les hôpitaux et les maisons de naissance doivent tenir une comptabilité des salaires.
 
@@ -127,7 +128,7 @@ Sont réputés coûts de formation universitaire au sens de l’art. 49, al. 3, 
 
 <sup>5</sup> Pour le calcul des coûts d’utilisation des immobilisations, les hôpitaux et les maisons de naissance doivent tenir une comptabilité des immobilisations. Sont réputés investissements au sens de l’art. 8 les objets d’une valeur d’achat de 10 000 francs ou plus.
 
-###### Art. 10a[^20] Données des hôpitaux et des maisons de naissance
+###### Art. 10a[^22] Données des hôpitaux et des maisons de naissance
 
 <sup>1</sup>
 
@@ -162,7 +163,7 @@ La comptabilité des immobilisations contient, pour chaque immobilisation, au mo
 
 ###### Art. 12 Exigences pour la statistique des prestations
 
-<sup>1</sup> Les hôpitaux, les maisons de naissance et les établissements médico-sociaux doivent tenir une statistique des prestations.[^21]
+<sup>1</sup> Les hôpitaux, les maisons de naissance et les établissements médico-sociaux doivent tenir une statistique des prestations.[^23]
 
 <sup>2</sup> La statistique des prestations doit permettre une justification appropriée des prestations fournies.
 
@@ -172,33 +173,33 @@ La comptabilité des immobilisations contient, pour chaque immobilisation, au mo
 
 <sup>5</sup> Le département peut édicter des dispositions plus détaillées pour la mise en place de la statistique des prestations du point de vue technique. Il consulte à ce sujet les cantons, les fournisseurs de prestations et les assureurs.
 
-###### Art. 13[^22] Hôpitaux et maisons de naissance
+###### Art. 13[^24] Hôpitaux et maisons de naissance
 
-<sup>1</sup> La statistique des prestations des hôpitaux doit être établie en coordination avec la statistique des hôpitaux et la statistique médicale des hôpitaux établies selon l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^23]. Cette disposition s’applique par analogie aux maisons de naissance.
+<sup>1</sup> La statistique des prestations des hôpitaux doit être établie en coordination avec la statistique des hôpitaux et la statistique médicale des hôpitaux établies selon l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^25]. Cette disposition s’applique par analogie aux maisons de naissance.
 
 <sup>2</sup> La statistique des prestations doit comprendre notamment la description des prestations, les mouvements de patients, les journées de soins, la durée du séjour et le nombre de points effectué.
 
 ###### Art. 14 Etablissements médico-sociaux
 
-<sup>1</sup> La statistique des prestations des établissements médico-sociaux doit être établie en coordination avec la statistique des établissements de santé non hospitaliers établie selon l’annexe à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^24].
+<sup>1</sup> La statistique des prestations des établissements médico-sociaux doit être établie en coordination avec la statistique des établissements de santé non hospitaliers établie selon l’annexe à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^26].
 
 <sup>2</sup> La statistique des prestations doit comprendre notamment la description des prestations, les journées de séjour et les journées de soins par niveau de soins requis.
 
 # Section 5 Consultation des pièces
 
-###### Art. 15[^25]
+###### Art. 15[^27]
 
 Les hôpitaux et les établissements médico-sociaux doivent tenir à disposition, pour consultation, les pièces d’une année, dès le 1<sup>er</sup> mai de l’année suivante. Sont légitimés à les consulter les autorités d’approbation, les autorités de la Confédération compétentes en la matière ainsi que les partenaires tarifaires.
 
 # Section 6 Dispositions finales
 
-###### Art. 16[^26]
+###### Art. 16[^28]
 
 ###### Art. 17 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 
-# Dispositions finales de la modification du 22 octobre 2008[^27]
+# Dispositions finales de la modification du 22 octobre 2008[^29]
 
 <sup>1</sup> Les investissements effectués avant le passage à la rémunération des hôpitaux au moyen de forfaits liés aux prestations peuvent être inclus dans le calcul des coûts si, lors de ce passage, une immobilisation a été saisie dans la comptabilité des immobilisations de l’hôpital ou de la maison de naissance avec sa valeur comptable actuelle.
 
@@ -215,21 +216,23 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 [^7]: Abrogée par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^11]: Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
+[^10]: Introduite par l’art. 17 de l’O du 8 mai 2024 relative à l’encouragement de la formation dans le domaine des soins infirmiers, en vigueur du 1er juil. 2024 au 30 juin 2032 (RO 2024 219).
+[^11]: RS 811.225
 [^12]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^13]: Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^15]: RS 811.11
+[^15]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^17]: RS 811.11
 [^18]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^19]: RS 431.012.1
-[^20]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105). Voir aussi les disp. fin. mod. à la fin du present texte.
-[^21]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^23]: RS 431.012.1
-[^24]: RS 431.012.1
-[^25]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
-[^26]: Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
-[^27]: RO 2008 5105
+[^19]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^21]: RS 431.012.1
+[^22]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105). Voir aussi les disp. fin. mod. à la fin du present texte.
+[^23]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^25]: RS 431.012.1
+[^26]: RS 431.012.1
+[^27]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^28]: Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
+[^29]: RO 2008 5105

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/418"
 title: "Ordinanza del 3 luglio 2002 sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali, delle case per partorienti e delle case di cura nell'assicurazione malattie (OCPre)"
 short: "OCPre"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20090101/it/xml/fedlex-data-admin-ch-eli-cc-2002-418-20090101-it-xml-7.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2002-418-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul calcolo dei costi e la registrazione delle prestazioni da part
 
 (OCPre)
 
-del 3 luglio 2002 (Stato 1° gennaio 2009)
+del 3 luglio 2002 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -44,7 +44,8 @@ Il calcolo dei costi e la registrazione delle prestazioni devono essere effettua
 - d.[^8] determinare le prestazioni e i costi dell’assicurazione obbligatoria delle cure medico-sanitarie, in relazione con la cura ambulatoriale in ospedale e in una casa per partorienti;
 - e. determinare le prestazioni e i costi delle cure come pure le altre prestazioni dispensate nelle case di cura e nell’ambito della cura per pazienti lungodegenti in ospedale che sono prese a carico dall’assicurazione obbligatoria delle cure medico-sanitarie e i loro costi;
 - f. determinare le prestazioni e i costi delle cure per ogni livello dei bisogni di cure nelle case di cura e nell’ambito della cura per pazienti lungodegenti in ospedale;
-- g.[^9] escludere le prestazioni economicamente di interesse generale ai sensi dell’articolo 49 capoverso 3 della legge e i loro costi.
+- g.[^9] escludere le prestazioni economicamente di interesse generale ai sensi dell’articolo 49 capoverso 3 della legge e i loro costi;
+- h.[^10] escludere i costi coperti dai contributi di cui all’articolo 3 dell’ordinanza dell’8 maggio 2024[^11] sulla promozione della formazione in cure infermieristiche.
 
 <sup>2</sup>
 
@@ -60,7 +61,7 @@ La distinzione e la determinazione dei costi e delle prestazioni summenzionati d
 
 # Sezione 2: Definizioni
 
-###### Art. 3[^10] Cura ospedaliera
+###### Art. 3[^12] Cura ospedaliera
 
 Sono considerate cure ospedaliere ai sensi dell’articolo 49 capoverso 1 della legge le degenze relative a esami, terapie e cure in ospedale o in case per partorienti:
 
@@ -70,30 +71,30 @@ Sono considerate cure ospedaliere ai sensi dell’articolo 49 capoverso 1 della 
 - d. in una casa per partorienti in caso di trasferimento in ospedale;
 - e. in caso di decesso.
 
-###### Art. 4[^11]
+###### Art. 4[^13]
 
-###### Art. 5[^12] Cura ambulatoriale
+###### Art. 5[^14] Cura ambulatoriale
 
 Sono considerate ambulatoriali ai sensi dell’articolo 49 capoverso 6 della legge le cure che non sono considerate ospedaliere. Sono pure considerate cure ambulatoriali le degenze ripetute in cliniche di giorno o di notte.
 
-###### Art. 6[^13] Cura per pazienti lungodegenti
+###### Art. 6[^15] Cura per pazienti lungodegenti
 
 Sono considerate cure per pazienti lungodegenti ai sensi degli articoli 49 capoverso 4 e 50 della legge le degenze in ospedale o in casa di cura senza che, secondo l’indicazione medica, siano necessarie cure e assistenza o una riabilitazione medica in ospedale.
 
-###### Art. 7[^14] Costi di formazione universitaria e di ricerca
+###### Art. 7[^16] Costi di formazione universitaria e di ricerca
 
 <sup>1</sup>
 
 Sono considerati costi di formazione universitaria ai sensi dell’articolo 49 capoverso 3 lettera b della legge i mezzi impiegati per:
 
-- a. la formazione di base teorica e pratica degli studenti di una professione medica disciplinata nella legge federale del 23 giugno 2006[^15] sulle professioni mediche, fino al conseguimento del diploma federale;
+- a. la formazione di base teorica e pratica degli studenti di una professione medica disciplinata nella legge federale del 23 giugno 2006[^17] sulle professioni mediche, fino al conseguimento del diploma federale;
 - b. il perfezionamento degli studenti secondo la lettera a fino all’ottenimento del titolo federale di perfezionamento.
 
 <sup>2</sup> Sono considerati costi per la ricerca ai sensi dell’articolo 49 capoverso 3 della legge i mezzi impiegati per i lavori creativi intrapresi in modo sistematico e lo sviluppo sperimentale allo scopo di accrescere il livello delle conoscenze come pure la loro utilizzazione per permettere nuove applicazioni. Ne fanno parte i progetti realizzati per accrescere le conoscenze scientifiche come pure per migliorare la prevenzione, la diagnosi o la cura di malattie.
 
 <sup>3</sup> Sono considerati costi di formazione universitaria e di ricerca anche i costi indiretti come pure i mezzi impiegati per le attività di formazione e di ricerca finanziate da terzi.
 
-###### Art. 8[^16] Investimenti
+###### Art. 8[^18] Investimenti
 
 <sup>1</sup> Sono considerati investimenti ai sensi dell’articolo 49 capoverso 7 della legge i beni mobili e immobili come pure le altre immobilizzazioni che sono necessari per l’adempimento del mandato di prestazioni ai sensi dell’articolo 39 capoverso 1 lettera e della legge.
 
@@ -103,7 +104,7 @@ Sono considerati costi di formazione universitaria ai sensi dell’articolo 49 c
 
 ###### Art. 9 Esigenze per il calcolo dei costi e la registrazione delle prestazioni
 
-<sup>1</sup> Gli ospedali, le case per partorienti e le case di cura devono tenere una contabilità analitica nella quale i costi sono giustificati in modo appropriato secondo il luogo dove la prestazione è fornita e per rapporto alla prestazione.[^17]
+<sup>1</sup> Gli ospedali, le case per partorienti e le case di cura devono tenere una contabilità analitica nella quale i costi sono giustificati in modo appropriato secondo il luogo dove la prestazione è fornita e per rapporto alla prestazione.[^19]
 
 <sup>2</sup> La contabilità analitica deve comprendere in particolare i tipi di costo, i centri di costo, le unità finali d’imputazione e la registrazione delle prestazioni.
 
@@ -115,11 +116,11 @@ Sono considerati costi di formazione universitaria ai sensi dell’articolo 49 c
 
 <sup>6</sup> Il Dipartimento federale dell’interno (Dipartimento) può emanare disposizioni più dettagliate riguardanti l’elaborazione tecnica della contabilità analitica. In tal caso consulta i Cantoni, i fornitori di prestazioni e gli assicuratori.
 
-###### Art. 10[^18] Esigenze nei confronti di ospedali e case per partorienti
+###### Art. 10[^20] Esigenze nei confronti di ospedali e case per partorienti
 
 <sup>1</sup> Gli ospedali e le case per partorienti devono tenere una contabilità finanziaria.
 
-<sup>2</sup> Gli ospedali devono calcolare i costi dei centri di costo secondo la nomenclatura della statistica ospedaliera attuata secondo l’allegato all’ordinanza del 30 giugno 1993[^19] sull’esecuzione di rilevazioni statistiche federali.
+<sup>2</sup> Gli ospedali devono calcolare i costi dei centri di costo secondo la nomenclatura della statistica ospedaliera attuata secondo l’allegato all’ordinanza del 30 giugno 1993[^21] sull’esecuzione di rilevazioni statistiche federali.
 
 <sup>3</sup> Gli ospedali e le case per partorienti devono tenere una contabilità dei salari.
 
@@ -127,7 +128,7 @@ Sono considerati costi di formazione universitaria ai sensi dell’articolo 49 c
 
 <sup>5</sup> Per il calcolo dei costi d’utilizzazione delle immobilizzazioni gli ospedali e le case per partorienti devono tenere una contabilità delle immobilizzazioni. Sono considerati investimenti ai sensi dell’articolo 8 gli oggetti con un valore di acquisto di 10 000 franchi o più.
 
-###### Art. 10a[^20] Dati degli ospedali e delle case per partorienti
+###### Art. 10a[^22] Dati degli ospedali e delle case per partorienti
 
 <sup>1</sup>
 
@@ -162,7 +163,7 @@ La contabilità delle immobilizzazioni deve contenere, per ogni immobilizzazione
 
 ###### Art. 12 Esigenze per la statistica delle prestazioni
 
-<sup>1</sup> Gli ospedali, le case per partorienti e le case di cura devono tenere una statistica delle prestazioni.[^21]
+<sup>1</sup> Gli ospedali, le case per partorienti e le case di cura devono tenere una statistica delle prestazioni.[^23]
 
 <sup>2</sup> La statistica delle prestazioni deve permettere una giustificazione appropriata delle prestazioni fornite.
 
@@ -172,33 +173,33 @@ La contabilità delle immobilizzazioni deve contenere, per ogni immobilizzazione
 
 <sup>5</sup> Il Dipartimento può emanare disposizioni più dettagliate riguardanti l’elaborazione tecnica della statistica delle prestazioni. In tal caso consulta i Cantoni, i fornitori di prestazioni e gli assicuratori.
 
-###### Art. 13[^22] Ospedali e case per partorienti
+###### Art. 13[^24] Ospedali e case per partorienti
 
-<sup>1</sup> La statistica delle prestazioni degli ospedali deve essere elaborata in coordinamento con la statistica ospedaliera e la statistica medica degli stabilimenti ospedalieri elaborate secondo l’allegato all’ordinanza del 30 giugno 1993[^23] sull’esecuzione di rilevazioni statistiche federali. Questa disposizione si applica per analogia alle case per partorienti.
+<sup>1</sup> La statistica delle prestazioni degli ospedali deve essere elaborata in coordinamento con la statistica ospedaliera e la statistica medica degli stabilimenti ospedalieri elaborate secondo l’allegato all’ordinanza del 30 giugno 1993[^25] sull’esecuzione di rilevazioni statistiche federali. Questa disposizione si applica per analogia alle case per partorienti.
 
 <sup>2</sup> La statistica delle prestazioni deve comprendere segnatamente gli elementi descrizione delle prestazioni, movimento dei pazienti, giornate di cura, durata di degenza e numero di punti effettuati.
 
 ###### Art. 14 Case di cura
 
-<sup>1</sup> La statistica delle prestazioni delle case di cura è elaborata in coordinamento con la statistica degli stabilimenti sanitari non ospedalieri elaborata secondo l’allegato all’ordinanza del 30 giugno 1993[^24] sull’esecuzione di rilevazioni statistiche federali.
+<sup>1</sup> La statistica delle prestazioni delle case di cura è elaborata in coordinamento con la statistica degli stabilimenti sanitari non ospedalieri elaborata secondo l’allegato all’ordinanza del 30 giugno 1993[^26] sull’esecuzione di rilevazioni statistiche federali.
 
 <sup>2</sup> La statistica delle prestazioni deve comprendere segnatamente gli elementi descrizione delle prestazioni, giornate di soggiorno e giornate di cura per livello dei bisogni di cure.
 
 # Sezione 5: Consultazione dei documenti
 
-###### Art. 15[^25]
+###### Art. 15[^27]
 
 Gli ospedali, le case per partorienti e le case di cura devono tenere a disposizione per consultazione i documenti di un anno, a partire dal 1° maggio dell’anno seguente. Sono autorizzati a consultarli le autorità che approvano, le autorità della Confederazione competenti in materia e i partner tariffali.
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 16[^26]
+###### Art. 16[^28]
 
 ###### Art. 17 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-# Disposizioni finali della modifica del 22 ottobre 2008[^27]
+# Disposizioni finali della modifica del 22 ottobre 2008[^29]
 
 <sup>1</sup> Gli investimenti effettuati prima del passaggio alla remunerazione degli ospedali mediante importi forfettari riferiti alle prestazioni possono essere inclusi nel calcolo dei costi, se al momento del passaggio è stata registrata nella contabilità delle immobilizzazioni dell’ospedale o della casa per partorienti un’immobilizzazione con il suo valore contabile attuale.
 
@@ -215,21 +216,23 @@ La presente ordinanza entra in vigore il 1° gennaio 2003.
 [^7]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
 [^8]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
 [^9]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^10]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^11]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
+[^10]: Introdotta dall’art. 17 dell’O dell’8 mag. 2024 sulla promozione della formazione in cure infermieristiche, in vigore dal 1° lug. 2024 al 30giugno 2032 (RU 2024 219).
+[^11]: RS 811.225
 [^12]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^13]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^13]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
 [^14]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^15]: RS 811.11
+[^15]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
 [^16]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^17]: RS 811.11
 [^18]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^19]: RS 431.012.1
-[^20]: Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^21]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^22]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^23]: RS 431.012.1
-[^24]: RS 431.012.1
-[^25]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
-[^26]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
-[^27]: RU 2008 5105
+[^19]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^20]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^21]: RS 431.012.1
+[^22]: Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^23]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^24]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^25]: RS 431.012.1
+[^26]: RS 431.012.1
+[^27]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^28]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
+[^29]: RU 2008 5105
