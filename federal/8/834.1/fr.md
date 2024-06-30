@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20240101-fr-xml-9.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20240701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les allocations pour perte de gain
 
 (LAPG)[^1]
 
-du 25 septembre 1952 (État le 1<sup>er</sup> janvier 2024)
+du 25 septembre 1952 (État le 1<sup>er</sup> juillet 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -225,7 +225,7 @@ En cas d’hospitalisation du nouveau-né, la durée du versement est prolongée
 
 <sup>2</sup> En cas d’hospitalisation du nouveau-né, il s’éteint à la fin de la prolongation prévue à l’art. 16*c*, al. 3.
 
-<sup>3</sup> Il prend fin avant de manière anticipée si la mère reprend une activité lucrative ou si elle décède.
+<sup>3</sup> Il s’éteint de manière anticipée si la mère reprend une activité lucrative ou si elle décède; il ne s’éteint toutefois pas de manière anticipée si la mère participe, en tant que députée, à des séances d’un parlement ou d’une commission parlementaire au niveau fédéral, cantonal ou communal pour lesquelles une suppléance n’est pas prévue.[^58]
 
 ###### Art. 16e Montant et calcul de l’allocation
 
@@ -235,7 +235,7 @@ En cas d’hospitalisation du nouveau-né, la durée du versement est prolongée
 
 ###### Art. 16f Montant maximal
 
-<sup>1</sup> Le montant maximal s’élève à 220 francs[^58] par jour. L’art. 16*a*, al. 2, est applicable par analogie.
+<sup>1</sup> Le montant maximal s’élève à 220 francs[^59] par jour. L’art. 16*a*, al. 2, est applicable par analogie.
 
 <sup>2</sup> L’allocation est réduite si elle dépasse le montant maximal prévu à l’al. 1.
 
@@ -250,42 +250,42 @@ L’allocation de maternité exclut le versement des indemnités journalières:
 - c. de l’assurance-accidents;
 - d. de l’assurance militaire;
 - e. du régime des allocations au sens des art. 9 et 10;
-- f.[^59] du régime des allocations au sens des art. 16*n* à 16*s* si elle concerne le même enfant.
+- f.[^60] du régime des allocations au sens des art. 16*n* à 16*s* si elle concerne le même enfant.
 - [tab] <sup>2</sup> Si le droit à une indemnité journalière existait jusqu’au début du droit à l’allocation de maternité, le montant de l’allocation s’élève au moins au montant de l’indemnité journalière versée jusqu’alors conformément aux lois suivantes:
-- a. loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^60];
-- b. loi fédérale du 18 mars 1994 sur l’assurance-maladie[^61];
-- c. loi fédérale du 20 mars 1981 sur l’assurance-accidents[^62];
-- d. loi fédérale du 19 juin 1992 sur l’assurance militaire[^63];
-- e. loi du 25 juin 1982 sur l’assurance-chômage[^64].
+- a. loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^61];
+- b. loi fédérale du 18 mars 1994 sur l’assurance-maladie[^62];
+- c. loi fédérale du 20 mars 1981 sur l’assurance-accidents[^63];
+- d. loi fédérale du 19 juin 1992 sur l’assurance militaire[^64];
+- e. loi du 25 juin 1982 sur l’assurance-chômage[^65].
 
-###### Art. 16h[^65] Rapport avec les réglementations cantonales
+###### Art. 16h[^66] Rapport avec les réglementations cantonales
 
 En complément à la section III*a*, les cantons peuvent prévoir l’octroi d’une allocation de maternité plus élevée ou de plus longue durée et prélever, pour le financement de cette prestation, des cotisations particulières.
 
-## IIIb .[^66] L’allocation à l’autre parent[^67]
+## IIIb .[^67] L’allocation à l’autre parent[^68]
 
 ###### Art. 16i Ayants droit
 
 <sup>1</sup>
 
-A droit à l’allocation la personne qui:[^68]
+A droit à l’allocation la personne qui:[^69]
 
-- a.[^69] est l’autre parent légal de l’enfant au moment de la naissance ou le devient au cours des six mois qui suivent;
-- b.[^70] a été assurée obligatoirement au sens de la LAVS[^71] pendant les neuf mois précédant la naissance;
+- a.[^70] est l’autre parent légal de l’enfant au moment de la naissance ou le devient au cours des six mois qui suivent;
+- b.[^71] a été assurée obligatoirement au sens de la LAVS[^72] pendant les neuf mois précédant la naissance;
 - c. a, au cours de cette période, exercé une activité lucrative durant au moins cinq mois, et
 - d.
   à la date de la naissance de l’enfant:
-  - 1.[^72] est salariée au sens de l’art. 10 LPGA[^73],
+  - 1.[^73] est salariée au sens de l’art. 10 LPGA[^74],
   - 2. exerce une activité indépendante au sens de l’art. 12 LPGA, ou
   - 3. travaille dans l’entreprise de son épouse contre un salaire en espèces.
 
 <sup>2</sup> La durée d’assurance prévue à l’al. 1, let. b, est réduite en conséquence si l’enfant naît avant la fin du 9<sup>e</sup> mois de grossesse.
 
-<sup>3</sup> Le Conseil fédéral règle le droit à l’allocation des personnes qui, pour cause d’incapacité de travail ou de chômage, ne remplissent pas les conditions de l’al. 1, let. c ou d.[^74]
+<sup>3</sup> Le Conseil fédéral règle le droit à l’allocation des personnes qui, pour cause d’incapacité de travail ou de chômage, ne remplissent pas les conditions de l’al. 1, let. c ou d.[^75]
 
 ###### Art. 16j Délai-cadre, début et extinction du droit
 
-<sup>1</sup> L’allocation à l’autre parent peut être perçue dans un délai-cadre de six mois.[^75]
+<sup>1</sup> L’allocation à l’autre parent peut être perçue dans un délai-cadre de six mois.[^76]
 
 <sup>2</sup> Le délai-cadre commence à courir et le droit à l’allocation prend effet le jour de la naissance de l’enfant.
 
@@ -295,11 +295,11 @@ Le droit à l’allocation s’éteint:
 
 - a. au terme du délai-cadre;
 - b. après perception du nombre maximal d’indemnités journalières;
-- c.[^76] si l’autre parent décède;
+- c.[^77] si l’autre parent décède;
 - d. si l’enfant décède, ou
-- e.[^77] si la filiation avec l’autre parent s’éteint par jugement.
+- e.[^78] si la filiation avec l’autre parent s’éteint par jugement.
 
-###### Art. 16k[^78] Forme de l’allocation et nombre d’indemnités journalières
+###### Art. 16k[^79] Forme de l’allocation et nombre d’indemnités journalières
 
 <sup>1</sup> L’allocation à l’autre parent est versée sous la forme d’indemnités journalières pour les jours de congé pris.
 
@@ -309,7 +309,7 @@ Le droit à l’allocation s’éteint:
 
 <sup>4</sup> Si le congé est pris sous la forme de journées, l’autre parent touche, pour cinq jours indemnisés, deux indemnités journalières supplémentaires.
 
-###### Art. 16k<sup>bis</sup>[^79] Droit à des indemnités journalières supplémentaires en cas de décès de la mère
+###### Art. 16k<sup>bis</sup>[^80] Droit à des indemnités journalières supplémentaires en cas de décès de la mère
 
 <sup>1</sup> En cas de décès de la mère le jour de l’accouchement ou durant les 97 jours qui suivent, l’autre parent a droit à 98 indemnités journalières supplémentaires; celles-ci doivent être perçues de manière ininterrompue.
 
@@ -327,11 +327,11 @@ Le droit à l’allocation s’éteint:
 
 <sup>3</sup> Pour le montant maximal, l’art. 16*f* est applicable par analogie.
 
-###### Art. 16m Primauté de l’allocation à l’autre parent[^80]
+###### Art. 16m Primauté de l’allocation à l’autre parent[^81]
 
 <sup>1</sup>
 
-L’allocation à l’autre parent exclut le versement des indemnités journalières:[^81]
+L’allocation à l’autre parent exclut le versement des indemnités journalières:[^82]
 
 - a. de l’assurance-chômage;
 - b. de l’assurance-invalidité;
@@ -341,15 +341,15 @@ L’allocation à l’autre parent exclut le versement des indemnités journali�
 
 <sup>2</sup>
 
-Si le droit à une indemnité journalière existait jusqu’au début du droit à l’allocation à l’autre parent, le montant de cette allocation s’élève au moins au montant de l’indemnité journalière versée jusqu’alors conformément aux lois suivantes:[^82]
+Si le droit à une indemnité journalière existait jusqu’au début du droit à l’allocation à l’autre parent, le montant de cette allocation s’élève au moins au montant de l’indemnité journalière versée jusqu’alors conformément aux lois suivantes:[^83]
 
-- a. loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^83];
-- b. loi fédérale du 18 mars 1994 sur l’assurance-maladie[^84];
-- c. loi fédérale du 20 mars 1981 sur l’assurance-accidents[^85];
-- d. loi fédérale du 19 juin 1992 sur l’assurance militaire[^86];
-- e. loi fédérale du 25 juin 1982 sur l’assurance-chômage[^87].
+- a. loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^84];
+- b. loi fédérale du 18 mars 1994 sur l’assurance-maladie[^85];
+- c. loi fédérale du 20 mars 1981 sur l’assurance-accidents[^86];
+- d. loi fédérale du 19 juin 1992 sur l’assurance militaire[^87];
+- e. loi fédérale du 25 juin 1982 sur l’assurance-chômage[^88].
 
-## IIIc.[^88] L’allocation pour les parents qui prennent en charge un enfant gravement atteint dans sa santé en raison d’une maladie ou d’un accident
+## IIIc.[^89] L’allocation pour les parents qui prennent en charge un enfant gravement atteint dans sa santé en raison d’une maladie ou d’un accident
 
 ###### Art. 16n Ayants droit
 
@@ -360,7 +360,7 @@ Ont droit à l’allocation les parents d’un enfant mineur gravement atteint d
 - a. interrompent leur activité lucrative pour prendre en charge l’enfant, et qui
 - b.
   au moment de l’interruption de leur activité lucrative:
-  - 1. sont salariés au sens de l’art. 10 LPGA[^89],
+  - 1. sont salariés au sens de l’art. 10 LPGA[^90],
   - 2. exercent une activité indépendante au sens de l’art. 12 LPGA, ou
   - 3. travaillent dans l’entreprise de leur conjoint contre un salaire en espèces.
 
@@ -432,13 +432,13 @@ L’allocation de prise en charge prime les indemnités journalières ou les pre
 
 Si, avant la naissance du droit à l’allocation de prise en charge, le bénéficiaire avait droit à une indemnité journalière en vertu de l’art. 16*b* ou de l’une des lois ci-après, le montant de l’allocation de prise en charge est au moins égal au montant de l’indemnité journalière qui lui était versée:
 
-- a. loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^90];
-- b. loi fédérale du 18 mars 1994 sur l’assurance-maladie[^91];
-- c. loi fédérale du 20 mars 1981 sur l’assurance-accidents[^92];
-- d. loi fédérale du 19 juin 1992 sur l’assurance militaire[^93];
-- e. loi du 25 juin 1982 sur l’assurance-chômage[^94].
+- a. loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^91];
+- b. loi fédérale du 18 mars 1994 sur l’assurance-maladie[^92];
+- c. loi fédérale du 20 mars 1981 sur l’assurance-accidents[^93];
+- d. loi fédérale du 19 juin 1992 sur l’assurance militaire[^94];
+- e. loi du 25 juin 1982 sur l’assurance-chômage[^95].
 
-## IIId.[^95] L’allocation d’adoption
+## IIId.[^96] L’allocation d’adoption
 
 ###### Art. 16t Ayants droit
 
@@ -447,10 +447,10 @@ Si, avant la naissance du droit à l’allocation de prise en charge, le bénéf
 Ont droit à l’allocation les personnes qui:
 
 - a. accueillent un enfant de moins de 4 ans en vue de son adoption;
-- b. ont été assurées obligatoirement au sens de la LAVS[^96] durant les neuf mois qui précèdent l’accueil de l’enfant et ont exercé, au cours de cette période, une activité lucrative pendant au moins cinq mois, et
+- b. ont été assurées obligatoirement au sens de la LAVS[^97] durant les neuf mois qui précèdent l’accueil de l’enfant et ont exercé, au cours de cette période, une activité lucrative pendant au moins cinq mois, et
 - c.
   à la date de l’accueil de l’enfant:
-  - 1. sont salariées au sens de l’art. 10 LPGA[^97],
+  - 1. sont salariées au sens de l’art. 10 LPGA[^98],
   - 2. exercent une activité indépendante au sens de l’art. 12 LPGA, ou
   - 3. travaillent dans l’entreprise de leur conjoint contre un salaire en espèces.
 
@@ -465,7 +465,7 @@ En cas d’adoption conjointe:
 
 <sup>4</sup> L’accueil simultané de plusieurs enfants fait naître le droit à une seule allocation.
 
-<sup>5</sup> L’adoption de l’enfant du conjoint ou du partenaire au sens de l’art. 264*c*, al. 1, du code civil[^98] ne donne pas droit à une allocation.
+<sup>5</sup> L’adoption de l’enfant du conjoint ou du partenaire au sens de l’art. 264*c*, al. 1, du code civil[^99] ne donne pas droit à une allocation.
 
 ###### Art. 16u Délai-cadre, début et extinction du droit
 
@@ -515,28 +515,28 @@ En complément à la section III*d*, les cantons peuvent prévoir l’octroi d�
 Les ayants droit font valoir leur droit auprès de la caisse de compensation compétente. À défaut, les personnes suivantes ont qualité pour agir:
 
 - a. les proches, si l’ayant droit ne remplit pas à leur égard ses obligations d’entretien ou d’assistance;
-- b. l’employeur qui paie à l’ayant droit un salaire pendant la période du droit.[^99]
+- b. l’employeur qui paie à l’ayant droit un salaire pendant la période du droit.[^100]
 
-<sup>2</sup> Le Conseil fédéral désignera la caisse de compensation compétente et réglera la procédure. Il peut édicter des prescriptions sur le règlement des litiges relatifs à la compétence territoriale et déroger à l’art. 35 LPGA[^100].[^101]
+<sup>2</sup> Le Conseil fédéral désignera la caisse de compensation compétente et réglera la procédure. Il peut édicter des prescriptions sur le règlement des litiges relatifs à la compétence territoriale et déroger à l’art. 35 LPGA[^101].[^102]
 
 ###### Art. 18 Fixation de l’allocation
 
 <sup>1</sup> L’allocation est fixée par la caisse de compensation auprès de laquelle la demande doit être présentée. La caisse peut cependant confier aux employeurs qui lui sont affiliés et qui offrent toute garantie à cet effet le soin de fixer l’allocation due à leurs salariés.
 
-<sup>2</sup> L’allocation est fixée selon la procédure simplifiée prévue à l’art. 51 LPGA[^102]. En dérogation à l’art. 49, al. 1, LPGA, il en va de même pour les allocations importantes.[^103]
+<sup>2</sup> L’allocation est fixée selon la procédure simplifiée prévue à l’art. 51 LPGA[^103]. En dérogation à l’art. 49, al. 1, LPGA, il en va de même pour les allocations importantes.[^104]
 
-###### Art. 19[^104] Paiement des allocations
+###### Art. 19[^105] Paiement des allocations
 
 <sup>1</sup>
 
 L’allocation est versée à l’ayant droit, à l’exception des cas suivants:
 
 - a. si l’ayant droit en décide ainsi, l’allocation peut être versée à ses proches;
-- b. si l’ayant droit ne remplit pas ses obligations d’entretien, les allocations accordées à ce titre sont, sur demande, versées aux intéressés, même s’ils ne dépendent pas de l’assistance publique ou privée, ou à leurs représentants légaux, en dérogation à l’art. 20, al. 1, LPGA[^105].
+- b. si l’ayant droit ne remplit pas ses obligations d’entretien, les allocations accordées à ce titre sont, sur demande, versées aux intéressés, même s’ils ne dépendent pas de l’assistance publique ou privée, ou à leurs représentants légaux, en dérogation à l’art. 20, al. 1, LPGA[^106].
 - [tab] <sup>2</sup> L’allocation est payée par la caisse de compensation auprès de laquelle la demande doit être présentée. Les ayants droit qui, avant la naissance du droit, exerçaient une activité salariée reçoivent l’allocation de leur employeur, à moins que des motifs particuliers ne commandent le paiement par les soins de la caisse de compensation.
 - [tab] <sup>3</sup> L’allocation n’est versée que si l’intéressé fait valoir sa prétention conformément aux prescriptions légales et qu’il prouve que les conditions y relatives sont remplies.
 
-###### Art. 19a[^106] Cotisations aux assurances sociales
+###### Art. 19a[^107] Cotisations aux assurances sociales
 
 <sup>1</sup>
 
@@ -545,126 +545,126 @@ Sont payées sur l’allocation des cotisations:
 - a. à l’assurance-vieillesse et survivants;
 - b. à l’assurance-invalidité;
 - c. au régime des allocations pour perte de gain;
-- d. le cas échéant, à l’assurance-chômage.[^107]
+- d. le cas échéant, à l’assurance-chômage.[^108]
 
-<sup>1bis</sup> Ces cotisations sont supportées à parts égales par l’ayant droit et par le Fonds de compensation du régime des allocations pour perte de gain. Le Fonds de compensation paie en outre la contribution due par l’employeur pour son personnel agricole en vertu de l’art. 18, al. 1,de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^108].[^109]
+<sup>1bis</sup> Ces cotisations sont supportées à parts égales par l’ayant droit et par le Fonds de compensation du régime des allocations pour perte de gain. Le Fonds de compensation paie en outre la contribution due par l’employeur pour son personnel agricole en vertu de l’art. 18, al. 1,de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^109].[^110]
 
 <sup>2</sup> Le Conseil fédéral règle les détails et la procédure. Il peut exempter certaines catégories de personnes de l’obligation de payer des cotisations et prévoir que les allocations allouées pour de courtes périodes ne seront pas soumises à cotisation.
 
-###### Art. 20[^110] Prescription etcompensation
+###### Art. 20[^111] Prescription etcompensation
 
 <sup>1</sup>
 
-En dérogation à l’art. 24 LPGA[^111], le droit aux allocations non versées s’éteint:
+En dérogation à l’art. 24 LPGA[^112], le droit aux allocations non versées s’éteint:
 
 - a. en cas de service, cinq ans après la fin du service donnant droit aux allocations;
 - b. en cas de maternité, cinq ans après la fin du droit visé à l’art. 16*d*;
-- c.[^112] en cas d’allocation à l’autre parent, cinq ans après la fin du délai-cadre visé à l’art. 16*j*;
+- c.[^113] en cas d’allocation à l’autre parent, cinq ans après la fin du délai-cadre visé à l’art. 16*j*;
 - d. en cas de congé pour les parents qui prennent en charge un enfant gravement atteint dans sa santé en raison d’une maladie ou d’un accident, cinq ans après le dernier jour du congé de prise en charge;
-- e.[^113] en cas de droit de la mère à des indemnités journalières supplémentaires pour cause de décès de l’autre parent, cinq ans après la fin du délai-cadre visé à l’art. 16*c*<sup>bis</sup>, al. 1;
-- f.[^114] en cas de droit de l’autre parent à des indemnités journalières supplémentaires pour cause de décès de la mère, cinq ans après la fin du droit visé à l’art. 16*k*<sup>bis</sup>, al. 3;
-- g.[^115] en cas d’adoption, cinq ans après la fin du droit visé à l’art. 16*u*, al 3.[^116]
+- e.[^114] en cas de droit de la mère à des indemnités journalières supplémentaires pour cause de décès de l’autre parent, cinq ans après la fin du délai-cadre visé à l’art. 16*c*<sup>bis</sup>, al. 1;
+- f.[^115] en cas de droit de l’autre parent à des indemnités journalières supplémentaires pour cause de décès de la mère, cinq ans après la fin du droit visé à l’art. 16*k*<sup>bis</sup>, al. 3;
+- g.[^116] en cas d’adoption, cinq ans après la fin du droit visé à l’art. 16*u*, al 3.[^117]
 
-<sup>2</sup> Les créances découlant de la présente loi, de la LAVS[^117] et de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^118] peuvent être compensées avec des allocations dues.
+<sup>2</sup> Les créances découlant de la présente loi, de la LAVS[^118] et de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^119] peuvent être compensées avec des allocations dues.
 
-###### Art. 20a[^119] Responsabilité
+###### Art. 20a[^120] Responsabilité
 
 <sup>1</sup>
 
 Les cantons sont responsables des dommages subis au titre du régime d’allocation pour perte de gain qui découlent des faits suivants:
 
-- a. non-respect des prescriptions relatives à la convocation à des interventions de la protection civile au sens des art. 27, al. 2, 27*a*, al. 1, let. b, et 33 à 36 LPPCi[^120];
+- a. non-respect des prescriptions relatives à la convocation à des interventions de la protection civile au sens des art. 27, al. 2, 27*a*, al. 1, let. b, et 33 à 36 LPPCi[^121];
 - b. non-respect des prescriptions relatives à l’autorisation d’interventions en faveur de la collectivité au sens de l’art. 27*a*, al. 1, let. b, LPPCi;
 - c. agissements illégaux des comptables d’organisations de protection civile.
 
 <sup>2</sup> Le droit à réparation se prescrit un an après que l’Office fédéral des assurances sociales a eu connaissance du dommage, mais au plus tard dix ans après le dommage. S’il naît d’un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, ce délai est déterminant.
 
-<sup>3</sup> L’Office fédéral des assurances sociales fait valoir sa créance en réparation du dommage par voie de décision. La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^121].
+<sup>3</sup> L’Office fédéral des assurances sociales fait valoir sa créance en réparation du dommage par voie de décision. La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^122].
 
 # Chapitre 2 L’organisation
 
 ###### Art. 21 Organes et dispositions applicables
 
-<sup>1</sup> L’application de la présente loi incombe aux organes de l’assurance-vieillesse et survivants, avec la collaboration des états-majors et unités militaires. Pour la protection civile, l’exécution a lieu en collaboration avec les comptables des organismes de protection; pour le service civil, en collaboration avec l’Office fédéral du service civil[^122] et les établissements d’affectation.[^123]
+<sup>1</sup> L’application de la présente loi incombe aux organes de l’assurance-vieillesse et survivants, avec la collaboration des états-majors et unités militaires. Pour la protection civile, l’exécution a lieu en collaboration avec les comptables des organismes de protection; pour le service civil, en collaboration avec l’Office fédéral du service civil[^123] et les établissements d’affectation.[^124]
 
 <sup>2</sup>
 
-À moins que la présente loi n’en dispose autrement, sont applicables par analogie les dispositions de la LAVS[^124] qui concernent:
+À moins que la présente loi n’en dispose autrement, sont applicables par analogie les dispositions de la LAVS[^125] qui concernent:
 
 - a. les systèmes d’information (art. 49*a*, 49*b* et 72*a*, al. 2, let. b, LAVS);
 - b. le registre des prestations courantes en espèces (art. 49*c*LAVS);
 - c. l’utilisation systématique du numéro AVS (art. 50*c* et 153*b* à 153*i* LAVS);
 - d. les employeurs (art. 51 et 52 LAVS);
 - e. les caisses de compensation (art. 53 à 70 LAVS);
-- f. la Centrale de compensation (art. 71 LAVS).[^125]
+- f. la Centrale de compensation (art. 71 LAVS).[^126]
 
-<sup>2bis</sup> La responsabilité des organes de l’AVS au sens de l’art. 49 LAVS est réglée à l’art. 78 LPGA[^126], ainsi qu’aux art. 52, 70 et 71*a* LAVS, qui s’appliquent par analogie.[^127]
+<sup>2bis</sup> La responsabilité des organes de l’AVS au sens de l’art. 49 LAVS est réglée à l’art. 78 LPGA[^127], ainsi qu’aux art. 52, 70 et 71*a* LAVS, qui s’appliquent par analogie.[^128]
 
-<sup>3</sup> En dérogation à l’art. 78 LPGA, la responsabilité des comptables des états-majors et des unités est soumise à la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^128], celle des comptables des organismes de protection civile, à la loi du 17 juin 1994 sur la protection civile[^129].[^130]
+<sup>3</sup> En dérogation à l’art. 78 LPGA, la responsabilité des comptables des états-majors et des unités est soumise à la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^129], celle des comptables des organismes de protection civile, à la loi du 17 juin 1994 sur la protection civile[^130].[^131]
 
-###### Art. 22[^131] Couverture des frais d’administration
+###### Art. 22[^132] Couverture des frais d’administration
 
-Pour couvrir leurs frais d’administration, les caisses de compensation prélèvent sur leurs affiliés (employeurs, personnes exerçant une activité lucrative indépendante et personnes n’exerçant aucune activité lucrative) des contributions aux frais d’administration. Des subsides, prélevés sur le fonds de compensation du régime des allocations pour perte de gain[^132], peuvent en outre être accordés aux caisses de compensation, pour leurs frais d’administration. L’art. 69 LAVS[^133] est applicable.
+Pour couvrir leurs frais d’administration, les caisses de compensation prélèvent sur leurs affiliés (employeurs, personnes exerçant une activité lucrative indépendante et personnes n’exerçant aucune activité lucrative) des contributions aux frais d’administration. Des subsides, prélevés sur le fonds de compensation du régime des allocations pour perte de gain[^133], peuvent en outre être accordés aux caisses de compensation, pour leurs frais d’administration. L’art. 69 LAVS[^134] est applicable.
 
-###### Art. 23 Surveillance de la Confédération (art. 76 LPGA[^134])[^135]
+###### Art. 23 Surveillance de la Confédération (art. 76 LPGA[^135])[^136]
 
-<sup>1</sup> Les art. 72, 72*a* et 72*b* LAVS[^136] sont applicables par analogie.[^137]
+<sup>1</sup> Les art. 72, 72*a* et 72*b* LAVS[^137] sont applicables par analogie.[^138]
 
-<sup>2</sup> La Commission fédérale de l’assurance-vieillesse et survivants et invalidité[^138], …[^139], institue dans son sein une sous-commission chargée de donner son avis au Conseil fédéral sur l’exécution et le développement ultérieur des dispositions sur les allocations pour perte de gain. La sous-commission a le droit de présenter, de sa propre initiative, des propositions au Conseil fédéral.
+<sup>2</sup> La Commission fédérale de l’assurance-vieillesse et survivants et invalidité[^139], …[^140], institue dans son sein une sous-commission chargée de donner son avis au Conseil fédéral sur l’exécution et le développement ultérieur des dispositions sur les allocations pour perte de gain. La sous-commission a le droit de présenter, de sa propre initiative, des propositions au Conseil fédéral.
 
 # Chapitre 3 Contentieux et dispositions pénales
 
-###### Art. 24[^140] Particularités du contentieux
+###### Art. 24[^141] Particularités du contentieux
 
-<sup>1</sup> En dérogation à l’art. 58, al. 1, LPGA[^141], les décisions et les décisions sur opposition prises par les caisses cantonales de compensation peuvent faire l’objet d’un recours au tribunal des assurances du canton où la caisse de compensation a son siège.
+<sup>1</sup> En dérogation à l’art. 58, al. 1, LPGA[^142], les décisions et les décisions sur opposition prises par les caisses cantonales de compensation peuvent faire l’objet d’un recours au tribunal des assurances du canton où la caisse de compensation a son siège.
 
-<sup>2</sup> En dérogation à l’art. 58, al. 2, LPGA, le Tribunal administratif fédéral connaît des recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut prévoir que cette compétence est attribuée au tribunal des assurances du canton dans lequel l’employeur de l’assuré a son domicile ou son siège. L’art. 85<sup>bis</sup>, al. 2 et 3, LAVS[^142] est applicable par analogie.[^143]
+<sup>2</sup> En dérogation à l’art. 58, al. 2, LPGA, le Tribunal administratif fédéral connaît des recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut prévoir que cette compétence est attribuée au tribunal des assurances du canton dans lequel l’employeur de l’assuré a son domicile ou son siège. L’art. 85<sup>bis</sup>, al. 2 et 3, LAVS[^143] est applicable par analogie.[^144]
 
 ###### Art. 25 Dispositions pénales
 
-Les art. 87 à 91 LAVS[^144] sont applicables aux personnes qui violent les dispositions de la présente loi d’une manière qualifiée dans les articles précités.
+Les art. 87 à 91 LAVS[^145] sont applicables aux personnes qui violent les dispositions de la présente loi d’une manière qualifiée dans les articles précités.
 
 # Chapitre 4 Le financement
 
-###### Art. 26[^145] Principe
+###### Art. 26[^146] Principe
 
 Les prestations prévues par la présente loi sont couvertes par:
 
-- a. les suppléments aux cotisations dues au titre de la LAVS[^146];
+- a. les suppléments aux cotisations dues au titre de la LAVS[^147];
 - b. les ressources tirées du fonds de compensation du régime des allocations pour perte de gain.
 
-###### Art. 27[^147] Suppléments aux cotisations de l’assurance-vieillesse et survivants
+###### Art. 27[^148] Suppléments aux cotisations de l’assurance-vieillesse et survivants
 
-<sup>1</sup> Les assurés et les employeurs visés aux art. 3 et 12 LAVS[^148] sont soumis à l’obligation de payer des cotisations, à l’exception des personnes assurées selon l’art. 2 LAVS.[^149]
+<sup>1</sup> Les assurés et les employeurs visés aux art. 3 et 12 LAVS[^149] sont soumis à l’obligation de payer des cotisations, à l’exception des personnes assurées selon l’art. 2 LAVS.[^150]
 
-<sup>2</sup> Les dispositions de la LAVS sont applicables par analogie à la fixation des cotisations. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les assurés n’exerçant aucune activité lucrative paient une cotisation en fonction de leur condition sociale. La cotisation minimale ne peut être supérieure à 24 francs[^150] par an. La cotisation maximale correspond à 50 fois la cotisation minimale. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et survivants. En l’occurrence, il y a lieu de maintenir le rapport entre le taux en pour cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1, LAVS. L’art. 9<sup>bis</sup> LAVS est applicable par analogie.[^151]
+<sup>2</sup> Les dispositions de la LAVS sont applicables par analogie à la fixation des cotisations. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les assurés n’exerçant aucune activité lucrative paient une cotisation en fonction de leur condition sociale. La cotisation minimale ne peut être supérieure à 24 francs[^151] par an. La cotisation maximale correspond à 50 fois la cotisation minimale. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et survivants. En l’occurrence, il y a lieu de maintenir le rapport entre le taux en pour cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1, LAVS. L’art. 9<sup>bis</sup> LAVS est applicable par analogie.[^152]
 
-<sup>3</sup> Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’assurance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA[^152], sont applicables par analogie.[^153]
+<sup>3</sup> Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’assurance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA[^153], sont applicables par analogie.[^154]
 
-###### Art. 28[^154] Fonds de compensation du régime des allocations pour perte de gain
+###### Art. 28[^155] Fonds de compensation du régime des allocations pour perte de gain
 
 <sup>1</sup> Un fonds est créé sous la dénomination «Fonds de compensation du régime des allocations pour perte de gain» (Fonds de compensation du régime des APG); il est crédité ou débité de toutes les ressources et prestations prévues par la présente loi.
 
 <sup>2</sup> Les avoirs du fonds en liquidités et en placements ne doivent pas, en règle générale, être inférieurs à 50 % des dépenses annuelles.
 
-<sup>3</sup> L’administration du Fonds de compensation du régime des APG est régie par la loi du 16 juin 2017 sur les fonds de compensation[^155].
+<sup>3</sup> L’administration du Fonds de compensation du régime des APG est régie par la loi du 16 juin 2017 sur les fonds de compensation[^156].
 
-# Chapitre 5[^156] Relation avec le droit européen
+# Chapitre 5[^157] Relation avec le droit européen
 
-###### Art. 28a[^157]
+###### Art. 28a[^158]
 
 <sup>1</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^158] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^159] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^159];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^160];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^161];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^162].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^160];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^161];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^162];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^163].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^163] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^164] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -675,24 +675,24 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 <sup>4</sup> Les expressions «États membres de l’Union européenne», «États membres de la Communauté européenne», «États de l’Union européenne» et «États de la Commu-nauté européenne» figurant dans la présente loi désignent les États auxquels s’applique l’accord sur la libre circulation des personnes.
 
-# Chapitre 6[^164] Dispositions finales et transitoires
+# Chapitre 6[^165] Dispositions finales et transitoires
 
-###### Art. 29[^165] Dispositions applicables de la LAVS
+###### Art. 29[^166] Dispositions applicables de la LAVS
 
-Sont applicables par analogie les dispositions suivantes de la LAVS[^166] qui concernent:
+Sont applicables par analogie les dispositions suivantes de la LAVS[^167] qui concernent:
 
 - a. le traitement de données personnelles (art. 49*f* LAVS);
 - b. le remboursement et la prise en charge des frais (art. 95 LAVS).
 
-###### Art. 29a[^167] Communication de données
+###### Art. 29a[^168] Communication de données
 
-Les art. 50*a* et 50*b* LAVS[^168] sont applicables par analogie.
+Les art. 50*a* et 50*b* LAVS[^169] sont applicables par analogie.
 
-###### Art. 30[^169]
+###### Art. 30[^170]
 
-###### Art. 31[^170]
+###### Art. 31[^171]
 
-###### Art. 32[^171]
+###### Art. 32[^172]
 
 ###### Art. 33 Adaptation des décrets cantonaux et des règlements des caisses
 
@@ -702,13 +702,13 @@ Les décrets cantonaux concernant la création des caisses cantonales de compens
 
 <sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 1953.
 
-<sup>2</sup> …[^172]
+<sup>2</sup> …[^173]
 
 <sup>3</sup> Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
 
-# Dispositions finales de la modification du 20 mars 1981[^173]
+# Dispositions finales de la modification du 20 mars 1981[^174]
 
-# Dispositions finales de la modification du 3 octobre 2003[^174]
+# Dispositions finales de la modification du 3 octobre 2003[^175]
 
 ## 1. Allocations aux personnes faisant du service
 
@@ -726,7 +726,7 @@ Les nouvelles dispositions s’appliquent également si l’accouchement est int
 
 <sup>2</sup> Le droit à l’indemnité journalière pour un accouchement qui a eu lieu auparavant est réservé.
 
-# Disposition finale de la modification du 17 mars 2023[^175]
+# Disposition finale de la modification du 17 mars 2023[^176]
 
 Les art. 16*c*<sup>bis</sup> et 16*k*<sup>bis</sup> s’appliquent uniquement aux décès intervenus à partir du jour de l’entrée en vigueur de la modification du 17 mars 2023.
 
@@ -787,121 +787,122 @@ Les art. 16*c*<sup>bis</sup> et 16*k*<sup>bis</sup> s’appliquent uniquement au
 [^55]: Introduit par le ch. I de la LF du 18 déc. 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 288; FF 2019 141).
 [^56]: Introduit par le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742). Voir aussi la disp. fin. de cette mod. à la fin du texte.
 [^57]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 288; FF 2019 141).
-[^58]: Montant adapté selon l’art. 7 al. 2 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
-[^59]: Introduite par le ch. II 4 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
-[^60]: RS 831.20
-[^61]: RS 832.10
-[^62]: RS 832.20
-[^63]: RS 833.1
-[^64]: RS 837.0
-[^65]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
-[^66]: Introduit par le ch. I de la LF du 27 sept. 2019 (RO 2020 4689; FF 2019 3309 3743). Nouvelle teneur selon le ch. II 4 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4525; FF 2019 3941).
-[^67]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Allocation de maternité pour les députées), en vigueur depuis le 1er juil. 2024 (RO 2024 151; FF 2023 934, 1357).
+[^59]: Montant adapté selon l’art. 7 al. 2 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
+[^60]: Introduite par le ch. II 4 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
+[^61]: RS 831.20
+[^62]: RS 832.10
+[^63]: RS 832.20
+[^64]: RS 833.1
+[^65]: RS 837.0
+[^66]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
+[^67]: Introduit par le ch. I de la LF du 27 sept. 2019 (RO 2020 4689; FF 2019 3309 3743). Nouvelle teneur selon le ch. II 4 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4525; FF 2019 3941).
 [^68]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
 [^69]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
 [^70]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
-[^71]: RS 831.10
-[^72]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
-[^73]: RS 830.1
-[^74]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^71]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^72]: RS 831.10
+[^73]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^74]: RS 830.1
 [^75]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
 [^76]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
 [^77]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
 [^78]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
-[^79]: Introduit par le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742). Voir aussi la disp. fin. de cette mod. à la fin du texte.
-[^80]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^79]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^80]: Introduit par le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742). Voir aussi la disp. fin. de cette mod. à la fin du texte.
 [^81]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
 [^82]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
-[^83]: RS 831.20
-[^84]: RS 832.10
-[^85]: RS 832.20
-[^86]: RS 833.1
-[^87]: RS 837.0
-[^88]: Introduit par le ch. II 4 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
-[^89]: RS 830.1
-[^90]: RS 831.20
-[^91]: RS 832.10
-[^92]: RS 832.20
-[^93]: RS 833.1
-[^94]: RS 837.0
-[^95]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
-[^96]: RS 831.10
-[^97]: RS 830.1
-[^98]: RS 210
-[^99]: Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[^100]: RS 830.1
-[^101]: Phrase introduite par l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^102]: RS 830.1
-[^103]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^104]: Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[^105]: RS 830.1
-[^106]: Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1393; FF 1985 I 785).
-[^107]: Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[^108]: RS 836.1
-[^109]: Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[^110]: Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[^111]: RS 830.1
-[^112]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
-[^113]: Introduite par le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^83]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^84]: RS 831.20
+[^85]: RS 832.10
+[^86]: RS 832.20
+[^87]: RS 833.1
+[^88]: RS 837.0
+[^89]: Introduit par le ch. II 4 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
+[^90]: RS 830.1
+[^91]: RS 831.20
+[^92]: RS 832.10
+[^93]: RS 832.20
+[^94]: RS 833.1
+[^95]: RS 837.0
+[^96]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
+[^97]: RS 831.10
+[^98]: RS 830.1
+[^99]: RS 210
+[^100]: Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^101]: RS 830.1
+[^102]: Phrase introduite par l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^103]: RS 830.1
+[^104]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^105]: Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^106]: RS 830.1
+[^107]: Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1393; FF 1985 I 785).
+[^108]: Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^109]: RS 836.1
+[^110]: Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^111]: Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^112]: RS 830.1
+[^113]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
 [^114]: Introduite par le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
-[^115]: Anciennement let. e. Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
-[^116]: Nouvelle teneur selon le ch. II 4 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
-[^117]: RS 831.10
-[^118]: RS 836.1
-[^119]: Introduit par le ch. II 2 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
-[^120]: RS 520.1
-[^121]: RS 172.021
-[^122]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^123]: Phrase introduite par l’art. 93 de la LF du 23 mars 1962 sur la protection civile (RO 1962 1127; FF 1961 II 693). Nouvelle teneur selon le ch. II 2 de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
-[^124]: RS 831.10
-[^125]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
-[^126]: RS 830.1
-[^127]: Introduit par l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
-[^128]: RS 510.10
-[^129]: [RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14. RO 2003 4187 art. 76 ch. 1]. Voir actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la protection civile (RS 520.1).
-[^130]: Introduit par l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^131]: Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
-[^132]: Nouvelle dénomination selon le ch. II let. a de la LF du 18 déc. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 318; FF 1968 II 81). Il a été tenu compte de cette mod. dans tout le texte.
-[^133]: RS 831.10
-[^134]: RS 830.1
-[^135]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^136]: RS 831.10
-[^137]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
-[^138]: Nouvelle dénomination selon le ch. I f de la LF du 19 juin 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1393; FF 1985 I 785).
-[^139]: Partie de phrase abrogée par le ch. I de la LF du 18 déc. 1998, avec effet au 1er juil. 1999 (RO 1999 1571; FF 1998 3013).
-[^140]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^141]: RS 830.1
-[^142]: RS 831.10
-[^143]: Nouvelle teneur selon l’annexe ch. 113 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^144]: RS 831.10
-[^145]: Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
-[^146]: RS 831.10
-[^147]: Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
-[^148]: RS 831.10
-[^149]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^150]: Montant adapté selon l’art. 9 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
-[^151]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^152]: RS 830.1
-[^153]: Introduit par le ch. VII de la LF du 4 oct. 1968 modifiant la loi sur l’AVS (RO 1969 120; FF 1968 I 627). Nouvelle teneur de la phrase selon l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^154]: Nouvelle teneur selon l’annexe ch. II 6 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
-[^155]: RS 830.2
-[^156]: Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
-[^157]: Nouvelle teneur selon l’annexe ch. 8 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
-[^158]: RS 0.142.112.681
-[^159]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avr. 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
-[^160]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
-[^161]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
-[^162]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
-[^163]: RS 0.632.31
-[^164]: Anciennement chap. 5
-[^165]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
-[^166]: RS 831.10
-[^167]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2770; FF 2000 219). Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
-[^168]: RS 831.10
-[^169]: Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318; FF 1968 II 81).
-[^170]: Abrogé par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^171]: Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du CO (Contrat de travail), avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
-[^172]: Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318; FF 1968 II 81).
-[^173]: RO 1982 1676 annexe ch. 3; FF 1976 III 143. Abrogées par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^174]: RO 2005 1429; FF 2002 6998, 2003 1032 2595
-[^175]: RO 2023 680; FF 2022 2515, 2742
+[^115]: Introduite par le ch. I de la LF du 17 mars 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 680; FF 2022 2515, 2742).
+[^116]: Anciennement let. e. Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
+[^117]: Nouvelle teneur selon le ch. II 4 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
+[^118]: RS 831.10
+[^119]: RS 836.1
+[^120]: Introduit par le ch. II 2 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
+[^121]: RS 520.1
+[^122]: RS 172.021
+[^123]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^124]: Phrase introduite par l’art. 93 de la LF du 23 mars 1962 sur la protection civile (RO 1962 1127; FF 1961 II 693). Nouvelle teneur selon le ch. II 2 de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
+[^125]: RS 831.10
+[^126]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^127]: RS 830.1
+[^128]: Introduit par l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^129]: RS 510.10
+[^130]: [RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14. RO 2003 4187 art. 76 ch. 1]. Voir actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la protection civile (RS 520.1).
+[^131]: Introduit par l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^132]: Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
+[^133]: Nouvelle dénomination selon le ch. II let. a de la LF du 18 déc. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 318; FF 1968 II 81). Il a été tenu compte de cette mod. dans tout le texte.
+[^134]: RS 831.10
+[^135]: RS 830.1
+[^136]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^137]: RS 831.10
+[^138]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^139]: Nouvelle dénomination selon le ch. I f de la LF du 19 juin 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1393; FF 1985 I 785).
+[^140]: Partie de phrase abrogée par le ch. I de la LF du 18 déc. 1998, avec effet au 1er juil. 1999 (RO 1999 1571; FF 1998 3013).
+[^141]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^142]: RS 830.1
+[^143]: RS 831.10
+[^144]: Nouvelle teneur selon l’annexe ch. 113 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^145]: RS 831.10
+[^146]: Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
+[^147]: RS 831.10
+[^148]: Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
+[^149]: RS 831.10
+[^150]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^151]: Montant adapté selon l’art. 9 de l’O 23 du 12 oct. 2022 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le 1er janv. 2023 (RO 2022 604).
+[^152]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^153]: RS 830.1
+[^154]: Introduit par le ch. VII de la LF du 4 oct. 1968 modifiant la loi sur l’AVS (RO 1969 120; FF 1968 I 627). Nouvelle teneur de la phrase selon l’annexe ch. 14 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^155]: Nouvelle teneur selon l’annexe ch. II 6 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+[^156]: RS 830.2
+[^157]: Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+[^158]: Nouvelle teneur selon l’annexe ch. 8 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
+[^159]: RS 0.142.112.681
+[^160]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avr. 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+[^161]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
+[^162]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
+[^163]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
+[^164]: RS 0.632.31
+[^165]: Anciennement chap. 5
+[^166]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^167]: RS 831.10
+[^168]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2770; FF 2000 219). Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^169]: RS 831.10
+[^170]: Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318; FF 1968 II 81).
+[^171]: Abrogé par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^172]: Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du CO (Contrat de travail), avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
+[^173]: Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318; FF 1968 II 81).
+[^174]: RO 1982 1676 annexe ch. 3; FF 1976 III 143. Abrogées par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^175]: RO 2005 1429; FF 2002 6998, 2003 1032 2595
+[^176]: RO 2023 680; FF 2022 2515, 2742
