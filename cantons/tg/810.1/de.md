@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "810.1"
-title: "Gesetz über das Gesundheitswesen"
+title: "Gesundheitsgesetz"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/237356/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "pdf"
 ---
 
 810.1
 
-Gesetz über das Gesundheitswesen (Gesundheitsgesetz,
-GG)
-vom 3. Dezember 2014 (Stand 1. September 2015)
+Gesundheitsgesetz * (GG)
+vom 3. Dezember 2014 (Stand 1. Juli 2024)
 
 1. Allgemeines
 § 1
@@ -35,11 +34,11 @@ Gemeinden übertragen ist.
 2 Er ist insbesondere zuständig für:
 1.
 die Sicherstellung der stationären Gesundheitsversorgung einschliesslich des
-Rettungswesens, soweit nicht die Gemeinden oder Dritte zuständig sind;
+Rettungswesens, soweit nicht die Gemeinden oder Dritte zuständig sind
 2.
 die übergeordnete Spitalplanung und Pflegeheimplanung gemäss dem Bundesgesetz über die Krankenversicherung (KVG)1) und den kantonalrechtlichen
-Vollzugsbestimmungen dazu;
-
+Vollzugsbestimmungen dazu
+3. * die Aufsicht über die Einrichtungen und Organisationen des Gesundheitswesens und die in diesen Berufen tätigen Personen
 1)
 
 SR 832.10
@@ -49,28 +48,28 @@ SR 832.10
 1
 
 810.1
+4.
+5.
 
 GG
 
-3.
+Massnahmen in ausserordentlichen Lagen sowie die Verhütung und Bekämpfung übertragbarer Krankheiten
+die übergeordnete Planung, Koordination und Aufsicht der Gesundheitsvorsorge
 
-die Aufsicht über die Institutionen des Gesundheitswesens und die in diesen
-Berufen tätigen Personen;
-4.
-Massnahmen in ausserordentlichen Lagen sowie die Verhütung und Bekämpfung übertragbarer Krankheiten;
-5.
-die übergeordnete Planung, Koordination und Aufsicht der Gesundheitsvorsorge.
-3 Der Kanton beauftragt die Betriebsgesellschaft des Verbundes der kantonalen
-Krankenanstalten mit dem Betrieb von stationären Einrichtungen gemäss Abs. 2
-Ziff. 1. Darüber hinaus kann er weitere Einrichtungen für Kranke und Verunfallte
-betreiben oder betreiben lassen. Er fördert in Zusammenarbeit mit der IV-Stelle die
-Wiedereingliederung von Kranken und Menschen mit Behinderung.
-4 Er fördert die Aus- und Weiterbildung in Berufen des Gesundheitswesens. Der Regierungsrat ist zuständig für den Abschluss von Vereinbarungen über Beiträge oder
+…*
+Er fördert die Aus- und Weiterbildung in Berufen des Gesundheitswesens. Der Regierungsrat ist zuständig für den Abschluss von Vereinbarungen über Beiträge oder
 Beteiligungen an privaten oder ausserkantonalen Einrichtungen.
-5 Der Regierungsrat kann in Ausübung seiner Vollzugskompetenz gemäss § 43
-Abs. 2 der Kantonsverfassung (KV)1) den Beitritt zu interkantonalen Vereinbarungen beschliessen, welche das Angebot und die Finanzierung von ausserkantonalen
-Spitalbehandlungen gemäss dem KVG2) sowie die Finanzierung der Weiterbildungskosten von Ärzten und Ärztinnen gemäss dem Bundesgesetz über die universitären
-Medizinalberufe (MedBG)3)regeln.
+5 Der Regierungsrat kann den Beitritt zu interkantonalen Vereinbarungen beschliessen, die das Angebot und die Finanzierung der Aus- und Weiterbildungskosten von
+Ärzten und Ärztinnen gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)1) sowie die Finanzierung der Aus- und
+Weiterbildungskosten von Gesundheitsberufen regeln. *
+3
+4
+
+§ 3a *
+Spital Thurgau AG
+1 Der Kanton beauftragt die Spital Thurgau AG mit dem Betrieb von stationären Einrichtungen gemäss § 3 Abs. 2 Ziff. 1. Er kann weitere Einrichtungen für Kranke und
+Verunfallte betreiben oder betreiben lassen. Er fördert in Zusammenarbeit mit der
+IV-Stelle die Wiedereingliederung von Kranken und Menschen mit Behinderung.
 § 4
 Aufsicht
 1 Der Regierungsrat übt die Aufsicht über das Gesundheitswesen aus.
@@ -82,32 +81,26 @@ Instanz übertragen ist.
 oder eine Kantonszahnärztin, einen Kantonsapotheker oder eine Kantonsapothekerin, einen Kantonschemiker oder eine Kantonschemikerin sowie die Amtsärzte und
 Amtsärztinnen.
 3 Das Departement für Inneres und Volkswirtschaft (DIV) ist im gleichen Sinn für
-den Vollzug im Bereich der Veterinärmedizin zuständig. Es bezeichnet einen
-Kantonstierarzt oder eine Kantonstierärztin. Es ist für die gesundheitspolizeiliche
-Aufsicht über die Tierärzte und Tierärztinnen zuständig.
-
+den Vollzug im Bereich der Veterinärmedizin zuständig. *
+§ 6
+Ethikkommission
+1 Der Regierungsrat ernennt eine kantonale Ethikkommission oder beschliesst den
+Beitritt zu einer interkantonalen Ethikkommission.
 1)
-2)
-3)
 
 2
 
-RB 101
-SR 832.10
 SR 811.11
 
 GG
 
 810.1
 
-§ 6
-Ethikkommission
-1 Der Regierungsrat ernennt eine kantonale Ethikkommission oder beschliesst den
-Beitritt zu einer interkantonalen Ethikkommission.
-2 Die Ethikkommission nimmt die Aufgaben wahr, die ihr durch Gesetz und Verordnung insbesondere im Bereich der Forschung und der Fortpflanzungsmedizin sowie
+Die Ethikkommission nimmt die Aufgaben wahr, die ihr durch Gesetz und Verordnung insbesondere im Bereich der Forschung und der Fortpflanzungsmedizin sowie
 im Heilmittelbereich übertragen sind. Sie begutachtet und überwacht klinische und
 wissenschaftliche Versuche mit Heilmitteln sowie die Forschung am Menschen, soweit nichts anderes geregelt ist.
 3 Gegen Entscheide der Ethikkommission kann beim zuständigen Departement Rekurs geführt werden. Die Vereinbarungskantone regeln den Rechtsweg gegen Entscheide der interkantonalen Ethikkommission.
+2
 
 2.2. Aufgaben der Gemeinden
 § 7
@@ -115,19 +108,19 @@ Aufgaben
 1 Die Gemeinden erfüllen die Aufgaben, die ihnen durch die Gesetzgebung zugewiesen sind. Sie sind insbesondere zuständig für:
 1.
 die Überwachung der Orts- und Wohnhygiene sowie die Anordnung und den
-Vollzug gesundheitspolizeilicher Massnahmen auf ihrem Gebiet;
+Vollzug gesundheitspolizeilicher Massnahmen auf ihrem Gebiet
 2.
-die Mütter- und Väterberatung, Kleinkinderberatung, Familien- und Erziehungsberatung, Jugendberatung, Paar- und Erwachsenenberatung, Suchtberatung sowie das Angebot weiterer vom Gesetz oder durch Leistungsvereinbarungen mit dem Kanton vorgesehener Beratungsstellen;
+die Mütter- und Väterberatung, Kleinkinderberatung, Familien- und Erziehungsberatung, Jugendberatung, Paar- und Erwachsenenberatung, Suchtberatung sowie das Angebot weiterer vom Gesetz oder durch Leistungsvereinbarungen mit dem Kanton vorgesehener Beratungsstellen
 3.
-die zielgruppenorientierte Umsetzung von Gesundheitsförderungs- und Präventionsmassnahmen;
+die zielgruppenorientierte Umsetzung von Gesundheitsförderungs- und Präventionsmassnahmen
 4.
 die ambulante Kranken- und Gesundheitspflege sowie die Hilfe und Betreuung zu Hause im Sinne von § 22 des Gesetzes über die Krankenversicherung
-(TG KVG)1);
+(TG KVG)1)
 5.
 die stationäre Pflegeversorgung im Pflegeheim im Sinne von § 15 TG KVG
-ohne die stationäre Akut- und Übergangspflege;
+ohne die stationäre Akut- und Übergangspflege
 6.
-das Bestattungswesen.
+das Bestattungswesen
 2 Sie können diese Aufgaben zusammen mit anderen Gemeinden lösen oder privaten
 oder öffentlich-rechtlichen Körperschaften übertragen.
 3 Die Gemeinden unterstützen die kantonalen Organe beim Vollzug der Gesundheitsgesetzgebung. Sie können weitere Aufgaben im Bereich des Gesundheitswesens
@@ -144,22 +137,18 @@ RB 832.1
 GG
 
 3. Berufe des Gesundheitswesens
-3.1. Allgemeine Bestimmungen
+3.1. Begriffe *
 § 8
-Berufsausübung
-1 Selbständig übt einen Beruf des Gesundheitswesens aus, wer in eigener fachlicher
-Verantwortung:
-1.
-Krankheiten, Verletzungen, sonstige gesundheitliche Beeinträchtigungen oder
-Störungen der physischen oder psychischen Gesundheit an Mensch und Tier
-vorbeugt, feststellt oder behandelt;
-2.
-Mittel zur Vorbeugung, Erkennung und Behandlung von Gesundheitsstörungen an Mensch und Tier (Heilmittel) in Verkehr bringt oder anwendet;
-3.
-medizinische Analysen durchführt und Diagnosen oder Gutachten erstellt;
-4.
-Schwangere vor oder während der Geburt behandelt oder betreut sowie die
-Nachbetreuung von Mutter und Kind nach der Geburt besorgt;
+Berufe des Gesundheitswesens *
+1 In eigener fachlicher Verantwortung übt einen Beruf des Gesundheitswesens aus,
+wer *
+1. * Krankheiten, Verletzungen, sonstige gesundheitliche Beeinträchtigungen oder
+Störungen der physischen oder psychischen Gesundheit vorbeugt, feststellt
+oder behandelt,
+2. * Heilmittel in Verkehr bringt oder anwendet,
+3. * medizinische Analysen durchführt und Diagnosen oder Gutachten erstellt,
+4. * Schwangere vor oder während der Geburt behandelt oder betreut sowie die
+Nachbetreuung von Mutter und Kind nach der Geburt besorgt,
 5.
 an Kranken, Verletzten, sonstig gesundheitlich Beeinträchtigten oder an
 Schwangeren anderweitige auf Heilung oder Linderung ausgerichtete Tätigkeiten vornimmt oder
@@ -167,65 +156,73 @@ Schwangeren anderweitige auf Heilung oder Linderung ausgerichtete Tätigkeiten v
 in anderer Weise einen Beruf des Gesundheitswesens ausübt, der aufgrund der
 Bundesgesetzgebung einer Bewilligung im Gesundheitswesen bedarf oder zur
 Abrechnung gegenüber der Krankenversicherung berechtigt.
-2 Unselbständig übt den Beruf aus, wer unter der fachlichen Aufsicht und Verantwortung einer Person gemäss Abs. 1 tätig ist.
-§ 9
-Bewilligungspflicht
-1 Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen, Chiropraktoren und Chiropraktorinnen sowie Apotheker und Apothekerinnen bedürfen für die selbständige und
-unselbständige Berufsausübung in stationären und ambulanten Einrichtungen des
-Gesundheitswesens einer Bewilligung des zuständigen Departementes.
-2 Angehörige anderer Berufe des Gesundheitswesens im Bereich der Humanmedizin
-bedürfen für die selbständige Berufsausübung einer Bewilligung des zuständigen
-Departementes.
-3 Tierärzte und Tierärztinnen bedürfen für die selbständige Berufsausübung einer
-Bewilligung des zuständigen Departementes.
-4 Der Regierungsrat bezeichnet die bewilligungspflichtigen Berufe gemäss Abs. 2
-und regelt unter Vorbehalt des übergeordneten Rechts die fachlichen Anforderungen
-und den Tätigkeitsbereich.
+2 Unter fachlicher Aufsicht übt einen Beruf des Gesundheitswesens aus, wer unter
+der Verantwortung einer Person gemäss Abs. 1 tätig ist. *
+3 Als universitäre Medizinalberufe gelten die Berufe gemäss MedBG und dem Bundesgesetz über die Psychologieberufe (PsyG)1). *
+4 Als Gesundheitsberufe gelten die Berufe gemäss dem Bundesgesetz über die Gesundheitsberufe (GesBG)2). *
+5 Die kantonalen Gesundheitsberufe sind: *
+1.
+Dentalhygieniker und Dentalhygienikerin
+2.
+Drogist und Drogistin
+3.
+Klinischer Logopäde und klinische Logopädin
+4.
+Komplementärtherapeut und Komplementärtherapeutin
+5.
+Leiter und Leiterin eines medizinischen Labors
+6.
+Medizinischer Masseur und medizinische Masseurin
+7.
+Naturheilpraktiker und Naturheilpraktikerin
+8.
+Podologe und Podologin
+9.
+Rettungssanitäter und Rettungssanitäterin
+10. Zahnprothetiker und Zahnprothetikerin
+11. Zahntechniker und Zahntechnikerin
+1)
+2)
 
 4
+
+SR 935.81
+SR 811.21
 
 GG
 
 810.1
 
+3.2 Bewilligungen *
+§ 9
+Berufsausübungsbewilligung *
+1 Einer Bewilligung bedürfen: *
+1. * Personen, die in eigener fachlicher Verantwortung tätig sind
+2. * Angehörige der universitären Medizinalberufe, die unter fachlicher Aufsicht
+tätig sind
+2 Wer sich in der Ausbildung zu einem Gesundheitsberuf befindet, darf zur Erfüllung
+der Ausbildungsverpflichtung als Praktikant oder Praktikantin beschäftigt werden.
+Praktikanten und Praktikantinnen dürfen nur unter ständiger Aufsicht der fachlich
+verantwortlichen Person bewilligungspflichtige Tätigkeiten vornehmen. *
+3 Die Berufsausübung von unter fachlicher Aufsicht stehenden Personen eines Gesundheitsberufs ist nicht bewilligungspflichtig. Die unter fachlicher Aufsicht tätigen
+Personen müssen über das Diplom verfügen, das für die Tätigkeit in eigener fachlicher Verantwortung erforderlich ist. Die fachlich verantwortliche Person stellt die
+Aufsicht sicher. *
+4 Der Regierungsrat regelt die Bewilligungsvoraussetzungen und die Tätigkeitsbereiche der kantonalen Gesundheitsberufe. *
 § 10
 Bewilligungserteilung
-1 Die Bewilligung zur selbständigen oder unselbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person:
-1.
-über die von der Gesetzgebung verlangten Fachkenntnisse verfügt;
-2.
-Gewähr für eine einwandfreie Berufsausübung bietet und
-3.
-vertrauenswürdig ist.
-2 Wer selbständig einen Beruf des Gesundheitswesens ausüben will, muss über geeignete Ausrüstungen, Einrichtungen und Räumlichkeiten verfügen sowie den Abschluss einer angemessenen Berufshaftpflichtversicherung nachweisen. Das zuständige Departement kann in begründeten Fällen Bewilligungen für nicht ortsgebundene Tätigkeiten erteilen.
-3 Bewilligungen können mit Auflagen verbunden und befristet werden.
-4 Der Regierungsrat regelt die Einzelheiten der Bewilligungserteilung.
-§ 11
-Privatapotheke
-1 Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen, Chiropraktoren und Chiropraktorinnen sowie Tierärzte und Tierärztinnen, die über eine Bewilligung zur selbständigen Berufsausübung verfügen, können mit Bewilligung des zuständigen Departementes eine Privatapotheke führen. Die Bewilligung berechtigt zur Abgabe von
-Heilmitteln ausschliesslich an die eigenen Patienten und Patientinnen.
-2 Der Regierungsrat regelt die Voraussetzungen für die Führung einer Privatapotheke sowie den Detailhandel mit Medikamenten.
-§ 12
-Bewilligungsentzug
-1 Die Bewilligung wird entzogen, wenn die Voraussetzungen für deren Erteilung
-nicht mehr vorliegen, insbesondere wenn der Inhaber oder die Inhaberin:
-1.
-schwerwiegend oder wiederholt Berufspflichten verletzt;
-2.
-Auflagen und Bedingungen nicht einhält;
-3.
-andere Handlungen oder Unterlassungen begeht, die mit seiner oder ihrer Vertrauensstellung nicht vereinbar sind.
-§ 13
-Erlöschen der Bewilligung
-1 Die Bewilligung erlischt mit:
-1.
-dem Tod des Bewilligungsinhabers oder der Bewilligungsinhaberin;
-2.
-dem in einem Strafverfahren rechtskräftig ausgesprochenen Berufsverbot;
-3.
-der schriftlichen Verzichtserklärung des Bewilligungsinhabers oder der Bewilligungsinhaberin gegenüber der zuständigen Behörde;
-4.
-der Vollendung des 70. Altersjahres. Die Bewilligung kann auf Gesuch hin jeweils um drei Jahre verlängert werden.
+1 Die Bewilligungserteilung zur Berufsausübung in eigener fachlicher Verantwortung von universitären Medizinalberufen richtet sich nach dem MedBG und dem
+PsyG. Die Bewilligung wird in der Regel unbefristet erteilt. *
+2 Die Bewilligungserteilung zur Berufsausübung in eigener fachlicher Verantwortung von Gesundheitsberufen richtet sich nach dem GesBG und der Gesundheitsberufeverordnung (GesBV)1). Die Bewilligung wird in der Regel unbefristet erteilt. *
+3 … *
+4 Die Bewilligungserteilung zur Berufsausübung unter fachlicher Aufsicht von universitären Medizinalberufen richtet sich sinngemäss nach dem MedBG oder PsyG.
+Die Bewilligung wird in der Regel befristet erteilt. *
+5 Eine Bewilligung setzt in jedem Fall geeignete Ausrüstung, Einrichtung und
+Räumlichkeiten voraus. *
+6 Der Regierungsrat regelt die Einzelheiten der Bewilligungserteilung. *
+
+1)
+
+RB 811.121
 
 5
 
@@ -233,25 +230,54 @@ der Vollendung des 70. Altersjahres. Die Bewilligung kann auf Gesuch hin jeweils
 
 GG
 
-§ 14
-Bewilligungspflicht bei Stellvertretung
-1 Ist eine Person mit selbständiger Berufsausübungsbewilligung an der Berufsausübung verhindert, vorübergehend abwesend oder ist sie verstorben, kann sie beziehungsweise können ihre Erben einen Stellvertreter oder eine Stellvertreterin einsetzen, sofern die Stellvertretung nicht anderweitig geregelt ist.
-2 Dauert die Vertretung mehr als vier Wochen, ist dies vorgängig der zuständigen
-Behörde anzuzeigen. Bei einer Dauer von mehr als drei Monaten ist jeweils eine befristete Bewilligung des zuständigen Departementes einzuholen. Tierärzte und
-Tierärztinnen sind von dieser Verpflichtung befreit.
-3 Der Stellvertreter oder die Stellvertreterin hat die Voraussetzungen gemäss § 10 zu
-erfüllen und handelt fachlich eigenverantwortlich.
-§ 15
-Meldepflichtige Tätigkeit
-1 Inhaber und Inhaberinnen einer ausländischen Berufsausübungsbewilligung zeigen
-dem zuständigen Departement an, wenn sie in Anwendung des bilateralen Abkommens vom 21. Juni 1999 über die Personenfreizügigkeit 1) eine bewilligungspflichtige Tätigkeit während höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton Thurgau ausüben wollen.
-2 Sie legen der Anzeige
+§ 10a * Meldepflicht
+1 Die in eigener Verantwortung tätige Person meldet der zuständigen Stelle schriftlich insbesondere:
 1.
-eine Bescheinigung über die Rechtmässigkeit der Berufsausübung im Herkunftsstaat sowie
+Aufnahme, Verlegung und Aufgabe der Tätigkeit
 2.
-eine Bescheinigung der zuständigen eidgenössischen oder kantonalen Behörden über die Gleichwertigkeit der erforderlichen Diplome und Weiterbildungstitel bei.
-3 Von der Meldepflicht befreit sind Personen, die über eine Berufsausübungsbewilligung eines Nachbarkantons verfügen und von ihrer dortigen Niederlassung aus
-Hausbesuche im Kanton durchführen.
+Ausübung der Tätigkeit an mehr als einem Standort
+3.
+Namenswechsel
+4.
+für die Tätigkeit wesentliche personelle Mutationen
+§ 11
+Privatapotheke
+1 Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen, Chiropraktoren und Chiropraktorinnen und Naturheilpraktiker und Naturheilpraktikerinnen, die über eine Bewilligung in eigener fachlicher Verantwortung verfügen, sowie Spitäler, Alters- und Pflegeheime und ambulante ärztliche Einrichtungen können mit Bewilligung des zuständigen Departements eine Privatapotheke führen. Die Bewilligung berechtigt zur Abgabe von Heilmitteln ausschliesslich an die eigenen Patienten und Patientinnen. *
+2 Der Regierungsrat regelt die Voraussetzungen für die Führung einer Privatapotheke sowie den Detailhandel mit Medikamenten.
+§ 12
+Bewilligungsentzug
+1 Die Bewilligung wird entzogen, wenn die Voraussetzungen für deren Erteilung
+nicht mehr vorliegen, insbesondere wenn der Inhaber oder die Inhaberin:
+1.
+schwerwiegend oder wiederholt Berufspflichten verletzt
+2.
+Auflagen und Bedingungen nicht einhält
+3.
+andere Handlungen oder Unterlassungen begeht, die mit seiner oder ihrer Vertrauensstellung nicht vereinbar sind
+§ 13
+Erlöschen der Bewilligung
+1 Die Bewilligung erlischt mit:
+1. * …
+2. * einem rechtskräftig ausgesprochenen Berufsverbot
+3. * der schriftlichen Verzichtserklärung des Bewilligungsinhabers oder der Bewilligungsinhaberin gegenüber der zuständigen Behörde
+4. * der Vollendung des 70. Altersjahrs
+§ 13a * Bewilligung nach Vollendung des 70. Altersjahrs
+1 Nach Vollendung des 70. Altersjahrs kann die Bewilligung auf Gesuch hin um bis
+zu drei Jahre verlängert werden. Mehrere Verlängerungen sind zulässig.
+
+6
+
+GG
+
+810.1
+
+Die Bewilligung wird verlängert, wenn die gesuchstellende Person zusätzlich zu
+den allgemeinen Bewilligungsvoraussetzungen ein vertrauensärztliches Attest eines
+Facharztes oder einer Fachärztin für Arbeitsmedizin vorlegt, das bestätigt, dass die
+gesuchstellende Person sowohl physisch als auch psychisch zur einwandfreien Berufsausübung fähig ist.
+2
+
+§ 14–15 * …
 § 16
 Verbot der Heiltätigkeit
 1 Erweist sich eine bewilligungsfreie Heiltätigkeit als gesundheitsgefährdend, kann
@@ -259,17 +285,6 @@ das zuständige Departement dem Verursacher oder der Verursacherin die Ausübung
 verbieten.
 2 Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen dem zuständigen Departement Wahrnehmungen mit, die für ein Tätigkeitsverbot erheblich
 sein können.
-
-1)
-
-6
-
-SR 0.142.112.681
-
-GG
-
-810.1
-
 § 17
 Veröffentlichung
 1 Über die Erteilung, den Entzug und das Erlöschen einer Bewilligung sowie über
@@ -277,7 +292,8 @@ das Verbot einer Heiltätigkeit können die zuständigen Organe die Öffentlichk
 geeigneter Art und Weise informieren, soweit dies zum Schutz der Gesundheit der
 Bevölkerung notwendig ist.
 
-3.2. Berufsausübung
+3.2. … *
+3.3 Berufspflichten *
 § 18
 Beistandspflicht
 1 Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen, Apotheker und Apothekerinnen sowie Chiropraktoren und Chiropraktorinnen sind verpflichtet, in dringenden
@@ -286,29 +302,29 @@ Fällen Beistand zu leisten.
 Notfalldienst
 1 Die kantonalen Standesorganisationen der Ärzte und Ärztinnen, Zahnärzte und
 Zahnärztinnen sowie der Apotheker und Apothekerinnen haben für eine zweckmässige Organisation des Notfalldienstes zu sorgen. Sie regeln die sich aus dem Notfalldienst ergebenden Rechte und Pflichten.
-2 Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Apotheker und Apothekerinnen mit Bewilligung zur selbständigen oder unselbständigen Berufsausübung
-sind unabhängig von ihrer persönlichen Mitgliedschaft zur Beteiligung am Notfalldienst ihrer kantonalen Standesorganisation verpflichtet. Wer Notfalldienst leistet,
-hat den Aufenthaltsort während dieser Zeit so zu wählen, dass der Notfalldienst
-gewährleistet ist.
-3 Ist eine zum Notfalldienst verpflichtete Medizinalperson aus wichtigen Gründen
-verhindert, diesen zu leisten, kann sie die kantonale Standesorganisation auf Gesuch
-hin von der Pflicht zur Notfalldienstleistung befreien. In diesen Fällen hat sie eine
-Ersatzabgabe von 1.5 % des AHV-pflichtigen Einkommens aus ärztlicher Tätigkeit
-am Patienten zu leisten, maximal jedoch Fr. 5'000 pro Jahr. Die Standesorganisationen regeln die Einzelheiten.
-4 Die Ersatzabgaben werden zur Organisation und Sicherstellung des Notfalldienstes
-verwendet und fliessen zu diesem Zweck in den Notfalldienstfonds der jeweiligen
-Standesorganisation.
-5 Entscheide der Standesorganisationen über die Entbindung oder den Ausschluss
-von der Notfalldienstpflicht sowie über die Leistung von Ersatzabgaben können
-beim zuständigen Departement angefochten werden.
-6 Der Regierungsrat kann mit den Standesorganisationen Leistungsvereinbarungen
-über den Notfalldienst abschliessen.
 
 7
 
 810.1
 
 GG
+
+Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Apotheker und Apothekerinnen mit Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung
+oder unter fachlicher Aufsicht sind unabhängig von ihrer persönlichen Mitgliedschaft zur Beteiligung am Notfalldienst ihrer Standesorganisation verpflichtet. Wer
+Notfalldienst leistet, hat den Aufenthaltsort während dieser Zeit so zu wählen, dass
+der Notfalldienst gewährleistet ist. *
+3 Ist eine zum Notfalldienst verpflichtete Medizinalperson aus wichtigen Gründen
+verhindert, diesen zu leisten, kann sie die Standesorganisation auf Gesuch hin von
+der Pflicht zur Notfalldienstleistung entbinden. In diesen Fällen hat sie eine Ersatzabgabe von 1.5 % des AHV-pflichtigen Einkommens aus ärztlicher Tätigkeit am Patienten zu leisten, maximal jedoch Fr. 5'000 pro Jahr. Die Standesorganisationen regeln die Einzelheiten. *
+4 Die Ersatzabgaben werden zur Organisation und Sicherstellung des Notfalldienstes
+verwendet und fliessen zu diesem Zweck in den Notfalldienstfonds der jeweiligen
+Standesorganisation.
+5 Entscheide der Standesorganisationen über die Entbindung von der Notfalldienstpflicht sowie über die Leistung von Ersatzabgaben können beim zuständigen Departement angefochten werden. *
+6 Das Departement kann bei Härtefällen auf Gesuch hin von der Notfalldienstpflicht
+mit gleichzeitiger Befreiung von der Ersatzabgabe entbinden. Es entscheidet abschliessend. *
+7 Der Regierungsrat kann mit den Standesorganisationen Leistungsvereinbarungen
+über den Notfalldienst abschliessen. *
+2
 
 § 20
 Aufzeichnungs- und Aufbewahrungspflicht
@@ -317,28 +333,13 @@ und jede Patientin in schriftlicher oder elektronischer Form eine Patientendokum
 Diagnosen, Medikation, Therapie und Pflege.
 2 Der Patient oder die Patientin kann die Dokumentation einsehen und eine Kopie
 verlangen.
-3 Die Dokumentation ist während mindestens zehn Jahren nach Abschluss der letzten
-Behandlung aufzubewahren.
+3 Die Dokumentation ist während mindestens 20 Jahren nach Abschluss der letzten
+Behandlung aufzubewahren. *
 4 Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgen dafür, dass auch
 nach ihrem Tod oder bei Betriebsaufgabe die Dokumentationen für die Patienten
 und Patientinnen unter Wahrung des Berufsgeheimnisses zugänglich bleiben.
 5 Die Aufbewahrung von Dokumentationen durch kantonale Amtsstellen ist gebührenpflichtig.
 6 Der Regierungsrat regelt die Einzelheiten der Aufbewahrungspflicht.
-§ 21
-Werbung
-1 Die Bekanntmachung der Berufstätigkeit und des Angebots müssen sachlich sein.
-Verboten ist aufdringliche oder irreführende Werbung sowie die Verwendung
-falscher oder irreführender Titel und Berufsbezeichnungen.
-
-3.3. Berufsgeheimnis und Auskünfte an Dritte
-§ 22
-Berufsgeheimnis
-1 Personen, die in Berufen des Gesundheitswesens im Bereich der Humanmedizin tätig sind, sowie ihre Hilfspersonen, haben über Tatsachen, die ihnen infolge ihres
-Berufs anvertraut worden sind oder von denen sie in Ausübung ihres Berufs Kenntnis erhalten haben, Verschwiegenheit zu wahren.
-2 Vom Berufsgeheimnis kann der Patient oder die Patientin, zur Wahrung schutzwürdiger Interessen auch der Vorsteher oder die Vorsteherin des zuständigen Departementes befreien. Innerhalb von Institutionen wird die Zustimmung des Patienten
-oder der Patientin vermutet.
-3 Personen, die der Geheimhaltungspflicht unterstehen, sind zur Durchsetzung von
-Forderungen aus dem Behandlungsverhältnis gegenüber der beauftragten Inkassostelle oder den zuständigen Behörden vom Berufsgeheimnis befreit.
 
 8
 
@@ -346,53 +347,30 @@ GG
 
 810.1
 
-§ 23
-Anzeige
-1 Die Inhaber oder Inhaberinnen einer Bewilligung haben ungeachtet des Berufsgeheimnisses aussergewöhnliche Todesfälle unverzüglich den Stafverfolgungsbehörden zu melden. Wahrnehmungen, die auf eine Gefährdung der öffentlichen Gesundheit schliessen lassen, sind unverzüglich einem Amtsarzt oder einer Amtsärztin zu
-melden.
-2 Sie sind ohne Entbindung vom Berufsgeheimnis gemäss § 22 Abs. 2 berechtigt,
-1.
-den Strafverfolgungsbehörden Verdachtsfälle zu melden, die auf ein Verbrechen oder Vergehen schliessen lassen;
-2.
-den Kindes- und Erwachsenenschutzbehörden gemäss Art. 443 des Schweizerischen Zivilgesetzbuches (ZGB)1) Meldung zu erstatten.
+§ 21
+Titel und Berufsbezeichnungen *
+1 Die Verwendung falscher oder irreführender Titel und Berufsbezeichnungen ist
+verboten. *
+2 Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über
+die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Orts der verleihenden Hochschule oder des Herkunftsstaats verwendet werden. *
+3 Die Verwendung von Fachtiteln und die Bezeichnung als Spezialist oder Spezialistin, als Fach- oder Spezialpraxis sowie als Fach- oder Spezialklinik für eine bestimmte Fachrichtung setzen einen eidgenössischen oder eidgenössisch anerkannten
+ausländischen Weiterbildungstitel oder einen Weiterbildungstitel eines gesamtschweizerischen Berufsverbands voraus. *
+4 Hinweise auf besondere Fachkenntnisse setzen den Nachweis theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Bereich voraus. *
 
-4. Einrichtungen des Gesundheitswesens
-§ 24
-Betriebsbewilligung
-1 Eine Betriebsbewilligung des zuständigen Departementes benötigen insbesondere
-folgende Einrichtungen und Organisationen des Gesundheitswesens:
-1.
-Einrichtungen der Akutsomatik, Psychiatrie und Rehabilitation (Spitäler) sowie Geburtshäuser;
-2.
-Alters- und Pflegeheime, die mehr als vier Betten betreiben;
-3.
-Tages- und Nachtkliniken;
-4.
-Einrichtungen der Akut- und Übergangspflege;
-5.
-Organisationen der spitalexternen Kranken- und Gesundheitspflege (Spitex);
-6.
-öffentliche Apotheken;
-7.
-Drogerien;
-8.
-medizinische Laboratorien;
-9.
-Krankentransport- und Rettungsunternehmen.
-2 Für die Bewilligung von Krankentransport- und Rettungsunternehmen muss ein
-Versorgungsbedarf ausgewiesen sein.
-3 Der Regierungsrat regelt die Einzelheiten der Bewilligungserteilung. Für den Entzug der Bewilligung gilt § 12 sinngemäss.
-§ 25
-Ambulante ärztliche Einrichtungen
-1 Unter die Bewilligungspflicht fallen:
-1.
-Einrichtungen gemäss Art. 36a des Bundesgesetzes über die Krankenversicherung (KVG)2), die der ambulanten Krankenpflege durch Ärzte und Ärztinnen
-dienen;
-1)
-2)
-
-SR 210
-SR 832.10
+3.3. … *
+§ 22
+Berufsgeheimnis
+1 Personen, die in Berufen des Gesundheitswesens im Bereich der Humanmedizin tätig sind, sowie ihre Hilfspersonen, haben über Tatsachen, die ihnen infolge ihres
+Berufs anvertraut worden sind oder von denen sie in Ausübung ihres Berufs Kenntnis erhalten haben, Verschwiegenheit zu wahren.
+2 Vom Berufsgeheimnis kann der Patient oder die Patientin befreien, zur Wahrung
+schutzwürdiger Interessen auch der Chef oder die Chefin des zuständigen Departements. Innerhalb von Einrichtungen und Organisationen des Gesundheitswesens
+wird die Zustimmung des Patienten oder der Patientin vermutet. *
+3 Personen, die der Geheimhaltungspflicht unterstehen, sind zur Durchsetzung von
+Forderungen aus dem Behandlungsverhältnis gegenüber der beauftragten Inkassostelle oder den zuständigen Behörden vom Berufsgeheimnis befreit.
+§ 22a * Berufspflichten von kantonalen Gesundheitsberufen
+1 Die Berufspflichten von Personen, die einen vom Regierungsrat bezeichneten
+kantonalen Gesundheitsberuf in eigener fachlicher Verantwortung ausüben, richten
+sich sinngemäss nach dem GesBG.
 
 9
 
@@ -400,49 +378,123 @@ SR 832.10
 
 GG
 
+§ 23
+Anzeige
+1 Die Inhaber oder Inhaberinnen einer Bewilligung haben ungeachtet des Berufsgeheimnisses aussergewöhnliche Todesfälle unverzüglich den Stafverfolgungsbehörden zu melden. Wahrnehmungen, die auf eine Gefährdung der öffentlichen Gesundheit schliessen lassen, sind unverzüglich einem Amtsarzt oder einer Amtsärztin zu
+melden.
+2 Sie sind ohne Entbindung vom Berufsgeheimnis gemäss § 22 Abs. 2 berechtigt,
+1.
+den Strafverfolgungsbehörden Verdachtsfälle zu melden, die auf ein Verbrechen oder Vergehen schliessen lassen,
 2.
+den Kindes- und Erwachsenenschutzbehörden gemäss Art. 443 des Schweizerischen Zivilgesetzbuches (ZGB)1) Meldung zu erstatten.
 
-Einrichtungen, in denen Ärzte und Ärztinnen ihre Patienten und Patientinnen
-im Rahmen besonderer Vereinbarungen mit einer oder mehreren Krankenversicherungen behandeln;
+4. Einrichtungen und Organisationen des Gesundheitswesens *
+§ 24
+Betriebsbewilligung
+1 Einrichtungen und Organisationen des Gesundheitswesens benötigen eine Betriebsbewilligung, insbesondere: *
+1.
+Einrichtungen der Akutsomatik, Psychiatrie und Rehabilitation (Spitäler) sowie Geburtshäuser
+2.
+Alters- und Pflegeheime, die mehr als vier Betten betreiben
 3.
-Einrichtungen, die medizinische Dienstleistungen ausschliesslich für andere
-Leistungserbringer im diagnostischen oder Behandlungsbereich anbieten, namentlich in den Bereichen diagnostische Radiologie oder Pathologie.
-2 Die Bewilligung kann natürlichen und juristischen Personen erteilt werden.
-3 Der Regierungsrat regelt die Einzelheiten der Bewilligungserteilung. Für den Entzug der Bewilligung gilt § 12 sinngemäss.
+Tages- und Nachtkliniken
+4.
+Einrichtungen der Akut- und Übergangspflege
+5.
+Organisationen der spitalexternen Kranken- und Gesundheitspflege (Spitex)
+6.
+öffentliche Apotheken
+7.
+Drogerien
+8.
+medizinische Laboratorien
+9.
+Krankentransport- und Rettungsunternehmen
+10. * ambulante medizinische Einrichtungen
+2 Für die Bewilligung gemäss Abs. 1 Ziff. 9 muss ein Versorgungsbedarf ausgewiesen sein. Die kantonale Sanitätsnotrufzentrale kann den Rettungsunternehmen Weisungen für die Disposition der Rettungsmittel erteilen. *
+3 Die Erteilung einer Betriebsbewilligung gemäss Abs. 1 Ziff. 6 und Ziff. 7 richtet
+sich nach der Heilmittelverordnung (HMV)2). *
+4 Keiner Bewilligung bedürfen Einrichtungen gemäss Abs. 1 Ziff. 10, sofern in ihnen nicht mehr als eine Person in eigener fachlicher Verantwortung tätig ist. *
+5 Die Bewilligung wird in der Regel für zehn Jahre erteilt. *
+
+1)
+2)
+
+10
+
+SR 210
+RB 812.2
+
+810.1
+
+GG
+
+Der Regierungsrat regelt die Einzelheiten der Bewilligungserteilung. § 10a und
+§ 12 gelten sinngemäss. *
+6
+
+§ 25 *
+
+…
+
+§ 25a * Voraussetzungen für eine Betriebsbewilligung
+1 Die Bewilligung gemäss § 24 wird erteilt, wenn die Einrichtung oder Organisation
+1.
+über die für das Leistungsangebot geeignete Ausrüstungen, Einrichtungen und
+Räumlichkeiten verfügt,
+2.
+über das für eine qualifizierte Leistungserbringung notwendige Personal verfügt,
+3.
+gegenüber der Bewilligungsbehörde eine gesamtverantwortliche Leitung sowie ein Mitglied der gesamtverantwortlichen Leitung bezeichnet, das für die
+Einhaltung der gesundheitspolizeilichen Vorschriften zuständig ist und über
+die dafür notwendige fachliche Qualifikation verfügt sowie
+4.
+über eine Betriebshaftpflichtversicherung verfügt.
+2 Einrichtungen gemäss § 24 Abs. 1 Ziff. 1 bis Ziff. 4 müssen in der Lage sein, medizinische Komplikationen selbständig oder in einer vereinbarten Kooperation mit einem nachgelagerten Leistungserbringer zu bewältigen.
+3 Organisationen gemäss § 24 Abs. 1 Ziff. 9 müssen über die Anerkennung des Interverbands für Rettungswesen (IVR) verfügen. Das Departement legt die Höchstzahl
+der für die Versorgung notwendigen Rettungsdienste und Stützpunkte fest. Es orientiert sich an den Anerkennungsrichtlinien des IVR.
+4 Das zuständige Departement kann in begründeten Fällen Bewilligungen für nicht
+ortsgebundene Tätigkeiten erteilen.
 § 26
 Beistandspflicht
-1 Die Institutionen des Gesundheitswesens leisten in dringenden Fällen Beistand und
-gewährleisten eine notfallmässige Behandlung.
+1 Einrichtungen und Organisationen des Gesundheitswesens leisten in dringenden
+Fällen Beistand und gewährleisten eine notfallmässige Behandlung. *
 § 27
 Spitalverbund
-1 Der Verbund der kantonalen Krankenanstalten wird von der Spital Thurgau AG
-betrieben. Diese hat die Rechtsform einer Aktiengesellschaft des Obligationenrechts1) und ist eine Tochtergesellschaft der thurmed AG.
+1 Der Spitalverbund wird von der Spital Thurgau AG betrieben. Diese hat die
+Rechtsform einer Aktiengesellschaft des Obligationenrechts (OR) 1) und ist eine
+Tochtergesellschaft der thurmed AG. *
 2 Der Kanton hält die kapital- und stimmenmässige Mehrheit an der thurmed AG
 und der Spital Thurgau AG. Die Übertragung von Aktien der thurmed AG und der
 Spital Thurgau AG an Dritte bedarf der Zustimmung des Grossen Rates.
 3 Der Regierungsrat vertritt das Aktienkapital des Kantons.
-4 Der Kanton stellt der thurmed AG beziehungsweise ihrer Tochtergesellschaft thurmed Immobilien AG die Spitalbauten im Baurecht oder mietweise zu marktgerechten Bedingungen zur Verfügung.
-5 Die Rechtsbeziehungen zwischen der thurmed AG und der Spital Thurgau AG gegenüber Dritten sowie die Haftung der Gesellschaften, ihrer Organe und ihres Personals richten sich nach dem Privatrecht. Die Dienstverhältnisse werden auf Grundlage
-des Arbeitsvertragsrechts (Kollektivverträge) geregelt.
-§ 28
-Kantonale Einrichtungen
-1 Der Regierungsrat regelt Organisation und Betrieb von Institutionen des Gesundheitswesens, soweit der Kanton sie selbst betreibt.
-
 1)
-
-10
 
 SR 220
 
-GG
+11
 
 810.1
+
+GG
+
+Der Kanton stellt der thurmed AG beziehungsweise ihrer Tochtergesellschaft thurmed Immobilien AG die Spitalbauten im Baurecht oder mietweise zu marktgerechten Bedingungen zur Verfügung.
+5 Die Rechtsbeziehungen zwischen der thurmed AG und der Spital Thurgau AG gegenüber Dritten sowie die Haftung der Gesellschaften, ihrer Organe und ihres Personals richten sich nach dem Privatrecht. Die Dienstverhältnisse werden auf Grundlage
+des Arbeitsvertragsrechts (Kollektivverträge) geregelt.
+4
+
+§ 28
+Kantonale Einrichtungen
+1 Der Regierungsrat regelt Organisation und Betrieb von Einrichtungen und
+Organisationen des Gesundheitswesens, soweit der Kanton sie selbst betreibt. *
 
 5. Rechte und Pflichten der Patienten und Patientinnen
 § 29
 Geltungsbereich
 1 Die nachfolgenden Bestimmungen über die Rechte und Pflichten der Patienten und
-Patientinnen finden in sämtlichen öffentlichen und privaten Institutionen des Gesundheitswesens Anwendung. Sie gelten sinngemäss auch für Personen, die in Behandlung und Pflege bei freiberuflich tätigen Bewilligungsinhabern und Bewilligungsinhaberinnen stehen.
+Patientinnen finden in sämtlichen öffentlichen und privaten Einrichtungen und
+Organisationen des Gesundheitswesens Anwendung. Sie gelten sinngemäss auch für
+Personen, die in Behandlung und Pflege bei freiberuflich tätigen Bewilligungsinhabern und Bewilligungsinhaberinnen stehen. *
 2 Der Regierungsrat regelt die Einzelheiten.
 § 30
 Behandlungsauftrag und Mitwirkungspflicht
@@ -456,6 +508,13 @@ Palliative Care
 1 Unheilbar kranke oder sterbende Menschen haben Anrecht auf angemessene Behandlung und Betreuung mittels medizinischer, pflegerischer und begleitender Palliativmassnahmen, wenn eine kurative Behandlung aussichtslos erscheint.
 2 Den Angehörigen und den Bezugspersonen wird eine würdevolle Sterbebegleitung
 und ein würdevolles Abschiednehmen von der verstorbenen Person ermöglicht.
+
+12
+
+GG
+
+810.1
+
 § 32
 Aufklärung
 1 Patienten und Patientinnen sind in geeigneter und verständlicher Weise über ihren
@@ -466,13 +525,6 @@ Selbstbestimmung
 1 Medizinische und pflegerische Massnahmen dürfen nur mit Zustimmung des Patienten oder der Patientin durchgeführt werden. Die Zustimmung kann jederzeit widerrufen werden.
 2 Verweigert die betroffene Person die Zustimmung zu einer Behandlung, hat sie
 dies auf Verlangen schriftlich zu bestätigen.
-
-11
-
-810.1
-
-GG
-
 § 34
 Vertrauliche Geburt
 1 Jede Frau kann ihr Kind in einer auf dem Gebiet des Kantons Thurgau gelegenen
@@ -483,7 +535,7 @@ der Zivilstandsverordnung1) und der Verordnung des Regierungsrates über das Ziv
 § 35
 Patientenverfügung, Vertretung und Zwangsbehandlung
 1 Die Errichtung, der Widerruf und die Beachtung von Patientenverfügungen, die
-Vertretung bei medizinischen Massnahmen sowie die medizinische Behandlung gegen den Willen des Patienten oder der Patientin richten sich nach den Bestimmungen des ZGB3).
+Vertretung bei medizinischen Massnahmen sowie die medizinische Behandlung gegen den Willen des Patienten oder der Patientin richten sich nach den Bestimmungen des ZGB.
 § 36
 Verzicht auf lebensverlängernde Massnahmen
 1 Bei tödlich erkrankten oder verletzten, urteilsunfähigen Patienten oder Patientinnen
@@ -495,6 +547,18 @@ ein Hinausschieben des Todes für den Patienten oder die Patientin eine nicht
 zumutbare Verlängerung des Leidens bedeutet und
 3.
 der Verzicht auf eine Weiterführung der Behandlung dem mutmasslichen Willen des Patienten oder der Patientin entspricht.
+1)
+2)
+
+SR 211.112.2
+RB 211.111
+
+13
+
+810.1
+
+GG
+
 § 37
 Obduktion
 1 Eine Obduktion darf vorgenommen werden, wenn die verstorbene Person dazu eingewilligt hat.
@@ -503,21 +567,6 @@ unter umfassender Beistandschaft, ist die Einwilligung der gesetzlichen Vertretu
 erforderlich.
 3 Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden oder beim Verdacht auf eine Krankheit, die eine Gefahr für die öffentliche
 Gesundheit darstellt, durch das zuständige Departement.
-
-1)
-2)
-3)
-
-12
-
-SR 211.112.2
-RB 211.111
-SR 210
-
-GG
-
-810.1
-
 § 38
 Transplantation
 1 Die Entnahme von Organen, Geweben oder Zellen zu Transplantationszwecken
@@ -526,38 +575,46 @@ richtet sich nach dem Bundesrecht.
 Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) 1) ist die
 kantonale Ethikkommission. Gegen ihren ablehnenden Entscheid kann beim zuständigen Departement Rekurs geführt werden.
 
-6. Gesundheitsvorsorge
+6. Gesundheitsvorsorge und weitere Tätigkeiten *
 § 39
 Grundsatz
 1 Kanton und Gemeinden treffen Massnahmen zur Gesundheitsförderung, Prävention, Früherkennung und Frühintervention bei Krankheiten und Sucht. Sie finanzieren
 diese gemeinsam, in der Regel je zur Hälfte.
 2 Der Kanton sorgt für die übergeordnete Planung, Koordination und Aufsicht sowie
 in ausgewählten Bereichen für die statistische Datenerfassung.
-3 Die in der Gesundheitsvorsorge tätigen Institutionen, die Organe der Sozialversicherungen sowie die Leistungserbringer stellen dem Kanton die für die Statistiken
-notwendigen Daten zur Verfügung. Vorbehalten bleiben bundesrechtliche Vorschriften.
+3 Die in der Gesundheitsvorsorge tätigen Einrichtungen und Organisationen des Gesundheitswesens, die Organe der Sozialversicherungen sowie die Leistungserbringer
+und Leistungserbringerinnen stellen dem Kanton die für die Statistiken notwendigen
+Daten zur Verfügung. Vorbehalten bleiben bundesrechtliche Vorschriften. *
 4 Die Gemeinden unterstützen den Kanton und sorgen für die Durchführung von
 Massnahmen und Projekten auf ihrem Gemeindegebiet.
-5 Der Kanton kann im Rahmen des Voranschlages Beiträge ausrichten an Institutionen, die sich auf dem Gebiet der Gesundheitsvorsorge betätigen. Sie können an die
-Bedingung geknüpft werden, dass auch die Gemeinden entsprechende Beiträge leisten.
-6 Der Kanton kann weitere Tätigkeiten von Gemeinden oder Privaten im Gesundheitswesen durch Beiträge unterstützen.
-§ 40
-Krebsregister
-1 Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt
-der Kanton vorbehältlich bundesrechtlicher Bewilligungen selber oder mittels Leistungsvereinbarung ein Krebsregister. Er strebt kantonsübergreifende Trägerschaften
-an.
-
+5 Der Kanton kann Beiträge ausrichten an Einrichtungen und Organisationen des Gesundheitswesens, die sich auf dem Gebiet der Gesundheitsvorsorge betätigen. Sie
+können an die Bedingung geknüpft werden, dass die Gemeinden entsprechende Beiträge leisten. *
 1)
+
+14
 
 SR 810.21
 
-13
+GG
 
 810.1
 
-GG
+Der Kanton kann weitere Tätigkeiten von Gemeinden oder Privaten im Gesundheitswesen ausserhalb der Gesundheitsvorsorge durch Beiträge unterstützen. Sie
+können an die Bedingung geknüpft werden, dass die Gemeinden entsprechende Beiträge leisten. *
+6
 
-Die Institution des Krebsregisters darf auch besonders schützenswerte Personendaten des kantonalen Personen- und Objektregisters (PEROB) sowie die AHV-Versichertennummer nutzen, wenn die datenschutzrechtlichen Bestimmungen eingehalten sind.
-2
+§ 40
+Krebsregister und Früherkennungsprogramme *
+1 Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt
+der Kanton vorbehältlich bundesrechtlicher Bewilligungen selber oder mittels Leistungsvereinbarung ein Krebsregister. Er strebt kantonsübergreifende Trägerschaften
+an.
+2 Die Institution des Krebsregisters und die Früherkennungsprogramme dürfen auch
+besonders schützenswerte Personendaten des kantonalen Personen- und Objektregisters (PEROB) sowie die AHV-Versichertennummer nutzen, wenn die datenschutzrechtlichen Bestimmungen eingehalten werden. *
+§ 40a * Bekanntgabe von Daten an Früherkennungsprogramme
+1 Die Institution des Krebsregisters ist berechtigt, den Früherkennungsprogrammen
+des Kantons die Ergebnisse und die für die Qualitätssicherung nötigen Daten zu liefern, die sie im Zusammenhang mit der Gesundheitsvorsorge führt, soweit dies für
+die Ausübung des hoheitlichen Auftrags notwendig ist.
+2 Eine Weitergabe von Personendaten an Dritte ist untersagt.
 
 7. Massnahmen in ausserordentlichen Lagen und gegen
 übertragbare Krankheiten
@@ -565,17 +622,26 @@ Die Institution des Krebsregisters darf auch besonders schützenswerte Personend
 Medizinische Versorgung bei Katastrophen und Notlagen
 1 Der Kanton stellt die medizinische Versorgung und sanitätsdienstliche Rettung in
 ausserordentlichen Lagen sicher.
-2 In allen Institutionen und Betrieben des Gesundheitswesens sind Notfallorganisationen vorzubereiten und zu unterhalten. Der Regierungsrat legt Umfang, Ausbildung und Mittel fest und kann die Partnerorganisationen gemäss dem Gesetz über
-die Bewältigung von ausserordentlichen Lagen zur Bereitstellung verpflichten.
-3 Er kann
-1.
-die Institutionen des Gesundheitswesens zur Aufnahme, Behandlung und Pflege von Patienten und Patientinnen verpflichten;
+2 In allen Einrichtungen und Organisationen des Gesundheitswesens sind Notfallorganisationen vorzubereiten und zu unterhalten. Der Regierungsrat legt Umfang,
+Ausbildung und Mittel fest und kann die Partnerorganisationen gemäss dem Gesetz
+über die Bewältigung von ausserordentlichen Lagen zur Bereitstellung verpflichten. *
+3 Er kann:
+1. * die Einrichtungen und Organisationen des Gesundheitswesens zur Aufnahme,
+Behandlung und Pflege von Patienten und Patientinnen verpflichten
 2.
-die freie Arzt- und Spitalwahl einschränken oder aufheben;
+die freie Arzt- und Spitalwahl einschränken oder aufheben
 3.
-die Bereitstellung von Rettungsfahrzeugen, Sanitätsmaterial und Medikamenten anordnen;
+die Bereitstellung von Rettungsfahrzeugen, Sanitätsmaterial und Medikamenten anordnen
+
+15
+
+810.1
 4.
-die Inbetriebnahme der geschützten Spitäler und Hilfsstellen anordnen.
+
+GG
+
+die Inbetriebnahme der geschützten Spitäler und Hilfsstellen anordnen
+
 § 42
 Schutz vor übertragbaren Krankheiten
 1 Der Regierungsrat trifft auf Grund der Epidemiengesetzgebung des Bundes Massnahmen für die Verhütung, Erkennung, Überwachung und Bekämpfung übertragbarer Krankheiten. Das zuständige Departement vollzieht die Massnahmen.
@@ -586,15 +652,7 @@ Schutz vor übertragbaren Krankheiten
 Zuständigkeiten
 1 Der Regierungsrat regelt den Vollzug der Bundesgesetzgebung über die Lebensmittel und Gebrauchsgegenstände sowie den Vollzug der Chemikaliengesetzgebung.
 Er regelt die Kontrolle der öffentlichen Bäder und Duschanlagen, der entsprechenden Anlagen in Einrichtungen, die der Öffentlichkeit zugänglich sind, sowie der öffentlichen Badestellen an Seen, Weihern und Flüssen.
-
-14
-
-GG
-
-810.1
-
-Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem kantonalen Laboratorium.
-2
+2 Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem kantonalen Laboratorium.
 
 9. Heilmittel- und Betäubungsmittelkontrolle
 § 44
@@ -603,14 +661,21 @@ Zuständigkeiten
 über die Heilmittel und Betäubungsmittel sowie über Blut und Blutprodukte. Er regelt die interkantonale Zusammenarbeit.
 2 Der Vollzug obliegt dem Kantonsapotheker oder der Kantonsapothekerin, soweit
 nichts anderes bestimmt ist.
-3 Dem Kantonstierarzt oder der Kantonstierärztin obliegt der Vollzug des Verkehrs
-mit Tierheilmitteln.
+3 Der Vollzug des Verkehrs mit Tierheilmitteln richtet sich nach dem Gesetz über
+das Veterinärwesen. *
 
 10. Bestattungswesen
 § 45
 Zuständigkeit
 1 Die Politischen Gemeinden sorgen für die Organisation des Friedhof- und Bestattungswesens. Sofern die übrigen öffentlich-rechtlichen Vorschriften eingehalten
 sind, können die Gemeinden Areale für alternative Bestattungsformen ausscheiden.
+
+16
+
+GG
+
+810.1
+
 § 46
 Ort der Bestattung
 1 Die verstorbene Person wird auf einem Friedhof der Wohnsitzgemeinde bestattet.
@@ -625,13 +690,6 @@ Art der Bestattung
 1 Feuerbestattung erfolgt, sofern der Wille der verstorbenen Person nicht entgegensteht oder die nächsten Angehörigen keine Erdbestattung verlangen.
 2 Bei Feuerbestattung kann den Angehörigen die Asche der verstorbenen Person auf
 Verlangen überlassen werden.
-
-15
-
-810.1
-
-GG
-
 § 48
 Kosten
 1 In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
@@ -643,29 +701,72 @@ das die Gemeinde für alternative Bestattungsformen ausgeschieden hat.
 
 11. Aufsicht und Strafbestimmungen
 § 49
-Kompetenzen
-1 Die zuständigen Organe können jederzeit Inspektionen und Kontrollen über die
-Einhaltung der Bewilligungs- und Berufspflichten durchführen oder durchführen
-lassen und alle zur Beseitigung eines rechtswidrigen Zustandes erforderlichen Massnahmen anordnen.
+Aufsicht *
+1 Die Aufsichtsbehörden können jederzeit Inspektionen und Kontrollen über die Einhaltung der Bewilligungs- und Berufspflichten durchführen oder durchführen lassen
+und alle zur Beseitigung eines rechtswidrigen Zustands erforderlichen Massnahmen
+anordnen. *
 2 Dazu ist ihnen der Zugang zu Räumlichkeiten, Einrichtungen und Aufzeichnungen
 zu gewähren und Auskunft zu erteilen. Sie sind befugt, die Herausgabe von Aufzeichnungen und Unterlagen zu verlangen, Proben zu erheben sowie Gegenstände
-entschädigungslos einzuziehen. Die Verhältnismässigkeit und der Datenschutz sind
-zu wahren.
+entschädigungslos einzuziehen. *
+
+17
+
+810.1
+
+GG
+
+§ 49a * Disziplinarmassnahmen
+1 Bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes oder übergeordneter Gesetze oder von Ausführungsbestimmungen dazu kann die Aufsichtsbehörde für Angehörige von kantonalen Gesundheitsberufen sowie von universitären
+Medizinalberufen und Gesundheitsberufen gemäss GesBG, die unter fachlicher Aufsicht tätig sind, folgende Disziplinarmassnahmen anordnen:
+1.
+eine Verwarnung
+2.
+einen Verweis
+3.
+eine Busse bis zu Fr. 20'000
+4.
+ein Verbot der Berufsausübung für längstens sechs Jahre (befristetes Verbot)
+5.
+ein definitives Verbot der Berufsausübung für das ganze Tätigkeitsspektrum
+oder einen Teil des Tätigkeitsspektrums
+2 Für die Verletzung der Berufspflichten können nur Disziplinarmassnahmen gemäss
+Abs. 1 Ziff. 1 bis Ziff. 3 verhängt werden.
+3 Eine Busse kann zusätzlich zu einem Verbot der Berufsausübung angeordnet werden.
+4 Die Aufsichtsbehörde kann die Bewilligung zur Berufsausübung während des Disziplinarverfahrens einschränken, mit Auflagen versehen oder entziehen.
+5 Die Verfahrens- und Verjährungsvorschriften des MedBG, des PsyG und des
+GesBG gelten sinngemäss.
 § 50
 Busse
-1 Wer vorsätzlich oder fahrlässig gegen Bestimmungen dieses Gesetzes verstösst,
-wird mit Busse bis Fr. 50'000 bestraft. Vorbehalten bleiben andere Strafbestimmungen.
+1 Mit Busse bis Fr. 50'000 wird bestraft, wer *
+1. * einen Beruf des Gesundheitswesens ausübt, ohne über die dafür erforderliche
+Bewilligung zu verfügen (§ 9) oder ohne die Bewilligungsvoraussetzungen
+einzuhalten (§ 10),
+2. * eine gemäss § 10a vorgeschriebene Meldung unterlässt,
+3. * nicht im Sinne von § 18 in dringenden Fällen Beistand leistet,
+4. * sich nicht am Notfalldienst gemäss § 19 Abs. 2 beteiligt,
+5. * eine Anzeige im Sinne von § 23 unterlässt,
+6. * Patienten und Patientinnen nicht im Sinne von § 32 aufklärt,
+7. * medizinische und pflegerische Massnahmen ohne Zustimmung des Patienten
+oder der Patientin durchführt (§ 33 Abs. 1),
+8. * eine Obduktion vornimmt, ohne dass eine Einwilligung im Sinne von § 37
+Abs. 1 oder Abs. 2 vorliegt,
+9. * dem Kanton im Sinne von § 39 Abs. 3 die für die Statistiken notwendigen Daten nicht zur Verfügung stellt.
 2 Wer gewerbsmässig oder gewinnsüchtig handelt, wird mit Busse bis Fr. 100'000
-bestraft.
+bestraft. *
 
-Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in
-Kraft1).
+18
 
-1)
+GG
 
-16
+810.1
 
-Vom Regierungsrat in Kraft gesetzt auf den 1. September 2015.
+Einrichtungen und Organisationen des Gesundheitswesens werden mit Busse bis
+Fr. 100'000 bestraft, wenn sie nicht über die im Sinne von § 24 Abs. 1 erforderliche
+Betriebsbewilligung verfügen oder im Sinne von § 26 in dringenden Fällen keinen
+Beistand leisten oder keine notfallmässige Behandlung gewährleisten. *
+3
+
+19
 
 810.1
 
@@ -674,17 +775,543 @@ GG
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
+§ 3 Abs. 2, 3.
+§ 3 Abs. 3
+§ 3 Abs. 5
+§ 3a
+§ 5 Abs. 3
+Titel 3.1.
+§8
+§ 8 Abs. 1
+§ 8 Abs. 1, 1.
+§ 8 Abs. 1, 2.
+§ 8 Abs. 1, 3.
+§ 8 Abs. 1, 4.
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 8 Abs. 5
+Titel 3.2
+§9
+§ 9 Abs. 1
+§ 9 Abs. 1, 1.
+§ 9 Abs. 1, 2.
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 9 Abs. 4
+§ 10 Abs. 1
+§ 10 Abs. 1, 1.
+§ 10 Abs. 1, 2.
+§ 10 Abs. 1, 3.
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 10 Abs. 6
+§ 10a
+§ 11 Abs. 1
+§ 13 Abs. 1, 1.
+§ 13 Abs. 1, 2.
+§ 13 Abs. 1, 3.
+§ 13 Abs. 1, 4.
+§ 13a
+§ 14
+§ 15
+
+20
 
 Beschluss
 03.12.2014
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
 
 Inkrafttreten
 01.09.2015
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
 
 Amtsblatt
 50/2014
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
 
-17
+810.1
+
+GG
+
+Element
+Titel 3.2.
+Titel 3.3
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 19 Abs. 5
+§ 19 Abs. 6
+§ 19 Abs. 7
+§ 20 Abs. 3
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 21 Abs. 4
+Titel 3.3.
+§ 22 Abs. 2
+§ 22a
+Titel 4.
+§ 24 Abs. 1
+§ 24 Abs. 1, 10.
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 24 Abs. 4
+§ 24 Abs. 5
+§ 24 Abs. 6
+§ 25
+§ 25a
+§ 26 Abs. 1
+§ 27 Abs. 1
+§ 28 Abs. 1
+§ 29 Abs. 1
+Titel 6.
+§ 39 Abs. 3
+§ 39 Abs. 5
+§ 39 Abs. 6
+§ 40
+§ 40 Abs. 2
+§ 40a
+§ 41 Abs. 2
+§ 41 Abs. 3, 1.
+§ 44 Abs. 3
+§ 49
+§ 49 Abs. 1
+§ 49 Abs. 2
+§ 49a
+§ 50 Abs. 1
+§ 50 Abs. 1, 1.
+
+Beschluss
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+
+Inkrafttreten
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+
+Änderung
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+Amtsblatt
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+
+21
+
+810.1
+Element
+§ 50 Abs. 1, 2.
+§ 50 Abs. 1, 3.
+§ 50 Abs. 1, 4.
+§ 50 Abs. 1, 5.
+§ 50 Abs. 1, 6.
+§ 50 Abs. 1, 7.
+§ 50 Abs. 1, 8.
+§ 50 Abs. 1, 9.
+§ 50 Abs. 2
+§ 50 Abs. 3
+
+22
+
+GG
+
+Beschluss
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+10.01.2024
+
+Inkrafttreten
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+Amtsblatt
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
+3/2024
