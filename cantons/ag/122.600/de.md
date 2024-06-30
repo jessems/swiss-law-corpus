@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.600"
 title: "Einführungsgesetz zum Ausländerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.600/versions/1500/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.600/versions/3562/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1414"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Ausländerrecht
 
 (EGAR)
 
-Vom 25.11.2008 (Stand 01.01.2013)
+Vom 25.11.2008 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>3</sup> Die Anordnung von Zwangsmassnahmen und die Gewährung des rechtlichen Gehörs in diesen Verfahren erfolgt durch vom zuständigen Departement besonders ermächtigte Mitarbeitende des MIKA. \*
 
-<sup>4</sup> Das erstinstanzliche Verfahren ist kostenpflichtig. Der Regierungsrat legt durch Verordnung die durch das MIKA zu erhebenden Gebühren und Auslagen fest. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> Der Regierungsrat kann weitere Behörden bezeichnen, die zum Erlass erstinstanzlicher Verfügungen gemäss diesem Gesetz befugt sind.
 
@@ -83,7 +83,7 @@ beschliesst:
 
 <sup>2</sup> Bedarf es im Einspracheverfahren zusätzlicher Sachverhaltsabklärungen, sind die entstehenden Auslagen unabhängig vom Verfahrensausgang der Einsprecherin oder dem Einsprecher in Rechnung zu stellen.
 
-<sup>3</sup> Für die mutmasslichen Auslagen kann unter Ansetzung einer angemessenen Frist ein Kostenvorschuss erhoben werden. Wird der Kostenvorschuss nicht geleistet, sind die Sachverhaltsabklärungen nur durchzuführen, soweit es die öffentlichen Interessen erfordern.
+<sup>3</sup> … \*
 
 ###### § 9 Beschwerde
 
@@ -247,7 +247,7 @@ beschliesst:
 
 <sup>1</sup> Erstinstanzliche Verfahren im Bereich der Zwangsmassnahmen, einschliesslich Haftüberprüfungen, sind unentgeltlich. \*
 
-<sup>2</sup> Bei Haftentlassungsgesuchen und in Beschwerdeverfahren kann von der Erhebung von Verfahrenskosten abgesehen werden, wenn die Einbringlichkeit der Forderung von vornherein unmöglich erscheint.
+<sup>2</sup> … \*
 
 # 5. Massnahmen zur Integration
 
@@ -376,6 +376,10 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 38 | aufgehoben | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 39 | aufgehoben | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 40 | aufgehoben | 2012/5-02 |
+| 19.09.2023 | 01.07.2024 | § 3 Abs. 4 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 8 Abs. 3 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 13 Abs. 4 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 28 Abs. 2 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -389,6 +393,7 @@ Schmid
 | § 3 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 3 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 3 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 3 Abs. 4 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 4 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
 | § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
@@ -396,6 +401,7 @@ Schmid
 | § 6 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 6 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 7 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 8 Abs. 3 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 9 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 10 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 11 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
@@ -405,6 +411,7 @@ Schmid
 | § 13 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 13 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 13 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 13 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 13 Abs. 6 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 14 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
@@ -429,6 +436,7 @@ Schmid
 | § 26 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 27 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 28 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 28 Abs. 2 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | Titel 6. | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 31 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 32 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
