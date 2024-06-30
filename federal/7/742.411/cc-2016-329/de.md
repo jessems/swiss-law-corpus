@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Verordnung vom 25. Mai 2016 über den Gütertransport durch Bahn- und Schifffahrtsunternehmen (Gütertransportverordnung, GüTV)"
 short: "GüTV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2016-329-20200701-de-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2016-329-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Gütertransport durch Bahn- und <br>Schifffahrtsunterneh
 
 (Gütertransportverordnung, GüTV)
 
-vom 25. Mai 2016 (Stand am 1. Juli 2020)
+vom 25. Mai 2016 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -394,11 +394,11 @@ Die Infrastrukturbetreiberin muss dem Anschliesser unter Kündigung des Anschlus
 
 <sup>1</sup> Für den Betrieb und die Instandhaltung von Anschlussgleisen gelten die Sicherheitsbestimmungen der Eisenbahngesetzgebung.
 
-<sup>2</sup> Für den Betrieb von Anschlussgleisen sind weder eine Sicherheitsgenehmigung noch eine Sicherheitsbescheinigung erforderlich.
+<sup>2</sup> Für den Betrieb von Anschlussgleisen sind weder eine Sicherheitsgenehmigung noch eine Sicherheitsbescheinigung noch ein Sicherheitsmanagementsystem erforderlich.[^12]
 
 ###### Art. 32 Betriebsbewilligung
 
-<sup>1</sup> Die Erteilung der Betriebsbewilligung ist dem BAV spätestens drei Monate vor der geplanten Inbetriebnahme des Anschlussgleises zu beantragen. Für die einzureichenden Unterlagen gilt Artikel 8 der Eisenbahnverordnung vom 23. November 1983[^12] (EBV).
+<sup>1</sup> Die Erteilung der Betriebsbewilligung ist dem BAV spätestens drei Monate vor der geplanten Inbetriebnahme des Anschlussgleises zu beantragen. Für die einzureichenden Unterlagen gilt Artikel 8 der Eisenbahnverordnung vom 23. November 1983[^13] (EBV).
 
 <sup>2</sup> Das BAV kann die Bewilligung entziehen, wenn ein sicherer Betrieb des Anschlussgleises, insbesondere wegen mangelhaften Unterhalts, nicht mehr gewährleistet ist.
 
@@ -408,11 +408,11 @@ Die Infrastrukturbetreiberin muss dem Anschliesser unter Kündigung des Anschlus
 
 <sup>1</sup> Die Anschliesser müssen Betriebsvorschriften erlassen, die sowohl im Normalfall wie auch bei Störungen eine zuverlässige Durchführung des Eisenbahnbetriebs gewährleisten.
 
-<sup>2</sup> Sie müssen darin insbesondere das Tragen der persönlichen Schutzausrüstung sowie die erforderlichen Massnahmen bei Ereignissen nach den Artikeln 15 und 16 der Verordnung vom 17. Dezember 2014[^13] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen vorschreiben.
+<sup>2</sup> Sie müssen darin insbesondere das Tragen der persönlichen Schutzausrüstung sowie die erforderlichen Massnahmen bei Ereignissen nach den Artikeln 15 und 16 der Verordnung vom 17. Dezember 2014[^14] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen vorschreiben.
 
 <sup>3</sup> Anschliesser, die Fahrten selber durchführen, müssen die für einen sicheren Betrieb auf dem Anschlussgleis notwendigen Betriebsvorschriften erlassen.
 
-<sup>4</sup> Die Anschliesser müssen ihre Betriebsvorschriften frühzeitig, spätestens aber drei Monate vor der beabsichtigten Inkraftsetzung, dem BAV als Grundlage für dessen Aufsichtstätigkeit zur Verfügung stellen. Betriebsvorschriften, die von den gestützt auf Artikel 17 Absatz 3 EBG[^14] vom BAV erlassenen Fahrdienstvorschriften abweichen, sind spätestens drei Monate vor der beabsichtigten Inkraftsetzung dem BAV zur Genehmigung zu unterbreiten.
+<sup>4</sup> Die Anschliesser müssen ihre Betriebsvorschriften frühzeitig, spätestens aber drei Monate vor der beabsichtigten Inkraftsetzung, dem BAV als Grundlage für dessen Aufsichtstätigkeit zur Verfügung stellen. Betriebsvorschriften, die von den gestützt auf Artikel 17 Absatz 3 EBG[^15] vom BAV erlassenen Fahrdienstvorschriften abweichen, sind spätestens drei Monate vor der beabsichtigten Inkraftsetzung dem BAV zur Genehmigung zu unterbreiten.
 
 ###### Art. 34 Personal
 
@@ -422,11 +422,11 @@ Die Infrastrukturbetreiberin muss dem Anschliesser unter Kündigung des Anschlus
 
 <sup>3</sup> Soweit die Sicherheit des Betriebs besondere Anforderungen stellt, haben die Anschliesser die Dienstkenntnisse und den Gesundheitszustand ihres Personals periodisch zu überprüfen.
 
-<sup>4</sup> Für Personen, die auf Anschlussgleisen Triebfahrzeuge führen oder sicherheitsrelevante Tätigkeiten ausüben, gelten die gestützt auf die Verordnung vom 4. November 2009[^15] über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich vom UVEK erlassenen Ausführungsbestimmungen.
+<sup>4</sup> Für Personen, die auf Anschlussgleisen Triebfahrzeuge führen oder sicherheitsrelevante Tätigkeiten ausüben, gelten die gestützt auf die Verordnung vom 4. November 2009[^16] über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich vom UVEK erlassenen Ausführungsbestimmungen.
 
 ###### Art. 35 Fahrzeuge
 
-<sup>1</sup> Für Fahrzeuge, die nur auf Anschlussgleisen verkehren, gelten die gestützt auf Artikel 81 EBV[^16] vom UVEK erlassenen Ausführungsbestimmungen.
+<sup>1</sup> Für Fahrzeuge, die nur auf Anschlussgleisen verkehren, gelten die gestützt auf Artikel 81 EBV[^17] vom UVEK erlassenen Ausführungsbestimmungen.
 
 <sup>2</sup> Diese Fahrzeuge bedürfen keiner Betriebsbewilligung.
 
@@ -451,7 +451,7 @@ Es kann in Einzelfällen Abweichungen von den technischen und betrieblichen sowi
 
 <sup>2</sup> Sie müssen bestehende Bauten, Anlagen und Fahrzeuge neuen Erkenntnissen, veränderten Rahmenbedingungen oder geänderten Vorschriften anpassen, soweit es die Sicherheit erfordert.
 
-<sup>3</sup> Bei elektrischen Anlagen gilt der Anschliesser als Betriebsinhaber im Sinne von Artikel 46 EBV[^17].
+<sup>3</sup> Bei elektrischen Anlagen gilt der Anschliesser als Betriebsinhaber im Sinne von Artikel 46 EBV[^18].
 
 ###### Art. 38 Haftpflichtversicherung
 
@@ -511,15 +511,15 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 4. November 2009[^18] über die Förderung des Bahngüterverkehrs;
-- 2. Verordnung vom 26. Februar 1992[^19] über die Anschlussgleise;
-- 3. Gütertransportverordnung vom 4. November 2009[^20].
+- 1. Verordnung vom 4. November 2009[^19] über die Förderung des Bahngüterverkehrs;
+- 2. Verordnung vom 26. Februar 1992[^20] über die Anschlussgleise;
+- 3. Gütertransportverordnung vom 4. November 2009[^21].
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^21]
+…[^22]
 
 [^1]: SR 742.41
 [^2]: SR 725.116.2
@@ -532,13 +532,14 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^9]: SR 152.3
 [^10]: SR 745.16
 [^11]: SR 742.142.1
-[^12]: SR 742.141.1
-[^13]: SR 742.161
-[^14]: SR 742.101
-[^15]: SR 742.141.2
-[^16]: SR 742.141.1
+[^12]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 183).
+[^13]: SR 742.141.1
+[^14]: SR 742.161
+[^15]: SR 742.101
+[^16]: SR 742.141.2
 [^17]: SR 742.141.1
-[^18]: [AS 2009 5953]
-[^19]: [AS 1992 573, 1994 10 Ziff. I 4, 2000 741 Art. 10 Ziff. 3, 2009 6013]
-[^20]: [AS 2009 6025, 2012 6541 Anhang 3 Ziff. II 1]
-[^21]: Die Änderungen können unter AS 2016 1859 eingesehen werden.
+[^18]: SR 742.141.1
+[^19]: [AS 2009 5953]
+[^20]: [AS 1992 573, 1994 10 Ziff. I 4, 2000 741 Art. 10 Ziff. 3, 2009 6013]
+[^21]: [AS 2009 6025, 2012 6541 Anhang 3 Ziff. II 1]
+[^22]: Die Änderungen können unter AS 2016 1859 eingesehen werden.
