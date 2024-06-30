@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240101-de-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Finanzdepartement
 
 (OV-EFD)
 
-vom 17. Februar 2010 (Stand am 1. Januar 2024)
+vom 17. Februar 2010 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -377,21 +377,21 @@ Zur Verfolgung seiner Ziele nimmt das BBL insbesondere die folgenden Funktionen 
 Das BBL hat die folgenden besonderen Aufgaben:
 
 - a. Es leitet die Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauherren (KBOB) und führt deren Sekretariat.
-- b. Es leitet die Beschaffungskommission des Bundes (BKB) und führt deren Sekretariat.
-- c.[^60] Es leitet das Kompetenzzentrum Beschaffungswesen Bund (KBB).
-- d. Es ist die Vollzugsbehörde des Bundes gemäss der Bauprodukteverordnung vom 27. November 2000[^61] und führt das Sekretariat der Kommission für Bauprodukte.
+- b.[^60] Es leitet die Beschaffungskonferenz des Bundes (BKB) und führt deren Sekretariat.
+- c.[^61] Es leitet das Kompetenzzentrum Beschaffungswesen Bund (KBB).
+- d. Es ist die Vollzugsbehörde des Bundes gemäss der Bauprodukteverordnung vom 27. November 2000[^62] und führt das Sekretariat der Kommission für Bauprodukte.
 
 <sup>2</sup> Es kann seine Leistungen gemäss den Vorgaben der Finanzhaushaltgesetzgebung auch Dritten erbringen.
 
 ## 9. Abschnitt: …
 
-###### Art. 20a[^62]
+###### Art. 20a[^63]
 
 # 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
 
 ## 1. Abschnitt: …
 
-###### Art. 21 und 22[^63]
+###### Art. 21 und 22[^64]
 
 ## 2. Abschnitt: Eidgenössische Finanzmarktaufsicht
 
@@ -399,13 +399,13 @@ Das BBL hat die folgenden besonderen Aufgaben:
 
 <sup>1</sup> Die FINMA ist die Aufsichtsbehörde des Bundes über den Finanzmarkt.
 
-<sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem FINMAG[^64].
+<sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem FINMAG[^65].
 
 ## 3. Abschnitt: Pensionskasse des Bundes PUBLICA
 
 ###### Art. 24
 
-<sup>1</sup> Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4 des PUBLICA-Gesetzes vom 20. Dezember 2006[^65] die berufliche Vorsorge durch.
+<sup>1</sup> Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4 des PUBLICA-Gesetzes vom 20. Dezember 2006[^66] die berufliche Vorsorge durch.
 
 <sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem PUBLICA-Gesetz.
 
@@ -436,23 +436,23 @@ Das EFD erlässt nach Artikel 29 RVOV eine Geschäftsordnung.
 
 ###### Art. 28 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 11. Dezember 2000[^66] für das Eidgenössische Finanzdepartement wird aufgehoben.
+Die Organisationsverordnung vom 11. Dezember 2000[^67] für das Eidgenössische Finanzdepartement wird aufgehoben.
 
 ###### Art. 29 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-###### Art. 29a[^67] Übergangsbestimmungen zur Änderung vom 15. September 2017
+###### Art. 29a[^68] Übergangsbestimmungen zur Änderung vom 15. September 2017
 
-Bis zum Inkrafttreten der Artikel 27, 38, 52, 71 und 76*b* der Änderungen vom 30. September 2016[^68] des Alkoholgesetzes vom 2. Juni 1932[^69] (AlkG) erfüllt das BAZG alle Aufgaben des Alkoholrechts mit folgenden Ausnahmen:
+Bis zum Inkrafttreten der Artikel 27, 38, 52, 71 und 76*b* der Änderungen vom 30. September 2016[^69] des Alkoholgesetzes vom 2. Juni 1932[^70] (AlkG) erfüllt das BAZG alle Aufgaben des Alkoholrechts mit folgenden Ausnahmen:
 
-- a.[^70] Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der Eidgenössischen Alkoholverwaltung (EAV) erteilt.
+- a.[^71] Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der Eidgenössischen Alkoholverwaltung (EAV) erteilt.
 - b. Die EAV überwacht die Verwendung der von ihr mit Bewilligung abgegebenen gebrannten Wasser.
 - c. Die EAV führt den Betrieb in Schachen, Kanton Luzern, weiter und wickelt alle damit verbundenen Rechtsgeschäfte ab.
 
-###### Art. 29b[^71] Übergangsbestimmung zur Änderung vom 28. September 2018
+###### Art. 29b[^72] Übergangsbestimmung zur Änderung vom 28. September 2018
 
-Bis zum Inkrafttreten der Artikel 71 und 76*b* der Änderungen vom 30. September 2016[^72] des AlkG[^73]:
+Bis zum Inkrafttreten der Artikel 71 und 76*b* der Änderungen vom 30. September 2016[^73] des AlkG[^74]:
 
 - a. erfüllt das BAZG alle Aufgaben des Alkoholrechts;
 - b. schliesst die EAV alle Rechtsgeschäfte ab, die am 1. November 2018 hängig und mit ihrer bisherigen Geschäftstätigkeit verbunden waren.
@@ -469,7 +469,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^74]
+…[^75]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
@@ -530,18 +530,19 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^57]: SR 172.010.58
 [^58]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
 [^59]: SR 172.010.21
-[^60]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
-[^61]: [AS 2001 100, 2006 4291 Ziff. IV, 2010 2631 Anhang Ziff. 4. AS 2014 2887 Art. 46]. Siehe heute: die V vom 27. Aug. 2014 (SR 933.01).
-[^62]: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 3787). Aufgehoben durch Anhang Ziff. 3 der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5893).
-[^63]: Aufgehoben durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5161).
-[^64]: SR 956.1
-[^65]: SR 172.222.1
-[^66]: [AS 2001 267; 2003 1801 Art. 19, 2122, 3687 Anhang Ziff. II 1; 2007 1409; 2008 2181 Ziff. II 1, 5363 Anhang Ziff. 2]
-[^67]: Eingefügt durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5161).
-[^68]: AS 2017 777
-[^69]: SR 680
-[^70]: Fassung gemäss Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018 (AS 2018 3503).
-[^71]: Eingefügt durch Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018 (AS 2018 3503).
-[^72]: AS 2017 777
-[^73]: SR 680
-[^74]: Die Änd. können unter AS 2010 635 konsultiert werden.
+[^60]: Fassung gemäss Art. 44 Abs. 2 Ziff. 2 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
+[^61]: Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3787).
+[^62]: [AS 2001 100; 2006 4291 Ziff. IV; 2010 2631 Anhang Ziff. 4. AS 2014 2887 Art. 46]. Siehe heute: die V vom 27. Aug. 2014 (SR 933.01).
+[^63]: Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 3787). Aufgehoben durch Anhang Ziff. 3 der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5893).
+[^64]: Aufgehoben durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5161).
+[^65]: SR 956.1
+[^66]: SR 172.222.1
+[^67]: [AS 2001 267; 2003 1801 Art. 19, 2122, 3687 Anhang Ziff. II 1; 2007 1409; 2008 2181 Ziff. II 1, 5363 Anhang Ziff. 2]
+[^68]: Eingefügt durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5161).
+[^69]: AS 2017 777
+[^70]: SR 680
+[^71]: Fassung gemäss Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018 (AS 2018 3503).
+[^72]: Eingefügt durch Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018 (AS 2018 3503).
+[^73]: AS 2017 777
+[^74]: SR 680
+[^75]: Die Änd. können unter AS 2010 635 konsultiert werden.

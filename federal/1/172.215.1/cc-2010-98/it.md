@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240101-it-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale <br>delle finanze
 
 (Org-DFF)
 
-del 17 febbraio 2010 (Stato 1° gennaio 2024)
+del 17 febbraio 2010 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -379,21 +379,21 @@ Allo scopo di perseguire i suoi obiettivi, l’UFCL svolge in particolare le seg
 L’UFCL adempie i seguenti compiti particolari:
 
 - a. dirige la Conferenza di coordinamento degli organi della costruzione e degli immobili dei committenti pubblici (KBOB) e ne gestisce la segreteria;
-- b. dirige la Commissione degli acquisti della Confederazione (CA) e ne gestisce la segreteria;
-- c.[^59] dirige il Centro di competenza per gli acquisti pubblici della Confederazione (CCAP);
-- d. è l’autorità esecutiva della Confederazione secondo l’ordinanza del 27 novembre 2000[^60] sui prodotti da costruzione e gestisce la segreteria della Commissione dei prodotti da costruzione.
+- b.[^59] dirige la Conferenza degli acquisti della Confederazione (CA) e ne gestisce la segreteria;
+- c.[^60] dirige il Centro di competenza per gli appalti pubblici della Confederazione (CCAP);
+- d. è l’autorità esecutiva della Confederazione secondo l’ordinanza del 27 novembre 2000[^61] sui prodotti da costruzione e gestisce la segreteria della Commissione dei prodotti da costruzione.
 
 <sup>2</sup> Secondo le direttive della legislazione sulle finanze della Confederazione, esso può offrire prestazioni anche a terzi.
 
 ## Sezione 9: ...
 
-###### Art. 20a[^61]
+###### Art. 20a[^62]
 
 # Capitolo 3: Unità amministrative dell’Amministrazione federale decentralizzata
 
 ## Sezione 1: ...
 
-###### Art. 21 e 22[^62]
+###### Art. 21 e 22[^63]
 
 ## Sezione 2: Autorità federale di vigilanza sui mercati finanziari
 
@@ -401,13 +401,13 @@ L’UFCL adempie i seguenti compiti particolari:
 
 <sup>1</sup> La FINMA è l’autorità che vigila sui mercati finanziari.
 
-<sup>2</sup> Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati nella LFINMA[^63].
+<sup>2</sup> Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati nella LFINMA[^64].
 
 ## Sezione 3: Cassa pensioni della Confederazione PUBLICA
 
 ###### Art. 24
 
-<sup>1</sup> La Cassa pensioni della Confederazione PUBLICA attua la previdenza professionale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 2006[^64] su PUBLICA.
+<sup>1</sup> La Cassa pensioni della Confederazione PUBLICA attua la previdenza professionale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 2006[^65] su PUBLICA.
 
 <sup>2</sup> Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati nella legge su PUBLICA.
 
@@ -438,23 +438,23 @@ Il DFF emana un regolamento interno conformemente all’articolo 29 OLOGA.
 
 ###### Art. 28 Diritto previgente: abrogazione
 
-Ordinanza dell’11 dicembre 2000[^65] sull’organizzazione del Dipartimento federale delle finanze è abrogata.
+Ordinanza dell’11 dicembre 2000[^66] sull’organizzazione del Dipartimento federale delle finanze è abrogata.
 
 ###### Art. 29 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-###### Art. 29a[^66] Disposizioni transitorie della modifica del 15 settembre 2017
+###### Art. 29a[^67] Disposizioni transitorie della modifica del 15 settembre 2017
 
-Fino all’entrata in vigore degli articoli 27, 38, 52, 71 e 76*b* della modifica del 30 settembre 2016[^67] della legge del 2 giugno 1932[^68] sull’alcool (LAlc), l’UDSC svolge tutti i compiti previsti nella legislazione sull’alcol, con le seguenti eccezioni:
+Fino all’entrata in vigore degli articoli 27, 38, 52, 71 e 76*b* della modifica del 30 settembre 2016[^68] della legge del 2 giugno 1932[^69] sull’alcool (LAlc), l’UDSC svolge tutti i compiti previsti nella legislazione sull’alcol, con le seguenti eccezioni:
 
 - a. le autorizzazioni secondo l’articolo 27 capoverso 2 LAlc sono rilasciate dalla Regìa federale degli alcool (RFA);
 - b. la RFA sorveglia l’impiego delle bevande distillate che essa vende ai titolari di licenze;
 - c. la RFA gestisce l’azienda di Schachen, nel Cantone di Lucerna, e conclude tutti i negozi giuridici ad essa connessi.
 
-###### Art. 29b[^69] Disposizione transitoria della modifica del 28 settembre 2018
+###### Art. 29b[^70] Disposizione transitoria della modifica del 28 settembre 2018
 
-Fino all’entrata in vigore degli articoli 71 e 76*b* della modifica del 30 settembre 2016[^70] della LAlc[^71]:
+Fino all’entrata in vigore degli articoli 71 e 76*b* della modifica del 30 settembre 2016[^71] della LAlc[^72]:
 
 - a. l’UDSC svolge tutti i compiti previsti nella legislazione sull’alcol;
 - b. la RFA conclude tutti i negozi giuridici pendenti al 1° novembre 2018 e relativi alla sua attività commerciale precedente.
@@ -469,7 +469,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^72]
+...[^73]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -529,17 +529,18 @@ Allegato
 [^56]: RS 172.010.58
 [^57]: Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
 [^58]: RS 172.010.21
-[^59]: Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^60]: [RU 2001 100, 2006 4291 IV, 2010 2631 all. n. 4. RU 2014 2887 art. 46]. Vedi ora l’O del 9 dic. 2014 (RS 933.01).
-[^61]: Introdotto dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^62]: Abrogati dall’all. 2 n. II 4 dell’O del 15 set. 2017 sull’acol, con effetto dal 1° gen. 2018 (RU 2017 5161).
-[^63]: RS 956.1
-[^64]: RS 172.222.1
-[^65]: [RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1 5363 all. n. 2]
-[^66]: Introdotto dall’all. 2 n. II 4 dell’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018 (RU 2017 5161).
-[^67]: RU 2017 777
-[^68]: RS 680
-[^69]: Introdotto dall’art. 4 dell’O del 28 set. 2018 concernente la ripartizione del capitale della Regìa federale degli alcool in favore della Confederazione, in vigore dal 1° nov. 2018 (RU 2018 3503).
-[^70]: RU 2017 777
-[^71]: RS 680
-[^72]: Le mod. possono essere consultate alla RU 2010 635.
+[^59]: Nuovo testo giusta l’art. 44 cpv. 2 n. 2 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
+[^60]: Nuovo testo giusta l’art. 44 cpv. 2 n. 2 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
+[^61]: [RU 2001 100, 2006 4291 IV, 2010 2631 all. n. 4. RU 2014 2887 art. 46]. Vedi ora l’O del 9 dic. 2014 (RS 933.01).
+[^62]: Introdotto dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
+[^63]: Abrogati dall’all. 2 n. II 4 dell’O del 15 set. 2017 sull’acol, con effetto dal 1° gen. 2018 (RU 2017 5161).
+[^64]: RS 956.1
+[^65]: RS 172.222.1
+[^66]: [RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1 5363 all. n. 2]
+[^67]: Introdotto dall’all. 2 n. II 4 dell’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018 (RU 2017 5161).
+[^68]: RU 2017 777
+[^69]: RS 680
+[^70]: Introdotto dall’art. 4 dell’O del 28 set. 2018 concernente la ripartizione del capitale della Regìa federale degli alcool in favore della Confederazione, in vigore dal 1° nov. 2018 (RU 2018 3503).
+[^71]: RU 2017 777
+[^72]: RS 680
+[^73]: Le mod. possono essere consultate alla RU 2010 635.
