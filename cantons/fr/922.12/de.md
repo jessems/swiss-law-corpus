@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "de"
-version: "2021-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/7254/show_as_json"
+version: "2024-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/7989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Fähigkeitsprüfung für die Jagd
 
-vom 12.10.2021 (Fassung in Kraft getreten am 01.11.2021)
+vom 12.10.2021 (Fassung in Kraft getreten am 01.07.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -137,7 +137,7 @@ beschliesst:
 - b) für die praktische Prüfung: 120 Franken;
 - c) für die Zusatzprüfung: 120 Franken.
 
-<sup>2</sup> Die Fristen für die Überweisung der Gebühren werden vom Amt festgelegt.
+<sup>2</sup> Die Fristen für die Überweisung der Gebühren werden vom Amt festgelegt. Diese Fristen sind verbindlich und ihre Nichteinhaltung führt zum Ausschluss der Kandidatin oder des Kandidaten.
 
 <sup>3</sup> Die überwiesenen Gebühren werden zurückerstattet, wenn die angemeldete Person nicht zur Prüfung zugelassen wird, auf die Teilnahme verzichtet und das Amt wenigstens zehn Tage vorher darüber informiert oder aufgrund höherer Gewalt verhindert ist (Arztzeugnis oder gleichwertiges Dokument).
 
@@ -163,7 +163,7 @@ beschliesst:
 
 ###### Art. 15 Bewertung
 
-<sup>1</sup> Die Kommission bewertet die theoretische Prüfung und übermittelt den Kandidatinnen und Kandidaten ihren Entscheid.
+<sup>1</sup> Die Kommission bewertet die Prüfungen und übermittelt den Kandidatinnen und Kandidaten ihren Entscheid.
 
 ###### Art. 16 Bedingungen für den Prüfungserfolg
 
@@ -244,9 +244,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.10.2021 | Erlass | Grunderlass | 01.11.2021 | 2021_127 |
+| 05.03.2024 | Art. 12 Abs. 2 | geändert | 01.07.2024 | 2024_021 |
+| 05.03.2024 | Art. 15 Abs. 1 | geändert | 01.07.2024 | 2024_021 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.10.2021 | 01.11.2021 | 2021_127 |
+| Art. 12 Abs. 2 | geändert | 05.03.2024 | 01.07.2024 | 2024_021 |
+| Art. 15 Abs. 1 | geändert | 05.03.2024 | 01.07.2024 | 2024_021 |
