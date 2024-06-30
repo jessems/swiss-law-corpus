@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.200"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2010-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.200/versions/303/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.200/versions/3442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1468"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Haftungsgesetz
 
 (HG)
 
-Vom 24.03.2009 (Stand 01.03.2010)
+Vom 24.03.2009 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### § 11 Klageverfahren
 
-<sup>1</sup> Vor Einreichung einer Klage ist mit dem Gemeinwesen ein Vergleich zu suchen.
+<sup>1</sup> Vor Einreichung einer Klage ist mit dem Gemeinwesen ein Vergleich zu suchen. Das Vergleichsverfahren ist unentgeltlich. \*
 
 <sup>2</sup> Im Übrigen richtet sich das Verfahren nach den Bestimmungen des verwaltungsgerichtlichen Klageverfahrens.
 
@@ -158,12 +158,14 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 24.03.2009 | 01.03.2010 | Erlass | Erstfassung | 2010 S. 12 |
+| 19.09.2023 | 01.07.2024 | § 11 Abs. 1 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.03.2009 | 01.03.2010 | Erstfassung | 2010 S. 12 |
+| § 11 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 
 [^1]: SR 220
 [^2]: SAR 165.100
