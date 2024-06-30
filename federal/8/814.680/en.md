@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinance of 26 August 1998 on the Remediation of Polluted Sites (Contaminated Sites Ordinance, CSO)"
 short: "CSO"
 lang: "en"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20170501/en/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20170501-en-xml-7.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20240701/en/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20240701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Remediation of Polluted Sites
 
 (Contaminated Sites Ordinance, CSO)
 
-of 26 August 1998 (Status as of 1 May 2017)
+of 26 August 1998 (Status as of 1 July 2024)
 
 The Swiss Federal Council,
 
@@ -151,8 +151,8 @@ They shall state in the Register whether a polluted site is:
 
 Subject to paragraph 1<sup>bis</sup>, a polluted site is deemed to be in need of monitoring to protect the groundwater, if:
 
-- a. any of the concentration values specified in Annex 1 is exceeded in the eluate of the material at the site; or
-- b. for groundwater water protection areas A<sub>u</sub>, the concentration of substances originating from the site immediately downstream of the site exceeds 10 % of one of the concentration values specified in Annex 1; or
+- a. any of the concentration values specified in Annex 1 is exceeded in the eluate of the material at the site;
+- b. for groundwater water protection areas A<sub>u</sub>, the concentration of substances originating from the site immediately downstream of the site exceeds 10 % of one of the concentration values specified in Annex 1;
 - c. for groundwater outside water protection areas A<sub>u</sub>, the concentration of substances originating from the site immediately downstream of the site exceeds 40 % of one of the concentration values specified in Annex 1.[^3]
 
 <sup>1bis</sup> If after several years of monitoring a site, it is established that, considering the evolution of pollutant concentrations and the characteristics of the site, it is highly probable that the site will not need remediation under paragraph 2, the site is deemed no longer to be in need of monitoring.[^4]
@@ -271,7 +271,7 @@ The authorities shall require that for contaminated sites a remediation project 
 
 <sup>1</sup>
 
-The authorities shall assess the remediation project. In doing so, they shall pay particular regard to the following:
+The authority shall assess the remediation project. In doing so, it shall pay particular regard to the following:
 
 - a. the environmental impact of the measures;
 - b. their long-term effectiveness;
@@ -281,13 +281,21 @@ The authorities shall assess the remediation project. In doing so, they shall pa
 
 <sup>2</sup>
 
-On the basis of this assessment, they shall issue a ruling containing in particular:
+On the basis of this assessment, it shall issue a ruling containing in particular:
 
 - a. the final objectives of the remediation;
 - b. the remediation measures, the assessment of results and the time frame to be adhered to;
 - c. further charges and conditions for the protection of the environment.
 
-###### Art. 19[^19] Evaluation of results
+<sup>3</sup>
+
+By way of exception and with the consent of the Federal Office for the Environment (FOEN), the authority may authorise the reinstatement of contaminated excavated material that does not meet the requirements for the recovery of excavated material in accordance with Article 19 of the Waste Ordinance of 4 December 2015[^19] at the location where the material was produced, provided:
+
+- a. by this means the total environmental impact can be lessened;
+- b. it is proven that the reinstated excavated material will not cause harmful effects or nuisances or there is no real danger that such effects may arise; and
+- c. the location is monitored over the long term.[^20]
+
+###### Art. 19[^21] Evaluation of results
 
 Persons required to carry out remediation measures must notify the authorities of the remediation measures carried out and demonstrate that the remediation objectives have been achieved. The authorities shall express an expert opinion in this regard.
 
@@ -303,19 +311,19 @@ Persons required to carry out remediation measures must notify the authorities o
 
 # Section 7 Final Provisions
 
-###### Art. 21[^20] Enforcement
+###### Art. 21[^22] Enforcement
 
-<sup>1</sup> The cantons shall enforce this Ordinance unless it delegates enforcement to the Confederation.[^21] The cantons shall submit the information required in Article 5 paragraphs 3 and 5 and Article 6 as well as the information on remediated sites required by Article 17 to the FOEN by the end of each calendar year.[^22]
+<sup>1</sup> The cantons shall enforce this Ordinance unless it delegates enforcement to the Confederation.[^23] The cantons shall submit the information required in Article 5 paragraphs 3 and 5 and Article 6 as well as the information on remediated sites required by Article 17 to the FOEN by the end of each calendar year.[^24]
 
-<sup>1bis</sup> The FOEN shall evaluate the information and inform the public regularly on the progress with the remediation of contaminated sites.[^23]
+<sup>1bis</sup> The FOEN shall evaluate the information and inform the public regularly on the progress with the remediation of contaminated sites.[^25]
 
-<sup>2</sup> If federal authorities apply other federal acts or agreements or decisions under international law that relate to the subject matter of this Ordinance, they shall also enforce this Ordinance. The cooperation of the FOEN and of the cantons is governed by Article 41 paragraphs 2 and 4 EPA; statutory duties of secrecy are reserved. If the federal authorities dispense with issuing a ruling when specifying remediation measures (Art. 23 para. 3), they shall consult the cantons concerned about the intended measures.[^24]
+<sup>2</sup> If federal authorities apply other federal acts or agreements or decisions under international law that relate to the subject matter of this Ordinance, they shall also enforce this Ordinance. The cooperation of the FOEN[^26] and of the cantons is governed by Article 41 paragraphs 2 and 4 EPA; statutory duties of secrecy are reserved. If the federal authorities dispense with issuing a ruling when specifying remediation measures (Art. 23 para. 3), they shall consult the cantons concerned about the intended measures.[^27]
 
-<sup>3</sup> The federal authorities shall determine the procedures for categorising polluted sites (Art. 5 para. 4), preparing the list of priorities (Art. 5 para. 5) and deleting entries in the Register (Art. 6 para. 2) after consultation with the FOEN.[^25]
+<sup>3</sup> The federal authorities shall determine the procedures for categorising polluted sites (Art. 5 para. 4), preparing the list of priorities (Art. 5 para. 5) and deleting entries in the Register (Art. 6 para. 2) after consultation with the FOEN.[^28]
 
 <sup>4</sup> They shall inform the cantons concerned of the content of the Register (Art. 5 and 6) at regular intervals. These shall include a reference to the relevant polluted sites in their own register.
 
-###### Art. 22[^26]
+###### Art. 22[^29]
 
 ###### Art. 23 Collaboration with those concerned
 
@@ -336,15 +344,15 @@ Deviation from the procedures specified in this Ordinance shall be permitted if:
 
 ###### Art. 25 Guidelines
 
-In preparing guidelines for implementing this Ordinance, the Federal Agency shall collaborate with the cantons and the industrial organisations concerned.
+In preparing guidelines for implementing this Ordinance, the FOEN shall collaborate with the cantons and the industrial organisations concerned.
 
-###### Art. 25a[^27] Geoinformation
+###### Art. 25a[^30] Geoinformation
 
-The Federal Office shall specify the minimum geodata models and representation models for geographical base data in accordance with this Ordinance for which the Federal Office is designated as the specialist authority at federal level in Annex 1 to the Geoinformation Ordinance of 21 May 2008[^28].
+The FOEN shall specify the minimum geodata models and representation models for geographical base data in accordance with this Ordinance for which the Federal Office is designated as the specialist authority at federal level in Annex 1 to the Geoinformation Ordinance of 21 May 2008[^31].
 
 ###### Art. 26 Amendment of current legislation
 
-…[^29]
+…[^32]
 
 ###### Art. 27 Transitional provision
 
@@ -370,11 +378,11 @@ Annex 1
 
 <sup>3</sup> For sites with particularly heterogeneous pollution (e.g. waste disposal sites), if samples can be obtained from the seepage water, these may be regarded as equivalent to an eluate.
 
-<sup>4</sup> In assessing the impact of volatile substances[^30], the seepage water shall be regarded as equivalent to an eluate. If it is not possible to take samples of the seepage water, pollutant concentrations shall be calculated based on measurements of interstitial airconcentration.
+<sup>4</sup> In assessing the impact of volatile substances[^33], the seepage water shall be regarded as equivalent to an eluate. If it is not possible to take samples of the seepage water, pollutant concentrations shall be calculated based on measurements of interstitial airconcentration.
 
 <sup>5</sup> An eluate test in accordance with paragraph 2 may be dispensed with if the pollutant concentration in the eluate of the material is assessable (i.e. to be above or below the concentration values) on the basis of other information, for example composition and origin of the material at the site, lumped parameters or ecotoxicological investigations, or can be calculated from total content.
 
-<sup>6</sup> The Federal Office shall issue guidelines on sampling, preparation of eluates and their analysis, and on assessment of the impact of volatile substances.
+<sup>6</sup> The FOEN shall issue guidelines on sampling, preparation of eluates and their analysis, and on assessment of the impact of volatile substances.
 
 | Substance | Concentration value |
 |---|---|
@@ -467,7 +475,7 @@ Annex 2
 
 # Concentration values for the assessment of interstitial air at polluted sites
 
-<sup>1</sup> In assessing the interstitial air of polluted sites, the concentration values in the following table apply. Where no concentration values are given in the table for emissions occurring at the site, e.g. odours or particles, the site is deemed to be in need of remediation if the emissions may lead to excessive ambient concentrations in accordance with the Ordinance of 16 December 1985[^31] on Air Pollution Control.
+<sup>1</sup> In assessing the interstitial air of polluted sites, the concentration values in the following table apply. Where no concentration values are given in the table for emissions occurring at the site, e.g. odours or particles, the site is deemed to be in need of remediation if the emissions may lead to excessive ambient concentrations in accordance with the Ordinance of 16 December 1985[^34] on Air Pollution Control.
 
 <sup>2</sup> For sampling and the performance of interstitial air analyses, the following apply:
 
@@ -476,7 +484,7 @@ Annex 2
 
 <sup>3</sup> Interstitial air samples may be dispensed with if it can be demonstrated by other means that the concentration values in the interstitial air cannot be exceeded, i.e. based on precise information concerning the composition and origin of the material at the site.
 
-<sup>4</sup> The Federal Agency shall issue guidelines on sampling and on procedures for interstitial air analyses.
+<sup>4</sup> The FOEN shall issue guidelines on sampling and on procedures for interstitial air analyses.
 
 | Substance | Concentration value |
 |---|---|
@@ -570,29 +578,32 @@ The concentration values in the table below apply in the assessment of the need 
 [^3]: Amended by No I of the O of 9 May 2012, in force since 1 Aug. 2012 (AS 2012 2905).
 [^4]: Inserted by No I of the O of 9 May 2012, in force since 1 Aug. 2012 (AS 2012 2905).
 [^5]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2589).
-[^6]: Amended by Annex 5 No. 5 of the O on the Protection of Waters of 28 Oct. 1998, in force since 1 Jan. 1999 (AS 1998 2863).
-[^7]: Amended by Article 29 para. 1 let. A of the O on the Protection of Waters of 28 Oct. 1998 (SR 814.201).
-[^8]: Amended by Annex 5 No. 5 of the O on the Protection of Waters of 28 Oct. 1998, in force since 1 Jan. 1999 (AS 1998 2863).
+[^6]: Amended by Annex 5 No 5 of the O on the Protection of Waters of 28 Oct. 1998, in force since 1 Jan. 1999 (AS 1998 2863).
+[^7]: In accordance with Article 29 para. 1 let. A of the O on the Protection of Waters of 28 Oct. 1998 (SR 814.201).
+[^8]: Amended by Annex 5 No 5 of the O on the Protection of Waters of 28 Oct. 1998, in force since 1 Jan. 1999 (AS 1998 2863).
 [^9]: Amended by No I of the O of 9 May 2012, in force since 1 Aug. 2012 (AS 2012 2905).
 [^10]: Inserted by No I of the O of 9 May 2012, in force since 1 Aug. 2012 (AS 2012 2905).
 [^11]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2589).
-[^12]: Amended by Annex No. II 2 of the O of 26 Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
+[^12]: Amended by Annex No II 2 of the O of 26 Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
 [^13]: SR 814.12
 [^14]: Amended by No I of the O of 9 May 2012, in force since 1 Aug. 2012 (AS 2012 2905).
-[^15]: Amended by Annex 5 No. 5 of the O on the Protection of Waters of 28 Oct. 1998, in force since 1 Jan. 1999 (AS 1998 2863).
-[^16]: Amended by Annex No. II 2 of the O of 26. Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
+[^15]: Amended by Annex 5 No 5 of the O on the Protection of Waters of 28 Oct. 1998, in force since 1 Jan. 1999 (AS 1998 2863).
+[^16]: Amended by Annex No II 2 of the O of 26. Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
 [^17]: Repealed by No I of the O of 22 March 2017, with effect from 1 May 2017 (AS 2017 2589).
 [^18]: Now: para. 4.
-[^19]: Amended by Annex No. II 2 of the O of 26. Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
-[^20]: Amended by No. II 16 of the O of 2 Feb. 2000 relating to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
-[^21]: Amended by Annex No II 2 of the O of 26 Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
-[^22]: Second sentence amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2589).
-[^23]: Inserted by Annex No. II 2 of the O of 26. Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
-[^24]: Amended by No. I 2 of the O of 29 June 2011 on amendments of ordinances in the field of environment, in force since 1 Aug. 2011 (AS 2011 3379).
-[^25]: Amended by No. I 2 of the O of 29 June 2011 on amendments of ordinances in the field of environment, in force since 1 Aug. 2011 (AS 2011 3379).
-[^26]: Repealed by No. II 16 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, with effect from 1 March 2000 (AS 2000 703).
-[^27]: Inserted by Annex 2 No. 11 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-[^28]: SR 510.620
-[^29]: The amendment may be inspected in AS 1998 2261.
-[^30]: Indicated in the table by *.
-[^31]: SR 814.318.142.1
+[^19]: SR 814.600
+[^20]: Inserted by No I of the O of 31 May 2024, in force since 1 July 2024 (AS 2024 253).
+[^21]: Amended by Annex No II 2 of the O of 26. Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
+[^22]: Amended by No II 16 of the O of 2 Feb. 2000 relating to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
+[^23]: Amended by Annex No II 2 of the O of 26 Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
+[^24]: Second sentence amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2589).
+[^25]: Inserted by Annex No II 2 of the O of 26. Sept. 2008 on the Charge for the Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
+[^26]: Name in accordance with No I of the O of 31 May 2024, in force since 1 July 2024 (AS 2024 253). This change has been made throughout the text.
+[^27]: Amended by No I 2 of the O of 29 June 2011 on amendments of ordinances in the field of environment, in force since 1 Aug. 2011 (AS 2011 3379).
+[^28]: Amended by No I 2 of the O of 29 June 2011 on amendments of ordinances in the field of environment, in force since 1 Aug. 2011 (AS 2011 3379).
+[^29]: Repealed by No II 16 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, with effect from 1 March 2000 (AS 2000 703).
+[^30]: Inserted by Annex 2 No 11 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+[^31]: SR 510.620
+[^32]: The amendment may be inspected in AS 1998 2261.
+[^33]: Indicated in the table by *.
+[^34]: SR 814.318.142.1

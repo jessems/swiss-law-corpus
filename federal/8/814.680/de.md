@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Verordnung vom 26. August 1998 über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV)"
 short: "AltlV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20170501/de/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20170501-de-xml-7.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Sanierung von belasteten Standorten
 
 (Altlasten-Verordnung, AltlV)
 
-vom 26. August 1998 (Stand am 1. Mai 2017)
+vom 26. August 1998 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -285,7 +285,15 @@ Gestützt auf die Beurteilung legt sie in einer Verfügung insbesondere fest:
 - b. die Sanierungsmassnahmen, die Erfolgskontrolle sowie die einzuhaltenden Fristen;
 - c. weitere Auflagen und Bedingungen zum Schutz der Umwelt.
 
-###### Art. 19[^19] Erfolgskontrolle
+<sup>3</sup>
+
+Die Behörde kann ausnahmsweise und mit Zustimmung des Bundesamts für Umwelt (BAFU) den Wiedereinbau von belastetem Aushubmaterial, das die Anforderungen an die Verwertung von Aushubmaterial nach Artikel 19 der Abfallverordnung vom 4. Dezember 2015[^19] nicht erfüllt, für den Standort, an dem das Material anfällt, genehmigen, wenn:
+
+- a. dadurch die Umwelt gesamthaft weniger belastet wird;
+- b. nachgewiesen ist, dass das wiedereingebaute Aushubmaterial nicht zu schädlichen oder lästigen Einwirkungen führt oder nicht die konkrete Gefahr besteht, dass solche Einwirkungen entstehen; und
+- c. der Standort langfristig überwacht wird.[^20]
+
+###### Art. 19[^21] Erfolgskontrolle
 
 Sanierungspflichtige müssen der Behörde die durchgeführten Sanierungsmassnahmen melden und nachweisen, dass die Sanierungsziele erreicht worden sind. Die Behörde nimmt dazu Stellung.
 
@@ -301,19 +309,19 @@ Sanierungspflichtige müssen der Behörde die durchgeführten Sanierungsmassnahm
 
 # 7. Abschnitt: Schlussbestimmungen
 
-###### Art. 21[^20] Vollzug
+###### Art. 21[^22] Vollzug
 
-<sup>1</sup> Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem Bund überträgt.[^21] Sie melden dem BAFU jeweils zum Ende des Kalenderjahres die Angaben nach Artikel 5 Absätze 3 und 5 und nach Artikel 6 sowie die Angaben über die sanierten Standorte nach Artikel 17.[^22]
+<sup>1</sup> Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem Bund überträgt.[^23] Sie melden dem BAFU jeweils zum Ende des Kalenderjahres die Angaben nach Artikel 5 Absätze 3 und 5 und nach Artikel 6 sowie die Angaben über die sanierten Standorte nach Artikel 17.[^24]
 
-<sup>1bis</sup> Das BAFU wertet die Angaben aus und informiert die Öffentlichkeit regelmässig über den Stand der Altlastenbearbeitung.[^23]
+<sup>1bis</sup> Das BAFU wertet die Angaben aus und informiert die Öffentlichkeit regelmässig über den Stand der Altlastenbearbeitung.[^25]
 
-<sup>2</sup> Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten. Verzichten die Bundesbehörden bei der Festlegung von Sanierungsmassnahmen auf den Erlass einer Verfügung (Art. 23 Abs. 3), so holen sie die Stellungnahme der betroffenen Kantone zu den vorgesehenen Massnahmen ein.[^24]
+<sup>2</sup> Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU[^26] und der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten. Verzichten die Bundesbehörden bei der Festlegung von Sanierungsmassnahmen auf den Erlass einer Verfügung (Art. 23 Abs. 3), so holen sie die Stellungnahme der betroffenen Kantone zu den vorgesehenen Massnahmen ein.[^27]
 
-<sup>3</sup> Die Bundesbehörden legen das Vorgehen bei der Einteilung der belasteten Standorte (Art. 5 Abs. 4), der Erstellung der Prioritätenordnung (Art. 5 Abs. 5) und der Löschung von Eintragungen im Kataster (Art. 6 Abs. 2) fest.[^25]
+<sup>3</sup> Die Bundesbehörden legen das Vorgehen bei der Einteilung der belasteten Standorte (Art. 5 Abs. 4), der Erstellung der Prioritätenordnung (Art. 5 Abs. 5) und der Löschung von Eintragungen im Kataster (Art. 6 Abs. 2) fest.[^28]
 
 <sup>4</sup> Sie informieren die betroffenen Kantone regelmässig über den Inhalt des Katasters (Art. 5 und 6). Diese nehmen einen Hinweis auf die entsprechenden belasteten Standorte in ihren Kataster auf.
 
-###### Art. 22[^26]
+###### Art. 22[^29]
 
 ###### Art. 23 Zusammenarbeit mit den Betroffenen
 
@@ -334,15 +342,15 @@ Von dem in dieser Verordnung geregelten Verfahren kann abgewichen werden, wenn:
 
 ###### Art. 25 Richtlinien
 
-Bei der Erarbeitung von Richtlinien zur Anwendung dieser Verordnung arbeitet das Bundesamt mit den Kantonen und den betroffenen Organisationen der Wirtschaft zusammen.
+Bei der Erarbeitung von Richtlinien zur Anwendung dieser Verordnung arbeitet das BAFU mit den Kantonen und den betroffenen Organisationen der Wirtschaft zusammen.
 
-###### Art. 25a[^27] Geoinformation
+###### Art. 25a[^30] Geoinformation
 
-Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^28] als Fachstelle des Bundes bezeichnet ist.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^31] als Fachstelle des Bundes bezeichnet ist.
 
 ###### Art. 26 Änderung bisherigen Rechts
 
-…[^29]
+…[^32]
 
 ###### Art. 27 Übergangsbestimmung
 
@@ -368,11 +376,11 @@ Anhang 1
 
 <sup>3</sup> Können bei Standorten mit besonders heterogenen Belastungen (z.B. Ablagerungsstandorte) Proben aus dem Sickerwasser entnommen werden, können diese als Eluat betrachtet werden.
 
-<sup>4</sup> Zur Beurteilung der Einwirkungen leichtflüchtiger Stoffe[^30] wird das Sickerwasser als Eluat betrachtet; können keine Sickerwasserproben entnommen werden, wird die Sickerwasserkonzentration auf Grund von Messungen der Porenluftkonzentrationen berechnet.
+<sup>4</sup> Zur Beurteilung der Einwirkungen leichtflüchtiger Stoffe[^33] wird das Sickerwasser als Eluat betrachtet; können keine Sickerwasserproben entnommen werden, wird die Sickerwasserkonzentration auf Grund von Messungen der Porenluftkonzentrationen berechnet.
 
 <sup>5</sup> Auf die Durchführung eines Eluatversuches nach Absatz 2 kann verzichtet werden, wenn die Unter- oder Überschreitung der Konzentrationswerte im Eluat des Materials auf Grund anderer Angaben festgestellt werden kann, wie Zusammensetzung und Herkunft des Materials des Standortes, Summenparameter, ökotoxikologische Untersuchungen oder die rechnerische Herleitung aus Gesamtgehalten.
 
-<sup>6</sup> Das Bundesamt erlässt Richtlinien über die Probenahmen, die Herstellung der Eluate und deren Analyse sowie über die Beurteilung der Einwirkungen leichtflüchtiger Stoffe.
+<sup>6</sup> Das BAFU erlässt Richtlinien über die Probenahmen, die Herstellung der Eluate und deren Analyse sowie über die Beurteilung der Einwirkungen leichtflüchtiger Stoffe.
 
 | Stoff | Konzentrationswert |
 |---|---|
@@ -453,7 +461,7 @@ Anhang 1
 | – Indeno(1,2,3-cd)pyren | 0.5 µg/l<sup>c</sup> |
 | – Naphthalin | 1 mg/l |
 | – Pyren | 1 mg/l<sup>c</sup> |
-| <sup>a</sup> Bestimmungsgrenze<sup>b</sup> PCB: die Summe der 6 Einzelisomere 28, 52, 101, 138, 153 und 180 multipliziert mit dem Faktor 4,3 <br>darf den Konzentrationswert nicht überschreiten.<sup>c</sup> In diesen Konzentrationen im Eluat normalerweise nicht feststellbar. * Wird nach Absatz 4 beurteilt.** Gilt nur für oberirdische Gewässer. |  |
+| <sup>a</sup> Bestimmungsgrenze<sup>b</sup> PCB: die Summe der 6 Einzelisomere 28, 52, 101, 138, 153 und 180 multipliziert mit dem Faktor 4,3 <br>darf den Konzentrationswert nicht überschreiten.<sup>c</sup> In diesen Konzentrationen im Eluat normalerweise nicht feststellbar.* Wird nach Absatz 4 beurteilt.** Gilt nur für oberirdische Gewässer. |  |
 
 Anhang 2
 
@@ -461,7 +469,7 @@ Anhang 2
 
 # Konzentrationswerte für die Beurteilung der Porenluft <br>belasteter Standorte
 
-<sup>1</sup> Für die Beurteilung von Porenluft belasteter Standorte gelten die Konzentrationswerte der nachfolgenden Tabelle. Verursacht der Standort Emissionen, für die keine Konzentrationswerte bestehen, namentlich Gerüche oder Staub, so ist er sanierungsbedürftig, wenn die Emissionen zu übermässigen Immissionen im Sinne der Luftreinhalte-Verordnung vom 16. Dezember 1985[^31] führen können.
+<sup>1</sup> Für die Beurteilung von Porenluft belasteter Standorte gelten die Konzentrationswerte der nachfolgenden Tabelle. Verursacht der Standort Emissionen, für die keine Konzentrationswerte bestehen, namentlich Gerüche oder Staub, so ist er sanierungsbedürftig, wenn die Emissionen zu übermässigen Immissionen im Sinne der Luftreinhalte-Verordnung vom 16. Dezember 1985[^34] führen können.
 
 <sup>2</sup> Für die Probenahmen und die Durchführung der Porenluftanalysen gelten folgende Anforderungen:
 
@@ -470,7 +478,7 @@ Anhang 2
 
 <sup>3</sup> Auf die Entnahme von Porenluftproben kann verzichtet werden, wenn ein anderweitiger Nachweis vorliegt, dass die Konzentrationswerte in der Porenluft nicht überschritten werden können, namentlich auf Grund der genauen Kenntnis der Zusammensetzung und Herkunft des Materials des Standortes.
 
-<sup>4</sup> Das Bundesamt erlässt Richtlinien über die Probenahmen und die Durchführung der Porenluftanalysen.
+<sup>4</sup> Das BAFU erlässt Richtlinien über die Probenahmen und die Durchführung der Porenluftanalysen.
 
 | Stoff | Konzentrationswert |
 |---|---|
@@ -573,16 +581,19 @@ Für die Beurteilung der Sanierungsbedürftigkeit von Böden gelten die Konzentr
 [^16]: Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 [^17]: Aufgehoben durch Ziff. I der V vom 22. März 2017, mit Wirkung seit 1. Mai 2017 (AS 2017 2589).
 [^18]: Siehe heute: Abs. 4.
-[^19]: Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
-[^20]: Fassung gemäss Ziff. II 16 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^19]: SR 814.600
+[^20]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 253).
 [^21]: Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
-[^22]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2589).
-[^23]: Eingefügt durch Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
-[^24]: Fassung gemäss Ziff. I 2 der V vom 29. Juni 2011 über Anpassungen von Verordnungen im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
-[^25]: Fassung gemäss Ziff. I 2 der V vom 29. Juni 2011 über Anpassungen von Verordnungen im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
-[^26]: Aufgehoben durch Ziff. II 16 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000 (AS 2000 703).
-[^27]: Eingefügt durch Anhang 2 Ziff. 11 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^28]: SR 510.620
-[^29]: Die Änderung kann unter AS 1998 2261 konsultiert werden.
-[^30]: In der Tabelle mit *) gekennzeichnet.
-[^31]: SR 814.318.142.1
+[^22]: Fassung gemäss Ziff. II 16 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^23]: Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
+[^24]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2589).
+[^25]: Eingefügt durch Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
+[^26]: Ausdruck gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 253). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^27]: Fassung gemäss Ziff. I 2 der V vom 29. Juni 2011 über Anpassungen von Verordnungen im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
+[^28]: Fassung gemäss Ziff. I 2 der V vom 29. Juni 2011 über Anpassungen von Verordnungen im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
+[^29]: Aufgehoben durch Ziff. II 16 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000 (AS 2000 703).
+[^30]: Eingefügt durch Anhang 2 Ziff. 11 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^31]: SR 510.620
+[^32]: Die Änderung kann unter AS 1998 2261 konsultiert werden.
+[^33]: In der Tabelle mit *) gekennzeichnet.
+[^34]: SR 814.318.142.1

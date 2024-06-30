@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti)"
 short: "OSiti"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20170501/it/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20170501-it-xml-7.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul risanamento dei siti inquinati
 
 (Ordinanza sui siti contaminati, OSiti)
 
-del 26 agosto 1998 (Stato 1° maggio 2017)
+del 26 agosto 1998 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -285,7 +285,15 @@ Sulla base della valutazione, l’autorità stabilisce in una decisione segnatam
 - b. i provvedimenti di risanamento, il controllo dei risultati nonché i termini da rispettare;
 - c. ulteriori oneri e condizioni per la protezione dell’ambiente.
 
-###### Art. 19[^20] Controllo dei risultati
+<sup>3</sup>
+
+L’autorità può, eccezionalmente e previo accordo dell’Ufficio federale dell’ambiente (UFAM), autorizzare il ricollocamento di materiale di scavo inquinato che non soddisfa i requisiti per il riciclaggio di materiale di scavo di cui all’articolo 19 dell’ordinanza del 4 dicembre 2015[^20] sui rifiuti nel sito da cui proviene il materiale se:
+
+- a. in tal modo si riduce nel complesso l’inquinamento ambientale;
+- b. è dimostrato che il materiale di scavo ricollocato non provoca effetti dannosi o molesti e che non vi è il pericolo concreto che tali effetti si producano; e
+- c. il sito viene sorvegliato a lungo termine.[^21]
+
+###### Art. 19[^22] Controllo dei risultati
 
 Chi è tenuto al risanamento deve notificare all’autorità i provvedimenti di risanamento attuati e fornire la prova che gli obiettivi del risanamento sono stati raggiunti. L’autorità si pronuncia in merito.
 
@@ -301,19 +309,19 @@ Chi è tenuto al risanamento deve notificare all’autorità i provvedimenti di 
 
 # Sezione 7: Disposizioni finali
 
-###### Art. 21[^21] Esecuzione
+###### Art. 21[^23] Esecuzione
 
-<sup>1</sup> I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribuiti alla Confederazione. Alla fine di ogni anno civile comunicano all’UFAM le informazioni di cui all’articolo 5 capoversi 3 e 5 e all’articolo 6, e le informazioni di cui all’articolo 17 relative ai siti risanati.[^22]<sup>,</sup>[^23]
+<sup>1</sup> I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribuiti alla Confederazione. Alla fine di ogni anno civile comunicano all’UFAM le informazioni di cui all’articolo 5 capoversi 3 e 5 e all’articolo 6, e le informazioni di cui all’articolo 17 relative ai siti risanati.[^24]<sup>,</sup>[^25]
 
-<sup>1bis</sup> L’UFAM valuta le informazioni e informa regolarmente l’opinione pubblica sullo stato della gestione dei siti contaminati.[^24]
+<sup>1bis</sup> L’UFAM valuta le informazioni e informa regolarmente l’opinione pubblica sullo stato della gestione dei siti contaminati.[^26]
 
-<sup>2</sup> Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le disposizioni legali sull’obbligo di tutela del segreto. Allorché rinunciano a emettere decisioni concernenti provvedimenti di risanamento (art. 23 cpv. 3), le autorità federali consultano previamente i Cantoni interessati.[^25]
+<sup>2</sup> Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. La collaborazione dell’UFAM[^27] e dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le disposizioni legali sull’obbligo di tutela del segreto. Allorché rinunciano a emettere decisioni concernenti provvedimenti di risanamento (art. 23 cpv. 3), le autorità federali consultano previamente i Cantoni interessati.[^28]
 
-<sup>3</sup> Le autorità federali stabiliscono la procedura per quanto riguarda la suddivisione dei siti inquinati (art. 5 cpv. 4), la definizione dell’ordine di priorità (art. 5 cpv. 5) e lo stralcio di un’iscrizione nel catasto (art. 6 cpv. 2).[^26]
+<sup>3</sup> Le autorità federali stabiliscono la procedura per quanto riguarda la suddivisione dei siti inquinati (art. 5 cpv. 4), la definizione dell’ordine di priorità (art. 5 cpv. 5) e lo stralcio di un’iscrizione nel catasto (art. 6 cpv. 2).[^29]
 
 <sup>4</sup> Esse informano regolarmente i Cantoni interessati sul contenuto del catasto (art. 5 e 6). Questi includono nel loro catasto un rinvio ai siti inquinati corrispondenti.
 
-###### Art. 22[^27]
+###### Art. 22[^30]
 
 ###### Art. 23 Collaborazione con gli interessati
 
@@ -334,15 +342,15 @@ Chi è tenuto al risanamento deve notificare all’autorità i provvedimenti di 
 
 ###### Art. 25 Direttive
 
-Nell’elaborazione di direttive per l’applicazione della presente ordinanza, l’Ufficio federale collabora con i Cantoni e con le organizzazioni dell’economia interessate.
+Nell’elaborazione di direttive per l’applicazione della presente ordinanza, l’UFAM collabora con i Cantoni e con le organizzazioni dell’economia interessate.
 
-###### Art. 25a[^28] Geoinformazione
+###### Art. 25a[^31] Geoinformazione
 
-L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^29] sulla geoinformazione.
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^32] sulla geoinformazione.
 
 ###### Art. 26 Modifica del diritto vigente
 
-…[^30]
+…[^33]
 
 ###### Art. 27 Disposizione transitoria
 
@@ -368,11 +376,11 @@ Allegato 1
 
 <sup>3</sup> Se nei siti con un inquinamento particolarmente eterogeneo, come i siti di deposito, è possibile prelevare campioni dell’acqua d’infiltrazione, detti campioni possono essere considerati come eluito.
 
-<sup>4</sup> Per la valutazione degli effetti di sostanze facilmente volatili[^31], l’acqua d’infiltrazione vale come eluito; se il prelievo di campioni dell’acqua d’infiltrazione non è possibile, la concentrazione dell’acqua d’infiltrazione viene calcolata partendo da misurazioni delle concentrazioni dell’aria contenuta nei pori del suolo.
+<sup>4</sup> Per la valutazione degli effetti di sostanze facilmente volatili[^34], l’acqua d’infiltrazione vale come eluito; se il prelievo di campioni dell’acqua d’infiltrazione non è possibile, la concentrazione dell’acqua d’infiltrazione viene calcolata partendo da misurazioni delle concentrazioni dell’aria contenuta nei pori del suolo.
 
 <sup>5</sup> Si può rinunciare all’esecuzione di una prova dell’eluito secondo il capoverso 2 quando il superamento o meno del valore di concentrazione nell’eluito del materiale può essere accertato sulla base di altre indicazioni quali la composizione e la provenienza del materiale del sito, somma dei parametri, indagini ecotossicologiche o deduzione calcolata sulla base del tenore totale.
 
-<sup>6</sup> L’Ufficio federale emana direttive sul prelievo di campioni, sulla preparazione dell’eluito e sulla sua analisi nonché sulla valutazione degli effetti di sostanze facilmente volatili.
+<sup>6</sup> L’UFAM emana direttive sul prelievo di campioni, sulla preparazione dell’eluito e sulla sua analisi nonché sulla valutazione degli effetti di sostanze facilmente volatili.
 
 | Sostanza | Valore di concentrazione |
 |---|---|
@@ -440,7 +448,7 @@ Allegato 1
 | – 4-Metilfenolo (p-Cresolo) | 0.2 mg/l |
 | – Pentaclorofenolo (PCP) | 0.001 mg/l |
 | – Fenolo (C<sub>6</sub>H<sub>6</sub>O) | 10 mg/l |
-| Idrocarburi policiclici aromatici (PAK) |  |
+| Idrocarburi policiclici aromatici (PAH[^35]) |  |
 | – Acenaftene | 2 mg/l |
 | – Antracene | 10 mg/l<sup>c</sup> |
 | – Benzo(a)antracene | 0.5 µg/l |
@@ -462,7 +470,7 @@ Allegato 2
 
 # Valori di concentrazione per valutare l’aria contenuta nei pori del suolo dei siti inquinati
 
-<sup>1</sup> Per valutare l’aria contenuta nei pori del suolo dei siti inquinati fanno testo i valori di concentrazione riportati nella tabella seguente. Se provoca emissioni per le quali non sono stati definiti valori di concentrazione, segnatamente odori o polveri, un sito deve essere risanato se le emissioni possono portare a immissioni eccessive ai sensi dell’ordinanza del 16 dicembre 1985[^32] contro l’inquinamento atmosferico.
+<sup>1</sup> Per valutare l’aria contenuta nei pori del suolo dei siti inquinati fanno testo i valori di concentrazione riportati nella tabella seguente. Se provoca emissioni per le quali non sono stati definiti valori di concentrazione, segnatamente odori o polveri, un sito deve essere risanato se le emissioni possono portare a immissioni eccessive ai sensi dell’ordinanza del 16 dicembre 1985[^36] contro l’inquinamento atmosferico.
 
 <sup>2</sup> Per il prelievo di campioni e per l’esecuzione delle analisi dell’aria contenuta nei pori del suolo valgono le seguenti esigenze:
 
@@ -471,7 +479,7 @@ Allegato 2
 
 <sup>3</sup> Si può rinunciare al prelievo di campioni dell’aria contenuta nei pori del suolo quando esiste un’altra prova che il valore di concentrazione dell’aria dei pori non può essere superato, segnatamente sulla base dell’esatta conoscenza della composizione e della provenienza del materiale del sito.
 
-<sup>4</sup> L’Ufficio federale emana direttive sul prelievo di campioni e sull’esecuzione delle analisi dell’aria contenuta nei pori del suolo.
+<sup>4</sup> L’UFAM emana direttive sul prelievo di campioni e sull’esecuzione delle analisi dell’aria contenuta nei pori del suolo.
 
 | Sostanza | Valore di concentrazione |
 |---|---|
@@ -503,7 +511,7 @@ Allegato 2
 | – Toluolo | 50 ml/m<sup>3</sup> |
 | – Etilbenzene | 100 ml/m<sup>3</sup> |
 | – Xilolo | 100 ml/m<sup>3</sup> |
-| Idrocarburi policiclici aromatici (PAK) |  |
+| Idrocarburi policiclici aromatici (PAH) |  |
 | – Benzo(a)pirene | 0.0002 ml/m<sup>3</sup> |
 | – Naftalina | [tab] 10 ml/m3 |
 
@@ -558,33 +566,37 @@ Per valutare la necessità di risanamento di suoli fanno testo i valori di conce
 
 [^1]: RS 814.01
 [^2]: RU 1999 2251
-[^3]: Introdotto dal n. 9 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
+[^3]: Introdotto dall’all. 6 n. 9 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
 [^4]: Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
 [^5]: Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
 [^6]: Nuovo testo giusta il n I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2589).
-[^7]: Nuovo testo giusta il n. 5 dell’all. 5 all’O del 28 ott. 1998 sulla protezione delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
+[^7]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 28 ott. 1998 sulla protezione delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
 [^8]: Ai sensi dell’art. 29 cpv. 1 lett. a dell’O del 28 ott. 1998 sulla protezione delle acque (RS 814.201).
-[^9]: Nuovo testo giusta il n. 5 dell’all. 5 all’O del 28 ott. 1998 sulla protezione delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
+[^9]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 28 ott. 1998 sulla protezione delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
 [^10]: Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
 [^11]: Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
 [^12]: Nuovo testo giusta il n I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2589).
-[^13]: Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^13]: Nuovo testo giusta l’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 [^14]: RS 814.12
 [^15]: Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° ago. 2012 (RU 2012 2905).
-[^16]: Nuovo testo giusta il n. 5 dell’all. 5 all’O del 28 ott. 1998 sulla protezioen delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
-[^17]: Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^16]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 28 ott. 1998 sulla protezioen delle acque, in vigore dal 1° gen. 1999 (RU 1998 2863).
+[^17]: Nuovo testo giusta l’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
 [^18]: Abrogato dal n I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2589).
 [^19]: Ora: cpv. 4
-[^20]: Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
-[^21]: Nuovo testo giusta il n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^22]: Nuovo testo del per. giusta il n I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2589).
-[^23]: Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
-[^24]: Introdotto dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
-[^25]: Nuovo testo giusta il n. I 2 dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3379).
-[^26]: Nuovo testo giusta il n. I 2 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
-[^27]: Abrogato dal n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
-[^28]: Introdotto dal n. 11 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^29]: RS 510.620
-[^30]: Le mod. possono essere consultate alla RU 1998 2261.
-[^31]: Indicati nella tabella con *)
-[^32]: RS 814.318.142.1
+[^20]: RS 814.600
+[^21]: Introdotto dal n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253).
+[^22]: Nuovo testo giusta l’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^23]: Nuovo testo giusta il n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^24]: Nuovo testo del per. giusta il n I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2589).
+[^25]: Nuovo testo giusta l’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^26]: Introdotto dall’all n. II 2. dell’O del 26 set. 2008 sulla tassa per il risanamento dei siti contaminati, in vigore dal 1° gen. 2009 (RU 2008 4771).
+[^27]: Nuova espr. giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253). Di detta mod. é tenuto conto in tutto il presente testo.
+[^28]: Nuovo testo giusta il n. I 2 dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3379).
+[^29]: Nuovo testo giusta il n. I 2 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
+[^30]: Abrogato dal n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
+[^31]: Introdotto dall’all. 2 n. 11 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^32]: RS 510.620
+[^33]: Le mod. possono essere consultate alla RU 1998 2261.
+[^34]: Indicati nella tabella con *)
+[^35]: Nuova espr. giusta il n. I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 253). Di detta mod. é tenuto conto in tutto il presente testo.
+[^36]: RS 814.318.142.1
