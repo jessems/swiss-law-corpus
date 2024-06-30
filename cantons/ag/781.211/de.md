@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.211"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/215620/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1387"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über den
 Schutz von Umwelt und Gewässern (V EG UWR)
-Vom 14. Mai 2008 (Stand 1. Mai 2019)
+Vom 14. Mai 2008 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 40 des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz
@@ -58,7 +58,8 @@ führt eine Liste der geeigneten Unternehmen.
 2 Die Gemeinden können anstelle der Spezialsammlung auch geeignete Annahmestellen mit der Entgegennahme der Sonderabfälle aus Haushaltungen beauftragen. Diese
 müssen über dieselbe Sachkenntnis verfügen, wie es das Bundesrecht von Personen
 verlangt, die besonders gefährliche Stoffe und Zubereitungen abgeben.
-3 Die Entsorgung der entgegengenommenen Abfälle muss immer durch ein Spezialunternehmen vorgenommen werden, welches über die nötigen Bewilligungen verfügt.
+3
+Die Entsorgung der entgegengenommenen Abfälle muss immer durch ein Spezialunternehmen vorgenommen werden, welches über die nötigen Bewilligungen verfügt.
 § 4
 Betriebsbewilligung für eine Deponie
 1 Mit dem Gesuch für eine Betriebsbewilligung für eine Deponie haben die Antragstellenden neben den nach der Bundesgesetzgebung geforderten Angaben folgende
@@ -146,8 +147,7 @@ Feuerwehren mit Sonderaufgaben Fachberatende zugeteilt.
 Die Fachberatenden tragen im Einsatz keine operative Verantwortung.
 § 13
 Feuerwehren mit Sonderaufgaben
-1 Die Fachstelle schliesst für Sonderaufgaben, wie Öl-, Strahlen-, Chemie- und
-B-Wehr mit Betreiberinnen und Betreibern von dafür geeigneten Feuerwehren schriftliche Verträge ab. Die Verträge regeln Einsatz, Ausrüstung, Ausbildung und Entschädigung für die übertragenen Sonderaufgaben.
+1 Die Fachstelle schliesst für Sonderaufgaben, wie Öl-, Strahlen-, Chemie- und BWehr mit Betreiberinnen und Betreibern von dafür geeigneten Feuerwehren schriftliche Verträge ab. Die Verträge regeln Einsatz, Ausrüstung, Ausbildung und Entschädigung für die übertragenen Sonderaufgaben.
 2 Die Fachstelle informiert die Gemeinden sowie die nach § 10 für den Schadendienst
 zuständigen Stellen über diese Verträge.
 § 14
@@ -215,7 +215,8 @@ Eingriff in fremdes Eigentum
 Durchführung der erforderlichen Massnahmen bei der Bewältigung eines Schadenfalls, soweit nötig, in fremdes Eigentum einzugreifen.
 § 22
 Abgeltung der Einsätze
-1 Die Fachstelle vergütet den Einsatzkräften den Einsatz zur Abwehr, Feststellung oder Behebung von Gewässer-, Boden- und Luftverunreinigungen gemäss Anhang 1.
+1 Die Fachstelle vergütet den Einsatzkräften den Einsatz zur Abwehr, Feststellung
+oder Behebung von Gewässer-, Boden- und Luftverunreinigungen gemäss Anhang 1.
 2 Die Kosten für den Einsatz des Schadendienstes, der zur Abwehr, Feststellung oder
 Behebung von Gewässer-, Boden- und Luftverunreinigungen getroffen werden muss,
 tragen die Verursachenden.
@@ -393,8 +394,7 @@ Abwasser aus Industrie und Gewerbe
 die Kanalisation einleiten, müssen den Nachweis erbringen, dass sie die Vorschriften
 über Abwassereinleitungen einhalten und alle verhältnismässigen Massnahmen zur
 Reduktion der Belastungen durch das Abwasser umgesetzt haben.
-2
-Sind zur Einhaltung der Anforderungen betriebseigene Anlagen zur Abwasservorbehandlung nötig, ist dafür eine Bewilligung der Fachstelle einzuholen.
+2 Sind zur Einhaltung der Anforderungen betriebseigene Anlagen zur Abwasservorbehandlung nötig, ist dafür eine Bewilligung der Fachstelle einzuholen.
 § 36
 Ableitung von verschmutztem Abwasser
 1 Bewilligungen für die Einleitung von Abwasser in die Kanalisation erteilt der Gemeinderat.
@@ -431,10 +431,7 @@ Vollzug Gewässerschutz in der Landwirtschaft
 1 Die Gewässerschutzgesetzgebung im Bereich der Landwirtschaft wird durch die für
 die Landwirtschaft zuständige Abteilung vollzogen.
 2 Sie vollzieht diese Aufgabe in Absprache mit und nach den Weisungen der Fachstelle.
-3 Für Kontrollen betreffend den Einsatz von Stickstoff- und Phosphorreduziertem Futter (NPR-Futter) wird von Tierhalterinnen und Tierhaltern pro Jahr je nach Aufwand
-eine Gebühr in Höhe von Fr. 60.– bis Fr. 100.– erhoben. Bei verspätet eingereichten
-Anmeldungen oder Unterlagen und bei anderen besonderen Aufwendungen wird die
-Gebühr je nach zusätzlichem Aufwand um Fr. 100.– bis Fr. 200.– erhöht. *
+3…*
 § 40
 Solllagervolumen für Hof- und Recyclingdüngeranlagen *
 1 Das Solllagervolumen für Hof- und Recyclingdünger beträgt *
@@ -446,17 +443,17 @@ mehr als 50 % der Hofdünger abgeben müssen.
 2…*
 3 Bestehende Betriebe mit 80 % oder mehr des Solllagervolumens gemäss Absatz 1
 müssen nur saniert werden, wenn sie einen Neu- oder Umbau tätigen, der sich wesentlich auf den Hof- und Recyclingdüngeranfall oder das Abwasser auswirkt. *
-
-11
-
-781.211
 § 41
 Periodische Kontrollen von Hofdünger- und Entwässerungsanlagen
 1 Die periodische Kontrolle der Hofdünger- und Entwässerungsanlagen erfolgt
 a) * in Schutzzonen von Trinkwasserfassungen: in der Regel nach 10 Jahren,
 b) * im Gewässerschutzbereich Au/Ao: in der Regel nach 20 Jahren,
 c) * im übrigen Bereich: in der Regel nach 30 Jahren.
+11
+
+781.211
 2 Kürzere Kontrollfristen in kommunalen Vorschriften bleiben vorbehalten.
+
 § 42 *
 
 …
@@ -474,7 +471,7 @@ Ammoniak mit einer Abdeckung nach dem Stand der Technik zu reduzieren.
 Gewerbliche Tätigkeiten im Freien
 1 Gewerbliche Tätigkeiten wie Spritzen, Lackieren und Schleifen, bei denen schädliche oder lästige Luftverunreinigungen entstehen können und die üblicherweise in Gebäuden oder Anlagen durchgeführt werden, sind im Freien verboten.
 2 Vor der Ausführung einer Oberflächensanierung an Objekten im Freien ist das Vorhaben der Fachstelle schriftlich zu melden, wenn die zu behandelnde Gesamtfläche
-50 m2 übersteigt. Die Fachstelle stellt ein Meldeformular bereit und verfügt die nötigen Massnahmen. *
+50 m² übersteigt. Die Fachstelle stellt ein Meldeformular bereit und verfügt die nötigen Massnahmen. *
 § 46
 Übermässige Immissionen und Grossemittenten
 1 Die Gebiete mit übermässigen Immissionen sind im Anhang 3 aufgeführt.
@@ -482,6 +479,10 @@ Gewerbliche Tätigkeiten im Freien
 emittieren.
 3 Betriebe gelten als Grossemittenten von organischen gas- und dampfförmigen Stoffen (Volatile organic Compounds, VOC), wenn die Gesamtheit von Anlagen auf dem
 gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 4 Tonnen VOC emittieren.
+§ 47
+Verwendung von Heizöl «Mittel» oder «Schwer»
+1 Heizöl «Mittel» oder «Schwer» darf nicht verwendet werden.
+
 1)
 
 12
@@ -489,10 +490,8 @@ gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Em
 SR 814.318.142.1
 
 781.211
-§ 47
-Verwendung von Heizöl «Mittel» oder «Schwer»
-1 Heizöl «Mittel» oder «Schwer» darf nicht verwendet werden.
 2 Vom Verbot ausgenommen sind Feuerungsanlagen, welche trotz der Verwendung
+
 von Heizöl «Mittel» oder «Schwer» bezüglich der Emissionen von Feststoffen (Russzahl), Stickoxiden, Schwefeldioxid und Kohlenmonoxid mindestens die Anforderungen an eine Feuerungsanlage für Heizöl «Extraleicht» erfüllen.
 3 Die Fachstelle kann weitere Ausnahmen vom Verbot zulassen, wenn die Emissionen
 der Anlage vom eingesetzten Brennstoff weitgehend unabhängig sind.
@@ -500,10 +499,10 @@ der Anlage vom eingesetzten Brennstoff weitgehend unabhängig sind.
 
 Kontinuierliche Überwachung
 der Stickoxidemissionen
-1
-Grossemittenten von Stickoxiden haben ihre Stickoxid-Emissionen kontinuierlich
+1 Grossemittenten von Stickoxiden haben ihre Stickoxid-Emissionen kontinuierlich
 messtechnisch zu erfassen und aufzuzeichnen.
-2 Bei einzelnen Anlagen des Grossemittenten, die weniger als 10 % der StickoxidGesamtemission des Grossemittenten sowie weniger als 10 Tonnen pro Jahr verursachen und bei denen die kontinuierliche Überwachung unverhältnismässig wäre, legt
+2
+Bei einzelnen Anlagen des Grossemittenten, die weniger als 10 % der StickoxidGesamtemission des Grossemittenten sowie weniger als 10 Tonnen pro Jahr verursachen und bei denen die kontinuierliche Überwachung unverhältnismässig wäre, legt
 die Fachstelle die Art der Überwachung in einer Verfügung fest.
 § 49
 Stickoxide
@@ -511,8 +510,7 @@ Stickoxide
 verwendeten Brennstoff, jeweils so weit zu reduzieren, als dies verhältnismässig ist.
 2 Die Behörden können von den Anlagebetreibenden im Rahmen der periodischen
 Kontrollen nach Art. 13 LRV entsprechende Nachweise verlangen.
-3
-Ist zu erwarten, dass mit neuen betrieblichen oder technischen Massnahmen die
+3 Ist zu erwarten, dass mit neuen betrieblichen oder technischen Massnahmen die
 Stickoxidemissionen eines bestimmten Grossemittenten gegenüber dem Istzustand
 um mindestens 25 % oder unter 10 Tonnen pro Jahr reduziert werden können, informiert die Behörde die Anlagebetreiberin beziehungsweise den Anlagebetreiber und
 holt von ihnen eine entsprechende Stellungnahme ein. Diese hat sich über die technischen, betrieblichen und wirtschaftlichen Konsequenzen eines allfälligen Einsatzes
@@ -523,17 +521,17 @@ Gas- und dampfförmige organische Verbindungen
 1 Grossemittenten von VOC haben ihre VOC-Emissionen jeweils so weit zu reduzieren, als dies verhältnismässig ist.
 2 Die Behörden können von den Anlagebetreibenden im Rahmen der periodischen
 Kontrollen nach Art. 13 LRV entsprechende Nachweise verlangen.
-
-13
-
-781.211
 3 Ist zu erwarten, dass mit neuen betrieblichen oder technischen Massnahmen die
-
 VOC-Emissionen eines bestimmten Grossemittenten gegenüber dem Istzustand um
 mindestens die Hälfte oder unter 4 Tonnen pro Jahr reduziert werden können, informiert die Behörde die Anlagebetreiberin beziehungsweise den Anlagebetreiber und
 holt von ihnen eine entsprechende Stellungnahme ein. Diese hat sich über die technischen, betrieblichen und wirtschaftlichen Konsequenzen eines allfälligen Einsatzes
 dieser Massnahmen im Betrieb zu äussern.
-4 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanierungsverfügung.
+13
+
+781.211
+4 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanie-
+
+rungsverfügung.
 § 51
 Emissionsbegrenzung für Baustellen und Abbaustellen
 1 Für Baustellen sind die Emissionsbegrenzungen nach der entsprechenden Bundesrichtlinie verbindlich.
@@ -562,15 +560,14 @@ Lärmbelastungskataster, Strassensanierungsprojekte und Mehrjahrespläne
 1 Der Kanton führt einen Lärm-Emissionskataster zum Strassenlärm als Grundlage für
 die Berechnung der Strassenlärmbelastungen im Einzelfall. Er bildet die Grundlage
 für den nach Bundesrecht vorgeschriebenen Lärmbelastungskataster.
+2 Der Regierungsrat beschliesst nach Anhörung der betroffenen Gemeinden über die
+Sanierungsprojekte sowie die Mehrjahrespläne für die Lärmsanierungen von Kantonsstrassen.
+3 Die Gemeinden erstellen die Sanierungsprojekte für ihre sanierungsbedürftigen
+Strassen und koordinieren diese mit dem Kanton.
 
 14
 
 781.211
-2 Der Regierungsrat beschliesst nach Anhörung der betroffenen Gemeinden über die
-
-Sanierungsprojekte sowie die Mehrjahrespläne für die Lärmsanierungen von Kantonsstrassen.
-3 Die Gemeinden erstellen die Sanierungsprojekte für ihre sanierungsbedürftigen
-Strassen und koordinieren diese mit dem Kanton.
 § 55
 Gesuche für Erleichterungen
 1 Wird bezüglich Lärmschutz eine Erleichterung nach Bundesrecht beansprucht, hat
@@ -583,7 +580,8 @@ welche Schallschutzmassnahmen zum Schutz der von der Erleichterung Betroffenen v
 10. Weitere Umweltbereiche
 § 56
 Lichtemissionen
-1 Bei der Beurteilung von Gesuchen zum vorübergehenden Betrieb von Anlagen, die
+1
+Bei der Beurteilung von Gesuchen zum vorübergehenden Betrieb von Anlagen, die
 im Freien Licht- oder Lasereffekte erzeugen, berücksichtigen die Gemeinden
 a)
 Aspekte des Nachbarschaftsschutzes und der Verkehrssicherheit,
@@ -606,10 +604,6 @@ Kantonale Fachstelle
 1 Kantonale Fachstelle im Sinne des Bundesrechts ist die Abteilung für Umwelt des
 Departements Bau, Verkehr und Umwelt, soweit Anhang 4 die Zuständigkeit nicht
 anders regelt. *
-
-15
-
-781.211
 § 59
 Aufgaben der Fachstelle
 1 Die Fachstelle nimmt beim Vollzug des Umweltrechts Aufgaben der Koordination,
@@ -618,6 +612,10 @@ der Information und der Ausbildung für die Tätigkeit der Gemeinden und Gemeind
 Kommunale Umweltschutzstelle
 1 Die Gemeinden melden der Fachstelle die für die kommunalen Vollzugsaufgaben
 zuständigen Stellen.
+
+15
+
+781.211
 § 61
 Aufgaben der Gemeinden
 1 Die Gemeinden überprüfen gestützt auf § 30 Abs. 1 des Gesetzes die Einhaltung von
@@ -634,13 +632,9 @@ werden.
 2 Der Entscheid des zuständigen Departements kann beim Verwaltungsgericht angefochten werden.
 § 63
 Bemessung der Sicherheitsleistung
-1 Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für die Behebung eines möglichen Schadenereignisses sowie für die Finanzierung allfälliger Entsorgungskosten oder einer Ersatzvornahme.
-2
-Die Sicherheitsleistung kann mit Rückstellungen, einer Bankgarantie oder einer entsprechenden Versicherung erbracht werden.
-
-16
-
-781.211
+1
+Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für die Behebung eines möglichen Schadenereignisses sowie für die Finanzierung allfälliger Entsorgungskosten oder einer Ersatzvornahme.
+2 Die Sicherheitsleistung kann mit Rückstellungen, einer Bankgarantie oder einer entsprechenden Versicherung erbracht werden.
 § 64
 UVP im Nutzungsplanverfahren
 1 Wird für die nachfolgend aufgeführten UVP-pflichtigen Vorhaben eine Nutzungsoder Sondernutzungsplanung durchgeführt, ist die UVP bereits auf dieser Stufe vorzunehmen:
@@ -655,7 +649,9 @@ Bauten und Anlagen mit intensivem Publikums-, Kunden- oder Güterverkehr.
 des Baubewilligungsverfahrens die Umweltverträglichkeit nur noch für jene Punkte
 zu prüfen, welche in der Nutzungsplanung noch nicht vollständig geprüft werden
 konnten.
+16
 
+781.211
 12. Übergangs- und Schlussbestimmungen
 § 65 *
 
@@ -740,6 +736,7 @@ Beschluss
 13.09.2017
 13.09.2017
 20.03.2019
+13.03.2024
 
 18
 
@@ -796,6 +793,7 @@ Inkrafttreten
 01.11.2017
 01.11.2017
 01.05.2019
+01.07.2024
 
 Element
 § 8 Abs. 3
@@ -849,6 +847,7 @@ Anhang 4
 § 65
 § 67
 Anhang 3
+§ 39 Abs. 3
 § 39 Abs. 3
 
 Änderung
@@ -904,6 +903,7 @@ aufgehoben
 aufgehoben
 Inhalt geändert
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 2009 S. 137
@@ -958,6 +958,7 @@ AGS Fundstelle
 2017/8-06
 2017/8-06
 2019/2-06
+2024/04-03
 
 781.211
 Änderungstabelle - Nach Paragraph
@@ -992,6 +993,7 @@ Element
 § 29 Abs. 4
 § 29 Abs. 4
 § 29 Abs. 5
+§ 39 Abs. 3
 § 39 Abs. 3
 § 40
 § 40 Abs. 1
@@ -1047,6 +1049,7 @@ Beschluss
 22.08.2012
 22.08.2012
 20.03.2019
+13.03.2024
 13.09.2017
 13.09.2017
 13.09.2017
@@ -1101,6 +1104,7 @@ Inkrafttreten
 29.10.2012
 29.10.2012
 01.05.2019
+01.07.2024
 01.11.2017
 01.11.2017
 01.11.2017
@@ -1155,6 +1159,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -1209,6 +1214,7 @@ AGS Fundstelle
 2012/6-11
 2012/6-11
 2019/2-06
+2024/04-03
 2017/8-06
 2017/8-06
 2017/8-06
