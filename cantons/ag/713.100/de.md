@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/3107/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/3464/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.01.2022)
+Vom 19.01.1993 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -244,6 +244,8 @@ beschliesst:
 <sup>1</sup> Der Gemeinderat legt die Entwürfe dem zuständigen Departement zur Vorprüfung vor. Der Regierungsrat bestimmt, welche weiteren Departemente und Amtsstellen einzubeziehen sind. Der Grosse Rat beschliesst durch Dekret, innert welcher Frist die Vorprüfung abgeschlossen sein muss.
 
 <sup>2</sup> Das zuständige Departement berät in Zusammenarbeit mit weiteren kantonalen Amtsstellen die Gemeinden bei der Nutzungsplanung.
+
+<sup>3</sup> Die Vorprüfung von freiwillig erstellten Gestaltungsplänen ist gebührenpflichtig. \*
 
 ###### § 24 Einwendungsverfahren \*
 
@@ -1991,6 +1993,7 @@ Bd. 14 S. 309
 | 15.06.2021 | 01.01.2022 | § 99 Abs. 2 | geändert | 2021/18-04 |
 | 15.06.2021 | 01.01.2022 | § 99 Abs. 3 | aufgehoben | 2021/18-04 |
 | 15.06.2021 | 01.01.2022 | § 99 Abs. 4 | geändert | 2021/18-04 |
+| 19.09.2023 | 01.07.2024 | § 23 Abs. 3 | eingefügt | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -2038,6 +2041,7 @@ Bd. 14 S. 309
 | § 20 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 21 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 22 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
+| § 23 Abs. 3 | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 24 | 10.03.2009 | 01.01.2010 | Titel geändert | 2009 S. 237 |
 | § 24 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 24 Abs. 3 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
