@@ -3,631 +3,350 @@ jurisdiction: "AG"
 number: "585.100"
 title: "Gesetz über den vorbeugenden Brandschutz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211383/de"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/585.100/versions/3460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1219"
-format: "pdf"
+format: "lexwork"
 ---
 
 585.100
 
-Gesetz
-über den vorbeugenden Brandschutz * (Brandschutzgesetz,
-BSG)
-Vom 21. Februar 1989 (Stand 1. Januar 2022)
+Gesetz<br>über den vorbeugenden Brandschutz \*
+
+(Brandschutzgesetz, BSG)
+
+Vom 21.02.1989 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
+
 gestützt auf § 27 der Kantonsverfassung,
+
 beschliesst:
 
-1. Allgemeine Vorschriften
-§ 1
-Zweck
-1 Das Gesetz bezweckt den Schutz von Personen, Tieren und Sachen gegen Brandund Explosionsschäden.
-2 Funktionen und Berufsbezeichnungen gelten für beide Geschlechter.
-§ 2
-Sorgfaltspflicht im Allgemeinen
-1 Jedermann hat im Umgang mit Wärme, Licht und anderen Energiearten die notwendige Vorsicht walten zu lassen, um Brände und Explosionen zu vermeiden. Dies gilt
-insbesondere bei Feuer und offenen Flammen, ferner wenn feuergefährliche oder umwelt- und gesundheitsschädliche Stoffe und Waren in Brand geraten könnten sowie
-beim Einsatz von Maschinen und Apparaten.
-2 Beim Einsatz von Hilfskräften ist darauf zu achten, dass diese richtig ausgewählt
-und instruiert sind und dass die erforderlichen Vorsichtsmassnahmen getroffen werden.
+# 1. Allgemeine Vorschriften
 
-* Änderungstabellen am Schluss des Erlasses
-Bd. 13 S. 429
+###### § 1 Zweck
 
-1
+<sup>1</sup> Das Gesetz bezweckt den Schutz von Personen, Tieren und Sachen gegen Brand- und Explosionsschäden.
 
-585.100
-§ 3
-Baulicher und betrieblicher Brandschutz
-1 Gebäude, Lager und andere Anlagen sind zusammen mit den Betriebseinrichtungen
-so zu erstellen, zu betreiben und zu unterhalten, dass
-a)
-der Entstehung von Bränden und Explosionen sowie der Ausbreitung von Flammen, Hitze und Rauch ausreichend vorgebeugt wird;
-b)
-die Sicherheit von Personen gewährleistet ist;
-c)
-Umwelt- und Gesundheitsschäden als Folge von Bränden vermieden werden;
-d)
-Tiere und Sachgüter genügend geschützt sind;
-e)
-eine wirksame Brandbekämpfung ermöglicht wird.
-2 Der Regierungsrat erlässt Vorschriften über die erforderlichen Massnahmen zur Sicherstellung des baulichen und betrieblichen Brandschutzes.
-3 Für die Art und den Umfang der Massnahmen bei Gebäuden sind in erster Linie
-massgebend:
-a)
-Zahl und Schutzbedürftigkeit der Personen, die sich im Gebäude aufhalten,
-b)
-Zweckbestimmung und Bauart des Gebäudes, seine Lage und die Zugänglichkeit für die Feuerwehr,
-c)
-Grösse (Grundfläche und Höhe),
-d)
-Brandbelastung, Brennbarkeit der Materialien und Verqualmungsgefahr,
-e)
-Gefahr der Bildung gefährlicher chemischer Verbindungen unter Hitzeeinwirkung,
-f)
-Korrosionsgefahr,
-g)
-Aktivierungsgefahr (Zündquellen),
-h)
-Brandbekämpfungsmöglichkeiten.
-§ 4
-Vorkehren für den Brandfall
-1 Die Vorkehren für den Brandfall sind so zu treffen, dass gesetzliche Bestimmungen,
-die dem Schutz der Umwelt und der Gesundheit dienen, eingehalten werden können.
-Insbesondere sind Massnahmen vorzusehen, welche die Belastung des Löschwassers
-mit Schadstoffen oder dessen unkontrolliertes Abfliessen verhindern.
-§ 5
-Verbindlichkeit technischer Richtlinien
-1 Der Regierungsrat kann technische Richtlinien anerkannter Fachverbände zum baulichen und betrieblichen Brandschutz verbindlich erklären, sofern sie dem Grundsatz
-der Verhältnismässigkeit sowie den in den §§ 3 und 4 aufgeführten Kriterien entsprechen.
-2 Der Regierungsrat veröffentlicht seinen Beschluss in der Gesetzessammlung und
-legt darin auch fest, wo die Richtlinien eingesehen werden können.
-§ 6*
-Normalfall und Abweichungen
-1 Die gesetzlich vorgesehenen Massnahmen gehen von derjenigen Brandgefahr aus,
-die im Normalfall zu erwarten ist.
+<sup>2</sup> Funktionen und Berufsbezeichnungen gelten für beide Geschlechter.
 
-2
+###### § 2 Sorgfaltspflicht im Allgemeinen
 
-585.100
-2 An die Stelle vorgeschriebener Massnahmen können Alternativen treten, soweit sie
+<sup>1</sup> Jedermann hat im Umgang mit Wärme, Licht und anderen Energiearten die notwendige Vorsicht walten zu lassen, um Brände und Explosionen zu vermeiden. Dies gilt insbesondere bei Feuer und offenen Flammen, ferner wenn feuergefährliche oder umwelt- und gesundheitsschädliche Stoffe und Waren in Brand geraten könnten sowie beim Einsatz von Maschinen und Apparaten.
 
-für das Einzelobjekt gleichwertig sind.
-3 Weicht die Brandgefahr im Einzelfall so vom Normalfall ab, dass die gesetzlich vorgesehenen Massnahmen als ungenügend oder als unverhältnismässig erscheinen, können die zu treffenden Massnahmen angemessen erweitert oder reduziert werden.
-§ 7
-Persönliche Verantwortlichkeit
-1 Die Vorschriften über den baulichen und betrieblichen Brandschutz richten sich an
-Eigentümer, Besitzer, Benützer und überdies an alle Personen, die bei Bau, Betrieb
-oder Unterhalt eines Gebäudes oder einer Anlage tätig sind.
-2 Für die Einhaltung baulicher Brandschutzauflagen ist der Eigentümer des Gebäudes
-oder der Anlage, für die Einhaltung betrieblicher Auflagen der Betriebsinhaber verantwortlich. Die Auflagen binden auch die Rechtsnachfolger.
-§ 8
-Bewilligungspflicht
-1 Bauten werden im Baubewilligungsverfahren auf die Einhaltung der Brandschutzvorschriften überprüft.
-2 Bauten, Anlagen und Einrichtungen, bei denen wegen ihrer Beschaffenheit, Zweckbestimmung oder sonstigen Verhältnisse im Brandfall Personen, Tiere oder Sachen
-besonders gefährdet sind, werden vom Regierungsrat einer kantonalen feuerpolizeilichen Bewilligungspflicht unterstellt.
-§ 9
-Zulassung neuer Baumaterialien und Einrichtungen
-1 Die Zulassung neuer Baustoffe, Bauelemente, Bauteile, Feuerungsaggregate und
-technischer Einrichtungen auf dem Gebiet des Brandschutzes ist von einer Prüfung
-der brandschutztechnischen Qualität durch eine anerkannte Prüfstelle abhängig.
-2 Das Aargauische Versicherungsamt 1) kann Ausnahmen zulassen.
-§ 10
-Detailhandel mit pyrotechnischen Gegenständen
-1 Der Regierungsrat kann den Detailhandel mit pyrotechnischen Gegenständen, die
-Vergnügungszwecken dienen, zeitlich auf bestimmte Anlässe beschränken, an weitere
-Bedingungen knüpfen und den Verkauf bestimmter Feuerwerkskörper verbieten.
+<sup>2</sup> Beim Einsatz von Hilfskräften ist darauf zu achten, dass diese richtig ausgewählt und instruiert sind und dass die erforderlichen Vorsichtsmassnahmen getroffen werden.
 
-2. Organisation
-§ 11
-Aufsicht
-1 Der Brandschutz steht unter der Aufsicht des Regierungsrates.
+###### § 3 Baulicher und betrieblicher Brandschutz
 
-1)
+<sup>1</sup> Gebäude, Lager und andere Anlagen sind zusammen mit den Betriebseinrichtungen so zu erstellen, zu betreiben und zu unterhalten, dass
 
-Heute: Aargauische Gebäudeversicherung
+- a) der Entstehung von Bränden und Explosionen sowie der Ausbreitung von Flammen, Hitze und Rauch ausreichend vorgebeugt wird;
+- b) die Sicherheit von Personen gewährleistet ist;
+- c) Umwelt- und Gesundheitsschäden als Folge von Bränden vermieden werden;
+- d) Tiere und Sachgüter genügend geschützt sind;
+- e) eine wirksame Brandbekämpfung ermöglicht wird.
 
-3
+<sup>2</sup> Der Regierungsrat erlässt Vorschriften über die erforderlichen Massnahmen zur Sicherstellung des baulichen und betrieblichen Brandschutzes.
 
-585.100
-§ 12
-Gemeinderat
-1 Der Gemeinderat führt die Aufsicht über den Brandschutz im Gemeindegebiet, soweit dieser nicht Gegenstand kantonaler Verfügungen und Kontrollen ist, und sorgt in
-diesem Rahmen für die Behebung von Brandschutzmängeln.
-2 Ihm obliegen namentlich
-a)
-die Verfügung der Brandschutzmassnahmen für in seine feuerpolizeiliche Zuständigkeit fallende Bauten im Baubewilligungsverfahren;
-b) * die Durchführung von Abnahmekontrollen und periodischen Kontrollen zur
-Feststellung von Brandschutzmängeln nach Bedarf.
-3 Der Gemeinderat kann zur Erfüllung seiner Aufgaben im Bereich des Brandschutzes
-Sachverständige (Kaminfeger, Baufachleute usw.) beiziehen.
-4
-Der Gemeinderat unterstützt die kantonale Brandschutzbehörde bei der Erfüllung
-ihrer Aufgaben, insbesondere durch die Meldung von Bauten, Anlagen und Einrichtungen, die einer kantonalen Brandschutzbewilligung bedürfen.
-§ 13 * Aargauische Gebäudeversicherung
-1 Die Aargauische Gebäudeversicherung sorgt für die Sicherstellung des Brandschutzes im Kantonsgebiet, namentlich durch
-a)
-Überwachung des Vollzugs der Brandschutzvorschriften und Erlass der erforderlichen Weisungen,
-b) * Erteilung der in ihre Zuständigkeit fallenden Brandschutzbewilligungen,
-c) * Durchführung von Abnahmekontrollen und periodischen Kontrollen der in ihre
-Bewilligungspflicht fallenden Gebäude, Anlagen und Einrichtungen nach Bedarf; in begründeten Fällen können Sachverständige beigezogen werden,
-d) * Durchführung von Instruktions- und Weiterbildungskursen für die kantonalen
-und kommunalen Brandschutzbehörden,
-e)
-Beratung von Behörden und Privaten in Brandschutzfragen sowie Aufklärung
-der Öffentlichkeit über die Brandverhütung.
-2 Die Verwaltungskosten trägt die Aargauische Gebäudeversicherung, der die gestützt
-auf § 24 Abs. 2 eingehenden Gebühren zufallen.
-§ 13a * Kantonale und regionale Feuerverbote
-1 Das für den Bevölkerungs- und Zivilschutz zuständige Departement kann bei ausserordentlicher Trockenheit ein kantonales oder regionales Feuerverbot verfügen.
-2 Das Verbot wird auf Antrag des Kantonalen Führungsstabs (KFS) erlassen.
-§ 13b * Kommunale Feuerverbote
-1 Die Gemeinden können ein von der Kantonsbehörde erlassenes Feuerverbot für ihr
-Gemeindegebiet verschärfen.
-2 Erlässt der Kanton kein Feuerverbot, können die Gemeinden ein kommunales Feuerverbot verfügen.
+<sup>3</sup> Für die Art und den Umfang der Massnahmen bei Gebäuden sind in erster Linie massgebend:
 
-4
+- a) Zahl und Schutzbedürftigkeit der Personen, die sich im Gebäude aufhalten,
+- b) Zweckbestimmung und Bauart des Gebäudes, seine Lage und die Zugänglichkeit für die Feuerwehr,
+- c) Grösse (Grundfläche und Höhe),
+- d) Brandbelastung, Brennbarkeit der Materialien und Verqualmungsgefahr,
+- e) Gefahr der Bildung gefährlicher chemischer Verbindungen unter Hitzeeinwirkung,
+- f) Korrosionsgefahr,
+- g) Aktivierungsgefahr (Zündquellen),
+- h) Brandbekämpfungsmöglichkeiten.
 
-585.100
-§ 14
-Übertragung von Aufgaben an Dritte
-1 Der Regierungsrat kann bestimmte Brandschutzaufgaben anerkannten Fachorganisationen oder geeigneten privaten Unternehmungen übertragen, wenn die Natur der
-Aufgabe dies erlaubt und wesentliche sachliche oder organisatorische Vorteile zu erwarten sind. Der Regierungsrat stellt den Rechtsschutz sicher.
+###### § 4 Vorkehren für den Brandfall
 
-3. Brandschutzkontrollen
-§ 15
-Durchführung der Kontrollen
-1 Die Kontrollen sind soweit möglich im Beisein des Eigentümers oder Besitzers des
-Gebäudes oder der Anlage durchzuführen.
-2 Den Kontrollorganen ist Zutritt zu gewähren, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist. Die notwendigen Auskünfte sind ihnen wahrheitsgetreu zu erteilen.
-3 Wahrnehmungen anlässlich der Kontrollen unterstehen dem Amtsgeheimnis.
-§ 16
-Mängelbehebung
-1 Für die Behebung von Brandschutzmängeln ist eine angemessene Frist einzuräumen.
-2 Bei akuter Brand- oder Explosionsgefahr sind die nötigen Sofortmassnahmen anzuordnen.
-3 Ergibt die Nachkontrolle, dass die Mängel nicht behoben wurden, sind die erforderlichen Vollstreckungsmassnahmen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 1) zu treffen.
+<sup>1</sup> Die Vorkehren für den Brandfall sind so zu treffen, dass gesetzliche Bestimmungen, die dem Schutz der Umwelt und der Gesundheit dienen, eingehalten werden können. Insbesondere sind Massnahmen vorzusehen, welche die Belastung des Löschwassers mit Schadstoffen oder dessen unkontrolliertes Abfliessen verhindern.
 
-4. … *
-§ 17 *
+###### § 5 Verbindlichkeit technischer Richtlinien
 
-…
+<sup>1</sup> Der Regierungsrat kann technische Richtlinien anerkannter Fachverbände zum baulichen und betrieblichen Brandschutz verbindlich erklären, sofern sie dem Grundsatz der Verhältnismässigkeit sowie den in den §§ 3 und 4 aufgeführten Kriterien entsprechen.
 
-§ 18 *
+<sup>2</sup> Der Regierungsrat veröffentlicht seinen Beschluss in der Gesetzessammlung und legt darin auch fest, wo die Richtlinien eingesehen werden können.
 
-…
+###### § 6 \* Normalfall und Abweichungen
 
-§ 19 *
+<sup>1</sup> Die gesetzlich vorgesehenen Massnahmen gehen von derjenigen Brandgefahr aus, die im Normalfall zu erwarten ist.
 
-…
+<sup>2</sup> An die Stelle vorgeschriebener Massnahmen können Alternativen treten, soweit sie für das Einzelobjekt gleichwertig sind.
 
-§ 20 *
+<sup>3</sup> Weicht die Brandgefahr im Einzelfall so vom Normalfall ab, dass die gesetzlich vorgesehenen Massnahmen als ungenügend oder als unverhältnismässig erscheinen, können die zu treffenden Massnahmen angemessen erweitert oder reduziert werden.
 
-…
+###### § 7 Persönliche Verantwortlichkeit
 
-§ 21 *
+<sup>1</sup> Die Vorschriften über den baulichen und betrieblichen Brandschutz richten sich an Eigentümer, Besitzer, Benützer und überdies an alle Personen, die bei Bau, Betrieb oder Unterhalt eines Gebäudes oder einer Anlage tätig sind.
 
-…
+<sup>2</sup> Für die Einhaltung baulicher Brandschutzauflagen ist der Eigentümer des Gebäudes oder der Anlage, für die Einhaltung betrieblicher Auflagen der Betriebsinhaber verantwortlich. Die Auflagen binden auch die Rechtsnachfolger.
 
-§ 22 *
+###### § 8 Bewilligungspflicht
 
-…
+<sup>1</sup> Bauten werden im Baubewilligungsverfahren auf die Einhaltung der Brandschutzvorschriften überprüft.
 
-1)
+<sup>2</sup> Bauten, Anlagen und Einrichtungen, bei denen wegen ihrer Beschaffenheit, Zweckbestimmung oder sonstigen Verhältnisse im Brandfall Personen, Tiere oder Sachen besonders gefährdet sind, werden vom Regierungsrat einer kantonalen feuerpolizeilichen Bewilligungspflicht unterstellt.
 
-SAR 271.200
+###### § 9 Zulassung neuer Baumaterialien und Einrichtungen
 
-5
+<sup>1</sup> Die Zulassung neuer Baustoffe, Bauelemente, Bauteile, Feuerungsaggregate und technischer Einrichtungen auf dem Gebiet des Brandschutzes ist von einer Prüfung der brandschutztechnischen Qualität durch eine anerkannte Prüfstelle abhängig.
 
-585.100
-§ 23 *
+<sup>2</sup> Das Aargauische Versicherungsamt[^1] kann Ausnahmen zulassen.
 
-…
+###### § 10 Detailhandel mit pyrotechnischen Gegenständen
 
-4bis. Feuerungsanlagen *
-§ 23a * Unterhaltspflicht
-1 Der Unterhalt von Feuerungsanlagen liegt in der Eigenverantwortung der Eigentümerinnen und Eigentümer.
-2 Sie sind verpflichtet, ihre Anlagen in zweckmässigen Zeitabständen durch eine registrierte Fachperson sicherheitstechnisch warten zu lassen und allenfalls festgestellte
-Mängel zu beheben.
-3 Sie müssen die sicherheitstechnische Wartung sowie gegebenenfalls die Mängelbehebung belegen können.
-§ 23b * Sicherheitstechnische Wartung
-1 Die sicherheitstechnische Wartung hat fachgerecht nach den Regeln der Technik und
-den Brandschutzvorschriften zu erfolgen. Sie besteht aus
-a)
-der Kontrolle der Feuerungsanlage mit Aufstellungsraum,
-b)
-der allenfalls nötigen Reinigung der Anlage.
-2 Die Fachperson hat Mängel, die den sicheren Betrieb der Feuerungsanlage gefährden, den Eigentümerinnen und Eigentümern schriftlich mitzuteilen, sofern sie die
-Mängel nicht gleich mit deren Einverständnis behebt. Nötigenfalls setzt sie ihnen eine
-angemessene Frist zur Behebung der Mängel.
-3 Die Fachperson meldet der zuständigen Brandschutzbehörde wesentliche Mängel.
-Diese führt eine Nachkontrolle durch.
-§ 23c * Fachperson
-1 Zur selbständigen Ausführung der sicherheitstechnischen Wartung von Feuerungsanlagen ist befugt, wer
-a)
-mindestens über die Kompetenzen als Kaminfeger-Vorarbeiterin oder Kaminfeger-Vorarbeiter mit eidgenössischem Fachausweis oder eine gleichwertige
-Ausbildung verfügt, und
-b)
-in der von der Aargauischen Gebäudeversicherung geführten öffentlichen Liste
-der Fachpersonen registriert ist.
-2 Bei schwerwiegender oder wiederholter Pflichtverletzung kann die Aargauische Gebäudeversicherung den Eintrag in der Liste mit sofortiger Wirkung löschen.
-§ 23d * Angestellte der Fachperson
-1 Die Fachperson kann Angestellten Arbeiten übertragen, für deren Erledigung ihre
-Anwesenheit oder Mitwirkung nicht erforderlich ist.
+<sup>1</sup> Der Regierungsrat kann den Detailhandel mit pyrotechnischen Gegenständen, die Vergnügungszwecken dienen, zeitlich auf bestimmte Anlässe beschränken, an weitere Bedingungen knüpfen und den Verkauf bestimmter Feuerwerkskörper verbieten.
 
-6
+# 2. Organisation
 
-585.100
-5. Gebühren
-§ 24
-Gebührenpflicht
-1 Für die Behandlung von Gesuchen um Erteilung von Bewilligungen und die Ausübung von Kontroll- und Vollstreckungsfunktionen im Sinne dieses Gesetzes kann
-die Gemeinde Gebühren erheben.
-2 Die Aargauische Gebäudeversicherung erlässt für die Tätigkeiten, die sie gestützt
-auf dieses Gesetz wahrnimmt, einen Gebührentarif im Rahmen des Dekrets über die
-durch den Staat zu beziehenden Gebühren 1). Sie kann auf die Erhebung von Gebühren ganz oder teilweise verzichten. *
+###### § 11 Aufsicht
 
-6. Rechtsschutz
-§ 25 * Beschwerderecht
-1 Gegen Verfügungen des Gemeinderates auf dem Gebiet des Brandschutzes kann innert 30 Tagen seit Zustellung bei der Aargauischen Gebäudeversicherung Beschwerde
-geführt werden. Die Beschwerde gegen feuerpolizeiliche Verfügungen im Rahmen
-des Baubewilligungsverfahrens richtet sich nach dem Baugesetz. *
-2 Verfügungen und Entscheide der Aargauischen Gebäudeversicherung können innert
-der gleichen Frist beim Regierungsrat angefochten werden.
-3 Im übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes über die
-Verwaltungsrechtspflege 2).
+<sup>1</sup> Der Brandschutz steht unter der Aufsicht des Regierungsrates.
 
-7. Strafbestimmungen
-§ 26
-Strafen, Verfahren
-1 Wer vorsätzlich oder fahrlässig diesem Gesetz oder den gestützt darauf ergangenen
-Ausführungsbestimmungen, Verfügungen und Entscheiden zuwiderhandelt, wird mit
-Busse bis Fr. 10'000.– bestraft, soweit nicht eidgenössische Strafbestimmungen zur
-Anwendung gelangen. *
-2 Die Abwandlung erfolgt durch die für Übertretungen zuständigen ordentlichen
-Strafbehörden in dem hierfür geltenden Verfahren.
-3 Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches 3) betreffend Übertretungen.
+###### § 12 Gemeinderat
 
-1)
-2)
-3)
+<sup>1</sup> Der Gemeinderat führt die Aufsicht über den Brandschutz im Gemeindegebiet, soweit dieser nicht Gegenstand kantonaler Verfügungen und Kontrollen ist, und sorgt in diesem Rahmen für die Behebung von Brandschutzmängeln.
 
-SAR 661.110
-SAR 271.200
-SR 311.0
+<sup>2</sup> Ihm obliegen namentlich
 
-7
+- a) die Verfügung der Brandschutzmassnahmen für in seine feuerpolizeiliche Zuständigkeit fallende Bauten im Baubewilligungsverfahren;
+- b) \* die Durchführung von Abnahmekontrollen und periodischen Kontrollen zur Feststellung von Brandschutzmängeln nach Bedarf.
 
-585.100
-8. Übergangs- und Schlussbestimmungen
-§ 27
-Übergangsbestimmungen
-1 Bestehende Bauten, Anlagen und Einrichtungen, die im Zeitpunkt des Inkrafttretens
-dieses Gesetzes den neuen Vorschriften nicht genügen, sind in ihrem bisherigen Zustand zu dulden, wenn sie für Personen, Tiere und Sachen keine unmittelbare Gefahr
-bilden.
-2 Werden bestehende Bauten, Anlagen oder Einrichtungen wesentlich geändert oder
-einem anderen Zweck zugeführt, sind sie den neuen Vorschriften anzupassen.
-§ 28
-Aufhebung bisherigen Rechts
-1 Durch dieses Gesetz sind die §§ 61–64 des Gesetzes über die Gebäude- und Fahrnisversicherung vom 15. Januar 1934 1) aufgehoben.
-§ 29
-Inkraftsetzung, Publikation
-1 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft
-gesetzt. Es ist in der Gesetzessammlung zu publizieren.
+<sup>3</sup> Der Gemeinderat kann zur Erfüllung seiner Aufgaben im Bereich des Brandschutzes Sachverständige (Kaminfeger, Baufachleute usw.) beiziehen.
+
+<sup>4</sup> Der Gemeinderat unterstützt die kantonale Brandschutzbehörde bei der Erfüllung ihrer Aufgaben, insbesondere durch die Meldung von Bauten, Anlagen und Einrichtungen, die einer kantonalen Brandschutzbewilligung bedürfen.
+
+###### § 13 \* Aargauische Gebäudeversicherung
+
+<sup>1</sup> Die Aargauische Gebäudeversicherung sorgt für die Sicherstellung des Brandschutzes im Kantonsgebiet, namentlich durch
+
+- a) Überwachung des Vollzugs der Brandschutzvorschriften und Erlass der erforderlichen Weisungen,
+- b) \* Erteilung der in ihre Zuständigkeit fallenden Brandschutzbewilligungen,
+- c) \* Durchführung von Abnahmekontrollen und periodischen Kontrollen der in ihre Bewilligungspflicht fallenden Gebäude, Anlagen und Einrichtungen nach Bedarf; in begründeten Fällen können Sachverständige beigezogen werden,
+- d) \* Durchführung von Instruktions- und Weiterbildungskursen für die kantonalen und kommunalen Brandschutzbehörden,
+- e) Beratung von Behörden und Privaten in Brandschutzfragen sowie Aufklärung der Öffentlichkeit über die Brandverhütung.
+
+<sup>2</sup> Die Verwaltungskosten trägt die Aargauische Gebäudeversicherung, der die gestützt auf § 24 Abs. 2 eingehenden Gebühren zufallen.
+
+###### § 13a \* Kantonale und regionale Feuerverbote
+
+<sup>1</sup> Das für den Bevölkerungs- und Zivilschutz zuständige Departement kann bei ausserordentlicher Trockenheit ein kantonales oder regionales Feuerverbot verfügen.
+
+<sup>2</sup> Das Verbot wird auf Antrag des Kantonalen Führungsstabs (KFS) erlassen.
+
+###### § 13b \* Kommunale Feuerverbote
+
+<sup>1</sup> Die Gemeinden können ein von der Kantonsbehörde erlassenes Feuerverbot für ihr Gemeindegebiet verschärfen.
+
+<sup>2</sup> Erlässt der Kanton kein Feuerverbot, können die Gemeinden ein kommunales Feuerverbot verfügen.
+
+###### § 14 Übertragung von Aufgaben an Dritte
+
+<sup>1</sup> Der Regierungsrat kann bestimmte Brandschutzaufgaben anerkannten Fachorganisationen oder geeigneten privaten Unternehmungen übertragen, wenn die Natur der Aufgabe dies erlaubt und wesentliche sachliche oder organisatorische Vorteile zu erwarten sind. Der Regierungsrat stellt den Rechtsschutz sicher.
+
+# 3. Brandschutzkontrollen
+
+###### § 15 Durchführung der Kontrollen
+
+<sup>1</sup> Die Kontrollen sind soweit möglich im Beisein des Eigentümers oder Besitzers des Gebäudes oder der Anlage durchzuführen.
+
+<sup>2</sup> Den Kontrollorganen ist Zutritt zu gewähren, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist. Die notwendigen Auskünfte sind ihnen wahrheitsgetreu zu erteilen.
+
+<sup>3</sup> Wahrnehmungen anlässlich der Kontrollen unterstehen dem Amtsgeheimnis.
+
+###### § 16 Mängelbehebung
+
+<sup>1</sup> Für die Behebung von Brandschutzmängeln ist eine angemessene Frist einzuräumen.
+
+<sup>2</sup> Bei akuter Brand- oder Explosionsgefahr sind die nötigen Sofortmassnahmen anzuordnen.
+
+<sup>3</sup> Ergibt die Nachkontrolle, dass die Mängel nicht behoben wurden, sind die erforderlichen Vollstreckungsmassnahmen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^2] zu treffen.
+
+# 4. … \*
+
+###### § 17 \* …
+
+###### § 18 \* …
+
+###### § 19 \* …
+
+###### § 20 \* …
+
+###### § 21 \* …
+
+###### § 22 \* …
+
+###### § 23 \* …
+
+# 4<sup>bis</sup>. Feuerungsanlagen \*
+
+###### § 23a \* Unterhaltspflicht
+
+<sup>1</sup> Der Unterhalt von Feuerungsanlagen liegt in der Eigenverantwortung der Eigentümerinnen und Eigentümer.
+
+<sup>2</sup> Sie sind verpflichtet, ihre Anlagen in zweckmässigen Zeitabständen durch eine registrierte Fachperson sicherheitstechnisch warten zu lassen und allenfalls festgestellte Mängel zu beheben.
+
+<sup>3</sup> Sie müssen die sicherheitstechnische Wartung sowie gegebenenfalls die Mängelbehebung belegen können.
+
+###### § 23b \* Sicherheitstechnische Wartung
+
+<sup>1</sup> Die sicherheitstechnische Wartung hat fachgerecht nach den Regeln der Technik und den Brandschutzvorschriften zu erfolgen. Sie besteht aus
+
+- a) der Kontrolle der Feuerungsanlage mit Aufstellungsraum,
+- b) der allenfalls nötigen Reinigung der Anlage.
+
+<sup>2</sup> Die Fachperson hat Mängel, die den sicheren Betrieb der Feuerungsanlage gefährden, den Eigentümerinnen und Eigentümern schriftlich mitzuteilen, sofern sie die Mängel nicht gleich mit deren Einverständnis behebt. Nötigenfalls setzt sie ihnen eine angemessene Frist zur Behebung der Mängel.
+
+<sup>3</sup> Die Fachperson meldet der zuständigen Brandschutzbehörde wesentliche Mängel. Diese führt eine Nachkontrolle durch.
+
+###### § 23c \* Fachperson
+
+<sup>1</sup> Zur selbständigen Ausführung der sicherheitstechnischen Wartung von Feuerungsanlagen ist befugt, wer
+
+- a) mindestens über die Kompetenzen als Kaminfeger-Vorarbeiterin oder Kaminfeger-Vorarbeiter mit eidgenössischem Fachausweis oder eine gleichwertige Ausbildung verfügt, und
+- b) in der von der Aargauischen Gebäudeversicherung geführten öffentlichen Liste der Fachpersonen registriert ist.
+
+<sup>2</sup> Bei schwerwiegender oder wiederholter Pflichtverletzung kann die Aargauische Gebäudeversicherung den Eintrag in der Liste mit sofortiger Wirkung löschen.
+
+###### § 23d \* Angestellte der Fachperson
+
+<sup>1</sup> Die Fachperson kann Angestellten Arbeiten übertragen, für deren Erledigung ihre Anwesenheit oder Mitwirkung nicht erforderlich ist.
+
+# 5. Gebühren
+
+###### § 24 Gebührenpflicht
+
+<sup>1</sup> Für die Behandlung von Gesuchen um Erteilung von Bewilligungen und die Ausübung von Kontroll- und Vollstreckungsfunktionen im Sinne dieses Gesetzes kann die Gemeinde Gebühren erheben.
+
+<sup>2</sup> Die Aargauische Gebäudeversicherung erlässt ​für die Tätigkeiten, die sie gestützt auf dieses Gesetz wahrnimmt, einen Gebührentarif im Rahmen des Gebührendekrets (GebührD) vom 19. September 2023[^3]. Sie kann auf die Erhebung von Gebühren ganz oder teilweise verzichten. \*
+
+# 6. Rechtsschutz
+
+###### § 25 \* Beschwerderecht
+
+<sup>1</sup> Gegen Verfügungen des Gemeinderates auf dem Gebiet des Brandschutzes kann innert 30 Tagen seit Zustellung bei der Aargauischen Gebäudeversicherung Beschwerde geführt werden. Die Beschwerde gegen feuerpolizeiliche Verfügungen im Rahmen des Baubewilligungsverfahrens richtet sich nach dem Baugesetz. \*
+
+<sup>2</sup> Verfügungen und Entscheide der Aargauischen Gebäudeversicherung können innert der gleichen Frist beim Regierungsrat angefochten werden.
+
+<sup>3</sup> Im übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^4].
+
+# 7. Strafbestimmungen
+
+###### § 26 Strafen, Verfahren
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig diesem Gesetz oder den gestützt darauf ergangenen Ausführungsbestimmungen, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 10'000.– bestraft, soweit nicht eidgenössische Strafbestimmungen zur Anwendung gelangen. \*
+
+<sup>2</sup> Die Abwandlung erfolgt durch die für Übertretungen zuständigen ordentlichen Strafbehörden in dem hierfür geltenden Verfahren.
+
+<sup>3</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches[^5] betreffend Übertretungen.
+
+# 8. Übergangs- und Schlussbestimmungen
+
+###### § 27 Übergangsbestimmungen
+
+<sup>1</sup> Bestehende Bauten, Anlagen und Einrichtungen, die im Zeitpunkt des Inkrafttretens dieses Gesetzes den neuen Vorschriften nicht genügen, sind in ihrem bisherigen Zustand zu dulden, wenn sie für Personen, Tiere und Sachen keine unmittelbare Gefahr bilden.
+
+<sup>2</sup> Werden bestehende Bauten, Anlagen oder Einrichtungen wesentlich geändert oder einem anderen Zweck zugeführt, sind sie den neuen Vorschriften anzupassen.
+
+###### § 28 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Durch dieses Gesetz sind die §§ 61–64 des Gesetzes über die Gebäude- und Fahrnisversicherung vom 15. Januar 1934[^6] aufgehoben.
+
+###### § 29 Inkraftsetzung, Publikation
+
+<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt. Es ist in der Gesetzessammlung zu publizieren.
 
 Aarau, den 21. Februar 1989
 
 Präsidentin des Grossen Rates
-BÄRTSCHI
+
+Bärtschi
+
 Staatsschreiber
-SIEBER
 
-Angenommen in der Volksabstimmung vom 4. Juni 1989.
-Inkrafttreten: 1. Januar 1992 2)
+Sieber
 
-1)
-2)
+*Angenommen in der Volksabstimmung vom 4. Juni 1989.*
 
-8
+*Inkrafttreten: 1. Januar 1992*[^7]
 
-SAR 673.100
-RRB vom 7. Januar 1991 (AGS Bd. 13 S. 438).
+Bd. 13 S. 429
 
-585.100
-Änderungstabelle - Nach Beschluss
-Beschluss
-18.06.1996
-19.09.2006
-19.09.2006
-04.12.2007
-18.03.2008
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
-01.01.1997
-01.01.2008
-01.01.2008
-01.01.2009
-01.01.2009
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 21.02.1989 | 01.01.1992 | Erlass | Erstfassung | Bd. 13 S. 429 |
+| 18.06.1996 | 01.01.1997 | § 6 | totalrevidiert | 1996 S. 335 |
+| 19.09.2006 | 01.01.2008 | § 13 | totalrevidiert | 2007 S. 173 |
+| 19.09.2006 | 01.01.2008 | § 25 | totalrevidiert | 2007 S. 173 |
+| 04.12.2007 | 01.01.2009 | § 25 Abs. 1 | geändert | 2008 S. 367 |
+| 18.03.2008 | 01.01.2009 | § 26 Abs. 1 | geändert | 2008 S. 417 |
+| 08.12.2020 | 01.01.2022 | Erlasstitel | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 12 Abs. 2, lit. b) | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13 Abs. 1, lit. b) | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13 Abs. 1, lit. c) | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13 Abs. 1, lit. d) | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13a | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13b | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | Titel 4. | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 17 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 18 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 19 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 20 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 21 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 22 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | Titel 4<sup>bis</sup>. | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23a | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23b | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23c | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23d | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 24 Abs. 2 | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 26 Abs. 1 | geändert | AGS 2021/18-02 |
+| 19.09.2023 | 01.07.2024 | § 24 Abs. 2 | geändert | 2024/04-01 |
 
-Element
-§6
-§ 13
-§ 25
-§ 25 Abs. 1
-§ 26 Abs. 1
-Erlasstitel
-§ 12 Abs. 2, lit. b)
-§ 13 Abs. 1, lit. b)
-§ 13 Abs. 1, lit. c)
-§ 13 Abs. 1, lit. d)
-§ 13a
-§ 13b
-Titel 4.
-§ 17
-§ 18
-§ 19
-§ 20
-§ 21
-§ 22
-§ 23
-Titel 4bis.
-§ 23a
-§ 23b
-§ 23c
-§ 23d
-§ 24 Abs. 2
-§ 26 Abs. 1
+# Änderungstabelle - Nach Paragraph
 
-Änderung
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.02.1989 | 01.01.1992 | Erstfassung | Bd. 13 S. 429 |
+| Erlasstitel | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 6 | 18.06.1996 | 01.01.1997 | totalrevidiert | 1996 S. 335 |
+| § 12 Abs. 2, lit. b) | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 13 | 19.09.2006 | 01.01.2008 | totalrevidiert | 2007 S. 173 |
+| § 13 Abs. 1, lit. b) | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 13 Abs. 1, lit. c) | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 13 Abs. 1, lit. d) | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 13a | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 13b | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| Titel 4. | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 17 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 18 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 19 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 20 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 21 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 22 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 23 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| Titel 4<sup>bis</sup>. | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 23a | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 23b | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 23c | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 23d | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 24 Abs. 2 | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 24 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 25 | 19.09.2006 | 01.01.2008 | totalrevidiert | 2007 S. 173 |
+| § 25 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
+| § 26 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 417 |
+| § 26 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
 
-AGS Fundstelle
-1996 S. 335
-2007 S. 173
-2007 S. 173
-2008 S. 367
-2008 S. 417
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-
-9
-
-585.100
-Änderungstabelle - Nach Paragraph
-Element
-Erlasstitel
-§6
-§ 12 Abs. 2, lit. b)
-§ 13
-§ 13 Abs. 1, lit. b)
-§ 13 Abs. 1, lit. c)
-§ 13 Abs. 1, lit. d)
-§ 13a
-§ 13b
-Titel 4.
-§ 17
-§ 18
-§ 19
-§ 20
-§ 21
-§ 22
-§ 23
-Titel 4bis.
-§ 23a
-§ 23b
-§ 23c
-§ 23d
-§ 24 Abs. 2
-§ 25
-§ 25 Abs. 1
-§ 26 Abs. 1
-§ 26 Abs. 1
-
-10
-
-Beschluss
-08.12.2020
-18.06.1996
-08.12.2020
-19.09.2006
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-19.09.2006
-04.12.2007
-18.03.2008
-08.12.2020
-
-Inkrafttreten
-01.01.2022
-01.01.1997
-01.01.2022
-01.01.2008
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2008
-01.01.2009
-01.01.2009
-01.01.2022
-
-Änderung
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-AGS 2021/18-02
-1996 S. 335
-AGS 2021/18-02
-2007 S. 173
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-AGS 2021/18-02
-2007 S. 173
-2008 S. 367
-2008 S. 417
-AGS 2021/18-02
+[^1]: Heute: Aargauische Gebäudeversicherung
+[^2]: SAR 271.200
+[^3]: SAR 662.110
+[^4]: SAR 271.200
+[^5]: SR 311.0
+[^6]: SAR 673.100
+[^7]: RRB vom 7. Januar 1991 (AGS Bd. 13 S. 438).
