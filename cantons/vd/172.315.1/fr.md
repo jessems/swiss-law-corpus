@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.1"
 title: "RÈGLEMENT relatif à la classification des fonctions"
 lang: "fr"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239684/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/248062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24199"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.06.2024 (Actuelle)
-Document généré le : 01.06.2024
+Entrée en vigueur dès le 01.07.2024 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 10.12.2024
 
 RÈGLEMENT
 relatif à la classification des fonctions
@@ -45,7 +45,7 @@ Entrée en vigueur
 
 règlement qui entre en vigueur le 1er décembre 2008.
 
-Annexes 1, 2, 3, 4, 5, 6, 7, 8
+Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9
 1. Fonctions hors périmètre
 2. Grille des fonctions
 
@@ -57,6 +57,7 @@ Annexes 1, 2, 3, 4, 5, 6, 7, 8
 6
 7
 8
+9
 
 Modifié par le règlement du 19.05.2010 entré en vigueur le 01.01.2011
 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
@@ -66,6 +67,7 @@ Modifié par le règlement du 15.06.2022 entré en vigueur le 01.07.2022
 Modifié par le règlement du 02.11.2022 entré en vigueur le 01.02.2023
 Modifié par le règlement du 28.02.2024 entré en vigueur le 01.03.2024
 Modifié par le règlement du 17.04.2024 entré en vigueur le 01.06.2024
+Modifié par le règlement du 19.06.2024 entré en vigueur le 01.07.2024
 
 1
 
@@ -118,6 +120,21 @@ Grille des fonctions
 
 Grille des fonctions
 
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
 DGRH
 
 2
@@ -157,21 +174,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -235,7 +237,7 @@ Encadrement de détenus
 
 2 Conduite
 
-Version 04.2024
+Version 07.2024
 
 Secteur
 
@@ -248,6 +250,21 @@ Domaine
 1/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -288,21 +305,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -363,13 +365,28 @@ Procureur
 
 Préfet
 
-Version 04.2024
+Version 07.2024
 
 139
 
 2/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -410,21 +427,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -509,7 +511,7 @@ Constitution de fond documentaire
 
 2 Conduite
 
-Version 04.2024
+Version 07.2024
 
 Equipe
 
@@ -526,6 +528,21 @@ Domaine
 3/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -566,21 +583,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -647,13 +649,28 @@ Conseil
 
 Secteur
 
-Version 04.2024
+Version 07.2024
 
 212
 
 4/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -694,21 +711,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -798,7 +800,7 @@ Profil expert
 
 4 Conduite
 
-Version 04.2024
+Version 07.2024
 
 Equipe
 
@@ -807,9 +809,28 @@ Equipe
 Unité
 
 239
+
+Secteur
+
+240
 5/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -851,30 +872,11 @@ aî
 
 ne
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
-
 1
 
-Version 04.2024
-
-Secteur
-
-240
-
 Domaine
+
+Version 07.2024
 
 241
 
@@ -882,6 +884,21 @@ Domaine
 
 Grille des fonctions
 
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
 DGRH
 
 2
@@ -921,21 +938,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -1010,7 +1012,7 @@ Profil expert
 
 3 Conduite
 
-Version 04.2024
+Version 07.2024
 
 Domaine
 
@@ -1023,6 +1025,21 @@ Musées et archives
 7/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -1063,21 +1080,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -1149,41 +1151,59 @@ Secteur
 
 Traitement
 
-Traitement
 2
+
+Conduite
+
+Traitement
 
 291
 
-Conduite
-
 3 Etat civil
 1
-1
-
-2
 
 1
 
-2
+1
 
 Traitement
 
-Traitement
 2
-
-Version 04.2024
-
-381
 
 Conduite
 
+Traitement
+
+2
+
+2
+
+Version 07.2024
+
 Secteur
+
+381
 
 385
 
 8/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -1224,21 +1244,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -1281,7 +1286,7 @@ Conciergerie
 
 6 Conduite
 
-Version 04.2024
+Version 07.2024
 
 Equipe
 
@@ -1298,6 +1303,21 @@ Secteur
 9/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -1338,21 +1358,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -1413,7 +1418,7 @@ Domaine
 2 Communication
 1 Médias
 
-Version 04.2024
+Version 07.2024
 
 Travaux techniques
 
@@ -1430,6 +1435,21 @@ Conception
 10/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -1470,21 +1490,6 @@ DGRH
 aî
 
 ne
-
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
 
 1
 
@@ -1562,13 +1567,28 @@ Domaine
 
 Assistance
 
-Version 04.2024
+Version 07.2024
 
 401
 
 11/12
 
 Grille des fonctions
+
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
 
 DGRH
 
@@ -1610,21 +1630,6 @@ aî
 
 ne
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-C pe
-h
-
 1
 
 3 CADRES DIRIGEANTS
@@ -1632,7 +1637,7 @@ h
 1 Direction générale
 1 Management
 
-Version 04.2024
+Version 07.2024
 
 Profil cadre de direction
 
