@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.153"
 title: "Verordnung über die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219909/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1289"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Passerelle Berufsmaturität/Fachmaturität –
 universitäre Hochschulen * (Passerellenverordnung)
-Vom 2. Mai 2007 (Stand 1. August 2022)
+Vom 2. Mai 2007 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) und die §§ 34
@@ -46,7 +46,6 @@ SAR 401.100
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
-2007 S. 75
 
 1
 
@@ -132,40 +131,27 @@ Die Examinatorinnen und Examinatoren sowie die Expertinnen und Experten nehmen n
 
 …
 
-4. Gebühren
-§ 13
-Anmeldegebühr
-1
-Die Studierenden haben bei der Anmeldung eine Gebühr von Fr. 200.– zu bezahlen. Dieser Betrag wird an das Studiengeld des ersten Semesters angerechnet. *
-2
-Die Anmeldegebühr wird zurückerstattet, wenn eine Anmeldung mehr als zwei
-Monate vor Kursbeginn zurückgezogen wird oder wenn nach der Kursanmeldung
-die Berufsmaturitätsprüfung nicht bestanden wird.
-§ 14
-Kostentragung *
-1
-Die Studierenden haben pro Semester ein Studiengeld von Fr. 1'000.– zu bezahlen. *
+4. … *
+§ 13 *
+
+…
+
+§ 14 *
+
+…*
+
+5. … *
+§ 15 *
+
 3)
+
+…
 
 SAR 423.152
 
 3
 
 453.153
-1bis
-
-Bei einem Austritt während des Semesters werden Studiengeld und Schulgeld
-nicht zurückerstattet. *
-2
-…*
-3
-Die Kosten für die Unterrichtsmaterialien tragen die Studierenden. *
-
-5. … *
-§ 15 *
-
-…
-
 6. Schlussbestimmung
 § 16
 Publikation und Inkrafttreten
@@ -186,6 +172,7 @@ DR. GRÜNENFELDER
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+02.05.2007
 19.05.2010
 25.09.2013
 25.09.2013
@@ -220,8 +207,12 @@ Beschluss
 04.05.2022
 04.05.2022
 04.05.2022
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.08.2007
 01.08.2010
 01.01.2014
 01.01.2014
@@ -256,8 +247,12 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 Ingress
 § 7 Abs. 1
 § 7 Abs. 1bis
@@ -292,8 +287,12 @@ Ingress
 § 14 Abs. 3
 Titel 5.
 § 15
+Titel 4.
+§ 13
+§ 14
 
 Änderung
+Erstfassung
 geändert
 geändert
 eingefügt
@@ -326,10 +325,14 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2007 S. 75
 2010 S. 193
 2013/7-16
 2013/7-16
@@ -364,6 +367,9 @@ AGS Fundstelle
 2022/12-06
 2022/12-06
 2022/12-06
+2024/04-03
+2024/04-03
+2024/04-03
 
 5
 
@@ -371,6 +377,7 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 Ingress
 Ingress
@@ -395,7 +402,10 @@ Ingress
 § 10 Abs. 3
 § 11
 § 12
+Titel 4.
+§ 13
 § 13 Abs. 1
+§ 14
 § 14
 § 14 Abs. 1
 § 14 Abs. 1
@@ -409,6 +419,7 @@ Titel 5.
 6
 
 Beschluss
+02.05.2007
 03.05.2017
 19.05.2010
 03.05.2017
@@ -433,8 +444,11 @@ Beschluss
 28.10.2015
 25.09.2013
 25.09.2013
+13.03.2024
+13.03.2024
 04.05.2022
 03.05.2017
+13.03.2024
 03.05.2017
 04.05.2022
 04.05.2022
@@ -445,6 +459,7 @@ Beschluss
 25.09.2013
 
 Inkrafttreten
+01.08.2007
 01.08.2017
 01.08.2010
 01.08.2017
@@ -469,8 +484,11 @@ Inkrafttreten
 01.08.2016
 01.01.2014
 01.01.2014
+01.07.2024
+01.07.2024
 01.08.2022
 01.08.2017
+01.07.2024
 01.08.2017
 01.08.2022
 01.08.2022
@@ -481,6 +499,7 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -505,8 +524,11 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 Titel geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -517,6 +539,7 @@ aufgehoben
 geändert
 
 AGS Fundstelle
+2007 S. 75
 2017/5-24
 2010 S. 193
 2017/5-24
@@ -541,8 +564,11 @@ AGS Fundstelle
 2016/3-03
 2013/7-16
 2013/7-16
+2024/04-03
+2024/04-03
 2022/12-06
 2017/5-24
+2024/04-03
 2017/5-24
 2022/12-06
 2022/12-06
