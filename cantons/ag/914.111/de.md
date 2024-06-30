@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "914.111"
 title: "Verordnung über Direktzahlungen und Beiträge"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/237531/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1827"
 format: "pdf"
 ---
@@ -13,15 +13,13 @@ format: "pdf"
 
 Verordnung
 über Direktzahlungen und Beiträge (VDZB)
-Vom 20. März 2019 (Stand 1. Mai 2019)
+Vom 20. März 2019 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 7 Abs. 3 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1), die §§ 40a Abs. 2 und
 40b Abs. 3 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG) vom
-13. Dezember 2011 2), die §§ 14 Abs. 2, 15 Abs. 1 und 23 Abs. 1 des Dekrets über
-den Natur- und Landschaftsschutz (NLD) vom 26. Februar 1985 3) sowie § 2 Abs. 1
-des Dekrets über die vom Staat zu beziehenden Gebühren vom 23. November
-1977 4),
+13. Dezember 2011 2) sowie die §§ 14 Abs. 2, 15 Abs. 1 und 23 Abs. 1 des Dekrets
+über den Natur- und Landschaftsschutz (NLD) vom 26. Februar 1985 3), *
 beschliesst:
 
 1. Allgemeines
@@ -29,34 +27,30 @@ beschliesst:
 Gegenstand
 1
 Diese Verordnung regelt den Vollzug der Verordnung über die Direktzahlungen an
-die Landwirtschaft (Direktzahlungsverordnung, DZV) vom 23. Oktober 2013 5) und
-der Verordnung über Einzelkulturbeiträge im Pflanzenbau (Einzelkulturbeitragsverordnung, EKBV) vom 23. Oktober 2013 6) sowie die Ausrichtung von Beiträgen gemäss § 14 NLD und von Mitteln des Natur- und Landschaftsschutzes gemäss § 19
+die Landwirtschaft (Direktzahlungsverordnung, DZV) vom 23. Oktober 2013 4) und
+der Verordnung über Einzelkulturbeiträge im Pflanzenbau (Einzelkulturbeitragsverordnung, EKBV) vom 23. Oktober 2013 5) sowie die Ausrichtung von Beiträgen gemäss § 14 NLD und von Mitteln des Natur- und Landschaftsschutzes gemäss § 19
 Abs. 1 lit. b NLD.
-
+§ 2
+Zuständigkeit
+1
+Das Departement Finanzen und Ressourcen (DFR) ist für den Vollzug dieser Verordnung zuständig, soweit in den nachfolgenden Bestimmungen keine andere Zuständigkeit festgelegt wird.
 1)
 2)
 3)
 4)
 5)
-6)
 
 SAR 271.200
 SAR 910.200
 SAR 785.110
-SAR 661.110
 SR 910.13
 SR 910.17
 
 * Änderungstabellen am Schluss des Erlasses
-2019/2-08
 
 1
 
 914.111
-§ 2
-Zuständigkeit
-1
-Das Departement Finanzen und Ressourcen (DFR) ist für den Vollzug dieser Verordnung zuständig, soweit in den nachfolgenden Bestimmungen keine andere Zuständigkeit festgelegt wird.
 § 3
 
 Anmeldung für Direktzahlungsarten und den ökologischen Leistungsnachweis
@@ -100,6 +94,7 @@ Verfahren überbetriebliche Erfüllung der Kriterien der Qualitätsstufe II
 1
 Die überbetriebliche Erfüllung der Kriterien der Qualitätsstufe II wird durch eine
 Vereinbarung geregelt.
+
 2
 
 914.111
@@ -436,7 +431,7 @@ Einzelkulturbeiträge nach Bundesrecht.
 Kürzung, Verweigerung und Rückforderung der kantonalen Naturschutzbeiträge
 richten sich sinngemäss nach den Bestimmungen der DZV und des Bundesgesetzes
 über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG) vom 5. Oktober
-1990 1).
+1990 6).
 3
 Werden in Biotopen, die als naturschutz-biologisch besonders wertvoll bezeichnet
 wurden, wiederholt grundlegende Voraussetzungen und Auflagen nicht eingehalten,
@@ -455,7 +450,7 @@ Auszahlung
 Das DFR richtet den Bewirtschafterinnen und Bewirtschaftern Mitte Jahr eine
 Akontozahlung in Höhe des dem Kanton vom Bund gewährten Vorschusses aus. In
 begründeten Fällen kann auf eine Akontozahlung verzichtet werden.
-1)
+6)
 
 SR 616.1
 
@@ -467,15 +462,15 @@ SR 616.1
 Das DFR zahlt die Einzelkulturbeiträge und die kantonalen Naturschutzbeiträge
 gleichzeitig mit der Hauptzahlung der Direktzahlungen des Bundes aus.
 
-4. Gebühren
+4. Kostenbeteiligung *
 § 30
-Behandlung von Beitragsgesuchen
+Bewirtschaftungsverträge *
 1
-Für besondere Aufwendungen bei der Behandlung von Beitragsgesuchen im Geltungsbereich dieser Verordnung erhebt das DFR eine Gebühr in Höhe von Fr. 70.–
-pro Stunde zuzüglich einer Kilometerentschädigung gemäss § 6 Abs. 1 der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar
-2001 1) sowie zuzüglich allfälliger weiterer Gebühren gemäss der Verordnung über
-die Kanzleigebühren vom 14. Oktober 1991 2). Insbesondere stellen Erarbeitung und
-Ergänzung einer Vereinbarung Vernetzung besondere Aufwendungen dar.
+Für besondere Aufwendungen bei der Erarbeitung von Bewirtschaftungsverträgen
+im Geltungsbereich dieser Verordnung erhebt die Beratungsstelle einen Betrag in
+Höhe von Fr. 70.– pro Stunde zuzüglich einer Kilometerentschädigung gemäss § 6
+Abs. 1 der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen
+vom 31. Januar 2001 7) als Beteiligung an den mit der Vertragserarbeitung entstandenen Kosten. *
 
 5. Schlussbestimmung
 § 31
@@ -491,13 +486,91 @@ HOFMANN
 Staatsschreiberin
 TRIVIGNO
 
-1)
-2)
+7)
 
 10
 
 SAR 165.171
-SAR 661.113
+
+914.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.03.2019
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+
+Inkrafttreten
+01.05.2019
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+
+Element
+Erlass
+Ingress
+Titel 4.
+§ 30
+§ 30 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+
+AGS Fundstelle
+2019/2-08
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+
+11
+
+914.111
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Ingress
+Titel 4.
+§ 30
+§ 30 Abs. 1
+
+12
+
+Beschluss
+20.03.2019
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+
+Inkrafttreten
+01.05.2019
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+
+Änderung
+Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+
+AGS Fundstelle
+2019/2-08
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
 
 914.111
 Anhang 1 1 (Stand 1. Mai 2019)
