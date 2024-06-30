@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.621"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.621/versions/1715/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.621/versions/3513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/998"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Vollziehungsverordnung zur Bundesgesetzgebung über die flankierenden Massnahmen
 
 (Vollziehungsverordnung zur Bundesgesetzgebung über die entsandten Arbeitnehmerinnen und Arbeitnehmer, VEA)
 
-Vom 15.10.2003 (Stand 01.01.2013)
+Vom 15.10.2003 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 7 Abs. 1 und 5 des Bundesgesetzes über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz; EntsG [Bundesgesetz]) vom 8. Oktober 1999[^1], Art. 360b Abs. 1 des Obligationenrechts (OR)[^2], Art. 6 Abs. 7 und Art. 9 der Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV) vom 21. Mai 2003[^3], § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^4], § 91 Abs. 2bis der Kantonsverfassung sowie § 7 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. September 2004[^5], \*
+gestützt auf Art. 7 Abs. 1 und 5 des Bundesgesetzes über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz; EntsG) vom 8. Oktober 1999[^1], Art. 360b Abs. 1 des Obligationenrechts (OR)[^2], die Art. 6 Abs. 7 und 9 der Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV) vom 21. Mai 2003[^3], § 91 Abs. 2<sup>bis</sup> der Kantonsverfassung sowie § 7 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. September 2004[^4], \*
 
 beschliesst:
 
@@ -73,13 +73,13 @@ beschliesst:
 
 ###### § 5 \* Durchführung der Kontrollen \*
 
-<sup>1</sup> Um die ihnen übertragenen Aufgaben wahrnehmen zu können, haben die TPK, die Geschäftsstelle der TPK, von der TPK beauftragte unabhängige Expertinnen und Experten sowie die Inspektorinnen und Inspektoren des MIKA in den Betrieben das Recht auf Auskunft und Einsichtnahme in alle Dokumente, die für die Durchführung von Prüfungen gemäss Art. 360a Abs. 1 OR und Art. 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen [AVEG] vom 28. September 1956[^6] erforderlich sind (Art. 360b Abs. 5 OR und Art. 7 Bundesgesetz). Im Streitfall entscheidet der Regierungsrat. \*
+<sup>1</sup> Um die ihnen übertragenen Aufgaben wahrnehmen zu können, haben die TPK, die Geschäftsstelle der TPK, von der TPK beauftragte unabhängige Expertinnen und Experten sowie die Inspektorinnen und Inspektoren des MIKA in den Betrieben das Recht auf Auskunft und Einsichtnahme in alle Dokumente, die für die Durchführung von Prüfungen gemäss Art. 360a Abs. 1 OR und Art. 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen [AVEG] vom 28. September 1956[^5] erforderlich sind (Art. 360b Abs. 5 OR und Art. 7 Bundesgesetz). Im Streitfall entscheidet der Regierungsrat. \*
 
 ###### § 6 \* …
 
 ###### § 7 \* Entschädigung \*
 
-<sup>1</sup> Die Mitglieder der TPK haben Anspruch auf Entschädigung gemäss Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^7] und Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001[^8].
+<sup>1</sup> Die Mitglieder der TPK haben Anspruch auf Entschädigung gemäss Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^6] und Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001[^7].
 
 # 2. Sonstige zuständige Behörden und Organe \*
 
@@ -87,7 +87,7 @@ beschliesst:
 
 <sup>1</sup> Das MIKA führt die Meldestelle für die von der ausländerrechtlichen Bewilligungspflicht ausgenommenen Dienstleistungserbringungen und Arbeitseinsätze. \*
 
-<sup>2</sup> Auf Verlangen der Arbeitgeberin oder des Arbeitgebers bestätigt das MIKA den Eingang der Meldung. Die Gebühr für die Eingangsbestätigung bemisst sich nach der Höchstgebühr gemäss Bundesrecht. \*
+<sup>2</sup> Auf Verlangen der Arbeitgeberin oder des Arbeitgebers bestätigt das MIKA den Eingang der Meldung. \*
 
 <sup>3</sup> … \*
 
@@ -95,7 +95,7 @@ beschliesst:
 
 ###### § 8a \* Zuständige kantonale Behörde gemäss Bundesgesetz
 
-<sup>1</sup> Das MIKA ist die zuständige kantonale Behörde gemäss Art. 7 Abs. 1 lit. d des Bundesgesetzes[^9], soweit nicht ausdrücklich etwas anderes bestimmt ist.
+<sup>1</sup> Das MIKA ist die zuständige kantonale Behörde gemäss Art. 7 Abs. 1 lit. d des Bundesgesetzes[^8], soweit nicht ausdrücklich etwas anderes bestimmt ist.
 
 ###### § 9 Rechtsschutz \*
 
@@ -107,16 +107,7 @@ beschliesst:
 
 <sup>4</sup> Gegen Verwaltungssanktionen bei Verstössen gegen Mindestlohnbestimmungen eines Normalarbeitsvertrags gemäss Artikel 360a OR kann in Abweichung von Absatz 3 schriftlich Beschwerde beim Departement Volkswirtschaft und Inneres und anschliessend beim Verwaltungsgericht erhoben werden. \*
 
-###### § 9a \* Kontrollkosten, Gebühren und Auslagen \*
-
-<sup>1</sup> Für Handlungen der TPK oder des MIKA im Zusammenhang mit der Überprüfung eines Arbeitgebers beziehungsweise eines Betriebs oder einer Person werden unabhängig von einem allfälligen Strafverfahren folgende Gebühren und Auslagen bei der kontrollierten Arbeitgeberin oder beim kontrollierten Arbeitgeber, beim kontrollierten Betrieb oder bei der kontrollierten Person erhoben, wenn bei ihm oder ihr ein Verstoss gegen die Vorschriften des Bundesgesetzes festgestellt wird: \*
-
-- a) Pro Viertelstunde Zeitaufwand wird eine Gebühr von Fr. 30.– berechnet. Die Dauer des Fahrweges ist zum Zeitaufwand zu zählen und damit für die Gebühr massgebend.
-- b) \* Auslagen wie insbesondere Fahrtkosten, Post-, Fax- und Telefontaxen, Übersetzungs- und Dolmetscherkosten sowie Inkassokosten werden gemäss Aufwand belastet.
-
-<sup>2</sup> Als Handlung im Zusammenhang mit der Überprüfung einer Arbeitgeberin oder eines Arbeitgebers, eines Betriebs oder einer Person gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die Vorschriften des Bundesgesetzes festzustellen oder zu belegen. \*
-
-<sup>3</sup> Das MIKA erhebt zusätzlich zu einer allfälligen Gebühr gemäss Absatz 1 je nach Zeitaufwand eine Gebühr für die Bearbeitung der Sanktionsverfahren gemäss Bundesgesetz. Diese beträgt für die Auferlegung eines Dienstleistungsverbots höchstens Fr. 600.– und für die Anordnung eines Arbeitsunterbruchs höchstens Fr. 900.–. Für die Auferlegung der dabei entstehenden Auslagen gilt Absatz 1 lit. b. \*
+###### § 9a \* … \*
 
 ###### § 10 Besonderes Kontrollorgan \*
 
@@ -218,6 +209,9 @@ Pfirter
 | 28.11.2012 | 01.01.2013 | § 11 | Titel geändert | 2012/7-40 |
 | 28.11.2012 | 01.01.2013 | Titel 3. | eingefügt | 2012/7-40 |
 | 28.11.2012 | 01.01.2013 | § 12 | Titel geändert | 2012/7-40 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8 Abs. 2 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 9a | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -227,6 +221,7 @@ Pfirter
 | Erlasstitel | 28.11.2012 | 01.01.2013 | geändert | 2012/7-40 |
 | Ingress | 17.06.2009 | 01.09.2009 | geändert | 2009 S. 172 |
 | Ingress | 28.11.2012 | 01.01.2013 | geändert | 2012/7-40 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | Titel 1. | 28.11.2012 | 01.01.2013 | eingefügt | 2012/7-40 |
 | § 1 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
 | § 1 | 28.11.2012 | 01.01.2013 | Titel geändert | 2012/7-40 |
@@ -250,6 +245,7 @@ Pfirter
 | § 8 Abs. 1 | 28.11.2012 | 01.01.2013 | geändert | 2012/7-40 |
 | § 8 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 8 Abs. 2 | 28.11.2012 | 01.01.2013 | geändert | 2012/7-40 |
+| § 8 Abs. 2 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 8 Abs. 3 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 8 Abs. 3 | 28.11.2012 | 01.01.2013 | aufgehoben | 2012/7-40 |
 | § 8 Abs. 4 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
@@ -270,6 +266,7 @@ Pfirter
 | § 9 Abs. 4 | 28.11.2012 | 01.01.2013 | eingefügt | 2012/7-40 |
 | § 9a | 15.06.2005 | 01.08.2005 | totalrevidiert | 2005 S. 290 |
 | § 9a | 28.11.2012 | 01.01.2013 | Titel geändert | 2012/7-40 |
+| § 9a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 9a Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 9a Abs. 1 | 28.11.2012 | 01.01.2013 | geändert | 2012/7-40 |
 | § 9a Abs. 1, lit. b) | 28.11.2012 | 01.01.2013 | geändert | 2012/7-40 |
@@ -289,9 +286,8 @@ Pfirter
 [^1]: SR 823.20
 [^2]: SR 220
 [^3]: SR 823.201
-[^4]: SAR 661.110
-[^5]: SAR 811.400
-[^6]: SR 221.215.311
-[^7]: SAR 165.170
-[^8]: SAR 165.171
-[^9]: SR 823.20
+[^4]: SAR 811.400
+[^5]: SR 221.215.311
+[^6]: SAR 165.170
+[^7]: SAR 165.171
+[^8]: SR 823.20
