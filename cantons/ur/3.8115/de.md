@@ -1,300 +1,195 @@
 ---
 jurisdiction: "UR"
 number: "3.8115"
-title: "VIDEOVERORDNUNG"
+title: "Videoverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/238933/de"
+version: "2024-07-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.8115/versions/436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18259"
-format: "pdf"
+format: "lexwork"
 ---
 
 3.8115
-VIDEOVERORDNUNG
-(vom 31. März 20101; Stand am 1. Januar 2011)
+
+Videoverordnung
+
+Vom 31.03.2010 (Stand 01.07.2024)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 33 des Polizeigesetzes vom 30. November 2008 (PolG) 2,
+
+gestützt auf Artikel 21a und 23b des Polizeigesetzes vom 30. November 2008 (PolG, RB 3.8111),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Diese Verordnung regelt:
 
-1 Diese Verordnung regelt:
+- a) den Einsatz von Bild- und Tonaufzeichnungen bei öffentlichen Veranstaltungen und Kundgebungen und
+- b) den Einsatz von Videogeräten ohne Ton, um öffentlich zugängliche Strassen, Plätze und Räume zu überwachen
+- c) \* den Einsatz der automatisierten Fahrzeugfahndung
 
-a) den Einsatz von Bild- und Tonaufzeichnungen bei öffentlichen Veranstaltungen und Kundgebungen; und
-b) den Einsatz von Videogeräten ohne Ton, um öffentlich zugängliche
-Strassen, Plätze und Räume zu überwachen.
-2 Sie gilt für die Kantonspolizei und für die Gemeindebehörden, die mit
+<sup>2</sup> Sie gilt für die Kantonspolizei und für die Gemeindebehörden, die mit Videogeräten öffentlich zugängliche Strassen, Plätze und Räume überwachen.
 
-Videogeräten öffentlich zugängliche Strassen, Plätze und Räume überwachen.
-3 Vorbehalten bleibt die besondere Gesetzgebung, namentlich die Strafpro-
+<sup>3</sup> Vorbehalten bleibt die besondere Gesetzgebung, namentlich die Strafprozessordnung.
 
-zessordnung3.
-2. Abschnitt:
+# 2 Bild- und Tonaufzeichnungen bei öffentlichen Veranstaltungen und Kundgebungen
 
-Bild- und Tonaufzeichnungen bei öffentlichen
-Veranstaltungen und Kundgebungen
+###### Artikel 2 Voraussetzungen
 
-Artikel 2
+<sup>1</sup> Bild- und Tonaufzeichnungen bei öffentlichen Veranstaltungen und Kundgebungen sind zulässig, wenn Anzeichen bestehen, dass es zu strafbaren Handlungen kommen könnte.
 
-Voraussetzungen
+<sup>2</sup> Das ist insbesondere der Fall, wenn:
 
-1 Bild- und Tonaufzeichnungen bei öffentlichen Veranstaltungen und Kund-
+- a) im Vorfeld einer Veranstaltung oder Kundgebung zu Gewalttätigkeiten aufgerufen wird
+- b) aufgrund der organisierenden Personen, der Teilnehmer oder Teilnehmerinnen, des Themas einer Veranstaltung oder Kundgebung oder des allgemeinen politischen Klimas mit spontanen Gewalttätigkeiten oder anderen Rechtsgutverletzungen zu rechnen ist
+- c) bei Sportveranstaltungen mit randalierendem Publikum gerechnet werden muss
 
-gebungen sind zulässig, wenn Anzeichen bestehen, dass es zu strafbaren
-Handlungen kommen könnte.
-2 Das ist insbesondere der Fall, wenn
+###### Artikel 3 Zuständigkeit
 
-a) im Vorfeld einer Veranstaltung oder Kundgebung zu Gewalttätigkeiten
-aufgerufen wird;
-AB vom 16. April 2010
-RB 3.8111
-3
-RB 3.9222
-1
-2
+<sup>1</sup> Der Polizeikommandant oder die Polizeikommandantin ist zuständig, bei öffentlichen Veranstaltungen und Kundgebungen Bild- und Tonaufzeichnungen anzuordnen. In dringenden Fällen kann der Pikettoffizier oder die Pikettoffizierin an seiner oder ihrer Stelle handeln.
 
-1
+# 3 Videoüberwachung
 
-3.8115
-b) aufgrund der organisierenden Personen, der Teilnehmer oder Teilnehmerinnen, des Themas einer Veranstaltung oder Kundgebung oder des
-allgemeinen politischen Klimas mit spontanen Gewalttätigkeiten oder
-anderen Rechtsgutverletzungen zu rechnen ist;
-c) bei Sportveranstaltungen mit randalierendem Publikum gerechnet
-werden muss.
-Artikel 3
+###### Artikel 4 Voraussetzungen
 
-Zuständigkeit
+<sup>1</sup> Öffentlich zugängliche Strassen, Plätze und Räume dürfen mit Videokameras ohne Ton überwacht werden, wenn diese Massnahme geeignet und notwendig erscheint, um die öffentliche Ruhe, Ordnung und Sicherheit zu gewährleisten, und wenn sie in einem angemessenen Verhältnis zum angestrebten Ziel steht.
 
-Der Polizeikommandant oder die Polizeikommandantin ist zuständig, bei
-öffentlichen Veranstaltungen und Kundgebungen Bild- und Tonaufzeichnungen anzuordnen. In dringenden Fällen kann der Pikettoffizier oder die
-Pikettoffizierin an seiner oder ihrer Stelle handeln.
-3. Abschnitt:
+###### Artikel 5 Zuständigkeit
 
-Videoüberwachung
+<sup>1</sup> Die Vorsteherin oder der Vorsteher der zuständigen Direktion[^1] kann die Videoüberwachung verfügen, wenn die Voraussetzungen dazu erfüllt sind.
 
-Artikel 4
+<sup>2</sup> In gleicher Weise kann der Gemeinderat die Videoüberwachung auf dem Gemeindegebiet verfügen. Er koordiniert sie vorgängig mit der Kantonspolizei.
 
-Voraussetzungen
+<sup>3</sup> Die beauftragte Person für Datenschutz führt ein öffentliches Register über alle Videoüberwachungen, in das jede Person Einsicht nehmen kann.
 
-Öffentlich zugängliche Strassen, Plätze und Räume dürfen mit Videokameras ohne Ton überwacht werden, wenn diese Massnahme geeignet und
-notwendig erscheint, um die öffentliche Ruhe, Ordnung und Sicherheit zu
-gewährleisten, und wenn sie in einem angemessenen Verhältnis zum
-angestrebten Ziel steht.
-Artikel 5
+<sup>4</sup> Die verfügende Behörde meldet der mit dem Datenschutz beauftragten Person unverzüglich die rechtskräftig verfügte Videoüberwachung.
 
-Zuständigkeit
+###### Artikel 6 Anordnung
 
-1 Die Vorsteherin oder der Vorsteher der zuständigen Direktion 4 kann die
+<sup>1</sup> Die Videoüberwachung ist mit einer schriftlichen Verfügung anzuordnen. Diese nennt:
 
-Videoüberwachung verfügen, wenn die Voraussetzungen dazu erfüllt sind.
-2 In gleicher Weise kann der Gemeinderat die Videoüberwachung auf dem
+- a) den Zweck der Überwachung
+- b) das überwachte Gebiet
+- c) die Dauer und Art der Überwachung
+- d) das Rechtsmittel, das gegen die Verfügung ergriffen werden kann
 
-Gemeindegebiet verfügen. Er koordiniert sie vorgängig mit der Kantonspolizei.
+<sup>2</sup> Die Verfügung ist im Amtsblatt des Kantons Uri zu veröffentlichen, bevor die Videoüberwachung durchgeführt wird.
 
-3 Die beauftragte Person für Datenschutz führt ein öffentliches Register über
+###### Artikel 7 Rechtsmittel
 
-alle Videoüberwachungen, in das jede Person Einsicht nehmen kann.
+<sup>1</sup> Verfügungen, die eine Videoüberwachung anordnen, sind anfechtbar. Die Beschwerdefrist läuft ab der Veröffentlichung der Verfügung im Amtsblatt. Die Beschwerde hat keine aufschiebende Wirkung.
 
-4 Die verfügende Behörde meldet der mit dem Datenschutz beauftragten
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Person unverzüglich die rechtskräftig verfügte Videoüberwachung.
+###### Artikel 8 Hinweis vor Ort
 
-4
+<sup>1</sup> Am überwachten Ort ist gut sichtbar auf die Videoüberwachung hinzuweisen. Die Stelle, die die Überwachung angeordnet hat, ist zu bezeichnen.
 
-2
+###### Artikel 9 Einstellung der Videokameras
 
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
+<sup>1</sup> Videokameras sind so auf- und einzustellen, dass nur jene Orte erfasst werden, die nach Artikel 6 überwacht werden sollen.
 
-3.8115
-Artikel 6
+<sup>2</sup> Sie sind nur zu jenen Zeiten zu betreiben, die nötig sind, um das Ziel der Überwachung zu erreichen.
 
-Anordnung
+# 3a Automatisierte Fahrzeugfahndung \*
 
-1 Die Videoüberwachung ist mit einer schriftlichen Verfügung anzuordnen.
+###### Artikel 9a \* Anordnung, Protokollierung und Überprüfung
 
-Diese nennt:
-a) den Zweck der Überwachung;
-b) das überwachte Gebiet;
-c) die Dauer und Art der Überwachung;
-d) das Rechtsmittel, das gegen die Verfügung ergriffen werden kann.
+<sup>1</sup> Zur Anordnung der automatisierten Fahrzeugfahndung sind befugt:
 
-2 Die Verfügung ist im Amtsblatt des Kantons Uri zu veröffentlichen, bevor
+- a) Die Polizeikommandantin oder der Polizeikommandant bei stationären Überwachungen
+- b) Das Kommandopikett bei mobilen und semi-stationären Überwachungen
 
-die Videoüberwachung durchgeführt wird.
-Artikel 7
+<sup>2</sup> Die Anordnung von mobilen und semi-stationären Überwachungen ist auf höchstens zwei Tage begrenzt.
 
-Rechtsmittel
+<sup>3</sup> Die Einsätze der automatisierten Fahrzeugfahndung sind nach Ort, Zeit und Dauer, Zweck und Art des Einsatzes, Umfang des Abgleichs mit Dateien und deren wesentlichen Ergebnisse zu protokollieren.
 
-1 Verfügungen, die eine Videoüberwachung anordnen, sind anfechtbar. Die
+<sup>4</sup> Die Polizeikommandantin oder der Polizeikommandant überprüft periodisch die Verhältnismässigkeit von stationären Überwachungen.
 
-Beschwerdefrist läuft ab der Veröffentlichung der Verfügung im Amtsblatt.
-Die Beschwerde hat keine aufschiebende Wirkung.
-2 Im Übrigen richtet sich das Verfahren nach der Verordnung über die
+# 4 Gemeinsame Bestimmungen
 
-Verwaltungsrechtspflege5.
-Artikel 8
+###### Artikel 10 Begriffe
 
-Hinweis vor Ort
+<sup>1</sup> In dieser Verordnung bedeuten:
 
-Am überwachten Ort ist gut sichtbar auf die Videoüberwachung hinzuweisen. Die Stelle, die die Überwachung angeordnet hat, ist zu bezeichnen.
-Artikel 9
+- a) Auswertung: Die Bild- und Tonaufzeichnungen werden abgespielt und eingesehen
+- b) Bearbeitung: Jeder weitere Umgang mit den Bild- und Tonaufzeichnungen, wie Umarbeitung, Verwendung, Bekanntgabe, Weitergabe, Archivierung oder Vernichtung
 
-Einstellung der Videokameras
+###### Artikel 11 Auswertung
 
-1 Videokameras sind so auf- und einzustellen, dass nur jene Orte erfasst
+<sup>1</sup> Die Bild-, Ton- und Videoaufzeichnungen sind nur dann auszuwerten, wenn strafbare Handlungen vorgefallen sind oder solche angezeigt werden.
 
-werden, die nach Artikel 6 überwacht werden sollen.
+<sup>2</sup> Die Auswertung der Aufzeichnungen ist der Kantonspolizei vorbehalten.
 
-2 Sie sind nur zu jenen Zeiten zu betreiben, die nötig sind, um das Ziel der
+###### Artikel 12 Bearbeitung
 
-Überwachung zu erreichen.
-4. Abschnitt:
+<sup>1</sup> Die Kantonspolizei ist befugt, Bild-, Ton- und Videoaufzeichnungen zu bearbeiten, um:
 
-Gemeinsame Bestimmungen
+- a) die strafbaren Handlungen zu dokumentieren
+- b) den Täter oder die Täterin zu ermitteln
 
-Artikel 10
+<sup>2</sup> Bild- und Tonaufzeichnungen, die bei öffentlichen Veranstaltungen und Kundgebungen gemacht worden sind, dürfen zudem bearbeitet werden, um den Polizeieinsatz im Hinblick auf mögliche Straf- oder Disziplinarverfahren sowie Schadenersatz- und Genugtuungsforderungen gegen die Polizei festzuhalten.
 
-Begriffe
+<sup>3</sup> Werden die Bild-, Ton- und Videoaufzeichnungen weitergegeben, sind Personendaten unbeteiligter Dritter zu anonymisieren.
 
-In dieser Verordnung bedeuten:
-a) Auswertung: Die Bild- und Tonaufzeichnungen werden abgespielt und
-eingesehen.
+###### Artikel 13 Vernichtung
 
-5
+<sup>1</sup> Bild-, Ton- und Videoaufzeichnungen sind von der sie anordnenden Behörde zu vernichten, sobald der Grund für die Aufzeichnung weggefallen ist, spätestens aber 90 Tage seit der Aufzeichnung.
 
-RB 2.2345
+<sup>2</sup> Grundsätzlich ist jene Stelle verpflichtet, die Aufzeichnung zu vernichten, die sie angeordnet hat. Aufzeichnungen, die ausgewertet oder bearbeitet worden sind, sind von der Kantonspolizei zu vernichten. Über die Vernichtung ist ein Protokoll zu führen.
 
-3
+<sup>3</sup> Aufzeichnungen, die in einem Rechtsverfahren als Beweismittel aufbewahrt werden, sind spätestens zu vernichten, wenn das Verfahren rechtskräftig abgeschlossen oder die massgeblichen Verjährungsfristen abgelaufen sind.
 
-3.8115
-b) Bearbeitung: Jeder weitere Umgang mit den Bild- und Tonaufzeichnungen, wie Umarbeitung, Verwendung, Bekanntgabe, Weitergabe,
-Archivierung oder Vernichtung.
-Artikel 11
+<sup>4</sup> Es dürfen keine Kopien der Aufzeichnungen angelegt werden.
 
-Auswertung
+###### Artikel 14 Datensicherheit und Datenschutz
 
-1 Die Bild-, Ton- und Videoaufzeichnungen sind nur dann auszuwerten,
+<sup>1</sup> Der Polizeikommandant oder die Polizeikommandantin bezeichnet die Personen, die berechtigt sind, Bild-, Ton- und Videoaufzeichnungen im Sinne dieser Verordnung auszuwerten und zu bearbeiten.
 
-wenn strafbare Handlungen vorgefallen sind oder solche angezeigt werden.
-2 Die Auswertung der Aufzeichnungen ist der Kantonspolizei vorbehalten.
+<sup>2</sup> Die Aufzeichnungen sind durch technische und organisatorische Massnahmen vor dem Zugriff unbefugter Personen zu schützen.
 
-Artikel 12
+<sup>3</sup> Zugang zu den Aufzeichnungsgeräten haben nur die nach Absatz 1 bezeichneten Personen und das technische Wartungspersonal, um die technischen Geräte zu unterhalten.
 
-Bearbeitung
+<sup>4</sup> Im Übrigen gelten die Vorschriften des Gesetzes über den Schutz von Personendaten (RB 2.2511).
 
-1 Die Kantonspolizei ist befugt, Bild-, Ton- und Videoaufzeichnungen zu
+# 5 Finanzierung
 
-bearbeiten, um:
-a) die strafbaren Handlungen zu dokumentieren;
-b) den Täter oder die Täterin zu ermitteln.
+###### Artikel 15 Kosten
 
-2 Bild- und Tonaufzeichnungen, die bei öffentlichen Veranstaltungen und
+<sup>1</sup> Wer Bild-, Ton- oder Videoaufzeichnungen anordnet, trägt die damit verbundenen Kosten.
 
-Kundgebungen gemacht worden sind, dürfen zudem bearbeitet werden, um
-den Polizeieinsatz im Hinblick auf mögliche Straf- oder Disziplinarverfahren
-sowie Schadenersatz- und Genugtuungsforderungen gegen die Polizei festzuhalten.
-3 Werden die Bild-, Ton- und Videoaufzeichnungen weitergegeben, sind
+<sup>2</sup> Die Kosten für die Auswertung und Bearbeitung der Bildaufzeichnungen trägt der Kanton.
 
-Personendaten unbeteiligter Dritter zu anonymisieren.
-Artikel 13
+# 6 Schlussbestimmungen
 
-Vernichtung
+###### Artikel 16 Inkrafttreten
 
-1 Bild-, Ton- und Videoaufzeichnungen sind von der sie anordnenden
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-Behörde zu vernichten, sobald der Grund für die Aufzeichnung weggefallen
-ist, spätestens aber 90 Tage seit der Aufzeichnung.
-2 Grundsätzlich ist jene Stelle verpflichtet, die Aufzeichnung zu vernichten,
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^2].
 
-die sie angeordnet hat. Aufzeichnungen, die ausgewertet oder bearbeitet
-worden sind, sind von der Kantonspolizei zu vernichten. Über die Vernichtung ist ein Protokoll zu führen.
-3 Aufzeichnungen, die in einem Rechtsverfahren als Beweismittel aufbe-
+AB 16.04.2010
 
-wahrt werden, sind spätestens zu vernichten, wenn das Verfahren rechtskräftig abgeschlossen oder die massgeblichen Verjährungsfristen abgelaufen sind.
-4 Es dürfen keine Kopien der Aufzeichnungen angelegt werden.
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 31.03.2010 | 01.01.2011 | Erlass | Erstfassung | AB 16.04.2010 |
+| 03.03.2024 | 01.07.2024 | Artikel 1 Abs. 1, c) | eingefügt | AB 13.10.2023 |
+| 03.03.2024 | 01.07.2024 | Titel 3a | eingefügt | AB 13.10.2023 |
+| 03.03.2024 | 01.07.2024 | Artikel 9a | eingefügt | AB 13.10.2023 |
 
-3.8115
-Artikel 14
+# Änderungstabelle - Nach Artikel
 
-Datensicherheit und Datenschutz
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.03.2010 | 01.01.2011 | Erstfassung | AB 16.04.2010 |
+| Artikel 1 Abs. 1, c) | 03.03.2024 | 01.07.2024 | eingefügt | AB 13.10.2023 |
+| Titel 3a | 03.03.2024 | 01.07.2024 | eingefügt | AB 13.10.2023 |
+| Artikel 9a | 03.03.2024 | 01.07.2024 | eingefügt | AB 13.10.2023 |
 
-1 Der Polizeikommandant oder die Polizeikommandantin bezeichnet die
-
-Personen, die berechtigt sind, Bild-, Ton- und Videoaufzeichnungen im
-Sinne dieser Verordnung auszuwerten und zu bearbeiten.
-
-2 Die Aufzeichnungen sind durch technische und organisatorische Mass-
-
-nahmen vor dem Zugriff unbefugter Personen zu schützen.
-
-3 Zugang zu den Aufzeichnungsgeräten haben nur die nach Absatz 1
-
-bezeichneten Personen und das technische Wartungspersonal, um die
-technischen Geräte zu unterhalten.
-4 Im Übrigen gelten die Vorschriften des Gesetzes über den Schutz von
-
-Personendaten6.
-5. Abschnitt:
-
-Finanzierung
-
-Artikel 15
-
-Kosten
-
-1 Wer Bild-, Ton- oder Videoaufzeichnungen anordnet, trägt die damit
-
-verbundenen Kosten.
-
-2 Die Kosten für die Auswertung und Bearbeitung der Bildaufzeichnungen
-
-trägt der Kanton.
-6. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 16
-
-Inkrafttreten
-
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt7.
-
-Im Namen des Landrats
-Der Präsident: Paul Jans
-Der Kanzleidirektor: Dr. Peter Huber
-
-RB 2.2511
-Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2011 (AB vom 12. November
-2010).
-6
-7
-
-5
-
-3.8115
-Änderungen
-Datum Erlass /
-Änderung
-1. Januar 2011
-
-6
-
-Amtsblatt des Kantons
-Uri
-AB vom 16.04.2010, Seite
-524
-
-Geänderte Artikel
-
-Inkrafttreten /
-Stand ab
-1. Januar 2011
+[^1]: Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2011 (AB vom 12. November 2010).
