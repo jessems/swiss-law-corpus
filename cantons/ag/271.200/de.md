@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.200"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/3290/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/3449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1397"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz, VRPG)
 
-Vom 04.12.2007 (Stand 01.05.2017)
+Vom 04.12.2007 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -69,9 +69,11 @@ beschliesst:
 
 ###### § 6 Verzinsung
 
-<sup>1</sup> Auf fälligen öffentlich-rechtlichen Forderungen ist ein Verzugszins von 5 % pro Jahr zu bezahlen.
+<sup>1</sup> Auf fälligen öffentlich-rechtlichen Forderungen ist ein Verzugszins zu bezahlen. Der Regierungsrat legt den Verzugszins jährlich neu durch Verordnung fest. \*
 
 <sup>2</sup> In Härtefällen kann auf den Verzugszins ganz oder teilweise verzichtet werden.
+
+<sup>3</sup> Verzugszinsen sind nicht zu erheben, wenn sie die Kosten des Bezugs nicht decken würden oder wenn die Bezugsbemühungen von vornherein aussichtslos erscheinen. \*
 
 # 3. Verfahrensvorschriften
 
@@ -109,7 +111,7 @@ beschliesst:
 
 <sup>3</sup> Amts- und Rechtshilfe sind ausnahmsweise nicht zu leisten, wenn die Erfüllung der eigenen Aufgaben dadurch erheblich gefährdet ist, wenn eine andere Behörde die Amtshilfe erheblich einfacher leisten könnte oder wenn rechtliche Gründe dagegen sprechen.
 
-<sup>4</sup> Die ersuchte Behörde leistet Amts- und Rechtshilfe gebührenfrei. Auf den Ersatz der Auslagen kann sie bei Geringfügigkeit verzichten.
+<sup>4</sup> Die ersuchte Behörde leistet unentgeltlich Amts- und Rechtshilfe. \*
 
 ###### § 11 Offizialmaxime, Verfahrenseinleitung
 
@@ -289,7 +291,7 @@ beschliesst:
 
 ###### § 30 b) Kostenvorschuss
 
-<sup>1</sup> Die instruierende Behörde kann in Beschwerdeverfahren unter Ansetzung einer angemessenen Frist einen Anteil der mutmasslichen Verfahrenskosten als Kostenvorschuss erheben.
+<sup>1</sup> Die instruierende Behörde kann in Beschwerdeverfahren unter Ansetzung einer angemessenen Frist einen die mutmasslichen Verfahrenskosten bis zur Hälfte deckenden, maximal Fr. 10'000.– betragenden Kostenvorschuss erheben. \*
 
 <sup>2</sup> Bezahlt die Partei den Kostenvorschuss nicht innert Frist, setzt ihr die instruierende Behörde eine letzte Frist von 10 Tagen mit der Androhung, dass auf das Begehren nicht eingetreten wird.
 
@@ -702,7 +704,7 @@ beschliesst:
 
 ###### § 82 Kosten
 
-<sup>1</sup> Die Kosten (Gebühren und Auslagen) einer Vollstreckung sind von der pflichtigen Person zu bezahlen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Bei der Ersatzvornahme kann die Vollstreckungsbehörde von der pflichtigen Person einen Kostenvorschuss in der Höhe der mutmasslichen Vollstreckungskosten erheben.
 
@@ -778,6 +780,11 @@ i.V. Ommerli
 | 20.09.2016 | 01.05.2017 | § 5 Abs. 2<sup>bis</sup> | eingefügt | 2017/4-04 |
 | 20.09.2016 | 01.05.2017 | § 40 Abs. 1<sup>bis</sup> | eingefügt | 2017/4-04 |
 | 25.10.2016 | 01.04.2017 | § 7 Abs. 3 | geändert | 2017/3-01 |
+| 19.09.2023 | 01.07.2024 | § 6 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 6 Abs. 3 | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 10 Abs. 4 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 30 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 82 Abs. 1 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -786,8 +793,11 @@ i.V. Ommerli
 | Erlass | 04.12.2007 | 01.01.2009 | Erstfassung | 2008 S. 329 |
 | § 5 Abs. 2 | 20.09.2016 | 01.05.2017 | geändert | 2017/4-04 |
 | § 5 Abs. 2<sup>bis</sup> | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 6 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 6 Abs. 3 | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 7 Abs. 3 | 25.10.2016 | 01.04.2017 | geändert | 2017/3-01 |
 | § 8 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
+| § 10 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 13 Abs. 2, lit. b) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 14 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 14 Abs. 3, lit. a) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
@@ -798,6 +808,7 @@ i.V. Ommerli
 | § 14 Abs. 3, lit. d) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 24 Abs. 4 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 26 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 30 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 34 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
 | § 34 Abs. 2<sup>bis</sup> | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 34 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
@@ -817,6 +828,7 @@ i.V. Ommerli
 | § 63 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 64 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 79 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 82 Abs. 1 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 
 [^1]: SAR 221.200
 [^2]: SR 830.1
