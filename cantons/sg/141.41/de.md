@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233500/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/248133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Delegationsverordnung*
-vom 4. Januar 2011 (Stand 1. Januar 2024)
+vom 4. Januar 2011 (Stand 1. Juli 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -479,8 +479,8 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
-2019-047
 2019-048
+2019-047
 2020-017
 2020-028
 2020-054
@@ -625,8 +625,10 @@ Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
+Anhang 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -639,6 +641,7 @@ nGS-Fundstelle
 2021-077
 2022-005
 2022-081
+2024-048
 
 Erlassdatum
 11.05.2021
@@ -646,6 +649,7 @@ Erlassdatum
 28.09.2021
 18.01.2022
 20.12.2022
+19.11.2024
 
 Vollzugsbeginn
 01.06.2021
@@ -653,6 +657,7 @@ Vollzugsbeginn
 01.10.2021
 20.01.2022
 01.01.2023
+01.07.2024
 
 Änderungstyp
 Grunderlass
@@ -686,15 +691,14 @@ Artikeltitel geändert
 geändert
 eingefügt
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-042
 2015-041
+2015-042
 2015-019
 2015-020
 2016-001
@@ -812,9 +816,7 @@ Art. 6
 05.12.2017
 05.12.2017
 05.12.2017
-05.12.2017
 
-01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -822,7 +824,6 @@ Art. 6
 Art. 6, Abs. 1
 Art. 6a
 Anhang 2
-Anhang 3
 
 6
 
@@ -832,10 +833,10 @@ Anhang 3
 2018-001
 2018-001
 2018-001
-2018-001
 
 141.41
 Erlassdatum
+05.12.2017
 05.12.2017
 05.12.2017
 05.12.2017
@@ -879,6 +880,7 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2018
 01.07.2018
 01.01.2019
 01.01.2019
@@ -910,6 +912,7 @@ Vollzugsbeginn
 01.10.2021
 
 Bestimmung
+Anhang 3
 Anhang 3
 Anhang 4
 Anhang 5
@@ -953,7 +956,6 @@ Anhang 6
 18.01.2022
 28.06.2022
 22.11.2022
-13.12.2022
 
 01.08.2021
 01.10.2021
@@ -962,7 +964,6 @@ Anhang 6
 20.01.2022
 01.09.2022
 01.12.2022
-01.03.2023
 
 Anhang 5
 Anhang 8
@@ -971,9 +972,9 @@ Anhang 3
 Anhang 8
 Anhang 2
 Anhang 3
-Anhang 3
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1016,10 +1017,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 2018-017
+2018-001
 2018-001
 2018-001
 2018-001
@@ -1030,8 +1031,8 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-047
 2019-048
+2019-047
 2019-089
 2019-102
 2020-004
@@ -1061,12 +1062,12 @@ nGS-Fundstelle
 2022-005
 2022-041
 2022-059
-2022-075
 
 7
 
 141.41
 Erlassdatum
+13.12.2022
 20.12.2022
 25.04.2023
 25.04.2023
@@ -1078,10 +1079,12 @@ Erlassdatum
 21.11.2023
 21.11.2023
 21.11.2023
+19.11.2024
 
 8
 
 Vollzugsbeginn
+01.03.2023
 01.01.2023
 01.06.2023
 01.06.2023
@@ -1093,8 +1096,10 @@ Vollzugsbeginn
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
 
 Bestimmung
+Anhang 3
 Anhang 8
 Art. 5, Abs. 1
 Art. 5, Abs. 1, a)
@@ -1106,12 +1111,15 @@ Anhang 4
 Anhang 5
 Anhang 6
 Anhang 7
+Anhang 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1121,6 +1129,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2022-075
 2022-081
 2023-031
 2023-031
@@ -1132,6 +1141,7 @@ nGS-Fundstelle
 2023-072
 2023-072
 2023-072
+2024-048
 
 141.41
 Anhang
@@ -9601,31 +9611,34 @@ Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
 des Staatsverwaltungsgesetzes vom 16. Juni 19941
 Gesundheitsdepartement (GD)
-Angelegenheit
 Nr.
 
 Zuständige
 Dienststelle
 
-Umschreibung
-
-Grundlage
+Angelegenheit
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 GD.A.01
 
 Gesundheitsdepartement
 
 Anordnung einer
-Art. 34 Abs. 2
 Obduktion trotz
-des GesundheitsEinspruch, wenn
-gesetzes
+Einspruch, wenn
 Verdacht auf eine
-übertragbare Krankheit besteht
+übertragbare
+Krankheit besteht
+
+Art. 34 Abs. 2
+des Gesundheitsgesetzes
 
 Kantonsärztin
 oder Kantonsarzt
@@ -9858,11 +9871,12 @@ Nr.
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
-Angelegenheit
 Zuständige
 Dienststelle
 
 Nr.
+
+Angelegenheit
 
 Ermächtigte
 Mitarbeiterinnen
@@ -9936,15 +9950,19 @@ Verweis oder Busse
 sowie von anderweitigen Massnahmen gegenüber
 Personen, die
 selbständig einen
-Beruf der Gesundheitspflege ausüben
+Beruf der
+Gesundheitspflege
+ausüben
 
-Art. 19 und Art. 17 Leiterin oder Leiter
-Abs. 2 des eidgeRechtsdienst
-nössischen
+Art. 19 und Art. 17
+Abs. 2 des eidgenössischen
 Gesundheitsberufegesetzes sowie
 Art. 46 Abs. 3
 des Gesundheits­
 gesetzes
+
+Leiterin oder Leiter
+Rechtsdienst
 
 GD.A.187
 
@@ -9959,6 +9977,10 @@ Verordnung über
 das öffentliche
 Beschaffungswesen
 
+Generalsekretärin
+oder General­
+sekretär
+
 5
 6
 7
@@ -9967,16 +9989,14 @@ Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 Geändert durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
-Generalsekretärin
-oder General­
-sekretär
-
 141.41
-Angelegenheit
+
 Nr.
 
 Zuständige
 Dienststelle
+
+Angelegenheit
 
 Ermächtigte
 Mitarbeiterinnen
@@ -10037,10 +10057,11 @@ Psychotherapeuten
 
 Art. 22 des
 eidgenössischen
-Psychologieberufegesetzes und Art. 37
-der Verordnung
-über die Ausübung
-von Berufen der
+Psychologieberufegesetzes und
+Art. 37 der
+Verordnung über
+die Ausübung von
+Berufen der
 Gesundheitspflege
 
 Leiterin oder Leiter
@@ -10057,7 +10078,9 @@ Erteilung von
 Berufsausübungs­
 bewilligungen für
 Personen, die einen
-Beruf der Gesundheitspflege ausüben
+Beruf der
+Gesund-heitspflege
+ausüben
 
 Art. 11 des
 eidgenössischen
@@ -10097,14 +10120,17 @@ GD.A.19 8
 
 8	Geändert durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
 über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
-9	Eingefügt durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen Berufe vom 11. Mai 2021, nGS 2021-042 (sGS 312.0).
+9	Eingefügt durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen
+Berufe vom 11. Mai 2021, nGS 2021-042 (sGS 312.0).
 
 141.41
-Angelegenheit
+
 Nr.
 
 Zuständige
 Dienststelle
+
+Angelegenheit
 
 Ermächtigte
 Mitarbeiterinnen
@@ -10172,9 +10198,8 @@ obligatorischen
 Krankenpflege­
 versicherung
 
-Art. 36 des
-Bundesgesetzes
-über die Krankenversicherung
+Art. 36 des Bundesgesetzes über die
+Krankenversicherung
 
 Leiterin oder Leiter
 sowie juristische
@@ -10194,12 +10219,10 @@ obligatorischen
 Krankenpflege­
 versicherung
 
-Art. 38 des
-Bundesgesetzes
-über die Krankenversicherung
-
-Leiterin oder Leiter
+Art. 38 des Bundes- Leiterin oder Leiter
+gesetzes über die
 Rechtsdienst
+Krankenversicherung
 
 10 Eingefügt durch XXIII. Nachtrag vom 20. Dezember 2022, nGS 2022-081.
 11	Aufgehoben durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
@@ -10210,11 +10233,13 @@ Geändert durch Abschnitt II des Nachtrags zur VV zu den eidg Covid-19-Verordnun
 über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
 
 141.41
-Angelegenheit
+
+Nr.
+
 Zuständige
 Dienststelle
 
-Nr.
+Angelegenheit
 
 Ermächtigte
 Mitarbeiterinnen
@@ -10224,7 +10249,93 @@ Umschreibung
 
 Grundlage
 
-GD.B.01.0114 Amt für
+GD.A.2714
+
+Gesundheitsdepartement
+
+Anerkennen von
+Beitragsberechtigung und Gewähren
+von Beiträgen
+zur Förderung
+der Ausbildung im
+Bereich der Pflege
+
+Einführungsgesetz
+über die Förderung
+der Ausbildung im
+Bereich der Pflege
+
+Leiterin oder Leiter
+sowie Fachmit­
+arbeiterinnen und
+Fachmitarbeiter
+des Dienstes für
+Pflege und Ent­wicklung
+
+GD.A.2814
+
+Gesundheitsdepartement
+
+Rückforderung
+von Beiträgen
+
+Einführungsgesetz
+über die Förderung
+der Ausbildung im
+Bereich der Pflege
+
+Leiterin oder Leiter
+sowie Fachmit­
+arbeiterinnen und
+Fachmitarbeiter
+des Dienstes für
+Pflege und
+Entwicklung
+
+GD.A.2914
+
+Gesundheitsdepartement
+
+Festlegen der
+Mindestanzahl
+Ausbildungswochen
+und Verfügen
+der Ersatzabgabe
+bei Nichterfüllen
+der Ausbildungsverpflichtung
+
+Einführungsgesetz
+über die Förderung
+der Ausbildung im
+Bereich der Pflege
+
+Leiterin oder Leiter
+sowie Fachmit­
+arbeiterinnen und
+Fachmitarbeiter
+des Dienstes für
+Pflege und
+Entwicklung
+
+14	Eingefügt durch Abschnitt II der V zum EG zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege 19. November 2024, nGS 2024-048 (sGS 312.21).
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+GD.B.01.011
+
+Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -10241,9 +10352,8 @@ Amtliche
 Tierärztin
 oder amtlicher
 Tierarzt sowie
-amtliche
-Fachassistentin
-oder amtlicher
+amtliche Fachassistentin oder
+amtlicher
 Fachassistent
 
 GD.B.01.02
@@ -10265,7 +10375,9 @@ Kantonschemikerin
 oder
 Kantonschemiker
 
-GD.B.01.0314 Amt für
+GD.B.01.031
+
+Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -10286,7 +10398,9 @@ leitende Mitar­
 beitende des
 kantonalen Labors
 
-GD.B.01.0414 Amt für
+GD.B.01.041
+
+Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -10308,6 +10422,10 @@ inspektor
 
 GD.B.01.05
 
+Amt für
+Verbraucherschutz und
+Veterinärwesen
+
 Vollzug
 eidgenössische
 Chemikaliengesetzgebung
@@ -10324,20 +10442,19 @@ oder Kantonschemiker und
 Chemikalieninspektorin
 oder Chemikalieninspektor
 
-14
+Nr.
 
-Amt für
-Verbraucherschutz und
-Veterinärwesen
+1
 
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
-Angelegenheit
-Nr.
-
 Zuständige
 Dienststelle
+
+Nr.
+
+Angelegenheit
 
 Ermächtigte
 Mitarbeiterinnen
@@ -10347,7 +10464,9 @@ Umschreibung
 
 Grundlage
 
-GD.B.01.0615 Amt für
+GD.B.01.06 2
+
+Amt für
 Verbraucherschutz und
 Veterinär­­wesen
 
@@ -10369,7 +10488,9 @@ amtlicher Fachexperte sowie
 amtliche Fachassistentin oder
 amtlicher Fachassistent
 
-GD.B.01.0715 Amt für
+GD.B.01.07 2
+
+Amt für
 Verbraucherschutz und
 Veterinär­wesen
 
@@ -10390,7 +10511,9 @@ Fachassistentin
 oder amtlicher
 Fachassistent
 
-GD.B.01.0815 Amt für
+GD.B.01.08 2
+
+Amt für
 Verbraucherschutz und
 Veterinär­wesen
 
@@ -10409,7 +10532,9 @@ Fachassistentin
 oder amtlicher
 Fachassistent
 
-GD.B.01.0915 Amt für
+GD.B.01.09 2
+
+Amt für
 Verbraucherschutz und
 Veterinär-­
 wesen
@@ -10431,8 +10556,9 @@ des Bundesgesetzes
 und Gebrauchs­
 gegenstände
 
-Amtliche Tierärztin
-oder amtlicher Tierarzt sowie amtliche
+Amtliche
+Tierärztin oder
+amtlicher Tierarzt sowie amtliche
 Fachexpertin
 oder amtlicher
 Fachexperte sowie
@@ -10441,24 +10567,28 @@ amtlicher Fachassistent: Tierschutz, Tierseuchen,
 Tierarzneimittel
 und Lebensmittel
 
-15
+2
 
 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
-Angelegenheit
+
 Nr.
+
+GD.B.01.10 3
+
+Angelegenheit
 
 Zuständige
 Dienststelle
 
-GD.B.01.1016 Amt für
-Verbraucherschutz und
-Veterinärwesen
-
 Umschreibung
 
 Grundlage
+
+Amt für
+Verbraucherschutz und
+Veterinärwesen
 
 Verfügung
 betreffend
@@ -10480,5 +10610,5 @@ sowie Fachbearbeiterin oder Fach­bearbeiter der Abteilung Tierschutz
 und auffällige
 Hunde
 
-16	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
+3	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
 2019-089.
