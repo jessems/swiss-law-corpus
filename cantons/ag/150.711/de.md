@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.711"
 title: "Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.711/versions/2631/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.711/versions/3483/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/934"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Information der Öffentlichkeit, den Datensch
 
 (VIDAG)
 
-Vom 26.09.2007 (Stand 01.08.2018)
+Vom 26.09.2007 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -256,11 +256,11 @@ beschliesst:
 
 <sup>4</sup> Hatte die beauftragte Person für Öffentlichkeit und Datenschutz die Möglichkeit zur Erhebung der Beschwerde, erlässt sie weder Empfehlungen noch Verfügungen in der gleichen Sache, sofern nicht Wiedererwägungsgründe gemäss § 39 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^3] vorliegen. \*
 
-###### § 22 Gebühren; aufwändiges Verfahren
+###### § 22 Gebühren \*
 
-<sup>1</sup> Die Höhe der gemäss § 40 Abs. 2 IDAG von den öffentlichen Organen zu beziehenden Gebühren bemisst sich nach den Ansätzen der Verordnung über die Kanzleigebühren vom 14. Oktober 1991[^4].
+<sup>1</sup> Die Höhe der gemäss § 40 Abs. 2 IDAG von den öffentlichen Organen zu beziehenden Gebühren bemisst sich nach § 5 der Gebührenverordnung (GebührV) vom 13. März 2024[^4]. \*
 
-<sup>2</sup> Ein Verfahren ist aufwendig gemäss § 40 Abs. 2 lit. a IDAG, wenn das öffentliche Organ durch das Verfahren insgesamt eine halbe Stunde und mehr beschäftigt wird.
+<sup>2</sup> … \*
 
 # 4. Archivwesen
 
@@ -320,13 +320,13 @@ beschliesst:
 
 <sup>3</sup> Einzelheiten regelt das Staatsarchiv in einer Benutzungsordnung, die vom Regierungsrat zu genehmigen ist. Die Benutzungsordnung regelt ausserdem in Grundzügen Ausleihe und gewerbliche Nutzung gemäss den §§ 28 und 29.
 
-###### § 30 Nachforschungen und Gebühren
+###### § 30 Nachforschungen \*
 
-<sup>1</sup> Das Staatsarchiv ist nicht verpflichtet, für Dritte Nachforschungen vorzunehmen.
+<sup>1</sup> Das Staatsarchiv kann für Dritte Nachforschungen vornehmen. \*
 
-<sup>2</sup> Nimmt das Staatsarchiv für Dritte gleichwohl Nachforschungen vor, wird bei einem Aufwand von mehr als 15 Minuten Dauer pro angebrochene weitere Viertelstunde eine Verwaltungsgebühr von Fr. 20.–, insgesamt aber höchstens Fr. 200.–, erhoben.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Gebühr für die Benutzung des Mikrofilmlesegeräts beträgt Fr. 20.– pro Tag.
+<sup>3</sup> … \*
 
 ###### § 31 Ausleihe
 
@@ -425,6 +425,13 @@ Dr. Grünenfelder
 | 23.05.2018 | 01.08.2018 | § 21 Abs. 3 | geändert | 2018/4-21 |
 | 23.05.2018 | 01.08.2018 | § 21 Abs. 4 | eingefügt | 2018/4-21 |
 | 23.05.2018 | 01.08.2018 | § 25 | aufgehoben | 2018/4-21 |
+| 13.03.2024 | 01.07.2024 | § 22 | Titel geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 22 Abs. 1 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 22 Abs. 2 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 30 | Titel geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 30 Abs. 1 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 30 Abs. 2 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 30 Abs. 3 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -482,9 +489,16 @@ Dr. Grünenfelder
 | § 21 Abs. 2 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
 | § 21 Abs. 3 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
 | § 21 Abs. 4 | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 22 | 13.03.2024 | 01.07.2024 | Titel geändert | 2024/04-03 |
+| § 22 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 22 Abs. 2 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 25 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
+| § 30 | 13.03.2024 | 01.07.2024 | Titel geändert | 2024/04-03 |
+| § 30 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 30 Abs. 2 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 30 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SAR 153.100
 [^2]: SAR 150.700
 [^3]: SAR 271.200
-[^4]: SAR 661.113
+[^4]: SAR 662.111
