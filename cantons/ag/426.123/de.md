@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "426.123"
 title: "Verordnung über das gestalterische Propädeutikum"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219915/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1800"
 format: "pdf"
 ---
@@ -13,13 +13,11 @@ format: "pdf"
 
 Verordnung
 über das gestalterische Propädeutikum
-Vom 3. Mai 2017 (Stand 1. August 2022)
+Vom 3. Mai 2017 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 33a Abs. 2 und 5 des Schulgesetzes vom 17. März 1981 1), § 50 des
-Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2) und § 2
-des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November
-1977 3),
+gestützt auf § 33a Abs. 2 und 5 des Schulgesetzes vom 17. März 1981 1) sowie § 50
+des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2), *
 beschliesst:
 
 1. Allgemeines
@@ -36,17 +34,15 @@ Der Vollzeitkurs umfasst 1'100 Lektionen in den im Anhang aufgeführten Fachgrup
 § 3
 Trägerschaft und Kursort
 1
-Träger des gestalterischen Propädeutikums ist der Förderverein Medien Print Design. Das Propädeutikum wird an der Schule für Gestaltung Aargau in Aarau durch geführt. *
+Träger des gestalterischen Propädeutikums ist der Förderverein Medien Print Design. Das Propädeutikum wird an der Schule für Gestaltung Aargau in Aarau durchgeführt. *
+
 1)
 2)
-3)
 
 SAR 401.100
 SAR 423.120
-SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-2017/5-23
 
 1
 
@@ -113,48 +109,41 @@ Kursausweis
 1
 Einen Ausweis über die erfolgreiche Absolvierung des gestalterischen Propädeutikums erhält, wer einen genügenden Durchschnitt der Fachnoten beider Zeugnisse erzielt hat.
 
-4. Finanzierung
-§ 11
-Gebühren
-1
-Die Gebühr für die Teilnahme am Aufnahmeverfahren beträgt Fr. 100.–.
-2
-Die Kandidatinnen und Kandidaten, die das Aufnahmeverfahren erfolgreich durchlaufen haben, haben eine Einschreibegebühr von Fr. 300.– zu entrichten. Bei einem
-Rückzug der Einschreibung wird die Gebühr nicht zurückerstattet.
-§ 12
-Auslagen
-1
-Zu Beginn des Kurses haben die Schülerinnen und Schüler für das Material einen
-Kostenvorschuss von Fr. 800.– zu bezahlen.
-2
-Die Schülerinnen und Schüler haben die Auslagen, namentlich für Unterrichtsmaterial, Drucksachen, Exkursionen, Projekte und Ausstellungsbesuche, selber zu tragen.
-§ 13
+4. … *
+§ 11 *
 
-Schulgeld für ausserkantonale Schülerinnen und Schüler; fehlender Lastenausgleich
-1
-Schülerinnen und Schüler, die ihren Wohnsitz ausserhalb des Kantons Aargau haben und für die kein anderer Kanton oder Staat auf Basis eines Schulgeldabkommens eine Kostengutsprache geleistet hat, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23.
-November 2007 1).
-1)
+…
 
-SAR 400.300
+§ 12 *
 
-3
+…
 
-426.123
-§ 14
-Erlass von Schulgeld
-1
-Auf Gesuch hin kann das Departement Bildung, Kultur und Sport einzelnen Schülerinnen und Schülern in Härtefällen das Schulgeld ganz oder teilweise erlassen.
+§ 13 *
+
+…
+
+§ 14 *
+
+…
+
 § 15
 Subsidiäres Recht
 1
-Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1) anwendbar.
+Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 3) anwendbar.
 
 5. Schlussbestimmung
 § 16
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2017 in Kraft.
+
+3)
+
+SAR 422.211
+
+3
+
+426.123
 § 17 * Übergangsbestimmung
 1
 Schülerinnen und Schüler, die den Fachmittelschulausweis im Berufsfeld Erziehung und Gestaltung im Schuljahr 2021/22 oder zuvor erworben haben, werden in
@@ -168,44 +157,75 @@ ATTIGER
 Staatsschreiberin
 TRIVIGNO
 
-1)
-
 4
-
-SAR 422.211
 
 426.123
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+03.05.2017
 18.03.2020
 27.10.2021
 27.10.2021
 27.10.2021
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.08.2017
 01.05.2020
 01.08.2022
 01.08.2022
 01.08.2022
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 § 3 Abs. 1
 § 1 Abs. 1
 § 4 Abs. 1
 § 17
+Ingress
+Titel 4.
+§ 11
+§ 12
+§ 13
+§ 14
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
+2017/5-23
 2020/5-09
 2022/10-04
 2022/10-04
 2022/10-04
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
 
 5
 
@@ -213,35 +233,70 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 § 1 Abs. 1
 § 3 Abs. 1
 § 4 Abs. 1
+Titel 4.
+§ 11
+§ 12
+§ 13
+§ 14
 § 17
 
 6
 
 Beschluss
+03.05.2017
+13.03.2024
 27.10.2021
 18.03.2020
 27.10.2021
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 27.10.2021
 
 Inkrafttreten
+01.08.2017
+01.07.2024
 01.08.2022
 01.05.2020
 01.08.2022
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 01.08.2022
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 
 AGS Fundstelle
+2017/5-23
+2024/04-03
 2022/10-04
 2020/5-09
 2022/10-04
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
 2022/10-04
 
 423.123
