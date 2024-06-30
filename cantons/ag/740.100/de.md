@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.100"
 title: "Gesetz über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2021-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.100/versions/3015/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.100/versions/3796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1557"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Geoinformation im Kanton Aargau
 
 (Kantonales Geoinformationsgesetz, KGeoIG)
 
-Vom 24.05.2011 (Stand 01.09.2021)
+Vom 24.05.2011 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -139,22 +139,16 @@ beschliesst:
 
 ## 2.5. Gebühren
 
-###### § 14 Grundsatz und Tarif
+###### § 14 \* …
 
-<sup>1</sup> Für den Zugang zu den Geobasisdaten des Bundes und des Kantons und zu den übrigen Geodaten, für deren Nutzung sowie für die Nutzung der Geodienste werden Gebühren erhoben.
+###### § 15 Ausnahmen von der Gebührenpflicht \*
 
-<sup>2</sup> Die Gebühr entspricht höchstens den Grenzkosten zuzüglich einem angemessenen Anteil an die Kosten der Infrastruktur.
-
-<sup>3</sup> Der Grosse Rat erlässt den Gebührentarif.
-
-###### § 15 Gebührenfreiheit
-
-<sup>1</sup> Gebührenfrei ist die Nutzung von
+<sup>1</sup> Unentgeltlich ist die Nutzung von \*
 
 - a) Suchdiensten,
 - b) Darstellungs- und Download-Diensten für Produkte, die für Vollzugsaufgaben der kantonalen Verwaltung erstellt wurden.
 
-<sup>2</sup> Der Grosse Rat kann die Gebührenfreiheit vorsehen
+<sup>2</sup> Der Grosse Rat kann die Unentgeltlichkeit vorsehen \*
 
 - a) für den Datenaustausch unter Behörden des Kantons und den Gemeinden sowie mit Dritten in deren Auftrag,
 - b) für den Datenaustausch zwischen dem Kanton und den Gemeinden einerseits und den zuständigen Behörden anderer Kantone und des Bundes andererseits,
@@ -345,6 +339,10 @@ Schmid
 | 13.09.2017 | 01.01.2018 | § 17 | Titel geändert | 2017/9-13 |
 | 13.09.2017 | 01.01.2018 | § 18 | Titel geändert | 2017/9-13 |
 | 17.09.2019 | 01.09.2021 | § 8 Abs. 2 | geändert | 2021/09-01 |
+| 19.09.2023 | 01.07.2024 | § 14 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 15 | Titel geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 15 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 15 Abs. 2 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -352,6 +350,10 @@ Schmid
 |---|---|---|---|---|
 | Erlass | 24.05.2011 | 01.01.2012 | Erstfassung | 2011/6-08 |
 | § 8 Abs. 2 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 14 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 15 | 19.09.2023 | 01.07.2024 | Titel geändert | 2024/04-01 |
+| § 15 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 15 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 16 | 13.09.2017 | 01.01.2018 | Titel geändert | 2017/9-13 |
 | § 17 | 13.09.2017 | 01.01.2018 | Titel geändert | 2017/9-13 |
 | § 18 | 13.09.2017 | 01.01.2018 | Titel geändert | 2017/9-13 |
