@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233363/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
 Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den
 Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2024)
+Vom 12. Dezember 1995 (Stand 1. Juli 2024)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversi cherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im
 Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton BaselStadt gemäss Anhang.
@@ -42,9 +42,85 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 
 1
 
+834.420
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+12.12.1995
+
+01.01.1996
+
+Erlass
+
+Erstfassung
+
+KB 23.12.1995
+
+18.06.2024
+
+01.07.2024
+
+Anhang 1
+
+Name und Inhalt geändert
+
+KB 22.06.2024
+
+2
+
+834.420
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+12.12.1995
+
+01.01.1996
+
+Erstfassung
+
+KB 23.12.1995
+
+Anhang 1
+
+18.06.2024
+
+01.07.2024
+
+Name und Inhalt geändert
+
+KB 22.06.2024
+
+3
+
 Anhang 834.420
 
 Pflegeheimliste: RRB
+
+2)
 
 Schützengasse 60
 4125 Riehen
@@ -123,7 +199,7 @@ Plätze Total
 
 14
 
-Adullam Pflegezentrum Basel2)
+Adullam Pflegezentrum Basel 2)
 
 Pflegeheim
 1)
@@ -131,7 +207,7 @@ Pflegeheim
 Plätze in Pflegewohngruppen
 
 Anhang
-Liste der Pflegeheime für den Kanton Basel-Stadt 2024 (Stand 1. Januar 2024)1)
+Liste der Pflegeheime für den Kanton Basel-Stadt 2024 (Stand 1. Juli 2024) 1)
 
 15
 
@@ -141,9 +217,8 @@ Liste der Pflegeheime für den Kanton Basel-Stadt 2024 (Stand 1. Januar 2024)1)
 
 2
 
-Fassung vom 12. Dezember 2023, in Kraft seit 1. Januar 2024 (KB 16.12.2023)
-
-2) Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
+Fassung vom 18. Juni 2024, in Kraft seit 1. Juli 2024 (KB 22.06.2024)
+Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
 
 1
 
@@ -375,14 +450,14 @@ Rauracherstrasse 111
 
 4
 
-irides AG Pflegezentrum3)
+78
 
-Hohe Strasse 30
-4126 Bettingen
+78
 
-64
+irides AG Pflegezentrum
 
-64
+Kohlenberggasse 20
+4051 Basel
 
 Nichttarifplätze
 
@@ -399,13 +474,11 @@ Suchtplätze
 
 Psychiatrieplätze
 
-allgemeine Pflegeheimplätze
-
 88
 
 psychogeriatrische Plätze
 
-Plätze Total
+allgemeine Pflegeheimplätze
 
 Holeestrasse 119
 4054 Basel
@@ -415,7 +488,8 @@ Adresse
 Generationenhaus Neubad
 
 Pflegeheim
-3)
+
+Plätze Total
 
 Plätze in Pflegewohngruppen
 
@@ -424,8 +498,6 @@ Pflegeheimliste: RRB
 3
 
 10
-
-Am eigentlichen Standort an der Kohlenbergstrasse 20 entsteht ein Neubau.
 
 4
 
@@ -597,11 +669,11 @@ Entlastungsplätze
 
 Suchtplätze
 
-94
+98
 
 Psychiatrieplätze
 
-97
+101
 
 psychogeriatrische Plätze
 
@@ -726,9 +798,9 @@ Plätze in Pflegewohngruppen
 Alterszentrum Wiesendamm
 Wiesendamm 20 / 22
 4057 Basel
-67
-58
-9
+64
+57
+7
 
 Alterszentrum Zum Wasserturm
 Giornicostrasse 144
@@ -737,8 +809,8 @@ Giornicostrasse 144
 42
 
 Total
-3006
-2204
+3021
+2221
 
 Plätze in Demenzabteilungen
 
@@ -747,7 +819,7 @@ Suchtplätze
 Entlastungsplätze
 Nichttarifplätze
 
-155
+153
 
 psychogeriatrische Plätze
 
