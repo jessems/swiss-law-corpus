@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "222.153.231"
 title: "Contrat-type de travail prévoyant des salaires minimaux pour le personnel au service de la vente dans le commerce de détail"
 lang: "fr"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232485/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9678"
 format: "pdf"
 ---
@@ -50,10 +50,11 @@ le dernier jour du mois.
 1
 
 222.153.231
-2 Les salaires minima de base, sans la part du treizième salaire, respectivement
+2
 
-mensuels et à l’heure, tenant compte de la formation et de l’expérience dans la
-branche de la vente, sont les suivants :
+Les salaires minima de base6), sans la part du treizième salaire,
+respectivement mensuels et à l’heure, tenant compte de la formation et de
+l’expérience dans la branche de la vente, sont les suivants :
 
 Non qualifié
 
@@ -69,39 +70,39 @@ Horaire
 
 moins de 5 ans
 
-CHF 3'477
+CHF 3'614
 
-CHF 19.05
+CHF 19.80
 
 plus de 5 ans
 
-CHF 3'495
+CHF 3'632
 
-CHF 19.15
-
-moins de 3 ans
-
-CHF 3'495
-
-CHF 19.15
-
-plus de 3 ans
-
-CHF 3'514
-
-CHF 19.25
+CHF 19.90
 
 moins de 3 ans
 
-CHF 3'541
+CHF 3'632
 
-CHF 19.40
+CHF 19.90
 
 plus de 3 ans
 
-CHF 3'760
+CHF 3'650
 
-CHF 20.60
+CHF 20.00
+
+moins de 3 ans
+
+CHF 3'678
+
+CHF 20.15
+
+plus de 3 ans
+
+CHF 3'906
+
+CHF 21.40
 
 3 Si, en cours de validité du présent contrat-type de travail, le montant du salaire
 
@@ -158,12 +159,17 @@ Le chancelier : Jean-Baptiste Maître
 3)
 4)
 5)
+6)
 
 RS 220
 RSJU 211.1
 RS 822.11
 RSJU 822.411
 RSJU 222.153.23
+Nouveaux montants selon l'article premier de l'arrêté du Gouvernement du 30 avril 2024
+portant adaptation des salaires minimaux de base fixés dans le contrat-type de travail
+prévoyant des salaires minimaux pour le personnel au service de la vente dans le commerce
+de détail, en vigueur depuis le 1er juillet 2024
 
 3
 
