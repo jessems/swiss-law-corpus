@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "515.213"
 title: "Verordnung über die Schutzdienstleistung und Kontrollführung des Zivilschutzes im Kanton Aargau"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.213/versions/3373/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.213/versions/3504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1265"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Schutzdienstleistung und Kontrollführung des Zivilschut
 
 (KV-ZS AG)
 
-Vom 22.11.2006 (Stand 01.01.2024)
+Vom 22.11.2006 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 22 Abs. 2, 23 Abs. 4 und 24 Abs. 6 des Gesetzes über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungsschutz- und Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006[^1] und § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren[^2], \*
+gestützt auf die §§ 22 Abs. 2, 23 Abs. 4 und 24 Abs. 6 des Gesetzes über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungsschutz- und Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006[^1], \*
 
 beschliesst:
 
@@ -97,7 +97,7 @@ beschliesst:
 
 - a) \* die ZSO reicht den Antrag für den Ausschluss eines Schutzdienstpflichtigen aus dem Schutzdienst der kantonalen Koordinationsstelle für den Zivilschutz zur Prüfung und zum Entscheid ein,
 - b) \* mit dem Antragsformular sind die entsprechenden Dokumente gemäss Vorgaben der kantonalen Koordinationsstelle für den Zivilschutz einzureichen,
-- c) \* erfüllt ein Schutzdienstpflichtiger die Kriterien gemäss Art. 24 der Verordnung über den Zivilschutz (Zivilschutzverordnung, ZSV)[^3] und besteht ein Bedarf bei der ZSO, kann er auf Antrag der ZSO wieder in den Schutzdienst eingeteilt werden. Die kantonale Koordinationsstelle für den Zivilschutz entscheidet über die Wiedereinteilung.
+- c) \* erfüllt ein Schutzdienstpflichtiger die Kriterien gemäss Art. 24 der Verordnung über den Zivilschutz (Zivilschutzverordnung, ZSV)[^2] und besteht ein Bedarf bei der ZSO, kann er auf Antrag der ZSO wieder in den Schutzdienst eingeteilt werden. Die kantonale Koordinationsstelle für den Zivilschutz entscheidet über die Wiedereinteilung.
 
 ###### § 5 Ärztliche Beurteilungen
 
@@ -125,7 +125,7 @@ beschliesst:
 
 <sup>3</sup> Die Inhaber eines Dienstbüchleins haben dessen Verlust oder Beschädigung spätestens 14 Tage nach der Feststellung dem Kreiskommando oder der ZSSt zu melden. \*
 
-<sup>4</sup> Für die Erstellung eines Duplikates wird eine Gebühr von Fr. 200.– erhoben.
+<sup>4</sup> … \*
 
 <sup>5</sup> Zur Erfüllung ihrer Aufgaben dürfen das Dienstbüchlein einverlangen, darin Einsicht nehmen oder sich daraus Daten bekannt geben lassen: \*
 
@@ -228,6 +228,8 @@ Dr. Grünenfelder
 | 15.11.2023 | 01.01.2024 | § 8 Abs. 5, lit. b) | geändert | 2023/10-19 |
 | 15.11.2023 | 01.01.2024 | § 8 Abs. 5, lit. c) | geändert | 2023/10-19 |
 | 15.11.2023 | 01.01.2024 | § 8 Abs. 6 | geändert | 2023/10-19 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8 Abs. 4 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -235,6 +237,7 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 22.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 288 |
 | Ingress | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 1 Abs. 2 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
 | § 1 Abs. 3 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
 | § 2 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
@@ -283,6 +286,7 @@ Dr. Grünenfelder
 | § 8 Abs. 2 | 15.11.2023 | 01.01.2024 | geändert | 2023/10-19 |
 | § 8 Abs. 3 | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
 | § 8 Abs. 3 | 15.11.2023 | 01.01.2024 | geändert | 2023/10-19 |
+| § 8 Abs. 4 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 8 Abs. 5 | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
 | § 8 Abs. 5, lit. b) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
 | § 8 Abs. 5, lit. b) | 15.11.2023 | 01.01.2024 | geändert | 2023/10-19 |
@@ -292,5 +296,4 @@ Dr. Grünenfelder
 | § 10 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
 
 [^1]: SAR 515.200
-[^2]: SAR 661.110
-[^3]: SR 520.11
+[^2]: SR 520.11
