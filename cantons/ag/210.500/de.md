@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.500"
 title: "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "1988-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.500/versions/554/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.500/versions/3446/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Per
 
 (EG BewG)
 
-Vom 23.06.1987 (Stand 01.01.1988)
+Vom 23.06.1987 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 3 Kantonale Ausführungsbestimmungen
 
-<sup>1</sup> Der Regierungsrat legt die übrige Behördenorganisation und den Gebührenrahmen in einer Verordnung fest.
+<sup>1</sup> Der Regierungsrat legt die übrige Behördenorganisation durch Verordnung fest. \*
 
 ###### § 4 Inkrafttreten
 
@@ -62,12 +62,14 @@ Bd. 12 S. 493
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.06.1987 | 01.01.1988 | Erlass | Erstfassung | Bd. 12 S. 493 |
+| 19.09.2023 | 01.07.2024 | § 3 Abs. 1 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.06.1987 | 01.01.1988 | Erstfassung | Bd. 12 S. 493 |
+| § 3 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 
 [^1]: SR 211.412.41
 [^2]: RRB vom 7. Dezember 1987 (AGS Bd. 12 S. 494).
