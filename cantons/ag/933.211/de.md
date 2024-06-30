@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/3246/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/3519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Jagdgesetz des Kantons Aargau
 
 (Jagdverordnung des Kantons Aargau, AJSV)
 
-Vom 23.09.2009 (Stand 01.01.2023)
+Vom 23.09.2009 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -103,13 +103,13 @@ beschliesst:
 
 <sup>5</sup> Ist die Jagdprüfung nicht bestanden, kann eine erneute Anmeldung erst nach Ablauf von zwei Jahren erfolgen.
 
-###### § 8 Jagdprüfung; Rechtsmittel und Gebühren (§ 10 AJSG)
+###### § 8 Jagdprüfung und Rechtsmittel (§ 10 AJSG) \*
 
 <sup>1</sup> Wer die Jagdprüfung nicht bestanden hat, kann innert 10 Tagen nach Eröffnung des Ergebnisses einen schriftlichen Prüfungsentscheid verlangen.
 
 <sup>2</sup> Gegen den Prüfungsentscheid der Jagdprüfungskommission kann innert 30 Tagen nach Zustellung beim Regierungsrat Beschwerde geführt werden.
 
-<sup>3</sup> Die Gebühren für die praktische und theoretische Prüfung betragen je Fr. 200.–.
+<sup>3</sup> … \*
 
 ###### § 9 Jagdfähigkeitsausweis; Anerkennung (§ 10 AJSG)
 
@@ -127,11 +127,7 @@ beschliesst:
 
 <sup>4</sup> Jagdgäste mit gültigen Jagdpässen angrenzender Kantone haben keinen zusätzlichen aargauischen Jagdpass zu beziehen, wenn der Nachweis der Schiessfertigkeit gemäss § 12 erbracht ist.
 
-<sup>5</sup> Die Gebühren betragen:
-
-- a) Jahresjagdpass: Fr. 400.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau Fr. 200.–,
-- b) Mehrtagesjagdpass für sechs Tage: Fr. 200.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau Fr. 100.– ,
-- c) Tagespass: Fr. 50.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau Fr. 30.–.
+<sup>5</sup> … \*
 
 ###### § 11 Jagdkarte (§ 12 AJSG)
 
@@ -417,6 +413,9 @@ Dr. Grünenfelder
 | 21.09.2022 | 01.01.2023 | § 30 Abs. 3, lit. c) | eingefügt | 2022/15-10 |
 | 21.09.2022 | 01.01.2023 | § 30 Abs. 3, lit. d) | eingefügt | 2022/15-10 |
 | 21.09.2022 | 01.01.2023 | § 30 Abs. 3<sup>bis</sup> | eingefügt | 2022/15-10 |
+| 13.03.2024 | 01.07.2024 | § 8 | Titel geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 10 Abs. 5 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -425,8 +424,11 @@ Dr. Grünenfelder
 | Erlass | 23.09.2009 | 01.01.2010 | Erstfassung | 2009 S. 322 |
 | Ingress | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
 | § 2 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 8 | 13.03.2024 | 01.07.2024 | Titel geändert | 2024/04-03 |
+| § 8 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 10 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 10 Abs. 3 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 10 Abs. 5 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 12 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 12 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 12 Abs. 3 | 14.06.2017 | 01.09.2017 | aufgehoben | 2017/6-02 |
