@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2023-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/3219/show_as_json"
+version: "2024-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/3480/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement<br>über die Übernahme der Fahrkosten im öffentlichen Verkehr der Le
 
 (RÜFÖV)
 
-vom 06.06.2012 (Stand 01.07.2023)
+vom 06.06.2012 (Stand 01.07.2024)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen den Artikel 57 der Verfassung des Kantons Wallis vom 8. März 1907;
+eingesehen den Artikel 57 Absatz 1der Kantonsverfassung;
 
 eingesehen den Artikel 12 Absatz 3 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
 
@@ -27,9 +27,9 @@ eingesehen das Gemeindegesetz vom 5. Februar 2004 (GemG);
 
 eingesehen das Gesetz über die 2. Etappe der Umsetzung der Neuordnung des Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden vom 15. September 2011;
 
-auf Antrag des für die Mobillität zuständigen Departements und des für die Bildung zuständigen Departements, \*
+auf Antrag des für die Bildung zuständigen Departements, \*
 
-beschliesst:[^1]
+verordnet:[^1]
 
 ###### Art. 1 Zweck
 
@@ -39,11 +39,11 @@ beschliesst:[^1]
 
 <sup>1</sup> Dieses Reglement regelt die Übernahme der Fahrkosten für öffentliche Verkehrsmittel zwischen den Wohn- und den Schulorten der Lernenden und der Schüler der allgemeinbildenden Sekundarstufe II. \*
 
-<sup>1<sup>bis</sup></sup> Der Kursort (Haltestelle des Zielorts) entspricht dem Hauptbahnhof des Ortes, wo die Ausbildung stattfindet. \*
+<sup>1<sup>bis</sup></sup> Der Kursort (Haltestelle des Zielorts) entspricht dem Hauptbahnhof des Ortes, wo die Ausbildung stattfindet. Wenn der Unterricht an zwei verschiedenen Orten stattfindet, ist der Ort ausschlaggebend, der am weitesten von der Wohnsitzgemeinde entfernt ist \*
 
 <sup>1<sup>ter</sup></sup> Der Wohnort (Abfahrtshaltestelle) entspricht der Haltestelle, die dem Wohnsitz des Berechtigten am nächsten liegt. \*
 
-<sup>2</sup> Als "Lernender" gilt die Person, die über einen von der zuständigen kantonalen Behörde genehmigten Lehrvertrag verfügt und eine duale oder eine Vollzeitausbildung in den kantonalen Berufsschulen oder in anerkannten Schulen ausserhalb des Kantons macht oder die Bewilligung für eine berufliche Grundbildung ausserhalb des Kantons hat.
+<sup>2</sup> Als "Lernender" gilt die Person, die über einen von der zuständigen kantonalen Behörde genehmigten Lehrvertrag verfügt und eine duale oder eine Vollzeitausbildung in den kantonalen Berufsfachschulen oder in anerkannten Schulen ausserhalb des Kantons macht oder die Bewilligung für eine berufliche Grundbildung ausserhalb des Kantons hat. \*
 
 <sup>3</sup> Ein "Schüler der allgemeinbildenden Sekundarstufe II" ist eine Person, die mit dem Status als regelmässiger Vollzeitschüler in einer Schule der allgemeinbildenden Sekundarstufe II aufgenommen wurde.
 
@@ -53,13 +53,13 @@ beschliesst:[^1]
 - b) eidgenössisches Fähigkeitszeugnis (EFZ);
 - c) Berufsmaturitätszeugnis;
 - d) Fachmittelschulausweis;
-- e) Fachmaturität, für die es eine Ausbildung an einer Vollzeitschule braucht;
+- e) \* Fachmaturität, für die es eine Ausbildung an einer Schule braucht;
 - f) gymnasiale Maturitätsausweise;
 - g) \* sowie die Vorbereitungs- oder Übergangsjahre der Sekundarstufe II, die vom Departement, das für Bildung zuständig ist, bewilligt werden.
 
 <sup>5</sup> Die Kosten werden auch übernommen für:
 
-- a) \* Schüler, die eine Ausbildung an einer Schule für Berufsvorbereitung (SfB), einschliesslich der Integrationsklassen auf nachobligatorischer Stufe (CASPO), respektive für Schüler, die eine Übergangsmassnahme oder eine mindestens einjährige kantonale Ausbildung absolvieren; diese müssen vom Departement, das für Bildung zuständig ist, bewilligt worden sein;
+- a) \* Schüler, die eine Ausbildung an einer Schule für Berufsvorbereitung (SfB), einschliesslich Schüler der Sektion Integrationsklassen, respektive für Schüler, die eine Übergangsmassnahme oder eine mindestens einjährige kantonale Ausbildung absolvieren; diese müssen vom für die Bildung zuständigen Departement bewilligt worden sein;
 - b) \* Schüler, die vom Departement, das für Bildung zuständig ist, eine Bewilligung haben, eine Ausbildung in einer öffentlichen Schule, ausserhalb des Kantons, zu absolvieren;
 - c) \* Schüler, die vom Departement, das für die Bildung zuständig ist, eine Bewilligung haben, einen Sprachaustausch von mindestens sechs Monaten in einer öffentlichen Schule eines anderen Kantons zu besuchen.
 
@@ -67,7 +67,7 @@ beschliesst:[^1]
 
 <sup>7</sup> Für die Lernenden, die die integrierte Berufsmaturität absolvieren (mit verschiedenen Schulorten), entsprechen die Fahrkosten mit den öffentlichen Verkehrsmitteln der Strecke zwischen dem Wohnort und dem am weitesten entfernten Schulort.
 
-<sup>8</sup> Die im Wallis wohnhaften Lernenden, deren Lehrvertrag von einem anderen Kanton validiert worden ist, müssen bei der Dienststelle für Berufsbildung des Kantons Wallis eine Kopie ihres Lehrvertrags sowie eine Wohnsitzbestätigung einreichen. Bei online validierten Lehrverträgen muss auch die Bestätigung der Gültigkeit des Vertrags durch den Lehrvertragskanton übermittelt werden. Sobald die zuständige Behörde diese Dokumente erhalten und falls nötig validiert hat, erhalten die Lernenden ihren Rail-Check. \*
+<sup>8</sup> Die Berechtigten, deren Lehrvertrag von einem anderen Kanton validiert worden ist, müssen bei der Dienststelle für Berufsbildung des Kantons Wallis eine Kopie ihres Lehrvertrags sowie eine Wohnsitzbestätigung einreichen. Bei online validierten Lehrverträgen muss auch die Bestätigung der Gültigkeit des Vertrags durch den Lehrvertragskanton übermittelt werden. Sobald die zuständige Behörde diese Dokumente erhalten und falls nötig validiert hat, erhalten die Lernenden ihren Rail-Check. \*
 
 ###### Art. 3 Voraussetzungen
 
@@ -88,9 +88,9 @@ beschliesst:[^1]
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Der Rail-Check-Verantwortliche überprüft, ob die auf der Liste aufgeführten Lernenden und Schüler die in Artikel 3 Buchstabe c des vorliegenden Reglements beschriebenen Anspruchsvoraussetzungen erfüllen. Sie erstellt einen Gutschein (nachstehend: Rail-Check) in Zusammenarbeit mit der SBB, auf welchem der Wohnort und der Schulort der Berechtigten aufgeführt werden. \*
+<sup>5</sup> Der Rail-Check-Verantwortliche überprüft, ob die auf der Liste aufgeführten Lernenden und Schüler die in Artikel 3 Buchstabe c des vorliegenden Reglements beschriebenen Anspruchsvoraussetzungen erfüllen. Er erstellt einen Gutschein (nachstehend: Rail-Check) in Zusammenarbeit mit der SBB, auf welchem der Wohnort und der Schulort der Berechtigten aufgeführt werden. \*
 
-<sup>6</sup> Die Berechtigten melden sich an einer Ausgabestelle eines Transportunternehmens, welches anschliessend die Berechnung des Rail-Checks-Betrag vornimmt. \*
+<sup>6</sup> Die Berechtigten melden sich mit dem erhaltenen Coupon und ihrem Ausweis an einer Ausgabestelle eines Transportunternehmens. Der Rail-Check enthält bereits den zu zahlenden Betrag, der zuvor von der SBB auf Antrag der Dienststelle für Berufsbildung berechnet wurde. \*
 
 ###### Art. 5 Fahrkosten der Lehrlinge, die überbetriebliche Kurse (üK) besuchen
 
@@ -112,7 +112,7 @@ beschliesst:[^1]
 
 <sup>1<sup>bis</sup></sup> Der Betrag des Rail-Checks, berechnet vom Transportunternehmen, entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements 2. Klasse zwischen dem Wohnort und dem Schulort (nächstgelegener Bahnhof). In jedem Fall entspricht der Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des Berechtigten, eines Generalabonnements 2. Klasse. Die Differenz des gewählten Abonnements geht zu Lasten der Eltern. \*
 
-<sup>1<sup>ter</sup></sup> Für Lernende, die nur einen Tag in der Woche die Schule besuchen oder zwei - drei Mal pro Jahr einen Blockkurs sowie für Studenten, die während der Woche in einem anerkannten und im Wallis gelegenen Internat wohnen, können maximal 13 Mehrfachfahrkarten zum halben Preis mit dem Rail-Check erwerben. Das in diesem Fall notwendige Halbtaxabonnement, das auch für private Zwecke benutzt werden kann, geht zulasten der Eltern und muss beim Kauf der Mehrfachfahrkarten vorgewiesen werden. \*
+<sup>1<sup>ter</sup></sup> Lernende, die nur einen Tag in der Woche die Schule besuchen oder zwei-, dreimal pro Jahr einen Blockkurs besuchen sowie Studenten, die während der Woche in einem anerkannten und im Wallis gelegenen Internat wohnen, können mit dem Rail-Check maximal 13 Mehrfahrtenkarten zum halben Preis erwerben. Das in diesem Fall notwendige Halbtaxabonnement, das auch für private Zwecke benutzt werden kann, geht zulasten der Eltern und muss beim Kauf der Mehrfahrtenkarten vorgewiesen werden. \*
 
 <sup>2</sup> Der Rail-Check muss gebraucht werden, um ein Abonnement zu kaufen, das den Mobilitätsbedürfnissen des Berechtigten am besten entspricht. Allfällige Mehrkosten für den gewählten Abonnementstyp gehen zulasten der Eltern.
 
@@ -122,7 +122,7 @@ beschliesst:[^1]
 
 <sup>4</sup> Je nach Art des gewählten Abonnements oder falls Jugendliche aufgrund der beruflichen Tätigkeit, des Generalabonnements der Eltern oder aus anderen Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalten, muss der Betrag des Rail-Checks nicht vollständig verwendet werden. \*
 
-<sup>5</sup> Für Berechtigte, die ihren Rail-Check ab dem Monat November des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Betrag des Rail-Checks der Hälfte des monatlichen Streckenabonnements prorata zur Anzahl der verbleibenden Monate bis zum Ende des Schuljahres. \*
+<sup>5</sup> Für Berechtigte, die ihren Rail-Check ab dem Monat November des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Betrag des Rail-Checks der Hälfte des Jahres-Streckenabonnements prorata zur Anzahl der verbleibenden Monate bis zum Ende des Schuljahres. \*
 
 ###### Art. 8 Ausgabedaten der Rail-Checks
 
@@ -132,13 +132,13 @@ beschliesst:[^1]
 
 <sup>2</sup> Die Berechtigten müssen den Sekretariaten der betreffenden Schulen innert Wochenfrist Adressänderungen melden, falls diese einen Einfluss auf ihren Rail-Check haben. \*
 
-<sup>3</sup> Bei einem Umzug während des Schuljahres muss der Berechtigte dem Rail-Check-Verantwortlichen innert zehn Tagen seinen Fahrausweis und eine Wohnsitzbestätigung der neuen Gemeinde zustellen, damit dieser ihm einen neuen, seinen Bedürfnissen entsprechenden Rail-Check ausstellen kann. \*
+<sup>3</sup> Bei einem Umzug während des Schuljahres muss der Berechtigte dem Rail-Check-Verantwortlichen innert 10 Tagen seinen Fahrausweis und eine Wohnsitzbestätigung der neuen Gemeinde zustellen, damit dieser ihm einen neuen, seinen Bedürfnissen entsprechenden Rail-Check ausstellen kann. \*
 
 ###### Art. 9 Finanzierung
 
 <sup>1</sup> Grundsätzlich beträgt die Beteiligung der Eltern die Hälfte der Fahrkosten für die öffentlichen Verkehrsmittel, die verbleibende Hälfte wird zu gleichen Teilen vom Kanton Wallis und von der Wohnsitzgemeinde des Berechtigten übernommen. Die Bestimmungen von Artikel 4 Absatz 3 sind anwendbar. \*
 
-<sup>2</sup> Die Gemeinden erhalten von den Transportunternehmen direkt die Rechnungen, die nach Schulstufe sortiert sind und die Namen der Berechtigten, die aufgewendeten Beträge und die Kaufdaten enthalten. Die Gemeinden müssen diese Rechnungen fristgerecht bezahlen und senden ihre Anträge auf Überweisung des Kantonsanteils anschliessend an das für Bildung zuständige Departement. \*
+<sup>2</sup> Die Gemeinden erhalten von den Transportunternehmen direkt die Rechnungen, die nach Schulstufe sortiert sind und die Namen der Berechtigten, den Identifizierungscode des Rail-Checks, die aufgewendeten Beträge und die Kaufdaten enthalten. Die Gemeinden müssen diese Rechnungen fristgerecht bezahlen und senden ihre Anträge auf Überweisung des Kantonsanteils anschliessend an das für die Bildung zuständige Departement. \*
 
 <sup>2<sup>bis</sup></sup> Wird der Wohnsitz von Berechtigten angefochten, sind die Gemeinden dennoch dazu verpflichtet, sämtliche Rechnungen an die Transportunternehmen innerhalb der gegebenen Frist zu bezahlen. Anfechtungen zum Wohnsitz von Berechtigten müssen nachträglich von den betroffenen Gemeinden selbstständig geregelt werden. \*
 
@@ -154,7 +154,7 @@ beschliesst:[^1]
 
 ###### Art. 11 Unterbruch der Ausbildung oder Änderung des Schul- oder Wohnortes \*
 
-<sup>1</sup> Wird die Ausbildung abgebrochen oder der Schul- oder Wohnort während dem Schuljahr geändert, muss das Abonnement innert 10 Tagen beim Rail-Check-Verantwortlichen eingereicht werden, der das Abonnement den SBB retourniert. Diese erstatten direkt der betreffenden Gemeinde den noch nicht verwendeten Rail-Check-Betrag. \*
+<sup>1</sup> Wird die Ausbildung abgebrochen oder der Schul- oder Wohnort während dem Schuljahr geändert, muss das Abonnement innert 10 Arbeitstagen beim Rail-Check-Verantwortlichen eingereicht werden, der das Abonnement den SBB retourniert. Diese erstatten direkt der betreffenden Gemeinde den noch nicht verwendeten Rail-Check-Betrag. \*
 
 <sup>2</sup> Die Gemeinde ist dafür zuständig, dem Berechtigten, wie auch dem Kanton, den ihnen zustehenden Betrag zurückzuerstatten. \*
 
@@ -247,6 +247,18 @@ CSW BO/Abl. 24/2012
 | 26.05.2021 | 01.07.2021 | Art. 7 Abs. 5 | geändert | RO/AGS 2021-071 |
 | 31.05.2023 | 01.07.2023 | Erlasstitel | geändert | RO/AGS 2023-068 |
 | 31.05.2023 | 01.07.2023 | Art. 2 Abs. 8 | geändert | RO/AGS 2023-068 |
+| 04.09.2024 | 01.07.2024 | Ingress | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 2 Abs. 1<sup>bis</sup> | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 2 Abs. 2 | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 2 Abs. 4, e) | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 2 Abs. 5, a) | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 2 Abs. 8 | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 4 Abs. 5 | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 4 Abs. 6 | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 7 Abs. 1<sup>ter</sup> | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 7 Abs. 5 | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 9 Abs. 2 | geändert | RO/AGS 2024-099 |
+| 04.09.2024 | 01.07.2024 | Art. 11 Abs. 1 | geändert | RO/AGS 2024-099 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,16 +268,22 @@ CSW BO/Abl. 24/2012
 | Erlasstitel | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Erlasstitel | 31.05.2023 | 01.07.2023 | geändert | RO/AGS 2023-068 |
 | Ingress | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
+| Ingress | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 2 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 1<sup>bis</sup> | 21.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 27/2017 |
+| Art. 2 Abs. 1<sup>bis</sup> | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 2 Abs. 1<sup>ter</sup> | 26.05.2021 | 01.07.2021 | eingefügt | RO/AGS 2021-071 |
+| Art. 2 Abs. 2 | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
+| Art. 2 Abs. 4, e) | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 2 Abs. 4, g) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 5, a) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
+| Art. 2 Abs. 5, a) | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 2 Abs. 5, b) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 5, c) | 28.05.2014 | 01.06.2014 | eingefügt | BO/Abl. 23/2014 |
 | Art. 2 Abs. 6 | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 2 Abs. 8 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 2 Abs. 8 | 31.05.2023 | 01.07.2023 | geändert | RO/AGS 2023-068 |
+| Art. 2 Abs. 8 | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 3 Abs. 1, a) | 27.05.2015 | 01.06.2015 | geändert | BO/Abl. 23/2015 |
 | Art. 3 Abs. 1, a) | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 3 Abs. 1, c) | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
@@ -279,8 +297,10 @@ CSW BO/Abl. 24/2012
 | Art. 4 Abs. 5 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 4 Abs. 5 | 22.06.2016 | 01.06.2016 | geändert | BO/Abl. 27/2016 |
 | Art. 4 Abs. 5 | 21.06.2017 | 01.06.2017 | geändert | BO/Abl. 27/2017 |
+| Art. 4 Abs. 5 | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 4 Abs. 6 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 4 Abs. 6 | 22.06.2016 | 01.06.2016 | geändert | BO/Abl. 27/2016 |
+| Art. 4 Abs. 6 | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 6 | 19.06.2013 | 01.06.2013 | totalrevidiert | BO/Abl. 26/2013 |
 | Art. 7 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 7 Abs. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
@@ -290,12 +310,14 @@ CSW BO/Abl. 24/2012
 | Art. 7 Abs. 1<sup>bis</sup> | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-071 |
 | Art. 7 Abs. 1<sup>ter</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 7 Abs. 1<sup>ter</sup> | 28.05.2014 | 01.06.2014 | geändert | BO/Abl. 23/2014 |
+| Art. 7 Abs. 1<sup>ter</sup> | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 7 Abs. 2<sup>bis</sup> | 27.05.2015 | 01.06.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 7 Abs. 4 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 7 Abs. 5 | 22.06.2016 | 01.06.2016 | eingefügt | BO/Abl. 27/2016 |
 | Art. 7 Abs. 5 | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 7 Abs. 5 | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 7 Abs. 5 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-071 |
+| Art. 7 Abs. 5 | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 8 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 8 Abs. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 8 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
@@ -304,6 +326,7 @@ CSW BO/Abl. 24/2012
 | Art. 9 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 9 Abs. 1 | 28.05.2014 | 01.06.2014 | geändert | BO/Abl. 23/2014 |
 | Art. 9 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
+| Art. 9 Abs. 2 | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 9 Abs. 2<sup>bis</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 9 Abs. 2<sup>ter</sup> | 27.05.2015 | 01.06.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 9 Abs. 3 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
@@ -314,6 +337,7 @@ CSW BO/Abl. 24/2012
 | Art. 11 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 11 Abs. 1 | 21.06.2017 | 01.06.2017 | geändert | BO/Abl. 27/2017 |
 | Art. 11 Abs. 1 | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 11 Abs. 1 | 04.09.2024 | 01.07.2024 | geändert | RO/AGS 2024-099 |
 | Art. 11 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 11 Abs. 3 | 20.06.2018 | 01.06.2018 | eingefügt | BO/Abl. 26/2018 |
 | Art. 12 | 19.06.2013 | 01.06.2013 | totalrevidiert | BO/Abl. 26/2013 |
