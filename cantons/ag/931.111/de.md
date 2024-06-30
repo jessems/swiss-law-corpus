@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.111"
 title: "Verordnung zum Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2019-06-30"
-source: "https://www.lexfind.ch/tolv/237504/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/243958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1127"
 format: "pdf"
 ---
@@ -13,15 +13,16 @@ format: "pdf"
 
 Verordnung
 zum Waldgesetz des Kantons Aargau (AWaV)
-Vom 16. Dezember 1998 (Stand 30. Juni 2019)
+Vom 16. Dezember 1998 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 16 der Verordnung über den Kataster der öffentlich-rechtlichen
 Eigentumsbeschränkungen (ÖREBKV) vom 2. September 2009 1), § 17 Abs. 1 lit. a
 des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom 24. Mai 2011 2), § 1 Abs. 2 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 3), die §§ 3
 Abs. 3, 9, 11 Abs. 4, 12 Abs. 2, 13 Abs. 2, 15 Abs. 2, 18 Abs. 2, 20 und 29 des
-Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997 4), § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2007 5) sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 6), *
+Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997 4) sowie § 50 Abs. 2
+des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
+VRPG) vom 4. Dezember 2007 5), *
 beschliesst:
 
 1. Waldareal und Waldgrenzenplan *
@@ -38,24 +39,21 @@ der äussersten Stockausschläge.
 3)
 4)
 5)
-6)
 
 SR 510.622.4
 SAR 740.100
 SAR 150.600
 SAR 931.100
 SAR 271.200
-SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-1999 S. 1
 
 1
 
 931.111
 2
 
-Innerhalb des Waldsaums 7) gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung
+Innerhalb des Waldsaums 6) gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung
 ist ausgeschlossen.
 3
 Besteht innerhalb des Waldsaums eine eindeutige, dauernde Abgrenzung, wie eine
@@ -93,7 +91,7 @@ Waldgrenzenplan.
 
 …
 
-7)
+6)
 
 2
 
@@ -166,8 +164,8 @@ die Akten während 30 Tagen zur Einsicht auf. Der Gemeinderat legt das Rodungsun
 § 15 * Einwendungen *
 1
 Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist bei der Abteilung Wald des Departements Bau, Verkehr und Umwelt
-Einwendungen gegen das Rodungsgesuch erheben. Bei Gesuchen gemäss § 13 Abs.
-2 sind die Einwendungen beim Gemeinderat einzureichen. *
+Einwendungen gegen das Rodungsgesuch erheben. Bei Gesuchen gemäss § 13
+Abs. 2 sind die Einwendungen beim Gemeinderat einzureichen. *
 2
 Der Gemeinderat leitet das Rodungsgesuch gemäss § 13 Abs. 2 zusammen mit dem
 Baugesuch sowie allfälligen Einwendungen an die Abteilung für Baubewilligungen
@@ -277,7 +275,7 @@ Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt ist zuständig
 für Bewilligungen zur Veräusserung von Wald im Eigentum von Gemeinden und
 Korporationen und zur Teilung von Wald. *
 2
-Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht 1), so erfolgen beide Entscheide gleichzeitig
+Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht 7), so erfolgen beide Entscheide gleichzeitig
 und koordiniert.
 
 4. Forstliche Planung; Waldbewirtschaftung
@@ -309,7 +307,7 @@ c)
 die bei der Waldbewirtschaftung zu beachtenden Grundsätze;
 d)
 die Waldungen mit besonderen Auflagen.
-1)
+7)
 
 6
 
@@ -433,38 +431,13 @@ zugewiesenen Aufgaben wahr.
 Das Departement Bau, Verkehr und Umwelt legt die Anzahl der Forstkreise fest.
 
 5bis. Gebühren und andere Abgaben *
-§ 31a * Gebühr für Rodungsgesuche
-1
-Für die Behandlung von Rodungsgesuchen und die Ausübung der damit verbundenen Aufsichts- und Kontrollfunktionen wird eine Gebühr zwischen Fr. 150.– und
-Fr. 5'000.– erhoben. Die Gebühr wird nach Aufwand bemessen und beträgt in der
-Regel Fr. 1.– pro m² anbegehrter Rodungsfläche.
-2
-Für ausserordentlichen Mehraufwand, insbesondere infolge Durchführung eines
-Augenscheins, einer Verhandlung oder weitergehender Abklärungen, kann die Gebühr um bis zu Fr. 300.–, aber höchstens auf Fr. 5'000.– erhöht werden.
-3
-Wird das Rodungsgesuch zurückgezogen oder gegenstandslos oder erfordert das
-Verfahren aus einem andern Grund nur geringen Aufwand, kann die Gebühr herabgesetzt oder erlassen werden.
-§ 31b * Gebühr für andere waldrechtliche Beurteilungen
-1
-Die Gebühr für die waldrechtliche Behandlung von Baugesuchen erhebt die Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt gestützt auf
-die Verordnung über die von der Abteilung für Baubewilligungen des Departements
-Bau, Verkehr und Umwelt zu erhebenden Gebühren (GebV AfB) vom 17. August
-1994 1).
-2
-§ 31a bleibt davon unberührt, wenn im Rahmen eines Baugesuchsverfahrens ein
-Rodungsgesuch gestellt wird.
+§ 31a * …
+§ 31b * …
 § 31c * Ausgleich für erhebliche Vorteile
 1
 Die Ausgleichsabgabe sowie allfällige Sicherheitsleistungen werden durch die Abteilung Wald des Departementes Bau, Verkehr und Umwelt festgelegt und wenn
 möglich gleichzeitig mit der Rodungsbewilligung eröffnet.
 
-1)
-
-SAR 713.125
-
-9
-
-931.111
 6. Schluss- und Übergangsbestimmungen *
 § 32
 
@@ -489,6 +462,10 @@ a) *
 1
 Gegen Einspracheentscheide der Gemeinderäte und der Kreisforstämter betreffend
 Veranstaltungen kann beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
+
+9
+
+931.111
 § 34 * c) Übrige Verfügungen und Entscheide
 1
 Gegen übrige Verfügungen und Einspracheentscheide der Gemeinderäte, des Departementes Bau, Verkehr und Umwelt und der Kreisforstämter in Anwendung der
@@ -496,51 +473,28 @@ Waldgesetzgebung kann beim Regierungsrat Beschwerde geführt werden.
 § 35
 d) Beschwerdeberechtigte Organisationen
 1
-Die Einsprache- und Beschwerdeberechtigung von gesamtkantonalen und regionalen Organisationen richtet sich nach § 4 Abs. 3 des Baugesetzes 1).
+Die Einsprache- und Beschwerdeberechtigung von gesamtkantonalen und regionalen Organisationen richtet sich nach § 4 Abs. 3 des Baugesetzes 8).
 § 36
 Publikation, Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren.
 2
 Sie tritt zusammen mit dem Waldgesetz des Kantons Aargau (AWaG) vom 1. Juli
-1997 2) und dem Dekret zum Waldgesetz des Kantons Aargau (Walddekret, AWaD)
-vom 3. November 1998 3) am 1. März 1999 in Kraft.
+1997 9) und dem Dekret zum Waldgesetz des Kantons Aargau (Walddekret, AWaD)
+vom 3. November 1998 10) am 1. März 1999 in Kraft.
 3
 Für bewilligungspflichtige Veranstaltungen gemäss § 20, welche bis 31. Dezember
 1999 durchgeführt werden sollen, gilt ein vereinfachtes Verfahren ohne Auflage und
 Publikation.
+§ 37 *
 
-1)
-2)
-3)
+…
 
-10
-
-SAR 713.100
-AGS 1999 S. 1 (SAR 931.100)
-AGS 1999 S. 16 (SAR 931.110)
-
-931.111
-§ 37
-Aufhebung bisherigen Rechts
-1
-Durch diese Verordnung werden aufgehoben:
-a)
-die Verordnung über den Begriff des Waldes sowie die Verfahren betreffend
-Waldfeststellung und Rodungsbewilligung (Forstverordnung, FoV) vom
-16. Februar 1994 1);
-b)
-die Verordnung über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 24. März 1986 2);
-c)
-die Dienstinstruktion für die Gemeinde-, Korporations- und Gerechtigkeitsförster vom 15. Juli 1950 3);
-d)
-die Verordnung über die Ausbildung von Waldarbeitern vom 18. März
-1960 4).
 § 38 * Übergangsrecht zur Änderung vom 22. August 2018
 1
 Bis zur Veröffentlichung des Waldgrenzenplans im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG sind die Grenzen im
 Geobasisdatensatz 77-AG mit der Bezeichnung Waldgrenzenplan gemäss Anhang 1
-zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011 5) eigentümerverbindlich.
+zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011 11) eigentümerverbindlich.
 Bei Bedarf erstellt die Abteilung Wald des Departements Bau, Verkehr und Umwelt
 beglaubigte Auszüge des Waldgrenzenplans.
 
@@ -552,24 +506,23 @@ SIEGRIST
 Staatsschreiber
 PFIRTER
 
-1)
-2)
-3)
-4)
-5)
+8)
 
-AGS Bd. 14 S. 557; 1996 S. 2
-AGS Bd. 12 S. 33
-AGS 1996 S. 308
-AGS Bd. 5 S. 5
+SAR 713.100
+AGS 1999 S. 1 (SAR 931.100)
+10)
+AGS 1999 S. 16 (SAR 931.110)
+11)
 SAR 740.111
+9)
 
-11
+10
 
 931.111
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+16.12.1998
 23.11.2005
 23.11.2005
 23.11.2005
@@ -630,11 +583,9 @@ Beschluss
 22.08.2018
 22.08.2018
 22.08.2018
-12.09.2018
-
-12
 
 Inkrafttreten
+01.03.1999
 01.01.2006
 01.01.2006
 01.01.2006
@@ -695,9 +646,9 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
 
 Element
+Erlass
 § 12
 § 13 Abs. 1
 § 14 Abs. 1
@@ -758,9 +709,9 @@ Titel 6.
 § 32 Abs. 5
 § 32 Abs. 6
 § 38
-§ 30 Abs. 1, lit. a)
 
 Änderung
+Erstfassung
 totalrevidiert
 geändert
 geändert
@@ -821,9 +772,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-geändert
 
 AGS Fundstelle
+1999 S. 1
 2005 S. 771
 2005 S. 771
 2005 S. 772
@@ -884,7 +835,8 @@ AGS Fundstelle
 2018/6-05
 2018/6-05
 2018/6-05
-2018/7-07
+
+11
 
 931.111
 Beschluss
@@ -895,12 +847,19 @@ Beschluss
 12.09.2018
 12.09.2018
 12.09.2018
+12.09.2018
 29.05.2019
 29.05.2019
 29.05.2019
 29.05.2019
 29.05.2019
 29.05.2019
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+
+12
 
 Inkrafttreten
 01.01.2019
@@ -910,14 +869,20 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
 30.06.2019
 30.06.2019
 30.06.2019
 30.06.2019
 30.06.2019
 30.06.2019
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
+§ 30 Abs. 1, lit. a)
 § 30 Abs. 1, lit. b)
 § 30 Abs. 1, lit. c)
 § 30 Abs. 1, lit. d)
@@ -931,6 +896,10 @@ Titel 5bis.
 § 31a
 § 31b
 § 31c
+Ingress
+§ 31a
+§ 31b
+§ 37
 
 Änderung
 geändert
@@ -938,6 +907,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -946,6 +916,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2018/7-07
@@ -955,19 +929,24 @@ AGS Fundstelle
 2018/7-07
 2018/7-07
 2018/7-07
+2018/7-07
 2019/3-17
 2019/3-17
 2019/3-17
 2019/3-17
 2019/3-17
 2019/3-17
-
-13
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
 
 931.111
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 Ingress
 Ingress
 Titel 1.
@@ -1022,270 +1001,272 @@ Titel 1.
 § 30 Abs. 2
 Titel 5bis.
 § 31a
+§ 31a
+§ 31b
 § 31b
 § 31c
 Titel 6.
+
+Beschluss
+16.12.1998
+21.05.2008
+22.08.2018
+13.03.2024
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+25.05.2011
+22.08.2018
+22.08.2018
+22.08.2018
+23.11.2005
+23.11.2005
+23.11.2005
+25.05.2011
+25.05.2011
+23.11.2005
+25.05.2011
+25.05.2011
+25.05.2011
+29.05.2019
+23.11.2005
+29.05.2019
+25.05.2011
+25.05.2011
+25.05.2011
+23.11.2005
+23.11.2005
+23.11.2005
+23.11.2005
+25.05.2011
+23.11.2005
+23.11.2005
+23.11.2005
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+23.11.2005
+29.05.2019
+29.05.2019
+13.03.2024
+29.05.2019
+13.03.2024
+29.05.2019
+22.08.2018
+
+Inkrafttreten
+01.03.1999
+01.01.2009
+01.01.2019
+01.07.2024
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.09.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2006
+01.01.2006
+01.01.2006
+01.09.2011
+01.09.2011
+01.01.2006
+01.09.2011
+01.09.2011
+01.09.2011
+30.06.2019
+01.01.2006
+30.06.2019
+01.09.2011
+01.09.2011
+01.09.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.09.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2006
+30.06.2019
+30.06.2019
+01.07.2024
+30.06.2019
+01.07.2024
+30.06.2019
+01.01.2019
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+Titel geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+
+AGS Fundstelle
+1999 S. 1
+2008 S. 473
+2018/6-05
+2024/04-03
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2011/4-02
+2018/6-05
+2018/6-05
+2018/6-05
+2005 S. 771
+2005 S. 771
+2005 S. 772
+2011/4-02
+2011/4-02
+2005 S. 772
+2011/4-02
+2011/4-02
+2011/4-02
+2019/3-17
+2005 S. 772
+2019/3-17
+2011/4-02
+2011/4-02
+2011/4-02
+2005 S. 772
+2005 S. 772
+2005 S. 773
+2005 S. 773
+2011/4-02
+2005 S. 773
+2005 S. 773
+2005 S. 773
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2005 S. 773
+2019/3-17
+2019/3-17
+2024/04-03
+2019/3-17
+2024/04-03
+2019/3-17
+2018/6-05
+
+13
+
+931.111
+Element
 § 32
 § 32 Abs. 1
 § 32 Abs. 2
 § 32 Abs. 2
-
-14
-
-Beschluss
-21.05.2008
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-22.08.2018
-25.05.2011
-22.08.2018
-22.08.2018
-22.08.2018
-23.11.2005
-23.11.2005
-23.11.2005
-25.05.2011
-25.05.2011
-23.11.2005
-25.05.2011
-25.05.2011
-25.05.2011
-29.05.2019
-23.11.2005
-29.05.2019
-25.05.2011
-25.05.2011
-25.05.2011
-23.11.2005
-23.11.2005
-23.11.2005
-23.11.2005
-25.05.2011
-23.11.2005
-23.11.2005
-23.11.2005
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-23.11.2005
-29.05.2019
-29.05.2019
-29.05.2019
-29.05.2019
-22.08.2018
-22.08.2018
-22.08.2018
-25.05.2011
-22.08.2018
-
-Inkrafttreten
-01.01.2009
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.09.2011
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2006
-01.01.2006
-01.01.2006
-01.09.2011
-01.09.2011
-01.01.2006
-01.09.2011
-01.09.2011
-01.09.2011
-30.06.2019
-01.01.2006
-30.06.2019
-01.09.2011
-01.09.2011
-01.09.2011
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.09.2011
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2006
-30.06.2019
-30.06.2019
-30.06.2019
-30.06.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.09.2011
-01.01.2019
-
-Änderung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-Titel geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-aufgehoben
-geändert
-aufgehoben
-
-AGS Fundstelle
-2008 S. 473
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2018/6-05
-2011/4-02
-2018/6-05
-2018/6-05
-2018/6-05
-2005 S. 771
-2005 S. 771
-2005 S. 772
-2011/4-02
-2011/4-02
-2005 S. 772
-2011/4-02
-2011/4-02
-2011/4-02
-2019/3-17
-2005 S. 772
-2019/3-17
-2011/4-02
-2011/4-02
-2011/4-02
-2005 S. 772
-2005 S. 772
-2005 S. 773
-2005 S. 773
-2011/4-02
-2005 S. 773
-2005 S. 773
-2005 S. 773
-2018/7-07
-2018/7-07
-2018/7-07
-2018/7-07
-2018/7-07
-2018/7-07
-2018/7-07
-2018/7-07
-2005 S. 773
-2019/3-17
-2019/3-17
-2019/3-17
-2019/3-17
-2018/6-05
-2018/6-05
-2018/6-05
-2011/4-02
-2018/6-05
-
-931.111
-Element
 § 32 Abs. 3
 § 32 Abs. 3
 § 32 Abs. 4
@@ -1298,9 +1279,16 @@ Element
 § 32 Abs. 6
 § 33
 § 34
+§ 37
 § 38
 
+14
+
 Beschluss
+22.08.2018
+22.08.2018
+25.05.2011
+22.08.2018
 25.05.2011
 22.08.2018
 21.05.2008
@@ -1313,9 +1301,14 @@ Beschluss
 22.08.2018
 21.05.2008
 23.11.2005
+13.03.2024
 22.08.2018
 
 Inkrafttreten
+01.01.2019
+01.01.2019
+01.09.2011
+01.01.2019
 01.09.2011
 01.01.2019
 01.01.2009
@@ -1328,9 +1321,14 @@ Inkrafttreten
 01.01.2019
 01.01.2009
 01.01.2006
+01.07.2024
 01.01.2019
 
 Änderung
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -1343,9 +1341,14 @@ geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
+aufgehoben
 eingefügt
 
 AGS Fundstelle
+2018/6-05
+2018/6-05
+2011/4-02
+2018/6-05
 2011/4-02
 2018/6-05
 2008 S. 473
@@ -1358,6 +1361,5 @@ AGS Fundstelle
 2018/6-05
 2008 S. 473
 2005 S. 774
+2024/04-03
 2018/6-05
-
-15
