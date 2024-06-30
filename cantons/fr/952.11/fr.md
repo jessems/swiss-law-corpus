@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Reglement über die öffentlichen Gaststätten"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.11/versions/8602/show_as_json"
+version: "2024-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.11/versions/8603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les établissements publics
 
 (REPu)
 
-du 16.11.1992 (version entrée en vigueur le 01.02.2022)
+du 16.11.1992 (version entrée en vigueur le 01.07.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -603,6 +603,12 @@ Arrête:
 
 <sup>3</sup> Après utilisation, il retourne sans délai la formule à la préfecture qui veille, pour chaque établissement, au respect du nombre d'heures autorisé.
 
+###### Art. 67a Utilisation des locaux
+
+<sup>1</sup> En dehors des heures d'ouverture autorisées, l'exploitant ne peut servir des mets ou des boissons qu'aux personnes qui vivent dans son ménage ou sont contractuellement à son service.
+
+Sauf motifs valables, tels que l'entretien des installations, la présence de tiers dans les espaces de consommation est interdite.
+
 ###### Art. 68 …
 
 ###### Art. 69 Patente H – Période et horaire d'ouverture
@@ -945,6 +951,7 @@ BL/AGS 1992 f 470 / d 471
 | 29.06.2020 | Art. 3b | titre modifié | 01.07.2020 | 2020_082 |
 | 29.06.2020 | Art. 3b al. 1 | modifié | 01.07.2020 | 2020_082 |
 | 08.04.2022 | Art. 44 al. 1 | modifié | 01.02.2022 | 2022_046 |
+| 18.06.2024 | Art. 67a | introduit | 01.07.2024 | 2024_045 |
 
 # Tableau des modifications – Par article
 
@@ -1144,6 +1151,7 @@ BL/AGS 1992 f 470 / d 471
 | Art. 66 | modifié | 11.12.2012 | 01.01.2013 | 2012_124 |
 | Art. 67 | modifié | 02.12.1996 | 01.01.1997 | BL/AGS 1996 f 761 / d 772 |
 | Art. 67 | modifié | 21.12.1999 | 01.01.2000 | BL/AGS 1999 f 563 / d 577 |
+| Art. 67a | introduit | 18.06.2024 | 01.07.2024 | 2024_045 |
 | Art. 68 | modifié | 21.12.1999 | 01.01.2000 | BL/AGS 1999 f 563 / d 577 |
 | Art. 68 | abrogé | 11.12.2012 | 01.01.2013 | 2012_124 |
 | Art. 69 | modifié | 02.12.1996 | 01.01.1997 | BL/AGS 1996 f 761 / d 772 |
