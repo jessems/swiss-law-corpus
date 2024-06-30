@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "959.312"
 title: "Geldspielverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.312/versions/2936/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.312/versions/3522/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33110"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geldspielverordnung
 
 (GSV)
 
-Vom 11.11.2020 (Stand 01.01.2021)
+Vom 11.11.2020 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -88,15 +88,7 @@ beschliesst:
 
 <sup>3</sup> Die Bewilligungsbehörde kann weitere Auskünfte verlangen.
 
-###### § 7 Bewilligungsgebühr
-
-<sup>1</sup> Die Bewilligungsgebühr beträgt je nach Aufwand Fr. 200.– bis Fr. 1'200.–.
-
-<sup>2</sup> Bleibt der Wert der verkauften Lose oder der geleisteten Einsätze unter der bewilligten Summe aller Einsätze, entsteht daraus kein Anspruch auf eine Gebührenreduktion.
-
-<sup>3</sup> Wird eine bewilligte Lotterie aus stichhaltigen Gründen nicht durchgeführt, kann die Bewilligungsbehörde die Durchführung der Lotterie innert der folgenden drei Monate ohne zusätzliche Gebühr gestatten.
-
-<sup>4</sup> Wird die Bewilligung storniert, ist eine Gebühr von Fr. 100.– zu entrichten.
+###### § 7 \* …
 
 ###### § 8 Durchführung
 
@@ -171,12 +163,7 @@ beschliesst:
 
 <sup>2</sup> Das DFR bewilligt alle anderen Kleinlotterien.
 
-###### § 16 Bewilligungsgebühr
-
-<sup>1</sup> Die Bewilligungsgebühr beträgt je nach Aufwand
-
-- a) bei Zuständigkeit des DFR Fr. 300.– bis Fr. 800.–.
-- b) bei Zuständigkeit des Regierungsrats Fr. 800.-- bis Fr. 1'600.–.
+###### § 16 \* …
 
 ###### § 17 Abrechnung
 
@@ -211,9 +198,7 @@ beschliesst:
 
 <sup>2</sup> Bei der Berechnung der Sieg- und Platzquoten werden Abweichungen aus programmtechnischen Gründen bis zu 1 % toleriert.
 
-###### § 21 Bewilligungsgebühr
-
-<sup>1</sup> Die Bewilligungsgebühr beträgt je nach Aufwand Fr. 800.– bis Fr. 1'200.– pro Bewilligung.
+###### § 21 \* …
 
 ## 2.3. Kleine Pokerturniere
 
@@ -223,7 +208,7 @@ beschliesst:
 
 <sup>2</sup> Eine erteilte Bewilligung ist nicht übertragbar.
 
-<sup>3</sup> Bewilligungen für kleine Pokerturniere sind gebührenpflichtig. Die Gebühr beträgt je nach Aufwand mindestens Fr. 100.– und maximal Fr. 300.–.
+<sup>3</sup> … \*
 
 ###### § 23 Gesuche
 
@@ -289,14 +274,7 @@ beschliesst:
 
 <sup>3</sup> Das Gesuch für eine Spiellokalbewilligung ist mittels ausgefülltem Gesuchformular und den im Formular geforderten Unterlagen einzureichen.
 
-###### § 32 Gebühren
-
-<sup>1</sup> Es gelten folgende Gebührenansätze:
-
-- a) für die Behandlung von Gesuchen um Erteilung oder Änderung einer Bewilligung für Spiellokale je nach Aufwand Fr. 100.– bis Fr. 500.–,
-- b) für die Kontrolle von Spiellokalen pro Stunde (Aufwand, die Reisezeit eingeschlossen) Fr. 120.–.
-
-<sup>2</sup> Bei ungewöhnlich geringem oder grossem Aufwand kann die Gebühr angemessen herabgesetzt oder erhöht werden.
+###### § 32 \* …
 
 ###### § 33 Räumliche Voraussetzungen und Aufsicht
 
@@ -349,12 +327,22 @@ Trivigno
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.11.2020 | 01.01.2021 | Erlass | Erstfassung | 2020/15-24 |
+| 13.03.2024 | 01.07.2024 | § 7 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 16 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 21 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 22 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 32 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2020 | 01.01.2021 | Erstfassung | 2020/15-24 |
+| § 7 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 16 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 21 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 22 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 32 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SAR 959.300
 [^2]: SR 935.51
