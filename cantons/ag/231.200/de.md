@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.200"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/3051/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/3447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/95"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-Vom 22.02.2005 (Stand 01.01.2022)
+Vom 22.02.2005 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -85,9 +85,9 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-###### § 9 d) Gebühren und Entschädigungen
+###### § 9 d) Entschädigungen \*
 
-<sup>1</sup> Für die von der Prüfungskommission durchgeführten Prüfungen werden Gebühren von Fr. 500.– bis Fr. 2'000.– erhoben. Der Regierungsrat bestimmt innerhalb dieses Rahmens durch Verordnung die Gebühr für die einzelnen Prüfungen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Der Regierungsrat regelt die Entschädigung der Kommissionsmitglieder.
 
@@ -289,6 +289,8 @@ Dr. Grünenfelder
 | 23.03.2021 | 01.01.2022 | § 22 Abs. 2 | geändert | 2021/12-14 |
 | 23.03.2021 | 01.01.2022 | § 22 Abs. 3 | eingefügt | 2021/12-14 |
 | 23.03.2021 | 01.01.2022 | § 26 Abs. 1 | geändert | 2021/12-14 |
+| 19.09.2023 | 01.07.2024 | § 9 | Titel geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 9 Abs. 1 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -296,6 +298,8 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 22.02.2005 | 01.01.2006 | Erstfassung | 2005 S. 554 |
 | § 8 Abs. 3 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 361 |
+| § 9 | 19.09.2023 | 01.07.2024 | Titel geändert | 2024/04-01 |
+| § 9 Abs. 1 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 14 | 17.09.2019 | 01.04.2020 | Titel geändert | 2020/1-06 |
 | § 14 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | § 14 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
