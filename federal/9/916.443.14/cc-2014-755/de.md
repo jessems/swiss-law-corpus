@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht)"
 short: "EDAV-Ht"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-755-20220101-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2014-755-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ein-, Durch- und Ausfuhr von Heimtieren
 
 (EDAV-Ht)
 
-vom 28. November 2014 (Stand am 1. Januar 2022)
+vom 28. November 2014 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -40,14 +40,14 @@ Diese Verordnung gilt für die Ein-, Durch- und Ausfuhr von Heimtieren, die:
 Soweit diese Verordnung keine besondere Regelung enthält, sind anwendbar:
 
 - a. die Verordnung vom 18. November 2015[^4] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten;
-- b. die Verordnung vom 18. November 2015[^5] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen.[^6]
+- b.[^5] die Verordnung vom 18. November 2015[^6] über die Ein‑, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland.[^7]
 
 <sup>3</sup>
 
 Die folgenden Verordnungen bleiben vorbehalten:
 
-- a. Tierschutzverordnung vom 23. April 2008[^7];
-- b. Verordnung vom 4. September 2013[^8] über den Verkehr mit Tieren und Pflanzen geschützter Arten.
+- a. Tierschutzverordnung vom 23. April 2008[^8];
+- b. Verordnung vom 4. September 2013[^9] über den Verkehr mit Tieren und Pflanzen geschützter Arten.
 
 ###### Art. 2 Begriffe
 
@@ -57,57 +57,59 @@ In dieser Verordnung bedeuten:
 - b. *Halterin, Halter:* natürliche Person mit der tatsächlichen, nicht nur vorübergehenden Verfügungsgewalt über das Tier, die im Heimtierpass oder in der Veterinärbescheinigung als Besitzerin oder Besitzer eingetragen ist;
 - c. *berechtigte Tierärztin, berechtigter Tierarzt:* Tierärztin oder Tierarzt, die oder der gemäss dem jeweiligen nationalen Recht die Tätigkeiten durchführen darf, die in dieser Verordnung vorgesehen sind;
 - d. *Einfuhr:* dauerhafte oder vorübergehende Verbringung von Heimtieren in das Einfuhrgebiet;
-- e. *Einfuhrgebiet:* das schweizerische Staatsgebiet einschliesslich der Zollausschlussgebiete (Samnaun und Sampuoir) und die Zollanschlussgebiete (Fürstentum Liechtenstein, Büsingen und Campione);
-- f. *Drittstaaten:* alle Staaten, ausgenommen die Mitgliedstaaten der Europäischen Union (EU), Island, Norwegen, die Schweiz und Liechtenstein.
+- e.[^10] *Einfuhrgebiet:* das schweizerische Staatsgebiet einschliesslich der Zollausschlussgebiete (Samnaun und Sampuoir) sowie die Zollanschlussgebiete (Fürstentum Liechtenstein und Büsingen);
+- f.[^11] *Drittstaaten*: alle Staaten ausser den EU-Mitgliedstaaten, Island und Norwegen sowie ohne das Gebiet von Nordirland.
 
 # 2. Kapitel: Bestimmungen für die Einfuhr
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 3 Höchstzahlen für die Einfuhr von Heimtieren aus Drittstaaten
+###### Art. 3[^12]
 
-<sup>1</sup> Bei der Einfuhr von Heimtieren aus Drittstaaten dürfen höchstens fünf Heimtiere nach den Bestimmungen dieser Verordnung mitgeführt werden. Werden mehr Tiere mitgeführt, so gilt für alle Tiere die Verordnung vom 18. November 2015[^9] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten.[^10]
+###### Art. 4[^13] Einfuhr von Heimtieren aus Drittstaaten über die Landesflughäfen
+
+Die Einfuhr von Heimtieren aus Drittstaaten im Luftverkehr ohne vollständige grenztierärztliche Untersuchung in einem EU-Mitgliedstaat, Island oder Norwegen oder in Nordirland (direkter Luftverkehr) muss über einen der drei Flughäfen Zürich, Genf oder Basel (Landesflughäfen) erfolgen.
+
+###### Art. 5[^14] Vorbehalt der Massnahmen zur Verhinderung einer Seuchenverschleppung
+
+Die vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) nach Artikel 24 Absatz 3 Buchstabe a TSG zur Verhinderung einer Seuchenverschleppung erlassenen Massnahmen bleiben vorbehalten.
+
+## 2. Abschnitt: Hunde, Katzen und Frettchen
+
+###### Art. 6 Einteilung der Staaten und Gebiete[^15]
+
+<sup>1</sup>
+
+Für die Regelung der Einfuhr von Hunden, Katzen und Frettchen werden die Staaten und Gebiete eingeteilt in:
+
+- a.[^16] EU-Mitgliedstaaten und weitere europäische Staaten und Gebiete, die einen von der EU anerkannten Heimtierpass verwenden;
+- b. andere Staaten und Gebiete mit günstiger Seuchenlage bezüglich Tollwut; und
+- c. Staaten und Gebiete, in denen urbane Tollwut nicht ausgeschlossen werden kann.
+
+<sup>2</sup> Die Staaten und Gebiete nach Absatz 1 sind in Anhang 3 aufgeführt.
+
+###### Art. 6a[^17] Höchstzahl für die Einfuhr aus Drittstaaten
+
+<sup>1</sup> Bei der Einfuhr von Hunden, Katzen und Frettchen aus Drittstaaten dürfen insgesamt höchstens fünf Tiere nach den Bestimmungen dieser Verordnung mitgeführt werden. Werden mehr Tiere mitgeführt, so gilt für alle Tiere die Verordnung vom 18. November 2015[^18] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten.
 
 <sup>2</sup>
 
-Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) bewilligt die Einfuhr von mehr als fünf Heimtieren auf Gesuch hin, wenn:
+Das BLV bewilligt die Einfuhr von mehr als fünf Hunden, Katzen oder Frettchen auf Gesuch hin, wenn:
 
 - a. die Einfuhr vorübergehend ist;
 - b. die Halterin, der Halter oder eine ermächtigte Person die Tiere für die Teilnahme an Wettbewerben, Ausstellungen oder Sportveranstaltungen oder zum Training für solche Anlässe mit sich führt; und
 - c.
   die Halterin, der Halter oder die ermächtigte Person nachweist, dass die Tiere:
   - 1. für diese Zwecke angemeldet oder bei einer Vereinigung, die solche Anlässe durchführt, registriert sind, und
-  - 2. mindestens sechs Monate alt sind; vorbehalten bleibt das Erfordernis eines höheren Alters für bestimmte Heimtiere aus tierseuchenpolizeilichen Gründen.
+  - 2. mindestens sechs Monate alt sind; vorbehalten bleibt das Erfordernis eines höheren Alters aus tierseuchenpolizeilichen Gründen.
 
-<sup>3</sup> Das BLV kann mit der Bewilligung die Anzahl der einzuführenden Heimtiere beschränken und die Höchstdauer des Aufenthalts festlegen.
+<sup>3</sup> Das BLV kann in der Bewilligung die Anzahl der einzuführenden Hunde, Katzen und Frettchen beschränken und die Höchstdauer des Aufenthalts festlegen.
 
 <sup>4</sup> Die Bewilligung ist bei der Einreise mitzuführen und den Kontrollorganen unaufgefordert vorzuweisen.
 
-###### Art. 4 Einfuhr von Heimtieren aus Drittstaaten über die Landesflughäfen
+###### Art. 7[^19] Höchstzahl für die Einfuhr aus EU-Mitgliedstaaten, Island und Norwegen sowie aus Nordirland
 
-Die Einfuhr von Heimtieren aus Drittstaaten im Luftverkehr ohne vollständige grenztierärztliche Untersuchung in einem EU-Mitgliedstaat, Island oder Norwegen (direkter Luftverkehr) muss über einen der drei Flughäfen Zürich, Genf oder Basel (Landesflughäfen) erfolgen.
-
-###### Art. 5[^11] Vorbehalt der Massnahmen zur Verhinderung einer Seuchenverschleppung
-
-Die vom BLV nach Artikel 24 Absatz 3 Buchstabe a TSG zur Verhinderung einer Seuchenverschleppung erlassenen Massnahmen bleiben vorbehalten.
-
-## 2. Abschnitt: Hunde, Katzen und Frettchen
-
-###### Art. 6 Einteilung der Staaten und Territorien
-
-<sup>1</sup>
-
-Für die Regelung der Einfuhr von Hunden, Katzen und Frettchen werden die Staaten und Territorien eingeteilt in:
-
-- a. EU-Mitgliedstaaten und weitere europäische Staaten, die einen von der EU anerkannten Heimtierpass verwenden;
-- b. andere Staaten und Territorien mit günstiger Seuchenlage bezüglich Tollwut; und
-- c. Staaten und Territorien, in denen urbane Tollwut nicht ausgeschlossen werden kann.
-
-<sup>2</sup> Die Staaten und Territorien nach Absatz 1 sind in Anhang 3 aufgeführt.
-
-###### Art. 7 Höchstzahl
-
-<sup>1</sup> Für die Einfuhr von Hunden, Katzen und Frettchen aus EU-Mitgliedstaaten, Island und Norwegen gelten die in Artikel 3 Absätze 1 und 2 festgelegte Höchstzahl und die entsprechenden Anforderungen für Ausnahmen sinngemäss. Werden mehr Tiere mitgeführt, so gilt für alle Tiere die Verordnung vom 18. November 2015[^12] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU‑Mitgliedstaaten, Island und Norwegen.[^13]
+<sup>1</sup> Für die Einfuhr von Hunden, Katzen und Frettchen aus EU-Mitgliedstaaten, Island und Norwegen sowie aus Nordirland gelten die nach Artikel 6*a* Absätze 1 und 2 festgelegte Höchstzahl und die entsprechenden Anforderungen für Ausnahmen sinngemäss. Werden mehr Tiere mitgeführt, so gilt für alle Tiere die Verordnung vom 18. November 2015[^20] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU‑Mitgliedstaaten, Island und Norwegen sowie Nordirland.
 
 <sup>2</sup> Es ist keine Bewilligung erforderlich.
 
@@ -140,11 +142,11 @@ Sie muss ausgefüllt und unterzeichnet sein von:
 - a. einer von der zuständigen Behörde des Herkunftslandes bezeichneten amtlichen Tierärztin oder einem amtlichen Tierarzt; oder
 - b. einer berechtigten Tierärztin oder einem berechtigten Tierarzt; diese Einträge sind von der zuständigen Behörde mittels Sichtvermerk zu bestätigen.
 
-<sup>3</sup> Sie muss eine von der Halterin, vom Halter oder von der ermächtigten Person unterzeichnete Erklärung enthalten, die bestätigt, dass das Heimtier nicht zum Zweck der Eigentumsübertragung eingeführt wird.[^14]
+<sup>3</sup> Sie muss eine von der Halterin, vom Halter oder von der ermächtigten Person unterzeichnete Erklärung enthalten, die bestätigt, dass das Heimtier nicht zum Zweck der Eigentumsübertragung eingeführt wird.[^21]
 
 <sup>4</sup> Bei der Einfuhr im direkten Luftverkehr gilt sie bis zur Kontrolle an einem Landesflughafen, längstens jedoch für die Dauer von zehn Tagen ab dem Ausstellungsdatum.
 
-<sup>5</sup> Bei der Einfuhr aus einem Drittstaat via EU-Mitgliedstaaten, Island oder Norwegen kann anstelle eines Heimtierpasses die mit dem Kontrollvermerk eines dieser Staaten versehene Veterinärbescheinigung genutzt werden. Diese gilt für die Dauer von vier Monaten ab dem Ausstellungsdatum oder bis zum Ablaufdatum der gültigen Tollwutimpfung, je nachdem, welcher Tag früher eintritt.
+<sup>5</sup> Bei der Einfuhr aus einem Drittstaat via EU-Mitgliedstaaten, Island oder Norwegen oder via Nordirland kann anstelle eines Heimtierpasses die mit dem Kontrollvermerk eines dieser Staaten oder Gebiete versehene Veterinärbescheinigung genutzt werden. Diese gilt für die Dauer von vier Monaten ab dem Ausstellungsdatum oder bis zum Ablaufdatum der gültigen Tollwutimpfung, je nachdem, welcher Tag früher eintritt.[^22]
 
 ###### Art. 11 Tollwutimpfung
 
@@ -163,9 +165,9 @@ Die Tollwutimpfung ist gültig ab:
 
 <sup>5</sup> Die Impfung muss im Einklang mit den Impfvorschriften des Herstellers erfolgen.
 
-###### Art. 12 Tiere aus der EU und aus weiteren europäischen Staaten<br>mit einem von der EU anerkannten Heimtierpass
+###### Art. 12 Tiere aus der EU und aus weiteren europäischen Staaten oder Gebieten mit einem von der EU anerkannten Heimtierpass[^23]
 
-<sup>1</sup> Hunde, Katzen und Frettchen aus Staaten nach Artikel 6 Absatz 1 Buchstabe a müssen von einem Heimtierpass begleitet sein.
+<sup>1</sup> Hunde, Katzen und Frettchen aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstabe a müssen von einem Heimtierpass begleitet sein.[^24]
 
 <sup>2</sup> Die Tiere müssen gültig gegen Tollwut geimpft sein. Die Impfung muss im Heimtierpass eingetragen sein.
 
@@ -176,15 +178,15 @@ Tiere unter 12 Wochen ohne Tollwutimpfung und Tiere zwischen 12 und 16 Wochen mi
 - a. eine Erklärung der Halterin oder des Halters nach den Anforderungen nach Anhang 4 Ziffer 5 mitgeführt wird, wonach die Tiere seit der Geburt keinen Kontakt mit wild lebenden Tieren von Arten hatten, die für Tollwut empfänglich sind; oder
 - b. die Tiere ihre Mutter begleiten, von der sie noch abhängig sind und die gemäss Heimtierpass vor der Geburt der Tiere eine Tollwutimpfung erhalten hat.
 
-<sup>4</sup> Das BLV kann in begründeten Fällen auf Gesuch hin Ausnahmen von der Tollwutimpfpflicht bewilligen, beispielsweise für Tiere als Umzugsgut, die nachgewiesenermassen aus medizinischen Gründen nicht geimpft werden dürfen.
+<sup>4</sup> Das BLV kann in begründeten Fällen auf Gesuch hin Ausnahmen von der Tollwutimpfpflicht bewilligen, beispielsweise für Tiere als Übersiedlungsgut, die nachgewiesenermassen aus medizinischen Gründen nicht geimpft werden dürfen.[^25]
 
-###### Art. 13 Tiere aus Staaten und Territorien mit günstiger Seuchenlage <br>bezüglich Tollwut
+###### Art. 13 Tiere aus Staaten und Gebieten mit günstiger Seuchenlage <br>bezüglich Tollwut
 
-<sup>1</sup> Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstabe b müssen von einer Veterinärbescheinigung begleitet sein.
+<sup>1</sup> Hunde, Katzen und Frettchen aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstabe b müssen von einer Veterinärbescheinigung begleitet sein.
 
-<sup>2</sup> Tiere aus dem Einfuhrgebiet oder einem Staat nach Artikel 6 Absatz 1 Buchstabe a, für die ein Heimtierpass mitgeführt wird und die gültig gegen Tollwut geimpft wurden, können nach vorübergehendem Aufenthalt ohne Veterinärbescheinigung aus einem Staat oder Territorium nach Artikel 6 Absatz 1 Buchstabe b eingeführt oder wiedereingeführt werden.
+<sup>2</sup> Tiere aus dem Einfuhrgebiet oder aus einem Staat oder Gebiet nach Artikel 6 Absatz 1 Buchstabe a, für die ein Heimtierpass mitgeführt wird und die gültig gegen Tollwut geimpft wurden, können nach vorübergehendem Aufenthalt ohne Veterinärbescheinigung aus einem Staat oder Gebiet nach Artikel 6 Absatz 1 Buchstabe b eingeführt oder wiedereingeführt werden.[^26]
 
-<sup>3</sup> Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstabe b müssen gültig gegen Tollwut geimpft sein. Die Impfung muss in der Veterinärbescheinigung eingetragen sein.
+<sup>3</sup> Hunde, Katzen und Frettchen aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstabe b müssen gültig gegen Tollwut geimpft sein. Die Impfung muss in der Veterinärbescheinigung eingetragen sein.
 
 <sup>4</sup>
 
@@ -193,39 +195,39 @@ Tiere unter 12 Wochen ohne Tollwutimpfung und Tiere zwischen 12 und 16 Wochen mi
 - a. eine Erklärung der Halterin oder des Halters nach den Anforderungen nach Anhang 4 Ziffer 5 mitgeführt wird, wonach die Tiere seit der Geburt keinen Kontakt mit wild lebenden Tieren von Arten hatten, die für Tollwut empfänglich sind; oder
 - b. die Tiere ihre Mutter begleiten, von der sie noch abhängig sind und die gemäss Veterinärbescheinigung vor der Geburt der Tiere eine Tollwutimpfung erhalten hat.
 
-###### Art. 14 Tiere aus Staaten und Territorien, in denen urbane Tollwut <br>nicht ausgeschlossen werden kann
+###### Art. 14 Tiere aus Staaten und Gebieten, in denen urbane Tollwut <br>nicht ausgeschlossen werden kann
 
-<sup>1</sup> Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstabe c müssen von einer Veterinärbescheinigung begleitet sein.
+<sup>1</sup> Hunde, Katzen und Frettchen aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstabe c müssen von einer Veterinärbescheinigung begleitet sein.
 
 <sup>2</sup>
 
 In der Veterinärbescheinigung muss bestätigt werden, dass:
 
 - a. eine gültige Tollwutimpfung durchgeführt worden ist; und
-- b. eine Titrierung von Antikörpern auf Tollwut in einem Laboratorium durchgeführt worden ist, das von der Europäischen Kommission anerkannt ist; das BLV publiziert eine Liste der anerkannten Laboratorien im Internet[^15].
+- b. eine Titrierung von Antikörpern auf Tollwut in einem Laboratorium durchgeführt worden ist, das von der Europäischen Kommission anerkannt ist; das BLV publiziert eine Liste der anerkannten Laboratorien im Internet[^27].
 
 <sup>3</sup>
 
-Werden Tiere aus einem Staat oder Territorium nach Artikel 6 Absatz 1 Buchstabe c eingeführt, die aus dem Einfuhrgebiet oder aus einem Staat nach Artikel 6 Absatz 1 Buchstabe a stammen, so ist keine Veterinärbescheinigung erforderlich für Tiere, bei denen:
+Werden Tiere aus einem Staat oder Gebiet nach Artikel 6 Absatz 1 Buchstabe c eingeführt, die aus dem Einfuhrgebiet oder aus einem Staat oder Gebiet nach Artikel 6 Absatz 1 Buchstabe a stammen, so ist keine Veterinärbescheinigung erforderlich für Tiere, bei denen:[^28]
 
-- a. die Tollwutimpfung und die Titrierung im Einfuhrgebiet oder in einem Staat nach Artikel 6 Absatz 1 Buchstabe a erfolgt sind; und
+- a.[^29] die Tollwutimpfung und die Titrierung im Einfuhrgebiet oder in einem Staat oder Gebiet nach Artikel 6 Absatz 1 Buchstabe a erfolgt sind; und
 - b. Impfung und Titrierung gültig sind und entweder im Heimtierpass eingetragen oder speziell ausgewiesen sind.
 
-<sup>4</sup> Für Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstabe c, die im direkten Luftverkehr eingeführt werden, ist eine Bewilligung des BLV erforderlich. Gesuche müssen spätestens 21 Tage vor der Ankunft der Tiere beim BLV eingereicht werden und die zur Überprüfung der Einhaltung der Einfuhrbestimmungen notwendigen Dokumente enthalten.
+<sup>4</sup> Für Hunde, Katzen und Frettchen aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstabe c, die im direkten Luftverkehr eingeführt werden, ist eine Bewilligung des BLV erforderlich. Gesuche müssen spätestens 21 Tage vor der Ankunft der Tiere beim BLV eingereicht werden und die zur Überprüfung der Einhaltung der Einfuhrbestimmungen notwendigen Dokumente enthalten.
 
-###### Art. 15 Titrierung für Tiere aus Staaten und Territorien,<br>in denen urbane Tollwut nicht ausgeschlossen werden kann
+###### Art. 15 Titrierung für Tiere aus Staaten und Gebieten,<br>in denen urbane Tollwut nicht ausgeschlossen werden kann
 
-<sup>1</sup> Die Titrierung für Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstabe c muss auf der Grundlage neutralisierender Antikörper von mindestens 0,5 IE/ml bei einer Probe durchgeführt werden, die eine berechtigte Tierärztin oder ein berechtigter Tierarzt mindestens 30 Tage nach der Impfung und drei Monate vor der Einfuhr entnommen hat.
+<sup>1</sup> Die Titrierung für Hunde, Katzen und Frettchen aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstabe c muss auf der Grundlage neutralisierender Antikörper von mindestens 0,5 IE/ml bei einer Probe durchgeführt werden, die eine berechtigte Tierärztin oder ein berechtigter Tierarzt mindestens 30 Tage nach der Impfung und drei Monate vor der Einfuhr entnommen hat.
 
-<sup>2</sup> Die Frist von drei Monaten gilt nicht im Fall der Wiedereinfuhr eines Tiers, aus dessen Heimtierpass hervorgeht, dass die Titrierung mit positivem Ergebnis durchgeführt worden ist, bevor dieses Tier das Einfuhrgebiet, das Gebiet eines EU‑Mitgliedstaats, von Island oder von Norwegen verlassen hat.
+<sup>2</sup> Die Frist von drei Monaten gilt nicht im Fall der Wiedereinfuhr eines Tiers, aus dessen Heimtierpass hervorgeht, dass die Titrierung mit positivem Ergebnis durchgeführt worden ist, bevor dieses Tier das Einfuhrgebiet, einen EU-Mitgliedstaat, Island oder Norwegen oder Nordirland verlassen hat.[^30]
 
 <sup>3</sup> Die Titrierung muss bei einer Auffrischungsimpfung nach Artikel 11 Absatz 2 Buchstabe b nicht wiederholt werden.
 
 <sup>4</sup>
 
-Werden Tiere aus einem Staat oder Territorium nach Artikel 6 Absatz 1 Buchstabe c eingeführt, die aus einem Staat oder Territorium nach Artikel 6 Absatz 1 Buchstabe b stammen, so ist keine Titrierung erforderlich, wenn:
+Werden Tiere aus einem Staat oder Gebiet nach Artikel 6 Absatz 1 Buchstabe c eingeführt, die aus einem Staat oder Gebiet nach Artikel 6 Absatz 1 Buchstabe a oder b stammen, so ist keine Titrierung erforderlich, wenn:[^31]
 
-- a. die Halterin, der Halter oder die ermächtigte Person eine selbst unterzeichnete Erklärung nach den Anforderungen nach Anhang 4 Ziffer 5 vorlegt, nach der die Tiere bei der Durchfuhr durch den Staat oder das Territorium nach Artikel 6 Absatz 1 Buchstabe c keinen Kontakt zu Tieren von Arten hatten, die für Tollwut empfänglich sind; und
+- a. die Halterin, der Halter oder die ermächtigte Person eine selbst unterzeichnete Erklärung nach den Anforderungen nach Anhang 4 Ziffer 5 vorlegt, nach der die Tiere bei der Durchfuhr durch den Staat oder das Gebiet nach Artikel 6 Absatz 1 Buchstabe c keinen Kontakt zu Tieren von Arten hatten, die für Tollwut empfänglich sind; und
 - b. die Tiere während des Transports das gesicherte Beförderungsmittel oder das Gelände eines internationalen Flughafens nicht verlassen haben.
 
 ## 3. Abschnitt: Vögel
@@ -259,7 +261,7 @@ In den folgenden Fällen gelten für die Durchfuhr die Bestimmungen für die Ein
 
 ###### Art. 19 Vorweispflicht
 
-Bei der Ein- und Durchfuhr von Heimtieren, für die das Mitführen eines Heimtierpasses, einer Veterinärbescheinigung oder einer Bewilligung vorgeschrieben ist, hat die Halterin, der Halter oder die ermächtigte Person dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^16] den Heimtierpass, die Veterinärbescheinigung oder die Bewilligung vorzuweisen.
+Bei der Ein- und Durchfuhr von Heimtieren, für die das Mitführen eines Heimtierpasses, einer Veterinärbescheinigung oder einer Bewilligung vorgeschrieben ist, hat die Halterin, der Halter oder die ermächtigte Person dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^32] den Heimtierpass, die Veterinärbescheinigung oder die Bewilligung vorzuweisen.
 
 ###### Art. 20 Übersetzung der Dokumente
 
@@ -281,7 +283,7 @@ Bei der Einfuhr in und bei der Durchfuhr durch die Zollausschlussgebiete finden 
 
 Das BAZG kann bei der Durchführung der Kontrollen bei Heimtieren, die im direkten Luftverkehr aus Drittstaaten eingeführt werden, den grenztierärztlichen Dienst beiziehen.
 
-###### Art. 23a[^17] Datenbekanntgabe
+###### Art. 23a[^33] Datenbekanntgabe
 
 Transportgesellschaften, die Heimtiere transportieren, müssen den Vollzugsbehörden bei Verdacht auf Widerhandlungen gegen die Tierseuchen- oder Tierschutzgesetzgebung auf Anfrage die Daten zur betroffenen Halterin, zum betroffenen Halter oder zur ermächtigten Person herausgeben.
 
@@ -293,7 +295,7 @@ Bei der Einfuhr von Hunden, Katzen und Frettchen kontrolliert das BAZG die Einha
 
 ###### Art. 25 Vermerk der Kontrolle
 
-Bei Hunden, Katzen und Frettchen, die aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c ein- oder durchgeführt werden, vermerkt das BAZG die Kontrolle im Heimtierpass oder in der Veterinärbescheinigung.
+Bei Hunden, Katzen und Frettchen, die aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstaben b und c ein- oder durchgeführt werden, vermerkt das BAZG die Kontrolle im Heimtierpass oder in der Veterinärbescheinigung.
 
 ###### Art. 26 Meldungen
 
@@ -308,9 +310,9 @@ Bei Hunden, Katzen und Frettchen, die im direkten Luftverkehr aus Drittstaaten e
 
 ## 3. Abschnitt: Zusätzliche Bestimmungen für Kontrollen bei der Ein- und Durchfuhr von Vögeln
 
-###### Art. 27[^18]
+###### Art. 27[^34]
 
-Für Vögel aus Drittstaaten ist vom grenztierärztlichen Dienst eine vollständige grenztierärztliche Kontrolle nach der Verordnung vom 18. November 2015[^19] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten durchzuführen.
+Für Vögel aus Drittstaaten ist vom grenztierärztlichen Dienst eine vollständige grenztierärztliche Kontrolle nach der Verordnung vom 18. November 2015[^35] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten durchzuführen.
 
 ## 4. Abschnitt: Massnahmen
 
@@ -353,7 +355,7 @@ Die amtliche Tierärztin oder der amtliche Tierarzt des Kantons oder des grenzti
 
 ###### Art. 32
 
-<sup>1</sup> Die Gebühren für Bewilligungen und Kontrollen des BLV richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^20]. Sie werden der Halterin, dem Halter oder der ermächtigten Person auferlegt.
+<sup>1</sup> Die Gebühren für Bewilligungen und Kontrollen des BLV richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^36]. Sie werden der Halterin, dem Halter oder der ermächtigten Person auferlegt.
 
 <sup>2</sup> Die Halterin, der Halter oder die ermächtigte Person muss zudem für sämtliche Kosten aufkommen, die durch Kontrollen der kantonalen Veterinärbehörden sowie durch Massnahmen entstehen, die von kantonalen Veterinärbehörden oder vom grenztierärztlichen Dienst angeordnet werden.
 
@@ -365,11 +367,11 @@ Die amtliche Tierärztin oder der amtliche Tierarzt des Kantons oder des grenzti
 
 <sup>2</sup> Der Heimtierpass ist nach den international harmonisierten Vorgaben herzustellen. Er darf nur an in der Schweiz tätige Tierärztinnen und Tierärzte mit kantonaler Berufsausübungsbewilligung abgegeben werden.
 
-<sup>3</sup> Die Gebühren für die Herstellung und den Vertrieb des Heimtierpasses richten sich nach der Gebührenverordnung Publikationen vom 23. November 2005[^21]. Sie werden den Tierärztinnen und Tierärzten auferlegt.
+<sup>3</sup> Die Gebühren für die Herstellung und den Vertrieb des Heimtierpasses richten sich nach der Gebührenverordnung Publikationen vom 23. November 2005[^37]. Sie werden den Tierärztinnen und Tierärzten auferlegt.
 
 ###### Art. 34 Ausstellung
 
-<sup>1</sup> Der schweizerische Heimtierpass darf nur von Tierärztinnen und Tierärzten mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz und von Tierärztinnen und Tierärzten mit Anstellung bei einer Person mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz ausgestellt werden. Nur sie dürfen Angaben zum Tier und zur Halterin oder zum Halter in den Heimtierpass eintragen.[^22]
+<sup>1</sup> Der schweizerische Heimtierpass darf nur von Tierärztinnen und Tierärzten mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz und von Tierärztinnen und Tierärzten mit Anstellung bei einer Person mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz ausgestellt werden. Nur sie dürfen Angaben zum Tier und zur Halterin oder zum Halter in den Heimtierpass eintragen.[^38]
 
 <sup>2</sup>
 
@@ -379,7 +381,7 @@ Bei der Ausstellung eines Heimtierpasses muss die Tierärztin oder der Tierarzt 
 - b. Name und Kontaktinformation der Halterin oder des Halters;
 - c. Nummer des abgegebenen Heimtierpasses.
 
-<sup>2bis</sup> Für Hunde müssen die Tierärztinnen und Tierärzte die Nummern der ausgestellten Heimtierpässe in der zentralen Datenbank nach Artikel 30 Absatz 2 TSG erfassen.[^23]
+<sup>2bis</sup> Für Hunde müssen die Tierärztinnen und Tierärzte die Nummern der ausgestellten Heimtierpässe in der zentralen Datenbank nach Artikel 30 Absatz 2 TSG erfassen.[^39]
 
 <sup>3</sup> Die Daten sind während dreier Jahre aufzubewahren.
 
@@ -413,7 +415,7 @@ Anhang 1
 
 # Liste der Heimtiere
 
-Es gilt Anhang I der Verordnung (EG) Nr. 576/2013[^24], der folgende Heimtiere vorsieht:
+Es gilt Anhang I der Verordnung (EU) Nr. 2016/429[^40], der folgende Heimtiere vorsieht:
 
 - 1. Hunde;
 - 2. Katzen;
@@ -423,8 +425,10 @@ Es gilt Anhang I der Verordnung (EG) Nr. 576/2013[^24], der folgende Heimtiere v
 - 6. Vögel, ausgenommen Hühner, Truthühner, Perlhühner, Enten, Gänse, Wachteln, Tauben, Fasane, Rebhühner und Laufvögel (*Ratitae*);
 - 7. Reptilien;
 - 8. Amphibien;
-- 9. Zierfische und für Zierzwecke gehaltene Wassertiere;
-- 10. wirbellose Tiere, ausgenommen Bienen und Krustentiere.
+- 9. Wassertiere, die zu Zierzwecken gehalten werden;
+- 10. wirbellose Tiere, ausgenommen Bienen, Weichtiere des Stammes *Mollusca* und Krebstiere des Unterstammes *Crustacea*.
+- [tab]
+- [tab]
 
 Anhang 2
 
@@ -432,11 +436,11 @@ Anhang 3
 
 (Art. 6 Abs. 2)
 
-# Einteilung der Staaten und Territorien
+# Einteilung der Staaten und Gebiete
 
-Es gilt die folgende Einteilung der Staaten und Territorien:
+Es gilt die folgende Einteilung der Staaten und Gebiete:
 
-a. EU-Mitgliedstaaten und weitere europäische Staaten und Territorien, <br>die einen von der EU anerkannten Heimtierpass verwenden:
+a. EU-Mitgliedstaaten und weitere europäische Staaten und Gebiete, <br>die einen von der EU anerkannten Heimtierpass verwenden:
 
 - 1.
   die EU-Mitgliedstaaten, einschliesslich:
@@ -446,7 +450,7 @@ a. EU-Mitgliedstaaten und weitere europäische Staaten und Territorien, <br>die 
   - 1.4 Französisch-Guayana, Guadeloupe, Martinique, Mayotte und Réunion
   - 1.5 Grönland
 - 2.
-  die folgenden weiteren europäischen Staaten und Territorien, die einen von der EU anerkannten Heimtierpass verwenden:
+  die folgenden weiteren europäischen Staaten und Gebiete, die einen von der EU anerkannten Heimtierpass verwenden:
   - 2.1 Andorra
   - 2.2 Gibraltar
   - 2.3 Island
@@ -456,7 +460,7 @@ a. EU-Mitgliedstaaten und weitere europäische Staaten und Territorien, <br>die 
   - 2.7 San Marino
   - 2.8 Vatikanstadt
 
-b. die folgenden Staaten und Territorien mit günstiger Seuchenlage bezüglich <br>Tollwut:
+b. die folgenden Staaten und Gebiete mit günstiger Seuchenlage bezüglich <br>Tollwut:
 
 - 1. Antigua und Barbuda
 - 2. Argentinien
@@ -506,9 +510,9 @@ b. die folgenden Staaten und Territorien mit günstiger Seuchenlage bezüglich <
 - 46. Vereinigtes Königreich ohne Nordirland
 - 47. Wallis und Futuna
 
-c. die folgenden Staaten und Territorien, in denen urbane Tollwut nicht ausgeschlossen werden kann:
+c. die folgenden Staaten und Gebiete, in denen urbane Tollwut nicht ausgeschlossen werden kann:
 
-Alle Staaten und Territorien, die nicht in den Buchstaben a und b aufgelistet sind.
+Alle Staaten und Gebiete, die nicht in den Buchstaben a und b aufgelistet sind.
 
 Anhang 4
 
@@ -521,18 +525,18 @@ Anhang 4
 - 1.1
   Technische Anforderungen:
   - 1.1.1 passiver RFID-Chip;
-  - 1.1.2 HDX-Übertragung oder FDX-B-Übertragung nach der ISO-Norm 11784:1996/Amd 2:2010[^25];
-  - 1.1.3 ablesbar mit einem Lesegerät, das der ISO-Norm 11785:1996/Cor 1:2008[^26] entspricht.
+  - 1.1.2 HDX-Übertragung oder FDX-B-Übertragung nach der ISO-Norm 11784:1996/Amd 2:2010[^41];
+  - 1.1.3 ablesbar mit einem Lesegerät, das der ISO-Norm 11785:1996/Cor 1:2008[^42] entspricht.
 - 1.2 Ist ein Tier mit einem anderen Mikrochip versehen, so muss die Halterin, der Halter oder die ermächtigte Person bei jeder Kontrolle die für das Ablesen des Mikrochips erforderlichen Mittel zur Verfügung stellen.
 
-## 2. Heimtierpass für Tiere aus Staaten nach Artikel 6 Absatz 1 Buchstabe a
+## 2. Heimtierpass für Tiere aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstabe a
 
-- 2.1 Für den Heimtierpass für Tiere aus Staaten nach Artikel 6 Absatz 1 Buchstabe a gelten die Anforderungen nach Anhang III der Durchführungsverordnung (EU) Nr. 577/2013[^27].
+- 2.1 Für den Heimtierpass für Tiere aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstabe a gelten die Anforderungen nach Anhang III der Durchführungsverordnung (EU) Nr. 577/2013[^43].
 - 2.2 In Heimtierpässen aus Staaten, die nicht der EU angehören, müssen das Emblem der EU und Angaben, die auf diese hinweisen, durch die Angaben über das betreffende Land ersetzt sein.
 
-## 3. Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c
+## 3. Veterinärbescheinigung für Tiere aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstaben b und c
 
-Für die Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c gelten die Anforderungen nach Anhang IV der Durchführungsverordnung (EU) Nr. 577/2013[^28].
+Für die Veterinärbescheinigung für Tiere aus Staaten und Gebieten nach Artikel 6 Absatz 1 Buchstaben b und c gelten die Anforderungen nach Anhang IV der Durchführungsverordnung (EU) Nr. 577/2013[^44].
 
 ## 4. Tollwutimpfung
 
@@ -542,21 +546,21 @@ Für die Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Art
   - 4.1.2 rekombinanter Wirkstoff, der das immunisierende Glykoprotein des Tollwutvirus in einem Lebendvirusvektor exprimiert.
 - 4.2
   Anforderungen an den Impfstoff bei Verabreichung:
-  - 4.2.1 in der Schweiz: Zulassung nach dem Heilmittelgesetz vom 15. Dezember 2000[^29];
+  - 4.2.1 in der Schweiz: Zulassung nach dem Heilmittelgesetz vom 15. Dezember 2000[^45];
   - 4.2.2 in einem EU-Mitgliedstaat: Genehmigung für das Inverkehrbringen nach den europäischen Vorschriften;
-  - 4.2.3 in einem Drittstaat: Einhaltung der Anforderungen nach den Kapiteln 1.1.8 und 2.1.13 des *Manuel des tests de diagnostic et des va**c**cins pour les animaux terrestres*[^30] der Weltorganisation für Tiergesundheit.
+  - 4.2.3 in einem Drittstaat: Einhaltung der Anforderungen nach den Kapiteln 1.1.8 und 3.1.18 des *Manuel des tests de diagnostic et des vaccins pour les animaux terrestres*[^46] der Weltorganisation für Tiergesundheit.
 
 ## 5. Erklärungen
 
-Für die Erklärungen nach den Artikeln 12 Absatz 3 Buchstabe a, 13 Absatz 4 Buchstabe a und 15 Absatz 4 Buchstabe a gelten die Anforderungen nach Anhang I der Durchführungsverordnung (EU) Nr. 577/2013[^31].
+Für die Erklärungen nach den Artikeln 12 Absatz 3 Buchstabe a, 13 Absatz 4 Buchstabe a und 15 Absatz 4 Buchstabe a gelten die Anforderungen nach Anhang I der Durchführungsverordnung (EU) Nr. 577/2013[^47].
 
 Anhang 5
 
 (Art. 16 Abs. 1)
 
-# Massnahmen vor der Einfuhr von Vögeln in Bezug <br>auf die Veterinärbescheinigung
+# Massnahmen vor der Einfuhr von Vögeln in Bezug auf die Veterinärbescheinigung
 
-Es gelten die Anforderungen nach den Anhängen II und III der Entscheidung 2007/<br>25/EG[^32].
+Es gelten die Anforderungen nach der Delegierten Verordnung (EU) 2021/1933[^48] sowie der Durchführungsverordnung (EU) 2021/1938[^49].
 
 Anhang 6
 
@@ -566,45 +570,62 @@ Anhang 6
 
 I
 
-Die Verordnung vom 18. April 2007[^33] über die Einfuhr von Heimtieren wird aufgehoben.
+Die Verordnung vom 18. April 2007[^50] über die Einfuhr von Heimtieren wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^34]
+…[^51]
 
 [^1]: SR 916.40
 [^2]: SR 0.916.026.81
 [^3]: Fassung gemäss Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
 [^4]: SR 916.443.10
-[^5]: SR 916.443.11
-[^6]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^7]: SR 455.1
-[^8]: SR 453.0
-[^9]: SR 916.443.10
-[^10]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^11]: Fassung gemäss Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^12]: SR 916.443.11
-[^13]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^14]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^15]: www.blv.admin.ch > Tiere > Reisen mit Heimtieren > Hunde, Katzen und Frettchen
-[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^17]: Eingefügt durch Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^18]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^19]: SR 916.443.10
-[^20]: SR 916.472
-[^21]: [AS 2005 5433. AS 2014 4329 Art. 8]. Siehe heute: die Gebührenverordnung Publikationen vom 19. Nov. 2014 (SR 172.041.11).
-[^22]: Fassung gemäss Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^23]: Eingefügt durch Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^24]: Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates vom 12. Juni 2013 über die Verbringung von Heimtieren zu anderen als Handelszwecken und zur Aufhebung der Verordnung (EG) Nr. 998/2003, Fassung gemäss ABl. L 178 vom 28.6.2013, S. 1.
-[^25]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^26]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^27]: Siehe Fussnote zu Anhang 3.
-[^28]: Siehe Fussnote zu Anhang 3.
-[^29]: SR 812.21
-[^30]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, Version 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne.
-[^31]: Siehe Fussnote zu Anhang 3.
-[^32]: Entscheidung 2007/25/EG der Kommission vom 22. Dez. 2006 hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza und zur Regelung der Verbringung von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2020/2107, ABl. L 425 vom 16.12.2020, S 103.
-[^33]: [AS 2007 2769; 2008 4191; 2012 2865; 2013 2141, 3111 Anhang Ziff. II 3; 2014 2243 Anhang Ziff. 4, 4055]
-[^34]: Die Änderungen können unter AS 2014 4521 konsultiert werden.
+[^5]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^6]: SR 916.443.11
+[^7]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^8]: SR 455.1
+[^9]: SR 453.0
+[^10]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^11]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^12]: Aufgehoben durch Ziff. I der V vom 31. Mai 2024, mit Wirkung seit 1. Juli 2024 (AS 2024 271).
+[^13]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^14]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^15]: Ausdruck gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^16]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^17]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^18]: SR 916.443.10
+[^19]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^20]: SR 916.443.11
+[^21]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^22]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^23]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^24]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^25]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^26]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^27]: www.blv.admin.ch > Tiere > Reisen mit Heimtieren > Hunde, Katzen und Frettchen
+[^28]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^29]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^30]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^31]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 271).
+[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^33]: Eingefügt durch Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^34]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^35]: SR 916.443.10
+[^36]: SR 916.472
+[^37]: [AS 2005 5433. AS 2014 4329 Art. 8]. Siehe heute: die Gebührenverordnung Publikationen vom 19. Nov. 2014 (SR 172.041.11).
+[^38]: Fassung gemäss Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^39]: Eingefügt durch Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^40]: Verordnung (EU) Nr. 2016/429 des Europäischen Parlaments und des Rates vom 9. März 2016 zu Tierseuchen und zur Änderung und Aufhebung einiger Rechtsakte im Bereich der Tiergesundheit («Tiergesundheitsrecht»), ABl. L 84 vom 31.3.2016, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2018/1629, ABl. L 272 vom 31.10.2018, S. 11.
+[^41]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^42]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^43]: Durchführungsverordnung (EU) Nr. 577/2013 der Kommission vom 28. Juni 2013 zu den Muster-Identifizierungsdokumenten für die Verbringung von Hunden, Katzen und Frettchen zu anderen als Handelszwecken, zur Erstellung der Listen der Gebiete und Drittländer sowie zur Festlegung der Anforderungen an Format, Layout und Sprache der Erklärungen zur Bestätigung der Einhaltung bestimmter Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates, ABl. L 178 vom 28.6.2013, S. 109; zuletzt geändert durch Durchführungsverordnung (EU) 2020/2016, ABl. L 415 vom 10.12.2020, S. 39.
+[^44]: Siehe Fussnote zu Anhang 3.
+[^45]: SR 812.21
+[^46]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, Version 2022; www.woah.org > Français > Ce que nous faisons > Normes > Codes et Manuels > Manuel terrestre > Accès.
+[^47]: Siehe Fussnote zu Anhang 3.
+[^48]: Delegierte Verordnung (EU) 2021/1933 der Kommission vom 14. Juli 2021 zur Ergänzung der Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates hinsichtlich der Vorschriften für die Verbringung von Heimvögeln zu anderen als Handelszwecken aus einem Gebiet oder Drittland in einen Mitgliedstaat, Fassung gemäss ABl. L 396 vom 10.11.2021, S. 4.
+[^49]: Durchführungsverordnung (EU) 2021/1938 der Kommission vom 9. November 2021 zur Festlegung des Musterausweises für die Verbringung von Heimvögeln zu anderen als Handelszwecken aus einem Gebiet oder Drittland in einen Mitgliedstaat und zur Aufhebung der Entscheidung 2007/25/EG, Fassung gemäss ABl. L 396 vom 10.11.2021, S. 47.
+[^50]: [AS 2007 2769; 2008 4191; 2012 2865; 2013 2141, 3111 Anhang Ziff. II 3; 2014 2243 Anhang Ziff. 4, 4055]
+[^51]: Die Änderungen können unter AS 2014 4521 konsultiert werden.
