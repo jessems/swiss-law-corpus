@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/669"
 title: "Verordnung vom 12. November 2003 über die behindertengerechte Gestaltung des öffentlichen Verkehrs (VböV)"
 short: "VböV"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2003-669-20201101-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2003-669-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die behindertengerechte Gestaltung<br>des öffentlichen Verk
 
 (VböV)
 
-vom 12. November 2003 (Stand am 1. November 2020)
+vom 12. November 2003 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -30,12 +30,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung legt fest, wie der öffentliche Verkehr zu gestalten ist, damit er den Bedürfnissen der Menschen mit Behinderungen (Behinderter) entspricht.
 
-<sup>2</sup>
-
-Zu diesem Zweck bestimmt sie:
-
-- a. die funktionalen Anforderungen an die Einrichtungen, die Fahrzeuge und die Dienstleistungen des öffentlichen Verkehrs;
-- b. die Voraussetzungen für die Gewährung von Finanzhilfen gestützt auf Artikel 23 BehiG.
+<sup>2</sup> Zu diesem Zweck bestimmt sie die funktionalen Anforderungen an die Einrichtungen, die Fahrzeuge und die Dienstleistungen des öffentlichen Verkehrs.[^2]
 
 ###### Art. 2 Geltungsbereich
 
@@ -46,7 +41,7 @@ Diese Verordnung gilt für:
 - a. Einrichtungen und Fahrzeuge des öffentlichen Verkehrs (Art. 3 Bst. b BehiG);
 - b. von allen beanspruchbare Dienstleistungen der Unternehmen des öffentlichen Verkehrs (Art. 3 Bst. e BehiG).
 
-<sup>2</sup> Unternehmen des öffentlichen Verkehrs sind die konzessionierten Transportunternehmen.[^2]
+<sup>2</sup> Unternehmen des öffentlichen Verkehrs sind die konzessionierten Transportunternehmen.[^3]
 
 <sup>3</sup>
 
@@ -58,7 +53,7 @@ Zu den Einrichtungen, Fahrzeugen und Dienstleistungen des öffentlichen Verkehrs
 - d. Kundenschalter;
 - e. Informations‑, Kommunikations‑, Billettbezugs- und Reservationssysteme sowie Notrufsysteme;
 - f. Toiletten und Parkplätze, die zu Haltepunkten gehören und überwiegend von Reisenden genutzt werden;
-- g. Nebenbetriebe gemäss Artikel 39 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957[^3];
+- g. Nebenbetriebe gemäss Artikel 39 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957[^4];
 - h. die Gestaltung des Ein- und Ausstiegs in ein bzw. aus einem Fahrzeug sowie die Türöffnungssysteme;
 - i. die Halteanforderungssysteme in den Fahrzeugen und an Haltepunkten mit Halt auf Verlangen.
 
@@ -72,11 +67,11 @@ Zu den Einrichtungen, Fahrzeugen und Dienstleistungen des öffentlichen Verkehrs
 
 <sup>3</sup> Die Unternehmen des öffentlichen Verkehrs verzichten möglichst auf eine Pflicht zur Voranmeldung, die nur für Behinderte gilt.
 
-###### Art. 3a[^4] Informationsplattform über die behindertengerechte Gestaltung <br>von Haltepunkten
+###### Art. 3a[^5] Informationsplattform über die behindertengerechte Gestaltung <br>von Haltepunkten
 
 <sup>1</sup> Eine vom Bundesamt für Verkehr (BAV) beauftragte Stelle betreibt eine öffentlich zugängliche Informationsplattform über die behindertengerechte Gestaltung der Haltepunkte des öffentlichen Verkehrs in der Schweiz.
 
-<sup>2</sup> Die Infrastrukturbetreiberinnen der interoperablen Strecken nach Artikel 15*a* Absatz 1 Buchstabe a der Eisenbahnverordnung vom 23. November 1983[^5] stellen auf dieser Plattform bis zum 16. Juni 2022 die Informationen nach den Artikeln 7 und 7*a* der Verordnung (EU) Nr. 1300/2014[^6] zur Behindertengerechtigkeit ihrer Haltepunkte des interoperablen Eisenbahnverkehrs bereit.
+<sup>2</sup> Die Infrastrukturbetreiberinnen der interoperablen Strecken nach Artikel 15*a* Absatz 1 Buchstabe a der Eisenbahnverordnung vom 23. November 1983[^6] stellen auf dieser Plattform bis zum 16. Juni 2022 die Informationen nach den Artikeln 7 und 7*a* der Verordnung (EU) Nr. 1300/2014[^7] zur Behindertengerechtigkeit ihrer Haltepunkte des interoperablen Eisenbahnverkehrs bereit.[^8]
 
 <sup>3</sup> Die übrigen Unternehmen des öffentlichen Verkehrs stellen auf der Plattform bis zum 31. Dezember 2023 die Informationen zur Behindertengerechtigkeit der Haltepunkte bereit.
 
@@ -102,7 +97,7 @@ Der Zugang zu Einrichtungen und Fahrzeugen des öffentlichen Verkehrs muss gewä
   für Hand- und Elektro-Rollstühle mit einem Gesamtgewicht von bis zu 300 kg:
   - 1. mit einer Länge von bis zu 1200 mm zuzüglich 50 mm für die Füsse,
   - 2. mit einer Breite von bis zu 700 mm zuzüglich 50 mm an jeder Seite für die Hände bei Fortbewegung;
-- b. für Rollatoren.[^7]
+- b. für Rollatoren.[^9]
 
 <sup>2</sup> Die Benützung der öffentlichen Verkehrsmittel soll in der Regel auch für Rollstühle mit kuppelbaren elektrischen Antriebsgeräten, für Behinderten-Elektroscooter und für ähnliche Fahrzeuge ermöglicht werden.
 
@@ -112,13 +107,13 @@ Der Zugang zu Einrichtungen und Fahrzeugen des öffentlichen Verkehrs muss gewä
 
 <sup>1</sup> Die Unternehmen des öffentlichen Verkehrs tragen den Risiken des Betriebs, denen Behinderte beim Aufenthalt in den Einrichtungen und Fahrzeugen in besonderem Ausmass ausgesetzt sind, angemessen Rechnung.
 
-<sup>2</sup> Möblierungselemente und Türen an Haltepunkten müssen leicht erkennbar sein. Witterungsunterstände und Warteräume sind für Behinderte leicht zugänglich und erkennbar auszugestalten.[^8]
+<sup>2</sup> Möblierungselemente und Türen an Haltepunkten müssen leicht erkennbar sein. Witterungsunterstände und Warteräume sind für Behinderte leicht zugänglich und erkennbar auszugestalten.[^10]
 
 ###### Art. 7 Bedienungselemente und Toiletten
 
 <sup>1</sup> Die zu bedienenden Einrichtungen sowie die Türöffnungs- und ‑schliesssysteme und die Halteanforderungssysteme müssen behindertengerecht gestaltet sein. Die Bedienungselemente sollen standardisiert sein.
 
-<sup>2</sup> Toiletten müssen so gestaltet sein, dass sie von altersbedingt eingeschränkten und von sehbehinderten Personen benützt werden können. Sie müssen in ausreichender Anzahl rollstuhlgängig sein.[^9]
+<sup>2</sup> Toiletten müssen so gestaltet sein, dass sie von altersbedingt eingeschränkten und von sehbehinderten Personen benützt werden können. Sie müssen in ausreichender Anzahl rollstuhlgängig sein.[^11]
 
 ###### Art. 8 Ausführungsbestimmungen
 
@@ -126,112 +121,25 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 
 # 3. Kapitel: Finanzhilfen
 
-## 1. Abschnitt: Finanzierungsgrundsätze
+## 1. Abschnitt: …
 
-###### Art. 9 Unterstützte Massnahmen
+###### Art. 9–11[^12]
 
-<sup>1</sup> Es werden Finanzhilfen für die Deckung der Mehrkosten vorzeitig realisierter Massnahmen gewährt.
+## 2. Abschnitt: …
 
-<sup>2</sup> Der Bund kann auch Finanzhilfen für die Entwicklung von Normen für die behindertengerechte Gestaltung des öffentlichen Verkehrs gewähren.
-
-<sup>3</sup> Finanzhilfen werden nur in den ersten 20 Jahren nach Inkrafttreten dieser Verordnung gewährt (Art. 23 BehiG).
-
-<sup>4</sup> Massnahmen gelten als vorzeitig realisiert, wenn sie vor dem Zeitpunkt ergriffen werden, der aus betriebswirtschaftlicher Sicht sinnvoll wäre. Das BAV entscheidet über die Vorzeitigkeit einer Massnahme.[^10] Dabei berücksichtigt es die Abschreibungssätze nach Artikel 11 der Verordnung des UVEK vom 18. Dezember 1995[^11] über das Rechnungswesen der konzessionierten Unternehmen.
-
-###### Art. 10 Finanzierungsschlüssel
-
-Die finanzielle Aufteilung zwischen Bund und Kantonen richtet sich nach den Grundsätzen des Eisenbahngesetzes vom 20. Dezember 1957[^12].
-
-###### Art. 11 Regionalverkehr und bestellte Angebote
-
-<sup>1</sup> Werden Fahrzeuge des regionalen Personenverkehrs umgerüstet oder neu beschafft, so richten sich die Finanzhilfen des Bundes und der Kantone nach dem Verteilschlüssel für die Abgeltungen gemäss Artikel 29*b* Absatz 2 der Verordnung vom 11. November 2009[^13] über die Abgeltung des regionalen Personenverkehrs.[^14]
-
-<sup>2</sup> Finanzhilfen werden in der Regel nur für vom Bund allein oder gemeinsam mit Kantonen bestellte Verkehrsangebote gewährt. Über Ausnahmen entscheidet das BAV[^15] im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
-
-## 2. Abschnitt: ...
-
-###### Art. 12–16[^16]
+###### Art. 12–16[^13]
 
 ## 3. Abschnitt: Verfahren
 
-###### Art. 17[^17] Umsetzungsprogramme
+###### Art. 17–23[^14]
 
-<sup>1</sup> Finanzhilfen werden nur gewährt, wenn die Unternehmen des öffentlichen Verkehrs dem BAV ein Umsetzungsprogramm einreichen, in welchem sie aufzeigen, wie die technischen Anforderungen innerhalb der gewährten Anpassungsfrist erfüllt werden.
+###### Art. 24[^15] Auszahlung und Rückforderung der Finanzhilfen
 
-<sup>2</sup>
+Die Auszahlung und die Rückforderung der Finanzhilfen des Bundes richten sich nach dem Subventionsgesetz vom 5. Oktober 1990[^16].
 
-Das Umsetzungsprogramm muss darlegen, welche Massnahmen für ein behindertengerechtes Angebot:
+###### Art. 25[^17] Mit den Finanzhilfen verknüpfte Bedingungen und Auflagen
 
-- a. bereits realisiert sind;
-- b. im Rahmen des für die Unternehmen üblichen Investitionsrhythmus getroffen werden sollen;
-- c. ausserhalb des üblichen Investitionsrhythmus bis zum Ende der Anpassungsfrist nach Artikel 22 Absatz 1 BehiG getroffen werden.
-
-<sup>3</sup> Es muss zudem die Kostenfolgen dieser Massnahmen aufzeigen.
-
-###### Art. 18 Umsetzungskonzept
-
-<sup>1</sup> Das BAV erstellt auf der Basis der Umsetzungsprogramme in Absprache mit den betroffenen Kantonen ein Umsetzungskonzept (Art. 23 Abs. 3 BehiG).
-
-<sup>2</sup> Die Unternehmen des öffentlichen Verkehrs können Finanzhilfen für Massnahmen beantragen, die Bestandteil des Umsetzungskonzeptes bilden.
-
-###### Art. 19 Gesuch
-
-<sup>1</sup> Der Gesuchsteller reicht das Beitragsgesuch dem BAV im Doppel ein.
-
-<sup>2</sup>
-
-Das Gesuch muss enthalten:
-
-- a. bei der vorzeitigen Anpassung von öffentlich zugänglichen Einrichtungen des öffentlichen Verkehrs ein Projekt mit Kostenvoranschlag;
-- b. bei vorzeitiger Umrüstung oder Neuanschaffung von Fahrzeugen die üblichen Offertunterlagen;
-- c. eine Auflistung der auf die Projekte anwendbaren Normen gemäss den entsprechenden Ausführungsbestimmungen mit der Angabe, inwiefern diese Normen erfüllt werden.
-
-<sup>3</sup> Das BAV kann im Einzelfall zusätzliche Unterlagen verlangen.
-
-###### Art. 20 Höhe der Finanzhilfen
-
-<sup>1</sup> Die Höhe der Finanzhilfen für die vorzeitige Anpassung bestehender Bauten, Anlagen und Fahrzeuge des öffentlichen Verkehrs richtet sich nach dem erforderlichen Aufwand für die kostengünstigste Erfüllung der im 2. Kapitel festgelegten funktionalen Anforderungen.
-
-<sup>2</sup> Das BAV entscheidet im Einzelfall über die Massnahmen, die für die kostengünstigste Erfüllung der in Artikel 5 Absatz 1 BehiG festgehaltenen Ziele für den Bereich des öffentlichen Verkehrs erforderlich sind.
-
-###### Art. 21 Anrechenbare Kosten
-
-<sup>1</sup> Anrechenbar sind die anteiligen Kosten für Projektierung und Vorbereitung, die Bau- und Baunebenkosten sowie die Aufwendungen für die erforderliche Umrüstung von Fahrzeugen. Übersteigen die Gesamtkosten oder einzelne Kostenelemente das für vergleichbare Vorhaben übliche Ausmass, so können die anrechenbaren Kosten entsprechend herabgesetzt werden.
-
-<sup>2</sup>
-
-Nicht anrechenbar sind:
-
-- a. die Kapitalkosten sowie die Entschädigungen an Behörden und Kommissionen;
-- b. die erhöhten Betriebskosten aus den Stillstandszeiten bei der Umrüstung von Fahrzeugen.
-
-<sup>3</sup> Das BAV bestimmt im Einzelfall die anrechenbaren Kosten.
-
-###### Art. 22 A-fonds-perdu-Beiträge und Darlehen
-
-<sup>1</sup> Für Anpassungen an Bauten und Anlagen können A-fonds-perdu-Beiträge bzw. variabel verzinsliche, bedingt rückzahlbare Darlehen gewährt werden. Dabei ist zu berücksichtigen, dass dem Unternehmen im Zeitraum zwischen dem vorgezogenen Investitionszeitpunkt und dem geplanten oder betriebswirtschaftlich sinnvollen Zeitpunkt keine zusätzliche Belastung in Form höherer Abschreibungsaufwendungen entsteht.
-
-<sup>2</sup> Für Anpassungen an Fahrzeuge können A-fonds-perdu-Beiträge gewährt werden.
-
-<sup>3</sup> Das BAV bestimmt im Einzelfall die Art der Mittelgewährung.
-
-###### Art. 23 Zusicherungen
-
-<sup>1</sup> Das BAV prüft die Beitragsgesuche anhand einheitlicher Kriterien. Bei einem positiven Ergebnis kann es Finanzhilfen im Rahmen der verfügbaren Kredite zusichern.
-
-<sup>2</sup> Das BAV führt eine Übersicht über die zugesicherten Beiträge und Darlehen. Diese umfasst die Gesamtsumme der Verpflichtungen, die gestützt auf die entsprechenden Finanzierungsbeschlüsse des Bundes und der Kantone eingegangen werden.
-
-###### Art. 24 Auszahlung und Rückforderung
-
-<sup>1</sup> Das BAV koordiniert mit den Kantonen die Auszahlung der Finanzhilfe im Rahmen der verfügbaren Mittel.
-
-<sup>2</sup> Im Übrigen richten sich Auszahlung und Rückforderung der Finanzhilfen des Bundes nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^18].
-
-###### Art. 25 Bedingungen und Auflagen
-
-<sup>1</sup> Das BAV kann bei der Zusicherung der Finanzhilfen Auflagen und Bedingungen festlegen.
-
-<sup>2</sup> Es überwacht, ob die Auflagen eingehalten und die Bedingungen erfüllt werden.
+Das BAV überwacht, ob die Auflagen eingehalten und die Bedingungen erfüllt werden, die mit den Finanzhilfen verknüpft sind.
 
 # 4. Kapitel: Inkrafttreten
 
@@ -240,20 +148,19 @@ Nicht anrechenbar sind:
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 [^1]: SR 151.3
-[^2]: Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3781).
-[^3]: SR 742.101
-[^4]: Eingefügt durch Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Nov. 2020 (AS 2020 2835).
-[^5]: SR 742.141.1
-[^6]: Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität, ABl. L 356 vom 12.12.2014, S. 110; geändert durch Durchführungsverordnung (EU) Nr. 2019/772 vom 16.5.2019 ABl. L 139 I vom 27.5.2019. S. 1.
-[^7]: Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3781).
-[^8]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5931).
-[^9]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5931).
-[^10]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Nov. 2020 (AS 2020 2835).
-[^11]: [AS 1996 458, 1999 1425. AS 2011 351 Art. 22]. Siehe heute: die V vom 18. Jan. 2011 (SR 742.221).
-[^12]: SR 742.101
-[^13]: SR 745.16
-[^14]: Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3781).
-[^15]: Ausdruck gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Nov. 2020 (AS 2020 2835). Diese Änd. wurde im ganzen Text vorgenommen.
-[^16]: Aufgehoben durch Ziff. I der V vom 25. Sept. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 3781).
-[^17]: Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3781).
-[^18]: SR 616.1
+[^2]: Fassung gemäss Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 198).
+[^3]: Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3781).
+[^4]: SR 742.101
+[^5]: Eingefügt durch Ziff. I der V vom 12. Juni 2020, in Kraft seit 1. Nov. 2020 (AS 2020 2835).
+[^6]: SR 742.141.1
+[^7]: Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität, ABl. L 356 vom 12.12.2014, S. 110; zuletzt geändert durch Durchführungsverordnung (EU) 2023/1694, ABl. L 222 vom 8.9.2023, S. 88.
+[^8]: Fassung gemäss Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 198).
+[^9]: Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3781).
+[^10]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5931).
+[^11]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5931).
+[^12]: Aufgehoben durch Ziff. I der V vom 1. Mai 2024, mit Wirkung seit 1. Juli 2024 (AS 2024 198).
+[^13]: Aufgehoben durch Ziff. I der V vom 25. Sept. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 3781).
+[^14]: Aufgehoben durch Ziff. I der V vom 1. Mai 2024, mit Wirkung seit 1. Juli 2024 (AS 2024 198).
+[^15]: Fassung gemäss Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 198).
+[^16]: SR 616.1
+[^17]: Fassung gemäss Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 198).
