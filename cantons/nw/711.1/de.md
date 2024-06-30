@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/229432/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/247487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "pdf"
 ---
@@ -13,24 +13,19 @@ format: "pdf"
 Gesetz
 zur Erhaltung und Förderung der Gesundheit *
 (Gesundheitsgesetz, GesG)
-vom 30. Mai 2007 (Stand 1. Januar 2020)
+vom 30. Mai 2007 (Stand 1. Juli 2024)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des
 Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)1), des Bundesgesetzes vom
 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz,
-PsyG)2), des Bundesgesetzes vom 30. September 2016 über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG)3), des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 4), des
+PsyG)2), des Bundesgesetzes vom 30. September 2016 über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG)3), des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)4), des
 Bundesgesetzes vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG)5), des Bundesgesetzes vom
 8. Oktober 2004 über die Transplantation von Organen, Geweben und
-Zellen
-(Transplantationsgesetz)6),
-des
-Bundesgesetzes
-vom
-19. Juni 2015 über das elektronische Patientendossier (EPDG)7), des
-Bundesgesetzes vom 18. März 2016 über die Registrierung von
-Krebserkrankungen (Krebsregistrierungsgesetz, KRG) 8), des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
-Krankheiten des Menschen (Epidemiengesetz, EpG) 9) und des Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)10),
+Zellen (Transplantationsgesetz)6), des Bundesgesetzes vom 19. Juni 2015 über das elektronische Patientendossier (EPDG)7), des Bundesgesetzes vom 18. März 2016 über die Registrierung von Krebserkrankungen (Krebsregistrierungsgesetz, KRG)8), des Bundesgesetzes vom
+28. September 2012 über die Bekämpfung übertragbarer Krankheiten
+des Menschen (Epidemiengesetz, EpG)9) und des Bundesgesetzes vom
+15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)10),
 beschliesst:
 
 SR 811.11
@@ -897,6 +892,10 @@ die Institution über die zweckentsprechenden medizinischen Einrichtungen verfü
 ein geeignetes Qualitätssicherungssystem vorhanden ist.
 1
 
+Die Leistungserbringer sind verpflichtet, sich angemessen an der
+Aus-, Fort- und Weiterbildung des Personals zu beteiligen. *
+1a
+
 Der Regierungsrat regelt die weiteren Voraussetzungen, die Pflichten
 und das Verfahren für die Bewilligungserteilung durch Verordnung.
 2
@@ -935,15 +934,15 @@ Voraussetzungen
 Investitionsdarlehen sind zu leisten, wenn:
 1.
 die Pflegebetten dem Bedarf gemäss kantonaler Pflegeheimplanung entspricht;
-2.
-das Projekt ausgearbeitet ist und das Baugesuch bei der Baubewilligungsbehörde eingereicht werden kann; und
 1
 
 15
 
 711.1
+2.
 3.
 
+das Projekt ausgearbeitet ist und das Baugesuch bei der Baubewilligungsbehörde eingereicht werden kann; und
 die neue Baute beziehungsweise die Erweiterung den Bedürfnissen der Pflegebedürftigen entspricht.
 
 Mit dem Bau darf erst nach Beitragszusicherung durch den Kanton begonnen werden. Der Regierungsrat kann ausnahmsweise bewilligen,
@@ -954,8 +953,7 @@ Art. 41c *
 
 Darlehenshöhe
 
-Der Kanton entrichtet je Pflegebett ein Investitionsdarlehen in der
-Höhe von Fr. 300'000.–.
+Der Kanton entrichtet je Pflegebett ein Investitionsdarlehen in der Höhe von Fr. 300'000.–.
 1
 
 Diese Darlehenshöhe entspricht dem Stand des Zürcher Baukostenindexes von 100 Punkten (Basis April 2012 = 100 Punkte). Das auszubezahlende Darlehen ist jeweils gestützt auf den Stand des Baukostenindexes bei Einreichung des Gesuchs um Zusicherung von Investitionsdarlehen festzulegen.
@@ -988,6 +986,9 @@ Je Betriebsjahr ist mindestens 1/33 des Darlehens zurückzuzahlen.
 Die ganzen oder anteilsmässigen Darlehensrückzahlungen haben jeweils bis spätestens am 31. Dezember zu erfolgen.
 2
 
+16
+
+711.1
 Art. 41f *
 
 Verfahren
@@ -996,9 +997,6 @@ Der Regierungsrat erlässt die erforderlichen Bestimmungen zum Verfahren, insbes
 Investitionsdarlehen, in einer Verordnung.
 1
 
-16
-
-711.1
 Art. 41g *
 
 Rückzahlung bei Zweckentfremdung
@@ -1040,6 +1038,9 @@ Untersuchung und Behandlung von Patientinnen und Patienten haben
 sich nach den anerkannten Berufsgrundsätzen, der Verhältnismässigkeit und der Wirtschaftlichkeit zu richten.
 1
 
+17
+
+711.1
 Die Patientinnen und Patienten haben Anspruch auf Achtung ihrer persönlichen Freiheit und ihrer Würde. Sie haben das Recht auf Information und Selbstbestimmung.
 2
 
@@ -1047,9 +1048,6 @@ Vorbehalten bleiben Zwangsmassnahmen, die dieses Gesetz oder
 andere Gesetze ausdrücklich vorsehen.
 3
 
-17
-
-711.1
 Art. 43a *
 
 Palliative Behandlung und Betreuung
@@ -1096,13 +1094,6 @@ Art. 45a *
 Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend oder endgültig einstellen, haben dies ihren Patientinnen und Patienten mitzuteilen.
 1
 
-Mit der Mitteilung ist der Hinweis auf die Wahlmöglichkeit der Patientinnen und Patienten zu verbinden, dass die sie betreffenden Aufzeichnungen entweder:
-1.
-an sie auszuhändigen sind; oder
-2.
-an eine von den Patientinnen und Patienten bezeichnete Gesundheitsfachperson weiterzuleiten sind.
-2
-
 27)
 28)
 
@@ -1112,6 +1103,13 @@ SR 810.21
 18
 
 711.1
+Mit der Mitteilung ist der Hinweis auf die Wahlmöglichkeit der Patientinnen und Patienten zu verbinden, dass die sie betreffenden Aufzeichnungen entweder:
+1.
+an sie auszuhändigen sind; oder
+2.
+an eine von den Patientinnen und Patienten bezeichnete Gesundheitsfachperson weiterzuleiten sind.
+2
+
 Art. 45b *
 
 3. im Todesfall
@@ -1154,6 +1152,13 @@ verlangen.
 Das Einsichtsrecht besteht nicht für persönliche Notizen der behandelnden Personen sowie für persönliche Angaben von Dritten.
 2
 
+29)
+
+NG 265.5
+
+19
+
+711.1
 Art. 47
 
 Berufsgeheimnis
@@ -1166,25 +1171,15 @@ beruflichen Stellung anvertraut wurden oder von denen sie bei der Ausübung ihre
 Sie sind vom Berufsgeheimnis befreit:
 1.
 bei Einwilligung der oder des Berechtigten;
-2
-
-29)
-
-NG 265.5
-
-19
-
-711.1
 2.
-3.
-4.
-5. *
-
 bei schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im
 Sinne des Schweizerischen Strafgesetzbuches30);
+3.
 gegenüber den Strafverfolgungsbehörden in Bezug auf Wahrnehmungen, die auf ein Delikt gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen;
+4.
 im Rahmen ihrer Meldepflicht gemäss Art. 32;
-…
+5. * …
+2
 
 Sofern die Patientin oder der Patient nicht andere Anweisungen gegeben hat oder aus den Umständen nicht auf einen Geheimhaltungswillen
 geschlossen werden muss, wird die Einwilligung vermutet für:
@@ -1212,6 +1207,15 @@ die Mutter und der Vater;
 die Geschwister.
 1
 
+30)
+31)
+
+SR 311.0
+SR 210
+
+20
+
+711.1
 5.2 Untersuchung, Behandlung und Pflege
 Art. 49
 
@@ -1229,20 +1233,9 @@ die Risiken und die Nebenwirkungen;
 4.
 die voraussichtliche Entwicklung des Gesundheitszustandes mit
 oder ohne vorgeschlagene Therapie;
-1
-
-30)
-31)
-
-SR 311.0
-SR 210
-
-20
-
-711.1
 5.
-
 die Kostenfolgen und die Deckung durch die Krankenversicherung.
+1
 
 Wenn sofortiges Handeln notwendig ist, kann die Aufklärung anschliessend erfolgen.
 2
@@ -1271,6 +1264,13 @@ Einschreiten der Kindes- und Erwachsenenschutzbehörde nach den
 Art. 378–381 ZGB32).
 1
 
+32)
+
+SR 210
+
+21
+
+711.1
 Art. 52 *
 
 Urteilsfähige, nicht handlungsfähige Patientinnen und
@@ -1292,13 +1292,6 @@ Lehnen Patientinnen oder Patienten beziehungsweise die Vertretung
 eine medizinische Massnahme ab, haben sie dies auf Verlangen der behandelnden Person unterschriftlich zu bestätigen und diese beziehungsweise die Institution von der Haftung zu entbinden.
 1
 
-32)
-
-SR 210
-
-21
-
-711.1
 Behandelnde Personen sind nicht verpflichtet, von Patientinnen und
 Patienten verlangte Massnahmen durchzuführen, die sie aus medizinischen, pflegerischen oder ethischen Gründen nicht verantworten können.
 2
@@ -1329,6 +1322,13 @@ Die vorzeitige Entlassung umfassend verbeiständeter oder urteilsunfähiger mind
 Die vorzeitige Entlassung von Patientinnen oder Patienten, die von einer Behörde eingewiesen wurden, ist nur mit deren Zustimmung zulässig.
 3
 
+33)
+
+SR 210
+
+22
+
+711.1
 Die Patientin oder der Patient, die gesetzliche Vertretung oder die einweisende Behörde haben schriftlich die Übernahme der Verantwortung
 für die vorzeitige Entlassung zu erklären.
 4
@@ -1353,13 +1353,6 @@ Für die vorzeitige Entlassung behördlich eingewiesener Patientinnen
 oder Patienten ist die Einweisungsbehörde zuständig.
 2
 
-33)
-
-SR 210
-
-22
-
-711.1
 3
 
 Die vorzeitige Entlassung muss medizinisch zu verantworten sein.
@@ -1397,6 +1390,16 @@ die Protokollierung der Einschränkung sowie die Information darüber
 richten sich nach Art. 383 f. ZGB36).
 1
 
+SR 210
+SR 210
+36)
+SR 210
+34)
+35)
+
+23
+
+711.1
 Der mündliche und schriftliche Verkehr der Patientin oder des Patienten mit ihren Angehörigen und Dritten kann ärztlicher Kontrolle unterstellt und eingeschränkt werden, sofern es zum Schutz der Patientin
 oder des Patienten sowie von Drittpersonen notwendig ist. Davon ausgenommen ist der Verkehr mit Behörden und Rechtsvertreterinnen oder
 Rechtsvertretern.
@@ -1414,16 +1417,6 @@ Bei Zwangsmassnahmen kann die Patientin oder der Patient eine
 nachträgliche gerichtliche Überprüfung verlangen.
 2
 
-SR 210
-SR 210
-36)
-SR 210
-34)
-35)
-
-23
-
-711.1
 5.3 Transplantation und Obduktion
 Art. 62
 
@@ -1458,6 +1451,13 @@ der Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine üb
 Die nächsten Angehörigen und die gesetzliche Vertretung können Einsicht in den Obduktionsbefund verlangen.
 3
 
+37)
+
+BBl 2004 5453
+
+24
+
+711.1
 6 Gesundheitsförderung und Prävention
 Art. 64
 
@@ -1474,13 +1474,6 @@ erfassen und zu stärken. Sie setzt sowohl bei den Verhaltensweisen als
 auch bei den Verhältnissen an, in denen Einzelpersonen und die Gesamtbevölkerung leben.
 2
 
-37)
-
-BBl 2004 5453
-
-24
-
-711.1
 Die Prävention hat zum Ziel, Gesundheitsgefährdungen frühzeitig zu
 erkennen, das Eintreten von Erkrankungen und Unfällen zu verhindern
 sowie das Ausmass von deren Folgen zu vermindern.
@@ -1523,6 +1516,9 @@ Fachstelle für Gesundheitsförderung und Prävention
 Der Kanton führt eine Fachstelle für Gesundheitsförderung und Prävention (Fachstelle) für die Bereiche Strategie, Projektentwicklung, -förderung und -umsetzung sowie Bildungs- und Öffentlichkeitsarbeit.
 1
 
+25
+
+711.1
 Er kann die Fachstelle zusammen mit anderen Kantonen führen oder
 Dritte damit beauftragen.
 2
@@ -1539,9 +1535,6 @@ Massnahmen;
 vernetzt die relevanten Stellen und Personen.
 3
 
-25
-
-711.1
 Art. 68
 
 Gemeinden
@@ -1588,6 +1581,13 @@ gemäss dem Volksschulgesetz38).
 
 Für die kantonalen Schulen obliegt diese Pflicht dem Kanton.
 
+38)
+
+NG 312.1, 312.11
+
+26
+
+711.1
 Die Fachstelle wird für die Bereiche der Gesundheitsförderung und der
 Prävention beigezogen.
 3
@@ -1607,13 +1607,6 @@ an Personen unter 18 Jahren;
 durch Automaten.
 1
 
-38)
-
-NG 312.1, 312.11
-
-26
-
-711.1
 Vom Verbot ausgenommen sind Automaten, bei denen geeignete
 Massnahmen den Verkauf an Kinder und Jugendliche unter 18 Jahren
 ausschliessen.
@@ -1650,11 +1643,18 @@ erklärt Impfungen gestützt auf Art. 22 EpG für obligatorisch;
 ordnet gestützt auf Art. 40 EpG Massnahmen gegenüber der Bevölkerung und bestimmten Personengruppen an.
 1
 
+39)
+
+SR 818.101
+
+27
+
+711.1
 Art. 75 *
 
 Durchführung von Massnahmen
 
-Die Kantonsärztin oder der Kantonsarzt vollzieht alle dem Kanton aufgrund der Epidemiengesetzgebung 40) zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
+Die Kantonsärztin oder der Kantonsarzt vollzieht alle dem Kanton aufgrund der Epidemiengesetzgebung40) zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
 1
 
 Die Direktion kann die Durchführung von Massnahmen zur Verhütung
@@ -1671,15 +1671,6 @@ Institutionen des Gesundheitswesens;
 weitere Organisationen.
 2
 
-39)
-40)
-
-SR 818.101
-SR 818.101
-
-27
-
-711.1
 Der Kanton leistet Beiträge an die Kosten, die den Beauftragten durch
 die Aufgabenübertragung entstanden sind.
 3
@@ -1712,6 +1703,16 @@ erforderlichen Daten notwendig ist.
 Die Übermittlung erfolgt über eine gesicherte elektronische Datenverbindung im elektronischen Abrufverfahren
 2
 
+SR 818.101
+SR 818.33
+42)
+SR 818.33
+40)
+41)
+
+28
+
+711.1
 7.3 Bestattungen
 Art. 78
 
@@ -1732,15 +1733,6 @@ Ort der Bestattung
 Verstorbene werden auf einem Friedhof ihrer Wohnsitzgemeinde bestattet.
 1
 
-41)
-42)
-
-SR 818.33
-SR 818.33
-
-28
-
-711.1
 Auf Wunsch einer verstorbenen Person oder ihrer nächsten Angehörigen kann die Bestattung auch in einer anderen Gemeinde erfolgen, sofern diese zustimmt.
 2
 
@@ -1771,6 +1763,9 @@ Machen mit der Bestattung beauftragte Dritte gegenüber der Politischen Gemeinde
 Werden Kosten Dritter übernommen, geht deren Anspruch von Gesetzes wegen auf die Politische Gemeinde über.
 4
 
+29
+
+711.1
 8 Heilmittel
 8.1 Arzneimittel
 8.1.1 Herstellung
@@ -1781,13 +1776,6 @@ Herstellungsbewilligung, Meldepflicht
 
 Die Bewilligungspflicht richtet sich nach dem Heilmittelgesetz43).
 
-43)
-
-SR 812.21
-
-29
-
-711.1
 Bewilligungen zur Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis oder nach eigener Formel werden auf Antrag
 der Kantonsapothekerin oder des Kantonsapothekers vom Amt erteilt.
 2
@@ -1822,6 +1810,16 @@ richtet sich nach Art. 24 HMG44) sowie Art. 41 und 42 der eidgenössischen Veror
 VAM)45).
 1
 
+SR 812.21
+SR 812.21
+45)
+SR 812.212.21
+43)
+44)
+
+30
+
+711.1
 Die Direktion bestimmt in einer Ausführungsbestimmung die verschreibungspflichtigen Arzneimittel, die von Berufskategorien gemäss Art. 52
 VAM angewendet werden dürfen.
 2
@@ -1837,15 +1835,6 @@ Privatapotheke von Medizinalpersonen
 Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte sind mit Bewilligung des Amtes berechtigt, zur Abgabe von Arzneimitteln eine Privatapotheke zu führen.
 1
 
-44)
-45)
-
-SR 812.21
-SR 812.212.21
-
-30
-
-711.1
 Tierärztinnen und Tierärzte sind mit Bewilligung der Kantonstierärztin
 oder des Kantonstierarztes berechtigt, zur Abgabe von Tierarzneimitteln
 eine Privatapotheke zu führen.
@@ -1884,6 +1873,15 @@ den Apothekerinnen und Apothekern sowie den Ärztinnen und Ärzten
 Informationen über Personen, die Betäubungsmittel oder Heilmittel beziehen, austauschen.
 1
 
+46)
+47)
+
+SR 812.21
+SR 812.212.21
+
+31
+
+711.1
 Der Datenaustausch darf besonders schützenswerte Personendaten
 umfassen und kann auch im Abrufverfahren erfolgen.
 2
@@ -1895,17 +1893,9 @@ Kreis der empfangs- oder zugriffsberechtigten Personen sowie die organisatorisch
 8.2 Gemeinsame Bestimmungen für Arzneimittel und
 Medizinprodukte
 Art. 87 *
-46)
-47)
 
 …
 
-SR 812.21
-SR 812.212.21
-
-31
-
-711.1
 Art. 88
 
 Aufsicht
@@ -1942,6 +1932,13 @@ Busse bis 100'000 Franken bestraft, wer vorsätzlich oder fahrlässig gegen Art.
 
 Versuch und Gehilfenschaft sind strafbar.
 
+48)
+
+NG 265.1
+
+32
+
+711.1
 Anstelle einer juristischen Person sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können
 diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 3
@@ -1961,15 +1958,6 @@ Art. 92
 Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)49) wird wie folgt geändert: …
 1
 
-48)
-49)
-
-NG 265.1
-NG 761.1, A 1997, 165, 626
-
-32
-
-711.1
 Art. 93
 
 Übergangsbestimmungen
@@ -1982,8 +1970,8 @@ Ist ein Beruf weiterhin bewilligungspflichtig, bleibt die bisherige Bewilligung 
 2
 
 Personen, die beim Inkrafttreten dieses Gesetzes einen bewilligungspflichtigen Beruf des Gesundheitswesens ausüben und über 70 Jahre
-alt sind, müssen binnen drei Monaten ein Gesuch gemäss Art. 264 1
-Ziff. 2 einreichen.
+alt sind, müssen binnen drei Monaten ein Gesuch gemäss Art. 27
+Abs. 1 Ziff. 2 einreichen.
 3
 
 Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes eine
@@ -2000,6 +1988,13 @@ die Voraussetzungen von Art. 72 Abs. 2 nicht erfüllen, sind noch ein
 Jahr nach Inkrafttreten dieses Gesetzes zugelassen.
 6
 
+49)
+
+NG 761.1, A 1997, 165, 626
+
+33
+
+711.1
 Art. 93a *
 
 Übergangsbestimmung zur Änderung vom 22. Oktober
@@ -2021,9 +2016,6 @@ Kanton gemäss Abs. 1 erlassen hat, nachträglich ohne Zinsen dem
 Kanton zurückzuzahlen. Die Rückzahlungsraten sind am Ende desjenigen Monats fällig, in dem die Zweckentfremdung erfolgt.
 2
 
-33
-
-711.1
 Art. 93b *
 
 2. Investitionsbeiträge an Pflegeheime
@@ -2050,6 +2042,18 @@ Die bisherigen Bestimmungen kommen nur für diejenigen Pflegebetten
 zur Anwendung, die vor Inkrafttreten dieses Gesetzes erstellt wurden.
 2
 
+NG 761.1, A 1997, 165, 626
+A 1991, 991, 1588
+52)
+NG 761.1, A 1997, 165, 626
+53)
+A 1991, 991, 1588
+50)
+51)
+
+34
+
+711.1
 Die Amortisation der Darlehen hat ab Inkrafttreten der Änderung vom
 22. Oktober 2014 in jährlichen Raten zu erfolgen. Die Raten sind derart
 zu bemessen, dass die Darlehen per 31. Dezember 2032 vollständig
@@ -2061,7 +2065,7 @@ Art. 93d *
 4. Investitionsdarlehen an Ersatzbauten
 
 An Ersatzbauten von Leistungserbringern, die gemäss Art. 62 ff. des
-Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 55)
+Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)55)
 bedingt rückzahlbare, zinslose Darlehen erhalten haben, werden einmalig Investitionsdarlehen gemäss Art. 41a ff. ausgerichtet.
 1
 
@@ -2069,22 +2073,6 @@ Die bei Gewährung der Investitionsdarlehen bestehende Restschuld
 aus dem bedingt rückzahlbaren, zinslosen Darlehen ist mit Inbetriebnahme des Ersatzbaus dem Kanton zurückzuzahlen.
 2
 
-NG 761.1, A 1997, 165, 626
-A 1991, 991, 1588
-52)
-NG 761.1, A 1997, 165, 626
-53)
-A 1991, 991, 1588
-54)
-A 1991, 991, 1588
-55)
-NG 761.1, A 1997, 165, 626
-50)
-51)
-
-34
-
-711.1
 Der Anspruch auf Investitionsdarlehen erlischt, wenn nicht binnen fünf
 Jahren nach Inkrafttreten der Änderung vom 22. Oktober 2014 eine
 rechtskräftige Baubewilligung für die Ersatzbaute vorliegt. Bei Erlöschen
@@ -2116,6 +2104,22 @@ Inkrafttreten
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
+A 1991, 991, 1588
+NG 761.1, A 1997, 165, 626
+56)
+A 1973, 673
+57)
+A 1997, 2125; A 1998, 261
+58)
+A 1981, 394, 730
+59)
+NG 826.1
+54)
+55)
+
+35
+
+711.1
 Es ist betreffend die Bestimmungen zu den Heilmitteln dem Bund zur
 Kenntnis zu bringen.
 2
@@ -2124,21 +2128,15 @@ Kenntnis zu bringen.
 
 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens60) fest.
 
-A 1973, 673
-A 1997, 2125; A 1998, 261
-58)
-A 1981, 394, 730
-59)
-NG 826.1
 60)
+
 Volksabstimmung vom 28. September 2008, A 2008, 1943, 1944, 2127; A 2009, 199;
 Datum des Inkrafttretens: 1. März 2009
-56)
-57)
 
-35
+36
 
 711.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss Inkrafttreten Element
 
@@ -2413,7 +2411,7 @@ eingefügt
 
 A 2016, 707
 
-36
+37
 
 711.1
 Beschluss Inkrafttreten Element
@@ -2431,8 +2429,6 @@ Art. 27 Abs. 1, 2. geändert
 Art. 32
 
 Titel geändert A 2016, 707
-
-A 2016, 707
 
 20.04.2016 01.07.2016
 
@@ -2714,7 +2710,9 @@ eingefügt
 
 A 2019, 1624, 2215
 
-37
+38
+
+A 2016, 707
 
 711.1
 Beschluss Inkrafttreten Element
@@ -2755,9 +2753,18 @@ geändert
 
 A 2019, 1624, 2215
 
-38
+24.04.2024 01.07.2024
+
+Art. 40 Abs. 1a
+
+eingefügt
+
+2024-018
+
+39
 
 711.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2968,6 +2975,14 @@ geändert
 
 A 2019, 1624, 2215
 
+Art. 40 Abs. 1a
+
+24.04.2024 01.07.2024
+
+eingefügt
+
+2024-018
+
 Titel 4.2
 
 22.10.2014 01.01.2015
@@ -3016,15 +3031,7 @@ eingefügt
 
 A 2014, 1856, A 2015, 52
 
-Art. 41f
-
-22.10.2014 01.01.2015
-
-eingefügt
-
-A 2014, 1856, A 2015, 52
-
-39
+40
 
 711.1
 Element
@@ -3032,6 +3039,14 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+Art. 41f
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
 
 Art. 41g
 
@@ -3325,15 +3340,7 @@ totalrevidiert
 
 A 2015, 881, 1338
 
-Art. 90 Abs. 1
-
-25.09.2019 01.01.2020
-
-geändert
-
-A 2019, 1624, 2215
-
-40
+41
 
 711.1
 Element
@@ -3341,6 +3348,14 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+Art. 90 Abs. 1
+
+25.09.2019 01.01.2020
+
+geändert
+
+A 2019, 1624, 2215
 
 Art. 93a
 
@@ -3374,4 +3389,4 @@ eingefügt
 
 A 2014, 1856, A 2015, 52
 
-41
+42
