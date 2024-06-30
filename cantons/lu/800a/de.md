@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800a/versions/3798/show_as_json"
+version: "2024-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800a/versions/4682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Spitalgesetz
 
-vom 11.09.2006 (Stand 01.09.2021)
+vom 11.09.2006 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -60,6 +60,8 @@ beschliesst:
 - a. Nachweis des Erfüllens der Anforderungen von Artikel 39 Absatz 1a–c des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^3] und eines Qualitätssicherungskonzeptes, das den Vorgaben des Krankenversicherungsrechts genügt,
 - b. Nachweis der Aus- und Weiterbildung einer im Verhältnis zum gesamtkantonalen Bedarf angemessenen Zahl von medizinischem Fachpersonal,
 - c. Bereitschaft, die Daten gemäss § 6i betreffend das für einen Leistungsauftrag in Frage kommende Leistungsspektrum zur Verfügung zu stellen.
+
+<sup>2<sup>bis</sup></sup> Während seiner Geltungsdauer richtet sich die Förderung der Ausbildung in Pflege HF und in Pflege FH nach dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 16. Dezember 2022[^4]. \*
 
 <sup>3</sup> Ausnahmsweise können auch Spitäler und Geburtshäuser in die Spitalliste aufgenommen werden, welche die Anforderungen nach Absatz 2b und c zwar nicht erfüllen, aber zur Sicherstellung der Spitalversorgung erforderlich sind. Ergeben sich daraus für das Spital oder Geburtshaus finanzielle Vorteile, kann zum Ausgleich eine Ersatzabgabe verlangt werden.
 
@@ -125,7 +127,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton gewährt Listenspitälern zur Sicherstellung der Spitalversorgung im Rahmen der verfügbaren Mittel und des Leistungsauftrags nach § 5 Staatsbeiträge für die Erbringung gemeinwirtschaftlicher Leistungen.
 
-<sup>2</sup> Die Einwohnergemeinden beteiligen sich pauschal an den Kosten der sozialpsychiatrischen Leistungen der Listenspitäler, soweit im Leistungsauftrag dafür eine Abgeltung über die gemeinwirtschaftlichen Leistungen vorgesehen ist und die sozialpsychiatrischen Leistungen einen Zusammenhang mit der persönlichen Sozialhilfe im Sinn der §§ 24 ff. des Sozialhilfegesetzes vom 16. März 2015[^4] aufweisen. Der Regierungsrat regelt die Einzelheiten durch Verordnung, insbesondere die Arten der sozialpsychiatrischen Leistungen, an denen sich die Gemeinden zu beteiligen haben, die Höhe der Beteiligung und die Aufteilung unter den Gemeinden. Er zieht die Gemeinden bei der Erarbeitung und Änderung des Verordnungsrechts in geeigneter Weise bei. \*
+<sup>2</sup> Die Einwohnergemeinden beteiligen sich pauschal an den Kosten der sozialpsychiatrischen Leistungen der Listenspitäler, soweit im Leistungsauftrag dafür eine Abgeltung über die gemeinwirtschaftlichen Leistungen vorgesehen ist und die sozialpsychiatrischen Leistungen einen Zusammenhang mit der persönlichen Sozialhilfe im Sinn der §§ 24 ff. des Sozialhilfegesetzes vom 16. März 2015[^5] aufweisen. Der Regierungsrat regelt die Einzelheiten durch Verordnung, insbesondere die Arten der sozialpsychiatrischen Leistungen, an denen sich die Gemeinden zu beteiligen haben, die Höhe der Beteiligung und die Aufteilung unter den Gemeinden. Er zieht die Gemeinden bei der Erarbeitung und Änderung des Verordnungsrechts in geeigneter Weise bei. \*
 
 ###### § 6e \* Modalitäten der Leistungsabgeltung
 
@@ -141,9 +143,9 @@ beschliesst:
 
 ###### § 6g \* Datenschutz
 
-<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, kommen bei der Bearbeitung von Personendaten die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^5] zur Anwendung. \*
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, kommen bei der Bearbeitung von Personendaten die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^6] zur Anwendung. \*
 
-<sup>2</sup> Das medizinische Personal der Listenspitäler ist in Bezug auf die Datenbekanntgabe nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches[^6] befreit, soweit es diesem untersteht.
+<sup>2</sup> Das medizinische Personal der Listenspitäler ist in Bezug auf die Datenbekanntgabe nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches[^7] befreit, soweit es diesem untersteht.
 
 ###### § 6h \* Zweck
 
@@ -164,7 +166,7 @@ beschliesst:
 - b. Daten der Listenspitäler hinsichtlich Leistungsspektrum und Leistungsmenge,
 - c. Qualitätsberichte der Listenspitäler.
 
-<sup>2</sup> Die Behörden gemäss § 6h dürfen die Personendaten gemäss Absatz 1a mit den entsprechenden Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^7] abgleichen.
+<sup>2</sup> Die Behörden gemäss § 6h dürfen die Personendaten gemäss Absatz 1a mit den entsprechenden Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^8] abgleichen.
 
 <sup>3</sup> Patientenbezogene Daten sind vorgängig zu anonymisieren, soweit sie nicht für die Rechnungskontrolle benötigt werden.
 
@@ -180,7 +182,7 @@ beschliesst:
 
 ###### § 7 Umwandlung \*
 
-<sup>1</sup> Die selbständigen öffentlich-rechtlichen Anstalten «Luzerner Kantonsspital» und «Luzerner Psychiatrie» werden gemäss den Artikeln 99 ff. des Fusionsgesetzes vom 3. Oktober 2003[^8] in je eine gemeinnützige Aktiengesellschaft gemäss den Artikeln 620 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^9] unter der Firma «Luzerner Kantonsspital AG» mit Sitz in Luzern und unter der Firma «Luzerner Psychiatrie AG» mit Sitz in Pfaffnau (im Folgenden Unternehmen genannt) umgewandelt. \*
+<sup>1</sup> Die selbständigen öffentlich-rechtlichen Anstalten «Luzerner Kantonsspital» und «Luzerner Psychiatrie» werden gemäss den Artikeln 99 ff. des Fusionsgesetzes vom 3. Oktober 2003[^9] in je eine gemeinnützige Aktiengesellschaft gemäss den Artikeln 620 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^10] unter der Firma «Luzerner Kantonsspital AG» mit Sitz in Luzern und unter der Firma «Luzerner Psychiatrie AG» mit Sitz in Pfaffnau (im Folgenden Unternehmen genannt) umgewandelt. \*
 
 <sup>2</sup> Auf den Zeitpunkt der Umwandlung gehen die Rechte und Pflichten der Anstalten, insbesondere die bestehenden Arbeitsverhältnisse, auf die jeweilige Aktiengesellschaft über. Das im Umwandlungszeitpunkt ausgewiesene Dotationskapital der Anstalten wird in voll liberiertes Aktienkapital umgewandelt. \*
 
@@ -328,7 +330,7 @@ beschliesst:
 
 <sup>1</sup> Das Arbeitsverhältnis des Personals ist privatrechtlicher Natur. \*
 
-<sup>2</sup> Die Unternehmen versichern ihr Personal und jenes von in selbständige Tochtergesellschaften ausgegliederten Betriebsbereichen bei der Luzerner Pensionskasse im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^10] gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Sie können das Personal von eingegliederten Organisationen, an denen sie beteiligt sind, sowie in besonderen Fällen klar umschriebene Gruppen von Angestellten bei einer anderen Vorsorgeeinrichtung versichern. \*
+<sup>2</sup> Die Unternehmen versichern ihr Personal und jenes von in selbständige Tochtergesellschaften ausgegliederten Betriebsbereichen bei der Luzerner Pensionskasse im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^11] gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Sie können das Personal von eingegliederten Organisationen, an denen sie beteiligt sind, sowie in besonderen Fällen klar umschriebene Gruppen von Angestellten bei einer anderen Vorsorgeeinrichtung versichern. \*
 
 <sup>3</sup> … \*
 
@@ -361,7 +363,7 @@ beschliesst:
 
 <sup>3</sup> Die Herausgabe nach Absatz 2a kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
 
-<sup>4</sup> Die Benutzung der archivierten Behandlungsdokumentationen richtet sich nach den Bestimmungen des Archivgesetzes vom 18. Juni 2003[^11].
+<sup>4</sup> Die Benutzung der archivierten Behandlungsdokumentationen richtet sich nach den Bestimmungen des Archivgesetzes vom 18. Juni 2003[^12].
 
 <sup>5</sup> Die Luzerner Psychiatrie vernichtet Behandlungsdokumentationen nach Ablauf der Aufbewahrungsfrist, wenn sie weder im Staatsarchiv archiviert noch herausgegeben werden.
 
@@ -392,14 +394,14 @@ beschliesst:
 
 ###### § 37 Aufhebung von Bestimmungen
 
-<sup>1</sup> Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^12] werden aufgehoben.
+<sup>1</sup> Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^13] werden aufgehoben.
 
 ###### § 38 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^13] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^14] geändert:
 
-- a. Personalgesetz vom 26. Juni 2001[^14],
-- b. Finanzhaushaltgesetz vom 13. September 1977[^15].
+- a. Personalgesetz vom 26. Juni 2001[^15],
+- b. Finanzhaushaltgesetz vom 13. September 1977[^16].
 
 ###### § 39 Weitergeltendes Recht
 
@@ -407,9 +409,9 @@ beschliesst:
 
 ###### § 40 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^16]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^17]
 
-<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^17]
+<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^18]
 
 K 2006 2129 | G 2007 95
 
@@ -425,6 +427,7 @@ K 2006 2129 | G 2007 95
 | Titel 2.1 | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 4 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 4a | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 4a Abs. 2<sup>bis</sup> | 18.03.2024 | 01.07.2024 | eingefügt | G 2024-026 |
 | § 5 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 5a | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 6 Abs. 1 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
@@ -660,21 +663,23 @@ K 2006 2129 | G 2007 95
 | 27.01.2020 | 01.06.2020 | § 36 Abs. 3 | aufgehoben | G 2020-032 |
 | 27.01.2020 | 01.06.2020 | § 39 Abs. 1 | geändert | G 2020-032 |
 | 10.05.2021 | 01.09.2021 | § 6g Abs. 1 | geändert | G 2021-054 |
+| 18.03.2024 | 01.07.2024 | § 4a Abs. 2<sup>bis</sup> | eingefügt | G 2024-026 |
 
 [^1]: GR 2006 968
 [^2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^4]: SRL Nr. 892
-[^5]: SRL Nr. 38
-[^6]: SR 311.0
-[^7]: SRL Nr. 25
-[^8]: SR 221.301
-[^9]: SR 220
-[^10]: SR 831.40
-[^11]: SRL Nr. 585
-[^12]: SRL Nr. 800
-[^13]: Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^14]: SRL Nr. 51
-[^15]: SRL Nr. 600
-[^16]: Der Regierungsrat beschloss am 5. Juni 2007, die §§ 5, 7 Absatz 3, 9, 10, 12 Unterabsätze a und b, 13 Unterabsätze a–c, g, i und j, 14, 15 Absatz 1, 16 Absätze 2a–e, g, h und k sowie Absätze 3 und 4, 17, 18 Absätze 2a und d, 21, 24 Absatz 1, 26, 33 Absatz 3, 35 und 36 Absatz 2 des Spitalgesetzes auf den 1. Juli 2007 in Kraft zu setzen. Die übrigen Bestimmungen setzte der Regierungsrat auf den 1. Januar 2008 in Kraft (K 2007 1622).
-[^17]: Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen (K 2006 2875).
+[^4]: SRL Nr. 810
+[^5]: SRL Nr. 892
+[^6]: SRL Nr. 38
+[^7]: SR 311.0
+[^8]: SRL Nr. 25
+[^9]: SR 221.301
+[^10]: SR 220
+[^11]: SR 831.40
+[^12]: SRL Nr. 585
+[^13]: SRL Nr. 800
+[^14]: Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^15]: SRL Nr. 51
+[^16]: SRL Nr. 600
+[^17]: Der Regierungsrat beschloss am 5. Juni 2007, die §§ 5, 7 Absatz 3, 9, 10, 12 Unterabsätze a und b, 13 Unterabsätze a–c, g, i und j, 14, 15 Absatz 1, 16 Absätze 2a–e, g, h und k sowie Absätze 3 und 4, 17, 18 Absätze 2a und d, 21, 24 Absatz 1, 26, 33 Absatz 3, 35 und 36 Absatz 2 des Spitalgesetzes auf den 1. Juli 2007 in Kraft zu setzen. Die übrigen Bestimmungen setzte der Regierungsrat auf den 1. Januar 2008 in Kraft (K 2007 1622).
+[^18]: Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen (K 2006 2875).
