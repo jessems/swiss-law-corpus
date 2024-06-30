@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/418"
 title: "Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)"
 short: "VKL"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2002-418-20090101-de-xml-7.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2002-418-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Kostenermittlung und die Leistungserfassung durch Spit�
 
 (VKL)
 
-vom 3. Juli 2002 (Stand am 1. Januar 2009)
+vom 3. Juli 2002 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -40,11 +40,12 @@ Die Ermittlung der Kosten und die Erfassung der Leistungen muss so erfolgen, das
 
 - a.[^5] die Unterscheidung der Leistungen und der Kosten zwischen der stationären, der ambulanten und der Langzeitbehandlung;
 - b.[^6] die Bestimmung der Leistungen und der Kosten der obligatorischen Krankenpflegeversicherung in der stationären Behandlung im Spital und im Geburtshaus;
-- c. ...[^7]
+- c. …[^7]
 - d.[^8] die Bestimmung der Leistungen und der Kosten der obligatorischen Krankenpflegeversicherung in der ambulanten Behandlung im Spital und im Geburtshaus;
 - e. die Bestimmung der Leistungen und der Kosten der Krankenpflege sowie der übrigen von der obligatorischen Krankenpflegeversicherung übernommenen Leistungen und deren Kosten in Pflegeheimen und bei Langzeitbehandlung im Spital;
 - f. die Bestimmungder Leistungen und der Kosten der Krankenpflege für jede Pflegebedarfsstufe in Pflegeheimen und bei Langzeitbehandlung im Spital;
-- g.[^9] die Ausscheidung der gemeinwirtschaftlichen Leistungen nach Artikel 49 Absatz 3 des Gesetzes und von deren Kosten.
+- g.[^9] die Ausscheidung der gemeinwirtschaftlichen Leistungen nach Artikel 49 Absatz 3 des Gesetzes und von deren Kosten;
+- h.[^10] die Ausscheidung der Kosten, die durch die Beiträge nach Artikel 3 der Ausbildungsförderverordnung Pflege vom 8. Mai 2024[^11] gedeckt sind.
 
 <sup>2</sup>
 
@@ -60,7 +61,7 @@ Die Unterscheidung und Bestimmung der genannten Kosten und Leistungen soll erlau
 
 # 2. Abschnitt: Definitionen
 
-###### Art. 3[^10] Stationäre Behandlung
+###### Art. 3[^12] Stationäre Behandlung
 
 Als stationäre Behandlung nach Artikel 49 Absatz 1 des Gesetzes gelten Aufenthalte zur Untersuchung, Behandlung und Pflege im Spital oder im Geburtshaus:
 
@@ -70,30 +71,30 @@ Als stationäre Behandlung nach Artikel 49 Absatz 1 des Gesetzes gelten Aufentha
 - d. im Geburtshaus bei Überweisung in ein Spital;
 - e. bei Todesfällen.
 
-###### Art. 4[^11]
+###### Art. 4[^13]
 
-###### Art. 5[^12] Ambulante Behandlung
+###### Art. 5[^14] Ambulante Behandlung
 
 Als ambulante Behandlung nach Artikel 49 Absatz 6 des Gesetzes gelten alle Behandlungen, die nicht stationäre Behandlungen sind. Wiederholte Aufenthalte in Tages- oder Nachtkliniken gelten ebenfalls als ambulante Behandlung.
 
-###### Art. 6[^13] Langzeitbehandlung
+###### Art. 6[^15] Langzeitbehandlung
 
 Als Langzeitbehandlung nach den Artikeln 49 Absatz 4 und 50 des Gesetzes gelten Aufenthalte im Spital oder im Pflegeheim, ohne dass nach medizinischer Indikation eine Behandlung und Pflege oder eine medizinische Rehabilitation im Spital erforderlich ist.
 
-###### Art. 7[^14] Kosten für die universitäre Lehre und für die Forschung
+###### Art. 7[^16] Kosten für die universitäre Lehre und für die Forschung
 
 <sup>1</sup>
 
 Als Kosten für die universitäre Lehre nach Artikel 49 Absatz 3 Buchstabe b des Gesetzes gelten die Aufwendungen für:
 
-- a. die theoretische und praktische Ausbildung der Studierenden eines im Bundesgesetz vom 23. Juni 2006[^15] über die Medizinalberufe geregelten Medizinalberufes bis zum Erwerb des eidgenössischen Diploms;
+- a. die theoretische und praktische Ausbildung der Studierenden eines im Bundesgesetz vom 23. Juni 2006[^17] über die Medizinalberufe geregelten Medizinalberufes bis zum Erwerb des eidgenössischen Diploms;
 - b. die Weiterbildung der Studierenden nach Buchstabe a bis zur Erlangung des eidgenössischen Weiterbildungstitels.
 
 <sup>2</sup> Als Kosten für die Forschung nach Artikel 49 Absatz 3 des Gesetzes gelten die Aufwendungen für systematische schöpferische Arbeiten und experimentelle Entwicklung zwecks Erweiterung des Kenntnisstandes sowie deren Verwendung mit dem Ziel, neue Anwendungsmöglichkeiten zu finden. Darunter fallen Projekte, die zur Gewinnung wissenschaftlicher Erkenntnisse sowie zur Verbesserung der Prävention, der Diagnostik und Behandlung von Krankheiten ausgeführt werden.
 
 <sup>3</sup> Als Kosten für die universitäre Lehre und für die Forschung gelten auch die indirekten Kosten sowie die Aufwendungen, die durch von Dritten finanzierte Lehr- und Forschungstätigkeiten verursacht werden.
 
-###### Art. 8[^16] Investitionen
+###### Art. 8[^18] Investitionen
 
 <sup>1</sup> Als Investitionen im Sinne von Artikel 49 Absatz 7 des Gesetzes gelten Mobilien, Immobilien und sonstige Anlagen, die zur Erfüllung des Leistungsauftrages nach Artikel 39 Absatz 1 Buchstabe e des Gesetzes notwendig sind.
 
@@ -103,7 +104,7 @@ Als Kosten für die universitäre Lehre nach Artikel 49 Absatz 3 Buchstabe b des
 
 ###### Art. 9 Anforderungen an die Ermittlung der Kosten und Erfassung der Leistungen
 
-<sup>1</sup> Spitäler, Geburtshäuser und Pflegeheime müssen eine Kostenrechnung führen, in der die Kosten nach dem Leistungsort und dem Leistungsbezug sachgerecht ausgewiesen werden.[^17]
+<sup>1</sup> Spitäler, Geburtshäuser und Pflegeheime müssen eine Kostenrechnung führen, in der die Kosten nach dem Leistungsort und dem Leistungsbezug sachgerecht ausgewiesen werden.[^19]
 
 <sup>2</sup> Die Kostenrechnung muss insbesondere die Elemente Kostenarten, Kostenstellen, Kostenträger und die Leistungserfassung umfassen.
 
@@ -115,11 +116,11 @@ Als Kosten für die universitäre Lehre nach Artikel 49 Absatz 3 Buchstabe b des
 
 <sup>6</sup> Das Eidgenössische Departement des Innern (Departement) kann nähere Bestimmungen über die technische Ausgestaltung der Kostenrechnung erlassen. Es hört dabei die Kantone, Leistungserbringer und Versicherer an.
 
-###### Art. 10[^18] Anforderungen an Spitäler und Geburtshäuser
+###### Art. 10[^20] Anforderungen an Spitäler und Geburtshäuser
 
 <sup>1</sup> Die Spitäler und die Geburtshäuser müssen eine Finanzbuchhaltung führen.
 
-<sup>2</sup> Die Spitäler müssen die Kosten der Kostenstellen nach der Nomenklatur der nach dem Anhang zur Verordnung vom 30. Juni 1993[^19] über die Durchführung von statistischen Erhebungen des Bundes durchgeführten Krankenhausstatistik ermitteln.
+<sup>2</sup> Die Spitäler müssen die Kosten der Kostenstellen nach der Nomenklatur der nach dem Anhang zur Verordnung vom 30. Juni 1993[^21] über die Durchführung von statistischen Erhebungen des Bundes durchgeführten Krankenhausstatistik ermitteln.
 
 <sup>3</sup> Die Spitäler und Geburtshäuser müssen eine Lohnbuchhaltung führen.
 
@@ -127,7 +128,7 @@ Als Kosten für die universitäre Lehre nach Artikel 49 Absatz 3 Buchstabe b des
 
 <sup>5</sup> Zur Ermittlung der Kosten für Anlagenutzung müssen die Spitäler und Geburtshäuser eine Anlagebuchhaltung führen. Objekte mit einem Anschaffungswert von 10 000 Franken und mehr gelten als Investitionen nach Artikel 8.
 
-###### Art. 10a[^20] Angaben der Spitäler und Geburtshäuser
+###### Art. 10a[^22] Angaben der Spitäler und Geburtshäuser
 
 <sup>1</sup>
 
@@ -162,7 +163,7 @@ Die Anlagebuchhaltung muss für jede Anlage mindestens die Angaben enthalten üb
 
 ###### Art. 12 Anforderungen an die Leistungsstatistik
 
-<sup>1</sup> Die Spitäler, Geburtshäuser und Pflegeheime müssen eine Leistungsstatistik führen.[^21]
+<sup>1</sup> Die Spitäler, Geburtshäuser und Pflegeheime müssen eine Leistungsstatistik führen.[^23]
 
 <sup>2</sup> Die Leistungsstatistik muss den sachgerechten Ausweis der erbrachten Leistungen erlauben.
 
@@ -172,33 +173,33 @@ Die Anlagebuchhaltung muss für jede Anlage mindestens die Angaben enthalten üb
 
 <sup>5</sup> Das Departement kann nähere Bestimmungen über die technische Ausgestaltung der Leistungsstatistik erlassen. Es hört dabei die Kantone, Leistungserbringer und Versicherer an.
 
-###### Art. 13[^22] Spitäler und Geburtshäuser
+###### Art. 13[^24] Spitäler und Geburtshäuser
 
-<sup>1</sup> Die Leistungsstatistik der Spitäler muss in Abstimmung mit der nach dem Anhang zur Verordnung vom 30. Juni 1993[^23] über die Durchführung von statistischen Erhebungen des Bundes erstellten Krankenhausstatistik und der Medizinischen Statistik der Krankenhäuser erstellt werden. Diese Bestimmung gilt sinngemäss für die Geburtshäuser.
+<sup>1</sup> Die Leistungsstatistik der Spitäler muss in Abstimmung mit der nach dem Anhang zur Verordnung vom 30. Juni 1993[^25] über die Durchführung von statistischen Erhebungen des Bundes erstellten Krankenhausstatistik und der Medizinischen Statistik der Krankenhäuser erstellt werden. Diese Bestimmung gilt sinngemäss für die Geburtshäuser.
 
 <sup>2</sup> Die Leistungsstatistik muss namentlich die Elemente Leistungsbezeichnung, Patientenbewegung, Pflegetage, Aufenthaltsdauer und geleistete Taxpunkte umfassen.
 
 ###### Art. 14 Pflegeheime
 
-<sup>1</sup> Die Leistungsstatistik der Pflegeheime muss in Abstimmung mit der nach dem Anhang zur Verordnung vom 30. Juni 1993[^24] über die Durchführung von statistischen Erhebungen des Bundes erstellten Statistik der sozialmedizinischen Institutionen erstellt werden.
+<sup>1</sup> Die Leistungsstatistik der Pflegeheime muss in Abstimmung mit der nach dem Anhang zur Verordnung vom 30. Juni 1993[^26] über die Durchführung von statistischen Erhebungen des Bundes erstellten Statistik der sozialmedizinischen Institutionen erstellt werden.
 
 <sup>2</sup> Die Leistungsstatistik muss namentlich die Elemente Leistungsbezeichnung, Aufenthaltstage und Pflegetage pro Pflegebedarfsstufe umfassen.
 
 # 5. Abschnitt: Einsichtnahme
 
-###### Art. 15[^25]
+###### Art. 15[^27]
 
 Spitäler, Geburtshäuser und Pflegeheime sind verpflichtet, die Unterlagen eines Jahres ab dem 1. Mai des Folgejahres zur Einsichtnahme bereitzuhalten. Zur Einsichtnahme berechtigt sind die Genehmigungsbehörden, die fachlich zuständigen Stellen des Bundes sowie die Tarifpartner.
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 16[^26]
+###### Art. 16[^28]
 
 ###### Art. 17 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 22. Oktober 2008[^27]
+# Schlussbestimmungen der Änderung vom 22. Oktober 2008[^29]
 
 <sup>1</sup> Die vor dem Übergang zur Vergütung der Spitäler mittels leistungsbezogenen Pauschalen getätigten Investitionen können in die Kostenermittlung einbezogen werden, wenn im Zeitpunkt des Übergangs eine Anlage mit ihrem aktuellen Buchwert in der Anlagebuchhaltung des Spitals oder des Geburtshauses erfasst ist.
 
@@ -215,21 +216,23 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 [^7]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5105).
 [^8]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
 [^9]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^10]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^11]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5105).
+[^10]: Eingefügt durch Art. 17 der Ausbildungsförderverordnung Pflege vom 8. Mai 2024, in Kraft vom 1. Juli 2024 bis zum 30. Juni 2032 (AS 2024 219).
+[^11]: SR 811.225
 [^12]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^13]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^13]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5105).
 [^14]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^15]: SR 811.11
+[^15]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
 [^16]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^17]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^17]: SR 811.11
 [^18]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^19]: SR 431.012.1
-[^20]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^21]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^22]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^23]: SR 431.012.1
-[^24]: SR 431.012.1
-[^25]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
-[^26]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5105).
-[^27]: AS 2008 5105
+[^19]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^20]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^21]: SR 431.012.1
+[^22]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^23]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^24]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^25]: SR 431.012.1
+[^26]: SR 431.012.1
+[^27]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5105).
+[^28]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5105).
+[^29]: AS 2008 5105
