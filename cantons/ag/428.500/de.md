@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.500"
 title: "Gesetz über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/3041/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/3456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1249"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbedürf
 
 (Betreuungsgesetz, BeG)
 
-Vom 02.05.2006 (Stand 01.01.2022)
+Vom 02.05.2006 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -61,6 +61,12 @@ beschliesst:
 <sup>2</sup> Als behindert gelten Menschen, die aufgrund von Beeinträchtigungen körperlicher, sprachlicher, sensorischer, geistiger, psychischer oder sozialer Art so stark benachteiligt sind, dass ihre Teilnahme an Bildung, Erwerbsleben oder Gesellschaft erschwert oder verunmöglicht ist.
 
 <sup>3</sup> Der Regierungsrat kann dazu nähere Bestimmungen erlassen.
+
+###### § 3a \* Leistungen des Kantons und Verfahrenskosten
+
+<sup>1</sup> Der Kanton erbringt seine Leistungen gegenüber den Einrichtungen und ihren Trägerschaften grundsätzlich unentgeltlich.
+
+<sup>2</sup> Die erstinstanzlichen Verfahren im Geltungsbereich dieses Gesetzes sind grundsätzlich unentgeltlich.
 
 # 2. Betriebsbewilligung, Anerkennung und Aufsicht
 
@@ -161,6 +167,15 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 <sup>2</sup> Vor einem Entzug ergeht eine Verwarnung unter Ansetzung einer angemessenen Frist zur Behebung der festgestellten Mängel.
 
 <sup>3</sup> Das Departement kann die sofortige Schliessung einer Einrichtung verfügen, wenn für die betreuten Menschen eine ernsthafte Gefahr besteht oder unmittelbar droht.
+
+###### § 16a \* Gebühren
+
+<sup>1</sup> Das zuständige Departement erhebt Gebühren für
+
+- a) die Bearbeitung von Gesuchen gemäss § 13,
+- b) die Überprüfungen vor Ort im Rahmen der Aufsicht gemäss § 15.
+
+<sup>2</sup> Die Erteilung einer Anerkennung gemäss § 13 erfolgt unentgeltlich.
 
 # 3. Kantonale Einrichtungen und Abklärungsstelle \*
 
@@ -520,6 +535,8 @@ Schmid
 | 15.12.2020 | 01.01.2022 | § 39 Abs. 1 | aufgehoben | 2021/12-07 |
 | 15.12.2020 | 01.01.2022 | § 39 Abs. 2 | aufgehoben | 2021/12-07 |
 | 15.12.2020 | 01.01.2022 | § 39 Abs. 3 | aufgehoben | 2021/12-07 |
+| 19.09.2023 | 01.07.2024 | § 3a | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 16a | eingefügt | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -536,12 +553,14 @@ Schmid
 | § 2 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 2 Abs. 3 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
 | § 3 Abs. 1, lit. a), 2. | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 3a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 4 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 4 Abs. 2 | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 6 Abs. 1, lit. b) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
 | § 6 Abs. 1, lit. c) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 6 Abs. 3 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 12 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 16a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | Titel 3. | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 17 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
 | § 17a | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
