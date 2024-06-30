@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.211"
 title: "Verordnung zum Einführungsgesetz zum Arbeitsrecht"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.211/versions/2049/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.211/versions/3523/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1578"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Einführungsgesetz zum Arbeitsrecht
 
 (V EG ArR)
 
-Vom 23.05.2012 (Stand 01.01.2015)
+Vom 23.05.2012 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 2 Abs. 2, 3, 5, 13 und 25 des Einführungsgesetzes zum Arbeitsrecht (EG ArR) vom 8. November 2011[^1] sowie die §§ 1 Abs. 1 lit. a und 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2],
+gestützt auf die §§ 2 Abs. 2, 3, 5, 13 und 25 des Einführungsgesetzes zum Arbeitsrecht (EG ArR) vom 8. November 2011[^1], \*
 
 beschliesst:
 
@@ -50,7 +50,7 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat leitet Feststellungen, Meldungen und Gesuche gemäss Absatz 1 an das AWA weiter.
 
-<sup>3</sup> Erhält der Gemeinderat im Rahmen eines Baubewilligungsverfahrens Kenntnis von Arbeitgebenden, deren Betrieb nicht plangenehmigungspflichtig ist, weist er sie darauf hin, dass sie die Vorschriften über den Gesundheitsschutz und die Arbeitssicherheit der Arbeitnehmenden nach der Arbeits- und Unfallversicherungsgesetzgebung einzuhalten haben und eine Planbegutachtung gemäss Art. 60 der Bundesverordnung über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV) vom 19. Dezember 1983[^3] durch das AWA verlangen können.
+<sup>3</sup> Erhält der Gemeinderat im Rahmen eines Baubewilligungsverfahrens Kenntnis von Arbeitgebenden, deren Betrieb nicht plangenehmigungspflichtig ist, weist er sie darauf hin, dass sie die Vorschriften über den Gesundheitsschutz und die Arbeitssicherheit der Arbeitnehmenden nach der Arbeits- und Unfallversicherungsgesetzgebung einzuhalten haben und eine Planbegutachtung gemäss Art. 60 der Bundesverordnung über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV) vom 19. Dezember 1983[^2] durch das AWA verlangen können.
 
 ###### § 4 Organisation
 
@@ -66,43 +66,17 @@ beschliesst:
 
 <sup>1</sup> Bewilligungs- und Genehmigungsgesuche sowie Anzeigen wegen Nichtbefolgung der Arbeitsgesetzgebung und gestützt darauf erlassene Verfügungen sind dem AWA einzureichen, wenn gemäss den eidgenössischen Vorschriften nichts anderes gilt.
 
-## 1.3. Gebühren
+## 1.3. … \*
 
-###### § 7 Arbeitszeitbewilligungen
+###### § 7 \* …
 
-<sup>1</sup> Für die Bearbeitung von Gesuchen um Erteilung von Arbeitszeitbewilligungen werden folgende Gebühren erhoben:
+###### § 8 \* …
 
-- a) \* bis 50 Arbeitsstunden
-- b) \* von 51 bis 100 Arbeitsstunden
-- c) \* von 101 bis 500 Arbeitsstunden
-- d) \* …
-- e) \* …
-- f) \* …
-- g) \* für je weitere 500 Arbeitsstunden erhöht sich die Gebühr um Fr. 50.–, höchstens aber bis Fr. 500.–.
+###### § 9 \* …
 
-<sup>1<sup>bis</sup></sup> Bei Projekten mit mehreren einbezogenen Betrieben kann die Auftraggeberin beziehungsweise der Auftraggeber eine kombinierte Arbeitszeitbewilligung für alle diese Betriebe beantragen. Die Gebühr gemäss Absatz 1 wird entsprechend dem Mehraufwand auf maximal Fr. 1'000.– erhöht. \*
+###### § 10 \* …
 
-<sup>2</sup> Für die Bearbeitung von Gesuchen, die nicht früher als eine Woche vor Inanspruchnahme der Bewilligung eingereicht werden, wird zusätzlich zur Gebühr gemäss Absatz 1 eine Pauschale von Fr. 100.– erhoben.
-
-<sup>3</sup> Auf die zusätzliche Pauschale gemäss Absatz 2 kann verzichtet werden, wenn besondere Umstände dies rechtfertigen.
-
-###### § 8 Plangenehmigungen
-
-<sup>1</sup> Im Rahmen des Plangenehmigungsverfahrens werden je nach Arbeitsaufwand Gebühren von Fr. 150.– bis 10'000.– erhoben.
-
-###### § 9 Betriebsbewilligungen
-
-<sup>1</sup> Für Betriebsbewilligungen wird eine Gebühr erhoben, die 50–75 % der Plangenehmigungsgebühr entspricht, im Minimum Fr. 75.–.
-
-###### § 10 Beschäftigung Jugendlicher
-
-<sup>1</sup> Bewilligungen zur Beschäftigung Jugendlicher gemäss der Bundesverordnung 5 zum Arbeitsgesetz (Jugendarbeitsschutzverordnung, ArGV 5) vom 28. September 2007[^4] sind unentgeltlich.
-
-###### § 11 Besondere Fälle
-
-<sup>1</sup> Wird ein Gesuch vor Erteilung der Bewilligung oder Plangenehmigung zurückgezogen oder wird es abgelehnt, kann die Gebühr, falls es die Umstände rechtfertigen, herabgesetzt oder erlassen werden.
-
-<sup>2</sup> Werden nach Erteilung der Bewilligung oder Plangenehmigung Änderungen beantragt, wird für deren Bearbeitung je nach Aufwand eine Gebühr erhoben, im Minimum Fr. 50.–.
+###### § 11 \* …
 
 # 2. Einigungsamt
 
@@ -130,9 +104,9 @@ beschliesst:
 
 <sup>1</sup> Die Präsidentin oder der Präsident des Einigungsamts erfüllt diese Aufgabe im Rahmen ihrer beziehungsweise seiner hauptamtlichen Tätigkeit als Präsidentin beziehungsweise Präsident des Bezirksgerichts und erhält dafür keine zusätzliche Entschädigung.
 
-<sup>2</sup> Die Entschädigung der Mitglieder und Ersatzmitglieder des Einigungsamts richtet sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September 2010[^5].
+<sup>2</sup> Die Entschädigung der Mitglieder und Ersatzmitglieder des Einigungsamts richtet sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September 2010[^3].
 
-<sup>3</sup> Die Entschädigung der Auskunftspersonen und Sachverständigen richtet sich nach den Ansätzen gemäss Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^6].
+<sup>3</sup> Die Entschädigung der Auskunftspersonen und Sachverständigen richtet sich nach den Ansätzen gemäss Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^4].
 
 # 3. Schlussbestimmung
 
@@ -167,12 +141,22 @@ Grünenfelder
 | 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. f) | aufgehoben | 2014/6-18 |
 | 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. g) | geändert | 2014/6-18 |
 | 05.11.2014 | 01.01.2015 | § 7 Abs. 1<sup>bis</sup> | eingefügt | 2014/6-18 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 1.3. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 7 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 9 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 10 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 11 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.09.2012 | Erstfassung | 2012/5-04 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Titel 1.3. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 7 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 7 Abs. 1, lit. a) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
 | § 7 Abs. 1, lit. b) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
 | § 7 Abs. 1, lit. c) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
@@ -181,10 +165,12 @@ Grünenfelder
 | § 7 Abs. 1, lit. f) | 05.11.2014 | 01.01.2015 | aufgehoben | 2014/6-18 |
 | § 7 Abs. 1, lit. g) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
 | § 7 Abs. 1<sup>bis</sup> | 05.11.2014 | 01.01.2015 | eingefügt | 2014/6-18 |
+| § 8 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 9 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 10 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 11 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SAR 961.200
-[^2]: SAR 661.110
-[^3]: SR 832.30
-[^4]: SR 822.115
-[^5]: SAR 155.560
-[^6]: SAR 221.150
+[^2]: SR 832.30
+[^3]: SAR 155.560
+[^4]: SAR 221.150
