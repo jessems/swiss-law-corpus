@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.100"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/2305/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/3802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsgesetz
 
 (WnG)
 
-Vom 11.03.2008 (Stand 01.01.2017)
+Vom 11.03.2008 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### § 4 Gemeingebrauch
 
-<sup>1</sup> Die Nutzung der öffentlichen Gewässer und die Inanspruchnahme der Oberflächengewässer stehen jedermann ohne eingeräumtes Nutzungsrecht und gebührenlos in dem Ausmass zu, wie sie die Nutzung des Gewässers durch eine andere nutzungswillige Person nicht einschränken oder ausschliessen.
+<sup>1</sup> Die Nutzung der öffentlichen Gewässer und die Inanspruchnahme der Oberflächengewässer stehen allen Personen ohne eingeräumtes Nutzungsrecht und unentgeltlich in dem Ausmass zu, wie sie die Nutzung des Gewässers durch eine andere nutzungswillige Person nicht einschränken oder ausschliessen. \*
 
 ###### § 5 Nutzungsrecht
 
@@ -116,9 +116,9 @@ beschliesst:
 
 <sup>2</sup> Der Grosse Rat regelt die Abgaben durch Dekret.
 
-###### § 12 Kostenvorschuss und Sicherheitsleistung
+###### § 12 Sicherheitsleistung \*
 
-<sup>1</sup> Das zuständige Departement kann von den Nutzungsberechtigten einen Kostenvorschuss für die Beurteilung des Gesuchs und Sicherheitsleistungen verlangen für
+<sup>1</sup> Das zuständige Departement kann von den Nutzungsberechtigten Sicherheitsleistungen verlangen für \*
 
 - a) die Prüfung, Einhaltung und Durchsetzung von Nebenbestimmungen,
 - b) die Wiederherstellung des vorherigen Zustands,
@@ -302,7 +302,7 @@ beschliesst:
 
 ###### § 38 Entnahme durch Feuerwehr und Zivilschutz
 
-<sup>1</sup> Feuerwehr und Zivilschutz können im Not- und Übungsfall ohne Bewilligung und gebührenfrei Wasser entnehmen. Im Übungsfall muss eine angemessene Restwassermenge gewährleistet bleiben.
+<sup>1</sup> Feuerwehr und Zivilschutz können im Not- und Übungsfall ohne Bewilligung und unentgeltlich Wasser entnehmen. Im Übungsfall muss eine angemessene Restwassermenge gewährleistet bleiben. \*
 
 ## 3.3. Inanspruchnahme des Oberflächengewässers
 
@@ -393,6 +393,10 @@ i.V. Ommerli
 | 21.06.2016 | 31.12.2016 | § 2 Abs. 1 | geändert | 2016/7-03 |
 | 21.06.2016 | 31.12.2016 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2016/7-03 |
 | 13.09.2016 | 01.01.2017 | § 32 Abs. 2 | geändert | 2016/7-12 |
+| 19.09.2023 | 01.07.2024 | § 4 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 12 | Titel geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 12 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 38 Abs. 1 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -402,9 +406,13 @@ i.V. Ommerli
 | § 2 Abs. 1 | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
 | § 2 Abs. 1<sup>bis</sup> | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
 | § 2 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 4 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 12 | 19.09.2023 | 01.07.2024 | Titel geändert | 2024/04-01 |
+| § 12 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 13 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 13 Abs. 2 | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-07 |
 | § 32 Abs. 2 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-12 |
+| § 38 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 
 [^1]: SR 721.80
 [^2]: SR 814.20
