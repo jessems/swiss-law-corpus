@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Verfassung des Kantons Zürich, vom 27. Februar 2005"
 lang: "de"
-version: "2023-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230920/de/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230920-de-xml-5.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20240701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Zürich
 
-vom 27. Februar 2005 (Stand am 20. September 2023)[^1]
+vom 27. Februar 2005 (Stand am 1. Juli 2024)[^1]
 
 **Präambel**
 
@@ -431,11 +431,15 @@ Alle wichtigen Rechtssätze des kantonalen Rechts werden in der Form des Gesetze
 
 ### Wählbarkeit
 
-###### Art. 40
+###### Art. 40[^6]
 
-<sup>1</sup> In den Kantonsrat, den Regierungsrat, die obersten kantonalen Gerichte und den Ständerat kann gewählt werden, wer in kantonalen Angelegenheiten stimmberechtigt ist. Wer in die übrigen Behörden gewählt werden kann, bestimmt das Gesetz.
+<sup>1</sup> In den Kantonsrat, den Regierungsrat, die obersten kantonalen Gerichte und den Ständerat kann gewählt werden, wer in kantonalen Angelegenheiten stimmberechtigt ist.
 
-<sup>2</sup> Kanton und Gemeinden streben eine angemessene Vertretung beider Geschlechter in Behörden und Kommissionen an.
+<sup>2</sup> Für die Wahl in die obersten kantonalen Gerichte kann das Gesetz weitere Wählbarkeitsvoraussetzungen, Ausnahmen von der Wohnsitzpflicht und Bestimmungen zur Amtsdauer festlegen.
+
+<sup>3</sup> Wer in die übrigen Behörden gewählt werden kann, bestimmt das Gesetz.
+
+<sup>4</sup> Kanton und Gemeinden streben eine angemessene Vertretung beider Geschlechter in Behörden und Kommissionen an.
 
 ### Amtsdauer
 
@@ -580,14 +584,14 @@ Der Kantonsrat beschliesst mit einfachem Mehr über:
 - a. das Budget;
 - b. den Steuerfuss für die Staatssteuer;
 - c. die Genehmigung der Staatsrechnung;
-- d.[^6] die Veräusserung von Vermögenswerten über 4 Millionen Franken, die öffentlichen Zwecken dienen.
+- d.[^7] die Veräusserung von Vermögenswerten über 4 Millionen Franken, die öffentlichen Zwecken dienen.
 
 <sup>2</sup>
 
 Der Zustimmung der Mehrheit aller Mitglieder bedürfen:
 
-- a.[^7] neue einmalige Ausgaben von mehr als 4 Millionen Franken;
-- b.[^8] neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
+- a.[^8] neue einmalige Ausgaben von mehr als 4 Millionen Franken;
+- b.[^9] neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 - c. Beschlüsse im Rahmen der Budgetberatung, die zu einer höheren Belastung des Kantons gegenüber dem Entwurf des Regierungsrates führen;
 - d. Bestimmungen, die Staatsbeiträge oder Finanzausgleichsbeträge betreffen und Mehrausgaben nach sich ziehen können.
 
@@ -711,11 +715,11 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 Er beschliesst im Rahmen des Budgets über:
 
-- a.[^9] neue einmalige Ausgaben bis 4 Millionen Franken;
-- b.[^10] neue wiederkehrende Ausgaben bis jährlich 400 000 Franken;
+- a.[^10] neue einmalige Ausgaben bis 4 Millionen Franken;
+- b.[^11] neue wiederkehrende Ausgaben bis jährlich 400 000 Franken;
 - c. gebundene Ausgaben.
 
-<sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 4 Millionen Franken, die öffentlichen Zwecken dienen.[^11]
+<sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 4 Millionen Franken, die öffentlichen Zwecken dienen.[^12]
 
 ### Interkantonale und internationale Zusammenarbeit
 
@@ -779,7 +783,7 @@ Der Regierungsrat:
 
 <sup>1</sup> Die Gerichtsorganisation und das Verfahren gewährleisten eine verlässliche und rasche Rechtsprechung.
 
-<sup>2</sup> Die obersten kantonalen Gerichte sind das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.[^12]
+<sup>2</sup> Die obersten kantonalen Gerichte sind das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.[^13]
 
 ### Wahl
 
@@ -793,11 +797,11 @@ Der Regierungsrat:
 
 ###### Art. 76
 
-<sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz zulässt.[^13]
+<sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz zulässt.[^14]
 
 <sup>2</sup> Die zweite Instanz prüft umfassend, ob die Vorinstanz das Recht richtig angewandt hat. Sie muss bezüglich der Feststellung des Sachverhaltes mindestens offensichtliche Fehler richtig stellen können.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^15]
 
 ### Verwaltungsrechtspflege
 
@@ -1084,7 +1088,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 ### Klima
 
-###### Art. 102a[^15]
+###### Art. 102a[^16]
 
 <sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung des Klimawandels und dessen Auswirkungen ein. Sie berücksichtigen dabei die Ziele des Bundes und der für die Schweiz verbindlichen internationalen Abkommen. Insbesondere richten sie ihre Massnahmen darauf aus, die Treibhausgasemissionen bis zur Treibhausgasneutralität zu vermindern.
 
@@ -1108,7 +1112,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
-<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^16]
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^17]
 
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 
@@ -1134,7 +1138,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 ### Stoffkreisläufe
 
-###### Art. 106a[^17]
+###### Art. 106a[^18]
 
 <sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen für einen schonenden Umgang mit Rohstoffen, Materialien und Gütern sowie für die Schliessung von Stoffkreisläufen.
 
@@ -1871,7 +1875,7 @@ Kirchen
 
 **Kommissionen**
 
-- – Vertretung beider Geschlechter 40 <sup>2</sup>
+- – Vertretung beider Geschlechter 40 <sup>4</sup>
 - – des Kantonsrates 64, 69 <sup>2</sup>, 75<sup>1</sup>
 - – Quartier- oder Ortsteilkommissionen 88
 
@@ -2164,20 +2168,21 @@ Wasser 105
 
 **Zivilrechtspflege** 77
 
-[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
 [^2]: SR 101
 [^3]: SR 101
 [^4]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 1. Jan. 2022. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 1; 2021 2904).
 [^5]: Aufgehoben in der Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Mai 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 1, 3723).
-[^6]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 1. Jan. 2022. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 1; 2021 2904).
+[^6]: Angenommen in der Volksabstimmung vom 3. März 2024, in Kraft seit 1. Juli 2024. Gewährleistungsbeschluss vom 17. März 2025 (BBl 2025 966 Art. 1; 2024 2852).
 [^7]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 1. Jan. 2022. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 1; 2021 2904).
 [^8]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 1. Jan. 2022. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 1; 2021 2904).
 [^9]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 1. Jan. 2022. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 1; 2021 2904).
 [^10]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 1. Jan. 2022. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 1; 2021 2904).
 [^11]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 1. Jan. 2022. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 1; 2021 2904).
-[^12]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
+[^12]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 1. Jan. 2022. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 1; 2021 2904).
 [^13]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
-[^14]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
-[^15]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Nov. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 1; 2022 2963).
-[^16]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 1, 3725).
-[^17]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 1. April 2023. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 1, 1495).
+[^14]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
+[^15]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
+[^16]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Nov. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 1; 2022 2963).
+[^17]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 1, 3725).
+[^18]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 1. April 2023. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 1, 1495).

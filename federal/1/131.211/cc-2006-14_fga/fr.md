@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Constitution du canton de Zurich, du 27 février 2005"
 lang: "fr"
-version: "2023-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230920/fr/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230920-fr-xml-5.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20240701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du Canton de Zurich
 
-du 27 février 2005 (État le 20 septembre 2023)[^2]
+du 27 février 2005 (État le 1<sup>er</sup> juillet 2024)[^2]
 
 **Préambule**
 
@@ -431,11 +431,15 @@ Toutes les règles importantes du droit cantonal sont édictées sous la forme d
 
 ### Éligibilité
 
-###### Art. 40
+###### Art. 40[^7]
 
-<sup>1</sup> Tous les citoyens ayant le droit de vote en matière cantonale sont éligibles au Grand Conseil, au Conseil d’État, aux tribunaux suprêmes du canton ainsi qu’au Conseil des États. L’éligibilité aux autres autorités est régie par la loi.
+<sup>1</sup> Tous les citoyens ayant le droit de vote en matière cantonale sont éligibles au Grand Conseil, au Conseil d’État, aux tribunaux suprêmes du canton ainsi qu’au Conseil des États.
 
-<sup>2</sup> L’État et les communes cherchent à obtenir une représentation équitable des hommes et des femmes dans leurs autorités et leurs commissions.
+<sup>2</sup> Pour l’élection aux tribunaux suprêmes du canton, la loi peut prévoir d’autres conditions d’éligibilité, des exceptions à l’obligation de domicile et des dispositions relatives à la durée de fonction.
+
+<sup>3</sup> L’éligibilité aux autres autorités est régie par la loi.
+
+<sup>4</sup> L’État et les communes cherchent à obtenir une représentation équitable des hommes et des femmes dans leurs autorités et leurs commissions.
 
 ### Durée de fonction
 
@@ -580,14 +584,14 @@ Le Grand Conseil décide à la majorité simple des votants:
 - a. du budget;
 - b. de la quotité de l’impôt cantonal;
 - c. de l’approbation du compte d’État;
-- d.[^7] de l’aliénation de valeurs patrimoniales de plus de 4 millions de francs servant à des fins publiques.
+- d.[^8] de l’aliénation de valeurs patrimoniales de plus de 4 millions de francs servant à des fins publiques.
 
 <sup>2</sup>
 
 Doivent être approuvées à la majorité de tous les membres du Conseil:
 
-- a.[^8] les nouvelles dépenses uniques excédant 4 millions de francs;
-- b.[^9] les nouvelles dépenses périodiques excédant 400 000 francs par année;
+- a.[^9] les nouvelles dépenses uniques excédant 4 millions de francs;
+- b.[^10] les nouvelles dépenses périodiques excédant 400 000 francs par année;
 - c. les décisions prises dans le cadre de la discussion du budget qui entraînent pour l’État une charge financière plus lourde que ce qui était prévu dans le projet du Conseil d’État;
 - d. les dispositions concernant des subventions cantonales ou des contributions de l’État à la péréquation financière pouvant entraîner des dépenses supplémentaires.
 
@@ -711,11 +715,11 @@ Les membres du Conseil d’État prennent part aux délibérations du Grand Cons
 
 Dans les limites du budget, il décide:
 
-- a.[^10] des nouvelles dépenses uniques n’excédant pas 4 millions de francs;
-- b.[^11] des nouvelles dépenses périodiques n’excédant pas 400 000 francs par année;
+- a.[^11] des nouvelles dépenses uniques n’excédant pas 4 millions de francs;
+- b.[^12] des nouvelles dépenses périodiques n’excédant pas 400 000 francs par année;
 - c. des dépenses liées.
 
-<sup>3</sup> Il décide de l’aliénation de valeurs patrimoniales servant à des fins publiques qui n’excèdent pas 4 millions de francs.[^12]
+<sup>3</sup> Il décide de l’aliénation de valeurs patrimoniales servant à des fins publiques qui n’excèdent pas 4 millions de francs.[^13]
 
 ### Collaboration avec d’autres cantons et avec l’étranger
 
@@ -779,7 +783,7 @@ Le Conseil d’État:
 
 <sup>1</sup> L’organisation judiciaire et la procédure garantissent la fiabilité et la célérité de la justice.
 
-<sup>2</sup> La Cour suprême, le Tribunal administratif et le Tribunal des assurances sociales sont les tribunaux suprêmes du canton.[^13]
+<sup>2</sup> La Cour suprême, le Tribunal administratif et le Tribunal des assurances sociales sont les tribunaux suprêmes du canton.[^14]
 
 ### Élection
 
@@ -793,11 +797,11 @@ Le Conseil d’État:
 
 ###### Art. 76
 
-<sup>1</sup> La loi prévoit que toute décision en matière civile ou pénale peut être portée devant une deuxième instance judiciaire. Elle peut prévoir des dérogations dans des cas dûment motivés, lorsque la législation fédérale autorise qu’un jugement soit rendu par une seule instance cantonale.[^14]
+<sup>1</sup> La loi prévoit que toute décision en matière civile ou pénale peut être portée devant une deuxième instance judiciaire. Elle peut prévoir des dérogations dans des cas dûment motivés, lorsque la législation fédérale autorise qu’un jugement soit rendu par une seule instance cantonale.[^15]
 
 <sup>2</sup> La deuxième instance examine pleinement si le droit a bien été appliqué correctement par la première instance. En ce qui concerne la constatation des faits, elle doit au moins pouvoir corriger les erreurs manifestes.
 
-<sup>3</sup> …[^15]
+<sup>3</sup> …[^16]
 
 ### Justice administrative
 
@@ -1084,7 +1088,7 @@ L’État et les communes veillent à une occupation rationnelle du territoire, 
 
 ### Climat
 
-###### Art. 102a[^16]
+###### Art. 102a[^17]
 
 <sup>1</sup> Le canton et les communes s’engagent à atténuer le changement climatique et ses effets. Ils prennent en compte les objectifs de la Confédération et des traités internationaux auxquels la Suisse est tenue. Leurs mesures visent notamment à réduire les émissions de gaz à effet de serre pour atteindre la neutralité climatique.
 
@@ -1108,7 +1112,7 @@ L’État et les communes veillent à une occupation rationnelle du territoire, 
 
 <sup>2</sup> Les routes cantonales relèvent de la souveraineté de l’État.
 
-<sup>2bis</sup> Le canton veille à garantir l’existence d’un réseau routier cantonal performant pour le trafic routier privé. Une réduction de la performance sur certains tronçons doit au minimum être compensée dans le réseau routier environnant.[^17]
+<sup>2bis</sup> Le canton veille à garantir l’existence d’un réseau routier cantonal performant pour le trafic routier privé. Une réduction de la performance sur certains tronçons doit au minimum être compensée dans le réseau routier environnant.[^18]
 
 <sup>3</sup> L’État et les communes promeuvent les transports publics sur l’ensemble du territoire cantonal.
 
@@ -1134,7 +1138,7 @@ L’État et les communes veillent à une occupation rationnelle du territoire, 
 
 ### Cycles des matières
 
-###### Art. 106a[^18]
+###### Art. 106a[^19]
 
 <sup>1</sup> Le canton et les communes créent des conditions favorables à une utilisation parcimonieuse des matières premières, des matériaux et des produits et à la fermeture des cycles des matières.
 
@@ -1600,7 +1604,7 @@ Canton
 
 - – de quartier ou à une autre subdivision territoriale 88
 - – du Conseil d’État 64, 69 <sup>2</sup>, 75<sup>1</sup>
-- – représentation équitable des hommes et des femmes 40 <sup>2</sup>
+- – représentation équitable des hommes et des femmes 40 <sup>4</sup>
 
 Commune 83-94, 143
 
@@ -2160,20 +2164,21 @@ Urgence, législation d’urgence 37
 - – votations partielles et votations sur des variantes 34
 
 [^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
 [^3]: RS 101
 [^4]: RS 101
 [^5]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^6]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er mai 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 1 3573).
-[^7]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
+[^7]: Accepté en votation populaire du 3 mars 2024, en vigueur depuis le 1er juil. 2024. Garantie de l’Ass. féd. du 17 mars 2025 (FF 2025 966 art. 1; 2024 2852).
 [^8]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^9]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^10]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^11]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
-[^12]: Accepté en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
-[^13]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
+[^12]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
+[^13]: Accepté en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^14]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
-[^15]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
-[^16]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er nov. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 1; 2022 2963).
-[^17]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 1 3849).
-[^18]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 1er avr. 2023. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 1, 1495).
+[^15]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
+[^16]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
+[^17]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er nov. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 1; 2022 2963).
+[^18]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 1 3849).
+[^19]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 1er avr. 2023. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 1, 1495).
