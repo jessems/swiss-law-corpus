@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2023-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/5365/show_as_json"
+version: "2024-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/5648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 19.12.2018 (Stand 01.08.2023)
+Vom 19.12.2018 (Stand 01.07.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -349,6 +349,10 @@ beschliesst:
 
 <sup>2</sup> Er kann einen sofortigen Zulassungsstopp in einem bestimmten Fachgebiet anordnen, sofern die Voraussetzungen gemäss Artikel 55*a* Absatz 6 KVG[^21] erfüllt sind.
 
+###### § 25<sup>quater</sup>\* Beschränkung der Zulassung von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen
+
+<sup>1</sup> Der Regierungsrat kann einen sofortigen Zulassungsstopp von Pflegefachpersonen und Organisationen, die Pflegefachpersonen beschäftigen, anordnen, sofern die Voraussetzungen gemäss Artikel 55*b* KVG[^22] erfüllt sind.
+
 # 5. Rechte und Pflichten der Patienten und Patientinnen
 
 ## 5.1. Allgemeine Bestimmungen
@@ -414,7 +418,7 @@ beschliesst:
 
 <sup>2</sup> Die Vornahme einzelner medizinischer Eingriffe sowie die Medikamenteneinnahme können jederzeit vom Patienten oder der Patientin abgelehnt werden. Ferner ist die Auflösung des Behandlungsverhältnisses jederzeit möglich.
 
-<sup>3</sup> Lehnen der Patient oder die Patientin oder die gesetzliche Vertretung eine medizinische Massnahme ab, ist dies auf Verlangen hin unterschriftlich, zusammen mit einer entsprechenden Haftungsentbindung, zu bestätigen. Für die Patientenverfügung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^22].
+<sup>3</sup> Lehnen der Patient oder die Patientin oder die gesetzliche Vertretung eine medizinische Massnahme ab, ist dies auf Verlangen hin unterschriftlich, zusammen mit einer entsprechenden Haftungsentbindung, zu bestätigen. Für die Patientenverfügung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^23].
 
 <sup>4</sup> Die behandelnden Personen können in begründeten Fällen, insbesondere aus medizinischen, pflegerischen oder ethischen Gründen, diagnostische, therapeutische oder prophylaktische Massnahmen ablehnen.
 
@@ -446,31 +450,31 @@ beschliesst:
 
 ###### § 37 Obduktion
 
-<sup>1</sup> Ohne klare Willensäusserung der verstorbenen Person bedarf eine Obduktion der Zustimmung der gemäss ZGB[^23] vertretungsberechtigten Person.
+<sup>1</sup> Ohne klare Willensäusserung der verstorbenen Person bedarf eine Obduktion der Zustimmung der gemäss ZGB[^24] vertretungsberechtigten Person.
 
-<sup>2</sup> Vorbehalten bleibt die Anordnung einer Obduktion bei Verdacht auf eine übertragbare Krankheit des Menschen durch das Departement sowie die Anordnung einer Obduktion gemäss der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^24] und ihrer Nebenerlasse durch die Strafverfolgungsbehörden.
+<sup>2</sup> Vorbehalten bleibt die Anordnung einer Obduktion bei Verdacht auf eine übertragbare Krankheit des Menschen durch das Departement sowie die Anordnung einer Obduktion gemäss der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^25] und ihrer Nebenerlasse durch die Strafverfolgungsbehörden.
 
 ###### § 38 Entnahme von Organen, Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen
 
 <sup>1</sup> Urteilsunfähigen oder minderjährigen Personen dürfen keine Organe, Gewebe oder Zellen entnommen werden.
 
-<sup>2</sup> Für Ausnahmen von Absatz 1 ist die Zustimmung der Ethikkommission gemäss Artikel 13 Absatz 2 Buchstabe i des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^25] erforderlich.
+<sup>2</sup> Für Ausnahmen von Absatz 1 ist die Zustimmung der Ethikkommission gemäss Artikel 13 Absatz 2 Buchstabe i des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^26] erforderlich.
 
 ## 5.3. Zwangsmassnahmen und weitere Einschränkungen der Rechte der Patienten und Patientinnen
 
 ###### § 39 Einschränkung der Bewegungsfreiheit
 
-<sup>1</sup> Für Einschränkungen der Bewegungsfreiheit von urteilsunfähigen Patienten und Patientinnen gelten sinngemäss die Bestimmungen des ZGB[^26] über Wohn- und Pflegeeinrichtungen.
+<sup>1</sup> Für Einschränkungen der Bewegungsfreiheit von urteilsunfähigen Patienten und Patientinnen gelten sinngemäss die Bestimmungen des ZGB[^27] über Wohn- und Pflegeeinrichtungen.
 
-<sup>2</sup> Zuständig für die Anordnung von bewegungseinschränkenden Massnahmen gemäss Artikel 438 ZGB[^27] sind in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärzte und Kaderärztinnen sowie die Ärzte und Ärztinnen der Wohn- und Pflegeeinrichtungen.
+<sup>2</sup> Zuständig für die Anordnung von bewegungseinschränkenden Massnahmen gemäss Artikel 438 ZGB[^28] sind in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärzte und Kaderärztinnen sowie die Ärzte und Ärztinnen der Wohn- und Pflegeeinrichtungen.
 
 <sup>3</sup> In Einrichtungen ohne ärztliche Leitung sind Massnahmen zur Einschränkung der Bewegungsfreiheit von Kaderpersonen aus dem pflegerischen Bereich anzuordnen. Die Einrichtungen bezeichnen die dafür zuständigen Funktionen und melden dies den zuständigen Stellen, namentlich der Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung. Der behandelnde Arzt oder die behandelnde Ärztin ist vor der Anordnung der Massnahme zwingend miteinzubeziehen.
 
 ###### § 40 Behandlung ohne Zustimmung
 
-<sup>1</sup> Für Behandlungen von Patienten und Patientinnen ohne deren Zustimmung gelten die Bestimmungen des ZGB[^28] über die fürsorgerische Unterbringung.
+<sup>1</sup> Für Behandlungen von Patienten und Patientinnen ohne deren Zustimmung gelten die Bestimmungen des ZGB[^29] über die fürsorgerische Unterbringung.
 
-<sup>2</sup> In Einrichtungen mit ärztlicher Leitung gelten als Chefärzte und Chefärztinnen der Abteilung gemäss Artikel 434 ZGB[^29] die diensthabenden Kaderärzte und Kaderärztinnen sowie die Ärzte und Ärztinnen der Wohn- und Pflegeeinrichtungen.
+<sup>2</sup> In Einrichtungen mit ärztlicher Leitung gelten als Chefärzte und Chefärztinnen der Abteilung gemäss Artikel 434 ZGB[^30] die diensthabenden Kaderärzte und Kaderärztinnen sowie die Ärzte und Ärztinnen der Wohn- und Pflegeeinrichtungen.
 
 <sup>3</sup> In Einrichtungen ohne ärztliche Leitung sind Behandlungen ohne Zustimmung der Patienten und Patientinnen ausgeschlossen.
 
@@ -486,7 +490,7 @@ beschliesst:
 
 ###### § 42 Versorgungssicherheit
 
-<sup>1</sup> Die Spitalversorgung, die stationäre Betreuung in Wohn- und Pflegeeinrichtungen und die ambulante, pflegerische Betreuung zu Hause erfolgen nach den Bestimmungen des Spitalgesetzes (SpiG) vom 12. Mai 2004[^30] und des SG[^31].
+<sup>1</sup> Die Spitalversorgung, die stationäre Betreuung in Wohn- und Pflegeeinrichtungen und die ambulante, pflegerische Betreuung zu Hause erfolgen nach den Bestimmungen des Spitalgesetzes (SpiG) vom 12. Mai 2004[^31] und des SG[^32].
 
 <sup>2</sup> Die ambulante Gesundheitsversorgung der Bevölkerung wird prioritär durch private Leistungserbringer sichergestellt. Öffentliche Leistungsanbieter nehmen im Rahmen von Leistungsaufträgen und gesetzlichen Rahmenvorgaben ergänzende Funktionen wahr.
 
@@ -545,7 +549,7 @@ beschliesst:
 
 <sup>4</sup> Der Betreiber oder die Betreiberin des Krebsregisters kann die Daten des Krebsregisters mit jenen der Einwohnerregisterplattform, einschliesslich besonders schützenswerter Personendaten, im Rahmen eines Abrufverfahrens abgleichen, sofern dies zur Erfüllung seiner oder ihrer Aufgaben erforderlich ist.
 
-<sup>5</sup> Der Betreiber oder die Betreiberin des Krebsregisters gibt den Früherkennungsprogrammen die für die Qualitätssicherung erforderlichen Daten zusammen mit der Versicherungsnummer gemäss Artikel 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^32] bekannt, sofern der Patient oder die Patientin am Früherkennungsprogramm teilgenommen hat.
+<sup>5</sup> Der Betreiber oder die Betreiberin des Krebsregisters gibt den Früherkennungsprogrammen die für die Qualitätssicherung erforderlichen Daten zusammen mit der Versicherungsnummer gemäss Artikel 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^33] bekannt, sofern der Patient oder die Patientin am Früherkennungsprogramm teilgenommen hat.
 
 ###### § 47 Schulärztlicher Dienst
 
@@ -578,7 +582,7 @@ beschliesst:
 
 ###### § 48<sup>bis</sup>\* Bundes- und Drittmittel
 
-<sup>1</sup> Der Regierungsrat verwendet Bundes- und Drittmittel, insbesondere die Abgabe gemäss KVG[^33] für die allgemeine Krankheitsverhütung, im Rahmen der Zweckbestimmung zur Finanzierung von Projekten der Prävention und Gesundheitsförderung im Sozial- und Gesundheitsbereich. \*
+<sup>1</sup> Der Regierungsrat verwendet Bundes- und Drittmittel, insbesondere die Abgabe gemäss KVG[^34] für die allgemeine Krankheitsverhütung, im Rahmen der Zweckbestimmung zur Finanzierung von Projekten der Prävention und Gesundheitsförderung im Sozial- und Gesundheitsbereich. \*
 
 # 8. Bekämpfung übertragbarer Krankheiten des Menschen
 
@@ -594,17 +598,17 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann öffentliche Impfungen durchführen lassen.
 
-<sup>2</sup> Er kann Impfungen gemäss Artikel 22 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^34] für obligatorisch erklären.
+<sup>2</sup> Er kann Impfungen gemäss Artikel 22 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^35] für obligatorisch erklären.
 
 ###### § 51 Datenbearbeitung und -bekanntgabe
 
-<sup>1</sup> Die Bearbeitung und der gegenseitige Austausch der zur Bekämpfung übertragbarer Krankheiten notwendigen Personen- und Gesundheitsdaten durch die für den Vollzug zuständigen Stellen gemäss § 49 richten sich nach den Artikeln 58 und 59 Absätze 1 und 2 EpG[^35].
+<sup>1</sup> Die Bearbeitung und der gegenseitige Austausch der zur Bekämpfung übertragbarer Krankheiten notwendigen Personen- und Gesundheitsdaten durch die für den Vollzug zuständigen Stellen gemäss § 49 richten sich nach den Artikeln 58 und 59 Absätze 1 und 2 EpG[^36].
 
 <sup>2</sup> Die für den Vollzug zuständigen Stellen gemäss § 49 können Einrichtungen mit einem erhöhten Expositions- und Übertragungsrisiko, wie namentlich Schulen und Kindertagesstätten, die zur Verhinderung der Weiterverbreitung übertragbarer Krankheiten notwendigen Personen- und Gesundheitsdaten übermitteln.
 
-<sup>3</sup> Das Departement kann, sofern eine Person die ihr gegenüber angeordneten Einschränkungen einer bestimmten Tätigkeit oder der Berufsausübung gemäss Artikel 38 EpG[^36] missachtet, deren Arbeitgeber oder Arbeitgeberin sowie Personen, die für deren Tätigkeit verantwortlich sind, über diese Einschränkungen informieren.
+<sup>3</sup> Das Departement kann, sofern eine Person die ihr gegenüber angeordneten Einschränkungen einer bestimmten Tätigkeit oder der Berufsausübung gemäss Artikel 38 EpG[^37] missachtet, deren Arbeitgeber oder Arbeitgeberin sowie Personen, die für deren Tätigkeit verantwortlich sind, über diese Einschränkungen informieren.
 
-<sup>4</sup> Einrichtungen mit einem erhöhten Expositions- oder Übertragungsrisiko sind berechtigt, den für den Vollzug zuständigen Stellen gemäss § 49 auf Anfrage hin die zur Bekämpfung von übertragbaren Krankheiten gemäss Artikel 12 Absatz 6 EpG[^37] notwendigen Personen- und Gesundheitsdaten gemäss Artikel 59 Absatz 2 EpG[^38] mitzuteilen.
+<sup>4</sup> Einrichtungen mit einem erhöhten Expositions- oder Übertragungsrisiko sind berechtigt, den für den Vollzug zuständigen Stellen gemäss § 49 auf Anfrage hin die zur Bekämpfung von übertragbaren Krankheiten gemäss Artikel 12 Absatz 6 EpG[^38] notwendigen Personen- und Gesundheitsdaten gemäss Artikel 59 Absatz 2 EpG[^39] mitzuteilen.
 
 ###### § 52 Ergänzende Vorschriften
 
@@ -619,9 +623,9 @@ beschliesst:
 
 ###### § 53 Zuständigkeiten
 
-<sup>1</sup> Das Departement ist für den Vollzug des HMG[^39] zuständig, sofern diese Aufgaben nicht ausdrücklich anderen Behörden oder Organen übertragen sind.
+<sup>1</sup> Das Departement ist für den Vollzug des HMG[^40] zuständig, sofern diese Aufgaben nicht ausdrücklich anderen Behörden oder Organen übertragen sind.
 
-<sup>2</sup> Es ist zudem für den Vollzug des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951[^40] in insbesondere den folgenden Bereichen zuständig:
+<sup>2</sup> Es ist zudem für den Vollzug des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951[^41] in insbesondere den folgenden Bereichen zuständig:
 
 - a) die Erteilung von Bewilligungen für:
   -  die Verschreibung, die Abgabe und die Verabreichung von Betäubungsmitteln zur Behandlung von betäubungsmittelabhängigen Personen;
@@ -629,7 +633,7 @@ beschliesst:
   -  den Bezug, die Aufbewahrung, die Verwendung, die Verordnung oder die Abgabe von Betäubungsmitteln, insbesondere im Rahmen der Tätigkeit von kantonalen und kommunalen Behörden;
 - b) die Entgegennahme von Meldungen über Abgaben und Verordnungen von Betäubungsmitteln zu anderen als den zugelassenen Indikatoren;
 - c) den Entzug der Befugnis zum Bezug, zur Lagerung, zur Verwendung und zur Abgabe von Betäubungsmitteln;
-- d) die Kontrolle der dem BetmG[^41] unterstehenden Personen, Firmen und Einrichtungen.
+- d) die Kontrolle der dem BetmG[^42] unterstehenden Personen, Firmen und Einrichtungen.
 
 <sup>3</sup> Das Departement kann einzelne Kontrolltätigkeiten besonderen Fachstellen übertragen oder Fachstellen beiziehen.
 
@@ -718,9 +722,9 @@ beschliesst:
 
 <sup>1</sup> Für folgende, in eigener fachlicher Verantwortung ausgeübte Tätigkeiten richten sich die Disziplinarmassnahmen abschliessend nach dem Bundesrecht:
 
-- a) Medizinalberufe gemäss dem MedBG[^42];
-- b) Psychologieberufe gemäss dem PsyG[^43];
-- c) Gesundheitsberufe gemäss dem GesBG[^44].
+- a) Medizinalberufe gemäss dem MedBG[^43];
+- b) Psychologieberufe gemäss dem PsyG[^44];
+- c) Gesundheitsberufe gemäss dem GesBG[^45].
 
 <sup>2</sup> Verletzen die übrigen Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, oder bewilligungspflichtige Einrichtungen des Gesundheitswesens die Berufspflichten, weitere im Zusammenhang mit der Berufsausübung stehende bundesrechtliche oder interkantonale Vorschriften oder die Bestimmungen dieses Gesetzes sowie darauf abgestützter Verordnungen, kann das Departement von Amtes wegen oder auf Antrag Dritter folgende Disziplinarmassnahmen anordnen:
 
@@ -791,7 +795,7 @@ beschliesst:
 
 <sup>5</sup> Personen, die beim Inkrafttreten dieses Gesetzes eine bewilligungspflichtige Tätigkeit im Bereich des Gesundheitswesens ausüben und über 75 Jahre alt sind, müssen innert sechs Monaten seit dem Inkrafttreten dieses Gesetzes ein Gesuch um Verlängerung der Bewilligung stellen.
 
-<sup>6</sup> Bis zum Inkrafttreten des GesBG[^45]:
+<sup>6</sup> Bis zum Inkrafttreten des GesBG[^46]:
 
 - a) richten sich die Bewilligungspflicht, die Bewilligungsvoraussetzungen, die Entzugsgründe, die Berufspflichten und die Disziplinarmassnahmen für die Bereiche Pflege, Hebammenwesen, Physiotherapie, Ergotherapie, Ernährungsberatung, Optometrie und Osteopathie nach § 8 Absatz 1 Buchstabe e, § 11 Absatz 2, § 12 Absätze 2 und 3, § 14 Absatz 2, § 61 Absätze 2-4 und § 62;
 - b) benötigen Personen mit universitären Medizinalberufen und Psychologieberufen für die privatwirtschaftliche Ausübung ihrer Tätigkeit in eigener fachlicher Verantwortung eine Berufsausübungsbewilligung;
@@ -802,7 +806,7 @@ beschliesst:
 <sup>8</sup> Bis zum Inkrafttreten der Krebsregistrierungsgesetzgebung des Bundes können Ärzte und Ärztinnen, Spitäler und andere private oder öffentlich-rechtliche Einrichtungen des Gesundheitswesens, die eine Krebserkrankung diagnostizieren oder behandeln, folgende Personen- und Gesundheitsdaten erheben und diese, zusammen mit den zu ihrer Identifikation erforderlichen Daten, dem Betreiber oder der Betreiberin des Krebsregisters melden:
 
 - a) Name und Vorname;
-- b) Versichertennummer gemäss Artikel 50c AHVG[^46];
+- b) Versichertennummer gemäss Artikel 50c AHVG[^47];
 - c) Wohnadresse;
 - d) Geburtsdatum;
 - e) Geschlecht;
@@ -849,6 +853,7 @@ GS 2018, 34
 | 18.06.2023 | 01.07.2023 | § 25<sup>bis</sup> | eingefügt | GS 2023, 26 |
 | 18.06.2023 | 01.07.2023 | § 25<sup>ter</sup> | eingefügt | GS 2023, 26 |
 | 18.06.2023 | 01.07.2023 | § 48<sup>bis</sup> Abs. 1 | geändert | GS 2023, 26 |
+| 15.05.2024 | 01.07.2024 | § 25<sup>quater</sup> | eingefügt | GS 2024, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -859,6 +864,7 @@ GS 2018, 34
 | Titel 4<sup>bis</sup> | 18.06.2023 | 01.07.2023 | eingefügt | GS 2023, 26 |
 | § 25<sup>bis</sup> | 18.06.2023 | 01.07.2023 | eingefügt | GS 2023, 26 |
 | § 25<sup>ter</sup> | 18.06.2023 | 01.07.2023 | eingefügt | GS 2023, 26 |
+| § 25<sup>quater</sup> | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 43<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 47 Abs. 2 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
 | § 47 Abs. 3 | 26.01.2022 | 01.08.2023 | geändert | GS 2022, 3 |
@@ -886,28 +892,29 @@ GS 2018, 34
 [^19]: SR 812.21.
 [^20]: BGS 831.1.
 [^21]: SR 832.10.
-[^22]: SR 210.
+[^22]: SR 832.10.
 [^23]: SR 210.
-[^24]: SR 312.0.
-[^25]: SR 810.21.
-[^26]: SR 210.
+[^24]: SR 210.
+[^25]: SR 312.0.
+[^26]: SR 810.21.
 [^27]: SR 210.
 [^28]: SR 210.
 [^29]: SR 210.
-[^30]: BGS 817.11.
-[^31]: BGS 831.1.
-[^32]: SR 831.10.
-[^33]: SR 832.10.
-[^34]: SR 818.101.
+[^30]: SR 210.
+[^31]: BGS 817.11.
+[^32]: BGS 831.1.
+[^33]: SR 831.10.
+[^34]: SR 832.10.
 [^35]: SR 818.101.
 [^36]: SR 818.101.
 [^37]: SR 818.101.
 [^38]: SR 818.101.
-[^39]: SR 812.21.
-[^40]: SR 812.121.
+[^39]: SR 818.101.
+[^40]: SR 812.21.
 [^41]: SR 812.121.
-[^42]: SR 811.11.
-[^43]: SR 935.81.
-[^44]: SR 811.21.
+[^42]: SR 812.121.
+[^43]: SR 811.11.
+[^44]: SR 935.81.
 [^45]: SR 811.21.
-[^46]: SR 831.10.
+[^46]: SR 811.21.
+[^47]: SR 831.10.
