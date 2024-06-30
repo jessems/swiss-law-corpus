@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/33.11/versions/7835/show_as_json"
+version: "2024-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/33.11/versions/8028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les amendes d'ordre de droit cantonal et de droit fédéral
 
 (OCAO)
 
-du 23.11.2021 (version entrée en vigueur le 01.01.2024)
+du 23.11.2021 (version entrée en vigueur le 01.07.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -151,19 +151,27 @@ Arrête:
 
 <sup>1</sup> Loi du 14 novembre 1996 sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes (LCha) et ordonnance du 6 juin 2016 concernant la chasse (Ocha):
 
-| Numéro d'amende d'ordre | Infractions (art. 10 al. 1, 24, 29, 30 LCha et 26, 31, 35, 38 à 40, 70 à 74 OCha) | Montant forfaitaire |
+| Numéro d'amende d'ordre | Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha) | Montant forfaitaire |
 |---|---|---|
-| FR 201 | Distances de tirs (art. 29 al. 2 LCha / art. 39 OCha) | Fr. 250.–. |
-| FR 202 | Essai d'armes (art. 10 al. 1 LCha / art. 40 OCha) | Fr. 300.– |
-| FR 203 | Moyens de transport, excepté dans les districts francs (art. 24 LCha / art. 26 OCha) | Fr. 150.– |
-| FR 204 | Modes et moyens de chasse interdits (art. 24 LCha / art. 31 OCha) | Fr. 300.– |
-| FR 205 | Cartouches et tirs (art. 24 et 29 LCha / art. 35 OCha) | Fr. 250.– |
-| FR 206 | Sécurité (art. 24 et 29 LCha / art. 38 OCha) | Fr. 300.– |
-| FR 208 | Recherche des animaux blessés (art. 29 LCha / art. 70 OCha) | Fr. 200.– |
-| FR 209 | Animaux abattus, viscères, mutilation (art. 29 LCha / art. 71 OCha) | Fr. 200.– |
-| FR 210 | Marques de contrôle (art. 30 LCha / art. 72 OCha) | Fr. 100.– |
-| FR 211 | Formules de contrôle (art. 30 LCha / art. 73 OCha) | Fr. 50.– |
-| FR 212 | Carnet de contrôle et de statistique (art. 30 LCha / art. 74 OCha) | Fr. 100.– |
+| FR 201 | Moyens de transport, excepté dans les districts francs (art. 24 LCha / art. 26 OCha) | Fr. 150.–. |
+| FR 202 | Modes et moyens de chasse interdits (art. 24 LCha / art. 31 al. 1 OCha) | Fr. 300.– |
+| FR 203 | Cartouches et tirs (art. 24 et 29 LCha / art. 35 OCha) | Fr. 250.– |
+| FR 204 | Sécurité (art. 24 et 29 LCha / art. 38 OCha) | Fr. 300.– |
+| FR 205 | Distances de tirs (art. 29 al. 2 LCha / art. 39 OCha) | Fr. 250.– |
+| FR 206 | Essai d'armes (art. 10 al. 1 LCha / art. 40 OCha) | Fr. 300.– |
+| FR 207 | Attestation chien de chasse (art. 27 LCha / art. 42 al. 6 OCha) | Fr. 50.– |
+| FR 208 | Utilisation de plus de deux chiens (art. 27 LCha / art. 43 al. 5 et 7 OCha) | Fr. 250.– |
+| FR 209 | Attestation chien de rouge (art. 29 LCha / art. 48 al. 2 OCha) | Fr. 50.– |
+| FR 210 | Recherche non autorisée (art. 29 LCha / art. 49 al. 1 et 3 OCha) | Fr. 200.– |
+| FR 211 | Marquages (art. 29 LCha / art. 70 al. 3 let. a OCha) | Fr. 150.– |
+| FR 212 | Conducteur de chien de rouge (art. 29 LCha / art. 70 al. 3 let. b OCha) | Fr. 150.– |
+| FR 213 | Information de recherche négative (art. 29 LCha / art. 70 al. 3 let. c OCha) | Fr. 150.– |
+| FR 214 | Animaux abattus, viscères, mutilation (art. 29 LCha / art. 71 OCha) | Fr. 200.– |
+| FR 215 | Marques de contrôle (art. 30 LCha / art. 72 OCha) | Fr. 100.– |
+| FR 216 | Formules de contrôle (art. 30 LCha / art. 73 al. 1 OCha) | Fr. 50.– |
+| FR 217 | Envoi de formules de contrôle (art. 30 LCha / art. 73 al. 2 OCha) | Fr. 50.– |
+| FR 218 | Carnet de contrôle et de statistique (art. 30 LCha / art. 74 OCha) | Fr. 100.– |
+| FR 219 | Annonce pour contrôle (art. 29 LCha / art. 77 al. 1 OCha) | Fr. 100.– |
 
 <sup>2</sup> Ordonnance du 11 novembre 2013 concernant la zone de tranquillité de la Berra:
 
@@ -208,6 +216,38 @@ Arrête:
 | 13.06.2023 | Art. A1-1 al. 1, Tableau, "FR 103" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 01.01.2024 | 2023_051 |
 | 13.06.2023 | Art. A1-1 al. 1, Tableau, "FR 104" / "Montant forfaitaire" | modifié | 01.01.2024 | 2023_051 |
 | 13.06.2023 | Art. A1-1 al. 1, Tableau, "FR 107" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 01.01.2024 | 2023_051 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 201" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | renommé | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 201" / "Montant forfaitaire" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 202" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 203" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 203" / "Montant forfaitaire" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 204" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 205" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 206" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 207" | introduit | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 208" | introduit | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 209" | introduit | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 210" | renommé | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 210" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 211" | renommé | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 211" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 211" / "Montant forfaitaire" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 212" | renommé | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 212" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 212" / "Montant forfaitaire" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 213" | renommé | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 213" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 213" / "Montant forfaitaire" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 214" | introduit | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 215" | introduit | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 216" | renommé | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 216" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 216" / "Montant forfaitaire" | modifié | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 217" | introduit | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 218" | introduit | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 1, Tableau, "FR 219" | introduit | 01.07.2024 | 2024_047 |
+| 18.06.2024 | Art. A1-4 al. 2 | modifié | 01.07.2024 | 2024_047 |
 
 # Tableau des modifications – Par article
 
@@ -221,3 +261,35 @@ Arrête:
 | Art. A1-1 al. 1, Tableau, "FR 103" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
 | Art. A1-1 al. 1, Tableau, "FR 104" / "Montant forfaitaire" | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
 | Art. A1-1 al. 1, Tableau, "FR 107" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. A1-4 al. 1, Tableau, "FR 201" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | renommé | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 201" / "Montant forfaitaire" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 202" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 203" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 203" / "Montant forfaitaire" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 204" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 205" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 206" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 207" | introduit | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 208" | introduit | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 209" | introduit | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 210" | renommé | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 210" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 211" | renommé | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 211" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 211" / "Montant forfaitaire" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 212" | renommé | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 212" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 212" / "Montant forfaitaire" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 213" | renommé | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 213" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 213" / "Montant forfaitaire" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 214" | introduit | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 215" | introduit | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 216" | renommé | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 216" / "Infractions (art. 10 al. 1, 24, 27, 29, 30 LCha et 26, 31, 35, 38 à 40, 42, 43, 48, 49, 70 à 74 OCha)" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 216" / "Montant forfaitaire" | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 217" | introduit | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 218" | introduit | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 1, Tableau, "FR 219" | introduit | 18.06.2024 | 01.07.2024 | 2024_047 |
+| Art. A1-4 al. 2 | modifié | 18.06.2024 | 01.07.2024 | 2024_047 |
