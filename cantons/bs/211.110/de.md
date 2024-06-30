@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.110"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/222908/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3023"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zum ZGB: Verordnung
 211.110
 
 Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-Vom 9. Dezember 1911 (Stand 1. Januar 2020)
+Vom 9. Dezember 1911 (Stand 1. Juli 2024)
 Der Regierungsrat des Kantons Basel-Stadt
 verordnet in Ausführung der §§ 10 1), 15, 24, 96, 97, 111, 138, 176, 205 2), 206 3), 208, 230 des Gesetzes vom 27. April 1911 betreffend Einführung des Schweizerischen Zivilgesetzbuches 4), was folgt:
 
@@ -24,7 +24,7 @@ Für die in dieser Verordnung aufgestellten Gebühren haftet, wer die Tätigkeit
 die Gebührenerhebung zur Folge hat, veranlasst.
 2
 Bestehen für ein Geschäft Minimal- und Maximalgebühren, so wird die Gebühr je nach der Inan spruchnahme der Behörde, der Wichtigkeit des Geschäfts und der finanziellen Leistungsfähigkeit des
-Pflichtigen festgesetzt. 5)
+Pflichtigen festgesetzt. *
 3
 Bei der Erhebung der Gebühren werden die tatsächlichen Auslagen für Frankatur, für Stempel und
 andere gesetzliche Taxen, für Honorare von Sachverständigen und für Veröffentlichungen, wo nichts
@@ -32,41 +32,28 @@ Abweichendes vorgeschrieben ist, besonders berechnet. Für den mutmasslichen Bet
 und der Auslagen kann Kostenvorschuss verlangt werden.
 4
 Wenn der Pflichtige unvermögend ist oder die Erhebung der Gebühr im einzelnen Fall eine besonde re Härte darstellt, so kann der Vorsteher der zuständigen Verwaltungsabteilung die Gebühr ermässigen
-oder gänzlich erlassen. Über derartige Verfügungen ist monatlich dem Departement Bericht zu erstatten. 6)
+oder gänzlich erlassen. Über derartige Verfügungen ist monatlich dem Departement Bericht zu erstatten. *
 1
 
 II. Zivilstandswesen
-§ 2 7)
-§ 3 8)
-§ 4 9)
-§ 5 10)
-§ 6 11)
-§ 7 12)
+§ 2*
+§ 3*
+§ 4*
+§ 5*
+§ 6*
+§ 7*
+§ 8*
+§ 9*
+
 1)
 2)
 3)
 4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
 
 § 10 EG zum ZGB enthält keine Gesetzesdelegation mehr.
 § 205 EG zum ZGB sind geändert worden und enthalten keine Gesetzesdelegation mehr. Die Delegation zur Regelung der Grundbuch- und Ver messungsgebühren ist nun im Gesetz betreffend Grundbuchverwaltung und Vermessungswesen vom 11. 4. 1929 enthalten.
 § 206 EG zum ZGB sind geändert worden und enthalten keine Gesetzesdelegation mehr. Die Delegation zur Regelung der Grundbuch- und Ver messungsgebühren ist nun im Gesetz betreffend Grundbuchverwaltung und Vermessungswesen vom 11. 4. 1929 enthalten.
 SG 211.100.
-§ 1 Abs. 2 eingefügt durch Verordnung vom 2. 12. 1947. Dadurch wurden die ursprünglichen Abs. 2 und 3 zu Abs. 3 und 4.
-§ 1 Abs. 4 Satz 1 in der Fassung der Verordnung vom 2. 12. 1947, Satz 2 in der Fassung der Verordnung vom 13. 4. 1922.
-§ 2 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 3 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 4 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 5 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 6 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 7 aufgehoben durch Verordnung vom 13. 11. 1928.
 
 1
 
@@ -74,78 +61,30 @@ Einführungsgesetz zum ZGB: Verordnung
 
 211.110
 
-§ 8 13)
-§ 9 14)
-§ 10 15)
-§ 11 16)
-§ 12 17)
-§ 13 18)
-§ 14 19)
-§ 15 20)
-§ 16 21)
-§ 17 22)
-§ 18 23)
-§ 19 24)
-§ 20 25)
-§ 21 26)
-§ 22 27)
-§ 23 28)
-§ 24 29)
-§ 25 30)
-§ 26 31)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-20)
-21)
-22)
-23)
-24)
-25)
-26)
-27)
-28)
-29)
-30)
-31)
+§ 10 *
+§ 11 *
+§ 12 *
+§ 13 *
+§ 14 *
+§ 15 *
+§ 16 *
+§ 17 *
+§ 18 *
+§ 19 *
+§ 20 *
+§ 21 *
+§ 22 *
+§ 23 *
+§ 24 *
+§ 25 *
+§ 26 *
+§ 27 *
+§ 28 *
+§ 29 *
+§ 30 *
 
-§ 8 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 9 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 10 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 11 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 12 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 13 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 14 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 15 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 16 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 17 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 18 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 19 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 20 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 21 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 22 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 23 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 24 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 25 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 26 aufgehoben durch Verordnung vom 13. 11. 1928.
-
-2
-
-Einführungsgesetz zum ZGB: Verordnung
-
-211.110
-
-§ 27 32)
-§ 28 33)
-§ 29 34)
-§ 30 35)
-
-IIbis Familienrecht 36)
-§ 30a 37)
+IIbis Familienrecht *
+§ 30a *
 
 Schutzmassregel
 
@@ -153,52 +92,42 @@ Für die Anordnung der erforderlichen Schutzmassregeln gemäss § 71 des Gesetze
 Sicherheitsdepartement zuständig.
 1
 
+2
+
+Einführungsgesetz zum ZGB: Verordnung
+
+211.110
+
 III. Gebühren aus dem Bereich des übrigen Familienrechts und aus dem
-Personenrecht 38)
-III. 1. Rechtshilfe 39)
-§ 31 40)
+Personenrecht *
+III. 1. Rechtshilfe 5)
+§ 31 *
 Bei Erbanfällen an Personen, für die bei der Kindes- und Erwachsenenschutzbehörde Basel-Stadt
 (KESB) eine Beistandschaft oder Vormundschaft geführt wird, oder für die die Errichtung einer solchen Massnahme zu prüfen ist, hat das Erbschaftsamt oder die beurkundete Notarin bzw. der beurkun dete Notar der KESB unentgeltlich eine Inventarabschrift zuzustellen.
 1
 
-III. 1a. Zuständigkeiten 41)
+III. 1a. Zuständigkeiten *
 III. 1a. A. Entmündigung (EG § 85)
-§ 31a 42)
+§ 31a *
 III. 1a. B. Vorläufige Entziehung der Handlungsfähigkeit (EG § 89)
-§ 31b 43)
+§ 31b *
+III. 1a. C. Verbeiständung (EG § 94a)
+§ 31c *
+III. 2. Vermögensverwaltung
+III. 2. A. Verwahrung von Wertsachen bei der Vormundschaftsbehörde (EG § 96)
+§ 32 *
+III. 2. B. Verwahrung in Dritthand (EG § 97)
+§ 33 *
+III. 2. C. Verwendung der Eingänge (ZGB Art. 401, EG § 97)
+§ 34 *
+III. 2. D. Verabfolgung der Zinsscheine
+§ 35 *
+III. 2. E. Kontokorrent-, Checkguthaben, Depositen- und Sparbücher
+§ 36 *
 
-32)
-33)
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-43)
+5)
 
-§ 27 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 28 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 29 aufgehoben durch Verordnung vom 13. 11. 1928.
-§ 30 aufgehoben durch Verordnung vom 13. 11. 1928.
-Abschnittstitel IIbis eingefügt durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3.
-2009, SG 153.110).
-§ 30a eingefügt durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
-Abschnittstitel III in der Fassung von § 40 Abs. 2 lit. b der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom
-16. 4. 2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 214.300).
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-§ 31 in der Fassung von § 40 Abs. 2 lit. b der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013
-(wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-Titel III. 1a eingefügt durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
-§ 31a (eingefügt durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008) aufgehoben durch § 40 Abs. 2 lit. b der Verordnung zum
-kantonalen Kindes- und Erwachsenenschutzgesetz vom 16. 4. 2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 31b (eingefügt durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008) aufgehoben durch § 40 Abs. 2 lit. b der Verordnung zum
-kantonalen Kindes- und Erwachsenenschutzgesetz vom 16. 4. 2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
 
 3
 
@@ -206,91 +135,47 @@ Einführungsgesetz zum ZGB: Verordnung
 
 211.110
 
-III. 1a. C. Verbeiständung (EG § 94a)
-§ 31c 44)
-III. 2. Vermögensverwaltung
-III. 2. A. Verwahrung von Wertsachen bei der Vormundschaftsbehörde (EG § 96)
-§ 32 45)
-III. 2. B. Verwahrung in Dritthand (EG § 97)
-§ 33 46)
-III. 2. C. Verwendung der Eingänge (ZGB Art. 401, EG § 97)
-§ 34 47)
-III. 2. D. Verabfolgung der Zinsscheine
-§ 35 48)
-III. 2. E. Kontokorrent-, Checkguthaben, Depositen- und Sparbücher
-§ 36 49)
 III. 3. Buch- und Rechnungsführung (EG § 111)
-§ 37 50)
+§ 37 *
 § 38
 Für behördliche Tätigkeiten in Angelegenheiten des Personen- und Familienrechts werden folgende
 Gebühren erhoben:
 1. I
-I. Gebühren der Vormundschaftsbehörde 51)
-1
-
-44)
-45)
-46)
-47)
-48)
-49)
-50)
-51)
-
-§ 31c (eingefügt durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008) aufgehoben durch § 40 Abs. 2 lit. b der Verordnung zum
-kantonalen Kindes- und Erwachsenenschutzgesetz vom 16. 4. 2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 32 aufgehoben durch § 40 Abs. 2 lit. b der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz vom 16. 4. 2013 (wirksam seit
-1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 33 aufgehoben durch § 40 Abs. 2 der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013 (wirk sam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 34 gestrichen durch RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
-§ 35 gestrichen durch Verordnung vom 12. 8. 1980.
-§ 36 gestrichen durch RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
-§ 37 aufgehoben durch § 40 Abs. 2 lit. b der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz vom 16. 4. 2013 (wirksam seit
-1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 38 Abs. 1. I: aufgehoben durch § 40 Abs. 2 lit. b der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz vom 16. 4. 2013
-(wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-
-4
-
-Einführungsgesetz zum ZGB: Verordnung
-
-211.110
-
-II. Gebühren des Justiz- und Sicherheitsdepartements 52)
-CHF 35 bis CHF 850 werden erhoben für: 53)
-1.
-Entscheid betreffend Namensänderung 54)
-ZGB Art. 30, EG § 6
-55)
-2.
-3. 56)
-4. 57)
-5. 58)
-6. 59)
-7. 60)
-8. 61)
-9. 62)
+I. Gebühren der Vormundschaftsbehörde *
+1. II
+II. Gebühren des Justiz- und Sicherheitsdepartements 6)
+CHF 35 bis CHF 850 werden erhoben für: *
+1. *
+…
+2. *
+3. *
+4. *
+5. *
+6. *
+7. *
+8. *
+9. *
 10.
 Ermächtigung zur Aufhebung einer altrechtlichen Kindesannahme ZGB Art. alt 269, EG §
 alt 44
-1. II
+1
 
 In verwickelten Fällen und bei höherem Vermögensinteresse kann die Gebühr bis zu 100% erhöht
 werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972.
 1. IIa
 IIa. Gebühren des Erziehungsdepartements
-CHF 35 bis CHF 850 werden erhoben für: 63)
+CHF 35 bis CHF 850 werden erhoben für: *
 1.
 Adoptionsverfügung
 ZGB Art. 268, EG § 43
 In verwickelten Fällen kann die Gebühr bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972.
 1. III
-III. Gebühren des Departements für Wirtschaft, Soziales und Umwelt 64)
+III. Gebühren des Departements für Wirtschaft, Soziales und Umwelt *
 1. IV
 IV. Gebühren des Regierungsrates
-CHF 200 bis CHF 2’000 werden erhoben für: 65)
+CHF 200 bis CHF 2’000 werden erhoben für: *
 1.
 Entscheide betreffend Änderung des Stiftungszweckes oder der Stiftungsorganisation sowie Zusammenlegung und Aufhebung mit und ohne Liquidation der Stiftung
 ZGB Art. 83, 84, 85, 86, 88, EG § 17-19
@@ -298,60 +183,25 @@ In verwickelten Fällen und bei höherem Vermögensinteresse kann die Gebühr bi
 werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972.
 
-52)
-53)
-54)
-55)
-56)
-57)
-58)
-59)
-60)
-61)
-62)
-63)
-64)
-65)
-
-§ 38 Abs. 1. II: Titel geändert durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3.
-2009; SG 153.110).
-§ 38 Abs. 1 II: Ziff. 1 und 4 gestrichen durch RRB vom 17. 10. 1995 (wirksam seit 1. 1. 1996); dadurch wurden die bisherigen Ziff. 2, 3 und 5–
-12 zu Ziff. 1–10.
-§ 38 Abs. 1. II. Ziff. 1: Laut Bundesgerichtsurteil vom 2. 2. 2000 darf für Namensänderungen gemäss Art. 30 Abs. 2 ZGB keine Gebühr erhoben
-werden.
-§ 38 Abs. 1. II Ziff. 2 aufgehoben durch § 10 der Verordnung über die Stiftungsaufsicht vom 3. 2. 2004 (wirksam seit 1. 2. 2004, publiziert am 7.
-2. 2004).
-§ 38 Abs. 1. II Ziff. 3 aufgehoben durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010).
-§ 38 Abs. 1. II Ziff. 4 aufgehoben durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010).
-§ 38 Abs. 1. II Ziff. 5 aufgehoben durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publziert am 18. 3.
-2009; SG 153.110).
-§ 38 Abs. 1. II Ziff. 6 aufgehoben durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publziert am 18. 3.
-2009; SG 153.110).
-§ 38 Abs. 1. II Ziff. 7 aufgehoben durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publziert am 18. 3.
-2009; SG 153.110).
-§ 38 Abs. 1. II Ziff. 8 aufgehoben durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publziert am 18. 3.
-2009; SG 153.110).
-§ 38 Abs. 1. II Ziff. 9 aufgehoben durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publziert am 18. 3.
-2009; SG 153.110).
-§ 38 Abs. 1. IIa eingefügt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010).
-§ 38 Abs. 1. III aufgehoben durch § 40 Abs. 2 lit. b der Verordnung zur kantonalen Verordnung zum Kindes- und Erwachsenenschutzgesetz
-(Vo-KESG) vom 16. 4. 2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 38 Abs. 1. IV in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992).
-
-5
-
-Einführungsgesetz zum ZGB: Verordnung
-
-211.110
-
 IV. Sachenrecht
 IV. 1. Heimatschutz (EG § 176)
 IV. 1. A. Pflanzenschutz
-§ 39 66)
+§ 39 *
+
+6)
 
 a) Blumen und Sträucher
 
+§ 38 Abs. 1. II: Titel geändert durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3.
+2009; SG 153.110).
+
+4
+
+Einführungsgesetz zum ZGB: Verordnung
+
 § 40
+
+211.110
 
 b) Rechtes Rheinufer zwischen Verbindungsbrücke und Grenzacherhorn
 
@@ -370,44 +220,16 @@ Zum Schutze besonders schöner Bäume kann der Regierungsrat die geeigneten Mass
 Vorbehalten bleiben Überbauungen, soweit sie nach den §§ 42ff. gestattet sind.
 1
 
-IV. 1. B. Stadtbildpflege und Denkmalschutz 67)
-§ 42 68)
-§ 43 69)
-§ 44 70)
-§ 45 71)
-§ 46 72)
-IV. 1a. Überwachung (EG § 200) 73)
-§ 47 74)
+IV. 1. B. Stadtbildpflege und Denkmalschutz *
+§ 42 *
+§ 43 *
+§ 44 *
+§ 45 *
+§ 46 *
+IV. 1a. Überwachung (EG § 200) *
+§ 47 *
 Zuständig für die Überwachung und Auslobung der Tilgung der Anleihensobligationen mit Gültsicherung und bei Seriengülten ist das Justiz- und Sicherheitsdepartement.
 1
-
-66)
-67)
-68)
-69)
-70)
-71)
-72)
-73)
-74)
-
-§ 39 aufgehoben durch § 29 der Verordnung über den Natur- und Landschaftsschutz vom 8. 9. 1998 (wirksam seit 8. 11. 1998, SG 789.110).
-Titel IV. 1. B in der Fassung der Verordnung vom 22. 12. 1980.
-§ 42 aufgehoben durch § 108 der Bau- und Planungsverordnung vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
-§ 43 aufgehoben durch § 108 der Bau- und Planungsverordnung vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
-§ 44 aufgehoben durch § 108 der Bau- und Planungsverordnung vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
-§ 45 aufgehoben durch § 108 der Bau- und Planungsverordnung vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
-§ 46 aufgehoben durch § 108 der Bau- und Planungsverordnung vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
-Titel IV 1a eingefügt durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
-§ 47 aufgehoben durch § 108 der Bau- und Planungsverordnung vom 19. 12. 2000 (wirksam seit 1. 1. 2001) und neu eingefügt durch § 3 Ziff. 15
-der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-
-6
-
-Einführungsgesetz zum ZGB: Verordnung
-
-211.110
 
 IV. 2. Grundbuchrecht
 IV. 2. A. Veröffentlichung von Eigentumseintragungen
@@ -418,24 +240,31 @@ Die Entstehung, der Untergang und die Änderung von Eigentum an Grundstücken (Z
 Die Veröffentlichung ist gebührenfrei.
 1
 
-IV. 2. B. Anmeldepflicht von Eigentumsübergängen 75)
-§ 49 76)
-IV. 2. C. Aufsicht über das Grundbuch- und Vermessungsamt 77)
+IV. 2. B. Anmeldepflicht von Eigentumsübergängen *
+§ 49 *
+
+5
+
+Einführungsgesetz zum ZGB: Verordnung
+
+211.110
+
+IV. 2. C. Aufsicht über das Grundbuch- und Vermessungsamt *
 § 50
 Das Grundbuch- und Vermessungsamt wird zweimal im Jahr, und zwar das eine Mal durch die Vor steherin oder den Vorsteher des Bau- und Verkehrsdepartements, das andere Mal durch ein Mitglied
-der Grundbuch- und Vermessungskommission, inspiziert. 78)
+der Grundbuch- und Vermessungskommission, inspiziert. *
 2
 Beschwerden wegen der Amtsführung des Grundbuch- und Vermessungsamts sind dem Bau- und
-Verkehrsdepartement schriftlich einzureichen. Sie werden gebührenfrei erledigt. 79)
+Verkehrsdepartement schriftlich einzureichen. Sie werden gebührenfrei erledigt. *
 3
-Die Oberaufsicht des Bundes bleibt vorbehalten. Das Beschwerdeverfahren bei Abweisungsverfügungen richtet sich nach Bundesrecht. 80)
+Die Oberaufsicht des Bundes bleibt vorbehalten. Das Beschwerdeverfahren bei Abweisungsverfügungen richtet sich nach Bundesrecht. *
 1
 
 IV. 2. D. Grundbuchgebühren
 § 51
 1
 
-1. Allgemeines 81)
+1. Allgemeines *
 a)
 Minimal- und Maximalgebühr bei Promilleansätzen: Die Gebühr wird mindestens vom
 Steuerwert berechnet, wenn sie sich nach dem Wert oder Preis bestimmt. Die Minimalgebühr beträgt CHF 200. Die Gebühr für die Vornahme einer Eintragung oder einer Änderung beträgt höchstens CHF 50’000.
@@ -452,36 +281,12 @@ Besonderer Arbeitsaufwand: Für in der Gebührenordnung nicht besonders aufgefü
 Verrichtungen wird für jede aufgewendete Stunde eine Gebühr von CHF 100 bis CHF
 200 zuzüglich allfälliger Sachkosten erhoben. Nach dem Zeitaufwand können auch Verrichtungen berechnet werden, welche besonders arbeitsaufwändig und daher in keinem
 angemessenen Verhältnis zur ordentlichen Gebühr stehen.
-
-75)
-76)
-77)
-78)
-79)
-80)
-81)
-
-Abschn. IV. 2. B aufgehoben durch RRB vom 21. 2. 1912.
-§ 49 aufgehoben durch RRB vom 21. 2. 1912.
-Abschn. IV. 2. C in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-§ 50 Abs. 1 in der Fassung von § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
-SG 153.110).
-§ 50 Abs. 2 in der Fassung von § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
-SG 153.110).
-§ 50 Abs. 3 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-§ 51 Abs. 1 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-
-7
-
-Einführungsgesetz zum ZGB: Verordnung
-
 f)
-
-211.110
-
 Anlegung oder Löschung eines Grundstücks: Anlegung einer Parzelle oder Eintragung eines Parzellenindexes: CHF 100. Löschung einer Parzelle: CHF 50.
 
-2. Eigentum 82)
+2
+
+2. Eigentum *
 a)
 Handänderung: Handänderungen an Grundstücken: 1‰ des Wertes bzw. Preises. Bei
 Übergang durch Universalsukzession (z.B. bei Erbgang, Fusion) sowie bei Erbteilung,
@@ -494,17 +299,23 @@ einschliesslich des Wertes des zu errichtenden oder fertigzustellenden Gebäudes
 die Begründung anlässlich einer Erbteilung, so ist letztere ebenfalls zu berechnen. Änderung von Stockwerkeigentum: Quotenänderung: ¼‰ des gemäss vorstehendem Absatz
 zu ermittelnden Wertes der betroffenen Stockwerkeigentumsparzellen. Änderung des
 Stockwerkeigentums infolge Begründung oder Löschung eines selbstständigen und dauernden Rechtes: ¼‰, maximal CHF 200. Sonderrechtsänderung: CHF 100.
+
+6
+
+Einführungsgesetz zum ZGB: Verordnung
+
 c)
+
+211.110
+
 Personen im Ausland: Für die Behandlung von Geschäften gemäss Bundesgesetz über
 den Erwerb von Grundstücken durch Personen im Ausland ist eine Gebühr bis CHF 500
 zu entrichten.
 
-2
-
 3. Wasserrecht
-Verleihung: CHF 100. 83)
+Verleihung: CHF 100. *
 4
-4. Dienstbarkeiten 84)
+4. Dienstbarkeiten *
 a)
 Selbständige und dauernde Rechte sowie unselbständige Baurechte: Begründung und flächenmässige Ausdehnung: ¼‰ vom Wert des belastenden Landes. Bei Baurechten wird
 zusätzlich eine Gebühr vom Wert bzw. Preis eines allfällig bestehenden Gebäudes erhoben; für diese Gebühr ist Ziff. 2 lit. a letzter Satz anwendbar. Übertragung: Es gelten die
@@ -514,9 +325,9 @@ Andere Dienstbarkeiten: Eintragung und Änderung des Inhalts: CHF 100.
 3
 
 Anmerkungen und Vormerkungen
-Eintragung und Änderung: CHF 100. 85)
+Eintragung und Änderung: CHF 100. *
 6
-Pfandrechte und Grundlasten 86)
+Pfandrechte und Grundlasten *
 a)
 Eintragung und Erhöhung der Pfand- oder Grundlastsumme: 1‰ der Summe bzw. des Erhöhungsbetrages.
 b)
@@ -534,7 +345,7 @@ Alle übrigen Änderungen: CHF 100.
 
 7
 
-Verschiedenes 87)
+Verschiedenes *
 a)
 Beglaubigung: CHF 20.
 b)
@@ -543,62 +354,47 @@ c)
 Visum: CHF 20.
 d)
 Ausstellung eines Schuldbriefes: CHF 100.
-
-82)
-83)
-84)
-85)
-86)
-87)
-
-§ 51 Abs. 2 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-§ 51 Abs. 3 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-§ 51 Abs. 4 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-§ 51 Abs. 5 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-§ 51 Abs. 6 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-§ 51 Abs. 7 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-
-8
-
-Einführungsgesetz zum ZGB: Verordnung
-
 e)
-f) 88)
-g)
-h)
-
-i)
-
-211.110
-
 Auszüge aus dem Grundbuch: beglaubigt: CHF 40 pro Parzelle; CHF 20 für jede zusätzlich erforderliche Parzelle; unbeglaubigt: CHF 20 pro Parzelle; CHF 10 für jede zusätzlich erforderliche Parzelle
+f) *
 ....
+g)
 Fotokopien: CHF 2 pro Seite
+h)
 Mündliche Auskünfte: CHF 5 pro Grundstück, Inhalt einer Dienstbarkeit und Adresse eines Eigentümers. Telefonische Auskünfte: CHF 2 bis CHF 5 pro Minute und Anruf. Abgabe von Eigentümeradressen: √Anzahl x CHF 10 zuzüglich einer Grundgebühr von CHF
 20.
+i)
 Die Kosten für Porti, Verpackung und andere Auslagen sind hinzuzurechnen.
 
 8. Gebührenermässigung und Gebührenerlass
 Eine Gebühr kann vom Grundbuch- und Vermessungsamt aus wichtigen Gründen ganz oder teilweise
-erlassen werden. 89)
+erlassen werden. *
 9
 9. Gebührenerhebung und Zahlungsfristen
 Die Zahlungsfrist von Gebühren beträgt 30 Tage. Nach Ablauf der Zahlungsfrist kann ein Verzugszins
 von 5% erhoben werden.
-Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkasso massnahmen erhoben werden.
-Diese betragen: 90)
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen: *
 a)
 erste Mahnung gratis
-b)
-Mahngebühren ab zweiter Mahnung je CHF 40
-c)
-Umtriebsgebühr für Inkassomassnahmen CHF 50
 8
 
+7
+
+Einführungsgesetz zum ZGB: Verordnung
+
+b)
+c)
+
+211.110
+
+Mahngebühren ab zweiter Mahnung je CHF 40
+Umtriebsgebühr für Inkassomassnahmen CHF 50
+
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
-§ 51a 91)
+§ 51a *
 IV. 2. E. Vermessungsgebühren
-§ 52 92)
+§ 52 *
 1
 
 Das Grundbuch- und Vermessungsamt bezieht folgende Gebühren:
@@ -614,59 +410,27 @@ für jede weitere Linie, Flucht
 CHF 202
 b)
 Absteckung von Grenz- bzw. Servitutpunkten
-ba) 93)
+ba) *
 für den ersten Punkt, pro Auftrag
 CHF 300
-94)
-bb)
+bb) *
 für jeden weiteren Punkt
 CHF 150
-bc) 95)
+bc) *
 für Punkte bei Neubautennachführung
 CHF 150
-bd) 96)
+bd) *
 für weitere Hilfs- und Zwischenpunkte
 CHF 50
-97)
-c)
+c) *
 Setzen und Einbetonieren eines Grenzsteins
 CHF 150
-88)
-89)
-90)
-91)
-92)
-93)
-94)
-95)
-96)
-97)
-
-§ 51 Abs. 7 lit. f aufgehoben durch RRB vom 7. 8. 2012 (wirksam seit 1. 9. 2012).
-§ 51 Abs. 8 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-§ 51 Abs. 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 51a aufgehoben durch RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992).
-§ 52 in der Fassung des RRB vom 7. 8. 2012 (wirksam seit 1. 9. 2012).
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-
-9
-
-Einführungsgesetz zum ZGB: Verordnung
-
-d) 98)
-e) 99)
-
+d) *
 Setzen eines Grenzbolzens
-Entheben eines Grenzsteins oder Grenzbolzens
-
-211.110
 CHF 75
+e) *
+Entheben eines Grenzsteins oder Grenzbolzens
 CHF 50
-
 Für Projektberechnungen, Abklärungen und Besprechungen sowie bei schwer zugänglichen Baustellen
 oder anderen erschwerten Arbeitsbedingungen werden die Ansätze entsprechend dem grösseren Zeitaufwand gemäss Ziff. 7 lit. b berechnet.
 Grenzsteine, Grenzbolzen und Pfähle werden zum Selbstkostenpreis, unter Berechnung der Transportkosten, an Ort und Stelle geliefert.
@@ -687,135 +451,112 @@ Plankopien zu Auskunftszwecken werden bis zum Format A3 für CHF 21 an Direktabh
 Für die Beglaubigung von Auszügen aus dem Plan für das Grundbuch wird eine Gebühr von CHF 50
 erhoben.
 3
-3. Berechnen und Erstellen von Mutationsplänen sowie deren Eintragung in die Datenbestände 100)
+3. Berechnen und Erstellen von Mutationsplänen sowie deren Eintragung in die Datenbestände *
 a)
 Festlegen und Berechnen der Grenzen und Flächenabschnitte
-aa) 101) für jede Linie bzw. Fläche
+aa) *
+für jede Linie bzw. Fläche
 CHF 106
-102)
-ab)
+ab) *
 …
-ac) 103) …
-ad) 104) …
+ac) *
+…
+ad) *
+…
 b)
 Festlegen und Berechnen von Servitutlinien und Flächenabschnitten
-105)
-ba)
+ba) *
 für jede Linie bzw. Fläche
 CHF 106
-bb) 106) …
-bc) 107) …
-bd) 108) …
+bb) *
+…
+bc) *
+…
+8
+
+Einführungsgesetz zum ZGB: Verordnung
+
+211.110
+
+bd) *
+
+…
 c)
 Löschen von Grenzen und Servitutlinien bzw. Servitutflächen
-109)
-ca)
+ca) *
 für jede Linie bzw. Fläche
 CHF 53
-cb) 110) …
-d) 111)
+cb) *
+…
+d) *
 Für das Anfertigen von Plänen für Parzellierungen wird eine Grundgebühr von CHF 600,
 für Servitut-, Allmendparzellen und Parzellenvereinigungspläne eine solche von CHF 300
 verrechnet. Für die erschwerte Festlegung der Linien und Flächen sowie für Abklärungen
 erfolgt ein Zuschlag, der nach dem Zeitaufwand berechnet wird.
 e)
 Eintragen bzw. Löschen der rechtsgültigen Linien und Flächen in der amtlichen Vermessung
-112)
-ea)
+ea) *
 für die erste Linie bzw. Fläche
 CHF 96
 eb)
 für jede weitere Linie bzw. Fläche
 CHF 32
-
-98)
-99)
-100)
-101)
-102)
-103)
-104)
-105)
-106)
-107)
-108)
-109)
-110)
-111)
-112)
-
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-
-10
-
-Einführungsgesetz zum ZGB: Verordnung
-
-ec) 113)
-f)
-
-4
-
-211.110
-
+ec) *
 Für das Eintragen rechtsgültiger Linien und Flächen aus privaten Servitutplänen sowie
 neuer Baurechtsparzellen ohne Plan wird eine Grundgebühr von CHF 150 verrechnet.
+f)
 Gebührenreduktion: Bei der Änderung von Grenzen und Servitutlinien zur Anpassung an
 bestehende Bauten oder Nutzungen sowie bei geringfügigen Flächen- oder Linienänderungen kann eine angemessene Reduktion der Gebühr gewährt werden. Bei Nichtvollziehbarkeit eines Mutations- oder Servitutplanes infolge öffentlich-rechtlicher Hindernisse können die vorstehenden Gebühren ebenfalls angemessen reduziert werden.
+4
+
+7)
+8)
 
 4. Nachführungsvermessung von Neubauten und von Um- und Anbauten
 a)
 Neubauten: Für die Feldaufnahme, die Eintragungen in der amtlichen Vermessung und in
 die Register, werden folgende Gebühren nach dem Gebäudewert erhoben:
-aa) 114) bis CHF 10'000 115)
-CHF 180 116)
-ab) 117) CHF 20'000
+aa) *
+bis CHF 10'000 7)
+CHF 180 8)
+ab) *
+CHF 20'000
 CHF 265
-118)
-ac)
+ac) *
 CHF 50'000
 CHF 425
-ad) 119) …
-ae) 120) CHF 100'000
+ad) *
+…
+ae) *
+CHF 100'000
 CHF 590
-af) 121)
+af) *
 …
-ag) 122) CHF 200'000
+ag) *
+CHF 200'000
 CHF 830
-ah) 123) CHF 500'000
+ah) *
+CHF 500'000
 CHF 1'440
-ai) 124)
+ai) *
 …
-aj) 125)
+aj) *
 CHF 1'000'000
 CHF 2'240
-126)
-ak)
+ak) *
 CHF 2'000'000
 CHF 3'415
-al) 127)
+al) *
 CHF 5'000'000
 CHF 5'250
-128)
-am)
+am) *
 CHF 10'000'000
 CHF 7'265
-an) 129) je CHF 100'000 mehr CHF 35; die Gebühr beträgt höchstens
+an) *
+je CHF 100'000 mehr CHF 35; die Gebühr beträgt höchstens
 CHF 50'000
-ao) 130) Wenn die definitive Schatzung der Gebäudeversicherung bei Rechnungsstellung noch
+ao) *
+Wenn die definitive Schatzung der Gebäudeversicherung bei Rechnungsstellung noch
 nicht vorliegt, kann für die Gebührenberechnung von den Baukosten ausgegangen
 werden. Für Strasseneinbauten, Plätze, Brücken sowie für Bauten, die nicht der kantonalen Gebäudeversicherung unterliegen, gilt der effektive Zeitaufwand gemäss Ziff.
 5b. Auf diesem kann ein Zuschlag von bis zu 10% als Beitrag an periodische Nach führungen erhoben werden.
@@ -827,46 +568,10 @@ Vermessungsamt nachzuführenden Aufnahmebestandteile beziehen.
 c)
 Bei schwer zugänglichen Bauten oder anderen erschwerten Aufnahmebedingungen können die Ansätze gemäss lit. a und b, entsprechend dem grösseren Zeitaufwand, gemäss
 Ziff. 5b erhöht werden.
-
-113)
-114)
-115)
-116)
-117)
-118)
-119)
-120)
-121)
-122)
-123)
-124)
-125)
-126)
-127)
-128)
-129)
-130)
-
-Eingefügt am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
 § 52 Abs. 4 lit. aa) und ff: Erste Spalte: Gebäudeversicherungswert.
 § 52 Abs. 4 lit. aa) und ff: Zweite Spalte: Gebühr.
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
 
-11
+9
 
 Einführungsgesetz zum ZGB: Verordnung
 5
@@ -874,9 +579,9 @@ Einführungsgesetz zum ZGB: Verordnung
 211.110
 
 5. Gebührenrechnung
-a) 131)
+a) *
 …
-b) 132)
+b) *
 Für in dieser Gebührenordnung nicht besonders aufgeführte Arbeiten wird die Gebühr
 nach der Zeit gemäss den Weisungen des Bundesamtes für Landestopographie berechnet.
 Bei Änderungen der Stundenansätze bestimmt das Bau- und Verkehrsdepartement den
@@ -897,7 +602,7 @@ Gebühr allein zu tragen.
 8. Zahlungsfristen
 Die Zahlungsfrist von Gebühren beträgt 30 Tage. Nach Ablauf der Zahlungsfrist kann ein Verzugszins
 von 5% erhoben werden.
-Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkasso massnahmen erhoben werden.
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden.
 Diese betragen:
 a)
 erste Mahnung gratis
@@ -910,63 +615,2720 @@ Umtriebsgebühr für Inkassomassnahmen CHF 50
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 
 V. Obligationenrecht
-§ 53 133)
+§ 53 *
 
 Viehwährschaft, Verordnung betreffend das Verfahren bei der Gewährleistung im
 Viehhandel vom 14. November 1911, 5–15
 
-§ 53a 134)
+§ 53a *
 
 Zuständige Behörde für die Bewilligung berufsmässiger Ehe- oder Partnerschaftsvermittlung gemäss Art. 406c Abs. 1 OR (EG § 215a)
 
 Das Departement für Wirtschaft, Soziales und Umwelt ist das für die Bewilligung und Aufsicht über
 die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland zuständige Departement. Ihm steht zur Erfüllung der Aufgaben das Amt für Wirtschaft und
-Arbeit 135) zur Verfügung.
+Arbeit 9) zur Verfügung.
 1
 
-§ 53b 136)
-1
+§ 53b *
 
 Handelsregister (EG § 217)
 
 Die Aufsicht über das Handelsregisteramt obliegt dem Justiz- und Sicherheitsdepartement.
+Der Entscheid über Beschwerden gegen Verfügungen des Handelsregisteramts obliegt dem Appellationsgericht als Verwaltungsgericht.
+1
+2
 
-131)
-132)
-133)
-134)
-135)
-136)
+9)
 
-Aufgehoben am 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-Fassung vom 3. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 07.12.2019)
-§ 53 aufgehoben durch RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
-§ 53a eingefügt durch RRB vom 31. 8. 1999 (wirksam seit 1. 1. 2000) und geändert durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 Umbenennung «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)» in «Amt für Wirtschaft und Arbeit (AWA)» durch RRB vom 4. 11.
 2003 (wirksam seit 1. 1. 2004).
-§ 53b (eingefügt durch § 3 Ziff. 15 der Zuständigkeitsverordnung vom 9. 12. 2008) in der Fassung des RRB vom 21. 12. 2010 (wirksam seit 1. 1.
-2010, publiziert am 29. 12. 2010).
 
-12
+10
 
 Einführungsgesetz zum ZGB: Verordnung
 
 211.110
 
-Der Entscheid über Beschwerden gegen Verfügungen des Handelsregisteramts obliegt dem Appellationsgericht als Verwaltungsgericht.
-2
-
 VI. Schlusstitel des ZGB
-§ 54 137)
+§ 54 *
 1
 
 Gebühren für Beglaubigungen (EG 230)
 
 Die Gebühr für notarialische Beglaubigungen wird durch das Notariatsgesetz bestimmt.
 
-137)
+11
 
-§ 54 teilweise gestrichen durch die Verordnung betreffend die Gebühren der Staatskanzlei vom 13. 12. 1935.
+211.110
+
+Einführungsgesetz zum ZGB: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+09.12.1911
+
+01.01.1912
+
+Erlass
+
+Erstfassung
+
+KB 16.12.1911
+
+21.02.1912
+
+keine Angabe
+
+Titel IV. 2. B.
+
+aufgehoben
+
+-
+
+21.02.1912
+
+keine Angabe
+
+§ 49
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§2
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§3
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§4
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§5
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§6
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§7
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§8
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§9
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 10
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 11
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 12
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 13
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 14
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 15
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 16
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 17
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 18
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 19
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 20
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 21
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 22
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 23
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 24
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 25
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 26
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 27
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 28
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 29
+
+aufgehoben
+
+-
+
+13.11.1928
+
+keine Angabe
+
+§ 30
+
+aufgehoben
+
+-
+
+13.12.1935
+
+keine Angabe
+
+§ 54
+
+totalrevidiert
+
+-
+
+02.12.1947
+
+keine Angabe
+
+§ 1 Abs. 2
+
+eingefügt
+
+-
+
+02.12.1947
+
+keine Angabe
+
+§ 1 Abs. 4
+
+geändert
+
+-
+
+12.08.1980
+
+keine Angabe
+
+§ 35
+
+aufgehoben
+
+-
+
+22.12.1980
+
+keine Angabe
+
+Titel IV. 1. B.
+
+geändert
+
+-
+
+24.08.1982
+
+29.08.1982
+
+§ 34
+
+aufgehoben
+
+-
+
+24.08.1982
+
+29.08.1982
+
+§ 36
+
+aufgehoben
+
+-
+
+12.05.1992
+
+17.05.1992
+
+§ 38 Abs. 1. IV
+
+geändert
+
+-
+
+12.05.1992
+
+17.05.1992
+
+§ 51a
+
+aufgehoben
+
+-
+
+17.10.1995
+
+01.01.1996
+
+§ 38 Abs. 1. II
+
+geändert
+
+-
+
+08.09.1998
+
+08.11.1998
+
+§ 39
+
+aufgehoben
+
+-
+
+19.12.2000
+
+01.01.2001
+
+§ 42
+
+aufgehoben
+
+-
+
+19.12.2000
+
+01.01.2001
+
+§ 43
+
+aufgehoben
+
+-
+
+19.12.2000
+
+01.01.2001
+
+§ 44
+
+aufgehoben
+
+-
+
+19.12.2000
+
+01.01.2001
+
+§ 45
+
+aufgehoben
+
+-
+
+12
+
+211.110
+
+Einführungsgesetz zum ZGB: Verordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+19.12.2000
+
+01.01.2001
+
+§ 46
+
+aufgehoben
+
+-
+
+07.01.2003
+
+19.01.2003
+
+Titel IV. 2. C.
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 50 Abs. 3
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 51 Abs. 1
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 51 Abs. 2
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 51 Abs. 3
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 51 Abs. 4
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 51 Abs. 5
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 51 Abs. 6
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 51 Abs. 7
+
+geändert
+
+-
+
+07.01.2003
+
+19.01.2003
+
+§ 51 Abs. 8
+
+geändert
+
+-
+
+03.02.2004
+
+01.02.2004
+
+§ 38 Abs. 1. II, lit. 2.
+
+aufgehoben
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 51 Abs. 9
+
+geändert
+
+-
+
+09.12.2008
+
+01.01.2009
+
+Titel IIbis
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 30a
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+Titel III. 1a.
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 38 Abs. 1. II, lit. 5.
+
+aufgehoben
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 38 Abs. 1. II, lit. 6.
+
+aufgehoben
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 38 Abs. 1. II, lit. 7.
+
+aufgehoben
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 38 Abs. 1. II, lit. 8.
+
+aufgehoben
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 38 Abs. 1. II, lit. 9.
+
+aufgehoben
+
+-
+
+09.12.2008
+
+01.01.2009
+
+Titel IV. 1a.
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 47
+
+totalrevidiert
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 50 Abs. 1
+
+geändert
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 50 Abs. 2
+
+geändert
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 53a
+
+eingefügt
+
+-
+
+26.01.2010
+
+01.01.2010
+
+§ 38 Abs. 1. II, lit. 3.
+
+aufgehoben
+
+-
+
+26.01.2010
+
+01.01.2010
+
+§ 38 Abs. 1. II, lit. 4.
+
+aufgehoben
+
+-
+
+26.01.2010
+
+01.01.2010
+
+§ 38 Abs. 1. IIa
+
+eingefügt
+
+-
+
+21.12.2010
+
+01.01.2011
+
+§ 53
+
+aufgehoben
+
+-
+
+21.12.2010
+
+01.01.2010
+
+§ 53b
+
+eingefügt
+
+-
+
+07.08.2012
+
+01.09.2012
+
+§ 51 Abs. 7, lit. f)
+
+aufgehoben
+
+-
+
+07.08.2012
+
+01.09.2012
+
+§ 52
+
+totalrevidiert
+
+-
+
+16.04.2013
+
+01.01.2013
+
+Titel III.
+
+geändert
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 31
+
+totalrevidiert
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 31a
+
+aufgehoben
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 31b
+
+aufgehoben
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 31c
+
+aufgehoben
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 32
+
+aufgehoben
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 33
+
+aufgehoben
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 37
+
+aufgehoben
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 38 Abs. 1. I
+
+aufgehoben
+
+-
+
+16.04.2013
+
+01.01.2013
+
+§ 38 Abs. 1. III
+
+aufgehoben
+
+-
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 1, lit. b), ba)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 1, lit. b), bb)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 1, lit. b), bc)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 1, lit. b), bd)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 1, lit. c)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 1, lit. d)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 1, lit. e)
+
+geändert
+
+KB 07.12.2019
 
 13
+
+211.110
+
+Einführungsgesetz zum ZGB: Verordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. a), aa)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. a), ab)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. a), ac)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. a), ad)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. b), ba)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. b), bb)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. b), bc)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. b), bd)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. c), ca)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. c), cb)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. d)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. e), ea)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 3, lit. e), ec)
+
+eingefügt
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), aa)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ab)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ac)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ad)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ae)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), af)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ag)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ah)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ai)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), aj)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ak)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), al)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), am)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), an)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 4, lit. a), ao)
+
+geändert
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 5, lit. a)
+
+aufgehoben
+
+KB 07.12.2019
+
+03.12.2019
+
+01.01.2020
+
+§ 52 Abs. 5, lit. b)
+
+geändert
+
+KB 07.12.2019
+
+04.06.2024
+
+01.07.2024
+
+§ 38 Abs. 1. II, lit. 1.
+
+aufgehoben
+
+KB 08.06.2024
+
+14
+
+211.110
+
+Einführungsgesetz zum ZGB: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+09.12.1911
+
+01.01.1912
+
+Erstfassung
+
+KB 16.12.1911
+
+§ 1 Abs. 2
+
+02.12.1947
+
+keine Angabe
+
+eingefügt
+
+-
+
+§ 1 Abs. 4
+
+02.12.1947
+
+keine Angabe
+
+geändert
+
+-
+
+§2
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§3
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§4
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§5
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§6
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§7
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§8
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§9
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 10
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 11
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 12
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 13
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 14
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 15
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 16
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 17
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 18
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 19
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 20
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 21
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 22
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 23
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 24
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 25
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 26
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 27
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 28
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 29
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 30
+
+13.11.1928
+
+keine Angabe
+
+aufgehoben
+
+-
+
+Titel IIbis
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 30a
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+Titel III.
+
+16.04.2013
+
+01.01.2013
+
+geändert
+
+-
+
+§ 31
+
+16.04.2013
+
+01.01.2013
+
+totalrevidiert
+
+-
+
+Titel III. 1a.
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 31a
+
+16.04.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§ 31b
+
+16.04.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§ 31c
+
+16.04.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§ 32
+
+16.04.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§ 33
+
+16.04.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§ 34
+
+24.08.1982
+
+29.08.1982
+
+aufgehoben
+
+-
+
+§ 35
+
+12.08.1980
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 36
+
+24.08.1982
+
+29.08.1982
+
+aufgehoben
+
+-
+
+§ 37
+
+16.04.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. I
+
+16.04.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+15
+
+211.110
+
+Einführungsgesetz zum ZGB: Verordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 38 Abs. 1. II
+
+17.10.1995
+
+01.01.1996
+
+geändert
+
+-
+
+§ 38 Abs. 1. II, lit. 1.
+
+04.06.2024
+
+01.07.2024
+
+aufgehoben
+
+KB 08.06.2024
+
+§ 38 Abs. 1. II, lit. 2.
+
+03.02.2004
+
+01.02.2004
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. II, lit. 3.
+
+26.01.2010
+
+01.01.2010
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. II, lit. 4.
+
+26.01.2010
+
+01.01.2010
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. II, lit. 5.
+
+09.12.2008
+
+01.01.2009
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. II, lit. 6.
+
+09.12.2008
+
+01.01.2009
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. II, lit. 7.
+
+09.12.2008
+
+01.01.2009
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. II, lit. 8.
+
+09.12.2008
+
+01.01.2009
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. II, lit. 9.
+
+09.12.2008
+
+01.01.2009
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. IIa
+
+26.01.2010
+
+01.01.2010
+
+eingefügt
+
+-
+
+§ 38 Abs. 1. III
+
+16.04.2013
+
+01.01.2013
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1. IV
+
+12.05.1992
+
+17.05.1992
+
+geändert
+
+-
+
+§ 39
+
+08.09.1998
+
+08.11.1998
+
+aufgehoben
+
+-
+
+Titel IV. 1. B.
+
+22.12.1980
+
+keine Angabe
+
+geändert
+
+-
+
+§ 42
+
+19.12.2000
+
+01.01.2001
+
+aufgehoben
+
+-
+
+§ 43
+
+19.12.2000
+
+01.01.2001
+
+aufgehoben
+
+-
+
+§ 44
+
+19.12.2000
+
+01.01.2001
+
+aufgehoben
+
+-
+
+§ 45
+
+19.12.2000
+
+01.01.2001
+
+aufgehoben
+
+-
+
+§ 46
+
+19.12.2000
+
+01.01.2001
+
+aufgehoben
+
+-
+
+Titel IV. 1a.
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 47
+
+09.12.2008
+
+01.01.2009
+
+totalrevidiert
+
+-
+
+Titel IV. 2. B.
+
+21.02.1912
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 49
+
+21.02.1912
+
+keine Angabe
+
+aufgehoben
+
+-
+
+Titel IV. 2. C.
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 50 Abs. 1
+
+09.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 50 Abs. 2
+
+09.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 50 Abs. 3
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 1
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 2
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 3
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 4
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 5
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 6
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 7
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 7, lit. f)
+
+07.08.2012
+
+01.09.2012
+
+aufgehoben
+
+-
+
+§ 51 Abs. 8
+
+07.01.2003
+
+19.01.2003
+
+geändert
+
+-
+
+§ 51 Abs. 9
+
+05.12.2006
+
+14.12.2006
+
+geändert
+
+-
+
+§ 51a
+
+12.05.1992
+
+17.05.1992
+
+aufgehoben
+
+-
+
+§ 52
+
+07.08.2012
+
+01.09.2012
+
+totalrevidiert
+
+-
+
+§ 52 Abs. 1, lit. b), ba)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 1, lit. b), bb)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 1, lit. b), bc)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 1, lit. b), bd)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 1, lit. c)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 1, lit. d)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 1, lit. e)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 3
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. a), aa)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. a), ab)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+16
+
+211.110
+
+Einführungsgesetz zum ZGB: Verordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 52 Abs. 3, lit. a), ac)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. a), ad)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. b), ba)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. b), bb)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. b), bc)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. b), bd)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. c), ca)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. c), cb)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. d)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. e), ea)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 3, lit. e), ec)
+
+03.12.2019
+
+01.01.2020
+
+eingefügt
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), aa)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ab)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ac)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ad)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ae)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), af)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ag)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ah)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ai)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), aj)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ak)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), al)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), am)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), an)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 4, lit. a), ao)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 52 Abs. 5, lit. a)
+
+03.12.2019
+
+01.01.2020
+
+aufgehoben
+
+KB 07.12.2019
+
+§ 52 Abs. 5, lit. b)
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+KB 07.12.2019
+
+§ 53
+
+21.12.2010
+
+01.01.2011
+
+aufgehoben
+
+-
+
+§ 53a
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 53b
+
+21.12.2010
+
+01.01.2010
+
+eingefügt
+
+-
+
+§ 54
+
+13.12.1935
+
+keine Angabe
+
+totalrevidiert
+
+-
+
+17
