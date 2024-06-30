@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.213"
 title: "Verordnung über das Kantons- und das Gemeindebürgerrecht"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.213/versions/3206/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.213/versions/3558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1726"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Kantons- und das Gemeindebürgerrecht
 
 (KBüV)
 
-Vom 16.12.2015 (Stand 01.07.2022)
+Vom 16.12.2015 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -143,9 +143,9 @@ beschliesst:
 
 <sup>1</sup> Die gesuchstellenden Personen müssen dem DVI nach der Aktenübermittlung einen aktuellen Betreibungsregisterauszug einreichen.
 
-## 1.4. Gebühren
+## 1.4. Gemeindegebühren \*
 
-###### § 14 Gebühren
+###### § 14 Allgemeines \*
 
 <sup>1</sup> Wer ein Gesuch einreicht, wird gebührenpflichtig. Für minderjährige Personen haften die Personen, die sie gesetzlich vertreten, solidarisch mit.
 
@@ -160,10 +160,11 @@ beschliesst:
 - a) Zusicherung des Gemeindebürgerrechts
 - b) Erteilung des Gemeindebürgerrechts für Schweizerinnen und Schweizer
 - c) Entlassung aus dem Gemeindebürgerrecht
-- d) Aufnahme in das Kantonsbürgerrecht
-- e) Entlassung aus dem Schweizer Bürgerrecht
-- f) Feststellung des Bürgerrechts
-- g) \* Nichtigerklärung von ordentlichen Einbürgerungen von Ausländerinnen und Ausländern
+- d) \* …
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* Teilnahme am Test der staatsbürgerlichen Kenntnisse
 
 <sup>2</sup> Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen sind, werden bis zum vollendeten 10. Lebensjahr keine Gebühren erhoben. Danach beträgt die Gebühr die Hälfte der Tarife gemäss Absatz 1. Massgebend ist der Zeitpunkt der Gesuchseinreichung. \*
 
@@ -181,9 +182,7 @@ beschliesst:
 
 <sup>1</sup> Bei Gesuchen um erleichterte Einbürgerung und Wiedereinbürgerung entrichtet der Kanton der aktuellen Wohnsitzgemeinde, die den Erhebungsbericht erstellt hat, drei Viertel der durch den Bund zugunsten des Kantons erhobenen Gebühren.
 
-###### § 17a \* Gebühr für den Test der staatsbürgerlichen Kenntnisse
-
-<sup>1</sup> Die Gebühr für die Teilnahme am Test der staatsbürgerlichen Kenntnisse beträgt Fr. 50.–.
+###### § 17a \* …
 
 # 2. Elektronisches Dokumentenmanagement- und Informationssystem
 
@@ -368,6 +367,14 @@ Grünenfelder
 | 16.02.2022 | 01.07.2022 | § 9 Abs. 1<sup>bis</sup> | eingefügt | 2022/12-02 |
 | 16.02.2022 | 01.07.2022 | § 10 Abs. 1, lit. a) | aufgehoben | 2022/12-02 |
 | 16.02.2022 | 01.07.2022 | § 10 Abs. 1, lit. b) | geändert | 2022/12-02 |
+| 13.03.2024 | 01.07.2024 | Titel 1.4. | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 14 | Titel geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 15 Abs. 1, lit. d) | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 15 Abs. 1, lit. e) | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 15 Abs. 1, lit. f) | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 15 Abs. 1, lit. g) | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 15 Abs. 1, lit. h) | eingefügt | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 17a | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -399,9 +406,17 @@ Grünenfelder
 | § 10 Abs. 1, lit. a) | 16.02.2022 | 01.07.2022 | aufgehoben | 2022/12-02 |
 | § 10 Abs. 1, lit. b) | 16.02.2022 | 01.07.2022 | geändert | 2022/12-02 |
 | § 12 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| Titel 1.4. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 14 | 13.03.2024 | 01.07.2024 | Titel geändert | 2024/04-03 |
+| § 15 Abs. 1, lit. d) | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 15 Abs. 1, lit. e) | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 15 Abs. 1, lit. f) | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 15 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
+| § 15 Abs. 1, lit. g) | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 15 Abs. 1, lit. h) | 13.03.2024 | 01.07.2024 | eingefügt | 2024/04-03 |
 | § 15 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
 | § 17a | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
+| § 17a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 30 Abs. 2 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
 | § 30 Abs. 3 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
 | § 30a | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
