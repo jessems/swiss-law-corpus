@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "585.100"
 title: "Gesetz über den vorbeugenden Brandschutz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/585.100/versions/3097/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/585.100/versions/3460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1219"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den vorbeugenden Brandschutz \*
 
 (Brandschutzgesetz, BSG)
 
-Vom 21.02.1989 (Stand 01.01.2022)
+Vom 21.02.1989 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -221,7 +221,7 @@ beschliesst:
 
 <sup>1</sup> Für die Behandlung von Gesuchen um Erteilung von Bewilligungen und die Ausübung von Kontroll- und Vollstreckungsfunktionen im Sinne dieses Gesetzes kann die Gemeinde Gebühren erheben.
 
-<sup>2</sup> Die Aargauische Gebäudeversicherung erlässt ​für die Tätigkeiten, die sie gestützt auf dieses Gesetz wahrnimmt, einen Gebührentarif im Rahmen des Dekrets über die durch den Staat zu beziehenden Gebühren[^3]. Sie kann auf die Erhebung von Gebühren ganz oder teilweise verzichten. \*
+<sup>2</sup> Die Aargauische Gebäudeversicherung erlässt ​für die Tätigkeiten, die sie gestützt auf dieses Gesetz wahrnimmt, einen Gebührentarif im Rahmen des Gebührendekrets (GebührD) vom 19. September 2023[^3]. Sie kann auf die Erhebung von Gebühren ganz oder teilweise verzichten. \*
 
 # 6. Rechtsschutz
 
@@ -307,6 +307,7 @@ Bd. 13 S. 429
 | 08.12.2020 | 01.01.2022 | § 23d | eingefügt | AGS 2021/18-02 |
 | 08.12.2020 | 01.01.2022 | § 24 Abs. 2 | geändert | AGS 2021/18-02 |
 | 08.12.2020 | 01.01.2022 | § 26 Abs. 1 | geändert | AGS 2021/18-02 |
+| 19.09.2023 | 01.07.2024 | § 24 Abs. 2 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -336,6 +337,7 @@ Bd. 13 S. 429
 | § 23c | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
 | § 23d | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
 | § 24 Abs. 2 | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 24 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 25 | 19.09.2006 | 01.01.2008 | totalrevidiert | 2007 S. 173 |
 | § 25 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
 | § 26 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 417 |
@@ -343,7 +345,7 @@ Bd. 13 S. 429
 
 [^1]: Heute: Aargauische Gebäudeversicherung
 [^2]: SAR 271.200
-[^3]: SAR 661.110
+[^3]: SAR 662.110
 [^4]: SAR 271.200
 [^5]: SR 311.0
 [^6]: SAR 673.100
