@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.10"
 title: "Loi sur les aides à la formation"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/226095/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10541"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les aides à la formation (LAF)
 
 Etat au
-1er janvier 2021
+1er juillet 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'accord intercantonal de la Conférence suisse des directeurs cantonaux de
@@ -125,19 +125,18 @@ d'établissement ou les personnes titulaires d'un permis de séjour si elles
 séjournent légalement en Suisse depuis cinq ans ou depuis plus de trois ans
 dans le canton de Neuchâtel;
 d) les personnes domiciliées en Suisse et reconnues par la Suisse comme ayant
-la qualité de réfugiées ainsi que les personnes admises à titre provisoire
-domiciliées depuis plus de sept ans en Suisse et trois au moins dans le
-canton de Neuchâtel;
-
+la qualité de réfugiées, ainsi que les personnes admises à titre provisoire
+domiciliées dans le canton de Neuchâtel;
+e) les ressortissantes et ressortissants des Etats membres de l'UE/AELE dans
+la mesure où, conformément à l'accord de libre circulation entre la
 2)
 
 2
 
-Teneur selon L du 19 décembre 2017 (FO 2017 N° 51) avec effet au 1er juillet 2018
+Teneur selon L du 19 décembre 2017 (FO 2017 N° 51) avec effet au 1er juillet 2018 et L du 5
+décembre 2023 (FO 2023 N° 51) avec effet au 1er juillet 2024
 
 418.10
-e) les ressortissantes et ressortissants des Etats membres de l'UE/AELE dans
-la mesure où, conformément à l'accord de libre circulation entre la
 Confédération suisse et la Communauté européenne et ses Etats membres
 ou à la convention AELE, ils sont traités à égalité avec les citoyennes et
 citoyens suisses en matière d'aides à la formation, ainsi que les citoyennes
@@ -198,10 +197,6 @@ nouvelle formation.
 
 Le Conseil d'Etat fixe les conditions exceptionnelles auxquelles l'aide peut
 encore être accordée en cas de second changement de filière.
-
-3
-
-418.10
 Premières,
 deuxièmes
 formations,
@@ -214,6 +209,9 @@ donne droit.
 
 Des aides peuvent être allouées pour une deuxième formation.
 
+3
+
+418.10
 La fréquentation d’établissements ou de cours reconnus qui permettent
 d’accéder à un degré plus élevé dans la formation acquise peut donner droit à
 des aides.
@@ -284,11 +282,12 @@ transitoires.
 Le droit à une allocation échoit à l'obtention:
 
 a) au degré tertiaire A, d'un bachelor ou d'un master consécutif;
+b) au degré tertiaire B, de l'examen professionnel fédéral, de l'examen
+professionnel fédéral supérieur ou d'un diplôme d'école supérieure.
+
 4
 
 418.10
-b) au degré tertiaire B, de l'examen professionnel fédéral, de l'examen
-professionnel fédéral supérieur ou d'un diplôme d'école supérieure.
 3
 
 Les études dans une haute école qui suivent un diplôme du degré tertiaire B
@@ -452,13 +451,14 @@ Le renouvellement de l'aide à la formation fait également l'objet d'une demand
 
 La demande du requérant majeur financièrement dépendant de ses parents est
 présumée connue d’eux.
-Plan de versement
+Plan de versement Art. 27
+
+Le paiement de l'aide à la formation s'effectue en principe par
+acomptes.
 
 6
 
 418.10
-Art. 27 Le paiement de l'aide à la formation s'effectue en principe par
-acomptes.
 Modifications
 ultérieures
 
@@ -506,9 +506,9 @@ La tentative et la complicité sont punissables.
 
 Procédure
 
-Art. 30b6) L’office a qualité de partie, avec tous les droits rattachés à cette
-qualité, dans toute procédure pénale traitant d’infractions liées à des subsides
-touchés indûment.
+Art. 30b6) L’autorité compétente a qualité de partie, avec tous les droits
+rattachés à cette qualité, dans toute procédure pénale traitant d’infractions liées
+à des aides à la formation touchées indûment.
 
 CHAPITRE 6
 Obligations du requérant et de l'autorité compétente
@@ -527,6 +527,7 @@ financière du bénéficiaire et de sa famille.
 
 Il fournit également, à la demande de l'autorité compétente, qui en fixe le genre,
 l'étendue et la fréquence, un rapport d'études périodique.
+Contrôles
 
 4)
 5)
@@ -534,13 +535,12 @@ l'étendue et la fréquence, un rapport d'études périodique.
 
 RSN 152.130
 Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021 et modifié par L
+du 5 décembre 2023 (FO 2023 N° 51) avec effet au 1 er juillet 2024
 
 7
 
 418.10
-Contrôles
-
 Art. 31a7) 1L’autorité compétente peut charger le service désigné par le Conseil
 d'Etat d'effectuer des contrôles portant sur les conditions d'octroi des aides à la
 formation, sur la conformité de l'utilisation de celles-ci ou sur les conditions d’un
@@ -564,9 +564,9 @@ Le Conseil d'Etat arrête les conditions et les modalités d'exécution des
 contrôles.
 Suspension
 
-Art. 31b8) 1L’office peut suspendre ou modifier les aides à la formation lorsque
-les contrôles effectués révèlent que les conditions d’octroi ne sont pas réunies
-et qu’ils donnent lieu à une dénonciation pénale.
+Art. 31b8) 1L’autorité compétente peut suspendre ou modifier les aides à la
+formation lorsque les contrôles effectués révèlent que les conditions d’octroi ne
+sont pas réunies et qu’ils donnent lieu à une dénonciation pénale.
 La suspension est directement exécutoire. Un éventuel recours n’a pas d’effet
 suspensif.
 2
@@ -607,18 +607,21 @@ a) fraude ou erreur dans les renseignements fournis, y compris dans les cas
 prévus à l’article 31b, alinéa 1, de la présente loi;
 b) non présentation du rapport d'études prévu à l'article 31, alinéa 3, de la
 présente loi;
-c) non inscription aux cours ou fréquentation insuffisante des cours;
+
 7)
 8)
+
 9)
 
 8
 
 Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021 et modifié par L
+du 5 décembre 2023 (FO 2023 N° 51) avec effet au 1 er juillet 2024
 Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 
 418.10
+c) non inscription aux cours ou fréquentation insuffisante des cours;
 d) retard injustifié dans la présentation aux examens;
 e) erreur de l'autorité compétente en matière d'aides à la formation;
 f) en cas d'échec répété aux mêmes examens;
@@ -689,10 +692,7 @@ droit en vigueur
 
 Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 199414),
 est abrogée.
-2
 
-Sont remplacés par le terme "loi sur les aides à la formation", le terme "loi sur
-les bourses" figurant à l'article 2, alinéa 5, de la loi sur le fonds pour la formation
 10)
 
 Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015
@@ -705,6 +705,10 @@ Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 
 9
 
 418.10
+2
+
+Sont remplacés par le terme "loi sur les aides à la formation", le terme "loi sur
+les bourses" figurant à l'article 2, alinéa 5, de la loi sur le fonds pour la formation
 et le perfectionnement professionnels, du 17 août 199915), et le terme "loi sur les
 bourses d'études et d'apprentissage" aux articles 2, lettre b, 4, alinéa 1, et 7 du
 décret sur le fonds pour l'encouragement des études et de la formation
