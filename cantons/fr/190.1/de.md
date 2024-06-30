@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "190.1"
-title: "Gesetz über die Beziehungen zwischen den Kirchen und dem Staat"
+title: "Gesetz über die Beziehungen zwischen den Konfessionsgemeinschaften und dem Staat"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/190.1/versions/6378/show_as_json"
+version: "2024-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/190.1/versions/8419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5798"
 format: "lexwork"
 ---
 
 190.1
 
-Gesetz über die Beziehungen zwischen den Kirchen und dem Staat
+Gesetz über die Beziehungen zwischen den Konfessionsgemeinschaften und dem Staat
 
-(KSG)
+(BKGSG)
 
-vom 26.09.1990 (Fassung in Kraft getreten am 01.01.2011)
+vom 26.09.1990 (Fassung in Kraft getreten am 01.07.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -31,9 +31,9 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt die Beziehungen zwischen dem Staat und den durch die Staatsverfassung des Kantons Freiburg öffentlich-rechtlich anerkannten Kirchen, nämlich der römisch-katholischen Kirche und der evangelisch-reformierten Kirche.
+<sup>1</sup> Dieses Gesetz regelt die Beziehungen zwischen dem Staat und den durch die Staatsverfassung des Kantons Freiburg[^1] öffentlich-rechtlich anerkannten Kirchen, nämlich der römisch-katholischen Kirche und der evangelisch-reformierten Kirche.
 
-<sup>2</sup> Es findet keine Anwendung auf die konfessionellen Gemeinschaften, die dem Privatrecht unterstellt sind; ausgenommen sind die Artikel 28-30 über die Gewährung von öffentlich-rechtlichen Vorrechten.
+<sup>2</sup> Es findet keine Anwendung auf die Konfessionsgemeinschaften, die dem Privatrecht unterstellt sind; ausgenommen sind die Artikel 28–30b über die Gewährung von öffentlich-rechtlichen Vorrechten.
 
 ###### Art. 2 Anerkannte Kirchen – Grundsatz
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ###### Art. 9 Mitglieder – Zugehörigkeit und Austritt
 
-<sup>1</sup> Das Kirchenstatut bestimmt die Bedingungen für die Zugehörigkeit zu den kirchlichen Körperschaften. In den Grenzen des Artikels 49 der Bundesverfassung setzt es auch die Modalitäten des Austritts fest.
+<sup>1</sup> Das Kirchenstatut bestimmt die Bedingungen für die Zugehörigkeit zu den kirchlichen Körperschaften. In den Grenzen des Artikels 49 der Bundesverfassung[^2] setzt es auch die Modalitäten des Austritts fest.
 
 ###### Art. 10 Mitglieder – Stimmrecht und Wählbarkeit
 
@@ -105,7 +105,7 @@ beschliesst:
 
 <sup>1</sup> Die Pfarreien (Kirchgemeinden) können zur Erfüllung ihrer Aufgaben und ihrer finanziellen Verpflichtungen Steuern erheben.
 
-<sup>2</sup> Der Artikel 9 Abs. 1, 2, 3, 3<sup>bis</sup>, 5 und 6 und der Artikel 11 des Gesetzes vom 10. Mai 1963 über die Gemeindesteuern sind sinngemäss anwendbar auf den Steuerort und die Verteilung des Besteuerungsrechts unter den Pfarreien (Kirchgemeinden).
+<sup>2</sup> Der Artikel 9 Abs. 1, 2, 3, 3<sup>bis</sup>, 5 und 6 und der Artikel 11 des Gesetzes vom 10. Mai 1963 über die Gemeindesteuern[^3] sind sinngemäss anwendbar auf den Steuerort und die Verteilung des Besteuerungsrechts unter den Pfarreien (Kirchgemeinden).
 
 <sup>3</sup> Die Pfarreien (Kirchgemeinden) haben zudem Anrecht auf den kirchlichen Anteil der vom Kanton erhobenen Quellensteuer.
 
@@ -122,7 +122,7 @@ beschliesst:
 - a) die natürlichen Personen, die nicht der Konfession einer anerkannten Kirche angehören;
 - b) die juristischen Personen, die einen religiösen Zweck verfolgen.
 
-<sup>3</sup> Im Übrigen gelten die Steuerbefreiungen, die durch das Gesetz über die Kantonssteuern vorgesehen sind oder angeordnet werden.
+<sup>3</sup> Im Übrigen gelten die Steuerbefreiungen, die durch das Gesetz über die Kantonssteuern[^4] vorgesehen sind oder angeordnet werden.
 
 ###### Art. 14 Interkonfessionelle Steuerverteilung
 
@@ -157,7 +157,7 @@ beschliesst:
 
 <sup>1</sup> Unter Vorbehalt von Artikel 17a berechnen die Pfarreien (Kirchgemeinden) den Betrag der Kirchensteuern auf der Grundlage der kantonalen Veranlagungen und ziehen ihn ein. Der Staat und die Gemeinden stellen die dazu erforderlichen Angaben ohne Verzug und kostenlos zur Verfügung.
 
-<sup>2</sup> Im Übrigen sind die Bestimmungen des Gesetzes über die direkten Kantonssteuern betreffend die Steuerveranlagung sowie den Steuerbezug und die Steuersicherung sinngemäss anwendbar.
+<sup>2</sup> Im Übrigen sind die Bestimmungen des Gesetzes über die direkten Kantonssteuern[^5] betreffend die Steuerveranlagung sowie den Steuerbezug und die Steuersicherung sinngemäss anwendbar.
 
 ###### Art. 17a Bezug
 
@@ -175,7 +175,7 @@ beschliesst:
 
 <sup>3</sup> Das Kantonsgericht entscheidet auch über Streitigkeiten zwischen Pfarreien (Kirchgemeinden) betreffend die Steuerhoheit.
 
-<sup>4</sup> Das Verfahren bestimmt sich durch sinngemässe Anwendung der Rechtsmittelbestimmungen des Gesetzes über die Kantonssteuern und im Übrigen durch das Gesetz über die Verwaltungsrechtspflege.
+<sup>4</sup> Das Verfahren bestimmt sich durch sinngemässe Anwendung der Rechtsmittelbestimmungen des Gesetzes über die Kantonssteuern[^6] und im Übrigen durch das Gesetz über die Verwaltungsrechtspflege[^7].
 
 ## 3.2 Überpfarreiliche oder kantonale Aufgaben und Finanzausgleich
 
@@ -215,11 +215,11 @@ beschliesst:
 
 ###### Art. 24 Administrative Zusammenarbeit
 
-<sup>1</sup> Der Staat und die Gemeinden wirken bei der Erstellung des Mitgliederregisters der kirchlichen Körperschaften unentgeltlich mit. Sie liefern den kirchlichen Körperschaften namentlich die Daten über die Konfessionszugehörigkeit der betroffenen Personen. Artikel 16a des Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle ist für die kirchlichen Körperschaften anwendbar.
+<sup>1</sup> Der Staat und die Gemeinden wirken bei der Erstellung des Mitgliederregisters der kirchlichen Körperschaften unentgeltlich mit. Sie liefern den kirchlichen Körperschaften namentlich die Daten über die Konfessionszugehörigkeit der betroffenen Personen. Artikel 16a des Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle[^8] ist für die kirchlichen Körperschaften anwendbar.
 
 <sup>2</sup> Unter den zwischen den betroffenen Parteien vereinbarten Bedingungen kann sich die administrative Zusammenarbeit auf weitere Gebiete erstrecken, namentlich auf die Benützung von Gemeindelokalen.
 
-###### Art. 25 Güter der Pfründen[^1]
+###### Art. 25 Güter der Pfründen[^9]
 
 <sup>1</sup> Die Verwaltung der Güter der Pfarrei- und Kaplaneipfründen wird von der Diözesanbehörde und den kirchlichen Körperschaften gemeinsam beaufsichtigt. Die Parteien vereinbaren die Einzelheiten dieser Aufsicht.
 
@@ -227,21 +227,24 @@ beschliesst:
 
 ###### Art. 27 Enteignung
 
-<sup>1</sup> Unter den Voraussetzungen und nach dem Verfahren des Gesetzes über die Enteignung haben die kirchlichen Körperschaften das Enteignungsrecht für den Bau von Kirchen und anderen Werken, die direkt der Erfüllung ihrer Aufgaben dienen.
+<sup>1</sup> Unter den Voraussetzungen und nach dem Verfahren des Gesetzes über die Enteignung[^10] haben die kirchlichen Körperschaften das Enteignungsrecht für den Bau von Kirchen und anderen Werken, die direkt der Erfüllung ihrer Aufgaben dienen.
 
 # 5 Gewährung öffentlich-rechtlicher Vorrechte
 
 ###### Art. 28 Voraussetzungen der Gewährung von Vorrechten
 
-<sup>1</sup> Auf Ersuchen kann der Staatsrat einer konfessionellen Gemeinschaft des Privatrechts Vorrechte im Sinne von Artikel 29 gewähren, wenn die Gemeinschaft:
+<sup>1</sup> Der Staatsrat kann einer konfessionellen Gemeinschaft des Privatrechts auf Ersuchen Vorrechte im Sinne von Artikel 29 gewähren, wenn sie die folgenden Voraussetzungen erfüllt:
 
-- a) sich auf eine in der Schweiz überlieferte religiöse Bewegung oder auf eine solche von weltweiter Bedeutung beruft, und
-- b) dem Ökumenischen Rat der Kirchen angehört oder seit dreissig Jahren im Kanton zugegen ist, und
-- c) im Kanton mindestens hundert Mitglieder zählt, und
-- d) in Form eines Vereins mit Sitz und Kultusstätte im Kanton organisiert ist, und
-- e) die Grundsätze der schweizerischen Rechtsordnung respektiert.
+- a) Sie ist als Verein im Sinne der Artikel 60 ff. des Schweizerischen Zivilgesetzbuchs[^11] organisiert und verfügt über einen Sitz im Kanton.
+- b) Sie beruft sich auf eine in der Schweiz überlieferte religiöse Bewegung oder auf eine solche von weltweiter Bedeutung.
+- c) Sie respektiert die grundlegenden verfassungsmässigen Prinzipien und die Rechtsordnung der Schweiz.
+- d) Sie respektiert den konfessionellen Frieden und verzichtet auf jegliche Bekehrungsversuche, die gegen die schweizerische Rechtsordnung verstossen.
+- e) Sie beteiligt sich am interreligiösen, intrareligiösen oder ökumenischen Dialog und fördert ihn bei ihren Mitgliedern.
+- f) Sie anerkennt den Vorrang des Zivilrechts und bestreitet die an Universitäten, Hochschulen und anderen öffentlichen Bildungseinrichtungen gelehrten wissenschaftlichen Kenntnisse nicht.
+- g) Sie führt eine ordnungsgemässe Buchhaltung gemäss den üblichen Regeln der kaufmännischen Buchführung.
+- h) Sie ist seit dreissig Jahren im Kanton präsent oder verfügt im Kanton über mindestens tausend Mitglieder.
 
-<sup>2</sup> Die Gemeinschaft legt ihrem Gesuch ein Exemplar ihrer Statuten sowie alle übrigen zur Überprüfung der Voraussetzungen der Gewährung erforderlichen Dokumente bei.
+<sup>2</sup> …
 
 ###### Art. 29 Arten von Vorrechten
 
@@ -250,10 +253,40 @@ beschliesst:
 - a) die Gemeinden teilen den Zu- oder Wegzug aller Personen mit, die angegeben haben, der Konfession der betreffenden Gemeinschaft anzugehören;
 - b) für den Religionsunterricht der Mitglieder der Gemeinschaft während der obligatorischen Schulzeit können Schullokale benützt werden;
 - c) in den Anstalten des Staates und der Gemeinden, insbesondere in den Spitälern, Schulen und Gefängnissen, kann die Seelsorge für die Mitglieder der Gemeinschaft ausgeübt werden;
-- d) die Steuerbefreiung im Sinne von Artikel 21 Bst. c und f des Gesetzes über die Kantonssteuern;
-- e) Steuerbefreiungen, wie sie den anerkannten Kirchen bei den Handänderungs-, Grundpfand-, Erbschafts- und Schenkungssteuern gewährt werden.
+- d) die Steuerbefreiung für juristische Personen, die Kultuszwecke im Sinne des Gesetzes über die direkten Kantonssteuern (DStG)[^12] verfolgen;
+- e) Steuerbefreiungen, wie sie den anerkannten Kirchen bei den Handänderungs-, Grundpfand-, Erbschafts- und Schenkungssteuern gewährt werden;
+- f) das Recht, Computerdaten zu nutzen, die für die Ausübung der gewährten Vorrechte erforderlich sind. Die Gesetzgebung über den Schutz von Personendaten ist sinngemäss anwendbar;
+- g) das Recht, bei allen Erlassentwürfen, welche die Gemeinschaft betreffen könnten, angehört zu werden.
 
-<sup>2</sup> Die Ausübung der Vorrechte wird durch den Gewährungsbeschluss oder durch Vereinbarung geregelt.
+<sup>2</sup> Die Ausübung der Vorrechte wird im Gewährungsentscheid und in der Vereinbarung geregelt.
+
+###### Art. 29a Gewährungsverfahren
+
+<sup>1</sup> Gesuche um Gewährung von Vorrechten sind bei der für die Institutionen zuständigen Direktion[^13] (die Direktion) einzureichen. Dem Gesuch werden beigelegt:
+
+- a) eine Erklärung, dass die Gemeinschaft sich verpflichtet, die Bedingungen nach Artikel 28 zu erfüllen;
+- b) ein Exemplar der Statuten der Gemeinschaft;
+- c) allfällige zusätzliche Dokumente, die im Ausführungsreglement vorgesehen sind.
+
+<sup>2</sup> Nach der Einreichung des Gesuchs und der Vorprüfung der Gesuchstellerin beginnt eine fünfjährige Probezeit, sobald die Direktion einen formellen Entscheid über die Eröffnung und Prüfung des Dossiers getroffen hat.
+
+<sup>3</sup> Die Direktion prüft das Gesuch. Sie kann externe Expertinnen und Experten beiziehen oder eine Evaluationskommission ernennen.
+
+<sup>4</sup> Nach Abschluss des Evaluations- und Prüfungsverfahrens beantragt die Direktion dem Staatsrat einen Entscheid über die Gewährung von öffentlich-rechtlichen Vorrechten und unterbreitet ihm einen Entwurf für eine Vereinbarung zwischen dem Staat und der betreffenden Konfessionsgemeinschaft.
+
+###### Art. 29b Überwachung der Voraussetzungen
+
+<sup>1</sup> Die Direktion kann die Buchhaltungsunterlagen für das vergangene Geschäftsjahr bei der Konfessionsgemeinschaft anfordern.
+
+<sup>2</sup> Die Direktion kann von der Gemeinschaft auch alle anderen Informationen anfordern, die zweckdienlich sind, um die Einhaltung der Gewährungsvoraussetzungen zu überwachen.
+
+<sup>3</sup> Die Konfessionsgemeinschaft übermittelt der Direktion alle Statutenänderungen und sachdienlichen Informationen.
+
+<sup>4</sup> Bei Verstössen gegen die Voraussetzungen zur Gewährung von öffentlich-rechtlichen Vorrechten kann der Staatsrat folgende Strafen verhängen:
+
+- a) die Verwarnung;
+- b) der Entzug eines oder mehrerer Vorrechte für ein bis drei Jahre;
+- c) der Widerruf eines oder mehrerer Vorrechte.
 
 ###### Art. 30 Entzug und Verzicht
 
@@ -262,6 +295,37 @@ beschliesst:
 <sup>2</sup> Eine Gemeinschaft kann jederzeit auf die ihr gewährten Vorrechte verzichten.
 
 <sup>3</sup> Der Staatsrat legt den Zeitpunkt fest, an dem der Entzug oder der Verzicht wirksam wird.
+
+###### Art. 30a Entscheidverfahren
+
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege[^14] ist anwendbar.
+
+###### Art. 30b Ausführungsreglement
+
+<sup>1</sup> Der Staatsrat regelt die Einzelheiten der Voraussetzungen und des Verfahrens für die Gewährung von öffentlich-rechtlichen Vorrechten.
+
+# 5a Kantonaler Rat für Religionsfragen
+
+###### Art. 30c Ernennung und Zusammensetzung
+
+<sup>1</sup> Es wird eine Kommission namens «Kantonaler Rat für Religionsfragen» (der Rat) eingesetzt, die sich mit religiösen Fragen im Kanton befasst.
+
+<sup>2</sup> Der Rat setzt sich aus Vertreterinnen und Vertretern des Staates, Mitgliedern der anerkannten Kirchen und Mitgliedern der Konfessionsgemeinschaften zusammen, denen Vorrechte gewährt werden können. Sie werden alle vom Staatsrat ernannt.
+
+<sup>3</sup> Die Vorsteherin oder der Vorsteher der Direktion, die für die Institutionen zuständig ist, führt den Vorsitz des Rats. Das Sekretariat wird von einer Mitarbeiterin oder einem Mitarbeiter der Direktion geführt.
+
+<sup>4</sup> Der Rat kann Expertinnen und Experten beiziehen.
+
+<sup>5</sup> Im Übrigen werden die Regeln für die Arbeitsweise des Rats vom Staatsrat festgelegt.
+
+###### Art. 30d Zweck
+
+<sup>1</sup> Der Rat verfolgt insbesondere folgende Zwecke:
+
+- a) Er ist das beratende Organ des Staatsrats für alle Überlegungen im Zusammenhang mit den Beziehungen zwischen dem Staat, den anerkannten Kirchen und den Konfessionsgemeinschaften, mit religiösen Fragen und mit der Wahrung des konfessionellen Friedens im Kanton.
+- b) Er übermittelt die Anliegen der anerkannten Kirchen und der Konfessionsgemeinschaften den Kantons- und Gemeindebehörden und deren Anliegen den Gemeinschaften.
+- c) Er trägt zum konfessionellen Frieden im Kanton bei, sowohl innerhalb der Gemeinschaften als auch zwischen ihnen und mit der Bevölkerung.
+- d) Er fördert den Dialog zwischen den anerkannten Kirchen und den Konfessionsgemeinschaften, zwischen den Gemeinschaften und den Kantons- und Gemeindebehörden sowie der Bevölkerung.
 
 # 6 Annahme der ersten Statute
 
@@ -281,9 +345,9 @@ beschliesst:
 
 <sup>1</sup> Die Delegierten der Pfarreien werden nach Wahlkreisen gewählt, die den acht Wahlkreisen der Grossratswahlen entsprechen.
 
-<sup>2</sup> Die Sitze werden im Verhältnis der katholischen Bevölkerung jedes Wahlkreises aufgeteilt; massgebend ist die letzte eidgenössische Volkszählung. Der Artikel 76 Abs. 1 des Gesetzes über die Ausübung der bürgerlichen Rechte ist sinngemäss auf die Verteilung der Sitze anwendbar.
+<sup>2</sup> Die Sitze werden im Verhältnis der katholischen Bevölkerung jedes Wahlkreises aufgeteilt; massgebend ist die letzte eidgenössische Volkszählung. Der Artikel 76 Abs. 1 des Gesetzes über die Ausübung der bürgerlichen Rechte[^15] ist sinngemäss auf die Verteilung der Sitze anwendbar.
 
-<sup>3</sup> Im Übrigen erfolgt die Wahl nach den auf die Wahl der Pfarreiräte anwendbaren Regeln (Art. 182-191 des Gesetzes über die Ausübung der bürgerlichen Rechte).
+<sup>3</sup> Im Übrigen erfolgt die Wahl nach den auf die Wahl der Pfarreiräte anwendbaren Regeln (Art. 182-191 des Gesetzes über die Ausübung der bürgerlichen Rechte[^16]).
 
 ###### Art. 33 Provisorische Kirchenversammlung – Übrige Delegierte
 
@@ -327,7 +391,7 @@ beschliesst:
 
 <sup>1</sup> Innerhalb von fünf Jahren nach dem Inkrafttreten dieses Gesetzes in seiner ständigen Ordnung regeln der Staat und die Gemeinden durch Vereinbarung mit den betroffenen Parteien endgültig die Probleme der Verpflichtungen in bezug auf die Rückgabe kirchlicher Güter oder andere, auf historischen Titeln beruhende finanzielle Verpflichtungen. Der Staatsrat sorgt dafür, dass dieser Bestimmung in der vorgesehenen Frist Folge geleistet wird.
 
-<sup>2</sup> Streitigkeiten bezüglich der Regelung der in Absatz 1 erwähnten Fragen werden der Enteignungskommission unterbreitet, welche unter Vorbehalt der im Gesetz über die Enteignung vorgesehenen Beschwerde entscheidet.
+<sup>2</sup> Streitigkeiten bezüglich der Regelung der in Absatz 1 erwähnten Fragen werden der Enteignungskommission unterbreitet, welche unter Vorbehalt der im Gesetz über die Enteignung[^17] vorgesehenen Beschwerde entscheidet.
 
 <sup>3</sup> Bis zur endgültigen Regelung dieser Fragen bleiben die den kirchlichen Körperschaften und den juristischen Personen des Kirchenrechts vormals eingeräumten Rechte vorbehalten.
 
@@ -339,11 +403,11 @@ beschliesst:
 - 2. das Dekret vom 18. November 1857 betreffend die Verwaltung der katholischen Kirchengüter des Kantons;
 - 3. das Gesetz vom 13. Mai 1966 betreffend die Organisation der evangelisch-reformierten Kirche des Kantons Freiburg.
 
-<sup>2</sup> Die Übereinkunft vom 23. April 1858 zwischen dem Staatsrat und der Diözesanbehörde betreffend die von den beiden Behörden auszuübende Oberaufsicht über die Verwaltung der Kirchengüter wird mit dem Inkrafttreten der in Artikel 25 dieses Gesetzes vorgesehenen Vereinbarung[^2] aufgehoben.
+<sup>2</sup> Die Übereinkunft vom 23. April 1858 zwischen dem Staatsrat und der Diözesanbehörde betreffend die von den beiden Behörden auszuübende Oberaufsicht über die Verwaltung der Kirchengüter wird mit dem Inkrafttreten der in Artikel 25 dieses Gesetzes vorgesehenen Vereinbarung[^18] aufgehoben.
 
 ###### Art. 40 Bisheriges Recht – Änderung
 
-<sup>1</sup> Die folgenden Gesetze werden gemäss dem Anhang, der integrierender Bestandteil dieses Gesetzes ist, geändert:[^3]
+<sup>1</sup> Die folgenden Gesetze werden gemäss dem Anhang, der integrierender Bestandteil dieses Gesetzes ist, geändert:[^19]
 
 - 1. das Gesetz vom 8. Mai 1848 über die Organisation des Staatsrates und seiner Direktionen;
 - 2. das Einführungsgesetz vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg;
@@ -360,7 +424,7 @@ beschliesst:
 
 ###### Art. 41 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens, zuerst der Übergangsordnung (Art. 31-37)[^4], dann der ständigen Ordnung des Gesetzes [^5].
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens, zuerst der Übergangsordnung (Art. 31-37)[^20], dann der ständigen Ordnung des Gesetzes [^21].
 
 <sup>2</sup> Die anerkannten Kirchen bleiben bis zum Inkrafttreten dieses Gesetzes in seiner ständigen Ordnung der bisherigen Gesetzgebung unterstellt.
 
@@ -397,12 +461,29 @@ BL/AGS 1990 f 413 / d 419
 | 08.01.2008 | Art. 18 | geändert | 01.01.2008 | 2008_001 |
 | 16.11.2009 | Art. 24 | geändert | 01.07.2010 | 2009_121 |
 | 31.05.2010 | Art. 26 | aufgehoben | 01.01.2011 | 2010_066 |
+| 22.03.2024 | Erlasstitel | geändert | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 1 Abs. 2 | geändert | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 28 Abs. 1 | totalrevidiert | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 28 Abs. 2 | aufgehoben | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 29 Abs. 1, d) | geändert | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 29 Abs. 1, f) | eingefügt | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 29 Abs. 1, g) | eingefügt | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 29 Abs. 2 | geändert | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 29a | eingefügt | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 29b | eingefügt | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 30a | eingefügt | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 30b | eingefügt | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Abschnitt 5a | eingefügt | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 30c | eingefügt | 01.07.2024 | 2024_032 |
+| 22.03.2024 | Art. 30d | eingefügt | 01.07.2024 | 2024_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
+| Erlasstitel | geändert | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 1 Abs. 2 | geändert | 22.03.2024 | 01.07.2024 | 2024_032 |
 | Art. 12 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 12 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 12a | eingefügt | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
@@ -421,6 +502,19 @@ BL/AGS 1990 f 413 / d 419
 | Art. 24 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 24 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 26 | aufgehoben | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 28 Abs. 1 | totalrevidiert | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 28 Abs. 2 | aufgehoben | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 29 Abs. 1, d) | geändert | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 29 Abs. 1, f) | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 29 Abs. 1, g) | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 29 Abs. 2 | geändert | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 29a | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 29b | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 30a | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 30b | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Abschnitt 5a | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 30c | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
+| Art. 30d | eingefügt | 22.03.2024 | 01.07.2024 | 2024_032 |
 | Art. 31 | eingefügt | 26.09.1990 | 01.03.1992 | BL/AGS 1990 f 413 / d 419 |
 | Art. 32 | eingefügt | 26.09.1990 | 01.03.1992 | BL/AGS 1990 f 413 / d 419 |
 | Art. 33 | eingefügt | 26.09.1990 | 01.03.1992 | BL/AGS 1990 f 413 / d 419 |
@@ -430,8 +524,24 @@ BL/AGS 1990 f 413 / d 419
 | Art. 37 | eingefügt | 26.09.1990 | 01.03.1992 | BL/AGS 1990 f 413 / d 419 |
 | Art. 40 Abs. 1, 7. | geändert | 25.11.1994 | 01.01.1998 | BL/AGS 1994 f 599 / d 604 |
 
-[^1]: Vgl. nicht veröffentlichte Vereinbarung vom 24.12.1998.
-[^2]: Vgl. nicht veröffentlichte Vereinbarung vom 24.12.1998, die am 01.01.1999 in Kraft getreten ist.
-[^3]: Anhang mit den Änderungen in der SGF nicht wiedergegeben.
-[^4]: Datum des Inkrafttretens des Gesetzes in seiner Übergangsordnung: 1. März 1992 (StRB 08.10.1991).
-[^5]: Datum des Inkrafttretens des Gesetzes in seiner ständigen Ordnung: 1. Januar 1998 (StRB 16.12.1997).
+[^1]: SGF 10.1
+[^2]: SR 101
+[^3]: SGF 632.1
+[^4]: SGF 631.1
+[^5]: SGF 631.1
+[^6]: SGF 631.1
+[^7]: SGF 150.1
+[^8]: SGF 114.21.1
+[^9]: Vgl. nicht veröffentlichte Vereinbarung vom 24.12.1998.
+[^10]: SGF 76.1
+[^11]: SR 210
+[^12]: SGF 631.1
+[^13]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^14]: SGF 150.1
+[^15]: SGF 115.1
+[^16]: SGF 115.1
+[^17]: SGF 76.1
+[^18]: Vgl. nicht veröffentlichte Vereinbarung vom 24.12.1998, die am 01.01.1999 in Kraft getreten ist.
+[^19]: Anhang mit den Änderungen in der SGF nicht wiedergegeben.
+[^20]: Datum des Inkrafttretens des Gesetzes in seiner Übergangsordnung: 1. März 1992 (StRB 08.10.1991).
+[^21]: Datum des Inkrafttretens des Gesetzes in seiner ständigen Ordnung: 1. Januar 1998 (StRB 16.12.1997).
