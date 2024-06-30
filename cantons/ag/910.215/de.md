@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.215"
 title: "Allgemeine Landwirtschaftsverordnung"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/237516/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1593"
 format: "pdf"
 ---
@@ -12,13 +12,12 @@ format: "pdf"
 910.215
 
 Allgemeine Landwirtschaftsverordnung (ALaV)
-Vom 23. Mai 2012 (Stand 1. Mai 2019)
+Vom 23. Mai 2012 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 1, 33 Abs. 6, 34 Abs. 3, 39 Abs. 2 und 3, 40 Abs. 3, 46
 Abs. 3, 48 Abs. 1 und 58b Abs. 1 des Landwirtschaftsgesetzes des Kantons Aargau
-(LwG AG) vom 13. Dezember 2011 1) sowie § 2 Abs. 1 des Dekrets über die durch
-den Staat zu beziehenden Gebühren vom 23. November 1977 2), *
+(LwG AG) vom 13. Dezember 2011 1), *
 beschliesst:
 
 1. Produktion, Absatz und Innovation
@@ -41,14 +40,12 @@ Das DFR prüft die eingereichten Unterlagen auf ihre Vollständigkeit und kann w
 Es entscheidet über die Ausrichtung der Beiträge.
 4
 Es überwacht die Einhaltung der geforderten Bedingungen und Auflagen.
+
 1)
-2)
 
 SAR 910.200
-SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-2012/4-06
 
 1
 
@@ -113,11 +110,11 @@ Voraussetzungen
 1
 Soweit in dieser Verordnung nicht anderweitige betriebliche oder persönliche Voraussetzungen festgelegt sind, gelten für die Gewährung von landwirtschaftlichen
 Darlehen sinngemäss die Bestimmungen für Investitionskredite gemäss dem Bundesgesetz über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April
-1998 1) sowie dessen Ausführungsbestimmungen. *
+1998 2) sowie dessen Ausführungsbestimmungen. *
 2
-Die Mindestanforderung für Massnahmen gemäss § 5 Abs. 1 lit. a beträgt 0,75
-Standardarbeitskräfte (SAK). Für die übrigen Massnahmen gilt der minimale
-Arbeitsbedarf des Betriebs, der für ein landwirtschaftliches Gewerbe gemäss Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991 2) erforderlich ist.
+Die Mindestanforderung für Massnahmen gemäss § 5 Abs. 1 lit. a beträgt
+0,75 Standardarbeitskräfte (SAK). Für die übrigen Massnahmen gilt der minimale
+Arbeitsbedarf des Betriebs, der für ein landwirtschaftliches Gewerbe gemäss Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991 3) erforderlich ist.
 3
 Im Rahmen von Massnahmen gemäss § 5 Abs. 1 lit. c dürfen Hofdüngerabgaben
 für das Raumprogramm angerechnet werden.
@@ -148,8 +145,8 @@ In besonderen Fällen kann eine tilgungsfreie Anlaufzeit von höchstens drei Jah
 gewährt werden.
 3
 Das DFR kann mit schriftlichem Einverständnis der Schuldnerin oder des Schuldners fällige Tilgungsraten mit deren Direktzahlungen und Beiträgen verrechnen.
-1)
 2)
+3)
 
 SR 910.1
 SR 211.412.11
@@ -209,7 +206,7 @@ Dem Pflanzenschutzdienst obliegen folgende Aufgaben:
 a)
 Anordnung von Massnahmen wie namentlich die Vernichtung von Befallsherden zur wirksamen Bekämpfung, Verhinderung und Verbreitung von Schadorganismen gemäss § 16,
 b)
-Anordnung der Beschlagnahme gemäss Art. 42 der Verordnung über Pflanzenschutz (Pflanzenschutzverordnung, PSV) vom 27. Oktober 2010 1),
+Anordnung der Beschlagnahme gemäss Art. 42 der Verordnung über Pflanzenschutz (Pflanzenschutzverordnung, PSV) vom 27. Oktober 2010 4),
 c)
 Überwachung des Gesundheitszustands der landwirtschaftlichen Kulturen, der
 Massnahmen zur Bekämpfung von Schadorganismen sowie der dafür erforderlichen Schutzvorkehrungen,
@@ -242,7 +239,7 @@ Der Pflanzenschutzdienst kann Sofortmassnahmen zur Bekämpfung von lokal auftret
 Die Gemeinden können nach Absprache mit dem Kanton auf ihrem Gebiet eigene
 Massnahmen ergreifen.
 
-1)
+4)
 
 SR 916.20
 
@@ -280,7 +277,7 @@ Das DFR ist zuständig für
 a)
 die Bewilligung von Vereinbarungen mit einer kürzeren Pachtdauer gemäss
 Art. 7 Abs. 2 des Bundesgesetzes über die landwirtschaftliche Pacht (LPG)
-vom 4. Oktober 1985 1),
+vom 4. Oktober 1985 5),
 b)
 die Bewilligung von Vereinbarungen mit einer Fortsetzung der Pacht auf kürzere Zeit gemäss Art. 8 Abs. 2 LPG,
 c)
@@ -298,7 +295,7 @@ der das Grundstück ganz oder teilweise liegt.
 3
 Die Einsprachen sind schriftlich an das DFR zu richten.
 
-1)
+5)
 
 6
 
@@ -315,8 +312,8 @@ Kontrolle der vorschriftsgemässen Verwendung von Pflanzenschutzmitteln,
 b)
 Kontrolle der Einhaltung der Verwendungsverbote von Düngern,
 c) * Koordination der Kontrollen gemäss Art. 3 der Verordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL) vom 23. Oktober
-2013 1) und Art. 2 Abs. 4 der Verordnung über den nationalen Kontrollplan für
-die Lebensmittelkette und die Gebrauchsgegenstände (NKPV) vom 16. Dezember 2016 2),
+2013 6) und Art. 2 Abs. 4 der Verordnung über den nationalen Kontrollplan für
+die Lebensmittelkette und die Gebrauchsgegenstände (NKPV) vom 16. Dezember 2016 7),
 d)
 Erhebung landwirtschaftlicher Daten.
 § 21
@@ -336,20 +333,24 @@ den Vollzug der Bestimmungen über die Hygiene der Milchproduktion,
 f)
 den Vollzug im Bereich der invasiven Organismen im Kanton in Zusammenarbeit mit dem DFR und dem Departement Bau, Verkehr und Umwelt (BVU).
 
-6. Gebühren
-§ 22
-Auskünfte, Beratungen und Nachforschungen *
-1
-Für Auskünfte, Beratungen und Nachforschungen erhebt das DFR ab einem Zeitaufwand von einer halben Stunde eine Gebühr in Höhe von Fr. 140.– pro Stunde.
-Der Zeitaufwand wird jeweils auf die nächste Viertelstunde auf- oder abgerundet. *
-2
-…*
-3
-…*
-§ 22a * Sonderbewilligungen für Pflanzenschutzmassnahmen
+6. … *
+§ 22 *
 
-1)
-2)
+…*
+
+§ 22a * …
+§ 23 *
+
+…
+
+§ 24 *
+
+…*
+
+§ 24a * …
+§ 24b * …
+6)
+7)
 
 SR 910.15
 SR 817.032
@@ -357,64 +358,6 @@ SR 817.032
 7
 
 910.215
-1
-
-Für die Behandlung von Gesuchen um die Erteilung von Sonderbewilligungen für
-Pflanzenschutzmassnahmen gemäss § 18 Abs. 4 der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) vom 23. Oktober
-2013 1) sowie für die zugehörige Beratung bei entsprechenden Einzelbewilligungen
-gemäss Anhang 1 Ziffer 6.3.1 DZV werden keine Gebühren erhoben.
-§ 23 *
-
-…
-
-§ 24
-Bewilligungen Boden- und Pachtrecht *
-1
-Für die Behandlung von Gesuchen um die Erteilung von Bewilligungen gemäss
-§ 18 Abs. 1 lit. a–c erhebt das DFR pro Gesuch eine Gebühr in Höhe von Fr.
-200.–. *
-2
-…*
-3
-Für die Behandlung von Gesuchen um Erteilung von Bewilligungen gemäss § 19
-Abs. 1 lit. a–d erhebt das DFR pro Gesuch eine Gebühr in Höhe von Fr. 150.–. *
-4
-Erfordert die Behandlung eines Gesuchs einen Augenschein oder ist dessen Behandlung aus einem anderen Grund besonders aufwendig, kann die Gebühr je nach
-Aufwand auf bis zu Fr. 1'000.– erhöht werden. *
-5
-Für die gleichzeitige Behandlung von mehreren Gesuchen derselben Art und derselben Person kann die Gebühr für das zweite und alle folgenden Gesuche jeweils je
-nach Aufwand um bis zu 50 % ermässigt werden. *
-6
-Wird ein Gesuch zurückgezogen oder gegenstandslos, kann die Gebühr je nach
-Aufwand um bis zu 50 % ermässigt werden. *
-§ 24a * Bewilligung von Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot
-1
-Für die Behandlung von Gesuchen um Bewilligung von Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot gemäss Art. 102 Abs. 3 LwG und von § 9
-Abs. 1 LwG AG erhebt das DFR je nach Aufwand eine Gebühr in Höhe von
-Fr. 250.– bis Fr. 1'000.–.
-§ 24b * Amtliche Bescheinigungen
-1
-Das DFR erhebt je nach Aufwand eine Gebühr in Höhe von Fr. 50.– bis Fr. 200.–
-für die amtliche Bescheinigung, dass
-a)
-gestützt auf einen der Tatbestände gemäss Art. 62 BGBB keine Bewilligung
-zum Erwerb von landwirtschaftlichen Gewerben oder Grundstücken erforderlich ist,
-b)
-es sich um ein nichtlandwirtschaftliches Grundstück ausserhalb der Bauzone
-handelt, das dem BGBB nicht unterstellt ist,
-
-1)
-
-8
-
-SR 910.13
-
-910.215
-c)
-
-eine gestützt auf Art. 104 LwG oder § 9 Abs. 1 LwG AG vorgenommene
-Grundbuchanmerkung gelöscht werden kann.
-
 6bis. Elektronisches Informationssystem *
 § 24c * Vernichtung der Daten
 1
@@ -435,12 +378,13 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-9
+8
 
 910.215
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+23.05.2012
 20.03.2019
 20.03.2019
 20.03.2019
@@ -488,10 +432,16 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
-
-10
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.08.2012
 01.05.2019
 01.05.2019
 01.05.2019
@@ -539,8 +489,16 @@ Inkrafttreten
 01.05.2019
 01.05.2019
 01.05.2019
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 Ingress
 Titel 2.
 § 4 Abs. 1
@@ -588,8 +546,16 @@ Titel 2.
 § 24b
 Titel 6bis.
 § 24c
+Ingress
+Titel 6.
+§ 22
+§ 22a
+§ 24
+§ 24a
+§ 24b
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -637,8 +603,16 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
+2012/4-06
 2019/2-06
 2019/2-06
 2019/2-06
@@ -686,11 +660,22 @@ AGS Fundstelle
 2019/2-06
 2019/2-06
 2019/2-06
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+
+9
 
 910.215
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 Ingress
 Titel 2.
 § 4 Abs. 1
@@ -721,12 +706,16 @@ Titel 2.
 § 18 Abs. 1, lit. f)
 § 19
 § 20 Abs. 1, lit. c)
+Titel 6.
+§ 22
 § 22
 § 22 Abs. 1
 § 22 Abs. 2
 § 22 Abs. 3
 § 22a
+§ 22a
 § 23
+§ 24
 § 24
 § 24 Abs. 1
 § 24 Abs. 2
@@ -735,11 +724,18 @@ Titel 2.
 § 24 Abs. 5
 § 24 Abs. 6
 § 24a
+§ 24a
+§ 24b
 § 24b
 Titel 6bis.
 § 24c
 
+10
+
 Beschluss
+23.05.2012
+20.03.2019
+13.03.2024
 20.03.2019
 20.03.2019
 20.03.2019
@@ -769,6 +765,17 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+13.03.2024
+20.03.2019
+13.03.2024
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+13.03.2024
+20.03.2019
+20.03.2019
+13.03.2024
 20.03.2019
 20.03.2019
 20.03.2019
@@ -776,19 +783,16 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+13.03.2024
 20.03.2019
-20.03.2019
-20.03.2019
-20.03.2019
-20.03.2019
-20.03.2019
-20.03.2019
-20.03.2019
-20.03.2019
+13.03.2024
 20.03.2019
 20.03.2019
 
 Inkrafttreten
+01.08.2012
+01.05.2019
+01.07.2024
 01.05.2019
 01.05.2019
 01.05.2019
@@ -818,6 +822,17 @@ Inkrafttreten
 01.05.2019
 01.05.2019
 01.05.2019
+01.07.2024
+01.05.2019
+01.07.2024
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.07.2024
+01.05.2019
+01.05.2019
+01.07.2024
 01.05.2019
 01.05.2019
 01.05.2019
@@ -825,19 +840,15 @@ Inkrafttreten
 01.05.2019
 01.05.2019
 01.05.2019
+01.07.2024
 01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
+01.07.2024
 01.05.2019
 01.05.2019
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -868,13 +879,17 @@ geändert
 geändert
 Titel geändert
 geändert
+aufgehoben
 Titel geändert
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
+aufgehoben
 Titel geändert
+aufgehoben
 geändert
 aufgehoben
 eingefügt
@@ -882,11 +897,16 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2012/4-06
+2019/2-06
+2024/04-03
 2019/2-06
 2019/2-06
 2019/2-06
@@ -916,6 +936,17 @@ AGS Fundstelle
 2019/2-06
 2019/2-06
 2019/2-06
+2024/04-03
+2019/2-06
+2024/04-03
+2019/2-06
+2019/2-06
+2019/2-06
+2019/2-06
+2024/04-03
+2019/2-06
+2019/2-06
+2024/04-03
 2019/2-06
 2019/2-06
 2019/2-06
@@ -923,16 +954,8 @@ AGS Fundstelle
 2019/2-06
 2019/2-06
 2019/2-06
+2024/04-03
+2019/2-06
+2024/04-03
 2019/2-06
 2019/2-06
-2019/2-06
-2019/2-06
-2019/2-06
-2019/2-06
-2019/2-06
-2019/2-06
-2019/2-06
-2019/2-06
-2019/2-06
-
-11
