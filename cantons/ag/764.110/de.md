@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.110"
 title: "Wassernutzungsabgabendekret"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.110/versions/2054/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.110/versions/3803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1381"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsabgabendekret
 
 (WnD)
 
-Vom 18.03.2008 (Stand 01.01.2015)
+Vom 18.03.2008 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -33,17 +33,11 @@ beschliesst:
 
 <sup>3</sup> Die Abgabenansätze passen sich der Teuerung an, wenn diese 5 % über dem Stand seit der letzten Anpassung liegt beziehungsweise wenn sich der Zinssatz für Althypotheken der Aargauischen Kantonalbank um 1 % verändert hat. Massgebend sind bei der Konzessionsgebühr für die Nutzung der Wasserkraft der Produzentenpreisindex für Elektrizität des Bundesamts für Statistik, bei Gebietsnutzungen der Zinssatz für Althypotheken der Aargauischen Kantonalbank und bei den übrigen Nutzungen der Landesindex der Konsumentenpreise (jeweils Stand 1. November des Vorjahrs).
 
-###### § 2 Verwaltungsgebühr
+###### § 2 \* …
 
-<sup>1</sup> Für die Prüfung jedes Gesuchs um Erteilung, Änderung, Erneuerung oder Übertragung eines Nutzungsrechts ist eine einmalige Verwaltungsgebühr von Fr. 200.– bis Fr. 100'000.– zu entrichten. Sie wird entsprechend dem Aufwand festgesetzt. \*
+###### § 3 \* …
 
-###### § 3 Auslagen
-
-<sup>1</sup> Die Gesuchstellenden und Nutzungsberechtigten haben dem Kanton alle entstehenden Auslagen (Untersuchungs-, Begutachtungs-, Neuberechnungs-, Publikations- und Druckkosten) zu vergüten.
-
-###### § 3a \* Bezug hydrometrischer Daten
-
-<sup>1</sup> Der Bezug publizierter Daten ist gebührenfrei. Eine weitergehende Aufbereitung der Daten und der Bezug besonderer Datenprodukte und Datenformate wird nach Aufwand verrechnet. Die Gebühr beträgt Fr. 20.– bis Fr. 2'000.–.
+###### § 3a \* …
 
 ###### § 4 Fälligkeit
 
@@ -243,7 +237,7 @@ beschliesst:
 
 <sup>2</sup> Innerhalb von drei Jahren nach Inkrafttreten dieses Dekrets sind bei bestehenden Nutzungen von unterirdischen Gewässern Einrichtungen zur Messung des bezogenen Wassers bei den Entnahmevorrichtungen zu installieren. Bis zum Vorliegen der Messergebnisse eines vollen Kalenderjahrs wird für die Bestimmung der jährlichen Nutzungsgebühr ein dauernder Betrieb mit einem Viertel der Höchstleistung der Entnahmevorrichtung angenommen. Fehlen bei bestehenden Nutzungen nach 4 Jahren seit Inkrafttreten dieses Dekrets die Messergebnisse eines vollen Kalenderjahrs, wird für die Bestimmung der jährlichen Nutzungsgebühr ein Dauerbetrieb mit der Höchstleistung der Entnahmevorrichtung angenommen. Die gleiche Regelung gilt, wenn nach Ablauf eines vollen Kalenderjahrs seit der Betriebsaufnahme von neuen Nutzungen keine Messergebnisse vorliegen.
 
-<sup>3</sup> Bei Änderungen dieses Dekrets, welche die Gebühren für die Wassernutzung betreffen, findet das neue Recht Anwendung, soweit die Nutzung unter neuem Recht erfolgt. Für die Festsetzung von Verwaltungsgebühren, die den Aufwand der Verwaltung abgelten, gilt das Recht zum Zeitpunkt der Einreichung des Gesuchs. \*
+<sup>3</sup> Bei Änderungen dieses Dekrets, welche die Gebühren für die Wassernutzung betreffen, findet das neue Recht Anwendung, soweit die Nutzung unter neuem Recht erfolgt. \*
 
 ###### § 20 Ablösung von Wässerungsrechten
 
@@ -279,19 +273,27 @@ i.V. Ommerli
 | 25.11.2014 | 01.01.2015 | § 3a | eingefügt | 2014/6-20 |
 | 25.11.2014 | 01.01.2015 | § 18 | aufgehoben | 2014/6-20 |
 | 25.11.2014 | 01.01.2015 | § 19 Abs. 3 | eingefügt | 2014/6-20 |
+| 19.09.2023 | 01.07.2024 | § 2 | aufgehoben | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 3 | aufgehoben | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 3a | aufgehoben | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 19 Abs. 3 | geändert | 2024/04-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.03.2008 | 01.09.2008 | Erstfassung | 2008 S. 224 |
+| § 2 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-02 |
 | § 2 Abs. 1 | 02.11.2010 | 01.01.2011 | geändert | 2010/5-23 |
+| § 3 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-02 |
 | § 3a | 25.11.2014 | 01.01.2015 | eingefügt | 2014/6-20 |
+| § 3a | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-02 |
 | § 6 Abs. 3 | 02.11.2010 | 01.01.2011 | eingefügt | 2010/5-23 |
 | § 7 Abs. 3 | 02.11.2010 | 01.01.2011 | aufgehoben | 2010/5-23 |
 | § 12 Abs. 1, lit. c), 2. | 02.11.2010 | 01.01.2011 | geändert | 2010/5-23 |
 | § 18 | 25.11.2014 | 01.01.2015 | aufgehoben | 2014/6-20 |
 | § 19 Abs. 3 | 25.11.2014 | 01.01.2015 | eingefügt | 2014/6-20 |
+| § 19 Abs. 3 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-02 |
 
 [^1]: SAR 764.100
 [^2]: RRB vom 4. Juni 2008
