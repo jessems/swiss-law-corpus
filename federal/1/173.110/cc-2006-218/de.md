@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)"
 short: "BGG"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2006-218-20240201-de-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2006-218-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über das Bundesgericht
 
 (Bundesgerichtsgesetz, BGG)
 
-vom 17. Juni 2005 (Stand am 1. Februar 2024)
+vom 17. Juni 2005 (Stand am 1. Juli 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -795,7 +795,7 @@ Die Beschwerde ist unzulässig gegen Entscheide der Beschwerdekammer des Bundess
 
 <sup>1</sup> Die Beschwerde ist zulässig gegen Entscheide letzter kantonaler Instanzen und gegen Entscheide der Beschwerdekammer und der Berufungskammer des Bundesstrafgerichts.[^48]
 
-<sup>2</sup> Die Kantone setzen als letzte kantonale Instanzen obere Gerichte ein. Diese entscheiden als Rechtsmittelinstanzen. Ausgenommen sind die Fälle, in denen nach der Strafprozessordnung vom 5. Oktober 2007[^49] (StPO) ein Zwangsmassnahmegericht oder ein anderes Gericht als einzige kantonale Instanz entscheidet.[^50]
+<sup>2</sup> Die Kantone setzen als letzte kantonale Instanzen obere Gerichte ein. Diese entscheiden als Rechtsmittelinstanzen. Ausgenommen sind die Fälle, in denen nach der Strafprozessordnung (StPO)[^49] ein oberes Gericht oder ein Zwangsmassnahmengericht als einzige kantonale Instanz entscheidet.[^50]
 
 ###### Art. 81 Beschwerderecht
 
@@ -1434,7 +1434,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^47]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^48]: Fassung gemäss Ziff. II 1 des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
 [^49]: SR 312.0
-[^50]: Dritter Satz eingefügt durch Anhang Ziff. II 5 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^50]: Fassung gemäss Ziff. II des BG vom 16. Juni 2023 über eine Revision des Sexualstrafrechts, in Kraft seit 1. Juli 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
 [^51]: Fassung gemäss Anhang 1 Ziff. 2 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
 [^52]: Aufgehoben durch Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^53]: Fassung gemäss Anhang Ziff. II 5 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Lescha federala dals 17 da zercladur 2005 davart il Tribunal federal (Lescha davart il tribunal federal, LTF)"
 short: "LTF"
 lang: "rm"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20240201/rm/xml/fedlex-data-admin-ch-eli-cc-2006-218-20240201-rm-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20240701/rm/xml/fedlex-data-admin-ch-eli-cc-2006-218-20240701-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart il Tribunal federal[^1]*
 
-(Lescha davart il tribunal federal, LTF)
+(Lescha davart il Tribunal federal, LTF)
 
-dals 17 da zercladur 2005 (versiun dal 1. da favrer 2024)
+dals 17 da zercladur 2005 (versiun dal 1. da fanadur 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -797,7 +797,7 @@ Il recurs è inadmissibel cunter decisiuns da la Chombra da recurs dal Tribunal 
 
 <sup>1</sup> Il recurs è admissibel cunter decisiuns da las ultimas instanzas chantunalas sco er cunter decisiuns da la Chombra da recurs e da la Chombra d’appellaziun dal Tribunal penal federal.[^49]
 
-<sup>2</sup> Sco ultimas instanzas chantunalas nomineschan ils chantuns dretgiras superiuras. Quellas decidan sco instanzas da recurs. Exceptads èn ils cas, en ils quals ina dretgira da mesiras repressivas u in’autra dretgira decida sco suletta instanza chantunala tenor il Cudesch da procedura penala dals 5 d’october 2007[^50] (CPP).[^51]
+<sup>2</sup> Sco ultimas instanzas chantunalas nomineschan ils chantuns dretgiras superiuras. Quellas decidan sco instanzas da recurs. Exceptads èn ils cas, en ils quals ina dretgira superiura u ina dretgira da mesiras repressivas decida sco suletta instanza chantunala tenor il Cudesch da procedura penala (CPP)[^50].[^51]
 
 ###### Art. 81 Dretg da far recurs
 
@@ -1437,7 +1437,7 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^48]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^49]: Versiun tenor la cifra II 1 da la LF dals 17 da mars 2017 (installaziun d’ina chombra d’appellaziun al TPF), en vigur dapi il 1. da schan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
 [^50]: SR 312.0
-[^51]: Integrà la terza frasa tras la cifra II 5 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^51]: Versiun tenor la cifra II da la LF dals 16 da zer. 2023 davart la revisiun dal dretg penal sexual, en vigur dapi il 1. da fan. 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
 [^52]: Versiun tenor la cifra 2 da l’agiunta 1 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468, BBl 2019 6697).
 [^53]: Abolì tras la cifra II 3 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^54]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).

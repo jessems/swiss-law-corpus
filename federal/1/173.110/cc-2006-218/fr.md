@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Loi du 17 juin 2005 sur le Tribunal fédéral (LTF)"
 short: "LTF"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2006-218-20240201-fr-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-218-20240701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur le Tribunal fédéral<sup>[^1]</sup>
 
 (LTF)
 
-du 17 juin 2005 (État le 1<sup>er</sup> février 2024)
+du 17 juin 2005 (État le 1<sup>er</sup> juillet 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -795,7 +795,7 @@ Le recours est irrecevable contre les décisions de la cour des plaintes du Trib
 
 <sup>1</sup> Le recours est recevable contre les décisions prises par les autorités cantonales de dernière instance ou par la Cour des plaintes et la Cour d’appel du Tribunal pénal fédéral.[^49]
 
-<sup>2</sup> Les cantons instituent des tribunaux supérieurs comme autorités cantonales de dernière instance. Ces tribunaux statuent sur recours. Sont exceptés les cas dans lesquels le code de procédure pénale du 5 octobre 2007 (CPP)[^50] prévoit un tribunal des mesures de contrainte ou un autre tribunal comme instance cantonale unique.[^51]
+<sup>2</sup> Les cantons instituent des tribunaux supérieurs comme autorités cantonales de dernière instance. Ces tribunaux statuent sur recours. Sont exceptés les cas dans lesquels le code de procédure pénale (CPP)[^50] prévoit un tribunal supérieur ou un tribunal des mesures de contrainte comme instance unique.[^51]
 
 ###### Art. 81 Qualité pour recourir
 
@@ -1433,7 +1433,7 @@ Annexe
 [^48]: Introduit par l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^49]: Nouvelle teneur selon le ch. II 1 de la L du 17 mars 2017 (Création d’une cour d’appel au Tribunal pénal fédéral), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
 [^50]: RS 312.0
-[^51]: Phrase introduite par l’annexe ch. II 5 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+[^51]: Nouvelle teneur selon le ch. II de la LF du 16 juin 2023 portant révision du droit pénal en matière sexuelle, en vigueur depuis le 1er juil. 2024 (RO 2024 27; FF 2018 2889; 2022 687, 1011).
 [^52]: Nouvelle teneur selon l’annexe 1 ch. 2 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
 [^53]: Abrogé par l’annexe 1 ch. II 3 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^54]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
