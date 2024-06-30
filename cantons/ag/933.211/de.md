@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/237491/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/243872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Jagdgesetz des Kantons Aargau (Jagdverordnung des
 Kantons Aargau, AJSV)
-Vom 23. September 2009 (Stand 1. Januar 2023)
+Vom 23. September 2009 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 5, 8 Abs. 3, 10, 11 Abs. 3 und 4, 14 Abs. 2, 16 Abs. 2, 17
@@ -48,7 +48,6 @@ SAR 933.200
 SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-2009 S. 322
 
 1
 
@@ -166,8 +165,8 @@ Prüfung wiederholt werden.
 Ist die Jagdprüfung nicht bestanden, kann eine erneute Anmeldung erst nach Ablauf von zwei Jahren erfolgen.
 § 8
 
-Jagdprüfung; Rechtsmittel und Gebühren
-(§ 10 AJSG)
+Jagdprüfung und Rechtsmittel
+(§ 10 AJSG) *
 1
 Wer die Jagdprüfung nicht bestanden hat, kann innert 10 Tagen nach Eröffnung
 des Ergebnisses einen schriftlichen Prüfungsentscheid verlangen.
@@ -175,7 +174,7 @@ des Ergebnisses einen schriftlichen Prüfungsentscheid verlangen.
 Gegen den Prüfungsentscheid der Jagdprüfungskommission kann innert 30 Tagen
 nach Zustellung beim Regierungsrat Beschwerde geführt werden.
 3
-Die Gebühren für die praktische und theoretische Prüfung betragen je Fr. 200.–.
+…*
 § 9
 
 Jagdfähigkeitsausweis; Anerkennung
@@ -200,18 +199,7 @@ jagdliche Erfahrung ausweisen, können maximal drei Tagesjagdpässe pro Kalender
 Jagdgäste mit gültigen Jagdpässen angrenzender Kantone haben keinen zusätzlichen aargauischen Jagdpass zu beziehen, wenn der Nachweis der Schiessfertigkeit
 gemäss § 12 erbracht ist.
 5
-Die Gebühren betragen:
-a)
-Jahresjagdpass: Fr. 400.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau Fr. 200.–,
-b)
-Mehrtagesjagdpass für sechs Tage: Fr. 200.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau Fr. 100.– ,
-c)
-Tagespass: Fr. 50.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau
-Fr. 30.–.
-
-4
-
-933.211
+…*
 § 11
 
 Jagdkarte
@@ -221,6 +209,10 @@ Die Fachstelle gibt den Jagdgesellschaften unentgeltlich Jagdkarten ab.
 2
 Die Jagdgesellschaften stellen die Jagdkarten für ihr Revier auf den Namen der
 Jagdgäste aus.
+
+4
+
+933.211
 § 12
 
 Nachweis Schiessfertigkeit
@@ -261,10 +253,6 @@ c)
 Rehgeiss und Rehkitz vom 1. September bis 31. Dezember.
 2
 Im Übrigen gelten die bundesrechtlich festgelegten Jagd- und Schonzeiten.
-
-5
-
-933.211
 § 15
 
 Jagdmethoden
@@ -276,7 +264,11 @@ ganzjährig erlaubt. *
 2
 Die Beizjagd (Falknerei) dürfen Personen ausüben, die eine Schweizerische Falknerprüfung abgelegt haben, im Kanton Aargau jagdberechtigt sind und für das betretene Jagdrevier eine Jagdkarte besitzen. Das freie Fliegenlassen von Greifvögeln gilt
 als Beizjagd.
+5
+
+933.211
 3
+
 Lockfütterungen sind in Anzahl und Futtermenge zurückhaltend zu betreiben und
 über die Jagdreviergrenzen hinaus abzusprechen. Die Fachstelle kann Lockfütterungen in Gebieten mit grossen Wildschäden oder in Seuchenfällen einschränken oder
 verbieten.
@@ -308,18 +300,10 @@ in Flinten (Mindestkaliber .22) gestattet.
 Die Verwendung von Bleischrot für die Wasserjagd ist verboten.
 6bis
 Die Fachstelle kann die Verwendung verbotener Hilfsmittel gemäss Artikel 3 der
-Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV) vom 29. Februar 1988 1) ausnahmsweise bewilligen. *
+Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV) vom 29. Februar 1988 3) ausnahmsweise bewilligen. *
 7
 Im Übrigen gelten die bundesrechtlichen Bestimmungen bezüglich verbotener
 Hilfsmittel.
-
-1)
-
-6
-
-SR 922.01
-
-933.211
 § 17
 
 Verwendung von Jagdhunden
@@ -336,7 +320,15 @@ Die Verwendung von spur- und fährtenlauten Stöberhunden ist vom 1. Oktober bis
 Apportierhunde eingesetzt werden. *
 4
 Die Baujagd ist nur mit einem am Kunstbau geprüften Bodenhund zulässig. *
+3)
+
+6
+
+SR 922.01
+
+933.211
 5
+
 Für jedes beschossene oder verunfallte Wildtier, das nicht auf Sichtdistanz verendet ist, muss eine fachgerechte Nachsuche mit einem geprüften Nachsuchehund
 durchgeführt werden. *
 6
@@ -372,9 +364,6 @@ Artenschutz
 Zusätzlich zu den bundesrechtlich geschützten Wildtierarten sind im Kanton Aargau geschützt:
 a)
 der Baummarder (Edelmarder),
-7
-
-933.211
 b)
 die Waldschnepfe.
 2
@@ -384,6 +373,10 @@ solange sie laktierend sind. Leitbachen sind zu schonen. *
 Das Füttern von Wildtieren ist verboten, ausser in kleinen Mengen bei der Singvogelfütterung und der Lockjagd gemäss § 15 Abs. 3. *
 4
 Die Bewilligung zur Haltung von einheimischen jagdbaren und geschützten Wildtieren wird durch die Fachstelle gemäss den Artikeln 6 und 6bis JSV erteilt. *
+
+7
+
+933.211
 § 21
 
 Schutz vor Störungen
@@ -410,27 +403,31 @@ Die Mitglieder der Jagdgesellschaft sowie Jagdaufseherinnen und Jagdaufseher
 können streunende Katzen, die verwildert im Wald angetroffen werden, einfangen
 oder abschiessen.
 
-4. Wildschaden 1)
+4. Wildschaden 4)
 § 23
 Verhütungsmassnahmen (§ 21 AJSG)
-1 2)
+1 5)
 Massnahmen zur Verhütung von Wildschäden müssen zweckmässig und einer
 ordnungsgemässen Bewirtschaftung sowie Bejagung angepasst sein. Sie sollen dem
 Lebensraum, den Wechseln und den Fluchtwegen der Wildtiere Rechnung tragen.
-1)
-2)
+§ 24
+Selbsthilfemassnahmen (§ 22 AJSG)
+1 6)
+Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt, Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
+
+4)
+5)
+6)
 
 8
 
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 
 933.211
-§ 24
-Selbsthilfemassnahmen (§ 22 AJSG)
-1 1)
-Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt, Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
-2 2)
+2 7)
+
 Selbsthilfemassnahmen dürfen gegen folgende Wildtiere ergriffen werden:
 a)
 Dachs, Fuchs, Steinmarder, Marderhund und Waschbär (Haarraubwild),
@@ -438,51 +435,52 @@ b) * Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, v
 3
 In Wohn- und Ökonomiegebäuden, mobilen Freilaufställen und deren nächster
 Umgebung (50 m), nicht aber im Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig. *
-4 3)
+4 8)
 In Friedhöfen, Baumschulen, Park- und Gartenanlagen, Anlagen des Wein-,
 Obst-, Gemüse- und Beerenbaus sowie Getreide- und Saatfeldern, nicht aber im
 Wald, sind Selbsthilfemassnahmen gegen Vögel zulässig.
-5 4)
+5 9)
 Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss Absatz 4
 sind mit der zuständigen Jagdgesellschaft abzusprechen. *
 6
-Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und sonstigen Hilfsmittel zulässig. Die Schonzeiten der jeweiligen Tierarten gemäss Artikel 5 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986 5), Artikel 3bis JSV und § 20
+Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und sonstigen Hilfsmittel zulässig. Die Schonzeiten der jeweiligen Tierarten gemäss Artikel 5 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986 10), Artikel 3bis JSV und § 20
 dieser Verordnung sind dabei einzuhalten. *
 § 25
 Bagatellschaden (§ 23 AJSG)
-1 6)
+1 11)
 Als Bagatellschaden gilt ein Schaden, der Fr. 150.– im Einzelfall nicht überschreitet. *
 § 26
 Abgeltung und Beiträge (§ 25 AJSG)
-1 7)
+1 12)
 Für Schäden, welche durch die gemäss Art. 13 Abs. 4 des Bundesgesetzes bestimmten, geschützten Wildtierarten verursacht werden, leistet der Kanton Abgeltungen.
+2 13)
+Für die dauerhafte Einzäunung von Obstertrags- und Beerenanlagen leistet der
+Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des Zaunmaterials.
+3 14)
+Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei
+deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
 
-1)
-2)
-3)
-4)
-5)
-6)
 7)
 
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+9)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+10)
 SR 922.0
+11)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+12)
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+13)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+14)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+8)
 
 9
 
 933.211
-2 1)
-
-Für die dauerhafte Einzäunung von Obstertrags- und Beerenanlagen leistet der
-Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des Zaunmaterials.
-3 2)
-Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
-
 5. Jagdaufsicht
 § 27
 
@@ -518,16 +516,6 @@ Beiträge
 Das Departement kann an kantonale Organisationen für qualitativ gute und breit
 genutzte Ausbildungs- und Weiterbildungsangebote Beiträge gemäss § 33 Abs. 2
 AJSG leisten. Voraussetzung für die Entrichtung von Beiträgen ist der Abschluss einer Leistungsvereinbarung.
-
-1)
-2)
-
-10
-
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-
-933.211
 § 29
 
 Nachwuchsförderung
@@ -535,6 +523,9 @@ Nachwuchsförderung
 1
 Die Jagdgesellschaften fördern Kandidierende für die Jagdprüfung und ermöglichen ihnen den Jagdlehrgang im Revier.
 
+10
+
+933.211
 6bis Gebühren *
 § 29a * Wildunfälle
 1
@@ -571,16 +562,19 @@ Trophäen von Fehlabschüssen gehören dem Kanton und sind diesem abzuliefern. *
 Das Departement kann wiederholte oder von der betreffenden Jagdgesellschaft
 nicht bestätigte Fehlabschüsse den kantonalen Strafverfolgungsbehörden zur Anzeige bringen.
 
-11
-
-933.211
 8. Schlussbestimmungen
 § 31
 Publikation, Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt gleichzeitig
-mit dem Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009 1) in Kraft.
+mit dem Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009 15) in Kraft.
+15)
 
+SAR 933.200
+
+11
+
+933.211
 Aarau, 23. September 2009
 
 Regierungsrat Aargau
@@ -590,20 +584,19 @@ Staatsschreiber
 DR. GRÜNENFELDER
 
 §§ 14, 15 Abs. 1, 20 und 24 vom Bund genehmigt am: 2. Dezember 2009
-Inkrafttreten: 1. Januar 2010 2)
+Inkrafttreten: 1. Januar 2010 16)
 
-1)
-2)
+16)
 
 12
 
-SAR 933.200
 RRB vom 11. November 2009
 
 933.211
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+23.09.2009
 23.09.2009
 23.09.2009
 17.12.2014
@@ -652,8 +645,12 @@ Beschluss
 21.09.2022
 21.09.2022
 21.09.2022
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.01.2010
 01.01.2011
 01.01.2011
 01.01.2015
@@ -702,8 +699,12 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 § 16 Abs. 1, lit. a)
 § 24 Abs. 5
 § 25 Abs. 1
@@ -752,8 +753,12 @@ Titel 6bis
 § 30 Abs. 3, lit. c)
 § 30 Abs. 3, lit. d)
 § 30 Abs. 3bis
+§8
+§ 8 Abs. 3
+§ 10 Abs. 5
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -802,8 +807,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
+2009 S. 322
 2009 S. 337
 2009 S. 337
 2014/6-22
@@ -852,6 +861,9 @@ AGS Fundstelle
 2022/15-10
 2022/15-10
 2022/15-10
+2024/04-03
+2024/04-03
+2024/04-03
 
 13
 
@@ -859,10 +871,14 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 § 2 Abs. 2
+§8
+§ 8 Abs. 3
 § 10 Abs. 2
 § 10 Abs. 3
+§ 10 Abs. 5
 § 12 Abs. 1
 § 12 Abs. 2
 § 12 Abs. 3
@@ -911,10 +927,14 @@ Titel 6bis
 14
 
 Beschluss
+23.09.2009
 21.09.2022
 14.06.2017
+13.03.2024
+13.03.2024
 14.06.2017
 14.06.2017
+13.03.2024
 14.06.2017
 14.06.2017
 14.06.2017
@@ -961,10 +981,14 @@ Beschluss
 21.09.2022
 
 Inkrafttreten
+01.01.2010
 01.01.2023
 01.09.2017
+01.07.2024
+01.07.2024
 01.09.2017
 01.09.2017
+01.07.2024
 01.09.2017
 01.09.2017
 01.09.2017
@@ -1011,10 +1035,14 @@ Inkrafttreten
 01.01.2023
 
 Änderung
+Erstfassung
 geändert
 geändert
+Titel geändert
+aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1061,10 +1089,14 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2009 S. 322
 2022/15-10
 2017/6-02
+2024/04-03
+2024/04-03
 2017/6-02
 2017/6-02
+2024/04-03
 2017/6-02
 2017/6-02
 2017/6-02
