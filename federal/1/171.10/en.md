@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Federal Act of 13 December 2002 on the Federal Assembly (Parliament Act, ParlA)"
 short: "ParlA"
 lang: "en"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/en/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-en-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Federal Assembly
 
 (Parliament Act, ParlA)
 
-of 13 December 2002 (Status as of 1 June 2024)
+of 13 December 2002 (Status as of 1 July 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -147,13 +147,7 @@ Assembly members receive from the Confederation a salary in respect of their par
 
 Assembly members are obliged to attend the meetings of the councils and committees.
 
-###### Art. 10a[^10] Voting in absentia in the National Council because of COVID-19
-
-<sup>1</sup> Members of the National Council may vote in absentia if they are officially ordered to go into isolation or quarantine because of COVID-19.
-
-<sup>2</sup> A member of the National Council who wishes to vote in absentia pursuant to paragraph 1 shall notify the Council Secretariat on the day before the sitting.
-
-<sup>3</sup> The votes cast by members of the National Council pursuant to paragraph 1 shall be recorded in the electronic voting system at the same time as votes are cast in the Council. The vote shall not be held again if a Council member is unable to cast his or her vote on technical grounds.
+###### Art. 10a[^10]
 
 ###### Art. 10b[^11]
 

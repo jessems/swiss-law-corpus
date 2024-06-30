@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl)"
 short: "LParl"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-it-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’Assemblea federale
 
 (Legge sul Parlamento, LParl)
 
-del 13 dicembre 2002 (Stato 1° giugno 2024)
+del 13 dicembre 2002 (Stato 1° luglio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -145,13 +145,7 @@ I parlamentari sono retribuiti dalla Confederazione per la loro attività uffici
 
 I parlamentari sono tenuti a partecipare alle sedute delle Camere e delle Commissioni.
 
-###### Art. 10a[^10] Voto a distanza nel Consiglio nazionale in caso di assenza dovuta alla COVID-19
-
-<sup>1</sup> I membri del Consiglio nazionale che hanno dovuto mettersi in isolamento o in quarantena a causa della COVID-19 a seguito di istruzioni emanate da un’autorità possono votare a distanza.
-
-<sup>2</sup> I membri del Consiglio nazionale che desiderano votare a distanza secondo il capoverso 1 ne informano la segreteria del Consiglio nazionale il giorno prima della seduta.
-
-<sup>3</sup> I voti trasmessi dai membri del Consiglio nazionale secondo il capoverso 1 sono registrati nel sistema elettronico di voto simultaneamente alla votazione in corso nel Consiglio nazionale. Se un membro del Consiglio nazionale non ha potuto trasmettere il proprio voto per motivi tecnici, la votazione non viene ripetuta.
+###### Art. 10a[^10]
 
 ###### Art. 10b[^11]
 
