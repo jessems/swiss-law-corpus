@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223408/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Ordonnance concernant la chasse (OCha)
-du 06.06.2016 (version entrée en vigueur le 01.12.2022)
+du 06.06.2016 (version entrée en vigueur le 01.07.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages ainsi que son ordonnance du 29 février 1988 (ordonnance fédérale sur la chasse);
@@ -109,12 +109,15 @@ Définitions
 
 Art. 6
 1
-Quiconque commet un acte ou a un comportement dont le but immédiat ou
-indirect est de capturer ou de tuer un animal sauvage chasse ou prend une
-part active à la chasse.
+Prend part active à la chasse quiconque commet un acte ou a un comportement dont le but immédiat ou indirect est de poursuivre, de capturer ou de
+tuer un animal sauvage.
 2
-Est notamment considérée comme prenant une part active à la chasse la personne qui, même si elle ne porte pas d'arme ni d'engin de chasse, traque et rabat des animaux sauvages, lâche ou appuie des chiens pour les faire chasser.
-3.2 Examen d'aptitude
+Est notamment considérée comme prenant une part active à la chasse la personne qui, même si elle ne porte pas d'arme ni d'engin de chasse, traque et rabat des animaux sauvages, lâche ou appuie des chiens pour les faire chasser,
+guide les chasseurs ou les chasseuses.
+3.2
+
+Examen d'aptitude
+
 Art. 7
 Généralités
 1
@@ -220,8 +223,8 @@ Hôtes
 Le Service peut délivrer à une personne non domiciliée dans le canton (ciaprès: l'hôte) et qui remplit les conditions fixées par l'article 19 al. 1 LCha
 des autorisations de chasse limitées à quelques jours.
 2
-La demande doit être déposée auprès du Service au moins quinze jours à
-l'avance, par écrit, avec production des documents nécessaires.
+Le formulaire de la demande, disponible au secrétariat du Service et également téléchargeable sur le site internet de l'Etat de Fribourg, doit être adressé
+au Service au moins quinze jours à l'avance, accompagné des documents nécessaires.
 3
 Ces autorisations sont valables un, deux ou trois jours, à l'exception des
 trois premiers jours des périodes de chasse du chamois, du chevreuil et du
@@ -229,11 +232,12 @@ cerf.
 4
 Elles ne peuvent pas être délivrées pour les chasses spéciales aux ongulés.
 5
-Un hôte peut obtenir une seule autorisation durant la période de chasse du
-chamois, du chevreuil et du cerf. Il peut obtenir au maximum trois autorisations durant une même saison de chasse.
+Un ou une hôte peut obtenir une seule autorisation durant la période de
+chasse du chamois, du chevreuil et du cerf. Il ou elle peut obtenir au maximum trois autorisations durant une même saison de chasse.
 6
-L'hôte doit être accompagné d'un chasseur ou d'une chasseuse titulaire d'un
-permis pour la chasse qu'il souhaite exercer. L'hôte et le chasseur ou la chasseuse doivent être présents sur le terrain de chasse en même temps.
+L'hôte doit être accompagné-e d'un chasseur ou d'une chasseuse titulaire
+d'un permis pour la chasse qu'il souhaite exercer. L'hôte et le chasseur ou la
+chasseuse doivent être présents sur le terrain de chasse en même temps.
 7
 L'hôte ne peut abattre un animal dont le tir est contingenté que si cet animal
 peut être porté au compte du chasseur ou de la chasseuse qui l'accompagne et
@@ -246,6 +250,13 @@ sans porter d'arme.
 9
 Ces autorisations sont soumises au paiement d'un émolument administratif
 de 50 francs.
+
+5
+
+922.11
+
+Chasse – O
+
 3.5
 
 Genres de permis
@@ -254,13 +265,7 @@ Art. 13
 En général
 1
 Le permis de chasse général est le permis de base qui confère à son ou sa titulaire le droit de chasser dans les territoires dits de plaine (ci-après: les territoires de plaine) et dans les territoires dits de montagne (ci-après: les territoires de montagne).
-
-5
-
-922.11
-
-Chasse – O
-
+2
 Les permis de chasse spéciaux sont les suivants:
 a) le permis A, qui confère à son ou sa titulaire le droit de chasser le chamois dans les territoires de montagne;
 b) le permis B, qui confère à son ou sa titulaire le droit de chasser le che vreuil dans les territoires de plaine;
@@ -287,28 +292,29 @@ de chasser le cormoran conformément au concordat y relatif.
 3
 La personne souhaitant obtenir un permis F, G ou H est exemptée de l'obligation d'être titulaire d'un permis de chasse général pour la saison en cours
 prévue à l'article 18 al. 2 LCha.
-2
-
 Art. 14
 Permis sans port d'arme
 1
 Le permis de chasse général peut également être délivré comme permis sans
 port d'arme.
-2
-Ce permis confère les mêmes droits et obligations que le permis de chasse
-général, à l'exception du port d'arme et du tir ainsi que de l'achat et de l'obtention de marques de contrôle.
-
 6
 
 922.11
 
 Chasse – O
 
-3.6 Epreuve obligatoire de tir
+Ce permis confère les mêmes droits et obligations que le permis de chasse
+général, à l'exception du port d'arme et du tir ainsi que de l'achat et de l'obtention de marques de contrôle.
+2
+
+3.6
+
+Epreuve obligatoire de tir
+
 Art. 15
 Principe
 1
-L'obtention d'un permis de chasse général est subordonnée à l'accomplissement de l'épreuve obligatoire de tir dans l'année qui précède la date de délivrance du permis.
+L'obtention d'un permis de chasse général est subordonnée à l'accomplissement de l'épreuve obligatoire de tir dans l'année qui précède la date de déli vrance du permis.
 2
 L'alinéa 1 ne s'applique pas à la prise d'un permis de chasse général sans
 port d'arme.
@@ -334,7 +340,7 @@ tiennent lieu d'épreuve obligatoire de tir pour la saison de chasse qui suit.
 Art. 18
 Organisation
 1
-La Fédération est chargée d'organiser les séances de tir et de délivrer les attestations aux personnes qui accomplissent l'épreuve obligatoire.
+La Fédération est chargée d'organiser les séances de tir et de délivrer les at testations aux personnes qui accomplissent l'épreuve obligatoire.
 2
 La Fédération soumet à l'approbation du Service:
 a) le programme de l'épreuve de tir ainsi que les prescriptions y relatives
@@ -342,7 +348,6 @@ a) le programme de l'épreuve de tir ainsi que les prescriptions y relatives
 b) la formule attestant l'accomplissement de l'épreuve obligatoire.
 3
 Le Service contribue aux frais administratifs y relatifs.
-
 7
 
 922.11
@@ -379,8 +384,16 @@ Fr. 160 par individu
 …
 4.
 …
-d) Permis C (cerf): Fr.
-200 par individu
+d) Permis C (cerf):
+1.
+un bracelet:
+Fr. 200
+2.
+deux bracelets:
+Fr. 300
+3.
+chaque bracelet supplémentaire:
+Fr. 200
 e) Permis D (sanglier):
 Fr. 100
 f)
@@ -407,15 +420,16 @@ personnes domiciliées dans le canton de Fribourg: Fr. 160
 2.
 personnes non domiciliées dans le canton de Fribourg: Fr. 480
 b) à titre de dépôt pour le carnet de contrôle et de statistique: Fr. 100
-2
-Ces montants sont également dus par les titulaires du permis F ou G qui
-n'ont pas de permis de base.
 
 8
 
 922.11
 
 Chasse – O
+
+Ces montants sont également dus par les titulaires du permis F ou G qui
+n'ont pas de permis de base.
+2
 
 Art. 21
 Date de délivrance et remboursement
@@ -434,30 +448,24 @@ chevreuil abattu pèse moins de 13 kilogrammes (dans la peau, avec la tête,
 entièrement vidé, sans le cœur ni les poumons) mais que la taxe pour un chevreuil de 13 kilogrammes ou plus avait été payée, la préfecture qui a délivré
 le permis rembourse un montant de 80 francs (240 francs si la majoration de
 prix prévue à l'art. 22 al. 3 LCha a été appliquée).
-4 Exercice de la chasse
+4
 4.1
 
+Exercice de la chasse
 Restrictions
 
 Art. 22
 Restrictions de temps – Jours d'interdiction de chasse
 1
 La chasse est interdite:
-a)
-b)
-c)
-d)
-
-e)
-
-le dimanche;
-les mercredis et vendredis des mois de septembre et d'octobre (pour la
+a) le dimanche;
+b) les mercredis et vendredis des mois de septembre et d'octobre (pour la
 chasse en plaine);
-les vendredis des mois de novembre, décembre, janvier et février (pour
+c) les vendredis des mois de novembre, décembre, janvier et février (pour
 la chasse en plaine et en montagne);
-à Nouvel-An (1er janvier), le Vendredi-Saint, à l'Ascension, à la FêteDieu, à la Fête Nationale (1 er août), à l'Assomption (15 août), à la Toussaint (1er novembre), à l'Immaculée Conception (8 décembre), à Noël
+d) à Nouvel-An (1er janvier), le Vendredi-Saint, à l'Ascension, à la FêteDieu, à la Fête Nationale (1 er août), à l'Assomption (15 août), à la Toussaint (1er novembre), à l'Immaculée Conception (8 décembre), à Noël
 (25 décembre);
-hors des périodes fixées pour les différentes chasses.
+e) hors des périodes fixées pour les différentes chasses.
 
 9
 
@@ -635,6 +643,10 @@ des terriers n'est cependant permis qu'avec l'accord du ou de la propriétaire o
 2
 L'usage de sources lumineuses artificielles, d'appareils de vision nocturne,
 d'appareils reproducteurs de son ou d'autres moyens électroniques pour chasser est interdit.
+2a
+Dans les territoires ouverts à la chasse ainsi que dans les périmètres des réserves cantonales et fédérales, il est interdit aux chasseurs et aux chasseuses
+d'être en possession d'appareils de vision nocturne (notamment amplificateur
+de lumière) et d'appareils de vision thermique, durant la période de chasse.
 3
 Les dispositions de l'ordonnance fédérale sur la chasse relatives aux engins
 de chasse prohibés ainsi qu'aux moyens et engins interdits dans l'exercice de
@@ -649,15 +661,16 @@ ou de sa propriétaire.
 Toute pose de mirador dans un secteur de faune doit être annoncée dans la
 journée au ou à la garde-faune concerné-e. La construction d'infrastructures
 en forêt est soumise à la législation cantonale sur les forêts.
-3
-Tout mirador installé de façon non conforme à ce qui précède est séquestré
-par le Service.
 
 13
 
 922.11
 
 Chasse – O
+
+Tout mirador installé de façon non conforme à ce qui précède est séquestré
+par le Service.
+3
 
 4.5
 
@@ -699,19 +712,18 @@ La munition à grenaille ne peut être utilisée que dans des armes dont le cali
 moins.
 2
 L'utilisation de grenaille d'un diamètre supérieur à 4,5 mm est interdite.
-3
-L'utilisation de grenaille en plomb est interdite. Toutefois, l'utilisation de
-toute autre matière substituant le plomb est autorisée.
-
 14
 
 922.11
 
 Chasse – O
 
+L'utilisation de grenaille en plomb est interdite. Toutefois, l'utilisation de
+toute autre matière substituant le plomb est autorisée.
+4
 L'utilisation de la grenaille est interdite pour le tir du sanglier, du cerf, du
 chamois et du bouquetin.
-4
+3
 
 Art. 36
 Munitions – Cas spéciaux
@@ -770,7 +782,7 @@ Les essais d'armes de chasse ne sont autorisés que sur les places de tir reconn
 sous réserve de l'accord des responsables desdites places et des propriétaires
 des terrains.
 2
-L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la sécurité civile et militaire; celui-ci requiert l'avis de l'expert ou l'experte cantonal-e des installations de tir sportif.
+L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la sécurité civile et militaire; celui-ci re quiert l'avis de l'expert ou l'experte cantonal-e des installations de tir sportif.
 4.6
 
 Chiens de chasse et chiens de rouge
@@ -794,6 +806,38 @@ laisser chasser des chiens.
 2
 Pendant la période de chasse, ils doivent être titulaires d'un permis pour une
 chasse autorisée au moment donné et à l'endroit où ils se trouvent.
+3
+Les chiens nés après le 1 er janvier 2024 utilisés à la chasse doivent suivre un
+cours d'éducation canine obligatoire organisé par la Fédération.
+4
+Tout nouveau chien (al. 3) doit, avant de pouvoir être utilisé, être soumis à
+une évaluation de base «chasse» effectuée par les moniteurs canins spécialisés «chasse» reconnus par le Service de la sécurité alimentaire et des affaires
+vétérinaires (ci-après: le SAAV). L'évaluation de base «chasse» vaut créance
+générale ainsi qu'évaluation pratique de conductibilité au sens de l'article 28a
+de la loi du 2 novembre 2006 sur la détention des chiens (LDCh).
+
+16
+
+922.11
+
+Chasse – O
+
+Des formations continues et spécialisées pour des créances supplémentaires
+(chien d'arrêt, chien leveur ou broussailleur, chien de rapport, chien de rouge,
+chien de terrier et chien à sangliers) peuvent être organisées par la Fédération. Ces formations doivent être reconnues par les organisations validées par
+le Service ainsi que par le SAAV.
+6
+Le chasseur ou la chasseuse doit porter sur lui ou sur elle les attestations nécessaires et les présenter sur réquisition des organes chargés de la surveillance de la chasse.
+7
+Si un ou une garde-faune constate un comportement non conforme d'un
+chien au sens de l'alinéa 4, le Service peut dénoncer son détenteur ou sa détentrice auprès du SAAV, lequel peut ordonner une nouvelle évaluation dudit
+chien.
+8
+Le SAAV décide de l'équivalence d'une évaluation de base réussie hors canton.
+9
+La législation sur la détention des chiens demeure réservée.
+5
+
 Art. 43
 Chiens de chasse – Utilisation et interdictions
 1
@@ -808,16 +852,7 @@ peuvent faire usage des chiens durant les jours et les heures de chasse.
 4
 Il est toutefois interdit de laisser chasser des chiens:
 a) dans les lieux où la chasse est interdite;
-
-16
-
-922.11
-
-Chasse – O
-
-b)
-
-dans les territoires de montagne, sauf dans les bâtiments durant la
+b) dans les territoires de montagne, sauf dans les bâtiments durant la
 chasse d'hiver;
 c) en dehors des périodes prévues aux alinéas 1 et 2.
 5
@@ -832,6 +867,13 @@ Le Service peut prévoir des dérogations à l'alinéa 5 pour les chiens de pied
 ou les chiens créancés utilisés pour la chasse du sanglier.
 7
 Il est interdit de pratiquer la chasse au terrier avec plus d'un chien par ter rier.
+
+17
+
+922.11
+
+Chasse – O
+
 Art. 44
 Chiens de chasse – Animaux blessés ou tués par un chien
 1
@@ -861,20 +903,15 @@ chasse est interdite ou dans les territoires de montagne doivent être récupér
 immédiatement.
 2
 Les personnes qui recherchent ces chiens n'ont pas le droit de porter d'arme.
-
-17
-
-922.11
-
-Chasse – O
-
 Art. 47
 Chiens de rouge – Généralités
 1
 Pour la recherche du gibier blessé ou mort, l'équipe cynophile (conducteur
 ou conductrice et chien de rouge) doit être porteuse d'un certificat attestant la
 réussite des épreuves y relatives organisées par les associations cynologiques
-et cynégétiques reconnues et elle doit figurer sur la liste fournie par la Fédération pour la saison en cours.
+et cynégétiques reconnues ainsi qu'avoir effectué les exercices annuels.
+L'équipe cynophile doit figurer sur la liste fournie par la Fédération pour la
+saison en cours.
 2
 Les interdictions prévues à l'article 43 al. 4 ne s'appliquent pas à l'utilisation
 d'un chien de rouge. Le chien doit être tenu en laisse courte, sauf pour la recherche d'un animal.
@@ -885,6 +922,12 @@ Le conducteur ou la conductrice de chien de rouge peut circuler sur une
 route ou un chemin normalement interdit aux chasseurs et chasseuses:
 a) le jour qui précède l'ouverture de la chasse, pour se rendre au chalet où
 il ou elle loge;
+18
+
+922.11
+
+Chasse – O
+
 b) lorsqu'il ou elle doit intervenir avec son chien;
 c) pour quitter définitivement le chalet et regagner son domicile.
 2
@@ -900,9 +943,9 @@ ou la garde-faune peut autoriser le port d'une arme.
 Lorsqu'un animal tiré s'enfuit dans une zone protégée pour les animaux sauvages, le conducteur ou la conductrice de chien de rouge peut l'y rechercher
 en portant une arme et l'achever.
 3
-Toute recherche en dehors des heures habituelles de chasse doit faire l'objet
-d'un accord préalable du ou de la garde-faune de la région. A cette occasion,
-le ou la garde-faune peut autoriser le port d'une arme.
+Toute recherche en dehors des heures de chasse doit faire l'objet d'un accord
+préalable du ou de la garde-faune de la région. A cette occasion, le ou la
+garde-faune peut autoriser le port d'une arme.
 4
 La Direction peut, directement dans l'ordonnance annuelle concernant la
 planification de la chasse, proposer d'autres moyens utiles à la recherche.
@@ -911,12 +954,6 @@ Chiens de rouge – Animal accidenté
 1
 Un animal accidenté et retrouvé par un conducteur ou une conductrice de
 chien de rouge doit, quel que soit son état, être remis à un ou une gardefaune.
-18
-
-922.11
-
-Chasse – O
-
 Art. 51
 
 Chiens de rouge – Conducteur ou conductrice non titulaire d'un
@@ -932,7 +969,13 @@ En dehors de la période de chasse, un conducteur ou une conductrice de
 chien de rouge ne peut effectuer une recherche que lorsqu'il ou elle en est requis-e par un ou une garde-faune ou par un agent ou une agente de la Police
 cantonale.
 2
-Dans ces cas, il ou elle peut porter un pistolet pour achever l'animal. La législation fédérale sur les armes est réservée.
+Dans ces cas, il ou elle peut porter un pistolet pour achever l'animal. La lé gislation fédérale sur les armes est réservée.
+19
+
+922.11
+
+Chasse – O
+
 Art. 53
 Chiens de rouge – Exonération de l'impôt sur les chiens
 1
@@ -961,21 +1004,24 @@ fauconnerie selon les règles de l'art, l'autorisation est retirée sans délai.
 4
 Les agents et agentes de la police de la faune peuvent contrôler en tout
 temps les installations de détention.
-19
+5
+La chasse au vol ne peut être exercée que sur des animaux sauvages pouvant
+être chassés ou qui causent des dommages. L'autorisation désigne ces espèces
+et fixe toutes les autres conditions nécessaires.
+6
+Il est interdit d'utiliser pour la fauconnerie les espèces de rapaces autres que:
+aigle royal, autour des palombes, hibou grand-duc, épervier d'Europe et faucon pèlerin.
+Art. 55
+Territoires de montagne
+1
+Les territoires de montagne, au sens de la présente ordonnance, comprennent les secteurs de faune suivants:
+
+20
 
 922.11
 
 Chasse – O
 
-La chasse au vol ne peut être exercée que sur des animaux sauvages pouvant
-être chassés ou qui causent des dommages. L'autorisation désigne ces espèces
-et fixe toutes les autres conditions nécessaires.
-5
-
-Art. 55
-Territoires de montagne
-1
-Les territoires de montagne, au sens de la présente ordonnance, comprennent les secteurs de faune suivants:
 – Numéros 0505 (le Schwyberg et environs), 0506 (l'Ättenberg et environs),
 0507 (Muschera, les Gantrisch et environs), 0508 (le Hohberg et environs),
 0509 (les Recardets, Bürglenberg, la Spielmannda et environs), 0510
@@ -1005,12 +1051,6 @@ c) l'influence des prédateurs sur les populations de gibier pouvant être
 chassées;
 d) les statistiques du gibier tiré et tombé des années précédentes;
 e) la situation des biotopes;
-20
-
-922.11
-
-Chasse – O
-
 f)
 les résultats des indices de condition physique.
 3
@@ -1019,7 +1059,12 @@ a) les tableaux de chasse nécessaires par catégorie de gibier (contingents
 de chasse);
 b) les mesures spéciales valables pour certaines zones;
 c) les horaires de chasse par catégorie de gibier ou par zone.
-4
+21
+
+922.11
+
+Chasse – O
+
 La Direction peut étendre la durée de certaines chasses durant des périodes
 données lorsque des motifs liés à la régulation le justifient.
 5
@@ -1027,6 +1072,11 @@ Si le contingent selon le sexe ou l'âge est épuisé avant la fin des périodes
 fixées dans la présente ordonnance, la chasse est interrompue.
 6
 La Fédération donne préalablement son avis sur la planification.
+7
+L'ordonnance annuelle concernant la planification de la chasse contient les
+prescriptions relatives aux tirs de régulation, arrêtées par le Service, conformément à l'article 3 de l'ordonnance du 5 mars 2024 concernant les tirs de régulation dans les zones protégées.
+4
+
 Art. 57
 Permis de base – en dehors des territoires de montagne
 1
@@ -1049,26 +1099,27 @@ Un permis de base sans arme permet de participer à l'action de chasse. Le
 chasseur ou la chasseuse ne doit ainsi pas effectuer l'exercice obligatoire de
 tir pour chasseurs et chasseuses pour obtenir ce permis. Celui-ci ne donne
 droit à aucune marque de contrôle. Le chasseur ou la chasseuse doit s'acquitter de la taxe en faveur du fonds de la faune.
-
-21
-
-922.11
-
-Chasse – O
-
 Art. 58
 Permis de base – dans les territoires de montagne
 1
 Dans les territoires de montagne, le permis de base confère à son ou sa titulaire le droit de tirer à grenaille, exclusivement dans les bâtiments et à leurs
 abords immédiats:
 – les renards, les blaireaux, les fouines.
-2
+
+22
+
+922.11
+
+Chasse – O
+
 La chasse des animaux mentionnés à l'alinéa 1 est autorisée:
 – du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts et ensuite jusqu'au 31 décembre, à l'exclusion des vendredis des mois de novembre et de décembre.
 3
 Durant la période de la chasse du chamois au sens des articles 59 et 60 et de
 la chasse du cerf au sens de l'article 62, les renards, les blaireaux et, pour les
 titulaires du permis D, les sangliers peuvent être tirés à l'arme à canon rayé.
+2
+
 Art. 59
 Chasse du chamois
 1
@@ -1097,15 +1148,16 @@ Chasse spéciale du chamois
 1
 Une chasse spéciale du chamois peut avoir lieu dans les réserves cantonales
 de faune en montagne, les réserves cantonales de faune en plaine et éventuellement dans certaines régions de plaine.
-22
+2
+Cette chasse est autorisée:
+– durant une semaine à partir du lundi du Jeûne fédéral.
+
+23
 
 922.11
 
 Chasse – O
 
-Cette chasse est autorisée:
-– durant une semaine à partir du lundi du Jeûne fédéral.
-3
 La Direction fixe, dans son ordonnance annuelle concernant la planification
 de la chasse (art. 56), la liste des régions où cette chasse a lieu, le nombre de
 chamois à tirer ainsi que la répartition des sexes et des catégories d'âge
@@ -1131,7 +1183,7 @@ peuvent pas participer à la chasse spéciale du chamois durant les deux années
 suivantes.
 7
 La chasse se déroule selon les dispositions définies à l'article 59.
-2
+3
 
 Art. 61
 Chasse du chevreuil
@@ -1147,24 +1199,24 @@ Chasse du cerf
 1
 Le permis C confère à son ou sa titulaire le droit de tirer, dans les territoires
 ouverts à la chasse (montagne et plaine), le cerf, à l'exception de la biche suitée.
+2
+Le cerf peut être chassé durant la période fixée dans l'ordonnance annuelle
+concernant la planification de la chasse (art. 56), cette période devant se situer entre le 1er octobre et le 30 novembre.
 
-23
+24
 
 922.11
 
 Chasse – O
 
-Le cerf peut être chassé durant la période fixée dans l'ordonnance annuelle
-concernant la planification de la chasse (art. 56), cette période devant se situer entre le 1er octobre et le 30 novembre.
-3
 Les taxes supplémentaires suivantes, dont le Service pourvoit à l'encaissement, sont dues par les chasseurs et chasseuses qui abattent un cerf:
 a) 100 francs en cas de tir d'un daguet, d'une biche ou d'une bichette;
 b) 200 francs en cas de tir d'un mâle avec quatre cors;
 c) 300 francs en cas de tir d'un mâle avec six cors;
 d) 400 francs en cas de tir d'un mâle avec huit cors;
-e) 600 francs en cas de tir d'un mâle avec dix cors;
+e) 500 francs en cas de tir d'un mâle avec dix cors;
 f)
-800 francs en cas de tir d'un mâle avec plus de dix cors.
+600 francs en cas de tir d'un mâle avec plus de dix cors.
 En cas de nombre impair de cors, le montant plus élevé est dû.
 4
 Le chasseur ou la chasseuse doit s'informer chaque jour sur la réalisation de
@@ -1192,9 +1244,9 @@ f)
 l'UdG 6 comprend les secteurs de faune suivants: 0101, 0201, 0203,
 0301, 0401, 0402, 0403, 0404, 0405, 0406, 0407, 0408, 0409, 1601,
 1602, 1603, 1604, 1605 et 1606.
-2
+3
 
-24
+25
 
 922.11
 
@@ -1247,7 +1299,7 @@ autorisé.
 4
 Le tir des laies qui conduisent des marcassins rayés est interdit.
 
-25
+26
 
 922.11
 
@@ -1296,23 +1348,22 @@ Art. 67
 Chasse du gibier à plumes en plaine
 1
 Le permis E confère à son ou sa titulaire le droit de tirer en plaine:
-a) les bécasses des bois, du 20 octobre au 14 décembre;
+a) les bécasses des bois, du 1 er novembre au 14 décembre; il est interdit de
+tirer plus de deux bécasses par jour (dix au maximum durant toute la
+période de chasse);
 1.
-du 20 au 31 octobre: il est interdit de tirer plus d'une bécasse par
-jour (trois au maximum durant cette période);
-
-26
+…
+2.
+…
+27
 
 922.11
 
 Chasse – O
 
-2.
+b)
 
-du 1er novembre au 14 décembre: il est interdit de tirer plus de
-deux bécasses par jour (dix au maximum durant toute la période
-de chasse);
-b) les canards colverts, les sarcelles d'hiver et les cormorans, du lundi du
+les canards colverts, les sarcelles d'hiver et les cormorans, du lundi du
 Jeûne fédéral au 31 janvier.
 2
 Le gibier d'eau peut être tiré:
@@ -1348,13 +1399,6 @@ bateau, sur le lac de Morat, dans les limites fixées par le concordat concernan
 Le permis H confère aux pêcheurs professionnels en activité le droit de
 chasser le cormoran conformément au concordat y relatif, hors période de
 protection.
-
-27
-
-922.11
-
-Chasse – O
-
 4.8
 
 Autres obligations
@@ -1364,19 +1408,29 @@ Recherche des animaux blessés
 1
 Tout animal sur lequel le chasseur ou la chasseuse a tiré doit être recherché
 partout.
-2
+
+28
+
+922.11
+
+Chasse – O
+
 Les chasseurs et chasseuses qui recherchent un animal blessé qui s'est enfui
-dans un lieu où la chasse est interdite doivent l'y poursuivre, après avoir demandé l'accord du ou de la garde-faune.
+dans un lieu où la chasse est interdite doivent l'y poursuivre, après avoir de mandé l'accord du ou de la garde-faune.
 3
-Si l'animal ne tombe pas sur place, le ou la garde-faune doit être averti-e le
-jour même, dans les quatre heures qui suivent le tir, durant les heures de
-chasse. Le chasseur ou la chasseuse doit marquer, immédiatement après le tir
-et de façon claire, le lieu où il ou elle se trouvait personnellement, l'emplacement de l'animal tiré et la direction de fuite de ce dernier. Il ou elle doit faire
-appel à un conducteur ou une conductrice de chien de rouge.
+Si l'animal ne tombe pas sur place, le chasseur ou la chasseuse doit:
+a) marquer immédiatement après le tir et de façon claire, le lieu où il ou
+elle se trouvait personnellement, l'emplacement de l'animal tiré et la direction de fuite de ce dernier;
+b) faire appel à un conducteur ou une conductrice de chien de rouge;
+c) en cas de recherche négative, en informer le jour même dès qu'il ou elle
+quitte l'emplacement le ou la garde-faune de la région, durant les heures
+de chasse mais au plus tard dans les quatre heures qui suivent le tir.
 3bis
 …
 4
 …
+2
+
 Art. 71
 Animaux abattus, viscères, mutilation
 1
@@ -1402,24 +1456,24 @@ Immédiatement après qu'un cerf, un chamois, un sanglier ou un chevreuil a
 La marque de contrôle doit être fixée au jarret des mammifères et être fermée de manière à ne plus pouvoir être ouverte. Auparavant, les plaquettes du
 mois et du jour du tir doivent être enlevées des marques de contrôle du type
 bracelet.
+3
+La marque de contrôle doit rester fixée à l'animal jusqu'au moment du dépeçage.
 
-28
+29
 
 922.11
 
 Chasse – O
-
-La marque de contrôle doit rester fixée à l'animal jusqu'au moment du dépeçage.
-3
 
 Art. 73
 Formules de contrôle
 1
 Sur le terrain de chasse et avant tout déplacement d'un cerf, d'un chamois,
 d'un chevreuil ou d'un sanglier, le chasseur ou la chasseuse doit remplir obligatoirement et de façon indélébile toutes les rubriques de la formule de
-contrôle, à l'exception du poids et de la longueur des cornes des chamois. Le
-poids doit obligatoirement être ajouté avant l'envoi ou la remise de la formule
-au ou à la garde-faune.
+contrôle, à l'exception du poids et des indices de condition physique (âge,
+longueur des cornes, longueur des dagues et longueur du métatarse). Le poids
+doit obligatoirement être ajouté avant l'envoi ou la remise de la formule au ou
+à la garde-faune.
 2
 La formule de contrôle pour le chamois et le chevreuil doit être remise ou
 renvoyée par courrier au ou à la garde-faune du secteur de faune dans lequel
@@ -1448,18 +1502,20 @@ qu'entre des chasseurs et chasseuses qui ont le droit de tirer ces animaux
 et qui se trouvent conjointement sur le terrain de chasse;
 b) la transmission des marques et formules de contrôle doit avoir lieu immédiatement après le tir, sur le terrain de chasse, en présence de leur
 détenteur ou détentrice;
-29
+
+30
 
 922.11
 
 Chasse – O
 
 c)
+
 d)
 
 après avoir utilisé leur marque de contrôle personnelle, les chasseurs et
-chasseuses peuvent tirer au maximum deux cerfs et deux chamois pour
-le compte d'autres chasseurs et chasseuses;
+chasseuses peuvent tirer au maximum deux chamois pour le compte
+d'autres chasseurs et chasseuses (chasse normale et chasse spéciale);
 les chasseurs et chasseuses qui sont propriétaires de la marque inscrivent l'animal abattu dans leur carnet de contrôle et de statistique.
 
 Art. 76
@@ -1474,8 +1530,9 @@ Il est interdit de modifier ou de transformer de quelque façon que ce soit les
 marques de contrôle et le carnet de contrôle et de statistique ainsi que d'en
 utiliser des copies.
 3
-En cas de perte, les marques et formules de contrôle et les carnets sont remplacés par le Service, contre paiement d'un émolument administratif de 12
-francs pour chaque marque, formule et carnet.
+En cas de perte, les marques et les carnets sont remplacés par le Service,
+contre paiement d'un émolument administratif de 10 francs pour chaque
+marque et 50 francs pour le carnet.
 4
 Le carnet de contrôle et de statistique doit être restitué à la préfecture qui l'a
 délivré, le 1er mars suivant au plus tard. Si ce carnet n'est pas restitué en
@@ -1497,7 +1554,7 @@ Un chamois abattu doit être présenté au ou à la garde-faune de la région au
 plus tard septante-deux heures après le tir. Le Service définit les points de
 contrôle et les horaires pour la présentation des chamois.
 
-30
+31
 
 922.11
 
@@ -1535,7 +1592,7 @@ Art. 80
 Animaux abattus par erreur
 1
 En cas de tir par erreur et dans la mesure où les conditions fixées par l'ar ticle 83 al. 2 sont remplies, le chasseur ou la chasseuse doit payer les indemnités suivantes:
-a) chamois, en plus du séquestre du trophée:
+a) chamois, en plus du séquestre du trophée (tous les individus):
 1.
 200 francs pour une chèvre de chamois suitée;
 2.
@@ -1544,7 +1601,7 @@ a) chamois, en plus du séquestre du trophée:
 200 francs pour un adulte de sexe différent de celui qui a été attribué;
 4.
 300 francs pour un adulte à la place d'un éterle ou d'un cabri;
-31
+32
 
 922.11
 
@@ -1552,7 +1609,7 @@ Chasse – O
 
 b)
 
-chevreuil, en plus du séquestre du trophée:
+chevreuil, en plus du séquestre du trophée des mâles:
 1.
 200 francs pour une chevrette suitée;
 2.
@@ -1564,14 +1621,14 @@ c) cerf:
 2.
 200 francs pour un faon, un mâle adulte, un daguet, une biche ou
 une bichette tirés au mépris du plan de tir; les taxes supplémentaires prévues à l'article 62 s'additionnant à ce montant et l'animal
-étant séquestré.
+étant séquestré. L'animal n'est pas séquestré en cas de prélèvement
+d'une bichette à la place d'un faon et vice-versa.
 d) …
 1a
 En cas de tir par erreur donnant lieu à plusieurs indemnités, celles-ci sont
 cumulées pour constituer une indemnité globale.
 2
-En cas de tir d'une laie qui conduit des marcassins rayés ou d'un animal
-muni d'un appareil émetteur ou de localisation, l'animal est séquestré.
+En cas de tir d'une laie qui conduit des marcassins rayés ou d'un animal muni d'un appareil émetteur ou de localisation, l'animal est séquestré.
 3
 …
 4
@@ -1594,7 +1651,7 @@ Les contributions pour l'organisation de cours de formation et de perfectionneme
 leurs biotopes sont régies par l'ordonnance sur la protection des mammifères,
 des oiseaux sauvages et de leurs biotopes.
 
-32
+33
 
 922.11
 
@@ -1603,7 +1660,7 @@ Chasse – O
 Art. 82
 Formation des chasseurs et chasseuses
 1
-La formation de base des chasseurs et chasseuses doit être assurée par la Fédération.
+La formation de base des chasseurs et chasseuses doit être assurée par la Fé dération.
 2
 La formation continue des chasseurs et chasseuses peut bénéficier de contributions sous forme de subventions à la charge du fonds de la faune, de mise à
 disposition de personnel, de fourniture de matériel ou sous une autre forme
@@ -1614,7 +1671,10 @@ de l'abonnement est compris dans la taxe perçue lors de la délivrance du permi
 4
 Tout preneur et toute preneuse de permis peut renoncer à recevoir les périodiques précités; dans ce cas, il ou elle n'est toutefois pas dispensé-e du coût
 de l'abonnement.
-6 Sanctions administratives et dispositions pénales
+6
+
+Sanctions administratives et dispositions pénales
+
 Art. 83
 Séquestre
 1
@@ -1636,7 +1696,7 @@ d) le chasseur ou la chasseuse effectue les formalités prévues par les article
 e) le chasseur ou la chasseuse paie une indemnité dont le montant est fixé
 à l'article 80.
 
-33
+34
 
 922.11
 
@@ -1651,8 +1711,9 @@ Contraventions
 1
 Constituent des contraventions, au sens de l'article 54 al. 1 let. b et al. 3
 LCha, les infractions aux dispositions suivantes de la présente ordonnance:
-articles 22 à 25, 27 à 29, 32 à 34, 36, 37, 41, 42, 45 à 47, 64 al. 5, 65 al. 3, 70
-et 75 à 79 (à l'exception de l'art. 76 al. 5).
+articles 22 à 25, 27 à 29, 31 al. 2 et 2a, 32 à 34, 36, 37, 41, 42 al. 1 à 4, 43 al.
+4, 45 à 47, 64 al. 4, 65 al. 3 et 4, 66, 70 al. 1 et 2, 75, 76 al. 1 à 4, 77 al. 2, 78
+et 79.
 2
 Les infractions à la présente ordonnance que la législation cantonale sur les
 amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
@@ -1691,7 +1752,7 @@ b) l'ordonnance du 8 juillet 2008 concernant l'exercice périodique de tir
 pour chasseurs (RSF 922.13);
 c) le règlement du 20 juin 2000 sur l'exercice de la chasse (RSF 922.14);
 
-34
+35
 
 922.11
 
@@ -1724,7 +1785,7 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er juillet 2016.
 
-35
+36
 
 922.11
 
@@ -1886,7 +1947,7 @@ modifié
 modifié
 introduit
 
-36
+37
 
 Entrée en
 vigueur
@@ -2155,280 +2216,6 @@ modifié
 modifié
 modifié
 modifié
-
-37
-
-Entrée en
-vigueur
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-
-Source (ROF depuis 2002)
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-
-922.11
-
-Chasse – O
-Adoption
-
-Elément touché
-
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-25.06.2021
-23.11.2021
-23.11.2021
-23.11.2021
-22.02.2022
-22.02.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-28.06.2022
-
-Art. 67 al. 2, c)
-Art. 67 al. 2, d)
-Art. 67 al. 3
-Art. 67 al. 4
-Art. 67 al. 5
-Art. 68 al. 1
-Art. 69 al. 1
-Art. 70 al. 3
-Art. 70 al. 3bis
-Art. 70 al. 4
-Art. 72 al. 1
-Art. 73 al. 2
-Art. 78 al. 3
-Art. 79 al. 3
-Art. 80 al. 1
-Art. 80 al. 1, a)
-Art. 80 al. 1, a), 1.
-Art. 80 al. 1, a), 2.
-Art. 80 al. 1, a), 3.
-Art. 80 al. 1, a), 4.
-Art. 80 al. 1, b)
-Art. 80 al. 1, b), 1.
-Art. 80 al. 1, b), 2.
-Art. 80 al. 1, c)
-Art. 80 al. 1, c), 1.
-Art. 80 al. 1, c), 2.
-Art. 80 al. 1, d)
-Art. 80 al. 1a
-Art. 80 al. 3
-Art. 80 al. 5
-Art. 80a
-Art. 82 al. 1
-Art. 84 al. 1
-Art. 85 al. 1
-Art. 57 al. 2
-Art. 85 al. 2
-Art. 86 al. 1
-Art. 87
-Art. 40 al. 1
-Art. 40 al. 2
-Art. 34 al. 3
-Art. 35 al. 3
-Art. 60 al. 1
-Art. 66
-Art. 66 al. 1
-Art. 66 al. 3
-Art. 66 al. 11
-Art. 66 al. 12
-Art. 67 al. 1, a)
-Art. 67 al. 1, a), 1.
-Art. 67 al. 1, a), 2.
-
-Type de
-modification
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-abrogé
-introduit
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-abrogé
-modifié
-modifié
-introduit
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-introduit
-introduit
 
 38
 
@@ -2469,6 +2256,280 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Source (ROF depuis 2002)
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+
+922.11
+
+Chasse – O
+Adoption
+
+Elément touché
+
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+25.06.2021
+23.11.2021
+23.11.2021
+23.11.2021
+22.02.2022
+22.02.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+
+Art. 67 al. 2, c)
+Art. 67 al. 2, d)
+Art. 67 al. 3
+Art. 67 al. 4
+Art. 67 al. 5
+Art. 68 al. 1
+Art. 69 al. 1
+Art. 70 al. 3
+Art. 70 al. 3bis
+Art. 70 al. 4
+Art. 72 al. 1
+Art. 73 al. 2
+Art. 78 al. 3
+Art. 79 al. 3
+Art. 80 al. 1
+Art. 80 al. 1, a)
+Art. 80 al. 1, a), 1.
+Art. 80 al. 1, a), 2.
+Art. 80 al. 1, a), 3.
+Art. 80 al. 1, a), 4.
+Art. 80 al. 1, b)
+Art. 80 al. 1, b), 1.
+Art. 80 al. 1, b), 2.
+Art. 80 al. 1, c)
+Art. 80 al. 1, c), 1.
+Art. 80 al. 1, c), 2.
+Art. 80 al. 1, d)
+Art. 80 al. 1a
+Art. 80 al. 3
+Art. 80 al. 5
+Art. 80a
+Art. 82 al. 1
+Art. 84 al. 1
+Art. 85 al. 1
+Art. 57 al. 2
+Art. 85 al. 2
+Art. 86 al. 1
+Art. 87
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 34 al. 3
+Art. 35 al. 3
+Art. 60 al. 1
+Art. 66
+Art. 66 al. 1
+Art. 66 al. 3
+Art. 66 al. 11
+Art. 66 al. 12
+Art. 67 al. 1, a)
+Art. 67 al. 1, a), 1.
+Art. 67 al. 1, a), 2.
+
+Type de
+modification
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+abrogé
+introduit
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+introduit
+introduit
+
+39
+
+Entrée en
+vigueur
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2549,15 +2610,132 @@ Elément touché
 28.06.2022
 28.06.2022
 08.11.2022
+05.03.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
 
 Section 7
 Art. 88a
 Art. 40 al. 2
+Art. 56 al. 7
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 12 al. 2
+Art. 12 al. 5
+Art. 12 al. 6
+Art. 19 al. 1, d)
+Art. 19 al. 1, d), 1.
+Art. 19 al. 1, d), 2.
+Art. 19 al. 1, d), 3.
+Art. 31 al. 2a
+Art. 42 al. 3
+Art. 42 al. 4
+Art. 42 al. 5
+Art. 42 al. 6
+Art. 42 al. 7
+Art. 42 al. 8
+Art. 42 al. 9
+Art. 47 al. 1
+Art. 48 al. 1, a)
+Art. 48 al. 1, c)
+Art. 49 al. 3
+Art. 54 al. 6
+Art. 62 al. 3, e)
+Art. 62 al. 3, f)
+Art. 67 al. 1, a)
+Art. 67 al. 1, a), 1.
+Art. 67 al. 1, a), 2.
+Art. 70 al. 3
+Art. 70 al. 3, a)
+Art. 70 al. 3, b)
+Art. 70 al. 3, c)
+Art. 73 al. 1
+Art. 75 al. 2, c)
+Art. 76 al. 3
+Art. 80 al. 1, a)
+Art. 80 al. 1, b)
+Art. 80 al. 1, c), 2.
+Art. 85 al. 1
 
 Type de
 modification
 modifié
 introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 Entrée en
@@ -2565,66 +2743,126 @@ vigueur
 08.07.2022
 08.07.2022
 01.12.2022
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2016
-01.04.2019
-01.04.2019
-01.04.2019
-01.07.2021
-01.07.2021
-01.07.2021
-01.09.2020
-01.09.2020
-01.07.2017
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.09.2020
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
 
 Source (ROF depuis 2002)
 
 2022_078
 2022_078
 2022_113
+2024_021
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+06.06.2016
+
+40
+
+2016_085
+
+922.11
+
+Chasse – O
+Elément touché
 Art. 2 al. 1
 Art. 3
 Art. 3 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
 Art. 10 al. 7
 Art. 12 al. 2
+Art. 12 al. 2
+Art. 12 al. 5
+Art. 12 al. 6
 Art. 12 al. 9
 Art. 13 al. 2, j)
 Art. 13 al. 3
@@ -2651,6 +2889,10 @@ Art. 19 al. 1, c), 2.
 Art. 19 al. 1, c), 3.
 Art. 19 al. 1, c), 4.
 Art. 19 al. 1, d)
+Art. 19 al. 1, d)
+Art. 19 al. 1, d), 1.
+Art. 19 al. 1, d), 2.
+Art. 19 al. 1, d), 3.
 Art. 19 al. 1, i)
 Art. 19 al. 2
 Art. 22 al. 1, b)
@@ -2659,16 +2901,23 @@ Art. 22 al. 1, d)
 Art. 22 al. 1, e)
 Art. 23 al. 1, a)
 Art. 23 al. 1, b)
+Art. 23 al. 1, c)
+Art. 23 al. 1, d)
+Art. 23 al. 1, e)
 
 Type de
 modification
-acte de base
 modifié
 titre modifié
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -2694,6 +2943,10 @@ modifié
 abrogé
 abrogé
 modifié
+modifié
+introduit
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -2702,14 +2955,21 @@ modifié
 introduit
 modifié
 modifié
+abrogé
+abrogé
+abrogé
 
 Adoption
-06.06.2016
 02.04.2019
 02.04.2019
 02.04.2019
+18.06.2024
+18.06.2024
 26.05.2021
 26.05.2021
+18.06.2024
+18.06.2024
+18.06.2024
 26.05.2021
 17.08.2020
 17.08.2020
@@ -2736,7 +2996,14 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
 17.08.2020
+26.05.2021
+26.05.2021
+26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2745,14 +3012,73 @@ Adoption
 26.05.2021
 26.05.2021
 
-39
+41
 
-2016_085
+Entrée en
+vigueur
+01.04.2019
+01.04.2019
+01.04.2019
+01.07.2024
+01.07.2024
+01.07.2021
+01.07.2021
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2021
+01.09.2020
+01.09.2020
+01.07.2017
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.09.2020
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2024_047
+2024_047
 2021_059
 2021_059
+2024_047
+2024_047
+2024_047
 2021_059
 2020_092
 2020_092
@@ -2779,7 +3105,14 @@ Adoption
 2021_059
 2021_059
 2021_059
+2024_047
+2024_047
+2024_047
+2024_047
 2020_092
+2021_059
+2021_059
+2021_059
 2021_059
 2021_059
 2021_059
@@ -2792,9 +3125,6 @@ Adoption
 
 Chasse – O
 Elément touché
-Art. 23 al. 1, c)
-Art. 23 al. 1, d)
-Art. 23 al. 1, e)
 Art. 23 al. 1, f)
 Art. 23 al. 2
 Art. 24 al. 1, i)
@@ -2802,6 +3132,7 @@ Art. 24 al. 2, b)
 Art. 24 al. 2, b)
 Art. 29 al. 1
 Art. 29 al. 3
+Art. 31 al. 2a
 Art. 32 al. 1
 Art. 32 al. 2
 Art. 33
@@ -2817,45 +3148,45 @@ Art. 40 al. 1
 Art. 40 al. 2
 Art. 40 al. 2
 Art. 40 al. 2
+Art. 42 al. 3
+Art. 42 al. 4
+Art. 42 al. 5
+Art. 42 al. 6
+Art. 42 al. 7
+Art. 42 al. 8
+Art. 42 al. 9
 Art. 43 al. 1
 Art. 43 al. 2
 Art. 43 al. 3
 Art. 47 al. 1
+Art. 47 al. 1
 Art. 48 al. 1, a)
+Art. 48 al. 1, a)
+Art. 48 al. 1, c)
 Art. 49 al. 1
 Art. 49 al. 3
+Art. 49 al. 3
 Art. 49 al. 4
+Art. 54 al. 6
 Art. 55
 Art. 56 al. 1
 Art. 56 al. 6
+Art. 56 al. 7
 Art. 57
 Art. 57 al. 1
 Art. 57 al. 1, a)
 Art. 57 al. 1, c)
-Art. 57 al. 2
-Art. 58 al. 1
-Art. 59
-Art. 59 al. 6
-Art. 60 al. 1
-Art. 61 al. 1
-Art. 61 al. 2
-Art. 62 al. 1
-Art. 62 al. 3, a)
-Art. 62 al. 5
-Art. 64 al. 2
 
 Type de
 modification
 abrogé
 abrogé
-abrogé
-abrogé
-abrogé
 introduit
 modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -2871,21 +3202,26 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2893,22 +3229,17 @@ introduit
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
 modifié
 
 Adoption
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
 17.08.2020
 26.05.2021
 17.08.2020
 26.05.2021
+18.06.2024
 26.05.2021
 26.05.2021
 19.06.2017
@@ -2924,47 +3255,47 @@ Adoption
 17.08.2020
 22.02.2022
 08.11.2022
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
 26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
+18.06.2024
+26.05.2021
+18.06.2024
+18.06.2024
 26.05.2021
 26.05.2021
+18.06.2024
 26.05.2021
-26.05.2021
+18.06.2024
 19.06.2017
 26.05.2021
 26.05.2021
+05.03.2024
 19.06.2017
-26.05.2021
-26.05.2021
-26.05.2021
-25.06.2021
-26.05.2021
-19.06.2017
-26.05.2021
-28.06.2022
-26.05.2021
-26.05.2021
-26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
 
-40
+42
 
 Entrée en
 vigueur
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
 01.09.2020
 01.07.2021
 01.09.2020
 01.07.2021
+01.07.2024
 01.07.2021
 01.07.2021
 01.07.2017
@@ -2980,29 +3311,31 @@ vigueur
 01.09.2020
 01.03.2022
 01.12.2022
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2024
+01.07.2021
+01.07.2024
+01.07.2024
 01.07.2021
 01.07.2021
+01.07.2024
 01.07.2021
-01.07.2021
+01.07.2024
 01.07.2017
 01.07.2021
 01.07.2021
+01.07.2024
 01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-08.07.2022
-01.07.2021
-01.07.2021
-01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3011,13 +3344,11 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
-2021_059
-2021_059
-2021_059
 2020_092
 2021_059
 2020_092
 2021_059
+2024_047
 2021_059
 2021_059
 2017_051
@@ -3033,29 +3364,31 @@ Source (ROF depuis 2002)
 2020_092
 2022_021
 2022_113
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
+2024_047
 2021_059
 2021_059
 2021_059
 2021_059
+2024_047
+2021_059
+2024_047
+2024_047
 2021_059
 2021_059
+2024_047
 2021_059
-2021_059
+2024_047
 2017_051
 2021_059
 2021_059
+2024_021
 2017_051
-2021_059
-2021_059
-2021_059
-2021_076
-2021_059
-2017_051
-2021_059
-2022_078
-2021_059
-2021_059
-2021_059
 2021_059
 2021_059
 2021_059
@@ -3064,6 +3397,19 @@ Source (ROF depuis 2002)
 
 Chasse – O
 Elément touché
+Art. 57 al. 2
+Art. 58 al. 1
+Art. 59
+Art. 59 al. 6
+Art. 60 al. 1
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 62 al. 1
+Art. 62 al. 3, a)
+Art. 62 al. 3, e)
+Art. 62 al. 3, f)
+Art. 62 al. 5
+Art. 64 al. 2
 Art. 64 al. 2a
 Art. 65 al. 1
 Art. 65 al. 2
@@ -3079,7 +3425,10 @@ Art. 66 al. 12
 Art. 66 al. 13
 Art. 67 al. 1, a)
 Art. 67 al. 1, a)
+Art. 67 al. 1, a)
 Art. 67 al. 1, a), 1.
+Art. 67 al. 1, a), 1.
+Art. 67 al. 1, a), 2.
 Art. 67 al. 1, a), 2.
 Art. 67 al. 1, b)
 Art. 67 al. 2
@@ -3096,28 +3445,25 @@ Art. 69 al. 1
 Art. 69 al. 2
 Art. 70
 Art. 70 al. 3
-Art. 70 al. 3bis
-Art. 70 al. 4
-Art. 72 al. 1
-Art. 73 al. 2
-Art. 78 al. 3
-Art. 79 al. 3
-Art. 80 al. 1
-Art. 80 al. 1, a)
-Art. 80 al. 1, a), 1.
-Art. 80 al. 1, a), 2.
-Art. 80 al. 1, a), 3.
-Art. 80 al. 1, a), 4.
-Art. 80 al. 1, b)
-Art. 80 al. 1, b), 1.
-Art. 80 al. 1, b), 2.
-Art. 80 al. 1, c)
-Art. 80 al. 1, c), 1.
-Art. 80 al. 1, c), 2.
-Art. 80 al. 1, d)
+Art. 70 al. 3
+Art. 70 al. 3, a)
+Art. 70 al. 3, b)
 
 Type de
 modification
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 introduit
 modifié
 abrogé
@@ -3133,8 +3479,11 @@ abrogé
 introduit
 modifié
 modifié
+modifié
 introduit
+abrogé
 introduit
+abrogé
 modifié
 modifié
 modifié
@@ -3150,27 +3499,24 @@ modifié
 introduit
 modifié
 modifié
-abrogé
-abrogé
-modifié
 modifié
 introduit
 introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-abrogé
 
 Adoption
+25.06.2021
+26.05.2021
+19.06.2017
+26.05.2021
+28.06.2022
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+18.06.2024
+18.06.2024
+26.05.2021
+26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -3186,8 +3532,11 @@ Adoption
 26.05.2021
 26.05.2021
 28.06.2022
+18.06.2024
 28.06.2022
+18.06.2024
 28.06.2022
+18.06.2024
 26.05.2021
 26.05.2021
 26.05.2021
@@ -3203,30 +3552,27 @@ Adoption
 17.08.2020
 19.06.2017
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
+18.06.2024
+18.06.2024
+18.06.2024
 
-41
+43
 
 Entrée en
 vigueur
+01.07.2021
+01.07.2021
+01.07.2017
+01.07.2021
+08.07.2022
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2024
+01.07.2024
+01.07.2021
+01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3242,8 +3588,11 @@ vigueur
 01.07.2021
 01.07.2021
 08.07.2022
+01.07.2024
 08.07.2022
+01.07.2024
 08.07.2022
+01.07.2024
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3259,27 +3608,24 @@ vigueur
 01.09.2020
 01.07.2017
 01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
+01.07.2024
+01.07.2024
+01.07.2024
 
 Source (ROF depuis 2002)
+2021_076
+2021_059
+2017_051
+2021_059
+2022_078
+2021_059
+2021_059
+2021_059
+2021_059
+2024_047
+2024_047
+2021_059
+2021_059
 2021_059
 2021_059
 2021_059
@@ -3295,8 +3641,11 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2022_078
+2024_047
 2022_078
+2024_047
 2022_078
+2024_047
 2021_059
 2021_059
 2021_059
@@ -3312,36 +3661,47 @@ Source (ROF depuis 2002)
 2020_092
 2017_051
 2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
+2024_047
+2024_047
+2024_047
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 70 al. 3, c)
+Art. 70 al. 3bis
+Art. 70 al. 4
+Art. 72 al. 1
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 75 al. 2, c)
+Art. 76 al. 3
+Art. 78 al. 3
+Art. 79 al. 3
+Art. 80 al. 1
+Art. 80 al. 1, a)
+Art. 80 al. 1, a)
+Art. 80 al. 1, a), 1.
+Art. 80 al. 1, a), 2.
+Art. 80 al. 1, a), 3.
+Art. 80 al. 1, a), 4.
+Art. 80 al. 1, b)
+Art. 80 al. 1, b)
+Art. 80 al. 1, b), 1.
+Art. 80 al. 1, b), 2.
+Art. 80 al. 1, c)
+Art. 80 al. 1, c), 1.
+Art. 80 al. 1, c), 2.
+Art. 80 al. 1, c), 2.
+Art. 80 al. 1, d)
 Art. 80 al. 1a
 Art. 80 al. 3
 Art. 80 al. 5
 Art. 80a
 Art. 82 al. 1
 Art. 84 al. 1
+Art. 85 al. 1
 Art. 85 al. 1
 Art. 85 al. 2
 Art. 86 al. 1
@@ -3353,8 +3713,35 @@ Type de
 modification
 introduit
 abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+abrogé
+introduit
+abrogé
+modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -3365,6 +3752,31 @@ modifié
 introduit
 
 Adoption
+18.06.2024
+26.05.2021
+26.05.2021
+26.05.2021
+18.06.2024
+26.05.2021
+18.06.2024
+18.06.2024
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+18.06.2024
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+18.06.2024
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+18.06.2024
 26.05.2021
 26.05.2021
 26.05.2021
@@ -3372,16 +3784,43 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
+26.05.2021
+18.06.2024
 23.11.2021
 23.11.2021
 23.11.2021
 28.06.2022
 28.06.2022
 
-42
+44
 
 Entrée en
 vigueur
+01.07.2024
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2024
+01.07.2021
+01.07.2024
+01.07.2024
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2024
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2024
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2024
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3389,6 +3828,8 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.07.2024
 01.01.2022
 01.01.2022
 01.01.2022
@@ -3396,6 +3837,31 @@ vigueur
 08.07.2022
 
 Source (ROF depuis 2002)
+2024_047
+2021_059
+2021_059
+2021_059
+2024_047
+2021_059
+2024_047
+2024_047
+2021_059
+2021_059
+2021_059
+2021_059
+2024_047
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2024_047
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2024_047
 2021_059
 2021_059
 2021_059
@@ -3403,6 +3869,8 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
+2021_059
+2024_047
 2021_148
 2021_148
 2021_148
