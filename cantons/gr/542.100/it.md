@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237936/it"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244994/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'assicurazione malattie e la riduzione dei premi
 (LAMRP)
-del 26 novembre 1995 (stato 1 gennaio 2024)
+del 26 novembre 1995 (stato 1 luglio 2024)
 
 accettata dal Popolo il 26 novembre 19951)
 in base all'art. 97 della legge federale sull'assicurazione malattie del 18 marzo 19942)
@@ -66,7 +66,7 @@ Diritto sussidiario
 1
 Fintanto che nella presente legge non vengano stabilite deroghe, fanno stato per
 analogia le prescrizioni della legge federale sull'assicurazione per la vecchiaia e per i
-superstiti.1)
+superstiti.3)
 Art. 5
 Persone aventi diritto
 1
@@ -97,7 +97,7 @@ obbligatoria per altre persone, hanno un diritto globale insieme alle persone a 
 qualora nel quadro dell'imposizione fiscale per queste persone venga loro concessa
 una deduzione per figli o persone a carico. In casi particolari il Governo può accordare a persone a carico un diritto individuale. *
 
-1)
+3)
 
 2
 
@@ -331,7 +331,7 @@ obbligatoria delle cure medico-sanitarie *
 Art. 19c *
 Rilascio dell'autorizzazione
 1
-L'autorizzazione a esercitare a carico dell'assicurazione obbligatoria delle cure medico-sanitarie conformemente all'articolo 36 LAMal1) viene rilasciata dall'ufficio
+L'autorizzazione a esercitare a carico dell'assicurazione obbligatoria delle cure medico-sanitarie conformemente all'articolo 36 LAMal4) viene rilasciata dall'ufficio
 competente.
 2
 L'autorizzazione decade:
@@ -349,7 +349,7 @@ con il compimento del 70° anno d'età, se non viene prodotto un certificato del
 medico delegato dal quale risulti che non sussistono motivi di ordine fisico o
 psichico in contrasto con l'esercizio della professione. Il certificato deve essere presentato ogni due anni.
 
-1)
+4)
 
 RS 832.10
 
@@ -359,7 +359,7 @@ RS 832.10
 Art. 19d *
 Vigilanza
 1
-L'Ufficio esercita la vigilanza conformemente all'articolo 38 LAMal2).
+L'Ufficio esercita la vigilanza conformemente all'articolo 38 LAMal5).
 2
 I controlli ordinari vengono svolti su appuntamento. A tale scopo l'Ufficio o terzi
 da esso incaricati devono poter accedere ai locali, alle attrezzature e alle registrazioni e devono essere fornite loro le informazioni necessarie.
@@ -370,19 +370,20 @@ locali, alle attrezzature e alle registrazioni in ogni momento e senza preavviso
 4
 L'Ufficio può disporre il sequestro di atti od oggetti.
 Art. 19e *
-Limitazione dell'autorizzazione di medici
+Limitazione dell'autorizzazione di fornitori di prestazioni *
 1
-Il Governo è competente per la limitazione del numero di medici conformemente
-all'articolo 55a LAMal2) e all'ordinanza sulla determinazione di numeri massimi di
-medici nel settore ambulatoriale3).
+Il Governo è competente per la limitazione del numero di fornitori di prestazioni
+conformemente all'articolo 55a seg. LAMal6) e all'ordinanza sulla determinazione di
+numeri massimi di medici nel settore ambulatoriale7). *
 2
 Esso può:
 a)
 determinare numeri massimi per l'autorizzazione di medici in campi di specializzazione medica che non rientrano nell'assistenza di base;
-b)
-sospendere il rilascio di autorizzazioni a medici dei campi di specializzazione
+b) * sospendere il rilascio di autorizzazioni a medici dei campi di specializzazione
 medica che presentano un aumento dei costi al di sopra della media ai sensi
-dell'articolo 55a capoverso 6 LAMal.
+dell'articolo 55a capoverso 6 LAMal;
+c) * sospendere il rilascio di autorizzazioni a fornitori di prestazioni secondo l'articolo 35 capoverso 2 lettera dbis LAMal in caso di un aumento straordinario dei
+costi annui per le prestazioni di cura secondo l'articolo 55b LAMal.
 3
 Prima di determinare i numeri massimi, il Governo sente le associazioni dei fornitori di prestazioni, degli assicuratori e degli assicurati nonché i comuni e le regioni
 di assistenza sanitaria interessati.
@@ -396,24 +397,25 @@ decentralizzata.
 Esso determina i numeri massimi di medici per regione di assistenza sanitaria rispettivamente sottoregione oppure congiuntamente per più regioni di assistenza sanitaria confinanti.
 3
 Esso può determinare i numeri massimi di medici a livello sovracantonale dopo essersi coordinato con i Cantoni interessati.
-4
-Nella determinazione dei numeri massimi esso stabilisce il fattore di ponderazione
-da tenere in considerazione conformemente all'articolo 5 capoverso 2 dell'ordinanza
-sulla determinazione di numeri massimi di medici nel settore ambulatoriale 4) per
-campo di specializzazione medica e regione di assistenza sanitaria.
-2)
-2)
-3)
-4)
+
+5)
+6)
+7)
 
 8
 
 RS 832.10
 RS 832.10
 RS 832.107
-RS 832.107
 
 542.100
+4
+
+Nella determinazione dei numeri massimi esso stabilisce il fattore di ponderazione
+da tenere in considerazione conformemente all'articolo 5 capoverso 2 dell'ordinanza
+sulla determinazione di numeri massimi di medici nel settore ambulatoriale 8) per
+campo di specializzazione medica e regione di assistenza sanitaria.
+
 4. Disposizioni finali e transitorie *
 Art. 20 *
 
@@ -423,10 +425,10 @@ Art. 21
 Abrogazione di atti legislativi
 1
 Viene abrogata la legge sull'assicurazione contro le malattie del 26 settembre
-19932).
+19939).
 Art. 21a *
 
-Modifica di atti normativi3)
+Modifica di atti normativi10)
 
 Art. 22 *
 
@@ -444,15 +446,17 @@ Art. 23
 Entrata in vigore
 1
 La legge viene dichiarata in vigore dal Governo dopo l'accettazione da parte del
-Popolo e l'approvazione della Confederazione.4)
+Popolo e l'approvazione della Confederazione.11)
 
-2)
-3)
-4)
+8)
 
+RS 832.107
 AGS 1993, 2860
+10)
 Le modifiche del diritto previgente non vengono indicate.
+11)
 Entrata in vigore il 1o gen. 1996 con DG del 5 dic. 1995
+9)
 
 9
 
@@ -513,6 +517,10 @@ Decisione
 13.06.2023
 13.06.2023
 13.06.2023
+14.02.2024
+14.02.2024
+14.02.2024
+14.02.2024
 
 10
 
@@ -570,6 +578,10 @@ Entrata in vigore
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Elemento
 atto normativo
@@ -625,6 +637,10 @@ Art. 19c
 Art. 19d
 Art. 19e
 Art. 19f
+Art. 19e
+Art. 19e cpv. 1
+Art. 19e cpv. 2, b)
+Art. 19e cpv. 2, c)
 
 Cambiamento
 prima versione
@@ -680,6 +696,10 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica titolo
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2006, 3318
@@ -688,6 +708,10 @@ Rimando AGS
 2023-035
 2023-035
 2023-035
+2024-019
+2024-019
+2024-019
+2024-019
 
 542.100
 
@@ -739,6 +763,10 @@ Titolo 3a.
 Art. 19c
 Art. 19d
 Art. 19e
+Art. 19e
+Art. 19e cpv. 1
+Art. 19e cpv. 2, b)
+Art. 19e cpv. 2, c)
 Art. 19f
 Titolo 4.
 Art. 20
@@ -794,6 +822,10 @@ Decisione
 13.06.2023
 13.06.2023
 13.06.2023
+14.02.2024
+14.02.2024
+14.02.2024
+14.02.2024
 13.06.2023
 27.08.2009
 28.08.2013
@@ -849,6 +881,10 @@ Entrata in vigore
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 01.01.2024
 01.04.2010
 01.01.2014
@@ -904,6 +940,10 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica titolo
+modifica
+modifica
+introduzione
 introduzione
 modifica
 abrogazione
@@ -918,6 +958,10 @@ Rimando AGS
 2023-035
 2023-035
 2023-035
+2024-019
+2024-019
+2024-019
+2024-019
 2023-035
 -
 
