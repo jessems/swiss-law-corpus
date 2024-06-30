@@ -1,201 +1,238 @@
 ---
 jurisdiction: "BL"
 number: "149.61"
-title: "Vereinbarung über die gemeinsamen Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die projektorientierte Kunst- und Kulturförderung"
+title: "Vereinbarung über die Zusammenarbeit der Kantone Basel-Stadt und Basel-Landschaft in der projektorientierten Kunst- und Kulturförderung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/227276/de"
+version: "2024-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/149.61/versions/3950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3795"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 149.61
 
-Vereinbarung über die gemeinsamen Fachausschüsse in
-den Kantonen Basel-Stadt und Basel-Landschaft für die
-projektorientierte Kunst- und Kulturförderung
-Vom 18. August 2008 (Stand 1. August 2008)
-Der Regierungsrat des Kantons Basel-Stadt und der Regierungsrat des
-Kantons Basel-Landschaft vereinbaren1):
-§ 1
-Grundsatz
-1
-Diese Vereinbarung regelt die Aufgaben, die Organisation und die Mittel der
-gemeinsamen Fachausschüsse im Bereich der projektorientierten Kunst- und
-Kulturförderung in den Kantonen Basel-Stadt und Basel-Landschaft.
-2
-Die gemeinsamen Fachausschüsse der Kantone Basel-Stadt und BaselLandschaft dienen der projektbezogenen Förderung der professionellen künstlerischen und kulturellen Produktion.
-§ 2
-Fachausschüsse und Aufgaben
-1
-Es bestehen folgende gemeinsame Fachausschüsse als beratende Organe:
-a.
-Fachausschuss Audiovision und Multimedia
-b.
-Fachausschuss Theater und Tanz
-c.
-Fachausschuss Literatur
-d.
-Fachausschuss Musik
-2
-Die gemeinsamen Fachausschüsse stellen auf der Grundlage spartenspezifischer Förderbestimmungen Antrag auf die Ausrichtung von Projektbeiträgen
-zuhanden der zuständigen Direktion Basel-Landschaft sowie des zuständigen
-Departements Basel-Stadt.
-§ 3
-Organisation
-1
-Die Vorsteherin oder der Vorsteher des zuständigen Departements in BaselStadt und die Vorsteherin oder der Vorsteher der zuständigen Direktion in Basel-Landschaft legen gemeinsam für jeden Fachausschuss fest, welcher
-Kanton die Geschäftsstelle für den jeweiligen gemeinsamen Fachausschuss
-führt.
-2
-Die gemeinsamen Fachausschüsse bestehen aus je sieben Mitgliedern.
-3
-Die beiden Vorsteherinnen resp. Vorsteher wählen einvernehmlich fünf Mitglieder je Fachausschuss für eine Amtsdauer von vier Jahren.
-1) Beschlossen am 5./18. August 2008
+Vereinbarung über die Zusammenarbeit der Kantone Basel-Stadt und Basel-Landschaft in der projektorientierten Kunst- und Kulturförderung
 
-* Änderungstabellen am Schluss des Erlasses
+Vom 18.06.2024 (Stand 01.07.2024)
 
-GS 36.0741
+Der Regierungsrat des Kantons Basel-Stadt und der Regierungsrat des Kantons Basel-Landschaft,
 
-2
+gestützt auf Art. 48 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999[^1] sowie auf § 35 Abs. 1 und § 106 Abs. 1 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^2] und § 3 Abs. 1 und § 5 Abs. 1 des Kulturfördergesetzes des Kantons Basel-Stadt vom 21. Oktober 2009[^3] sowie § 77 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^4] und § 19 Abs. 3 des Gesetzes über die Kulturförderung des Kantons Basel-Landschaft (Kulturförderungsgesetz, KFG BL) vom 4. Juni 2015[^5],
 
-149.61
+vereinbaren:[^6]
 
-Von Amtes wegen gehören den Fachausschüssen je eine Vertreterin oder ein
-Vertreter des jeweiligen Departements sowie der jeweiligen Direktion als Mitglieder an. Sie werden von den Vorsteherinnen oder Vorstehern bestimmt.
-5
-Die gemeinsamen Fachausschüsse konstituieren sich auf der Basis von entsprechenden Geschäftsordnungen selber.
-6
-Die Fachausschüsse überprüfen die Förderbestimmungen periodisch und beantragen der zuständigen Direktion Basel-Landschaft und dem zuständigen
-Departement Basel-Stadt spartenspezifische Anpassungen an die aktuellen
-Produktionsverhältnisse.
-4
+# 1 Allgemein
 
-§ 4
-Förderungsberechtigte Personen und Projekte
-1
-Folgende förderungsberechtigte natürliche und juristische Personen können
-bei den gemeinsamen Fachausschüssen Gesuche einreichen:
-a.
-Personen und Produktionsteams für Projekte, die schwerpunktmässig in
-einem der beiden Kantone produziert oder veranstaltet werden, oder inhaltlich einen starken Bezug zur Region Basel haben.
-b.
-Kulturelle Institutionen mit Sitz in einem der Kantone, die nicht bereits in
-einem Subventionsverhältnis stehen.
-§ 5
-Sitzungsgelder
-1
-Die Mitglieder der Fachausschüsse haben mit Ausnahme der Kantonsvertreter resp. -vertreterinnen Anspruch auf Sitzungsgelder.
-2
-Die für die Fachausschüsse zuständigen Geschäftsstellen entschädigen die
-Mitglieder der Fachausschüsse nach den geltenden kantonalen Richtlinien.
-3
-Für die Auszahlung der Sitzungsgelder sind die Geschäftstellen der Fachausschüsse zuständig.
-§ 6
-Mittel
-1
-Die gemeinsamen Kredite werden durch jährliche, in der Regel paritätische
-Beiträge gespeist, die dem ordentlichen Bewilligungsverfahren gemäss den
-Vorschriften des jeweiligen kantonalen Rechts unterliegen. Aus finanz- oder
-kulturpolitischen Gründen sind Abweichungen vom Paritätsprinzip möglich.
-§ 7
-Geltungsdauer / Kündigung
-1
-Die Vereinbarung gilt fest für den Zeitraum bis 31. Dezember 2012 und verlängert sich automatisch um jeweils 1 Jahr, wenn sie nicht mindestens 1 Jahr
-im Voraus gekündigt wird.
+###### § 1 Gegenstand
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Diese Vereinbarung regelt die gemeinsamen Fördergefässe der Kantone Basel-Stadt und Basel-Landschaft im Bereich der projektorientierten Kunst- und Kulturförderung.
 
-GS 36.0741
+###### § 2 Begriffe
 
-149.61
+<sup>1</sup> Als Vorsteherinnen oder Vorsteher gelten im Rahmen dieser Vereinbarung die Vorsteherin oder der Vorsteher des jeweils für die Kulturförderung zuständigen Departements des Kantons Basel-Stadt sowie die Vorsteherin oder der Vorsteher der jeweiligen für die Kulturförderung zuständigen Direktion des Kantons Basel-Landschaft.
 
-3
+<sup>2</sup> Als geschäftsführender Kanton gilt der Kanton, der die Geschäftsstelle eines Fördergefässes führt.
 
-§ 8
-Schlussbestimmungen
-1
-Die Vereinbarung ist in den Gesetzessammlungen der beiden Kantone zu publizieren.2)
-2
-Die Vereinbarung über den gemeinsamen Fachausschuss für Film, Video und
-Photographie vom 24. November/20. Oktober 19873) samt Geschäftsordnung
-vom 21.März 19984), die Vereinbarung über den gemeinsamen Fachausschuss
-zur Förderung von Tanz und Theater in der Region Basel vom 3./17. Dezember 19915) samt Geschäftsordnung vom 2./17. Dezember 1991 6) und die Vereinbarung über den gemeinsamen Fachausschuss Literatur in der Region Basel vom 24. März 19987) werden aufgehoben.
+<sup>3</sup> Als Kulturförderabteilungen gelten die jeweils für die Kulturförderung zuständigen Stellen innerhalb der Verwaltung des Kantons Basel-Stadt und des Kantons Basel-Landschaft.
 
-2)
-3)
-4)
-5)
-6)
-7)
+###### § 3 Fördergefässe
 
-Rückwirkend in Kraft seit 1. August 2008
-GS 29.462, SGS 545.91
-Nicht publiziert
-GS 31.662, SGS 613.111
-Nicht publiziert
-GS 33.158, SGS 366.16
+<sup>1</sup> Die beiden Kantone richten die nachfolgenden gemeinsamen Fördergefässe für die Ausrichtung von Finanzhilfen ein:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. Film und Medienkunst,
+- b. Darstellende Künste,
+- c. Literatur,
+- d. Musik,
+- e. Strukturentwicklung.
 
-GS 36.0741
+###### § 4 Finanzielle Mittel
 
-149.61
+<sup>1</sup> Die Fördergefässe gemäss § 3 werden durch paritätisch ausgestaltete finanzielle Mittel der beiden Kantone gespeist, die dem ordentlichen Bewilligungsverfahren gemäss den Vorschriften des jeweiligen kantonalen Rechts unterliegen.
 
-4
+<sup>2</sup> Abweichungen vom Paritätsprinzip sind aus finanz- und kulturpolitischen Gründen möglich.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+###### § 5 Geschäftsstelle
 
-Inkraft seit
+<sup>1</sup> Jedes Fördergefäss wird durch eine Geschäftsstelle geführt.
 
-Element
+<sup>2</sup> Die Aufgaben der Geschäftsstelle werden entweder von der Kulturförderabteilung des Kantons Basel-Stadt oder der Kulturförderabteilung des Kantons Basel-Landschaft wahrgenommen.
 
-Wirkung
+<sup>3</sup> Die Vorsteherinnen oder Vorsteher legen gemeinsam fest, welche Kulturförderabteilung die jeweilige Geschäftsstelle führt.
 
-Publiziert mit
+<sup>4</sup> Die Geschäftsstelle nimmt administrative Aufgaben wahr. Ihr ist die Kommunikation mit den Gesuchstellenden bis zum allfälligen Erlass einer Verfügung bzw. dem Abschluss einer Vereinbarung vorbehalten.
 
-18.08.2008
+<sup>5</sup> Die Geschäftsstelle ist für die Auszahlung der Sitzungsgelder gemäss § 6 zuständig.
 
-01.08.2008
+###### § 6 Sitzungsgelder
 
-Erlass
+<sup>1</sup> Die Mitglieder der Fachausschüsse und der Fachjurys haben mit Ausnahme der Kantonsvertretungen Anspruch auf Sitzungsgelder.
 
-Erstfassung
+<sup>2</sup> Die Höhe der Entschädigung richtet sich nach den Vorgaben des geschäftsführenden Kantons.
 
-GS 36.0741
+###### § 7 Anwendbares Recht
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Vergabe von Beiträgen richtet sich nach den Bestimmungen dieser Vereinbarung, den Richtlinien und Geschäftsordnungen zu den jeweiligen Fördergefässen sowie den weiteren massgebenden Bestimmungen des geschäftsführenden Kantons. Dies gilt insbesondere für den Datenschutz, das Verwaltungsverfahren und den Rechtsweg.
 
-GS 36.0741
+###### § 8 Publikation
 
-149.61
+<sup>1</sup> Bewilligte Beiträge werden von den geschäftsführenden Kantonen regelmässig unter anderem durch Medienmitteilungen publiziert.
 
-5
+# 2 Ordentliche Förderung
 
-Änderungstabelle - Nach Artikel
-Element
+## 2.1 Film und Medienkunst, Darstellende Künste, Literatur, Musik
 
-Beschluss
+###### § 9 Förderbestimmungen
 
-Inkraft seit
+<sup>1</sup> Es werden professionelle künstlerische und kulturelle Projekte gefördert.
 
-Wirkung
+<sup>2</sup> Die Projekte müssen einen Bezug zur Region Basel haben.
 
-Publiziert mit
+<sup>3</sup> Nicht unterstützt werden Projekte, für die bereits Beiträge von einer anderen kantonalen oder bikantonalen Förderstelle aus Basel-Stadt und Basel-Landschaft ausgerichtet werden.
 
-Erlass
+<sup>4</sup> Nicht unterstützt werden zudem Projekte von kulturellen Institutionen, die von einem der beiden Kantone mit Betriebsbeiträgen unterstützt werden.
 
-18.08.2008
+<sup>5</sup> Die Gesuchstellenden haben nachzuweisen, dass sie sich angemessen um Dritt- und Eigenmittel zur Projektfinanzierung bemüht haben. Ausnahmen hiervon können in den Richtlinien zu den einzelnen Fördergefässen vorgesehen werden.
 
-01.08.2008
+<sup>6</sup> Die Vorsteherinnen oder Vorsteher erlassen für jedes Fördergefäss gemeinsam Richtlinien mit ausführenden Förderbestimmungen.
 
-Erstfassung
+###### § 10 Fachausschüsse – Aufgaben
 
-GS 36.0741
+<sup>1</sup> Für jedes Fördergefäss wird ein Fachausschuss eingesetzt.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Fachausschüsse sind zuständig für die materielle Prüfung von Gesuchen in den jeweiligen Fördergefässen und geben zuhanden der beiden Leitungen der Kulturförderabteilungen gestützt auf die Richtlinien eine Empfehlung ab.
 
-GS 36.0741
+<sup>3</sup> Sie sind berechtigt, den beiden Vorsteherinnen oder Vorstehern Änderungen der Richtlinien mit den Förderbestimmungen ihres Fördergefässes vorzuschlagen.
+
+###### § 11 Fachausschüsse – Organisation
+
+<sup>1</sup> Die Fachausschüsse bestehen in der Regel aus 7 Mitgliedern. Über Ausnahmen entscheiden die Vorsteherinnen oder Vorsteher gemeinsam.
+
+<sup>2</sup> Die Leitungen der Kulturförderabteilungen bestimmen jeweils 1 Mitglied aus ihren Abteilungen als Vertretung des Kantons. Für sie gilt keine Amtszeitbeschränkung.
+
+<sup>3</sup> Die nicht den Kulturförderabteilungen angehörenden Mitglieder werden durch einen gemeinsamen Wahlbeschluss der Vorsteherinnen oder Vorsteher auf eine Amtsdauer von 4 Jahren gewählt. Eine einmalige Wiederwahl um 2 Jahre ist möglich.
+
+<sup>4</sup> Voraussetzung für die Wahl sind gute Kenntnisse der regionalen und nationalen Kulturszene im jeweiligen Fachgebiet, eine nachgewiesene Fachkompetenz sowie Sozialkompetenz.
+
+<sup>5</sup> Die Vertretung des geschäftsführenden Kantons übernimmt den Vorsitz des Fachausschusses.
+
+<sup>6</sup> Die Vorsteherinnen oder Vorsteher erlassen gemeinsam Geschäftsordnungen, welche die Organisation und Aufgaben der Fachausschüsse näher regeln.
+
+###### § 12 Entscheidverfahren
+
+<sup>1</sup> Die Geschäftsstelle nimmt Gesuche entgegen und prüft sie formell. Wenn die formellen Voraussetzungen erfüllt sind, leitet sie die Gesuche an den zuständigen Fachausschuss zur materiellen Prüfung weiter. Sind die formellen Voraussetzungen nicht erfüllt, leitet sie das Gesuch direkt an die Leitung der geschäftsführenden Kulturförderabteilung zum Entscheid weiter.
+
+<sup>2</sup> Der Fachausschuss gibt nach abgeschlossener materieller Prüfung eine Empfehlung auf Gutheissung oder Abweisung des Gesuchs zuhanden der beiden Leitungen der Kulturförderabteilungen.
+
+<sup>3</sup> Die beiden Leitungen der Kulturförderabteilungen können in besonderen Fällen gemeinsam entscheiden, dass beratende Expertinnen und Experten beigezogen werden, wenn für die Beurteilung eines Gesuchs spezifisches Fachwissen notwendig ist. Der zuständige Fachausschuss sowie die zuständige Geschäftsstelle haben ein Antragsrecht.
+
+<sup>4</sup> Auf Empfehlung des Fachausschusses fällen die beiden Leitungen der Kulturförderabteilungen einen gemeinsamen Entscheid bezüglich der Förderung. Kommt keine Einigung zustande, gilt das Fördergesuch als abgelehnt.
+
+<sup>5</sup> Der Entscheid wird den Gesuchstellenden durch die geschäftsführende Kulturförderabteilung schriftlich mitgeteilt. Zugesprochene Unterstützungsbeiträge richtet die geschäftsführende Kulturförderabteilung entsprechend dem auf sie anwendbaren Recht durch Verfügung oder öffentlich-rechtlichen Vertrag aus. Bei ablehnenden Entscheiden können die Gesuchstellenden innert 30 Tagen seit Zustellung der Mitteilung bei der geschäftsführenden Kulturförderabteilung den Erlass einer begründeten Verfügung verlangen.
+
+## 2.2 Strukturentwicklung
+
+###### § 13 Förderbestimmungen
+
+<sup>1</sup> Es werden Projekte unterstützt, die der Entwicklung, Professionalisierung und Stabilisierung von kulturellen Institutionen dienen.
+
+<sup>2</sup> Die Projekte müssen einen Bezug zur Region Basel haben.
+
+<sup>3</sup> Die Vorsteherinnen oder Vorsteher erlassen gemeinsam eine Richtlinie mit den weiteren ausführenden Förderbestimmungen.
+
+###### § 14 Entscheidverfahren
+
+<sup>1</sup> Die Geschäftsstelle nimmt die Gesuche entgegen und prüft sie formell. Wenn die formellen Voraussetzungen erfüllt sind, leitet sie die Gesuche mit einer Förderempfehlung an die beiden Leitungen der Kulturförderabteilungen zum Entscheid weiter. Sind die formellen Voraussetzungen nicht erfüllt, leitet sie das Gesuch direkt an die Leitung der geschäftsführenden Kulturförderabteilung zum Entscheid weiter.
+
+<sup>2</sup> Die beiden Leitungen der Kulturförderabteilungen können in besonderen Fällen gemeinsam entscheiden, dass beratende Expertinnen und Experten beigezogen werden, wenn für die Beurteilung eines Gesuchs spezifisches Fachwissen notwendig ist. Die zuständige Geschäftsstelle hat ein Antragsrecht.
+
+<sup>3</sup> Im Übrigen gilt § 12 Abs. 5.
+
+# 3 Ausserordentliche Förderung
+
+## 3.1 Einzelförderungen
+
+###### § 15 Ausschreibungen
+
+<sup>1</sup> Die Vorsteherinnen oder Vorsteher können innerhalb folgender Fördergefässe gemeinsam einzelne Förderungen ausschreiben:
+
+a. Film und Medienkunst,
+
+b. Darstellende Künste,
+
+c. Literatur,
+
+d. Musik.
+
+<sup>2</sup> Es gelten grundsätzlich die Bestimmungen von § 9-12.
+
+<sup>3</sup> Die Vorsteherinnen oder Vorsteher erlassen zu jeder Einzelförderung gemeinsam Ausschreibungsbestimmungen, welche die Richtlinien ergänzen und punktuell sowohl von den Richtlinien als auch den Grundsätzen gemäss § 9-12 dieser Vereinbarung abweichen können.
+
+###### § 16 Fachjurys
+
+<sup>1</sup> Anstelle der Fachausschüsse können die Vorsteherinnen oder Vorsteher gemeinsam Fachjurys einsetzen. Die Fachjurys übernehmen die Aufgaben des Fachausschusses (vgl. § 10 Abs. 2).
+
+<sup>2</sup> Fachjurys bestehen aus 5–7 Personen.
+
+<sup>3</sup> Sie setzen sich zusammen aus:
+
+- a. je 1 Vertretung der beiden Kulturförderabteilungen,
+- b. mindestens 1 weiteren Mitglied des Fachausschusses des betreffenden Fördergefässes und
+- c. mindestens 1 weiteren Person mit einem ausgewiesenen Bezug zum jeweiligen Fachbereich.
+
+<sup>4</sup> Sie werden durch einen gemeinsamen Beschluss der Vorsteherinnen oder Vorsteher für die Durchführung der jeweiligen Ausschreibung gewählt.
+
+<sup>5</sup> Im Übrigen gilt § 11 Abs. 4 und 5.
+
+## 3.2 Folgefördergesuche
+
+###### § 17 Folgefördergesuche
+
+<sup>1</sup> Als Folgefördergesuche gelten Gesuche um Auswertungsunterstützung.
+
+<sup>2</sup> Die Richtlinien regeln, in welcher Form im jeweiligen Fördergefäss eine Folgeförderung möglich ist.
+
+###### § 18 Entscheidverfahren
+
+<sup>1</sup> Die Geschäftsstelle nimmt die Gesuche entgegen und prüft sie formell. Wenn die formellen Voraussetzungen erfüllt sind, leitet sie die Gesuche mit einer Förderempfehlung an die beiden Leitungen der Kulturförderabteilungen zum Entscheid weiter. Sind die formellen Voraussetzungen nicht erfüllt, leitet sie das Gesuch direkt an die Leitung der geschäftsführenden Kulturförderabteilung zum Entscheid weiter.
+
+<sup>2</sup> Im Übrigen gilt § 12 Abs. 5.
+
+# 4 Übergangs- und Schlussbestimmungen
+
+###### § 19 Inkrafttreten, Geltungsdauer und Kündigung
+
+<sup>1</sup> Die Vereinbarung tritt am 1. Juli 2024 in Kraft und wird auf unbestimmte Zeit abgeschlossen.
+
+<sup>2</sup> Sie kann im gegenseitigen Einvernehmen jederzeit geändert oder aufgehoben werden. Sie kann zudem einseitig unter Einhaltung einer Kündigungsfrist von 12 Monaten auf Ende eines Kalenderjahres gekündigt werden.
+
+###### § 20 Übergangsbestimmung
+
+<sup>1</sup> Die Bestimmungen der Vereinbarung über die gemeinsamen Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die projektorientierte Kunst- und Kulturförderung vom 5./18. August 2008 gelten für Gesuche, die vor dem 1. Juli 2024 eingereicht werden.
+
+###### § 21 Schlussbestimmung
+
+<sup>1</sup> Die Vereinbarung ist in den Gesetzessammlungen der beiden Kantone zu publizieren.
+
+<sup>2</sup> Die Vereinbarung über die gemeinsamen Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die projektorientierte Kunst- und Kulturförderung vom 5./18. August 2008 (Stand: 19. August 2008)[^7] wird aufgehoben.
+
+GS 2024.027
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 18.06.2024 | 01.07.2024 | Erlass | Erstfassung | GS 2024.027 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 18.06.2024 | 01.07.2024 | Erstfassung | GS 2024.027 |
+
+[^1]: SR 101
+[^2]: SG 111.100
+[^3]: SG 494.300
+[^4]: SGS 100
+[^5]: SGS 600
+[^6]: Vom Regierungsrat des Kantons Basel-Stadt beschlossen am 18. Juni 2024 mit Beschluss P240835 (publiziert im Kantonsblatt Basel-Stadt am -->22. Juni 2024); vom Regierungsrat des Kantons Basel-Landschaft beschlossen am 18. Juni 2024 mit RRB Nr. 2024-865.
+[^7]: SGS 149.61
