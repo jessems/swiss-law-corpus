@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/240382/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 Gesundheitsgesetz
 (GesG)
-Vom 21. September 2011 (Stand 1. März 2023)
+Vom 21. September 2011 (Stand 1. Juli 2024)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf die §§ 26–28 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den
 Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15. Juni 2011, *
@@ -813,6 +813,46 @@ Das zuständige Departement veröffentlicht rechtskräftige Entscheide über ert
 Es kann zudem rechtskräftige Entscheide über Bewilligungseinschränkungen veröffentlichen.
 1
 
+VIbis. Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen
+Krankenpflegeversicherung *
+§ 49a *
+
+Zulassung
+
+Wer als Leistungserbringerin oder Leistungserbringer im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung tätig sein will, bedarf einer Zulassung des zuständigen Departements und untersteht dessen Aufsicht.
+2
+Die Voraussetzungen für die Erteilung der Zulassung richten sich nach dem Bundesrecht.
+3
+Die Zulassung kann mit Einschränkungen fachlicher, zeitlicher und räumlicher Art oder mit Auflagen
+oder Bedingungen verbunden werden, soweit dies für die Sicherung einer qualitativ hochstehenden,
+wirtschaftlichen und zweckmässigen Leistungserbringung erforderlich ist.
+4
+Ungenutzte Zulassungen verfallen nach zwölf Monaten. Das zuständige Departement entscheidet in
+begründeten Einzelfällen über Ausnahmen.
+5
+Der Regierungsrat regelt die Einzelheiten des Zulassungsverfahrens sowie die Meldepflichten der Inhaberinnen und Inhaber einer Zulassung. Er kann besondere Bestimmungen für Praxisübernahmen erlassen.
+1
+
+§ 49b *
+
+Beschränkung der Anzahl Ärztinnen und Ärzte, die im ambulanten Bereich Leistungen
+zulasten der obligatorischen Krankenpflegeversicherung erbringen
+
+Der Regierungsrat legt in einem oder mehreren medizinischen Fachgebieten oder in bestimmten Re gionen Höchstzahlen für Ärztinnen und Ärzte fest, die im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung Leistungen erbringen.
+2
+Er kann die Möglichkeit vorsehen, dass das zuständige Departement in Einzelfällen aufgrund der
+Versorgungssituation in einem Fachgebiet oder einer Region von den Höchstzahlen abweichen kann.
+3
+Er kann einen sofortigen Zulassungsstopp in einem bestimmten Fachgebiet anordnen, sofern die Voraussetzungen gemäss Art. 55a Abs. 6 des Bundesgesetzes über die Krankenversicherung (KVG) vom
+18. März 1994 erfüllt sind.
+1
+
+12
+
+Gesundheitsgesetz
+
+300.100
+
 VII. Weitere Vorschriften
 VII.1. Generalklausel
 § 50
@@ -837,12 +877,6 @@ Schädlingsbekämpfung in Liegenschaften sowie auf der Allmend ergreifen. Sie k�
 Der Regierungsrat kann weitere Vorschriften erlassen.
 1
 
-12
-
-Gesundheitsgesetz
-
-300.100
-
 VII.3. Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung
 § 52
 In eigener fachlicher Verantwortung tätige Geburtshelferinnen und Geburtshelfer, ambulante Einrichtungen der Geburtshilfe oder Geburtshäuser haben Anspruch auf Ausrichtung von Inkonvenienzentschädigungen für von ihnen geleitete ambulante Geburten und ambulante Wochenbettbetreuungen,
@@ -856,6 +890,12 @@ VII.4. Werbung
 1
 
 Es darf nur Werbung gemacht werden, die weder irreführend noch aufdringlich ist.
+
+13
+
+Gesundheitsgesetz
+
+300.100
 
 VII.5. Verbot der Selbstdispensation
 § 54
@@ -890,12 +930,6 @@ f)
 die Aus-, Weiter- und Fortbildung von Fachpersonen und weiteren in der Gesundheitsförderung und Prävention tätigen Personen zu fördern.
 1
 
-13
-
-Gesundheitsgesetz
-
-300.100
-
 VII.8. Missbrauch und Abhängigkeit
 § 57
 Der Regierungsrat kann Massnahmen und Projekte zur Vorbeugung von Missbrauch und Abhängigkeit von Tabak, Alkohol und anderen Suchtmitteln sowie von weiteren Abhängigkeiten veranlassen
@@ -915,6 +949,12 @@ Schulen sowie in den Berufsfachschulen.
 2
 Das zuständige Departement kann Massnahmen zum Schutz der Gesundheit von Kindern und Jugendlichen in den Institutionen gemäss Abs. 1 ergreifen.
 1
+
+14
+
+Gesundheitsgesetz
+
+300.100
 
 VII.10. eHealth und Krebsregister
 § 59
@@ -954,12 +994,6 @@ Daten zur Erstbehandlung.
 Die Bekanntgabe der Daten gemäss Abs. 2 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und in eine Bekanntgabe ausdrücklich eingewilligt hat. *
 3
 
-14
-
-Gesundheitsgesetz
-
-300.100
-
 VII.11. Auflagen und Bedingungen
 § 61
 Der Regierungsrat kann Leistungsaufträge mit Auflagen und Bedingungen verbinden.
@@ -985,6 +1019,12 @@ e)
 definitives Verbot der Berufsausübung für das ganze oder einen Teil des Tätigkeitsspektrums.
 1
 
+15
+
+Gesundheitsgesetz
+
+300.100
+
 Für die Verletzung von Berufspflichten zur Fortbildung können nur Disziplinarmassnahmen gemäss
 Abs. 1 Bst. a–c verhängt werden. Für die Verletzung der Schweigepflicht gemäss § 26 Abs. 1 können
 nur Disziplinarmassnahmen gemäss Abs. 1 Bst. a und b verhängt werden.
@@ -1001,10 +1041,9 @@ diesen zu erteilen.
 
 VIII.2. Strafbestimmungen
 § 63
+1
 
 Grundsatz
-
-1
 
 Mit Busse bis zu CHF 50'000 wird bestraft, wer vorsätzlich:
 a)
@@ -1028,21 +1067,14 @@ i)
 gegen eine unter Hinweis auf die Strafdrohung dieser Vorschrift erlassene rechtskräftige
 Verfügung verstösst.
 
-2
-
 Anstiftung, Versuch und Gehilfenschaft sind strafbar.
-15
-
-Gesundheitsgesetz
-
-300.100
-
 Wer fahrlässig handelt, wird mit Busse bis zu CHF 10'000 bestraft. In leichten Fällen kann von einer
 Bestrafung Umgang genommen werden.
 4
 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurteilung beträgt die Bus se mindestens CHF 10'000.
 5
 Die urteilende Behörde kann Gegenstände, die zu einer verbotenen Handlung gedient haben oder dazu bestimmt waren, einziehen. *
+2
 3
 
 § 64
@@ -1062,8 +1094,14 @@ Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlic
 Abs. 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafterinnen oder Gesellschafter, tatsächlich leitenden Personen oder Liquidatorinnen oder Liquidatoren angewendet.
 1
 
+16
+
+Gesundheitsgesetz
+
 § 64a *
 1
+
+300.100
 
 Verkaufsverbot von Tabakwaren an Minderjährige
 
@@ -1099,12 +1137,6 @@ IX. Vollzugsbestimmungen
 Der Regierungsrat regelt die Einzelheiten. Er erlässt die zum Vollzug dieses Gesetzes sowie des Bundesrechts erforderlichen Verordnungen.
 1
 
-16
-
-Gesundheitsgesetz
-
-300.100
-
 X. Statistik und Bericht über die Gesundheit der Bevölkerung sowie die
 Prämienentwicklung *
 X.1. Statistik
@@ -1120,6 +1152,12 @@ Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt 
 2
 Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten. *
 1
+
+17
+
+Gesundheitsgesetz
+
+300.100
 
 XI. Übergangs- und Schlussbestimmungen
 XI.1. Bestehende Erlasse
@@ -1154,17 +1192,10 @@ d)
 Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegegesetz) vom 8. Dezember 1993;
 e)
 Gesetz betreffend die Jugendzahnpflege vom 8. November 1962;
-17
-
-Gesundheitsgesetz
-
 f)
-g)
-
-300.100
-
 Gesetz betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexgesetz) vom
 5. Juni 1991;
+g)
 Spitalgesetz vom 26. März 1981.
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der Regierungsrat bestimmt nach
@@ -1990,6 +2021,38 @@ eingefügt
 
 KB 22.05.2021
 
+10.04.2024
+
+01.07.2024
+
+Titel VI .
+
+eingefügt
+
+KB 13.04.2024
+
+10.04.2024
+
+01.07.2024
+
+§ 49a
+
+eingefügt
+
+KB 13.04.2024
+
+10.04.2024
+
+01.07.2024
+
+§ 49b
+
+eingefügt
+
+KB 13.04.2024
+
+bis
+
 bis
 
 bis
@@ -2635,6 +2698,36 @@ KB 09.12.2017
 geändert
 
 KB 09.12.2017
+
+Titel VIbis.
+
+10.04.2024
+
+01.07.2024
+
+eingefügt
+
+KB 13.04.2024
+
+§ 49a
+
+10.04.2024
+
+01.07.2024
+
+eingefügt
+
+KB 13.04.2024
+
+§ 49b
+
+10.04.2024
+
+01.07.2024
+
+eingefügt
+
+KB 13.04.2024
 
 Titel VII.2.
 
