@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2022-04-08"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/3174/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/3548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beteiligung der Gemeinden am Personalaufwand der Volkssc
 
 (Gemeindebeteiligungsverordnung, GbV)
 
-Vom 16.11.2005 (Stand 08.04.2022)
+Vom 16.11.2005 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Der Kanton übernimmt den Anteil an den Kosten für den Personalaufwand gemäss § 5a der Verordnung über das Schulgeld vom 16. Dezember 1985[^2]
+<sup>2</sup> Der Kanton übernimmt den vollen Personalaufwand \*
 
 - a) für Schülerinnen und Schüler, die in Deutschland wohnen und die aargauische Volksschule besuchen;
 - b) für Schülerinnen und Schüler aus anderen Kantonen oder Ländern, die im Austausch mit anderen Schülerinnen und Schülern die aargauische Volksschule besuchen, nach aargauischem Recht aber nicht mehr schulpflichtig sind.
@@ -96,6 +96,7 @@ Dr. Grünenfelder
 | 20.03.2019 | 01.01.2020 | § 2 Abs. 2 | aufgehoben | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 3 | Titel geändert | 2019/6-01 |
 | 06.04.2022 | 08.04.2022 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2022/09-01 |
+| 01.05.2024 | 01.07.2024 | § 3 Abs. 2 | geändert | 2024/05-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -123,6 +124,6 @@ Dr. Grünenfelder
 | § 2 Abs. 2 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 3 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
 | § 3 Abs. 1 | 16.12.2009 | 01.01.2010 | aufgehoben | 2010 S. 28 |
+| § 3 Abs. 2 | 01.05.2024 | 01.07.2024 | geändert | 2024/05-05 |
 
 [^1]: SAR 411.250
-[^2]: SAR 403.151
