@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230783/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ format: "pdf"
 Einführungsgesetz
 zum Bundesgesetz über die Krankenversicherung *
 (Krankenversicherungsgesetz, kKVG)
-vom 25. Oktober 2006 (Stand 1. Juli 2023)
+vom 25. Oktober 2006 (Stand 1. Juli 2024)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des
 Bundesgesetzes vom 18. März 1994 über die Krankenversicherung
 (KVG)1),
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -95,6 +96,8 @@ die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Vers
 7. * die Festlegung der Meldetermine für den Datenaustausch mit den
 Versicherern in der Prämienverbilligung gemäss Art. 106b Abs. 3
 KVV6).
+8. * den Entscheid über den Zulassungsstopp gemäss Art. 55a Abs. 6
+und Art. 55b KVG.
 1
 
 SR 830.1
@@ -346,7 +349,7 @@ Die Prämien werden im Rahmen der Richtprämien für junge Erwachsene in Ausbild
 Besteht gestützt auf die allgemeinen Bestimmungen ein höherer Anspruch auf allgemeine Prämienverbilligung, wird dieser Betrag ausgerichtet.
 2
 
-Die Anerkennung der Ausbildungen richtet sich nach den Bestimmungen des kantonalen Gesetzes über die Familienzulagen 12). Übersteigt
+Die Anerkennung der Ausbildungen richtet sich nach den Bestimmungen des kantonalen Gesetzes über die Familienzulagen12). Übersteigt
 das Reineinkommen gemäss Art. 12 den Höchstbetrag der vollen AHVAltersrente, entfällt die Berechtigung.
 3
 
@@ -687,7 +690,7 @@ Leistungserbringer anerkannt ist, je eine Taxe für Pflegeleistungen bei
 Krankheit fest (individuelle Pflegetaxe).
 1
 
-Die individuelle Pflegetaxe umfasst eine Pflegetaxe für jede Pflegebedarfsstufe gemäss Art. 7a Abs. 3 KLV 17) und mindestens eine Pflegetaxe
+Die individuelle Pflegetaxe umfasst eine Pflegetaxe für jede Pflegebedarfsstufe gemäss Art. 7a Abs. 3 KLV17) und mindestens eine Pflegetaxe
 für Pflegebedürftige mit einem besonders hohen Pflegebedarf. Die Pflegetaxen werden je Tag und Person festgelegt.
 2
 
@@ -771,8 +774,7 @@ Leistungserbringer in einer Verordnung fest.
 Der Regierungsrat bestimmt:
 1.
 bei ambulanten Pflegeleistungen der Pflegefachpersonen sowie
-der Organisationen der Krankenpflege und Hilfe zu Hause für
-jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV 18) eine
+der Organisationen der Krankenpflege und Hilfe zu Hause für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV 18) eine
 Norm-Pflegetaxe. Die Vergütung richtet sich nach dem Zeitaufwand;
 2.
 bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind,
@@ -780,8 +782,7 @@ für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV eine
 Norm-Pflegetaxe, die nicht höher als 90 Prozent derjenigen gemäss Ziff. 1 sein darf. Die Vergütung richtet sich nach dem Zeitaufwand;
 3.
 bei ambulanten Pflegeleistungen der Pflegefachpersonen sowie
-der Organisationen der Krankenpflege und Hilfe zu Hause für
-jede zuschlagsberechtigte Leistung eine Taxe; der Regierungsrat
+der Organisationen der Krankenpflege und Hilfe zu Hause für jede zuschlagsberechtigte Leistung eine Taxe; der Regierungsrat
 kann in einer Verordnung für bestimmte Leistungen nicht
 pauschalisierte Vergütungen (Einzelvergütungen) vorsehen,
 wenn dies sachlich notwendig ist.
@@ -880,8 +881,7 @@ Führungsinstrumente
 
 Die Leistungserbringer verfügen über geeignete Führungsinstrumente;
 insbesondere führen sie nach einheitlicher Methode zur Ermittlung ihrer
-Betriebs- und Investitionskosten und zur Erfassung ihrer Leistungen
-eine Kostenrechnung und eine Leistungsstatistik. Diese beinhalten alle
+Betriebs- und Investitionskosten und zur Erfassung ihrer Leistungen eine Kostenrechnung und eine Leistungsstatistik. Diese beinhalten alle
 notwendigen Daten für:
 1.
 die Beurteilung der Wirtschaftlichkeit der Leistungserbringung;
@@ -1077,6 +1077,7 @@ Es tritt auf den 1. Januar 2007 in Kraft.
 19
 
 742.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss Inkrafttreten Element
 
@@ -1593,11 +1594,7 @@ Art. 28n
 
 eingefügt
 
-21.10.2020 01.01.2021
-
-Art. 28o
-
-totalrevidiert A 2020, 2109, 2456; 2021, 124
+A 2020, 2109, 2456; 2021, 124
 
 21.10.2020 01.01.2021
 
@@ -1609,17 +1606,21 @@ A 2020, 2109, 2456; 2021, 124
 
 21.10.2020 01.01.2021
 
-Art. 28p
+Art. 28o
 
-eingefügt
-
-A 2020, 2109, 2456; 2021, 124
+totalrevidiert A 2020, 2109, 2456; 2021, 124
 
 21.10.2020 01.01.2021
 
 Art. 28p
 
 totalrevidiert A 2020, 2109, 2456; 2021, 124
+
+21.10.2020 01.01.2021
+
+Art. 28p
+
+eingefügt
 
 A 2020, 2109, 2456; 2021, 124
 
@@ -1662,9 +1663,18 @@ eingefügt
 
 2023-022
 
+24.04.2024 01.07.2024
+
+Art. 5 Abs. 1, 8.
+
+eingefügt
+
+2024-018
+
 22
 
 742.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1746,6 +1756,14 @@ Art. 5 Abs. 1, 7.
 geändert
 
 A 2013, 1462, 1931
+
+Art. 5 Abs. 1, 8.
+
+24.04.2024 01.07.2024
+
+eingefügt
+
+2024-018
 
 Art. 6a
 
@@ -1926,18 +1944,18 @@ geändert
 
 A 2013, 1462, 1931
 
-Art. 26
-
-04.09.2013 01.01.2014
-
-aufgehoben A 2013, 1462, 1931
-
 23
 
 742.1
 Element
 
 Beschluss Inkrafttreten Änderung
+
+Art. 26
+
+04.09.2013 01.01.2014
+
+aufgehoben A 2013, 1462, 1931
 
 Art. 27
 
@@ -2125,12 +2143,18 @@ Art. 28o
 
 21.10.2020 01.01.2021
 
-eingefügt
+totalrevidiert A 2020, 2109, 2456; 2021, 124
 
 Art. 28o
 
 21.10.2020 01.01.2021
 
+eingefügt
+
+Art. 28p
+
+21.10.2020 01.01.2021
+
 totalrevidiert A 2020, 2109, 2456; 2021, 124
 
 Art. 28p
@@ -2139,11 +2163,7 @@ Art. 28p
 
 eingefügt
 
-Art. 28p
-
-21.10.2020 01.01.2021
-
-totalrevidiert A 2020, 2109, 2456; 2021, 124
+A 2020, 2109, 2456; 2021, 124
 
 Titel 6
 
@@ -2191,12 +2211,6 @@ Art. 35a
 
 eingefügt
 
-Art. 36
-
-19.10.2011 31.12.2011
-
-aufgehoben A 2011, 1357; A 2012, 100
-
 24
 
 Fundstelle
@@ -2207,7 +2221,7 @@ A 2010, 1093, 1575
 
 A 2010, 1093, 1575
 A 2020, 2109, 2456; 2021, 124
-A 2020, 2109, 2456; 2021, 124
+
 A 2020, 2109, 2456; 2021, 124
 
 A 2010, 1093, 1575
@@ -2217,6 +2231,12 @@ A 2012, 1047, 1602
 Element
 
 Beschluss Inkrafttreten Änderung
+
+Art. 36
+
+19.10.2011 31.12.2011
+
+aufgehoben A 2011, 1357; A 2012, 100
 
 Fundstelle
 
