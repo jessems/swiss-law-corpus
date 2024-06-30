@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/3255/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/3602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden \*
 
 (Gemeindegesetz, GG)
 
-Vom 19.12.1978 (Stand 01.01.2023)
+Vom 19.12.1978 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -106,6 +106,8 @@ beschliesst:
 
 <sup>2</sup> Die bisherigen Bürgerrechte werden durch dasjenige der aus dem Zusammenschluss hervorgehenden Gemeinde ersetzt. Bei Vereinigung einer Ortsbürgergemeinde mit der betreffenden Einwohnergemeinde entfällt das bisherige Ortsbürgerrecht.
 
+<sup>2<sup>bis</sup></sup> Die durch den Zusammenschluss betroffenen Gemeindebürgerinnen und -bürger können innert zwei Jahren nach Inkrafttreten des Zusammenschlusses beim zuständigen Regionalen Zivilstandsamt gegen Gebühr die Anführung ihres bisherigen Gemeindebürgerrechts als Klammerzusatz zum geltenden Gemeindebürgerrecht beantragen. \*
+
 <sup>3</sup> Der Grosse Rat kann über den Zusammenschluss von Einwohnergemeinden sowie von Ortsbürgergemeinden mit Einwohnergemeinden Ausführungsbestimmungen erlassen.
 
 ###### § 8a \* d) Unterstützung
@@ -141,7 +143,9 @@ beschliesst:
 
 <sup>1</sup> Bei der Neuzuteilung von Gemeindegebieten und der Bildung neuer Gemeinden erfolgt eine Verteilung des Vermögens und der Schulden unter besonderer Berücksichtigung der Bedürfnisse und der Steuerkraft der einzelnen Gebiete. Können sich die Gemeinden über die Verteilung nicht einigen, entscheidet das Verwaltungsgericht endgültig.
 
-<sup>2</sup> Die Neueinteilung von Gemeindegebieten und die Bildung neuer Gemeinden bewirkt, dass die betroffenen Gemeindebürger das Bürgerrecht der übernehmenden, beziehungsweise der neuen Gemeinde erhalten. Ihre bisherigen Ortsbürgerrechte bleiben unberührt.
+<sup>2</sup> Die Neueinteilung von Gemeindegebieten und die Bildung neuer Gemeinden bewirkt, dass die betroffenen Gemeindebürgerinnen und -bürger das Bürgerrecht der übernehmenden beziehungsweise der neuen Gemeinde erhalten. Ihre bisherigen Ortsbürgerrechte bleiben unberührt. \*
+
+<sup>3</sup> Die durch Umgemeindung oder Bildung einer neuen Gemeinde betroffenen Gemeindebürgerinnen und -bürger können innert zwei Jahren nach Inkrafttreten der Umgemeindung oder der Bildung einer neuen Gemeinde beim zuständigen Regionalen Zivilstandsamt gegen Gebühr die Anführung ihres bisherigen Gemeindebürgerrechts als Klammerzusatz zum geltenden Gemeindebürgerrecht beantragen. \*
 
 ###### § 12 VI. Namen, Wappen, Siegel
 
@@ -1436,6 +1440,10 @@ beschliesst:
 
 <sup>2</sup> § 8b findet auf Gemeindezusammenschlüsse Anwendung, die am 1. Januar 2012 oder später in Kraft treten. \*
 
+###### § 121 \* VIII. Übergangsbestimmung zur Änderung vom 12. September 2023
+
+<sup>1</sup> Betroffene Gemeindebürgerinnen und -bürger können innert zwei Jahren nach Inkrafttreten der Änderung beim zuständigen Regionalen Zivilstandsamt gegen Gebühr die Anführung ihres bisherigen, durch Gemeindezusammenschluss, Umgemeindung oder Bildung einer neuen Gemeinde ersetzten Gemeindebürgerrechts als Klammerzusatz zum geltenden Gemeindebürgerrecht beantragen, wenn der Gemeindezusammenschluss, die Umgemeindung oder die Bildung einer neuen Gemeinde am 1. Januar 2002 oder später in Kraft getreten ist.
+
 Aarau, den 19. Dezember 1978
 
 Präsident des Grossen Rates
@@ -1723,6 +1731,10 @@ Bd. 10 S. 169
 | 22.03.2022 | 01.01.2023 | § 77a Abs. 2 | geändert | 2022/15-04 |
 | 22.03.2022 | 01.01.2023 | § 77b Abs. 1 | geändert | 2022/15-04 |
 | 22.03.2022 | 01.01.2023 | § 77b Abs. 3 | geändert | 2022/15-04 |
+| 12.09.2023 | 01.07.2024 | § 8 Abs. 2<sup>bis</sup> | eingefügt | 2024/03-03 |
+| 12.09.2023 | 01.07.2024 | § 11 Abs. 2 | geändert | 2024/03-03 |
+| 12.09.2023 | 01.07.2024 | § 11 Abs. 3 | eingefügt | 2024/03-03 |
+| 12.09.2023 | 01.07.2024 | § 121 | eingefügt | 2024/03-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1740,6 +1752,7 @@ Bd. 10 S. 169
 | § 3c | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
 | § 7 Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 7 Abs. 3 | 06.03.2018 | 01.01.2019 | aufgehoben | 2018/7-03 |
+| § 8 Abs. 2<sup>bis</sup> | 12.09.2023 | 01.07.2024 | eingefügt | 2024/03-03 |
 | § 8a | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 300 |
 | § 8a Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
 | § 8a Abs. 1, lit. a) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
@@ -1748,6 +1761,8 @@ Bd. 10 S. 169
 | § 8a Abs. 1, lit. d) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
 | § 8a Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-02 |
 | § 8b | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-03 |
+| § 11 Abs. 2 | 12.09.2023 | 01.07.2024 | geändert | 2024/03-03 |
+| § 11 Abs. 3 | 12.09.2023 | 01.07.2024 | eingefügt | 2024/03-03 |
 | § 13 Abs. 3 | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 14 Abs. 1 | 21.09.2010 | 01.01.2013 | geändert | 2011/3-05 |
 | § 16 Abs. 1, lit. e) | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
@@ -1995,6 +2010,7 @@ Bd. 10 S. 169
 | § 119 | 21.09.2010 | 01.01.2013 | aufgehoben | 2011/3-05 |
 | § 120 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-02 |
 | § 120 Abs. 2 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-03 |
+| § 121 | 12.09.2023 | 01.07.2024 | eingefügt | 2024/03-03 |
 
 [^1]: SR 221.302
 [^2]: SAR 615.100
