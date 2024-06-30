@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "450.11"
 title: "LOI sur la protection du patrimoine naturel et paysager"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224631/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/251765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2023 (Actuelle)
-Document généré le : 01.01.2023
+Entrée en vigueur dès le 01.07.2024 (Actuelle)
+Document généré le : 12.04.2025
 
 LOI
 sur la protection du patrimoine naturel et paysager
@@ -581,7 +581,7 @@ au propriétaire du bien-fonds concerné qui peut le confier à un tiers exploit
 
 Art. 15
 
-Dérogations
+Dérogations 1
 
 1 Les dérogations à l'article 14, alinéa 1 peuvent être octroyées pour la suppression et l'élagage
 
@@ -602,11 +602,21 @@ ou d'impératifs de construction ou d'aménagement.
 
 arbres remarquables qui nécessitent une autorisation du service. L'article 23, alinéa 2 de la présente loi
 est réservé.
-3 La demande de dérogation est mise à l'enquête publique durant trente jours et publiée dans la Feuille
+3 La demande de dérogation est mise à l'enquête publique durant trente jours. Pendant le délai
 
-des avis officiels du Canton de Vaud. Pendant le délai d'enquête, tout intéressé peut déposer une
-opposition écrite et motivée au greffe municipal.
-4 Le règlement précise le contenu de la demande de dérogation.
+d'enquête, tout intéressé peut déposer une opposition écrite et motivée au greffe municipal.
+3bis Le règlement précise le contenu de la demande de dérogation.
+
+3ter La demande de dérogation est publiée dans la Feuille des avis officiels du Canton de Vaud
+
+lorsqu'elle concerne un arbre remarquable ou lorsqu'elle est coordonnée avec une demande de permis
+de construire. Dans les autres cas, elle est affichée au pilier public communal. L'Etat encourage les
+communes à la publier également sur leur propre site internet.
+4 En présence d'un danger imminent et direct qui menace la sécurité des biens ou des personnes et qui
+
+ne peut être écarté autrement, l'autorité compétente peut autoriser, sans mise à l'enquête, l'abattage ou
+l'élagage dès le dépôt de la demande ou dès la connaissance du danger. L'article 16 est applicable pour
+le surplus.
 
 Art. 16
 
@@ -623,6 +633,12 @@ raison impérieuse dûment motivée, et que la compensation en nature est imposs
 aux directives de l'Union Suisse des Services des Parcs et Promenades.
 3 Le produit de la taxe est affecté par la commune au développement du patrimoine arboré.
 
+1
+
+Modifié par la loi du 26.03.2024 entrée en vigueur le 01.07.2024
+
+8
+
 Section III
 Art. 17
 
@@ -637,8 +653,6 @@ d'entretien.
 3 Dans les limites du droit fédéral, le service peut autoriser la suppression ou l'essartage de la
 
 végétation riveraine. Les dispositions de la législation forestière et des eaux sont réservées.
-
-8
 
 4 La demande de suppression est mise à l'enquête publique durant trente jours et publiée dans la
 
@@ -697,6 +711,8 @@ c.
 
 les paysages remarquables d'importance régionale ou locale;
 
+9
+
 d.
 
 les géotopes;
@@ -714,8 +730,6 @@ les corridors à faune.
 3 Les inventaires sont établis dans un délai de 5 ans à compter de l'entrée en vigueur de la présente loi.
 
 Lorsque les circonstances le justifient, ils font l'objet des adaptations nécessaires.
-
-9
 
 Art. 21
 
@@ -785,6 +799,8 @@ sur les arbres remarquables, y compris leur système racinaire.
 
 dispose d'un service spécialisé en la matière.
 
+10
+
 3 Est soumise à autorisation préalable de la commune toute intervention dans un objet inscrit à
 
 l'inventaire communal au sens de l'article 19, alinéa 3 de la présente loi.
@@ -796,8 +812,6 @@ néanmoins être entrepris de sorte à ne pas porter atteinte au patrimoine natu
 5 Les communes informent le service des atteintes aux objets portés aux inventaires.
 
 [B] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage, RS 451
-
-10
 
 Chapitre IV
 
@@ -855,6 +869,8 @@ surplus l'article 48 de la loi du 4 décembre 1985 sur l'aménagement du territo
 (LATC) est applicable par analogie.
 [E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
+11
+
 Art. 25
 
 Procédure de classement
@@ -873,9 +889,6 @@ au greffe municipal.
 
 4 Le département approuve le classement et statue sur les oppositions.
 5 La décision de classement est notifiée aux parties à la procédure.
-
-11
-
 6 Le département publie dans la Feuille des avis officiels la décision de classement dès son entrée en
 
 vigueur.
@@ -919,6 +932,8 @@ régionale.
 
 des buts de protection ou à la mise en œuvre de la présente loi.
 
+12
+
 [F] Loi fédérale du 04.10.1991 sur le droit foncier rural, RS 211.412.11
 
 Section II
@@ -934,8 +949,6 @@ présente loi ou au bénéfice d'une mesure spéciale de protection au sens des 
 2 L'entretien incombe au propriétaire foncier qui peut la confier à un tiers exploitant.
 3 Au besoin, un délai est fixé pour effectuer les mesures d'entretien nécessaires.
 4 Le service définit les principes d'entretien applicables aux différents objets visés par l'alinéa 1.
-
-12
 
 Art. 30
 
@@ -983,6 +996,8 @@ d.
 interdire toute construction, équipement, installation ou intervention dont la réalisation irait à
 l'encontre des objectifs précités.
 
+13
+
 Art. 32
 
 Établissement et adoption du plan
@@ -998,8 +1013,6 @@ collaboration avec le service.
 pouvoir d'examen.
 
 [E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-
-13
 
 Art. 33
 
@@ -1054,6 +1067,8 @@ a.
 
 les objets mentionnés aux articles 19, alinéas 2 et 3, et 20, alinéa 1, lettres a, b, e et f;
 
+14
+
 b.
 
 les prairies extensives et peu intensives constituant des surfaces de promotion de la biodiversité au
@@ -1073,8 +1088,6 @@ pesée complète des intérêts.
 3 Des dérogations peuvent être accordées par le service pour le réensemencement des surfaces
 
 mentionnées à l'alinéa 2, lettres b, c et d, après préavis du service en charge de l'agriculture
-
-14
 
 4 La navigation d'aéronefs civils sans occupants est en principe interdite au-dessus des objets portés
 
@@ -1127,6 +1140,8 @@ des
 
 sélectives possibles. Le service responsable édicte des directives techniques spécifiques aux espèces
 concernées.
+15
+
 5 Les communes prennent des mesures de lutte si celles-ci n'incombent pas au propriétaire et assurent
 
 la mise en place d'infrastructures en vue de leur élimination.
@@ -1142,8 +1157,6 @@ Principes
 admissible que dans les limites du droit fédéral et cantonal, en particulier de l'article 18 LPN[B].
 
 2 S'il subsiste une atteinte, l'objet doit être reconstitué ou, à défaut, remplacé de manière adéquate.
-
-15
 
 [B] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage, RS 451
 
@@ -1194,6 +1207,8 @@ Remise en état
 
 chaque fois que l'occasion se présente.
 
+16
+
 2 S'agissant des marais et sites marécageux d'importance nationale, le service désigne les
 
 installations, bâtiments et les modifications de la configuration de terrain réalisées après le 1er juin
@@ -1211,9 +1226,6 @@ Compensation écologique
 forme de bosquets champêtres, de haies, d'arbres, de rives boisées ou de tout autre type de végétation
 naturelle adaptée à la station dans les régions où l'exploitation du sol est intensive à l'intérieur ou à
 l'extérieur des localités. Les besoins de l'agriculture sont pris en compte.
-
-16
-
 2 La compensation écologique sur les surfaces agricoles complète les mesures prises en vue de
 
 l'obtention des paiements directs et des contributions écologiques prévus par la législation sur
@@ -1261,6 +1273,8 @@ coordination avec les mesures et les instruments relatifs à la protection du pa
 
 soient également prises dans les sites d'activités stratégiques de développement.
 
+17
+
 Art. 45
 
 Nature temporaire
@@ -1284,9 +1298,6 @@ Infrastructure écologique
 
 aires de mise en réseau. Il pourvoit à la protection et l'entretien de cette infrastructure écologique.
 2 Les objets portés aux inventaires participent à la création de l'infrastructure écologique.
-
-17
-
 3 Le service identifie les obstacles au déplacement des espèces et les lacunes de l'infrastructure
 
 écologique. Il met en évidence les installations à assainir, les liaisons à maintenir, à restaurer ou à
@@ -1332,6 +1343,8 @@ Monitorage de la biodiversité et du paysage et contrôle des effets
 
 protection.
 
+18
+
 3 Le service met également en place un contrôle de l'effet des mesures mises en oeuvre.
 4 Le monitorage et le contrôle des effets s'appuient autant que possible sur les programmes de
 
@@ -1352,8 +1365,6 @@ réseau.
 2 La réalisation des mesures de reconstitution et de remplacement imposées par les décisions
 
 cantonales ou communales fait l'objet d'un suivi par l'autorité qui les a ordonnées.
-
-18
 
 Chapitre IX
 Art. 51
@@ -1413,6 +1424,8 @@ activités respectives.
 
 actions concrètes de valorisation du patrimoine naturel et paysager sur les sites d'enseignement.
 
+19
+
 Chapitre X
 
 Subventions
@@ -1434,11 +1447,9 @@ la présente loi.
 protection visée, prennent des mesures allant au-delà des exigences légales ou assurent une
 prestation sans avantage lucratif correspondant aient droit à une juste indemnité.
 
-19
-
 3 La gestion et le suivi des subventions sont assurés conformément aux dispositions de la législation
 
-sur les subventions[L][M].
+sur les subventions[L] [M].
 
 [L] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 [M] Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions (
@@ -1493,6 +1504,8 @@ g.
 
 la mise en réseau des milieux et des espèces;
 
+20
+
 h.
 
 l'entretien des arbres remarquables;
@@ -1518,8 +1531,6 @@ Modalités et bases de calcul des subventions
 1 La subvention est versée selon un régime forfaitaire ou en pourcentage des coûts effectifs qui prend
 
 en compte notamment l'importance nationale, respectivement régionale ou locale de l'objet.
-
-20
 
 2 Les bases et les modalités de calcul des subventions sont fixées dans un règlement d'application.
 
@@ -1573,6 +1584,8 @@ des libéralités et autres prestations.
 
 2 Des dispositions d'application de la présente loi précisent les modalités d'utilisation du fonds.
 
+21
+
 Chapitre XI
 
 Contrôle de la mise en oeuvre
@@ -1597,14 +1610,12 @@ Surveillance du canton
 
 agents de la police faune-nature.
 
-2 Ces agents sont soumis à la législation sur le personnel de l'Etat de Vaud[O][P].
+2 Ces agents sont soumis à la législation sur le personnel de l'Etat de Vaud[O] [P].
 3 Ils sont dotés de compétences de police et peuvent délivrer des amendes d'ordre de droit fédéral et de
 
 droit cantonal. Pour le surplus, les articles 68 à 74 et 76 LFaune[Q] leur sont applicables par analogie.
-
-21
-
 [O] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+
 [P] Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud
 
 (BLV 172.31.1)
@@ -1640,6 +1651,8 @@ Qualité de partie du canton
 
 fédérale ou cantonale relative à la protection du patrimoine naturel ou paysager.
 
+22
+
 Art. 64
 
 Amendes d'ordre
@@ -1666,9 +1679,6 @@ Principe
 2 L'autorité publie ses décisions dans la Feuille des avis officiels du canton de Vaud. Elle les notifie au
 
 surplus aux communes concernées et aux organisations visées à l'article 66 alinéa 2 de la présente loi.
-
-22
-
 [T] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 66
@@ -1704,6 +1714,8 @@ comme partie dans la suite de la procédure que si une modification de la décis
 
 lorsqu'il s'agit d'assurer la protection du patrimoine naturel et paysager.
 
+23
+
 Titre III
 Art. 67
 
@@ -1734,8 +1746,6 @@ service indiquant le nom du débiteur, les immeubles grevés et la durée de l'h
 créance.
 
 [U] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-23
 
 Art. 69
 
@@ -1781,6 +1791,8 @@ La conception cantonale du paysage.
 
 [V] Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
 
+24
+
 Art. 70
 
 Émoluments
@@ -1815,8 +1827,6 @@ subsistent également.
 porter atteinte à un biotope digne de protection au sens de l'article 14, alinéa 3 de l'ordonnance fédérale
 du 16 janvier 1991 sur la protection de la nature et du paysage[C] (OPN) ou à une espèce protégée au
 sens de l'article 20 OPN est soumise à une autorisation spéciale du service.
-24
-
 5 Jusqu'à l'adoption de l'inventaire des arbres remarquables, les règlements communaux de protection
 
 des arbres s'appliquent, à l'exception des dispositions traitant de la compensation. Lorsqu'une taxe est
