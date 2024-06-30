@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Kernenergieverordnung vom 10. Dezember 2004 (KEV)"
 short: "KEV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2005-68-20240101-de-xml-5.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2005-68-20240701-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Kernenergieverordnung
 
 (KEV)
 
-vom 10. Dezember 2004 (Stand am 1. Januar 2024)
+vom 10. Dezember 2004 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -166,7 +166,12 @@ Ein geologisches Tiefenlager ist so auszulegen, dass:
 - c. Vorkehrungen zur Erleichterung von Überwachung und Reparaturen des Lagers oder zur Rückholung der Abfälle die passiven Sicherheitsbarrieren nach dem Verschluss des Lagers nicht beeinträchtigen;
 - d. das Lager innert einiger Jahre verschlossen werden kann.
 
-<sup>3</sup> Das ENSI wird beauftragt, spezifische Auslegungsgrundsätze für geologische Tiefenlager in Richtlinien zu regeln.[^11]
+<sup>3</sup>
+
+Das ENSI wird beauftragt, in Richtlinien zu regeln:
+
+- a. spezifische Auslegungsgrundsätze für geologische Tiefenlager;
+- b. die Anforderungen an den Nachweis der Langzeitsicherheit von geologischen Tiefenlagern.[^11]
 
 ###### Art. 12 Grundsätze für die Auslegung anderer Kernanlagen
 
@@ -591,7 +596,7 @@ Er hat dem ENSI die folgenden Ereignisse und Befunde zu melden:
 
 Der Inhaber einer Betriebsbewilligung hat dem ENSI insbesondere folgende Tätigkeiten vor deren Ausführung zu melden:
 
-- a. bauliche und anlagentechnische Änderungen oder Neueinrichtungen, für die eine Freigabe des ENSI beantragt wird;
+- a.[^49] …
 - b. Durchführung von sicherungsrelevanten Übungen mit militärischen, kantonalen oder kommunalen Stellen;
 - c. ausserordentliche sicherungsrelevante Tätigkeiten.
 
@@ -638,7 +643,7 @@ Als nicht wesentlich von einer Bewilligung abweichende freigabepflichtige Änder
 
 <sup>4</sup> Für Änderungen an Technischen Spezifikationen hat er zudem darzulegen, nach welcher Methode und welchen technischen Kriterien er die Auswirkungen der Änderungen auf die Sicherheit der Anlage beurteilt.
 
-<sup>5</sup> Das ENSI wird beauftragt, Art, Inhalt, Darstellung und Anzahl der Gesuchsunterlagen in Richtlinien zu regeln.[^49]
+<sup>5</sup> Das ENSI wird beauftragt, Art, Inhalt, Darstellung und Anzahl der Gesuchsunterlagen in Richtlinien zu regeln.[^50]
 
 ###### Art. 41 Dokumentation
 
@@ -648,9 +653,9 @@ Als nicht wesentlich von einer Bewilligung abweichende freigabepflichtige Änder
 
 <sup>3</sup> Er hat die Dokumentation bis zum Abschluss der Stilllegung bzw. bis zum Verschluss oder bis nach Ablauf der Überwachungsfrist sicher aufzubewahren.
 
-<sup>4</sup> Nach Abschluss der Stilllegung hat er die Dokumentation dem ENSI zu übergeben, nach dem Verschluss oder nach Ablauf der Überwachungsfrist dem Departement.[^50]
+<sup>4</sup> Nach Abschluss der Stilllegung hat er die Dokumentation dem ENSI zu übergeben, nach dem Verschluss oder nach Ablauf der Überwachungsfrist dem Departement.[^51]
 
-<sup>5</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an die Dokumentation und deren Aufbewahrung in Richtlinien zu regeln.[^51]
+<sup>5</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an die Dokumentation und deren Aufbewahrung in Richtlinien zu regeln.[^52]
 
 ###### Art. 42 Nachführen des Plans oder Projekts für Stilllegung und Verschluss
 
@@ -670,7 +675,7 @@ Eine Nachführung ist zudem erforderlich, wenn:
 
 <sup>2</sup> Er darf den Betrieb mit einer Reaktorleistung von mehr als 5 Prozent erst wieder aufnehmen, wenn er die erforderlichen Massnahmen getroffen hat.
 
-###### Art. 44[^52] Kriterien für die vorläufige Ausserbetriebnahme und Nachrüstung von Kernkraftwerken
+###### Art. 44[^53] Kriterien für die vorläufige Ausserbetriebnahme und Nachrüstung von Kernkraftwerken
 
 <sup>1</sup>
 
@@ -715,14 +720,14 @@ Die Stilllegungsverfügung legt insbesondere fest:
 
 Die Stilllegungsverfügung regelt die Freigabepflicht insbesondere für folgende Tätigkeiten:
 
-- a.[^53] das Vorgehen zur Freimessung der anfallenden Materialien;
+- a.[^54] das Vorgehen zur Freimessung der anfallenden Materialien;
 - b. die Konditionierung der anfallenden radioaktiven Abfälle;
-- c.[^54] den Abbruch von Gebäuden nach deren Dekontamination und Freimessung;
+- c.[^55] den Abbruch von Gebäuden nach deren Dekontamination und Freimessung;
 - d. die nichtnukleare Weiternutzung von Anlageteilen vor Abschluss der Stilllegung;
 - e. die Aufhebung von Sicherungsmassnahmen;
 - f. bei der Stilllegung von Kernkraftwerken zudem die Demontage des Reaktordruckbehälters und der ihn umgebenden Gebäudeteile.
 
-###### Art. 48[^55] Berichterstattung über die Stilllegung
+###### Art. 48[^56] Berichterstattung über die Stilllegung
 
 Der Stilllegungspflichtige hat dem ENSI einen jährlichen Bericht über den Stand der Arbeiten und einen Abschlussbericht einzureichen.
 
@@ -753,11 +758,15 @@ Radioaktive Abfälle sind im Hinblick auf die Entsorgung in folgende Kategorien 
 - b. alphatoxische Abfälle: Abfälle, deren Gehalt an Alphastrahlern den Wert von 20 000 Becquerel/g konditionierter Abfall übersteigt;
 - c. schwach- und mittelaktive Abfälle: alle anderen radioaktiven Abfälle.
 
-###### Art. 51a[^56] Ausnahmen von der Entsorgungspflicht
+###### Art. 51a[^57] Stoffliche Zusammensetzung der radioaktiven Abfälle
+
+Radioaktive Abfälle dürfen chemisch-toxische und chemisch-reaktive Stoffe enthalten, sofern dies mit der sicheren Entsorgung vereinbar ist.
+
+###### Art. 51a<sup>bis</sup>[^58] Ausnahmen von der Entsorgungspflicht
 
 Nicht unter die Entsorgungspflicht nach Artikel 31 KEG fallen:
 
-- a. radioaktive Abfälle geringer Aktivität, die nach den Artikeln 111–116 StSV[^57] an die Umwelt abgegeben werden;
+- a. radioaktive Abfälle geringer Aktivität, die nach den Artikeln 111–116 StSV[^59] an die Umwelt abgegeben werden;
 - b. radioaktive Abfälle, die einer Abklinglagerung nach Artikel 117 StSV zugeführt werden.
 
 ###### Art. 52 Entsorgungsprogramm
@@ -780,17 +789,17 @@ Die Entsorgungspflichtigen haben im Entsorgungsprogramm Angaben zu machen über:
 
 <sup>2</sup> Die Entsorgungspflichtigen haben das Programm alle fünf Jahre anzupassen.
 
-<sup>3</sup> Zuständig für die Überprüfung und für die Überwachung der Einhaltung des Programms sind das ENSI und das Bundesamt.[^58]
+<sup>3</sup> Zuständig für die Überprüfung und für die Überwachung der Einhaltung des Programms sind das ENSI und das Bundesamt.[^60]
 
 ## 2. Abschnitt: Freimessung und Konditionierung
 
 ###### Art. 53 Freimessung von Materialien
 
-<sup>1</sup> Wer Materialien aus kontrollierten Zonen einer Kernanlage entfernen will, muss eine qualitätsgesicherte Freimessung durchführen und diese dokumentieren.[^59]
+<sup>1</sup> Wer Materialien aus kontrollierten Zonen einer Kernanlage entfernen will, muss eine qualitätsgesicherte Freimessung durchführen und diese dokumentieren.[^61]
 
-<sup>2</sup> Materialmengen von mehr als 1000 kg oder mehr als 1 m<sup>3</sup> sind dem ENSI mindestens zehn Tage vor dem vorgesehenen Abtransport aus der Kernanlage zu melden. Die entsprechenden Nachweise sind der Meldung beizulegen.[^60]
+<sup>2</sup> Materialmengen von mehr als 1000 kg oder mehr als 1 m<sup>3</sup> sind dem ENSI mindestens zehn Tage vor dem vorgesehenen Abtransport aus der Kernanlage zu melden. Die entsprechenden Nachweise sind der Meldung beizulegen.[^62]
 
-<sup>3</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an die Freimessung und die Meldepflicht in Richtlinien zu regeln.[^61]
+<sup>3</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an die Freimessung und die Meldepflicht in Richtlinien zu regeln.[^63]
 
 ###### Art. 54 Konditionierung
 
@@ -800,7 +809,7 @@ Die Entsorgungspflichtigen haben im Entsorgungsprogramm Angaben zu machen über:
 
 <sup>3</sup> Jedes Abfallgebinde ist zu kennzeichnen und mit einer Dokumentation zu versehen, die die Herstellung, Zusammensetzung und Eigenschaften des Abfallgebindes umschreibt. Die Dokumentation ist aufzubewahren und der Unternehmung zu übergeben, welche die weiteren Entsorgungsschritte durchführt.
 
-<sup>4</sup> Zur Herstellung eines konditionierten Abfallgebindes ist beim ENSI ein Gesuch um Typen- oder Einzelgenehmigung einzureichen.[^62]
+<sup>4</sup> Zur Herstellung eines konditionierten Abfallgebindes ist beim ENSI ein Gesuch um Typen- oder Einzelgenehmigung einzureichen.[^64]
 
 <sup>5</sup>
 
@@ -811,7 +820,7 @@ Dem Gesuch sind alle zur Beurteilung erforderlichen Unterlagen beizulegen, die i
 - c. die Qualitätssicherung;
 - d. die Dokumentation.
 
-<sup>6</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an die Konditionierung und an die Gesuchsunterlagen in Richtlinien zu regeln.[^63]
+<sup>6</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an die Konditionierung und an die Gesuchsunterlagen in Richtlinien zu regeln.[^65]
 
 ## 3. Abschnitt: Umgang mit radioaktiven Abfällen
 
@@ -824,9 +833,9 @@ Das Bundesamt ist zuständig für die Erteilung:
 - a. von Bewilligungen für den Umgang mit radioaktiven Abfällen;
 - b. der Zustimmung zur Vereinbarung über die Rücknahme von radioaktiven Abfällen nach Artikel 34 Absatz 3 Buchstabe d und Absatz 4 KEG.
 
-<sup>2</sup> Die besondere Zuständigkeit von Artikel 11 Absatz 2 Buchstabe f StSV[^64] bleibt vorbehalten.[^65]
+<sup>2</sup> Die besondere Zuständigkeit von Artikel 11 Absatz 2 Buchstabe f StSV[^66] bleibt vorbehalten.[^67]
 
-<sup>3</sup> Das Departement ist zuständig für den Abschluss der völkerrechtlichen Vereinbarung nach Artikel 34 Absatz 3 Buchstabe a KEG bei der Ausfuhr von schwach- und mittelaktiven Abfällen zur Konditionierung.[^66]
+<sup>3</sup> Das Departement ist zuständig für den Abschluss der völkerrechtlichen Vereinbarung nach Artikel 34 Absatz 3 Buchstabe a KEG bei der Ausfuhr von schwach- und mittelaktiven Abfällen zur Konditionierung.[^68]
 
 ###### Art. 56 Gesuch und Gesuchsunterlagen
 
@@ -1009,7 +1018,7 @@ Die Dokumentation muss enthalten:
 
 # 6. Kapitel: Verfahren, Information und Förderung
 
-###### Art. 73[^67] Stellungnahmen des ENSI
+###### Art. 73[^69] Stellungnahmen des ENSI
 
 Das ENSI nimmt Stellung zu eingereichten Gesuchen um Erteilung von Bewilligungen und Genehmigung von Projekten nach den Artikeln 49–63 KEG.
 
@@ -1029,13 +1038,13 @@ Nicht publiziert und nicht öffentlich aufgelegt werden:
 - a. der Antrag auf Freigabe nach Artikel 26, 29, 40 und 47 dieser Verordnung sowie nach Artikel 36 Absatz 1 Buchstabe b KEG;
 - b. das Gesuch um Typen- oder Einzelgenehmigung nach Artikel 54 Absatz 4.
 
-<sup>2</sup> Das ENSI unterbreitet den Antrag oder das Gesuch gegebenenfalls den Fachstellendes Bundes zur Stellungnahme. Es setzt dafür eine angemessene Frist.[^68]
+<sup>2</sup> Das ENSI unterbreitet den Antrag oder das Gesuch gegebenenfalls den Fachstellendes Bundes zur Stellungnahme. Es setzt dafür eine angemessene Frist.[^70]
 
 <sup>3</sup> Voraussetzung für eine Freigabe ist, dass die Voraussetzungen der einer Freigabe zu Grunde liegenden Bewilligung oder Verfügung nach wie vor eingehalten werden und die in der Bewilligung oder Verfügung enthaltenen Auflagen berücksichtigt sind.
 
-<sup>4</sup> …[^69]
+<sup>4</sup> …[^71]
 
-###### Art. 76[^70] Pflicht zur Information über besondere Ereignisse und Befunde <br>in Bezug auf die nukleare Sicherheit
+###### Art. 76[^72] Pflicht zur Information über besondere Ereignisse und Befunde <br>in Bezug auf die nukleare Sicherheit
 
 <sup>1</sup>
 
@@ -1050,7 +1059,7 @@ Das ENSI informiert die Öffentlichkeit unverzüglich über besondere Ereignisse
 
 <sup>1</sup> Die Aufsichtsbehörden unterstützen im Rahmen der bewilligten Kredite Projekte der angewandten Forschung, Lehre und Ausbildung von Fachleuten in den Bereichen der Sicherheit und der Sicherung der Kernanlagen sowie der nuklearen Entsorgung.
 
-<sup>2</sup> Die Unterstützung erfolgt in Form von Finanzhilfen oder der Mitwirkung von Mitarbeitenden des Bundesamtes oder des ENSI.[^71]
+<sup>2</sup> Die Unterstützung erfolgt in Form von Finanzhilfen oder der Mitwirkung von Mitarbeitenden des Bundesamtes oder des ENSI.[^73]
 
 # 7. Kapitel: Straf- und Schlussbestimmungen
 
@@ -1066,10 +1075,10 @@ Das Departement kann die Anhänge 2 und 6 nach Massgabe von Beschlüssen der von
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 11. Juli 1979[^72] über das Rahmenbewilligungsverfahren für Atomanlagen mit Standortbewilligung;
-- 2. Verordnung vom 27. November 1989[^73] über vorbereitende Handlungen;
-- 3. Atomverordnung vom 18. Januar 1984[^74];
-- 4. Verordnung vom 14. März 1983[^75] betreffend die Aufsicht über Kernanlagen.
+- 1. Verordnung vom 11. Juli 1979[^74] über das Rahmenbewilligungsverfahren für Atomanlagen mit Standortbewilligung;
+- 2. Verordnung vom 27. November 1989[^75] über vorbereitende Handlungen;
+- 3. Atomverordnung vom 18. Januar 1984[^76];
+- 4. Verordnung vom 14. März 1983[^77] betreffend die Aufsicht über Kernanlagen.
 
 ###### Art. 81 Änderung bisherigen Rechts
 
@@ -1079,7 +1088,7 @@ Die Änderung bisherigen Rechts ist im Anhang 7 geregelt.
 
 Bei der Festlegung des Umfangs von Nachrüstungen in Kernanlagen, die vor Inkrafttreten des KEG in Betrieb genommen wurden, sind die Anforderungen und Grundsätze nach den Artikeln 7–12 nach Massgabe von Artikel 22 Absatz 2 Buchstabe g KEG zu erfüllen.
 
-###### Art. 82a[^76] Übergangsbestimmung zur Änderung vom 26. April 2017
+###### Art. 82a[^78] Übergangsbestimmung zur Änderung vom 26. April 2017
 
 Das ENSI kann die Frist zur Eingabe der PSÜ mit Sicherheitsnachweis für den Langzeitbetrieb im Sinne von Artikel 34 Absatz 4 in Verbindung mit Artikel 34 Absatz 3 auf Gesuch hin bis maximal Ende 2019 erstrecken.
 
@@ -1097,7 +1106,7 @@ In dieser Verordnung bedeuten:
 
 - a. *Befund*: Feststellung eines Zustandes von Anlageteilen, der die Sicherheit beeinträchtigen kann und nicht zu einem Ereignis geführt hat;
 - b. *Ereignis*: fehlerhafter Ablauf im Betrieb einer Anlage oder bei Transporten, der die Sicherheit beeinträchtigen kann;
-- c. *Freimessung:* Nachweis der Befreiung von der Bewilligungspflicht und der Aufsicht nach Artikel 106 StSV[^77];
+- c. *Freimessung:* Nachweis der Befreiung von der Bewilligungspflicht und der Aufsicht nach Artikel 106 StSV[^79];
 - d. *Instandhaltung:* alle Massnahmen zur Bewahrung und Wiederherstellung des Sollzustandes sowie zur Feststellung und Beurteilung des Istzustandes von Ausrüstungen und Systemen;
 - e. *Kernkühlung:*Abfuhr der Wärmeenergie des Reaktorkerns durch die Kühlsysteme, so dass die Auslegungstemperatur aller Kernbestandteile nicht überschritten wird;
 - f. *Kernschadenshäufigkeit*: die mittels der Probabilistischen Sicherheitsanalyse (PSA) ermittelte Häufigkeit pro Jahr einer störfallbedingten Beschädigung des Reaktorkerns;
@@ -1140,7 +1149,7 @@ Der Widerstandswert einer Sicherungsschranke muss grundsätzlich aufrechterhalte
 |---|---|---|---|---|
 |  |  | I | II | III |
 | 1. Plutonium <sup>a</sup> Plutonium Plutonium<sup>a</sup> | unbestrahlt <sup>b</sup> | 2 kg oder mehr | weniger als 2 kg, jedoch mehr als 500 g | 500 g oder weniger, jedoch mehr als 15 g |
-| 2. Uran‑235 | unbestrahlt <sup>b</sup> |  |  |  |
+| 2. Uran‑235 | unbestrahlt<sup>b</sup> |  |  |  |
 | [tab] | – Uran angereichert auf 20 % 235U oder mehr | 5 kg oder mehr | weniger als 5 kg, jedoch mehr als 1 kg | 1 kg oder weniger,<br>jedoch mehr als 15 g |
 | [tab] | – Uran angereichert auf mindestens 10 % 235U, jedoch weniger als 20 % 235U | – | 10 kg oder mehr | weniger als 10 kg, jedoch mehr als 1 kg |
 | [tab] | – Uran angereichert über den natürlichen Gehalt, jedoch weniger als 10 % 235U | [tab]– | [tab]– | [tab]10 kg oder mehr |
@@ -1217,33 +1226,21 @@ Für Gesuche zur Erteilung von Bewilligungen und Freigaben für Kernanlagen müs
 
 Ziffer 2 enthält die wichtigsten Unterlagen.
 
-## Legende für Tabelle in Ziffer 1:
+Legende für Tabelle in Ziffer 1:
 
-G Gesamtanlage
-
-R Reaktortechnik
-
-B Bautechnik
-
-S Systemtechnik
-
-M Maschinentechnik
-
-E Elektro- und Leittechnik
-
-U Strahlenschutz, Abfälle und Notfallschutz
-
-D Sicherung
-
-P Betriebsorganisation und Personal
-
-SA Systeme der Sicherheitsklassen 1, 2, 3 und 1E
-
-SB Systeme der Sicherheitsklasse 4 und sicherheitsbezogene 0E-Systeme
-
-MA mechanische Ausrüstungen mit Einfluss auf die 1. Baufreigabe, z. B. Reaktordruckbehälter, Sicherheitsbehälter aus Stahl, Primärkreisleitungen, Dampferzeuger, Druckhalter, Hauptkühlmittelpumpen
-
-MB übrige mechanische Ausrüstungen der Sicherheitsklassen 1–4
+- G Gesamtanlage
+- R Reaktortechnik
+- B Bautechnik
+- S Systemtechnik
+- M Maschinentechnik
+- E Elektro- und Leittechnik
+- U Strahlenschutz, Abfälle und Notfallschutz
+- D Sicherung
+- P Betriebsorganisation und Personal
+- SA Systeme der Sicherheitsklassen 1, 2, 3 und 1E
+- SB Systeme der Sicherheitsklasse 4 und sicherheitsbezogene 0E-Systeme
+- MA mechanische Ausrüstungen mit Einfluss auf die 1. Baufreigabe, z. B. Reaktordruckbehälter, Sicherheitsbehälter aus Stahl, Primärkreisleitungen, Dampferzeuger, Druckhalter, Hauptkühlmittelpumpen
+- MB übrige mechanische Ausrüstungen der Sicherheitsklassen 1–4
 
 ## 1. Unterlagen nach Art des Gesuchs und nach Fachgebieten
 
@@ -1426,7 +1423,7 @@ Anhang 7
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^78]
+…[^80]
 
 [^1]: SR 732.1
 [^2]: Fassung gemäss Anhang 6 Ziff. II 2 der Safeguardsverordnung vom 21. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1703).
@@ -1438,7 +1435,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^8]: Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
 [^9]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
 [^10]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^11]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^11]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 280).
 [^12]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^13]: Eingefügt durch Anhang 8 Ziff. 1 der Güterkontrollverordnung vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2195).
 [^14]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7107).
@@ -1476,33 +1473,35 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^46]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^47]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^48]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^49]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^49]: Aufgehoben durch Ziff. I der V vom 31. Mai 2024, mit Wirkung seit 1. Juli 2024 (AS 2024 280).
 [^50]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^51]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^52]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^52]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^53]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
 [^54]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
-[^55]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^56]: Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
-[^57]: SR 814.501
-[^58]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^59]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^55]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^56]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^57]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 280).
+[^58]: Ursprünglich: Art. 51a. Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^59]: SR 814.501
 [^60]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^61]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^61]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
 [^62]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^63]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^64]: SR 814.501
-[^65]: Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
-[^66]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 765).
-[^67]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^68]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^69]: Aufgehoben durch Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, mit Wirkung seit 1. Jan. 2009 (AS 2008 5747).
+[^64]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^65]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^66]: SR 814.501
+[^67]: Eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^68]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 765).
+[^69]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^70]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^71]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-[^72]: [AS 1979 972]
-[^73]: [AS 1989 2476]
-[^74]: [AS 1984 209; 1987 546, 1484; 1991 1450; 1993 901 Anhang Ziff. 10; 1994 140; 1995 4959; 1996 2243 Ziff. I 65; 1997 2128; 2002 349 Art. 29]
-[^75]: [AS 1983 283]
-[^76]: Eingefügt durch Ziff. I der V vom 26. April 2017, in Kraft seit 1. Juni 2017 (AS 2017 2829).
-[^77]: SR 814.501
-[^78]: Die Änderungen können unter AS 2005 601 konsultiert werden.
+[^71]: Aufgehoben durch Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, mit Wirkung seit 1. Jan. 2009 (AS 2008 5747).
+[^72]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^73]: Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^74]: [AS 1979 972]
+[^75]: [AS 1989 2476]
+[^76]: [AS 1984 209; 1987 546, 1484; 1991 1450; 1993 901 Anhang Ziff. 10; 1994 140; 1995 4959; 1996 2243 Ziff. I 65; 1997 2128; 2002 349 Art. 29]
+[^77]: [AS 1983 283]
+[^78]: Eingefügt durch Ziff. I der V vom 26. April 2017, in Kraft seit 1. Juni 2017 (AS 2017 2829).
+[^79]: SR 814.501
+[^80]: Die Änderungen können unter AS 2005 601 konsultiert werden.

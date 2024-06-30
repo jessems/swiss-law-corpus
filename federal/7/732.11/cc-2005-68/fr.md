@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu)"
 short: "OENu"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-68-20240101-fr-xml-5.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-68-20240701-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’énergie nucléaire
 
 (OENu)
 
-du 10 décembre 2004 (État le 1<sup>er</sup> janvier 2024)
+du 10 décembre 2004 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -166,7 +166,12 @@ Un dépôt en couches géologiques profondes doit être conçu de manière:
 - c. que les dispositions prises pour faciliter la surveillance et la réparation du dépôt ou pour récupérer les déchets ne portent pas atteinte aux barrières de sécurité passive après la fermeture du dépôt;
 - d. que le dépôt puisse être fermé en l’espace de quelques années.
 
-<sup>3</sup> L’IFSN est chargée de régler dans des directives les principes de la conception du dimensionnement qui sont spécifiques aux dépôts en couches géologiques profondes.[^11]
+<sup>3</sup>
+
+L’IFSN est chargée de régler dans des directives:
+
+- a. les principes de la conception du dimensionnement qui sont spécifiques aux dépôts en couches géologiques profondes;
+- b. les exigences applicables au justificatif de la sécurité à long terme des dépôts en couches géologiques profondes.[^11]
 
 ###### Art. 12 Principes régissant la conception des autres installations nucléaires
 
@@ -591,7 +596,7 @@ Il doit annoncer à l’IFSN les événements et les constats suivants:
 
 Le détenteur d’une autorisation d’exploiter doit notifier à l’IFSN avant de les exécuter en particulier les activités suivantes:
 
-- a. toute modification des bâtiments ou de l’installation ou toute nouvelle construction pour lesquelles un permis d’exécution est demandé à l’IFSN;
+- a.[^49] …
 - b. tout exercice impliquant des organes militaires, cantonaux ou communaux;
 - c. toute activité extraordinaire concernant la sûreté.
 
@@ -638,7 +643,7 @@ Sont généralement considérées comme des modifications ne s’écartant pas d
 
 <sup>4</sup> S’il demande une modification des spécifications techniques, le requérant doit en outre exposer la méthode et les critères techniques auxquels il s’est référé pour évaluer les effets que cette modification aura sur la sécurité de l’installation.
 
-<sup>5</sup> L’IFSN est chargée de régler dans des directives le genre, la teneur, la présentation et le nombre des pièces à fournir.[^49]
+<sup>5</sup> L’IFSN est chargée de régler dans des directives le genre, la teneur, la présentation et le nombre des pièces à fournir.[^50]
 
 ###### Art. 41 Documents
 
@@ -648,9 +653,9 @@ Sont généralement considérées comme des modifications ne s’écartant pas d
 
 <sup>3</sup> Il doit conserver les documents en lieu sûr jusqu’à l’issue de la désaffectation, jusqu’à la fermeture ou jusqu’au terme de la période de surveillance.
 
-<sup>4</sup> Une fois la désaffectation achevée, il doit remettre les documents à l’IFSN; après la fermeture ou au terme de la période de surveillance, il doit les remettre au département.[^50]
+<sup>4</sup> Une fois la désaffectation achevée, il doit remettre les documents à l’IFSN; après la fermeture ou au terme de la période de surveillance, il doit les remettre au département.[^51]
 
-<sup>5</sup> L’IFSN est chargée de régler dans des directives le détail des exigences concernant les documents et leur conservation.[^51]
+<sup>5</sup> L’IFSN est chargée de régler dans des directives le détail des exigences concernant les documents et leur conservation.[^52]
 
 ###### Art. 42 Mise à jour du plan de désaffectation ou du projet de fermeture
 
@@ -670,7 +675,7 @@ Une mise à jour est en outre nécessaire:
 
 <sup>2</sup> Il n’est autorisé à la faire remarcher à une puissance du réacteur supérieure à 5 % qu’après avoir pris les mesures nécessaires.
 
-###### Art. 44[^52] Critères de la mise hors service provisoire et du rééquipement d’une centrale nucléaire
+###### Art. 44[^53] Critères de la mise hors service provisoire et du rééquipement d’une centrale nucléaire
 
 <sup>1</sup>
 
@@ -713,16 +718,16 @@ La décision fixe en particulier:
 
 ###### Art. 47 Permis d’exécution
 
-La décision de désaffectation règle l’obligation d’obtenir un permis d’exécution notamment pour chacune des activités suivantes:[^53]
+La décision de désaffectation règle l’obligation d’obtenir un permis d’exécution notamment pour chacune des activités suivantes:[^54]
 
 - a. le procédé utilisé pour le mesurage de libération des matières;
 - b. le conditionnement des déchets radioactifs;
-- c.[^54] la démolition des bâtiments après leur décontamination et le mesurage de libération des matières;
+- c.[^55] la démolition des bâtiments après leur décontamination et le mesurage de libération des matières;
 - d. la réutilisation non-nucléaire de certaines parties de l’installation avant la fin de la désaffectation;
 - e. la levée des mesures de sûreté;
 - f. de plus, lors de la désaffectation d’une centrale nucléaire, le démontage de la cuve de pression du réacteur et des parties du bâtiment qui l’entourent.
 
-###### Art. 48[^55] Rapports sur la désaffectation
+###### Art. 48[^56] Rapports sur la désaffectation
 
 Quiconque est chargé de désaffecter une installation nucléaire doit présenter à l’IFSN un rapport annuel sur l’état d’avancement des travaux et un rapport final.
 
@@ -753,11 +758,15 @@ En vue de leur évacuation, les déchets radioactifs doivent être classés dans
 - b. déchets alphatoxiques: déchets dont la teneur en émetteurs alpha dépasse la valeur de 20 000 becquerel/g de déchet conditionné;
 - c. déchets de faible ou de moyenne activité: tous les autres déchets radioactifs.
 
-###### Art. 51a[^56] Exception à l’obligation d’évacuation
+###### Art. 51a[^57] Composition chimique des déchets radioactifs
+
+Les déchets radioactifs peuvent contenir des substances chimiques toxiques ou chimiques réactives dans la mesure où cela est compatible avec la sécurité de l’évacuation.
+
+###### Art. 51a<sup>bis</sup>[^58] Exception à l’obligation d’évacuation
 
 L’obligation d’évacuation prévue à l’art. 31 LENu ne s’applique pas:
 
-- a. aux déchets radioactifs de faible activité qui sont rejetés dans l’environnement conformément aux art. 111 à 116 ORaP[^57];
+- a. aux déchets radioactifs de faible activité qui sont rejetés dans l’environnement conformément aux art. 111 à 116 ORaP[^59];
 - b. aux déchets radioactifs destinés au stockage pour décroissance conformément à l’art. 117 ORaP.
 
 ###### Art. 52 Programme de gestion des déchets
@@ -780,17 +789,17 @@ Les responsables de l’évacuation des déchets doivent fournir dans leur progr
 
 <sup>2</sup> Les responsables de l’évacuation des déchets doivent adapter leur programme de gestion des déchets tous les cinq ans.
 
-<sup>3</sup> L’IFSN et l’office sont compétents pour vérifier le programme de gestion des déchets et surveiller son application.[^58]
+<sup>3</sup> L’IFSN et l’office sont compétents pour vérifier le programme de gestion des déchets et surveiller son application.[^60]
 
 ## Section 2 Libération et conditionnement
 
 ###### Art. 53 Libération de matières
 
-<sup>1</sup> Quiconque entend retirer des matières de la zone contrôlée d’une installation nucléaire doit effectuer un mesurage de leur libération par une méthode de qualité certifiée et consigner l’opération.[^59]
+<sup>1</sup> Quiconque entend retirer des matières de la zone contrôlée d’une installation nucléaire doit effectuer un mesurage de leur libération par une méthode de qualité certifiée et consigner l’opération.[^61]
 
-<sup>2</sup> Si la libération concerne des matières d’un poids supérieur à 1000 kg ou d’un volume supérieur à 1 m<sup>3</sup>, l’IFSN doit en être informée au moins dix jours avant le transport de ces matières hors de l’installation nucléaire; les documents appropriés devront lui être remis en même temps.[^60]
+<sup>2</sup> Si la libération concerne des matières d’un poids supérieur à 1000 kg ou d’un volume supérieur à 1 m<sup>3</sup>, l’IFSN doit en être informée au moins dix jours avant le transport de ces matières hors de l’installation nucléaire; les documents appropriés devront lui être remis en même temps.[^62]
 
-<sup>3</sup> L’IFSN est chargée de régler dans des directives les exigences détaillées auxquelles doivent répondre le mesurage de libération des matières et la manière dont elle doit être informée.[^61]
+<sup>3</sup> L’IFSN est chargée de régler dans des directives les exigences détaillées auxquelles doivent répondre le mesurage de libération des matières et la manière dont elle doit être informée.[^63]
 
 ###### Art. 54 Conditionnement
 
@@ -800,7 +809,7 @@ Les responsables de l’évacuation des déchets doivent fournir dans leur progr
 
 <sup>3</sup> Chaque colis de déchets doit être marqué et assorti d’une documentation qui en décrit la fabrication, la composition et les propriétés. La documentation doit être conservée et transmise à l’entreprise qui accomplira les phases ultérieures de l’évacuation.
 
-<sup>4</sup> Une demande d’approbation d’un colis ou d’un type de colis doit être soumise à l’IFSN avant toute fabrication d’un colis de déchets conditionnés.[^62]
+<sup>4</sup> Une demande d’approbation d’un colis ou d’un type de colis doit être soumise à l’IFSN avant toute fabrication d’un colis de déchets conditionnés.[^64]
 
 <sup>5</sup>
 
@@ -811,7 +820,7 @@ Les responsables de l’évacuation des déchets doivent fournir dans leur progr
 - c. l’assurance de la qualité;
 - d. le dossier établi.
 
-<sup>6</sup> L’IFSN est chargée de régler dans des directives le détail des exigences relatives au conditionnement et aux dossiers de demande.[^63]
+<sup>6</sup> L’IFSN est chargée de régler dans des directives le détail des exigences relatives au conditionnement et aux dossiers de demande.[^65]
 
 ## Section 3 Manipulation des déchets radioactifs
 
@@ -824,9 +833,9 @@ L’office est compétent pour octroyer:
 - a. les autorisations d’opérer la manutention des déchets radioactifs;
 - b. l’approbation de la convention réglant la reprise de déchets radioactifs, visée à l’art. 34, al. 3, let. d et al. 4, LENu.
 
-<sup>2</sup> La compétence particulière visée à l’art. 11, al. 2, let. f, ORaP[^64] est réservée.[^65]
+<sup>2</sup> La compétence particulière visée à l’art. 11, al. 2, let. f, ORaP[^66] est réservée.[^67]
 
-<sup>3</sup> Le département est compétent pour conclure la convention internationale visée à l’art. 34, al. 3, let. a, LENu en vue de l’exportation de déchets de faible ou de moyenne activité à des fins de conditionnement.[^66]
+<sup>3</sup> Le département est compétent pour conclure la convention internationale visée à l’art. 34, al. 3, let. a, LENu en vue de l’exportation de déchets de faible ou de moyenne activité à des fins de conditionnement.[^68]
 
 ###### Art. 56 Demande d’autorisation; pièces à joindre
 
@@ -1009,7 +1018,7 @@ Le dossier doit faire apparaître:
 
 # Chapitre 6 Procédure, information et encouragement
 
-###### Art. 73[^67] Préavis de l’IFSN
+###### Art. 73[^69] Préavis de l’IFSN
 
 L’IFSN se prononce sur les demandes d’autorisation et d’approbation d’un projet qui sont visées aux art. 49 à 63 LENu.
 
@@ -1029,13 +1038,13 @@ Ne sont ni publiées ni mises à l’enquête publique:
 - a. les demandes de permis d’exécution visées aux art. 26, 29, 40 et 47 de la présente ordonnance et à l’art. 36, al. 1, let. b, LENu;
 - b. la demande d’une approbation de type ou individuelle au sens de l’art. 54, al. 4.
 
-<sup>2</sup> S’il y a lieu, l’IFSN devra soumettre la demande pour préavis aux services spécialisés de la Confédération. Elle leur fixera un délai approprié pour répondre.[^68]
+<sup>2</sup> S’il y a lieu, l’IFSN devra soumettre la demande pour préavis aux services spécialisés de la Confédération. Elle leur fixera un délai approprié pour répondre.[^70]
 
 <sup>3</sup> Un permis d’exécution est délivré lorsque les conditions qui avaient été remplies pour obtenir l’autorisation ou la décision officielle préalable continuent de l’être et que les obligations liées à l’autorisation ou à la décision officielle sont assumées.
 
-<sup>4</sup> …[^69]
+<sup>4</sup> …[^71]
 
-###### Art. 76[^70] Devoir d’information sur les événements et les constats particuliers concernant la sécurité nucléaire
+###### Art. 76[^72] Devoir d’information sur les événements et les constats particuliers concernant la sécurité nucléaire
 
 <sup>1</sup>
 
@@ -1050,7 +1059,7 @@ L’IFSN informe le public sans délai sur les événements survenus et les cons
 
 <sup>1</sup> Les autorités de surveillance soutiennent dans les limites des crédits accordés, les projets de recherche appliquée, d’enseignement et de formation spécialisée dans les domaines de la sécurité et de la sûreté des installations nucléaires et de l’évacuation des déchets radioactifs.
 
-<sup>2</sup> Elles les soutiennent par des aides financières ou en leur assurant le concours des collaborateurs de l’office ou de L’IFSN.[^71]
+<sup>2</sup> Elles les soutiennent par des aides financières ou en leur assurant le concours des collaborateurs de l’office ou de L’IFSN.[^73]
 
 # Chapitre 7 Dispositions pénales et dispositions finales
 
@@ -1066,10 +1075,10 @@ Le département peut modifier les annexes 2 et 6 pour tenir compte des décision
 
 Sont abrogées:
 
-- 1. l’ordonnance du 11 juillet 1979 réglant la procédure s’appliquant à l’autorisation générale d’installations atomiques au bénéfice d’une autorisation de site[^72];
-- 2. l’ordonnance du 27 novembre 1989 sur les mesures préparatoires[^73];
-- 3. l’ordonnance atomique du 18 janvier 1984[^74];
-- 4. l’ordonnance du 14 mars 1983 sur la surveillance des installations nucléaires[^75].
+- 1. l’ordonnance du 11 juillet 1979 réglant la procédure s’appliquant à l’autorisation générale d’installations atomiques au bénéfice d’une autorisation de site[^74];
+- 2. l’ordonnance du 27 novembre 1989 sur les mesures préparatoires[^75];
+- 3. l’ordonnance atomique du 18 janvier 1984[^76];
+- 4. l’ordonnance du 14 mars 1983 sur la surveillance des installations nucléaires[^77].
 
 ###### Art. 81 Modification du droit en vigueur
 
@@ -1079,7 +1088,7 @@ La modification du droit en vigueur est réglée à l’annexe 7.
 
 En fixant l’ampleur du rééquipement d’une centrale nucléaire mise en service avant l’entrée en vigueur de la LENu, on respectera les exigences et principes formulés aux art. 7 à 12 en se basant sur l’art. 22, al. 2, let. g LENu.
 
-###### Art. 82a[^76] Disposition transitoire relative à la modification du 26 avril 2017
+###### Art. 82a[^78] Disposition transitoire relative à la modification du 26 avril 2017
 
 L’IFSN peut prolonger sur demande jusqu’à fin 2019 au maximum le délai de remise des documents relatifs au RPS et du justificatif de sécurité pour l’exploitation à long terme au sens de l’art. 34, al. 4, en relation avec l’art. 34, al. 3.
 
@@ -1097,7 +1106,7 @@ Dans la présente ordonnance, on entend par:
 
 - a. *Constat:*la constatation d’un état, dans des éléments de l’installation, qui peut compromettre la sécurité, mais qui n’a pas entraîné d’événement;
 - b. *Événement:* déroulement erroné, dans l’exploitation d’une installation ou lors d’un transport, pouvant compromettre la sécurité;
-- c. *Mesurage de libération:* démonstration de la libération de du régime de l’autorisation et de la surveillance conformément à l’art. 106 ORaP[^77];
+- c. *Mesurage de libération:* démonstration de la libération de du régime de l’autorisation et de la surveillance conformément à l’art. 106 ORaP[^79];
 - d. *Maintenance:* toutes les mesures prises pour conserver ou rétablir l’état souhaité ainsi que les mesures de saisie et d’appréciation de l’état actuel d’équipements et de systèmes;
 - e. *Refroidissement du cœur:* évacuation de l’énergie calorifique du cœur du réacteur par les systèmes de refroidissement, afin que pour tous les composants du cœur, la température de conception ne soit pas dépassée;
 - f. *Fréquence des dommages au cœur:* nombre annuel de dommages au cœur dus à une défaillance, déterminé par une analyse probabiliste de la sécurité (APS);
@@ -1321,7 +1330,7 @@ Les *équipements électriques* sont répartis en deux classes de sécurité sel
 
 ### 3.2 Classes sismiques (EK)
 
-Les équipements mécaniques et électriques sont répartis en 2 classes sismiques selon leur fonction en termes de sécurité.
+Les équipements mécaniques et électriques sont répartis en 2 classes sismiques selon leur fonction en termes de sécurité:
 
 - a. Classe sismique I: équipements mécaniques des classes de sécurité 1 à 3 et équipements électriques classés 1E. Leurs fonctions de sécurité et partant, l’intégrité des systèmes doivent subsister pendant et après un séisme de sécurité (SSE);
 - b. Classe sismique II: équipements mécaniques de la classe de sécurité 4. Leur intégrité doit subsister pendant un séisme d’exploitation (OBE);
@@ -1422,7 +1431,7 @@ Annexe 7
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^78]
+…[^80]
 
 [^1]: RS 732.1
 [^2]: Nouvelle teneur selon l’annexe 6 ch. II 2 de l’O du 21 mars 2012 sur l’application de garanties, en vigueur depuis le 1er mai 2012 (RO 2012 1703).
@@ -1434,7 +1443,7 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^8]: Introduit par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
 [^10]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^11]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 280).
 [^12]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^13]: Introduite par l’annexe 8 ch. 1 de l’O du 3 juin 2016 sur le contrôle des biens, en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7107)
@@ -1472,33 +1481,35 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^46]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^47]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^48]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^49]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^49]: Abrogée par le ch. I de l’O du 31 mai 2024, avec effet au 1er juil. 2024 (RO 2024 280).
 [^50]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^51]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
+[^52]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
-[^55]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^56]: Introduit par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
-[^57]: RS 814.501
-[^58]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
+[^56]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^57]: Introduit par le ch. I de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 280).
+[^58]: Anciennement art. 51a. Introduit par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
+[^59]: RS 814.501
 [^60]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^61]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
 [^62]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^63]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^64]: RS 814.501
-[^65]: Introduit par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
-[^66]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 765).
-[^67]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^68]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^69]: Abrogé par l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, avec effet au 1er janv. 2009 (RO 2008 5747).
+[^64]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^65]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^66]: RS 814.501
+[^67]: Introduit par le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
+[^68]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 765).
+[^69]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^70]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^71]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-[^72]: [RO 1979 972]
-[^73]: [RO 1989 2476]
-[^74]: [RO 1984 209, 1987 546 1484, 1991 1450, 1993 901 annexe ch. 10, 1994 140, 1995 4959, 1996 2243 ch. I 65, 1997 2128, 2002 349 art. 29]
-[^75]: [RO 1983 283]
-[^76]: Introduit par le ch. I de l’O du 26 avr. 2017, en vigueur depuis le 1er juin 2017 (RO 2017 2829).
-[^77]: RS 814.501
-[^78]: Les mod. peuvent être consultées au RO 2005 601.
+[^71]: Abrogé par l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, avec effet au 1er janv. 2009 (RO 2008 5747).
+[^72]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^73]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^74]: [RO 1979 972]
+[^75]: [RO 1989 2476]
+[^76]: [RO 1984 209, 1987 546 1484, 1991 1450, 1993 901 annexe ch. 10, 1994 140, 1995 4959, 1996 2243 ch. I 65, 1997 2128, 2002 349 art. 29]
+[^77]: [RO 1983 283]
+[^78]: Introduit par le ch. I de l’O du 26 avr. 2017, en vigueur depuis le 1er juin 2017 (RO 2017 2829).
+[^79]: RS 814.501
+[^80]: Les mod. peuvent être consultées au RO 2005 601.
