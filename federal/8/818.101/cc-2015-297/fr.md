@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies, LEp)"
 short: "LEp"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230901-fr-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20240701-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la lutte contre les maladies transmissibles<br>de l’homm
 
 (Loi sur les épidémies, LEp)
 
-du 28 septembre 2012 (État le 1<sup>er</sup> septembre 2023)
+du 28 septembre 2012 (État le 1<sup>er</sup> juillet 2024)
 
 *L’Assemblée fédérale de la Confédération suisse,*
 
@@ -460,7 +460,8 @@ Il peut édicter des dispositions sur les mesures suivantes:
 - b. la distribution de ces produits;
 - c. la simplification de l’importation et la limitation ou l’interdiction de l’exportation de ces produits, si ces mesures sont nécessaires pour écarter un risque sanitaire;
 - d. la constitution de réserves de produits thérapeutiques dans les hôpitaux et les autres institutions sanitaires.
-- [tab] <sup>3</sup> Il peut prévoir des mesures visant à approvisionner les Suisses de l’étranger en produits thérapeutiques.
+
+<sup>3</sup> Il peut prévoir des mesures visant à approvisionner les Suisses de l’étranger en produits thérapeutiques.
 
 ###### Art. 45 Transport de marchandises
 
@@ -536,7 +537,7 @@ L’OFSP alloue des indemnités aux laboratoires désignés centres nationaux de
 
 <sup>1</sup> La Confédération et les cantons créent un organe visant à encourager la coordination. Pour certaines questions, en particulier la détection, la surveillance, la prévention ou la lutte contre les zoonoses, ils peuvent constituer des sous-organes.
 
-- [tab] <sup>2</sup> L’organe de coordination et ses sous-organes sont composés de représentants de la Confédération et des cantons. Au besoin, d’autres experts peuvent également y être nommés.
+<sup>2</sup> L’organe de coordination et ses sous-organes sont composés de représentants de la Confédération et des cantons. Au besoin, d’autres experts peuvent également y être nommés.
 
 <sup>3</sup>
 
@@ -646,36 +647,7 @@ Le système d’information sert les tâches suivantes:
 
 <sup>9</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régies par les art. 25 et 41 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^8].[^9] Les demandes visant à obtenir un droit d’accès à des données personnelles et celles visant à faire rectifier des données inexactes doivent être adressées à l’OFSP.
 
-###### Art. 60a[^10] Systèmes de traçage de proximité et de traçage de présence pour le coronavirus SARS-CoV-2
-
-<sup>1</sup>
-
-L’OFSP exploite les systèmes suivants servant à informer les personnes qui ont été potentiellement exposées au coronavirus SARS-CoV-2:
-
-- a. un système qui enregistre les rapprochements entre les téléphones portables de personnes qui participent au système (système de traçage de proximité);
-- b. un système que peuvent utiliser les personnes lorsqu’elles fréquentent une manifestation ou un établissement afin de saisir leur présence sans indiquer de données personnelles (système de traçage de présence).
-
-<sup>2</sup> Les systèmes et les données traitées peuvent être utilisés uniquement pour informer les personnes qui ont été potentiellement exposées au coronavirus SARS-CoV-2 et pour établir des statistiques à cet égard. Ils ne peuvent pas en particulier servir aux autorités cantonales à ordonner ou à mettre en œuvre des mesures au sens des art. 33 à 38, ni à la police, aux autorités pénales ou aux services de renseignement.
-
-<sup>3</sup> La participation aux systèmes est volontaire pour tous. Les autorités, les entreprises et les particuliers ne peuvent pas favoriser ou désavantager une personne en raison de sa participation ou de sa non-participation; les conventions contraires sont sans effet.
-
-<sup>4</sup> Toute personne qui a été informée par un des systèmes de son exposition potentielle au coronavirus SARS-CoV-2 peut, sur présentation du message d’information reçu, se soumettre gratuitement à un test d’identification du coronavirus.
-
-<sup>5</sup>
-
-Les systèmes sont conçus selon les principes suivants:
-
-- a. lors du traitement des données, toutes les mesures techniques et organisationnelles appropriées sont prises pour éviter que les participants puissent être identifiés;
-- b. dans la mesure du possible, les données sont traitées sur des composants décentralisés que les participants installent sur leur téléphone portable; en particulier, les données enregistrées sur le téléphone portable d’un participant concernant d’autres participants sont traitées et enregistrées exclusivement sur ce téléphone;
-- c. le système de traçage de proximité ne collecte ou ne traite que les données nécessaires au calcul de la distance et du temps de rapprochement ainsi qu’à l’envoi de notifications; en particulier, aucune donnée de géolocalisation n’est saisie;
-- d. les données sont supprimées dès qu’elles ne sont plus nécessaires aux messages d’information;
-- e. le code source et les spécifications techniques de tous les composants des systèmes sont publics; il doit être possible de prouver que les programmes lisibles par une machine ont été élaborés au moyen de ce code source.
-
-<sup>6</sup> La législation fédérale relative à la protection des données s’applique.
-
-<sup>7</sup> Le Conseil fédéral règle les modalités de l’organisation et de l’exploitation des systèmes ainsi que du traitement des données.
-
-<sup>8</sup> Il prévoit l’arrêt des systèmes, en particulier la désactivation ou la désinstallation de tous les composants installés sur les téléphones portables, dès que les systèmes ne sont plus requis ou qu’ils ne se révèlent pas suffisamment efficaces pour lutter contre l’épidémie causée par le coronavirus SARS-CoV-2.
+###### Art. 60a[^10]
 
 ###### Art. 61 Données statistiques
 
@@ -710,12 +682,7 @@ En dérogation à l’al. 1, il est possible de communiquer des données personn
 - c. la communication est indispensable en l’espèce à la protection de la santé publique;
 - d.[^15] la communication est nécessaire en l’espèce pour protéger la vie ou l’intégrité corporelle de la personne concernée et il n’est pas possible d’obtenir son consentement dans un délai raisonnable.
 
-###### Art. 62a[^16] Liaison des systèmes de traçage de proximité et de traçage de présence avec des systèmes étrangers
-
-Les systèmes visés à l’art. 60*a*peuvent être reliés à des systèmes étrangers correspondants, pour autant qu’un niveau adéquat de protection de la personnalité soit assuré dans l’État concerné par:
-
-- a. la législation, ou
-- b. des garanties suffisantes, notamment contractuelles.
+###### Art. 62a[^16]
 
 # Chapitre 8 Indemnisation
 
@@ -871,7 +838,7 @@ Le Conseil fédéral peut conclure des accords internationaux concernant:
 - c. l’information immédiate en cas de risque de propagation transfrontalière d’une maladie transmissible;
 - d. l’harmonisation des mesures visant à détecter, à surveiller, à prévenir ou à combattre les maladies transmissibles;
 - e. le transport transfrontalier de cadavres;
-- f.[^21] la liaison des systèmes de traçage de proximité et de traçage de présence visés à l’art. 60*a* avec des systèmes étrangers correspondants.
+- f.[^21] …
 
 <sup>2</sup> Les services fédéraux compétents coopèrent avec les autorités et les institutions étrangères ainsi qu’avec les organisations internationales.
 
@@ -885,7 +852,9 @@ Le Conseil fédéral examine périodiquement l’efficacité, l’adéquation et
 
 ###### Art. 82 Délits
 
-<sup>1</sup> À moins qu’il n’ait commis une infraction plus grave selon le code pénal[^23], est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement,
+<sup>1</sup>
+
+À moins qu’il n’ait commis une infraction plus grave selon le code pénal[^23], est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
 - a. omet de prendre les mesures de confinement nécessaires lors de l’utilisation d’agents pathogènes dangereux en milieu confiné (art. 26);
 - b. dissémine à des fins de recherche ou met sur le marché sans autorisation des agents pathogènes (art. 27);
@@ -913,7 +882,7 @@ Est puni d’une amende quiconque, intentionnellement:
 - k. enfreint les dispositions sur l’entrée et la sortie du pays (art. 41);
 - l. enfreint l’obligation de collaborer (art. 43, 47, al. 2, et 48, al. 2);
 - m. enfreint les dispositions sur le transport ainsi que sur l’importation, l’exportation ou le transit de marchandises (art. 45);
-- n.[^24] refuse une prestation destinée à l’usage public à une personne en raison de sa non-participation au système de traçage de proximité ou au système de traçage de présence (art. 60*a*, al. 3).
+- n.[^24] …
 
 <sup>2</sup> Quiconque agit par négligence est puni d’une amende de 5000 francs au plus pour les contraventions visées à l’al. 1.
 
@@ -958,7 +927,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^30]
 [^4]: RS 0.818.103
 [^5]: Nouvelle teneur selon l’annexe ch. 34 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^6]: RS 0.818.103
-[^7]: RS 531
+[^7]: [RO 1983 931; 1992 288 annexe ch. 24; 1995 1018, 1794; 1996 3371 annexe 2 ch. 1; 2001 1439; 2006 2197 annexe ch. 48; 2010 1881 annexe 1 ch. II 18; 2012 3655 ch. I 15. RO 2017 3097 annexe 2 ch. I]. Voir actuellement la LF du 17 juin 2016 (RS 531).
 [^8]: RS 235.1
 [^9]: Nouvelle teneur selon l’annexe 1 ch. II 75 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^10]: Introduit par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
