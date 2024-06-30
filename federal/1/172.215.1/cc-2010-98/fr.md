@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240101-fr-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-98-20240701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral des finances
 
 (Org DFF)
 
-du 17 février 2010 (État le 1<sup>er</sup> janvier 2024)
+du 17 février 2010 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -377,21 +377,21 @@ Dans ce cadre, l’OFCL exerce en particulier les fonctions suivantes:
 L’OFCL assume les tâches particulières suivantes:
 
 - a. il dirige la Conférence de coordination des services de la construction et des immeubles des maîtres d’ouvrage publics et assure son secrétariat;
-- b. il dirige la Commission des achats de la Confédération (CA) et assure son secrétariat;
-- c.[^60] il dirige le Centre de compétence des marchés publics;
-- d. il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction[^61] et dirige le secrétariat de la commission des produits de construction.
+- b.[^60] il dirige la Conférence des achats de la Confédération et assure son secrétariat;
+- c.[^61] il dirige le Centre de compétence des marchés publics;
+- d. il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction[^62] et dirige le secrétariat de la commission des produits de construction.
 
 <sup>2</sup> Il peut également proposer ses prestations à des tiers aux conditions de la législation sur les finances de la Confédération.
 
 ## Section 9 …
 
-###### Art. 20a[^62]
+###### Art. 20a[^63]
 
 # Chapitre 3 Unités de l’administration fédérale décentralisée
 
 ## Section 1 …
 
-###### Art. 21 et 22[^63]
+###### Art. 21 et 22[^64]
 
 ## Section 2 Autorité fédérale de surveillance des marchés financiers
 
@@ -399,13 +399,13 @@ L’OFCL assume les tâches particulières suivantes:
 
 <sup>1</sup> La FINMA est l’autorité de surveillance de la Confédération dans le domaine des marchés financiers.
 
-<sup>2</sup> Son rôle, ses tâches, ses compétences et son organisation sont régis par la FINMA[^64].
+<sup>2</sup> Son rôle, ses tâches, ses compétences et son organisation sont régis par la FINMA[^65].
 
 ## Section 3 Caisse fédérale de pensions PUBLICA
 
 ###### Art. 24
 
-<sup>1</sup> La Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA[^65];
+<sup>1</sup> La Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA[^66];
 
 <sup>2</sup> Son rôle, ses tâches, ses compétences et son organisation sont régis par la loi relative à PUBLICA.
 
@@ -436,23 +436,23 @@ Le DFF édicte un règlement d’organisation, conformément à l’art. 29 OLOG
 
 ###### Art. 28 Abrogation du droit en vigueur
 
-L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des finances[^66] est abrogée.
+L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des finances[^67] est abrogée.
 
 ###### Art. 29 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
 
-###### Art. 29a[^67] Dispositions transitoires relatives à la modification du 15 septembre 2017
+###### Art. 29a[^68] Dispositions transitoires relatives à la modification du 15 septembre 2017
 
-Jusqu’à l’entrée en vigueur des art. 27, 38, 52, 71 et 76*b* de la modification du 30 septembre 2016[^68] de la loi fédérale du 2 juin 1932 sur l’alcool (LAlc)[^69], l’OFDF assume toutes les tâches découlant de la législation sur l’alcool, sous réserve des exceptions suivantes:
+Jusqu’à l’entrée en vigueur des art. 27, 38, 52, 71 et 76*b* de la modification du 30 septembre 2016[^69] de la loi fédérale du 2 juin 1932 sur l’alcool (LAlc)[^70], l’OFDF assume toutes les tâches découlant de la législation sur l’alcool, sous réserve des exceptions suivantes:
 
-- a.[^70] la Régie fédérale des alcools (RFA) octroie les autorisations visées à l’art. 27, al. 2, LAlc.
+- a.[^71] la Régie fédérale des alcools (RFA) octroie les autorisations visées à l’art. 27, al. 2, LAlc.
 - b. la RFA surveille l’utilisation des boissons distillées qu’elle vend aux détenteurs de licence;
 - c. la RFA continue de gérer l’exploitation de Schachen, située dans le canton de Lucerne, et conclut les actes juridiques correspondants.
 
-###### Art. 29b[^71] Dispositions transitoires relatives à la modification du 28 septembre 2018
+###### Art. 29b[^72] Dispositions transitoires relatives à la modification du 28 septembre 2018
 
-Jusqu’à l’entrée en vigueur des art. 71 et 76*b* de la modification du 30 septembre 2016[^72] de la LAlc[^73]:
+Jusqu’à l’entrée en vigueur des art. 71 et 76*b* de la modification du 30 septembre 2016[^73] de la LAlc[^74]:
 
 - a. l’OFDF assume toutes les tâches découlant de la législation sur l’alcool;
 - b. la RFA conclut tous les actes juridiques qui sont pendants le 1<sup>er</sup> novembre 2018 et qui sont liés à son ancienne activité.
@@ -467,7 +467,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^74]
+…[^75]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -528,18 +528,19 @@ Annexe
 [^57]: RS 172.010.58
 [^58]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
 [^59]: RS 172.010.21
-[^60]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
-[^61]: [RO 2001 100, 2006 4291 IV, 2010 2631 annexe 4. RO 2014 2887 art. 46]. Voir actuellement l’O du 9 déc. 2014 (RS 933.01).
-[^62]: Introduit par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Abrogé par l’annexe ch. 3 de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5893).
-[^63]: Abrogés par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv. 2018 (RO 2017 5161).
-[^64]: RS 956.1
-[^65]: RS 172.222.1
-[^66]: [RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II 1 5363 annexe ch. 2]
-[^67]: Introduit par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, en vigueur depuis le 1er janv. 2018 (RO 2017 5161).
-[^68]: RO 2017 777
-[^69]: RS 680
-[^70]: Nouvelle teneur selon l’art. 4 de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3503).
-[^71]: Introduit par l’art. 4 de l’O du 28 sept. 2018 sur l’alcool, en vigueur depuis le 1er nov. 2018 (RO 2011 3787).
-[^72]: RO 2017 777
-[^73]: RS 680
-[^74]: Les mod. peuvent être consultées au RO 2010 635.
+[^60]: Nouvelle teneur selon l’art. 44 al. 2 ch. 2 de l’O du 1er mai 2024 sur l’organisation des marchés publics de l’administration fédérale, en vigueur depuis le 1er juil. 2024 (RO 2024 224).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
+[^62]: [RO 2001 100, 2006 4291 IV, 2010 2631 annexe 4. RO 2014 2887 art. 46]. Voir actuellement l’O du 9 déc. 2014 (RS 933.01).
+[^63]: Introduit par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Abrogé par l’annexe ch. 3 de l’O du 25 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5893).
+[^64]: Abrogés par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv. 2018 (RO 2017 5161).
+[^65]: RS 956.1
+[^66]: RS 172.222.1
+[^67]: [RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II 1 5363 annexe ch. 2]
+[^68]: Introduit par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, en vigueur depuis le 1er janv. 2018 (RO 2017 5161).
+[^69]: RO 2017 777
+[^70]: RS 680
+[^71]: Nouvelle teneur selon l’art. 4 de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3503).
+[^72]: Introduit par l’art. 4 de l’O du 28 sept. 2018 sur l’alcool, en vigueur depuis le 1er nov. 2018 (RO 2011 3787).
+[^73]: RO 2017 777
+[^74]: RS 680
+[^75]: Les mod. peuvent être consultées au RO 2010 635.
