@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.58"
 title: "Kantonale Verordnung über Geoinformation"
 lang: "de"
-version: "2023-07-08"
-source: "https://www.lexfind.ch/tolv/231038/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/252948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2883"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ format: "pdf"
 211.58
 
 Kantonale Verordnung über Geoinformation * (KGeoIV)
-Vom 17. Juni 2008 (Stand 8. Juli 2023)
+Vom 17. Juni 2008 (Stand 1. Juli 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 176 Abs. 5 des Gesetzes vom 16. November 20062) über
 die Einführung des Zivilgesetzbuches (EG ZGB),
 beschliesst:
+
 1 Allgemeine Bestimmungen
 § 1
 Zweck
@@ -560,8 +561,8 @@ GS 36.0694
 
 12
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -958,7 +959,7 @@ GS 36.0694
 211.58
 
 13
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1385,7 +1386,7 @@ GS 36.0694
 211.58
 
 14
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1559,7 +1560,7 @@ GS 2016.012
 
 01.10.2016
 
-§ 3 Abs. 1, lit. j.
+§ 3 Abs. 1, Bst. j.
 
 geändert
 
@@ -1569,7 +1570,7 @@ GS 2016.043
 
 01.10.2016
 
-§ 3 Abs. 1, lit. k.
+§ 3 Abs. 1, Bst. k.
 
 eingefügt
 
@@ -1589,7 +1590,7 @@ GS 2016.043
 
 01.01.2018
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -1599,7 +1600,7 @@ GS 2017.032
 
 01.01.2018
 
-§ 5 Abs. 1, lit. a.bis
+§ 5 Abs. 1, Bst. a.bis
 
 eingefügt
 
@@ -1699,7 +1700,7 @@ GS 2021.071
 
 01.11.2021
 
-§ 7 Abs. 1, lit. c.
+§ 7 Abs. 1, Bst. c.
 
 geändert
 
@@ -1812,7 +1813,7 @@ GS 36.0694
 211.58
 
 15
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1852,6 +1853,16 @@ Inhalt geändert
 
 GS 2023.052
 
+21.05.2024
+
+01.07.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.021
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
@@ -1860,10 +1871,10 @@ GS 36.0694
 
 16
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1891,7 +1902,7 @@ geändert
 
 GS 2016.012
 
-§ 3 Abs. 1, lit. j.
+§ 3 Abs. 1, Bst. j.
 
 13.09.2016
 
@@ -1901,7 +1912,7 @@ geändert
 
 GS 2016.043
 
-§ 3 Abs. 1, lit. k.
+§ 3 Abs. 1, Bst. k.
 
 13.09.2016
 
@@ -1911,7 +1922,7 @@ eingefügt
 
 GS 2016.043
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 06.06.2017
 
@@ -1921,7 +1932,7 @@ aufgehoben
 
 GS 2017.032
 
-§ 5 Abs. 1, lit. a.bis
+§ 5 Abs. 1, Bst. a.bis
 
 06.06.2017
 
@@ -2081,7 +2092,7 @@ eingefügt
 
 GS 2017.032
 
-§ 7 Abs. 1, lit. c.
+§ 7 Abs. 1, Bst. c.
 
 26.10.2021
 
@@ -2260,7 +2271,7 @@ GS 36.0694
 17
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2687,7 +2698,7 @@ GS 36.0694
 18
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3075,6 +3086,16 @@ Inhalt geändert
 
 GS 2023.052
 
+Anhang 1
+
+21.05.2024
+
+01.07.2024
+
+Inhalt geändert
+
+GS 2024.021
+
 Anhang 2
 
 03.05.2016
@@ -3095,16 +3116,6 @@ Inhalt geändert
 
 GS 2017.074
 
-Anhang 2
-
-24.08.2021
-
-01.09.2021
-
-Inhalt geändert
-
-GS 2021.071
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
@@ -3114,13 +3125,23 @@ GS 36.0694
 19
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+Anhang 2
+
+24.08.2021
+
+01.09.2021
+
+Inhalt geändert
+
+GS 2021.071
 
 Anhang 2
 
@@ -3157,7 +3178,7 @@ GS 2023.052
 GS 36.0694
 
 SGS 211.58 - Anhang 1
-Stand 08.07.2023
+Stand 01.07.2024
 
 Anhang 1 - Katalog der Geobasisdaten nach Bundesrecht
 ID
@@ -3198,12 +3219,6 @@ laufende Änderungen
 [3]
 
 [4]
-
-[7]
-
-[BJ]
-
-Zivilrechtsverwaltung
 
 A
 
@@ -3269,26 +3284,37 @@ A
 
 [AGI]
 
-SGS 211 §§ 154-157, 159
-
-SR 211.432.1 Art. 26 Abs. 1 Bst. a, Art. 27
-
-SGS 211.61
-
 SGS 211 §§ 154-158, 159
-
-[8]
-
-[12]
-
-[13]
 
 [15]
 
-Zugangs- Open
-berechti- Governgung
-ment
+[16]
+
+Zivilrechtsverwaltung
+
+SGS 211.61
+
+[13]
+
+[14]
+
+[BJ]
+
+SR 211.432.1 Art. 26 Abs. 1 Bst. a, Art. 27
+
+[12]
+
+Open
+Government
 Data
+
+[7]
+
+SGS 211 §§ 154-157, 159
+
+[8]
+
+Zugangsberechtigung
 
 [6]
 
@@ -3297,10 +3323,6 @@ SR 210 Art. 949a Abs. 3; Art. 970 Abs. 2
 SR 210 Art. 949a Abs. 3; Art. 970
 
 ÖREB-Kataster
-
-[14]
-
-[16]
 
 SR 211.432.1 Art. 26 Abs. 1 Bst. b, c, Art. 98, 101 ff.
 14
@@ -3375,7 +3397,7 @@ A
 Seite 1
 
 SGS 211.58 - Anhang 1
-Stand 08.07.2023
+Stand 01.07.2024
 
 ID
 
@@ -3403,6 +3425,8 @@ SGS 211.53 § 44
 ÖREB-Kataster
 
 [13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
 
 [6] Bund
 [7] Kanton
@@ -3413,18 +3437,6 @@ SR 510.62 Art. 29 ff.
 
 Georeferenzdaten
 
-Zugangs- Open
-berechti- Governgung
-ment
-Data
-
-[15] Geplante oder
-laufende Änderungen
-
-[6]
-
-[7]
-
 [8]
 
 [12]
@@ -3433,108 +3445,117 @@ laufende Änderungen
 
 [15]
 
+Zugangsberechtigung
+
+Open
+Government
+Data
+
 [14]
-
-[V+D]
-
-AGI
-
-X
-
-A
-
-[V+D]
-
-AGI
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
-
-[V+D]
-
-[AGI]
-
-Gemeinden
-
-X
-
-A
 
 [16]
 
-SR 211.432.2 Art. 5
+[6]
 
+[7]
+
+[V+D]
+
+AGI
+
+X
+
+A
+
+[V+D]
+
+AGI
+
+X
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
+SR 211.432.2 Art. 5
 54A
 
 54B
@@ -3650,7 +3671,7 @@ SGS 211.53 §§ 35-38
 Seite 2
 
 SGS 211.58 - Anhang 1
-Stand 08.07.2023
+Stand 01.07.2024
 
 ID
 
@@ -3687,13 +3708,16 @@ Rohrleitungen (amtliche Vermessung)
 Georeferenzdaten
 
 [13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
 
 [6] Bund
 [7] Kanton
 [8] Gemeinde
+[3]
+
 [4]
 
-[3]
 SR 510.62 Art. 29 ff.
 
 SGS 211 § 171 Abs. 1 Bst. b
@@ -3724,16 +3748,6 @@ SGS 211 § 171 Abs. 1 Bst. a, c
 
 SR 211.432.2 Art. 6
 
-ÖREB-Kataster
-
-Zugangs- Open
-berechti- Governgung
-ment
-Data
-
-[15] Geplante oder
-laufende Änderungen
-
 [6]
 
 [7]
@@ -3748,6 +3762,8 @@ AGI
 
 [V+D]
 
+ÖREB-Kataster
+
 [8]
 
 [12]
@@ -3756,7 +3772,15 @@ AGI
 
 [15]
 
+Zugangsberechtigung
+
+Open
+Government
+Data
+
 [14]
+
+[16]
 
 X
 
@@ -3820,10 +3844,7 @@ A
 
 SGS 211.53 § 27 Abs. 2
 
-[16]
-
 SR 746.1 Art. 1
-
 66
 
 Inventar Trinkwasserversorgung in Notlagen
@@ -3833,7 +3854,6 @@ SR 531.32 Art. 8
 B
 
 SR 814.20 Art. 58
-
 67A
 
 Velowegnetze kantonal
@@ -3843,19 +3863,17 @@ SR 700 Art. 3 Abs. 3 Bst. c, Art. 6 Abs. 3
 A
 
 SR 172.217.1 Art. 10 Abs. 3 Bst. a
-
 67B
 
 Velowegnetze kommunal
 
 SR 700 Art. 3 Abs. 3 Bst. c, Art. 6 Abs. 3
 
-Gemeinden
-
 A
 
-SR 172.217.1 Art. 10 Abs. 3 Bst. a
+Gemeinden
 
+SR 172.217.1 Art. 10 Abs. 3 Bst. a
 68
 
 Fruchtfolgeflächen gemäss Sachplan FFF
@@ -3881,6 +3899,7 @@ SGS 400 §§ 12-13
 Nutzungsplanung kantonal
 
 SR 700 Art. 14, 26
+
 SGS 400.11 §§ 5-6
 
 ARP
@@ -3899,7 +3918,7 @@ Katalog der Geobasisdaten BL nach Bundesrecht
 Seite 3
 
 SGS 211.58 - Anhang 1
-Stand 08.07.2023
+Stand 01.07.2024
 
 ID
 
@@ -3924,26 +3943,20 @@ Nutzungsplanung kommunal
 Georeferenzdaten
 
 [13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
 
 [6] Bund
 [7] Kanton
 [8] Gemeinde
-[4]
-
 [3]
+
 SR 700 Art. 14, 26
 
+[4]
 SGS 400 §§ 18-32
 
 ÖREB-Kataster
-
-Zugangs- Open
-berechti- Governgung
-ment
-Data
-
-[15] Geplante oder
-laufende Änderungen
 
 [6]
 
@@ -3965,6 +3978,14 @@ Gemeinden
 
 [12]
 
+Zugangsberechtigung
+
+Open
+Government
+Data
+
+[16]
+
 [13]
 
 [15]
@@ -3977,10 +3998,7 @@ X
 
 A
 
-[16]
-
 SGS 400.11 §§ 7-19
-
 74
 
 Stand der Erschliessung
@@ -4017,6 +4035,12 @@ HBA
 Planungszonen kommunal
 
 SR 700 Art. 27
+
+79A
+
+Fusswegnetze
+
+SR 704 Art. 4, 16
 
 SGS 400 § 53
 
@@ -4085,18 +4109,11 @@ SR 814.600 Art. 4, 6
 SGS 780.11 §§ 21, 22
 
 SGS 400 § 34
-79A
-
-Fusswegnetze
-
-SR 704 Art. 4, 16
-
 SGS 430 § 6 Abs. 1, § 21
 
 A
 
 SGS 406.12 § 3
-
 79B
 
 Wanderwegnetze
@@ -4107,7 +4124,6 @@ SGS 430 § 6 Abs. 2, § 21
 SGS 406.12 §§ 1-2
 
 SR 721.100 Art. 14
-
 81
 
 Hochwasserschutz und -sicherheit (weitere
@@ -4134,7 +4150,7 @@ Katalog der Geobasisdaten BL nach Bundesrecht
 Seite 4
 
 SGS 211.58 - Anhang 1
-Stand 08.07.2023
+Stand 01.07.2024
 
 ID
 
@@ -4181,13 +4197,16 @@ Gewässerschutzbereiche
 Georeferenzdaten
 
 [13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
 
 [6] Bund
 [7] Kanton
 [8] Gemeinde
+[3]
+
 [4]
 
-[3]
 SR 814.01 Art. 32c
 
 SGS 780 § 39
@@ -4234,18 +4253,6 @@ SGS 455.11 § 18
 
 ÖREB-Kataster
 
-Zugangs- Open
-berechti- Governgung
-ment
-Data
-
-[15] Geplante oder
-laufende Änderungen
-
-[6]
-
-[7]
-
 [8]
 
 [12]
@@ -4253,6 +4260,20 @@ laufende Änderungen
 [13]
 
 [15]
+
+Zugangsberechtigung
+
+Open
+Government
+Data
+
+[14]
+
+[16]
+
+[6]
+
+[7]
 
 [BAFU]
 
@@ -4324,29 +4345,24 @@ B
 
 X
 
-[14]
-
-[16]
-
-A
-
 A
 
 Gemeinden
 
 A
 
+A
+
 SR 814.201 Art. 29, 30, Anhang 4
-
 131
-
-132
-
-134
 
 Grundwasserschutzzonen
 
+132
+
 Grundwasserschutzareale
+
+134
 
 Wasserqualität (weitere Erhebungen)
 
@@ -4397,7 +4413,7 @@ Katalog der Geobasisdaten BL nach Bundesrecht
 Seite 5
 
 SGS 211.58 - Anhang 1
-Stand 08.07.2023
+Stand 01.07.2024
 
 ID
 
@@ -4427,29 +4443,15 @@ Inventar der bestehenden Wasserentnahmen
 Georeferenzdaten
 
 [13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
 
 [6] Bund
 [7] Kanton
 [8] Gemeinde
+[3]
+
 [4]
-
-Zugangs- Open
-berechti- Governgung
-ment
-Data
-
-[15] Geplante oder
-laufende Änderungen
-
-[6]
-
-[7]
-
-[BAFU]
-
-AUE
-
-A
 
 [BAFU]
 
@@ -4499,50 +4501,60 @@ A
 
 AfW
 
-[3]
-SR 814.20 Art. 58
+SGS 454 § 39
 
-SGS 455.11 § 7
+[15]
+
+[16]
+
+A
+
+SGS 445 §§ 9, 29
+
+[13]
+
+[14]
+
+[7]
+AUE
 
 SR 721.80 Art. 29a
 
-SGS 445 §§ 9, 29
+[12]
+
+Open
+Government
+Data
+
+[6]
+
+SGS 455.11 § 7
+
+[8]
+
+Zugangsberechtigung
+
+[BAFU]
+
+SR 814.20 Art. 58
 
 SR 814.20 Art. 82
 
 ÖREB-Kataster
 
-SGS 454 § 39
-
-[8]
-
-[12]
-
-[13]
-
-[15]
-
-[14]
-
-[16]
-
 SR 814.201 Art. 36, 40
-
 141
 
 144
+
+145
+151
 
 Grundwasseraustritte, -fassungen und anreicherungsanlagen (Wasserkataster)
 
 Lärmbelastungskataster für Haupt- und übrige
 Strassen
-
-145
-
 Lärmempfindlichkeitsstufen (in Nutzungszonen)
-
-151
-
 Rebbaukataster
 
 SR 814.201 Art. 30
@@ -4573,11 +4585,9 @@ SR 910.13 Art. 38, 45, 55, 56, 58-60, 63, 64, 113, Anhang 1-4
 SR 910.91 Art. 6, 9, 13, 14, 16, 24
 
 154
-
-Gebietsüberwachung Schadorganismen
-
 157
 
+Gebietsüberwachung Schadorganismen
 Statische Waldgrenzen
 
 159
@@ -4639,7 +4649,6 @@ X
 A
 
 SR 921.01 Art. 41
-
 161
 
 Forstliche Planung (Standortverhältnisse,
@@ -4660,7 +4669,7 @@ A
 Seite 6
 
 SGS 211.58 - Anhang 1
-Stand 08.07.2023
+Stand 01.07.2024
 
 ID
 
@@ -4680,23 +4689,11 @@ Zuständige Stellen
 
 [2]
 
+[3]
+
 Gefahrenkarten
 
 [4]
-
-[3]
-
-Zugangs- Open
-berechti- Governgung
-ment
-Data
-
-[15] Geplante oder
-laufende Änderungen
-
-[6]
-
-[7]
 
 [8]
 
@@ -4706,21 +4703,31 @@ laufende Änderungen
 
 [15]
 
+Zugangsberechtigung
+
+Open
+Government
+Data
+
 [14]
 
-[BAFU]
-
-AfW
-
-A
-
-[BAFU]
-
-AfW
-
-A
-
 [16]
+
+[6]
+
+[7]
+
+[BAFU]
+
+AfW
+
+A
+
+[BAFU]
+
+AfW
+
+A
 
 SGS 570 § 13 Abs. 3
 
@@ -4730,13 +4737,14 @@ SR 921.01 Art. 15 Abs. 1 Bst. b
 ÖREB-Kataster
 
 [13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
 
 [6] Bund
 [7] Kanton
 [8] Gemeinde
 
 SR 921.0 Art. 36
-
 166
 
 Georeferenzdaten
@@ -4745,7 +4753,6 @@ SGS 570.11 § 20 Abs. 2
 
 SR 721.100.1 Art. 21, 27 Abs. 1 Bst. b
 SR 921.0 Art. 36
-
 167
 
 Gefahrenkataster
@@ -4816,9 +4823,42 @@ AfW
 
 A
 
-182
+SGS 972.11 § 2
 
-Radondatenbank
+[BAG]
+
+ALV
+
+A
+
+[BAG]
+
+[ALV]
+
+Gemeinden
+
+A
+A
+
+Gemeinden
+
+A
+
+SR 814.501 Art. 162
+182A Radondatenbank: kantonales Eigentum
+SR 510.620 Art. 23 Abs. 2
+SGS 972.11 § 2
+182B Radondatenbank: kommunales Eigentum
+
+SR 814.501 Art. 162
+
+Gemeinden
+
+B
+
+SGS 211.58 § 20 Abs. 2
+
+182C Radondatenbank: privates Eigentum
 
 SR 814.501 Art. 162
 
@@ -4875,6 +4915,84 @@ A
 SR 921.01 Art. 7, 8
 
 SGS 570.11 §§ 3-7
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+Seite 7
+
+SGS 211.58 - Anhang 1
+Stand 01.07.2024
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+[3] Bund
+[4] Kanton
+[1]
+
+[2]
+
+[3]
+
+Pärke von nationaler Bedeutung
+
+188
+
+Kantonales Inventar der Kulturgüter von regionaler
+SR 520.31 Art. 2
+und lokaler Bedeutung
+
+189
+
+Kantonales Inventar der Trockenwiesen und weiden von nationaler, regionaler und lokaler
+Bedeutung
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+[4]
+
+SR 451 Art. 18a, 18b
+
+ÖREB-Kataster
+
+[13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
+
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[8]
+
+[12]
+
+[13]
+
+[15]
+
+Zugangsberechtigung
+
+Open
+Government
+Data
+
+[14]
+
+[16]
+
+[6]
+
+[7]
+
 [BAFU]
 
 Ebenrain
@@ -4901,38 +5019,14 @@ SR 451 Art. 23e-23h
 
 187
 
-Pärke von nationaler Bedeutung
-
-188
-
-Kantonales Inventar der Kulturgüter von regionaler
-SR 520.31 Art. 2
-und lokaler Bedeutung
-
-189
-
-Kantonales Inventar der Trockenwiesen und weiden von nationaler, regionaler und lokaler
-Bedeutung
-
-Katalog der Geobasisdaten BL nach Bundesrecht
-
-SR 451 Art. 18a, 18b
-
-Gemeinden
-
-A
-A
-
-Gemeinden
-
-A
+Georeferenzdaten
 
 SR 451.37 Art. 4
 
-Seite 7
+Seite 8
 
 SGS 211.58 - Anhang 1
-Stand 08.07.2023
+Stand 01.07.2024
 
 ID
 
@@ -4952,9 +5046,9 @@ Zuständige Stellen
 
 [2]
 
-[4]
-
 [3]
+
+[4]
 
 [6]
 
@@ -4963,16 +5057,6 @@ Zuständige Stellen
 SR 814.201 Art. 41a, 41b
 SR 814.20 Art. 36a
 
-Zugangs- Open
-berechti- Governgung
-ment
-Data
-
-[15] Geplante oder
-laufende Änderungen
-
-[7]
-
 [8]
 
 [12]
@@ -4980,6 +5064,12 @@ laufende Änderungen
 [13]
 
 [15]
+
+Zugangsberechtigung
+
+Open
+Government
+Data
 
 [14]
 
@@ -4990,9 +5080,13 @@ SGS 400 § 12a
 
 190A Gewässerraum kantonal
 
+[7]
+
 ÖREB-Kataster
 
 [13] Gegenstand
+[15] Geplante oder
+laufende Änderungen
 
 [6] Bund
 [7] Kanton
@@ -5011,7 +5105,6 @@ HBA
 A
 
 TBA
-
 SGS 400 § 12a
 
 [BAFU]
@@ -5065,7 +5158,6 @@ X
 A
 
 SR 814.201 Art. 41a, 41b
-
 191
 
 Planung der Revitalisierung von Gewässern
@@ -5124,7 +5216,7 @@ SR 814.012 Art. 13
 
 SGS 780.11 §§ 2-3
 
-Seite 8
+Seite 9
 
 SGS 211.58 - Anhang 2
 Stand 08.07.2023
