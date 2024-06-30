@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procédure pénale militaire du 23 mars 1979 (PPM)"
 short: "PPM"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20240101-fr-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20240701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Procédure pénale militaire
 
 (PPM)
 
-du 23 mars 1979 (État le 1<sup>er</sup> janvier 2024)
+du 23 mars 1979 (État le 1<sup>er</sup> juillet 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -308,10 +308,10 @@ Un juge, auditeur, juge d’instruction ou greffier doit se récuser:
 
 - a. s’il a un intérêt personnel dans l’affaire;
 - b.[^48] s’il est le conjoint ou le partenaire enregistré d’une partie ou mène de fait une vie de couple avec elle;
-- [tab] b<sup>bis</sup>.[^49] s’il est parent ou allié d’une partie, en ligne directe ou collatérale jusqu’au troisième degré;
+- b<sup>bis</sup>.[^49] s’il est parent ou allié d’une partie, en ligne directe ou collatérale jusqu’au troisième degré;
 - c. s’il est déjà intervenu dans l’affaire comme membre d’une autorité administrative ou judiciaire, comme fonctionnaire judiciaire, conseil, mandataire ou avocat d’une partie, comme expert ou témoin;
 - d.[^50] s’il est le conjoint ou le partenaire enregistré de l’avocat d’une partie ou mène de fait une vie de couple avec lui;
-- [tab] d<sup>bis</sup>.[^51] s’il est parent ou allié de l’avocat d’une partie en ligne directe ou en ligne collatérale jusqu’au deuxième degré.
+- d<sup>bis</sup>.[^51] s’il est parent ou allié de l’avocat d’une partie en ligne directe ou en ligne collatérale jusqu’au deuxième degré.
 
 ###### Art. 34 Récusation facultative
 
@@ -645,7 +645,7 @@ Le juge d’instruction peut ordonner la surveillance de la correspondance par p
 - b. cette mesure se justifie au regard de la gravité de l’infraction;
 - c. les mesures prises jusqu’alors dans le cadre de l’instruction sont restées sans succès ou les recherches n’auraient aucune chance d’aboutir ou seraient excessivement difficiles en l’absence de surveillance.
 
-<sup>2</sup> Une surveillance peut être ordonnée aux fins de poursuivre les infractions visées aux articles du CPM[^72] énumérés ci-après: art. 62, al. 1 et 3, 63, ch. 1, par. 1 et 3, et ch. 2, 64, ch. 1, par. 1, et ch. 2, 74, 86, 86*a*, 87, 89, al. 1, 91, 93, ch. 2, 102, 104, al. 2, 105, 106, al. 1 et 2, 108 à 114*a*, 115 à 117, 121, 130, ch. 1 et 2, 131, ch. 1 à 4, 132, 134, al. 3, 135, al. 1 et 4, 137*a*, 137*b*, ch. 1, par. 1, et ch. 2, 139, 141, 142, 144, al. 2, 149, al. 1, 150, al. 1, 151*a* à 151*d*, 153 à 155, 156, 160, al. 1 et 2, 161, ch. 1, 162, al. 1 et 3, 164, 165, ch. 1, par. 1 et 3, 166, ch. 1, par. 1 à 4, 167, 168, ch. 1, 169, al. 1, 169*a*, ch. 1, par. 1, et ch. 2, 171*a*, al. 1, 171*b*, 171*c*, al. 1, 172, ch. 1, 176, al. 1 et 1<sup>bis</sup>, 177 et 178, ch. 1.[^73]
+<sup>2</sup> Une surveillance peut être ordonnée aux fins de poursuivre les infractions visées aux articles du CPM[^72] énumérés ci‑après: art. 62, al. 1 et 3, 63, ch. 1, par. 1 et 3, et ch. 2, 64, ch. 1, par. 1, et ch. 2, 74, 86, 86*a*, 87, 89, al. 1, 91, 93, ch. 2, 102, 104, al. 2, 105, 106, al. 1 et 2, 108 à 114*a*, 115 à 117, 121, 130, ch. 1 et 2, 131, ch. 1 à 4, 132, 134, al. 3, 135, al. 1 et 4, 137*a*, 137*b*, ch. 1, par. 1, et ch. 2, 139, 141, 142, 144, al. 2, 149, al. 1, 150, al. 1, 151*a* à 151*d*, 153 à 155, 156 à 158, 160, al. 1 et 2, 161, ch. 1, 162, al. 1 et 3, 164, 165, ch. 1, par. 1 et 3, 166, ch. 1, par. 1 à 4, 167, 168, ch. 1, 169, al. 1, 169*a*, ch. 1, par. 1, et ch. 2, 171*a*, al. 1, 171*b*, 171*c*, al. 1, 172, ch. 1, 176, al. 1 et 1<sup>bis</sup>, 177 et 178, ch. 1.[^73]
 
 <sup>3</sup> Lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, la surveillance de la correspondance par poste et télécommunication peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 269, al. 2, du code de procédure pénale du 5 octobre 2007 (CPP)[^74].
 
@@ -852,7 +852,7 @@ Il y a investigation secrète lorsque des membres d’un corps de police ou des 
 
 Le juge d’instruction peut ordonner une investigation secrète aux conditions suivantes:
 
-- a.[^100] des soupçons laissent présumer qu’une des infractions visées aux articles du CPM[^101] énumérés ci-après a été commise: art. 86, 86*a*, 87, 89, al. 1, 91, 93, ch. 2, 102, 106, al. 1 et 2, 108 à 114*a*, 115 à 117, 121, 130, 131, ch. 1 à 4, 132, 134, al. 3, 135, al. 1 et 4, 137*a*, 137*b*, 141, 142, 151*a* à 151*d*, 153 à 155, 156, 160, al. 1 et 2, 161, ch. 1, 162, al. 1 et 3, 165, ch. 1, par. 1 et 3, 166, ch. 1, par. 1 à 4, 167, 168, ch. 1, 169, al. 1, 169*a*, ch. 1 et 2, 171*b*, 172, ch. 1, et 177;
+- a.[^100] des soupçons laissent présumer qu’une des infractions visées aux articles du CPM[^101] énumérés ci‑après a été commise: art. 86, 86*a*, 87, 89, al. 1, 91, 93, ch. 2, 102, 106, al. 1 et 2, 108 à 114*a*, 115 à 117, 121, 130, 131, ch. 1 à 4, 132, 134, al. 3, 135, al. 1 et 4, 137*a*, 137*b*, 141, 142, 151*a* à 151*d*, 153 à 155, 156 à 158, 160, al. 1 et 2, 161, ch. 1, 162, al. 1 et 3, 165, ch. 1, par. 1 et 3, 166, ch. 1, par. 1 à 4, 167, 168, ch. 1, 169, al. 1, 169*a*, ch. 1 et 2, 171*b*, 172, ch. 1, et 177;
 - b. cette mesure se justifie au regard de la gravité de l’infraction;
 - c. les autres actes d’instruction accomplis jusqu’alors n’ont pas abouti ou les recherches, à défaut de l’investigation secrète, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
 
@@ -1079,8 +1079,8 @@ Quiconque est assigné comme témoin est tenu de comparaître devant le juge et,
 Ont le droit de refuser de témoigner:
 
 - a.[^120] le conjoint de l’inculpé ou du suspect, même divorcé, son partenaire enregistré, même si le partenariat est dissous, ou la personne menant de fait une vie de couple avec l’inculpé ou le suspect;
-- [tab] a<sup>bis</sup>.[^121] les parents et alliés de l’inculpé ou du suspect en ligne directe, ses frères et sœurs, ses beaux-frères et belles-sœurs, les enfants placés chez lui, les enfants d’un autre lit, ses parents nourriciers, ses parâtre et marâtre, ainsi que ses demi-frères et demi-sœurs;
-- b.[^122] les ecclésiastiques, avocats, défenseurs, notaires, conseils en brevet, médecins, dentistes, chiropraticiens, pharmaciens, psychologues, ainsi que leurs auxiliaires, sur des secrets à eux confiés en raison de leur profession ou dont ils ont eu connaissance dans l’exercice de leur activité; s’ils ont été déliés du secret par l’intéressé, ils doivent témoigner, sauf si l’intérêt au secret l’emporte;
+- a<sup>bis</sup>.[^121] les parents et alliés de l’inculpé ou du suspect en ligne directe, ses frères et sœurs, ses beaux-frères et belles-sœurs, les enfants placés chez lui, les enfants d’un autre lit, ses parents nourriciers, ses parâtre et marâtre, ainsi que ses demi-frères et demi-sœurs;
+- [tab] b.[^122] les ecclésiastiques, avocats, défenseurs, notaires, conseils en brevets, médecins, dentistes, chiropraticiens, pharmaciens, psychologues, infirmiers, physiothérapeutes, ergothérapeutes, sages-femmes, diététiciens, optométristes, ostéopathes, ainsi que leurs auxiliaires, sur des secrets à eux confiés en raison de leur profession ou dont ils ont eu connaissance dans l’exercice de leur activité; s’ils ont été déliés du secret par l’intéressé, ils doivent témoigner, sauf si l’intérêt au secret l’emporte;
 - c.[^123] les personnes qui allèguent d’une manière digne de foi que leurs réponses les exposeraient ou exposeraient l’un de leurs proches au sens des let. a ou a<sup>bis</sup> à des poursuites pénales ou à un grave préjudice, en particulier dans leur honneur et leur patrimoine; les personnes auxquelles l’anonymat a été garanti selon les art. 98*b* à 98*d* ne peuvent toutefois invoquer le risque d’être identifiées pour refuser de témoigner.
 
 ###### Art. 76 Avis au témoin
@@ -2343,7 +2343,7 @@ En ce qui concerne l’action civile, la révision peut être demandée:
 Peuvent demander la révision:
 
 - a. l’auditeur;
-- [tab] b.[^244] le condamné ou, s’il est décédé, ses parents et alliés en ligne ascendante ou descendante, ses frères et sœurs, ainsi que son conjoint ou son partenaire enregistré;
+- b.[^244] le condamné ou, s’il est décédé, ses parents et alliés en ligne ascendante ou descendante, ses frères et sœurs, ainsi que son conjoint ou son partenaire enregistré;
 - c. le représentant légal du condamné;
 - d.[^245] la partie plaignante si elle était déjà partie à la procédure auparavant et dans la mesure où le jugement touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières;
 - e.[^246] le tiers touché par une confiscation.
@@ -2505,7 +2505,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^259]
 [^33]: Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^34]: Introduit par l’annexe ch. II 6 de la loi du 13 déc. 2002 sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
 [^35]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette mod. dans tout le texte.
-[^36]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^36]: Introduit par l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^37]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^38]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^39]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
@@ -2542,7 +2542,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^259]
 [^70]: RS 321.0
 [^71]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^72]: RS 321.0
-[^73]: Nouvelle teneur selon l’annexe 2 ch. 3/1 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^73]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 16 juin 2023 portant révision du droit pénal en matière sexuelle, en vigueur depuis le 1er juil. 2024 (RO 2024 27; FF 2018 2889; 2022 687, 1011).
 [^74]: RS 312.0
 [^75]: Introduit par l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^76]: Introduit par l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
@@ -2569,7 +2569,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^259]
 [^97]: Introduit par l’annexe ch. 16 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 3 de la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, avec effet au 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
 [^98]: Anciennement avant l’art. 73a. Introduite par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^99]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-[^100]: Nouvelle teneur selon l’annexe 2 ch. 3/2 de la LF du 17 juin 2022, en vigueur depuis le 1er juil. 2023 (RO 2023 468; FF 2019 6351).
+[^100]: Nouvelle teneur selon le ch. III de la LF du 16 juin 2023 portant révision du droit pénal en matière sexuelle, en vigueur depuis le 1er juil. 2024 (RO 2024 27; FF 2018 2889; 2022 687, 1011).
 [^101]: RS 321.0
 [^102]: RS 312.0
 [^103]: Nouvelle teneur selon le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
@@ -2591,7 +2591,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^259]
 [^119]: Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
 [^120]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^121]: Introduite par l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^122]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57, FF 2015 7925).
+[^122]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022 relative à l’encouragement de la formation dans le domaine des soins infirmiers, en vigueur depuis le 1er juil. 2024 (RO 2024 212; FF 2022 1498).
 [^123]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^124]: RS 321.0
 [^125]: RS 311.0
@@ -2607,12 +2607,12 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^259]
 [^135]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^136]: RS 311.0
 [^137]: Nouvelle teneur selon l’annexe ch. 10 de la loi du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^138]: Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^138]: Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^139]: Abrogé par le ch. I de la LF du 17 juin 2016, avec effet au 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^140]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^141]: RS 510.10
 [^142]: RS 170.32
-[^143]: Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^143]: Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^144]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^145]: RS 311.0
 [^146]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
