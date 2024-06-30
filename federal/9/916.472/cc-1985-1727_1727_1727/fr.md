@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20230101-fr-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20240701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>concernant les émoluments perçus <br>par l’Office fédéral de
 
 (Ordonnance sur les émoluments de l’OSAV, OEmol-OSAV)[^1]
 
-du 30 octobre 1985 (État le 1<sup>er</sup> janvier 2023)
+du 30 octobre 1985 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 7, al. 2, de la loi du 16 décembre 2005 sur la protection des animaux<sup>[^2]</sup>, <br>vu l’art. 45, al. 2, de la loi du 9 octobre 1992 sur les denrées alimentaires<sup>[^3]</sup>, <br>vu l’art. 56 de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties<sup>[^4]</sup>, <br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration<sup>[^5]</sup>, <br>vu l’art. 65, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques<sup>[^6]</sup>,<br>vu l’art. 20, al. 4, de la loi fédérale du 16 mars 2012 sur la circulation<br>des espèces de faune et de flore protégées<sup>[^7]</sup> <br>en exécution de l’annexe 11 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles<sup>[^8]</sup><br>en exécution de l’Accord du 17 novembre 2010 entre la Confédération suisse et la Nouvelle-Zélande sur les mesures sanitaires applicables au commerce d’animaux vivants et de produits animaux<sup>[^9]</sup>,[^10]
+vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2], <br>vu l’art. 20, al. 4, de la loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées[^3], <br>vu l’art. 7, al. 2, de la loi du 16 décembre 2005 sur la protection des animaux[^4], <br>vu l’art. 65, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques[^5], <br>vu l’art. 58, al. 2, de la loi du 20 juin 2014 sur les denrées alimentaires[^6], <br>vu les art. 45*c*, al. 4, et 56 de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^7], <br>en exécution de l’annexe 11 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles[^8],<br>en exécution de l’Accord du 17 novembre 2010 entre la Confédération suisse et la Nouvelle‑Zélande sur les mesures sanitaires applicables au commerce d’animaux vivants et de produits animaux[^9],[^10]
 
 arrête:
 
@@ -124,29 +124,33 @@ Les émoluments pour les lots transitant de pays tiers à pays tiers sont fixés
 
 ###### Art. 17a[^36] Lots destinés à l’importation ou au transit présentés sans notification préalable
 
-Un émolument supplémentaire de 150 francs est perçu pour le surcroît de travail occasionné par les lots importés ou en transit qui n’ont pas fait l’objet d’une notification préalable comme l’exige l’art. 18 de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers[^37].
+Un émolument supplémentaire de 150 francs est perçu pour le surcroît de travail occasionné par les lots importés ou en transit qui n’ont pas fait l’objet d’une notification préalable comme l’exige l’art. 18 de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers (OITE‑PT)[^37].
 
 ###### Art. 17b[^38] Décision relative aux mesures concernant les lots non conformes
 
-L’OSAV perçoit un émolument de 120 francs pour les décisions de refoulement, pour la transformation ou la confiscation des lots destinés à l’importation ou au transit.
+L’OSAV perçoit un émolument de 120 francs pour toute décision relative aux mesures visées aux art. 68 OITE‑PT[^39], 30 de l’ordonnance du 28 novembre 2014 concernant l’importation, le transit et l’exportation d’animaux de compagnie (OITE-AC)[^40], 28 à 28*b* et 34 à 38 de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées[^41].
 
-###### Art. 18[^39] Autorisations et permis
+###### Art. 18[^42] Autorisations et permis
 
-<sup>1</sup> L’émolument perçu pour la délivrance d’une autorisation selon l’ordonnance du 28 novembre 2014 concernant l’importation, le transit et l’exportation d’animaux de compagnie[^40] est de 40 francs.
+<sup>1</sup> L’émolument perçu pour la délivrance d’une autorisation au titre de l’art. 12 OITE-PT[^43] ou de l’OITE-AC[^44] est de 60 francs.[^45]
 
-<sup>1bis</sup> L’émolument pour l’autorisation visée à l’art. 12 de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers[^41] s’élève à 40 francs si le lot, conformément à cette autorisation, n’est pas soumis à un contrôle vétérinaire de frontière.[^42]
+<sup>1bis</sup> …[^46]
 
-<sup>1ter</sup> L’émolument pour l’autorisation visée à l’art. 7 de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les États membres de l’UE, l’Islande et la Norvège[^43] est de 40 à 100 francs.[^44]
+<sup>1ter</sup> L’émolument pour l’autorisation visée à l’art. 7 de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les États membres de l’UE, l’Islande, la Norvège et l’Irlande du Nord (OITE-UE)[^47] est de 40 à 100 francs.[^48]
 
 <sup>2</sup> Les émoluments perçus pour la délivrance d’autres autorisations et permis sont compris dans les tarifs fixés aux art. 15 à 17.
 
-## Section 2[^45] Autorisations et certificats d’exportation
+<sup>3</sup> L’émolument perçu pour l’annulation d’une autorisation visée à l’al. 1, 1<sup>ter</sup> ou 2 est de 20 francs.[^49]
+
+## Section 2[^50] Autorisations et certificats d’exportation
 
 ###### Art. 19
 
-<sup>1</sup> Les émoluments pour les autorisations visées aux art. 52 de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers[^46] et 27 de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits avec les États membres de l’UE, l’Islande et la Norvège[^47] sont de 40 à 100 francs.
+<sup>1</sup> Les émoluments pour les autorisations visées aux art. 52 OITE-PT[^51] et 27 OITE-UE[^52] sont de 40 à 100 francs.[^53]
 
 <sup>2</sup> Les émoluments pour les autres autorisations et certificats d’exportation sont de 10 à 60 francs.
+
+<sup>3</sup> L’émolument perçu pour l’annulation d’une autorisation visée à l’al. 2 est de 10 francs.[^54]
 
 ## Section 3 Autorisation de systèmes de stabulation et d’aménagements d’étables
 
@@ -165,25 +169,25 @@ L’OSAV perçoit un émolument de 120 francs pour les décisions de refoulement
 
 Les débours ci-après sont facturés en plus des émoluments:
 
-- a. les débours pour nuitées en cas de visites d’exploitations de plusieurs jours d’après le règlement des fonctionnaires (1) du 10 novembre 1959[^48];
+- a. les débours pour nuitées en cas de visites d’exploitations de plusieurs jours d’après le règlement des fonctionnaires (1) du 10 novembre 1959[^55];
 - b. les débours pour matériel;
-- c. [^49] les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du 23 avril 2008 sur la protection des animaux[^50]).
+- c. [^56] les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du 23 avril 2008 sur la protection des animaux[^57]).
 
 ## Section 3a …
 
-###### Art. 20a[^51]
+###### Art. 20a[^58]
 
 ## Section 4 …
 
-###### Art. 21[^52]
+###### Art. 21[^59]
 
-###### Art. 21a[^53]
+###### Art. 21a[^60]
 
 ## Section 5 …
 
-###### Art. 22[^54]
+###### Art. 22[^61]
 
-## Section 6[^55] Laboratoires de diagnostic
+## Section 6[^62] Laboratoires de diagnostic
 
 ###### Art. 23
 
@@ -191,35 +195,35 @@ Pour l’agrément d’un laboratoire de diagnostic, de même que pour la révoc
 
 ## Section 7 …
 
-###### Art. 24[^56]
+###### Art. 24[^63]
 
-## Section 8[^57] Formation qualifiante et examens des organes chargés d’exercer des fonctions dans le secteur vétérinaire public[^58]
+## Section 8[^64] Formation qualifiante et examens des organes chargés d’exercer des fonctions dans le secteur vétérinaire public[^65]
 
 ###### Art. 24a
 
-<sup>1</sup> Pour la formation qualifiante des organes chargés d’assumer des fonctions dans le secteur vétérinaire public, l’OSAV perçoit les montants maximaux suivants à titre d’émoluments:[^59]
+<sup>1</sup> Pour la formation qualifiante des organes chargés d’assumer des fonctions dans le secteur vétérinaire public, l’OSAV perçoit les montants maximaux suivants à titre d’émoluments:[^66]
 
 |  | Fr. |
 |---|---|
 | a. formation de vétérinaire officiel | 4000.– |
 | b. formation de vétérinaire officiel dirigeant | 2500.– |
 | c. formation d’expert officiel | 2500.– |
-| d.[^60] formation d’assistant officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viandes | 1000.– |
-| e.[^61] formation d’assistant officiel affecté à d’autres tâches | 1000.– |
+| d.[^67] formation d’assistant officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viandes | 1000.– |
+| e.[^68] formation d’assistant officiel affecté à d’autres tâches | 1000.– |
 
-<sup>2</sup> Pour l’examen, il perçoit les émoluments suivants:[^62]
+<sup>2</sup> Pour l’examen, il perçoit les émoluments suivants:[^69]
 
 |  | Fr. |
 |---|---|
 | a. examen de vétérinaire officiel | 800.– |
 | b. examen de vétérinaire officiel dirigeant | 600.– |
 | c. examen d’expert officiel | 600.– |
-| d.[^63] examen d’assistant officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viandes | 400.– |
-| e.[^64] examen d’assistant officiel affecté à d’autres tâches | 400.– |
+| d.[^70] examen d’assistant officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viandes | 400.– |
+| e.[^71] examen d’assistant officiel affecté à d’autres tâches | 400.– |
 
 <sup>3</sup> Pour la délivrance du certificat de capacité aux candidats qui ont réussi l’examen, il prélève un émolument de 50 francs.
 
-## Section 9[^65] Utilisation du système informatique animex-ch[^66]
+## Section 9[^72] Utilisation du système informatique animex-ch[^73]
 
 ###### Art. 24b
 
@@ -235,11 +239,11 @@ Pour l’agrément d’un laboratoire de diagnostic, de même que pour la révoc
 
 <sup>2</sup> Si l’OSAV assume des tâches d’un canton qui ne travaille pas avec le système informatique animex-ch, l’émolument est deux fois supérieur au montant fixé à l’al. 1.
 
-## Section 10[^67] Homologation des produits phytosanitaires
+## Section 10[^74] Homologation des produits phytosanitaires
 
 ###### Art. 24c
 
-L’OSAV prélève les émoluments suivants pour les examens et contrôles visés dans l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^68]:
+L’OSAV prélève les émoluments suivants pour les examens et contrôles visés dans l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^75]:
 
 |  | Fr. |
 |---|---|
@@ -260,12 +264,12 @@ L’OSAV prélève les émoluments suivants pour les examens et contrôles visé
 
 Sont abrogés:
 
-- 1. l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral[^69];
-- 2. le tarif des taxes du 1<sup>er</sup> avril 1972 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement en République fédérale d’Allemagne ou en Autriche[^70].
+- 1. l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral[^76];
+- 2. le tarif des taxes du 1<sup>er</sup> avril 1972 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement en République fédérale d’Allemagne ou en Autriche[^77].
 
 ###### Art. 26 Disposition transitoire
 
-L’ordonnance du 13 juin 1977[^71] reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du 13 juin 1977[^78] reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 27 Entrée en vigueur
 
@@ -274,15 +278,15 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1986.
 Annexe
 
 [^1]: Tit. introduit par l’annexe 2 ch. 2 de l’O du 1er sept. 2010 sur le système informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011 (RO 2010 3953).
-[^2]: RS 455
-[^3]: RS 817.0
-[^4]: RS 916.40
-[^5]: RS 172.010
-[^6]: RS 812.21
-[^7]: RS 453
+[^2]: RS 172.010
+[^3]: RS 453
+[^4]: RS 455
+[^5]: RS 812.21
+[^6]: RS 817.0
+[^7]: RS 916.40
 [^8]: RS 0.916.026.81
 [^9]: RS 0.916.443.961.41
-[^10]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+[^10]: Nouvelle teneur selon le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
 [^11]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2709).
 [^13]: RS 172.041.1
@@ -308,39 +312,46 @@ Annexe
 [^33]: Introduit par l’annexe ch. II 4 de l’O du 4 sept. 2013 sur la circulation des espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
 [^34]: RS 916.20
 [^35]: Introduit par l’annexe ch. II 4 de l’O du 4 sept. 2013 (RO 2013 3111). Nouvelle teneur selon l’annexe 8 ch. 6 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-[^36]: Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 4193). Nouvelle teneur selon l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+[^36]: Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 4193). Nouvelle teneur selon le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
 [^37]: RS 916.443.10
-[^38]: Introduit par l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-[^39]: Nouvelle teneur selon l’annexe 6 ch. II 4 de l’O du 28 nov. 2014 concernant l’importation, le transit et l’exportation d’animaux de compagnie, en vigueur depuis le 29 déc. 2014 (RO 2014 4521).
+[^38]: Introduit par l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers (RO 2015 5201). Nouvelle teneur selon le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
+[^39]: RS 916.443.10
 [^40]: RS 916.443.14
-[^41]: RS 916.443.10
-[^42]: Introduit par l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-[^43]: RS 916.443.11
-[^44]: Introduit par l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-[^45]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-[^46]: RS 916.443.10
+[^41]: RS 453.0
+[^42]: Nouvelle teneur selon l’annexe 6 ch. II 4 de l’O du 28 nov. 2014 concernant l’importation, le transit et l’exportation d’animaux de compagnie, en vigueur depuis le 29 déc. 2014 (RO 2014 4521).
+[^43]: RS 916.443.10
+[^44]: RS 916.443.14
+[^45]: Nouvelle teneur selon le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
+[^46]: Introduit par l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers (RO 2015 5201). Abrogé par le ch. II 2 de l’O du 31 mai 2024, avec effet au 1er juil. 2024 (RO 2024 267).
 [^47]: RS 916.443.11
-[^48]: [RO 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320, 1974 1, 1976 2699, 1977 1413 ch. I et II 2155, 1979 1287, 1982 938, 1984 394 1285, 1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3, 1993 820 annexe ch. 1 1565 art. 13 al. 1 2812, 1994 2 269 364, 1995 3 3867 annexe ch. 8 5067, 1997 230 299, 1998 726, 2000 419 annexe ch. 1 2953. RO 2001 2197 annexe ch. I 2]
-[^49]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er sept. 2010 sur le système informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011 (RO 2010 3953).
-[^50]: RS 455.1
-[^51]: Introduite par l’annexe 3 ch. 5 de l’O du 1er mars 1995 sur l’hygiène des viandes (RO 1995 1666). Abrogé par l’annexe ch. 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
-[^52]: Abrogé par le ch. I de l’O du 18 avr. 2007, avec effet au 1er juil. 2007 (RO 2007 2785).
-[^53]: Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux (RO 1988 800). Abrogé par l’annexe ch. 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
-[^54]: Abrogé par l’annexe ch. 4 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
-[^55]: Nouvelle teneur par l’annexe ch. 3 de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4255).
-[^56]: Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1422).
-[^57]: Introduite par l’annexe 3 ch. 5 de l’O du 1er mars 1995 sur l’hygiène des viandes, (RO 1995 1666). Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 24 janv. 2007 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er avr. 2007 (RO 2007 561).
-[^58]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-[^59]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-[^60]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-[^61]: Introduite par l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-[^62]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-[^63]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-[^64]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-[^65]: Introduite par l’annexe 2 ch. 2 de l’O du 1er sept. 2010 sur le système informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2012 (RO 2010 3953).
-[^66]: Nouvelle expression selon le ch. III 2 de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926). Il a été tenu compte de cette mod. dans tout le texte.
-[^67]: Introduite par l’annexe ch. 4 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^68]: RS 916.161
-[^69]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
-[^70]: [RO 1972 791]
-[^71]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
+[^48]: Introduit par l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers (RO 2015 5201). Nouvelle teneur selon le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
+[^49]: Introduit par le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
+[^50]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+[^51]: RS 916.443.10
+[^52]: RS 916.443.11
+[^53]: Nouvelle teneur selon le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
+[^54]: Introduit par le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
+[^55]: [RO 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320, 1974 1, 1976 2699, 1977 1413 ch. I et II 2155, 1979 1287, 1982 938, 1984 394 1285, 1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3, 1993 820 annexe ch. 1 1565 art. 13 al. 1 2812, 1994 2 269 364, 1995 3 3867 annexe ch. 8 5067, 1997 230 299, 1998 726, 2000 419 annexe ch. 1 2953. RO 2001 2197 annexe ch. I 2]
+[^56]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er sept. 2010 sur le système informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011 (RO 2010 3953).
+[^57]: RS 455.1
+[^58]: Introduite par l’annexe 3 ch. 5 de l’O du 1er mars 1995 sur l’hygiène des viandes (RO 1995 1666). Abrogé par l’annexe ch. 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
+[^59]: Abrogé par le ch. I de l’O du 18 avr. 2007, avec effet au 1er juil. 2007 (RO 2007 2785).
+[^60]: Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux (RO 1988 800). Abrogé par l’annexe ch. 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
+[^61]: Abrogé par l’annexe ch. 4 de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
+[^62]: Nouvelle teneur par l’annexe ch. 3 de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4255).
+[^63]: Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1422).
+[^64]: Introduite par l’annexe 3 ch. 5 de l’O du 1er mars 1995 sur l’hygiène des viandes, (RO 1995 1666). Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 24 janv. 2007 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er avr. 2007 (RO 2007 561).
+[^65]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^66]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^67]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^68]: Introduite par l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^69]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^70]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^71]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^72]: Introduite par l’annexe 2 ch. 2 de l’O du 1er sept. 2010 sur le système informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2012 (RO 2010 3953).
+[^73]: Nouvelle expression selon le ch. III 2 de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926). Il a été tenu compte de cette mod. dans tout le texte.
+[^74]: Introduite par l’annexe ch. 4 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^75]: RS 916.161
+[^76]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
+[^77]: [RO 1972 791]
+[^78]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]

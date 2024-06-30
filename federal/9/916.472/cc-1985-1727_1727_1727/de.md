@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20230101-de-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20240701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,11 @@ Verordnung<br>über die Gebühren des Bundesamtes <br>für Lebensmittelsicherhei
 
 (Gebührenverordnung BLV)<sup>[^1]</sup>
 
-vom 30. Oktober 1985 (Stand am 1. Januar 2023)
+vom 30. Oktober 1985 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 7 Absatz 2 des Tierschutzgesetzes vom 16. Dezember 2005<sup>[^2]</sup>, <br>Artikel 45 Absatz 2 des Lebensmittelgesetzes vom 9. Oktober 1992<sup>[^3]</sup>, <br>Artikel 56 des Tierseuchengesetzes vom 1. Juli 1966<sup>[^4]</sup>, <br>Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997<sup>[^5]</sup>, <br>Artikel 65 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 2000<sup>[^6]</sup>,<br>Artikel 20 Absatz 4 des Bundesgesetzes vom 16. März 2012<sup>[^7]</sup> über den Verkehr <br>mit Tieren und Pflanzen geschützter Arten <br>sowie in Ausführung von Anhang 11 des Abkommens vom 21. Juni 1999<sup>[^8]</sup> zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen
-
-und des Abkommens vom 17. November 2010<sup>[^9]</sup> zwischen der Schweizerischen Eidgenossenschaft und Neuseeland über veterinärhygienische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen,[^10]
+gestützt auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2], <br>Artikel 20 Absatz 4 des Bundesgesetzes vom 16. März 2012[^3] über den Verkehr mit Tieren und Pflanzen geschützter Arten, <br>Artikel 7 Absatz 2 des Tierschutzgesetzes vom 16. Dezember 2005[^4], <br>Artikel 65 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 2000[^5], <br>Artikel 58 Absatz 2 des Lebensmittelgesetzes vom 20. Juni 2014[^6] <br>und die Artikel 45*c* Absatz 4 und 56 des Tierseuchengesetzes vom 1. Juli 1966[^7] <br>sowie in Ausführung von Anhang 11 des Abkommens vom 21. Juni 1999[^8] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen <br>und des Abkommens vom 17. November 2010[^9] zwischen der Schweizerischen Eidgenossenschaft und Neuseeland über veterinärhygienische Massnahmen im Handel mit lebenden Tieren und tierischen Erzeugnissen,[^10]
 
 verordnet:
 
@@ -118,7 +116,7 @@ Die Gebühren für die Kontrollen von Sendungen durch die Kontrollorgane nach Ar
 
 ###### Art. 16[^37] Durchfuhrsendungen nach einem Mitgliedstaat der <br>Europäischen Union
 
-- [tab] Für Durchfuhrsendungen nach der Europäischen Union werden die Ansätze nach Artikel 15 erhoben.
+Für Durchfuhrsendungen nach der Europäischen Union werden die Ansätze nach Artikel 15 erhoben.
 
 ###### Art. 17[^38] Durchfuhrsendungen aus Drittstaaten nach Drittstaaten
 
@@ -126,29 +124,33 @@ Für Sendungen aus Drittstaaten, die für Drittstaaten bestimmt sind, beträgt d
 
 ###### Art. 17a[^39] Ein- und Durchfuhrsendungen ohne Voranmeldung
 
-Für Sendungen, die ohne die nach Artikel 18 der Verordnung vom 18. November 2015[^40] über die Ein‑, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten erforderliche Voranmeldung eingeführt oder durchgeführt werden, wird für die Umtriebe eine Zusatzgebühr von 150 Franken erhoben.
+Für Sendungen, die ohne die nach Artikel 18 der Verordnung vom 18. November 2015[^40] über die Ein‑, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS) erforderliche Voranmeldung eingeführt oder durchgeführt werden, wird für die Umtriebe eine Zusatzgebühr von 150 Franken erhoben.
 
 ###### Art. 17b[^41] Verfügung von Massnahmen bei mangelhaften Sendungen
 
-Für die Verfügung der Rückweisung, Verarbeitung oder Einziehung von Ein- oder Durchfuhrsendungen erhebt das BLV eine Gebühr von 120 Franken.
+Für die Verfügung von Massnahmen nach Artikel 68 EDAV-DS[^42], Artikel 30 der Verordnung vom 28. November 2014[^43] über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) sowie den Artikeln 28–28*b* und 34–38 der Verordnung vom 4. September 2013[^44] über den Verkehr mit Tieren und Pflanzen geschützter Arten erhebt das BLV eine Gebühr von 120 Franken.
 
-###### Art. 18[^42] Bewilligungen
+###### Art. 18[^45] Bewilligungen
 
-<sup>1</sup> Die Gebühr für eine Bewilligung nach der Verordnung vom 28. November 2014[^43] über die Ein-, Durch- und Ausfuhr von Heimtieren beträgt 40 Franken.
+<sup>1</sup> Die Gebühr für eine Bewilligung nach Artikel 12 EDAV-DS[^46] oder nach der EDAV‑Ht[^47] beträgt 60 Franken.[^48]
 
-<sup>1bis</sup> Die Gebühr für eine Bewilligung nach Artikel 12 der Verordnung vom 18. November 2015[^44] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten beträgt 40 Franken, wenn die Sendung gemäss dieser Bewilligung nicht durch den grenztierärztlichen Dienst kontrolliert werden muss.[^45]
+<sup>1bis</sup> …[^49]
 
-<sup>1ter</sup> Die Gebühr für eine Bewilligung nach Artikel 7 der Verordnung vom 18. November 2015[^46] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen beträgt 40–100 Franken.[^47]
+<sup>1ter</sup> Die Gebühr für eine Bewilligung nach Artikel 7 der Verordnung vom 18. November 2015[^50] über die Ein‑, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU) beträgt 40–100 Franken.[^51]
 
 <sup>2</sup> Die Gebühren für andere Bewilligungen sind in den Ansätzen nach den Artikeln 15–17 inbegriffen.
 
-## 2. Abschnitt:[^48] Ausfuhrbewilligungen und -bescheinigungen
+<sup>3</sup> Die Gebühr für die Annulation einer Bewilligung nach den Absätzen 1, 1<sup>ter</sup>und 2 beträgt 20 Franken.[^52]
+
+## 2. Abschnitt:[^53] Ausfuhrbewilligungen und -bescheinigungen
 
 ###### Art. 19
 
-<sup>1</sup> Die Gebühren für die Bewilligungen nach Artikel 52 der Verordnung vom 18. November 2015[^49] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten und nach Artikel 27 der Verordnung vom 18. November 2015[^50] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen betragen 40–100 Franken.
+<sup>1</sup> Die Gebühren für die Bewilligungen nach Artikel 52 EDAV-DS[^54] und nach Artikel 27 EDAV-EU[^55] betragen 40–100 Franken.[^56]
 
 <sup>2</sup> Die Gebühren für andere Ausfuhrbewilligungen und -bescheinigungen betragen 10–60 Franken.
+
+<sup>3</sup> Die Gebühr für die Annulation einer Bewilligung nach Absatz 2 beträgt 10 Franken.[^57]
 
 ## 3. Abschnitt: Bewilligung von Aufstallungssystemen und Stalleinrichtungen
 
@@ -167,25 +169,25 @@ Für die Verfügung der Rückweisung, Verarbeitung oder Einziehung von Ein- oder
 
 Zusätzlich zu den Gebühren werden die folgenden Auslagen in Rechnung gestellt:
 
-- a. die Auslagen für Übernachtungen bei mehrtägigen Betriebsbesuchen nach der Beamtenordnung (1) vom 10. November 1959[^51];
+- a. die Auslagen für Übernachtungen bei mehrtägigen Betriebsbesuchen nach der Beamtenordnung (1) vom 10. November 1959[^58];
 - b. die Auslagen für Material;
-- c.[^52] die Auslagen für die praktische Prüfung (Art. 82 Abs. 2 der Tierschutzverordnung vom 23. April 2008[^53]).
+- c.[^59] die Auslagen für die praktische Prüfung (Art. 82 Abs. 2 der Tierschutzverordnung vom 23. April 2008[^60]).
 
 ## 3a. Abschnitt: …
 
-###### Art. 20a[^54]
+###### Art. 20a[^61]
 
 ## 4. Abschnitt: …
 
-###### Art. 21[^55]
+###### Art. 21[^62]
 
-###### Art. 21a[^56]
+###### Art. 21a[^63]
 
 ## 5. Abschnitt: …
 
-###### Art. 22[^57]
+###### Art. 22[^64]
 
-## 6. Abschnitt:[^58] Diagnostische Laboratorien
+## 6. Abschnitt:[^65] Diagnostische Laboratorien
 
 ###### Art. 23
 
@@ -193,23 +195,23 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 
 ## 7. Abschnitt: …
 
-###### Art. 24[^59]
+###### Art. 24[^66]
 
-## 8. Abschnitt:[^60] Weiterbildung und Prüfung für Funktionen im öffentlichen Veterinärwesen[^61]
+## 8. Abschnitt:[^67] Weiterbildung und Prüfung für Funktionen im öffentlichen Veterinärwesen[^68]
 
 ###### Art. 24a
 
-<sup>1</sup> Das BLV erhebt für die Weiterbildung im öffentlichen Veterinärwesen höchstens folgende Gebühr:[^62]
+<sup>1</sup> Das BLV erhebt für die Weiterbildung im öffentlichen Veterinärwesen höchstens folgende Gebühr:[^69]
 
 |  | Fr. |
 |---|---|
 | a. für amtliche Tierärztinnen und Tierärzte | 4000.– |
 | b. für leitende amtliche Tierärztinnen und Tierärzte | 2500.– |
 | c. für amtliche Fachexpertinnen und Fachexperten | 2500.– |
-| d.[^63] für amtliche Fachassistentinnen und Fachassistente Schlachttier- und Fleischuntersuchung | 1000.– |
+| d.[^70] für amtliche Fachassistentinnen und Fachassistente Schlachttier- und Fleischuntersuchung | 1000.– |
 | [tab] |  |
 | [tab] |  |
-| e.[^64] für amtliche Fachassistentinnen und Fachassistenten <br>für weitere Aufgaben | 1000.– |
+| e.[^71] für amtliche Fachassistentinnen und Fachassistenten <br>für weitere Aufgaben | 1000.– |
 
 <sup>2</sup> Es erhebt für die Prüfung folgende Gebühren:
 
@@ -217,12 +219,12 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 |---|---|
 | b. für leitende amtliche Tierärztinnen und Tierärzte | 600.– |
 | c. für amtliche Fachexpertinnen und Fachexperten | 600.– |
-| d.[^65] für amtliche Fachassistentinnen und Fachassistente Schlachttier- und Fleischuntersuchung | 400.– |
-| e.[^66] für amtliche Fachassistentinnen und Fachassistenten für weitere Aufgaben | 400.– |
+| d.[^72] für amtliche Fachassistentinnen und Fachassistente Schlachttier- und Fleischuntersuchung | 400.– |
+| e.[^73] für amtliche Fachassistentinnen und Fachassistenten für weitere Aufgaben | 400.– |
 
 <sup>3</sup> Es erhebt für das Ausstellen des Fähigkeitszeugnisses nach bestandener Prüfung eine Gebühr von 50 Franken.
 
-## 9. Abschnitt:[^67] Benutzung des Informationssystems Animex-ch[^68]
+## 9. Abschnitt:[^74] Benutzung des Informationssystems Animex-ch[^75]
 
 ###### Art. 24b
 
@@ -233,17 +235,16 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 | a. Abwicklung von Bewilligungen für Tierversuche oder <br>Versuchstierhaltungen, einschliesslich Berichte | <br>200.– bis 300.– |
 | b. Abwicklung von Bewilligungen für die Ergänzung eines Tierversuchs oder einer Versuchstierhaltung | <br>60.– bis 80.– |
 | c. Abwicklung von Entscheiden zu belasteten Linien und Stämmen (Art. 127 TSchV) | <br>200.– bis 300.– |
-| [tab] |  |
 | d. Abwicklung von Ergänzungen zu Entscheiden zu belasteten Linien und Stämmen (Art. 127 TSchV) | <br>60.– bis 80.– |
 | e. jährlich für die Akkreditierung einer Person einschliesslich des fortlaufenden Managements der Aus-, Weiter- und Fortbildung | <br><br>60.– bis 80.– |
 
 <sup>2</sup> Übernimmt das BLV die Aufgaben eines Kantons, der selbst nicht mit dem Informationssystem Animex-ch arbeitet, so beträgt die Gebühr das Zweifache des Betrages nach Absatz 1.
 
-## 10. Abschnitt:[^69] Zulassung von Pflanzenschutzmitteln
+## 10. Abschnitt:[^76] Zulassung von Pflanzenschutzmitteln
 
 ###### Art. 24c
 
-Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010<sup>[^70]</sup> (PSMV) folgende Gebühren:
+Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010<sup>[^77]</sup> (PSMV) folgende Gebühren:
 
 |  | Fr. |
 |---|---|
@@ -264,12 +265,12 @@ Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmit
 
 Es werden aufgehoben:
 
-- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^71];
-- 2. der Gebührentarif vom 1. April 1972[^72] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
+- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^78];
+- 2. der Gebührentarif vom 1. April 1972[^79] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
 
 ###### Art. 26 Übergangsbestimmung
 
-Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^73].
+Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^80].
 
 ###### Art. 27 Inkrafttreten
 
@@ -278,15 +279,15 @@ Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 Anhang
 
 [^1]: Kurztitel eingefügt gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011 (AS 2010 3953).
-[^2]: SR 455
-[^3]: SR 817.0
-[^4]: SR 916.40
-[^5]: SR 172.010
-[^6]: SR 812.21
-[^7]: SR 453
+[^2]: SR 172.010
+[^3]: SR 453
+[^4]: SR 455
+[^5]: SR 812.21
+[^6]: SR 817.0
+[^7]: SR 916.40
 [^8]: SR 0.916.026.81
 [^9]: SR 0.916.443.961.41
-[^10]: Fassung gemäss Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^10]: Fassung gemäss Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
 [^11]: Fassung gemäss Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
 [^12]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
 [^13]: SR 172.041.1
@@ -315,38 +316,45 @@ Anhang
 [^36]: Eingefügt durch Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten (AS 2013 3111). Fassung gemäss Anhang 8 Ziff. 6 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
 [^37]: Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007 (AS 2007 2785).
 [^38]: Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007 (AS 2007 2785).
-[^39]: Eingefügt durch Ziff. I der V vom 27. Aug. 2008 (AS 2008 4193). Fassung gemäss Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^39]: Eingefügt durch Ziff. I der V vom 27. Aug. 2008 (AS 2008 4193). Fassung gemäss Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
 [^40]: SR 916.443.10
-[^41]: Eingefügt durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^42]: Fassung gemäss Anhang 6 Ziff. II 4 der V vom 28. Nov. 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren, in Kraft seit 29. Dez. 2014 (AS 2014 4521).
+[^41]: Eingefügt durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (AS 2015 5201). Fassung gemäss Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
+[^42]: SR 916.443.10
 [^43]: SR 916.443.14
-[^44]: SR 916.443.10
-[^45]: Eingefügt durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^46]: SR 916.443.11
-[^47]: Eingefügt durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^48]: Fassung gemäss Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^49]: SR 916.443.10
+[^44]: SR 453.0
+[^45]: Fassung gemäss Anhang 6 Ziff. II 4 der V vom 28. Nov. 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren, in Kraft seit 29. Dez. 2014 (AS 2014 4521).
+[^46]: SR 916.443.10
+[^47]: SR 916.443.14
+[^48]: Fassung gemäss Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
+[^49]: Eingefügt durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (AS 2015 5201). Aufgehoben durch Ziff. II 2 der V vom 31. Mai 2024, mit Wirkung seit 1. Juli 2024 (AS 2024 267).
 [^50]: SR 916.443.11
-[^51]: [AS 1959 1103; 1962 279, 1229; 1964 595; 1968 111, 1615; 1971 70; 1973 133, 320; 1974 1; 1976 2699; 1977 1413 Ziff. I und II, 2155; 1979 1287; 1982 938; 1984 394, 1285; 1986 193, 2091; 1987 941; 1988 7; 1989 8, 1217; 1990 102, 1736; 1991 1075, 1078, 1145, 1380, 1642; 1992 3; 1993 820 Anhang Ziff. 1, 1565 Art. 13 Abs. 1, 2812; 1994 2, 269, 364; 1995 3, 3867 Anhang Ziff. 8, 5067; 1997 230, 299; 1998 726; 2000 419 Anhang Ziff. 1, 2953. AS 2001 2197 Anhang Ziff. I 2]
-[^52]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011 (AS 2010 3953).
-[^53]: SR 455.1
-[^54]: Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666). Aufgehoben durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, mit Wirkung seit 1. Jan. 2016 (AS 2015 5201).
-[^55]: Aufgehoben durch Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2785).
-[^56]: Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988 (AS 1988 800). Aufgehoben durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, mit Wirkung seit 1. Jan. 2016 (AS 2015 5201).
-[^57]: Aufgehoben durch Anhang Ziff. 4 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
-[^58]: Fassung gemäss Anhang Ziff. 3 der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
-[^59]: Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juni 2002 (AS 2002 1422).
-[^60]: Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666). Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007 (AS 2007 561).
-[^61]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^62]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^63]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^64]: Eingefügt durch Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^65]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^66]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^67]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012 (AS 2010 3953).
-[^68]: Ausdruck gemäss Ziff. III 2 der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^69]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^70]: SR 916.161
-[^71]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
-[^72]: [AS 1972 783]
-[^73]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^51]: Eingefügt durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (AS 2015 5201). Fassung gemäss Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
+[^52]: Eingefügt durch Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
+[^53]: Fassung gemäss Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^54]: SR 916.443.10
+[^55]: SR 916.443.11
+[^56]: Fassung gemäss Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
+[^57]: Eingefügt durch Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
+[^58]: [AS 1959 1103; 1962 279, 1229; 1964 595; 1968 111, 1615; 1971 70; 1973 133, 320; 1974 1; 1976 2699; 1977 1413 Ziff. I und II, 2155; 1979 1287; 1982 938; 1984 394, 1285; 1986 193, 2091; 1987 941; 1988 7; 1989 8, 1217; 1990 102, 1736; 1991 1075, 1078, 1145, 1380, 1642; 1992 3; 1993 820 Anhang Ziff. 1, 1565 Art. 13 Abs. 1, 2812; 1994 2, 269, 364; 1995 3, 3867 Anhang Ziff. 8, 5067; 1997 230, 299; 1998 726; 2000 419 Anhang Ziff. 1, 2953. AS 2001 2197 Anhang Ziff. I 2]
+[^59]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011 (AS 2010 3953).
+[^60]: SR 455.1
+[^61]: Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666). Aufgehoben durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, mit Wirkung seit 1. Jan. 2016 (AS 2015 5201).
+[^62]: Aufgehoben durch Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2785).
+[^63]: Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988 (AS 1988 800). Aufgehoben durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, mit Wirkung seit 1. Jan. 2016 (AS 2015 5201).
+[^64]: Aufgehoben durch Anhang Ziff. 4 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
+[^65]: Fassung gemäss Anhang Ziff. 3 der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
+[^66]: Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juni 2002 (AS 2002 1422).
+[^67]: Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666). Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007 (AS 2007 561).
+[^68]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^69]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^70]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^71]: Eingefügt durch Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^72]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^73]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^74]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012 (AS 2010 3953).
+[^75]: Ausdruck gemäss Ziff. III 2 der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^76]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^77]: SR 916.161
+[^78]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^79]: [AS 1972 783]
+[^80]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
