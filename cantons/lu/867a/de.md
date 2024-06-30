@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867a"
 title: "Verordnung zum Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/4186/show_as_json"
+version: "2024-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/4214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11795"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Betreuungs- und Pflegegesetz \*
 
 (BPV)
 
-vom 30.11.2010 (Stand 01.01.2024)
+vom 30.11.2010 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -185,36 +185,36 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>2</sup> Die Leistungserbringer beteiligen sich an der Ausbildung von Betreuungs- und Pflegepersonal. \*
 
-###### § 5b \* Verbände
+<sup>3</sup> Die Förderung der Ausbildung zum Pflegefachmann und zur Pflegefachfrau an höheren Fachschulen (HF) und an Fachhochschulen (FH) richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 18. März 2024[^3]. \*
 
-<sup>1</sup> Der Spitex Kantonalverband Luzern (SKL) und Curaviva Luzern werden ermächtigt, zur Förderung der Ausbildung von Betreuungs- und Pflegepersonal bei Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheimen einen Ausbildungsbeitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die solches Personal ausbilden. \*
+###### § 5b \* Expertengruppe \*
 
-###### § 5c \* Aufsicht
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft setzt eine Expertengruppe ein, welche die Umsetzung der Ausbildungsverpflichtung in der Langzeitpflege begleitet und die Evaluation unterstützt. Dieser gehören je eine Vertretung des Spitex Kantonalverband Luzern (SKL), der Association Spitex privée Suisse, von Curaviva Luzern und von Senesuisse an. \*
 
-<sup>1</sup> Der Regierungsrat ernennt für die Aufsicht und die Kontrolle über die Beitragserhebung und -verteilung der Verbände sowie für die Evaluation der Förderung der Ausbildung eine Kommission. Dieser gehören je eine Vertretung des SKL, der Association Spitex privée Suisse, von Curaviva Luzern, von Senesuisse, des Verbandes Luzerner Gemeinden und des Gesundheits- und Sozialdepartementes an. Die Gemeindevertretung führt den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst. \*
-
-<sup>1<sup>bis</sup></sup> Die Kommission kann für die Kontrolle der Beitragserhebung und -verteilung Dritte beiziehen. Die beitragserhebenden und -verteilenden Verbände haben diesen Einsicht in die Unterlagen zu gewähren und Auskunft zu erteilen. \*
-
-<sup>2</sup> Die Verbände erstellen jährlich einen Bericht zuhanden der Kommission. Dieser gibt insbesondere Aufschluss über die eingezogenen und die ausbezahlten Ausbildungsbeiträge.
-
-<sup>2<sup>bis</sup></sup> … \*
-
-<sup>3</sup> Die Verbände, die Gemeinden und der Kanton tragen die Kosten ihrer Vertretung selbst.
+###### § 5c \* …
 
 ###### § 5d \* Geltungsbereich
 
-<sup>1</sup> Zur Leistung eines Ausbildungsbeitrages an den sachlich zuständigen Verband verpflichtet sind Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheime, die im Kanton Luzern Leistungen gemäss Artikel 25a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^3] erbringen. \*
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft erhebt bei Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheimen zur Förderung der Ausbildung von Betreuungs- und Pflegepersonal im Sinn von Absatz 2 einen Ausbildungsbeitrag und verteilt diesen an diejenigen Leistungserbringer, die solches Personal ausbilden. Zur Ausbildung beziehungsweise zur Leistung eines Ausbildungsbeitrages verpflichtet sind folgende Leistungserbringer: \*
 
 - a. \* …
 - b. \* …
+- c. \* Pflegeheime mit Standort im Kanton Luzern auf der kantonalen Pflegeheimliste gemäss Artikel 39 Absatz 1e und 3 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^4],
+- d. \* Spitex-Organisationen, die im Kanton Luzern zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind.
 
-<sup>1<sup>bis</sup></sup> Leistungserbringer, die sich mittels Verbandsbeitrag, welcher der finanziellen Unterstützung der Ausbildung von Betreuungs- und Pflegepersonal in den Betrieben dient, an der Ausbildung beteiligen oder einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 2006[^4] unterstehen, sind von der Beitragsverpflichtung befreit. \*
+<sup>1<sup>bis</sup></sup> Leistungserbringer sind von der Beitragspflicht befreit, wenn sie \*
 
-<sup>1<sup>ter</sup></sup> Die Ausbildungsverpflichtung für neue Leistungserbringer entsteht bei Betriebseröffnung in der ersten Jahreshälfte ab dem auf die Neueröffnung folgenden Kalenderjahr, bei Betriebseröffnung in der zweiten Jahreshälfte ab dem übernächsten Kalenderjahr. \*
+- a. \* sich mittels Verbandsbeitrag, welcher der finanziellen Unterstützung der Ausbildung von Betreuungs- und Pflegepersonal in den Betrieben dient, an der Ausbildung beteiligen,
+- b. \* einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 2006[^5] unterstehen,
+- c. \* einer Ausbildungsverpflichtung in einem anderen Kanton unterstehen, in der je nach Berechnungsmodell die im Kanton Luzern erbrachten Pflegeleistungen oder das im Kanton Luzern beschäftigte ausgebildete Pflege- und Betreuungspersonal bereits berücksichtigt werden.
 
-<sup>1<sup>quater</sup></sup> Die Dienststelle Soziales und Gesellschaft meldet dem zur Beitragserhebung ermächtigten Verband jeweils zu Jahresbeginn die Pflegeheime sowie die Tages- und Nachtstrukturen, denen sie im Vorjahr erstmals eine Bewilligung nach § 1a erteilt hat. Die Gemeinden melden dem zur Beitragserhebung ermächtigten Verband die Spitex-Organisationen, denen sie im Vorjahr erstmals eine Bewilligung nach § 39 des Gesundheitsgesetzes vom 13. September 2005 (GesG)[^5] erteilt haben, und die Spitex-Organisationen, für deren Pflegeleistungen sie im Vorjahr Restfinanzierungsbeiträge nach Artikel 25a Absatz 5 KVG[^6] geleistet haben. \*
+Die Leistungserbringer haben den entsprechenden Nachweis jährlich zu erbringen.
 
-<sup>2</sup> Als Betreuungs- und Pflegepersonal gelten die Angehörigen folgender Berufe: \*
+<sup>1<sup>ter</sup></sup> Die Ausbildungsverpflichtung für neue Leistungserbringer entsteht ab dem der Betriebseröffnung folgenden Kalenderjahr. \*
+
+<sup>1<sup>quater</sup></sup> Die Gemeinden melden der Dienststelle Soziales und Gesellschaft auf Anfrage die Spitex-Organisationen, denen sie im Vorjahr erstmals eine Bewilligung nach § 39 des Gesundheitsgesetzes vom 13. September 2005 (GesG)[^6] erteilt haben, und die Spitex-Organisationen, für deren Pflegeleistungen sie im Vorjahr Restfinanzierungsbeiträge nach Artikel 25a Absatz 5 KVG[^7] geleistet haben. \*
+
+<sup>2</sup> Als Betreuungs- und Pflegepersonal gemäss dieser Verordnung gelten die Angehörigen folgender Berufe: \*
 
 - a. \* Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe)
   -  Assistent oder Assistentin Gesundheit und Soziales EBA
@@ -223,25 +223,27 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
   -  …
   -  Fachmann oder Fachfrau Betreuung (FaBe) EFZ
 - c. Ausbildungsniveau Tertiärstufe
-  -  dipl. Pflegefachmann oder dipl. Pflegefachfrau HF
-  -  dipl. Pflegefachmann oder dipl. Pflegefachfrau FH
+  -  …
+  -  …
   -  Fachmann oder Fachfrau Langzeitpflege und -betreuung FA
 
 ###### § 5e \* Bemessung der zu erbringenden Ausbildungsleistung
 
-<sup>1</sup> Der sachlich zuständige Verband bestimmt für jeden Leistungserbringer jährlich die zu erbringende Ausbildungsleistung für das laufende Jahr. Diese entspricht dem Total der Soll-Werte für die Betreuungs- und Pflegeberufe der drei Ausbildungsniveaus, abzüglich der für das entsprechende Jahr in einen Berufsbildungsfonds nach Artikel 60 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (BBG)[^7] einbezahlten Grundgebühr und Fachkräftebeiträge. \*
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft bestimmt jährlich für jeden Leistungserbringer die für das laufende Jahr zu erbringende Ausbildungsleistung. Diese entspricht dem Total der Soll-Werte der Ausbildungen in Pflege, abzüglich der für das entsprechende Jahr in einen Berufsbildungsfonds nach Artikel 60 des Bundesgesetzes über die Berufsbildung (BBG) vom 13. Dezember 2002[^8] einbezahlten Grundgebühr und Fachkräftebeiträge. \*
 
-<sup>2</sup> Der Soll-Wert eines Ausbildungsniveaus ist das Produkt der vom Leistungserbringer im vergangenen Jahr im Kanton Luzern erbrachten Pflegestunden im Sinn der KLV, des Bedarfsfaktors dieses Ausbildungsniveaus für die ambulante Krankenpflege oder die Krankenpflege im Pflegeheim sowie der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2.
+<sup>2</sup> Der Soll-Wert eines Ausbildungsniveaus ist das Produkt der vom Leistungserbringer im vergangenen Jahr im Kanton Luzern erbrachten Pflegestunden im Sinn der KLV, des Bedarfsfaktors der Ausbildungsniveaus für die ambulante Krankenpflege oder die Krankenpflege im Pflegeheim sowie der für die jeweiligen Ausbildungsniveaus anrechenbaren Kosten gemäss Anhang 2. \*
 
 <sup>3</sup> Der Bedarfsfaktor eines Ausbildungsniveaus entspricht dem Verhältnis zwischen dem kantonalen Bedarf an entsprechenden Abschlüssen in der ambulanten Krankenpflege oder der Krankenpflege im Pflegeheim gemäss Anhang 3 und den im Vorjahr im Kanton Luzern in der ambulanten Krankenpflege oder der Krankenpflege im Pflegeheim gesamthaft geleisteten Pflegestunden im Sinn der KLV.
 
-<sup>4</sup> Die Leistungserbringer sind verpflichtet, dem sachlich zuständigen Verband die für die Bemessung der zu erbringenden Ausbildungsleistung erforderlichen Daten zur Verfügung zu stellen.
+<sup>4</sup> Die Leistungserbringer sind verpflichtet, der Dienststelle Soziales und Gesellschaft die für die Bemessung der zu erbringenden Ausbildungsleistung erforderlichen Daten zur Verfügung zu stellen. \*
 
 ###### § 5f \* Erbringung der Ausbildungsleistung \*
 
 <sup>1</sup> Die Leistungserbringer bestimmen selbst, in welchen Berufen gemäss § 5d Absatz 2 sie Personal ausbilden, um die Ausbildungsleistung zu erbringen. \*
 
-<sup>2</sup> Sie können die Ausbildungsleistung im eigenen Betrieb erbringen oder Ausbildungsverbünde mit Leistungserbringern im Sinn von § 5d Absatz 1 bilden. Mit Bewilligung des zuständigen Verbandes nach § 5b kann die Ausbildungsleistung auch in einem Ausbildungsverbund mit einem Spital mit Standort im Kanton Luzern erbracht werden. \*
+<sup>2</sup> Sie können die Ausbildungsleistung im eigenen Betrieb erbringen oder Ausbildungsverbünde mit Leistungserbringern im Sinn von § 5d Absatz 1 bilden. Mit Bewilligung der Dienststelle Soziales und Gesellschaft kann bei spezialisierten Angeboten die Ausbildungsleistung auch in einem Ausbildungsverbund mit einem Spital mit Standort im Kanton Luzern erbracht werden. \*
+
+<sup>2<sup>bis</sup></sup> Ausbildungsverbünde bestimmen die Aufteilung der insgesamt zu erfüllenden Ausbildungsleistung auf die beteiligten Betriebe selber. \*
 
 <sup>3</sup> … \*
 
@@ -249,34 +251,34 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 ###### § 5g \* Ermittlung der erbrachten Ausbildungsleistung
 
-<sup>1</sup> Die von einem Leistungserbringer erbrachte Ausbildungsleistung entspricht der Summe der Ist-Werte der drei Ausbildungsniveaus.
+<sup>1</sup> Die von einem Leistungserbringer erbrachte Ausbildungsleistung entspricht der Summe der Ist-Werte der von der Ausbildungsverpflichtung erfassten Ausbildungsniveaus. \*
 
 <sup>2</sup> Der Ist-Wert eines Ausbildungsniveaus ist das Produkt der Zahl der in einem Ausbildungsniveau Auszubildenden und der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2. \*
 
-<sup>3</sup> Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem Beruf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per 31. Dezember des Vorjahres. Sofern sich der Leistungserbringer massgeblich an der Ausbildung beteiligt, können ebenfalls angerechnet werden: \*
+<sup>3</sup> Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem Beruf nach § 5d Absatz 2 oder als Pflegefachmann und Pflegefachfrau HF oder FH führt. Sofern sich der Leistungserbringer massgeblich an der Ausbildung beteiligt, können ebenfalls angerechnet werden: \*
 
 - a. \* Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege und -betreuung FA vorbereiten, für das Ausbildungsniveau Tertiärstufe mit maximal eineinhalb Jahren,
 - b. \* Personen in der ergänzenden Bildung zum Fachmann oder zur Fachfrau Gesundheit beziehungsweise Betreuung EFZ (Validations- und Qualifikationsverfahren) mit maximal zwei Jahren.
 
-<sup>4</sup> Bei Ausbildungsverbünden können die Leistungserbringer den Auszubildenden oder die Auszubildende anteilmässig im Umfang der im jeweiligen Betrieb absolvierten Ausbildungsdauer anrechnen. Praktikantinnen und Praktikanten, die sich in Ausbildung zum dipl. Pflegefachmann HF oder zur dipl. Pflegefachfrau HF befinden, sind nur für den Hauptausbildungsbetrieb anrechenbar. Solche, die sich in Ausbildung zum Fachmann oder zur Fachfrau Gesundheit EFZ oder Betreuung EFZ befinden und deren Praktikum sechs Monate oder weniger dauert, dürfen von dem Leistungserbringer angerechnet werden, mit welchem der Lehrvertrag besteht. \*
+<sup>4</sup> … \*
 
 ###### § 5h \* Ausbildungsbeitrag
 
-<sup>1</sup> Leistungserbringer, bei denen die Gegenüberstellung der zu erbringenden mit der erbrachten Ausbildungsleistung einen negativen Saldo ergibt, haben dem sachlich zuständigen Verband einen Ausbildungsbeitrag in der Höhe des Negativsaldos zu entrichten.
+<sup>1</sup> Leistungserbringer, bei denen die Gegenüberstellung der zu erbringenden mit der erbrachten Ausbildungsleistung einen negativen Saldo ergibt, haben der Dienststelle Soziales und Gesellschaft einen Ausbildungsbeitrag in der Höhe des Negativsaldos zu entrichten. \*
 
-<sup>2</sup> Bei einem positiven Saldo erhalten die Leistungserbringer vom sachlich zuständigen Verband einen Ausbildungsbeitrag in der Höhe des Positivsaldos. Reichen die gesamthaft eingezogenen Ausbildungsbeiträge zur vollständigen Deckung aller Positivsaldi nicht aus, werden die verfügbaren Mittel anteilmässig im Verhältnis des Grades der Übererfüllung an die Leistungserbringer verteilt.
+<sup>2</sup> Bei einem positiven Saldo erhalten die Leistungserbringer von der Dienststelle Soziales und Gesellschaft einen Ausbildungsbeitrag in der Höhe des Positivsaldos. Reichen die gesamthaft eingezogenen Ausbildungsbeiträge zur vollständigen Deckung aller Positivsaldi nicht aus, werden die verfügbaren Mittel anteilmässig im Verhältnis des Grades der Übererfüllung an die Leistungserbringer verteilt. \*
 
-<sup>3</sup> Ein nach Auszahlung aller Ausbildungsbeiträge verbleibender Restbetrag wird von den Verbänden gemeinsam an diejenigen Leistungserbringer verteilt, welche ihre Ausbildungsleistung im Ausbildungsniveau Tertiärstufe übererfüllt haben. Der Restbetrag wird anteilmässig im Verhältnis des Grades der Übererfüllung verteilt. Der maximal pro Auszubildenden und Auszubildende auszahlbare Beitrag entspricht den für die Krankenpflege im Pflegeheim anrechenbaren Kosten. Vorbehalten bleiben Rückstellungen der Verbände zur Finanzierung einer Evaluation der Förderung der Ausbildung.
+<sup>3</sup> Nicht verteilte Beiträge sind auf das folgende Jahr zu übertragen. \*
 
-###### § 5i \* Kosten
+<sup>4</sup> Die Dienststelle Soziales und Gesellschaft kann einem Leistungserbringer die geschuldete Ausgleichszahlung nach Absatz 1 in begründeten Fällen ganz oder teilweise erlassen. \*
 
-<sup>1</sup> Die Kosten des sachlich zuständigen Verbandes für die Administration der Beitragserhebung und -auszahlung sind von den Leistungserbringern im Verhältnis der von ihnen zu erbringenden Ausbildungsleistung zu tragen.
+###### § 5i \* …
 
 ###### § 5j \* Rechtsmittel
 
-<sup>1</sup> Entscheide der Verbände über den Ausbildungsbeitrag können mit Verwaltungsbeschwerde bei der Kommission angefochten werden.
+<sup>1</sup> Entscheide der Dienststelle Soziales und Gesellschaft über den Ausbildungsbeitrag können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. \*
 
-<sup>2</sup> Gegen Entscheide der Kommission ist die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig.
+<sup>2</sup> … \*
 
 # 2b Sicherstellung der Aufenthaltstaxen \*
 
@@ -320,11 +322,19 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 ###### § 8 \* Übergangsbestimmung der Änderung vom 20. Dezember 2022
 
-<sup>1</sup> Die Führung der Kostenrechnung durch die Leistungserbringer der ambulanten Krankenpflege gemäss § 3a Absatz 2a und die Erfassung des Pflegebedarfs durch die Leistungserbringer der Krankenpflege im Pflegheim und in Tages- und Nachtstrukturen gemäss § 4a Absatz 1 haben spätestens ab 1. Januar 2024 zu erfolgen. Solange die Umstellung nicht vollzogen ist, gelten diesbezüglich die Vorgaben gemäss dem bisherigen Recht.
+<sup>1</sup> Die Führung der Kostenrechnung durch die Leistungserbringer der ambulanten Krankenpflege gemäss § 3a Absatz 2a und die Erfassung des Pflegebedarfs durch die Leistungserbringer der Krankenpflege im Pflegeheim und in Tages- und Nachtstrukturen gemäss § 4a Absatz 1 haben spätestens ab 1. Januar 2024 zu erfolgen. Solange die Umstellung nicht vollzogen ist, gelten diesbezüglich die Vorgaben gemäss dem bisherigen Recht.
 
 ###### § 9 \* Übergangsbestimmung der Änderung vom 12. Dezember 2023
 
 <sup>1</sup> Für die Tertiärstufe ist im Erhebungsjahr 2025 ein Erfüllungsgrad von 75 Prozent des Soll-Wertes massgebend.
+
+###### § 10 \* Übergangsbestimmung der Änderung vom 4. Juni 2024
+
+<sup>1</sup> Die Beitragserhebung und -verteilung für das Erhebungsjahr 2024 sowie die Berichterstattung zuhanden der Kommission zur Förderung der Ausbildung in der Langzeitpflege erfolgen nach bisherigem Recht durch den Spitex Kantonalverband Luzern (SKL) und Curaviva Luzern. Für die Anfechtung ihrer Entscheide gilt das bisherige Recht.
+
+<sup>2</sup> Die Kommission zur Förderung der Ausbildung in der Langzeitpflege erfüllt ihre Aufgaben nach bisherigem Recht bis zum Abschluss des Erhebungsjahres 2024. Die Auflösung der Kommission erfolgt mit der Genehmigung ihres Abschlussberichtes durch das Gesundheits- und Sozialdepartement.
+
+<sup>3</sup> In Abweichung von § 5e Absatz 4 sind die für die Bemessung der zu erbringenden Ausbildungsleistung erforderlichen Daten für das Erhebungsjahr 2025 der Dienststelle Soziales und Gesellschaft vom SKL und Curaviva Luzern zur Verfügung zu stellen.
 
 # A1 … \*
 
@@ -434,9 +444,13 @@ G 2010 308
 | § 5a | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5a Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5a Abs. 2 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5a Abs. 3 | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
 | § 5b | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 5b | 04.06.2024 | 01.07.2024 | Titel geändert | G 2024-027 |
 | § 5b Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5b Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5c | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 5c | 04.06.2024 | 01.07.2024 | aufgehoben | G 2024-027 |
 | § 5c Abs. 1 | 13.05.2014 | 01.06.2014 | geändert | G 2014 251 |
 | § 5c Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5c Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
@@ -446,44 +460,71 @@ G 2010 308
 | § 5d | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5d Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5d Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § 5d Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5d Abs. 1, a. | 27.11.2020 | 01.01.2021 | aufgehoben | G 2020-094 |
 | § 5d Abs. 1, b. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5d Abs. 1, b. | 27.11.2020 | 01.01.2021 | aufgehoben | G 2020-094 |
+| § 5d Abs. 1, c. | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
+| § 5d Abs. 1, d. | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
 | § 5d Abs. 1<sup>bis</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5d Abs. 1<sup>bis</sup> | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5d Abs. 1<sup>bis</sup>, a. | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
+| § 5d Abs. 1<sup>bis</sup>, b. | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
+| § 5d Abs. 1<sup>bis</sup>, c. | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
 | § 5d Abs. 1<sup>ter</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5d Abs. 1<sup>ter</sup> | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5d Abs. 1<sup>quater</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5d Abs. 1<sup>quater</sup> | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5d Abs. 2 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5d Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5d Abs. 2, a. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5d Abs. 2, b. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5d Abs. 2, b., 2. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5d Abs. 2, b., 2. | 27.11.2020 | 01.01.2021 | aufgehoben | G 2020-094 |
 | § 5d Abs. 2, b., 3. | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
+| § 5d Abs. 2, c., 1. | 04.06.2024 | 01.07.2024 | aufgehoben | G 2024-027 |
+| § 5d Abs. 2, c., 2. | 04.06.2024 | 01.07.2024 | aufgehoben | G 2024-027 |
 | § 5d Abs. 2, c., 3. | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 5e | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5e Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5e Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § 5e Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5e Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5e Abs. 4 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5f | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5f | 27.11.2020 | 01.01.2021 | Titel geändert | G 2020-094 |
 | § 5f | 12.12.2023 | 01.01.2024 | Titel geändert | G 2023-100 |
 | § 5f Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5f Abs. 2 | 13.05.2014 | 01.06.2014 | geändert | G 2014 251 |
+| § 5f Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5f Abs. 2<sup>bis</sup> | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
 | § 5f Abs. 3 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 5f Abs. 3 | 12.12.2023 | 01.01.2024 | aufgehoben | G 2023-100 |
 | § 5f Abs. 4 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 5f Abs. 4 | 12.12.2023 | 01.01.2024 | aufgehoben | G 2023-100 |
 | § 5g | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 5g Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5g Abs. 2 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5g Abs. 3 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5g Abs. 3 | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
+| § 5g Abs. 3 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5g Abs. 3, a. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5g Abs. 3, a. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5g Abs. 3, a. | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | § 5g Abs. 3, b. | 13.05.2014 | 01.06.2014 | geändert | G 2014 251 |
 | § 5g Abs. 3, b. | 20.12.2022 | 01.01.2023 | geändert | G 2022-085 |
 | § 5g Abs. 4 | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
+| § 5g Abs. 4 | 04.06.2024 | 01.07.2024 | aufgehoben | G 2024-027 |
 | § 5h | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 5h Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5h Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5h Abs. 3 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5h Abs. 4 | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
 | § 5i | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 5i | 04.06.2024 | 01.07.2024 | aufgehoben | G 2024-027 |
 | § 5j | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 5j Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5j Abs. 2 | 04.06.2024 | 01.07.2024 | aufgehoben | G 2024-027 |
 | Titel 2b | 10.01.2023 | 01.01.2023 | eingefügt | G 2023-009 |
 | § 5k | 10.01.2023 | 01.01.2023 | eingefügt | G 2023-009 |
 | § 5k Abs. 1 | 17.10.2023 | 01.01.2024 | geändert | G 2023-086 |
@@ -493,6 +534,7 @@ G 2010 308
 | § 7 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 8 | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
 | § 9 | 12.12.2023 | 01.01.2024 | eingefügt | G 2023-100 |
+| § 10 | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
 | Titel A1 | 01.02.2011 | 01.01.2011 | eingefügt | G 2011 76 |
 | Titel A1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | Titel A1 | 20.12.2022 | 01.01.2023 | aufgehoben | G 2022-085 |
@@ -735,11 +777,44 @@ G 2010 308
 | 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | geändert | G 2023-100 |
 | 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "Ausbildungsjahre bis zum Abschluss" | geändert | G 2023-100 |
 | 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | geändert | G 2023-100 |
+| 04.06.2024 | 01.07.2024 | § 5a Abs. 3 | eingefügt | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5b | Titel geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5b Abs. 1 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5c | aufgehoben | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1, c. | eingefügt | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1, d. | eingefügt | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1<sup>bis</sup> | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1<sup>bis</sup>, a. | eingefügt | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1<sup>bis</sup>, b. | eingefügt | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1<sup>bis</sup>, c. | eingefügt | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1<sup>ter</sup> | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 1<sup>quater</sup> | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 2 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 2, c., 1. | aufgehoben | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5d Abs. 2, c., 2. | aufgehoben | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5e Abs. 1 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5e Abs. 2 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5e Abs. 4 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5f Abs. 2 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5f Abs. 2<sup>bis</sup> | eingefügt | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5g Abs. 1 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5g Abs. 3 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5g Abs. 4 | aufgehoben | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5h Abs. 1 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5h Abs. 2 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5h Abs. 3 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5h Abs. 4 | eingefügt | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5i | aufgehoben | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5j Abs. 1 | geändert | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 5j Abs. 2 | aufgehoben | G 2024-027 |
+| 04.06.2024 | 01.07.2024 | § 10 | eingefügt | G 2024-027 |
 
 [^1]: SRL Nr. 867
 [^2]: SR 832.112.31. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^3]: SR 832.10
-[^4]: SRL Nr. 800a
-[^5]: SRL Nr. 800
-[^6]: SR 832.10
-[^7]: SR 412.10
+[^3]: SRL Nr. 810
+[^4]: SR 832.10
+[^5]: SRL Nr. 800a
+[^6]: SRL Nr. 800
+[^7]: SR 832.10
+[^8]: SR 412.10
