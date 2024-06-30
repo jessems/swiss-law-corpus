@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.300"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2024-06-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/3413/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/3614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1806"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EG ZGB)
 
-Vom 27.06.2017 (Stand 01.06.2024)
+Vom 27.06.2017 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>3</sup> Das Amt für Justizvollzug kann für die Prüfung der Vollziehbarkeit sowie für die Einrichtung und den Unterhalt der elektronischen Überwachung die Polizei beiziehen.
 
-<sup>4</sup> Das Amt für Justizvollzug teilt der zuständigen Staatsanwaltschaft festgestellte Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGB beziehungsweise gegen die angeordnete Überwachungsmassnahme umgehend mit, sofern die Strafandrohung gemäss Art. 292 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^2] ausgesprochen wurde.
+<sup>4</sup> Das Amt für Justizvollzug teilt der zuständigen Staatsanwaltschaft festgestellte Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGB beziehungsweise gegen die angeordnete Überwachungsmassnahme umgehend mit, sofern die Strafandrohung gemäss Art. 292 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^2] ausgesprochen wurde. \*
 
 <sup>5</sup> Das Amt für Justizvollzug erstattet dem die elektronische Überwachung anordnenden Gericht einen Monat vor Ablauf der angeordneten Überwachungsmassnahme Bericht über die Mitwirkung und die Einhaltung der Vollzugsregeln durch die überwachte Person.
 
@@ -127,6 +127,8 @@ beschliesst:
 
 <sup>3</sup> Entscheide des zuständigen Departements über die Adoption und über die Bewilligung der Aufnahme eines Pflegekindes zum Zweck der späteren Adoption können beim Obergericht (Zivilgericht) mit Beschwerde angefochten werden. Es sind die Bestimmungen über das verwaltungsgerichtliche Beschwerdeverfahren gemäss VRPG anwendbar.
 
+<sup>4</sup> Die Suche nach leiblichen Angehörigen gemäss den Art. 268b und 268c ZGB erfolgt unter Vorbehalt des Auslagenersatzes unentgeltlich. \*
+
 ###### § 15 Gegenpartei der Vaterschaftsklage
 
 <sup>1</sup> Der Gemeinderat handelt als Gegenpartei einer Vaterschaftsklage, wenn der Vater gestorben ist und er keine lebenden Nachkommen, Geschwister oder Eltern hat (Art. 261 Abs. 2 ZGB).
@@ -144,7 +146,7 @@ beschliesst:
 <sup>1</sup> Das zuständige Departement ist verantwortlich für
 
 - a) die Bewilligung und die Aufsicht im Bereich der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^8] (Art. 2 Abs. 2 lit. a PAVO),
-- b) die Entgegennahme von Meldungen und die Aufsicht im Bereich der Dienstleistungsangebote in der Familienpflege gemäss Art. 20a PAVO (Art. 2 Abs. 1 lit. b PAVO).
+- b) \* die Entgegennahme von Meldungen und die Aufsicht im Bereich der Dienstleistungsangebote in der Familienpflege gemäss Art. 20a PAVO (Art. 2 Abs. 1 lit. b PAVO); Meldeverfahren und Aufsicht sind unentgeltlich.
 
 <sup>2</sup> Der Gemeinderat am Ort der Unterbringung des Kindes ist namentlich zuständig für (Art. 316 Abs. 1 ZGB und Art. 2 Abs. 2 PAVO)
 
@@ -178,7 +180,7 @@ beschliesst:
 
 ###### § 23 c) Hinterlegung von Vorsorgeaufträgen und Patientenverfügungen
 
-<sup>1</sup> Vorsorgeaufträge und Patientenverfügungen können bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person gegen Gebühr hinterlegt werden.
+<sup>1</sup> Vorsorgeaufträge und Patientenverfügungen können bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person hinterlegt werden. \*
 
 <sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde führt über hinterlegte Vorsorgeaufträge und Patientenverfügungen ein Verzeichnis und bewahrt sie an einem sicheren Ort auf.
 
@@ -348,7 +350,7 @@ beschliesst:
 
 <sup>1</sup> In Erwachsenenschutzverfahren werden die Gerichtskosten in erster Instanz der betroffenen Person auferlegt, es sei denn, besondere Umstände rechtfertigen eine andere Verteilung oder den Verzicht auf die Erhebung von Gerichtskosten.
 
-<sup>2</sup> Besondere Umstände, die den Verzicht auf die Erhebung von Gerichtskosten rechtfertigen, liegen namentlich vor, wenn von der Anordnung einer Massnahme abgesehen wird.
+<sup>2</sup> Besondere Umstände, die den Verzicht auf die Erhebung von Gerichtskosten rechtfertigen, liegen namentlich vor, wenn von der Anordnung einer Massnahme abgesehen wird, oder bei einfachen Entscheiden und Vorkehren. \*
 
 <sup>3</sup> Keine Gerichtskosten werden erhoben in
 
@@ -590,7 +592,7 @@ beschliesst:
 
 ###### § 66 Zuständigkeit der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten
 
-<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident des Wohnorts der betroffenen Person bewahrt die letztwilligen Verfügungen, die Erbverträge (Art. 504, 505, 507 und 512 ZGB) sowie die Eheverträge und Vermögensverträge bei eingetragener Partnerschaft (Art. 182 ZGB, Art. 25 PartG) im Original gegen Gebühr auf.
+<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident des Wohnorts der betroffenen Person bewahrt die letztwilligen Verfügungen, die Erbverträge (Art. 504, 505, 507 und 512 ZGB) sowie die Eheverträge und Vermögensverträge bei eingetragener Partnerschaft (Art. 182 ZGB, Art. 25 PartG) im Original auf. \*
 
 <sup>2</sup> Die nach dem Zivilgesetzbuch zulässigen mündlichen Verfügungen können bei jedem Bezirksgerichtspräsidium im Kanton niedergelegt oder zu Protokoll gegeben werden (Art. 506 und 507 ZGB).
 
@@ -907,6 +909,12 @@ Ommerli
 | 23.03.2021 | 01.01.2022 | § 103 Abs. 1 | geändert | 2021/12-11 |
 | 23.03.2021 | 01.01.2022 | § 103 Abs. 2 | aufgehoben | 2021/12-11 |
 | 27.06.2023 | 01.01.2024 | § 16 Abs. 1 | geändert | 2023/10-03 |
+| 19.09.2023 | 01.07.2024 | § 4a Abs. 4 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 14 Abs. 4 | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 18 Abs. 1, lit. b) | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 23 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 37 Abs. 2 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 66 Abs. 1 | geändert | 2024/04-01 |
 | 12.12.2023 | 01.06.2024 | § 40 Abs. 3 | eingefügt | 2024/03-06 |
 
 # Änderungstabelle - Nach Paragraph
@@ -915,11 +923,17 @@ Ommerli
 |---|---|---|---|---|
 | Erlass | 27.06.2017 | 01.01.2018 | Erstfassung | 2017/9-09 |
 | § 4a | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-12 |
+| § 4a Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 14 Abs. 4 | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 16 Abs. 1 | 27.06.2023 | 01.01.2024 | geändert | 2023/10-03 |
+| § 18 Abs. 1, lit. b) | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 23 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 24 Abs. 1, lit. q) | 23.03.2021 | 01.01.2022 | geändert | 2021/12-12 |
 | § 30 Abs. 1, lit. d) | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 37 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 40 Abs. 3 | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 65a | 19.11.2019 | 01.01.2020 | eingefügt | 2019/7-18 |
+| § 66 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 103 Abs. 1 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-11 |
 | § 103 Abs. 2 | 23.03.2021 | 01.01.2022 | aufgehoben | 2021/12-11 |
 
