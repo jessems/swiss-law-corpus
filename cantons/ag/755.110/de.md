@@ -1,37 +1,37 @@
 ---
 jurisdiction: "AG"
 number: "755.110"
-title: "Dekret über die Steuern und Gebühren im Strassenverkehr"
+title: "Dekret über die Steuern im Strassenverkehr"
 lang: "de"
-version: "1990-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.110/versions/1368/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.110/versions/3798/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1039"
 format: "lexwork"
 ---
 
 755.110
 
-Dekret<br>über die Steuern und Gebühren im Strassenverkehr
+Dekret<br>über die Steuern im Strassenverkehr \*
 
-Vom 18.10.1977 (Stand 01.01.1990)
+Vom 18.10.1977 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf Art. 33 Abs. 1 lit. e der Staatsverfassung[^1] und § 8 des Strassenbaugesetzes vom 17. März 1969[^2],
+gestützt auf § 8 des Strassengesetzes 1969 (aStrG) vom 17. März 1969[^1], \*
 
 beschliesst:
 
 # 1. Berechnungsgrundlagen
 
-###### § 1 Steuer- und Gebührenpflicht
+###### § 1 Steuerpflicht \*
 
-<sup>1</sup> Die Halter von Motorfahrzeugen und Anhängern sowie von Motorfahrrädern, die mit aargauischen Kontrollschildern verkehrsberechtigt sind, haben eine Verkehrssteuer bzw. Verkehrsgebühr zu entrichten. \*
+<sup>1</sup> Halterinnen und Halter von Motorfahrzeugen und Anhängern sowie von Motorfahrrädern, die mit aargauischen Kontrollschildern verkehrsberechtigt sind, haben eine Verkehrssteuer zu entrichten. \*
 
 <sup>2</sup> Für Fahrzeuge, deren Standort von einem anderen Kanton in den Kanton Aargau verlegt wird, und für Fahrzeuge aus dem Ausland, wird die Verkehrssteuer von dem Tage an erhoben, an welchem sie nach den bundesrechtlichen Vorschriften mit aargauischen Kontrollschildern versehen werden bzw. hätten versehen werden müssen.
 
 ###### § 2 Ausnahmen
 
-<sup>1</sup> Von der Verkehrssteuer bzw. Verkehrsgebühr sind befreit:
+<sup>1</sup> Von der Verkehrssteuer sind befreit: \*
 
 - a) Fahrzeuge des Bundes,
 - b) Fahrzeuge der Konsulate und der hohen ausländischen Konsularbeamten im Rahmen der internationalen Verpflichtungen und Gepflogenheiten,
@@ -53,7 +53,7 @@ Hubvolumen des Motors in cm³ x 5,093 / 1000
 
 <sup>4</sup> Bruchteile bis 0,49 PS werden ab-, solche von 0,5 PS an aufgerundet.
 
-<sup>5</sup> Für den Begriff der Nutzlast gilt die Umschreibung in der Verordnung über Bau und Ausrüstung der Strassenfahrzeuge (BAV) vom 27. August 1969[^3]. Für Fahrzeuge mit auswechselbarem Aufbau ist die Verkehrssteuer nach dem höchsten Steuertarif zu entrichten.
+<sup>5</sup> Für den Begriff der Nutzlast gilt die Umschreibung in der Verordnung über Bau und Ausrüstung der Strassenfahrzeuge (BAV) vom 27. August 1969[^2]. Für Fahrzeuge mit auswechselbarem Aufbau ist die Verkehrssteuer nach dem höchsten Steuertarif zu entrichten.
 
 ###### § 4 Pauschalsteuer
 
@@ -138,13 +138,13 @@ Hubvolumen des Motors in cm³ x 5,093 / 1000
 
 <sup>1</sup> Die Verkehrssteuer für Ausnahmefahrzeuge wird nach den Ansätzen für die betreffende Fahrzeugart erhoben.
 
-<sup>2</sup> Für die notwendige Sonderbewilligung ist zusätzlich eine Gebühr nach § 22 zu entrichten.
+<sup>2</sup> … \*
 
 ###### § 14 Motorfahrräder
 
-<sup>1</sup> Die Verkehrsgebühr für Motorfahrräder beträgt pauschal Fr. 20.–. \*
+<sup>1</sup> Die Verkehrssteuer für Motorfahrräder beträgt pauschal Fr. 20.–. \*
 
-# 3. Bezug der Verkehrssteuern und Gebühren
+# 3. Bezug der Verkehrssteuern \*
 
 ###### § 15 Steuerperiode
 
@@ -160,7 +160,7 @@ Hubvolumen des Motors in cm³ x 5,093 / 1000
 
 <sup>2</sup> Die Jahressteuer für das folgende Jahr wird am 30. November fällig. Die Zahlungsfrist beträgt 30 Tage.
 
-<sup>3</sup> Die Verkehrsgebühren für Motorfahrräder werden am 31. Mai fällig. \*
+<sup>3</sup> Die Verkehrssteuern für Motorfahrräder werden am 31. Mai fällig. \*
 
 ###### § 17 Verrechnung, Rückerstattung
 
@@ -182,7 +182,7 @@ Hubvolumen des Motors in cm³ x 5,093 / 1000
 
 <sup>1</sup> Das Strassenverkehrsamt entscheidet über Erlass und Ermässigung der Verkehrssteuern.
 
-# 5. Gebühren
+# 5. … \*
 
 ###### § 21 \* …
 
@@ -194,7 +194,7 @@ Hubvolumen des Motors in cm³ x 5,093 / 1000
 
 <sup>1</sup> Dieses Dekret tritt am 1. Januar 1978 in Kraft und ist in der Gesetzessammlung zu publizieren.
 
-<sup>2</sup> Das Dekret über die Steuern und Gebühren für den Motorfahrzeug- und Fahrradverkehr vom 25. November 1969[^4] ist aufgehoben.
+<sup>2</sup> Das Dekret über die Steuern und Gebühren für den Motorfahrzeug- und Fahrradverkehr vom 25. November 1969[^3] ist aufgehoben.
 
 <sup>3</sup> Die Jahressteuern für das Jahr 1978 werden nach den Bestimmungen dieses Dekretes erhoben.
 
@@ -221,20 +221,39 @@ Bd. 9 S. 449
 | 17.10.1989 | 01.01.1990 | § 2 Abs. 1, lit. e) | aufgehoben | Bd. 13 S. 109 |
 | 17.10.1989 | 01.01.1990 | § 14 Abs. 1 | geändert | Bd. 13 S. 109 |
 | 17.10.1989 | 01.01.1990 | § 16 Abs. 3 | geändert | Bd. 13 S. 109 |
+| 19.09.2023 | 01.07.2024 | Erlasstitel | geändert | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | Ingress | geändert | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 1 | Titel geändert | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 1 Abs. 1 | geändert | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 2 Abs. 1 | geändert | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 13 Abs. 2 | aufgehoben | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 14 Abs. 1 | geändert | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | Titel 3. | geändert | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 16 Abs. 3 | geändert | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | Titel 5. | aufgehoben | 2024/04-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.10.1977 | 01.01.1978 | Erstfassung | Bd. 9 S. 449 |
+| Erlasstitel | 19.09.2023 | 01.07.2024 | geändert | 2024/04-02 |
+| Ingress | 19.09.2023 | 01.07.2024 | geändert | 2024/04-02 |
+| § 1 | 19.09.2023 | 01.07.2024 | Titel geändert | 2024/04-02 |
 | § 1 Abs. 1 | 17.10.1989 | 01.01.1990 | geändert | Bd. 13 S. 109 |
+| § 1 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-02 |
+| § 2 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-02 |
 | § 2 Abs. 1, lit. e) | 17.10.1989 | 01.01.1990 | aufgehoben | Bd. 13 S. 109 |
+| § 13 Abs. 2 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-02 |
 | § 14 Abs. 1 | 17.10.1989 | 01.01.1990 | geändert | Bd. 13 S. 109 |
+| § 14 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-02 |
+| Titel 3. | 19.09.2023 | 01.07.2024 | geändert | 2024/04-02 |
 | § 16 Abs. 3 | 17.10.1989 | 01.01.1990 | geändert | Bd. 13 S. 109 |
+| § 16 Abs. 3 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-02 |
+| Titel 5. | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-02 |
 | § 21 | 06.03.1984 | 01.01.1985 | aufgehoben | Bd. 11 S. 404 |
 | § 22 | 06.03.1984 | 01.01.1985 | aufgehoben | Bd. 11 S. 404 |
 
-[^1]: AGS Bd. 1 S. 1; der genannten Bestimmung entspricht heute § 82 Abs. 1 lit. f der Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
-[^2]: SAR 751.100
-[^3]: SR 741.41
-[^4]: AGS Bd. 7 S. 359
+[^1]: SAR 751.100
+[^2]: SR 741.41
+[^3]: AGS Bd. 7 S. 359
