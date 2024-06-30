@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)"
 short: "OFPr"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2003-748-20220401-fr-xml-8.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2003-748-20240701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la formation professionnelle
 
 (OFPr)
 
-du 19 novembre 2003 (État le 1<sup>er</sup> avril 2022)
+du 19 novembre 2003 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -993,13 +993,19 @@ Les émoluments perçus pour les décisions rendues en première instance et pou
 
 <sup>2</sup> La décision exécutoire de retrait d’un certificat est annoncée aux cantons; le cas échéant, l’inscription correspondante est radiée du registre officiel.[^55]
 
+###### Art. 73a[^56] Reconnaissance des diplômes cantonaux et intercantonaux des professions de la santé délivrés selon l’ancien droit dans le domaine de la formation professionnelle (art. 73a LFPr)
+
+<sup>1</sup> La mise en œuvre des procédures de reconnaissance des diplômes cantonaux et intercantonaux des professions de la santé délivrés selon l’ancien droit dans le domaine de la formation professionnelle est déléguée à la Croix-Rouge suisse. Les modalités de ce transfert de tâches sont réglées dans un contrat de droit public entre le SEFRI et la Croix-Rouge suisse.
+
+<sup>2</sup> Les émoluments fixés dans l’ordonnance du 16 juin 2006 sur les émoluments du SEFRI[^57] sont applicables à la procédure de reconnaissance des diplômes.
+
 ## Section 2 Abrogation et modification du droit en vigueur
 
 ###### Art. 74
 
 <sup>1</sup> L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-<sup>2</sup> L’abrogation des règlements d’apprentissage promulgués par le DEFR en vertu de l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle[^56] incombe au SEFRI.
+<sup>2</sup> L’abrogation des règlements d’apprentissage promulgués par le DEFR en vertu de l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle[^58] incombe au SEFRI.
 
 ## Section 3 Dispositions transitoires
 
@@ -1015,13 +1021,13 @@ Les émoluments perçus pour les décisions rendues en première instance et pou
 
 ###### Art. 76 Responsables de la formation professionnelle qui ne relèvent pas du champ d’application de l’ancien droit (art. 73 LFPr)
 
-<sup>1</sup> Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du 19 avril 1978 sur la formation professionnelle[^57] mais qui ont encadré pendant au moins cinq ans des personnes en formation sont réputés qualifiés au sens des art. 44 et 45.
+<sup>1</sup> Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du 19 avril 1978 sur la formation professionnelle[^59] mais qui ont encadré pendant au moins cinq ans des personnes en formation sont réputés qualifiés au sens des art. 44 et 45.
 
-<sup>2</sup> et <sup>3</sup> …[^58]
+<sup>2</sup> et <sup>3</sup> …[^60]
 
 <sup>4</sup> Les qualifications complémentaires doivent être acquises dans un délai de cinq ans après la date de la décision du SEFRI.
 
-###### Art. 76a[^59] Diplômes habilitant à enseigner le sport
+###### Art. 76a[^61] Diplômes habilitant à enseigner le sport
 
 Le diplôme fédéral de maître d’éducation physique I et II, le diplôme de «maître de sport HES/maîtresse de sport HES» ainsi que le diplôme de *bachelor* en sport de la Haute école fédérale de Macolin décernés selon l’ancien droit sont également considérés comme des diplômes habilitant à enseigner le sport au sens de l’art. 46, al. 3.
 
@@ -1035,10 +1041,10 @@ Pendant les quatre premières années qui suivent l’entrée en vigueur de la L
 
 - a.
   les tâches visées à l’art. 53, al. 2, LFPr pour lesquelles la Confédération a alloué des subventions en vertu d’une des bases légales citées ci-après continuent à être subventionnées selon ces bases légales:
-  - 1. la loi fédérale du 19 avril 1978 sur la formation professionnelle[^60];
-  - 2. la loi fédérale du 29 avril 1998 sur l’agriculture[^61];
-  - 3. la loi fédérale du 4 octobre 1991 sur les forêts[^62];
-  - 4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social[^63].
+  - 1. la loi fédérale du 19 avril 1978 sur la formation professionnelle[^62];
+  - 2. la loi fédérale du 29 avril 1998 sur l’agriculture[^63];
+  - 3. la loi fédérale du 4 octobre 1991 sur les forêts[^64];
+  - 4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social[^65].
 - b. les autres tâches visées à l’art. 53, al. 2, LFPr sont encouragées par la Confédération dans la limite des moyens financiers disponibles, conformément à l’art. 53, al. 1, LFPr.
 
 ###### Art. 78 Projets de construction et loyers (art. 73, al. 3, LFPr)
@@ -1053,7 +1059,7 @@ Pendant les quatre premières années qui suivent l’entrée en vigueur de la L
 
 <sup>5</sup> Le crédit de paiement pour les constructions et les loyers est pris en compte dans le plafond des dépenses fixé à l’art. 59, al. 1, let. a, de la LFPr.
 
-###### Art. 78a[^64] Dispositions transitoires relatives à la modification du 15 septembre 2017
+###### Art. 78a[^66] Dispositions transitoires relatives à la modification du 15 septembre 2017
 
 <sup>1</sup> Les subventions visées aux art. 66*c* et 66*e* peuvent être demandées pour les cours préparatoires à un examen professionnel fédéral ou un examen professionnel fédéral supérieur pour autant que ces cours aient commencé après le 1<sup>er</sup> janvier 2017.
 
@@ -1073,13 +1079,13 @@ Annexe
 
 I
 
-L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)[^65] est abrogée.
+L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)[^67] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^66]
+…[^68]
 
 [^1]: RS 412.10
 [^2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
@@ -1136,14 +1142,16 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^53]: Introduit par l’annexe ch. 2 de l’O du 16 juin 2006 sur les émoluments du SEFRI, en vigueur depuis le 1er août 2006 (RO 2006 2639).
 [^54]: RS 412.109.3
 [^55]: Erratum du 8 fév. 2021 (RO 2021 74).
-[^56]: [RO 1979 1687; 1985 660 ch. I 21; 1987 600 art. 17 ch. 3; 1991 857 annexe ch. 4; 1992 288 annexe ch. 17, 2521 art. 55 ch. 1; 1996 2588 art. 25 al. 2 et annexe ch. 1; 1998 1822 art. 2; 1999 2374 ch. I 2; 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-[^57]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-[^58]: Abrogés par l’annexe ch. 1 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
-[^59]: Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
-[^60]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-[^61]: RS 910.1
-[^62]: RS 921.0
-[^63]: [RO 1992 1973. RO 2003 4557 annexe ch. I 2]
-[^64]: Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
-[^65]: [RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
-[^66]: Les mod. peuvent être consultées au RO 2003 5047.
+[^56]: Introduit par le ch. I de l’O du 8 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 217).
+[^57]: RS 412.109.3
+[^58]: [RO 1979 1687; 1985 660 ch. I 21; 1987 600 art. 17 ch. 3; 1991 857 annexe ch. 4; 1992 288 annexe ch. 17, 2521 art. 55 ch. 1; 1996 2588 art. 25 al. 2 et annexe ch. 1; 1998 1822 art. 2; 1999 2374 ch. I 2; 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+[^59]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+[^60]: Abrogés par l’annexe ch. 1 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
+[^61]: Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+[^62]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+[^63]: RS 910.1
+[^64]: RS 921.0
+[^65]: [RO 1992 1973. RO 2003 4557 annexe ch. I 2]
+[^66]: Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
+[^67]: [RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
+[^68]: Les mod. peuvent être consultées au RO 2003 5047.

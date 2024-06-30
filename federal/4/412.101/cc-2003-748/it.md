@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2003-748-20220401-it-xml-8.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2003-748-20240701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla formazione professionale
 
 (OFPr)
 
-del 19 novembre 2003 (Stato 1° aprile 2022)
+del 19 novembre 2003 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -855,7 +855,7 @@ La SEFRI inserisce un corso nella lista se sono soddisfatte le seguenti condizio
 
 ###### Art. 66h Controlli a campione
 
-<sup>1</sup> La SEFRI verifica i dati dell’operatore del corso di cui agli articoli 66*g* capoversi 2 e 4 e 66*i* capoverso 1 tramite controlli a campione.
+La SEFRI verifica i dati dell’operatore del corso di cui agli articoli 66*g* capoversi 2 e 4 e 66*i* capoverso 1 tramite controlli a campione.
 
 ###### Art. 66i Obblighi dell’operatore del corso e sanzioni
 
@@ -993,13 +993,19 @@ Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il
 
 <sup>2</sup> La revoca definitiva di un certificato è comunicata ai Cantoni; un’eventuale iscrizione nel registro pubblico è cancellata.[^57]
 
+###### Art. 73a[^58] Riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore nell’ambito delle professioni sanitarie (art. 73a LFPr)
+
+<sup>1</sup> L’attuazione delle procedure per il riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore nell’ambito della formazione professionale inerente alle professioni sanitarie è delegata alla Croce Rossa Svizzera. I dettagli della delega sono disciplinati da un contratto di diritto pubblico tra la SEFRI e la Croce Rossa Svizzera.
+
+<sup>2</sup> Per le procedure di riconoscimento dei diplomi si applicano gli emolumenti disciplinati dall’ordinanza del 16 giugno 2006[^59] sugli emolumenti SEFRI.
+
 ## Sezione 2: Abrogazione e modifica del diritto vigente
 
 ###### Art. 74
 
 <sup>1</sup> L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 
-<sup>2</sup> La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal DEFR in base all’articolo 12 della legge federale del 19 aprile 1978[^58] sulla formazione professionale.
+<sup>2</sup> La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal DEFR in base all’articolo 12 della legge federale del 19 aprile 1978[^60] sulla formazione professionale.
 
 ## Sezione 3: Disposizioni transitorie
 
@@ -1015,13 +1021,13 @@ Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il
 
 ###### Art. 76 Responsabili della formazione professionale non soggetti al campo di applicazione del diritto anteriore (art. 73 LFPr)
 
-<sup>1</sup> I responsabili della formazione professionale non soggetti al campo di applicazione della legge federale del 19 aprile 1978[^59] sulla formazione professionale che hanno svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai sensi degli articoli 44 e 45.
+<sup>1</sup> I responsabili della formazione professionale non soggetti al campo di applicazione della legge federale del 19 aprile 1978[^61] sulla formazione professionale che hanno svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai sensi degli articoli 44 e 45.
 
-<sup>2</sup> e <sup>3</sup> ...[^60]
+<sup>2</sup> e <sup>3</sup> ...[^62]
 
 <sup>4</sup> Eventuali qualificazioni complementari devono avvenire entro cinque anni dalla decisione della SEFRI.
 
-###### Art 76a[^61] Abilitazione all’insegnamento dell’educazione fisica
+###### Art 76a[^63] Abilitazione all’insegnamento dell’educazione fisica
 
 Il diploma di maestro di ginnastica e sport I o II ottenuto secondo il diritto anteriore, il diploma di «maestro di sport SUP» e il titolo di bachelor in sport della Scuola universitaria federale dello sport Macolin sono considerati abilitazioni all’insegnamento ai sensi dell’articolo 46 capoverso 3.
 
@@ -1035,10 +1041,10 @@ Durante i primi quattro anni dall’entrata in vigore della LFPr si applica il s
 
 - a.
   i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-  - 1. legge federale del 19 aprile 1978[^62] sulla formazione professionale,
-  - 2. legge del 29 aprile 1998[^63] sull’agricoltura,
-  - 3. legge forestale del 4 ottobre 1991[^64],
-  - 4. legge federale del 19 giugno 1992[^65] sugli aiuti finanziari alle scuole superiori di lavoro sociale;
+  - 1. legge federale del 19 aprile 1978[^64] sulla formazione professionale,
+  - 2. legge del 29 aprile 1998[^65] sull’agricoltura,
+  - 3. legge forestale del 4 ottobre 1991[^66],
+  - 4. legge federale del 19 giugno 1992[^67] sugli aiuti finanziari alle scuole superiori di lavoro sociale;
 - b. gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53 capoverso 1.
 
 ###### Art. 78 Progetti di costruzione e locazioni (art. 73 cpv. 3 LFPr)
@@ -1053,7 +1059,7 @@ Durante i primi quattro anni dall’entrata in vigore della LFPr si applica il s
 
 <sup>5</sup> Il credito di pagamento per costruzioni e locazioni è a carico del limite di spesa conformemente all’articolo 59 capoverso 1 lettera a LFPr.
 
-###### Art. 78a[^66] Disposizioni transitorie della modifica del 15 settembre 2017
+###### Art. 78a[^68] Disposizioni transitorie della modifica del 15 settembre 2017
 
 <sup>1</sup> È possibile richiedere i contributi di cui agli articoli 66*c* e 66*e* per i corsi di preparazione agli esami federali di professione e agli esami professionali federali superiori se tali corsi sono iniziati dopo il 1° gennaio 2017.
 
@@ -1073,13 +1079,13 @@ Allegato
 
 I
 
-L’ordinanza del 7 novembre 1979[^67] sulla formazione professionale (OFP) è abrogata.
+L’ordinanza del 7 novembre 1979[^69] sulla formazione professionale (OFP) è abrogata.
 
 II
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^68]
+...[^70]
 
 [^1]: RS 412.10
 [^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
@@ -1118,7 +1124,7 @@ Le seguenti ordinanze sono modificate come segue:
 [^35]: RS 616.1
 [^36]: Consultabile sul sito della Conferenza dei direttori cantonali della pubblica educazione (CDPE) www.edk.ch > Attività > Accordi sui finanziamenti > Scuole specializzate superiori
 [^37]: RS 170.512
-[^38]: www.sbfi.admin.ch/fps-finanziamento
+[^38]: www.sbfi.admin.ch /fps-finanziamento
 [^39]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^40]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^41]: Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
@@ -1138,14 +1144,16 @@ Le seguenti ordinanze sono modificate come segue:
 [^55]: Introdotto dall’all. n. 2 dell’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore dal 1° ago. 2006 (RU 2006 2639).
 [^56]: RS 412.109.3
 [^57]: La correzione dell’8 feb. 2021 concerne soltanto il testo francese (RU 2021 74).
-[^58]: [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
-[^59]: [RU 1979 1687]
-[^60]: Abrogati dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
-[^61]: Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
-[^62]: [RU 1979 1687]
-[^63]: RS 910.1
-[^64]: RS 921.0
-[^65]: [RU 1992 1973. RU 2003 4557 all. I 2]
-[^66]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^67]: [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26, 2001 979 n. II].
-[^68]: Le mod. possono essere consultate alla RU 2003 5047.
+[^58]: Introdotto dal n. I dell’O dall’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 217).
+[^59]: RS 412.109.3
+[^60]: [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
+[^61]: [RU 1979 1687]
+[^62]: Abrogati dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
+[^63]: Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
+[^64]: [RU 1979 1687]
+[^65]: RS 910.1
+[^66]: RS 921.0
+[^67]: [RU 1992 1973. RU 2003 4557 all. I 2]
+[^68]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^69]: [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26, 2001 979 n. II].
+[^70]: Le mod. possono essere consultate alla RU 2003 5047.
