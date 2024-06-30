@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.200"
 title: "Gesetz über die Anstellung von Lehrpersonen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211336/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/247297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1298"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Anstellung von Lehrpersonen (GAL)
-Vom 17. Dezember 2002 (Stand 1. Januar 2022)
+Vom 17. Dezember 2002 (Stand 1. Juli 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28 Abs. 3 und 75 Abs. 3 der Kantonsverfassung,
@@ -45,7 +45,6 @@ SAR 401.100
 SAR 422.200
 
 * Änderungstabellen am Schluss des Erlasses
-2004 S. 139
 
 1
 
@@ -67,7 +66,7 @@ Inhaltliche Ausgestaltung
 2 Erweist es sich bei Anstellungsverhältnissen als sachlich notwendig, kann der Regierungsrat besondere Vorschriften festlegen, namentlich andere Kündigungsfristen
 vorsehen.
 3 Die Minimalansprüche zum Schutz der Lehrpersonen entsprechen denjenigen des
-Schweizerischen Obligationenrechts 1) und sind in jedem Fall einzuhalten. Vorbehalten bleiben Bestimmungen in diesem Gesetz.
+Schweizerischen Obligationenrechts 3) und sind in jedem Fall einzuhalten. Vorbehalten bleiben Bestimmungen in diesem Gesetz.
 § 5
 Gesamtarbeitsverträge
 1 Der Regierungsrat kann in Bereichen, deren Regelung in seine abschliessende Zuständigkeit fällt, mit Personalverbänden Gesamtarbeitsverträge für alle Lehrpersonen
@@ -80,7 +79,7 @@ der vorgängigen Zustimmung des Grossen Rats.
 5 In jedem Fall müssen sich die Gesamtarbeitsverträge im Rahmen von Gesetz und
 Dekret bewegen.
 
-1)
+3)
 
 2
 
@@ -90,6 +89,8 @@ SR 220
 § 6
 Zuständigkeiten
 1 Der Regierungsrat regelt die Zuständigkeiten, soweit nicht Gesetz oder Dekret besondere Vorschriften enthalten.
+§ 6a * Unentgeltlichkeit
+1 Die erstinstanzlichen Entscheide der Anstellungsbehörden und des für das Lohnwesen zuständigen Departements erfolgen unentgeltlich.
 
 2. Begründung, Entstehung und Beendigung des
 Anstellungsverhältnisses
@@ -104,7 +105,7 @@ Anstellungsvoraussetzungen
 die für die entsprechende Lehrtätigkeit erforderliche fachliche, pädagogische und methodisch-didaktische Qualifikation. Das zuständige Departement kann entsprechende
 Vorgaben machen.
 2 Lehrpersonen, die auf der Liste über Lehrpersonen ohne Unterrichtsberechtigung
-gemäss Art. 12bis der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 1) eingetragen sind, dürfen nicht angestellt
+gemäss Art. 12bis der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 4) eingetragen sind, dürfen nicht angestellt
 werden.
 § 9
 Inpflichtnahme
@@ -116,23 +117,22 @@ Auflösung des Anstellungsverhältnisses
 a) Fristen und Termine
 1 Die Vertragsparteien können das Anstellungsverhältnis jederzeit im gegenseitigen
 Einvernehmen beendigen.
-2 Das Anstellungsverhältnis endet ohne Kündigung
-a)
-bei Erreichen der durch Dekret festgelegten Altersgrenze;
-b)
-mit Ablauf eines befristeten Vertrags;
-c) * …
 
-1)
+4)
 
 SAR 400.700
 
 3
 
 411.200
-3 Bei unbefristeten Verträgen gelten für die ordentliche Kündigung folgende beidsei-
+2 Das Anstellungsverhältnis endet ohne Kündigung
 
-tigen Mindestfristen:
+a)
+bei Erreichen der durch Dekret festgelegten Altersgrenze;
+b)
+mit Ablauf eines befristeten Vertrags;
+c) * …
+3 Bei unbefristeten Verträgen gelten für die ordentliche Kündigung folgende beidseitigen Mindestfristen:
 a)
 im ersten Anstellungsjahr 1 Monat;
 b)
@@ -167,14 +167,14 @@ mit schriftlicher Begründung.
 c) Fristlose Auflösung
 1 Als Grund für die fristlose Auflösung gilt für beide Parteien jeder Umstand, der nach
 Schweizerischem Obligationenrecht als wichtig gilt.
-§ 13
-Folgen bei Verletzung der Bestimmungen über die Auflösung
-1 Erweist sich eine Kündigung nachträglich als widerrechtlich, hat die Lehrperson Anspruch auf Entschädigung. Diese bemisst sich nach den Bestimmungen über die missbräuchliche Kündigung des Schweizerischen Obligationenrechts.
-2 Ein Anspruch auf Wiedereinstellung besteht nicht. *
 
 4
 
 411.200
+§ 13
+Folgen bei Verletzung der Bestimmungen über die Auflösung
+1 Erweist sich eine Kündigung nachträglich als widerrechtlich, hat die Lehrperson Anspruch auf Entschädigung. Diese bemisst sich nach den Bestimmungen über die missbräuchliche Kündigung des Schweizerischen Obligationenrechts.
+2 Ein Anspruch auf Wiedereinstellung besteht nicht. *
 § 14
 Vorzeitiger Ruhestand
 1 Das Dekret kann festlegen, dass Lehrpersonen vor Erreichen der Altersgrenze auf
@@ -199,22 +199,23 @@ persönlicher Integrität der Lehrpersonen.
 3 Lehrpersonen haben hinsichtlich ihrer Personendaten Anspruch auf Auskunft, Einsicht und Berichtigung im Rahmen der Datenschutzgesetzgebung. Die Daten dürfen
 nicht an Dritte oder an andere Behörden herausgegeben werden, ausgenommen für
 Besoldungs- und statistische Zwecke an die zuständigen Behörden.
-4 Im Umgang mit Personendaten gelten die Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
-24. Oktober 2006 1). *
-§ 17
-Schutz vor ungerechtfertigten Angriffen
-1 Die Arbeitgeberin beziehungsweise der Arbeitgeber schützt die Lehrpersonen vor
-ungerechtfertigten Angriffen und Ansprüchen, die im Zusammenhang mit ihrer Aufgabenerfüllung gegen sie erhoben werden.
-2 Der Regierungsrat regelt die Übernahme der Kosten für den Rechtsschutz, wenn sich
-zur Wahrung der Rechte der Lehrpersonen die Beschreitung des Rechtsweges als notwendig erweist.
+4
+Im Umgang mit Personendaten gelten die Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
+24. Oktober 2006 5). *
 
-1)
+5)
 
 SAR 150.700
 
 5
 
 411.200
+§ 17
+Schutz vor ungerechtfertigten Angriffen
+1 Die Arbeitgeberin beziehungsweise der Arbeitgeber schützt die Lehrpersonen vor
+ungerechtfertigten Angriffen und Ansprüchen, die im Zusammenhang mit ihrer Aufgabenerfüllung gegen sie erhoben werden.
+2 Der Regierungsrat regelt die Übernahme der Kosten für den Rechtsschutz, wenn sich
+zur Wahrung der Rechte der Lehrpersonen die Beschreitung des Rechtsweges als notwendig erweist.
 § 18
 Lohn
 1 Der Anspruch auf Lohn, Lohnfortzahlungen, Entschädigungen und Vorsorgeleistungen für die vom Kanton besoldeten Lehrpersonen richtet sich nach den Dekreten des
@@ -240,15 +241,15 @@ Leistungen und die Erfüllung des Berufsauftrags. Es können Fachpersonen beigez
 Personalentwicklung
 1 Der Kanton schafft die Voraussetzungen für eine nachhaltige Personalentwicklung.
 Der Regierungsrat regelt die entsprechende Aus-, Fort- und Weiterbildung der Lehrpersonen sowie deren Finanzierung.
+6
+
+411.200
 2 Die Personalentwicklung fördert nebst den funktionsbezogenen Fähigkeiten und der
+
 langfristig flexiblen Einsatzbereitschaft auch die allgemeine Fach-, Selbst- und Sozialkompetenz.
 § 22
 Einschränkung von verfassungsmässigen Rechten
 1 Soweit es zur Aufrechterhaltung der öffentlichen Ordnung geboten ist, kann der Regierungsrat das Streikrecht beschränken oder aufheben.
-
-6
-
-411.200
 § 23
 Haftung von Arbeitgeberin und Arbeitgeber
 1 Die Arbeitgeberin beziehungsweise der Arbeitgeber haftet den Lehrpersonen für
@@ -288,7 +289,6 @@ Sorgfalts-, Interessenwahrungs- und Weiterbildungspflicht
 Studierenden zu achten, die ihnen übertragenen Aufgaben sorgfältig, gewissenhaft
 und wirtschaftlich auszuführen und die Interessen ihrer Arbeitgeberin beziehungsweise ihres Arbeitgebers in guten Treuen zu wahren.
 2 Sie haben sich persönlich um berufliche Weiterbildung zu bemühen.
-
 7
 
 411.200
@@ -312,7 +312,8 @@ andere fordern, annehmen oder sich versprechen lassen.
 § 28
 Arbeits- und Freizeit; Jahresarbeitszeit
 1 Die Anstellung von Lehrpersonen basiert auf einer durch den Grossen Rat festgelegten Jahresarbeitszeit.
-2 Der Regierungsrat regelt die Aufteilung der Jahresarbeitszeit und die Ferien der
+2
+Der Regierungsrat regelt die Aufteilung der Jahresarbeitszeit und die Ferien der
 Lehrpersonen.
 3 Massgebliche Kriterien für Festlegung und Aufteilung der Jahresarbeitszeit sind namentlich
 a)
@@ -382,7 +383,7 @@ Geistiges Eigentum
 1 Für die Rechte an Erfindungen, gewerblichen Mustern und Modellen sowie an weiterem geistigen Eigentum gelten die Bestimmungen des Schweizerischen Obligationenrechts und der übrigen Bundesgesetzgebung.
 2 Werke, die von Lehrpersonen in Erfüllung der dienstlichen Pflichten geschaffen
 werden, können von der Arbeitgeberin beziehungsweise vom Arbeitgeber im Rahmen
-der Urheberrechtsgesetzgebung des Bundes 1) entschädigungslos und ohne zeitliche
+der Urheberrechtsgesetzgebung des Bundes 6) entschädigungslos und ohne zeitliche
 und räumliche Beschränkung verwendet, verändert oder veräussert werden.
 3 Bei Lehrpersonen an den Fachhochschulen kann der Regierungsrat vorsehen, dass
 diese an der Verwertung ihrer Rechte gemäss Absatz 1 beteiligt werden, die sie in
@@ -398,7 +399,7 @@ die Lehrpersonen unverhältnismässig hart treffen würde.
 der Anspruch aus einer strafbaren Handlung hergeleitet, gelten die strafrechtlichen
 Verjährungsfristen, sofern sie länger sind.
 
-1)
+6)
 
 10
 
@@ -408,16 +409,16 @@ SR 231.1
 5. Rechtsschutz
 § 35 * Schlichtungsverfahren
 1 Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gerichtlichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten, einschliesslich derjenigen
-nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 1), der Schlichtungskommission gemäss § 37 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai
-2000 2) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist von
-30 Tagen nach Zustellung einzuhalten.
+nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 7), der Schlichtungskommission gemäss § 37 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai
+2000 8) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist von
+30 Tagen nach Zustellung einzuhalten. *
 2 Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid oder eine
 neue Verfügung zu. Die betroffene Person kann innert sechs Monaten nach Zustellung
 des neuen Entscheids gerichtliche Klage gemäss § 36 einreichen beziehungsweise innert 30 Tagen nach Zustellung der neuen Verfügung gerichtliche Beschwerde gemäss
 § 37 erheben. *
 § 36
 Gerichtliche Klage
-1 Das Verwaltungsgericht beurteilt im Klageverfahren 3) *
+1 Das Verwaltungsgericht beurteilt im Klageverfahren 9) *
 a)
 vertragliche Streitigkeiten aus dem Anstellungsverhältnis;
 b)
@@ -436,9 +437,9 @@ a) Schlichtungsverfahren *
 1 Im Verfahren vor Verwaltungsgericht werden bis zu einem Streitwert von
 Fr. 30'000.– keine Verfahrenskosten erhoben.
 
-1)
-2)
-3)
+7)
+8)
+9)
 
 SR 151.1
 SAR 165.100
@@ -450,7 +451,7 @@ Rückwirkende Inkraftsetzung auf den 1. Oktober 2004 durch Regierungsratsbeschlu
 411.200
 2 Die Verlegung der Parteikosten richtet sich nach den Bestimmungen über das Be-
 
-schwerdeverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
+schwerdeverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 10).
 
 6. Mitwirkungsrechte
 § 39
@@ -480,7 +481,7 @@ Arbeitgeberfunktion
 1 Der Gemeinderat beziehungsweise der Vorstand bei einem Kreisschulverband
 nimmt die Arbeitgeberfunktionen wahr. Er ist insbesondere zuständig für die Anstellung und für die Auflösung des Anstellungsverhältnisses. *
 
-1)
+10)
 
 12
 
@@ -550,46 +551,45 @@ Publikation und Inkrafttreten
 § 49
 Aufhebung und Anpassung geltenden Rechts
 1 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Festsetzung des
-Schuljahresbeginns auf den Spätsommer vom 23. Juni 1987 1) aufgehoben.
+Schuljahresbeginns auf den Spätsommer vom 23. Juni 1987 11) aufgehoben.
 2 Das Gesetz über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsgesetz,
-FHG) vom 3. Juli 1990 2) wird wie folgt geändert:
+FHG) vom 3. Juli 1990 12) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-3 Das Schulgesetz vom 17. März 1981 3) wird wie folgt geändert:
+3 Das Schulgesetz vom 17. März 1981 13) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 4 Das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) vom
-8. November 1983 4) wird wie folgt geändert:
+8. November 1983 14) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
-1)
-2)
-3)
-
-4)
-
-14
+11)
 
 AGS Bd. 12 S. 523
 AGS Bd. 14 S. 397; 1997 S. 348; 2002 S. 340; 2003 S. 249 (SAR 611.100)
+13)
 AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283;
 1998 S. 175, 191; 1999 S. 119; 2000 S. 89, 111, 155, 242; 2002 S. 329, 390; 2003 S. 250
 (SAR 401.100)
+14)
 AGS Bd. 11 S. 357; Bd. 12 S. 525; 1995 S. 140, 146; 1997 S. 106 (SAR 422.100)
+12)
+
+14
 
 411.200
-5 Das Aargauische Fachhochschulgesetz (AFHG) vom 27. Mai 1997 1) wird wie folgt
+5 Das Aargauische Fachhochschulgesetz (AFHG) vom 27. Mai 1997 15) wird wie folgt
 
 geändert:
 Text im betreffenden Erlass eingefügt.
 6 Das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime (Erziehungsheimgesetz) vom
-6. Oktober 1964 2) wird wie folgt geändert:
+6. Oktober 1964 16) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-7 Das Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16.
-Mai 2000 3) wird wie folgt geändert:
+7 Das Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
+16. Mai 2000 17) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 50
 Übergangsrecht
-1 Die bestehenden auf Amtsdauer eingegangenen Dienstverhältnisse werden im Zeitpunkt des Inkrafttretens dieses Gesetzes in Anstellungsverhältnisse nach diesem Gesetz überführt, soweit die zuständige Anstellungsbehörde der betreffenden Lehrperson nicht mindestens 3 Monate vorher schriftlich mitgeteilt hat, dass sie das Anstellungsverhältnis nicht mehr weiterzuführen gedenkt. 4)
-2 Ohne fristgerechte Mitteilung besteht ein Anspruch auf Ausstellung eines unbefristeten Vertrags nach diesem Gesetz, und es gelten die entsprechenden Kündigungsbestimmungen. 5)
+1 Die bestehenden auf Amtsdauer eingegangenen Dienstverhältnisse werden im Zeitpunkt des Inkrafttretens dieses Gesetzes in Anstellungsverhältnisse nach diesem Gesetz überführt, soweit die zuständige Anstellungsbehörde der betreffenden Lehrperson nicht mindestens 3 Monate vorher schriftlich mitgeteilt hat, dass sie das Anstellungsverhältnis nicht mehr weiterzuführen gedenkt. 18)
+2 Ohne fristgerechte Mitteilung besteht ein Anspruch auf Ausstellung eines unbefristeten Vertrags nach diesem Gesetz, und es gelten die entsprechenden Kündigungsbestimmungen. 19)
 3 Für die im Zeitpunkt des Inkrafttretens der neuen Verfahrenskostenregelung (§ 38a)
 gerichtlich hängigen Verfahren gelten die bisherigen Bestimmungen. *
 
@@ -601,31 +601,30 @@ Staatsschreiber
 i.V. MEIER
 
 Angenommen in der Volksabstimmung vom 18. Mai 2003
-Inkrafttreten: 1. Januar 2005 6)
+Inkrafttreten: 1. Januar 2005 20)
 
-1)
-2)
-3)
-4)
-
-5)
-
-6)
+15)
 
 AGS Bd. 1997 S. 273 (SAR 426.100)
 AGS Bd. 6 S. 177; Bd. 11 S. 547; 1995 S. 143 (SAR 428.300)
+17)
 AGS 2000 S. 228 (SAR 165.100)
+18)
 Rückwirkende Inkraftsetzung auf den 1. August 2004 durch Regierungsratsbeschluss vom
 13. Oktober 2004 (AGS 2004 S. 161).
+19)
 Rückwirkende Inkraftsetzung auf den 1. August 2004 durch Regierungsratsbeschluss vom
 13. Oktober 2004 (AGS 2004 S. 161).
+20)
 RRB vom 13. Oktober 2004 (AGS 2004 S. 161).
+16)
 
 15
 
 411.200
 Änderungstabelle - Nach Beschluss
 Beschluss
+17.12.2002
 24.10.2006
 04.12.2007
 04.12.2007
@@ -659,10 +658,13 @@ Beschluss
 10.12.2019
 10.12.2019
 10.12.2019
+19.09.2023
+19.09.2023
 
 16
 
 Inkrafttreten
+01.01.2005
 01.07.2008
 01.01.2009
 01.01.2009
@@ -696,8 +698,11 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 § 16 Abs. 4
 § 13 Abs. 2
 § 35
@@ -731,8 +736,11 @@ Element
 § 42 Abs. 2
 § 42 Abs. 3
 § 42 Abs. 4
+§ 6a
+§ 35 Abs. 1
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 totalrevidiert
@@ -766,8 +774,11 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
+2004 S. 139
 2008 S. 67
 2008 S. 364
 2008 S. 364
@@ -801,10 +812,13 @@ AGS Fundstelle
 2021/12-03
 2021/12-03
 2021/12-03
+2024/04-01
+2024/04-01
 
 411.200
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 1
 § 1 Abs. 2
 § 2 Abs. 1
@@ -815,6 +829,7 @@ Element
 § 2 Abs. 1, lit. e)
 § 2 Abs. 1, lit. f)
 § 2 Abs. 3
+§ 6a
 §8
 § 10 Abs. 2, lit. c)
 § 13 Abs. 2
@@ -822,6 +837,7 @@ Element
 § 18a
 § 32a
 § 35
+§ 35 Abs. 1
 § 35 Abs. 2
 § 36 Abs. 1
 § 36 Abs. 1, lit. c)
@@ -840,6 +856,7 @@ Element
 § 50 Abs. 3
 
 Beschluss
+17.12.2002
 08.11.2011
 08.11.2011
 05.06.2012
@@ -850,6 +867,7 @@ Beschluss
 05.06.2012
 05.06.2012
 05.06.2012
+19.09.2023
 04.12.2008
 04.12.2008
 04.12.2007
@@ -857,6 +875,7 @@ Beschluss
 05.06.2012
 13.09.2016
 04.12.2007
+19.09.2023
 05.06.2012
 06.12.2011
 24.03.2009
@@ -875,6 +894,7 @@ Beschluss
 05.06.2012
 
 Inkrafttreten
+01.01.2005
 01.08.2013
 01.08.2013
 01.01.2013
@@ -885,6 +905,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2024
 01.08.2008
 01.08.2008
 01.01.2009
@@ -892,6 +913,7 @@ Inkrafttreten
 01.01.2013
 01.01.2017
 01.01.2009
+01.07.2024
 01.01.2013
 01.01.2013
 01.03.2010
@@ -910,6 +932,7 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -920,13 +943,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-totalrevidiert
-aufgehoben
-eingefügt
-geändert
-eingefügt
 eingefügt
 totalrevidiert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
 geändert
 geändert
 aufgehoben
@@ -945,6 +970,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2004 S. 139
 2012/7-04
 2012/7-04
 2012/7-06
@@ -955,6 +981,7 @@ AGS Fundstelle
 2012/7-06
 2012/7-06
 2012/7-06
+2024/04-01
 2008 S. 93
 2008 S. 93
 2008 S. 364
@@ -962,6 +989,7 @@ AGS Fundstelle
 2012/7-06
 2016/7-08
 2008 S. 364
+2024/04-01
 2012/7-06
 2012/5-02
 2010 S. 17
