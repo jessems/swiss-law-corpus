@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.111"
 title: "Verordnung über den Vollzug der eidgenössischen Tierschutzgesetzgebung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.111/versions/2534/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.111/versions/3490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1004"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über den Vollzug der eidgenössischen Tierschutzgesetzgebung
 
-Vom 07.06.1982 (Stand 01.01.2018)
+Vom 07.06.1982 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 36 des eidgenössischen Tierschutzgesetzes vom 9. März 1978[^1], § 79 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2] und § 2 des kantonalen Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3], \*
+gestützt auf Art. 36 des eidgenössischen Tierschutzgesetzes vom 9. März 1978[^1] und § 79 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2], \*
 
 beschliesst:
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug des eidgenössischen Tierschutzgesetzes (TSchG) vom 9. März 1978[^4] und der bundesrätlichen Tierschutzverordnung (TSchV) vom 27. Mai 1981[^5], soweit er durch die Kantone zu ordnen ist.
+<sup>1</sup> Diese Verordnung regelt den Vollzug des eidgenössischen Tierschutzgesetzes (TSchG) vom 9. März 1978[^3] und der bundesrätlichen Tierschutzverordnung (TSchV) vom 27. Mai 1981[^4], soweit er durch die Kantone zu ordnen ist.
 
 ###### § 1a \* Berufs- und Funktionsbezeichnungen
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Das Departement Gesundheit und Soziales (DGS) betreibt die Meldestelle für Tierfunde gemäss Art. 720a Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^6]. \*
+<sup>3</sup> Das Departement Gesundheit und Soziales (DGS) betreibt die Meldestelle für Tierfunde gemäss Art. 720a Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^5]. \*
 
 <sup>4</sup> Das DGS kann mit dem Aargauischen Tierschutzverein oder anderen geeigneten Dritten für Leistungen zugunsten des Tierschutzes Leistungsvereinbarungen abschliessen. Die Leistungsvereinbarungen regeln insbesondere Aufnahme, Pflege und Betreuung von vom Kanton beschlagnahmten Tieren, das Führen der Meldestelle für Tierfunde gemäss Art. 720a Abs. 2 ZGB, die Beratung von Privaten in Tierschutzfragen, die Aktion «Katzen kastrieren statt töten» und die Finanzierung. \*
 
@@ -160,7 +160,7 @@ beschliesst:
 
 - a) die Wildtiere, deren Haltung nach den Art. 39 und 40 TSchV einer Bewilligung bedarf;
 - b) Hunde und Katzen;
-- c) \* Papageien und Sittiche (Art. 9 Abs. 1 Tierseuchenverordnung vom 27. Juni 1995[^7]).
+- c) \* Papageien und Sittiche (Art. 9 Abs. 1 Tierseuchenverordnung vom 27. Juni 1995[^6]).
 
 <sup>2</sup> Für die Führung der Tierbestandeskontrolle in Tierhandlungen gelten die Bestimmungen von § 12 dieser Verordnung (Art. 49 Abs. 2 TSchV).
 
@@ -221,35 +221,9 @@ beschliesst:
 
 <sup>1</sup> Der kantonale Veterinärdienst kann die Veranstalter von sportlichen Wettkämpfen verpflichten, Dopingkontrollen bei den Tieren durchzuführen (Art. 66 Abs. 2 TSchV).
 
-# 8. Gebühren
+# 8. … \*
 
-###### § 22 Berücksichtigung des Aufwandes; Höhe
-
-<sup>1</sup> Die Vollzugsorgane erheben für die Prüfung von Bewilligungsgesuchen, für Augenscheine sowie für andere Verfügungen und für die Durchführung der vorgeschriebenen Kontrollen eine Gebühr. Bei ausserordentlichem Aufwand kann die Gebühr bis auf das Dreifache der ordentlichen Maximalhöhe erhöht werden.
-
-<sup>2</sup> Die Gebühren des kantonalen Veterinärdienstes betragen: \*
-
-- a) Tierversuche
-  -  Bearbeitung von Gesuchen für die Durchführung von Tierversuchen inkl. ergänzungs- und nichtbewilligungspflichtige Gesuche, sowie Bewilligungserteilung und drei Kontrollen während der Bewilligungsdauer
-- b) Tierpfleger
-  -  Anerkennung als Ausbildungsbetrieb
-  -  Fähigkeitsausweis
-- c) \* Bewilligung von Wildtierhaltungen; Durchführung von Kontrollen bei privaten und gewerbsmässigen Wildtierhaltungen
-- d) Anerkennung eines zoologischen Gartens oder Tierparks für den Handel mit Affen und Halbaffen und Raubkatzen
-- e)
-  -  Bewilligung für den Betrieb einer Zoohandlung
-  -  Bewilligung des übrigen Handels und der Werbung mit Tieren
-  -  Durchführung von Kontrollen bei Tierhandlungen
-- f) \* Beizug einer Fachperson im Sinne von § 3 Abs. 5
-- g) \* Tierschutzkontrollen, die zu einer Beanstandung führen
-- h) \* Bewilligung im Sinne von Art. 76 Abs. 1ter TschV
-- i) \* …
-
-<sup>3</sup> Die Gebühren des für die Landwirtschaft und die Jagd zuständigen Departementes betragen: \*
-
-- a) \* …
-- b) \* Bewilligung von Kunstbauen zum Abrichten und Prüfen von Bodenhunden
-- c) \* …
+###### § 22 \* …
 
 # 9. Verfahrensvorschriften
 
@@ -263,13 +237,13 @@ beschliesst:
 
 <sup>1</sup> Die Vollzugsorgane haben den erforderlichen Zutritt zu den Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren (Art. 39 TSchG). \*
 
-<sup>2</sup> Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen Strafprozessordnung[^8] über die Hausdurchsuchung Anwendung. \*
+<sup>2</sup> Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen Strafprozessordnung[^7] über die Hausdurchsuchung Anwendung. \*
 
 # 10. Übergangs- und Schlussbestimmungen
 
 ###### § 24a \* Übergangsrecht zur Änderung vom 5. Juli 2006
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915[^9] bei den Gemeinden hängigen Verfahren werden dem kantonalen Veterinärdienst zur weiteren Bearbeitung nach neuem Recht überwiesen.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915[^8] bei den Gemeinden hängigen Verfahren werden dem kantonalen Veterinärdienst zur weiteren Bearbeitung nach neuem Recht überwiesen.
 
 <sup>2</sup> Zuständig für die Vollstreckung von Verfügungen, die gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915 erlassen wurden, ist die nach bisherigem Recht zuständige Behörde.
 
@@ -381,6 +355,9 @@ Bd. 10 S. 703
 | 07.11.2012 | 01.01.2013 | § 3a Abs. 3 | geändert | 2012/7-28 |
 | 07.11.2012 | 01.01.2013 | § 3a Abs. 4 | eingefügt | 2012/7-28 |
 | 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 8. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 22 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -388,6 +365,7 @@ Bd. 10 S. 703
 |---|---|---|---|---|
 | Erlass | 07.06.1982 | 14.11.1982 | Erstfassung | Bd. 10 S. 703 |
 | Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 1a | 25.03.1998 | 01.05.1998 | eingefügt | 1998 S. 151 |
 | § 2 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 755 |
 | § 2a | 26.02.2003 | 27.04.2003 | aufgehoben | 2003 S. 98 |
@@ -444,6 +422,8 @@ Bd. 10 S. 703
 | § 18 Abs. 3 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 757 |
 | § 18 Abs. 4 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 757 |
 | § 21 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 757 |
+| Titel 8. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 22 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 22 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 757 |
 | § 22 Abs. 2, lit. c) | 26.02.2003 | 27.04.2003 | geändert | 2003 S. 98 |
 | § 22 Abs. 2, lit. f) | 26.02.2003 | 27.04.2003 | eingefügt | 2003 S. 98 |
@@ -464,10 +444,9 @@ Bd. 10 S. 703
 
 [^1]: AS 1981 562; aufgehoben (AS 2008 2965)
 [^2]: SAR 210.300
-[^3]: SAR 661.110
-[^4]: AS 1981 562; aufgehoben (AS 2008 2965)
-[^5]: AS 1981 572; aufgehoben (AS 2008 2985)
-[^6]: SR 210
-[^7]: SR 916.401
-[^8]: SR 312.0
-[^9]: SAR 393.311
+[^3]: AS 1981 562; aufgehoben (AS 2008 2965)
+[^4]: AS 1981 572; aufgehoben (AS 2008 2985)
+[^5]: SR 210
+[^6]: SR 916.401
+[^7]: SR 312.0
+[^8]: SAR 393.311
