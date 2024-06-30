@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "914.45"
-title: "Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter"
+title: "Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalterinnen und Grundbuchverwalter"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.45/versions/2945/show_as_json"
+version: "2024-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.45/versions/3640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15747"
 format: "lexwork"
 ---
 
 914.45
 
-Verordnung<br>über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter
+Verordnung<br>über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalterinnen und Grundbuchverwalter\*
 
-vom 30.03.1976 (Stand 01.06.2020)
+vom 30.03.1976 (Stand 01.07.2024)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -25,7 +25,7 @@ als Verordnung:[^2]
 
 ###### Art. 1 Wählbarkeit
 
-<sup>1</sup> Als Grundbuchverwalter und sein Stellvertreter ist wählbar, wer:
+<sup>1</sup> Als Grundbuchverwalterin oder Grundbuchverwalter und als Grundbuchverwalter-Stellvertretung ist wählbar, wer:\*
 
 - a) weder vorbestraft noch aufgrund anderer Tatsachen charakterlich dauernd nicht geeignet ist;
 - b) einen gültigen st.gallischen Fähigkeitsausweis[^3] besitzt.
@@ -38,7 +38,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Vorbereitung, Durchführung und Bewertung der Prüfung obliegen einer Prüfungskommission.
 
-<sup>2</sup> Die Prüfungskommission besteht aus drei Mitgliedern, nämlich einem vom Kantonsgericht bestimmten Kantonsrichter als Präsident, dem Leiter der kantonalen Abteilung Grundbuchaufsicht als Vizepräsident und einem weiteren Mitglied. Dieses sowie mindestens zwei Ersatzmitglieder werden vom Regierungsrat gewählt.\*
+<sup>2</sup> Die Prüfungskommission besteht aus drei Mitgliedern, nämlich einer oder einem vom Kantonsgericht bestimmten Kantonsrichterin oder Kantonsrichter als Präsidentin oder Präsident, der Leiterin oder dem Leiter der kantonalen Abteilung Grundbuchaufsicht als Vizepräsidentin oder Vizepräsident und einem weiteren Mitglied. Dieses sowie wenigstens zwei Ersatzmitglieder werden von der Regierung gewählt.\*
 
 ###### Art. 4 Anmeldung und Prüfungsgebühr
 
@@ -52,13 +52,13 @@ als Verordnung:[^2]
 
 - a) handlungsfähig und weder vorbestraft noch aufgrund anderer Tatsachen charakterlich dauernd nicht geeignet ist;
 - b) sich über den Besuch geeigneter Ausbildungskurse ausweist;
-- c) innerhalb der letzten fünf Jahre vor der Anmeldung insgesamt mindestens zwei Jahre Grundbuchtätigkeit nachweist. Die Lehrzeit wird nicht angerechnet.
+- c)\* innerhalb der letzten fünf Jahre vor der Anmeldung insgesamt wenigstens zwei Jahre Grundbuchtätigkeit nachweist. Die Lehrzeit wird nicht angerechnet.
 
 <sup>2</sup> Die Prüfungskommission entscheidet über die Zulassung zur Prüfung. Sie kann bei Verwendung unwahrer Angaben im Anmeldeverfahren die Zulassung verweigern oder widerrufen.
 
 ###### Art. 6\* Prüfung
 
-<sup>1</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird in den Jahren mit ungerader Jahreszahl einmal durchgeführt. In den übrigen Jahren findet sie statt, wenn mindestens sechs Bewerber angemeldet sind, welche die Zulassungsbedingungen nach Art. 5 Abs. 1 dieses Erlasses erfüllen.\*
+<sup>1</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird jährlich einmal durchgeführt, wenn wenigstens sechs Bewerberinnen oder Bewerber angemeldet sind, welche die Zulassungsbedingungen nach Art. 5 Abs. 1 dieses Erlasses erfüllen. Erfüllen weniger Bewerberinnen oder Bewerber die Zulassungsbedingungen, entscheidet die Prüfungskommission unter Berücksichtigung der Dringlichkeit.\*
 
 ###### Art. 7 Prüfungsstoff
 
@@ -74,13 +74,13 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die schriftliche Prüfung besteht in der Bearbeitung praktischer Fälle und rechtlicher Probleme der Grundbuchführung und der Beurkundung. Sie steht unter Aufsicht eines Mitgliedes der Prüfungskommission und dauert höchstens sieben Stunden.
 
-<sup>2</sup> Über die den Kandidaten zur Verfügung stehenden Hilfsmittel entscheidet die Prüfungskommission.
+<sup>2</sup> Über die den Kandidatinnen und Kandidaten zur Verfügung stehenden Hilfsmittel entscheidet die Prüfungskommission.\*
 
-<sup>3</sup> Ist das Ergebnis der schriftlichen Prüfung ungenügend, so wird der Kandidat zur mündlichen Prüfung nicht zugelassen.
+<sup>3</sup> Ist das Ergebnis der schriftlichen Prüfung ungenügend, so wird die Kandidatin oder der Kandidat zur mündlichen Prüfung nicht zugelassen.\*
 
 ###### Art. 9 Mündliche Prüfung
 
-<sup>1</sup> Die mündliche Prüfung dauert höchstens drei Stunden. Es werden gleichzeitig nicht mehr als drei Kandidaten geprüft.
+<sup>1</sup> Die mündliche Prüfung wird von wenigstens zwei Mitgliedern der Prüfungskommission durchgeführt und dauert höchstens zwei Stunden. Es werden gleichzeitig nicht mehr als drei Kandidatinnen oder Kandidaten geprüft.\*
 
 ###### Art. 10\* Prüfungsergebnis a) Grundsatz\*
 
@@ -100,11 +100,11 @@ als Verordnung:[^2]
 
 ###### Art. 11a\* b) Verfahren
 
-<sup>1</sup> Das Departement des Innern entscheidet auf Antrag der Prüfungskommission über die Nichtzulassung zur mündlichen Prüfung und die Bewertung des Gesamtergebnisses. Es eröffnet den Entscheid dem Kandidaten schriftlich.
+<sup>1</sup> Das Departement des Innern entscheidet auf Antrag der Prüfungskommission über die Nichtzulassung zur mündlichen Prüfung und die Bewertung des Gesamtergebnisses. Es eröffnet den Entscheid der Kandidatin oder dem Kandidaten schriftlich.\*
 
-<sup>2</sup> Wird die Prüfung als knapp nicht bestanden oder nicht bestanden bewertet, kann der Kandidat innert 14 Tagen seit Eröffnung beim Departement des Innern eine schriftlich begründete Verfügung verlangen.
+<sup>2</sup> Wird die Prüfung als knapp nicht bestanden oder nicht bestanden bewertet, kann die Kandidatin oder der Kandidat innert 14 Tagen seit Eröffnung beim Departement des Innern eine schriftlich begründete Verfügung verlangen.\*
 
-<sup>3</sup> Die Prüfungskommission teilt dem Kandidaten den Antrag betreffend die Nichtzulassung zur mündlichen Prüfung schriftlich und denjenigen betreffend das Gesamtergebnis mündlich mit.
+<sup>3</sup> Die Prüfungskommission teilt der Kandidatin oder dem Kandidaten den Antrag betreffend die Nichtzulassung zur mündlichen Prüfung schriftlich und zwei Mitglieder der Prüfungskommission nach der mündlichen Prüfung denjenigen betreffend das Gesamtergebnis mündlich mit.\*
 
 ###### Art. 11b\* Wiederholung der mündlichen Prüfung
 
@@ -118,16 +118,23 @@ als Verordnung:[^2]
 
 ###### Art. 12\* Erlass der Prüfung
 
-<sup>1</sup> Das Departement des Innern kann auf Antrag der Prüfungskommission die Prüfung einem Bewerber ausnahmsweise ganz oder teilweise erlassen, wenn seine Befähigung aufgrund seiner Ausbildung und Berufstätigkeit feststeht.\*
+<sup>1</sup> Das Departement des Innern kann auf Antrag der Prüfungskommission die Prüfung einer Bewerberin oder einem Bewerber ausnahmsweise ganz oder teilweise erlassen, wenn ihre oder seine Befähigung aufgrund ihrer oder seiner Ausbildung und Berufstätigkeit feststeht.\*
 
 ###### Art. 13\* Erneuerungsprüfung
 
-<sup>1</sup> Inhaber des Fähigkeitsausweises, welche die Tätigkeit als Grundbuchverwalter oder Grundbuchverwalter-Stellvertreter ausüben wollen, weisen sich über eine bestandene Erneuerungsprüfung aus, wenn sie:
+<sup>1</sup> Inhaberinnen und Inhaber des Fähigkeitsausweises, welche die Tätigkeit als Grundbuchverwalterin oder Grundbuchverwalter oder als Grundbuchverwalter-Stellvertretung ausüben wollen, weisen sich über eine bestandene Erneuerungsprüfung aus, wenn sie:\*
 
 - a) die Prüfung oder die letzte Erneuerungsprüfung vor mehr als sechs Jahren bestanden haben und
 - b) während der letzten sechs Jahre keine regelmässige Grundbuchtätigkeit oder nur eine gelegentliche Stellvertretung ausgeübt haben.
 
-<sup>2</sup> Bei Erneuerungsprüfungen kann die Prüfungskommission von den in Art. 5 Abs. 1 Bst. b und c dieses Erlasses genannten Zulassungsbedingungen absehen und dem Bewerber je nach dem Stand seines beruflichen Könnens die Prüfung teilweise erlassen.
+<sup>2</sup> Bei Erneuerungsprüfungen kann die Prüfungskommission von den in Art. 5 Abs. 1 Bst. b und c dieses Erlasses genannten Zulassungsbedingungen absehen und der Bewerberin oder dem Bewerber je nach dem Stand ihres oder seines beruflichen Könnens die Prüfung teilweise erlassen.\*
+
+<sup>3</sup> Als regelmässige Grundbuchtätigkeit nach Abs. 1 Bst. b dieser Bestimmung gilt eine Tätigkeit im Grundbuch- und Beurkundungsbereich, die erfolgt ist:\*
+
+- a) bei einem Grundbuchamt, bei dem im Rahmen der letzten aufsichtsrechtlichen Prüfung dem Departement des Innern keine bedeutsamen Fehler in der Grundbuchführung nach Art. 32 Abs. 2 der Verordnung über das Grundbuch[^5] gemeldet wurden;
+- b) in den letzten sechs Jahren im Umfang von insgesamt 120 Arbeitstagen, davon 90 Arbeitstage unmittelbar vor der Übernahme der Grundbuchtätigkeit.
+
+<sup>4</sup> Die Anforderungen an die regelmässige Grundbuchtätigkeit werden für Grundbuchverwalter-Stellvertretungen auf drei Viertel der notwendigen Arbeitstage nach Abs. 3 dieser Bestimmung reduziert. Bis die Anforderungen nach Abs. 3 dieser Bestimmung erreicht sind, kann die Stellvertretung ohne Anwesenheit der leitenden Grundbuchverwalterin oder des leitenden Grundbuchverwalters höchstens einen Monat ausgeübt werden.\*
 
 ###### Art. 14\* Erlöschen des Ausweises
 
@@ -135,7 +142,7 @@ als Verordnung:[^2]
 
 - a) Verlust der Handlungsfähigkeit;
 - b) gerichtliche oder disziplinarische Amtsenthebung;
-- c) schriftliche Verzichterklärung des Inhabers gegenüber dem Departement des Innern.
+- c)\* schriftliche Verzichterklärung der Inhaberin oder des Inhabers gegenüber dem Departement des Innern.
 
 ###### Art. 15\* Entzug
 
@@ -145,20 +152,20 @@ als Verordnung:[^2]
 - b) wegen fruchtloser Pfändung oder Konkurses,
 - c) aus anderen wichtigen Gründen.
 
-<sup>2</sup> Den Grundbuchverwaltern und Grundbuchverwalter-Stellvertretern sowie dem Personal der Grundbuchämter sind der Missbrauch von Amtskenntnissen, der Handel mit und die Vermittlung von Grundstücken und Rechten an Grundstücken im eigenen und im vertretenen Grundbuchkreis untersagt. Bei Widerhandlung kann der Fähigkeitsausweis entzogen werden.
+<sup>2</sup> Den Grundbuchverwalterinnen oder den Grundbuchverwaltern und Grundbuchverwalter-Stellvertretung sowie dem Personal der Grundbuchämter sind der Missbrauch von Amtskenntnissen, der Handel mit und die Vermittlung von Grundstücken und Rechten an Grundstücken im eigenen und im vertretenen Grundbuchkreis untersagt. Bei Widerhandlung kann der Fähigkeitsausweis entzogen werden.\*
 
 ###### Art. 16 Berufsbezeichnung
 
-<sup>1</sup> Die Verwendung der Bezeichnung «Grundbuchverwalter» für Geschäftszwecke ist unzulässig. Nicht unter das Verbot fallen Hinweise auf den Fähigkeitsausweis oder eine frühere Tätigkeit als Grundbuchverwalter.
+<sup>1</sup> Die Verwendung der Bezeichnung «Grundbuchverwalterin» oder «Grundbuchverwalter» für Geschäftszwecke ist unzulässig. Nicht unter das Verbot fallen Hinweise auf den Fähigkeitsausweis oder eine frühere Tätigkeit als Grundbuchverwalterin oder Grundbuchverwalter.\*
 
-###### Art. 17 [^5]
+###### Art. 17 [^6]
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die Verordnung über den Fähigkeitsausweis der Grundbuchverwalter vom 4. Januar 1952,[^6]
-- b) das Reglement über die Fähigkeitsprüfungen der Grundbuchverwalter vom 27. Juni 1952.[^7]
+- a) die Verordnung über den Fähigkeitsausweis der Grundbuchverwalter vom 4. Januar 1952,[^7]
+- b) das Reglement über die Fähigkeitsprüfungen der Grundbuchverwalter vom 27. Juni 1952.[^8]
 
 ###### Art. 19 Vollzugsbeginn
 
@@ -171,13 +178,21 @@ nGS 46–98
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–98 | 30.03.1976 | 01.05.1976 |
+| Erlasstitel | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 1, Abs. 1 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
 | Art. 2 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 3, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 3, Abs. 2 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
 | Art. 4, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 4, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 5 | geändert | 46–38 | 23.11.2010 | *keine Angabe* |
+| Art. 5, Abs. 1, c) | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
 | Art. 6 | geändert | 46–38 | 23.11.2010 | *keine Angabe* |
 | Art. 6, Abs. 1 | geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 6, Abs. 1 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 8, Abs. 2 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 8, Abs. 3 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 9, Abs. 1 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
 | Art. 10 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 10 | Artikeltitel geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
 | Art. 10, Abs. 1 | geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
@@ -185,13 +200,24 @@ nGS 46–98
 | Art. 10, Abs. 3 | eingefügt | 2017-012 | 13.12.2016 | 01.01.2017 |
 | Art. 11 | aufgehoben | 2017-012 | 13.12.2016 | 01.01.2017 |
 | Art. 11a | eingefügt | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 11a, Abs. 1 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 11a, Abs. 2 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 11a, Abs. 3 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
 | Art. 11b | eingefügt | 2017-012 | 13.12.2016 | 01.01.2017 |
 | Art. 11c | eingefügt | 2017-012 | 13.12.2016 | 01.01.2017 |
 | Art. 12 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 12, Abs. 1 | geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 12, Abs. 1 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
 | Art. 13 | geändert | 46–38 | 23.11.2010 | *keine Angabe* |
+| Art. 13, Abs. 1 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 13, Abs. 2 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 13, Abs. 3 | eingefügt | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 13, Abs. 4 | eingefügt | 2024-019 | 11.06.2024 | 01.07.2024 |
 | Art. 14 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 14, Abs. 1, c) | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
 | Art. 15 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 15, Abs. 2 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
+| Art. 16, Abs. 1 | geändert | 2024-019 | 11.06.2024 | 01.07.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -219,11 +245,31 @@ nGS 46–98
 | 24.03.2020 | 01.06.2020 | Art. 3, Abs. 2 | geändert | 2020-017 |
 | 24.03.2020 | 01.06.2020 | Art. 4, Abs. 1 | geändert | 2020-017 |
 | 24.03.2020 | 01.06.2020 | Art. 4, Abs. 2 | geändert | 2020-017 |
+| 11.06.2024 | 01.07.2024 | Erlasstitel | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 1, Abs. 1 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 3, Abs. 2 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 5, Abs. 1, c) | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 6, Abs. 1 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 8, Abs. 2 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 8, Abs. 3 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 9, Abs. 1 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 11a, Abs. 1 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 11a, Abs. 2 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 11a, Abs. 3 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 12, Abs. 1 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 13, Abs. 1 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 13, Abs. 2 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 13, Abs. 3 | eingefügt | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 13, Abs. 4 | eingefügt | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 14, Abs. 1, c) | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 15, Abs. 2 | geändert | 2024-019 |
+| 11.06.2024 | 01.07.2024 | Art. 16, Abs. 1 | geändert | 2024-019 |
 
 [^1]: sGS 911.1.
 [^2]: In Vollzug ab 1. Mai 1976.
 [^3]: Art. 179 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 [^4]: Nrn. 22.80.01–03 GebT, sGS 821.5.
-[^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^6]: bGS 5, 194, nGS 3, 539, und nGS 5, 332.
-[^7]: bGS 5, 196, und nGS 7, 638.
+[^5]: sGS 914.13.
+[^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^7]: bGS 5, 194, nGS 3, 539, und nGS 5, 332.
+[^8]: bGS 5, 196, und nGS 7, 638.
