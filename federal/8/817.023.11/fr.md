@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordonnance du DFI du 15 août 2012 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2012-573-20220315-fr-xml-5.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-573-20240701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur la sécurité des jouets
 
 (Ordonnance sur les jouets, OSJo)
 
-du 15 août 2012 (État le 15 mars 2022)
+du 15 août 2012 (État le 1<sup>er</sup> juillet 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -585,7 +585,7 @@ Annexe 2
 | (7) | Lilial | 80-54-6 |
 | (8) | d-Limonene | 5989-27-5 |
 | (9) | Linalol | 78-70-6 |
-| (10) | ... |  |
+| (10) | … |  |
 | (11) | 3-méthyl-4-(2,6,6-tri-méthyl-2-cyclohexène-1-yl)-3-butène-2-one | 127-51-5 |
 | (12) | Acétylcédrène | 32388-55-9 |
 | (13) | Salicylate d’amyle | 2050-08-0 |
@@ -829,7 +829,7 @@ Annexe 4
 |---|---|---|
 | SN EN 71-1+A1:2018 | Sécurité des jouets – Partie 1: Propriétés mécaniques et physiques |  |
 | SN EN 71-2:2021 | Sécurité des jouets – Partie 2: Inflammabilité |  |
-| SN EN 71-3+A1:2021 | Sécurité des jouets – Partie 3: Migration de certains éléments |  |
+| SN EN 71-3:2019+A1:2021 | Sécurité des jouets – Partie 3: Migration de certains éléments |  |
 | SN EN 71-4:2021 | Sécurité des jouets – Partie 4: Coffrets d’expériences chimiques et d’activités connexes |  |
 | SN EN 71-5:2016 | Sécurité des jouets – Partie 5: Jouets chimiques (coffrets) autres que les coffrets d’expériences |  |
 | SN EN 71-7+A3:2020 | Sécurité des jouets – Partie 7: Peintures au doigt – Exigences et méthodes d’essai |  |
@@ -838,7 +838,7 @@ Annexe 4
 | Substance | Norme SN EN 71-12:2017 | OSJo |
 | N-nitrosamine | 0,01 mg/kg | 0,05 mg/kg |
 | Substances<br>N-nitrosables | 0,1 mg/kg | 1 mg/kg |
-| SN EN 71-13:2021 | Sécurité des jouets – Partie 13: Jeux de table olfactifs, ensembles cosmétiques et jeux gustatifs |  |
+| SN EN 71-13:2021+A1:2022 | Sécurité des jouets – Partie 13: Jeux de table olfactifs, ensembles cosmétiques et jeux gustatifs |  |
 | SN EN 71-14:2019 | Sécurité des jouets – Partie 14: Trampolines à usage familial |  |
 | SN EN IEC 62115:2020 avec amendement A11:2020 | Jouets électriques – Sécurité |  |
 

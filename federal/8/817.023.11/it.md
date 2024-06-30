@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordinanza del DFI del 15 agosto 2012 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG)"
 short: "OSG"
 lang: "it"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20220315/it/xml/fedlex-data-admin-ch-eli-cc-2012-573-20220315-it-xml-5.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2012-573-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente la sicurezza dei giocattoli
 
 (Ordinanza sui giocattoli, OSG)
 
-del 15 agosto 2012 (Stato 15 marzo 2022)
+del 15 agosto 2012 (Stato 1° luglio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -825,7 +825,7 @@ Allegato 4
 |---|---|---|
 | SN EN 71-1 + A1:2018 | Sicurezza dei giocattoli – Parte 1: Proprietà meccaniche e fisiche |  |
 | SN EN 71-2:2021 | Sicurezza dei giocattoli – Parte 2: Infiammabilità |  |
-| SN EN 71-3+A1:2021 | Sicurezza dei giocattoli – Parte 3: Migrazione di alcuni elementi |  |
+| SN EN 71-3:2019+A1:2021 | Sicurezza dei giocattoli – Parte 3: Migrazione di alcuni elementi |  |
 | SN EN 71-4:2021 | Sicurezza dei giocattoli – Parte 4: Set sperimentali per chimica e attività connesse |  |
 | SN EN 71-5:2016 | Sicurezza dei giocattoli – Parte 5: Giochi chimici (set), esclusi i set sperimentali per chimica |  |
 | SN EN 71-7+ A3: 2020 | Sicurezza dei giocattoli – Parte 7: Pitture a dito – Requisiti e metodi di prova |  |
@@ -834,7 +834,7 @@ Allegato 4
 | Sostanza | Norma SN EN 71-12:2017 | OSG |
 | N-nitrosamine | 0,01 mg/kg | 0,05 mg/kg |
 | Sostanze<br>N-nitrosabili | 0,1 mg/kg | 1 mg/kg |
-| SN EN 71-13:2021 | Sicurezza dei giocattoli – Parte 13: Giochi olfattivi da tavolo, kit cosmetici e giochi gustativi |  |
+| SN EN 71-13:2021+A1:2022 | Sicurezza dei giocattoli – Parte 13: Giochi olfattivi da tavolo, kit cosmetici e giochi gustativi |  |
 | SN EN 71-14:2019 | Sicurezza dei giocattoli – Parte 14: Trampolini per uso domestico |  |
 | SN EN 62115:2005:2020 con emendamento A2:2011 | Giocattoli elettrici – sicurezza |  |
 
@@ -922,5 +922,5 @@ La dichiarazione di conformità deve contenere almeno gli elementi indicati nei 
 [^45]: [RU 1994 1947; 1995 4959 n. II 2; 1996 2129; 2000 107, 934, 2894; 2001 3294 n. II 7; 2005 601 all. 7 n. 3, 2885 all. n. 7; 2007 1469 all. 4 n. 44, 5651; 2008 3153 art. 10 n. 2, 5747 all. n. 22; 2010 5191 art. 20 n. 4, 5395 all. 2 n. II 3; 2011 5227 n. I 2.7; 2012 7065 n. I 5, 7157; 2013 3041 n. I 5, 3407 all. 6 n. 3. RU 2017 4261 art. 200]. Vedi ora l’O del 26 apr. 2017 (RS 814.501).
 [^46]: L’età è stabilita dal fabbricante.
 [^47]: RS 813.11
-[^48]: Le norme citate possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^48]: Le norme menzionate possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch
 [^49]: Cfr. nota all’art. 11 cpv. 1 lett. a.
