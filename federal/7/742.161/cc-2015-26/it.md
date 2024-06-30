@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Ordinanza del 17 dicembre 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (OIET)"
 short: "OIET"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-26-20230901-it-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2015-26-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>concernente le inchieste sulla sicurezza <br>in caso di eventi impr
 
 (OIET)
 
-del 17 dicembre 2014 (Stato 1° settembre 2023)
+del 17 dicembre 2014 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 15*a* capoversi 1 e 5, 15*b* capoverso 6, 15*c* e 95 della legge federale del 20 dicembre 1957[^1] sulle ferrovie (Lferr); <br>visto l’articolo 12 capoverso 1 della legge federale del 5 ottobre 1990[^2] sui binari di raccordo ferroviario;<br>visto l’articolo 5 capoverso 2 della legge federale del 23 settembre 1953[^3] sulla navigazione marittima sotto bandiera svizzera; <br>visti gli articoli 25 capoversi 1 e 5, 26 capoverso 6 e 26*a* capoverso 1 della legge federale del 21 dicembre 1948[^4] sulla navigazione aerea (LNA); <br>in esecuzione del regolamento (UE) n. 996/2010[^5] nella versione vincolante per la Svizzera in virtù del numero 3 dell’allegato all’Accordo del 21 giugno 1999[^6] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo; <br>e in esecuzione della direttiva 2004/49/CE[^7] nella versione vincolante per la Svizzera in virtù dell’allegato 1 all’Accordo del 21 giugno 1999[^8] tra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e <br>per ferrovia,
+visti gli articoli 15*a* capoverso 1, 15*b* capoverso 6, 15*c* capoverso 2 e 95 della legge federale del 20 dicembre 1957[^1] sulle ferrovie (Lferr); <br>visto l’articolo 14 capoverso 3 della legge del 25 settembre 2015[^2] sul trasporto di merci;<br>visto l’articolo 5 capoversi 1 e 2 della legge federale del 23 settembre 1953[^3] sulla navigazione marittima sotto bandiera svizzera;<br>visti gli articoli 25 capoversi 1 e 4, 26 capoverso 6 e 26*a* capoverso 1 della legge federale del 21 dicembre 1948[^4] sulla navigazione aerea (LNA);<br>in esecuzione del regolamento (UE) n. 996/2010[^5], del regolamento (UE) 2018/1139[^6] e della direttiva (UE) 2016/798[^7],[^8]
 
 ordina:
 
@@ -220,7 +220,9 @@ L’Ufficio svizzero della navigazione marittima, il comandante della nave, le s
 
 ###### Art. 20 Oggetto dell’inchiesta
 
-<sup>1</sup> Il SISI esamina gli eventi imprevisti per i quali vi è l’obbligo di notifica al servizio notifiche.
+<sup>1</sup> Il SISI esamina gli eventi imprevisti per i quali vi è l’obbligo di notifica al servizio notifiche, purché l’inchiesta abbia quale scopo la prevenzione di ulteriori eventi imprevisti o vi sia un obbligo in tal senso secondo accordi internazionali.[^18]
+
+<sup>1bis</sup> Decide, immediatamente e in ogni caso entro due mesi dalla ricezione della notifica concernente l’evento imprevisto, se aprire un’inchiesta, purché le informazioni necessarie a questo scopo siano disponibili.[^19]
 
 <sup>2</sup>
 
@@ -320,7 +322,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 ###### Art. 31 Citazione
 
-<sup>1</sup> L’ufficio d’inchiesta può citare persone in grado di fornire informazioni utili. La forma e il contenuto della citazione si basano sull’articolo 201 del Codice di procedura penale (CPP)[^18].
+<sup>1</sup> L’ufficio d’inchiesta può citare persone in grado di fornire informazioni utili. La forma e il contenuto della citazione si basano sull’articolo 201 del Codice di procedura penale (CPP)[^20].
 
 <sup>2</sup> La citazione è notificata almeno tre giorni prima del termine stabilito. Nel determinare il giorno e l’ora della comparizione si tiene adeguatamente conto delle disponibilità delle persone da citare.
 
@@ -334,7 +336,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>3</sup> Il consenso dell’avente diritto non è necessario se vi è motivo di presumere che informazioni importanti atte a chiarire l’evento imprevisto siano celate all’ufficio d’inchiesta.
 
-<sup>4</sup> Alle perquisizioni si applicano gli articoli 245–247 nonché 248 capoversi 1, 2 e 4 CPP[^19].
+<sup>4</sup> Alle perquisizioni si applicano gli articoli 245–247 nonché 248 capoversi 1, 2 e 4 CPP[^21].
 
 <sup>5</sup> Il Tribunale amministrativo federale decide entro un mese in merito a una domanda di dissigillamento dell’ufficio d’inchiesta. La decisione è definitiva.
 
@@ -342,7 +344,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>1</sup> L’ufficio d’inchiesta può sequestrare oggetti relativi a un incidente, loro parti e altri oggetti utili all’inchiesta.
 
-<sup>2</sup> All’esecuzione dei sequestri si applicano gli articoli 264 capoversi 1 e 3, 265 capoversi 1, 2 e 4, 266 capoversi 1 e 2 nonché 267 capoversi 5 e 6 CPP[^20].
+<sup>2</sup> All’esecuzione dei sequestri si applicano gli articoli 264 capoversi 1 e 3, 265 capoversi 1, 2 e 4, 266 capoversi 1 e 2 nonché 267 capoversi 5 e 6 CPP[^22].
 
 ###### Art. 34 Esami medici
 
@@ -350,7 +352,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>2</sup> Interventi nell’integrità fisica possono essere ordinati soltanto se non arrecano dolori particolari e non compromettono la salute.
 
-<sup>3</sup> All’esecuzione degli esami medici si applica l’articolo 252 CPP[^21].
+<sup>3</sup> All’esecuzione degli esami medici si applica l’articolo 252 CPP[^23].
 
 ###### Art. 35 Autopsie
 
@@ -364,7 +366,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>1</sup> L’ufficio d’inchiesta può chiedere perizie.
 
-<sup>2</sup> Si applicano gli articoli 182, 183 capoverso 1, 184 ad eccezione dei capoversi 2 lettera f e 7, 185 ad eccezione dell’accompagnamento coattivo di cui al capoverso 4, 187, 189 e 190 CPP[^22].
+<sup>2</sup> Si applicano gli articoli 182, 183 capoverso 1, 184 ad eccezione dei capoversi 2 lettera f e 7, 185 ad eccezione dell’accompagnamento coattivo di cui al capoverso 4, 187, 189 e 190 CPP[^24].
 
 ###### Art. 37 Navigazione marittima: provvedimenti coercitivi
 
@@ -453,6 +455,8 @@ Il rapporto finale informa:
 
 <sup>4</sup> L’ufficio d’inchiesta trasmette la bozza di rapporto finale per parere alle persone direttamente interessate dall’inchiesta e a quelle in essa direttamente coinvolte nonché al dipartimento e all’ufficio federale competenti.
 
+<sup>4</sup> <sup>bis</sup> Trasmette la bozza di rapporto finale per parere alle autorità estere competenti e ad altre persone e organizzazioni, se previsto da accordi internazionali.[^25]
+
 <sup>5</sup> I pareri possono essere inoltrati entro 60 giorni dalla trasmissione della bozza di rapporto finale.
 
 <sup>6</sup> L’ufficio d’inchiesta stila il rapporto finale tenendo conto dei pareri e lo sottopone al SISI per approvazione.
@@ -462,6 +466,8 @@ Il rapporto finale informa:
 ###### Art. 48 Raccomandazioni di sicurezza
 
 <sup>1</sup> Il SISI rivolge le sue raccomandazioni di sicurezza all’ufficio federale competente e ne informa il dipartimento competente. In caso di problemi di sicurezza urgenti informa immediatamente il dipartimento competente. Può prendere posizione sui rapporti di attuazione dell’ufficio federale all’attenzione del dipartimento competente.
+
+<sup>1bis</sup> Rivolge raccomandazioni di sicurezza ad autorità estere, se previsto da accordi internazionali.[^26]
 
 <sup>2</sup> Gli uffici federali informano periodicamente il SISI e il dipartimento competente sull’attuazione delle raccomandazioni di sicurezza o sulle ragioni per cui hanno rinunciato a prendere misure.
 
@@ -504,6 +510,8 @@ Possono chiedere la consultazione degli atti:
 <sup>2</sup> Per gli eventi imprevisti relativi a grandi aeromobili o navi si applica un termine di 18 mesi. Per grande aeromobile si intende un aeromobile avente una massa massima ammissibile al decollo di almeno 5700 kg, classificato nella categoria di navigabilità standard, sottocategoria «Trasporto», o che dispone di più di dieci posti a sedere per passeggeri ed equipaggio.
 
 <sup>3</sup> Se il termine non può essere rispettato, la persona responsabile della conduzione dell’inchiesta informa la direzione dell’ufficio d’inchiesta e motiva il ritardo. La direzione dell’ufficio d’inchiesta fissa un secondo termine adeguato.
+
+<sup>4</sup> Se è concesso un secondo termine, l’ufficio d’inchiesta decide se pubblicare, all’anniversario dell’evento imprevisto, un rapporto sullo stato dei lavori che espone i progressi dell’inchiesta e gli eventuali problemi di sicurezza. A tal fine tiene conto delle prescrizioni internazionali e della portata dell’evento imprevisto.[^27]
 
 # Sezione 5: Pubblicazioni
 
@@ -575,9 +583,9 @@ Il SISI può elaborare e pubblicare informazioni generali utili per la prevenzio
 
 Sono abrogate:
 
-- 1. l’ordinanza del 23 marzo 2011[^23] sull’organizzazione del SISI;
-- 2. l’ordinanza del 28 giugno 2000[^24] concernente le inchieste sugli infortuni;
-- 3. l’ordinanza del 23 novembre 1994[^25] concernente le inchieste sugli infortuni aeronautici e incidenti gravi.
+- 1. l’ordinanza del 23 marzo 2011[^28] sull’organizzazione del SISI;
+- 2. l’ordinanza del 28 giugno 2000[^29] concernente le inchieste sugli infortuni;
+- 3. l’ordinanza del 23 novembre 1994[^30] concernente le inchieste sugli infortuni aeronautici e incidenti gravi.
 
 ###### Art. 60 Modifica di altri atti normativi
 
@@ -595,16 +603,16 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^26]
+...[^31]
 
 [^1]: RS 742.101
-[^2]: RS 742.141.5
+[^2]: RS 742.41
 [^3]: RS 747.30
 [^4]: RS 748.0
-[^5]: Regolamento (UE) n. 996/2010 del Parlamento europeo e del Consiglio, del 20 ottobre 2010, sulle inchieste e la prevenzione di incidenti e inconvenienti nel settore dell’aviazione civile e che abroga la direttiva 94/56/CE, GU L 295 del 12.11.2010, pag. 35–50.
-[^6]: RS 0.748.127.192.68
-[^7]: Direttiva 2004/49/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativa alla sicurezza delle ferrovie comunitarie e recante modifica della direttiva 95/18/CE del Consiglio relativa alle licenze delle imprese ferroviarie e della direttiva 2001/14/CE relativa alla ripartizione della capacità di infrastruttura ferroviaria, all’imposizione dei diritti per l’utilizzo dell’infrastruttura ferroviaria e alla certificazione di sicurezza (direttiva sulla sicurezza delle ferrovie), GU L 164 del 30.4.2004, pag. 44; modificata da ultimo dalla direttiva 2009/149/CE, GU L 313 del 28.11.2009, pag. 65.
-[^8]: RS 0.740.72
+[^5]: Regolamento (UE) n. 996/2010 del Parlamento europeo e del Consiglio, del 20 ottobre 2010, sulle inchieste e la prevenzione di incidenti e inconvenienti nel settore dell’aviazione civile e che abroga la direttiva 94/56/CE, nella versione vincolante per la Svizzera in virtù del numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^6]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, nella versione vincolante per la Svizzera in virtù del numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
+[^7]: Direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, sulla sicurezza delle ferrovie (rifusione), nella versione vincolante per la Svizzera in virtù dell’allegato 1 all’Accordo del 21 giugno 1999 fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (RS 0.740.72).
+[^8]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
 [^9]: RS 0.747.305.15
 [^10]: RS 814.012
 [^11]: Il RID non è pubblicato né nella RU né nella RS. Estratti dell’allegato e delle sue modifiche possono essere richiesti all’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita delle pubblicazioni federali, 3003 Berna, oppure direttamente all’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF), www.otif.org.
@@ -614,12 +622,17 @@ Le ordinanze qui appresso sono modificate come segue:
 [^15]: RS 311.0
 [^16]: Nuovo testo giusta l’all. 2 n. II 81 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^17]: RS 235.1
-[^18]: RS 312.0
-[^19]: RS 312.0
+[^18]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^19]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
 [^20]: RS 312.0
 [^21]: RS 312.0
 [^22]: RS 312.0
-[^23]: [RU 2011 4589 4573 art. 2 lett. a]
-[^24]: [RU 2000 2103 2845, 2006 4705 n. II 68, 2011 4573 art. 2 lett. b 4575]
-[^25]: [RU 1994 3037, 1995 1452, 1999 2495, 2011 4573 art. 2 lett. c 4579]
-[^26]: Le mod. possono essere consultate alla RU 2015 215.
+[^23]: RS 312.0
+[^24]: RS 312.0
+[^25]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^26]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^27]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^28]: [RU 2011 4589, 4573 art. 2 lett. a]
+[^29]: [RU 2000 2103, 2845;2006 4705 n. II 68; 2011 4573 art. 2 lett. b 4575]
+[^30]: [RU 1994 3037, 1995 1452, 1999 2495, 2011 4573 art. 2 lett. c 4579]
+[^31]: Le mod. possono essere consultate alla RU 2015 215.
