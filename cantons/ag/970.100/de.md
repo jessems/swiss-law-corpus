@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.100"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2018-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.100/versions/2571/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.100/versions/3474/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/133"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränk
 
 (Gastgewerbegesetz, GGG)
 
-Vom 25.11.1997 (Stand 01.03.2018)
+Vom 25.11.1997 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -97,13 +97,7 @@ beschliesst:
 
 # 5. Abgaben
 
-###### § 10 Gebühren
-
-<sup>1</sup> Kanton und Gemeinden können für die Prüfung von Gesuchen, die Abnahme von Prüfungen und die Kontrolltätigkeit beim Vollzug des Gesetzes eine Gebühr bis zu Fr. 2'000.– erheben.
-
-<sup>2</sup> Der Regierungsrat bestimmt die Ansätze innerhalb dieses Rahmens.
-
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Gebühren im Baubewilligungsverfahren und für die Tätigkeit der Lebensmittelpolizeibehörden.
+###### § 10 \* …
 
 ###### § 11 Alkoholabgabe
 
@@ -205,6 +199,7 @@ i.V. Meier
 | 26.09.2017 | 01.03.2018 | § 4 Abs. 3<sup>bis</sup> | eingefügt | 2018/1-04 |
 | 26.09.2017 | 01.03.2018 | Titel 5<sup>bis</sup> | eingefügt | 2018/1-05 |
 | 26.09.2017 | 01.03.2018 | § 11a | eingefügt | 2018/1-05 |
+| 19.09.2023 | 01.07.2024 | § 10 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -217,6 +212,7 @@ i.V. Meier
 | § 4 Abs. 2 | 26.09.2017 | 01.03.2018 | aufgehoben | 2018/1-04 |
 | § 4 Abs. 3<sup>bis</sup> | 26.09.2017 | 01.03.2018 | eingefügt | 2018/1-04 |
 | § 6 | 20.01.2009 | 01.01.2010 | aufgehoben | 2009 S. 216 |
+| § 10 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | Titel 5<sup>bis</sup> | 26.09.2017 | 01.03.2018 | eingefügt | 2018/1-05 |
 | § 11a | 26.09.2017 | 01.03.2018 | eingefügt | 2018/1-05 |
 | § 14 Abs. 2 | 20.01.2009 | 01.01.2010 | geändert | 2009 S. 216 |
