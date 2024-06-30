@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/234"
 title: "Verordnung des UVEK vom 23. März 2016 über die technischen Anforderungen an die behindertengerechte Gestaltung des öffentlichen Verkehrs (VAböV)"
 short: "VAböV"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/234/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2016-234-20201101-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/234/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2016-234-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK <br>über die technischen Anforderungen an die <br>behindert
 
 (VAböV)
 
-vom 23. März 2016 (Stand am 1. November 2020)
+vom 23. März 2016 (Stand am 1. Juli 2024)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK),
 
@@ -46,20 +46,20 @@ Diese Verordnung regelt die technischen Anforderungen an die behindertengerechte
 
 <sup>1</sup> Für die allgemeinen Anforderungen an die behindertengerechte Gestaltung von Bauten und Anlagen ist die Norm SN 521 500/SIA 500 «Hindernisfreie Bauten», Ausgabe 2009[^5], massgebend.
 
-<sup>2</sup> Für die allgemeinen Anforderungen an die behindertengerechte Gestaltung von Fahrzeugen ist die Verordnung (EU) Nr. 1300/2014[^6] massgebend. Eine Konformitätsbewertung durch eine Konformitätsbewertungsstelle ist nur für Fahrzeuge nötig, die auf interoperablen Strecken nach Artikel 15*a* Absatz 1 Buchstabe a EBV[^7] verkehren. Für die übrigen Fahrzeuge kann der Gesuchsteller die Konformität durch eine Konformitätserklärung nachweisen.[^8]
+<sup>2</sup> Für die allgemeinen Anforderungen an die behindertengerechte Gestaltung von Fahrzeugen ist die Verordnung (EU) Nr. 1300/2014[^6] massgebend.[^7] Eine Konformitätsbewertung durch eine Konformitätsbewertungsstelle ist nur für Fahrzeuge nötig, die auf interoperablen Strecken nach Artikel 15*a* Absatz 1 Buchstabe a EBV[^8] verkehren. Für die übrigen Fahrzeuge kann der Gesuchsteller die Konformität durch eine Konformitätserklärung nachweisen.[^9]
 
 <sup>3</sup>
 
 Abweichende und weiterführende Anforderungen an den Eisenbahn-, Strassenbahn- und Schiffverkehr sind in den folgenden Erlassen festgehalten:
 
-- a. Ausführungsbestimmungen vom 15. Dezember 1983[^9] zur Eisenbahnverordnung;
-- b. Artikel 6 Absatz 2 der Schiffbauverordnung vom 14. März 1994[^10].
+- a. Ausführungsbestimmungen vom 15. Dezember 1983[^10] zur Eisenbahnverordnung;
+- b. Artikel 6 Absatz 2 der Schiffbauverordnung vom 14. März 1994[^11].
 
 ###### Art. 3 Parkfelder für Gehbehinderte
 
 <sup>1</sup>
 
-Stehen bei Haltepunkten Parkplätze für Personenwagen zur Verfügung, so müssen für Gehbehinderte Parkfelder nach Artikel 65 Absatz 5 der Signalisationsverordnung vom 5. September 1979[^11] eingerichtet werden. Die Zahl der Parkfelder für Gehbehinderte beträgt bei:
+Stehen bei Haltepunkten Parkplätze für Personenwagen zur Verfügung, so müssen für Gehbehinderte Parkfelder nach Artikel 65 Absatz 5 der Signalisationsverordnung vom 5. September 1979[^12] eingerichtet werden. Die Zahl der Parkfelder für Gehbehinderte beträgt bei:
 
 - a. bis zu 50 Parkfeldern für Personenwagen: 1 Parkfeld;
 - b. 51–150 Parkfeldern für Personenwagen: 2 Parkfelder;
@@ -69,9 +69,9 @@ Stehen bei Haltepunkten Parkplätze für Personenwagen zur Verfügung, so müsse
 
 <sup>2</sup> Die Parkfelder für Gehbehinderte sind nahe beim Hauptzugang des Haltepunktes einzurichten.
 
-###### Art. 4[^12] Kontrast, Rutschfestigkeit und optische Eigenschaften
+###### Art. 4[^13] Kontrast, Rutschfestigkeit und optische Eigenschaften
 
-<sup>1</sup> Die materiellen Anforderungen an den Kontrast richten sich nach der SN EN 16584‑1:2017[^13].
+<sup>1</sup> Die materiellen Anforderungen an den Kontrast richten sich nach der SN EN 16584‑1:2017[^14].
 
 <sup>2</sup> Die Anforderungen an die Rutschfestigkeit und die optischen Eigenschaften richten sich nach der SN EN 16584-3:2017.
 
@@ -79,7 +79,7 @@ Stehen bei Haltepunkten Parkplätze für Personenwagen zur Verfügung, so müsse
 
 <sup>1</sup> Akustische Kundeninformationen müssen für Hörbehinderte gut verständlich sein, insbesondere ist auf eine geeignete Beschallung der Fahrgasträume zu achten. Nötigenfalls müssen sie wiederholt werden oder auf Abruf wiederholbar sein.
 
-<sup>2</sup> Systeme für die Kundeninformation und -kommunikation und Notrufsysteme müssen für Hör- oder Sehbehinderte auffindbar, erkennbar und benutzbar sein. Die materiellen Anforderungen an die Kundeninformation und ‑kommunikation und die Notrufsysteme richten sich nach der SN EN 16584-2:2017[^14].[^15]
+<sup>2</sup> Systeme für die Kundeninformation und -kommunikation und Notrufsysteme müssen für Hör- oder Sehbehinderte auffindbar, erkennbar und benutzbar sein. Die materiellen Anforderungen an die Kundeninformation und ‑kommunikation und die Notrufsysteme richten sich nach der SN EN 16584-2:2017[^15].[^16]
 
 <sup>3</sup> Ersatzlösungen für die Kundeninformation und -kommunikation und für Notrufsysteme müssen insbesondere durch den Einsatz von handelsüblichen Kleingeräten wie Mobiltelefone benutzbar sein.
 
@@ -97,7 +97,7 @@ Stehen bei Haltepunkten Parkplätze für Personenwagen zur Verfügung, so müsse
 
 <sup>1</sup> An grösseren Haltepunkten und solchen mit bedeutenden Umsteigebeziehungen sind an für die Orientierung wichtigen Standorten an den Handläufen Informationen in Reliefschrift und, soweit möglich auch in Braille, über Gleisnummern, Perronsektoren sowie bedarfsweise weitere wichtige Ziele wie Bahnhofausgänge anzubringen.
 
-<sup>2</sup> An grösseren Haltepunkten und solchen mit komplexen Verbindungswegen sind ein taktiles Leitsystem gemäss SN 640 852 «Taktil-visuelle Markierungen für blinde und sehbehinderte Fussgänger» des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute VSS, Ausgabe Mai 2005[^16] und ein Treffpunkt einzurichten.
+<sup>2</sup> An grösseren Haltepunkten und solchen mit komplexen Verbindungswegen sind ein taktiles Leitsystem gemäss SN 640 852 «Taktil-visuelle Markierungen für blinde und sehbehinderte Fussgänger» des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute VSS, Ausgabe Mai 2005[^17] und ein Treffpunkt einzurichten.
 
 <sup>3</sup> Informationsständer und andere auskragende Elemente in den Kundenbereichen sind mit blindengerechten Elementen wie einem Sockel oder einem Fusssteg zu versehen. Grosse Glasflächen sind nötigenfalls mit sehbehindertengerechten Markierungen zu versehen.
 
@@ -117,9 +117,9 @@ Die rollstuhlgängigen Zu- und Abgänge, die Standorte der mobilen Einstiegshilf
 
 ###### Art. 9 Türöffnungs- und Halteanforderungsdrücker, Türwarnsignale
 
-<sup>1</sup> Die Anforderungen an die Türöffnungsdrücker der Fahrzeuge richten sich nach der SN EN 16584‑2:2017[^17]. Eine Konformitätsbewertung durch eine Konformitätsbewertungsstelle ist nur für Fahrzeuge nötig, die auf interoperablen Strecken verkehren. Für die übrigen bewilligungspflichtigen Fahrzeuge kann der Gesuchsteller die Konformität durch eine Konformitätserklärung nachweisen.[^18]
+<sup>1</sup> Die Anforderungen an die Türöffnungsdrücker der Fahrzeuge richten sich nach der SN EN 16584‑2:2017[^18]. Eine Konformitätsbewertung durch eine Konformitätsbewertungsstelle ist nur für Fahrzeuge nötig, die auf interoperablen Strecken verkehren. Für die übrigen bewilligungspflichtigen Fahrzeuge kann der Gesuchsteller die Konformität durch eine Konformitätserklärung nachweisen.[^19]
 
-<sup>2</sup> Halteanforderungsdrücker müssen im Bedarfsfall den Haltewunsch dem Fahrpersonal anmelden und im Fahrgastraum optisch und akustisch quittieren. An den Rollstuhlplätzen von Fahrzeugen ausserhalb des Eisenbahnverkehrs können anstelle der Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/2014[^19] Halteanforderungsdrücker installiert werden.[^20]
+<sup>2</sup> Halteanforderungsdrücker müssen im Bedarfsfall den Haltewunsch dem Fahrpersonal anmelden und im Fahrgastraum optisch und akustisch quittieren. An den Rollstuhlplätzen von Fahrzeugen ausserhalb des Eisenbahnverkehrs können anstelle der Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/2014[^20] Halteanforderungsdrücker installiert werden.[^21]
 
 <sup>3</sup> Kann das Personal eines Fahrzeugs, das auf einer nicht-interoperablen Strecke verkehrt, nicht an allen Haltepunkten alle Fahrzeugtüren überblicken, so müssen bei freigegebener Türöffnung Blinde eine geeignete Zahl der Türdrücker auf den Fahrzeugaussenseiten mittels eines diskreten akustischen Signals auffinden können.
 
@@ -145,15 +145,15 @@ Die rollstuhlgängigen Zu- und Abgänge, die Standorte der mobilen Einstiegshilf
 
 <sup>3</sup> Müssen Rollstühle mit kuppelbaren elektrischen Antriebsgeräten oder Behinderten-Elektroscooter mitgeführt werden können, so muss die Rollstuhleinfahrtsfläche mindestens 200 cm breit sein.
 
-###### Art. 12[^21] Bodenmarkierungen im Bus- und Trolleybusverkehr
+###### Art. 12[^22] Bodenmarkierungen im Bus- und Trolleybusverkehr
 
-Für Sehbehinderte und Blinde sind an der Haltestelle auf der Höhe der vordersten Fahrzeugtüre und mit einem Abstand von 30 cm bis 45 cm zur Perronkante taktil und optisch erkennbare Markierungen von mindestens 90 cm Länge und Breite nach der Norm SN 640 852[^22] anzubringen.
+Für Sehbehinderte und Blinde sind an der Haltestelle auf der Höhe der vordersten Fahrzeugtüre und mit einem Abstand von 30 cm bis 45 cm zur Perronkante taktil und optisch erkennbare Markierungen von mindestens 90 cm Länge und Breite nach der Norm SN 640 852[^23] anzubringen.
 
 ###### Art. 13 Ein- und Ausstieg von Personen im Rollstuhl oder mit Rollator
 
 Der Ein- und Ausstieg ist im Bus- und Trolleybusverkehr zu gewährleisten:
 
-- a.[^23] für Personen im Rollstuhl oder mit Rollator, indem zwischen dem Perron und dem Einstiegsbereich des Fahrgastraums eine Niveaudifferenz und eine Spaltbreite für den niveaugleichen Einstieg gemäss Anhang Ziffer 2.3 der Verordnung (EU) Nr. 1300/2014[^24] erreichbar sind;
+- a.[^24] für Personen im Rollstuhl oder mit Rollator, indem zwischen dem Perron und dem Einstiegsbereich des Fahrgastraums eine Niveaudifferenz und eine Spaltbreite für den niveaugleichen Einstieg gemäss Anhang Ziffer 2.3 der Verordnung (EU) Nr. 1300/2014[^25] erreichbar sind;
 - b. für Personen im Rollstuhl durch eine fahrzeuggebundene oder mobile Rampe, einen Hublift oder eine andere technische Lösung.
 
 ###### Art. 14 Fahrzeuge und Fahrzeugausrüstungen
@@ -162,7 +162,7 @@ Der Ein- und Ausstieg ist im Bus- und Trolleybusverkehr zu gewährleisten:
 
 <sup>2</sup>
 
-Die Fahrzeuge aller Klassen müssen den Anforderungen des Anhangs 8 der Regelung Nr. 107 der Wirtschaftskommission für Europa der Vereinten Nationen[^25] (UNECE) entsprechen. Vorbehalten sind folgende Abweichungen (Ziffern von Anhang 8 in Klammern):[^26]
+Die Fahrzeuge aller Klassen müssen den Anforderungen des Anhangs 8 der Regelung Nr. 107 der Wirtschaftskommission für Europa der Vereinten Nationen[^26] (UNECE) entsprechen. Vorbehalten sind folgende Abweichungen (Ziffern von Anhang 8 in Klammern):[^27]
 
 - a. Die Neigung von fahrzeuggebundenen oder mobilen Rampen darf maximal 18 Prozent betragen, wenn das Personal beim Ein- und Aussteigen behilflich ist (3.11.4.1.3).
 - b. Die Behindertensitze müssen auch durch altersbedingt eingeschränkte Personen benützt werden können und sind entsprechend zu kennzeichnen (3.2).
@@ -175,12 +175,13 @@ Die Fahrzeuge aller Klassen müssen den Anforderungen des Anhangs 8 der Regelung
   - 5. ist die Türbetätigung fakultativ (3.9).
 - d. In Fahrzeugen der Klasse M3 genügt ein Behindertensitz (3.2).
 - e. Rollstühle sind durch einen Rollgurt zu sichern, der mit einem Haken an einer geeigneten Stelle des Rollstuhls eingehängt wird.
-- f.[^27] In Fahrzeugen der Klasse M3 von mehr als 12 m Länge, die mehrheitlich im Agglomerationsverkehr oder im inländischen Fernverkehr eingesetzt werden, müssen zwei Stellplätze für Rollstühle sowie die Anzahl Behindertensitze gemäss Ziffer 7.7.8.5.3 des Anhangs 3 der Regelung Nr. 107 der UNECE, mindestens jedoch zwei Behindertensitze, vorhanden sein.
+- f.[^28] In Fahrzeugen der Klasse M3 von mehr als 12 m Länge, die mehrheitlich im Agglomerationsverkehr oder im inländischen Fernverkehr eingesetzt werden, müssen zwei Stellplätze für Rollstühle sowie die Anzahl Behindertensitze gemäss Ziffer 7.7.8.5.3 des Anhangs 3 der Regelung Nr. 107 der UNECE, mindestens jedoch zwei Behindertensitze, vorhanden sein.
 - g. Für die Türdrücker innen für Personen im Rollstuhl gilt Artikel 9 Absatz 4 (3.9.1.2).
+- h.[^29] Für die Piktogramme für behinderte Personen gilt Artikel 5 Absatz 2 (3.2.8, 3.6.6, 3.7.2, 3.7.4, 3.10.9); Piktogramme für behinderte Personen vorne an der Beifahrerseite sind fakultativ (3.2.8, 3.6.6).
 
 <sup>3</sup> Für reine Halteanforderungstaster und die Türdrücker innen gilt Ziffer 7.7.9.1 des Anhangs 3 der Regelung Nr. 107 der UNECE. Zudem müssen Halteanforderungstaster und Türdrücker den Haltewunsch im Bedarfsfall im Fahrgastraum akustisch quittieren.
 
-<sup>4</sup> In Bussen sind Toiletten rollstuhlgängig und sehbehindertengerecht auszugestalten. Die Einhaltung der Abmessungen sowie eine Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/2014[^28] sind nicht erforderlich, sofern die Benutzbarkeit durch Hilfestellung des Personals des Unternehmens gewährleistet ist. Die Toilettenschüssel muss für Personen im Rollstuhl soweit möglich in frontaler und seitlicher Anfahrt erreichbar sein.[^29]
+<sup>4</sup> In Bussen sind Toiletten rollstuhlgängig und sehbehindertengerecht auszugestalten. Die Einhaltung der Abmessungen sowie eine Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/2014[^30] sind nicht erforderlich, sofern die Benutzbarkeit durch Hilfestellung des Personals des Unternehmens gewährleistet ist. Die Toilettenschüssel muss für Personen im Rollstuhl soweit möglich in frontaler und seitlicher Anfahrt erreichbar sein.[^31]
 
 ###### Art. 15 Erkennbarkeit von Türen im Bus- und Trolleybusverkehr
 
@@ -190,7 +191,7 @@ Türen oder der Umriss von Türen, die durch Fahrgäste bedient werden, müssen 
 
 ###### Art. 16 Stationen im Seilbahnverkehr
 
-<sup>1</sup> Für Behinderte sind nahe beim Hauptzugang von Stationen im Seilbahnverkehr Halteplätze einzurichten.[^30]
+<sup>1</sup> Für Behinderte sind nahe beim Hauptzugang von Stationen im Seilbahnverkehr Halteplätze einzurichten.[^32]
 
 <sup>2</sup> Die Neigung von ungedeckten Rampen darf maximal 10 Prozent, diejenige von beheizten oder gedeckten Rampen maximal 12 Prozent betragen.
 
@@ -198,7 +199,7 @@ Türen oder der Umriss von Türen, die durch Fahrgäste bedient werden, müssen 
 
 ###### Art. 17 Fahrzeuge im Seilbahnverkehr
 
-<sup>1</sup> Der Fahrgastraum im Seilbahnverkehr muss eine genügend grosse Manövrierfläche für Rollstühle aufweisen. In Anwendung der Norm SN EN 13796-1:2017[^31] genügt bei Kabinen mit bis zu zehn Plätzen eine Manövrierfläche mit einem Durchmesser von 1200 mm. Eine Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/<br>2014[^32] ist beim Rollstuhlplatz nicht erforderlich.[^33]
+<sup>1</sup> Der Fahrgastraum im Seilbahnverkehr muss eine genügend grosse Manövrierfläche für Rollstühle aufweisen. In Anwendung der Norm SN EN 13796-1:2017[^33] genügt bei Kabinen mit bis zu zehn Plätzen eine Manövrierfläche mit einem Durchmesser von 1200 mm. Eine Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/<br>2014[^34] ist beim Rollstuhlplatz nicht erforderlich.[^35]
 
 <sup>2</sup> Bei Standseil- und Pendelbahnen muss die Schliessung der Türen bei unbegleitetem Betrieb für Hör- und Sehbehinderte optisch und akustisch erkennbar angekündigt werden.
 
@@ -212,11 +213,11 @@ Der Ein- und Ausstieg im Seilbahnverkehr ist für Personen im Rollstuhl oder mit
   durch eine fahrzeuggebundene Rampe mit einer Neigung von:
   - 1. maximal 18 Prozent bei einer Niveaudifferenz von maximal 50 mm,
   - 2. maximal 6 Prozent bei einer Niveaudifferenz von über 50 mm;
-- b.[^34] indem zwischen dem Perron und dem Einstiegsbereich des Fahrgastraumes eine Niveaudifferenz und eine Spaltbreite für den niveaugleichen Einstieg gemäss Anhang Ziffer 2.3 der Verordnung (EU) Nr. 1300/2014[^35] erreichbar sind.
+- b.[^36] indem zwischen dem Perron und dem Einstiegsbereich des Fahrgastraumes eine Niveaudifferenz und eine Spaltbreite für den niveaugleichen Einstieg gemäss Anhang Ziffer 2.3 der Verordnung (EU) Nr. 1300/2014[^37] erreichbar sind.
 
 <sup>2</sup> Subsidiär kann das Personal beim Ein- und Ausstieg helfen. In diesem Fall ist dieser für Personen im Rollstuhl mit einer fahrzeuggebundenen oder mobilen Rampe, einem Überbrückungsblech oder einer mobilen Einstiegshilfe zu gewährleisten. Die Neigung der Rampe oder des Überbrückungsblechs darf maximal 18 Prozent betragen.
 
-###### Art. 19[^36] Kundeninformation und -kommunikation, Notrufsysteme
+###### Art. 19[^38] Kundeninformation und -kommunikation, Notrufsysteme
 
 <sup>1</sup> Im Seilbahnverkehr gilt Artikel 5 für die Notrufsysteme.
 
@@ -230,7 +231,7 @@ Das Bundesamt für Verkehr überprüft periodisch, ob die Anforderungen dem Stan
 
 ###### Art. 21 Aufhebung eines anderen Erlasses
 
-Die Verordnung des UVEK vom 22. Mai 2006[^37] über die technischen Anforderungen an die behindertengerechte Gestaltung des öffentlichen Verkehrs wird aufgehoben.
+Die Verordnung des UVEK vom 22. Mai 2006[^39] über die technischen Anforderungen an die behindertengerechte Gestaltung des öffentlichen Verkehrs wird aufgehoben.
 
 ###### Art. 22 Inkrafttreten
 
@@ -241,35 +242,37 @@ Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 [^3]: SR 742.141.1
 [^4]: SR 151.3
 [^5]: Diese Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch oder im Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen kostenlos eingesehen werden.
-[^6]: 2 Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität, ABl. L 356 vom 12.12.2014, S. 110; geändert durch Durchführungsverordnung (EU) Nr. 2019/772 vom 16.5.2019 ABl. L 139 I vom 27.5.2019. S. 1.
-[^7]: SR 742.141.1
-[^8]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^9]: SR 742.141.11
-[^10]: SR 747.201.7
-[^11]: SR 741.21
-[^12]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^13]: Diese Norm kann bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch bezogen oder im Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen kostenlos eingesehen werden.
-[^14]: Siehe Fussnote zu Art. 4 Abs. 1.
-[^15]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^16]: Siehe Fussnote zu Art. 2 Abs. 1.
-[^17]: Siehe Fussnote zu Art. 4 Abs. 1.
-[^18]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^19]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^20]: Fassung des zweiten Satzes gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^21]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^22]: Siehe Fussnote zu Art. 4 Abs. 1.
-[^23]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^24]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^25]: UNECE-Reglement Nr. 107 vom 7. Mai 1998 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M2 und M3 hinsichtlich ihrer allgemeinen Konstruktionsmerkmale; zuletzt geändert durch Änderungsserie 07, Ergänzung 1, in Kraft seit 22. Juni 2017; Fassung gemäss ABl. L 52 vom 23.2.2018, S. 1.
-[^26]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^6]: Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität, ABl. L 356 vom 12.12.2014, S. 110; geändert durch Durchführungsverordnung (EU) Nr. 2019/772 vom 16.5.2019 ABl. L 139 I vom 27.5.2019. S. 1.
+[^7]: Fassung gemäss Ziff. I der V des UVEK vom 29. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 199).
+[^8]: SR 742.141.1
+[^9]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^10]: SR 742.141.11
+[^11]: SR 747.201.7
+[^12]: SR 741.21
+[^13]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^14]: Diese Norm kann bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch bezogen oder im Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen kostenlos eingesehen werden.
+[^15]: Siehe Fussnote zu Art. 4 Abs. 1.
+[^16]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^17]: Siehe Fussnote zu Art. 2 Abs. 1.
+[^18]: Siehe Fussnote zu Art. 4 Abs. 1.
+[^19]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^20]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^21]: Fassung des zweiten Satzes gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^22]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^23]: Siehe Fussnote zu Art. 4 Abs. 1.
+[^24]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^25]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^26]: UNECE-Reglement Nr. 107 vom 7. Mai 1998 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M2 und M3 hinsichtlich ihrer allgemeinen Konstruktionsmerkmale; zuletzt geändert durch Änderungsserie 07, Ergänzung 1, in Kraft seit 22. Juni 2017; Fassung gemäss ABl. L 52 vom 23.2.2018, S. 1.
 [^27]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^28]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^29]: Eingefügt durch Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^30]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^31]: Siehe Fussnote zu Art. 4 Abs. 1.
-[^32]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^33]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^34]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^35]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^28]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^29]: Eingefügt durch Ziff. I der V des UVEK vom 29. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 199).
+[^30]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^31]: Eingefügt durch Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^32]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^33]: Siehe Fussnote zu Art. 4 Abs. 1.
+[^34]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^35]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
 [^36]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
-[^37]: [AS 2006 2309, 2010 1263, 2012 3411, 2014 559]
+[^37]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^38]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^39]: [AS 2006 2309; 2010 1263; 2012 3411; 2014 559]
