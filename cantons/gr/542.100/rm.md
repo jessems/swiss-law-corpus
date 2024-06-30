@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "rm"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237936/rm"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244994/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart l'assicuranza da malsauns e la reducziun da
 las premias (LARP)
-dals 26-11-1995 (versiun dals 01-01-2024)
+dals 26-11-1995 (versiun dals 01-07-2024)
 
 sa basond sin l'art. 97 da la lescha federala davart l'assicuranza da malsauns dals 18
 da mars 19941)
@@ -74,7 +74,7 @@ Art. 4
 Dretg subsidiar
 1
 Uschenavant che questa lescha na dispona betg autramain, valan las prescripziuns
-da la lescha federala davart l'assicuranza per vegls e survivents1) confurm al senn.
+da la lescha federala davart l'assicuranza per vegls e survivents3) confurm al senn.
 Art. 5
 Persunas cun dretg d'ina reducziun
 1
@@ -103,7 +103,7 @@ Dretg cumplain
 Persunas che vegnan imponidas communablamain han in dretg cumplain ad ina
 reducziun da las premias.
 
-1)
+3)
 
 2
 
@@ -392,7 +392,7 @@ Art. 19c *
 Concessiun da l'admissiun
 1
 L'admissiun a l'activitad a quint da l'assicuranza obligatorica per la tgira da
-malsauns tenor l'artitgel 36 LAMal1) vegn concedida da l'uffizi cumpetent.
+malsauns tenor l'artitgel 36 LAMal4) vegn concedida da l'uffizi cumpetent.
 2
 L'admissiun scada:
 a)
@@ -414,7 +414,7 @@ pratitgar la professiun. La cumprova sto vegnir furnida mintga 2 onns.
 Art. 19d *
 Surveglianza
 1
-L'uffizi exequescha la surveglianza tenor l'artitgel 38 LAMal2).
+L'uffizi exequescha la surveglianza tenor l'artitgel 38 LAMal5).
 2
 Per las controllas ordinarias vegn fatg giu in termin. Per las controllas sto vegnir
 concedì access a las localitads, a las installaziuns ed a las registraziuns e ston vegnir
@@ -429,15 +429,15 @@ installaziuns ed a las registraziuns.
 4
 L'uffizi po sequestrar actas u objects.
 Art. 19e *
-Limitaziun da l'admissiun da medias e medis
+Limitaziun da l'admissiun da furniturs da prestaziuns *
 1
-La Regenza è cumpetenta per limitar il dumber da medias e medis tenor
-l'artitgel 55a LAMal3) e tenor l'Ordinaziun davart la determinaziun dals dumbers
-maximals da medis en il sectur ambulant4).
-1)
-2)
-3)
+La Regenza è cumpetenta per limitar il dumber da furniturs da prestaziuns tenor
+l'artitgel 55a s. LAMal6) e tenor l'Ordinaziun davart la determinaziun dals dumbers
+maximals da medis en il sectur ambulant7). *
 4)
+5)
+6)
+7)
 
 8
 
@@ -453,10 +453,12 @@ Ella po:
 a)
 fixar dumbers maximals per l'admissiun da medias e medis en secturs
 medicinals spezials che na tutgan betg tar il provediment da basa;
-b)
-sistir la concessiun d'admissiuns da medias e medis tenor l'artitgel 55a alinea 6
+b) * sistir la concessiun d'admissiuns da medias e medis tenor l'artitgel 55a alinea 6
 LAMal en secturs medicinals spezials che han in augment dals custs sur la
-media.
+media;
+c) * sistir la concessiun d'admissiuns da furniturs da prestaziuns tenor
+l'artitgel 35 alinea 2 litera dbis LAMal, en cas ch'ils custs annuals per las
+prestaziuns da tgira tenor l'artitgel 55b LAMal s'augmentan sur la media.
 3
 Avant che fixar ils dumbers maximals taidla la Regenza las federaziuns dals
 furniturs da prestaziuns, dals assicuraders e da las persunas assicuradas sco er las
@@ -477,7 +479,7 @@ da medias e medis sin plaun interchantunal.
 4
 Ella fixescha il factur da valitaziun che sto vegnir resguardà – tenor
 l'artitgel 5 alinea 2 da l'Ordinaziun davart la determinaziun dals dumbers maximals
-da medis en il sectur ambulant1) – tar la fixaziun dals dumbers maximals per mintga
+da medis en il sectur ambulant8) – tar la fixaziun dals dumbers maximals per mintga
 sectur medicinal spezial e per mintga regiun da provediment da la sanadad.
 
 4. Disposiziuns finalas e transitoricas *
@@ -488,27 +490,27 @@ Art. 20 *
 Art. 21
 Aboliziun da relaschs
 1
-La lescha davart l'assicuranza da malsauns dals 26 da settember 1993 2) vegn
+La lescha davart l'assicuranza da malsauns dals 26 da settember 1993 9) vegn
 abolida.
 Art. 21a *
 
-Midada da relaschs3)
+Midada da relaschs10)
 
-Art. 22 *
-
-…
-
-1)
-2)
-3)
+8)
 
 CS 832.107
 CUL 1993, 2860
+10)
 Las midadas dal dretg vertent na vegnan betg inditgadas.
+9)
 
 9
 
 542.100
+Art. 22 *
+
+…
+
 Art. 22a *
 Applicaziun dal dretg vegl
 1
@@ -523,9 +525,9 @@ Art. 23
 Entrada en vigur
 1
 Questa lescha vegn messa en vigur da la regenza suenter ch'ella è vegnida
-acceptada dal pievel ed approvada da la confederaziun3).
+acceptada dal pievel ed approvada da la confederaziun11).
 
-3)
+11)
 
 10
 
@@ -588,6 +590,10 @@ Conclus
 13-06-2023
 13-06-2023
 13-06-2023
+14-02-2024
+14-02-2024
+14-02-2024
+14-02-2024
 
 Entrada en vigur
 01-01-1996
@@ -643,6 +649,10 @@ Entrada en vigur
 01-01-2024
 01-01-2024
 01-01-2024
+01-07-2024
+01-07-2024
+01-07-2024
+01-07-2024
 
 Element
 relasch
@@ -698,6 +708,10 @@ Art. 19c
 Art. 19d
 Art. 19e
 Art. 19f
+Art. 19e
+Art. 19e al. 1
+Art. 19e al. 2, b)
+Art. 19e al. 2, c)
 
 Modificaziun
 emprima versiun
@@ -753,6 +767,10 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada dal titel
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2006, 3318
@@ -761,6 +779,10 @@ Publicaziun en la CUL
 2023-035
 2023-035
 2023-035
+2024-019
+2024-019
+2024-019
+2024-019
 
 11
 
@@ -814,6 +836,10 @@ Titel 3a.
 Art. 19c
 Art. 19d
 Art. 19e
+Art. 19e
+Art. 19e al. 1
+Art. 19e al. 2, b)
+Art. 19e al. 2, c)
 Art. 19f
 Titel 4.
 Art. 20
@@ -871,6 +897,10 @@ Conclus
 13-06-2023
 13-06-2023
 13-06-2023
+14-02-2024
+14-02-2024
+14-02-2024
+14-02-2024
 13-06-2023
 27-08-2009
 28-08-2013
@@ -926,6 +956,10 @@ Entrada en vigur
 01-01-2024
 01-01-2024
 01-01-2024
+01-07-2024
+01-07-2024
+01-07-2024
+01-07-2024
 01-01-2024
 01-04-2010
 01-01-2014
@@ -981,6 +1015,10 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada dal titel
+midada
+midada
+integraziun
 integraziun
 midada
 aboliziun
@@ -995,5 +1033,9 @@ Publicaziun en la CUL
 2023-035
 2023-035
 2023-035
+2024-019
+2024-019
+2024-019
+2024-019
 2023-035
 -
