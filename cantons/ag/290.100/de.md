@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/3052/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/3450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/593"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen un
 
 (EG BGFA)
 
-Vom 02.11.2004 (Stand 01.01.2022)
+Vom 02.11.2004 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -163,13 +163,13 @@ beschliesst:
 
 # 7. Kosten der Anwaltskommission
 
-###### § 19 Gebühren und Entschädigung
+###### § 19 Entschädigung \*
 
 <sup>1</sup> … \*
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Für die von der Anwaltskommission durchgeführten Verfahren werden Gebühren von Fr. 100.– bis Fr. 6'000.– erhoben. Der Regierungsrat bestimmt innerhalb dieses Rahmens die Gebühren für die einzelnen Verfahren durch Verordnung. \*
+<sup>2<sup>bis</sup></sup> … \*
 
 <sup>3</sup> Der Regierungsrat regelt die Entschädigung der Kommissionsmitglieder.
 
@@ -242,6 +242,8 @@ i.V. Meier
 | 23.03.2021 | 01.01.2022 | § 19 Abs. 1 | aufgehoben | 2021/12-15 |
 | 23.03.2021 | 01.01.2022 | § 19 Abs. 2 | aufgehoben | 2021/12-15 |
 | 23.03.2021 | 01.01.2022 | § 19 Abs. 2<sup>bis</sup> | eingefügt | 2021/12-15 |
+| 19.09.2023 | 01.07.2024 | § 19 | Titel geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 19 Abs. 2<sup>bis</sup> | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -255,9 +257,11 @@ i.V. Meier
 | § 6 Abs. 2 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-15 |
 | § 6 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 362 |
+| § 19 | 19.09.2023 | 01.07.2024 | Titel geändert | 2024/04-01 |
 | § 19 Abs. 1 | 23.03.2021 | 01.01.2022 | aufgehoben | 2021/12-15 |
 | § 19 Abs. 2 | 23.03.2021 | 01.01.2022 | aufgehoben | 2021/12-15 |
 | § 19 Abs. 2<sup>bis</sup> | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-15 |
+| § 19 Abs. 2<sup>bis</sup> | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 20 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 21 | 03.05.2011 | 01.01.2012 | Titel geändert | 2011/6-05 |
 | § 21 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
