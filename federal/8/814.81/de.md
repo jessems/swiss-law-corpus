@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240601-de-xml-19.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 1. Juni 2024)
+vom 18. Mai 2005 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -4306,7 +4306,7 @@ Anhang 2.15
 
 <sup>5</sup> Als Industriebatterien gelten Batterien, die ausschliesslich für industrielle oder gewerbliche Zwecke oder für den Antrieb von Elektrofahrzeugen jeder Art bestimmt sind sowie andere Batterien, die nicht als Gerätebatterien oder als Fahrzeugbatterien gelten.
 
-<sup>6</sup> Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3 Buchstabe a der Richtlinie 2002/96/EG[^172], die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
+<sup>6</sup> Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2012/19/EU[^172], die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
 
 ## 2 Verbote
 
@@ -4358,9 +4358,11 @@ Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen H�
 
 <sup>1</sup> Händlerinnen, die Gerätebatterien abgeben, müssen Gerätebatterien in jeder Verkaufsstelle von Verbraucherinnen unentgeltlich zurücknehmen.
 
-<sup>2</sup> Händlerinnen, die Fahrzeug‑ oder Industriebatterien abgeben, müssen in jeder Verkaufsstelle die Arten von Batterien, die sie dort im Sortiment führen, von Verbraucherinnen unentgeltlich zurücknehmen.
+<sup>2</sup> Händlerinnen, die Fahrzeugbatterien abgeben, müssen in jeder Verkaufsstelle die Arten von Batterien, die sie dort im Sortiment führen, von Verbraucherinnen unentgeltlich zurücknehmen.
 
-<sup>3</sup> Für die Herstellerin gelten die Pflichten nach den Absätzen 1 und 2 gegenüber Verbraucherinnen, Händlerinnen und Betreiberinnen von Sammlungen oder Sammelstellen.
+<sup>2bis</sup> Händlerinnen, die Industriebatterien abgeben, müssen in jeder Verkaufsstelle die Arten von Batterien, die sie dort im Sortiment führen, von Verbraucherinnen unentgeltlich zurücknehmen. Fallen bei der Entsorgung erheblich beschädigter Industriebatterien Mehrkosten an, so können die Händlerinnen diese den Verbraucherinnen in Rechnung stellen.
+
+<sup>3</sup> Herstellerinnen von Geräte-, Fahrzeug- oder Industriebatterien müssen die Arten von Batterien, die sie abgeben, von Verbraucherinnen, Händlerinnen und Betreiberinnen von Sammlungen oder Sammelstellen unentgeltlich zurücknehmen.
 
 ## 6 Vorgezogene Entsorgungsgebühr und Meldepflicht
 
@@ -4375,8 +4377,9 @@ Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen H�
 
 <sup>3</sup> Die Organisation befreit Herstellerinnen von Fahrzeug- und Industriebatterien sowie von Fahrzeugen und Geräten, welche Fahrzeug- oder Industriebatterien enthalten, auf Gesuch hin von der Gebührenpflicht, wenn diese:
 
-- a. im Rahmen einer Branchenlösung oder aufgrund besonderer Marktverhältnisse eine umweltverträgliche Entsorgung der Batterien und die Deckung der gesamten Entsorgungskosten gewährleisten; und
-- b. einen angemessenen Beitrag an die Kosten leisten, die der Organisation für die Befreiung von der Gebührenpflicht und die Meldung nach Ziffer 6.3 Absatz 2 entstehen.
+- a. im Rahmen einer Branchenlösung oder aufgrund besonderer Marktverhältnisse eine umweltverträgliche Entsorgung der Batterien und die Deckung der gesamten Entsorgungskosten gewährleisten;
+- b. einen angemessenen Beitrag an die Kosten leisten, die der Organisation für die Befreiung von der Gebührenpflicht und die Meldung nach Ziffer 6.3 Absatz 2 entstehen; und
+- c. ihr vollständiges Gesuch für eine Befreiung für das Folgejahr bis zum 31. Juli bei der Organisation einreichen.
 
 ### 6.2 Höhe der Gebühr
 
@@ -4386,9 +4389,9 @@ Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen H�
 
 ### 6.3 Meldepflicht
 
-<sup>1</sup> Gebührenpflichtige müssen der Organisation die Menge der in Verkehr gebrachten gebührenbelasteten Batterien nach deren Vorgaben, insbesondere mit Angabe der Typen und ihrer Schadstoffgehalte, melden. Die Meldung erfolgt monatlich, sofern die Gebührenpflichtigen mit der Organisation kein anderes zeitliches Intervall vereinbaren.
+<sup>1</sup> Gebührenpflichtige müssen der Organisation die Menge der in Verkehr gebrachten gebührenbelasteten Batterien nach deren Vorgaben melden. Die Meldung erfolgt monatlich, sofern die Gebührenpflichtigen mit der Organisation kein anderes zeitliches Intervall vereinbaren.
 
-<sup>2</sup> Herstellerinnen, die nach Ziffer 6.1 Absatz 3 von der Gebührenpflicht befreit sind, müssen der Organisation jährlich bis zum 31. März die Menge der im Vorjahr in Verkehr gebrachten Batterien mit Angabe der Typen und ihrer Schadstoffgehalte melden. Die Organisation stellt für die Meldung Formulare in schriftlicher oder elektronischer Form zur Verfügung. Sie leitet dem BAFU die eingegangenen Meldungen nach dessen Vorgaben weiter.
+<sup>2</sup> Herstellerinnen, die nach Ziffer 6.1 Absatz 3 von der Gebührenpflicht befreit sind, müssen der Organisation nach deren Vorgaben jeweils bis zum 15. Januar und 15. Juli die Menge der im vergangenen Halbjahr in Verkehr gebrachten Batterien melden. Die Organisation stellt für die Meldung Formulare in schriftlicher oder elektronischer Form zur Verfügung. Sie leitet dem BAFU die eingegangenen Meldungen nach dessen Vorgaben weiter.
 
 <sup>3</sup> Entsorgungsunternehmen, die aufgrund einer Bewilligung nach Artikel 10 der Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt sind, müssen der Organisation nach deren Vorgaben jährlich bis zum 30. April die Mengen der in der Schweiz zurückgenommenen und von ihnen im Vorjahr verwerteten oder zur Entsorgung exportierten Batterien melden.
 
@@ -4414,6 +4417,12 @@ Die Organisation darf die Gebühr ausschliesslich für die Finanzierung folgende
 <sup>2</sup> Die Organisation leistet Zahlungen an Dritte nur, soweit diese die Tätigkeiten sachgemäss und wirtschaftlich ausführen. Sie kann die zur Prüfung dieser Voraussetzungen notwendigen Massnahmen treffen.
 
 <sup>3</sup> Die Organisation leistet Zahlungen für Tätigkeiten nach Ziffer 6.5 Buchstaben a und b nur im Rahmen der verfügbaren Mittel.
+
+### 6.6<sup>bis</sup> Rückerstattung der Gebühr
+
+<sup>1</sup> Wer Batterien, auf denen eine Gebühr entrichtet worden ist, exportiert, hat auf begründetes Gesuch hin Anspruch auf Rückerstattung; von der Rückerstattung werden die bereits entstandenen Kosten abgezogen.
+
+<sup>2</sup> Gesuche um Rückerstattung der Gebühr müssen spätestens bis zum 31. März des nachfolgenden Jahres bei der Organisation eingereicht werden.
 
 ### 6.7 Organisation
 
@@ -4447,7 +4456,11 @@ Die Organisation darf die Gebühr ausschliesslich für die Finanzierung folgende
 
 ### 6.9 Verfahren
 
-<sup>1</sup> Die Organisation entscheidet über Ausnahmen von der Gebührenpflicht und über Gesuche um Zahlungen an Dritte durch Verfügung.
+<sup>1</sup> Die Organisation entscheidet durch Verfügung über:
+
+- a. Ausnahmen von der Gebührenpflicht;
+- b. Gesuche um Zahlungen an Dritte;
+- c. Gesuche um Rückerstattung der Gebühr.
 
 <sup>2</sup> Sie erlässt bei Streitigkeiten über die Rechnung gemäss Ziffer 6.4 Absatz 1 Satz 1 eine Gebührenverfügung.
 
@@ -4951,9 +4964,9 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^44]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^45]: SR 632.10
 [^46]: SR 631.0
-[^47]: Der Text dieses Beschlusses kann unter der Internetadresse www.ozone.unep.org > Treaties > Montreal Protocol > Decisions of the Meetings of the Parties to the Montreal Protocol > Twenty-Sixth Meeting of the Parties > Decision XXVI/5 abgerufen werden.
+[^47]: Der Text dieses Beschlusses kann unter der Internetadresse: www.ozone.unep.org > Treaties > Montreal Protocol > Decisions of the Meetings of the Parties to the Montreal Protocol > Twenty-Sixth Meeting of the Parties > Decision XXVI/5 abgerufen werden.
 [^48]: SR 0.814.021
-[^49]: Die Liste der gebräuchlichsten anderen fluorhaltigen organischen Verbindungen kann unter www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > in der Luft stabile Stoffe abgerufen werden.
+[^49]: Die Liste der gebräuchlichsten anderen fluorhaltigen organischen Verbindungen kann unter: www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > in der Luft stabile Stoffe abgerufen werden.
 [^50]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
 [^51]: SR 632.10
 [^52]: SR 631.0
@@ -4966,17 +4979,17 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^59]: SR 813.12
 [^60]: SR 817.02
 [^61]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU) 2017/2102, ABl. L 305 vom 21.11.2017 S. 8.
-[^62]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
+[^62]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter: www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
 [^63]: SR 0.814.82
 [^64]: SR 632.10
 [^65]: SR 631.0
-[^66]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
+[^66]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter: www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
 [^67]: AS 2015 2367
-[^68]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
+[^68]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter: www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
 [^69]: SR 817.02
 [^70]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
 [^71]: SR 0.748.0
-[^72]: Die Liste der Staaten kann im Internet bei der ICAO unter www.icao.int > About ICAO > List Member States abgerufen werden.
+[^72]: Die Liste der Staaten kann im Internet bei der ICAO unter: www.icao.int > About ICAO > List Member States abgerufen werden.
 [^73]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
 [^74]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
 [^75]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
@@ -4997,7 +5010,7 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^90]: SR 813.12
 [^91]: Summengrenzwert für folgende PAK: Naphthalin (CAS-Nummer 91-20-3), Acenaphthylen (208-96-8), Acenaphthen (83-32-9), Fluoren (86-73-7), Phenanthren (85-01-8), Anthracen (120-12-7), Fluoranthen (206-44-0), Pyren (129-00-0), Benzo[a]anthracen (56-55-3), Chrysen (218-01-9), Benzo[b]fluoranthen (205-99-2), Benzo[k]fluoranthen (207-08-9), Benzo[a]pyren (50-32-8), Indeno[1,2,3-cd]pyren (193-39-5), Dibenzo[a,h]anthracen (53-70-3) und Benzo[g,h,i]perylen (191-24-2).
 [^92]: Summengrenzwert für folgende PAK: Naphthalin (CAS-Nummer 91-20-3), Acenaphthylen (208-96-8), Acenaphthen (83-32-9), Fluoren (86-73-7), Phenanthren (85-01-8), Anthracen (120-12-7), Fluoranthen (206-44-0), Pyren (129-00-0), Benzo[a]anthracen (56-55-3), Chrysen (218-01-9), Benzo[b]fluoranthen (205-99-2), Benzo[k]fluoranthen (207-08-9), Benzo[a]pyren (50-32-8), Indeno[1,2,3-cd]pyren (193-39-5), Dibenzo[a,h]anthracen (53-70-3) und Benzo[g,h,i]perylen (191-24-2).
-[^93]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 453/2010 der Kommission vom 20. Mai 2010, ABl. L 133 vom 31. Mai 2010, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
+[^93]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 453/2010 der Kommission vom 20. Mai 2010, ABl. L 133 vom 31. Mai 2010, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter: www.cheminfo.ch abrufbar.
 [^94]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2020/171, ABl. L 35 vom 7.2.2020, S. 1.
 [^95]: SR 813.11
 [^96]: Siehe Fussnote zum Titel dieses Anhangs.
@@ -5007,21 +5020,21 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^100]: Siehe Fussnote zum Titel dieses Anhangs.
 [^101]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
 [^102]: SR 0.748.0
-[^103]: Die Liste der Staaten kann im Internet bei der ICAO unter www.icao.int > About ICAO > List Member States abgerufen werden.
+[^103]: Die Liste der Staaten kann im Internet bei der ICAO unter: www.icao.int > About ICAO > List Member States abgerufen werden.
 [^104]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
 [^105]: SR 817.02
 [^106]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1027/2012, ABl. L 316 vom 14.11.2012, S. 38.
 [^107]: Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 311 vom 28.11.2001, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 [^108]: Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel. ABl. L 311 vom 28.11.2001, S. 67; zuletzt geändert durch Verordnung (EU) 2017/745, ABl. L 117 vom 5.5.2017, S. 1.
 [^109]: SR 812.213
-[^110]: ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 907/2006 der Kommission vom 20. Juni 2006 (ABl. L 168 vom 21.6.2006, S. 5). Die Texte der in diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
+[^110]: ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 907/2006 der Kommission vom 20. Juni 2006 (ABl. L 168 vom 21.6.2006, S. 5). Die Texte der in diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse: www.cheminfo.ch abgerufen werden.
 [^111]: International Union of Pure and Applied Chemistry
 [^112]: International Nomenclature of Cosmetic Ingredients.
 [^113]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
 [^114]: SR 813.11
 [^115]: International Nomenclature of Cosmetic Ingredients.
 [^116]: SR 813.12
-[^117]: ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 551/2009 der Kommission vom 25. Juni 2009 (ABl. L 164 vom 26.6.2009, S. 3). Die Texte der in diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Berngegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
+[^117]: ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 551/2009 der Kommission vom 25. Juni 2009 (ABl. L 164 vom 26.6.2009, S. 3). Die Texte der in diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Berngegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse: www.cheminfo.ch abgerufen werden.
 [^118]: International Union of Pure and Applied Chemistry.
 [^119]: International Nomenclature of Cosmetic Ingredients.
 [^120]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
@@ -5039,7 +5052,7 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^132]: SR 814.201
 [^133]: Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
 [^134]: SR 916.161
-[^135]: Die Liste kann beim BAFU, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter www.pic.int > Countries > Status of ratifications
+[^135]: Die Liste kann beim BAFU, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.pic.int > Countries > Status of ratifications
 [^136]: SR 0.916.21
 [^137]: SR 813.11
 [^138]: SR 631.0
@@ -5076,7 +5089,7 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^169]: Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40; zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
 [^170]: SR 814.318.142.1
 [^171]: SR 734.27
-[^172]: Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
+[^172]: Richtlinie 2012/19/EU des Europäischen Parlaments und des Rates vom 4. Juli 2012 über Elektro- und Elektronik-Altgeräte, ABl. L 197 vom 24.7.2012, S. 38. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter: www.cheminfo.ch abrufbar.
 [^173]: Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates vom 6. Sept. 2006 über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. L 266 vom 26.9.2006, S. 1; zuletzt geändert durch Richtlinie 2008/103/EG, ABl. L 327 vom 5.12.2008, S. 7.
 [^174]: Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates – von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbaren) Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren, ABl. L 313 vom 30.11.2010, S. 3.
 [^175]: SR 814.610
@@ -5085,7 +5098,7 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^178]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
 [^179]: SR 817.02
 [^180]: Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas, ABl. L 326 vom 29.12.1969, S. 36; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
-[^181]: ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
+[^181]: ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter: www.cheminfo.ch abrufbar.
 [^182]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 34.
 [^183]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2015/45, ABl. L 9 vom 15.1.2015, S. 1.
 [^184]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch delegierte Richtlinie (EU) 2023/544, ABl. L 73 vom 10.3.2023, S. 5.
