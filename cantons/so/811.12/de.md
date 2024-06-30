@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/237850/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/245357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.12
 Vollzugsverordnung zum
 Gesundheitsgesetz (GesV)
-Vom 30. April 2019 (Stand 1. Oktober 2023)
+Vom 30. April 2019 (Stand 1. Juli 2024)
 
 der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 8 Absatz 4, 15 Absatz 4, 18 Absatz 3, 21 Absatz 3 und 66
@@ -625,12 +625,32 @@ und Grösse der betreffenden Einrichtung entsprechenden Anzahl
 verfügt;
 b)
 seine Koordinaten bei der kantonalen Alarmzentrale hinterlegt hat.
+§ 24bis* Besondere Betriebspflichten für Spitex-Organisationen und Pflegeheime
+1
+Das Gesundheitsamt kann für Spitex-Organisationen und Pflegeheime
+Richtlinien zum minimalen Umfang des Stellenplans und zu den beruflichen Kompetenzen erlassen.
+2
+Pflegende Angehörige können durch Spitex-Organisationen im Umfang
+des Ergebnisses der Bedarfsabklärung und im Rahmen ihrer Kompetenzen
+angestellt werden, wenn:
+a)
+sie mindestens über eine Ausbildung als Pflegehelfende des Schweizerischen Roten Kreuzes (SRK) oder eine andere gleichwertige Ausbildung verfügen oder sich verpflichten, innerhalb eines Jahres ab
+Anstellung eine solche Ausbildung zu absolvieren;
+b)
+der Einsatz einer Langzeitpflegesituation entspricht und die Anstellung auf mindestens drei Monate angelegt ist.
 § 25
 Richtlinien
 1
 Das Gesundheitsamt kann für einzelne Einrichtungen des Gesundheitswesens Richtlinien, insbesondere betreffend die Qualität, erlassen, welche die
 Bewilligungsvoraussetzungen näher umschreiben.
 
+1)
+
+12
+
+BGS 811.11.
+
+811.12
 4. Rechte und Pflichten der Patienten und
 Patientinnen
 § 26
@@ -648,14 +668,6 @@ Alle eintretenden Patienten und Patientinnen bzw. deren Vertreter oder
 Vertreterinnen und Angehörigen sind in geeigneter und verständlicher Art
 und Weise über den Betrieb, die Hausordnung sowie ihre Rechte und
 Pflichten zu informieren.
-
-1)
-
-12
-
-BGS 811.11.
-
-811.12
 § 27
 Transplantation
 1
@@ -673,10 +685,10 @@ Transplantationsgesetzes2) sind zusammen mit dem Nachweis der Ausnahmevoraussetz
 Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben
 gültig. Ihr Inhalt richtet sich nach geltendem Recht. Fallen die Bewilligungsvoraussetzungen im Vergleich zum alten Recht strenger aus, so müssen diese nach Ablauf einer Frist von zwei Jahren seit Inkrafttreten dieser
 Verordnung erfüllt sein, ansonsten die betreffenden Bewilligungen erlöschen.
-RRB Nr. 2019/720 vom 30. April 2019.
-Die Einspruchsfrist ist am 1. Juli 2019 unbenutzt abgelaufen.
-Inkrafttreten am 1. September 2019.
-Publiziert im Amtsblatt vom 5. Juli 2019.
+§ 29* Übergangsbestimmung zur Änderung vom 18. Juni 2024
+1
+Spitex-Organisationen und Pflegeheime, welchen bereits vor Inkrafttreten von § 24bis eine Betriebsbewilligung erteilt worden ist, müssen die Vorgaben zum Stellenplan und zu den beruflichen Kompetenzen innert einem
+Jahr ab Publikation der betreffenden Richtlinien erfüllen.
 
 1)
 2)
@@ -685,6 +697,14 @@ SR 810.21.
 SR 810.21.
 
 13
+
+811.12
+RRB Nr. 2019/720 vom 30. April 2019.
+Die Einspruchsfrist ist am 1. Juli 2019 unbenutzt abgelaufen.
+Inkrafttreten am 1. September 2019.
+Publiziert im Amtsblatt vom 5. Juli 2019.
+
+14
 
 811.12
 * Änderungstabelle - Nach Beschluss
@@ -755,6 +775,8 @@ Element
 06.06.2023
 06.06.2023
 06.06.2023
+18.06.2024
+18.06.2024
 
 01.10.2023
 01.10.2023
@@ -766,6 +788,8 @@ Element
 01.10.2023
 01.10.2023
 01.10.2023
+01.07.2024
+01.07.2024
 
 § 13 Abs. 1
 § 13 Abs. 1, b)
@@ -777,8 +801,8 @@ Element
 § 22bis
 § 24 Abs. 1, a)
 § 24 Abs. 1bis
-
-14
+§ 24bis
+§ 29
 
 Änderung
 eingefügt
@@ -809,6 +833,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2021, 11
@@ -837,6 +863,10 @@ GS 2023, 20
 GS 2023, 20
 GS 2023, 20
 GS 2023, 20
+GS 2024, 15
+GS 2024, 15
+
+15
 
 811.12
 * Änderungstabelle - Nach Artikel
@@ -905,6 +935,8 @@ Inkrafttreten
 § 22bis
 § 24 Abs. 1, a)
 § 24 Abs. 1bis
+§ 24bis
+§ 29
 
 06.06.2023
 06.06.2023
@@ -917,6 +949,8 @@ Inkrafttreten
 06.06.2023
 06.06.2023
 06.06.2023
+18.06.2024
+18.06.2024
 
 01.10.2023
 01.10.2023
@@ -929,6 +963,10 @@ Inkrafttreten
 01.10.2023
 01.10.2023
 01.10.2023
+01.07.2024
+01.07.2024
+
+16
 
 Änderung
 geändert
@@ -959,6 +997,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2023, 20
@@ -987,5 +1027,5 @@ GS 2021, 11
 GS 2023, 20
 GS 2023, 20
 GS 2023, 20
-
-15
+GS 2024, 15
+GS 2024, 15
