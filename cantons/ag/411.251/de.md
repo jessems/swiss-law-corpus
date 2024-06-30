@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2022-04-08"
-source: "https://www.lexfind.ch/tolv/215283/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten *
 (Gemeindebeteiligungsverordnung, GbV)
-Vom 16. November 2005 (Stand 8. April 2022)
+Vom 16. November 2005 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 2 des Dekrets über die Beteiligung am Personalaufwand der
@@ -47,7 +47,6 @@ i) * …
 SAR 411.250
 
 * Änderungstabellen am Schluss des Erlasses
-2005 S. 700
 
 1
 
@@ -63,8 +62,7 @@ b) Individuell *
 1
 …*
 2
-Der Kanton übernimmt den Anteil an den Kosten für den Personalaufwand gemäss
-§ 5a der Verordnung über das Schulgeld vom 16. Dezember 1985 1)
+Der Kanton übernimmt den vollen Personalaufwand *
 a)
 für Schülerinnen und Schüler, die in Deutschland wohnen und die aargauische
 Volksschule besuchen;
@@ -84,16 +82,13 @@ HUBER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-
 2
-
-SAR 403.151
 
 411.251
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+16.11.2005
 16.12.2009
 16.12.2009
 16.12.2009
@@ -115,8 +110,10 @@ Beschluss
 20.03.2019
 20.03.2019
 06.04.2022
+01.05.2024
 
 Inkrafttreten
+01.01.2006
 01.01.2010
 01.01.2010
 01.01.2010
@@ -138,8 +135,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 08.04.2022
+01.07.2024
 
 Element
+Erlass
 Erlasstitel
 § 2 Abs. 1, lit. d)
 § 2 Abs. 1, lit. g)
@@ -161,8 +160,10 @@ Erlasstitel
 § 2 Abs. 2
 §3
 § 2 Abs. 1bis
+§ 3 Abs. 2
 
 Änderung
+Erstfassung
 geändert
 aufgehoben
 aufgehoben
@@ -184,8 +185,10 @@ aufgehoben
 aufgehoben
 Titel geändert
 eingefügt
+geändert
 
 AGS Fundstelle
+2005 S. 700
 2010 S.28
 2010 S. 28
 2010 S. 28
@@ -207,6 +210,7 @@ AGS Fundstelle
 2019/6-01
 2019/6-01
 2022/09-01
+2024/05-05
 
 3
 
@@ -214,6 +218,7 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 §1
 § 1 Abs. 2
@@ -235,10 +240,12 @@ Erlasstitel
 § 2 Abs. 2
 §3
 § 3 Abs. 1
+§ 3 Abs. 2
 
 4
 
 Beschluss
+16.11.2005
 16.12.2009
 20.03.2019
 11.05.2011
@@ -260,8 +267,10 @@ Beschluss
 20.03.2019
 20.03.2019
 16.12.2009
+01.05.2024
 
 Inkrafttreten
+01.01.2006
 01.01.2010
 01.01.2020
 01.08.2011
@@ -283,8 +292,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2010
+01.07.2024
 
 Änderung
+Erstfassung
 geändert
 aufgehoben
 geändert
@@ -306,8 +317,10 @@ eingefügt
 aufgehoben
 Titel geändert
 aufgehoben
+geändert
 
 AGS Fundstelle
+2005 S. 700
 2010 S.28
 2019/6-01
 2011/3-30
@@ -329,3 +342,4 @@ AGS Fundstelle
 2019/6-01
 2019/6-01
 2010 S. 28
+2024/05-05
