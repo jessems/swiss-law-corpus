@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convenzione del 9 settembre 1996 sulla raccolta, il deposito e il ritiro di rifiuti nella navigazione sul Reno e nella navigazione interna (con annessi)"
 lang: "it"
-version: "2023-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20231219/it/xml/fedlex-data-admin-ch-eli-cc-2009-630-20231219-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2009-630-20240701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla raccolta, il deposito e il ritiro di rifiuti<br>nella navig
 
 Conclusa a Strasburgo il 9 settembre 1996<br>Approvata dall’Assemblea federale il 19 dicembre 1997[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 1998<br>Entrata in vigore per la Svizzera il 1° novembre 2009
 
-(Stato 19 dicembre 2023)
+(Stato 1° luglio 2024)
 
 La Repubblica federale di Germania,<br>Il Regno del Belgio,<br>La Repubblica francese,<br>Il Granducato del Lussemburgo,<br>Il Regno dei Paesi Bassi,<br>La Confederazione Svizzera,
 
@@ -48,6 +48,7 @@ Ai fini della presente Convenzione si intendono per:
 - e) «altri rifiuti della navigazione»: acque di scarico domestiche, immondizie domestiche, fanghi di depurazione, slops e altri rifiuti speciali ai sensi della parte C delle disposizioni d’esecuzione;
 - f)[^3] «rifiuti provenienti dal carico»: rifiuti e acque di scarico provenienti dal carico a bordo dell’imbarcazione; non ne fanno parte il carico restante, i vapori e i residui del trasbordo ai sensi della parte B delle disposizioni d’esecuzione;
 - ff)[^4] «vapori»: composti gassosi che evaporano da carichi liquidi (residui gassosi di un carico liquido);
+- g) «imbarcazioni»: imbarcazioni per la navigazione interna, imbarcazioni marittime o apparecchi galleggianti;
 - h) «imbarcazioni passeggeri»: imbarcazioni costruite e predisposte per il trasporto di passeggeri;
 - i) «imbarcazioni marittime»: imbarcazioni ammesse per la navigazione marittima o costiera e prevalentemente destinate a tale scopo;
 - j)[^5] «centri di ritiro»: installazioni fisse o mobili autorizzate dalle autorità competenti a ritirare i rifiuti di bordo o i vapori;
@@ -411,7 +412,9 @@ In deroga al paragrafo 4, nei casi seguenti il versamento della tassa di elimina
 
 <sup>(7)</sup> Nei casi indicati al capoverso 6, la stazione di rifornimento trasmette entro sette giorni all’ente nazionale del Paese nel quale è avvenuto il rifornimento i dati necessari per il versamento della tassa di eliminazione concernente la fornitura di gasolio. L’ente nazionale adotta le misure del caso per la riscossione delle tasse dovute. All’occorrenza, può trasmettere la procedura a uno degli altri enti nazionali.
 
-<sup>(8)</sup> Per le transazioni che rientrano nei casi illustrati alle lettere b) e c) del paragrafo 6, l’esercente dell’imbarcazione deve coprire le spese amministrative dell’ente nazionale avente diritto. L’ammontare di tali spese è determinato unitariamente per tutti i contraenti dall’ufficio internazionale dei regolamenti finanziari e di coordinamento. (9) In singoli casi, per i quali l’applicazione della procedura di cui ai capoversi 4 e 5 non è giudicata adeguata dall’ente nazionale, tale ente nazionale può prevedere singole eccezioni al regolamento in relazione alla fornitura di gasolio e al versamento della tassa di eliminazione. Queste eccezioni vanno notificate all’ufficio internazionale dei regolamenti finanziari e di coordinamento e devono soddisfare le altre disposizioni del presente capitolo.
+<sup>(8)</sup> Per le transazioni che rientrano nei casi illustrati alle lettere b) e c) del paragrafo 6, l’esercente dell’imbarcazione deve coprire le spese amministrative dell’ente nazionale avente diritto. L’ammontare di tali spese è determinato unitariamente per tutti i contraenti dall’ufficio internazionale dei regolamenti finanziari e di coordinamento.
+
+<sup>(9)</sup> In singoli casi, per i quali l’applicazione della procedura di cui ai capoversi 4 e 5 non è giudicata adeguata dall’ente nazionale, tale ente nazionale può prevedere singole eccezioni al regolamento in relazione alla fornitura di gasolio e al versamento della tassa di eliminazione. Queste eccezioni vanno notificate all’ufficio internazionale dei regolamenti finanziari e di coordinamento e devono soddisfare le altre disposizioni del presente capitolo.
 
 <sup>(10)</sup> I dettagli delle procedure presentate in questo articolo vanno fissati all’interno di ogni Stato d’intesa con l’ufficio internazionale dei regolamenti finanziari e di coordinamento.
 
@@ -572,7 +575,7 @@ La Conferenza delle Parti contraenti esamina questa proposta e completa, se del 
 
 ###### Art. 6.02
 
-Abrogato
+*Abrogato*
 
 ###### Art. 6.03 Certificato di scarico
 
@@ -603,14 +606,26 @@ Nel caso dello scarico di resti, del deposito e del ritiro di rifiuti provenient
 
 <sup>(4)</sup> Una volta scaricata, l’imbarcazione può proseguire il viaggio solo se il conduttore conferma nel certificato di scarico che il carico restante e i residui del trasbordo sono stati ripresi.
 
-<sup>(5)</sup> Le disposizioni del paragrafo 4 non sono applicate alle imbarcazioni che effettuano trasporti esclusivi.
+(4a) Una volta scaricata, l’imbarcazione può proseguire il viaggio solo alle seguenti condizioni:
+
+- – il destinatario del carico o, se quest’ultimo o il noleggiatore utilizza un impianto di trasbordo, l’esercente dell’impianto di trasbordo ha fornito un certificato di scarico (art. 7.08);
+- – il conduttore dell’imbarcazione ha confermato, firmando la parte 2 a) del certificato di scarico, che tutte le operazioni di scarico dell’imbarcazione sono state effettuate come indicato dal destinatario del carico o dall’impianto di trasbordo nei campi da 1 a 10. Ciò include la designazione di un centro di ritiro per la presa in consegna dei rifiuti e dei vapori dell’imbarcazione (art. 7.01 par. 1).
+
+(4b) Durante il viaggio il conduttore dell’imbarcazione è tenuto a dichiarare le seguenti informazioni nella parte 2 b) del certificato di scarico apponendo la propria firma:
+
+- – se è stata prodotta acqua di lavaggio (in caso di lavaggio durante il viaggio);
+- – la quantità di acqua di lavaggio prodotta a bordo e la sua ubicazione;
+- – se il carico successivo era compatibile dopo la partenza dall’impianto di trasbordo (art. 7.04 par. 3 lett. c).
+
+<sup>(5)</sup> Alle imbarcazioni che effettuano trasporti esclusivi si applicano solo la rimozione e la presa di consegna dei residui del trasbordo.
 
 <sup>(6)</sup>
 
-Se le stive o le cisterne:
+Se le stive o le cisterne vengono lavate e le acque di lavaggio risultanti non possono essere immesse nei corsi d’acqua in virtù delle norme di scarico e delle prescrizioni di deposito e di ritiro di cui all’appendice III, l’imbarcazione può proseguire il viaggio solo dopo aver confermato nel certificato di scarico:
 
-- a) vengono lavate e se l’acqua di lavaggio non può essere immessa nelle acque giusta le norme di scarico e le prescrizioni di deposito e di ritiro dell’appendice III, l’imbarcazione può proseguire il viaggio solo se il conduttore conferma nel certificato di scarico che l’acqua di lavaggio è stata ripresa o che gli è stato assegnato un centro di ritiro;
-- b) vengono degassate conformemente alle norme di degassaggio dell’appendice IIIa, l’imbarcazione può proseguire il viaggio solo se il conduttore conferma nel certificato di scarico che le cisterne sono state degassate o che gli è stato assegnato un centro di ritiro per il degassaggio.
+- – che l’impianto di trasbordo ha preso in consegna le acque di lavaggio; o
+- – che al conduttore dell’imbarcazione è stato assegnato un centro di ritiro; e
+- – il conduttore dell’imbarcazione ha comunicato se le stive e le cisterne vengono lavate durante il viaggio.
 
 <sup>(7)</sup>
 
@@ -684,15 +699,19 @@ Nel caso di:
 
 Inoltre i responsabili di cui al primo periodo sono tenuti a garantire che la stiva sia lavata o la cisterna sia lavata e/o degassata se prima del caricamento la stiva o la cisterna era stata lavata o degassata secondo un accordo ai sensi dell’articolo 7.02 paragrafo 2.
 
-<sup>(3)</sup>
-
-Per l’applicazione dei paragrafi 1 e 2 vigono le seguenti eccezioni:
-
-- a) i paragrafi 1 e 2 non si applicano alle stive e alle cisterne delle imbarcazioni che effettuano trasporti esclusivi, purché in un carico successivo i vapori ai sensi dell’appendice IIIa siano catturati dall’impianto di trasbordo e non siano rilasciati nell’atmosfera. Il vettore deve poterlo dimostrare per scritto;
-- b) il paragrafo 2 non si applica alle stive e alle cisterne delle imbarcazioni che effettuano trasporti compatibili, purché in un carico successivo i vapori ai sensi dell’appendice IIIa siano catturati dall’impianto di trasbordo e non siano rilasciati nell’atmosfera. Il vettore deve poterlo dimostrare per iscritto; In questo caso, nel certificato di scarico deve essere apposta una crocetta nel campo 6b). Il documento deve essere conservato a bordo fino allo scarico del successivo trasporto compatibile;
-- c) se al momento dello scarico il carico successivo non è ancora noto, ma presumibilmente si tratterà di un carico compatibile, l’applicazione del paragrafo 2 può essere rimandata. Il noleggiatore (per un carico liquido) o il destinatario del carico (per le merci secche) deve designare provvisoriamente un centro di ritiro per l’acqua di lavaggio o per un degassaggio, che va registrato nel certificato di scarico. Inoltre nel certificato di scarico deve essere apposta una crocetta nel campo 6c). Non occorre indicare la quantità al numero 9.
-- Se, prima che il vettore faccia rotta verso il centro di ritiro indicato nel certificato di scarico, è comprovato che il carico successivo è compatibile, occorre darne riscontro nel campo 13 del certificato di scarico. In questo caso non è necessario lavare né degassare. In caso contrario si applicano pienamente le disposizioni sul lavaggio o sul degassaggio.
-- La prova riguardante la compatibilità del carico successivo deve essere conservata a bordo fino allo scarico del carico successivo compatibile.
+- (3) (b) Il paragrafo 2 non si applica alle stive e alle cisterne delle imbarcazioni che effettuano trasporti compatibili, purché in un carico successivo i vapori ai sensi dell’appendice IIIa siano catturati dall’impianto di trasbordo e non siano rilasciati nell’atmosfera. Il vettore deve poterlo dimostrare per scritto. In questo caso, nel certificato di scarico deve essere apposta una crocetta nel campo 6b). La prova deve essere conservata a bordo fino allo scarico del successivo trasporto compatibile.
+-
+  Le disposizioni dell’appendice IIIa cessano di essere applicabili se il conduttore dell’imbarcazione può dimostrare che dopo il carico e prima della partenza dall’impianto di trasbordo:
+  - – per ogni cisterna separata i tre carichi consecutivi consistevano in un prodotto non soggetto a divieto di cui all’appendice IIIa, purché le cisterne fossero riempite almeno al 50 per cento; oppure
+  - – ogni cisterna separata era riempita per oltre il 95 per cento con un prodotto non soggetto a divieto di cui all’appendice IIIa; oppure
+  - – i vapori sono stati catturati in conformità alle condizioni previste nell’appendice IIIa.
+- (c) Se al momento dello scarico il carico successivo non è ancora noto, ma presumibilmente si tratterà di un carico compatibile, l’applicazione del paragrafo 2 può essere rimandata. Il noleggiatore (per un carico liquido) o il destinatario del carico (per le merci secche) deve designare provvisoriamente un centro di ritiro per l’acqua di lavaggio o per un degassaggio, che va registrato nel certificato di scarico. Inoltre nel certificato di scarico deve essere apposta una crocetta nel campo 6c). A condizione che, prima dell’arrivo al centro di ritiro indicato nel certificato di scarico, il vettore o il conduttore abbia dimostrato che il carico successivo è compatibile e che con un carico successivo è possibile catturare i vapori che ai sensi dell’appendice IIIa (tabelle I–III) non possono essere immessi nell’atmosfera, il conduttore dell’imbarcazione lo indica nel campo 13 della parte 2 b) del certificato di scarico. In questo caso non è necessario effettuare un lavaggio o un degassaggio. In caso contrario si applicano pienamente le disposizioni al riguardo.
+- La prova riguardante il carico successivo compatibile deve essere conservata a bordo fino allo scarico del carico successivo compatibile.
+-
+  Le disposizioni dell’appendice IIIa cessano di essere applicabili se il conduttore dell’imbarcazione può dimostrare che dopo il carico e prima della partenza dall’impianto di trasbordo:
+  - – per ogni cisterna separata i tre carichi consecutivi consistevano in un prodotto non soggetto a divieto di cui all’appendice IIIa, purché le cisterne fossero riempite almeno al 50 per cento; oppure
+  - – ogni cisterna separata era riempita per oltre il 95 per cento con un prodotto non soggetto a divieto di cui all’appendice IIIa; oppure
+  - – i vapori sono stati catturati in conformità alle condizioni previste nell’appendice IIIa.
 
 <sup>(4)</sup> Se dopo il periodo di scarico o dopo i giorni di stallia concordati, il destinatario del carico o il noleggiatore non restituisce l’imbarcazione conformemente alle disposizioni del presente articolo e dell’articolo 7.03, il vettore può ripristinare o far ripristinare le condizioni prescritte per l’imbarcazione. Tutte le spese occasionate, comprese quelle di controstallia, sono a carico del destinatario del carico o del noleggiatore, sempreché non siano imputabili a una colpa del vettore dell’imbarcazione.
 
@@ -736,7 +755,11 @@ Quando il noleggiatore o il destinatario del carico fa capo alle prestazioni di 
 
 ###### Art. 7.09 Documenti di trasporto
 
-Conformemente all’appendice III, nel contratto di trasporto e nei documenti di trasporto il noleggiatore menziona il nome e il numero a quattro cifre di ogni categoria di beni per la quale ha ordinato il trasporto.
+Nel contratto di trasporto e nei documenti di trasporto il noleggiatore deve indicare:
+
+- – il nome e il numero a quattro cifre in conformità all’appendice III di ogni categoria di beni per la quale ha ordinato il trasporto; e
+- – il numero ONU in conformità all’appendice III*a*; e
+- – il valore AVFL variabile (dovuto alla composizione della miscela) se non è indicato nella colonna 3 delle tabelle da I a III nell’appendice III*a*.
 
 ### Parte C Raccolta, deposito e ritiro di altri rifiuti della navigazione
 
@@ -841,7 +864,7 @@ Gli Stati parte possono, in casi specifici, concordare deroghe alle disposizioni
 
 **Allegati**[^17]
 
-## Campo d’applicazione il 13 ottobre 2009
+Campo d’applicazione il 13 ottobre 2009
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -858,7 +881,7 @@ Gli Stati parte possono, in casi specifici, concordare deroghe alle disposizioni
 [^4]: Introdotta dalla mod. della Conferenza delle Parti del 18 dic. 2019, in vigore per la Svizzera dal 18 dic. 2019 (RU 2024 294; FF 2023 999).
 [^5]: Nuovo testo giusta la mod. della Conferenza delle Parti del 18 dic. 2019, in vigore per la Svizzera dal 18 dic. 2019 (RU 2024 294; FF 2023 999).
 [^6]: Introdotta dalla mod. della Conferenza delle Parti del 18 dic. 2019, in vigore per la Svizzera dal 18 dic. 2019 (RU 2024 294; FF 2023 999).
-[^7]: Il testo delle appendici I–V non è pubblicato nella RU. Estratti sono ottenibili in lingua tedesca e francese presso l’Ufficio centrale federale degli stampati e del materiale, Vendita di pubblicazioni federali, 3003 Berna.
+[^7]: Le appendici I–V non sono pubblicate nella RU né nella RS. Possono essere consultate sul sito Internet www.cdni-iwt.org > Documents > La Convention CDNI > Résolutions oppure ottenuti presso il depositario: Commissione centrale per la navigazione sul Reno (CCNR), Palais du Rhin, 2 place de la République, F-67082 Strasburgo CEDEX.
 [^8]: Direttiva (UE) 2019/883 del Parlamento europeo e del Consiglio, del 17 aprile 2019, relativa agli impianti portuali di raccolta per il conferimento dei rifiuti delle navi, che modifica la direttiva 2010/65/UE e abroga la direttiva 2000/59/CE (GU L 151 del 7.6.2019, pagg. 116–142).
 [^9]: RS 0.747.208
 [^10]: RS 0.747.208
