@@ -4,8 +4,8 @@ sr: "0.747.331.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505"
 title: "Convention internationale du 10 octobre 1957 sur la limitation de la responsabilité des propriétaires de navires de mer (avec protocole de signature)"
 lang: "fr"
-version: "2011-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20110713/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20110713-fr-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20240701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ RO **1966** 1517; FF **1965** II 1
 
 Texte original
 
-Convention internationale<br>sur la limitation de la responsabilité des propriétaires<br>de navires de mer**[^1]**
+Convention internationale<br>sur la limitation de la responsabilité des propriétaires<br>de navires de mer[^1]
 
 Conclue à Bruxelles le 10 octobre 1957<br>Approuvée par l’Assemblée fédérale le 1<sup>er</sup> décembre 1965[^2]<br>Instrument de ratification déposé par la Suisse le 21 janvier 1966<br>Entrée en vigueur pour la Suisse le 31 mai 1968[^3]
 
-(Etat le 13 juillet 2011)
+(État le 1er juillet 2024)
 
 Les Hautes Parties Contractantes,
 
@@ -82,7 +82,7 @@ Les montants auxquels le propriétaire d’un navire peut limiter sa responsabil
 
 <sup>(5)</sup> Pour déterminer la limite de la responsabilité d’un propriétaire de navire, conformément aux dispositions du présent article, tout navire de moins de 300 tonneaux de jauge sera assimilé à un navire de ce tonnage.
 
-<sup>(6)</sup> Le franc mentionné dans cet article est considéré comme se rapportant à une unité constituée par soixante-cinq milligrammes et demi d’or au titre de neuf cents millièmes de fin. Les montants mentionnés au par. (1) du présent article seront convertis dans la monnaie nationale de l’Etat dans lequel la limitation de la responsabilité est invoquée; la conversion s’effectuera suivant la valeur de cette monnaie par rapport à l’unité définie ci-dessus, à la date où le propriétaire de navire aura constitué le fonds, effectué le paiement ou fourni, conformément à la loi de cet Etat, toute garantie équivalente.
+<sup>(6)</sup> Le franc mentionné dans cet article est considéré comme se rapportant à une unité constituée par soixante-cinq milligrammes et demi d’or au titre de neuf cents millièmes de fin. Les montants mentionnés au par. (1) du présent article seront convertis dans la monnaie nationale de l’État dans lequel la limitation de la responsabilité est invoquée; la conversion s’effectuera suivant la valeur de cette monnaie par rapport à l’unité définie ci-dessus, à la date où le propriétaire de navire aura constitué le fonds, effectué le paiement ou fourni, conformément à la loi de cet État, toute garantie équivalente.
 
 <sup>(7)</sup>
 
@@ -93,11 +93,11 @@ Pour l’application de cette Convention, le tonnage sera calculé comme suit:
 
 ###### Art. 4
 
-Sans préjudice des dispositions prévues à l’art. 3, par. (2) de la présente Convention, les règles relatives à la constitution et à la distribution du fonds éventuel et toutes les règles de procédure sont déterminées par la loi nationale de l’Etat où le fonds est constitué.
+Sans préjudice des dispositions prévues à l’art. 3, par. (2) de la présente Convention, les règles relatives à la constitution et à la distribution du fonds éventuel et toutes les règles de procédure sont déterminées par la loi nationale de l’État où le fonds est constitué.
 
 ###### Art. 5
 
-<sup>(1)</sup> Dans tous les cas où un propriétaire est autorisé à limiter sa responsabilité, en vertu de la présente Convention, et lorsque le navire ou tout autre navire ou tout autre bien appartenant au même propriétaire, a été saisi dans le ressort d’un Etat contractant, ou qu’une caution ou une autre garantie a été fournie pour éviter la saisie, le tribunal ou toute autre autorité compétente de cet Etat peut ordonner la mainlevée de la saisie du navire ou de tout autre bien ou la libération de la garantie donnée, à condition qu’il soit prouvé que le propriétaire a déjà fourni une caution suffisante ou toute autre garantie pour une somme égale à la pleine limite de sa responsabilité, telle qu’elle résulte de la présente Convention et que la caution ou la garantie ainsi fournie est effectivement disponible au profit du demandeur, conformément à ses droits.
+<sup>(1)</sup> Dans tous les cas où un propriétaire est autorisé à limiter sa responsabilité, en vertu de la présente Convention, et lorsque le navire ou tout autre navire ou tout autre bien appartenant au même propriétaire, a été saisi dans le ressort d’un État contractant, ou qu’une caution ou une autre garantie a été fournie pour éviter la saisie, le tribunal ou toute autre autorité compétente de cet État peut ordonner la mainlevée de la saisie du navire ou de tout autre bien ou la libération de la garantie donnée, à condition qu’il soit prouvé que le propriétaire a déjà fourni une caution suffisante ou toute autre garantie pour une somme égale à la pleine limite de sa responsabilité, telle qu’elle résulte de la présente Convention et que la caution ou la garantie ainsi fournie est effectivement disponible au profit du demandeur, conformément à ses droits.
 
 <sup>(2)</sup>
 
@@ -113,7 +113,7 @@ Le tribunal ou toute autre autorité compétente ordonnera la mainlevée de la s
 
 <sup>(4)</sup> Lorsque le propriétaire a donné caution ou fourni une autre garantie pour un montant correspondant à la pleine limite de sa responsabilité conformément à la présente Convention, cette caution ou cette autre garantie pourront servir au paiement de toutes les créances dérivant d’un même événement et pour lesquelles le propriétaire peut limiter sa responsabilité.
 
-<sup>(5)</sup> La procédure relative aux actions engagées par application des dispositions de la présente Convention et les délais dans lesquels ces actions doivent être exercées, seront réglés par la loi nationale de l’Etat contractant dans lequel le procès a lieu.
+<sup>(5)</sup> La procédure relative aux actions engagées par application des dispositions de la présente Convention et les délais dans lesquels ces actions doivent être exercées, seront réglés par la loi nationale de l’État contractant dans lequel le procès a lieu.
 
 ###### Art. 6
 
@@ -125,39 +125,39 @@ Le tribunal ou toute autre autorité compétente ordonnera la mainlevée de la s
 
 ###### Art. 7
 
-La présente Convention s’appliquera chaque fois que le propriétaire d’un navire ou toute autre personne ayant le même droit en vertu de l’art. 6, limite ou cherche à limiter sa responsabilité devant les tribunaux de l’un des Etat contractants ou tente de faire libérer un navire ou tout autre bien saisi ou une caution ou toute autre garantie, dans le territoire de l’un de ces Etats.
+La présente Convention s’appliquera chaque fois que le propriétaire d’un navire ou toute autre personne ayant le même droit en vertu de l’art. 6, limite ou cherche à limiter sa responsabilité devant les tribunaux de l’un des État contractants ou tente de faire libérer un navire ou tout autre bien saisi ou une caution ou toute autre garantie, dans le territoire de l’un de ces États.
 
-Néanmoins, tout Etat contractant aura le droit d’exclure totalement ou partiellement du bénéfice de cette Convention tout Etat non-contractant ou toute personne qui n’a pas, au moment où elle prend des mesures pour limiter sa responsabilité ou pour obtenir, conformément à l’art. 5, la libération d’un navire, ou de tout autre bien saisi ou d’une caution ou de toute autre garantie, sa résidence habituelle ou son siège principal l’exploitation dans l’un des Etats contractants ou dont le navire à raison duquel elle veut limiter sa responsabilité ou dont elle veut obtenir la libération, ne bat pas, à la date ci-dessus prévue, le pavillon de l’un des Etats contractants.
+Néanmoins, tout État contractant aura le droit d’exclure totalement ou partiellement du bénéfice de cette Convention tout État non-contractant ou toute personne qui n’a pas, au moment où elle prend des mesures pour limiter sa responsabilité ou pour obtenir, conformément à l’art. 5, la libération d’un navire, ou de tout autre bien saisi ou d’une caution ou de toute autre garantie, sa résidence habituelle ou son siège principal l’exploitation dans l’un des États contractants ou dont le navire à raison duquel elle veut limiter sa responsabilité ou dont elle veut obtenir la libération, ne bat pas, à la date ci-dessus prévue, le pavillon de l’un des États contractants.
 
 ###### Art. 8
 
-Tout Etat contractant se réserve le droit de déterminer quelles sont les autres catégories de navires qui seront assimilées aux navires de mer pour les besoins de la présente Convention.
+Tout État contractant se réserve le droit de déterminer quelles sont les autres catégories de navires qui seront assimilées aux navires de mer pour les besoins de la présente Convention.
 
 ###### Art. 9
 
-La présente Convention est ouverte à la signature des Etats représentés à la dixième session de la Conférence diplomatique de Droit Maritime.
+La présente Convention est ouverte à la signature des États représentés à la dixième session de la Conférence diplomatique de Droit Maritime.
 
 ###### Art. 10
 
-La présente Convention sera ratifiée et les instruments de ratification seront déposés auprès du Gouvernement belge qui en notifiera le dépôt par la voie diplomatique à tous les Etats signataires et adhérents.
+La présente Convention sera ratifiée et les instruments de ratification seront déposés auprès du Gouvernement belge qui en notifiera le dépôt par la voie diplomatique à tous les États signataires et adhérents.
 
 ###### Art. 11
 
-<sup>(1)</sup> La présente Convention entrera en vigueur six mois après la date du dépôt d’au moins dix instruments de ratification dont au moins cinq émanant d’Etats qui possèdent chacun un tonnage global égal ou supérieur à un million de tonneaux de jauge brute.
+<sup>(1)</sup> La présente Convention entrera en vigueur six mois après la date du dépôt d’au moins dix instruments de ratification dont au moins cinq émanant d’États qui possèdent chacun un tonnage global égal ou supérieur à un million de tonneaux de jauge brute.
 
-<sup>(2)</sup> Pour chaque Etat signataire, ratifiant la Convention après la date du dépôt de l’instrument de ratification déterminant l’entrée en vigueur telle qu’elle est fixée au par. (1) du présent article, elle entrera en vigueur six mois après le dépôt de son instrument de ratification.
+<sup>(2)</sup> Pour chaque État signataire, ratifiant la Convention après la date du dépôt de l’instrument de ratification déterminant l’entrée en vigueur telle qu’elle est fixée au par. (1) du présent article, elle entrera en vigueur six mois après le dépôt de son instrument de ratification.
 
 ###### Art. 12
 
-Tout Etat non représenté à la dixième session de la Conférence diplomatique du Droit Maritime pourra adhérer à la présente Convention.
+Tout État non représenté à la dixième session de la Conférence diplomatique du Droit Maritime pourra adhérer à la présente Convention.
 
-Les instruments d’adhésion seront déposés auprès du Gouvernement belge qui en avisera par la voie diplomatique tous les Etats signataires et adhérents.
+Les instruments d’adhésion seront déposés auprès du Gouvernement belge qui en avisera par la voie diplomatique tous les États signataires et adhérents.
 
-La Convention entrera en vigueur pour l’Etat adhérent six mois après la date du dépôt de son instrument d’adhésion, mais pas avant la date d’entrée en vigueur de la Convention telle qu’elle est fixée à l’art. 11 (1).
+La Convention entrera en vigueur pour l’État adhérent six mois après la date du dépôt de son instrument d’adhésion, mais pas avant la date d’entrée en vigueur de la Convention telle qu’elle est fixée à l’art. 11 (1).
 
 ###### Art. 13
 
-Chacune des Hautes Parties Contractantes aura le droit de dénoncer la présente Convention à tout moment après son entrée en vigueur à son égard. Toutefois, cette dénonciation ne prendra effet qu’un an après la date de réception de la notification de dénonciation au Gouvernement belge, qui en avisera par la voie diplomatique tous les Etats signataires et adhérents.
+Chacune des Hautes Parties Contractantes aura le droit de dénoncer la présente Convention à tout moment après son entrée en vigueur à son égard. Toutefois, cette dénonciation ne prendra effet qu’un an après la date de réception de la notification de dénonciation au Gouvernement belge, qui en avisera par la voie diplomatique tous les États signataires et adhérents.
 
 ###### Art. 14
 
@@ -169,7 +169,7 @@ La Convention sera applicable aux dits territoires six mois après la date de r�
 
 Cette dénonciation prendra effet un an après la date de réception par le Gouvernement belge de la notification de dénonciation;
 
-<sup>(3)</sup> Le Gouvernement belge avisera par la voie diplomatique tous les Etats signataires et adhérents de toute notification reçue par lui au titre du présent article.
+<sup>(3)</sup> Le Gouvernement belge avisera par la voie diplomatique tous les États signataires et adhérents de toute notification reçue par lui au titre du présent article.
 
 ###### Art. 15
 
@@ -179,7 +179,7 @@ Toute Haute Partie Contractante qui désirerait faire usage de cette faculté en
 
 ###### Art. 16
 
-La présente Convention remplace et abroge, pour les relations entre les Etats qui la ratifient ou y adhèrent, la Convention internationale pour l’unification de certaines règles concernant la limitation de la responsabilité des propriétaires de navires de mer, signée à Bruxelles, le 25 août 1924[^5].
+La présente Convention remplace et abroge, pour les relations entre les États qui la ratifient ou y adhèrent, la Convention internationale pour l’unification de certaines règles concernant la limitation de la responsabilité des propriétaires de navires de mer, signée à Bruxelles, le 25 août 1924[^5].
 
 *En foi de quoi,*les Plénipotentiaires, dûment autorisés, ont signé la présente Convention.
 
@@ -187,7 +187,7 @@ Fait à Bruxelles, le 10 octobre 1957, en langues française et anglaise, des de
 
 Protocole de signature
 
-(1) Tout Etat pourra, lors de la signature, de la ratification ou de l’adhésion à la présente Convention, formuler les réserves prévues au par. (2). Aucune autre réserve à la présente Convention ne sera recevable.
+(1) Tout État pourra, lors de la signature, de la ratification ou de l’adhésion à la présente Convention, formuler les réserves prévues au par. (2). Aucune autre réserve à la présente Convention ne sera recevable.
 
 (2) Les réserves suivantes seront seules recevables:
 
@@ -197,98 +197,51 @@ Protocole de signature
 
 (Suivent les signatures)
 
-# Champ d’application le 13 juillet 2011[^6]
+Champ d’application le 1
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+er
+
+juillet 2024
+
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Algérie | 18 août | 1964 A | 31 mai | 1968 |
+| Bahamas | 21 août | 1964 A | 31 mai | 1968 |
+| Barbade | 4 août | 1965 A | 31 mai | 1968 |
 | Chine |  |  |  |  |
 | [tab]Macao <sup>a</sup> | 6 décembre | 1999 | 20 décembre | 1999 |
 | Congo (Kinshasa) | 17 juillet | 1967 A | 31 mai | 1968 |
+| Dominique | 4 août | 1965 A | 31 mai | 1968 |
 | Fidji<sup>*</sup> | 22 août | 1972 S | 10 octobre | 1970 |
 | Ghana<sup>*</sup> | 26 juillet | 1961 A | 31 mai | 1968 |
+| Grenade | 4 août | 1965 A | 31 mai | 1968 |
+| Guyana | 25 mars | 1966 A | 31 mai | 1968 |
+| Îles Salomon<sup>*</sup> | 17 septembre | 1981 S | 7 juillet | 1978 |
 | Inde<sup>*</sup> | 1<sup>er</sup> juin | 1971 | 1<sup>er</sup> décembre | 1971 |
-| Iran<sup>*</sup> | 26 avril | 1966 A | 31 mai | 1968 |
+| Iran* | 26 avril | 1966 | 31 mai | 1968 |
 | Israël<sup>*</sup> | 30 novembre | 1967 | 31 mai | 1968 |
+| Kiribati | 21 août | 1964 A | 31 mai | 1968 |
 | Liban | 23 décembre | 1994 A | 23 juin | 1995 |
 | Madagascar | 13 juillet | 1965 A | 31 mai | 1968 |
+| Maurice | 21 août | 1964 A | 31 mai | 1968 |
 | Monaco<sup>*</sup> | 24 janvier | 1977 A | 24 juillet | 1977 |
 | Papouasie-Nouvelle-Guinée<sup>*</sup> | 14 mars | 1980 A | 14 septembre | 1980 |
 | Pays-Bas |  |  |  |  |
 | [tab]Aruba | 16 juin | 1986 | 16 décembre | 1986 |
 | Pologne | 1<sup>er</sup> décembre | 1972 | 1<sup>er</sup> juin | 1973 |
 | Portugal<sup>*</sup> | 8 avril | 1968 | 8 octobre | 1968 |
-| Salomon, Iles<sup>*</sup> | 17 septembre | 1981 S | 7 juillet | 1978 |
+| Saint-Vincent-et-les Grenadines | 4 août | 1965 A | 31 mai | 1968 |
+| Sainte-Lucie | 4 août | 1965 A | 31 mai | 1968 |
+| Seychelles | 21 août | 1964 A | 31 mai | 1968 |
 | Suisse | 21 janvier | 1966 | 31 mai | 1968 |
 | Syrie | 10 juillet | 1972 A | 10 janvier | 1973 |
 | Tonga<sup>*</sup> | 13 juin | 1978 A | 13 décembre | 1978 |
-| <sup>*</sup> | Réserves et déclarations, voir ci-après. |  |  |  |
-| <sup>a</sup> | Du 23 sept. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |
-
-Réserves et déclarations
-
-Fidji
-
-Le Gouvernement des Fidji a ratifié la convention sous les réserves suivantes:
-
-- 1. conformément aux dispositions du par. 2, let. a du protocole de signature, il exclut l’application de l’art. 1, par. 1, let. c de la convention;
-- 2. conformément aux dispositions du par. 2, let. b dudit protocole de signature, le Gouvernement des Fidji réglera par dispositions spéciales de sa loi nationale le système de limitation de responsabilité applicable aux navires de moins de 300 tonnes de jauge;
-- 3. il se réserve également le droit d’étendre ladite convention à tout territoire dont il est chargé d’assurer les relations internationales, de subordonner pareille extension à l’une ou à toutes les réserves énoncées au par. 2 dudit protocole de signature; en outre, conformément aux dispositions du par. 2, let. c dudit protocole de signature, il déclare que ladite convention, en tant que telle, ne fait pas partie de la législation, mais que les dispositions appropriées pour lui donner effet ont été incluses dans la législation nationale.
-
-Ghana
-
-Le Gouvernement ghanéen se réserve le droit:
-
-- 1. d’exclure du champ d’application de la convention les obligations et les responsabilités prévues par l’art. 1, par. 1, let. c;
-- 2. de régler par des dispositions particulières de sa loi nationale le système de limitation de responsabilité applicable aux propriétaires de navires de moins de 300 tonnes de jauge;
-- 3. de donner effet à la présente convention, soit en lui donnant force de loi, soit en incluant dans la législation nationale les dispositions de la convention sous une forme appropriée à cette législation.
-
-Inde
-
-Mêmes réserves que le Ghana.
-
-Iran
-
-En signant la convention, le Gouvernement de l’Iran s’est réservé le droit:
-
-- 1. d’exclure l’application de l’art. 1, par. 1, let. c;
-- 2. de régler par loi nationale le système de limitation de responsabilité applicable aux navires de moins de 300 tonneaux de jauge;
-- 3. de donner effet à la présente convention, soit en lui donnant force de loi, soit en incluant dans la législation nationale les dispositions de la présente convention sous une forme appropriée à cette législation.
-
-Israël
-
-Mêmes réserves que le Ghana.
-
-Monaco
-
-Monaco a formulé les trois réserves prévues au par. 2 a), b) et c) du Protocole de signature.
-
-Papouasie-Nouvelle-Guinée
-
-a) Le Gouvernement de Papouasie-Nouvelle-Guinée exclut l’application de l’art. 1; par. 1 c).
-
-b) Le Gouvernement de Papouasie-Nouvelle-Guinée réglera par les dispositions spéciales de la loi nationale le système de limitation de responsabilité applicable aux navires de moins de 300 tonneaux de jauge.
-
-c) Le Gouvernement de Papouasie-Nouvelle-Guinée donnera force de loi à la présente convention en incluant les dispositions de la présente convention dans la législation nationale de la Papouasie-Nouvelle-Guinée.
-
-Portugal
-
-Mêmes réserves que le Ghana.
-
-Iles Salomon
-
-Mêmes réserves que celles de la Grande-Bretagne, à savoir les réserves énoncées au par. 2, let. a et b, du protocole de signature (RO **1973** 701).
-
-Tonga
-
-Le Gouvernement de Tonga se réserve le droit:
-
-- 1. d’exclure l’application de l’art. 1, par. 1, let. c, de la convention;
-- 2. de régler par des dispositions particulières de sa loi nationale le système de limitation de responsabilité applicable aux navires de moins de 300 tonneaux de jauge.
+| Tuvalu | 21 août | 1964 A | 31 mai | 1968 |
+| Vanuatu | 8 décembre | 1966 A | 31 mai | 1968 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français peuvent être consultés à l’adresse du site internet du Ministère des Affaires étrangères de Belgique: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 23 sept. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: La présente convention n’est encore applicable pour la Suisse que dans les rapports avec les puissances contractantes qui ne sont pas parties à la conv. de 1976 sur la limitation de la responsabilité en matière de créances maritimes (RS 0747.331.53 art. 17 ch. 4). Voir la liste des États parties publiée ci-après.
 [^2]: Art. 1 al. 1 let. a de l’AF du 1er déc. 1965 (RO 1966 1001).
 [^3]: RO 1968 1388
 [^4]: Voir aussi le prot. du 21 déc. 1979 (RS 0.747.331.521).
 [^5]: [RS 7 565]
-[^6]: RO 1973 698, 1982 508, 1984 530,1985 605, 1986 2262, 1987 1149, 1988 1538,1990 1732, 2005 1599, 2008 625 et 2011 3555. Une version du champ d’application mise à jour est publiée sur le site web du DFAE (http://www.dfae.admin.ch/traites).

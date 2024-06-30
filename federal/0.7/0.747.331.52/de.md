@@ -4,20 +4,22 @@ sr: "0.747.331.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505"
 title: "Internationales Übereinkommen vom 10. Oktober 1957 über die Beschränkung der Haftung der Eigentümer von Seeschiffen (mit Unterzeichnungsprotokoll)"
 lang: "de"
-version: "2011-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20110713/de/xml/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20110713-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
 0.747.331.52
 
-Übersetzung*[^1]*
+AS **1966** 1467; BBl **19****65**II 1
 
-Internationales Übereinkommen <br>über die Beschränkung der Haftung <br>der Eigentümer von Seeschiffen**<sup>[^2]</sup>**
+Übersetzung
 
-Abgeschlossen in Brüssel am 10. Oktober 1957 <br>Von der Bundesversammlung genehmigt am 1. Dezember 1965[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1966 <br>In Kraft getreten für die Schweiz am 31. Mai 1968[^4]
+Internationales Übereinkommen <br>über die Beschränkung der Haftung <br>der Eigentümer von Seeschiffen<sup>[^1]</sup>
 
-(Stand am 13. Juli 2011)
+Abgeschlossen in Brüssel am 10. Oktober 1957 <br>Von der Bundesversammlung genehmigt am 1. Dezember 1965[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1966 <br>In Kraft getreten für die Schweiz am 31. Mai 1968[^3]
+
+(Stand am 1. Juli 2024)
 
 Die Hohen Vertragsparteien,
 
@@ -58,7 +60,7 @@ Der Eigentümer eines Seeschiffes kann seine Haftung für Ansprüche, die aus ei
 
 <sup>(4)</sup> Nach Errichtung des Haftungsfonds kann kein Gläubiger einen Anspruch, der aus dem Fonds zu befriedigen ist, gegen das sonstige Vermögen des Schiffseigentümers geltend machen, vorausgesetzt, dass der Fonds tatsächlich zugunsten des Gläubigers zur Verfügung steht.
 
-###### Art. 3[^5]
+###### Art. 3[^4]
 
 <sup>(1)</sup>
 
@@ -169,7 +171,7 @@ Jede Hohe Vertragspartei, die von dieser Möglichkeit Gebrauch zu machen wünsch
 
 ###### Art. 16
 
-Für die Beziehungen zwischen Staaten, die dieses Übereinkommen ratifizieren oder ihm beitreten, ersetzt es das am 25. August 1924[^6]) in Brüssel unterzeichnete Internationale Übereinkommen zur Vereinheitlichung einzelner Regeln über die Beschränkung der Haftung der Eigentümer von Seeschiffen, das insoweit ausser Kraft tritt.
+Für die Beziehungen zwischen Staaten, die dieses Übereinkommen ratifizieren oder ihm beitreten, ersetzt es das am 25. August 1924[^5]) in Brüssel unterzeichnete Internationale Übereinkommen zur Vereinheitlichung einzelner Regeln über die Beschränkung der Haftung der Eigentümer von Seeschiffen, das insoweit ausser Kraft tritt.
 
 *Zu Urkund dessen*haben die hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterzeichnet.
 
@@ -185,99 +187,48 @@ Unterzeichnungsprotokoll
 - b) der Vorbehalt des Rechtes, die Haftungsbeschränkung für Schiffe mit weniger als dreihundert Tonnen Schiffsraum durch innerstaatliche Rechtsvorschriften abweichend zu regeln;
 - c) der Vorbehalt des Rechtes, dieses Übereinkommen entweder dadurch in Kraft zu setzen, dass ihm Gesetzeskraft verliehen wird, oder dadurch, dass seine Bestimmungen in einer dem innerstaatlichen Recht angepassten Form in dieses Recht übernommen werden.
 
-# Geltungsbereich am 13. Juli 2011<sup>[^7]</sup>
+Geltungsbereich am 1. Juli 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Algerien | 18. August | 1964 B | 31. Mai | 1968 |
+| Bahamas | 21. August | 1964 B | 31. Mai | 1968 |
+| Barbados | 4. August | 1965 B | 31. Mai | 1968 |
 | [tab]China |  |  |  |  |
-| [tab]Macau<sup>a</sup> | 6. Dezember | 1999 | 20. Dezember | 1999 |
+| Macau <sup>a</sup> | 6. Dezember | 1999 | 20. Dezember | 1999 |
+| Dominica | 4. August | 1965 B | 31. Mai | 1968 |
 | Fidschi* | 22. August | 1972 N | 10. Oktober | 1970 |
 | Ghana* | 26. Juli | 1961 B | 31. Mai | 1968 |
+| Grenada | 4. August | 1965 B | 31. Mai | 1968 |
+| Guyana | 25. März | 1966 B | 31. Mai | 1968 |
 | Indien* | 1. Juni | 1971 | 1. Dezember | 1971 |
-| Iran* | 26. April | 1966 B | 31. Mai | 1968 |
+| Iran* | 26. April | 1966 | 31. Mai | 1968 |
 | Israel* | 30. November | 1967 | 31. Mai | 1968 |
+| Kiribati | 21. August | 1964 B | 31. Mai | 1968 |
 | Kongo (Kinshasa) | 17. Juli | 1967 B | 31. Mai | 1968 |
 | Libanon | 23. Dezember | 1994 B | 23. Juni | 1995 |
 | Madagaskar | 13. Juli | 1965 B | 31. Mai | 1968 |
+| Mauritius | 21. August | 1964 B | 31. Mai | 1968 |
 | Monaco* | 24. Januar | 1977 B | 24. Juli | 1977 |
 | [tab]Niederlande |  |  |  |  |
-| [tab]Aruba | 16. Juni | 1986 | 16. Dezember | 1986 |
+| Aruba | 16. Juni | 1986 | 16. Dezember | 1986 |
 | Papua-Neuguinea* | 14. März | 1980 B | 14. September | 1980 |
 | Polen | 1. Dezember | 1972 | 1. Juni | 1973 |
 | Portugal* | 8. April | 1968 | 8. Oktober | 1968 |
 | Salomoninseln* | 17. September | 1981 N | 7. Juli | 1978 |
 | Schweiz | 21. Januar | 1966 | 31. Mai | 1968 |
+| Seychellen | 21. August | 1964 B | 31. Mai | 1968 |
+| St. Lucia | 4. August | 1965 B | 31. Mai | 1968 |
+| St. Vincent und die Grenadinen | 4. August | 1965 B | 31. Mai | 1968 |
 | Syrien | 10. Juli | 1972 B | 10. Januar | 1973 |
 | Tonga* | 13. Juni | 1978 B | 13. Dezember | 1978 |
-| * | Vorbehalte und Erklärungen siehe hiernach. |  |  |  |
-| <sup>a</sup> | Vom 23. Sept. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
+| Tuvalu | 21. August | 1964 B | 31. Mai | 1968 |
+| Vanuatu | 8. Dezember | 1966 B | 31. Mai | 1968 |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen Texte können auf der Internetseite des belgischen Aussenministeriums eingesehen werden: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire, oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Vom 23. Sept. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-# Vorbehalte und Erklärungen
-
-Fidschi
-
-Bei der Ratifikation hat sich die Regierung das Recht vorbehalten:
-
-- 1. gemäss den Bestimmungen von Absatz 2 Buchstabe a des Unterzeichnungsprotokolls die Bestimmungen von Artikel 1 Buchstabe c des Übereinkommens nicht anzuwenden;
-- 2. gemäss den Bestimmungen von Absatz 2 Buchstabe b des Unterzeichnungsprotokolls, die Haftungsbeschränkung für Schiffe mit weniger als 300 Tonnen Schiffsraum durch innerstaatliche Rechtsvorschriften zu regeln;
-- 3. ausserdem, gemäss den Bestimmungen von Absatz 2 Buchstabe c des Unterzeichnungsprotokolls, erklärt die Regierung, dass das Übereinkommen als solches nicht Bestandteil der Rechtsordnung ist, aber dass entsprechende Bestimmungen in das Landesrecht aufgenommen worden sind, um dem Übereinkommen Rechtskraft zu verleihen.
-
-Ghana
-
-Ghana hat sich das Recht vorbehalten:
-
-- 1. die Bestimmungen von Artikel 1 Absatz 1 Buchstabe c nicht anzuwenden:
-- 2. die Haftungsbeschränkung für Schiffe mit weniger als dreihundert Tonnen Schiffsraum durch innerstaatliche Rechtsvorschriften zu regeln;
-- 3. das Übereinkommen entweder dadurch in Kraft zu setzen, dass ihm Gesetzeskraft verliehen wird, oder dadurch, dass seine Bestimmungen in einer dem innerstaatlichen Recht angepassten Form in dieses Recht übernommen werden.
-
-Indien
-
-Gleiche Vorbehalte wie Ghana.
-
-Iran
-
-Bei der Unterzeichnung des Übereinkommens hat sich Iran das Recht vorbehalten:
-
-- 1. die Bestimmungen von Artikel 1 Absatz 1 Buchstabe c nicht anzuwenden;
-- 2. die Haftungsbeschränkung für Schiffe mit weniger als dreihundert Tonnen Schiffsraum durch innerstaatliche Rechtsvorschriften zu regeln;
-- 3. das Übereinkommen entweder dadurch in Kraft zu setzen, dass ihm Gesetzeskraft verliehen wird, oder dadurch, dass seine Bestimmungen in einer dem innerstaatlichen Recht angepassten Form in dieses Recht übernommen werden.
-
-Israel
-
-Gleiche Vorbehalte wie Ghana.
-
-Monaco
-
-Monaco hat die drei Vorbehalte, die in Absatz 2 Buchstaben a), b) und c) des Unterzeichnungsprotokolls vorgesehen sind, angebracht.
-
-Papua-Neuguinea
-
-a) Die Regierung von Papua-Neuguinea schliesst die Anwendung von Artikel 1 Absatz 1 Buchstabe c aus.
-
-b) Die Regierung von Papua-Neuguinea wird das auf Schiffe mit weniger als 300 Raumtonnen anwendbare System der Haftungsbeschränkung mittels spezieller Bestimmungen der nationalen Gesetzgebung regeln.
-
-c) Die Regierung von Papua-Neuguinea wird dem vorliegenden Übereinkommen Gesetzeskraft verleihen, indem sie die Bestimmungen des vorliegenden Übereinkommens der nationalen Gesetzgebung von Papua-Neuguinea einverleiben wird.
-
-Portugal
-
-Gleiche Vorbehalte wie Ghana
-
-Salomoninseln
-
-Die Vorbehalte gemäss Absatz 2 Buchstaben a und b des Unterzeichnungsprotokolls.
-
-Tonga
-
-Die Regierung von Tonga behält sich das Recht vor:
-
-- 1. die Bestimmungen von Artikel 1 Absatz 1 Buchstabe c des Übereinkommens nicht anzuwenden,
-- 2. die Haftungsbeschränkung für Schiffe mit weniger als 300 Tonnen Schiffsraum durch innerstaatliche Rechtsvorschriften zu regeln.
-
-[^1]: AS 1966 1467; BBl 1965 II 1 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Dieses Übereinkommen ist nur noch anwendbar im Verhältnis mit den Staaten, die dem Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen (SR 0.747.331.53 Art. 17 Ziff. 4) nicht angehören. Siehe die Liste der Vertragsstaaten am Schluss des vorliegenden Übereink.
-[^3]: Art. 1 Abs. 1 Bst. a des BB vom 1. Dez. 1965 (AS 1966 975).
-[^4]: AS 1968 1340
-[^5]: Siehe auch das Prot. vom 21. Dez. 1979 (SR 0.747.331.521).
-[^6]: (BS 7 565).
-[^7]: AS 1973 698, 1982 508, 1984 530,1985 605, 1986 2262, 1987 1149, 1988 1538,1990 1732, 2005 1599, 2008 625 und 2011 3555. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+[^1]: Dieses Übereinkommen ist nur noch anwendbar im Verhältnis mit den Staaten, die dem Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen (SR 0.747.331.53 Art. 17 Ziff. 4) nicht angehören. Siehe die Liste der Vertragsstaaten am Schluss des vorliegenden Übereink.
+[^2]: Art. 1 Abs. 1 Bst. a des BB vom 1. Dez. 1965 (AS 1966 975).
+[^3]: AS 1968 1340
+[^4]: Siehe auch das Prot. vom 21. Dez. 1979 (SR 0.747.331.521).
+[^5]: (BS 7 565).
