@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867"
 title: "Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/867/versions/4185/show_as_json"
+version: "2024-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/867/versions/4684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11790"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Betreuungs- und Pflegegesetz \*
 
 (BPG)
 
-vom 13.09.2010 (Stand 01.01.2024)
+vom 13.09.2010 (Stand 01.07.2024)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -259,13 +259,15 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden sorgen dafür, dass in der ambulanten Krankenpflege und in der Krankenpflege im Pflegeheim genügend Pflegepersonal ausgebildet wird.
 
-<sup>2</sup> Der Regierungsrat kann Verbände von Leistungserbringern im Sinn von § 2 Absatz 2 ermächtigen, bei allen Leistungserbringern, die im Kanton Luzern Leistungen gemäss Artikel 25a KVG[^14] erbringen, einen Beitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die Betreuungs- und Pflegepersonal ausbilden. Der Beitrag ist zweckgebunden für die Ausbildung zu verwenden. \*
+<sup>2</sup> Der Kanton kann bei allen Leistungserbringern im Sinn von § 2 Absatz 2, die im Kanton Luzern ihren Sitz haben und Leistungen gemäss Artikel 25a KVG[^14] erbringen, einen Beitrag erheben und an diejenigen Leistungserbringer verteilen, die Betreuungs- und Pflegepersonal ausbilden. \*
 
 <sup>3</sup> Von Leistungserbringern, die sich bereits mittels Verbandsbeitrag an der Ausbildung beteiligen, Zahlungen in einen Berufsbildungsfonds leisten oder einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 2006[^15] unterstehen, dürfen keine Beiträge gemäss Absatz 2 erhoben werden. \*
 
 <sup>4</sup> … \*
 
 <sup>5</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere die Organisation, die Höhe des Beitrags der Leistungserbringer und die Kriterien für dessen Verteilung an die ausbildenden Leistungserbringer, durch Verordnung. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen.
+
+<sup>6</sup> Während seiner Geltungsdauer richtet sich die Förderung der Ausbildung in Pflege HF und in Pflege FH nach dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 16. Dezember 2022[^16]. \*
 
 # 4 Verfahren und ergänzendes Recht
 
@@ -277,21 +279,21 @@ beschliesst:
 
 <sup>1</sup> Die anspruchsberechtigte Person oder ihre gesetzlichen oder bevollmächtigten Vertreterinnen und Vertreter haben die Beiträge an die Kosten der Pflegeleistungen mit einem Anmeldeformular bei der zuständigen Gemeinde geltend zu machen. \*
 
-<sup>2</sup> Die Leistungen für die unentgeltliche Betreuung durch Angehörige sind mit einem Anmeldeformular beim Sozialversicherungszentrum geltend zu machen. Die anspruchsberechtigte Person oder ihre gesetzlichen oder bevollmächtigten Vertreterinnen und Vertreter haben das Sozialversicherungszentrum zur Abfrage sie betreffender Angaben im Register nach Artikel 71 Absatz 4b AHVG[^16] zu ermächtigen. \*
+<sup>2</sup> Die Leistungen für die unentgeltliche Betreuung durch Angehörige sind mit einem Anmeldeformular beim Sozialversicherungszentrum geltend zu machen. Die anspruchsberechtigte Person oder ihre gesetzlichen oder bevollmächtigten Vertreterinnen und Vertreter haben das Sozialversicherungszentrum zur Abfrage sie betreffender Angaben im Register nach Artikel 71 Absatz 4b AHVG[^17] zu ermächtigen. \*
 
 ###### § 16 Rechtsverweis
 
-<sup>1</sup> Soweit das KVG nichts anderes bestimmt, gelten für das Beitragsverhältnis und das Verfahren betreffend die Restfinanzierung der Kosten der Pflegeleistungen die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^17]. Den Gemeinden kommt dabei die Rolle eines Versicherungsträgers zu. \*
+<sup>1</sup> Soweit das KVG nichts anderes bestimmt, gelten für das Beitragsverhältnis und das Verfahren betreffend die Restfinanzierung der Kosten der Pflegeleistungen die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^18]. Den Gemeinden kommt dabei die Rolle eines Versicherungsträgers zu. \*
 
 <sup>2</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren betreffend die Leistungen bei unentgeltlicher Betreuung durch Angehörige nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts. \*
 
 ###### § 17 Rechtsschutz
 
-<sup>1</sup> Entscheide der zuständigen Behörde über die Betriebsbewilligung und die bewilligungsfreie Aufnahme können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^18] angefochten werden. \*
+<sup>1</sup> Entscheide der zuständigen Behörde über die Betriebsbewilligung und die bewilligungsfreie Aufnahme können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^19] angefochten werden. \*
 
-<sup>2</sup> Die Beschwerde gegen Entscheide des Regierungsrates über die Pflegeheimliste richtet sich nach den Bestimmungen des Bundesgesetzes über die Krankenversicherung[^19]. \*
+<sup>2</sup> Die Beschwerde gegen Entscheide des Regierungsrates über die Pflegeheimliste richtet sich nach den Bestimmungen des Bundesgesetzes über die Krankenversicherung[^20]. \*
 
-<sup>3</sup> Das Recht zur Einsprache und Beschwerde gegen Entscheide der Gemeinden im Zusammenhang mit dem Restfinanzierungsbeitrag an die ambulante Krankenpflege und die Krankenpflege im Pflegeheim und mit dem Beitrag an die Akut- und Übergangspflege sowie gegen Entscheide des Sozialversicherungszentrums im Zusammenhang mit den Leistungen bei unentgeltlicher Betreuung durch Angehörige richtet sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^20]. \*
+<sup>3</sup> Das Recht zur Einsprache und Beschwerde gegen Entscheide der Gemeinden im Zusammenhang mit dem Restfinanzierungsbeitrag an die ambulante Krankenpflege und die Krankenpflege im Pflegeheim und mit dem Beitrag an die Akut- und Übergangspflege sowie gegen Entscheide des Sozialversicherungszentrums im Zusammenhang mit den Leistungen bei unentgeltlicher Betreuung durch Angehörige richtet sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^21]. \*
 
 # 5 Schlussbestimmungen
 
@@ -303,16 +305,16 @@ beschliesst:
 
 ###### § 19 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^21] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^22] geändert:
 
-- a. Gesundheitsgesetz vom 13. September 2005[^22],
-- b. Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^23],
-- c. Gesetz über die Ergänzungsleistungen zur AHV/IV vom 10. September 2007[^24],
-- d. Sozialhilfegesetz vom 24. Oktober 1989[^25].
+- a. Gesundheitsgesetz vom 13. September 2005[^23],
+- b. Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^24],
+- c. Gesetz über die Ergänzungsleistungen zur AHV/IV vom 10. September 2007[^25],
+- d. Sozialhilfegesetz vom 24. Oktober 1989[^26].
 
 ###### § 19a \* Übergangsbestimmung der Änderung vom 7. November 2016
 
-<sup>1</sup> Nach bisherigem Recht erteilte Bewilligungen der Gemeinden für Einrichtungen, die gewerbsmässig bis zu drei Betagten, Personen mit Behinderungen oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewähren, erlöschen nach Ablauf eines Jahres seit Inkrafttreten der Änderung dieses Gesetzes vom 7. November 2016[^26]. Für die Weiterführung des Betriebs hat dessen Inhaber oder Inhaberin bei der zuständigen kantonalen Behörde eine neue Bewilligung zu beantragen.
+<sup>1</sup> Nach bisherigem Recht erteilte Bewilligungen der Gemeinden für Einrichtungen, die gewerbsmässig bis zu drei Betagten, Personen mit Behinderungen oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewähren, erlöschen nach Ablauf eines Jahres seit Inkrafttreten der Änderung dieses Gesetzes vom 7. November 2016[^27]. Für die Weiterführung des Betriebs hat dessen Inhaber oder Inhaberin bei der zuständigen kantonalen Behörde eine neue Bewilligung zu beantragen.
 
 <sup>2</sup> Pflegeheime der Gemeinden, die neu der Bewilligungspflicht nach § 1a unterstehen, müssen innert fünf Jahren seit Inkrafttreten der Änderung dieses Gesetzes vom 7. November 2016 über die erforderliche Bewilligung verfügen.
 
@@ -320,11 +322,11 @@ beschliesst:
 
 ###### § 19b \* Aufhebung eines Erlasses
 
-<sup>1</sup> Das Gesetz über Angebote für Betagte und Pflegebedürftige sowie über die Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen vom 24. Oktober 1989[^27] wird aufgehoben.
+<sup>1</sup> Das Gesetz über Angebote für Betagte und Pflegebedürftige sowie über die Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen vom 24. Oktober 1989[^28] wird aufgehoben.
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum[^28].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum[^29].
 
 K 2010 2622 | G 2010 276
 
@@ -385,8 +387,10 @@ K 2010 2622 | G 2010 276
 | § 12c | 31.01.2023 | 01.01.2024 | eingefügt | G 2023-085 |
 | § 12d | 31.01.2023 | 01.01.2024 | eingefügt | G 2023-085 |
 | § 13 Abs. 2 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
+| § 13 Abs. 2 | 18.03.2024 | 01.07.2024 | geändert | G 2024-026 |
 | § 13 Abs. 3 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
 | § 13 Abs. 4 | 07.11.2016 | 01.02.2017 | aufgehoben | G 2017-008 |
+| § 13 Abs. 6 | 18.03.2024 | 01.07.2024 | eingefügt | G 2024-026 |
 | § 14 Abs. 1 | 31.01.2023 | 01.01.2024 | geändert | G 2023-085 |
 | § 15 Abs. 1 | 31.01.2023 | 01.01.2024 | geändert | G 2023-085 |
 | § 15 Abs. 2 | 31.01.2023 | 01.01.2024 | eingefügt | G 2023-085 |
@@ -477,6 +481,8 @@ K 2010 2622 | G 2010 276
 | 31.01.2023 | 01.01.2024 | § 16 Abs. 1 | geändert | G 2023-085 |
 | 31.01.2023 | 01.01.2024 | § 16 Abs. 2 | eingefügt | G 2023-085 |
 | 31.01.2023 | 01.01.2024 | § 17 Abs. 3 | geändert | G 2023-085 |
+| 18.03.2024 | 01.07.2024 | § 13 Abs. 2 | geändert | G 2024-026 |
+| 18.03.2024 | 01.07.2024 | § 13 Abs. 6 | eingefügt | G 2024-026 |
 
 [^1]: KR 2010 1363
 [^2]: SR 832.10
@@ -493,16 +499,17 @@ K 2010 2622 | G 2010 276
 [^13]: SRL Nr. 880
 [^14]: SR 832.10
 [^15]: SRL Nr. 800a
-[^16]: SR 831.10
-[^17]: SR 830.1
-[^18]: SRL Nr. 40
-[^19]: SR 832.10
-[^20]: SR 830.1
-[^21]: Die Erlassänderungen, die der Kantonsrat am 13. September 2010 zusammen mit dem Pflegefinanzierungsgesetz beschlossen hat, bilden gemäss § 19 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 27. November 2010 in der Gesetzessammlung veröffentlicht wurde (G 2010 282). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^22]: SRL Nr. 800
-[^23]: SRL Nr. 865
-[^24]: SRL Nr. 881
-[^25]: SRL Nr. 892
-[^26]: SRL Nr. 867 (G 2017-008)
-[^27]: G 1990 225 (SRL Nr. 892c)
-[^28]: Die Referendumsfrist lief am 17. November 2010 unbenützt ab (K 2010 3367).
+[^16]: SRL Nr. 810
+[^17]: SR 831.10
+[^18]: SR 830.1
+[^19]: SRL Nr. 40
+[^20]: SR 832.10
+[^21]: SR 830.1
+[^22]: Die Erlassänderungen, die der Kantonsrat am 13. September 2010 zusammen mit dem Pflegefinanzierungsgesetz beschlossen hat, bilden gemäss § 19 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 27. November 2010 in der Gesetzessammlung veröffentlicht wurde (G 2010 282). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^23]: SRL Nr. 800
+[^24]: SRL Nr. 865
+[^25]: SRL Nr. 881
+[^26]: SRL Nr. 892
+[^27]: SRL Nr. 867 (G 2017-008)
+[^28]: G 1990 225 (SRL Nr. 892c)
+[^29]: Die Referendumsfrist lief am 17. November 2010 unbenützt ab (K 2010 3367).
