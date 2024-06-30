@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.163"
 title: "Verordnung über den Vorkurs Pädagogik"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231243/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/250343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/785"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Vorkurs Pädagogik (V Vorkurs Pädagogik)
-Vom 21. Mai 2003 (Stand 1. August 2023)
+Vom 21. Mai 2003 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) sowie die §§ 34
@@ -22,26 +22,25 @@ Abs. 1 und 40 Abs. 2 des Dekrets über die Mittelschulen (Mittelschuldekret) vom
 beschliesst:
 § 1*
 Zweck
-1
-Die Aargauische Maturitätsschule für Erwachsene (AME) führt einen Vorkurs, der
+1 Die Aargauische Maturitätsschule für Erwachsene (AME) führt einen Vorkurs, der
 auf die Aufnahmeprüfung in die Studiengänge der Pädagogischen Hochschule der
 Fachhochschule Nordwestschweiz (FHNW) vorbereitet. *
 § 2*
 Zulassungsvoraussetzungen und -entscheid *
-1
-Zum Vorkurs Pädagogik wird zugelassen, wer *
+1 Zum Vorkurs Pädagogik wird zugelassen, wer *
 a) * die formalen Zulassungsbedingungen zur Ergänzungsprüfung "Äquivalenznachweis Fachmaturität Pädagogik" gemäss den jeweils geltenden Richtlinien
 der Pädagogischen Hochschule FHNW erfüllt und
 b) * die Zulassungsprüfung der AME bestanden hat oder über ein eidgenössisches
 Berufs- beziehungsweise ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis verfügt.
-1bis
-Zum Vorkurs Pädagogik kompakt wird zugelassen, wer *
+1bis Zum Vorkurs Pädagogik kompakt wird zugelassen, wer *
 a)
 die formalen Zulassungsbedingungen zur Ergänzungsprüfung "Äquivalenznachweis Fachmaturität Pädagogik" gemäss den jeweils geltenden Richtlinien
 der Pädagogischen Hochschule FHNW erfüllt,
 b)
-über ein eidgenössisches Berufs- beziehungsweise ein gesamtschweizerisch
-anerkanntes Fachmaturitätszeugnis und
+über ein eidgenössisches Berufs- beziehungsweise ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis und
+c)
+ein vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkanntes Fremdsprachendiplom auf mindestens Niveau B2 in den Sprachen
+Französisch oder Englisch verfügt.
 1)
 2)
 
@@ -49,80 +48,58 @@ SAR 401.100
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
-2003 S. 144
 
 1
 
 453.163
-c)
+2 Die
 
-ein vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkanntes Fremdsprachendiplom auf mindestens Niveau B2 in den Sprachen
-Französisch oder Englisch verfügt.
-2
-Die Schulleitung der AME entscheidet über die Zulassung zum entsprechenden
+Schulleitung der AME entscheidet über die Zulassung zum entsprechenden
 Vorkurs und eröffnet den Entscheid. *
 § 2a * Zulassungsprüfung der AME
-1
-Die Zulassungsprüfung besteht aus je einer schriftlichen Prüfung im Fach Deutsch
+1 Die Zulassungsprüfung besteht aus je einer schriftlichen Prüfung im Fach Deutsch
 und im Fach Mathematik.
-2
-Die Zulassungsprüfung ist bestanden, wenn in den Fächern Deutsch und Mathematik je eine genügende Leistung erbracht wurde.
-3
-Im Falle des Nichtbestehens kann die Zulassungsprüfung einmal wiederholt werden.
+2 Die Zulassungsprüfung ist bestanden, wenn in den Fächern Deutsch und Mathematik
+je eine genügende Leistung erbracht wurde.
+3 Im Falle des Nichtbestehens kann die Zulassungsprüfung einmal wiederholt werden.
 § 2b * Verstösse gegen die Prüfungsordnung
-1
-Die Schulleitung der AME erklärt die ganze Zulassungsprüfung für ungültig, wenn
+1 Die Schulleitung der AME erklärt die ganze Zulassungsprüfung für ungültig, wenn
 unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen.
 Die Kandidatinnen und Kandidaten sind vor Beginn der Zulassungsprüfung von der
 Schulleitung darauf aufmerksam zu machen.
-2
-Die Zulassungsprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
+2 Die Zulassungsprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
 hat.
 § 3*
 Beginn und Dauer *
-1
-Der Vorkurs Pädagogik beginnt am zweiten Montag im August und dauert 27 Wochen (ohne Schulferien). *
-2
-Der Vorkurs Pädagogik kompakt beginnt am ersten Montag nach den Weihnachtsferien und dauert 12 Wochen (ohne Schulferien). *
+1 Der Vorkurs Pädagogik beginnt am zweiten Montag im August und dauert 27 Wochen (ohne Schulferien). *
+2 Der Vorkurs Pädagogik kompakt beginnt am ersten Montag nach den Weihnachtsferien und dauert 12 Wochen (ohne Schulferien). *
 § 4
 Ausbildungsform; Kursangebot
-1
-Die Ausbildung setzt sich im Vorkurs Pädagogik aus Direktunterricht und Selbststudium zusammen. Der Direktunterricht findet in der Regel an drei Wochentagen
+1 Die Ausbildung setzt sich im Vorkurs Pädagogik aus Direktunterricht und Selbststudium zusammen. Der Direktunterricht findet in der Regel an drei Wochentagen
 (zweimal unter der Woche und samstags) statt. *
-1bis
-Die Ausbildung setzt sich im Vorkurs Pädagogik kompakt aus Direktunterricht
+1bis Die Ausbildung setzt sich im Vorkurs Pädagogik kompakt aus Direktunterricht
 und begleitetem Selbststudium zusammen. Der Direktunterricht findet unter der Woche jeweils nachmittags und am frühen Abend sowie samstags statt. Das begleitete
 Selbststudium findet unter der Woche vormittags statt. *
-2
-Die einzelnen Fächer und Wochenlektionen des Vorkurses Pädagogik und diejenigen des Vorkurses Pädagogik kompakt sind in Anhang 2 beziehungsweise 3 festgelegt. *
+2 Die einzelnen Fächer und Wochenlektionen des Vorkurses Pädagogik und diejenigen des Vorkurses Pädagogik kompakt sind in Anhang 2 beziehungsweise 3 festgelegt. *
+§ 5*
+
 2
 
-453.163
-§ 5
-Kostentragung *
-1
-Die Studierenden haben für den gesamten Lehrgang ein Studiengeld von
-Fr. 1'000.– zu bezahlen. *
-1bis
-Bei einem Austritt während des Semesters werden Studiengeld und Schulgeld
-nicht zurückerstattet. *
-2
 …*
-3
-Die Kosten für die Unterrichtsmaterialien tragen die Studierenden. *
+
+453.163
 § 6*
 Ergänzendes Recht
-1
-Hinsichtlich der Ferien und des Disziplinarverfahrens sind die entsprechenden Bestimmungen der Verordnung über die Aargauische Maturitätsschule für Erwachsene
-(V AME) vom 9. September 1991 1) anwendbar. *
-§ 7
-Aufhebung bisherigen Rechts
-1
-Die Verordnung über die Zulassung zu den Vorkursen Pädagogik an der Aargauischen Maturitätsschule für Erwachsene vom 18. Februar 2003 2) wird aufgehoben.
+1 Hinsichtlich der Ferien und des Disziplinarverfahrens sind die entsprechenden Bestimmungen der Verordnung über die Aargauische Maturitätsschule für Erwachsene
+(V AME) vom 9. September 1991 3) anwendbar. *
+§ 7*
+
+…
+
 § 8
 Publikation und Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2003 in Kraft.
+1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August
+2003 in Kraft.
 
 Aarau, 21. Mai 2003
 
@@ -132,18 +109,16 @@ BEYELER
 Staatsschreiber
 PFIRTER
 
-1)
-2)
+3)
 
 SAR 453.111
-AGS 2003 S. 97
 
 3
 
 453.163
-
 Änderungstabelle - Nach Beschluss
 Beschluss
+21.05.2003
 05.07.2006
 05.07.2006
 05.07.2006
@@ -184,10 +159,13 @@ Beschluss
 04.05.2022
 17.05.2023
 17.05.2023
+13.03.2024
+13.03.2024
 
 4
 
 Inkrafttreten
+01.08.2003
 01.09.2006
 01.09.2006
 01.09.2006
@@ -228,8 +206,11 @@ Inkrafttreten
 01.08.2022
 01.08.2023
 01.08.2023
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 §1
 §2
 §3
@@ -270,8 +251,11 @@ Anhang 3
 § 5 Abs. 3
 Anhang 2
 Anhang 3
+§5
+§7
 
 Änderung
+Erstfassung
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -312,8 +296,11 @@ eingefügt
 geändert
 Inhalt geändert
 Inhalt geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
+2003 S. 144
 2006 S. 53
 2006 S. 53
 2006 S. 53
@@ -354,11 +341,13 @@ AGS Fundstelle
 2022/12-06
 2023/05-06
 2023/05-06
+2024/04-03
+2024/04-03
 
 453.163
-
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 Ingress
 §1
@@ -386,6 +375,7 @@ Ingress
 § 4 Abs. 2
 § 4 Abs. 2
 §5
+§5
 § 5 Abs. 1
 § 5 Abs. 1
 § 5 Abs. 1bis
@@ -394,6 +384,7 @@ Ingress
 § 5 Abs. 3
 §6
 § 6 Abs. 1
+§7
 Anhang 1
 Anhang 2
 Anhang 2
@@ -401,6 +392,7 @@ Anhang 3
 Anhang 3
 
 Beschluss
+21.05.2003
 19.05.2010
 03.05.2017
 05.07.2006
@@ -428,6 +420,7 @@ Beschluss
 15.05.2019
 05.05.2021
 03.05.2017
+13.03.2024
 21.01.2015
 03.05.2017
 04.05.2022
@@ -436,6 +429,7 @@ Beschluss
 04.05.2022
 05.07.2006
 15.05.2019
+13.03.2024
 15.05.2019
 15.05.2019
 17.05.2023
@@ -443,6 +437,7 @@ Beschluss
 17.05.2023
 
 Inkrafttreten
+01.08.2003
 01.08.2010
 01.08.2017
 01.09.2006
@@ -470,6 +465,7 @@ Inkrafttreten
 01.08.2019
 01.08.2021
 01.08.2017
+01.07.2024
 01.08.2015
 01.08.2017
 01.08.2022
@@ -478,6 +474,7 @@ Inkrafttreten
 01.08.2022
 01.09.2006
 01.02.2020
+01.07.2024
 01.08.2019
 01.08.2019
 01.08.2023
@@ -485,6 +482,7 @@ Inkrafttreten
 01.08.2023
 
 Änderung
+Erstfassung
 geändert
 geändert
 totalrevidiert
@@ -512,6 +510,7 @@ eingefügt
 geändert
 geändert
 Titel geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -520,6 +519,7 @@ aufgehoben
 geändert
 totalrevidiert
 geändert
+aufgehoben
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -527,6 +527,7 @@ eingefügt
 Inhalt geändert
 
 AGS Fundstelle
+2003 S. 144
 2010 S. 193
 2017/5-21
 2006 S. 53
@@ -554,6 +555,7 @@ AGS Fundstelle
 2019/3-14
 2021/07-08
 2017/5-21
+2024/04-03
 2015/2-03
 2017/5-21
 2022/12-06
@@ -562,6 +564,7 @@ AGS Fundstelle
 2022/12-06
 2006 S. 53
 2019/3-16
+2024/04-03
 2019/3-14
 2019/3-14
 2023/05-06
