@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Ordinanza del 25 maggio 2016 concernente il trasporto di merci da parte di imprese ferroviarie e di navigazione (Ordinanza sul trasporto di merci, OTM)"
 short: "OTM"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2016-329-20200701-it-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2016-329-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il trasporto di merci da parte <br>di imprese ferrovia
 
 (Ordinanza sul trasporto di merci, OTM)
 
-del 25 maggio 2016 (Stato 1° luglio 2020)
+del 25 maggio 2016 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -394,11 +394,11 @@ Il gestore dell’infrastruttura comunica al raccordato e motiva per scritto med
 
 <sup>1</sup> L’esercizio e la manutenzione dei binari di raccordo sottostanno alle disposizioni in materia di sicurezza previste dalla legislazione ferroviaria.
 
-<sup>2</sup> Per l’esercizio dei binari di raccordo non sono necessari né un’autorizzazione di sicurezza e né un certificato di sicurezza.
+<sup>2</sup> Per l’esercizio dei binari di raccordo non sono necessari né un’autorizzazione di sicurezza né un certificato di sicurezza né un sistema di gestione della sicurezza.[^12]
 
 ###### Art. 32 Autorizzazione d’esercizio
 
-<sup>1</sup> La domanda per il rilascio dell’autorizzazione d’esercizio deve essere presentata all’UFT al più tardi tre mesi prima della data prevista per la messa in esercizio del binario di raccordo. La documentazione da presentare è retta dall’articolo 8 dell’ordinanza del 23 novembre 1983[^12] sulle ferrovie (Oferr).
+<sup>1</sup> La domanda per il rilascio dell’autorizzazione d’esercizio deve essere presentata all’UFT al più tardi tre mesi prima della data prevista per la messa in esercizio del binario di raccordo. La documentazione da presentare è retta dall’articolo 8 dell’ordinanza del 23 novembre 1983[^13] sulle ferrovie (Oferr).
 
 <sup>2</sup> L’UFT può ritirare l’autorizzazione qualora non sia più garantito un esercizio sicuro del binario di raccordo, segnatamente a causa di una manutenzione lacunosa.
 
@@ -408,11 +408,11 @@ Il gestore dell’infrastruttura comunica al raccordato e motiva per scritto med
 
 <sup>1</sup> I raccordati emanano prescrizioni d’esercizio che garantiscano il funzionamento sicuro dell’esercizio ferroviario sia in caso di esercizio regolare sia in caso di perturbazione.
 
-<sup>2</sup> Nelle prescrizioni d’esercizio prescrivono in particolare l’utilizzo dei dispositivi di protezione individuale e le misure necessarie in caso di evento ai sensi degli articoli 15 e 16 dell’ordinanza del 17 dicembre 2014[^13] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.
+<sup>2</sup> Nelle prescrizioni d’esercizio prescrivono in particolare l’utilizzo dei dispositivi di protezione individuale e le misure necessarie in caso di evento ai sensi degli articoli 15 e 16 dell’ordinanza del 17 dicembre 2014[^14] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.
 
 <sup>3</sup> I raccordati che effettuano corse essi stessi emanano le prescrizioni d’esercizio necessarie a garantire un esercizio sicuro sul binario di raccordo.
 
-<sup>4</sup> I raccordati mettono a disposizione dell’UFT le loro prescrizioni d’esercizio tempestivamente, ma almeno tre mesi prima della data prevista per l’entrata in vigore, quale base per l’attività di vigilanza dell’UFT. Le prescrizioni d’esercizio che derogano alle prescrizioni sulla circolazione dei treni emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr[^14] devono essere sottoposte all’UFT per approvazione al più tardi tre mesi prima della data prevista per l’entrata in vigore.
+<sup>4</sup> I raccordati mettono a disposizione dell’UFT le loro prescrizioni d’esercizio tempestivamente, ma almeno tre mesi prima della data prevista per l’entrata in vigore, quale base per l’attività di vigilanza dell’UFT. Le prescrizioni d’esercizio che derogano alle prescrizioni sulla circolazione dei treni emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr[^15] devono essere sottoposte all’UFT per approvazione al più tardi tre mesi prima della data prevista per l’entrata in vigore.
 
 ###### Art. 34 Personale
 
@@ -422,11 +422,11 @@ Il gestore dell’infrastruttura comunica al raccordato e motiva per scritto med
 
 <sup>3</sup> Se la sicurezza dell’esercizio impone particolari esigenze, i raccordati verificano periodicamente le conoscenze del servizio e le condizioni di salute del loro personale.
 
-<sup>4</sup> Le persone che guidano veicoli motore delle ferrovie o che svolgono attività rilevanti per la sicurezza su binari di raccordo sottostanno alle disposizioni d’esecuzione emanate dal DATEC in virtù dell’ordinanza del 4 novembre 2009[^15] sulle attività rilevanti per la sicurezza nel settore ferroviario.
+<sup>4</sup> Le persone che guidano veicoli motore delle ferrovie o che svolgono attività rilevanti per la sicurezza su binari di raccordo sottostanno alle disposizioni d’esecuzione emanate dal DATEC in virtù dell’ordinanza del 4 novembre 2009[^16] sulle attività rilevanti per la sicurezza nel settore ferroviario.
 
 ###### Art. 35 Veicoli
 
-<sup>1</sup> I veicoli che circolano esclusivamente su binari di raccordo sottostanno alle disposizioni d’esecuzione emanate dal DATEC in virtù dell’articolo 81 Oferr[^16].
+<sup>1</sup> I veicoli che circolano esclusivamente su binari di raccordo sottostanno alle disposizioni d’esecuzione emanate dal DATEC in virtù dell’articolo 81 Oferr[^17].
 
 <sup>2</sup> Per tali veicoli non è necessaria un’autorizzazione d’esercizio.
 
@@ -451,7 +451,7 @@ In casi singoli può accordare deroghe alle prescrizioni tecniche e d’esercizi
 
 <sup>2</sup> Sono tenuti ad adattare le costruzioni, gli impianti e i veicoli esistenti alle nuove conoscenze, alle condizioni quadro o alle prescrizioni modificate, se la sicurezza lo esige.
 
-<sup>3</sup> Nel caso degli impianti elettrici, il raccordato è considerato titolare dell’esercizio ai sensi dell’articolo 46 Oferr[^17].
+<sup>3</sup> Nel caso degli impianti elettrici, il raccordato è considerato titolare dell’esercizio ai sensi dell’articolo 46 Oferr[^18].
 
 ###### Art. 38 Assicurazione di responsabilità civile
 
@@ -511,15 +511,15 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 4 novembre 2009[^18] sul promovimento del trasporto di merci per ferrovia;
-- 2. l’ordinanza del 26 febbraio 1992[^19] sui binari di raccordo;
-- 3. l’ordinanza del 4 novembre 2009[^20] sul trasporto di merci per ferrovia o idrovia.
+- 1. l’ordinanza del 4 novembre 2009[^19] sul promovimento del trasporto di merci per ferrovia;
+- 2. l’ordinanza del 26 febbraio 1992[^20] sui binari di raccordo;
+- 3. l’ordinanza del 4 novembre 2009[^21] sul trasporto di merci per ferrovia o idrovia.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^21]
+...[^22]
 
 [^1]: RS 742.41
 [^2]: RS 725.116.2
@@ -532,13 +532,14 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^9]: RS 152.3
 [^10]: RS 745.16
 [^11]: RS 742.142.1
-[^12]: RS 742.141.1
-[^13]: RS 742.161
-[^14]: RS 742.101
-[^15]: RS 742.141.2
-[^16]: RS 742.141.1
+[^12]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 183).
+[^13]: RS 742.141.1
+[^14]: RS 742.161
+[^15]: RS 742.101
+[^16]: RS 742.141.2
 [^17]: RS 742.141.1
-[^18]: [RU 2009 5953]
-[^19]: [RU 1992 573, 1994 10, 2000 741 art. 10 n. 3, 2009 6013]
-[^20]: [RU 2009 6025, 2012 6541 all. 3 n II 1]
-[^21]: Le mod. possono essere consultate alla RU 2016 1859.
+[^18]: RS 742.141.1
+[^19]: [RU 2009 5953]
+[^20]: [RU 1992 573, 1994 10, 2000 741 art. 10 n. 3, 2009 6013]
+[^21]: [RU 2009 6025, 2012 6541 all. 3 n II 1]
+[^22]: Le mod. possono essere consultate alla RU 2016 1859.

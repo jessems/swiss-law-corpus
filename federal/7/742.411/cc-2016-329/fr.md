@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Ordonnance du 25 mai 2016 sur le transport de marchandises par des entreprises de chemin de fer et de navigation (Ordonnance sur le transport de marchandises, OTM)"
 short: "OTM"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-329-20200701-fr-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-329-20240701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le transport de marchandises par <br>des entreprises de chemin
 
 (Ordonnance sur le transport de marchandises, OTM)
 
-du 25 mai 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 25 mai 2016 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -394,11 +394,11 @@ Le gestionnaire d’infrastructure communique au raccordé et motive par écrit,
 
 <sup>1</sup> L’exploitation et la maintenance des voies de raccordement sont régies par les dispositions de sécurité prévues par la législation ferroviaire.
 
-<sup>2</sup> L’exploitation des voies de raccordement ne requiert ni agrément de sécurité ni certificat de sécurité.
+<sup>2</sup> L’exploitation des voies de raccordement ne requiert ni agrément de sécurité, ni certificat de sécurité, ni système de gestion de la sécurité.[^12]
 
 ###### Art. 32 Autorisation d’exploiter
 
-<sup>1</sup> La demande d’octroi d’une autorisation d’exploiter doit être présentée à l’OFT au plus tard trois mois avant la mise en service prévue des voies de raccordement. Les documents à présenter sont régis par l’art. 8 de l’ordonnance du 23 novembre 1983 sur les chemins de fer (OCF)[^12].
+<sup>1</sup> La demande d’octroi d’une autorisation d’exploiter doit être présentée à l’OFT au plus tard trois mois avant la mise en service prévue des voies de raccordement. Les documents à présenter sont régis par l’art. 8 de l’ordonnance du 23 novembre 1983 sur les chemins de fer (OCF)[^13].
 
 <sup>2</sup> L’OFT peut retirer l’autorisation lorsqu’une exploitation sûre des voies de raccordement n’est plus garantie, en particulier du fait d’un entretien défectueux.
 
@@ -408,11 +408,11 @@ Le gestionnaire d’infrastructure communique au raccordé et motive par écrit,
 
 <sup>1</sup> Les raccordés édictent des prescriptions d’exploitation qui garantissent l’exécution fiable de l’exploitation ferroviaire aussi bien en conditions normales qu’en cas de perturbation.
 
-<sup>2</sup> Ils y prescrivent notamment le port de l’équipement personnel de protection ainsi que les mesures à prendre en cas d’événement conformément aux art. 15 et 16 de l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^13].
+<sup>2</sup> Ils y prescrivent notamment le port de l’équipement personnel de protection ainsi que les mesures à prendre en cas d’événement conformément aux art. 15 et 16 de l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^14].
 
 <sup>3</sup> Les raccordés qui exécutent eux-mêmes des courses édictent les prescriptions d’exploitation nécessaires à une exploitation sûre sur la voie de raccordement.
 
-<sup>4</sup> Les raccordés mettent leurs prescriptions d’exploitation suffisamment tôt, mais au plus tard trois mois avant la mise en vigueur prévue, à la disposition de l’OFT en vue de son activité de surveillance. Les prescriptions d’exploitation qui dérogent aux prescriptions de circulation des trains édictées par l’OFT en vertu de l’art. 17, al. 3, LCdF[^14] doivent être présentées à l’OFT pour approbation au plus tard trois mois avant la mise en vigueur prévue.
+<sup>4</sup> Les raccordés mettent leurs prescriptions d’exploitation suffisamment tôt, mais au plus tard trois mois avant la mise en vigueur prévue, à la disposition de l’OFT en vue de son activité de surveillance. Les prescriptions d’exploitation qui dérogent aux prescriptions de circulation des trains édictées par l’OFT en vertu de l’art. 17, al. 3, LCdF[^15] doivent être présentées à l’OFT pour approbation au plus tard trois mois avant la mise en vigueur prévue.
 
 ###### Art. 34 Personnel
 
@@ -422,11 +422,11 @@ Le gestionnaire d’infrastructure communique au raccordé et motive par écrit,
 
 <sup>3</sup> Si la sécurité de l’exploitation impose des exigences particulières, les raccordés vérifient périodiquement les connaissances du service et l’état de santé de leur personnel.
 
-<sup>4</sup> Les personnes qui conduisent des véhicules moteurs ou exercent des activités déterminantes pour la sécurité sur les voies de raccordement sont soumises aux dispositions d’exécution, édictées par le DETEC, de l’ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire[^15].
+<sup>4</sup> Les personnes qui conduisent des véhicules moteurs ou exercent des activités déterminantes pour la sécurité sur les voies de raccordement sont soumises aux dispositions d’exécution, édictées par le DETEC, de l’ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire[^16].
 
 ###### Art. 35 Véhicules
 
-<sup>1</sup> Les véhicules qui circulent uniquement sur des voies de raccordement sont soumis aux dispositions d’exécution édictées par le DETEC en vertu de l’art. 81 OCF[^16].
+<sup>1</sup> Les véhicules qui circulent uniquement sur des voies de raccordement sont soumis aux dispositions d’exécution édictées par le DETEC en vertu de l’art. 81 OCF[^17].
 
 <sup>2</sup> Ces véhicules ne sont pas soumis au régime de l’autorisation d’exploiter.
 
@@ -451,7 +451,7 @@ Il peut, dans des cas particuliers, autoriser des dérogations aux dispositions 
 
 <sup>2</sup> Ils adaptent les constructions, installations et véhicules existants en fonction des nouvelles connaissances, conditions-cadre ou prescriptions, dans la mesure où la sécurité l’exige.
 
-<sup>3</sup> En ce qui concerne les installations électriques, le raccordé est considéré comme l’exploitant conformément à l’art. 46 OCF[^17].
+<sup>3</sup> En ce qui concerne les installations électriques, le raccordé est considéré comme l’exploitant conformément à l’art. 46 OCF[^18].
 
 ###### Art. 38 Assurance responsabilité civile
 
@@ -511,15 +511,15 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 4 novembre 2009 sur la promotion du transport ferroviaire de marchandises[^18];
-- 2. l’ordonnance du 26 février 1992 sur les voies de raccordement[^19];
-- 3. l’ordonnance du 4 novembre 2009 sur le transport de marchandises[^20].
+- 1. l’ordonnance du 4 novembre 2009 sur la promotion du transport ferroviaire de marchandises[^19];
+- 2. l’ordonnance du 26 février 1992 sur les voies de raccordement[^20];
+- 3. l’ordonnance du 4 novembre 2009 sur le transport de marchandises[^21].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^21]
+…[^22]
 
 [^1]: RS 742.41
 [^2]: RS 725.116.2
@@ -532,13 +532,14 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^9]: RS 152.3
 [^10]: RS 745.16
 [^11]: RS 742.142.1
-[^12]: RS 742.141.1
-[^13]: RS 742.161
-[^14]: RS 742.101
-[^15]: RS 742.141.2
-[^16]: RS 742.141.1
+[^12]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 183).
+[^13]: RS 742.141.1
+[^14]: RS 742.161
+[^15]: RS 742.101
+[^16]: RS 742.141.2
 [^17]: RS 742.141.1
-[^18]: [RO 2009 5953]
-[^19]: [RO 1992 573, 1994 10 ch. I 4, 2000 741 art. 10 ch. 3, 2009 6013]
-[^20]: [RO 2009 6025, 2012 6541 annexe 3 ch. II 1]
-[^21]: Les mod. peuvent être consultées au RO 2016 1859.
+[^18]: RS 742.141.1
+[^19]: [RO 2009 5953]
+[^20]: [RO 1992 573, 1994 10 ch. I 4, 2000 741 art. 10 ch. 3, 2009 6013]
+[^21]: [RO 2009 6025, 2012 6541 annexe 3 ch. II 1]
+[^22]: Les mod. peuvent être consultées au RO 2016 1859.
