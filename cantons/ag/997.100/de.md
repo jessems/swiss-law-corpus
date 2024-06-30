@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "997.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "2016-02-15"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.100/versions/2167/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.100/versions/3476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1115"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt
 
-Vom 07.05.1980 (Stand 15.02.2016)
+Vom 07.05.1980 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -155,9 +155,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt ergänzende Vorschriften, namentlich über die Berechnungsgrundlagen, die Ermässigung, den Bezug, die Fälligkeit, die Verrechnung und Rückerstattung sowie die Verwirkung.
 
-###### § 18 Hafengebühren
-
-<sup>1</sup> Die Gebühren für den Betrieb von Hafen- und Umschlagsanlagen setzt der Regierungsrat fest. Bemessungsgrundlage ist das Gewicht der Umschlagsgüter. Der Ansatz pro Tonne darf Fr. 10.– nicht übersteigen.
+###### § 18 \* …
 
 ###### § 19 Inkraftsetzung und Vollzug
 
@@ -174,13 +172,7 @@ beschliesst:
 - e) das Dekret über die Schiffahrt für die Rheinstrecke von Rheinfelden bis zur zürcherischen Kantonsgrenze vom 31. Oktober 1972[^8],
 - f) das Dekret über das Wasserskifahren unterhalb Rheinfelden vom 23. November 1977[^9].
 
-###### § 21 Übergangsrecht
-
-<sup>1</sup> Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes immatrikulierten Schiffe werden die Steuern erstmals nach Ablauf der nach altem Recht erteilten Betriebsbewilligungen erhoben. Nach altem Recht bezahlte Gebühren werden nicht zurückerstattet.
-
-<sup>2</sup> Allen im Zeitpunkt des Inkrafttretens dieses Gesetzes auf dem Hallwilersee immatrikulierten Schiffen wird die Zulassungsbewilligung gemäss § 5 erteilt.
-
-<sup>3</sup> Die zur Immatrikulation auf dem Hallwilersee angemeldeten Schiffe werden am Tage nach dem Inkrafttreten dieses Gesetzes gemäss § 5 zugelassen. Reicht das Kontingent für die Berücksichtigungen aller Anmeldungen nicht aus, so entscheidet das Los. Das Los bestimmt auch die Reihenfolge der Eintragung der nicht berücksichtigten Halter in die Warteliste.
+###### § 21 \* …
 
 Aarau, den 7. Mai 1980
 
@@ -207,6 +199,8 @@ Bd. 10 S. 314
 | 18.08.2015 | 15.02.2016 | § 1 Abs. 2 | geändert | 2015/6-12 |
 | 18.08.2015 | 15.02.2016 | § 6 | Titel geändert | 2015/6-12 |
 | 18.08.2015 | 15.02.2016 | § 6 Abs. 1 | geändert | 2015/6-12 |
+| 19.09.2023 | 01.07.2024 | § 18 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 21 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -217,6 +211,8 @@ Bd. 10 S. 314
 | § 1 Abs. 2 | 18.08.2015 | 15.02.2016 | geändert | 2015/6-12 |
 | § 6 | 18.08.2015 | 15.02.2016 | Titel geändert | 2015/6-12 |
 | § 6 Abs. 1 | 18.08.2015 | 15.02.2016 | geändert | 2015/6-12 |
+| § 18 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 21 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 
 [^1]: SR 747.201
 [^2]: SAR 764.100
