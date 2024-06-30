@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)"
 short: "EpG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230901-de-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20240701-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bekämpfung übertragbarer Krankheiten <br>des Mensche
 
 (Epidemiengesetz, EpG)
 
-vom 28. September 2012 (Stand am 1. September 2023)
+vom 28. September 2012 (Stand am 1. Juli 2024)
 
 *Die Bundesversammlung der Schweizerischen Eidgenossenschaft,*
 
@@ -160,7 +160,7 @@ Das BAG betreibt in Zusammenarbeit mit weiteren Bundesstellen und den zuständig
 
 <sup>3</sup> Der Bundesrat kann die Pflicht vorsehen, Verhütungs- und Bekämpfungsmassnahmen sowie deren Wirkung zu melden und Proben und Untersuchungsergebnisse an die von den zuständigen Behörden bestimmten Laboratorien zu senden.
 
-- [tab] <sup>4</sup> Die zuständigen kantonalen Behörden melden dem BAG Beobachtungen, die auf eine Gefahr für die öffentliche Gesundheit hinweisen.
+<sup>4</sup> Die zuständigen kantonalen Behörden melden dem BAG Beobachtungen, die auf eine Gefahr für die öffentliche Gesundheit hinweisen.
 
 <sup>5</sup> Wer ein Schiff oder ein Luftfahrzeug führt, meldet dem Betreiber von Hafenanlagen beziehungsweise dem Flughafenhalter Beobachtungen, die auf eine Gefahr für die öffentliche Gesundheit hinweisen.
 
@@ -647,36 +647,7 @@ Das Informationssystem dient:
 
 <sup>9</sup> Das Recht, Auskünfte über die Daten im Informationssystem zu erhalten, und das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 25 und 41 des Datenschutzgesetzes vom 25. September 2020[^8] (DSG).[^9] Begehren um Auskunft über Personendaten und um Berichtigung sind an das BAG zur richten.
 
-###### Art. 60a[^10] Proximity- und Presence-Tracing-System für das Coronavirus Sars‑CoV‑2
-
-<sup>1</sup>
-
-Das BAG betreibt die folgenden Systeme zur Benachrichtigung von Personen, die potenziell dem Coronavirus Sars-CoV-2 ausgesetzt waren:
-
-- a. ein System, das Annäherungen zwischen Mobiltelefonen von Personen, die am System teilnehmen, aufzeichnet (Proximity-Tracing-System);
-- b. ein System, das Besucherinnen und Besucher von Veranstaltungen und Einrichtungen dazu verwenden können, ihre Anwesenheit ohne Angabe von Personendaten zu erfassen (Presence-Tracing-System).
-
-<sup>2</sup> Die Systeme und die bearbeiteten Daten dürfen ausschliesslich zur Benachrichtigung von Personen, die potenziell dem Coronavirus Sars-CoV-2 ausgesetzt waren, und zur Erstellung diesbezüglicher Statistiken verwendet werden. Sie dürfen insbesondere nicht zur Anordnung und Durchsetzung von Massnahmen nach den Artikeln 33–38 durch kantonale Behörden oder zur polizeilichen, strafrechtlichen oder nachrichtendienstlichen Verwertung verwendet werden.
-
-<sup>3</sup> Die Teilnahme an den Systemen ist für alle Personen freiwillig. Behörden, Unternehmen und Einzelpersonen dürfen keine Person aufgrund ihrer Teilnahme oder Nichtteilnahme bevorzugen oder benachteiligen; abweichende Vereinbarungen sind unwirksam.
-
-<sup>4</sup> Eine Person, die von einem der Systeme darüber benachrichtigt wurde, dass sie potenziell dem Coronavirus Sars-CoV-2 ausgesetzt war, kann gegen Nachweis der Benachrichtigung kostenlos Tests auf Infektion mit dem Coronavirus durchführen lassen.
-
-<sup>5</sup>
-
-Die Systeme sind nach folgenden Grundsätzen ausgestaltet:
-
-- a. Bei der Datenbearbeitung werden alle angemessenen technischen und organisatorischen Massnahmen getroffen, um zu verhindern, dass die teilnehmenden Personen bestimmbar sind.
-- b. Die Daten werden so weit wie möglich auf dezentralen Komponenten, die von den teilnehmenden Personen auf ihren Mobiltelefonen installiert werden, bearbeitet. Insbesondere dürfen Daten, die auf dem Mobiltelefon einer teilnehmenden Person über andere Personen erfasst werden, ausschliesslich auf diesem Mobiltelefon bearbeitet und gespeichert werden.
-- c. Durch das Proximity-Tracing-System werden nur Daten beschafft oder bearbeitet, die zur Bestimmung der Distanz und der Zeit der Annäherungen und zur Ausgabe der Benachrichtigungen erforderlich sind; es werden insbesondere keine Standortdaten erfasst.
-- d. Die Daten werden vernichtet, sobald sie für die Benachrichtigung nicht mehr erforderlich sind.
-- e. Der Quellcode und die technischen Spezifikationen aller Komponenten der Systeme sind öffentlich; die maschinenlesbaren Programme müssen nachweislich aus diesem Quellcode erstellt worden sein.
-
-<sup>6</sup> Die Bundesgesetzgebung über den Datenschutz ist anwendbar.
-
-<sup>7</sup> Der Bundesrat regelt die Einzelheiten der Organisation und des Betriebs der Systeme sowie der Bearbeitung der Daten.
-
-<sup>8</sup> Er sieht die Einstellung der Systeme vor, namentlich die Deaktivierung oder Deinstallation aller auf den Mobiltelefonen installierten Komponenten, sobald die Systeme zur Bewältigung der durch das Coronavirus Sars-CoV-2 verursachten Epidemie nicht mehr erforderlich sind oder sich als ungenügend wirksam erweisen.
+###### Art. 60a[^10]
 
 ###### Art. 61 Statistische Angaben
 
@@ -706,17 +677,12 @@ Insbesondere dürfen folgende Daten bekannt gegeben werden:
 
 In Abweichung von Absatz 1 können die Personendaten nur ins Ausland bekannt gegeben werden, wenn:[^13]
 
-- a.[^14] ...
+- a.[^14] …
 - b. die betroffene Person im Einzelfall eingewilligt hat;
 - c. die Bekanntgabe im Einzelfall für die Wahrung der öffentlichen Gesundheit unerlässlich ist; oder
 - d.[^15] die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen, und es nicht möglich ist, innerhalb einer angemessenen Frist die Einwilligung der betroffenen Person einzuholen.
 
-###### Art. 62a[^16] Verbindung des Proximity- und des Presence-Tracing-Systems mit ausländischen Systemen
-
-Das Proximity- und das Presence-Tracing-System nach Artikel 60*a* können mit entsprechenden ausländischen Systemen verbunden werden, wenn ein angemessener Schutz der Persönlichkeit im betreffenden Staat gewährleistet wird, durch:
-
-- a. die Gesetzgebung; oder
-- b. hinreichende Garantien, insbesondere durch Vertrag.
+###### Art. 62a[^16]
 
 # 8. Kapitel: Entschädigung
 
@@ -872,7 +838,7 @@ Der Bundesrat kann völkerrechtliche Vereinbarungen abschliessen über:
 - c. die sofortige Benachrichtigung, wenn die Gefahr droht, dass übertragbare Krankheiten die Landesgrenze überschreiten;
 - d. die Harmonisierung der Massnahmen zur Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten;
 - e. den Leichentransport über die Landesgrenze hinweg;
-- f.[^21] die Verbindung des Proximity‑ und des Presence‑Tracing-Systems nach Artikel 60*a* mit entsprechenden ausländischen Systemen.
+- f.[^21] …
 
 <sup>2</sup> Die zuständigen Bundesstellen arbeiten mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen zusammen.
 
@@ -916,7 +882,7 @@ Mit Busse wird bestraft, wer vorsätzlich:
 - k. die Vorschriften über die Ein- oder Ausreise verletzt (Art. 41);
 - l. Mitwirkungspflichten verletzt (Art. 43, 47 Abs. 2 und 48 Abs. 2);
 - m. die Vorschriften über den Transport sowie die Ein-, Aus- und Durchfuhr von Waren verletzt (Art. 45);
-- n.[^24] eine von ihr oder ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person verweigert, weil diese nicht am Proximity‑ oder am Presence-Tracing-System teilnimmt (Art. 60*a* Abs. 3).
+- n.[^24] …
 
 <sup>2</sup> Wer fahrlässig handelt, wird für Übertretungen nach Absatz 1 mit Busse bis zu 5000 Franken bestraft.
 
@@ -963,7 +929,7 @@ Inkrafttreten: 1. Januar 2016[^30]
 [^4]: SR 0.818.103
 [^5]: Fassung gemäss Anhang Ziff. 34 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
 [^6]: SR 0.818.103
-[^7]: SR 531
+[^7]: [AS 1983 931; 1992 288 Anhang Ziff. 24; 1995 1018, 1794; 1996 3371 Anhang 2 Ziff. 1; 2001 1439; 2006 2197 Anhang Ziff. 48; 2010 1881 Anhang 1 Ziff. II 18; 2012 3655 Ziff. I 15. AS 2017 3097 Anhang 2 Ziff. I]. Siehe heute: das Landesversorgungsgesetz vom 17. Juni 2016 (SR 531).
 [^8]: SR 235.1
 [^9]: Fassung gemäss Anhang 1 Ziff. II 75 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
