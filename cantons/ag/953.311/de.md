@@ -3,257 +3,135 @@ jurisdiction: "AG"
 number: "953.311"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Konsumkredit"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/2932/de"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/953.311/versions/3521/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/931"
-format: "pdf"
+format: "lexwork"
 ---
 
 953.311
 
-Vollziehungsverordnung zum Bundesgesetz über den
-Konsumkredit (VV KKG)
-Vom 19. November 2003 (Stand 1. Juli 2011)
+Vollziehungsverordnung zum Bundesgesetz über den Konsumkredit
+
+(VV KKG)
+
+Vom 19.11.2003 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 39 des Bundesgesetzes über den Konsumkredit (KKG) vom
-23. März 2001 1), § 91 Abs. 2bis lit. a der Kantonsverfassung sowie § 2 des Dekrets
-über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 2),
+
+gestützt auf Art. 39 des Bundesgesetzes über den Konsumkredit (KKG) vom 23. März 2001[^1] sowie § 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung, \*
+
 beschliesst:
-§ 1
-Gegenstand
-1
-Diese Verordnung regelt das Verfahren zur Bewilligungserteilung für die Kreditgewährung und Kreditvermittlung gemäss der Bundesgesetzgebung über den Konsumkredit.
-§ 2
-Zuständigkeit
-Der Vollzug obliegt dem Amt für Wirtschaft und Arbeit (AWA).
-2
-Dieses kann zur Mitwirkung weitere staatliche Organe beiziehen.
-1
 
-§ 3
-Anerkennung von Bewilligungen
-1
-Bei einer Sitzverlegung in den Kanton Aargau wird die vom früheren Sitzkanton
-erteilte Bewilligung bis zu deren Ablauf anerkannt.
-§ 4
-Gesuche
-Die Gesuche sind mit den erforderlichen Beilagen dem AWA einzureichen.
-2
-Ein Gesuch um Erneuerung der Bewilligung ist dem AWA mindestens drei Monate vor Ablauf der gültigen Bewilligung einzureichen.
-1
+###### § 1 Gegenstand
 
-1)
-2)
+<sup>1</sup> Diese Verordnung regelt das Verfahren zur Bewilligungserteilung für die Kreditgewährung und Kreditvermittlung gemäss der Bundesgesetzgebung über den Konsumkredit.
 
-SR 221.214.1
-SAR 661.110
+###### § 2 Zuständigkeit
 
-* Änderungstabellen am Schluss des Erlasses
-AGS 2003 S. 365
+<sup>1</sup> Der Vollzug obliegt dem Amt für Wirtschaft und Arbeit (AWA).
 
-1
+<sup>2</sup> Dieses kann zur Mitwirkung weitere staatliche Organe beiziehen.
 
-953.311
-§ 5
-Einzureichende Unterlagen
-1
-Einem Gesuch um eine Bewilligung für die Gewährung oder Vermittlung von
-Konsumkrediten sind beizulegen: *
-a)
-Auszug aus dem Strafregister;
-b)
-Auszug aus dem Betreibungsregister. Bei Domizilwechsel auch die Auszüge
-früherer Standorte;
-c)
-für juristische Personen ein Auszug aus dem Handelsregister;
-d)
-für natürliche Personen die Kopie eines rechtsgültigen Personenausweises
-inkl. Fotografie;
-e) * …
-f) * Belege über die Erfüllung der fachlichen Voraussetzungen nach Art. 6 der
-Verordnung zum Konsumkreditgesetz (VKKG) vom 6. November 2002 1);
-g) * der Nachweis, dass für die Dauer der Bewilligung eine ausreichende Berufshaftpflichtversicherung oder eine gleichgestellte Sicherheit gemäss Art. 7
-VKKG vorhanden ist.
-1bis
-Einem Gesuch um eine Bewilligung für die Gewährung von Konsumkrediten
-sind zudem Auszüge beizulegen, die den Stand des Eigenkapitals der juristischen
-Person beziehungsweise das Nettovermögen der natürlichen Person belegen. *
-2
-…*
-3
-…*
-4
-…*
-§ 6
-Gebühren
-Das AWA erhebt für die Behandlung von Gesuchen um eine Bewilligung gemäss
-§ 4 und für die Abnahme einer Prüfung gemäss § 5 Abs. 3 eine aufwandgemässe
-Gebühr von mindestens Fr. 500.–. Pro Stunde Aufwand werden Fr. 120.– berechnet.
-2
-Besondere Aufwendungen und Auslagen werden in Rechnung gestellt.
-1
+###### § 3 Anerkennung von Bewilligungen
 
-§ 7
-Kostenvorschuss
-Bei Gesuchseinreichung ist ein Kostenvorschuss von Fr. 500.– zu leisten. Der Kostenvorschuss wird an die definitive Gebühr angerechnet.
+<sup>1</sup> Bei einer Sitzverlegung in den Kanton Aargau wird die vom früheren Sitzkanton erteilte Bewilligung bis zu deren Ablauf anerkannt.
 
-1
+###### § 4 Gesuche
 
-§ 8
-Folgen der Nichtbezahlung
-Nichtbezahlung der ausstehenden Bewilligungsgebühr zieht den Entzug der Bewilligung nach sich.
-1
+<sup>1</sup> Die Gesuche sind mit den erforderlichen Beilagen dem AWA einzureichen.
 
-§ 9*
-Verfahren und Rechtsschutz
-1
-Für die Verfahren und den Rechtsschutz gelten die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege.
-1)
+<sup>2</sup> Ein Gesuch um Erneuerung der Bewilligung ist dem AWA mindestens drei Monate vor Ablauf der gültigen Bewilligung einzureichen.
 
-2
+###### § 5 Einzureichende Unterlagen
 
-SR 221.214.11
+<sup>1</sup> Einem Gesuch um eine Bewilligung für die Gewährung oder Vermittlung von Konsumkrediten sind beizulegen: \*
 
-953.311
-§ 10
-Information
-1
-Bewilligungen werden in eine öffentlich zugängliche Liste aufgenommen und der
-Informationsstelle gemäss Art. 23 KKG gemeldet.
-§ 11
-Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 2004 in Kraft.
+- a) Auszug aus dem Strafregister;
+- b) Auszug aus dem Betreibungsregister. Bei Domizilwechsel auch die Auszüge früherer Standorte;
+- c) für juristische Personen ein Auszug aus dem Handelsregister;
+- d) für natürliche Personen die Kopie eines rechtsgültigen Personenausweises inkl. Fotografie;
+- e) \* …
+- f) \* Belege über die Erfüllung der fachlichen Voraussetzungen nach Art. 6 der Verordnung zum Konsumkreditgesetz (VKKG) vom 6. November 2002[^2];
+- g) \* der Nachweis, dass für die Dauer der Bewilligung eine ausreichende Berufshaftpflichtversicherung oder eine gleichgestellte Sicherheit gemäss Art. 7 VKKG vorhanden ist.
 
-1
+<sup>1<sup>bis</sup></sup> Einem Gesuch um eine Bewilligung für die Gewährung von Konsumkrediten sind zudem Auszüge beizulegen, die den Stand des Eigenkapitals der juristischen Person beziehungsweise das Nettovermögen der natürlichen Person belegen. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+###### § 6 \* …
+
+###### § 7 \* …
+
+###### § 8 Folgen der Nichtbezahlung
+
+<sup>1</sup> Nichtbezahlung der ausstehenden Bewilligungsgebühr zieht den Entzug der Bewilligung nach sich.
+
+###### § 9 \* Verfahren und Rechtsschutz
+
+<sup>1</sup> Für die Verfahren und den Rechtsschutz gelten die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege.
+
+###### § 10 Information
+
+<sup>1</sup> Bewilligungen werden in eine öffentlich zugängliche Liste aufgenommen und der Informationsstelle gemäss Art. 23 KKG gemeldet.
+
+###### § 11 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2004 in Kraft.
 
 Aarau, 19. November 2003
 
 Regierungsrat Aargau
+
 Landammann
-BEYELER
+
+Beyeler
+
 Staatsschreiber
-PFIRTER
 
-3
+Pfirter
 
-953.311
+2003 S. 365
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-22.03.2006
-22.03.2006
-22.03.2006
-22.03.2006
-22.03.2006
-22.03.2006
-21.05.2008
-11.05.2011
-11.05.2011
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 19.11.2003 | 01.01.2004 | Erlass | Erstfassung | 2003 S. 365 |
+| 22.03.2006 | 01.05.2006 | § 5 Abs. 1 | geändert | 2006 S. 25 |
+| 22.03.2006 | 01.05.2006 | § 5 Abs. 1, lit. f) | geändert | 2006 S. 25 |
+| 22.03.2006 | 01.05.2006 | § 5 Abs. 1, lit. g) | geändert | 2006 S. 25 |
+| 22.03.2006 | 01.05.2006 | § 5 Abs. 2 | aufgehoben | 2006 S. 25 |
+| 22.03.2006 | 01.05.2006 | § 5 Abs. 3 | aufgehoben | 2006 S. 25 |
+| 22.03.2006 | 01.05.2006 | § 5 Abs. 4 | aufgehoben | 2006 S. 25 |
+| 21.05.2008 | 01.01.2009 | § 9 | totalrevidiert | 2008 S. 474 |
+| 11.05.2011 | 01.07.2011 | § 5 Abs. 1, lit. e) | aufgehoben | 2011/3-34 |
+| 11.05.2011 | 01.07.2011 | § 5 Abs. 1<sup>bis</sup> | eingefügt | 2011/3-34 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 6 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 7 | aufgehoben | 2024/04-03 |
 
-Inkrafttreten
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.05.2006
-01.01.2009
-01.07.2011
-01.07.2011
+# Änderungstabelle - Nach Paragraph
 
-Element
-§ 5 Abs. 1
-§ 5 Abs. 1, lit. f)
-§ 5 Abs. 1, lit. g)
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§9
-§ 5 Abs. 1, lit. e)
-§ 5 Abs. 1bis
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.11.2003 | 01.01.2004 | Erstfassung | 2003 S. 365 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 5 Abs. 1 | 22.03.2006 | 01.05.2006 | geändert | 2006 S. 25 |
+| § 5 Abs. 1, lit. e) | 11.05.2011 | 01.07.2011 | aufgehoben | 2011/3-34 |
+| § 5 Abs. 1, lit. f) | 22.03.2006 | 01.05.2006 | geändert | 2006 S. 25 |
+| § 5 Abs. 1, lit. g) | 22.03.2006 | 01.05.2006 | geändert | 2006 S. 25 |
+| § 5 Abs. 1<sup>bis</sup> | 11.05.2011 | 01.07.2011 | eingefügt | 2011/3-34 |
+| § 5 Abs. 2 | 22.03.2006 | 01.05.2006 | aufgehoben | 2006 S. 25 |
+| § 5 Abs. 3 | 22.03.2006 | 01.05.2006 | aufgehoben | 2006 S. 25 |
+| § 5 Abs. 4 | 22.03.2006 | 01.05.2006 | aufgehoben | 2006 S. 25 |
+| § 6 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 7 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 9 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 474 |
 
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-eingefügt
-
-AGS Fundstelle
-AGS 2006 S. 25
-AGS 2006 S. 25
-AGS 2006 S. 25
-AGS 2006 S. 25
-AGS 2006 S. 25
-AGS 2006 S. 25
-AGS 2008 S. 474
-AGS 2011/3-34
-AGS 2011/3-34
-
-953.311
-
-Änderungstabelle - Nach Paragraph
-Element
-§ 5 Abs. 1
-§ 5 Abs. 1, lit. e)
-§ 5 Abs. 1, lit. f)
-§ 5 Abs. 1, lit. g)
-§ 5 Abs. 1bis
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§9
-
-Beschluss
-22.03.2006
-11.05.2011
-22.03.2006
-22.03.2006
-11.05.2011
-22.03.2006
-22.03.2006
-22.03.2006
-21.05.2008
-
-Inkrafttreten
-01.05.2006
-01.07.2011
-01.05.2006
-01.05.2006
-01.07.2011
-01.05.2006
-01.05.2006
-01.05.2006
-01.01.2009
-
-Änderung
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-
-AGS Fundstelle
-AGS 2006 S. 25
-AGS 2011/3-34
-AGS 2006 S. 25
-AGS 2006 S. 25
-AGS 2011/3-34
-AGS 2006 S. 25
-AGS 2006 S. 25
-AGS 2006 S. 25
-AGS 2008 S. 474
-
-5
+[^1]: SR 221.214.1
+[^2]: SR 221.214.11
