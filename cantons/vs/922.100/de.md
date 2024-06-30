@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/3221/show_as_json"
+version: "2024-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/3476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Jagdgesetz
 
 (ReKJSG)
 
-vom 16.06.2021 (Stand 01.07.2023)
+vom 16.06.2021 (Stand 01.07.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -25,7 +25,7 @@ eingesehen den Artikel 53 Absatz 2 des Jagdgesetzes vom 30. Januar 1991 (KJSG);
 
 auf Antrag des für die Jagd zuständigen Departements,
 
-beschliesst:[^1]
+verordnet:[^1]
 
 # 1 Ausbildung und Prüfung von Jungjägerkandidaten \*
 
@@ -350,13 +350,15 @@ beschliesst:[^1]
 
 <sup>5<sup>bis</sup></sup> Während der 24 Stunden des erlaubten Jagdtages ist das Mitführen und Verwenden von optischen Geräten wie Nachtsichtgeräten und Wärmebildkameras, elektronischen Tonwiedergabegeräten zum Anlocken von Tieren, Elektroschockgeräten, künstlichen Lichtquellen, Spiegeln oder anderen blendenden Gegenstände sowie Infrarotsystemen, Laservisieren oder Nachtsichtzielgeräten und Kombinationen von Geräten mit ähnlichen Funktionen sowie unbemannten zivilen Luftfahrzeugen, insbesondere Drohnen, sowohl für den Jäger als auch für Begleitpersonen verboten. \*
 
-<sup>6</sup> Das Erstellen und Benutzen von Hochsitzen zu Jagdzwecken ist verboten.
+<sup>6</sup> Das Erstellen und/oder Benutzen von Hochsitzen zu Jagdzwecken ist verboten. \*
 
 <sup>7</sup> Während der Jagdausübung ist die Verwendung von Wildtierkameras (Fotofallen) verboten.
 
-<sup>8</sup> Das Erstellen und Benutzen von festen Ansitzposten zu Jagdzwecken ist verboten. Unter Vorbehalt gegenteiliger Bestimmungen, ist die Benutzung eines Jagdpostens im Innern eines Gebäudes und/oder das Schiessen aus dem Innern eines Gebäudes verboten. Der Jäger darf zur Errichtung eines vorübergehenden Postens nur das vor Ort vorhandene natürliche Material verwenden (ohne Einsatz von Nägeln und Schrauben). Eine Blache darf nur als Abdeckung zum Schutz vor Witterungseinflüssen verwendet werden. Die Errichtung eines solchen Postens gibt keinerlei Anrecht auf dessen exklusive Nutzung. Dagegen ist der Jäger, der diesen erstellt hat, zum Rückbau des Postens nach Abschluss der Jagd verpflichtet. Vorbehalten bleiben im Übrigen die baupolizeilichen Vorschriften. \*
+<sup>8</sup> Unter Vorbehalt gegeteiliger Bestimmungen, ist das Erstellen und/oder Benutzen von festen Ansitzposten zu Jagdzwecken verboten. Der Jäger darf zur Errichtung eines vorübergehenden Postens nur das vor Ort vorhandene natürliche Material verwenden (ohne Einsatz von Nägeln und Schrauben). Eine Blache darf nur als Abdeckung zum Schutz vor Witterungseinflüssen verwendet werden. Die Errichtung eines solchen Postens gibt keinerlei Anrecht auf dessen exklusive Nutzung. Dagegen ist der Jäger, der diesen erstellt hat, zum Rückbau des Postens nach Abschluss der Jagd verpflichtet. Vorbehalten bleiben im Übrigen die baupolizeilichen Vorschriften. \*
 
 <sup>9</sup> Das Mitführen und vorübergehende Aufstellen von Biwakzelten im freien Jagdgebiet ist gestattet. Vorbehalten bleiben andere diesbezügliche gesetzliche Bestimmungen (Forst, Raumplanung, Gemeindereglemente, usw.).
+
+<sup>10</sup> Unter Vorbehalt gegenteiliger Bestimmungen ist das Posten beziehen im Innern eines Gebäudes und/oder das Schiessen aus dem Innern eines Gebäudes verboten. \*
 
 ###### Art. 33 Für die Ausübung der Jagd zugelassene Hunde \*
 
@@ -448,7 +450,7 @@ beschliesst:[^1]
 
 ###### Art. 43 Geschütztes Wild
 
-<sup>1</sup> Unter Vorbehalt ergänzender Bestimmungen im periodischen Beschluss oder Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gäms- und Rehgeissen, melke Bachen, Gämskitze, das Murmeltierkätzchen, mit Ohrmarken markiertes Steinwild sowie sämtliches Wild, das einen Halsbandsender oder ein funktionell gleichartiges Gerät trägt. \*
+<sup>1</sup> Unter Vorbehalt ergänzender Bestimmungen im periodischen Beschluss oder Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gäms- und Rehgeissen, melke Bachen, Gämskitze, mit Ohrmarken markiertes Steinwild sowie sämtliches Wild, das einen Halsbandsender oder ein funktionell gleichartiges Gerät trägt. \*
 
 ###### Art. 44 Fehlabschuss von geschütztem oder nicht erlaubtem Wild
 
@@ -505,7 +507,7 @@ beschliesst:[^1]
 
 ###### Art. 46 Meldepflichtiges Wild
 
-<sup>1</sup> Alle Rothirsche, Rehe, Wildschweine und Gämsen müssen gemäss den im Beschluss oder Nachtrag enthaltenen Bestimmungen vorgezeigt werden.
+<sup>1</sup> Alle Rothirsche, Rehe, Wildschweine und Gämsen müssen gemäss den im periodischen Beschluss oder Nachtrag enthaltenen Bestimmungen vorgezeigt werden. \*
 
 <sup>2</sup> Im Rahmen der Tierseuchenprävention muss alles kranke oder tot aufgefundene Wild dem zuständigen Wildhüter gemeldet werden.
 
@@ -546,6 +548,8 @@ beschliesst:[^1]
 <sup>3</sup> Das Kontrollbüchlein gilt als Bestandteil des Patentes. Sein Verlust verpflichtet den Jäger, unverzüglich jegliche Jagd abzubrechen und bei der DJFW gegen eine Gebühr ein Duplikat zu besorgen. Das neue Kontrollbüchlein muss nachgeführt werden.
 
 <sup>4</sup> Nach Abschluss der Jagd ist das betreffende Kontrollbüchlein vom Jäger unterschrieben innert 10 Tagen der DJFW abzugeben. Nach erfolgloser Mahnung spricht die Verwaltungsbehörde eine Busse aus.
+
+<sup>5</sup> Diese Bestimmungen gelten nicht für das elektronische Kontrollbüchlein. Falls ein Jäger ein Wildtier erlegt hat, ist er verpflichtet, sobald er sich beim Tier befindet, vor dem Aufbrechen und vor dem Abtransport alle verlangten Angaben in sein elektronisches Kontrollbüchlein einzutragen. \*
 
 ###### Art. 50 Streunende Katzen
 
@@ -607,7 +611,7 @@ beschliesst:[^1]
 
 ###### Art. 57 Sonderbewilligung
 
-<sup>1</sup> Der Staatsrat setzt in einem Beschluss die Tarife einer Sonderbewilligung für die Regulierung von Stein- und Gämswild fest. Die Verwaltungskosten und Entscheidgebühren sind in dem vom Staatsrat festgelegten Tarif über die jeweilige Regalgebühr, die für die Wildart gilt, bereits enthalten. Für den im Wallis wohnhaften Antragsteller gilt ein vom Staatsrat festgesetzter ermässigter Tarif.
+<sup>1</sup> Der Staatsrat setzt in einem Entscheid die Tarife einer Sonderbewilligung für die Regulierung von Steinwild fest. Die Verwaltungskosten und Entscheidgebühren sind in dem vom Staatsrat festgelegten Tarif über die jeweilige Regalgebühr, die für die Wildart gilt, bereits enthalten. Für den im Wallis wohnhaften Antragsteller gilt ein vom Staatsrat festgesetzter ermässigter Tarif. \*
 
 <sup>2</sup> Die DJFW ist berechtigt, den Abschusspreis des erlegten Tieres zu senken, wenn dieses Missbildungen oder andere Mängel aufweist.
 
@@ -691,6 +695,14 @@ beschliesst:[^1]
 
 <sup>2</sup> Die Übergangsfrist für das Verwenden von Schrotpatronen mit einem Durchmesser von mehr als 4,5 Millimetern wird um ein Jahr verlängert. Das Verbot dieser Munition tritt mit der Jagderöffnung 2024-2025 in Kraft.
 
+# T3 Übergangsbestimmung der Änderung vom 19. Juni 2024 \*
+
+###### Art. T3-1 \* Anpassungen der Bestimmungen und Übergangsbestimmungen
+
+<sup>1</sup> Während einer Übergangsfrist von 4 Jahren ab Inkrafttreten dieses Ausführungsreglements muss der Jäger mindestens alle 2 Jahre einen Treffsicherheitsnachweis über die Befähigung zum effizienten Umgang mit seiner Waffe vorlegen, die den Anforderungen der DJFW gemäss der Richtlinie über periodische Schiessübungen entspricht. Für das Jahr 2024 muss der Jäger, der 2023 keinen Treffsicherheitsnachweis vorgelegt hat, für die Erteilung eines Patentes zwingend einen Treffsicherheitsnachweis vorlegen. Ab dem Jahr 2025 muss der Jäger jährlich einen Treffsicherheitsnachweis vorlegen, welcher vom entsprechenden Kalenderjahr datiert ist.
+
+<sup>2</sup> Die Übergangsfrist für die Validierung der Mindestanforderungen an die von der DJFW anerkannten Fähigkeiten von Hunden gemäß den Bestimmungen von Artikel 33 dieser Verordnung wird um zwei Jahre verlängert. Die Umsetzung dieser Bestimmung tritt mit der Jagderöffnung 2026-2027 in Kraft.
+
 CSW RO/AGS 2021-075
 
 # Änderungstabelle - Nach Beschluss
@@ -755,6 +767,15 @@ CSW RO/AGS 2021-075
 | 14.06.2023 | 01.07.2023 | Art. 44 Abs. 3, a), 3<sup>bis</sup>. | eingefügt | RO/AGS 2023-073 |
 | 14.06.2023 | 01.07.2023 | Titel T2 | eingefügt | RO/AGS 2023-073 |
 | 14.06.2023 | 01.07.2023 | Art. T2-1 | eingefügt | RO/AGS 2023-073 |
+| 19.06.2024 | 01.07.2024 | Art. 32 Abs. 6 | geändert | RO/AGS 2024-070 |
+| 19.06.2024 | 01.07.2024 | Art. 32 Abs. 8 | geändert | RO/AGS 2024-070 |
+| 19.06.2024 | 01.07.2024 | Art. 32 Abs. 10 | eingefügt | RO/AGS 2024-070 |
+| 19.06.2024 | 01.07.2024 | Art. 43 Abs. 1 | geändert | RO/AGS 2024-070 |
+| 19.06.2024 | 01.07.2024 | Art. 46 Abs. 1 | geändert | RO/AGS 2024-070 |
+| 19.06.2024 | 01.07.2024 | Art. 49 Abs. 5 | eingefügt | RO/AGS 2024-070 |
+| 19.06.2024 | 01.07.2024 | Art. 57 Abs. 1 | geändert | RO/AGS 2024-070 |
+| 19.06.2024 | 01.07.2024 | Titel T3 | eingefügt | RO/AGS 2024-070 |
+| 19.06.2024 | 01.07.2024 | Art. T3-1 | eingefügt | RO/AGS 2024-070 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -796,12 +817,16 @@ CSW RO/AGS 2021-075
 | Art. 30 Abs. 1, a) | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 32 Abs. 5 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 32 Abs. 5<sup>bis</sup> | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
+| Art. 32 Abs. 6 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
 | Art. 32 Abs. 8 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
+| Art. 32 Abs. 8 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
+| Art. 32 Abs. 10 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
 | Art. 33 | 14.06.2023 | 01.07.2023 | Titel geändert | RO/AGS 2023-073 |
 | Art. 33 Abs. 3 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
 | Art. 34 Abs. 1, b) | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 34 Abs. 1, c) | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 43 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
+| Art. 43 Abs. 1 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
 | Art. 44 Abs. 3 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, a), 3<sup>bis</sup>. | 14.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-073 |
 | Art. 44 Abs. 3, a), 6<sup>bis</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
@@ -813,10 +838,15 @@ CSW RO/AGS 2021-075
 | Art. 44 Abs. 3, c), 2<sup>bis</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, c), 2<sup>ter</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. 44 Abs. 3, c), 2<sup>quater</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
+| Art. 46 Abs. 1 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
+| Art. 49 Abs. 5 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
+| Art. 57 Abs. 1 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
 | Art. 64 Abs. 2 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
 | Titel T1 | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Art. T1-1 | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
 | Titel T2 | 14.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-073 |
 | Art. T2-1 | 14.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-073 |
+| Titel T3 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
+| Art. T3-1 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
 
 [^1]: In diesem Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
