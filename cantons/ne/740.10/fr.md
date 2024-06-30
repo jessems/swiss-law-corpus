@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.10"
 title: "Règlement d’exécution de la loi cantonale sur l’énergie"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/231073/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/245594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11290"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’exécution de la loi cantonale sur l’énergie (RELCEn)
 
 État au
-1er juin 2023
+1er juillet 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’énergie (LEne), du 30 septembre 20161), et son
@@ -52,11 +52,10 @@ dispositions relatives à l’exemplarité des véhicules de l’État et des co
 (art. 6, LCEn).
 2
 
+Le service cantonal de l’aménagement du territoire est chargé de l’application
+des dispositions relatives aux bonus sur l’utilisation du sol (art. 31 LCEn).
 3
 
-Le service cantonal de l'aménagement du territoire est chargé de l'application
-des dispositions relatives aux bonus sur l’utilisation du sol (art. 31, LCEn) et aux
-pré-équipements pour bornes de recharge (art. 43, LCEn).
 c. communes
 
 Art. 3 1Sur proposition du département, le Conseil d'État peut déléguer aux
@@ -72,7 +71,8 @@ FO 2021 No 11
 1) RS 730.0
 2) RS 730.01
 3) RSN 740.1
-4) Teneur selon A du 14 décembre 2022 (FO 2022 N° 50) avec effet au 1er janvier 2023
+4) Teneur selon A du 14 décembre 2022 (FO 2022 N° 50) avec effet au 1er janvier 2023 et A du
+25 mars 2024 (FO 2024 N° 13) avec effet au 1er juillet 2024
 
 1
 
@@ -621,16 +621,37 @@ ceux chauffés par une énergie fossile sont autorisés par le service pour auta
 que la justification d'une isolation thermique suffisante définie selon la norme
 SIA 380/1 respecte les valeurs-cibles.
 
-Pré-équipement
-pour bornes de
-recharge
+Infrastructures de
+recharge pour
+véhicules
+électriques
 
-Art. 34 1Les bâtiments à construire doivent pré-équiper au moins 80% de leurs
-places de parc prescrites selon la législation sur les constructions afin de
-permettre la mise en place ultérieure de bornes de recharge électrique.
-Le pré-équipement est conçu et réalisé de manière à ce que l’équipement
-ultérieur réponde aux dispositions du cahier technique SIA 2060.
+Art. 345) 1Les exigences relatives aux niveaux d’équipement pour les véhicules
+électriques dans les bâtiments à construire sont régies par le cahier technique
+SIA 2060.
 2
+
+Les bâtiments à construire doivent équiper toutes leurs places de
+stationnement prescrites selon la législation sur les constructions au moins selon
+le niveau d’équipement B.
+Dans les bâtiments à construire affectés à l’habitation avec trois logements ou
+plus, au moins 40% des places de stationnement prescrites selon la législation
+sur les constructions doivent être équipées selon le niveau d’équipement D,
+mais au minimum une place de stationnement.
+3
+
+5)
+
+Teneur selon A du 25 mars 2024 (FO 2024 N° 13) avec effet au 1er juillet 2024
+
+9
+
+740.10
+Dans les bâtiments à construire d’autres affectations, au moins 20% des places
+de stationnement prescrites selon la législation sur les constructions doivent être
+équipées selon le niveau d’équipement D, mais au minimum une place de
+stationnement et au maximum trente places de stationnement.
+4
 
 CHAPITRE 6
 Installations techniques
@@ -639,10 +660,6 @@ et exploitation
 
 Art. 35 1Le dimensionnement des installations doit correspondre à l'état de la
 technique.
-
-9
-
-740.10
 2
 
 Lors du remplacement d'installations, tout nouvel équipement devra être
@@ -666,7 +683,7 @@ Production de
 chaleur
 
 Art. 36 1Les exigences requises en matière de pertes par effluents gazeux sont
-fixées par les dispositions de la législation sur la protection de l'air (OPair5)).
+fixées par les dispositions de la législation sur la protection de l'air (OPair6)).
 2
 
 Les chaudières installées dans des bâtiments à construire et alimentées par
@@ -699,6 +716,14 @@ bâtiment, dont plus de 50% de la surface de référence énergétique est dédi
 l’habitation, celui-ci doit être équipé de manière à ce que :
 a) la part d’énergie renouvelable représente plus de 20% des besoins
 thermiques, et
+
+6)
+
+10
+
+RS 814.318.142.1
+
+740.10
 b) dans les cas où cela est techniquement possible et n’engendre pas de
 surcoût, les besoins thermiques soient couverts uniquement par des énergies
 renouvelables.
@@ -715,14 +740,6 @@ combinée avec une des variantes suivantes :
 a) la présence de 2 mesures réalisées dans les règles de l’art répondant en tout
 point aux exigences des solutions standards correspondantes de l’annexe 8,
 respectivement d’une solution standard de l’annexe 9, ou
-
-5)
-
-10
-
-RS 814.318.142.1
-
-740.10
 b) l’atteinte après remplacement de la classe C du CECB® pour la performance
 énergétique globale du bâtiment, ou
 c) l’atteinte après remplacement de la classe D du CECB® pour la performance
@@ -759,7 +776,7 @@ l’installation de
 production de
 chaleur
 
-Art. 37a6) 1Lors du remplacement de l’installation de production de chaleur d’un
+Art. 37a7) 1Lors du remplacement de l’installation de production de chaleur d’un
 bâtiment soumis aux exigences de l’article 37, le service peut accorder une
 dérogation aux propriétaires dans les cas suivants :
 a) le bâtiment sera raccordé à un réseau de chauffage à distance existant dont
@@ -770,6 +787,14 @@ maximal de cinq ans ou ;
 b) le bâtiment sera raccordé à un nouveau réseau de chaleur à distance ou à
 une extension qui respecte la valeur de l’annexe 7 dans un délai maximal de
 cinq ans.
+
+7)
+
+Introduit par A du 10 mai 2023 (FO 2023 N° 19) avec effet au 1 er juin 2023
+
+11
+
+740.10
 Dans les cas prévus à l’alinéa 1, les projets de développement, de construction
 ou d’extension d’un réseau de chauffage à distance devront être annoncés
 préalablement au service par le fournisseur de chaleur.
@@ -792,13 +817,7 @@ et les pièces justificatives à fournir.
 Chauffage des
 résidences
 secondaires
-6)
 
-Introduit par A du 10 mai 2023 (FO 2023 N° 19) avec effet au 1 er juin 2023
-
-11
-
-740.10
 Art. 38 1Dans les habitations individuelles à construire qui seront occupées de
 manière intermittente, au moins deux niveaux de température ambiante doivent
 pouvoir être réglés à distance.
@@ -852,6 +871,9 @@ conformément aux exigences fixées à l’annexe 10. Ceci s'applique à la
 robinetterie, aux pompes et :
 2
 
+12
+
+740.10
 a) aux conduites de distribution de chaleur dans des locaux non chauffés et à
 l’extérieur ;
 b) à tous les éléments du système de distribution d’eau chaude sanitaire
@@ -866,16 +888,13 @@ permet.
 
 On peut admettre une moindre épaisseur de l’isolation thermique dans les cas
 où cela se justifie, comme en cas d’intersection ou de traversées de murs et de
-4
-
-12
-
-740.10
 dalles, ou lorsque les températures de départ n’excèdent pas 30°C, ainsi que
 pour la robinetterie, les pompes, etc. Les épaisseurs indiquées sont valables
 pour des températures d’exploitation allant jusqu’à 90°C. En cas de
 températures d’exploitation plus élevées, l’isolation thermique sera augmentée
 proportionnellement.
+4
+
 5
 
 Les conduites enterrées doivent être isolées de façon à ce que les valeurs Uc
@@ -924,6 +943,9 @@ Les installations simples d'air repris des locaux chauffés doivent être équip
 
 a) d'un dispositif d'amenée d'air neuf contrôlé ainsi que d'un récupérateur de
 chaleur ou ;
+13
+
+740.10
 b) d'un dispositif de valorisation de la chaleur de l'air repris, et ce pour autant
 que le volume d'air extrait représente plus de 1000 m3/h et que le temps
 d'exploitation soit supérieur à 500 h/a.
@@ -939,9 +961,6 @@ les appareils et ne pas dépasser la vitesse ci-dessous dans le tronçon
 caractérisé par la perte de pression la plus élevée :
 4
 
-13
-
-740.10
 jusqu’à
 
 1’000 m3/h : 3 m/s
@@ -1004,6 +1023,10 @@ planification et l’exploitation d’une éventuelle déshumidification.
 
 Le montage, le remplacement ou la modification d'installations de
 rafraîchissement, d’humidification et de déshumidification doivent être annoncés
+
+14
+
+740.10
 au service suffisamment tôt, afin que la conformité puisse être vérifiée avant le
 début des travaux.
 3
@@ -1021,10 +1044,6 @@ l’imposent.
 L’électricité produite par une installation photovoltaïque est pondérée d’un
 facteur 2.
 5
-
-14
-
-740.10
 
 Chauffage
 de plein air
@@ -1077,6 +1096,10 @@ des chauffages
 Art. 46 1Il est interdit de remplacer un chauffage électrique à résistance
 alimentant un système de distribution de chaleur par eau par un chauffage
 électrique fixe à résistance.
+
+15
+
+740.10
 Les propriétaires de bâtiments chauffés à l’électricité doivent remplacer leur
 installation au plus tard le 1er janvier 2030.
 2
@@ -1097,9 +1120,6 @@ concernant la puissance spécifique pL, calculée à partir des valeurs limites,
 cibles de la norme SIA 387/4, sont respectées.
 2
 
-15
-
-740.10
 Caractéristique de
 l’éclairage public
 
@@ -1155,9 +1175,13 @@ d'occupation ou plus.
 Les bâtiments à construire alimentés par une centrale de chauffe alimentant un
 groupe de bâtiments doivent être équipés des appareils requis pour
 l'établissement d’un décompte individuel des frais de chauffage par bâtiment.
+16
+
+740.10
 Obligation
 Art. 53 1Lorsque le système de chauffage et/ou de production d'eau chaude
-d’équipement pour sanitaire est entièrement remplacé dans un bâtiment existant disposant d’une
+d’équipement pour
+sanitaire est entièrement remplacé dans un bâtiment existant disposant d’une
 les rénovations
 centrale de chauffage pour cinq unités d’occupation ou plus, il faut équiper le
 d’envergure
@@ -1171,15 +1195,12 @@ appareils requis pour l’établissement du décompte individuel des frais de
 chauffage par bâtiment doivent être installés lorsque plus de 75% de l'enveloppe
 d’un ou de plusieurs bâtiments est rénovée.
 Isolation thermique Art. 54 Dans le cas de surfaces chauffantes, l'élément de construction
-en cas de surface
-séparant le système d'émission de chaleur de l'unité d'occupation adjacente doit
+en cas de surface séparant le système d'émission de chaleur de l'unité d'occupation adjacente doit
 chauffante
 
-16
-
-740.10
 présenter un coefficient de transmission thermique (valeur U) inférieur ou égal
 à 0,7 W/m2K.
+
 Décompte
 
 Art. 55 1Dans les bâtiments ou groupes de bâtiments soumis à l'obligation
@@ -1231,6 +1252,9 @@ Art. 58 1Les propriétaires doivent avoir déterminé les performances
 été délivré avant le 1er janvier 1990 :
 a) les bâtiments dont la surface de référence énergétique totale dépasse les
 1’000 m2 ;
+17
+
+740.10
 b) les bâtiments d'habitation où il existe au moins cinq utilisateurs d'une
 installation de chauffage central.
 L’établissement d’un CECB® ou d’un Display® n’est obligatoire au sens de
@@ -1245,10 +1269,8 @@ propriétaire une liste de recommandations visant à ce que le bâtiment soit
 assaini de manière à gagner au moins une classe d'efficacité.
 Communication
 
-17
-
-740.10
 Art. 60 Pour les bâtiments fréquentés par du public soumis à l'article 58 cidessus, le CECB® ou Display® doit être affiché de manière visible pour le public.
+
 Frais
 
 Art. 61 Les frais de détermination des performances énergétiques des
@@ -1300,6 +1322,10 @@ Les bâtiments à construire ou ceux considérés comme tels, propriétés des
 communes, des syndicats intercommunaux ou des établissements, dont les
 travaux grèvent le budget de l’État doivent satisfaire aux exigences de l’alinéa
 précédent. Si ce n'est pas le cas, ils ne peuvent plus prétendre à aucune
+
+18
+
+740.10
 subvention de l'État, mais devront tout de même satisfaire aux exigences de
 l’alinéa suivant.
 3
@@ -1315,9 +1341,6 @@ Les exceptions font l’objet d’une décision du département.
 
 4
 
-18
-
-740.10
 Assainissement de Art. 66 1L’assainissment des bâtiments et installations propriétés du canton
 bâtiments
 doit satisfaire au standard MINERGIE®.
@@ -1353,13 +1376,10 @@ satisfaire aux exigences des articles 37 et 63 ci-dessus.
 
 CHAPITRE 10
 Exemplarité de la mobilité
-Objectif d’émission Art. 68
+Objectif d’émission Art. 68 1La valeur moyenne des émissions de CO2 des véhicules de moins de
 des véhicules
-
-1
-
-La valeur moyenne des émissions de CO2 des véhicules de moins de
 3,5 tonnes achetés durant l’année par l’État ayant pour but de transporter du
+
 matériel et des personnes respecte la valeur cible des prescriptions de la
 Confédération sur les émissions de CO2 des voitures de tourisme neuves.
 Pour les communes le respect de l’exigence de l’alinéa 1 ne s’applique qu’aux
@@ -1378,6 +1398,10 @@ Art. 69 1Au moins un tiers des places de stationnement des bâtiments,
 propriétés de l’État et des établissements de droit public du 3ème cercle,
 fréquentés par du public (annexe 12, let. a à g), doivent d’ici au 1er mai 2026 être
 équipées de bornes de recharge électrique.
+
+19
+
+740.10
 Cette exigence s’applique aussi lorsque le bâtiment est loué à un tiers, à
 condition qu’il soit fréquenté par du public. Dans ce cas, le délai est fixé au 1 er
 janvier 2030.
@@ -1394,9 +1418,6 @@ Est considéré comme spa au sens de l’alinéa 1, tout bassin d’une contenan
 de moins de 8 m3.
 2
 
-19
-
-740.10
 Est considérée comme piscine au sens de l’alinéa 1, tout bassin d’une
 contenance de 8 m3 et plus.
 3
@@ -1450,10 +1471,13 @@ analyse de la consommation énergétique (ACE) du site et qu'il prenne des
 mesures raisonnables visant à optimiser cette consommation.
 Sur demande du service, les entreprises d’approvisionnement en énergie et les
 gestionnaires de réseau de distribution d’électricité opérant sur le territoire
-cantonal sont tenues de fournir la liste de leurs clients qui sont gros
-consommateurs.
 2
 
+20
+
+740.10
+cantonal sont tenues de fournir la liste de leurs clients qui sont gros
+consommateurs.
 3
 
 Les mesures que les gros consommateurs sont amenés à prendre en fonction
@@ -1468,10 +1492,6 @@ cumulativement :
 a) par un spécialiste externe à l’entreprise du gros consommateur, issu d’un
 bureau d’ingénieurs actif dans le domaine de l’énergie et indépendant de
 l’entreprise;
-
-20
-
-740.10
 b) en se conformant à l’édition en vigueur du « Guide pour l’analyse de la
 consommation énergétique » édité par l’EnDK;
 c) en utilisant les outils informatiques mis à disposition par l’EnDK.
@@ -1511,6 +1531,9 @@ l) rafraîchissement, humidification et déshumidification (art. 43 RELCEn) ;
 m) part d’énergie renouvelable pour la production de froid (art. 59 LCEn) ;
 n) chauffage de plein air, à l'exclusion des espaces fumeurs ouverts au public
 (art. 44 RELCEn) ;
+21
+
+740.10
 o) énergie électrique dans les grands bâtiments (art. 47 RELCEn) ;
 p) spas et piscines chauffés (art. 70 à 74 RELCEn).
 4
@@ -1526,10 +1549,6 @@ Art. 77 1Lorsqu’il apparaît, dans le cadre d’une demande de permis de
 construire pour un bâtiment neuf, que l’occupant du site concerné deviendra un
 futur gros consommateur, le requérant peut être mis au bénéfice de l’article 76
 ci-dessus pour autant :
-
-21
-
-740.10
 a) qu’il s’engage à réaliser une convention d’objectifs et
 b) que les installations projetées soient validées par le modérateur de l’agence
 en charge de l’établissement de la convention d’objectifs.
@@ -1581,8 +1600,12 @@ Le consommateur final décide librement des mesures qu’il souhaite mettre en
 
 Méthode
 
+22
+
 Art. 81 1L’analyse d’une exploitation implique le contrôle des valeurs de
 consigne et d’utilisation des installations de chauffage, de ventilation, de
+
+740.10
 climatisation, de réfrigération, des installations sanitaires, ainsi que des
 systèmes électriques et des dispositifs d'automation.
 Le rapport d’analyse et celui d’une éventuelle exécution de l’optimisation de
@@ -1599,12 +1622,9 @@ La méthode utilisée par le spécialiste externe doit être validée par le ser
 Continuité de la
 démarche
 
-22
-
 Art. 82 Une mise à jour de l’analyse de l’exploitation doit être réalisée tous les
 5 ans.
 
-740.10
 Conservation et
 présentation
 
@@ -1671,6 +1691,9 @@ dossier
 
 Art. 87 1Le service examine si les exigences et les performances visant à
 garantir une utilisation économe et efficace de l'énergie sont respectées.
+23
+
+740.10
 2
 
 Si tel est le cas, le service émet un préavis positif ou une décision positive.
@@ -1691,10 +1714,6 @@ conformité
 Art. 89 1Le service peut en tout temps effectuer des contrôles, afin de vérifier
 la conformité des constructions et des installations auxquelles s'applique le
 présent règlement.
-
-23
-
-740.10
 2
 
 Si des manquements ou des défauts sont constatés, le service ordonne que
@@ -1756,8 +1775,12 @@ Fonds cantonal de l'énergie
 Délégation de
 compétence
 
+24
+
 Art. 94 La compétence du Conseil d'État de décider de l'utilisation du fonds
 cantonal de l'énergie est déléguée :
+
+740.10
 a) au service pour les dépenses inférieures à 100’000 francs;
 b) au département pour les dépenses supérieures.
 
@@ -1766,15 +1789,8 @@ Dispositions finales
 Abrogation
 
 Art. 95 Le règlement d'exécution de la loi cantonale sur l'énergie (RELCEn),
-du 19 novembre 20027), est abrogé.
+du 19 novembre 20028), est abrogé.
 
-7)
-
-24
-
-FO 2002 N° 88
-
-740.10
 Dispositions
 transitoires
 
@@ -1809,6 +1825,10 @@ Le présent règlement entre en vigueur le 1er mai 2021.
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
 de la législation neuchâteloise.
+
+8)
+
+FO 2002 N° 88
 
 25
 
@@ -2354,8 +2374,6 @@ Annexe 11
 Valeurs UC maximales pour des conduites enterrées
 DN
 
-36
-
 20
 3
 /4"
@@ -2394,11 +2412,6 @@ DN
 200
 8"
 
-Conduites rigides [W/m.K]
-0,14 0,17 0,18
-
-0,21
-
 0,22
 
 0,25
@@ -2416,9 +2429,7 @@ Conduites rigides [W/m.K]
 0,37
 
 Conduites souples et tubes jumelés [W/m.K]
-0,16 0,18 0,18 0,24 0,27 0,27
-
-0,28
+0,16 0,18 0,18 0,24 0,27 0,27 0,28
 
 0,31
 
@@ -2429,6 +2440,11 @@ Conduites souples et tubes jumelés [W/m.K]
 0,38
 
 0,40
+
+Conduites rigides [W/m.K]
+0,14 0,17 0,18 0,21
+
+36
 
 740.10
 Annexe 12
