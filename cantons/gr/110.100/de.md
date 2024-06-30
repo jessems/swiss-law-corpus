@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232449/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Verfassung des Kantons Graubünden
-Vom 14. September 2003 (Stand 1. Oktober 2023)
+Vom 14. September 2003 (Stand 1. Juli 2024)
 
 Wir, das Volk des Kantons Graubünden,
 im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
@@ -248,12 +248,13 @@ Der Grosse Rat kann Volksabstimmungen über Grundsatzfragen beschliessen.
 5
 
 110.100
+2
+
 Er kann zu einer Vorlage, die dem obligatorischen oder dem fakultativen Referendum untersteht, eine Variante vorschlagen.
 3
 Findet die Volksabstimmung statt, so ist neben der Hauptvorlage auch die Variante
 den Stimmberechtigten zu unterbreiten. Findet keine Volksabstimmung statt, so fällt
 die Variante dahin.
-2
 
 3.4. POLITISCHE PARTEIEN
 Art. 20
@@ -446,6 +447,7 @@ Zusammensetzung
 Die Regierung besteht aus fünf Mitgliedern.
 2
 Sie fasst und vertritt ihre Beschlüsse als Kollegialbehörde.
+
 9
 
 110.100
@@ -576,11 +578,13 @@ untersagt. Das Gesetz kann Ausnahmen vorsehen.
 Art. 51a *
 Finanzen, Mitwirkung im Grossen Rat und Rechtsetzung
 1
-Das Kantons- und das Verwaltungsgericht unterbreiten dem Grossen Rat den Entwurf für ihr Budget sowie die Rechnung und den Jahresbericht zur Genehmigung.
+Das Obergericht unterbreitet dem Grossen Rat den Entwurf für das Budget sowie
+die Rechnung und den Geschäftsbericht zur Genehmigung. *
 2
-Die Präsidentinnen und Präsidenten nehmen an den Sitzungen des Grossen Rates
-zum Budget, zur Rechnung und zu den Jahresberichten der Gerichte teil. Sie haben
-beratende Stimme und können Anträge stellen.
+Die Präsidentin oder der Präsident des Obergerichts nimmt an den Sitzungen des
+Grossen Rates zum Budget, zur Rechnung und zum Geschäftsbericht sowie zu den
+vom Obergericht angeregten Rechtsetzungsvorhaben teil. Sie oder er hat beratende
+Stimme und kann Anträge stellen. *
 3
 Soweit nicht die Form des Gesetzes vorgeschrieben ist, können die Gerichte auf
 dem Gebiet der Justizverwaltung Verordnungen erlassen, wenn sie durch Gesetz
@@ -687,6 +691,7 @@ Art. 63
 Zusammenschluss
 1
 Der Zusammenschluss von Gemeinden wird durch Gesetz geregelt.
+
 14
 
 110.100
@@ -777,6 +782,7 @@ Art. 72 *
 
 5.2.3. Organisation und Aufsicht
 Art. 73 *
+
 16
 
 …
@@ -785,7 +791,7 @@ Art. 73 *
 Art. 74
 Aufsicht
 1
-Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Regio nen aus. Davon ausgenommen ist die Justizaufsicht. *
+Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Regionen aus. Davon ausgenommen ist die Justizaufsicht. *
 2
 Im Bereich von Aufgaben, die den Regionen von den Gemeinden übertragen worden sind, beschränkt sich die Aufsicht auf die Rechtskontrolle, soweit nicht durch
 Gesetz etwas anderes bestimmt wird. *
@@ -798,7 +804,7 @@ Grundsätze
 Kanton und Gemeinden fördern das Wohlergehen und die soziale Sicherheit der
 Bevölkerung, der Familie und der einzelnen Person.
 2
-Sie setzen sich für Chancengleichheit für alle ein, insbesondere für die Gleichstel lung von Frau und Mann.
+Sie setzen sich für Chancengleichheit für alle ein, insbesondere für die Gleichstellung von Frau und Mann.
 3
 Sie unterstützen die private Initiative mit günstigen Rahmenbedingungen.
 4
@@ -1076,7 +1082,7 @@ In-Kraft-Treten
 1
 Diese Verfassung tritt auf den 1. Januar 2004 in Kraft.
 2
-Auf diesen Zeitpunkt wird die Verfassung für den Kanton Graubünden vom 2. Oktober 18921) aufgehoben.
+Auf diesen Zeitpunkt wird die Verfassung für den Kanton Graubünden vom 2. Oktober 18922) aufgehoben.
 3
 Änderungen der Kantonsverfassung vom 2. Oktober 1892, die zwischen der Beschlussfassung im Grossen Rat über die Verfassung und deren In-Kraft-Treten erfolgen, werden vom Grossen Rat in die neue Kantonsverfassung eingefügt. Der entsprechende Beschluss untersteht nicht dem Referendum.
 Art. 103
@@ -1088,7 +1094,7 @@ zulässigen Verfahren beschlossen worden sind, bleiben in Kraft.
 Die Änderung dieser Erlasse richtet sich nach dieser Verfassung.
 3
 Bis zum In-Kraft-Treten entsprechender gesetzlicher Bestimmungen gelten folgende Bestimmungen der Verfassung für den Kanton Graubünden vom 2. Oktober 1892
-weiter:2)
+weiter:3)
 1.
 Art. 27 Abs. 1 und 2
 2.
@@ -1097,11 +1103,11 @@ Art. 39 Abs. 4
 Art. 40 Abs. 5 Satz 2 und 3 sowie Abs. 6
 4
 Bis längstens 31. Dezember 2008 gilt Artikel 38 Absatz 2 der Verfassung für den
-Kanton Graubünden vom 2. Oktober 1892 weiter:3)
-1)
+Kanton Graubünden vom 2. Oktober 1892 weiter:4)
 2)
-
 3)
+
+4)
 
 aRB 1 und Änderungen gemäss Register zur AGS
 Die Wortlaute werden vorliegend nicht wiedergegeben, sondern finden sich in
@@ -1115,7 +1121,7 @@ AGS 2003 S. 4003.
 Art. 104
 Anpassung der Gesetzgebung
 1
-Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes Recht zu än dern, so hat dies ohne Verzug zu geschehen.
+Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes Recht zu ändern, so hat dies ohne Verzug zu geschehen.
 2
 Die Regierung unterbreitet dem Grossen Rat innert drei Jahren ab In-Kraft-Treten
 dieser Verfassung Vorschläge für die erforderliche Anpassung der Gesetzgebung.
@@ -1171,7 +1177,7 @@ Art. 108
 Kreise, Bezirke, Regionalverbände
 1
 Kreise, welche von Gemeinden delegierte Aufgaben wahrnehmen, bestehen bis
-zwei Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen als Körper schaften des kantonalen öffentlichen Rechts weiter. Die Amtsdauer der Präsidentinnen und Präsidenten sowie deren Stellvertreterinnen und Stellvertreter der übrigen
+zwei Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen als Körperschaften des kantonalen öffentlichen Rechts weiter. Die Amtsdauer der Präsidentinnen und Präsidenten sowie deren Stellvertreterinnen und Stellvertreter der übrigen
 Kreise verlängert sich bis zum Aufhebungszeitpunkt. *
 2
 Bis Ende 2016 bilden die Bezirke Gerichtssprengel für die Zivil- und Strafgerichtsbarkeit. Deren Rechtsstellung richtet sich nach dem Gesetz. *
@@ -1243,6 +1249,8 @@ Beschluss
 13.06.2021
 27.11.2022
 27.11.2022
+27.11.2022
+27.11.2022
 
 26
 
@@ -1300,6 +1308,8 @@ Inkrafttreten
 01.11.2016
 01.10.2021
 01.10.2023
+01.07.2024
+01.07.2024
 01.04.2023
 
 Element
@@ -1356,6 +1366,8 @@ Art. 108 Abs. 4
 Art. 83a
 Art. 27 Abs. 2
 Art. 36 Abs. 1, 3.
+Art. 51a Abs. 1
+Art. 51a Abs. 2
 Art. 51a Abs. 3
 
 Änderung
@@ -1413,6 +1425,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 2015-001
@@ -1457,6 +1471,8 @@ AGS Fundstelle
 2021-031
 2023-007
 2023-007
+2023-007
+2023-007
 
 110.100
 
@@ -1479,6 +1495,8 @@ Art. 35 Abs. 1
 Art. 36 Abs. 1, 3.
 Art. 50 Abs. 3
 Art. 51a
+Art. 51a Abs. 1
+Art. 51a Abs. 2
 Art. 51a Abs. 3
 Art. 54 Abs. 1, 2.
 Art. 54 Abs. 1, 3.
@@ -1536,6 +1554,8 @@ Beschluss
 24.09.2006
 26.11.2006
 27.11.2022
+27.11.2022
+27.11.2022
 23.09.2012
 17.05.2009
 26.11.2006
@@ -1591,6 +1611,8 @@ Inkrafttreten
 01.10.2023
 01.01.2007
 01.01.2007
+01.07.2024
+01.07.2024
 01.04.2023
 01.01.2017
 01.01.2011
@@ -1649,6 +1671,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1694,6 +1718,8 @@ AGS Fundstelle
 2015-001
 2021-031
 2015-001
+2023-007
+2023-007
 2023-007
 2023-007
 2015-001
