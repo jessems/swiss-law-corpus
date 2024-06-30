@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.313/versions/3369/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.313/versions/3509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über Vergütungs-, Ausgleichs- und Verzugszinsen
 
 (Zinsverordnung)
 
-Vom 06.11.2013 (Stand 01.01.2024)
+Vom 06.11.2013 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom 15. Dezember 1998[^1],
+gestützt auf § 6 Abs. 1 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^1], die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom 15. Dezember 1998[^2] und § 19 Abs. 4 des Allgemeinen Gebührengesetzes (GebührG) vom 19. September 2023[^3], \*
 
 beschliesst:
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Die Zinssätze werden im Anhang dieser Verordnung festgelegt.
 
-<sup>2</sup> Die Verzinsung der Steuerforderungen, Bussen und Guthaben der Steuerpflichtigen erfolgt nach Massgabe der in den einzelnen Kalenderjahren geltenden Zinssätze.
+<sup>2</sup> Die Verzinsung der Steuer- oder Gebührenforderungen, steuerrechtlichen Bussen und Guthaben der Steuer- oder Gebührenpflichtigen erfolgt nach Massgabe der in den einzelnen Kalenderjahren geltenden Zinssätze. \*
 
 ###### § 2
 
@@ -61,7 +61,7 @@ Grünenfelder
 
 # Anhänge
 
-- [Anhang 1: Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/37814)
+- [Anhang 1: Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/39706)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -78,12 +78,16 @@ Grünenfelder
 | 03.11.2021 | 01.01.2022 | Anhang 1 | Inhalt geändert | 2021/18-17 |
 | 26.10.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | 2022/18-12 |
 | 01.11.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | 2023/10-16 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 1 Abs. 2 | geändert | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.11.2013 | 01.01.2014 | Erstfassung | 2013/7-26 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 1 Abs. 2 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | Anhang 1 | 05.11.2014 | 01.01.2015 | Inhalt geändert | 2014/6-15 |
 | Anhang 1 | 04.11.2015 | 01.01.2016 | Inhalt geändert | 2015/6-22 |
 | Anhang 1 | 19.10.2016 | 01.01.2017 | Inhalt geändert | 2016/7-23 |
@@ -95,4 +99,6 @@ Grünenfelder
 | Anhang 1 | 26.10.2022 | 01.01.2023 | Inhalt geändert | 2022/18-12 |
 | Anhang 1 | 01.11.2023 | 01.01.2024 | Inhalt geändert | 2023/10-16 |
 
-[^1]: SAR 651.100
+[^1]: SAR 271.200
+[^2]: SAR 651.100
+[^3]: SAR 662.100
