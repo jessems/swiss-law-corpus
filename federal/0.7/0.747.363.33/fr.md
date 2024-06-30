@@ -4,14 +4,14 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2021-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20210907/fr/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20210907-fr-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20240701-fr-xml-4.xml"
 format: "akn"
 ---
 
 0.747.363.33
 
-RO **1982**128; FF **1980** II 721
+<sup></sup>RO **1982** 128; FF **1980** II 721
 
 Texte original
 
@@ -19,11 +19,11 @@ Convention internationale de 1974<br>pour la sauvegarde de la vie humaine en mer
 
 Conclue à Londres le 1<sup>er</sup> novembre 1974<br>Approuvée par l’Assemblée fédérale le 9 juin 1981[^1]<br>Instrument de ratification déposé par la Suisse le 1<sup>er</sup> octobre 1981<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1982
 
-(Etat le 7 septembre 2021)
+(État le 1<sup>er</sup> juillet 2024)
 
 Les Gouvernements contractants,
 
-Désireux d’établir d’un commun accord des principes et des règles uniformes à l’effet de sauvegarder la vie humaine en mer,
+désireux d’établir d’un commun accord des principes et des règles uniformes à l’effet de sauvegarder la vie humaine en mer,
 
 considérant que le meilleur moyen d’atteindre ce but est de conclure une convention destinée à remplacer la Convention internationale de 1960 pour la sauvegarde de la vie humaine en mer[^2], afin de tenir compte des faits nouveaux intervenus depuis sa conclusion,
 
@@ -92,7 +92,7 @@ b) Amendements après examen par l’Organisation:
 - vi) 1) un amendement à un article de la Convention ou au chap. I de son Annexe est réputé avoir été accepté à la date à laquelle il a été accepté par les deux tiers des Gouvernements contractants;
   - 2)
     un amendement à l’Annexe, à l’exclusion du chapitre I, est réputé avoir été accepté:
-    - aa) à l’expiration d’une période de deux ans à compter de la date à laquelle il est communiqué aux Gouvernements contractants pour acceptation; ou
+    - aa) à l’expiration d’une période de deux ans à compter de la date à laquelle il est communiqué aux Gouvernements contractants pour acceptation, ou
     - bb) à l’expiration de toute autre période, qui ne pourra toutefois être inférieure à un an, s’il en est décidé ainsi au moment de son adoption par une majorité des deux tiers des Gouvernements contractants présents et votants au sein du Comité de la sécurité maritime élargi.
   - Toutefois, si pendant la période ainsi spécifiée plus d’un tiers des Gouvernements contractants, ou des Gouvernements contractants dont les flottes marchandes représentent au total 50 p. 100 au moins du tonnage brut de la flotte mondiale des navires de commerce notifient au Secrétaire général de l’Organisation qu’ils élèvent une objection contre cet amendement, celui-ci est réputé ne pas avoir été accepté;
 - vii) 1) un amendement à un article de la Convention ou au chap. I de son Annexe entre en vigueur à l’égard des Gouvernements contractants qui l’ont accepté six mois après la date à laquelle il est réputé avoir été accepté, et il entre en vigueur à l’égard de chaque Gouvernement contractant qui l’accepte après cette date six mois après son acceptation par ce Gouvernement contractant;
@@ -116,8 +116,8 @@ g) Le Secrétaire général de l’Organisation informe tous les Gouvernements c
 
 a) La présente Convention reste ouverte à la signature, au siège de l’Organisation, du 1<sup>er</sup> novembre 1974 au 1<sup>er</sup> juillet 1975, et reste ensuite ouverte à l’adhésion. Les États peuvent devenir Parties à la présente Convention par:
 
-- i) signature sans réserve quant à la ratification, l’acceptation ou l’approbation; ou
-- ii) signature sous réserve de ratification, d’acceptation ou d’approbation suivie de ratification, d’acceptation ou d’approbation; ou
+- i) signature sans réserve quant à la ratification, l’acceptation ou l’approbation, ou
+- ii) signature sous réserve de ratification, d’acceptation ou d’approbation suivie de ratification, d’acceptation ou d’approbation, ou
 - iii) adhésion.
 
 b) La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt d’un instrument à cet effet auprès du Secrétaire général de l’Organisation.
@@ -189,8 +189,8 @@ Champ d’application de la convention le 7 septembre 2021
 | Cap-Vert | 28 avril | 1977 A | 25 mai | 1980 |
 | Chili | 28 mars | 1980 | 25 mai | 1980 |
 | Chine | 7 janvier | 1980 | 25 mai | 1980 |
-| [tab]Hong Kong <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab]Macao <sup>b</sup> | 10 décembre | 1999 | 20 décembre | 1999 |
+| Hong Kong <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao <sup>b</sup> | 10 décembre | 1999 | 20 décembre | 1999 |
 | Chypre | 11 octobre | 1985 A | 11 janvier | 1986 |
 | Colombie | 31 octobre | 1980 A | 31 janvier | 1981 |
 | Comores | 22 novembre | 2000 A | 22 février | 2001 |
@@ -283,7 +283,7 @@ Champ d’application de la convention le 7 septembre 2021
 | Papouasie-Nouvelle-Guinée | 12 novembre | 1980 A | 12 février | 1981 |
 | Paraguay | 15 juin | 2004 A | 15 septembre | 2004 |
 | Pays-Bas<sup>d</sup> | 10 juillet | 1978 A | 25 mai | 1980 |
-| [tab]Aruba | 24 décembre | 1995 | 1<sup>er</sup> janvier | 1986 |
+| Aruba | 24 décembre | 1995 | 1<sup>er</sup> janvier | 1986 |
 | Curaçao | 10 juillet | 1978 | 25 mai | 1980 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 juillet | 1978 | 25 mai | 1980 |
 | Sint Maarten | 10 juillet | 1978 | 25 mai | 1980 |
@@ -296,19 +296,19 @@ Champ d’application de la convention le 7 septembre 2021
 | République tchèque | 19 octobre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 24 mai | 1979 A | 25 mai | 1980 |
 | Royaume-Uni | 7 octobre | 1977 | 25 mai | 1980 |
-| [tab]Anguilla | 19 mai | 2004 | 19 mai | 2004 |
-| [tab]Aurigny | 19 mai | 2004 | 19 mai | 2004 |
-| [tab]Bermudes | 8 juin | 1988 | 23 juin | 1988 |
-| [tab]Gibraltar | 1<sup>er</sup> novembre | 1988 | 1<sup>er</sup> décembre | 1988 |
-| [tab]Guernesey | 30 janvier | 2004 | 30 janvier | 2004 |
-| [tab]Île de Man | 9 avril | 1985 | 1<sup>er</sup> juillet | 1985 |
-| [tab]Îles Cayman | 9 mai | 1988 | 23 juin | 1988 |
-| [tab]Îles Falkland | 30 janvier | 2004 | 30 janvier | 2004 |
-| [tab]Îles Turques et Caïques | 7 juillet | 2004 | 7 juillet | 2004 |
-| [tab]Îles Vierges britanniques | 10 juin | 2004 | 10 juin | 2004 |
-| [tab]Jersey | 30 janvier | 2004 | 30 janvier | 2004 |
-| [tab]Montserrat | 19 mai | 2004 | 19 mai | 2004 |
-| [tab]Sainte-Hélène | 10 juin | 2004 | 10 juin | 2004 |
+| Anguilla | 19 mai | 2004 | 19 mai | 2004 |
+| Aurigny | 19 mai | 2004 | 19 mai | 2004 |
+| Bermudes | 8 juin | 1988 | 23 juin | 1988 |
+| Gibraltar | 1<sup>er</sup> novembre | 1988 | 1<sup>er</sup> décembre | 1988 |
+| Guernesey | 30 janvier | 2004 | 30 janvier | 2004 |
+| Île de Man | 9 avril | 1985 | 1<sup>er</sup> juillet | 1985 |
+| Îles Cayman | 9 mai | 1988 | 23 juin | 1988 |
+| Îles Falkland | 30 janvier | 2004 | 30 janvier | 2004 |
+| Îles Turques et Caïques | 7 juillet | 2004 | 7 juillet | 2004 |
+| Îles Vierges britanniques | 10 juin | 2004 | 10 juin | 2004 |
+| Jersey | 30 janvier | 2004 | 30 janvier | 2004 |
+| Montserrat | 19 mai | 2004 | 19 mai | 2004 |
+| Sainte-Hélène | 10 juin | 2004 | 10 juin | 2004 |
 | Russie | 9 janvier | 1980 | 25 mai | 1980 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 août | 2004 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 septembre | 2004 |
@@ -345,13 +345,9 @@ Champ d’application de la convention le 7 septembre 2021
 | Venezuela | 29 mars | 1983 | 29 juin | 1983 |
 | Vietnam | 18 décembre | 1990 A | 18 mars | 1991 |
 | Yémen | 6 mars | 1979 A | 25 mai | 1980 |
-| * | Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation maritime internationale: www.imo.org > fr > Qui nous sommes > Conventions > Liste des conventions ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Du 25 mai 1980 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base <br>d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |
-| <sup>b</sup> | Du 24 août 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |
-| <sup>c</sup> | La conv. n’est pas applicable à Tokelau. |  |  |  |
-| <sup>d</sup> | La conv. s’applique au Royaume en Europe. |  |  |  |
+| * Réserves et déclarations.Les réserves, déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de code, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 25 mai 1980 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base <br>d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 24 août 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> La conv. n’est pas applicable à Tokelau.<sup>d</sup> La conv. s’applique au Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1982 127
 [^2]: RS 0.747.363.32
-[^3]: Non publiés au RO, le texte de cette annexe et ses modifications ne figurent pas dans le présent recueil (voir RO 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 464). On peut en obtenir des exemplaires tirés à part, auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
+[^3]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 463; 2024 618; 2025 286). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 31, 4010 Bâle.
 [^4]: RS 0.120
