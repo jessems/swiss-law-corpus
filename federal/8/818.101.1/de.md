@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20240101-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 1. Januar 2024)
+vom 29. April 2015 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -677,100 +677,13 @@ Insbesondere folgende Personen können prioritär berücksichtigt werden:
 
 ###### Art. 64a und 64b[^19]
 
-###### Art. 64c[^20] Übernahme der Kosten von Covid-19-Impfungen bei Personen ohne Krankenversicherung nach dem KVG oder nach dem MVG
+###### Art. 64c[^20]
 
-<sup>1</sup>
+###### Art. 64d[^21]
 
-Der Bund übernimmt die Kosten von Covid-19-Impfungen, die bei den folgenden Personen durchgeführt werden:
+###### Art. 64d<sup>bis</sup> [^22]
 
-- a. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben;
-- b. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
-
-<sup>2</sup> Er übernimmt die Kosten nur, wenn die Personen nach Absatz 1 weder nach Artikel 3 des Bundesgesetzes vom 18. März 1994[^21] über die Krankenversicherung (KVG) noch nach dem Militärversicherungsgesetz vom 19. Juni 1992[^22] (MVG) gegen Krankheit versichert sind.
-
-<sup>3</sup>
-
-Er übernimmt die Kosten nur, wenn die Leistungserbringer:
-
-- a. vom Kanton mit der Durchführung von Covid-19-Impfungen beauftragt worden sind; und
-- b. die Vorgaben des Kantons hinsichtlich der Verwendung der vorgegebenen Software für die Terminvergabe, die Datenerfassung und die Dokumentation sowie des Reportings für das Impfmonitoring erfüllen.
-
-<sup>4</sup>
-
-Er übernimmt für jede Impfung nach Absatz 1 eine der folgenden Pauschalen:
-
-- a. 20 Franken für Impfungen in Impfzentren, in Spitälern und durch mobile Equipen;
-- b. 29 Franken für Impfungen in Arztpraxen;
-- c. Fr. 40.45 für Impfungen in Arztpraxen bei Kindern bis zum vollendeten 12. Altersjahr.
-
-<sup>5</sup>
-
-Mit dem Betrag nach Absatz 4 sind sämtliche Leistungen im Zusammenhang mit der Impfung abgegolten, das heisst:
-
-- a. die Verabreichung der Impfung;
-- b. die Überprüfung des Impfstatus und die Impfanamnese;
-- c. die Überprüfung von Kontraindikationen;
-- d. die Dokumentation;
-- e. die Ausstellung der Impfbescheinigung und des Covid-19-Impfzertifikats.
-
-<sup>6</sup> Die Leistungserbringer dürfen den geimpften Personen im Rahmen der Impfung keine weiteren Kosten verrechnen.
-
-###### Art. 64d[^23] Verfahren zur Übernahme der Kosten von Covid-19-Impfungen
-
-<sup>1</sup>
-
-Die Leistungserbringer senden der zuständigen kantonalen Behörde Ende März 2024 eine Rechnung für die von ihnen in den Monaten Januar, Februar und März 2024 nach Artikel 64*c* Absätze 1–3 durchgeführten Impfungen sowie Ende Juni 2024 eine Rechnung für die von ihnen in den Monaten April, Mai und Juni 2024 durchgeführten Impfungen. Die Rechnung muss folgende Angaben enthalten:
-
-- a. die Anzahl Impfungen;
-- b. die Impfpauschale pro Impfung;
-- c. den Gesamtbetrag.
-
-<sup>2</sup> Die Rechnung darf nur Angaben zu Leistungen im Zusammenhang mit den durchgeführten Impfungen enthalten. Sie muss elektronisch übermittelt werden.
-
-<sup>3</sup> Die zuständige kantonale Behörde plausibilisiert die Rechnungen aufgrund der im Kanton verteilten Impfdosen, prüft sie auf ihre Vollständigkeit und sendet sie innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an die gemeinsame Einrichtung nach Artikel 18 KVG[^24] (gemeinsame Einrichtung).
-
-<sup>4</sup> Die gemeinsame Einrichtung erfasst die eingegangenen Rechnungen und stellt dem BAG bis zum 20. Arbeitstag des der Abrechnungsperiode folgenden Monats eine Sammelrechnung zu. Das BAG bezahlt der gemeinsamen Einrichtung den Betrag der Sammelrechnung innerhalb von 10 Arbeitstagen nach dem Eingang der Rechnung.
-
-<sup>5</sup> Die gemeinsame Einrichtung bezahlt den Leistungserbringern innerhalb von 5 Arbeitstagen nach Eingang der Zahlung des BAG pro durchgeführte Impfung die Pauschale nach Artikel 64*c* Absatz 4.
-
-<sup>6</sup> Sie stellt dem BAG quartalsweise ihre Verwaltungskosten nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken, einschliesslich Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
-
-###### Art. 64d<sup>bis</sup>[^25] Selbstzahlersystem bei Covid-19-Impfungen
-
-<sup>1</sup>
-
-Der Bund kann die nach Artikel 44 Absatz 1 EpG beschafften Impfstoffe für Covid-19-Impfungen, einschliesslich Auffrischimpfungen, für die Impfung der nachfolgend aufgeführten Personen gegen Bezahlung zur Verfügung stellen, wenn die Abgabe ohne behördliche Empfehlung erfolgt und nicht der Bekämpfung übertragbarer Krankheiten dient:
-
-- a. Personen, die nach Artikel 3 KVG[^26] versichert sind;
-- b. Personen, die nach dem MVG[^27] gegen Krankheit versichert sind;
-- c.
-  Personen, die weder nach Artikel 3 KVG noch nach dem MVG gegen Krankheit versichert sind und:
-  - 1. ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben, oder
-  - 2. in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind.
-
-<sup>2</sup> Sind für die Impfung von Personen nach Absatz 1 genügend Impfstoffe verfügbar, so können diese gegen Bezahlung zur Impfung weiterer Personen zur Verfügung gestellt werden.
-
-<sup>3</sup>
-
-Apothekerinnen und Apotheker, die Impfungen nach den Absätzen 1 und 2 durchführen, müssen:
-
-- a. über einen Fähigkeitsausweis nach dem Fähigkeitsprogramm «FPH Impfen und Blutentnahme» vom 1. Dezember 2011[^28] oder über eine gleichwertige Ausbildung im Bereich Impfung verfügen;
-- b. vom Kanton mit der Durchführung von Covid-19-Impfungen beauftragt worden sein; und
-- c. die Vorgaben des Kantons hinsichtlich der Verwendung der vorgegebenen Software für die Terminvergabe, die Datenerfassung und die Dokumentation sowie des Reportings für das Impfmonitoring erfüllen.
-
-<sup>4</sup> Die Impfstellen entrichten dem Bund für Impfstoff, Logistik, Impfmaterial und zusätzliche administrative Kosten eine Pauschale von 30 Franken pro Impfung.
-
-<sup>5</sup> Die Impfstellen senden der zuständigen kantonalen Behörde per Ende März 2024 und per Ende Juni 2024 eine Liste über die nach den Absätzen 1 und 2 durchgeführten Impfungen.
-
-<sup>6</sup> Die zuständige kantonale Behörde plausibilisiert die Aufstellung aufgrund der an die Impfstelle gelieferten Dosen, prüft sie auf ihre Vollständigkeit und sendet sie innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an die gemeinsame Einrichtung.
-
-<sup>7</sup> Die gemeinsame Einrichtung stellt den Impfstellen für jede Abrechnungsperiode bis zum 20. Arbeitstag des der Abrechnungsperiode folgenden Monats eine Rechnung für die Pauschale nach Absatz 4 zu.
-
-<sup>8</sup> Sie überweist dem Bund nach Eingang der Zahlungen der Impfstellen quartalsweise den Gesamtbetrag.
-
-<sup>9</sup> Das BAG vergütet der gemeinsamen Einrichtung die Verwaltungskosten nach Artikel 64*d* Absatz 6.
-
-###### Art. 64e[^29] Übernahme der Kosten von Arzneimitteln zur ambulanten Behandlung von Covid-19
+###### Art. 64e[^23] Übernahme der Kosten von Arzneimitteln zur ambulanten Behandlung von Covid-19
 
 <sup>1</sup> Der Bund übernimmt die Kosten der im Anhang aufgeführten Arzneimittel unter den dort festgelegten Voraussetzungen.
 
@@ -779,26 +692,26 @@ Apothekerinnen und Apotheker, die Impfungen nach den Absätzen 1 und 2 durchfüh
 Das EDI kann weitere Arzneimittel in den Anhang aufnehmen, sofern sie folgende Voraussetzungen erfüllen:
 
 - a. Sie werden zur ambulanten Behandlung von Covid-19 eingesetzt.
-- b. Sie sind nicht auf der Spezialitätenliste nach dem KVG[^30] aufgeführt.
+- b. Sie sind nicht auf der Spezialitätenliste nach dem KVG[^24] aufgeführt.
 - c. Der Bund hat zur Sicherstellung der Versorgung der Bevölkerung mit diesen Arzneimitteln mit der Zulassungsinhaberin einen Vertrag abgeschlossen.
 
 <sup>3</sup> Jedes Arzneimittel hat einen einheitlichen Buchwert von 150 Franken.
 
-<sup>4</sup> Bei der Abgabe eines Arzneimittels durch eine Apothekerin oder einen Apotheker, die oder der als Leistungserbringer nach dem KVG zugelassen ist, übernimmt der Bund zusätzlich 24 Franken für die mit der Abgabe verbundenen Aufwände.[^31]
+<sup>4</sup> Bei der Abgabe eines Arzneimittels durch eine Apothekerin oder einen Apotheker, die oder der als Leistungserbringer nach dem KVG zugelassen ist, übernimmt der Bund zusätzlich 24 Franken für die mit der Abgabe verbundenen Aufwände.[^25]
 
 <sup>5</sup>
 
-Die Vergütung des einheitlichen Buchwerts der Arzneimittel nach Absatz 3 und der mit der Abgabe verbundenen Aufwände nach Absatz 4 erfolgt nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG. Sie wird von folgenden Versicherern geschuldet:[^32]
+Die Vergütung des einheitlichen Buchwerts der Arzneimittel nach Absatz 3 und der mit der Abgabe verbundenen Aufwände nach Absatz 4 erfolgt nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG. Sie wird von folgenden Versicherern geschuldet:[^26]
 
-- a. bei Personen, die über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der Krankenkasse nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014<sup>[^33]</sup>, bei der die behandelte Person versichert ist;
+- a. bei Personen, die über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der Krankenkasse nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014<sup>[^27]</sup>, bei der die behandelte Person versichert ist;
 - b. bei Personen, die bei der Militärversicherung gegen Krankheit versichert sind, von der Militärversicherung;
 - c. bei Personen, die nicht über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der gemeinsamen Einrichtung nach Artikel 18 KVG.
 
-###### Art. 64f[^34] Verfahren zur Übernahme der Kosten von Arzneimitteln zur ambulanten Behandlung von Covid-19
+###### Art. 64f[^28] Verfahren zur Übernahme der Kosten von Arzneimitteln zur ambulanten Behandlung von Covid-19
 
 <sup>1</sup> Die Leistungserbringer senden die Rechnung für die Kosten nach Artikel 64*e* Absätze 3 und 4 pro behandelte Person einzelfallweise oder quartalsweise gesammelt spätestens neun Monate nach Erbringung der Leistungen dem zuständigen Versicherer. Die Rechnung darf nur die Kosten nach Artikel 64*e* Absätze 3 und 4 enthalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
 
-<sup>2</sup> Die Versicherer und die gemeinsame Einrichtung kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen korrekt abgerechnet hat. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG[^35].
+<sup>2</sup> Die Versicherer und die gemeinsame Einrichtung kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen korrekt abgerechnet hat. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG[^29].
 
 <sup>3</sup> Sie melden dem BAG die Anzahl Arzneimittelpackungen, die sie den Leistungserbringern vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang Januar, April, Juli und Oktober. Die externen Revisionsstellen der Versicherer prüfen jährlich die Meldungen und die Existenz geeigneter Kontrollen im Sinne von Absatz 2 und erstatten dem BAG Bericht. Das BAG kann von den Versicherern zusätzliche Informationen zu den vergüteten Beträgen je Leistungserbringer verlangen.
 
@@ -808,7 +721,7 @@ Die Vergütung des einheitlichen Buchwerts der Arzneimittel nach Absatz 3 und de
 
 <sup>6</sup> Die gemeinsame Einrichtung stellt dem BAG quartalsweise ihre Verwaltungskosten für ihre Tätigkeit als Versicherer nach Artikel 64*e* Absatz 5 Buchstabe c nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
 
-###### Art. 64g–64j [^36]
+###### Art. 64g–64j [^30]
 
 ## 3. Abschnitt: Warenverkehr
 
@@ -824,7 +737,7 @@ Um die grenzüberschreitende Verbreitung einer Krankheit zu verhindern, kann das
 
 <sup>2</sup> Die Vorschriften sind zeitlich zu befristen.
 
-<sup>3</sup> Das EDI kann die Kantone oder das Bundesamt für Zoll und Grenzsicherheit[^37] mit dem Vollzug der Massnahmen beauftragen.
+<sup>3</sup> Das EDI kann die Kantone oder das Bundesamt für Zoll und Grenzsicherheit[^31] mit dem Vollzug der Massnahmen beauftragen.
 
 <sup>4</sup> Das Bundesamt für Zoll und Grenzsicherheit erteilt dem BAG auf Verlangen Auskunft über alle Tatsachen, die für den Vollzug der Massnahmen nach Absatz 1 wesentlich sind. Sie gewährt dem BAG Einsicht in die Akten und informiert es umgehend über die bei der Ein-, Durch- oder Ausfuhr beobachteten Vorkommnisse.
 
@@ -870,7 +783,7 @@ Die zuständige kantonale Behörde kann bei einer besonderen Gefährdung der öf
 
 <sup>1</sup> Der Leichentransport vom Ausland in die Schweiz oder durch die Schweiz richtet sich nach den internationalen Abkommen über die Leichenbeförderung, denen die Schweiz beigetreten ist.
 
-<sup>2</sup> Leichentransporte aus Ländern, mit denen die Schweiz kein Abkommen nach Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen Abkommens vom 10. Februar 1937[^38] über Leichenbeförderung. Dabei muss der in Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser Vertretung ausgestellt werden.
+<sup>2</sup> Leichentransporte aus Ländern, mit denen die Schweiz kein Abkommen nach Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen Abkommens vom 10. Februar 1937[^32] über Leichenbeförderung. Dabei muss der in Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser Vertretung ausgestellt werden.
 
 ###### Art. 72 Leichentransport ins Ausland
 
@@ -917,7 +830,7 @@ Dem Gesuch müssen beigelegt werden:
 
 Wer als Kantonsärztin oder als Kantonsarzt Aufgaben nach dem Epidemiengesetz ausübt, muss verfügen über:
 
-- a. ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem MedBG[^39]; und
+- a. ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem MedBG[^33]; und
 - b. einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel nach dem MedBG oder eine vergleichbare Weiterbildung.
 
 ###### Art. 78 Pflichten
@@ -1036,7 +949,7 @@ Sie vernichten folgende Dokumente und Daten nach der Auswertung, spätestens jed
 
 <sup>3</sup> Die Vollzugsbehörden, die das Informationssystem benutzen, sind in ihrem Bereich dafür verantwortlich, dass die Massnahmen nach Absatz 2 vollzogen werden. Die Kantone treffen organisatorische und technische Massnahmen gegen unbefugtes Bearbeiten und Entwenden der Daten.
 
-###### Art. 90 Struktur und Inhalt des Informationssystems[^40]
+###### Art. 90 Struktur und Inhalt des Informationssystems[^34]
 
 <sup>1</sup>
 
@@ -1045,7 +958,7 @@ Das Informationssystem besteht aus:
 - a. dem System «Meldungen»;
 - b. dem Modul «Kontaktmanagement».
 
-<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^41] über militärische und andere Informationssysteme im VBS integriert.[^42]
+<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^35] über militärische und andere Informationssysteme im VBS integriert.[^36]
 
 <sup>3</sup> Das System «Meldungen» enthält die Daten zu den meldepflichtigen Beobachtungen.
 
@@ -1053,7 +966,7 @@ Das Informationssystem besteht aus:
 
 ###### Art. 91 Datenerfassung im System «Meldungen»
 
-<sup>1</sup> Das BAG erfasst im System «Meldungen» alle Daten, die nach den Artikeln 6–9 erhoben und dem BAG gemeldet werden.[^43]
+<sup>1</sup> Das BAG erfasst im System «Meldungen» alle Daten, die nach den Artikeln 6–9 erhoben und dem BAG gemeldet werden.[^37]
 
 <sup>2</sup> Es kann zusätzlich die Ergebnisse von epidemiologischen Abklärungen (Art. 17) sowie die Daten zur Referenzdiagnostik (Art. 23 und 24) erfassen.
 
@@ -1065,9 +978,9 @@ Die Kantonsärztinnen und Kantonsärzte erfassen im System «Meldungen» folgend
 - b. die Ergebnisse von epidemiologischen Abklärungen (Art. 15);
 - c. die Ergänzungen und Änderungen von Daten nach Artikel 12.
 
-<sup>4</sup> Das System «Meldungen» bezieht zur Identifikation von meldepflichtigen Ärztinnen und Ärzten, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens sowie von meldepflichtigen öffentlichen oder privaten Laboratorien die UID aus dem UID-Register und die BUR-Nummer aus dem Betriebs- und Unternehmensregister.[^44]
+<sup>4</sup> Das System «Meldungen» bezieht zur Identifikation von meldepflichtigen Ärztinnen und Ärzten, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens sowie von meldepflichtigen öffentlichen oder privaten Laboratorien die UID aus dem UID-Register und die BUR-Nummer aus dem Betriebs- und Unternehmensregister.[^38]
 
-<sup>5</sup> Das BAG stellt die UID und die BUR-Nummern den meldepflichtigen Personen zur Verfügung.[^45]
+<sup>5</sup> Das BAG stellt die UID und die BUR-Nummern den meldepflichtigen Personen zur Verfügung.[^39]
 
 ###### Art. 92 Datenerfassung im Modul «Kontaktmanagement»
 
@@ -1101,7 +1014,7 @@ Die Datenerfassung nach Absatz 1 erfolgt nur, wenn die folgenden Voraussetzungen
 Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG notwendig ist, Zugriff auf das System «Meldungen»:
 
 - a. die Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
-- a<sup>bis</sup>.[^46] …
+- a<sup>bis</sup>.[^40] …
 - b. im Abrufverfahren: die Kantonsärztinnen und Kantonsärzte sowie die Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im System «Meldungen» lesen, erfassen, mutieren und löschen.
@@ -1116,7 +1029,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 - a. Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
 - b. im Abrufverfahren: Kantonsärztinnen und Kantonsärzte sowie Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste;
-- c.[^47] im Abrufverfahren: die Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
+- c.[^41] im Abrufverfahren: die Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im Modul «Kontaktmanagement» lesen, erfassen, mutieren und löschen.
 
@@ -1128,13 +1041,13 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 <sup>2</sup> Die Zugriffsrechte sowie die zur Gewährleistung des Datenschutzes erforderlichen Massnahmen sind im Rahmen des Auftrags festzulegen.
 
-###### Art. 96[^48] Datensicherheit
+###### Art. 96[^42] Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^49].
+Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^43].
 
 ###### Art. 97 Protokollierung
 
-Die Zugriffe auf das Informationssystem werden laufend protokolliert. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^50]
+Die Zugriffe auf das Informationssystem werden laufend protokolliert. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^44]
 
 ###### Art. 98 Aufbewahrung von Daten zur Identifizierung von Personen
 
@@ -1202,7 +1115,7 @@ Die Kantone überwachen die Einhaltung:
 
 <sup>1</sup> Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung, der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 
-<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^51] erfüllt werden.
+<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^45] erfüllt werden.
 
 ###### Art. 104 Berichterstattung
 
@@ -1241,15 +1154,15 @@ Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone zusam
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 20. November 2002[^52] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
-- 2. Influenza-Pandemieverordnung vom 27. April 2005[^53];
-- 3. Verordnung vom 17. Juni 1974[^54] über den Grenzsanitätsdienst;
-- 4. Verordnung des EDI vom 9. Dezember 2005[^55] über grenzsanitätsdienstliche Massnahmen;
-- 5. Verordnung des EDI vom 15. Dezember 2003[^56] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-- 6. Verordnung vom 22. Dezember 1976[^57] über die kostenlosen Impfungen;
-- 7. Melde-Verordnung vom 13. Januar 1999[^58];
-- 8. Verordnung vom 2. Dezember 1985[^59] über Beiträge an die Bekämpfung von Krankheiten;
-- 9. Verordnung vom 17. Juni 1974[^60] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+- 1. Verordnung vom 20. November 2002[^46] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 2. Influenza-Pandemieverordnung vom 27. April 2005[^47];
+- 3. Verordnung vom 17. Juni 1974[^48] über den Grenzsanitätsdienst;
+- 4. Verordnung des EDI vom 9. Dezember 2005[^49] über grenzsanitätsdienstliche Massnahmen;
+- 5. Verordnung des EDI vom 15. Dezember 2003[^50] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+- 6. Verordnung vom 22. Dezember 1976[^51] über die kostenlosen Impfungen;
+- 7. Melde-Verordnung vom 13. Januar 1999[^52];
+- 8. Verordnung vom 2. Dezember 1985[^53] über Beiträge an die Bekämpfung von Krankheiten;
+- 9. Verordnung vom 17. Juni 1974[^54] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
 
 ###### Art. 108 Übergangsbestimmungen
 
@@ -1257,7 +1170,11 @@ Folgende Verordnungen werden aufgehoben:
 
 <sup>2</sup> Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten dieser Verordnung gültig.
 
-###### Art. 108a[^61]
+###### Art. 108a[^55]
+
+###### Art. 108b[^56] Übergangsbestimmung zur Änderung vom 29. November 2023
+
+Bei Covid-19-Impfungen, die vom 1. Januar 2024 bis 30. Juni 2024 erfolgt sind, gilt für die Abrechnungen das bisherige Recht.
 
 ###### Art. 109 Inkrafttreten
 
@@ -1283,7 +1200,7 @@ Anhang 1
     - 1. innerhalb der zugelassenen Indikation, oder
     - 2. vor der Zulassung des Arzneimittels, aber unter Anwendung der Empfehlungen der federführenden Fachgesellschaften und unter Berücksichtigung der epidemiologischen Daten zu den aktuellen besorgniserregenden Sars-CoV-2-Varianten («Variant of Concern», VOC).
 - 3.
-  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^62]:
+  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^57]:
   - a.
     verordnet werden:
     - 1. Ärztinnen und Ärzte,
@@ -1316,45 +1233,40 @@ Anhang 2
 [^18]: SR 0.818.103
 [^19]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 31. Dez. 2023 (AS 2022 835).
 [^20]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021 (AS 2021 66). Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft vom 1. Jan. 2024 bis zum 30. Juni 2024 (AS 2023 791).
-[^21]: SR 832.10
-[^22]: SR 833.1
-[^23]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021 (AS 2021 648). Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft vom 1. Jan. 2024 bis zum 30. Juni 2024 (AS 2023 791).
+[^21]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021 (AS 2021 648). Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft vom 1. Jan. 2024 bis zum 30. Juni 2024 (AS 2023 791).
+[^22]: Eingefügt durch Ziff. I der V vom 10. Juni 2022 (AS 2022 345). Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft vom 1. Jan. 2024 bis zum 30. Juni 2024 (AS 2023 791).
+[^23]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
 [^24]: SR 832.10
-[^25]: Fassung gemäss Ziff. I der V vom 10. Juni 2022 (AS 2022 345). Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft vom 1. Jan. 2024 bis zum 30. Juni 2024 (AS 2023 791).
-[^26]: SR 832.10
-[^27]: SR 833.1
-[^28]: Abrufbar unter: www.fphch.org > Fähigkeitsprogramme > Impfen und Blutentnahme.
-[^29]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
-[^30]: SR 832.10
-[^31]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
-[^32]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
-[^33]: SR 832.12
-[^34]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
-[^35]: SR 832.10
-[^36]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
-[^37]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^38]: SR 0.818.61
-[^39]: SR 811.11
-[^40]: Fassung gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^41]: SR 510.911
-[^42]: Fassung gemäss Anhang Ziff. 9 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^43]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
-[^44]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
-[^45]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
-[^46]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
-[^47]: Fassung gemäss Ziff. II 3 der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
-[^48]: Fassung gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^49]: SR 235.11
-[^50]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^51]: SR 0.818.103
-[^52]: [AS 2002 3902]
-[^53]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
-[^54]: [AS 1974 1102; 2003 4837]
-[^55]: [AS 2005 6643]
-[^56]: [AS 2003 4839; 2009 2805]
-[^57]: [AS 1976 2820]
-[^58]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
-[^59]: [AS 1985 1997; 2006 4705 Ziff. II 83]
-[^60]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
-[^61]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
-[^62]: SR 832.10
+[^25]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
+[^26]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 20. Mai 2022 (AS 2022 345).
+[^27]: SR 832.12
+[^28]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Übernahme der Kosten von Covid-19-Arzneimitteln), in Kraft seit 17. Febr. 2022 (AS 2022 95).
+[^29]: SR 832.10
+[^30]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^32]: SR 0.818.61
+[^33]: SR 811.11
+[^34]: Fassung gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^35]: SR 510.911
+[^36]: Fassung gemäss Anhang Ziff. 9 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^37]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^38]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^39]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 790).
+[^40]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
+[^41]: Fassung gemäss Ziff. II 3 der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^42]: Fassung gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^43]: SR 235.11
+[^44]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 108 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^45]: SR 0.818.103
+[^46]: [AS 2002 3902]
+[^47]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
+[^48]: [AS 1974 1102; 2003 4837]
+[^49]: [AS 2005 6643]
+[^50]: [AS 2003 4839; 2009 2805]
+[^51]: [AS 1976 2820]
+[^52]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
+[^53]: [AS 1985 1997; 2006 4705 Ziff. II 83]
+[^54]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
+[^55]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^56]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Juli 2024 (AS 2023 791).
+[^57]: SR 832.10
