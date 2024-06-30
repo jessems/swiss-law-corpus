@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.617"
 title: "Verordnung über das Landwirtschaftliche Zentrum Liebegg"
 lang: "de"
-version: "2022-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.617/versions/3160/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.617/versions/3494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1590"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über das Landwirtschaftliche Zentrum Liebegg
 
 (LZLV)
 
-Vom 23.05.2012 (Stand 01.08.2022)
+Vom 23.05.2012 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf §§ die 16 Abs. 4 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007[^1], die §§ 4 Abs. 3 und 6 Abs. 1 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG) vom 13. Dezember 2011[^2] sowie § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3], \*
+gestützt auf die §§ 16 Abs. 4 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007[^1] sowie die §§ 4 Abs. 3 und 6 Abs. 1 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG) vom 13. Dezember 2011[^2], \*
 
 beschliesst:
 
@@ -106,7 +106,7 @@ beschliesst:
 
 <sup>1</sup> Die Vorgaben des BKS an das LZL betreffend die berufliche Grundbildung in den Bereichen Landwirtschaft, Hauswirtschaft und Ernährung werden in einer mehrjährigen Leistungsvereinbarung festgelegt.
 
-<sup>2</sup> Im Bereich Landwirtschaft gelten der Schullehrplan Allgemeinbildung der Organisation der Arbeitswelt (OdA) AgriAliForm vom 15. Mai 2020 sowie die Wegleitung zum Qualifikationsverfahren Grundbildung im Berufsfeld Landwirtschaft der OdA AgriAliForm vom 24. Oktober 2017[^4]. \*
+<sup>2</sup> Im Bereich Landwirtschaft gelten der Schullehrplan Allgemeinbildung der Organisation der Arbeitswelt (OdA) AgriAliForm vom 15. Mai 2020 sowie die Wegleitung zum Qualifikationsverfahren Grundbildung im Berufsfeld Landwirtschaft der OdA AgriAliForm vom 24. Oktober 2017[^3]. \*
 
 ## 3<sup>bis</sup>.2. Höhere Berufsbildung \*
 
@@ -123,11 +123,7 @@ beschliesst:
 
 <sup>3</sup> Das DFR kann das Anbieten von Kursen zur Vorbereitung auf weitere Abschlüsse in den Bereichen Landwirtschaft, Hauswirtschaft und Ernährung genehmigen.
 
-###### § 8d \* Schulgelder für die höhere Berufsbildung
-
-<sup>1</sup> Für die vom LZL selber angebotenen Module entrichten Kursteilnehmende ein Schulgeld in Höhe von Fr. 250.– bis Fr. 2'000.– pro Modul.
-
-<sup>2</sup> Für Abmeldungen für ein Modul, die zehn Tage vor dem Modulstart beim LZL eingehen, wird eine Bearbeitungsgebühr in Höhe von Fr. 100.– erhoben. Bei späteren Abmeldungen bleibt das ganze Schulgeld für das Modul geschuldet.
+###### § 8d \* …
 
 ## 3<sup>bis</sup>.3. Berufsorientierte Weiterbildung \*
 
@@ -135,7 +131,7 @@ beschliesst:
 
 <sup>1</sup> Das LZL bietet Module der höheren Berufsbildung zu denselben Konditionen auch einzeln als berufsorientierte Weiterbildungen an.
 
-<sup>2</sup> Für Abmeldungen, die zehn Tage vor dem Kursstart beim LZL eingehen, wird eine Bearbeitungsgebühr in Höhe von Fr. 100.– erhoben. Bei späteren Abmeldungen bleibt das ganze Kursgeld geschuldet.
+<sup>2</sup> … \*
 
 # 3<sup>ter</sup>. Beratungs- und weitere Dienstleistungen \*
 
@@ -145,19 +141,9 @@ beschliesst:
 
 <sup>2</sup> Es bietet zu diesem Zweck Kurse im Bereich der nicht berufsorientierten Weiterbildung an. Das LZL publiziert die einzelnen Kurse zusammen mit den Teilnahmebedingungen öffentlich.
 
-###### § 8g \* Gebühren für Auskünfte, Beratungen und Nachforschungen
+###### § 8g \* …
 
-<sup>1</sup> Für Auskünfte, Beratungen und Nachforschungen erhebt das LZL ab einem Zeitaufwand von einer halben Stunde eine Gebühr in Höhe von Fr. 140.– pro Stunde. Der Zeitaufwand wird jeweils auf die nächste Viertelstunde auf- oder abgerundet.
-
-<sup>2</sup> Erfolgen die Leistungen sowohl im Interesse der Nutzniessenden als auch im öffentlichen Interesse, wird der Stundenansatz gemäss Absatz 1 um 50 % reduziert.
-
-<sup>3</sup> Erfolgen die Leistungen weitestgehend im öffentlichen Interesse, wie zum Beispiel im Zusammenhang mit der Förderung einer umwelt- und ressourcenschonenden Landwirtschaft oder mit dem Tierwohl, werden keine Gebühren erhoben.
-
-###### § 8h \* Kursgebühren
-
-<sup>1</sup> Teilnehmende an Kursen der nicht berufsorientierten Weiterbildung haben pro Halbtag eine Gebühr von Fr. 40.– zu entrichten. Gehen Abmeldungen nicht spätestens drei Tage vor Kursbeginn beim LZL ein, bleibt die Kursgebühr geschuldet.
-
-<sup>2</sup> Liegt ein Kurs weitestgehend im öffentlichen Interesse, wie zum Beispiel im Zusammenhang mit der Förderung einer umwelt- und ressourcenschonenden Landwirtschaft oder mit dem Tierwohl, werden keine Gebühren erhoben.
+###### § 8h \* …
 
 # 4. Ausbildungs- und Versuchsbetrieb
 
@@ -179,7 +165,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Nach Möglichkeit werden die kantonalen Gebäude und Anlagen des LZL auch weiteren Nutzerinnen und Nutzern gegen Entrichtung der entsprechenden Gebühr gemäss der Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001[^5] zur Verfügung gestellt. \*
+<sup>3</sup> … \*
 
 ###### § 11a \* Verpflegung
 
@@ -187,24 +173,7 @@ beschliesst:
 
 <sup>2</sup> Dritte haben für die Verpflegung marktgerechte Preise zu bezahlen.
 
-###### § 11b \* Beherbergung
-
-<sup>1</sup> Lernende in der beruflichen Grundbildung sowie Kursteilnehmende in der höheren Berufsbildung und in der berufsorientierten Weiterbildung haben für die Beherbergung pro Nacht folgende Gebühren zu entrichten:
-
-| Leistung | pro Person mit Lavabo (Dusche und WC auf Etage) | pro Person mit Lavabo, Dusche und WC |
-|---|---|---|
-| Doppelzimmer komplett (mit Frühstück und Frottierwäsche) | Fr. 45.– bis Fr. 65.– | Fr. 55.– bis Fr. 75.– |
-| Doppelzimmer komplett in Einzelbelegung | Fr. 55.– bis Fr. 75.– | Fr. 75.– bis Fr. 95.– |
-| Doppelzimmer in Einzelbelegung ohne Frühstück und ohne Frottierwäsche | Fr. 35.– bis Fr. 55.– | Fr. 65.– bis Fr. 85.– |
-| Übernachtung im Schlafsack (3–4 Personen pro Zimmer; ohne Frühstück und Frottierwäsche) | Fr. 25.– bis Fr. 45.– | Fr. 30.– bis Fr. 50.– |
-
-<sup>2</sup> Dritte haben für die Beherbergung pro Nacht folgende Gebühren zu entrichten:
-
-| Leistung | pro Person mit Lavabo (Dusche und WC auf Etage) | pro Person mit Lavabo, Dusche und WC im Zimmer |
-|---|---|---|
-| Doppelzimmer komplett (mit Frühstück und Frottierwäsche) | Fr. 55.– bis Fr. 75.– | Fr. 70.– bis Fr. 90.– |
-| Doppelzimmer komplett in Einzelbelegung | Fr. 70.– bis Fr. 90.– | Fr. 90.– bis Fr. 110.– |
-| Übernachtung im Schlafsack (3–4 Personen pro Zimmer; ohne Frühstück und Frottierwäsche) | Fr. 25.– bis Fr. 45.– | Fr. 30.– bis Fr. 50.– |
+###### § 11b \* …
 
 # 6. Schlussbestimmung
 
@@ -266,6 +235,13 @@ Grünenfelder
 | 20.03.2019 | 01.05.2019 | § 11a | eingefügt | 2019/2-05 |
 | 20.03.2019 | 01.05.2019 | § 11b | eingefügt | 2019/2-05 |
 | 15.12.2021 | 01.08.2022 | § 8b Abs. 2 | eingefügt | 2022/05-03 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8d | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8e Abs. 2 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8g | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8h | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 11 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 11b | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -273,6 +249,7 @@ Grünenfelder
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.08.2012 | Erstfassung | 2012/4-04 |
 | Ingress | 20.03.2019 | 01.05.2019 | geändert | 2019/2-05 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 2 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-05 |
 | § 2 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-05 |
 | § 2 Abs. 2 | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
@@ -295,21 +272,25 @@ Grünenfelder
 | Titel 3<sup>bis</sup>.2. | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8c | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8d | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
+| § 8d | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | Titel 3<sup>bis</sup>.3. | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8e | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
+| § 8e Abs. 2 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | Titel 3<sup>ter</sup>. | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8f | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 8g | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
+| § 8g | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 8h | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
+| § 8h | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 11 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-05 |
 | § 11 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-05 |
 | § 11 Abs. 2 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-05 |
 | § 11 Abs. 3 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-05 |
+| § 11 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 11a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
 | § 11b | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-05 |
+| § 11b | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SAR 422.200
 [^2]: SAR 910.200
-[^3]: SAR 661.110
-[^4]: Diese Grundlagen können unter www.agri-job.ch abgerufen werden.
-[^5]: SAR 661.153
+[^3]: Diese Grundlagen können unter www.agri-job.ch abgerufen werden.
