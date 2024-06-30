@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/1558/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/3507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 07.12.1994 (Stand 01.01.2013)
+Vom 07.12.1994 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^1] sowie gestützt auf § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
+in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^1], \*
 
 beschliesst:
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### § 9 Kosten
 
-<sup>1</sup> Die Kosten des Verfahrens vor dem Spezialverwaltungsgericht und dem Verwaltungsgericht bestimmen sich nach dem Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^3]. \*
+<sup>1</sup> Die Kosten des Verfahrens vor dem Spezialverwaltungsgericht und dem Verwaltungsgericht bestimmen sich nach dem Gebührendekret (GebührD) vom 19. September 2023[^2]. \*
 
 # 4. Quellensteuer
 
@@ -123,7 +123,7 @@ beschliesst:
 
 ###### § 18a \* Beschwerdeverfahren
 
-<sup>1</sup> Soweit das Bundesrecht keine abweichenden Vorschriften kennt, richtet sich der Rechtsschutz gegen Entscheide des Kantonalen Steueramts nach den gleichen Bestimmungen wie für Erlassentscheide betreffend Kantons- und Gemeindesteuern (§ 231 Abs. 2–4 des Steuergesetzes vom 15. Dezember 1998[^4]).
+<sup>1</sup> Soweit das Bundesrecht keine abweichenden Vorschriften kennt, richtet sich der Rechtsschutz gegen Entscheide des Kantonalen Steueramts nach den gleichen Bestimmungen wie für Erlassentscheide betreffend Kantons- und Gemeindesteuern (§ 231 Abs. 2–4 des Steuergesetzes vom 15. Dezember 1998[^3]).
 
 ###### § 19 Löschung im Handelsregister (Art. 171 DBG)
 
@@ -137,11 +137,7 @@ beschliesst:
 
 <sup>3</sup> Die freiwillige Sicherstellung hat in einer gemäss Art. 169 Abs. 2 DBG vorgesehenen Form zu erfolgen.
 
-###### § 20a \* Gebühren
-
-<sup>1</sup> Für die Behandlung von Gesuchen um Zustimmung zum Eintrag im Grundbuch nach Art. 172 DBG erhebt das Kantonale Steueramt, je nach Aufwand, Gebühren zwischen Fr. 50.– und Fr. 200.–.
-
-<sup>2</sup> Rechtskräftige Verfügungen über Gebühren sind vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^5] gleichgestellt.
+###### § 20a \* …
 
 ###### § 21 Haftungsverfügungen
 
@@ -173,11 +169,7 @@ beschliesst:
 
 # 9. Schlussbestimmungen und Inkrafttreten
 
-###### § 26 Bisheriges Recht
-
-<sup>1</sup> Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983[^6] wird aufgehoben.
-
-<sup>2</sup> Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983 bleibt anwendbar, soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung der direkten Bundessteuer vom 9. Dezember 1940 mit seitherigen Änderungen anwendbar bleiben.
+###### § 26 \* …
 
 ###### § 27 Inkrafttreten
 
@@ -214,6 +206,10 @@ Bd. 14 S. 721
 | 27.06.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 9 Abs. 1 | geändert | 2012/5-09 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 9 Abs. 1 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 20a | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -221,6 +217,7 @@ Bd. 14 S. 721
 |---|---|---|---|---|
 | Erlass | 07.12.1994 | 01.01.1995 | Erstfassung | Bd. 14 S. 721 |
 | Ingress | 18.11.1998 | 01.01.1999 | geändert | 1998 S.315 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 2 Abs. 1, lit. c) | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 2a | 28.06.2000 | 01.01.2001 | eingefügt | 2000 S.157 |
 | § 5 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
@@ -229,13 +226,13 @@ Bd. 14 S. 721
 | § 7 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 467 |
 | § 7 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 9 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 9 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 18a | 12.11.2008 | 01.01.2009 | eingefügt | 2008 S. 515 |
 | § 20a | 18.11.1998 | 01.01.1999 | eingefügt | 1998 S. 315 |
+| § 20a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 25 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 26 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SR 642.11
-[^2]: SAR 661.110
-[^3]: SAR 221.150
-[^4]: SAR 651.100
-[^5]: SR 281.1
-[^6]: AGS Bd. 11 S. 89
+[^2]: SAR 662.110
+[^3]: SAR 651.100
