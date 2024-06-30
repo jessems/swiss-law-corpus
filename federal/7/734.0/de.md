@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen Schwach- und Starkstromanlagen (Elektrizitätsgesetz, EleG)"
 short: "EleG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20230901/de/xml/fedlex-data-admin-ch-eli-cc-19-259_252_257-20230901-de-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20240701/de/xml/fedlex-data-admin-ch-eli-cc-19-259_252_257-20240701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>betreffend die elektrischen Schwach- <br>und Starkstromanlagen
 
 (Elektrizitätsgesetz, EleG)[^1]
 
-vom 24. Juni 1902 (Stand am 1. September 2023)
+vom 24. Juni 1902 (Stand am 1. Juli 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -361,18 +361,22 @@ Das vereinfachte Plangenehmigungsverfahren wird angewendet bei:
 
 Die Kontrolle über die Ausführung der in Artikel 3 erwähnten Vorschriften wird übertragen:
 
-- 1. für die elektrischen Eisenbahnen mit Inbegriff der Bahnkreuzungen durch elektrische Starkstromleitungen und der Längsführung solcher neben Eisenbahnen sowie Kreuzung elektrischer Bahnen durch Schwachstromleitungen, dem Bundesamt für Verkehr;
-- 2. für die übrigen Schwachstrom- und Starkstromanlagen mit Inbegriff der elektrischen Maschinen einem vom Bundesrat zu bezeichnenden Inspektorat[^69].
+- a.
+  dem Bundesamt für Verkehr für:
+  - 1. die bahnspezifischen elektrischen Installationen und Anlagen,
+  - 2. die elektrischen Installationen und Anlagen, die für den sicheren und zuverlässigen Eisenbahnbetrieb erforderlich sind,
+  - 3. die elektrischen Teile und Systeme von Eisenbahnfahrzeugen;
+- b. einem vom Bundesrat zu bezeichnenden Inspektorat für die übrigen elektrischen Installationen und Anlagen sowie für die elektrischen Erzeugnisse.
 
-###### Art. 22[^70]
+###### Art. 22[^69]
 
 Der Bundesrat kann anstelle der beiden Kontrollstellen nach Artikel 21 ein einziges Inspektorat einsetzen.
 
-###### Art. 23[^71]
+###### Art. 23[^70]
 
 Gegen die Verfügungen der Genehmigungsbehörden nach Artikel 16 und der Kontrollstellen nach Artikel 21 kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
-###### Art. 24[^72]
+###### Art. 24[^71]
 
 Bei Differenzen zwischen den Kontrollstellen nach Artikel 21 entscheidet das UVEK.
 
@@ -380,17 +384,17 @@ Bei Differenzen zwischen den Kontrollstellen nach Artikel 21 entscheidet das UVE
 
 Die Starkstromanlagen haben dem Inspektorat das statistische Material technischer Natur zu liefern, welches für die Erstellung einer einheitlichen Statistik erforderlich ist.
 
-###### Art. 25a[^73]
+###### Art. 25a[^72]
 
 <sup>1</sup> Die mit dem Vollzug betrauten Stellen bearbeiten die für die Anwendung dieses Gesetzes erforderlichen Personendaten einschliesslich der Daten über administrative und strafrechtliche Verfolgung und Sanktionen nach den Artikeln 55 ff.
 
-<sup>2</sup> Sie können die Daten untereinander austauschen, soweit dies für den einheitlichen Vollzug dieses Gesetzes erforderlich ist.[^74]
+<sup>2</sup> Sie können die Daten untereinander austauschen, soweit dies für den einheitlichen Vollzug dieses Gesetzes erforderlich ist.[^73]
 
 ###### Art. 26
 
 Die in Abschnitt IV vorgesehene Kontrolle erstreckt sich nicht auf die Hausinstallationen. Dagegen wird derjenige, welcher elektrische Kraft an Hausinstallationen abgibt, verpflichtet, sich über die Ausübung einer solchen Kontrolle beim Inspektorat auszuweisen, und es kann diese Kontrolle einer Nachprüfung unterzogen werden.
 
-###### Art. 26a[^75]
+###### Art. 26a[^74]
 
 <sup>1</sup> Die Betriebsinhaber dokumentieren gemäss den Vorgaben des BFE ihre elektrischen Anlagen mit einer Nennspannung von über 36 kV in Form von Geodaten und stellen die Geodaten dem BFE zu.
 
@@ -398,7 +402,7 @@ Die in Abschnitt IV vorgesehene Kontrolle erstreckt sich nicht auf die Hausinsta
 
 <sup>3</sup> Der Bundesrat kann elektrische Anlagen mit einer Nennspannung von bis 36 kV ebenfalls der Dokumentationspflicht nach Absatz 1 unterstellen. Er bestimmt die Berechtigungen zum Zugriff auf diese Daten.
 
-# V. Haftpflichtbestimmungen[^76]
+# V. Haftpflichtbestimmungen[^75]
 
 ###### Art. 27
 
@@ -419,7 +423,7 @@ Besteht die elektrische Anlage aus mehreren Teilen mit verschiedenen Betriebsinh
 
 ###### Art. 29
 
-In Fällen von Sachbeschädigung infolge eines durch den Betrieb einer elektrischen Anlage verursachten Brandes gelten die Bestimmungen des Obligationenrechtes[^77].
+In Fällen von Sachbeschädigung infolge eines durch den Betrieb einer elektrischen Anlage verursachten Brandes gelten die Bestimmungen des Obligationenrechtes[^76].
 
 ###### Art. 30
 
@@ -431,9 +435,9 @@ Wenn elektrische Anlagen sich gegenseitig schädigen, so ist der Schaden, sofern
 
 ###### Art. 32
 
-<sup>1</sup> Der Betriebsinhaber der Stark- oder Schwachstromanlage ist verpflichtet, von jeder vorgefallenen erheblichen Personenbeschädigung, sowie von jeder erheblichen Sachenbeschädigung gegenüber Dritten, sofort der nach Artikel 4 des Bundesgesetzes vom 23. März 1877[^78] betreffend die Arbeit in den Fabriken zuständig erklärten Lokalbehörde Anzeige zu machen.
+<sup>1</sup> Der Betriebsinhaber der Stark- oder Schwachstromanlage ist verpflichtet, von jeder vorgefallenen erheblichen Personenbeschädigung, sowie von jeder erheblichen Sachenbeschädigung gegenüber Dritten, sofort der nach Artikel 4 des Bundesgesetzes vom 23. März 1877[^77] betreffend die Arbeit in den Fabriken zuständig erklärten Lokalbehörde Anzeige zu machen.
 
-<sup>2</sup> Diese leitet über die Ursache und die Folgen der ihr bekannt gewordenen erheblichen Unfälle unverzüglich eine amtliche Untersuchung ein; in wichtigeren Fällen kann sie Sachverständige beiziehen. Sie gibt der kantonalen Regierung zu Handen des UVEK vom Vorfall Kenntnis.[^79]
+<sup>2</sup> Diese leitet über die Ursache und die Folgen der ihr bekannt gewordenen erheblichen Unfälle unverzüglich eine amtliche Untersuchung ein; in wichtigeren Fällen kann sie Sachverständige beiziehen. Sie gibt der kantonalen Regierung zu Handen des UVEK vom Vorfall Kenntnis.[^78]
 
 ###### Art. 33
 
@@ -451,15 +455,15 @@ Wenn nachgewiesen werden kann, dass der Getötete oder Verletzte oder der an sei
 
 ###### Art. 36
 
-<sup>1</sup> Für die Bemessung der Entschädigungen sind die Bestimmungen des Obligationenrechtes[^80] massgebend.
+<sup>1</sup> Für die Bemessung der Entschädigungen sind die Bestimmungen des Obligationenrechtes[^79] massgebend.
 
 <sup>2</sup> Bei Personenbeschädigungen ist als Ersatz für den zukünftigen Unterhalt oder Erwerb nach dem Ermessen des Gerichtes entweder eine Kapitalsumme oder eine jährliche Rente zuzusprechen.
 
 <sup>3</sup> Wenn im Momente der Urteilsfällung die Folgen einer Körperverletzung noch nicht genügend klar vorliegen, so kann der Richter ausnahmsweise sowohl für den Fall des nachfolgenden Todes oder einer Verschlimmerung als auch im Falle einer Verbesserung des Gesundheitszustandes des Verletzten eine spätere Berichtigung des Urteils vorbehalten. Ein bezügliches Begehren muss längstens innert Jahresfrist nach Ausfällung des Urteils gestellt werden.
 
-###### Art. 37[^81]
+###### Art. 37[^80]
 
-Die in diesem Gesetz erwähnten Schadenersatzansprüche für Personen und Sachen verjähren nach den Bestimmungen des Obligationenrechts[^82] über die unerlaubten Handlungen.
+Die in diesem Gesetz erwähnten Schadenersatzansprüche für Personen und Sachen verjähren nach den Bestimmungen des Obligationenrechts[^81] über die unerlaubten Handlungen.
 
 ###### Art. 38
 
@@ -469,74 +473,74 @@ Bei Streitigkeiten über solche Schadenersatzansprüche haben die Gerichte über
 
 Reglemente, Publikationen oder spezielle Vereinbarungen, durch welche die Haftpflicht nach den Bestimmungen dieses Gesetzes zum voraus wegbedungen oder beschränkt wird, haben keine rechtliche Wirkung.
 
-###### Art. 40[^83]
+###### Art. 40[^82]
 
 ###### Art. 41
 
 Die Haftpflichtbestimmungen des Abschnitts V finden keine Anwendung auf elektrische Hausinstallationen.
 
-# VI. Enteignung[^84]
+# VI. Enteignung[^83]
 
-###### Art. 42[^85]
+###### Art. 42[^84]
 
-###### Art. 43[^86]
+###### Art. 43[^85]
 
 <sup>1</sup> Der Unternehmung, die um eine Plangenehmigung nachsucht, steht das Enteignungsrecht zu.
 
 <sup>2</sup> Das UVEK kann den Bezügern von elektrischer Energie das Enteignungsrecht erteilen.
 
-###### Art. 44[^87]
+###### Art. 44[^86]
 
 Das Enteignungsrecht kann für die Erstellung und Änderung von Einrichtungen zur Fortleitung und Verteilung elektrischer Energie und der für deren Betrieb notwendigen Schwachstromanlagen im Einzelfall geltend gemacht werden.
 
-###### Art. 45[^88]
+###### Art. 45[^87]
 
-<sup>1</sup> Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG[^89] durchgeführt.[^90]
+<sup>1</sup> Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG[^88] durchgeführt.[^89]
 
-<sup>2</sup> …[^91]
+<sup>2</sup> …[^90]
 
 <sup>3</sup> Der Präsident der Schätzungskommission kann gestützt auf einen vollstreckbaren Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
 
-###### Art. 46–50[^92]
+###### Art. 46–50[^91]
 
-###### Art. 51–52[^93]
+###### Art. 51–52[^92]
 
-###### Art. 53[^94]
+###### Art. 53[^93]
 
-###### Art. 53<sup>bis</sup>[^95]
+###### Art. 53<sup>bis</sup>[^94]
 
-###### Art. 54[^96]
+###### Art. 54[^95]
 
 # VII. Strafbestimmungen
 
-###### Art. 55[^97]
+###### Art. 55[^96]
 
 <sup>1</sup>
 
-Mit Busse bis zu 100 000 Franken wird bestraft, sofern nicht nach dem Strafgesetzbuch[^98] eine schwerere Strafe verwirkt ist, wer vorsätzlich:
+Mit Busse bis zu 100 000 Franken wird bestraft, sofern nicht nach dem Strafgesetzbuch[^97] eine schwerere Strafe verwirkt ist, wer vorsätzlich:
 
-- a.[^99] als Betriebsinhaber eine elektrische Anlage ohne die nach Artikel 16 erforderliche Plangenehmigung erstellt, ändert oder sie erstellen oder ändern lässt;
+- a.[^98] als Betriebsinhaber eine elektrische Anlage ohne die nach Artikel 16 erforderliche Plangenehmigung erstellt, ändert oder sie erstellen oder ändern lässt;
 - b. eine elektrische Anlage, die auf Weisung der zuständigen Kontrollstelle wegen gefährlicher Mängel spannungslos gemacht worden ist, eigenmächtig in Betrieb setzt oder setzen lässt;
-- c.[^100] ein elektrisches Gerät, das die Anforderungen an die elektromagnetische Verträglichkeit nicht erfüllt, importiert, anbietet oder auf dem Markt bereitstellt;
-- d.[^101] ein elektrisches Gerät oder eine ortsfeste Anlage, das oder die die Anforderungen an die elektromagnetische Verträglichkeit nicht erfüllt, in Betrieb nimmt, erstellt oder verwendet.
+- c.[^99] ein elektrisches Gerät, das die Anforderungen an die elektromagnetische Verträglichkeit nicht erfüllt, importiert, anbietet oder auf dem Markt bereitstellt;
+- d.[^100] ein elektrisches Gerät oder eine ortsfeste Anlage, das oder die die Anforderungen an die elektromagnetische Verträglichkeit nicht erfüllt, in Betrieb nimmt, erstellt oder verwendet.
 
-<sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken*.*[^102]
+<sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken*.*[^101]
 
-<sup>2</sup> <sup>bis</sup> Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^103] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.[^104]
+<sup>2bis</sup> Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^102] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.[^103]
 
 <sup>3</sup> Der Bundesrat kann Widerhandlungen gegen Ausführungsvorschriften, durch welche bestimmte Tätigkeiten bewilligungspflichtig erklärt werden, mit den gleichen Strafen bedrohen.
 
-###### Art. 56[^105]
+###### Art. 56[^104]
 
 <sup>1</sup> Wer trotz Mahnung und Hinweis auf die Strafdrohung dieses Artikels einer Vorschrift dieses Gesetzes oder einer dazu erlassenen Verordnung oder einer auf Grund einer solchen Vorschrift getroffenen amtlichen Verfügung nicht nachkommt, wird mit Ordnungsbusse bis zu 5000 Franken bestraft.
 
-<sup>2</sup> Vorbehalten bleibt die Überweisung an den Strafrichter auf Grund von Artikel 285 oder 286 des Strafgesetzbuches[^106].
+<sup>2</sup> Vorbehalten bleibt die Überweisung an den Strafrichter auf Grund von Artikel 285 oder 286 des Strafgesetzbuches[^105].
 
-###### Art. 57[^107]
+###### Art. 57[^106]
 
 <sup>1</sup>
 
-Das Bundesgesetz vom 22. März 1974[^108] über das Verwaltungsstrafrecht findet Anwendung. Für die Verfolgung und die Beurteilung von Widerhandlungen gegen Bestimmungen des vorliegenden Gesetzes sowie für den Vollzug der Entscheide zuständige Verwaltungsbehörde ist:
+Das Bundesgesetz vom 22. März 1974[^107] über das Verwaltungsstrafrecht findet Anwendung. Für die Verfolgung und die Beurteilung von Widerhandlungen gegen Bestimmungen des vorliegenden Gesetzes sowie für den Vollzug der Entscheide zuständige Verwaltungsbehörde ist:
 
 - a. betreffend Artikel 55 Absatz 1 Buchstaben a und b: das BFE;
 - b. betreffend Artikel 55 Absatz 1 Buchstaben c und d: das Bundesamt für Kommunikation.
@@ -545,31 +549,31 @@ Das Bundesgesetz vom 22. März 1974[^108] über das Verwaltungsstrafrecht findet
 
 <sup>3</sup> Absatz 1 ist für die Bestimmung der zuständigen Verwaltungsbehörde nach Artikel 56 sinngemäss anwendbar.
 
-<sup>4</sup> Wird beim Bau oder Betrieb von Eisenbahnen oder anderen öffentlichen konzessionierten Transportunternehmen eine in den Aufsichtsbereich der Eisenbahnaufsichtsbehörde fallende Widerhandlung im Sinne der Artikel 55 Absatz 1 Buchstaben a und b sowie 56 begangen, so wird die Strafverfolgung auf Anzeige dieser Behörde eingeleitet. Die Zuständigkeit zur Strafverfolgung richtet sich nach Artikel 88*a* des Eisenbahngesetzes vom 20. Dezember 1957[^109].
+<sup>4</sup> Wird beim Bau oder Betrieb von Eisenbahnen oder anderen öffentlichen konzessionierten Transportunternehmen eine in den Aufsichtsbereich der Eisenbahnaufsichtsbehörde fallende Widerhandlung im Sinne der Artikel 55 Absatz 1 Buchstaben a und b sowie 56 begangen, so wird die Strafverfolgung auf Anzeige dieser Behörde eingeleitet. Die Zuständigkeit zur Strafverfolgung richtet sich nach Artikel 88*a* des Eisenbahngesetzes vom 20. Dezember 1957[^108].
 
-###### Art. 58–59[^110]
+###### Art. 58–59[^109]
 
-###### Art. 60[^111]
+###### Art. 60[^110]
 
 # VIII. Schlussbestimmungen
 
 ###### Art. 61
 
-Das Bundesgesetz vom 26. Juni 1889[^112] betreffend die Erstellung von Telegraphen- und Telephonlinien und der Artikel 66 des Bundesstrafrechtes der Schweizerischen Eidgenossenschaft vom 4. Februar 1853[^113] werden mit dem Inkrafttreten des gegenwärtigen Gesetzes aufgehoben.
+Das Bundesgesetz vom 26. Juni 1889[^111] betreffend die Erstellung von Telegraphen- und Telephonlinien und der Artikel 66 des Bundesstrafrechtes der Schweizerischen Eidgenossenschaft vom 4. Februar 1853[^112] werden mit dem Inkrafttreten des gegenwärtigen Gesetzes aufgehoben.
 
-###### Art. 62[^114]
+###### Art. 62[^113]
 
-###### Art. 63[^115]
+###### Art. 63[^114]
 
 <sup>1</sup> Gesuche, die bei Inkrafttreten der Änderung vom 18. Juni 1999 dieses Gesetzes hängig sind, werden nach neuem Verfahrensrecht beurteilt. Bei Enteignungen ist nötigenfalls das Einspracheverfahren nachzuholen.
 
 <sup>2</sup> Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 
-###### Art. 64[^116]
+###### Art. 64[^115]
 
 Artikel 15*c* ist nicht anwendbar für Plangenehmigungsgesuche, die vor dem Inkrafttreten der Änderung vom 15. Dezember 2017 eingereicht wurden.
 
-Datum des Inkrafttretens:[^117] 1. Februar 1903
+Datum des Inkrafttretens:[^116] 1. Februar 1903
 
 Art. 19: 17. Oktober 1902
 
@@ -640,53 +644,52 @@ Art. 19: 17. Oktober 1902
 [^65]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
 [^66]: SR 711
 [^67]: Aufgehoben durch Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
-[^68]: Fassung gemäss Anhang Ziff. 11 des Telekommunikationsunternehmungsgesetzes vom 30. April 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2480; BBl 1996 III 1306).
-[^69]: Ausdruck gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^70]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^71]: Fassung gemäss Anhang Ziff. 72 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^72]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^73]: Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^74]: Fassung gemäss Anhang 1 Ziff. II 58 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^75]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^76]: Soweit sie das Verhältnis des Betriebsinhabers zu seinen obligatorisch versicherten Arbeitnehmern betreffen, sind diese Bestimmungen aufgehoben durch Art. 128 Ziff. 2 des Krankenversicherungsgesetzes [BS 8 281] und Art. 44 Abs. 2 des Unfallversicherungsgesetzes (SR 832.20).
-[^77]: [AS 5 635, 11 490, 24 719 Art. 103 Abs. 1. AS 27 317 UeB I, 53 185 am Schluss, Art. 18 Schl- und UeB zu den Tit. XXIV–XXXIII]. Heute: die Bestimmungen des OR (SR 220).
-[^78]: [AS 3 241; 21 386. BS 8 3 Art. 95 Abs. 1]. Obschon das bestehende Bundesrecht keine der genannten Vorschrift entsprechende Bestimmung enthält, finden die Vorschriften dieses Art. 32 noch weiter Anwendung.
-[^79]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^80]: Heute: die Bestimmungen des OR (SR 220).
-[^81]: Fassung gemäss Anhang Ziff. 11 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^82]: SR 220
-[^83]: Aufgehoben durch Art. 128 des BG vom 13. Juni 1911 über die Krankenversicherung, mit Wirkung seit 1. April 1918 (BS 8 281).
-[^84]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^85]: Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^86]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^87]: Fassung gemäss Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
-[^88]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^89]: SR 711
-[^90]: Fassung gemäss Anhang Ziff. 12 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^91]: Aufgehoben durch Anhang Ziff. 12 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^92]: Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^93]: Aufgehoben durch Art. 121 Bst. c des Enteignungsgesetzes vom 20. Juni 1930, mit Wirkung seit 1. Jan. 1932 (AS 47 689; BBl 1926 II 1).
-[^94]: Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^95]: Eingefügt durch Art. 121 Bst. e des Enteignungsgesetzes vom 20. Juni 1930 (AS 47 689; BBl 1926 II 1). Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^96]: Aufgehoben durch Art. 121 Bst. f des Enteignungsgesetzes vom 20. Juni 1930, mit Wirkung seit 1. Jan. 1932 (AS 47 689; BBl 1926 II 1).
-[^97]: Fassung gemäss Anhang Ziff. 1 des Stromversorgungsgesetzes vom 23. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
-[^98]: SR 311.0
-[^99]: Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^68]: Fassung gemäss Ziff. II des BG vom 29. Sept. 2023 (Umsetzung der technischen Säule des 4. EU-Eisenbahnpakets), in Kraft seit 1. Juli 2024 (AS 2024 152; BBl 2023 703).
+[^69]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^70]: Fassung gemäss Anhang Ziff. 72 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^71]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^72]: Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^73]: Fassung gemäss Anhang 1 Ziff. II 58 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^75]: Soweit sie das Verhältnis des Betriebsinhabers zu seinen obligatorisch versicherten Arbeitnehmern betreffen, sind diese Bestimmungen aufgehoben durch Art. 128 Ziff. 2 des Krankenversicherungsgesetzes [BS 8 281] und Art. 44 Abs. 2 des Unfallversicherungsgesetzes (SR 832.20).
+[^76]: [AS 5 635, 11 490, 24 719 Art. 103 Abs. 1. AS 27 317 UeB I, 53 185 am Schluss, Art. 18 Schl- und UeB zu den Tit. XXIV–XXXIII]. Heute: die Bestimmungen des OR (SR 220).
+[^77]: [AS 3 241; 21 386. BS 8 3 Art. 95 Abs. 1]. Obschon das bestehende Bundesrecht keine der genannten Vorschrift entsprechende Bestimmung enthält, finden die Vorschriften dieses Art. 32 noch weiter Anwendung.
+[^78]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^79]: Heute: die Bestimmungen des OR (SR 220).
+[^80]: Fassung gemäss Anhang Ziff. 11 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^81]: SR 220
+[^82]: Aufgehoben durch Art. 128 des BG vom 13. Juni 1911 über die Krankenversicherung, mit Wirkung seit 1. April 1918 (BS 8 281).
+[^83]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^84]: Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^85]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^86]: Fassung gemäss Anhang Ziff. 3 des Stromversorgungsgesetzes vom 23. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
+[^87]: Fassung gemäss Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^88]: SR 711
+[^89]: Fassung gemäss Anhang Ziff. 12 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^90]: Aufgehoben durch Anhang Ziff. 12 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^91]: Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^92]: Aufgehoben durch Art. 121 Bst. c des Enteignungsgesetzes vom 20. Juni 1930, mit Wirkung seit 1. Jan. 1932 (AS 47 689; BBl 1926 II 1).
+[^93]: Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^94]: Eingefügt durch Art. 121 Bst. e des Enteignungsgesetzes vom 20. Juni 1930 (AS 47 689; BBl 1926 II 1). Aufgehoben durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^95]: Aufgehoben durch Art. 121 Bst. f des Enteignungsgesetzes vom 20. Juni 1930, mit Wirkung seit 1. Jan. 1932 (AS 47 689; BBl 1926 II 1).
+[^96]: Fassung gemäss Anhang Ziff. 1 des Stromversorgungsgesetzes vom 23. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3425; BBl 2005 1611).
+[^97]: SR 311.0
+[^98]: Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^99]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^100]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^101]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^102]: Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^103]: SR 313.0
-[^104]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^105]: Fassung gemäss Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^106]: SR 311.0
-[^107]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^108]: SR 313.0
-[^109]: SR 742.101
-[^110]: Aufgehoben (Art. 398 Abs. 2 Bst. e StGB – BS 3 203). Siehe heute Art. 146 StGB (SR 311.0).
-[^111]: Aufgehoben durch Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^112]: [AS 11 251]
-[^113]: [AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6, 50 685 Art. 342 Abs. 2 Ziff. 3. AS 54 757 Art. 398 Abs. 2 Bst. a]
-[^114]: Aufgehoben durch Ziff. II 30 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^115]: Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^116]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
-[^117]: BRB vom 17. Okt. 1902
+[^101]: Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^102]: SR 313.0
+[^103]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^104]: Fassung gemäss Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^105]: SR 311.0
+[^106]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^107]: SR 313.0
+[^108]: SR 742.101
+[^109]: Aufgehoben (Art. 398 Abs. 2 Bst. e StGB – BS 3 203). Siehe heute Art. 146 StGB (SR 311.0).
+[^110]: Aufgehoben durch Ziff. 12 des Anhangs zum BG vom 22. März 1974 über das Verwaltungsstrafrecht, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^111]: [AS 11 251]
+[^112]: [AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6, 50 685 Art. 342 Abs. 2 Ziff. 3. AS 54 757 Art. 398 Abs. 2 Bst. a]
+[^113]: Aufgehoben durch Ziff. II 30 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^114]: Eingefügt durch Ziff. I 8 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^115]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 über den Um- und Ausbau der Stromnetze, in Kraft seit 1. Juni 2019 (AS 2019 1349; BBl 2016 3865).
+[^116]: BRB vom 17. Okt. 1902
