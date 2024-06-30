@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.170"
 title: "Dekret über die Zivilstandskreise"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/235064/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/118"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Zivilstandskreise
-Vom 4. November 2003 (Stand 1. Januar 2022)
+Vom 4. November 2003 (Stand 1. Juli 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 7 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
@@ -43,7 +43,6 @@ i.V. MEIER
 SAR 210.300
 
 * Änderungstabellen am Schluss des Erlasses
-2003 S. 315
 
 1
 
@@ -51,64 +50,84 @@ SAR 210.300
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+04.11.2003
 20.08.2013
 27.06.2017
 14.09.2021
+26.03.2024
 
 2
 
 Inkrafttreten
+01.01.2004
 01.01.2014
 01.01.2018
 01.01.2022
+01.07.2024
 
 Element
+Erlass
 Anhang 1
 Ingress
 Anhang 1
+Anhang 1
 
 Änderung
+Erstfassung
 Inhalt geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+2003 S. 315
 2013/7-07
 2017/9-11
 2021/18-10
+2024/05-03
 
 210.170
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
+Anhang 1
 Anhang 1
 Anhang 1
 
 Beschluss
+04.11.2003
 27.06.2017
 20.08.2013
 14.09.2021
+26.03.2024
 
 Inkrafttreten
+01.01.2004
 01.01.2018
 01.01.2014
 01.01.2022
+01.07.2024
 
 Änderung
+Erstfassung
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2003 S. 315
 2017/9-11
 2013/7-07
 2021/18-10
+2024/05-03
 
 3
 
 210.170
-Anhang 1) (Stand 1. Januar 2024)
+Anhang 1) (Stand 1. Juli 2024)
 
 Verzeichnis der Zivilstandskreise
 Name
@@ -126,19 +145,13 @@ Aarau, Biberstein, Buchs, Densbüren,
 Erlinsbach, Gränichen, Küttigen,
 Oberentfelden, Suhr, Unterentfelden
 
-Aarburg
-
-Aarburg
-
-Aarburg, Oftringen
-
 Baden
 
 Baden
 
-Baden 2, Birmenstorf, Ennetbaden,
-Freienwil, Gebenstorf, Obersiggenthal,
-Turgi 3, Untersiggenthal, Würenlingen
+Baden, Birmenstorf, Ennetbaden, Freienwil,
+Gebenstorf, Obersiggenthal,
+Untersiggenthal, Würenlingen
 
 Bremgarten
 
@@ -164,36 +177,19 @@ Laufenburg
 
 Laufenburg
 
-Böztal, Eiken, Frick, Gansingen, GipfOberfrick, Herznach 4, Kaisten, Laufenburg,
-Mettauertal, Münchwilen, Oberhof,
-Oeschgen, Schwaderloch, Sisseln, Ueken 5,
+Böztal, Eiken, Frick, Gansingen, GipfOberfrick, Herznach-Ueken, Kaisten,
+Laufenburg, Mettauertal, Münchwilen,
+Oberhof, Oeschgen, Schwaderloch, Sisseln,
 Wittnau, Wölflinswil, Zeihen
 
 1
 
-2
-
-3
-
-4
-
-5
-
 Anhang zum Dekret über die Zivilstandskreise vom 4. November 2003 (SAR 210.170)
 (AGS 2013/7-7)
-Zusammenschluss der Gemeinden Baden und Turgi zur Gemeinde Baden per 1. Januar
-2024, genehmigt durch den Grossen Rat am 12. September 2023 (GRB 2023-1006)
-Zusammenschluss der Gemeinden Baden und Turgi zur Gemeinde Baden per 1. Januar
-2024, genehmigt durch den Grossen Rat am 12. September 2023 (GRB 2023-1006)
-Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
-1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
-Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
-1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
 
 1
 
 210.170
-
 Name des Kreises Sitz des Amtes
 
 Kreisgemeinden
@@ -230,10 +226,10 @@ Menziken
 
 Menziken
 
-Beinwil am See, Birrwil, Burg 1,
-Dürrenäsch, Gontenschwil, Leimbach,
-Leutwil, Menziken 2, Oberkulm, Reinach,
-Teufenthal, Unterkulm, Zetzwil
+Beinwil am See, Birrwil, Dürrenäsch,
+Gontenschwil, Leimbach, Leutwil,
+Menziken, Oberkulm, Reinach, Teufenthal,
+Unterkulm, Zetzwil
 
 Muri
 
@@ -269,19 +265,9 @@ Sins
 Abtwil, Auw, Dietwil, Mühlau, Oberrüti,
 Sins
 
-1
-
 2
-
-2
-
-Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per
-1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
-Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per
-1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
 
 210.170
-
 Name des Kreises Sitz des Amtes
 
 Kreisgemeinden
@@ -304,9 +290,9 @@ Zofingen
 
 Zofingen
 
-Bottenwil, Brittnau, Murgenthal, Rothrist,
-Safenwil, Strengelbach, Vordemwald,
-Zofingen
+Aarburg, Bottenwil, Brittnau, Murgenthal,
+Oftringen, Rothrist, Safenwil, Strengelbach,
+Vordemwald, Zofingen
 
 Zurzach
 
