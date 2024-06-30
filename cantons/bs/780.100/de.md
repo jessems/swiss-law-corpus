@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/235998/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/254468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz
 
 Umweltschutzgesetz Basel-Stadt
 (USG BS)
-Vom 13. März 1991 (Stand 1. August 2022)
+Vom 13. März 1991 (Stand 1. Juli 2024)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 1), auf Antrag seiner
 Kommission,
@@ -222,17 +222,13 @@ umfassen, sofern die zuständigen Behörden beider Kantone zustimmen.
 4
 
 II. Lärm
-§ 11 2)
+§ 11
 
 Lärmempfindlichkeitsstufen
 
 Der Regierungsrat, für die Landgemeinden der Gemeinderat, ordnet die Lärmempfindlichkeitsstufen
 den bestehenden Nutzungszonen zu.
 1
-
-2)
-
-§ 11: Beschlüsse der Kantons- und Gemeindebehörden betreffend Zuordnung von Lärmempfindlichkeitsstufen werden in der SG nicht abgedruckt. Sie können beim Hochbau- und Planungsamt bzw. bei den zuständigen Gemeindeverwaltungen eingesehen werden.
 
 3
 
@@ -263,111 +259,84 @@ der Lärmsituation berücksichtigt werden.
 3
 Schallschutzmassnahmen an Gebäuden müssen eine natürliche Lüftung von Wohnräumen gestatten.
 4
-Der Kanton kann Beiträge an Schallschutzmassnahmen an Gebäuden gewähren, wenn der Immissionsgrenzwert durch den Strassenverkehrslärm überschritten wird. 3)
+Der Kanton kann Beiträge an Schallschutzmassnahmen an Gebäuden gewähren, wenn der Immissionsgrenzwert durch den Strassenverkehrslärm überschritten wird. *
 1
 
 III. Umweltbelastungen aus dem Verkehr
-1. Ziele 4)
-§ 13 5)
+1. Ziele *
+§ 13 *
 
-Förderung umweltfreundlicher Verkehrsmittel und Fortbewegungsarten 6)
+Förderung umweltfreundlicher Verkehrsmittel und Fortbewegungsarten *
 
-Als umweltfreundlich gelten solche Verkehrsmittel und Fortbewegungsarten, die insbesondere flächeneffizient, emissionsarm, klima- und ressourcenschonend sind. 7)
+Als umweltfreundlich gelten solche Verkehrsmittel und Fortbewegungsarten, die insbesondere flächeneffizient, emissionsarm, klima- und ressourcenschonend sind. *
 2
-Der Kanton und die Gemeinden Bettingen und Riehen sorgen dafür, dass 8)
-a) 9)
+Der Kanton und die Gemeinden Bettingen und Riehen sorgen dafür, dass *
+a) *
 die Verkehrsemissionen insgesamt vermindert werden;
-10)
-b)
+b) *
 die Gesamtverkehrsleistung des privaten Motorfahrzeugverkehrs auf Kantonsgebiet ausserhalb von Hochleistungsstrassen auch bei einem Wachstum der Wohnbevölkerung und
 einem Anstieg der Beschäftigungszahl nicht zunimmt;
-c) 11)
+c) *
 umweltfreundliche Verkehrsmittel und Fortbewegungsarten bevorzugt behandelt werden;
-12)
-d)
+d) *
 die Gesamtverkehrsleistung auf Kantonsgebiet ausserhalb der Hochleistungsstrassen bis
 2050 ausschliesslich mit Verkehrsmitteln und Fortbewegungsarten abgewickelt wird, die
 emissionsarm, klima- und ressourcenschonend sind;
-e) 13)
+e) *
 alle Verkehrsteilnehmerinnen und Verkehrsteilnehmer vor Gefährdungen und vermeidbaren Behinderungen geschützt werden.
 1
 
-Der Regierungsrat legt für das Ziel gemäss Abs. 2 lit. d im Einklang mit der Energiegesetzgebung geeignete Ziele fest. 14)
-3
-
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-
-§ 12 Abs. 4 beigefügt durch GRB vom 15. 12. 2004 (wirksam seit 30. 1. 2005; Ratschlag Nr. 9380).
-1. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Ge schäftsnr. 08.2004).
-§ 13 in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäfts nr. 08.2004).
-Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-
+Der Regierungsrat legt für das Ziel gemäss Abs. 2 lit. d im Einklang mit der Energiegesetzgebung geeignete Ziele fest. *
 4
-
-Umweltschutzgesetz
-
-780.100
-
 Wird die Kapazität des Hochleistungsstrassennetzes auf Kantonsgebiet erhöht, ergreift der Kanton
 Massnahmen, um das übrige Strassennetz im Gegenzug in gleichem Masse dauerhaft von Verkehr zu
-entlasten. 15)
+entlasten. *
 5
 Der Kanton und die Gemeinden Bettingen und Riehen ergreifen insbesondere folgende Massnahmen,
-um die Zielsetzungen gemäss Abs. 2 bis 4 zu erfüllen: 16)
+um die Zielsetzungen gemäss Abs. 2 bis 4 zu erfüllen: *
 a)
 bauliche Anpassungen der Verkehrsinfrastruktur sowie betriebliche Massnahmen, die die
 Nutzung des Strassenraumes optimieren;
 b)
 verkehrslenkende Massnahmen, insbesondere die Kanalisierung des privaten
 Motorfahrzeugverkehrs auf verkehrsorientierte Strassen;
-c)
-verkehrsbeschränkende Massnahmen wie die Verminderung und Beruhigung des privaten
-Motorfahrzeugverkehrs auf den siedlungsorientierten Strassen;
-d)
-Fördermassnahmen zugunsten von umweltfreundlichen Verkehrsmitteln.
+3
+
 4
 
-Der Kanton erhebt periodisch die auf dem gesamten Kantonsgebiet erbrachten Strassenverkehrsleistungen und unterscheidet dabei nach Strassenkategorien und Fortbewegungsarten. 17)
+Umweltschutzgesetz
+
+c)
+d)
+
+780.100
+
+verkehrsbeschränkende Massnahmen wie die Verminderung und Beruhigung des privaten
+Motorfahrzeugverkehrs auf den siedlungsorientierten Strassen;
+Fördermassnahmen zugunsten von umweltfreundlichen Verkehrsmitteln.
+
+Der Kanton erhebt periodisch die auf dem gesamten Kantonsgebiet erbrachten Strassenverkehrsleistungen und unterscheidet dabei nach Strassenkategorien und Fortbewegungsarten. *
 7
-Der Kanton ergreift geeignete Massnahmen, damit die Umweltbelastungen durch Eisenbahn-, Flugund Schiffsverkehr möglichst tief gehalten werden. 18)
+Der Kanton ergreift geeignete Massnahmen, damit die Umweltbelastungen durch Eisenbahn-, Flugund Schiffsverkehr möglichst tief gehalten werden. *
 8
 Der Kanton ergreift geeignete Massnahmen, um innovative Mobilitätsformen und Mobilitätslösungen
-zu fördern, die zu einer Senkung der Umweltbelastungen beitragen. 19)
+zu fördern, die zu einer Senkung der Umweltbelastungen beitragen. *
 9
-Die vom Bund dem Kanton Basel-Stadt jährlich überwiesenen kantonalen LSVA-Anteile sind vollumfänglich für Massnahmen gemäss Abs.5 zu verwenden. 20)
+Die vom Bund dem Kanton Basel-Stadt jährlich überwiesenen kantonalen LSVA-Anteile sind vollumfänglich für Massnahmen gemäss Abs.5 zu verwenden. *
 6
 
-2. Monitoring 21)
-§ 13 a 22)
+2. Monitoring *
+§ 13 a *
 
 …
 
-3. Massnahmen 23)
-§ 13 b 24)
+3. Massnahmen *
+§ 13 b *
 
 …
 
-4. Rollender privater Motorfahrzeugverkehr 25)
-§ 14 26)
+4. Rollender privater Motorfahrzeugverkehr *
+§ 14 *
 
 Schutz der Wohngebiete
 
@@ -379,42 +348,9 @@ eine rasche Verwirklichung des Nationalstrassennetzes auf Kantonsgebiet ein.
 Soweit es das Bundesrecht zulässt, verfügen die zuständigen Behörden des Kantons unter Vorbehalt
 von Abs. 3 dieser Bestimmung in Wohngebieten eine Zonenhöchstgeschwindigkeit von 30 km/h. Für
 einzelne Strassenzüge können sie Ausnahmen vorsehen.
-1
-
-15)
-16)
-17)
-18)
-19)
-20)
-21)
-22)
-23)
-24)
-25)
-26)
-
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-2. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Ge schäftsnr. 08.2004).
-Aufgehoben am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-3. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Ge schäftsnr. 08.2004).
-Aufgehoben am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 21.09.2019)
-4. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Ge schäftsnr. 08.2004).
-§ 14: Abs. 2 in der Fassung des GRB vom 21. 10. 1998 (wirksam seit 6. 12. 1998); Abs. 3 beigefügt durch denselben GRB.
-
-5
-
-Umweltschutzgesetz
-
-780.100
-
-Die Landgemeinden können für ihr Gemeindegebiet im Rahmen des Bundesrechts abweichende Zonenhöchstgeschwindigkeiten vorsehen.
 3
+Die Landgemeinden können für ihr Gemeindegebiet im Rahmen des Bundesrechts abweichende Zonenhöchstgeschwindigkeiten vorsehen.
+1
 
 § 15
 
@@ -427,27 +363,34 @@ Die zuständigen Behörden sorgen dafür, dass die betroffene Bevölkerung bei d
 Massnahmen in geeigneter Weise mitwirken kann.
 1
 
-5. Ruhender privater Motorfahrzeugverkehr 27)
+5. Ruhender privater Motorfahrzeugverkehr *
 § 16
 
 Parkplätze auf öffentlichem Grund
 
 Der Kanton und die Gemeinden Bettingen und Riehen fördern die Nutzung umweltfreundlicher Verkehrsmittel und Fortbewegungsarten und stellen dafür nach Möglichkeit genügend Parkflächen für
-motorisierte und nicht-motorisierte Zweiräder zur Verfügung. 28)
-1bis
-Der Kanton und die Gemeinden Bettingen und Riehen sorgen dafür, dass an allen stark frequentierten Orten sowie an weiteren geeigneten Orten, insbesondere Verwaltungsgebäuden, Schulen und Haltestellen öffentlicher Verkehrsmittel, eine angemessene Anzahl wenn möglich gedeckter Veloabstell plätze eingerichtet werden. 29)
+motorisierte und nicht-motorisierte Zweiräder zur Verfügung. *
+1
+
+5
+
+Umweltschutzgesetz
+
+780.100
+
+Der Kanton und die Gemeinden Bettingen und Riehen sorgen dafür, dass an allen stark frequentierten Orten sowie an weiteren geeigneten Orten, insbesondere Verwaltungsgebäuden, Schulen und Haltestellen öffentlicher Verkehrsmittel, eine angemessene Anzahl wenn möglich gedeckter Veloabstell plätze eingerichtet werden. *
 1ter
 Parkplätze auf öffentlichem Grund werden zeitlich und monetär bewirtschaftet. Die Gebührenhöhe
 orientiert sich dabei an der Kostenwahrheit und am Verursachendenprinzip. Sie wird regelmässig
 überprüft. Für umweltfreundliche Verkehrsmittel und Fortbewegungsarten kann davon abgewichen
-werden. Zweiräder parkieren auf öffentlichem Grund kostenlos. 30)
+werden. Zweiräder parkieren auf öffentlichem Grund kostenlos. *
 2
 Das zeitlich unbeschränkte Parkieren privater Motorfahrzeuge auf öffentlichem Grund ist bevorzugt
 Behinderten, Anwohnenden, ansässigen Geschäftsbetrieben und gleichermassen Betroffenen zu ermöglichen. Als gleichermassen Betroffene gelten Anwohnende, welche auf Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im Kanton Basel-Stadt zu immatrikulieren (z.B.
-Wochenaufenthalterinnen und -aufenthalter). 31)
+Wochenaufenthalterinnen und -aufenthalter). *
 2bis
 Der Kanton und die Gemeinden Bettingen und Riehen sorgen für eine Verlagerung von Parkplätzen
-vom öffentlichem Strassenraum auf Privatgelände. 32)
+vom öffentlichem Strassenraum auf Privatgelände. *
 3
 Die Beachtung von Parkverboten ist durch bauliche Massnahmen zu unterstützen, soweit dadurch:
 a)
@@ -458,58 +401,157 @@ c)
 das Stadtbild nicht stark beeinträchtigt wird;
 d)
 der Strassenunterhalt nicht übermässig erschwert wird.
-1
+1bis
 
 Die zuständigen Behörden sorgen dafür, dass die betroffene Bevölkerung bei der Planung solcher
 Massnahmen in geeigneter Weise mitwirken kann.
 4
 
-§ 16a 33)
+§ 16a *
 
 Lademöglichkeiten für Elektroautos
 
 Der Kanton sorgt dafür, dass eine genügende Anzahl öffentlich zugänglicher Parkplätze mit La demöglichkeiten für Elektroautos ausgerüstet ist. Er kann diese Aufgabe an Dritte übertragen.
+2
+Der Kanton fördert die Bereitstellung von Lademöglichkeiten für Elektroautos auf privatem und öf fentlichem Grund. *
 1
 
-27)
-28)
-29)
-30)
-31)
-32)
-33)
+§ 16b *
 
-5. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Ge schäftsnr. 08.2004).
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Eingefügt am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Eingefügt am 14. April 2021, in Kraft seit 1. Juni 2022 (KB 17.04.2021)
+Finanzielle Förderung der Ladeinfrastruktur für Elektroautos
+
+Die Bereitstellung von Ladeinfrastruktur für Elektroautos in öffentlich zugänglichen Parkhäusern und
+auf privatem Grund wird bis einschliesslich zum Jahr 2030 finanziell gefördert.
+2
+Für die Ausrichtung von Förderbeiträgen und die Finanzierung der damit verbundenen Vollzugskosten wird ein Fonds gebildet.
+3
+Die Mittel des Fonds dürfen auch für die Deckung eines allfälligen Fehlbetrags aus dem mit Gross ratsbeschluss vom 14. April 2021 bewilligten Darlehen an die Industriellen Werke Basel für die Finanzierung von 200 öffentlich zugänglichen Ladestationen auf Allmend verwendet werden.
+4
+Der Fonds besteht bis zur vollständigen Deckung der in Abs. 2 und 3 genannten Kosten. Ein bei sei ner Auflösung bestehender Überschuss wird dem Stromsparfonds zugewiesen.
+1
+
+§ 16c *
+
+Finanzierung des Fonds
+
+Der Fonds wird durch einen auf dem Strombezug aus dem öffentlichen Stromnetz bei Ladevorgängen
+erhobenen Zuschlag zur Elektrifizierung der motorisierten Mobilität (ZEM) und durch allfällige Förderbeiträge des Bundes gespeist.
+2
+Der Regierungsrat legt die Höhe des ZEM fest. Dieser beträgt höchstens 2,5 Rp./kWh.
+3
+Ausgenommen von der Erhebung des ZEM sind unter Vorbehalt der Installation eines separaten, für
+die Erhebung des ZEM vorgesehenen Zählers:
+a)
+bei Inkrafttreten der §§ 16b ff. bereits bestehende Ladeinfrastrukturen;
+b)
+Ladeinfrastrukturen, für deren Erstellung und Erweiterung keine Förderbeiträge gewährt
+werden.
+1
 
 6
 
 Umweltschutzgesetz
 
-§ 17
-
 780.100
 
-Finanzielle Unterstützung von Parkierungsanlagen 34)
+Der Regierungsrat kann Mittel aus dem Fonds Energieförderabgabe in den neuen Fonds übertragen.
+Diese Mittel sind zu einem späteren Zeitpunkt soweit möglich wieder in den Fonds Energieförderab gabe zurück zu überweisen.
+4
 
-Jede finanzielle Unterstützung des Baus und Betriebs von Parkierungsanlagen für motorisierte Privatfahrzeuge durch den Kanton oder die Gemeinden Bettingen oder Riehen ist verboten. 35)
+§ 16d *
+
+Befristung des ZEM
+
+Der ZEM wird längstens bis zur Deckung der Förderbeiträge für die Ladeinfrastruktur für Elektroautos sowie eines Fehlbetrags gemäss § 16b Abs. 3 erhoben.
+2
+Der Regierungsrat wird ermächtigt, die Erhebung des ZEM einzustellen, wenn dessen Zweck gemäss
+Abs. 1 erreicht ist.
+1
+
+§ 16e *
+1
+
+Fördergegenstand
+
+Förderbeitragsberechtigt sind die Neuerstellung und die Erweiterung von:
+a)
+Ladeinfrastrukturen in staatlichen und privaten öffentlich zugänglichen Parkhäusern;
+b)
+Ladeinfrastrukturen auf privatem Grund;
+c)
+Ladeinfrastrukturen von Carsharing-Anbieterinnen und -Anbietern auf Allmend.
+
+§ 16f *
+
+Förderkriterien
+
+Förderbeitragsberechtigt sind Ladeinfrastrukturen auf dem Gebiet des Kantons Basel-Stadt.
+Die Ladeinfrastruktur umfasst die Grundinstallation unter Ausschluss der Ladestationen.
+3
+Förderbeiträge werden nur ausgerichtet, wenn die Ladeinfrastruktur mit einem separaten Stromzähler
+für die Erhebung des ZEM ausgerüstet wird.
+1
+2
+
+§ 16g *
+1
+
+Förderumfang
+
+Die Höhe der Förderbeiträge hängt vom Fördergegenstand ab und beträgt:
+a)
+bei Ladeinfrastrukturen in staatlichen und privaten öffentlich zugänglichen Parkhäusern
+60 % der Kosten der Grundinstallation, maximal aber Fr. 3'500 pro Ladepunkt;
+b)
+bei Ladeinfrastrukturen auf privatem Grund 60 % der Kosten der Grundinstallation, maximal aber Fr. 1'300 pro Ladepunkt;
+c)
+bei Ladeinfrastrukturen von Carsharing-Anbieterinnen und -Anbietern auf Allmend. 60 %
+der Kosten der Grundinstallation, maximal aber Fr. 7'500 pro Ladepunkt.
+
+§ 16h *
+
+Rückforderung
+
+Unrechtmässig ausbezahlte Förderbeiträge können von der zuständigen Behörde zurückgefordert
+werden.
+2
+Der Rückforderungsanspruch verjährt, wenn er nicht innert einem Jahr ab dem Zeitpunkt geltend gemacht wird, in dem die zuständige Behörde vom Eintritt des Umstandes Kenntnis erhalten hat, welcher die Rückerstattungspflicht begründet, jedoch spätestens zehn Jahre nach der unrechtmässigen
+Auszahlung.
+1
+
+§ 16i *
+
+Vollzug
+
+Der Regierungsrat regelt die Einzelheiten betreffend die Errichtung und Verwaltung des Fonds und
+die Gewährung von Förderbeiträgen in einer Verordnung.
+1
+
+§ 17
+
+Finanzielle Unterstützung von Parkierungsanlagen *
+
+Jede finanzielle Unterstützung des Baus und Betriebs von Parkierungsanlagen für motorisierte Privatfahrzeuge durch den Kanton oder die Gemeinden Bettingen oder Riehen ist verboten. *
 2
 Dieses Verbot gilt nicht für:
 a)
 Park-and-Ride-Anlagen nach § 19;
-36)
-b)
-Anwohnendenparkplätze in Quartierparkings nach § 19bis.
+b) *
+Anwohnendenparkplätze in Quartierparkings nach § 19bis;
 1
 
+7
+
+Umweltschutzgesetz
+
+c) *
 3
 
-… 37)
+780.100
+
+Ladeinfrastrukturen für Elektroautos nach § 16b.
+
+…*
 
 § 18
 
@@ -548,49 +590,22 @@ fraglichen Areal befindet.
 
 Die zuständige Behörde erhebt von den Benützerinnen und Benützern mit Bewilligung gemäss Abs.
 2 lit. e ein Entgelt. Entgelte können ebenfalls erhoben werden von Benützerinnen und Benützern mit
-Bewilligung gemäss Abs. 2 lit. c, d und f. 38)
+Bewilligung gemäss Abs. 2 lit. c, d und f. *
 3
 
-§ 19 39)
+§ 19 *
 
-Park-and-Ride- und Bike-and-Ride-Anlagen 40)
+Park-and-Ride- und Bike-and-Ride-Anlagen *
 
 Park-and-Ride-Anlagen im Sinne dieses Gesetzes sind Parkierungsanlagen, welche aufgrund ihres
-Standortes in der Nähe von geeigneten Haltestellen öffentlicher Verkehrsmittel vor allem den Fahrgästen dieser Verkehrsmittel dienen. 41)
+Standortes in der Nähe von geeigneten Haltestellen öffentlicher Verkehrsmittel vor allem den Fahrgästen dieser Verkehrsmittel dienen. *
 1bis
 Der Kanton fördert aktiv die Erstellung von Bike-and-Ride-Anlagen an allen wichtigen Haltestellen
 des öffentlichen Verkehrs in der Agglomeration Basel. Er arbeitet hierzu eng mit den benachbarten
 Kantonen und Gemeinden sowie den elsässischen und badischen Behörden zusammen. Er setzt sich
 für attraktive und gebührenfreie Anlagen ein, die geeignet sind, den Modalsplit zugunsten des öffentlichen Verkehrs im Kanton zu verbessern, auch beim Pendlerverkehr von und nach ausserhalb des
-Kantonsgebiets. 42)
-1
-
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Aufgehoben am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-§ 18 Abs. 3: Zweiter Satz beigefügt durch GRB vom 7. 6. 1995 (wirksam seit 23. 7. 1995).
-§ 19 in der Fassung des GRB vom 21. 9. 2011 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.0492. Gegenvorschlag zur Volksinitiative "Ja zu regionalen Park-and-Ride-Anlagen").
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Fassung vom 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Eingefügt am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-
-7
-
-Umweltschutzgesetz
-
-780.100
-
+Kantonsgebiets. *
+2
 Der Kanton fördert aktiv die Erstellung von Park-and-Ride-Anlagen in Verbindung mit dem nationalen oder internationalen Eisenbahnnetz oder mit peripheren Stationen öffentlicher Nahverkehrsmittel.
 Er fördert ferner die Bereitstellung zusätzlicher Abstellflächen, die während Messen und anderer ausserordentlicher Anlässe als Park-and-Ride-Anlagen benützt werden können.
 3
@@ -598,10 +613,16 @@ In Zusammenarbeit mit den Nachbarkantonen sowie den elsässischen und badischen 
 4
 Der Kanton setzt sich ein für eine Gestaltung der Parkgebühren, welche die Attraktivität der Parkand-Ride-Anlagen insbesondere für die Pendlerinnen und Pendler mit Arbeitsplatz in Basel sicherstellt. Einzelheiten werden auf dem Verordnungswege geregelt.
 5
-… 43)
-2
+…*
+1
 
-§ 19bis 44)
+8
+
+Umweltschutzgesetz
+
+§ 19bis *
+
+780.100
 
 Quartierparkings
 
@@ -630,7 +651,7 @@ orientiert sich dabei an einer Parkplatzauslastung von 90% als Grenze zwischen e
 einer hohen Parkplatzauslastung. Dieser Plan ist mindestens alle 5 Jahre zu prüfen und bei Bedarf anzupassen.
 1
 
-§ 19ter 45)
+§ 19ter *
 
 Mobilitätsfonds
 
@@ -642,22 +663,7 @@ Rat kann zusätzliche Mittel für diesen Fonds bewilligen.
 Mit den Mitteln des Fonds können Projekte initiiert und die Planungs-, Investitions- und Betriebskosten von Massnahmen zugunsten einer umweltfreundliche Mobilität und Parkplatznachfragereduktion
 in Basel-Stadt gemäss § 13 Abs. 1 - 3 und 8 mitfinanziert werden. Subsidiär können die Fondsmittel
 auch für die Mitfinanzierung von Park-and-Ride- und Bike-and-Ride-Anlagen gemäss § 19 und Anwohnendenparkplätze in Quartierparkings gemäss § 19bis verwendet werden.
-1
-
-43)
-44)
-45)
-
-Aufgehoben am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Eingefügt am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-Eingefügt am 24. Juni 2021, in Kraft seit 1. August 2022 (KB 26.06.2021)
-
-8
-
-Umweltschutzgesetz
-
-780.100
-
+3
 Der Kanton sichert mittels durchsetzbaren Vereinbarungen die Rückzahlung des Mitfinanzierungsanteils, sollte der Grund für die Mitfinanzierung nachträglich wegfallen.
 4
 Die Mittel können auch für Projekte ausserhalb des Kantons Basel-Stadt verwendet werden, sofern
@@ -667,10 +673,16 @@ Ausgaben zu Lasten des Mobilitätsfonds über einem Betrag von 1.5 Mio. Franken 
 Grossen Rat bewilligt. Für Projekte ausserhalb des Kantons Basel-Stadt übernimmt der Fonds maximal die Hälfte der Gesamtkosten.
 6
 Einzelheiten werden auf dem Verordnungsweg geregelt.
-3
+1
 
-IV. Nichtionisierende Strahlung 46)
-§ 19 a 47)
+9
+
+Umweltschutzgesetz
+
+780.100
+
+IV. Nichtionisierende Strahlung *
+§ 19 a *
 
 Kontrolle von Sendeanlagen
 
@@ -681,7 +693,7 @@ in erster Linie Anlagen, die bei der Abnahmemessung den Anlagegrenzwert zu 80% o
 Die Kosten für die Kontrollen sind vom Inhaber oder von der Inhaberin einer Anlage zu tragen.
 1
 
-§ 19 b 48)
+§ 19 b *
 
 Immissionsüberwachung durch den Kanton
 
@@ -689,7 +701,7 @@ Die zuständige Behörde überwacht den Stand und die Entwicklung der Immissione
 Grossen Rat jährlich darüber.
 1
 
-§ 19c 49)
+§ 19c *
 
 Gesundheitsschutz
 
@@ -697,7 +709,7 @@ Der Kanton wirkt im Rahmen seiner Möglichkeiten auf eine optimale Koordination 
 1
 
 D. Abfälle
-D.I. Allgemeine Bestimmungen 50)
+D.I. Allgemeine Bestimmungen 2)
 § 20
 
 Grundsätze
@@ -711,66 +723,53 @@ Nicht wiederverwertbare Abfälle müssen umweltverträglich beseitigt werden.
 1
 2
 
-§ 20a 51)
+§ 20a *
 
-Sauberkeit und Abfallvermeidung 52)
+Sauberkeit und Abfallvermeidung *
 
 Wer im öffentlichen Raum in der Stadt Basel Getränke und Esswaren zum unmittelbaren Verzehr
-verkauft, muss Mehrweggeschirr verwenden. 53)
-1
-
-46)
-47)
-48)
-49)
-50)
-51)
-52)
-53)
-
-Titel IV. eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
-§ 19a eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
-§ 19b eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
-§ 19c samt Titel eingefügt durch GRB vom 9. 12. 2009, angenommen in der Volksabstimmung vom 13. 6. 2011 (wirksam seit 1. 7. 2011; Ge schäftsnr. 07.1138).
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
-§ 20a eingefügt durch GRB vom 12. 11. 2014 (wirskam seit 28. 12. 2014; Geschäftsnr. 14.0248).
-Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-
-9
-
-Umweltschutzgesetz
-
-780.100
-
+verkauft, muss Mehrweggeschirr verwenden. *
+1bis
 Wer auf privatem Grund im Rahmen einer öffentlichen Veranstaltung mit mehr als 500 Personen
 über die gesamte Veranstaltungsdauer Getränke und Esswaren zum unmittelbaren Verzehr verkauft,
-muss Mehrweggeschirr verwenden. 54)
+muss Mehrweggeschirr verwenden. *
 1ter
 Für die Abgabe von Getränken und Esswaren zum unmittelbaren Verzehr in Gebäuden und auf
 Grundstücken, die im Eigentum des Kantons stehen oder vom Kanton genutzt werden, muss Mehrweggeschirr verwendet werden. Für Gebäude und Grundstücke, die vom Kanton an Private vermietet
-oder verpachtet wurden, gilt Abs. 1bis sinngemäss. 55)
+oder verpachtet wurden, gilt Abs. 1bis sinngemäss. *
 2
 Von der Regelung gemäss Abs. 1 ausgenommen sind die drei Fasnachtstage sowie der Verkauf von
-Esswaren an der Herbstmesse. 56)
+Esswaren an der Herbstmesse. *
 2bis
-Der Regierungsrat kann insbesondere in folgenden Fällen Ausnahmen von der Mehrweggeschirrpflicht vorsehen: 57)
+Der Regierungsrat kann insbesondere in folgenden Fällen Ausnahmen von der Mehrweggeschirrpflicht vorsehen: *
 a)
 bei Verwendung von rezyklierbaren Einweggebinden (PET-und Glasflaschen, AluDosen) für Getränke, wenn ein Abfallkonzept vorliegt und ein Pfandsystem oder ein geeignetes Sammelsystem den Rücklauf der Gebinde und die Rückführung der Wertstoffe
 in hohem Masse sicherstellt;
 b)
 bei Getränken oder Esswaren, bei denen eine Abgabe in Mehrweggeschirr unverhältnismässig erscheint;
-c)
-bei Verkäufen an Kleinstveranstaltungen wie z.B. an kleinen Strassenfesten.
-1bis
+1
 
-… 58)
-4
+2)
+
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+
+10
+
+Umweltschutzgesetz
+
+c)
+
+780.100
+
+bei Verkäufen an Kleinstveranstaltungen wie z.B. an kleinen Strassenfesten.
+
+…*
 Wer regelmässig Getränke oder Esswaren in Einwegverpackung zum unmittelbaren Verzehr verkauft, muss während der Öffnungszeiten vor der Verkaufsstelle Abfalleimer aufstellen und die Abfälle
-auf eigene Kosten entsorgen. 59)
+auf eigene Kosten entsorgen. *
 5
-Die Einwohnergemeinden erlassen für ihr Gebiet mit Abs. 1 bis Abs. 4 vergleichbare Bestimmungen. 60)
+Die Einwohnergemeinden erlassen für ihr Gebiet mit Abs. 1 bis Abs. 4 vergleichbare Bestimmungen. *
 3
+4
 
 § 21
 
@@ -800,32 +799,9 @@ Im Stadtgebiet werden Siedlungsabfälle vom Kanton, im Gebiet der Landgemeinden 
 Gemeinden gesammelt und zu den Abfallanlagen oder zu den vom Kanton bezeichneten Sammelstellen transportiert.
 2
 Kanton und Landgemeinden sorgen dafür, dass wiederverwertbare Abfälle separat gesammelt werden.
-1
-
-54)
-55)
-56)
-57)
-58)
-59)
-60)
-
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Aufgehoben am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-
-10
-
-Umweltschutzgesetz
 3
-
-780.100
-
-… 61)
+…*
+1
 
 § 24
 
@@ -857,7 +833,13 @@ betreiben Kanton und Landgemeinden öffentliche Sammelstellen. Dasselbe gilt auc
 der Verkaufsstelle zurückgegeben werden können.
 1
 
+11
+
+Umweltschutzgesetz
+
 § 26
+
+780.100
 
 Abfälle aus Industrie und Gewerbe
 
@@ -889,23 +871,13 @@ An Abfallanlagen dürfen keine Abfälle abgegeben werden, die den Bestand, den B
 Abfälle dürfen ohne Bewilligung nicht verbrannt werden. Der Regierungsrat kann für organische Abfälle aus Feld, Wald und Garten, die unter den gegebenen Umständen nicht kompostiert werden können, Ausnahmen zulassen.
 1
 
-61)
-
-§ 23 Abs. 3 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-
-11
-
-Umweltschutzgesetz
-
-780.100
-
 D.III. Abfallanlagen
 § 29
 
 Bewilligungspflicht
 
 Die Baubewilligung für eine Abfallanlage wird nur erteilt, wenn in der Region ein Bedürfnis für die
-Anlage besteht. 62)
+Anlage besteht. 3)
 2
 Für die folgenden Anlagen ist eine Betriebsbewilligung der zuständigen Behörde nötig:
 a)
@@ -938,10 +910,21 @@ Abfälle und über die Auswirkungen der Behandlung auf die Umwelt zu berichten. 
 Abfallverbrennungsanlagen
 
 Der Kanton betreibt Abfallverbrennungsanlagen, um anderweitig nicht wiederverwertbare Siedlungsabfälle umweltgerecht zu entsorgen.
-2
+1
+
+3)
+
+§ 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausge legt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizeri schen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
+
+12
+
+Umweltschutzgesetz
+
+780.100
+
 Der Kanton sorgt dafür, dass auf seinem Gebiet eine leistungsfähige Abfallverbrennungsanlage für
 die umweltgerechte Entsorgung von Sonderabfällen aus Industrie, Gewerbe und Haushaltungen errichtet und betrieben werden kann.
-1
+2
 
 § 31
 
@@ -962,34 +945,20 @@ In begründeten Fällen kann die zuständige Behörde anordnen, dass einzelne Ab
 Sonderabfälle, bestimmten Abfallanlagen zugeführt werden müssen.
 3
 
-§ 32 63)
+§ 32 *
 
 …
 
 D.IV. Aufsicht
 § 33
 Die zuständige Behörde beaufsichtigt die Massnahmen zur Abfallvermeidung sowie die Wiederverwertung und die Beseitigung der Abfälle.
-1
-
-62)
-
-63)
-
-§ 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausge legt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizeri schen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
-§ 32 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-
-12
-
-Umweltschutzgesetz
-
-780.100
-
+2
 Sie kann verlangen, dass die Inhaberin oder der Inhaber der Abfälle in einem Bericht nachweist, dass
 die Entsorgung keine schädlichen oder lästigen Auswirkungen auf die Umwelt hat.
-2
+1
 
-D.V. Finanzierung 64)
-§ 33 a 65)
+D.V. Finanzierung *
+§ 33 a *
 Kanton und Gemeinden decken ihre Kosten für die Entsorgung von Abfällen durch Gebühren der
 Verursacherinnen und Verursacher.
 2
@@ -1017,16 +986,22 @@ das Einbringen von nicht oder nur schwer abbaubaren Stoffen wie Schwermetallen u
 organischen Schadstoffen;
 b)
 das Einbringen von Säuren und Säurebildnern;
-c)
-das Einbringen von toxischen Stoffen, welche das Bodenleben beeinträchtigen;
-d)
-die mechanische Verdichtung des Bodens;
-e)
-Bodenerosion und Bodenschwund.
 1
 
+13
+
+Umweltschutzgesetz
+
+c)
+d)
+e)
 § 35
 
+780.100
+
+das Einbringen von toxischen Stoffen, welche das Bodenleben beeinträchtigen;
+die mechanische Verdichtung des Bodens;
+Bodenerosion und Bodenschwund.
 Bodenuntersuchungen
 
 Landwirtschaftliche Betriebe und gewerbsmässige Gärtnereien müssen den Boden, den sie bewirtschaften, regelmässig auf wesentliche Bodeneigenschaften und den Gehalt an Pflanzennährstoffen untersuchen lassen.
@@ -1049,19 +1024,7 @@ Betriebsrechnung zur Folge haben, finanziell abgelten. Dazu gehören insbesonder
 Einführung des biologischen Landbaus.
 1
 
-64)
-65)
-
-Titel V eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-§ 33a eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998):
-
-13
-
-Umweltschutzgesetz
-
 § 37
-
-780.100
 
 Verunreinigter Aushub
 
@@ -1097,11 +1060,19 @@ Die zuständige Behörde führt ein Verzeichnis der Altlasten und wesentlichen B
 F. Organisation, Vollzug und Verfahren
 § 40
 1
-2
 
 Kontrollstelle für Chemiesicherheit, Gift und Umwelt
 
 Der Kanton führt eine Kontrollstelle für Chemiesicherheit, Gift und Umwelt.
+
+14
+
+Umweltschutzgesetz
+
+780.100
+
+2
+
 Diese Fachstelle
 a)
 überwacht die Eigenverantwortlichkeit der Betriebe, welche mit gefährlichen Stoffen
@@ -1141,16 +1112,9 @@ Handelsprodukten im Stichprobenverfahren durch Analysen.
 3
 Sie kontrolliert, ob Abnehmerinnen und Abnehmer genügend informiert werden über Art und Ausmass der Umweltgefährdung bei Verwendung und Beseitigung solcher Handelsprodukte (Etiketten,
 Gebrauchsanweisungen, Sicherheitsdatenblätter, Werbung).
-1
-
-14
-
-Umweltschutzgesetz
-
-780.100
-
-Sie überwacht die Einhaltung der Sorgfaltspflichten bezüglich des Umgangs mit umweltgefährdenden Stoffen in den Betrieben, im Handel und in der kantonalen Verwaltung. Sie kann dem Regierungsrat den Erlass entsprechender Richtlinien beantragen.
 4
+Sie überwacht die Einhaltung der Sorgfaltspflichten bezüglich des Umgangs mit umweltgefährdenden Stoffen in den Betrieben, im Handel und in der kantonalen Verwaltung. Sie kann dem Regierungsrat den Erlass entsprechender Richtlinien beantragen.
+1
 
 § 42
 
@@ -1161,7 +1125,7 @@ den Departementen und zwischen den Verwaltungseinheiten sowie die durchgehende B
 Umweltschutzerlasse in allen öffentlichen Betrieben sicher.
 1
 
-§ 42a 66)
+§ 42a *
 
 Polizeiliche Kompetenzen Amt für Umwelt und Energie
 
@@ -1185,7 +1149,13 @@ Der Kanton und die Landgemeinden informieren die Bevölkerung und das Gewerbe in
 über die Abfallvermeidung, die Problematik der Abfallbeseitigung und die getrennten Abfallsammlungen.
 1
 
+15
+
+Umweltschutzgesetz
+
 § 44
+
+780.100
 
 Ausbildung
 
@@ -1224,17 +1194,7 @@ Im Rahmen der Umweltverträglichkeitsprüfung prüfen die Umweltschutzfachstelle
 auch, ob die geplante Anlage den kantonalen Vorschriften über den Umweltschutz entspricht.
 1
 
-66)
-
-§ 42a eingefügt durch GRB vom 12. 11. 2014 (wirksam seit 28. 12. 2014; Geschäftsnr. 14.0248).
-
-15
-
-Umweltschutzgesetz
-
 § 48
-
-780.100
 
 Beschwerderecht der Umweltschutzorganisationen
 
@@ -1242,7 +1202,7 @@ Private Organisationen, die ihren Sitz im Kanton Basel-Stadt oder Basel-Landscha
 statutengemäss seit mindestens zehn Jahren dem Umweltschutz widmen, sind bei Verfügungen kantonaler Behörden über die Planung, Errichtung oder Änderung von Anlagen, für die eine Umweltverträglichkeitsprüfung nötig ist, beschwerdeberechtigt.
 1
 
-§ 49 67)
+§ 49 *
 
 …
 
@@ -1271,7 +1231,13 @@ Behörden, die Privaten Aufträge erteilen oder Beiträge gewähren, verpflichte
 auf die gleichen Grundsätze. Diese Verpflichtung gilt auch für ausserkantonale und ausländische Beauftragte.
 2
 
+16
+
+Umweltschutzgesetz
+
 § 51
+
+780.100
 
 Berichterstattung der Regierung
 
@@ -1292,7 +1258,7 @@ die mittel- und langfristigen Ziele der Umweltpolitik.
 Der Regierungsrat berichtet in den Vorlagen an den Grossen Rat jeweils auch über die Bedeutung eines Vorhabens für die Umwelt.
 2
 
-§ 51a 68)
+§ 51a *
 
 Strafbestimmungen
 
@@ -1315,31 +1281,17 @@ g)
 Abfälle auf eine verbotene Art beseitigt;
 h)
 eine Abfallanlage ohne Bewilligung betreibt oder über den Betrieb und seine Auswirkungen nicht ordentlich berichtet;
-1
-
-67)
-68)
-
-§ 49 aufgehoben durch § 7 Ziff. 4 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
-Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-
-16
-
-Umweltschutzgesetz
-
 i)
-j)
-k)
-l)
-m)
-
-780.100
-
 Abfälle nicht der von der kantonalen Behörde zugewiesenen Abfallanlage zuführt;
+j)
 Böden wiederholt oder in schwerwiegender Weise schädigt;
+k)
 die vorgeschriebenen Bodenuntersuchungen nicht durchführt;
+l)
 gegen die Bestimmungen über die Untersuchung, Meldung und Behandlung von verunreinigtem Aushub verstösst;
+m)
 vorschriftswidrig Auftaumittel verwendet.
+1
 
 Versuch und Gehilfenschaft sind strafbar.
 Vorsätzliche Übertretungen werden mit Busse bis zu Fr. 40'000 bestraft, fahrlässige Übertretungen
@@ -1354,16 +1306,28 @@ G. Änderung bisherigen Rechts
 § 52
 1
 
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 69) wird wie folgt geändert:
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 4) wird wie folgt geändert:
 
 § 53
 1
+
+4)
+5)
 
 Strafbestimmungen
 
 Hochbautengesetz
 
-Das Hochbautengesetz (HBG) vom 11. Mai 1939 70) wird wie folgt geändert:
+Das Hochbautengesetz (HBG) vom 11. Mai 1939 5) wird wie folgt geändert:
+
+SG 253.100. Diese Änderung wird hier nicht abgedruckt.
+SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
+
+17
+
+Umweltschutzgesetz
+
+780.100
 
 H. Schlussbestimmung
 § 54
@@ -1374,15 +1338,1773 @@ Dieses Gesetz ist zu publizieren und der Gesamtheit der Stimmberechtigten zum En
 und biologische Verseuchung» nicht zurückgezogen wird. Wird das Initiativbegehren zurückgezogen,
 so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum.
 2
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen. 71)
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen. 6)
 1
 
-69)
-70)
-71)
+6)
 
-SG 253.100. Diese Änderung wird hier nicht abgedruckt.
-SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
 § 54 Abs. 2: Vom BR genehmigt am 12. 9. 1991; siehe auch Fussnote 19 zu § 29 Abs. 1. Wirksam seit 1. 1. 1992.
 
-17
+18
+
+780.100
+
+Umweltschutzgesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+13.03.1991
+
+01.01.1992
+
+Erlass
+
+Erstfassung
+
+KB 23.03.1991
+
+07.06.1995
+
+23.07.1995
+
+§ 18 Abs. 3
+
+eingefügt
+
+-
+
+21.10.1998
+
+06.12.1998
+
+§ 14
+
+eingefügt
+
+-
+
+11.11.1998
+
+27.12.1998
+
+§ 23 Abs. 3
+
+aufgehoben
+
+-
+
+11.11.1998
+
+27.12.1998
+
+§ 32
+
+aufgehoben
+
+-
+
+11.11.1998
+
+27.12.1998
+
+Titel D.V.
+
+eingefügt
+
+-
+
+11.11.1998
+
+27.12.1998
+
+§ 33 a
+
+eingefügt
+
+-
+
+07.06.2000
+
+01.07.2001
+
+§ 49
+
+aufgehoben
+
+-
+
+15.12.2004
+
+30.01.2005
+
+§ 12 Abs. 4
+
+eingefügt
+
+-
+
+09.12.2009
+
+24.01.2010
+
+Titel IV.
+
+eingefügt
+
+-
+
+09.12.2009
+
+24.01.2010
+
+§ 19 a
+
+eingefügt
+
+-
+
+09.12.2009
+
+24.01.2010
+
+§ 19 b
+
+eingefügt
+
+-
+
+28.11.2010
+
+29.11.2010
+
+Titel 1.
+
+geändert
+
+-
+
+28.11.2010
+
+29.11.2010
+
+§ 13
+
+totalrevidiert
+
+-
+
+28.11.2010
+
+29.11.2010
+
+Titel 2.
+
+geändert
+
+-
+
+28.11.2010
+
+29.11.2010
+
+§ 13 a
+
+totalrevidiert
+
+-
+
+28.11.2010
+
+29.11.2010
+
+Titel 3.
+
+geändert
+
+-
+
+28.11.2010
+
+29.11.2010
+
+§ 13 b
+
+totalrevidiert
+
+-
+
+28.11.2010
+
+29.11.2010
+
+Titel 4.
+
+geändert
+
+-
+
+28.11.2010
+
+29.11.2010
+
+Titel 5.
+
+geändert
+
+-
+
+06.04.2011
+
+01.01.2014
+
+§ 13 b Abs. 4
+
+eingefügt
+
+-
+
+13.06.2011
+
+01.07.2011
+
+§ 19c
+
+eingefügt
+
+-
+
+21.09.2011
+
+01.01.2012
+
+§ 19
+
+totalrevidiert
+
+-
+
+11.12.2013
+
+26.01.2014
+
+§ 17
+
+Titel geändert
+
+-
+
+11.12.2013
+
+26.01.2014
+
+§ 17 Abs. 1
+
+geändert
+
+-
+
+12.11.2014
+
+28.12.2014
+
+§ 20a
+
+eingefügt
+
+-
+
+12.11.2014
+
+28.12.2014
+
+§ 42a
+
+eingefügt
+
+-
+
+20.09.2017
+
+23.08.2018
+
+§ 16 Abs. 1
+
+geändert
+
+KB 15.11.2017
+
+20.09.2017
+
+23.08.2018
+
+§ 16 Abs. 1
+
+bis
+
+eingefügt
+
+KB 15.11.2017
+
+20.09.2017
+
+23.08.2018
+
+§ 16 Abs. 1ter
+
+eingefügt
+
+KB 15.11.2017
+
+13.02.2019
+
+01.07.2020
+
+§ 51a
+
+eingefügt
+
+KB 16.02.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a
+
+Titel geändert
+
+KB 13.04.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a Abs. 1
+
+geändert
+
+KB 13.04.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a Abs. 1
+
+bis
+
+eingefügt
+
+KB 13.04.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a Abs. 1ter
+
+eingefügt
+
+KB 13.04.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a Abs. 2
+
+geändert
+
+KB 13.04.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a Abs. 2bis
+
+eingefügt
+
+KB 13.04.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a Abs. 3
+
+aufgehoben
+
+KB 13.04.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a Abs. 4
+
+geändert
+
+KB 13.04.2019
+
+10.04.2019
+
+01.09.2019
+
+§ 20a Abs. 5
+
+eingefügt
+
+KB 13.04.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13
+
+Titel geändert
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 1
+
+geändert
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 2
+
+geändert
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 2, lit. a)
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 2, lit. b)
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 2, lit. c)
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 2, lit. d)
+
+eingefügt
+
+KB 21.09.2019
+
+19
+
+780.100
+
+Umweltschutzgesetz
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 2, lit. e)
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 3
+
+geändert
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 4
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 5
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 6
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 7
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 8
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 Abs. 9
+
+eingefügt
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 a
+
+aufgehoben
+
+KB 21.09.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 13 b
+
+aufgehoben
+
+KB 21.09.2019
+
+14.04.2021
+
+01.06.2022
+
+§ 16a
+
+eingefügt
+
+KB 17.04.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 16 Abs. 1
+
+geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 16 Abs. 1
+
+bis
+
+geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 16 Abs. 1ter
+
+geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 16 Abs. 2
+
+geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 16 Abs. 2bis
+
+eingefügt
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 17
+
+Titel geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 17 Abs. 1
+
+geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 17 Abs. 2, lit. b)
+
+geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 17 Abs. 3
+
+aufgehoben
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 19
+
+Titel geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 19 Abs. 1
+
+geändert
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 19 Abs. 1bis
+
+eingefügt
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 19 Abs. 5
+
+aufgehoben
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 19bis
+
+eingefügt
+
+KB 26.06.2021
+
+24.06.2021
+
+01.08.2022
+
+§ 19
+
+eingefügt
+
+KB 26.06.2021
+
+17.01.2024
+
+01.07.2024
+
+§ 16a Abs. 2
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 16b
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 16c
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 16d
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 16e
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 16f
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 16g
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 16h
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 16i
+
+eingefügt
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 17 Abs. 2, lit. b)
+
+geändert
+
+KB 20.01.2024
+
+17.01.2024
+
+01.07.2024
+
+§ 17 Abs. 2, lit. c)
+
+eingefügt
+
+KB 20.01.2024
+
+ter
+
+20
+
+780.100
+
+Umweltschutzgesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+13.03.1991
+
+01.01.1992
+
+Erstfassung
+
+KB 23.03.1991
+
+§ 12 Abs. 4
+
+15.12.2004
+
+30.01.2005
+
+eingefügt
+
+-
+
+Titel 1.
+
+28.11.2010
+
+29.11.2010
+
+geändert
+
+-
+
+§ 13
+
+28.11.2010
+
+29.11.2010
+
+totalrevidiert
+
+-
+
+§ 13
+
+18.09.2019
+
+01.01.2021
+
+Titel geändert
+
+KB 21.09.2019
+
+§ 13 Abs. 1
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 21.09.2019
+
+§ 13 Abs. 2
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 21.09.2019
+
+§ 13 Abs. 2, lit. a)
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 2, lit. b)
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 2, lit. c)
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 2, lit. d)
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 2, lit. e)
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 3
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 21.09.2019
+
+§ 13 Abs. 4
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 5
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 6
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 7
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 8
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+§ 13 Abs. 9
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 21.09.2019
+
+Titel 2.
+
+28.11.2010
+
+29.11.2010
+
+geändert
+
+-
+
+§ 13 a
+
+28.11.2010
+
+29.11.2010
+
+totalrevidiert
+
+-
+
+§ 13 a
+
+18.09.2019
+
+01.01.2021
+
+aufgehoben
+
+KB 21.09.2019
+
+Titel 3.
+
+28.11.2010
+
+29.11.2010
+
+geändert
+
+-
+
+§ 13 b
+
+28.11.2010
+
+29.11.2010
+
+totalrevidiert
+
+-
+
+§ 13 b
+
+18.09.2019
+
+01.01.2021
+
+aufgehoben
+
+KB 21.09.2019
+
+§ 13 b Abs. 4
+
+06.04.2011
+
+01.01.2014
+
+eingefügt
+
+-
+
+Titel 4.
+
+28.11.2010
+
+29.11.2010
+
+geändert
+
+-
+
+§ 14
+
+21.10.1998
+
+06.12.1998
+
+eingefügt
+
+-
+
+Titel 5.
+
+28.11.2010
+
+29.11.2010
+
+geändert
+
+-
+
+§ 16 Abs. 1
+
+20.09.2017
+
+23.08.2018
+
+geändert
+
+KB 15.11.2017
+
+§ 16 Abs. 1
+
+24.06.2021
+
+01.08.2022
+
+geändert
+
+KB 26.06.2021
+
+bis
+
+20.09.2017
+
+23.08.2018
+
+eingefügt
+
+KB 15.11.2017
+
+§ 16 Abs. 1bis
+
+24.06.2021
+
+01.08.2022
+
+geändert
+
+KB 26.06.2021
+
+§ 16 Abs. 1
+
+ter
+
+20.09.2017
+
+23.08.2018
+
+eingefügt
+
+KB 15.11.2017
+
+§ 16 Abs. 1ter
+
+24.06.2021
+
+01.08.2022
+
+geändert
+
+KB 26.06.2021
+
+§ 16 Abs. 2
+
+24.06.2021
+
+01.08.2022
+
+geändert
+
+KB 26.06.2021
+
+§ 16 Abs. 2bis
+
+24.06.2021
+
+01.08.2022
+
+eingefügt
+
+KB 26.06.2021
+
+§ 16a
+
+14.04.2021
+
+01.06.2022
+
+eingefügt
+
+KB 17.04.2021
+
+§ 16a Abs. 2
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16b
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16c
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16d
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16e
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16f
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16g
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16h
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16i
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 16 Abs. 1
+
+21
+
+780.100
+
+Umweltschutzgesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 17
+
+11.12.2013
+
+26.01.2014
+
+Titel geändert
+
+-
+
+§ 17
+
+24.06.2021
+
+01.08.2022
+
+Titel geändert
+
+KB 26.06.2021
+
+§ 17 Abs. 1
+
+11.12.2013
+
+26.01.2014
+
+geändert
+
+-
+
+§ 17 Abs. 1
+
+24.06.2021
+
+01.08.2022
+
+geändert
+
+KB 26.06.2021
+
+§ 17 Abs. 2, lit. b)
+
+24.06.2021
+
+01.08.2022
+
+geändert
+
+KB 26.06.2021
+
+§ 17 Abs. 2, lit. b)
+
+17.01.2024
+
+01.07.2024
+
+geändert
+
+KB 20.01.2024
+
+§ 17 Abs. 2, lit. c)
+
+17.01.2024
+
+01.07.2024
+
+eingefügt
+
+KB 20.01.2024
+
+§ 17 Abs. 3
+
+24.06.2021
+
+01.08.2022
+
+aufgehoben
+
+KB 26.06.2021
+
+§ 18 Abs. 3
+
+07.06.1995
+
+23.07.1995
+
+eingefügt
+
+-
+
+§ 19
+
+21.09.2011
+
+01.01.2012
+
+totalrevidiert
+
+-
+
+§ 19
+
+24.06.2021
+
+01.08.2022
+
+Titel geändert
+
+KB 26.06.2021
+
+§ 19 Abs. 1
+
+24.06.2021
+
+01.08.2022
+
+geändert
+
+KB 26.06.2021
+
+§ 19 Abs. 1
+
+24.06.2021
+
+01.08.2022
+
+eingefügt
+
+KB 26.06.2021
+
+§ 19 Abs. 5
+
+24.06.2021
+
+01.08.2022
+
+aufgehoben
+
+KB 26.06.2021
+
+§ 19
+
+bis
+
+24.06.2021
+
+01.08.2022
+
+eingefügt
+
+KB 26.06.2021
+
+§ 19ter
+
+24.06.2021
+
+01.08.2022
+
+eingefügt
+
+KB 26.06.2021
+
+Titel IV.
+
+09.12.2009
+
+24.01.2010
+
+eingefügt
+
+-
+
+§ 19 a
+
+09.12.2009
+
+24.01.2010
+
+eingefügt
+
+-
+
+§ 19 b
+
+09.12.2009
+
+24.01.2010
+
+eingefügt
+
+-
+
+§ 19c
+
+13.06.2011
+
+01.07.2011
+
+eingefügt
+
+-
+
+§ 20a
+
+12.11.2014
+
+28.12.2014
+
+eingefügt
+
+-
+
+§ 20a
+
+10.04.2019
+
+01.09.2019
+
+Titel geändert
+
+KB 13.04.2019
+
+§ 20a Abs. 1
+
+10.04.2019
+
+01.09.2019
+
+geändert
+
+KB 13.04.2019
+
+bis
+
+10.04.2019
+
+01.09.2019
+
+eingefügt
+
+KB 13.04.2019
+
+§ 20a Abs. 1ter
+
+10.04.2019
+
+01.09.2019
+
+eingefügt
+
+KB 13.04.2019
+
+§ 20a Abs. 2
+
+10.04.2019
+
+01.09.2019
+
+geändert
+
+KB 13.04.2019
+
+§ 20a Abs. 2bis
+
+10.04.2019
+
+01.09.2019
+
+eingefügt
+
+KB 13.04.2019
+
+§ 20a Abs. 3
+
+10.04.2019
+
+01.09.2019
+
+aufgehoben
+
+KB 13.04.2019
+
+§ 20a Abs. 4
+
+10.04.2019
+
+01.09.2019
+
+geändert
+
+KB 13.04.2019
+
+§ 20a Abs. 5
+
+10.04.2019
+
+01.09.2019
+
+eingefügt
+
+KB 13.04.2019
+
+§ 23 Abs. 3
+
+11.11.1998
+
+27.12.1998
+
+aufgehoben
+
+-
+
+§ 32
+
+11.11.1998
+
+27.12.1998
+
+aufgehoben
+
+-
+
+Titel D.V.
+
+11.11.1998
+
+27.12.1998
+
+eingefügt
+
+-
+
+§ 33 a
+
+11.11.1998
+
+27.12.1998
+
+eingefügt
+
+-
+
+§ 42a
+
+12.11.2014
+
+28.12.2014
+
+eingefügt
+
+-
+
+§ 49
+
+07.06.2000
+
+01.07.2001
+
+aufgehoben
+
+-
+
+§ 51a
+
+13.02.2019
+
+01.07.2020
+
+eingefügt
+
+KB 16.02.2019
+
+bis
+
+§ 20a Abs. 1
+
+22
