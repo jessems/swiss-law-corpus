@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/272"
 title: "Ordinanza del 27 aprile 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare (O-SIFA)"
 short: "O-SIFA"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2022-272-20230901-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2022-272-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente i sistemi d’informazione dell’USAV <br>per la fili
 
 (O-SIFA)
 
-del 27 aprile 2022 (Stato 1° settembre 2023)
+del 27 aprile 2022 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -298,7 +298,8 @@ L’USAV gestisce il sistema di valutazione e di analisi della sicurezza aliment
 - e. del sistema d’informazione per la campionatura dei bovini nei macelli;
 - f. della piattaforma utenti per la protezione dei consumatori;
 - g. del sistema «Trade Control and Expert System» (TRACES)» integrato nel sistema per il trattamento delle informazioni per i controlli ufficiali dell’Unione europea di cui agli articoli 131–136 del regolamento (UE) 2017/625[^22];
-- h. del sistema d’informazione per il confronto elettronico dei dati tra il sistema per la dichiarazione doganale dell’UDSC e TRACES che consente la verifica automatizzata delle partite importate in merito alle autorizzazioni valide e ai documenti veterinari di cui all’articolo 79*a* dell’ordinanza del 18 novembre 2015[^23] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
+- h. del sistema d’informazione per il confronto elettronico dei dati tra il sistema per la dichiarazione doganale dell’UDSC e TRACES che consente la verifica automatizzata delle partite importate in merito alle autorizzazioni valide e ai documenti veterinari di cui all’articolo 79*a* dell’ordinanza del 18 novembre 2015[^23] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi;
+- i.[^24] del sistema d’informazione E-Cert di cui agli articoli 102*j*–102*l* dell’ordinanza del 18 novembre 2015[^25] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
 
 <sup>2</sup> I diritti di accesso ai dati in ALVPH sono retti dalle disposizioni legali che si applicano singolarmente ai sistemi d’informazione. I diritti di accesso ai dati che vengono trasmessi dai sistemi d’informazione dei Cantoni ad ALPHV tramite l’interfaccia in ARES (art. 3 cpv. 3) sono retti dagli articoli 9 e 10.
 
@@ -318,14 +319,14 @@ L’USAV gestisce il sistema di valutazione e di analisi della sicurezza aliment
 
 I diritti delle persone i cui dati sono trattati in ASAN, in ARES o in Fleko, in particolare i diritti in materia di comunicazione dei loro dati, di rettifica e distruzione di dati nonché di acquisizione degli stessi, sono retti:
 
-- a.[^24] dalla legge federale del 25 settembre 2020<sup>[^25]</sup> sulla protezione dei dati se fanno valere i propri diritti nei confronti dell’USAV;
+- a.[^26] dalla legge federale del 25 settembre 2020<sup>[^27]</sup> sulla protezione dei dati se fanno valere i propri diritti nei confronti dell’USAV;
 - b. dalla rispettiva legge cantonale sulla protezione dei dati se fanno valere i loro diritti nei confronti di un’autorità cantonale di esecuzione.
 
 ###### Art. 26 Conservazione e archiviazione dei dati
 
 <sup>1</sup> I dati di ASAN, ARES e Fleko possono essere conservati per un massimo di 30 anni nei sistemi d’informazione.
 
-<sup>2</sup> L’archiviazione è retta dalla legge del 26 giugno 1998[^26] sull’archiviazione. L’USAV informa i Cantoni dell’imminente archiviazione e, se necessario, li sostiene nell’esportazione dai sistemi d’informazione dei dati da loro registrati.
+<sup>2</sup> L’archiviazione è retta dalla legge del 26 giugno 1998[^28] sull’archiviazione. L’USAV informa i Cantoni dell’imminente archiviazione e, se necessario, li sostiene nell’esportazione dai sistemi d’informazione dei dati da loro registrati.
 
 <sup>3</sup> I dati resi anonimi possono essere conservati nei sistemi d’informazione oltre il termine di cui al capoverso 1.
 
@@ -347,7 +348,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 29 Disposizione transitoria della modifica del 27 aprile 2022
 
-Per il finanziamento dei sistemi d’informazione si applica fino al 31 dicembre 2022 l’articolo 29*a* dell’ordinanza del 6 giugno 2014[^27] concernente i sistemi d’informazione per il servizio veterinario pubblico nella sua versione attuale.
+Per il finanziamento dei sistemi d’informazione si applica fino al 31 dicembre 2022 l’articolo 29*a* dell’ordinanza del 6 giugno 2014[^29] concernente i sistemi d’informazione per il servizio veterinario pubblico nella sua versione attuale.
 
 ###### Art. 30 Entrata in vigore
 
@@ -399,7 +400,7 @@ Allegato
 - 2.2.3 Sicurezza alimentare
 - 2.2.4 Medicamenti veterinari
 - **2.3** **Controlli**
-- 2.3.1 Controlli per i quali i dati sono registrati o caricati nel sistema d’informazione per i dati sui controlli secondo gli articoli 6–9 OSIAgr[^28]
+- 2.3.1 Controlli per i quali i dati sono registrati o caricati nel sistema d’informazione per i dati sui controlli secondo gli articoli 6–9 OSIAgr[^30]
 - 2.3.2 Altri controlli
 - **2.4** **Decisioni, misure e procedure relative alle misure**
 
@@ -415,11 +416,15 @@ Allegato
 - **2.6** **Documenti**
 - 2.6.1 Modelli di documento
 - 2.6.2 Documenti specifici per ogni unità elaborati in sede di esecuzione
-- **3** **Dati di sistema**
+
+## 3 Dati di sistema
+
 - 3.1 Elenchi di riferimento
 - 3.2 Modelli di rapporto
 - 3.3 File log del sistema
-- **4** **Dati utenti**
+
+## 4 Dati utenti
+
 - 4.1 Identificazione dell’utente
 - 4.2 Ruolo dell’utente
 
@@ -476,7 +481,7 @@ Allegato 3
 ## 1 Dati di base
 
 - 1.1 Identificazione, nome e indirizzo del macello
-- 1.2 Notifiche dalla banca dati sul traffico di animali relative alla macellazione di animali secondo l’allegato 1 numero 1 lettera e, numero 2 lettera e, numero 3 lettera c e numero 4 lettera j OIBDTA[^29]
+- 1.2 Notifiche dalla banca dati sul traffico di animali relative alla macellazione di animali secondo l’allegato 1 numero 1 lettera e, numero 2 lettera e, numero 3 lettera c e numero 4 lettera j OIBDTA[^31]
 - 1.3 Identificazione e nome delle persone responsabili del controllo delle carni
 
 ## 2 Dati raccolti nell’ambito dell’esecuzione
@@ -508,13 +513,13 @@ Allegato 4
 
 I
 
-L’ordinanza del 6 giugno 2014[^30] concernente i sistemi d’informazione per il servizio veterinario pubblico è abrogata.
+L’ordinanza del 6 giugno 2014[^32] concernente i sistemi d’informazione per il servizio veterinario pubblico è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^31]
+...[^33]
 
 [^1]: RS 916.40
 [^2]: RS 817.0
@@ -539,11 +544,13 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^21]: RS 455.61
 [^22]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, recante modifica dei regolamenti (CE) n. 999/ 2001, (CE) n. 396/2005, (CE) n. 1069/2009, (CE) n. 1107/2009, (UE) n. 1151/2012, (UE) n. 652/2014, (UE) 2016/429 e (UE) 2016/2031 del Parlamento europeo e del Consiglio, dei regolamenti (CE) n. 1/ 2005 e (CE) n. 1099/2009 del Consiglio e delle direttive 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/ CE e 2008/120/CE del Consiglio, e che abroga i regolamenti (CE) n. 854/2004 e (CE) n. 882/2004 del Parlamento europeo e del Consiglio, le direttive 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE del Consiglio e la decisione 92/438/CEE del Consiglio (regolamento sui controlli ufficiali) GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2019/2127, GU L 321 del 12.12.2019, pag. 111.
 [^23]: RS 916.443.10
-[^24]: Nuovo testo giusta l’all. 2 n. II 129 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^25]: RS 235.1
-[^26]: RS 152.1
-[^27]: RU 2014 1691; 2018 4543
-[^28]: RS 919.117.71
-[^29]: RS 916.404.1
-[^30]: [RU 2014 1691; 2015 4269; 2018 4353 art. 20 n. 3, 4543; 2021 132 all. n. 34, 751 all. 3 n. II 11]
-[^31]: Le mod. possono essere consultate alla RU 2022 272.
+[^24]: Introdotta dal n. II 1 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^25]: RS 916.443.10
+[^26]: Nuovo testo giusta l’all. 2 n. II 129 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^27]: RS 235.1
+[^28]: RS 152.1
+[^29]: RU 2014 1691; 2018 4543
+[^30]: RS 919.117.71
+[^31]: RS 916.404.1
+[^32]: [RU 2014 1691; 2015 4269; 2018 4353 art. 20 n. 3, 4543; 2021 132 all. n. 34, 751 all. 3 n. II 11]
+[^33]: Le mod. possono essere consultate alla RU 2022 272.
