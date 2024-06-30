@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Verordnung des EDI vom 15. August 2012 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS)"
 short: "VSS"
 lang: "de"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2012-573-20220315-de-xml-5.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2012-573-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Sicherheit von Spielzeug
 
 (Spielzeugverordnung, VSS)
 
-vom 15. August 2012 (Stand am 15. März 2022)
+vom 15. August 2012 (Stand am 1. Juli 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -829,7 +829,7 @@ Anhang 4
 |---|---|---|
 | SN EN 71-1+A1:2018 | Sicherheit von Spielzeug – Teil 1: Mechanische und physikalische Eigenschaften |  |
 | SN EN 71-2:2021 | Sicherheit von Spielzeug – Teil 2: Entflammbarkeit |  |
-| SN EN 71-3+A1:2021 | Sicherheit von Spielzeug – Teil 3: Migration bestimmter Elemente |  |
+| SN EN 71-3:2019+A1:2021 | Sicherheit von Spielzeug – Teil 3: Migration bestimmter Elemente |  |
 | SN EN 71-4:2021 | Sicherheit von Spielzeug – Teil 4: Experimentierkästen für chemische und ähnliche Versuche |  |
 | SN EN 71-5:2016 | Sicherheit von Spielzeug – Teil 5: Chemisches Spielzeug (Sets) ausgenommen Experimentierkästen |  |
 | SN EN 71-7+A3:2020 | Sicherheit von Spielzeug – Teil 7: Fingermalfarben – Anforderungen und Prüfverfahren |  |
@@ -838,7 +838,7 @@ Anhang 4
 | Substanz | Norm SN EN 71-12:2017 | VSS |
 | N-Nitrosamine | 0.01 mg/kg | 0.05 mg/kg |
 | N-nitrosierbare Stoffe | 0.1 mg/kg | 1 mg/kg |
-| SN EN 71-13:2021 | Sicherheit von Spielzeug – Teil 13: Brettspiele für den Geruchssinn, Kosmetikkoffer und Spiele für den Geschmackssinn |  |
+| SN EN 71-13:2021+A1:2022 | Sicherheit von Spielzeug – Teil 13: Brettspiele für den Geruchssinn, Kosmetikkoffer und Spiele für den Geschmackssinn |  |
 | SN EN 71-14:2019 | Sicherheit von Spielzeug – Teil 14: Trampoline für den häuslichen Gebrauch |  |
 | SN EN IEC 62115:2020<br>mit Änderung A11:2020 | Elektrische Spielzeuge – Sicherheit |  |
 
