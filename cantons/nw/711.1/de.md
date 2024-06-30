@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/711.1/versions/1067/show_as_json"
+version: "2024-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.1/versions/1309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zur Erhaltung und Förderung der Gesundheit \*
 
 (Gesundheitsgesetz, GesG)
 
-vom 30.05.2007 (Stand 01.01.2020)
+vom 30.05.2007 (Stand 01.07.2024)
 
 Der Landrat von Nidwalden,
 
@@ -430,6 +430,8 @@ beschliesst:
 - 2. das erforderliche fachliche und qualifizierte Personal zur Ausübung der Leistungserbringung gewährleistet ist;
 - 3. die Institution über die zweckentsprechenden medizinischen Einrichtungen verfügt sowie die erforderlichen betrieblichen und hygienischen Voraussetzungen erfüllt sind;
 - 4. ein geeignetes Qualitätssicherungssystem vorhanden ist.
+
+<sup>1a</sup> Die Leistungserbringer sind verpflichtet, sich angemessen an der Aus-, Fort- und Weiterbildung des Personals zu beteiligen. \*
 
 <sup>2</sup> Der Regierungsrat regelt die weiteren Voraussetzungen, die Pflichten und das Verfahren für die Bewilligungserteilung durch Verordnung.
 
@@ -944,7 +946,7 @@ beschliesst:
 
 <sup>2</sup> Ist ein Beruf weiterhin bewilligungspflichtig, bleibt die bisherige Bewilligung in Kraft.
 
-<sup>3</sup> Personen, die beim Inkrafttreten dieses Gesetzes einen bewilligungspflichtigen Beruf des Gesundheitswesens ausüben und über 70 Jahre alt sind, müssen binnen drei Monaten ein Gesuch gemäss Art. 264 1 Ziff. 2 einreichen.
+<sup>3</sup> Personen, die beim Inkrafttreten dieses Gesetzes einen bewilligungspflichtigen Beruf des Gesundheitswesens ausüben und über 70 Jahre alt sind, müssen binnen drei Monaten ein Gesuch gemäss Art. 27 Abs. 1 Ziff. 2 einreichen.
 
 <sup>4</sup> Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes eine neu der Bewilligungspflicht unterstellte Tätigkeit ausüben, haben innerhalb von sechs Monaten ein Gesuch einzureichen.
 
@@ -1081,6 +1083,7 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | 25.09.2019 | 01.01.2020 | Art. 85 | totalrevidiert | A 2019, 1624, 2215 |
 | 25.09.2019 | 01.01.2020 | Art. 86 | aufgehoben | A 2019, 1624, 2215 |
 | 25.09.2019 | 01.01.2020 | Art. 90 Abs. 1 | geändert | A 2019, 1624, 2215 |
+| 24.04.2024 | 01.07.2024 | Art. 40 Abs. 1a | eingefügt | 2024-018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1113,6 +1116,7 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | Art. 38 | 22.10.2014 | 01.01.2015 | totalrevidiert | A 2014, 1856, A 2015, 52 |
 | Art. 38 Abs. 1, 2. | 25.09.2019 | 01.01.2020 | geändert | A 2019, 1624, 2215 |
 | Art. 38 Abs. 1, 3. | 25.09.2019 | 01.01.2020 | geändert | A 2019, 1624, 2215 |
+| Art. 40 Abs. 1a | 24.04.2024 | 01.07.2024 | eingefügt | 2024-018 |
 | Titel 4.2 | 22.10.2014 | 01.01.2015 | geändert | A 2014, 1856, A 2015, 52 |
 | Art. 41a | 22.10.2014 | 01.01.2015 | eingefügt | A 2014, 1856, A 2015, 52 |
 | Art. 41b | 22.10.2014 | 01.01.2015 | totalrevidiert | A 2014, 1856, A 2015, 52 |
