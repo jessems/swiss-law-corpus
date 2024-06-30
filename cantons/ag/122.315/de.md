@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.315"
 title: "Vollziehungsverordnung zum Ausländer- und Integrationsrecht"
 lang: "de"
-version: "2024-04-08"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/3404/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/3560/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1344"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Ausländer- und Integrationsrecht \*
 
 (VAIR)
 
-Vom 14.11.2007 (Stand 08.04.2024)
+Vom 14.11.2007 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -108,47 +108,17 @@ beschliesst:
 
 ###### § 11 Allgemeines
 
-<sup>1</sup> Das MIKA erhebt die Gebühren gemäss der Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG) vom 24. Oktober 2007[^4]. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Das MIKA kann in begründeten Fällen, insbesondere bei Bedürftigkeit der Ausländerin oder des Ausländers, bei Rückzug des Gesuchs, oder bei Gesuchen von öffentlichen oder gemeinnützigen Institutionen, die Gebühren teilweise oder ganz erlassen. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Das MIKA erhöht die Gebühren um die Auslagen \*
+<sup>3</sup> … \*
 
-- a) für ausserordentliche und aufwändige Abklärungen im In- und Ausland bis Fr. 600.–. Vorbehalten bleiben erhobene Kostenvorschüsse und Rechnungen einer schweizerischen Auslandvertretung,
-- b) für eine Einvernahme pro Person bis Fr. 600.–.
+###### § 12 \* …
 
-###### § 12 Kantonale Gebühren
+###### § 13 \* …
 
-<sup>1</sup> Für Verfügungen und Dienstleistungen gemäss Art. 8 GebV-AIG gilt die Höchstgebühr des Bundes. \*
-
-<sup>2</sup> Die Gebühr für ablehnende Verfügungen richtet sich nach dem Aufwand, wobei die Höchstgebühr derjenigen von Absatz 1 entspricht. Vorbehalten bleibt für
-
-- a) die Verweigerung einer Niederlassungs-, Aufenthalts-, Kurzaufenthalts- oder Grenzgängerbewilligung eine Höchstgebühr von Fr. 400.–,
-- b) die Verweigerung einer Bewilligung gemäss lit. a, sofern gleichzeitig eine Wegweisung angeordnet wird, eine Höchstgebühr von Fr. 600.–.
-
-<sup>3</sup> Erhoben werden ausserdem für
-
-- a) \* den Widerruf der Bewilligung, die ordentliche Wegweisung und die administrative Sanktion gemäss Art. 122 AIG eine Höchstgebühr von Fr. 600.–,
-- b) \* die Verwarnung eine Höchstgebühr von Fr. 400.–,
-- c) die Verlängerung der Ausreisefrist die für die Aufenthaltsbewilligung vorgesehene Gebühr,
-- d) Bestätigungen und Verpflichtungserklärungen Fr. 40.–.
-
-<sup>4</sup> Für Dienstleistungen wie Schulungen, Beratungen und Besprechungen werden pauschal Fr. 120.– pro Stunde und pro beanspruchte Person erhoben. Abgegolten sind damit auch die Kosten für Vorbereitung und Anfahrtsweg.
-
-###### § 13 Arbeitsmarktliche Gebühren
-
-<sup>1</sup> Für die arbeitsmarktliche Begutachtung werden, zusätzlich zu den übrigen ausländerrechtlichen Gebühren, pro bewilligungspflichtige Person erhoben für
-
-- a) eine Jahresaufenthaltsbewilligung Fr. 500.–,
-- b) eine Kurzaufenthaltsbewilligung Fr. 250.–,
-- c) \* eine Bewilligung, bei der von den Zulassungsvoraussetzungen gemäss AIG abgewichen werden kann, Fr. 250.–,
-- d) eine unbefristete Grenzgängerbewilligung Fr. 500.–,
-- e) eine befristete Grenzgängerbewilligung Fr. 250.–,
-- f) eine Bewilligung des Wechsels der Stelle oder des Wechsels von der unselbständigen zur selbständigen Erwerbstätigkeit bis Fr. 250.–.
-
-###### § 13a \* Ausnahme von der Erhebung von arbeitsmarktlichen Gebühren
-
-<sup>1</sup> Für die Bewilligung des Stellenantritts, des Stellen- oder Berufswechsels und für die arbeitsmarktliche Begutachtung von Gesuchen von schutzbedürftigen Personen werden keine Gebühren und Auslagen erhoben.
+###### § 13a \* …
 
 ###### § 14 \* …
 
@@ -229,7 +199,13 @@ Dr. Grünenfelder
 | 24.06.2020 | 01.01.2021 | § 13 Abs. 1, lit. c) | geändert | 2020/14-03 |
 | 24.06.2020 | 01.01.2021 | § 16 Abs. 1 | geändert | 2020/14-03 |
 | 28.02.2024 | 08.04.2024 | § 13a | eingefügt | 2024/02-03 |
+| 28.02.2024 | 01.07.2024 | § 13a | aufgehoben | 2024/02-03 |
 | 28.02.2024 | 08.04.2024 | § 16 Abs. 2 | eingefügt | 2024/02-03 |
+| 13.03.2024 | 01.07.2024 | § 11 Abs. 1 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 11 Abs. 2 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 11 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 12 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 13 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -262,13 +238,19 @@ Dr. Grünenfelder
 | § 9 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 11 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 11 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
+| § 11 Abs. 1 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 11 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 11 Abs. 2 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 11 Abs. 3 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 11 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 12 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 12 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 12 Abs. 3, lit. a) | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 12 Abs. 3, lit. b) | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
+| § 13 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 13 Abs. 1, lit. c) | 24.06.2020 | 01.01.2021 | geändert | 2020/14-03 |
 | § 13a | 28.02.2024 | 08.04.2024 | eingefügt | 2024/02-03 |
+| § 13a | 28.02.2024 | 01.07.2024 | aufgehoben | 2024/02-03 |
 | § 14 | 17.11.2010 | 24.01.2011 | aufgehoben | 2010/5-28 |
 | § 14 Abs. 1, lit. a) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
 | § 14 Abs. 1, lit. b) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
@@ -281,4 +263,3 @@ Dr. Grünenfelder
 [^1]: SR 142.20
 [^2]: SAR 122.600
 [^3]: SR 142.201
-[^4]: SR 142.209
