@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242981/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/245452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV A/21/1
 Kirchenordnung für die Evangelisch-Reformierte
 Landeskirche des Kantons Glarus
-Vom 24. Januar 1991 (Stand 1. Januar 2024)
+Vom 24. Januar 1991 (Stand 1. Juli 2024)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -2760,8 +2760,27 @@ Weiterbildung bei Teilzeitanstellungen.
 Art. 218b * Schutz der persönlichen Integrität *
 Der kantonale Kirchenrat erlässt «Verhaltensgrundsätze zum Schutz der
 persönlichen Integrität im Bereich der kirchlichen Tätigkeit».
+2
+Sämtliche Pfarrpersonen und Angestellte der Kirchgemeinden und der
+Landeskirche reichen der Anstellungsinstanz jeweils auf Beginn der Amtsperiode einen Privatauszug und, sofern sie regelmässig mit Minderjährigen
+oder anderen besonders schutzbedürftigen Personen tätig sind, einen
+Sonderprivatauszug aus dem Strafregister ein. *
+3
+Bei Neueinstellungen ist die Einholung eines Privatauszuges und, sofern
+regelmässig mit Minderjährigen oder anderen besonders schutzbedürftigen
+Personen gearbeitet wird, eines Sonderprivatauszuges obligatorisch. *
+4
+Die Anstellungsinstanz kann Pfarrpersonen und Angestellte in begründeten
+Fällen jederzeit verpflichten, einen aktuellen Privat- und Sonderprivatauszug
+einzureichen. *
+5
+Die Kosten der Privat- und Sonderprivatauszüge sind von der jeweiligen
+Anstellungsinstanz zu tragen. *
 1
 
+45
+
+IV A/21/1
 Art. 218c * Stiftungsaufsicht
 Der kantonale Kirchenrat ist Aufsichtsbehörde über die kirchlichen Stiftungen. Er wacht darüber, dass diese die gesetzlichen Vorschriften einhalten
 und dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird.
@@ -2772,11 +2791,7 @@ Bei bestehenden kirchlichen Stiftungen übernimmt der kantonale Kirchenrat die A
 erfolgt die Übernahme der Aufsicht mit Verfügung der Aufsichtsbehörde
 nach Eintragung der neugegründeten kirchlichen Stiftung im zuständigen
 Handelsregister.
-1
-
-45
-
-IV A/21/1
+3
 Der kantonale Kirchenrat erlässt die notwendigen Ausführungsbestimmungen, einschliesslich Gebührenordnung, in einem Reglement. Er regelt im Reglement insbesondere:
 a.
 Prüfung der jährlichen Berichterstattung der kirchlichen Stiftungen;
@@ -2790,7 +2805,7 @@ e.
 Verzeichnis der kirchlichen Stiftungen;
 f.
 Gebühren.
-3
+1
 
 2.2.4. Dekanat
 Art. 219
@@ -2819,10 +2834,14 @@ Die Teilnahme am Pfarrkonvent ist für Pfarrpersonen sowie deren Vertreter
 und Vertreterinnen obligatorisch.
 3
 …*
-4
-Der Pfarrkonvent bestimmt neben dem Dekan oder der Dekanin eine Stellvertretung. *
 1
 2
+
+46
+
+IV A/21/1
+Der Pfarrkonvent bestimmt neben dem Dekan oder der Dekanin eine Stellvertretung. *
+4
 
 2.2.6. Stiftungsräte
 Art. 222
@@ -2830,14 +2849,10 @@ Art. 222
 Stiftungen
 
 Bisherige und neue Stiftungen, welche die Kriterien einer kirchlichen Stiftung erfüllen, werden entsprechend im Handelsregister eingetragen und unterstehen der Aufsicht des kantonalen Kirchenrats. *
-1
-
-46
-
-IV A/21/1
+2
 Stiftungsräte werden vom kantonalen Kirchenrat gewählt, wenn dies bei
 Errichtung der Stiftung von der stiftenden Person vorgesehen wurde. *
-2
+1
 
 Art. 223 * …
 2.2.7. Geschäftsprüfungskommission (GPK)
@@ -2868,6 +2883,9 @@ Aufgrund einer speziellen Ausbildung können Pfarrpersonen oder andere
 Mitarbeiter oder Mitarbeiterinnen in regionale Dienste gewählt werden. *
 1
 
+47
+
+IV A/21/1
 Art. 227
 
 Umfang
@@ -2885,10 +2903,6 @@ Entlassung ist der kantonale Kirchenrat.
 1
 
 Art. 229 * …
-
-47
-
-IV A/21/1
 Art. 230 * Beschreibung
 Den Aufgabenbereich, den Umfang und die Finanzierung der regionalen
 Dienste bestimmt die Synode. Die organisatorischen und rechtlichen Fragen
@@ -2922,6 +2936,9 @@ Ein allfälliges Defizit trotz Festsetzung eines Richtpreises wird von der
 Kantonalkirche getragen.
 1
 
+48
+
+IV A/21/1
 Art. 235 * Beauftragungen
 Die journalistische und redaktionelle Arbeit an der kirchlichen Zeitschrift
 wird durch die Medienkommission begleitet. Sie versieht ihre Aufgabe in enger Zusammenarbeit mit dem oder der Medienbeauftragten. Ihm oder ihr
@@ -2935,9 +2952,6 @@ Art. 236 * Sitz
 
 Die Landeskirche führt ein Sekretariat.
 
-48
-
-IV A/21/1
 Art. 237
 
 Zuständigkeit
@@ -5733,6 +5747,46 @@ eingefügt
 
 SBE 2024 01
 
+06.06.2024
+
+01.07.2024
+
+Art. 218b Abs. 2
+
+eingefügt
+
+SBE 2024 23
+
+06.06.2024
+
+01.07.2024
+
+Art. 218b Abs. 3
+
+eingefügt
+
+SBE 2024 23
+
+06.06.2024
+
+01.07.2024
+
+Art. 218b Abs. 4
+
+eingefügt
+
+SBE 2024 23
+
+06.06.2024
+
+01.07.2024
+
+Art. 218b Abs. 5
+
+eingefügt
+
+SBE 2024 23
+
 56
 
 IV A/21/1
@@ -8315,6 +8369,46 @@ Art. 218b
 Sachüberschrift geänd.
 
 SBE 2017 02
+
+Art. 218b Abs. 2
+
+06.06.2024
+
+01.07.2024
+
+eingefügt
+
+SBE 2024 23
+
+Art. 218b Abs. 3
+
+06.06.2024
+
+01.07.2024
+
+eingefügt
+
+SBE 2024 23
+
+Art. 218b Abs. 4
+
+06.06.2024
+
+01.07.2024
+
+eingefügt
+
+SBE 2024 23
+
+Art. 218b Abs. 5
+
+06.06.2024
+
+01.07.2024
+
+eingefügt
+
+SBE 2024 23
 
 Art. 218c
 
