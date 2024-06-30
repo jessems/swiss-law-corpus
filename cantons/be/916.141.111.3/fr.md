@@ -3,176 +3,140 @@ jurisdiction: "BE"
 number: "916.141.111.3"
 title: "Reglement über die kontrollierten Ursprungsbezeichnungen"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/230614/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/253393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23611"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-Règlement
-sur les appellations d’origine contrôlée (AOCR)
-du 31.03.2010 (état au 01.05.2019)
+Règlement sur les appellations d’origine contrôlée (AOCR)
 
-* Tableaux des modifications à la fin du document
-10-29
+du 31.03.2010 (état au 01.07.2024)
 
-916.141.111.3
+Conformément à l’article 5 de la loi sur les publications officielles[^1], le présent acte législatif est publié dans le Recueil officiel des lois bernoises sous la forme d’un renvoi.
 
-916.141.111.3
-
-2
-
-Conformément à l’article 5 de la loi sur les publications officielles 1), le présent
-acte législatif est publié dans le Recueil officiel des lois bernoises sous la forme
-d’un renvoi.
 Il peut être obtenu aux adresses suivantes:
+
 Fédération des vignerons du lac de Bienne
+
 La Maison des vins du lac de Bienne
+
 Moos 3
+
 2513 Douanne
+
 Fédération des vignerons du lac de Thoune-Berne
+
 c/o Weinmanufaktur Bern
+
 Dählhölzliweg 1
+
 3005 Berne
+
 Office cantonal de l’agriculture et de la nature
+
 Inforama Oeschberg
+
 Service de la viticulture
+
 3425 Koppigen
+
 Site internet:
-https://www.inforama.ch/beratung/pflanzenbau-tierhaltung/rebbau/kontrollierteursprungsbezeichnung-kub-aoc *
 
-A1 Annexe 1 *
-Art. A1-1 * Modification du 27 mars 2019
-1
-Conformément à l’article 5 de la loi sur les publications officielles 2), la modification du 27 mars 2019 est publiée dans le Recueil officiel des lois bernoises
-sous la forme d’un renvoi.
+https://www.inforama.ch/beratung/pflanzenbau-tierhaltung/rebbau/kontrollierte-ursprungsbezeichnung-kub-aoc \*
+
+# A1 Annexe 1 \*
+
+###### Art. A1-1 \* Modification du 27 mars 2019
+
+<sup>1</sup> Conformément à l’article 5 de la loi sur les publications officielles[^2], la modification du 27 mars 2019 est publiée dans le Recueil officiel des lois bernoises sous la forme d’un renvoi.
+
 Elle peut être obtenue aux adresses suivantes:
-1)
-2)
 
-RSB 103.1
-RSB 103.1
-
-3
 Fédération des vignerons du lac de Bienne
+
 La Maison des vins du lac de Bienne
+
 Moos 3
+
 2513 Douanne
+
 Fédération des vignerons du lac de Thoune-Berne
+
 c/o Weinmanufaktur Bern
+
 Dählhölzliweg 1
+
 3005 Berne
+
 Office cantonal de l’agriculture et de la nature
+
 Inforama Oeschberg
+
 Service de la viticulture
+
 3425 Koppigen
 
-916.141.111.3
+# A2 Annexe 2 \*
 
-916.141.111.3
+###### Art. A2-1 \* Modification du 23 avril 2024
 
-4
+<sup>1</sup> Conformément à l’article 5 de la loi sur les publications officielles[^3], la modification du 23 avril 2024 est publiée dans le Recueil officiel des lois bernoises sous la forme d’un renvoi.
+
+Elle peut être obtenue aux adresses suivantes:
+
+Fédération des vignerons du lac de Bienne
+
+La Maison des vins du lac de Bienne
+
+Moos 3
+
+2513 Douanne
+
+Fédération des vignerons du lac de Thoune-Berne
+
+c/o Weinmanufaktur Bern
+
+Dählhölzliweg 1
+
+3005 Berne
+
+Office cantonal de l’agriculture et de la nature
+
+Inforama Oeschberg
+
+Service de la viticulture
+
+3425 Koppigen
 
 Tableau des modifications par date de décision
-Décision
-31.03.2010
-28.03.2012
-18.10.2013
-31.03.2015
-27.03.2019
-27.03.2019
-27.03.2019
 
-Entrée en vigueur
-24.05.2010
-01.05.2012
-01.05.2014
-01.06.2015
-01.05.2019
-01.05.2019
-01.05.2019
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Préambule
-Préambule
-Préambule
-Préambule
-Titre A1
-Art. A1-1
-
-première version
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-
-10-29
-12-28
-14-25
-15-30
-19-019
-19-019
-19-019
-
-5
-
-916.141.111.3
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 31.03.2010 | 24.05.2010 | Texte législatif | première version | 10-29 |
+| 28.03.2012 | 01.05.2012 | Préambule | modifié | 12-28 |
+| 18.10.2013 | 01.05.2014 | Préambule | modifié | 14-25 |
+| 31.03.2015 | 01.06.2015 | Préambule | modifié | 15-30 |
+| 27.03.2019 | 01.05.2019 | Préambule | modifié | 19-019 |
+| 27.03.2019 | 01.05.2019 | Titre A1 | introduit | 19-019 |
+| 27.03.2019 | 01.05.2019 | Art. A1-1 | introduit | 19-019 |
+| 23.04.2024 | 01.07.2024 | Titre A2 | introduit | 24-029 |
+| 23.04.2024 | 01.07.2024 | Art. A2-1 | introduit | 24-029 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 31.03.2010 | 24.05.2010 | première version | 10-29 |
+| Préambule | 28.03.2012 | 01.05.2012 | modifié | 12-28 |
+| Préambule | 18.10.2013 | 01.05.2014 | modifié | 14-25 |
+| Préambule | 31.03.2015 | 01.06.2015 | modifié | 15-30 |
+| Préambule | 27.03.2019 | 01.05.2019 | modifié | 19-019 |
+| Titre A1 | 27.03.2019 | 01.05.2019 | introduit | 19-019 |
+| Art. A1-1 | 27.03.2019 | 01.05.2019 | introduit | 19-019 |
+| Titre A2 | 23.04.2024 | 01.07.2024 | introduit | 24-029 |
+| Art. A2-1 | 23.04.2024 | 01.07.2024 | introduit | 24-029 |
 
-Texte législatif
-Préambule
-Préambule
-Préambule
-Préambule
-Titre A1
-Art. A1-1
-
-31.03.2010
-28.03.2012
-18.10.2013
-31.03.2015
-27.03.2019
-27.03.2019
-27.03.2019
-
-Entrée en vigueur
-24.05.2010
-01.05.2012
-01.05.2014
-01.06.2015
-01.05.2019
-01.05.2019
-01.05.2019
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-
-10-29
-12-28
-14-25
-15-30
-19-019
-19-019
-19-019
+[^1]: RSB 103.1
+[^2]: RSB 103.1
+[^3]: RSB 103.1
