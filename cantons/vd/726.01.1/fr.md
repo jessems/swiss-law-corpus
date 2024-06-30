@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "726.01.1"
 title: "RÈGLEMENT d'application de la loi du 14 juin 2022 sur les marchés publics"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/239788/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18506"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2023 jusqu'au 30.06.2024 (Actuelle)
-Document généré le : 11.06.2024
+Entrée en vigueur dès le 01.07.2024 (Actuelle)
+Document généré le : 01.07.2024
 
 RÈGLEMENT
 726.01.1
@@ -302,7 +302,7 @@ d'obtenir un marché.
 
 Art. 16
 
-Gestion
+Gestion 1
 
 1 Le département en charge des infrastructures[C] (ci-après : le département) peut édicter des directives
 
@@ -310,8 +310,7 @@ concernant la gestion des listes.
 
 2 L'association professionnelle en charge de la gestion d'une liste (ci-après : le gestionnaire de la liste)
 
-doit publier les indications suivantes sur la plateforme simap.ch et dans la Feuille des avis officiels du
-Canton de Vaud (ci-après : la FAO) :
+doit publier les indications suivantes sur la plateforme simap.ch :
 a.
 
 source de la liste ;
@@ -334,7 +333,7 @@ soumissionnaires inscrits sur la liste remplissent les critères d'inscription. 
 notamment la périodicité des contrôles, laquelle ne peut être inférieure à 6 mois.
 4 En cas de suppression d'une liste, les soumissionnaires inscrits en sont informés par une publication
 
-sur la plateforme simap.ch et dans la FAO.
+sur la plateforme simap.ch.
 
 5 Le gestionnaire de la liste peut percevoir un émolument auprès des soumissionnaires pour
 
@@ -344,18 +343,21 @@ d'inscription et la publication de la liste.
 
 maximal de 200 francs.
 
-7 Le département surveille la gestion des listes. Il approuve, par voie de décision, l'émolument et la taxe
+7 Le département surveille la gestion des listes.
 
-annuelle fixés par le gestionnaire de la liste.
 [C]
 
 Voir l'organigramme de l'Etat de Vaud
+
+1
+
+Modifié par le règlement du 05.06.2024 entré en vigueur le 01.07.2024
 
 5
 
 Art. 17
 
-Inscription et radiation
+Inscription et radiation 1
 
 1 Un soumissionnaire peut demander à tout moment à être inscrit sur une liste. Sa demande doit être
 
@@ -419,7 +421,7 @@ apporter la preuve de la qualification professionnelle de ses cadres dans le dom
 
 3 Le gestionnaire de la liste règle la procédure d'inscription et fixe les éventuels critères d'inscription
 
-supplémentaires. Il les soumet au département pour approbation préalable.
+supplémentaires.
 
 4 Le non-respect des critères d'inscription conduit au refus d'inscription du soumissionnaire ou, lorsque
 
@@ -430,6 +432,12 @@ ce dernier est inscrit, à sa radiation de la liste.
 
 RS 822.41
 
+1
+
+Modifié par le règlement du 05.06.2024 entré en vigueur le 01.07.2024
+
+6
+
 Art. 18
 
 Listes d'un autre canton
@@ -438,8 +446,6 @@ Listes d'un autre canton
 
 les listes des autres cantons dont les conditions d'inscription sont équivalentes à celles énoncées à
 l'article 17.
-
-6
 
 Chapitre V
 Art. 19
@@ -477,45 +483,44 @@ minimum pour les marchés non soumis aux accords internationaux.
 
 Art. 22
 
-Organes de publication (art. 48, al. 7 AIMP et art. 15, al. 1, let. f LMP-VD)
+Organe de publication (art. 48, al. 7 AIMP) 1
 
-1 L'organe officiel de publication est la plateforme simap.ch, qui seule fait foi.
-2 La FAO est un organe de publication supplémentaire au sens de l'article 48, alinéa 7 AIMP.
+1 L'organe officiel de publication est la plateforme simap.ch.
+2 ...
 
 Art. 23
 
-Publications (art. 48, al. 1 AIMP et 15, al. 1, let. e LMP-VD)
+Publications (art. 48, al. 1 AIMP et 15, al. 1, let. e LMP-VD) 1
 
 1 Dans les procédures ouvertes ou sélectives, l'adjudicateur publie l'avis préalable, l'appel d'offres,
 
-l'interruption de la procédure et l'adjudication sur la plateforme simap.ch et dans la FAO.
-
-2 Seul un résumé de la publication de l'appel d'offres, qui contient les indications énoncées à l'article
-
-35, lettres a, b, c, k, s et t AIMP[A], paraît dans la FAO.
+l'interruption de la procédure et l'adjudication sur la plateforme simap.ch.
+2 ...
 
 3 Dans les procédures ouvertes ou sélectives, l'article 48, alinéa 6 AIMP[A] s'applique par analogie aux
 
 adjudications des marchés non soumis aux accords internationaux.
 
-4 Dans la procédure de gré à gré au sens de l'article 21, alinéa 2 AIMP[A], l'adjudicateur publie les
+1
 
-adjudications sur la plateforme simap.ch et dans la FAO, y compris pour les marchés non soumis aux
-accords internationaux. L'avis d'adjudication contient les indications énoncées à l'article 48, alinéa 6
-AIMP[A].
-[A] Accord du 15.11.2019 intercantonal sur les marchés publics (BLV 726.91)
+Modifié par le règlement du 05.06.2024 entré en vigueur le 01.07.2024
 
 7
 
+4 Dans la procédure de gré à gré au sens de l'article 21, alinéa 2 AIMP, l'adjudicateur publie les
+
+adjudications sur la plateforme simap.ch, y compris pour les marchés non soumis aux accords
+internationaux. L'avis d'adjudication contient les indications énoncées à l'article 48, alinéa 6 AIMP.
+[A] Accord du 15.11.2019 intercantonal sur les marchés publics (BLV 726.91)
+
 Art. 24
 
-Notification des décisions (art. 51 AIMP et art. 15, al. 1, let. h LMP-VD)
+Notification des décisions (art. 51 AIMP et art. 15, al. 1, let. h LMP-VD) 1
 
 1 L'adjudicateur notifie ses décisions aux soumissionnaires par notification individuelle, à l'exception
 
-des appels d'offres et des adjudications de gré à gré au sens de l'article 21, alinéa 2 AIMP[A], qu'il notifie
-par publication.
-[A] Accord du 15.11.2019 intercantonal sur les marchés publics (BLV 726.91)
+des appels d'offres et des adjudications de gré à gré au sens de l'article 21, alinéa 2 AIMP, qu'il notifie
+par publication sur la plateforme simap.ch.
 
 Art. 25
 
@@ -559,6 +564,10 @@ Exécution
 Annexes
 1. Annexe 1
 2. Annexe 2
+
+1
+
+Modifié par le règlement du 05.06.2024 entré en vigueur le 01.07.2024
 
 8
 
