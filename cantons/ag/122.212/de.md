@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.212"
 title: "Verordnung zum Gesetz über die Register und das Meldewesen"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/211215/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/245200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33574"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Register und das Meldewesen
 (Register- und Meldeverordnung, RMV)
-Vom 9. September 2020 (Stand 1. September 2021)
+Vom 9. September 2020 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 4 und 27 Abs. 1 des Gesetzes über die Organisation des
@@ -47,7 +47,6 @@ SR 431.02
 SR 431.841
 
 * Änderungstabellen am Schluss des Erlasses
-2021/09-02
 
 1
 
@@ -84,12 +83,12 @@ Klöster und andere Unterkünfte religiöser Vereinigungen.
 3.1. Einwohnerregister
 § 6
 Struktur
-1 Die Struktur des Einwohnerregisters wird durch die im amtlichen Katalog der Merkmale des Bundes 1) definierten und durch die im Anhang 1 aufgeführten kantonalen
+1 Die Struktur des Einwohnerregisters wird durch die im amtlichen Katalog der Merkmale des Bundes 5) definierten und durch die im Anhang 1 aufgeführten kantonalen
 Merkmale gemäss § 15 Abs. 3 Satz 2 RMG bestimmt.
 § 7
 Identifikation, Bestätigungen und hinterlegte Dokumente
 1 Die Einwohnerkontrolle stellt die Identifikation der sich anmeldenden Personen mittels Ausweisschriften sicher.
-1)
+5)
 
 2
 
@@ -140,7 +139,7 @@ Stelle an das kantonale Einwohnerregister angeschlossen ist.
 3.2. GWR-Replikat
 § 10
 Struktur
-1 Nebst den durch die im Merkmalskatalog zum Eidgenössischen Gebäude- und Wohnungsregister 1) und die im BFS-Merkmalskatalog der Bauprojekte 2) vorgesehenen
+1 Nebst den durch die im Merkmalskatalog zum Eidgenössischen Gebäude- und Wohnungsregister 6) und die im BFS-Merkmalskatalog der Bauprojekte 7) vorgesehenen
 Merkmale erhebt der Kanton folgende Objekte:
 a)
 überdeckte Bauwerke
@@ -150,7 +149,7 @@ Einstellhalle/Tiefgarage
 Administrative Wohnungsnummerierung
 1 Zur Identifikation einer Wohnung innerhalb eines Gebäudes ist die administrative
 Wohnungsnummerierung für alle komplexen Gebäude obligatorisch.
-2 Die administrative Wohnungsnummerierung erfolgt nach der Richtlinie des BFS 3).
+2 Die administrative Wohnungsnummerierung erfolgt nach der Richtlinie des BFS 8).
 Sofern bereits eine systematische Nummerierung der Vermietenden vorhanden ist,
 wird diese übernommen.
 3 Für einfache Gebäude erfolgt die Identifikation der Wohnung im Gebäude mittels
@@ -168,11 +167,11 @@ kantonalen Einwohnerregister nachgeführt sein.
 Gemeindespezifische Merkmale
 1 Allfällige gemeindespezifische Merkmale gemäss § 15 Abs. 4 RMG und deren Verwendungszweck sind von der Gemeindeversammlung beziehungsweise vom Einwohnerrat in einem Reglement festzulegen.
 
-1)
+6)
 
-2)
+7)
 
-3)
+8)
 
 4
 
@@ -187,7 +186,7 @@ Bundesamt für Statistik: Richtlinie zur Wohnungsnummerierung
 Einwohnerregister gespiegelt.
 § 14
 Datenübermittlung
-1 Der Datenaustausch zwischen den Gemeinden und dem kantonalen Einwohnerregister erfolgt über Sedex 1).
+1 Der Datenaustausch zwischen den Gemeinden und dem kantonalen Einwohnerregister erfolgt über Sedex 9).
 2 Datenlieferungen von kantonalen Stellen an die Gemeinden erfolgen direkt und über
 Sedex.
 § 15
@@ -219,7 +218,7 @@ d)
 Anordnung der notwendigen Korrekturen,
 e)
 Publikation einer Liste mit den an das kantonale Register angeschlossenen Organen, die laufend nachzuführen ist.
-1)
+9)
 
 Zentrale Informatik- und Kommunikationsplattform des Bundes gemäss Art. 1 Abs. 2 der
 Registerharmonisierungsverordnung (RHV) vom 21. November 2007 (SR 431.021)
@@ -264,12 +263,12 @@ die Organisationseinheiten, denen die Zugriffsberechtigung erteilt werden soll,
 e)
 das Datensicherheitskonzept gemäss § 4 Abs. 3 der Verordnung zum Gesetz
 über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen
-(VIDAG) vom 26. September 2007 1).
+(VIDAG) vom 26. September 2007 10).
 3 Berechtigungen werden an Abteilungen und Ämter im Kanton beziehungsweise in
 den Gemeinden übertragen. Die kantonalen Stellen beziehungsweise Gemeinden regeln für diese Abteilungen und Ämter die Zugriffsberechtigungen ihrer Angestellten
 und melden diesbezügliche Änderungen schnellstmöglich.
 
-1)
+10)
 
 6
 
@@ -291,9 +290,7 @@ Archivierung
 
 5. Weitere Bestimmungen
 § 23
-
-Gebühren
-1. Einwohnerkontrollen
+Gebühren Einwohnerkontrollen *
 1 Die Einwohnerkontrolle bezieht folgende Gebühren:
 a)
 Ausstellung des Heimatausweises
@@ -314,10 +311,10 @@ a)
 Ausstellung der Meldebestätigung bei der Anmeldung, bei Erreichen der Volljährigkeit sowie bei Änderung des Personenstands, Namens oder Bürgerrechts,
 b)
 Ausstellung von Heimatausweisen für Personen unter 18 Jahren.
-§ 24
-2. Fachstelle Datenaustausch
-1 Die Gebühr für Listenauskünfte aus dem kantonalen Einwohnerregister beträgt
-Fr. 0.05 pro Person, mindestens jedoch Fr. 100.–.
+§ 24 *
+
+…
+
 § 25
 Auslagen
 1 Auslagen, namentlich für Nachforschungen, Datenträger, Kopien, Porti und Übersetzungen, werden zusätzlich nach dem tatsächlichen Aufwand in Rechnung gestellt.
@@ -338,13 +335,71 @@ DIETH
 Staatsschreiberin
 TRIVIGNO
 
-Inkrafttreten: 1. September 2021 1)
+Inkrafttreten: 1. September 2021 11)
 
-1)
+11)
 
 8
 
 RRB Nr. 2021-000737 vom 16. Juni 2021
+
+122.212
+Änderungstabelle - Nach Beschluss
+Beschluss
+09.09.2020
+13.03.2024
+13.03.2024
+
+Inkrafttreten
+01.09.2021
+01.07.2024
+01.07.2024
+
+Element
+Erlass
+§ 23
+§ 24
+
+Änderung
+Erstfassung
+Titel geändert
+aufgehoben
+
+AGS Fundstelle
+2021/09-02
+2024/04-03
+2024/04-03
+
+9
+
+122.212
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 23
+§ 24
+
+10
+
+Beschluss
+09.09.2020
+13.03.2024
+13.03.2024
+
+Inkrafttreten
+01.09.2021
+01.07.2024
+01.07.2024
+
+Änderung
+Erstfassung
+Titel geändert
+aufgehoben
+
+AGS Fundstelle
+2021/09-02
+2024/04-03
+2024/04-03
 
 AGS 2021/09-02
 
