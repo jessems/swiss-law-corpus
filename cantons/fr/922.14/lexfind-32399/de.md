@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "de"
-version: "2023-06-15"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/7761/show_as_json"
+version: "2024-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/7993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Jagd auf das Wildschwein
 
-vom 22.05.2023 (Fassung in Kraft getreten am 15.06.2023)
+vom 18.03.2024 (Fassung in Kraft getreten am 01.07.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,13 +31,13 @@ beschliesst:
 
 ###### Art. 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein in den Monaten Juli und August 2023 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
+<sup>1</sup> Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein im Juli 2024 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
 
 <sup>2</sup> Im Übrigen gelten die eidgenössische und die kantonale Jagdgesetzgebung.
 
 ###### Art. 2 Orte
 
-<sup>1</sup> Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0903, 0904, 0905, 1001, 1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 und 1503.
+<sup>1</sup> Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002, 1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303, 1304, 1305, 1306, 1401, 1405, 1406, 1501, 1502, 1503 und 1504.
 
 [Bild]
 
@@ -49,15 +49,13 @@ beschliesst:
 
 ###### Art. 4 Jagdtage
 
-<sup>1</sup> Die Jagd ist am Dienstag, Donnerstag und Samstag gestattet.
-
-<sup>2</sup> Die Jagd ist am Bundesfeiertag (1. August) und an Maria Himmelfahrt (15. August) verboten.
+<sup>1</sup> Die Jagd ist am Montag, Dienstag, Donnerstag und Samstag gestattet.
 
 ###### Art. 5 Jagdzeiten
 
-<sup>1</sup> Bei genügender Sicht ist die Jagd auf Wildschweine eine Stunde vor und bis zu zwei Stunden nach Sonnenaufgang gemäss den offiziellen Sonnenaufgangszeiten von Bern gestattet.
+<sup>1</sup> Bei genügender Sicht ist die Jagd auf das Wildschwein eine Stunde vor und bis zu zwei Stunden nach Sonnenaufgang gemäss den offiziellen Sonnenaufgangszeiten von Bern gestattet.
 
-<sup>2</sup> Bei genügender Sicht ist die Jagd auf Wildschweine zwei Stunden vor und bis zu einer Stunde nach Sonnenuntergang gemäss den offiziellen Sonnenuntergangszeiten von Bern gestattet.
+<sup>2</sup> Bei genügender Sicht ist die Jagd auf das Wildschwein zwei Stunden vor und bis zu einer Stunde nach Sonnenuntergang gemäss den offiziellen Sonnenuntergangszeiten von Bern gestattet.
 
 <sup>3</sup> An Jagdtagen dürfen sich die Jägerinnen und Jäger den ganzen Tag mit ihren Waffen im Jagdgebiet aufhalten.
 
@@ -65,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Wer an der Sommerjagd auf das Wildschwein teilnehmen will, muss ein Grundpatent und ein Spezialpatent, für das eine Taxe von 50 Franken bezahlt werden muss, erwerben.
 
-<sup>2</sup> Das Spezialpatent muss zwischen dem 15. und dem 30. Juni 2023 beim Oberamt bezogen werden.
+<sup>2</sup> Das Spezialpatent kann vom 15. bis 30. Juni 2024 beim Oberamt beantragt werden.
 
 ###### Art. 7 Meldung und Kontrolle der erlegten Tiere
 
@@ -77,16 +75,16 @@ beschliesst:
 
 <sup>1</sup> Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG gelten Widerhandlungen gegen Artikel 2–7 dieser Verordnung.
 
-2023_043
+2024_025
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 22.05.2023 | Erlass | Grunderlass | 15.06.2023 | 2023_043 |
+| 18.03.2024 | Erlass | Grunderlass | 01.07.2024 | 2024_025 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 22.05.2023 | 15.06.2023 | 2023_043 |
+| Erlass | Grunderlass | 18.03.2024 | 01.07.2024 | 2024_025 |
