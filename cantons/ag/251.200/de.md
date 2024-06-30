@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2024-06-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/3414/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/3617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 16.03.2010 (Stand 01.06.2024)
+Vom 16.03.2010 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -429,11 +429,11 @@ beschliesst:
 
 # 11. Kosten
 
-###### § 41 Verfahrens- und Parteikosten
+###### § 41 Parteikosten \*
 
-<sup>1</sup> Der Grosse Rat regelt durch Dekret die Bemessung der Gebühren für Verfügungen und Entscheide der Strafbehörden sowie der Parteikosten.
+<sup>1</sup> Der Grosse Rat regelt durch Dekret die Bemessung der Parteikosten. \*
 
-<sup>2</sup> Die Gerichtskosten dürfen die Rechtsverfolgung, insbesondere im Rechtsmittelverfahren, nicht unangemessen erschweren.
+<sup>2</sup> … \*
 
 # 12. Vollstreckung
 
@@ -694,6 +694,9 @@ Inkrafttreten: 1. Januar 2011[^19]
 | 08.12.2020 | 01.07.2021 | § 55d | eingefügt | 2021/07-03 |
 | 23.03.2021 | 01.01.2022 | § 24 Abs. 4<sup>bis</sup> | eingefügt | 2021/12-12 |
 | 23.03.2021 | 01.01.2022 | § 24 Abs. 5 | eingefügt | 2021/12-12 |
+| 19.09.2023 | 01.07.2024 | § 41 | Titel geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 41 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 41 Abs. 2 | aufgehoben | 2024/04-01 |
 | 12.12.2023 | 01.06.2024 | § 24 Abs. 1 | geändert | 2024/03-06 |
 | 12.12.2023 | 01.06.2024 | § 24 Abs. 3<sup>bis</sup> | eingefügt | 2024/03-06 |
 | 12.12.2023 | 01.06.2024 | § 24 Abs. 6 | eingefügt | 2024/03-06 |
@@ -736,6 +739,9 @@ Inkrafttreten: 1. Januar 2011[^19]
 | § 38c | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 38d | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | Titel 10. | 20.03.2018 | 01.10.2018 | geändert | 2018/5-01 |
+| § 41 | 19.09.2023 | 01.07.2024 | Titel geändert | 2024/04-01 |
+| § 41 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 41 Abs. 2 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 45 Abs. 1 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-02 |
 | § 46 Abs. 1, lit. d) | 20.03.2018 | 01.10.2018 | geändert | 2018/5-01 |
 | § 47 Abs. 5 | 20.03.2018 | 01.10.2018 | aufgehoben | 2018/5-01 |
