@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240601-fr-xml-18.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> juin 2024)
+du 18 mai 2005 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -4306,7 +4306,7 @@ Annexe 2.15
 
 <sup>5</sup> Sont considérées comme des piles industrielles les piles conçues à des fins exclusivement industrielles ou professionnelles ou utilisées pour la propulsion de tout type de véhicule électrique, ainsi que d’autres piles qui ne sont considérées ni comme des piles portables, ni comme des piles automobiles.
 
-<sup>6</sup> Sont considérés comme des appareils les équipements électriques et électroniques au sens de l’art. 3, let. a, de la Directive 2002/96/CE[^168] que l’on fait ou que l’on peut faire fonctionner entièrement ou en partie à l’aide de piles.
+<sup>6</sup> Sont considérés comme des appareils les équipements électriques et électroniques au sens de l’art. 3, par. 1, let. a, de la directive 2012/19/UE[^168] que l’on fait ou que l’on peut faire fonctionner entièrement ou en partie à l’aide de piles.
 
 ## 2 Interdictions
 
@@ -4358,9 +4358,11 @@ Les consommateurs sont tenus de remettre les piles à éliminer à un commerçan
 
 <sup>1</sup> Les commerçants qui remettent des piles portables sont tenus de reprendre gratuitement dans tous les points de vente les piles portables rapportées par le consommateur.
 
-<sup>2</sup> Les commerçants qui remettent des piles automobiles ou des piles industrielles sont tenus de reprendre gratuitement dans tous les points de vente les piles rapportées par le consommateur et qui sont du type de celles qu’ils remettent dans le point de vente en question.
+<sup>2</sup> Les commerçants qui remettent des piles automobiles sont tenus de reprendre gratuitement dans tous les points de vente les piles rapportées par le consommateur et qui sont du type de celles qu’ils remettent dans le point de vente en question.
 
-<sup>3</sup> Les fabricants sont soumis envers les consommateurs, les commerçants et les exploitants de collectes ou de points de collecte aux obligations au sens des al. 1 et 2.
+<sup>2bis</sup> Les commerçants qui remettent des piles industrielles sont tenus de reprendre gratuitement dans tous les points de vente les piles rapportées par le consommateur et qui sont du type de celles qu’ils remettent dans le point de vente en question. Si les piles industrielles sont fortement endommagées et entraînent des coûts d’élimination supplémentaires, les commerçants peuvent facturer ces coûts au consommateur.
+
+<sup>3</sup> Les fabricants de piles portables, automobiles ou industrielles sont tenus de reprendre gratuitement les piles rapportées par le consommateur, le commerçant et l’exploitant de collecte ou de point de collecte et qui sont du type de celles qu’ils remettent.
 
 ## 6 Taxe d’élimination anticipée et obligation de communiquer
 
@@ -4377,6 +4379,7 @@ Les consommateurs sont tenus de remettre les piles à éliminer à un commerçan
 
 - a. assurent l’élimination des piles dans le respect de l’environnement et couvrent l’intégralité des coûts qui en résultent, dans le cadre d’une solution sectorielle ou en raison de la situation particulière d’un marché, et qu’ils
 - b. fournissent une contribution appropriée aux coûts couverts par l’organisation pour l’exemption de l’assujettissement à la taxe et la notification au sens du ch. 6.3, al. 2.
+- c. soumettent leur demande complète à l’organisation au plus tard le 31 juillet pour une exemption l’année suivante.
 
 ### 6.2 Montant de la taxe
 
@@ -4386,9 +4389,9 @@ Les consommateurs sont tenus de remettre les piles à éliminer à un commerçan
 
 ### 6.3 Obligation de communiquer
 
-<sup>1</sup> Les assujettis sont tenus de communiquer à l’organisation, selon ses prescriptions, la quantité de piles soumises à la taxe et qu’ils ont mises sur le marché, en indiquant en particulier les types de piles et leur teneur en polluants. La communication se fait une fois par mois, dans la mesure où les assujettis n’ont pas convenu d’une autre périodicité avec l’organisation.
+<sup>1</sup> Les assujettis sont tenus de communiquer à l’organisation, selon ses prescriptions, la quantité de piles soumises à la taxe qu’ils ont mises sur le marché. La communication se fait une fois par mois, dans la mesure où les assujettis n’ont pas convenu d’une autre périodicité avec l’organisation.
 
-<sup>2</sup> Les fabricants exemptés de la taxe en vertu du ch. 6.1, al. 3, doivent communiquer à l’organisation, au plus tard le 31 mars de chaque année, la quantité de piles mises sur le marché l’année précédente, en indiquant les types de piles et leur teneur en polluants. L’organisation met des formulaires à disposition pour cette notification, sous forme écrite ou électronique. Elle transmet à l’OFEV les notifications reçues, selon les prescriptions de ce dernier.
+<sup>2</sup> Les fabricants exemptés de la taxe en vertu du ch. 6.1, al. 3, doivent communiquer à l’organisation, selon ses prescriptions, au plus tard le 15 janvier et le 15 juillet de chaque année, la quantité de piles mises sur le marché au cours du semestre précédent. L’organisation met des formulaires à disposition pour cette notification, sous forme écrite ou électronique. Elle transmet à l’OFEV les notifications reçues, selon les prescriptions de ce dernier.
 
 <sup>3</sup> Les entreprises d’élimination habilitées à réceptionner des piles en vertu d’une autorisation au sens de l’art. 10 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets doivent communiquer à l’organisation, selon ses prescriptions, au plus tard le 30 avril de chaque année, les quantités de piles reprises en Suisse qu’elles ont valorisées ou exportées l’année précédente en vue d’une élimination.
 
@@ -4414,6 +4417,12 @@ L’organisation n’est autorisée à affecter le produit de la taxe qu’au fi
 <sup>2</sup> L’organisation ne consent des paiements à des tiers que dans la mesure où ils exécutent les activités concernées de manière adéquate et économiquement satisfaisante. Elle peut prendre les mesures nécessaires pour vérifier que ces conditions sont remplies.
 
 <sup>3</sup> L’organisation ne consent des paiements pour les activités détaillées au ch. 6.5, let. a et b, que dans la limite des moyens disponibles.
+
+### 6.6<sup>bis</sup> Remboursement de la taxe
+
+<sup>1</sup> Quiconque exporte des piles sur lesquelles une taxe a été acquittée a droit au remboursement de la taxe s’il présente à l’organisation une demande motivée; les coûts déjà occasionnés sont déduits du remboursement.
+
+<sup>2</sup> Les demandes de remboursement doivent être présentées à l’organisation au plus tard le 31 mars de l’année suivante.
 
 ### 6.7 Organisation
 
@@ -4447,7 +4456,11 @@ L’organisation n’est autorisée à affecter le produit de la taxe qu’au fi
 
 ### 6.9 Procédure
 
-<sup>1</sup> L’organisation statue par voie de décision sur les dérogations à l’assujettissement à la taxe et sur les demandes de paiement à des tiers.
+<sup>1</sup> L’organisation statue par voie de décision sur:
+
+- a. les dérogations à l’assujettissement à la taxe;
+- b. les demandes de paiement à des tiers;
+- c. les demandes de remboursement de la taxe.
 
 <sup>2</sup> En cas de litige concernant la facture au sens du ch. 6.4, al. 1, 1<sup>re</sup> phrase, elle rend une décision de taxation.
 
@@ -4955,7 +4968,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^48]: RS 632.10
 [^49]: RS 631.0
 [^50]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^51]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^51]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^52]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
 [^53]: RO 2011 113
 [^54]: RS 0.814.011
@@ -5072,7 +5085,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^165]: JO L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par le R (CE) no 219/2009, JO L 87 du 31.3.2009, p. 109.
 [^166]: RS 814.318.142.1
 [^167]: RS 734.27
-[^168]: Directive 2002/96/CE du Parlement européen et du Conseil du 27 janv. 2003 relative aux déchets d’équipements électriques et électroniques, JOCE L 37 du 13.2.2003, p. 24. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch.
+[^168]: Directive 2012/19/UE du Parlement européen et du Conseil du 4 juillet 2012 relative aux déchets d’équipements électriques et électroniques, JO L 197 du 24.7.2012, p. 38. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch.
 [^169]: Directive 2006/66/CE du Parlement européen et du Conseil du 6 sept. 2006 relative aux piles et accumulateurs ainsi qu’aux déchets de piles et d’accumulateurs et abrogeant la directive 91/157/CEE, JOCE L 266 du 26.9.2006, p. 1; modifiée en dernier lieu par la Directive 2008/103/CE, JOCE L 327 du 5.12.2008, p. 7.
 [^170]: R (UE) no 1103/2010 de la Commission du 29 nov. 2010 établissant, conformément à la directive 2006/66/CE du Parlement européen et du Conseil, des règles relatives au marquage de la capacité des piles secondaires (rechargeables) et accumulateurs portables et des piles et accumulateurs automobiles, JO L 313 du 30.11.2010, p. 3.
 [^171]: RS 814.610
