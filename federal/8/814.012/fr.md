@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM)"
 short: "OPAM"
 lang: "fr"
-version: "2024-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240308/fr/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240308-fr-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20240701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre les accidents majeurs
 
 (Ordonnance sur les accidents majeurs, OPAM)
 
-du 27 février 1991 (État le 8 mars 2024)
+du 27 février 1991 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -359,34 +359,33 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 
 | N<sup>o</sup> | Substance | N<sup>o</sup> CAS<sup>1</sup> | SQ (kg)<sup>2</sup> |
 |---|---|---|---|
-| 1 | Acétylène | 74-86-2 | 5 000 |
+| 1 | Acétylène | 74‑86‑2 | 5000 |
 | 2 | 4-aminodiphényle et ses sels<sup>3</sup> |  | 500 |
-| 3 | Engrais au nitrate d’ammonium, avec une part d’azote ≥ 25 % |  | 20 000 |
-| 4 | Engrais au nitrate d’ammonium, avec une part d’azote ≥ 25 % et des résultats négatifs attestés pour le test de détonation et de décomposition |  | 200 000 |
-| 5 | Trioxyde d’arsenic, acide (III) arsénieux et ses sels | 1327-53-3 | 100 |
-| 6 | Pentoxyde d’arsenic, acide (V) arsénique et/ou ses sels | 1303-28-2 | 1 000 |
-| 7 | Benzidine et ses sels<sup>3</sup> |  | 500 |
-| 8 | Essence (normale, super) |  | 200 000 |
-| 9 | Chlore | 7782-50-5 | 200 |
-| 10 | Chrome (VI) et ses sels |  | 200 |
-| 11 | 1,2-dibromo-3-chloropropane<sup>3</sup> | 96-12-8 | 500 |
-| 12 | 1,2-dibromoéthane<sup>3</sup> | 106-93-4 | 500 |
-| 13 | Sulfate de diéthyle<sup>3</sup> | 64-67-5 | 500 |
-| 14 | Chlorure de diméthylcarbamoyle<sup>3</sup> | 79-44-7 | 500 |
-| 15 | 1,2-diméthylhydrazine<sup>3</sup> | 540-73-8 | 500 |
-| 16 | Carburants à l’éthanol<sup>4</sup> |  | 200 000 |
-| 17 | Huiles de chauffage, huiles diesel |  | 500 000 |
-| 18 | Hexaméthylphosphotriamide<sup>3</sup> | 680-31-9 | 500 |
-| 19 | Hydrazine<sup>3</sup> | 302-01-2 | 500 |
-| 20 | Kérosène |  | 200 000 |
-| 21 | Isocyanate de méthyle | 624-83-9 | 150 |
-| 22 | 2-naphtylamine et ses sels<sup>3</sup> |  | 500 |
-| 23 | Composés du nickel sous forme pulvérulente |  | 1 000 |
-| 24 | 4-nitrodiphényle<sup>3</sup> | 92-93-3 | 500 |
-| 25 | 1,3-propanesultone<sup>3</sup> | 1120-71-4 | 500 |
-| 26 | Dichlorure de soufre | 10545-99-0 | 1 000 |
-| 27 | Hydrogène | 1333-74-0 | 5 000 |
-| <sup>1</sup> Numéro d’identification d’après le Chemical Abstract System<sup>2</sup> SQ(kg) = seuil quantitatif en kg<sup>3</sup> Substances cancérogènes ou préparations contenant de telles substances dans des concentrations supérieures à 5 % de leur poids<sup>4</sup> Carburants à l’éthanol, avec des pourcentages variables d’éthanol dans l’essence |  |  |  |
+| 3 | Trioxyde d’arsenic, acide (III) arsénieux et ses sels | 1327‑53‑3 | 100 |
+| 4 | Pentoxyde d’arsenic, acide (V) arsénique et/ou ses sels | 1303‑28‑2 | 1000 |
+| 5 | Benzidine et ses sels<sup>3</sup> |  | 500 |
+| 6 | Essence (normale, super) |  | 200 000 |
+| 7 | Chlore | 7782‑50‑5 | 200 |
+| 8 | Chrome (VI) et ses sels |  | 200 |
+| 9 | 1,2-dibromo-3-chloropropane<sup>3</sup> | 96‑12‑8 | 500 |
+| 10 | 1,2-dibromoéthane<sup>3</sup> | 106‑93‑4 | 500 |
+| 11 | Sulfate de diéthyle<sup>3</sup> | 64‑67‑5 | 500 |
+| 12 | Chlorure de diméthylcarbamoyle<sup>3</sup> | 79‑44‑7 | 500 |
+| 13 | 1,2-diméthylhydrazine<sup>3</sup> | 540‑73‑8 | 500 |
+| 14 | Carburants à l’éthanol<sup>4</sup> |  | 200 000 |
+| 15 | Huiles de chauffage, huiles diesel |  | 500 000 |
+| 16 | Hexaméthylphosphotriamide<sup>3</sup> | 680‑31‑9 | 500 |
+| 17 | Hydrazine<sup>3</sup> | 302‑01‑2 | 500 |
+| 18 | Kérosène |  | 200 000 |
+| 19 | Isocyanate de méthyle | 624‑83‑9 | 150 |
+| 20 | 2-naphtylamine et ses sels<sup>3</sup> |  | 500 |
+| 21 | Composés du nickel sous forme pulvérulente |  | 1000 |
+| 22 | 4-nitrodiphényle<sup>3</sup> | 92‑93‑3 | 500 |
+| 23 | 1,3-propanesultone<sup>3</sup> | 1120‑71‑4 | 500 |
+| 24 | Dichlorure de soufre | 10545‑99‑0 | 1000 |
+| 25 | Hydrogène | 1333‑74‑0 | 5000 |
+| 26 | Acide nitrique ≥10 % et <65 % | 7697‑37‑2 | 20 000 |
+| <sup>1</sup> Numéro d’identification d’après le *Chemical Abstract System*<sup>2</sup> SQ(kg) = seuil quantitatif en kg<sup>3</sup> Substances cancérogènes ou préparations contenant de telles substances dans des concentrations supérieures à 5 % de leur poids<sup>4</sup> Carburants à l’éthanol, avec des pourcentages variables d’éthanol dans l’essence |  |  |  |
 
 ## 4 Critères de détermination des seuils quantitatifs
 
@@ -444,9 +443,10 @@ Annexe 1.2a
 
 Les tronçons de lignes entre les points d’exploitation suivants (sans les tronçons de lignes situés sur territoire étranger) sont soumis à l’ordonnance sur les accidents majeurs. Les points d’exploitation se basent sur l’indicateur de géodonnées de base 98.1 au sens de l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)[^68].
 
-| Ligne de kilométrage | du point d’exploitation | au point d’exploitation | Nom usuel de la ligne de kilométrage sur laquelle se trouvent les points d’exploitation |
+| Ligne de <br>kilométrage | du point <br>d’exploitation | au point <br>d’exploitation | Nom usuel de la ligne de kilométrage <br>sur laquelle se trouvent les points d’exploitation |
 |---|---|---|---|
 | 100 | LS | STDG | Lausanne – Simplon Tunnel I – Iselle |
+| 107 | BRLO | BRTU | Brig-Lötschberg (bif.) – Brig Tunnel |
 | 109 | BRTU | STDG(109) | Simplon Tunnel II |
 | 131 | PDS | MTH | Les Paluds – St-Gingolph (Frontière) |
 | 150 | LS | SJ | Lausanne – Genève-Aéroport |
@@ -454,67 +454,78 @@ Les tronçons de lignes entre les points d’exploitation suivants (sans les tro
 | 152 | SJ | GEPB | St-Jean – Genève-Eaux-Vives – Annemasse |
 | 154 | FUBI | JON | Furet – Jonction |
 | 160 | RENO | LTSE | Renens VD Ouest – Lausanne-Triage sect. |
-| 161 | LTF | LONA | Lausanne-Triage F – Lonay A (bif) |
+| 161 | LTF | LONA | Lausanne-Triage F – Lonay A (bif.) |
 | 162 | LTP | LONB | Lausanne-Triage P1 – Lonay B |
 | 164 | LECR | DENA | Lécheires – Denges A |
+| 165 | LTE | BYSC | Lausanne-Triage Est – Bussigny-Scheu. |
 | 166 | RENO | LT | Renens VD Ouest – Lausanne-Triage Est |
+| 168 | ARCA | LTN | Archy A – Lausanne-Triage Nord |
 | 169 | LTSE | BY | Lausanne-Triage sect. – Bussigny |
 | 170 | LTE | LTS | Lausanne-Triage (Est – Sud) |
 | 200 | RENO | DAIB | Renens VD Ouest – Vallorbe |
 | 206 | RENO | BYE(206) | Renens VD Ouest – Bussigny Est |
 | 210 | DAIB | BI | Daillens – Biel/Bienne |
 | 260 | ZOLN | BIAE | Zollikofen Nord – Biel/Bienne Aebistr. |
-| 265 | BIMA | BIO | Biel Mett Abzweigung – Biel/Bienne Ost |
+| 265 | BIMA | BIO | Biel/Bienne Mett (bif.) – Biel/Bienne Ost |
 | 266 | MAD | BIRW | Madretsch – Biel/Bienne RB West |
 | 290 | WKD | THEG | Bern Wylerfeld – Thun |
 | 291 | LGUS | WKD | Löchligut – Wankdorf |
-| 299 | THAB | THSC | Thun Abzweigung – Thun GB – Thun Schadau |
+| 299 | THAB | THSC | Thun (bif.) – Thun GB – Thun Schadau |
 | 300 | SPNI | BRLO | Spiez – Kandersteg – Brig |
 | 302 | MGTN | MGTN(302) | Zweiter Mittalgrabentunnel |
 | 310 | THEG | SPNI | Thun – Spiez – Interlaken Ost |
-| 330 | WENE | STGE | Wengi-Ey – Lötschberg – St.German (Ost) |
-| 331 | FERD | STGE(331) | Wengi-Ey – Lötschberg – St.German (West) |
+| 330 | WENE | STGE | Wengi-Ey – Lötschberg – St. German (Ost) |
+| 331 | FERD | STGE(331) | Wengi-Ey – Lötschberg – St. German (West) |
 | 332 | FRS | FRNP | Frutigen – Frutigen Nordportal (Ost) |
+| 333 | FRS | ADL | Frutigen – Adelrein (West) |
 | 400 | LGUT | RTRW | Löchligut – Wanzwil – Rothrist West |
 | 410 | OL | BI | Olten – Solothurn – Biel/Bienne |
 | 450 | OLS | LGUS | Olten Süd – Bern |
-| 451 | ABO | RTR(451) | Aarburg-Oftringen – Rothrist Gleis 1 |
-| 453 | BFG | RTR(453) | Rothrist Ost – Rothrist Gleis 4 |
+| 451 | ABO | RTR(451) | Aarburg-Oftringen – Rothrist (voie 1) |
+| 453 | BFG | RTR(453) | Rothrist Ost – Rothrist (voie 4) |
 | 455 | UHDB | AESP | Unterhalden BE – Aespli |
 | 456 | OHBD | AESP | Oberhard BE – Aespli |
 | 457 | OHBD | MAT | Hardfeld (Spw) – Mattstetten |
 | 459 | RUTT | LGUT(459) | Rütti – Löchligut |
 | 500 | MU | RBG | Basel SBB – Olten – Luzern |
+| 503 | OLN | OL | Sissach – Läufelfingen – Olten |
 | 510 | BSFR | BSW | Mulhouse-Ville – Basel SBB |
 | 511 | BSO | BSNK | Basel SBB – Basel GB – Basel RB |
-| 514 | BSW | BSO | SNCF Verbindungslinie |
+| 514 | BSW | BSO | SNCF ligne de liaison |
 | 518 | 8519315 | BAD | Müllheim (Baden) – Basel Bad Bhf |
 | 520 | GELN | BAD | Gellert – Basel Bad DB |
-| 521 | BSNK | MU | Umfahrung Süd: Basel SBB RB I – Muttenz |
-| 522 | GELN | BSNK | Umfahrung Nord: Gellert – Pratteln |
-| 523 | BAD | BSKE | Basel Bad RB – Kleinhünigen Hafen |
+| 521 | BSNK | MU | Déviation sud: Basel SBB RB I – Muttenz |
+| 522 | GELN | BSNK | Déviation nord: Gellert – Pratteln |
 | 525 | BSNK | BSAU | Basel SBB RB – Basel Auhafen |
-| 531 | OLN | OLO | Olten Verbindungslinie |
+| 529 | BSOS | BSBO | Basel SBB RB II – Birsfelden Hafen |
+| 531 | OLN | OLO | Olten ligne de liaison |
 | 540 | OL | WOES | Olten – Wöschnau |
+| 580 | CAMO | VEZB | CBT Est |
+| 581 | CAMS | VEZB | CBT Ovest |
+| 590 | POZZ | POLN | Ligne de liaison GBT – Pollegio Nord |
+| 592 | GIUO | CAMS | Ligne de liaison CBT Ovest – Camorino Sud |
+| 593 | GIUO | CAMO | Ligne de liaison CBT Est – Camorino |
 | 594 | RYSP | POZZ | GBT West |
 | 595 | RYSP | GIDI | GBT Ost |
-| 600 | IMW | CHIE | Immensee – Bellinzona – Chiasso |
-| 601 | RYAB | ERNA(601) | Rynächt – Erstfeld Nord Gleis links |
-| 604 | BRUA | SKN(604) | Brunnen – Sisikon (Gleis links) |
-| 605 | SK | GRUO(605) | Sisikon – Gruonbach (Gleis links) |
-| 606 | ALSA | ALME(606) | Al Sasso – Al Motto (binario sinistro) |
-| 607 | MCEN | RIBN(607) | Mt. Ceneri – Rivera (binario destro) |
-| 608 | MASN | LGN(608) | Massagno – Lugano (binario destro) |
+| 600 | IMW | RYAB | Immensee – Bellinzona – Chiasso |
+| 600 | POLN | GIUS | Immensee – Bellinzona – Chiasso |
+| 600 | VEZB | CHIE | Immensee – Bellinzona – Chiasso |
+| 604 | BRUA | SKN(604) | Brunnen – Sisikon (voie gauche) |
+| 605 | SK | GRUO(605) | Sisikon – Gruonbach (voie gauche) |
+| 606 | ALSA | ALME(606) | Al Sasso – Al Motto (voie gauche) |
+| 607 | MCEN | RIBN(607) | Mt. Ceneri – Rivera (voie droite) |
+| 608 | MASN | LGN(608) | Massagno – Lugano (voie droite) |
 | 630 | GIUS | CDO | Giubiasco – Locarno |
 | 631 | CDO | PINC | Cadenazzo – Pino confine |
 | 638 | BASM | CHSM | Balerna SM – Chiasso Smistamento |
 | 639 | CHIE | CHSM | Monte Olimpino II – Chiasso Smistamento |
 | 640 | BG | RU | Brugg – Rupperswil |
-| 641 | RUO | RU(641) | Rupperswil Ost – Rupperswil Gleis rechts |
+| 641 | RUO | RU(641) | Rupperswil Ost – Rupperswil (voie droite) |
+| 646 | BRGG | MAET | Brunegg – Mägenwil |
 | 647 | BG | HDKN | Brugg – Hendschiken Nord |
 | 648 | BGS | BGN | Brugg Süd – Brugg Nord (VL) |
 | 649 | AA | WOET(649) | Aarau – Wöschnau Tunnel alt |
-| 650 | KLWW | WOES | Killwangen West – Lenzburg – Däniken Ost |
+| 650 | KLWW | DKO | Killwangen West – Lenzburg – Däniken Ost |
 | 653 | GEXO | IMW | Gexi Ost – Rotkreuz – Immensee West |
 | 691 | RBL | KLWW | RBL Kopf Zürich – Killwangen West |
 | 692 | RBLZ | RBLD | RBL Nord |
@@ -536,18 +547,18 @@ Les tronçons de lignes entre les points d’exploitation suivants (sans les tro
 | 723 | NIDS | TWNO | Nidelbad Süd – Thalwil Nord |
 | 725 | NIDB | NIDO | Nidelbad – Nidelbad Ost |
 | 751 | HUER | WNO | ZH Langstr. – Wallisellen – Winterthur |
-| 752 | ZOEN | HUER | Zürich Oerlikon Nord – Hürlistein (Abzw) |
+| 752 | ZOEN | HUER | Zürich Oerlikon Nord – Hürlistein (bif.) |
 | 757 | KL | DORF | Kloten – Dorfnest (Überwerfung) |
 | 760 | ZHDB | BUE | Zürich Hardbrücke – Bülach |
 | 762 | NH | SH | Winterthur Nord – Schaffhausen RB Ost |
-| 763 | BAD | 8519316 | Basel Bad Bhf – Waldshut – Schaffhausen |
+| 763 | BAD | GRLX | Basel Bad Bhf – Waldshut – Schaffhausen |
 | 764 | SH | EULG | Schaffhausen – Singen – Konstanz |
 | 770 | BUE | NH | Bülach – Eglisau – Neuhausen |
 | 824 | RH | KGHR | Romanshorn – Konstanz |
 | 830 | WIL | WF | Wil – Weinfelden |
-| 840 | WF | RH | Winterthur Nord – Romanshorn |
-| 850 | GSS | WNO | St.Gallen – Winterthur Nord |
-| 880 | TRUE | HAG | Sargans Ost – St.Gallen |
+| 840 | NO | RH | Winterthur Nord – Romanshorn |
+| 850 | GSS | WNO | St. Gallen – Winterthur Nord |
+| 880 | TRUE | HAG | Sargans Ost – St. Gallen |
 | 881 | SASL | TRUE | Sargans Schl. West – Schleife – Trübbach |
 | 890 | SASO | ZB | Sargans Ost – Ziegelbrücke |
 | 900 | SASO | CHW | Sargans Ost – Chur West (Gleisende) |
