@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211386/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über Raumentwicklung und Bauwesen 1) *
 (Baugesetz, BauG)
-Vom 19. Januar 1993 (Stand 1. Januar 2022)
+Vom 19. Januar 1993 (Stand 1. Juli 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 42–47 der Kantonsverfassung,
@@ -159,8 +159,7 @@ Verfahren der Richtplanung
 1 Der Regierungsrat erstellt die Entwürfe zu den kantonalen Richtplänen in Zusammenarbeit mit den regionalen Planungsverbänden. Er unterbreitet sie den Gemeinden
 zur Vernehmlassung.
 2…*
-3
-…*
+3…*
 4 Der Grosse Rat beschliesst über die kantonalen Richtpläne.
 5 Der Regierungsrat sorgt für die auf Grund der Richtpläne notwendige Abstimmung
 der raumwirksamen Tätigkeiten. Er hält die Bedürfnisse nach Koordination mit den
@@ -285,7 +284,8 @@ Erschliessung
 1 Die Gemeinden stellen die zweckmässige Erschliessung und Überbauung bestimmter Gebiete soweit nötig durch Erschliessungs- und Gestaltungspläne sicher. Soweit
 Landumlegungen und Grenzbereinigungen für die Erschliessung und Überbauung
 notwendig sind, werden sie in die Sondernutzungsplanung einbezogen.
-2 Diese Instrumente werden einzeln oder kombiniert eingesetzt.
+2
+Diese Instrumente werden einzeln oder kombiniert eingesetzt.
 
 7
 
@@ -346,11 +346,11 @@ einzubeziehen sind. Der Grosse Rat beschliesst durch Dekret, innert welcher Fris
 Vorprüfung abgeschlossen sein muss.
 2 Das zuständige Departement berät in Zusammenarbeit mit weiteren kantonalen
 Amtsstellen die Gemeinden bei der Nutzungsplanung.
+3 Die Vorprüfung von freiwillig erstellten Gestaltungsplänen ist gebührenpflichtig. *
 § 24
 Einwendungsverfahren *
 1 Der Gemeinderat legt die Entwürfe mit den nötigen Erläuterungen und mit dem Vorprüfungsbericht während 30 Tagen öffentlich auf.
-2
-Wer ein schutzwürdiges eigenes Interesse besitzt, kann innerhalb der Auflagefrist
+2 Wer ein schutzwürdiges eigenes Interesse besitzt, kann innerhalb der Auflagefrist
 Einwendungen erheben. Der Gemeinderat entscheidet, in der Regel nach Durchführung einer Einigungsverhandlung, über die Einwendungen. *
 3…*
 § 25 * Beschluss
@@ -358,7 +358,8 @@ Einwendungen erheben. Der Gemeinderat entscheidet, in der Regel nach Durchführu
 zuständige Organ erlassen. Die Einwendungsentscheide des Gemeinderats sind dem
 zuständigen Organ bekannt zu geben, binden es aber nicht. Der Gemeinderat orientiert
 das zuständige Organ über die von ihm vorgeschlagenen Abweichungen vom öffentlich aufgelegten Entwurf und begründet sie.
-2 Das zuständige Organ erlässt die Planung gesamthaft oder in Teilen. Will es wesentliche Änderungen anbringen, weist es den betroffenen Teil zur Überprüfung oder
+2
+Das zuständige Organ erlässt die Planung gesamthaft oder in Teilen. Will es wesentliche Änderungen anbringen, weist es den betroffenen Teil zur Überprüfung oder
 Überarbeitung an den Gemeinderat zurück.
 3 Der Gemeinderat beschliesst:
 a)
@@ -372,11 +373,14 @@ durchgeführt.
 können diejenigen, die ein schutzwürdiges eigenes Interesse geltend machen, innert
 30 Tagen seit der amtlichen Publikation Beschwerde führen. Der Regierungsrat entscheidet Beschwerden gegen allgemeine Nutzungspläne, das zuständige Departement
 über solche gegen Sondernutzungspläne.
-2 Abänderungen, die sich aus Beschwerdeentscheiden ergeben, sind für die Genehmigungsbehörde verbindlich. Es bleibt ihr unbenommen, die Nutzungspläne insgesamt
-oder in wesentlichen Teilen nicht zu genehmigen.
+
 9
 
 713.100
+2 Abänderungen, die sich aus Beschwerdeentscheiden ergeben, sind für die Genehmi-
+
+gungsbehörde verbindlich. Es bleibt ihr unbenommen, die Nutzungspläne insgesamt
+oder in wesentlichen Teilen nicht zu genehmigen.
 § 27 * Genehmigung
 1 Der Regierungsrat genehmigt die allgemeinen Nutzungspläne, das zuständige Departement die Sondernutzungspläne. Der Grosse Rat genehmigt die allgemeinen Nutzungspläne dann, wenn der Regierungsrat die Genehmigung nicht vorbehaltlos erteilen will.
 2 Die Genehmigungsbehörde prüft die Nutzungspläne auf Rechtmässigkeit, Übereinstimmung mit den kantonalen Richtplänen und regionalen Sachplänen sowie auf angemessene Berücksichtigung der kantonalen und regionalen Interessen. Sie kann sie
@@ -399,16 +403,20 @@ Umzonung in einer Zone liegt, in der das Bauen verboten oder nur für öffentlic
 Zwecke zugelassen ist.
 2 Die Gemeinden können den Abgabesatz auf höchstens 30 % erhöhen und in verwaltungsrechtlichen Verträgen Leistungen vereinbaren, die den Ausgleich anderer Planungsvorteile bezwecken.
 3 Mehrere Mit- und Gesamteigentümerinnen und -eigentümer haften solidarisch.
-4 Keine Abgabe wird erhoben
-a)
-gegenüber Kanton, Ortsbürger- und Einwohnergemeinden sowie Gemeindeverbänden, wenn die betroffene Fläche der Erfüllung einer öffentlichen Aufgabe
-dient,
-b)
-für Flächen, die der Ausgleichsabgabe gemäss der Waldgesetzgebung unterstehen.
 
 10
 
 713.100
+4 Keine Abgabe wird erhoben
+
+a)
+
+b)
+
+gegenüber Kanton, Ortsbürger- und Einwohnergemeinden sowie Gemeindeverbänden, wenn die betroffene Fläche der Erfüllung einer öffentlichen Aufgabe
+dient,
+für Flächen, die der Ausgleichsabgabe gemäss der Waldgesetzgebung unterstehen.
+
 § 28b * Festsetzungsverfügung
 1 Der Gemeinderat orientiert aufgrund von Schätzungen durch das kantonale Steueramt bei der öffentlichen Auflage des Nutzungsplanentwurfs über die voraussichtliche
 Höhe der Abgabe. Er erlässt eine Verfügung über die definitive Höhe, sobald der Nutzungsplan genehmigt und anwendbar ist. Massgeblich für die Festlegung der Höhe
@@ -431,12 +439,6 @@ Spezialverwaltungsgerichts die vorläufige Eintragung des Grundpfandrechts
 nicht eingehalten werden können.
 4 Die Kosten für Eintragung und Löschung gehen zu Lasten des Mehrwertanteils der
 Gemeinde.
-§ 28d * Bezug
-1 Der Gemeinderat bezieht die Mehrwertabgabe bei Veräusserung des Grundstücks
-oder wenn eine Baubewilligung erteilt worden ist; bei bedingter Einzonung darf keine
-Abgabe erhoben werden, solange die Einzonung nicht definitiv ist.
-2 Er kann den Bezug ganz oder teilweise aufschieben, wenn die zusätzlichen Nutzungsmöglichkeiten nur unwesentlich beansprucht werden.
-3 Eine spätere Änderung des Nutzungsplans begründet keinen Anspruch auf Rückerstattung der geleisteten Zahlung.
 
 1)
 
@@ -445,6 +447,12 @@ SR 210
 11
 
 713.100
+§ 28d * Bezug
+1 Der Gemeinderat bezieht die Mehrwertabgabe bei Veräusserung des Grundstücks
+oder wenn eine Baubewilligung erteilt worden ist; bei bedingter Einzonung darf keine
+Abgabe erhoben werden, solange die Einzonung nicht definitiv ist.
+2 Er kann den Bezug ganz oder teilweise aufschieben, wenn die zusätzlichen Nutzungsmöglichkeiten nur unwesentlich beansprucht werden.
+3 Eine spätere Änderung des Nutzungsplans begründet keinen Anspruch auf Rückerstattung der geleisteten Zahlung.
 § 28e * Anteil des Kantons
 1 Dem Kanton steht für Einzonungen und ihnen gleichgestellte Umzonungen die
 Hälfte des kantonalen Mindestsatzes zu.
@@ -462,6 +470,10 @@ der Gemeinderat über die Verwendung der Erträge der Gemeinde abschliessend.
 werden der Spezialfinanzierung belastet.
 2 Im Rahmen von Absatz 1 und von § 28f Abs. 2 ist eine Verschuldung der Spezialfinanzierung zulässig.
 3 Die Spezialfinanzierung wird gemäss den Bestimmungen des Finanzrechts verzinst.
+
+12
+
+713.100
 § 28h * Kompetenzen des Regierungsrats
 1 Der Regierungsrat regelt durch Verordnung:
 a)
@@ -480,16 +492,7 @@ die Voraussetzungen für einen Aufschub des Bezugs der Abgabe.
 § 28i * Baupflicht
 1 Bei einer Einzonung legt der Gemeinderat für die Überbauung des Grundstücks eine
 Frist fest, die mit dem Erschliessungsprogramm abgestimmt ist.
-
-1)
-
-12
-
-SR 700
-
-713.100
 2 Für ein bereits eingezontes Grundstück kann der Gemeinderat eine Frist für die
-
 Überbauung festlegen, wenn das öffentliche Interesse es rechtfertigt. Ausgenommen
 sind Grundstücke, die voraussichtlich innert 15 Jahren für den Eigenbedarf eines Betriebs benötigt werden.
 3 Der Gemeinderat verlängert die Frist, wenn die Einhaltung durch Rechtsmittelverfahren oder andere Umstände erheblich erschwert wird, welche die pflichtige Person
@@ -502,6 +505,13 @@ massgebenden Grundstückverkehrswerts.
 3 Er verwendet die Einnahmen gemäss den Bestimmungen über die Zweckbindung
 der Erträge aus der Mehrwertabgabe.
 
+1)
+
+SR 700
+
+13
+
+713.100
 2.4. Plansicherung
 § 29
 Planungszonen
@@ -520,10 +530,6 @@ Bausperre
 1 Während der Erlass oder die Änderung von Nutzungsordnungen vorbereitet wird,
 kann die zuständige Behörde die Gesuche für die Bewilligung von Bauten und Anlagen in den von den neuen Plänen betroffenen Gebieten für die Dauer von höchstens
 2 Jahren zurückstellen. Bewilligungen für Bauten und Anlagen dürfen nur erteilt werden, wenn feststeht, dass diese die Verwirklichung der neuen Pläne nicht erschweren.
-
-13
-
-713.100
 § 30a * Umsetzung des Richtplans
 1 Die Gemeinden passen innert einer Frist von fünf Jahren den allgemeinen Nutzungsplan an, wenn er den Richtplan verletzt. Abweichungen sind zulässig, wenn sie sachlich gerechtfertigt und untergeordneter Natur sind.
 2 Der Regierungsrat kann die Frist verlängern.
@@ -531,9 +537,13 @@ kann die zuständige Behörde die Gesuche für die Bewilligung von Bauten und An
 Bauvorhaben den Richtplan verletzt und der Nutzungsplan anpassungsbedürftig ist.
 § 31
 Anrechnung von Fristen
-1 Die Dauer, während der ein Baugesuch zurückgestellt wird, darf zusammen mit der
+1
+Die Dauer, während der ein Baugesuch zurückgestellt wird, darf zusammen mit der
 Dauer einer für das gleiche Gebiet angeordneten Planungszone 5 Jahre nicht überschreiten.
 
+14
+
+713.100
 3. Baureife und Erschliessung
 § 32
 Baureife
@@ -553,12 +563,7 @@ Erschliessung durch die Gemeinden
 1 Die Gemeinden sind verpflichtet, die Bauzonen zeitgerecht zu erschliessen oder auf
 Antrag erschliessungswilliger Grundeigentümer erschliessen zu lassen. Die Erschliessung hat grundsätzlich im Rahmen von Sondernutzungsplänen zu erfolgen, damit der
 Boden umweltschonend, Land sparend und wirtschaftlich genutzt wird.
-
-14
-
-713.100
 2 Der Gemeinderat erstellt ein Erschliessungsprogramm, in dem er festlegt, welche
-
 Gebiete in welchem Zeitpunkt erschlossen und welche bestehenden Erschliessungsanlagen geändert oder erneuert werden sollen. Er berücksichtigt dabei namentlich die
 bauliche Entwicklung und ihre Auswirkungen auf die Gemeinde, die Nachfrage nach
 Bauland, die Lage und Form der Grundstücke sowie die finanziellen Möglichkeiten
@@ -569,6 +574,10 @@ so kann der Regierungsrat das zuständige Departement beauftragen, die notwendig
 Pläne aufzulegen. Der Regierungsrat beschliesst darüber an Stelle der Gemeinde. Er
 kann die Erstellung der Erschliessungsanlagen auf Kosten der Gemeinde dem zuständigen Departement, dem Gemeinderat oder einem Privaten übertragen. Im Übrigen
 gelten sinngemäss die Bestimmungen über das Verfahren der kommunalen Raumentwicklung und über die Beiträge der Grundeigentümer.
+
+15
+
+713.100
 § 34 * Beiträge und Gebühren von Grundeigentümern
 1 Die Gemeinden sind im Sinne des Bundesrechts verpflichtet, von den Grundeigentümern Beiträge an die Kosten der Erstellung und Änderung von Strassen zu erheben. *
 1bis Sie können von ihnen Beiträge an die Kosten der Sondernutzungspläne verlangen. *
@@ -587,9 +596,6 @@ Gebühren erlassen; er kann insbesondere Mindestansätze festsetzen.
 5 Für Grundeigentümerbeiträge besteht auf den Grundstücken, denen durch die Erstellung, Änderung oder Erneuerung der Erschliessungsanlagen Vorteile erwachsen, ohne
 Eintrag im Grundbuch ein gesetzliches Grundpfandrecht, das allen eingetragenen Belastungen vorgeht. Das gesetzliche Pfandrecht erlischt, wenn es nicht innert 2 Jahren
 nach Abschluss des gesamten Erschliessungswerks im Grundbuch eingetragen wird.
-15
-
-713.100
 § 35 * Verfahren
 1 Der Gemeinderat, bei Gemeindeverbänden der Vorstand, bestimmt die Beitragspflichtigen und deren einzelne Beiträge an die Grob- und Feinerschliessung in einem
 Beitragsplan. Dieser wird während 30 Tagen öffentlich aufgelegt. In Verfahren, die
@@ -599,6 +605,9 @@ eine auf die Beteiligten beschränkte Auflage oder durch Einzelverfügungen mit 
 werden. Einspracheentscheide können mit Beschwerde beim Spezialverwaltungsgericht angefochten werden. *
 3…*
 4 Der Gemeinderat, bei Gemeindeverbänden der Vorstand, kann in Härtefällen Zahlungserleichterungen gewähren. Beiträge für dem bäuerlichen Bodenrecht unterstehende unüberbaute Grundstückteile in Bauzonen werden gestundet.
+16
+
+713.100
 § 36
 Erschliessung bei Bevorschussung durch Grundeigentümer
 1 Wenn ein entsprechender Sondernutzungsplan vorliegt, kann der Gemeinderat Erschliessungsanlagen vor der Bewilligung der entsprechenden Kredite durch das zuständige Organ erstellen, sofern Grundeigentümer sämtliche Kosten zinslos vorschiessen.
@@ -616,12 +625,7 @@ regeln.
 Benutzung der durch Grundeigentümer erstellten Erschliessungsanlagen
 1 Eigentümer von Grundstücken, die im Einzugsgebiet der durch andere Grundeigentümer erstellten Erschliessungsanlagen liegen, sind zur Mitbenutzung berechtigt.
 Über die Ausgestaltung des Anspruchs auf Mitbenutzung entscheidet der Gemeinderat.
-
-16
-
-713.100
 2 Auf Begehren der Grundeigentümer setzt das Spezialverwaltungsgericht die Höhe
-
 der vorläufigen Kostenbeteiligung bis zur Übernahme der Erschliessungsanlagen
 durch die Gemeinde fest. *
 
@@ -632,6 +636,9 @@ Kulturgütern *
 
 …
 
+17
+
+713.100
 § 40
 Natur-, Heimat- und Ortsbildschutz *
 1 Die Erhaltung, die Pflege und die Gestaltung von Landschaften, von Gebieten und
@@ -660,19 +667,8 @@ Trockenstandorte und trockene Magerwiesen, Feld- und Ufergehölze, Hecken
 und Gebüschgruppen;
 c)
 seltene Waldgesellschaften und andere besonders wertvolle Waldbestandteile.
-
-1)
-2)
-
-In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
-In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
-
-17
-
-713.100
 3 Zur Erfüllung dieser Aufgaben treffen Kanton und Gemeinden die erforderlichen
-
-Massnahmen, indem sie insbesondere 1)
+Massnahmen, indem sie insbesondere 3)
 a)
 Schutzzonen ausscheiden;
 b)
@@ -681,25 +677,8 @@ c)
 Vereinbarungen über die Bewirtschaftung und die Erhaltung abschliessen;
 d)
 die Kosten für den Schutz, die Gestaltung und den Unterhalt von Schutzobjekten ganz oder teilweise übernehmen.
-4 Der Kanton sorgt für die langfristige Überwachung der Entwicklung der Pflanzenund Tierwelt. 2)
+4 Der Kanton sorgt für die langfristige Überwachung der Entwicklung der Pflanzenund Tierwelt. 4)
 5 Kanton und Gemeinden tragen die Kosten ihrer Schutz- und Bewirtschaftungsmassnahmen. Der Grosse Rat legt die sachgemässe Aufteilung zwischen Kanton und Gemeinden fest.
-6 Der Grosse Rat regelt die Einzelheiten durch Dekret. 3)
-§ 40a * Ökologischer Ausgleich
-1 Die Bauherrschaft leistet für Bauten und Anlagen mit erheblichen Auswirkungen
-auf die Umwelt einen ökologischen Ausgleich. Ein Ausgleich ist namentlich zu leisten
-für Infrastrukturanlagen, Eindolungen, Freizeitanlagen in Nichtbauzonen, Materialabbaustellen sowie landwirtschaftliche Aussiedlungen.
-2 Die Grösse der Ausgleichsfläche entspricht höchstens 15 % der Fläche, die durch
-das Bauvorhaben verändert wird. Bei Materialabbaustellen kann der ökologische Ausgleich während des Abbaus geleistet werden.
-3 Die Gemeinden können zweckgebundene Ersatzabgaben einführen. Entscheide über
-Ersatzabgaben können beim Spezialverwaltungsgericht angefochten werden. *
-§ 40b * Schutz der Kulturgüter
-1 Die Erhaltung und Pflege von Kulturgütern (Baudenkmälern, beweglichen Kulturgütern und archäologischen Hinterlassenschaften) richtet sich nach den Bestimmungen des Kulturgesetzes (KG) vom 31. März 2009 4). Vorbehalten sind die Bestimmungen über die Raumentwicklung und Enteignung.
-§ 41
-Materialabbau
-1 Der Grosse Rat erlässt Vorschriften über den Abbau von Materialien wie Kies, Sand,
-Steinen, Erden und dergleichen, soweit dies zum Schutz von Natur, Landschaft und
-Kulturland notwendig ist. Er kann namentlich die Verpflichtung zum gemeinsamen
-Abbau im gleichen Gebiet vorsehen.
 
 1)
 2)
@@ -711,9 +690,27 @@ Abbau im gleichen Gebiet vorsehen.
 In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
 In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
 In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
-SAR 495.200
+In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
 
 713.100
+6 Der Grosse Rat regelt die Einzelheiten durch Dekret. 1)
+
+§ 40a * Ökologischer Ausgleich
+1 Die Bauherrschaft leistet für Bauten und Anlagen mit erheblichen Auswirkungen
+auf die Umwelt einen ökologischen Ausgleich. Ein Ausgleich ist namentlich zu leisten
+für Infrastrukturanlagen, Eindolungen, Freizeitanlagen in Nichtbauzonen, Materialabbaustellen sowie landwirtschaftliche Aussiedlungen.
+2 Die Grösse der Ausgleichsfläche entspricht höchstens 15 % der Fläche, die durch
+das Bauvorhaben verändert wird. Bei Materialabbaustellen kann der ökologische Ausgleich während des Abbaus geleistet werden.
+3 Die Gemeinden können zweckgebundene Ersatzabgaben einführen. Entscheide über
+Ersatzabgaben können beim Spezialverwaltungsgericht angefochten werden. *
+§ 40b * Schutz der Kulturgüter
+1 Die Erhaltung und Pflege von Kulturgütern (Baudenkmälern, beweglichen Kulturgütern und archäologischen Hinterlassenschaften) richtet sich nach den Bestimmungen des Kulturgesetzes (KG) vom 31. März 2009 2). Vorbehalten sind die Bestimmungen über die Raumentwicklung und Enteignung.
+§ 41
+Materialabbau
+1 Der Grosse Rat erlässt Vorschriften über den Abbau von Materialien wie Kies, Sand,
+Steinen, Erden und dergleichen, soweit dies zum Schutz von Natur, Landschaft und
+Kulturland notwendig ist. Er kann namentlich die Verpflichtung zum gemeinsamen
+Abbau im gleichen Gebiet vorsehen.
 § 42
 Einordnung von Bauten und Anlagen
 1 Gebäude müssen sich hinsichtlich Grösse, Gestaltung und Oberfläche des Baukörpers sowie dessen Aussenraumes so in die Umgebung einordnen, dass eine gute Gesamtwirkung entsteht.
@@ -723,9 +720,19 @@ insbesondere Landschaften sowie Orts-, Quartier- und Strassenbilder nicht beeint
 Ausgediente Fahrzeuge
 1 Es ist verboten, ausgediente Fahrzeuge, Anhänger, Landwirtschaftsmaschinen und
 ähnliche Geräte länger als 3 Monate im Freien abzulagern oder stehen zu lassen.
-2
-Der Halter oder Eigentümer ist verpflichtet, ausgediente Fahrzeuge und ihre Bestandteile einem bewilligten Sammelplatz zuzuführen.
+2 Der Halter oder Eigentümer ist verpflichtet, ausgediente Fahrzeuge und ihre Bestandteile einem bewilligten Sammelplatz zuzuführen.
+
+1)
+2)
+
+In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
+SAR 495.200
+
+19
+
+713.100
 3 Die Bewilligung für die Anlage und den Betrieb von Sammel- und Abbruchplätzen
+
 für ausgediente Fahrzeuge und ähnliche Objekte bedarf der Zustimmung des zuständigen Departementes, die nur erteilt werden darf, wenn ein Bedürfnis für einen neuen
 Sammel- und Abbruchplatz besteht.
 4 Der Bewilligungsinhaber ist verpflichtet, alle auf den Sammelplatz gebrachten ausgedienten Fahrzeuge zu übernehmen. Für die Deckung der Kosten der Entsorgung
@@ -743,9 +750,6 @@ Weilerzonen
 1 Die Gemeinden können in den Weilerzonen Bauten, Anlagen und Nutzungen zulassen, die auch in Landwirtschaftszonen erlaubt sind, oder die im Interesse der Erhaltung und massvollen Entwicklung von traditionellen Kleinsiedlungen ausserhalb der
 Bauzone liegen.
 
-19
-
-713.100
 4.3. Abstände, Höhe und Ausnutzung
 § 46 * Verdichtung
 1 Die Gemeinden fördern insbesondere eine verdichtete Bauweise, die Schliessung
@@ -756,6 +760,10 @@ Grenz- und Gebäudeabstände
 2 Soweit die Gemeinden nichts anderes festlegen, können die Abstände ungleich verteilt, verkleinert oder aufgehoben werden. *
 3 Die Änderung der Abstände setzt einen öffentlich beurkundeten Dienstbarkeitsvertrag voraus; dieser ist dem Gemeinderat vor Baubeginn einzureichen. Bei Klein- und
 Anbauten genügt eine schriftliche Vereinbarung. *
+
+20
+
+713.100
 § 48
 Waldabstand
 1 Der Waldabstand beträgt, ab Waldgrenze gemessen, mindestens *
@@ -776,10 +784,6 @@ ausnahmsweise die Unterschreitung des Waldabstands bewilligen. Bei der Interesse
 § 49
 Bauhöhe
 1 Die Gemeinden bestimmen die zulässige Höhe von Gebäuden oder die Geschosszahlen.
-
-20
-
-713.100
 § 50 * Nutzungsziffern
 1 Die Gemeinden können das zulässige Verhältnis von nutzbaren Flächen oder Inhalten von Gebäuden zu den Grundstücksflächen festlegen. Sehen sie solche Nutzungsziffern vor, so müssen sie für Arealüberbauungen höher sein als für andere Bauweisen. Arealüberbauungen müssen eine gesamthaft bessere Lösung bieten.
 2 Dach- und Untergeschoss dürfen bei im Zeitpunkt des Inkrafttretens dieses Gesetzes
@@ -790,6 +794,10 @@ Wohnhygiene und Ortsbildschutz, einzuhalten.
 dem Zonenzweck entsprechen.
 4 Der Regierungsrat legt für Gebäude, die einen besseren Energiestandard erreichen,
 als es das Gesetz verlangt, einen Nutzungsbonus fest.
+
+21
+
+713.100
 § 50a Harmonisierung der Baubegriffe
 1 Der Regierungsrat definiert die Baubegriffe und Messweisen. *
 § 51 * Abweichende Vorschriften
@@ -809,10 +817,6 @@ diejenigen von benachbarten Liegenschaften sowie von Strassen nicht gefährdet w
 3 Der Regierungsrat kann Bestimmungen über die Wohnhygiene und technische Bauvorschriften, namentlich über rationelles, umweltschonendes und energieeffizientes
 Bauen erlassen. Er regelt die Details über die Anforderungen an Bauten in Bezug auf
 die Sicherheit vor Naturgefahren. *
-
-21
-
-713.100
 § 53
 Vorkehren für Behinderte
 1 Öffentlich zugängliche Bauten und Anlagen, Bauten und Anlagen mit mehr als
@@ -822,10 +826,11 @@ Pflicht entfällt, wenn der für Behinderte zu erwartende Nutzen in einem Missve
 2 Der Regierungsrat erlässt Vorschriften über behindertengerechtes Bauen.
 § 54
 Spielplätze
-1
-Bei Mehrfamilienhäusern sind kindergerechte Spielplätze an geeigneter Lage herzurichten.
+1 Bei Mehrfamilienhäusern sind kindergerechte Spielplätze an geeigneter Lage herzurichten.
 2 In grösseren Gesamtüberbauungen mit Mehrfamilienhäusern müssen genügend Gemeinschaftsräume für Freizeitbeschäftigungen erstellt werden.
+22
 
+713.100
 4.5. Massnahmen zur Gestaltung des Verkehrsablaufs *
 § 54a * Kommunaler Gesamtplan Verkehr
 1 Die Gemeinde kann das Verkehrsaufkommen in einem Kommunalen Gesamtplan
@@ -842,11 +847,8 @@ der Beitragsleistungen.
 § 54b * Parkleitsystem
 1 Gemeinden, die ein Parkleitsystem einführen, können die Eigentümer öffentlich zugänglicher Parkierungsanlagen im Verfahren nach § 95 verpflichten, Daten über den
 Belegungsgrad zu liefern und sich angemessen an den Kosten zu beteiligen.
-2 Gegen die Entscheide des Gemeinderats über die Kostenbeteiligung kann Einsprache und dann Beschwerde beim Spezialverwaltungsgericht geführt werden. *
-
-22
-
-713.100
+2
+Gegen die Entscheide des Gemeinderats über die Kostenbeteiligung kann Einsprache und dann Beschwerde beim Spezialverwaltungsgericht geführt werden. *
 § 55
 Pflicht zur Erstellung von Parkfeldern *
 1 Bei Erstellung und eingreifender Umgestaltung, Erweiterung oder Zweckänderung
@@ -859,7 +861,12 @@ gleicher Weise zur Schaffung von Parkfeldern und Verkehrsflächen verpflichtet w
 a)
 wichtige öffentliche Interessen, namentlich des Ortsbildschutzes oder der Verkehrssicherheit, entgegenstehen, oder
 b) * der Aufwand für die Erstellung der Parkfelder unzumutbar wäre.
+
+23
+
+713.100
 4 Der Nutzungsplan kann für bestimmte Gebiete von dieser Pflicht ganz oder teilweise
+
 befreien oder die Erstellung von Parkfeldern ganz oder teilweise untersagen, *
 a)
 wenn das Strassennetz den durch die Erstellung von Parkfeldern verursachten
@@ -887,12 +894,7 @@ c)
 bei unterirdischen Parkierungsanlagen,
 d)
 wenn raumplanerische Interessen dies erfordern.
-
-23
-
-713.100
 5 Der Regierungsrat regelt die Anzahl der Parkfelder, die Bauweise und technische
-
 Gestaltung von Parkierungsanlagen und Verkehrsflächen sowie die Ausnahmen. Im
 einzelnen Fall werden Anzahl und Gestaltung vom Gemeinderat festgelegt.
 § 57 * Sicherung der Zweckbestimmung
@@ -903,7 +905,12 @@ nach Parkfeldern und Verkehrsflächen mehr besteht oder wenn ein Grund für die 
 Ersatzabgabe *
 1 Wer weniger Parkfelder erstellt, als gemäss Verordnung erforderlich sind, hat der
 Gemeinde eine Ersatzabgabe zu entrichten. *
+
+24
+
+713.100
 2 Die Abgabepflicht entfällt, wenn die Erstellung von Parkfeldern untersagt ist und
+
 öffentliche Parkierungsanlagen in nützlicher Distanz zur Liegenschaft fehlen. *
 3 Die Gemeinden legen die Höhe durch ein Reglement fest. Die Ersatzabgabe darf
 nicht mehr als einen Viertel der Kosten eines offenen Parkfeldes, einschliesslich des
@@ -925,9 +932,6 @@ Baugesuch
 1 Vor Beginn der Bauarbeiten ist dem Gemeinderat ein Baugesuch einzureichen.
 2 Der Gemeinderat veröffentlicht das Baugesuch und legt es während 30 Tagen öffentlich auf. Einwendungen sind innerhalb der Auflagefrist zu erheben. *
 3 Vor Veröffentlichung des Baugesuches sind Profile aufzustellen.
-24
-
-713.100
 § 61
 Vereinfachtes Verfahren
 1 Der Gemeinderat kann Bauvorhaben von geringer Bedeutung ohne Auflage, Veröffentlichung und Profilierung bewilligen. Den direkten Anstössern ist Gelegenheit zu
@@ -937,6 +941,10 @@ Vorentscheid
 1 Der Gemeinderat kann um einen Vorentscheid über wichtige Bau- und Nutzungsfragen ersucht werden.
 2 Der Vorentscheid ist im gleichen Verfahren zu treffen wie der Entscheid über das
 Baugesuch.
+
+25
+
+713.100
 § 63
 Zustimmung und Bewilligung anderer Behörden
 1 Der Gemeinderat hat Gesuche vor seinem Entscheid dem zuständigen kantonalen
@@ -960,18 +968,11 @@ andere Bauten und Anlagen, sofern dieses oder ein anderes Gesetz eine Zustimmung
 § 64
 Koordination, Verfahren
 1 Gesuche für Bewilligungen und Zustimmungen kantonaler oder eidgenössischer Behörden sind ebenfalls beim Gemeinderat einzureichen. Vorbehalten bleiben abweichende Bestimmungen des Bundesrechts.
-2
-Kommt der Gemeinderat zum Schluss, dass das Gesuch von vornherein nicht bewilligt werden kann, so weist er es ab. Andernfalls leitet er es mit seiner Stellungnahme
+2 Kommt der Gemeinderat zum Schluss, dass das Gesuch von vornherein nicht bewilligt werden kann, so weist er es ab. Andernfalls leitet er es mit seiner Stellungnahme
 an die vom Regierungsrat bezeichnete Koordinationsstelle weiter.
 3 Kommt die kantonale Koordinationsstelle zum Schluss, dass das Gesuch von vornherein nicht bewilligt werden kann, so weist sie es ab. Andernfalls sorgt sie für die
 Koordination unter den zuständigen kantonalen und eidgenössischen Behörden.
-
-25
-
-713.100
-4 Die kantonalen und kommunalen Bewilligungsbehörden sind an ihre Stellungnah-
-
-men gebunden, solange sich die Voraussetzungen für die Beurteilung nicht ändern.
+4 Die kantonalen und kommunalen Bewilligungsbehörden sind an ihre Stellungnahmen gebunden, solange sich die Voraussetzungen für die Beurteilung nicht ändern.
 5 Ist für eine Baute oder Anlage die Bewilligung oder Zustimmung kantonaler oder
 eidgenössischer Behörden erforderlich, so darf der Gemeinderat das Baugesuch nur
 gutheissen, wenn diese Bewilligung oder Zustimmung vorliegt. Der Gemeinderat eröffnet seinen Entscheid in der Regel gleichzeitig und gemeinsam mit den Entscheiden
@@ -980,7 +981,12 @@ der kantonalen und eidgenössischen Behörden.
 Geltungsdauer und vorzeitiger Baubeginn *
 1 Die Geltungsdauer der Baubewilligung und des Vorentscheids beträgt 2 Jahre, gerechnet ab Rechtskraft des Entscheids. Für den Materialabbau beträgt sie 5 Jahre; sie
 kann in begründeten Fällen um weitere 5 Jahre verlängert werden. *
+
+26
+
+713.100
 1bis Der Gemeinderat setzt eine Baubewilligung ganz oder teilweise ausser Kraft,
+
 wenn die Bauarbeiten während mehr als 2 Jahren ununterbrochen eingestellt sind oder
 nicht ernsthaft fortgesetzt werden. Er verfügt die Wiederherstellung des vorherigen
 Zustands, soweit die ausgeführten Bauten und Anlagen nicht bewilligungsfähig sind
@@ -1004,12 +1010,7 @@ ausserordentliche Verhältnisse vorliegen oder die Anwendung der Pläne zu hart
 wäre.
 2 Unter den gleichen Voraussetzungen kann der Gemeinderat mit Zustimmung des
 zuständigen Departementes Ausnahmen von kantonalen Nutzungsplänen zulassen.
-
-26
-
-713.100
 3 Die ausnahmsweise Bewilligung von Bauten und Anlagen vor einer Baulinie oder
-
 mit geringeren als den vorgeschriebenen Abständen kann insbesondere mit der Auflage verbunden werden, dass die Eigentümer die Baute oder Anlage auf eigene Kosten
 und ohne Anspruch auf Entschädigung entfernen oder versetzen, sofern der Neu- oder
 Ausbau eines öffentlichen Werkes es erfordert.
@@ -1022,7 +1023,11 @@ entgegensteht.
 entschädigungslos entfernt oder versetzt werden, wenn die überwiegenden Interessen
 eines öffentlichen Werkes es erfordern. In der Baubewilligung ist dies zur Auflage zu
 machen.
+27
+
+713.100
 3 Die Erteilung von erleichterten Ausnahmebewilligungen für Bauten und Anlagen an
+
 Kantonsstrassen bedarf der Zustimmung des zuständigen Departements.
 
 4.8. Altrechtliche Bauten und Anlagen
@@ -1044,13 +1049,7 @@ verbessert wird.
 Kantonalrechtliche Ausnahmen für Bauten und Anlagen ausserhalb der
 Bauzonen
 1 In landwirtschaftlichen Wohnbauten werden im Rahmen des Bundesrechts landwirtschaftsfremde Wohnnutzungen bewilligt.
-
-27
-
-713.100
-2 Unter Schutz gestellte Bauten und Anlagen ausserhalb der Bauzonen dürfen im Rah-
-
-men des Bundesrechts geändert werden.
+2 Unter Schutz gestellte Bauten und Anlagen ausserhalb der Bauzonen dürfen im Rahmen des Bundesrechts geändert werden.
 § 70 *
 
 …
@@ -1069,7 +1068,11 @@ b)
 Grundstücke zu formen, die sich für die vorgesehene Nutzung eignen;
 c)
 das Land auszuscheiden, das für die Bedürfnisse des Umlegungsgebietes, namentlich für Erschliessungsanlagen, benötigt wird;
+28
+
+713.100
 d)
+
 für öffentliche oder im öffentlichen Interesse liegende Werke Land auszusondern, soweit entweder auf Grund des Einwurfs von Land durch das Gemeinwesen oder der für das Werk angeordneten Enteignung ein Zuteilungsanspruch
 besteht,
 e) * eine rationelle landwirtschaftliche Bewirtschaftung zu ermöglichen und ökologische Massnahmen zur Aufwertung der Landschaft umzusetzen.
@@ -1078,7 +1081,8 @@ festzusetzen.
 3…*
 § 73
 Einleitung des Verfahrens
-1 Das Landumlegungsverfahren wird eingeleitet:
+1
+Das Landumlegungsverfahren wird eingeleitet:
 a)
 durch Beschluss der Mehrheit der beteiligten Grundeigentümer, der mehr als
 die Hälfte des in die Umlegung einzubeziehenden Landes gehört, oder durch
@@ -1093,12 +1097,7 @@ oder von Amtes wegen angeordnet.
 Durchführung des Verfahrens
 1 Die beteiligten Grundeigentümer, der Gemeinderat oder das zuständige Departement führen die Landumlegung entweder selbst durch oder betrauen damit eine Ausführungskommission.
 2 Grenzbereinigungen führt der Gemeinderat durch.
-
-28
-
-713.100
 3 Das durchführende Organ veranlasst die Anmerkung der Landumlegung, wenn nötig
-
 auch der Grenzbereinigung, im Grundbuch.
 § 75
 Veränderungsverbot
@@ -1112,6 +1111,9 @@ die beteiligten Grundeigentümer verteilt. Jeder Anteil soll dem Verhältnis des
 und neuem Besitzstand verbundenen Vor- und Nachteile annähernd gleichwertig sein.
 2 Das durchführende Organ regelt die Eigentumsverhältnisse, die Dienstbarkeiten und
 Grundlasten in Zusammenarbeit mit dem Grundbuchamt.
+29
+
+713.100
 § 77
 Geldausgleich und Entschädigung
 1 Geringfügige Mehr- und Minderzuteilungen sowie besondere Vor- und Nachteile
@@ -1140,10 +1142,6 @@ die Anordnungsverfügung des Gemeinderates
 den Bereinigungsplan.
 2 Einspracheentscheide können mit Beschwerde an das Spezialverwaltungsgericht
 weitergezogen werden. *
-
-29
-
-713.100
 § 79
 Kosten
 1 Die Kosten des Verfahrens werden den Beteiligten nach Massgabe der ihnen erwachsenden Vor- und Nachteile auferlegt. Das durchführende Organ kann Abschlagszahlungen festsetzen.
@@ -1151,6 +1149,9 @@ Kosten
 3 Kanton und Gemeinden können Beiträge leisten, soweit sie ein Interesse an der
 Durchführung des Verfahrens haben.
 
+30
+
+713.100
 6. Strassen
 6.1. Einleitung
 § 80
@@ -1158,7 +1159,8 @@ Begriff und Bestandteile
 1 Öffentliche Strassen sind alle dem Gemeingebrauch offen stehenden Strassen, Wege
 und Plätze mit ihren Bestandteilen. Als öffentliche Strassen gelten auch die im Eigentum Privater oder von Korporationen stehenden Strassen, die mit Zustimmung der
 Eigentümer oder durch Enteignung dem Gemeingebrauch zugänglich gemacht worden sind.
-2 Bestandteile der öffentlichen Strassen sind alle Bauten, Anlagen und Vorrichtungen,
+2
+Bestandteile der öffentlichen Strassen sind alle Bauten, Anlagen und Vorrichtungen,
 die der technisch und verkehrlich zweckmässigen, umweltschonenden Ausgestaltung
 dienen. Dazu gehören auch *
 a) * die für die Verkehrssicherheit und den Schutz der Fussgänger und Radfahrer
@@ -1176,13 +1178,7 @@ g) * Anlagen auf dem Strassenareal, die für die Querung von Wildtieren in Wildt
 Eigentum
 1 Eigentum des Kantons besteht an den Kantonsstrassen, Eigentum der Gemeinden an
 den Gemeindestrassen. Besondere Rechtsverhältnisse sind vorbehalten. *
-
-30
-
-713.100
-2 Das Eigentum an einer Strasse erstreckt sich in der Regel auf deren sämtliche Be-
-
-standteile, nicht aber auf Bauten und Anlagen, die einer bewilligten Nutzung an der
+2 Das Eigentum an einer Strasse erstreckt sich in der Regel auf deren sämtliche Bestandteile, nicht aber auf Bauten und Anlagen, die einer bewilligten Nutzung an der
 Strasse dienen. Die Beleuchtungsanlagen von Kantonsstrassen innerorts stehen im Eigentum der Gemeinden. *
 3 Der Regierungsrat regelt das Eigentum an Brücken, die dem Kantons- wie dem Gemeindestrassennetz dienen, und an Überführungen von Kantons- und Gemeindestrassen im Einzelfall nach Massgabe der Interessenlage.
 § 82 *
@@ -1192,8 +1188,12 @@ Strasse dienen. Die Beleuchtungsanlagen von Kantonsstrassen innerorts stehen im 
 § 83
 Kantonsstrassen
 1 Kantonsstrassen dienen der Verbindung von Kantonsteilen untereinander, mit anderen Kantonen und mit dem Ausland.
+31
+
+713.100
 2…*
 3…*
+
 § 84
 Gemeindestrassen
 1 Gemeindestrassen dienen dem Verkehr innerhalb der Gemeinden oder dem Anschluss an Kantonsstrassen.
@@ -1212,17 +1212,11 @@ b) * bei den Gemeinden für Gemeindestrassen, für Radwege, soweit diese nicht B
 2 Für Privatstrassen gelten die Vorschriften über die Erschliessung.
 § 87
 Finanzierung
-1
-…*
+1…*
 2 Die Gemeinden tragen die Kosten des Baues, der Erneuerung und der Änderung
 ihrer Strassen. *
 3…*
-
-31
-
-713.100
 4 Die Kosten des Baues, der Erneuerung und der Änderung von Privatstrassen tragen
-
 die Eigentümer. Kanton und Gemeinden leisten nach Massgabe des öffentlichen Interesses Beiträge an Bau, Erneuerung und Änderung von dem Gemeingebrauch zugänglichen Privatstrassen.
 § 87a * …
 § 88 *
@@ -1232,7 +1226,12 @@ die Eigentümer. Kanton und Gemeinden leisten nach Massgabe des öffentlichen In
 § 89
 Beiträge anderer Gemeinden
 1 Dient eine Gemeindestrasse in erheblichem Masse auch dem Verkehrsbedürfnis einer anderen Gemeinde, kann diese zur Leistung angemessener Beiträge an Bau, Erneuerung und Änderung herangezogen werden. Massgebend für die Höhe des Beitrags sind die der beitragspflichtigen Gemeinde erwachsenden Vorteile. *
+
+32
+
+713.100
 2 Der beitragspflichtigen Gemeinde ist Gelegenheit zu geben, sich vor Baubeginn zum
+
 Projekt und zu den Kosten zu äussern. Über Meinungsverschiedenheiten zwischen
 den Gemeinden entscheidet der Regierungsrat. *
 § 90
@@ -1254,11 +1253,7 @@ die Auswirkungen auf Anwohner, Natur, Landschaft und Ortsbild sowie wirtschaftli
 Fussgänger und Radfahrer ist Vorrang einzuräumen.
 3 Auf Strassen, die den Verkehr sammeln und überregionale Verbindungen herstellen,
 sollen der Fussgängerverkehr in der Regel und die übrigen Verkehrsarten nach Möglichkeit getrennt werden. Die Abwicklung des öffentlichen Verkehrs ist zu fördern.
-32
-
-713.100
 4 Der Regierungsrat kann durch Verordnung die Beschaffenheit von Strassen, Wegen
-
 und Plätzen näher umschreiben.
 § 93
 Festsetzung in Nutzungsplänen
@@ -1268,6 +1263,9 @@ Festsetzung in Nutzungsplänen
 
 …
 
+33
+
+713.100
 § 95
 Strassenbauprojekte *
 1 Die Bauprojekte bestimmen Linienführung, Querschnitt und Beschaffenheit der
@@ -1279,7 +1277,8 @@ der Bausummen vorzusehen. *
 Die Auflage ist den Eigentümern von Grundstücken, die an die Strasse angrenzen,
 schriftlich anzuzeigen. Die durch den Strassenbau verursachten Veränderungen sind
 im Gelände kenntlich zu machen.
-3 Einwendungen gegen die Bauprojekte sind innerhalb der Auflagefrist einzureichen.
+3
+Einwendungen gegen die Bauprojekte sind innerhalb der Auflagefrist einzureichen.
 Sie sind nur zulässig, wenn sie nicht bereits gegen einen Nutzungsplan hätten erhoben
 werden können. *
 4 Der Regierungsrat entscheidet über die Einwendungen und die bereinigten Strassenbauprojekte des Kantons, der Gemeinderat über diejenigen der Gemeinde. Entscheide
@@ -1296,15 +1295,13 @@ Bestimmungen über die Koordination bei Baugesuchen.
 Grundsatz
 1 Die öffentlichen Strassen sind so zu unterhalten und zu betreiben, dass die Verkehrssicherheit gewährleistet ist. Unterhalt und Betrieb sollen möglichst umweltfreundlich
 und wirtschaftlich sein. *
+2 Der Unterhalt umfasst die baulichen Massnahmen zur Werterhaltung der Strassen. *
+3 Der Betrieb umfasst insbesondere Reinigung, Grünpflege, Winterdienst sowie Wiederherstellung nach ausserordentlichen Ereignissen. Dazu gehören auch Beleuchtung,
+Werkreparaturen, Signalisation und Markierung, soweit diese nicht im Zusammenhang mit Bau oder Unterhalt vorgenommen werden. *
 
-33
+34
 
 713.100
-2 Der Unterhalt umfasst die baulichen Massnahmen zur Werterhaltung der Strassen. *
-3 Der Betrieb umfasst insbesondere Reinigung, Grünpflege, Winterdienst sowie Wie-
-
-derherstellung nach ausserordentlichen Ereignissen. Dazu gehören auch Beleuchtung,
-Werkreparaturen, Signalisation und Markierung, soweit diese nicht im Zusammenhang mit Bau oder Unterhalt vorgenommen werden. *
 § 98
 Winterdienst
 1 Bei Schneefall und Glatteis werden wichtige öffentliche Strassen von Schnee geräumt, gegen Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten, soweit es technisch möglich, wirtschaftlich sinnvoll und hinsichtlich der
@@ -1328,25 +1325,25 @@ a) * die Verwaltung von Kantonsstrassen durch das zuständige Departement, das
 einzelne Aufgaben dem Gemeinderat übertragen kann;
 b)
 die Verwaltung von Gemeindestrassen durch den Gemeinderat.
-2
-Vorbehalten bleiben die besonderen Zuständigkeiten für Verkehrsanordnungen, Signalisationen und Markierungen sowie diejenige des Gemeinderates zur Benennung
+2 Vorbehalten bleiben die besonderen Zuständigkeiten für Verkehrsanordnungen, Signalisationen und Markierungen sowie diejenige des Gemeinderates zur Benennung
 der Strassen.
 3 Die Organe der Strassenverwaltung haben darüber zu wachen, dass sich alle öffentlichen Strassen in einem Zustand befinden, der den bestimmungsgemässen Gebrauch
 erlaubt.
-
-34
-
-713.100
 § 102 Gemeingebrauch
 1 Die öffentlichen Strassen dürfen im Rahmen ihrer Zweckbestimmung, ihrer Gestaltung, der örtlichen Verhältnisse und der geltenden Vorschriften durch jedermann unentgeltlich und ohne besondere Erlaubnis benutzt werden.
-2 Der Gemeingebrauch kann allgemein verbindlichen Einschränkungen unterstellt
+
+35
+
+713.100
+2 Der Gemeingebrauch kann allgemein
+
+verbindlichen Einschränkungen unterstellt
 werden, namentlich zur Wahrung der Sicherheit, zur Gewährleistung der Ausübung
 der Grundrechte sowie zum Vollzug der Umweltschutzvorschriften.
 § 103 Bewilligungspflichtige Benutzung
 1 Jede über den Gemeingebrauch hinausgehende Benutzung einer öffentlichen Strasse
 ist nur mit Bewilligung und gegen Gebühr zulässig.
-2
-Die Bewilligung setzt voraus, dass ein beachtliches, auf andere Weise nicht oder nur
+2 Die Bewilligung setzt voraus, dass ein beachtliches, auf andere Weise nicht oder nur
 mit unverhältnismässigen Kosten zu befriedigendes Bedürfnis besteht und weder für
 die Strasse noch für den Verkehr schwerwiegende Nachteile erwachsen.
 3 Die Gemeinde kann das dauernde Abstellen von Fahrzeugen auf öffentlichem Grund
@@ -1375,15 +1372,16 @@ c)
 der Gemeinderat, sofern ausschliesslich Gemeindestrassen von der Nutzung betroffen sind;
 d)
 die Eigentümer mit Zustimmung des Gemeinderates, sofern dem Gemeingebrauch zugängliche Privatstrassen von der Nutzung betroffen sind.
-
-35
-
-713.100
 § 106 Bauten und Anlagen
 1 Die für die Ausübung einer bewilligungspflichtigen Nutzung erforderlichen Bauten
 und Anlagen stehen im Eigentum des Berechtigten. Er muss sie nach den bestehenden
 Vorschriften gestalten, unterhalten und bei Änderungen der Strasse den neuen Verhältnissen anpassen.
-2 Wenn durch den Bestand der für die Ausübung einer bewilligungspflichtigen Nutzung erforderlichen Baute oder Anlage dem Strasseneigentümer Mehrkosten erwachsen, so sind sie vom Berechtigten zu tragen. Dieser haftet auch für jeden verursachten
+36
+
+713.100
+2 Wenn durch den Bestand der für die Ausübung einer bewilligungspflichtigen Nut-
+
+zung erforderlichen Baute oder Anlage dem Strasseneigentümer Mehrkosten erwachsen, so sind sie vom Berechtigten zu tragen. Dieser haftet auch für jeden verursachten
 Schaden.
 3 Zur Vermeidung von Unfällen sind auf Kosten des Berechtigten die nötigen Vorkehren, wie Signalisationen und Beleuchtungen, zu treffen.
 § 107 Beschmutzung, Beschädigung
@@ -1410,7 +1408,7 @@ näher umschreiben. *
 bei der gesetzlich vorgeschriebenen Lärmsanierung führen. Der Grosse Rat bestimmt
 durch Dekret Voraussetzungen und Höhe der Beitragsleistungen. *
 
-36
+37
 
 713.100
 § 110 Duldungspflichten der Anstösser
@@ -1448,7 +1446,7 @@ von Landstreifen zwischen Einfriedungen und Strassengrenzen zu übernehmen. *
 4 Die für einzelne Bäume gegenüber Kantonsstrassen vorgeschriebenen Abstände ermässigen sich um 1 m und der Abstand für Einfriedungen wird aufgehoben, wo neben
 der Fahrbahn Geh- und Radwege liegen. *
 
-37
+38
 
 713.100
 § 112 Bestehende Bauten und Anlagen
@@ -1483,7 +1481,7 @@ d)
 Bachquellen.
 3 Das Eigentum an anderen Quellen und weitere bestehende Privatrechte bleiben vorbehalten.
 
-38
+39
 
 713.100
 § 115 Ausschluss des Erwerbs privater Rechte
@@ -1513,7 +1511,7 @@ soweit möglich versickert oder zurückgehalten wird.
 § 119 Eindolungen von Gewässern
 1 Eingedolte Gewässer sind, wenn es nach Abwägung aller Interessen zumutbar ist,
 wieder offen zu legen und nach den Grundsätzen über die Beschaffenheit der Gewässer zu gestalten.
-39
+40
 
 713.100
 2 Neue Eindolungen von Gewässern darf der Gemeinderat im Rahmen des eidgenös-
@@ -1543,11 +1541,10 @@ die für den Hochwasserschutz erforderliche Abflusskapazität erhalten bleiben. 
 § 122 Finanzierung
 1 Die Eigentümer der Gewässer tragen grundsätzlich die Kosten der baulichen Massnahmen und des Unterhalts.
 2 An die dem Kanton aus dem Wasserbau an seinen Bächen und aus deren Unterhalt
-sowie aus Massnahmen des Wasserhaushaltes erwachsenden Kosten haben die Gemeinden nach Massgabe der Verursachung und der Interessen Beiträge von 20 bis
-60 Prozent zu leisten. Können sich Kanton und Gemeinden über die Beiträge nicht
-einigen, so entscheidet der Grosse Rat.
+sowie aus Massnahmen des Wasserhaushaltes erwachsenden Kosten haben die Gemeinden nach Massgabe der Verursachung und der Interessen Beiträge von 20 bis 60
+Prozent zu leisten. Können sich Kanton und Gemeinden über die Beiträge nicht einigen, so entscheidet der Grosse Rat.
 
-40
+41
 
 713.100
 7.4. Verwaltung und Benutzung
@@ -1582,14 +1579,14 @@ Massnahmen des Wasserbaues und des Gewässerunterhaltes, wenn diese sonst
 nur mit unverhältnismässigem Aufwand erfolgen könnten;
 c)
 Vorkehren für die Abwendung von unmittelbar drohenden Gefahren;
-d)
-den freien Zugang der Organe der Gewässerverwaltung zu den öffentlichen Gewässern;
 
-41
+42
 
 713.100
-e)
+d)
 
+den freien Zugang der Organe der Gewässerverwaltung zu den öffentlichen Gewässern;
+e)
 das Pflanzen von Bäumen und Sträuchern längs der öffentlichen Gewässer bis
 an die Grenzen, sofern dadurch das benachbarte Grundeigentum nicht übermässig beeinträchtigt wird; wo der Gewässereigentümer dieses Pflanzungsrecht
 ausübt, haben die Anstösser ebenfalls das Recht, Bäume und Sträucher an die
@@ -1623,9 +1620,9 @@ von diesen gesetzlichen Bestimmungen festlegen, wenn das Bundesrecht dies erford
 
 1)
 
-42
-
 Inkrafttreten für Gebiete ausserhalb der Bauzonen: 1. Januar 2017 (AGS 2016/2-7)
+
+43
 
 713.100
 4 Die zuständige Behörde setzt die Vorschriften zum Gewässerraum in ihren Nut-
@@ -1657,7 +1654,7 @@ Räume gegen Entschädigung des reinen Gebäudewertes übernehmen.
 1 Die Vorschriften dieses Abschnittes gelten für alle Enteignungen im Kantonsgebiet,
 die nicht nach Bundesrecht durchzuführen sind.
 
-43
+44
 
 713.100
 § 131 Zwecke
@@ -1692,14 +1689,13 @@ auf unbeschränkte Dauer, wenn das Recht durch die angestrebte vorübergehende E
 2 Der Ausdehnungsanspruch steht in jedem Fall sowohl dem Enteigneten als auch dem
 Enteigner zu, wenn die Teilenteignung den Wert des betroffenen Rechtes um mehr
 als zwei Drittel vermindert.
-3
-Das Spezialverwaltungsgericht entscheidet über den Anspruch. Wird er bejaht, so
+3 Das Spezialverwaltungsgericht entscheidet über den Anspruch. Wird er bejaht, so
 setzt es die bei Teil- und Gesamtenteignung zu leistenden Entschädigungen fest und
 eröffnet sie den Parteien. Der Gesuchsteller hat innert 60 Tagen zu erklären, ob er die
 Teilenteignung oder die Enteignung des ganzen Rechts bzw. die vorübergehende oder
 die dauernde Enteignung wählt. *
 
-44
+45
 
 713.100
 § 135 Zueignung
@@ -1718,7 +1714,8 @@ er das im Grundbuch angemerkte Veränderungsverbot löschen lassen.
 1 Der Enteignete kann die Rückübertragung seines Rechts verlangen, wenn feststeht,
 dass es nicht zweckentsprechend verwendet wird. Er hat die erhaltene Entschädigung
 dem Enteigner zurückzuerstatten.
-2 Der Enteignete kann die Rückübertragung seines Rechts innert 25 Jahren seit dessen
+2
+Der Enteignete kann die Rückübertragung seines Rechts innert 25 Jahren seit dessen
 Erwerb durch den Enteigner verlangen. Die Rückübertragung ist beim Spezialverwaltungsgericht innerhalb eines Jahres seit dem Zeitpunkt geltend zu machen, in dem der
 Enteignete erkennen konnte, dass ein Anspruch auf Rückübertragung besteht. *
 
@@ -1731,7 +1728,7 @@ Massgabe des Bundesrechtes einen Anspruch auf volle Entschädigung.
 1 Entschädigungspflichtig ist das Gemeinwesen, von dem der Eingriff ausgeht.
 2 Das entschädigungspflichtige Gemeinwesen kann von anderen Gemeinwesen verlangen, nach Massgabe ihrer Interessen einen Anteil der Entschädigung zu übernehmen.
 
-45
+46
 
 713.100
 § 140 Umwandlung in formelle Enteignung
@@ -1741,8 +1738,7 @@ zu einer so schweren Beschränkung führt, dass ihm nach den Umständen nicht zu
 Rechtes ausmacht.
 3 Das Verfahren richtet sich nach den Vorschriften über die Ausdehnung der formellen Enteignung.
 § 141 Rückerstattung
-1
-Wird der Eingriff in das Recht nachträglich aufgehoben oder wesentlich gemildert,
+1 Wird der Eingriff in das Recht nachträglich aufgehoben oder wesentlich gemildert,
 so hat sein Träger die Entschädigung samt Zins zurückzuerstatten.
 2 Die Rückerstattung ist beim Spezialverwaltungsgericht innert eines Jahres seit der
 Aufhebung oder Milderung des Eingriffs geltend zu machen. *
@@ -1767,7 +1763,7 @@ c)
 zusätzliche Nachteile im übrigen Vermögen des Enteigneten, die nach dem gewöhnlichen Lauf der Dinge als Folge der Enteignung eintreten.
 2 Bestehende Dienstbarkeiten, mit Ausnahme der Nutzniessung, und die im Grundbuch vorgemerkten Miet- und Pachtrechte sind bei der Bestimmung des Verkehrswertes mit in Anschlag zu bringen.
 
-46
+47
 
 713.100
 3 Die für andere im Grundbuch vorgemerkten persönlichen Rechte, wie Vorkaufs-,
@@ -1801,7 +1797,7 @@ vorgemerkte persönliche Rechte nicht ausdrücklich übernommen hat.
 § 148 Spezialverwaltungsgericht *
 1 Das Spezialverwaltungsgericht vollzieht die Vorschriften über die Enteignung. *
 
-47
+48
 
 713.100
 2…*
@@ -1827,12 +1823,13 @@ endgültig über die Zulässigkeit der vorbereitenden Handlungen. *
 1 Gesuche um Anordnung der Enteignung sowie um Einleitung des Enteignungsverfahrens und Festsetzung der Entschädigung sind beim Spezialverwaltungsgericht einzureichen. *
 2 Die Abteilungspräsidentin oder der Abteilungspräsident des Spezialverwaltungsgerichts ordnet an, dass die Werkpläne, die Enteignungspläne und Erwerbstabellen während 30 Tagen in den betroffenen Gemeinden öffentlich aufgelegt werden. Er kann
 überdies anordnen, dass Veränderungen im Gelände markiert und profiliert werden. *
-3 Personen, deren Rechte voraussichtlich in Anspruch genommen werden, sind vor
+3
+Personen, deren Rechte voraussichtlich in Anspruch genommen werden, sind vor
 Beginn der öffentlichen Auflage vom Enteigner zu benachrichtigen.
 4 Die öffentliche Auflage kann durch eine persönliche Anzeige mit den erforderlichen
 Angaben ersetzt werden, wenn der Kreis der Betroffenen genau bestimmbar ist.
 
-48
+49
 
 713.100
 § 152 Eingaben der Betroffenen
@@ -1864,7 +1861,7 @@ Durchführung einer Enteignung gegeben sind. *
 Die Höhe der Entschädigung ist nach den Verhältnissen im Zeitpunkt des Entscheides
 zu bemessen. *
 
-49
+50
 
 713.100
 § 155 Nachträgliche Forderungen
@@ -1900,7 +1897,7 @@ Besitzergreifung möglich ist. *
 vorliegt. Bejaht es die Frage, so setzt es die Höhe der Entschädigung fest. *
 2 Für die Beurteilung ist der Zeitpunkt des Eingriffs oder des Inkrafttretens der Eigentumsbeschränkung massgebend. *
 
-50
+51
 
 713.100
 10. Verwaltungszwang und Verwaltungsstrafe
@@ -1931,10 +1928,10 @@ Strafgesetzbuches 2) Anwendung.
 1)
 2)
 
+52
+
 SAR 271.200
 SR 311.0
-
-51
 
 713.100
 2 Der Gemeinderat kann Bussen bis Fr. 2'000.– durch Strafbefehl aussprechen. Für
@@ -1971,10 +1968,10 @@ gesetzt 2).
 1)
 2)
 
-52
-
 SR 210
 In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
+
+53
 
 713.100
 § 165 Ausführung von Bundesrecht
@@ -2031,7 +2028,7 @@ AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
 In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
 2)
 
-53
+54
 
 713.100
 2 Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwoh-
@@ -2068,12 +2065,12 @@ vor mehr als 25 Jahren rechtskräftig festgesetzt worden sind, gelten als erlosc
 3)
 4)
 
-54
-
 SAR 873.700
 In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
 AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
 In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+
+55
 
 713.100
 8 Bis die Ausnützungsziffer nach bisherigem Recht durch einen interkantonal harmo-
@@ -2111,14 +2108,14 @@ i.V. MEIER
 1)
 2)
 
-SR 700
-SR 700
+56
 
-55
+SR 700
+SR 700
 
 713.100
-Angenommen in der Volksabstimmung vom 6. Juni 1993, 23. November 1997, 28.
-November 1999.
+Angenommen in der Volksabstimmung vom 6. Juni 1993, 23. November 1997,
+28. November 1999.
 Inkrafttreten: 1. April 1994 1) (mit Ausnahme der §§ 34 und 35) 2)
 §§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993 3)
 
@@ -2128,11 +2125,11 @@ Inkrafttreten: 1. April 1994 1) (mit Ausnahme der §§ 34 und 35) 2)
 2)
 3)
 
-56
-
 RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
 RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
 RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
+
+57
 
 713.100
 Änderungstabelle - Nach Beschluss
@@ -2202,6 +2199,8 @@ Beschluss
 10.03.2009
 10.03.2009
 
+58
+
 Inkrafttreten
 01.03.1999
 01.03.1999
@@ -2466,8 +2465,6 @@ AGS Fundstelle
 2009 S. 237
 2009 S. 237
 
-57
-
 713.100
 Beschluss
 10.03.2009
@@ -2537,8 +2534,6 @@ Beschluss
 10.03.2009
 10.03.2009
 10.03.2009
-
-58
 
 Inkrafttreten
 01.01.2010
@@ -2816,6 +2811,8 @@ AGS Fundstelle
 2009 S. 237
 2009 S. 237
 
+59
+
 713.100
 Beschluss
 10.03.2009
@@ -2885,6 +2882,8 @@ Beschluss
 20.10.2015
 20.10.2015
 20.10.2015
+
+60
 
 Inkrafttreten
 01.01.2010
@@ -3162,8 +3161,6 @@ AGS Fundstelle
 2016/2-07
 2016/2-07
 
-59
-
 713.100
 Beschluss
 20.10.2015
@@ -3233,8 +3230,6 @@ Beschluss
 15.06.2021
 15.06.2021
 15.06.2021
-
-60
 
 Inkrafttreten
 01.05.2016
@@ -3512,6 +3507,8 @@ AGS Fundstelle
 2021/18-04
 2021/18-04
 
+61
+
 713.100
 Beschluss
 15.06.2021
@@ -3531,6 +3528,9 @@ Beschluss
 15.06.2021
 15.06.2021
 15.06.2021
+19.09.2023
+
+62
 
 Inkrafttreten
 01.01.2022
@@ -3550,6 +3550,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.07.2024
 
 Element
 § 87 Abs. 3
@@ -3569,6 +3570,7 @@ Titel 6.4.
 § 99 Abs. 2
 § 99 Abs. 3
 § 99 Abs. 4
+§ 23 Abs. 3
 
 Änderung
 aufgehoben
@@ -3588,6 +3590,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 AGS Fundstelle
 2021/18-04
@@ -3607,8 +3610,7 @@ AGS Fundstelle
 2021/18-04
 2021/18-04
 2021/18-04
-
-61
+2024/04-01
 
 713.100
 Änderungstabelle - Nach Paragraph
@@ -3654,6 +3656,7 @@ Titel 2.3.2.
 § 20
 § 21 Abs. 3
 § 22
+§ 23 Abs. 3
 § 24
 § 24 Abs. 2
 § 24 Abs. 3
@@ -3676,9 +3679,6 @@ Titel 2.3.6.
 § 30a
 § 32 Abs. 1
 § 32 Abs. 1, lit. b)
-§ 32 Abs. 2
-
-62
 
 Beschluss
 10.03.2009
@@ -3722,6 +3722,7 @@ Beschluss
 10.03.2009
 10.03.2009
 10.03.2009
+19.09.2023
 10.03.2009
 10.03.2009
 10.03.2009
@@ -3742,7 +3743,6 @@ Beschluss
 20.09.2016
 20.09.2016
 20.09.2016
-10.03.2009
 10.03.2009
 10.03.2009
 
@@ -3788,6 +3788,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.07.2024
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3808,7 +3809,6 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
-01.01.2010
 01.01.2010
 01.01.2010
 
@@ -3854,6 +3854,7 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
+eingefügt
 Titel geändert
 geändert
 aufgehoben
@@ -3874,7 +3875,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 
@@ -3920,6 +3920,7 @@ AGS Fundstelle
 2009 S. 237
 2009 S. 237
 2009 S. 237
+2024/04-01
 2009 S. 237
 2009 S. 237
 2009 S. 237
@@ -3940,12 +3941,14 @@ AGS Fundstelle
 2017/4-04
 2017/4-04
 2017/4-04
-2009 S. 237
 2009 S. 237
 2009 S. 237
 
+63
+
 713.100
 Element
+§ 32 Abs. 2
 § 32 Abs. 3
 § 34
 § 34 Abs. 1
@@ -4012,9 +4015,11 @@ Titel 4.5.
 § 61 Abs. 1
 § 63 Abs. 1
 § 63 Abs. 1, lit. c)
-§ 63 Abs. 1, lit. f)
+
+64
 
 Beschluss
+10.03.2009
 10.03.2009
 31.08.1999
 10.03.2009
@@ -4081,9 +4086,9 @@ Beschluss
 17.01.2012
 20.10.2015
 20.10.2015
-31.03.2009
 
 Inkrafttreten
+01.01.2010
 01.01.2010
 01.01.2000
 01.01.2010
@@ -4150,9 +4155,9 @@ Inkrafttreten
 01.09.2012
 01.05.2016
 01.05.2016
-01.01.2010
 
 Änderung
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -4212,7 +4217,6 @@ geändert
 totalrevidiert
 totalrevidiert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -4222,6 +4226,7 @@ geändert
 geändert
 
 AGS Fundstelle
+2009 S. 237
 2009 S. 237
 1999 S. 387
 2009 S. 237
@@ -4288,12 +4293,10 @@ AGS Fundstelle
 2012/5-03
 2016/2-07
 2016/2-07
-2009 S. 304
-
-63
 
 713.100
 Element
+§ 63 Abs. 1, lit. f)
 § 65
 § 65 Abs. 1
 § 65 Abs. 1bis
@@ -4360,11 +4363,9 @@ Titel 6.4.
 § 111 Abs. 1
 § 111 Abs. 1, lit. b)
 § 111 Abs. 1, lit. c)
-§ 111 Abs. 1, lit. d)
-
-64
 
 Beschluss
+31.03.2009
 10.03.2009
 10.03.2009
 10.03.2009
@@ -4431,9 +4432,9 @@ Beschluss
 10.03.2009
 10.03.2009
 20.10.2015
-20.10.2015
 
 Inkrafttreten
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
@@ -4500,9 +4501,9 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.05.2016
-01.05.2016
 
 Änderung
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -4568,10 +4569,10 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 
 AGS Fundstelle
+2009 S. 304
 2009 S. 237
 2009 S. 237
 2009 S. 237
@@ -4638,10 +4639,12 @@ AGS Fundstelle
 2009 S. 237
 2009 S. 237
 2016/2-07
-2016/2-07
+
+65
 
 713.100
 Element
+§ 111 Abs. 1, lit. d)
 § 111 Abs. 1bis
 § 111 Abs. 2
 § 111 Abs. 3
@@ -4708,9 +4711,11 @@ Element
 § 162 Abs. 2
 § 163 Abs. 1
 § 163 Abs. 1, lit. a)
-§ 163 Abs. 1, lit. a)
+
+66
 
 Beschluss
+20.10.2015
 10.03.2009
 10.03.2009
 20.10.2015
@@ -4777,9 +4782,9 @@ Beschluss
 16.03.2010
 24.05.2011
 10.03.2009
-24.05.2011
 
 Inkrafttreten
+01.05.2016
 01.01.2010
 01.01.2010
 01.05.2016
@@ -4846,9 +4851,9 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2010
-01.01.2012
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -4902,7 +4907,6 @@ totalrevidiert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -4918,6 +4922,7 @@ geändert
 geändert
 
 AGS Fundstelle
+2016/2-07
 2009 S. 237
 2009 S. 237
 2016/2-07
@@ -4984,12 +4989,10 @@ AGS Fundstelle
 2010/5-03
 2011/6-07
 2009 S. 237
-2011/6-07
-
-65
 
 713.100
 Element
+§ 163 Abs. 1, lit. a)
 § 163 Abs. 1, lit. a), 1.
 § 163 Abs. 1, lit. c)
 § 163 Abs. 1, lit. d)
@@ -5008,9 +5011,8 @@ Element
 § 170 Abs. 5
 § 171
 
-66
-
 Beschluss
+24.05.2011
 20.09.2016
 24.05.2011
 31.03.2009
@@ -5030,6 +5032,7 @@ Beschluss
 26.06.2007
 
 Inkrafttreten
+01.01.2012
 01.05.2017
 01.01.2012
 01.01.2010
@@ -5051,6 +5054,7 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -5068,6 +5072,7 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2011/6-07
 2017/4-04
 2011/6-07
 2009 S. 304
@@ -5085,3 +5090,5 @@ AGS Fundstelle
 2016/2-07
 2009 S. 237
 2007 S. 335
+
+67
