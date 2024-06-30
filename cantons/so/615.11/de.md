@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238785/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif (GT)
-Vom 8. März 2016 (Stand 1. April 2024)
+Vom 8. März 2016 (Stand 1. Juli 2024)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons
@@ -201,7 +201,7 @@ oder befindet er sich sonst in einer Lage, in der die Bezahlung einer Gebühr, e
 kann die Behörde oder Amtsstelle, welche die Forderung festgesetzt hat,
 die geschuldeten Beträge ganz oder teilweise erlassen, wenn der Rechnungsbetrag 1'500 Franken nicht übersteigt.
 2
-Der Erlass von Gebühren, Zinsen und Auslagenersatz nach Absatz 1 bedarf der Zustimmung durch die Finanzkontrolle.
+…*
 3
 Für den Erlass von Gerichtskosten ist der Vorsitzende desjenigen Gerichts
 zuständig, das sie festgesetzt hat, für den Erlass von Verfahrenskosten der
@@ -2726,19 +2726,79 @@ Berufsunfällen
 § 136 Entsandte Arbeitnehmer
 1
 Die Gebühren für Meldebestätigungen für entsandte Arbeitnehmer betragen 25 Franken.
+§ 136 bis* Eichamt
+1
+Die zusätzlich zu den eidgenössischen Eichgebühren erhobenen Auslagenentschädigungen im Messwesen betragen:
+a)
+Wartezeit, soweit diese von der gebührenpflichtigen Person zu verantworten ist, nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 20052)
+b)
+Transport der nötigen Mess- und Hilfsmittel
+1)
+für Waagen
+15-200
+2)
+für Tanksäulen
+20-100
+3)
+für Abgasprüfgeräte
+20-150
+4)
+weitere Mess- und Hilfsmittel
+20-100
+c)
+Mess- und Hilfsmittel, die gemietet werden müssen:
+1)
+Eichlastenzug pro Stunde
+450-600
+2)
+Gasjustierung von Abgasprüfgeräten nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November 20053)
+3)
+weitere Mess- und Hilfsmittel nach dem Stundenansatz gemäss Eichgebührenverordnung (EichGebV) vom 23. November
+20054)
+d)
+Justier- und Einstellungsarbeiten nach dem Stundenansatz gemäss
+Eichgebührenverordnung (EichGebV) vom 23. November 20055)
+e)
+Einsatz von beigezogenen Dritten pro Stunde
+93
+
+1)
+2)
+3)
+4)
+5)
+
+36
+
+SR 221.214.1.
+SR 941.298.1.
+SR 941.298.1.
+SR 941.298.1.
+SR 941.298.1.
+
+615.11
 § 137 Ausnahmebewilligung
 1
 Die Gebühren für Ausnahmebewilligungen von den Öffnungszeiten für
 Geschäfte nach dem Wirtschafts- und Arbeitsgesetz (WAG) vom 8. März
-20152) betragen 50-200 Franken.
-§ 138 Lotterie
+20151) betragen 50-200 Franken.
+§ 138 Kleinspiele*
 1
-Die Gebühren für die Bewilligung von Lotterien zu gemeinnützigen und
-wohltätigen Zwecken betragen 1 Prozent der Lossumme, mindestens aber
-30 Franken und maximal 3'000 Franken.
+Die Gebühren für die Bewilligung von Kleinspielen betragen:*
+a)*
+Für Kleinlotterien wie Lottos und Tombolas
+30-600
+b)* Für lokale Sportwetten
+30-600
+c)*
+Für kleine Pokerturniere pro Veranstaltungsort
+30-600
+2
+Für die aufsichtsrechtliche Tätigkeit im Bereich der Kleinspiele können
+ebenfalls Gebühren nach den Ansätzen gemäss Absatz 1 erhoben werden.*
 § 139 Ausnahmebewilligung
 1
-Die Gebühren für Ausnahmebewilligungen nach dem Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG) vom 18. Mai 2014 3) betragen
+Die Gebühren für Ausnahmebewilligungen nach dem Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG) vom 18. Mai 2014 2) betragen
 50-1'000 Franken.
 § 140
 
@@ -2757,21 +2817,9 @@ Kautionshöhe
 c)
 Aufhebung einer Bewilligung oder Freigabe der Kaution
 250-500
-
-1)
-2)
-3)
-
-36
-
-SR 221.214.1.
-BGS 940.11.
-BGS 512.41.
-
-615.11
 § 140bis*Submissionsrechtliche Sanktionen gegenüber Anbietern und Subunternehmern
 1
-Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 20191) betragen 100-10'000 Franken.
+Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 20193) betragen 100-10'000 Franken.
 
 3. Gebühren der Gerichte
 3.1. Allgemeine Bestimmungen
@@ -2780,6 +2828,17 @@ Die Gebühren für Verfügungen nach Artikel 45 der Interkantonalen Vereinbarung
 Ist eine Gebühr oder eine Entschädigung vom zuständigen Richter nicht
 festgesetzt worden, so hat sie der Gerichtsschreiber nachträglich festsetzen
 zu lassen oder, sofern dies nicht mehr möglich ist, selber festzusetzen.
+1)
+2)
+3)
+
+BGS 940.11.
+BGS 512.41.
+BGS 721.532.
+
+37
+
+615.11
 § 142 Kostenverzeichnis
 1
 Für jedes Verfahren ist ein Kostenverzeichnis anzulegen. Darin sind alle
@@ -2809,21 +2868,13 @@ Pauschalgebühr von 200-1'500 Franken geschuldet.
 Die Entscheidgebühr beträgt bei einem Streitwert von
 a)
 bis 30'000 Franken
+200-4'000
 b)
 30'001-50'000 Franken
+600-5'500
 c)
 50'001-100'000 Franken
-1)
-
-200-4'000
-600-5'500
 800-8'000
-
-BGS 721.532.
-
-37
-
-615.11
 d)
 100'001-200'000 Franken
 1'200-13'000
@@ -2843,6 +2894,9 @@ Kann der Streitwert nicht beziffert werden, beträgt die Entscheidgebühr
 Endet das Verfahren ohne Sachurteil oder ist keine schriftliche Urteilsbegründung erforderlich, so kann die Gebühr reduziert werden bis auf das
 Mass, das dem Aufwand entspricht, der bei Verfahrensbeendigung aufgelaufen ist. Die in Absatz 1 genannten Minimalgebühren dürfen in der Regel nicht unterschritten werden.
 
+38
+
+615.11
 3.3. Strafsachen
 § 146 Staatsgebühren
 1
@@ -2892,16 +2946,9 @@ Gerichtsorganisation vom 13. März 19771)
 b)
 übrige Verfahren
 
-1)
-
-38
-
-BGS 125.12.
-
 50-15'000
 30-10'000
 
-615.11
 § 148 Versicherungsgericht
 1
 Die Spruchgebühr in Fällen leichtsinniger oder mutwilliger Beschwerdeund Prozessführung beträgt 50-600 Franken.
@@ -2928,7 +2975,15 @@ Zuschläge
 Staatssteuerrekurse betreffend Einkommen und
 Ertrag
 1 Prozent des strittigen Einkommens/Ertrages
+1)
+
+BGS 125.12.
+
+39
+
+615.11
 2.
+
 Staatsteuerrekurse betreffend Vermögen und
 Kapital
 2 Promille des strittigen Vermögens/Kapitals
@@ -2962,16 +3017,6 @@ Schiedsgerichtes in der Kranken- und Unfallversicherung betragen 50010'000 Frank
 
 3.5. Friedensrichter
 § 152* …
-
-1)
-2)
-
-BGS 125.12.
-BGS 614.11.
-
-39
-
-615.11
 § 152bis*Gebühren
 1
 Die Friedensrichter erheben folgende Gebühren:
@@ -2980,29 +3025,43 @@ Pauschalgebühren als Schlichtungsbehörde in Zivilsachen:
 1.
 Bei Erledigung der Streitsache durch Klageanerkennung, Vergleich oder Klagerückzug oder bei
 Ausstellung einer Klagebewilligung
-50-100
 2.
 Für einen Urteilsvorschlag oder Entscheid
-50-200
 b)
 Gebühren in Strafsachen: Für den Erlass eines Strafbefehls oder einer Einstellungsverfügung
-50
 c)
 Gebühren für andere Tätigkeiten:
 1.
 Durchführung einer Steigerung von anderen
 Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von
 Waren, pro Stunde
-40
 2.
 Anzeige an den Verkäufer oder eine Partei
-nach Artikel 204 Absatz 3, 427 und 445 OR1)
+nach Artikel 204 Absatz 3, 427 und 445 OR3)
+1)
+2)
+3)
+
+40
+
+BGS 125.12.
+BGS 614.11.
+SR 220.
+
+50-100
+50-200
+50
+
+40
 20
-2
+
+615.11
 Neben den Gebühren nach Absatz 1 können sie den Ersatz der Auslagen
 für die Zustellung von Strafbefehlen und Einstellungsverfügungen verlangen.
 3
 Die Gebühren fliessen in die Gemeindekasse.
+2
+
 § 153 Kostenvorschuss
 1
 Die Friedensrichter sind berechtigt, von der Klagepartei für die Friedensrichterkosten einen Kostenvorschuss zu verlangen.
@@ -3028,13 +3087,6 @@ Bei schriftlicher Erledigung des Auftrages haben sie für Aufwand und
 Auslagen Rechnung zu stellen. Die Rechnung ist vom Richter, Staatsanwalt
 oder Untersuchungsbeamten zu genehmigen. Übertriebene Forderungen
 sind zu ermässigen.
-1)
-
-40
-
-SR 220.
-
-615.11
 § 157 Auslagen
 1
 Zeugen, Auskunftspersonen, Sachverständigen, Liquidatoren und Übersetzern werden Verdienstausfälle, Reiseauslagen und andere Auslagen, die
@@ -3046,6 +3098,9 @@ Tag nicht übersteigen.
 Als Reiseauslage ist in der Regel der Preis eines Bahnbilletts 2. Klasse zu
 entschädigen. Wird das Auto benützt, kann die für das Staatspersonal geltende Kilometerentschädigung ausgerichtet werden.
 
+41
+
+615.11
 3.7. Verteidiger- und Parteientschädigungen im
 Strafverfahren
 § 158 Entschädigung, Vergütung und Reiseauslagen
@@ -3077,13 +3132,6 @@ Zeitpunkt des Beizugs die Anordnung der amtlichen Verteidigung als
 wahrscheinlich erschien, und die Entschädigung bei der beschuldigten Person selber uneinbringlich ist. Der Staatsanwalt oder Jugendanwalt bestimmt die Entschädigung des Anwalts der ersten Stunde in Anwendung
 von § 158 Absätze 3 und 5. Artikel 135 Absätze 4 und 5 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 20071) gelten sinngemäss.*
 
-1)
-
-SR 312.0.
-
-41
-
-615.11
 3.8. Parteientschädigungen und Entschädigungen der
 unentgeltlichen Rechtsbeistände in Zivilverfahren
 § 160 Kosten und Entschädigung
@@ -3093,7 +3141,13 @@ welcher für eine sorgfältige und pflichtgemässe Vertretung erforderlich ist.
 Er gibt den Parteien vor dem Entscheid Gelegenheit zur Einreichung einer
 Honorarnote. Wird keine detaillierte Honorarnote eingereicht, schätzt er
 den Aufwand nach pflichtgemässem Ermessen.
-2
+1)
+
+42
+
+SR 312.0.
+
+615.11
 Der Stundenansatz für die Bestimmung der Kosten der berufsmässigen
 Vertretung beträgt 230-330 Franken zuzüglich Mehrwertsteuer, soweit sie
 durch Anwälte wahrgenommen wird. § 3 ist analog anwendbar.
@@ -3104,6 +3158,7 @@ Der Stundenansatz für die Bestimmung der Entschädigung der unentgeltlichen Rec
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 Prozent beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
 5
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 157 Absatz 3.
+2
 
 3.9. Parteientschädigungen und Entschädigungen der
 unentgeltlichen Rechtsbeistände in
@@ -3121,7 +3176,7 @@ beträgt 100–3'000 Franken.
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am .... unbenutzt abgelaufen. Publiziert im Amtsblatt vom ....
 
-42
+43
 
 615.11
 * Änderungstabelle - Nach Beschluss
@@ -3271,15 +3326,14 @@ Titel 2.2.16.bis
 
 19.12.2018
 19.12.2018
-19.12.2018
 
-01.09.2019
 01.09.2019
 01.09.2019
 
 § 41 Abs. 1
 § 41 Abs. 1, a)
-§ 41 Abs. 1, b)
+
+44
 
 Änderung
 geändert
@@ -3350,7 +3404,6 @@ Sachüberschrift
 geändert
 geändert
 geändert
-geändert
 
 GS 2016, 39
 GS 2016, 39
@@ -3381,12 +3434,10 @@ GS 2018, 35
 GS 2018, 35
 GS 2018, 35
 GS 2018, 35
-GS 2018, 35
-
-43
 
 615.11
 Beschluss
+19.12.2018
 19.12.2018
 19.12.2018
 19.12.2018
@@ -3411,6 +3462,7 @@ Inkrafttreten
 01.09.2019
 01.09.2019
 01.09.2019
+01.09.2019
 
 19.12.2018
 
@@ -3423,6 +3475,7 @@ Inkrafttreten
 01.09.2019
 
 Element
+§ 41 Abs. 1, b)
 § 41 Abs. 1, c)
 § 41 Abs. 1, cbis)
 § 41 Abs. 1, d)
@@ -3551,9 +3604,8 @@ Ingress
 2.
 § 94 Abs. 1, a)
 
-44
-
 Änderung
+geändert
 geändert
 eingefügt
 geändert
@@ -3578,6 +3630,7 @@ GS 2018, 35
 GS 2018, 35
 GS 2018, 35
 GS 2018, 35
+GS 2018, 35
 
 eingefügt
 
@@ -3658,6 +3711,8 @@ GS 2020, 22
 GS 2020, 22
 GS 2020, 50
 GS 2020, 50
+
+45
 
 615.11
 Beschluss
@@ -3690,6 +3745,7 @@ Inkrafttreten
 07.09.2022
 07.11.2023
 07.11.2023
+07.11.2023
 
 01.07.2022
 01.01.2024
@@ -3699,8 +3755,39 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
 01.04.2024
 01.04.2024
+
+07.11.2023
+07.11.2023
+
+01.04.2024
+01.04.2024
+
+07.11.2023
+07.11.2023
+07.11.2023
+07.11.2023
+
+01.04.2024
+01.04.2024
+01.07.2024
+01.07.2024
+
+07.11.2023
+07.11.2023
+07.11.2023
+07.11.2023
+07.11.2023
+
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+
+46
 
 Element
 § 94 Abs. 1, a),
@@ -3720,26 +3807,9 @@ Element
 § 123 Abs. 1, e)
 § 123 Abs. 1, f)
 § 126 Abs. 2
+§ 15 Abs. 2
 § 61 Abs. 1, e)
 § 65
-
-07.11.2023
-07.11.2023
-
-01.04.2024
-01.04.2024
-
-§ 65 Abs. 2
-§ 72
-
-07.11.2023
-07.11.2023
-
-01.04.2024
-01.04.2024
-
-§ 72 Abs. 1
-§ 72 Abs. 2
 
 Änderung
 eingefügt
@@ -3769,13 +3839,30 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 Sachüberschrift
 geändert
+§ 65 Abs. 2
 eingefügt
+§ 72
 Sachüberschrift
 geändert
+§ 72 Abs. 1
 geändert
+§ 72 Abs. 2
+eingefügt
+§ 136 bis
+eingefügt
+§ 138
+Sachüberschrift
+geändert
+§ 138 Abs. 1
+geändert
+§ 138 Abs. 1, a) eingefügt
+§ 138 Abs. 1, b) eingefügt
+§ 138 Abs. 1, c) eingefügt
+§ 138 Abs. 2
 eingefügt
 
 GS 2021, 39
@@ -3786,35 +3873,45 @@ GS 2022, 36
 GS 2022, 36
 GS 2022, 36
 GS 2022, 36
+GS 2023, 50
 GS 2023, 49
 GS 2023, 49
 GS 2023, 49
 GS 2023, 49
 GS 2023, 49
 GS 2023, 49
-
-45
+GS 2023, 50
+GS 2023, 50
+GS 2023, 50
+GS 2023, 50
+GS 2023, 50
+GS 2023, 50
+GS 2023, 50
 
 615.11
 * Änderungstabelle - Nach Artikel
 Element
 Ingress
 § 9 Abs. 1bis
+§ 15 Abs. 2
 § 29
 
 Beschluss
 07.05.2019
 07.05.2019
+07.11.2023
 07.05.2019
 
 Inkrafttreten
 01.10.2019
 01.10.2019
+01.07.2024
 01.10.2019
 
 GS Fundstelle
 GS 2019, 15
 GS 2019, 15
+GS 2023, 50
 GS 2019, 15
 
 01.10.2019
@@ -3824,6 +3921,7 @@ GS 2019, 15
 Änderung
 geändert
 eingefügt
+aufgehoben
 Sachüberschrift
 geändert
 geändert
@@ -4019,8 +4117,6 @@ Sachüberschrift
 geändert
 geändert
 
-46
-
 GS 2019, 15
 GS 2019, 15
 GS 2019, 15
@@ -4050,6 +4146,8 @@ GS 2018, 35
 GS 2018, 35
 
 GS 2018, 35
+
+47
 
 615.11
 Element
@@ -4081,53 +4179,6 @@ Inkrafttreten
 01.04.2024
 01.10.2019
 01.03.2021
-
-GS Fundstelle
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2023, 49
-GS 2019, 15
-GS 2020, 22
-
-01.10.2019
-01.04.2024
-01.04.2024
-01.03.2021
-01.09.2019
-01.08.2021
-01.08.2021
-
-Änderung
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-Sachüberschrift
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
 
 § 64 Abs. 2
 § 64 Abs. 3
@@ -4203,6 +4254,56 @@ d), 2.
 19.12.2018
 08.09.2020
 08.09.2020
+
+48
+
+GS Fundstelle
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2023, 49
+GS 2019, 15
+GS 2020, 22
+
+01.10.2019
+01.04.2024
+01.04.2024
+01.03.2021
+01.09.2019
+01.08.2021
+01.08.2021
+
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
 08.09.2020
 
 01.08.2021
@@ -4319,8 +4420,6 @@ GS 2018, 35
 GS 2020, 50
 GS 2020, 50
 
-47
-
 615.11
 Element
 § 123 Abs. 1,
@@ -4342,15 +4441,8 @@ e), 3.
 § 123 Abs. 4, a)
 § 125 Abs. 1, d)
 § 126 Abs. 2
-§ 140bis
-Titel 3.1bis.
-§ 143bis
-Titel 3.4.
-§ 152
-§ 152bis
-§ 159 Abs. 1
-
-48
+§ 136 bis
+§ 138
 
 Beschluss
 09.11.2016
@@ -4405,13 +4497,8 @@ GS 2016, 39
 09.11.2016
 09.11.2016
 07.09.2022
-31.08.2021
-05.07.2017
-05.07.2017
-05.07.2017
-05.11.2019
-05.11.2019
-05.07.2017
+07.11.2023
+07.11.2023
 
 01.01.2018
 01.01.2024
@@ -4422,6 +4509,52 @@ GS 2016, 39
 01.01.2018
 01.01.2018
 01.01.2024
+01.07.2024
+01.07.2024
+
+GS 2016, 39
+GS 2022, 36
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2022, 36
+GS 2023, 50
+GS 2023, 50
+
+§ 138 Abs. 1
+§ 138 Abs. 1, a)
+§ 138 Abs. 1, b)
+§ 138 Abs. 1, c)
+§ 138 Abs. 2
+§ 140bis
+Titel 3.1bis.
+§ 143bis
+Titel 3.4.
+§ 152
+§ 152bis
+§ 159 Abs. 1
+
+07.11.2023
+07.11.2023
+07.11.2023
+07.11.2023
+07.11.2023
+31.08.2021
+05.07.2017
+05.07.2017
+05.07.2017
+05.11.2019
+05.11.2019
+05.07.2017
+
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 01.07.2022
 01.01.2018
 01.01.2018
@@ -4440,6 +4573,14 @@ geändert
 eingefügt
 geändert
 eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -4447,15 +4588,11 @@ aufgehoben
 eingefügt
 geändert
 
-GS 2016, 39
-GS 2022, 36
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2022, 36
+GS 2023, 50
+GS 2023, 50
+GS 2023, 50
+GS 2023, 50
+GS 2023, 50
 GS 2021, 39
 GS 2017, 37
 GS 2017, 37
@@ -4463,3 +4600,5 @@ GS 2017, 37
 GS 2019, 46
 GS 2019, 46
 GS 2017, 37
+
+49
