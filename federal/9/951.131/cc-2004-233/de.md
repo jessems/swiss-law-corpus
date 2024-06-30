@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-233-20220101-de-xml-5.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2004-233-20240701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über die <br>Schweizerische Nationalbank
 
 (Nationalbankverordnung, NBV)
 
-vom 18. März 2004 (Stand am 1. Januar 2022)
+vom 18. März 2004 (Stand am 1. Juli 2024)
 
 Die Schweizerische Nationalbank (SNB),
 
@@ -188,22 +188,22 @@ Für die Berechnung der Mindestreserven sind folgende auf Schweizerfranken laute
 
 - a. Verpflichtungen aus Geldmarktpapieren, die weder Banken noch Kunden zuordenbar sind und die innerhalb von drei Monaten fällig werden;
 - b. Verpflichtungen gegenüber Banken, die auf Sicht lauten oder innerhalb von drei Monaten fällig werden;
-- c. 20 Prozent der Verpflichtungen aus kündbaren Kundeneinlagen (ohne gebundene Vorsorgegelder);
+- c.[^34] Verpflichtungen aus kündbaren Kundeneinlagen, ohne gebundene Vorsorgegelder;
 - d. Verpflichtungen aus Kundeneinlagen, die auf Sicht lauten oder innerhalb von drei Monaten fällig werden (inklusive *Callgelder*);
 - e. Verpflichtungen aus Kassenobligationen, die innerhalb von drei Monaten fällig werden;
-- f.[^34] …
+- f.[^35] …
 
 <sup>1bis</sup> Für die Berechnung nicht massgeblich sind Verpflichtungen gegenüber Banken, die selber aufgrund der Artikel 17 und 18 NBG mindestreservepflichtig sind.
 
-<sup>2</sup> …[^35]
+<sup>2</sup> …[^36]
 
-<sup>3</sup> Die in Absatz 1 Buchstaben a–e verwendeten Begriffe beziehen sich auf die Rechnungslegungsvorschriften der FINMA[^36].[^37]
+<sup>3</sup> Die in Absatz 1 Buchstaben a–e verwendeten Begriffe beziehen sich auf die Rechnungslegungsvorschriften der FINMA[^37].[^38]
 
-<sup>4</sup> Für die Berechnung der Mindestreserven nicht massgeblich sind Verpflichtungen gegenüber der Nationalbank.[^38]
+<sup>4</sup> Für die Berechnung der Mindestreserven nicht massgeblich sind Verpflichtungen gegenüber der Nationalbank.[^39]
 
 ###### Art. 15 Höhe der Mindestreserve und Erfüllung des <br>Mindestreserveerfordernisses
 
-<sup>1</sup> Die erforderliche Mindestreserve beträgt 2,5 Prozent des Durchschnitts aus den drei der jeweiligen Unterlegungsperiode vorausgegangenen Monatsendwerten der massgeblichen Verbindlichkeiten.
+<sup>1</sup> Die erforderliche Mindestreserve beträgt 4 Prozent des Durchschnitts aus den drei der jeweiligen Unterlegungsperiode vorausgegangenen Monatsendwerten der massgeblichen Verbindlichkeiten.[^40]
 
 <sup>2</sup> Das Mindestreserveerfordernis muss im Durchschnitt der jeweiligen Unterlegungsperiode vom 20. eines Monats bis zum 19. des Folgemonats erfüllt werden.
 
@@ -215,13 +215,13 @@ Die Banken melden der Nationalbank bis zum Ende des Monats der abgeschlossenen U
 
 ###### Art. 17 Zinspflicht
 
-<sup>1</sup> Erfüllt eine Bank das Mindestreserveerfordernis für eine abgeschlossene Unterlegungsperiode nicht, so hat sie der Nationalbank den Fehlbetrag für die Anzahl Tage der jeweiligen Unterlegungsperiode zu verzinsen. Der Zinssatz liegt 4 Prozentpunkte über dem Zinssatz für Tagesgeld für Frankenanlagen, der im Durchschnitt der jeweiligen Unterlegungsperiode zu bezahlen war. Als Basis gilt der SARON (Tagesendfixing). Bei Nichterfüllung ist ein Betrag von mindestens 500 Franken geschuldet.[^39]
+<sup>1</sup> Erfüllt eine Bank das Mindestreserveerfordernis für eine abgeschlossene Unterlegungsperiode nicht, so hat sie der Nationalbank den Fehlbetrag für die Anzahl Tage der jeweiligen Unterlegungsperiode zu verzinsen. Der Zinssatz liegt 4 Prozentpunkte über dem Zinssatz für Tagesgeld für Frankenanlagen, der im Durchschnitt der jeweiligen Unterlegungsperiode zu bezahlen war. Als Basis gilt der SARON (Tagesendfixing). Bei Nichterfüllung ist ein Betrag von mindestens 500 Franken geschuldet.[^41]
 
 <sup>2</sup> Die Nationalbank fordert die Bank zur Einzahlung des Zinsbetrags bis zum Ende des 2. Monats nach Abschluss der Unterlegungsperiode auf. Ist die Bank mit der Zinszahlung nicht einverstanden, so kann sie innert 30 Tagen den Erlass einer beschwerdefähigen Verfügung im Sinne von Artikel 52 des Nationalbankgesetzes verlangen.
 
-# 4. Kapitel: Überwachung von systemisch bedeutsamen Finanzmarktinfrastrukturen[^40]
+# 4. Kapitel: Überwachung von systemisch bedeutsamen Finanzmarktinfrastrukturen[^42]
 
-## 1. Abschnitt:[^41] Bestimmung der systemisch bedeutsamen Finanzmarktinfrastrukturen und Geschäftsprozesse
+## 1. Abschnitt:[^43] Bestimmung der systemisch bedeutsamen Finanzmarktinfrastrukturen und Geschäftsprozesse
 
 ###### Art. 18 Offenlegungspflicht
 
@@ -237,7 +237,7 @@ Die Offenlegungspflicht nach Artikel 20 Absatz 1 NBG gilt für:
 
 ###### Art. 19 Verfahren
 
-<sup>1</sup> Die Nationalbank stellt die systemisch bedeutsamen Finanzmarktinfrastrukturen und deren systemisch bedeutsame Geschäftsprozesse im Sinne von Artikel 22 FinfraG[^42] durch Verfügung fest.
+<sup>1</sup> Die Nationalbank stellt die systemisch bedeutsamen Finanzmarktinfrastrukturen und deren systemisch bedeutsame Geschäftsprozesse im Sinne von Artikel 22 FinfraG[^44] durch Verfügung fest.
 
 <sup>2</sup> Sie verlangt vom Betreiber die erforderlichen Angaben und Unterlagen, setzt ihm eine Frist zu deren Einreichung und legt das Format der Meldung fest.
 
@@ -245,7 +245,7 @@ Die Offenlegungspflicht nach Artikel 20 Absatz 1 NBG gilt für:
 
 ###### Art. 20 Kriterien für systemisch bedeutsame Finanzmarktinfrastrukturen
 
-Für die Feststellung, ob ein Zahlungssystem, ein Zentralverwahrer oder eine zentrale Gegenpartei für die Stabilität des schweizerischen Finanzsystems gemäss Artikel 22 Absatz 1 FinfraG[^43] bedeutsam ist, berücksichtigt die Nationalbank insbesondere:
+Für die Feststellung, ob ein Zahlungssystem, ein Zentralverwahrer oder eine zentrale Gegenpartei für die Stabilität des schweizerischen Finanzsystems gemäss Artikel 22 Absatz 1 FinfraG[^45] bedeutsam ist, berücksichtigt die Nationalbank insbesondere:
 
 - a. die Geschäfte, die über die Finanzmarktinfrastruktur abgerechnet oder abgewickelt werden, namentlich ob es sich um Devisen-, Geldmarkt-, Kapitalmarkt- oder Derivatgeschäfte handelt oder um Geschäfte, welche die Umsetzung der Geldpolitik unterstützen;
 - b. die Transaktionsvolumina und -beträge, die über die Finanzmarktinfrastruktur abgerechnet oder abgewickelt werden;
@@ -260,11 +260,11 @@ Für die Feststellung, ob ein Zahlungssystem, ein Zentralverwahrer oder eine zen
 
 Aufgehoben
 
-## 2. Abschnitt:[^44] Besondere Anforderungen für systemisch bedeutsame Finanzmarktinfrastrukturen[^45]
+## 2. Abschnitt:[^46] Besondere Anforderungen für systemisch bedeutsame Finanzmarktinfrastrukturen[^47]
 
-###### Art. 21a[^46] Anwendbarkeit der besonderen Anforderungen
+###### Art. 21a[^48] Anwendbarkeit der besonderen Anforderungen
 
-<sup>1</sup> Für systemisch bedeutsame Finanzmarktinfrastrukturen, die nicht der Bewilligungspflicht und der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG[^47] unterstehen, gelten die nachfolgenden besonderen Anforderungen.
+<sup>1</sup> Für systemisch bedeutsame Finanzmarktinfrastrukturen, die nicht der Bewilligungspflicht und der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG[^49] unterstehen, gelten die nachfolgenden besonderen Anforderungen.
 
 <sup>2</sup> Für systemisch bedeutsame Finanzmarktinfrastrukturen, die der Bewilligungspflicht und der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG unterstehen, gelten die Anforderungen nach den Artikeln 23, 24 Absätze 4–6, 24*a*, 25*c*, 27 Absätze 1 und 2, 28–28*d*, 29, 30 Absätze 1 und 3, 32–32*c* und 34 sowie die Pflichten gemäss dem 3. Abschnitt mit Ausnahme von Artikel 36 Absatz 1 Buchstabe h.
 
@@ -280,7 +280,7 @@ Der Betreiber verfügt über angemessene Regeln und Verfahren zur Unternehmensf�
 
 <sup>2</sup> Der Betreiber verfügt über Mechanismen, die es erlauben, die Bedürfnisse der Teilnehmer in Bezug auf die Dienstleistungen der Finanzmarktinfrastruktur zu erheben.
 
-<sup>3</sup> und <sup>4</sup> …[^48]
+<sup>3</sup> und <sup>4</sup> …[^50]
 
 ###### Art. 22a Verwaltungsrat, Geschäftsführung und interne Revision
 
@@ -292,13 +292,13 @@ Der Betreiber verfügt über angemessene Regeln und Verfahren zur Unternehmensf�
 
 <sup>4</sup> Die interne Revision ist von der Geschäftsführung unabhängig und erstattet dem Verwaltungsrat oder einem seiner Ausschüsse Bericht. Sie verfügt über ausreichend Ressourcen und hat ein unbeschränktes Prüfrecht sowie ein uneingeschränktes Recht, auf sämtliche Unterlagen sowie Datenträger und Informationsverarbeitungssysteme zuzugreifen.
 
-<sup>5</sup> …[^49]
+<sup>5</sup> …[^51]
 
 ###### Art. 22b Dokumentation und Aufbewahrung
 
 <sup>1</sup> Der Betreiber zeichnet die wesentlichen erbrachten Dienstleistungen und ausgeübten Tätigkeiten auf und bewahrt sämtliche Aufzeichnungen für einen Zeitraum von zehn Jahren auf.
 
-<sup>2</sup> und <sup>3</sup> …[^50]
+<sup>2</sup> und <sup>3</sup> …[^52]
 
 ###### Art. 23 Vertragliche Grundlagen
 
@@ -326,9 +326,9 @@ Der Betreiber veröffentlicht regelmässig in Grundzügen alle wesentlichen die 
 - c. die Rechte und Pflichten der Teilnehmer;
 - d. die Voraussetzungen für die Teilnahme und die Kriterien zur Suspendierung und zum Ausschluss eines Teilnehmers;
 - e. die Regeln und Verfahren beim Ausfall eines Teilnehmers;
-- f.[^51] …
+- f.[^53] …
 - g. die aggregierten Transaktionsvolumina und -beträge;
-- h.[^52] …
+- h.[^54] …
 - i. die Preise und Gebühren für die von der Finanzmarktinfrastruktur erbrachten Dienstleistungen, einschliesslich der Bedingungen für die Gewährung von Rabatten.
 
 <sup>2</sup> Er veröffentlicht Informationen gemäss den Vorgaben der relevanten internationalen Gremien.
@@ -362,7 +362,7 @@ Die Regeln und Verfahren legen insbesondere fest:
 
 <sup>3</sup> Der Betreiber überprüft und testet diese Regeln und Verfahren mindestens jährlich.
 
-###### Art. 24b[^53]
+###### Art. 24b[^55]
 
 ###### Art. 25 Zahlungsmittel
 
@@ -377,15 +377,15 @@ Die Regeln und Verfahren legen insbesondere fest:
 Die Regeln der Finanzmarktinfrastruktur legen den Zeitpunkt fest, ab welchem:
 
 - a. eine Weisung eines Teilnehmers für eine Zahlung nicht mehr abgeändert <br> oder widerrufen werden kann;
-- b. eine Zahlung abgewickelt ist.[^54]
+- b. eine Zahlung abgewickelt ist.[^56]
 
 <sup>2</sup> Die Finanzmarktinfrastruktur wickelt Zahlungen und Effektenüberträge in Echtzeit ab, längstens aber bis zum Ende des Valutatages.
 
-###### Art. 25b[^55] Abwicklung wechselseitiger Verpflichtungen
+###### Art. 25b[^57] Abwicklung wechselseitiger Verpflichtungen
 
 Der Betreiber einer Finanzmarktinfrastruktur ermöglicht den Teilnehmern, ihre Erfüllungsrisiken zu vermeiden, indem er sicherstellt, dass bei wechselseitigen Verpflichtungen die Abwicklung der einen Verpflichtung nur dann erfolgt, wenn auch die Abwicklung der anderen Verpflichtung sichergestellt ist.
 
-###### Art. 25c[^56] Zentralverwahrer
+###### Art. 25c[^58] Zentralverwahrer
 
 <sup>1</sup> Ein Zentralverwahrer verfügt über Regeln, Verfahren und Kontrollen, die geeignet sind, die Risiken aus der Verwahrung und Übertragung von Effekten zu minimieren.
 
@@ -404,7 +404,7 @@ Der Betreiber identifiziert die Szenarien, welche die Geschäftsfortführung gef
 
 ###### Art. 27 Grundsätze des Risikomanagements
 
-<sup>1</sup> Der Betreiber verfügt über ein Konzept zur integrierten Identifizierung, Messung, Steuerung und Überwachung der wesentlichen Risiken, insbesondere rechtlicher Risiken, der Kredit- und Liquiditätsrisiken, Geschäftsrisiken sowie operationeller Risiken.[^57]
+<sup>1</sup> Der Betreiber verfügt über ein Konzept zur integrierten Identifizierung, Messung, Steuerung und Überwachung der wesentlichen Risiken, insbesondere rechtlicher Risiken, der Kredit- und Liquiditätsrisiken, Geschäftsrisiken sowie operationeller Risiken.[^59]
 
 <sup>2</sup> Er berücksichtigt bei der Ausgestaltung der Verfahren und Instrumente zur Steuerung der Kredit- und Liquiditätsrisiken deren Auswirkungen auf die Teilnehmer und das Finanzsystem. Insbesondere zielt er darauf ab, prozyklische Effekte zu vermeiden.
 
@@ -422,7 +422,7 @@ Der Betreiber identifiziert die Szenarien, welche die Geschäftsfortführung gef
 
 <sup>2</sup> Er bewertet die Sicherheiten vorsichtig. Er wendet auch für extreme, aber plausible Marktbedingungen angemessene Sicherheitsabschläge an und validiert diese regelmässig.
 
-<sup>3</sup> Er vermeidet Klumpenrisiken bei den Sicherheiten. Zur Diversifizierung der Sicherheiten legt er Konzentrationslimiten fest und überwacht deren Einhaltung. Er stellt zudem sicher, dass kein Teilnehmer Sicherheiten liefert, welche bei seinem Ausfall stark an Wert verlieren.[^58]
+<sup>3</sup> Er vermeidet Klumpenrisiken bei den Sicherheiten. Zur Diversifizierung der Sicherheiten legt er Konzentrationslimiten fest und überwacht deren Einhaltung. Er stellt zudem sicher, dass kein Teilnehmer Sicherheiten liefert, welche bei seinem Ausfall stark an Wert verlieren.[^60]
 
 <sup>4</sup>
 
@@ -451,9 +451,9 @@ Um beim Ausfall eines Teilnehmers die allfälligen Verluste zu decken, greift ei
 
 ###### Art. 28c Berechnung der Einschusszahlungen einer zentralen Gegenpartei
 
-<sup>1</sup> Die Ersteinschusszahlungen eines Teilnehmers decken die potenziellen Kreditrisiken, die sich bei dessen Ausfall für eine zentrale Gegenpartei aufgrund der erwarteten Marktpreisveränderungen über einen angemessenen Zeithorizont ergeben, mit einem Konfidenzniveau von mindestens 99 Prozent. Für ausserbörslich gehandelte Derivate beträgt das Konfidenzniveau mindestens 99,5 Prozent, es sei denn die ausserbörslich gehandelten Derivate weisen dieselben Risikomerkmale wie börsengehandelte Derivate auf.[^59]
+<sup>1</sup> Die Ersteinschusszahlungen eines Teilnehmers decken die potenziellen Kreditrisiken, die sich bei dessen Ausfall für eine zentrale Gegenpartei aufgrund der erwarteten Marktpreisveränderungen über einen angemessenen Zeithorizont ergeben, mit einem Konfidenzniveau von mindestens 99 Prozent. Für ausserbörslich gehandelte Derivate beträgt das Konfidenzniveau mindestens 99,5 Prozent, es sei denn die ausserbörslich gehandelten Derivate weisen dieselben Risikomerkmale wie börsengehandelte Derivate auf.[^61]
 
-<sup>2</sup> Der angemessene Zeithorizont gemäss Absatz 1 entspricht der Dauer von der letzten Nachschusszahlung bis zur erwarteten Liquidierung oder Absicherung der Forderungen und Verpflichtungen bei einem Teilnehmerausfall. Er beträgt mindestens zwei Arbeitstage. Für ausserbörslich gehandelte Derivate beträgt der Zeithorizont mindestens fünf Arbeitstage, es sei denn die ausserbörslich gehandelten Derivate weisen dieselben Risikomerkmale wie börsengehandelte Derivate auf.[^60]
+<sup>2</sup> Der angemessene Zeithorizont gemäss Absatz 1 entspricht der Dauer von der letzten Nachschusszahlung bis zur erwarteten Liquidierung oder Absicherung der Forderungen und Verpflichtungen bei einem Teilnehmerausfall. Er beträgt mindestens zwei Arbeitstage. Für ausserbörslich gehandelte Derivate beträgt der Zeithorizont mindestens fünf Arbeitstage, es sei denn die ausserbörslich gehandelten Derivate weisen dieselben Risikomerkmale wie börsengehandelte Derivate auf.[^62]
 
 <sup>3</sup> Eine zentrale Gegenpartei verwendet für die Berechnung der Ersteinschusszahlungen die Marktpreisveränderungen der den Forderungen und Verpflichtungen zugrunde liegenden Finanzinstrumente über mindestens die letzten zwölf Monate. Sie kann andere und zusätzliche Zeitperioden wählen, falls daraus höhere Ersteinschusszahlungen resultieren.
 
@@ -489,9 +489,9 @@ Bei der Auswahl der Stressszenarien berücksichtigt der Betreiber insbesondere d
 - b. für eine zentrale Gegenpartei zusätzlich den Ausfall der zwei Teilnehmer oder der zwei Teilnehmergruppen, der für die zentrale Gegenpartei die grösste aggregierte Zahlungsverpflichtung auslösen würde;
 - c. den Ausfall des jeweils grössten Liquiditätsgebers in den fünf Währungen, in denen die Finanzmarktinfrastruktur die grössten Zahlungsverpflichtungen aufweist.
 
-<sup>4</sup> Als Liquidität in einer Währung nach Absatz 2 gelten Barguthaben, Kreditlinien und Sicherheiten nach den Artikeln 50 Absatz 1 und 58 Absatz 1 der Finanzmarktinfrastrukturverordnung vom 25. November 2015[^61] (FinfraV).[^62]
+<sup>4</sup> Als Liquidität in einer Währung nach Absatz 2 gelten Barguthaben, Kreditlinien und Sicherheiten nach den Artikeln 50 Absatz 1 und 58 Absatz 1 der Finanzmarktinfrastrukturverordnung vom 25. November 2015[^63] (FinfraV).[^64]
 
-<sup>5</sup> Der Betreiber diversifiziert seine Liquiditätsgeber und vermeidet Klumpenrisiken bei Sicherheiten und Vermögenswerten gemäss den Artikeln 50 Absatz 1 Buchstaben d und e sowie 58 Absatz 1 Buchstaben d und e FinfraV.[^63]
+<sup>5</sup> Der Betreiber diversifiziert seine Liquiditätsgeber und vermeidet Klumpenrisiken bei Sicherheiten und Vermögenswerten gemäss den Artikeln 50 Absatz 1 Buchstaben d und e sowie 58 Absatz 1 Buchstaben d und e FinfraV.[^65]
 
 <sup>6</sup>
 
@@ -514,7 +514,7 @@ Der Betreiber:
 
 <sup>2</sup> Um Verluste aus allgemeinen Geschäftsrisiken zu decken, hält der Betreiber Eigenmittel und Nettoliquidität. Diese reichen aus, um den Plan gemäss Artikel 26 umzusetzen, wobei mindestens die laufenden Betriebsausgaben während sechs Monaten zu decken sind.
 
-<sup>3</sup> Sicherheiten und andere zugeordnete Finanzmittel, welche verwendet werden, um Verluste aus Teilnehmerausfällen oder aus anderweitigen Kredit- und Liquiditätsrisiken gemäss den Artikeln 28 und 29 zu decken, sind für die Erfüllung der Anforderung nach Absatz 2 nicht anrechenbar.[^64]
+<sup>3</sup> Sicherheiten und andere zugeordnete Finanzmittel, welche verwendet werden, um Verluste aus Teilnehmerausfällen oder aus anderweitigen Kredit- und Liquiditätsrisiken gemäss den Artikeln 28 und 29 zu decken, sind für die Erfüllung der Anforderung nach Absatz 2 nicht anrechenbar.[^66]
 
 <sup>4</sup> Der Betreiber verfügt über einen Plan, um zusätzliche Eigenmittel zu beschaffen, falls diese der Anforderung nach Absatz 2 nicht mehr genügen.
 
@@ -541,7 +541,7 @@ Der Betreiber trifft organisatorische und technische Massnahmen, um die Informat
 - g. die richtige und vollständige Bearbeitung der Geschäfte sicherzustellen;
 - h. Geschäfte auf allen wesentlichen Bearbeitungsstufen, insbesondere bei der Eingabe in das Informationsverarbeitungssystem und bei der Ausgabe aus diesem, aufzuzeichnen und zu prüfen;
 - i. Eingriffe in das Informationsverarbeitungssystem wie Softwareänderungen oder Änderungen der Parameter aufzuzeichnen und zu überwachen;
-- j.[^65] Fehler in der Verarbeitung und Störungen des Informationsverarbeitungssystems zeitnah und standardisiert aufzuzeichnen, auszuwerten, zu beheben und eine Wiederholung zu vermeiden.
+- j.[^67] Fehler in der Verarbeitung und Störungen des Informationsverarbeitungssystems zeitnah und standardisiert aufzuzeichnen, auszuwerten, zu beheben und eine Wiederholung zu vermeiden.
 
 <sup>4</sup> Er überprüft regelmässig die Angemessenheit und die Einhaltung der Informationssicherheitsziele gemäss Absatz 2.
 
@@ -565,7 +565,7 @@ Der Betreiber trifft organisatorische und technische Massnahmen, um die Informat
 
 <sup>3</sup> Die Rechenzentren sowie die Vorkehrungen für deren Betrieb sind geeignet, um die Informationssicherheitsziele und Wiederherstellungsziele nach den Artikeln 32*a*und 32*b*einzuhalten. Fällt ein Rechenzentrum aus, so muss der Betreiber insbesondere die systemisch bedeutsamen Geschäftsprozesse innerhalb von zwei Stunden in einem anderen Rechenzentrum weiterführen können, ohne Verlust von gegenüber den Teilnehmern bestätigten Verarbeitungsschritten.
 
-###### Art. 32d[^66] Auslagerung
+###### Art. 32d[^68] Auslagerung
 
 <sup>1</sup> Lagert der Betreiber wesentliche Dienstleistungen aus, so wählt er die Dienstleistungserbringer sorgfältig aus und instruiert diese.
 
@@ -596,17 +596,17 @@ Geht ein Zentralverwahrer eine Verbindung mit einem anderen Zentralverwahrer ein
 - b. erlaubt der Zentralverwahrer die Weiterverwendung der vom anderen Zentralverwahrer provisorisch erhaltenen Effekten erst, wenn der ursprüngliche Übertrag nicht mehr abgeändert oder widerrufen werden kann;
 - c. identifiziert, misst, steuert und überwacht der Zentralverwahrer bei indirekten Verbindungen die Risiken, die sich aufgrund zwischengeschalteter Finanzinstitute ergeben;
 - d. gleicht der Zentralverwahrer täglich die bei ihm zwischenverwahrten Bestände mit denjenigen ab, die er bei anderen Zentralverwahrern und Depotstellen hält;
-- e. ermöglicht der Zentralverwahrer die Abwicklung von Geschäften zwischen Teilnehmern der miteinander verbundenen Zentralverwahrer durch «Lieferung gegen Zahlung», sofern dies praktikabel ist.[^67]
+- e. ermöglicht der Zentralverwahrer die Abwicklung von Geschäften zwischen Teilnehmern der miteinander verbundenen Zentralverwahrer durch «Lieferung gegen Zahlung», sofern dies praktikabel ist.[^69]
 
 <sup>3</sup> Geht eine zentrale Gegenpartei eine Verbindung mit einer anderen zentralen Gegenpartei ein, so deckt sie die daraus entstehenden laufenden und potenziellen Kreditrisiken mit einem hohen Konfidenzniveau durch den Einzug von Sicherheiten gemäss Artikel 28*a* von der anderen zentralen Gegenpartei.
 
-## 3. Abschnitt: Beurteilung der Einhaltung der besonderen Anforderungen[^68]
+## 3. Abschnitt: Beurteilung der Einhaltung der besonderen Anforderungen[^70]
 
-###### Art. 35[^69] Auskunftspflicht
+###### Art. 35[^71] Auskunftspflicht
 
 Der Betreiber hat der Nationalbank oder von ihr bestimmten Dritten alle Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen, die diese für die Beurteilung der Einhaltung der besonderen Anforderungen nach diesem Kapitel benötigt.
 
-###### Art. 36[^70] Berichterstattungs- und Informationspflicht
+###### Art. 36[^72] Berichterstattungs- und Informationspflicht
 
 <sup>1</sup>
 
@@ -625,7 +625,7 @@ Der Betreiber reicht der Nationalbank folgende Unterlagen und Informationen ein:
 - k. die Geschäftsauswirkungsanalyse, die Geschäftskontinuitätsstrategie und die Geschäftskontinuitätspläne gemäss Artikel 32*b* Absätze 2–4;
 - l. die Ergebnisse der Tests der Geschäftskontinuitätspläne gemäss Artikel 32*b* Absatz 5;
 - m. bei einem Ausfall eines Teilnehmers einen Bericht über den Verlauf des Ausschlussverfahrens;
-- n.[^71] einen Bericht über die Einhaltung der besonderen Anforderungen nach diesem Kapitel.
+- n.[^73] einen Bericht über die Einhaltung der besonderen Anforderungen nach diesem Kapitel.
 
 <sup>2</sup>
 
@@ -645,44 +645,44 @@ Der Betreiber informiert die Nationalbank frühzeitig über geplante wesentliche
 Der Betreiber informiert die Nationalbank umgehend über:
 
 - a. wesentliche Rechtsstreitigkeiten;
-- b.[^72] Ereignisse, welche die Erreichung der Informationssicherheitsziele gemäss Artikel 32*a*und der Geschäftskontinuitätsziele gemäss Artikel 32*b*wesentlich beeinträchtigen;
+- b.[^74] Ereignisse, welche die Erreichung der Informationssicherheitsziele gemäss Artikel 32*a*und der Geschäftskontinuitätsziele gemäss Artikel 32*b*wesentlich beeinträchtigen;
 - c. die Nichteinhaltung der Anforderungen an das Management der Kredit- und Liquiditätsrisiken gemäss den Artikeln 28, 28*b*, 28*c*, 28*d* und 29.
 
 <sup>4</sup> Der Betreiber informiert die Nationalbank, die FINMA sowie weitere zuständige Aufsichtsbehörden umgehend über die Suspendierung oder den Ausschluss eines Teilnehmers.
 
 <sup>5</sup> Die Nationalbank legt in Absprache mit dem Betreiber die Frequenzen, die Termine und die Formate für die Einreichung der Unterlagen und die Erstattung der Meldungen gemäss den Absätzen 1–4 fest.
 
-###### Art. 37[^73] Prüfungen vor Ort
+###### Art. 37[^75] Prüfungen vor Ort
 
-<sup>1</sup> Für die Beurteilung der Einhaltung der besonderen Anforderungen nach diesem Kapitel kann die Nationalbank vor Ort Prüfungen bei der Finanzmarktinfrastruktur durchführen oder einen Dritten damit beauftragen.[^74]
+<sup>1</sup> Für die Beurteilung der Einhaltung der besonderen Anforderungen nach diesem Kapitel kann die Nationalbank vor Ort Prüfungen bei der Finanzmarktinfrastruktur durchführen oder einen Dritten damit beauftragen.[^76]
 
 <sup>2</sup> Der Betreiber lässt die Zweckmässigkeit und Wirksamkeit des Risikomanagements regelmässig durch eine befähigte interne oder externe Stelle überprüfen. Die Nationalbank kann Vorgaben bezüglich des Prüfumfangs und der Prüftiefe machen.
 
 <sup>3</sup> Der Betreiber lässt die Zweckmässigkeit und Wirksamkeit der angewandten Verfahren und Instrumente für das Management der operationellen Risiken jährlich durch eine befähigte externe Stelle überprüfen. Die Nationalbank legt in Absprache mit dem Betreiber den Prüfumfang und die Prüftiefe fest.
 
-###### Art. 38[^75] Verfahren bei Nichteinhalten von besonderen Anforderungen
+###### Art. 38[^77] Verfahren bei Nichteinhalten von besonderen Anforderungen
 
 <sup>1</sup> Genügt eine Finanzmarktinfrastruktur den besonderen Anforderungen dieses Kapitels nicht, so richtet die Nationalbank eine Empfehlung an den Betreiber.
 
 <sup>2</sup> Sie erlässt eine Verfügung, wenn der Betreiber eine entsprechende Empfehlung nach Absatz 1 nicht befolgt.
 
-<sup>3</sup> Sie gibt dem Betreiber jeweils Gelegenheit zur Stellungnahme, bevor sie eine Empfehlung nach Absatz 1 an den Betreiber richtet oder eine Verfügung nach Absatz 2 erlässt. Untersteht die Finanzmarktinfrastruktur der Bewilligungspflicht und der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG[^76], so hört sie vorgängig die FINMA an.
+<sup>3</sup> Sie gibt dem Betreiber jeweils Gelegenheit zur Stellungnahme, bevor sie eine Empfehlung nach Absatz 1 an den Betreiber richtet oder eine Verfügung nach Absatz 2 erlässt. Untersteht die Finanzmarktinfrastruktur der Bewilligungspflicht und der Aufsicht durch die FINMA im Sinne von Artikel 4 FinfraG[^78], so hört sie vorgängig die FINMA an.
 
-###### Art. 39[^77]
+###### Art. 39[^79]
 
 # 5. Kapitel: Kontrolle
 
-###### Art. 40[^78]
+###### Art. 40[^80]
 
 <sup>1</sup> Die Prüfgesellschaften prüfen die Einhaltung der statistischen Meldepflichten und der Mindestreservepflicht und erstatten der Nationalbank darüber gesondert Bericht.
 
-<sup>2</sup> Die Prüfung erfolgt in der Regel gleichzeitig mit der Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^79]. Doppelspurigkeiten bei der Prüfung sind soweit möglich zu vermeiden. Der Bericht ist der Nationalbank jedoch spätestens 6 Monate nach Abschluss des Geschäftsjahres einzureichen.
+<sup>2</sup> Die Prüfung erfolgt in der Regel gleichzeitig mit der Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^81]. Doppelspurigkeiten bei der Prüfung sind soweit möglich zu vermeiden. Der Bericht ist der Nationalbank jedoch spätestens 6 Monate nach Abschluss des Geschäftsjahres einzureichen.
 
 # 6. Kapitel: Schlussbestimmungen
 
-###### Art. 41[^80] Übergangsbestimmungen
+###### Art. 41[^82] Übergangsbestimmungen
 
-<sup>1</sup> Die besonderen Anforderungen gemäss den Artikeln 21*a*-34 und die Pflichten gemäss Artikel 36 finden für Finanzmarktinfrastrukturen, die der Bewilligungspflicht und der Aufsicht durch die FINMA unterstehen, erstmals Anwendung mit Eintreten der Rechtskraft der Bewilligungsverfügung nach Artikel 25 FinfraG[^81]. Bis zu diesem Zeitpunkt gelten die diesbezüglichen Anforderungen und Pflichten nach bisherigem Recht.
+<sup>1</sup> Die besonderen Anforderungen gemäss den Artikeln 21*a*-34 und die Pflichten gemäss Artikel 36 finden für Finanzmarktinfrastrukturen, die der Bewilligungspflicht und der Aufsicht durch die FINMA unterstehen, erstmals Anwendung mit Eintreten der Rechtskraft der Bewilligungsverfügung nach Artikel 25 FinfraG[^83]. Bis zu diesem Zeitpunkt gelten die diesbezüglichen Anforderungen und Pflichten nach bisherigem Recht.
 
 <sup>2</sup> Für Finanzmarktinfrastrukturen, welche nicht der Bewilligungspflicht und der Aufsicht durch die FINMA unterstehen, finden die besonderen Anforderungen gemäss den Artikeln 22–34 und die Pflichten gemäss Artikel 36 mit dem Inkrafttreten der Änderung vom 26. November 2015 Anwendung.
 
@@ -698,7 +698,7 @@ Anhang
 
 | Bezeichnung der Erhebung: | Ausführliche Monatsbilanz |
 |---|---|
-| Erhebungsgegenstand: | Bilanzpositionen und Treuhandgeschäfte auf Grundlage der Vorschriften des Bundesrates[^82] und der FINMA über die Rechnungslegung der Banken[^83]; Untergliederung nach Restlaufzeiten, nach Währungen (Schweizer Franken, US-Dollar, Euro, Yen), nach Sitz oder Wohnsitz der Kunden im Inland oder im Ausland und nach Wirtschaftssektoren; Erfassung der bilanzierten monetären Forderungen und Verpflichtungen aus Repogeschäften sowie aus Barhinterlagen zur Sicherung von Leih- und übrigen Geschäften; Kredite, die in Kooperation mit Banken im Ausland vergeben werden, wobei die Kredite von den Banken im Ausland bilanziert werden |
+| Erhebungsgegenstand: | Bilanzpositionen und Treuhandgeschäfte auf Grundlage der Vorschriften des Bundesrates[^84] und der FINMA über die Rechnungslegung der Banken[^85]; Untergliederung nach Restlaufzeiten, nach Währungen (Schweizer Franken, US-Dollar, Euro, Yen), nach Sitz oder Wohnsitz der Kunden im Inland oder im Ausland und nach Wirtschaftssektoren; Erfassung der bilanzierten monetären Forderungen und Verpflichtungen aus Repogeschäften sowie aus Barhinterlagen zur Sicherung von Leih- und übrigen Geschäften; Kredite, die in Kooperation mit Banken im Ausland vergeben werden, wobei die Kredite von den Banken im Ausland bilanziert werden |
 | Art der Erhebung: | Teilerhebung |
 | Auskunftspflichtige Institute: | Banken, deren Total aus Bilanzsumme und Treuhandgeschäften 500 Millionen Franken übersteigt<br><br>Gliederung nach Wirtschaftssektoren: Banken, deren Inlandaktiven 1,5 Milliarden Franken übersteigen |
 | Erhebungsstufe: | Geschäftsstelle; Unternehmung |
@@ -718,7 +718,7 @@ Anhang
 
 | Bezeichnung der Erhebung: | Ausführliche Jahresendstatistik |
 |---|---|
-| Erhebungsgegenstand: | Bilanzpositionen und Ausserbilanzgeschäfte auf Grundlage der Vorschriften des Bundesrates[^84] und der FINMA über die Rechnungslegung der Banken[^85]; Untergliederung nach Restlaufzeiten, nach Währungen (Schweizer Franken, US-Dollar, Euro, Yen), nach Sitz oder Wohnsitz der Kunden im Inland oder im Ausland; Erfolgsrechnung und ergänzende Angaben; länderweise Gliederung der Aktiven und Passiven und der Treuhandgeschäfte; Erfassung der bilanzierten monetären Forderungen und Verpflichtungen aus Repogeschäften sowie aus Barhinterlagen zur Sicherung von Leih- und übrigen Geschäften |
+| Erhebungsgegenstand: | Bilanzpositionen und Ausserbilanzgeschäfte auf Grundlage der Vorschriften des Bundesrates[^86] und der FINMA über die Rechnungslegung der Banken[^87]; Untergliederung nach Restlaufzeiten, nach Währungen (Schweizer Franken, US-Dollar, Euro, Yen), nach Sitz oder Wohnsitz der Kunden im Inland oder im Ausland; Erfolgsrechnung und ergänzende Angaben; länderweise Gliederung der Aktiven und Passiven und der Treuhandgeschäfte; Erfassung der bilanzierten monetären Forderungen und Verpflichtungen aus Repogeschäften sowie aus Barhinterlagen zur Sicherung von Leih- und übrigen Geschäften |
 | Art der Erhebung: | Vollerhebung Teilerhebung für die länderweise Gliederung |
 | Auskunftspflichtige Institute: | Alle Banken Länderweise Gliederung: Banken, welche die Eurodevisenstatistik einreichen müssen |
 | Erhebungsstufe: | Unternehmung; Geschäftsstelle und Konzern für einzelne Teilbereiche |
@@ -806,7 +806,7 @@ Anhang
 | Einreichefrist nach Stichtag: | Monatliche Meldung: 25 Tage Jährliche Meldung: 3 Monate |
 | Besondere Bestimmungen: | – |
 
-| <br>Bezeichnung der Erhebung: | **Wertpapierumsätze** |
+| <br><br>Bezeichnung der Erhebung: | **Wertpapierumsätze** |
 |---|---|
 | Erhebungsgegenstand: | Umsätze in offenen Kundendepots aus Kauf- und Verkaufsgeschäften; Gliederung der Depotinhaber nach Sitz oder Wohnsitz im Inland oder im Ausland; Gliederung der Umsätze nach Wertpapierkategorien (insbesondere Geldmarktpapiere, Kassenobligationen, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte), nach Herkunft <br>der Emittenten (Inland oder Ausland) und nach Währungen |
 | Art der Erhebung: | Teilerhebung |
@@ -820,7 +820,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Vermögensbestand und Vermögensveränderung der kollektiven Kapitalanlagen; Wert der von den kollektiven Kapitalanlagen herausgegebenen und zurückgenommenen Anteilsscheine; Gliederung der Vermögenswerte nach Inland und Ausland, nach Währungen und nach Anlagekategorien (Geldmarktinstrumente, Forderungen aus Pensionsgeschäften, Obligationen, Aktien und andere Beteiligungspapiere, Anteile an anderen Kollektivanlagen, strukturierte Produkte, Grundstücke und Immobilien, übrige Wertpapiere); Gliederung der Verbindlichkeiten nach Inland und Ausland; Gliederung der kollektiven Kapitalanlagen nach Rechtsform und gesetzlichen Arten offener kollektiver Kapitalanlagen; Erfolgsrechnung |
 | Art der Erhebung: | Vollerhebung |
-| Auskunftspflichtige Institute: | Fondsleitungen schweizerischer Fonds und schweizerische Gesellschaften für kollektive Kapitalanlagen gemäss Artikel 13 Absatz 2 des Kollektivanlagengesetzes vom 23. Juni 2006[^86] |
+| Auskunftspflichtige Institute: | Fondsleitungen schweizerischer Fonds und schweizerische Gesellschaften für kollektive Kapitalanlagen gemäss Artikel 13 Absatz 2 des Kollektivanlagengesetzes vom 23. Juni 2006[^88] |
 | Erhebungsstufe: | – |
 | Periodizität: | Quartalsweise |
 | Einreichefrist nach Stichtag: | 20 Tage |
@@ -846,7 +846,7 @@ Anhang
 | Einreichefrist nach Stichtag: | 2 Monate |
 | Besondere Bestimmungen: | – |
 
-| Bezeichnung der Erhebung: | **Länderweise Gliederung der Wertpapierbestände (IMF Coordinated Portfolio Investment Survey)** |
+| <br>Bezeichnung der Erhebung: | **Länderweise Gliederung der Wertpapierbestände (IMF Coordinated Portfolio Investment Survey)** |
 |---|---|
 | Erhebungsgegenstand: | Erfassung der Wertpapierbestände ausländischer Emittenten in offenen Depots inländischer Kunden; Gliederung nach Wertpapierkategorien (Geldmarktpapiere, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte und übrige Wertschriften) und nach Herkunftsland der Emittenten |
 | Art der Erhebung: | Teilerhebung |
@@ -888,7 +888,7 @@ Anhang
 
 | Bezeichnung der Erhebung: | Erhebungen der Leistungsbilanz |
 |---|---|
-| Erhebungsgegenstand: | Grenzüberschreitender Handel mit Waren (ohne Aussenhandel gemäss Erhebung des Bundesamts für Zoll und Grenzsicherheit[^87]) und Dienstleistungen, Transithandel, Handel im Zusammenhang mit Lohnveredelung und Produktion im Ausland, grenzüberschreitende Arbeits- und Vermögenseinkommen sowie Übertragungen gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^88] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Gliederung nach Ländern, Art der Transaktionen sowie nach Wirtschaftssektoren |
+| Erhebungsgegenstand: | Grenzüberschreitender Handel mit Waren (ohne Aussenhandel gemäss Erhebung des Bundesamts für Zoll und Grenzsicherheit[^89]) und Dienstleistungen, Transithandel, Handel im Zusammenhang mit Lohnveredelung und Produktion im Ausland, grenzüberschreitende Arbeits- und Vermögenseinkommen sowie Übertragungen gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^90] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Gliederung nach Ländern, Art der Transaktionen sowie nach Wirtschaftssektoren |
 | Art der Erhebung: | Teilerhebungen |
 | Auskunftspflichtige Institute: | Juristische Personen und Gesellschaften, wenn der Transaktionswert 100 000 Franken je Erhebungsgegenstand überschreitet |
 | Erhebungsstufe: | – |
@@ -898,7 +898,7 @@ Anhang
 
 | Bezeichnung der Erhebung: | Erhebungen der Kapitalverflechtungen <br>mit dem Ausland |
 |---|---|
-| Erhebungsgegenstand: | Grenzüberschreitende Kapitalflüsse (Transaktionen), Kapitalbestände (Auslandaktiven und -passiven) und Kapitalerträge gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^89] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Die Erhebung umfasst sowohl konzerninterne Beziehungen (Direktinvestitionen) als auch die Beziehungen zu Dritten Die Direktinvestoren melden auch operative Angaben über Mehrheitsbeteiligungen im Ausland (Personalbestand, Umsatz, Anzahl Unternehmen), die Direktinvestitionsunternehmen zusätzlich den Personalbestand im Inland. Gliederung nach Ländern, Kapitalarten, Währungen sowie nach Wirtschaftssektoren |
+| Erhebungsgegenstand: | Grenzüberschreitende Kapitalflüsse (Transaktionen), Kapitalbestände (Auslandaktiven und -passiven) und Kapitalerträge gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^91] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Die Erhebung umfasst sowohl konzerninterne Beziehungen (Direktinvestitionen) als auch die Beziehungen zu Dritten Die Direktinvestoren melden auch operative Angaben über Mehrheitsbeteiligungen im Ausland (Personalbestand, Umsatz, Anzahl Unternehmen), die Direktinvestitionsunternehmen zusätzlich den Personalbestand im Inland. Gliederung nach Ländern, Kapitalarten, Währungen sowie nach Wirtschaftssektoren |
 | Art der Erhebung: | Teilerhebungen |
 | Auskunftspflichtige Institute: | Juristische Personen und Gesellschaften, wenn der Transaktionswert 1 Million Franken je Erhebungsgegenstand überschreitet bzw. wenn die Auslandaktiven oder -passiven zum Erhebungszeitpunkt 10 Millionen Franken je Erhebungsgegenstand übersteigen |
 | Erhebungsstufe: | – |
@@ -979,59 +979,61 @@ Anhang
 [^31]: SR 235.11. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Sept. 2023 angepasst.
 [^32]: SR 152.1
 [^33]: Fassung gemäss Ziff. I der V der SNB vom 7. Mai 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3023).
-[^34]: Aufgehoben durch Ziff. I der V der SNB vom 31. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3909).
+[^34]: Fassung gemäss Ziff. I der V der SNB vom 11. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 232).
 [^35]: Aufgehoben durch Ziff. I der V der SNB vom 31. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3909).
-[^36]: Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 (SR 952.024.1) sowie FINMA-Rundschreiben 2020/1 vom 31. Oktober 2019 betreffend Rechnungslegung ‒ Banken.
-[^37]: Eingefügt durch Ziff. I der V der SNB vom 2. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4627).
+[^36]: Aufgehoben durch Ziff. I der V der SNB vom 31. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3909).
+[^37]: Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 (SR 952.024.1) sowie FINMA-Rundschreiben 2020/1 vom 31. Oktober 2019 betreffend Rechnungslegung ‒ Banken.
 [^38]: Eingefügt durch Ziff. I der V der SNB vom 2. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4627).
-[^39]: Fassung gemäss Ziff. I der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6373).
-[^40]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^41]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^42]: SR 958.1
-[^43]: SR 958.1
-[^44]: Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1987).
-[^45]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^46]: Eingefügt durch Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^47]: SR 958.1
-[^48]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
-[^49]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
+[^39]: Eingefügt durch Ziff. I der V der SNB vom 2. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4627).
+[^40]: Fassung gemäss Ziff. I der V der SNB vom 11. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 232).
+[^41]: Fassung gemäss Ziff. I der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6373).
+[^42]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^43]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^44]: SR 958.1
+[^45]: SR 958.1
+[^46]: Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1987).
+[^47]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^48]: Eingefügt durch Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^49]: SR 958.1
 [^50]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
 [^51]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
 [^52]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
 [^53]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
-[^54]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^55]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^54]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
+[^55]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
 [^56]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^57]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^58]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^59]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^60]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^61]: SR 958.11
+[^61]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^62]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^63]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^63]: SR 958.11
 [^64]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^65]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^66]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^67]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^68]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^69]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^70]: Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1987).
+[^70]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^71]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^72]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^73]: Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1987).
+[^72]: Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1987).
+[^73]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^74]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^75]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^76]: SR 958.1
-[^77]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
-[^78]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^79]: SR 956.1
+[^75]: Fassung gemäss Ziff. I der V der SNB vom 10. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1987).
+[^76]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^77]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^78]: SR 958.1
+[^79]: Aufgehoben durch Ziff. I der V der SNB vom 26. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5307).
 [^80]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
-[^81]: SR 958.1
-[^82]: 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02)
-[^83]: Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 (SR 952.024.1) sowie FINMA-Rundschreiben 2020/1 vom 31. Oktober 2019 betreffend Rechnungslegung ‒ Banken.
+[^81]: SR 956.1
+[^82]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
+[^83]: SR 958.1
 [^84]: 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02)
 [^85]: Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 (SR 952.024.1) sowie FINMA-Rundschreiben 2020/1 vom 31. Oktober 2019 betreffend Rechnungslegung ‒ Banken.
-[^86]: SR 951.31
-[^87]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^88]: SR 0.431.026.81
-[^89]: SR 0.431.026.81
+[^86]: 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02)
+[^87]: Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 (SR 952.024.1) sowie FINMA-Rundschreiben 2020/1 vom 31. Oktober 2019 betreffend Rechnungslegung ‒ Banken.
+[^88]: SR 951.31
+[^89]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^90]: SR 0.431.026.81
+[^91]: SR 0.431.026.81
