@@ -4,20 +4,22 @@ sr: "0.747.331.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505"
 title: "Convenzione internazionale del 10 ottobre 1957 concernente la limitazione della responsabilità dei proprietari delle navi di mare (con Protocollo di firma)"
 lang: "it"
-version: "2011-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20110713/it/xml/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20110713-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
 0.747.331.52
 
-Traduzione*[^1]*
+RU **1966** 1505; FF **1965** II 1
 
-Convenzione internazionale<br>concernente la limitazione della responsabilità<br>dei proprietari di navi di mare**[^2]**
+Traduzione
 
-Conclusa a Bruxelles il 10 ottobre 1957<br>Approvata dall’Assemblea federale il 1<sup>o</sup> dicembre 1965[^3]<br>Strumento di ratifica depositato dalla Svizzera il 21 gennaio 1966<br>Entrata in vigore per la Svizzera il 31 maggio 1968[^4]
+Convenzione internazionale<br>concernente la limitazione della responsabilità<br>dei proprietari di navi di mare[^1]
 
-(Stato 13 luglio 2011)
+Conclusa a Bruxelles il 10 ottobre 1957<br>Approvata dall’Assemblea federale il 1<sup>o</sup> dicembre 1965[^2]<br>Strumento di ratifica depositato dalla Svizzera il 21 gennaio 1966<br>Entrata in vigore per la Svizzera il 31 maggio 1968[^3]
+
+(Stato 1° luglio 2024)
 
 Le alte Parti contraenti:
 
@@ -37,14 +39,14 @@ Il proprietario d’una nave di mare può limitare la propria responsabilità al
 
 <sup>2.</sup> Nella presente convenzione, l’espressione «danni corporali» designa i crediti d’indennizzo in seguito a morte o lesioni corporali; l’espressione «danni materiali» designa tutti gli altri indennizzi che possono essere pretesi in virtù del numero 1.
 
-<sup>3.</sup> Il diritto d’un proprietario di navi di limitare le responsabilità nei casi di cui al numero 1 gli è riconosciuto anche se detta responsabilità deriva dalla proprietà, possessione, custodia o dal controllo della nave senza che vi sia la prova della <br>colpevolezza propria o delle persone per cui egli deve rispondere.
+<sup>3.</sup> Il diritto d’un proprietario di navi di limitare le responsabilità nei casi di cui al numero 1 gli è riconosciuto anche se detta responsabilità deriva dalla proprietà, possessione, custodia o dal controllo della nave senza che vi sia la prova della colpevolezza propria o delle persone per cui egli deve rispondere.
 
 <sup>4.</sup>
 
 Il presente articolo non si applica:
 
 - a. ai crediti per assistenza, salvataggio o contributi ad avarie in comune;
-- b. ai crediti del capitano, dei membri dell’equipaggio e di altre persone al <br> servizio dei proprietario della nave, che si trovano a bordo o che svolgono compiti inerenti alla navigazione della nave stessa, come anche ai crediti dei loro eredi o di altre persone aventi diritto alla successione, se, giusta la legge che disciplina il contratto di lavoro, il proprietario non ha il diritto di limitare la propria responsabilità rispetto a detti crediti oppure se, sempre in virtù della medesima legge, può limitarla ma per un importo superiore a quello stabilito nell’articolo 3.
+- b. ai crediti del capitano, dei membri dell’equipaggio e di altre persone al servizio dei proprietario della nave, che si trovano a bordo o che svolgono compiti inerenti alla navigazione della nave stessa, come anche ai crediti dei loro eredi o di altre persone aventi diritto alla successione, se, giusta la legge che disciplina il contratto di lavoro, il proprietario non ha il diritto di limitare la propria responsabilità rispetto a detti crediti oppure se, sempre in virtù della medesima legge, può limitarla ma per un importo superiore a quello stabilito nell’articolo 3.
 
 <sup>5.</sup> Se il proprietario d’una nave è autorizzato a far valere un credito verso un altro creditore per un danno risultante dal medesimo avvenimento, i rispettivi crediti sono compensati e le disposizioni della presente convenzione si applicano alla eventuale eccedenza.
 
@@ -62,7 +64,7 @@ Il presente articolo non si applica:
 
 <sup>4.</sup> Dopo che sia stato costituito il fondo, i creditori, a cui quest’ultimo è riservato, non possono più esercitare alcun diritto, per gli stessi crediti, su altri beni del proprietario, sempre che detto fondo sia disponibile in favore di essi creditori.
 
-###### Art. 3[^5]
+###### Art. 3[^4]
 
 <sup>1.</sup>
 
@@ -171,7 +173,7 @@ Scaduto che sia un periodo di 3 anni dall’entrata in vigore della convenzione 
 
 ###### Art. 16
 
-La presente convenzione sostituisce e abroga, per gli Stati che la ratificano o vi aderiscono, la convenzione internazionale per l’unificazione di alcune regole concernenti la limitazione della responsabilità dei proprietari di navi, firmata a Bruxelles il 25 agosto 1924[^6].
+La presente convenzione sostituisce e abroga, per gli Stati che la ratificano o vi aderiscono, la convenzione internazionale per l’unificazione di alcune regole concernenti la limitazione della responsabilità dei proprietari di navi, firmata a Bruxelles il 25 agosto 1924[^5].
 
 *In fede di che,* i plenipotenziari debitamente autorizzati, hanno firmato la presente convenzione.
 
@@ -185,103 +187,51 @@ Protocollo di Firma
 
 - a. di escludere l’applicazione dell’articolo 1, numero 1, lettera c;
 - b. di disciplinare mediante legge interna il sistema di limitazione della responsabilità applicabile alle navi di stazza inferiore alle 300 tonnellate;
-- e. di dare effetto alla presente convenzione sia conferendole forza di legge sia includendola, sotto forma adeguata, nella legislazione interna.
+- c. di dare effetto alla presente convenzione sia conferendole forza di legge sia includendola, sotto forma adeguata, nella legislazione interna.
 
 (Seguono le firme)
 
-# Campo d'applicazione il 13 luglio 2011[^7]
+Campo d’applicazione il 1° luglio 2024
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 18 agosto | 1964 A | 31 maggio | 1968 |
+| Bahamas | 21 agosto | 1964 A | 31 maggio | 1968 |
+| Barbados | 4 agosto | 1965 A | 31 maggio | 1968 |
 | Cina |  |  |  |  |
-| [tab]Macao<sup>a</sup> | 6 dicembre | 1999 | 20 dicembre | 1999 |
+| [tab]Macao <sup>a</sup> | 6 dicembre | 1999 | 20 dicembre | 1999 |
 | Congo (Kinshasa) | 17 luglio | 1967 A | 31 maggio | 1968 |
+| Dominica | 4 agosto | 1965 A | 31 maggio | 1968 |
 | Figi<sup>*</sup> | 22 agosto | 1972 S | 10 ottobre | 1970 |
 | Ghana<sup>*</sup> | 26 luglio | 1961 A | 31 maggio | 1968 |
+| Grenada | 4 agosto | 1965 A | 31 maggio | 1968 |
+| Guyana | 25 marzo | 1966 A | 31 maggio | 1968 |
 | India<sup>*</sup> | 1° giugno | 1971 | 1° dicembre | 1971 |
-| Iran<sup>*</sup> | 26 aprile | 1966 A | 31 maggio | 1968 |
+| Iran<sup>*</sup> | 26 aprile | 1966 | 31 maggio | 1968 |
 | Israele<sup>*</sup> | 30 novembre | 1967 | 31 maggio | 1968 |
+| Kiribati | 21 agosto | 1964 A | 31 maggio | 1968 |
 | Libano | 23 dicembre | 1994 A | 23 giugno | 1995 |
 | Madagascar | 13 luglio | 1965 A | 31 maggio | 1968 |
+| Maurizio | 21 agosto | 1964 A | 31 maggio | 1968 |
 | Monaco<sup>*</sup> | 24 gennaio | 1977 A | 24 luglio | 1977 |
 | Paesi Bassi |  |  |  |  |
 | [tab]Aruba | 16 giugno | 1986 | 16 dicembre | 1986 |
 | Papua Nuova Guinea<sup>*</sup> | 14 marzo | 1980 A | 14 settembre | 1980 |
 | Polonia | 1° dicembre | 1972 | 1° giugno | 1973 |
 | Portogallo<sup>*</sup> | 8 aprile | 1968 | 8 ottobre | 1968 |
+| Saint Vincent e Grenadine | 4 agosto | 1965 A | 31 maggio | 1968 |
 | Salomone, Isole<sup>*</sup> | 17 settembre | 1981 S | 7 luglio | 1978 |
+| Santa Lucia | 4 agosto | 1965 A | 31 maggio | 1968 |
+| Seicelle | 21 agosto | 1964 A | 31 maggio | 1968 |
 | Siria | 10 luglio | 1972 A | 10 gennaio | 1973 |
 | Svizzera | 21 gennaio | 1966 | 31 maggio | 1968 |
 | Tonga<sup>*</sup> | 13 giugno | 1978 A | 13 dicembre | 1978 |
-| <sup>*</sup> | [tab]Riserve e dichiarazioni. vedi qui appresso. |  |  |  |
-| <sup>a</sup> | [tab]Dal 23 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |
+| Tuvalu | 21 agosto | 1964 A | 31 maggio | 1968 |
+| Vanuatu | 8 dicembre | 1966 A | 31 maggio | 1968 |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo in francese può essere consultato sul sito Internet del Ministero degli affari esteri del Belgio: https://diplomatie.belgium.be/fr/traites/accords-dont-la-belgique-est-depositaire oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 23 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.[tab] |  |  |  |  |
 
-Riserve e dichiarazioni
-
-Figi
-
-Il Governo delle Figi, ha ratificato la convenzione con le seguenti riserve:
-
-- 1. Detto Governo esclude l’applicazione dell’articolo 1 paragrafo 1 lettera c della convenzione conformemente alle disposizioni di cui al paragrafo <br> 2 lettera a del protocollo di firma;
-- 2. conformemente alle disposizioni di cui al paragrafo 2 lettera b del detto <br> protocollo di firma il Governo delle Figi disciplinerà in norme speciali della propria legge nazionale il sistema di limitazione di responsabilità applicabile alle navi inferiori a 300 tonnellate di stazza;
-- 3. egli si riserva parimenti il diritto d’estendere detta convenzione a tutti i territori cui assicura le relazioni internazionali e di subordinare tale estensione all’una o a tutte le riserve di cui al paragrafo 2 del protocollo di firma: inoltre, conformemente alle disposizioni di cui al paragrafo 2 lettera c del protocollo di firma, dichiara che detta convenzione, come tale, non fa parte della legislazione delle Figi ma che, nella propria legislazione nazionale, sono state incluse disposizioni appropriate per renderla efficace.
-
-Ghana
-
-Il governo del Ghana si riserva il diritto:
-
-- 1. d’escludere dal campo d’applicazione della convenzione gli obblighi e le responsabilità previsti nell’articolo 1 paragrafo 1 lettera c;
-- 2. di regolare con disposizioni particolari, giusta la propria legge nazionale, il sistema di limitazione di responsabilità applicabile ai proprietari di navi inferiori a 300 tonnellate di stazza;
-- 3. di dare effetto alla presente convenzione sia conferendole forza di legge, sia includendone appropriatamente le disposizioni nella legislazione interna.
-
-India
-
-Le stesse riserve del Ghana.
-
-Iran
-
-Firmando la convenzione il Governo dell’Iran s’è riservato il diritto di:
-
-- 1. escludere l’applicazione dell’articolo 1 paragrafo 1 lettera c;
-- 2. regolare nella propria legge nazionale il sistema di limitazione di responsabilità applicabile alle navi inferiori a 300 tonnellate di stazza;
-- 3. dare effetto alla presente convenzione sia conferendole forza di legge, sia includendone appropriatamente le disposizioni nella legislazione interna.
-
-Israele
-
-Le stesse riserve del Ghana.
-
-Monaco
-
-Monaco ha formulato le tre riserve previste al paragrafo 2 a), b) e c) del Protocollo di firma.
-
-Papua Nuova Guinea
-
-a) Il Governo della Papuasia-Nuova Guinea esclude l’applicazione dell’articolo 1 paragrafo 1 c).
-
-b) Il Governo della Papuasia-Nuova Guinea regolerà con disposizioni speciali della legge nazionale il sistema di limitazione di responsabilità applicabile alle navi con meno di 300 tonnellate di stazza.
-
-c) Il Governo della Papuasia-Nuova Guinea renderà applicabile la presente convenzione includendone le disposizioni nella sua legislazione nazionale.
-
-Portogallo
-
-Le stesse riserve del Ghana.
-
-Salomone Isole
-
-Stesse riserve di quelle delle Figi, ossia le riserve enunciate al paragrafo 2 lettere a e b del protocollo di firma (RU **1973** 701).
-
-Tonga
-
-Il governo di Tonga si riserva il diritto di:
-
-- 1. escludere l’applicazione dell’articolo 1 paragrafo 1 lettera c della convenzione;
-- 2. regolare con disposizioni particolari nella propria legge nazionale il sistema di limitazione di responsabilità applicabile alle navi inferiori a 300 tonnellate di stazza.
-
-[^1]: RU 1966 1505; FF 1965 II 1 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: La presente Conv. è solo ancora applicabile per la Svizzera nei rapporti con gli Stati che non fanno parte della Conv. del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime (RS 0.747.331.53 art. 17n.4). Vedere la lista degli Stati partecipanti pubblicata qui appresso.
-[^3]: Art 1 cpv. 1 lett. a del DF del 1o dic. 1965 (RU 1966 993).
-[^4]: RU 1968 1304
-[^5]: Vedere anche il Prot. del 21 dic. 1979 (RS 0.747.331.521).
-[^6]: [CS 7 506]
-[^7]: RU 1973 699, 1982 508, 1984 530,1985 605, 1986 2262, 1987 1149, 1988 1538,1990 1732, 2005 1599, 2008 625 e 2011 3555. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.dfae.admin.ch/trattati).
+[^1]: La presente Conv. è solo ancora applicabile per la Svizzera nei rapporti con gli Stati che non fanno parte della Conv. del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime (RS 0.747.331.53 art. 17n.4). Vedere la lista degli Stati partecipanti pubblicata qui appresso.
+[^2]: Art 1 cpv. 1 lett. a del DF del 1o dic. 1965 (RU 1966 993).
+[^3]: RU 1968 1304
+[^4]: Vedere anche il Prot. del 21 dic. 1979 (RS 0.747.331.521).
+[^5]: [CS 7 506]
