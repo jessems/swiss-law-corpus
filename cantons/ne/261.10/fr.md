@@ -3,127 +3,88 @@ jurisdiction: "NE"
 number: "261.10"
 title: "Arrêté concernant l'organisation de l'office des poursuites et de l'office des faillites"
 lang: "fr"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/226049/fr"
+version: "2024-07-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/261.10.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11770"
-format: "pdf"
+format: "portal-html"
 ---
 
-261.10
-31
-octobre
-2005
+31 octobre 2005
 
-Arrêté
-concernant l'organisation de l'office des poursuites et de
-l'office des faillites1)
+Arrêté concernant l'organisation de l'office des poursuites et de l'office des faillites[^1]
 
-Etat au
-1er décembre 2015
+[^2]
+
+Etat au 1<sup>er</sup> juillet 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18892);
-vu la loi d'exécution de la loi fédérale sur la poursuite pour dettes et la faillite,
-du 12 novembre 19963);
+
+vu la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889[^3];
+
+vu la loi d'exécution de la loi fédérale sur la poursuite pour dettes et la faillite, du 12 novembre 1996[^4];
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+
 arrête:
 
-CHAPITRE PREMIER
-Organisation
-Article premier4) 1L'office des poursuites a son siège à La Chaux-de-Fonds
-et une agence à Neuchâtel.
-2
+# CHAPITRE premier Organisation
 
-Il dispose d'une antenne à Val-de-Ruz (Cernier).
+###### Article premier[^5]
 
-3
+<sup>1</sup> Le service des poursuites et des faillites est constitué d’un office des poursuites et d’un office des faillites.
 
-L'office des faillites a son siège à Cernier.
+<sup>2</sup> Les deux offices ont leur siège à Neuchâtel.
 
-Art. 25)
+*<sup>3</sup>**Abrogé.*
 
-CHAPITRE 2
-Missions du service
-Art. 36) 1Le service des poursuites et faillites appuie l’autorité cantonale
-inférieure de surveillance notamment en inspectant au moins une fois l’an
-l’office des poursuites, l’office des faillites, le ou les centres de compétences et
-les administrations spéciales.
-2
+###### Art. 2[^6]
 
-Il veille à maîtriser les risques, uniformiser les procédures et assurer la
-transparence de l'activité des offices, du ou des centres de compétences et
-des administrations spéciales.
-3
+# chapitre 2 Missions du service
 
-Il gère le budget et le personnel des offices en veillant à une équitable
-répartition.
+###### Art. 3[^7]
 
-1)
+<sup>1</sup> Le service des poursuites et faillites appuie l’autorité cantonale inférieure de surveillance notamment en inspectant au moins une fois l’an l’office des poursuites, l’office des faillites, le ou les centres de compétences et les administrations spéciales.
 
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
-FO 2005 No 85
-2) RS 281.1
-3) RSN 261.1
-4) Teneur selon A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat, A du 11 juin 2014 (FO
-2014 N° 24) avec effet au 1er juillet 2014 et A du 28 octobre 2015 (FO 2015 N° 43) avec effet
-au 1er décembre 2015
-5) Abrogé par A du 28 septembre 2009 (FO 2009 N° 39)
-6) Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) et A du 28 septembre 2009 (FO 2009 N°
-39)
+<sup>2</sup> Il veille à maîtriser les risques, uniformiser les procédures et assurer la transparence de l'activité des offices, du ou des centres de compétences et des administrations spéciales.
 
-1
+<sup>3</sup> Il gère le budget et le personnel des offices en veillant à une équitable répartition.
 
-261.10
-4
+<sup>4</sup> Il définit et assure une formation spécifique du personnel correspondant aux besoins de l'office des poursuites et de l'office des faillites.
 
-Il définit et assure une formation spécifique du personnel correspondant aux
-besoins de l'office des poursuites et de l'office des faillites.
-5
+<sup>5</sup> Il définit les missions des offices et organise leur fonctionnement.
 
-Il définit les missions de l'agence, des antennes et organise leur
-fonctionnement.
-6
+<sup>6</sup> Il émet les règlements et les directives nécessaires.
 
-Il émet les règlements et les directives nécessaires.
+<sup>7</sup> Il participe à la prévention du surendettement.
 
-7
+# chapitre 3 Absence, empêchement et récusation
 
-Il participe à la prévention du surendettement.
+###### Art. 4[^8]
 
-CHAPITRE 3
-Absence, empêchement et récusation
-Art. 47) 1En cas d’absence, empêchement ou récusation du préposé et du
-substitut de l’office des poursuites, le remplacement est assuré par le préposé
-de l’office des faillites.
-En cas d’absence, empêchement ou récusation du préposé et du substitut de
-l’office des faillites, le remplacement est assuré par le préposé de l’office des
-poursuites.
-2
+<sup>1</sup> En cas d’absence, empêchement ou récusation du préposé et du substitut de l’office des poursuites, le remplacement est assuré par le préposé de l’office des faillites.
 
-3
+<sup>2</sup> En cas d’absence, empêchement ou récusation du préposé et du substitut de l’office des faillites, le remplacement est assuré par le préposé de l’office des poursuites.
 
-Si les dispositions ne peuvent pas être appliquées, le service désigne le
-remplaçant.
+<sup>3</sup> Si les dispositions ne peuvent pas être appliquées, le service désigne le remplaçant.
 
-CHAPITRE 4
-Dispositions finales
-Art. 5 L'arrêté concernant l'organisation des offices des poursuites et de
-l'office des faillites, du 27 août 20038), est abrogé.
-Art. 6
+# chapitre 4 Dispositions finales
 
-1
+###### Art. 5
 
-Le présent arrêté entre en vigueur le 1er janvier 2006.
+L'arrêté concernant l'organisation des offices des poursuites et de l'office des faillites, du 27 août 2003[^9], est abrogé.
 
-2
+###### Art. 6
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2006.
 
-7)
-8)
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-2
-
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
-FO 2003 N° 66
+[^1]: Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
+[^2]: FO 2005 No 85
+[^3]: RS 281.1
+[^4]: RSN 261.1
+[^5]: Teneur selon A du 11 juin 2014 (FO 2014 N° 24) avec effet au 1<sup>er</sup> juillet 2014, A du 28 octobre 2015 (FO 2015 N° 43) avec effet au 1<sup>er</sup> décembre 2015 et A du 17 avril 2024 (FO 2024 N°16) avec effet au 1<sup>er</sup> juillet 2024
+[^6]: Abrogé par A du 28 septembre 2009 (FO 2009 N° 39)
+[^7]: Teneur selon A du 28 janvier 2008 (FO 2008 N° 9), A du 28 septembre 2009 (FO 2009 N° 39) et A du 17 avril 2024 (FO 2024 N°16) avec effet au 1<sup>er</sup> juillet 2024
+[^8]: Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
+[^9]: FO 2003 N° 66
