@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.12"
 title: "Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237809/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15065"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung zum Gesetz über
 das Kantons- und Gemeindebürgerrecht
 (Bürgerrechtsverordnung)
-Vom 4. Dezember 2006 (Stand 1. Januar 2024)
+Vom 4. Dezember 2006 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn
@@ -114,24 +114,23 @@ d)
 Ausweise über Einkommen und Vermögen.
 2
 Ausländische Staatsangehörige müssen überdies vorlegen:
-a)
-Zivilstandsdokumente im Original (Geburtsurkunde, gegebenenfalls
-Eheurkunde, Todesurkunde, Scheidungsurteil mit Rechtskraftbescheinigung), nicht älter als 6 Monate, sowie sofern vorhanden, das
-ausländische Familienbüchlein; sind die Dokumente nicht in einer
-schweizerischen Amtssprache (deutsch, französisch, italienisch) ausgestellt, sind sie mit einer beglaubigten Übersetzung zu versehen;
+a)*
+Bestätigung über den registrierten Personenstand für ausländische
+Staatsangehörige und Staatenlose (für Einzelpersonen), Familienausweis (für Ehegatten) oder Partnerschaftsausweis (für eingetragene
+Partnerschaften), jeweils nicht älter als 6 Monate sowie eine Kopie
+des Ausländerausweises;
 b)* einen Lebenslauf;
 c)
 Bestätigung über den Besuch eines staatsbürgerlichen Unterrichtes
 oder eines Neubürgerkurses;
+d)* sofern die Gesuchsteller anerkannte Flüchtlinge sind: den Asylentscheid der zuständigen Bundesbehörde und den Reiseausweis;
 2
 
 112.12
-d)*
-
-sofern die Gesuchsteller anerkannte Flüchtlinge sind: den Asylentscheid der zuständigen Bundesbehörde und den Reiseausweis;
 e)*
-Nachweis über ausreichende Deutschkenntnisse;
 f)*
+
+Nachweis über ausreichende Deutschkenntnisse;
 Aktuelle Arbeits-, Ausbildungs- oder Weiterbildungsbestätigung
 oder Ausweis über Leistungen Dritter, auf die ein Rechtsanspruch
 besteht (z.B. Leistungen einer Sozialversicherung oder Unterhaltsansprüche).
@@ -175,15 +174,17 @@ Der Zivilstandsbeamte oder die Zivilstandsbeamtin erstellt den Heimatschein aufg
 Unterschriften
 1
 Der Heimatschein wird vom Zivilstandsbeamten oder der Zivilstandsbeamtin unterzeichnet.
+§ 9
+
+Aufsicht
 
 3
 
 112.12
-§ 9
-Aufsicht
-1
 Das kantonale Amt beaufsichtigt die Ausstellung der Heimatscheine im
 Rahmen der Zivilstandsaufsicht.
+1
+
 § 10*
 
 …
@@ -256,6 +257,7 @@ Beschluss
 10.01.2023
 10.01.2023
 10.01.2023
+27.02.2024
 
 Inkrafttreten
 01.01.2013
@@ -282,6 +284,7 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
 
 Element
 § 6 Abs. 1
@@ -308,6 +311,7 @@ Titel 3.1.
 Titel 3.2.
 § 12bis
 Titel 3.3.
+§ 5 Abs. 2, a)
 
 Änderung
 geändert
@@ -334,6 +338,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2012, 55
@@ -360,6 +365,7 @@ GS 2023, 1
 GS 2023, 1
 GS 2023, 1
 GS 2023, 1
+GS 2024, 2
 
 5
 
@@ -375,6 +381,7 @@ Element
 § 2 Abs. 6
 § 5 Abs. 1, b)
 § 5 Abs. 1, c)
+§ 5 Abs. 2, a)
 § 5 Abs. 2, b)
 § 5 Abs. 2, d)
 § 5 Abs. 2, e)
@@ -403,6 +410,7 @@ Beschluss
 23.10.2017
 10.01.2023
 10.01.2023
+27.02.2024
 23.10.2017
 23.10.2017
 23.10.2017
@@ -429,6 +437,7 @@ Inkrafttreten
 01.01.2018
 01.01.2024
 01.01.2024
+01.07.2024
 01.01.2018
 01.01.2018
 01.01.2018
@@ -446,6 +455,7 @@ Inkrafttreten
 01.01.2024
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -481,6 +491,7 @@ GS 2017, 48
 GS 2017, 48
 GS 2023, 1
 GS 2023, 1
+GS 2024, 2
 GS 2017, 48
 GS 2017, 48
 GS 2017, 48
