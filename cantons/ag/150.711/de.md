@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.711"
 title: "Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/193648/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/243824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/934"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Information der Öffentlichkeit, den
 Datenschutz und das Archivwesen (VIDAG)
-Vom 26. September 2007 (Stand 1. August 2018)
+Vom 26. September 2007 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 13 Abs. 4 des Gesetzes über die Organisation des Regierungsrates und
 der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 1) und die
-§§ 12, 21, 27, 30, 40, 43 und 45 des Gesetzes über die Information der Öffentlich keit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 2), *
+§§ 12, 21, 27, 30, 40, 43 und 45 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 2), *
 beschliesst:
 
 1. Öffentlichkeitsprinzip
@@ -47,7 +47,6 @@ SAR 153.100
 SAR 150.700
 
 * Änderungstabellen am Schluss des Erlasses
-2008 S. 75
 
 1
 
@@ -82,8 +81,7 @@ und Nachvollziehbarkeit sowie der Löschfristen insbesondere folgende Massnahmen
 zu ergreifen: *
 a) * Zugangskontrolle: unbefugten Personen ist der Zugang zu Einrichtungen, in
 denen Personendaten verarbeitet werden, zu verwehren,
-b) * Datenträgerkontrolle: unbefugten Personen ist das Lesen, Kopieren, Verändern
-oder Entfernen von Datenträgern zu verunmöglichen,
+b) * Datenträgerkontrolle: unbefugten Personen ist das Lesen, Kopieren, Verändern oder Entfernen von Datenträgern zu verunmöglichen,
 c) * Transportkontrolle: bei der Bekanntgabe von Personendaten sowie beim
 Transport von Datenträgern ist zu verhindern, dass die Daten unbefugt gelesen, kopiert, verändert oder gelöscht werden können,
 d) * Bekanntgabekontrolle: Datenempfänger, denen Personendaten mittels Einrichtungen zur Datenübertragung bekannt gegeben werden, müssen identifiziert
@@ -95,7 +93,8 @@ ist zu verhindern,
 2
 
 150.711
-g) * Zugriffskontrolle: der Zugriff der berechtigten Personen ist auf diejenigen Personendaten zu beschränken, die sie für die Erfüllung ihrer Aufgabe benötigen,
+g) * Zugriffskontrolle: der Zugriff der berechtigten Personen ist auf diejenigen
+Personendaten zu beschränken, die sie für die Erfüllung ihrer Aufgabe benötigen,
 h) * Eingabekontrolle: in elektronischen Systemen muss nachträglich überprüft
 werden können, welche Personendaten zu welcher Zeit und von welcher Person eingegeben wurden,
 i) * Wiederherstellung: Gewährleistung, dass eingesetzte Systeme im Störungsfall
@@ -140,7 +139,6 @@ Die Protokolle sind während eines Jahres revisionsgerecht festzuhalten. Sie dü
 der Sicherstellung der Informations- und Informatiksicherheit verwendet werden. *
 3
 …*
-
 3
 
 150.711
@@ -193,7 +191,8 @@ und Datenschutz die Anwendung für unbedenklich erklärt oder eine Empfehlung ge
 § 6c * Verletzung der Datensicherheit; Ausnahme der Meldepflicht
 1
 Verletzungen der Datensicherheit sind insbesondere Sicherheitsverletzungen, die
-zur Vernichtung, zum Verlust, zur Veränderung oder zum unbefugten Zugang zu Personendaten führen.
+zur Vernichtung, zum Verlust, zur Veränderung oder zum unbefugten Zugang zu
+Personendaten führen.
 2
 Der Schutz der betroffenen Person erfordert keine Meldung, wenn
 a)
@@ -246,8 +245,7 @@ Das Gesuch um Aufhebung einer Datensperre ist schriftlich zu stellen.
 § 9
 Berechtigtes Interesse; ideeller Zweck
 1
-Ein berechtigtes Interesse gemäss § 16 Abs. 1 IDAG liegt namentlich vor, wenn
-eine rechtliche, wirtschaftliche oder persönliche Beziehung zur Person, über die eine
+Ein berechtigtes Interesse gemäss § 16 Abs. 1 IDAG liegt namentlich vor, wenn eine rechtliche, wirtschaftliche oder persönliche Beziehung zur Person, über die eine
 Auskunft eingeholt wird, besteht.
 2
 Der ideelle Zweck gemäss § 16 Abs. 2 IDAG ist insbesondere gegeben
@@ -264,7 +262,8 @@ Datenschutzrevers
 1
 Die Einwohnerkontrolle kann für die Bekanntgabe von Personendaten gemäss § 16
 IDAG die Abgabe einer Erklärung verlangen, in der sich die Gesuchstellerin oder
-der Gesuchsteller zur Einhaltung von Auflagen verpflichtet, insbesondere zur ausschliesslichen Bearbeitung für den angegebenen Zweck oder zur Einhaltung des Verbots der Weitergabe.
+der Gesuchsteller zur Einhaltung von Auflagen verpflichtet, insbesondere zur ausschliesslichen Bearbeitung für den angegebenen Zweck oder zur Einhaltung des
+Verbots der Weitergabe.
 2
 Die Verpflichtungserklärung kann mit der Vereinbarung einer Konventionalstrafe
 bei Nichteinhaltung der Auflagen verbunden werden.
@@ -382,7 +381,7 @@ Gesuche um Auskunft und/oder Zugang zu amtlichen Dokumenten sind nach Möglichke
 Publikation
 1
 Die beauftragte Person für Öffentlichkeit und Datenschutz sorgt für eine geeignete
-Publikation der Empfehlungen und Entscheide gemäss § 32 Abs. 3–5 IDAG in an onymisierter Form, vorzugsweise im Internet.
+Publikation der Empfehlungen und Entscheide gemäss § 32 Abs. 3–5 IDAG in anonymisierter Form, vorzugsweise im Internet.
 § 21
 Zusammenarbeit; Behördenbeschwerde *
 1
@@ -400,17 +399,17 @@ zur Erhebung von Verwaltungs- und von Verwaltungsgerichtsbeschwerden befugt. *
 4
 
 Hatte die beauftragte Person für Öffentlichkeit und Datenschutz die Möglichkeit
-zur Erhebung der Beschwerde, erlässt sie weder Empfehlungen noch Verfügungen in
-der gleichen Sache, sofern nicht Wiedererwägungsgründe gemäss § 39 Abs. 2 des
+zur Erhebung der Beschwerde, erlässt sie weder Empfehlungen noch Verfügungen
+in der gleichen Sache, sofern nicht Wiedererwägungsgründe gemäss § 39 Abs. 2 des
 Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2007 1) vorliegen. *
+vom 4. Dezember 2007 3) vorliegen. *
 § 22
-Gebühren; aufwändiges Verfahren
+Gebühren *
 1
-Die Höhe der gemäss § 40 Abs. 2 IDAG von den öffentlichen Organen zu beziehenden Gebühren bemisst sich nach den Ansätzen der Verordnung über die Kanzlei gebühren vom 14. Oktober 1991 2).
+Die Höhe der gemäss § 40 Abs. 2 IDAG von den öffentlichen Organen zu beziehenden Gebühren bemisst sich nach § 5 der Gebührenverordnung (GebührV) vom
+13. März 2024 4). *
 2
-Ein Verfahren ist aufwendig gemäss § 40 Abs. 2 lit. a IDAG, wenn das öffentliche
-Organ durch das Verfahren insgesamt eine halbe Stunde und mehr beschäftigt wird.
+…*
 
 4. Archivwesen
 4.1. Allgemeine Bestimmungen
@@ -436,13 +435,13 @@ zur Verfügung stehen müssen.
 Der Fristenlauf wird ab Datum des jüngsten Dokuments eines Geschäfts berechnet.
 § 25 *
 
-1)
-2)
+3)
+4)
 
 …
 
 SAR 271.200
-SAR 661.113
+SAR 662.111
 
 9
 
@@ -478,9 +477,8 @@ Archivgut
 1
 Das Archivgut des Staatsarchivs umfasst
 a)
-Archivgut des Aargaus aus der Zeit der Rechtsvorgänger des Kantons bis 1798
-sowie der helvetischen Kantone Aargau, Baden und Fricktal (eingeschlossen
-das Archivgut der aufgehobenen geistlichen Institutionen),
+Archivgut des Aargaus aus der Zeit der Rechtsvorgänger des Kantons bis
+1798 sowie der helvetischen Kantone Aargau, Baden und Fricktal (eingeschlossen das Archivgut der aufgehobenen geistlichen Institutionen),
 b)
 Archivgut der öffentlichen Organe seit 1803,
 c)
@@ -496,8 +494,8 @@ eine Handbibliothek.
 § 29
 Einsichtnahme; Grundsatz
 1
-Das Archivgut steht der Öffentlichkeit im Lesesaal während der Öffnungszeiten zur
-Einsicht offen.
+Das Archivgut steht der Öffentlichkeit im Lesesaal während der Öffnungszeiten
+zur Einsicht offen.
 2
 Die Einsichtnahme in Archivgut von Nachlässen und Deposita richtet sich nach
 den Bestimmungen der Übernahmeverträge.
@@ -508,13 +506,13 @@ den Bestimmungen der Übernahmeverträge.
 
 Einzelheiten regelt das Staatsarchiv in einer Benutzungsordnung, die vom Regierungsrat zu genehmigen ist. Die Benutzungsordnung regelt ausserdem in Grundzügen Ausleihe und gewerbliche Nutzung gemäss den §§ 28 und 29.
 § 30
-Nachforschungen und Gebühren
+Nachforschungen *
 1
-Das Staatsarchiv ist nicht verpflichtet, für Dritte Nachforschungen vorzunehmen.
+Das Staatsarchiv kann für Dritte Nachforschungen vornehmen. *
 2
-Nimmt das Staatsarchiv für Dritte gleichwohl Nachforschungen vor, wird bei einem Aufwand von mehr als 15 Minuten Dauer pro angebrochene weitere Viertelstunde eine Verwaltungsgebühr von Fr. 20.–, insgesamt aber höchstens Fr. 200.–, erhoben.
+…*
 3
-Die Gebühr für die Benutzung des Mikrofilmlesegeräts beträgt Fr. 20.– pro Tag.
+…*
 § 31
 Ausleihe
 1
@@ -565,6 +563,7 @@ DR. GRÜNENFELDER
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+26.09.2007
 23.05.2018
 23.05.2018
 23.05.2018
@@ -617,8 +616,16 @@ Beschluss
 23.05.2018
 23.05.2018
 23.05.2018
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.07.2008
 01.08.2018
 01.08.2018
 01.08.2018
@@ -671,8 +678,16 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 Ingress
 § 1 Abs. 4
 § 2 Abs. 3
@@ -725,8 +740,16 @@ Ingress
 § 21 Abs. 3
 § 21 Abs. 4
 § 25
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 30
+§ 30 Abs. 1
+§ 30 Abs. 2
+§ 30 Abs. 3
 
 Änderung
+Erstfassung
 geändert
 geändert
 aufgehoben
@@ -778,9 +801,17 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2008 S. 75
 2018/4-21
 2018/4-21
 2018/4-21
@@ -833,6 +864,13 @@ AGS Fundstelle
 2018/4-21
 2018/4-21
 2018/4-21
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
 
 13
 
@@ -840,6 +878,7 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
 § 1 Abs. 4
 § 2 Abs. 3
@@ -891,11 +930,19 @@ Ingress
 § 21 Abs. 2
 § 21 Abs. 3
 § 21 Abs. 4
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
 § 25
+§ 30
+§ 30 Abs. 1
+§ 30 Abs. 2
+§ 30 Abs. 3
 
 14
 
 Beschluss
+26.09.2007
 23.05.2018
 23.05.2018
 23.05.2018
@@ -947,9 +994,17 @@ Beschluss
 23.05.2018
 23.05.2018
 23.05.2018
+13.03.2024
+13.03.2024
+13.03.2024
 23.05.2018
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.07.2008
 01.08.2018
 01.08.2018
 01.08.2018
@@ -1001,9 +1056,17 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.07.2024
+01.07.2024
+01.07.2024
 01.08.2018
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Änderung
+Erstfassung
 geändert
 geändert
 aufgehoben
@@ -1055,9 +1118,17 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2008 S. 75
 2018/4-21
 2018/4-21
 2018/4-21
@@ -1109,4 +1180,15 @@ AGS Fundstelle
 2018/4-21
 2018/4-21
 2018/4-21
+2024/04-03
+2024/04-03
+2024/04-03
 2018/4-21
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+
+150.711
+
+15
