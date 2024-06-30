@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinance of 19 November 2003 on Vocational and Professional Education and Training (Vocational and Professional Education and Training Ordinance, VPETO)"
 short: "VPETO"
 lang: "en"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20220401/en/xml/fedlex-data-admin-ch-eli-cc-2003-748-20220401-en-xml-8.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2003-748-20240701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Vocational and Professional Education and Training
 
 (Vocational and Professional Education and Training Ordinance, VPETO)
 
-of 19 November 2003 (Status as of 1 April 2022)
+of 19 November 2003 (Status as of 1 July 2024)
 
 The Swiss Federal Council,
 
@@ -736,7 +736,7 @@ For projects mentioned in Article 54 VPETA, SERI shall provide the following inf
 - b. follow-up and implementation measures;
 - c. information on results and dissemination.
 
-## Section 6[^33] Subsidies for Completion of Preparatory Courses for Federal Professional Examinations (Art. 56a und 56b VPETA)
+## Section 6[^33] Subsidies for Completion of Preparatory Courses for Federal Professional Examinations (Art. 56a and 56b VPETA)
 
 ###### Art. 66a Subsidy applications and timeframes
 
@@ -991,13 +991,19 @@ SERI fees charged for rendering first instance decisions and services shall be g
 
 <sup>2</sup> The cantons shall be notified of the legal revocation of qualifications; any entries in the public register shall be deleted.[^56]
 
+###### Art. 73a[^57] Recognition of cantonal and intercantonal qualifications under the previous law in the field of professional education in the healthcare professions (Art. 73a VPETA)
+
+<sup>1</sup> The conduct of procedures to recognise cantonal and intercantonal qualifications under the previous law in the field of professional education in the healthcare professions shall be delegated to the Swiss Red Cross. The details of the transfer of duties shall be regulated in a public law agreement between SERI and the Swiss Red Cross.
+
+<sup>2</sup> The fees in accordance with the SERI Fees Ordinance of 16 June 2006[^58] apply to the procedures for the recognition of qualifications.
+
 ## Section 2 Repeal and Amendment of Current Legislation
 
 ###### Art. 74
 
 <sup>1</sup> The repeal and amendment of previous legislation are set forth in the Annex.
 
-<sup>2</sup> SERI is responsible for repealing training regulations based on Article 12 of the Federal Act of 19 April 1978[^57] on Vocational Education and Training issued by the EAER.
+<sup>2</sup> SERI is responsible for repealing training regulations based on Article 12 of the Federal Act of 19 April 1978[^59] on Vocational Education and Training issued by the EAER.
 
 ## Section 3 Transitional Provisions
 
@@ -1013,13 +1019,13 @@ SERI fees charged for rendering first instance decisions and services shall be g
 
 ###### Art. 76 VET professionals outside the scope of the previous act (Art. 73 VPETA)
 
-<sup>1</sup> Workplace trainers who do not fall within the scope of the Federal Act of 19 April 1978[^58] on Vocational Education and Training but who have trained learners for at least five years shall be considered as qualified for the purposes of Articles 44 and 45.
+<sup>1</sup> Workplace trainers who do not fall within the scope of the Federal Act of 19 April 1978[^60] on Vocational Education and Training but who have trained learners for at least five years shall be considered as qualified for the purposes of Articles 44 and 45.
 
-<sup>2</sup> and <sup>3</sup> …[^59]
+<sup>2</sup> and <sup>3</sup> …[^61]
 
 <sup>4</sup> Any further qualifications must be obtained within five years of SERI’s decision.
 
-###### Art. 76a[^60] Qualifications required to teach sport
+###### Art. 76a[^62] Qualifications required to teach sport
 
 Holders of the following qualifications meet the requirement established in Article 46 paragraph 3 to teach sport: Federal Diploma I or II in Physical Education and Sports Instruction, UAS Degree in Sports Instruction or Bachelor of Science in Sports issued by the Swiss Federal Institute of Sport Magglingen.
 
@@ -1033,10 +1039,10 @@ For the first four years following commencement of VPETA, the following rule sha
 
 - a.
   the cantonal tasks mentioned in Article 53 paragraph 2 VPETA, for which the Confederation has thus far provided subsidies by virtue of the following federal acts, shall continue to be funded by virtue of these acts:
-  - 1. Federal Act of 19 April 1978[^61] on Vocational Education and Training,
-  - 2. Federal Act of 29 April 1998[^62] on Agriculture,
-  - 3. Federal Act of 4 October 1991[^63] on Forests,
-  - 4. Federal Act of 19 June 1992[^64] on Financial Aid to Professional Education Institutions Specialised in Social Care;
+  - 1. Federal Act of 19 April 1978[^63] on Vocational Education and Training,
+  - 2. Federal Act of 29 April 1998[^64] on Agriculture,
+  - 3. Federal Act of 4 October 1991[^65] on Forests,
+  - 4. Federal Act of 19 June 1992[^66] on Financial Aid to Professional Education Institutions Specialised in Social Care;
 - b. the remaining cantonal tasks mentioned in Article 53 paragraph 2 VPETA shall receive Confederation funding to the extent of available resources mentioned in Article 53 paragraph 1 VPETA.
 
 ###### Art. 78 Buildings and leases (Art. 73 para. 3 VPETA)
@@ -1051,7 +1057,7 @@ For the first four years following commencement of VPETA, the following rule sha
 
 <sup>5</sup> The funds used for building projects and leases shall be drawn from the budget mentioned in Article 59 paragraph 1 letter a VPETA.
 
-###### Art. 78a[^65] Transitional provisions to the amendment of 15 September 2017
+###### Art. 78a[^67] Transitional provisions to the amendment of 15 September 2017
 
 <sup>1</sup> Subsidies under Articles 66*c* and 66*e* may be requested for preparatory courses for federal professional examinations if the said preparatory courses began after 1 January 2017.
 
@@ -1071,13 +1077,13 @@ Annex
 
 I
 
-The Federal Ordinance of 7 November 1979[^66] on Vocational Education and Training (BBV) is repealed.
+The Federal Ordinance of 7 November 1979[^68] on Vocational Education and Training (BBV) is repealed.
 
 II
 
 The following ordinances are amended as follows:
 
-...[^67]
+...[^69]
 
 [^1]: SR 412.10
 [^2]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. The amendment has been made throughout the text.
@@ -1115,7 +1121,7 @@ The following ordinances are amended as follows:
 [^34]: SR 616.1
 [^35]: May be found on the website of the Conference of Cantonal Ministers of Education (EDK) at www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
 [^36]: SR 170.512
-[^37]: This list may be found at: www.sbfi.admin.ch/hbb-finanzierung
+[^37]: This list may be found at: www.sbfi.admin.ch >Bildung > Höhere Berufsbildung > Bundesbeiträge vorbereitende Kurse BP und HFP > Liste der vorbereitenden Kurse
 [^38]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
 [^39]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
 [^40]: Inserted by No I of the O of 3 Dec. 2010, in force since 1 Jan. 2011 (AS 2010 6005).
@@ -1135,14 +1141,16 @@ The following ordinances are amended as follows:
 [^54]: Inserted by Annex No 2 of the SERI Ordinance of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2639).
 [^55]: SR 412.109.3
 [^56]: The correction of 8 Feb. 2021 relates to the French text only (AS 2021 74).
-[^57]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^58]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^59]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
-[^60]: Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force since 1 Oct. 2012 (AS 2012 3967).
-[^61]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^62]: SR 910.1
-[^63]: SR 921.0
-[^64]: [AS 1992 1973. AS 2003 4557 Annex I 2]
-[^65]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
-[^66]: [AS 1979 1712, 1985 670 No I 1, 1993 7, 1998 1822 Art. 26, 2001 979 No II]
-[^67]: The amendments may be consulted under AS 2003 5047.
+[^57]: Inserted by No I of the O of 8 May 2024, in force since 1 July 2024 (AS 2024 217).
+[^58]: SR 412.109.3
+[^59]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^60]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^61]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
+[^62]: Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force since 1 Oct. 2012 (AS 2012 3967).
+[^63]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^64]: SR 910.1
+[^65]: SR 921.0
+[^66]: [AS 1992 1973. AS 2003 4557 Annex I 2]
+[^67]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
+[^68]: [AS 1979 1712, 1985 670 No I 1, 1993 7, 1998 1822 Art. 26, 2001 979 No II]
+[^69]: The amendments may be consulted under AS 2003 5047.
