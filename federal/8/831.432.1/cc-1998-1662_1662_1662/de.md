@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Verordnung vom 22. Juni 1998 über den Sicherheitsfonds BVG (SFV)"
 short: "SFV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20240101-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Sicherheitsfonds BVG
 
 (SFV)
 
-vom 22. Juni 1998 (Stand am 1. Januar 2024)
+vom 22. Juni 1998 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -94,13 +94,17 @@ Der Sicherheitsfonds wird mit den jährlichen Beiträgen der Vorsorgeeinrichtung
 
 ###### Art. 12a[^13] Finanzierung der Zentralstelle 2. Säule
 
-<sup>1</sup> Der Sicherheitsfonds finanziert die Zentralstelle 2. Säule (Art. 56 Abs. 1 Bst. f BVG) aus den Guthaben, welche auf Freizügigkeitskonten oder -policen nach Artikel 10 der Freizügigkeitsverordnung vom 3. Oktober 1994[^14] angelegt sind und die nach Artikel 41 Abs. 3 und 4 BVG an den Sicherheitsfonds überwiesen werden.
+<sup>1</sup> Der Sicherheitsfonds finanziert die Zentralstelle 2. Säule (Art. 56 Abs. 1 Bst. f und f<sup>bis</sup> BVG) aus den Guthaben, die auf Freizügigkeitskonten oder -policen nach Artikel 10 der Freizügigkeitsverordnung vom 3. Oktober 1994[^14] angelegt sind und nach Artikel 41 Absatz 3 und 4 BVG an den Sicherheitsfonds überwiesen werden.[^15]
 
 <sup>2</sup> Soweit diese Guthaben nicht ausreichen, erfolgt die Finanzierung nach Artikel 12.
 
+###### Art. 12b[^16] Zahlungen an die Zentrale Ausgleichsstelle der AHV
+
+Der Sicherheitsfonds vergütet der Zentralen Ausgleichsstelle der AHV jährlich die Kosten, die ihr für die Recherche und Lieferung von Personendaten zu Rentnerinnen und Rentnern sowie für die Nutzung des Informatiksystems durch die Zentralstelle 2. Säule entstehen.
+
 ###### Art. 13 Vermögensanlage und Rechnungswesen
 
-Das Vermögen des Sicherheitsfonds wird nach den Artikeln 49 ff. der Verordnung vom 18. April 1984[^15] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) angelegt. Für das Rechnungswesen und die Rechnungslegung sind die Artikel 47 und 48 BVV 2 anwendbar.
+Das Vermögen des Sicherheitsfonds wird nach den Artikeln 49 ff. der Verordnung vom 18. April 1984[^17] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) angelegt. Für das Rechnungswesen und die Rechnungslegung sind die Artikel 47 und 48 BVV 2 anwendbar.
 
 ###### Art. 14 Beitragssystem
 
@@ -110,15 +114,15 @@ Durch Beiträge der registrierten Vorsorgeeinrichtungen finanziert werden:
 
 - a. die Zuschüsse wegen ungünstiger Altersstruktur (Art. 56 Abs. 1 Bst. a BVG);
 - b. die Entschädigungen an die Auffangeinrichtung für die Kontrolle des Wiederanschlusses an eine Vorsorgeeinrichtung (Art. 56 Abs. 1 Bst. d BVG);
-- c. die Entschädigungen an die AHV-Ausgleichskassen (Art. 56 Abs. 1 Bst. h BVG).[^16]
+- c. die Entschädigungen an die AHV-Ausgleichskassen (Art. 56 Abs. 1 Bst. h BVG).[^18]
 
-<sup>1bis</sup> Die anderen Leistungen (Art. 56 Abs. 1 Bst. b, c, d, e, f, g und i BVG) werden durch Beiträge aller Vorsorgeeinrichtungen, die dem FZG unterstellt sind, finanziert.[^17]
+<sup>1bis</sup> Die anderen Leistungen (Art. 56 Abs. 1 Bst. b, c, d, e, f, f<sup>bis</sup>, g und i BVG) werden durch Beiträge aller Vorsorgeeinrichtungen, die dem FZG unterstellt sind, finanziert.[^19]
 
 <sup>2</sup> Die Berechnungsgrundlagen für die Beiträge sind für das Kalenderjahr zu ermitteln, für welches die Beiträge geschuldet werden.
 
-###### Art. 15 Beiträge für Zuschüsse und Entschädigungen[^18]
+###### Art. 15 Beiträge für Zuschüsse und Entschädigungen[^20]
 
-<sup>1</sup> Berechnungsgrundlage der Beiträge für Zuschüsse wegen ungünstiger Altersstruktur, für die Entschädigungen an die Auffangeinrichtung für die Wiederanschlusskontrolle und für die Entschädigungen an die AHV-Ausgleichskassen ist die Summe der koordinierten Löhne aller versicherten Personen nach Artikel 8 BVG, die für Altersleistungen Beiträge zu entrichten haben.[^19]
+<sup>1</sup> Berechnungsgrundlage der Beiträge für Zuschüsse wegen ungünstiger Altersstruktur, für die Entschädigungen an die Auffangeinrichtung für die Wiederanschlusskontrolle und für die Entschädigungen an die AHV-Ausgleichskassen ist die Summe der koordinierten Löhne aller versicherten Personen nach Artikel 8 BVG, die für Altersleistungen Beiträge zu entrichten haben.[^21]
 
 <sup>2</sup> Für Personen, die während des Kalenderjahres ein- oder austreten, wird der koordinierte Lohn anteilmässig berechnet.
 
@@ -128,7 +132,7 @@ Durch Beiträge der registrierten Vorsorgeeinrichtungen finanziert werden:
 
 Berechnungsgrundlage für Beiträge für Leistungen bei Insolvenz und für andere Leistungen ist die Summe:
 
-- a. der per 31. Dezember berechneten reglementarischen Austrittsleistungen aller Versicherten nach Artikel 2 FZG[^20]; und
+- a. der per 31. Dezember berechneten reglementarischen Austrittsleistungen aller Versicherten nach Artikel 2 FZG[^22]; und
 - b. des mit zehn multiplizierten Betrages sämtlicher Renten, wie er aus der Betriebsrechnung hervorgeht.
 
 <sup>2</sup> Falls per 31. Dezember keine aktuelle Berechnung der reglementarischen Austrittsleistungen vorliegt, wird der letzte nach Artikel 24 FZG berechnete Wert verwendet.
@@ -141,7 +145,7 @@ Die registrierten Vorsorgeeinrichtungen melden der Geschäftsstelle des Sicherhe
 
 - a. die Summe der koordinierten Löhne;
 - b. die Summe der Altersgutschriften für ein Kalenderjahr;
-- c. die Summe der reglementarischen Austrittsleistungen nach Artikel 2 FZG[^21];
+- c. die Summe der reglementarischen Austrittsleistungen nach Artikel 2 FZG[^23];
 - d. die Summe der laufenden Renten aus der Betriebsrechnung.
 
 <sup>2</sup>
@@ -153,7 +157,7 @@ Die dem FZG unterstellten, nicht registrierten Vorsorgeeinrichtungen melden der 
 
 <sup>3</sup> Die Meldungen für das Kalenderjahr haben jährlich bis zum 30. Juni des nachfolgenden Kalenderjahres in der von der Geschäftsstelle vorgeschriebenen Form zu erfolgen.
 
-<sup>4</sup> Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Meldungen.[^22]
+<sup>4</sup> Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Meldungen.[^24]
 
 <sup>5</sup>
 
@@ -161,11 +165,11 @@ Die Geschäftsstelle des Sicherheitsfonds kann für die Festlegung der Beitragss
 
 - a. den Anteil der BVG-Altersguthaben an den Austrittsleistungen;
 - b. den Deckungsgrad;
-- c. die Höhe des technischen Zinssatzes.[^23]
+- c. die Höhe des technischen Zinssatzes.[^25]
 
 ###### Art. 18 Beitragssätze
 
-<sup>1</sup> Der Stiftungsrat legt jährlich die Beitragssätze fest und unterbreitet diese der Oberaufsichtskommission zur Genehmigung.[^24]
+<sup>1</sup> Der Stiftungsrat legt jährlich die Beitragssätze fest und unterbreitet diese der Oberaufsichtskommission zur Genehmigung.[^26]
 
 <sup>2</sup> Er teilt die Beitragssätze für ein Kalenderjahr jeweils bis zum 31. Oktober des Vorjahres den Vorsorgeeinrichtungen mit.
 
@@ -191,7 +195,7 @@ Die Geschäftsstelle des Sicherheitsfonds kann für die Festlegung der Beitragss
 
 ###### Art. 21 Meldung und Auszahlung
 
-<sup>1</sup> Die Gesuche um Zuschüsse bei ungünstiger Altersstruktur müssen bis zum 30. Juni nach dem massgeblichen Kalenderjahr eingereicht werden. Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Angaben.[^25]
+<sup>1</sup> Die Gesuche um Zuschüsse bei ungünstiger Altersstruktur müssen bis zum 30. Juni nach dem massgeblichen Kalenderjahr eingereicht werden. Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Angaben.[^27]
 
 <sup>2</sup> Die Geschäftsstelle des Sicherheitsfonds verrechnet die Zuschüsse mit den Beiträgen und bezahlt allfällige Restguthaben aus.
 
@@ -207,7 +211,7 @@ Die Geschäftsstelle des Sicherheitsfonds kann für die Festlegung der Beitragss
 
 <sup>2</sup> Der Arbeitgeber muss allen beteiligten Vorsorgeeinrichtungen mitteilen, dass er bei verschiedenen Vorsorgeeinrichtungen angeschlossen ist.
 
-<sup>3</sup> Die Vorsorgeeinrichtungen melden dem Arbeitgeber die Summe der koordinierten Löhne und Altersgutschriften seiner Arbeitnehmer in der von der Geschäftsstelle des Sicherheitsfonds vorgeschriebenen Form. Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Angaben.[^26]
+<sup>3</sup> Die Vorsorgeeinrichtungen melden dem Arbeitgeber die Summe der koordinierten Löhne und Altersgutschriften seiner Arbeitnehmer in der von der Geschäftsstelle des Sicherheitsfonds vorgeschriebenen Form. Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Angaben.[^28]
 
 <sup>4</sup> Für die Berechnung der Altersstruktur ist das gesamte bei verschiedenen Vorsorgeeinrichtungen sich befindende Personal des Arbeitgebers massgebend.
 
@@ -230,7 +234,7 @@ Die Geschäftsstelle des Sicherheitsfonds kann für die Festlegung der Beitragss
 Nicht mehr möglich ist die Sanierung:
 
 - a. einer Vorsorgeeinrichtung, wenn über sie ein Liquidations- oder Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist;
-- b.[^27] eines Versichertenkollektivs, wenn über den Arbeitgeber ein Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist.
+- b.[^29] eines Versichertenkollektivs, wenn über den Arbeitgeber ein Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist.
 
 <sup>3</sup> Die Aufsichtsbehörde informiert die Geschäftsstelle des Sicherheitsfonds, wenn über eine Vorsorgeeinrichtung ein Liquidations- oder Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist.
 
@@ -240,11 +244,11 @@ Nicht mehr möglich ist die Sanierung:
 
 <sup>2</sup> Die Geschäftsstelle des Sicherheitsfonds legt im Einzelfall die geeignetste Art der Sicherstellung fest.
 
-<sup>3</sup> Der Sicherheitsfonds leistet die Sicherheit zweckgebunden zugunsten der zahlungsunfähigen Vorsorgeeinrichtung. Die Liquidations- oder Konkursverwaltung hat die Sicherheitsleistung neben der Liquidations- oder Konkursmasse gesondert zu verwalten. Sind die versicherten Personen einer anderen Vorsorgeeinrichtung oder einer Einrichtung im Sinne von Artikel 4 Absatz 1 FZG[^28] angeschlossen, so hat der Liquidations- oder Konkursverwalter die Sicherheitsleistung an die betreffende Einrichtung zu übertragen.
+<sup>3</sup> Der Sicherheitsfonds leistet die Sicherheit zweckgebunden zugunsten der zahlungsunfähigen Vorsorgeeinrichtung. Die Liquidations- oder Konkursverwaltung hat die Sicherheitsleistung neben der Liquidations- oder Konkursmasse gesondert zu verwalten. Sind die versicherten Personen einer anderen Vorsorgeeinrichtung oder einer Einrichtung im Sinne von Artikel 4 Absatz 1 FZG[^30] angeschlossen, so hat der Liquidations- oder Konkursverwalter die Sicherheitsleistung an die betreffende Einrichtung zu übertragen.
 
-<sup>4</sup> Der Sicherheitsfonds kann von zahlungsunfähigen Vorsorgeeinrichtungen geführte Leistungsfälle selbst weiterführen. Der Stiftungsrat kann dafür ein Reglement erlassen, welches der Oberaufsichtskommission zur Genehmigung zu unterbreiten ist.[^29]
+<sup>4</sup> Der Sicherheitsfonds kann von zahlungsunfähigen Vorsorgeeinrichtungen geführte Leistungsfälle selbst weiterführen. Der Stiftungsrat kann dafür ein Reglement erlassen, welches der Oberaufsichtskommission zur Genehmigung zu unterbreiten ist.[^31]
 
-###### Art. 26a[^30] Sicherstellung der vergessenen Guthaben
+###### Art. 26a[^32] Sicherstellung der vergessenen Guthaben
 
 Der Sicherheitsfonds stellt den Betrag der vergessenen Guthaben von liquidierten Vorsorgeeinrichtungen nur dann sicher, wenn die Versicherten nachweisen, dass das Guthaben bei der liquidierten Vorsorgeeinrichtung bestand.
 
@@ -254,15 +258,15 @@ Der Sicherheitsfonds stellt den Betrag der vergessenen Guthaben von liquidierten
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 17. Dezember 1984[^31] über die Errichtung der Stiftung Sicherheitsfonds BVG;
-- b. die Verordnung vom 7. Mai 1986[^32] über die Verwaltung des Sicherheitsfonds BVG;
-- c. das Beitrags- und Leistungsreglement vom 23. Juni 1986[^33] der Stiftung Sicherheitsfonds BVG.
+- a. die Verordnung vom 17. Dezember 1984[^33] über die Errichtung der Stiftung Sicherheitsfonds BVG;
+- b. die Verordnung vom 7. Mai 1986[^34] über die Verwaltung des Sicherheitsfonds BVG;
+- c. das Beitrags- und Leistungsreglement vom 23. Juni 1986[^35] der Stiftung Sicherheitsfonds BVG.
 
 ###### Art. 28 Änderung bisherigen Rechts
 
-…[^34]
+…[^36]
 
-###### Art. 29[^35]
+###### Art. 29[^37]
 
 ###### Art. 30 Inkrafttreten
 
@@ -282,24 +286,26 @@ Diese Verordnung tritt am 1. Juli 1998 in Kraft.
 [^12]: SR 831.42
 [^13]: Eingefügt durch Anhang Ziff. 2 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4279, 4653).
 [^14]: SR 831.425
-[^15]: SR 831.441.1
-[^16]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^17]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011 (AS 2011 3435). Fassung gemäss Anhang Ziff. 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^15]: Fassung gemäss Anhang Ziff. 4 der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2024 (AS 2023 750).
+[^16]: Eingefügt durch Anhang Ziff. 4 der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2024 (AS 2023 750).
+[^17]: SR 831.441.1
 [^18]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^19]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^20]: SR 831.42
-[^21]: SR 831.42
-[^22]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^23]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^19]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011 (AS 2011 3435). Fassung gemäss Anhang Ziff. 4 der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2024 (AS 2023 750).
+[^20]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^21]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^22]: SR 831.42
+[^23]: SR 831.42
 [^24]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^25]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^25]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
 [^26]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
 [^27]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^28]: SR 831.42
-[^29]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^30]: Eingefügt durch Ziff. II der V vom 19. April 1999 (AS 1999 1773).
-[^31]: [AS 1985 12]
-[^32]: [AS 1986 867; 1989 1900; 1996 2243 Ziff. I 2.12, 3451]
-[^33]: [AS 1986 1703]
-[^34]: Die Änderung kann unter AS 1998 1662 konsultiert werden.
-[^35]: Aufgehoben durch Ziff. IV 49 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^28]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^29]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^30]: SR 831.42
+[^31]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^32]: Eingefügt durch Ziff. II der V vom 19. April 1999 (AS 1999 1773).
+[^33]: [AS 1985 12]
+[^34]: [AS 1986 867; 1989 1900; 1996 2243 Ziff. I 2.12, 3451]
+[^35]: [AS 1986 1703]
+[^36]: Die Änderung kann unter AS 1998 1662 konsultiert werden.
+[^37]: Aufgehoben durch Ziff. IV 49 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
