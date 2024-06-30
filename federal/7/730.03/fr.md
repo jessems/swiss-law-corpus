@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'encouragement de la production d'électricité issue d'énergies renouvelables (OEneR)"
 short: "OEneR"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20240101-fr-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20240701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’encouragement de la production d’électricité issue d�
 
 (OEneR)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> janvier 2024)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -960,13 +960,14 @@ La contribution d’investissement s’élève à:
 - b. 40 % des coûts d’investissement imputables, pour les centrales électriques à bois;
 - c. 20 % des coûts d’investissement imputables, pour les UIOM, les installations d’incinération des boues ainsi que les installations au gaz d’épuration et au gaz de décharge.
 
-###### Art. 71 Contribution maximale
+###### Art. 71[^75] Contributions maximales
 
 La contribution d’investissement ne peut pas dépasser les montants suivants:
 
-- a. 12 millions de francs pour les centrales électriques à bois;
-- b. 6 millions de francs pour les UIOM et les installations d’incinération des boues;
-- c. 1 million de francs pour les installations au gaz d’épuration et au gaz de décharge.
+- a. pour les centrales électriques à bois: 5000 francs par kW de puissance électrique installée, au total 8 millions de francs;
+- b. pour les UIOM et les installations d’incinération des boues: 2700 francs par kW de puissance électrique installée, au total 6 millions de francs;
+- c. pour les installations au gaz d’épuration et au gaz de décharge: 2500 francs par kW de puissance électrique équivalente telle que visée à l’annexe 1.5, ch. 3.1.2, au total 1 million de francs;
+- d. pour les installations de biogaz: 18 500 francs par kW de puissance électrique équivalente telle que visée à l’annexe 1.5, ch. 3.1.2, au total 8 millions de francs.
 
 ## Section 3 Ordre de prise en compte et liste d’attente
 
@@ -998,7 +999,7 @@ La contribution d’investissement ne peut pas dépasser les montants suivants:
 
 Lorsqu’il ressort de l’examen de la demande que les conditions d’octroi sont remplies et que des moyens sont disponibles pour sa prise en compte, l’OFEN garantit la contribution d’investissement dans son principe et fixe ce qui suit:
 
-- a.[^75] le montant de la contribution d’investissement, calculé en pourcentage des coûts d’investissement imputables;
+- a.[^76] le montant de la contribution d’investissement, calculé en pourcentage des coûts d’investissement imputables;
 - b. le montant maximal que la contribution d’investissement ne doit pas dépasser;
 - c. la date à laquelle la construction doit commencer au plus tard;
 - d. le plan de paiement visé à l’art. 80;
@@ -1024,7 +1025,7 @@ Il doit comporter au moins les données et les documents suivants:
 
 L’art. 57 s’applique par analogie à la prolongation des délais de mise en service et de remise de l’avis de fin des travaux.
 
-###### Art. 79[^76] Fixation définitive de la contribution d’investissement
+###### Art. 79[^77] Fixation définitive de la contribution d’investissement
 
 Si les conditions d’octroi sont encore remplies au moment de l’avis de fin des travaux, l’OFEN fixe définitivement la contribution d’investissement en s’appuyant sur les coûts d’investissement effectifs.
 
@@ -1040,7 +1041,7 @@ Si les conditions d’octroi sont encore remplies au moment de l’avis de fin d
 
 ## Section 5 Critères de mesure
 
-###### Art. 81[^77] Coûts d’investissement imputables
+###### Art. 81[^78] Coûts d’investissement imputables
 
 Les coûts d’investissement visés à l’art. 61 sont imputables.
 
@@ -1048,22 +1049,22 @@ Les coûts d’investissement visés à l’art. 61 sont imputables.
 
 Ne sont notamment pas imputables:
 
-- a.[^78] …
+- a.[^79] …
 - b. les coûts pour les parties de l’installation destinées au traitement thermique des déchets;
 - c. les coûts pour les parties de l’installation destinées au traitement des eaux usées;
 - d. les coûts pour les parties de l’installation destinées au traitement des combustibles ou à l’exploitation d’un réseau de chaleur à distance.
 
-###### Art. 83[^79] Calcul des coûts non couverts et de la contribution d’investissement dans des cas particuliers
+###### Art. 83[^80] Calcul des coûts non couverts et de la contribution d’investissement dans des cas particuliers
 
 <sup>1</sup> Lorsque des indices donnent à penser qu’il n’y a pas de coûts non couverts pour l’installation concernée (art. 29, al. 3, let. b<sup>bis</sup>, LEne), un calcul est effectué selon l’annexe 4 pour déterminer s’il y a des coûts non couverts.
 
 <sup>2</sup> Lorsque la contribution d’investissement est supérieure aux coûts non couverts, elle est réduite en conséquence.
 
-<sup>3</sup> L’OFEN met à disposition la documentation et les formulaires nécessaires au calcul des coûts non couverts.[^80]
+<sup>3</sup> L’OFEN met à disposition la documentation et les formulaires nécessaires au calcul des coûts non couverts.[^81]
 
-###### Art. 84 à 87[^81]
+###### Art. 84 à 87[^82]
 
-# Chapitre 6a[^82] Contribution d’investissement allouée pour les installations éoliennes
+# Chapitre 6a[^83] Contribution d’investissement allouée pour les installations éoliennes
 
 ## Section 1 Taux
 
@@ -1162,9 +1163,9 @@ Ne sont notamment pas imputables:
 
 <sup>2</sup> Lorsque la contribution d’investissement est supérieure aux coûts non couverts, elle est réduite en conséquence.
 
-<sup>3</sup> L’OFEN met à disposition la documentation et les formulaires nécessaires au calcul des coûts non couverts.[^83]
+<sup>3</sup> L’OFEN met à disposition la documentation et les formulaires nécessaires au calcul des coûts non couverts.[^84]
 
-# Chapitre 6b[^84] Contributions d’investissement allouées pour la prospection et pour la mise en valeur d’un réservoir géothermique et pour de nouvelles installations géothermiques
+# Chapitre 6b[^85] Contributions d’investissement allouées pour la prospection et pour la mise en valeur d’un réservoir géothermique et pour de nouvelles installations géothermiques
 
 ## Section 1 Conditions d’octroi et taux
 
@@ -1293,7 +1294,7 @@ Si les conditions d’octroi sont encore remplies au moment de l’avis de fin d
 
 <sup>2</sup> Lorsque la contribution d’investissement est supérieure aux coûts non couverts, elle est réduite en conséquence.
 
-<sup>3</sup> L’OFEN met à disposition la documentation et les formulaires nécessaires au calcul des coûts non couverts.[^85]
+<sup>3</sup> L’OFEN met à disposition la documentation et les formulaires nécessaires au calcul des coûts non couverts.[^86]
 
 # Chapitre 7 Prime de marché rétribuant l’électricité produite par de grandes installations hydroélectriques
 
@@ -1322,7 +1323,7 @@ Les grandes installations hydroélectriques dont la puissance est supérieure à
 
 <sup>3</sup> Est considéré comme prix du marché, aussi pour l’électricité négociée hors bourse, le prix *spot* horaire pour la zone de prix Suisse à un cours mensuel moyen.
 
-<sup>4</sup> …[^86]
+<sup>4</sup> …[^87]
 
 <sup>5</sup> Si une installation individuelle participant au système de rétribution de l’injection fait partie d’un groupe d’installations, la rétribution de l’injection versée est déterminante pour les recettes de l’installation individuelle.
 
@@ -1336,7 +1337,7 @@ Les coûts d’exploitation indispensables pour une production efficace sont pri
 - b. les manques à gagner dus à l’électricité cédée à la collectivité publique à titre gratuit ou à prix réduit;
 - c. les impôts directs, les impôts sur le bénéfice seulement s’ils correspondent à un bénéfice réel et ne sont pas dus à la collectivité publique locale sur la base d’un accord et indépendamment des bénéfices.
 
-<sup>2</sup> Les coûts de capital calculés sont également pris en compte en tant que coûts de revient. Le taux d’intérêt visé à l’annexe 3 s’applique. Les amortissements sont en principe effectués conformément à l’ancienne pratique pour l’installation concernée.[^87]
+<sup>2</sup> Les coûts de capital calculés sont également pris en compte en tant que coûts de revient. Le taux d’intérêt visé à l’annexe 3 s’applique. Les amortissements sont en principe effectués conformément à l’ancienne pratique pour l’installation concernée.[^88]
 
 <sup>3</sup> L’OFEN fixe dans une directive les coûts d’exploitation et de capital imputables.
 
@@ -1348,7 +1349,7 @@ Les coûts d’exploitation indispensables pour une production efficace sont pri
 
 <sup>2</sup>
 
-À la place de cette déduction, ils peuvent appliquer une déduction ajustée de l’approvisionnement de base (art. 31, al. 2, LEne). Cette déduction s’obtient en retranchant de la première déduction (al. 1) l’autre électricité de l’approvisionnement de base provenant d’énergies renouvelables qui n’est soutenu ni dans le cadre du système de rétribution de l’injection ni dans un autre cadre. Cette quantité à déduire peut inclure l’électricité provenant d’installations de tiers uniquement si:[^88]
+À la place de cette déduction, ils peuvent appliquer une déduction ajustée de l’approvisionnement de base (art. 31, al. 2, LEne). Cette déduction s’obtient en retranchant de la première déduction (al. 1) l’autre électricité de l’approvisionnement de base provenant d’énergies renouvelables qui n’est soutenu ni dans le cadre du système de rétribution de l’injection ni dans un autre cadre. Cette quantité à déduire peut inclure l’électricité provenant d’installations de tiers uniquement si:[^89]
 
 - a. l’achat se fonde sur des contrats à moyen ou à long terme et que la garantie d’origine relative à cet achat est produite, ou que
 - b. l’électricité a été reprise conformément à l’art. 15 LEne.
@@ -1405,7 +1406,7 @@ En outre, les éléments suivants doivent au moins être présentés dans les ca
 
 <sup>1</sup> L’OFEN peut, dans la décision où il fixe la prime de marché, se réserver la possibilité d’une correction ultérieure.
 
-<sup>2</sup> Si les moyens ne suffisent globalement pas pour une année (art. 36, al. 2, OEne[^89]), l’OFEN réduit proportionnellement la prime de marché de chaque bénéficiaire.
+<sup>2</sup> Si les moyens ne suffisent globalement pas pour une année (art. 36, al. 2, OEne[^90]), l’OFEN réduit proportionnellement la prime de marché de chaque bénéficiaire.
 
 <sup>3</sup> Il verse les primes de marché si possible au cours de l’année de la demande, le cas échéant avec une retenue provisoire partielle des moyens alloués.
 
@@ -1413,9 +1414,9 @@ En outre, les éléments suivants doivent au moins être présentés dans les ca
 
 ###### Art. 96 Restitution
 
-S’il résulte d’une vérification ou d’un contrôle qu’un bénéficiaire a perçu indûment une prime de marché ou une prime de marché trop élevée notamment en raison de fausses indications, l’OFEN exige, jusqu’à cinq ans après le dernier versement, la restitution de la prime perçue en trop pour toutes les années concernées (art. 30, al. 3, de la L du 5 oct. 1990 sur les subventions[^90]).
+S’il résulte d’une vérification ou d’un contrôle qu’un bénéficiaire a perçu indûment une prime de marché ou une prime de marché trop élevée notamment en raison de fausses indications, l’OFEN exige, jusqu’à cinq ans après le dernier versement, la restitution de la prime perçue en trop pour toutes les années concernées (art. 30, al. 3, de la L du 5 oct. 1990 sur les subventions[^91]).
 
-# Chapitre 7a[^91] Contribution aux coûts d’exploitation allouée pour les installations de biomasse
+# Chapitre 7a[^92] Contribution aux coûts d’exploitation allouée pour les installations de biomasse
 
 ## Section 1 Motif d’exclusion et taux de contribution
 
@@ -1431,7 +1432,7 @@ Tant que l’exploitant obtient, pour une installation, un financement des frais
 
 <sup>3</sup> Les taux de contribution sont régulièrement contrôlés et adaptés en cas de modification substantielle des conditions.
 
-<sup>4</sup> La contribution aux coûts d’exploitation est réduite du facteur prévu à l’art. 16, al. 4, pour les exploitants assujettis à l’impôt en application des art. 10 à 13 LTVA[^92].[^93]
+<sup>4</sup> La contribution aux coûts d’exploitation est réduite du facteur prévu à l’art. 16, al. 4, pour les exploitants assujettis à l’impôt en application des art. 10 à 13 LTVA[^93].[^94]
 
 ## Section 2 Ordre de prise en compte et liste d’attente
 
@@ -1503,7 +1504,7 @@ L’organe d’exécution décide l’exclusion d’une installation du soutien 
 
 <sup>3</sup> Une nouvelle demande de contribution aux coûts d’exploitation peut être présentée à tout moment. Cette contribution peut être allouée à nouveau au plus tôt un an après la dernière exclusion ou renonciation.
 
-# Chapitre 8 Évaluation, publication, renseignements, communication de données à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^94], contrôle et mesures
+# Chapitre 8 Évaluation, publication, renseignements, communication de données à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^95], contrôle et mesures
 
 ###### Art. 97 Évaluation
 
@@ -1526,7 +1527,7 @@ En ce qui concerne la rétribution de l’injection, l’OFEN publie les donnée
 - a. nom ou raison de commerce de l’exploitant et emplacement de l’installation;
 - b. agent énergétique utilisé;
 - c. catégorie et type d’installation;
-- d.[^95] montant de la rétribution;
+- d.[^96] montant de la rétribution;
 - e. date de la demande;
 - f. date de mise en service;
 - g. quantité d’électricité rétribuée;
@@ -1559,9 +1560,9 @@ En ce qui concerne les contributions aux coûts d’exploitation, l’OFEN publi
 - a. nom ou raison de commerce de l’exploitant et emplacement de l’installation;
 - b. catégorie et type d’installation;
 - c. montant de la contribution aux coûts d’exploitation;
-- d. quantité d’électricité rétribuée.[^96]
+- d. quantité d’électricité rétribuée.[^97]
 
-<sup>6</sup> Pour les installations d’une puissance inférieure à 30 kW, la publication relative aux contributions aux coûts d’exploitation visée à l’al. 5 est anonyme.[^97]
+<sup>6</sup> Pour les installations d’une puissance inférieure à 30 kW, la publication relative aux contributions aux coûts d’exploitation visée à l’al. 5 est anonyme.[^98]
 
 <sup>7</sup>
 
@@ -1573,7 +1574,7 @@ En ce qui concerne les rétributions uniques pour les installations visées à l
 - d. production annuelle d’électricité attendue et production d’électricité attendue pour le semestre d’hiver lors du dépôt de la demande;
 - e. moyenne de la production annuelle d’électricité et moyenne de la production d’électricité pour le semestre d’hiver effectivement mesurées au moment de la fixation définitive de la rétribution unique;
 - f. montant définitif de la rétribution unique;
-- g. part de l’encouragement par rapport aux coûts d’investissement imputables.[^98]
+- g. part de l’encouragement par rapport aux coûts d’investissement imputables.[^99]
 
 ###### Art. 99 Renseignements
 
@@ -1597,7 +1598,7 @@ Les cantons et les communes traitent les données reçues de manière confidenti
 
 ###### Art. 100 Communication de données à l’OFDF
 
-Pour l’exécution de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^99], l’OFEN communique à l’OFDF les données ci-après relatives aux exploitants d’installation qui produisent de l’électricité à partir de biomasse:
+Pour l’exécution de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^100], l’OFEN communique à l’OFDF les données ci-après relatives aux exploitants d’installation qui produisent de l’électricité à partir de biomasse:
 
 - a. nom et adresse des personnes physiques et des associations de personnes, ou raison de commerce et siège des personnes morales;
 - b. indications sur le genre, la quantité et la provenance des matières premières biogènes;
@@ -1623,7 +1624,7 @@ Pour les installations qui perçoivent une rétribution de l’injection selon l
 
 ###### Art. 103 Disposition transitoire relative à la réduction de la liste d’attente pour les autres techniques de production
 
-Les projets qui, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version du 2 décembre 2016[^100], ont progressé dans la liste d’attente jusqu’au 31 octobre 2016 en raison de l’avis complet de mise en service ou de l’avis d’avancement du projet ou, pour les petites installations hydroélectriques et les installations éoliennes, en raison du second avis d’avancement du projet, sont pris en compte selon l’ordre suivant:
+Les projets qui, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version du 2 décembre 2016[^101], ont progressé dans la liste d’attente jusqu’au 31 octobre 2016 en raison de l’avis complet de mise en service ou de l’avis d’avancement du projet ou, pour les petites installations hydroélectriques et les installations éoliennes, en raison du second avis d’avancement du projet, sont pris en compte selon l’ordre suivant:
 
 - a. les projets qui ont progressé jusqu’au 31 octobre 2015: en fonction de la date d’annonce;
 - b. les projets qui ont progressé jusqu’au 31 octobre 2016: en fonction de la date d’annonce.
@@ -1644,7 +1645,7 @@ Les projets qui, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch
 
 <sup>1</sup> Les exploitants qui doivent vendre leur électricité eux-mêmes (art. 14) sont tenus de passer à la commercialisation directe au plus tard deux ans après l’entrée en vigueur de la présente ordonnance.
 
-<sup>2</sup> L’art. 16, al. 4, s’applique à l’électricité produite à partir du 1<sup>er</sup> janvier 2019.[^101]
+<sup>2</sup> L’art. 16, al. 4, s’applique à l’électricité produite à partir du 1<sup>er</sup> janvier 2019.[^102]
 
 ###### Art. 106 Disposition transitoire relative à l’agrandissement ou à la rénovation ultérieurs de petites installations hydroélectriques et d’installations de biomasse
 
@@ -1654,9 +1655,9 @@ La réduction du taux de rétribution visée à l’art. 28, al. 5, ne s’appli
 
 Les projets et les installations qui ont déjà été annoncés pour la rétribution du courant injecté à prix coûtant selon l’ancien droit et pour lesquels un avis de mise en service ou un avis d’avancement du projet ou, pour les petites installations hydroélectriques, le second avis complet d’avancement du projet a été transmis le 31 décembre 2017 au plus tard sont pris en compte en fonction de la date de dépôt de cet avis, dans la mesure où une demande de contribution d’investissement est déposée auprès de l’OFEN pour ces projets au plus tard le 31 mars 2018.
 
-###### Art. 108[^102]
+###### Art. 108[^103]
 
-###### Art. 108a[^103] Disposition transitoire relative à la modification du 24 novembre 2021
+###### Art. 108a[^104] Disposition transitoire relative à la modification du 24 novembre 2021
 
 Les installations existantes qui ont été ou seront complètement remplacées et qui ont reçu avant le 1<sup>er</sup> janvier 2022 une décision positive concernant la participation au système de rétribution de l’injection ou une garantie de principe concernant une contribution d’investissement, continuent d’être considérées comme de nouvelles installations.
 
@@ -1708,7 +1709,7 @@ Annexe 1.1
 | >50 | 1,2 |
 
 - 2.4 Bonus d’aménagement des eaux
-- 2.4.1 Si la part de l’aménagement des eaux, y compris les conduites sous pression, réalisée selon l’état de la technique est inférieure à 20 % de l’ensemble des coûts d’investissement du projet, il n’existe aucun droit à un bonus d’aménagement des eaux. Si cette part est supérieure à 50 %, le droit au bonus complet est donné. Entre 20 et 50 %, le calcul repose sur une interpolation linéaire selon le graphique ci-dessous. Les mesures visées à l’art. 83*a* LEaux[^104] ou visées à l’art. 10 LFSP[^105] ne sont pas imputables pour le bonus.
+- 2.4.1 Si la part de l’aménagement des eaux, y compris les conduites sous pression, réalisée selon l’état de la technique est inférieure à 20 % de l’ensemble des coûts d’investissement du projet, il n’existe aucun droit à un bonus d’aménagement des eaux. Si cette part est supérieure à 50 %, le droit au bonus complet est donné. Entre 20 et 50 %, le calcul repose sur une interpolation linéaire selon le graphique ci-dessous. Les mesures visées à l’art. 83*a* LEaux[^105] ou visées à l’art. 10 LFSP[^106] ne sont pas imputables pour le bonus.
 - 2.4.2 Les centrales de dotation n’ont pas droit au bonus d’aménagement des eaux. Les installations d’exploitation accessoire d’une puissance supérieure à 100 kW n’ont droit au bonus d’aménagement des eaux que pour la part allant jusqu’à une puissance équivalente de 100 kW.
 
 [Bild]
@@ -1725,7 +1726,7 @@ Annexe 1.1
 | >300 kW | 3,0 | 1,6 |
 
 - 2.5 Taux de rétribution maximum
-- [tab] Le taux de rétribution maximum, bonus compris, est de 32,4 ct./kWh.
+- Le taux de rétribution maximum, bonus compris, est de 32,4 ct./kWh.
 - 2.6 Paiements partiels et décompte
 - 2.6.1 La rétribution est décomptée à la fin de l’année civile sur la base du taux de rétribution pour l’année concernée et de l’électricité enregistrée.
 - 2.6.2 Les éventuels paiements partiels préalables sont effectués sur la base du taux de rétribution de l’année précédente ou, pour les installations qui ne sont pas en service depuis une année civile complète, sur la base des valeurs de planification du ch. 5.1.
@@ -1740,8 +1741,8 @@ Le taux de rétribution applicable aux installations qui ont fait l’objet d’
   - N0: moyenne de la production nette:
   - – des cinq années civiles précédant le premier agrandissement ou la première rénovation effectués à partir de 2018, ou
   - – des années civiles qui, jusqu’au moment du premier agrandissement ou de la première rénovation effectués à partir de 2018, se sont écoulées depuis la mise en service, ou depuis l’agrandissement ou la rénovation précédents, pour autant qu’il se soit écoulé moins de cinq années civiles;
-- N1: production nette après l’agrandissement;
-- V1: taux de rétribution calculé selon le ch. 2 sur la base de la production nette totale réalisée après l’agrandissement ou la rénovation.
+  - N1: production nette après l’agrandissement;
+  - V1: taux de rétribution calculé selon le ch. 2 sur la base de la production nette totale réalisée après l’agrandissement ou la rénovation.
 
 ## 4 Durée de rétribution
 
@@ -1785,10 +1786,10 @@ Le taux de rétribution applicable aux installations qui ont fait l’objet d’
 - 6.1 L’exploitant qui, pour son installation, a reçu une décision positive et a transmis le premier avis complet d’avancement du projet selon l’ancien droit au plus tard le 31 décembre 2017 est soumis aux dispositions déterminantes au moment de la transmission de cet avis, tant en ce qui concerne la durée de rétribution que son calcul. Les dispositions transitoires en vigueur jusqu’au 31 décembre 2017 ne sont pas applicables.
 - 6.2 L’exploitant qui, pour son installation, a reçu une décision positive jusqu’au 31 décembre 2013 et a effectivement réalisé le premier avancement du projet est soumis aux dispositions déterminantes au moment de la réalisation de cet avancement, tant en ce qui concerne la durée de rétribution que son calcul. Les dispositions transitoires en vigueur jusqu’au 31 décembre 2017 ne sont pas applicables.
 - 6.3
-  Pour les installations qui ont progressé dans la liste d’attente en raison du second avis complet d’avancement du projet, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version du 2 décembre 2016[^106], l’avis de mise en service est transmis dans les délais suivants:
+  Pour les installations qui ont progressé dans la liste d’attente en raison du second avis complet d’avancement du projet, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version du 2 décembre 2016[^107], l’avis de mise en service est transmis dans les délais suivants:
   - a. au plus tard six ans après réception de la décision positive si l’exploitant l’a reçue le 31 décembre 2015 au plus tard;
   - b. au plus tard le 31 décembre 2019 si l’exploitant a reçu la décision positive entre le 1<sup>er</sup> janvier 2016 et le 1<sup>er</sup> janvier 2017.
-- 6.4 Une limitation de la production en raison d’une charge administrative n’entraîne pas, pour une installation qui bénéficie, sur la base de l’art. 3*a*de l’ordonnance du 7 décembre 1998 sur l’énergie[^107], d’une rétribution du courant injecté à prix coûtant ou qui a reçu une décision positive, son exclusion du système de rétribution de l’injection.
+- 6.4 Une limitation de la production en raison d’une charge administrative n’entraîne pas, pour une installation qui bénéficie, sur la base de l’art. 3*a*de l’ordonnance du 7 décembre 1998 sur l’énergie[^108], d’une rétribution du courant injecté à prix coûtant ou qui a reçu une décision positive, son exclusion du système de rétribution de l’injection.
 - 6.5 Pour les installations qui bénéficient, sur la base de l’art. 3*a*de l’ordonnance du 7 décembre 1998 sur l’énergie, d’une rétribution du courant injecté à prix coûtant ou qui ont reçu une décision positive et qui ne peuvent pas respecter les exigences minimales pour des motifs qui ne leur sont pas imputables, la rétribution continue d’être versée pour une durée équivalant au maximum à un tiers de la durée de rétribution si aucune mesure n’est possible pour remédier à cette situation. Si elles ne respectent pas les exigences minimales une nouvelle fois par la suite, elles sont exclues du système de rétribution de l’injection. Cette règle s’applique également pour l’année 2018.
 - 6.6 Les années durant lesquelles une sécheresse supérieure à la moyenne constitue le motif visé au ch. 6.5 ne sont pas prises en compte dans le calcul du tiers de la durée de rétribution.
 
@@ -1846,13 +1847,13 @@ Annexe 1.2
 -
   L’avis de mise en service comporte au moins les données et les documents suivants:
   - a. date de mise en service;
-  - b. procès-verbal de reprise, comprenant un descriptif technique détaillé ou un rapport de sécurité au sens de l’art. 37 de l’ordonnance du 7 novembre 2001 sur les installations à basse tension (OIBT)[^108], y compris les procès-verbaux de mesure et de contrôle;
+  - b. procès-verbal de reprise, comprenant un descriptif technique détaillé ou un rapport de sécurité au sens de l’art. 37 de l’ordonnance du 7 novembre 2001 sur les installations à basse tension (OIBT)[^109], y compris les procès-verbaux de mesure et de contrôle;
   - c. modifications éventuelles par rapport aux données figurant dans la demande;
-  - d. certificat de conformité attestant les données de l’installation conformément à l’art. 2, al. 2, de l’ordonnance du DETEC du 1<sup>er</sup> novembre 2017 sur la garantie d’origine et le marquage de l’électricité (OGOM)[^109].
+  - d. certificat de conformité attestant les données de l’installation conformément à l’art. 2, al. 2, de l’ordonnance du DETEC du 1<sup>er</sup> novembre 2017 sur la garantie d’origine et le marquage de l’électricité (OGOM)[^110].
 
 ## 5 Dispositions transitoires relatives aux installations mises en service avant le 1<sup>er</sup> janvier 2013
 
-- 5.1 Pour les installations qui ont été mises en service au plus tard le 31 décembre 2012 et pour lesquelles un avis de mise en liste d’attente a été délivré au plus tard le 31 juillet 2013 (art. 72, al. 4, LEne), la définition des installations, les catégories d’installations et le calcul de la rétribution sont régis par l’appendice 1.2, ch. 1, 2, 3.1.1, 3.2 et 3.4*a* de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version en vigueur à partir du 1<sup>er</sup> janvier 2017[^110]. Les dispositions transitoires en vigueur jusqu’au 31 décembre 2017 ne sont pas applicables.
+- 5.1 Pour les installations qui ont été mises en service au plus tard le 31 décembre 2012 et pour lesquelles un avis de mise en liste d’attente a été délivré au plus tard le 31 juillet 2013 (art. 72, al. 4, LEne), la définition des installations, les catégories d’installations et le calcul de la rétribution sont régis par l’appendice 1.2, ch. 1, 2, 3.1.1, 3.2 et 3.4*a* de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version en vigueur à partir du 1<sup>er</sup> janvier 2017[^111]. Les dispositions transitoires en vigueur jusqu’au 31 décembre 2017 ne sont pas applicables.
 - 5.2 Pour les installations intégrées, l’avis de mise en service comporte des photos du générateur solaire pendant et après la construction permettant de déterminer qu’il s’agit d’une installation intégrée.
 
 ## 6 Disposition transitoire relative à la modification du 23 novembre 2022
@@ -1980,7 +1981,7 @@ Annexe 1.3
 
 - 6.1 L’exploitant qui, pour son installation, a reçu une décision positive et a transmis le premier avis complet d’avancement du projet selon l’ancien droit au plus tard le 31 décembre 2017 est soumis aux dispositions déterminantes au moment de la transmission de cet avis, tant en ce qui concerne la durée de rétribution que son calcul. Les dispositions transitoires en vigueur jusqu’au 31 décembre 2017 ne sont pas applicables.
 - 6.2
-  Pour les installations qui ont progressé dans la liste d’attente en raison du second avis complet d’avancement du projet, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version du 2 décembre 2016[^111], l’avis de mise en service est transmis dans les délais suivants:
+  Pour les installations qui ont progressé dans la liste d’attente en raison du second avis complet d’avancement du projet, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version du 2 décembre 2016[^112], l’avis de mise en service est transmis dans les délais suivants:
   - a. au plus tard sept ans après réception de la décision positive si l’exploitant l’a reçue le 31 décembre 2015 au plus tard;
   - b. au plus tard le 31 décembre 2019 si l’exploitant a reçu la décision positive entre le 1<sup>er</sup> janvier 2016 et le 1<sup>er</sup> janvier 2017.
 
@@ -2065,12 +2066,12 @@ Annexe 1.4
   L’avis de mise en service comporte au minimum les éléments suivants:
   - a. date de mise en service;
   - b. modifications éventuelles par rapport aux données figurant dans la demande ou dans l’avis d’avancement du projet;
-  - c. confirmation de l’Office fédéral de topographie que le responsable de projet lui a remis toutes les géodonnées utiles au traitement, conformément à la loi du 5 octobre 2007 sur la géoinformation[^112].
+  - c. confirmation de l’Office fédéral de topographie que le responsable de projet lui a remis toutes les géodonnées utiles au traitement, conformément à la loi du 5 octobre 2007 sur la géoinformation[^113].
 
 ## 7 Dispositions transitoires
 
 - 7.1 L’exploitant qui, pour son installation, a reçu une décision positive et a transmis l’avis complet d’avancement du projet selon l’ancien droit avant le 1<sup>er</sup> janvier 2018 bénéficie d’une durée de rétribution de 20 ans.
-- 7.2 Pour les installations qui ont progressé dans la liste d’attente en raison de l’avis complet d’avancement du projet, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie dans sa version du 2 décembre 2016[^113], l’avis de mise en service doit être transmis le 31 décembre 2029 au plus tard.
+- 7.2 Pour les installations qui ont progressé dans la liste d’attente en raison de l’avis complet d’avancement du projet, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie dans sa version du 2 décembre 2016[^114], l’avis de mise en service doit être transmis le 31 décembre 2029 au plus tard.
 
 Annexe 1.5
 
@@ -2102,7 +2103,7 @@ Annexe 1.5
   - f. gaz de décharge;
   - g. gaz d’épuration, boues brutes de STEP;
   - h. carburants et combustibles biogènes dont la plus-value écologique a déjà été rétribuée par la délivrance d’attestations au sens de la législation sur le CO<sub>2</sub>, à l’exception du carburant biogène pour l’allumage utilisé dans des centrales à énergie totale équipée.
-  - 2.1.3 La période d’évaluation pour les exigences générales est de trois mois.
+- 2.1.3 La période d’évaluation pour les exigences générales est de trois mois.
 - 2.2 Exigences énergétiques minimales
 - 2.2.1 Les exigences énergétiques minimales doivent être respectées au plus tard à compter du début de la troisième année civile complète suivant la mise en service.
 - 2.2.2 La période d’évaluation pour les exigences énergétiques minimales est l’année civile complète.
@@ -2128,7 +2129,7 @@ Annexe 1.5
 
 - 2.3 Exigences écologiques minimales
 - 2.3.1 La période d’évaluation pour les exigences écologiques minimales est de trois mois.
-- 2.3.2 Les carburants biogènes doivent satisfaire aux exigences donnant droit à un allégement fiscal pour les biocarburants au sens de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^114].
+- 2.3.2 Les carburants biogènes doivent satisfaire aux exigences donnant droit à un allégement fiscal pour les biocarburants au sens de l’art. 12*b* de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^115].
 - 2.3.3 En cas de production d’un carburant biogène utilisé directement sur place pour produire de l’électricité, il faut disposer, lors de la mise en service de l’installation, d’une autorisation d’établissement de fabrication avec droit à l’allégement fiscal établie par la Direction générale des douanes.
 - 2.3.4 Si les carburants biogènes sont utilisés pour la propulsion d’une installation de production d’électricité, il faut disposer, au moment de la réception des carburants, d’un numéro de preuve de la Direction générale des douanes pour chaque carburant utilisé.
 - 2.3.5 Lorsque du gaz biogène est prélevé sur le réseau de gaz naturel, les exigences écologiques minimales sont considérées comme remplies si le fournisseur de gaz apporte la preuve que le volume de gaz prélevé l’a été sur le réseau de gaz naturel et a été intégralement sorti du compte de l’office de clearing utilisé par l’industrie gazière en tant que biogaz.
@@ -2139,9 +2140,9 @@ Annexe 1.5
 - 3.1.1 Le taux de rétribution se compose d’une rétribution de base et, si les conditions sont remplies, d’un bonus visé au ch. 3.3 ou au ch. 3.4. Il est recalculé chaque année.
 - 3.1.2 La puissance équivalente de l’installation est déterminante pour le calcul des taux de la rétribution de base et des bonus. Elle correspond au quotient de la production nette (en kWh) par la somme des heures de l’année civile concernée. L’année de mise en service ou d’arrêt de l’installation, le nombre d’heures complètes précédant la mise en service ou suivant l’arrêt de l’installation est déduit dans le calcul de la puissance équivalente.
 - 3.1.3 Les taux de la rétribution de base et des bonus sont déterminés selon une pondération établie sur la base des classes de puissance visées aux ch. 3.2 à 3.4.
-- 3.1.4 Si une centrale électrique à bois utilise également des déchets de bois problématiques désignés comme déchets spéciaux au sens de l’art. 2, al. 2, let. a, de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^115], la part de l’électricité issue de l’utilisation de ces déchets de bois problématiques est rétribuée avec un taux équivalant à la moitié du taux de rétribution. La part est calculée sur la base des teneurs énergétiques utilisées.
+- 3.1.4 Si une centrale électrique à bois utilise également des déchets de bois problématiques désignés comme déchets spéciaux au sens de l’art. 2, al. 2, let. a, de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^116], la part de l’électricité issue de l’utilisation de ces déchets de bois problématiques est rétribuée avec un taux équivalant à la moitié du taux de rétribution. La part est calculée sur la base des teneurs énergétiques utilisées.
 - 3.2 Rétribution de base
-  - Taux de la rétribution de base par classes de puissance en cas de mise en service à partir du 1<sup>er</sup> janvier 2013:
+- Taux de la rétribution de base par classes de puissance en cas de mise en service à partir du 1<sup>er</sup> janvier 2013:
 
 | Classe de puissance | Rétribution de base (ct./kWh) |
 |---|---|
@@ -2152,7 +2153,7 @@ Annexe 1.5
 | > 5 MW | 17,5 |
 
 - 3.3 Bonus pour les centrales électriques à bois
-  - [tab] Taux du bonus pour les centrales électriques à bois par classes de puissance en cas de mise en service à partir du 1<sup>er</sup> janvier 2013:
+- Taux du bonus pour les centrales électriques à bois par classes de puissance en cas de mise en service à partir du 1<sup>er</sup> janvier 2013:
 
 | Classe de puissance | Bonus pour les centrales électriques à bois (ct./kWh) |
 |---|---|
@@ -2245,7 +2246,7 @@ Annexe 1.5
 
 - 9.1 L’exploitant qui, pour son installation, a reçu une décision positive et a transmis l’avis complet d’avancement du projet selon l’ancien droit avant le 1<sup>er</sup> janvier 2018 a droit au bonus de 2,5 ct./kWh pour l’utilisation externe de la chaleur (bonus CCF) conformément à l’ancien droit.
 - 9.2
-  Pour les installations qui ont progressé dans la liste d’attente en raison de l’avis complet d’avancement du projet, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version du 2 décembre 2016[^116], l’avis de mise en service est transmis dans les délais suivants:
+  Pour les installations qui ont progressé dans la liste d’attente en raison de l’avis complet d’avancement du projet, conformément à l’art. 3*g*<sup>bis</sup>, al. 4, let. b, ch. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie, dans sa version du 2 décembre 2016[^117], l’avis de mise en service est transmis dans les délais suivants:
   - a. au plus tard six ans après réception de la décision positive si l’exploitant l’a reçue le 31 décembre 2015 au plus tard;
   - b. au plus tard le 31 décembre 2019 si l’exploitant a reçu la décision positive entre le 1<sup>er</sup> janvier 2016 et le 1<sup>er</sup> janvier 2017.
 - 9.3 Pour les UIOM et les installations d’incinération des boues ainsi que pour les installations au gaz d’épuration et au gaz de décharge qui reçoivent déjà une rétribution selon l’ancien droit, ce dernier s’applique aux conditions d’octroi, aux exigences minimales et à l’exploitation courante.
@@ -2340,8 +2341,8 @@ Annexe 2.1
   - f. accord des propriétaires fonciers;
   - g. catégorie de producteur;
   - h. date de mise en service;
-  - i. procès-verbal de reprise, comprenant un descriptif technique détaillé ou un rapport de sécurité au sens de l’art. 37 OIBT[^117], y compris les procès-verbaux de mesure et de contrôle;
-  - j. certificat de conformité attestant les données de l’installation conformément à l’art. 2, al. 2, OGOM[^118];
+  - i. procès-verbal de reprise, comprenant un descriptif technique détaillé ou un rapport de sécurité au sens de l’art. 37 OIBT[^118], y compris les procès-verbaux de mesure et de contrôle;
+  - j. certificat de conformité attestant les données de l’installation conformément à l’art. 2, al. 2, OGOM[^119];
   - k. pour les installations intégrées: des photos du générateur solaire pendant et après la construction permettant de déterminer qu’il s’agit d’une installation intégrée visée à l’art. 6;
   - l. pour les installations visées à l’art. 7, al. 3: la déclaration que l’exploitant renonce à la rétribution de la contribution liée à la puissance pour la puissance égale ou supérieure à 100 kW;
   - m. déclaration selon laquelle l’installation injecte la totalité de l’électricité produite ou sert à la consommation propre au sens de l’art. 16 LEne.
@@ -2759,7 +2760,7 @@ Annexe 2.5
 - 5.1 Le requérant met gratuitement à la disposition de swisstopo et du canton d’implantation, au plus tard six mois après leur relevé, les géodonnées correspondantes, conformément aux prescriptions techniques de swisstopo.
 - 5.2
   Les géodonnées peuvent être utilisées par:
-  - a. swisstopo conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^119] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^120];
+  - a. swisstopo conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^120] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^121];
   - b. les cantons d’implantation en vertu de leur propre réglementation.
 - 5.3 swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public au plus tard 24 mois après l’achèvement de la prospection et au plus tard 12 mois après l’achèvement de la mise en valeur.
 
@@ -2800,7 +2801,7 @@ Annexe 3
 
 ## 1 Taux d’intérêt calculé
 
-- Le taux d’intérêt calculé correspond au coût moyen pondéré du capital. Sous réserve des dérogations visées au ch. 3, le calcul et la communication de ce taux se fondent sur l’art. 13, al. 3, let. b, et 3<sup>bis</sup>, en relation avec l’annexe 1, de l’ordonnance du 14 mars 2008 sur l’approvisionnement en électricité (OApEl)[^121].
+- Le taux d’intérêt calculé correspond au coût moyen pondéré du capital. Sous réserve des dérogations visées au ch. 3, le calcul et la communication de ce taux se fondent sur l’art. 13, al. 3, let. b, et 3<sup>bis</sup>, en relation avec l’annexe 1, de l’ordonnance du 14 mars 2008 sur l’approvisionnement en électricité (OApEl)[^122].
 
 ## 1a Dérogation au chiffre 1.1 de l’annexe 1 OApEl
 
@@ -2827,7 +2828,7 @@ Annexe 3
   - f. de 0,65 à moins de 0,75 0,7
   - g. de 0,75 à moins de 0,85 0,8
   - h. 0,85 ou plus 0,9
-  - 3.4 Les valeurs limites à prendre en compte pour ce paramètre sont les suivantes: 0,25, 0,35, 0,45, 0,55, 0,65, 0,75 et 0,85.
+- 3.4 Les valeurs limites à prendre en compte pour ce paramètre sont les suivantes: 0,25, 0,35, 0,45, 0,55, 0,65, 0,75 et 0,85.
 
 ## 4 Dérogation au ch. 7 de l’annexe 1 OApEl
 
@@ -2912,7 +2913,7 @@ Annexe 5
 - 3.1.1 Le taux de contribution se compose d’une contribution de base et, si les conditions sont remplies, d’un bonus tel que visé aux ch. 3.3, 3.4 ou 3.5. Le taux de contribution est recalculé chaque année.
 - 3.1.2 La puissance équivalente de l’installation est déterminante pour le calcul des taux de la contribution de base et des bonus. Elle correspond au quotient de la production nette (en kWh) par la somme des heures de l’année civile concernée. L’année de mise en service ou d’arrêt de l’installation, le nombre d’heures complètes précédant la mise en service ou suivant l’arrêt de l’installation est déduit dans le calcul de la puissance équivalente.
 - 3.1.3 Les taux de la contribution de base et des bonus sont déterminés selon une pondération établie sur la base des classes de puissance visées aux ch. 3.2 à 3.5.
-- 3.1.4 Si une centrale électrique à bois utilise également des déchets de bois problématiques désignés comme déchets spéciaux au sens de l’art. 2, al. 2, let. a, de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^122], la part de l’électricité issue de l’utilisation de ces déchets de bois problématiques est rétribuée avec un taux équivalant à la moitié du taux de contribution. La part est calculée sur la base des teneurs énergétiques utilisées.
+- 3.1.4 Si une centrale électrique à bois utilise également des déchets de bois problématiques désignés comme déchets spéciaux au sens de l’art. 2, al. 2, let. a, de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^123], la part de l’électricité issue de l’utilisation de ces déchets de bois problématiques est rétribuée avec un taux équivalant à la moitié du taux de contribution. La part est calculée sur la base des teneurs énergétiques utilisées.
 - 3.2 Taux de la contribution de base
 - Taux de la contribution de base par classe de puissance:
 
@@ -2991,8 +2992,8 @@ Annexe 5
   L’avis de mise en service comporte au moins les éléments suivants:
   - a. date de mise en service;
   - b. modifications éventuelles par rapport au ch. 5.1, si l’installation n’était pas encore en service au moment du dépôt de la demande;
-  - c. procès-verbal de reprise comprenant un descriptif technique détaillé ou un rapport de sécurité au sens de l’art. 37 OIBT[^123], y compris les procès-verbaux de mesure et de contrôle;
-  - d. certificat de conformité attestant les données de l’installation conformément à l’art. 2, al. 2, OGOM[^124].
+  - c. procès-verbal de reprise comprenant un descriptif technique détaillé ou un rapport de sécurité au sens de l’art. 37 OIBT[^124], y compris les procès-verbaux de mesure et de contrôle;
+  - d. certificat de conformité attestant les données de l’installation conformément à l’art. 2, al. 2, OGOM[^125].
 
 [^1]: RS 730.0
 [^2]: RS 730.01
@@ -3068,53 +3069,54 @@ Annexe 5
 [^72]: RS 814.600
 [^73]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
 [^74]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 279).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
 [^77]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^78]: Abrogée par le ch. I de l’O du 27 fév. 2019, avec effet au 1er avr. 2019 (RO 2019 923).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^80]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
-[^81]: Abrogés par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
-[^82]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^83]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
-[^84]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^85]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
-[^86]: Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
-[^87]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^88]: Erratum du 28 déc. 2017 (RO 2017 7783).
-[^89]: RS 730.01
-[^90]: RS 616.1
-[^91]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^92]: RS 641.20
-[^93]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
-[^94]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^95]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 923).
-[^96]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^79]: Abrogée par le ch. I de l’O du 27 fév. 2019, avec effet au 1er avr. 2019 (RO 2019 923).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^81]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
+[^82]: Abrogés par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
+[^83]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^84]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
+[^85]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^86]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
+[^87]: Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^89]: Erratum du 28 déc. 2017 (RO 2017 7783).
+[^90]: RS 730.01
+[^91]: RS 616.1
+[^92]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^93]: RS 641.20
+[^94]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 764).
+[^95]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^96]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 923).
 [^97]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
-[^98]: Introduit par le ch. I de l’O du 17 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 144).
-[^99]: RS 641.61
-[^100]: RO 2016 4617
-[^101]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 923).
-[^102]: Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
-[^103]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 820).
-[^104]: RS 814.20
-[^105]: RS 923.0
-[^106]: RO 2016 4617
-[^107]: RO 2011 4067, 2015 4781
-[^108]: RS 734.27
-[^109]: RS 730.010.1
-[^110]: RO 2010 809 6125, 2011 4067, 2012 607 4555, 2013 3631, 2014 611 3683, 2015 4781, 2016 4617
-[^111]: RO 2016 4617
-[^112]: RS 510.62
-[^113]: RO 2016 4617 ch. I et II
-[^114]: RS 641.61
-[^115]: RS 814.610
-[^116]: RO 2016 4617
-[^117]: RS 734.27
-[^118]: RS 730.010.1
-[^119]: RS 510.62
-[^120]: RS 510.624
-[^121]: RS 734.71
-[^122]: RS 814.610
-[^123]: RS 734.27
-[^124]: RS 730.010.1
+[^98]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 771).
+[^99]: Introduit par le ch. I de l’O du 17 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 144).
+[^100]: RS 641.61
+[^101]: RO 2016 4617
+[^102]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 923).
+[^103]: Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 771).
+[^104]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 820).
+[^105]: RS 814.20
+[^106]: RS 923.0
+[^107]: RO 2016 4617
+[^108]: RO 2011 4067, 2015 4781
+[^109]: RS 734.27
+[^110]: RS 730.010.1
+[^111]: RO 2010 809 6125, 2011 4067, 2012 607 4555, 2013 3631, 2014 611 3683, 2015 4781, 2016 4617
+[^112]: RO 2016 4617
+[^113]: RS 510.62
+[^114]: RO 2016 4617 ch. I et II
+[^115]: RS 641.61
+[^116]: RS 814.610
+[^117]: RO 2016 4617
+[^118]: RS 734.27
+[^119]: RS 730.010.1
+[^120]: RS 510.62
+[^121]: RS 510.624
+[^122]: RS 734.71
+[^123]: RS 814.610
+[^124]: RS 734.27
+[^125]: RS 730.010.1
