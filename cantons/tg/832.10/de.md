@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.10"
 title: "Krankenversicherungsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237395/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17636"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 832.10
 
 Krankenversicherungsverordnung * (TG KVV)
-vom 20. Dezember 2011 (Stand 1. Januar 2024)
+vom 20. Dezember 2011 (Stand 1. Juli 2024)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -50,7 +50,7 @@ TG KVV
 Verlustscheine und gleichwertige Rechtstitel
 1 Als Verlustscheine und einem Verlustschein gleichwertige Rechtstitel gelten: *
 1. * definitiver Verlustschein nach Art. 149 oder Art. 265 des Bundesgesetzes über
-Schuldbetreibung und Konkurs (SchKG)1)
+Schuldbetreibung und Konkurs (SchKG)3)
 2.
 Pfändungsurkunde nach Art. 115 Abs. 1 SchKG, wenn kein pfändbares Vermögen vorhanden ist, und nach Art. 115 Abs. 2 SchKG (provisorischer Verlustschein)
 3.
@@ -80,7 +80,7 @@ oder gleichwertigen Rechtstitel, hat sie gegenüber früheren Wohnsitz- und Aufe
 der Forderungsentstehung. *
 2 Von der Gemeinde übernommene Ausstände sind vom Versicherten zurückzuerstatten. *
 
-1)
+3)
 
 2
 
@@ -350,10 +350,10 @@ Auskunft
 1 Personen, die Leistungen der Restkostenfinanzierung beanspruchen, haben alle
 Personen und Stellen, namentlich Pflegeheime, Ärzte und Ärztinnen, Versicherungen sowie Organe der Sozialversicherungen zu ermächtigen, die für die Abklärung
 von Leistungsansprüchen erforderlichen Auskünfte zu erteilen.
-§ 35
-Verfahren
-1 Gegen Entscheide über Leistungen der Restfinanzierung kann bei der kantonalen
-Ausgleichskasse innert 30 Tagen schriftlich Einsprache erhoben werden. Die Einsprache muss einen Antrag und eine Begründung enthalten sowie die Beweise anführen.
+§ 35–36 * …
+§ 37
+Rückforderung
+1 Zu Unrecht ausgerichtete Beiträge für die Restfinanzierung sind zurückzuerstatten.
 
 9
 
@@ -361,12 +361,6 @@ Ausgleichskasse innert 30 Tagen schriftlich Einsprache erhoben werden. Die Einsp
 
 TG KVV
 
-§ 36
-Rechtsmittel
-1 Zur Beurteilung von Rekursen gegen Einspracheentscheide der kantonalen Ausgleichskasse ist das Departement für Finanzen und Soziales zuständig.
-§ 37
-Rückforderung
-1 Zu Unrecht ausgerichtete Beiträge für die Restfinanzierung sind zurückzuerstatten.
 § 38
 Abrechnung gegenüber den Gemeinden
 1 Die kantonale Ausgleichskasse erstellt die Schlussabrechnung über die Restfinanzierung pro Kalenderjahr zuhanden des Departementes für Finanzen und Soziales jeweils bis zum 31. Januar. Für die Abrechnung gegenüber den Gemeinden sind die
@@ -388,6 +382,10 @@ umfasst. Für die Rechnungslegung ist das aktuelle Finanzmanual des Spitex Verba
 2 Dem Kostenträger Pflege werden nur Leistungen der ambulanten Pflege gemäss
 Art. 25a Abs. 1 KVG zugeordnet. Die Akut- und Übergangspflege gemäss Art. 25a
 Abs. 2 KVG ist als separater Kostenträger zu führen. *
+§ 41
+Bedarfserfassungssysteme
+1 Die Leistungserbringer verwenden für die Bedarfsabklärung der ambulanten
+Langzeitpflege das Bedarfsabklärungssystem interRAI HC Schweiz oder ein vergleichbares, von unabhängiger Seite validiertes Bedarfserfassungssystem. Ausgenommen sind Leistungen der isolierten Wundbehandlung, der Wochenbettbetreuung, der Stillberatung sowie die in separaten Tarifverträgen abschliessend bezeichneten speziellen Leistungen der Ligen. *
 
 1)
 
@@ -399,13 +397,11 @@ TG KVV
 
 832.10
 
-§ 41
-Bedarfserfassungssysteme
-1 Die Leistungserbringer verwenden für die Bedarfsabklärung der ambulanten
-Langzeitpflege das Bedarfsabklärungssystem interRAI HC Schweiz oder ein vergleichbares, von unabhängiger Seite validiertes Bedarfserfassungssystem. Ausgenommen sind Leistungen der isolierten Wundbehandlung, der Wochenbettbetreuung, der Stillberatung sowie die in separaten Tarifverträgen abschliessend bezeichneten speziellen Leistungen der Ligen. *
-2 Für die Leistungserfassung im Tagesheim und in bewilligten Tages- und Nachtstrukturen im Pflegeheim ist ein vereinfachtes Bedarfsabklärungssystem zu verwenden. Die Restfinanzierung gemäss Art. 25a Abs. 5 KVG ist geschuldet, wenn das
+Für die Leistungserfassung im Tagesheim und in bewilligten Tages- und Nachtstrukturen im Pflegeheim ist ein vereinfachtes Bedarfsabklärungssystem zu verwenden. Die Restfinanzierung gemäss Art. 25a Abs. 5 KVG ist geschuldet, wenn das
 Bedarfsabklärungssystem RAI D/N oder weitere, von unabhängiger Seite validierte
 Bedarfsabklärungssysteme verwendet werden. *
+2
+
 § 42
 Datenerhebung
 1 Die Leistungserbringer geben die für die Festlegung der anrechenbaren Kosten und
@@ -425,6 +421,12 @@ Nachtstrukturen für Menschen mit physischen, psychischen, sozialen oder kogniti
 gestützt auf das Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)1) oder gestützt auf die Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)2) erhalten, beträgt Fr. 60, in einer vom Kanton
 oder von der Gemeinde bewilligten Tages- und Nachtstruktur im Pflegeheim
 Fr. 40. *
+2 Der Mindestbeitrag pro ausgelieferte Mahlzeit beträgt einen Franken.
+3 Der Mindestbeitrag für vom Departement anerkannte, ambulante gemeinnützige
+Entlastungsdienste für die Entlastung von pflegenden und betreuenden Angehörigen
+von Menschen mit physischen, psychischen, sozialen oder kognitiven Einschränkungen pro Betreuungsstunde zu Hause berücksichtigt die wirtschaftliche Leistungsfähigkeit des Bezügers oder der Bezügerin. Er beträgt mindestens Fr. 15 für höchstens
+48 Stunden pro Monat. Die Gemeinden wenden die zwischen dem Spitex Verband
+Thurgau mit den Entlastungsdiensten vereinbarten Tarife an. *
 1)
 2)
 
@@ -437,13 +439,7 @@ RB 850.6
 
 TG KVV
 
-Der Mindestbeitrag pro ausgelieferte Mahlzeit beträgt einen Franken.
 Der Mindestbeitrag für vom Departement anerkannte, ambulante gemeinnützige
-Entlastungsdienste für die Entlastung von pflegenden und betreuenden Angehörigen
-von Menschen mit physischen, psychischen, sozialen oder kognitiven Einschränkungen pro Betreuungsstunde zu Hause berücksichtigt die wirtschaftliche Leistungsfähigkeit des Bezügers oder der Bezügerin. Er beträgt mindestens Fr. 15 für höchstens
-48 Stunden pro Monat. Die Gemeinden wenden die zwischen dem Spitex Verband
-Thurgau mit den Entlastungsdiensten vereinbarten Tarife an. *
-4 Der Mindestbeitrag für vom Departement anerkannte, ambulante gemeinnützige
 Organisationen beträgt für Begleitetes Wohnen inkl. Alltags- und Sozialberatung
 von Menschen mit physischen, psychischen, sozialen oder kognitiven Einschränkungen: *
 1.
@@ -457,8 +453,7 @@ für Sozialberatung durch die Beratungsstelle Fr. 15 pro Beratungsstunde für
 bis zu drei persönliche Beratungen pro Haushalt und Jahr.
 5 Das Departement regelt die Einzelheiten für die Anerkennung von ambulanten
 gemeinnützigen Organisationen. *
-2
-3
+4
 
 § 44a * Gemeindebeiträge an Hebammen
 1 Der Beitrag der Gemeinden an die Gewährleistung der Versorgungspflicht der
@@ -473,13 +468,6 @@ Kanton.
 4 Sie stellen die zeitgerechte Vermittlung und Leistungserbringung über einen Pikettdienst während 365 Tagen pro Jahr, und wo angezeigt den Beizug von Dolmetscherdiensten, sicher. Sie gewährleisten die Kontinuität der Versorgung für Mutter und
 Kind, insbesondere stellen sie die Koordination zu weiteren Dienstleistungen der
 Versorgungskette sicher.
-
-12
-
-TG KVV
-
-832.10
-
 § 44b * Abrechnungen der beitragsberechtigten Organisationen
 1 Die Organisation führt für die Beiträge der Gemeinden gemäss § 25 TG KVG und
 gemäss § 44 in der periodischen Rechnungsstellung als elektronische Zusammenstellung für die administrative Rechnungsprüfung durch die Gemeinde auf:
@@ -490,13 +478,22 @@ Name, Vorname, Adresse und Geburtsdatum der Leistungsbezügerinnen und
 Datum des Leistungsbeginns und -endes in der Rechnungsperiode
 3.
 Total der für die Gemeinde in der Rechnungsperiode abgerechneten Beitragssumme sowie die beitragsberechtigten Stunden je Leistungsbereich
-2 Bis zum 31. Januar des Folgejahres stellt die Organisation der Gemeinde sowie der
+
+12
+
+TG KVV
+
+832.10
+
+Bis zum 31. Januar des Folgejahres stellt die Organisation der Gemeinde sowie der
 Dienststelle für Statistik eine Zusammenstellung für das Gesamtjahr zu. Diese enthält für die Gemeinde die Angaben gemäss Abs. 1 sowie für die Dienststelle für Statistik die Angaben gemäss Abs. 1 Ziff. 3.
 3 Die Gemeinden können in den Leistungsvereinbarungen auf die Angaben in der
 Rechnungsstellung sowie auf eine Zusammenstellung für das Gesamtjahr teilweise
 oder vollständig verzichten.
 4 Dienststellen und Kontrollorgane der Gemeinden haben uneingeschränktes Einsichtsrecht in alle Dokumente, die in Zusammenhang mit ihren Beitragsleistungen
 stehen.
+2
+
 § 44c *
 Berechnung Kantonsbeitrag
 1 Zur Geltendmachung des Kantonsbeitrags reicht die Gemeinde der kantonalen Finanzverwaltung das Erhebungsformular elektronisch und in Papierform bis zum
@@ -783,22 +780,19 @@ eine zweckmässige Investitionsplanung zu führen.
 
 SR 832.104
 
-TG KVV
-
 832.10
+
+TG KVV
 
 § 64
 Universitäre Lehre und Forschung
 1 Die Abgeltung von Leistungen für universitäre Lehre und Forschung gemäss § 37
 des Gesetzes erfolgt nach Massgabe der Ostschweizer Spitalvereinbarung vom
 17. August 2011.
-§ 65
-Nicht universitäre Aus- und Weiterbildung
-1 Die zugelassenen Leistungserbringer haben gesamthaft mindestens ihren Bedarf an
-Pflegefachpersonen der Tertiärstufe und der Sekundarstufe II auszubilden. Sie können zu diesem Zweck Ausbildungskooperationen bilden.
-2 Das Departement legt nach Anhörung der Leistungserbringer den Bedarf fest. Wird
-die jährliche Ausbildungsleistung ein Jahr nach Festlegung des Bedarfs nicht erreicht, ordnet der Regierungsrat Massnahmen zulasten jener Leistungserbringer an,
-welche diese Leistung nicht erreichen. *
+§ 65 *
+
+…
+
 § 66
 Weitere gemeinwirtschaftliche Leistungen
 1 Der Regierungsrat kann an die folgenden gemeinwirtschaftlichen Leistungen von
@@ -827,6 +821,10 @@ zum 31. Januar beim Amt für Gesundheit einzureichen. *
 Abrechnung und Auszahlung
 1 Abgeltung und Rechnungsabwicklung für stationäre Leistungen durch den Kanton
 basieren auf den mit den Krankenversicherern vereinbarten und kontrollierten Einzelabrechnungen pro Fall.
+2 Der Datenaustausch betreffend Kostengutsprache, Indikationsentscheid und Rechnungsabwicklung erfolgt elektronisch. Das Amt für Gesundheit regelt die Einzelheiten der Einführung und die Übergangsfristen. *
+3 Die Rechnungen haben zusätzlich zu den mit den Krankenversicherern vereinbarten Angaben bei Notfallbehandlungen, Kostengutsprache- oder Indikationsentscheiden den entsprechenden Identifikator zu beinhalten.
+4 Bezüglich Leistungs- und Rechnungsprüfung ist der kantonsärztliche Dienst dem
+Vertrauensarzt der Krankenversicherung gleichgestellt.
 
 21
 
@@ -834,12 +832,8 @@ basieren auf den mit den Krankenversicherern vereinbarten und kontrollierten Ein
 
 TG KVV
 
-Der Datenaustausch betreffend Kostengutsprache, Indikationsentscheid und Rechnungsabwicklung erfolgt elektronisch. Das Amt für Gesundheit regelt die Einzelheiten der Einführung und die Übergangsfristen. *
-3 Die Rechnungen haben zusätzlich zu den mit den Krankenversicherern vereinbarten Angaben bei Notfallbehandlungen, Kostengutsprache- oder Indikationsentscheiden den entsprechenden Identifikator zu beinhalten.
-4 Bezüglich Leistungs- und Rechnungsprüfung ist der kantonsärztliche Dienst dem
-Vertrauensarzt der Krankenversicherung gleichgestellt.
-5 Rechnungsabwicklung und Reporting von gemeinwirtschaftlichen Leistungen werden im Leistungsauftrag geregelt.
-2
+Rechnungsabwicklung und Reporting von gemeinwirtschaftlichen Leistungen werden im Leistungsauftrag geregelt.
+5
 
 § 69
 Aufsicht
@@ -856,29 +850,87 @@ Verordnete Medikamente
 3 Die Einzelheiten legt eine Regelung fest, welche der Thurgauische Apothekerverein und die Thurgauische Ärztegesellschaft vereinbaren.
 4 Diese Regelung ist dem Departement zur Genehmigung zu unterbreiten.
 
-7. Übergangs- und Schlussbestimmungen
-§ 71 *
+6a. Nicht universitäre Aus- und Weiterbildung *
+§ 70a *
+
+Festlegung des Bedarfs für die nicht universitäre Aus- und Weiterbildung
+1 Der Regierungsrat legt den Aus- und Weiterbildungsbedarf fest für diejenigen
+Leistungserbringer der kantonalen Spitalliste, der Pflegeheimliste und der
+Organisationen der Krankenpflege und Hilfe zu Hause, die zulasten der Obligatorischen Krankenpflegeversicherung (OKP) tätig sein dürfen.
+2 Der Bedarf wird differenziert nach Gesundheitsberuf und Versorgungsbereich.
+3 Berechnungsgrundlagen für den Bedarf sind die Statistiken des Bundesamtes für
+Statistik der Vorjahre, die Bedarfsplanung des Schweizerischen Gesundheitsobservatoriums (Obsan) und die Planungen für den Kanton Thurgau.
 
 22
-
-…
 
 TG KVV
 
 832.10
 
+§ 70b *
+
+Festlegung der Ausbildungskapazitäten für die nicht universitären Ausund Weiterbildungen
+1 Der Regierungsrat legt die Ausbildungskapazitäten für jeden Leistungserbringer
+fest.
+2 Die Ausbildungskapazitäten werden differenziert nach Gesundheitsberufen und
+Versorgungsbereichen.
+3 Die Leistungserbringer bilden die Fachpersonen gemäss der ihnen zugewiesenen
+Ausbildungskapazität aus. Sie können zu diesem Zweck Ausbildungskooperationen
+bilden.
+§ 70c *
+
+Kriterien für die Ausbildungskapazitäten für die nicht universitären Ausund Weiterbildungen
+1 Der Regierungsrat legt die Ausbildungskapazitäten für die Versorgungsbereiche
+Akutsomatik, Psychiatrie, Rehabilitation, stationäre Langzeitpflege und ambulante
+Langzeitpflege des entsprechenden Gesundheitsberufes fest.
+2 Die Ausbildungskapazitäten werden für jeden Gesundheitsberuf aufgrund des Bedarfs festgelegt.
+3 Zusätzlich zum Bedarf können insbesondere folgende Kriterien berücksichtigt werden:
+1.
+Anteil der bestehenden Vollzeitäquivalente
+2.
+Anteil der vollständig ausserkantonal aus- und weitergebildeten Fachpersonen
+3.
+Anteil der aus dem Ausland rekrutierten aus- und weitergebildeten Fachpersonen
+4.
+Aufbau von Strukturen zur Ausbildung
+4 Innerhalb der Versorgungsbereiche werden die Ausbildungskapazitäten je Gesundheitsberuf auf die Leistungserbringer aufgeteilt. Dies erfolgt je nach Leistungsbereich insbesondere unter Berücksichtigung der Vollzeitäquivalente, der Betten gemäss Betriebsbewilligung oder der zulasten der Sozialversicherungen verrechneten
+Leistungen.
+§ 70f *
+Beitrag an die praktische Ausbildung
+1 Der Kanton leistet an die praktische Ausbildung für den Beruf Pflegefachmann und
+Pflegefachfrau folgende Beiträge:
+1.
+Fr. 400 pro Praktikumswoche
+2.
+Fr. 550 pro Praktikumswoche für die Ausbildung in einer nachgewiesenen
+Kooperation
+2 Die Leistungserbringer reichen dem Amt für Gesundheit die Daten der erbrachten
+Ausbildungsleistungen gemäss den Vorgaben bis zum 15. März des Folgejahres ein.
+3 Wer die Daten nicht rechtzeitig einreicht, verwirkt seinen Anspruch auf Beiträge an
+die praktische Ausbildung.
+
+23
+
+832.10
+
+TG KVV
+
+§ 70g * Datenlieferung nicht universitäre Aus- und Weiterbildung
+1 Die Leistungserbringer sind verpflichtet, die notwendigen Daten gemäss den Anforderungen des Amtes für Gesundheit kostenlos und fristgerecht bekannt zu geben.
+
+7. Übergangs- und Schlussbestimmungen
+§ 71 *
+
+…
+
 § 72
 Bundesrechtliche Tarife
 1 Es gelten die vom Bundesrat festgesetzten Beiträge an die Pflegeleistungen ab Inkrafttreten dieser Verordnung.
 2 Die vorher geltenden Tarife werden aufgehoben. Die Tarifverträge bleiben im Übrigen bestehen, soweit sie nicht gekündigt werden oder den neuen rechtlichen Bestimmungen nicht widersprechen.
-§ 73
-Festlegung der Tarife durch die Gemeinden
-1 Die Gemeinden legen die Pflegetarife gemäss § 25 des Gesetzes innert drei Jahren
-nach Inkrafttreten der Neuordnung der Pflegefinanzierung fest.
-2 Bis zur Festlegung der Pflegetarife durch die Gemeinden gelten für die zugelassenen Leistungserbringer mit kommunalem Leistungsauftrag die bisherigen Finanzierungen der Gemeinden.
-3 Für zugelassene Leistungserbringer ohne kommunalen Leistungsauftrag kann der
-Verband Thurgauer Gemeinden (VTG) mit den Branchenverbänden die Pflegetarife
-vereinbaren. Soweit die Gemeinden diesen Vereinbarungen beitreten, gelten die vereinbarten Tarife als Pflegetarife gemäss § 25 Abs. 2 des Gesetzes.
+§ 73 *
+
+…
+
 § 74
 Fehlendes Bedarfserfassungssystem
 1 Leistungserbringer ohne zugelassenes Bedarfsabklärungssystem sind bis zu dessen
@@ -901,7 +953,7 @@ Gegenstände gemäss Abs. 1 können die effektiven Aufwendungen zusammen mit
 den Restkosten der Pflegeleistungen bei der Wohngemeinde bis zum 30. September
 2022 geltend gemacht werden.
 
-23
+24
 
 832.10
 
@@ -953,8 +1005,6 @@ Titel 2.
 § 9 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 2
-
-24
 
 Beschluss
 20.12.2011
@@ -1140,10 +1190,9 @@ ABl. 51/2011
 48/2016
 24/2022
 
+25
+
 832.10
-
-TG KVV
-
 Element
 § 9 Abs. 3
 § 9a
@@ -1192,6 +1241,10 @@ Element
 § 14 Abs. 1, 3.
 § 14 Abs. 1, 3.
 
+26
+
+TG KVV
+
 Beschluss
 29.11.2016
 05.12.2023
@@ -1384,9 +1437,10 @@ Amtsblatt
 48/2016
 48/2017
 
-25
-
 832.10
+
+TG KVV
+
 Element
 § 14 Abs. 1, 3.
 § 14 Abs. 1, 3.
@@ -1435,10 +1489,6 @@ Element
 § 15 Abs. 1
 § 15 Abs. 2
 
-26
-
-TG KVV
-
 Beschluss
 11.12.2018
 03.12.2019
@@ -1631,10 +1681,9 @@ Amtsblatt
 24/2022
 47/2014
 
+27
+
 832.10
-
-TG KVV
-
 Element
 § 15 Abs. 2
 § 15 Abs. 2, 1.
@@ -1683,6 +1732,10 @@ Element
 § 22 Abs. 4
 § 22a
 
+28
+
+TG KVV
+
 Beschluss
 14.06.2022
 14.06.2022
@@ -1875,9 +1928,10 @@ Amtsblatt
 24/2022
 24/2022
 
-27
-
 832.10
+
+TG KVV
+
 Element
 § 23
 § 24
@@ -1903,6 +1957,8 @@ Titel 4.1.
 § 31 Abs. 1, 2.
 § 31 Abs. 2
 § 31 Abs. 3
+§ 35
+§ 36
 § 39
 § 39
 § 39 Abs. 1
@@ -1923,12 +1979,6 @@ Titel 4.1.
 § 44a
 § 44b
 § 44c
-§ 47 Abs. 1
-§ 49
-
-28
-
-TG KVV
 
 Beschluss
 14.06.2022
@@ -1955,6 +2005,8 @@ Beschluss
 20.09.2022
 20.09.2022
 24.10.2017
+11.06.2024
+11.06.2024
 02.10.2012
 30.06.2015
 30.06.2015
@@ -1975,8 +2027,6 @@ Beschluss
 30.06.2015
 03.12.2019
 03.12.2019
-24.10.2017
-24.10.2017
 
 Inkrafttreten
 01.01.2023
@@ -2003,6 +2053,8 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2018
+01.07.2024
+01.07.2024
 01.01.2013
 01.07.2015
 01.07.2015
@@ -2023,8 +2075,6 @@ Inkrafttreten
 01.07.2015
 01.01.2020
 01.01.2020
-01.01.2018
-01.01.2018
 
 Änderung
 aufgehoben
@@ -2051,6 +2101,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
 Titel geändert
 geändert
@@ -2071,8 +2123,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-Titel geändert
 
 Amtsblatt
 24/2022
@@ -2099,6 +2149,8 @@ Amtsblatt
 38/2022
 38/2022
 43/2017
+24/2024
+24/2024
 40/2012
 27/2015
 27/2015
@@ -2119,14 +2171,16 @@ Amtsblatt
 27/2015
 49/2019
 49/2019
-43/2017
-43/2017
+
+29
 
 832.10
 
 TG KVV
 
 Element
+§ 47 Abs. 1
+§ 49
 § 49 Abs. 1
 § 49 Abs. 3
 § 50 Abs. 2
@@ -2141,6 +2195,7 @@ Element
 § 62 Abs. 1, 2.
 § 62 Abs. 5
 § 63 Abs. 4
+§ 65
 § 65 Abs. 2
 § 66 Abs. 1, 7.
 § 66 Abs. 1, 8.
@@ -2148,7 +2203,14 @@ Element
 § 68 Abs. 2
 § 69 Abs. 1
 § 69 Abs. 2
+Titel 6a.
+§ 70a
+§ 70b
+§ 70c
+§ 70f
+§ 70g
 § 71
+§ 73
 § 75
 § 76
 § 77
@@ -2157,6 +2219,8 @@ Anhang 1
 Beschluss
 24.10.2017
 24.10.2017
+24.10.2017
+24.10.2017
 11.12.2018
 18.11.2014
 18.11.2014
@@ -2169,6 +2233,7 @@ Beschluss
 05.12.2023
 05.12.2023
 18.11.2014
+11.06.2024
 11.12.2018
 13.09.2016
 13.09.2016
@@ -2176,7 +2241,14 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
+11.06.2024
+11.06.2024
+11.06.2024
+11.06.2024
+11.06.2024
+11.06.2024
 14.06.2022
+11.06.2024
 03.12.2019
 03.12.2019
 05.10.2021
@@ -2185,6 +2257,8 @@ Beschluss
 Inkrafttreten
 01.01.2018
 01.01.2018
+01.01.2018
+01.01.2018
 01.01.2019
 01.01.2015
 01.01.2015
@@ -2197,6 +2271,7 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2015
+01.07.2024
 01.01.2019
 01.01.2017
 01.01.2017
@@ -2204,7 +2279,14 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 01.01.2023
+01.07.2024
 01.01.2020
 01.01.2020
 01.10.2021
@@ -2237,10 +2319,111 @@ Anhang 1
 01.01.2018
 01.01.2019
 
+30
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+
+Amtsblatt
+43/2017
+43/2017
+43/2017
+43/2017
+50/2018
+47/2014
+47/2014
+47/2014
+50/2018
+43/2017
+50/2018
+47/2014
+50/2018
+49/2023
+49/2023
+47/2014
+24/2024
+50/2018
+37/2016
+37/2016
+47/2014
+47/2014
+47/2014
+47/2014
+24/2024
+24/2024
+24/2024
+24/2024
+24/2024
+24/2024
+24/2022
+24/2024
+49/2019
+49/2019
+40/2021
+48/2012
+39/2013
+39/2014
+34/2015
+37/2016
+43/2017
+35/2018
+
+832.10
+
+TG KVV
+
+Element
 Anhang 1
 
+Beschluss
 20.08.2019
 
+Inkrafttreten
 01.01.2020
 
 Anhang 1
@@ -2268,48 +2451,15 @@ Anhang 2
 01.01.2019
 
 Anhang 2
+Anhang 2
 
 01.09.2020
+05.10.2021
 
 01.01.2021
+01.10.2021
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Name und Inhalt
-geändert
-Name und Inhalt
-geändert
-Name und Inhalt
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Name und Inhalt
-geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -2321,40 +2471,9 @@ geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+aufgehoben
 
 Amtsblatt
-43/2017
-43/2017
-50/2018
-47/2014
-47/2014
-47/2014
-50/2018
-43/2017
-50/2018
-47/2014
-50/2018
-49/2023
-49/2023
-47/2014
-50/2018
-37/2016
-37/2016
-47/2014
-47/2014
-47/2014
-47/2014
-24/2022
-49/2019
-49/2019
-40/2021
-48/2012
-39/2013
-39/2014
-34/2015
-37/2016
-43/2017
-35/2018
 34/2019
 36/2020
 40/2021
@@ -2363,28 +2482,9 @@ Amtsblatt
 32/2018
 35/2018
 36/2020
-
-29
-
-832.10
-Element
-Anhang 2
-
-30
-
-TG KVV
-
-Beschluss
-05.10.2021
-
-Inkrafttreten
-01.10.2021
-
-Änderung
-aufgehoben
-
-Amtsblatt
 40/2021
+
+31
 
 832.10
 
