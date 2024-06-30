@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "640.1"
-title: "Gesetz über die Staats- und Gemeindesteuern"
+title: "Steuergesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239475/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18285"
 format: "pdf"
 ---
 
 640.1
 
-Gesetz über die Staats- und Gemeindesteuern
-(Steuergesetz; StG)
-vom 14. September 1992 (Stand 1. Januar 2024)
+Steuergesetz * (StG)
+vom 14. September 1992 (Stand 1. Juli 2024)
 
 1. Teil: Staatssteuern
 1.1. Allgemeine Bestimmungen
@@ -2145,12 +2144,22 @@ Bezug und Kontrolle
 1 Der Regierungsrat bestimmt die Bezugsbehörden und regelt die Mitarbeit der
 Gemeinden.
 2 Er regelt die Überprüfung des Steuerbezugs und die Abrechnung der Gemeinden.
+§ 146a * Steuersoftware 1)
+1 Die Gemeinden verwenden für den Steuerbezug eine einheitliche Software.
+2 Der Kanton ist für die Anschaffung und den Betrieb dieser Software zuständig.
+1)
+
+Mit Übergangsbestimmung in § 247.
 
 53
 
 640.1
 
 StG
+
+Die Kosten für den Betrieb dieser Software werden vom Kanton und den
+Gemeinden hälftig getragen. Die Anschaffungskosten trägt der Kanton.
+3
 
 1.7. Veranlagungsverfahren
 1.7.1. Allgemeine Verfahrensgrundsätze
@@ -2175,10 +2184,6 @@ Amtshilfe
 Körperschaften und Anstalten, ausgenommen die Kantonalbank, sind verpflichtet,
 den Steuerbehörden Auskünfte zu erteilen, die für den Vollzug dieses Gesetzes erforderlich sind. Vermuten sie, dass eine Veranlagung unvollständig ist, können sie
 die Steuerbehörden von sich aus darauf aufmerksam machen.
-§ 149
-Ehegatten in ungetrennter Ehe
-1 Ehegatten in rechtlich und tatsächlich ungetrennter Ehe üben die nach diesem Gesetz dem Steuerpflichtigen zukommenden Verfahrensrechte und Verfahrenspflichten
-gemeinsam aus.
 
 54
 
@@ -2186,14 +2191,16 @@ StG
 
 640.1
 
-Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von
+§ 149
+Ehegatten in ungetrennter Ehe
+1 Ehegatten in rechtlich und tatsächlich ungetrennter Ehe üben die nach diesem Gesetz dem Steuerpflichtigen zukommenden Verfahrensrechte und Verfahrenspflichten
+gemeinsam aus.
+2 Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von
 einem der beiden Ehegatten unterzeichnet, wird dem nichtunterzeichnenden Ehegatten eine Nachfrist eingeräumt. Läuft diese unbenützt ab, wird Vertretung durch den
 unterzeichnenden Ehegatten angenommen.
 3 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein Ehegatte innert Frist handelt.
 4 Sämtliche Mitteilungen der Steuerbehörden an verheiratete Steuerpflichtige in
 rechtlich und tatsächlich ungetrennter Ehe werden an die Ehegatten gemeinsam gerichtet.
-2
-
 § 150
 Ehegatten in getrennter Ehe
 1 Zustellungen an Ehegatten in rechtlich oder tatsächlich getrennter Ehe haben an
@@ -2216,8 +2223,6 @@ Veranlagungsverjährung
 während der Dauer eines Einsprache- oder Rechtsmittelverfahrens;
 2.
 solange die Steuerforderung sichergestellt ist;
-3.
-solange weder der Steuerpflichtige noch ein Mithaftender in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt hat.
 
 55
 
@@ -2225,7 +2230,10 @@ solange weder der Steuerpflichtige noch ein Mithaftender in der Schweiz steuerre
 
 StG
 
-Die Verjährung wird unterbrochen durch:
+3.
+
+solange weder der Steuerpflichtige noch ein Mithaftender in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt hat.
+3 Die Verjährung wird unterbrochen durch:
 1.
 jede auf Feststellung oder Geltendmachung der Steuerforderung gerichtete
 Amtshandlung, die einem Steuerpflichtigen oder Mithaftenden zur Kenntnis
@@ -2236,8 +2244,6 @@ jede ausdrückliche Anerkennung der Steuerforderung durch den Steuerpflichtigen 
 die Einleitung eines Verfahrens wegen vollendeter Steuerhinterziehung oder
 einer Strafverfolgung wegen Steuervergehens.
 4 Das Recht zur Veranlagung einer Steuer verjährt in jedem Fall 15 Jahre nach Ab lauf des betreffenden Steuerjahres.
-3
-
 § 153
 Bezugsverjährung
 1 Steuerforderungen verjähren fünf Jahre nach Rechtskraft der Veranlagung.
@@ -3400,6 +3406,13 @@ zum Satz von 0,5 Prozent gesondert besteuert.
 mittels Verfügung festgesetzt. Deren Anfechtung richtet sich nach den Bestimmungen des Veranlagungsverfahrens.
 3 Abschreibungen auf stillen Reserven einschliesslich des selbstgeschaffenen Mehrwerts, die bei Ende der Besteuerung nach den § 87 und § 88 aufgedeckt wurden,
 werden in die Berechnung der Entlastungsbegrenzung nach § 86b einbezogen.
+§ 247 * Kostenübernahme für die vorzeitige Auflösung bestehender Verträge
+1 Der Kanton übernimmt einmalig allfällige Kosten, die einer Gemeinde für die vorzeitige Auflösung von Verträgen zwischen der Gemeinde und bisherigen Lieferanten
+ihrer Software für den Steuerbezug entstehen. Voraussetzungen für die Kostenübernahme sind kumulativ:
+1.
+Der Vertrag wurde vor dem 31. Dezember 2022 abgeschlossen.
+2.
+Die Kosten sind nach der Inbetriebnahme der Software von § 146a geschuldet.
 
 86
 
@@ -3410,6 +3423,7 @@ StG
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 1, 2.
 § 4a
 § 4b
@@ -3452,10 +3466,10 @@ Erlass
 § 20 Abs. 4
 § 20a
 § 20a Abs. 3
-§ 20b
 
 Beschluss
 14.09.1992
+14.02.2024
 06.05.1998
 06.05.1998
 09.05.2012
@@ -3498,10 +3512,10 @@ Beschluss
 14.08.2013
 15.08.2007
 14.08.2013
-09.06.2010
 
 Inkrafttreten
 01.01.1993
+01.07.2024
 01.01.1999
 01.01.1999
 01.01.2013
@@ -3544,11 +3558,11 @@ Inkrafttreten
 01.01.2014
 01.01.2008
 01.01.2014
-01.01.2011
 
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3588,12 +3602,12 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 
 Amtsblatt
 ABl. 37/1992
+ABl. 8/2024
 ABl. 19/1998
 ABl. 19/1998
 ABl. 20/2012
@@ -3636,12 +3650,12 @@ ABl. 19/1998
 ABl. 34/2013
 ABl. 34/2007
 ABl. 34/2013
-ABl. 24/2010
 
 87
 
 640.1
 Element
+§ 20b
 § 20b Abs. 1
 § 20b Abs. 3
 § 20c
@@ -3687,13 +3701,13 @@ Element
 11bis.
 § 26 Abs. 1,
 11ter.
-§ 26 Abs. 1, 12.
 
 88
 
 StG
 
 Beschluss
+09.06.2010
 11.09.2019
 14.08.2013
 11.09.2019
@@ -3738,6 +3752,7 @@ Beschluss
 26.08.2020
 
 Inkrafttreten
+01.01.2011
 01.01.2020
 01.01.2014
 01.01.2020
@@ -3782,6 +3797,7 @@ Inkrafttreten
 01.01.2021
 
 Änderung
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -3826,6 +3842,7 @@ geändert
 eingefügt
 
 Amtsblatt
+ABl. 24/2010
 ABl. 38/2019
 ABl. 34/2013
 ABl. 38/2019
@@ -3877,19 +3894,12 @@ eingefügt
 
 ABl. 36/2020
 
-09.05.2012
-
-01.01.2013
-
-eingefügt
-
-ABl. 20/2012
-
 640.1
 
 StG
 
 Element
+§ 26 Abs. 1, 12.
 § 26 Abs. 1, 13.
 § 26 Abs. 1, 13.
 § 27
@@ -3936,9 +3946,9 @@ c.
 § 34 Abs. 1, 11.
 § 34 Abs. 1, 12.
 § 34 Abs. 1, 12.
-§ 34 Abs. 1, 13.
 
 Beschluss
+09.05.2012
 14.08.2013
 26.08.2020
 06.05.1998
@@ -3977,6 +3987,7 @@ Beschluss
 11.09.2019
 
 Inkrafttreten
+01.01.2013
 01.01.2014
 01.01.2021
 01.01.1999
@@ -4016,6 +4027,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -4053,6 +4065,7 @@ geändert
 geändert
 
 Amtsblatt
+ABl. 20/2012
 ABl. 34/2013
 ABl. 36/2020
 ABl. 19/1998
@@ -4111,20 +4124,17 @@ ABl. 38/2019
 15.08.2007
 06.05.1998
 30.06.2004
-12.09.2001
 
 01.01.1999
 01.01.2005
 01.01.2008
 01.01.1999
 01.01.2005
-01.01.2002
 
 geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 eingefügt
 
 ABl. 19/1998
@@ -4132,12 +4142,12 @@ ABl. 26/2004
 ABl. 34/2007
 ABl. 19/1998
 ABl. 26/2004
-ABl. 38/2001
 
 89
 
 640.1
 Element
+§ 34 Abs. 1, 13.
 § 34 Abs. 1, 13.
 § 34 Abs. 1, 13.,
 a.
@@ -4184,25 +4194,28 @@ c.
 § 36 Abs. 2, 2.
 § 36 Abs. 2, 2.
 § 36 Abs. 2, 3.
-§ 36 Abs. 2, 3.
 
 90
 
 StG
 
 Beschluss
+12.09.2001
 11.09.2019
 11.09.2019
 
 Inkrafttreten
+01.01.2002
 01.01.2020
 01.01.2020
 
 Änderung
+eingefügt
 geändert
 aufgehoben
 
 Amtsblatt
+ABl. 38/2001
 ABl. 38/2019
 ABl. 38/2019
 
@@ -4363,16 +4376,13 @@ ABl. 46/2023
 14.08.2013
 22.11.2022
 22.11.2022
-14.11.2023
 
 01.01.2002
 01.01.2005
 01.01.2014
 01.01.2023
 01.01.2023
-01.01.2024
 
-geändert
 geändert
 geändert
 geändert
@@ -4384,13 +4394,13 @@ ABl. 26/2004
 ABl. 34/2013
 ABl. 47/2022
 ABl. 47/2022
-ABl. 46/2023
 
 640.1
 
 StG
 
 Element
+§ 36 Abs. 2, 3.
 § 36 Abs. 2, 4.
 § 36 Abs. 2, 5.
 § 36 Abs. 2, 5.
@@ -4436,9 +4446,9 @@ Element
 § 47 Abs. 2
 § 48
 § 48
-§ 48 Abs. 1
 
 Beschluss
+14.11.2023
 09.06.2010
 30.06.2004
 09.06.2010
@@ -4484,9 +4494,9 @@ Beschluss
 15.08.2007
 24.05.2000
 09.06.2010
-11.12.2018
 
 Inkrafttreten
+01.01.2024
 01.01.2011
 01.01.2005
 01.01.2011
@@ -4532,9 +4542,9 @@ Inkrafttreten
 01.01.2008
 01.01.2001
 01.01.2011
-01.01.2019
 
 Änderung
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -4580,9 +4590,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 Amtsblatt
+ABl. 46/2023
 ABl. 24/2010
 ABl. 26/2004
 ABl. 24/2010
@@ -4628,12 +4638,12 @@ ABl. 24/2010
 ABl. 34/2007
 ABl. 22/2000
 ABl. 24/2010
-ABl. 8/2018
 
 91
 
 640.1
 Element
+§ 48 Abs. 1
 § 50
 § 50 Abs. 1
 § 50 Abs. 2
@@ -4679,13 +4689,13 @@ Titel 1.2.4.4.
 § 72
 § 73 Abs. 2
 § 75 Abs. 1, 4.
-§ 75 Abs. 1, 8.
 
 92
 
 StG
 
 Beschluss
+11.12.2018
 14.08.2013
 21.12.2011
 21.12.2011
@@ -4731,9 +4741,9 @@ Beschluss
 30.06.2004
 06.05.1998
 09.06.2010
-09.06.2010
 
 Inkrafttreten
+01.01.2019
 01.01.2014
 01.01.2013
 01.01.2013
@@ -4778,10 +4788,10 @@ Inkrafttreten
 01.01.2001
 01.01.2005
 01.01.1999
-01.01.2011
 01.01.2011
 
 Änderung
+geändert
 aufgehoben
 geändert
 geändert
@@ -4827,9 +4837,9 @@ geändert
 geändert
 aufgehoben
 geändert
-eingefügt
 
 Amtsblatt
+ABl. 8/2018
 ABl. 34/2013
 ABl. 1/2012
 ABl. 1/2012
@@ -4875,13 +4885,13 @@ ABl. 19/1998
 ABl. 26/2004
 ABl. 19/1998
 ABl. 24/2010
-ABl. 24/2010
 
 640.1
 
 StG
 
 Element
+§ 75 Abs. 1, 8.
 § 75 Abs. 2
 § 75 Abs. 2
 Titel 1.3.2.
@@ -4927,9 +4937,9 @@ d.
 § 84
 § 85
 § 85
-§ 85 Abs. 1
 
 Beschluss
+09.06.2010
 06.05.1998
 09.06.2010
 06.05.1998
@@ -4937,6 +4947,7 @@ Beschluss
 06.05.1998
 
 Inkrafttreten
+01.01.2011
 01.01.1999
 01.01.2011
 01.01.1999
@@ -4944,6 +4955,7 @@ Inkrafttreten
 01.01.1999
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -4951,6 +4963,7 @@ geändert
 geändert
 
 Amtsblatt
+ABl. 24/2010
 ABl. 19/1998
 ABl. 24/2010
 ABl. 19/1998
@@ -4996,7 +5009,6 @@ ABl. 19/1998
 09.06.2010
 06.05.1998
 14.09.2005
-11.09.2019
 
 01.01.2001
 01.01.2020
@@ -5037,7 +5049,6 @@ ABl. 19/1998
 01.01.2011
 01.01.1998
 01.01.2006
-01.01.2020
 
 geändert
 geändert
@@ -5076,7 +5087,6 @@ geändert
 eingefügt
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 
@@ -5119,12 +5129,12 @@ ABl. 19/1998
 ABl. 24/2010
 ABl. 19/1998
 ABl. 38/2005
-ABl. 38/2019
 
 93
 
 640.1
 Element
+§ 85 Abs. 1
 § 86
 § 86 Abs. 1
 § 86 Abs. 5
@@ -5170,13 +5180,13 @@ Element
 § 104 Abs. 2
 § 104 Abs. 3
 § 105
-§ 105 Abs. 4
 
 94
 
 StG
 
 Beschluss
+11.09.2019
 06.05.1998
 09.06.2010
 09.06.2010
@@ -5222,9 +5232,9 @@ Beschluss
 06.05.1998
 06.05.1998
 06.05.1998
-27.10.2021
 
 Inkrafttreten
+01.01.2020
 01.01.1999
 01.01.2011
 01.01.2011
@@ -5270,9 +5280,9 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.01.1999
-01.01.2023
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -5318,9 +5328,9 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 Amtsblatt
+ABl. 38/2019
 ABl. 19/1998
 ABl. 24/2010
 ABl. 24/2010
@@ -5366,13 +5376,13 @@ ABl. 34/2007
 ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
-ABl. 44/2021
 
 640.1
 
 StG
 
 Element
+§ 105 Abs. 4
 § 106
 § 106 Abs. 3
 § 107
@@ -5418,9 +5428,9 @@ Element
 § 120a
 § 120a Abs. 2
 § 120b
-§ 120c
 
 Beschluss
+27.10.2021
 06.05.1998
 27.10.2021
 06.05.1998
@@ -5466,9 +5476,9 @@ Beschluss
 09.05.2012
 14.08.2013
 11.12.2018
-11.12.2018
 
 Inkrafttreten
+01.01.2023
 01.01.1999
 01.01.2023
 01.01.1999
@@ -5514,9 +5524,9 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2021
-01.01.2021
 
 Änderung
+eingefügt
 geändert
 eingefügt
 geändert
@@ -5562,9 +5572,9 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
-eingefügt
 
 Amtsblatt
+ABl. 44/2021
 ABl. 19/1998
 ABl. 44/2021
 ABl. 19/1998
@@ -5610,12 +5620,12 @@ ABl. 8/2018
 ABl. 20/2012
 ABl. 34/2013
 ABl. 8/2018
-ABl. 8/2018
 
 95
 
 640.1
 Element
+§ 120c
 § 121 Abs. 1
 § 121 Abs. 1
 § 122 Abs. 1, 4.
@@ -5661,13 +5671,13 @@ Titel 1.4.4.
 § 133 Abs. 3
 § 133 Abs. 4
 § 133 Abs. 4
-§ 133 Abs. 4
 
 96
 
 StG
 
 Beschluss
+11.12.2018
 14.08.2013
 11.12.2018
 09.05.2012
@@ -5713,9 +5723,9 @@ Beschluss
 06.05.1998
 06.05.1998
 30.06.2004
-14.08.2013
 
 Inkrafttreten
+01.01.2021
 01.01.2014
 01.01.2021
 01.01.2013
@@ -5761,9 +5771,9 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.01.2005
-01.01.2014
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -5808,10 +5818,10 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 
 Amtsblatt
+ABl. 8/2018
 ABl. 34/2013
 ABl. 8/2018
 ABl. 20/2012
@@ -5857,13 +5867,13 @@ ABl. 1/2012
 ABl. 19/1998
 ABl. 19/1998
 ABl. 26/2004
-ABl. 34/2013
 
 640.1
 
 StG
 
 Element
+§ 133 Abs. 4
 § 133 Abs. 5
 § 133 Abs. 6
 § 135 Abs. 2
@@ -5885,6 +5895,7 @@ Element
 § 142 Abs. 1, 2.
 § 144 Abs. 2
 § 145
+§ 146a
 § 147 Abs. 2
 § 147a
 § 147b
@@ -5908,10 +5919,9 @@ Element
 § 157 Abs. 2
 § 160 Abs. 1, 5.
 § 160 Abs. 3
-§ 163 Abs. 1
-§ 164 Abs. 2
 
 Beschluss
+14.08.2013
 06.05.1998
 06.05.1998
 06.05.1998
@@ -5933,6 +5943,7 @@ Beschluss
 30.06.2004
 06.05.1998
 06.05.1998
+14.02.2024
 30.06.2004
 09.06.2010
 27.10.2021
@@ -5956,10 +5967,9 @@ Beschluss
 30.06.2004
 09.05.2012
 09.06.2010
-24.05.2000
-06.05.1998
 
 Inkrafttreten
+01.01.2014
 01.01.1999
 01.01.1999
 01.01.1999
@@ -5981,6 +5991,7 @@ Inkrafttreten
 01.01.2005
 01.01.1999
 01.01.1999
+01.07.2024
 01.01.2005
 01.01.2011
 01.01.2022
@@ -6004,10 +6015,9 @@ Inkrafttreten
 01.01.2005
 01.01.2013
 01.01.2011
-01.01.2001
-01.01.1999
 
 Änderung
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -6033,6 +6043,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 Titel geändert
@@ -6051,11 +6062,10 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
 geändert
 
 Amtsblatt
+ABl. 34/2013
 ABl. 19/1998
 ABl. 19/1998
 ABl. 19/1998
@@ -6077,6 +6087,7 @@ ABl. 19/1998
 ABl. 26/2004
 ABl. 19/1998
 ABl. 19/1998
+ABl. 8/2024
 ABl. 26/2004
 ABl. 24/2010
 ABl. 44/2021
@@ -6100,13 +6111,13 @@ ABl. 44/2021
 ABl. 26/2004
 ABl. 20/2012
 ABl. 24/2010
-ABl. 22/2000
-ABl. 19/1998
 
 97
 
 640.1
 Element
+§ 163 Abs. 1
+§ 164 Abs. 2
 § 164 Abs. 3
 § 168 Abs. 2
 § 168 Abs. 2
@@ -6151,14 +6162,14 @@ Titel 1.8.3.
 § 192 Abs. 4
 § 193 Abs. 1
 § 193 Abs. 3
-§ 194 Abs. 3, 1.
-§ 194 Abs. 3, 2.
 
 98
 
 StG
 
 Beschluss
+24.05.2000
+06.05.1998
 15.08.2007
 06.05.1998
 14.08.2013
@@ -6203,10 +6214,10 @@ Beschluss
 24.05.2000
 15.08.2007
 15.08.2007
-30.06.2004
-30.06.2004
 
 Inkrafttreten
+01.01.2001
+01.01.1999
 01.01.2008
 01.01.1999
 01.01.2014
@@ -6251,10 +6262,10 @@ Inkrafttreten
 01.01.2001
 01.01.2008
 01.01.2008
-01.01.2005
-01.01.2005
 
 Änderung
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -6299,10 +6310,10 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
 
 Amtsblatt
+ABl. 22/2000
+ABl. 19/1998
 ABl. 34/2007
 ABl. 19/1998
 ABl. 34/2013
@@ -6347,14 +6358,14 @@ ABl. 19/1998
 ABl. 22/2000
 ABl. 34/2007
 ABl. 34/2007
-ABl. 26/2004
-ABl. 26/2004
 
 640.1
 
 StG
 
 Element
+§ 194 Abs. 3, 1.
+§ 194 Abs. 3, 2.
 § 194 Abs. 4
 § 194 Abs. 5
 § 195
@@ -6399,10 +6410,10 @@ Element
 § 217 Abs. 2
 § 217 Abs. 3
 § 217a
-§ 217a Abs. 3
-§ 219
 
 Beschluss
+30.06.2004
+30.06.2004
 15.08.2007
 15.08.2007
 09.05.2012
@@ -6447,10 +6458,10 @@ Beschluss
 11.12.2018
 11.12.2018
 09.06.2010
-11.12.2018
-11.12.2018
 
 Inkrafttreten
+01.01.2005
+01.01.2005
 01.01.2008
 01.01.2008
 01.01.2013
@@ -6495,8 +6506,6 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2011
-01.01.2019
-01.01.2019
 
 Änderung
 geändert
@@ -6506,6 +6515,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -6543,10 +6554,10 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-Titel geändert
 
 Amtsblatt
+ABl. 26/2004
+ABl. 26/2004
 ABl. 34/2007
 ABl. 34/2007
 ABl. 20/2012
@@ -6590,13 +6601,13 @@ ABl. 8/2018
 ABl. 8/2018
 ABl. 8/2018
 ABl. 24/2010
-ABl. 8/2018
-ABl. 8/2018
 
 99
 
 640.1
 Element
+§ 217a Abs. 3
+§ 219
 § 219 Abs. 1, 1.
 § 219 Abs. 1, 2.
 § 219 Abs. 1, 2.,
@@ -6635,6 +6646,7 @@ b.
 § 244
 § 245
 § 246
+§ 247
 
 100
 
@@ -6644,18 +6656,26 @@ Beschluss
 11.12.2018
 11.12.2018
 11.12.2018
+11.12.2018
+11.12.2018
 
 Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
+eingefügt
+Titel geändert
 geändert
 geändert
 eingefügt
 
 Amtsblatt
+ABl. 8/2018
+ABl. 8/2018
 ABl. 8/2018
 ABl. 8/2018
 ABl. 8/2018
@@ -6700,6 +6720,7 @@ ABl. 8/2018
 14.08.2013
 11.12.2018
 11.09.2019
+14.02.2024
 
 01.01.1999
 01.01.2022
@@ -6733,6 +6754,7 @@ ABl. 8/2018
 01.01.2014
 01.01.2019
 01.01.2020
+01.07.2024
 
 geändert
 aufgehoben
@@ -6759,6 +6781,7 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -6799,6 +6822,7 @@ ABl. 34/2013
 ABl. 34/2013
 ABl. 8/2018
 ABl. 38/2019
+ABl. 8/2024
 
 640.1
 
