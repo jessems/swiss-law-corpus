@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV)"
 short: "NIV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2002-22-20240101-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2002-22-20240701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über elektrische Niederspannungsinstallationen
 
 (Niederspannungs-Installationsverordnung, NIV)
 
-vom 7. November 2001 (Stand am 1. Januar 2024)
+vom 7. November 2001 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -110,7 +110,7 @@ Elektrische Installationen sind:
 
 ###### Art. 6
 
-- [tab] Wer elektrische Installationen erstellt, ändert oder in Stand stellt und wer elektrische Erzeugnisse an elektrische Installationen fest anschliesst oder solche Anschlüsse unterbricht, ändert oder in Stand stellt, braucht eine Installationsbewilligung des Inspektorates.
+Wer elektrische Installationen erstellt, ändert oder in Stand stellt und wer elektrische Erzeugnisse an elektrische Installationen fest anschliesst oder solche Anschlüsse unterbricht, ändert oder in Stand stellt, braucht eine Installationsbewilligung des Inspektorates.
 
 ## 2. Abschnitt: Allgemeine Installationsbewilligung
 
@@ -287,7 +287,14 @@ Die Anschlussbewilligung wird einem Betrieb erteilt, der zur Ausführung der Arb
 
 ###### Art. 16
 
-<sup>1</sup> Keine Installationsbewilligung benötigen fachkundige Personen nach Artikel 8, kontrollberechtigte Personen nach Artikel 27 sowie Elektroinstallateure EFZ für Installationsarbeiten in von ihnen bewohnten oder in ihrem Eigentum stehenden Wohnräumen und in den zugehörigen Nebenräumen.[^31]
+<sup>1</sup>
+
+Folgende Personen benötigen keine Installationsbewilligung für Installationsarbeiten in von ihnen bewohnten oder in ihrem Eigentum stehenden Wohnräumen und in den zugehörigen Nebenräumen:
+
+- a. fachkundige Personen nach Artikel 8;
+- b. kontrollberechtigte Personen nach Artikel 27 Absatz 1;
+- c. Elektroinstallateure EFZ;
+- d. Montage-Elektriker EFZ, die befähigt sind, die Erstprüfung durchzuführen.[^31]
 
 <sup>2</sup>
 
@@ -552,9 +559,9 @@ Sie führen ein Verzeichnis der von ihnen versorgten elektrischen Installationen
 
 <sup>2</sup> Handelt es sich um eine Energieerzeugungsanlage nach Artikel 2 Absatz 1 Buchstabe c ohne Verbindung mit einem Niederspannungsverteilnetz zur Einspeisung in eine feste Installation, so muss der Eigentümer den Sicherheitsnachweis bei der Inbetriebnahme dem Inspektorat einreichen.
 
-<sup>3</sup> Übernimmt der Eigentümer vom Ersteller eine Energieerzeugungsanlage nach Artikel 2 Absatz 1 Buchstabe c, die mit einem Niederspannungsverteilnetz verbunden ist, so veranlasst er innerhalb von zwei Monaten eine Abnahmekontrolle der Energieerzeugungsanlage durch ein unabhängiges Kontrollorgan oder eine akkreditierte Inspektionsstelle. Er reicht innerhalb dieser Frist den Sicherheitsnachweis der Netzbetreiberin oder, bei Installationen nach Artikel 32 Absatz 2, dem Inspektorat ein.[^59]
+<sup>3</sup> Übernimmt der Eigentümer vom Ersteller eine Energieerzeugungsanlage mit Verbindung zu einem Niederspannungsverteilnetz oder eine elektrische Installation mit einer Kontrollperiode von weniger als 20 Jahren gemäss Anhang, so veranlasst er innerhalb von sechs Monaten eine Abnahmekontrolle durch ein unabhängiges Kontrollorgan oder eine akkreditierte Inspektionsstelle. Er reicht innerhalb dieser Frist den Sicherheitsnachweis der Netzbetreiberin oder, bei Installationen nach Artikel 32 Absatz 2, dem Inspektorat ein.[^59]
 
-<sup>4</sup> Übernimmt der Eigentümer vom Ersteller eine elektrische Installation mit einer Kontrollperiode von weniger als 20 Jahren gemäss Anhang, so veranlasst er innerhalb von sechs Monaten eine Abnahmekontrolle durch ein unabhängiges Kontrollorgan oder eine akkreditierte Inspektionsstelle. Er reicht innerhalb dieser Frist den Sicherheitsnachweis der Netzbetreiberin oder, bei Installationen nach Artikel 32 Absatz 2, dem Inspektorat ein.[^60]
+<sup>4</sup> …[^60]
 
 ###### Art. 36 Periodische Nachweise
 
@@ -779,7 +786,7 @@ Anhang
 [^28]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
 [^29]: Berichtigung vom 31. Okt. 2017 (AS 2017 5761).
 [^30]: Die Berichtigung vom 28. Dez. 2017 betrifft nur den französischen Text (AS 2017 7785).
-[^31]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^31]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 281).
 [^32]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^33]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^34]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
@@ -807,8 +814,8 @@ Anhang
 [^56]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^57]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^58]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^59]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
-[^60]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
+[^59]: Fassung gemäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 281).
+[^60]: Eingefügt durch Ziff. I der V vom 4. Juni 2021 (AS 2021 372). Aufgehoben durch Ziff. I der V vom 31. Mai 2024, mit Wirkung seit 1. Juli 2024 (AS 2024 281).
 [^61]: SR 730.01
 [^62]: Eingefügt durch Ziff. II der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
 [^63]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
