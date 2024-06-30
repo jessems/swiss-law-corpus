@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "935.211"
 title: "Verordnung zum Fischereigesetz des Kantons Aargau"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.211/versions/3121/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.211/versions/3520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1636"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Fischereigesetz des Kantons Aargau
 
 (Aargauische Fischereiverordnung, AFV)
 
-Vom 12.12.2012 (Stand 01.01.2022)
+Vom 12.12.2012 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 6 Abs. 5, 11 Abs. 2 lit. a, 12 , 14 Abs. 4, 15 Abs. 2, 16 Abs. 1, 17 Abs. 2, 19 Abs. 1 und 22 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Fischerei (Fischereigesetz des Kantons Aargau, AFG) vom 20. November 2012[^1] und § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2],
+gestützt auf die §§ 6 Abs. 5, 11 Abs. 2 lit. a, 12, 14 Abs. 4, 15 Abs. 2, 16 Abs. 1, 17 Abs. 2, 19 Abs. 1 und 22 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Fischerei (Fischereigesetz des Kantons Aargau, AFG) vom 20. November 2012[^1], \*
 
 beschliesst:
 
@@ -76,21 +76,15 @@ beschliesst:
 
 ###### § 6 Staatliche Fischereireviere (§ 14 AFG)
 
-<sup>1</sup> Pächterinnen und Pächter staatlicher Fischereireviere können bei der Fachstelle Jahreskarten für die Angelfischerei gegen eine Gebühr von Fr. 10.–, Wochen- und Tageskarten für die Angelfischerei gegen 50 % der Gebühr gemäss Absatz 3 beziehen.
+<sup>1</sup> Pächterinnen und Pächter staatlicher Fischereireviere können bei der Fachstelle Jahres- Wochen, und Tageskarten für die Angelfischerei beziehen. \*
 
 <sup>2</sup> Sie dürfen Fischereikarten für die Angelfischerei gegen Entgelt an fischereiberechtigte Personen abgeben. Auf den Jahreskarten ist das tatsächlich bezogene Entgelt einzutragen.
 
-<sup>3</sup> Die Gebühr beträgt für eine
-
-- a) Wochenkarte Fr. 60.–,
-- b) Tageskarte Fr. 20.–,
-- c) Hallwilersee-Jahreskarte Fr. 150.–.
+<sup>3</sup> … \*
 
 <sup>4</sup> Aus der Bewirtschaftung des staatlichen Fischereireviers darf kein Gewinn resultieren.
 
-###### § 7 Gewässer mit Freianglerrecht (§ 15 AFG)
-
-<sup>1</sup> Die Gebühr für eine Fischereikarte für Freianglerinnen und Freiangler beträgt Fr. 50.– pro Jahr. Davon gehen Fr. 10.– an den kantonalen Fischereiverband.
+###### § 7 \* …
 
 ###### § 8 Gewässer mit bestehenden privaten Fischereirechten (§ 16 AFG)
 
@@ -188,8 +182,8 @@ beschliesst:
 
 <sup>4</sup> Für den Hallwilersee und die Aare, soweit sie die Grenze zwischen den Kantonen Aargau und Solothurn bildet, legen die beiden folgenden interkantonalen Verträge die Schonzeiten fest: \*
 
-- a) Übereinkunft über den Fischfang im Hallwilersee vom 27. Oktober 2021[^3],
-- b) Übereinkunft betreffend die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet, vom 3. Dezember 2008 / 16. Dezember 2008[^4].
+- a) Übereinkunft über den Fischfang im Hallwilersee vom 27. Oktober 2021[^2],
+- b) Übereinkunft betreffend die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet, vom 3. Dezember 2008 / 16. Dezember 2008[^3].
 
 ###### § 16 b) Fangmindestmasse
 
@@ -266,9 +260,9 @@ beschliesst:
 
 <sup>2</sup> Die Kosten für fischereiliche Massnahmen tragen die Bewilligungsnehmenden.
 
-<sup>3</sup> Für die Behandlung von Gesuchen um Erteilung einer fischereirechtlichen Bewilligung gemäss den Art. 8 und 9 des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991[^5] und die Ausübung der damit verbundenen Aufsichts- und Kontrollfunktionen wird eine Gebühr von Fr. 100.– bis Fr. 6'000.– erhoben. Die Gebühr bemisst sich nach Aufwand.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Gebühr für die fischereirechtliche Behandlung von Baugesuchen wird von der Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt gestützt auf die Verordnung über die von der Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt zu erhebenden Gebühren (GebV AfB) vom 17. August 1994[^6] erhoben. \*
+<sup>4</sup> … \*
 
 # 3. Schlussbestimmung
 
@@ -309,13 +303,23 @@ Grünenfelder
 | 27.10.2021 | 01.01.2022 | § 16 Abs. 3 | eingefügt | 2021/18-15 |
 | 27.10.2021 | 01.01.2022 | § 17 Abs. 1 | geändert | 2021/18-15 |
 | 27.10.2021 | 01.01.2022 | § 17 Abs. 1<sup>bis</sup> | eingefügt | 2021/18-15 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 6 Abs. 1 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 6 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 7 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 21 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 21 Abs. 4 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.12.2012 | 01.07.2013 | Erstfassung | 2013/3-03 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 4 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 2021/18-15 |
+| § 6 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 6 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 7 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 10 Abs. 1, lit. b) | 27.10.2021 | 01.01.2022 | geändert | 2021/18-15 |
 | § 10 Abs. 1, lit. c) | 27.10.2021 | 01.01.2022 | geändert | 2021/18-15 |
 | § 12 Abs. 1, lit. b) | 27.10.2021 | 01.01.2022 | aufgehoben | 2021/18-15 |
@@ -326,11 +330,10 @@ Grünenfelder
 | § 16 Abs. 3 | 27.10.2021 | 01.01.2022 | eingefügt | 2021/18-15 |
 | § 17 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 2021/18-15 |
 | § 17 Abs. 1<sup>bis</sup> | 27.10.2021 | 01.01.2022 | eingefügt | 2021/18-15 |
+| § 21 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 21 Abs. 4 | 29.05.2019 | 30.06.2019 | eingefügt | 2019/3-17 |
+| § 21 Abs. 4 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SAR 935.200
-[^2]: SAR 661.110
-[^3]: SAR 935.040
-[^4]: SAR 935.030
-[^5]: SR 923.0
-[^6]: SAR 713.125
+[^2]: SAR 935.040
+[^3]: SAR 935.030
