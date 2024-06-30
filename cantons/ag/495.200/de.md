@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.200"
 title: "Kulturgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.200/versions/1751/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.200/versions/3457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1425"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kulturgesetz
 
 (KG)
 
-Vom 31.03.2009 (Stand 01.08.2013)
+Vom 31.03.2009 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -424,6 +424,10 @@ beschliesst:
 
 <sup>4</sup> Die Höhe der Kostenbeteiligung bestimmt sich nach deren Zumutbarkeit (Absatz 1–3) und nach der Vermeidbarkeit des Bauvorhabens (Absatz 1 und 3 lit. a). Können sich der durch das zuständige Departement vertretene Kanton und die Bauherrschaft über die Kostenbeteiligung nicht einigen, entscheidet der Regierungsrat.
 
+###### § 50a \* Verfahrenskosten
+
+<sup>1</sup> Erstinstanzliche Verfahren über die Anordnung, Bewilligung und Aufhebung von Schutzmassnahmen sowie über die Kostenbeteiligung gemäss § 50 sind unentgeltlich.
+
 ###### § 51 Erwerb von Kulturgütern durch den Kanton
 
 <sup>1</sup> Der Kanton kann Kulturgüter von erheblicher kantonaler Bedeutung allein oder in Partnerschaft mit anderen Personen erwerben.
@@ -483,6 +487,7 @@ i.V. Ommerli
 | 31.03.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 288 |
 | 06.12.2011 | 01.01.2013 | § 46 Abs. 2 | geändert | 2012/5-02 |
 | 05.06.2012 | 01.08.2013 | § 15 Abs. 5 | aufgehoben | 2013/1-09 |
+| 19.09.2023 | 01.07.2024 | § 50a | eingefügt | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -491,6 +496,7 @@ i.V. Ommerli
 | Erlass | 31.03.2009 | 01.01.2010 | Erstfassung | 2009 S. 288 |
 | § 15 Abs. 5 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 46 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 50a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 
 [^1]: SAR 150.700
 [^2]: SR 451
