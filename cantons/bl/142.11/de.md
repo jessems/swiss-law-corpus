@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2024-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/3878/show_as_json"
+version: "2024-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/3934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dienstordnung<br>der Finanz- und Kirchendirektion
 
 (Do FKD)
 
-Vom 10.05.2022 (Stand 01.02.2024)
+Vom 10.05.2022 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -46,13 +46,14 @@ beschliesst:
 - k. Beteiligungen;
 - l. \* Registerwesen;
 - m. \* Digitale Transformation;
-- n. \* Datenmanagement.
+- n. \* Datenmanagement;
+- o. \* Rechte für Menschen mit Behinderungen.
 
 ###### § 3 Gliederung
 
 <sup>1</sup> Die Gliederung der Direktion in Dienststellen richtet sich nach § 9 der Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL) vom 19. Dezember 2017[^3].
 
-<sup>2</sup> Die Finanz- und Kirchendirektion führt die Fachstelle «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft».
+<sup>2</sup> Die Finanz- und Kirchendirektion führt unter dem Dach von Gleichstellung BL die Fachstelle für Gleichstellung von Frau und Mann und die Anlaufstelle für die Rechte von Menschen mit Behinderungen. \*
 
 ###### § 4 Führung
 
@@ -80,7 +81,13 @@ beschliesst:
 
 ###### § 7 Anstellungsbehörden
 
-<sup>1</sup> Anstellungsbehörden der Dienststellenleitungen sowie der Leitung der Fachstelle für Gleichstellung von Frauen und Männern ist gemäss § 2 Abs. 1 der Verordnung zum Personalgesetz (Personalverordnung) vom 19. Dezember 2000[^6] der Regierungsrat. Die Direktionsvorsteherin oder der Direktionsvorsteher übt die Aufgaben der Anstellungsbehörde aus, sofern kein formeller Beschluss erforderlich ist.
+<sup>1</sup> Der Regierungsrat ist Anstellungsbehörde: \*
+
+- a. \* der Dienststellenleitungen gemäss § 2 Abs. 1 der Verordnung zum Personalgesetz (Personalverordnung) vom 19. Dezember 2000[^6];
+- b. \* der Leitung der Fachstelle für Gleichstellung von Frau und Mann;
+- c. \* der Leitung der Anlaufstelle für die Rechte von Menschen mit Behinderungen.
+
+Die Direktionsvorsteherin oder der Direktionsvorsteher übt die Aufgaben der Anstellungsbehörde aus, sofern kein formeller Beschluss erforderlich ist.
 
 <sup>2</sup> Für juristische Volontärinnen und Volontäre gilt § 2 Abs. 2 der Personalverordnung.
 
@@ -102,10 +109,10 @@ beschliesst:
 
 <sup>1</sup> Das Generalsekretariat ist wie folgt gegliedert:
 
-- a. Stabsaufgaben;
-- b. HR-Beratung;
+- a. \* Stab
+- b. \* Personal;
 - c. \* Stabsstelle Gemeinden;
-- d. \* Digital Transformation Management.
+- d. \* Digitale Transformation.
 
 ###### § 9 Aufgaben
 
@@ -120,13 +127,15 @@ beschliesst:
 - g. \* Kompetenzzentrum für Kommunikation und Medienpolitik;
 - h. \* Digitale Transformation und Organisationsentwicklung in der Direktion.
 
-## 2.2 Fachstelle Gleichstellung für Frauen und Männer (GfFM) \*
+## 2.2 Gleichstellung BL \*
+
+### 2.2.1 Fachstelle für Gleichstellung von Frau und Mann (GfFM) \*
 
 ###### § 10 Organisation
 
-<sup>1</sup> Die Fachstelle Gleichstellung für Frauen und Männer ist dem Generalsekretariat administrativ unterstellt.
+<sup>1</sup> Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat administrativ unterstellt. \*
 
-<sup>2</sup> Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM», auf. \*
+<sup>2</sup> Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft» oder unter der Abkürzung «GfFM», auf. \*
 
 ###### § 11 Aufgaben
 
@@ -136,6 +145,30 @@ beschliesst:
 - b. Beratung und Unterstützung der Direktionen, der Gerichte und Dritter beim Vollzug;
 - c. Entwicklung von Programmen und Massnahmen zur Förderung der Gleichstellung durch Dritte;
 - d. Koordination und Monitoring.
+
+### 2.2.2 Anlaufstelle für die Rechte von Menschen mit Behinderungen (BehiF) \*
+
+###### § 11a \* Organisation
+
+<sup>1</sup> Die Anlaufstelle für die Rechte von Menschen mit Behinderungen ist dem Generalsekretariat administrativ unterstellt.
+
+<sup>2</sup> Die Anlaufstelle tritt unter dem Namen "Fachstelle Behindertenrechte" oder unter der Abkürzung «BehiF» auf.
+
+###### § 11b \* Aufgaben
+
+<sup>1</sup> Die Anlaufstelle hat insbesondere folgende Aufgaben:
+
+- a. Erarbeitung der Schwerpunkte des Kantons zur Verwirklichung der Rechte von Menschen mit Behinderungen zuhanden des Regierungsrats;
+- b. Überwachung und Koordination der Umsetzung der behindertenrechtlichen Bestimmungen von Bund und Kanton und Beratung der kantonalen Verwaltung;
+- c. Förderung des Bewusstseins für die Rechte von Menschen mit Behinderungen in Staat, Wirtschaft und Gesellschaft.
+
+### 2.2.3 Gemeinsame Bestimmungen \*
+
+###### § 11c \* Koordination und Synergien
+
+<sup>1</sup> Die Leitung der Fachstelle für Gleichstellung von Frau und Mann und die Leitung der Anlaufstelle für die Rechte von Menschen mit Behinderungen koordinieren die Tätigkeiten ihrer Stellen, wo möglich und sinnvoll, und nutzen Synergien unter dem Dach von Gleichstellung BL.
+
+<sup>2</sup> Sie führen Gleichstellung BL in Co-Leitung.
 
 ## 2.3 Finanzverwaltung (FIV) \*
 
@@ -387,6 +420,25 @@ GS 2022.051
 | 23.01.2024 | 01.02.2024 | § 22 Abs. 1 | totalrevidiert | GS 2024.006 |
 | 23.01.2024 | 01.02.2024 | § 23 Abs. 1 | geändert | GS 2024.006 |
 | 23.01.2024 | 01.02.2024 | § 25 Abs. 1 | totalrevidiert | GS 2024.006 |
+| 11.06.2024 | 01.07.2024 | § 2 Abs. 1, Bst. n. | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 2 Abs. 1, Bst. o. | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 3 Abs. 2 | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 7 Abs. 1 | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 7 Abs. 1, Bst. a. | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 7 Abs. 1, Bst. b. | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 7 Abs. 1, Bst. c. | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 8 Abs. 1, Bst. a. | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 8 Abs. 1, Bst. b. | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 8 Abs. 1, Bst. d. | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | Titel 2.2 | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | Titel 2.2.1 | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 10 Abs. 1 | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 10 Abs. 2 | geändert | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | Titel 2.2.2 | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 11a | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 11b | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | Titel 2.2.3 | eingefügt | GS 2024.026 |
+| 11.06.2024 | 01.07.2024 | § 11c | eingefügt | GS 2024.026 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -397,13 +449,32 @@ GS 2022.051
 | § 2 Abs. 1, Bst. m. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
 | § 2 Abs. 1, Bst. m. | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
 | § 2 Abs. 1, Bst. n. | 23.01.2024 | 01.02.2024 | eingefügt | GS 2024.006 |
+| § 2 Abs. 1, Bst. n. | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
+| § 2 Abs. 1, Bst. o. | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| § 3 Abs. 2 | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
+| § 7 Abs. 1 | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
+| § 7 Abs. 1, Bst. a. | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| § 7 Abs. 1, Bst. b. | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| § 7 Abs. 1, Bst. c. | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
 | Titel 2.1 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 8 Abs. 1, Bst. a. | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
+| § 8 Abs. 1, Bst. b. | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
 | § 8 Abs. 1, Bst. c. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 | § 8 Abs. 1, Bst. d. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
+| § 8 Abs. 1, Bst. d. | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
 | § 9 Abs. 1, Bst. g. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 | § 9 Abs. 1, Bst. h. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
 | Titel 2.2 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| Titel 2.2 | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
+| Titel 2.2.1 | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| § 10 Abs. 1 | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
 | § 10 Abs. 2 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
+| § 10 Abs. 2 | 11.06.2024 | 01.07.2024 | geändert | GS 2024.026 |
+| Titel 2.2.2 | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| § 11a | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| § 11b | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| Titel 2.2.3 | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| § 11c | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
 | Titel 2.3 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
 | § 12 Abs. 1 | 23.01.2024 | 01.02.2024 | totalrevidiert | GS 2024.006 |
 | § 12 Abs. 2 | 23.01.2024 | 01.02.2024 | aufgehoben | GS 2024.006 |
