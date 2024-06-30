@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.211"
 title: "Beurkundungs- und Beglaubigungsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.211/versions/2572/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.211/versions/3627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1617"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Beurkundungs- und Beglaubigungsverordnung
 
 (BeurV)
 
-Vom 04.07.2012 (Stand 01.01.2018)
+Vom 04.07.2012 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -490,15 +490,7 @@ beschliesst:
 
 <sup>1</sup> Das DVI führt das Sekretariat der Notariatskommission.
 
-###### § 54 Gebühren
-
-<sup>1</sup> Für Entscheide im Zusammenhang mit der Beurkundungsbefugnis und dem Registereintrag werden Gebühren von Fr. 100.– bis Fr. 1'000.– erhoben. \*
-
-<sup>2</sup> Für Inspektionen wird eine Gebühr von Fr. 150.– pro Stunde erhoben.
-
-<sup>3</sup> Für die von der Notariatskommission durchgeführten Verfahren betreffend Disziplinarmassnahmen und weitere Massnahmen werden Gebühren von Fr. 1'000.– bis Fr. 10'000.– erhoben.
-
-<sup>4</sup> Für andere Verrichtungen der Notariatskommission beträgt die Gebühr Fr. 100.– bis Fr. 2'000.–.
+###### § 54 \* …
 
 ###### § 55 Entschädigung
 
@@ -514,23 +506,19 @@ beschliesst:
 
 <sup>1</sup> Das DVI führt das Sekretariat der Notariatsprüfungskommission.
 
-###### § 58 Gebühren
-
-<sup>1</sup> Für Entscheide der Notariatsprüfungskommission und für die von ihr durchgeführten Prüfungen werden folgende Gebühren erhoben:
-
-- a) Entscheid über die Nichtzulassung zur Notariatsprüfung
-- b) schriftlicher Prüfungsteil
-- c) mündlicher Prüfungsteil
-- d) Prüfungen gemäss § 41 Abs. 1 lit. c BeurG
-- e) erleichterte Prüfungen für Inhaberinnen oder Inhaber eines ausserkantonalen Fähigkeitsausweises als Notarin oder Notar
-
-<sup>2</sup> Für andere Verrichtungen der Notariatsprüfungskommission beträgt die Gebühr Fr. 100.– bis Fr. 2'000.–.
+###### § 58 \* …
 
 ###### § 59 Entschädigung
 
 <sup>1</sup> Die nicht im kantonalen Staatsdienst stehenden Mitglieder der Notariatsprüfungskommission erhalten eine Entschädigung von Fr. 150.– pro Stunde.
 
 <sup>2</sup> Dem kantonalen Staatsdienst angehörige Mitglieder der Notariatsprüfungskommission erhalten für die Korrektur der Klausurarbeiten ausserhalb der ordentlichen Arbeitszeit eine Entschädigung von Fr. 150.– pro Stunde.
+
+# 4<sup>bis</sup> Beglaubigungen \*
+
+###### § 59a \* Beglaubigungen
+
+<sup>1</sup> Das kantonale Beglaubigungswesen wird durch das Departement Volkswirtschaft und Inneres ausgeübt, soweit es nicht einer anderen Behörde zugewiesen ist.
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -584,6 +572,10 @@ Grünenfelder
 | 18.10.2017 | 01.01.2018 | § 40 Abs. 2 | geändert | 2017/9-16 |
 | 18.10.2017 | 01.01.2018 | § 42 Abs. 2 | geändert | 2017/9-16 |
 | 18.10.2017 | 01.01.2018 | § 54 Abs. 1 | geändert | 2017/9-16 |
+| 13.03.2024 | 01.07.2024 | § 54 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 58 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 4<sup>bis</sup> | eingefügt | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 59a | eingefügt | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -600,7 +592,11 @@ Grünenfelder
 | § 35 Abs. 1, lit. c) | 18.10.2017 | 01.01.2018 | geändert | 2018/1-06 |
 | § 40 Abs. 2 | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
 | § 42 Abs. 2 | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
+| § 54 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 54 Abs. 1 | 18.10.2017 | 01.01.2018 | geändert | 2017/9-16 |
+| § 58 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| Titel 4<sup>bis</sup> | 13.03.2024 | 01.07.2024 | eingefügt | 2024/04-03 |
+| § 59a | 13.03.2024 | 01.07.2024 | eingefügt | 2024/04-03 |
 
 [^1]: SAR 295.200
 [^2]: Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 16. Dezember 1983, SR 211.412.41
