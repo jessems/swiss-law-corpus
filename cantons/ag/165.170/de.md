@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.170"
 title: "Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.170/versions/2056/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.170/versions/3431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über Spesen, Sitzungsgelder und übrige Entschädigungen
 
-Vom 14.03.2000 (Stand 01.01.2015)
+Vom 14.03.2000 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -71,6 +71,20 @@ beschliesst:
 
 # 3. Übrige Entschädigungen
 
+###### § 5a \* Entschädigungen von Zeuginnen und Zeugen sowie Auskunftspersonen
+
+<sup>1</sup> Zeuginnen und Zeugen erhalten für das Erscheinen vor einer Behörde folgende Entschädigungen:
+
+- a) für die Zeitversäumnis einschliesslich der Reisezeit Fr. 20.– pro Stunde,
+- b) für nachgewiesenen Lohn- oder Verdienstausfall kann an Stelle der Entschädigung gemäss Litera a eine solche von bis zu Fr. 65.– pro Stunde ausgerichtet werden,
+- c) eine Spesenentschädigung gemäss § 1.
+
+<sup>2</sup> Auskunftspersonen erhalten Entschädigungen gemäss denselben Ansätzen; in besonderen Fällen kann davon abgesehen werden.
+
+###### § 5b \* Entschädigungen von Sachverständigen sowie Übersetzerinnen und Übersetzern
+
+<sup>1</sup> Die entscheidende Behörde legt die Entschädigungen von Sachverständigen sowie Übersetzerinnen und Übersetzern fest.
+
 ###### § 6 Prüfungsentschädigungen
 
 <sup>1</sup> Für Mitglieder von Prüfungskommissionen sowie für Prüfungsexpertinnen und Prüfungsexperten kann der Regierungsrat an Stelle des Sitzungsgeldes eine Pauschalentschädigung maximal in der Höhe des vierfachen Sitzungsgeldes gemäss § 4 Abs. 1 festlegen.
@@ -117,6 +131,8 @@ i.V. Meier
 | 25.11.2014 | 01.01.2015 | § 5 | Titel geändert | 2014/6-21 |
 | 25.11.2014 | 01.01.2015 | § 5 Abs. 1 | aufgehoben | 2014/6-21 |
 | 25.11.2014 | 01.01.2015 | § 5 Abs. 2 | geändert | 2014/6-21 |
+| 19.09.2023 | 01.07.2024 | § 5a | eingefügt | 2024/04-02 |
+| 19.09.2023 | 01.07.2024 | § 5b | eingefügt | 2024/04-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -128,6 +144,8 @@ i.V. Meier
 | § 5 | 25.11.2014 | 01.01.2015 | Titel geändert | 2014/6-21 |
 | § 5 Abs. 1 | 25.11.2014 | 01.01.2015 | aufgehoben | 2014/6-21 |
 | § 5 Abs. 2 | 25.11.2014 | 01.01.2015 | geändert | 2014/6-21 |
+| § 5a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-02 |
+| § 5b | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-02 |
 
 [^1]: AGS Bd. 2 S. 297; Bd. 6 S. 298; Bd. 7 S. 308; Bd. 8 S. 774; Bd. 10 S. 526; Bd. 12 S. 489
 [^2]: RRB vom 20. Dezember 2000 (AGS 2001 S. 4)
