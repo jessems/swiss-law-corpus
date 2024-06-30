@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230736/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "pdf"
 ---
@@ -13,11 +13,12 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz (StGV)
-Vom 11. September 2000 (Stand 1. Juli 2023)
+Vom 11. September 2000 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 188 Abs. 1, 227 Abs. 2 und 276 Abs. 2 des Steuergesetzes (StG)
-vom 15. Dezember 1998 1) sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 2), *
+vom 15. Dezember 1998 1) sowie § 10 Abs. 2 des Allgemeinen Gebührengesetzes
+(GebührG) vom 19. September 2023 2), *
 beschliesst:
 
 1. Einkommens- und Vermögenssteuern der natürlichen
@@ -37,7 +38,7 @@ geschieden ist.
 2)
 
 SAR 651.100
-SAR 661.110
+SAR 662.100
 
 * Änderungstabellen am Schluss des Erlasses
 2000 S. 162
@@ -611,7 +612,7 @@ bzw. dem Gemeindesteueramt einzureichen, welche darüber entscheiden.
 zur Behebung von formellen Mängeln angesetzte Frist nicht eingehalten haben, sind
 unter Hinweis auf die Folgen der Unterlassung zu mahnen, die Verfahrenspflichten
 innerhalb einer letzten Frist von mindestens 20 Tagen vollständig und richtig zu erfüllen. *
-§ 65a * Mahngebühren (§ 188 Abs. 1 StG)
+§ 65a * Mahnung und Rechtsschutz *
 1 Für Mahnungen nicht rechtzeitig eingereichter Steuererklärungen werden Gebühren
 erhoben. Die Gebühr für die erste Mahnung beträgt Fr. 35.–, für die zweite Fr. 50.–.
 2 Die Anfechtung von Verfügungen über Mahngebühren gemäss Absatz 1 richtet sich
@@ -815,7 +816,8 @@ Stundung (§ 229 StG)
 in vorübergehende Zahlungsschwierigkeiten geraten ist.
 2 Eine Stundung darf in der Regel nicht länger als ein Jahr bewilligt werden.
 § 84
-1…*
+1
+…*
 2…*
 3…*
 4…*
@@ -853,9 +855,8 @@ Meldung von Verfahrenspflichtverletzungen (§ 235 StG)
 erfüllt haben, raschmöglichst dem Kantonalen Steueramt zu melden.
 § 89
 Verfahrenskosten (§ 246 Abs. 1 lit. f StG)
-1 Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 15
-Abs. 1 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom
-24. November 1987 1).
+1 Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 21
+Abs. 4 des Gebührendekrets (GebührD) vom 19. September 2023 1). *
 § 90
 Steuerbetrugsverfahren (§ 255 Abs. 1 StG)
 1 Besteht nach den Feststellungen einer Steuerbehörde der begründete Verdacht, dass
@@ -880,7 +881,7 @@ Steuerbefreiungen (§ 217 StG)
 
 22
 
-SAR 221.150
+SAR 662.110
 
 651.111
 § 93
@@ -1352,6 +1353,9 @@ Beschluss
 25.08.2021
 25.08.2021
 31.05.2023
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
 01.01.2014
@@ -1392,6 +1396,9 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.07.2023
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
 § 80
@@ -1432,6 +1439,9 @@ Ingress
 § 26a Abs. 1
 § 65b
 § 77a Abs. 2
+Ingress
+§ 65a
+§ 89 Abs. 1
 
 Änderung
 aufgehoben
@@ -1471,6 +1481,9 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+Titel geändert
 geändert
 
 AGS Fundstelle
@@ -1512,12 +1525,16 @@ AGS Fundstelle
 2021/12-24
 2021/12-24
 2023/05-11
+2024/04-03
+2024/04-03
+2024/04-03
 
 27
 
 651.111
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 Ingress
 § 1 Abs. 2
 §4
@@ -1581,12 +1598,12 @@ Ingress
 § 63 Abs. 3
 § 63 Abs. 4
 § 65 Abs. 4
-§ 65a
 
 28
 
 Beschluss
 17.10.2018
+13.03.2024
 20.12.2006
 21.11.2012
 21.11.2012
@@ -1649,10 +1666,10 @@ Beschluss
 11.11.2015
 06.11.2019
 17.10.2018
-17.10.2018
 
 Inkrafttreten
 01.01.2019
+01.07.2024
 01.01.2007
 01.01.2013
 01.01.2013
@@ -1715,11 +1732,11 @@ Inkrafttreten
 01.01.2016
 01.01.2020
 01.01.2019
-01.01.2019
 
 Änderung
 geändert
 geändert
+geändert
 Titel geändert
 eingefügt
 geändert
@@ -1781,10 +1798,10 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 
 AGS Fundstelle
 2018/7-10
+2024/04-03
 2007 S. 5
 2012/7-37
 2012/7-37
@@ -1847,10 +1864,11 @@ AGS Fundstelle
 2015/6-24
 2019/7-14
 2018/7-10
-2018/7-10
 
 651.111
 Element
+§ 65a
+§ 65a
 § 65b
 § 66a
 § 67 Abs. 1
@@ -1889,8 +1907,11 @@ Element
 § 86
 § 86a
 § 86a
+§ 89 Abs. 1
 
 Beschluss
+17.10.2018
+13.03.2024
 25.08.2021
 21.11.2012
 20.12.2006
@@ -1929,8 +1950,11 @@ Beschluss
 21.11.2012
 21.11.2012
 11.11.2015
+13.03.2024
 
 Inkrafttreten
+01.01.2019
+01.07.2024
 01.01.2022
 01.01.2013
 01.01.2007
@@ -1969,9 +1993,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2016
+01.07.2024
 
 Änderung
 eingefügt
+Titel geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -2009,8 +2036,11 @@ aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 
 AGS Fundstelle
+2018/7-10
+2024/04-03
 2021/12-24
 2012/7-37
 2007 S. 5
@@ -2049,5 +2079,6 @@ AGS Fundstelle
 2012/7-37
 2012/7-37
 2015/6-24
+2024/04-03
 
 29
