@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.211"
 title: "Verordnung zum Einführungsgesetz zum Arbeitsrecht"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/237515/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1578"
 format: "pdf"
 ---
@@ -13,12 +13,10 @@ format: "pdf"
 
 Verordnung
 zum Einführungsgesetz zum Arbeitsrecht (V EG ArR)
-Vom 23. Mai 2012 (Stand 1. Januar 2015)
+Vom 23. Mai 2012 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 2 Abs. 2, 3, 5, 13 und 25 des Einführungsgesetzes zum Arbeitsrecht (EG ArR) vom 8. November 2011 1) sowie die §§ 1 Abs. 1 lit. a und 2 Abs. 1
-des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November
-1977 2),
+gestützt auf die §§ 2 Abs. 2, 3, 5, 13 und 25 des Einführungsgesetzes zum Arbeitsrecht (EG ArR) vom 8. November 2011 1), *
 beschliesst:
 
 1. Arbeits- und Heimarbeitsgesetzgebung
@@ -41,13 +39,10 @@ Es unterstützt die Gemeinden bei der Erfüllung ihrer Aufgaben mit Schulungen
 und Dokumentationen.
 
 1)
-2)
 
 SAR 961.200
-SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-2012/5-04
 
 1
 
@@ -76,7 +71,7 @@ an das AWA weiter.
 Erhält der Gemeinderat im Rahmen eines Baubewilligungsverfahrens Kenntnis von
 Arbeitgebenden, deren Betrieb nicht plangenehmigungspflichtig ist, weist er sie darauf hin, dass sie die Vorschriften über den Gesundheitsschutz und die Arbeitssicherheit der Arbeitnehmenden nach der Arbeits- und Unfallversicherungsgesetzgebung
 einzuhalten haben und eine Planbegutachtung gemäss Art. 60 der Bundesverordnung
-über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV) vom 19. Dezember 1983 1) durch das AWA verlangen können.
+über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV) vom 19. Dezember 1983 2) durch das AWA verlangen können.
 § 4
 Organisation
 1
@@ -95,66 +90,33 @@ Gesuche, Anzeigen
 Bewilligungs- und Genehmigungsgesuche sowie Anzeigen wegen Nichtbefolgung
 der Arbeitsgesetzgebung und gestützt darauf erlassene Verfügungen sind dem AWA
 einzureichen, wenn gemäss den eidgenössischen Vorschriften nichts anderes gilt.
-1)
+2)
 
 2
 
 SR 832.30
 
 961.211
-1.3. Gebühren
-§ 7
-Arbeitszeitbewilligungen
-1
-Für die Bearbeitung von Gesuchen um Erteilung von Arbeitszeitbewilligungen
-werden folgende Gebühren erhoben:
-a) * bis 50 Arbeitsstunden
-Fr. 70.–
-b) * von 51 bis 100 Arbeitsstunden
-Fr. 100.–
-c) * von 101 bis 500 Arbeitsstunden
-Fr. 150.–
-d) * …
-e) * …
-f) * …
-g) * für je weitere 500 Arbeitsstunden erhöht sich die Gebühr um Fr. 50.–, höchstens aber bis Fr. 500.–.
-1bis
-Bei Projekten mit mehreren einbezogenen Betrieben kann die Auftraggeberin beziehungsweise der Auftraggeber eine kombinierte Arbeitszeitbewilligung für alle
-diese Betriebe beantragen. Die Gebühr gemäss Absatz 1 wird entsprechend dem
-Mehraufwand auf maximal Fr. 1'000.– erhöht. *
-2
-Für die Bearbeitung von Gesuchen, die nicht früher als eine Woche vor Inanspruchnahme der Bewilligung eingereicht werden, wird zusätzlich zur Gebühr gemäss Absatz 1 eine Pauschale von Fr. 100.– erhoben.
-3
-Auf die zusätzliche Pauschale gemäss Absatz 2 kann verzichtet werden, wenn besondere Umstände dies rechtfertigen.
-§ 8
-Plangenehmigungen
-1
-Im Rahmen des Plangenehmigungsverfahrens werden je nach Arbeitsaufwand Gebühren von Fr. 150.– bis 10'000.– erhoben.
-§ 9
-Betriebsbewilligungen
-1
-Für Betriebsbewilligungen wird eine Gebühr erhoben, die 50–75 % der Plangenehmigungsgebühr entspricht, im Minimum Fr. 75.–.
-§ 10
-Beschäftigung Jugendlicher
-1
-Bewilligungen zur Beschäftigung Jugendlicher gemäss der Bundesverordnung 5
-zum Arbeitsgesetz (Jugendarbeitsschutzverordnung, ArGV 5) vom 28. September
-2007 1) sind unentgeltlich.
-§ 11
-Besondere Fälle
-1
-Wird ein Gesuch vor Erteilung der Bewilligung oder Plangenehmigung zurückgezogen oder wird es abgelehnt, kann die Gebühr, falls es die Umstände rechtfertigen,
-herabgesetzt oder erlassen werden.
-1)
+1.3. … *
+§ 7*
 
-SR 822.115
+…
 
-3
+§ 8*
 
-961.211
-2
+…
 
-Werden nach Erteilung der Bewilligung oder Plangenehmigung Änderungen beantragt, wird für deren Bearbeitung je nach Aufwand eine Gebühr erhoben, im Minimum Fr. 50.–.
+§ 9*
+
+…
+
+§ 10 *
+
+…
+
+§ 11 *
+
+…
 
 2. Einigungsamt
 § 12
@@ -186,6 +148,10 @@ Eröffnung des Entscheids oder des Schiedsspruchs
 1
 Der Entscheid oder der Schiedsspruch ist, wenn möglich, den Parteien mündlich zu
 eröffnen und anschliessend in jedem Fall schriftlich und begründet zuzustellen.
+
+3
+
+961.211
 § 15
 Entschädigung
 1
@@ -195,20 +161,11 @@ Rahmen ihrer beziehungsweise seiner hauptamtlichen Tätigkeit als Präsidentin b
 Die Entschädigung der Mitglieder und Ersatzmitglieder des Einigungsamts richtet
 sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die
 Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September
-2010 1).
-
-1)
-
-4
-
-SAR 155.560
-
-961.211
+2010 3).
 3
-
 Die Entschädigung der Auskunftspersonen und Sachverständigen richtet sich nach
 den Ansätzen gemäss Dekret über die Verfahrenskosten (Verfahrenskostendekret,
-VKD) vom 24. November 1987 2).
+VKD) vom 24. November 1987 4).
 
 3. Schlussbestimmung
 § 16
@@ -225,16 +182,19 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-2)
+3)
+4)
 
+4
+
+SAR 155.560
 SAR 221.150
-
-5
 
 961.211
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+23.05.2012
 05.11.2014
 05.11.2014
 05.11.2014
@@ -243,10 +203,16 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
-
-6
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.09.2012
 01.01.2015
 01.01.2015
 01.01.2015
@@ -255,8 +221,16 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 § 7 Abs. 1, lit. a)
 § 7 Abs. 1, lit. b)
 § 7 Abs. 1, lit. c)
@@ -265,8 +239,16 @@ Element
 § 7 Abs. 1, lit. f)
 § 7 Abs. 1, lit. g)
 § 7 Abs. 1bis
+Ingress
+Titel 1.3.
+§7
+§8
+§9
+§ 10
+§ 11
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -275,8 +257,16 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
+2012/5-04
 2014/6-18
 2014/6-18
 2014/6-18
@@ -285,11 +275,24 @@ AGS Fundstelle
 2014/6-18
 2014/6-18
 2014/6-18
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+
+5
 
 961.211
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
+Titel 1.3.
+§7
 § 7 Abs. 1, lit. a)
 § 7 Abs. 1, lit. b)
 § 7 Abs. 1, lit. c)
@@ -298,8 +301,18 @@ Element
 § 7 Abs. 1, lit. f)
 § 7 Abs. 1, lit. g)
 § 7 Abs. 1bis
+§8
+§9
+§ 10
+§ 11
+
+6
 
 Beschluss
+23.05.2012
+13.03.2024
+13.03.2024
+13.03.2024
 05.11.2014
 05.11.2014
 05.11.2014
@@ -308,8 +321,16 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.09.2012
+01.07.2024
+01.07.2024
+01.07.2024
 01.01.2015
 01.01.2015
 01.01.2015
@@ -318,8 +339,16 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Änderung
+Erstfassung
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -328,8 +357,16 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
+2012/5-04
+2024/04-03
+2024/04-03
+2024/04-03
 2014/6-18
 2014/6-18
 2014/6-18
@@ -338,5 +375,7 @@ AGS Fundstelle
 2014/6-18
 2014/6-18
 2014/6-18
-
-7
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
