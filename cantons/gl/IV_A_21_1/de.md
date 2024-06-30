@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2470/show_as_json"
+version: "2024-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV A/21/1
 
 Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.01.2024)
+Vom 24.01.1991 (Stand 01.07.2024)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1566,6 +1566,14 @@ Das Präsidium des kantonalen Kirchenrates entscheidet, ob die Disziplinarbehör
 
 <sup>1</sup> Der kantonale Kirchenrat erlässt «Verhaltensgrundsätze zum Schutz der persönlichen Integrität im Bereich der kirchlichen Tätigkeit».
 
+<sup>2</sup> Sämtliche Pfarrpersonen und Angestellte der Kirchgemeinden und der Landeskirche reichen der Anstellungsinstanz jeweils auf Beginn der Amtsperiode einen Privatauszug und, sofern sie regelmässig mit Minderjährigen oder anderen besonders schutzbedürftigen Personen tätig sind, einen Sonderprivatauszug aus dem Strafregister ein. \*
+
+<sup>3</sup> Bei Neueinstellungen ist die Einholung eines Privatauszuges und, sofern regelmässig mit Minderjährigen oder anderen besonders schutzbedürftigen Personen gearbeitet wird, eines Sonderprivatauszuges obligatorisch. \*
+
+<sup>4</sup> Die Anstellungsinstanz kann Pfarrpersonen und Angestellte in begründeten Fällen jederzeit verpflichten, einen aktuellen Privat- und Sonderprivatauszug einzureichen. \*
+
+<sup>5</sup> Die Kosten der Privat- und Sonderprivatauszüge sind von der jeweiligen Anstellungsinstanz zu tragen. \*
+
 ###### Art. 218c \* Stiftungsaufsicht
 
 <sup>1</sup> Der kantonale Kirchenrat ist Aufsichtsbehörde über die kirchlichen Stiftungen. Er wacht darüber, dass diese die gesetzlichen Vorschriften einhalten und dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird. Der kantonale Kirchenrat ist zuständige Behörde bezüglich der kirchlichen Stiftungen im Sinne von Artikel 85, 86 und 86a ZGB.
@@ -1971,6 +1979,10 @@ SBE IV/6 415
 | 16.11.2023 | 01.01.2024 | Art. 173 Abs. 2, c. | geändert | SBE 2024 01 |
 | 16.11.2023 | 01.01.2024 | Art. 173 Abs. 4 | aufgehoben | SBE 2024 01 |
 | 16.11.2023 | 01.01.2024 | Art. 173a | eingefügt | SBE 2024 01 |
+| 06.06.2024 | 01.07.2024 | Art. 218b Abs. 2 | eingefügt | SBE 2024 23 |
+| 06.06.2024 | 01.07.2024 | Art. 218b Abs. 3 | eingefügt | SBE 2024 23 |
+| 06.06.2024 | 01.07.2024 | Art. 218b Abs. 4 | eingefügt | SBE 2024 23 |
+| 06.06.2024 | 01.07.2024 | Art. 218b Abs. 5 | eingefügt | SBE 2024 23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2226,6 +2238,10 @@ SBE IV/6 415
 | Art. 218a | 15.11.2001 | 15.11.2001 | eingefügt | - |
 | Art. 218b | 03.06.2010 | 03.06.2010 | eingefügt | - |
 | Art. 218b | 17.11.2016 | 17.11.2016 | Sachüberschrift geänd. | SBE 2017 02 |
+| Art. 218b Abs. 2 | 06.06.2024 | 01.07.2024 | eingefügt | SBE 2024 23 |
+| Art. 218b Abs. 3 | 06.06.2024 | 01.07.2024 | eingefügt | SBE 2024 23 |
+| Art. 218b Abs. 4 | 06.06.2024 | 01.07.2024 | eingefügt | SBE 2024 23 |
+| Art. 218b Abs. 5 | 06.06.2024 | 01.07.2024 | eingefügt | SBE 2024 23 |
 | Art. 218c | 03.06.2021 | 03.06.2021 | eingefügt | SBE 2021 23 |
 | Art. 221 Abs. 3 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 221 Abs. 3 | 14.11.2019 | 01.01.2020 | aufgehoben | SBE 2020 08 |
