@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240601-it-xml-14.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20240701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell'utilizzazione di determina
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 1° giugno 2024)
+del 18 maggio 2005 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -4310,7 +4310,7 @@ Allegato 2.15
 
 <sup>5</sup> Sono considerate pile industriali, le pile destinate esclusivamente a scopi industriali o commerciali o alla propulsione di veicoli elettrici di ogni tipo, nonché le altre pile che non sono considerate pile portatili o batterie per autoveicoli.
 
-<sup>6</sup> Sono considerate apparecchiature le apparecchiature elettriche ed elettroniche[^169] di cui all’articolo 3 lettera a della direttiva 2002/96/CE[^170], alimentate o capaci di essere alimentate interamente o parzialmente da pile.
+<sup>6</sup> Sono considerate apparecchiature le apparecchiature elettriche ed elettroniche di cui all’articolo 3 capoverso 1 lettera a della direttiva 2012/19/UE[^169], alimentate o che possono essere alimentate interamente o parzialmente da pile.
 
 ## 2 Divieti
 
@@ -4334,11 +4334,11 @@ Allegato 2.15
 
 <sup>1</sup> I fabbricanti di pile e di veicoli o apparecchiature in cui sono incorporate pile devono garantire che sulle pile venga apposta un’indicazione relativa allo smaltimento attraverso la raccolta differenziata, visibile, ben leggibile e duratura. Sulle pile che contengono oltre 5 mg di mercurio, oltre 20 mg di cadmio o oltre 40 mg di piombo per kg, deve inoltre essere apposto il simbolo chimico Hg, Cd o Pb per il rispettivo metallo.
 
-<sup>2</sup> Le modalità di apposizione delle indicazioni secondo il capoverso 1 sono rette dall’articolo 21 della direttiva 2006/66/CE[^171].
+<sup>2</sup> Le modalità di apposizione delle indicazioni secondo il capoverso 1 sono rette dall’articolo 21 della direttiva 2006/66/CE[^170].
 
 <sup>3</sup> I fabbricanti di pile per autoveicoli e di pile ricaricabili portatili, nonché di veicoli e apparecchiature in cui sono incorporate tali pile, devono garantire che sulle pile dei veicoli e sulle pile portatili sia indicata la loro capacità, in modo visibile, leggibile e duraturo.
 
-<sup>4</sup> Il capoverso 3 non si applica alle pile ricaricabili portatili di cui all’allegato I del regolamento (UE) n. 1103/2010[^172].
+<sup>4</sup> Il capoverso 3 non si applica alle pile ricaricabili portatili di cui all’allegato I del regolamento (UE) n. 1103/2010[^171].
 
 <sup>5</sup> Le determinazione della capacità di cui al capoverso 3 e la veste grafica dell’etichetta indicante la capacità è retta dagli articoli 2–4 del regolamento (UE) n. 1103/2010.
 
@@ -4356,15 +4356,17 @@ Allegato 2.15
 
 ### 5.1 Obbligo di riconsegna
 
-I consumatori devono riconsegnare le pile per lo smaltimento a un commerciante che è tenuto a riprenderle o a un centro di raccolta per pile oppure nell’ambito delle apposite raccolte di pile. Le batterie dei veicoli possono essere consegnate anche a imprese di smaltimento titolari di un’autorizzazione secondo l’articolo 10 dell’ordinanza del 22 giugno 2005[^173] sul traffico di rifiuti, a condizione che dette imprese di smaltimento ne accettano la consegna.
+I consumatori devono riconsegnare le pile per lo smaltimento a un commerciante che è tenuto a riprenderle o a un centro di raccolta per pile oppure nell’ambito delle apposite raccolte di pile. Le batterie dei veicoli possono essere consegnate anche a imprese di smaltimento titolari di un’autorizzazione secondo l’articolo 10 dell’ordinanza del 22 giugno 2005[^172] sul traffico di rifiuti, a condizione che dette imprese di smaltimento ne accettano la consegna.
 
 ### 5.2 Obbligo di ripresa
 
-<sup>1</sup> I commercianti che forniscono pile portatili, devono riprenderle gratuitamente dai consumatori in ogni punto vendita.
+<sup>1</sup> I commercianti che forniscono pile portatili devono riprenderle gratuitamente dai consumatori in ogni punto vendita.
 
-<sup>2</sup> I commercianti che forniscono pile per veicoli o pile industriali devono riprendere gratuitamente in ogni punto vendita dai consumatori i tipi di pile che hanno nell’assortimento.
+<sup>2</sup> I commercianti che forniscono pile per autoveicoli devono riprendere gratuitamente in ogni punto vendita dai consumatori i tipi di batterie che hanno nell’assortimento.
 
-<sup>3</sup> Per i fabbricanti si applicano gli obblighi di cui ai capoversi 1 e 2 nei confronti dei consumatori, dei commercianti e dei gestori di centri di raccolta.
+<sup>2bis</sup> I commercianti che forniscono pile industriali devono riprendere gratuitamente in ogni punto vendita dai consumatori i tipi di pile che hanno nell’assortimento. Se lo smaltimento di pile industriali gravemente danneggiate genera costi aggiuntivi, i commercianti possono fatturare tali costi ai consumatori.
+
+<sup>3</sup> I fabbricanti di pile per apparecchiature, pile per autoveicoli o pile industriali devono riprendere gratuitamente dai consumatori, dai commercianti e dai gestori di centri di raccolta i tipi di pile che forniscono.
 
 ## 6 Tassa di smaltimento anticipata e obbligo di notifica
 
@@ -4377,10 +4379,11 @@ I consumatori devono riconsegnare le pile per lo smaltimento a un commerciante c
 
 <sup>2</sup> Il capoverso 1 lettera b non si applica se terzi si sono assunti l’obbligo della tassa secondo il capoverso 1 e l’obbligo di notifica secondo il numero 6.3 capoverso 1.
 
-<sup>3</sup> Su domanda, l’organizzazione esenta dall’obbligo della tassa i fabbricanti di pile per autovetture e di pile industriali nonché di veicoli e di apparecchiature che contengono pile per autovetture e pile industriali, se essi:
+<sup>3</sup> Su domanda, l’organizzazione esenta dall’obbligo della tassa i fabbricanti di pile per autoveicoli e di pile industriali nonché di autoveicoli e di apparecchiature che contengono pile per autoveicoli e pile industriali, se essi:
 
-- a. nell’ambito di una soluzione per settore o grazie a particolari situazioni del mercato garantiscono uno smaltimento delle pile rispettoso dell’ambiente e la copertura di tutti i costi di smaltimento; e
-- b. forniscono un adeguato contributo ai costi sostenuti dall’organizzazione per l’esenzione dall’obbligo della tassa e la notifica di cui al numero 6.3 capoverso 2.
+- a. nell’ambito di una soluzione per settore o grazie a particolari situazioni del mercato garantiscono uno smaltimento delle pile rispettoso dell’ambiente e la copertura di tutti i costi di smaltimento;
+- b. forniscono un adeguato contributo ai costi sostenuti dall’organizzazione per l’esenzione dall’obbligo della tassa e la notifica di cui al numero 6.3 capoverso 2; e
+- c. presentano all’organizzazione la loro domanda completa entro il 31 luglio ai fini di un’esenzione per l’anno successivo.
 
 ### 6.2 Ammontare della tassa
 
@@ -4390,11 +4393,11 @@ I consumatori devono riconsegnare le pile per lo smaltimento a un commerciante c
 
 ### 6.3 Obbligo di notifica
 
-<sup>1</sup> Le parti assoggettate alla tassa devono comunicare all’organizzazione la quantità di pile soggette a tassa immessa sul mercato, secondo le prescrizioni emanate dalla stessa, indicando in particolare i tipi di pile e il loro tenore di sostanze nocive. La comunicazione avviene mensilmente, salvo che le parti assoggettate alla tassa non concordino con l’organizzazione una periodicità diversa.
+<sup>1</sup> Le parti assoggettate alla tassa devono notificare all’organizzazione la quantità di pile soggette a tassa immessa sul mercato, secondo le prescrizioni emanate dalla stessa. La notifica avviene mensilmente, salvo che le parti assoggettate alla tassa non concordino con l’organizzazione una periodicità diversa.
 
-<sup>2</sup> I fabbricanti che conformemente al numero 6.1 capoverso 3 sono esentati dall’obbligo della tassa devono notificare ogni anno, entro il 31 marzo, all’organizzazione la quantità di pile immessa sul mercato durante l’anno precedente indicando i tipi e il loro tenore di sostanze nocive. L’organizzazione mette a loro disposizione formulari per la domanda in forma cartacea o elettronica. Essa trasmette all’UFAM le notifiche inoltrate, secondo le prescrizioni emanate da quest’ultimo.
+<sup>2</sup> I fabbricanti che conformemente al numero 6.1 capoverso 3 sono esentati dall’obbligo della tassa devono notificare, entro il 15 gennaio ed entro il 15 luglio, all’organizzazione la quantità di pile immessa sul mercato durante il semestre precedente, secondo le prescrizioni emanate dalla stessa. L’organizzazione mette a loro disposizione formulari per la domanda in forma cartacea o elettronica. Essa trasmette all’UFAM le notifiche ricevute, secondo le prescrizioni emanate da quest’ultimo.
 
-<sup>3</sup> Le imprese di smaltimento, autorizzate a prendere in consegna pile in virtù di un’autorizzazione di cui all’articolo 10 dell’ordinanza del 22 giugno 2005[^174] sul traffico di rifiuti, devono notificare entro il 30 aprile di ogni anno all’organizzazione, secondo le prescrizioni emanate dalla stessa, le quantità di pile riprese in Svizzera durante l’anno precedente che hanno riciclato o esportato per lo smaltimento.
+<sup>3</sup> Le imprese di smaltimento autorizzate a prendere in consegna pile in virtù di un’autorizzazione di cui all’articolo 10 dell’ordinanza del 22 giugno 2005 sul traffico di rifiuti devono notificare entro il 30 aprile di ogni anno all’organizzazione, secondo le prescrizioni emanate dalla stessa, le quantità di pile riprese in Svizzera durante l’anno precedente che hanno riciclato o esportato per lo smaltimento.
 
 ### 6.4 Scadenza della tassa e termine di pagamento
 
@@ -4418,6 +4421,12 @@ L’organizzazione deve impiegare la tassa esclusivamente per il finanziamento d
 <sup>2</sup> L’organizzazione elargisce finanziamenti a terzi soltanto se essi svolgono le attività in modo economico e appropriato. Può adottare le misure necessarie per la verifica di detti presupposti.
 
 <sup>3</sup> L’organizzazione elargisce finanziamenti per le attività di cui al numero 6.5 lettere a e b nel quadro dei mezzi finanziari disponibili.
+
+### 6.6<sup>bis</sup> Rimborso della tassa
+
+1 Chi esporta pile sulle quali è stata riscossa una tassa ha diritto al rimborso della stessa su presentazione di una domanda motivata; dal rimborso sono dedotti i costi già sostenuti.
+
+2 Le domande di rimborso della tassa devono pervenire all’organizzazione entro il 31 marzo dell’anno successivo.
 
 ### 6.7 Organizzazione
 
@@ -4451,7 +4460,11 @@ L’organizzazione deve impiegare la tassa esclusivamente per il finanziamento d
 
 ### 6.9 Procedura
 
-<sup>1</sup> L’organizzazione statuisce mediante decisione sulle deroghe all’obbligo della tassa e sulle domande concernenti i finanziamenti a terzi.
+<sup>1</sup> L’organizzazione statuisce mediante decisione su:
+
+- a. deroghe all’obbligo di pagare gli emolumenti;
+- b. domande di finanziamenti a terzi;
+- c. domande di restituzione della tassa.
 
 <sup>2</sup> In caso di controversia sulla fattura, essa emana una decisione relativa all’emolumento conformemente al numero 6.4 capoverso 1 periodo 1.
 
@@ -4501,7 +4514,7 @@ Il cemento e i preparati contenenti cemento che, dopo l’idratazione, presentan
 
 <sup>1</sup> Il cemento e i preparati contenenti cemento che presentano un contenuto in massa di cromo(VI) solubile superiore allo 0,0002 per cento rispetto alla massa anidra del cemento stesso devono essere muniti di un’etichetta con la dicitura «Contiene cromo(VI). Può provocare reazioni allergiche».
 
-<sup>2</sup> Il capoverso 1 non si applica né al cemento né ai preparati contenenti cemento che sono classificati come sensibilizzanti secondo i criteri di cui all’allegato I del regolamento (CE) n. 1272/2008[^175] oppure secondo i criteri di cui all’allegato II parte A della direttiva 1999/45/CE[^176] e che devono essere contrassegnati con la frase H317 conformemente all’allegato III del regolamento (CE) n. 1272/2008 o con la frase <br>R 43 conformemente all’allegato III della direttiva 67/548/CEE[^177].
+<sup>2</sup> Il capoverso 1 non si applica né al cemento né ai preparati contenenti cemento che sono classificati come sensibilizzanti secondo i criteri di cui all’allegato I del regolamento (CE) n. 1272/2008[^173] oppure secondo i criteri di cui all’allegato II parte A della direttiva 1999/45/CE[^174] e che devono essere contrassegnati con la frase H317 conformemente all’allegato III del regolamento (CE) n. 1272/2008 o con la frase R 43 conformemente all’allegato III della direttiva 67/548/CEE[^175].
 
 <sup>3</sup> Per i cementi o i preparati contenenti cemento che contengono agenti riducenti è necessario indicare sull’imballaggio:
 
@@ -4595,7 +4608,7 @@ I divieti di cui al numero 3<sup>bis</sup>.2 non si applicano alle leghe per bra
 
 <sup>2</sup> Per l’immissione sul mercato di imballaggi, oggetti trattati con pitture e lacche, materiali legnosi nonché apparecchiature elettriche ed elettroniche contenenti piombo o composti di piombo si applicano il numero 4 e gli allegati 2.8, 2.17 e 2.18.
 
-### 3<sup>ter</sup>.3 Relazione con l’ordinanza del 16 dicembre 2016[^178] sulle derrate alimentari e gli oggetti d’uso (ODerr)
+### 3<sup>ter</sup>.3 Relazione con l’ordinanza del 16 dicembre 2016[^176] sulle derrate alimentari e gli oggetti d’uso (ODerr)
 
 Si applica l’ODerr per l’immissione sul mercato di oggetti d’uso, giocattoli, gioielli e stoppini di candele contenenti piombo o composti di piombo destinati al grande pubblico, e tali oggetti o loro parti accessibili possono, in condizioni d’uso normali o ragionevolmente prevedibili, essere messi in bocca dai bambini.
 
@@ -4603,7 +4616,7 @@ Si applica l’ODerr per l’immissione sul mercato di oggetti d’uso, giocatto
 
 <sup>1</sup> Il divieto di cui al numero 3<sup>ter</sup>.2 non si applica:
 
-- a. al vetro cristallo secondo l’allegato I (categorie 1, 2, 3 e 4) della direttiva 69/493/CEE[^179];
+- a. al vetro cristallo secondo l’allegato I (categorie 1, 2, 3 e 4) della direttiva 69/493/CEE[^177];
 - b. alle pietre preziose e semipreziose non sintetiche o ricostituite (voce tariffale 7103), eccetto quelle trattate con piombo, suoi composti o suoi preparati contenenti tale sostanza;
 - c. agli smalti, definiti come miscele vetrificabili risultanti dalla fusione, dalla vetrificazione o dalla sinterizzazione di minerali a una temperatura di almeno 500°C;
 - d. alle chiavi e alle serrature, compresi i lucchetti;
@@ -4644,13 +4657,13 @@ Gli imballaggi o i componenti di imballaggi non possono essere immessi sul merca
   - 3. l’introduzione di altro materiale non menzionato al numero 2 di questa lettera si limita alla quantità minima tecnicamente necessaria e comunque non supera il 20 per cento in massa,
   - 4. durante il riciclaggio non sono stati introdotti deliberatamente metalli pesanti.
 
-<sup>2</sup> Su domanda motivata, l’UFAM può accordare, d’intesa con l’UFSP, una deroga per altri imballaggi. A tal fine tiene conto delle decisioni della Commissione basate sull’articolo 11 paragrafo 3 della direttiva 94/62/CE del Parlamento europeo e del Consiglio, del 20 dicembre 1994[^180], sugli imballaggi e sui rifiuti d’imballaggio, come pure dello stato della tecnica.
+<sup>2</sup> Su domanda motivata, l’UFAM può accordare, d’intesa con l’UFSP, una deroga per altri imballaggi. A tal fine tiene conto delle decisioni della Commissione basate sull’articolo 11 paragrafo 3 della direttiva 94/62/CE del Parlamento europeo e del Consiglio, del 20 dicembre 1994[^178], sugli imballaggi e sui rifiuti d’imballaggio, come pure dello stato della tecnica.
 
 ## 5 Metalli pesanti in veicoli
 
 ### 5.1 Definizioni
 
-Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiva 2000/53/CE[^181] appartenenti alle categorie M<sub>1</sub> o N<sub>1</sub> dell’allegato II parte A numero 1 della direttiva 2007/46/CE[^182].
+Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiva 2000/53/CE[^179] appartenenti alle categorie M<sub>1</sub> o N<sub>1</sub> dell’allegato II parte A numero 1 della direttiva 2007/46/CE[^180].
 
 ### 5.2 Divieti
 
@@ -4662,7 +4675,7 @@ Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiv
 
 <sup>1</sup> Il divieto di cui al numero 5.2 capoverso 1 non si applica:
 
-- a. ai materiali e ai componenti per veicoli elencati senza un limite temporale nell’allegato II della direttiva 2000/53/CE[^183], alle condizioni ivi specificate;
+- a. ai materiali e ai componenti per veicoli elencati senza un limite temporale nell’allegato II della direttiva 2000/53/CE[^181], alle condizioni ivi specificate;
 - b.
   ai pezzi di ricambio per veicoli immessi sul mercato per la prima volta prima del 1° agosto 2006 sul mercato, ad eccezione di:
   - 1. pesi equilibratori,
@@ -4673,11 +4686,11 @@ Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiv
 
 ### 5.4 Etichettatura particolare
 
-I materiali e i componenti per veicoli devono essere etichettati o resi identificabili in con altri mezzi appropriati conformemente all’allegato II della direttiva 2000/53/CE[^184].
+I materiali e i componenti per veicoli devono essere etichettati o resi identificabili in con altri mezzi appropriati conformemente all’allegato II della direttiva 2000/53/CE[^182].
 
 ### 5.5 Adeguamento delle eccezioni ed etichettatura
 
-<sup>1</sup> D’intesa con l’UFSP, l’UFAM può adeguare i numeri 5.3 capoverso 1, 5.4 e 7 capoverso 2 alla versione vigente dell’allegato II della direttiva 2000/53/CE[^185].
+<sup>1</sup> D’intesa con l’UFSP, l’UFAM può adeguare i numeri 5.3 capoverso 1, 5.4 e 7 capoverso 2 alla versione vigente dell’allegato II della direttiva 2000/53/CE[^183].
 
 <sup>2</sup> Se nell’allegato II della direttiva 2000/53/CE è specificato per un materiale o un componente originale un termine di scadenza antecedente il 1° agosto 2006, per la loro immissione sul mercato come pezzi di ricambio si applica la disposizione di cui al numero 5.3 capoverso 1 lettera b.
 
@@ -4689,7 +4702,7 @@ I materiali e i componenti per veicoli devono essere etichettati o resi identifi
 
 <sup>1</sup><sup><sup>bis</sup></sup> Il divieto di cui al numero 3<sup>ter</sup>.2 capoverso 1 non si applica agli oggetti immessi sul mercato per la prima volta prima del 1° gennaio 2019.
 
-<sup>2</sup> Il divieto di cui al numero 5.2 capoverso 1 non si applica ai materiali e componenti per veicoli, se sono elencati nell’allegato II della direttiva 2000/53/CE[^186] e se sono stati immessi sul mercato per la prima volta entro i termini e alle condizioni menzionati in tale allegato.
+<sup>2</sup> Il divieto di cui al numero 5.2 capoverso 1 non si applica ai materiali e componenti per veicoli, se sono elencati nell’allegato II della direttiva 2000/53/CE[^184] e se sono stati immessi sul mercato per la prima volta entro i termini e alle condizioni menzionati in tale allegato.
 
 <sup>3</sup> Il divieto di cui al numero 5.2 capoverso 2 non si applica ai veicoli che sono stati immessi per la prima volta sul mercato in Svizzera o in uno Stato membro dell’UE o dell’AELS che contengono materiali o componenti che possono essere immessi sul mercato secondo il capoverso 2.
 
@@ -4739,7 +4752,7 @@ Allegato 2.18
 
 ## 1 Definizioni
 
-<sup>1</sup> Per apparecchiature elettriche ed elettroniche si intendono gli apparecchi di cui all’articolo 3 punto 1 in combinato disposto con il punto 2 della direttiva 2011/65/UE176[^187], che rientrano nelle categorie di cui all’allegato I di questa direttiva. Non sono considerate apparecchiature elettriche ed elettroniche le apparecchiature che sono necessarie per la tutela degli interessi di sicurezza essenziali della Svizzera, compresi armi, munizioni e materiale bellico per scopi militari nonché gli oggetti, le apparecchiature, gli utensili di grandi dimensioni, gli impianti di grandi dimensioni, i mezzi di trasporto, le macchine, i pannelli fotovoltaici e gli organi a canne di cui all’articolo 2 paragrafo 4 lettere b−k della direttiva 2011/65/UE secondo le definizioni di cui all’articolo 3 di questa direttiva.
+<sup>1</sup> Per apparecchiature elettriche ed elettroniche si intendono gli apparecchi di cui all’articolo 3 punto 1 in combinato disposto con il punto 2 della direttiva 2011/65/UE176[^185], che rientrano nelle categorie di cui all’allegato I di questa direttiva. Non sono considerate apparecchiature elettriche ed elettroniche le apparecchiature che sono necessarie per la tutela degli interessi di sicurezza essenziali della Svizzera, compresi armi, munizioni e materiale bellico per scopi militari nonché gli oggetti, le apparecchiature, gli utensili di grandi dimensioni, gli impianti di grandi dimensioni, i mezzi di trasporto, le macchine, i pannelli fotovoltaici e gli organi a canne di cui all’articolo 2 paragrafo 4 lettere b−k della direttiva 2011/65/UE secondo le definizioni di cui all’articolo 3 di questa direttiva.
 
 <sup>2</sup> Per cavi si intendono tutti i cavi con una tensione nominale inferiore ai 250 volt che servono da collegamento o da prolunga per collegare le apparecchiature elettriche ed elettroniche alla presa elettrica o per collegare tra di loro due o più apparecchiature elettriche ed elettroniche.
 
@@ -4767,7 +4780,7 @@ Allegato 2.18
 
 ## 2 Divieti
 
-<sup>1</sup> Le apparecchiature elettriche ed elettroniche, i cavi e i pezzi di ricambio non possono essere immessi sul mercato se il contenuto in massa delle seguenti sostanze elencate nell’allegato II della direttiva 2011/65/UE[^188] supera i valori massimi di concentrazione nei materiali omogenei sottoelencati:
+<sup>1</sup> Le apparecchiature elettriche ed elettroniche, i cavi e i pezzi di ricambio non possono essere immessi sul mercato se il contenuto in massa delle seguenti sostanze elencate nell’allegato II della direttiva 2011/65/UE[^186] supera i valori massimi di concentrazione nei materiali omogenei sottoelencati:
 
 | N. | Sostanze | Valori massimi di concentrazione (contenuto in massa) |
 |---|---|---|
@@ -4786,7 +4799,7 @@ Allegato 2.18
 
 ## 3 Deroghe
 
-I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed elettroniche, ai cavi e alle parti di ricambio che contengono le sostanze menzionate negli allegati III e IV della direttiva 2011/65/UE[^189] per le applicazioni ivi riportate.
+I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed elettroniche, ai cavi e alle parti di ricambio che contengono le sostanze menzionate negli allegati III e IV della direttiva 2011/65/UE[^187] per le applicazioni ivi riportate.
 
 ## 4 Prescrizioni per gli attori economici
 
@@ -4794,11 +4807,11 @@ I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed
 
 <sup>1</sup> Fatti salvi i numeri 3 e 8, il fabbricante che immette sul mercato un’apparecchiatura elettrica o elettronica deve garantire che sia stata progettata e fabbricata conformemente alle esigenze di cui al numero 2.
 
-<sup>2</sup> Il fabbricante deve predisporre la documentazione tecnica necessaria ed eseguire personalmente o fare eseguire la procedura di controllo interno della produzione conformemente all’allegato II, modulo A, della decisione n. 768/2008/CE[^190].
+<sup>2</sup> Il fabbricante deve predisporre la documentazione tecnica necessaria ed eseguire personalmente o fare eseguire la procedura di controllo interno della produzione conformemente all’allegato II, modulo A, della decisione n. 768/2008/CE[^188].
 
 <sup>3</sup> Qualora la conformità delle apparecchiature elettriche o elettroniche alle prescrizioni di cui al numero 2 sia stata dimostrata dalla procedura di cui al capoverso 2, il fabbricante redige una dichiarazione di conformità conformemente al capoverso 4. Nei casi in cui le normative della Svizzera o dell’UE richiedono l’applicazione di una procedura di valutazione della conformità che sia almeno altrettanto rigorosa, la conformità alle prescrizioni di cui al numero 2 può essere dimostrata nel contesto di tale procedura. Può essere redatta una documentazione tecnica unica.
 
-<sup>4</sup> La dichiarazione di conformità deve avere la struttura tipo di cui all’allegato VI della direttiva 2011/65/UE[^191], contenere gli elementi indicati in tale allegato VI ed essere aggiornata periodicamente. Essa va redatta in una delle lingue ufficiali svizzere o in inglese.
+<sup>4</sup> La dichiarazione di conformità deve avere la struttura tipo di cui all’allegato VI della direttiva 2011/65/UE[^189], contenere gli elementi indicati in tale allegato VI ed essere aggiornata periodicamente. Essa va redatta in una delle lingue ufficiali svizzere o in inglese.
 
 <sup>5</sup> Il fabbricante deve garantire che siano predisposte le procedure volte a garantire che la produzione in serie continui a essere conforme ai requisiti di cui al presente allegato. Vanno tenute in debito conto le modifiche della progettazione o delle caratteristiche degli apparecchi, nonché le modifiche delle norme armonizzate o delle specifiche tecniche in riferimento a cui è dichiarata la conformità delle apparecchiature elettriche ed elettroniche.
 
@@ -4864,7 +4877,7 @@ I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed
 
 <sup>1</sup> L’UFAM, d’intesa con l’UFSP e la SECO, adegua le disposizioni del presente allegato nel modo seguente:
 
-- a. il numero 2 conformemente alle modifiche dell’allegato II della direttiva 2011/65/UE[^192];
+- a. il numero 2 conformemente alle modifiche dell’allegato II della direttiva 2011/65/UE[^190];
 - b. il numero 3 alla versione vigente degli allegati III e IV della direttiva 2011/65/UE.
 
 <sup>2</sup> L’UFAM indica nel Foglio federale il titolo nonché il riferimento o la fonte delle norme armonizzate di cui al numero 5 capoverso 2 lettera b.
@@ -4885,7 +4898,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 | Strumenti di monitoraggio e di controllo | 22 luglio 2014 |
 | Dispositivi medico-diagnostici in vitro | 22 luglio 2016 |
 | Strumenti di monitoraggio e di controllo industriali destinati esclusivamente a uso industriale e commerciale | 22 luglio 2017 |
-| Altre apparecchiature che non rientrano nell’ambito di applicazione della direttiva 2002/95/CE[^193] (art. 4 par. 3 della direttiva 2011/65/UE)[^194] | 22 luglio 2019 |
+| Altre apparecchiature che non rientrano nell’ambito di applicazione della direttiva 2002/95/CE[^191] (art. 4 par. 3 della direttiva 2011/65/UE)[^192] | 22 luglio 2019 |
 
 - b. alle altre apparecchiature elettriche ed elettroniche immesse sul mercato in Svizzera o in uno Stato membro dell’UE o dell’AELS prima del 1° luglio 2006.
 
@@ -5077,29 +5090,27 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^166]: Direttiva 75/324/CEE del Consiglio del 20 mag. 1975 per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40; modificata l’ultima volta dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag. 109.
 [^167]: RS 814.318.142.1
 [^168]: RS 734.27
-[^169]: Nuova espressione giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161). Di detta mod. è tenuto conto in tutto il presente testo.
-[^170]: Direttiva 2002/96/CE del Parlamento Europeo e del Consiglio, del 27 gennaio 2003, sui rifiuti di apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 24. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
-[^171]: Direttiva 2006/66/CE del Parlamento europeo e del Consiglio, del 6 settembre 2006, relativa a pile e accumulatori e ai rifiuti di pile e accumulatori e che abroga la direttiva 91/157/CEE, GU L 266 del 26.9.2006, pag. 1; modificata da ultimo dalla direttiva 2008/103/CE, GU L 327 del 5.12.2008, pag. 7.
-[^172]: Regolamento (UE) n. 1103/2010 della Commissione, del 29 novembre 2010, che stabilisce, secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme relative all’etichettatura indicante la capacità di pile e accumulatori portatili secondari (ricaricabili) e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
-[^173]: RS 814.610
-[^174]: RS 814.610
-[^175]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
-[^176]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999 concernente il ravvicinamento delle disposizioni legislative concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dalla direttiva 1272/2008 (CE), GU L 353 del 31.12.2008, pag. 1.
-[^177]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
-[^178]: RS 817.02
-[^179]: Direttiva 69/493/CEE del Consiglio, del 15 dicembre 1969, sul ravvicinamento delle legislazioni degli Stati membri relative al vetro cristallo, GU L 326 del 29.12.1969, pag. 36; modificata da ultimo dalla direttiva 2006/96/CE, GU L 363 del 20.12.2006, pag. 81.
-[^180]: GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
-[^181]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, versione della GU L 269 del 21.10.2000, pag. 34.
-[^182]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2015/45, GU L 9 del 15.1.2015, pag. 1.
-[^183]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla direttiva delegata (UE) 2023/544, GU L 73 del 10.3.2023, pag. 5.
+[^169]: Direttiva 2012/19/UE del Parlamento europeo e del Consiglio, del 4 luglio 2012, sui rifiuti di apparecchiature elettriche ed elettroniche, GU L 197 del 24.7.12, pag. 38. I testi degli atti giuridici dell’UE menzionati in questo allegato possono essere consultati sul sito www.cheminfo.ch.
+[^170]: Direttiva 2006/66/CE del Parlamento europeo e del Consiglio, del 6 settembre 2006, relativa a pile e accumulatori e ai rifiuti di pile e accumulatori e che abroga la direttiva 91/157/CEE, GU L 266 del 26.9.2006, pag. 1; modificata da ultimo dalla direttiva 2008/103/CE, GU L 327 del 5.12.2008, pag. 7.
+[^171]: Regolamento (UE) n. 1103/2010 della Commissione, del 29 novembre 2010, che stabilisce, secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme relative all’etichettatura indicante la capacità di pile e accumulatori portatili secondari (ricaricabili) e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
+[^172]: RS 814.610
+[^173]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
+[^174]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999 concernente il ravvicinamento delle disposizioni legislative concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dalla direttiva 1272/2008 (CE), GU L 353 del 31.12.2008, pag. 1.
+[^175]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
+[^176]: RS 817.02
+[^177]: Direttiva 69/493/CEE del Consiglio, del 15 dicembre 1969, sul ravvicinamento delle legislazioni degli Stati membri relative al vetro cristallo, GU L 326 del 29.12.1969, pag. 36; modificata da ultimo dalla direttiva 2006/96/CE, GU L 363 del 20.12.2006, pag. 81.
+[^178]: GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
+[^179]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, versione della GU L 269 del 21.10.2000, pag. 34.
+[^180]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2015/45, GU L 9 del 15.1.2015, pag. 1.
+[^181]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla direttiva delegata (UE) 2023/544, GU L 73 del 10.3.2023, pag. 5.
+[^182]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
+[^183]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
 [^184]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
-[^185]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
-[^186]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
-[^187]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88, modificata da ultimo dalla direttiva (UE) 2012/2017 del Parlamento europeo e del Consiglio, GU L 305 del 21.11.2017, pag. 8.
-[^188]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2015/863 della Commissione, GU L 137 del 4.6.2015, pag. 10.
-[^189]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 dell’1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2023/1526, GU L 185 del 24.7.2023, pag. 26.
-[^190]: Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008, relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
-[^191]: Cfr. nota al n. 1 cpv. 1.
-[^192]: Cfr. nota al n. 1 cpv. 1.
-[^193]: Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata da ultimo dalla decisione 2011/534/UE, GU L 234 del 10.9.2010, pag. 44; abrogata dalla direttiva 2011/65/UE GU L 174 dell’1.7.2011, pag. 88.
-[^194]: Cfr. nota relativa al n. 1 cpv. 1.
+[^185]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88, modificata da ultimo dalla direttiva (UE) 2012/2017 del Parlamento europeo e del Consiglio, GU L 305 del 21.11.2017, pag. 8.
+[^186]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2015/863 della Commissione, GU L 137 del 4.6.2015, pag. 10.
+[^187]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 dell’1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2023/1526, GU L 185 del 24.7.2023, pag. 26.
+[^188]: Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008, relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
+[^189]: Cfr. nota al n. 1 cpv. 1.
+[^190]: Cfr. nota al n. 1 cpv. 1.
+[^191]: Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata da ultimo dalla decisione 2011/534/UE, GU L 234 del 10.9.2010, pag. 44; abrogata dalla direttiva 2011/65/UE GU L 174 dell’1.7.2011, pag. 88.
+[^192]: Cfr. nota relativa al n. 1 cpv. 1.
