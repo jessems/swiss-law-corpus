@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20230101-it-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20240701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>sulle tasse dell’Ufficio federale della sicurezza <br>alimentare 
 
 (Ordinanza sulle tasse dell’USAV)[^1]
 
-del 30 ottobre 1985 (Stato 1° gennaio 2023)
+del 30 ottobre 1985 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 7 capoverso 2 della legge del 16 dicembre 2005<sup>[^2]</sup> sulla protezione degli animali; <br>visto l’articolo 45 capoverso 2 della legge del 9 ottobre 1992<sup>[^3]</sup> sulle derrate alimentari; <br>visto l’articolo 56 della legge del 1° luglio 1966<sup>[^4]</sup> sulle epizoozie; <br>visto l’articolo 46*a* della legge del 21 marzo 1997<sup>[^5]</sup> sull’organizzazione del Governo e dell’Amministrazione; <br>visto l’articolo 65 capoverso 1 della legge del 15 dicembre 2000<sup>[^6]</sup> sugli agenti terapeutici;<br>visto l’articolo 20 capoverso 4 della legge federale del 16 marzo 2012<sup>[^7]</sup> sulla circolazione delle specie di fauna e di flora protette;<br>in applicazione dell’allegato 11 dell’Accordo del 21 giugno 1999<sup>[^8]</sup> tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli;<br>in applicazione dell’Accordo del 17 novembre 2010<sup>[^9]</sup> tra la Confederazione Svizzera e la Nuova Zelanda sulle misure veterinarie applicabili al commercio di animali vivi e di prodotti animali,[^10]
+visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione;<br>visto l’articolo 20 capoverso 4 della legge federale del 16 marzo 2012[^3] sulla circolazione delle specie di fauna e di flora protette;<br>visto l’articolo 7 capoverso 2 della legge del 16 dicembre 2005[^4] sulla protezione degli animali;<br>visto l’articolo 65 capoverso 1 della legge del 15 dicembre 2000[^5] sugli agenti terapeutici;<br>visto l’articolo 58 capoverso 2 della legge del 20 giugno 2014[^6] sulle derrate alimentari;<br>visti gli articoli 45*c* capoverso 4 e 56 della legge del 1° luglio 1966[^7] sulle epizoozie;<br>in applicazione dell’allegato 11 dell’Accordo del 21 giugno 1999[^8] tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli;<br>in applicazione dell’Accordo del 17 novembre 2010[^9] tra la Confederazione Svizzera e la Nuova Zelanda sulle misure veterinarie applicabili al commercio di animali vivi e di prodotti animali,[^10]
 
 ordina:
 
@@ -116,37 +116,41 @@ Le tasse per i controlli di partite da parte degli organi di controllo secondo l
 
 ###### Art.16 Partite destinate a uno Stato membro dell’Unione europea
 
-- [tab] Alle partite in transito verso l’Unione europea si applicano le tariffe di cui all’articolo 15.
+Alle partite in transito verso l’Unione europea si applicano le tariffe di cui all’articolo 15.
 
 ###### Art. 17 Partite in transito da Paesi terzi verso Paesi terzi
 
 Per le partite in transito da Paesi terzi verso Paesi terzi la tassa ammonta a 48 franchi per partita; per ogni quarto d’ora vengono fatturati inoltre 32 franchi per persona che partecipa al controllo.
 
-###### Art. 17a[^36] Partite in entrata o in transito senza notificazione preventiva
+###### Art. 17a[^36] Partite in entrata o in transito senza notifica preventiva
 
-Per le partite importate o fatte transitare senza la necessaria notificazione preventiva di cui all’articolo 18 dell’ordinanza del 18 novembre 2015[^37] concernente l’impor-tazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi è riscossa una tassa supplementare di 150 franchi.
+Per le partite importate o fatte transitare senza la necessaria notifica preventiva di cui all’articolo 18 dell’ordinanza del 18 novembre 2015[^37] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE‑PT) è riscossa una tassa supplementare di 150 franchi.
 
 ###### Art. 17b[^38] Disposizione di misure in caso di partite non conformi
 
-Per le disposizioni circa il respingimento, la trasformazione o la confisca di partite in entrata o in transito, l’USAV riscuote una tassa di 120 franchi.
+Per la disposizione di misure secondo l’articolo 68 OITE‑PT[^39], l’articolo 30 dell’ordinanza del 28 novembre 2014[^40] concernente l’importazione, il transito e l’esportazione di animali da compagnia (OITEAc) e gli articoli 28–28*b* e 34–38 dell’ordinanza del 4 settembre 2013[^41] sulla circolazione delle specie di fauna e di flora protette l’USAV riscuote una tassa di 120 franchi.
 
-###### Art. 18[^39] Autorizzazioni
+###### Art. 18[^42] Autorizzazioni
 
-<sup>1</sup> La tassa per un’autorizzazione secondo l’ordinanza del 28 novembre 2014[^40] concernente l’importazione, il transito e l’esportazione di animali da compagnia ammonta a 40 franchi.
+<sup>1</sup> La tassa per un’autorizzazione secondo l’articolo 12 OITE‑PT[^43] o secondo l’OITEAc[^44] ammonta a 60 franchi.[^45]
 
-<sup>1bis</sup> La tassa per un’autorizzazione di cui all’articolo 12 dell’ordinanza del 18 novembre 2015[^41] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi ammonta a 40 franchi se, in base a questa autorizzazione, la partita non è soggetta al controllo veterinario di confine.[^42]
+<sup>1bis</sup> ...[^46]
 
-<sup>1ter</sup> La tassa per un’autorizzazione di cui all’articolo 7 dell’ordinanza del 18 novembre 2015[^43] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia ammonta a 40–100 franchi.[^44]
+<sup>1ter</sup> La tassa per un’autorizzazione di cui all’articolo 7 dell’ordinanza del 18 novembre 2015[^47] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia nonché Irlanda del Nord (OITE‑UE) ammonta a 40–100 franchi.[^48]
 
 <sup>2</sup> Le tasse per altre autorizzazioni sono incluse nelle tariffe di cui agli articoli 15–17.
 
-## Sezione 2:[^45] Autorizzazioni e certificati di esportazione
+<sup>3</sup> La tassa per l’annullamento di un’autorizzazione di cui ai capoversi 1, 1<sup>ter</sup> e 2 ammonta a 20 franchi.[^49]
+
+## Sezione 2:[^50] Autorizzazioni e certificati di esportazione
 
 ###### Art. 19
 
-<sup>1</sup> Le tasse per le autorizzazioni di cui all’articolo 52 dell’ordinanza del 18 novembre 2015[^46] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi e di cui all’articolo 27 dell’ordinanza del 18 novembre 2015[^47] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia ammontano a 40–100 franchi.
+<sup>1</sup> Le tasse per le autorizzazioni di cui all’articolo 52 OITE‑PT[^51] e all’articolo 27 OITE‑UE[^52] ammontano a 40–100 franchi.[^53]
 
 <sup>2</sup> Le tasse per altre autorizzazioni e certificati di esportazione ammontano a 10-60 franchi.
+
+<sup>3</sup> La tassa per l’annullamento di un’autorizzazione di cui al capoverso 2 ammonta a 10 franchi.[^54]
 
 ## Sezione 3: Autorizzazione di sistemi di stabulazione e impianti di stabulazione
 
@@ -165,25 +169,25 @@ Per le disposizioni circa il respingimento, la trasformazione o la confisca di p
 
 Oltre alle tasse sono computate le spese seguenti:
 
-- a. spese per pernottamenti in caso di visite di più giorni all’azienda giusta il regolamento dei funzionari (1) del 10 novembre 1959[^48];
+- a. spese per pernottamenti in caso di visite di più giorni all’azienda giusta il regolamento dei funzionari (1) del 10 novembre 1959[^55];
 - b. le spese per il materiale;
-- c.[^49] le spese per l’esame pratico (art. 82 cpv. 2 dell’O del 23 apr. 2008[^50] sulla protezione degli animali).
+- c.[^56] le spese per l’esame pratico (art. 82 cpv. 2 dell’O del 23 apr. 2008[^57] sulla protezione degli animali).
 
 ## Sezione 3a: ...
 
-###### Art. 20a[^51]
+###### Art. 20a[^58]
 
 ## Sezione 4: ...
 
-###### Art. 21[^52]
+###### Art. 21[^59]
 
-###### Art. 21a[^53]
+###### Art. 21a[^60]
 
 ## Sezione 5: ...
 
-###### Art. 22[^54]
+###### Art. 22[^61]
 
-## Sezione 6:[^55] Laboratori di diagnostica
+## Sezione 6:[^62] Laboratori di diagnostica
 
 ###### Art. 23
 
@@ -191,21 +195,21 @@ Per il riconoscimento di un laboratorio di diagnostica e per la revoca del ricon
 
 ## Sezione 7: ...
 
-###### Art. 24[^56]
+###### Art. 24[^63]
 
-## Sezione 8:[^57] Perfezionamento ed esami degli organi incaricati di assumere le varie funzioni nel settore veterinario pubblico[^58]
+## Sezione 8:[^64] Perfezionamento ed esami degli organi incaricati di assumere le varie funzioni nel settore veterinario pubblico[^65]
 
 ###### Art. 24a
 
-<sup>1</sup> Per il perfezionamento degli organi incaricati di assumere le varie funzioni nel settore veterinario pubblico, l’USAV riscuote la seguente tassa massima:[^59]
+<sup>1</sup> Per il perfezionamento degli organi incaricati di assumere le varie funzioni nel settore veterinario pubblico, l’USAV riscuote la seguente tassa massima:[^66]
 
 |  | Fr. |
 |---|---|
 | a. per i veterinari ufficiali | 4000.– |
 | b. per i veterinari ufficiali dirigenti | 2500.– |
 | c. per gli esperti ufficiali | 2500.– |
-| d.[^60] per gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni | 1000.– |
-| e.[^61] per gli assistenti specializzati ufficiali incaricati di altri compiti | 1000.– |
+| d.[^67] per gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni | 1000.– |
+| e.[^68] per gli assistenti specializzati ufficiali incaricati di altri compiti | 1000.– |
 
 <sup>2</sup> Per l’esame, esso riscuote le tasse seguenti:
 
@@ -214,12 +218,12 @@ Per il riconoscimento di un laboratorio di diagnostica e per la revoca del ricon
 | a. per i veterinari ufficiali | 800.– |
 | b. per i veterinari ufficiali dirigenti | 600.– |
 | c. per gli esperti ufficiali | 600.– |
-| d.[^62] per gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni | 400.– |
-| e.[^63] per gli assistenti specializzati ufficiali incaricati di altri compiti | 400.– |
+| d.[^69] per gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni | 400.– |
+| e.[^70] per gli assistenti specializzati ufficiali incaricati di altri compiti | 400.– |
 
 <sup>3</sup> Per il rilascio dell’attestato di capacità ai candidati che hanno superato l’esame, esso riscuote una tassa di 50 franchi.
 
-## Sezione 9:[^64] Utilizzo del sistema d’informazione animex-ch[^65]
+## Sezione 9:[^71] Utilizzo del sistema d’informazione animex-ch[^72]
 
 ###### Art. 24b
 
@@ -235,11 +239,11 @@ Per il riconoscimento di un laboratorio di diagnostica e per la revoca del ricon
 
 <sup>2</sup> Se l’USAV svolge i compiti di un Cantone che non lavora con il sistema d’informazione animex-ch, la tassa ammonta al doppio dell’importo di cui al capoverso 1.
 
-## Sezione 10:[^66] Omologazione di prodotti fitosanitari
+## Sezione 10:[^73] Omologazione di prodotti fitosanitari
 
 ###### Art. 24c
 
-Per gli esami e i controlli secondo l’ordinanza del 12 maggio 2010[^67] sui prodotti fitosanitari (OPF), l’USAV riscuote le seguenti tasse:
+Per gli esami e i controlli secondo l’ordinanza del 12 maggio 2010[^74] sui prodotti fitosanitari (OPF), l’USAV riscuote le seguenti tasse:
 
 |  | Fr. |
 |---|---|
@@ -260,12 +264,12 @@ Per gli esami e i controlli secondo l’ordinanza del 12 maggio 2010[^67] sui pr
 
 Sono abrogate:
 
-- 1. La tariffa del 13 giugno 1977[^68] delle tasse dell’Ufficio federale di veterinaria;
-- 2. La tariffa delle tasse del 1° aprile 1972[^69] per la visita veterinaria di confine del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
+- 1. La tariffa del 13 giugno 1977[^75] delle tasse dell’Ufficio federale di veterinaria;
+- 2. La tariffa delle tasse del 1° aprile 1972[^76] per la visita veterinaria di confine del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
 
 ###### Art. 26 Disposizione transitoria
 
-La tariffa del 13 giugno 1977[^70] è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
+La tariffa del 13 giugno 1977[^77] è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
 
 ###### Art. 27 Entrata in vigore
 
@@ -274,15 +278,15 @@ La presente ordinanza entra in vigore il 1° gennaio 1986.
 Allegato
 
 [^1]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° set. 2010 concernente il sistema d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2011 (RU 2010 3953).
-[^2]: RS 455
-[^3]: RS 817.0
-[^4]: RS 916,40
-[^5]: RS 172.010
-[^6]: RS 812.21
-[^7]: RS 453
+[^2]: RS 172.010
+[^3]: RS 453
+[^4]: RS 455
+[^5]: RS 812.21
+[^6]: RS 817.0
+[^7]: RS 916.40
 [^8]: RS 0.916.026.81
 [^9]: RS 0.916.443.961.41
-[^10]: Nuovo testo giusta l’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+[^10]: Nuovo testo giusta il n. II 2 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^11]: Nuovo testo giusta l’all. n. 4 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
 [^12]: Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2709).
 [^13]: RS 172.041.1
@@ -296,7 +300,7 @@ Allegato
 [^21]: RS 172.041.1
 [^22]: Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2709).
 [^23]: Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2709).
-[^24]: [CS 6 475; RU 1956 639,1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7,1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0).
+[^24]: [CS 6 475; RU 1956 639;1959 1400 art. 11 n. III; 1973 644;1974 1857 all. n. 7;1980 1793 n. I 1;1992 1670 n. III; 1994 1634 n. I 3; 1995 1816; 1996 3371 all. 2 n. 2; 1997 2465 all. n. 13; 2000 1300 art. 92, 1891 n. VI 6; 2002 248 n. I 1 art. 41; 2004 4763 all. n. II 1; 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0).
 [^25]: Abrogati dal n. I dell’O del 16 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2709).
 [^26]: Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007 (RU 2007 2785).
 [^27]: Nuovo testo giusta l’all. n. II 4 dell’O del 4 set. 2013 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
@@ -308,38 +312,45 @@ Allegato
 [^33]: Introdotto dall’all. n. II 4 dell’O del 4 set. 2013 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
 [^34]: RS 916.20
 [^35]: Introdotto dall’all. n. II 4 dell’O del 4 set. 2013 sulla circolazione delle specie di fauna e di flora protette (RU 2013 3111). Nuovo testo giusta l’all. 8 n. 6 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^36]: Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 4193). Nuovo testo giusta l’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+[^36]: Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 4193). Nuovo testo giusta il n. II 2 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^37]: RS 916.443.10
-[^38]: Introdotto dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
-[^39]: Nuovo testo giusta il n. II 4 dell’all. 6 all’O del 28 nov. 2014 concernente l’importazione’ il transito e l’esportazione di animali da compagnia, in vigore dal 29 dic. 2014 (RU 2014 4521).
+[^38]: Introdotto dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi (RU 2015 5201). Nuovo testo giusta il n. II 2 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^39]: RS 916.443.10
 [^40]: RS 916.443.14
-[^41]: RS 916.443.10
-[^42]: Introdotto dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
-[^43]: RS 916.443.11
-[^44]: Introdotto dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
-[^45]: Nuovo testo giusta l’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
-[^46]: RS 916.443.10
-[^47]: RS 916.443.11
-[^48]: [RU 1959 1137, 1962 288 1283, 1964 600, 1968 115 1619, 1971 74, 1973 139, 1974 5, 1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091, 1987 941, 1988 7, 1989 8 1217’ 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364, 1995 3 3867 all. n. 8 5067, 1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953. RU 2001 2197 all. n. I 2]
-[^49]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° set. 2010 concernente il sistema d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2011 (RU 2010 3953).
-[^50]: RS 455.1
-[^51]: Introdotto dall’all. 3 n. 5 dell’O del 17 mag. 1995 sull’igiene delle carni (RU 1995 1666). Abrogato dall’all. n. 5 dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5201).
-[^52]: Abrogato dal n. I dell’O del 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
-[^53]: Introdotto dall’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione’ il transito e l’esportazione di animali e prodotti animali (RU 1988 800). Abrogato dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, con effetto dal 1° gen. 2016 (RU 2015 5201).
-[^54]: Abrogato dall’all. n. 4 dell’O del 23 nov. 2022, con effetto dal 1° ge. 2023 (RU 2022 723).
-[^55]: Nuovo testo giusta l’all. n. 3 dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^56]: Abrogato dal n. I dell’O dell’8 mar. 2002, con effetto dal 1° giu. 2002 (RU 2002 1422).
-[^57]: Introdotta dall’all. 3 n. 5 dell’O del 17 mag. 1995 sull’igiene delle carni (RU 1995 1666). Nuovo testo giusta l’all. 2 n. 6 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-[^58]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-[^59]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-[^60]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-[^61]: Introdotta dall’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-[^62]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinariopubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-[^63]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-[^64]: Introdotta dall’all. 2 n. 2 dell’O del 1° set. 2010 concernente il sistema d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2012 (RU 2010 3953).
-[^65]: Nuova espr. giusta il n. III 2 dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926). Di detta mod. è tenuto conto in tutto il presente testo.
-[^66]: Introdotta dall’all. n. 4 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^67]: RS 916.161
-[^68]: [RU 1977 1230, 1979 2633 art. 2 n. 7, 1981 572art. 72 n. 5 1248 art. 24 n. 2]
-[^69]: [RU 1972 715]
-[^70]: [RU 1977 1230, 1979 2633 art. 2 n. 7, 1981 572art. 72 n. 5 1248 art. 24 n. 2]
+[^41]: RS 453.0
+[^42]: Nuovo testo giusta il n. II 4 dell’all. 6 all’O del 28 nov. 2014 concernente l’importazione’ il transito e l’esportazione di animali da compagnia, in vigore dal 29 dic. 2014 (RU 2014 4521).
+[^43]: RS 916.443.10
+[^44]: RS 916.443.14
+[^45]: Nuovo testo giusta il n. II 2 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^46]: Introdotto dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi (RU 2015 5201). Abrogato dal n. II 2 dell’O del 31 mag. 2024, con effetto dal 1° lug. 2024 (RU 2024 267).
+[^47]: RS 916.433.11
+[^48]: Introdotto dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi (RU 2015 5201). Nuovo testo giusta il n. II 2 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^49]: Introdotto dal n. II 2 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^50]: Nuovo testo giusta l’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+[^51]: RS 916.443.10
+[^52]: RS 916.443.11
+[^53]: Nuovo testo giusta il n. II 2 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^54]: Introdotto dal n. II 2 dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^55]: [RU 1959 1137; 1962 288, 1283; 1964 600; 1968 115, 1619; 1971 74; 1973 139; 1974 5; 1976 2699; 1977 1413, 2155; 1979 1287; 1982 938; 1984 394; 1986 193, 2091; 1987 941; 1988 7; 1989 8, 1217; 1990 102, 1736; 1991 1075, 1078, 1145, 1380, 1642; 1992 3; 1993 820 all. n. 1, 1565 art. 13 cpv. 1, 2812; 1994 2, 269, 364; 1995 3, 3867 all. n. 8, 5067; 1997 230, 299; 1998 726; 1999 577; 2000 419 all. n. 1 2953. RU 2001 2197 all. n. I 2]
+[^56]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° set. 2010 concernente il sistema d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2011 (RU 2010 3953).
+[^57]: RS 455.1
+[^58]: Introdotto dall’all. 3 n. 5 dell’O del 17 mag. 1995 sull’igiene delle carni (RU 1995 1666). Abrogato dall’all. n. 5 dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5201).
+[^59]: Abrogato dal n. I dell’O del 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
+[^60]: Introdotto dall’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione’ il transito e l’esportazione di animali e prodotti animali (RU 1988 800). Abrogato dall’all. n. II 5 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, con effetto dal 1° gen. 2016 (RU 2015 5201).
+[^61]: Abrogato dall’all. n. 4 dell’O del 23 nov. 2022, con effetto dal 1° ge. 2023 (RU 2022 723).
+[^62]: Nuovo testo giusta l’all. n. 3 dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^63]: Abrogato dal n. I dell’O dell’8 mar. 2002, con effetto dal 1° giu. 2002 (RU 2002 1422).
+[^64]: Introdotta dall’all. 3 n. 5 dell’O del 17 mag. 1995 sull’igiene delle carni (RU 1995 1666). Nuovo testo giusta l’all. 2 n. 6 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+[^65]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+[^66]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+[^67]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+[^68]: Introdotta dall’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+[^69]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinariopubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+[^70]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+[^71]: Introdotta dall’all. 2 n. 2 dell’O del 1° set. 2010 concernente il sistema d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2012 (RU 2010 3953).
+[^72]: Nuova espr. giusta il n. III 2 dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926). Di detta mod. è tenuto conto in tutto il presente testo.
+[^73]: Introdotta dall’all. n. 4 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^74]: RS 916.161
+[^75]: [RU 1977 1230; 1979 2633 art. 2 n. 7; 1981 572art. 72 n. 5, 1248 art. 24 n. 2]
+[^76]: [RU 1972 715]
+[^77]: [RU 1977 1230; 1979 2633 art. 2 n. 7; 1981 572art. 72 n. 5, 1248 art. 24 n. 2]
