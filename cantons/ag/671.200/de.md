@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "671.200"
 title: "Gesetz über die Nutzung des tiefen Untergrunds und die Gewinnung von Bodenschätzen"
 lang: "de"
-version: "2013-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/671.200/versions/1770/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/671.200/versions/3463/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1622"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Nutzung des tiefen Untergrunds und die Gewinnung von Bodensc
 
 (GNB)
 
-Vom 19.06.2012 (Stand 01.03.2013)
+Vom 19.06.2012 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -166,15 +166,11 @@ beschliesst:
 - b) Ersatzvornahme bei Nichteinhalten von Auflagen und Bedingungen,
 - c) Kosten für die Wiederherstellung des vorherigen oder des in der Bewilligung oder Konzession angeordneten Zustands.
 
-###### § 18 Verfahrenskosten
-
-<sup>1</sup> Für Prüfung und Erteilung einer Bewilligung für Vorabklärungen oder einer Konzession wird eine einmalige Verwaltungsgebühr erhoben.
-
-<sup>2</sup> Zusätzlich zur Verwaltungsgebühr sind dem Kanton die entstehenden Auslagen zu vergüten, wie insbesondere Untersuchungs-, Begutachtungs-, Neuberechnungs-, Publikations- und Druckkosten.
+###### § 18 \* …
 
 ###### § 19 Konzessionsabgabe
 
-<sup>1</sup> Wer eine Konzession erhält, leistet zusätzlich zur Verwaltungsgebühr für jedes angefangene Jahr eine angemessene Abgabe. Bei geringer Höhe kann eine einmalige Abgabe über die gesamte Dauer der Konzession festgelegt werden.
+<sup>1</sup> Wer eine Konzession erhält, leistet für jedes angefangene Jahr eine angemessene Abgabe. Bei geringer Höhe kann eine einmalige Abgabe über die gesamte Dauer der Konzession festgelegt werden. \*
 
 <sup>2</sup> Der Regierungsrat berücksichtigt bei der Bemessung der Konzessionsabgabe kumulativ folgende Kriterien:
 
@@ -241,9 +237,13 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 19.06.2012 | 01.03.2013 | Erlass | Erstfassung | 2013/1-13 |
+| 19.09.2023 | 01.07.2024 | § 18 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 19 Abs. 1 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.06.2012 | 01.03.2013 | Erstfassung | 2013/1-13 |
+| § 18 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 19 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
