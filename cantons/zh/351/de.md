@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189022/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ b. durch mehrmaliges Belästigen, Auflauern oder Nachstellen.
 ausübt oder androht.
 4 Als gefährdete Person gilt, wer von häuslicher Gewalt oder Stalking betroffen ist.
 
-1. 7. 20 - 109
+1. 7. 24 - 125
 
 1
 
@@ -133,7 +133,7 @@ ist. Es kann eine andere Schutzmassnahme gemäss § 3 Abs. 2 anordnen.
 2 Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von
 Schutzmassnahmen entscheidet das Gericht vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört worden ist.7
 
-1. 7. 20 - 109
+1. 7. 24 - 125
 
 3
 
@@ -202,8 +202,10 @@ für längstens vier Tage. Art. 224 ff. StPO4 sind sinngemäss anzuwenden.8
 3 Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.7
 
 E. Flankierende Massnahmen
-§ 15. 1 Leben Minderjährige im Haushalt der gefährdeten oder Informationsgefährdenden Person, so teilt die Polizei bei häuslicher Gewalt die an- und Mitteilungsgeordneten Schutzmassnahmen der zuständigen Kindes- und Erwach- pflichten
-senenschutzbehörde (KESB) mit. Bei Stalking erfolgt nur eine Mitteilung, wenn das Kindeswohl gefährdet erscheint.10
+§ 15. 1 Leben Minderjährige im Haushalt der gefährdeten oder Informationsgefährdenden Person, übermittelt die Polizei bei häuslicher Gewalt die und MitteilungsVerfügung, mit der Schutzmassnahmen angeordnet worden sind, sowie pflichten
+allenfalls weitere notwendige Unterlagen der zuständigen Kindes- und
+Erwachsenenschutzbehörde (KESB) und einer spezialisierten Beratungsstelle für mitbetroffene Minderjährige. Bei Stalking wird die Verfügung
+an die KESB übermittelt, wenn das Kindeswohl gefährdet erscheint.11
 2 Die Polizei informiert die gefährdete und die gefährdende Person
 über das weitere Verfahren und die spezialisierten Beratungsstellen. Sie
 übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet
@@ -211,28 +213,28 @@ worden sind, sowie allenfalls weitere notwendige Unterlagen je einer
 Beratungsstelle für gefährdete und gefährdende Personen.
 3 Die polizeilichen und haftrichterlichen Akten werden der KESB
 und den Organen der Zivilrechtspflege auf Anfrage zugestellt.
-§ 16. 1 Der Kanton bezeichnet spezialisierte Beratungsstellen für Beratungsgefährdende und gefährdete Personen und unterstützt die Tätigkeit die- stellen
-ser Organisationen.
-2 Nach Erhalt einer Verfügung gemäss § 15 Abs. 2 nehmen die Beratungsstellen mit den gefährdeten und den gefährdenden Personen
-umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden
-die von der Polizei übermittelten Unterlagen von den Beratungsstellen
-vernichtet.10
+§ 16.11 1 Der Kanton bezeichnet spezialisierte Beratungsstellen für Beratungsgefährdete und gefährdende Personen sowie für mitbetroffene Minder- stellen
+jährige und unterstützt die Tätigkeit dieser Organisationen.
+2 Nach Erhalt einer Verfügung gemäss § 15 Abs. 1 und 2 nehmen die
+Beratungsstellen mit den gefährdeten und den gefährdenden Personen sowie den mitbetroffenen Minderjährigen umgehend Kontakt auf.
+Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.
 § 17. 1 Die kantonale Interventionsstelle gegen häusliche Gewalt Interventionsgewährleistet, steuert, koordiniert und überprüft die Zusammenarbeit stelle
 der mit häuslicher Gewalt und Stalking befassten Behörden und Beratungsstellen.10
 2 Die zuständige Direktion des Regierungsrates setzt eine fachübergreifende Arbeitsgruppe ein, welche die Arbeit der Interventionsstelle
 unterstützt und begleitet.
-§ 18.10 1 Der Kanton sorgt für die fachliche Aus- und Weiterbildung Aus- und
-der mit häuslicher Gewalt und Stalking befassten Behörden und Bera- Weiterbildung
-tungsstellen.
 
-1. 7. 20 - 109
+1. 7. 24 - 125
 
 5
 
 351
+Aus- und
+Weiterbildung
 
 Gewaltschutzgesetz (GSG)
 
+§ 18.10 1 Der Kanton sorgt für die fachliche Aus- und Weiterbildung
+der mit häuslicher Gewalt und Stalking befassten Behörden und Beratungsstellen.
 2 Er fördert die regelmässige Information der Bevölkerung zu Fragen von häuslicher Gewalt und Stalking.
 3 Er unterstützt die Tätigkeit entsprechender Organisationen, insbesondere für vorbeugende Massnahmen zur Verminderung der Gewalt.
 
@@ -262,6 +264,8 @@ In Kraft seit 1. Januar 2011.
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 10 Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft
 seit 1. Juli 2020.
+11 Fassung gemäss G vom 3. Juli 2023 (OS 79, 47; ABl 2022-11-25). In Kraft seit
+1. Juli 2024.
 2
 
 6
