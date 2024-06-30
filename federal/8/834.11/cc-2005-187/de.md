@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2005-187-20240101-de-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2005-187-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Erwerbsersatzverordnung[^1]
 
 (EOV)
 
-vom 24. November 2004 (Stand am 1. Januar 2024)
+vom 24. November 2004 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -256,22 +256,22 @@ Zuständig für die Entgegennahme der Anmeldung, die Festsetzung und die Ausrich
 
 Der Nachweis, dass das Neugeborene unmittelbar nach der Geburt ununterbrochen während mindestens zwei Wochen im Spital verbleiben muss, ist durch ein Arztzeugnis zu erbringen.
 
-###### Art. 25[^27] Ende des Anspruchs der Mutter (Art. 16d EOG)
+###### Art. 25[^27] Ende des Anspruchs der Mutter (Art. 16d Abs. 3 erster Teilsatz EOG)[^28]
 
 Der Anspruch der Mutter auf Entschädigung endet am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad.
 
 ## 2. Abschnitt: Mindestversicherungsdauer
 
-###### Art. 26 Anrechnung ausländischer Versicherungszeiten (Art. 16b Abs. 1 Bst. a und 16i Abs. 1 Bst. b EOG)[^28]
+###### Art. 26 Anrechnung ausländischer Versicherungszeiten (Art. 16b Abs. 1 Bst. a und 16i Abs. 1 Bst. b EOG)[^29]
 
-Zur Bestimmung der Mindestversicherungsdauer nach Artikel 16*b* Absatz 1 Buchstabe a oder 16*i* Absatz 1 Buchstabe b EOG werden auch Zeiten berücksichtigt, während derer die anspruchsberechtigte Mutter oder der anspruchsberechtigte andere Elternteil obligatorisch in einem Staat versichert war:[^29]
+Zur Bestimmung der Mindestversicherungsdauer nach Artikel 16*b* Absatz 1 Buchstabe a oder 16*i* Absatz 1 Buchstabe b EOG werden auch Zeiten berücksichtigt, während derer die anspruchsberechtigte Mutter oder der anspruchsberechtigte andere Elternteil obligatorisch in einem Staat versichert war:[^30]
 
-- a. für den das Abkommen vom 21. Juni 1999[^30] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72[^31] in ihrer angepassten Fassung[^32] gelten;
+- a. für den das Abkommen vom 21. Juni 1999[^31] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72[^32] in ihrer angepassten Fassung[^33] gelten;
 - b. der der Europäischen Freihandelszone angehört.
 
-###### Art. 27 Herabsetzung der Mindestversicherungsdauer bei vorzeitiger Geburt (Art. 16b Abs. 1 Bst. b und 16i Abs. 1 Bst. c EOG)[^33]
+###### Art. 27 Herabsetzung der Mindestversicherungsdauer bei vorzeitiger Geburt (Art. 16b Abs. 1 Bst. b und 16i Abs. 1 Bst. c EOG)[^34]
 
-Bei vorzeitiger Geburt wird die in Artikel 16*b* Absatz 1 Buchstabe a oder Artikel 16*i* Absatz 1 Buchstabe b EOG festgelegte Versicherungsdauer herabgesetzt:[^34]
+Bei vorzeitiger Geburt wird die in Artikel 16*b* Absatz 1 Buchstabe a oder Artikel 16*i* Absatz 1 Buchstabe b EOG festgelegte Versicherungsdauer herabgesetzt:[^35]
 
 - a. auf 8 Monate, wenn die Geburt zwischen dem 8. und 9. Schwangerschaftsmonat erfolgt;
 - b. auf 7 Monate, wenn die Geburt zwischen dem 7. und 8. Schwangerschafts-monat erfolgt;
@@ -279,86 +279,86 @@ Bei vorzeitiger Geburt wird die in Artikel 16*b* Absatz 1 Buchstabe a oder Artik
 
 ## 3. Abschnitt: Mindesterwerbsdauer
 
-###### Art. 28 Anrechnung ausländischer Erwerbszeiten (Art. 16b Abs. 1 Bst. b und 16i Abs. 1 Bst. c EOG)[^35]
+###### Art. 28 Anrechnung ausländischer Erwerbszeiten (Art. 16b Abs. 1 Bst. b und 16i Abs. 1 Bst. c EOG)[^36]
 
-Zur Bestimmung der Mindesterwerbsdauer nach Artikel 16*b* Absatz 1 Buchstabe b oder 16*i* Absatz 1 Buchstabe c EOG werden auch Zeiten berücksichtigt, während derer die anspruchsberechtigte Mutter oder der anspruchsberechtigte Vater in einem Staat erwerbstätig war:[^36]
+Zur Bestimmung der Mindesterwerbsdauer nach Artikel 16*b* Absatz 1 Buchstabe b oder 16*i* Absatz 1 Buchstabe c EOG werden auch Zeiten berücksichtigt, während derer die anspruchsberechtigte Mutter oder der anspruchsberechtigte Vater in einem Staat erwerbstätig war:[^37]
 
-- a. für den das Abkommen vom 21. Juni 1999[^37] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die Verordnung Nr. 1408/71 und Nr. 574/72[^38] in ihrer angepassten Fassung[^39] gelten;
+- a. für den das Abkommen vom 21. Juni 1999[^38] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die Verordnung Nr. 1408/71 und Nr. 574/72[^39] in ihrer angepassten Fassung[^40] gelten;
 - b. der der Europäischen Freihandelszone angehört.
 
-###### Art. 28a[^40] Anrechnung von Dienstleistungszeiten (Art. 16b Abs. 1 Bst. b und 16i Abs. 1 Bst. c EOG)
+###### Art. 28a[^41] Anrechnung von Dienstleistungszeiten (Art. 16b Abs. 1 Bst. b und 16i Abs. 1 Bst. c EOG)
 
 Zur Bestimmung der Mindesterwerbsdauer nach Artikel 16*b* Absatz 1 Buchstabe b oder 16*i*Absatz 1 Buchstabe c EOG werden auch Zeiten berücksichtigt, während derer die anspruchsberechtigte Person Dienst im Sinne von Artikel 1*a* EOG leistete.
 
-###### Art. 29 Arbeitslose Mutter und arbeitsloser anderer Elternteil (Art. 16b Abs. 3 und 16i Abs. 3 EOG)[^41]
+###### Art. 29 Arbeitslose Mutter und arbeitsloser anderer Elternteil (Art. 16b Abs. 3 und 16i Abs. 3 EOG)[^42]
 
 <sup>1</sup>
 
 Eine Mutter, die im Zeitpunkt der Geburt arbeitslos ist oder infolge Arbeitslosigkeit die erforderliche Mindesterwerbsdauer nach Artikel 16*b* Absatz 1 Buchstabe b EOG nicht erfüllt, hat Anspruch auf die Entschädigung, wenn sie:
 
 - a. bis zur Geburt ein Taggeld der Arbeitslosenversicherung bezog; oder
-- b. am Tag der Geburt die für den Bezug eines Taggeldes nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^42] erforderliche Beitragsdauer erfüllt.
+- b. am Tag der Geburt die für den Bezug eines Taggeldes nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^43] erforderliche Beitragsdauer erfüllt.
 
 <sup>1bis</sup>
 
 Eine Mutter nach Absatz 1 Buchstabe a hat Anspruch auf die länger dauernde Ausrichtung der Mutterschaftsentschädigung (Art. 16*c* Abs. 3 EOG), wenn sie:
 
 - a. die Taggelder der Arbeitslosenversicherung vor der Geburt nicht ausgeschöpft hat und die Rahmenfrist für den Leistungsbezug am Tag nach Ende des Mutterschaftsurlaubs noch offen ist; und
-- b. ein Arztzeugnis nach Artikel 24 vorlegt.[^43]
+- b. ein Arztzeugnis nach Artikel 24 vorlegt.[^44]
 
 <sup>2</sup>
 
-Der andere Elternteil, der im Zeitpunkt der Geburt arbeitslos ist oder infolge Arbeitslosigkeit die erforderliche Mindesterwerbsdauer nach Artikel 16*i* Absatz 1 Buchstabe c EOG nicht erfüllt, hat Anspruch auf die Entschädigung, wenn er:[^44]
+Der andere Elternteil, der im Zeitpunkt der Geburt arbeitslos ist oder infolge Arbeitslosigkeit die erforderliche Mindesterwerbsdauer nach Artikel 16*i* Absatz 1 Buchstabe c EOG nicht erfüllt, hat Anspruch auf die Entschädigung, wenn er:[^45]
 
 - a. bis zur Geburt ein Taggeld der Arbeitslosenversicherung bezog; oder
-- b. am Tag der Geburt Dienst im Sinne von Artikel 1*a* EOG leistet und an diesem Tag die für den Bezug eines Taggeldes nach dem Arbeitslosenversicherungsgesetz erforderliche Beitragsdauer erfüllt.[^45]
+- b. am Tag der Geburt Dienst im Sinne von Artikel 1*a* EOG leistet und an diesem Tag die für den Bezug eines Taggeldes nach dem Arbeitslosenversicherungsgesetz erforderliche Beitragsdauer erfüllt.[^46]
 
 <sup>3</sup>
 
 Der andere Elternteil nach Absatz 2 Buchstabe a hat Anspruch auf zusätzliche Taggelder im Falle des Todes der Mutter (Art. 16*k**<sup>bis</sup>* Abs. 2 EOG), wenn er:
 
 - a. die Taggelder der Arbeitslosenversicherung vor der Geburt nicht ausgeschöpft hat und die Rahmenfrist für den Leistungsbezug am Tag nach Ende des Urlaubs des andern Elternteils im Falle des Todes der Mutter noch offen ist; und
-- b. ein ärztliches Zeugnis nach Artikel 24 vorlegt.[^46]
+- b. ein ärztliches Zeugnis nach Artikel 24 vorlegt.[^47]
 
-###### Art. 30[^47] Arbeitsunfähige Mutter und arbeitsunfähiger anderer Elternteil (Art. 16b Abs. 3 und 16i Abs. 3 EGO)[^48]
+###### Art. 30[^48] Arbeitsunfähige Mutter und arbeitsunfähiger anderer Elternteil (Art. 16b Abs. 3 und 16i Abs. 3 EGO)[^49]
 
-Die Mutter oder der andere Elternteil, die oder der im Zeitpunkt der Geburt arbeitsunfähig ist oder infolge Arbeitsunfähigkeit die erforderliche Mindesterwerbsdauer nach Artikel 16*b* Absatz 1 Buchstabe b oder 16*i* Absatz 1 Buchstabe c EOG nicht erfüllt, hat Anspruch auf die Entschädigung, wenn sie oder er:[^49]
+Die Mutter oder der andere Elternteil, die oder der im Zeitpunkt der Geburt arbeitsunfähig ist oder infolge Arbeitsunfähigkeit die erforderliche Mindesterwerbsdauer nach Artikel 16*b* Absatz 1 Buchstabe b oder 16*i* Absatz 1 Buchstabe c EOG nicht erfüllt, hat Anspruch auf die Entschädigung, wenn sie oder er:[^50]
 
 - a. bis zur Geburt eine Entschädigung einer Sozial- oder Privatversicherung für Erwerbsausfall bei Krankheit oder Unfall oder Taggelder der Invalidenversicherung bezogen hat; oder
 - b. im Zeitpunkt der Geburt noch in einem gültigen Arbeitsverhältnis steht, der Anspruch auf Lohnfortzahlung jedoch vor diesem Zeitpunkt schon erschöpft war.
 
 ## 4. Abschnitt: Berechnung der Entschädigung
 
-###### Art. 31 Entschädigung für Arbeitnehmerinnen und Arbeitnehmer (Art. 16e und 16l EOG)[^50]
+###### Art. 31 Entschädigung für Arbeitnehmerinnen und Arbeitnehmer (Art. 16e und 16l EOG)[^51]
 
 <sup>1</sup>
 
-Die Entschädigung wird aufgrund des letzten vor der Geburt erzielten und auf den Tag umgerechneten massgebenden Lohns berechnet. Für die Umrechnung werden Tage nicht berücksichtigt, an denen die Mutter oder der andere Elternteil kein oder nur ein vermindertes Einkommen erzielt hat wegen:[^51]
+Die Entschädigung wird aufgrund des letzten vor der Geburt erzielten und auf den Tag umgerechneten massgebenden Lohns berechnet. Für die Umrechnung werden Tage nicht berücksichtigt, an denen die Mutter oder der andere Elternteil kein oder nur ein vermindertes Einkommen erzielt hat wegen:[^52]
 
 - a. Krankheit;
 - b. Unfall;
 - c. Arbeitslosigkeit;
 - d. Dienst im Sinne von Artikel 1*a*EOG;
-- e.[^52] Mutterschaftsurlaub im Sinne von Artikel 329*f* OR[^53] oder Urlaub des andern Elternteils im Sinne von Artikel 329*g* oder 329*g*<sup>bis</sup> OR;
-- f.[^54] Betreuung eines gesundheitlich schwer beeinträchtigten Kindes im Sinne von Artikel 16*o* EOG;
-- g.[^55] Aufnahme eines weniger als vier Jahre alten Kindes zur Adoption;
-- h.[^56] anderer Gründe, die nicht auf ihr oder sein Verschulden zurückzuführen sind.
+- e.[^53] Mutterschaftsurlaub im Sinne von Artikel 329*f* OR[^54] oder Urlaub des andern Elternteils im Sinne von Artikel 329*g* oder 329*g*<sup>bis</sup> OR;
+- f.[^55] Betreuung eines gesundheitlich schwer beeinträchtigten Kindes im Sinne von Artikel 16*o* EOG;
+- g.[^56] Aufnahme eines weniger als vier Jahre alten Kindes zur Adoption;
+- h.[^57] anderer Gründe, die nicht auf ihr oder sein Verschulden zurückzuführen sind.
 
-<sup>2</sup> Die Entschädigungen für die Mutter und den andern Elternteil werden gesondert berechnet.[^57]
+<sup>2</sup> Die Entschädigungen für die Mutter und den andern Elternteil werden gesondert berechnet.[^58]
 
-<sup>3</sup> Die Artikel 5 und 6 sind sinngemäss anwendbar.[^58]
+<sup>3</sup> Die Artikel 5 und 6 sind sinngemäss anwendbar.[^59]
 
-###### Art. 32[^59] Entschädigung für Selbstständigerwerbende (Art. 16e und 16l EOG)
+###### Art. 32[^60] Entschädigung für Selbstständigerwerbende (Art. 16e und 16l EOG)
 
 Für die selbstständig erwerbende Mutter und den selbstständig erwerbenden andern Elternteil ist Artikel 7 Absätze 1 und 1<sup>bis</sup> sinngemäss anwendbar.
 
-###### Art. 33[^60] Entschädigung für die Mutter und den andern Elternteil, die gleichzeitig Arbeitnehmende und Selbstständigerwerbende sind (Art. 16e und 16l EOG)
+###### Art. 33[^61] Entschädigung für die Mutter und den andern Elternteil, die gleichzeitig Arbeitnehmende und Selbstständigerwerbende sind (Art. 16e und 16l EOG)
 
 Die Entschädigung der Mutter und des andern Elternteils, die gleichzeitig Arbeitnehmende und Selbstständigerwerbende sind, wird aufgrund der Summe der Einkommen aus unselbstständiger und selbstständiger Erwerbstätigkeit berechnet, die nach den Artikeln 7 Absätze 1 und 1<sup>bis</sup> sowie 31 ermittelt werden.
 
 ## 5. Abschnitt: Geltendmachung des Anspruchs, Festsetzung und Auszahlung <br>der Entschädigung
 
-###### Art. 34[^61] Zuständige Ausgleichskasse (Art. 17–19 EOG)
+###### Art. 34[^62] Zuständige Ausgleichskasse (Art. 17–19 EOG)
 
 <sup>1</sup>
 
@@ -370,7 +370,7 @@ Zuständig für die Entgegennahme der Anmeldung sowie die Festsetzung und die Au
 
 <sup>2</sup> Artikel 19 Absätze 2 und 3 ist anwendbar.
 
-###### Art. 34a[^62] Bescheinigungen (Art. 17–19 EOG)
+###### Art. 34a[^63] Bescheinigungen (Art. 17–19 EOG)
 
 <sup>1</sup> Für die Mutter und den andern Elternteil, die im Zeitpunkt der Geburt Arbeitnehmende sind, bescheinigt der Arbeitgeber auf dem Anmeldeformular den für die Berechnung der Entschädigung massgebenden Lohn, den während des Entschädigungsanspruchs ausbezahlten Lohn sowie die Dauer der Beschäftigung.
 
@@ -378,21 +378,23 @@ Zuständig für die Entgegennahme der Anmeldung sowie die Festsetzung und die Au
 
 <sup>3</sup> Der Arbeitgeber, bei dem der andere Elternteil während seines Urlaubs angestellt ist, oder die Arbeitslosenkasse des andern Elternteils bescheinigt den Bezug der Urlaubstage.
 
+<sup>4</sup> Die zuständige Stelle stellt der Mutter, die als Ratsmitglied an Rats- und Kommissionssitzungen von Parlamenten auf Bundes-, Kantons- oder Gemeindeebene teilnimmt, eine Bescheinigung aus, dass für die Sitzungen keine Vertretung vorgesehen ist. Die Mutter reicht diese Bescheinigung der Ausgleichkasse ein.[^64]
+
 ###### Art. 35 Festsetzung und Auszahlung der Entschädigung (Art. 18 und 19 EOG)
 
 <sup>1</sup> Für die Festsetzung der Entschädigung sind die Artikel 20 und 22 sinngemäss anwendbar.
 
-<sup>2</sup> Die Mutterschaftsentschädigung wird monatlich nachschüssig ausbezahlt. Beträgt sie monatlich weniger als 200 Franken, so wird sie nach Beendigung des Anspruchs ausbezahlt. Dasselbe gilt für die zusätzliche Entschädigung für den andern Elternteil im Falle des Todes der Mutter nach Artikel 16*k*<sup>bis</sup> EOG.[^63]
+<sup>2</sup> Die Mutterschaftsentschädigung wird monatlich nachschüssig ausbezahlt. Beträgt sie monatlich weniger als 200 Franken, so wird sie nach Beendigung des Anspruchs ausbezahlt. Dasselbe gilt für die zusätzliche Entschädigung für den andern Elternteil im Falle des Todes der Mutter nach Artikel 16*k*<sup>bis</sup> EOG.[^65]
 
-<sup>3</sup> Die Entschädigung für den andern Elternteil wird nach dem Ende des Anspruchs nach Artikel 16*j* Absatz 3 EOG einmalig nachschüssig ausbezahlt. Dasselbe gilt für die zusätzliche Mutterschaftsentschädigung im Falle des Todes des andern Elternteils nach Artikel 16*c*<sup>bis</sup> EOG.[^64]
+<sup>3</sup> Die Entschädigung für den andern Elternteil wird nach dem Ende des Anspruchs nach Artikel 16*j* Absatz 3 EOG einmalig nachschüssig ausbezahlt. Dasselbe gilt für die zusätzliche Mutterschaftsentschädigung im Falle des Todes des andern Elternteils nach Artikel 16*c*<sup>bis</sup> EOG.[^66]
 
-<sup>4</sup> Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG[^65].[^66]
+<sup>4</sup> Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG[^67].[^68]
 
-<sup>5</sup> Für die Auszahlung der Entschädigung gilt Artikel 21 Absätze 3 und 4 sinngemäss.[^67]
+<sup>5</sup> Für die Auszahlung der Entschädigung gilt Artikel 21 Absätze 3 und 4 sinngemäss.[^69]
 
-# 2a. Kapitel:[^68] Entschädigung für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes
+# 2a. Kapitel:[^70] Entschädigung für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes
 
-## 1. Abschnitt: Anspruch von Pflegeeltern, Stiefeltern sowie von der arbeitslosen oder arbeitsunfähigen Mutter oder dem arbeitslosen oder arbeitsunfähigen andern Elternteil[^69]
+## 1. Abschnitt: Anspruch von Pflegeeltern, Stiefeltern sowie von der arbeitslosen oder arbeitsunfähigen Mutter oder dem arbeitslosen oder arbeitsunfähigen andern Elternteil[^71]
 
 ###### Art. 35a Pflegeeltern (Art. 16n EOG)
 
@@ -407,13 +409,13 @@ Eine Stiefmutter oder ein Stiefvater ist nach Artikel 16*n* Absätze 1 und 2 EOG
 - a. sie oder er mit dem Elternteil, unter dessen elterlicher Sorge und Obhut sich das Kind befindet, einen gemeinsamen Haushalt führt und ihm bei der Pflege und Erziehung des Kindes in angemessener Weise beisteht; und
 - b. ein Elternteil vollständig auf seinen Anspruch verzichtet, sofern das Kindesverhältnis zu beiden Elternteilen besteht.
 
-###### Art. 35c[^70] Arbeitslose Mutter oder arbeitsloser anderer Elternteil (Art. 16n EOG)
+###### Art. 35c[^72] Arbeitslose Mutter oder arbeitsloser anderer Elternteil (Art. 16n EOG)
 
 Die Anspruchsberechtigung der arbeitslosen Mutter oder des arbeitslosen andern Elternteils richtet sich nach Artikel 16*n* Absätze 1 und 2 EOG, wenn die Betreuung des Kindes ihre oder seine Anwesenheit erfordert und sie oder er bis zum Beginn des Anspruchs ein Taggeld der Arbeitslosenversicherung bezogen hat.
 
-###### Art. 35d Arbeitsunfähige Mutter oder arbeitsunfähiger anderer Elternteil (Art. 16n EOG)[^71]
+###### Art. 35d Arbeitsunfähige Mutter oder arbeitsunfähiger anderer Elternteil (Art. 16n EOG)[^73]
 
-Die Anspruchsberechtigung der arbeitsunfähigen Mutter oder des arbeitsunfähigen andern Elternteils richtet sich nach Artikel 16*n* Absätze 1 und 2 EOG, wenn die Betreuung des Kindes ihre oder seine Anwesenheit erfordert und:[^72]
+Die Anspruchsberechtigung der arbeitsunfähigen Mutter oder des arbeitsunfähigen andern Elternteils richtet sich nach Artikel 16*n* Absätze 1 und 2 EOG, wenn die Betreuung des Kindes ihre oder seine Anwesenheit erfordert und:[^74]
 
 - a. sie oder er bis zum Beginn des Anspruchs Taggelder der Invalidenversicherung oder von einer Sozial- oder Privatversicherung eine Entschädigung für Erwerbsausfall bei Krankheit oder Unfall bezogen hat; oder
 - b. bei Beginn des Anspruchs noch ein gültiges Arbeitsverhältnis besteht, der Anspruch auf Lohnfortzahlung jedoch vor diesem Zeitpunkt schon erschöpft war.
@@ -434,20 +436,20 @@ Die Entschädigung wird aufgrund des letzten vor dem Bezug der jeweiligen Urlaub
 - b. Unfall;
 - c. Arbeitslosigkeit;
 - d. Dienst im Sinne von Artikel 1*a* EOG;
-- e.[^73] Mutterschaftsurlaub im Sinne von Artikel 329*f* OR[^74] oder Urlaub des andern Elternteils im Sinne von Artikel 329*g* oder 329*g*<sup>bis</sup> OR;
+- e.[^75] Mutterschaftsurlaub im Sinne von Artikel 329*f* OR[^76] oder Urlaub des andern Elternteils im Sinne von Artikel 329*g* oder 329*g*<sup>bis</sup> OR;
 - f. Betreuung eines gesundheitlich schwer beeinträchtigten Kindes im Sinne von Artikel 16*o* EOG;
-- g.[^75] Aufnahme eines weniger als vier Jahre alten Kindes zur Adoption;
-- h.[^76] anderer Gründe, die nicht auf ihr Verschulden zurückzuführen sind.
+- g.[^77] Aufnahme eines weniger als vier Jahre alten Kindes zur Adoption;
+- h.[^78] anderer Gründe, die nicht auf ihr Verschulden zurückzuführen sind.
 
 <sup>2</sup> Das Taggeld wird neu berechnet, wenn sich das massgebende Einkommen während des Bezugs der Urlaubstage verändert.
 
 <sup>3</sup> Die Artikel 5 und 6 sind sinngemäss anwendbar.
 
-###### Art. 35g[^77] Entschädigung für Selbstständigerwerbende (Art. 16r EOG)
+###### Art. 35g[^79] Entschädigung für Selbstständigerwerbende (Art. 16r EOG)
 
 Für selbstständigerwerbende Anspruchsberechtigte ist Artikel 7 Absätze 1 und 1<sup>bis</sup> sinngemäss anwendbar.
 
-###### Art. 35h[^78] Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitneh-mende und Selbstständigerwerbende sind (Art. 16r EOG)
+###### Art. 35h[^80] Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitneh-mende und Selbstständigerwerbende sind (Art. 16r EOG)
 
 Die Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitnehmende und Selbstständigerwerbende sind, wird berechnet, indem das nach Artikel 35*f*ermittelte Einkommen aus unselbstständiger Erwerbstätigkeit und das nach Artikel 7 Absätze 1 und 1<sup>bis</sup> ermittelte Einkommen aus selbstständiger Erwerbstätigkeit zusammengezählt werden.
 
@@ -469,9 +471,9 @@ Die Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitnehmende un
 
 <sup>3</sup> Der Arbeitgeber oder die Durchführungsorgane der Arbeitslosenversicherung bescheinigen am Ende jeden Monats die Tage, für die Betreuungsurlaub bezogen wurde.
 
-###### Art. 35k[^79] Auszahlung der Entschädigung (Art. 17–19 EOG)
+###### Art. 35k[^81] Auszahlung der Entschädigung (Art. 17–19 EOG)
 
-<sup>1</sup> Die Entschädigung wird monatlich nachschüssig ausgerichtet. Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG[^80].
+<sup>1</sup> Die Entschädigung wird monatlich nachschüssig ausgerichtet. Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG[^82].
 
 <sup>2</sup> Die Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt.
 
@@ -479,7 +481,7 @@ Die Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitnehmende un
 
 <sup>4</sup> Für die Festsetzung und die Auszahlung der Entschädigung von Personen, die im Ausland wohnen, ist Artikel 22 sinngemäss anwendbar.
 
-# 2b. Kapitel:[^81] Adoptionsentschädigung
+# 2b. Kapitel:[^83] Adoptionsentschädigung
 
 ## 1. Abschnitt: Mindestversicherungsdauer und Mindesterwerbsdauer
 
@@ -506,7 +508,7 @@ Die Entschädigung wird aufgrund des letzten vor dem Tag der Aufnahme des Kindes
 - b. Unfall;
 - c. Arbeitslosigkeit;
 - d. Dienst im Sinne von Artikel 1*a* EOG;
-- e.[^82] Mutterschaftsurlaub im Sinne von Artikel 329*f* OR[^83] oder Urlaub des andern Elternteils im Sinne von Artikel 329*g* oder 329*g*<sup>bis</sup> OR;
+- e.[^84] Mutterschaftsurlaub im Sinne von Artikel 329*f* OR[^85] oder Urlaub des andern Elternteils im Sinne von Artikel 329*g* oder 329*g*<sup>bis</sup> OR;
 - f. Betreuung eines gesundheitlich schwer beeinträchtigten Kindes im Sinne von Artikel 16*o* EOG;
 - g. Aufnahme eines weniger als vier Jahre alten Kindes zur Adoption;
 - h. anderer Gründe, die nicht auf ihr Verschulden zurückzuführen sind.
@@ -541,7 +543,7 @@ Die Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitnehmende un
 
 <sup>1</sup> Die Entschädigung wird nach dem Ende des Anspruchs nach Artikel 16*u* Absatz 3 EOG einmalig nachschüssig ausbezahlt.
 
-<sup>2</sup> Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG[^84].
+<sup>2</sup> Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG[^86].
 
 <sup>3</sup> Die Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt.
 
@@ -551,9 +553,9 @@ Die Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitnehmende un
 
 # 3. Kapitel: Gemeinsame Bestimmungen
 
-###### Art. 36[^85] Beitragssatz (Art. 27 EOG)
+###### Art. 36[^87] Beitragssatz (Art. 27 EOG)
 
-<sup>1</sup> Der Beitrag vom Erwerbseinkommen beträgt 0,5 Prozent. Im Bereich der sinkenden Skala nach Artikel 21 AHVV[^86] werden die Beiträge wie folgt berechnet:
+<sup>1</sup> Der Beitrag vom Erwerbseinkommen beträgt 0,5 Prozent. Im Bereich der sinkenden Skala nach Artikel 21 AHVV[^88] werden die Beiträge wie folgt berechnet:
 
 | Jährliches Erwerbseinkommen in Franken |  | Beitragssatz in Prozent des Erwerbseinkommens |
 |---|---|---|
@@ -574,7 +576,7 @@ Die Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitnehmende un
 | 48 800 | 51 300 | 0,410 |
 | 51 300 | 53 800 | 0,429 |
 | 53 800 | 56 300 | 0,448 |
-| 56 300 | 58 800 | 0,466.[^87] |
+| 56 300 | 58 800 | 0,466.[^89] |
 
 <sup>2</sup> Nichterwerbstätige entrichten einen Beitrag von 24–1200 Franken im Jahr. Die Artikel 28–30 AHVV gelten sinngemäss.
 
@@ -584,13 +586,13 @@ Die Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitnehmende un
 
 <sup>2</sup> Die Ausgleichskasse vergütet dem Arbeitgeber zusammen mit der Entschädigung die darauf entfallenden Arbeitgeberbeiträge für die AHV, die Invalidenversicherung, den Erwerbsersatz und die Arbeitslosenversicherung oder schreibt ihm diese Beiträge gut.
 
-<sup>3</sup> Sie vergütet dem Arbeitgeber zusammen mit der Entschädigung den darauf entfallenden Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18 Absatz 1 FLG[^88] oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
+<sup>3</sup> Sie vergütet dem Arbeitgeber zusammen mit der Entschädigung den darauf entfallenden Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18 Absatz 1 FLG[^90] oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
 
 <sup>4</sup> Von den Entschädigungen, welche die Ausgleichskasse Arbeitnehmerinnen und Arbeitnehmern direkt oder einem nicht beitragspflichtigen Arbeitgeber auszahlt, zieht sie die Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, den Erwerbsersatz und die Arbeitslosenversicherung ab. Sie trägt die beitragspflichtige Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
 
 <sup>5</sup> Von der Zulage für Betreuungskosten werden keine Arbeitnehmerbeiträge abgezogen.
 
-<sup>6</sup> Artikel 6<sup>quater</sup> AHVV[^89] betreffend die Beiträge der erwerbstätigen Versicherten nach Erreichen des Referenzalters nach Artikel 21 Absatz 1 AHVG[^90] und Artikel 34*d* AHVV betreffend den geringfügigen Lohn sind nicht anwendbar.[^91]
+<sup>6</sup> Artikel 6<sup>quater</sup> AHVV[^91] betreffend die Beiträge der erwerbstätigen Versicherten nach Erreichen des Referenzalters nach Artikel 21 Absatz 1 AHVG[^92] und Artikel 34*d* AHVV betreffend den geringfügigen Lohn sind nicht anwendbar.[^93]
 
 ###### Art. 38 Beitragsabrechnung für Selbstständigerwerbende <br>und Nichterwerbstätige (Art. 19a EOG)
 
@@ -598,7 +600,7 @@ Die Entschädigung für Anspruchsberechtigte, die gleichzeitig Arbeitnehmende un
 
 <sup>2</sup> Von der Zulage für Betreuungskosten werden keine Beiträge abgezogen.
 
-<sup>3</sup> Artikel 6<sup>quater</sup> AHVV[^92] betreffend die Beiträge der erwerbstätigen Versicherten nach Erreichen des Referenzalters nach Artikel 21 Absatz 1 AHVG[^93] und Artikel 19 AHVV betreffend den geringfügigen Nebenerwerb aus selbstständiger Erwerbstätigkeit sind nicht anwendbar.[^94]
+<sup>3</sup> Artikel 6<sup>quater</sup> AHVV[^94] betreffend die Beiträge der erwerbstätigen Versicherten nach Erreichen des Referenzalters nach Artikel 21 Absatz 1 AHVG[^95] und Artikel 19 AHVV betreffend den geringfügigen Nebenerwerb aus selbstständiger Erwerbstätigkeit sind nicht anwendbar.[^96]
 
 ###### Art. 39 Abrechnung (Art. 21 EOG)
 
@@ -606,7 +608,7 @@ Der Arbeitgeber hat über die von ihm ausbezahlten Entschädigungen mit der Ausg
 
 ###### Art. 40 Uneinbringliche Rückerstattungen (Art. 20 EOG)
 
-Für uneinbringliche Rückerstattungen ist Artikel 79<sup>bis</sup> AHVV[^95] anwendbar.
+Für uneinbringliche Rückerstattungen ist Artikel 79<sup>bis</sup> AHVV[^97] anwendbar.
 
 ###### Art. 41 Deckung der Verwaltungskosten (Art. 22 EOG)
 
@@ -614,9 +616,9 @@ Für uneinbringliche Rückerstattungen ist Artikel 79<sup>bis</sup> AHVV[^95] an
 
 <sup>2</sup> Allfällige Zuschüsse aus dem Ausgleichsfonds des Erwerbsersatzesan die Verwaltungskosten der Ausgleichskassen werden durch das Eidgenössische Departement des Innern festgesetzt.
 
-###### Art. 42[^96] Anwendbare Bestimmungen
+###### Art. 42[^98] Anwendbare Bestimmungen
 
-Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird, gelten die Vorschriften des Vierten und des Sechsten Abschnitts sowie die Artikel 34–43 und 205–212<sup>bis</sup> AHVV[^97] sinngemäss.
+Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird, gelten die Vorschriften des Vierten und des Sechsten Abschnitts sowie die Artikel 34–43 und 205–212<sup>bis</sup> AHVV[^99] sinngemäss.
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -624,18 +626,18 @@ Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird, gelten
 
 <sup>1</sup> Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt.
 
-<sup>2</sup> Es kann Ausführungsbestimmungen für die Durchführungsstellen, sowie, im Einvernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^98], Weisungen an die Rechnungsführer der Armee und des Zivilschutzes, die Organisatoren der Kaderbildung von Jugend und Sport (J+S) und die Vollzugsstellen des Zivildienstes[^99] erlassen.
+<sup>2</sup> Es kann Ausführungsbestimmungen für die Durchführungsstellen, sowie, im Einvernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^100], Weisungen an die Rechnungsführer der Armee und des Zivilschutzes, die Organisatoren der Kaderbildung von Jugend und Sport (J+S) und die Vollzugsstellen des Zivildienstes[^101] erlassen.
 
 ###### Art. 44 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 24. Dezember 1959[^100] zur Erwerbsersatzordnung (EOV)
-- 2. Verordnung vom 31. Juli 1972[^101] über die Erwerbsausfallentschädigung an Teilnehmer der Leiterkurse von «Jugend und Sport»
+- 1. Verordnung vom 24. Dezember 1959[^102] zur Erwerbsersatzordnung (EOV)
+- 2. Verordnung vom 31. Juli 1972[^103] über die Erwerbsausfallentschädigung an Teilnehmer der Leiterkurse von «Jugend und Sport»
 
 ###### Art. 45 Änderung bisherigen Rechts
 
-…[^102]
+…[^104]
 
 ###### Art. 46 Übergangsbestimmung
 
@@ -672,78 +674,80 @@ Diese Verordnung tritt am 1. Juli 2005 in Kraft.
 [^25]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
 [^26]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 289).
 [^27]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^28]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^29]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^30]: SR 0.142.112.681
-[^31]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG) Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-[^32]: Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG publizierte Fassung.
-[^33]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^28]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 153).
+[^29]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
+[^30]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^31]: SR 0.142.112.681
+[^32]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG) Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
+[^33]: Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG publizierte Fassung.
 [^34]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
 [^35]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
-[^36]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^37]: SR 0.142.112.681
-[^38]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG) Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-[^39]: Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG publizierte Fassung.
-[^40]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^41]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^42]: SR 837.0
-[^43]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 289).
-[^44]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^45]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^46]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^47]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^48]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^36]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^37]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
+[^38]: SR 0.142.112.681
+[^39]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG) Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
+[^40]: Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherungen, 3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG publizierte Fassung.
+[^41]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
+[^42]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^43]: SR 837.0
+[^44]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 289).
+[^45]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^46]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
+[^47]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^48]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
 [^49]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^50]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^51]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^50]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^51]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
 [^52]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^53]: SR 220
-[^54]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^53]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^54]: SR 220
 [^55]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
 [^56]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
-[^57]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^58]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^59]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^57]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^58]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^59]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
 [^60]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
 [^61]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^62]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020 (AS 2020 4697). Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^63]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^64]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^65]: SR 831.10
-[^66]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^67]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^68]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 289).
-[^69]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^70]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^62]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^63]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020 (AS 2020 4697). Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^64]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 153).
+[^65]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^66]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^67]: SR 831.10
+[^68]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
+[^69]: Eingefügt durch Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
+[^70]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 289).
 [^71]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
 [^72]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
 [^73]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^74]: SR 220
-[^75]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
-[^76]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^74]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^75]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^76]: SR 220
 [^77]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
-[^78]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^78]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
 [^79]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
-[^80]: SR 831.10
-[^81]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
-[^82]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
-[^83]: SR 220
-[^84]: SR 831.10
-[^85]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
-[^86]: SR 831.101
-[^87]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 610).
-[^88]: SR 836.1
-[^89]: SR 831.101
-[^90]: SR 831.10
-[^91]: Fassung gemäss Anhang Ziff. 11 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
-[^92]: SR 831.101
-[^93]: SR 831.10
-[^94]: Fassung gemäss Anhang Ziff. 11 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
-[^95]: SR 831.101
-[^96]: Fassung gemäss Anhang Ziff. 7 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^80]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^81]: Fassung gemäss Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^82]: SR 831.10
+[^83]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^84]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 756).
+[^85]: SR 220
+[^86]: SR 831.10
+[^87]: Fassung gemäss Ziff. I der V vom 21. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4697).
+[^88]: SR 831.101
+[^89]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 610).
+[^90]: SR 836.1
+[^91]: SR 831.101
+[^92]: SR 831.10
+[^93]: Fassung gemäss Anhang Ziff. 11 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^94]: SR 831.101
+[^95]: SR 831.10
+[^96]: Fassung gemäss Anhang Ziff. 11 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^97]: SR 831.101
-[^98]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^99]: Seit 1.1.2019: Bundesamt für Zivildienst.
-[^100]: [AS 1959 2143; 1964 337; 1969 315; 1973 2153; 1976 63; 1981 1020 Art. 5; 1983 919 Art. 5; 1987 1397; 1992 1842; 1994 2177; 1996 2685 Anhang 3 Ziff. 9; 1999 1854; 2002 723 Anhang 2 Ziff. 8, 3350, 3942; 2003 5215 Ziff. II; 2004 4377]
-[^101]: [AS 1972 1750]
-[^102]: Die Änderungen können unter AS 2005 1251 konsultiert werden.
+[^98]: Fassung gemäss Anhang Ziff. 7 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^99]: SR 831.101
+[^100]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^101]: Seit 1.1.2019: Bundesamt für Zivildienst.
+[^102]: [AS 1959 2143; 1964 337; 1969 315; 1973 2153; 1976 63; 1981 1020 Art. 5; 1983 919 Art. 5; 1987 1397; 1992 1842; 1994 2177; 1996 2685 Anhang 3 Ziff. 9; 1999 1854; 2002 723 Anhang 2 Ziff. 8, 3350, 3942; 2003 5215 Ziff. II; 2004 4377]
+[^103]: [AS 1972 1750]
+[^104]: Die Änderungen können unter AS 2005 1251 konsultiert werden.
