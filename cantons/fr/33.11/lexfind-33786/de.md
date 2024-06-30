@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233411/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 33.11
 Verordnung über kantons- und bundesrechtliche
 Ordnungsbussen (KOBV)
-vom 23.11.2021 (Fassung in Kraft getreten am 01.01.2024)
+vom 23.11.2021 (Fassung in Kraft getreten am 01.07.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 6. Oktober 2021 über kantons- und bundesrechtliche Ordnungsbussen (KOBG);
@@ -64,7 +64,10 @@ Die Ausbildung umfasst einen Einführungskurs von zwei Tagen und einen
 Fortbildungskurs, der grundsätzlich jedes Jahr stattfindet.
 4
 Die in der Spezialgesetzgebung vorgesehenen Schulungen bleiben vorbehalten.
-3 Besondere Zuständigkeiten
+3
+
+Besondere Zuständigkeiten
+
 Art. 4
 Betroffene Widerhandlungen
 1
@@ -325,95 +328,144 @@ Art. A1-4 Gesetzgebung über die Jagd
 1
 Gesetz vom 14. November 1996 über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume (JaG; SGF 922.1) und
 Jagdverordnung vom 6. Juni 2016 (JaV; SGF 922.11):
-Ordnungsbussennummer Widerhandlungen (Art. 10 Abs. 1, 24, 29, 30
-JaG und 26, 31, 35, 38–40, 70–74 JaV)
-
-Pauschalbetrag
+Ordnungsbussennummer Widerhandlungen (Art. 10 Abs. 1, 24, 27, 29, Pauschalbetrag
+30 JaG und 26, 31, 35, 38‒40, 42, 43, 48, 49,
+70‒74 JaV)
 
 FR 201
 
-Schussdistanz (Art. 29 Abs. 2 JaG / Art.
-39 JaV)
-
-Fr. 250.–
+Transportmittel, ausser in Jagdbanngebie- Fr. 150.–.
+ten (Art. 24 JaG / Art. 26 JaV)
 
 FR 202
 
-Waffenproben (Art. 10 Abs. 1 JaG / Art.
-40 JaV)
-
-Fr. 300.–
+Verbotene Jagdarten und Hilfsmittel (Art. Fr. 300.–
+24 JaG / Art. 31 Abs. 1 JaV)
 
 FR 203
-
-Transportmittel, ausser in Jagdbanngebie- Fr. 150.–
-ten (Art. 24 JaG / Art. 26 JaV)
-
-FR 204
-
-Verbotene Jagdarten und Hilfsmittel (Art. Fr. 300.–
-24 JaG / Art. 31 JaV)
-
-FR 205
 
 Patronen und Abschuss (Art. 24 und 29
 JaG / Art. 35 JaV)
 
-6
-
 Fr. 250.–
 
-33.11
-
-Ordnungsbussen – V
-Ordnungsbussennummer Widerhandlungen (Art. 10 Abs. 1, 24, 29, 30
-JaG und 26, 31, 35, 38–40, 70–74 JaV)
-
-Pauschalbetrag
-
-FR 206
+FR 204
 
 Sicherheit (Art. 24 und 29 JaG / Art. 38
 JaV)
 
 Fr. 300.–
 
+FR 205
+
+Schussdistanz (Art. 29 Abs. 2 JaG / Art.
+39 JaV)
+
+Fr. 250.–
+
+6
+
+33.11
+
+Ordnungsbussen – V
+
+Ordnungsbussennummer Widerhandlungen (Art. 10 Abs. 1, 24, 27, 29, Pauschalbetrag
+30 JaG und 26, 31, 35, 38‒40, 42, 43, 48, 49,
+70‒74 JaV)
+
+FR 206
+
+Waffenproben (Art. 10 Abs. 1 JaG / Art.
+40 JaV)
+
+Fr. 300.–
+
+FR 207
+
+Bescheinigung Jagdhund (Art. 27 JaG /
+Art. 42 Abs. 6 JaV)
+
+Fr. 50.–
+
 FR 208
 
-Nachsuche verletzter Tiere (Art. 29 JaG /
-Art. 70 JaV)
+Verwendung von mehr als zwei Hunden
+(Art. 27 JaG / Art. 43 Abs. 5 und 7 JaV)
 
-Fr. 200.–
+Fr. 250.–
 
 FR 209
+
+Ausweis Schweisshund (Art. 29 JaG /
+Art. 48 Abs. 2 JaV)
+
+Fr. 50.–
+
+FR 210
+
+Unerlaubte Nachsuche (Art. 29 JaG / Art. Fr. 200.–
+49 Abs. 1 und 3 JaV)
+
+FR 211
+
+Markierungen (Art. 29 JaG / Art. 70 Abs. Fr. 150.–
+3 Bst. a JaV)
+
+FR 212
+
+Schweisshundeführer (Art. 29 JaG / Art.
+70 Abs. 3 Bst. b JaV)
+
+FR 213
+
+Meldung ergebnislose Nachsuche (Art. 29 Fr. 150.–
+JaG / Art. 70 Abs. 3 Bst. c JaV)
+
+FR 214
 
 Erlegte Tiere, Eingeweide, Verstümmelung (Art. 29 JaG / Art. 71 JaV)
 
 Fr. 200.–
 
-FR 210
+FR 215
 
 Kontrollmarken (Art. 30 JaG / Art. 72
 JaV)
 
 Fr. 100.–
 
-FR 211
+FR 216
 
 Kontrollformulare (Art. 30 JaG / Art. 73
-JaV)
+Abs. 1 JaV)
 
 Fr. 50.–
 
-FR 212
+FR 217
+
+Versand der Kontrollformulare (Art. 30
+JaG / Art. 73 Abs. 2 JaV)
+
+Fr. 50.–
+
+FR 218
 
 Kontroll- und Statistikheft (Art. 30 JaG /
 Art. 74 JaV)
 
 Fr. 100.–
 
-Verordnung vom 11. Novenber 2013 über die Wildruhezone La Berra (SGF
-922.31):
+FR 219
+
+Benachrichtigung für Kontrolle (Art. 29
+JaG / Art. 77 Abs. 1 JaV)
+
+Fr. 100.–
+
+Fr. 150.–
+
+Verordnung vom 11. November 2013 über die Wildruhezone La Berra
+(SGF 922.31):
 2
 
 Ordnungsbussennummer Widerhandlungen
@@ -426,6 +478,12 @@ Fr. 150.–
 
 Pflicht, Hunde an der Leine zu führen
 (Art. 4 Abs. 1)
+
+7
+
+33.11
+
+Ordnungsbussen – V
 
 Art. A1-5 Gesetzgebung über die Fischerei
 1
@@ -459,20 +517,6 @@ FR 306
 
 Begrenzung der Fangzahl und Fangverbot Fr. 200.–
 (Art. 23 FischR)
-
-7
-
-Fr. 200.–
-
-33.11
-
-Ordnungsbussen – V
-Ordnungsbussennummer Widerhandlungen (Art. 15 Abs. 2, 24, 27
-Abs. 2, 34 und 35 FischG, Art. 10 Abs. 1–4,
-16–19, 21, 23–34 FischR, Art. 9 Abs. 4, 15
-Abs. 2, 16 und 18–22 PachtV)
-
-Pauschalbetrag
 
 FR 307
 
@@ -541,6 +585,20 @@ und 19 PachtV)
 
 Fr. 100.–
 
+8
+
+Fr. 200.–
+
+33.11
+
+Ordnungsbussen – V
+Ordnungsbussennummer Widerhandlungen (Art. 15 Abs. 2, 24, 27
+Abs. 2, 34 und 35 FischG, Art. 10 Abs. 1–4,
+16–19, 21, 23–34 FischR, Art. 9 Abs. 4, 15
+Abs. 2, 16 und 18–22 PachtV)
+
+Pauschalbetrag
+
 FR 319
 
 Behandlung der Fische (Art. 20 und 21
@@ -556,7 +614,7 @@ Abs. 4 und 22 PachtV)
 
 Fr. 100.–
 
-8
+9
 
 33.11
 
@@ -575,6 +633,8 @@ Beschluss
 
 13.06.2023
 13.06.2023
+
+18.06.2024
 
 Berührtes Element
 Erlass
@@ -614,6 +674,13 @@ Abs. 2, 36 Abs. 1 und
 38 Abs. 1 und 2 HHG
 und Art. 26 Abs. 1
 HHR)"
+Art. A1-4 Abs. 1, Tabelle, "FR 201" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
 
 Änderungstyp
 Grunderlass
@@ -660,31 +727,375 @@ geändert
 
 2023_051
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. A1-1 Abs. 1
-
-Änderungstyp
-Grunderlass
 geändert
 
-Beschluss
-23.11.2021
-13.06.2023
+01.07.2024
 
-9
+2024_047
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2022
-2021_148
-01.01.2024
-2023_051
+10
 
 33.11
 
 Ordnungsbussen – V
+Beschluss
+18.06.2024
+
+18.06.2024
+18.06.2024
+
+18.06.2024
+
+18.06.2024
+18.06.2024
+
+18.06.2024
+
+18.06.2024
+
+18.06.2024
+18.06.2024
+18.06.2024
+
 Berührtes Element
+Art. A1-4 Abs. 1, Tabelle, "Widerhandlungen (Art. 10 Abs. 1,
+24, 27, 29, 30 JaG
+und 26, 31, 35, 38‒
+40, 42, 43, 48, 49,
+70‒74 JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 201" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 202" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 203" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 203" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 204" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 205" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 206" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 207"
+Art. A1-4 Abs. 1, Tabelle, "FR 208"
+Art. A1-4 Abs. 1, Tabelle, "FR 209"
+
+Änderungstyp
+umbenannt
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2024
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+01.07.2024
+
+2024_047
+
+11
+
+33.11
+
+Ordnungsbussen – V
+Beschluss
+18.06.2024
+18.06.2024
+
+18.06.2024
+18.06.2024
+
+18.06.2024
+18.06.2024
+18.06.2024
+
+18.06.2024
+18.06.2024
+18.06.2024
+
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+
+Berührtes Element
+Art. A1-4 Abs. 1, Tabelle, "FR 210"
+Art. A1-4 Abs. 1, Tabelle, "FR 210" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 211"
+Art. A1-4 Abs. 1, Tabelle, "FR 211" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 211" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 212"
+Art. A1-4 Abs. 1, Tabelle, "FR 212" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 212" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 213"
+Art. A1-4 Abs. 1, Tabelle, "FR 213" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 213" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 214"
+Art. A1-4 Abs. 1, Tabelle, "FR 215"
+Art. A1-4 Abs. 1, Tabelle, "FR 216"
+
+Änderungstyp
+umbenannt
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2024
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+01.07.2024
+
+2024_047
+
+12
+
+33.11
+
+Ordnungsbussen – V
+Beschluss
+18.06.2024
+
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+
+Berührtes Element
+Art. A1-4 Abs. 1, Tabelle, "FR 216" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 216" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 217"
+Art. A1-4 Abs. 1, Tabelle, "FR 218"
+Art. A1-4 Abs. 1, Tabelle, "FR 219"
+Art. A1-4 Abs. 2
+
+Änderungstyp
+geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2024
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+01.07.2024
+
+2024_047
+
+geändert
+
+01.07.2024
+
+2024_047
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1, Tabelle, "FR 101" /
 "Widerhandlungen
 (Art. 20 Abs. 2, 35
@@ -711,24 +1122,25 @@ Abs. 2, 36 Abs. 1 und
 38 Abs. 1 und 2 HHG
 und Art. 26 Abs. 1
 HHR)"
-Art. A1-1 Abs. 1, Tabelle, "FR 104" /
-"Pauschalbetrag"
-Art. A1-1 Abs. 1, Tabelle, "FR 107" /
-"Widerhandlungen
-(Art. 20 Abs. 2, 35
-Abs. 2, 36 Abs. 1 und
-38 Abs. 1 und 2 HHG
-und Art. 26 Abs. 1
-HHR)"
 
 Änderungstyp
+Grunderlass
+geändert
 geändert
 
 Beschluss
+23.11.2021
+13.06.2023
 13.06.2023
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
+01.01.2022
 01.01.2024
+01.01.2024
+
+Quelle (ASF seit 2002)
+2021_148
+2023_051
 2023_051
 
 umbenannt
@@ -755,12 +1167,67 @@ geändert
 
 2023_051
 
+13
+
+33.11
+
+Ordnungsbussen – V
+Berührtes Element
+Art. A1-1 Abs. 1, Tabelle, "FR 104" /
+"Pauschalbetrag"
+Art. A1-1 Abs. 1, Tabelle, "FR 107" /
+"Widerhandlungen
+(Art. 20 Abs. 2, 35
+Abs. 2, 36 Abs. 1 und
+38 Abs. 1 und 2 HHG
+und Art. 26 Abs. 1
+HHR)"
+Art. A1-4 Abs. 1, Tabelle, "FR 201" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "Widerhandlungen (Art. 10 Abs. 1,
+24, 27, 29, 30 JaG
+und 26, 31, 35, 38‒
+40, 42, 43, 48, 49,
+70‒74 JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 201" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 202" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 203" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 203" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 204" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+
+Änderungstyp
 geändert
 
+Beschluss
 13.06.2023
 
+Inkrafttreten Quelle (ASF seit 2002)
 01.01.2024
-
 2023_051
 
 geändert
@@ -771,4 +1238,349 @@ geändert
 
 2023_051
 
-10
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+14
+
+33.11
+
+Ordnungsbussen – V
+Berührtes Element
+Art. A1-4 Abs. 1, Tabelle, "FR 205" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 206" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 207"
+Art. A1-4 Abs. 1, Tabelle, "FR 208"
+Art. A1-4 Abs. 1, Tabelle, "FR 209"
+Art. A1-4 Abs. 1, Tabelle, "FR 210"
+Art. A1-4 Abs. 1, Tabelle, "FR 210" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 211"
+Art. A1-4 Abs. 1, Tabelle, "FR 211" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 211" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 212"
+Art. A1-4 Abs. 1, Tabelle, "FR 212" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 212" /
+"Pauschalbetrag"
+
+Änderungstyp
+geändert
+
+Beschluss
+18.06.2024
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2024
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+15
+
+33.11
+
+Ordnungsbussen – V
+Berührtes Element
+Art. A1-4 Abs. 1, Tabelle, "FR 213"
+Art. A1-4 Abs. 1, Tabelle, "FR 213" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 213" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 214"
+Art. A1-4 Abs. 1, Tabelle, "FR 215"
+Art. A1-4 Abs. 1, Tabelle, "FR 216"
+Art. A1-4 Abs. 1, Tabelle, "FR 216" /
+"Widerhandlungen
+(Art. 10 Abs. 1, 24,
+27, 29, 30 JaG und
+26, 31, 35, 38‒40, 42,
+43, 48, 49, 70‒74
+JaV)"
+Art. A1-4 Abs. 1, Tabelle, "FR 216" /
+"Pauschalbetrag"
+Art. A1-4 Abs. 1, Tabelle, "FR 217"
+Art. A1-4 Abs. 1, Tabelle, "FR 218"
+Art. A1-4 Abs. 1, Tabelle, "FR 219"
+Art. A1-4 Abs. 2
+
+Änderungstyp
+umbenannt
+
+Beschluss
+18.06.2024
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2024
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+umbenannt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+eingefügt
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+geändert
+
+18.06.2024
+
+01.07.2024
+
+2024_047
+
+16
