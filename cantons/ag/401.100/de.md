@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/3042/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/3671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.01.2022)
+Vom 17.03.1981 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -101,6 +101,14 @@ beschliesst:
 ###### § 8 Versicherung
 
 <sup>1</sup> Die Schulträger versichern die Schüler gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbetrieb und übernehmen die Prämien. Sie sorgen für angemessene Unfallverhütung. Der Regierungsrat erlässt die Vorschriften.
+
+###### § 8a \* Leistungen des Kantons und Verfahrenskosten
+
+<sup>1</sup> Der Kanton erbringt seine unterstützenden Leistungen gegenüber den öffentlichen Schulen, ihren Trägerschaften und den Schulbehörden grundsätzlich unentgeltlich.
+
+<sup>2</sup> Die erstinstanzlichen Verfahren der Schulen und Schulbehörden sind unentgeltlich. Davon ausgenommen sind Bussenverfahren gemäss den §§ 36a Abs. 4 sowie 37 Abs. 2 und 4.
+
+<sup>3</sup> Die Aufsicht des Kantons über die Privatschulen und die private Schulung erfolgt unentgeltlich.
 
 # 2. Schulen
 
@@ -951,7 +959,7 @@ beschliesst:
 
 <sup>3</sup> Er ist endgültig zuständig für Ausgabenbeschlüsse über die Errichtung, die Erweiterung und die Aufhebung der Mittelschulen in Aarau, Baden, Stein, Wettingen, Wohlen und Zofingen.
 
-<sup>4</sup> Er beschliesst über die Errichtung von Schulen, die vom Kanton gemeinsam mit anderen Trägern geführt werden. Er kann festlegen, dass von Studierenden dieser Schulen mit Wohnsitz im Kanton ein Kostenbeitrag erhoben wird, wenn der Kanton selbst für vergleichbare Ausbildungen persönliche Studiengelder vorsieht. Der Grosse Rat setzt den Rahmen fest. \*
+<sup>4</sup> Er beschliesst über die Errichtung von Schulen, die vom Kanton gemeinsam mit anderen Trägern geführt werden. Er kann festlegen, dass von Studierenden dieser Schulen mit Wohnsitz im Kanton ein Kostenbeitrag erhoben wird, wenn der Kanton selbst für vergleichbare Ausbildungen persönliche Studiengelder vorsieht. \*
 
 # 8. Schluss- und Übergangsbestimmungen
 
@@ -1366,6 +1374,9 @@ Bd. 10 S. 529
 | 10.12.2019 | 01.01.2022 | § 78 Abs. 1 | geändert | 2021/12-03 |
 | 10.12.2019 | 01.01.2022 | § 90c | aufgehoben | 2021/12-03 |
 | 15.12.2020 | 01.01.2022 | § 58 Abs. 1 | geändert | 2021/12-07 |
+| 19.09.2023 | 01.07.2024 | § 7 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 8a | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 89 Abs. 4 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1396,6 +1407,7 @@ Bd. 10 S. 529
 | § 6 Abs. 2 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 6 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 7 Abs. 1 | 17.12.2002 | 01.01.2005 | geändert | 2004 S. 155 |
+| § 7 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 7 Abs. 2 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
 | § 7 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 7 Abs. 3 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
@@ -1403,6 +1415,7 @@ Bd. 10 S. 529
 | § 7 Abs. 4 | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
 | § 7 Abs. 4 | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
 | § 7 Abs. 5 | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
+| § 8a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | Titel 2.1. | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 9 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 9 Abs. 3<sup>bis</sup> | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 131 |
@@ -1728,6 +1741,7 @@ Bd. 10 S. 529
 | § 89 Abs. 1 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 89 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 89 Abs. 4 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 119 |
+| § 89 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 90a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 90a | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 90b | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
