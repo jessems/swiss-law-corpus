@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232479/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er octobre 2023
+Dernières modifications au 1er juillet 2024
 
 Règlement d’exécution de la loi
 en matière de chômage
@@ -98,7 +98,7 @@ Art. 11
 Calcul de la cotisation
 1 Le montant de la cotisation au sens de l'article 10 de la loi cantonale est égal à l'indemnité journalière fédérale
 brute multipliée par le nombre de jours ouvrables moyens par mois (21,7), multipliée par le taux de cotisation.
-2 Le taux de cotisation est fixé à 3,75%. (16)
+2 Le taux de cotisation est fixé à 3,75%.(16)
 Art. 12
 Prélèvement de la cotisation sur les indemnités de chômage
 1 Les caisses de chômage agissent sur délégation de l'autorité compétente pour le prélèvement de la cotisation
@@ -128,7 +128,7 @@ conformément au droit fédéral et accompagné de la production d'un certificat
 2 Lorsque le droit aux indemnités journalières au sens de l'article 28 de la loi fédérale est épuisé ou sur le point
 de l'être, la caisse de chômage en informe sans délai l'assuré et l'autorité compétente. Elle adresse à l'assuré
 une formule de demande de prestations cantonales, à faire parvenir, accompagnée d'un certificat médical, à
-l'autorité compétente dans un délai de 5 jours ouvrables.
+l'autorité compétente dans un délai de 10 jours ouvrables.(17)
 3 L'autorité compétente dresse par voie de directive interne la liste des documents complémentaires
 nécessaires à la demande de prestations. Ceux-ci peuvent notamment comprendre une pièce d'identité ainsi
 qu'une attestation de domicile.
@@ -144,9 +144,7 @@ rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC
 
 dernières sont tenues de les transmettre à l'autorité ou à la caisse compétente, sans préjudice des droits de
 l'assuré.
-Art. 14A(11) Délai d'attente
-Un délai d'attente de 2 jours ouvrables est applicable lors de chaque demande de prestations.
-Art. 14B(11) Cas de rigueur
+Art. 14A(17) Cas de rigueur
 Sont considérées comme des cas de rigueur au sens de l'article 13 de la loi cantonale :
 a) la grossesse;
 b) l'incapacité de travail intervenant après une période de chômage de 3 mois minimum durant laquelle
@@ -158,8 +156,7 @@ L'autorité compétente dispose de la collaboration des médecins-conseils de l'
 malades.
 Art. 16
 Examen médical
-1 L'autorité compétente peut ordonner un examen médical du requérant par un médecin-conseil. Dans la règle,
-un examen est ordonné après trois mois de versement de prestations cantonales.
+1 L'autorité compétente peut ordonner un examen médical du requérant par un médecin-conseil.(17)
 2 Dans les deux jours qui suivent l'examen médical, le médecin-conseil rend ses conclusions sur la capacité de
 travail ou avise le cas échéant l'autorité compétente du défaut de l'assuré.
 3 Lorsque l'assuré ne se présente pas à cet examen, le versement des prestations est suspendu à compter du
@@ -198,15 +195,16 @@ Montant des prestations
 indemnités de chômage fédérales nettes perçues immédiatement avant l'incapacité de travail.
 2 Le gain intermédiaire net retiré d'une activité réalisée par l'assuré est déduit du montant maximum des
 prestations auxquelles il a droit durant la période de contrôle concernée.
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 Art. 20
 Surindemnisation
 1 Le montant des prestations versées par d'autres assurances sociales ou privées au titre de la couverture d'une
 diminution de la capacité de gain est déduit du montant maximum des prestations auxquelles l'assuré a droit
 durant la période de contrôle concernée.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 2 Lorsque le versement des prestations octroyées par d'autres assurances sociales ou privées au titre de la
+
 couverture d'une diminution de la capacité de gain intervient ultérieurement, à titre rétroactif, l'autorité
 compétente exige la restitution des prestations qu'elle a versées durant la même période, si ces prestations
 entraînent une surindemnisation.
@@ -232,7 +230,7 @@ Art. 23(7) Conditions d'octroi
 1 Pour que le chômeur puisse bénéficier d'une allocation de retour en emploi, il doit, avec l'employeur, remplir
 les conditions énumérées aux articles 31 à 34 de la loi cantonale et présenter par écrit une demande d'allocation
 de retour en emploi à l'office, accompagnée d'un contrat de travail d'une durée indéterminée. (11)
-2 L'office transmet la demande pour préavis à la commission tripartite pour l'économie.(11)
+2 L'office transmet la demande pour préavis à la commission tripartite pour l'économie. (11)
 3 Sur la base de ce préavis, dont il ne s'écarte pas sans raison dûment justifiée, l'office rend une décision écrite
 et motivée concernant l'octroi ou le refus de l'allocation de retour en emploi.
 Art. 24(11) Stages et emplois de courte durée
@@ -260,14 +258,13 @@ Sont considérées comme entreprises privées au sens de l'article 33, alinéa 1
 à raison individuelle, celles constituées selon les dispositions des titres vingt-troisième à vingt-neuvième du
 code des obligations, ainsi que les fondations de droit privé et les associations.
 Art. 25
-
 Promotion de la mesure
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 L'office est chargé de promouvoir la mesure auprès des entreprises et d'inciter ces dernières à offrir des places
 de travail permettant son application.
 Art. 26(7)
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 Art. 27(11) Nombre maximum de bénéficiaires par entreprise
 Le nombre de personnes bénéficiant simultanément de l'allocation de retour en emploi par entreprise est limité
 comme suit :
@@ -324,16 +321,15 @@ Cumul des suspensions
 Les jours de suspension du droit à l'indemnité visés à l'article 44, lettre c, de la loi cantonale sont comptés de
 manière cumulative.
 Art. 34
-
 Durée et fin du contrat de travail
+1 La durée du contrat de travail est équivalente à celle du stage de requalification cantonal, telle que définie à
+l'article 45 de la loi cantonale.(7)
+2 La résiliation pour justes motifs, en vertu de l'article 337 du code des obligations, est réservée.
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
-1 La durée du contrat de travail est équivalente à celle du stage de requalification cantonal, telle que définie à
-
-l'article 45 de la loi cantonale.(7)
-2 La résiliation pour justes motifs, en vertu de l'article 337 du code des obligations, est réservée.
 3 L'office libère de ses obligations découlant du contrat de travail, dans les meilleurs délais, le chômeur qui a
+
 retrouvé un emploi fixe.
 Art. 34A(7) Indépendants
 1 Peuvent bénéficier d'un stage de requalification cantonal les personnes qui ont exercé une activité
@@ -389,14 +385,15 @@ Art. 39(7) Conditions d'octroi
 ordinaire de l'emploi, rencontrer des difficultés pour répondre aux exigences de ce marché. (9)
 3 L'office analyse les demandes formulées en tenant compte du nombre de places en emploi de solidarité
 disponibles et de l'aptitude des candidats à répondre aux exigences de ces emplois. Il soumet les candidatures
-Source SILGENEVE PUBLIC, 6
-
-rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 retenues aux institutions partenaires qui en font la demande, lesquelles ne sont toutefois pas tenues d'engager
 un chômeur déterminé.(9)
 4 Le chômeur doit se prononcer immédiatement sur l'emploi proposé. Il ne peut revendiquer un emploi de
 solidarité spécifique.
+Source SILGENEVE PUBLIC, 6
+
+rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 5 Le chômeur qui, sans motifs sérieux et justifiés, refuse un emploi de solidarité en vertu de l'article 45D de la
+
 loi cantonale ne peut exiger qu'une autre proposition d'emploi lui soit faite.
 6 Les jours de suspension du droit à l'indemnité visés à l'article 45E, alinéa 4, lettre c, de la loi cantonale sont
 comptés de manière cumulative.
@@ -446,13 +443,13 @@ Art. 44A(9) Compensation financière
 emplois de solidarité.
 2 Lorsque le bénéficiaire d'un emploi de solidarité reprend une autre activité salariée sur le marché ordinaire, et
 pour autant que l'encadrement et la formation accordée aient été adéquats, l'autorité compétente accorde à
-Source SILGENEVE PUBLIC, 7
-
-rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 l'institution partenaire une compensation financière équivalente à 2 mois de contribution au salaire qui doit être
 utilisée pour la formation d'un nouveau collaborateur en emploi de solidarité recruté suite au départ du
 précédent. La compensation financière est versée au plus tôt à la fin du troisième mois qui suit la reprise d'une
 activité salariée.
+Source SILGENEVE PUBLIC, 7
+
+rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 
 Titre IV
 
@@ -515,6 +512,8 @@ Modifications :
 n.t. : 8 (note), 23, chap. III du titre III, 32,
 34/1, 36, 37, 39, 41/1, 44/1;
 a. : 9, 24/3, 26
+8. n.t. : rectification selon 7C/1, B 2 05 (2,
+45/b)
 
 Date
 d'adoption
@@ -542,11 +541,13 @@ vigueur
 01.02.2012
 01.08.2012
 
+15.05.2014
+
+15.05.2014
+
 Source SILGENEVE PUBLIC, 8
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
-8. n.t. : rectification selon 7C/1, B 2 05 (2,
-45/b)
 9. n.t. : chap. IV du titre III, 39/2, 39/3, 43,
 44A;
 a. : 44
@@ -558,10 +559,8 @@ n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
 14. n. : 42/3; n.t. : 43/2
 15. n.t. : rectification selon 7C/1, B 2 05 (2)
 16. n.t. : 11/2
-
-15.05.2014
-
-15.05.2014
+17. n.t. : 14/2, 16/1;
+a. : 14A (d. : 14B >> 14A)
 
 20.01.2016
 
@@ -578,11 +577,13 @@ n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
 25.09.2019
 31.08.2021
 20.09.2023
+26.06.2024
 
 04.09.2018
 14.05.2019
 01.01.2020
 31.08.2021
 01.10.2023
+01.07.2024
 
 Source SILGENEVE PUBLIC, 9
