@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Federal Act of 16 December 2005 on Foreign Nationals (FNA)"
 short: "FNA"
 lang: "en"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20240601/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20240601-en-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20240701-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Foreign Nationals and Integration
 
 (Foreign Nationals and Integration Act, FNIA)<sup>[^1]</sup>
 
-of 16 December 2005 (Status as of 1 June 2024)
+of 16 December 2005 (Status as of 1 July 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -911,7 +911,7 @@ Foreign nationals shall be removed without being subjected to any formal procedu
 
 <sup>2</sup>
 
-The removal order must be enforced immediately or a departure deadline of less than seven days may be set where:
+The removal order must be enforced immediately or a departure deadline less than seven days hence may be set where:
 
 - a. the person concerned represents a threat to public security and order or represents a threat to internal or external security;
 - b. specific indications lead to the belief that the person concerned intends to evade deportation;
@@ -1113,7 +1113,7 @@ The attending medical professional shall on request disclose the medical data re
 
 <sup>2</sup> The Federal Council regulates the retention and deletion of the data.
 
-###### Art. 72[^181] COVID-19 test on deportation
+###### Art. 72[^181]
 
 <sup>1</sup> In order to ensure the enforcement of removal or expulsion or expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^182] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^183], foreign nationals are required to undergo a COVID-19 test if this is necessary in order to comply with the entry requirements of the person's native country or country of origin or of the competent Dublin State or the requirements of the airline concerned.
 
@@ -1170,16 +1170,16 @@ The competent cantonal authority may require a person not to leave the area they
 
 <sup>1</sup>
 
-To facilitate the conduct of removal or expulsion proceedings or criminal proceedings in which the potential penalty includes an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^191] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^192], the competent cantonal authority may detain a person who does not hold a short stay, residence or settlement permit while preparing to decide on that person’s residence status for a maximum of six months if that person:[^193]
+To facilitate the conduct of removal or expulsion proceedings or criminal proceedings in which the potential penalty includes an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^191] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^192], the competent cantonal authority may detain a person who does not hold a short stay, residence or settlement permit for a maximum of six months while preparing to decide on that person’s residence status if that person:[^193]
 
-- a.[^194] refuses during asylum proceedings, removal or expulsion proceedings or criminal proceedings in which the potential penalty includes an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC to disclose their identity, submit several applications for asylum using various identities or repeatedly fail to comply with a summons without sufficient reason or ignore other instructions issued by the authorities in the asylum procedure;
-- b. leave an area allocated to them in accordance with Article 74 or enter an area from which they are excluded;
-- c. enter Swiss territory despite a ban on entry and cannot be immediately removed;
-- d. were removed and submitted an application for asylum following a legally binding revocation (Art. 62 and 63) or a non-renewal of the permit due to violation of or representing a threat to the public security and order or due to representing a threat to internal or external security;
-- e. submit an application for asylum after expulsion (Art. 68);
-- f. stay unlawfully in Switzerland and submit an application for asylum with the obvious intention of avoiding the imminent enforcement of a removal or expulsion order; such an intention shall be suspected if it were possible and reasonable to file the asylum application earlier and if the application is submitted in close chronological relation to detention, criminal proceedings, the implementation of a penalty or the issue of a removal order;
-- g. seriously threaten other persons or considerably endanger the life and limb of other persons and are therefore being prosecuted or have been convicted;
-- h. have been convicted of a felony;
+- a.[^194] refuses during asylum proceedings, removal or expulsion proceedings or criminal proceedings in which the potential penalty includes an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC to disclose their identity, submits several applications for asylum using various identities, or repeatedly fails to comply with a summons without sufficient reason or ignores other instructions issued by the authorities in the asylum procedure;
+- b. leaves an area allocated to them in accordance with Article 74 or enters an area from which they are excluded;
+- c. enters Swiss territory despite a ban on entry and cannot be immediately removed;
+- d. has been made subject to a removal order and has submitted an application for asylum following the legally binding revocation (Art. 62 and 63) or non-renewal of the permit because they have violated or represent a threat to public security and order or because they represent a threat to internal or external security;
+- e. submits an application for asylum after expulsion (Art. 68);
+- f. stays unlawfully in Switzerland and submits an application for asylum with the obvious intention of avoiding the imminent enforcement of a removal or expulsion order; such an intention shall be suspected if it were possible and reasonable to file the asylum application earlier and if the application is submitted in close chronological relation to detention, criminal proceedings, the enforcement of a penalty or the issue of a removal order;
+- g. seriously threatens other persons or significantly endangers the life and limb of other persons and is therefore being prosecuted or has been convicted;
+- h. has been convicted of a felony;
 - i.[^195] is a risk to Switzerland’s internal or external security according to findings made by fedpol or the FIS.
 - [tab] <sup>1bis</sup> ...[^196]
 
@@ -1196,7 +1196,7 @@ If the court of first instance has issued an expulsion or removal order or an or
   detaining the person concerned if:
   - 1.[^200] there are grounds for doing so in terms of Article 75 paragraph 1 letters a, b, c, f, g, h or i,
   - 2.[^201] ...
-  - 3.[^202] specific indications lead to the belief that they are seeking to evade deportation, in particular because they fail to comply with the obligation to cooperate in accordance with Article 90 of this Act as well as Article 8 paragraph 1 letter a or paragraph 4 AsylA[^203],
+  - 3.[^202] specific indications lead to the belief that they are seeking to evade deportation, in particular because they fail to comply with the obligation to cooperate in accordance with Article 90 of this Act and Article 8 paragraph 1 letter a or paragraph 4 AsylA[^203],
   - 4. their previous conduct leads to the conclusion that they will refuse to comply with official instructions,
   - 5.[^204] the decision to remove the person concerned is issued in a federal centre and enforcement of the removal is imminent.
   - 6.[^205] ...
@@ -1262,7 +1262,7 @@ The competent cantonal authority may detain a person to ensure the enforcement o
 
 ###### Art. 78 Coercive detention
 
-<sup>1</sup> If a person does not fulfil their obligation to leave Switzerland by the appointed deadline and if the legally enforceable removal or expulsion order or legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^215] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^216] cannot be enforced due to their personal conduct, they may be detained to ensure the obligation to leave Switzerland is complied with, provided it is not permitted to order detention pending deportation and a more lenient measure would lead to the goal.[^217]
+<sup>1</sup> If a person does not fulfil their obligation to leave Switzerland by the appointed deadline and if the legally enforceable removal or expulsion order or legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^215] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^216] cannot be enforced due to their personal conduct, they may be detained to ensure that the obligation to leave Switzerland is complied with, provided it is not permitted to order detention pending deportation and a more lenient measure would not achieve what is required.[^217]
 
 <sup>2</sup> Detention may be ordered for one month. It may, however, be extended by two months with consent of the cantonal judicial authority if the person concerned remains unwilling to change their conduct and leave the country. Article 79 remains reserved.[^218]
 
@@ -2867,7 +2867,7 @@ The following federal acts are amended as follows:
 [^178]: Amended by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
 [^179]: Inserted by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
 [^180]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
-[^181]: Amended by No I of the FA of 1 Oct. 2021, in force since 2 Oct. 2021 to 31 Dec. 2022 (AS 2021 587; BBl 2021 1901), extended from 17 Dec. 2022 to 30 June 2024 in accordance with No I of the FA of 16 Dec. 2022 (Covid-19 Test on Deportation) (AS 2022 818; BBl 2022 1359).
+[^181]: Repealed by No IV 2 of the FA of 16 Dec. 2005 (AS 2006 4745; BBl 2002 3709). Amended by No I of the FA of 1 Oct. 2021, in force since 2 Oct. 2021 to 31 Dec. 2022 (AS 2021 587; BBl 2021 1901), extended from 17 Dec. 2022 to 30 June 2024 in accordance with No I of the FA of 16 Dec. 2022 (Covid-19 Test on Deportation) (AS 2022 818; BBl 2022 1359).
 [^182]: SR 311.0
 [^183]: SR 321.0
 [^184]: Inserted by No I of the FA of 16 Dec. 2022 (Financial Support for Cantons with Departure Centres on the Border), in force since 1 June 2024 (AS 2024 186; BBl 2022 1312).
