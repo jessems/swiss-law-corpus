@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Lescha federala dals 13 da december 2002 davart l'Assamblea federala (Lescha dal parlament, LParl)"
 short: "LParl"
 lang: "rm"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/rm/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-rm-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240701/rm/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240701-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart l’Assamblea federala
 
 (Lescha dal parlament, LParl)
 
-dals 13 da december 2002 (versiun dals 1. da zercladur 2024)
+dals 13 da december 2002 (versiun dals 1. da fanadur 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -147,13 +147,7 @@ Per lur activitad parlamentara survegnan ils parlamentaris da la Confederaziun i
 
 Ils parlamentaris èn obligads da sa participar a las sesidas da las chombras e da las cumissiuns.
 
-###### Art. 10a[^11] Participaziun a las votaziuns en il Cussegl naziunal en cas d’absenza pervia da COVID-19
-
-<sup>1</sup> Ils commembers dal Cussegl naziunal pon votar sin distanza, sch’els ston ir en isolaziun u en quarantina pervia da COVID-19 sin fundament da directivas d’ina autoritad.
-
-<sup>2</sup> Commembers dal Cussegl naziunal che vulan votar sin distanza tenor l’alinea 1 infurmeschan il secretariat da la chombra il di avant la sesida.
-
-<sup>3</sup> Las vuschs consegnadas dals commembers dal Cussegl naziunal tenor l’alinea 1 vegnan registradas en il sistem da votaziun electronic il medem mument sco la votaziun currenta en la chombra. La votaziun na vegn betg repetida, sch’in commember dal Cussegl naziunal n’ha betg pudì votar per motivs tecnics.
+###### Art. 10a[^11]
 
 ###### Art. 10b[^12]
 
