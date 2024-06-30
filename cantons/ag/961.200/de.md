@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.200"
 title: "Einführungsgesetz zum Arbeitsrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6016/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1582"
 format: "pdf"
 ---
@@ -12,16 +12,13 @@ format: "pdf"
 961.200
 
 Einführungsgesetz zum Arbeitsrecht (EG ArR)
-Vom 8. November 2011 (Stand 1. Januar 2013)
+Vom 8. November 2011 (Stand 1. Juli 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 19 Abs. 6, 20a Abs. 1 und 41 des Bundesgesetzes über die Arbeit in
 Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 1), Art. 15
 Abs. 1 des Bundesgesetzes über die Heimarbeit (Heimarbeitsgesetz [HArG]) vom
-20. März 1981 2), Art. 30 Abs. 1 des Bundesgesetzes betreffend die Arbeit in den
-Fabriken vom 18. Juni 1914 3) sowie Art. 20 Abs. 1 des Bundesgesetzes über die
-Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September
-1956 4),
+20. März 1981 2), Art. 30 Abs. 1 des Bundesgesetzes betreffend die Arbeit in den Fabriken vom 18. Juni 1914 3) sowie Art. 20 Abs. 1 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 4),
 beschliesst:
 
 1. Einleitung
@@ -48,7 +45,6 @@ SR 821.41
 SR 221.215.311
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2012/5-1
 
 1
 
@@ -74,10 +70,10 @@ Art. 5 Abs. 2 und Art. 6 des Bundesgesetzes über die Allgemeinverbindlicherklä
 Das zuständige Departement ist befugt, andere öffentliche Organe oder selbstständige Anstalten zur Mitwirkung beim Vollzug beizuziehen.
 § 3
 Gemeinden
+1
 Die Gemeinden wirken bei der Durchführung der Vollzugsaufgaben im Bereich
 des Arbeitsrechts mit, insbesondere bei der Ermittlung der dem Arbeitsgesetz unterstellten Betriebe und bei der Kontrolle über die Einhaltung der Bestimmungen der
 Arbeits- und Heimarbeitsgesetzgebung vor Ort.
-1
 
 2.2. Vollzugsvorschriften
 § 4
@@ -88,10 +84,16 @@ wie Eröffnung, Verlegung, Übernahme oder Schliessung eines Betriebs sowie Änd
 § 5
 Kantonales Betriebs- und Arbeitgeberregister
 1
-Der Kanton führt ein Betriebs- und Arbeitgeberregister, welches die für den Vollzug der eidgenössischen Arbeits- und Heimarbeitsgesetzgebung erforderlichen Daten enthält. Er kann auch Daten zu den im Kantonsgebiet beschäftigten Heimarbeiterinnen und Heimarbeitern erheben.
+Der Kanton führt ein Betriebs- und Arbeitgeberregister, welches die für den
+Vollzug der eidgenössischen Arbeits- und Heimarbeitsgesetzgebung erforderlichen
+Daten enthält. Er kann auch Daten zu den im Kantonsgebiet beschäftigten Heimarbeiterinnen und Heimarbeitern erheben.
 2
 
 961.200
+§ 5a * Ausnahme von der Gebührenpflicht
+1
+Bewilligungsverfahren zur Beschäftigung von Jugendlichen sind unentgeltlich.
+
 3. Sonn- und Feiertage
 § 6
 Kantonale Feiertage
@@ -130,6 +132,9 @@ Bewilligungsfreie Sonntagsverkäufe
 1
 Der Regierungsrat bezeichnet für jedes Jahr zwei Sonntage, an denen Arbeitnehmende in Verkaufsgeschäften bewilligungsfrei beschäftigt werden dürfen.
 
+3
+
+961.200
 4. Ständige kantonale Einigungsstelle
 4.1. Organisation und Besetzung
 § 8
@@ -138,12 +143,7 @@ Zuständigkeit und Aufgaben
 Als ständige kantonale Einigungsstelle gemäss Art. 30 Abs. 1 des Bundesgesetzes
 betreffend die Arbeit in den Fabriken amtet ein kantonales Einigungsamt mit Sitz in
 Aarau.
-
-3
-
-961.200
 2
-
 Dem kantonalen Einigungsamt kommen folgende Aufgaben zu:
 a)
 Vermittlung bei Kollektivstreitigkeiten zwischen Arbeitgebenden und Arbeitnehmenden,
@@ -151,9 +151,9 @@ b)
 Beurteilung von Streitfällen über die Auslegung von Gesamt- oder Normalarbeitsverträgen,
 c)
 Vermittlung und endgültiger Entscheid bei Streitigkeiten über den Geltungsbereich einer kantonalen Allgemeinverbindlicherklärung eines Gesamtarbeitsvertrags.
-
 § 9
 Zusammensetzung und Wahl
+1
 Das kantonale Einigungsamt setzt sich zusammen aus einer Präsidentin oder einem
 Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten, zwei Mitgliedern,
 zwei Ersatzmitgliedern und einer Sekretärin oder einem Sekretär.
@@ -166,57 +166,49 @@ kantonalen Arbeitgeber- und Arbeitnehmerverbände auf eine Amtsdauer von vier
 Jahren gewählt.
 4
 Die Präsidentin oder der Präsident bestimmt die Sekretärin oder den Sekretär.
-1
-
 § 10
 Wählbarkeit
+1
 Als Präsidentin oder Präsident des kantonalen Einigungsamts ist eine Bezirksgerichtspräsidentin oder ein Bezirksgerichtspräsident zu wählen, die beziehungsweise
 der einem Arbeitsgericht vorsitzt. *
 2
 Die Mitglieder und Ersatzmitglieder des kantonalen Einigungsamts müssen je zur
 Hälfte Arbeitgebende und Arbeitnehmende sein.
-1
-
 § 11
 Besetzung
+1
 Das kantonale Einigungsamt ist mit der Präsidentin oder dem Präsidenten und je
 einem Mitglied der Arbeitgeber- und der Arbeitnehmerseite besetzt.
-2
-Bei Verhinderung der Präsidentin oder des Präsidenten amtet an deren oder dessen
-Stelle die Vizepräsidentin oder der Vizepräsident.
-1
-
-§ 12
-Freiwillige Einigungsstellen
-Haben Arbeitgebende und Arbeitnehmende beziehungsweise ihre Verbände vertraglich eine freiwillige Einigungsstelle errichtet, ist diese anstelle des kantonalen
-Einigungsamts für die Beilegung von Kollektivstreitigkeiten zuständig.
-1
 
 4
 
 961.200
 2
 
+Bei Verhinderung der Präsidentin oder des Präsidenten amtet an deren oder dessen
+Stelle die Vizepräsidentin oder der Vizepräsident.
+§ 12
+Freiwillige Einigungsstellen
+1
+Haben Arbeitgebende und Arbeitnehmende beziehungsweise ihre Verbände vertraglich eine freiwillige Einigungsstelle errichtet, ist diese anstelle des kantonalen
+Einigungsamts für die Beilegung von Kollektivstreitigkeiten zuständig.
+2
 Haben die Parteien über Zusammensetzung oder Tätigkeit der freiwilligen Einigungsstelle keine oder ungenügende Vereinbarungen getroffen oder wird das Verfahren vor der freiwilligen Einigungsstelle nicht oder nicht rechtzeitig durchgeführt,
-kann der Regierungsrat auf Begehren einer Partei den Streitfall dem kantonalen
-Einigungsamt überweisen.
+kann der Regierungsrat auf Begehren einer Partei den Streitfall dem kantonalen Einigungsamt überweisen.
 3
 Scheitern die Verhandlungen vor der freiwilligen Einigungsstelle, kann jede Partei
 das kantonale Einigungsamt anrufen.
 § 13
 Entschädigungen
+1
 Die Entschädigung für die Präsidentin oder den Präsidenten und die übrigen Mitglieder des kantonalen Einigungsamts sowie der sachverständigen Personen und der
 Auskunftspersonen regelt der Regierungsrat durch Verordnung.
-
-1
-
 § 14
 Aufsicht
+1
 Der Regierungsrat übt die Aufsicht über das kantonale Einigungsamt aus.
 2
-Das kantonale Einigungsamt erstattet dem Regierungsrat jährlich Bericht über
-seine Tätigkeit.
-1
+Das kantonale Einigungsamt erstattet dem Regierungsrat jährlich Bericht über seine Tätigkeit.
 
 4.2. Verfahren
 § 15
@@ -231,72 +223,64 @@ Verständigungsversuche zwischen den Parteien oder die Bemühungen einer freiwil
 Vermittlungsverfahren
 1
 Das kantonale Einigungsamt versucht, mit den Parteien in gemeinsamen oder getrennten Verhandlungen eine Verständigung zu erwirken. Es wirkt auf eine sachgerechte und ausgewogene Lösung zur Beilegung der Kollektivstreitigkeit hin.
-2
-Die Präsidentin oder der Präsident kann den Parteien in jedem Stadium des Verfahrens einen Vermittlungsvorschlag unterbreiten oder die Parteien zu einer Vermittlungsverhandlung vorladen.
-3
-Das kantonale Einigungsamt ist befugt, den Parteien unter Hinweis auf die Strafandrohung des Art. 292 des Schweizerischen Strafgesetzbuchs 1) Weisungen zu
-erteilen.
-
-1)
-
-SR 311.0
 
 5
 
 961.200
+2
+
+Die Präsidentin oder der Präsident kann den Parteien in jedem Stadium des Verfahrens einen Vermittlungsvorschlag unterbreiten oder die Parteien zu einer Vermittlungsverhandlung vorladen.
+3
+Das kantonale Einigungsamt ist befugt, den Parteien unter Hinweis auf die Strafandrohung des Art. 292 des Schweizerischen Strafgesetzbuchs 5) Weisungen zu erteilen.
 § 17
 Schiedsverfahren
 1
 Die Parteien können Kollektivstreitigkeiten über das Arbeitsverhältnis dem kantonalen Einigungsamt zur schiedsgerichtlichen Erledigung übertragen.
 § 18
 Parteivertretung
+1
 Jede Partei ist berechtigt, zur Verhandlung drei Vertreterinnen oder Vertreter zu
 entsenden.
 2
 In besonderen Fällen kann einer Partei auf deren Ersuchen hin von der Präsidentin
 oder dem Präsidenten eine grössere Anzahl Vertreterinnen und Vertreter bewilligt
 werden. In diesem Fall ist der Gegenpartei dasselbe Recht einzuräumen.
-1
-
 § 19
 Friedenspflicht
+1
 Die Parteien sind verpflichtet, während des Einigungsverfahrens jegliche Kampfmassnahmen zu unterlassen.
 2
 Die Friedenspflicht beginnt mit der Mitteilung an die Parteien, dass ein Einigungsverfahren eröffnet worden ist. Sie endet mit Ablauf der Frist, die für die Annahme
 eines Vermittlungsvorschlags gesetzt wurde, oder mit Beendigung des Einigungsverfahrens.
-1
-
 § 20
 Ausschluss der Öffentlichkeit
+1
 Die Verhandlungen vor dem kantonalen Einigungsamt sind nicht öffentlich.
 2
 Das kantonale Einigungsamt kann die Öffentlichkeit in geeigneter Weise über den
 Stand der Verhandlungen informieren.
-1
-
 § 21
 Kosten und Parteientschädigungen
+1
 Das Verfahren vor dem kantonalen Einigungsamt ist unentgeltlich.
 2
-Es werden keine Parteientschädigungen zugesprochen. Bleibt eine Partei einer
-Vermittlungs- oder Schiedsverhandlung ohne genügende Entschuldigung fern, hat
-sie der zur Verhandlung erschienenen Gegenpartei eine angemessene Entschädigung
-zu entrichten. Diese wird vom kantonalen Einigungsamt festgesetzt.
-1
+Es werden keine Parteientschädigungen zugesprochen. Bleibt eine Partei einer Vermittlungs- oder Schiedsverhandlung ohne genügende Entschuldigung fern, hat sie
+der zur Verhandlung erschienenen Gegenpartei eine angemessene Entschädigung zu
+entrichten. Diese wird vom kantonalen Einigungsamt festgesetzt.
 
-§ 22
-Anwendung des VRPG
-Unter Vorbehalt abweichender Bestimmungen dieses Gesetzes gelten sinngemäss
-die Vorschriften des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
-1
-
-1)
+5)
 
 6
 
-SAR 271.200
+SR 311.0
 
 961.200
+§ 22
+Anwendung des VRPG
+1
+Unter Vorbehalt abweichender Bestimmungen dieses Gesetzes gelten sinngemäss
+die Vorschriften des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 6).
+
 5. Rechtsschutz und Strafbestimmung
 § 23
 Beschwerden
@@ -305,10 +289,9 @@ Verfügungen gemäss Arbeitsgesetzgebung können nach den Bestimmungen des
 Verwaltungsrechtspflegegesetzes angefochten werden.
 § 24
 Strafverfolgung
+1
 Das Strafverfahren für Widerhandlungen gemäss Art. 59–61 ArG richtet sich nach
 der Gesetzgebung über die Strafrechtspflege.
-
-1
 
 6. Schlussbestimmungen
 § 25
@@ -317,10 +300,9 @@ Ausführungsbestimmungen
 Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes nötigen Ausführungsbestimmungen.
 § 26
 Publikation und Inkrafttreten
+1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-1
 
 Aarau, 8. November 2011
 
@@ -332,6 +314,9 @@ SCHMID
 Datum der Veröffentlichung: 13. Januar 2012
 Ablauf der Referendumsfrist: 12. April 2012
 Inkrafttreten: 1. September 2012 (§§ 8–22: 1. Januar 2013)
+6)
+
+SAR 271.200
 
 7
 
@@ -339,38 +324,58 @@ Inkrafttreten: 1. September 2012 (§§ 8–22: 1. Januar 2013)
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+08.11.2011
 06.12.2011
+19.09.2023
 
 8
 
 Inkrafttreten
+01.09.2012
 01.01.2013
+01.07.2024
 
 Element
+Erlass
 § 10 Abs. 1
+§ 5a
 
 Änderung
+Erstfassung
 geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2012/5-2
+2012/5-01
+2012/5-02
+2024/04-01
 
 961.200
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 5a
 § 10 Abs. 1
 
 Beschluss
+08.11.2011
+19.09.2023
 06.12.2011
 
 Inkrafttreten
+01.09.2012
+01.07.2024
 01.01.2013
 
 Änderung
+Erstfassung
+eingefügt
 geändert
 
 AGS Fundstelle
-AGS 2012/5-2
+2012/5-01
+2024/04-01
+2012/5-02
 
 9
