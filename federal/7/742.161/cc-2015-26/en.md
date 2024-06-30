@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Ordinance of 17 December 2014 on the Safety Investigation of Transport Incidents (OSITI)"
 short: "OSITI"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2015-26-20230901-en-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2015-26-20240701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Ordinance<br>on the Safety Investigation of Transport Incidents
 
 (OSITI)
 
-of 17 December 2014 (Status as of 1 September 2023)
+of 17 December 2014 (Status as of 1 July 2024)
 
 The Swiss Federal Council,
 
-on the basis of Articles 15*a* paragraphs 1 and 5, 15*b* paragraph 6, 15*c* and 95 <br>of the Railways Act from 20 December 1957[^1] (RailA), <br>on Article 12 paragraph 1 of the Federal Act of 5 October 1990[^2] on Private Sidings, <br>on Article 5 paragraph 2 of the Navigation Act of 23 September 1953[^3]<br>and on Articles 25 paragraphs 1 and 5, 26 paragraph 6 and 26*a* paragraph 1 <br>of the Civil Aviation Act of 21 December 1948[^4] (CAA), <br>in implementation of Regulation (EU) No 996/2010[^5] in the version binding on Switzerland in accordance with number 3 of the Annex to the Agreement of <br>21 June 1999[^6] between the Swiss Confederation and the European Union on Air Transport <br>and Directive 2004/49/EC[^7] in the version currently binding on Switzerland in accordance with Annex 1 to the Agreement of 21 June 1999[^8] between the Swiss Confederation and the European Union on the carriage of goods and passengers by rail and road,
+on the basis of Articles 15*a* paragraph 1, 15*b* paragraph 6, 15*c* paragraph 2 and <br>95 of the Railways Act of 20 December 1957[^1] (RailA), <br>on Article 14 paragraph 3 of the Goods Carriage Act of 25 September 2015[^2], <br>on Article 5 paragraphs 1 and 2 of the Navigation Act of 23 September 1953[^3]<br>and on Articles 25 paragraphs 1 and 4, 26 paragraph 6 and 26*a* paragraph 1 <br>of the Civil Aviation Act of 21 December 1948[^4] (CAA), <br>in implementation of Regulation (EU) No 996/2010[^5] Regulation (EU) 2018/1139[^6] and Directive (EU) 2016/798[^7],[^8]
 
 ordains:
 
@@ -224,7 +224,9 @@ The Swiss Maritime Navigation Office, the ship’s command, the Swiss Shipowners
 
 ###### Art. 20 Subject of the investigation
 
-<sup>1</sup> The STSB shall investigate the incidents that must be reported to the reporting office.
+<sup>1</sup> The STSB shall investigate the incidents that must be reported to the reporting office, provided the investigation may serve to prevent further incidents or there is an obligation to do so under international agreements.[^19]
+
+<sup>1bis</sup> It shall decide immediately, but at the latest within two months of receiving the report of an incident, on whether to open an investigation, provided the required information is available.[^20]
 
 <sup>2</sup>
 
@@ -324,7 +326,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 ###### Art. 31 Summons
 
-<sup>1</sup> The Investigation Bureau may summon persons who can provide the useful information. The form and content of the summons are governed by Article 201 of the Criminal Procedure Code[^19] (CrimPC).
+<sup>1</sup> The Investigation Bureau may summon persons who can provide the useful information. The form and content of the summons are governed by Article 201 of the Criminal Procedure Code[^21] (CrimPC).
 
 <sup>2</sup> The summons shall be served at least three days prior to the date fixed. When determining the date, appropriate account shall be taken of the availability of the person being summoned.
 
@@ -338,7 +340,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>3</sup> The consent of the authorised proprietor is not required if there is reason to believe that important information relating to the cause of the incident is being withheld from the Investigation Bureau.
 
-<sup>4</sup> Searches are governed by Articles 245–247 and 248 paragraphs 1, 2 and 4 CrimPC[^20].
+<sup>4</sup> Searches are governed by Articles 245–247 and 248 paragraphs 1, 2 and 4 CrimPC[^22].
 
 <sup>5</sup> The Federal Administrative Court shall decide within one month on any request for the removal of seals filed by the Investigation Bureau. The decision is final.
 
@@ -346,7 +348,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>1</sup> The Investigation Bureau may seize incident-related items of property, their constituent parts and any other useful items.
 
-<sup>2</sup> Seizure is governed by Articles 264 paragraphs 1 and 3, 265 paragraphs 1, 2 and 4, 266 paragraphs 1 and 2 and 267 paragraphs 5 and 6 CrimPC[^21].
+<sup>2</sup> Seizure is governed by Articles 264 paragraphs 1 and 3, 265 paragraphs 1, 2 and 4, 266 paragraphs 1 and 2 and 267 paragraphs 5 and 6 CrimPC[^23].
 
 ###### Art. 34 Medical investigations
 
@@ -354,7 +356,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>2</sup> Intervention in a person’s physical integrity may be ordered provided it does not cause particular pain or any risk to health.
 
-<sup>3</sup> Examinations are governed by Article 252 CrimPC[^22].
+<sup>3</sup> Examinations are governed by Article 252 CrimPC[^24].
 
 ###### Art. 35 Autopsies
 
@@ -368,7 +370,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>1</sup> The Investigation Bureau may obtain expert opinions.
 
-<sup>2</sup> The procedure is governed by Articles 182, 183 paragraph 1, 184 with the exception of paragraph 2 letter f and paragraph 7, 185 with the exception of an appearance enforced by the police in paragraph 4, 187, 189 and 190 CrimPC[^23].
+<sup>2</sup> The procedure is governed by Articles 182, 183 paragraph 1, 184 with the exception of paragraph 2 letter f and paragraph 7, 185 with the exception of an appearance enforced by the police in paragraph 4, 187, 189 and 190 CrimPC[^25].
 
 ###### Art. 37 Maritime navigation: Compulsory measures
 
@@ -457,6 +459,8 @@ The final report provides information on:
 
 <sup>4</sup> The Investigation Bureau shall send a draft of the final report for comment to the parties directly concerned by and involved in the investigation and to the competent department and the federal office.
 
+<sup>4bis</sup> It shall submit the draft of the final report to the competent foreign authorities and other persons and organisations for comment if this is required by international agreements.[^26]
+
 <sup>5</sup> Responses may be submitted within 60 days of receipt of the draft of the final report.
 
 <sup>6</sup> The Investigation Bureau shall revise the final report to take account of the comments and submit the revised report to the STSB for approval.
@@ -466,6 +470,8 @@ The final report provides information on:
 ###### Art. 48 Safety recommendations
 
 <sup>1</sup> The STSB shall submit the safety recommendations to the competent federal office and notify the competent department of the recommendations. In the case of urgent safety issues, it shall notify the competent department immediately. It may send comments to the competent department on the implementation reports issued by the federal office.
+
+<sup>1bis</sup> It shall submit safety recommendations to foreign authorities if this is required by international agreements.[^27]
 
 <sup>2</sup> The federal offices shall report to the STSB and the competent department periodically on the implementation of the recommendations or on the reasons why they have decided not to take measures.
 
@@ -508,6 +514,8 @@ The following persons may file a request to inspect the case files:
 <sup>2</sup> In the case of incidents involving large aircraft or maritime vessels, a deadline of 18 months applies. A large aircraft is an aircraft with a maximum permissible take-off weight of at least 5700 kg that is classified in the airworthiness category Standard, subcategory Transport or has more than ten seats for passengers and crew.
 
 <sup>3</sup> If the deadline cannot be met, the person leading the investigation shall notify the Director of the Investigation Bureau and explain the delay. The Director of the Investigation Bureau shall allow an appropriate additional period.
+
+<sup>4</sup> If an additional period is granted, the Investigation Bureau shall decide whether to publish a report on the status and progress of the investigation and on any safety issues on the anniversary of the incident. In doing so, it shall take account of the provisions of international law and the seriousness of the incident.[^28]
 
 # Section 5 Publications
 
@@ -579,9 +587,9 @@ The STSB may prepare and publish general information on accident prevention.
 
 The following ordinances are repealed:
 
-- 1. the STSB Organisation Ordinance of 23 March 2011[^24];
-- 2. the Accident Investigation Ordinance of 28 June 2000[^25];
-- 3. Ordinance of 23 November 1994[^26] on the Investigation of Aviation Accidents and Serious Incidents.
+- 1. the STSB Organisation Ordinance of 23 March 2011[^29];
+- 2. the Accident Investigation Ordinance of 28 June 2000[^30];
+- 3. Ordinance of 23 November 1994[^31] on the Investigation of Aviation Accidents and Serious Incidents.
 
 ###### Art. 60 Amendment of other legislation
 
@@ -599,16 +607,16 @@ Annex
 
 The following Ordinances are amended as follows
 
-...[^27]
+...[^32]
 
 [^1]: SR 742.101
-[^2]: SR 742.141.5
+[^2]: SR 742.41
 [^3]: SR 747.30
 [^4]: SR 748.0
 [^5]: Regulation (EU) Nr. 996/2010 of the European Parliament and of the Council of 20 October 2010 on the investigation and prevention of accidents and incidents in civil aviation and repealing Directive 94/56/EC, OJ L 295 of 12.11.2010, p. 35–50.
-[^6]: SR 0.748.127.192.68
-[^7]: Directive 2004/49/EC of the European Parliament and of the Council of 29 April 2004 on safety on the Community’s railways and amending Council Directive 95/18/EC on the licensing of railway undertakings and Directive 2001/14/EC on the allocation of railway infrastructure capacity, and the levying of charges for the use of railway infrastructure and safety certification (Railway Safety Directive), OJ L 164 of 30.4.2004, p. 44; last amended by Directive 2009/149/EC, OJ L 313 of 28.11.2009, p. 65.
-[^8]: SR 0.740.72
+[^6]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 , in the version binding on Switzerland in accordance with Clause 3 of the Annex to the Agreement of 21 June 1999 between the Swiss Confederation and the European Community on Air Transport (SR 0.748.127.192.68).
+[^7]: Directive (EU) 2016/798 of the European Parliament and of the Council of 11 May 2016 on railway safety (Recast), in the version binding on Switzerland in accordance with the Annex 1 to the Agreement of 21 June 1999 between the Swiss Confederation and the European Community on the Carriage of Goods and Passengers by Rail and Road (SR 0.740.72).
+[^8]: Amended by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
 [^9]: SR 0.747.305.15
 [^10]: SR 814.012
 [^11]: The RID is not published in the AS or in the SR. A separate publication including amendments may be obtained from the Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, or directly from the Intergovernmental Organisation for International Carriage by Rail (OTIF), www.otif.org.
@@ -619,12 +627,17 @@ The following Ordinances are amended as follows
 [^16]: SR 311.0
 [^17]: Amended by Annex 2 No II 81 of the Data Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
 [^18]: SR 235.1
-[^19]: SR 312.0
-[^20]: SR 312.0
+[^19]: Amended by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^20]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
 [^21]: SR 312.0
 [^22]: SR 312.0
 [^23]: SR 312.0
-[^24]: [AS 2011 4589, 4573 art. 2 let. a]
-[^25]: [AS 2000 2103; 2006 4705 n. II 68; 2011 4573 art. 2 let. 6, 4575]
-[^26]: [AS 1994 3037; 1999 2495; 2011 4573 art. 2 let. c, 4579]
-[^27]: The amendments may be consulted under AS 2015 215..
+[^24]: SR 312.0
+[^25]: SR 312.0
+[^26]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^27]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^28]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^29]: [AS 2011 4589, 4573 art. 2 let. a]
+[^30]: [AS 2000 2103; 2006 4705 n. II 68; 2011 4573 art. 2 let. 6, 4575]
+[^31]: [AS 1994 3037; 1999 2495; 2011 4573 art. 2 let. c, 4579]
+[^32]: The amendments may be consulted under AS 2015 215..
