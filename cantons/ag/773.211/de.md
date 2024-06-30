@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.211"
 title: "Energieverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224330/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1580"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 773.211
 
 Energieverordnung (EnergieV)
-Vom 4. Juli 2012 (Stand 1. Januar 2023)
+Vom 4. Juli 2012 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 9 Abs. 3 des Energiegesetzes (EnG) vom 26. Juni 1998 1), Art. 52
@@ -20,12 +20,11 @@ Abs. 3 des Bundesgesetzes über Rohrleitungsanlagen zur Beförderung flüssiger 
 gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG) vom 4. Oktober
 1963 2), Art. 28 Abs. 1 der Rohrleitungsverordnung (RLV) vom 2. Februar 2000 3),
 § 91 Abs. 2bis lit. a der Kantonsverfassung, § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 4),
-§ 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
-23. November 1977 5), § 37 Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung
-über den Schutz von Umwelt und Gewässer (EG Umweltrecht, EG UWR) vom
-4. September 2007 6), §§ 4 Abs. 4, 7 Abs. 5, 8 Abs. 4, 9 Abs. 3, 18, 19 Abs. 2, 22
-Abs. 2, 23 Abs. 1, 25, 26 und 32 des Energiegesetzes des Kantons Aargau (EnergieG)
-vom 17. Januar 2012 7),
+§ 37 Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz von
+Umwelt und Gewässer (EG Umweltrecht, EG UWR) vom 4. September 2007 5) sowie
+die §§ 4 Abs. 4, 7 Abs. 5, 8 Abs. 4, 9 Abs. 3, 18, 19 Abs. 2, 22 Abs. 2, 23 Abs. 1, 25,
+26 und 32 des Energiegesetzes des Kantons Aargau (EnergieG) vom 17. Januar
+2012 6), *
 beschliesst:
 
 1)
@@ -34,13 +33,11 @@ beschliesst:
 4)
 5)
 6)
-7)
 
 SR 730.0
 SR 746.1
 SR 746.11
 SAR 271.200
-SAR 661.110
 SAR 781.200
 SAR 773.200
 
@@ -264,7 +261,8 @@ Warmwasserleitungen vom Speicher bis zum Verteiler (inklusive Verteiler).
 3 In begründeten Fällen wie beispielsweise bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30 °C und bei Armaturen, Pumpen
 usw. können die Dämmstärken reduziert werden. Die angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90 °C; bei höheren Betriebstemperaturen sind die
 Dämmstärken angemessen zu erhöhen.
-4 Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 7 nicht überschritten werden.
+4 Bei erdverlegten Leitungen dürfen die U -Werte gemäss Anhang 7 nicht überschritR
+ten werden.
 
 6
 
@@ -339,9 +337,9 @@ Bauten, für die das Minergie-Label zugesichert und erteilt wurde. *
 2 Auf den Nachweis der Einhaltung des jeweiligen Grenzwerts für den jährlichen
 Elektrizitätsbedarf kann verzichtet werden:
 a)
-bei der Beleuchtung, wenn der Zielwert für die spezifische Leistung pLi eingehalten ist,
+bei der Beleuchtung, wenn der Zielwert für die spezifische Leistung p Li eingehalten ist,
 b)
-bei der Lüftung, wenn der Grenzwert für die spezifische Leistung pV eingehalten oder die mechanisch belüftete Nettofläche kleiner ist als 500 m²,
+bei der Lüftung, wenn der Grenzwert für die spezifische Leistung p V eingehalten oder die mechanisch belüftete Nettofläche kleiner ist als 500 m²,
 c)
 bei der Lüftung/Klimatisierung, wenn der elektrische Leistungsbedarf bei
 neuen Anlagen nicht mehr als 7 W/m², bei Erneuerung, Umbau oder Änderung
@@ -531,8 +529,7 @@ freistehende Solaranlagen ab 0,5 MW elektrischer Nettoleistung.
 2 Grundnahrungsmittel, die in der Nahrungskette verwendbar sind, dürfen nicht für
 
 die Energieproduktion eingesetzt werden. Für Wasser gilt diese Einschränkung nicht.
-3 Für die Bearbeitung des Gesuchs um Erteilung einer Betriebsbewilligung erhebt das
-BVU eine Gebühr nach Aufwand von Fr. 200.– bis Fr. 20'000.–.
+3…*
 
 3. Energieleitungen
 § 31
@@ -567,39 +564,20 @@ oder mehr aufweisen, bedürfen einer Bewilligung des BVU.
 2 Für das Bewilligungs- und Enteignungsverfahren gelten die Bestimmungen der Baugesetzgebung. Eigentümerinnen und Eigentümern von Land, das enteignet werden
 soll, ist das Gesuch für Bau und Betrieb schriftlich anzuzeigen mit dem Hinweis, wie
 dagegen Einwendungen erhoben werden können.
-§ 33
-Gebühr
-1 Für die Bearbeitung des Gesuchs für den Bau und Betrieb einer Rohrleitungsanlage
-wird folgende Gebühr erhoben:
-a)
-Grundtaxe Fr. 1'000.–,
-b)
-zusätzlich für jeden angefangenen Leitungskilometer Fr. 600.–,
-c)
-Maximalbetrag Fr. 20'000.–.
+§ 33 *
 
-13
+…
 
-773.211
-2 Bei Vorentscheiden, ungewöhnlich geringem Aufwand sowie Rückzug des Gesuchs
-
-kann die Gebühr reduziert oder erlassen werden. Bei ausserordentlichem Mehraufwand, etwa infolge mangelhafter Unterlagen, kann die Gebühr unter Beachtung des
-Höchstbetrags bis auf das Doppelte erhöht werden.
-3 Auslagen für die Publikation des Gesuchs und besondere Auslagen, insbesondere
-für den Beizug von Sachverständigen oder die Einholung von Gutachten, werden zusätzlich in Rechnung gestellt.
-4 Für die kantonale Beurteilung von Vorprojekten und Projekten mit oder ohne UVP,
-die der Bewilligungspflicht des Bundes unterliegen, wird eine Gebühr erhoben, die
-sich nach dem Aufwand der Verwaltung berechnet und höchstens Fr. 50'000.– beträgt.
-Die Stundenansätze berechnen sich nach Ziffer 6 des Anhangs zur Verordnung über
-die beim Vollzug des Umweltschutz- und Gewässerschutzrechtes zu erhebenden Gebühren vom 1. Mai 2002 1).
-5 Die Gebühr für die Ausführung von technischen Aufsichtsaufgaben durch Dritte berechnet sich nach den Ansätzen, die in der Privatwirtschaft für gleichwertige Arbeiten
-üblich sind.
 § 34
 Generelle Bewilligung
 1 Netzbetreiber, die Gewähr für ordnungsgemässen Bau und Betrieb bieten, können
 beim BVU für Rohrleitungsanlagen mit einem Betriebsdruck unter 100'000 Pa (1 bar)
 eine befristete generelle Bau- und Betriebsbewilligung beantragen.
-2 Die Gebühr für die Bearbeitung des Gesuchs wird nach Aufwand berechnet und beträgt Fr. 2'000.– bis Fr. 5'000.–.
+2…*
+
+13
+
+773.211
 § 35
 Technische Aufsicht
 1 Rohrleitungsanlagen (0–5 bar) sind periodisch, in der Regel alle 3 bis 5 Jahre, auf
@@ -613,13 +591,6 @@ BVU auf Antrag einer Partei einen Gebührenentscheid.
 Netzgebiete (§ 23 EnergieG)
 1 Für die Zuweisung der Netzgebiete gilt die Karte 1:50'000 «Netzgebiete der Elektrizitätsversorgung im Kanton Aargau» vom 27. Juni 2012. Sie ist beim BVU einsehbar.
 
-1)
-
-14
-
-SAR 661.139
-
-773.211
 5. Zuständige Behörde und Rechtsschutz
 § 37
 Zuständigkeit des Gemeinderats
@@ -631,9 +602,7 @@ Heizungsanlagen. Soweit es um baubewilligungspflichtige Vorhaben geht, erfolgt d
 Zuständigkeit des BVU
 1 Das BVU besorgt die Instruktion und Information der Gemeinden und der Öffentlichkeit und erlässt die notwendigen Weisungen und Richtlinien für eine einheitliche
 Rechtsanwendung.
-2 Es beurteilt Gesuche um Ausnahmen von der Verpflichtung, Gebäude mit den nötigen Geräten für die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-auszurüsten (§ 6 EnergieG) und erhebt dafür eine Gebühr nach Aufwand von Fr. 200.–
-bis Fr. 5'000.–.
+2…*
 3 Es reicht Gesuche um Globalbeiträge (Art. 19 Abs. 2 EnV) beim Bundesamt ein und
 nimmt zu dessen Handen Stellung zu Gesuchen um objektgebundene Finanzhilfen
 (Art. 19 Abs. 3 EnV).
@@ -643,6 +612,10 @@ zur Verfügung gestellten Globalbeiträge (Art. 15 Abs. 4 EnG).
 dem Energiegesetz des Bundes betraut sind (Art. 13 Abs. 1 und 2 EnV) und informiert
 das Bundesamt regelmässig über die Vollzugsmassnahmen und Auswirkungen
 (Art. 19 Abs. 2 EnG und Art. 26 Abs. 3 EnV).
+
+14
+
+773.211
 § 39
 Rechtsschutz
 1 Gegen Entscheide des Gemeinderats in Anwendung energierechtlicher Vorschriften
@@ -656,9 +629,6 @@ der Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Dep
 Übergangsrecht
 1 Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Gesuche werden
 nach dem bisherigen Recht beurteilt.
-15
-
-773.211
 § 41
 Inkrafttreten
 1 Diese Verordnung tritt am 1. September 2012 in Kraft.
@@ -671,11 +641,11 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-16
+15
 
 773.211
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 14.05.2014
 14.05.2014
 14.05.2014
@@ -687,6 +657,13 @@ Beschlussdatum
 21.12.2022
 21.12.2022
 21.12.2022
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
+
+16
 
 Inkrafttreten
 30.06.2014
@@ -700,6 +677,11 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
 § 24 Abs. 1, lit. c)
@@ -713,6 +695,11 @@ Anhang 01
 § 18 Abs. 1
 § 26a
 Anhang 01
+Ingress
+§ 30 Abs. 3
+§ 33
+§ 34 Abs. 2
+§ 38 Abs. 2
 
 Änderung
 geändert
@@ -726,6 +713,11 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2014/3-20
@@ -739,12 +731,16 @@ AGS Fundstelle
 2022/18-22
 2022/18-22
 2022/18-22
-
-17
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
 
 773.211
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 § 2 Abs. 1
 § 4 Abs. 1
 § 5 Abs. 2
@@ -754,12 +750,15 @@ Element
 § 29 Abs. 2
 § 29 Abs. 2, lit. a)
 § 29 Abs. 2, lit. b)
+§ 30 Abs. 3
+§ 33
+§ 34 Abs. 2
+§ 38 Abs. 2
 Anhang 01
 Anhang 01
 
-18
-
-Beschlussdatum
+Beschluss
+13.03.2024
 21.12.2022
 21.12.2022
 21.12.2022
@@ -769,10 +768,15 @@ Beschlussdatum
 14.05.2014
 14.05.2014
 14.05.2014
+13.03.2024
+13.03.2024
+13.03.2024
+13.03.2024
 14.05.2014
 21.12.2022
 
 Inkrafttreten
+01.07.2024
 01.01.2023
 01.01.2023
 01.01.2023
@@ -782,6 +786,10 @@ Inkrafttreten
 30.06.2014
 30.06.2014
 30.06.2014
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
 30.06.2014
 01.01.2023
 
@@ -791,14 +799,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2024/04-03
 2022/18-22
 2022/18-22
 2022/18-22
@@ -808,8 +822,14 @@ AGS Fundstelle
 2014/3-20
 2014/3-20
 2014/3-20
+2024/04-03
+2024/04-03
+2024/04-03
+2024/04-03
 2014/3-20
 2022/18-22
+
+17
 
 773.211
 Anhang 1 1 (Stand 1. Januar 2023)
