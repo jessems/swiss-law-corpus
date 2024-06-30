@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.600"
 title: "Gesetz über die amtlichen Publikationsorgane"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.600/versions/1237/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.600/versions/3443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1555"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die amtlichen Publikationsorgane
 
 (Publikationsgesetz, PuG)
 
-Vom 03.05.2011 (Stand 01.01.2012)
+Vom 03.05.2011 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Das Amtsblatt erscheint in der Regel wöchentlich.
 
-<sup>3</sup> Publikationen sind kostenpflichtig.
+<sup>3</sup> … \*
 
 # 3. Aargauische Gesetzessammlung
 
@@ -140,13 +140,9 @@ beschliesst:
 
 <sup>2</sup> Ein Exemplar der gemäss § 4 durch Verweisung publizierten Erlasse und Verträge kann bei der Staatskanzlei unentgeltlich bezogen werden.
 
-<sup>3</sup> Gegen Kostenersatz können bei der Staatskanzlei bezogen werden
+<sup>3</sup> … \*
 
-- a) einzelne Erlasse und Verträge aus der SAR als Separatdruck,
-- b) ein elektronischer Datenträger mit der Gesamtausgabe der SAR,
-- c) Ausdrucke der Amtsblattausgaben des laufenden sowie des vergangenen Jahrs.
-
-<sup>4</sup> Ausgenommen ist der Bezug von Regelwerken privater Organisationen, auf die in Erlassen verwiesen wird.
+<sup>4</sup> Der Bezug von Regelwerken privater Organisationen, auf die in Erlassen verwiesen wird, ist unentgeltlich. \*
 
 ###### § 16 Einsichtnahme
 
@@ -195,11 +191,17 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 03.05.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-04 |
+| 19.09.2023 | 01.07.2024 | § 2 Abs. 3 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 15 Abs. 3 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 15 Abs. 4 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2011 | 01.01.2012 | Erstfassung | 2011/6-04 |
+| § 2 Abs. 3 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 15 Abs. 3 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 15 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 
 [^1]: RRB vom 23. November 2011
