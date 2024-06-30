@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 22 giugno 2006 concernente l'omologazione semplificata di medicamenti e l'omologazione di medicamenti con procedura di notifica (OOSM)"
 short: "OOSM"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2006-558-20240101-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2006-558-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici <br>concernente
 
 (OOSM)
 
-del 22 giugno 2006 (Stato 1° gennaio 2024)
+del 22 giugno 2006 (Stato 1° luglio 2024)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -164,7 +164,9 @@ Il riconoscimento di monografie dei preparati è escluso per:
 
 ###### Art. 11 Diritti e obblighi del titolare di un Formularium
 
-<sup>1</sup> Il titolare del Formularium è tenuto a provvedere affinché il Formularium e le monografie dei preparati contenute corrispondano allo stato attuale della scienza e della tecnica e che, per quanto concerne i requisiti sulla qualità, siano adattati alle conoscenze più recenti. I documenti aggiornati devono essere presentati a Swissmedic <sup>2</sup> Soltanto il rispettivo titolare del Formularium può domandare il riconoscimento di un’altra monografia dei preparati o una modifica di una monografia già riconosciuta.
+<sup>1</sup> Il titolare del Formularium è tenuto a provvedere affinché il Formularium e le monografie dei preparati contenute corrispondano allo stato attuale della scienza e della tecnica e che, per quanto concerne i requisiti sulla qualità, siano adattati alle conoscenze più recenti. I documenti aggiornati devono essere presentati a Swissmedic.
+
+<sup>2</sup> Soltanto il rispettivo titolare del Formularium può domandare il riconoscimento di un’altra monografia dei preparati o una modifica di una monografia già riconosciuta.
 
 # Capitolo 4: Procedure di omologazione semplificate[^19]
 
@@ -669,5 +671,5 @@ Allegato 3
 [^78]: RS 812.212.27
 [^79]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^80]: [RU 2001 3469]
-[^81]: Il testo del presente allegato non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch
-[^82]: Il testo del presente allegato non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch
+[^81]: Il testo del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/210 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^82]: Il testo del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/210 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
