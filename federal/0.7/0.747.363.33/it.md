@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convenzione internazionale del 1<sup>o</sup> novembre 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2021-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20210907/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20210907-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20240701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione internazionale del 1974<br>per la salvaguardia della vita umana in mare
 
-Conchiusa a Londra il 1<sup>o</sup> novembre 1974
+Conchiusa a Londra il 1<sup>o</sup> novembre 1974<br>Approvata dall’Assemblea federale il 9 giugno 1981[^1]<br>Ratificata con strumenti scambiati dalla Svizzera il 1<sup>o</sup> ottobre 1981<br>Entrata in vigore per la Svizzera il 1<sup>o</sup> gennaio 1982
 
-Approvata dall’Assemblea federale il 9 giugno 1981[^1]
-
-Ratificata con strumenti scambiati dalla Svizzera il 1<sup>o</sup> ottobre 1981
-
-Entrata in vigore per la Svizzera il 1<sup>o</sup> gennaio 1982
-
-(Stato 7 settembre 2021)
+(Stato 1° luglio 2024)
 
 I Governi contraenti,
 
@@ -354,9 +348,9 @@ Campo d’applicazione il 7 settembre 2021
 | <sup>a</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 | <sup>b</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 | <sup>c</sup> La Conv. non si applica a Tokelau |  |  |  |  |
-| <sup>d</sup>Al Regno in Europa. |  |  |  |  |
+| <sup>d</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1982 125
 [^2]: RS 0.747.363.32
-[^3]: Testo non pubblicato nella RU (RU 1984 256; 1985 1606; 1987 1050; 1990 595 596; 1993 2513; 1997 464). Si possono ottenere degli esemplari a parte presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna.
+[^3]: Questo all. ed i suoi emendamenti non sono più pubblicati nella RU (RU 1984 256; 1985 1606; 1987 1050; 1990 595 596; 1993 2513; 1997 463; 2024 618; 2025 286). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Lì viene aggiornato nelle risoluzioni del comitato competente dell’OMI. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 33, 4010 Basilea.
 [^4]: RS 0.120

@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Internationales Übereinkommen vom 1. November 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2021-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20210907/de/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20210907-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20240701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 1974 <br>zum Schutz des menschlichen Lebens a
 
 Abgeschlossen in London am 1. November 1974 <br>Von der Bundesversammlung genehmigt am 9. Juni 1981[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Oktober 1981 <br>In Kraft getreten für die Schweiz am 1. Januar 1982
 
-(Stand am 7. September 2021)
+(Stand am 1. Juli 2024)
 
 Die Vertragsregierungen
 
@@ -344,9 +344,9 @@ Geltungsbereich am 7. September 2021
 | Turks- und Caicosinseln | 7. Juli | 2004 | 7. Juli | 2004 |
 | Vietnam | 18. Dezember | 1990 B | 18. März | 1991 |
 | Zypern | 11. Oktober | 1985 B | 11. Januar | 1986 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationale Seeschifffahrts-Organisation (IMO), www.imo.org > fr > Qui nous sommes > Conventions > Liste des conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Vom 25. Mai 1980 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. <br>Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup>Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>c</sup>Das Übereinkommen gilt nicht für Tokelau.<sup>d</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationale Seeschifffahrts-Organisation (IMO), www.imo.org > fr > Qui nous sommes > Conventions > Liste des conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 25. Mai 1980 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. <br>Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>d</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1982 127
 [^2]: SR 0.747.363.32
-[^3]: Der Text dieses Anhangs und seiner Änderungen wird in der AS nicht veröffentlicht (AS 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 464). Er kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, bezogen werden.
+[^3]: Dieser Anhang und seine Änderungen sind in der AS nicht veröffentlicht (AS 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 463; 2024 618; 2025 286). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 31, 4010 Basel, eingesehen werden.
 [^4]: SR 0.120
