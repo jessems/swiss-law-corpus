@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Verordnung vom 17. Dezember 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (VSZV)"
 short: "VSZV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-26-20230901-de-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2015-26-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Sicherheitsuntersuchung von Zwischenfällen <br>im Verke
 
 (VSZV)
 
-vom 17. Dezember 2014 (Stand am 1. September 2023)
+vom 17. Dezember 2014 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 15*a* Absätze 1 und 5, 15*b* Absatz 6, 15*c* und 95 <br>des Eisenbahngesetzes vom 20. Dezember 1957[^1] (EBG), <br>auf Artikel 12 Absatz 1 des Bundesgesetzes vom 5. Oktober 1990[^2] <br>über die Anschlussgleise, <br>auf Artikel 5 Absatz 2 des Seeschifffahrtsgesetzes vom 23. September 1953[^3]<br>und auf die Artikel 25 Absätze 1 und 5, 26 Absatz 6 und 26*a* Absatz 1 <br>des Luftfahrtgesetzes vom 21. Dezember 1948[^4] (LFG),<br>in Ausführung der Verordnung (EU) Nr. 996/2010[^5] in der für die Schweiz gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999[^6] zwischen der <br>Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über <br>den Luftverkehr jeweils verbindlichen Fassung <br>und der Richtlinie 2004/49/EG[^7] in der für die Schweiz gemäss Anhang 1 zum <br>Abkommen vom 21. Juni 1999[^8] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr <br>auf Schiene und Strasse jeweils verbindlichen Fassung,
+gestützt auf die Artikel 15*a* Absatz 1, 15*b* Absatz 6, 15*c* Absatz 2 und 95 des Eisenbahngesetzes vom 20. Dezember 1957[^1] (EBG), <br>auf Artikel 14 Absatz 3 des Gütertransportgesetzes vom 25. September 2015[^2], <br>auf Artikel 5 Absätze 1 und 2 des Seeschifffahrtsgesetzes vom 23. September 1953[^3] <br>und auf die Artikel 25 Absätze 1 und 4, 26 Absatz 6 und 26*a* Absatz 1 des Luftfahrtgesetzes vom 21. Dezember 1948[^4] (LFG),<br>in Ausführung der Verordnung (EU) Nr. 996/2010[^5], der Verordnung (EU) 2018/1139[^6] und der Richtlinie (EU) 2016/798[^7],[^8]
 
 verordnet:
 
@@ -222,7 +222,9 @@ Das Schweizerische Seeschifffahrtsamt, die Schiffsführung, die schweizerischen 
 
 ###### Art. 20 Untersuchungsgegenstand
 
-<sup>1</sup> Die SUST untersucht die Zwischenfälle, für die eine Pflicht zur Meldung an die Meldestelle besteht.
+<sup>1</sup> Die SUST untersucht die Zwischenfälle, für die eine Pflicht zur Meldung an die Meldestelle besteht, sofern die Untersuchung der Verhütung von weiteren Zwischenfällen dienen kann oder nach internationalen Abkommen eine diesbezügliche Pflicht besteht.[^18]
+
+<sup>1bis</sup> Sie entscheidet unverzüglich, spätestens aber zwei Monate nach Eingang der Meldung eines Zwischenfalls, über die Eröffnung einer Untersuchung, sofern die dafür notwendigen Informationen vorliegen.[^19]
 
 <sup>2</sup>
 
@@ -322,7 +324,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 ###### Art. 31 Vorladung
 
-<sup>1</sup> Der Untersuchungsdienst kann Personen vorladen, die sachdienliche Auskünfte geben können. Form und Inhalt der Vorladung richten sich nach Artikel 201 der Strafprozessordnung[^18] (StPO).
+<sup>1</sup> Der Untersuchungsdienst kann Personen vorladen, die sachdienliche Auskünfte geben können. Form und Inhalt der Vorladung richten sich nach Artikel 201 der Strafprozessordnung[^20] (StPO).
 
 <sup>2</sup> Die Vorladung wird mindestens drei Tage vor dem festgelegten Termin zugestellt. Bei der Festlegung des Zeitpunkts wird auf die Abkömmlichkeit der vorzuladenden Personen angemessen Rücksicht genommen.
 
@@ -336,7 +338,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>3</sup> Die Einwilligung der berechtigten Person ist nicht notwendig, wenn Anlass zur Vermutung besteht, dass dem Untersuchungsdienst wesentliche Informationen zur Aufklärung von Zwischenfällen vorenthalten werden.
 
-<sup>4</sup> Für die Durchsuchungen gelten die Artikel 245–247 sowie 248 Absätze 1, 2 und 4 StPO[^19].
+<sup>4</sup> Für die Durchsuchungen gelten die Artikel 245–247 sowie 248 Absätze 1, 2 und 4 StPO[^21].
 
 <sup>5</sup> Über ein Entsiegelungsgesuch des Untersuchungsdienstes entscheidet das Bundesverwaltungsgericht innerhalb eines Monats. Der Entscheid ist endgültig.
 
@@ -344,7 +346,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>1</sup> Der Untersuchungsdienst kann Unfallgegenstände, deren Bestandteile und weitere sachdienliche Gegenstände beschlagnahmen.
 
-<sup>2</sup> Für die Durchführung der Beschlagnahmungen gelten die Artikel 264 Absätze 1 und 3, 265 Absätze 1, 2 und 4, 266 Absätze 1 und 2 sowie 267 Absätze 5 und 6 StPO[^20].
+<sup>2</sup> Für die Durchführung der Beschlagnahmungen gelten die Artikel 264 Absätze 1 und 3, 265 Absätze 1, 2 und 4, 266 Absätze 1 und 2 sowie 267 Absätze 5 und 6 StPO[^22].
 
 ###### Art. 34 Medizinische Untersuchungen
 
@@ -352,7 +354,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>2</sup> Eingriffe in die körperliche Integrität können angeordnet werden, wenn sie weder besondere Schmerzen bereiten noch die Gesundheit gefährden.
 
-<sup>3</sup> Für die Durchführung der Untersuchungen gilt Artikel 252 StPO[^21].
+<sup>3</sup> Für die Durchführung der Untersuchungen gilt Artikel 252 StPO[^23].
 
 ###### Art. 35 Autopsien
 
@@ -366,7 +368,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>1</sup> Der Untersuchungsdienst kann Gutachten einholen.
 
-<sup>2</sup> Es gelten die Artikel 182, 183 Absatz 1, 184 mit Ausnahme von Absätzen 2 Buchstabe f und 7, 185 mit Ausnahme der polizeilichen Vorführung in Absatz 4, 187, 189 und 190 StPO[^22].
+<sup>2</sup> Es gelten die Artikel 182, 183 Absatz 1, 184 mit Ausnahme von Absätzen 2 Buchstabe f und 7, 185 mit Ausnahme der polizeilichen Vorführung in Absatz 4, 187, 189 und 190 StPO[^24].
 
 ###### Art. 37 Seeschifffahrt: Zwangsmassnahmen
 
@@ -455,6 +457,8 @@ Der Schlussbericht gibt Auskunft über:
 
 <sup>4</sup> Der Untersuchungsdienst stellt den Entwurf des Schlussberichts den von der Untersuchung direkt Betroffenen und an ihr direkt Beteiligten, dem zuständigen Departement und dem zuständigen Bundesamt zur Stellungnahme zu.
 
+<sup>4bis</sup> Er stellt den Entwurf des Schlussberichts den zuständigen ausländischen Behörden und weiteren Personen und Organisationen zur Stellungnahme zu, wenn dies nach internationalen Abkommen vorgesehen ist.[^25]
+
 <sup>5</sup> Stellungnahmen können innert 60 Tagen ab Zustellung des Entwurfs des Schlussberichts eingereicht werden
 
 <sup>6</sup> Er erstellt unter Berücksichtigung der Stellungnahmen den Schlussbericht und unterbreitet ihn der SUST zur Genehmigung.
@@ -464,6 +468,8 @@ Der Schlussbericht gibt Auskunft über:
 ###### Art. 48 Sicherheitsempfehlungen
 
 <sup>1</sup> Die SUST richtet die Sicherheitsempfehlungen an das zuständige Bundesamt und setzt das zuständige Departement über die Empfehlungen in Kenntnis. Bei dringlichen Sicherheitsproblemen informiert sie umgehend das zuständige Departement. Sie kann zu den Umsetzungsberichten des Bundesamts zuhanden des zuständigen Departements Stellung nehmen.
+
+<sup>1bis</sup> Sie richtet Sicherheitsempfehlungen an ausländische Behörden, wenn dies nach internationalen Abkommen vorgesehen ist.[^26]
 
 <sup>2</sup> Die Bundesämter unterrichten die SUST und das zuständige Departement periodisch über die Umsetzung der Empfehlungen oder über die Gründe, weshalb sie auf Massnahmen verzichten.
 
@@ -506,6 +512,8 @@ Akteneinsicht verlangen können:
 <sup>2</sup> Für Zwischenfälle mit Grossluftfahrzeugen oder Seeschiffen gilt eine Frist von 18 Monaten. Als Grossluftfahrzeug gilt ein Luftfahrzeug, das eine höchstzulässige Abflugmasse von mindestens 5700 kg aufweist, in der Lufttüchtigkeitskategorie Standard, Unterkategorie Transport eingeteilt ist oder über mehr als zehn Sitzplätze für Fluggäste und Besatzung verfügt.
 
 <sup>3</sup> Kann die Frist nicht eingehalten werden, so meldet die Untersuchungsleitung dies der Leitung des Untersuchungsdienstes und begründet die Verzögerung. Die Leitung des Untersuchungsdienstes setzt eine angemessene Nachfrist.
+
+<sup>4</sup> Wird eine Nachfrist gewährt, so entscheidet der Untersuchungsdienst, ob am Jahrestag des Zwischenfalls ein Bericht über den Stand und den Fortgang der Untersuchung und etwaige Sicherheitsprobleme veröffentlicht wird. Er berücksichtigt dabei die Vorschriften des internationalen Rechts sowie die Tragweite des Zwischenfalls.[^27]
 
 # 5. Abschnitt: Veröffentlichungen
 
@@ -577,9 +585,9 @@ Die SUST kann allgemeine sachdienliche Informationen zur Unfallverhütung erstel
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Organisationsverordnung SUST vom 23. März 2011[^23];
-- 2. Unfalluntersuchungsverordnung vom 28. Juni 2000[^24];
-- 3. Verordnung vom 23. November 1994[^25] über die Untersuchung von Flugunfällen und schweren Vorfällen.
+- 1. Organisationsverordnung SUST vom 23. März 2011[^28];
+- 2. Unfalluntersuchungsverordnung vom 28. Juni 2000[^29];
+- 3. Verordnung vom 23. November 1994[^30] über die Untersuchung von Flugunfällen und schweren Vorfällen.
 
 ###### Art. 60 Änderung anderer Erlasse
 
@@ -597,16 +605,16 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^26]
+…[^31]
 
 [^1]: SR 742.101
-[^2]: SR 742.141.5
+[^2]: SR 742.41
 [^3]: SR 747.30
 [^4]: SR 748.0
-[^5]: Verordnung (EU) Nr. 996/2010 des Europäischen Parlaments und des Rates vom 20. Okt. 2010 über die Untersuchung und Verhütung von Unfällen und Störungen in der Zivilluftfahrt und zur Aufhebung der Richtlinie 94/56/EG, ABl. L 295 vom 12.11.2010, S. 35–50.
-[^6]: SR 0.748.127.192.68
-[^7]: Richtlinie 2004/49/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über Eisenbahnsicherheit in der Gemeinschaft und zur Änderung der Richtlinie 95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung (Richtlinie über die Eisenbahnsicherheit), ABl. L 164 vom 30.4.2004, S. 44; zuletzt geändert durch Richtlinie 2009/149/EG, ABl. L 313 vom 28.11.2009, S. 65.
-[^8]: SR 0.740.72
+[^5]: Verordnung (EU) Nr. 996/2010 des Europäischen Parlaments und des Rates vom 20. Okt. 2010 über die Untersuchung und Verhütung von Unfällen und Störungen in der Zivilluftfahrt und zur Aufhebung der Richtlinie 94/56/EG, in der für die Schweiz gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr verbindlichen Fassung (SR 0.748.127.192.68).
+[^6]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, in der für die Schweiz gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr verbindlichen Fassung (SR 0.748.127.192.68).
+[^7]: Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über Eisenbahnsicherheit (Neufassung), in der für die Schweiz gemäss Anhang 1 zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse verbindlichen Fassung (SR 0.740.72).
+[^8]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
 [^9]: SR 0.747.305.15
 [^10]: SR 814.012
 [^11]: Das RID wird weder in der AS noch in der SR veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, oder direkt bei der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF), www.otif.org, bezogen werden.
@@ -616,12 +624,17 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^15]: SR 311.0
 [^16]: Fassung gemäss Anhang 2 Ziff. II 81 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^17]: SR 235.1
-[^18]: SR 312.0
-[^19]: SR 312.0
+[^18]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^19]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
 [^20]: SR 312.0
 [^21]: SR 312.0
 [^22]: SR 312.0
-[^23]: [AS 2011 4589; 2011 4573 Art. 2 Bst. a]
-[^24]: [AS 2000 2103; 2006 4705 Ziff. II 68; 2011 4573 Art. 2 Bst. b, 4575]
-[^25]: [AS 1994 3037; 1999 2495; 2011 4573 Art. 2 Bst. c, 4579]
-[^26]: Die Änderungen können unter AS 2015 215 konsultiert werden.
+[^23]: SR 312.0
+[^24]: SR 312.0
+[^25]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^26]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^27]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^28]: [AS 2011 4589; 2011 4573 Art. 2 Bst. a]
+[^29]: [AS 2000 2103; 2006 4705 Ziff. II 68; 2011 4573 Art. 2 Bst. b, 4575]
+[^30]: [AS 1994 3037; 1999 2495; 2011 4573 Art. 2 Bst. c, 4579]
+[^31]: Die Änderungen können unter AS 2015 215 konsultiert werden.
