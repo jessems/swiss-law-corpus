@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.200"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern"
 lang: "de"
-version: "2019-12-30"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/2774/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/3852/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewäs
 
 (EG Umweltrecht, EG UWR)
 
-Vom 04.09.2007 (Stand 30.12.2019)
+Vom 04.09.2007 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -316,11 +316,11 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trägt die Kosten zur Abwehr einer unmittelbar drohenden Einwirkung sowie zu deren Feststellung und Behebung, wenn die hierfür verantwortlichen Personen nicht ermittelt werden können oder zahlungsunfähig sind.
 
-###### § 37 Verursacherprinzip und Gebühren
+###### § 37 Verursacherprinzip \*
 
 <sup>1</sup> Wer Massnahmen nach dem Umweltschutzrecht von Bund oder Kanton verursacht, trägt dafür die Kosten.
 
-<sup>2</sup> Für Bewilligungen, Kontrollen und besondere Dienstleistungen des Kantons wird eine kostendeckende Gebühr bis Fr. 50'000.– erhoben. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+<sup>2</sup> … \*
 
 # 13. Strafbestimmungen
 
@@ -425,6 +425,8 @@ Schmid
 | 21.06.2016 | 31.12.2016 | § 42 Abs. 2 | eingefügt | 2016/7-03 |
 | 14.05.2019 | 30.12.2019 | § 38 Abs. 1, lit. b) | geändert | 2019/7-03 |
 | 14.05.2019 | 30.12.2019 | § 38 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2019/7-03 |
+| 19.09.2023 | 01.07.2024 | § 37 | Titel geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 37 Abs. 2 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -448,6 +450,8 @@ Schmid
 | § 30 Abs. 3, lit. b), 6. | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
 | § 30 Abs. 3, lit. c) | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
 | § 30 Abs. 3, lit. d) | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 37 | 19.09.2023 | 01.07.2024 | Titel geändert | 2024/04-01 |
+| § 37 Abs. 2 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 38 Abs. 1, lit. b) | 14.05.2019 | 30.12.2019 | geändert | 2019/7-03 |
 | § 38 Abs. 1, lit. b<sup>bis</sup>) | 14.05.2019 | 30.12.2019 | eingefügt | 2019/7-03 |
 | § 39 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
