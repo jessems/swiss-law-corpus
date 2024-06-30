@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.15.1"
 title: "RÈGLEMENT sur les émoluments perçus par le Service des automobiles et de la navigation"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239874/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/256333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19128"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2024 jusqu'au 30.06.2024 (Actuelle)
-Document généré le : 26.06.2024
+Entrée en vigueur dès le 01.07.2024 jusqu'au 31.12.2025 (Actuelle)
+Document généré le : 25.11.2025
 
 RÈGLEMENT
 741.15.1
@@ -1139,23 +1139,26 @@ Entrée en vigueur
 
 entre en vigueur le 1er janvier 2017.
 
-Annexes 3
+Annexes 3, 5
 1. Annexes
 
 3
+5
 
 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+Modifié par le règlement du 19.06.2024 entré en vigueur le 01.07.2024
 
 14
 
 Annexes
 
 1. VEHICULES ROUTIERS
-A = contrôle subséquent (art. 33 de l’ordonnance concernant les exigences techniques requises pour les véhicules
-routiers, OETV), 1ère immatriculation avec contrôle d’identification (art. 30 al. 1 bis OETV), contrôle en cas de
-modification technique, contrôle de véhicule dépourvus de plaques (art. 33 de l’ordonnance sur l’assurance des
-véhicules, OAV)
-B = 1ère immatriculation avec contrôle de fonctionnement (art. 30 al. 1 OETV)
+Les émoluments des différents contrôles techniques prévus dans l’ordonnance sur les exigences techniques
+requises pour les véhicules routiers (OETV) sont fixés selon les colonnes suivantes du tableau ci-dessous :
+A= contrôle périodique obligatoire (art. 33), contrôle d’identification lors du contrôle de véhicule neuf (art. 30a
+al. 1 let. a 1ère phrase), contrôle obligatoire extraordinaire (art. 34) ;
+B = contrôle de fonctionnement lors de contrôle de véhicule neuf (art. 30a al. 1 let. a 2ème phrase et let. b) ;
+C = examen technique approfondi lors de contrôle de véhicule neuf (art. 30b, 30c et 31).
 
 B
 
@@ -1187,7 +1190,7 @@ sellette
 
 1)
 
-Catégorie O1 (poids total 750 kg)
+Catégorie O1 (poids total  750 kg)
 
 27.-
 
@@ -1240,7 +1243,7 @@ dans un centre
 Machine de travail
 > 45 km/h
 
-Poids total  3'500 kg
+Poids total  3'500 kg
 
 65.-
 
@@ -1256,7 +1259,7 @@ Poids total > 3'500 kg4)
 
 1)
 
-Poids total  3'500 kg
+Poids total  3'500 kg
 
 60.-
 
@@ -1272,7 +1275,12 @@ Poids total > 3'500 kg4)
 
 1)
 
-Véhicule automobile agricole, tracteur industriel  45
+Véhicule de travail, véhicule agricole ou
+véhicule de transport dont la vitesse maximale est
+limitée, contrôlé hors d’ un centre (contrôle
+itinérant)
+
+Véhicule automobile agricole, tracteur industriel  45
 km/h, chariot à moteur, chariot de travail et monoaxe
 
 80.-
@@ -1290,7 +1298,7 @@ spécial, d’un poids total > 3'500 kg4)
 
 320.-
 
-Camion 45 km/h
+Camion  45 km/h
 
 160.-
 
@@ -1310,8 +1318,8 @@ Camion 45 km/h
 
 320.-
 
-Remorque d’un poids total 3'500 kg, de travail, agricole
-ou industrielle limitée 45 km/h
+Remorque d’un poids total  3'500 kg, de travail, agricole
+ou industrielle limitée  45 km/h
 
 60.-
 
@@ -1320,7 +1328,7 @@ ou industrielle limitée 45 km/h
 160.-
 
 Remorque d’un poids total > 3'500 kg, de travail <
-60km/h4), agricole ou industrielle limitée 45 km/h
+60km/h4), agricole ou industrielle limitée  45 km/h
 
 80.-
 
@@ -1345,28 +1353,24 @@ Quadricycle à moteur, quadricycle léger à moteur
 
 100.-
 
-Autre
-véhicule
-
 Remorque
 
 > 3'500
 kg
 
-3'500
+ 3'500
 kg
 
 A
 
-Véhicule de travail, véhicule agricole ou
-véhicule de transport dont la vitesse maximale est
-limitée, contrôlé hors d’ un centre (contrôle
-itinérant)
+Autre
+véhicule
 
 Voiture
 automobile
 
-C = 1ère immatriculation avec contrôle approfondi (art. 31 OETV)
+L’émolument pour le contrôle de véhicule dépourvus de plaques conformément à l’art. 33 de l’ordonnance sur
+l’assurance des véhicules (OAV) est fixé selon la colonne A.
 
 Remorque de travail
 > 60 km/h
@@ -1375,17 +1379,17 @@ Machine de travail
 < 45 km/h
 
 Poids total
- 3'500 kg
+ 3'500 kg
 Poids total
 > 3'500 kg
 
 Emolument complémentaire de 100.- , si mesure de freinage
 
 Contrôle technique complémentaire « retour complet », 100% de l’émolument correspondant
+
 Contrôle technique complémentaire « retour partiel », 50% de l’émolument correspondant (arrondi au
 franc inférieur), sauf pour « motocycle, tricycle à moteur, véhicule assimilé, remorque ou
 cyclomoteur », où l’émolument sera adapté au temps nécessaire
-
 Modification technique, équipement complémentaire, changement d'usage ou de genre et divers : émolument de
 la colonne A, fixé en fonction du genre de véhicule concerné et du nombre de périodes nécessaires (selon
 directives internes du service)
@@ -1410,29 +1414,6 @@ tout
 
 Nombre de
 moteurs
-Aucun
-
-< 600 cm
-
-1
-
-2
-
-Aucun
- 600 cm
-< 1000 cm
-
-1
-
-2
-
-Aucun
-
- 1000 cm
-
-1
-
-2
 
 Matière
 
@@ -1510,6 +1491,29 @@ Autres
 
 140.-
 
+Aucun
+
+< 600 cm
+
+1
+
+2
+
+Aucun
+ 600 cm
+< 1000 cm
+
+1
+
+2
+
+Aucun
+
+ 1000 cm
+
+1
+
+2
 Contrôle technique complémentaire « retour complet », 100% de l’émolument correspondant
 Contrôle technique complémentaire « retour partiel », 50% de l’émolument correspondant (arrondi au
 franc inférieur)
