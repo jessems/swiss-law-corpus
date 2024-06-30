@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.111"
 title: "Ordonnance sur le financement des soins"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50940/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9631"
 format: "pdf"
 ---
@@ -35,16 +35,16 @@ Allègements,
 exonération
 
 Art. 32) 1 Les bénéficiaires de prestations de soins ambulatoires dispensés
-au sein d’appartements protégés ou de centres de jour sont exonérés de la
-participation personnelle des usagers.4)
+au sein de centres de jour sont exonérés de la participation personnelle des
+usagers.4) 5)
 2 Sont également exonérés de la participation personnelle les bénéficiaires
 
 de prestations de soins ambulatoires de moins de 18 ans révolus.
 Montants
 reconnus
 
-Art. 4 Le Gouvernement arrête annuellement les montants reconnus pour le
-financement des soins et pour le financement résiduel ainsi que la
+Art. 45) Le Gouvernement arrête périodiquement les montants reconnus
+pour le financement des soins et pour le financement résiduel ainsi que la
 participation personnelle des usagers.
 
 Financement
@@ -86,7 +86,7 @@ modifiée au plus tard le 30 juin pour l'année suivante.
 Entrée en
 vigueur
 
-Art. 8 La présente ordonnance entre en vigueur le 1er janvier 2011.
+Art. 8 La présente ordonnance entre en vigueur le 1 er janvier 2011.
 Delémont, le 7 décembre 2010
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -101,6 +101,8 @@ Le chancelier : Sigismond Jacquod
 
 4)
 
+5)
+
 RSJU 832.11
 Nouvelle teneur selon le ch. I de l’ordonnance du 21 juin 2016, en vigueur depuis le
 1er janvier 2017
@@ -109,5 +111,7 @@ Gouvernement et de l’administration cantonale du 25 octobre 1990, en vigueur d
 1er août 2011
 Nouvelle teneur selon le ch. I de l’ordonnance du 19 décembre 2017, en vigueur depuis
 le 1er janvier 2018
+Nouvelle teneur selon le ch. I de l’ordonnance du 28 mai 2024, en vigueur depuis le
+1er juillet 2024
 
 2
