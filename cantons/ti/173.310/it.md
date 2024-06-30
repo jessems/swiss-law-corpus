@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/239326/it"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241764/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 1° maggio 2024)
+dell’11 luglio 2017 (stato 1° luglio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
@@ -311,6 +311,7 @@ Capo servizio I
 Ufficiale responsabile dello stato civile
 Capo servizio II
 Ufficiale dello stato civile I
+Collaboratore/trice tecnico-amministrativo/a
 Addetto/a alla vigilanza
 Capo servizio III
 Ispettore/trice (Sezione della popolazione)
@@ -333,6 +334,7 @@ FD
 9
 8
 8
+7
 7
 7
 6
@@ -424,11 +426,11 @@ FD
 FD
 
 Sezione di esecuzione e fallimento
-Uffici di esecuzione
 
 3
 
 173.310
+Uffici di esecuzione
 Ufficio dei fallimenti
 Capo sezione II
 Ufficiale (Uffici di esecuzione e Ufficio dei fallimenti)
@@ -501,7 +503,6 @@ Responsabile del centro di formazione
 Collaboratore/trice scientifico/a I
 Giurista I
 Specialista in scienze forensi I
-Responsabile servizio tecnico
 
 4
 
@@ -589,9 +590,9 @@ FD
 10
 10
 10
-10
 
 173.310
+Responsabile servizio tecnico
 Commissario capo
 Aiutante capo
 Responsabile servizio reperti
@@ -666,6 +667,7 @@ Collaboratore/trice di direzione
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
+10
 10
 10
 9
@@ -743,6 +745,7 @@ contratto speciale
 5
 
 173.310
+
 ISTITUTO DELLE ASSICURAZIONI SOCIALI
 Direzione
 Servizi centrali
@@ -861,7 +864,6 @@ Segretario/a II
 Organizzazione Sociopsichiatrica Cantonale
 Direttore/trice Organizzazione sociopsichiatrica cantonale
 Vicedirettore/trice Organizzazione sociopsichiatrica cantonale
-Medico psichiatra direttore/trice di settore
 
 6
 
@@ -900,13 +902,12 @@ FD
 
 FD
 FD
-FD
 
 15
 12
-contratto speciale
 
 173.310
+Medico psichiatra direttore/trice di settore
 Direttore/trice Centro abitativo, ricreativo e di lavoro
 Direttore/trice medico Clinica Pischiatrica Cantonale
 Direttore/trice delle cure
@@ -980,13 +981,14 @@ Capo area IV
 Medico assistente
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
-Controllore/a di gestione
 
 FD
 FD
 FD
 FD
+FD
 
+contratto speciale
 11
 contratto speciale
 11
@@ -1065,12 +1067,11 @@ FD
 contratto speciale
 10
 9
-6
 
 7
 
 173.310
-
+Controllore/a di gestione
 Ufficio di sanità
 Capo ufficio III
 Collaboratore/trice scientifico/a I
@@ -1140,10 +1141,10 @@ Operatore/trice sociale II
 Ufficio degli invalidi
 Capo ufficio II
 Collaboratore/trice scientifico/a I
-Responsabile dell’accertamento professionale
 
 8
 
+6
 FD
 
 12
@@ -1221,9 +1222,9 @@ FD
 
 13
 10
-10
 
 173.310
+Responsabile dell’accertamento professionale
 Collaboratore/trice scientifico/a II
 Capo struttura
 Orientatore/trice scolastico/a e professionale
@@ -1233,12 +1234,12 @@ Controllore/a di gestione
 Operatore/trice sociale I
 Operatore/trice sociale II
 Segretario/a II
+Operatore/trice sociale III
 Governante
 Vegliatore/trice
-Custode
-Cuoco/a
 Personale ai servizi alberghieri
 
+10
 9
 9
 9
@@ -1248,10 +1249,9 @@ Personale ai servizi alberghieri
 6
 5
 4
+4
 3
 3
-3
-2
 1
 
 DIPARTIMENTO DELL’EDUCAZIONE, DELLA CULTURA
@@ -3391,6 +3391,6 @@ Pubblicato nel BU 2017, 253.
 Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66, 142, 317,
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
-259, 293, 317, 371 e 424; BU 2024, 24; 73, 113 e 125.
+259, 293, 317, 371 e 424; BU 2024, 24, 73, 126 e 168.
 
 23
