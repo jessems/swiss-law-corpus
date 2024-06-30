@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "fr"
-version: "2023-06-15"
-source: "https://www.lexfind.ch/tolv/230625/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "pdf"
 ---
 
 922.14
 Ordonnance concernant la chasse du sanglier
-du 22.05.2023 (version entrée en vigueur le 15.06.2023)
+du 18.03.2024 (version entrée en vigueur le 01.07.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages (LChP), ainsi que son ordonnance du 29 février
@@ -29,18 +29,24 @@ Art. 1
 But et champ d'application
 1
 La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier
-aux mois de juillet et août 2023, afin de réduire les dommages causés dans le
-domaine agricole.
+au mois de juillet 2024, afin de réduire les dommages causés dans le domaine
+agricole.
 2
 Pour le reste, les législations fédérale et cantonale sur la chasse sont applicables.
 Art. 2
 Lieux
 1
-La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0903, 0904, 0905, 1001,
-1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401, 1405,
-1406, 1501, 1502 et 1503.
+La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002,
+1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303, 1304, 1305, 1306, 1401,
+1405, 1406, 1501, 1502, 1503 et 1504.
 
 1
+
+922.14
+
+Chasse du sanglier – O
+
+2
 
 922.14
 
@@ -55,20 +61,10 @@ Art. 3
 Moyens
 1
 La chasse du sanglier s'effectue à l'affût ou à l'approche, sans chien.
-
-2
-
-922.14
-
-Chasse du sanglier – O
-
 Art. 4
 Jours de chasse
 1
-La chasse est ouverte les mardis, jeudis et samedis.
-2
-La chasse est interdite à la Fête nationale (1 er août) et à l'Assomption
-(15 août).
+La chasse est ouverte les lundis, mardis, jeudis et samedis.
 Art. 5
 Heures de chasse
 1
@@ -88,8 +84,8 @@ La participation à la chasse d'été du sanglier est subordonnée à l'acquisit
 du permis de base ainsi que d'un permis spécial, moyennant paiement d'une
 taxe de 50 francs.
 2
-Le permis spécial doit être retiré auprès de la préfecture du 15 au
-30 juin 2023.
+Le permis spécial peut être demandé auprès de la préfecture du 15 au
+30 juin 2024.
 Art. 7
 Annonce et contrôle des animaux abattus
 1
@@ -115,7 +111,7 @@ Adoption
 
 Elément touché
 
-22.05.2023
+18.03.2024
 
 Acte
 
@@ -125,17 +121,17 @@ acte de base
 
 Entrée en
 vigueur
-15.06.2023
+01.07.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-15.06.2023
+01.07.2024
 
 Source (ROF depuis 2002)
 
-2023_043
+2024_025
 
 Tableau des modifications – Par article
 Elément touché
@@ -146,8 +142,8 @@ modification
 acte de base
 
 Adoption
-22.05.2023
+18.03.2024
 
 4
 
-2023_043
+2024_025

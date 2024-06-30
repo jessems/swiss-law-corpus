@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "de"
-version: "2023-06-15"
-source: "https://www.lexfind.ch/tolv/230625/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "pdf"
 ---
 
 922.14
 Verordnung über die Jagd auf das Wildschwein
-vom 22.05.2023 (Fassung in Kraft getreten am 15.06.2023)
+vom 18.03.2024 (Fassung in Kraft getreten am 01.07.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -29,20 +29,24 @@ beschliesst:
 Art. 1
 Zweck und Geltungsbereich
 1
-Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein in den
-Monaten Juli und August 2023 zu gestatten, um die Wildschäden in der
-Landwirtschaft zu reduzieren.
+Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein im Juli 2024 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
 2
 Im Übrigen gelten die eidgenössische und die kantonale Jagdgesetzgebung.
 Art. 2
 Orte
 1
 Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden
-Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0903, 0904, 0905,
-1001, 1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401,
-1405, 1406, 1501, 1502 und 1503.
+Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001,
+1002, 1004, 1005, 1101, 1103, 1105, 1301, 1302, 1303, 1304, 1305, 1306,
+1401, 1405, 1406, 1501, 1502, 1503 und 1504.
 
 1
+
+922.14
+
+Jagd auf das Wildschwein – V
+
+2
 
 922.14
 
@@ -58,28 +62,18 @@ Jagdarten
 1
 Für die Jagd auf das Wildschwein sind die Ansitzjagd und die Pirsch ohne
 Hund gestattet.
-
-2
-
-922.14
-
-Jagd auf das Wildschwein – V
-
 Art. 4
 Jagdtage
 1
-Die Jagd ist am Dienstag, Donnerstag und Samstag gestattet.
-2
-Die Jagd ist am Bundesfeiertag (1. August) und an Maria Himmelfahrt
-(15. August) verboten.
+Die Jagd ist am Montag, Dienstag, Donnerstag und Samstag gestattet.
 Art. 5
 Jagdzeiten
 1
-Bei genügender Sicht ist die Jagd auf Wildschweine eine Stunde vor und bis
-zu zwei Stunden nach Sonnenaufgang gemäss den offiziellen Sonnenaufgangszeiten von Bern gestattet.
+Bei genügender Sicht ist die Jagd auf das Wildschwein eine Stunde vor und
+bis zu zwei Stunden nach Sonnenaufgang gemäss den offiziellen Sonnenaufgangszeiten von Bern gestattet.
 2
-Bei genügender Sicht ist die Jagd auf Wildschweine zwei Stunden vor und
-bis zu einer Stunde nach Sonnenuntergang gemäss den offiziellen Sonnenuntergangszeiten von Bern gestattet.
+Bei genügender Sicht ist die Jagd auf das Wildschwein zwei Stunden vor
+und bis zu einer Stunde nach Sonnenuntergang gemäss den offiziellen Sonnenuntergangszeiten von Bern gestattet.
 3
 An Jagdtagen dürfen sich die Jägerinnen und Jäger den ganzen Tag mit ihren Waffen im Jagdgebiet aufhalten.
 Art. 6
@@ -89,8 +83,8 @@ Wer an der Sommerjagd auf das Wildschwein teilnehmen will, muss ein
 Grundpatent und ein Spezialpatent, für das eine Taxe von 50 Franken bezahlt
 werden muss, erwerben.
 2
-Das Spezialpatent muss zwischen dem 15. und dem 30. Juni 2023 beim
-Oberamt bezogen werden.
+Das Spezialpatent kann vom 15. bis 30. Juni 2024 beim Oberamt beantragt
+werden.
 Art. 7
 Meldung und Kontrolle der erlegten Tiere
 1
@@ -111,7 +105,7 @@ gelten Widerhandlungen gegen Artikel 2–7 dieser Verordnung.
 Jagd auf das Wildschwein – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-22.05.2023
+18.03.2024
 
 Berührtes Element
 Erlass
@@ -120,8 +114,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-15.06.2023
-2023_043
+01.07.2024
+2024_025
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -131,10 +125,10 @@ Erlass
 Grunderlass
 
 Beschluss
-22.05.2023
+18.03.2024
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-15.06.2023
-2023_043
+01.07.2024
+2024_025
