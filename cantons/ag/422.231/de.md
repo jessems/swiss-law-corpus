@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.231"
 title: "Verordnung über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/237502/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/243938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1331"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Berufsfachschule Gesundheit und Soziales Brugg
 und die Höhere Fachschule Gesundheit und Soziales Aarau
 (V BFGS und HFGS)
-Vom 7. November 2007 (Stand 1. Januar 2017)
+Vom 7. November 2007 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 16 Abs. 4, 29 Abs. 3, 30 Abs. 3 und 46 Abs. 2 des Gesetzes über
@@ -47,7 +47,6 @@ SAR 422.200
 SR 412.101.61
 
 * Änderungstabellen am Schluss des Erlasses
-2007 S. 432
 
 1
 
@@ -223,7 +222,7 @@ sind in einem schriftlichen Vertrag festzuhalten.
 Der jährliche Ferienanspruch der Studierenden beträgt 25 Tage. *
 2
 Soweit der Ausbildungsvertrag zwischen einer beziehungsweise einem Studierenden und einem Betrieb keine Regelungen enthält, sind die Vorschriften über den
-Lehrvertrag gemäss Art. 344 ff. des Obligationenrechts vom 30. März 1911 1) sinngemäss anwendbar.
+Lehrvertrag gemäss Art. 344 ff. des Obligationenrechts vom 30. März 1911 3) sinngemäss anwendbar.
 3
 Die Hauptverantwortung für das Erreichen der Ausbildungsziele der Studierenden
 liegt bei der Höheren Fachschule Gesundheit und Soziales Aarau.
@@ -243,22 +242,17 @@ d)
 wie der Lernbereich Training und Transfer, der integraler Bestandteil der
 Lernbereiche Schule und berufliche Praxis ist, inhaltlich ausgestaltet werden
 soll.
-1)
+3)
 
 SR 220
 
 5
 
 422.231
-§ 29
-Studiengebühren *
-1
-Studierende der Bildungsgänge HF Pflege und HF Operationstechnik entrichten eine Studiengebühr von Fr. 500.– pro Schul- respektive Praktikumssemester, Studierende des Bildungsgangs HF Sozialpädagogik eine Studiengebühr von Fr. 1'000.–
-pro Schul- respektive Praktikumssemester. *
-2
-Studierende, die ihren Wohnsitz gemäss der Interkantonalen Vereinbarung über
-Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) vom 22. März
-2012 1) ausserhalb des Kantons Aargau haben und für die kein anderer Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten eine zusätzliche Studiengebühr gemäss dem jeweils geltenden Tarif des vorerwähnten Abkommens. *
+§ 29 *
+
+…*
+
 § 30
 Mitsprache der Studierenden und der Lehrpersonen
 1
@@ -286,16 +280,7 @@ Zulassungsverfahren
 1
 Die Zulassung zum Bildungsgang erfolgt über eine Eignungsabklärung. Diese kann
 nach erfolgreichem in der Schweiz anerkanntem Abschluss der Sekundarstufe II absolviert werden.
-
-1)
-
-6
-
-SAR 400.510
-
-422.231
 2
-
 Die Eignungsabklärung beinhaltet folgende Elemente:
 a)
 Absolvieren eines Eignungstests und eines Eignungspraktikums,
@@ -312,6 +297,9 @@ Zulassungsentscheid
 1
 Über die Zulassung zum Bildungsgang entscheidet die Schulleitung.
 
+6
+
+422.231
 3.2.2. Promotion und Abschliessendes Qualifikationsverfahren
 § 35
 Promotionsentscheide
@@ -337,10 +325,6 @@ der Kompetenzen gemäss Kompetenzkatalog. Die Beurteilung wird von den zuständi
 Bedingungen für die Promotion sind der Besuch aller Module des jeweiligen Semesters beziehungsweise der jeweiligen Phase, genügende Qualifikationen in den
 Lernbereichen Schule und berufliche Praxis sowie das Einreichen eines Dossiers zur
 Dokumentation von Lernprozessen, Erkenntnissen und Fähigkeiten.
-
-7
-
-422.231
 § 39 * Wiederholungsmöglichkeiten
 1
 Werden die Promotionsbedingungen nicht erfüllt, muss das Semester, die Phase
@@ -357,6 +341,10 @@ Schule und das Ausbildungsverhältnis wird aufgelöst. Das erneute Durchlaufen d
 Zulassungsverfahrens gemäss § 33 für denselben Bildungsgang ist ausgeschlossen. *
 2
 Der Entscheid hinsichtlich des Ausschlusses wird durch die Schulleitung gefällt.
+
+7
+
+422.231
 § 41 * Bestehen des abschliessenden Qualifikationsverfahrens und Diplom
 1
 Die Höhere Fachschule Gesundheit und Soziales Aarau stellt nach erfolgreichem
@@ -380,9 +368,6 @@ nach der ersten Durchführung zulässig. Eine zweite Verbesserung oder Wiederhol
 1
 Zusätzlich zum Diplom erhalten die Studierenden eine von der Schulleitung ausgestellte Bestätigung, welche Aufschluss über den absolvierten Bildungsgang gibt.
 
-8
-
-422.231
 3.3. … *
 3.3.1. … *
 § 43 *
@@ -404,8 +389,11 @@ Zusätzlich zum Diplom erhalten die Studierenden eine von der Schulleitung ausge
 3.3.2. … *
 § 47 *
 
+8
+
 …
 
+422.231
 § 48 *
 
 …
@@ -434,14 +422,11 @@ Zusätzlich zum Diplom erhalten die Studierenden eine von der Schulleitung ausge
 
 …
 
-9
-
-422.231
 4. Schluss- und Übergangsbestimmungen
 § 55
 Subsidiäres Recht
 1
-Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1) anwendbar.
+Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 4) anwendbar.
 § 56 *
 
 …
@@ -463,16 +448,17 @@ HASLER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-
-10
+4)
 
 SAR 422.211
+
+9
 
 422.231
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+07.11.2007
 03.06.2009
 03.06.2009
 03.06.2009
@@ -533,9 +519,11 @@ Beschluss
 04.06.2014
 09.11.2016
 09.11.2016
-09.11.2016
+
+10
 
 Inkrafttreten
+01.01.2008
 01.09.2009
 01.09.2009
 01.09.2009
@@ -596,9 +584,9 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2017
-01.01.2017
 
 Element
+Erlass
 § 3a
 § 26 Abs. 1, lit. b)
 § 27 Abs. 1bis
@@ -659,9 +647,9 @@ Titel 2.2.3.
 § 9a
 § 29
 § 29 Abs. 1
-§ 29 Abs. 2
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 eingefügt
@@ -722,9 +710,9 @@ aufgehoben
 eingefügt
 Titel geändert
 geändert
-eingefügt
 
 AGS Fundstelle
+2007 S. 432
 2009 S. 165
 2009 S. 165
 2009 S. 165
@@ -785,7 +773,27 @@ AGS Fundstelle
 2014/4-03
 2016/7-44
 2016/7-44
+
+422.231
+Beschluss
+09.11.2016
+13.03.2024
+
+Inkrafttreten
+01.01.2017
+01.07.2024
+
+Element
+§ 29 Abs. 2
+§ 29
+
+Änderung
+eingefügt
+aufgehoben
+
+AGS Fundstelle
 2016/7-44
+2024/04-03
 
 11
 
@@ -793,6 +801,7 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 3a
 § 9 Abs. 1, lit. a)
 § 9 Abs. 1, lit. c)
@@ -821,6 +830,7 @@ Titel 2.2.3.
 § 26 Abs. 1, lit. b)
 § 26 Abs. 1, lit. c)
 § 27 Abs. 1bis
+§ 29
 § 29
 § 29 Abs. 1
 § 29 Abs. 2
@@ -852,12 +862,11 @@ Titel 3.3.2.
 § 54
 § 56
 § 56 Abs. 2
-§ 56 Abs. 3
-§ 57
 
 12
 
 Beschluss
+07.11.2007
 03.06.2009
 09.05.2012
 09.05.2012
@@ -887,6 +896,7 @@ Beschluss
 19.05.2010
 03.06.2009
 09.11.2016
+13.03.2024
 09.11.2016
 09.11.2016
 19.05.2010
@@ -917,10 +927,9 @@ Beschluss
 03.06.2009
 09.05.2012
 03.06.2009
-03.06.2009
-09.05.2012
 
 Inkrafttreten
+01.01.2008
 01.09.2009
 01.08.2012
 01.08.2012
@@ -950,6 +959,7 @@ Inkrafttreten
 01.08.2010
 01.09.2009
 01.01.2017
+01.07.2024
 01.01.2017
 01.01.2017
 01.08.2010
@@ -980,10 +990,9 @@ Inkrafttreten
 01.09.2009
 01.08.2012
 01.09.2009
-01.09.2009
-01.08.2012
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 aufgehoben
@@ -1013,6 +1022,7 @@ geändert
 eingefügt
 eingefügt
 Titel geändert
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -1043,10 +1053,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-eingefügt
-aufgehoben
 
 AGS Fundstelle
+2007 S. 432
 2009 S. 165
 2012/3-16
 2012/3-16
@@ -1076,6 +1085,7 @@ AGS Fundstelle
 2010 S. 93
 2009 S. 165
 2016/7-44
+2024/04-03
 2016/7-44
 2016/7-44
 2010 S. 93
@@ -1106,9 +1116,26 @@ AGS Fundstelle
 2009 S. 165
 2012/3-16
 2009 S. 165
-2009 S. 165
-2012/3-16
 
 422.231
+Element
+§ 56 Abs. 3
+§ 57
+
+Beschluss
+03.06.2009
+09.05.2012
+
+Inkrafttreten
+01.09.2009
+01.08.2012
+
+Änderung
+eingefügt
+aufgehoben
+
+AGS Fundstelle
+2009 S. 165
+2012/3-16
 
 13
