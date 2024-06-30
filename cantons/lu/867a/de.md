@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867a"
 title: "Verordnung zum Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237181/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11795"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 867a
 Verordnung
 zum Betreuungs- und Pflegegesetz *
 (BPV)
-vom 30. November 2010 (Stand 1. Januar 2024)
+vom 30. November 2010 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1b Absatz 3, 1c Absatz 2, 1d Absatz 1, 2b Absatz 4, 3a Absatz 2, 4, 7
@@ -320,70 +320,70 @@ Die Gemeinden sorgen dafür, dass in der ambulanten Krankenpflege und in der Kra
 2
 
 Die Leistungserbringer beteiligen sich an der Ausbildung von Betreuungs- und Pflegepersonal. *
+3
+
+Die Förderung der Ausbildung zum Pflegefachmann und zur Pflegefachfrau an höheren Fachschulen (HF) und an Fachhochschulen (FH) richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege
+vom 18. März 20243. *
 
 § 5b *
 
-Verbände
-Der Spitex Kantonalverband Luzern (SKL) und Curaviva Luzern werden ermächtigt,
-zur Förderung der Ausbildung von Betreuungs- und Pflegepersonal bei Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheimen einen Ausbildungsbeitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die solches Personal ausbilden. *
+Expertengruppe *
+Die Dienststelle Soziales und Gesellschaft setzt eine Expertengruppe ein, welche die
+Umsetzung der Ausbildungsverpflichtung in der Langzeitpflege begleitet und die Evaluation unterstützt. Dieser gehören je eine Vertretung des Spitex Kantonalverband Luzern (SKL), der Association Spitex privée Suisse, von Curaviva Luzern und von Senesuisse an. *
 1
 
 § 5c *
 
-Aufsicht
-Der Regierungsrat ernennt für die Aufsicht und die Kontrolle über die Beitragserhebung und -verteilung der Verbände sowie für die Evaluation der Förderung der Ausbildung eine Kommission. Dieser gehören je eine Vertretung des SKL, der Association
-Spitex privée Suisse, von Curaviva Luzern, von Senesuisse, des Verbandes Luzerner
-Gemeinden und des Gesundheits- und Sozialdepartementes an. Die Gemeindevertretung
-führt den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst. *
+…
+
+§ 5d *
+
+Geltungsbereich
+Die Dienststelle Soziales und Gesellschaft erhebt bei Spitex-Organisationen, Tagesund Nachtstrukturen und Pflegeheimen zur Förderung der Ausbildung von Betreuungsund Pflegepersonal im Sinn von Absatz 2 einen Ausbildungsbeitrag und verteilt diesen
+an diejenigen Leistungserbringer, die solches Personal ausbilden. Zur Ausbildung beziehungsweise zur Leistung eines Ausbildungsbeitrages verpflichtet sind folgende Leistungserbringer: *
+a. * …
+b. * …
+c. * Pflegeheime mit Standort im Kanton Luzern auf der kantonalen Pflegeheimliste
+gemäss Artikel 39 Absatz 1e und 3 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)4,
+d. * Spitex-Organisationen, die im Kanton Luzern zur Leistungserbringung zulasten
+der obligatorischen Krankenpflegeversicherung zugelassen sind.
 1
 
-1bis
-
-Die Kommission kann für die Kontrolle der Beitragserhebung und -verteilung Dritte
-beiziehen. Die beitragserhebenden und -verteilenden Verbände haben diesen Einsicht in
-die Unterlagen zu gewähren und Auskunft zu erteilen. *
-2
-
-Die Verbände erstellen jährlich einen Bericht zuhanden der Kommission. Dieser gibt
-insbesondere Aufschluss über die eingezogenen und die ausbezahlten Ausbildungsbeiträge.
-2bis
 3
+4
 
-…*
-
-Die Verbände, die Gemeinden und der Kanton tragen die Kosten ihrer Vertretung
-selbst.
+SRL Nr. 810
+SR 832.10
 
 8
 
 Nr. 867a
 
-§ 5d *
-
-Geltungsbereich
-Zur Leistung eines Ausbildungsbeitrages an den sachlich zuständigen Verband verpflichtet sind Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheime, die
-im Kanton Luzern Leistungen gemäss Artikel 25a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)3 erbringen. *
-a. * …
-b. * …
 1bis
-Leistungserbringer, die sich mittels Verbandsbeitrag, welcher der finanziellen Unterstützung der Ausbildung von Betreuungs- und Pflegepersonal in den Betrieben dient, an
-der Ausbildung beteiligen oder einer Ausbildungsverpflichtung nach den Bestimmungen
-des Spitalgesetzes vom 11. September 20064 unterstehen, sind von der Beitragsverpflichtung befreit. *
-1
 
+Leistungserbringer sind von der Beitragspflicht befreit, wenn sie *
+a. * sich mittels Verbandsbeitrag, welcher der finanziellen Unterstützung der Ausbildung von Betreuungs- und Pflegepersonal in den Betrieben dient, an der Ausbildung beteiligen,
+b. * einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom
+11. September 20065 unterstehen,
+c. * einer Ausbildungsverpflichtung in einem anderen Kanton unterstehen, in der je
+nach Berechnungsmodell die im Kanton Luzern erbrachten Pflegeleistungen oder
+das im Kanton Luzern beschäftigte ausgebildete Pflege- und Betreuungspersonal
+bereits berücksichtigt werden.
+Die Leistungserbringer haben den entsprechenden Nachweis jährlich zu erbringen.
 1ter
 
-Die Ausbildungsverpflichtung für neue Leistungserbringer entsteht bei Betriebseröffnung in der ersten Jahreshälfte ab dem auf die Neueröffnung folgenden Kalenderjahr,
-bei Betriebseröffnung in der zweiten Jahreshälfte ab dem übernächsten Kalenderjahr. *
+Die Ausbildungsverpflichtung für neue Leistungserbringer entsteht ab dem der
+Betriebseröffnung folgenden Kalenderjahr. *
 1quater
 
-Die Dienststelle Soziales und Gesellschaft meldet dem zur Beitragserhebung ermächtigten Verband jeweils zu Jahresbeginn die Pflegeheime sowie die Tages- und
-Nachtstrukturen, denen sie im Vorjahr erstmals eine Bewilligung nach § 1a erteilt hat.
-Die Gemeinden melden dem zur Beitragserhebung ermächtigten Verband die SpitexOrganisationen, denen sie im Vorjahr erstmals eine Bewilligung nach § 39 des Gesundheitsgesetzes vom 13. September 2005 (GesG)5 erteilt haben, und die Spitex-Organisationen, für deren Pflegeleistungen sie im Vorjahr Restfinanzierungsbeiträge nach Artikel
-25a Absatz 5 KVG6 geleistet haben. *
+Die Gemeinden melden der Dienststelle Soziales und Gesellschaft auf Anfrage die
+Spitex-Organisationen, denen sie im Vorjahr erstmals eine Bewilligung nach § 39 des
+Gesundheitsgesetzes vom 13. September 2005 (GesG)6 erteilt haben, und die SpitexOrganisationen, für deren Pflegeleistungen sie im Vorjahr Restfinanzierungsbeiträge
+nach Artikel 25a Absatz 5 KVG7 geleistet haben. *
 2
 
-Als Betreuungs- und Pflegepersonal gelten die Angehörigen folgender Berufe: *
+Als Betreuungs- und Pflegepersonal gemäss dieser Verordnung gelten die Angehörigen
+folgender Berufe: *
 a. * Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe)
 1.
 Assistent oder Assistentin Gesundheit und Soziales EBA
@@ -394,43 +394,37 @@ Fachmann oder Fachfrau Gesundheit (FaGe) EFZ
 3. * Fachmann oder Fachfrau Betreuung (FaBe) EFZ
 c.
 Ausbildungsniveau Tertiärstufe
-1.
-dipl. Pflegefachmann oder dipl. Pflegefachfrau HF
-2.
-dipl. Pflegefachmann oder dipl. Pflegefachfrau FH
+1. * …
+2. * …
 3. * Fachmann oder Fachfrau Langzeitpflege und -betreuung FA
 
-3
-4
+§ 5e *
+
+Bemessung der zu erbringenden Ausbildungsleistung
+Die Dienststelle Soziales und Gesellschaft bestimmt jährlich für jeden Leistungserbringer die für das laufende Jahr zu erbringende Ausbildungsleistung. Diese entspricht dem
+Total der Soll-Werte der Ausbildungen in Pflege, abzüglich der für das entsprechende
+Jahr in einen Berufsbildungsfonds nach Artikel 60 des Bundesgesetzes über die Berufsbildung (BBG) vom 13. Dezember 20028 einbezahlten Grundgebühr und Fachkräftebeiträge. *
+1
+
 5
 6
+7
+8
 
-SR 832.10
 SRL Nr. 800a
 SRL Nr. 800
 SR 832.10
+SR 412.10
 
 Nr. 867a
 
 9
 
-§ 5e *
-
-Bemessung der zu erbringenden Ausbildungsleistung
-Der sachlich zuständige Verband bestimmt für jeden Leistungserbringer jährlich die zu
-erbringende Ausbildungsleistung für das laufende Jahr. Diese entspricht dem Total der
-Soll-Werte für die Betreuungs- und Pflegeberufe der drei Ausbildungsniveaus, abzüglich der für das entsprechende Jahr in einen Berufsbildungsfonds nach Artikel 60 des
-Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (BBG)7 einbezahlten
-Grundgebühr und Fachkräftebeiträge. *
-1
-
 2
 
 Der Soll-Wert eines Ausbildungsniveaus ist das Produkt der vom Leistungserbringer
 im vergangenen Jahr im Kanton Luzern erbrachten Pflegestunden im Sinn der KLV, des
-Bedarfsfaktors dieses Ausbildungsniveaus für die ambulante Krankenpflege oder die
-Krankenpflege im Pflegeheim sowie der für dieses Ausbildungsniveau anrechenbaren
-Kosten gemäss Anhang 2.
+Bedarfsfaktors der Ausbildungsniveaus für die ambulante Krankenpflege oder die Krankenpflege im Pflegeheim sowie der für die jeweiligen Ausbildungsniveaus anrechenbaren Kosten gemäss Anhang 2. *
 3
 
 Der Bedarfsfaktor eines Ausbildungsniveaus entspricht dem Verhältnis zwischen dem
@@ -439,8 +433,9 @@ oder der Krankenpflege im Pflegeheim gemäss Anhang 3 und den im Vorjahr im Kant
 Luzern in der ambulanten Krankenpflege oder der Krankenpflege im Pflegeheim gesamthaft geleisteten Pflegestunden im Sinn der KLV.
 4
 
-Die Leistungserbringer sind verpflichtet, dem sachlich zuständigen Verband die für die
-Bemessung der zu erbringenden Ausbildungsleistung erforderlichen Daten zur Verfügung zu stellen.
+Die Leistungserbringer sind verpflichtet, der Dienststelle Soziales und Gesellschaft die
+für die Bemessung der zu erbringenden Ausbildungsleistung erforderlichen Daten zur
+Verfügung zu stellen. *
 
 § 5f *
 
@@ -452,7 +447,11 @@ sie Personal ausbilden, um die Ausbildungsleistung zu erbringen. *
 2
 
 Sie können die Ausbildungsleistung im eigenen Betrieb erbringen oder Ausbildungsverbünde mit Leistungserbringern im Sinn von § 5d Absatz 1 bilden. Mit Bewilligung
-des zuständigen Verbandes nach § 5b kann die Ausbildungsleistung auch in einem Ausbildungsverbund mit einem Spital mit Standort im Kanton Luzern erbracht werden. *
+der Dienststelle Soziales und Gesellschaft kann bei spezialisierten Angeboten die Ausbildungsleistung auch in einem Ausbildungsverbund mit einem Spital mit Standort im
+Kanton Luzern erbracht werden. *
+2bis
+
+Ausbildungsverbünde bestimmen die Aufteilung der insgesamt zu erfüllenden Ausbildungsleistung auf die beteiligten Betriebe selber. *
 3
 
 …*
@@ -464,16 +463,13 @@ des zuständigen Verbandes nach § 5b kann die Ausbildungsleistung auch in einem
 § 5g *
 
 Ermittlung der erbrachten Ausbildungsleistung
-Die von einem Leistungserbringer erbrachte Ausbildungsleistung entspricht der Summe der Ist-Werte der drei Ausbildungsniveaus.
+Die von einem Leistungserbringer erbrachte Ausbildungsleistung entspricht der Summe der Ist-Werte der von der Ausbildungsverpflichtung erfassten Ausbildungsniveaus. *
 1
 
 2
 
 Der Ist-Wert eines Ausbildungsniveaus ist das Produkt der Zahl der in einem Ausbildungsniveau Auszubildenden und der für dieses Ausbildungsniveau anrechenbaren
 Kosten gemäss Anhang 2. *
-7
-
-SR 412.10
 
 10
 
@@ -483,60 +479,53 @@ Nr. 867a
 
 Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle
 Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem
-Beruf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per
-31. Dezember des Vorjahres. Sofern sich der Leistungserbringer massgeblich an der
-Ausbildung beteiligt, können ebenfalls angerechnet werden: *
+Beruf nach § 5d Absatz 2 oder als Pflegefachmann und Pflegefachfrau HF oder FH
+führt. Sofern sich der Leistungserbringer massgeblich an der Ausbildung beteiligt, können ebenfalls angerechnet werden: *
 a. * Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege
 und -betreuung FA vorbereiten, für das Ausbildungsniveau Tertiärstufe mit maximal eineinhalb Jahren,
 b. * Personen in der ergänzenden Bildung zum Fachmann oder zur Fachfrau Gesundheit beziehungsweise Betreuung EFZ (Validations- und Qualifikationsverfahren)
 mit maximal zwei Jahren.
 4
-Bei Ausbildungsverbünden können die Leistungserbringer den Auszubildenden oder
-die Auszubildende anteilmässig im Umfang der im jeweiligen Betrieb absolvierten Ausbildungsdauer anrechnen. Praktikantinnen und Praktikanten, die sich in Ausbildung zum
-dipl. Pflegefachmann HF oder zur dipl. Pflegefachfrau HF befinden, sind nur für den
-Hauptausbildungsbetrieb anrechenbar. Solche, die sich in Ausbildung zum Fachmann
-oder zur Fachfrau Gesundheit EFZ oder Betreuung EFZ befinden und deren Praktikum
-sechs Monate oder weniger dauert, dürfen von dem Leistungserbringer angerechnet werden, mit welchem der Lehrvertrag besteht. *
+…*
 
 § 5h *
 
 Ausbildungsbeitrag
-Leistungserbringer, bei denen die Gegenüberstellung der zu erbringenden mit der erbrachten Ausbildungsleistung einen negativen Saldo ergibt, haben dem sachlich zuständigen Verband einen Ausbildungsbeitrag in der Höhe des Negativsaldos zu entrichten.
+Leistungserbringer, bei denen die Gegenüberstellung der zu erbringenden mit der erbrachten Ausbildungsleistung einen negativen Saldo ergibt, haben der Dienststelle
+Soziales und Gesellschaft einen Ausbildungsbeitrag in der Höhe des Negativsaldos zu
+entrichten. *
 1
 
 2
 
-Bei einem positiven Saldo erhalten die Leistungserbringer vom sachlich zuständigen
-Verband einen Ausbildungsbeitrag in der Höhe des Positivsaldos. Reichen die gesamthaft eingezogenen Ausbildungsbeiträge zur vollständigen Deckung aller Positivsaldi
-nicht aus, werden die verfügbaren Mittel anteilmässig im Verhältnis des Grades der
-Übererfüllung an die Leistungserbringer verteilt.
+Bei einem positiven Saldo erhalten die Leistungserbringer von der Dienststelle Soziales und Gesellschaft einen Ausbildungsbeitrag in der Höhe des Positivsaldos. Reichen
+die gesamthaft eingezogenen Ausbildungsbeiträge zur vollständigen Deckung aller Positivsaldi nicht aus, werden die verfügbaren Mittel anteilmässig im Verhältnis des Grades
+der Übererfüllung an die Leistungserbringer verteilt. *
 3
 
-Ein nach Auszahlung aller Ausbildungsbeiträge verbleibender Restbetrag wird von den
-Verbänden gemeinsam an diejenigen Leistungserbringer verteilt, welche ihre Ausbildungsleistung im Ausbildungsniveau Tertiärstufe übererfüllt haben. Der Restbetrag wird
-anteilmässig im Verhältnis des Grades der Übererfüllung verteilt. Der maximal pro Auszubildenden und Auszubildende auszahlbare Beitrag entspricht den für die Krankenpflege im Pflegeheim anrechenbaren Kosten. Vorbehalten bleiben Rückstellungen der Verbände zur Finanzierung einer Evaluation der Förderung der Ausbildung.
+Nicht verteilte Beiträge sind auf das folgende Jahr zu übertragen. *
+
+4
+
+Die Dienststelle Soziales und Gesellschaft kann einem Leistungserbringer die geschuldete Ausgleichszahlung nach Absatz 1 in begründeten Fällen ganz oder teilweise erlassen. *
 
 § 5i *
+§ 5j *
 
-Kosten
-Die Kosten des sachlich zuständigen Verbandes für die Administration der Beitragserhebung und -auszahlung sind von den Leistungserbringern im Verhältnis der von ihnen
-zu erbringenden Ausbildungsleistung zu tragen.
+…
+
+Rechtsmittel
+Entscheide der Dienststelle Soziales und Gesellschaft über den Ausbildungsbeitrag
+können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. *
 1
+
+2
+
+…*
 
 Nr. 867a
 
 11
-
-§ 5j *
-
-Rechtsmittel
-Entscheide der Verbände über den Ausbildungsbeitrag können mit Verwaltungsbeschwerde bei der Kommission angefochten werden.
-1
-
-2
-
-Gegen Entscheide der Kommission ist die Verwaltungsgerichtsbeschwerde an das
-Kantonsgericht zulässig.
 
 2b Sicherstellung der Aufenthaltstaxen *
 § 5k *
@@ -582,15 +571,15 @@ Der Wert des Gutscheins für Leistungen Dritter zur Entlastung der betreuenden A
 Die Anmeldung für Leistungen für die unentgeltliche Betreuung durch Angehörige ist
 jährlich beim Sozialversicherungszentrum nach dessen Vorgaben einzureichen.
 
-12
-
-Nr. 867a
-
 3 Schlussbestimmungen
 § 6
 1
 
 Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
+
+12
+
+Nr. 867a
 
 § 7*
 
@@ -611,7 +600,7 @@ Prozent des Soll-Wertes massgebend.
 § 8*
 
 Übergangsbestimmung der Änderung vom 20. Dezember 2022
-Die Führung der Kostenrechnung durch die Leistungserbringer der ambulanten Krankenpflege gemäss § 3a Absatz 2a und die Erfassung des Pflegebedarfs durch die Leistungserbringer der Krankenpflege im Pflegheim und in Tages- und Nachtstrukturen gemäss § 4a Absatz 1 haben spätestens ab 1. Januar 2024 zu erfolgen. Solange die Umstellung nicht vollzogen ist, gelten diesbezüglich die Vorgaben gemäss dem bisherigen
+Die Führung der Kostenrechnung durch die Leistungserbringer der ambulanten Krankenpflege gemäss § 3a Absatz 2a und die Erfassung des Pflegebedarfs durch die Leistungserbringer der Krankenpflege im Pflegeheim und in Tages- und Nachtstrukturen gemäss § 4a Absatz 1 haben spätestens ab 1. Januar 2024 zu erfolgen. Solange die Umstellung nicht vollzogen ist, gelten diesbezüglich die Vorgaben gemäss dem bisherigen
 Recht.
 1
 
@@ -622,15 +611,33 @@ Für die Tertiärstufe ist im Erhebungsjahr 2025 ein Erfüllungsgrad von 75 Proz
 Soll-Wertes massgebend.
 1
 
+§ 10 *
+
+Übergangsbestimmung der Änderung vom 4. Juni 2024
+Die Beitragserhebung und -verteilung für das Erhebungsjahr 2024 sowie die Berichterstattung zuhanden der Kommission zur Förderung der Ausbildung in der Langzeitpflege
+erfolgen nach bisherigem Recht durch den Spitex Kantonalverband Luzern (SKL) und
+Curaviva Luzern. Für die Anfechtung ihrer Entscheide gilt das bisherige Recht.
+1
+
+2
+
+Die Kommission zur Förderung der Ausbildung in der Langzeitpflege erfüllt ihre Aufgaben nach bisherigem Recht bis zum Abschluss des Erhebungsjahres 2024. Die Auflösung der Kommission erfolgt mit der Genehmigung ihres Abschlussberichtes durch das
+Gesundheits- und Sozialdepartement.
+3
+
+In Abweichung von § 5e Absatz 4 sind die für die Bemessung der zu erbringenden
+Ausbildungsleistung erforderlichen Daten für das Erhebungsjahr 2025 der Dienststelle
+Soziales und Gesellschaft vom SKL und Curaviva Luzern zur Verfügung zu stellen.
+
+Nr. 867a
+
+13
+
 A1 … *
 § A1-1 *
 1
 
 …*
-
-Nr. 867a
-
-13
 
 A2 Anhang 2: Anrechenbare Kosten
 (§§ 5e Abs. 2 und 5g Abs. 2) *
@@ -663,6 +670,10 @@ Fr. 3000
 c. * Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe): Assistent/Assistentin
 Gesundheit und Soziales EBA: ambulante Krankenpflege Fr. 2500 / Krankenpflege im Pflegeheim Fr. 2000
 
+14
+
+Nr. 867a
+
 A3 Anhang 3: Kantonaler Bedarf an Abschlüssen
 (§ 5e Abs. 3) *
 § A3-1 *
@@ -680,25 +691,7 @@ zum Abschluss
 kantonaler Bedarf
 
 Tertiärstufe *
-
 49.0 *
-
-2.8 *
-
-137.2 *
-
-14
-Ausbildungsniveau
-
-Nr. 867a
-jährlicher Bedarf
-Abschlüsse
-
-Ausbildungsjahre bis
-zum Abschluss
-
-kantonaler Bedarf
-
 Sekundarstufe II
 59.0 *
 EFZ *
@@ -708,8 +701,10 @@ EBA (Assistenzstufe) *
 2
 Krankenpflege im Pflegeheim
 
+2.8 *
 2.9 *
 
+137.2 *
 171.1 *
 
 2.0 *
@@ -805,12 +800,12 @@ Titel 2a
 § 5a
 § 5a Abs. 1
 § 5a Abs. 2
+§ 5a Abs. 3
+§ 5b
 § 5b
 § 5b Abs. 1
+§ 5b Abs. 1
 § 5c
-§ 5c Abs. 1
-§ 5c Abs. 1
-§ 5c Abs. 1
 
 Beschlussdatum
 30.11.2010
@@ -867,12 +862,12 @@ Beschlussdatum
 03.12.2013
 17.01.2017
 17.01.2017
+04.06.2024
 03.12.2013
+04.06.2024
 17.01.2017
+04.06.2024
 03.12.2013
-13.05.2014
-17.01.2017
-27.11.2020
 
 Inkrafttreten
 01.01.2011
@@ -929,12 +924,12 @@ Inkrafttreten
 01.01.2014
 01.02.2017
 01.02.2017
+01.07.2024
 01.01.2014
+01.07.2024
 01.02.2017
+01.07.2024
 01.01.2014
-01.06.2014
-01.02.2017
-01.01.2021
 
 Änderung
 Erstfassung
@@ -992,11 +987,11 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+Titel geändert
+geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 
 Fundstelle G
 G 2010 308
@@ -1053,48 +1048,71 @@ G 2013 630
 G 2013 630
 G 2017-009
 G 2017-009
+G 2024-027
 G 2013 630
+G 2024-027
 G 2017-009
+G 2024-027
 G 2013 630
-G 2014 251
-G 2017-009
-G 2020-094
 
 16
 Element
+§ 5c
+§ 5c Abs. 1
+§ 5c Abs. 1
+§ 5c Abs. 1
 § 5c Abs. 1bis
 § 5c Abs. 2bis
 § 5c Abs. 2bis
 § 5d
 § 5d Abs. 1
 § 5d Abs. 1
+§ 5d Abs. 1
 § 5d Abs. 1, a.
 § 5d Abs. 1, b.
 § 5d Abs. 1, b.
+§ 5d Abs. 1, c.
+§ 5d Abs. 1, d.
 § 5d Abs. 1bis
+§ 5d Abs. 1bis
+§ 5d Abs. 1bis, a.
+§ 5d Abs. 1bis, b.
+§ 5d Abs. 1bis, c.
+§ 5d Abs. 1ter
 § 5d Abs. 1ter
 § 5d Abs. 1quater
+§ 5d Abs. 1quater
+§ 5d Abs. 2
 § 5d Abs. 2
 § 5d Abs. 2, a.
 § 5d Abs. 2, b.
 § 5d Abs. 2, b., 2.
 § 5d Abs. 2, b., 2.
 § 5d Abs. 2, b., 3.
+§ 5d Abs. 2, c., 1.
+§ 5d Abs. 2, c., 2.
 § 5d Abs. 2, c., 3.
 § 5e
 § 5e Abs. 1
 § 5e Abs. 1
+§ 5e Abs. 1
+§ 5e Abs. 2
+§ 5e Abs. 4
 § 5f
 § 5f
 § 5f
 § 5f Abs. 1
 § 5f Abs. 2
+§ 5f Abs. 2
+§ 5f Abs. 2bis
 § 5f Abs. 3
 § 5f Abs. 3
 § 5f Abs. 4
 § 5f Abs. 4
 § 5g
+§ 5g Abs. 1
 § 5g Abs. 2
+§ 5g Abs. 3
 § 5g Abs. 3
 § 5g Abs. 3
 § 5g Abs. 3, a.
@@ -1103,9 +1121,289 @@ Element
 § 5g Abs. 3, b.
 § 5g Abs. 3, b.
 § 5g Abs. 4
+§ 5g Abs. 4
+
+Nr. 867a
+Beschlussdatum
+04.06.2024
+13.05.2014
+17.01.2017
+27.11.2020
+27.11.2020
+27.11.2020
+12.12.2023
+03.12.2013
+17.01.2017
+27.11.2020
+04.06.2024
+27.11.2020
+17.01.2017
+27.11.2020
+04.06.2024
+04.06.2024
+27.11.2020
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+27.11.2020
+04.06.2024
+27.11.2020
+04.06.2024
+17.01.2017
+04.06.2024
+27.11.2020
+27.11.2020
+17.01.2017
+27.11.2020
+17.01.2017
+04.06.2024
+04.06.2024
+27.11.2020
+03.12.2013
+17.01.2017
+27.11.2020
+04.06.2024
+04.06.2024
+04.06.2024
+03.12.2013
+27.11.2020
+12.12.2023
+17.01.2017
+13.05.2014
+04.06.2024
+04.06.2024
+27.11.2020
+12.12.2023
+27.11.2020
+12.12.2023
+03.12.2013
+04.06.2024
+27.11.2020
+17.01.2017
+20.12.2022
+04.06.2024
+17.01.2017
+27.11.2020
+20.12.2022
+13.05.2014
+20.12.2022
+20.12.2022
+04.06.2024
+
+Inkrafttreten
+01.07.2024
+01.06.2014
+01.02.2017
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2024
+01.01.2014
+01.02.2017
+01.01.2021
+01.07.2024
+01.01.2021
+01.02.2017
+01.01.2021
+01.07.2024
+01.07.2024
+01.01.2021
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.01.2021
+01.07.2024
+01.01.2021
+01.07.2024
+01.02.2017
+01.07.2024
+01.01.2021
+01.01.2021
+01.02.2017
+01.01.2021
+01.02.2017
+01.07.2024
+01.07.2024
+01.01.2021
+01.01.2014
+01.02.2017
+01.01.2021
+01.07.2024
+01.07.2024
+01.07.2024
+01.01.2014
+01.01.2021
+01.01.2024
+01.02.2017
+01.06.2014
+01.07.2024
+01.07.2024
+01.01.2021
+01.01.2024
+01.01.2021
+01.01.2024
+01.01.2014
+01.07.2024
+01.01.2021
+01.02.2017
+01.01.2023
+01.07.2024
+01.02.2017
+01.01.2021
+01.01.2023
+01.06.2014
+01.01.2023
+01.01.2023
+01.07.2024
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+
+Fundstelle G
+G 2024-027
+G 2014 251
+G 2017-009
+G 2020-094
+G 2020-094
+G 2020-094
+G 2023-100
+G 2013 630
+G 2017-009
+G 2020-094
+G 2024-027
+G 2020-094
+G 2017-009
+G 2020-094
+G 2024-027
+G 2024-027
+G 2020-094
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2020-094
+G 2024-027
+G 2020-094
+G 2024-027
+G 2017-009
+G 2024-027
+G 2020-094
+G 2020-094
+G 2017-009
+G 2020-094
+G 2017-009
+G 2024-027
+G 2024-027
+G 2020-094
+G 2013 630
+G 2017-009
+G 2020-094
+G 2024-027
+G 2024-027
+G 2024-027
+G 2013 630
+G 2020-094
+G 2023-100
+G 2017-009
+G 2014 251
+G 2024-027
+G 2024-027
+G 2020-094
+G 2023-100
+G 2020-094
+G 2023-100
+G 2013 630
+G 2024-027
+G 2020-094
+G 2017-009
+G 2022-085
+G 2024-027
+G 2017-009
+G 2020-094
+G 2022-085
+G 2014 251
+G 2022-085
+G 2022-085
+G 2024-027
+
+Nr. 867a
+Element
 § 5h
+§ 5h Abs. 1
+§ 5h Abs. 2
+§ 5h Abs. 3
+§ 5h Abs. 4
+§ 5i
 § 5i
 § 5j
+§ 5j Abs. 1
+§ 5j Abs. 2
 Titel 2b
 § 5k
 § 5k Abs. 1
@@ -1115,6 +1413,7 @@ Titel 2c
 §7
 §8
 §9
+§ 10
 Titel A1
 Titel A1
 Titel A1
@@ -1127,278 +1426,6 @@ Titel A2
 § A2-1 Abs. 1, b.
 § A2-1 Abs. 1, c.
 § A2-1 Abs. 1, c.
-
-Nr. 867a
-Beschlussdatum
-27.11.2020
-27.11.2020
-12.12.2023
-03.12.2013
-17.01.2017
-27.11.2020
-27.11.2020
-17.01.2017
-27.11.2020
-27.11.2020
-27.11.2020
-27.11.2020
-17.01.2017
-27.11.2020
-27.11.2020
-17.01.2017
-27.11.2020
-17.01.2017
-27.11.2020
-03.12.2013
-17.01.2017
-27.11.2020
-03.12.2013
-27.11.2020
-12.12.2023
-17.01.2017
-13.05.2014
-27.11.2020
-12.12.2023
-27.11.2020
-12.12.2023
-03.12.2013
-27.11.2020
-17.01.2017
-20.12.2022
-17.01.2017
-27.11.2020
-20.12.2022
-13.05.2014
-20.12.2022
-20.12.2022
-03.12.2013
-03.12.2013
-03.12.2013
-10.01.2023
-10.01.2023
-17.10.2023
-17.10.2023
-17.10.2023
-17.10.2023
-27.11.2020
-20.12.2022
-12.12.2023
-01.02.2011
-17.01.2017
-20.12.2022
-01.02.2011
-20.12.2022
-03.12.2013
-03.12.2013
-12.12.2023
-27.11.2020
-12.12.2023
-27.11.2020
-12.12.2023
-
-Inkrafttreten
-01.01.2021
-01.01.2021
-01.01.2024
-01.01.2014
-01.02.2017
-01.01.2021
-01.01.2021
-01.02.2017
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.02.2017
-01.01.2021
-01.01.2021
-01.02.2017
-01.01.2021
-01.02.2017
-01.01.2021
-01.01.2014
-01.02.2017
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2024
-01.02.2017
-01.06.2014
-01.01.2021
-01.01.2024
-01.01.2021
-01.01.2024
-01.01.2014
-01.01.2021
-01.02.2017
-01.01.2023
-01.02.2017
-01.01.2021
-01.01.2023
-01.06.2014
-01.01.2023
-01.01.2023
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2023
-01.01.2023
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2021
-01.01.2023
-01.01.2024
-01.01.2011
-01.02.2017
-01.01.2023
-01.01.2011
-01.01.2023
-01.01.2014
-01.01.2014
-01.01.2024
-01.01.2021
-01.01.2024
-01.01.2021
-01.01.2024
-
-Änderung
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Fundstelle G
-G 2020-094
-G 2020-094
-G 2023-100
-G 2013 630
-G 2017-009
-G 2020-094
-G 2020-094
-G 2017-009
-G 2020-094
-G 2020-094
-G 2020-094
-G 2020-094
-G 2017-009
-G 2020-094
-G 2020-094
-G 2017-009
-G 2020-094
-G 2017-009
-G 2020-094
-G 2013 630
-G 2017-009
-G 2020-094
-G 2013 630
-G 2020-094
-G 2023-100
-G 2017-009
-G 2014 251
-G 2020-094
-G 2023-100
-G 2020-094
-G 2023-100
-G 2013 630
-G 2020-094
-G 2017-009
-G 2022-085
-G 2017-009
-G 2020-094
-G 2022-085
-G 2014 251
-G 2022-085
-G 2022-085
-G 2013 630
-G 2013 630
-G 2013 630
-G 2023-009
-G 2023-009
-G 2023-086
-G 2023-086
-G 2023-086
-G 2023-086
-G 2020-094
-G 2022-085
-G 2023-100
-G 2011 76
-G 2017-009
-G 2022-085
-G 2011 76
-G 2022-085
-G 2013 630
-G 2013 630
-G 2023-100
-G 2020-094
-G 2023-100
-G 2020-094
-G 2023-100
-
-Nr. 867a
-Element
 § A2-1 Abs. 2, a., 1.
 § A2-1 Abs. 2, a., 2.
 § A2-1 Abs. 2, a., 3.
@@ -1429,6 +1456,254 @@ Bedarf Abschlüsse"
 "Tertiärstufe" / "kantonaler Bedarf"
 § A3-1 Abs. 1, Tabelle,
 "Sekundarstufe II EFZ"
+
+17
+Beschlussdatum
+03.12.2013
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+03.12.2013
+04.06.2024
+03.12.2013
+04.06.2024
+04.06.2024
+10.01.2023
+10.01.2023
+17.10.2023
+17.10.2023
+17.10.2023
+17.10.2023
+27.11.2020
+20.12.2022
+12.12.2023
+04.06.2024
+01.02.2011
+17.01.2017
+20.12.2022
+01.02.2011
+20.12.2022
+03.12.2013
+03.12.2013
+12.12.2023
+27.11.2020
+12.12.2023
+27.11.2020
+12.12.2023
+12.12.2023
+12.12.2023
+27.11.2020
+12.12.2023
+27.11.2020
+12.12.2023
+17.01.2017
+27.11.2020
+17.01.2017
+12.12.2023
+27.11.2020
+12.12.2023
+03.12.2013
+03.12.2013
+27.11.2020
+
+Inkrafttreten
+01.01.2014
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.01.2014
+01.07.2024
+01.01.2014
+01.07.2024
+01.07.2024
+01.01.2023
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2021
+01.01.2023
+01.01.2024
+01.07.2024
+01.01.2011
+01.02.2017
+01.01.2023
+01.01.2011
+01.01.2023
+01.01.2014
+01.01.2014
+01.01.2024
+01.01.2021
+01.01.2024
+01.01.2021
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2021
+01.01.2024
+01.01.2021
+01.01.2024
+01.02.2017
+01.01.2021
+01.02.2017
+01.01.2024
+01.01.2021
+01.01.2024
+01.01.2014
+01.01.2014
+01.01.2021
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+umbenannt
+
+Fundstelle G
+G 2013 630
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2013 630
+G 2024-027
+G 2013 630
+G 2024-027
+G 2024-027
+G 2023-009
+G 2023-009
+G 2023-086
+G 2023-086
+G 2023-086
+G 2023-086
+G 2020-094
+G 2022-085
+G 2023-100
+G 2024-027
+G 2011 76
+G 2017-009
+G 2022-085
+G 2011 76
+G 2022-085
+G 2013 630
+G 2013 630
+G 2023-100
+G 2020-094
+G 2023-100
+G 2020-094
+G 2023-100
+G 2023-100
+G 2023-100
+G 2020-094
+G 2023-100
+G 2020-094
+G 2023-100
+G 2017-009
+G 2020-094
+G 2017-009
+G 2023-100
+G 2020-094
+G 2023-100
+G 2013 630
+G 2013 630
+G 2020-094
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+umbenannt
+
+G 2020-094
+
+18
+Element
 § A3-1 Abs. 1, Tabelle,
 "Sekundarstufe II EFZ" /
 "jährlicher Bedarf
@@ -1459,198 +1734,6 @@ zum Abschluss"
 § A3-1 Abs. 1, Tabelle,
 "Sekundarstufe II EBA
 (Assistenzstufe)" / "Ausbildungsjahre bis zum Abschluss"
-
-17
-Beschlussdatum
-12.12.2023
-12.12.2023
-27.11.2020
-12.12.2023
-27.11.2020
-12.12.2023
-17.01.2017
-27.11.2020
-17.01.2017
-12.12.2023
-27.11.2020
-12.12.2023
-03.12.2013
-03.12.2013
-27.11.2020
-
-Inkrafttreten
-01.01.2024
-01.01.2024
-01.01.2021
-01.01.2024
-01.01.2021
-01.01.2024
-01.02.2017
-01.01.2021
-01.02.2017
-01.01.2024
-01.01.2021
-01.01.2024
-01.01.2014
-01.01.2014
-01.01.2021
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-umbenannt
-
-Fundstelle G
-G 2023-100
-G 2023-100
-G 2020-094
-G 2023-100
-G 2020-094
-G 2023-100
-G 2017-009
-G 2020-094
-G 2017-009
-G 2023-100
-G 2020-094
-G 2023-100
-G 2013 630
-G 2013 630
-G 2020-094
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-umbenannt
-
-G 2020-094
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-umbenannt
-
-G 2020-094
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-18
-Element
 § A3-1 Abs. 1, Tabelle,
 "Sekundarstufe II EBA
 (Assistenzstufe)" / "kantonaler Bedarf"
@@ -1681,6 +1764,174 @@ Abschlüsse"
 "Sekundarstufe II EFZ" /
 "jährlicher Bedarf
 Abschlüsse"
+
+Nr. 867a
+Beschlussdatum
+27.11.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+Fundstelle G
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+umbenannt
+
+G 2020-094
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+umbenannt
+
+G 2020-094
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+umbenannt
+
+G 2020-094
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+Nr. 867a
+Element
 § A3-1 Abs. 2, Tabelle,
 "Sekundarstufe II EFZ" /
 "Ausbildungsjahre bis
@@ -1710,57 +1961,17 @@ zum Abschluss"
 "Sekundarstufe II EBA
 (Assistenzstufe)" / "kantonaler Bedarf"
 
-Nr. 867a
+19
 Beschlussdatum
-27.11.2020
+12.12.2023
 
 Inkrafttreten
-01.01.2021
+01.01.2024
 
 Änderung
 geändert
 
 Fundstelle G
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-umbenannt
-
-G 2020-094
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
 G 2023-100
 
 27.11.2020
@@ -1827,57 +2038,9 @@ geändert
 
 G 2023-100
 
-27.11.2020
-
-01.01.2021
-
-umbenannt
-
-G 2020-094
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
+20
 
 Nr. 867a
-
-19
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2190,9 +2353,9 @@ G 2017-009
 G 2017-009
 G 2017-009
 
-20
-
 Nr. 867a
+
+21
 
 Beschlussdatum
 17.01.2017
@@ -2492,9 +2655,9 @@ geändert
 
 G 2020-094
 
-Nr. 867a
+22
 
-21
+Nr. 867a
 
 Beschlussdatum
 27.11.2020
@@ -2798,9 +2961,9 @@ G 2023-100
 G 2023-100
 G 2023-100
 
-22
-
 Nr. 867a
+
+23
 
 Beschlussdatum
 12.12.2023
@@ -2878,6 +3041,10 @@ Inkrafttreten
 
 01.01.2024
 
+04.06.2024
+
+01.07.2024
+
 Element
 § A2-1 Abs. 2, c.
 § A3-1 Abs. 1, Tabelle,
@@ -2934,6 +3101,7 @@ zum Abschluss"
 § A3-1 Abs. 2, Tabelle,
 "Sekundarstufe II EBA
 (Assistenzstufe)" / "kantonaler Bedarf"
+§ 5a Abs. 3
 
 Änderung
 geändert
@@ -3011,6 +3179,173 @@ geändert
 
 G 2023-100
 
-Nr. 867a
+eingefügt
 
-23
+G 2024-027
+
+24
+Beschlussdatum
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+04.06.2024
+
+Nr. 867a
+Inkrafttreten
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+
+Element
+§ 5b
+§ 5b Abs. 1
+§ 5c
+§ 5d Abs. 1
+§ 5d Abs. 1, c.
+§ 5d Abs. 1, d.
+§ 5d Abs. 1bis
+§ 5d Abs. 1bis, a.
+§ 5d Abs. 1bis, b.
+§ 5d Abs. 1bis, c.
+§ 5d Abs. 1ter
+§ 5d Abs. 1quater
+§ 5d Abs. 2
+§ 5d Abs. 2, c., 1.
+§ 5d Abs. 2, c., 2.
+§ 5e Abs. 1
+§ 5e Abs. 2
+§ 5e Abs. 4
+§ 5f Abs. 2
+§ 5f Abs. 2bis
+§ 5g Abs. 1
+§ 5g Abs. 3
+§ 5g Abs. 4
+§ 5h Abs. 1
+§ 5h Abs. 2
+§ 5h Abs. 3
+§ 5h Abs. 4
+§ 5i
+§ 5j Abs. 1
+§ 5j Abs. 2
+§ 10
+
+Änderung
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+
+Fundstelle G
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
+G 2024-027
