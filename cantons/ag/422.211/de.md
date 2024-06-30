@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224319/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,18 +13,15 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. Januar 2023)
+Vom 7. November 2007 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 5a Abs. 2, 5b Abs. 2, 9 Abs. 3, 10 Abs. 1, 11
 Abs. 3, 16 Abs. 2 und 4, 22 Abs. 3, 23 Abs. 3, 35 Abs. 1, 36 Abs. 3, 37, 40 Abs. 3, 45
 Abs. 2, 46 Abs. 2, 47 Abs. 2, 48 Abs. 1 und 2, 49 Abs. 5 und 6, 50 Abs. 3, 51 Abs. 2,
-52 Abs. 2, 54 Abs. 5, 57 Abs. 3, 58, 60 Abs. 3, 62 Abs. 2, 63 Abs. 3 des Gesetzes über
-die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1), § 9 Abs. 1 des Gesetzes
-über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2), § 4 Abs. 3 und § 6 des Dekrets über Spesen,
-Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 3) sowie § 2 des
-Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November
-1977 4)) *
+52 Abs. 2, 54 Abs. 5, 57 Abs. 3, 58, 60 Abs. 3, 62 Abs. 2 und 63 Abs. 3 des Gesetzes
+über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1), § 9 Abs. 1 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2) sowie die §§ 4 Abs. 3 und 6 des Dekrets über
+Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 3), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -41,12 +38,10 @@ und Sport die Partner der Berufs- und Weiterbildung angemessen.
 1)
 2)
 3)
-4)
 
 SAR 422.200
 SAR 153.100
 SAR 165.170
-SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
 2007 S. 397
@@ -467,7 +462,7 @@ sowie für die Ausstellung der Prüfungsarbeiten unentgeltlich zur Verfügung zu
 422.211
 § 40
 Überwachung
-1 Die Prüfungsleitungen und Berufinspektorinnen beziehungsweise Berufsinspektoren haben Zutritt zu den Prüfungen.
+1 Die Prüfungsleitungen und Berufsinspektorinnen beziehungsweise Berufsinspektoren haben Zutritt zu den Prüfungen.
 2 Aus wichtigen Gründen, namentlich bei Befangenheit, kann die Abteilung für Berufsbildung und Mittelschule Expertinnen und Experten vom Einsatz bei den Qualifikationsverfahren ausschliessen.
 § 41
 Instruktionskurse für Expertinnen und Experten
@@ -512,42 +507,18 @@ Diplome an höheren Fachschulen
 
 4. Finanzierung
 4.1. Allgemeines
-§ 46 * Gebühren
-1 Gebühren werden für folgende staatlichen Tätigkeiten erhoben:
-a) * Aufnahme in einen Lehrgang zur eidgenössischen Berufsmaturität für gelernte Berufsleute (BM II)
-b) * …
-c) * …
-d)
-Prüfungswiederholung
-e)
-Prüfungswiederholung nach unbegründetem Fernbleiben
-von Qualifikationsverfahren
-f) * …
-g)
-Duplikate von eidgenössischen Berufsattesten, Fähigkeits- und Berufsmaturitätszeugnissen, Notenausweisen,
-Fachausweisen und Diplomen
-h)
-Validierung nicht formal erworbener Bildung
-i) * …
-§ 47 *
-
-Fr. 300.–
-
-Fr. 200.–
-Fr. 400.–
-
-Fr. 40.–
-Fr. 300.–
+§ 46 *
 
 …
 
-§ 48
-Auslagen
-1 Berufslernende und Studierende haben die Auslagen, namentlich für Unterrichtsmaterial, Drucksachen, Modellmaterial, Lager, Projektwochen, Exkursionen und Transportkosten, selber zu tragen.
+§ 47 *
 
-13
+…
 
-422.211
+§ 48 *
+
+…
+
 4.2. Grundbildung und Vorbereitung auf die berufliche
 Grundbildung
 4.2.1. Pauschalbeitrag des Kantons
@@ -562,6 +533,9 @@ Bildungsstatistik des Bundesamts für Statistik abgestellt.
 
 …
 
+13
+
+422.211
 § 51
 Jahrespflichtlektionenzahlen
 1 Die Pflichtlektionenzahlen ergeben sich aus den eidgenössischen Ausbildungsreglementen beziehungsweise den eidgenössischen Verordnungen über die berufliche
@@ -583,9 +557,6 @@ Absatz 1 und 2 ermittelte Pflichtlektionenzahl durch die Anzahl Jahre der ganzen
 1 Der Kanton kann seine Pauschalbeiträge an die betreffende Berufsfachschule ganz
 oder teilweise zurückbehalten, bis diese die gesetzlichen oder in der Leistungsvereinbarung festgelegten Pflichten ordnungsgemäss erfüllt hat.
 
-14
-
-422.211
 4.2.2. Kantonsbeitrag an aargauische Schulen für ausserkantonale
 Lernende
 § 54
@@ -600,7 +571,12 @@ Wohnsitz und Lehrort
 1 Massgebend ist im innerkantonalen Verhältnis der zivilrechtliche und im interkantonalen Verhältnis der stipendienrechtliche Wohnsitz. *
 1bis Bei Lernenden ohne Lehrvertrag, die ihren stipendienrechtlichen Wohnsitz im
 Kanton Aargau haben, ist der letzte zivilrechtliche Wohnsitz massgebend. *
+
+14
+
+422.211
 2 Als Lehrort gilt jene Gemeinde, in der die Betriebsstätte liegt, welche die Lernenden
+
 mindestens während der Hälfte eines Lehrjahrs beschäftigt. Bei kürzerer Beschäftigungsdauer gilt der Sitz des Unternehmens als Lehrort.
 3 Werden ausserkantonale Lernende mit aargauischen Lehrverhältnissen weniger als
 die Hälfte eines Lehrjahrs im gleichen Betrieb beschäftigt, gilt der erste Beschäftigungsort als Lehrort.
@@ -608,7 +584,8 @@ die Hälfte eines Lehrjahrs im gleichen Betrieb beschäftigt, gilt der erste Bes
 Rechnungsstellung im Allgemeinen
 1 Die Gemeindebeiträge werden für das ganze Schuljahr in Rechnung gestellt. Bei
 Schulaustritt im ersten Semester wird den Gemeinden der Beitrag für das zweite Semester zurückerstattet.
-2 Massgebender Stichtag für die Bestimmung der Wohnsitzgemeinde ist der Montag
+2
+Massgebender Stichtag für die Bestimmung der Wohnsitzgemeinde ist der Montag
 der zweiten Schulwoche.
 3 Die Gemeindebeiträge werden drei Monate nach Schulbeginn zur Zahlung fällig.
 § 57
@@ -617,10 +594,6 @@ Rechnungsstellung durch die kantonale Schule für Berufsbildung
 2 Massgebender Stichtag für die Bestimmung der Wohnsitzgemeinde ist der Montag
 der zweiten Schulwoche jedes Semesters.
 3 Die Gemeindebeiträge werden drei Monate nach Semesterbeginn zur Zahlung fällig.
-
-15
-
-422.211
 § 58
 Einsichtsrecht
 1 Die Gemeinden sind befugt, Einsicht in die Voranschläge, die Rechnungen und die
@@ -632,6 +605,18 @@ innerkantonalem Schulbesuch die Gemeindebeiträge der besuchten Schule und bei
 ausserkantonalem Schulbesuch die Beiträge gemäss den interkantonalen Vereinbarungen 1). *
 2 Bei externem Schulbesuch von Berufslernenden vergütet der Kanton den stationären
 Einrichtungen und Anstalten die Beiträge gemäss Absatz 1. *
+
+1)
+
+Zur Zeit kommen folgende Vereinbarungen in Frage: Das Regionale Schulabkommen über
+die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
+vom 23. November 2007 (SAR 400.300), die Interkantonale Vereinbarung über die Beiträge
+an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung,
+BFSV) vom 22. Juni 2006 (SAR 400.562).
+
+15
+
+422.211
 § 60
 Kantonale Angebote
 1 Der Gemeindebeitrag für kantonale Angebote berechnet sich nach § 49 Abs. 6 und
@@ -647,29 +632,25 @@ Lehrwerkstätten
 Aargau wird unter Berücksichtigung der zumutbaren Eigenleistung festgelegt.
 2 Bestehen keine Leistungsvereinbarungen mit ausserkantonalen Lehrwerkstätten,
 kann der Kanton auf Gesuch hin Beiträge gewähren, wenn ein ausgewiesenes Bedürfnis besteht.
-
-1)
-
-16
-
-Zur Zeit kommen folgende Vereinbarungen in Frage: Das Regionale Schulabkommen über
-die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
-vom 23. November 2007 (SAR 400.300), die Interkantonale Vereinbarung über die Beiträge
-an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung,
-BFSV) vom 22. Juni 2006 (SAR 400.562).
-
-422.211
 § 62
 Überbetriebliche Kurse und vergleichbare Angebote
 1 Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge gemäss den in der interkantonalen Berufsfachschulvereinbarung 1) festgelegten Tarifen. *
 1bis Die Kantonsbeiträge werden auf 120 % der in Absatz 1 genannten Tarife erhöht,
 wenn eine Leistungsvereinbarung gemäss § 58 GBW vorliegt und die Kantonsbeiträge zusammen mit den Beiträgen der Lehrbetriebe die Vollkosten der überbetrieblichen Kurse und vergleichbarer Angebote nicht übersteigen. *
 2 Die Anbietenden der beruflichen Praxis übernehmen die Kosten pro Lernende beziehungsweise Lernenden, welche nach Abzug der Kantonsbeiträge und weiterer Einnahmen verbleiben.
-3
-Lernende ohne Lehrverhältnis übernehmen die Kosten, welche nach Abzug der Kantonsbeiträge und weiterer Einnahmen verbleiben, selbst. Bei obligatorischen überbetrieblichen Kursen und vergleichbaren Angeboten leistet der Kanton Beiträge gemäss
+3 Lernende ohne Lehrverhältnis übernehmen die Kosten, welche nach Abzug der Kantonsbeiträge und weiterer Einnahmen verbleiben, selbst. Bei obligatorischen überbetrieblichen Kursen und vergleichbaren Angeboten leistet der Kanton Beiträge gemäss
 Absatz 1. *
 4 Die Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten verfügen den Beitrag gemäss Absatz 2 oder 3, wenn Anbietende der beruflichen Praxis
 oder Lernende ohne Lehrverhältnis dies verlangen oder den Beitrag nicht bezahlen. *
+
+1)
+
+16
+
+Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen
+Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 (SAR 400.562)
+
+422.211
 § 63
 Bildung von Berufsbildnerinnen und Berufsbildnern in Lehrbetrieben
 1 Institutionen, die Kurse gemäss § 11 oder Kurse, die von mindestens einem anderen
@@ -687,21 +668,12 @@ c) * zeitlicher Aufwand für die Administration, Vorbereitung und Bewertung des
 Qualifikationsverfahrens gemäss Vorgabe der Abteilung Berufsbildung und
 Mittelschule.
 2…*
-
-1)
-
-Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen
-Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 (SAR 400.562)
-
-17
-
-422.211
 3 Spesen werden nach Massgabe des Dekrets über Spesen, Sitzungsgelder und übrige
-
 Entschädigungen vom 14. März 2000 1) entschädigt. *
 § 65
 b) Ausnahmen *
-1…*
+1
+…*
 2 Aus wichtigen Gründen kann die Abteilung Berufsbildung und Mittelschule für das
 jeweilige Jahr Ausnahmen von der gemäss § 64 Abs. 1 errechneten Pauschale bewilligen. *
 § 66
@@ -714,9 +686,15 @@ die Entschädigungen nach den Bestimmungen dieser Kantone.
 2 Für interkantonal ausgearbeitete Prüfungen und Prüfungsmodule kann der Kanton
 anteilsmässig Kostenbeiträge leisten.
 § 68 *
+1)
 
 …
 
+SAR 165.170
+
+17
+
+422.211
 § 69
 
 Zwischen- und Sonderprüfungen sowie Validierung nicht formal erworbener Bildung *
@@ -727,14 +705,6 @@ b) * …
 c) * …
 2 Spesen werden nach Massgabe des Dekrets über Spesen, Sitzungsgelder und übrige
 Entschädigungen vom 14. März 2000 vergütet. *
-
-1)
-
-18
-
-SAR 165.170
-
-422.211
 § 70
 Kurse
 1 Führt der Bund selber, in Zusammenarbeit mit dem Kanton oder den Organisationen
@@ -762,6 +732,13 @@ Weitere kursbedingte Aufwendungen, wie etwa die Miete von Unterrichtshilfen, bis
 1 Der Kanton übernimmt die Kosten von Prüfungen, die von einer Institution zentral
 erstellt wurden und von dieser zu beziehen sind.
 
+1)
+
+18
+
+SAR 165.171
+
+422.211
 4.3. Infrastruktur
 4.3.1. Grosszyklische Sanierungen sowie Neu- und Umbauten *
 § 71
@@ -771,16 +748,7 @@ vom Regierungsrat zu genehmigen. *
 2 Vor Ausführung der Bauten sind die Genehmigung des Projekts und die Zusicherung
 des approximativen Kantonsbeitrags einzuholen. Die Beitragszusicherung ist auf zwei
 Jahre befristet und kann auf Gesuch hin erneuert werden.
-
-1)
-
-SAR 165.171
-
-19
-
-422.211
 3 Nach Bauvollendung überprüfen die Abteilung Immobilien Aargau den baulichen
-
 Zustand sowie die Bauabrechnung und die Abteilung Berufsbildung und Mittelschule
 die Belegungssituation. *
 4 Nach Vorliegen dieser Prüfungsergebnisse legt das Departement Bildung, Kultur
@@ -811,7 +779,13 @@ Berufsfachschulen (§ 49 Abs. 1 GBW). *
 Kosteneinheiten (KE)
 1 Bei grosszyklischen Sanierungen sowie bei Neu- und Umbauten wird die Höhe der
 anrechenbaren Ausgaben durch Kosteneinheiten bestimmt. *
-2 Die massgebenden Kosteneinheiten sind im Anhang geregelt. Der Wert einer Kosteneinheit beträgt Fr. 450'000.–. Erhöht oder senkt sich der Zürcher Baukostenindex
+
+19
+
+422.211
+2 Die massgebenden Kosteneinheiten sind im Anhang geregelt. Der Wert einer Kos-
+
+teneinheit beträgt Fr. 450'000.–. Erhöht oder senkt sich der Zürcher Baukostenindex
 (Stand per 1. April 2007 = 106.2 Punkte, Basis April 2005 = 100 Punkte) um jeweils
 10 Punkte, erhöht oder senkt sich der Wert der Kosteneinheit um jeweils 10 %.
 § 74
@@ -819,10 +793,6 @@ Minergie-Standard
 1 Der Wert der Kosteneinheiten basiert auf dem Minergie-Standard.
 2 Wird auf den Minergie-Standard verzichtet, reduziert sich der Wert einer Kosteneinheit um 6 %.
 3 Er erhöht sich bei Berücksichtigung des Standards Minergie-P um 7 %.
-
-20
-
-422.211
 § 75
 Effektiv notwendiger Aufwand
 1 Bei grosszyklischen Sanierungen sowie bei Umbauten, wertvermehrenden Renovationen und Ergänzungen, die nicht in Kosteneinheiten erfasst werden können, ist der
@@ -842,6 +812,9 @@ des Mietvertrags zu enthalten. *
 Anrechenbare Mietzinse
 1 Anrechenbar sind 75 % der marktüblichen Nettomietzinse für die durch die schulische Grundbildung ausgelastete Infrastruktur. *
 
+20
+
+422.211
 4.3.3. Zweckentfremdung
 § 78
 Erlös bei Zweckentfremdung
@@ -853,9 +826,6 @@ wenn Berufsfachschulbauten vor Ablauf von 25 Jahren dauernd ihrem Zweck entfremd
 
 …
 
-21
-
-422.211
 4.5. Weiterbildung
 § 80
 Kantonale Förderung
@@ -873,6 +843,14 @@ und sollen Zweck, Lernziele, Inhalt, Methoden und Organisation darstellen, die A
 Ausgaben und die Kostendeckung enthalten.
 2 Die Abteilung Berufsbildung und Mittelschule entscheidet über die Ausrichtung von
 Beiträgen.
+
+1)
+
+SR 419.1
+
+21
+
+422.211
 § 80b * Bildungsgutscheine
 1 Teilnehmende an Kursen zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener können bei akkreditierten Bildungsanbietenden Bildungsgutscheine einlösen, wenn sie
 a)
@@ -890,14 +868,6 @@ mindestens 60 % des Grundkompetenzkurses besucht haben.
 2 Pro Kalenderjahr kann ein Bildungsgutschein eingelöst werden. Nach Abschluss eines Grundkompetenzkurses kann ein zweiter Bildungsgutschein im gleichen Kalenderjahr eingelöst werden.
 3 Die Abteilung Berufsbildung und Mittelschule kann Dritte mittels Leistungsvertrag
 mit der Konzeption und Umsetzung des Bildungsgutscheinsystems betrauen.
-
-1)
-
-22
-
-SR 419.1
-
-422.211
 § 80c * Akkreditierung von Bildungsanbietenden
 1 Die Abteilung Berufsbildung und Mittelschule akkreditiert Bildungsanbietende,
 wenn sie
@@ -923,15 +893,17 @@ mit Dritten gemäss § 80b Abs. 3 zusammen zu arbeiten.
 § 81
 Kantonsbeiträge für Projekte und besondere Leistungen
 1 Der Kanton unterstützt Projekte und besondere Leistungen, wenn sie volkswirtschaftlich oder gesellschaftlich sinnvoll und zukunftsgerichtet sind.
+
+22
+
+422.211
 2 Das Gesuch an die Abteilung Berufsbildung und Mittelschule soll Zweck, Inhalt,
+
 Methoden und Organisation darstellen, die Anwendung eines Projektmanagements
 nachweisen und einen Vorschlag über die Ausgaben und die Kostendeckung enthalten.
 3 Die Abteilung Berufsbildung und Mittelschule entscheidet über die Ausrichtung von
 Beiträgen. *
 
-23
-
-422.211
 5. Schluss- und Übergangsbestimmungen
 § 82
 Publikation und Inkrafttreten
@@ -947,11 +919,11 @@ HASLER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-24
+23
 
 422.211
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 19.05.2010
 19.05.2010
 19.05.2010
@@ -1017,6 +989,8 @@ Beschlussdatum
 04.05.2016
 04.05.2016
 
+24
+
 Inkrafttreten
 01.08.2010
 01.08.2010
@@ -1034,8 +1008,8 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
-01.08.2012
 01.08.2015
+01.08.2012
 01.08.2012
 01.01.2013
 01.01.2013
@@ -1281,10 +1255,8 @@ AGS Fundstelle
 2016/3-24
 2016/3-24
 
-25
-
 422.211
-Beschlussdatum
+Beschluss
 04.05.2016
 04.05.2016
 04.05.2016
@@ -1352,8 +1324,6 @@ Beschlussdatum
 18.03.2020
 18.03.2020
 18.03.2020
-
-26
 
 Inkrafttreten
 01.08.2016
@@ -1631,8 +1601,10 @@ AGS Fundstelle
 2020/5-09
 2020/5-09
 
+25
+
 422.211
-Beschlussdatum
+Beschluss
 18.03.2020
 18.03.2020
 18.03.2020
@@ -1645,6 +1617,11 @@ Beschlussdatum
 21.09.2022
 21.09.2022
 21.09.2022
+13.03.2024
+13.03.2024
+13.03.2024
+
+26
 
 Inkrafttreten
 01.08.2020
@@ -1659,6 +1636,9 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.07.2024
+01.07.2024
+01.07.2024
 
 Element
 § 59 Abs. 1
@@ -1673,6 +1653,9 @@ Element
 § 80b
 § 80c
 § 82 Abs. 3
+Ingress
+§ 46
+§ 48
 
 Änderung
 geändert
@@ -1687,6 +1670,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2020/5-09
@@ -1701,14 +1687,16 @@ AGS Fundstelle
 2022/15-09
 2022/15-09
 2022/15-09
-
-27
+2024/04-03
+2024/04-03
+2024/04-03
 
 422.211
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
 Ingress
+Ingress
 § 2 Abs. 2
 § 2 Abs. 2, lit. a)
 § 2 Abs. 2, lit. c)
@@ -1770,13 +1758,11 @@ Ingress
 § 41 Abs. 1
 § 42 Abs. 2
 Titel 3.2.
-§ 42a
 
-28
-
-Beschlussdatum
+Beschluss
 04.05.2016
 03.05.2017
+13.03.2024
 18.03.2020
 18.03.2020
 18.03.2020
@@ -1838,11 +1824,11 @@ Beschlussdatum
 18.03.2020
 11.03.2015
 18.03.2020
-18.03.2020
 
 Inkrafttreten
 01.08.2016
 01.08.2018
+01.07.2024
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1904,9 +1890,9 @@ Inkrafttreten
 01.08.2020
 01.05.2015
 01.08.2020
-01.08.2020
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1970,11 +1956,11 @@ geändert
 geändert
 aufgehoben
 geändert
-eingefügt
 
 AGS Fundstelle
 2016/3-24
 2017/8-03
+2024/04-03
 2020/5-09
 2020/5-09
 2020/5-09
@@ -2036,11 +2022,14 @@ AGS Fundstelle
 2020/5-09
 2015/2-05
 2020/5-09
-2020/5-09
+
+27
 
 422.211
 Element
+§ 42a
 § 43 Abs. 2
+§ 46
 § 46
 § 46 Abs. 1, lit. a)
 § 46 Abs. 1, lit. b)
@@ -2053,6 +2042,7 @@ Element
 § 46 Abs. 1, lit. i)
 § 46 Abs. 1, lit. i)
 § 47
+§ 48
 § 49 Abs. 2
 § 50
 § 52
@@ -2104,13 +2094,14 @@ Titel 4.3.1.
 § 73 Abs. 1
 § 75 Abs. 1
 § 75 Abs. 2
-§ 76 Abs. 2
-§ 77 Abs. 1
-§ 78 Abs. 1
 
-Beschlussdatum
+28
+
+Beschluss
+18.03.2020
 19.05.2010
 19.05.2010
+13.03.2024
 14.05.2014
 09.11.2016
 18.03.2020
@@ -2122,6 +2113,7 @@ Beschlussdatum
 09.11.2016
 18.03.2020
 14.01.2015
+13.03.2024
 18.03.2020
 19.05.2010
 18.03.2020
@@ -2173,13 +2165,12 @@ Beschlussdatum
 04.05.2016
 04.05.2016
 04.05.2016
-04.05.2016
-04.05.2016
-05.12.2012
 
 Inkrafttreten
+01.08.2020
 01.08.2010
 01.08.2010
+01.07.2024
 01.08.2014
 01.01.2017
 01.08.2020
@@ -2191,6 +2182,7 @@ Inkrafttreten
 01.01.2017
 01.08.2020
 01.03.2015
+01.07.2024
 01.08.2020
 01.08.2010
 01.08.2020
@@ -2242,13 +2234,12 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
-01.08.2016
-01.08.2013
 
 Änderung
+eingefügt
 aufgehoben
 totalrevidiert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -2258,6 +2249,7 @@ geändert
 aufgehoben
 eingefügt
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -2308,16 +2300,15 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 
 AGS Fundstelle
+2020/5-09
 2010 S. 89
 2010 S. 89
+2024/04-03
 2014/3-18
 2016/7-43
 2020/5-09
@@ -2329,6 +2320,7 @@ AGS Fundstelle
 2016/7-43
 2020/5-09
 2015/1-06
+2024/04-03
 2020/5-09
 2010 S. 89
 2020/5-09
@@ -2380,14 +2372,12 @@ AGS Fundstelle
 2016/3-24
 2016/3-24
 2016/3-24
-2016/3-24
-2016/3-24
-2013/1-17
-
-29
 
 422.211
 Element
+§ 76 Abs. 2
+§ 77 Abs. 1
+§ 78 Abs. 1
 § 79
 § 79 Abs. 1
 § 79 Abs. 1
@@ -2401,9 +2391,10 @@ Element
 § 81 Abs. 3
 § 82 Abs. 3
 
-30
-
-Beschlussdatum
+Beschluss
+04.05.2016
+04.05.2016
+05.12.2012
 25.11.2015
 14.03.2012
 06.05.2015
@@ -2418,6 +2409,9 @@ Beschlussdatum
 21.09.2022
 
 Inkrafttreten
+01.08.2016
+01.08.2016
+01.08.2013
 01.01.2017
 01.08.2012
 01.08.2015
@@ -2432,6 +2426,9 @@ Inkrafttreten
 01.01.2023
 
 Änderung
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2446,6 +2443,9 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2016/3-24
+2016/3-24
+2013/1-17
 2016/6-02
 2012/3-09
 2015/3-14
@@ -2458,6 +2458,8 @@ AGS Fundstelle
 2022/15-09
 2020/5-09
 2022/15-09
+
+29
 
 422.211
 
