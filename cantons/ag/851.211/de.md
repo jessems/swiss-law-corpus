@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/239240/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Mai 2024)
+Vom 28. August 2002 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1bis und 4, 19b Abs. 1, 19c Abs. 2,
@@ -136,10 +136,6 @@ zur Kostenübernahme bereits erbrachter Leistungen.
 5 Mit der Erteilung der Kostengutsprache kann die Sozialbehörde den Vorbehalt anbringen, dass Kosten nur in dem Umfang übernommen werden, als nicht die gesuchstellende Person oder Dritte dafür aufkommen. § 7 SPG bleibt vorbehalten. Zur Geltendmachung der Kostenübernahme hat die gesuchstellende Person oder ihre bevollmächtigte Vertretung in diesem Fall der Sozialbehörde den Nachweis zu erbringen,
 dass ihre eigenen Mittel beziehungsweise die Leistungen Dritter nicht ausreichen.
 § 10
-
-Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
-(§ 10 SPG) *
-
 1…*
 2…*
 2bis … *
@@ -148,6 +144,13 @@ Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
 …*
 
 4…*
+
+4
+
+Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
+(§ 10 SPG) *
+
+851.211
 5 Es gelten folgende Ausnahmen von den SKOS-Richtlinien: *
 
 a)
@@ -156,11 +159,7 @@ Die Finanzierung der Kosten von Urlaubs- oder Erholungsaufenthalten erfolgt
 in der Regel über Fonds und Stiftungen.
 b) * Die in den SKOS-Richtlinien vorgesehene automatische Teuerungsanpassung
 kommt nicht zur Anwendung.
-4
-
-851.211
 c)
-
 Sofern die Benützung eines Motorfahrzeuges nicht beruflich oder krankheitsbedingt zwingend erforderlich ist, werden die Betriebskosten in Abzug gebracht. Liegen solche Gründe vor, entfällt der Abzug. Ein durch Dritte zur Verfügung gestelltes Motorfahrzeug gilt als Naturalleistung, die ohne Vorliegen
 der erwähnten zwingenden Gründe als eigene Mittel angerechnet wird.
 d) * …
@@ -186,13 +185,6 @@ Personen in gleicher Wohn- und Lebensgemeinschaft; eheähnliche
 Beziehung
 1 Einer unterstützten Person, die in einer stabilen, eheähnlichen Beziehung lebt, werden die finanziellen Mittel der Partnerin oder des Partners ganz oder teilweise angerechnet, sofern nicht glaubhaft gemacht werden kann, dass die Beziehung keinen eheähnlichen Charakter aufweist. Beim Umfang der anzurechnenden finanziellen Mittel
 ist den konkreten Umständen, insbesondere bestehenden Verpflichtungen, angemessen Rechnung zu tragen.
-2 Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
-a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
-b)
-ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
-c)
-auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
-anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 
 1)
 
@@ -201,13 +193,22 @@ SR 831.30
 5
 
 851.211
+2 Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
+
+a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
+b)
+ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
+c)
+auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
+anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 § 13
 Entschädigung für die Haushaltsführung *
 1 Ist eine in Wohn- und Lebensgemeinschaft lebende unterstützte Person in der
 Lage, den Haushalt für eine oder mehrere Personen, die nicht unterstützt werden, zu
 führen, wird ihr ein Betrag als Haushaltsentschädigung – ungeachtet einer effektiven
 Auszahlung – als eigene Mittel angerechnet. *
-2 Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
+2
+Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
 sich nach den SKOS-Richtlinien. Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Person und die erwartete Arbeitsleistung zu berücksichtigen. *
 3 Übernimmt die unterstützte Person zusätzlich die Betreuung von einem oder mehreren Kindern der nicht unterstützten Person, ist der Betrag an die unterstützte Person
 im Rahmen der finanziellen Leistungsfähigkeit mindestens zu verdoppeln. *
@@ -229,11 +230,6 @@ die obligatorische Krankenpflegeversicherung.
 Der den Richtwert übersteigende Betrag kann mit laufenden Leistungen verrechnet
 werden.
 3 In begründeten Fällen kann vom Richtwert abgewichen werden.
-§ 15b * Wohnungsmietzins
-1 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die Grösse
-des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
-2 Die Richtlinien sind periodisch zu überprüfen.
-3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 
 1)
 
@@ -242,6 +238,11 @@ des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
 SAR 837.211
 
 851.211
+§ 15b * Wohnungsmietzins
+1 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die Grösse
+des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
+2 Die Richtlinien sind periodisch zu überprüfen.
+3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 § 16
 Therapieeinrichtungen (§ 15 SPG); Kostengutspracheverfahren
 1 Das Gesuch um Kostengutsprache erfolgt schriftlich und muss sämtliche zur Beurteilung der Kostenübernahme des Aufenthalts in einer Therapieeinrichtung erforderlichen Angaben über die persönlichen und wirtschaftlichen Verhältnisse samt den
@@ -263,19 +264,17 @@ mehrere Bewilligungsvoraussetzungen gemäss § 15 Abs. 2 SPG nicht mehr erfüllt
 sind.
 3 Das Departement Gesundheit und Soziales führt eine Liste der anerkannten Therapieeinrichtungen und berät die zuständigen Behörden.
 4 Zuständig für die Anerkennung im Einzelfalls gemäss § 15 Abs. 4 SPG ist das Departement Gesundheit und Soziales.
+
+7
+
+851.211
 § 17a * Unterbringung, Unterstützung und Betreuung; Abweichungen von den Zuständigkeiten gemäss § 17a SPG
 1 Von der Zuständigkeit des Kantons gemäss § 17a Abs. 1 SPG kann im Einzelfall abgewichen werden, insbesondere
 a)
 zur Zusammenführung von Familienmitgliedern mit unterschiedlichem Aufenthaltsstatus,
 b)
 wenn der Aufenthalt in der Gemeinde aus schulischen Gründen angezeigt ist.
-
-7
-
-851.211
-2 Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzel-
-
-fall abgewichen werden, insbesondere
+2 Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzelfall abgewichen werden, insbesondere
 a)
 wenn der Bund dem Kanton Personen zuweist, die bereits ein Aufenthaltsrecht
 haben,
@@ -297,18 +296,17 @@ eingeräumt.
 4 In Ausnahmefällen, insbesondere zur Unterbringung von Familien oder auf ausdrücklichen Wunsch der Gemeinde, können Zuweisungen auch über der Aufnahmequote erfolgen. Die Gemeinde ist vorgängig anzuhören.
 § 17d * Kostenpauschale für Ersatzvornahmen
 1 Die Kostenpauschale für Ersatzvornahmen beträgt Fr. 90.– pro Person und Tag. *
+
+8
+
+851.211
 § 17e * Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
 1 Für den tatsächlichen Anwesenheitstag in der Unterkunft beträgt der Ansatz für die
 Verpflegung:
 a) * für Erwachsene sowie Jugendliche ab vollendetem 16. Altersjahr Fr. 8.50
 b) * für Kinder bis zum vollendeten 16. Altersjahr Fr. 8.–
 c) * …
-
-8
-
-851.211
 2 Erwachsene, Jugendliche und Kinder ab vollendetem 6. Altersjahr erhalten darüber
-
 hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag.
 3 Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein Kleidergeld
 von Fr. 60.– pro Quartal und Person ausgerichtet.
@@ -641,7 +639,8 @@ Vollzeitbeschäftigung beträgt sie Fr. 200.– pro Monat.
 17
 
 851.211
-§ 20c * Obergrenze der kumulierten Integrationszulagen und Einkommensfreibeträge
+§ 20c * Obergrenze der kumulierten Integrationszulagen und
+Einkommensfreibeträge
 1 Die Obergrenze der kumulierten Integrationszulagen und Einkommensfreibeträge
 beträgt Fr. 550.– pro Unterstützungseinheit und Monat. Sind Personen gemäss § 20a
 Abs. 3 Teil der Unterstützungseinheit, beträgt die Obergrenze Fr. 650.– pro Unterstützungseinheit und Monat. *
@@ -753,6 +752,15 @@ a) * …
 b) * …
 c) * …
 d) * …
+1bis Bei der Berechnung der Grenzbeträge ist von folgenden Referenzbeträgen auszugehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 = 100,0
+Punkte): *
+a)
+Beim nicht unterhaltsbeitragspflichtigen, alleinstehenden Elternteil:
+1.
+Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
+2.
+Voraussichtliche Jahreseinkünfte: Fr. 38'300.– zuzüglich Fr. 10'100.– für
+jedes unterhaltsberechtigte Kind.
 
 1)
 
@@ -764,18 +772,12 @@ https://www.ag.ch/alimentenbevorschussung/anspruchsvoraussetzungen.
 unter
 
 851.211
-1bis Bei der Berechnung der Grenzbeträge ist von folgenden Referenzbeträgen auszu-
-
-gehen (Indexstand September 2018 von 101,9 Punkten; Basis Dezember 2015 =
-100,0 Punkte): *
-a)
-Beim nicht unterhaltsbeitragspflichtigen, alleinstehenden Elternteil:
-1.
-Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
-2.
-Voraussichtliche Jahreseinkünfte: Fr. 38'300.– zuzüglich Fr. 10'100.– für
-jedes unterhaltsberechtigte Kind.
 b)
+
+c)
+
+d)
+
 Beim nicht unterhaltsbeitragspflichtigen, verheirateten oder in einer stabilen
 eheähnlichen Beziehung gemäss § 12 Abs. 2 lebenden Elternteil und seinem
 Eheteil beziehungsweise seiner Partnerin oder seinem Partner:
@@ -788,23 +790,23 @@ Voraussichtliche Jahreseinkünfte: Fr. 53'500.– zuzüglich Fr. 10'100.– für
 jedes unterhaltsberechtigte Kind, Fr. 10'100.– für jedes Kind des Eheteils
 beziehungsweise der Partnerin oder des Partners, wenn es unter deren
 oder dessen Obhut steht, oder bei geleisteten Unterhaltszahlungen.
-c)
 Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
 1.
 Reinvermögen: Fr. 34'500.– zuzüglich Fr. 6'900.– für jedes unterhaltsberechtigte Kind,
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 30'300.– zuzüglich Fr. 10'100.– für
 jedes unterhaltsberechtigte Kind.
-d)
 Beim minderjährigen Kind, wenn es nicht im Haushalt des obhutsberechtigten
 Elternteils wohnt, sowie beim volljährigen Kind, wenn es nicht bei einem Elternteil wohnt:
 1.
 Reinvermögen: Fr. 13'800.–,
 2.
 Voraussichtliche Jahreseinkünfte: Fr. 15'100.–.
+
 2…*
 3…*
 4 Zu den Jahreseinkünften gehört das Erwerbseinkommen unter Berücksichtigung der
+
 folgenden Beträge: *
 a) * zuzüglich Familienzulagen,
 b) * zuzüglich Leistungen von privaten und öffentlich-rechtlichen Versicherungen
@@ -812,14 +814,12 @@ des Elternteils, seines Eheteils beziehungsweise seiner Partnerin oder seinem
 Partner gemäss § 12 Abs. 2 und des Kindes,
 c) * zuzüglich Vermögenserträge,
 d) * zuzüglich erhältliche familienrechtliche Unterhaltsbeiträge ohne die Kinderunterhaltsbeiträge, um deren Bevorschussung nachgesucht wird,
-e) * abzüglich Berufsauslagen,
 
 21
 
 851.211
-f) *
-
-abzüglich Ausgaben für die ausgewiesene und notwendige familienergänzende
+e) * abzüglich Berufsauslagen,
+f) * abzüglich Ausgaben für die ausgewiesene und notwendige familienergänzende
 Kinderbetreuung unter Anrechnung der Unterstützungsbeiträge gemäss dem
 Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsgesetz, KiBeG) vom 12. Januar 2016 1),
 g) * abzüglich Einkommensfreibetrag nach Massgabe des Arbeitspensums. Bei einer Vollzeitbeschäftigung beträgt dieser Fr. 300.– pro Monat,
@@ -853,7 +853,6 @@ Unterlagen über die Einkommens- und Vermögensverhältnisse;
 e)
 die Adresse des unterhaltsbeitragspflichtigen Elternteils, sofern diese bekannt
 ist.
-
 1)
 
 22
@@ -995,8 +994,8 @@ e)
 Streitigkeiten zwischen Kanton und Gemeinde im Bereich des Kostenersatzes;
 f)
 Zuweisungen gemäss § 5 Abs. 4 dieser Verordnung.
-g) * Streitigkeiten zwischen Kanton und Gemeinde im Vollzugsbereich der
-§§ 17a–17i.
+g) * Streitigkeiten zwischen Kanton und Gemeinde im Vollzugsbereich der §§ 17a–
+17i.
 2…*
 3…*
 § 39a * Beschwerdeinstanz
@@ -1022,34 +1021,14 @@ Gemeinde untergebrachten Personen bleiben weiterhin in deren Zuständigkeit, auc
 wenn die Gemeinde damit mehr Personen unterbringt, als sie gemäss Aufnahmequote
 verpflichtet ist. In diesem Fall werden keine neuen Zuweisungen vorgenommen.
 § 41c * …
-§ 42
-Aufhebung bisherigen Rechts (§ 61 SPG)
-1 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a)
-die Verordnung zum Sozialhilfegesetz (Sozialhilfeverordnung) vom 18. April
-1983 1) mit Ausnahme der §§ 42 bis 59;
-b)
-die Vollziehungsverordnung zum Gesetz über die unentgeltliche Geburtshilfe
-und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 26. Juni 1947 2).
-§ 43
-Änderung bisherigen Rechts (§ 61 SPG)
-1 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+§ 42 *
 
-1)
+…
 
-2)
-3)
+§ 43 *
 
-AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996 S. 51,
-73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
-AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
-AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002
-S. 70 (SAR 301.151)
+…
 
-27
-
-851.211
 § 44
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
@@ -1063,7 +1042,7 @@ HASLER
 Staatsschreiber
 PFIRTER
 
-28
+27
 
 851.211
 Änderungstabelle - Nach Beschluss
@@ -1133,6 +1112,8 @@ Beschluss
 25.05.2011
 25.05.2011
 
+28
+
 Inkrafttreten
 01.07.2004
 01.07.2004
@@ -1397,8 +1378,6 @@ AGS Fundstelle
 2011/3-36
 2011/3-36
 
-29
-
 851.211
 Beschluss
 16.11.2011
@@ -1607,8 +1586,6 @@ Anhang 1
 § 32 Abs. 1
 § 32 Abs. 2
 
-30
-
 Änderung
 geändert
 eingefügt
@@ -1745,6 +1722,8 @@ AGS Fundstelle
 2017/9-08
 2017/9-08
 
+29
+
 851.211
 Beschluss
 21.06.2017
@@ -1814,6 +1793,8 @@ Beschluss
 18.05.2022
 18.05.2022
 18.05.2022
+
+30
 
 Inkrafttreten
 31.12.2017
@@ -2091,8 +2072,6 @@ AGS Fundstelle
 2022/12-10
 2022/12-10
 
-31
-
 851.211
 Beschluss
 18.05.2022
@@ -2216,6 +2195,8 @@ Anhang 1
 24.01.2024
 24.01.2024
 24.01.2024
+13.03.2024
+13.03.2024
 27.03.2024
 
 01.01.2024
@@ -2247,6 +2228,8 @@ Anhang 1
 01.03.2024
 01.04.2024
 01.04.2024
+01.07.2024
+01.07.2024
 01.05.2024
 
 Ingress
@@ -2278,9 +2261,9 @@ Ingress
 § 17e Abs. 1, lit. b)
 § 17f Abs. 2, lit. d)
 § 17g Abs. 3
+§ 42
+§ 43
 § 17b Abs. 1
-
-32
 
 Änderung
 eingefügt
@@ -2340,6 +2323,8 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
 geändert
 
 AGS Fundstelle
@@ -2400,7 +2385,11 @@ AGS Fundstelle
 2024/01-12
 2024/02-02
 2024/02-02
+2024/04-03
+2024/04-03
 2024/03-12
+
+31
 
 851.211
 Änderungstabelle - Nach Paragraph
@@ -2469,6 +2458,8 @@ Ingress
 § 17e Abs. 1, lit. c)
 § 17f
 § 17f Abs. 2, lit. c)
+
+32
 
 Beschluss
 07.05.2008
@@ -2734,8 +2725,6 @@ AGS Fundstelle
 2015/6-23
 2017/9-26
 
-33
-
 851.211
 Element
 § 17f Abs. 2, lit. c)
@@ -2805,8 +2794,6 @@ Element
 § 20c Abs. 1
 § 21
 § 21
-
-34
 
 Beschluss
 12.05.2021
@@ -3084,6 +3071,8 @@ AGS Fundstelle
 2006 S. 306
 2016/7-25
 
+33
+
 851.211
 Element
 § 21 Abs. 1
@@ -3154,6 +3143,8 @@ Element
 § 30a Abs. 3
 § 30a Abs. 4
 
+34
+
 Beschluss
 22.11.2006
 22.11.2006
@@ -3430,8 +3421,6 @@ AGS Fundstelle
 2017/9-19
 2017/9-19
 
-35
-
 851.211
 Element
 § 30a Abs. 6
@@ -3488,6 +3477,8 @@ Element
 § 41b
 § 41c
 § 41c
+§ 42
+§ 43
 Anhang 1
 
 Beschluss
@@ -3545,6 +3536,8 @@ Beschluss
 04.11.2015
 19.10.2016
 18.10.2023
+13.03.2024
+13.03.2024
 23.11.2016
 
 Inkrafttreten
@@ -3602,6 +3595,8 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2024
+01.07.2024
+01.07.2024
 01.01.2017
 
 Anhang 1
@@ -3615,8 +3610,6 @@ Anhang 1
 15.02.2023
 
 01.05.2023
-
-36
 
 Änderung
 aufgehoben
@@ -3672,6 +3665,8 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
 aufgehoben
 Name und Inhalt geändert
 Name und Inhalt geändert
@@ -3732,9 +3727,13 @@ AGS Fundstelle
 2015/6-23
 2016/7-25
 2023/10-14
+2024/04-03
+2024/04-03
 2016/7-50
 2022/13-01
 2023/04-06
+
+35
 
 A.
 A.1.
