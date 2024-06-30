@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/2454/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/3719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Berufs- und Weiterbildung
 
 (GBW)
 
-Vom 06.03.2007 (Stand 01.01.2018)
+Vom 06.03.2007 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -83,6 +83,12 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann durch Verordnung Vorgaben zu den fachlichen Voraussetzungen und zur Unabhängigkeit der Revisionsstelle erlassen.
 
+###### § 5c \* Leistungen des Kantons und Verfahrenskosten
+
+<sup>1</sup> Der Kanton erbringt seine Leistungen gegenüber den Berufslernenden und Studierenden, den Anbietern der beruflichen Grundbildung, den Anbietern der Bildung in beruflicher Praxis, den Organisationen der Arbeitswelt sowie den Höheren Fachschulen grundsätzlich unentgeltlich.
+
+<sup>2</sup> Die erstinstanzlichen Verfahren im Geltungsbereich dieses Gesetzes sind grundsätzlich unentgeltlich.
+
 ###### § 6 Interkantonale Vereinbarungen
 
 <sup>1</sup> Der Kanton kann Angebote der Berufsbildung gemeinsam mit anderen Kantonen führen.
@@ -111,8 +117,10 @@ beschliesst:
 
 - a) Umwandlung des Lehrverhältnisses,
 - b) Verlängerung beziehungsweise Verkürzung der Ausbildungszeit,
-- c) Bereitstellung fachkundiger individueller Begleitung im Sinne von Art. 10 Abs. 5 der bundesrätlichen Verordnung über die Berufsbildung (Berufsbildungsverordnung, BBV) vom 19. November 2003[^2],
+- c) \* Bereitstellung fachkundiger individueller Begleitung (FIB),
 - d) Ausstellung eines Kompetenznachweises bei nicht bestandenem Qualifikationsverfahren.
+
+<sup>2<sup>bis</sup></sup> Die Angebote gemäss Absatz 2 sind für die Lernenden unentgeltlich. Ausgenommen ist die FIB für Lernende der drei- oder vierjährigen beruflichen Grundbildung, für die eine Gebühr erhoben werden kann. \*
 
 <sup>3</sup> Der Regierungsrat regelt Ausgestaltung der Angebote, Teilnahmevoraussetzungen und Aufnahmeverfahren.
 
@@ -144,7 +152,7 @@ beschliesst:
 
 ###### § 13 Standort
 
-<sup>1</sup> Der Grosse Rat entscheidet im Rahmen der kantonalen Richtplanung gemäss § 9 Abs. 4 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^3] über die Standorte der Berufsfachschulen.
+<sup>1</sup> Der Grosse Rat entscheidet im Rahmen der kantonalen Richtplanung gemäss § 9 Abs. 4 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^2] über die Standorte der Berufsfachschulen.
 
 ###### § 14 Berufszuteilungsplanung
 
@@ -366,9 +374,9 @@ beschliesst:
 
 ###### § 42 Kantonales Angebot
 
-<sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung ist in § 61 des Schulgesetzes vom 17. März 1981[^4] geregelt. \*
+<sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung ist in § 61 des Schulgesetzes vom 17. März 1981[^3] geregelt. \*
 
-<sup>2</sup> Zusätzlich zu den dort festgehaltenen Aufgaben kann sie Interessierte bei der Erstellung von individuellen Qualifikationsnachweisen unterstützen. Diese Dienstleistung ist kostenpflichtig. \*
+<sup>2</sup> Zusätzlich zu den dort festgehaltenen Aufgaben kann sie Interessierte bei der Erstellung von individuellen Qualifikationsnachweisen unterstützen. Diese Dienstleistung ist gebührenpflichtig. \*
 
 # 8. Finanzierung
 
@@ -386,21 +394,33 @@ beschliesst:
 
 ###### § 45 Gebühren
 
-<sup>1</sup> Der Kanton erhebt Gebühren für Zulassungs-, Anerkennungs-, Bewilligungs- und Qualifikationsverfahren, für Verfahren zur Feststellung der Gleichwertigkeit nicht formaler Bildung, das Ausstellen von Ausweisen und Diplomen sowie für das leihweise Überlassen von Lernmaterialien.
+<sup>1</sup> Der Kanton erhebt Gebühren für \*
 
-<sup>2</sup> Der Regierungsrat regelt die Höhe der Gebühren nach Massgabe des Zeitaufwands und der entstandenen Kosten. Die Gebühren für das leihweise Überlassen von Lernmaterialien betragen Fr. 100.– bis Fr. 600.– pro Semester.
+- a) \* das Aufnahmeverfahren in einen Lehrgang zur eidgenössischen Berufsmaturität für gelernte Berufsleute (BM II) und in das gestalterische Propädeutikum,
+- b) \* das unbegründete Fernbleiben oder Zurücktreten von der Prüfung und für die Wiederholung der Prüfung,
+- c) \* das Ausstellen von Ausweis-Duplikaten,
+- d) \* das leihweise Überlassen von Lernmaterialien,
+- e) \* die Beratungs- und weitere Dienstleistungen des Landwirtschaftlichen Zentrums Liebegg sowie für die Benutzung des Tagungszentrums.
 
-<sup>3</sup> Das Departement Bildung, Kultur und Sport kann in Härtefällen die Gebühren ganz oder teilweise erlassen.
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
 
 ###### § 46 Schul- und Kursgelder
 
 <sup>1</sup> Der Kanton erhebt für Bildungsangebote an kantonalen Schulen Schul- und Kursgelder, sofern das Berufsbildungsgesetz nicht Unentgeltlichkeit vorschreibt.
 
-<sup>2</sup> Der Regierungsrat regelt die Höhe der Schul- und Kursgelder.
+<sup>2</sup> Der Regierungsrat regelt die Höhe der Schul- und Kursgelder durch Verordnung. \*
 
 <sup>3</sup> Schul- und Kursgelder in der höheren Berufsbildung, der Weiterbildung und für den Besuch einer Bildung für Berufsbildungsverantwortliche müssen grundsätzlich die Vollkosten decken. Werden solche Angebote mit Beiträgen des Kantons gefördert, haben die Schul- und Kursgelder die verbleibenden Kosten zu decken.
 
+<sup>3<sup>bis</sup></sup> Liegt ein Weiterbildungsangebot weitestgehend im öffentlichen Interesse, kann der Regierungsrat die Unentgeltlichkeit durch Verordnung festlegen. \*
+
 <sup>4</sup> Das Departement Bildung, Kultur und Sport kann in Härtefällen die Schul- und Kursgelder ganz oder teilweise erlassen.
+
+###### § 46a \* Auslagen
+
+<sup>1</sup> Berufslernende und Studierende haben die Ausbildungsauslagen, namentlich für Unterrichts- und Modellmaterial, Drucksachen, Lager, Projektwochen, Exkursionen und Transportkosten, zu tragen.
 
 ## 8.2. Grundbildung und Vorbereitung auf die berufliche Grundbildung
 
@@ -442,7 +462,7 @@ beschliesst:
 
 <sup>6</sup> Für kantonale Angebote in der beruflichen Grundbildung kann der Regierungsrat Gemeindebeiträge bestimmen, die sich aus dem Durchschnitt der Gemeindebeiträge der nichtkantonalen Berufsfachschulen per 30. Juni 2007 ergeben. \*
 
-<sup>7</sup> Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwicklung nach § 12 Abs. 1 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^5] an. \*
+<sup>7</sup> Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwicklung nach § 12 Abs. 1 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^4] an. \*
 
 ###### § 50 Gemeindebeiträge bei ausserkantonalem Schulbesuch
 
@@ -602,7 +622,7 @@ beschliesst:
 
 <sup>1</sup> Können sich das Departement Bildung, Kultur und Sport und Dritte bei bestehendem Rahmenvertrag über Inhalt und Modalitäten des Leistungsvertrags nicht einigen, erlässt das Departement eine Verfügung, die mit Beschwerde an das Verwaltungsgericht weitergezogen werden kann.
 
-<sup>2</sup> Das Verwaltungsgericht entscheidet innert 2 Monaten. Eine Überprüfung des Ermessens des Departements ist ausgeschlossen. Der Entscheid des Verwaltungsgerichts ist abschliessend. Das übrige Verfahren richtet sich sinngemäss nach den Bestimmungen des Dekrets über das Verfahren gemäss § 18 Spitalgesetz (VD-SpiG) vom 2. Dezember 2003[^6].
+<sup>2</sup> Das Verwaltungsgericht entscheidet innert 2 Monaten. Eine Überprüfung des Ermessens des Departements ist ausgeschlossen. Der Entscheid des Verwaltungsgerichts ist abschliessend. Das übrige Verfahren richtet sich sinngemäss nach den Bestimmungen des Dekrets über das Verfahren gemäss § 18 Spitalgesetz (VD-SpiG) vom 2. Dezember 2003[^5].
 
 ###### § 68 Strafverfolgung
 
@@ -654,7 +674,7 @@ i.V. Ommerli
 
 *Ablauf der Referendumsfrist: 16. Juli 2007*
 
-*Inkrafttreten: 1. Januar 2008*[^7]
+*Inkrafttreten: 1. Januar 2008*[^6]
 
 2007 S. 289
 
@@ -707,6 +727,21 @@ i.V. Ommerli
 | 20.10.2015 | 01.08.2016 | § 72 | aufgehoben | 2016/3-02 |
 | 22.11.2016 | 01.01.2018 | § 42 Abs. 1 | geändert | 2017/8-02 |
 | 22.11.2016 | 01.01.2018 | § 42 Abs. 2 | eingefügt | 2017/8-02 |
+| 19.09.2023 | 01.07.2024 | § 5c | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 9 Abs. 2, lit. c) | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 9 Abs. 2<sup>bis</sup> | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 42 Abs. 2 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 45 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 45 Abs. 1, lit. a) | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 45 Abs. 1, lit. b) | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 45 Abs. 1, lit. c) | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 45 Abs. 1, lit. d) | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 45 Abs. 1, lit. e) | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 45 Abs. 2 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 45 Abs. 3 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 46 Abs. 2 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 46 Abs. 3<sup>bis</sup> | eingefügt | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 46a | eingefügt | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -715,11 +750,26 @@ i.V. Ommerli
 | Erlass | 06.03.2007 | 01.01.2008 | Erstfassung | 2007 S. 289 |
 | § 5a | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
 | § 5b | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
+| § 5c | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 9 Abs. 2, lit. c) | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 9 Abs. 2<sup>bis</sup> | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 20 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 20 Abs. 1<sup>bis</sup> | 20.10.2015 | 01.08.2016 | eingefügt | 2016/3-02 |
 | § 42 Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
 | § 42 Abs. 2 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
+| § 42 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 44 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
+| § 45 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 45 Abs. 1, lit. a) | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 45 Abs. 1, lit. b) | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 45 Abs. 1, lit. c) | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 45 Abs. 1, lit. d) | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 45 Abs. 1, lit. e) | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 45 Abs. 2 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 45 Abs. 3 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 46 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 46 Abs. 3<sup>bis</sup> | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 46a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 47 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 332 |
 | § 47 Abs. 3 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 48 Abs. 3 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
@@ -759,9 +809,8 @@ i.V. Ommerli
 | § 72 | 20.10.2015 | 01.08.2016 | aufgehoben | 2016/3-02 |
 
 [^1]: SR 412.10
-[^2]: SR 412.101
-[^3]: SAR 713.100
-[^4]: SAR 401.100
-[^5]: SAR 411.210
-[^6]: SAR 331.210
-[^7]: RRB vom 7. November 2007
+[^2]: SAR 713.100
+[^3]: SAR 401.100
+[^4]: SAR 411.210
+[^5]: SAR 331.210
+[^6]: RRB vom 7. November 2007
