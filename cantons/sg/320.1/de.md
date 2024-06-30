@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.1"
 title: "Gesetz über die Spitalplanung und -finanzierung"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.1/versions/3135/show_as_json"
+version: "2024-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.1/versions/3713/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17049"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Spitalplanung und -finanzierung
 
 (SPFG)
 
-vom 31.01.2012 (Stand 01.04.2021)
+vom 31.01.2012 (Stand 01.07.2024)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -151,7 +151,7 @@ als Gesetz:[^3]
 - e) Einhaltung von Mindestfallzahlen für bestimmte medizinische Leistungen;
 - f) Sicherstellung einer Notfallaufnahme;
 - g) Festlegung eines Mindestanteils an Patientinnen und Patienten mit Wohnsitz im Kanton, für deren stationären Behandlungen keine Zusatzleistungen in Rechnung gestellt werden;
-- h) Bereitstellung einer unter Berücksichtigung der Betriebsgrösse und des kantonalen Bedarfs angemessenen Zahl an Aus- und Weiterbildungsplätzen für Fachleute in Berufen des Gesundheitswesens.
+- h)\* …
 
 ###### Art. 13 d) Öffentliches Beschaffungswesen
 
@@ -287,6 +287,7 @@ nGS 47–44
 | Art. 7, Abs. 2, a) | geändert | 2016-091 | 28.06.2016 | 01.01.2017 |
 | Art. 7, Abs. 2, b) | geändert | 2016-091 | 28.06.2016 | 01.01.2017 |
 | Art. 7, Abs. 2, c) | eingefügt | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 12, Abs. 1, h) | aufgehoben | 2024-050 | 24.11.2024 | 01.07.2024 |
 | Art. 24, Abs. 1 | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
 | Art. 24, Abs. 1, a) | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
 | Art. 24, Abs. 1, b) | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
@@ -313,6 +314,7 @@ nGS 47–44
 | 02.02.2021 | 01.04.2021 | Art. 24, Abs. 1, b) | geändert | 2021-026 |
 | 02.02.2021 | 01.04.2021 | Art. 24, Abs. 1, d) | geändert | 2021-026 |
 | 02.02.2021 | 01.04.2021 | Art. 24, Abs. 1, e) | eingefügt | 2021-026 |
+| 24.11.2024 | 01.07.2024 | Art. 12, Abs. 1, h) | aufgehoben | 2024-050 |
 
 [^1]: ABl 2011, 1519 ff.
 [^2]: SR 832.10.
