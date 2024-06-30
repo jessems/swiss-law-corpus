@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111"
 title: "Anmeldungs- und Registergesetz"
 lang: "de"
-version: "2021-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/111/versions/3649/show_as_json"
+version: "2024-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/111/versions/4008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Anmeldungs- und Registergesetz
 
 (ARG)
 
-Vom 19.06.2008 (Stand 01.10.2021)
+Vom 19.06.2008 (Stand 01.07.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -186,7 +186,8 @@ beschliesst:[^2]
 - m. \* die Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden,
 - n. \* die Verwaltungen der Bürgergemeinden,
 - o. \* die Verwaltungen der Zweckverbände der Bürgergemeinden,
-- p. \* die Verwaltungen der Kirchgemeinden der Landeskirchen.
+- p. \* die Verwaltungen der Kirchgemeinden der Landeskirchen,
+- q. \* die Stelle Ausbildungsbeiträge Pflege beider Basel.
 
 <sup>3</sup> Der Regierungsrat legt in der Verordnung die Abfrageberechtigungen im Einzelnen fest.
 
@@ -304,7 +305,7 @@ GS 36.0752
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16766)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21959)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -360,6 +361,9 @@ GS 36.0752
 | 20.05.2021 | 01.10.2021 | § 17e | eingefügt | GS 2021.069 |
 | 20.05.2021 | 01.10.2021 | § 17f | eingefügt | GS 2021.069 |
 | 20.05.2021 | 01.10.2021 | Anhang 1 | Inhalt geändert | GS 2021.069 |
+| 27.06.2024 | 01.07.2024 | § 14 Abs. 2, Bst. p. | geändert | GS 2024.037 |
+| 27.06.2024 | 01.07.2024 | § 14 Abs. 2, Bst. q. | eingefügt | GS 2024.037 |
+| 27.06.2024 | 01.07.2024 | Anhang 1 | Inhalt geändert | GS 2024.037 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -403,6 +407,8 @@ GS 36.0752
 | § 14 Abs. 2, Bst. n. | 03.12.2015 | 01.07.2016 | eingefügt | GS 2016.005 |
 | § 14 Abs. 2, Bst. o. | 03.12.2015 | 01.07.2016 | eingefügt | GS 2016.005 |
 | § 14 Abs. 2, Bst. p. | 03.12.2015 | 01.07.2016 | eingefügt | GS 2016.005 |
+| § 14 Abs. 2, Bst. p. | 27.06.2024 | 01.07.2024 | geändert | GS 2024.037 |
+| § 14 Abs. 2, Bst. q. | 27.06.2024 | 01.07.2024 | eingefügt | GS 2024.037 |
 | § 15 | 03.12.2015 | 01.07.2016 | Titel geändert | GS 2016.005 |
 | § 15 Abs. 1 | 03.12.2015 | 01.07.2016 | geändert | GS 2016.005 |
 | § 15 Abs. 2 | 03.12.2015 | 01.07.2016 | eingefügt | GS 2016.005 |
@@ -415,6 +421,7 @@ GS 36.0752
 | § 17f | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
 | Anhang 1 | 03.12.2015 | 01.07.2016 | Name und Inhalt geändert | GS 2016.005 |
 | Anhang 1 | 20.05.2021 | 01.10.2021 | Inhalt geändert | GS 2021.069 |
+| Anhang 1 | 27.06.2024 | 01.07.2024 | Inhalt geändert | GS 2024.037 |
 
 [^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.
