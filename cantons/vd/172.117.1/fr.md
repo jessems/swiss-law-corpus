@@ -3,132 +3,118 @@ jurisdiction: "VD"
 number: "172.117.1"
 title: "RÈGLEMENT sur la Commission de prospective"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/239841/fr"
+version: "2024-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.117.1?id=75a3b7fa-a6d3-4eab-b6c6-9c0628ef0044"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24190"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.05.2017 jusqu'au 30.06.2024 (Actuelle)
-Document généré le : 18.06.2024
-
 RÈGLEMENT
+
 sur la Commission de prospective
+
 (RCPro)
 
-172.117.1
+du 12 juin 2024
 
-du 14 décembre 2016
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 24b de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat[A]
-vu le préavis du Département des finances et des relations extérieures
+
+vu l'article 24b de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat[^1]
+
+vu le préavis du Département des finances et de l'agriculture
+
 arrête
-[A] Loi du 11.02.1970 sur l’organisation du Conseil d’Etat (BLV 172.115)
 
-Art. 1
+###### Art. 1 Objet
 
-Objet
+<sup>1</sup> Pour appuyer les autorités étatiques dans leur réflexion à long terme, il est constitué une Commission de prospective (ci-après : la Commission), conformément à l'article 24b de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat[^1].
 
-1 Pour appuyer les autorités étatiques dans leur réflexion à long terme, il est constitué une Commission
+###### Art. 2 Mission
 
-de prospective conformément à l'article 24b de la loi sur le Conseil d'Etat[A] .
+<sup>1</sup> La Commission a pour mission d'identifier les évolutions sociales, techniques, scientifiques, économiques, politiques, environnementales, culturelles et philosophiques notamment et d'en rendre compte aux autorités politiques, par l'intermédiaire d'un rapport au Conseil d'Etat.
 
-[A] Loi du 11.02.1970 sur l’organisation du Conseil d’Etat (BLV 172.115)
+<sup>2</sup> Les réflexions de la Commission contribuent à l'élaboration du programme de législature.
 
-Art. 2
+###### Art. 3 Composition
 
-Terminologie
+<sup>1</sup> La Commission est composée de 11 personnes.
 
-1 Toute désignation de personne, de statut, de fonction ou de profession utilisée dans le présent
+<sup>2</sup> Elle comprend 3 membres du Conseil d'Etat, 2 de l'administration cantonale, et 6 membres d'une délégation scientifique.
 
-règlement s'applique indiféremment aux femmes et aux hommes.
+###### Art. 4 Conseil d'Etat et administration cantonale
 
-Art. 3
+<sup>1</sup> Le Conseil d'Etat et l'administration cantonale sont représentés par 5 membres :
 
-Mission
+- 3 membres du Conseil d'Etat, dont sa présidente ou son président et la ou le ministre en charge de la statistique cantonale,
+- la chancelière ou le chancelier,
+- la cheffe ou le chef de l'office en charge de la statistique cantonale[^2].
 
-1 La Commission de prospective a pour mission d'identifier les évolutions sociales, techniques,
+<sup>2</sup> Le Conseil d'Etat désigne son troisième membre siégeant au sein de la Commission.
 
-scientifiques, économiques, politiques, environnementales, culturelles et philosophiques, et d'en rendre
-compte aux autorités politiques par l'intermédiaire du Conseil d'Etat. Ses réflexions contribuent à
-l'élaboration du programme de législature.
+###### Art. 5 Délégation scientifique
 
-Art. 4
+<sup>1</sup> La délégation scientifique est représentée par 6 membres :
 
-Composition
+- la rectrice ou le recteur de l'Université de Lausanne,
+- la présidente ou le président de l'EPFL,
+- la directrice ou le directeur de l'une des écoles de la HES-SO sises dans le Canton de Vaud,
+- ainsi que 3 membres de la communauté scientifique.
 
-1 La Commission de prospective est composée de 11 personnes : trois membres du Conseil d'Etat, dont
+<sup>2</sup> La directrice ou le directeur de l'une des écoles de la HES-SO est désigné par les hautes écoles spécialisées.
 
-le président de celui-ci, le chancelier, le recteur de l'Université de Lausanne, le président de l'EPFL, le
-directeur de l'une des écoles de la HES-SO sises dans le Canton de Vaud, désigné par cette dernière,
-trois membres désignés par le Conseil d'Etat et le chef de l'office en charge de la statistique cantonale.
-2 La composition de la Commission de prospective est soumise à la ratification du Bureau du Grand
+<sup>3</sup> Les 3 membres de la communauté scientifique sont désignés par le Conseil d'Etat.
 
-Conseil.
+<sup>4</sup> La délégation scientifique a pour mission d'accompagner les travaux de l'office en charge de la statistique cantonale et d'apporter une expertise scientifique.
 
-1
+###### Art. 6 Groupe d'accompagnement citoyen
 
-Art. 5
+<sup>1</sup> La Commission fixe les modalités de désignation des membres du groupe d'accompagnement citoyen.
 
-Présidence et vice-présidence
+<sup>2</sup> L'office en charge de la statistique cantonale désigne les membres du groupe d'accompagnement citoyen sur la base des modalités définies par la Commission.
 
-1 La Commission de prospective est présidée par le président du Conseil d'Etat. La vice-présidence est
+<sup>3</sup> Le groupe d'accompagnement citoyen est composé d'au maximum trente-cinq personnes issues de la société civile.
 
-assurée par l'un des deux autres membres du Conseil d'Etat siégeant dans la commission.
+<sup>4</sup> Il a pour mission de nourrir le travail de la Commission en apportant son expertise citoyenne.
 
-Art. 6
+<sup>5</sup> Les travaux du groupe citoyen sont animés par l'office en charge de la statistique cantonale avec l'appui d'un prestataire externe.
 
-Secrétariat
+<sup>6</sup> La restitution des travaux du groupe d'accompagnement auprès de la Commission est assurée par l'office en charge de la statistique cantonale.
 
-1 La Commission de prospective s'appuie dans son travail sur l'office en charge de la statistique
+###### Art. 7 Présidence et vice-présidence
 
-cantonale.
+<sup>1</sup> Les tâches de présidence et de vice-présidence sont assurées par deux membres du Conseil d'Etat siégeant dans la Commission.
 
-2 Ce même office assure le secrétariat de la Commission.
+<sup>2</sup> Le Conseil d'Etat désigne la présidente ou le président et la vice-présidente ou le vice-président de la Commission.
 
-Art. 7
+###### Art. 8 Organisation du travail
 
-Organisation du travail
+<sup>1</sup> Dans l'exercice de ses tâches, la Commission s'appuie sur l'office en charge de la statistique cantonale, qui exécute les travaux.
 
-1 La Commission de prospective mène ses travaux en recourant à toutes les sources d'information
+<sup>2</sup> Ce même office assure le secrétariat de la Commission.
 
-utiles à ses réflexions. Elle collabore avec tous les services et organismes, à l'intérieur ou à l'extérieur
-de l'administration cantonale, concernés par les thématiques traitées. Elle est en outre informée des
-travaux menés par la Commission cantonale de statistique.
+<sup>3</sup> Pour ses travaux, la Commission peut solliciter l'ensemble des services et organismes concernés par les thématiques traitées, à l'interne comme à l'externe de l'administration cantonale.
 
-Art. 8
+<sup>4</sup> Les travaux de la Commission sont menés sur la base de toutes les sources d'information utiles à ses réflexions, en particulier par les travaux de prospective supervisés par la Commission cantonale de statistique.
 
-Rapport
+###### Art. 9 Rapport
 
-1 La Commission de prospective présente au Conseil d'Etat un rapport au moins 6 mois avant la fin de
+<sup>1</sup> L'office en charge de la statistique cantonale synthétise le résultat des travaux dans un rapport. Il le transmet à la Commission pour validation.
 
-chaque législature. Le Conseil d'Etat le traite et le transmet au Grand Conseil, qui en prend acte, en
-même temps que le programme de législature.
+<sup>2</sup> La Commission présente ce rapport au Conseil d'Etat avant la fin de chaque législature.
 
-2 Le Conseil d'Etat s'appuie notamment sur le rapport de la Commission de prospective pour établir le
+<sup>3</sup> Le Conseil d'Etat le traite et le transmet au Grand Conseil en même temps que le programme de législature. Le Grand Conseil en prend acte.
 
-programme de la législature suivante.
+###### Art. 10 Financement
 
-Art. 9
+<sup>1</sup> La Commission est dotée d'un budget, lequel est intégré dans le budget du secrétariat général du département en charge de la statistique cantonale[^2].
 
-Financement
+###### Art. 11 Abrogation
 
-1 La Commission de prospective est dotée d'un budget, qui est intégré dans le budget du secrétariat
+<sup>1</sup> Le Règlement sur la Commission de prospective du 14 décembre 2016 est abrogé.
 
-général du département en charge de la statistique cantonale.
+###### Art. 12 Dispositions finales
 
-Art. 10
+<sup>1</sup> Le département de tutelle de l'office en charge de la statistique cantonale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juillet 2024.
 
-Abrogation
-
-1 L'arrêté instituant l'Organe de prospective du 22 août 2012 est abrogé.
-
-Art. 11
-
-Dispositions finales
-
-1 Le département en charge de la statistique cantonale est chargé de l'exécution du présent règlement
-
-qui entre en vigueur le 1er mai 2017.
-
-2
+[^1]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^2]: Voir l'organigramme de l'Etat de Vaud
