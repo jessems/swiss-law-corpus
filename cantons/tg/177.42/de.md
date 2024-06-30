@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.42"
 title: "Pensionskassenreglement"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237250/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/247711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18123"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 177.42
 
 Pensionskassenreglement (R PKTG)
-vom 12. Juni 2019 (Stand 1. Januar 2024)
+vom 12. Juni 2019 (Stand 1. Juli 2024)
 
 Erlassen von der Pensionskassenkommission der Pensionskasse Thurgau.
 
@@ -348,7 +348,7 @@ Sonderleistungen des Arbeitgebers
 Erreichen des AHV-Referenzalters eine Arbeitgeberrente, die durch den Arbeitgeber
 finanziert wird. Die Arbeitgeberrente wird entsprechend dem durchschnittlichen Beschäftigungsgrad zwischen dem 54. und 57. Altersjahr berechnet. Bei einem Eintritt
 nach dem 54. Altersjahr erfolgt die Berechnung aufgrund der 3 Jahre nach dem Eintritt. Die Kürzungsbedingungen gemäss § 30 Abs. 3 bis Abs. 5 gelten sinngemäss,
-vorbehalten bleibt § 78. *
+vorbehalten bleibt § 79. *
 
 5. Leistungen
 § 18
@@ -1106,9 +1106,13 @@ Einschränkungen von Vorbezügen für Wohneigentum zur Amortisation bestehender 
 2 Die Arbeitgeber können auf Arbeitgeberbeitragsreserven einen Verwendungsverzicht erklären.
 § 65
 Sanierungs- und Beteiligungsmechanismus
-1 Die Pensionskassenkommission entscheidet über die Höhe der Verzinsung der
-Sparguthaben und der Sanierungsbeiträge. Der Sanierungs- und Beteiligungsplan
-wird regelmässig überprüft.
+1 Die Pensionskassenkommission entscheidet über die Verzinsung der Sparguthaben
+und die Sanierungsbeiträge. Der Sanierungs- und Beteiligungsplan nach Anhang 8
+wird regelmässig überprüft. *
+1bis Der für die Festlegung der Sanierungsbeiträge massgebende Deckungsgrad nach
+Anhang 8 entspricht grundsätzlich dem Deckungsgrad per Ende des Kalenderjahres
+gemäss der von der Pensionskassenkommission testierten Jahresrechnung. Falls der
+aufgrund der Vermögensveränderungen fortgeschriebene Deckungsgrad per 30. November des Folgejahrs höher ist, werden allfällige Sanierungsbeiträge auf Basis dieses Deckungsgrads berechnet. Allfällige Sanierungsbeiträge werden ab dem 1. Januar des übernächsten Kalenderjahres erhoben. *
 2 Die Pensionskassenkommission kann bei einer Überdeckung vom Beteiligungskonzept gemäss Anhang 8 abweichen, wenn regulatorische oder ökonomische Gründe dies erfordern. *
 § 66
 Verteilung nach verschiedenen Gruppen
@@ -1132,7 +1136,14 @@ allfällige Arbeitnehmer-Sanierungsbeiträge
 § 67
 Delegiertenversammlung
 1 Es gibt 50 Delegierte. 25 vertreten die Arbeitnehmer, 25 vertreten die Arbeitgeber.
-2 Bestimmung der Arbeitnehmervertreter:
+
+28
+
+R PKTG
+
+177.42
+
+Bestimmung der Arbeitnehmervertreter:
 1.
 13 durch personalthurgau aus den Arbeitnehmerinnen und Arbeitnehmern des
 Kantons oder der angeschlossenen Arbeitgeber (§ 2 Abs. 1 Ziff. 1 und Ziff. 3),
@@ -1142,15 +1153,7 @@ wobei die einzelnen Gruppierungen angemessen zu berücksichtigen sind
 3.
 1 durch den Verband der Kantonspolizei Thurgau aus den Mitarbeitenden der
 Kantonspolizei
-
-28
-
-R PKTG
-
-177.42
-
 4.
-
 9 durch die Berufsorganisation Bildung Thurgau aus den Lehrpersonen an den
 thurgauischen Volksschulen (§ 2 Abs. 1 Ziff. 3), wobei die Stufen und Fachschaften angemessen zu berücksichtigen sind
 5.
@@ -1176,19 +1179,14 @@ einberufen. Die Delegiertenversammlung wird mindestens 45 Tage im Voraus angekü
 mindestens 30 Tage vor der Delegiertenversammlung schriftlich an die Präsidentin
 oder den Präsidenten zu richten. Die Einladungen müssen mindestens 10 Tage vor
 der Versammlung versandt werden. Die Präsidentin oder der Präsident der Pensionskassenkommission führt den Vorsitz.
+2
+
 § 68
 Pensionskassenkommission
 1 Die Pensionskassenkommission ist das oberste Organ der PKTG. Sie nimmt insbesondere die unübertragbaren und unentziehbaren Aufgaben gemäss Art. 51a Abs. 2
 BVG wahr. Sie ist befugt, in wichtigen Kassenangelegenheiten Experten und Expertinnen zur Beratung beizuziehen.
 2 Die Pensionskassenkommission setzt sich aus mindestens acht Mitgliedern zusammen. Arbeitnehmer und Arbeitgeber sind zu gleichen Teilen vertreten. Die Gruppierungen gemäss § 2 sind, soweit möglich, zu berücksichtigen. Die Zugehörigkeit zum
 Kreis der Versicherten gemäss § 2 ist nicht erforderlich. *
-3 Die Arbeitgebervertreter werden durch die Arbeitgeber bestimmt.
-4 Die Nomination und Wahl der Arbeitnehmervertreter der Pensionskassenkommission erfolgt wie folgt:
-1.
-Die Nomination erfolgt durch die Verbände personalthurgau und Bildung
-Thurgau
-2.
-Die Wahl bedarf einer Mehrheit der an der Delegiertenversammlung anwesenden Arbeitnehmer-Delegierten
 
 29
 
@@ -1196,13 +1194,21 @@ Die Wahl bedarf einer Mehrheit der an der Delegiertenversammlung anwesenden Arbe
 
 R PKTG
 
-Die Amtsdauer beträgt vier Jahre, maximal bis zum PK-Referenzalter gemäss § 11.
+Die Arbeitgebervertreter werden durch die Arbeitgeber bestimmt.
+Die Nomination und Wahl der Arbeitnehmervertreter der Pensionskassenkommission erfolgt wie folgt:
+1.
+Die Nomination erfolgt durch die Verbände personalthurgau und Bildung
+Thurgau
+2.
+Die Wahl bedarf einer Mehrheit der an der Delegiertenversammlung anwesenden Arbeitnehmer-Delegierten
+5 Die Amtsdauer beträgt vier Jahre, maximal bis zum PK-Referenzalter gemäss § 11.
 Die Wiederwahl ist möglich. *
 6 Die Pensionskassenkommission konstituiert sich selbst. Sie bestimmt jeweils für
 zwei Jahre eine Präsidentin oder einen Präsidenten, eine Vizepräsidentin oder einen
 Vizepräsidenten und weitere zeichnungsberechtigte Mitglieder. Die Wiederwahl ist
 möglich.
-5
+3
+4
 
 § 69
 Beschlussfassung und Delegation
@@ -1226,11 +1232,6 @@ nimmt mit beratender Stimme an den Sitzungen teil
 3.
 ist im Zusammenhang mit der Pensionskassenkommission für die Aus- und
 Weiterbildung der Mitglieder der Organe der PKTG sowie der Mitarbeiterinnen und Mitarbeiter der Pensionskassenverwaltung besorgt
-§ 71
-Unterschriftenregelung
-1 Kollektivunterschrift zu zweien unter sich oder mit dem Direktor oder der Direktorin haben die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die zeichnungsberechtigten Mitglieder der Pensionskassenkommission.
-2 Die Pensionskassenkommission regelt die Zeichnungsberechtigung der einzelnen
-Personen der Pensionskassenverwaltung.
 
 30
 
@@ -1238,6 +1239,11 @@ R PKTG
 
 177.42
 
+§ 71
+Unterschriftenregelung
+1 Kollektivunterschrift zu zweien unter sich oder mit dem Direktor oder der Direktorin haben die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die zeichnungsberechtigten Mitglieder der Pensionskassenkommission.
+2 Die Pensionskassenkommission regelt die Zeichnungsberechtigung der einzelnen
+Personen der Pensionskassenverwaltung.
 § 72
 Revisionsstelle und Experte
 1 Die Pensionskassenkommission bestimmt jährlich die Revisionsstelle (Art. 52a
@@ -1260,16 +1266,18 @@ Vorsorgeverhältnisses wesentlichen Tatsachen vollständig und wahrheitsgetreu A
 3 Die PKTG lehnt jede Haftung für allfällige nachteilige Folgen ab, die sich aus einer
 Verletzung der Auskunfts- und Meldepflichten ergeben. Erwächst der PKTG aus einer solchen Pflichtverletzung ein Schaden, macht die Pensionskassenkommission
 die fehlbare Person hierfür haftbar. Es obliegt dem Ermessen der Pensionskassenkommission darauf zu verzichten.
-4 Nach dem 18. Geburtstag haben Bezügerinnen und Bezüger von PensioniertenKinderrenten jährlich zur Bestätigung ihres Anspruchs auf die Rente unaufgefordert
-eine Bestätigung der AHV über die Ausrichtung einer AHV-Kinderrente einzureichen.
-5 Die PKTG fordert zu hohe oder zu Unrecht bezogene Leistungen zurück, insbesondere bei Verletzung der Auskunfts- und Meldepflicht. Sie kann ihre Forderungen
-auch mit ihren Leistungen verrechnen.
 
 31
 
 177.42
 
 R PKTG
+
+Nach dem 18. Geburtstag haben Bezügerinnen und Bezüger von PensioniertenKinderrenten jährlich zur Bestätigung ihres Anspruchs auf die Rente unaufgefordert
+eine Bestätigung der AHV über die Ausrichtung einer AHV-Kinderrente einzureichen.
+5 Die PKTG fordert zu hohe oder zu Unrecht bezogene Leistungen zurück, insbesondere bei Verletzung der Auskunfts- und Meldepflicht. Sie kann ihre Forderungen
+auch mit ihren Leistungen verrechnen.
+4
 
 14. Rechtsmittel
 § 75
@@ -1319,6 +1327,20 @@ lage
 0.52%
 0.52%
 0.52%
+
+32
+
+R PKTG
+
+177.42
+
+Jahrgang Aufwer- am
+am
+am
+am
+am
+tungsein- 1.1.2020 1.1.2021 1.1.2022 1.1.2023 1.1.2024
+lage
 1966
 3.50%
 0.70%
@@ -1389,20 +1411,6 @@ lage
 2.27%
 2.27%
 2.27%
-
-32
-
-R PKTG
-
-177.42
-
-Jahrgang Aufwer- am
-am
-am
-am
-am
-tungsein- 1.1.2020 1.1.2021 1.1.2022 1.1.2023 1.1.2024
-lage
 1956
 11.35%
 2.27%
@@ -1447,10 +1455,10 @@ massgebenden früheren Reglement. Vorbehalten bleiben die § 35 bis § 40.
 2 Künftige Renten, deren Berechnung auf einer am 31. Dezember 2019 bereits laufenden Rente basiert, werden nach den Ansätzen des bis 31. Dezember 2019 gültigen Reglementes bestimmt.
 § 79
 Arbeitgeberrente für Angehörige des Polizeikorps
-1 Bei einer Pensionierung vor dem 62. Altersjahr erhalten Angehörige des Polizeikorps mit Jahrgang 1969 und älter eine Arbeitgeberrente gemäss § 17 Abs. 2 in der
-Höhe von Fr. 2'370 pro Monat. Die Zusatzrente gemäss § 29 wird angerechnet. Die
-Summe der Arbeitgeberrenten kann den maximalen Betrag von Fr. 85'320 nicht
-übersteigen.
+1 Bei einer Pensionierung vor dem 62. Altersjahr erhalten Angehörige des Polizeikorps mit Jahrgang 1969 und älter eine Arbeitgeberrente gemäss § 17 Abs. 2. Die
+Zusatzrente gemäss § 29 wird angerechnet. Die Summe der Arbeitgeberrenten kann
+die monatliche Arbeitgeberrente gemäss § 17, hochgerechnet auf drei Jahre, nicht
+übersteigen. *
 § 80 *
 Invalidenrenten mit Leistungsbeginn vor dem 1. Januar 2022
 1 Für Bezüger von Invalidenleistungen, deren Anspruch auf Invalidenleistungen vor
@@ -1489,6 +1497,7 @@ Erlass
 § 16 Abs. 6
 § 16 Abs. 7
 § 17 Abs. 2
+§ 17 Abs. 2
 § 19 Abs. 1
 § 19 Abs. 3
 § 20 Abs. 1bis
@@ -1507,7 +1516,6 @@ Erlass
 § 23 Abs. 5
 § 24 Abs. 1
 § 24 Abs. 1
-§ 24 Abs. 2
 § 24 Abs. 2
 
 34
@@ -1537,6 +1545,7 @@ Beschluss
 09.12.2020
 09.12.2020
 07.11.2022
+18.09.2024
 06.12.2023
 07.11.2022
 07.11.2022
@@ -1556,7 +1565,6 @@ Beschluss
 07.11.2022
 06.12.2023
 07.11.2022
-06.12.2023
 
 Inkrafttreten
 01.01.2020
@@ -1583,6 +1591,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2023
+01.07.2024
 01.01.2024
 01.01.2023
 01.01.2023
@@ -1602,7 +1611,6 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2023
-01.01.2024
 
 Änderung
 Erstfassung
@@ -1631,6 +1639,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1648,7 +1657,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 Amtsblatt
 41/2019
@@ -1675,6 +1683,7 @@ Amtsblatt
 53/2020
 53/2020
 45/2022
+48/2024
 52/2023
 45/2022
 45/2022
@@ -1694,13 +1703,13 @@ Amtsblatt
 45/2022
 52/2023
 45/2022
-52/2023
 
 177.42
 
 R PKTG
 
 Element
+§ 24 Abs. 2
 § 24 Abs. 3
 § 24 Abs. 3
 § 26 Abs. 2
@@ -1726,11 +1735,14 @@ Element
 § 50 Abs. 3bis
 § 50 Abs. 3bis
 § 63 Abs. 3
+§ 65 Abs. 1
+§ 65 Abs. 1bis
 § 65 Abs. 2
 § 68 Abs. 2
 § 68 Abs. 5
 § 69 Abs. 1
 § 69 Abs. 2
+§ 79 Abs. 1
 § 80
 Anhang 1
 Anhang 1
@@ -1740,6 +1752,7 @@ Anhang 2
 Anhang 2
 
 Beschluss
+06.12.2023
 07.11.2022
 06.12.2023
 08.06.2022
@@ -1765,11 +1778,14 @@ Beschluss
 09.12.2020
 06.12.2023
 09.12.2020
+18.09.2024
+18.09.2024
 31.05.2023
 06.12.2023
 06.12.2023
 06.12.2023
 06.12.2023
+18.09.2024
 09.06.2021
 12.06.2019
 07.11.2022
@@ -1779,6 +1795,7 @@ Beschluss
 07.11.2022
 
 Inkrafttreten
+01.01.2024
 01.01.2023
 01.01.2024
 01.07.2022
@@ -1804,11 +1821,14 @@ Inkrafttreten
 01.01.2021
 01.01.2024
 01.01.2021
+01.07.2024
+01.07.2024
 01.01.2023
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
+01.07.2024
 01.01.2022
 01.01.2020
 01.01.2023
@@ -1821,30 +1841,19 @@ Anhang 2
 Anhang 3
 Anhang 3
 Anhang 4
-Anhang 5
-Anhang 5
 
 06.12.2023
 12.06.2019
 12.06.2019
 12.06.2019
-12.06.2019
-06.12.2023
 
 01.01.2024
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2024
-
-Anhang 6
-
-12.06.2019
-
 01.01.2020
 
 Änderung
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1870,7 +1879,10 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1886,13 +1898,10 @@ geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
-eingefügt
-eingefügt
-Name und Inhalt
-geändert
 eingefügt
 
 Amtsblatt
+52/2023
 45/2022
 52/2023
 25/2022
@@ -1918,11 +1927,14 @@ Amtsblatt
 53/2020
 52/2023
 53/2020
+48/2024
+48/2024
 25/2023
 52/2023
 52/2023
 52/2023
 52/2023
+48/2024
 50/2021
 41/2019
 45/2022
@@ -1934,14 +1946,26 @@ Amtsblatt
 41/2019
 51/2019
 41/2019
-41/2019
-52/2023
-41/2019
 
 35
 
 177.42
+
+R PKTG
+
 Element
+Anhang 5
+Anhang 5
+
+Beschluss
+12.06.2019
+06.12.2023
+
+Inkrafttreten
+01.01.2020
+01.01.2024
+
+Anhang 6
 Anhang 6
 Anhang 7
 Anhang 7
@@ -1949,11 +1973,7 @@ Anhang 8
 Anhang 9
 Anhang 9
 
-36
-
-R PKTG
-
-Beschluss
+12.06.2019
 06.12.2023
 12.06.2019
 06.12.2023
@@ -1961,7 +1981,7 @@ Beschluss
 09.06.2021
 06.12.2023
 
-Inkrafttreten
+01.01.2020
 01.01.2024
 01.01.2020
 01.01.2024
@@ -1969,7 +1989,13 @@ Inkrafttreten
 01.01.2022
 01.01.2024
 
+36
+
 Änderung
+eingefügt
+Name und Inhalt
+geändert
+eingefügt
 Inhalt geändert
 eingefügt
 Inhalt geändert
@@ -1978,6 +2004,9 @@ eingefügt
 Inhalt geändert
 
 Amtsblatt
+41/2019
+52/2023
+41/2019
 52/2023
 41/2019
 52/2023
