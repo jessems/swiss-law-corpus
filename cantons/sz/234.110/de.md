@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "234.110"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/84645/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/255156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17147"
 format: "pdf-layout"
 ---
@@ -32,7 +32,7 @@ Dieses Gesetz ordnet das Verfahren für den Erlass, die Abänderung oder die Auf
 - a) für die Anfechtung von Anordnungen, welche Organe anderer als der in § 1 Buchstabe a bezeichneten öffentlich-rechtlichen Körperschaften treffen;
 - b) für die durch besondere Vorschriften vorgesehene Anfechtung von Wahlen und Volksabstimmungen.
 
-<sup>2</sup> Für die Beurteilung von Streitigkeiten aus öffentlich-rechtlichen Verträgen sind die §§ 67-70 anwendbar.
+<sup>2</sup> Für die Beurteilung von Streitigkeiten aus öffentlich-rechtlichen Verträgen sind die §§ 67 bis 70 anwendbar.
 
 ###### § 3[^3] c) Ausnahmen
 
@@ -408,9 +408,7 @@ Die Rechtsmittelinstanz kann auf Antrag der Vorinstanz oder der Parteien oder vo
 
 ###### § 44 1. Zulässigkeit
 
-Verfügungen, Entscheide und die in § 36 Abs. 1 Buchstabe b erwähnten Zwischenbescheide einer Verwaltungsbehörde können durch Verwaltungsbeschwer-
-
-de bei der zuständigen Rechtsmittelinstanz angefochten werden, wenn:
+Verfügungen, Entscheide und die in § 36 Abs. 1 Buchstabe b erwähnten Zwischenbescheide einer Verwaltungsbehörde können durch Verwaltungsbeschwerde bei der zuständigen Rechtsmittelinstanz angefochten werden, wenn:
 
 - a) sie nicht durch Rechtssatz ausdrücklich als endgültig erklärt werden;
 - b) sie nicht durch Einsprache oder verwaltungsgerichtliche Beschwerde angefochten werden können.
@@ -505,7 +503,7 @@ Mit der Verwaltungsgerichtsbeschwerde können beim Verwaltungsgericht angefochte
 - a) es als erste kantonale Beschwerdeinstanz zu entscheiden hat, und es sich nicht um Verfügungen des Regierungsrates handelt;
 - b) sich die Beschwerde gegen eine Verfügung im Sinne von § 9 Abs. 2 richtet oder die Beschwerde gemäss § 52 überwiesen wird;
 - c) die Beschwerde sich gegen Vollstreckungsandrohungen, Vollstreckungsverfügungen oder Disziplinarmassnahmen richtet;
-- d) die Beschwerde sich gegen Diskriminierungen in einem öffentlichrechtlichen Arbeitsverhältnis richtet.
+- d) die Beschwerde sich gegen Diskriminierungen in einem öffentlich-rechtlichen Arbeitsverhältnis richtet.
 
 <sup>3</sup> Vorbehalten bleibt § 46 Abs. 2.
 
@@ -650,6 +648,8 @@ Die Klage wird durch eine schriftliche Eingabe beim Verwaltungsgericht anhängig
 
 <sup>2</sup> Obsiegt die Behörde im Rechtsmittelverfahren, so wird der von ihr vertretenen juristischen Person keine Parteientschädigung zugesprochen. Soweit jedoch Bezirke, Gemeinden und Körperschaften des kantonalen öffentlichen Rechts sich im Verfahren anwaltschaftlich vertreten lassen, findet Abs. 1 Anwendung.
 
+<sup>3</sup> Ausnahmsweise spricht die Behörde der obsiegenden Partei auf deren Antrag vollen Parteikostenersatz zu, wenn die Partei nachweist, dass die Einsprache oder das Rechtsmittel offensichtlich rechtsmissbräuchlich erhoben wurde.
+
 ###### § 75[^41] 5. Unentgeltliche Rechtspflege
 
 <sup>1</sup> Ist eine Partei bedürftig und erscheint das Verfahren nicht als aussichtslos, so befreit sie die Behörde auf Antrag ganz oder teilweise von der Kostentragung und der Kostenvorschusspflicht.
@@ -784,22 +784,24 @@ Der Regierungsrat holt die vom Bundesrecht vorgeschriebenen Genehmigungen dieses
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^62]
 
-Übergangsbestimmung zur Änderung vom 17. März 1988
+## Übergangsbestimmung zur Änderung vom 17. März 1988
 
 <sup>1</sup> Die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren sind nach den Vorschriften der bisherigen Verordnung über die Verwaltungsrechtspflege zu Ende zu führen.
 
 <sup>2</sup> Personen, die seit mindestens fünf Jahren vor der Revision dieses Erlasses selbständig und gewerbsmässig als Steuerberater im Kanton Schwyz tätig sind, werden auch weiterhin zur berufsmässigen Vertretung in Sozialversicherungs- und Steuersachen zugelassen, sofern sie sich über einen untadeligen Leumund ausweisen können und innert Jahresfrist beim Verwaltungsgericht ein Registrierungsgesuch stellen.
 
-Übergangsbestimmung zur Änderung vom 14. Dezember 1995 Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden nach bisherigem Recht zu Ende geführt. Für Verfügungen und Entscheide, welche nach Inkrafttreten der revidierten Verordnungen eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
+## Übergangsbestimmung zur Änderung vom 14. Dezember 1995
 
-Übergangsbestimmung zur Änderung vom 24. Oktober 2007
+Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden nach bisherigem Recht zu Ende geführt. Für Verfügungen und Entscheide, welche nach Inkrafttreten der revidierten Verordnungen eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
+
+## Übergangsbestimmung zur Änderung vom 24. Oktober 2007
 
 <sup>1</sup> Auf die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren ist das neue Recht anwendbar.
 
 <sup>2</sup> Für Verfügungen und Entscheide, welche nach Inkrafttreten der revidierten Verordnung eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-455 mit Änderungen vom 4. Dezember 1975 (GS 16-727), vom 14. Mai 1987 (GS 17-704), vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezember 1995 (GS 19-77), vom 8. Mai 1996 (GS 19-118), vom 26. Juni 1997 (GS 19-198), vom 10. Februar 1999 (GS 19-382), vom 22. März 2000 (GS 19-567), vom 29. Mai 2002 (AnwV; Abl 2002 923), vom 24. Oktober 2007 (GS 21-148), vom 18. November 2009 (Justizverordnung, GS 22-82v), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7c), vom 25. März 2015 (WAG, GS 24-29a) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9j).
-[^2]: Abs. 1 Ingress in der Verfassung vom 17. März 1988.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-455 mit Änderungen vom 4. Dezember 1975 (GS 16-727), vom 14. Mai 1987 (GS 17-704), vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezember 1995 (GS 19-77), vom 8. Mai 1996 (GS 19-118), vom 26. Juni 1997 (GS 19-198), vom 10. Februar 1999 (GS 19-382), vom 22. März 2000 (GS 19-567), vom 29. Mai 2002 (AnwV; Abl 2002 923), vom 24. Oktober 2007 (GS 21-148), vom 18. November 2009 (Justizverordnung, GS 22-82v), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7c), vom 25. März 2015 (WAG, GS 24-29a), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9j) und vom 27. März 2024 (PBG, GS 27-31a).
+[^2]: Abs. 1 Ingress in der Fassung vom 17. März 1988.
 [^3]: Bst. a in der Fassung vom 14. Dezember 1995, Bst. b in der Fassung vom und Bst. c aufgehoben am 24. Oktober 2007.
 [^4]: Fassung vom 18. November 2009.
 [^5]: Abs. 2 (neu) in der Fassung vom 17. März 1988; der bisherige Abs. 2 wird zu Abs. 3.
@@ -837,7 +839,7 @@ Der Regierungsrat holt die vom Bundesrecht vorgeschriebenen Genehmigungen dieses
 [^37]: Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 neu eingefügt am 24. Oktober 2007.
 [^38]: Abs. 4 neu eingefügt am 17. März 1988.
 [^39]: Abs. 3 in der Fassung vom 17. März 1988.
-[^40]: Fassung vom 17. März 1988.
+[^40]: Fassung vom 17. März 1988; Abs. 3 neu eingefügt am 27. März 2024.
 [^41]: Abs. 1 und 3 in der Fassung vom 17. März 1988; Abs. 2 in der Fassung vom 25. Oktober 2017.
 [^42]: SRSZ 280.110.
 [^43]: Abs. 2 in der Fassung vom 18. November 2009.
@@ -859,4 +861,4 @@ Der Regierungsrat holt die vom Bundesrecht vorgeschriebenen Genehmigungen dieses
 [^59]: SRSZ 711.110; GS 19-603.
 [^60]: SRSZ 712.110; GS 19-580.
 [^61]: Fassung vom 17. Dezember 2013.
-[^62]: Am 1. Januar 1975 in Kraft getreten; Änderungen vom 14. Mai 1987 am 1. September 1988 (Abl 1988 673), vom 17. März 1988 am 1. Februar 1989 (GS 17-777), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 8. Mai 1996 am 1. Juli 1996 (Abl 1996 900), vom 26. Juni 1997 am 1. Januar 1999 (Abl 1998 1774), vom 10. Februar 1999 am 1. Juli 2000 (Abl 2000 845), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 29. Mai 2002 am 1. September 2002 (GS 20-224), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906), vom 25. März 2015 am 1. Januar 2017 (Abl 2016 2674) und vom 25. Oktober 2017 am 1. Februar 2018 in Kraft getreten.
+[^62]: Am 1. Januar 1975 in Kraft getreten; Änderungen vom 14. Mai 1987 am 1. September 1988 (Abl 1988 673), vom 17. März 1988 am 1. Februar 1989 (GS 17-777), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 8. Mai 1996 am 1. Juli 1996 (Abl 1996 900), vom 26. Juni 1997 am 1. Januar 1999 (Abl 1998 1774), vom 10. Februar 1999 am 1. Juli 2000 (Abl 2000 845), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 29. Mai 2002 am 1. Sep-tember 2002 (GS 20-224), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906), vom 25. März 2015 am 1. Januar 2017 (Abl 2016 2674), vom 25. Oktober 2017 am 1. Februar 2018 und vom 27. März 2024 am 1. Juli 2024 (Abl 2024 1522) in Kraft getreten.
