@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/2512/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/3409/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Dekret<br>über Gebühren für Amtshandlungen der Gemeinden \*
 
 (Gemeindegebührendekret, GGebD)
 
-Vom 28.10.1975 (Stand 01.01.2018)
+Vom 28.10.1975 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 82 Abs. 1 lit. f der Kantonsverfassung, § 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^1] sowie § 41 Abs. 1 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^2], \*
+gestützt auf § 82 Abs. 1 lit. f der Kantonsverfassung, die §§ 8 Abs. 2<sup>bis</sup>, 11 Abs. 3 und 121 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^1], § 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2] sowie § 41 Abs. 1 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^3], \*
 
 beschliesst:
 
@@ -84,11 +84,19 @@ beschliesst:
 
 ###### § 13 \* …
 
+###### § 13a \*
+
+<sup>1</sup> Das Regionale Zivilstandsamt erhebt für die Bearbeitung eines Antrags gemäss den §§ 8 Abs. 2<sup>bis</sup>, 11 Abs. 3 oder 121 des Gemeindegesetzes folgende Gebühren:
+
+- a) von Einzelpersonen
+- b) von Eltern mit ihren minderjährigen Kindern
+- c) von Ehepaaren oder Paaren in eingetragener Partnerschaft
+
 # 6. Betreibungsamt
 
 ###### § 14
 
-<sup>1</sup> Für die Zustellung aussergerichtlicher Vorkehren, wie Kündigungen, Aufforderungen und Anzeigen, die auf amtlichem Wege durch die Betreibungsämter vorgenommen werden, findet sinngemäss die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^3] Anwendung. \*
+<sup>1</sup> Für die Zustellung aussergerichtlicher Vorkehren, wie Kündigungen, Aufforderungen und Anzeigen, die auf amtlichem Wege durch die Betreibungsämter vorgenommen werden, findet sinngemäss die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^4] Anwendung. \*
 
 - a) \* …
 - b) \* …
@@ -123,7 +131,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Dekret tritt acht Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
 
-<sup>2</sup> Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer Beamten, Angestellten und Kommissionen vom 26. September 1967[^4] ist aufgehoben.
+<sup>2</sup> Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer Beamten, Angestellten und Kommissionen vom 26. September 1967[^5] ist aufgehoben.
 
 Aarau, den 28. Oktober 1975
 
@@ -179,6 +187,8 @@ Bd. 9 S. 221
 | 06.12.2011 | 01.01.2013 | § 3 Abs. 1 | aufgehoben | 2012/6-04 |
 | 06.12.2011 | 01.01.2013 | § 6 Abs. 1 | aufgehoben | 2012/6-04 |
 | 27.06.2017 | 01.01.2018 | Ingress | geändert | 2017/9-11 |
+| 12.09.2023 | 01.07.2024 | Ingress | geändert | 2024/03-04 |
+| 12.09.2023 | 01.07.2024 | § 13a | eingefügt | 2024/03-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -189,6 +199,7 @@ Bd. 9 S. 221
 | Ingress | 24.11.2009 | 01.01.2010 | geändert | 2009 S. 501 |
 | Ingress | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | Ingress | 27.06.2017 | 01.01.2018 | geändert | 2017/9-11 |
+| Ingress | 12.09.2023 | 01.07.2024 | geändert | 2024/03-04 |
 | § 1 | 16.11.1999 | 01.01.2000 | totalrevidiert | 1999 S. 374 |
 | § 2 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | § 2a | 03.05.2011 | 01.07.2011 | eingefügt | 2011/3-25 |
@@ -209,6 +220,7 @@ Bd. 9 S. 221
 | § 11 | 23.02.2005 | 01.05.2005 | aufgehoben | 2005 S. 113 |
 | § 12 | 16.11.1999 | 01.01.2000 | aufgehoben | 1999 S. 374 |
 | § 13 | 06.12.1988 | 01.02.1989 | aufgehoben | Bd. 12 S. 733 |
+| § 13a | 12.09.2023 | 01.07.2024 | eingefügt | 2024/03-04 |
 | § 14 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | § 14 Abs. 1, lit. a) | 03.05.2011 | 01.07.2011 | aufgehoben | 2011/3-25 |
 | § 14 Abs. 1, lit. b) | 03.05.2011 | 01.07.2011 | aufgehoben | 2011/3-25 |
@@ -221,7 +233,8 @@ Bd. 9 S. 221
 | § 16a | 16.11.1999 | 01.01.2000 | eingefügt | 1999 S. 374 |
 | § 17 | 11.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 395 |
 
-[^1]: SAR 210.300
-[^2]: SAR 251.200
-[^3]: SR 281.35
-[^4]: AGS Bd. 6 S. 685
+[^1]: SAR 171.100
+[^2]: SAR 210.300
+[^3]: SAR 251.200
+[^4]: SR 281.35
+[^5]: AGS Bd. 6 S. 685
