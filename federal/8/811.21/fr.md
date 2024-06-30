@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/16"
 title: "Loi fédérale du 30 septembre 2016 sur les professions de la santé (LPSan)"
 short: "LPSan"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-16-20230901-fr-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-16-20240701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les professions de la santé[^1]*
 
 (LPSan)
 
-du 30 septembre 2016 (État le 1<sup>er</sup> septembre 2023)
+du 30 septembre 2016 (État le 1<sup>er</sup> juillet 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -345,9 +345,33 @@ Les personnes suivantes doivent être enregistrées:
 
 <sup>3</sup> Si les émoluments ne couvrent pas les coûts effectifs de la tenue du registre, le solde est payé à parts égales par la Confédération et les cantons. La part des coûts incombant aux cantons est répartie entre eux en fonction de leur population.
 
-# Chapitre 7 Aides financières
+# Chapitre 7[^16] Aides financières
 
-###### Art. 29 et 30[^16]
+###### Art. 29 Promotion de l’efficience dans le domaine des soins médicaux de base
+
+<sup>1</sup>
+
+La Confédération peut, dans le cadre des crédits alloués, octroyer des aides financières aux hautes écoles et aux autres institutions du domaine des hautes écoles visées à l’art. 2 LEHE[^17] ainsi qu’à d’autres organes publics et privés pour la réalisation de projets:
+
+- a. qui contribuent, dans le cadre de la formation et de l’exercice de la profession, à promouvoir l’efficience dans le domaine des soins médicaux de base, en particulier l’interprofessionnalité;
+- b. qui possèdent un caractère exemplaire suprarégional, et
+- c. qui sont assortis d’une évaluation.
+
+<sup>2</sup> Les hautes écoles et autres institutions du domaine des hautes écoles ainsi que les autres organes publics et privés qui reçoivent les aides financières visées à l’al. 1, mettent les résultats de l’évaluation à la disposition de la Confédération.
+
+<sup>3</sup> Les demandes d’aides financières sont déposées auprès de l’OFSP. Celui-ci accorde l’aide financière sur la base de contrats de prestations ou au moyen d’une décision.
+
+<sup>4</sup> L’aide financière couvre au maximum la moitié des coûts imputables du projet, évaluation incluse.
+
+<sup>5</sup> L’aide financière est octroyée durant trois ans au maximum.
+
+<sup>6</sup> Le Conseil fédéral règle la détermination des aides financières ainsi que la procédure d’octroi de subventions.
+
+###### Art. 30 Financement
+
+<sup>1</sup> L’Assemblée fédérale décide, sous la forme d’un crédit d’engagement pluriannuel, du montant maximal des aides financières de la Confédération conformément à l’art. 29.
+
+<sup>2</sup> S’il est prévisible que les aides demandées excéderont les moyens à disposition, le DFI dresse une liste des priorités, en veillant à assurer une répartition régionale équilibrée des moyens.
 
 # Chapitre 8 Dispositions finales
 
@@ -373,13 +397,13 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>4</sup> Les filières d’études au sens de l’art. 2, al. 2, let. a, qui existaient déjà à l’entrée en vigueur de la présente loi doivent être accréditées dans les sept années qui suivent ladite entrée en vigueur.
 
-<sup>5</sup> Les hautes écoles qui étaient reconnues comme ayant droit à une subvention en vertu de la loi du 8 octobre 1999 sur l’aide aux universités[^17] ou de la loi du 6 octobre 1995 sur les hautes écoles spécialisées[^18] peuvent faire accréditer leurs filières d’études jusqu’au 31 décembre 2022, même si elles ne satisfont pas aux conditions prévues à l’art. 7, let. a.
+<sup>5</sup> Les hautes écoles qui étaient reconnues comme ayant droit à une subvention en vertu de la loi du 8 octobre 1999 sur l’aide aux universités[^18] ou de la loi du 6 octobre 1995 sur les hautes écoles spécialisées[^19] peuvent faire accréditer leurs filières d’études jusqu’au 31 décembre 2022, même si elles ne satisfont pas aux conditions prévues à l’art. 7, let. a.
 
-<sup>6</sup> ...[^19]
+<sup>6</sup> Les art. 29 et 30 demeurent applicables aux demandes acceptées pendant leur durée de validité.[^20]
 
 ###### Art. 35 Dispositions de coordination
 
-Les coordinations avec la modification du 20 mars 2015 de la loi sur les professions médicales[^20] se trouvent au ch. 4 de l’annexe.
+Les coordinations avec la modification du 20 mars 2015 de la loi sur les professions médicales[^21] se trouvent au ch. 4 de l’annexe.
 
 ###### Art. 36 Référendum et entrée en vigueur
 
@@ -389,7 +413,7 @@ Les coordinations avec la modification du 20 mars 2015 de la loi sur les profess
 
 <sup>3</sup> Les art. 29 et 30 sont applicables pendant quatre ans à compter de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2020[^21]<br>Art. 29, 30 et 34, al. 6: entrent ultérieurement en vigueur.
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2020[^22]<br>Art. 29, 30 et 34, al. 6: entrent ultérieurement en vigueur.
 
 Annexe
 
@@ -399,7 +423,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^22]
+...[^23]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -416,10 +440,11 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^13]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 72 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^14]: Nouvelle teneur selon l’annexe ch. 24 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^15]: Nouvelle teneur selon l’annexe ch. 24 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^16]: Entrent en vigueur ultérieurement (RO 2020 57).
-[^17]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 ch. I 10, 2014 4103 annexe ch. I 1]
-[^18]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11, 2014 4103 annexe ch. I 2]
-[^19]: Entre en vigueur ultérieurement (RO 2020 57).
-[^20]: RO 2015 5081
-[^21]: ACF du 13 déc. 2019
-[^22]: Les mod. peuvent être consultées au RO 2020 57.
+[^16]: En vigueur du 1er juil. 2024 au 30 juin 2028 (RO 2024 216).
+[^17]: RS 414.20
+[^18]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 ch. I 10, 2014 4103 annexe ch. I 1]
+[^19]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11, 2014 4103 annexe ch. I 2]
+[^20]: En vigueur depuis le 1er juil. 2024 (RO 2024 216).
+[^21]: RO 2015 5081
+[^22]: ACF du 13 déc. 2019
+[^23]: Les mod. peuvent être consultées au RO 2020 57.
