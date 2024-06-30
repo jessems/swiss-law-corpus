@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "471.211"
 title: "Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231245/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/251055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1301"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über Ausbildungsbeiträge (Stipendienverordnung, StipV)
-Vom 2. Mai 2007 (Stand 1. August 2023)
+Vom 2. Mai 2007 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kanton Aargau,
 gestützt auf die §§ 4 Abs. 2, 6 Abs. 3, 7 Abs. 3, 11 Abs. 5, 12 Abs. 2, 15 Abs. 4, 17
@@ -45,7 +45,6 @@ c) * obligatorische Vorbereitungskurse, durch welche die notwendigen Voraussetzu
 SAR 471.200
 
 * Änderungstabellen am Schluss des Erlasses
-2007 S. 81
 
 1
 
@@ -172,7 +171,8 @@ Verhältnisse ermittelt.
 Beitragsperiode massgebend. *
 1ter Leistungen und Zuwendungen Dritter, namentlich von Privatpersonen, Gemeinden
 und Stiftungen, die nach Beginn einer Beitragsperiode zugesprochen werden, sind unverzüglich zu deklarieren und werden in der laufenden Beitragsperiode berücksichtigt. *
-2…*
+2
+…*
 
 3.2.2. Elternbudget
 § 20
@@ -390,7 +390,7 @@ werden diese vom Departement mit rückerstattungspflichtigen Beiträgen verrechn
 § 37
 Gesuchseingabe
 1 Beitragsgesuche sind dem Departement mit den notwendigen Beilagen frühestens
-zwei Monate vor Beginn der Ausbildung und spätestens am letzten Tag desjenigen
+zwei Monate vor Beginn der Ausbildung und spätestens am letzten Tag des dritten
 Kalendermonats einzureichen, der dem Kalendermonat des ordentlichen Beginns der
 Ausbildung beziehungsweise des entsprechenden Ausbildungsjahrs folgt. *
 2…*
@@ -438,9 +438,9 @@ Konto eröffnet worden ist.
 5. Schluss- und Übergangsbestimmungen
 § 42
 Aufhebung bisherigen Rechts
-1 Die Stipendienverordnung (StipV) vom 3. April 1969 1) ist aufgehoben.
+1 Die Stipendienverordnung (StipV) vom 3. April 1969 2) ist aufgehoben.
 
-1)
+2)
 
 AGS Bd. 7 S. 256, 544; Bd. 12 S. 21; Bd. 13 S. 55; 1999 S. 210; 2002 S. 323; 2003 S. 79;
 2005 S. 335, 759
@@ -469,11 +469,11 @@ DR. GRÜNENFELDER
 12
 
 471.211
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
+02.05.2007
 30.05.2012
 30.05.2012
-02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
@@ -537,9 +537,9 @@ Beschlussdatum
 02.04.2014
 
 Inkrafttreten
+01.08.2007
 01.01.2013
 01.01.2013
-01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -603,6 +603,7 @@ Inkrafttreten
 01.08.2014
 
 Element
+Erlass
 § 3 Abs. 2
 § 3 Abs. 3
 § 4 Abs. 1, lit. b)
@@ -666,9 +667,9 @@ Element
 § 35 Abs. 3
 § 37 Abs. 2
 § 37 Abs. 3
-§ 37 Abs. 5
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -732,12 +733,11 @@ eingefügt
 geändert
 aufgehoben
 geändert
-geändert
 
 AGS Fundstelle
+2007 S. 81
 2012/6-07
 2012/6-07
-2014/3-16
 2014/3-16
 2014/3-16
 2014/3-16
@@ -803,7 +803,8 @@ AGS Fundstelle
 13
 
 471.211
-Beschlussdatum
+Beschluss
+02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
@@ -832,10 +833,13 @@ Beschlussdatum
 18.05.2022
 18.05.2022
 18.05.2022
+24.04.2024
+24.04.2024
 
 14
 
 Inkrafttreten
+01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -864,8 +868,11 @@ Inkrafttreten
 01.08.2023
 01.08.2023
 01.07.2022
+01.07.2024
+01.07.2024
 
 Element
+§ 37 Abs. 5
 § 38 Abs. 3
 § 39 Abs. 1
 § 40 Abs. 1
@@ -894,8 +901,11 @@ Anhang 1
 § 27 Abs. 1, lit. bbis)
 § 27 Abs. 1, lit. cbis)
 § 37 Abs. 1
+§ 37 Abs. 1
+Anhang 1
 
 Änderung
+geändert
 aufgehoben
 geändert
 geändert
@@ -924,8 +934,11 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
+2014/3-16
 2014/3-16
 2014/3-16
 2014/3-16
@@ -954,10 +967,13 @@ AGS Fundstelle
 2022/12-10
 2022/12-10
 2022/12-08
+2024/05-04
+2024/05-04
 
 471.211
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 §3
 § 3 Abs. 2
 § 3 Abs. 3
@@ -1021,9 +1037,9 @@ Element
 § 30 Abs. 1, lit. e)
 § 30 Abs. 1, lit. f)
 § 30 Abs. 3
-§ 30 Abs. 3, lit. a)
 
-Beschlussdatum
+Beschluss
+02.05.2007
 09.05.2018
 30.05.2012
 30.05.2012
@@ -1081,7 +1097,6 @@ Beschlussdatum
 02.04.2014
 18.05.2022
 09.05.2018
-02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1090,6 +1105,7 @@ Beschlussdatum
 02.04.2014
 
 Inkrafttreten
+01.08.2007
 01.08.2018
 01.01.2013
 01.01.2013
@@ -1147,7 +1163,6 @@ Inkrafttreten
 01.08.2014
 01.08.2023
 01.08.2018
-01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1156,6 +1171,7 @@ Inkrafttreten
 01.08.2014
 
 Änderung
+Erstfassung
 aufgehoben
 geändert
 geändert
@@ -1219,9 +1235,9 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 
 AGS Fundstelle
+2007 S. 81
 2018/4-20
 2012/6-07
 2012/6-07
@@ -1279,7 +1295,6 @@ AGS Fundstelle
 2014/3-16
 2022/12-10
 2018/4-20
-2014/3-16
 2014/3-16
 2014/3-16
 2014/3-16
@@ -1291,6 +1306,7 @@ AGS Fundstelle
 
 471.211
 Element
+§ 30 Abs. 3, lit. a)
 § 30 Abs. 3, lit. d)
 § 32 Abs. 1
 § 32 Abs. 1, lit. b)
@@ -1306,6 +1322,7 @@ Element
 § 35 Abs. 3
 § 35 Abs. 3
 § 37 Abs. 1
+§ 37 Abs. 1
 § 37 Abs. 2
 § 37 Abs. 3
 § 37 Abs. 4
@@ -1319,10 +1336,12 @@ Element
 § 43 Abs. 2
 § 43 Abs. 3
 Anhang 1
+Anhang 1
 
 16
 
-Beschlussdatum
+Beschluss
+02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1338,6 +1357,7 @@ Beschlussdatum
 02.04.2014
 09.05.2018
 18.05.2022
+24.04.2024
 02.04.2014
 02.04.2014
 09.05.2018
@@ -1351,8 +1371,10 @@ Beschlussdatum
 02.04.2014
 09.05.2018
 02.04.2014
+24.04.2024
 
 Inkrafttreten
+01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1368,6 +1390,7 @@ Inkrafttreten
 01.08.2014
 01.08.2018
 01.07.2022
+01.07.2024
 01.08.2014
 01.08.2014
 01.08.2018
@@ -1381,8 +1404,10 @@ Inkrafttreten
 01.08.2014
 01.08.2018
 01.08.2014
+01.07.2024
 
 Änderung
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1395,6 +1420,7 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1411,8 +1437,10 @@ geändert
 aufgehoben
 eingefügt
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+2014/3-16
 2014/3-16
 2014/3-16
 2014/3-16
@@ -1428,6 +1456,7 @@ AGS Fundstelle
 2014/3-16
 2018/4-20
 2022/12-08
+2024/05-04
 2014/3-16
 2014/3-16
 2018/4-20
@@ -1441,9 +1470,10 @@ AGS Fundstelle
 2014/3-16
 2018/4-20
 2014/3-16
+2024/05-04
 
 471.211
-Anhang 1 (Stand 1. August 2014) 2
+Anhang 1 (Stand 1. Juli 2024)
 1.
 
 Grundbedarf für den Lebensunterhalt pro Jahr
@@ -1454,130 +1484,130 @@ Haushaltsgrösse folgende Grundbedarfe angerechnet:
 
 Fr.
 
-11'832.–
+12'372.–
 
 2 Personen
 
 Fr.
 
-18'108.–
+18'924.–
 
 3 Personen
 
 Fr.
 
-22'008.–
+23'016.–
 
 4 Personen
 
 Fr.
 
-25'320.–
+26'472.–
 
 5 Personen
 
 Fr.
 
-28'632.–
+29'940.–
 
 6 Personen
 
 Fr.
 
-31'944.–
+32'448.–
 
 7 Personen
 
 Fr.
 
-35'256.–
+34'956.–
 
 Für jede weitere Person zusätzlich
 
 Fr.
 
-3'312.–
+2'508.–
 
 2.
 
 Wohnkosten pro Jahr
 
 Im Elternbudget werden je nach Haushaltsgrösse folgende Wohnkosten (inklusive
-Anteil Liegenschaftsunterhalt) angerechnet:
+Anteil Liegenschaftsunterhalt und Nebenkosten) angerechnet:
 1 Person
 
 Fr.
 
-13'644.–
+16'258.–
 
 2 Personen
 
 Fr.
 
-17'160.–
+19'454.–
 
 3 Personen
 
 Fr.
 
-20'853.–
+23'011.–
 
 4 Personen
 
 Fr.
 
-25'820.–
+27'518.–
 
 5 Personen
 
 Fr.
 
-26'998.–
+31'752.–
 
 6 Personen
 
 Fr.
 
-29'014.–
+33'552.–
 
 7 und mehr Personen
 
 Fr.
 
-31'030.–
+35'352.–
 
 Im Budget der gesuchstellenden Person werden je nach Haushaltsgrösse höchstens
-folgende Wohnkosten (inklusive Anteil Liegenschaftsunterhalt) angerechnet:
+folgende Wohnkosten (inklusive Anteil Liegenschaftsunterhalt und Nebenkosten)
+angerechnet:
+
+1
+
 1 Person
 
 Fr.
 
-9'854.–
+11'678.–
 
 2 Personen
 
 Fr.
 
-13'644.–
+16'258.–
 
 3 Personen
 
 Fr.
 
-17'160.–
+19'454.–
 
 4 Personen
 
 Fr.
 
-20'853.–
-
-1
-2
+23'011.–
 
 Anhang zur Verordnung über Ausbildungsbeiträge (Stipendienverordnung; StipV) vom
-2. Mai 2004 (SAR 471.211)
-AGS 2014/3-16
+2. Mai 2007 (SAR 471.211)
 
 1
 
@@ -1586,21 +1616,21 @@ AGS 2014/3-16
 
 Fr.
 
+27'518.–
+
 6 Personen
 
 Fr.
 
-26'998.–
+31'752.–
 
 7 und mehr Personen
 
 Fr.
 
-29'014.–
+33'552.–
 
 3.
-
-25'820.–
 
 Anerkannte Ausbildungskosten
 
@@ -1673,7 +1703,6 @@ Fr.
 1'500.–
 
 471.211
-
 4.
 
 Notwendige Mehrkosten für Verpflegung am Ausbildungsort für
