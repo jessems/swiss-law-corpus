@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "810.014"
 title: "Arbeitszeitreglement"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193872/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33289"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Appenzell Innerrhoden
 810.014
 
 Arbeitszeitreglement
-vom 7. Januar 2021 (Stand 1. Januar 2021)
+vom 7. Januar 2021 (Stand 1. Juli 2024)
 Der Verwaltungsrat des Gesundheitszentrums Appenzell
 erlässt gestützt auf Art. 7 Abs. 2 des Gesetzes über das Gesundheitszentrum Appenzell vom 29. April 2018 (abgekürzt GGZ) das folgende Arbeitszeitreglement:
 
@@ -55,24 +55,24 @@ vom 1. Januar bis 31. Dezember.
 Die Jahressollarbeitszeit basiert auf folgenden durchschnittlichen wöchentlichen Sollarbeitszeiten:
 2
 
-a)
+a) *
 
-Ärztinnen und Ärzte
+Fachärztinnen und Fachärzte
 
-48 Stunden
+50 Stunden
 1
 
 * vgl. Änderungstabelle am Schluss des Erlasses
 
 810.014
-b)
 
 Kanton Appenzell Innerrhoden
 
+a bis) * Assistenzärztinnen und Assistenzärzte 46 Stunden, einschliesslich 4
+Stunden strukturierte Weiterbildung
+b)
 Übrige Mitarbeitende
-
 42.5 Stunden
-
 Die durchschnittliche tägliche Sollarbeitszeit beträgt ein Fünftel der durchschnittlichen wöchentlichen Sollarbeitszeit.
 3
 
@@ -121,16 +121,17 @@ Pausen besteht kein Anspruch auf Nachbezug oder Zeitgutschrift. Müssen
 die Mitarbeitenden auf Anordnung des Arbeitgebers die Pause am Arbeitsplatz verbringen, werden die Pausen bezahlt.
 3
 
+2
+
+Kanton Appenzell Innerrhoden
+
+810.014
+
 Die übrigen Pausen sind nicht bezahlt und werden nicht an die Arbeitszeit
 angerechnet.
 4
 
-2
-
-Kanton Appenzell Innerrhoden
 Art. 4
-
-810.014
 
 Geschäftsreisen
 
@@ -157,9 +158,9 @@ Art. 6
 
 Umkleidezeit
 
-Die Zeit, die die Mitarbeitenden benötigen, um in den Räumlichkeiten des
-Arbeitgebers die Dienstkleider zu wechseln, wird pauschal mit insgesamt
-10 Minuten (2 x 5 Minuten) pro Tag an die Arbeitszeit angerechnet.
+Schreibt der Arbeitgeber vor, dass Dienstkleider zu tragen sind, wird die
+Zeit, die die Mitarbeitenden benötigen, um in den Räumlichkeiten des Arbeitgebers die Dienstkleider zu wechseln, pauschal mit insgesamt 10 Minuten (2
+x 5 Minuten) pro Tag an die Arbeitszeit angerechnet. *
 1
 
 Art. 7
@@ -173,7 +174,6 @@ Den stillenden Mitarbeiterinnen werden die für das Stillen oder für das Abpump
 a)
 b)
 c)
-Art. 8
 
 bei einer täglichen Arbeitszeit von 4 Stunden:
 bei einer täglichen Arbeitszeit von mehr als 4 Stunden:
@@ -183,16 +183,16 @@ bei einer täglichen Arbeitszeit von mehr als 7 Stunden:
 60 Minuten
 90 Minuten
 
+3
+
+810.014
+Art. 8
+
+Kanton Appenzell Innerrhoden
 Anrechnung bezahlte Absenzen
 
 Bezahlte Absenzen (bspw. krankheits- und unfallbedingte Arbeitsverhinderungen, Ferien, bezahlter Urlaub) werden während maximal 30 Kalendertagen mit der im Einsatzplan eingeplanten Zeit an die Arbeitszeit angerechnet.
 1
-
-3
-
-810.014
-
-Kanton Appenzell Innerrhoden
 
 Sind die Arbeitszeiten nicht eingeplant oder dauert die bezahlte Absenz
 länger als 30 Kalendertage, wird diese entsprechend dem vereinbarten Beschäftigungsgrad an die Arbeitszeit angerechnet.
@@ -238,24 +238,6 @@ für Arbeit während den nachfolgend definierten besonderen Arbeitszeiten
 ausgerichtet:
 1
 
-Besondere Arbeitszeiten
-(Arbeitszeitkategorien)
-
-Lohnzulage pro Arbeitsstun- Zeitzuschlag
-de (CHF brutto)
-
-Nacht (19:00 bis 7:00 Uhr)
-
-6.20
-
--
-
-Nacht (22:30 bis 7:00 Uhr)
-
--
-
-10%
-
 4
 
 810.014
@@ -265,12 +247,24 @@ Besondere Arbeitszeiten
 (Arbeitszeitkategorien)
 
 Lohnzulage pro Arbeitsstun- Zeitzuschlag
-de (CHF brutto)
+de (Fr. brutto) *
+
+Nacht (19:00 bis 7:00 Uhr)
+
+6.80 *
+
+-
+
+Nacht (22:30 bis 7:00 Uhr)
+
+-
+
+10%
 
 Samstag, Sonntag, Feiertag
 (7:00 bis 19:00 Uhr)
 
-6.20
+6.80 *
 
 -
 
@@ -297,14 +291,14 @@ Art. 13
 Pikettbereitschaft und -einsatz
 
 Die Pikettbereitschaft, das heisst die Bereitschaft, in der Freizeit und ausserhalb der Räumlichkeiten des Arbeitgebers während eines bestimmten
-Zeitraums für den Arbeitgeber erreichbar zu sein, um Piketteinsätze zu leisten, wird mit einer Lohnzulage von brutto CHF 3.20 pro Stunde, in der Pikettbereitschaft geleistet wird, vergütet.
+Zeitraums für den Arbeitgeber erreichbar zu sein, um Piketteinsätze zu leisten, wird mit einer Lohnzulage von brutto Fr. 3.20 pro Stunde, in der Pikettbereitschaft geleistet wird, vergütet. *
 1
 
 Die im Rahmen des Pikettdienstes ausserhalb der Räumlichkeiten des
 Arbeitgebers zur Verfügung gestellte Zeit wird soweit an die Arbeitszeit
 angerechnet, als die Mitarbeitenden tatsächlich zur Arbeit herangezogen
 werden und einen Piketteinsatz zu leisten haben. Eine allfällige Wegzeit zu
-und von der Arbeit ist in diesem Fall an die Arbeitszeit anzurechnen. Die Interventionszeit (Zeitspanne zwischen dem Einsatzaufruf an die Mitarbeitenden und ihrem Eintreffen am Arbeitsort) wird vom Arbeitgeber angeordnet.
+und von der Arbeit ist in diesem Fall an die Arbeitszeit anzurechnen. Die In terventionszeit (Zeitspanne zwischen dem Einsatzaufruf an die Mitarbeitenden und ihrem Eintreffen am Arbeitsort) wird vom Arbeitgeber angeordnet.
 2
 
 Die Lohnzulagen und Zeitzuschläge für tatsächliche geleistete Piketteinsätze während besonderen Arbeitszeiten richten sich nach Art. 11.
@@ -404,12 +398,12 @@ Die Mitarbeitenden erfassen die Arbeitszeit nach den Weisungen des
 Arbeitgebers.
 1
 
-Die Mitglieder der Geschäftsleitung und der ärztlichen Leitung sind nicht
-verpflichtet, die Arbeitszeit zu erfassen.
+Die Mitglieder der Geschäftsleitung und die Fachärztinnen und Fachärzte
+sind nicht verpflichtet, die Arbeitszeit zu erfassen. *
 2
 
 IV. Zeitsaldi
-A. Geschäftsleitung und ärztliche Leitung
+A. Geschäftsleitung *
 Art. 19
 
 Zeitsaldo per 31. Dezember
@@ -440,15 +434,16 @@ Per Beendigung des Arbeitsverhältnisses ausgewiesene Minusstunden
 werden vom Lohn abgezogen, sofern die Minusstunden von den Mitarbeitenden zu verantworten sind. Sind die Minusstunden nicht von den Mitarbeitenden zu verantworten, verfallen sie zulasten des Arbeitgebers.
 2
 
-B. Mitarbeitende (ohne Geschäftsleitung und ärztliche Leitung)
+B. Mitarbeitende (ohne Geschäftsleitung) *
 Art. 21
 
 Zeitsaldo per 31. Dezember
 
-Per 31. Dezember bestehende Mehrstunden werden im Umfang von maximal 50 Mehrstunden auf das Folgejahr übertragen und sind so rasch wie
-möglich durch Freizeit von gleicher Dauer zu auszugleichen. Die 50 Mehrstunden übersteigenden Mehrstunden werden auf der Basis des Monatsgrundlohnes (brutto), ohne Anteil 13. Monatslohn, ohne Lohnzulagen und
-ohne Zuschlag im Januar des Folgejahrs ausbezahlt. Die Auszahlung muss
-vorgängig durch die Geschäftsleitung genehmigt werden.
+Per 31. Dezember bestehende Mehrstunden werden im Umfang von maximal 50 Mehrstunden auf das Folgejahr übertragen und sind bis Ende März
+durch Freizeit von gleicher Dauer auszugleichen. Die 50 Mehrstunden übersteigenden Mehrstunden werden auf der Basis des Monatsgrundlohnes
+(brutto), ohne Anteil 13. Monatslohn, ohne Lohnzulagen und ohne Zuschlag
+im Januar des Folgejahrs ausbezahlt. Die Auszahlung muss vorgängig
+durch die Geschäftsleitung genehmigt werden. *
 1
 
 Per 31. Dezember bestehende Minusstunden werden im Umfang von maximal 50 Minusstunden auf das Folgejahr übertragen und sind so rasch wie
@@ -523,6 +518,125 @@ Erstfassung
 
 2020-59
 
+06.05.2024
+
+01.07.2024
+
+Art. 2 Abs. 2, a)
+
+geändert
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Art. 2 Abs. 2, a bis)
+
+eingefügt
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Art. 6 Abs. 1
+
+geändert
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Art. 11 Abs. 1, Ta- geändert
+belle, "Nacht
+(19:00 bis 7:00
+Uhr)" / "Lohnzulage
+pro Arbeitsstunde
+(Fr. brutto)"
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Art. 11 Abs. 1, Tabelle, "Lohnzulage
+pro Arbeitsstunde
+(Fr. brutto)"
+
+geändert
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Art. 11 Abs. 1, Ta- geändert
+belle, "Samstag,
+Sonntag, Feiertag
+(7:00 bis 19:00
+Uhr)" / "Lohnzulage
+pro Arbeitsstunde
+(Fr. brutto)"
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Art. 13 Abs. 1
+
+geändert
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Art. 18 Abs. 2
+
+geändert
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Titel A.
+
+geändert
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Titel B.
+
+geändert
+
+2024-12
+
+06.05.2024
+
+01.07.2024
+
+Art. 21 Abs. 1
+
+geändert
+
+2024-12
+
 10
 
 810.014
@@ -549,5 +663,124 @@ Erlass
 Erstfassung
 
 2020-59
+
+Art. 2 Abs. 2, a)
+
+06.05.2024
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Art. 2 Abs. 2, a bis)
+
+06.05.2024
+
+01.07.2024
+
+eingefügt
+
+2024-12
+
+Art. 6 Abs. 1
+
+06.05.2024
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Art. 11 Abs. 1, Ta- 06.05.2024
+belle, "Nacht
+(19:00 bis 7:00
+Uhr)" / "Lohnzulage
+pro Arbeitsstunde
+(Fr. brutto)"
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Art. 11 Abs. 1, Tabelle, "Lohnzulage
+pro Arbeitsstunde
+(Fr. brutto)"
+
+06.05.2024
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Art. 11 Abs. 1, Ta- 06.05.2024
+belle, "Samstag,
+Sonntag, Feiertag
+(7:00 bis 19:00
+Uhr)" / "Lohnzulage
+pro Arbeitsstunde
+(Fr. brutto)"
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Art. 13 Abs. 1
+
+06.05.2024
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Art. 18 Abs. 2
+
+06.05.2024
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Titel A.
+
+06.05.2024
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Titel B.
+
+06.05.2024
+
+01.07.2024
+
+geändert
+
+2024-12
+
+Art. 21 Abs. 1
+
+06.05.2024
+
+01.07.2024
+
+geändert
+
+2024-12
 
 11
