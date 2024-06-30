@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/3378/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/3571/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.01.2024)
+Vom 26.03.1985 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -303,7 +303,7 @@ beschliesst:
 | Muri | Muri |
 | Rheinfelden | Rheinfelden |
 | Zofingen | Zofingen |
-| Zurzach | Bad Zurzach[^5] \* |
+| Zurzach | Zurzach[^5] \* |
 
 ###### § 37 Kreise
 
@@ -437,6 +437,7 @@ Bd. 11 S. 565
 | 29.08.2023 | 01.01.2024 | § 5b Abs. 3 | geändert | 2023/10-24 |
 | 29.08.2023 | 01.01.2024 | § 5b Abs. 4 | eingefügt | 2023/10-24 |
 | 29.08.2023 | 01.01.2024 | § 5c | aufgehoben | 2023/10-24 |
+| 12.09.2023 | 01.07.2024 | § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | geändert | 2024/03-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -476,6 +477,7 @@ Bd. 11 S. 565
 | § 35 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
 | § 36 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
+| § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | 12.09.2023 | 01.07.2024 | geändert | 2024/03-02 |
 | § 37 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 37 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
 | § 38 | 16.03.2010 | 01.01.2013 | Titel geändert | 2010/5-03 |
