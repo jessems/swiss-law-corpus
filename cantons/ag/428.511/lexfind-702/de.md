@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3264/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung, BeV)
 
-Vom 08.11.2006 (Stand 01.01.2023)
+Vom 08.11.2006 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 17a Abs. 3, 19 Abs. 5, 21 Abs. 2, 22a Abs. 2, 23 Abs. 2<sup>bis</sup>, 24 Abs. 1<sup>bis</sup>, 25 Abs. 1, 1<sup>bis</sup>, 2 und 4, 27 Abs. 1, 1<sup>bis</sup>, 2 und 5, 29a Abs. 5, 29b Abs. 3, 32 Abs. 4, 32a Abs. 3, 33 Abs. 2 und 34 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006[^1], § 18 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2], die §§ 28 Abs. 5 und 91 des Schulgesetzes vom 17. März 1981[^3], § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^5], \*
+gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 17a Abs. 3, 19 Abs. 5, 21 Abs. 2, 22a Abs. 2, 23 Abs. 2<sup>bis</sup>, 24 Abs. 1<sup>bis</sup>, 25 Abs. 1, 1<sup>bis</sup>, 2 und 4, 27 Abs. 1, 1<sup>bis</sup>, 2 und 5, 29a Abs. 5, 29b Abs. 3, 32 Abs. 4, 32a Abs. 3, 33 Abs. 2 und 34 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006[^1], § 18 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2], die §§ 28 Abs. 5 und 91 des Schulgesetzes vom 17. März 1981[^3] sowie § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4], \*
 
 beschliesst:
 
@@ -37,7 +37,7 @@ beschliesst:
 - d) \* Fachstellen für Logopädie bei Säuglingen und Kleinkindern,
 - e) \* Fachstellen für Sozialberatung von Eltern mit Kindern und Jugendlichen mit Behinderungen.
 
-<sup>2</sup> Die behinderungsspezifischen Voraussetzungen für den Leistungsbezug sind in der Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen (VSBF) vom 8. November 2006[^6] geregelt. \*
+<sup>2</sup> Die behinderungsspezifischen Voraussetzungen für den Leistungsbezug sind in der Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen (VSBF) vom 8. November 2006[^5] geregelt. \*
 
 ###### § 1a \* Einrichtungen mit Angeboten der aufsuchenden Familienarbeit
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Entlastung von Familien mit Kindern und Jugendlichen mit schweren Behinderungen übernehmen stunden- oder tageweise die Betreuung und Pflege im familiären Umfeld, um Aufenthalte in einer stationären Einrichtung oder einer Pflegefamilie zu vermeiden und den Eltern die notwendige Erholung zu ermöglichen.
 
-<sup>2</sup> Eine schwere Behinderung liegt vor bei Kindern und Jugendlichen, die gemäss Art. 42<sup>ter</sup> Abs. 3 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^7] Anspruch auf einen Intensivpflegezuschlag zur Hilflosenentschädigung haben und im Tagesdurchschnitt einen invaliditätsbedingten Betreuungsaufwand von mindestens 6 Stunden pro Tag aufweisen. \*
+<sup>2</sup> Eine schwere Behinderung liegt vor bei Kindern und Jugendlichen, die gemäss Art. 42<sup>ter</sup> Abs. 3 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^6] Anspruch auf einen Intensivpflegezuschlag zur Hilflosenentschädigung haben und im Tagesdurchschnitt einen invaliditätsbedingten Betreuungsaufwand von mindestens 6 Stunden pro Tag aufweisen. \*
 
 ###### § 2 Sonderschulen
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. \*
 
-<sup>2</sup> Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^8]. \*
+<sup>2</sup> Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^7]. \*
 
 <sup>3</sup> Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. \*
 
@@ -94,7 +94,7 @@ beschliesst:
 - a) \* in der Regel einen Invaliditätsgrad von mindestens 40 % aufweisen, und
 - b) \* die Voraussetzungen für den Bezug eines Assistenzbeitrags gemäss Art. 42<sup>quater</sup> IVG nicht erfüllen oder nicht in der Lage sind, die Arbeitgeberfunktion gegenüber der Assistenzperson wahrzunehmen.
 
-<sup>2</sup> Als selbständige Wohnformen gelten Wohnverhältnisse, welche die Voraussetzungen gemäss Art. 35<sup>ter</sup> Abs. 4 der Verordnung über die Invalidenversicherung (IVV) vom 17. Januar 1961[^9] erfüllen.
+<sup>2</sup> Als selbständige Wohnformen gelten Wohnverhältnisse, welche die Voraussetzungen gemäss Art. 35<sup>ter</sup> Abs. 4 der Verordnung über die Invalidenversicherung (IVV) vom 17. Januar 1961[^8] erfüllen.
 
 <sup>3</sup> Die Angebote umfassen auch die Vorbereitung auf ein selbstbestimmtes Leben in einer selbständigen Wohnform.
 
@@ -120,7 +120,7 @@ beschliesst:
 
 <sup>1</sup> Erwachsene Menschen mit Behinderungen sind \*
 
-- a) \* volljährige Personen, die gemäss Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^10] sowie Art. 4 und 5 IVG als invalid gelten,
+- a) \* volljährige Personen, die gemäss Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^9] sowie Art. 4 und 5 IVG als invalid gelten,
 - b) \* Personen im AHV-Alter, die bereits beim Erreichen desselben gemäss Litera a als invalid galten.
 
 ###### § 9 Jugendliche \*
@@ -221,7 +221,7 @@ beschliesst:
 
 ###### § 20 Rechnungsführung und Jahresrechnung
 
-<sup>1</sup> Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE[^11] von ARTISET[^12]. Für die Rechnungsführung und Jahresrechnung gelten folgende Grundsätze: \*
+<sup>1</sup> Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE[^10] von ARTISET[^11]. Für die Rechnungsführung und Jahresrechnung gelten folgende Grundsätze: \*
 
 - a) Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes der Vermögens- und Ertragslage,
 - b) Fortführung der Tätigkeit,
@@ -286,11 +286,7 @@ beschliesst:
 
 <sup>3</sup> Bei erheblichen Hinweisen auf eine mangelhafte Leistungserbringung oder bei Verdacht auf erhebliche Qualitätsdefizite kann das BKS ein externes Audit anordnen. Die Kosten trägt das BKS. \*
 
-###### § 26 Gebühren
-
-<sup>1</sup> Das BKS erhebt für die Behandlung von Gesuchen um Erteilung der Betriebsbewilligung oder der Anerkennung eine Gebühr. Diese ist höchstens kostendeckend und beträgt pro Gesuch maximal Fr. 2'000.–. Wird die Anerkennung erteilt, entfällt die Gebühr. \*
-
-<sup>2</sup> Für die Überprüfungen vor Ort wird bei den Einrichtungen mit einer Betriebsbewilligung eine Gebühr erhoben. Diese ist höchstens kostendeckend und beträgt pro Überprüfung maximal Fr. 1'000.–.
+###### § 26 \* …
 
 # 3. … \*
 
@@ -342,7 +338,7 @@ beschliesst:
 - d) \* …
 - e) \* …
 
-<sup>2<sup>bis</sup></sup> Die Leistungsabgeltung von anerkannten Werk- und Tagesstätten sowie anerkannten stationären Einrichtungen für erwachsene Menschen mit Behinderungen erfolgt mit Tages- oder Monatspauschalen, die nach dem individuellen Betreuungsbedarf abgestuft werden. Der individuelle Betreuungsbedarf wird mit dem Instrument "Individueller Betreuungsbedarf (IBB) der SODK Ost+ZH"[^13] erhoben. \*
+<sup>2<sup>bis</sup></sup> Die Leistungsabgeltung von anerkannten Werk- und Tagesstätten sowie anerkannten stationären Einrichtungen für erwachsene Menschen mit Behinderungen erfolgt mit Tages- oder Monatspauschalen, die nach dem individuellen Betreuungsbedarf abgestuft werden. Der individuelle Betreuungsbedarf wird mit dem Instrument "Individueller Betreuungsbedarf (IBB) der SODK Ost+ZH"[^12] erhoben. \*
 
 <sup>3</sup> Im Rahmenvertrag können abweichende Leistungsabgeltungen vereinbart werden, wenn dies aufgrund besonderer Umstände als sachgerecht erscheint. \*
 
@@ -402,7 +398,7 @@ beschliesst:
 
 ###### § 36a \* Spenden
 
-<sup>1</sup> Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSE-Richtlinien zur Leistungsabgeltung und zur Kostenrechnung[^14]. \*
+<sup>1</sup> Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSE-Richtlinien zur Leistungsabgeltung und zur Kostenrechnung[^13]. \*
 
 <sup>2</sup> Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 einbezogen werden \*
 
@@ -481,7 +477,7 @@ beschliesst:
 
 ###### § 40 Definition
 
-<sup>1</sup> Genehmigungspflichtige Bauvorhaben von anerkannten Einrichtungen sind Neu-, Um- und Erweiterungsbauten sowie Instandsetzungen gemäss der Norm SIA 469 «Erhaltung von Bauwerken» des Schweizerischen Ingenieur- und Architektenvereins (SIA)[^15]. \*
+<sup>1</sup> Genehmigungspflichtige Bauvorhaben von anerkannten Einrichtungen sind Neu-, Um- und Erweiterungsbauten sowie Instandsetzungen gemäss der Norm SIA 469 «Erhaltung von Bauwerken» des Schweizerischen Ingenieur- und Architektenvereins (SIA)[^14]. \*
 
 ###### § 41 Phasen des Genehmigungsverfahrens
 
@@ -592,7 +588,7 @@ beschliesst:
 
 ###### § 52a \* Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten
 
-<sup>1</sup> Beim Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten gemäss den §§ 1b und 4a sind die Vergütungen für Krankheits- und Behinderungskosten gemäss den §§ 12, 18 und 18<sup>bis</sup> der Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV-AG) vom 17. November 2010[^16] nicht auszuschöpfen.
+<sup>1</sup> Beim Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten gemäss den §§ 1b und 4a sind die Vergütungen für Krankheits- und Behinderungskosten gemäss den §§ 12, 18 und 18<sup>bis</sup> der Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV-AG) vom 17. November 2010[^15] nicht auszuschöpfen.
 
 ## 5.2. Beiträge an anerkannte Einrichtungen für Kinder, Jugendliche, junge Erwachsene und Familien \*
 
@@ -1120,6 +1116,8 @@ Dr. Grünenfelder
 | 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. b) | geändert | 2022/18-11 |
 | 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. c) | eingefügt | 2022/18-11 |
 | 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. d) | eingefügt | 2022/18-11 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1131,6 +1129,7 @@ Dr. Grünenfelder
 | Ingress | 14.09.2016 | 01.08.2017 | geändert | 2017/5-10 |
 | Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | Ingress | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | Titel 1.1. | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
 | § 1 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
@@ -1249,6 +1248,7 @@ Dr. Grünenfelder
 | § 25 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 25 Abs. 3 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 25 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 26 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 26 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | Titel 3. | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
 | § 27 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
@@ -1498,15 +1498,14 @@ Dr. Grünenfelder
 [^2]: SAR 210.300
 [^3]: SAR 401.100
 [^4]: SAR 831.100
-[^5]: SAR 661.110
-[^6]: SAR 428.513
-[^7]: SR 831.20
-[^8]: SR 211.222.338
-[^9]: SR 831.201
-[^10]: SR 830.1
-[^11]: Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002 (SAR 428.030)
-[^12]: Föderation der Branchenverbände der Dienstleister für Menschen mit Unterstützungsbedarf
-[^13]: IBB der Schweizerischen Sozialdirektorenkonferenz Ost plus Kanton Zürich
-[^14]: Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
-[^15]: Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim BKS.
-[^16]: SAR 831.315
+[^5]: SAR 428.513
+[^6]: SR 831.20
+[^7]: SR 211.222.338
+[^8]: SR 831.201
+[^9]: SR 830.1
+[^10]: Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002 (SAR 428.030)
+[^11]: Föderation der Branchenverbände der Dienstleister für Menschen mit Unterstützungsbedarf
+[^12]: IBB der Schweizerischen Sozialdirektorenkonferenz Ost plus Kanton Zürich
+[^13]: Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
+[^14]: Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim BKS.
+[^15]: SAR 831.315
