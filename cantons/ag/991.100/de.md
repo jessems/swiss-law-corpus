@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.100"
 title: "Gesetz über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/991.100/versions/3109/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/991.100/versions/3475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1013"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Vollzug des Strassenverkehrsrechtes
 
-Vom 06.03.1984 (Stand 01.01.2022)
+Vom 06.03.1984 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -102,6 +102,10 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat entscheidet über die strassenverkehrsrechtlichen Massnahmen besonderer Art, soweit das Bundesrecht diese den Kantonen überlässt. Er kann den Verkehrsunterricht für fehlbare Fahrzeuglenker einführen.
 
+###### § 10a \* Ausnahme von der Gebührenpflicht
+
+<sup>1</sup> Parkkarten für behinderte Personen sind unentgeltlich.
+
 ###### § 11 \* Strafen
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig gegen die Vorschriften der §§ 3 und 6 verstösst oder gestützt auf dieses Gesetz ergangenen Erlassen, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bestraft, sofern nicht Bestimmungen des eidgenössischen Rechts anwendbar sind. Das ordentliche Strafverfahren wird angewandt.
@@ -155,6 +159,7 @@ Bd. 11 S. 400
 | 18.03.2008 | 01.01.2009 | § 11 | totalrevidiert | 2008 S. 421 |
 | 15.06.2021 | 01.01.2022 | § 2 Abs. 5 | eingefügt | 2021/18-04 |
 | 15.06.2021 | 01.01.2022 | § 4 Abs. 4 | geändert | 2021/18-04 |
+| 19.09.2023 | 01.07.2024 | § 10a | eingefügt | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -170,6 +175,7 @@ Bd. 11 S. 400
 | § 4 Abs. 4 | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 291 |
 | § 4 Abs. 4 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
 | § 6 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 374 |
+| § 10a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 11 | 18.03.2008 | 01.01.2009 | totalrevidiert | 2008 S. 421 |
 
 [^1]: SR 741.01
