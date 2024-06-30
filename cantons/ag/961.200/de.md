@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.200"
 title: "Einführungsgesetz zum Arbeitsrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.200/versions/1525/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.200/versions/3473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1582"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Arbeitsrecht
 
 (EG ArR)
 
-Vom 08.11.2011 (Stand 01.01.2013)
+Vom 08.11.2011 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -63,6 +63,10 @@ beschliesst:
 ###### § 5 Kantonales Betriebs- und Arbeitgeberregister
 
 <sup>1</sup> Der Kanton führt ein Betriebs- und Arbeitgeberregister, welches die für den Vollzug der eidgenössischen Arbeits- und Heimarbeitsgesetzgebung erforderlichen Daten enthält. Er kann auch Daten zu den im Kantonsgebiet beschäftigten Heimarbeiterinnen und Heimarbeitern erheben.
+
+###### § 5a \* Ausnahme von der Gebührenpflicht
+
+<sup>1</sup> Bewilligungsverfahren zur Beschäftigung von Jugendlichen sind unentgeltlich.
 
 # 3. Sonn- und Feiertage
 
@@ -231,12 +235,14 @@ Schmid
 |---|---|---|---|---|
 | 08.11.2011 | 01.09.2012 | Erlass | Erstfassung | 2012/5-01 |
 | 06.12.2011 | 01.01.2013 | § 10 Abs. 1 | geändert | 2012/5-02 |
+| 19.09.2023 | 01.07.2024 | § 5a | eingefügt | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.2011 | 01.09.2012 | Erstfassung | 2012/5-01 |
+| § 5a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 
 [^1]: SR 822.11
