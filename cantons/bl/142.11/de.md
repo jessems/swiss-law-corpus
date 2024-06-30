@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/237655/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/248418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Finanz- und Kirchendirektion (Do FKD)
-Vom 10. Mai 2022 (Stand 1. Februar 2024)
+Vom 10. Mai 2022 (Stand 1. Juli 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und auf das Gesetz über die Organisation des Regierungsrats
@@ -68,7 +68,8 @@ GS 2022.051
 142.11
 
 m. * Digitale Transformation;
-n. * Datenmanagement.
+n. * Datenmanagement;
+o. * Rechte für Menschen mit Behinderungen.
 § 3
 Gliederung
 1
@@ -76,7 +77,9 @@ Die Gliederung der Direktion in Dienststellen richtet sich nach § 9 der Verordn
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL) vom 19. Dezember 20173).
 2
-Die Finanz- und Kirchendirektion führt die Fachstelle «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft».
+Die Finanz- und Kirchendirektion führt unter dem Dach von Gleichstellung BL
+die Fachstelle für Gleichstellung von Frau und Mann und die Anlaufstelle für
+die Rechte von Menschen mit Behinderungen. *
 § 4
 Führung
 1
@@ -105,13 +108,9 @@ Grundsätze zur Einnahmen- und Ausgabenkompetenz
 Die Dienststellenleiterin oder der Dienststellenleiter ist verantwortlich für die
 Kosten- und Leistungsrechnung gemäss § 31 des Finanzhaushaltsgesetzes
 (FHG) vom 1. Juni 20174).
-2
-Die Zuständigkeit für Ausgabenbewilligungen richtet sich nach dem Reglement über die Zuständigkeit für Ausgabenbewilligungen in der Finanz- und Kirchendirektion vom 1. Februar 20185).
-3
-Die Direktionsvorsteherin oder der Direktionsvorsteher regelt die Kompetenzen beim Abschluss von Verträgen in einem Reglement.
+
 3) SGS 140.11
 4) SGS 310
-5) SGS 142.111
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -121,11 +120,20 @@ GS 2022.051
 
 142.11
 
+Die Zuständigkeit für Ausgabenbewilligungen richtet sich nach dem Reglement über die Zuständigkeit für Ausgabenbewilligungen in der Finanz- und Kirchendirektion vom 1. Februar 20185).
+3
+Die Direktionsvorsteherin oder der Direktionsvorsteher regelt die Kompetenzen beim Abschluss von Verträgen in einem Reglement.
+2
+
 § 7
 Anstellungsbehörden
 1
-Anstellungsbehörden der Dienststellenleitungen sowie der Leitung der Fachstelle für Gleichstellung von Frauen und Männern ist gemäss § 2 Abs. 1 der
-Verordnung zum Personalgesetz (Personalverordnung) vom 19. Dezember 20006) der Regierungsrat. Die Direktionsvorsteherin oder der Direktionsvorsteher übt die Aufgaben der Anstellungsbehörde aus, sofern kein formeller Beschluss erforderlich ist.
+Der Regierungsrat ist Anstellungsbehörde: *
+a. * der Dienststellenleitungen gemäss § 2 Abs. 1 der Verordnung zum Personalgesetz (Personalverordnung) vom 19. Dezember 20006);
+b. * der Leitung der Fachstelle für Gleichstellung von Frau und Mann;
+c. * der Leitung der Anlaufstelle für die Rechte von Menschen mit Behinderungen.
+Die Direktionsvorsteherin oder der Direktionsvorsteher übt die Aufgaben der
+Anstellungsbehörde aus, sofern kein formeller Beschluss erforderlich ist.
 2
 Für juristische Volontärinnen und Volontäre gilt § 2 Abs. 2 der Personalverordnung.
 3
@@ -144,28 +152,26 @@ für die übrigen Mitarbeitenden: die Generalsekretärin oder der Generalsekret�
 Für Personen mit Praktikumsverträgen gilt die Regelung gemäss Abs. 4 lit. a
 und c.
 
-2 Organisation der Dienststellen
-2.1 Generalsekretariat (GS FKD) *
-§ 8
-Organisation
-1
-Das Generalsekretariat ist wie folgt gegliedert:
-a.
-Stabsaufgaben;
-b.
-HR-Beratung;
-c. * Stabsstelle Gemeinden;
-d. * Digital Transformation Management.
-
+5) SGS 142.111
 6) SGS 150.11
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
 
-4
-
 142.11
+
+4
+2 Organisation der Dienststellen
+2.1 Generalsekretariat (GS FKD) *
+§ 8
+Organisation
+1
+Das Generalsekretariat ist wie folgt gegliedert:
+a. * Stab
+b. * Personal;
+c. * Stabsstelle Gemeinden;
+d. * Digitale Transformation.
 
 § 9
 Aufgaben
@@ -188,28 +194,64 @@ Wahrnehmung der Aufgaben im Zusammenhang mit den Landeskirchen
 und Religionsgemeinschaften sowie der Aufsicht über die «Stiftung Kirchengut» im Auftrag des Regierungsrats;
 g. * Kompetenzzentrum für Kommunikation und Medienpolitik;
 h. * Digitale Transformation und Organisationsentwicklung in der Direktion.
-2.2 Fachstelle Gleichstellung für Frauen und Männer (GfFM) *
+2.2 Gleichstellung BL *
+2.2.1 Fachstelle für Gleichstellung von Frau und Mann (GfFM) *
 § 10
 Organisation
 1
-Die Fachstelle Gleichstellung für Frauen und Männer ist dem Generalsekretariat administrativ unterstellt.
+Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat administrativ unterstellt. *
 2
 Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer
-Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM», auf. *
+Kanton Basel-Landschaft» oder unter der Abkürzung «GfFM», auf. *
 § 11
 Aufgaben
 1
 Die Fachstelle hat insbesondere folgende Aufgaben:
 a.
 Erarbeitung der Grundsätze für die Gleichstellungspolitik;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+5
+
+142.11
+
 b.
+
 Beratung und Unterstützung der Direktionen, der Gerichte und Dritter
 beim Vollzug;
-c.
 Entwicklung von Programmen und Massnahmen zur Förderung der
 Gleichstellung durch Dritte;
-d.
 Koordination und Monitoring.
+
+c.
+d.
+
+2.2.2 Anlaufstelle für die Rechte von Menschen mit Behinderungen
+(BehiF) *
+§ 11a * Organisation
+1
+Die Anlaufstelle für die Rechte von Menschen mit Behinderungen ist dem Generalsekretariat administrativ unterstellt.
+2
+Die Anlaufstelle tritt unter dem Namen "Fachstelle Behindertenrechte" oder
+unter der Abkürzung «BehiF» auf.
+§ 11b * Aufgaben
+1
+Die Anlaufstelle hat insbesondere folgende Aufgaben:
+a.
+Erarbeitung der Schwerpunkte des Kantons zur Verwirklichung der Rechte von Menschen mit Behinderungen zuhanden des Regierungsrats;
+b.
+Überwachung und Koordination der Umsetzung der behindertenrechtlichen Bestimmungen von Bund und Kanton und Beratung der kantonalen
+Verwaltung;
+c.
+Förderung des Bewusstseins für die Rechte von Menschen mit Behinderungen in Staat, Wirtschaft und Gesellschaft.
+2.2.3 Gemeinsame Bestimmungen *
+§ 11c * Koordination und Synergien
+1
+Die Leitung der Fachstelle für Gleichstellung von Frau und Mann und die Leitung der Anlaufstelle für die Rechte von Menschen mit Behinderungen koordinieren die Tätigkeiten ihrer Stellen, wo möglich und sinnvoll, und nutzen Synergien unter dem Dach von Gleichstellung BL.
+2
+Sie führen Gleichstellung BL in Co-Leitung.
 2.3 Finanzverwaltung (FIV) *
 § 12
 Organisation
@@ -219,22 +261,23 @@ a.
 Regierungscontrolling;
 b.
 Finanz- und Volkswirtschaft;
-c.
-Finanzen und Tresorerie;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
 
-5
+6
 
 142.11
 
+c.
+Finanzen und Tresorerie;
 d.
 Versicherungsmanagement;
 e.
 Stabsstellen.
 2
-…*
+*
+…
 § 13
 Aufgaben
 1
@@ -249,7 +292,9 @@ Rechnungslegung;
 d. * Steuerung von Sozialversicherungen;
 e. * fachliche Führung bzw. Koordination in den Bereichen Beteiligungscontrolling, Risikomanagement und Internes Kontrollsystem (IKS), Versicherungen, Gesetzgebung Motorfahrzeugsteuer, Härtefallhilfe BL sowie
 Nationaler Finanzausgleich;
-f. * Führung der Tresorerie;
+*
+f.
+Führung der Tresorerie;
 g. * Betrieb und Weiterentwicklung der direktionsübergreifenden Finanzfachapplikationen.
 2.4 Steuerverwaltung (STV) *
 § 14
@@ -283,19 +328,18 @@ Kanzlei,
 Registratur,
 3.
 Stammdatenbewirtschaftung,
-4. * Informatik;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
 
-6
+7
 
 142.11
 
+4. * Informatik;
 g.
-h.
-
 Spezialsteuern;
+h.
 Steuerbezug:
 1.
 Service Center,
@@ -305,9 +349,7 @@ Inkasso,
 Buchhaltung,
 4.
 Verlustscheinbewirtschaftung,
-*
-5.
-Erlasswesen (administrative Unterstellung);
+5. * Erlasswesen (administrative Unterstellung);
 i.
 Quellensteuer.
 2
@@ -353,18 +395,19 @@ Dienstleistungszentrum:
 Leitung Dienstleistungszentrum,
 2.
 Lohn- und Sozialversicherungen,
-3.
-HR-Support,
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
 
-7
+8
 
 142.11
 
+3.
+HR-Support,
 4.
 Zentrale Dienste;
+c.
 Kompetenzzentrum:
 1.
 Leitung Kompetenzzentrum,
@@ -379,8 +422,6 @@ Der Leitung des Personalamts sind die Stabsstellen Assistenz, Personalcontrollin
 3
 Der Leitung des Kompetenzzentrums sind die Stabsstellen Assistenz sowie
 Personalentwicklung Digitale Transformation unterstellt. *
-c.
-
 § 17
 Aufgaben
 1
@@ -413,10 +454,7 @@ Stabsaufgaben:
 Kompetenzteam Datenmanagement,
 2.
 Softwareentwicklung/Data Engineering;
-b.
-Fachstelle Register (Stammdaten):
-1.
-Kantonales Personenregister arbo,
+
 7) SGS 150.12
 
 * Änderungstabellen am Schluss des Erlasses
@@ -425,13 +463,17 @@ GS 2022.051
 
 142.11
 
-8
+9
+b.
 
 c.
 d.
 
 e.
 
+Fachstelle Register (Stammdaten):
+1.
+Kantonales Personenregister arbo,
 2.
 Kantonales Gebäude- und Wohnungsregister (kGWR);
 Fach- und Koordinationsstelle Open Government Data (OGD);
@@ -479,27 +521,27 @@ f.
 Aufsicht über die Gemeindefinanzen, insbesondere über die Budgets und
 die Jahresrechnungen gemäss Gemeindegesetz (GemG) vom
 28. Mai 197011);
-g.
-Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden inkl. Härtebeiträge gemäss Finanzausgleichsgesetz (FAG) vom
-25. Juni 200912);
 
 8) SGS 111
 9) SGS 107
 10) SR 431.01
 11) SGS 180
-12) SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
 
-9
+10
 
 142.11
 
-h.
+g.
 
+Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden inkl. Härtebeiträge gemäss Finanzausgleichsgesetz (FAG) vom
+25. Juni 200912);
 Überwachung und Weiterentwicklung Ergänzungsleistungen in der ELKommission gemäss Ergänzungsleistungsgesetz (ELG) vom 15. Februar 197313).
+
+h.
 
 2.7 Kantonales Sozialamt (KSA) *
 § 20
@@ -542,14 +584,14 @@ d.
 Platform Services;
 e.
 Management Services.
-
+12) SGS 185
 13) SGS 833
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
 
-10
+11
 
 142.11
 
@@ -588,7 +630,7 @@ GS 2022.051
 
 142.11
 
-11
+12
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -615,7 +657,7 @@ GS 2022.051
 
 01.07.2023
 
-§ 21 Abs. 1, lit. c.
+§ 21 Abs. 1, Bst. c.
 
 geändert
 
@@ -625,7 +667,7 @@ GS 2023.038
 
 01.07.2023
 
-§ 2 Abs. 1, lit. l.
+§ 2 Abs. 1, Bst. l.
 
 geändert
 
@@ -635,7 +677,7 @@ GS 2023.049
 
 01.07.2023
 
-§ 2 Abs. 1, lit. m.
+§ 2 Abs. 1, Bst. m.
 
 eingefügt
 
@@ -645,7 +687,7 @@ GS 2023.049
 
 01.07.2023
 
-§ 8 Abs. 1, lit. c.
+§ 8 Abs. 1, Bst. c.
 
 geändert
 
@@ -655,7 +697,7 @@ GS 2023.049
 
 01.07.2023
 
-§ 8 Abs. 1, lit. d.
+§ 8 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -665,7 +707,7 @@ GS 2023.049
 
 01.07.2023
 
-§ 9 Abs. 1, lit. g.
+§ 9 Abs. 1, Bst. g.
 
 geändert
 
@@ -675,7 +717,7 @@ GS 2023.049
 
 01.07.2023
 
-§ 9 Abs. 1, lit. h.
+§ 9 Abs. 1, Bst. h.
 
 eingefügt
 
@@ -725,7 +767,7 @@ GS 2023.049
 
 01.02.2024
 
-§ 2 Abs. 1, lit. m.
+§ 2 Abs. 1, Bst. m.
 
 geändert
 
@@ -735,7 +777,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 2 Abs. 1, lit. n.
+§ 2 Abs. 1, Bst. n.
 
 eingefügt
 
@@ -805,7 +847,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 13 Abs. 1, lit. d.
+§ 13 Abs. 1, Bst. d.
 
 geändert
 
@@ -815,7 +857,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 13 Abs. 1, lit. e.
+§ 13 Abs. 1, Bst. e.
 
 geändert
 
@@ -825,7 +867,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 13 Abs. 1, lit. f.
+§ 13 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -835,7 +877,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 13 Abs. 1, lit. g.
+§ 13 Abs. 1, Bst. g.
 
 eingefügt
 
@@ -855,7 +897,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 14 Abs. 1, lit. f.
+§ 14 Abs. 1, Bst. f.
 
 geändert
 
@@ -865,7 +907,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 14 Abs. 1, lit. f., 4.
+§ 14 Abs. 1, Bst. f., 4.
 
 geändert
 
@@ -875,7 +917,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 14 Abs. 1, lit. h., 5.
+§ 14 Abs. 1, Bst. h., 5.
 
 geändert
 
@@ -965,7 +1007,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 20 Abs. 1, lit. d.
+§ 20 Abs. 1, Bst. d.
 
 geändert
 
@@ -975,7 +1017,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 20 Abs. 1, lit. e.
+§ 20 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -987,7 +1029,7 @@ GS 2022.051
 
 142.11
 
-12
+13
 Beschluss
 
 Inkraft seit
@@ -1002,7 +1044,7 @@ Publiziert mit
 
 01.02.2024
 
-§ 20 Abs. 1, lit. f.
+§ 20 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -1012,7 +1054,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 21 Abs. 1, lit. d.
+§ 21 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -1022,7 +1064,7 @@ GS 2024.006
 
 01.02.2024
 
-§ 21 Abs. 1, lit. e.
+§ 21 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -1068,13 +1110,203 @@ totalrevidiert
 
 GS 2024.006
 
+11.06.2024
+
+01.07.2024
+
+§ 2 Abs. 1, Bst. n.
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 2 Abs. 1, Bst. o.
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 7 Abs. 1, Bst. a.
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 7 Abs. 1, Bst. b.
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 7 Abs. 1, Bst. c.
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 8 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 8 Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 8 Abs. 1, Bst. d.
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+Titel 2.2
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+Titel 2.2.1
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+Titel 2.2.2
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 11a
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 11b
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+Titel 2.2.3
+
+eingefügt
+
+GS 2024.026
+
+11.06.2024
+
+01.07.2024
+
+§ 11c
+
+eingefügt
+
+GS 2024.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
 
 142.11
 
-13
+14
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1097,7 +1329,7 @@ Erstfassung
 
 GS 2022.051
 
-§ 2 Abs. 1, lit. l.
+§ 2 Abs. 1, Bst. l.
 
 27.06.2023
 
@@ -1107,7 +1339,7 @@ geändert
 
 GS 2023.049
 
-§ 2 Abs. 1, lit. m.
+§ 2 Abs. 1, Bst. m.
 
 27.06.2023
 
@@ -1117,7 +1349,7 @@ eingefügt
 
 GS 2023.049
 
-§ 2 Abs. 1, lit. m.
+§ 2 Abs. 1, Bst. m.
 
 23.01.2024
 
@@ -1127,7 +1359,7 @@ geändert
 
 GS 2024.006
 
-§ 2 Abs. 1, lit. n.
+§ 2 Abs. 1, Bst. n.
 
 23.01.2024
 
@@ -1136,6 +1368,76 @@ GS 2024.006
 eingefügt
 
 GS 2024.006
+
+§ 2 Abs. 1, Bst. n.
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
+§ 2 Abs. 1, Bst. o.
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
+
+§ 3 Abs. 2
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
+§ 7 Abs. 1
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
+§ 7 Abs. 1, Bst. a.
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
+
+§ 7 Abs. 1, Bst. b.
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
+
+§ 7 Abs. 1, Bst. c.
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
 
 Titel 2.1
 
@@ -1147,7 +1449,27 @@ geändert
 
 GS 2024.006
 
-§ 8 Abs. 1, lit. c.
+§ 8 Abs. 1, Bst. a.
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
+§ 8 Abs. 1, Bst. b.
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
+§ 8 Abs. 1, Bst. c.
 
 27.06.2023
 
@@ -1157,7 +1479,7 @@ geändert
 
 GS 2023.049
 
-§ 8 Abs. 1, lit. d.
+§ 8 Abs. 1, Bst. d.
 
 27.06.2023
 
@@ -1167,7 +1489,17 @@ eingefügt
 
 GS 2023.049
 
-§ 9 Abs. 1, lit. g.
+§ 8 Abs. 1, Bst. d.
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
+§ 9 Abs. 1, Bst. g.
 
 27.06.2023
 
@@ -1177,7 +1509,7 @@ geändert
 
 GS 2023.049
 
-§ 9 Abs. 1, lit. h.
+§ 9 Abs. 1, Bst. h.
 
 27.06.2023
 
@@ -1197,6 +1529,36 @@ geändert
 
 GS 2024.006
 
+Titel 2.2
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
+Titel 2.2.1
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
+
+§ 10 Abs. 1
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
 § 10 Abs. 2
 
 23.01.2024
@@ -1206,6 +1568,66 @@ GS 2024.006
 geändert
 
 GS 2024.006
+
+§ 10 Abs. 2
+
+11.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024.026
+
+Titel 2.2.2
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
+
+§ 11a
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
+
+§ 11b
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
+
+Titel 2.2.3
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
+
+§ 11c
+
+11.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024.026
 
 Titel 2.3
 
@@ -1237,7 +1659,7 @@ aufgehoben
 
 GS 2024.006
 
-§ 13 Abs. 1, lit. d.
+§ 13 Abs. 1, Bst. d.
 
 23.01.2024
 
@@ -1247,7 +1669,7 @@ geändert
 
 GS 2024.006
 
-§ 13 Abs. 1, lit. e.
+§ 13 Abs. 1, Bst. e.
 
 23.01.2024
 
@@ -1257,7 +1679,7 @@ geändert
 
 GS 2024.006
 
-§ 13 Abs. 1, lit. f.
+§ 13 Abs. 1, Bst. f.
 
 23.01.2024
 
@@ -1267,7 +1689,7 @@ eingefügt
 
 GS 2024.006
 
-§ 13 Abs. 1, lit. g.
+§ 13 Abs. 1, Bst. g.
 
 23.01.2024
 
@@ -1276,6 +1698,23 @@ GS 2024.006
 eingefügt
 
 GS 2024.006
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+142.11
+
+15
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Titel 2.4
 
@@ -1287,7 +1726,7 @@ geändert
 
 GS 2024.006
 
-§ 14 Abs. 1, lit. f.
+§ 14 Abs. 1, Bst. f.
 
 23.01.2024
 
@@ -1297,7 +1736,7 @@ geändert
 
 GS 2024.006
 
-§ 14 Abs. 1, lit. f., 4.
+§ 14 Abs. 1, Bst. f., 4.
 
 23.01.2024
 
@@ -1307,7 +1746,7 @@ geändert
 
 GS 2024.006
 
-§ 14 Abs. 1, lit. h., 5.
+§ 14 Abs. 1, Bst. h., 5.
 
 23.01.2024
 
@@ -1407,7 +1846,7 @@ geändert
 
 GS 2024.006
 
-§ 20 Abs. 1, lit. d.
+§ 20 Abs. 1, Bst. d.
 
 23.01.2024
 
@@ -1417,7 +1856,7 @@ geändert
 
 GS 2024.006
 
-§ 20 Abs. 1, lit. e.
+§ 20 Abs. 1, Bst. e.
 
 23.01.2024
 
@@ -1427,7 +1866,7 @@ eingefügt
 
 GS 2024.006
 
-§ 20 Abs. 1, lit. f.
+§ 20 Abs. 1, Bst. f.
 
 23.01.2024
 
@@ -1437,7 +1876,7 @@ eingefügt
 
 GS 2024.006
 
-§ 21 Abs. 1, lit. c.
+§ 21 Abs. 1, Bst. c.
 
 30.05.2023
 
@@ -1447,7 +1886,7 @@ geändert
 
 GS 2023.038
 
-§ 21 Abs. 1, lit. d.
+§ 21 Abs. 1, Bst. d.
 
 23.01.2024
 
@@ -1457,7 +1896,7 @@ eingefügt
 
 GS 2024.006
 
-§ 21 Abs. 1, lit. e.
+§ 21 Abs. 1, Bst. e.
 
 23.01.2024
 
@@ -1466,23 +1905,6 @@ GS 2024.006
 eingefügt
 
 GS 2024.006
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-142.11
-
-14
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Titel 2.8
 
