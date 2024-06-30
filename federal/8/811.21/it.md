@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/16"
 title: "Legge federale del 30 settembre 2016 sulle professioni sanitarie (LPSan)"
 short: "LPSan"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-16-20230901-it-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2020-16-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle professioni sanitarie
 
 (LPSan)
 
-del 30 settembre 2016 (Stato 1° settembre 2023)
+del 30 settembre 2016 (Stato 1° luglio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -345,9 +345,33 @@ Devono essere registrati:
 
 <sup>3</sup> Se gli emolumenti riscossi non coprono i costi effettivi risultanti dalla tenuta del registro, la quota residua viene assunta in parti uguali da Confederazione e Cantoni. La quota sostenuta dai Cantoni è ripartita tra loro sulla base del numero di abitanti.
 
-# Capitolo 7: Aiuti finanziari
+# Capitolo 7:[^15] Aiuti finanziari
 
-###### Art. 29 e 30[^15]
+###### Art. 29 Promovimento dell’efficienza nell’ambito delle cure mediche di base
+
+<sup>1</sup>
+
+Entro i limiti dei crediti stanziati, la Confederazione può concedere aiuti finanziari alle scuole universitarie e agli altri istituti accademici ai sensi dell’articolo 2 LPSU[^16], nonché ad altre istituzioni pubbliche e private, per la realizzazione di progetti che:
+
+- a. nell’ambito della formazione e dell’esercizio della professione, contribuiscono a promuovere l’efficienza nell’ambito delle cure mediche di base e in particolare l’interprofessionalità;
+- b. rivestono un carattere esemplare a livello sovraregionale;
+- c. sono sottoposti a valutazione.
+
+<sup>2</sup> Le scuole universitarie e gli altri istituti accademici nonché le altre istituzioni pubbliche e private che ricevono aiuti finanziari secondo il capoverso 1 mettono i risultati della valutazione a disposizione della Confederazione.
+
+<sup>3</sup> Le domande di aiuti finanziari sono presentate all’UFSP. Esso concede gli aiuti finanziari sulla base di contratti di prestazione o mediante decisione.
+
+<sup>4</sup> L’aiuto finanziario copre al massimo la metà dei costi computabili del progetto, inclusi quelli della valutazione.
+
+<sup>5</sup> L’aiuto finanziario è versato per tre anni al massimo.
+
+<sup>6</sup> Il Consiglio federale disciplina il calcolo degli aiuti finanziari e la procedura di concessione dei contributi.
+
+###### Art. 30 Finanziamento
+
+<sup>1</sup> Mediante lo stanziamento di un credito d’impegno pluriennale, l’Assemblea federale determina l’importo massimo a concorrenza del quale la Confederazione può concedere aiuti finanziari conformemente all’articolo 29.
+
+<sup>2</sup> Se si prevede che gli aiuti finanziari richiesti eccederanno i mezzi a disposizione, il Dipartimento federale dell’interno stila una lista delle priorità, cercando di garantire una ripartizione equilibrata dei mezzi tra le regioni.
 
 # Capitolo 8: Disposizioni finali
 
@@ -373,13 +397,13 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>4</sup> I cicli di studio di cui all’articolo 2 capoverso 2 lettera a già offerti al momento dell’entrata in vigore della presente legge devono essere accreditati entro al massimo sette anni dalla sua entrata in vigore.
 
-<sup>5</sup> Le scuole universitarie che secondo la legge dell’8 ottobre 1999[^16] sull’aiuto alle università oppure la legge del 6 ottobre 1995[^17] sulle scuole universitarie professionali erano riconosciute come aventi diritto a un sussidio possono far accreditare i propri cicli di studio entro il 31 dicembre 2022, anche qualora non soddisfino le condizioni di cui all’articolo 7 lettera a.
+<sup>5</sup> Le scuole universitarie che secondo la legge dell’8 ottobre 1999[^17] sull’aiuto alle università oppure la legge del 6 ottobre 1995[^18] sulle scuole universitarie professionali erano riconosciute come aventi diritto a un sussidio possono far accreditare i propri cicli di studio entro il 31 dicembre 2022, anche qualora non soddisfino le condizioni di cui all’articolo 7 lettera a.
 
-<sup>6</sup> ...[^18]
+<sup>6</sup> Gli articoli 29 e 30 sono applicabili alle domande presentate durante la loro validità.[^19]
 
 ###### Art. 35 Disposizioni di coordinamento
 
-Il coordinamento con la modifica del 20 marzo 2015[^19] della legge sulle professioni mediche è disciplinato nell’allegato, numero 4.
+Il coordinamento con la modifica del 20 marzo 2015[^20] della legge sulle professioni mediche è disciplinato nell’allegato, numero 4.
 
 ###### Art. 36 Referendum ed entrata in vigore
 
@@ -389,7 +413,7 @@ Il coordinamento con la modifica del 20 marzo 2015[^19] della legge sulle profes
 
 <sup>3</sup> Gli articoli 29 e 30 sono applicabili per quattro anni a contare dall’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° febbraio 2020[^20]<br>Art. 29, 30 e 34 cpv 6: entrano in vigore in un secondo tempo.
+Data dell’entrata in vigore: 1° febbraio 2020[^21]<br>Art. 29, 30 e 34 cpv 6: 1° luglio 2024[^22]
 
 Allegato
 
@@ -399,7 +423,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-....[^21]
+....[^23]
 
 [^1]: RS 101
 [^2]: FF 2015 7125
@@ -415,10 +439,12 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^12]: Nuovo testo del per. giusta l’all. 1 n. II 72 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^13]: Nuovo testo giusta l’all. n. 24 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^14]: Nuovo testo giusta l’all. n. 24 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^15]: Entrano in vigore in un secondo tempo (RU 2020 57; FF 2015 7125).
-[^16]: RU 2000 948, 2003 187 all. cifra II 3, 2004 2013, 2007 5779 cifra II 5, 2008 307 3437 cifra II 18, 2011 5871, 2012 3655 cifra I 10, 2014 4103 all. cifra I 1
-[^17]: RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 cifra I 11, 2014 4103 all. cifra I 2
-[^18]: Entra in vigore in un secondo tempo (RU 2020 57; FF 2015 7125).
-[^19]: RU 2015 5081
-[^20]: DCF del 13 dic. 2019.
-[^21]: Le mod. possono essere consultate alla RU 2020 57.
+[^15]: In vigore dal 1° lug. 2024 al 30 giu. 2028 (RU 2024 216).
+[^16]: RS 414.20
+[^17]: RU 2000 948, 2003 187 all. cifra II 3, 2004 2013, 2007 5779 cifra II 5, 2008 307 3437 cifra II 18, 2011 5871, 2012 3655 cifra I 10, 2014 4103 all. cifra I 1
+[^18]: RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 cifra I 11, 2014 4103 all. cifra I 2
+[^19]: In vigore dal 1° lug. 2024 (RU 2024 216).
+[^20]: RU 2015 5081
+[^21]: DCF del 13 dic. 2019.
+[^22]: O dell’8 mag. 2024 concernente l’entrata in vigore integrale della LF sulle professioni sanitarie (RU 2024 216).
+[^23]: Le mod. possono essere consultate alla RU 2020 57.
