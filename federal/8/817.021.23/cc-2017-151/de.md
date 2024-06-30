@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH)"
 short: "VPRH"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-151-20240101-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2017-151-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Höchstgehalte für Pestizidrückstände in ode
 
 (VPRH)
 
-vom 16. Dezember 2016 (Stand am 1. Januar 2024)
+vom 16. Dezember 2016 (Stand am 1. Juli 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -101,8 +101,12 @@ Sind für verarbeitete oder vermischte Erzeugnisse keine Rückstandshöchstgehal
 
 ###### Art. 7 Rückstandshöchstgehalte fürin der Schweiz nicht verwendete Pflanzenschutzmittel oder Biozidprodukte
 
-- [tab] <sup>1</sup> Das BLV kann auf Begehren Einfuhrtoleranzen für Rückstände von in der Schweiz nicht vorgesehenen Anwendungen von Pflanzenschutzmitteln oder Biozidprodukten festlegen.[^13]
-- [tab] <sup>2</sup> Das Begehren muss enthalten:
+<sup>1</sup> Das BLV kann auf Begehren Einfuhrtoleranzen für Rückstände von in der Schweiz nicht vorgesehenen Anwendungen von Pflanzenschutzmitteln oder Biozidprodukten festlegen.[^13]
+
+<sup>2</sup>
+
+Das Begehren muss enthalten:
+
 - a.
   eine Übersicht über das eingereichte Begehren mit:
   - 1. einer Zusammenfassung,
@@ -185,6 +189,10 @@ Lebensmittel, die der Änderung vom 31. Mai 2023 nicht entsprechen, dürfen noch
 
 <sup>2</sup> In Abweichung von Absatz 1 dürfen Lebensmittel, die die Wirkstoffe Clothianidin und Thiamethoxan enthalten, noch bis zum 7. März 2026 mit dem Höchstgehalt nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 13f[^24] Übergangsbestimmung zur Änderung vom 29. Mai 2024
+
+Lebensmittel, die Wirkstoffe enthalten, für die mit der Änderung vom 29. Mai 2024 ein tieferer Höchstgehalt festgelegt wird, dürfen noch bis zum 1. Januar 2025 mit dem Höchstgehalt nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 14 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
@@ -197,7 +205,7 @@ Anhang 1
 
 ## 1 Erläuterung
 
-Es gilt die Liste der Erzeugnisse pflanzlicher und tierischer Herkunft nach Anhang I Teil A und Teil B der Verordnung (EG) Nr. 396/2005[^24]. Nicht in dieser Liste aufgeführte Erzeugnisse werden in der Tabelle in diesem Anhang aufgeführt.
+Es gilt die Liste der Erzeugnisse pflanzlicher und tierischer Herkunft nach Anhang I Teil A und Teil B der Verordnung (EG) Nr. 396/2005[^25]. Nicht in dieser Liste aufgeführte Erzeugnisse werden in der Tabelle in diesem Anhang aufgeführt.
 
 ## 2 Erläuterung zu Anhang I der Verordnung (EG) Nr. 396/2005
 
@@ -219,7 +227,7 @@ Anhang 2
 
 (Art. 3 Abs. 3 und 5 sowie 8 Abs. 1 Bst. a und 3 Bst. c)
 
-# Zulässige Höchstgehalte für Pestizidrückstände[^25]
+# Zulässige Höchstgehalte für Pestizidrückstände[^26]
 
 Anhang 3
 
@@ -279,6 +287,7 @@ Für die Wirkstoffe in dieser Tabelle gelten keine Rückstandshöchstgehalte fü
 | Fettsäuren: Oleinsäure, einschliesslich Ethyloleat |  |
 | Fettsäuren: Pelargonsäure |  |
 | Folsäure |  |
+| Geradkettige Lepidopterenpheromone |  |
 | Geraniol |  |
 | Gibberellin |  |
 | *Glicladium catenulatum* |  |
@@ -401,7 +410,7 @@ In dieser Tabelle sind Wirkstoff-Erzeugnis-Kombinationen aufgeführt, für die d
 [^1]: SR 817.02
 [^2]: SR 813.1
 [^3]: SR 813.12
-[^4]: SR 813.11
+[^4]: [AS 2005 2721; 2007 821; 2009 401, 805, 1135; 2010 5223; 2011 5227; 2012 6103; 2013 201, 3041 Ziff. I 3; 2014 2073 Anhang 11 Ziff. 1, 3857. AS 2015 1903 Art. 91]. Siehe heute: Chemikalienverordnung vom 5. Juni 2015 (SR 813.11).
 [^5]: SR 916.161
 [^6]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2239).
 [^7]: SR 916.161
@@ -421,5 +430,6 @@ In dieser Tabelle sind Wirkstoff-Erzeugnis-Kombinationen aufgeführt, für die d
 [^21]: Eingefügt durch Ziff. I der V des BLV vom 26. Sept. 2022, in Kraft seit 15. Oktober 2022 (AS 2022 563).
 [^22]: Eingefügt durch Ziff. I der V des BLV vom 31. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 289).
 [^23]: Eingefügt durch Ziff. I der V des BLV vom 24. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 789).
-[^24]: Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1049, ABl. L 189 vom 26.7.2018, S. 9.
-[^25]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/789 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^24]: Eingefügt durch Ziff. I der V des BLV vom 29. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 247).
+[^25]: Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1049, ABl. L 189 vom 26.7.2018, S. 9.
+[^26]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/247 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
