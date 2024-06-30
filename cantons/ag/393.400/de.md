@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.400"
 title: "Hundegesetz"
 lang: "de"
-version: "2012-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.400/versions/1268/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.400/versions/3650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1570"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Hundegesetz
 
 (HuG)
 
-Vom 15.03.2011 (Stand 01.05.2012)
+Vom 15.03.2011 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -97,7 +97,7 @@ beschliesst:
 - a) des Hundeausweises gemäss Art. 18 der eidgenössischen Tierseuchenverordnung (TSV) vom 27. Juni 1995[^2],
 - b) der Sachkundenachweise gemäss Art. 68 TSchV.
 
-<sup>3</sup> Der Regierungsrat bezeichnet gemäss den Vorgaben des Bundesrechts die Registrierungsstelle. Die Gemeinden haben kostenlosen Zugang zu den Daten über die Hundehaltungen in ihrer Gemeinde.
+<sup>3</sup> Der Regierungsrat bezeichnet gemäss den Vorgaben des Bundesrechts die Registrierungsstelle. Die Gemeinden haben unentgeltlichen Zugang zu den Daten über die Hundehaltungen in ihrer Gemeinde. \*
 
 ###### § 8 Streunende Hunde und Findelhunde
 
@@ -267,12 +267,14 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 15.03.2011 | 01.05.2012 | Erlass | Erstfassung | 2012/2-01 |
+| 19.09.2023 | 01.07.2024 | § 7 Abs. 3 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.03.2011 | 01.05.2012 | Erstfassung | 2012/2-01 |
+| § 7 Abs. 3 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 
 [^1]: SR 455.1
 [^2]: SR 916.401
