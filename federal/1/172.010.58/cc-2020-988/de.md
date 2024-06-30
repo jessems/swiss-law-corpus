@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/988"
 title: "Verordnung vom 25. November 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (Verordnung über die digitale Transformation und die Informatik, VDTI)"
 short: "VDTI"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2020-988-20240101-de-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2020-988-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Koordination der digitalen Transformation <br>und die IK
 
 (Verordnung über die digitale Transformation <br>und die Informatik, VDTI)
 
-vom 25. November 2020 (Stand am 1. Januar 2024)
+vom 25. November 2020 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -86,9 +86,11 @@ Soweit diese Verordnung nicht anderes bestimmt, sind die Departemente und die Bu
 
 <sup>6</sup> Er kann den Bund in einschlägigen Organisationen auf nationaler oder internationaler Ebene vertreten.
 
+<sup>7</sup> Er fördert die Bündelung der Beschaffung von Waren und Dienstleistungen der IKT gemäss Artikel 7 Absatz 3 der Verordnung vom 1. Mai 2024[^8] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org‑VöB).[^9]
+
 ## 2. Abschnitt: Digitalisierungsrat
 
-###### Art. 5[^8] Funktion
+###### Art. 5[^10] Funktion
 
 <sup>1</sup> Der Rat für digitale Transformation und IKT-Lenkung des Bundes (Digitalisierungsrat) ist ein departementsübergreifendes Organ, das die DTI-Delegierte oder den DTI-Delegierten und die Verwaltungseinheiten bei der departementsübergreifenden Koordination der digitalen Transformation und IKT-Lenkung berät.
 
@@ -104,9 +106,9 @@ Der Digitalisierungsrat setzt sich zusammen aus:
 - b. je einer Vertreterin oder einem Vertreter jedes Departements;
 - c. der oder dem Beauftragten des Bundes und der Kantone für die digitale Verwaltung Schweiz;
 - d. einer Vertreterin oder einem Vertreter der Informatikbetreiberkonferenz (Art. 10);
-- e.[^9] einer Vertreterin oder einem Vertreter des BACS;
+- e.[^11] einer Vertreterin oder einem Vertreter des BACS;
 - f. einer Vertreterin oder einem Vertreter des Bundesamtes für Statistik (BFS).
-- g.[^10] einer Vertreterin oder einem Vertreter des Kommando Cyber, sofern für das Kommando Cyber verbindliche Beschlüsse diskutiert werden.
+- g.[^12] einer Vertreterin oder einem Vertreter des Kommando Cyber, sofern für das Kommando Cyber verbindliche Beschlüsse diskutiert werden.
 
 <sup>2</sup> Die oder der DTI-Delegierte führt den Vorsitz.
 
@@ -122,7 +124,7 @@ Der Digitalisierungsrat setzt sich zusammen aus:
 
 ###### Art. 8 Entscheid über den Leistungsbezug
 
-Soweit diese Verordnung nichts anderes bestimmt, entscheiden die Departemente und die Bundeskanzlei, gestützt auf Marktanalysen und unter Berücksichtigung der Grundsätze der Zweckmässigkeit, Interoperabilität, Wirtschaftlichkeit und Sicherheit:[^11]
+Soweit diese Verordnung nichts anderes bestimmt, entscheiden die Departemente und die Bundeskanzlei, gestützt auf Marktanalysen und unter Berücksichtigung der Grundsätze der Zweckmässigkeit, Interoperabilität, Wirtschaftlichkeit und Sicherheit:[^13]
 
 - a. ob eine Leistung intern erbracht oder extern beschafft werden soll;
 - b. gegebenenfalls, von welchem internen Leistungserbringer die Leistung erbracht werden soll.
@@ -177,15 +179,15 @@ Er setzt sich zusammen aus je einer Vertreterin oder einem Vertreter der folgend
 
 <sup>3</sup> Die Vertreterin oder der Vertreter des Bereichs DTI der BK führt den Vorsitz.
 
-<sup>4</sup> Mit beratender Stimme nimmt eine Vertreterin oder ein Vertreter des Bundesamtes für Informatik und Telekommunikation an den Sitzungen teil.[^12]
+<sup>4</sup> Mit beratender Stimme nimmt eine Vertreterin oder ein Vertreter des Bundesamtes für Informatik und Telekommunikation an den Sitzungen teil.[^14]
 
 # 3. Kapitel: Strategien
 
-## 1. Abschnitt: Strategie Digitale Bundesverwaltung[^13]
+## 1. Abschnitt: Strategie Digitale Bundesverwaltung[^15]
 
 ###### Art. 13 Verantwortlichkeit und Inhalt
 
-<sup>1</sup> Der Bundesrat bestimmt die Strategie der Bundesverwaltung im Bereich der digitalen Transformation und der Informatik (Strategie Digitale Bundesverwaltung[^14]).
+<sup>1</sup> Der Bundesrat bestimmt die Strategie der Bundesverwaltung im Bereich der digitalen Transformation und der Informatik (Strategie Digitale Bundesverwaltung[^16]).
 
 <sup>2</sup> Die Strategie bestimmt die Ziele der digitalen Transformation in der Bundesverwaltung sowie die Handlungsfelder zur Erreichung dieser Ziele.
 
@@ -211,17 +213,17 @@ Der Bereich DTI der BK koordiniert die Erarbeitung und die Umsetzung der Strateg
 
 <sup>1</sup>
 
-Der Bereich DTI der BK erlässt Weisungen mit Geltung für alle Stellen nach Artikel 2 zu den folgenden Themen:[^15]
+Der Bereich DTI der BK erlässt Weisungen mit Geltung für alle Stellen nach Artikel 2 zu den folgenden Themen:[^17]
 
-- a.[^16] *Teilstrategien:* Leitlinien, die die allgemeine Stossrichtung der digitalen Transformation und IKT-Lenkung, die Eingrenzung ihrer Nutzung und die Planung der Entwicklung bestimmter Aspekte der DTI mit einem mittleren Zeithorizont bestimmen;
-- b.[^17] *Prozesse:* Art und Weise, wie die mit der digitalen Transformation und IKT-Lenkung verbundenen Aufgaben erfüllt werden sollen, sowie die zu benutzenden Hilfsmittel;
+- a.[^18] *Teilstrategien:* Leitlinien, die die allgemeine Stossrichtung der digitalen Transformation und IKT-Lenkung, die Eingrenzung ihrer Nutzung und die Planung der Entwicklung bestimmter Aspekte der DTI mit einem mittleren Zeithorizont bestimmen;
+- b.[^19] *Prozesse:* Art und Weise, wie die mit der digitalen Transformation und IKT-Lenkung verbundenen Aufgaben erfüllt werden sollen, sowie die zu benutzenden Hilfsmittel;
 - c. *Unternehmensarchitektur:*departementsübergreifendes Zusammenspiel der Geschäftsprozesse, der Datenmodelle, der Technologien sowie der IKT-Produkte und -dienstleistungen;
 - d. *Standards:*Festlegung der Produkte, der Schnittstellen und Technologien, die sich aus der Unternehmensarchitektur ergeben und die für die Interoperabilität, die Wirtschaftlichkeit und die Sicherheit unabdingbar sind;
 - e. *Standarddienste:*Leistungen im Bereich der digitalen Transformation oder der IKT, die in der Bundesverwaltung zentral erbracht und vielfach verwendet werden und die gleiche oder ähnliche Bedürfnisse befriedigen; eine Weisung über einen Standarddienst bestimmt namentlich die Verantwortlichkeit für die Leistungserbringung und für die Führung des Dienstes, die allgemeine Finanzierung und die Sicherung der Qualität der erbrachten Leistungen;
-- f.[^18] *Führung des Portfolios:* alle Tätigkeiten, die für die Koordination der Programme, Projekte und weiteren Lösungsentwicklungen im Bereich der digitalen Transformation sowie für die Zusammenstellung der IKT‑Anwendungen und -dienste in der Bundesverwaltung nötig sind, sowie die dazugehörigen Massnahmen und die zu benutzenden Hilfsmittel;
-- g.[^19] *Geschäftscontrolling:* Sammeln, Bearbeiten, Verifizieren und Interpretieren von Informationen, die der digitalen Transformation und IKT-Lenkung dienen, sowie die dazugehörigen Massnahmen.
+- f.[^20] *Führung des Portfolios:* alle Tätigkeiten, die für die Koordination der Programme, Projekte und weiteren Lösungsentwicklungen im Bereich der digitalen Transformation sowie für die Zusammenstellung der IKT‑Anwendungen und -dienste in der Bundesverwaltung nötig sind, sowie die dazugehörigen Massnahmen und die zu benutzenden Hilfsmittel;
+- g.[^21] *Geschäftscontrolling:* Sammeln, Bearbeiten, Verifizieren und Interpretieren von Informationen, die der digitalen Transformation und IKT-Lenkung dienen, sowie die dazugehörigen Massnahmen.
 
-<sup>2</sup> Er hört vorgängig den Digitalisierungsrat an. Bei Weisungen von untergeordneter Bedeutung kann die Anhörung über ein anderes Gremium erfolgen.[^20]
+<sup>2</sup> Er hört vorgängig den Digitalisierungsrat an. Bei Weisungen von untergeordneter Bedeutung kann die Anhörung über ein anderes Gremium erfolgen.[^22]
 
 <sup>3</sup> Er entscheidet über Abweichungen von den Weisungen, die er erlassen hat.
 
@@ -235,7 +237,7 @@ Er kann Entscheide über Abweichungen von untergeordneter Bedeutung delegieren:
 
 ###### Art. 18 Weisungen der Bundeskanzlerin oder des Bundeskanzlers über Standarddienste mit Bezugszwang
 
-<sup>1</sup> Die Bundeskanzlerin oder der Bundeskanzler erlässt auf Antrag des Bereichs DTI der BK und nach Anhörung der GSK die Weisungen über die Standarddienste mit Bezugszwang und über die Schlüsselprojekte[^21].
+<sup>1</sup> Die Bundeskanzlerin oder der Bundeskanzler erlässt auf Antrag des Bereichs DTI der BK und nach Anhörung der GSK die Weisungen über die Standarddienste mit Bezugszwang und über die Schlüsselprojekte[^23].
 
 <sup>2</sup> Sie oder er entscheidet, nach Anhörung der GSK, über Abweichungen von den Weisungen, die sie oder er erlassen hat.
 
@@ -245,11 +247,11 @@ Er kann Entscheide über Abweichungen von untergeordneter Bedeutung delegieren:
 
 <sup>1</sup>
 
-Das Verfahren zur Streitbeilegung dient der Herbeiführung eines Entscheids im Falle einer Meinungsverschiedenheit zwischen Departementen untereinander oder einem Departement und dem Bereich DTI der BK über:[^22]
+Das Verfahren zur Streitbeilegung dient der Herbeiführung eines Entscheids im Falle einer Meinungsverschiedenheit zwischen Departementen untereinander oder einem Departement und dem Bereich DTI der BK über:[^24]
 
 - a. den Erlass einer Weisung des Bereichs DTI der BK;
-- b.[^23] die Gewährung einer Abweichung von einer Weisung des Bereichs DTI der BK;
-- c.[^24] den Erlass einer departementsübergreifenden Weisung eines Departements zu Fragen der Digitalisierung und IKT-Lenkung.
+- b.[^25] die Gewährung einer Abweichung von einer Weisung des Bereichs DTI der BK;
+- c.[^26] den Erlass einer departementsübergreifenden Weisung eines Departements zu Fragen der Digitalisierung und IKT-Lenkung.
 
 <sup>2</sup> Das Departement zeigt die Meinungsverschiedenheit dem Bereich DTI der BK an.
 
@@ -261,7 +263,7 @@ Das Verfahren zur Streitbeilegung dient der Herbeiführung eines Entscheids im F
 
 ###### Art. 20 Gegenstand
 
-Schlüsselprojekte der Bundesverwaltung sind Projekte oder Programme betreffend digitale Transformation und IKT, die einer verstärkten strategischen und operationellen Lenkung, Koordination und Überwachung bedürfen aufgrund:[^25]
+Schlüsselprojekte der Bundesverwaltung sind Projekte oder Programme betreffend digitale Transformation und IKT, die einer verstärkten strategischen und operationellen Lenkung, Koordination und Überwachung bedürfen aufgrund:[^27]
 
 - a. der benötigten Ressourcen;
 - b. ihrer strategischen Bedeutung;
@@ -282,7 +284,7 @@ Die Bundeskanzlerin oder der Bundeskanzler bestimmt auf Antrag des Bereichs DTI 
 
 ###### Art. 23 Zweck
 
-<sup>1</sup> Das System zur Stammdatenverwaltung (MDG[^26]) dient dazu, Daten von MDG-Einheiten, die für die elektronische Abwicklung der Supportprozesse Finanzen, Beschaffung, Immobilien und Logistik (unterstützte Supportprozesse) erforderlich sind, zentral zu verwalten und bereitzustellen.
+<sup>1</sup> Das System zur Stammdatenverwaltung (MDG[^28]) dient dazu, Daten von MDG-Einheiten, die für die elektronische Abwicklung der Supportprozesse Finanzen, Beschaffung, Immobilien und Logistik (unterstützte Supportprozesse) erforderlich sind, zentral zu verwalten und bereitzustellen.
 
 <sup>2</sup> Die zentralen Daten des MDG können auch zur Aktualisierung von Registerdaten des Bundes dienen, sofern die rechtlichen Grundlagen des entsprechenden Registers dies erlauben.
 
@@ -305,7 +307,7 @@ Im Zusammenhang mit dem MDG bedeuten:
 
 <sup>1</sup>
 
-Folgende Daten von MDG-Einheiten werden im MDG als zentrale Daten geführt, soweit sie für die Abwicklung unterstützter Supportprozesse erforderlich sind:[^27]
+Folgende Daten von MDG-Einheiten werden im MDG als zentrale Daten geführt, soweit sie für die Abwicklung unterstützter Supportprozesse erforderlich sind:[^29]
 
 - a. unpersönliche Identifikationsnummer;
 - b. Personalien wie Name, Vorname, Geburtsdatum;
@@ -316,14 +318,14 @@ Folgende Daten von MDG-Einheiten werden im MDG als zentrale Daten geführt, sowe
 - g. Bankverbindungsdaten wie Kontoinhaberin oder Kontoinhaber, Kontonummer, Bank;
 - h. Registernummern, die zur eindeutigen Identifizierung der MDG-Einheit beitragen;
 - i.
-  folgende weiteren Daten:[^28]
+  folgende weiteren Daten:[^30]
   - 1. bundesinterne buchhalterische Daten,
   - 2. Mahndaten,
   - 3. Verkaufskonditionen,
-  - 4. Einkaufskonditionen,[^29]
-  - 5. Beziehungen zwischen MDG-Einheiten.[^30]
+  - 4. Einkaufskonditionen,[^31]
+  - 5. Beziehungen zwischen MDG-Einheiten.[^32]
 
-<sup>2</sup> Im MDG dürfen keine besonders schützenswerten Personendaten geführt und kein Profiling durchgeführt werden.[^31]
+<sup>2</sup> Im MDG dürfen keine besonders schützenswerten Personendaten geführt und kein Profiling durchgeführt werden.[^33]
 
 ###### Art. 27 Datenquellen
 
@@ -342,7 +344,7 @@ Die zentralen Daten des MDG stammen aus folgenden Quellen:
   - 5. amtliches Verzeichnis der Gebäudeadressen,
   - 6. Geografisches Informationssystem des Bundesamts für Landwirtschaft,
   - 7. Zentrales Migrationsinformationssystem,
-  - 8.[^32] zentrales Register der AHV-Versicherten;
+  - 8.[^34] zentrales Register der AHV-Versicherten;
 - d. Informationssysteme der Schweizerischen Post für die Adressvalidierung von Personen und Unternehmen in der Schweiz;
 - e. öffentlich zugängliche Datenbanken.
 
@@ -357,7 +359,7 @@ Die zentralen Daten des MDG stammen aus folgenden Quellen:
 Die Stellen nach Artikel 2 erhalten Zugriff auf:
 
 - a. die Daten nach Artikel 26 Absatz 1 Buchstabe i, die sie selber im MDG führen;
-- b. [^33] die Daten nach Artikel 26 Absatz 1 Buchstaben a–h, soweit es für die Abwicklung von unterstützten Supportprozessen notwendig ist oder andere Regelungen einen Zugriff ausserhalb der Abwicklung von unterstützten Supportprozessen erlauben.
+- b. [^35] die Daten nach Artikel 26 Absatz 1 Buchstaben a–h, soweit es für die Abwicklung von unterstützten Supportprozessen notwendig ist oder andere Regelungen einen Zugriff ausserhalb der Abwicklung von unterstützten Supportprozessen erlauben.
 
 <sup>2</sup> Der Zugriff kann über eine Schnittstelle mit den zu diesem Zweck angeschlossenen Informationssystemen gewährt werden.
 
@@ -389,7 +391,7 @@ Die EFV kann zentrale Daten für die Aktualisierung anderer Register über eine 
 
 # 8. Kapitel: Finanzen und Audit
 
-###### Art. 32 Finanzielle Führung der Mittel für Digitalisierung und IKT[^34]
+###### Art. 32 Finanzielle Führung der Mittel für Digitalisierung und IKT[^36]
 
 <sup>1</sup> Die Budgetierung der Mittel für Digitalisierung und IKT und deren Verrechnung in der Staatsrechnung des Bundes erfolgen grundsätzlich dezentral.
 
@@ -397,7 +399,7 @@ Die EFV kann zentrale Daten für die Aktualisierung anderer Register über eine 
 
 <sup>3</sup> Die internen Leistungserbringer führen eine ausgebaute Kosten- und Leistungsrechnung und weisen bezüglich der Standarddienste gegenüber dem Bereich DTI der BK ihre Kosten und ihre Erlöse periodisch transparent aus.
 
-###### Art. 33 Zentrale Mittelzuteilung[^35]
+###### Art. 33 Zentrale Mittelzuteilung[^37]
 
 <sup>1</sup> Der Bundesrat entscheidet im Rahmen des Budgetprozesses des Bundes über die zentral zuzuteilenden Mittel für Digitalisierung und IKT.
 
@@ -418,19 +420,19 @@ Der Bereich DTI der BK kann im Rahmen des Vollzugs des Budgets und nach Anhörun
 
 <sup>2</sup> Es wird von der Eidgenössischen Finanzkontrolle (EFK) durchgeführt.
 
-<sup>3</sup> Die Departemente, die Bundeskanzlei und der Bereich DTI der BK können der EFK Audits zur Digitalisierung und IKT in der Bundesverwaltung vorschlagen.[^36]
+<sup>3</sup> Die Departemente, die Bundeskanzlei und der Bereich DTI der BK können der EFK Audits zur Digitalisierung und IKT in der Bundesverwaltung vorschlagen.[^38]
 
 # 9. Kapitel: Schlussbestimmungen
 
 ###### Art. 35 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Bundesinformatikverordnung vom 9. Dezember 2011[^37] (BinfV) wird aufgehoben.
+<sup>1</sup> Die Bundesinformatikverordnung vom 9. Dezember 2011[^39] (BinfV) wird aufgehoben.
 
 <sup>2</sup> Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 ###### Art. 36 Übergangsbestimmungen
 
-<sup>1</sup> Die Stellen, die sich vor Inkrafttreten dieser Verordnung durch Vereinbarung mit dem Informatiksteuerungsorgan des Bundes (ISB) verpflichtet haben, die Bestimmungen der BinfV[^38] einzuhalten, unterstehen bis zum 31. Dezember 2023 den Bestimmungen dieser Verordnung im Umfang des bisherigen Rechts. Sie unterstehen ab dem 1. Januar 2024 vollständig den Bestimmungen dieser Verordnung, es sei denn, die Vereinbarung werde vorher aufgelöst. Sämtliche Rechte und Pflichten des ISB aus diesen Vereinbarungen gehen auf den Bereich DTI der BK über.
+<sup>1</sup> Die Stellen, die sich vor Inkrafttreten dieser Verordnung durch Vereinbarung mit dem Informatiksteuerungsorgan des Bundes (ISB) verpflichtet haben, die Bestimmungen der BinfV[^40] einzuhalten, unterstehen bis zum 31. Dezember 2023 den Bestimmungen dieser Verordnung im Umfang des bisherigen Rechts. Sie unterstehen ab dem 1. Januar 2024 vollständig den Bestimmungen dieser Verordnung, es sei denn, die Vereinbarung werde vorher aufgelöst. Sämtliche Rechte und Pflichten des ISB aus diesen Vereinbarungen gehen auf den Bereich DTI der BK über.
 
 <sup>2</sup> Abweichungen von der BinfV oder von darauf gestützten Weisungen, die vor Inkrafttreten dieser Verordnung bewilligt wurden, behalten ihre Gültigkeit, soweit diese Abweichungen nicht von der nach der vorliegenden Verordnung zuständigen Behörde geändert oder aufgehoben werden.
 
@@ -448,7 +450,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^39]
+…[^41]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
@@ -457,35 +459,37 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: Fassung gemäss Ziff. II 4 der V vom 22. Nov. 2023, in Kraft seit 1.Jan. 2024 (AS 2023 746).
 [^6]: Eingefügt durch Ziff. II 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^7]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^8]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^9]: Fassung gemäss Ziff. II 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^10]: Eingeführt durch Ziff. II 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^11]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^12]: Fassung gemäss Ziff. II 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^8]: SR 172.056.15
+[^9]: Eingefügt durch Art. 44 Abs. 2 Ziff. 3 der V vom 1. Mai 2024 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Juli 2024 (AS 2024 224).
+[^10]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
+[^11]: Fassung gemäss Ziff. II 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^12]: Eingeführt durch Ziff. II 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^13]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^14]: Ausdruck gemäss Ziff. I Abs.1 des BG vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
+[^14]: Fassung gemäss Ziff. II 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^15]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^16]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
+[^16]: Ausdruck gemäss Ziff. I Abs.1 des BG vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^17]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^18]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^19]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^20]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^21]: Ausdruck gemäss Ziff. I Abs. 2des BG vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561). (Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.)
+[^21]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^22]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^23]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^24]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
+[^23]: Ausdruck gemäss Ziff. I Abs. 2des BG vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561). (Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.)
+[^24]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^25]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^26]: MDG = Master Data Governance
+[^26]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^27]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^28]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
+[^28]: MDG = Master Data Governance
 [^29]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^30]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
+[^30]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^31]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^32]: Eingefügt durch Anhang Ziff. II 6 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^32]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
 [^33]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^34]: Ausdruck gemäss Ziff. I Abs. 3 des BG vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561). (Diese Änd. ist im ganzen Erlass berücksichtigt.)
+[^34]: Eingefügt durch Anhang Ziff. II 6 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^35]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^36]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
-[^37]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]
-[^38]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]
-[^39]: Die Änderungen können unter AS 2020 5871 konsultiert werden.
+[^36]: Ausdruck gemäss Ziff. I Abs. 3 des BG vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561). (Diese Änd. ist im ganzen Erlass berücksichtigt.)
+[^37]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
+[^38]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 561).
+[^39]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]
+[^40]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]
+[^41]: Die Änderungen können unter AS 2020 5871 konsultiert werden.
