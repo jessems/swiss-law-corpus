@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "fr"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/220482/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "pdf"
 ---
 
 922.12
 Règlement concernant l'examen d'aptitude à la chasse
-du 12.10.2021 (version entrée en vigueur le 01.11.2021)
+du 12.10.2021 (version entrée en vigueur le 01.07.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages (LChP);
@@ -52,8 +52,7 @@ de lisibilité et désigne donc aussi les personnes de sexe féminin.
 Examen d'aptitude à la chasse – R
 
 Dans l'accomplissement de ses attributions, la Commission collabore avec
-le Service et la Fédération fribourgeoise des sociétés de chasse (ci-après:
-FFSC) pour l'organisation et le déroulement des examens.
+le Service et la Fédération fribourgeoise des sociétés de chasse (ci-après: FFSC) pour l'organisation et le déroulement des examens.
 4
 Les membres de la Commission touchent les indemnités fixées pour les
 membres des commissions de l'administration de l'Etat. Ils sont liés par le secret de fonction, notamment en ce qui concerne l'examen et les candidats;
@@ -71,9 +70,10 @@ par des versements de l'Etat.
 3
 Le fonds est destiné à couvrir les frais relatifs aux examens, tels que les
 achats de matériel d'examen, la location de stands de tir et d'autres installations ainsi que les indemnités dues aux personnes qui organisent l'examen.
-2 Examen d'aptitude à la chasse
+2
 2.1
 
+Examen d'aptitude à la chasse
 Composition
 
 Art. 4
@@ -190,20 +190,22 @@ Fr. 120
 c) pour l'examen complémentaire:
 Fr. 120
 2
-Les délais de versement des émoluments sont fixés par le Service.
-3
-Les émoluments versés sont restitués si la personne n'est pas admise à l'examen, si elle renonce à s'y présenter et en informe le Service au moins dix
-jours à l'avance ou si elle en est empêchée pour cause de force majeure dûment établie (certificat médical ou autre équivalent).
+Les délais de versement des émoluments sont fixés par le Service. Ces délais sont impératifs et leur non-respect entraîne l'exclusion du candidat ou de
+la candidate.
+
 4
 
 922.12
 
 Examen d'aptitude à la chasse – R
-4
-5
 
+Les émoluments versés sont restitués si la personne n'est pas admise à l'examen, si elle renonce à s'y présenter et en informe le Service au moins dix
+jours à l'avance ou si elle en est empêchée pour cause de force majeure dûment établie (certificat médical ou autre équivalent).
+4
 Les émoluments qui ne sont pas restitués sont acquis au fonds.
+5
 Quel que soit le résultat des examens, les émoluments ne sont pas restitués.
+3
 
 2.4
 
@@ -227,31 +229,26 @@ Le Service, après consultation de la Commission, organise l'examen complémenta
 Résultats et certificat
 
 Art. 15
+
 Appréciation
+
+L'appréciation des examens est faite par la Commission; celle-ci transmet sa
+décision au candidat ou à la candidate.
 1
-L'appréciation de l'examen théorique est faite par la Commission; celle-ci
-transmet sa décision au candidat ou à la candidate.
+
 Art. 16
-
 Conditions de réussite
-
+1
 La personne candidate réussit l'examen de base si elle obtient le minimum
 de points fixé par la Direction pour l'examen théorique, d'une part, et pour
 l'examen pratique, d'autre part.
 2
 La personne candidate réussit l'examen complémentaire si elle obtient le minimum de points fixé par la Direction pour cet examen.
-1
-
 Art. 17
 Répétition des examens
 1
 La personne qui a échoué à l'examen théorique peut se présenter de nouveau
 lors de la session suivante.
-2
-La personne qui a échoué aux épreuves pratiques de l'examen de base peut
-se représenter au maximum une fois durant la même session d'examen. Le
-parcours de chasse doit être répété dans sa totalité. S'agissant des disciplines
-de tir, seules celles soldées par un échec doivent être répétées.
 
 5
 
@@ -259,6 +256,11 @@ de tir, seules celles soldées par un échec doivent être répétées.
 
 Examen d'aptitude à la chasse – R
 
+La personne qui a échoué aux épreuves pratiques de l'examen de base peut
+se représenter au maximum une fois durant la même session d'examen. Le
+parcours de chasse doit être répété dans sa totalité. S'agissant des disciplines
+de tir, seules celles soldées par un échec doivent être répétées.
+3
 La personne qui a échoué aux épreuves pratiques de l'examen complémentaire peut se représenter au maximum une fois durant la même session d'examen et doit subir à nouveau toutes les épreuves pratiques. Dans tous les cas,
 elle pourra se représenter lors d'une prochaine session d'examens.
 4
@@ -267,7 +269,7 @@ empêchées de se présenter aux épreuves ordinaires.
 5
 La personne qui, sans motif suffisant, ne se présente pas ou abandonne les
 épreuves est censée avoir échoué.
-3
+2
 
 Art. 18
 Reconnaissances
@@ -300,7 +302,6 @@ Admission
 Sont admises aux activités de protection les personnes qui remplissent les
 conditions d'admission à l'examen d'aptitude à la chasse de l'article 7 al. 1 let.
 a et b du présent règlement.
-
 6
 
 922.12
@@ -373,38 +374,58 @@ Adoption
 Elément touché
 
 12.10.2021
+05.03.2024
+05.03.2024
 
 Acte
+Art. 12 al. 2
+Art. 15 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Entrée en
 vigueur
 01.11.2021
+01.07.2024
+01.07.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.11.2021
+01.07.2024
+01.07.2024
 
 Source (ROF depuis 2002)
 
 2021_127
+2024_021
+2024_021
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 12 al. 2
+Art. 15 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Adoption
 12.10.2021
+05.03.2024
+05.03.2024
 
 9
 
 2021_127
+2024_021
+2024_021

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/220482/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/240019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "pdf"
 ---
 
 922.12
 Reglement über die Fähigkeitsprüfung für die Jagd
-vom 12.10.2021 (Fassung in Kraft getreten am 01.11.2021)
+vom 12.10.2021 (Fassung in Kraft getreten am 01.07.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -70,10 +70,11 @@ den Kauf von Material für die Prüfungen, für die Miete für Schiessstände un
 andere Einrichtungen sowie für Entschädigungen für Personen, welche die
 Prüfung organisieren.
 2
+2.1
 
 Fähigkeitsprüfung für die Jagd
+Zusammensetzung
 
-2.1 Zusammensetzung
 Art. 4
 Fähigkeitsprüfung für die Jagd
 1
@@ -124,7 +125,10 @@ Zusatzprüfung
 Die Zusatzprüfung umfasst in der Regel folgende Disziplinen:
 a) Schiessen mit der Waffe mit gezogenem Lauf;
 b) Umgang mit der Waffe mit gezogenem Lauf und Sicherheitsmassnahmen.
-2.2 Zulassung
+2.2
+
+Zulassung
+
 Art. 7
 Allgemeine Bedingungen für die Zulassung zur Prüfung
 1
@@ -184,7 +188,7 @@ b) für die praktische Prüfung: 120 Franken;
 c) für die Zusatzprüfung: 120 Franken.
 2
 Die Fristen für die Überweisung der Gebühren werden vom Amt festgelegt.
-
+Diese Fristen sind verbindlich und ihre Nichteinhaltung führt zum Ausschluss der Kandidatin oder des Kandidaten.
 4
 
 922.12
@@ -219,12 +223,15 @@ Die Zusatzprüfung findet grundsätzlich alle zwei Jahre statt.
 2
 Das Amt organisiert die Zusatzprüfung nach Anhören der Kommission und
 legt die Daten und den Ort fest.
-2.5 Ergebnisse und Zeugnis
+2.5
+
+Ergebnisse und Zeugnis
+
 Art. 15
 Bewertung
 1
-Die Kommission bewertet die theoretische Prüfung und übermittelt den
-Kandidatinnen und Kandidaten ihren Entscheid.
+Die Kommission bewertet die Prüfungen und übermittelt den Kandidatinnen
+und Kandidaten ihren Entscheid.
 Art. 16
 Bedingungen für den Prüfungserfolg
 1
@@ -357,29 +364,53 @@ Fähigkeitsprüfung für die Jagd – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 12.10.2021
+05.03.2024
+05.03.2024
 
 Berührtes Element
 Erlass
+Art. 12 Abs. 2
+Art. 15 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.11.2021
+01.07.2024
+01.07.2024
+
+Quelle (ASF seit 2002)
 2021_127
+2024_021
+2024_021
+
+Inkrafttreten
+01.11.2021
+01.07.2024
+01.07.2024
+
+Quelle (ASF seit 2002)
+2021_127
+2024_021
+2024_021
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 12 Abs. 2
+Art. 15 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 12.10.2021
+05.03.2024
+05.03.2024
 
 9
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.11.2021
-2021_127
