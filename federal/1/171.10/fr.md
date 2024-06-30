@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-fr-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi*<br>*sur l’Assemblée fédérale
 
 (Loi sur le Parlement, LParl)
 
-du 13 décembre 2002 (État le 1<sup>er</sup> juin 2024)
+du 13 décembre 2002 (État le 1<sup>er</sup> juillet 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -141,13 +141,7 @@ La Confédération verse aux députés des indemnités journalières et des cont
 
 Les députés sont tenus de participer aux séances du conseil et des commissions dont ils sont membres.
 
-###### Art. 10a[^11] Participation aux votes du Conseil national en cas d’absence due au COVID-19
-
-<sup>1</sup> Tout membre du Conseil national peut voter à distance s’il a dû se mettre en isolement ou en quarantaine conformément aux instructions d’une autorité en raison du COVID-19.
-
-<sup>2</sup> Tout membre du Conseil national souhaitant voter à distance en vertu de l’al. 1 en informe le secrétariat du conseil la veille de la séance.
-
-<sup>3</sup> Les suffrages communiqués par les membres du Conseil national conformément à l’al. 1 sont saisis dans le système électronique en même temps que le vote du conseil. Le vote n’est pas répété si un député n’a pas pu, pour des raisons techniques, communiquer son suffrage.
+###### Art. 10a[^11]
 
 ###### Art. 10b[^12]
 

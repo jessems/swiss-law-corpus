@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240601-de-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20240701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bundesversammlung
 
 (Parlamentsgesetz, ParlG)
 
-vom 13. Dezember 2002 (Stand am 1. Juni 2024)
+vom 13. Dezember 2002 (Stand am 1. Juli 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -145,13 +145,7 @@ Die Ratsmitglieder erhalten für ihre parlamentarische Tätigkeit vom Bund ein E
 
 Die Ratsmitglieder sind verpflichtet, an den Sitzungen der Räte und Kommissionen teilzunehmen.
 
-###### Art. 10a[^10] Teilnahme an Abstimmungen im Nationalrat in Abwesenheit wegen Covid-19
-
-<sup>1</sup> Mitglieder des Nationalrates können ihre Stimme in Abwesenheit abgeben, falls sie sich aufgrund behördlicher Weisungen wegen Covid-19 in Isolation oder Quarantäne begeben müssen.
-
-<sup>2</sup> Ein Mitglied des Nationalrates, das aufgrund von Absatz 1 seine Stimme in Abwesenheit abgeben möchte, informiert am Vortag der Sitzung das Ratssekretariat.
-
-<sup>3</sup> Die von den Mitgliedern des Nationalrates gemäss Absatz 1 abgegebenen Stimmen werden im elektronischen Abstimmungssystem gleichzeitig mit der im Rat laufenden Abstimmung erfasst. Die Abstimmung wird nicht wiederholt, wenn ein Ratsmitglied seine Stimme aus technischen Gründen nicht abgeben konnte.
+###### Art. 10a[^10]
 
 ###### Art. 10b[^11]
 
