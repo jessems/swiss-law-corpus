@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "997.111"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2024-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.111/versions/3428/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.111/versions/3527/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/912"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Schifffahrt
 
-Vom 26.01.1981 (Stand 01.05.2024)
+Vom 26.01.1981 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 4 Abs. 2, 5 Abs. 3 und 5, 6, 7 Abs. 1, 8 Abs. 2, 9–11 und 18–19 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 7. Mai 1980[^1], § 6 Abs. 2 des Wassernutzungsgesetzes (WnG) vom 11. März 2008[^2] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3], \*
+gestützt auf die §§ 4 Abs. 2, 5 Abs. 3 und 5, 6, 7 Abs. 1, 8 Abs. 2, 9–11 und 18–19 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 7. Mai 1980[^1] sowie § 6 Abs. 2 des Wassernutzungsgesetzes (WnG) vom 11. März 2008[^2], \*
 
 beschliesst:
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich, Bezeichnung von Personen \*
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Binnenschifffahrt[^4] und des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^5].
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Binnenschifffahrt[^3] und des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^4].
 
 <sup>2</sup> Diese Verordnung gilt auch auf dem zum Kanton Aargau gehörenden Teil des Rheins, soweit nicht internationale Vereinbarungen und darauf beruhende Vorschriften Anwendung finden.
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>5</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten, den eingetragenen Partner, eine einzelne Person innerhalb der Verwandtschaft in gerader Linie, ein Geschwister oder beim Bootsgewerbe mit Geschäftsübergabe. \*
 
-<sup>6</sup> Wird ein Halterwechsel gemäss Art. 97 Abs. 3 der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^6] nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, so ist diese zu entziehen.
+<sup>6</sup> Wird ein Halterwechsel gemäss Art. 97 Abs. 3 der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^5] nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, so ist diese zu entziehen.
 
 ###### § 4 b) Ohne Standplatz
 
@@ -149,7 +149,7 @@ beschliesst:
 
 <sup>1</sup> Vom 1. März bis 31. August haben Schiffsführer gegenüber Flussuferröhrichten einen Abstand von mindestens 10 m einzuhalten. \*
 
-<sup>2</sup> Auf dem Hallwilersee gilt für Schiffe und Schwimmkörper jeder Art gegenüber Röhrichten und Seerosenbeständen ganzjährig der bundesrechtliche Abstand von 25 m[^7]. \*
+<sup>2</sup> Auf dem Hallwilersee gilt für Schiffe und Schwimmkörper jeder Art gegenüber Röhrichten und Seerosenbeständen ganzjährig der bundesrechtliche Abstand von 25 m[^6]. \*
 
 <sup>3</sup> Vorbehalten bleiben der notwendige Zugang zu bewilligten Anlagen und die Ausnahmen gemäss § 10 Abs. 4. \*
 
@@ -264,83 +264,27 @@ beschliesst:
 
 ###### § 23 \* …
 
-# 6. Gebühren
+# 6. … \*
 
-###### § 24 Praktische Prüfungen
+###### § 24 \* …
 
-<sup>1</sup> Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgesetzt. Der Stundenansatz beträgt Fr. 125.–. \*
+###### § 25 \* …
 
-<sup>2</sup> Das Strassenverkehrsamt setzt die Dauer der Schiffs- und Schiffsführerprüfungen fest.
+###### § 26 \* …
 
-<sup>3</sup> Bei auswärtigen Prüfungen werden die Dienstkilometer und Zuschläge auf Prüfungsgebühren wie folgt berechnet: \*
+###### § 27 \* …
 
-- a) Kilometerentschädigung
-- b) Zuschläge
+###### § 28 \* …
 
-<sup>4</sup> Bei der Abnahme von mehreren Schiffen oder Schiffsprüfungen am gleichen Ort oder am gleichen Tag werden die Kilometerentschädigung und die Zuschläge gemäss Absatz 3 verursachergerecht verteilt. \*
+###### § 29 \* …
 
-###### § 25 \* Theorieprüfungen
+###### § 30 \* …
 
-<sup>1</sup> Für Theorieprüfungen sind folgende Gebühren zu entrichten:
+###### § 31 \* … \*
 
-- a) Gruppenprüfung
-- b) Einzelprüfung nach dem Stundenansatz gemäss § 24 Abs. 1
+###### § 32 \* …
 
-###### § 26 \* Fernbleiben von einer Prüfung
-
-<sup>1</sup> Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer Prüfung ist die Gebühr für die reservierte Zeit zu entrichten.
-
-###### § 27 \* Schiffsführerausweise
-
-<sup>1</sup> Die Gebühren für Schiffsführerausweise betragen:
-
-- a) \* Schiffsführerausweis
-- b) \* Duplikat, internationaler Schiffsführerausweis
-- c) \* Eintrag einer weiteren Kategorie in den Schiffsführerausweis, Umschreibung eines ausserkantonalen oder eidgenössischen Schiffsführerausweises, Namensänderung oder Einbürgerung
-- d) Eintragung von Adressänderungen und Auflagen
-
-###### § 28 \* Schiffsausweise
-
-<sup>1</sup> Die Gebühren für Schiffsausweise betragen:
-
-- a) \* Schiffsausweis für alle Kategorien
-- b) \* Duplikat, internationaler Schiffsausweis, Versicherungswechsel
-- c) \* Änderung des Schiffsausweises
-- d) \* Saisonbewilligung für Segelschiffe ohne Standplatz auf dem Hallwilersee pauschal
-- e) \* Eintrag von Adressänderungen
-
-###### § 29 Bewilligungen
-
-<sup>1</sup> Für die folgenden Bewilligungen betragen die Gebühren:
-
-- a) \* Nautische Veranstaltungen
-- b) \* Ausnahmebewilligungen, Erstellen von Schiffsprüfberichten
-- c) Für die übrigen nicht ausdrücklich genannten Bewilligungen
-
-<sup>2</sup> Für mehrjährige Bewilligungen von nautischen Veranstaltungen kann die Gebühr bis auf das Doppelte des vorgesehenen Höchstbetrags erhöht werden. \*
-
-###### § 30 \* Rettungskosten
-
-<sup>1</sup> Die Kosten für Rettungseinsätze werden nach dem Aufwand berechnet. Der Stundenansatz beträgt Fr. 60.– pro Mann und Fr. 85.– für ein Rettungsboot mit Maschinenantrieb.
-
-###### § 31 Administrative Umtriebe \*
-
-<sup>1</sup> Für zusätzliche Umtriebe beim Bezug der Steuern und Gebühren, bei zeitaufwändigen Nachforschungen sowie beim Entzug und Einzug von Ausweisen betragen die Gebühren: \*
-
-- a) Entzug oder Androhung des Entzugs von Schiffsführer- und Schiffsausweisen
-- b) \* Auftrag an die Polizei zum Einzug von Ausweisen
-- c) \* Zeitaufwändige Nachforschungen, zusätzliche Umtriebe beim Bezug von Schiffssteuern, Gebühren und damit zusammenhängenden Auskunftserteilungen sowie die Zustellung von nicht abgeholten Postsendungen
-- d) \* …
-
-###### § 32 Erlass und Ermässigung
-
-<sup>1</sup> Die Prüfungsgebühren werden Gebrechlichen erlassen.
-
-<sup>2</sup> Die Gebühren für Bewilligungen, die entweder wegen Rückzug der Gesuche nicht erteilt werden oder verweigert werden müssen, werden ermässigt.
-
-<sup>3</sup> Das Strassenverkehrsamt kann in Härtefällen Gebühren erlassen oder ermässigen.
-
-# 7. Bezug der Steuern und Gebühren
+# 7. Bezug der Steuern \*
 
 ###### § 33 Steuerpflicht
 
@@ -358,9 +302,9 @@ beschliesst:
 
 ###### § 35 Bezug
 
-<sup>1</sup> Die Steuern und Gebühren können durch Vorauszahlung, Barzahlung oder durch Zustellung einer Rechnung oder Nachnahme erhoben werden. Bei Nachnahmezustellung werden die Postspesen in Rechnung gestellt.
+<sup>1</sup> Die Steuern können durch Vorauszahlung, Barzahlung oder durch Zustellung einer Rechnung oder Nachnahme erhoben werden. Bei Nachnahmezustellung werden die Postspesen in Rechnung gestellt. \*
 
-<sup>2</sup> Bei der Berechnung der Steuern und Gebühren werden Bruchteile von Franken auf- oder abgerundet.
+<sup>2</sup> Bei der Berechnung der Steuern werden Bruchteile von Franken auf- oder abgerundet. \*
 
 ###### § 36 Rückerstattung, Gutschrift
 
@@ -383,7 +327,7 @@ beschliesst:
 
 ###### § 38 Schleppangelfischerei auf dem Hallwilersee
 
-<sup>1</sup> Schiffe mit Maschinenantrieb, auf denen die Schleppangelfischerei ausgeübt wird, dürfen gestützt auf Art. 53 Abs. 1 lit. a der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^8] auch in der inneren Uferzone von 150 m verkehren.
+<sup>1</sup> Schiffe mit Maschinenantrieb, auf denen die Schleppangelfischerei ausgeübt wird, dürfen gestützt auf Art. 53 Abs. 1 lit. a der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^7] auch in der inneren Uferzone von 150 m verkehren.
 
 ###### § 39 Ausnahme vom Nachtfahrverbot auf dem Hallwilersee
 
@@ -407,8 +351,8 @@ beschliesst:
 
 <sup>1</sup> Dem Strassenverkehrsamt obliegen:
 
-- a) \* die Zulassung von Schiffsführern und Schiffen zum Verkehr sowie der Entzug von Schiffsführer- und Schiffsausweisen;
-- b) \* der Bezug von Steuern und Gebühren;
+- a) \* die Zulassung von Schiffsführern und Schiffen zum Verkehr, die Festlegung der Prüfungsmodalitäten sowie der Entzug von Schiffsführer- und Schiffsausweisen,
+- b) \* der Bezug von Steuern,
 - c) \* die Ermässigung der Steuern;
 - d) \* …
 - e) \* die Erteilung von Bewilligungen zum Betrieb einer Fahr- und Segelschule.
@@ -430,7 +374,7 @@ beschliesst:
 - b) die Erteilung von Bewilligungen für nautische Veranstaltungen,
 - c) den Erlass von Verkehrsbeschränkungen,
 - d) die Signalisation mit Unterhalt der Sturmwarnleuchten,
-- e) \* den Bezug der entsprechenden Gebühren,
+- e) \* …
 - f) \* die Prüfung und Vorbereitung des Erlasses von Verboten der Schifffahrt, namentlich bei neuen Wassersportarten, wenn hauptsächlich der Natur-, Landschaft- oder Umweltschutz betroffen sind.
 
 # 9. Übergangs- und Schlussbestimmungen
@@ -441,17 +385,9 @@ beschliesst:
 
 <sup>2</sup> Muss einem im Verkehr stehenden Schiff ein neues Kennzeichen gemäss § 2 zugeteilt werden, so wird der Schiffsausweis kostenlos ausgestellt.
 
-<sup>3</sup> Die Schiffssteuer für das Jahr 1981 wird nach abgeschlossener Datenerfassung eingefordert.
+<sup>3</sup> … \*
 
-###### § 45 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Es sind aufgehoben:
-
-- a) die Verordnung über den Betrieb öffentlicher Fähren vom 8. Mai 1931[^9];
-- b) die Verordnung über die Regelung des Schiffsverkehrs auf dem Hallwilersee vom 14. April 1964[^10];
-- c) § 4 Abs. 2 der Verordnung über den Schutz der Reuss und ihrer Ufer vom 17. März 1966[^11];
-- d) § 3 der Verordnung über den vorsorglichen Schutz des Flachsees Unterlunkhofen vom 5. April 1976[^12];
-- e) die Verordnung über die Gebühren in der Schifffahrt vom 31. März 1980[^13].
+###### § 45 \* …
 
 ###### § 46 Inkrafttreten
 
@@ -574,6 +510,25 @@ Bd. 10 S. 321
 | 14.06.2023 | 01.07.2023 | § 10 Abs. 1, lit. b) | geändert | 2023/05-12 |
 | 14.06.2023 | 01.07.2023 | § 10 Abs. 4, lit. f) | geändert | 2023/05-12 |
 | 14.06.2023 | 01.07.2023 | § 10 Abs. 4, lit. g) | eingefügt | 2023/05-12 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 6. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 24 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 25 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 27 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 28 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 29 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 30 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 31 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 32 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 7. | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 35 Abs. 1 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 35 Abs. 2 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 41 Abs. 1, lit. a) | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 41 Abs. 1, lit. b) | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 43 Abs. 1, lit. e) | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 44 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 45 | aufgehoben | 2024/04-03 |
 | 03.04.2024 | 01.05.2024 | § 3 Abs. 5 | geändert | 2024/03-13 |
 | 03.04.2024 | 01.05.2024 | § 4<sup>bis</sup> | eingefügt | 2024/03-13 |
 | 03.04.2024 | 01.05.2024 | § 10<sup>ter</sup> | eingefügt | 2024/03-13 |
@@ -594,6 +549,7 @@ Bd. 10 S. 321
 |---|---|---|---|---|
 | Erlass | 26.01.1981 | 01.04.1981 | Erstfassung | Bd. 10 S. 321 |
 | Ingress | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 1 | 14.02.1996 | 01.05.1996 | Titel geändert | 1996 S. 64 |
 | § 1 Abs. 3 | 14.02.1996 | 01.05.1996 | eingefügt | 1996 S. 64 |
 | § 2 Abs. 1, lit. a), 1. | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
@@ -654,38 +610,53 @@ Bd. 10 S. 321
 | § 18 Abs. 2, lit. d) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 19 Abs. 2 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 23 | 03.04.2024 | 01.05.2024 | aufgehoben | 2024/03-13 |
+| Titel 6. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 24 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 24 Abs. 1 | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 24 Abs. 3 | 20.02.2002 | 01.04.2002 | eingefügt | 2002 S. 72 |
 | § 24 Abs. 4 | 20.02.2002 | 01.04.2002 | eingefügt | 2002 S. 72 |
 | § 25 | 20.02.2002 | 01.04.2002 | totalrevidiert | 2002 S. 72 |
+| § 25 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 26 | 14.02.1996 | 01.05.1996 | totalrevidiert | 1996 S. 64 |
+| § 26 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 27 | 18.05.1992 | 01.07.1992 | totalrevidiert | Bd. 14 S. 73 |
+| § 27 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 27 Abs. 1, lit. a) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
 | § 27 Abs. 1, lit. b) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 27 Abs. 1, lit. c) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 28 | 18.05.1992 | 01.07.1992 | totalrevidiert | Bd. 14 S. 73 |
+| § 28 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 28 Abs. 1, lit. a) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
 | § 28 Abs. 1, lit. b) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 28 Abs. 1, lit. c) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 28 Abs. 1, lit. d) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 28 Abs. 1, lit. d) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 28 Abs. 1, lit. e) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 29 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 29 Abs. 1, lit. a) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
 | § 29 Abs. 1, lit. b) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
 | § 29 Abs. 2 | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
 | § 30 | 14.02.1996 | 01.05.1996 | totalrevidiert | 1996 S. 64 |
+| § 30 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 31 | 20.02.2002 | 01.04.2002 | Titel geändert | 2002 S. 72 |
+| § 31 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 31 Abs. 1 | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 31 Abs. 1, lit. b) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 31 Abs. 1, lit. c) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 31 Abs. 1, lit. d) | 16.10.1989 | 01.12.1989 | aufgehoben | Bd. 13 S. 101 |
+| § 32 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| Titel 7. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 33 Abs. 2 | 18.05.1992 | 01.07.1992 | geändert | Bd. 14 S. 73 |
 | § 33 Abs. 3 | 18.05.1992 | 01.07.1992 | eingefügt | Bd. 14 S. 73 |
+| § 35 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 35 Abs. 2 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 36 Abs. 1 | 03.04.2024 | 01.05.2024 | geändert | 2024/03-13 |
 | § 36 Abs. 4 | 03.04.2024 | 01.05.2024 | aufgehoben | 2024/03-13 |
 | § 40 Abs. 1, lit. c) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
 | § 41 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 312 |
+| § 41 Abs. 1, lit. a) | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 41 Abs. 1, lit. a) | 03.04.2024 | 01.05.2024 | geändert | 2024/03-13 |
+| § 41 Abs. 1, lit. b) | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 41 Abs. 1, lit. b) | 03.04.2024 | 01.05.2024 | geändert | 2024/03-13 |
 | § 41 Abs. 1, lit. c) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 41 Abs. 1, lit. c) | 03.04.2024 | 01.05.2024 | geändert | 2024/03-13 |
@@ -698,19 +669,16 @@ Bd. 10 S. 321
 | § 42 Abs. 2 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 43 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 312 |
 | § 43 Abs. 1, lit. e) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 43 Abs. 1, lit. e) | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 43 Abs. 1, lit. f) | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
+| § 44 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 45 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | Anhang 997.111 | 01.05.2019 | 01.07.2019 | aufgehoben | 2019/3-11 |
 
 [^1]: SAR 997.100
 [^2]: SAR 764.100
-[^3]: SAR 661.110
-[^4]: SR 747.201
-[^5]: SAR 997.100
-[^6]: SR 747.201.1
-[^7]: Art. 53 Abs. 3 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) vom 8. November 1978 (SR 747.201.1)
-[^8]: SR 747.201.1
-[^9]: AGS Bd. 2 S. 437
-[^10]: AGS Bd. 6 S. 77
-[^11]: SAR 761.520
-[^12]: AGS Bd. 9 S. 300
-[^13]: AGS Bd. 10 S. 136
+[^3]: SR 747.201
+[^4]: SAR 997.100
+[^5]: SR 747.201.1
+[^6]: Art. 53 Abs. 3 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) vom 8. November 1978 (SR 747.201.1)
+[^7]: SR 747.201.1
