@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233197/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/245199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Pflegefinanzierung *
 (StKB Pflegefinanzierung)
-vom 30. November 2010 (Stand 1. Januar 2024)
+vom 30. November 2010 (Stand 1. Juli 2024)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998
 sowie Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März
@@ -57,9 +57,8 @@ Die Restkosten reduzieren sich um den Betrag der Patientenbeteiligung. *
 
 Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
 1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 800.011
 2
@@ -126,11 +125,13 @@ Kosten für Pflegeleistungen und Leistungen der Akut- und Übergangspflege;
 
 Kanton Appenzell Innerrhoden
 b)
-Art. 6
 
 800.011
 
 Kosten für nicht-pflegerische Spitex-Leistungen.
+
+Art. 6
+
 Leistungsverrechnung
 
 Die Leistungserbringer sind zu einer transparenten Rechnungsstellung gegenüber allen beteiligten Finanzierungspartnern verpflichtet.
@@ -148,6 +149,23 @@ Die Leistungsbezüger erhalten eine entsprechend reduzierte Rechnung,
 auf der jedoch die Beiträge von Kanton und Krankenversicherern ersichtlich
 sein müssen.
 4
+
+Art. 6a *
+
+Kostenrechnung im Bereich Pflege und Hilfe zu Hause
+
+Leistungserbringer der Pflege und Hilfe zu Hause sind Spitex-Organisationen und Pflegefachpersonen, die zur Abrechnung mit der obligatorischen
+Krankenpflegeversicherung zugelassen sind.
+1
+
+Für Leistungserbringer, die dem Gesundheitsamt jährlich eine anerkannte
+standardisierte Kostenrechnung nach den Richtlinien des Spitex-Verbands
+Schweiz ("Spitex-Finanzmanual, Handbuch zum standardisierten Rechnungswesen für Spitex-Organisationen") einreichen, richten sich die Restkostenfinanzierung nach Anhang A-1a, für die übrigen nach Anhang A-1b.
+2
+
+Die Kostenrechnung ist dem Gesundheitsamt bis spätestens am 30. April
+des Folgejahres einzureichen.
+3
 
 IV. Schlussbestimmung
 Art. 7
@@ -354,6 +372,26 @@ Inhalt geändert
 
 2023-12
 
+18.06.2024
+
+01.07.2024
+
+Art. 6a
+
+eingefügt
+
+2024-14
+
+18.06.2024
+
+01.07.2024
+
+Anhang 1
+
+Inhalt geändert
+
+2024-14
+
 4
 
 800.011
@@ -501,6 +539,16 @@ aufgehoben
 
 2019-48
 
+Art. 6a
+
+18.06.2024
+
+01.07.2024
+
+eingefügt
+
+2024-14
+
 Anhang 1
 
 05.11.2019
@@ -551,6 +599,16 @@ Inhalt geändert
 
 2023-12
 
+Anhang 1
+
+18.06.2024
+
+01.07.2024
+
+Inhalt geändert
+
+2024-14
+
 5
 
 800.011-A1
@@ -558,11 +616,11 @@ Inhalt geändert
 Kanton Appenzell Innerrhoden
 
 Anhang: Kantonale Pflegetarife gemäss Art. 2
-(Stand 1. Januar 2024)
+(Stand 1. Juli 2024)
 
-Art. A-1
+Art. A-1a
 
-Pflegetarife für selbständig erwerbende Krankenpflegefachpersonen und Spitexdienste (Art. 7 Abs. 1 lit. a und b KLV) in Fr.:
+Höchstansätze für selbständig erwerbende Krankenpflegefachpersonen und Spitexdienste mit standardisierter Kostenrechnung (Art. 7 Abs. 1 lit. a und b KLV) in Fr.:
 
 Art der Leistung
 
@@ -610,6 +668,62 @@ KLV)
 
 7.70 pro Tag
 
+Art. A-1b
+
+Normansätze für selbständig erwerbende Krankenpflegefachpersonen und Spitexdienste ohne standardisierte Kostenrechnung (Art. 7 Abs. 1 lit. a und b KLV) in Fr.:
+
+Art der Leistung
+
+Normansätze
+pro Stunde
+
+OKP-Beiträge
+pro Stunde
+
+Maximale Restkosten pro Stunde
+
+Patientenbeteiligung pauschal
+
+Abklärung und
+Beratung (Art. 7
+Abs. 2 lit. a KLV)
+
+85.60
+
+76.90
+
+8.70
+
+7.70 pro Tag
+
+Behandlungspflege (Art. 7
+Abs. 2 lit. b KLV)
+
+72.00
+
+63.00
+
+9.00
+
+7.70 pro Tag
+
+Grundpflege
+60.80
+(Art. 7 Abs. 2 lit. c
+KLV)
+
+52.60
+
+8.20
+
+7.70 pro Tag
+
+1
+
+800.011-A1
+
+Kanton Appenzell Innerrhoden
+
 Art. A-2
 
 Pflegetarife für Alters- und Pflegeheime (Art. 7 Abs. 1 lit. c KLV)
@@ -630,146 +744,127 @@ Kanton pro Tag
 
 1
 
-12.70
+13.30
 
 9.60
 
-3.10
+3.70
 
 --
 
 2
 
-38.10
+39.90
 
 19.20
 
-18.90
+20.70
 
 --
 
 3
 
-63.50
+66.50
 
 28.80
 
 23.00
 
-11.70
+14.70
 
 4
 
-88.90
+93.10
 
 38.40
 
 23.00
 
-27.50
+31.70
 
 5
 
-114.30
+119.70
 
 48.00
 
 23.00
 
-43.30
+48.70
 
 6
 
-139.70
+146.30
 
 57.60
 
 23.00
 
-59.10
+65.70
 
 7
 
-165.10
+172.90
 
 67.20
 
 23.00
 
-74.90
+82.70
 
 8
 
-190.50
+199.50
 
 76.80
 
 23.00
 
-90.70
+99.70
 
 9
 
-215.90
+226.10
 
 86.40
 
 23.00
 
-106.50
+116.70
 
 10
 
-241.30
+252.70
 
 96.00
 
 23.00
 
-122.30
+133.70
 
 11
 
-266.70
+279.30
 
 105.60
 
 23.00
 
-138.10
-
-1
-
-800.011-A1
-
-Kanton Appenzell Innerrhoden
-
-Pflegestufe
-(BESA)
-
-Anrechenbare
-Anteil KrankenMaximaler Anteil
-Pflegekosten pro versicherer pro
-Patient pro Tag
-Tag
-Tag (Art. 7a KLV) (Art. 25a KVG)
-
-Maximaler Anteil
-Kanton pro Tag
+150.70
 
 12
 
-292.10
-
-153.90
-
-Art. A-3
-
-Pflegetarife für spezialisierte stationäre Pflegeleistungen
+305.90
 
 115.20
 
 23.00
+
+167.70
+
+Art. A-3
+
+Pflegetarife für spezialisierte stationäre Pflegeleistungen
 
 Die anrechenbaren Pflegekosten nach Art. A-3 werden für die intensivere
 Pflege für Menschen in der letzten Lebensphase, sofern dafür ein Leistungsauftrag besteht, um Fr. 66.00 pro Tag erhöht.
