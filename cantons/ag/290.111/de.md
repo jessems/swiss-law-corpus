@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.111"
 title: "Anwaltsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.111/versions/3045/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.111/versions/3488/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/112"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Anwaltsverordnung
 
 (AnwV)
 
-Vom 18.05.2005 (Stand 01.01.2022)
+Vom 18.05.2005 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 3 Abs. 2, 5a, 15 Abs. 2, 16 Abs. 4 und 19 des Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 2. November 2004[^1] und § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
+gestützt auf die §§ 3 Abs. 2, 5a, 15 Abs. 2, 16 Abs. 4 und 19 des Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 2. November 2004[^1], \*
 
 beschliesst:
 
@@ -148,28 +148,9 @@ beschliesst:
 
 <sup>1</sup> Beanstandungen über Anwaltskandidatinnen und Anwaltskandidaten wegen Missachtung gesetzlicher Vorschriften oder mangelnder Eignung sind an die Anwaltskommission zu richten; diese kann der Anwältin oder dem Anwalt die Bewilligung, die Kandidatin oder den Kandidaten vor Gericht auftreten zu lassen, auf bestimmte Zeit oder gänzlich entziehen.
 
-# 3. Gebühren und Entschädigungen
+# 3. Entschädigungen \*
 
-###### § 16 I. Gebühren
-
-<sup>1</sup> Die Anwaltskommission erhebt folgende Gebühren:
-
-- a) \* für die angetretene Anwaltsprüfung
-- a<sup>bis</sup>) \* für die angetretene Wiederholung der mündlichen Anwaltsprüfung
-- a<sup>ter</sup>) \* für die nicht angetretene Anwaltsprüfung beziehungsweise Wiederholung der mündlichen Anwaltsprüfung beim Rückzug der Anmeldung vom Zeitpunkt der Anmeldung bis 7 Tage vor Prüfungsbeginn
-- a<sup>quater</sup>) \* für die nicht angetretene Anwaltsprüfung beziehungsweise Wiederholung der mündlichen Anwaltsprüfung beim Rückzug der Anmeldung 6 Tage bis 1 Tag vor Prüfungsbeginn
-- a<sup>quinquies</sup>) \* für die am Prüfungstag nicht angetretene Anwaltsprüfung beziehungsweise Wiederholung der mündlichen Anwaltsprüfung
-- a<sup>sexies</sup>) \* für die vorgängige Überprüfung der Zulassungsvoraussetzungen zur Anwaltsprüfung
-- b) für den Eintrag im kantonalen Anwaltsregister
-- c) für den Eintrag in die öffentliche Liste (Art. 28 BGFA)
-- d) für die Änderungen und Löschungen von Eintragungen im kantonalen Anwaltsregister bzw. in der öffentlichen Liste
-- d<sup>bis</sup>) \* für die Überprüfung des Eintrages im kantonalen Anwaltsregister
-- e) für die Eignungsprüfung (Art. 31 BGFA)
-- f) für das Gespräch zur Prüfung der beruflichen Fähigkeiten (Art. 32 BGFA)
-- g) \* für die Verfahren betreffend Erteilung, Verlängerung oder Entzug von Substitutionsbewilligungen
-- h) \* für die Disziplinarverfahren
-- i) \* für die Entbindung vom Berufsgeheimnis
-- j) \* für die Ausstellung von Disziplinarzeugnissen und weiteren Bestätigungen
+###### § 16 \* …
 
 ###### § 17 II. Entschädigung der Mitglieder der Anwaltskommission
 
@@ -193,13 +174,7 @@ beschliesst:
 
 # 4. Schluss- und Übergangsbestimmungen \*
 
-###### § 18 I. Aufhebung bisherigen Rechts
-
-<sup>1</sup> Mit Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
-
-- a) Aufgrund von § 20 EG BGFA das Dekret über den Fähigkeitsausweis und die Bewilligung zur Berufsausübung für Anwälte (Anwaltsdekret) vom 27. Oktober 1987[^3];
-- b) Vollziehungsverordnung zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 31. Oktober 2001[^4];
-- c) Regierungsbeschluss über die Prüfungsgebühren für Fürsprecher und Geschäftsagenten vom 7. Januar 1971[^5].
+###### § 18 \* …
 
 ###### § 18a \* I<sup>bis</sup>. Übergangsrechtliche Bestimmungen zur Änderung der Anwaltsprüfungen
 
@@ -262,6 +237,10 @@ Dr. Grünenfelder
 | 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. i) | eingefügt | 2021/12-09 |
 | 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. j) | eingefügt | 2021/12-09 |
 | 16.12.2020 | 01.01.2022 | § 17 Abs. 2 | geändert | 2021/12-09 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 3. | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 16 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 18 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -269,6 +248,7 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 18.05.2005 | 01.07.2005 | Erstfassung | 2005 S. 177 |
 | Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 2 | 05.05.2009 | 01.07.2009 | totalrevidiert | 2009 S. 140 |
 | § 2 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 3 Abs. 3 | 16.12.2020 | 01.01.2022 | aufgehoben | 2021/12-09 |
@@ -282,6 +262,8 @@ Dr. Grünenfelder
 | § 9 Abs. 3 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 10 Abs. 1 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 10a | 05.05.2009 | 01.07.2009 | eingefügt | 2009 S. 140 |
+| Titel 3. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 16 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 16 Abs. 1, lit. a) | 16.12.2020 | 01.01.2022 | geändert | 2021/12-09 |
 | § 16 Abs. 1, lit. a<sup>bis</sup>) | 05.05.2009 | 01.07.2009 | eingefügt | 2009 S. 140 |
 | § 16 Abs. 1, lit. a<sup>bis</sup>) | 16.12.2020 | 01.01.2022 | geändert | 2021/12-09 |
@@ -299,10 +281,7 @@ Dr. Grünenfelder
 | § 17a | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-11 |
 | § 17b | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-11 |
 | Titel 4. | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
+| § 18 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 18a | 05.05.2009 | 01.07.2009 | eingefügt | 2009 S. 140 |
 
 [^1]: SAR 290.100
-[^2]: SAR 661.110
-[^3]: AGS Bd. 12 S. 457; Bd. 14 S. 71
-[^4]: AGS 2001 S. 246
-[^5]: AGS Bd. 7 S. 585
