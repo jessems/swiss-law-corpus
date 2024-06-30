@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233177/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "pdf"
 ---
@@ -14,24 +14,40 @@ format: "pdf"
 Verordnung
 über Vergütungs-, Ausgleichs- und Verzugszinsen
 (Zinsverordnung)
-Vom 6. November 2013 (Stand 1. Januar 2024)
+Vom 6. November 2013 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom
-15. Dezember 1998 1),
+gestützt auf § 6 Abs. 1 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1), die §§ 223a Abs. 4 und
+224a Abs. 4 des Steuergesetzes (StG) vom 15. Dezember 1998 2) und § 19 Abs. 4
+des Allgemeinen Gebührengesetzes (GebührG) vom 19. September 2023 3), *
 beschliesst:
 § 1
 1
 Die Zinssätze werden im Anhang dieser Verordnung festgelegt.
 2
-Die Verzinsung der Steuerforderungen, Bussen und Guthaben der Steuerpflichtigen
-erfolgt nach Massgabe der in den einzelnen Kalenderjahren geltenden Zinssätze.
+Die Verzinsung der Steuer- oder Gebührenforderungen, steuerrechtlichen Bussen
+und Guthaben der Steuer- oder Gebührenpflichtigen erfolgt nach Massgabe der in
+den einzelnen Kalenderjahren geltenden Zinssätze. *
 § 2
 1
 Soweit für die Vorauszahlung von Gewinn- und Kapitalsteuern früherer Steuerjahre noch ein Skonto vergütet wird, ist dieser gleich hoch wie der Ausgleichszins.
 § 3
 1
 Der Verzugszinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu dessen Abschluss.
+
+1)
+2)
+3)
+
+SAR 271.200
+SAR 651.100
+SAR 662.100
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+651.313
 § 4
 1
 Für die periodisch geschuldeten Steuern der früheren Steuerjahre gilt das bisherige
@@ -39,16 +55,7 @@ Recht.
 § 5
 1
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
-1)
 
-SAR 651.100
-
-* Änderungstabellen am Schluss des Erlasses
-2013/7-26
-
-1
-
-651.313
 Aarau, 6. November 2013
 
 Regierungsrat Aargau
@@ -63,6 +70,7 @@ GRÜNENFELDER
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+06.11.2013
 05.11.2014
 04.11.2015
 19.10.2016
@@ -73,8 +81,11 @@ Beschluss
 03.11.2021
 26.10.2022
 01.11.2023
+13.03.2024
+13.03.2024
 
 Inkrafttreten
+01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
@@ -85,8 +96,11 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.07.2024
+01.07.2024
 
 Element
+Erlass
 Anhang 1
 Anhang 1
 Anhang 1
@@ -97,8 +111,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Ingress
+§ 1 Abs. 2
 
 Änderung
+Erstfassung
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -109,8 +126,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
 
 AGS Fundstelle
+2013/7-26
 2014/6-15
 2015/6-22
 2016/7-23
@@ -121,6 +141,8 @@ AGS Fundstelle
 2021/18-17
 2022/18-12
 2023/10-16
+2024/04-03
+2024/04-03
 
 3
 
@@ -128,6 +150,9 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
+§ 1 Abs. 2
 Anhang 1
 Anhang 1
 Anhang 1
@@ -142,6 +167,9 @@ Anhang 1
 4
 
 Beschluss
+06.11.2013
+13.03.2024
+13.03.2024
 05.11.2014
 04.11.2015
 19.10.2016
@@ -154,6 +182,9 @@ Beschluss
 01.11.2023
 
 Inkrafttreten
+01.01.2014
+01.07.2024
+01.07.2024
 01.01.2015
 01.01.2016
 01.01.2017
@@ -166,6 +197,9 @@ Inkrafttreten
 01.01.2024
 
 Änderung
+Erstfassung
+geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -178,6 +212,9 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2013/7-26
+2024/04-03
+2024/04-03
 2014/6-15
 2015/6-22
 2016/7-23
