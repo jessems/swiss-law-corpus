@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.200"
 title: "Gesetz über das Kantons- und das Gemeindebürgerrecht"
 lang: "de"
-version: "2020-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.200/versions/2833/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.200/versions/3438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1698"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Kantons- und das Gemeindebürgerrecht
 
 (KBüG)
 
-Vom 12.03.2013 (Stand 01.07.2020)
+Vom 12.03.2013 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -367,13 +367,13 @@ beschliesst:
 
 ###### § 29 Gebühren und Auslagen
 
-<sup>1</sup> Die vom Kanton und den Gemeinden für die Behandlung von Gesuchen in Bürgerrechtssachen erhobenen Gebühren dürfen höchstens die Verfahrenskosten decken.
+<sup>1</sup> Die vom Kanton und den Gemeinden für die Behandlung von Gesuchen in Bürgerrechtssachen erhobenen Gebühren dürfen höchstens die Verfahrenskosten decken. Die Verleihung des Ehrenbürgerrechts erfolgt unentgeltlich. \*
 
-<sup>2</sup> Der Regierungsrat bestimmt die Gebührenansätze durch Verordnung.
+<sup>2</sup> Der Regierungsrat legt die Gebührenansätze durch Verordnung fest. \*
 
-<sup>3</sup> Das zuständige Departement setzt die kantonalen, der Gemeinderat die kommunalen Gebühren fest.
+<sup>3</sup> Das zuständige Departement erhebt die kantonalen, der Gemeinderat die kommunalen Gebühren im Einzelfall. \*
 
-<sup>4</sup> Gebühren und Auslagen können bei mittellosen Personen reduziert oder erlassen werden. Personen, denen das Ehrenbürgerrecht verliehen wird, sind sie zu erlassen. Der Regierungsrat kann weitere Reduktions- oder Erlassmöglichkeiten durch Verordnung vorsehen.
+<sup>4</sup> Gebühren und Auslagen können bei mittellosen Personen reduziert oder erlassen werden. Der Regierungsrat kann weitere Reduktions- oder Erlassmöglichkeiten durch Verordnung regeln. \*
 
 <sup>5</sup> Personen, die Gebühren und Auslagen zu entrichten haben, sind zur Leistung eines Vorschusses verpflichtet.
 
@@ -423,6 +423,10 @@ Schmid
 | 07.05.2019 | 01.07.2020 | § 6 | aufgehoben | 2020/5-03 |
 | 07.05.2019 | 01.07.2020 | § 6a | eingefügt | 2020/5-03 |
 | 07.05.2019 | 01.07.2020 | § 9 Abs. 2 | geändert | 2020/5-03 |
+| 19.09.2023 | 01.07.2024 | § 29 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 29 Abs. 2 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 29 Abs. 3 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 29 Abs. 4 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -432,6 +436,10 @@ Schmid
 | § 6 | 07.05.2019 | 01.07.2020 | aufgehoben | 2020/5-03 |
 | § 6a | 07.05.2019 | 01.07.2020 | eingefügt | 2020/5-03 |
 | § 9 Abs. 2 | 07.05.2019 | 01.07.2020 | geändert | 2020/5-03 |
+| § 29 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 29 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 29 Abs. 3 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 29 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 
 [^1]: SAR 271.200
 [^2]: SAR 171.100
