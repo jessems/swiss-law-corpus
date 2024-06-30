@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Legge federale del 24 giugno 1902 concernente gli impianti elettrici a corrente forte e a corrente debole (Legge sugli impianti elettrici, LIE)"
 short: "LIE"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20230901/it/xml/fedlex-data-admin-ch-eli-cc-19-259_252_257-20230901-it-xml-3.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20240701/it/xml/fedlex-data-admin-ch-eli-cc-19-259_252_257-20240701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>concernente gli impianti elettrici a corrente forte<br>e a co
 
 (Legge sugli impianti elettrici, LIE)[^1]
 
-del 24 giugno 1902 (Stato 1° settembre 2023)
+del 24 giugno 1902 (Stato 1° luglio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -361,18 +361,22 @@ La procedura semplificata di approvazione dei piani è applicata a:
 
 Il controllo sull’esecuzione delle prescrizioni menzionate all’articolo 3 è affidato:
 
-- 1. per le ferrovie elettriche, compreso gl’incrociamenti delle vie ferrate con linee elettriche a corrente forte e l’impianto di queste ultime lungo le ferrovie, come pure per l’incrociamento di ferrovie elettriche con linee a corrente debole, all’Ufficio federale dei trasporti;
-- 2. per gli altri impianti a corrente debole e a corrente forte compreso l’impianto delle macchine elettriche, a un Ispettorato[^77] da designarsi dal Consiglio federale.
+- a.
+  all’Ufficio federale dei trasporti per:
+  - 1. gli impianti elettrici propri della ferrovia,
+  - 2. gli impianti elettrici necessari alla sicurezza e all’affidabilità dell’esercizio ferroviario,
+  - 3. le parti e i sistemi elettrici di veicoli ferroviari;
+- b. a un Ispettorato da designarsi dal Consiglio federale per gli altri impianti elettrici e per i prodotti elettrici.
 
-###### Art. 22[^78]
+###### Art. 22[^77]
 
 Al posto delle due istanze di controllo secondo l’articolo 21 il Consiglio federale può istituire un ispettorato unico.
 
-###### Art. 23[^79]
+###### Art. 23[^78]
 
 Le decisioni delle autorità competenti per l’approvazione dei piani secondo l’articolo 16 e delle istanze di controllo secondo l’articolo 21 possono essere impugnate mediante ricorso dinnanzi al Tribunale amministrativo federale.
 
-###### Art. 24[^80]
+###### Art. 24[^79]
 
 Il DATEC decide circa le contestazioni fra le istanze di controllo di cui all’articolo 21.
 
@@ -380,17 +384,17 @@ Il DATEC decide circa le contestazioni fra le istanze di controllo di cui all’
 
 Le imprese d’impianti a corrente forte devono fornire all’Ispettorato i dati tecnici necessari per compilare una statistica uniforme.
 
-###### Art. 25a[^81]
+###### Art. 25a[^80]
 
 <sup>1</sup> Le autorità incaricate dell’esecuzione trattano i dati personali necessari all’applicazione della presente legge, compresi i dati relativi ai procedimenti amministrativi e penali e alle sanzioni secondo gli articoli 55 e seguenti.
 
-<sup>2</sup> Possono scambiarsi tali dati, se necessario per l’esecuzione unitaria della presente legge.[^82]
+<sup>2</sup> Possono scambiarsi tali dati, se necessario per l’esecuzione unitaria della presente legge.[^81]
 
 ###### Art. 26
 
 Il controllo di cui al capitolo IV non si estende agl’impianti domestici. Però il fornitore di energia elettrica agl’impianti domestici ha l’obbligo di provare all’Ispettorato che questo controllo è esercitato da lui. I provvedimenti presi potranno esser verificati mediante apposita ispezione.
 
-###### Art. 26a[^83]
+###### Art. 26a[^82]
 
 <sup>1</sup> Conformemente alle direttive dell’UFE, i gestori degli impianti documentano i propri impianti elettrici con una tensione nominale superiore a 36 kV sotto forma di geodati, e trasmettono questi ultimi all’UFE.
 
@@ -398,7 +402,7 @@ Il controllo di cui al capitolo IV non si estende agl’impianti domestici. Per�
 
 <sup>3</sup> Il Consiglio federale può imporre l’obbligo di documentazione di cui al capoverso 1 anche per gli impianti elettrici con una tensione nominale pari o inferiore a 36 kV. Definisce i diritti di accesso a questi dati.
 
-# V. Disposizioni concernenti la responsabilità[^84]
+# V. Disposizioni concernenti la responsabilità[^83]
 
 ###### Art. 27
 
@@ -419,7 +423,7 @@ Se l’impianto elettrico si compone di più parti esercitate da imprenditori di
 
 ###### Art. 29
 
-Le indennità per danni derivanti da un incendio causato dall’esercizio di un impianto elettrico, sono regolate dalle disposizioni del Codice delle obbligazioni[^85].
+Le indennità per danni derivanti da un incendio causato dall’esercizio di un impianto elettrico, sono regolate dalle disposizioni del Codice delle obbligazioni[^84].
 
 ###### Art. 30
 
@@ -431,9 +435,9 @@ Se degli impianti elettrici si danneggiano vicendevolmente, il danno cagionato d
 
 ###### Art. 32
 
-<sup>1</sup> Il gestore dell’impianto a corrente forte o a corrente debole ha l’obbligo di dare avviso immediatamente all’autorità locale dichiarata competente dall’articolo 4 della legge federale del 23 marzo 1877[^86] sul lavoro nelle fabbriche, di ogni infortunio personale di qualche importanza, nonché di ogni danno rilevante cagionato a cose appartenenti a terzi.
+<sup>1</sup> Il gestore dell’impianto a corrente forte o a corrente debole ha l’obbligo di dare avviso immediatamente all’autorità locale dichiarata competente dall’articolo 4 della legge federale del 23 marzo 1877[^85] sul lavoro nelle fabbriche, di ogni infortunio personale di qualche importanza, nonché di ogni danno rilevante cagionato a cose appartenenti a terzi.
 
-<sup>2</sup> Quest’autorità avvia senza indugio un’inchiesta ufficiale sulla causa e le conseguenze dell’infortunio e può farsi assistere da esperti nei casi importanti. Informa dell’infortunio il Governo cantonale, affinché ne dia comunicazione al DATEC.[^87]
+<sup>2</sup> Quest’autorità avvia senza indugio un’inchiesta ufficiale sulla causa e le conseguenze dell’infortunio e può farsi assistere da esperti nei casi importanti. Informa dell’infortunio il Governo cantonale, affinché ne dia comunicazione al DATEC.[^86]
 
 ###### Art. 33
 
@@ -451,15 +455,15 @@ Se può esser provato che l’ucciso o il ferito, o la persona lesa nella sua pr
 
 ###### Art. 36
 
-<sup>1</sup> Per la determinazione delle indennità fanno regola le disposizioni del Codice delle obbligazioni[^88].
+<sup>1</sup> Per la determinazione delle indennità fanno regola le disposizioni del Codice delle obbligazioni[^87].
 
 <sup>2</sup> Nel caso di danni cagionati a persone l’indennità pel mantenimento o il guadagno futuro è fissata dal tribunale sotto forma di un capitale o d’una rendita annua.
 
 <sup>3</sup> Se le conseguenze d’una lesione corporale non possono essere ancora esattamente apprezzate al momento in cui è pronunziata la sentenza, il giudice può eccezionalmente riservare una revisione ulteriore del giudicato, tanto pel caso di morte o d’un peggioramento, quanto pel caso d’un miglioramento nello stato del ferito. Le domande in proposito devono essere presentate, al più tardi, entro un anno dalla data della sentenza.
 
-###### Art. 37[^89]
+###### Art. 37[^88]
 
-Le domande per risarcimento di danni menzionate nella presente legge si prescrivono secondo le disposizioni del Codice delle obbligazioni[^90] sugli atti illeciti.
+Le domande per risarcimento di danni menzionate nella presente legge si prescrivono secondo le disposizioni del Codice delle obbligazioni[^89] sugli atti illeciti.
 
 ###### Art. 38
 
@@ -469,7 +473,7 @@ Nelle cause concernenti simili domande d’indennità il tribunale pronunzia sui
 
 I regolamenti, le pubblicazioni o gli accordi speciali, con cui venisse esclusa o limitata in anticipazione la responsabilità secondo le disposizioni della presente legge, non hanno forza giuridica.
 
-###### Art. 40[^91]
+###### Art. 40[^90]
 
 ###### Art. 41
 
@@ -477,66 +481,66 @@ Le disposizioni concernenti la responsabilità, contenute nel capitolo V, non so
 
 # VI. Espropriazione
 
-###### Art. 42[^92]
+###### Art. 42[^91]
 
-###### Art. 43[^93]
+###### Art. 43[^92]
 
 <sup>1</sup> All’impresa che domanda un’approvazione dei piani spetta il diritto di espropriazione.
 
 <sup>2</sup> Il DATEC può accordare il diritto di espropriazione agli utenti d’energia elettrica.
 
-###### Art. 44[^94]
+###### Art. 44[^93]
 
 Il diritto di espropriazione può essere fatto valere, nel singolo caso, per la costruzione e la modifica di installazioni per il trasporto e la distribuzione di energia elettrica, nonché degli impianti a corrente debole necessari per il loro esercizio.
 
-###### Art. 45[^95]
+###### Art. 45[^94]
 
-<sup>1</sup> Dopo la conclusione della procedura di approvazione dei piani è eseguita, se necessario, la procedura di conciliazione e di stima davanti alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr[^96].[^97]
+<sup>1</sup> Dopo la conclusione della procedura di approvazione dei piani è eseguita, se necessario, la procedura di conciliazione e di stima davanti alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr[^95].[^96]
 
-<sup>2</sup> ...[^98]
+<sup>2</sup> ...[^97]
 
 <sup>3</sup> Il presidente della Commissione di stima può, sulla base di una decisione esecutiva d’approvazione dei piani, autorizzare l’immissione in possesso anticipata. Si presume che, senza l’immissione in possesso anticipata, l’espropriante subirebbe un significativo pregiudizio. Per il rimanente si applica l’articolo 76 LEspr.
 
-###### Art. 46 a 50[^99]
+###### Art. 46 a 50[^98]
 
-###### Art. 51 e 52[^100]
+###### Art. 51 e 52[^99]
 
-###### Art. 53[^101]
+###### Art. 53[^100]
 
-###### Art. 53<sup>bis</sup>[^102]
+###### Art. 53<sup>bis</sup>[^101]
 
-###### Art. 54[^103]
+###### Art. 54[^102]
 
 # VII. Disposizioni penali
 
-###### Art. 55[^104]
+###### Art. 55[^103]
 
 <sup>1</sup>
 
-È punito con la multa sino a 100 000 franchi, sempre che il Codice penale[^105] non commini una pena più severa, chiunque intenzionalmente:
+È punito con la multa sino a 100 000 franchi, sempre che il Codice penale[^104] non commini una pena più severa, chiunque intenzionalmente:
 
-- a.[^106] in qualità di gestore dell’impianto costruisce o modifica, o fa costruire o modificare, un impianto elettrico senza aver prima ottenuto la necessaria approvazione dei piani ai sensi dell’articolo 16;
+- a.[^105] in qualità di gestore dell’impianto costruisce o modifica, o fa costruire o modificare, un impianto elettrico senza aver prima ottenuto la necessaria approvazione dei piani ai sensi dell’articolo 16;
 - b. attiva o fa attivare arbitrariamente impianti elettrici la cui tensione, per ordine della competente istanza di controllo, è stata disinserita a causa di difetti pericolosi;
-- c.[^107] importa, offre o mette a disposizione sul mercato un apparecchio elettrico che non è conforme ai requisiti di compatibilità elettromagnetica;
-- d.[^108] mette in servizio, installa o utilizza un apparecchio elettrico o un impianto fisso che non è conforme ai requisiti di compatibilità elettromagnetica.
+- c.[^106] importa, offre o mette a disposizione sul mercato un apparecchio elettrico che non è conforme ai requisiti di compatibilità elettromagnetica;
+- d.[^107] mette in servizio, installa o utilizza un apparecchio elettrico o un impianto fisso che non è conforme ai requisiti di compatibilità elettromagnetica.
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^109]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^108]
 
-<sup>2bis</sup> Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^110] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’impresa commerciale (art. 7 DPA).[^111]
+<sup>2bis</sup> Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^109] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’impresa commerciale (art. 7 DPA).[^110]
 
 <sup>3</sup> Il Consiglio federale può comminare le medesime pene per le infrazioni alle prescrizioni d’esecuzione che, per determinate attività, prevedono l’obbligo dell’autorizzazione.
 
-###### Art. 56[^112]
+###### Art. 56[^111]
 
 <sup>1</sup> Chiunque, nonostante diffida con comminatoria della pena prevista nel presente articolo, disattende una norma della presente legge o di una pertinente ordinanza o una decisione ufficiale presa in virtù di norme siffatte, è punito con una multa disciplinare fino a 5000 franchi.
 
-<sup>2</sup> Rimane riservato il rinvio a giudizio in virtù degli articoli 285 o 286 del Codice penale svizzero[^113].
+<sup>2</sup> Rimane riservato il rinvio a giudizio in virtù degli articoli 285 o 286 del Codice penale svizzero[^112].
 
-###### Art. 57[^114]
+###### Art. 57[^113]
 
 <sup>1</sup>
 
-La legge federale del 22 marzo 1974[^115] sul diritto penale amministrativo è applicabile. L’autorità amministrativa incaricata del perseguimento e del giudizio delle infrazioni alle disposizioni della presente legge nonché dell’esecuzione delle decisioni è:
+La legge federale del 22 marzo 1974[^114] sul diritto penale amministrativo è applicabile. L’autorità amministrativa incaricata del perseguimento e del giudizio delle infrazioni alle disposizioni della presente legge nonché dell’esecuzione delle decisioni è:
 
 - a. per quanto riguarda l’articolo 55 capoverso 1 lettere a e b, l’UFE;
 - b. per quanto riguarda l’articolo 55 capoverso 1 lettere c e d, l’Ufficio federale delle comunicazioni.
@@ -545,31 +549,31 @@ La legge federale del 22 marzo 1974[^115] sul diritto penale amministrativo è a
 
 <sup>3</sup> Il capoverso 1 si applica per analogia per determinare l’autorità amministrativa competente secondo l’articolo 56.
 
-<sup>4</sup> Se nella costruzione o nell’esercizio di ferrovie o di altre imprese di trasporto pubbliche concessionarie, è commessa, a tenore dell’articolo 55 capoverso 1 lettere a e b nonché dell’articolo 56, un’infrazione che ricade nell’ambito delle competenze dell’autorità di vigilanza delle ferrovie, l’azione penale è promossa su denuncia di questa autorità. La competenza a procedere si determina secondo l’articolo 88*a* della legge federale del 20 dicembre 1957[^116] sulle ferrovie.
+<sup>4</sup> Se nella costruzione o nell’esercizio di ferrovie o di altre imprese di trasporto pubbliche concessionarie, è commessa, a tenore dell’articolo 55 capoverso 1 lettere a e b nonché dell’articolo 56, un’infrazione che ricade nell’ambito delle competenze dell’autorità di vigilanza delle ferrovie, l’azione penale è promossa su denuncia di questa autorità. La competenza a procedere si determina secondo l’articolo 88*a* della legge federale del 20 dicembre 1957[^115] sulle ferrovie.
 
-###### Art. 58 e 59[^117]
+###### Art. 58 e 59[^116]
 
-###### Art. 60[^118]
+###### Art. 60[^117]
 
 # VIII. Disposizioni finali
 
 ###### Art. 61
 
-La legge federale del 26 giugno 1889[^119] sull’impianto di linee telegrafiche e telefoniche e l’articolo 66 del Codice penale federale del 4 febbraio 1853[^120], sono abrogati.
+La legge federale del 26 giugno 1889[^118] sull’impianto di linee telegrafiche e telefoniche e l’articolo 66 del Codice penale federale del 4 febbraio 1853[^119], sono abrogati.
 
-###### Art. 62[^121]
+###### Art. 62[^120]
 
-###### Art. 63[^122]
+###### Art. 63[^121]
 
 <sup>1</sup> Le domande pendenti al momento dell’entrata in vigore della modifica del 18 giugno 1999 della presente legge sono giudicate secondo il nuovo diritto. Nel caso di espropriazioni va attuata la procedura d’opposizione eventualmente omessa.
 
 <sup>2</sup> Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-###### Art. 64[^123]
+###### Art. 64[^122]
 
 L’articolo 15*c* non si applica alle domande di approvazione dei piani depositate prima dell’entrata in vigore della modifica del 15 dicembre 2017.
 
-Data dell’entrata in vigore:[^124] 1° febbraio 1903
+Data dell’entrata in vigore:[^123] 1° febbraio 1903
 
 art. 19: 17 ottobre 1902
 
@@ -601,7 +605,7 @@ art. 19: 17 ottobre 1902
 [^26]: RS 734.7
 [^27]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^28]: RS 451
-[^29]: Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^29]: Introdotta dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^30]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^31]: RS 700
 [^32]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
@@ -636,7 +640,7 @@ art. 19: 17 ottobre 1902
 [^61]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^62]: Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^63]: Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^64]: Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^64]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^65]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^66]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^67]: Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
@@ -648,52 +652,51 @@ art. 19: 17 ottobre 1902
 [^73]: RS 711
 [^74]: Abrogato dall’all. n. 3 della L del 23 mar. 2007 sull’approvvigionamento elettrico, con effetto dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
 [^75]: Nuova espr. giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
-[^76]: Nuovo testo giusta l’all. n. 11 della LF del 30 apr. 1997 sull’azienda delle telecomunicazioni, in vigore dal 1° gen. 1998 (RU 1997 2480; FF 1996 III 1201).
-[^77]: Nuova denominazione giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). Di detta mod. è tenuto conto in tutto il presente testo.
-[^78]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^79]: Nuovo testo giusta l’all. n. 72 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^80]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^81]: Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^82]: Nuovo testo giusta l’all. 1 n. II 58 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^83]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^84]: Queste disp. sono abrogate, in quanto concernano i rapporti del possessore d’un impianto con i suoi dipendenti soggetti all’assicurazione obbligatoria, dall’art. 128 n. 2 della LF del 13 giu. 1911 sull’assicurazione contro le malattie (CS 8 273) e dall’art. 44 cpv. 2 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
-[^85]: [RU 5 577, 11 490, 24 718 art. 103 cpv. 1. RU 27 377 disp. trans., 53 189 in fine, art. 18 disp. fin. e trans. tit. XXIV–XXXIII]. Ora: dalle disposizioni del CO (RS 220). Nuova espr. giusta l’all. n. 11 della LF del 25 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211). Di detta mod. é tenuto conto in tutto il presente testo.
-[^86]: [RU 3 241. CS 8 3 art. 95 cpv. 1]. Ancorchè le disp. cit. non siano state riprese nella legislazione federale, il presente articolo è sempre applicato.
-[^87]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^88]: Ora: le disposizioni del CO (RS 220).
-[^89]: Nuovo testo giusta l’all. n. 11 della LF del 25 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^90]: RS 220
-[^91]: Abrogato dall’art. 128 della LF del 13 giu. 1911 sull’assicurazione contro le malattie, con effetto dal 4 apr. 1918 (CS 8 273)
-[^92]: Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^93]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^94]: Nuovo testo giusta l’all. n. 3 della L del 23 mar. 2007 sull’approvvigionamento elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
-[^95]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^96]: RS 711
-[^97]: Nuovo testo giusta l’all. n. 12 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^98]: Abrogato dall’all. n. 12 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^99]: Abrogati dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^100]: Abrogati dall’art. 121 lett. c della LF del 20 giu. 1930 sull’espropriazione, con effetto dal 1° gen. 1932 (CS 4 1145).
-[^101]: Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^102]: Introdotto dall’art. 121 lett. e della LF del 20 giu. 1930 sull’espropriazione (CS 4 1145). Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^103]: Abrogato dall’art. 121 lett. f della LF del 20 giu. 1930 sull’espropriazione, con effetto dal 1° gen. 1932 (CS 4 1145).
-[^104]: Nuovo testo giusta l’all. n. 3 della L del 23 mar. 2007 sull’approvvigionamento elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
-[^105]: RS 311.0
-[^106]: Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^76]: Nuovo testo giusta il n. II della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^77]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^78]: Nuovo testo giusta l’all. n. 72 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^79]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^80]: Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^81]: Nuovo testo giusta l’all. 1 n. II 58 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^82]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^83]: Queste disp. sono abrogate, in quanto concernano i rapporti del possessore d’un impianto con i suoi dipendenti soggetti all’assicurazione obbligatoria, dall’art. 128 n. 2 della LF del 13 giu. 1911 sull’assicurazione contro le malattie (CS 8 273) e dall’art. 44 cpv. 2 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
+[^84]: [RU 5 577, 11 490, 24 718 art. 103 cpv. 1. RU 27 377 disp. trans., 53 189 in fine, art. 18 disp. fin. e trans. tit. XXIV–XXXIII]. Ora: dalle disposizioni del CO (RS 220). Nuova espr. giusta l’all. n. 11 della LF del 25 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211). Di detta mod. é tenuto conto in tutto il presente testo.
+[^85]: [RU 3 241. CS 8 3 art. 95 cpv. 1]. Ancorchè le disp. cit. non siano state riprese nella legislazione federale, il presente articolo è sempre applicato.
+[^86]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^87]: Ora: le disposizioni del CO (RS 220).
+[^88]: Nuovo testo giusta l’all. n. 11 della LF del 25 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^89]: RS 220
+[^90]: Abrogato dall’art. 128 della LF del 13 giu. 1911 sull’assicurazione contro le malattie, con effetto dal 4 apr. 1918 (CS 8 273)
+[^91]: Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^92]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^93]: Nuovo testo giusta l’all. n. 3 della L del 23 mar. 2007 sull’approvvigionamento elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
+[^94]: Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^95]: RS 711
+[^96]: Nuovo testo giusta l’all. n. 12 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^97]: Abrogato dall’all. n. 12 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^98]: Abrogati dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^99]: Abrogati dall’art. 121 lett. c della LF del 20 giu. 1930 sull’espropriazione, con effetto dal 1° gen. 1932 (CS 4 1145).
+[^100]: Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^101]: Introdotto dall’art. 121 lett. e della LF del 20 giu. 1930 sull’espropriazione (CS 4 1145). Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^102]: Abrogato dall’art. 121 lett. f della LF del 20 giu. 1930 sull’espropriazione, con effetto dal 1° gen. 1932 (CS 4 1145).
+[^103]: Nuovo testo giusta l’all. n. 3 della L del 23 mar. 2007 sull’approvvigionamento elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
+[^104]: RS 311.0
+[^105]: Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^106]: Introdotta dall’all. n. 3 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^107]: Introdotta dall’all. n. 3 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^108]: Introdotta dall’all. n. 3 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^109]: Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^110]: RS 313.0
-[^111]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^112]: Nuovo testo giusta l’all. n. 12 della LF del 22 mar. 1974 sul diritto penale amministrativo, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^113]: RS 311.0
-[^114]: Nuovo testo giusta l’all. n. 3 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^115]: RS 313.0
-[^116]: RS 742.101
-[^117]: Abrogati (art. 398 cpv. 2 lett. e CP – CS 3 187). Vedi ora l’art. 146 CP (RS 311.0).
-[^118]: Abrogato dal n. 12 dell’all. della LF del 22 mar. 1974 sul diritto penale amministrativo, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^119]: [RU 11 251]
-[^120]: [RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6, 50 769 art. 342 cpv. 2 n. 3. RU 54 799 art. 398 cpv. 2 lett. a]
-[^121]: Abrogato dal n. II 30 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^122]: Introdotto dal n. 8 I della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^123]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^124]: DCF del 17 ott. 1902.
+[^108]: Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^109]: RS 313.0
+[^110]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^111]: Nuovo testo giusta l’all. n. 12 della LF del 22 mar. 1974 sul diritto penale amministrativo, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^112]: RS 311.0
+[^113]: Nuovo testo giusta l’all. n. 3 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^114]: RS 313.0
+[^115]: RS 742.101
+[^116]: Abrogati (art. 398 cpv. 2 lett. e CP – CS 3 187). Vedi ora l’art. 146 CP (RS 311.0).
+[^117]: Abrogato dal n. 12 dell’all. della LF del 22 mar. 1974 sul diritto penale amministrativo, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^118]: [RU 11 251]
+[^119]: [RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6, 50 769 art. 342 cpv. 2 n. 3. RU 54 799 art. 398 cpv. 2 lett. a]
+[^120]: Abrogato dal n. II 30 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^121]: Introdotto dal n. 8 I della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^122]: Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^123]: DCF del 17 ott. 1902.
