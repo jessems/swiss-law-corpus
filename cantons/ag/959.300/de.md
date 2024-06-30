@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "959.300"
 title: "Geldspielgesetz des Kantons Aargau"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.300/versions/2909/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.300/versions/3472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geldspielgesetz des Kantons Aargau
 
 (GSG)
 
-Vom 30.06.2020 (Stand 01.01.2021)
+Vom 30.06.2020 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -69,9 +69,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann Kleinspiele auch einschränken oder mit Auflagen versehen.
 
-###### § 7 Gebühren
-
-<sup>1</sup> Das zuständige Departement erhebt für die Behandlung von Gesuchen um Erteilung von Bewilligungen für Kleinspiele Gebühren gemäss § 1 Abs. 1 lit. a des Dekrets über die durch den Staat zu beziehenden Gebühren.
+###### § 7 \* …
 
 # 3. Schlussbestimmung
 
@@ -100,12 +98,14 @@ Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 30.06.2020 | 01.01.2021 | Erlass | Erstfassung | 2020/15-07 |
+| 19.09.2023 | 01.07.2024 | § 7 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.06.2020 | 01.01.2021 | Erstfassung | 2020/15-07 |
+| § 7 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 
 [^1]: SR 935.51
 [^2]: SAR 612.300
