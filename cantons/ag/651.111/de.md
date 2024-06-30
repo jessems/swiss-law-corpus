@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3327/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3508/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.07.2023)
+Vom 11.09.2000 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 188 Abs. 1, 227 Abs. 2 und 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998[^1] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
+gestützt auf die §§ 188 Abs. 1, 227 Abs. 2 und 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998[^1] sowie § 10 Abs. 2 des Allgemeinen Gebührengesetzes (GebührG) vom 19. September 2023[^2], \*
 
 beschliesst:
 
@@ -439,7 +439,7 @@ beschliesst:
 
 <sup>4</sup> Steuerpflichtige, welche die Steuererklärung nicht rechtzeitig eingereicht oder die zur Behebung von formellen Mängeln angesetzte Frist nicht eingehalten haben, sind unter Hinweis auf die Folgen der Unterlassung zu mahnen, die Verfahrenspflichten innerhalb einer letzten Frist von mindestens 20 Tagen vollständig und richtig zu erfüllen. \*
 
-###### § 65a \* Mahngebühren (§ 188 Abs. 1 StG)
+###### § 65a \* Mahnung und Rechtsschutz \*
 
 <sup>1</sup> Für Mahnungen nicht rechtzeitig eingereichter Steuererklärungen werden Gebühren erhoben. Die Gebühr für die erste Mahnung beträgt Fr. 35.–, für die zweite Fr. 50.–.
 
@@ -634,7 +634,7 @@ beschliesst:
 
 ###### § 89 Verfahrenskosten (§ 246 Abs. 1 lit. f StG)
 
-<sup>1</sup> Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 15 Abs. 1 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^9].
+<sup>1</sup> Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 21 Abs. 4 des Gebührendekrets (GebührD) vom 19. September 2023[^9]. \*
 
 ###### § 90 Steuerbetrugsverfahren (§ 255 Abs. 1 StG)
 
@@ -820,6 +820,9 @@ Pfirter
 | 25.08.2021 | 01.01.2022 | § 26a Abs. 1 | geändert | 2021/12-24 |
 | 25.08.2021 | 01.01.2022 | § 65b | eingefügt | 2021/12-24 |
 | 31.05.2023 | 01.07.2023 | § 77a Abs. 2 | geändert | 2023/05-11 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 65a | Titel geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 89 Abs. 1 | geändert | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -827,6 +830,7 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 11.09.2000 | 01.01.2001 | Erstfassung | 2000 S. 162 |
 | Ingress | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 1 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 4 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 4 Abs. 2 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
@@ -890,6 +894,7 @@ Pfirter
 | § 63 Abs. 4 | 06.11.2019 | 01.01.2020 | eingefügt | 2019/7-14 |
 | § 65 Abs. 4 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
 | § 65a | 17.10.2018 | 01.01.2019 | eingefügt | 2018/7-10 |
+| § 65a | 13.03.2024 | 01.07.2024 | Titel geändert | 2024/04-03 |
 | § 65b | 25.08.2021 | 01.01.2022 | eingefügt | 2021/12-24 |
 | § 66a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 67 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
@@ -928,16 +933,17 @@ Pfirter
 | § 86 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 86a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 86a | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
+| § 89 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 
 [^1]: SAR 651.100
-[^2]: SAR 661.110
+[^2]: SAR 662.100
 [^3]: SR 642.123
 [^4]: SR 642.114
 [^5]: Verordnung über den Abzug von Berufskosten der unselbstständigen Erwerbstätigkeit bei der direkten Bundessteuer vom 10. Februar 1993, in der jeweils aktuellen Fassung (SR 642.118.1)
 [^6]: SR 642.116
 [^7]: SR 642.115.325.1
 [^8]: SR 281.1
-[^9]: SAR 221.150
+[^9]: SAR 662.110
 [^10]: AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 13 S. 242; Bd. 14 S. 111, 113, 664, 666
 [^11]: AGS Bd. 11 309; Bd. 12 S. 669, 755; Bd. 14 S. 693; AGS 1996 S. 373
 [^12]: AGS Bd. 11 S. 373, 608
