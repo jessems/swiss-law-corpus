@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.200"
 title: "Gesetz über die Register und das Meldewesen"
 lang: "de"
-version: "2024-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.200/versions/3411/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.200/versions/3439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Register und das Meldewesen \*
 
 (Register- und Meldegesetz, RMG)
 
-Vom 18.11.2008 (Stand 01.05.2024)
+Vom 18.11.2008 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -239,7 +239,7 @@ beschliesst:
 
 <sup>3</sup> Allfällige Datensperren in den kommunalen Einwohnerregistern gelten auch für das kantonale Einwohnerregister.
 
-<sup>4</sup> Der Regierungsrat regelt durch Verordnung den Bezug von Gebühren durch das zuständige Departement. Die maximale Gebühr für eine Einzelauskunft beträgt Fr. 20.–, für Listenauskünfte Fr. –.10 pro Person, mindestens jedoch Fr. 100.–. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> Er kann die Gebühren in besonderen Fällen, wie etwa bei Listenauskünften an gemeinnützige Institutionen oder bei Bedürftigkeit, ermässigen oder erlassen. \*
 
@@ -378,6 +378,7 @@ Schmid
 | 17.09.2019 | 01.09.2021 | § 25a | eingefügt | 2021/09-01 |
 | 17.09.2019 | 01.09.2021 | § 26 Abs. 1 | geändert | 2021/09-01 |
 | 17.09.2019 | 01.09.2021 | § 29a | eingefügt | 2021/09-01 |
+| 19.09.2023 | 01.07.2024 | § 22 Abs. 4 | aufgehoben | 2024/04-01 |
 | 28.11.2023 | 01.05.2024 | § 21 Abs. 5 | geändert | 2024/03-05 |
 
 # Änderungstabelle - Nach Paragraph
@@ -432,6 +433,7 @@ Schmid
 | § 21 Abs. 5 | 28.11.2023 | 01.05.2024 | geändert | 2024/03-05 |
 | § 21 Abs. 6 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
 | § 22 Abs. 4 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 22 Abs. 4 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 22 Abs. 5 | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
 | § 23 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
 | § 24 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
