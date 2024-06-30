@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.311"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.311/versions/3209/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.311/versions/3484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1813"
 format: "lexwork"
 ---
@@ -15,33 +15,33 @@ Verordnung<br>zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (V EG ZGB)
 
-Vom 27.09.2017 (Stand 01.07.2022)
+Vom 27.09.2017 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuchs[^1], § 91 Abs. 2 der Kantonsverfassung, § 13 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^2], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegesetz, VRPG) vom 4. Dezember 2007[^3] und § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^4],
+gestützt auf Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuchs[^1], § 91 Abs. 2 der Kantonsverfassung, § 13 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^2] sowie § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegesetz, VRPG) vom 4. Dezember 2007[^3], \*
 
 beschliesst:
 
 # 1. Personenrecht
 
-###### § 1 Namensänderung (§ 5 Abs.1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. Juni 2017[^5])
+###### § 1 Namensänderung (§ 5 Abs.1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. Juni 2017[^4])
 
 <sup>1</sup> Das Departement Volkswirtschaft und Inneres (DVI) entscheidet über Namensänderungsgesuche.
 
 ###### § 1<sup>bis</sup> \* Elektronische Überwachung (§ 4a EG ZGB)
 
-<sup>1</sup> Der von der überwachten Person zu tragende pauschale Kostenanteil pro Vollzugstag beträgt Fr. 30.–.
+<sup>1</sup> … \*
 
-<sup>2</sup> Auf begründetes Gesuch hin kann der pauschale Kostenanteil bis auf die Hälfte reduziert werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die überwachte Person trägt die für den Vollzug der elektronischen Überwachung zusätzlich anfallenden Kosten für den Festnetztelefonanschluss oder für den Mobilfunkempfang selber.
 
-<sup>4</sup> Das Amt für Justizvollzug stellt der überwachten Person Rechnung für den pauschalen Kostenanteil gemäss Absatz 1, sobald ihm der als vollstreckbar erklärte Anordnungsentscheid des zuständigen Gerichts zugekommen ist.
+<sup>4</sup> … \*
 
 ###### § 2 Zivilstandswesen (§ 9 EG ZGB) a) Aufsicht
 
-<sup>1</sup> Aufsichtsbehörde im Zivilstandswesen ist das DVI (Art. 84 Abs. 2 der Zivilstandsverordnung [ZStV] vom 28. April 2004[^6]).
+<sup>1</sup> Aufsichtsbehörde im Zivilstandswesen ist das DVI (Art. 84 Abs. 2 der Zivilstandsverordnung [ZStV] vom 28. April 2004[^5]).
 
 <sup>2</sup> Das DVI kann für die Zivilstandsämter verbindliche Weisungen erlassen, soweit das Bundesrecht und das kantonale Recht keine abschliessende Regelung vorsehen.
 
@@ -133,11 +133,11 @@ beschliesst:
 
 ###### § 18 Stockwerkeigentum
 
-<sup>1</sup> Die Aargauische Gebäudeversicherung erteilt die amtliche Bestätigung, dass die im Stockwerkeigentum zu Sonderrecht ausersehenen Räumlichkeiten in sich geschlossene Raumeinheiten mit eigenem Zugang sind (Art. 68 Abs. 2 und Art. 69 Abs. 3 der eidgenössischen Grundbuchverordnung vom 23. September 2011[^7]).
+<sup>1</sup> Die Aargauische Gebäudeversicherung erteilt die amtliche Bestätigung, dass die im Stockwerkeigentum zu Sonderrecht ausersehenen Räumlichkeiten in sich geschlossene Raumeinheiten mit eigenem Zugang sind (Art. 68 Abs. 2 und Art. 69 Abs. 3 der eidgenössischen Grundbuchverordnung vom 23. September 2011[^6]).
 
 ###### § 19 Stockwerkeigentumsähnliche dingliche Rechtsverhältnisse
 
-<sup>1</sup> Stockwerkeigentumsähnliche dingliche Rechtsverhältnisse, die in der Form des am 1. Januar 1912 in Kraft getretenen Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^8] begründet worden sind, bleiben unverändert nach diesen Bestimmungen bestehen. Die Beteiligten können das Stockwerkeigentum auch den Formen des am 1. Januar 1965 geltenden Rechts unterstellen (Art. 20<sup>ter</sup> des Schlusstitels des Zivilgesetzbuchs).
+<sup>1</sup> Stockwerkeigentumsähnliche dingliche Rechtsverhältnisse, die in der Form des am 1. Januar 1912 in Kraft getretenen Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^7] begründet worden sind, bleiben unverändert nach diesen Bestimmungen bestehen. Die Beteiligten können das Stockwerkeigentum auch den Formen des am 1. Januar 1965 geltenden Rechts unterstellen (Art. 20<sup>ter</sup> des Schlusstitels des Zivilgesetzbuchs).
 
 ###### § 20 Naturkörper und Altertümer (§ 80 EG ZGB)
 
@@ -202,15 +202,15 @@ beschliesst:
 
 ###### § 29 i) Gebühren
 
-<sup>1</sup> Das AWA erhebt für die Behandlung der Gesuche um Bewilligung und für die Aufsicht über bewilligte Pfandleihgewerbe eine nach dem Zeitaufwand bemessene Gebühr. Der Stundenansatz beträgt Fr. 150.–.
+<sup>1</sup> … \*
 
-<sup>2</sup> Das zuständige Betreibungsamt erhebt für die Durchführung des amtlichen Verkaufs Gebühren gemäss der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^9].
+<sup>2</sup> Das zuständige Betreibungsamt erhebt für die Durchführung des amtlichen Verkaufs Gebühren gemäss der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^8].
 
 # 4. Obligationenrecht
 
 ###### § 30 Miet- und Pachtrecht a) Hinterlegung des Miet- und Pachtzinses
 
-<sup>1</sup> Die Schlichtungsbehörde für Miete und Pacht am Ort der gelegenen Sache ist Hinterlegungsstelle für den Miet- oder Pachtzins gemäss den Art. 259g und 288 des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911[^10].
+<sup>1</sup> Die Schlichtungsbehörde für Miete und Pacht am Ort der gelegenen Sache ist Hinterlegungsstelle für den Miet- oder Pachtzins gemäss den Art. 259g und 288 des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911[^9].
 
 ###### § 31 b) Formulare
 
@@ -218,7 +218,7 @@ beschliesst:
 
 ###### § 32 c) Berichterstattung und richterliche Urteile
 
-<sup>1</sup> Die Schlichtungsbehörden stellen dem Generalsekretariat Justiz die in Art. 23 Abs. 1 Satz 2 der bundesrätlichen Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG) vom 9. Mai 1990[^11] geforderten Informationen zur Verfügung.
+<sup>1</sup> Die Schlichtungsbehörden stellen dem Generalsekretariat Justiz die in Art. 23 Abs. 1 Satz 2 der bundesrätlichen Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG) vom 9. Mai 1990[^10] geforderten Informationen zur Verfügung.
 
 <sup>2</sup> Die Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten und das Obergericht stellen der Justizleitung zwei Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieter zu.
 
@@ -236,17 +236,7 @@ beschliesst:
 
 <sup>3</sup> Es ist für die Bestimmung, Entgegennahme, nachträgliche Anpassung, Freigabe, Aufstockung und Herausgabe der Kaution zuständig.
 
-###### § 35 b) Gebühren
-
-<sup>1</sup> Das MIKA erhebt folgende Gebühren:
-
-- a) Bearbeitung eines Bewilligungsgesuchs, je nach Aufwand
-- b) Erneuerung und Aufhebung der Bewilligung
-- c) Änderungen und Mutationen
-- d) Verwarnungen
-- e) Entzug der Bewilligung
-
-<sup>2</sup> Besondere Aufwendungen werden zusätzlich verrechnet.
+###### § 35 \* …
 
 ###### § 36 \* …
 
@@ -291,29 +281,40 @@ Trivigno
 | 27.04.2022 | 01.07.2022 | § 4 | Titel geändert | 2022/12-04 |
 | 27.04.2022 | 01.07.2022 | § 4 Abs. 1 | geändert | 2022/12-04 |
 | 27.04.2022 | 01.07.2022 | § 13 Abs. 1 | geändert | 2022/12-04 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 1<sup>bis</sup> Abs. 1 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 1<sup>bis</sup> Abs. 2 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 1<sup>bis</sup> Abs. 4 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 29 Abs. 1 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 35 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.09.2017 | 01.01.2018 | Erstfassung | 2017/9-15 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 1<sup>bis</sup> | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-08 |
+| § 1<sup>bis</sup> Abs. 1 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 1<sup>bis</sup> Abs. 2 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 1<sup>bis</sup> Abs. 4 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 3 Abs. 1 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
 | § 3 Abs. 2 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
 | § 3 Abs. 4 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
 | § 4 | 27.04.2022 | 01.07.2022 | Titel geändert | 2022/12-04 |
 | § 4 Abs. 1 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
 | § 13 Abs. 1 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
+| § 29 Abs. 1 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 35 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 36 | 16.12.2020 | 01.01.2022 | aufgehoben | 2021/12-08 |
 
 [^1]: SR 210
 [^2]: SAR 153.100
 [^3]: SAR 271.200
-[^4]: SAR 661.110
-[^5]: SAR 210.300
-[^6]: SR 211.112.2
-[^7]: SR 211.432.1
-[^8]: SR 210
-[^9]: SR 281.35
-[^10]: SR 220
-[^11]: SR 221.213.11
+[^4]: SAR 210.300
+[^5]: SR 211.112.2
+[^6]: SR 211.432.1
+[^7]: SR 210
+[^8]: SR 281.35
+[^9]: SR 220
+[^10]: SR 221.213.11
