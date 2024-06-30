@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2023-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/5394/show_as_json"
+version: "2024-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/5457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Gesundheitsgesetz
 
 (GesV)
 
-Vom 30.04.2019 (Stand 01.10.2023)
+Vom 30.04.2019 (Stand 01.07.2024)
 
 der Regierungsrat des Kantons Solothurn
 
@@ -345,6 +345,15 @@ beschliesst:
 - a) über fachlich hinreichend ausgebildetes Personal in einer der Art und Grösse der betreffenden Einrichtung entsprechenden Anzahl verfügt;
 - b) seine Koordinaten bei der kantonalen Alarmzentrale hinterlegt hat.
 
+###### § 24<sup>bis</sup>\* Besondere Betriebspflichten für Spitex-Organisationen und Pflegeheime
+
+<sup>1</sup> Das Gesundheitsamt kann für Spitex-Organisationen und Pflegeheime Richtlinien zum minimalen Umfang des Stellenplans und zu den beruflichen Kompetenzen erlassen.
+
+<sup>2</sup> Pflegende Angehörige können durch Spitex-Organisationen im Umfang des Ergebnisses der Bedarfsabklärung und im Rahmen ihrer Kompetenzen angestellt werden, wenn:
+
+- a) sie mindestens über eine Ausbildung als Pflegehelfende des Schweizerischen Roten Kreuzes (SRK) oder eine andere gleichwertige Ausbildung verfügen oder sich verpflichten, innerhalb eines Jahres ab Anstellung eine solche Ausbildung zu absolvieren;
+- b) der Einsatz einer Langzeitpflegesituation entspricht und die Anstellung auf mindestens drei Monate angelegt ist.
+
 ###### § 25 Richtlinien
 
 <sup>1</sup> Das Gesundheitsamt kann für einzelne Einrichtungen des Gesundheitswesens Richtlinien, insbesondere betreffend die Qualität, erlassen, welche die Bewilligungsvoraussetzungen näher umschreiben.
@@ -370,6 +379,10 @@ beschliesst:
 ###### § 28 Übergangsbestimmungen
 
 <sup>1</sup> Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben gültig. Ihr Inhalt richtet sich nach geltendem Recht. Fallen die Bewilligungsvoraussetzungen im Vergleich zum alten Recht strenger aus, so müssen diese nach Ablauf einer Frist von zwei Jahren seit Inkrafttreten dieser Verordnung erfüllt sein, ansonsten die betreffenden Bewilligungen erlöschen.
+
+###### § 29\* Übergangsbestimmung zur Änderung vom 18. Juni 2024
+
+<sup>1</sup> Spitex-Organisationen und Pflegeheime, welchen bereits vor Inkrafttreten von § 24<sup>bis</sup> eine Betriebsbewilligung erteilt worden ist, müssen die Vorgaben zum Stellenplan und zu den beruflichen Kompetenzen innert einem Jahr ab Publikation der betreffenden Richtlinien erfüllen.
 
 RRB Nr. 2019/720 vom 30. April 2019.
 
@@ -412,6 +425,8 @@ GS 2019, 8
 | 06.06.2023 | 01.10.2023 | § 22<sup>bis</sup> | eingefügt | GS 2023, 20 |
 | 06.06.2023 | 01.10.2023 | § 24 Abs. 1, a) | geändert | GS 2023, 20 |
 | 06.06.2023 | 01.10.2023 | § 24 Abs. 1<sup>bis</sup> | eingefügt | GS 2023, 20 |
+| 18.06.2024 | 01.07.2024 | § 24<sup>bis</sup> | eingefügt | GS 2024, 15 |
+| 18.06.2024 | 01.07.2024 | § 29 | eingefügt | GS 2024, 15 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -444,6 +459,8 @@ GS 2019, 8
 | § 22<sup>bis</sup> | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
 | § 24 Abs. 1, a) | 06.06.2023 | 01.10.2023 | geändert | GS 2023, 20 |
 | § 24 Abs. 1<sup>bis</sup> | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
+| § 24<sup>bis</sup> | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
+| § 29 | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
 
 [^1]: BGS 811.11.
 [^2]: BGS 811.11.
