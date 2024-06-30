@@ -3,396 +3,758 @@ jurisdiction: "VD"
 number: "850.36.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/239310/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23590"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 30.06.2024 (Actuelle)
-Document généré le : 30.04.2024
+Entrée en vigueur dès le 01.07.2024 (Actuelle)
+Document généré le : 01.07.2024
 
 RÈGLEMENT
 850.36.1
 d'application de la loi du 10 février 2004 sur le recouvrement et
 les avances sur pensions alimentaires
 (RLRAPA)
-du 30 novembre 2005
+du 24 avril 2024
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires
-(LRAPA) [A]
+(LRAPA)[A]
 vu le préavis du Département de la santé et de l'action sociale
 arrête
 [A] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
 
-Chapitre I
 Art. 1
 
-Principes généraux d'octroi d'avances
-Situation économique difficile (Art. 9 LRAPA) 3, 4
+Autorité compétente (Art. 2 et 3 LRAPA)
 
-1 Se trouve dans une situation économique difficile au sens de l'article 9, alinéa 1 de la loi
+1 Le Bureau de recouvrement et des avances sur pensions alimentaires (ci-après : le BRAPA) exerce les
 
-du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires (ci-après : LRAPA)[A] le
-créancier d'aliments (ci-après : le requérant) dont le revenu déterminant annuel net est inférieur au
-barême de l'art. 4 du présent règlement ou compris dans la fourchette dudit barème.
-2 Le Département de la santé et de l'action sociale (ci-après : département)[B] peut accorder des
-
-avances à un requérant dont le revenu déterminant est supérieur aux limites prévues à l'article 4 du
-présent règlement s'il fait valoir un besoin particulier et impérieux en rapport avec son état de santé, sa
-situation économique ou personnelle.
-3 Les femmes seules ayant un revenu légèrement supérieur au RI justifiant un examen de leur situation
-
-pourront faire l'objet d'une décision exceptionnelle du Département.
+compétences octroyées au service au sens des articles 2 et 3 LRAPA[A] et du présent règlement.
 
 [A] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
-[B] Voir l'organigramme de l'Etat de Vaud
-
-3
-4
-
-Modifié par le règlement du 30.05.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 06.10.2017 entré en vigueur le 01.01.2018
-
-1
 
 Art. 2
 
-… 1, 3
+Procédure de médiation (Art. 7 LRAPA)
 
-Art. 3
+1 Le BRAPA indique à la personne créancière d'aliments et à la personne débitrice, qui acceptent
 
-Biens immobiliers 1, 3
+d'entreprendre une procédure de médiation, les coordonnées des services de médiation reconnus.
+2 Un délai d'un mois leur est imparti pour saisir ceux-ci et de deux mois pour informer le service des
 
-1 Lorsque le requérant est propriétaire d'un immeuble qui lui sert de demeure permanente, l'article 4 du
-
-règlement d'application de la loi sur l'harmonisation sociale et d'aide à la formation et au logement
-cantonale vaudoise (ci-après : RLHPS) [C] est applicable.
-2…
-
-[C] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
-
-coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises (BLV 850.03.1)
-
-Art. 4
-
-Limites de revenu (Art. 9 LRAPA) 3, 4
-
-1 Des avances mensuelles totales ou partielles sont accordées selon un barème de revenus
-
-déterminants nets annuels de l'unité économique de référence (UER) compris entre Fr. 29'000.- et
-Fr. 52'000.- progressifs par tranches de Fr. 500.-. Les créanciers dont le revenu est inférieur à
-Fr. 29'000.- perçoivent des avances totales.
-
-Art. 5
-
-Revenu déterminant 1, 2, 3, 4
-
-1 Le calcul du revenu déterminant pour l'octroi des avances sur les pensions alimentaires s'effectue
-
-selon les principes établis par la loi sur l'harmonisation et la coordination de l'octroi des prestations
-sociales et d'aide à la formation et au logement cantonales vaudoises (ci-après : LHPS) [D] et par le
-RLHPS [C] .
-2 La franchise à déduire du RDU provenant de l'activité professionnelle du requérant est de 15%. Cette
-
-franchise s'applique aussi au revenu du conjoint, du partenaire enregistré ou du partenaire vivant en
-ménage commun avec le requérant pour peu ce dernier ait une activité professionnelle.
-3 Des déductions annuelles pour enfants à charge identiques à celles fixées par le Conseil d'Etat
-
-concernant les subsides de l'assurance maladie sont appliquées au revenu déterminant du requérant.
-[C] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
-
-coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises (BLV 850.03.1)
-[D] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
-Art. 5a
-
-Unité économique de référence 3
-
-1 L'unité économique de référence dont les ressources sont prises en compte pour le calcul du revenu
-
-déterminant est celle de l'article 10 LHPS[D].
-
-1
-3
-4
-2
-
-Modifié par le règlement du 18.04.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 30.05.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 06.10.2017 entré en vigueur le 01.01.2018
-Modifié par le règlement du 06.06.2007 entré en vigueur le 01.09.2007
-
-2
-
-[D] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
-3
-
-Art. 6
-
-…3
-
-Art. 7
-
-Limites d'avances (Art. 9 LRAPA) 3, 4
-
-1 Le montant mensuel maximal pouvant être avancé à un enfant mineur ou majeur à charge est
-
-déterminé conformément au tableau suivant :
-
-3
-4
-
-Modifié par le règlement du 30.05.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 06.10.2017 entré en vigueur le 01.01.2018
-
-4
-
-2…
-
-Art. 8
-
-Calcul du montant des avances 4
-
-1…
-2 Le montant maximum mensuel des avances est octroyé conformément aux revenus annuels
-
-déterminants arrêté dans le barème de l'art. 4 du présent règlement.
-
-3 Le montant alloué ne peut toutefois excéder les montants des pensions alimentaires fixés par
-
-décision judiciaire ou convention.
-
-Art. 9
-
-Ménage commun 3, 4
-
-1 Les revenus des partenaires vivant en ménage commun au sens de l'art. 12 du RLHPS[C] sont pris en
-
-considération pour le calcul du revenu déterminant de l'art. 4 du présent règlement.
-
-[C] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
-
-coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises (BLV 850.03.1)
-
-Art. 10
-
-Collaboration du requérant (Art. 12 LRAPA) 3
-
-1 Tout fait nouveau susceptible de modifier le montant des avances ou à en justifier leur suppression
-
-doit être signalé sans délai au service.
-
-2 Constituent notamment un fait nouveau au sens de cette disposition :
-
-4
-3
-
-a.
-
-le début d'une activité lucrative ou l'augmentation du taux d'activité ;
-
-b.
-
-le versement d'allocations familiales ;
-
-c.
-
-les changements d'état civil ;
-
-d.
-
-la modification de l'unité économique de référence au sens de l'article 10 LHPS[D] ;
-
-e.
-
-les variations relatives aux revenus des personnes vivant dans l'UER ;
-
-f.
-
-le versement d'un capital, d'une rente LPP ou accident, ou d'une indemnité de quelque nature que ce
-soit ;
-
-g.
-
-les versements d'une rente viagère ;
-
-h.
-
-les droits pouvant échoir à un membre de l'UER aidé dans le cadre d'une succession ;
-
-i.
-
-toute aide économique ou financière régulière concédée à l'UER aidée ;
-
-j.
-
-la réalisation d'un bien mobilier ou immobilier.
-
-Modifié par le règlement du 06.10.2017 entré en vigueur le 01.01.2018
-Modifié par le règlement du 30.05.2012 entré en vigueur le 01.01.2013
-
-5
-
-[D] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
-Art. 10a
-
-Sécurisation du système (art. 15 LRAPA) 4
-
-1 Les autorités administratives communales et cantonales rendent accessibles, au moyen d'une
-
-procédure d'appel, les données sensibles nécessaires à l'accomplissement des missions du Service.
-
-Art. 11
-
-Début du droit 3
-
-1 L'avance n'est accordée que sur les pensions alimentaires dues dès le mois au cours duquel la
-
-requête est déposée et pour lesquelles le débiteur a au moins un mois de retard dans ses versements.
-2 Si le requérant ne fournit pas certains documents nécessaires pour déterminer le montant d'avances
-
-auquel il a droit, le service peut reporter le début du droit aux avances au mois au cours duquel il les
-obtient.
-3 La demande est traitée conformément à la procédure prévue à l'article 2 du RLHPS [C] .
-
-[C] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
-
-coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises (BLV 850.03.1)
-
-Art. 12
-
-Validité des décisions d'avance 3, 4
-
-1 Les décisions concernant les avances sont prises pour l'année en cours sur la base de la situation
-
-personnelle et financière au sens des principes de la LHPS [D] et des articles 5 et 6 du RLHPS [C] .
-
-2 Elles sont révisées chaque année. En présence d'une situation financière réelle s'écartant de 20% de
-
-la dernière décision de taxation définitive disponible ou des déclarations précédentes du requérant, le
-service se fonde sur cette situation et calcule le revenu déterminant sur la base des pièces
-justificatives, conformément à l'article 6 du RLHPS.
-3 En cas de revenu déterminant variant tous les mois, seule une moyenne de ce revenu sur 6 mois sera
-
-considérée pour prendre une décision d'octroi d'avances.
-
-[C] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
-
-coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises (BLV 850.03.1)
-[D] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
-Art. 13
-
-Suspension du droit (Art. 12 LRAPA)
-
-1 Le service peut suspendre l'octroi d'avances tant que le requérant omet, refuse de fournir ou tarde à
-
-remettre les renseignements ou documents demandés.
-
-4
-3
-
-Modifié par le règlement du 06.10.2017 entré en vigueur le 01.01.2018
-Modifié par le règlement du 30.05.2012 entré en vigueur le 01.01.2013
-
-6
-
-Art. 14
-
-Fin du droit
-
-1 Le Service peut réduire ou supprimer l'avance lorsqu'il est établi que le bénéficiaire pourrait subvenir à
-
-une plus grande part de son entretien.
-
-Art. 15
-
-Remboursement (Art. 13 LRAPA)
-
-1 Le Service exige le remboursement des montants indus si le bénéficiaire tait des faits importants ou
-
-dissimule des pièces utiles.
-
-Art. 16
-
-Absence
-
-1 Lors de l'obtention d'une rente de veuve ou d'orphelin due à une déclaration d'absence selon les
-
-articles 35 et ss CCS [E] , le service cesse les avances.
-
-[E] Code civil suisse du 10 décembre 1907, RS 210
-
-Chapitre II
-Art. 17
-
-Aide au recouvrement
-
-Interpellation du débiteur (Art. 8-9 LRAPA)
-
-1 Pour faire valoir les droits du requérant dont il est le mandataire ou le cessionnaire, en vertu de
-
-l'article 8 de la loi [A] , le service recherche tout d'abord une solution à l'amiable avec le débiteur. Il peut
-demander la collaboration des services sociaux publics ou privés.
-2 A défaut d'entente, le service procède conformément à la loi sur la poursuite pour dettes et la faillite [F]
-
-, ou requiert une cession de salaire (art. 132, 177 et 291 du Code civil suisse) [E] . S'il l'estime opportun, il
-porte plainte pour violation d'obligation d'entretien (art. 217 du Code pénal suisse [G] ).
-3 Les frais de poursuites, y compris ceux de la procédure de mainlevée, sont avancés par le service; leur
-
-remboursement est acquis au service.
-
-[A] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
-[E] Code civil suisse du 10 décembre 1907, RS 210
-[F] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[G] Code pénal suisse du 21.12.1937, RS 311.0
-
-Chapitre III
-Art. 18
-
-Médiation
-
-Procédure (Art. 7 LRAPA)
-
-1 Le Bureau de recouvrement et d'avance sur pensions alimentaires rattaché au service, indique au
-
-créancier d'aliments et au débiteur, qui acceptent d'entreprendre une procédure de médiation préalable,
-les coordonnées du service de médiation reconnu.
-2 Un délai d'un mois leur est imparti pour saisir celui-ci et de deux mois pour informer le service des
-
-suites qu'ils entendent donner à la démarche entreprise et à celle du dossier ouvert par le BRAPA.
-
-7
+suites qu'ils entendent donner à la démarche entreprise. Il appartient à la personne créancière de
+renseigner le BRAPA des suites qu'elle entend donner au dossier administratif ouvert.
 
 3 En cas de poursuite de la démarche de médiation au-delà des deux séances prises en charge par le
 
-service, les procédures de recouvrement sont suspendues. En cas d'échec, la procédure d'aide au
+BRAPA, les procédures de recouvrement sont suspendues. En cas d'échec, la procédure d'aide au
 recouvrement est reprise.
 4 La procédure de médiation ne suspend pas l'octroi d'avances.
 
-Chapitre IV
+5 Un accompagnement peut être proposé pour les enfants majeurs en formation (18-25 ans) sans titre
 
-Dispositions finales
+d'entretien.
 
-Art. 19
+1
+
+Art. 3
+
+Interpellation de la personne débitrice (Art. 8 LRAPA)
+
+1 Pour faire valoir les droits de la personne créancière dont il est le mandataire ou le cessionnaire, en
+
+vertu des articles 8 et 9 de la loi[A], le BRAPA recherche tout d'abord une solution à l'amiable avec la
+personne débitrice. Il peut demander la collaboration des services sociaux publics ou privés.
+2 A défaut d'entente, le BRAPA procède conformément à l'article 11 de l'Ordonnance sur l'aide au
+
+recouvrement du 6 décembre 2019[B] (ci-après : OAiR).
+
+[A] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
+[B] Ordonnance du 06.12.2019 sur l’aide au recouvrement des créances d’entretien du droit de la
+
+famille, RS 211.214.32
+
+Art. 4
+
+Limites de revenu et d'octroi des avances (Art. 9 LRAPA)
+
+1 Se trouve dans une situation économique difficile au sens de l'article 9, alinéa 1 de la loi
+
+du 10 février 2004 sur le recouvrement et les avances sur pensions alimentaires[A] (ci-après : LRAPA), la
+personne créancière dont le revenu déterminant net annuel est inférieur ou compris dans la fourchette
+du barème figurant à l'annexe I du présent règlement.
+2 Le barème cité à l'alinéa 1er détermine par ailleurs en fonction du revenu déterminant net annuel de
+
+l'unité économique de référence (UER) :
+a.
+
+le montant des avances mensuelles totales ou partielles pouvant être accordées pour chaque enfant
+en fonction de la composition de l'UER ;
+
+b.
+
+le montant défini sous lettre a. est avancé s'il est destiné à un enfant mineur ou majeur en formation
+considéré comme étant à charge dans l'UER selon les critères LHPS[C].
+
+3 Dans tous les cas, le montant alloué ne peut excéder les montants des contributions d'entretien
+
+fixées par décision judiciaire ou convention.
+
+4 Le montant octroyé à l'UER est calculé de manière globale. Si le versement doit être effectué en mains
+
+de plusieurs personnes, le droit à l'avance est réparti au prorata du montant des contributions
+d'entretien fixées.
+
+[A] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
+[C] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+
+Art. 5
+
+Revenu déterminant (Art. 9a LRAPA)
+
+1 La franchise à déduire du revenu déterminant unifié (RDU) provenant de l'activité professionnelle de la
+
+personne créancière est de 15%. Cette franchise s'applique aussi au revenu du conjoint, du partenaire
+enregistré ou du partenaire vivant en ménage commun avec la personne créancière pour peu que cette
+dernière ait une activité professionnelle.
+2 Des déductions annuelles pour enfants mineurs et majeurs en formation à charge de la personne
+
+créancière, équivalentes à celles fixées par le Conseil d'Etat concernant les subsides de l'assurance
+maladie sont appliquées au revenu déterminant de la personne créancière.
+
+2
+
+3 Lorsque le calcul fondé sur la situation économique réelle du requérant aboutit à un revenu
+
+déterminant qui diffère de 20% ou plus du revenu déterminant au sens de l'article 6 LHPS[C], le BRAPA
+se fonde, pour des motifs d'équité, sur le revenu déterminant fondé sur la situation économique réelle
+du requérant. Pour l'établir, le BRAPA se base sur une déclaration du requérant sur sa situation
+économique réelle et les pièces produites à l'appui.
+[C] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+
+Art. 6
+
+Durée de validité des décisions d'avance (Art. 9 et 9a LRAPA)
+
+1 Les décisions concernant les avances sont prises pour l'année en cours sur la base de la situation
+
+personnelle et financière au sens des articles 7 à 10 de la loi sur l'harmonisation et la coordination de
+l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[C] (ciaprès : LHPS) et des articles 5 et 6 de son règlement d'exécution[D].
+2 Elles sont en principe révisées chaque année.
+3 Lorsque le requérant annonce des revenus ponctuels dans la déclaration sur sa situation économique
+
+réelle, le BRAPA procède à une annualisation des revenus.
+
+[C] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[D] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
+
+coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
+cantonales vaudoises (BLV 850.03.1)
+
+Art. 7
+
+Frais (Art. 10a LRAPA)
+
+1 Tous les frais nécessaires au recouvrement sont avancés par le BRAPA ; leur remboursement est
+
+acquis au service.
+
+Art. 8
+
+Collaboration de la personne créancière (Art. 12 LRAPA)
+
+1 Constituent notamment un fait nouveau au sens de l'article 12, alinéa 1 LRAPA[A] :
+
+a.
+
+toute modification du revenu et/ou de la fortune de la personne créancière ;
+
+b.
+
+le placement d'un enfant
+
+c.
+
+le début d'une activité lucrative ou l'augmentation du taux d'activité ;
+
+d.
+
+le versement d'allocations familiales ;
+
+e.
+
+les changements d'état civil ;
+
+f.
+
+la modification de l'UER au sens de l'article 10 LHPS[C] ;
+
+g.
+
+les variations relatives aux revenus et à la fortune des personnes vivant dans l'UER ;
+
+h.
+
+toute modification de la situation personnelle et financière de la personne débitrice ;
+
+3
+
+i.
+
+les droits pouvant échoir à un membre de l'UER aidé dans le cadre d'une succession ;
+
+j.
+
+toute aide économique ou financière régulière concédée à l'UER aidée ;
+
+k.
+
+la réalisation d'un bien mobilier ou immobilier ;
+
+l.
+
+l'interruption ou le changement de formation de la personne créancière ou de ses enfants à charge ;
+
+m.
+
+toute ouverture d'action ou nouvelle décision de justice concernant le lieu de résidence d'un enfant.
+[A] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
+[C] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+
+Art. 9
+
+Début du droit (Art. 12 LRAPA)
+
+1 L'avance n'est accordée que sur les pensions alimentaires dues dès le mois au cours duquel la
+
+requête est déposée.
+
+2 Si la personne créancière ne fournit pas certains documents nécessaires pour déterminer le montant
+
+d'avances auquel elle a droit, le BRAPA peut reporter le début du droit aux avances au mois au cours
+duquel elle les obtient.
+
+Art. 10
+
+Adaptation du montant des avances
+
+1 Le montant maximal de l'avance sur pension alimentaire octroyé par le BRAPA est basé sur le
+
+montant mensuel maximal de la rente d'orphelin au sens des articles 25 et suivants LAVS[E].
+
+2 Le Conseil d'Etat peut réadapter le montant de l'avance mensuelle maximale prévu par le barème de
+
+l'annexe I du présent règlement, à chaque fois que le montant mensuel de la rente d'orphelin est
+adapté, et pour autant qu'il franchisse un palier de CHF 20.00 par mois.
+[E] Loi fédérale du 20.12.1946 sur l'assurance-vieillesse et survivants, RS 831.10
+
+Art. 11
+
+Suspension des prestations
+
+1 Le BRAPA peut suspendre l'octroi d'avances tant que le requérant omet, refuse de fournir ou tarde à
+
+remettre les renseignements ou documents demandés ou lorsque le droit est incertain.
+
+Art. 12
+
+Cessation des prestations (Art. 6a, 9, 12 LRAPA)
+
+1 1 Le BRAPA met fin à l'ensemble des prestations dans les cas suivants :
+
+a.
+
+lorsque le droit à l'entretien s'éteint ;
+
+b.
+
+lorsque la personne créancière retire la demande de prestations ;
+
+c.
+
+lorsque la personne créancière change de domicile et que cela implique un changement de
+compétence en matière d'octroi des prestations.
+
+2 Il peut mettre fin à l'ensemble des prestations lorsque :
+
+a.
+
+la personne créancière viole l'obligation de collaborer ;
+
+4
+
+b.
+
+le recouvrement des contributions d'entretien s'avère impossible, mais en tous les cas une année
+après le dernier essai de recouvrement resté sans succès ;
+
+c.
+
+la personne débitrice remplit régulièrement et intégralement son obligation d'entretien depuis une
+année.
+
+d.
+
+lorsque l'insolvabilité de la personne débitrice est constatée ou lorsque toutes les démarches de
+recouvrement entreprises sont restées vaines.
+
+3 Le BRAPA peut réduire ou supprimer l'avance lorsqu'il est établi que le bénéficiaire pourrait subvenir à
+
+une plus grande part de son entretien.
+
+Art. 13
+
+Cas de rigueur (art. 9b LRAPA)
+
+1 Dans les cas dignes d'intérêt ou pour des motifs d'équité, le BRAPA peut octroyer des avances totales
+
+ou partielles sur pensions alimentaires aux personnes créancières d'aliments en
+difficulté. L'opportunité de l'octroi des prestations est examinée au cas par cas.
+
+Art. 14
+
+Restitution et remise (Art. 13 LRAPA)
+
+1 Le montant octroyé est considéré comme indu notamment lorsque :
+
+a.
+
+la personne créancière a reçu un montant de la part de la personne débitrice sans l'annoncer ;
+
+b.
+
+la décision judiciaire ou la convention sur laquelle se base les avances octroyées a été modifiée à la
+baisse de manière rétroactive ;
+
+c.
+
+la personne créancière n'a pas annoncé un changement de situation au sens de l'article 8 du présent
+règlement.
+
+2 La demande de remise doit être motivée et adressée par écrit au BRAPA dans les trente jours dès la
+
+notification de la décision de restitution. La décision de remise est prise par le BRAPA et notifiée à la
+personne ayant présenté la demande ou à son représentant légal.
+
+Art. 15
+
+Traitement des données (art. 16b LRAPA)
+
+1 Dans l'accomplissement des tâches qui lui sont attribuées par la loi[A] et le présent règlement, le
+
+BRAPA peut traiter des données suivantes :
+a.
+
+les données personnelles de la personne débitrice telles que son identité, son adresse, sa situation
+familiale et professionnelle, sa solvabilité, ses données bancaires, les informations liées à son
+incarcération, en lien avec la prestation financière délivrée ;
+
+b.
+
+les données financières de la personne débitrice ;
+
+c.
+
+les données sur la santé de la personne débitrice lorsqu'elles sont nécessaires à déterminer la
+capacité de travail ou son droit à des prestations financières ;
+
+d.
+
+la composition et situation financière du ménage commun au sens de l'article 12 du RLHPS[D] ;
+
+e.
+
+les données récoltées dans le cadre de la procédure de poursuites pour dettes et la faillite de la
+personne débitrice.
+
+5
+
+2 Le BRAPA s'assure de l'utilité de la démarche dans le cadre de l'accomplissement de ses tâches
+
+légales.
+
+3 Les données sont traitées via le système d'information (ci-après SI) du BRAPA dont les droits d'accès
+
+sont réservés au personnel du service. L'accès au SI et l'étendue de ces droits sont déterminés par le
+BRAPA selon la fonction et l'unité organisationnelle, ainsi que selon les besoins indispensables à
+l'accomplissement des tâches dévolues par la loi[A].
+4 Des copies ou impressions peuvent être effectuées mais doivent être détruites ou, si nécessaire,
+
+archivées au terme des tâches administratives ou démarches judiciaires pour lesquelles elles ont été
+effectuées.
+5 La lecture, la copie, la modification et la suppression de données contenues dans le SI par des
+
+personnes non autorisées sont rendues techniquement impossibles via la procédure d'authentification
+appliquée. Cette dernière garantit que les personnes et autorités ne reçoivent que les droits d'accès
+aux supports de stockage indispensables à l'accomplissement des tâches qui leur sont dévolues.
+6 L'accès au SI n'est possible que par une authentification d'utilisateur. Tout détournement de la finalité
+
+des données est prohibé pour l'ensemble des utilisateurs du SI.
+
+7 Conformément au calendrier de conservation du département, les documents et données sont
+
+conservés pendant au moins dix ans, à compter du jour où la dernière prestation a été fournie, dans des
+locaux et sur des serveurs sécurisés. Au-delà de cette date, les documents sont soit détruits, soit
+versés aux Archives cantonales conformément aux directives internes du département.
+[A] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
+[D] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
+
+coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
+cantonales vaudoises (BLV 850.03.1)
+
+Art. 16
+
+Abrogation
+
+1 Le règlement du 30 novembre 2005 d'application de la loi du 10 février 2004 sur le recouvrement et
+
+les avances sur pensions alimentaires est abrogé.
+
+Art. 17
+
+Entrée en vigueur
+
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
 
-entre en vigueur le 1er janvier 2006.
+entre en vigueur le 1er juillet 2024
 
-8
+Annexes
+1. Annexe I
+
+6
+
+Annexe I
+
+Annexe I au règlement d'application de la loi du 10 février 2004 sur le recouvrement et les avances
+sur pensions alimentaires (RLRAPA)
+Montants mensuels maximaux pouvant être avancés en faveur d’un enfant mineur ou majeur en
+formation et à charge, selon le revenu déterminant du ménage/UER (art. 9, 9a LRAPA et art. 4, 5
+RLRAPA)
+REVENU DETERMINANT
+De
+< ou = 29000
+29001
+29501
+30001
+30501
+31001
+31501
+32001
+32501
+33001
+33501
+34001
+34501
+35001
+35501
+36001
+36501
+37001
+37501
+38001
+38501
+39001
+39501
+40001
+40501
+41001
+41501
+42001
+42501
+43001
+43501
+44001
+44501
+45001
+45501
+46001
+46501
+47001
+47501
+48001
+48501
+49001
+49501
+50001
+50501
+51001
+51501
+52001
+52501
+> ou = 53001
+
+à
+-29500
+-30000
+-30500
+-31000
+-31500
+-32000
+-32500
+-33000
+-33500
+-34000
+-34500
+-35000
+-35500
+-36000
+-36500
+-37000
+-37500
+-38000
+-38500
+-39000
+-39500
+-40000
+-40500
+-41000
+-41500
+-42000
+-42500
+-43000
+-43500
+-44000
+-44500
+-45000
+-45500
+-46000
+-46500
+-47000
+-47500
+-48000
+-48500
+-49000
+-49500
+-50000
+-50500
+-51000
+-51500
+-52000
+-52500
+-53000
+
+Avance
+1er enfant
+
+Avance
+2ème enfant
+
+Avance
+3ème enfant
+
+980
+960
+940
+920
+900
+880
+860
+840
+820
+800
+780
+760
+740
+720
+700
+680
+660
+640
+620
+600
+580
+560
+540
+520
+500
+480
+460
+440
+420
+400
+380
+360
+340
+320
+300
+280
+260
+240
+220
+200
+180
+160
+140
+120
+100
+80
+60
+40
+20
+0
+
+735
+720
+705
+690
+675
+660
+645
+630
+615
+600
+585
+570
+555
+540
+525
+510
+495
+480
+465
+450
+435
+420
+405
+390
+375
+360
+345
+330
+315
+300
+285
+270
+255
+240
+225
+210
+195
+180
+165
+150
+135
+120
+105
+90
+75
+60
+45
+30
+15
+0
+
+490
+480
+470
+460
+450
+440
+430
+420
+410
+400
+390
+380
+370
+360
+350
+340
+330
+320
+310
+300
+290
+280
+270
+260
+250
+240
+230
+220
+210
+200
+190
+180
+170
+160
+150
+140
+130
+120
+110
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+
+Avance
+4ème enfant
+et +
+245
+240
+235
+230
+225
+220
+215
+210
+205
+200
+195
+190
+185
+180
+175
+170
+165
+160
+155
+150
+145
+140
+135
+130
+125
+120
+115
+110
+105
+100
+95
+90
+85
+80
+75
+70
+65
+60
+55
+50
+45
+40
+35
+30
+25
+20
+15
+10
+5
+0
