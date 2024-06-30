@@ -3,464 +3,348 @@ jurisdiction: "BE"
 number: "559.13-1"
 title: "Vereinbarung über die interkantonalen Polizeieinsätze"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/134146/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/253685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23988"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-559.13-1
-
 Convention sur les engagements de police intercantonaux (IKAPOL)
-du 14.03.2006 (état au 01.08.2006)
+
+du 14.03.2006 (état au 01.07.2024)
 
 Les gouvernements des cantons concluent
+
 l’arrangement administratif ci-dessous
-en vertu de l’article 57 de la Constitution fédérale 1)
 
-1 Dispositions générales, principes
-Art. 1
-Objet
-1
-Cette convention règle les compétences, l’organisation et les indemnisations
-lors d’engagements IKAPOL.
-Art. 2
-But
-1
-Cette convention a pour but de disposer de processus rationnels et concis,
-d’éviter les doublons et d’indemniser uniformément, convenablement et dans
-un esprit de solidarité les engagements IKAPOL tout comme de créer une
-structure simple et uniforme pour les rapports d’engagement, le budget et les
-comptes.
-Art. 3
-Définition
-1
-Est considéré comme un engagement IKAPOL au sens de la convention, le
-fait qu’un canton ne peut assumer un événement ou une manifestation avec
-ses propres forces de police malgré le soutien des cantons limitrophes, de ses
-partenaires concordataires ou des moyens provenant d’autres corps de police
-sur la base d’accords bilatéraux et qu’il doive alors requérir l’appui de forces de
-police supplémentaires.
-Art. 4
-Principes
-1
-Les principes ci-dessous règlent l’organisation,
-indemnisations des engagements IKAPOL:
-a
-b
+en vertu de l’article 57 de la Constitution fédérale[^1]: \*
 
-1)
+# 1 Dispositions générales, principes
 
-l’exécution
+###### Art. 1 Objet
 
-et
+<sup>1</sup> La présente convention règle les compétences, l’organisation et les indemnisations lors d’engagements IKAPOL. \*
 
-les
+###### Art. 2 But
 
-la souveraineté des cantons est respectée dans l’organisation
-opérationnelle et dans les processus de décision;
-les engagements IKAPOL se déroulent suivant un procédé et des bases
-juridiques uniformes, mais différenciés en fonction de l’urgence de la
-situation;
+<sup>1</sup> La présente convention a pour but d’instituer des processus rationnels et concis, de prévenir les doublons et d’indemniser les corps de police uniformément, convenablement et dans un esprit de solidarité pour les engagements IKAPOL, tout comme de créer une structure simple et uniforme pour les rapports d’engagement, le budget et les facturations. \*
 
-RS 101
-* Tableaux des modifications à la fin du document
-06-65
+###### Art. 3 Définition
 
-559.13-1
-c
+<sup>1</sup> Est considéré comme un engagement IKAPOL au sens de la présente convention le fait qu’un canton ne peut assumer un événement ou une manifestation avec ses propres forces de police malgré le soutien des cantons limitrophes, de ses partenaires concordataires ou des moyens provenant d’autres corps de police sur la base d’accords bilatéraux, et qu’il a, dès lors, besoin de l’appui de forces de police supplémentaires. \*
 
-d
+###### Art. 4 Principes
 
-e
-f
-g
-h
+<sup>1</sup> Les principes ci-dessous règlent l’organisation, l’exécution et les indemnisations lors des engagements IKAPOL: \*
 
-i
-j
+- a \* la souveraineté des cantons est respectée dans l’organisation opérationnelle et dans les processus décisionnels;
+- b \* les engagements IKAPOL se déroulent selon des procédures et des bases juridiques uniformes, mais différenciées en fonction de l’urgence de la situation;
+- c \* pour tout engagement IKAPOL, le groupe de travail Coopération policière intercantonale (GT CPI) désigne l’organe compétent pour fixer l’attribution et le lieu d’engagement des forces et des moyens d’intervention mis à disposition pour l’événement (Police, Armée, Office fédéral de la douane et de la sécurité des frontières / OFDF), pour autant que ces moyens ne soient pas subordonnés à la commandante ou au commandant du canton d’engagement;
+- d \* le groupe de travail Opérations de la Conférence des commandantes et commandants des polices cantonales de Suisse (GT OP) répartit proportionnellement les moyens policiers requis entre les concordats et les cantons de Zurich (Ville de Zurich incluse) et du Tessin. Les concordats décident eux-mêmes de la répartition interne des forces nécessaires, parmi les membres du concordat;
+- e les engagements IKAPOL doivent être limités dans le temps;
+- f \* pour les aspects relevant du droit du personnel et des assurances, les forces engagées restent assujetties au droit de leur corps d’origine;
+- g \* le canton d’engagement veille à ce que la durée d’engagement soit à peu près la même pour toutes les forces de police;
+- h \* avant de déposer une demande d’engagement IKAPOL pour des événements pouvant être planifiés, le canton d’engagement doit régler de manière contraignante avec le mandant ou l’organisateur/trice le dédommagement financier, en fixant un plafond des coûts ou un forfait, ou en convenant de l’indemnisation à hauteur des dépenses effectives;
+- i \* lors d’engagements IKAPOL pour des manifestations privées, les tarifs du canton d’origine s’appliquent, sauf si la Confédération déclare la manifestation comme étant un événement extraordinaire;
+- j \* pour les engagements au profit de la Confédération qui peuvent être maîtrisés avec les forces de police du concordat, le canton d’engagement facture les engagements à la Confédération en se basant sur les tarifs du concordat. Si une convention a été conclue entre la Confédération et un canton ou une ville, le tarif prévu dans ladite convention peut être utilisé pour la facturation;
+- k \* le canton d’engagement ne facture pas les frais découlant de l’engagement de ses propres forces de police. Demeure réservée l’indemnisation octroyée par la Confédération dans le cadre d’événements extraordinaires selon les art. 48 - 50 de l’ordonnance sur la protection des personnes et des bâtiments relevant de la compétence fédérale (OPF)[^2].
 
-k
+# 2 Organisation, compétences, déroulement
 
-2
+###### Art. 5 Organes
 
-pour chaque engagement IKAPOL, le groupe de travail Coopération
-policière intercantonale (GT CPI) détermine l’organe compétent pour
-l’affectation et le lieu d’engagement des forces mises à disposition pour
-l’événement et non subordonnées au commandant du canton
-d’engagement (police, armée, corps des gardesfrontière);
-le groupe de travail opérations de la Conférence des commandants des
-polices cantonales de Suisse (GT OP) répartit proportionnellement les
-moyens policiers entre les concordats et les cantons de Zurich (y compris
-la ville de Zurich) et du Tessin. Les concordats décident eux-mêmes de la
-répartition interne des forces nécessaires au sein des membres du
-concordat;
-les engagements IKAPOL doivent être limités dans le temps;
-les forces engagées sont soumises au droit du canton d’envoi pour les
-domaines relevant du droit du personnel et des assurances;
-le canton d’engagement veille à ce que le temps d’engagement soit à peu
-près le même pour toutes les forces de police;
-avant de faire une demande d’engagement IKAPOL, le canton requérant
-doit, pour les événements pouvant être planifiés, régler le
-dédommagement financier avec le commanditaire, resp. l’organisateur, en
-fixant un plafond de dépenses, un forfait ou le cas échéant une somme en
-fonction des dépenses effectives, ceci de manière contraignante;
-lors d’engagements IKAPOL pour des manifestations privées, sont
-applicables, les tarifs du canton d’envoi, sauf si la Confédération déclare
-cette manifestation comme un événement extraordinaire;
-pour les engagements au profit de la Confédération qui peuvent être
-maîtrisés avec les forces de police du concordat, le canton requérant
-facture ses engagements à la Confédération en se basant sur les tarifs du
-concordat;
-le canton requérant ne facture pas les frais découlant de l’engagement de
-ses propres forces de police. Demeure réservée l’indemnisation forfaitaire
-octroyée par la Confédération dans le cadre d’événements extraordinaires
-selon l’art. 4 de l’Ordonnance LMSI sur les prestations financières.
+<sup>1</sup> L’organisation et l’exécution des engagements IKAPOL relèvent de la compétence des organes suivants:
 
-3
+- a \* Groupe de travail Coopération policière intercantonale en cas d'événements particuliers, de la Conférence des directrices et directeurs des Départements cantonaux de justice et police (CCDJP; GT CPI)
+- b Groupe de travail Opérations de la CCPCS (GT OP)
+- c \* Etat-major de conduite Police (EMCP)
 
-559.13-1
+###### Art. 6 GT
 
-2 Organisation, compétences, déroulement
-Art. 5
-Organes
-1
-L’organisation et l’exécution des engagements IKAPOL relèvent de la
-compétence des organes suivants:
-a
-b
-c
+<sup>1</sup> Lorsqu’il s’agit de maîtriser des événements majeurs, le GT CPI coordonne les activités politiques intercantonales nécessaires, en tenant compte des compétences données. Ses tâches sont en particulier les suivantes: \*
 
-Groupe de travail Coopération policière intercantonale lors d’événements
-extraordinaires (GT CPI)
-Groupe de travail Opérations de la CCPCS (GT OP)
-Etat-major de coordination intercantonal (EMCI)
+- a \* faire l’appréciation des aspects politiques de la situation en se basant sur l’appréciation du GT OP
+- b \* prendre des décisions sur les propositions du GT OP
+- c \* arrêter le calendrier organisationnel
+- d \* édicter des directives pour la politique d’information
+- e \* clarifier des questions de financement de l’engagement
+- f initier l’évaluation de l’engagement
+- g \* décider, en se basant sur les propositions du GT OP, si les conditions d’un engagement IKAPOL sont réunies et s’il s’agit d’une manifestation privée ou d’une manifestation d’intérêt public; déclencher l’engagement IKAPOL
+- h requérir auprès de la Confédération les appuis nécessaires en matériel et/ou en personnel sur la base de sa propre analyse de la situation
+- i inviter les cantons à apporter leur soutien
+- j prendre connaissance du rapport d’engagement qui doit lui parvenir au plus tard six mois après la fin d’un engagement.
 
-Art. 6
-GT CPI
-1
-Lorsqu’il s’agit de maîtriser des événements particuliers, le GT CPI coordonne
-les phases politiques intercantonales nécessaires en tenant compte des
-compétences données. Ses tâches sont en particulier les suivantes:
-a
+<sup>2</sup> Le GT CPI, présidé par la présidente ou le président de la CCDJP, se compose des personnes suivantes: \*
 
-apprécier sous l’aspect politique la situation en se basant sur
-l’appréciation du GT OP
-b
-décider sur les propositions du GT OP
-c
-déterminer le plan horaire
-d
-fixer des directives pour la politique d’information
-e
-régler la question du financement de l’engagement
-f
-initier l’évaluation de l’engagement
-g
-décider, en se basant sur les propositions du GT OP, si les conditions
-pour un engagement IKAPOL sont réalisées et s’il s’agit d’une
-manifestation privée ou d’une manifestation se déroulant dans l’intérêt
-public; déclencher l’engagement IKAPOL
-h
-requérir auprès de la Confédération les appuis nécessaires en matériel
-et/ou en personnel sur la base de sa propre analyse de la situation
-i
-inviter les cantons à apporter leur soutien
-j
-prendre connaissance du rapport d’engagement qui doit lui parvenir au
-plus tard six mois après la fin d’un engagement.
-2
-Présidé par le président de la Conférence des directrices et des directeurs
-des départements cantonaux de justice et police (CCDJP), le GT CPI est
-composé des instances suivantes:
-a
-b
-c
-d
+- a \* les présidentes ou présidents des quatre concordats suisses de police
+- b \* deux personnes représentant la Confédération
+- c \* un/des membre/s du gouvernement du/des canton/s sur le territoire duquel/desquels se déroule l’événement
+- d \* des commandantes et commandants des corps de police cantonaux sur le territoire desquels se déroule l’événement
+- e \* des représentantes ou représentants compétents des gouvernements des cantons de Zurich et du Tessin ainsi que de la Ville de Zurich
+- f \* la présidente ou le président de la CCPCS.
 
-les présidents des quatre concordats suisses de police
-un ou deux représentants de la Confédération
-un membre du gouvernement de chaque canton concerné par
-l’événement
-le commandant de police des corps cantonaux de police concernés
+Les services d’autres représentant/es et expert/es peuvent être requis selon la situation.
 
-559.13-1
+###### Art. 7 GT
 
-4
+<sup>1</sup> Dans le cadre de la maîtrise d’événements majeurs, le GT OP a une mission de conseil, de proposition, de coordination et d'appui. Il ne donne pas de directives et n’a aucune compétence opérationnelle (à l’exception des directives opérationnelles-tactiques destinées à l’EMCP; voir la lettre j ci-après). Il assume notamment les tâches suivantes en relation avec l’événement: \*
 
-e
+- a \* faire l’appréciation de la situation sur le plan opérationnel
+- b définir les moyens nécessaires en personnel et en matériel
+- c coordonner la mise à disposition de ces moyens
+- d \* élaborer les bases nécessaires aux décisions à soumettre au niveau politique
+- e \* examiner les demandes provenant des concordats et des cantons de Zurich et du Tessin pour des engagements IKAPOL
+- f préparer les bases décisionnelles
+- g \* renvoyer éventuellement des demandes devant être complétées
+- h proposer au GT GPI les forces de police nécessaires et lui soumettre la procédure à suivre
+- i \* soutenir le corps d’engagement dans l’établissement du plan d’opérations
+- j \* fixer la composition et la conduite de l’EMCP
+- k \* assurer en permanence l’échange d’informations avec le ou les cantons d’engagement
+- l \* orienter sur ses activités les membres de la CCPCS et, en cas de besoin, la présidente ou le président de la CCDJP.
 
-un représentant des gouvernements des cantons de Zurich et du Tessin et
-de la Ville de Zurich
-f
-le président de la CCPCS.
-L’état-major peut être complété en fonction de la situation par d’autres
-représentants et experts.
-Art. 7
-GT OP
-1
-Le GT OP a, dans le cadre de la maîtrise de grands événements, une mission
-de conseil, de proposition, de coordination et d'appui. Il ne donne pas de
-directives et n’a aucune compétence opérationnelle. Il assume les tâches
-suivantes en relation avec l’événement:
-a
-b
-c
-d
-e
+<sup>2</sup> Le GT OP, présidé par la présidente ou le président de la CCPCS, se compose des personnes suivantes: \*
 
-évaluer la situation sur le plan opérationnel
-définir les moyens nécessaires en personnel et en matériel
-coordonner la mise à disposition de ces moyens
-élaborer les bases nécessaires aux décisions politiques à prendre
-examiner les demandes de concordats, des cantons de Zurich et du
-Tessin pour des engagements IKAPOL
-f
-préparer les bases décisionnelles
-g
-renvoyer éventuellement des demandes devant être complétées
-h
-proposer au GT GPI les forces de police nécessaires et lui soumettre la
-procédure à suivre
-i
-soutenir le corps dirigeant l’engagement dans l’établissement du plan de
-l’opération
-j
-définir la composition et la direction de l’état-major de coordination
-intercantonal
-k
-assurer en permanence l’échange d’informations avec le canton ou les
-cantons d’engagement
-l
-orienter sur ses activités les membres de la CCPCS et, en cas de besoin,
-le président CCDJP.
-2
-Présidé par le président de la CCPCS, le GT OP est composé des instances
-suivantes:
-a
-b
-c
+- a \* les présidentes ou présidents des quatre concordats de police
+- b \* la directrice ou le directeur de l’Office fédéral de la police (fedpol)
+- c \* la directrice ou le directeur du Service de renseignement de la Confédération (SRC)
+- d \* la commandante ou le commandant de la Police du canton d’engagement
+- e \* la commandante ou le commandant des corps de police du canton de Zurich et du Tessin ainsi que de la Ville de Zurich
 
-le président respectif de chacun des quatre concordats
-un représentant de l’Office fédéral de police (fedpol)
-le commandant du corps de police concerné, resp. les commandants des
-corps de police concernés
+Selon la situation, le GT OP peut être renforcé par des représentantes ou représentants d’autres organisations comme l’OFDF, le Département fédéral de la défense, de la protection de la population et des sports (DDPS), etc. ainsi que par des commandantes ou commandants d’autres corps de police cantonaux ou municipaux.
 
-5
+###### Art. 8 EMCP \*
 
-559.13-1
+<sup>1</sup> L’EMCP est un organe permanent subordonné au GT OP. En cas de besoin, le GT OP peut aussi subordonner l’EMCP à un canton qui dirige un engagement. L’EMCP gère notamment la Situation nationale Police sur mandat du GT OP, coordonne les engagements IKAPOL et peut engager les moyens qui ne sont pas intégrés dans le dispositif IKAPOL. \*
 
-d
+<sup>2</sup> Comme organe permanent du GT OP, l’EMCP se constitue lui-même conformément à ses propres directives. \*
 
-les commandants de police des cantons de Zurich et du Tessin ainsi que
-de la Ville de Zurich.
-Selon la situation, le GT OP peut être renforcé par des représentants d’autres
-organisations comme le Corps des gardes-frontière, le DDPS, etc. ainsi que
-par des commandants d’autres corps de police des villes.
-Art. 8
-EMCI
-1
-L’état-major de coordination intercantonal décide de l’engagement des forces
-de la Confédération, des cantons et des villes qui ne font pas partie du canton
-requérant ou qui peuvent être libérées par celui-ci. L’état-major de coordination
-intercantonal doit être en principe subordonné au commandant du canton qui
-dirige l’engagement. Si plusieurs cantons sont concernés par cet engagement,
-sa subordination sera décidée de cas en cas par le GT GPI sur proposition du
-GT OP. Le GT GPI subordonne l’EMCI soit à l’un des cantons d’engagement
-soit au GT OP. Dans ce dernier cas, le GT OP doit être effectivement
-disponible pour pouvoir prendre les décisions qui s’imposent.
-2
+<sup>3</sup> La cheffe ou le chef de l’EMCP est désigné par le comité de la CCPCS. \*
 
-La CCPCS édicte un modèle de règlement des tâches incombant à l'EMCI.
+<sup>4</sup> … \*
 
-3
+###### Art. 9 Déroulement
 
-Font partie normalement de l’EMCI:
+<sup>1</sup> Dès qu’un événement important planifiable ou non est connu, le canton principalement concerné oriente la présidente ou le président de la CCPCS, qui convoque et préside une séance du GT OP. Les concordats fixent eux-mêmes qui adresse quand la demande d’engagement IKAPOL à la présidente ou au président du concordat. \*
 
-a
-b
-c
-d
+<sup>2</sup> Le concordat examine la demande et évalue l’engagement requis de forces. S’il juge que les forces sont insuffisantes au sein du concordat et malgré un soutien convenu bilatéralement avec d’autres corps, il adresse une demande au GT OP. \*
 
-le chef d’état-major
-un ou deux aides de commandement
-un représentant de chaque concordat de police
-un représentant du corps de police du canton de Zurich, respectivement
-du Tessin, ainsi que de la Ville de Zurich
-e
-un représentant de la Confédération.
-Si nécessaire, l’état-major pourra être renforcé par des représentants d’autres
-organisations, p. ex. de l’armée, du corps des gardes-frontière, des CFF, etc.
-4
+<sup>3</sup> La présidente ou le président de la CCPCS octroie les missions visant à l’obtention de la vue d’ensemble sur la situation et fixe le moment de la séance du GT OP. La présidente ou le président de la CCPCS informe la secrétaire générale ou le secrétaire général de la CCDJP sur l’engagement IKAPOL à venir. La présidente ou le président de la CCPCS dirige la séance du GT OP et informe la secrétaire générale ou le secrétaire général de la CCDJP sur la décision prise. \*
 
-Le chef de l’état-major de coordination intercantonal est désigné par le GT OP
-sur proposition de la direction de l’engagement. Les autres membres de l’étatmajor sont désignés par leur corps, respectivement leur organisation.
-Art. 9
-Déroulement des opérations
-1
-Dès qu’un événement important planifiable ou non est connu, le canton le
-premier concerné oriente le président de la CCPCS qui convoque et préside
-alors une séance du GT OP. Les cantons décident eux-mêmes qui et quand
-peut, au sein du canton, adresser une demande d’engagement IKAPOL au
-concordat.
+<sup>4</sup> En cas d’événements majeurs imprévisibles touchant plusieurs cantons, comme une catastrophe de grande envergure, le GT GPI et le GT OP mettent conjointement sur pied un état-major de crise policier qui se réunit immédiatement pour faire l’appréciation de la situation et prendre des décisions. Cet état-major de crise policier est l’interlocuteur compétent de l’organisation cantonale ou nationale en cas de catastrophe. \*
 
-559.13-1
+# 3 Finances
 
-6
+###### Art. 10 Indemnisation \*
 
-2
+<sup>1</sup> Pour les engagements IKAPOL, les forces de police des cantons mises à disposition sont indemnisées à concurrence de 750.- francs par jour (24 heures) et par personne, à compter du départ du corps d’origine et jusqu’au retour dans le corps d’origine. Le genre de service – engagement, intervention, repos – ne joue aucun rôle. C’est le jour entamé qui compte. \*
 
-Le concordat examine la demande et évalue l’engagement des forces
-requises. S’il juge que les forces du concordat, malgré un soutien bilatéral
-d’autres corps, sont insuffisantes, il fait une demande au GT OP.
-3
+<sup>2</sup> L’indemnisation pour les forces d’intervention qui sont mises de piquet dans leur propre corps en vue d’un engagement IKAPOL au profit d’un canton et qui disposent d'un délai de 24 heures pour se rendre sur les lieux de l’engagement est de 200.- francs par personne par jour entamé. Les préparatifs, y compris la formation spécifique à l’engagement, ne sont pas facturés. \*
 
-En cas d’événements importants imprévisibles, comme une catastrophe de
-grande envergure, qui touchent plusieurs cantons, le GT GPI et le GT OP
-mettent communément sur pied un état-major de crise policier qui se réunit
-pour évaluer immédiatement la gravité de la situation et prendre des décisions.
-Cet état-major de crise policier est l’interlocuteur compétent de l’organisation
-cantonale ou nationale en cas de catastrophe.
+<sup>3</sup> Les prestations d’aide des concordats entre eux et le soutien bilatéral pour des événements qui ont un lien direct ou indirect avec l’événement couvert par IKAPOL sont à la charge des concordats, resp. des cantons.
 
-3 Finances
-Art. 10
-Indemnisation pour les engagements IKAPOL
-1
-Pour les engagements IKAPOL, les forces de police des cantons sont mises
-à disposition et sont indemnisées à concurrence de 600.– francs par jour (24
-heures) et par personne, à compter du départ du corps d’origine et jusqu’au
-retour dans le corps d’origine. Le genre de service – engagement, intervention,
-repos – ne joue aucun rôle. C’est le jour entamé qui compte.
-2
+###### Art. 11 Manifestations
 
-Les forces d’intervention mises de piquet dans leur propre canton au profit
-d’un engagement IKAPOL pour un canton requérant et qui disposent d’un délai
-de 24 heures pour se rendre sur les lieux de l’engagement sont indemnisées
-par jour entamé à concurrence de 200 francs par personne. Les préparatifs, y
-compris la formation spécifique à l’engagement, ne sont pas indemnisés.
-3
+<sup>1</sup> Les engagements IKAPOL lors de manifestations privées sont facturés selon le tarif appliqué par le canton qui envoie ses forces d’intervention.
 
-Les prestations d’aide des concordats entre eux et le soutien bilatéral pour
-des événements qui ont un lien direct ou indirect avec l’événement couvert par
-IKAPOL sont à la charge des concordats, resp. des cantons.
-Art. 11
-Manifestations privées
-1
-Les engagements IKAPOL lors de manifestations privées sont facturés selon
-le tarif appliqué par le canton qui envoie ses forces d’intervention.
-2
+<sup>2</sup> Les tarifs IKAPOL s’appliquent pour les manifestations déclarées événements extraordinaires par la Confédération en vertu de l’art. 52 al. 2 OPF. \*
 
-Pour les manifestations déclarées par la Confédération comme événements
-extraordinaires sur la base de l’art. 4 de l’ordonnance LMSI sur les prestations
-financières, les tarifs IKAPOL s’appliquent.
-Art. 12
-Principe territorial
-1
-Pour les engagements IKAPOL, c’est le canton sur lequel les forces IKAPOL
-sont intervenues ou pour lequel elles sont retenues en réserve, qui prend en
-charge les frais.
+###### Art. 12 Principe \*
 
-7
+<sup>1</sup> Pour les engagements IKAPOL, c’est le canton dans lequel les forces IKAPOL interviennent ou pour lequel elles sont tenues en réserve qui prend en charge les coûts. \*
 
-559.13-1
+<sup>2</sup> Si un engagement IKAPOL commence dans un canton et se termine dans un autre, c’est le canton dans lequel l’engagement a commencé qui prend en charge les coûts. \*
 
-2
+###### Art. 13 Autres
 
-Si un engagement IKAPOL commence dans un canton et se termine dans un
-autre, c’est le canton dans lequel l’engagement a commencé qui prend les
-coûts à sa charge.
-Art. 13
-Autres dépenses, frais
-1
-Les coûts de transports et de véhicules seront facturés selon le tarif du
-canton à soutenir; ce canton prend également à sa charge les frais
-d’hébergement et de nourriture. Les frais de matériel peuvent être facturés.
+<sup>1</sup> Les coûts de transports et de véhicules sont facturés selon le tarif du canton d’engagement; ce canton prend également à sa charge les frais d’hébergement et de subsistance. Les frais de matériel peuvent être facturés. \*
 
-4 Dispositions finales
-Art. 14
-Entrée en vigueur
-1
-Cette convention entre en vigueur dès que tous les cantons y ont adhéré.
-L’adhésion doit être communiquée à la CCDJP. La CCDJP informe la
-Confédération de l’entrée en vigueur de cette convention.
-Art. 15
-Modifications
-1
-Si un canton le demande, la CCDJP engage une révision totale ou partielle de
-cette convention.
-2
+# 4 Dispositions finales
 
-La modification entre en vigueur dès que tous les cantons ont donné leur
-accord.
-Art. 16
-Durée de validité, résiliation
-1
-La convention est de durée illimitée.
-2
+###### Art. 14 Entrée
 
-Elle peut être résiliée avec un délai de deux ans pour la fin d’une année par
-courrier à la CCDJP, mais au plus tôt à la fin de la 10e année depuis l’entrée
-en vigueur.
-3
+<sup>1</sup> La présente convention entre en vigueur dès que tous les cantons y ont adhéré.
 
-Avec la résiliation d’un canton, la convention devient caduque.
+L’adhésion doit être communiquée à la CCDJP. La CCDJP informe la Confédération de l’entrée en vigueur de la présente convention. \*
 
-Art. 17
-Abrogation de l’arrangement administratif en vigueur
-1
-A l’entrée en vigueur de cette convention, l’arrangement administratif du 5
-avril 1979 sur les coûts des engagements de police intercantonaux est abrogé
-selon l’art. 16 de la Constitution fédérale.
+###### Art. 15 Modifications
+
+<sup>1</sup> Si un canton en fait la demande, la CCDJP engage immédiatement une révision totale ou partielle de la présente convention. \*
+
+<sup>2</sup> La modification entre en vigueur dès que tous les cantons y ont donné leur accord. \*
+
+###### Art. 16 Durée
+
+<sup>1</sup> La convention est conclue pour une durée illimitée. \*
+
+<sup>2</sup> Elle peut être résiliée par communication à la CCDJP, en respectant un délai de résiliation de deux ans, avec effet à la fin d’une année mais au plus tôt à la fin de la 10<sup>e</sup> année à partir de l’entrée en vigueur. \*
+
+<sup>3</sup> Avec la résiliation d’un canton, la convention devient caduque.
+
+###### Art. 17 Abrogation
+
+<sup>1</sup> A l’entrée en vigueur de la présente convention, l’arrangement administratif du 5 avril 1979 sur les coûts des engagements de police intercantonaux selon l’art. 16 de la Constitution fédérale est abrogé. \*
 
 Berne, le 14 mars 2006
 
-559.13-1
-
-8
-
 Tableau des modifications par date de décision
-Décision
-14.03.2006
 
-Entrée en
-vigueur
-01.08.2006
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-06-65
-
-9
-
-559.13-1
+| Décision |  | Entrée en vigueur |  | Elément |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 14.03.2006 |  | 01.08.2006 |  | Texte législatif |  | première version |  | 06-65 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Préambule |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 1 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 2 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 3 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, a |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, b |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, c |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, d |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, f |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, g |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, h |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, i |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, j |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 4 al. 1, k |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 5 al. 1, a |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 5 al. 1, c |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 1, a |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 1, b |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 1, c |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 1, d |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 1, e |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 1, g |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 2, a |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 2, b |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 2, c |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 2, d |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 2, e |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 6 al. 2, f |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1, a |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1, d |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1, e |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1, g |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1, i |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1, j |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1, k |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 1, l |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 2, a |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 2, b |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 2, c |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 2, d |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 7 al. 2, e |  | introduit |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 |  | titre modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 3 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 3, a |  | abrogé |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 3, b |  | abrogé |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 3, c |  | abrogé |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 3, d |  | abrogé |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 3, e |  | abrogé |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 8 al. 4 |  | abrogé |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 9 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 9 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 9 al. 3 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 9 al. 4 |  | introduit |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 10 |  | titre modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 10 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 10 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 11 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 12 |  | titre modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 12 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 12 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 13 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 14 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 15 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 15 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 16 al. 1 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 16 al. 2 |  | modifié |  | 24-031 |  |
+| 29.05.2024 |  | 01.07.2024 |  | Art. 17 al. 1 |  | modifié |  | 24-031 |  |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément |  | Décision |  | Entrée en vigueur |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Texte législatif |  | 14.03.2006 |  | 01.08.2006 |  | première version |  | 06-65 |  |
+| Préambule |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 1 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 2 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 3 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, a |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, b |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, c |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, d |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, f |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, g |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, h |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, i |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, j |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 4 al. 1, k |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 5 al. 1, a |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 5 al. 1, c |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 1, a |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 1, b |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 1, c |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 1, d |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 1, e |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 1, g |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 2, a |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 2, b |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 2, c |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 2, d |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 2, e |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 6 al. 2, f |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1, a |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1, d |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1, e |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1, g |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1, i |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1, j |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1, k |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 1, l |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 2, a |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 2, b |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 2, c |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 2, d |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 7 al. 2, e |  | 29.05.2024 |  | 01.07.2024 |  | introduit |  | 24-031 |  |
+| Art. 8 |  | 29.05.2024 |  | 01.07.2024 |  | titre modifié |  | 24-031 |  |
+| Art. 8 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 8 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 8 al. 3 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 8 al. 3, a |  | 29.05.2024 |  | 01.07.2024 |  | abrogé |  | 24-031 |  |
+| Art. 8 al. 3, b |  | 29.05.2024 |  | 01.07.2024 |  | abrogé |  | 24-031 |  |
+| Art. 8 al. 3, c |  | 29.05.2024 |  | 01.07.2024 |  | abrogé |  | 24-031 |  |
+| Art. 8 al. 3, d |  | 29.05.2024 |  | 01.07.2024 |  | abrogé |  | 24-031 |  |
+| Art. 8 al. 3, e |  | 29.05.2024 |  | 01.07.2024 |  | abrogé |  | 24-031 |  |
+| Art. 8 al. 4 |  | 29.05.2024 |  | 01.07.2024 |  | abrogé |  | 24-031 |  |
+| Art. 9 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 9 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 9 al. 3 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 9 al. 4 |  | 29.05.2024 |  | 01.07.2024 |  | introduit |  | 24-031 |  |
+| Art. 10 |  | 29.05.2024 |  | 01.07.2024 |  | titre modifié |  | 24-031 |  |
+| Art. 10 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 10 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 11 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 12 |  | 29.05.2024 |  | 01.07.2024 |  | titre modifié |  | 24-031 |  |
+| Art. 12 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 12 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 13 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 14 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 15 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 15 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 16 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 16 al. 2 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
+| Art. 17 al. 1 |  | 29.05.2024 |  | 01.07.2024 |  | modifié |  | 24-031 |  |
 
-Texte législatif
-
-14.03.2006
-
-Entrée en
-vigueur
-01.08.2006
-
-Modification
-
-Référence ROB
-
-première version
-
-06-65
+[^1]: RS 101
+[^2]: RS 120.72
