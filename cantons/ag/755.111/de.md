@@ -1,209 +1,69 @@
 ---
 jurisdiction: "AG"
 number: "755.111"
-title: "Verordnung über die Steuern, Abgaben und Gebühren im Strassenverkehr"
+title: "Verordnung über die Steuern und Abgaben im Strassenverkehr"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.111/versions/2999/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.111/versions/3799/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/119"
 format: "lexwork"
 ---
 
 755.111
 
-Verordnung<br>über die Steuern, Abgaben und Gebühren im Strassenverkehr
+Verordnung<br>über die Steuern und Abgaben im Strassenverkehr \*
 
-Vom 05.11.1984 (Stand 01.07.2021)
+Vom 05.11.1984 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 8 Abs. 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^1], §§ 15 und 17 des Dekretes über die Steuern und Gebühren im Strassenverkehr vom 18. Oktober 1977[^2] und § 2 Abs. 1 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3],
+gestützt auf § 8 Abs. 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^1] sowie die §§ 15 und 17 des Dekretes über die Steuern im Strassenverkehr vom 18. Oktober 1977[^2], \*
 
 beschliesst:
 
-# 1. Prüfungsgebühren
+# 1. … \*
 
-###### § 1 \* Grundsatz
-
-<sup>1</sup> Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgesetzt. Der Stundenansatz beträgt für
-
-- a) Führerprüfungen
-- b) \* …
-- c) Technische Expertisen
-- d) \* Fahreignungstests
-
-<sup>2</sup> Für Fahrzeugprüfungen gelten folgende Gebühren: \*
-
-- a) leichte Fahrzeuge (bis 3,5 t Gesamtgewicht) pro Prüfeinheit
-- b) schwere Fahrzeuge (über 3,5 t Gesamtgewicht) pro Prüfeinheit
-- c) landwirtschaftliche Fahrzeuge und Arbeitsfahrzeuge pro Prüfeinheit
+###### § 1 \* …
 
 ###### § 1a \* Funktions-, Berufs- und Personenbezeichnungen
 
 <sup>1</sup> Funktions-, Berufs- und Personenbezeichnungen in dieser Verordnung beziehen sich auf beide Geschlechter.
 
-###### § 2 Führer- und Fahrzeugprüfungen
+###### § 2 \* …
 
-<sup>1</sup> Das Strassenverkehrsamt setzt die Dauer der Führerprüfungen und der Prüfeinheiten pro Fahrzeugart fest. \*
+###### § 3 \* …
 
-<sup>2</sup> Die Gebühr für die Kontrolle des Prüfberichts 13.20 A aus Selbstabnahme durch Garagen beträgt Fr. 18.–. \*
+###### § 4 \* …
 
-###### § 3 \* Theorieprüfungen
+###### § 5 \* …
 
-<sup>1</sup> Für Theorieprüfungen sind folgende Gebühren zu entrichten:
+###### § 6 \* …
 
-- a) Gruppenprüfung: Basistheorie, Zusatztheorie
-- b) Einzelprüfung: nach Stundenansatz von
+# 2. … \*
 
-###### § 4 \* Auswärtige Prüfungen, Einsatz von Begleitfahrzeugen
+###### § 7 \* …
 
-<sup>1</sup> Bei auswärtigen Prüfungen werden die Dienstkilometer und Zuschläge auf Prüfungsgebühren wie folgt berechnet:
+###### § 8 \* …
 
-- a) Kilometerentschädigung
-- b) Zuschläge
+# 3. … \*
 
-<sup>2</sup> Beim Einsatz eines Begleitfahrzeuges für die Abnahme einer praktischen Motorrad-Führerprüfung ist ein Zuschlag von Fr. 30.– zu entrichten.
+###### § 9 \* …
 
-<sup>3</sup> Das Strassenverkehrsamt kann die Kilometerentschädigung und die Zuschläge gemäss Absatz 1 pauschalisieren, namentlich bei der Abnahme von mehreren Fahrzeugen am gleichen Ort oder am gleichen Tag.
+###### § 10 \* …
 
-###### § 5 \* Fernbleiben von einer Prüfung
+###### § 11 \* …
 
-<sup>1</sup> Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer Prüfung ist die Gebühr für die reservierte Zeit zu entrichten.
+###### § 12 \* …
 
-###### § 6 \* Fahrlehrerprüfungen
+###### § 13 \* …
 
-<sup>1</sup> Die Gebühren für Fahrlehrerprüfungen, die von der Interkantonalen Prüfungskommission abgenommen werden, betragen je nach Umfang der Prüfung Fr. 50.– bis Fr. 1'500.–.
-
-# 2. Gebühren für Führer- und Fahrzeugausweise
-
-###### § 7 \* Führerausweise
-
-<sup>1</sup> Die Gebühren für die Ausstellung von Ausweisen betragen:
-
-- a) Lernfahrausweis
-- b) Weitere Lernfahrausweise bei gleichzeitiger Ausstellung mehrerer Lernfahrausweise
-- c) Lernfahrausweis nach Verzicht, Entzug oder Aberkennung des Führerausweises
-- d) Ausstellung eines Lernfahrausweises aufgrund von Tatsachen, die einen Ersatz oder eine Verlängerung des Lernfahrausweises erfordern (ausgenommen Adressänderungen innerhalb des Kantons)
-- e) Führerausweis im Kreditkartenformat
-- f) Führerausweis im Kreditkartenformat im Rahmen der Umschreibung eines ausländischen Führerausweises
-- g) Weitere Ausweise wie internationaler Führerausweis, Notführerausweis, Bescheinigung über die Fahrberechtigung etc.
-
-<sup>2</sup> Für ausserordentliche Aufwendungen oder zeitintensive Nachforschungen bei der Behandlung von Gesuchen gemäss Absatz 1 kann zusätzlich eine nach Aufwand bemessene Bearbeitungsgebühr von bis Fr. 150.– erhoben werden.
-
-###### § 8 Fahrzeugausweise
-
-<sup>1</sup> Die Gebühren für Fahrzeugausweise betragen:
-
-- a) \* Fahrzeugausweis für alle Kategorien
-- b) \* Versicherungswechsel
-- c) \* Duplikat, internationaler Zulassungsschein
-- d) \* Änderungen des Fahrzeugausweises auf Grund einer Fahrzeugprüfung (Gewichtserhöhung, Beschränkungen, usw.), Verlängerung eines internationalen Zulassungsscheines, Bescheinigung der Immatrikulationsdauer, Adressänderungen bei juristischen Personen infolge Änderung des Firmennamens, Änderungen infolge Heirat oder Einbürgerung
-- e) \* Ersatzfahrzeugausweise
-  -  Für alle Kategorien
-  -  …
-  -  Genereller Ersatzfahrzeugausweis, pro Fahrzeug
-- f) \* Fahrzeugausweis für Motorfahrräder
-  -  Abgabe des Fahrzeugausweises an den Importeur oder Hersteller
-  -  Abgabe durch Zulassungsbehörde an den Halter
-  -  Duplikat
-- g) \* Tagesausweise für alle Fahrzeugkategorien
-  -  Für 24 Stunden
-  -  Verlängerung für je weitere 24 Stunden
-- h) \* …
-- i) \* Eintrag oder Änderungen von Verfügungen oder Auflagen in den Fahrzeugausweisen
-
-<sup>2</sup> Für den Eintrag von Adressänderungen sind keine Gebühren zu entrichten. \*
-
-# 3. Bewilligungen
-
-###### § 9 Sonntags- und Nachtfahrbewilligungen
-
-<sup>1</sup> Die Gebühren für die Erteilung von Sonntags- und Nachtfahrbewilligungen betragen: \*
-
-- a) Sonntagsfahrbewilligung
-  -  Einzelbewilligung
-  -  Bewilligung für 1 Monat
-  -  Bewilligung für 3 Monate
-  -  Bewilligung für 6 Monate
-  -  Bewilligung für 9 Monate
-  -  Jahresbewilligung
-- b) Nachtfahrbewilligung
-  -  Einzelbewilligung
-  -  Bewilligung für 1 Monat
-  -  Bewilligung für 3 Monate
-  -  Bewilligung für 6 Monate
-  -  Bewilligung für 9 Monate
-  -  Jahresbewilligung
-
-<sup>2</sup> Bei der Erteilung einer Sonntags- und Nachtfahrbewilligung in Form einer einzigen Bewilligung sind folgende Zuschläge zu den in Absatz 1 lit. a und b genannten Ansätzen zu entrichten: \*
-
-- a) Ziffer 1
-- b) Ziffer 2
-- c) Ziffer 3
-- d) Ziffer 4
-- e) Ziffern 5 und 6
-
-<sup>3</sup> Für die Jahresbewilligung für Frischmilchtransporte beträgt die Gebühr die Hälfte.
-
-<sup>4</sup> Für Bewilligungen für Fahrzeuge des Kantons und der Gemeinden oder für Fahrzeuge von Dritten im Dienste des Kantons und der Gemeinden werden keine Gebühren erhoben.
-
-###### § 10 Eigenabnahmebewilligung
-
-<sup>1</sup> Für das Erteilen der Eigenabnahmebewilligung von typengeprüften neuen Fahrzeugen an Garagen wird folgende Gebühr erhoben:
-
-- a) Erstmalige Erteilung der Bewilligung für Motorwagen inkl. Prüfung des Gesuches, der Garageeinrichtungen und Instruktion des Abnahmepersonals
-- b) Erstmalige Erteilung der Bewilligung für Motorräder inkl. Prüfung des Gesuches, der Garageeinrichtungen und Instruktion des Abnahmepersonals
-
-<sup>2</sup> Für die Kontrolle der abnahmeberechtigten Garagen und die Instruktion des Abnahmepersonals ist eine Gebühr nach zeitlichem Aufwand zu entrichten. Die Berechnung erfolgt nach dem Stundenansatz für Führerprüfungen. Zusätzlich werden die Dienstkilometer und Zuschläge gemäss § 4 berechnet.
-
-###### § 11 Kollektivfahrzeugausweis
-
-<sup>1</sup> Die Gebühr für die erstmalige Erteilung eines Kollektivfahrzeugausweises in Verbindung mit Händlerschildern inkl. Prüfung des Gesuches und Besichtigung der Garageeinrichtungen beträgt Fr. 150.– bis Fr. 400.–. \*
-
-<sup>2</sup> Für die Kontrolle der Inhaber von Kollektivfahrzeugausweisen ist eine Gebühr nach dem zeitlichen Aufwand zu entrichten. Die Berechnung erfolgt nach dem Stundenansatz für Führerprüfungen. Zusätzlich werden die Dienstkilometer und die Zuschläge gemäss § 4 berechnet.
-
-<sup>3</sup> Die Gebühr für die Fähigkeitsprüfung für Bewerber um einen Kollektivfahrzeugausweis wird nach dem zeitlichen Aufwand festgesetzt. Die Berechnung erfolgt nach dem Stundenansatz für Führerprüfungen.
-
-###### § 12 Werkinterner Verkehr
-
-<sup>1</sup> Für die Bewilligung von werkinternem Verkehr auf öffentlichen Strassen werden folgende Gebühren erhoben:
-
-- a) Prüfung des Gesuches
-- b) Jährliche Gebühr
-
-###### § 13 Sportliche Veranstaltung
-
-<sup>1</sup> Die Gebühr für die Bewilligung einer sportlichen Veranstaltung beträgt je nach Aufwand Fr. 100.– bis Fr. 3'000.–. \*
-
-<sup>2</sup> … \*
-
-<sup>3</sup> … \*
-
-###### § 14 Übrige Bewilligungen
-
-<sup>1</sup> Für die folgenden Bewilligungen betragen die Gebühren:
-
-- a) Gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen
-- b) \* Zulassungsbewilligung zur Ausbildung als Fahrlehrer
-- c) \* Zulassung zu einer praktischen Führerprüfung, für die kein Lernfahrausweis erforderlich ist
-- d) \* Ausbildungsbewilligung für Lehrmeister von Lastwagenführerlehrlingen und die Verlängerung der Bewilligung
-- d<sup>bis</sup>) \* Ausbildungsbescheinigung zum Einsatz im grenzüberschreitenden Güterverkehr
-- e) \* Bewilligung zum Betrieb von Lautsprecheranlagen auf Motorfahrzeugen
-- f) \* …
-- g) \* Reklamen, Betriebs- und Hotelwegweiser und dergleichen
-- h) Für die übrigen nicht ausdrücklich genannten Bewilligungen
+###### § 14 \* …
 
 # 3<sup>bis</sup>. Ermächtigungen zur Durchführung von Verkehrskontrollen \*
 
-###### § 14a Ermächtigung des Gemeinderates
+###### § 14a \* …
 
-<sup>1</sup> Für die Ermächtigung des Gemeinderates im Sinne von § 7 Abs. 2 lit. b SVV[^4], Verkehrskontrollen nach Art. 130 ff. VZV[^5] vorzunehmen und Anzeigen zu erstatten, wird eine Gebühr erhoben.
-
-<sup>2</sup> Die Gebühr beträgt Fr. 500.–; bei besonders umfangreichen Abklärungen kann sie auf höchstens Fr. 800.– erhöht werden. Die Auslagen sind in der Gebühr enthalten.
-
-<sup>3</sup> Erfordert die Behandlung des Ermächtigungsgesuchs nur einen geringfügigen Aufwand, kann die Gebühr nach Absatz 2 entsprechend dem Minderaufwand reduziert werden. \*
-
-# 4. Abgaben und Gebühren für Ausnahmefahrzeuge und Ausnahmetransporte
+# 4. Abgaben für Ausnahmefahrzeuge und Ausnahmetransporte \*
 
 ###### § 15 Berechnungsgrundlagen
 
@@ -219,17 +79,13 @@ beschliesst:
 
 <sup>4</sup> Bezieht sich eine Streckendauerbewilligung auf mehrere, nicht zusammenhängende Strecken, so werden die Abgaben für jede bewilligte Strecke erhoben.
 
-<sup>5</sup> Für interkantonale Sonderbewilligungen, die von einem anderen Kanton oder vom Bund erteilt werden (Art. 79 der Verkehrsregelnverordnung [VRV] vom 13. November 1962[^6]), sind keine Abgaben zu entrichten. \*
+<sup>5</sup> Für interkantonale Sonderbewilligungen, die von einem anderen Kanton oder vom Bund erteilt werden (Art. 79 der Verkehrsregelnverordnung [VRV] vom 13. November 1962[^3]), sind keine Abgaben zu entrichten. \*
 
 <sup>6</sup> Für die übrigen vom Bund erteilten Sonderbewilligungen werden die kantonalen Abgaben gemäss den nachfolgenden Ansätzen ebenfalls erhoben.
 
 <sup>7</sup> … \*
 
-###### § 16 Ausstellgebühr
-
-<sup>1</sup> Die Gebühr für die Ausstellung oder Erneuerung einer Sonderbewilligung beträgt Fr. 35.–. \*
-
-<sup>2</sup> Wenn für die Bewilligungserteilung zusätzliche Abklärungen wie Streckenabklärungen usw. notwendig sind, wird die Gebühr nach dem zeitlichen Aufwand festgesetzt. Die Berechnung erfolgt nach dem Stundenansatz für Führerprüfungen.
+###### § 16 \* …
 
 ###### § 17 Überschreiten der zulässigen Länge
 
@@ -330,95 +186,57 @@ beschliesst:
 
 <sup>2</sup> Für Fahrten im Zusammenhang mit einer amtlichen Fahrzeugprüfung im Kanton Aargau werden ausschliesslich die Ausstellgebühren in Rechnung gestellt.
 
-# 5. Verschiedene Gebühren
+# 5. … \*
 
-###### § 24 \* Kontrollschilder, Versicherungsprämien
+###### § 24 \* …
 
-<sup>1</sup> Die Gebühren für die Kontrollschilder betragen:
+###### § 25 \* …
 
-- a) \* Kontrollschilder-Paar
-- b) \* Einzelkontrollschild
-- c) \* Kontrollschild für Motorfahrrad
-- d) \* Vignette für Motorfahrrad
-- e) \* Ersatz der Vignetten für die provisorische Zulassung
-
-<sup>2</sup> Die Gebühr für die Übertragung von Kontrollschildern an Dritte beträgt pro Einzelkontrollschild beziehungsweise Kontrollschilderpaar bis Fr. 125.–. \*
-
-<sup>3</sup> Die Gebühr für die Abgabe von Vignetten für Fahrräder und das Inkasso der Kollektiv-Haftpflichtprämien für Fahrräder und Motorfahrräder beträgt Fr. 1.– bis Fr. 5.–. \*
-
-###### § 25 \* Deponierung
-
-<sup>1</sup> Für eine vorübergehende Deponierung eines Kontrollschildes beziehungsweise eines Kontrollschilderpaares ist bis zwölf Monate pauschal eine Verarbeitungsgebühr von Fr. 25.– zu bezahlen. \*
-
-###### § 26 Fahrschulkontrolle
-
-<sup>1</sup> Für die Kontrolle der Fahrschulen wird die Gebühr nach dem zeitlichen Aufwand festgesetzt. Die Berechnung erfolgt nach dem Stundenansatz für Führerprüfungen. Zusätzlich werden die Dienstkilometer und die Zuschläge für auswärtige Prüfungen gemäss § 4 verrechnet.
+###### § 26 \* …
 
 ###### § 26a \* …
 
-###### § 27 \* Administrativmassnahmen im Strassenverkehr \*
+###### § 27 \* … \*
 
-<sup>1</sup> Die Gebühr für den Erlass von Verfügungen betreffend Administrativmassnahmen im Strassenverkehr (Entzug von Führerausweisen, Verwarnungen, usw.) beträgt bis Fr. 800.–.
-
-<sup>2</sup> Die Gebühr für den Verkehrsunterricht im Sinne einer Administrativmassnahme wird nach dem Aufwand festgesetzt. Sie beträgt im Maximum Fr. 600.–.
-
-###### § 28 \* Administrative Umtriebe
-
-<sup>1</sup> Für zusätzliche Umtriebe beim Bezug der Verkehrssteuern, Abgaben und Gebühren, beim Entzug von Ausweisen und Kontrollschildern, bei Zeit raubenden Nachforschungen sowie bei der Zustellung von aufgefundenen Kontrollschildern betragen die Gebühren: \*
-
-- a) \* Entzug von Fahrzeugausweisen oder Bewilligungen
-- b) \* Einzug von Ausweisen und Kontrollschildern durch die Polizei
-- c) \* Ausschreibungen
-- d) \* Zeit raubender Aufwand für Nachforschungen und für den Bezug von Verkehrssteuern, Abgaben und Gebühren sowie zweite Mahnungen und Wiederzustellung von nicht abgeholten Postsendungen
-- e) \* Zustellung von aufgefundenen Kontrollschildern
-- f) \* Terminverschiebungen bei Führer- und Fahrzeugprüfungen (ab 2. Verschiebung)
-- g) \* Kurzfristige Fahrzeugwechsel bei reservierten Fahrzeugprüfungen, ausserhalb der Abmeldefrist von drei Arbeitstagen
+###### § 28 \* …
 
 ###### § 29 \* …
 
-###### § 30 \* Waaggebühr
+###### § 30 \* …
 
-<sup>1</sup> Die Waaggebühr beträgt je nach Gewicht Fr. 5.– bis Fr. 40.–.
-
-###### § 31 Auskünfte
-
-<sup>1</sup> Die Gebühr für Zeit raubende Auskünfte kann bis Fr. 200.– betragen.
+###### § 31 \* …
 
 ###### § 32 \* …
 
-###### § 32a \* Versandkosten
+###### § 32a \* …
 
-<sup>1</sup> Die Gebühr für den Versand von Kontrollschildern und Drucksachen wird nach dem Aufwand festgelegt.
+###### § 32b \* …
 
-###### § 32b \* Express-Schalter
-
-<sup>1</sup> Für die Inanspruchnahme des Express-Schalters im Strassenverkehrsamt wird ein Zuschlag von Fr. 10.– pro Geschäft erhoben.
-
-# 6. Erlass oder Ermässigung der Gebühren und Abgaben
+# 6. Erlass oder Ermässigung der Abgaben \*
 
 ###### § 33 Erlass und Ermässigung
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Bei Rückzug eines Bewilligungsgesuches werden die Verwaltungsgebühren je nach entstandenem Aufwand ermässigt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Das Strassenverkehrsamt und das Polizeikommando können in Härtefällen die Gebühren erlassen oder ermässigen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Regierungsrat kann bei Katastrophen, Notlagen oder vergleichbaren ausserordentlichen Ereignissen in Abwägung aller Interessen ausnahmsweise die Gebühren und Abgaben erlassen oder ermässigen. \*
+<sup>4</sup> Der Regierungsrat kann bei Katastrophen, Notlagen oder vergleichbaren ausserordentlichen Ereignissen in Abwägung aller Interessen ausnahmsweise die Abgaben erlassen oder ermässigen. \*
 
-# 7. Bezug der Verkehrssteuern, Abgaben und Gebühren
+# 7. Bezug der Verkehrssteuern und Abgaben \*
 
 ###### § 34 Tagesbesteuerung
 
-<sup>1</sup> Die Verkehrssteuer wird nach der Zahl der Tage der Verkehrszulassung bemessen. Davon ausgenommen sind die Verkehrssteuern mit dem Zusatz «pauschal».[^7]
+<sup>1</sup> Die Verkehrssteuer wird nach der Zahl der Tage der Verkehrszulassung bemessen. Davon ausgenommen sind die Verkehrssteuern mit dem Zusatz «pauschal».[^4]
 
 ###### § 35 Beendigung der Steuerpflicht bei der Tagesbesteuerung
 
-<sup>1</sup> Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die Verkehrssteuer noch für den Tag zu entrichten, an dem er die Kontrollschilder zurückgibt.[^8]
+<sup>1</sup> Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die Verkehrssteuer noch für den Tag zu entrichten, an dem er die Kontrollschilder zurückgibt.[^5]
 
-<sup>2</sup> Erfolgt die Rückgabe der Kontrollschilder am Ende des Kalenderjahres bis am 5. Januar, so sind für diese Tage unter Vorbehalt von Absatz 3 keine Verkehrssteuern zu entrichten.[^9]
+<sup>2</sup> Erfolgt die Rückgabe der Kontrollschilder am Ende des Kalenderjahres bis am 5. Januar, so sind für diese Tage unter Vorbehalt von Absatz 3 keine Verkehrssteuern zu entrichten.[^6]
 
-<sup>3</sup> Bei der vorzeitigen Rückgabe der Kontrollschilder ist die Verkehrssteuer für mindestens 15 Tage zu entrichten.[^10]
+<sup>3</sup> Bei der vorzeitigen Rückgabe der Kontrollschilder ist die Verkehrssteuer für mindestens 15 Tage zu entrichten.[^7]
 
 ###### § 36 Auf- und Abrundung
 
@@ -426,11 +244,11 @@ beschliesst:
 
 ###### § 37 Bezug
 
-<sup>1</sup> Die Verkehrssteuern, Abgaben und Gebühren können durch Vorauszahlung, Barzahlung oder durch Zustellung einer Rechnung oder Nachnahme erhoben werden. Bei Nachnahmen werden die Postspesen in Rechnung gestellt.
+<sup>1</sup> Die Verkehrssteuern und Abgaben können durch Vorauszahlung, Barzahlung oder durch Zustellung einer Rechnung oder Nachnahme erhoben werden. Bei Nachnahmen werden die Postspesen in Rechnung gestellt. \*
 
 <sup>2</sup> Die Zahlungsfrist für Rechnungen beträgt 30 Tage. In besonderen Fällen kann die Frist erstreckt werden.
 
-<sup>3</sup> Zur Verminderung des Verwaltungsaufwandes können die Gebühren für den Lernfahrausweis, den Führerausweis und je eine theoretische und praktische Führerprüfung in einem Betrag bezogen werden.
+<sup>3</sup> … \*
 
 ###### § 38 Verrechnung
 
@@ -452,7 +270,7 @@ beschliesst:
 
 ###### § 40 \* Pauschale Schwerverkehrsabgabe des Bundes
 
-<sup>1</sup> Der Bezug der pauschalen Schwerverkehrsabgabe des Bundes gemäss Verordnung über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV) vom 6. März 2000[^11] richtet sich nach den Bestimmungen dieser Verordnung.
+<sup>1</sup> Der Bezug der pauschalen Schwerverkehrsabgabe des Bundes gemäss Verordnung über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV) vom 6. März 2000[^8] richtet sich nach den Bestimmungen dieser Verordnung.
 
 <sup>2</sup> Die Zahlungsfrist für die pauschale Jahresschwerverkehrsabgabe läuft längstens bis zum 30. April. Sie kann ausnahmsweise aus wichtigen Gründen erstreckt werden.
 
@@ -466,9 +284,7 @@ beschliesst:
 
 <sup>3</sup> Wird ein Fahrzeug ausser Verkehr und unter den gleichen Kontrollschildern im gleichen Monat ein neues Fahrzeug in Verkehr gesetzt, so ist für diesen Kalendermonat die Verkehrssteuer für das Fahrzeug mit dem höheren Steuertarif zu entrichten.
 
-###### § 42 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Die Verordnung über die Steuern und Gebühren im Strassenverkehr vom 5. Dezember 1977[^12] ist aufgehoben.
+###### § 42 \* …
 
 ###### § 43 Inkrafttreten
 
@@ -568,24 +384,76 @@ Bd. 11 S. 413
 | 19.05.2010 | 19.05.2010 | § 14 Abs. 1, lit. f) | aufgehoben | 2010 S. 197 |
 | 21.01.2015 | 01.03.2015 | § 25 Abs. 1 | geändert | 2015/1-08 |
 | 26.05.2021 | 01.07.2021 | § 32 | aufgehoben | 2021/07-12 |
+| 13.03.2024 | 01.07.2024 | Erlasstitel | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 1. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 1 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 2 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 4 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 5 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 6 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 2. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 7 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 8 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 3. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 9 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 10 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 11 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 12 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 13 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 14 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 14a | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 4. | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 16 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 5. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 24 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 25 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 27 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 28 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 30 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 31 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 32a | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 32b | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 6. | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 33 Abs. 2 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 33 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 33 Abs. 4 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 7. | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 37 Abs. 1 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 37 Abs. 3 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 42 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.11.1984 | 01.01.1985 | Erstfassung | Bd. 11 S. 413 |
+| Erlasstitel | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Titel 1. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 1 | 21.11.2001 | 01.01.2002 | totalrevidiert | 2001 S. 273 |
+| § 1 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 1 Abs. 1, lit. b) | 24.09.2008 | 01.10.2008 | aufgehoben | 2008 S. 327 |
 | § 1 Abs. 1, lit. d) | 08.01.2003 | 01.04.2003 | eingefügt | 2003 S. 18 |
 | § 1 Abs. 2 | 24.09.2008 | 01.10.2008 | eingefügt | 2008 S. 327 |
 | § 1a | 20.11.1996 | 01.01.1997 | eingefügt | 1996 S. 389 |
+| § 2 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 2 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 475 |
 | § 2 Abs. 2 | 21.11.2001 | 01.01.2002 | geändert | 2001 S. 273 |
 | § 3 | 08.01.2003 | 01.04.2003 | totalrevidiert | 2003 S. 18 |
+| § 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 4 | 21.11.2001 | 01.01.2002 | totalrevidiert | 2001 S. 273 |
+| § 4 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 5 | 03.11.1993 | 01.01.1994 | totalrevidiert | Bd. 14 S. 483 |
+| § 5 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 6 | 21.11.2001 | 01.01.2002 | totalrevidiert | 2001 S. 273 |
+| § 6 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| Titel 2. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 7 | 11.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 475 |
+| § 7 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 8 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 8 Abs. 1, lit. a) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 475 |
 | § 8 Abs. 1, lit. b) | 18.11.1998 | 01.01.1999 | geändert | 1998 S. 321 |
 | § 8 Abs. 1, lit. c) | 20.11.1996 | 01.01.1997 | geändert | 1996 S. 389 |
@@ -597,12 +465,19 @@ Bd. 11 S. 413
 | § 8 Abs. 1, lit. h) | 11.11.2009 | 01.01.2010 | aufgehoben | 2009 S. 475 |
 | § 8 Abs. 1, lit. i) | 21.11.2001 | 01.01.2002 | eingefügt | 2001 S. 273 |
 | § 8 Abs. 2 | 21.11.2001 | 01.01.2002 | geändert | 2001 S. 273 |
+| Titel 3. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 9 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 9 Abs. 1 | 27.03.1996 | 01.07.1996 | geändert | 1996 S. 105 |
 | § 9 Abs. 2 | 27.03.1996 | 01.07.1996 | geändert | 1996 S. 105 |
+| § 10 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 11 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 11 Abs. 1 | 03.11.1993 | 01.01.1994 | geändert | Bd. 14 S. 483 |
+| § 12 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 13 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 13 Abs. 1 | 27.03.1996 | 01.07.1996 | geändert | 1996 S. 105 |
 | § 13 Abs. 2 | 04.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 302 |
 | § 13 Abs. 3 | 04.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 302 |
+| § 14 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 14 Abs. 1, lit. b) | 03.11.1993 | 01.01.1994 | geändert | Bd. 14 S. 483 |
 | § 14 Abs. 1, lit. c) | 08.01.2003 | 01.04.2003 | geändert | 2003 S. 18 |
 | § 14 Abs. 1, lit. d) | 08.01.2003 | 01.04.2003 | geändert | 2003 S. 18 |
@@ -611,11 +486,16 @@ Bd. 11 S. 413
 | § 14 Abs. 1, lit. f) | 19.05.2010 | 19.05.2010 | aufgehoben | 2010 S. 197 |
 | § 14 Abs. 1, lit. g) | 27.03.1996 | 01.07.1996 | geändert | 1996 S. 105 |
 | Titel 3<sup>bis</sup>. | 10.11.1999 | 01.01.2000 | eingefügt | 1999 S. 365 |
+| § 14a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 14a Abs. 3 | 27.09.2000 | 09.10.2000 | eingefügt | 2000 S. 275 |
+| Titel 4. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 15 Abs. 5 | 20.11.1996 | 01.01.1997 | geändert | 1996 S. 389 |
 | § 15 Abs. 7 | 04.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 302 |
+| § 16 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 16 Abs. 1 | 20.11.1996 | 01.01.1997 | geändert | 1996 S. 389 |
+| Titel 5. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 24 | 16.10.1989 | 01.12.1989 | totalrevidiert | Bd. 13 S. 105 |
+| § 24 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 24 Abs. 1, lit. a) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 475 |
 | § 24 Abs. 1, lit. b) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 475 |
 | § 24 Abs. 1, lit. c) | 03.11.1993 | 01.01.1994 | geändert | Bd. 14 S. 483 |
@@ -624,11 +504,15 @@ Bd. 11 S. 413
 | § 24 Abs. 2 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 475 |
 | § 24 Abs. 3 | 20.11.1996 | 01.01.1997 | eingefügt | 1996 S. 389 |
 | § 25 | 03.11.1993 | 01.01.1994 | totalrevidiert | Bd. 14 S. 483 |
+| § 25 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 25 Abs. 1 | 21.01.2015 | 01.03.2015 | geändert | 2015/1-08 |
+| § 26 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 26a | 04.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 302 |
 | § 27 | 25.10.2000 | 01.01.2001 | Titel geändert | 2000 S. 291 |
 | § 27 | 11.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 475 |
+| § 27 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 28 | 20.11.1996 | 01.01.1997 | totalrevidiert | 1996 S. 389 |
+| § 28 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 28 Abs. 1 | 21.11.2001 | 01.01.2002 | geändert | 2001 S. 273 |
 | § 28 Abs. 1, lit. a) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 475 |
 | § 28 Abs. 1, lit. b) | 08.01.2003 | 01.04.2003 | geändert | 2003 S. 18 |
@@ -639,24 +523,32 @@ Bd. 11 S. 413
 | § 28 Abs. 1, lit. g) | 11.11.2009 | 01.01.2010 | eingefügt | 2009 S. 475 |
 | § 29 | 04.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 302 |
 | § 30 | 21.11.2001 | 01.01.2002 | totalrevidiert | 2001 S. 273 |
+| § 30 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 31 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 32 | 11.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 475 |
 | § 32 | 26.05.2021 | 01.07.2021 | aufgehoben | 2021/07-12 |
 | § 32a | 11.11.2009 | 01.01.2010 | eingefügt | 2009 S. 475 |
+| § 32a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 32b | 21.11.2001 | 01.01.2002 | eingefügt | 2001 S. 273 |
+| § 32b | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| Titel 6. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 33 Abs. 1 | 20.11.1996 | 01.01.1997 | aufgehoben | 1996 S. 389 |
+| § 33 Abs. 2 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 33 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 33 Abs. 4 | 29.03.2000 | 03.04.2000 | eingefügt | 2000 S. 61 |
+| § 33 Abs. 4 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Titel 7. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 37 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 37 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 39 Abs. 3 | 21.11.2001 | 01.01.2002 | geändert | 2001 S. 273 |
 | § 40 | 21.11.2001 | 01.01.2002 | totalrevidiert | 2001 S. 273 |
+| § 42 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SAR 991.100
 [^2]: SAR 755.110
-[^3]: SAR 661.110
-[^4]: Verordnung über den Vollzug des Strassenverkehrsrechtes (Strassenverkehrsverordnung) vom 12. November 1984 (SAR 991.111)
-[^5]: Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976 (SR 741.51)
-[^6]: SR 741.11
+[^3]: SR 741.11
+[^4]: Inkrafttreten: 1. Januar 1986
+[^5]: Inkrafttreten: 1. Januar 1986
+[^6]: Inkrafttreten: 1. Januar 1986
 [^7]: Inkrafttreten: 1. Januar 1986
-[^8]: Inkrafttreten: 1. Januar 1986
-[^9]: Inkrafttreten: 1. Januar 1986
-[^10]: Inkrafttreten: 1. Januar 1986
-[^11]: SR 641.811
-[^12]: AGS Bd. 9 S. 474; Bd. 10 S. 261; Bd. 11 S. 73
+[^8]: SR 641.811
