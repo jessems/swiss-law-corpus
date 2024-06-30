@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.4"
 title: "Direktionsverordnung über die Berechtigungen der Gesundheits-, Sozial- und Integrationsdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233278/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/239999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33853"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Direktionsverordnung
 über die Berechtigungen der Gesundheits-, Sozial- und
 Integrationsdirektion für die zentralen Personendatensammlungen (PDS
 DV GSI)
-vom 26.01.2022 (Stand 01.01.2024)
+vom 26.01.2022 (Stand 01.07.2024)
 
 Die Gesundheits-, Sozial- und Integrationsdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1) und Artikel 18 Absatz 1 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)2),
@@ -43,27 +43,28 @@ Unterstellte Organisationseinheiten,
 Beaufsichtigte selbstständige Trägerinnen und Träger öffentlicher Aufgaben,
 c
 Beauftragte, die im Auftrag der Behörde Personendaten bearbeiten (Art.
-16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 3)).
+16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG]3)).
 2
 Die berechtigten Einheiten, Funktionen und Systeme sowie die Funktionen,
 welche einen Antrag zur Errichtung eines Benutzerkontos stellen dürfen, werden pro zentrale Personendatensammlung in Anhang 1 aufgeführt.
+1)
+
 BSG 152.05
 BSG 152.051
 3)
 BSG 152.04
 * Änderungstabellen am Schluss des Erlasses
 22-007
-1)
 2)
 
 152.053.4
 
 2
 
-Die Benutzerkonten der berechtigten Einheiten, Funktionen und Systeme
-werden anhand des Anhangs 1 erstellt.
 3
 
+Die Benutzerkonten der berechtigten Einheiten, Funktionen und Systeme
+werden anhand des Anhangs 1 erstellt.
 Art. 3
 Inkrafttreten
 1
@@ -94,9 +95,12 @@ Anhang 1
 Anhang 1
 
 24.11.2023
+06.06.2024
 
 01.01.2024
+01.07.2024
 
+Anhang 1
 Anhang 1
 
 Änderung
@@ -105,12 +109,14 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-007
 22-036
 23-032
 23-090
+24-032
 
 152.053.4
 
@@ -133,10 +139,13 @@ Inkrafttreten
 01.07.2023
 
 Anhang 1
+Anhang 1
 
 24.11.2023
+06.06.2024
 
 01.01.2024
+01.07.2024
 
 Änderung
 Erstfassung
@@ -144,19 +153,21 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-007
 22-036
 23-032
 23-090
+24-032
+
+1 Gesundheitsamt (GA)
 
 1.1 Systeme
 
 1.1.1 erV Pflege
-
 Antragsrecht: Abteilungsleitung Finanzen
-
 Zweck: Prüfung der Voraussetzungen für die
 Restfinanzierung von ambulanten und stationären Pflegeleistungen
 
@@ -169,13 +180,11 @@ BSG 152.051
 BSG 152.04
 x
 x
-x
 
 5. Geschlecht
 alle
 
-9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer
-Wohnsitz)
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
 alle
 
 10. Art. 14 KDSG2,
@@ -218,6 +227,12 @@ ES-Massnahmen
 Standardprofil 6:
 ZEMIS-Nummer
 
+alle
+
+Kanton
+
+x
+
 Standardprofil 5:
 Ausländerrecht
 
@@ -227,205 +242,204 @@ Bevölkerungsbewegung
 Standardprofil 3:
 Zivilstandsangaben
 
-alle
-
-Kanton
-
-GERES-Profile und Funktionalitäten nach den
-Anhängen 1 und 2 GERES V1
 Standardprofil 2:
 Heimatort / Staatsangehörigkeit
 
 Standardprofil 1:
 AHV - Nummer
 
-1 Gesundheitsamt (GA)
-
+GERES-Profile und -Funktionalitäten nach den Anhängen
+1 und 2 GERES V1
 Basisprofil
 
 1
 Anhang 1 zu Artikel 2 Absätze 2 und 3
 152.053.4-A1
 
-(Stand 01.01.2024)
+(Stand 01.07.2024)
 
 Berechtigungsregeln der GSI für die GERES-Plattform
 
-Zweck: Rechnungsprüfung bei stationären
-Aufenthalten in Spital oder Geburtshaus sowie
-Erteilung von Kostengutsprachen bei ausserkantonalen Behandlungen
-
 1.2. Mitarbeiterinnen und Mitarbeiter
+
+Kanton
+
+Antragsrecht: Abteilungsleitung Finanzen
+Zweck: Rechnungsprüfung bei stationären Aufenthalten in Spital oder Geburtshaus sowie Erteilung von Kostengutsprachen bei ausserkantonalen Behandlungen
+
+5 Jahre zurück
 
 1.2.1 Abteilung Finanzen
 
-Antragsrecht: Abteilungsleitung Finanzen
-
-Zweck: Rechnungsprüfung bei stationären
-Aufenthalten in Spital oder Geburtshaus sowie
-Erteilung von Kostengutsprachen bei ausserkantonalen Behandlungen
-x
-x
-x
-x
-
-5. Geschlecht
-
-8. Personenstatus
-(aktiv, weggezogen, verstorben)
-9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer
-Wohnsitz)
-
-alle
-
-alle
-
-alle
-
-alle
-
-alle
-
-alle
-
-10. Art. 14 KDSG2,
-gesperrte Personen einsehen
-
-7. Staatsangehörigkeit
-
-6. Konfession
-
-4. Alter
-
-3. Datenraum
-
-2. Historisierung
-
-1. Mutationsrecht
-
-Standardprofil 12:
-Ausweis- und Schriftensperre
-
-Standardprofil 11:
-Haushalt
-
-Standardprofil 10:
-Konfession
-
-Standardprofil 9:
-Eltern-/Kindbeziehungen
-
-Standardprofil 8:
-KS-Massnahmen
-
-Standardprofil 7:
-ES-Massnahmen
-
-Standardprofil 6:
-ZEMIS-Nummer
-
-Standardprofil 3:
-Zivilstandsangaben
-
-alle
-
-Kanton
-
-x
-
-Kanton
-
-x
-
-5 Jahre zurück
-
-x
-
-5 Jahre zurück
-
-x
-
-Standardprofil 2:
-Heimatort / Staatsangehörigkeit
-
-Standardprofil 5:
-Ausländerrecht
-
-Antragsrecht: Abteilungsleitung Finanzen
-
-Standardprofil 4:
-Bevölkerungsbewegung
-
-1.1.2 HOSP
-
-Standardprofil 1:
-AHV - Nummer
-
-GERES-Profile und Funktionalitäten nach den
-Anhängen 1 und 2 GERES V1
-
-Basisprofil
-
-2
-152.053.4-A1
-
 Antragsrecht: Abteilungsleitung Leistungsverträge und Finanzierungsmodelle
-
-Zweck: Ausstellen von Betreuungsgutscheinen
-im Bereich der familienergänzenden Kinderbetreuung und Administration von Tagesschulanmeldungen
-x
-x
-
-x
-x
-x
-x
-x
-
-alle
-
-alle
-
-alle
-
-x
-
-alle
-
-Antragsrecht: Abteilungsleitung Familie und
-Gesellschaft
-
-alle
-
-2.1.1 kiBon
-
-alle
-
-2.1 Systeme
-
-alle
-
-2 Amt für Integration und Soziales (AIS)
-
-alle
-
-x
-
-Kanton
-
 Zweck: Prüfung der kantonalen Abgeltung bei
 stationären und tagesklinischen psychiatrischen
 Behandlungen
 
 Kanton
 
-GERES-Profile und Funktionalitäten nach den
-Anhängen 1 und 2 GERES V1
+1.2.2 Abteilung Leistungsverträge und Finanzierungsmodelle
+
 10. Art. 14 KDSG2,
 gesperrte Personen einsehen
 
-9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer
-Wohnsitz)
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
+alle
+alle
+alle
+
+8. Personenstatus
+(aktiv, weggezogen, verstorben)
+alle
+alle
+alle
+
+7. Staatsangehörigkeit
+
+5. Geschlecht
+alle
+alle
+alle
+
+6. Konfession
+
+4. Alter
+alle
+alle
+
+x
+
+3. Datenraum
+
+x
+
+Kanton
+
+x
+
+2. Historisierung
+
+x
+
+5 Jahre zurück
+
+x
+
+1. Mutationsrecht
+
+x
+
+Standardprofil 12:
+Ausweis- und Schriftensperre
+
+x
+
+Standardprofil 11:
+Haushalt
+
+x
+
+Standardprofil 10:
+Konfession
+
+Standardprofil 5:
+Ausländerrecht
+
+x
+
+Standardprofil 9:
+Eltern-/Kindbeziehungen
+
+Standardprofil 4:
+Bevölkerungsbewegung
+
+x
+
+Standardprofil 8:
+KS-Massnahmen
+
+Standardprofil 1:
+AHV - Nummer
+
+x
+
+Standardprofil 7:
+ES-Massnahmen
+
+Basisprofil
+
+1.1.2 HOSP
+Antragsrecht: Abteilungsleitung Finanzen
+Zweck: Rechnungsprüfung bei stationären Aufenthalten in Spital oder Geburtshaus sowie Erteilung von Kostengutsprachen bei ausserkantonalen Behandlungen
+
+Standardprofil 3:
+Zivilstandsangaben
+
+GERES-Profile und -Funktionalitäten nach den Anhängen
+1 und 2 GERES V1
+
+Standardprofil 6:
+ZEMIS-Nummer
+
+152.053.4-A1
+Standardprofil 2:
+Heimatort / Staatsangehörigkeit
+
+2
+
+GERES-Profile und -Funktionalitäten nach den Anhängen
+1 und 2 GERES V1
+
+2.1.1 kiBon
+Antragsrecht: Abteilungsleitung Familie und Gesellschaft
+Zweck: Ausstellen von Betreuungsgutscheinen
+im Bereich der familienergänzenden Kinderbetreuung und Administration von Tagesschulanmeldungen
+
+x
+
+2.1 Systeme
+
+2.1.2 assistMe/IHP
+Antragsrecht: Abteilungsleitung Soziale Einrichtungen und Assistenz
+Zweck: Prüfung der Voraussetzungen für individuelle behinderungsbedingte Unterstützungsleistungen sowie Abrechnung der Leistungen
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+x
+
+Kanton
+alle
+alle
+
+alle
+
+alle
+
+Ab 17. Lebensjahr
+alle
+
+alle
+
+alle
+
+x
+
+Kanton
+
+x
+
+10. Art. 14 KDSG2,
+gesperrte Personen einsehen
+
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
 
 8. Personenstatus
 (aktiv, weggezogen, verstorben)
@@ -471,56 +485,51 @@ Ausländerrecht
 Standardprofil 4:
 Bevölkerungsbewegung
 
+2 Amt für Integration und Soziales (AIS)
+
 Standardprofil 3:
 Zivilstandsangaben
+
+x
 
 Standardprofil 2:
 Heimatort / Staatsangehörigkeit
 
 Standardprofil 1:
 AHV - Nummer
-
-1.2.2 Abteilung Leistungsverträge und
-Finanzierungsmodelle
 
 Basisprofil
 
 3
 152.053.4-A1
 
-x
-x
-x
-x
-x
+2.2 Mitarbeiterinnen und Mitarbeiter
 
-Ab 17. Lebensjahr
-alle
-
-alle
-
-alle
+2.2.1 Abteilung Soziale Einrichtungen und
+Assistenz
+Antragsrecht: Abteilungsleitung Soziale Einrichtungen und Assistenz
+Zweck: Prüfung der Voraussetzungen für individuelle behinderungsbedingte Unterstützungsleistungen sowie Abrechnung der Leistungen
 
 x
 x
-x
-x
-x
+
+Standardprofil 4:
+Bevölkerungsbewegung
+
 x
 x
 
-Ab 17. Lebensjahr
-alle
+Standardprofil 9:
+Eltern-/Kindbeziehungen
 
-alle
+x
+x
 
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
 alle
 
 10. Art. 14 KDSG2,
 gesperrte Personen einsehen
-
-9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer
-Wohnsitz)
 
 8. Personenstatus
 (aktiv, weggezogen, verstorben)
@@ -545,8 +554,24 @@ Ausweis- und Schriftensperre
 Standardprofil 11:
 Haushalt
 
+alle
+
+alle
+
+Ab 17. Lebensjahr
+
+Kanton
+
+Standardprofil 8:
+KS-Massnahmen
+
+x
+
 Standardprofil 10:
 Konfession
+
+Standardprofil 7:
+ES-Massnahmen
 
 Standardprofil 6:
 ZEMIS-Nummer
@@ -554,131 +579,62 @@ ZEMIS-Nummer
 Standardprofil 5:
 Ausländerrecht
 
-Standardprofil 2:
-Heimatort / Staatsangehörigkeit
-
-x
-
-Kanton
-
-Zweck: Prüfung der Voraussetzungen für
-individuelle behinderungsbedingte Unterstützungsleistungen sowie Abrechnung der Leistungen
-x
-
-Kanton
-
-Antragsrecht: Abteilungsleitung Soziale Einrichtungen und Assistenz
-
-Standardprofil 9:
-Eltern-/Kindbeziehungen
-
-2.2.1 Abteilung Soziale Einrichtungen und
-Assistenz
-
-Standardprofil 8:
-KS-Massnahmen
-
-2.2 Mitarbeiterinnen und Mitarbeiter
-
-Standardprofil 7:
-ES-Massnahmen
-
-Zweck: Prüfung der Voraussetzungen für
-individuelle behinderungsbedingte Unterstützungsleistungen sowie Abrechnung der Leistungen
-
-Standardprofil 4:
-Bevölkerungsbewegung
-
-Antragsrecht: Abteilungsleitung Soziale Einrichtungen und Assistenz
-
 Standardprofil 3:
 Zivilstandsangaben
 
-2.1.2 assistMe/IHP
+Standardprofil 2:
+Heimatort / Staatsangehörigkeit
 
 Standardprofil 1:
 AHV - Nummer
 
-GERES-Profile und Funktionalitäten nach den
-Anhängen 1 und 2 GERES V1
-
+GERES-Profile und -Funktionalitäten nach den Anhängen
+1 und 2 GERES V1
 Basisprofil
 
 4
 152.053.4-A1
 
-Antragsrecht: Leitung des Instituts für Pathologie.
+GERES-Profile und -Funktionalitäten nach den Anhängen
+1 und 2 GERES V1
 
-Zweck: Durchführung Brustkrebs-ScreeningProgramm
-x
-
-x
-
-1
+3
 
 SR 818.33
 
-2
-
-Kantonsgebiet ohne Verwaltungsbezirk Berner Jura
-
+3.1.1 NicerStat
+Antragsrecht: Leitung des Instituts für Pathologie
 Zweck: Sicherstellung der Krebsregistrierung
-nach KRG1
-x
-
-x
+nach KRG3
 
 x
 x
 x
 
 x
-2
-
-alle
-
-alle
-
-aktiv
-
-alle
-
-alle
-
-alle
-
-Antragsrecht: Leitung der Krebsliga Ostschweiz
-(donna).
-
-weiblich, unbestimmt
-
-4.1 Mitarbeiterinnen und Mitarbeiter
-
-alle
-
-4 Brustkrebs-Screening-Programm deutschsprachiges Gebiet
-
-Ab 50. Lebensjahr
-
-Kanton
-
-5 Jahre zurück
-
-GERES-Profile und Funktionalitäten nach den
-Anhängen 1 und 2 GERES V1
-
-3 Krebsregistrierungsstelle (Universität Bern, Institut für Pathologie)
-
-3.1 Mitarbeiterinnen und Mitarbeiter
-
-10. Art. 14 KDSG2,
-gesperrte Personen einsehen
-
-9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer
-Wohnsitz)
+x
+x
 
 8. Personenstatus
 (aktiv, weggezogen, verstorben)
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
+
+alle
+
+alle
+alle
+
+alle
+
+alle
+
+alle
+alle
+
+alle
+
+10. Art. 14 KDSG2,
+gesperrte Personen einsehen
 
 7. Staatsangehörigkeit
 
@@ -689,6 +645,7 @@ Wohnsitz)
 4. Alter
 
 3. Datenraum
+alle
 
 2. Historisierung
 
@@ -714,6 +671,29 @@ ES-Massnahmen
 
 Standardprofil 6:
 ZEMIS-Nummer
+
+alle
+
+x
+
+Kanton
+
+3.2 Mitarbeiterinnen und Mitarbeiter
+Antragsrecht: Leitung des Instituts für Pathologie
+Zweck: Sicherstellung der Krebsregistrierung
+nach KRG
+
+Kanton
+
+3.1 System
+
+5 Jahre zurück
+
+3 Krebsregistrierungsstelle (Universität Bern, Institut für Pathologie)
+
+5 Jahre zurück
+
+x
 
 Standardprofil 5:
 Ausländerrecht
@@ -735,62 +715,64 @@ Basisprofil
 5
 152.053.4-A1
 
+4.1 Mitarbeiterinnen und Mitarbeiter
+Antragsrecht: Leitung der Krebsliga Ostschweiz
+(donna)
 Zweck: Durchführung Brustkrebs-ScreeningProgramm
 
-Zweck: Durchführung Darmkrebs-ScreeningProgramm
+5.1 Mitarbeiterinnen und Mitarbeiter
+Antragsrecht: Leitung Association pour le dépistage du cancer BEJUNE
+Zweck: Durchführung Brustkrebs-ScreeningProgramm
 
-1
+4
+
+Kantonsgebiet ohne Verwaltungsbezirk Berner Jura
+
+5
 
 Verwaltungsbezirk Berner Jura
-
-6 Darmkrebs-Screening-Programm
-
-6.1 Mitarbeiterinnen und Mitarbeiter
-
-Antragsrecht: Leitung Krebsliga beider Basel
-x
-x
 x
 
 x
 x
+
+5 Brustkrebs-Screening-Programm französischsprachiges Gebiet
+
+x
+
+aktiv
+
+alle
+
+aktiv
+
+alle
+
+5
+
+weiblich, unbestimmt
+
 x
 
 weiblich, unbestimmt
 
-aktiv
-
-alle
-
-alle
-
-aktiv
-
-alle
-
-1
+4
 
 Ab 50. Lebensjahr
 
-Antragsrecht: Leitung Association pour le
-dépistage du cancer BEJUNE
+x
 
-Ab 50. bis 69. Lebensjahr
+Ab 50. Lebensjahr
 
-Kanton
+GERES-Profile und -Funktionalitäten nach den Anhängen
+1 und 2 GERES V1
 
-GERES-Profile und Funktionalitäten nach den
-Anhängen 1 und 2 GERES V1
-
-5 Brustkrebs-Screening-Programm französischsprachiges Gebiet
-
-5.1 Mitarbeiterinnen und Mitarbeiter
+4 Brustkrebs-Screening-Programm deutschsprachiges Gebiet
 
 10. Art. 14 KDSG2,
 gesperrte Personen einsehen
 
-9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer
-Wohnsitz)
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
 
 8. Personenstatus
 (aktiv, weggezogen, verstorben)
@@ -850,65 +832,60 @@ Basisprofil
 6
 152.053.4-A1
 
-alle
-alle
+6 Darmkrebs-Screening-Programm
+
+6.1 Mitarbeiterinnen und Mitarbeiter
+Antragsrecht: Leitung Krebsliga beider Basel
+Zweck: Durchführung Darmkrebs-ScreeningProgramm
 
 7. Listenspitäler und Listengeburtshäuser
 
-Kanton
-
-alle
-
-alle
-
-alle
-
-alle
-
-Zweck: Wohnsitzüberprüfung bei stationären
-Aufenthalten in einem Spital oder Geburtshaus
-zur korrekten Rechnungsstellung an den
-Wohnsitzkanton
-
-Kanton
-
+7.1 Mitarbeiterinnen und Mitarbeiter Patientenmanagement Rechnungsstellung
 Antragsrecht: Geschäftsleitung Listenspital oder
 Listengeburtshaus.
+Zweck: Wohnsitzüberprüfung bei stationären
+Aufenthalten in einem Spital oder Geburtshaus
+zur korrekten Rechnungsstellung an den Wohnsitzkanton
+x
+x
+x
+
+x
+x
+x
+
+Ab 50. bis
+69. Lebensjahr
+alle
+
+aktiv
+
+alle
+
+alle
+
+alle
+
+alle
+
+alle
+
+Kanton
+Kanton
 
 5 Jahre zurück
-
-7.1 Mitarbeiterinnen und Mitarbeiter Patientenmanagement Rechnungsstellung
-
-8 Mütter- und Väterberatung
-8.1 Systeme
-8.1.1 Beratungs-und Reporting-Tool der
-Mütter- und Väterberatung (BRT MVB)
-Antragsrecht: Geschäftsleitung Mütter- und
-Väterberatung Kanton Bern
-Zweck: Kontaktaufnahme mit Eltern und
-Pflegeeltern von Kindern bis zum fünften
-Lebensjahr sowie Beratung und Unterstützung
-bei der Pflege, Ernährung, Gesundheit, Entwicklung und Erziehung
-
-x
-
-x
 
 x
 
 10. Art. 14 KDSG2,
 gesperrte Personen einsehen
 
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
+
 8. Personenstatus
 (aktiv, weggezogen, verstorben)
-alle
-aktiv
-
-9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer
-Wohnsitz)
 
 7. Staatsangehörigkeit
-alle
 
 6. Konfession
 
@@ -937,55 +914,130 @@ Eltern-/Kindbeziehungen
 Standardprofil 8:
 KS-Massnahmen
 
-x
-
 Standardprofil 7:
 ES-Massnahmen
-
-x
-
-x
 
 Standardprofil 6:
 ZEMIS-Nummer
 
-x
-
 Standardprofil 5:
 Ausländerrecht
-
-Standardprofil 1:
-AHV - Nummer
-x
 
 Standardprofil 4:
 Bevölkerungsbewegung
 
-Basisprofil
-x
-
 Standardprofil 3:
 Zivilstandsangaben
-
-152.053.4-A1
-
-GERES-Profile und Funktionalitäten nach den
-Anhängen 1 und 2 GERES V1
 
 Standardprofil 2:
 Heimatort / Staatsangehörigkeit
 
+Standardprofil 1:
+AHV - Nummer
+
+GERES-Profile und -Funktionalitäten nach den Anhängen
+1 und 2 GERES V1
+Basisprofil
+
 7
-
-8
-
 152.053.4-A1
 
-Stellungnahmen der Datenschutzaufsichtsstelle:
+8.1 Systeme
+
+8.1.1 Beratungs- und Reporting-Tool der
+Mütter- und Väterberatung (BRT MVB)
+Antragsrecht: Geschäftsleitung Mütter- und Väterberatung Kanton Bern
+Zweck: Kontaktaufnahme mit Eltern und Pflegeeltern von Kindern bis zum fünften Lebensjahr
+sowie Beratung und Unterstützung bei der
+Pflege, Ernährung, Gesundheit, Entwicklung
+und Erziehung
+
 Datum Version
+10.06.2024
+x
+x
+x
+
+Stellungnahme der Datenschutzaufsichtsstelle:
 
 Datum Stellungnahme
+11.06.2024
+x
 
-31.10.2023
+5. Geschlecht
+alle
 
-14.11.2023
+8. Personenstatus
+(aktiv, weggezogen, verstorben)
+9. Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
+
+aktiv
+
+alle
+
+10. Art. 14 KDSG2,
+gesperrte Personen einsehen
+
+7. Staatsangehörigkeit
+alle
+
+6. Konfession
+
+4. Alter
+
+3. Datenraum
+
+2. Historisierung
+
+1. Mutationsrecht
+
+Standardprofil 12:
+Ausweis- und Schriftensperre
+
+Standardprofil 11:
+Haushalt
+
+alle
+
+Kanton
+
+x
+
+Standardprofil 10:
+Konfession
+
+Standardprofil 9:
+Eltern-/Kindbeziehungen
+
+Standardprofil 8:
+KS-Massnahmen
+
+Standardprofil 7:
+ES-Massnahmen
+
+Standardprofil 6:
+ZEMIS-Nummer
+
+Standardprofil 5:
+Ausländerrecht
+
+Standardprofil 4:
+Bevölkerungsbewegung
+
+Standardprofil 3:
+Zivilstandsangaben
+
+Standardprofil 2:
+Heimatort / Staatsangehörigkeit
+
+8 Mütter- und Väterberatung
+
+Standardprofil 1:
+AHV - Nummer
+
+GERES-Profile und -Funktionalitäten nach den Anhängen
+1 und 2 GERES V1
+Basisprofil
+
+8
+152.053.4-A1
