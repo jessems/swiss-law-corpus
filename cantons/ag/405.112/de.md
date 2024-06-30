@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3245/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3673/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schuldienste
 
 (V Schuldienste)
 
-Vom 03.05.2017 (Stand 01.01.2023)
+Vom 03.05.2017 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -43,13 +43,7 @@ beschliesst:
 
 # 3. Schulpsychologischer Dienst
 
-###### § 4 Kostenpflichtige Leistungen
-
-<sup>1</sup> Folgende Leistungen des Schulpsychologischen Dienstes werden zu kostendeckenden Tarifen erbracht: \*
-
-- a) Mediation im schulischen Kontext,
-- b) Mitwirkung an Weiterbildungsveranstaltungen von privatrechtlichen Organisationen,
-- c) Supervision für Lehrpersonen und Schulleitungen.
+###### § 4 \* …
 
 ###### § 5 Obligatorische Abklärung
 
@@ -123,17 +117,7 @@ beschliesst:
 
 <sup>5</sup> Das unentgeltliche Grundangebot der Lehrpersonenberatung gemäss Absatz 3 lit. c–e ist pro Person auf höchstens 270 Minuten innert drei Jahren begrenzt. \*
 
-###### § 11 Kostenpflichtige Leistungen und Preise
-
-<sup>1</sup> Folgende Angebote und Leistungen sind für die Leistungsbezügerinnen und -bezüger kostenpflichtig:
-
-- a) Berufs-, Studien- und Laufbahnberatung für Personen mit abgeschlossener Ausbildung auf Sekundarstufe II, die das 25. Altersjahr vollendet haben,
-- b) Leistungen, die über das Grundangebot gemäss § 10 Abs. 5 hinaus bezogen werden,
-- c) zusätzliche Angebote und Leistungen, die nicht zum unentgeltlichen Grundangebot zählen.
-
-<sup>2</sup> Angebote und Leistungen gemäss Absatz 1 sind zu Vollkosten deckenden Preisen anzubieten.
-
-<sup>3</sup> In Härtefällen kann die Kostenpflicht auf Gesuch hin ganz oder teilweise aufgehoben werden.
+###### § 11 \* …
 
 ###### § 12 Dokumentation, Aufbewahrung, Einsicht und Auskunft
 
@@ -173,9 +157,9 @@ beschliesst:
 
 ###### § 17 e) Besondere Befugnisse
 
-<sup>1</sup> Die Leistungserbringenden legen die Preise gemäss § 11 Abs. 2 fest.
+<sup>1</sup> … \*
 
-<sup>2</sup> Sie haben im Rahmen der übertragenen Aufgaben Verfügungskompetenz.
+<sup>2</sup> Die Leistungserbringenden haben im Rahmen der übertragenen Aufgaben Verfügungskompetenz. \*
 
 # 5. Schulsozialarbeit
 
@@ -376,12 +360,17 @@ Trivigno
 | 15.09.2021 | 01.01.2022 | § 10 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2021/18-11 |
 | 07.09.2022 | 01.01.2023 | § 10 Abs. 1, lit. b<sup>bis</sup>) | geändert | 2022/15-07 |
 | 07.09.2022 | 01.01.2023 | § 37 Abs. 2 | eingefügt | 2022/15-07 |
+| 13.03.2024 | 01.07.2024 | § 4 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 11 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 17 Abs. 1 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 17 Abs. 2 | geändert | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2017 | 01.01.2018 | Erstfassung | 2017/8-03 |
+| § 4 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 4 Abs. 1 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 5 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 5 Abs. 1, lit. a) | 29.04.2020 | 01.08.2020 | aufgehoben | 2020/9-07 |
@@ -390,6 +379,9 @@ Trivigno
 | § 10 Abs. 3, lit. e) | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 10 Abs. 3, lit. f) | 27.02.2019 | 01.05.2019 | eingefügt | 2019/2-03 |
 | § 10 Abs. 5 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
+| § 11 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 17 Abs. 1 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 17 Abs. 2 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 24 Abs. 2, lit. a) | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 37 Abs. 2 | 07.09.2022 | 01.01.2023 | eingefügt | 2022/15-07 |
 
