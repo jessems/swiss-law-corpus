@@ -3,1082 +3,453 @@ jurisdiction: "AG"
 number: "122.600"
 title: "Einführungsgesetz zum Ausländerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5282/de"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.600/versions/3562/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1414"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.600
 
-Einführungsgesetz zum Ausländerrecht (EGAR)
-Vom 25. November 2008 (Stand 1. Januar 2013)
+Einführungsgesetz zum Ausländerrecht
+
+(EGAR)
+
+Vom 25.11.2008 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005 1) sowie § 78 Abs. 1 der Kantonsverfassung,
+
+gestützt auf Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^1] sowie § 78 Abs. 1 der Kantonsverfassung,
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
-Geltungsbereich
-1
-Dieses Gesetz regelt das Verfahren im Ausländerrecht sowie die Massnahmen zur
-Integration der Ausländerinnen und Ausländer. *
-§ 2
-Allgemeine Verfahrensvorschriften
-Unter Vorbehalt abweichender Bestimmungen dieses Gesetzes gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2).
-2
-In ausländerrechtlichen Verfahren vor Verwaltungsgericht gelten keine Rechtsstillstandsfristen. *
-1
-
-2. Zuständigkeit
-§ 3
-Amt für Migration und Integration Kanton Aargau (MIKA) *
-1
-Das Amt für Migration und Integration Kanton Aargau (MIKA) ist erstinstanzlich
-für alle ausländerrechtlichen Belange zuständig. Es führt eine Beratungsstelle, insbesondere zur Förderung der freiwilligen Rückkehr. *
-
-1)
-2)
-
-SR 142.20
-SAR 271.200
-
-* Änderungstabellen am Schluss des Erlasses
-AGS 2009 S. 62
-
-1
-
-122.600
-2
-
-Die Mitarbeitenden des MIKA haben Personen, die den ausländerrechtlichen Vorschriften zuwiderhandeln, zu verzeigen. Bei Geringfügigkeit oder wenn gegen Personen ausländischer Nationalität ausländerrechtliche Massnahmen ergriffen werden,
-kann auf eine Verzeigung verzichtet werden. *
-3
-Die Anordnung von Zwangsmassnahmen und die Gewährung des rechtlichen Gehörs in diesen Verfahren erfolgt durch vom zuständigen Departement besonders
-ermächtigte Mitarbeitende des MIKA. *
-4
-Das erstinstanzliche Verfahren ist kostenpflichtig. Der Regierungsrat legt durch
-Verordnung die durch das MIKA zu erhebenden Gebühren und Auslagen fest. *
-5
-Der Regierungsrat kann weitere Behörden bezeichnen, die zum Erlass erstinstanzlicher Verfügungen gemäss diesem Gesetz befugt sind.
-§ 4
-Kantonspolizei
-1
-Die Kantonspolizei ist zuständig für den Vollzug der behördlich angeordneten
-ausländerrechtlichen Zwangsmassnahmen.
-2
-Sie gewährt dem MIKA und dem Verwaltungsgericht die erforderliche Unterstützung und nimmt für sie Abklärungen vor. *
-3
-Der Regierungsrat kann Vorschriften über die zwangsweise Überführung von ausländischen Personen in ihr Bestimmungsland erlassen.
-§ 5
-Verwaltungsgericht *
-1
-Das Verwaltungsgericht beurteilt Beschwerden gegen Einspracheentscheide der
-Behörden gemäss § 3. *
-§ 6
-Einzelrichterliche Behörde und Stellvertretung *
-1
-Die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts ist die richterliche Behörde gemäss den Art. 70 und 73–80 AuG. *
-2
-Als Stellvertretung amtet eine nebenamtliche Richterin oder ein nebenamtlicher
-Richter der zuständigen Kammer, die beziehungsweise der über ein Anwaltspatent
-verfügt, oder eine andere Oberrichterin oder ein anderer Oberrichter des Verwaltungsgerichts. *
-
-3. Rechtsschutz
-§ 7
-Einsprache
-1
-Gegen Verfügungen des MIKA oder einer anderen vom Regierungsrat gemäss § 3
-Abs. 5 bezeichneten Behörde kann unter Vorbehalt von § 17 Abs. 2 und 4 sowie von
-§ 26 bei der verfügenden Behörde schriftlich Einsprache erhoben werden. *
-2
-Die Einsprachefrist beträgt 30 Tage seit Zustellung.
-
-2
-
-122.600
-3
-
-Die Einsprache hat aufschiebende Wirkung, wenn nicht durch besondere Vorschrift oder aus wichtigen Gründen in den Verfügungen selbst etwas anderes bestimmt wird.
-
-§ 8
-Einspracheverfahren
-Im Einspracheverfahren werden weder Gebühren erhoben noch Parteientschädigungen zugesprochen.
-2
-Bedarf es im Einspracheverfahren zusätzlicher Sachverhaltsabklärungen, sind die
-entstehenden Auslagen unabhängig vom Verfahrensausgang der Einsprecherin oder
-dem Einsprecher in Rechnung zu stellen.
-3
-Für die mutmasslichen Auslagen kann unter Ansetzung einer angemessenen Frist
-ein Kostenvorschuss erhoben werden. Wird der Kostenvorschuss nicht geleistet,
-sind die Sachverhaltsabklärungen nur durchzuführen, soweit es die öffentlichen
-Interessen erfordern.
-1
-
-§ 9
-Beschwerde
-Einspracheentscheide können innert 30 Tagen seit Zustellung mit Beschwerde an
-das Verwaltungsgericht weitergezogen werden. *
-2
-Unter Vorbehalt abweichender bundesrechtlicher Vorschriften oder Bestimmungen
-in diesem Gesetz können mit Beschwerde gerügt werden:
-a)
-Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch des Ermessens,
-b)
-unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts.
-1
-
-§ 10 *
-
-…
-
-4. Besondere Bestimmungen zu den Zwangsmassnahmen im
-Ausländerrecht
-4.1. Massnahmen und Verfahren
-§ 11
-Kurzfristige Festhaltung
-1
-Liegt ein Festhaltungsgrund gemäss Art. 73 AuG vor, kann das MIKA die kurzfristige Festhaltung der betreffenden Person durch die Kantonspolizei anordnen. *
-2
-Die Kantonspolizei ist befugt, Personen ausländischer Nationalität während maximal 24 Stunden gemäss Art. 73 Abs. 1 lit. b AuG festzuhalten. Wird die betroffene
-Person länger als vier Stunden festgehalten, bedarf es der Zustimmung einer oder
-eines Mitarbeitenden der Kantonspolizei, die oder der die Funktion eines Pikettoffiziers ausübt.
-3
-
-122.600
-3
-
-Die Kantonspolizei ordnet unverzüglich die notwendigen erkennungsdienstlichen
-Massnahmen an und meldet die kurzfristige Festhaltung ebenfalls unverzüglich, in
-der Regel schriftlich, dem MIKA, das über die Fortsetzung der kurzfristigen Festhaltung entscheidet. *
-
-§ 12
-Festnahme
-Liegt ein Haftgrund gemäss AuG vor, kann das MIKA die Festnahme der betreffenden Person durch die Kantonspolizei anordnen. *
-1
-
-§ 13
-Haftanordnung
-1
-Nach Gewährung des rechtlichen Gehörs durch das MIKA erlässt dieses unverzüglich die Haftanordnung gemäss AuG (erstmalige Anordnung oder Verlängerung)
-oder verfügt die Freilassung der betroffenen Person. Der Entscheid ist der betroffenen Person mündlich zu eröffnen. *
-2
-Über die Haftanordnung ist das Verwaltungsgericht unverzüglich zu orientieren. *
-3
-Die Haftanordnung ist anschliessend schriftlich zu begründen und unter Angabe
-von Datum und Zeit der Festnahme, des Haftgrunds sowie der massgeblichen Bestimmungen dem Verwaltungsgericht sowie der verhafteten Person zuzustellen. *
-4
-Das MIKA überweist die Akten dem Verwaltungsgericht in der Regel innert
-24 Stunden seit Haftanordnung. *
-5
-Im Fall einer Haftverlängerung hat das MIKA den Antrag zusammen mit den Akten mindestens fünf Arbeitstage vor Ablauf der bewilligten Haft einzureichen. *
-6
-Das MIKA benachrichtigt die von der beziehungsweise dem Verhafteten bezeichnete Person. *
-§ 14
-Haftüberprüfung
-Hat die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts eine mündliche Verhandlung durchzuführen, ist die Teilnahme für die
-verhaftete Person und eine Vertreterin oder einen Vertreter des MIKA obligatorisch. *
-2
-Die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts entscheidet aufgrund von Akten und Vorbringen der Parteien. Die Abnahme
-weiterer Beweise bleibt vorbehalten. *
-3
-Der Entscheid betreffend erstmalige Haftanordnung wird in der Regel mündlich
-eröffnet und den Parteien anschliessend schriftlich und begründet zugestellt. Wird
-das Verfahren schriftlich durchgeführt, erfolgt auch die Eröffnung des Entscheids
-schriftlich.
-4
-Dem schriftlich begründeten Entscheid sind ein Hinweis auf den Zeitpunkt des
-nächstmöglichen Haftentlassungsgesuchs sowie eine Rechtsmittelbelehrung beizufügen.
-1
-
-4
-
-122.600
-§ 15
-Haftentlassungsgesuch
-1
-Das Haftentlassungsgesuch ist schriftlich beim MIKA einzureichen. Auf Verlangen der verhafteten Person ist das mündliche Gesuch durch das MIKA zu Protokoll
-zu nehmen. *
-2
-Das MIKA leitet das Gesuch unverzüglich an das Verwaltungsgericht weiter und
-reicht innert vier Arbeitstagen seine Stellungnahme ein. *
-3
-Das Verfahren richtet sich sinngemäss nach § 14.
-§ 16
-Orientierungspflichten
-Wird die verhaftete Person aus der Haft entlassen, ausgeschafft oder aus medizinischen Gründen hospitalisiert, orientiert das MIKA unverzüglich das Verwaltungsgericht sowie die für den Weg- oder Ausweisungsentscheid zuständige Behörde. *
-
-1
-
-§ 17
-Ein- und Ausgrenzung
-1
-Das MIKA ist die zuständige kantonale Behörde zur Anordnung der Ein- und Ausgrenzung. *
-2
-Beschwerden gegen Ein- und Ausgrenzungsverfügungen sind innert 30 Tagen seit
-Zustellung beim Verwaltungsgericht schriftlich einzureichen. *
-3
-Frühestens sechs Monate nach Zustellung der Verfügung des MIKA oder des Entscheids der zuständigen Oberrichterin oder des zuständigen Oberrichter des Verwaltungsgerichts kann die betroffene Person beim MIKA ein begründetes Gesuch um
-Aufhebung oder Änderung der Verfügung einreichen. Wesentliche Änderungen der
-Verhältnisse können jederzeit geltend gemacht werden. *
-4
-Die betroffene Person kann gegen den Entscheid des MIKA über das Gesuch innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erheben. *
-5
-Die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts entscheidet in der Regel aufgrund der Akten. Sie oder er kann weitere Beweise abnehmen und eine Verhandlung durchführen. *
-§ 18
-Durchsuchung von Personen und Sachen
-1
-Das MIKA ist zuständige kantonale Behörde zur Anordnung von Personen- und
-Sachdurchsuchungen. Es beauftragt die Kantonspolizei mit dem Vollzug. *
-§ 19
-Hausdurchsuchungen
-Das MIKA kann beim Verwaltungsgericht Antrag auf Anordnung einer Hausdurchsuchung stellen. Die zuständige Oberrichterin oder der zuständige Oberrichter entscheidet in der Regel aufgrund der Akten und beauftragt die Kantonspolizei
-mit dem Vollzug. Die Kantonspolizei entscheidet aufgrund der angetroffenen Situation über den Beizug von Drittpersonen. *
-1
-
-5
-
-122.600
-4.2. Haftvollzug
-§ 20
-Garantierte Rechte
-1
-Die inhaftierten Personen haben unter Vorbehalt von § 21 das Recht auf
-a)
-täglich mindestens eine Stunde Aufenthalt im Freien, in der Regel im Spazierhof der Vollzugsanstalt, erstmals am Tag nach der Inhaftierung,
-b)
-unbeschränkten und unkontrollierten mündlichen und schriftlichen Verkehr
-(Telefongespräche, Briefe und Besuche) mit der Rechtsvertreterin oder dem
-Rechtsvertreter,
-c)
-unbeschränkten und unkontrollierten Briefverkehr mit Verwandten und weiteren Betreuungs- und Bezugspersonen,
-d)
-in der Regel drei Mal pro Woche eine Stunde unbeaufsichtigte Besuche von
-Personen gemäss Litera c,
-e)
-nicht überwachte Telefongespräche im Rahmen der Hausordnung mit Personen gemäss Litera c,
-f)
-medizinische und seelsorgerische Betreuung,
-g)
-möglichst uneingeschränkte soziale Kontakte mit anderen inhaftierten Personen, die sich in der gleichen Vollzugsanstalt in Administrativhaft befinden.
-2
-Die Kosten für Schreibmaterial, Porto und Telefongespräche gehen zulasten der
-inhaftierten Person. Bei Mittellosigkeit kann die Haftvollzugsbehörde Ausnahmen
-bewilligen, um angemessene Aussenkontakte zu ermöglichen.
-§ 21
-Einschränkung der garantierten Rechte
-Einschränkungen der garantierten Rechte sind durch das MIKA anzuordnen. Sie
-sind unter Vorbehalt von § 23 nur so weit zulässig, als es die Sicherheit, insbesondere die Fluchtverhinderung, erfordert. *
-2
-Die Haftvollzugsbehörde kann Besucherinnen und Besucher sowie Pakete und
-Briefe auf Gegenstände überprüfen lassen, welche die Sicherheit der inhaftierten
-Personen und des Personals gefährden oder zur Flucht dienen können.
-1
-
-§ 22
-Beschäftigung
-Der inhaftierten Person ist, soweit möglich, spätestens nach 14 Tagen Haft, eine
-geeignete Beschäftigung anzubieten.
-2
-Mit Ausnahme des Hausdiensts ist die inhaftierte Person nicht zur Arbeit verpflichtet.
-1
-
-§ 23
-Disziplinarwesen
-Verstösse der inhaftierten Person gegen die Anstaltsordnung und gegen Anordnungen der Anstaltsorgane im Einzelfall können disziplinarisch bestraft werden.
-
-1
-
-6
-
-122.600
-2
-
-Die Haftvollzugsbehörde kann folgende Disziplinarmassnahmen verfügen:
-a)
-Schriftlicher Verweis,
-b)
-Versetzung in eine andere Zelle,
-c)
-Verweigerung, Beschränkung oder Entzug des Bücher- und Zeitungsbezugs
-sowie des Radio- und TV-Konsums.
-3
-Das MIKA kann folgende Disziplinarstrafen verfügen: *
-a)
-Verweigerung, Beschränkung oder Entzug des Besuchsrechts und des Telefonverkehrs gegenüber Verwandten und weiteren Betreuungs- und Bezugspersonen gemäss § 20 Abs. 1 lit. c,
-b)
-Einschliessung von maximal fünf Tagen.
-4
-Die gleichzeitige Anordnung mehrerer Disziplinarmassnahmen oder Disziplinarstrafen ist zulässig.
-§ 24
-Vollzugskosten
-1
-Verfügt die inhaftierte Person über die entsprechenden finanziellen Mittel, sind ihr
-die Vollzugskosten ganz oder teilweise aufzuerlegen.
-2
-Die nach Abzug von Bundesbeiträgen verbleibenden Vollzugskosten der Haft trägt
-der Kanton.
-
-4.3. Rechtsschutz im Rahmen des Haftvollzugs
-§ 25
-
-Beschwerde beim Amt für Migration und Integration Kanton Aargau (MIKA) *
-1
-Gegen Verfügungen, Handlungen und Unterlassungen der Haftvollzugsbehörde
-und des Vollzugspersonals kann die inhaftierte Person innert zehn Tagen ab Zustellung der Verfügung, ab Vornahme der letzten Handlung oder, bei Unterlassungen,
-ab dem Zeitpunkt der gebotenen Handlung, beim MIKA Beschwerde führen. *
-2
-Das MIKA holt eine Stellungnahme der Haftvollzugsbehörde ein und entscheidet
-unter Vorbehalt von § 26 endgültig. *
-§ 26
-Beschwerde beim Verwaltungsgericht *
-Gegen Verfügungen und Beschwerdeentscheide des MIKA, die Disziplinarstrafen
-gemäss § 23 Abs. 3 lit. b, garantierte Rechte gemäss § 20 oder verfassungsmässige
-Rechte betreffen, kann die inhaftierte Person innert zehn Tagen seit Zustellung beim
-Verwaltungsgericht Beschwerde führen. *
-2
-Die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts ist nicht an die Beschwerdebegehren gebunden. Sie oder er überprüft auch die
-Handhabung des Ermessens. *
-1
-
-7
-
-122.600
-4.4. Amtliche Rechtsvertretung, Verfahrenskosten
-§ 27
-
-Bestellung einer Rechtsvertreterin oder eines Rechtsvertreters von Amtes
-wegen
-1
-Der betroffenen Person, die noch keine selbstgewählte Rechtsvertretung hat, ist
-eine amtliche Rechtsvertreterin oder ein amtlicher Rechtsvertreter zu bestellen,
-wenn sie angesichts der Schwere der drohenden Freiheitsbeschränkung ihre Interessen nicht genügend zu wahren vermag oder andere Umstände eine amtliche Vertretung erfordern.
-2
-Eine amtliche Rechtsvertreterin oder ein amtlicher Rechtsvertreter muss dann bestellt werden, wenn das MIKA eine Haftanordnung für eine Dauer von mehr als
-30 Tagen erlässt oder eine Haftverlängerung verfügt. *
-3
-Die Entschädigung der amtlichen Rechtsvertreterin oder des amtlichen Rechtsvertreters richtet sich nach den Bestimmungen des Dekrets über die Entschädigung der
-Anwälte (Anwaltstarif) vom 10. November 1987 1) über das Honorar in Verwaltungssachen. Sie kann von der betroffenen Person ganz oder teilweise zurückgefordert werden, falls diese in günstigen finanziellen Verhältnissen lebt und sich die
-Freiheitsbeschränkung als rechtmässig erweist.
-§ 28
-Verfahrenskosten
-1
-Erstinstanzliche Verfahren im Bereich der Zwangsmassnahmen, einschliesslich
-Haftüberprüfungen, sind unentgeltlich. *
-2
-Bei Haftentlassungsgesuchen und in Beschwerdeverfahren kann von der Erhebung
-von Verfahrenskosten abgesehen werden, wenn die Einbringlichkeit der Forderung
-von vornherein unmöglich erscheint.
-
-5. Massnahmen zur Integration
-§ 29
-Grundsatz
-1
-Der Kanton richtet im Rahmen der Erfüllung seiner Aufgaben für die Massnahmen
-zur Integration von Ausländerinnen und Ausländern finanzielle Beiträge aus.
-2
-Der Regierungsrat kann eine Kommission für die Beratung in migrationspolitischen Fragen einsetzen.
-3
-Voraussetzungen und Verfahren bei der Ausrichtung von Beiträgen sowie die Organisation und Aufgaben der Migrationskommission werden durch Verordnung
-geregelt.
-
-1)
-
-8
-
-SAR 291.150
-
-122.600
-§ 30
-Mitverantwortung
-1
-Ausländerinnen und Ausländer sind verpflichtet, sich die für Arbeit und Bildung
-sowie für Kontakte mit Gesellschaft und Behörden notwendigen Deutschkenntnisse
-anzueignen und sich mit den gesellschaftlichen Verhältnissen und Lebensbedingungen in der Schweiz vertraut zu machen.
-2
-Bei der Ausübung des Ermessens durch die Behörden wird der Integrationsgrad
-der Ausländerinnen und Ausländer berücksichtigt. Erteilung und Verlängerung einer
-Aufenthaltsbewilligung können im Rahmen des übergeordneten Rechts mit der Bedingung verknüpft werden, dass ein Sprach- und/oder Integrationskurs erfolgreich
-absolviert wird. Dies gilt auch für Bewilligungen im Rahmen des Familiennachzugs.
-3
-Die Einzelheiten des Kursbesuchs werden in einer Integrationsvereinbarung geregelt. Die Teilnehmenden tragen die Kurskosten entsprechend ihrer wirtschaftlichen
-Leistungsfähigkeit.
-
-6. … *
-§ 31 *
-
-…
-
-§ 32 *
-
-…
-
-§ 33 *
-
-…
-
-§ 34 *
-
-…
-
-§ 35 *
-
-…
-
-§ 36 *
-
-…
-
-§ 37 *
-
-…
-
-§ 38 *
-
-…
-
-§ 39 *
-
-…
-
-§ 40 *
-
-…
-
-9
-
-122.600
-7. Schlussbestimmung
-§ 41
-Publikation und Inkrafttreten
-1
-Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
-nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+# 1. Allgemeine Bestimmungen
+
+###### § 1 Geltungsbereich
+
+<sup>1</sup> Dieses Gesetz regelt das Verfahren im Ausländerrecht sowie die Massnahmen zur Integration der Ausländerinnen und Ausländer. \*
+
+###### § 2 Allgemeine Verfahrensvorschriften
+
+<sup>1</sup> Unter Vorbehalt abweichender Bestimmungen dieses Gesetzes gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2].
+
+<sup>2</sup> In ausländerrechtlichen Verfahren vor Verwaltungsgericht gelten keine Rechtsstillstandsfristen. \*
+
+# 2. Zuständigkeit
+
+###### § 3 Amt für Migration und Integration Kanton Aargau (MIKA) \*
+
+<sup>1</sup> Das Amt für Migration und Integration Kanton Aargau (MIKA) ist erstinstanzlich für alle ausländerrechtlichen Belange zuständig. Es führt eine Beratungsstelle, insbesondere zur Förderung der freiwilligen Rückkehr. \*
+
+<sup>2</sup> Die Mitarbeitenden des MIKA haben Personen, die den ausländerrechtlichen Vorschriften zuwiderhandeln, zu verzeigen. Bei Geringfügigkeit oder wenn gegen Personen ausländischer Nationalität ausländerrechtliche Massnahmen ergriffen werden, kann auf eine Verzeigung verzichtet werden. \*
+
+<sup>3</sup> Die Anordnung von Zwangsmassnahmen und die Gewährung des rechtlichen Gehörs in diesen Verfahren erfolgt durch vom zuständigen Departement besonders ermächtigte Mitarbeitende des MIKA. \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> Der Regierungsrat kann weitere Behörden bezeichnen, die zum Erlass erstinstanzlicher Verfügungen gemäss diesem Gesetz befugt sind.
+
+###### § 4 Kantonspolizei
+
+<sup>1</sup> Die Kantonspolizei ist zuständig für den Vollzug der behördlich angeordneten ausländerrechtlichen Zwangsmassnahmen.
+
+<sup>2</sup> Sie gewährt dem MIKA und dem Verwaltungsgericht die erforderliche Unterstützung und nimmt für sie Abklärungen vor. \*
+
+<sup>3</sup> Der Regierungsrat kann Vorschriften über die zwangsweise Überführung von ausländischen Personen in ihr Bestimmungsland erlassen.
+
+###### § 5 Verwaltungsgericht \*
+
+<sup>1</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Einspracheentscheide der Behörden gemäss § 3. \*
+
+###### § 6 Einzelrichterliche Behörde und Stellvertretung \*
+
+<sup>1</sup> Die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts ist die richterliche Behörde gemäss den Art. 70 und 73–80 AuG. \*
+
+<sup>2</sup> Als Stellvertretung amtet eine nebenamtliche Richterin oder ein nebenamtlicher Richter der zuständigen Kammer, die beziehungsweise der über ein Anwaltspatent verfügt, oder eine andere Oberrichterin oder ein anderer Oberrichter des Verwaltungsgerichts. \*
+
+# 3. Rechtsschutz
+
+###### § 7 Einsprache
+
+<sup>1</sup> Gegen Verfügungen des MIKA oder einer anderen vom Regierungsrat gemäss § 3 Abs. 5 bezeichneten Behörde kann unter Vorbehalt von § 17 Abs. 2 und 4 sowie von § 26 bei der verfügenden Behörde schriftlich Einsprache erhoben werden. \*
+
+<sup>2</sup> Die Einsprachefrist beträgt 30 Tage seit Zustellung.
+
+<sup>3</sup> Die Einsprache hat aufschiebende Wirkung, wenn nicht durch besondere Vorschrift oder aus wichtigen Gründen in den Verfügungen selbst etwas anderes bestimmt wird.
+
+###### § 8 Einspracheverfahren
+
+<sup>1</sup> Im Einspracheverfahren werden weder Gebühren erhoben noch Parteientschädigungen zugesprochen.
+
+<sup>2</sup> Bedarf es im Einspracheverfahren zusätzlicher Sachverhaltsabklärungen, sind die entstehenden Auslagen unabhängig vom Verfahrensausgang der Einsprecherin oder dem Einsprecher in Rechnung zu stellen.
+
+<sup>3</sup> … \*
+
+###### § 9 Beschwerde
+
+<sup>1</sup> Einspracheentscheide können innert 30 Tagen seit Zustellung mit Beschwerde an das Verwaltungsgericht weitergezogen werden. \*
+
+<sup>2</sup> Unter Vorbehalt abweichender bundesrechtlicher Vorschriften oder Bestimmungen in diesem Gesetz können mit Beschwerde gerügt werden:
+
+- a) Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch des Ermessens,
+- b) unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts.
+
+###### § 10 \* …
+
+# 4. Besondere Bestimmungen zu den Zwangsmassnahmen im Ausländerrecht
+
+## 4.1. Massnahmen und Verfahren
+
+###### § 11 Kurzfristige Festhaltung
+
+<sup>1</sup> Liegt ein Festhaltungsgrund gemäss Art. 73 AuG vor, kann das MIKA die kurzfristige Festhaltung der betreffenden Person durch die Kantonspolizei anordnen. \*
+
+<sup>2</sup> Die Kantonspolizei ist befugt, Personen ausländischer Nationalität während maximal 24 Stunden gemäss Art. 73 Abs. 1 lit. b AuG festzuhalten. Wird die betroffene Person länger als vier Stunden festgehalten, bedarf es der Zustimmung einer oder eines Mitarbeitenden der Kantonspolizei, die oder der die Funktion eines Pikettoffiziers ausübt.
+
+<sup>3</sup> Die Kantonspolizei ordnet unverzüglich die notwendigen erkennungsdienstlichen Massnahmen an und meldet die kurzfristige Festhaltung ebenfalls unverzüglich, in der Regel schriftlich, dem MIKA, das über die Fortsetzung der kurzfristigen Festhaltung entscheidet. \*
+
+###### § 12 Festnahme
+
+<sup>1</sup> Liegt ein Haftgrund gemäss AuG vor, kann das MIKA die Festnahme der betreffenden Person durch die Kantonspolizei anordnen. \*
+
+###### § 13 Haftanordnung
+
+<sup>1</sup> Nach Gewährung des rechtlichen Gehörs durch das MIKA erlässt dieses unverzüglich die Haftanordnung gemäss AuG (erstmalige Anordnung oder Verlängerung) oder verfügt die Freilassung der betroffenen Person. Der Entscheid ist der betroffenen Person mündlich zu eröffnen. \*
+
+<sup>2</sup> Über die Haftanordnung ist das Verwaltungsgericht unverzüglich zu orientieren. \*
+
+<sup>3</sup> Die Haftanordnung ist anschliessend schriftlich zu begründen und unter Angabe von Datum und Zeit der Festnahme, des Haftgrunds sowie der massgeblichen Bestimmungen dem Verwaltungsgericht sowie der verhafteten Person zuzustellen. \*
+
+<sup>4</sup> Das MIKA überweist die Akten dem Verwaltungsgericht in der Regel innert 24 Stunden seit Haftanordnung. \*
+
+<sup>5</sup> Im Fall einer Haftverlängerung hat das MIKA den Antrag zusammen mit den Akten mindestens fünf Arbeitstage vor Ablauf der bewilligten Haft einzureichen. \*
+
+<sup>6</sup> Das MIKA benachrichtigt die von der beziehungsweise dem Verhafteten bezeichnete Person. \*
+
+###### § 14 Haftüberprüfung
+
+<sup>1</sup> Hat die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts eine mündliche Verhandlung durchzuführen, ist die Teilnahme für die verhaftete Person und eine Vertreterin oder einen Vertreter des MIKA obligatorisch. \*
+
+<sup>2</sup> Die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts entscheidet aufgrund von Akten und Vorbringen der Parteien. Die Abnahme weiterer Beweise bleibt vorbehalten. \*
+
+<sup>3</sup> Der Entscheid betreffend erstmalige Haftanordnung wird in der Regel mündlich eröffnet und den Parteien anschliessend schriftlich und begründet zugestellt. Wird das Verfahren schriftlich durchgeführt, erfolgt auch die Eröffnung des Entscheids schriftlich.
+
+<sup>4</sup> Dem schriftlich begründeten Entscheid sind ein Hinweis auf den Zeitpunkt des nächstmöglichen Haftentlassungsgesuchs sowie eine Rechtsmittelbelehrung beizufügen.
+
+###### § 15 Haftentlassungsgesuch
+
+<sup>1</sup> Das Haftentlassungsgesuch ist schriftlich beim MIKA einzureichen. Auf Verlangen der verhafteten Person ist das mündliche Gesuch durch das MIKA zu Protokoll zu nehmen. \*
+
+<sup>2</sup> Das MIKA leitet das Gesuch unverzüglich an das Verwaltungsgericht weiter und reicht innert vier Arbeitstagen seine Stellungnahme ein. \*
+
+<sup>3</sup> Das Verfahren richtet sich sinngemäss nach § 14.
+
+###### § 16 Orientierungspflichten
+
+<sup>1</sup> Wird die verhaftete Person aus der Haft entlassen, ausgeschafft oder aus medizinischen Gründen hospitalisiert, orientiert das MIKA unverzüglich das Verwaltungsgericht sowie die für den Weg- oder Ausweisungsentscheid zuständige Behörde. \*
+
+###### § 17 Ein- und Ausgrenzung
+
+<sup>1</sup> Das MIKA ist die zuständige kantonale Behörde zur Anordnung der Ein- und Ausgrenzung. \*
+
+<sup>2</sup> Beschwerden gegen Ein- und Ausgrenzungsverfügungen sind innert 30 Tagen seit Zustellung beim Verwaltungsgericht schriftlich einzureichen. \*
+
+<sup>3</sup> Frühestens sechs Monate nach Zustellung der Verfügung des MIKA oder des Entscheids der zuständigen Oberrichterin oder des zuständigen Oberrichter des Verwaltungsgerichts kann die betroffene Person beim MIKA ein begründetes Gesuch um Aufhebung oder Änderung der Verfügung einreichen. Wesentliche Änderungen der Verhältnisse können jederzeit geltend gemacht werden. \*
+
+<sup>4</sup> Die betroffene Person kann gegen den Entscheid des MIKA über das Gesuch innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erheben. \*
+
+<sup>5</sup> Die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts entscheidet in der Regel aufgrund der Akten. Sie oder er kann weitere Beweise abnehmen und eine Verhandlung durchführen. \*
+
+###### § 18 Durchsuchung von Personen und Sachen
+
+<sup>1</sup> Das MIKA ist zuständige kantonale Behörde zur Anordnung von Personen- und Sachdurchsuchungen. Es beauftragt die Kantonspolizei mit dem Vollzug. \*
+
+###### § 19 Hausdurchsuchungen
+
+<sup>1</sup> Das MIKA kann beim Verwaltungsgericht Antrag auf Anordnung einer Hausdurchsuchung stellen. Die zuständige Oberrichterin oder der zuständige Oberrichter entscheidet in der Regel aufgrund der Akten und beauftragt die Kantonspolizei mit dem Vollzug. Die Kantonspolizei entscheidet aufgrund der angetroffenen Situation über den Beizug von Drittpersonen. \*
+
+## 4.2. Haftvollzug
+
+###### § 20 Garantierte Rechte
+
+<sup>1</sup> Die inhaftierten Personen haben unter Vorbehalt von § 21 das Recht auf
+
+- a) täglich mindestens eine Stunde Aufenthalt im Freien, in der Regel im Spazierhof der Vollzugsanstalt, erstmals am Tag nach der Inhaftierung,
+- b) unbeschränkten und unkontrollierten mündlichen und schriftlichen Verkehr (Telefongespräche, Briefe und Besuche) mit der Rechtsvertreterin oder dem Rechtsvertreter,
+- c) unbeschränkten und unkontrollierten Briefverkehr mit Verwandten und weiteren Betreuungs- und Bezugspersonen,
+- d) in der Regel drei Mal pro Woche eine Stunde unbeaufsichtigte Besuche von Personen gemäss Litera c,
+- e) nicht überwachte Telefongespräche im Rahmen der Hausordnung mit Personen gemäss Litera c,
+- f) medizinische und seelsorgerische Betreuung,
+- g) möglichst uneingeschränkte soziale Kontakte mit anderen inhaftierten Personen, die sich in der gleichen Vollzugsanstalt in Administrativhaft befinden.
+
+<sup>2</sup> Die Kosten für Schreibmaterial, Porto und Telefongespräche gehen zulasten der inhaftierten Person. Bei Mittellosigkeit kann die Haftvollzugsbehörde Ausnahmen bewilligen, um angemessene Aussenkontakte zu ermöglichen.
+
+###### § 21 Einschränkung der garantierten Rechte
+
+<sup>1</sup> Einschränkungen der garantierten Rechte sind durch das MIKA anzuordnen. Sie sind unter Vorbehalt von § 23 nur so weit zulässig, als es die Sicherheit, insbesondere die Fluchtverhinderung, erfordert. \*
+
+<sup>2</sup> Die Haftvollzugsbehörde kann Besucherinnen und Besucher sowie Pakete und Briefe auf Gegenstände überprüfen lassen, welche die Sicherheit der inhaftierten Personen und des Personals gefährden oder zur Flucht dienen können.
+
+###### § 22 Beschäftigung
+
+<sup>1</sup> Der inhaftierten Person ist, soweit möglich, spätestens nach 14 Tagen Haft, eine geeignete Beschäftigung anzubieten.
+
+<sup>2</sup> Mit Ausnahme des Hausdiensts ist die inhaftierte Person nicht zur Arbeit verpflichtet.
+
+###### § 23 Disziplinarwesen
+
+<sup>1</sup> Verstösse der inhaftierten Person gegen die Anstaltsordnung und gegen Anordnungen der Anstaltsorgane im Einzelfall können disziplinarisch bestraft werden.
+
+<sup>2</sup> Die Haftvollzugsbehörde kann folgende Disziplinarmassnahmen verfügen:
+
+- a) Schriftlicher Verweis,
+- b) Versetzung in eine andere Zelle,
+- c) Verweigerung, Beschränkung oder Entzug des Bücher- und Zeitungsbezugs sowie des Radio- und TV-Konsums.
+
+<sup>3</sup> Das MIKA kann folgende Disziplinarstrafen verfügen: \*
+
+- a) Verweigerung, Beschränkung oder Entzug des Besuchsrechts und des Telefonverkehrs gegenüber Verwandten und weiteren Betreuungs- und Bezugspersonen gemäss § 20 Abs. 1 lit. c,
+- b) Einschliessung von maximal fünf Tagen.
+
+<sup>4</sup> Die gleichzeitige Anordnung mehrerer Disziplinarmassnahmen oder Disziplinarstrafen ist zulässig.
+
+###### § 24 Vollzugskosten
+
+<sup>1</sup> Verfügt die inhaftierte Person über die entsprechenden finanziellen Mittel, sind ihr die Vollzugskosten ganz oder teilweise aufzuerlegen.
+
+<sup>2</sup> Die nach Abzug von Bundesbeiträgen verbleibenden Vollzugskosten der Haft trägt der Kanton.
+
+## 4.3. Rechtsschutz im Rahmen des Haftvollzugs
+
+###### § 25 Beschwerde beim Amt für Migration und Integration Kanton Aargau (MIKA) \*
+
+<sup>1</sup> Gegen Verfügungen, Handlungen und Unterlassungen der Haftvollzugsbehörde und des Vollzugspersonals kann die inhaftierte Person innert zehn Tagen ab Zustellung der Verfügung, ab Vornahme der letzten Handlung oder, bei Unterlassungen, ab dem Zeitpunkt der gebotenen Handlung, beim MIKA Beschwerde führen. \*
+
+<sup>2</sup> Das MIKA holt eine Stellungnahme der Haftvollzugsbehörde ein und entscheidet unter Vorbehalt von § 26 endgültig. \*
+
+###### § 26 Beschwerde beim Verwaltungsgericht \*
+
+<sup>1</sup> Gegen Verfügungen und Beschwerdeentscheide des MIKA, die Disziplinarstrafen gemäss § 23 Abs. 3 lit. b, garantierte Rechte gemäss § 20 oder verfassungsmässige Rechte betreffen, kann die inhaftierte Person innert zehn Tagen seit Zustellung beim Verwaltungsgericht Beschwerde führen. \*
+
+<sup>2</sup> Die zuständige Oberrichterin oder der zuständige Oberrichter des Verwaltungsgerichts ist nicht an die Beschwerdebegehren gebunden. Sie oder er überprüft auch die Handhabung des Ermessens. \*
+
+## 4.4. Amtliche Rechtsvertretung, Verfahrenskosten
+
+###### § 27 Bestellung einer Rechtsvertreterin oder eines Rechtsvertreters von Amtes wegen
+
+<sup>1</sup> Der betroffenen Person, die noch keine selbstgewählte Rechtsvertretung hat, ist eine amtliche Rechtsvertreterin oder ein amtlicher Rechtsvertreter zu bestellen, wenn sie angesichts der Schwere der drohenden Freiheitsbeschränkung ihre Interessen nicht genügend zu wahren vermag oder andere Umstände eine amtliche Vertretung erfordern.
+
+<sup>2</sup> Eine amtliche Rechtsvertreterin oder ein amtlicher Rechtsvertreter muss dann bestellt werden, wenn das MIKA eine Haftanordnung für eine Dauer von mehr als 30 Tagen erlässt oder eine Haftverlängerung verfügt. \*
+
+<sup>3</sup> Die Entschädigung der amtlichen Rechtsvertreterin oder des amtlichen Rechtsvertreters richtet sich nach den Bestimmungen des Dekrets über die Entschädigung der Anwälte (Anwaltstarif) vom 10. November 1987[^3] über das Honorar in Verwaltungssachen. Sie kann von der betroffenen Person ganz oder teilweise zurückgefordert werden, falls diese in günstigen finanziellen Verhältnissen lebt und sich die Freiheitsbeschränkung als rechtmässig erweist.
+
+###### § 28 Verfahrenskosten
+
+<sup>1</sup> Erstinstanzliche Verfahren im Bereich der Zwangsmassnahmen, einschliesslich Haftüberprüfungen, sind unentgeltlich. \*
+
+<sup>2</sup> … \*
+
+# 5. Massnahmen zur Integration
+
+###### § 29 Grundsatz
+
+<sup>1</sup> Der Kanton richtet im Rahmen der Erfüllung seiner Aufgaben für die Massnahmen zur Integration von Ausländerinnen und Ausländern finanzielle Beiträge aus.
+
+<sup>2</sup> Der Regierungsrat kann eine Kommission für die Beratung in migrationspolitischen Fragen einsetzen.
+
+<sup>3</sup> Voraussetzungen und Verfahren bei der Ausrichtung von Beiträgen sowie die Organisation und Aufgaben der Migrationskommission werden durch Verordnung geregelt.
+
+###### § 30 Mitverantwortung
+
+<sup>1</sup> Ausländerinnen und Ausländer sind verpflichtet, sich die für Arbeit und Bildung sowie für Kontakte mit Gesellschaft und Behörden notwendigen Deutschkenntnisse anzueignen und sich mit den gesellschaftlichen Verhältnissen und Lebensbedingungen in der Schweiz vertraut zu machen.
+
+<sup>2</sup> Bei der Ausübung des Ermessens durch die Behörden wird der Integrationsgrad der Ausländerinnen und Ausländer berücksichtigt. Erteilung und Verlängerung einer Aufenthaltsbewilligung können im Rahmen des übergeordneten Rechts mit der Bedingung verknüpft werden, dass ein Sprach- und/oder Integrationskurs erfolgreich absolviert wird. Dies gilt auch für Bewilligungen im Rahmen des Familiennachzugs.
+
+<sup>3</sup> Die Einzelheiten des Kursbesuchs werden in einer Integrationsvereinbarung geregelt. Die Teilnehmenden tragen die Kurskosten entsprechend ihrer wirtschaftlichen Leistungsfähigkeit.
+
+# 6. … \*
+
+###### § 31 \* …
+
+###### § 32 \* …
+
+###### § 33 \* …
+
+###### § 34 \* …
+
+###### § 35 \* …
+
+###### § 36 \* …
+
+###### § 37 \* …
+
+###### § 38 \* …
+
+###### § 39 \* …
+
+###### § 40 \* …
+
+# 7. Schlussbestimmung
+
+###### § 41 Publikation und Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Aarau, 25. November 2008
 
 Präsident des Grossen Rats
-MARKWALDER
+
+Markwalder
+
 Protokollführer
-SCHMID
 
-Datum der Veröffentlichung: 5. Januar 2009
-Ablauf der Referendumsfrist: 6. April 2009
-Inkrafttreten: 1. Mai 2009 1)
+Schmid
 
-1)
+*Datum der Veröffentlichung: 5. Januar 2009*
 
-10
+*Ablauf der Referendumsfrist: 6. April 2009*
 
-RRB vom 11. März 2009
+*Inkrafttreten: 1. Mai 2009*[^4]
 
-122.600
+2009 S. 62
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 25.11.2008 | 01.05.2009 | Erlass | Erstfassung | 2009 S. 62 |
+| 06.12.2011 | 01.01.2013 | § 1 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 3 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 3 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 3 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 3 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 3 Abs. 4 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 4 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 5 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 6 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 6 Abs. 2 | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 9 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 10 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 11 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 11 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 12 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 4 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 5 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 6 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 14 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 14 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 15 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 15 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 16 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 4 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 5 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 18 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 19 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 21 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 23 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 25 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 25 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 25 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 26 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 26 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 26 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 27 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 28 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | Titel 6. | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 31 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 32 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 33 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 34 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 35 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 36 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 37 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 38 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 39 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 40 | aufgehoben | 2012/5-02 |
+| 19.09.2023 | 01.07.2024 | § 3 Abs. 4 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 8 Abs. 3 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 13 Abs. 4 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 28 Abs. 2 | aufgehoben | 2024/04-01 |
 
-Element
-§ 1 Abs. 1
-§ 2 Abs. 2
-§3
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 4
-§ 4 Abs. 2
-§5
-§ 5 Abs. 1
-§6
-§ 6 Abs. 1
-§ 6 Abs. 2
-§ 7 Abs. 1
-§ 9 Abs. 1
-§ 10
-§ 11 Abs. 1
-§ 11 Abs. 3
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13 Abs. 4
-§ 13 Abs. 5
-§ 13 Abs. 6
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 17 Abs. 3
-§ 17 Abs. 4
-§ 17 Abs. 5
-§ 18 Abs. 1
-§ 19 Abs. 1
-§ 21 Abs. 1
-§ 23 Abs. 3
-§ 25
-§ 25 Abs. 1
-§ 25 Abs. 2
-§ 26
-§ 26 Abs. 1
-§ 26 Abs. 2
-§ 27 Abs. 2
-§ 28 Abs. 1
-Titel 6.
-§ 31
-§ 32
-§ 33
-§ 34
-§ 35
-§ 36
-§ 37
-§ 38
-§ 39
-§ 40
+# Änderungstabelle - Nach Paragraph
 
-Änderung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.11.2008 | 01.05.2009 | Erstfassung | 2009 S. 62 |
+| § 1 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 2 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 3 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 3 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 3 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 3 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 3 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 3 Abs. 4 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 4 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 5 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 6 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 6 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 6 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 7 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 8 Abs. 3 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 9 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 10 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 11 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 11 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 12 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 13 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 13 Abs. 6 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 14 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 14 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 15 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 15 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 16 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 18 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 19 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 21 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 23 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 25 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 25 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 25 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 26 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 26 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 26 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 27 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 28 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 28 Abs. 2 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| Titel 6. | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 31 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 32 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 33 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 34 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 35 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 36 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 37 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 38 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 39 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 40 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 
-AGS Fundstelle
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-
-11
-
-122.600
-
-Änderungstabelle - Nach Paragraph
-Element
-§ 1 Abs. 1
-§ 2 Abs. 2
-§3
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 4
-§ 4 Abs. 2
-§5
-§ 5 Abs. 1
-§6
-§ 6 Abs. 1
-§ 6 Abs. 2
-§ 7 Abs. 1
-§ 9 Abs. 1
-§ 10
-§ 11 Abs. 1
-§ 11 Abs. 3
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13 Abs. 4
-§ 13 Abs. 5
-§ 13 Abs. 6
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 17 Abs. 3
-§ 17 Abs. 4
-§ 17 Abs. 5
-§ 18 Abs. 1
-§ 19 Abs. 1
-§ 21 Abs. 1
-§ 23 Abs. 3
-§ 25
-§ 25 Abs. 1
-§ 25 Abs. 2
-§ 26
-§ 26 Abs. 1
-§ 26 Abs. 2
-§ 27 Abs. 2
-§ 28 Abs. 1
-Titel 6.
-§ 31
-§ 32
-§ 33
-§ 34
-§ 35
-§ 36
-§ 37
-§ 38
-§ 39
-§ 40
-
-12
-
-Beschluss
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-
-Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Änderung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-AGS Fundstelle
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
+[^1]: SR 142.20
+[^2]: SAR 271.200
+[^3]: SAR 291.150
+[^4]: RRB vom 11. März 2009
