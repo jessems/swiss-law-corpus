@@ -3,23 +3,21 @@ jurisdiction: "AI"
 number: "810.014"
 title: "Arbeitszeitreglement"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/810.014/versions/1893/show_as_json"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/244336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33289"
-format: "lexwork"
+format: "pdf-tagged"
 ---
-
-810.014
 
 Arbeitszeitreglement
 
-vom 07.01.2021 (Stand 01.01.2021)
+vom 7. Januar 2021 (Stand 1. Juli 2024)
 
 Der Verwaltungsrat des Gesundheitszentrums Appenzell
 
 erlässt gestützt auf Art. 7 Abs. 2 des Gesetzes über das Gesundheitszentrum Appenzell vom 29. April 2018 (abgekürzt GGZ) das folgende Arbeitszeitreglement:
 
-# I. Allgemeines
+I. Allgemeines
 
 ###### Art. 1 Geltungsbereich und Grundsatz
 
@@ -39,8 +37,9 @@ erlässt gestützt auf Art. 7 Abs. 2 des Gesetzes über das Gesundheitszentrum A
 
 <sup>2</sup> Die Jahressollarbeitszeit basiert auf folgenden durchschnittlichen wöchentlichen Sollarbeitszeiten:
 
-- a) Ärztinnen und Ärzte
-- b) Übrige Mitarbeitende
+- a) \* Fachärztinnen und Fachärzte 50 Stunden
+- a <sup>bis</sup>) \* Assistenzärztinnen und Assistenzärzte 46 Stunden, einschliesslich 4 Stunden strukturierte Weiterbildung
+- b) Übrige Mitarbeitende 42.5 Stunden
 
 <sup>3</sup> Die durchschnittliche tägliche Sollarbeitszeit beträgt ein Fünftel der durchschnittlichen wöchentlichen Sollarbeitszeit.
 
@@ -56,9 +55,9 @@ erlässt gestützt auf Art. 7 Abs. 2 des Gesetzes über das Gesundheitszentrum A
 
 Bei Arbeitspensen von
 
-- a) mehr als 5.5 Stunden/Tag
-- b) mehr als 7 Stunden/Tag
-- c) mehr als 9 Stunden/Tag
+- a) mehr als 5.5 Stunden/Tag Mindestpause: 15 Minuten
+- b) mehr als 7 Stunden/Tag Mindestpause: 30 Minuten
+- c) mehr als 9 Stunden/Tag Mindestpause: 60 Minuten
 
 <sup>2</sup> Für die Bemessung der Pause ist die durchschnittliche tägliche Arbeitszeit massgebend. Die Pausen sind um die Mitte der Arbeitszeit anzusetzen. Pausen von mehr als einer halben Stunde dürfen aufgeteilt werden. Entsteht vor oder nach einer Pause eine Teilarbeitsperiode von mehr als 5.5 Stunden, ist für diese eine zusätzliche Pause nach Abs. 1 zu beziehen. Die Mindestpausen nach Abs. 1 sind zwingend zu beziehen und werden in jedem Fall in diesem Umfang von der Arbeitszeit abgezogen.
 
@@ -78,15 +77,15 @@ Bei Arbeitspensen von
 
 ###### Art. 6 Umkleidezeit
 
-<sup>1</sup> Die Zeit, die die Mitarbeitenden benötigen, um in den Räumlichkeiten des Arbeitgebers die Dienstkleider zu wechseln, wird pauschal mit insgesamt 10 Minuten (2 x 5 Minuten) pro Tag an die Arbeitszeit angerechnet.
+<sup>1</sup> Schreibt der Arbeitgeber vor, dass Dienstkleider zu tragen sind, wird die Zeit, die die Mitarbeitenden benötigen, um in den Räumlichkeiten des Arbeitgebers die Dienstkleider zu wechseln, pauschal mit insgesamt 10 Minuten (2 x 5 Minuten) pro Tag an die Arbeitszeit angerechnet. \*
 
 ###### Art. 7 Stillzeit
 
 <sup>1</sup> Den stillenden Mitarbeiterinnen werden die für das Stillen oder für das Abpumpen der Milch erforderlichen Zeit frei gegeben. Davon wird im 1. Lebensjahr des Kindes als Arbeitszeit angerechnet:
 
-- a) bei einer täglichen Arbeitszeit von 4 Stunden:
-- b) bei einer täglichen Arbeitszeit von mehr als 4 Stunden:
-- c) bei einer täglichen Arbeitszeit von mehr als 7 Stunden:
+- a) bei einer täglichen Arbeitszeit von 4 Stunden: 30 Minuten
+- b) bei einer täglichen Arbeitszeit von mehr als 4 Stunden: 60 Minuten
+- c) bei einer täglichen Arbeitszeit von mehr als 7 Stunden: 90 Minuten
 
 ###### Art. 8 Anrechnung bezahlte Absenzen
 
@@ -102,7 +101,7 @@ Bei Arbeitspensen von
 
 <sup>3</sup> Der Arbeitgeber ist jederzeit - auch kurzfristig - berechtigt, den Ausgleich von Mehrstunden anzuordnen. Der Arbeitgeber ist jederzeit - auch kurzfristig - berechtigt, Minusstunden oder- soweit für den Mitarbeitenden zumutbar, das Nacharbeiten von Minusstunden anzuordnen.
 
-# II. Besondere Arbeitszeiten, Lohnzulagen und Zeitzuschläge
+II. Besondere Arbeitszeiten, Lohnzulagen und Zeitzuschläge
 
 ###### Art. 10 Allgemeines
 
@@ -114,11 +113,11 @@ Bei Arbeitspensen von
 
 <sup>1</sup> Es werden folgende Lohnzulagen pro Arbeitsstunde, bzw. Zeitzuschläge für Arbeit während den nachfolgend definierten besonderen Arbeitszeiten ausgerichtet:
 
-| Besondere Arbeitszeiten (Arbeitszeitkategorien) | Lohnzulage pro Arbeitsstunde (CHF brutto) | Zeitzuschlag |
+| Besondere Arbeitszeiten (Arbeitszeitkategorien) | Lohnzulage pro Arbeitsstunde (Fr. brutto) \* | Zeitzuschlag |
 |---|---|---|
-| Nacht (19:00 bis 7:00 Uhr) | 6.20 | - |
+| Nacht (19:00 bis 7:00 Uhr) | 6.80 \* | - |
 | Nacht (22:30 bis 7:00 Uhr) | - | 10% |
-| Samstag, Sonntag, Feiertag (7:00 bis 19:00 Uhr) | 6.20 | - |
+| Samstag, Sonntag, Feiertag (7:00 bis 19:00 Uhr) | 6.80 \* | - |
 
 <sup>2</sup> Eine Kumulation einer Lohnzulage einer Arbeitszeitkategorie mit einer Lohnzulage einer anderen Arbeitszeitkategorie ist ausgeschlossen.
 
@@ -130,7 +129,7 @@ Bei Arbeitspensen von
 
 ###### Art. 13 Pikettbereitschaft und -einsatz
 
-<sup>1</sup> Die Pikettbereitschaft, das heisst die Bereitschaft, in der Freizeit und ausserhalb der Räumlichkeiten des Arbeitgebers während eines bestimmten Zeitraums für den Arbeitgeber erreichbar zu sein, um Piketteinsätze zu leisten, wird mit einer Lohnzulage von brutto CHF 3.20 pro Stunde, in der Pikettbereitschaft geleistet wird, vergütet.
+<sup>1</sup> Die Pikettbereitschaft, das heisst die Bereitschaft, in der Freizeit und ausserhalb der Räumlichkeiten des Arbeitgebers während eines bestimmten Zeitraums für den Arbeitgeber erreichbar zu sein, um Piketteinsätze zu leisten, wird mit einer Lohnzulage von brutto Fr. 3.20 pro Stunde, in der Pikettbereitschaft geleistet wird, vergütet. \*
 
 <sup>2</sup> Die im Rahmen des Pikettdienstes ausserhalb der Räumlichkeiten des Arbeitgebers zur Verfügung gestellte Zeit wird soweit an die Arbeitszeit angerechnet, als die Mitarbeitenden tatsächlich zur Arbeit herangezogen werden und einen Piketteinsatz zu leisten haben. Eine allfällige Wegzeit zu und von der Arbeit ist in diesem Fall an die Arbeitszeit anzurechnen. Die Interventionszeit (Zeitspanne zwischen dem Einsatzaufruf an die Mitarbeitenden und ihrem Eintreffen am Arbeitsort) wird vom Arbeitgeber angeordnet.
 
@@ -164,7 +163,7 @@ Bei Arbeitspensen von
 
 <sup>2</sup> Der Ferienzuschlag auf den Lohnzulagen nach Art. 15 Abs. 2 wird separat ausgewiesen und zusammen mit den Lohnzulagen laufend ausbezahlt. Für den Ferienbezug werden keine Lohnzulagen ausbezahlt.
 
-# III. Einsatzpläne, Anordnung der Arbeitszeit und Arbeitszeiterfassung
+III. Einsatzpläne, Anordnung der Arbeitszeit und Arbeitszeiterfassung
 
 ###### Art. 17 Einsatzpläne und Anordnung der Arbeitszeit
 
@@ -178,11 +177,11 @@ Bei Arbeitspensen von
 
 <sup>1</sup> Die Mitarbeitenden erfassen die Arbeitszeit nach den Weisungen des Arbeitgebers.
 
-<sup>2</sup> Die Mitglieder der Geschäftsleitung und der ärztlichen Leitung sind nicht verpflichtet, die Arbeitszeit zu erfassen.
+<sup>2</sup> Die Mitglieder der Geschäftsleitung und die Fachärztinnen und Fachärzte sind nicht verpflichtet, die Arbeitszeit zu erfassen. \*
 
-# IV. Zeitsaldi
+IV. Zeitsaldi
 
-## A. Geschäftsleitung und ärztliche Leitung
+A. Geschäftsleitung \*
 
 ###### Art. 19 Zeitsaldo per 31. Dezember
 
@@ -196,11 +195,11 @@ Bei Arbeitspensen von
 
 <sup>2</sup> Per Beendigung des Arbeitsverhältnisses ausgewiesene Minusstunden werden vom Lohn abgezogen, sofern die Minusstunden von den Mitarbeitenden zu verantworten sind. Sind die Minusstunden nicht von den Mitarbeitenden zu verantworten, verfallen sie zulasten des Arbeitgebers.
 
-## B. Mitarbeitende (ohne Geschäftsleitung und ärztliche Leitung)
+B. Mitarbeitende (ohne Geschäftsleitung) \*
 
 ###### Art. 21 Zeitsaldo per 31. Dezember
 
-<sup>1</sup> Per 31. Dezember bestehende Mehrstunden werden im Umfang von maximal 50 Mehrstunden auf das Folgejahr übertragen und sind so rasch wie möglich durch Freizeit von gleicher Dauer zu auszugleichen. Die 50 Mehrstunden übersteigenden Mehrstunden werden auf der Basis des Monatsgrundlohnes (brutto), ohne Anteil 13. Monatslohn, ohne Lohnzulagen und ohne Zuschlag im Januar des Folgejahrs ausbezahlt. Die Auszahlung muss vorgängig durch die Geschäftsleitung genehmigt werden.
+<sup>1</sup> Per 31. Dezember bestehende Mehrstunden werden im Umfang von maximal 50 Mehrstunden auf das Folgejahr übertragen und sind bis Ende März durch Freizeit von gleicher Dauer auszugleichen. Die 50 Mehrstunden übersteigenden Mehrstunden werden auf der Basis des Monatsgrundlohnes (brutto), ohne Anteil 13. Monatslohn, ohne Lohnzulagen und ohne Zuschlag im Januar des Folgejahrs ausbezahlt. Die Auszahlung muss vorgängig durch die Geschäftsleitung genehmigt werden. \*
 
 <sup>2</sup> Per 31. Dezember bestehende Minusstunden werden im Umfang von maximal 50 Minusstunden auf das Folgejahr übertragen und sind so rasch wie möglich nachzuarbeiten. Die 50 Minusstunden übersteigenden Minusstunden werden vom Lohn abgezogen, sofern sie von den Mitarbeitenden zu verantworten sind. Sind die 50 Minusstunden übersteigenden Minusstunden nicht von den Mitarbeitenden zu verantworten, verfallen sie zulasten des Arbeitgebers.
 
@@ -212,7 +211,7 @@ Bei Arbeitspensen von
 
 <sup>2</sup> Per Beendigung des Arbeitsverhältnisses bestehende Minusstunden werden vom Lohn abgezogen, sofern die Minusstunden von den Mitarbeitenden zu verantworten sind. Sind die Minusstunden nicht von den Mitarbeitenden zu verantworten, verfallen sie zulasten des Arbeitgebers.
 
-# V. Schlussbestimmungen
+V. Schlussbestimmungen
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
@@ -222,16 +221,36 @@ Bei Arbeitspensen von
 
 <sup>1</sup> Dieser Beschluss tritt unter Vorbehalt der Genehmigung durch die Standeskommission am 1. Januar 2021 in Kraft.
 
-cGS 2020-59
-
-# Änderungstabelle – Nach Beschluss
+Änderungstabelle – Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 07.01.2021 | 01.01.2021 | Erlass | Erstfassung | 2020-59 |
+| 06.05.2024 | 01.07.2024 | Art. 2 Abs. 2, a) | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Art. 2 Abs. 2, a <sup>bis</sup>) | eingefügt | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Art. 6 Abs. 1 | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Art. 11 Abs. 1, Tabelle, "Nacht (19:00 bis 7:00 Uhr)" / "Lohnzulage pro Arbeitsstunde (Fr. brutto)" | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Art. 11 Abs. 1, Tabelle, "Lohnzulage pro Arbeitsstunde (Fr. brutto)" | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Art. 11 Abs. 1, Tabelle, "Samstag, Sonntag, Feiertag (7:00 bis 19:00 Uhr)" / "Lohnzulage pro Arbeitsstunde (Fr. brutto)" | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Art. 13 Abs. 1 | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Art. 18 Abs. 2 | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Titel A. | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Titel B. | geändert | 2024-12 |
+| 06.05.2024 | 01.07.2024 | Art. 21 Abs. 1 | geändert | 2024-12 |
 
-# Änderungstabelle – Nach Artikel
+Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 07.01.2021 | 01.01.2021 | Erstfassung | 2020-59 |
+| Art. 2 Abs. 2, a) | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Art. 2 Abs. 2, a <sup>bis</sup>) | 06.05.2024 | 01.07.2024 | eingefügt | 2024-12 |
+| Art. 6 Abs. 1 | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Art. 11 Abs. 1, Tabelle, "Nacht (19:00 bis 7:00 Uhr)" / "Lohnzulage pro Arbeitsstunde (Fr. brutto)" | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Art. 11 Abs. 1, Tabelle, "Lohnzulage pro Arbeitsstunde (Fr. brutto)" | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Art. 11 Abs. 1, Tabelle, "Samstag, Sonntag, Feiertag (7:00 bis 19:00 Uhr)" / "Lohnzulage pro Arbeitsstunde (Fr. brutto)" | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Art. 13 Abs. 1 | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Art. 18 Abs. 2 | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Titel A. | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Titel B. | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
+| Art. 21 Abs. 1 | 06.05.2024 | 01.07.2024 | geändert | 2024-12 |
