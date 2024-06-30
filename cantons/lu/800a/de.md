@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/237143/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "pdf"
 ---
 
 Nr. 800a
 Spitalgesetz
-vom 11. September 2006 (Stand 1. September 2021)
+vom 11. September 2006 (Stand 1. Juli 2024)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 27. September 20051,
@@ -96,7 +96,11 @@ Bedarf angemessenen Zahl von medizinischem Fachpersonal,
 c.
 Bereitschaft, die Daten gemäss § 6i betreffend das für einen Leistungsauftrag in
 Frage kommende Leistungsspektrum zur Verfügung zu stellen.
+2bis
+Während seiner Geltungsdauer richtet sich die Förderung der Ausbildung in Pflege
+HF und in Pflege FH nach dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege vom 16. Dezember 20224. *
 3
+
 Ausnahmsweise können auch Spitäler und Geburtshäuser in die Spitalliste aufgenommen werden, welche die Anforderungen nach Absatz 2b und c zwar nicht erfüllen, aber
 zur Sicherstellung der Spitalversorgung erforderlich sind. Ergeben sich daraus für das
 Spital oder Geburtshaus finanzielle Vorteile, kann zum Ausgleich eine Ersatzabgabe
@@ -104,20 +108,21 @@ verlangt werden.
 4
 
 Auf der Spitalliste wird für jedes Listenspital mindestens das Leistungsspektrum aufgeführt, das dem Leistungsauftrag nach § 5 Absatz 1 entspricht.
+3
+4
+
+SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 810
+
+Nr. 800a
+
+3
 
 § 5*
 
 Leistungsaufträge
 Der Regierungsrat erteilt jedem Listenspital einen Leistungsauftrag mit dem zu erbringenden Leistungsspektrum.
 1
-
-3
-
-SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 800a
-
-3
 
 2
 
@@ -235,7 +240,7 @@ Nr. 800a
 Die Einwohnergemeinden beteiligen sich pauschal an den Kosten der sozialpsychiatrischen Leistungen der Listenspitäler, soweit im Leistungsauftrag dafür eine Abgeltung
 über die gemeinwirtschaftlichen Leistungen vorgesehen ist und die sozialpsychiatrischen
 Leistungen einen Zusammenhang mit der persönlichen Sozialhilfe im Sinn der §§ 24 ff.
-des Sozialhilfegesetzes vom 16. März 20154 aufweisen. Der Regierungsrat regelt die
+des Sozialhilfegesetzes vom 16. März 20155 aufweisen. Der Regierungsrat regelt die
 Einzelheiten durch Verordnung, insbesondere die Arten der sozialpsychiatrischen Leistungen, an denen sich die Gemeinden zu beteiligen haben, die Höhe der Beteiligung und
 die Aufteilung unter den Gemeinden. Er zieht die Gemeinden bei der Erarbeitung und
 Änderung des Verordnungsrechts in geeigneter Weise bei. *
@@ -264,17 +269,17 @@ Es sorgt für ein Leistungsmonitoring und ein Kodiercontrolling.
 Datenschutz
 Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält,
 kommen bei der Bearbeitung von Personendaten die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli
-19905 zur Anwendung. *
+19906 zur Anwendung. *
 1
 
 2
 
 Das medizinische Personal der Listenspitäler ist in Bezug auf die Datenbekanntgabe
-nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches6 befreit, soweit es diesem untersteht.
+nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches7 befreit, soweit es diesem untersteht.
 
-4
 5
 6
+7
 
 SRL Nr. 892
 SRL Nr. 38
@@ -318,7 +323,7 @@ c.
 Qualitätsberichte der Listenspitäler.
 2
 Die Behörden gemäss § 6h dürfen die Personendaten gemäss Absatz 1a mit den entsprechenden Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes
-vom 25. Mai 20097 abgleichen.
+vom 25. Mai 20098 abgleichen.
 1
 
 3
@@ -335,7 +340,7 @@ Datenbekanntgabe
 Der Regierungsrat und das Gesundheits- und Sozialdepartement können betriebsbezogene Daten der Listenspitäler, sofern sie von öffentlichem Interesse sind, in nichtanonymisierter Form veröffentlichen.
 1
 
-7
+8
 
 SRL Nr. 25
 
@@ -348,8 +353,8 @@ Nr. 800a
 § 7
 
 Umwandlung *
-Die selbständigen öffentlich-rechtlichen Anstalten «Luzerner Kantonsspital» und «Luzerner Psychiatrie» werden gemäss den Artikeln 99 ff. des Fusionsgesetzes vom 3. Oktober 20038 in je eine gemeinnützige Aktiengesellschaft gemäss den Artikeln 620 ff. des
-Schweizerischen Obligationenrechts (OR) vom 30. März 19119 unter der Firma «Luzerner Kantonsspital AG» mit Sitz in Luzern und unter der Firma «Luzerner Psychiatrie
+Die selbständigen öffentlich-rechtlichen Anstalten «Luzerner Kantonsspital» und «Luzerner Psychiatrie» werden gemäss den Artikeln 99 ff. des Fusionsgesetzes vom 3. Oktober 20039 in je eine gemeinnützige Aktiengesellschaft gemäss den Artikeln 620 ff. des
+Schweizerischen Obligationenrechts (OR) vom 30. März 191110 unter der Firma «Luzerner Kantonsspital AG» mit Sitz in Luzern und unter der Firma «Luzerner Psychiatrie
 AG» mit Sitz in Pfaffnau (im Folgenden Unternehmen genannt) umgewandelt. *
 1
 
@@ -391,8 +396,8 @@ b.
 im Rahmen des Gesellschaftszwecks Zweigniederlassungen und Tochtergesellschaften errichten und betreiben und sich an anderen Unternehmen beteiligen,
 c.
 im Rahmen des Gesellschaftszwecks Mittel am Kredit- und Kapitalmarkt aufnehmen sowie Grundstücke erwerben, belasten und veräussern.
-8
 9
+10
 
 SR 221.301
 SR 220
@@ -638,7 +643,7 @@ Nr. 800a
 
 Die Unternehmen versichern ihr Personal und jenes von in selbständige Tochtergesellschaften ausgegliederten Betriebsbereichen bei der Luzerner Pensionskasse im Sinn des
 Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-(BVG) vom 25. Juni 198210 gegen die wirtschaftlichen Folgen von Alter, Invalidität und
+(BVG) vom 25. Juni 198211 gegen die wirtschaftlichen Folgen von Alter, Invalidität und
 Tod. Sie können das Personal von eingegliederten Organisationen, an denen sie beteiligt
 sind, sowie in besonderen Fällen klar umschriebene Gruppen von Angestellten bei einer
 anderen Vorsorgeeinrichtung versichern. *
@@ -688,7 +693,7 @@ Staatsarchiv zur Übernahme an, sofern sie diese Dokumentationen zur Erfüllung 
 Aufgaben nicht mehr benötigt oder deren Aufbewahrungsfrist abgelaufen ist.
 1
 
-10
+11
 
 SR 831.40
 
@@ -712,7 +717,7 @@ Die Herausgabe nach Absatz 2a kann mit Rücksicht auf schutzwürdige Interessen 
 4
 
 Die Benutzung der archivierten Behandlungsdokumentationen richtet sich nach den
-Bestimmungen des Archivgesetzes vom 18. Juni 200311.
+Bestimmungen des Archivgesetzes vom 18. Juni 200312.
 5
 
 Die Luzerner Psychiatrie vernichtet Behandlungsdokumentationen nach Ablauf der
@@ -754,7 +759,7 @@ b. * …
 …*
 1
 
-11
+12
 
 SRL Nr. 585
 
@@ -769,18 +774,18 @@ Nr. 800a
 
 Aufhebung von Bestimmungen
 
-Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 198112 werden aufgehoben.
+Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 198113 werden aufgehoben.
 1
 
 § 38
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang13 geändert:
+Folgende Erlasse werden gemäss Anhang14 geändert:
 a.
-Personalgesetz vom 26. Juni 200114,
+Personalgesetz vom 26. Juni 200115,
 b.
-Finanzhaushaltgesetz vom 13. September 197715.
+Finanzhaushaltgesetz vom 13. September 197716.
 1
 
 § 39
@@ -796,20 +801,20 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten.16
+Der Regierungsrat bestimmt das Inkrafttreten.17
 
 2
 
-Das Gesetz unterliegt der Volksabstimmung.17
+Das Gesetz unterliegt der Volksabstimmung.18
 
-12
 13
-
 14
+
 15
 16
-
 17
+
+18
 
 SRL Nr. 800
 Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz
@@ -840,6 +845,7 @@ Titel 2
 Titel 2.1
 §4
 § 4a
+§ 4a Abs. 2bis
 §5
 § 5a
 § 6 Abs. 1
@@ -891,7 +897,6 @@ Titel 3.2.1
 § 13 Abs. 1, j.
 § 13 Abs. 1, k.
 § 13 Abs. 1, k.
-§ 14
 
 Beschlussdatum
 11.09.2006
@@ -902,6 +907,7 @@ Beschlussdatum
 12.09.2011
 12.09.2011
 12.09.2011
+18.03.2024
 12.09.2011
 12.09.2011
 12.09.2011
@@ -953,7 +959,6 @@ Beschlussdatum
 12.09.2011
 12.09.2011
 27.01.2020
-12.09.2011
 
 Inkrafttreten
 01.07.2007
@@ -964,6 +969,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2024
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1015,7 +1021,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.06.2020
-01.01.2012
 
 Änderung
 Erstfassung
@@ -1026,6 +1031,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1076,7 +1082,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-geändert
 geändert
 
 Fundstelle G
@@ -1088,6 +1093,7 @@ G 2011 290
 G 2011 290
 G 2011 290
 G 2011 290
+G 2024-026
 G 2011 290
 G 2011 290
 G 2011 290
@@ -1139,10 +1145,10 @@ G 2020-032
 G 2011 290
 G 2011 290
 G 2020-032
-G 2011 290
 
 16
 Element
+§ 14
 § 14 Abs. 3
 § 15
 Titel 3.2.2
@@ -1205,6 +1211,7 @@ Titel 3.8
 
 Nr. 800a
 Beschlussdatum
+12.09.2011
 27.01.2020
 27.01.2020
 27.01.2020
@@ -1266,6 +1273,7 @@ Beschlussdatum
 27.01.2020
 
 Inkrafttreten
+01.01.2012
 01.06.2020
 01.06.2020
 01.06.2020
@@ -1327,6 +1335,7 @@ Inkrafttreten
 01.06.2020
 
 Änderung
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1388,6 +1397,7 @@ aufgehoben
 geändert
 
 Fundstelle G
+G 2011 290
 G 2020-032
 G 2020-032
 G 2020-032
@@ -1824,6 +1834,7 @@ Beschlussdatum
 27.01.2020
 27.01.2020
 10.05.2021
+18.03.2024
 
 Nr. 800a
 Inkrafttreten
@@ -1886,6 +1897,7 @@ Inkrafttreten
 01.06.2020
 01.06.2020
 01.09.2021
+01.07.2024
 
 Element
 § 7 Abs. 4
@@ -1947,6 +1959,7 @@ Titel 3.8
 § 36 Abs. 3
 § 39 Abs. 1
 § 6g Abs. 1
+§ 4a Abs. 2bis
 
 Änderung
 aufgehoben
@@ -2008,6 +2021,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 G 2020-032
@@ -2069,3 +2083,4 @@ G 2020-032
 G 2020-032
 G 2020-032
 G 2021-054
+G 2024-026
