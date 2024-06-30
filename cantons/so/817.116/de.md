@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "817.116"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/237865/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/245359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16445"
 format: "pdf"
 ---
 
 817.116
 Verordnung über die Spitalliste (SpiVO)
-Vom 27. September 2011 (Stand 1. Oktober 2023)
+Vom 27. September 2011 (Stand 1. Juli 2024)
 
 Der Regierungsrat von Solothurn
 gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung (KV) vom 6. Juni
@@ -113,17 +113,19 @@ Leistungsgruppen.
 Die Beteiligung kann in Form eines eigenen Notfalldienstes oder in Zusammenarbeit mit anderen Spitälern und Geburtshäusern oder weiteren
 Leistungserbringern erfolgen. Bei Kooperationen sind entsprechende Vereinbarungen dem Departement vorzulegen.*
 § 9
-Aus- und Weiterbildung
+Aus- und Weiterbildung sowie Ausgleichszahlung*
 1
 …*
-2
-Die Beteiligung kann in Form eigener Aus- und Weiterbildungsplätze, in
-einem Ausbildungsverbund, bei welchem sich die Aus- und Weiterbildungsplätze im Kanton Solothurn befinden, oder durch Einkauf bei einem
-anderen Betrieb im Kanton Solothurn erfolgen.*
-3
-Bei der Festlegung des Bedarfs können die Empfehlungen der Berufsverbände berücksichtigt werden.
-4
-Aufwendungen im Zusammenhang mit bundesrechtlich geregelten Ausbildungsverpflichtungen können berücksichtigt werden.*
+1bis
+Die Pflicht zur Erbringung von Ausbildungsleistungen:*
+a)
+beginnt bei der Aufnahme der Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung in der ersten Jahreshälfte ab dem
+auf die Tätigkeitsaufnahme folgenden Kalenderjahr und bei der
+Aufnahme der betreffenden Tätigkeit in der zweiten Jahreshälfte ab
+dem übernächsten Kalenderjahr;
+b)
+endet mit der Aufgabe der Tätigkeit zulasten der obligatorischen
+Krankenpflegeversicherung.
 1)
 
 2
@@ -131,6 +133,24 @@ Aufwendungen im Zusammenhang mit bundesrechtlich geregelten Ausbildungsverpflich
 BGS 817.11.
 
 817.116
+Die Beteiligung kann in Form eigener Aus- und Weiterbildungsplätze, in
+einem Ausbildungsverbund, bei welchem sich die Aus- und Weiterbildungsplätze im Kanton Solothurn befinden, oder durch Einkauf bei einem
+anderen Betrieb im Kanton Solothurn erfolgen.*
+3
+Bei der Festlegung des Bedarfs können die Empfehlungen der Berufsverbände berücksichtigt werden.
+4
+Aufwendungen im Zusammenhang mit bundesrechtlich geregelten Ausbildungsverpflichtungen können berücksichtigt werden.*
+5
+Die Höhe der Ausgleichszahlung entspricht dem Betrag, der sich aus der
+Multiplikation folgender Faktoren ergibt:*
+a)
+Normansätze für die festgelegten Aus- und Weiterbildungsleistungen;
+b)
+zweifache prozentuale Differenz zwischen festgelegter und im Kalenderjahr erbrachter Aus- und Weiterbildungsleistung.
+6
+Die Pflicht zur Leistung einer Ausgleichszahlung entfällt, wenn die Differenz gemäss Absatz 5 einen Toleranzwert von 10 Prozent nicht überschreitet.*
+2
+
 § 9bis* Vollzug und Vollstreckung der Aus- und Weiterbildung
 1
 Der Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung werden
@@ -138,26 +158,30 @@ an die Stiftung OdA Gesundheit und Soziales im Kanton Solothurn (SOdAS)
 delegiert.
 2
 Das Reglement der SOdAS über die Ausbildungsverpflichtung für nichtuniversitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung
-vom 5. September 2019 für verbindlich erklärt.*
+vom 23. April 2024 für verbindlich erklärt.*
 § 9ter*
 
 Mitwirkungspflicht und Datenbearbeitung bei der Aus- und Weiterbildung
 1
-Die auf der Spitalliste aufgeführten Spitäler und Geburtshäuser mit innerkantonalem Standort sind verpflichtet, der SOdAS die für den Vollzug der
-Aus- und Weiterbildungsverpflichtung notwendigen Daten unentgeltlich
-zur Verfügung zu stellen. Sie haben insbesondere die Vollzeitstellen sowie
-die Anzahl geleisteter Ausbildungswochen pro Beruf zu melden.*
+Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem
+Standort sind verpflichtet, der SOdAS die für den Vollzug der Aus- und
+Weiterbildungsverpflichtung notwendigen Daten unentgeltlich in elektronischer Form zur Verfügung zu stellen. Sie haben insbesondere die Vollzeitäquivalente und die Anzahl geleisteter Ausbildungswochen pro Beruf zu
+melden.*
 2
-Bei Nichterfüllen der Mitwirkungspflicht trotz Mahnung wird eine Berechnung nach pflichtgemässem Ermessen vorgenommen.
+Bei Nichterfüllen der Mitwirkungspflicht trotz Mahnung wird eine Berechnung nach pflichtgemässem Ermessen vorgenommen. In diesem Rahmen können Erfahrungswerte und die Entwicklungen in den Vorjahren berücksichtigt werden.*
 3
 Die SOdAS und das Departement können zur Überprüfung der Angaben
-der Betriebe insbesondere folgende Daten unentgeltlich beziehen:
+der Betriebe insbesondere folgende Daten unentgeltlich in elektronischer
+Form beziehen:*
 a)*
-von den Spitälern und den Geburtshäusern die Stellenpläne inklusive Ausbildungsstellen bzw. -wochen und die anonymisierten Belege
-über Praktikumszuteilungen von Lernenden bzw. Studierenden ausserkantonaler Bildungsinstitutionen;
-b)
-vom Berufsbildungszentrum pro Betrieb die Anzahl Lernender der
-Sekundarstufe II und die Anzahl Studierender der Tertiärstufe.
+von den Spitälern die Stellenpläne inklusive Ausbildungsstellen bzw.
+-wochen und die anonymisierten Belege über Praktikumszuteilungen von Lernenden bzw. Studierenden ausserkantonaler Bildungsinstitutionen;
+b)* von den Berufsbildungszentren pro Betrieb die Anzahl Lernender
+der Sekundarstufe II und die Anzahl Studierender der Tertiärstufe.
+
+3
+
+817.116
 § 10
 Rechnungslegung und Rechnungskontrolle
 1
@@ -180,9 +204,6 @@ d)* die Codierung der Behandlungsfälle gemäss Swiss DRG korrekt ist
 
 …
 
-3
-
-817.116
 § 12
 Arbeitsbedingungen
 1
@@ -212,8 +233,19 @@ Implementierung von vor- und nachgelagerten Versorgungspartnern (integrierte Ver
 d)* …
 1bis
 Sie können zudem mit den in Artikel 58f der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 19952) aufgeführten Auflagen verbunden werden.*
-2
+
+1)
+2)
+
+4
+
+BGS 126.3.
+SR 832.102.
+
+817.116
 Leistungsaufträge sowie Leistungsvereinbarungen können von den Spitälern und Geburtshäusern, nach schriftlicher Ankündigung, unter Einhaltung einer sechsmonatigen Kündigungsfrist jeweils auf das Jahresende gekündigt werden.
+2
+
 § 13
 Richtlinie
 1
@@ -232,16 +264,6 @@ e)
 die Beteiligung an der Aus- und Weiterbildung;
 f)
 die Standards für die Rechnungslegung und Rechnungskontrolle.
-
-1)
-2)
-
-4
-
-BGS 126.3.
-SR 832.102.
-
-817.116
 RRB Nr. 2011/2087 vom 27. September 2011.
 Inkrafttreten am 1. Januar 2012.
 Die Einspruchsfrist ist am 2. Dezember 2011 unbenutzt abgelaufen.
@@ -526,8 +548,10 @@ Inkrafttreten
 01.10.2023
 
 06.06.2023
+18.06.2024
 
 01.10.2023
+01.07.2024
 
 Element
 § 12 Abs. 2
@@ -539,6 +563,37 @@ Element
 § 12bis Abs. 1,
 d)
 § 12bis Abs. 1bis
+§9
+
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+18.06.2024
+
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+01.07.2024
+
+§ 9 Abs. 1bis
+§ 9 Abs. 5
+§ 9 Abs. 6
+§ 9bis Abs. 2
+§ 9ter Abs. 1
+§ 9ter Abs. 2
+§ 9ter Abs. 3
+§ 9ter Abs. 3, a)
+§ 9ter Abs. 3, b)
 
 Änderung
 geändert
@@ -559,8 +614,29 @@ GS 2023, 20
 GS 2023, 20
 
 eingefügt
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS 2023, 20
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
 
 7
 
@@ -640,84 +716,84 @@ Inkrafttreten
 § 7 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 3
+§9
+
+30.04.2019
+09.05.2016
+30.04.2019
+09.05.2016
+09.05.2016
+09.05.2016
+09.05.2016
+30.04.2019
+30.04.2019
+30.04.2019
+30.04.2019
+18.06.2024
+
+01.09.2019
+01.08.2016
+01.09.2019
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.07.2024
+
 § 9 Abs. 1
+§ 9 Abs. 1bis
 § 9 Abs. 2
 § 9 Abs. 4
+§ 9 Abs. 5
+§ 9 Abs. 6
 § 9bis
+§ 9bis Abs. 2
 § 9bis Abs. 2
 § 9ter
 § 9ter Abs. 1
+§ 9ter Abs. 1
+§ 9ter Abs. 2
+§ 9ter Abs. 3
 § 9ter Abs. 3, a)
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 2, a)
-§ 10 Abs. 2, b)
-§ 10 Abs. 2, c)
-§ 10 Abs. 2, d)
-§ 11
-§ 12 Abs. 1
-§ 12 Abs. 1, a)
-§ 12 Abs. 1, b)
+§ 9ter Abs. 3, a)
 
-30.04.2019
-09.05.2016
-30.04.2019
-09.05.2016
-09.05.2016
-09.05.2016
-09.05.2016
-30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
+19.09.2017
+18.06.2024
 19.09.2017
 19.09.2017
-19.09.2017
+18.06.2024
+18.06.2024
 19.09.2017
 24.09.2019
+18.06.2024
 19.09.2017
 30.04.2019
+18.06.2024
+18.06.2024
+18.06.2024
 30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
-30.04.2019
+18.06.2024
 
-01.09.2019
-01.08.2016
-01.09.2019
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
+01.01.2018
+01.07.2024
 01.01.2018
 01.01.2018
-01.01.2018
+01.07.2024
+01.07.2024
 01.01.2018
 01.01.2020
+01.07.2024
 01.01.2018
 01.09.2019
+01.07.2024
+01.07.2024
+01.07.2024
 01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
+01.07.2024
 
 8
 
@@ -753,21 +829,21 @@ geändert
 geändert
 geändert
 geändert
+Sachüberschrift
+geändert
 aufgehoben
-geändert
-eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
-aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -802,27 +878,37 @@ GS 2019, 8
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
+GS 2024, 15
+GS 2017, 43
+GS 2024, 15
 GS 2017, 43
 GS 2017, 43
-GS 2017, 43
+GS 2024, 15
+GS 2024, 15
 GS 2017, 43
 GS 2019, 36
+GS 2024, 15
 GS 2017, 43
 GS 2019, 8
+GS 2024, 15
+GS 2024, 15
+GS 2024, 15
 GS 2019, 8
-GS 2019, 8
-GS 2019, 8
-GS 2019, 8
-GS 2019, 8
-GS 2019, 8
-GS 2019, 8
-GS 2019, 8
-GS 2019, 8
-GS 2019, 8
-GS 2019, 8
+GS 2024, 15
 
 817.116
 Element
+§ 9ter Abs. 3, b)
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 2, a)
+§ 10 Abs. 2, b)
+§ 10 Abs. 2, c)
+§ 10 Abs. 2, d)
+§ 11
+§ 12 Abs. 1
+§ 12 Abs. 1, a)
+§ 12 Abs. 1, b)
 § 12 Abs. 1, c)
 § 12 Abs. 2
 § 12bis
@@ -834,6 +920,17 @@ d)
 § 13 Abs. 2
 
 Beschluss
+18.06.2024
+30.04.2019
+30.04.2019
+30.04.2019
+30.04.2019
+30.04.2019
+30.04.2019
+30.04.2019
+30.04.2019
+30.04.2019
+30.04.2019
 30.04.2019
 30.04.2019
 30.04.2019
@@ -841,6 +938,17 @@ Beschluss
 06.06.2023
 
 Inkrafttreten
+01.07.2024
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
 01.09.2019
 01.09.2019
 01.09.2019
@@ -850,11 +958,33 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 
 GS Fundstelle
+GS 2024, 15
+GS 2019, 8
+GS 2019, 8
+GS 2019, 8
+GS 2019, 8
+GS 2019, 8
+GS 2019, 8
+GS 2019, 8
+GS 2019, 8
+GS 2019, 8
+GS 2019, 8
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
