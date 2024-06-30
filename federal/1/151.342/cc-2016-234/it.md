@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/234"
 title: "Ordinanza del DATEC del 23 marzo 2016 concernente i requisiti tecnici per una rete di trasporti pubblici conforme alle esigenze dei disabili (ORTDis)"
 short: "ORTDis"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/234/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2016-234-20201101-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/234/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2016-234-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DATEC <br>concernente i requisiti tecnici per una rete di trasport
 
 (ORTDis)
 
-del 23 marzo 2016 (Stato 1° novembre 2020)
+del 23 marzo 2016 (Stato 1° luglio 2024)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
@@ -46,20 +46,20 @@ La presente ordinanza disciplina i requisiti tecnici per la concezione conforme 
 
 <sup>1</sup> Per i requisiti generali relativi alla concezione di costruzioni e impianti conforme alle esigenze dei disabili è determinante la norma SN 521 500 / SIA 500 «Edifici senza ostacoli», edizione del 2009[^5].
 
-<sup>2</sup> Per i requisiti generali relativi alla concezione di veicoli conforme alle esigenze dei disabili è determinante il regolamento (UE) n. 1300/2014[^6]. Una valutazione della conformità da parte di un apposito organismo è necessaria solo per i veicoli che circolano su tratte interoperabili di cui all’articolo 15*a*capoverso 1 lettera a Oferr[^7]. Per gli altri veicoli il richiedente può attestare la conformità mediante una dichiarazione di conformità.[^8]
+<sup>2</sup> Per i requisiti generali relativi alla concezione di veicoli conforme alle esigenze dei disabili è determinante il regolamento (UE) n. 1300/2014[^6].[^7] Una valutazione della conformità da parte di un apposito organismo è necessaria solo per i veicoli che circolano su tratte interoperabili di cui all’articolo 15*a*capoverso 1 lettera a Oferr[^8]. Per gli altri veicoli il richiedente può attestare la conformità mediante una dichiarazione di conformità.[^9]
 
 <sup>3</sup>
 
 Requisiti ulteriori e in deroga alle presenti disposizioni, relativi ai trasporti ferroviari, tranviari e su vie d’acqua sono definiti nei seguenti atti normativi:
 
-- a. disposizioni d’esecuzione del 15 dicembre 1983[^9] dell’ordinanza sulle ferrovie;
-- b. articolo 6 capoverso 2 dell’ordinanza del 14 marzo 1994[^10] sulla costruzione dei battelli.
+- a. disposizioni d’esecuzione del 15 dicembre 1983[^10] dell’ordinanza sulle ferrovie;
+- b. articolo 6 capoverso 2 dell’ordinanza del 14 marzo 1994[^11] sulla costruzione dei battelli.
 
 ###### Art. 3 Posti di parcheggio per disabili motori
 
 <sup>1</sup>
 
-Qualora siano disponibili parcheggi per vetture nei pressi delle fermate, occorre riservare un certo numero di posti di parcheggio per disabili motori secondo l’articolo 65 capoverso 5 dell’ordinanza del 5 settembre 1979[^11] sulla segnaletica stradale. Il numero dei posti riservati ai disabili motori deve essere di:
+Qualora siano disponibili parcheggi per vetture nei pressi delle fermate, occorre riservare un certo numero di posti di parcheggio per disabili motori secondo l’articolo 65 capoverso 5 dell’ordinanza del 5 settembre 1979[^12] sulla segnaletica stradale. Il numero dei posti riservati ai disabili motori deve essere di:
 
 - a. 1 posto in parcheggi con al massimo 50 posti per vetture;
 - b. 2 posti in parcheggi con 51–150 posti per vetture;
@@ -69,9 +69,9 @@ Qualora siano disponibili parcheggi per vetture nei pressi delle fermate, occorr
 
 <sup>2</sup> I posti di parcheggio riservati ai disabili motori devono trovarsi nei pressi dell’accesso principale della fermata.
 
-###### Art. 4[^12] Contrasto, proprietà antiscivolo e caratteristiche ottiche
+###### Art. 4[^13] Contrasto, proprietà antiscivolo e caratteristiche ottiche
 
-<sup>1</sup> I requisiti materiali relativi al contrasto sono retti dalla norma SN EN 16584‑1:2017[^13].
+<sup>1</sup> I requisiti materiali relativi al contrasto sono retti dalla norma SN EN 16584‑1:2017[^14].
 
 <sup>2</sup> I requisiti relativi alle *proprietà* antiscivolo e alle caratteristiche ottiche sono retti dalla norma SN EN 16584-3:2017.
 
@@ -79,13 +79,13 @@ Qualora siano disponibili parcheggi per vetture nei pressi delle fermate, occorr
 
 <sup>1</sup> Le informazioni acustiche per gli utenti devono essere ben comprensibili per gli audiolesi; in particolare, gli spazi riservati ai viaggiatori devono disporre di un’adeguata sonorizzazione. Se necessario, le informazioni devono essere ripetute o, su richiesta, poter essere riascoltate.
 
-<sup>2</sup> I sistemi d’informazione e di comunicazione per gli utenti e i sistemi di chiamata d’emergenza devono essere reperibili, individuabili e utilizzabili da parte degli audiolesi e degli ipovedenti. I requisiti materiali relativi all’informazione e alla comunicazione per gli utenti come pure i sistemi di chiamata d’emergenza sono retti dalla norma SN EN 16584-2:2017[^14].[^15]
+<sup>2</sup> I sistemi d’informazione e di comunicazione per gli utenti e i sistemi di chiamata d’emergenza devono essere reperibili, individuabili e utilizzabili da parte degli audiolesi e degli ipovedenti. I requisiti materiali relativi all’informazione e alla comunicazione per gli utenti come pure i sistemi di chiamata d’emergenza sono retti dalla norma SN EN 16584-2:2017[^15].[^16]
 
 <sup>3</sup> Le soluzioni alternative per l’informazione e la comunicazione per gli utenti e per i sistemi di chiamata d’emergenza devono essere utilizzabili in particolare mediante piccoli apparecchi disponibili sul mercato, quali i telefoni mobili.
 
 <sup>4</sup> Per le altre informazioni statiche, tranne che per i cartelli con i nomi delle stazioni, le dimensioni delle maiuscole devono essere di almeno 25 mm per ogni metro di distanza di lettura; i pittogrammi come pure i dati concernenti i binari e i settori devono avere una grandezza di almeno 60 mm per ogni metro di distanza in caso di proiezione verticale all’asse visivo; in caso di proiezione non verticale, la grandezza aumenta di conseguenza. Per distanza di lettura, misurata sulla linea visuale, si intende il punto più vicino in cui è possibile leggere le informazioni con un angolo di lettura di 45 gradi al massimo sul piano orizzontale e a un’altezza di 160 cm.
 
-<sup>5</sup> Gli orari esposti alle pareti e altre informazioni statiche di questo tipo devono essere sistemati in modo tale che la prima riga in alto si trovi a un’altezza massima di 160 cm. Le dimensioni delle maiuscole devono essere di almeno 4 mm (16 punti). È possibile derogare dalle disposizioni sopra citate, qualora siano disponibili schermi a una distanza adeguata.[^16]
+<sup>5</sup> Gli orari esposti alle pareti e altre informazioni statiche di questo tipo devono essere sistemati in modo tale che la prima riga in alto si trovi a un’altezza massima di 160 cm. Le dimensioni delle maiuscole devono essere di almeno 4 mm (16 punti). È possibile derogare dalle disposizioni sopra citate, qualora siano disponibili schermi a una distanza adeguata.[^17]
 
 <sup>6</sup> Di regola, gli schermi installati in luoghi importanti per l’orientamento nelle fermate devono essere sistemati in modo tale che la prima riga in alto si trovi a un’altezza massima di 160 cm. Nel caso in cui nello stesso luogo si trovino più schermi con le stesse informazioni, almeno uno di essi deve soddisfare tale condizione.
 
@@ -97,7 +97,7 @@ Qualora siano disponibili parcheggi per vetture nei pressi delle fermate, occorr
 
 <sup>1</sup> Nelle fermate di maggiori dimensioni e in quelle con coincidenze rilevanti devono essere apposte sui corrimano, in luoghi importanti per l’orientamento, informazioni con scrittura in rilievo e, per quanto possibile, anche in Braille, concernenti il numero del binario, i settori del marciapiede e se necessario altre mete importanti quali le uscite della stazione.
 
-<sup>2</sup> Nelle fermate di maggiori dimensioni e in quelle con percorsi complessi occorre posare un sistema di guida tattile conformemente alla norma SN 640 852 «Taktil-visuelle Markierungen für blinde und sehbehinderte Fussgänger» dell’Associazione svizzera dei professionisti della strada e dei trasporti (VSS), edizione di maggio 2005[^17]*,*e stabilire un punto d’incontro.
+<sup>2</sup> Nelle fermate di maggiori dimensioni e in quelle con percorsi complessi occorre posare un sistema di guida tattile conformemente alla norma SN 640 852 «Taktil-visuelle Markierungen für blinde und sehbehinderte Fussgänger» dell’Associazione svizzera dei professionisti della strada e dei trasporti (VSS), edizione di maggio 2005[^18]*,*e stabilire un punto d’incontro.
 
 <sup>3</sup> Gli stand d’informazione e altri elementi sporgenti, situati nelle aree destinate agli utenti, devono essere dotati di elementi adeguati ai non vedenti quali uno zoccolo o una soletta. Le ampie superfici vetrate devono essere provviste, se necessario, di segnalazioni visive adatte agli ipovedenti.
 
@@ -117,9 +117,9 @@ Se è possibile dal punto di vista dell’esercizio, gli accessi ai marciapiedi 
 
 ###### Art. 9 Pulsanti per l’apertura delle porte e la richiesta di fermata, segnali di avvertimento chiusura porte
 
-<sup>1</sup> I requisiti relativi ai pulsanti per l’apertura delle porte dei veicoli sono retti dalla norma SN EN 16584‑2:2017[^18]. Una valutazione della conformità da parte di un apposito organismo è necessaria solo per i veicoli che circolano su tratte interoperabili. Per gli altri veicoli sottoposti ad autorizzazione il richiedente può attestare la conformità mediante una dichiarazione di conformità.[^19]
+<sup>1</sup> I requisiti relativi ai pulsanti per l’apertura delle porte dei veicoli sono retti dalla norma SN EN 16584‑2:2017[^19]. Una valutazione della conformità da parte di un apposito organismo è necessaria solo per i veicoli che circolano su tratte interoperabili. Per gli altri veicoli sottoposti ad autorizzazione il richiedente può attestare la conformità mediante una dichiarazione di conformità.[^20]
 
-<sup>2</sup> I pulsanti per la richiesta di fermata devono segnalare, se necessario, la richiesta di fermata al personale viaggiante e confermare la segnalazione in modo ottico e acustico nell’area per i passeggeri. Ai posti per le sedie a rotelle sui veicoli non ferroviari, al posto del dispositivo di richiesta di aiuto di cui al regolamento (UE) n. 1300/2014[^20], possono essere installati pulsanti per la richiesta di fermata.[^21]
+<sup>2</sup> I pulsanti per la richiesta di fermata devono segnalare, se necessario, la richiesta di fermata al personale viaggiante e confermare la segnalazione in modo ottico e acustico nell’area per i passeggeri. Ai posti per le sedie a rotelle sui veicoli non ferroviari, al posto del dispositivo di richiesta di aiuto di cui al regolamento (UE) n. 1300/2014[^21], possono essere installati pulsanti per la richiesta di fermata.[^22]
 
 <sup>3</sup> Nel caso in cui il personale di un veicolo che circola su una tratta non interoperabile non possa controllare visivamente tutte le porte dei veicoli a ogni fermata, quando le porte sono sbloccate i non vedenti devono poter reperire, mediante un segnale acustico discreto, un numero adeguato di pulsanti per l’apertura delle porte situati sui fianchi del veicolo.
 
@@ -145,15 +145,15 @@ Se è possibile dal punto di vista dell’esercizio, gli accessi ai marciapiedi 
 
 <sup>3</sup> Qualora sia necessario trasportare sedie a rotelle munite di dispositivi elettrici di traino agganciabili o elettroscooter per disabili, la superficie d’imbarco per sedie a rotelle deve essere larga almeno 200 cm.
 
-###### Art. 12[^22] Segnaletica orizzontale nei trasporti con autobus e filobus
+###### Art. 12[^23] Segnaletica orizzontale nei trasporti con autobus e filobus
 
-Alle fermate, all’altezza della prima porta del veicolo e a una distanza di 30–45 cm dal bordo del marciapiede, è necessario posare segnalazioni tattili e ottiche per gli ipovedenti e i non vedenti di lunghezza di almeno 90 cm e larghezza conforme alla norma SN 640 852[^23].
+Alle fermate, all’altezza della prima porta del veicolo e a una distanza di 30–45 cm dal bordo del marciapiede, è necessario posare segnalazioni tattili e ottiche per gli ipovedenti e i non vedenti di lunghezza di almeno 90 cm e larghezza conforme alla norma SN 640 852[^24].
 
 ###### Art. 13 Salita e discesa di persone in sedia a rotelle o con deambulatore
 
 Nei trasporti con autobus e filobus occorre garantire la salita e la discesa:
 
-- a.[^24] alle persone in sedia a rotelle o con deambulatore, prevedendo tra il marciapiede e l’area d’imbarco del veicolo un divario verticale e orizzontale per l’accesso a livello conformi al numero 2.3 dell’allegato al regolamento (UE) n. 1300/2014[^25];
+- a.[^25] alle persone in sedia a rotelle o con deambulatore, prevedendo tra il marciapiede e l’area d’imbarco del veicolo un divario verticale e orizzontale per l’accesso a livello conformi al numero 2.3 dell’allegato al regolamento (UE) n. 1300/2014[^26];
 - b. alle persone in sedia a rotelle, prevedendo una rampa mobile o vincolata al veicolo, un elevatore o un’altra soluzione tecnica.
 
 ###### Art. 14 Veicoli e attrezzatura dei veicoli
@@ -162,7 +162,7 @@ Nei trasporti con autobus e filobus occorre garantire la salita e la discesa:
 
 <sup>2</sup>
 
-I veicoli di tutte le categorie devono soddisfare i requisiti di cui all’allegato 8 del regolamento n. 107 della Commissione economica per l’Europa delle Nazioni Unite[^26] (UNECE). Sono fatte salve le seguenti deroghe (i numeri dell’allegato 8 sono riportati tra parentesi):[^27]
+I veicoli di tutte le categorie devono soddisfare i requisiti di cui all’allegato 8 del regolamento n. 107 della Commissione economica per l’Europa delle Nazioni Unite[^27] (UNECE). Sono fatte salve le seguenti deroghe (i numeri dell’allegato 8 sono riportati tra parentesi):[^28]
 
 - a. la pendenza di rampe mobili o vincolate al veicolo può raggiungere il 18 per cento al massimo se il personale di servizio presta assistenza per la salita e la discesa dal veicolo (n. 3.11.4.1.3);
 - b. i sedili riservati ai disabili devono poter essere utilizzati anche da persone con ridotta capacità motoria per motivi di età e vanno adeguatamente segnalati (n. 3.2);
@@ -175,12 +175,13 @@ I veicoli di tutte le categorie devono soddisfare i requisiti di cui all’alleg
   - 5. i comandi alle porte sono facoltativi (n. 3.9);
 - d. nei veicoli della classe M3 è sufficiente un sedile riservato ai disabili (n. 3.2);
 - e. le sedie a rotelle vanno assicurate mediante una cintura di sicurezza agganciata a un punto adatto della sedia a rotelle;
-- f.[^28] nei veicoli della categoria M3 con lunghezza superiore a 12 m, impiegati soprattutto negli agglomerati o nel traffico interno a lunga distanza, devono essere disponibili due posti riservati alle sedie a rotelle nonché il numero di sedili riservati ai disabili secondo il numero 7.7.8.5.3 dell’allegato 3 del regolamento UNECE n. 107, in ogni caso almeno due sedili riservati ai disabili;
-- g. ai pulsanti per l’apertura delle porte all’interno del veicolo destinati alle persone in sedia a rotelle si applica l’articolo 9 capoverso 4 (n. 3.9.1.2).
+- f.[^29] nei veicoli della categoria M3 con lunghezza superiore a 12 m, impiegati soprattutto negli agglomerati o nel traffico interno a lunga distanza, devono essere disponibili due posti riservati alle sedie a rotelle nonché il numero di sedili riservati ai disabili secondo il numero 7.7.8.5.3 dell’allegato 3 del regolamento UNECE n. 107, in ogni caso almeno due sedili riservati ai disabili;
+- g. ai pulsanti per l’apertura delle porte all’interno del veicolo destinati alle persone in sedia a rotelle si applica l’articolo 9 capoverso 4 (n. 3.9.1.2);
+- h.[^30] ai pittogrammi relativi ai disabili si applica l’articolo 5 capoverso 2 (n. 3.2.8, 3.6.6, 3.7.2, 3.7.4, 3.10.9); la loro apposizione nella parte anteriore lato marciapiede del veicolo è facoltativa (n. 3.2.8, 3.6.6).
 
 <sup>3</sup> Ai semplici pulsanti per la richiesta di fermata e ai pulsanti per l’apertura delle porte all’interno del veicolo si applica il numero 7.7.9.1 dell’allegato 3 del regolamento n. 107 UNECE. Inoltre i pulsanti per la richiesta di fermata e per l’apertura delle porte devono confermare, se necessario, la richiesta di fermata in modo acustico nell’area per i passeggeri.
 
-<sup>4</sup> Negli autobus i servizi igienici devono essere accessibili con sedia a rotelle ed essere adatti agli ipovedenti. Il rispetto delle dimensioni e la presenza di un dispositivo di richiesta di aiuto secondo il regolamento (UE) n. 1300/2014[^29] non sono necessari se la fruibilità è garantita dall’assistenza del personale dell’impresa. Nel limite del possibile, la tazza del water deve essere accessibile frontalmente e lateralmente alle persone in sedia a rotelle.[^30]
+<sup>4</sup> Negli autobus i servizi igienici devono essere accessibili con sedia a rotelle ed essere adatti agli ipovedenti. Il rispetto delle dimensioni e la presenza di un dispositivo di richiesta di aiuto secondo il regolamento (UE) n. 1300/2014[^31] non sono necessari se la fruibilità è garantita dall’assistenza del personale dell’impresa. Nel limite del possibile, la tazza del water deve essere accessibile frontalmente e lateralmente alle persone in sedia a rotelle.[^32]
 
 ###### Art. 15 Visibilità delle porte nei trasporti con autobus e filobus
 
@@ -190,7 +191,7 @@ Le porte o i contorni delle porte situate sui fianchi dei veicoli e azionate dai
 
 ###### Art. 16 Stazioni dei trasporti a fune
 
-<sup>1</sup> Ai disabili devono essere riservati posti di parcheggio nei pressi dell’accesso principale delle stazioni dei trasporti a fune.[^31]
+<sup>1</sup> Ai disabili devono essere riservati posti di parcheggio nei pressi dell’accesso principale delle stazioni dei trasporti a fune.[^33]
 
 <sup>2</sup> La pendenza delle rampe scoperte non deve superare il 10 per cento, quella delle rampe riscaldate o coperte il 12 per cento.
 
@@ -198,7 +199,7 @@ Le porte o i contorni delle porte situate sui fianchi dei veicoli e azionate dai
 
 ###### Art. 17 Veicoli dei trasporti a fune
 
-<sup>1</sup> Nei trasporti a fune, nell’area per i passeggeri deve essere disponibile una superficie di manovra per le sedie a rotelle sufficientemente ampia. In applicazione della norma SN EN 13796-1:2017[^32] in cabine della capienza massima di dieci posti è sufficiente una superficie di manovra con un diametro di 1200 mm. Nello spazio previsto per le sedie a rotelle non è necessario un dispositivo di richiesta di aiuto secondo il regolamento (UE) n. 1300/2014[^33].[^34]
+<sup>1</sup> Nei trasporti a fune, nell’area per i passeggeri deve essere disponibile una superficie di manovra per le sedie a rotelle sufficientemente ampia. In applicazione della norma SN EN 13796-1:2017[^34] in cabine della capienza massima di dieci posti è sufficiente una superficie di manovra con un diametro di 1200 mm. Nello spazio previsto per le sedie a rotelle non è necessario un dispositivo di richiesta di aiuto secondo il regolamento (UE) n. 1300/2014[^35].[^36]
 
 <sup>2</sup> Nelle funicolari e nelle funivie a va e vieni la chiusura delle porte deve essere annunciata, in caso di corse non scortate, in modo ottico e acustico, percepibile per gli audiolesi e gli ipovedenti.
 
@@ -206,17 +207,17 @@ Le porte o i contorni delle porte situate sui fianchi dei veicoli e azionate dai
 
 <sup>1</sup>
 
-Nei trasporti a fune, la salita e la discesa di persone in sedia a rotelle o con deambulatore devono essere assicurate in via prioritaria senza l’assistenza del personale:[^35]
+Nei trasporti a fune, la salita e la discesa di persone in sedia a rotelle o con deambulatore devono essere assicurate in via prioritaria senza l’assistenza del personale:[^37]
 
 - a.
   mediante una rampa vincolata al veicolo con una pendenza massima del:
   - 1. 18 per cento, se il divario verticale è di 50 mm al massimo,
   - 2. 6 per cento, se il divario verticale è superiore a 50 mm;
-- b.[^36] prevedendo tra il marciapiede e l’area d’imbarco del veicolo un divario verticale e orizzontale per l’accesso a livello conformi al numero 2.3 dell’allegato al regolamento (UE) n. 1300/2014[^37].
+- b.[^38] prevedendo tra il marciapiede e l’area d’imbarco del veicolo un divario verticale e orizzontale per l’accesso a livello conformi al numero 2.3 dell’allegato al regolamento (UE) n. 1300/2014[^39].
 
 <sup>2</sup> Il personale può prestare assistenza per la salita e la discesa a titolo sussidiario. In questo caso, la salita e la discesa delle persone in sedia a rotelle devono essere assicurate mediante rampe mobili o vincolate al veicolo, rampe amovibili in metallo o ausili mobili. La pendenza delle rampe non deve superare il 18 per cento.
 
-###### Art. 19[^38] Sistemi d’informazione e comunicazione per gli utenti, sistemi di chiamata d’emergenza
+###### Art. 19[^40] Sistemi d’informazione e comunicazione per gli utenti, sistemi di chiamata d’emergenza
 
 <sup>1</sup> Nei trasporti a fune l’articolo 5 si applica ai sistemi di chiamata d’emergenza.
 
@@ -230,7 +231,7 @@ L’Ufficio federale dei trasporti verifica periodicamente se è necessario adeg
 
 ###### Art. 21 Abrogazione di un altro atto normativo
 
-L’ordinanza del DATEC del 22 maggio 2006[^39] concernente i requisiti tecnici per una rete di trasporti pubblici conforme alle esigenze dei disabili è abrogata.
+L’ordinanza del DATEC del 22 maggio 2006[^41] concernente i requisiti tecnici per una rete di trasporti pubblici conforme alle esigenze dei disabili è abrogata.
 
 ###### Art. 22 Entrata in vigore
 
@@ -240,38 +241,40 @@ La presente ordinanza entra in vigore il 1° luglio 2016.
 [^2]: RS 742.101
 [^3]: RS 742.141.1
 [^4]: RS 151.3
-[^5]: Questa norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch, o essere consultata gratuitamente presso l'Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen.
-[^6]: Regolamento (UE) n. 1300/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per l’accessibilità del sistema ferroviario dell’Unione per le persone con disabilità e le persone a mobilità ridotta, GU L 356 del 12.12.2014, pag. 110; modificato dal regolamento di esecuzione (UE) 2019/772 del 16.5.2019, GU L 139 I del 27.5.2019, pag. 1.
-[^7]: RS 742.141.1
-[^8]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^9]: RS 742.141.11
-[^10]: RS 747.201.7
-[^11]: RS 741.21
-[^12]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^13]: Questa norma può essere ottenuta presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch, o consultata gratuitamente presso l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen.
-[^14]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1.
-[^15]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^5]: Questa norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch, o essere consultata gratuitamente presso l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen.
+[^6]: Regolamento (UE) n. 1300/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per l’accessibilità del sistema ferroviario dell’Unione per le persone con disabilità e le persone a mobilità ridotta, GU L 356 del 12.12.2014, pag. 110; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1694, GU L 222 dell’8.9.2023, pag. 88.
+[^7]: Nuovo testo giusta il n. I dell’O del DATEC del 29 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 199).
+[^8]: RS 742.141.1
+[^9]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^10]: RS 742.141.11
+[^11]: RS 747.201.7
+[^12]: RS 741.21
+[^13]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^14]: Questa norma può essere ottenuta presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch, o consultata gratuitamente presso l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen.
+[^15]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1.
 [^16]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^17]: Cfr. nota a piè di pagina ad art. 2 cpv. 1.
-[^18]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1.
-[^19]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^20]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^21]: Nuovo testo del per. giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^22]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^23]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1.
-[^24]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^25]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^26]: Regolamento UNECE n. 107, del 7 maggio 1998, sulle condizioni unitarie per l’omologazione dei veicoli delle categorie M2 e M3 per quanto concerne le loro caratteristiche generali di costruzione; modificato da ultimo dalla serie d’emendamento 07, complemento 1, in vigore dal 22 giugno 2017; versione della GU L 52 del 23.2.2018, pag. 1.
-[^27]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^17]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^18]: Cfr. nota a piè di pagina ad art. 2 cpv. 1.
+[^19]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1.
+[^20]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^21]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^22]: Nuovo testo del per. giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^23]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^24]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1.
+[^25]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^26]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^27]: Regolamento UNECE n. 107, del 7 maggio 1998, sulle condizioni unitarie per l’omologazione dei veicoli delle categorie M2 e M3 per quanto concerne le loro caratteristiche generali di costruzione; modificato da ultimo dalla serie d’emendamento 07, complemento 1, in vigore dal 22 giugno 2017; versione della GU L 52 del 23.2.2018, pag. 1.
 [^28]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^29]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^30]: Introdotto dal n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^31]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^32]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1.
-[^33]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^34]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^35]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^29]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^30]: Introdotta dal n. I dell’O del DATEC del 29 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 199).
+[^31]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^32]: Introdotto dal n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^33]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^34]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1.
+[^35]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
 [^36]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^37]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^37]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
 [^38]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
-[^39]: [RU 2006 2309, 2010 1263, 2012 3411, 2014 559]
+[^39]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^40]: Nuovo testo giusta il n. I dell’O del DATEC del 20 lug. 2020, in vigore dal 1° nov. 2020 (RU 2020 3509).
+[^41]: [RU 2006 2309, 2010 1263, 2012 3411, 2014 559]
