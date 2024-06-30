@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/5587/show_as_json"
+version: "2024-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/6311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz Basel-Stadt
 
 (USG BS)
 
-Vom 13. März 1991 (Stand 1. August 2022)
+Vom 13. März 1991 (Stand 1. Juli 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -248,6 +248,71 @@ beschliesst:
 
 <sup>1</sup> Der Kanton sorgt dafür, dass eine genügende Anzahl öffentlich zugänglicher Parkplätze mit Lademöglichkeiten für Elektroautos ausgerüstet ist. Er kann diese Aufgabe an Dritte übertragen.
 
+<sup>2</sup> Der Kanton fördert die Bereitstellung von Lademöglichkeiten für Elektroautos auf privatem und öffentlichem Grund. \*
+
+###### § 16b \* Finanzielle Förderung der Ladeinfrastruktur für Elektroautos
+
+<sup>1</sup> Die Bereitstellung von Ladeinfrastruktur für Elektroautos in öffentlich zugänglichen Parkhäusern und auf privatem Grund wird bis einschliesslich zum Jahr 2030 finanziell gefördert.
+
+<sup>2</sup> Für die Ausrichtung von Förderbeiträgen und die Finanzierung der damit verbundenen Vollzugskosten wird ein Fonds gebildet.
+
+<sup>3</sup> Die Mittel des Fonds dürfen auch für die Deckung eines allfälligen Fehlbetrags aus dem mit Grossratsbeschluss vom 14. April 2021 bewilligten Darlehen an die Industriellen Werke Basel für die Finanzierung von 200 öffentlich zugänglichen Ladestationen auf Allmend verwendet werden.
+
+<sup>4</sup> Der Fonds besteht bis zur vollständigen Deckung der in Abs. 2 und 3 genannten Kosten. Ein bei seiner Auflösung bestehender Überschuss wird dem Stromsparfonds zugewiesen.
+
+###### § 16c \* Finanzierung des Fonds
+
+<sup>1</sup> Der Fonds wird durch einen auf dem Strombezug aus dem öffentlichen Stromnetz bei Ladevorgängen erhobenen Zuschlag zur Elektrifizierung der motorisierten Mobilität (ZEM) und durch allfällige Förderbeiträge des Bundes gespeist.
+
+<sup>2</sup> Der Regierungsrat legt die Höhe des ZEM fest. Dieser beträgt höchstens 2,5 Rp./kWh.
+
+<sup>3</sup> Ausgenommen von der Erhebung des ZEM sind unter Vorbehalt der Installation eines separaten, für die Erhebung des ZEM vorgesehenen Zählers:
+
+- a) bei Inkrafttreten der §§ 16b ff. bereits bestehende Ladeinfrastrukturen;
+- b) Ladeinfrastrukturen, für deren Erstellung und Erweiterung keine Förderbeiträge gewährt werden.
+
+<sup>4</sup> Der Regierungsrat kann Mittel aus dem Fonds Energieförderabgabe in den neuen Fonds übertragen. Diese Mittel sind zu einem späteren Zeitpunkt soweit möglich wieder in den Fonds Energieförderabgabe zurück zu überweisen.
+
+###### § 16d \* Befristung des ZEM
+
+<sup>1</sup> Der ZEM wird längstens bis zur Deckung der Förderbeiträge für die Ladeinfrastruktur für Elektroautos sowie eines Fehlbetrags gemäss § 16b Abs. 3 erhoben.
+
+<sup>2</sup> Der Regierungsrat wird ermächtigt, die Erhebung des ZEM einzustellen, wenn dessen Zweck gemäss Abs. 1 erreicht ist.
+
+###### § 16e \* Fördergegenstand
+
+<sup>1</sup> Förderbeitragsberechtigt sind die Neuerstellung und die Erweiterung von:
+
+- a) Ladeinfrastrukturen in staatlichen und privaten öffentlich zugänglichen Parkhäusern;
+- b) Ladeinfrastrukturen auf privatem Grund;
+- c) Ladeinfrastrukturen von Carsharing-Anbieterinnen und -Anbietern auf Allmend.
+
+###### § 16f \* Förderkriterien
+
+<sup>1</sup> Förderbeitragsberechtigt sind Ladeinfrastrukturen auf dem Gebiet des Kantons Basel-Stadt.
+
+<sup>2</sup> Die Ladeinfrastruktur umfasst die Grundinstallation unter Ausschluss der Ladestationen.
+
+<sup>3</sup> Förderbeiträge werden nur ausgerichtet, wenn die Ladeinfrastruktur mit einem separaten Stromzähler für die Erhebung des ZEM ausgerüstet wird.
+
+###### § 16g \* Förderumfang
+
+<sup>1</sup> Die Höhe der Förderbeiträge hängt vom Fördergegenstand ab und beträgt:
+
+- a) bei Ladeinfrastrukturen in staatlichen und privaten öffentlich zugänglichen Parkhäusern 60 % der Kosten der Grundinstallation, maximal aber Fr. 3'500 pro Ladepunkt;
+- b) bei Ladeinfrastrukturen auf privatem Grund 60 % der Kosten der Grundinstallation, maximal aber Fr. 1'300 pro Ladepunkt;
+- c) bei Ladeinfrastrukturen von Carsharing-Anbieterinnen und -Anbietern auf Allmend. 60 % der Kosten der Grundinstallation, maximal aber Fr. 7'500 pro Ladepunkt.
+
+###### § 16h \* Rückforderung
+
+<sup>1</sup> Unrechtmässig ausbezahlte Förderbeiträge können von der zuständigen Behörde zurückgefordert werden.
+
+<sup>2</sup> Der Rückforderungsanspruch verjährt, wenn er nicht innert einem Jahr ab dem Zeitpunkt geltend gemacht wird, in dem die zuständige Behörde vom Eintritt des Umstandes Kenntnis erhalten hat, welcher die Rückerstattungspflicht begründet, jedoch spätestens zehn Jahre nach der unrechtmässigen Auszahlung.
+
+###### § 16i \* Vollzug
+
+<sup>1</sup> Der Regierungsrat regelt die Einzelheiten betreffend die Errichtung und Verwaltung des Fonds und die Gewährung von Förderbeiträgen in einer Verordnung.
+
 ###### § 17 Finanzielle Unterstützung von Parkierungsanlagen \*
 
 <sup>1</sup> Jede finanzielle Unterstützung des Baus und Betriebs von Parkierungsanlagen für motorisierte Privatfahrzeuge durch den Kanton oder die Gemeinden Bettingen oder Riehen ist verboten. \*
@@ -255,7 +320,8 @@ beschliesst:
 <sup>2</sup> Dieses Verbot gilt nicht für:
 
 - a) Park-and-Ride-Anlagen nach § 19;
-- b) \* Anwohnendenparkplätze in Quartierparkings nach § 19<sup>bis</sup>.
+- b) \* Anwohnendenparkplätze in Quartierparkings nach § 19<sup>bis</sup>;
+- c) \* Ladeinfrastrukturen für Elektroautos nach § 16b.
 
 <sup>3</sup> … \*
 
@@ -763,6 +829,17 @@ KB 23.03.1991
 | 24.06.2021 | 01.08.2022 | § 19 Abs. 5 | aufgehoben | KB 26.06.2021 |
 | 24.06.2021 | 01.08.2022 | § 19<sup>bis</sup> | eingefügt | KB 26.06.2021 |
 | 24.06.2021 | 01.08.2022 | § 19<sup>ter</sup> | eingefügt | KB 26.06.2021 |
+| 17.01.2024 | 01.07.2024 | § 16a Abs. 2 | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 16b | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 16c | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 16d | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 16e | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 16f | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 16g | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 16h | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 16i | eingefügt | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 17 Abs. 2, lit. b) | geändert | KB 20.01.2024 |
+| 17.01.2024 | 01.07.2024 | § 17 Abs. 2, lit. c) | eingefügt | KB 20.01.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -806,11 +883,22 @@ KB 23.03.1991
 | § 16 Abs. 2 | 24.06.2021 | 01.08.2022 | geändert | KB 26.06.2021 |
 | § 16 Abs. 2<sup>bis</sup> | 24.06.2021 | 01.08.2022 | eingefügt | KB 26.06.2021 |
 | § 16a | 14.04.2021 | 01.06.2022 | eingefügt | KB 17.04.2021 |
+| § 16a Abs. 2 | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
+| § 16b | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
+| § 16c | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
+| § 16d | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
+| § 16e | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
+| § 16f | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
+| § 16g | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
+| § 16h | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
+| § 16i | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
 | § 17 | 11.12.2013 | 26.01.2014 | Titel geändert | - |
 | § 17 | 24.06.2021 | 01.08.2022 | Titel geändert | KB 26.06.2021 |
 | § 17 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 17 Abs. 1 | 24.06.2021 | 01.08.2022 | geändert | KB 26.06.2021 |
 | § 17 Abs. 2, lit. b) | 24.06.2021 | 01.08.2022 | geändert | KB 26.06.2021 |
+| § 17 Abs. 2, lit. b) | 17.01.2024 | 01.07.2024 | geändert | KB 20.01.2024 |
+| § 17 Abs. 2, lit. c) | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
 | § 17 Abs. 3 | 24.06.2021 | 01.08.2022 | aufgehoben | KB 26.06.2021 |
 | § 18 Abs. 3 | 07.06.1995 | 23.07.1995 | eingefügt | - |
 | § 19 | 21.09.2011 | 01.01.2012 | totalrevidiert | - |
