@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)"
 short: "MedBG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-537-20230901-de-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2007-537-20240701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die universitären Medizinalberufe
 
 (Medizinalberufegesetz, MedBG)
 
-vom 23. Juni 2006 (Stand am 1. September 2023)
+vom 23. Juni 2006 (Stand am 1. Juli 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -658,6 +658,34 @@ Die zuständigen kantonalen Behörden melden dem EDI ohne Verzug:
 
 <sup>5</sup> Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden.
 
+# 7a. Kapitel:[^93] Finanzhilfen
+
+###### Art. 54a Förderung der Effizienz in der medizinischen Grundversorgung
+
+<sup>1</sup>
+
+Der Bund kann im Rahmen der bewilligten Kredite universitären Hochschulen, für die Weiterbildung verantwortlichen Organisationen sowie anderen öffentlichen und privaten Trägerschaften Finanzhilfen gewähren für Projekte, die:
+
+- a. im Rahmen der Aus- und Weiterbildung sowie der Berufsausübung der Förderung der Effizienz in der medizinischen Grundversorgung dienen, insbesondere der Interprofessionalität;
+- b. überregionalen Modellcharakter aufweisen; und
+- c. von einer Evaluation begleitet werden.
+
+<sup>2</sup> Universitäre Hochschulen, für die Weiterbildung verantwortliche Organisationen sowie andere öffentliche und private Trägerschaften, die Finanzhilfen nach Absatz 1 erhalten, stellen dem Bund die Evaluationsergebnisse zur Verfügung.
+
+<sup>3</sup> Gesuche um Finanzhilfen sind beim BAG einzureichen. Dieses gewährt die Finanzhilfe aufgrund von Leistungsverträgen oder mittels Verfügung.
+
+<sup>4</sup> Die Finanzhilfe deckt höchstens die Hälfte der anrechenbaren Kosten des Projektes einschliesslich der Evaluation.
+
+<sup>5</sup> Die Finanzhilfe wird höchstens für drei Jahre ausgerichtet.
+
+<sup>6</sup> Der Bundesrat regelt die Bemessung der Finanzhilfen sowie das weitere Verfahren der Beitragsgewährung.
+
+###### Art. 54b Finanzierung
+
+<sup>1</sup> Die Bundesversammlung beschliesst mit einem mehrjährigen Verpflichtungskredit den Höchstbetrag, bis zu dem der Bund Finanzhilfen nach Artikel 54*a*gewähren darf.
+
+<sup>2</sup> Ist absehbar, dass die Gesuche die zur Verfügung stehenden Mittel übersteigen werden, so erarbeitet das Departement eine Prioritätenliste; dabei achtet es auf eine ausgewogene regionale Verteilung der Mittel.
+
 # 8. Kapitel: Rechtsschutz und Strafbestimmungen
 
 ## 1. Abschnitt: Rechtsschutz
@@ -666,7 +694,7 @@ Die zuständigen kantonalen Behörden melden dem EDI ohne Verzug:
 
 <sup>1</sup>
 
-Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlassen Verfügungen nach dem Bundesgesetz vom 20. Dezember 1968[^93] über das Verwaltungsverfahren über:
+Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlassen Verfügungen nach dem Bundesgesetz vom 20. Dezember 1968[^94] über das Verwaltungsverfahren über:
 
 - a. die Anrechenbarkeit von Weiterbildungsperioden;
 - b. die Zulassung zur Schlussprüfung;
@@ -674,13 +702,13 @@ Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erla
 - d. die Erteilung von Weiterbildungstiteln;
 - e. die Anerkennung von Weiterbildungsstätten.
 
-<sup>2</sup> Auf Antrag der Gesuchstellerin oder des Gesuchstellers erlassen sie eine Verfügung über die Zulassung zu einem akkreditierten Weiterbildungsgang.[^94]
+<sup>2</sup> Auf Antrag der Gesuchstellerin oder des Gesuchstellers erlassen sie eine Verfügung über die Zulassung zu einem akkreditierten Weiterbildungsgang.[^95]
 
 ###### Art. 56 Modalitäten der Einsichtnahme in Prüfungsunterlagen
 
 Zur Sicherstellung der Geheimhaltung der Prüfungsfragen in Medizinalprüfungen kann die Herausgabe der Prüfungsunterlagen verweigert, die Herstellung von Kopien oder Abschriften verboten und die Dauer der Einsichtnahme beschränkt werden.
 
-###### Art. 57[^95]
+###### Art. 57[^96]
 
 ## 2. Abschnitt: Strafbestimmungen
 
@@ -690,7 +718,7 @@ Mit Busse wird bestraft, wer:
 
 - a. vorgibt, ein Diplom oder einen Weiterbildungstitel nach diesem Gesetz zu besitzen, ohne dieses oder diesen rechtmässig erworben zu haben;
 - b. ohne die Aus- oder Weiterbildung nach diesem Gesetz erfolgreich abgeschlossen zu haben, eine Bezeichnung verwendet, die den Eindruck erweckt, er habe die betreffende Aus- oder Weiterbildung nach diesem Gesetz absolviert;
-- c.[^96] eine Medizinalperson beschäftigt, die den Medizinalberuf ausübt, ohne im Register eingetragen zu sein.
+- c.[^97] eine Medizinalperson beschäftigt, die den Medizinalberuf ausübt, ohne im Register eingetragen zu sein.
 
 # 9. Kapitel: Schlussbestimmungen
 
@@ -708,7 +736,7 @@ Der Bundesrat erlässt die Ausführungsvorschriften.
 
 ###### Art. 61
 
-Das Bundesgesetz vom 19. Dezember 1877[^97] betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft wird aufgehoben.
+Das Bundesgesetz vom 19. Dezember 1877[^98] betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft wird aufgehoben.
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
@@ -740,15 +768,15 @@ Das Bundesgesetz vom 19. Dezember 1877[^97] betreffend die Freizügigkeit des Me
 
 ###### Art. 65 Eidgenössische Weiterbildungstitel
 
-<sup>1</sup> Die Inhaberinnen und Inhaber eines eidgenössischen Diploms der Medizin, die am 1. Juni 2002 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel in eigener fachlicher Verantwortung in der ganzen Schweiz auszuüben. Diejenigen, die vor diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.[^98]
+<sup>1</sup> Die Inhaberinnen und Inhaber eines eidgenössischen Diploms der Medizin, die am 1. Juni 2002 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel in eigener fachlicher Verantwortung in der ganzen Schweiz auszuüben. Diejenigen, die vor diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.[^99]
 
-<sup>1bis</sup> Die Inhaberinnen und Inhaber eines eidgenössischen Apothekerdiploms, die vor Inkrafttreten der Änderung vom 20. März 2015 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf in der ganzen Schweiz ohne eidgenössischen Weiterbildungstitel in eigener fachlicher Verantwortung auszuüben. Diejenigen, die vor diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.[^99]
+<sup>1bis</sup> Die Inhaberinnen und Inhaber eines eidgenössischen Apothekerdiploms, die vor Inkrafttreten der Änderung vom 20. März 2015 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf in der ganzen Schweiz ohne eidgenössischen Weiterbildungstitel in eigener fachlicher Verantwortung auszuüben. Diejenigen, die vor diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.[^100]
 
 <sup>2</sup> Der Bundesrat regelt die Einzelheiten.
 
 ###### Art. 66 Chiropraktorinnen und Chiropraktoren
 
-<sup>1</sup> Personen, die bei Inkrafttreten des vorliegenden Gesetzes im Besitz einer kantonalen Bewilligung zur selbstständigen Ausübung des Berufs der Chiropraktorin oder des Chiropraktors waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel oder eidgenössisches Diplom auf dem Gebiete der ganzen Schweiz in eigener fachlicher Verantwortung auszuüben.[^100]
+<sup>1</sup> Personen, die bei Inkrafttreten des vorliegenden Gesetzes im Besitz einer kantonalen Bewilligung zur selbstständigen Ausübung des Berufs der Chiropraktorin oder des Chiropraktors waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel oder eidgenössisches Diplom auf dem Gebiete der ganzen Schweiz in eigener fachlicher Verantwortung auszuüben.[^101]
 
 <sup>2</sup> Macht der Bundesrat von der ihm in Artikel 2 Absatz 2 eingeräumten Kompetenz Gebrauch, so regelt er gleichzeitig die Rechtsstellung derjenigen Personen, die den Beruf, welcher dem vorliegenden Gesetz neu unterstellt werden soll, bereits ausgeübt haben.
 
@@ -758,7 +786,7 @@ Das Bundesgesetz vom 19. Dezember 1877[^97] betreffend die Freizügigkeit des Me
 
 <sup>2</sup> Auf Grund der Verletzung von Berufspflichten gemäss Artikel 40 Buchstabe a, die sich vor Inkrafttreten dieses Gesetzes ereignet hat, kann ein befristetes oder definitives Verbot der Berufsausübung in eigener fachlicher Verantwortung ausgesprochen werden, wenn es zum Schutz der öffentlichen Gesundheit unabdingbar erscheint.
 
-###### Art. 67a[^101] Übergangsbestimmungen zur Änderung vom 20. März 2015
+###### Art. 67a[^102] Übergangsbestimmungen zur Änderung vom 20. März 2015
 
 <sup>1</sup> Personen, die vor Inkrafttreten der Änderung vom 20. März 2015 ihren Beruf in eigener fachlicher Verantwortung ausübten, nach bisherigem Recht nicht selbstständig waren und zu dieser Berufsausübung nach kantonalem Recht keine Bewilligung brauchten, dürfen ihren Beruf nach Inkrafttreten dieser Änderung noch während längstens fünf Jahren ohne Bewilligung nach diesem Gesetz ausüben.
 
@@ -766,13 +794,13 @@ Das Bundesgesetz vom 19. Dezember 1877[^97] betreffend die Freizügigkeit des Me
 
 <sup>3</sup> Wer bei Inkrafttreten dieser Änderung einen universitären Medizinalberuf ausübt, muss innert zwei Jahren ab Inkrafttreten dieser Änderung ein Gesuch um Eintragung seiner Sprachkenntnisse ins Register stellen.
 
-###### Art. 67b[^102] Übergangsbestimmung zur Änderung vom 30. September 2016
+###### Art. 67b[^103] Übergangsbestimmung zur Änderung vom 30. September 2016
 
 <sup>1</sup> Die in Übereinstimmung mit dem kantonalen Recht vor dem Inkrafttreten dieser Änderung erteilten Bewilligungen für die Berufsausübung in eigener fachlicher Verantwortung im öffentlichen Dienst von Kantonen und Gemeinden behalten ihre Gültigkeit im entsprechenden Kanton.
 
 <sup>2</sup> Personen, die vor Inkrafttreten dieser Änderung ihren Beruf im öffentlichen Dienst von Kantonen und Gemeinden in eigener fachlicher Verantwortung ausübten und zu dieser Berufsausübung nach kantonalem Recht keine Bewilligung brauchten, müssen spätestens fünf Jahre nach dessen Inkrafttreten über eine Bewilligung nach diesem Gesetz verfügen.
 
-<sup>3</sup> …[^103]
+<sup>3</sup> Die Artikel 54*a* und 54*b* gelten während vier Jahren nach Inkrafttreten dieser Änderung. Sie bleiben auf die während ihrer Geltungsdauer bewilligten Gesuche anwendbar.[^104]
 
 ## 4. Abschnitt: Referendum und Inkrafttreten
 
@@ -782,7 +810,7 @@ Das Bundesgesetz vom 19. Dezember 1877[^97] betreffend die Freizügigkeit des Me
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^104] 1. September 2007 <br>Artikel 35, 51–54: 1. September 2008
+Datum des Inkrafttretens:[^105] 1. September 2007 <br>Artikel 35, 51–54: 1. September 2008
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
@@ -876,15 +904,16 @@ Datum des Inkrafttretens:[^104] 1. September 2007 <br>Artikel 35, 51–54: 1. Se
 [^90]: Fassung gemäss Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
 [^91]: Fassung gemäss Anhang Ziff. 23 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^92]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^93]: SR 172.021
-[^94]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5081; BBl 2013 6205).
-[^95]: Aufgehoben durch Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-[^96]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^97]: [BS 4 291; AS 2000 1891 Ziff. III 1; 2002 701 Ziff. I 3; 2006 2197 Anhang Ziff. 88]
-[^98]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^99]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^100]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^101]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^102]: Eingefügt durch Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
-[^103]: Noch nicht in Kraft.
-[^104]: BRB vom 27. Juni 2007
+[^93]: Eingefügt durch Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft vom 1. Juli 2024 bis zum 30. Juni 2028 (AS 2020 57; 2024 216; BBl 2015 8715).
+[^94]: SR 172.021
+[^95]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5081; BBl 2013 6205).
+[^96]: Aufgehoben durch Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+[^97]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^98]: [BS 4 291; AS 2000 1891 Ziff. III 1; 2002 701 Ziff. I 3; 2006 2197 Anhang Ziff. 88]
+[^99]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^100]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^101]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^102]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^103]: Eingefügt durch Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
+[^104]: In Kraft seit 1. Juli 2024 (AS 2024 216).
+[^105]: BRB vom 27. Juni 2007
