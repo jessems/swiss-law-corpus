@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2005-187-20240101-it-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2005-187-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
 834.11
 
-Ordinanza <br>sulle indennità di perdita di guadagno
+Ordinanza<br>sulle indennità di perdita di guadagno
 
 (OIPG)
 
-del 24 novembre 2004 (Stato 1° gennaio 2024)
+del 24 novembre 2004 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -256,22 +256,22 @@ Competente per ricevere i formulari, fissare e pagare le indennità è:
 
 La prova che il neonato deve restare in ospedale per almeno due settimane consecutive immediatamente dopo la nascita deve essere fornita mediante un attestato medico.
 
-###### Art. 25[^25] Estinzione del diritto all’indennità di maternità (art. 16d LIPG)
+###### Art. 25[^25] Estinzione del diritto all’indennità di maternità (art. 16d cpv. 3 prima parte del periodo LIPG)[^26]
 
 Il diritto all’indennità di maternità si estingue il giorno in cui la madre riprende l’attività lucrativa, indipendentemente dal grado di occupazione.
 
 ## Sezione 2: Durata minima del periodo d’assicurazione
 
-###### Art. 26 Computo dei periodi d’assicurazione all’estero (art. 16b cpv. 1 lett. a e 16i cpv. 1 lett. b LIPG)[^26]
+###### Art. 26 Computo dei periodi d’assicurazione all’estero (art. 16b cpv. 1 lett. a e 16i cpv. 1 lett. b LIPG)[^27]
 
-Per determinare la durata minima del periodo d’assicurazione secondo l’articolo 16*b* capoverso 1 lettera a o 16*i* capoverso 1 lettera b LIPG si tiene conto anche dei periodi di assoggettamento all’assicurazione obbligatoria della madre o dell’altro genitore avente diritto in uno Stato:[^27]
+Per determinare la durata minima del periodo d’assicurazione secondo l’articolo 16*b* capoverso 1 lettera a o 16*i* capoverso 1 lettera b LIPG si tiene conto anche dei periodi di assoggettamento all’assicurazione obbligatoria della madre o dell’altro genitore avente diritto in uno Stato:[^28]
 
-- a. che applica l’accordo del 21 giugno 1999[^28] tra la Confederazione svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con il suo allegato II, e i regolamenti n. 1408/71 e n. 574/72[^29] nella loro versione modificata[^30];
+- a. che applica l’accordo del 21 giugno 1999[^29] tra la Confederazione svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con il suo allegato II, e i regolamenti n. 1408/71 e n. 574/72[^30] nella loro versione modificata[^31];
 - b. facente parte dell’Associazione europea di libero scambio.
 
-###### Art. 27 Riduzione del periodo d’assicurazione minimo in caso di parto prematuro (art. 16b cpv. 2 e 16i cpv. 2 LIPG)[^31]
+###### Art. 27 Riduzione del periodo d’assicurazione minimo in caso di parto prematuro (art. 16b cpv. 2 e 16i cpv. 2 LIPG)[^32]
 
-In caso di parto prematuro il periodo d’assicurazione stabilito all’articolo 16*b* capoverso 1 lettera a o all’articolo 16*i* capoverso 1 lettera b LIPG è ridotto:[^32]
+In caso di parto prematuro il periodo d’assicurazione stabilito all’articolo 16*b* capoverso 1 lettera a o all’articolo 16*i* capoverso 1 lettera b LIPG è ridotto:[^33]
 
 - a. a 8 mesi, se il parto ha luogo tra l’ottavo e il nono mese di gravidanza;
 - b. a 7 mesi, se il parto ha luogo tra il settimo e l’ottavo mese di gravidanza;
@@ -279,86 +279,86 @@ In caso di parto prematuro il periodo d’assicurazione stabilito all’articolo
 
 ## Sezione 3: Durata minima del periodo di attività lucrativa
 
-###### Art. 28 Computo dei periodi di attività lucrativa all’estero (art. 16b cpv. 1 lett. b e 16i cpv. 1 lett. c LIPG)[^33]
+###### Art. 28 Computo dei periodi di attività lucrativa all’estero (art. 16b cpv. 1 lett. b e 16i cpv. 1 lett. c LIPG)[^34]
 
-Per determinare la durata minima del periodo di attività lucrativa secondo l’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG si tiene conto anche dei periodi di esercizio di un’attività lucrativa della madre o del padre avente diritto in uno Stato:[^34]
+Per determinare la durata minima del periodo di attività lucrativa secondo l’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG si tiene conto anche dei periodi di esercizio di un’attività lucrativa della madre o del padre avente diritto in uno Stato:[^35]
 
-- a. che applica l’accordo del 21 giugno 1999[^35] tra la Confederazione svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con il suo allegato II, e i regolamenti n. 1408/71 e n. 574/72[^36] nella loro versione modificata[^37];
+- a. che applica l’accordo del 21 giugno 1999[^36] tra la Confederazione svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con il suo allegato II, e i regolamenti n. 1408/71 e n. 574/72[^37] nella loro versione modificata[^38];
 - b. facente parte dell’Associazione europea di libero scambio.
 
-###### Art. 28a[^38] Computo dei periodi di servizio (art. 16b cpv. 1 lett. b e 16i cpv. 1 lett. c LIPG)
+###### Art. 28a[^39] Computo dei periodi di servizio (art. 16b cpv. 1 lett. b e 16i cpv. 1 lett. c LIPG)
 
 Per determinare la durata minima del periodo di attività lucrativa secondo l’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG si tiene conto anche dei periodi durante i quali la persona avente diritto ha prestato servizio ai sensi dell’articolo 1*a* LIPG.
 
-###### Art. 29 Disoccupazione della madre o dell’altro genitore (art. 16b cpv. 3 e 16i cpv. 3 LIPG) [^39]
+###### Art. 29 Disoccupazione della madre o dell’altro genitore (art. 16b cpv. 3 e 16i cpv. 3 LIPG) [^40]
 
 <sup>1</sup>
 
 La madre che, al momento del parto, è disoccupata, oppure che, a causa di un periodo di disoccupazione, non adempie le condizioni di cui all’articolo 16*b* capoverso 1 lettera b LIPG, ha diritto all’indennità se:
 
 - a. fino al parto ha beneficiato di un’indennità giornaliera dell’assicurazione contro la disoccupazione; oppure
-- b. il giorno del parto adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale del 25 giugno 1982[^40] sull’assicurazione contro la disoccupazione.
+- b. il giorno del parto adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale del 25 giugno 1982[^41] sull’assicurazione contro la disoccupazione.
 
 <sup>1bis</sup>
 
 Una madre secondo il capoverso 1 lettera a ha diritto al versamento dell’indennità di maternità di durata prolungata (art. 16*c* cpv. 3 LIPG), se:
 
 - a. non ha esaurito le indennità giornaliere dell’assicurazione contro la disoccupazione prima del parto e il termine quadro per la riscossione delle prestazioni è ancora aperto il giorno dopo la fine del congedo di maternità; e
-- b. è disponibile un attestato medico secondo l’articolo 24.[^41]
+- b. è disponibile un attestato medico secondo l’articolo 24.[^42]
 
 <sup>2</sup>
 
-L’altro genitore che, al momento della nascita del figlio, è disoccupato, oppure che, a causa di un periodo di disoccupazione, non adempie la condizione della durata minima del periodo di attività lucrativa di cui all’articolo 16*i* capoverso 1 lettera c LIPG, ha diritto all’indennità se:[^42]
+L’altro genitore che, al momento della nascita del figlio, è disoccupato, oppure che, a causa di un periodo di disoccupazione, non adempie la condizione della durata minima del periodo di attività lucrativa di cui all’articolo 16*i* capoverso 1 lettera c LIPG, ha diritto all’indennità se:[^43]
 
 - a. fino alla nascita del figlio ha beneficiato di un’indennità giornaliera dell’assicurazione contro la disoccupazione; o
-- b. il giorno della nascita del figlio presta servizio ai sensi dell’articolo 1*a* LIPG e quel giorno adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale sull’assicurazione contro la disoccupazione.[^43]
+- b. il giorno della nascita del figlio presta servizio ai sensi dell’articolo 1*a* LIPG e quel giorno adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale sull’assicurazione contro la disoccupazione.[^44]
 
 <sup>3</sup>
 
 L’altro genitore secondo il capoverso 2 lettera a ha diritto a indennità giornaliere supplementari in caso di decesso della madre (art. 16*k*<sup>bis</sup> cpv. 2 LIPG), se:
 
 - a. non ha esaurito le indennità giornaliere dell’assicurazione contro la disoccupazione prima della nascita del figlio e il termine quadro per la riscossione delle prestazioni è ancora aperto il giorno dopo la fine del congedo per l’altro genitore in caso di decesso della madre; e
-- b. è disponibile un attestato medico secondo l’articolo 24.[^44]
+- b. è disponibile un attestato medico secondo l’articolo 24.[^45]
 
-###### Art. 30[^45] Incapacità al lavoro della madre o dell’altro genitore (art. 16b cpv. 3 e 16i cpv. 3 LIPG)[^46]
+###### Art. 30[^46] Incapacità al lavoro della madre o dell’altro genitore (art. 16b cpv. 3 e 16i cpv. 3 LIPG)[^47]
 
-La madre o l’altro genitore che, al momento della nascita del figlio, sono incapaci al lavoro, oppure che, a causa di un periodo di incapacità al lavoro, non adempiono la condizione della durata minima del periodo di attività lucrativa di cui all’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG, hanno diritto all’indennità se:[^47]
+La madre o l’altro genitore che, al momento della nascita del figlio, sono incapaci al lavoro, oppure che, a causa di un periodo di incapacità al lavoro, non adempiono la condizione della durata minima del periodo di attività lucrativa di cui all’articolo 16*b* capoverso 1 lettera b o 16*i* capoverso 1 lettera c LIPG, hanno diritto all’indennità se:[^48]
 
 - a. fino alla nascita del figlio hanno beneficiato di un’indennità per perdita di guadagno dovuta a malattia o infortunio versata da un’assicurazione sociale o da un’assicurazione privata oppure di indennità giornaliere dell’assicurazione per l’invalidità; o
 - b. al momento della nascita del figlio, pur avendo già perso il diritto a percepire il salario, hanno un rapporto di lavoro ancora valido.
 
 ## Sezione 4: Calcolo dell’indennità
 
-###### Art. 31 Indennità per la madre o l’altro genitore che esercita un’attività lucrativa dipendente (art. 16e e 16l LIPG)[^48]
+###### Art. 31 Indennità per la madre o l’altro genitore che esercita un’attività lucrativa dipendente (art. 16e e 16l LIPG)[^49]
 
 <sup>1</sup>
 
-L’indennità è calcolata sulla base dell’ultimo salario determinante percepito prima della nascita del figlio, convertito in salario giornaliero medio. Per la conversione non si tiene conto dei giorni in cui la madre o l’altro genitore non ha percepito o ha percepito solo parzialmente un salario a causa di:[^49]
+L’indennità è calcolata sulla base dell’ultimo salario determinante percepito prima della nascita del figlio, convertito in salario giornaliero medio. Per la conversione non si tiene conto dei giorni in cui la madre o l’altro genitore non ha percepito o ha percepito solo parzialmente un salario a causa di:[^50]
 
 - a. malattia;
 - b. infortunio;
 - c. disoccupazione;
 - d. servizio ai sensi dell’articolo 1*a*LIPG;
-- e.[^50] un congedo di maternità ai sensi dell’articolo 329*f* CO[^51] o di un congedo per l’altro genitore ai sensi dell’articolo 329*g* o 329*g*<sup>bis</sup> CO;
-- f.[^52] assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
-- g.[^53] accoglimento di un adottando di età inferiore a quattro anni;
-- h.[^54] altri motivi non imputabili a colpa propria.
+- e.[^51] un congedo di maternità ai sensi dell’articolo 329*f* CO[^52] o di un congedo per l’altro genitore ai sensi dell’articolo 329*g* o 329*g*<sup>bis</sup> CO;
+- f.[^53] assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
+- g.[^54] accoglimento di un adottando di età inferiore a quattro anni;
+- h.[^55] altri motivi non imputabili a colpa propria.
 
-<sup>2</sup> L’indennità di maternità e quella per l’altro genitore sono calcolate separatamente.[^55]
+<sup>2</sup> L’indennità di maternità e quella per l’altro genitore sono calcolate separatamente.[^56]
 
-<sup>3</sup> Gli articoli 5 e 6 si applicano per analogia.[^56]
+<sup>3</sup> Gli articoli 5 e 6 si applicano per analogia.[^57]
 
-###### Art. 32[^57] Indennità per la madre o l’altro genitore che esercita un’attività lucrativa indipendente (art. 16e e 16l LIPG)
+###### Art. 32[^58] Indennità per la madre o l’altro genitore che esercita un’attività lucrativa indipendente (art. 16e e 16l LIPG)
 
 Alla madre o all’altro genitore che esercita un’attività lucrativa indipendente si applica per analogia l’articolo 7 capoversi 1 e 1<sup>bis</sup>.
 
-###### Art. 33[^58] Indennità per la madre o l’altro genitore che esercita contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16e e 16l LIPG)
+###### Art. 33[^59] Indennità per la madre o l’altro genitore che esercita contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16e e 16l LIPG)
 
 Se la madre o l’altro genitore esercita contemporaneamente un’attività lucrativa dipendente e una indipendente, l’indennità è calcolata sommando i redditi da attività lucrativa dipendente e quelli da attività lucrativa indipendente, accertati in base agli articoli 7 capoversi 1 e 1<sup>bis</sup> e 31.
 
 ## Sezione 5: Esercizio del diritto, fissazione e pagamento dell’indennità
 
-###### Art. 34[^59] Cassa di compensazione competente (art. 17–19 LIPG)
+###### Art. 34[^60] Cassa di compensazione competente (art. 17–19 LIPG)
 
 <sup>1</sup>
 
@@ -370,7 +370,7 @@ Competente per ricevere i formulari nonché fissare e pagare le indennità è:
 
 <sup>2</sup> L’articolo 19 capoversi 2 e 3 si applica per analogia.
 
-###### Art. 34a[^60] Attestati (art. 17–19 LIPG)
+###### Art. 34a[^61] Attestati (art. 17–19 LIPG)
 
 <sup>1</sup> Per la madre e l’altro genitore che al momento della nascita del figlio esercitano un’attività lucrativa dipendente, il datore di lavoro è tenuto ad attestare, mediante il formulario per l’esercizio del diritto all’indennità, il salario determinante per il calcolo della stessa, il salario versato durante il periodo di diritto all’indennità nonché la durata dell’impiego.
 
@@ -378,21 +378,23 @@ Competente per ricevere i formulari nonché fissare e pagare le indennità è:
 
 <sup>3</sup> Il datore di lavoro presso il quale l’altro genitore è impiegato durante il suo congedo o la cassa di disoccupazione dell’altro genitore attesta la fruizione dei giorni di congedo.
 
+<sup>4</sup> L’organo competente rilascia alla madre che partecipa quale parlamentare a sedute di una camera o commissione di un Parlamento, a livello federale, cantonale o comunale, un attestato secondo cui per le sedute in questione non è prevista una supplenza. La madre inoltra questo attestato alla cassa di compensazione.[^62]
+
 ###### Art. 35 Fissazione e pagamento delle indennità (art. 18 e 19 LIPG)
 
 <sup>1</sup> Per la fissazione dell’indennità si applicano per analogia gli articoli 20 e 22.
 
-<sup>2</sup> L’indennità di maternità è versata mensilmente e posticipatamente. Se è inferiore a 200 franchi mensili, è versata in una sola volta alla fine del diritto. Lo stesso vale per le indennità giornaliere supplementari per l’altro genitore in caso di decesso della madre di cui all’articolo 16*k*<sup>bis</sup> LIPG.[^61]
+<sup>2</sup> L’indennità di maternità è versata mensilmente e posticipatamente. Se è inferiore a 200 franchi mensili, è versata in una sola volta alla fine del diritto. Lo stesso vale per le indennità giornaliere supplementari per l’altro genitore in caso di decesso della madre di cui all’articolo 16*k*<sup>bis</sup> LIPG.[^63]
 
-<sup>3</sup> L’indennità per l’altro genitore è versata in una sola volta, dopo l’estinzione del diritto secondo l’articolo 16*j* capoverso 3 LIPG. Lo stesso vale per l’indennità di maternità supplementare in caso di decesso dell’altro genitore di cui all’articolo 16*c*<sup>bis</sup> LIPG.[^62]
+<sup>3</sup> L’indennità per l’altro genitore è versata in una sola volta, dopo l’estinzione del diritto secondo l’articolo 16*j* capoverso 3 LIPG. Lo stesso vale per l’indennità di maternità supplementare in caso di decesso dell’altro genitore di cui all’articolo 16*c*<sup>bis</sup> LIPG.[^64]
 
-<sup>4</sup> È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^63].[^64]
+<sup>4</sup> È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^65].[^66]
 
-<sup>5</sup> Per il versamento dell’indennità si applica per analogia l’articolo 21 capoversi 3 e 4.[^65]
+<sup>5</sup> Per il versamento dell’indennità si applica per analogia l’articolo 21 capoversi 3 e 4.[^67]
 
-# Capitolo 2a:[^66] Indennità di assistenza a un figlio con gravi problemi di salute dovuti a malattia o infortunio
+# Capitolo 2a:[^68] Indennità di assistenza a un figlio con gravi problemi di salute dovuti a malattia o infortunio
 
-## Sezione 1: Diritto di genitori affilianti, matrigne e patrigni nonché della madre e dell’altro genitore disoccupati o incapaci al lavoro[^67]
+## Sezione 1: Diritto di genitori affilianti, matrigne e patrigni nonché della madre e dell’altro genitore disoccupati o incapaci al lavoro[^69]
 
 ###### Art. 35a Genitori affilianti (art. 16n LIPG)
 
@@ -407,15 +409,15 @@ Una matrigna o un patrigno ha diritto secondo l’articolo 16*n* capoversi 1 e 2
 - a. vive nella medesima economia domestica con il genitore che detiene l’autorità parentale e la custodia del figlio e lo assiste adeguatamente nel mantenimento e nell’educazione del figlio; e
 - b. un genitore rinuncia completamente al suo diritto, a condizione che sussista un rapporto di filiazione con entrambi i genitori.
 
-###### Art. 35c[^68] Disoccupazione della madre o dell’altro genitore (art. 16n LIPG)
+###### Art. 35c[^70] Disoccupazione della madre o dell’altro genitore (art. 16n LIPG)
 
 Il diritto della madre disoccupata o dell’altro genitore disoccupato è retto dall’articolo 16*n* capoversi 1 e 2 LIPG, se l’assistenza al figlio necessita della presenza della madre o dell’altro genitore e fino all’inizio del diritto la madre o l’altro genitore ha percepito un’indennità giornaliera dell’assicurazione contro la disoccupazione.
 
-###### Art. 35d Incapacità al lavoro della madre o dell’altro genitore (art. 16n LIPG)[^69]
+###### Art. 35d Incapacità al lavoro della madre o dell’altro genitore (art. 16n LIPG)[^71]
 
-Il diritto della madre o dell’altro genitore incapace al lavoro è retto dall’articolo 16n capoversi 1 e 2 LIPG, se l’assistenza al figlio necessita della presenza della madre o dell’altro genitore e:[^70]
+Il diritto della madre o dell’altro genitore incapace al lavoro è retto dall’articolo 16n capoversi 1 e 2 LIPG, se l’assistenza al figlio necessita della presenza della madre o dell’altro genitore e:[^72]
 
-- a.[^71] fino all’inizio del diritto, la madre o l’altro genitore incapace al lavoro ha percepito indennità giornaliere dell’assicurazione per l’invalidità o un’indennità per perdita di guadagno dovuta a malattia o infortunio versata da un’altra assicurazione sociale o da un’assicurazione privata; o
+- a.[^73] fino all’inizio del diritto, la madre o l’altro genitore incapace al lavoro ha percepito indennità giornaliere dell’assicurazione per l’invalidità o un’indennità per perdita di guadagno dovuta a malattia o infortunio versata da un’altra assicurazione sociale o da un’assicurazione privata; o
 - b. all’inizio del diritto, pur avendo già perso il diritto a percepire il salario, ha un rapporto di lavoro ancora valido.
 
 ## Sezione 2: Calcolo dell’indennità
@@ -434,20 +436,20 @@ L’indennità è calcolata sulla base dell’ultimo salario determinante percep
 - b. infortunio;
 - c. disoccupazione;
 - d. servizio ai sensi dell’articolo 1*a*LIPG;
-- e.[^72] un congedo di maternità ai sensi dell’articolo 329*f* CO[^73] o di un congedo per l’altro genitore ai sensi dell’articolo 329*g* o 329*g*<sup>bis</sup> CO;
+- e.[^74] un congedo di maternità ai sensi dell’articolo 329*f* CO[^75] o di un congedo per l’altro genitore ai sensi dell’articolo 329*g* o 329*g*<sup>bis</sup> CO;
 - f. assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
-- g.[^74] accoglimento di un adottando di età inferiore a quattro anni;
-- h.[^75] altri motivi non imputabili a colpa propria.
+- g.[^76] accoglimento di un adottando di età inferiore a quattro anni;
+- h.[^77] altri motivi non imputabili a colpa propria.
 
 <sup>2</sup> L’indennità giornaliera è ricalcolata se il salario determinante cambia durante la fruizione dei giorni di congedo.
 
 <sup>3</sup> Gli articoli 5 e 6 si applicano per analogia.
 
-###### Art. 35g[^76] Indennità per lavoratori indipendenti (art. 16r LIPG)
+###### Art. 35g[^78] Indennità per lavoratori indipendenti (art. 16r LIPG)
 
 Ai lavoratori indipendenti aventi diritto si applica per analogia l’articolo 7 capoversi 1 e 1<sup>bis</sup>.
 
-###### Art. 35h[^77] Indennità per aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16r LIPG)
+###### Art. 35h[^79] Indennità per aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente (art. 16r LIPG)
 
 L’indennità per gli aventi diritto che esercitano contemporaneamente un’attività lucrativa dipendente e una indipendente è calcolata sommando i redditi da attività lucrativa dipendente e quelli da attività lucrativa indipendente, accertati in base agli articoli 7 capoversi 1 e 1<sup>bis</sup> e 35*f*.
 
@@ -469,9 +471,9 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 <sup>3</sup> Il datore di lavoro o gli organi di esecuzione dell’assicurazione contro la disoccupazione attestano alla fine di ogni mese i giorni di congedo di assistenza fruiti.
 
-###### Art. 35k[^78] Pagamento dell’indennità (art. 17–19 LIPG)
+###### Art. 35k[^80] Pagamento dell’indennità (art. 17–19 LIPG)
 
-<sup>1</sup> L’indennità è versata mensilmente e posticipatamente. È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^79].
+<sup>1</sup> L’indennità è versata mensilmente e posticipatamente. È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^81].
 
 <sup>2</sup> Le indennità sono versate su un conto bancario o postale.
 
@@ -479,7 +481,7 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 <sup>4</sup> Per la fissazione e il pagamento dell’indennità delle persone che abitano all’estero si applica per analogia l’articolo 22.
 
-# Capitolo 2b:[^80] Indennità in caso di adozione
+# Capitolo 2b:[^82] Indennità in caso di adozione
 
 ## Sezione 1: Durata minima del periodo d’assicurazione e durata minima del periodo di attività lucrativa
 
@@ -506,7 +508,7 @@ L’indennità è calcolata sulla base dell’ultimo salario determinante percep
 - b. infortunio;
 - c. disoccupazione;
 - d. servizio ai sensi dell’articolo 1*a*LIPG;
-- e.[^81] un congedo di maternità ai sensi dell’articolo 329*f* CO[^82] o di un congedo per l’altro genitore ai sensi dell’articolo 329*g* o 329*g*<sup>bis</sup> CO;
+- e.[^83] un congedo di maternità ai sensi dell’articolo 329*f* CO[^84] o di un congedo per l’altro genitore ai sensi dell’articolo 329*g* o 329*g*<sup>bis</sup> CO;
 - f. assistenza a un figlio con gravi problemi di salute ai sensi dell’articolo 16*o* LIPG;
 - g. accoglimento di un adottando di età inferiore a quattro anni;
 - h. altri motivi non imputabili a colpa propria.
@@ -541,7 +543,7 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 <sup>1</sup> L’indennità è versata in una volta sola posticipatamente, dopo l’estinzione del diritto secondo l’articolo 16*u* capoverso 3 LIPG.
 
-<sup>2</sup> È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^83].
+<sup>2</sup> È fatta salva la compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS[^85].
 
 <sup>3</sup> Le indennità sono versate su un conto bancario o postale.
 
@@ -551,9 +553,9 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 # Capitolo 3: Disposizioni comuni
 
-###### Art. 36[^84] Contributi (art. 27 LIPG)
+###### Art. 36[^86] Contributi (art. 27 LIPG)
 
-<sup>1</sup> I contributi ammontano allo 0,5 per cento del reddito dell’attività lucrativa. Nei limiti della tavola scalare di cui all’articolo 21 OAVS[^85], i contributi sono calcolati come segue:
+<sup>1</sup> I contributi ammontano allo 0,5 per cento del reddito dell’attività lucrativa. Nei limiti della tavola scalare di cui all’articolo 21 OAVS[^87], i contributi sono calcolati come segue:
 
 | Reddito annuo dell’attività lucrativa |  | Tasso di contributo in percentuale del reddito dell’attività lucrativa |
 |---|---|---|
@@ -574,7 +576,7 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 | 48 800 | 51 300 | 0,410 |
 | 51 300 | 53 800 | 0,429 |
 | 53 800 | 56 300 | 0,448 |
-| 56 300 | 58 800 | 0,466 .[^86] |
+| 56 300 | 58 800 | 0,466 .[^88] |
 
 <sup>2</sup> Le persone che non esercitano un’attività lucrativa versano un contributo da 24 a 1200 franchi annui. Gli articoli 28–30 OAVS si applicano per analogia.
 
@@ -584,13 +586,13 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 <sup>2</sup> I contributi per l’AVS, per l’assicurazione per l’invalidità, per l’indennità di perdita di guadagno e per l’assicurazione contro la disoccupazione prelevati sull’indennità possono essere rimborsati al datore di lavoro dalla cassa di compensazione o direttamente assieme al rimborso dell’indennità o attraverso un accredito *ad hoc*.
 
-<sup>3</sup> I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF[^87]. La cassa di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
+<sup>3</sup> I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF[^89]. La cassa di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
 
 <sup>4</sup> La cassa di compensazione deduce dalle indennità che versa o direttamente a lavoratori salariati oppure a datori di lavoro non soggetti all’obbligo di versare contributi i contributi dei lavoratori salariati per l’AVS, per all’assicurazione per l’invalidità, per l’indennità di perdita di guadagno e per l’assicurazione contro la disoccupazione. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 
 <sup>5</sup> Sull’assegno per spese di custodia non sono prelevati contributi a carico dei lavoratori salariati.
 
-<sup>6</sup> L’articolo 6<sup>quater</sup> OAVS[^88] concernente i contributi dovuti dagli assicurati esercitanti un’attività lucrativa dopo il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^89] e l’articolo 34*d* OAVS concernente il salario di poco conto non sono applicabili.[^90]
+<sup>6</sup> L’articolo 6<sup>quater</sup> OAVS[^90] concernente i contributi dovuti dagli assicurati esercitanti un’attività lucrativa dopo il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^91] e l’articolo 34*d* OAVS concernente il salario di poco conto non sono applicabili.[^92]
 
 ###### Art. 38 Conteggio dei contributi per i lavoratori indipendenti e per le persone che non esercitano un’attività lucrativa (art. 19a LIPG)
 
@@ -598,7 +600,7 @@ L’indennità per gli aventi diritto che esercitano contemporaneamente un’att
 
 <sup>2</sup> Sull’assegno per spese di custodia non sono prelevati contributi.
 
-<sup>3</sup> L’articolo 6<sup>quater</sup> OAVS[^91] concernente i contributi dovuti dagli assicurati esercitanti un’attività lucrativa dopo il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^92] e l’articolo 19 OAVS concernente il reddito di poco conto proveniente da attività indipendenti esercitate a titolo accessorio non sono applicabili.[^93]
+<sup>3</sup> L’articolo 6<sup>quater</sup> OAVS[^93] concernente i contributi dovuti dagli assicurati esercitanti un’attività lucrativa dopo il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^94] e l’articolo 19 OAVS concernente il reddito di poco conto proveniente da attività indipendenti esercitate a titolo accessorio non sono applicabili.[^95]
 
 ###### Art. 39 Conteggio (art. 21 LIPG)
 
@@ -606,7 +608,7 @@ Il datore di lavoro tiene conto delle indennità da lui versate nel conteggio pe
 
 ###### Art. 40 Crediti per restituzione di rendite irrecuperabili (art. 20 LIPG)
 
-Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79<sup>bis</sup> OAVS[^94].
+Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79<sup>bis</sup> OAVS[^96].
 
 ###### Art. 41 Copertura delle spese di amministrazione (art. 22 LIPG)
 
@@ -614,9 +616,9 @@ Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 
 
 <sup>2</sup> Il Dipartimento federale dell’interno stabilisce eventuali sussidi prelevati dal fondo di compensazione dell’indennità di perdita di guadagno per coprire le spese di amministrazione delle casse di compensazione.
 
-###### Art. 42[^95] Disposizioni applicabili
+###### Art. 42[^97] Disposizioni applicabili
 
-Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per analogia le disposizioni dei capi quarto e sesto nonché gli articoli 34–43 e 205–212<sup>bis</sup> OAVS[^96].
+Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per analogia le disposizioni dei capi quarto e sesto nonché gli articoli 34–43 e 205–212<sup>bis</sup> OAVS[^98].
 
 # Capitolo 4: Disposizioni finali
 
@@ -624,18 +626,18 @@ Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili
 
 <sup>1</sup> Il Dipartimento federale dell’interno è incaricato dell’esecuzione.
 
-<sup>2</sup> Può emanare disposizioni d’esecuzione concernenti gli organi di esecuzione come pure, d’accordo con il Dipartimento federale della difesa, della protezione della popolazione e dello sport e il Dipartimento federale dell’economia, della formazione e della ricerca[^97], raccomandazioni rivolte ai contabili dell’esercito e della protezione civile, ai responsabili per l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli organi responsabili dell’esecuzione del servizio civile.
+<sup>2</sup> Può emanare disposizioni d’esecuzione concernenti gli organi di esecuzione come pure, d’accordo con il Dipartimento federale della difesa, della protezione della popolazione e dello sport e il Dipartimento federale dell’economia, della formazione e della ricerca[^99], raccomandazioni rivolte ai contabili dell’esercito e della protezione civile, ai responsabili per l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli organi responsabili dell’esecuzione del servizio civile.
 
 ###### Art. 44 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 24 dicembre 1959[^98] sulle indennità per perdita di guadagno (OIPG)
-- 2. ordinanza del 31 luglio 1972[^99] sulle indennità per perdita di guadagno ai partecipanti ai corsi per monitori di «Gioventù e Sport»
+- 1. ordinanza del 24 dicembre 1959[^100] sulle indennità per perdita di guadagno (OIPG)
+- 2. ordinanza del 31 luglio 1972[^101] sulle indennità per perdita di guadagno ai partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 ###### Art. 45 Modifica del diritto vigente
 
-...[^100]
+...[^102]
 
 ###### Art. 46 Disposizione transitoria
 
@@ -670,78 +672,80 @@ La presente ordinanza entra in vigore il 1° luglio 2005.
 [^23]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^24]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
 [^25]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^26]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^27]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^28]: RS 0.142.112.681
-[^29]: R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
-[^30]: Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi comprese le mod. introdotte mediante il R (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
-[^31]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^26]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 153).
+[^27]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^28]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^29]: RS 0.142.112.681
+[^30]: R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
+[^31]: Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi comprese le mod. introdotte mediante il R (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
 [^32]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
-[^33]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^33]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
 [^34]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^35]: RS 0.142.112.681
-[^36]: R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
-[^37]: Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi comprese le mod. introdotte mediante il regolamento (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
-[^38]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^39]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^40]: RS 837.0
-[^41]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
-[^42]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^43]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^44]: Introdotto dal n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^45]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^46]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^35]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^36]: RS 0.142.112.681
+[^37]: R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
+[^38]: Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi comprese le mod. introdotte mediante il regolamento (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
+[^39]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^40]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^41]: RS 837.0
+[^42]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
+[^43]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^44]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^45]: Introdotto dal n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^46]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^47]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^48]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^49]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^48]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^49]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^50]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^51]: RS 220
-[^52]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^51]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^52]: RS 220
 [^53]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
 [^54]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
-[^55]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^56]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^57]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^55]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^56]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^57]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
 [^58]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
 [^59]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^60]: Introdotto dal n. I dell’O del 21 ott. 2020 (RU 2020 4697). Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^61]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^62]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^63]: RS 831.10
-[^64]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^65]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^66]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
-[^67]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^68]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^60]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^61]: Introdotto dal n. I dell’O del 21 ott. 2020 (RU 2020 4697). Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^62]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 153).
+[^63]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^64]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^65]: RS 831.10
+[^66]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^67]: Introdotto dal n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^68]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 289).
 [^69]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
 [^70]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
 [^71]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
 [^72]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^73]: RS 220
-[^74]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
-[^75]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^73]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^74]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^75]: RS 220
 [^76]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
-[^77]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^77]: Introdotta dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
 [^78]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
-[^79]: RS 831.10
-[^80]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
-[^81]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
-[^82]: RS 220
-[^83]: RS 831.10
-[^84]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
-[^85]: RS 831.101
-[^86]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 610).
-[^87]: RS 836.1
-[^88]: RS 831.101
-[^89]: RS 831.10
-[^90]: Nuovo testo giusta l’all. n. 11 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^91]: RS 831.101
-[^92]: RS 831.10
-[^93]: Nuovo testo giusta l’all. n. 11 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^94]: RS 831.101
-[^95]: Nuovo testo giusta l’all. n. 7 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^79]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^80]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^81]: RS 831.10
+[^82]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
+[^83]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 756).
+[^84]: RS 220
+[^85]: RS 831.10
+[^86]: Nuovo testo giusta il n. I dell’O del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4697).
+[^87]: RS 831.101
+[^88]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 610).
+[^89]: RS 836.1
+[^90]: RS 831.101
+[^91]: RS 831.10
+[^92]: Nuovo testo giusta l’all. n. 11 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^93]: RS 831.101
+[^94]: RS 831.10
+[^95]: Nuovo testo giusta l’all. n. 11 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^96]: RS 831.101
-[^97]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^98]: [RU 1959 2240; 1964 332; 1969 324; 1973 2056, 2153; 1976 63; 1981 1020 art. 5; 1983 919 art. 5; 1987 1397; 1992 1842; 1994 2177; 1996 2685 app. 3 n. 9; 1999 1854; 2002 723 all. 2 n. 8, 3350, 3942; 2003 5215 n. II; 2004 4377]
-[^99]: [RU 1972 1954]
-[^100]: Le mod. possono essere consultate alla RU 2005 1251.
+[^97]: Nuovo testo giusta l’all. n. 7 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^98]: RS 831.101
+[^99]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^100]: [RU 1959 2240; 1964 332; 1969 324; 1973 2056, 2153; 1976 63; 1981 1020 art. 5; 1983 919 art. 5; 1987 1397; 1992 1842; 1994 2177; 1996 2685 app. 3 n. 9; 1999 1854; 2002 723 all. 2 n. 8, 3350, 3942; 2003 5215 n. II; 2004 4377]
+[^101]: [RU 1972 1954]
+[^102]: Le mod. possono essere consultate alla RU 2005 1251.
