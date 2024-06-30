@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.700"
 title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/2607/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/3566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Information der Öffentlichkeit, den Datenschutz und das Arc
 
 (IDAG)
 
-Vom 24.10.2006 (Stand 01.08.2018)
+Vom 24.10.2006 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -392,7 +392,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 <sup>3<sup>bis</sup></sup> Wird die Privatsphäre betroffener Personen offensichtlich gefährdet oder verletzt, kann die beauftragte Person vorsorglich verfügen, dass die Datenbearbeitung eingeschränkt oder eingestellt wird. Die Beschwerde gegen die vorsorgliche Verfügung hat keine aufschiebende Wirkung. \*
 
-<sup>4</sup> Lehnt das öffentliche Organ die Befolgung der Empfehlung ab oder entspricht es dieser nicht, kann die beauftragte Person für Öffentlichkeit und Datenschutz die Empfehlung ganz oder teilweise als Verfügung erlassen. \*
+<sup>4</sup> Lehnt das öffentliche Organ die Befolgung der Empfehlung ab oder entspricht es dieser nicht, kann die beauftragte Person für Öffentlichkeit und Datenschutz die Empfehlung ganz oder teilweise als unentgeltliche Verfügung erlassen. \*
 
 <sup>5</sup> Das öffentliche Organ, an welches die Verfügung gerichtet ist, kann sie mit Verwaltungsbeschwerde anfechten. Die beauftragte Person für Öffentlichkeit und Datenschutz ist berechtigt, gegen einen allfälligen Entscheid der Beschwerdebehörde Beschwerde beim Verwaltungsgericht zu führen. Der weitere Rechtsweg richtet sich nach dem einschlägigen Bundesrecht. \*
 
@@ -438,18 +438,18 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 ###### § 40 Kosten und Gebühren
 
-<sup>1</sup> Für Auskunft, Akteneinsicht und Datensperrung werden grundsätzlich keine Gebühren erhoben.
+<sup>1</sup> Die erstinstanzliche Behandlung von Gesuchen gemäss den §§ 5, 16, 23 und 28 erfolgt grundsätzlich unentgeltlich. \*
 
 <sup>2</sup> Eine angemessene Gebühr kann erhoben werden bei
 
 - a) aufwendigen Verfahren, wie bei komplizierten Verhältnissen oder bei umfangreichen Anonymisierungen von Dokumenten,
 - b) der Erstellung von Kopien für Gesuchstellende.
 
-<sup>3</sup> Die Höhe der Gebühr richtet sich nach dem Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^4]; der Regierungsrat regelt die Einzelheiten durch Verordnung. Die Gemeinden regeln Gebührenpflicht und -höhe selbst.
+<sup>3</sup> … \*
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^5]. \*
+<sup>5</sup> … \*
 
 ## 4.3. Strafbestimmungen
 
@@ -461,7 +461,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 <sup>3</sup> Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung.
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^6].
+<sup>4</sup> Im Übrigen gelten die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^4].
 
 ###### § 42 Strafverfahren
 
@@ -543,7 +543,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 26. Februar 2007*
 
-*Inkrafttreten: 1. Juli 2008*[^7]
+*Inkrafttreten: 1. Juli 2008*[^5]
 
 2008 S. 47
 
@@ -624,6 +624,10 @@ Schmid
 | 09.01.2018 | 01.08.2018 | § 37 | aufgehoben | 2018/4-08 |
 | 09.01.2018 | 01.08.2018 | § 38 Abs. 1 | geändert | 2018/4-08 |
 | 09.01.2018 | 01.08.2018 | § 40 Abs. 4 | aufgehoben | 2018/4-08 |
+| 19.09.2023 | 01.07.2024 | § 32 Abs. 4 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 40 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 40 Abs. 3 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 40 Abs. 5 | aufgehoben | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -688,6 +692,7 @@ Schmid
 | § 32 Abs. 3 | 09.01.2018 | 01.08.2018 | geändert | 2018/4-08 |
 | § 32 Abs. 3<sup>bis</sup> | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-08 |
 | § 32 Abs. 4 | 09.01.2018 | 01.08.2018 | geändert | 2018/4-08 |
+| § 32 Abs. 4 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 32 Abs. 5 | 09.01.2018 | 01.08.2018 | geändert | 2018/4-08 |
 | § 33 Abs. 1, lit. a) | 09.01.2018 | 01.08.2018 | geändert | 2018/4-08 |
 | § 34 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
@@ -697,8 +702,11 @@ Schmid
 | § 37 | 09.01.2018 | 01.08.2018 | aufgehoben | 2018/4-08 |
 | § 38 Abs. 1 | 09.01.2018 | 01.08.2018 | geändert | 2018/4-08 |
 | § 39 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 40 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 40 Abs. 3 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 40 Abs. 4 | 09.01.2018 | 01.08.2018 | aufgehoben | 2018/4-08 |
 | § 40 Abs. 5 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 40 Abs. 5 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 42 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 45 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 45 Abs. 1, lit. c) | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
@@ -706,7 +714,5 @@ Schmid
 [^1]: SR 235.1
 [^2]: SAR 165.100
 [^3]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
-[^4]: SAR 661.110
-[^5]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
-[^6]: SR 311.0
-[^7]: RRB vom 26. September 2007
+[^4]: SR 311.0
+[^5]: RRB vom 26. September 2007
