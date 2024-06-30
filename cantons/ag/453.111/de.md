@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.111"
 title: "Verordnung über die Aargauische Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219919/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/243944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1077"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Aargauische Maturitätsschule für Erwachsene *
 (V AME)
-Vom 9. September 1991 (Stand 1. August 2022)
+Vom 9. September 1991 (Stand 1. Juli 2024)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) und die §§ 3, 34
@@ -51,7 +51,6 @@ SAR 423.120
 SAR 400.710
 
 * Änderungstabellen am Schluss des Erlasses
-Bd. 13 S. 600
 
 1
 
@@ -72,11 +71,9 @@ Ferien
 1
 Die Feriendaten richten sich nach denjenigen der Aarauer Mittelschulen.
 § 5*
-Kostentragung
-1
-Die Studierenden haben ein Studiengeld von Fr. 1'000.– pro Semester zu bezahlen. *
-2
-Die Kosten für die Unterrichtsmaterialien tragen die Studierenden. *
+
+…
+
 § 6*
 
 …
@@ -203,8 +200,8 @@ Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonfe
 § 23 * Organe *
 1
 In Bezug auf die Organe der AME gelten die einschlägigen Bestimmungen der
-Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 1) sinngemäss. *
-1)
+Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 4) sinngemäss. *
+4)
 
 4
 
@@ -281,6 +278,7 @@ SIEBER
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+09.09.1991
 19.10.1994
 07.01.1998
 07.01.1998
@@ -328,6 +326,7 @@ Beschluss
 10.04.2013
 
 Inkrafttreten
+01.01.1992
 15.02.1995
 16.02.1998
 16.02.1998
@@ -375,6 +374,7 @@ Inkrafttreten
 01.08.2013
 
 Element
+Erlass
 § 35
 § 1a
 § 2 Abs. 1
@@ -435,13 +435,11 @@ Anhang 2
 15.05.2019
 15.05.2019
 15.05.2019
-15.05.2019
 
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
-01.02.2020
 01.02.2020
 01.02.2020
 01.02.2020
@@ -467,9 +465,9 @@ Erlasstitel
 § 13 Abs. 1
 § 14 Abs. 1
 § 17 Abs. 1
-§ 35 Abs. 1
 
 Änderung
+Erstfassung
 eingefügt
 eingefügt
 geändert
@@ -529,9 +527,9 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 AGS Fundstelle
+Bd. 13 S. 600
 Bd. 14 S. 696
 1998 S. 47
 1998 S. 47
@@ -591,7 +589,6 @@ Bd. 14 S. 696
 2019/3-16
 2019/3-16
 2019/3-16
-2019/3-16
 
 7
 
@@ -600,6 +597,7 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
+15.05.2019
 04.05.2022
 04.05.2022
 04.05.2022
@@ -626,6 +624,7 @@ Beschluss
 04.05.2022
 04.05.2022
 04.05.2022
+13.03.2024
 
 8
 
@@ -633,6 +632,7 @@ Inkrafttreten
 01.02.2020
 01.02.2020
 01.02.2020
+01.02.2020
 01.08.2022
 01.08.2022
 01.08.2022
@@ -659,8 +659,10 @@ Inkrafttreten
 01.08.2022
 01.08.2022
 01.08.2022
+01.07.2024
 
 Element
+§ 35 Abs. 1
 Anhang 1a
 Anhang 1b
 Anhang 2
@@ -690,8 +692,10 @@ Anhang 2
 § 23
 § 23 Abs. 1
 Anhang 2
+§5
 
 Änderung
+aufgehoben
 Inhalt geändert
 eingefügt
 Inhalt geändert
@@ -721,8 +725,10 @@ geändert
 Titel geändert
 geändert
 Inhalt geändert
+aufgehoben
 
 AGS Fundstelle
+2019/3-16
 2019/3-16
 2019/3-16
 2019/3-16
@@ -752,11 +758,13 @@ AGS Fundstelle
 2022/12-06
 2022/12-06
 2022/12-05
+2024/04-03
 
 453.111
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 Ingress
 Ingress
@@ -769,6 +777,7 @@ Ingress
 § 2 Abs. 1
 § 2 Abs. 2
 §4
+§5
 §5
 § 5 Abs. 1
 § 5 Abs. 2
@@ -816,10 +825,9 @@ Ingress
 § 17 Abs. 2
 § 17 Abs. 2
 § 18
-§ 19
-§ 20
 
 Beschluss
+09.09.1991
 15.05.2019
 19.05.2010
 03.05.2017
@@ -833,6 +841,7 @@ Beschluss
 07.01.1998
 14.05.2008
 11.05.2005
+13.03.2024
 03.05.2017
 04.05.2022
 04.05.2022
@@ -879,10 +888,9 @@ Beschluss
 14.05.2008
 04.05.2022
 13.10.2004
-13.10.2004
-13.10.2004
 
 Inkrafttreten
+01.01.1992
 01.02.2020
 01.08.2010
 01.08.2017
@@ -896,6 +904,7 @@ Inkrafttreten
 16.02.1998
 01.08.2008
 01.08.2005
+01.07.2024
 01.08.2017
 01.08.2022
 01.08.2022
@@ -942,10 +951,9 @@ Inkrafttreten
 01.08.2008
 01.08.2022
 01.01.2005
-01.01.2005
-01.01.2005
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -959,6 +967,7 @@ geändert
 geändert
 totalrevidiert
 totalrevidiert
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -1004,11 +1013,10 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 
 AGS Fundstelle
+Bd. 13 S. 600
 2019/3-16
 2010 S. 190
 2017/5-21
@@ -1022,6 +1030,7 @@ AGS Fundstelle
 1998 S. 47
 2008 S. 167
 2005 S. 285
+2024/04-03
 2017/5-21
 2022/12-06
 2022/12-06
@@ -1068,13 +1077,13 @@ AGS Fundstelle
 2008 S. 167
 2022/12-06
 2004 S. 274
-2004 S. 274
-2004 S. 274
 
 9
 
 453.111
 Element
+§ 19
+§ 20
 § 21
 § 22
 Titel 4.1.
@@ -1106,6 +1115,8 @@ Beschluss
 13.10.2004
 13.10.2004
 13.10.2004
+13.10.2004
+13.10.2004
 19.05.2010
 04.05.2022
 04.05.2022
@@ -1131,6 +1142,8 @@ Beschluss
 10.04.2013
 
 Inkrafttreten
+01.01.2005
+01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
@@ -1173,6 +1186,8 @@ Anhang 2
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
 Titel geändert
 geändert
@@ -1200,6 +1215,8 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2004 S. 274
+2004 S. 274
 2004 S. 274
 2004 S. 274
 2004 S. 274
