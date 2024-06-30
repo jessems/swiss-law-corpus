@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.30.160322.1"
 title: "ARRÊTÉ relatif aux modalités applicables à titre transitoire à la procédure d'investigation en matière de harcèlement au travail"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234483/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34071"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2024 (Actuelle)
-Document généré le : 01.01.2024
+Entrée en vigueur dès le 01.07.2024 jusqu'au 30.09.2024 (Actuelle)
+Document généré le : 02.07.2024
 
 ARRÊTÉ
 172.30.160322.1
@@ -211,25 +211,19 @@ Conservation des données
 l'ensemble du dossier relatif à la procédure d'investigation et il n'en conserve aucune copie.
 2 Le dossier est conservé par le groupe Impact selon les normes en vigueur.
 
+3
+
 Art. 15
 
-Durée de validité 1, 2, 3
+Durée de validité 1, 2, 3, 4
 
-1 Le présent arrêté entre en vigueur le 1er avril 2022 et échoit le 30 juin 2024, sous réserve de l'alinéa 2.
+1 Le présent arrêté entre en vigueur le 1er avril 2022 et échoit le 30 septembre 2024, sous réserve de
 
-1
-2
-3
+l'alinéa 2.
 
-Modifié par le arrêté du 30.11.2022 entré en vigueur le 01.12.2022
-Modifié par le arrêté du 31.05.2023 entré en vigueur le 01.06.2023
-Modifié par le arrêté du 01.11.2023 entré en vigueur le 01.01.2024
+2 Les investigations basées sur le présent arrêté qui sont pendantes au 30 septembre 2024 restent
 
-3
-
-2 Les investigations basées sur le présent arrêté qui sont pendantes au 30 juin 2024 restent soumises
-
-aux dispositions du présent arrêté jusqu'à l'issue de la procédure.
+soumises aux dispositions du présent arrêté jusqu'à l'issue de la procédure.
 
 Art. 16
 
@@ -238,5 +232,15 @@ Entrée en vigueur
 1 Le Département des infrastructures et des ressources humaines est chargé de l'exécution du présent
 
 arrêté qui entre en vigueur le 1er avril 2022.
+
+1
+2
+3
+4
+
+Modifié par le arrêté du 30.11.2022 entré en vigueur le 01.12.2022
+Modifié par le arrêté du 31.05.2023 entré en vigueur le 01.06.2023
+Modifié par le arrêté du 01.11.2023 entré en vigueur le 01.01.2024
+Modifié par le arrêté du 19.06.2024 entré en vigueur le 01.07.2024
 
 4
