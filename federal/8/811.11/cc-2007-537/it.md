@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Legge federale del 23 giugno 2006 sulle professioni mediche universitarie (Legge sulle professioni mediche, LPMed)"
 short: "LPMed"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-537-20230901-it-xml-4.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2007-537-20240701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle professioni mediche universitarie
 
 (Legge sulle professioni mediche, LPMed)
 
-del 23 giugno 2006 (Stato 1° settembre 2023)
+del 23 giugno 2006 (Stato 1° luglio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -658,6 +658,34 @@ Le autorità cantonali competenti notificano senza indugio al DFI:
 
 <sup>5</sup> Tutte le iscrizioni relative a una persona sono eliminate dal registro non appena un’autorità ne annuncia il decesso. I dati, anonimizzati, possono in seguito essere utilizzati a fini statistici.
 
+# Capitolo 7a:[^93] Aiuti finanziari
+
+###### Art. 54a Promovimento dell’efficienza nell’ambito delle cure mediche di base
+
+<sup>1</sup>
+
+Entro i limiti dei crediti stanziati, la Confederazione può concedere aiuti finanziari alle scuole universitarie, a organizzazioni responsabili del perfezionamento nonché ad altre istituzioni pubbliche e private, per la realizzazione di progetti che:
+
+- a. nell’ambito della formazione, del perfezionamento e dell’esercizio della professione, contribuiscono a promuovere l’efficienza nell’ambito delle cure mediche di base e in particolare l’interprofessionalità;
+- b. rivestono un carattere esemplare a livello sovraregionale;
+- c. sono sottoposti a valutazione.
+
+<sup>2</sup> Le scuole universitarie, le organizzazioni responsabili del perfezionamento nonché le altre istituzioni pubbliche e private che ricevono aiuti finanziari secondo il capoverso 1 mettono i risultati della valutazione a disposizione della Confederazione.
+
+<sup>3</sup> Le domande di aiuti finanziari sono presentate all’UFSP. Esso concede gli aiuti finanziari sulla base di contratti di prestazione o mediante decisione.
+
+<sup>4</sup> L’aiuto finanziario copre al massimo la metà dei costi computabili del progetto, inclusi quelli della valutazione.
+
+<sup>5</sup> L’aiuto finanziario è versato per tre anni al massimo.
+
+<sup>6</sup> Il Consiglio federale disciplina il calcolo degli aiuti finanziari e la procedura di concessione dei contributi.
+
+###### Art. 54b Finanziamento
+
+<sup>1</sup> Mediante lo stanziamento di un credito d’impegno pluriennale, l’Assemblea federale determina l’importo massimo a concorrenza del quale la Confederazione può concedere aiuti finanziari conformemente all’articolo 54*a*.
+
+<sup>2</sup> Se si prevede che gli aiuti finanziari richiesti eccederanno i mezzi a disposizione, il Dipartimento stila una lista delle priorità, cercando di garantire una ripartizione equilibrata dei mezzi tra le regioni.
+
 # Capitolo 8: Rimedi giuridici e disposizioni penali
 
 ## Sezione 1: Rimedi giuridici
@@ -666,7 +694,7 @@ Le autorità cantonali competenti notificano senza indugio al DFI:
 
 <sup>1</sup>
 
-Le organizzazioni responsabili di cicli di perfezionamento accreditati emettono decisioni formali secondo la legge federale del 20 dicembre 1968[^93] sulla procedura amministrativa in merito:
+Le organizzazioni responsabili di cicli di perfezionamento accreditati emettono decisioni formali secondo la legge federale del 20 dicembre 1968[^94] sulla procedura amministrativa in merito:
 
 - a. alla computabilità di periodi di perfezionamento;
 - b. all’ammissione all’esame finale;
@@ -674,13 +702,13 @@ Le organizzazioni responsabili di cicli di perfezionamento accreditati emettono 
 - d. al rilascio di titoli di perfezionamento;
 - e. al riconoscimento di centri di perfezionamento.
 
-<sup>2</sup> Su domanda del richiedente, emanano una decisione formale sull’ammissione a un ciclo di perfezionamento accreditato.[^94]
+<sup>2</sup> Su domanda del richiedente, emanano una decisione formale sull’ammissione a un ciclo di perfezionamento accreditato.[^95]
 
 ###### Art. 56 Modalità di consultazione dei documenti d’esame
 
 Per garantire la segretezza delle domande degli esami medici, può essere rifiutata la consegna dei documenti d’esame, vietata la copiatura o riproduzione di esemplari e limitata la durata della consultazione.
 
-###### Art. 57[^95]
+###### Art. 57[^96]
 
 ## Sezione 2: Disposizioni penali
 
@@ -690,7 +718,7 @@ Chiunque:
 
 - a. si fregia di un diploma o di un titolo di perfezionamento di cui alla presente legge senza averlo ottenuto regolarmente;
 - b. utilizza una denominazione che induce a credere erroneamente che egli abbia concluso una formazione o un ciclo di perfezionamento di cui alla presente legge;
-- c.[^96] impiega un operatore sanitario che esercita una professione medica senza essere iscritto nel registro,
+- c.[^97] impiega un operatore sanitario che esercita una professione medica senza essere iscritto nel registro,
 
 è punito con la multa.
 
@@ -710,7 +738,7 @@ Il Consiglio federale emana le prescrizioni esecutive.
 
 ###### Art. 61
 
-La legge federale del 19 dicembre 1877[^97] sulla libera circolazione del personale medico è abrogata.
+La legge federale del 19 dicembre 1877[^98] sulla libera circolazione del personale medico è abrogata.
 
 ## Sezione 3: Disposizioni transitorie
 
@@ -742,15 +770,15 @@ La legge federale del 19 dicembre 1877[^97] sulla libera circolazione del person
 
 ###### Art. 65 Titoli federali di perfezionamento
 
-<sup>1</sup> I titolari di un diploma federale in medicina che il 1° giugno 2002 erano in possesso di un’autorizzazione cantonale al libero esercizio della professione rimangono autorizzati a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza alcun titolo federale di perfezionamento. Coloro che prima di tale data non avevano ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro perfezionamento pratico e teorico.[^98]
+<sup>1</sup> I titolari di un diploma federale in medicina che il 1° giugno 2002 erano in possesso di un’autorizzazione cantonale al libero esercizio della professione rimangono autorizzati a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza alcun titolo federale di perfezionamento. Coloro che prima di tale data non avevano ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro perfezionamento pratico e teorico.[^99]
 
-<sup>1bis</sup> I titolari di un diploma federale di farmacista che prima dell’entrata in vigore della modifica del 20 marzo 2015 erano in possesso di un’autorizzazione cantonale al libero esercizio della professione rimangono autorizzati a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza alcun titolo federale di perfezionamento. Coloro che prima dell’entrata in vigore della presente legge non avevano ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro perfezionamento pratico e teorico.[^99]
+<sup>1bis</sup> I titolari di un diploma federale di farmacista che prima dell’entrata in vigore della modifica del 20 marzo 2015 erano in possesso di un’autorizzazione cantonale al libero esercizio della professione rimangono autorizzati a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza alcun titolo federale di perfezionamento. Coloro che prima dell’entrata in vigore della presente legge non avevano ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro perfezionamento pratico e teorico.[^100]
 
 <sup>2</sup> Il Consiglio federale disciplina i particolari.
 
 ###### Art. 66 Chiropratici
 
-<sup>1</sup> Le persone che, al momento dell’entrata in vigore della presente legge, sono in possesso di un’autorizzazione cantonale all’esercizio della professione di chiropratico sotto la propria responsabilità professionale rimangono autorizzate a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza titolo federale di perfezionamento o diploma federale.[^100]
+<sup>1</sup> Le persone che, al momento dell’entrata in vigore della presente legge, sono in possesso di un’autorizzazione cantonale all’esercizio della professione di chiropratico sotto la propria responsabilità professionale rimangono autorizzate a esercitare la professione sotto la propria responsabilità professionale su tutto il territorio svizzero senza titolo federale di perfezionamento o diploma federale.[^101]
 
 <sup>2</sup> Qualora faccia uso della competenza attribuitagli nell’articolo 2 capoverso 2, il Consiglio federale disciplinerà anche lo statuto delle persone che hanno già esercitato la professione che entra a far parte delle professioni sottoposte alla presente legge.
 
@@ -760,7 +788,7 @@ La legge federale del 19 dicembre 1877[^97] sulla libera circolazione del person
 
 <sup>2</sup> Un divieto temporaneo o definitivo d’esercizio della professione sotto la propria responsabilità professionale in ragione di una violazione degli obblighi professionali di cui all’articolo 40 lettera a verificatasi prima dell’entrata in vigore della presente legge può essere pronunciato se motivi di tutela della salute pubblica lo richiedono assolutamente.
 
-###### Art. 67a[^101] Disposizioni transitorie della modifica del 20 marzo 2015
+###### Art. 67a[^102] Disposizioni transitorie della modifica del 20 marzo 2015
 
 <sup>1</sup> Le persone che prima dell’entrata in vigore della presente modifica esercitavano la loro professione sotto la propria responsabilità professionale, non erano indipendenti ai sensi del diritto previgente e che, secondo il diritto cantonale, non necessitavano di un’autorizzazione per l’esercizio di tale professione, possono continuare a esercitare la loro professione senza autorizzazione ai sensi della presente legge per al massimo cinque anni dall’entrata in vigore della presente modifica.
 
@@ -768,13 +796,13 @@ La legge federale del 19 dicembre 1877[^97] sulla libera circolazione del person
 
 <sup>3</sup> Le persone che all’entrata in vigore della presente modifica esercitano una professione medica universitaria devono chiedere di fare iscrivere nel registro le loro conoscenze linguistiche entro due anni dall’entrata in vigore della presente modifica.
 
-###### Art. 67b[^102] Disposizioni transitorie della modifica del 30 settembre 2016
+###### Art. 67b[^103] Disposizioni transitorie della modifica del 30 settembre 2016
 
 <sup>1</sup> Le autorizzazioni all’esercizio della professione sotto la propria responsabilità professionale alle dipendenze di Cantoni o Comuni, rilasciate secondo il diritto cantonale prima dell’entrata in vigore della presente modifica, conservano la loro validità nel relativo Cantone.
 
 <sup>2</sup> Chi, prima dell’entrata in vigore della presente modifica, esercitava la sua attività sotto la propria responsabilità professionale alle dipendenze di Cantoni o Comuni e, secondo il diritto cantonale, non necessitava di un’autorizzazione per l’esercizio di tale professione, deve disporre di un’autorizzazione secondo la presente legge entro cinque anni dall’entrata in vigore della presente modifica.
 
-<sup>3</sup> ...[^103]
+<sup>3</sup> Gli articoli 54*a* e 54*b* sono applicabili per quattro anni a contare dall’entrata in vigore della presente modifica. Sono applicabili alle domande accettate durante la loro validità.[^104]
 
 ## Sezione 4: Referendum ed entrata in vigore
 
@@ -784,7 +812,7 @@ La legge federale del 19 dicembre 1877[^97] sulla libera circolazione del person
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^104] 1° settembre 2007<br>Gli articoli 35 e 51–54 entrano in vigore il 1° settembre 2008
+Data dell’entrata in vigore:[^105] 1° settembre 2007<br>Gli articoli 35 e 51–54 entrano in vigore il 1° settembre 2008
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
@@ -878,15 +906,16 @@ Data dell’entrata in vigore:[^104] 1° settembre 2007<br>Gli articoli 35 e 51�
 [^90]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
 [^91]: Nuovo testo giusta l’all. n. 23 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^92]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^93]: RS 172.021
-[^94]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
-[^95]: Abrogato dall’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^96]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^97]: [CS 4 295; RU 2000 III 11891, 2002 I 3701, 2006 2197 all. n. 88]
-[^98]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^99]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^100]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^101]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^102]: Introdotto dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^103]: Entra in vigore in un secondo tempo (RU 2020 57; FF 2015 7125).
-[^104]: DCF del 27 giu. 2007.
+[^93]: Introdotto dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° lug. 2024 fino al 30 giu. 2028 (RU 2020 57, 2024 216; FF 2015 7125).
+[^94]: RS 172.021
+[^95]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).
+[^96]: Abrogato dall’all. n. II 6 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^97]: Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^98]: [CS 4 295; RU 2000 III 11891, 2002 I 3701, 2006 2197 all. n. 88]
+[^99]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^100]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^101]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^102]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^103]: Introdotto dall’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^104]: In vigore dal 1° lug. 2024 (RU 2024 216).
+[^105]: DCF del 27 giu. 2007.
