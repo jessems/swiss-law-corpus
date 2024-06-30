@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20240101-it-xml-8.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20240701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sulle basi legali delle ordinanze del Consiglio federale <br>v
 
 (Legge COVID-19)
 
-del 25 settembre 2020 (Stato 1° gennaio 2024)
+del 25 settembre 2020 (Stato 1° luglio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -43,116 +43,70 @@ decreta:
 
 ###### Art. 2[^7]
 
-###### Art. 3[^8] Provvedimenti nel settore dell’assistenza sanitaria
+###### Art. 3[^8]
 
-<sup>1</sup> Il Consiglio federale può obbligare fabbricanti, distributori, laboratori nonché strutture sanitarie e altre strutture dei Cantoni a notificare le loro scorte di agenti terapeutici, dispositivi di protezione e altro materiale medico importante ai fini dell’assistenza sanitaria (materiale medico importante).
+<sup>1 e <sup>2</sup></sup> ...
 
-<sup>2</sup>
-
-Per garantire un approvvigionamento sufficiente della popolazione con materiale medico importante, il Consiglio federale può:
-
-- a. prevedere deroghe alle disposizioni sull’importazione di materiale medico importante;
-- b. prevedere deroghe all’obbligo di autorizzazione di attività legate al materiale medico importante o modificare le condizioni di autorizzazione;
-- c. prevedere deroghe all’obbligo di omologazione dei medicamenti oppure modificare i requisiti o la procedura di omologazione;
-- d. prevedere deroghe alle disposizioni sulla valutazione della conformità di dispositivi medici nonché alle disposizioni sulla procedura di valutazione della conformità e sull’immissione in commercio di dispositivi di protezione;
-- e.[^9] acquistare o far produrre materiale medico importante; in tal caso disciplina il finanziamento dell’acquisto o della produzione e il rimborso dei costi da parte dei Cantoni e delle strutture a cui il materiale è consegnato;
-- f. prevedere l’attribuzione, la fornitura e la distribuzione di materiale medico importante;
-- g. prevedere la commercializzazione diretta di materiale medico importante;
-- h. e i. ...
-
-<sup>3</sup> Il Consiglio federale adotta i provvedimenti di cui al capoverso 2 lettere e ed f unicamente nella misura in cui i Cantoni e i privati non siano in grado di garantire l’approvvigionamento.[^10]
+<sup>3</sup> ...[^9]
 
 <sup>4</sup> ...
 
-<sup>4bis</sup> Al fine di rafforzare i servizi del settore sanitario nella crisi da COVID‑19, i Cantoni finanziano le riserve di capacità necessarie per far fronte ai picchi di attività. Definiscono le capacità necessarie previa consultazione della Confederazione.[^11]
+<sup>4bis</sup> ...[^10]
 
-<sup>4ter</sup> Il Consiglio federale può obbligare i Cantoni a notificare le loro capacità nell’assistenza sanitaria, segnatamente il numero complessivo e l’occupazione dei posti letto ospedalieri destinati al trattamento dei malati di COVID‑19.[^12]
+<sup>4ter</sup> ...[^11]
 
 <sup>5 e <sup>6</sup></sup> ...
 
-<sup>6bis</sup> ...[^13]
+<sup>6bis</sup> ...[^12]
 
-<sup>7</sup>
+<sup>7</sup> ...
 
-La Confederazione adotta i provvedimenti seguenti di concerto con i Cantoni:
+###### Art. 3a[^13]
 
-- a. a c. ...
-- d.[^14] ...
-- e. ...
+###### Art. 3b[^14]
 
-###### Art. 3a[^15]
+###### Art. 4[^15]
 
-###### Art. 3b[^16]
-
-###### Art. 4[^17] Provvedimenti di protezione dei lavoratori
-
-<sup>1</sup> Il Consiglio federale può ordinare provvedimenti per la protezione dei lavoratori particolarmente a rischio. Può in particolare imporre i relativi obblighi ai datori di lavoro, segnatamente quello di permettere ai lavoratori particolarmente a rischio di adempiere da casa i loro obblighi lavorativi o di svolgere un lavoro alternativo equivalente.[^18]
+<sup>1</sup> ...[^16]
 
 <sup>2 a <sup>4</sup></sup> ...
 
-###### Art. 4a[^19]
+###### Art. 4a[^17]
 
-###### Art. 5[^20] Provvedimenti nel settore degli stranieri e dell’asilo
+###### Art. 5 e 6[^18]
 
-Il Consiglio federale può emanare disposizioni che deroghino alla legge federale del 16 dicembre 2005[^21] sugli stranieri e la loro integrazione (LStrI) e alla legge del 26 giugno 1998[^22] sull’asilo (LAsi) con riguardo a:
+###### Art. 6a[^19]
 
-- a. la limitazione dell’entrata in Svizzera degli stranieri e la loro ammissione per un soggiorno, ad eccezione del ricongiungimento familiare di cui agli articoli 42–45 LStrI e dell’entrata dei concubini e dei loro figli;
-- b.
-  il prolungamento dei termini legali per:
-  - 1. il ricongiungimento familiare (art. 47 LStrI),
-  - 2. la decadenza dei permessi di soggiorno di breve durata, di dimora e di domicilio (art. 61 LStrI),
-  - 3. il nuovo rilevamento dei dati biometrici dei documenti (art. 59*b* e 102*a* LStrI),
-  - 4. la partenza (art. 45 cpv. 2 LAsi e art. 64*d* LStrI),
-  - 5. il termine dell’asilo (art. 64 LAsi),
-  - 6. la fine dell’ammissione provvisoria (art. 84 cpv. 4 LAsi);
-- c. l’alloggio dei richiedenti l’asilo nei centri della Confederazione e l’esecuzione delle procedure d’asilo e d’allontanamento; in questo contesto il Consiglio federale tiene in debita considerazione la protezione della salute.
+###### Art. 7[^20]
 
-###### Art. 6[^23] Provvedimenti in caso di chiusura delle frontiere
+###### Art. 8[^21]
 
-In caso di chiusura delle frontiere, il Consiglio federale adotta i provvedimenti necessari ad assicurare al meglio la libertà di circolazione dei lavoratori frontalieri e degli abitanti che hanno legami particolari nella zona di confine.
-
-###### Art. 6a[^24] Certificato COVID-19
-
-<sup>1</sup> Il Consiglio federale stabilisce i requisiti del documento che certifica l’avvenuta vaccinazione contro la COVID-19, la guarigione da un’infezione da COVID-19 o il risultato del test COVID-19.
-
-<sup>2</sup> Il documento è rilasciato su richiesta.
-
-<sup>3</sup> Il documento deve essere personale, non falsificabile e verificabile nel rispetto delle norme sulla protezione dei dati; è concepito in modo tale da consentire unicamente una verifica decentralizzata o locale della sua autenticità e validità e da poter essere utilizzato, per quanto possibile, per entrare in altri Paesi e uscirne.[^25]
-
-<sup>4</sup> Il Consiglio federale può disciplinare l’assunzione dei costi del documento.
-
-<sup>5</sup> La Confederazione può mettere a disposizione dei Cantoni e di terzi un sistema per il rilascio del documento.
-
-###### Art. 7[^26]
-
-###### Art. 8[^27]
-
-###### Art. 8a[^28]
+###### Art. 8a[^22]
 
 ###### Art. 9 Provvedimenti in materia di insolvenza
 
-Se necessario per impedire fallimenti di massa e assicurare la stabilità dell’economia e della società svizzere, il Consiglio federale può emanare disposizioni che deroghino alla legge federale dell’11 aprile 1889[^29] sulla esecuzione e sul fallimento (LEF) e al Codice delle obbligazioni[^30] con riguardo a:
+Se necessario per impedire fallimenti di massa e assicurare la stabilità dell’economia e della società svizzere, il Consiglio federale può emanare disposizioni che deroghino alla legge federale dell’11 aprile 1889[^23] sulla esecuzione e sul fallimento (LEF) e al Codice delle obbligazioni[^24] con riguardo a:
 
-- [tab] a. e b.[^31]...
-- c.[^32] gli avvisi obbligatori in caso di perdita di capitale e indebitamento eccessivo.
+- [tab] a. e b.[^25]...
+- c.[^26] gli avvisi obbligatori in caso di perdita di capitale e indebitamento eccessivo.
 
-###### Art. 10[^33]
+###### Art. 10[^27]
 
-###### Art. 11[^34]
+###### Art. 11[^28]
 
-###### Art. 11a[^35]
+###### Art. 11a[^29]
 
-###### Art. 11b[^36]
+###### Art. 11b[^30]
 
-###### Art. 12[^37]
+###### Art. 12[^31]
 
-###### Art. 12a[^38] Provvedimenti per i casi di rigore concernenti le imprese: dati personali e informazioni
+###### Art. 12a[^32] Provvedimenti per i casi di rigore concernenti le imprese: dati personali e informazioni
 
-<sup>1</sup> I servizi competenti della Confederazione e dei Cantoni, il Controllo federale delle finanze (CDF) nonché gli organi cantonali di vigilanza finanziaria possono trattare e comunicarsi i dati personali, compresi quelli su procedimenti e sanzioni di natura amministrativa o penale, e le informazioni necessarie per la gestione, la sorveglianza e l’erogazione degli aiuti finanziari secondo l’articolo 12 nonché per la prevenzione, la lotta e il perseguimento degli abusi. In tale ambito, il CDF può utilizzare sistematicamente il numero AVS di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^39] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>1</sup> I servizi competenti della Confederazione e dei Cantoni, il Controllo federale delle finanze (CDF) nonché gli organi cantonali di vigilanza finanziaria possono trattare e comunicarsi i dati personali, compresi quelli su procedimenti e sanzioni di natura amministrativa o penale, e le informazioni necessarie per la gestione, la sorveglianza e l’erogazione degli aiuti finanziari secondo l’articolo 12 nonché per la prevenzione, la lotta e il perseguimento degli abusi. In tale ambito, il CDF può utilizzare sistematicamente il numero AVS di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^33] sull’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>2</sup>
 
-I servizi e le persone seguenti sono tenuti a fornire ai servizi competenti dei Cantoni, alla Segreteria di Stato dell’economia (SECO) e ai terzi incaricati dalla SECO, su richiesta, i dati personali e le informazioni di cui questi necessitano per la gestione, la sorveglianza e l’erogazione degli aiuti finanziari di cui all’articolo 12 nonché per la prevenzione, la lotta e il perseguimento degli abusi:[^40]
+I servizi e le persone seguenti sono tenuti a fornire ai servizi competenti dei Cantoni, alla Segreteria di Stato dell’economia (SECO) e ai terzi incaricati dalla SECO, su richiesta, i dati personali e le informazioni di cui questi necessitano per la gestione, la sorveglianza e l’erogazione degli aiuti finanziari di cui all’articolo 12 nonché per la prevenzione, la lotta e il perseguimento degli abusi:[^34]
 
 - a. i servizi competenti della Confederazione e dei Cantoni;
 - b. le imprese che chiedono o ricevono un aiuto finanziario, i loro uffici di revisione come pure le persone e le imprese di cui si avvalgono per le attività contabili e fiduciarie.
@@ -161,63 +115,63 @@ I servizi e le persone seguenti sono tenuti a fornire ai servizi competenti dei 
 
 <sup>4</sup> Il segreto bancario, fiscale, statistico, delle revisioni o d’ufficio non può essere invocato per impedire il trattamento e la comunicazione dei dati personali e delle informazioni secondo il presente articolo.
 
-###### Art. 12b[^41] Provvedimenti nel settore dello sport: contributi a fondo perso per club degli sport di squadra di livello professionistico e semiprofessionistico
+###### Art. 12b[^35] Provvedimenti nel settore dello sport: contributi a fondo perso per club degli sport di squadra di livello professionistico e semiprofessionistico
 
 <sup>1 a <sup>4</sup></sup> ...
 
-<sup>5</sup> ...[^42]
+<sup>5</sup> ...[^36]
 
 <sup>6 e <sup>7</sup></sup> ...
 
-<sup>8</sup> Se le condizioni di cui al capoverso 6 lettera a o d oppure l’obbligo di cui al capoverso 7 primo periodo non sono osservati, la restituzione dei contributi è retta dalla legge del 5 ottobre 1990[^43] sui sussidi. Se le condizioni di cui al capoverso 6 lettera b o c non sono osservate, il club è tenuto a restituire quanto eccede il 50 per cento delle entrate non realizzate dalla biglietteria secondo il capoverso 4.[^44]
+<sup>8</sup> Se le condizioni di cui al capoverso 6 lettera a o d oppure l’obbligo di cui al capoverso 7 primo periodo non sono osservati, la restituzione dei contributi è retta dalla legge del 5 ottobre 1990[^37] sui sussidi. Se le condizioni di cui al capoverso 6 lettera b o c non sono osservate, il club è tenuto a restituire quanto eccede il 50 per cento delle entrate non realizzate dalla biglietteria secondo il capoverso 4.[^38]
 
-<sup>9</sup> ...[^45]
+<sup>9</sup> ...[^39]
 
-###### Art. 13[^46]
+###### Art. 13[^40]
 
-###### Art. 14[^47]
+###### Art. 14[^41]
 
-###### Art. 15[^48]
+###### Art. 15[^42]
 
-###### Art. 16[^49]
+###### Art. 16[^43]
 
 ###### Art. 17 Provvedimenti nel settore dell’assicurazione contro la disoccupazione
 
 <sup>1</sup>
 
-Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 giugno 1982[^50] sull’assicurazione contro la disoccupazione (LADI) con riguardo a:
+Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 giugno 1982[^44] sull’assicurazione contro la disoccupazione (LADI) con riguardo a:
 
-- a.[^51] ...
-- b.[^52] ...
-- c.[^53] ...
-- d.[^54] ...
-- e.[^55] ...
-- f. e g.[^56] ...
-- h.[^57] ...
+- a.[^45] ...
+- b.[^46] ...
+- c.[^47] ...
+- d.[^48] ...
+- e.[^49] ...
+- f. e g.[^50] ...
+- h.[^51] ...
 
-<sup>2 e <sup>3</sup></sup> ...[^58]
+<sup>2 e <sup>3</sup></sup> ...[^52]
 
-###### Art. 17a[^59]
+###### Art. 17a[^53]
 
-###### Art. 17b[^60]
+###### Art. 17b[^54]
 
-###### Art. 17c[^61]
+###### Art. 17c[^55]
 
-###### Art. 17d[^62]
+###### Art. 17d[^56]
 
-###### Art. 18[^63]
+###### Art. 18[^57]
 
-###### Art. 19[^64] Esecuzione
+###### Art. 19[^58] Esecuzione
 
 <sup>1</sup> Il Consiglio federale disciplina l’esecuzione dei provvedimenti previsti dalla presente legge.
 
-<sup>2</sup> Il Consiglio federale disciplina il conteggio, la gestione e l’esecuzione delle pretese dei Cantoni alla partecipazione della Confederazione a provvedimenti per i casi di rigore per gli anni 2020, 2021 e 2022 conformemente all’articolo 12.[^65]
+<sup>2</sup> Il Consiglio federale disciplina il conteggio, la gestione e l’esecuzione delle pretese dei Cantoni alla partecipazione della Confederazione a provvedimenti per i casi di rigore per gli anni 2020, 2021 e 2022 conformemente all’articolo 12.[^59]
 
-###### Art. 19a[^66]
+###### Art. 19a[^60]
 
 ###### Art. 20 Modifica di un altro atto normativo
 
-...[^67]
+...[^61]
 
 ###### Art. 21 Referendum, entrata in vigore e durata di validità
 
@@ -231,17 +185,17 @@ Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 
 
 <sup>5</sup> L’articolo 15 ha effetto sino al 30 giugno 2021.
 
-<sup>6</sup> La durata di validità dell’articolo 1 di cui al capoverso 4 è prorogata sino al 31 dicembre 2031.[^68]
+<sup>6</sup> La durata di validità dell’articolo 1 di cui al capoverso 4 è prorogata sino al 31 dicembre 2031.[^62]
 
-<sup>7</sup> La durata di validità degli articoli 17 lettere a e c di cui al capoverso 4 è prorogata sino al 31 dicembre 2023.[^69]
+<sup>7</sup> La durata di validità degli articoli 17 lettere a e c di cui al capoverso 4 è prorogata sino al 31 dicembre 2023.[^63]
 
-<sup>8</sup> La durata di validità dell’articolo 9 lettera c è prorogata sino al 31 dicembre 2031.[^70]
+<sup>8</sup> La durata di validità dell’articolo 9 lettera c è prorogata sino al 31 dicembre 2031.[^64]
 
-<sup>9</sup> In deroga al capoverso 2, l’articolo 17 lettera e entra retroattivamente in vigore il 1° settembre 2020 con effetto sino al 31 dicembre 2021.[^71]
+<sup>9</sup> In deroga al capoverso 2, l’articolo 17 lettera e entra retroattivamente in vigore il 1° settembre 2020 con effetto sino al 31 dicembre 2021.[^65]
 
-<sup>10</sup> La durata di validità dell’articolo 15 di cui al capoverso 5 è prorogata sino al 31 dicembre 2021.[^72]
+<sup>10</sup> La durata di validità dell’articolo 15 di cui al capoverso 5 è prorogata sino al 31 dicembre 2021.[^66]
 
-<sup>11</sup> La durata di validità dell’articolo 15 di cui al capoverso 10 è prorogata sino al 31 dicembre 2022.[^73]
+<sup>11</sup> La durata di validità dell’articolo 15 di cui al capoverso 10 è prorogata sino al 31 dicembre 2022.[^67]
 
 [^1]: RS 101
 [^2]: FF 2020 5797
@@ -251,68 +205,62 @@ Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 
 [^6]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515).
 [^7]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
 [^8]: Salvo il cpv. 7 lett. d, in vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515). Cpv. 1 e 2 lett. a–g prorogati sino al 30 lug. 2024 giusta il n. II della LF del 16 dic. 2022 (RU 2022 817; FF 2022 1549).
-[^9]: Nuovo testo giusta il n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 (RU 2021 153; FF 2021 285). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
-[^10]: Nuovo testo giusta il n. I della LF del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^11]: Introdotto dal n. I della LF del 17 dic. 2021 (RU 2021 878; FF 2021 2515). Nuovo testo giusta il n. I della LF del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^12]: Introdotto dal n. I della LF del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^13]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
-[^14]: In vigore sino al 31 dic. 2021 (RU 2021 153; FF 2021 285).
-[^15]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285; 2021 2515).
-[^16]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515).
-[^17]: In vigore sino al 31 dic. 2022, fatto eccezione il cpv. 1 (RU 2021 878 II cpv. 2; FF 2021 2515).
-[^18]: Nuovo testo giusta il n. I della LF del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^19]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515)
-[^20]: In vigore sino al 31 dic. 2022, prorogato sino al 30 giu. 2024 (RU 2021 878 II cpv. 2; 2022 817 II; FF 2021 2515; 2022 1549).
-[^21]: RS 142.20
-[^22]: RS 142.31
-[^23]: In vigore sino al 31 dic. 2022, prorogato sino al 30 giu. 2024 (RU 2021 878 II cpv. 2; 2022 817 II; FF 2021 2515; 2022 1549).
-[^24]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022, prorogato sino al 30 giu. 2024 dal n. II della LF del 16 dic. 2022 (RU 2021 153; 2022 817; FF 2021 285; 2022 1549). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
-[^25]: La correzione della Commissione di redazione dell’AF del 15 ott. 2021, pubblicata il 19 ott. 2021, concerne soltanto il testo tedesco (RU 2021 619).
-[^26]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2), lett. b sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
-[^27]: Effetto sino all’entrata in vigore delle disposizioni sullo svolgimento dell’assemblea generale di cui alla modifica del 19 giu. 2020 del Codice delle obbligazioni (Diritto della società anonima), ma al massimo sino al 31 dic. 2023 (RU 2021 354; FF 2021 1093). Gli art. 699ss del CO entrano in vigore il 1° gen. 2023 (RU 2022 109).
-[^28]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
-[^29]: RS 281.1
-[^30]: RS 220
-[^31]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
-[^32]: In vigore sino al 31 dic. 2031 (art. 21 cpv. 8).
-[^33]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
-[^34]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
-[^35]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 30 apr. 2022, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
-[^36]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
-[^37]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
-[^38]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2031 (RU 2020 5821; FF 2020 7713).
-[^39]: RS 831.10
-[^40]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2031 (RU 2021 878; FF 2021 2515).
-[^41]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021, cpv. 1-4, 6 e 7 prorogati sino al 30 giu. 2022 (RU 2020 5821; 2021 878 II cpv. 1; FF 2020 7713; 2021 2515).
-[^42]: Abrogato dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), con effetto dal 1° gen. 2021 (RU 2021 153; FF 2021 285).
-[^43]: RS 616.1
-[^44]: Nuovo testo giusta il I della LF del 18 giu. 2021 (Indennità per perdita di guadagno, sport e limitazioni della capienza (RU 2021 354; FF 2021 1093). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2027 (RU 2021 878; FF 2021 2515).
-[^45]: Introdotto n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° gen. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
-[^46]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021, prorogato sino al 30 giu. 2022 (RU 2020 5821; 2021 878 II cpv. 1; FF 2020 7713; 2021 2515).
-[^47]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
-[^48]: In vigore sino al 31 dic. 2022 (art. 21 cpv. 11).
-[^49]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
-[^50]: RS 837.0
-[^51]: In vigore sino al 31 dic. 2023 (art. 21 cpv. 7).
-[^52]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2023 (RU 2020 5821; FF 2020 7713).
-[^53]: In vigore sino al 31 dic. 2023 (art. 21 cpv. 7).
-[^54]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
-[^55]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
-[^56]: Introdotte dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2020 5821; 2021 878 II cpv. 2; FF 2020 7713; 2021 2515).
-[^57]: Introdotta dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022 (RU 2021 153; FF 2021 285).
-[^58]: Introdotti dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2023 (RU 2021 153; FF 2021 285).
-[^59]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 31 dic. 2022 (RU 2020 5821; 2021 153, 354, 878 II cpv. 2; FF 2020 7713; 2021 285, 1093, 2515). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
-[^60]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi) (RU 2021 153; FF 2021 285). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
-[^61]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022 (RU 2021 153; FF 2021 285).
-[^62]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515).
-[^63]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
-[^64]: In vigore sino al 31 dic. 2031 (RU 2021 878 II cpv. 3; FF 2021 2515).
-[^65]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2031 (RU 2021 878; FF 2021 2515).
-[^66]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
-[^67]: La mod. può essere consultata alla RU 2020 3835.
-[^68]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
-[^69]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
-[^70]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
-[^71]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; FF 2020 7713).
-[^72]: Introdotto dal n. I della LF del 18 giu. 2021 (Indennità per perdita di guadagno, sport e limitazioni della capienza), in vigore dal 19 giu. 2021 (RU 2021 354; FF 2021 1093).
-[^73]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 878; FF 2021 2515).
+[^9]: Nuovo testo giusta il n. I della LF del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^10]: Introdotto dal n. I della LF del 17 dic. 2021 (RU 2021 878; FF 2021 2515). Nuovo testo giusta il n. I della LF del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^11]: Introdotto dal n. I della LF del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^12]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
+[^13]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285; 2021 2515).
+[^14]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515).
+[^15]: In vigore sino al 31 dic. 2022, fatto eccezione il cpv. 1 (RU 2021 878 II cpv. 2; FF 2021 2515).
+[^16]: Nuovo testo giusta il n. I della LF del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^17]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515)
+[^18]: In vigore sino al 31 dic. 2022, prorogati sino al 30 giu. 2024 (RU 2021 878 II cpv. 2; 2022 817 II; FF 2021 2515; 2022 1549).
+[^19]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022, prorogato sino al 30 giu. 2024 dal n. II della LF del 16 dic. 2022 (RU 2021 153; 2022 817; FF 2021 285; 2022 1549). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
+[^20]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2), lett. b sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
+[^21]: Effetto sino all’entrata in vigore delle disposizioni sullo svolgimento dell’assemblea generale di cui alla modifica del 19 giu. 2020 del Codice delle obbligazioni (Diritto della società anonima), ma al massimo sino al 31 dic. 2023 (RU 2021 354; FF 2021 1093). Gli art. 699ss del CO entrano in vigore il 1° gen. 2023 (RU 2022 109).
+[^22]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^23]: RS 281.1
+[^24]: RS 220
+[^25]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
+[^26]: In vigore sino al 31 dic. 2031 (art. 21 cpv. 8).
+[^27]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
+[^28]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
+[^29]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 30 apr. 2022, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
+[^30]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
+[^31]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
+[^32]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2031 (RU 2020 5821; FF 2020 7713).
+[^33]: RS 831.10
+[^34]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2031 (RU 2021 878; FF 2021 2515).
+[^35]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021, cpv. 1-4, 6 e 7 prorogati sino al 30 giu. 2022 (RU 2020 5821; 2021 878 II cpv. 1; FF 2020 7713; 2021 2515).
+[^36]: Abrogato dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), con effetto dal 1° gen. 2021 (RU 2021 153; FF 2021 285).
+[^37]: RS 616.1
+[^38]: Nuovo testo giusta il I della LF del 18 giu. 2021 (Indennità per perdita di guadagno, sport e limitazioni della capienza (RU 2021 354; FF 2021 1093). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2027 (RU 2021 878; FF 2021 2515).
+[^39]: Introdotto n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° gen. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^40]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021, prorogato sino al 30 giu. 2022 (RU 2020 5821; 2021 878 II cpv. 1; FF 2020 7713; 2021 2515).
+[^41]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
+[^42]: In vigore sino al 31 dic. 2022 (art. 21 cpv. 11).
+[^43]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
+[^44]: RS 837.0
+[^45]: In vigore sino al 31 dic. 2023 (art. 21 cpv. 7).
+[^46]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2023 (RU 2020 5821; FF 2020 7713).
+[^47]: In vigore sino al 31 dic. 2023 (art. 21 cpv. 7).
+[^48]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
+[^49]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
+[^50]: Introdotte dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2020 5821; 2021 878 II cpv. 2; FF 2020 7713; 2021 2515).
+[^51]: Introdotta dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022 (RU 2021 153; FF 2021 285).
+[^52]: Introdotti dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2023 (RU 2021 153; FF 2021 285).
+[^53]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 31 dic. 2022 (RU 2020 5821; 2021 153, 354, 878 II cpv. 2; FF 2020 7713; 2021 285, 1093, 2515). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
+[^54]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi) (RU 2021 153; FF 2021 285). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
+[^55]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022 (RU 2021 153; FF 2021 285).
+[^56]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515).
+[^57]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
+[^58]: In vigore sino al 31 dic. 2031 (RU 2021 878 II cpv. 3; FF 2021 2515).
+[^59]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2031 (RU 2021 878; FF 2021 2515).
+[^60]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
+[^61]: La mod. può essere consultata alla RU 2020 3835.
+[^62]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
+[^63]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
+[^64]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
+[^65]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; FF 2020 7713).
+[^66]: Introdotto dal n. I della LF del 18 giu. 2021 (Indennità per perdita di guadagno, sport e limitazioni della capienza), in vigore dal 19 giu. 2021 (RU 2021 354; FF 2021 1093).
+[^67]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 878; FF 2021 2515).
