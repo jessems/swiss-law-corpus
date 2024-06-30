@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.111"
 title: "Verordnung zum Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2019-06-30"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.111/versions/2743/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.111/versions/3518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1127"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Waldgesetz des Kantons Aargau
 
 (AWaV)
 
-Vom 16.12.1998 (Stand 30.06.2019)
+Vom 16.12.1998 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 16 der Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV) vom 2. September 2009[^1], § 17 Abs. 1 lit. a des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom 24. Mai 2011[^2], § 1 Abs. 2 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011[^3], die §§ 3 Abs. 3, 9, 11 Abs. 4, 12 Abs. 2, 13 Abs. 2, 15 Abs. 2, 18 Abs. 2, 20 und 29 des Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997[^4], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^5] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^6], \*
+gestützt auf Art. 16 der Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV) vom 2. September 2009[^1], § 17 Abs. 1 lit. a des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom 24. Mai 2011[^2], § 1 Abs. 2 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011[^3], die §§ 3 Abs. 3, 9, 11 Abs. 4, 12 Abs. 2, 13 Abs. 2, 15 Abs. 2, 18 Abs. 2, 20 und 29 des Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997[^4] sowie § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^5], \*
 
 beschliesst:
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Die Aussenseite der äussersten Baumstämme und -strünke, die ein Mindestalter von 15 Jahren aufweisen, bestimmt den Verlauf der Stockgrenze. An die Stockgrenze schliesst ein Waldsaum von in der Regel 2 m Breite an, dessen Aussenrand die Waldgrenze bildet. Bei Sträuchern liegt die Waldgrenze in der Regel 1 m ausserhalb der äussersten Stockausschläge.
 
-<sup>2</sup> Innerhalb des Waldsaums[^7] gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung ist ausgeschlossen.
+<sup>2</sup> Innerhalb des Waldsaums[^6] gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung ist ausgeschlossen.
 
 <sup>3</sup> Besteht innerhalb des Waldsaums eine eindeutige, dauernde Abgrenzung, wie eine Mauer, eine Strasse oder eine Parzellengrenze, gilt diese als Waldgrenze. \*
 
@@ -162,7 +162,7 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt ist zuständig für Bewilligungen zur Veräusserung von Wald im Eigentum von Gemeinden und Korporationen und zur Teilung von Wald. \*
 
-<sup>2</sup> Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht[^8], so erfolgen beide Entscheide gleichzeitig und koordiniert.
+<sup>2</sup> Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht[^7], so erfolgen beide Entscheide gleichzeitig und koordiniert.
 
 # 4. Forstliche Planung; Waldbewirtschaftung
 
@@ -261,19 +261,9 @@ beschliesst:
 
 # 5<sup>bis</sup>. Gebühren und andere Abgaben \*
 
-###### § 31a \* Gebühr für Rodungsgesuche
+###### § 31a \* …
 
-<sup>1</sup> Für die Behandlung von Rodungsgesuchen und die Ausübung der damit verbundenen Aufsichts- und Kontrollfunktionen wird eine Gebühr zwischen Fr. 150.– und Fr. 5'000.– erhoben. Die Gebühr wird nach Aufwand bemessen und beträgt in der Regel Fr. 1.– pro m² anbegehrter Rodungsfläche.
-
-<sup>2</sup> Für ausserordentlichen Mehraufwand, insbesondere infolge Durchführung eines Augenscheins, einer Verhandlung oder weitergehender Abklärungen, kann die Gebühr um bis zu Fr. 300.–, aber höchstens auf Fr. 5'000.– erhöht werden.
-
-<sup>3</sup> Wird das Rodungsgesuch zurückgezogen oder gegenstandslos oder erfordert das Verfahren aus einem andern Grund nur geringen Aufwand, kann die Gebühr herabgesetzt oder erlassen werden.
-
-###### § 31b \* Gebühr für andere waldrechtliche Beurteilungen
-
-<sup>1</sup> Die Gebühr für die waldrechtliche Behandlung von Baugesuchen erhebt die Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt gestützt auf die Verordnung über die von der Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt zu erhebenden Gebühren (GebV AfB) vom 17. August 1994[^9].
-
-<sup>2</sup> § 31a bleibt davon unberührt, wenn im Rahmen eines Baugesuchsverfahrens ein Rodungsgesuch gestellt wird.
+###### § 31b \* …
 
 ###### § 31c \* Ausgleich für erhebliche Vorteile
 
@@ -305,28 +295,21 @@ beschliesst:
 
 ###### § 35 d) Beschwerdeberechtigte Organisationen
 
-<sup>1</sup> Die Einsprache- und Beschwerdeberechtigung von gesamtkantonalen und regionalen Organisationen richtet sich nach § 4 Abs. 3 des Baugesetzes[^10].
+<sup>1</sup> Die Einsprache- und Beschwerdeberechtigung von gesamtkantonalen und regionalen Organisationen richtet sich nach § 4 Abs. 3 des Baugesetzes[^8].
 
 ###### § 36 Publikation, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren.
 
-<sup>2</sup> Sie tritt zusammen mit dem Waldgesetz des Kantons Aargau (AWaG) vom 1. Juli 1997[^11] und dem Dekret zum Waldgesetz des Kantons Aargau (Walddekret, AWaD) vom 3. November 1998[^12] am 1. März 1999 in Kraft.
+<sup>2</sup> Sie tritt zusammen mit dem Waldgesetz des Kantons Aargau (AWaG) vom 1. Juli 1997[^9] und dem Dekret zum Waldgesetz des Kantons Aargau (Walddekret, AWaD) vom 3. November 1998[^10] am 1. März 1999 in Kraft.
 
 <sup>3</sup> Für bewilligungspflichtige Veranstaltungen gemäss § 20, welche bis 31. Dezember 1999 durchgeführt werden sollen, gilt ein vereinfachtes Verfahren ohne Auflage und Publikation.
 
-###### § 37 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Durch diese Verordnung werden aufgehoben:
-
-- a) die Verordnung über den Begriff des Waldes sowie die Verfahren betreffend Waldfeststellung und Rodungsbewilligung (Forstverordnung, FoV) vom 16. Februar 1994[^13];
-- b) die Verordnung über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 24. März 1986[^14];
-- c) die Dienstinstruktion für die Gemeinde-, Korporations- und Gerechtigkeitsförster vom 15. Juli 1950[^15];
-- d) die Verordnung über die Ausbildung von Waldarbeitern vom 18. März 1960[^16].
+###### § 37 \* …
 
 ###### § 38 \* Übergangsrecht zur Änderung vom 22. August 2018
 
-<sup>1</sup> Bis zur Veröffentlichung des Waldgrenzenplans im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG sind die Grenzen im Geobasisdatensatz 77-AG mit der Bezeichnung Waldgrenzenplan gemäss Anhang 1 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011[^17] eigentümerverbindlich. Bei Bedarf erstellt die Abteilung Wald des Departements Bau, Verkehr und Umwelt beglaubigte Auszüge des Waldgrenzenplans.
+<sup>1</sup> Bis zur Veröffentlichung des Waldgrenzenplans im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG sind die Grenzen im Geobasisdatensatz 77-AG mit der Bezeichnung Waldgrenzenplan gemäss Anhang 1 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011[^11] eigentümerverbindlich. Bei Bedarf erstellt die Abteilung Wald des Departements Bau, Verkehr und Umwelt beglaubigte Auszüge des Waldgrenzenplans.
 
 Aarau, 16. Dezember 1998
 
@@ -421,6 +404,10 @@ Pfirter
 | 29.05.2019 | 30.06.2019 | § 31a | eingefügt | 2019/3-17 |
 | 29.05.2019 | 30.06.2019 | § 31b | eingefügt | 2019/3-17 |
 | 29.05.2019 | 30.06.2019 | § 31c | eingefügt | 2019/3-17 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 31a | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 31b | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 37 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -429,6 +416,7 @@ Pfirter
 | Erlass | 16.12.1998 | 01.03.1999 | Erstfassung | 1999 S. 1 |
 | Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 473 |
 | Ingress | 22.08.2018 | 01.01.2019 | geändert | 2018/6-05 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | Titel 1. | 22.08.2018 | 01.01.2019 | geändert | 2018/6-05 |
 | § 1 | 22.08.2018 | 01.01.2019 | Titel geändert | 2018/6-05 |
 | § 1 Abs. 3 | 22.08.2018 | 01.01.2019 | geändert | 2018/6-05 |
@@ -481,7 +469,9 @@ Pfirter
 | § 30 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
 | Titel 5<sup>bis</sup>. | 29.05.2019 | 30.06.2019 | eingefügt | 2019/3-17 |
 | § 31a | 29.05.2019 | 30.06.2019 | eingefügt | 2019/3-17 |
+| § 31a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 31b | 29.05.2019 | 30.06.2019 | eingefügt | 2019/3-17 |
+| § 31b | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 31c | 29.05.2019 | 30.06.2019 | eingefügt | 2019/3-17 |
 | Titel 6. | 22.08.2018 | 01.01.2019 | geändert | 2018/6-05 |
 | § 32 | 22.08.2018 | 01.01.2019 | Titel geändert | 2018/6-05 |
@@ -500,6 +490,7 @@ Pfirter
 | § 32 Abs. 6 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 33 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 473 |
 | § 34 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 774 |
+| § 37 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 38 | 22.08.2018 | 01.01.2019 | eingefügt | 2018/6-05 |
 
 [^1]: SR 510.622.4
@@ -507,15 +498,9 @@ Pfirter
 [^3]: SAR 150.600
 [^4]: SAR 931.100
 [^5]: SAR 271.200
-[^6]: SAR 661.110
-[^7]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-[^8]: SR 211.412.11
-[^9]: SAR 713.125
-[^10]: SAR 713.100
-[^11]: AGS 1999 S. 1 (SAR 931.100)
-[^12]: AGS 1999 S. 16 (SAR 931.110)
-[^13]: AGS Bd. 14 S. 557; 1996 S. 2
-[^14]: AGS Bd. 12 S. 33
-[^15]: AGS 1996 S. 308
-[^16]: AGS Bd. 5 S. 5
-[^17]: SAR 740.111
+[^6]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^7]: SR 211.412.11
+[^8]: SAR 713.100
+[^9]: AGS 1999 S. 1 (SAR 931.100)
+[^10]: AGS 1999 S. 16 (SAR 931.110)
+[^11]: SAR 740.111
