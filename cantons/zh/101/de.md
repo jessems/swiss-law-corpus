@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2023-04-01"
-source: "https://zh.odat.ch/cc/101-120.html"
+version: "2024-07-01"
+source: "https://zh.odat.ch/cc/101-129.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -339,11 +339,15 @@ Gelangen zwei Vorlagen zur Abstimmung, die sich gegenseitig ausschliessen, so k�
 
 ## A. Allgemeine Bestimmungen
 
-###### Art. 40 Wählbarkeit
+###### Art. 40[^6] Wählbarkeit
 
-<sup>1</sup> In den Kantonsrat, den Regierungsrat, die obersten kantonalen Gerichte und den Ständerat kann gewählt werden, wer in kantonalen Angelegenheiten stimmberechtigt ist. Wer in die übrigen Behörden gewählt werden kann, bestimmt das Gesetz.
+<sup>1</sup> In den Kantonsrat, den Regierungsrat, die obersten kantonalen Gerichte und den Ständerat kann gewählt werden, wer in kantonalen Angelegenheiten stimmberechtigt ist.
 
-<sup>2</sup> Kanton und Gemeinden streben eine angemessene Vertretung beider Geschlechter in Behörden und Kommissionen an.
+<sup>2</sup> Für die Wahl in die obersten kantonalen Gerichte kann das Gesetz weitere Wählbarkeitsvoraussetzungen, Ausnahmen von der Wohnsitzpflicht und Bestimmungen zur Amtsdauer festlegen.
+
+<sup>3</sup> Wer in die übrigen Behörden gewählt werden kann, bestimmt das Gesetz.
+
+<sup>4</sup> Kanton und Gemeinden streben eine angemessene Vertretung beider Geschlechter in Behörden und Kommissionen an.
 
 ###### Art. 41 Amtsdauer
 
@@ -599,7 +603,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>3</sup> Unter der Leitung der obersten kantonalen Gerichte verwalten die Gerichte sich selbst. Das Gesetz sieht hierzu gemeinsame Organe der obersten kantonalen Gerichte vor.
 
-###### Art. 74[^6] Grundsätze der Gerichtsorganisation
+###### Art. 74[^7] Grundsätze der Gerichtsorganisation
 
 <sup>1</sup> Die Gerichtsorganisation und das Verfahren gewährleisten eine verlässliche und rasche Rechtsprechung.
 
@@ -611,7 +615,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>2</sup> Die Mitglieder der übrigen Gerichte werden vom Volk, die Ersatzmitglieder von der übergeordneten Gerichtsinstanz gewählt.
 
-###### Art. 76[^6] Zivil- und Strafrechtspflege
+###### Art. 76[^7] Zivil- und Strafrechtspflege
 
 <sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz zulässt.
 
@@ -842,7 +846,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>3</sup> Kanton und Gemeinden können die Anwendung nachhaltiger Technologien fördern.
 
-###### Art. 102a[^7] Klima
+###### Art. 102a[^8] Klima
 
 <sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung des Klimawandels und dessen Auswirkungen ein. Sie berücksichtigen dabei die Ziele des Bundes und der für die Schweiz verbindlichen internationalen Abkommen. Insbesondere richten sie ihre Massnahmen darauf aus, die Treibhausgasemissionen bis zur Treibhausgasneutralität zu vermindern.
 
@@ -862,7 +866,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
-<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^8]
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^9]
 
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 
@@ -882,7 +886,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>3</sup> Er sorgt für eine sichere und wirtschaftliche Elektrizitätsversorgung.
 
-###### Art. 106a[^9] Stoffkreisläufe
+###### Art. 106a[^10] Stoffkreisläufe
 
 <sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen für einen schonenden Umgang mit Rohstoffen, Materialien und Gütern sowie für die Schliessung von Stoffkreisläufen.
 
@@ -1172,7 +1176,7 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 <sup>2</sup> Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 
-<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^10].
+<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^11].
 
 # Übergangsbestimmung zur Änderung vom 23. April 2012
 
@@ -1185,8 +1189,9 @@ Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage b
 [^3]: SR 101.
 [^4]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).
 [^5]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
-[^6]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
-[^7]: Eingefügt durch Änderung vom 25. Oktober 2021 (OS 77, 457; ABl 2021-04-30). In Kraft seit 1. November 2022.
-[^8]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
-[^9]: Eingefügt durch Änderung vom 31. Januar 2022 (OS 78, 123; ABl 2020-12-24). In Kraft seit 1. April 2023.
-[^10]: LS 131.1.
+[^6]: Fassung gemäss Änderung vom 25. September 2023 (OS 79, 191). In Kraft seit 1. Juli 2024. Vom Bund gewährleistet durch Bundesbeschluss vom 4. April 2025 (BBl 2025, 996).
+[^7]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
+[^8]: Eingefügt durch Änderung vom 25. Oktober 2021 (OS 77, 457; ABl 2021-04-30). In Kraft seit 1. November 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 6. März 2023 (BBl 2023, 724).
+[^9]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
+[^10]: Eingefügt durch Änderung vom 31. Januar 2022 (OS 78, 123; ABl 2020-12-24). In Kraft seit 1. April 2023. Vom Bund gewährleistet durch Bundesbeschluss vom 20. September 2023 (BBl 2023, 2331).
+[^11]: LS 131.1.
