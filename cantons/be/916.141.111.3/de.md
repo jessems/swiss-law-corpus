@@ -3,168 +3,140 @@ jurisdiction: "BE"
 number: "916.141.111.3"
 title: "Reglement über die kontrollierten Ursprungsbezeichnungen"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/230614/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/253393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23611"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-Reglement
-über die kontrollierten Ursprungsbezeichnungen (KUBR)
-vom 31.03.2010 (Stand 01.05.2019)
+Reglement über die kontrollierten Ursprungsbezeichnungen (KUBR)
 
-* Änderungstabellen am Schluss des Erlasses
-10-29
+vom 31.03.2010 (Stand 01.07.2024)
 
-916.141.111.3
+Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes[^1] in der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
 
-916.141.111.3
-
-2
-
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes 1) in
-der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
 Der Erlass kann bei folgenden Stellen bezogen werden:
+
 Rebgesellschaft Bielersee
+
 Haus des Bielersee Weines
+
 Moos 3
+
 2513 Twann
+
 Rebgesellschaft Thunersee-Bern
+
 c/o Weinmanufaktur Bern
+
 Dählhölzliweg 1
+
 3005 Bern
+
 Kantonales Amt für Landwirtschaft und Natur
+
 Inforama Oeschberg
+
 Fachstelle für Rebbau
+
 3425 Koppigen
+
 Homepage:
-https://www.inforama.ch/beratung/pflanzenbau-tierhaltung/rebbau/kontrollierteursprungsbezeichnung-kub-aoc *
 
-A1 Anhang 1 *
-Art. A1-1 * Änderung vom 27. März 2019
-1
-Die Änderung vom 27. März 2019 wird in Anwendung von Artikel 5 des Publikationsgesetzes2) in der Bernischen Amtlichen Gesetzessammlung nur in der
-Form eines Verweises veröffentlicht.
+https://www.inforama.ch/beratung/pflanzenbau-tierhaltung/rebbau/kontrollierte-ursprungsbezeichnung-kub-aoc \*
+
+# A1 Anhang 1 \*
+
+###### Art. A1-1 \* Änderung vom 27. März 2019
+
+<sup>1</sup> Die Änderung vom 27. März 2019 wird in Anwendung von Artikel 5 des Publikationsgesetzes[^2] in der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+
 Die Änderung kann bei folgenden Stellen bezogen werden:
-1)
-2)
 
-BSG 103.1
-BSG 103.1
-
-3
 Rebgesellschaft Bielersee
+
 Haus des Bielersee Weines
+
 Moos 3
+
 2513 Twann
+
 Rebgesellschaft Thunersee-Bern
+
 c/o Weinmanufaktur Bern
+
 Dählhölzliweg 1
+
 3005 Bern
+
 Kantonales Amt für Landwirtschaft und Natur
+
 Inforama Oeschberg
+
 Fachstelle für Rebbau
+
 3425 Koppigen
 
-916.141.111.3
+# A2 Anhang 2 \*
 
-916.141.111.3
+###### Art. A2-1 \* Änderung vom 23. April 2024
 
-4
+<sup>1</sup> Die Änderung vom 23. April 2024 wird in Anwendung von Artikel 5 des Publikationsgesetzes[^3] in der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+
+Die Änderung kann bei folgenden Stellen bezogen werden:
+
+Rebgesellschaft Bielersee
+
+Haus des Bielersee Weines
+
+Moos 3
+
+2513 Twann
+
+Rebgesellschaft Thunersee-Bern
+
+c/o Weinmanufaktur Bern
+
+Dählhölzliweg 1
+
+3005 Bern
+
+Kantonales Amt für Landwirtschaft und Natur
+
+Inforama Oeschberg
+
+Fachstelle für Rebbau
+
+3425 Koppigen
 
 Änderungstabelle - nach Beschluss
-Beschluss
-31.03.2010
-28.03.2012
-18.10.2013
-31.03.2015
-27.03.2019
-27.03.2019
-27.03.2019
 
-Inkrafttreten
-24.05.2010
-01.05.2012
-01.05.2014
-01.06.2015
-01.05.2019
-01.05.2019
-01.05.2019
-
-Element
-Erlass
-Ingress
-Ingress
-Ingress
-Ingress
-Titel A1
-Art. A1-1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-10-29
-12-28
-14-25
-15-30
-19-019
-19-019
-19-019
-
-5
-
-916.141.111.3
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 31.03.2010 | 24.05.2010 | Erlass | Erstfassung | 10-29 |
+| 28.03.2012 | 01.05.2012 | Ingress | geändert | 12-28 |
+| 18.10.2013 | 01.05.2014 | Ingress | geändert | 14-25 |
+| 31.03.2015 | 01.06.2015 | Ingress | geändert | 15-30 |
+| 27.03.2019 | 01.05.2019 | Ingress | geändert | 19-019 |
+| 27.03.2019 | 01.05.2019 | Titel A1 | eingefügt | 19-019 |
+| 27.03.2019 | 01.05.2019 | Art. A1-1 | eingefügt | 19-019 |
+| 23.04.2024 | 01.07.2024 | Titel A2 | eingefügt | 24-029 |
+| 23.04.2024 | 01.07.2024 | Art. A2-1 | eingefügt | 24-029 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Ingress
-Ingress
-Ingress
-Ingress
-Titel A1
-Art. A1-1
 
-Beschluss
-31.03.2010
-28.03.2012
-18.10.2013
-31.03.2015
-27.03.2019
-27.03.2019
-27.03.2019
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.03.2010 | 24.05.2010 | Erstfassung | 10-29 |
+| Ingress | 28.03.2012 | 01.05.2012 | geändert | 12-28 |
+| Ingress | 18.10.2013 | 01.05.2014 | geändert | 14-25 |
+| Ingress | 31.03.2015 | 01.06.2015 | geändert | 15-30 |
+| Ingress | 27.03.2019 | 01.05.2019 | geändert | 19-019 |
+| Titel A1 | 27.03.2019 | 01.05.2019 | eingefügt | 19-019 |
+| Art. A1-1 | 27.03.2019 | 01.05.2019 | eingefügt | 19-019 |
+| Titel A2 | 23.04.2024 | 01.07.2024 | eingefügt | 24-029 |
+| Art. A2-1 | 23.04.2024 | 01.07.2024 | eingefügt | 24-029 |
 
-Inkrafttreten
-24.05.2010
-01.05.2012
-01.05.2014
-01.06.2015
-01.05.2019
-01.05.2019
-01.05.2019
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-10-29
-12-28
-14-25
-15-30
-19-019
-19-019
-19-019
+[^1]: BSG 103.1
+[^2]: BSG 103.1
+[^3]: BSG 103.1
