@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.300"
 title: "Gesetz über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.300/versions/3342/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.300/versions/3461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die wirkungsorientierte Steuerung von Aufgaben und Finanzen
 
 (GAF)
 
-Vom 05.06.2012 (Stand 01.01.2024)
+Vom 05.06.2012 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -60,7 +60,7 @@ beschliesst:
 
 <sup>2</sup> Besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind abzugelten.
 
-<sup>3</sup> Voraussetzungen und Ausmass von Verursacherfinanzierungen und Vorteilsabgeltungen werden durch Gesetz oder bei Gebühren gemäss § 82 Abs. 1 lit. f der Kantonsverfassung durch Dekret bestimmt.
+<sup>3</sup> Voraussetzungen und Ausmass von Verursacherfinanzierungen und Vorteilsabgeltungen werden durch Gesetz bestimmt. \*
 
 ###### § 5 Grundsätze der Aufgabenteilung
 
@@ -618,12 +618,14 @@ Schmid
 | 14.03.2023 | 01.01.2024 | § 52 | aufgehoben | 2023/09-02 |
 | 14.03.2023 | 01.01.2024 | § 53 | aufgehoben | 2023/09-02 |
 | 14.03.2023 | 01.01.2024 | § 54 | aufgehoben | 2023/09-02 |
+| 19.09.2023 | 01.07.2024 | § 4 Abs. 3 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.06.2012 | 01.08.2013 | Erstfassung | 2013/1-09 |
+| § 4 Abs. 3 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 5 Abs. 4 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
 | § 5 Abs. 5 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
 | § 5 Abs. 6 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
