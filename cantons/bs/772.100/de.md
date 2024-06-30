@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.100"
 title: "Energiegesetz"
 lang: "de"
-version: "2021-12-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.100/versions/5380/show_as_json"
+version: "2024-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.100/versions/6312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz[^1]
 
 (EnG)
 
-Vom 16. November 2016 (Stand 13. Dezember 2021)
+Vom 16. November 2016 (Stand 1. Juli 2024)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -328,6 +328,8 @@ Die Verordnung kann Abweichungen zulassen, wenn überwiegende öffentliche Inter
 
 <sup>3</sup> Auf unterbrechbaren Stromlieferungen aus erneuerbaren Energien für Wärmepumpen wird keine Lenkungsabgabe erhoben. Die Abrechnung erfolgt gesondert vom übrigen Verbrauch.
 
+<sup>4</sup> Strombezüge für das Laden von Elektroautos sind von der Lenkungsabgabe befreit, soweit ein Zuschlag für die Elektrifizierung der motorisierten Mobilität erhoben wird. \*
+
 ###### § 29
 
 <sup>1</sup> Die Lenkungsabgabe auf dem Stromverbrauch wird in Rappen für jede Bezugskategorie gesondert erhoben.
@@ -492,12 +494,14 @@ KB 03.12.2016
 | 20.10.2021 | 13.12.2021 | § 37d | eingefügt | KB 23.10.2021 |
 | 20.10.2021 | 13.12.2021 | § 37e | eingefügt | KB 23.10.2021 |
 | 20.10.2021 | 13.12.2021 | § 37f | eingefügt | KB 23.10.2021 |
+| 17.01.2024 | 01.07.2024 | § 28 Abs. 4 | eingefügt | KB 20.01.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.11.2016 | 01.10.2017 | Erstfassung | KB 03.12.2016 |
+| § 28 Abs. 4 | 17.01.2024 | 01.07.2024 | eingefügt | KB 20.01.2024 |
 | Titel VIII<sup>bis</sup>. | 20.10.2021 | 13.12.2021 | eingefügt | KB 23.10.2021 |
 | § 37a | 20.10.2021 | 13.12.2021 | eingefügt | KB 23.10.2021 |
 | § 37b | 20.10.2021 | 13.12.2021 | eingefügt | KB 23.10.2021 |
