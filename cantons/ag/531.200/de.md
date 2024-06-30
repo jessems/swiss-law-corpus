@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2024-06-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/3412/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/3748/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeigesetz, PolG)
 
-Vom 06.12.2005 (Stand 01.06.2024)
+Vom 06.12.2005 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -770,7 +770,7 @@ beschliesst:
 - c) fallbezogenes Einbeziehen von Expertinnen und Experten vorwiegend aus den Bereichen Staatsanwaltschaft, Polizei, Justizvollzug, Psychiatrie und Medizin, wobei diese über die durch sie bearbeiteten besonders schützenswerten Personendaten Verschwiegenheit zu wahren haben,
 - d) Informieren weiterer gefährdeter Drittpersonen, wenn deren Schutz nicht anderweitig sichergestellt werden kann. Besteht die Bedrohung am Arbeitsplatz und sind auch andere Mitarbeitende derselben Organisationseinheit gefährdet, erfolgt die Information gegenüber der direkt vorgesetzten Stelle, wobei diese über die durch sie bearbeiteten besonders schützenswerten Personendaten Verschwiegenheit zu wahren hat.
 
-<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Zielgruppen, die erweiterte beratende und präventive Dienstleistungen in Anspruch nehmen können, und legt die Kostenpflicht fest.
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Zielgruppen, die erweiterte beratende und präventive Dienstleistungen in Anspruch nehmen können, und kann dabei für diese die Unentgeltlichkeit festlegen. \*
 
 ###### § 46b \* Gefährdungsmeldung
 
@@ -900,7 +900,7 @@ beschliesst:
 
 <sup>3</sup> Die Bekanntgabe von polizeilichen Daten an Dritte ist zulässig, soweit dies der Erfüllung der Aufgabe dient und im erklärten oder, wenn eine Erklärung innert nützlicher Frist nicht eingeholt werden kann, vermuteten Interesse der betroffenen Personen ist.
 
-<sup>4</sup> Für die Bekanntgabe von polizeilichen Daten an Dritte kann ein Entgelt verlangt werden.
+<sup>4</sup> … \*
 
 ###### § 51a \* Datenaustausch mit anderen Kantonen und Bundesbehörden
 
@@ -950,7 +950,7 @@ beschliesst:
 - c) der Störerin oder dem Störer bei Vorsatz oder Fahrlässigkeit,
 - d) der Gesuchstellerin oder dem Gesuchsteller für den Schutz von überwiegend privaten Interessen.
 
-<sup>2</sup> Der Umfang des Kostenersatzes entspricht in der Regel den Vollkosten des Aufwands. Der Regierungsrat legt die Ansätze für die kantonalen Gebühren durch Verordnung fest.
+<sup>2</sup> … \*
 
 <sup>3</sup> Für die kommunalen Gebühren erlassen die Gemeinden ein Reglement.
 
@@ -1227,6 +1227,10 @@ Schmid
 | 08.12.2020 | 01.07.2021 | § 61a | eingefügt | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | Titel 4. | geändert | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | § 65 | aufgehoben | 2021/07-03 |
+| 19.09.2023 | 01.07.2024 | § 3 Abs. 1, lit. k), 5. | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 46a Abs. 3 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 51 Abs. 4 | aufgehoben | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 55 Abs. 2 | aufgehoben | 2024/04-01 |
 | 28.09.2023 | 28.09.2023 | § 35c Abs. 8 | aufgehoben | 2023/09-06 |
 | 28.09.2023 | 28.09.2023 | § 36b Abs. 2, lit. a) | aufgehoben | 2023/09-06 |
 | 12.12.2023 | 01.06.2024 | § 3 Abs. 1, lit. k) | geändert | 2024/03-06 |
@@ -1264,6 +1268,7 @@ Schmid
 | § 3 Abs. 1, lit. k), 2. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 3 Abs. 1, lit. k), 3. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 3 Abs. 1, lit. k), 4. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
+| § 3 Abs. 1, lit. k), 5. | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 3 Abs. 1, lit. k), 5. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 3 Abs. 1, lit. k), 6. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
 | § 3 Abs. 1, lit. k), 7. | 12.12.2023 | 01.06.2024 | eingefügt | 2024/03-06 |
@@ -1383,6 +1388,7 @@ Schmid
 | § 45 Abs. 2 | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | Titel 2.2.2<sup>bis</sup> | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 46a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 46a Abs. 3 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 46b | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 46c | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 46d | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
@@ -1411,10 +1417,12 @@ Schmid
 | § 51 Abs. 2 | 08.12.2020 | 01.07.2021 | aufgehoben | 2021/07-03 |
 | § 51 Abs. 2<sup>bis</sup> | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 100 |
 | § 51 Abs. 2<sup>ter</sup> | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 51 Abs. 4 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 51a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 54 Abs. 3 | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-10 |
 | § 54a | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-10 |
 | § 54a Abs. 2, lit. b) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
+| § 55 Abs. 2 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
 | § 56 Abs. 1 | 24.03.2009 | 01.03.2010 | aufgehoben | 2010 S. 18 |
 | § 56 Abs. 2 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 18 |
 | § 56 Abs. 3 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 18 |
