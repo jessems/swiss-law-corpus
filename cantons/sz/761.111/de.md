@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234496/de"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf"
 ---
@@ -60,10 +60,11 @@ c) den Vollzug der Jagdgesetzgebung in Ausübung ihrer jagdpolizeilichen Pflicht
 d) die Kontrolle des Jagdbetriebs und Koordination des Einsatzes des Nachsuchepikettdienstes;
 2
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 1
 
+761.111
 e)
 f)
 g)
@@ -181,10 +182,11 @@ a) Eintrittsprüfung
 
 An der Eintrittsprüfung werden die Grundkenntnisse über die Jagd sowie über
 die Waffenhandhabung und Sicherheit geprüft. Die Eintrittsprüfung setzt sich zusammen aus:
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 3
 
+761.111
 a) den Grundvoraussetzungen für den Jagdlehrgang;
 b) den Grundkenntnissen über die Jagd sowie über die Waffenhandhabung und
 Sicherheit.
@@ -311,10 +313,11 @@ Zusammen mit dem Patent wird die einschlägige Jagdgesetzgebung abgegeben.
 3
 Das Umweltdepartement bestimmt im Rahmen der jährlichen Jagdvorschriften
 die administrativen Pflichten der Patentinhaber.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 5
 
+761.111
 § 20
 
 Zusatzpatent
@@ -405,11 +408,13 @@ Nachsucheführer bei Nachsuchen.
 2
 Insbesondere bei Verdacht auf Angetrunkenheit oder Drogeneinfluss zieht die
 Wildhut zur Klärung des Sachverhalts die Polizei bei.
+
 § 25
 
 Kontrollschüsse während der Jagd
 
 Über Kontrollschüsse während der Jagd ist die Wildhut vorgängig zu informieren.
+
 § 26
 
 Jagdgruppen
@@ -432,8 +437,16 @@ Die Treiberbewilligung berechtigt Personen nach vollendetem 14. Altersjahr,
 sich ohne anerkannte Jagdprüfung während der laufenden Jagdsaison als Gehilfe
 unter der Aufsicht des Patentinhabers an der Jagd zu beteiligen.
 2
-Das Gesuch für die Bewilligung ist mittels amtlichem Formular bei der Patentausgabestelle einzureichen. Mit der Unterschrift bestätigt der Patentinhaber, dass
-sämtliche Voraussetzungen erfüllt sind.
+Der Patentinhaber füllt das Formular für die Treiberberechtigung aus. Mit seiner
+Unterschrift bestätigt dieser, dass sämtliche Voraussetzungen erfüllt sind.
+3
+Die Treiberberechtigung ist während der Jagd durch den Patentinhaber und den
+Treiber mitzuführen.
+SRSZ 1.2.2025
+
+7
+
+761.111
 § 27a 10
 
 Örtliche Beschränkungen der Jagd
@@ -441,25 +454,18 @@ sämtliche Voraussetzungen erfüllt sind.
 1
 
 Die Jagd ist in den in den Jagdvorschriften bezeichneten Gebieten und den Zugangsbereichen von Bauwerken für Wildtierquerungen verboten.
-SRSZ 1.2.2024
-
-7
-
 2
-
 Im Umkreis von 100 Metern von ständig bewohnten Gebäuden ist die Jagd nur
 ausnahmsweise erlaubt:
 a) wenn sich Wald, eine waldähnliche Bestockung oder eine sichtbehindernde
 Hecke zwischen dem Gebäude und dem Jäger befindet;
-b) bei der Ausübung der Jagd auf Fuchs, Dachs, Steinmarder, Marderhund und
-Waschbär mit Einwilligung des am Grundstück Berechtigten.
+b) mit Einwilligung des am Grundstück Berechtigten.
 3
 Für die Nachsuche, die Abgabe eines Fangschusses sowie für die Behändigung
 von verendetem oder rechtmässig erlegtem Wild gelten keine zeitlichen oder örtlichen Beschränkungen. Der Wildhüter ist über solche Handlungen unverzüglich
 zu benachrichtigen.
 
 D. Jagdhunde
-
 § 28
 
 Fachgruppe Jagdhundewesen
@@ -473,7 +479,6 @@ b) ein weiterer Vertreter der Wildhut;
 c) zwei Vertreter des Schwyzer Kantonalen Patentjägerverbands (SKPJV).
 2
 Die Fachgruppe kann bei Bedarf externe Fachleute beiziehen.
-
 § 29 11
 
 b) Aufgaben
@@ -551,10 +556,11 @@ eine Vollgebrauchshundeprüfung verfügt und zum Buschieren verwendet wird.
 4
 Auf der Schneehasenjagd dürfen nur Hunde der Jagdhunderasse der FCI Gruppe
 6 eingesetzt werden, die über eine anerkannte Hasenprüfung verfügen.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 9
 
+761.111
 § 32 14
 
 c) Einsatz und Mitführen von Jagdhunden
@@ -678,10 +684,11 @@ vom 20. Juni 1986 (Jagdgesetz, JSG)21.
 Für den Abschuss dürfen nur zulässige Jagdwaffen und Munitionsarten verwendet werden. Ausnahmen können von der Wildhut in Absprache mit dem Amt bewilligt werden.
 2
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 11
 
+761.111
 III. Wildlebensräume, Wildschutz und Hege
 § 40 22
 
@@ -797,10 +804,11 @@ Zielerreichung
 
 Werden die Jagdstrecken gemäss den Zielvorgaben nicht erreicht, kann das Amt
 die Jägerschaft zur Erfüllung des Plansolls beiziehen.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 13
 
+761.111
 2
 
 Das Amt ergreift weitere, für das Erreichen der Ziele der Jagdplanung nötige
@@ -912,10 +920,11 @@ c) Beiträge
 
 Wildschadenverhütungsbeiträge werden an Massnahmen, die dem Schutz der
 natürlichen und künstlichen Verjüngung von standortgerechten Baumarten dienen, ausgerichtet, wenn keine oder nur beschränkte Beiträge von Dritten fliessen.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 15
 
+761.111
 2
 
 Die Beiträge bemessen sich in der Regel nach der Pauschalierungstabelle des
@@ -1035,10 +1044,11 @@ a) in der Landwirtschaft: die Wegleitung für die Schätzung von Wildschäden de
 AfL und des AWN;
 b) im Wald: die Pauschalierungstabelle und die Wegleitung des AWN;
 c) für Schäden durch Grossraubwild: die Einschätztabellen der nationalen Zuchtverbände.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 17
 
+761.111
 2
 
 Sofern nötig, sind in den Waldverjüngungs- und Schadenperimetern die Schadenschätzungen betreffend Verbiss- und Fegeschäden nach vier Jahren zu überprüfen.
@@ -1152,10 +1162,11 @@ werden.
 2
 Hunde, die vor dem 1. Januar 2019 geboren wurden, sind von der Pflicht über
 den Lautnachweis gemäss § 33 Abs. 2 Bst. b JWG befreit.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 19
 
+761.111
 3
 
 Jagdhunde, die vor dem 1. Januar 2024 geboren wurden, sind von der Pflicht
@@ -1192,8 +1203,8 @@ Sie tritt am 1. Mai 2018 in Kraft39.
 1
 
 GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der
-Reorganisation des Umweltdepartements, GS 26-7k), vom 10. November 2020 (GS 26-27) und
-vom 28. November 2023 (GS 27-23).
+Reorganisation des Umweltdepartements, GS 26-7k), vom 10. November 2020 (GS 26-27), vom
+28. November 2023 (GS 27-23) und vom 28. Mai 2024 (GS 27-36).
 2
 Überschrift und Abs. 1 in der Fassung vom 10. November 2020.
 3
@@ -1210,9 +1221,10 @@ SR 741.01.
 8
 SR 514.54.
 9
-Überschrift und Abs. 2 in der Fassung vom 28. November 2023.
+Überschrift in der Fassung vom 28. November 2023; Abs. 2 in der Fassung vom und Abs. 3 neu
+eingefügt am 28. Mai 2024.
 10
-Neu eingefügt am 28. November 2023.
+Neu eingefügt am 28. November 2023; Abs. 2 Bst. b in der Fassung vom 28. Mai 2024.
 11
 Bst. b bis d in der Fassung vom und Bst. e aufgehoben am 28. November 2023, bisherige Bst.
 f bis j werden zu Bst. e bis i.
@@ -1276,10 +1288,10 @@ GS 18-156.
 GS 18-120.
 39
 Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 10.
-November 2020 am 1. Januar 2021 (Abl 2020 2850) und vom 28. November 2023 am 1. Januar
-2024 (Abl 2023 2839) in Kraft getreten.
+November 2020 am 1. Januar 2021 (Abl 2020 2850), vom 28. November 2023 am 1. Januar
+2024 (Abl 2023 2839) und vom 28. Mai 2024 am 1. Juli 2024 (Abl 2024 1383) in Kraft getreten.
 18
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 21
