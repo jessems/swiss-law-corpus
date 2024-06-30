@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-de-xml-12.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Berufsbildung
 
 (Berufsbildungsgesetz, BBG)
 
-vom 13. Dezember 2002 (Stand am 1. April 2022)
+vom 13. Dezember 2002 (Stand am 1. Juli 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -798,13 +798,19 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>4</sup> Die Kostenbeteiligung des Bundes wird innert vier Jahren stufenweise auf den in Artikel 59 Absatz 2 festgelegten Anteil erhöht.
 
+###### Art. 73a[^34] Übergangsbestimmungen zur Änderung vom 16. Dezember 2022 (Anerkennung altrechtlicher kantonaler und interkantonaler Abschlüsse)
+
+<sup>1</sup> Der Bund ist zuständig für die Anerkennung von altrechtlichen kantonalen und altrechtlichen interkantonalen Abschlüssen in Bereichen der Berufsbildung, die gemäss diesem Gesetz in Bundeskompetenz liegen.
+
+<sup>2</sup> Der Bundesrat kann diese Aufgabe an Dritte delegieren. Diese können für ihre Leistungen Gebühren erheben. Der Bundesrat regelt die Gebühren.
+
 ###### Art. 74 Referendum und Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2004[^34]
+Datum des Inkrafttretens: 1. Januar 2004[^35]
 
 Anhang
 
@@ -816,14 +822,14 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 19. April 1978[^35] über die Berufsbildung;
-- 2. Bundesgesetz vom 19. Juni 1992[^36] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
+- 1. Bundesgesetz vom 19. April 1978[^36] über die Berufsbildung;
+- 2. Bundesgesetz vom 19. Juni 1992[^37] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^37]
+…[^38]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -858,7 +864,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^31]: Fassung gemäss Art. 13 des BG vom 25. Sept. 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung, in Kraft seit 1. April 2022 (AS 2022 164; BBl 2019 8327).
 [^32]: Fassung gemäss Art. 13 des BG vom 25. Sept. 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung, in Kraft seit 1. April 2022 (AS 2022 164; BBl 2019 8327).
 [^33]: Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^34]: BRB vom 19. Nov. 2003
-[^35]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2]
-[^36]: [AS 1992 1973]
-[^37]: Die Änderungen können unter AS 2003 4557 konsultiert werden.
+[^34]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2022 über die Förderung der Ausbildung im Bereich der Pflege, in Kraft seit 1. Juli 2024 (AS 2024 212; BBl 2022 1498).
+[^35]: BRB vom 19. Nov. 2003
+[^36]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2]
+[^37]: [AS 1992 1973]
+[^38]: Die Änderungen können unter AS 2003 4557 konsultiert werden.

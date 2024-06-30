@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Federal Act of 13 December 2002 on Vocational and Professional Education and Training (Vocational and Professional Education and Training Act, VPETA)"
 short: "VPETA"
 lang: "en"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/en/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-en-xml-12.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act*<br>*on Vocational and Professional Education and Training
 
 (Vocational and Professional Education and Training Act, VPETA)
 
-of 13 December 2002 (Status as of 1 April 2022)
+of 13 December 2002 (Status as of 1 July 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -804,13 +804,19 @@ The repeal and amendment of current legislation are regulated in the Annex.
 
 <sup>4</sup> The Confederation shall gradually increase its subsidy over a period of four years until this subsidy reaches the level established in Article 59 paragraph 2.
 
+###### Art. 73a[^34] Transitional provision to the Amendment of 16 December 2022 (Recognition of cantonal and intercantonal qualifications under the old law)
+
+<sup>1</sup> The Confederation is responsible for recognising cantonal and intercantonal qualifications under the old law in fields of VPET that fall under federal jurisdiction in accordance with this Act.
+
+<sup>2</sup> The Federal Council may delegate this task to third parties. These may charge fees for their services. The Federal Council shall regulate the fees.
+
 ###### Art. 74 Referendum and commencement
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
 <sup>2</sup> The Federal Council shall determine the date when this Act comes into force.
 
-Commencement Date: 1 January 2004[^34]
+Commencement Date: 1 January 2004[^35]
 
 Annex
 
@@ -822,14 +828,14 @@ I
 
 The following enactments are repealed:
 
-- 1. Federal Act of 19 April 1978[^35] on Vocational Education and Training;
-- 2. Federal Act of 19 June 1992[^36] on Financial Aid to Professional Education Institutions Specialised in Social Care.
+- 1. Federal Act of 19 April 1978[^36] on Vocational Education and Training;
+- 2. Federal Act of 19 June 1992[^37] on Financial Aid to Professional Education Institutions Specialised in Social Care.
 
 II
 
 The following enactments are amended as follows:
 
-…[^37]
+…[^38]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -864,7 +870,8 @@ The following enactments are amended as follows:
 [^31]: Amended by Art. 13 of the FA of 25 Sept. 2020 on International Cooperation and Mobility in Education, in force since 1 April 2022 (AS 2022 164; BBl 2019 8327).
 [^32]: Amended by Art. 13 of the FA of 25 Sept. 2020 on International Cooperation and Mobility in Education, in force since 1 April 2022 (AS 2022 164; BBl 2019 8327).
 [^33]: Amended by No I 6.2 of the O of 9 Nov. 2011 (Review of Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-[^34]: FCD of 19 Nov. 2003.
-[^35]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2]
-[^36]: [AS 1992 1973]
-[^37]: The amendments may be consulted under AS 2003 4557.
+[^34]: Inserted by Annex No 3 of the FA of 16 Dec. 2022 on Promoting Training in the Nursing Profession, in force since 1 July 2024 (AS 2024 212; BBl 2022 1498).
+[^35]: FCD of 19 Nov. 2003.
+[^36]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2]
+[^37]: [AS 1992 1973]
+[^38]: The amendments may be consulted under AS 2003 4557.

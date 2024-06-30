@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-it-xml-12.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla formazione professionale
 
 (Legge sulla formazione professionale, LFPr)
 
-del 13 dicembre 2002 (Stato 1° aprile 2022)
+del 13 dicembre 2002 (Stato 1° luglio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -798,13 +798,19 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>4</sup> La partecipazione alle spese della Confederazione è adeguata progressivamente alla quota stabilita nell’articolo 59 capoverso 2 entro quattro anni.
 
+###### Art. 73a[^37] Disposizioni transitorie della modifica del 16 dicembre 2022 (Riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore)
+
+<sup>1</sup> La Confederazione è competente per il riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore e conseguiti nei settori della formazione professionale che rientrano nella sfera di competenze della Confederazione conformemente alla presente legge.
+
+<sup>2</sup> Il Consiglio federale può delegare questo compito a terzi. Questi ultimi possono riscuotere emolumenti per le loro prestazioni. Il Consiglio federale disciplina gli emolumenti.
+
 ###### Art. 74 Referendum ed entrata in vigore
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2004[^37]
+Data dell’entrata in vigore: 1° gennaio 2004[^38]
 
 Allegato
 
@@ -816,14 +822,14 @@ I
 
 Le seguenti leggi sono abrogate:
 
-- 1. legge federale del 19 aprile 1978[^38] sulla formazione professionale;
-- 2. legge federale del 19 giugno 1992[^39] sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+- 1. legge federale del 19 aprile 1978[^39] sulla formazione professionale;
+- 2. legge federale del 19 giugno 1992[^40] sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 
 Gli atti legislativi seguenti sono modificati come segue:
 
-...[^40]
+...[^41]
 
 [^1]: RS 101
 [^2]: FF 2000 4957
@@ -861,7 +867,8 @@ Gli atti legislativi seguenti sono modificati come segue:
 [^34]: Nuovo testo giusta l’art. 13 della LF del 25 set. 2020 sulla cooperazione e la mobilità internazionali in materia di formazione, in vigore dal 1° apr. 2022 (RU 2022 164; FF 2019 6937).
 [^35]: Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
 [^36]: Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^37]: DCF del 19 nov. 2003.
-[^38]: [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2, 2003 187 n. II 2]
-[^39]: [RU 1992 1973]
-[^40]: Le mod. possono essere consultate alla RU 2003 4557.
+[^37]: Introdotto dall’all. n. 3 della LF del 16 dic. 2022 sulla promozione della formazione in cure infermieristiche, in vigore dal 1° lug. 2024 (RU 2024 212; FF 2022 1498).
+[^38]: DCF del 19 nov. 2003.
+[^39]: [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2, 2003 187 n. II 2]
+[^40]: [RU 1992 1973]
+[^41]: Le mod. possono essere consultate alla RU 2003 4557.
