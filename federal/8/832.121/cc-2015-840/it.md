@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Ordinanza del 18 novembre 2015 concernente la vigilanza sull'assicurazione sociale contro le malattie (Ordinanza sulla vigilanza sull'assicurazione malattie, OVAMal)"
 short: "OVAMal"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240301-it-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la vigilanza sull’assicurazione sociale <br>contro l
 
 (Ordinanza sulla vigilanza sull’assicurazione malattie, OVAMal)
 
-del 18 novembre 2015 (Stato 1° marzo 2024)
+del 18 novembre 2015 (Stato 1° luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -257,11 +257,12 @@ Gli investimenti collettivi di capitale, che superano il 5 per cento del patrimo
 L’autorità di vigilanza verifica almeno una volta l’anno se:
 
 - a. l’importo legale è calcolato correttamente;
-- b. gli elementi attribuiti al patrimonio vincolato:
-- 1. sono disponibili,
-- 2. sono attribuiti e custoditi conformemente alle disposizioni,
-- 3. corrispondono almeno all’importo legale,
-- 4. soddisfano le disposizioni relative agli investimenti del diritto in materia di vigilanza.
+- b.
+  gli elementi attribuiti al patrimonio vincolato:
+  - 1. sono disponibili,
+  - 2. sono attribuiti e custoditi conformemente alle disposizioni,
+  - 3. corrispondono almeno all’importo legale,
+  - 4. soddisfano le disposizioni relative agli investimenti del diritto in materia di vigilanza.
 
 <sup>2</sup> Essa può effettuare la verifica per campionatura.
 
@@ -511,7 +512,7 @@ Sono considerati non rischiosi:
 
 <sup>1</sup> Il prestito di valori mobiliari e le operazioni pensionistiche non sono ammessi.
 
-<sup>2</sup> È ammesso il prestito di valori mobiliari nell’ambito di un investimento collettivo di capitale di cui all’articolo 19 capoverso 1 lettera e, se il diritto di quest'ultimo alla restituzione dei valori patrimoniali in prestito è effettivamente garantito.
+<sup>2</sup> È ammesso il prestito di valori mobiliari nell’ambito di un investimento collettivo di capitale di cui all’articolo 19 capoverso 1 lettera e, se il diritto di quest’ultimo alla restituzione dei valori patrimoniali in prestito è effettivamente garantito.
 
 <sup>3</sup> Il DFI può emanare prescrizioni di dettaglio.
 
@@ -555,7 +556,7 @@ Sono considerati non rischiosi:
 
 <sup>1</sup> L’ufficio di revisione esterno verifica il conto annuale secondo il diritto in materia di vigilanza e statutario, nonché il patrimonio vincolato secondo i principi della revisione ordinaria.
 
-<sup>2</sup> L’autorità di vigilanza incarica l’ufficio di revisione esterno di controllare ogni anno se il sistema di controllo interno è efficace e adeguato alle dimensioni e alla complessità dell’impresa.
+<sup>2</sup> L’autorità di vigilanza può incaricare l’ufficio di revisione esterno di controllare se il sistema di controllo interno o parti di questo sistema sono efficaci e adeguati alle dimensioni e alla complessità dell’impresa.[^22]
 
 <sup>3</sup> L’ufficio di revisione esterno può effettuare revisioni intermedie sul posto, segnatamente in caso di dubbi riguardo alla regolarità della tenuta dei conti e dell’amministrazione.
 
@@ -565,8 +566,8 @@ Sono considerati non rischiosi:
 
 L’ufficio di revisione esterno allestisce ogni anno:
 
-- a. un rapporto sul conto annuale secondo le norme Swiss GAAP FER<sup>[^22]</sup>;
-- b. un rapporto dettagliato all’attenzione dell’organo d’amministrazione secondo le norme del CO[^23] e le istruzioni dell’autorità di vigilanza;
+- a. un rapporto sul conto annuale secondo le norme Swiss GAAP FER<sup>[^23]</sup>;
+- b. un rapporto dettagliato all’attenzione dell’organo d’amministrazione secondo le norme del CO[^24] e le istruzioni dell’autorità di vigilanza;
 - c. un rapporto sul conto annuale secondo il diritto in materia di vigilanza secondo le istruzioni dell’autorità di vigilanza.
 
 <sup>2</sup> Esso trasmette i suoi rapporti all’autorità di vigilanza e all’ufficio di revisione interno.
@@ -620,7 +621,6 @@ L’autorizzazione a esercitare la riassicurazione ha effetto a partire dall’i
 È considerato abuso ai sensi dell’articolo 34 capoverso 1 lettera e LVAMal il pregiudizio arrecato:
 
 - a. ripetutamente a un assicurato;
-
 - b. a un assicurato attraverso una notevole disparità di trattamento non giustificabile dal punto di vista giuridico o attuariale;
 - c. sistematicamente a un gruppo di assicurati.
 
@@ -643,13 +643,13 @@ L’autorità di vigilanza e la FINMA coordinano le loro attività di vigilanza 
 
 <sup>2</sup> L’autorità di vigilanza e la FINMA possono coordinare le loro attività di vigilanza anche nel quadro di un regolare scambio di informazioni sui soggetti giuridici sottoposti alla loro vigilanza.
 
-###### Art. 62a[^24] Dati degli assicuratori
+###### Art. 62a[^25] Dati degli assicuratori
 
 <sup>1</sup>
 
 I dati che devono essere comunicati dagli assicuratori conformemente all’articolo 35 capoverso 2 LVAMal per ogni assicurato servono a:
 
-- a. sorvegliare l’applicazione uniforme della LAMal[^25] e della LVAMal;
+- a. sorvegliare l’applicazione uniforme della LAMal[^26] e della LVAMal;
 - b. garantire la parità di trattamento degli assicurati;
 - c. garantire che le differenze di premio corrispondano alle differenze dei costi cantonali e regionali e che le risorse dell’assicurazione sociale malattie siano utilizzate esclusivamente per i suoi scopi;
 - d. verificare i premi fatturati dagli assicuratori e garantire che il premio applicato corrisponda a quello approvato;
@@ -664,11 +664,11 @@ Per adempiere i compiti di cui al capoverso 1, gli assicuratori comunicano regol
   dati sociodemografici:
   - 1. il codice di collegamento,
   - 2. l’età, il sesso e il domicilio,
-  - 3. il gruppo di rischio secondo l’articolo 11 dell’ordinanza del 19 ottobre 2016[^26] sulla compensazione dei rischi nell’assicurazione malattie (OCoR) e la ripartizione dell’assicurato in un gruppo di costo farmaceutico secondo l’articolo 12 OCoR;
+  - 3. il gruppo di rischio secondo l’articolo 11 dell’ordinanza del 19 ottobre 2016[^27] sulla compensazione dei rischi nell’assicurazione malattie (OCoR) e la ripartizione dell’assicurato in un gruppo di costo farmaceutico secondo l’articolo 12 OCoR;
 - b.
   informazioni sulla copertura assicurativa:
   - 1. l’inizio e la fine del periodo di copertura,
-  - 2. le caratteristiche dei premi, quali il raggio d’attività territoriale dell’assicuratore, la regione di premio, la categoria delle forme particolari d’assicurazione di cui agli articoli 93–101 OAMal[^27], la forma di assicurazione, la denominazione del modello e la sua abbreviazione, l’appartenenza dell’assicurato a un’economia domestica con più minorenni o giovani adulti, il grado di premi nell’assicurazione con bonus, l’ammontare della franchigia e la copertura dell’infortunio,
+  - 2. le caratteristiche dei premi, quali il raggio d’attività territoriale dell’assicuratore, la regione di premio, la categoria delle forme particolari d’assicurazione di cui agli articoli 93–101 OAMal[^28], la forma di assicurazione, la denominazione del modello e la sua abbreviazione, l’appartenenza dell’assicurato a un’economia domestica con più minorenni o giovani adulti, il grado di premi nell’assicurazione con bonus, l’ammontare della franchigia e la copertura dell’infortunio,
   - 3. l’ammontare del premio con e senza il contributo del Cantone, il supplemento di premio di cui all’articolo 8 OAMal, le riduzioni di premi e altri ribassi,
   - 4. l’indicazione se la copertura assicurativa di cui all’articolo 3 capoverso 4 LAMal sia sospesa o meno,
   - 5. l’indicazione se l’assicurato sia assoggettato alla compensazione dei rischi o meno,
@@ -774,7 +774,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
 Prima del termine di cui al capoverso 4, gli assicuratori le cui riserve non raggiungono l’ammontare minimo devono disporre di:
 
-- a. riserve di sicurezza secondo l’articolo 78 capoverso 4 OAMal[^28] nella versione del 26 aprile 2006<sup>[^29]</sup>; e
+- a. riserve di sicurezza secondo l’articolo 78 capoverso 4 OAMal[^29] nella versione del 26 aprile 2006<sup>[^30]</sup>; e
 - b. una riassicurazione, se assicurano meno di 50 000 persone nell’assicurazione obbligatoria delle cure medico-sanitarie.
 
 <sup>6</sup> L’assicuratore rende noto il regolamento di investimento all’autorità di vigilanza entro due anni dall’entrata in vigore della presente ordinanza.
@@ -791,7 +791,7 @@ Allegato 1
 
 (art. 30*a* cpv. 2)
 
-**Formula di calcolo della deviazione standard**[^30]
+# Formula di calcolo della deviazione standard[^31]
 
 Allegato 2
 
@@ -801,7 +801,7 @@ Allegato 2
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^31]
+...[^32]
 
 [^1]: RS 832.12
 [^2]: RS 832.102
@@ -824,13 +824,14 @@ Le seguenti ordinanze sono modificate come segue:
 [^19]: RS 832.102
 [^20]: Le raccomandazioni possono essere richieste, a pagamento, a: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo (www.verlagskv.ch).
 [^21]: RS 220
-[^22]: Le raccomandazioni possono essere richieste, a pagamento, a: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo (www.verlagskv.ch).
-[^23]: RS 220
-[^24]: Introdotto dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 814).
-[^25]: RS 832.10
-[^26]: RS 832.112.1
-[^27]: RS 832.102
+[^22]: Nuovo testo giusta il n. I dell’O del 24 apr. 2024, in vigore dal 1° lug. 2024 (RU 2021 195).
+[^23]: Le raccomandazioni possono essere richieste, a pagamento, a: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zurigo (www.verlagskv.ch).
+[^24]: RS 220
+[^25]: Introdotto dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 814).
+[^26]: RS 832.10
+[^27]: RS 832.112.1
 [^28]: RS 832.102
-[^29]: RU 2006 1717
-[^30]: La formula di calcolo della deviazione standard non è pubblicata nella RU conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Può essere consultata all’indirizzo www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie
-[^31]: Le mod. possono essere consultate alla RU 2015 5165.
+[^29]: RS 832.102
+[^30]: RU 2006 1717
+[^31]: La formula di calcolo della deviazione standard non è pubblicata nella RU conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Può essere consultata all’indirizzo www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie
+[^32]: Le mod. possono essere consultate alla RU 2015 5165.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Ordonnance du 18 novembre 2015 sur la surveillance de l'assurance-maladie sociale (Ordonnance sur la surveillance de l'assurance-maladie, OSAMal)"
 short: "OSAMal"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240301-fr-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la surveillance de l’assurance-maladie sociale
 
 (Ordonnance sur la surveillance de l’assurance-maladie, OSAMal)
 
-du 18 novembre 2015 (État le 1<sup>er</sup> mars 2024)
+du 18 novembre 2015 (État le 1<sup>er</sup> juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -556,7 +556,7 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 <sup>1</sup> L’organe de révision externe contrôle les comptes annuels relevant du droit de la surveillance, les comptes annuels statutaires et la fortune liée selon les principes de la révision ordinaire.
 
-<sup>2</sup> L’autorité de surveillance charge l’organe de révision externe de contrôler chaque année que le système de contrôle interne est efficace et adapté à la taille et à la complexité de l’entreprise.
+<sup>2</sup> L’autorité de surveillance peut charger l’organe de révision externe de contrôler que le système de contrôle interne ou certaines parties de ce système sont efficaces et adaptés à la taille et à la complexité de l’entreprise.[^22]
 
 <sup>3</sup> L’organe de révision externe peut procéder sur place à des révisions intermédiaires, notamment en cas de doute sur la tenue des comptes et sur la gestion.
 
@@ -566,8 +566,8 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 L’organe de révision externe établit chaque année les rapports suivants:
 
-- a. un rapport sur les comptes annuels conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes[^22];
-- b. un rapport détaillé adressé à l’organe d’administration, établi conformément aux dispositions du code des obligations[^23] et aux exigences de l’autorité de surveillance;
+- a. un rapport sur les comptes annuels conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes[^23];
+- b. un rapport détaillé adressé à l’organe d’administration, établi conformément aux dispositions du code des obligations[^24] et aux exigences de l’autorité de surveillance;
 - c. un rapport sur les comptes annuels relevant du droit de la surveillance, établi conformément aux instructions de l’autorité de surveillance.
 
 <sup>2</sup> Il remet ses rapports à l’autorité de surveillance et à l’organe de révision interne.
@@ -643,13 +643,13 @@ L’autorité de surveillance et l’Autorité fédérale de surveillance des ma
 
 <sup>2</sup> L’autorité de surveillance et l’Autorité fédérale de surveillance des marchés financiers peuvent également coordonner leurs activités de surveillance en procédant à des échanges réguliers d’informations sur les entités soumises à leur surveillance.
 
-###### Art. 62a[^24] Données des assureurs
+###### Art. 62a[^25] Données des assureurs
 
 <sup>1</sup>
 
 Les données par assuré qui doivent être transmises par les assureurs conformément à l’art. 35, al. 2, LSAMal servent à:
 
-- a. surveiller l’application uniforme de la LAMal[^25] et de la LSAMal;
+- a. surveiller l’application uniforme de la LAMal[^26] et de la LSAMal;
 - b. garantir l’égalité de traitement des assurés;
 - c. garantir que les différences de primes correspondent aux différences de coûts cantonales et régionales et que les ressources de l’assurance sociale sont exclusivement affectées aux buts de celle-ci;
 - d. examiner les primes des assureurs afin de garantir que la prime appliquée corresponde à la prime approuvée;
@@ -664,11 +664,11 @@ Les assureurs transmettent régulièrement à l’autorité de surveillance, en 
   données sociodémographiques:
   - 1. code de liaison,
   - 2. âge, sexe et lieu de résidence,
-  - 3. groupe de risques au sens de l’art. 11 de l’ordonnance du 19 octobre 2016 sur la compensation des risques (OCoR)[^26] et répartition des assurés en groupes de coûts pharmaceutiques au sens de l’art. 12 OCoR;
+  - 3. groupe de risques au sens de l’art. 11 de l’ordonnance du 19 octobre 2016 sur la compensation des risques (OCoR)[^27] et répartition des assurés en groupes de coûts pharmaceutiques au sens de l’art. 12 OCoR;
 - b.
   données sur la couverture d’assurance:
   - 1. début et fin de couverture,
-  - 2. propriétés de la prime, telles que champ territorial d’activité de l’assureur, région de prime, catégorie des formes particulières d’assurance au sens des art. 93 à 101 OAMal[^27], forme d’assurance, désignation du modèle d’assurance et son abréviation, appartenance de la personne assurée à un ménage comportant plusieurs enfants ou jeunes adultes, barème de primes dans l’assurance avec bonus, hauteur de la franchise et couverture des accidents,
+  - 2. propriétés de la prime, telles que champ territorial d’activité de l’assureur, région de prime, catégorie des formes particulières d’assurance au sens des art. 93 à 101 OAMal[^28], forme d’assurance, désignation du modèle d’assurance et son abréviation, appartenance de la personne assurée à un ménage comportant plusieurs enfants ou jeunes adultes, barème de primes dans l’assurance avec bonus, hauteur de la franchise et couverture des accidents,
   - 3. indication du montant de la prime avec et sans la contribution du canton, supplément de prime au sens de l’art. 8 OAMal, réductions de primes et autres rabais,
   - 4. indication si la couverture d’assurance au sens de l’art. 3, al. 4, LAMal est suspendue ou non,
   - 5. indication si l’assuré est soumis à la compensation des risques ou non,
@@ -774,7 +774,7 @@ La modification d’autres actes est réglée en annexe 2.
 
 Avant la date visée à l’al. 4, les assureurs dont les réserves n’atteignent pas le niveau minimal doivent respecter les conditions suivantes:
 
-- a. disposer des réserves de sécurité visées à l’art. 78, al. 4, OAMal[^28] dans sa version du 26 avril 2006[^29];
+- a. disposer des réserves de sécurité visées à l’art. 78, al. 4, OAMal[^29] dans sa version du 26 avril 2006[^30];
 - b. disposer d’une réassurance s’ils assurent moins de 50 000 personnes dans l’assurance obligatoire des soins.
 
 <sup>6</sup> L’assureur porte le règlement de placement à la connaissance de l’autorité de surveillance dans les deux ans qui suivent l’entrée en vigueur de la présente ordonnance.
@@ -791,7 +791,7 @@ Annexe 1
 
 (art. 30*a*, al. 2)
 
-# Formule du calcul de l’écart-type<sup>[^30]</sup>
+# Formule du calcul de l’écart-type<sup>[^31]</sup>
 
 Annexe 2
 
@@ -801,7 +801,7 @@ Annexe 2
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^31]
+...[^32]
 
 [^1]: RS 832.12
 [^2]: RS 832.102
@@ -824,13 +824,14 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^19]: RS 832.102
 [^20]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
 [^21]: RS 220
-[^22]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
-[^23]: RS 220
-[^24]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 814).
-[^25]: RS 832.10
-[^26]: RS 832.112.1
-[^27]: RS 832.102
+[^22]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 195).
+[^23]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
+[^24]: RS 220
+[^25]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 814).
+[^26]: RS 832.10
+[^27]: RS 832.112.1
 [^28]: RS 832.102
-[^29]: RO 2006 1717
-[^30]: Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), la formule du calcul de l’écart-type n’est pas publiée dans le RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie.
-[^31]: Les mod. peuvent être consultées au RO 2015 5165.
+[^29]: RS 832.102
+[^30]: RO 2006 1717
+[^31]: Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), la formule du calcul de l’écart-type n’est pas publiée dans le RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie.
+[^32]: Les mod. peuvent être consultées au RO 2015 5165.
