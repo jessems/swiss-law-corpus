@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.200"
 title: "Landwirtschaftsgesetz des Kantons Aargau"
 lang: "de"
-version: "2019-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/2698/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/3469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1584"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz des Kantons Aargau
 
 (LwG AG)
 
-Vom 13.12.2011 (Stand 01.05.2019)
+Vom 13.12.2011 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -61,9 +61,11 @@ beschliesst:
 
 ###### § 5 c) Kostenbeteiligung
 
-<sup>1</sup> Nutzniessende von Leistungen gemäss § 4 Abs. 1 lit. d–h sind an den Kosten zu beteiligen. Der Regierungsrat regelt deren Kostenanteil durch Verordnung; er berücksichtigt dabei den Anteil des öffentlichen Interesses an der Leistung.
+<sup>1</sup> Nutzniessende von Leistungen gemäss § 4 Abs. 1 lit. d–h sind an den Kosten zu beteiligen. Der Regierungsrat legt den für die Gebührenerhebung massgebenden Kostenanteil durch Verordnung fest; er berücksichtigt dabei den Anteil des öffentlichen Interesses an der Leistung. \*
 
 <sup>2</sup> Die Kostenbeteiligung in der beruflichen Grundbildung, der höheren Berufsbildung und der Weiterbildung gemäss § 4 Abs. 1 lit. a–c richtet sich nach den Bestimmungen des GBW.
+
+<sup>3</sup> Erfolgen die Leistungen weitestgehend im öffentlichen Interesse, namentlich im Zusammenhang mit der Förderung einer klima-, umwelt- und ressourcenschonenden Landwirtschaft oder mit dem Tierwohl, sind diese unentgeltlich. \*
 
 ###### § 6 d) Organisation
 
@@ -587,12 +589,16 @@ Schmid
 | 26.06.2018 | 01.05.2019 | Titel 8<sup>bis</sup>. | eingefügt | 2019/2-01 |
 | 26.06.2018 | 01.05.2019 | § 58a | eingefügt | 2019/2-01 |
 | 26.06.2018 | 01.05.2019 | § 58b | eingefügt | 2019/2-01 |
+| 19.09.2023 | 01.07.2024 | § 5 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 5 Abs. 3 | eingefügt | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2011 | 01.08.2012 | Erstfassung | 2012/4-03 |
+| § 5 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 5 Abs. 3 | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | § 8 Abs. 2 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
 | § 11 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 19 Abs. 1 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
