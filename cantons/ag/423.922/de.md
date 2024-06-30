@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.922"
 title: "Verordnung über den Instrumentalunterricht an den Mittelschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.922/versions/2855/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.922/versions/3735/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1797"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Instrumentalunterricht an den Mittelschulen
 
-Vom 03.05.2017 (Stand 01.08.2020)
+Vom 03.05.2017 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -78,24 +78,11 @@ beschliesst:
 
 <sup>1</sup> Die Anmeldung für das Freifach Instrumentalunterricht erfolgt schriftlich und für ein ganzes Schuljahr. Sie gilt für ein halbes Schuljahr in der Abschlussklasse des Gymnasiums und der Fachmittelschule sowie in der Abschlussklasse der schulischen Ausbildung der Handels- und der Informatikmittelschule. Sie ist verbindlich.
 
-###### § 9 Kostenbeteiligung
+###### § 9 \* …
 
-<sup>1</sup> Die Kostenbeteiligung einer Schülerin oder eines Schülers im Freifach Instrumentalunterricht beträgt für eine halbe Lektion pauschal Fr. 1'000.– pro Schuljahr respektive die Hälfte für ein halbes Schuljahr. \*
+###### § 10 \* …
 
-<sup>2</sup> Wer die Kostenbeteiligung nicht fristgerecht bezahlt, ist ab Beginn des jeweiligen Schuljahrs vom Besuch des Freifachs Instrumentalunterricht ausgeschlossen.
-
-<sup>3</sup> Auf Gesuch hin kann das BKS einzelnen Schülerinnen und Schülern in Härtefällen die Kostenbeteiligung ganz oder teilweise erlassen.
-
-###### § 10 Rückerstattung der Kostenbeteiligung
-
-<sup>1</sup> Die Schulleitung kann auf Gesuch hin die Kostenbeteiligung teilweise zurückerstatten bei
-
-- a) länger dauernder, unverschuldeter Absenz der Schülerin oder des Schülers,
-- b) Austritt einer Schülerin oder eines Schülers aus der Schule während des Schuljahrs.
-
-###### § 11 Unterrichtsausfall
-
-<sup>1</sup> Fällt eine Unterrichtslektion wegen eines Schulanlasses oder infolge Krankheit oder Unfall der Schülerin beziehungsweise des Schülers oder der Lehrperson aus, erfolgt keine teilweise Rückerstattung der Kostenbeteiligung.
+###### § 11 \* …
 
 # 4. … \*
 
@@ -148,6 +135,9 @@ Trivigno
 | 25.09.2019 | 01.08.2020 | § 7 Abs. 1, lit. a), 3. | aufgehoben | 2020/9-03 |
 | 25.09.2019 | 01.08.2020 | § 7 Abs. 3 | geändert | 2020/9-03 |
 | 25.09.2019 | 01.08.2020 | § 9 Abs. 1 | geändert | 2020/9-03 |
+| 13.03.2024 | 01.07.2024 | § 9 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 10 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 11 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -170,7 +160,10 @@ Trivigno
 | § 7 Abs. 1, lit. b) | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | § 7 Abs. 1, lit. b) | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
 | § 7 Abs. 3 | 25.09.2019 | 01.08.2020 | geändert | 2020/9-03 |
+| § 9 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 9 Abs. 1 | 25.09.2019 | 01.08.2020 | geändert | 2020/9-03 |
+| § 10 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 11 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | Titel 4. | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | Titel 4. | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-15 |
 | § 11a | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
