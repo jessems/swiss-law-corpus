@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232780/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/241436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur les constructions (RELConstr.)
 
 Etat au
-1er octobre 2023
+1er juillet 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions (LConstr.), du 25 mars 19961);
@@ -1144,11 +1144,9 @@ Art. 37a43) 1En plus du nombre de places de stationnement à réaliser, des
 places de stationnement pour les véhicules d’entreprise ou des places
 d’autopartage peuvent être réalisées.
 
+L’équipement des places de stationnement des bâtiments à construire pour les
+voitures électriques est réglé par la législation sur l’énergie.
 2
-
-Le pré-équipement des places de stationnement des bâtiments à construire
-permettant la mise en place ultérieure de bornes de recharge électrique est réglé
-par la législation sur l’énergie.
 
 2
 
@@ -1198,13 +1196,14 @@ sont conformes à la norme VSS 40 291 (2019).
 
 Taxe de
 remplacement
+
 42)
 
-Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
-Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
+Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023 et A du 25
+mars 2024 (FO 2024 N° 13) avec effet au 1er juillet 2024
+43) Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 44) Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 45) Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
-43)
 
 17
 
@@ -1279,7 +1278,7 @@ Plan de situation
 
 46)
 
-Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
+Introduit par A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 48) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 49) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
@@ -1549,7 +1548,7 @@ Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
 58) Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et A du 22 décembre 2009 (FO 2009 N° 51)
 59) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-60) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+60) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 57)
 
 22
@@ -1633,7 +1632,7 @@ du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
 63) Teneur selon A du 17 décembre 2003 (FO 2003 N° 98) et A du 12 novembre 2014 (FO 2014
 N° 46) avec effet au 1er décembre 2014
 64) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-65) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+65) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 
 23
 
@@ -1706,7 +1705,7 @@ procédure simplifiée ayant recueilli l'accord des voisins;
 
 24
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 720.1
@@ -1769,8 +1768,8 @@ ouvrables dès réception du dossier complet, pour les projets soumis à la
 68)
 69)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 25
 
@@ -1847,11 +1846,11 @@ avec ou sans mise à l'enquête publique dans le cadre d'une procédure
 70)
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-72) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+72) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 73) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-74) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-75) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+74) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+75) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 71)
 
 26
@@ -1921,11 +1920,11 @@ qui relèvent de sa compétence et statue sur la demande de sanction préalable
 76)
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-78) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+78) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 79) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 80) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-81) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+81) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 77)
 
 27
@@ -1995,11 +1994,11 @@ Art. 7687)
 82)
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-84) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+84) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 85) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 86) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-87) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+87) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 83)
 
 28
@@ -2076,11 +2075,11 @@ ses plans qu'en se conformant à une nouvelle procédure.
 88)
 
 Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-90) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+90) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 91) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 92) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-93) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+93) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 89)
 
 29
@@ -2218,14 +2217,14 @@ Abrogé.
 97)
 
 Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
 99) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A du
 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020 (FO
 2020 N° 14) avec effet au 1er avril 2020
 100) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50), A du 12 novembre 2014 (FO 2014 N°
 46) avec effet au 1er décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet
 au 1er janvier 2018
-101) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014, A du
+101) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014, A du
 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A du 1er avril 2020 (FO
 2020 N° 14) avec effet au 1er avril 2020
 98)
@@ -2317,7 +2316,7 @@ par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et A 
 2020 (FO 2020 N° 14) avec effet au 1er avril 2020
 103) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
 104) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
-modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
 105) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 32
@@ -2750,7 +2749,7 @@ lorsqu’il n’y a pas de facteur de réduction ou au besoin net réduit lorsqu
 
 lorsqu’il n’y a pas de facteur de réduction ou au besoin net réduit lorsqu’il y en a.
 
-118) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1er octobre 2023
+118) Teneur selon A du 31 mai 2023 (FO 2023 N° 22) avec effet au 1 er octobre 2023
 
 38
 
