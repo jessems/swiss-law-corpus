@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convention du 9 septembre 1996 relative à la collecte, au dépôt et à la réception des déchets survenant en navigation rhénane et intérieure (avec annexes)"
 lang: "fr"
-version: "2023-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20231219/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20231219-fr-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20240701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>relative à la collecte, au dépôt et à la réception des déche
 
 Conclue à Strasbourg le 9 septembre 1996<br>Approuvée par l’Assemblée fédérale le 19 décembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 16 juillet 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 2009
 
-(État le 19 décembre 2023)
+(État le 1<sup>er</sup> juillet 2024)
 
 La République fédérale d’Allemagne,<br>le Royaume de Belgique,<br>la République française,<br>le Grand Duché de Luxembourg,<br>le Royaume des Pays-Bas,<br>la Confédération suisse,
 
@@ -52,6 +52,7 @@ Aux fins de l’application de la présente Convention les termes suivants dési
 - h) «bateau à passagers»: un bateau construit et aménagé pour le transport de passagers;
 - i) «navire de mer»: bateau admis à la navigation maritime ou côtière et affecté à titre principal à cette navigation;
 - j)[^5] «station de réception»: installation fixe ou mobile agréée par les autorités compétentes pour recueillir les déchets survenant à bord ou les vapeurs;
+- k) «conducteur»: personne qui assure la conduite du bâtiment;
 - l) «bâtiment motorisé»: bâtiment dont les moteurs principaux ou auxiliaires, à l’exclusion des moteurs des guindeaux d’ancres, sont des moteurs à combustion interne;
 - m) «gazole»: carburant exempté de droits de douane et d’autres droits et destiné aux bateaux de navigation intérieure;
 - n) «station d’avitaillement»: station où les bâtiments s’approvisionnent en gazole;
@@ -604,14 +605,26 @@ Lors du déchargement des restes ainsi que du dépôt et de la réception de dé
 
 <sup>(4)</sup> Le bâtiment ne peut poursuivre son voyage après le déchargement que lorsque le conducteur aura confirmé dans l’attestation de déchargement que la cargaison restante ainsi que les résidus de manutention ont été pris en charge.
 
-<sup>(5)</sup> Les dispositions du par. 4 ci-dessus ne s’appliquent pas aux bâtiments effectuant des transports exclusifs.
+(4*a*) Le bâtiment ne peut poursuivre son voyage après le déchargement qu’aux conditions suivantes:
+
+- – Une attestation de déchargement a été présentée par le destinataire de la cargaison ou, si le destinataire de la cargaison ou l’affréteur fait appel aux services d’une installation de manutention, par l’exploitant de l’installation de manutention (art. 7.08).
+- – Le conducteur a confirmé, par la signature de la partie 2 a) de l’attestation de déchargement, que toutes les mesures relatives au déchargement du bâtiment, telles qu’indiquées par le destinataire de la cargaison ou l’installation de manutention dans les cases 1 à 10, ont été exécutées. Cela comprend la désignation d’une station de réception pour la prise en charge des déchets ou des vapeurs du bâtiment (art. 7.01, par. 1).
+
+(4*b*) Pendant le voyage, le conducteur a l’obligation de déclarer par sa signature dans la partie 2 b) de l’attestation de déchargement:
+
+- – si de l’eau de lavage a été produite (lors du lavage pendant le voyage);
+- – la quantité d’eau de lavage produite à bord et son emplacement de stockage;
+- – s’il existait une cargaison suivante compatible après le départ de l’installation de manutention (art. 7.04, par. 3, let. c).
+
+<sup>(5)</sup> Pour les bâtiments qui effectuent des transports exclusifs ne s’appliquent que l’élimination et la prise en charge des résidus de manutention.
 
 <sup>(6)</sup>
 
-Lorsque les cales ou citernes:
+Si les cales ou les citernes à cargaison sont lavées et si l’eau de lavage produite ne peut être déversée dans la voie d’eau conformément aux standards de déchargement et aux exigences de l’appendice III relatives au dépôt et à la réception, le bateau ne peut poursuivre son voyage qu’après confirmation dans l’attestation de déchargement:
 
-- a) doivent être lavées et que les eaux de lavage ne peuvent pas être déversées dans la voie d’eau en vertu des standards de déchargement et des prescriptions de l’appendice III relatives au dépôt et à la réception, le bâtiment ne peut poursuivre son voyage que lorsque le conducteur aura confirmé dans l’attestation de déchargement que les eaux de lavage ont été prises en dépôt ou qu’une station de réception lui a été désignée;
-- b) doivent être dégazées en vertu des standards de dégazage visés à l’appendice IIIa, le bâtiment ne peut poursuivre son voyage que lorsque le conducteur aura confirmé dans l’attestation de déchargement que les citernes à cargaison ont été dégazées ou qu’une station de réception lui a été désignée pour le dégazage.
+- – que l’installation de manutention a pris en charge l’eau de lavage, ou
+- – qu’une station de réception a été désignée au conducteur, et
+- – que le conducteur a indiqué si les cales ou les citernes à cargaison seront lavées pendant le voyage.
 
 <sup>(7)</sup>
 
@@ -685,15 +698,20 @@ Dans le cas:
 
 En outre, les responsables visés dans la phrase 1 ci-avant doivent restituer une cale lavée ou une citerne à cargaison lavée et/ou dégazée, si celle‑ci était dans un état lavé ou dégazé avant le chargement, conformément à l’accord au sens de l’art. 7.02 par. 2.
 
-<sup>(3)</sup>
-
-Les par. 1 et 2 ci-dessus s’appliquent avec les exceptions suivantes:
-
-- a) Les par. 1 et 2 ci-dessus ne s’appliquent pas aux cales et citernes à cargaison de bâtiments effectuant des transports exclusifs pour autant que lors d’un chargement suivant, les vapeurs au sens de l’appendice IIIa soient recueillies par l’installation de manutention et ne soient pas libérées dans l’atmosphère. Le transporteur doit être en mesure de fournir un justificatif écrit.
-- b) Le par. 2 ne s’applique pas aux cales et citernes à cargaison de bâtiments effectuant des transports compatibles pour autant que lors d’un chargement suivant, les vapeurs au sens de l’appendice IIIa soient recueillies par l’installation de manutention et ne soient pas libérées dans l’atmosphère. Le transporteur doit être en mesure de fournir un justificatif écrit. Dans ce cas doit être cochée la case 6b) de l’attestation de déchargement. Le justificatif doit être conservé à bord jusqu’au déchargement de la cargaison suivante compatible.
-- c) Si la cargaison suivante n’est pas encore connue au moment du déchargement, mais qu’il s’agira selon toute vraisemblance d’une cargaison compatible, l’application du par. 2 peut être reportée. L’affréteur (en cas de cargaison liquide) ou le destinataire de la cargaison (en cas de cargaison sèche) doit désigner à titre provisoire une station de réception pour l’eau de lavage ou pour un dégazage, qui doit être inscrite dans l’attestation de déchargement. En outre doit être cochée la case 6c) de l’attestation de déchargement. L’indication de la quantité au numéro 9 n’est pas nécessaire.
-- Si la compatibilité de la cargaison suivante est établie et peut être démontrée avant que le transporteur ne gagne la station de réception indiquée dans l’attestation de déchargement, cela doit être indiqué au numéro 13 de l’attestation de déchargement. Dans ce cas, un lavage ou un dégazage n’est pas nécessaire. Si tel n’est pas le cas, les dispositions relatives au lavage ou au dégazage sont pleinement applicables.
+- (3) a) Les par. 1 et 2 ci-dessus ne s’appliquent pas aux cales et citernes à cargaison de bâtiments effectuant des transports exclusifs pour autant que lors d’un chargement suivant, les vapeurs au sens de l’appendice III*a* soient recueillies par l’installation de manutention et ne soient pas libérées dans l’atmosphère. Le transporteur doit être en mesure de fournir un justificatif écrit. Dans ce cas doit être cochée la case 6a) de l’attestation de déchargement. Le justificatif doit être conservé à bord.
+- b) Le paragraphe 2 ne s’applique pas aux cales et citernes à cargaison de bâtiments effectuant des transports compatibles pour autant que lors d’un chargement suivant, les vapeurs au sens de l’Appendice IIIa soient recueillies par l’installation de manutention et ne soient pas libérées dans l’atmosphère. Le transporteur doit être en mesure de fournir un justificatif écrit. Dans ce cas doit être cochée la case 6b) de l’attestation de déchargement. Le justificatif doit être conservé à bord jusqu’au déchargement de la cargaison suivante compatible.
+-
+  Les dispositions de l’appendice IIIa ne s’appliquent plus si le conducteur peut, une fois le chargement terminé et avant de quitter l’installation de manutention, démontrer:
+  - – que, pour chaque citerne à cargaison séparée, les trois cargaisons suivantes étaient constituées d’un produit qui ne tombe pas sous l’interdiction énoncée à l’appendice IIIa, si ces citernes étaient remplies au moins à 50 %, ou
+  - – que chaque citerne à cargaison séparée était remplie au moins à 95 % d’un produit qui ne tombe pas sous une interdiction énoncée à l’appendice IIIa, ou
+  - – que les vapeurs ont été recueillies dans les conditions prévues à l’appendice IIIa.
+- c) Si la cargaison suivante n’est pas encore connue au moment du déchargement, mais qu’il s’agira selon toute vraisemblance d’une cargaison compatible, l’application du paragraphe 2 peut être reportée. L’affréteur (en cas de cargaison liquide) ou le destinataire de la cargaison (en cas de cargaison sèche) doit désigner à titre provisoire une station de réception pour l’eau de lavage ou pour un dégazage, qui doit être inscrite dans l’attestation de déchargement. En outre doit être cochée la case 6c) de l’attestation de déchargement. Si la compatibilité de la cargaison suivante est établie et peut être démontrée avant que le transporteur ou le conducteur ne gagne la station de réception indiquée dans l’attestation de déchargement, cela doit être indiqué au numéro 13 de l’attestation de déchargement. Et si, lors d’un chargement suivant, il est possible de recueillir les vapeurs dont la libération dans l’atmosphère est interdite conformément à l’appendice IIIa (tableaux I à III), le conducteur l’indique au numéro 13 de la partie 2 b) de l’attestation de déchargement. Dans ce cas, un lavage ou un dégazage n’est pas nécessaire. Si tel n’est pas le cas, les dispositions relatives au lavage ou au dégazage sont pleinement applicables.
 - Le justificatif concernant la cargaison suivante compatible doit être conservé à bord jusqu’au déchargement de la cargaison suivante compatible.
+-
+  Les dispositions de l’appendice IIIa ne s’appliquent plus si le conducteur peut, une fois le chargement terminé et avant de quitter l’installation de manutention, démontrer:
+  - – que, pour chaque citerne à cargaison séparée, les trois cargaisons suivantes étaient constituées d’un produit qui ne tombe pas sous l’interdiction énoncée à l’appendice IIIa, si ces citernes étaient remplies au moins à 50 %, ou
+  - – que chaque citerne à cargaison séparée était remplie au moins à 95 % d’un produit qui ne tombe pas sous une interdiction énoncée à l’appendice IIIa, ou
+  - – que les vapeurs ont été recueillies dans les conditions prévues à l’appendice IIIa.
 
 <sup>(4)</sup> Si, à l’issue de la durée de déchargement ou des jours de staries convenus, le destinataire de la cargaison ou l’affréteur ne restitue pas le bâtiment conformément aux dispositions du présent article et de l’art. 7.03 ci‑dessus, le transporteur peut mettre ou faire mettre le bâtiment dans l’état prescrit. Tous les frais occasionnés, y compris notamment les frais de surestaries, pour autant qu’ils ne sont pas imputables au transporteur, sont à la charge du destinataire de la cargaison ou de l’affréteur.
 
@@ -737,7 +755,11 @@ Lorsque l’affréteur ou le destinataire de la cargaison fait appel aux service
 
 ###### Art. 7.09 Documents de transport
 
-L’affréteur mentionne dans le contrat de transport et dans les documents de transport le nom et le numéro à quatre chiffres selon l’appendice III de chaque catégorie de matières qu’il a remise au transport.
+L’affréteur fournit les informations suivantes dans le contrat de transport et dans les documents de transport:
+
+- – le nom et le numéro à quatre chiffres selon l’appendice III de chaque catégorie de matières qu’il a remise au transport, et
+- – le numéro ONU selon l’appendice III*a*, et
+- – la valeur AVFL variable (en raison de la composition du mélange), si elle ne figure pas dans la colonne 3 des tableaux I à III de l’appendice III*a*.
 
 ## Partie C Collecte, dépôt et réception d’autres déchets survenant<br>lors de l’exploitation du bâtiment
 
@@ -840,6 +862,8 @@ Pour l’application des dispositions de la présente annexe qui résultent de l
 
 Les Parties contractantes peuvent convenir de dérogations aux dispositions de la présente annexe dans des cas individuels, pour autant que celles‑ci soient réputées équivalentes. Les dérogations doivent être approuvées par la Conférence des Parties Contractantes et peuvent être autorisées par les autorités compétentes avec effet immédiat pour le champ d’application défini et aux conditions définies.
 
+## Appendices[^19]
+
 Champ d’application le 13 octobre 2009
 
 | États parties | Ratification |  | Entrée en vigueur |  |
@@ -869,3 +893,4 @@ Champ d’application le 13 octobre 2009
 [^16]: Directive (UE) 2016/1629 du Parlement européen et du Conseil du 14 septembre 2016 établissant les prescriptions techniques applicables aux bateaux de navigation intérieure, modifiant la directive 2009/100/CE et abrogeant la directive 2006/87/CE.
 [^17]: Cf. Résolution CDNI 2013-II-5.
 [^18]: Pour autant qu’une évaluation effectuée à partir de la date mentionnée à la let. a) mène à la conclusion qu’il n’en résulte pas de problèmes. À défaut, l’interdiction est applicable à l’expiration d’une période de quatre ans à compter de la date visée à la let. a).
+[^19]: Les appendices I à V ne sont pas publiés dans le RO et le RS. Ils peuvent être consultés sur le site www.cdni-iwt.org > Documents > La Convention CDNI > Résolutions ou commandés auprès du dépositaire: Commission centrale pour la navigation du Rhin (CCNR), Palais du Rhin, 2 place de la République, F-67082 Strasbourg CEDEX.
