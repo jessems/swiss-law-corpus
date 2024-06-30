@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.111"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/2923/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/3524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/100"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getr
 
 (Gastgewerbeverordnung, GGV)
 
-Vom 25.03.1998 (Stand 01.01.2021)
+Vom 25.03.1998 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -112,11 +112,7 @@ beschliesst:
 
 <sup>3</sup> Der Zulassungsentscheid steht unter dem Vorbehalt der fristgerechten Zahlung der Prüfungsgebühr. \*
 
-###### § 10a \* Einzahlung Prüfungsgebühr
-
-<sup>1</sup> Die Prüfungsgebühr ist nach dem Zulassungsentscheid zu entrichten.
-
-<sup>2</sup> Die einbezahlte Prüfungsgebühr verfällt, wenn die Prüfung ohne fristgerechte Abmeldung oder nachgewiesenem Verhinderungsgrund gemäss Merkblatt (§ 9 Abs. 3) nicht angetreten wird.
+###### § 10a \* …
 
 ###### § 10b \* Termine
 
@@ -197,7 +193,7 @@ beschliesst:
 
 <sup>2</sup> Der Entscheid wird der ausweistragenden Person schriftlich eröffnet.
 
-<sup>3</sup> Das Anerkennungsverfahren ist kostenlos.
+<sup>3</sup> Das Anerkennungsverfahren ist unentgeltlich. \*
 
 ###### § 19 Ergänzungsprüfung
 
@@ -231,14 +227,14 @@ beschliesst:
 
 ###### § 23 Gebühren
 
-<sup>1</sup> Es gelten folgende Gebührenansätze:
+<sup>1</sup> Die Gemeinderäte erheben folgende Gebühren: \*
 
 - a) Für die Bearbeitung der Meldung über die dauerhafte Aufnahme der Wirtetätigkeit
 - b) Für die Bearbeitung der Meldung von Änderungen in der Betriebsführung
-- c) Für die Abnahme der Wirtefachprüfung pro Prüfungsfach der Haupt-, Nach- und Ergänzungsprüfung
-- d) \* Für die Prüfung von Gesuchen für den Kleinhandel mit Spirituosen nach Aufwand
+- c) \* …
+- d) \* …
 - e) \* Für die Prüfung von Gesuchen auf Verlängerung der Öffnungszeit, wenn diese nicht Bestandteil eines Baubewilligungsverfahrens sind
-- f) \* Für die Festsetzung der Alkoholabgabe nach Ermessen infolge Nichtdeklarierung des Spirituosenumsatzes (§ 24 Abs. 2<sup>ter</sup>)
+- f) \* …
 
 ###### § 24 Alkoholabgabe
 
@@ -272,24 +268,9 @@ beschliesst:
 
 # 6. Schluss- und Übergangsbestimmungen
 
-###### § 26 Aufhebung geltenden Rechts
+###### § 26 \* …
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-
-- a) die Bestimmungen der Verordnung zum Wirtschaftsgesetz vom 16. August 1976[^2] mit Ausnahme von §§ 13–18 sowie § 31 Abs. 2 lit. b und lit. c;
-- b) die Verordnung über die Fremdenkontrolle in Hotels und Gasthöfen (Tavernenwirtschaften) vom 18. Februar 1965[^3];
-- c) die Verordnung über die Wirtefachprüfung zum Erwerb des gastgewerblichen Fähigkeitsausweises (Wirteprüfungsverordnung) vom 1. Juni 1992[^4];
-- d) § 6 der Vollziehungsverordnung zum Bundesgesetz über Ordnungsbussen im Strassenverkehr vom 20. November 1972[^5].
-
-###### § 27 Änderung geltenden Rechts
-
-<sup>1</sup> Die Verordnung zum Wirtschaftsgesetz vom 16. August 1976[^6] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
-
-<sup>2</sup> Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 8. November 1982[^7] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
+###### § 27 \* …
 
 ###### § 28 \* …
 
@@ -301,7 +282,7 @@ beschliesst:
 
 ###### § 29 Publikation; Inkrafttreten
 
-<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen mit dem Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^8] am 1. Mai 1998 in Kraft.
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen mit dem Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^2] am 1. Mai 1998 in Kraft.
 
 Aarau, 25. März 1998
 
@@ -380,6 +361,14 @@ Pfirter
 | 21.10.2020 | 01.01.2021 | § 24 Abs. 2<sup>bis</sup> | eingefügt | 2020/15-16 |
 | 21.10.2020 | 01.01.2021 | § 24 Abs. 2<sup>ter</sup> | eingefügt | 2020/15-16 |
 | 21.10.2020 | 01.01.2021 | § 28a | eingefügt | 2020/15-16 |
+| 13.03.2024 | 01.07.2024 | § 10a | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 18 Abs. 3 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 23 Abs. 1 | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 23 Abs. 1, lit. c) | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 23 Abs. 1, lit. d) | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 23 Abs. 1, lit. f) | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 27 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -411,6 +400,7 @@ Pfirter
 | § 10 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 10 Abs. 3 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
 | § 10a | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 10a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 10b | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 10c | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 17 Abs. 2 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
@@ -423,13 +413,18 @@ Pfirter
 | § 18 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 18 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 18 Abs. 1 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 18 Abs. 3 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 19 Abs. 1 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
 | § 22 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 22 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 22 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 23 Abs. 1 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 23 Abs. 1, lit. c) | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 23 Abs. 1, lit. d) | 01.07.2015 | 01.09.2015 | geändert | 2015/4-03 |
+| § 23 Abs. 1, lit. d) | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 23 Abs. 1, lit. e) | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 23 Abs. 1, lit. f) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 23 Abs. 1, lit. f) | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 24 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 24 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 24 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
@@ -441,15 +436,11 @@ Pfirter
 | § 24 Abs. 2<sup>bis</sup> | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 24 Abs. 2<sup>ter</sup> | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 24a | 01.07.2015 | 01.09.2015 | eingefügt | 2015/4-03 |
+| § 26 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 27 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 28 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 462 |
 | § 28 | 02.11.2016 | 01.01.2017 | aufgehoben | 2016/7-39 |
 | § 28a | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 
 [^1]: SAR 970.100
-[^2]: AGS Bd. 9 S. 314; aufgehoben (AGS 2000 S. 307)
-[^3]: AGS Bd. 6 S. 238
-[^4]: AGS Bd. 14 S. 83
-[^5]: AGS Bd. 8 S. 360; aufgehoben (AGS 2007 S. 543)
-[^6]: AGS Bd. 9 S. 314; aufgehoben (AGS 2000 S. 307)
-[^7]: AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109; 1996 S. 79; 1997 S. 69 (SAR 153.111)
-[^8]: SAR 970.100
+[^2]: SAR 970.100
