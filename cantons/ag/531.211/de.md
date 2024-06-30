@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.211"
 title: "Verordnung über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2023-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.211/versions/3348/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.211/versions/3752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33505"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeiverordnung, PolV)
 
-Vom 26.05.2021 (Stand 01.11.2023)
+Vom 26.05.2021 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung, Art. 38 des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997[^1], Art. 42 Abs. 2 und 44 des Bundesgesetzes über explosionsgefährliche Stoffe (Sprengstoffgesetz, SprstG) vom 25. März 1977[^2], Art. 8 des Bundesgesetzes über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (NISSG) vom 16. Juni 2017[^3], § 12 Abs. 2 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^4], § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^5], § 30 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^6], § 7a des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^7], § 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^8], § 8 Abs. 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^9], § 9 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^10], die §§ 25 Abs. 3 und 26 Abs. 2 des Dekrets über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^11] und § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^12], \*
+gestützt auf § 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung, Art. 38 des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997[^1], Art. 42 Abs. 2 und 44 des Bundesgesetzes über explosionsgefährliche Stoffe (Sprengstoffgesetz, SprstG) vom 25. März 1977[^2], § 12 Abs. 2 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^3], § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^4], § 30 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^5], § 7a des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^6], § 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^7], § 8 Abs. 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^8] sowie § 9 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^9], \*
 
 beschliesst:
 
@@ -217,7 +217,7 @@ beschliesst:
 
 <sup>2</sup> Die erhobenen Daten dürfen nur für den vorgesehenen Zweck verwendet werden. Die Kantonspolizei hat die Datensicherheit zu gewährleisten.
 
-<sup>3</sup> Die Anordnung einer optisch-elektronischen Überwachung ist sowohl vor Ort gemäss § 36a Abs. 4 PolG als auch durch Allgemeinverfügung gemäss § 26 Abs. 2 lit. c des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^13] öffentlich bekannt zu machen.
+<sup>3</sup> Die Anordnung einer optisch-elektronischen Überwachung ist sowohl vor Ort gemäss § 36a Abs. 4 PolG als auch durch Allgemeinverfügung gemäss § 26 Abs. 2 lit. c des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^10] öffentlich bekannt zu machen.
 
 <sup>4</sup> Die Kantonspolizei bringt Allgemeinverfügungen gemäss Absatz 3 den Standortgemeinden der optisch-elektronischen Anlagen sowie den örtlich zuständigen Chefinnen und Chefs der Polizeikräfte der Gemeinden zur Kenntnis.
 
@@ -276,14 +276,14 @@ beschliesst:
 
 - a) Organe und Personal der vom Kanton beherrschten Aktiengesellschaften,
 - b) Organe und Personal der selbständigen kantonalen Anstalten und der selbständigen interkantonalen Anstalten mit Sitz im Kanton Aargau,
-- c) Organe und Personal der Fachstellen gemäss § 41a Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^14],
-- d) Organe und Personal der Beratungsstellen gemäss § 2 der Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten (VOH) vom 27. April 2011[^15].
+- c) Organe und Personal der Fachstellen gemäss § 41a Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^11],
+- d) Organe und Personal der Beratungsstellen gemäss § 2 der Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten (VOH) vom 27. April 2011[^12].
 
 <sup>3</sup> Die beratenden Dienstleistungen sind für alle Zielgruppen gemäss Absatz 1 unentgeltlich. Präventive Dienstleistungen sind für alle Zielgruppen gemäss Absatz 1 unentgeltlich, ausgenommen für die kommunalen und regionalen Behördenmitglieder und Mitarbeitenden. Diese haben die damit verbundenen Kosten zu übernehmen.
 
 <sup>4</sup> Die Zielgruppen gemäss Absatz 2 haben die mit den beratenden und präventiven Dienstleistungen verbundenen Kosten zu übernehmen.
 
-<sup>5</sup> Die Gebühr für die Dienstleistungen der Angehörigen der Kantonspolizei gemäss den Absätzen 3 und 4 richtet sich nach § 75.
+<sup>5</sup> … \*
 
 # 4. Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
@@ -676,7 +676,7 @@ beschliesst:
 - g) Angaben zu Fallverbindungen zwischen Ereignissen (situative und auf materiellen oder elektronischen Spuren basierende Verbindungen),
 - h) Ereignisbilder,
 - i) Angaben zu Informationsquellen,
-- j) Prozesskontrollnummern gemäss Art. 8 Abs. 3 des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 2003[^16],
+- j) Prozesskontrollnummern gemäss Art. 8 Abs. 3 des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 2003[^13],
 - k) Informationen zu Zahlungsmitteln und zum Geldfluss,
 - l) Verfahrensdaten.
 
@@ -688,7 +688,7 @@ beschliesst:
 
 <sup>1</sup> Die Zugriffsberechtigung der Angehörigen der Kantonspolizei richtet sich nach § 45.
 
-# 8. Abgeltungen und Gebühren
+# 8. Abgeltungen \*
 
 ## 8.1. Abgeltung der lokalen Sicherheit
 
@@ -726,117 +726,45 @@ beschliesst:
 
 <sup>2</sup> Die Kantonspolizei und die Gemeinden regeln die Einzelheiten der Unterstützungsleistungen durch Vereinbarung.
 
-## 8.3. Gebühren der Kantonspolizei
+## 8.3. … \*
 
-###### § 72 Alarmanlagen
+###### § 72 \* …
 
-<sup>1</sup> Die Gebühren im Bereich des Alarmanlagewesens betragen:
+###### § 73 \* …
 
-- a) Anschluss an das Alarmnetz
-- b) Jährliche Abonnementsgebühr
-- c) Anpassung von polizeilichen Alarmplänen
-- d) Einsatzkosten bei einem Fehlalarm
+###### § 74 \* …
 
-<sup>2</sup> Die Mehrwertsteuer ist in diesen Ansätzen inbegriffen.
+###### § 75 \* …
 
-<sup>3</sup> Wird eine Gebühr gemäss Absatz 1 lit. d entrichtet, leistet die Kantonspolizei den Polizeikräften der Gemeinden folgende Vergütung:
+###### § 76 \* …
 
-- a) beim gemeinsamen Ausrücken der Polizeikräfte der Gemeinden und der Kantonspolizei
-- b) beim alleinigen Ausrücken der Polizeikräfte der Gemeinden
+###### § 77 \* …
 
-<sup>4</sup> Rechnungsstellerin der Gebühr gemäss Absatz 1 ist in allen Fällen die Kantonspolizei.
+###### § 78 \* …
 
-###### § 73 Personen- und Passkontrollen
+###### § 79 \* …
 
-<sup>1</sup> Die Gebühren für die Durchführung der Personen- und Passkontrollen auf Flugplätzen werden der Betreiberin oder dem Betreiber des Flugplatzes auferlegt und betragen:
+###### § 80 \* …
 
-- a) pro Einsatz während des Tages (Einsatzbeginn ab 6.00 Uhr)
-- b) pro Einsatz während der Nacht (Einsatzbeginn ab 20.00 Uhr) sowie an Sonn- und Feiertagen
+###### § 81 \* …
 
-###### § 74 Arbeitsbücher
+###### § 82 \* …
 
-<sup>1</sup> Die Gebühr für die Befreiung von der Pflicht zur Führung eines Arbeitsbuchs im Bereich der Kontrolle der Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführerinnen und Motorfahrzeugführer beträgt Fr. 30.–.
+###### § 83 \* …
 
-<sup>2</sup> Die Arbeitsbücher können bei der Kantonspolizei für Fr. 10.– bezogen werden.
+###### § 84 \* …
 
-<sup>3</sup> Die Mehrwertsteuer ist in diesen Ansätzen inbegriffen.
+###### § 85 \* …
 
-###### § 75 Verbrechensprävention und Bedrohungsmanagement
+## 8.4. … \*
 
-<sup>1</sup> Die Gebühr im Bereich der Kriminalprävention und des Bedrohungsmanagements beträgt Fr. 150.– pro Einsatzstunde und Beratungsperson. Teile einer Stunde werden anteilsmässig berechnet.
-
-###### § 76 Sportliche, kulturelle und weitere Anlässe
-
-<sup>1</sup> Die Gebühr für Einsatzkräfte der Kantonspolizei bei sportlichen, kulturellen oder anderen Anlässen beträgt Fr. 120.– pro Stunde und Einsatzkraft. Sie wird zu Lasten der Veranstalterin oder des Veranstalters erhoben. Teile einer Stunde werden anteilsmässig berechnet.
-
-<sup>2</sup> Bei gemeinnützigen Veranstaltungen oder bei Anlässen der Jugend- und Nachwuchsförderung kann das DVI auf die Kosten des Polizeieinsatzes Ermässigungen bis maximal 50 % gewähren. Bei jährlich mehrmals stattfindenden Sportveranstaltungen kann im Rahmen einer Vereinbarung eine Jahrespauschale festgelegt werden, die mindestens ein Viertel der effektiven Kosten ausmachen muss.
-
-<sup>3</sup> Die Gebühr für eine Bewilligung gemäss Art. 3a Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen beträgt je nach Aufwand Fr. 50.– bis Fr. 2'000.–.
-
-###### § 77 Verkehrsgutachten
-
-<sup>1</sup> Die Kosten der Polizei für Verkehrsgutachten werden nach Aufwand berechnet. Die Berechnung erfolgt nach dem Stundenansatz gemäss § 76 Abs. 1.
-
-###### § 78 Ausnahme- und Schwertransporte
-
-<sup>1</sup> Für die verkehrspolizeiliche Planung und Begleitung von Ausnahme- und Schwertransporten wird eine Gebühr von Fr. 150.– pro Stunde und Einsatzkraft erhoben. Teile einer Stunde werden anteilsmässig berechnet. Für den Hin- und Rückfahrtsweg wird eine Pauschale von Fr. 150.– verrechnet.
-
-###### § 79 Nukleartransporte
-
-<sup>1</sup> Die Gebühr für die sicherheitspolizeiliche Planung und Begleitung von Nukleartransporten (Castor) beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden anteilsmässig berechnet.
-
-###### § 80 Amts- und Rechtshilfe
-
-<sup>1</sup> Für ausserordentliche Dienstleistungen im Rahmen der Amts- und Rechtshilfe, wie gesonderte Gefangenentransporte, Mietausweisungen, wird eine Gebühr von Fr. 120.– pro Stunde und Einsatzkraft erhoben. Teile einer Stunde werden anteilsmässig berechnet.
-
-###### § 81 Ein- und Abstellen von Motorfahrzeugen
-
-<sup>1</sup> Für das Ein- und Abstellen von sichergestellten oder beschlagnahmten Motorfahrzeugen wird den fehlbaren Lenkerinnen und Lenkern eine Gebühr auferlegt. Diese beträgt pro Tag:
-
-- a) in Einstellgaragen: Fr. 8.– während den ersten drei Monaten, danach Fr. 3.–,
-- b) auf Abstellplätzen: Fr. 6.50 während den ersten drei Monaten, danach Fr. 3.–.
-
-###### § 82 Private Sicherheitsdienste
-
-<sup>1</sup> Die Gebühr für Leistungen im Bereich der privaten Sicherheitsdienste, wie die Bearbeitung von Bewilligungsgesuchen, Änderungen, Entzug von Bewilligungen, Bearbeitung von Meldungen zu Anstellungen von Personen mit Sicherheitsaufgaben, beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden anteilsmässig berechnet.
-
-###### § 83 Waffen
-
-<sup>1</sup> Für die Abnahme von Prüfungen, die Erteilung von Bewilligungen und die Beschlagnahme sowie das Aufbewahren von Waffen werden die Gebühren gemäss Art. 55 der Verordnung über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) vom 2. Juli 2008[^17] erhoben.
-
-<sup>2</sup> Bei abgelehnten Gesuchen wird jene Gebühr erhoben, die für die nachgesuchte Bewilligung berechnet wird.
-
-<sup>3</sup> Besondere Aufwendungen und Auslagen werden zusätzlich in Rechnung gestellt.
-
-###### § 84 Explosionsgefährliche Stoffe
-
-<sup>1</sup> Die Kantonspolizei erhebt für ihre Amtshandlungen Gebühren gemäss Art. 113–116 der Verordnung über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV) vom 27. November 2000[^18].
-
-<sup>2</sup> Die Gebühr wird innerhalb des bundesrechtlichen Rahmens nach Aufwand festgelegt. Pro Stunde Aufwand werden durchschnittlich Fr. 120.– berechnet.
-
-<sup>3</sup> Für die Ausstellung einer Zuverlässigkeitsbescheinigung gemäss Art. 55 Abs. 1 lit. b SprstV wird eine Gebühr von Fr. 30.– erhoben.
-
-###### § 85 Kanzleigebühren
-
-<sup>1</sup> Die Kanzleigebühren für die Erstellung von Kopien von Unfallrapporten und anderen Anzeigesachen und deren Abgabe an Versicherungsgesellschaften und weitere Berechtigte betragen:
-
-- a) für 1–5 Seiten Fr. 40.–,
-- b) für jede weitere Seite Fr. 5.–,
-- c) höchstens Fr. 330.–.
-
-<sup>2</sup> Die Mehrwertsteuer ist in diesen Ansätzen inbegriffen.
-
-## 8.4. Mehrwertsteuer
-
-###### § 86 Grundsatz
-
-<sup>1</sup> Die gemäss bundesrechtlichen Bestimmungen zu entrichtende Mehrwertsteuer ist, wo nicht ausdrücklich vermerkt, in den Ansätzen gemäss den §§ 71–85 nicht enthalten.
+###### § 86 \* …
 
 # 9. Übergangs- und Schlussbestimmungen
 
 ###### § 87 Disziplinarwesen
 
-<sup>1</sup> Disziplinarstrafen gemäss § 18 der bisherigen Verordnung über den Dienst des Polizeikorps (Dienstreglement) vom 11. Oktober 1976[^19], die vor Inkrafttreten dieser Verordnung ausgesprochen worden sind, werden gemäss bisherigem Recht vollzogen.
+<sup>1</sup> Disziplinarstrafen gemäss § 18 der bisherigen Verordnung über den Dienst des Polizeikorps (Dienstreglement) vom 11. Oktober 1976[^14], die vor Inkrafttreten dieser Verordnung ausgesprochen worden sind, werden gemäss bisherigem Recht vollzogen.
 
 <sup>2</sup> Disziplinaruntersuchungen gemäss § 19 des bisherigen Dienstreglements, die beim Inkrafttreten dieser Verordnung noch hängig sind, werden nicht weitergeführt.
 
@@ -882,6 +810,26 @@ i.V. Meier
 | 30.08.2023 | 01.11.2023 | Ingress | geändert | 2023/09-05 |
 | 30.08.2023 | 01.11.2023 | Titel 6<sup>bis</sup> | eingefügt | 2023/09-05 |
 | 30.08.2023 | 01.11.2023 | § 43<sup>bis</sup> | eingefügt | 2023/09-05 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 25 Abs. 5 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 8. | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 8.3. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 72 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 73 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 74 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 75 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 76 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 77 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 78 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 79 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 80 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 81 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 82 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 83 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 84 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 85 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | Titel 8.4. | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 86 | aufgehoben | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -889,25 +837,40 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 26.05.2021 | 01.07.2021 | Erstfassung | 2021/07-12 |
 | Ingress | 30.08.2023 | 01.11.2023 | geändert | 2023/09-05 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 25 Abs. 5 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | Titel 6<sup>bis</sup> | 30.08.2023 | 01.11.2023 | eingefügt | 2023/09-05 |
 | § 43<sup>bis</sup> | 30.08.2023 | 01.11.2023 | eingefügt | 2023/09-05 |
+| Titel 8. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Titel 8.3. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 72 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 73 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 74 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 75 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 76 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 77 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 78 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 79 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 80 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 81 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 82 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 83 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 84 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 85 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| Titel 8.4. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 86 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 
 [^1]: SR 514.54
 [^2]: SR 941.41
-[^3]: SR 814.71
-[^4]: SAR 150.700
-[^5]: SAR 165.100
-[^6]: SAR 251.200
-[^7]: SAR 531.200
-[^8]: SAR 533.100
-[^9]: SAR 991.100
-[^10]: SAR 165.130
-[^11]: SAR 221.150
-[^12]: SAR 661.110
-[^13]: SAR 271.200
-[^14]: SAR 851.200
-[^15]: SAR 255.113
-[^16]: SR 363
-[^17]: SR 514.541
-[^18]: SR 941.411
-[^19]: SAR 531.111
+[^3]: SAR 150.700
+[^4]: SAR 165.100
+[^5]: SAR 251.200
+[^6]: SAR 531.200
+[^7]: SAR 533.100
+[^8]: SAR 991.100
+[^9]: SAR 165.130
+[^10]: SAR 271.200
+[^11]: SAR 851.200
+[^12]: SAR 255.113
+[^13]: SR 363
+[^14]: SAR 531.111
