@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.112"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.112/versions/2917/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.112/versions/3620/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33106"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 23.09.2020 (Stand 01.01.2021)
+Vom 23.09.2020 (Stand 01.07.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 9 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1], die §§ 14 Abs. 2 und 4, 22 Abs. 3, 32 Abs. 1, 46 Abs. 1, 48 Abs. 2, 49 Abs. 2, 51 Abs. 3 und 55 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^2], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^3] sowie § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^4],
+gestützt auf § 9 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1], die §§ 14 Abs. 2 und 4, 22 Abs. 3, 32 Abs. 1, 46 Abs. 1, 48 Abs. 2, 49 Abs. 2, 51 Abs. 3 und 55 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^2] sowie § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^3], \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>3</sup> Die Bestimmungen dieser Verordnung gelten sinngemäss auch für Personen in Untersuchungs- oder Sicherheitshaft, soweit dies mit dem Haftzweck vereinbar ist und das Strafprozessrecht keine abweichenden Vorschriften enthält.
 
-<sup>4</sup> Die Bestimmungen des Bundesrechts über den Straf- und Massnahmenvollzug sowie die Vorschriften des Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^5] bleiben vorbehalten. Weitere Erlasse der Konkordatskonferenz des Strafvollzugskonkordats der Nordwest- und Innerschweiz sowie die Beschlüsse und Empfehlungen von Organen internationaler Organisationen werden zur Auslegung herangezogen.
+<sup>4</sup> Die Bestimmungen des Bundesrechts über den Straf- und Massnahmenvollzug sowie die Vorschriften des Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^4] bleiben vorbehalten. Weitere Erlasse der Konkordatskonferenz des Strafvollzugskonkordats der Nordwest- und Innerschweiz sowie die Beschlüsse und Empfehlungen von Organen internationaler Organisationen werden zur Auslegung herangezogen.
 
 # 2. Behörden und Zuständigkeiten
 
@@ -53,7 +53,7 @@ beschliesst:
 - d) der Einzug von ausgefällten Geldstrafen, Bussen und auferlegten Verfahrenskosten,
 - e) die Rechtshilfe im Rahmen des Vollzugs von Strafen und Massnahmen,
 - f) die Information von Personen, Institutionen und Amtsstellen, die mit der Behandlung, Betreuung oder Kontrolle von Personen im Straf- und Massnahmenvollzug betraut sind,
-- g) die Überwachung des Vollzugs der bei bedingten Strafen erteilten Weisungen (Art. 94 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937)[^6],
+- g) die Überwachung des Vollzugs der bei bedingten Strafen erteilten Weisungen (Art. 94 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937)[^5],
 - h) die Bewährungshilfe.
 
 <sup>3</sup> Als Rechtsmittelinstanz beurteilt das AJV Beschwerden gegen Entscheide der Leitungen der Vollzugsanstalten betreffend den Straf- und Massnahmenvollzug.
@@ -105,7 +105,7 @@ beschliesst:
 
 ###### § 10 5. Weitere Vollzugsanstalten
 
-<sup>1</sup> Das DVI entscheidet über den Fortbestand, den Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 EG StPO sowie den §§ 28 und 29 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^7] bleiben vorbehalten.
+<sup>1</sup> Das DVI entscheidet über den Fortbestand, den Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 EG StPO sowie den §§ 28 und 29 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^6] bleiben vorbehalten.
 
 ###### § 11 6. Psychiatrische Klinik Königsfelden und andere Massnahmenvollzugsanstalten
 
@@ -125,7 +125,7 @@ beschliesst:
 
 ###### § 13 2. Sicherung des Straf- und Massnahmenvollzugs
 
-<sup>1</sup> Zur Sicherung des Straf- und Massnahmenvollzugs können die urteilende Behörde oder das AJV auch eine Sicherheitsleistung der einzuweisenden Person anordnen. Die Art. 237–240 StPO[^8] gelten sinngemäss.
+<sup>1</sup> Zur Sicherung des Straf- und Massnahmenvollzugs können die urteilende Behörde oder das AJV auch eine Sicherheitsleistung der einzuweisenden Person anordnen. Die Art. 237–240 StPO[^7] gelten sinngemäss.
 
 ###### § 14 3. Vorladung
 
@@ -696,9 +696,9 @@ beschliesst:
 
 ###### § 75 e) Justizvollzugsanstalt Lenzburg und Jugendheim Aarburg
 
-<sup>1</sup> Das Disziplinarwesen für Gefangene der Justizvollzugsanstalt Lenzburg richtet sich nach der Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg[^9].
+<sup>1</sup> Das Disziplinarwesen für Gefangene der Justizvollzugsanstalt Lenzburg richtet sich nach der Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg[^8].
 
-<sup>2</sup> Das Disziplinarwesen für Insassen des Jugendheims Aarburg richtet sich nach der Verordnung über die Organisation des Jugendheims Aarburg[^10].
+<sup>2</sup> Das Disziplinarwesen für Insassen des Jugendheims Aarburg richtet sich nach der Verordnung über die Organisation des Jugendheims Aarburg[^9].
 
 ###### § 76 11. Austritt
 
@@ -808,13 +808,7 @@ beschliesst:
 
 # 12. Kosten
 
-###### § 94 1. Gebühren
-
-<sup>1</sup> Für die Behandlung eines Gesuchs um Gewährung gemeinnütziger Arbeit, der elektronischen Überwachung, des tageweisen Vollzugs oder der Halbgefangenschaft und für die Abbruchverfügungen werden nach Aufwand Gebühren von Fr. 50.– bis Fr. 250.– erhoben.
-
-<sup>2</sup> Auf begründetes Gesuch hin kann die Gebühr bis auf Fr. 20.– reduziert werden.
-
-<sup>3</sup> Wird das Gesuch zurückgezogen oder gegenstandslos, kann die Gebühr, wenn die Umstände es rechtfertigen, ganz oder teilweise erlassen werden.
+###### § 94 \* …
 
 ###### § 95 2. Vollzugskosten
 
@@ -856,7 +850,7 @@ beschliesst:
 
 <sup>5</sup> Den Kostenanteil beim Arbeitsexternat und Arbeits- und Wohnexternat legt das AJV gemäss der wirtschaftlichen Leistungsfähigkeit der verurteilten Person fest.
 
-<sup>6</sup> Die festgelegte Kostenpauschale und die Behandlungsgebühr sind vor Strafantritt zu bezahlen.
+<sup>6</sup> Die festgelegte Kostenpauschale ist vor Strafantritt zu bezahlen. \*
 
 ###### § 98 c) Normalvollzug und Verwahrung
 
@@ -897,20 +891,25 @@ Trivigno
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.09.2020 | 01.01.2021 | Erlass | Erstfassung | 2020/15-13 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 94 | aufgehoben | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 97 Abs. 6 | geändert | 2024/04-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.09.2020 | 01.01.2021 | Erstfassung | 2020/15-13 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 94 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 97 Abs. 6 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 
 [^1]: SAR 153.100
 [^2]: SAR 251.200
 [^3]: SAR 271.200
-[^4]: SAR 661.110
-[^5]: SAR 253.020
-[^6]: SR 311.0
-[^7]: SAR 612.300
-[^8]: SR 312.0
-[^9]: SAR 253.331
-[^10]: SAR 253.371
+[^4]: SAR 253.020
+[^5]: SR 311.0
+[^6]: SAR 612.300
+[^7]: SR 312.0
+[^8]: SAR 253.331
+[^9]: SAR 253.371
