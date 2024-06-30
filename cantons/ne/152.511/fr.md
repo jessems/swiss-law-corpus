@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/219711/fr"
+version: "2024-07-01"
+source: "https://www.lexfind.ch/tolv/245587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 (RSt)
 
 Etat au
-1er mai 2022
+1er juillet 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -190,7 +190,21 @@ chef-fes de service et des titulaires de fonctions publiques afin de les aider d
 leurs démarches de recrutement interne ou de mobilité interne.
 
 CHAPITRE 3
-Dispositions d'organisation
+Dispositions d'organisation et effectif9)
+Maîtrise des
+effectifs
+
+Art. 9a10) 1Le Conseil d’État adopte une politique permettant de maîtriser les
+effectifs et la masse salariale du personnel de l’État.
+2
+
+Le service des ressources humaines édicte les directives utiles à cet effet et
+met à disposition des services les outils adéquats au suivi de leurs effectifs.
+3
+
+Un délai de carence de trois mois est applicable en matière de remplacement
+de personnel. Le service des ressources humaines définit les exceptions par
+voie de directives.
 Contrats de droit
 privé: activité très
 partielle
@@ -208,12 +222,24 @@ b) à des tiers
 
 Art. 12 La communication de renseignements ou de documents à des tiers est
 régie par le règlement concernant la communication du Conseil d'Etat et de
-l'administration cantonale, du 26 mars 20019).
+l'administration cantonale, du 26 mars 200111).
 
 Absences
 
 Art. 13 1En cas d'absence pour cause de maladie, d'accident, de service
 militaire et de protection civile ou pour tout autre cas de force majeure, les
+
+8)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 28 septembre 2009 (FO 2009
+N° 39)
+9) Teneur selon A du 8 juillet 2024 (FO 2024 N°28) avec effet rétroactif au 1 er juillet 2024
+10) Introduit par A du 8 juillet 2024 (FO 2024 N°28) avec effet rétroactif au 1er juillet 2024
+11) RSN 152.100.10
+
+3
+
+152.511
 titulaires de fonctions publiques doivent immédiatement informer leur supérieure direct-e.
 2
 
@@ -225,23 +251,11 @@ certificat médical à leur supérieur-e direct-e.
 En cas d'absence prolongée, ils ou elles doivent présenter chaque mois un
 nouveau certificat médical. L'avis du médecin cantonal ou d'un médecin-conseil
 peut en tout temps être requis par le service des ressources humaines.
-
-8)
-
-9)
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 28 septembre 2009 (FO 2009
-N° 39)
-RSN 152.100.10
-
-3
-
-152.511
 4
 
 Le médecin cantonal et le médecin-conseil peuvent être récusés conformément
 aux articles 11 et 12 de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197910).
+(LPJA), du 27 juin 197912).
 5
 
 Les frais résultant de l'examen médical sont à la charge de l'Etat à moins qu'un
@@ -282,7 +296,7 @@ policier de la
 police
 neuchâteloise
 
-Art. 16a11) 1Le personnel policier au sens de l’article 70 lettre b du règlement
+Art. 16a13) 1Le personnel policier au sens de l’article 70 lettre b du règlement
 d'assurance de la Caisse de pensions de la fonction publique du canton de
 Neuchâtel (RAss) est mis à la retraite au premier jour du mois qui suit celui au
 cours duquel la collaboratrice ou le collaborateur atteint l'âge de 61 ans.
@@ -300,29 +314,27 @@ CHAPITRE 4
 Allocation complémentaire
 Principe
 
+12)
+13)
+
+4
+
+RSN 152.130
+Introduit par A du 3 avril 2019 (FO 2019 N° 14) avec effet au 1 er mai 2019
+
+152.511
 Art. 17 1Sauf disposition spéciale, le versement de l'allocation complémentaire
 est déterminé selon les mêmes critères que ceux arrêtés par les dispositions
 relatives aux allocations familiales.
 2
 
 L'accomplissement d'une obligation d'assistance au sens de l'article 278, alinéa
-2, du code civil suisse12) ne donne cependant pas droit au versement de
+2, du code civil suisse14) ne donne cependant pas droit au versement de
 l'allocation complémentaire.
 Formalités
 
-Art. 1813) 1Pour bénéficier de l'allocation complémentaire, les titulaires de
+Art. 1815) 1Pour bénéficier de l'allocation complémentaire, les titulaires de
 fonctions publiques doivent en faire la demande auprès du service des
-10)
-
-RSN 152.130
-Introduit par A du 3 avril 2019 (FO 2019 N° 14) avec effet au 1 er mai 2019
-12) RS 210
-13) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-11)
-
-4
-
-152.511
 ressources humaines ou du service compétent dont ils ou elles dépendent. Ils
 ou elles sont informé-e-s de leur droit lors de l'engagement.
 2
@@ -360,7 +372,7 @@ CHAPITRE 5
 Prime de fidélité
 Principe
 
-Art. 2014) 1La prime de fidélité versée aux titulaires de fonctions publiques
+Art. 2016) 1La prime de fidélité versée aux titulaires de fonctions publiques
 après vingt, trente et quarante ans d'activité s’élève à 2'000 francs pour un poste
 complet.
 2
@@ -380,10 +392,21 @@ Abrogé.
 
 Abrogé.
 
+14)
+
+RS 210
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+16) Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 er août 2018 et A du 11 mai
+2022 (FO 2022 N° 19) avec effet au 1er mai 2022
+15)
+
+5
+
+152.511
 Modalités
 d'application
 
-Art. 2115) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
+Art. 2117) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
 tenu compte des années complètes d'activité ininterrompues passées au service
 de l'Etat, d'un établissement de l'Etat ou d'un établissement d'enseignement
 public, à partir de la date de l'engagement en une autre qualité que celle de
@@ -394,15 +417,6 @@ Si un ou une titulaire de fonction publique a obtenu un congé pour se consacrer
 à une autre activité de caractère temporaire, l'activité exercée au service de
 l'Etat, d'un établissement de l'Etat ou d'un établissement d'enseignement public
 avant et après cet événement est considérée comme ininterrompue.
-14)
-
-Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 er août 2018 et A du 11 mai
-2022 (FO 2022 N° 19) avec effet au 1er mai 2022
-15) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-5
-
-152.511
 3
 
 Le versement de la prime de fidélité est suspendu si l'autorité de nomination
@@ -412,7 +426,7 @@ autres conditions du versement de la prime.
 Supplément de
 vacances
 
-Art. 2216) 1Pour autant que la marche du service ne s’y oppose pas, un
+Art. 2218) 1Pour autant que la marche du service ne s’y oppose pas, un
 supplément de cinq jours de vacances payées peut être accordé en lieu et place
 de la prime de fidélité aux titulaires qui en font la demande au plus tard trois mois
 avant son échéance.
@@ -469,6 +483,16 @@ accident survenu pendant le service.
 
 Les clauses du contrat relatives à la franchise sont opposables au conducteur
 ou à la conductrice en cause.
+17)
+18)
+
+6
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100), A du 4 juillet 2018 (FO 2018 N° 27)
+avec effet au 1er août 2018 et A du 11 mai 2022 (FO 2022 N° 19) avec effet au 1er mai 2022
+
+152.511
 Indemnités de
 transport, de
 subsistance et de
@@ -487,14 +511,6 @@ humaines
 Art. 28 Le service des ressources humaines arrête les dispositions
 particulières par voie de directives.
 
-16)
-
-6
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100), A du 4 juillet 2018 (FO 2018 N° 27)
-avec effet au 1er août 2018 et A du 11 mai 2022 (FO 2022 N° 19) avec effet au 1er mai 2022
-
-152.511
 CHAPITRE 7
 Congés
 Congés de courte
@@ -503,7 +519,7 @@ a) accordés par le
 ou la chef-fe du
 service
 
-Art. 2917) 1Le ou la chef-fe de service est compétent-e pour accorder des
+Art. 2919) 1Le ou la chef-fe de service est compétent-e pour accorder des
 congés payés ou non payés d'un à cinq jours dans des cas justifiés.
 2
 
@@ -523,13 +539,13 @@ b) accordés par le
 ou la chef-fe du
 département
 
-Art. 3018) Des congés payés ou non payés de six jours à un mois peuvent
+Art. 3020) Des congés payés ou non payés de six jours à un mois peuvent
 exceptionnellement être accordés par le ou la chef-fe de département.
 
 Congés de longue
 durée
 
-Art. 3119) 1L'autorité de nomination est compétente pour accorder des congés
+Art. 3121) 1L'autorité de nomination est compétente pour accorder des congés
 payés ou non payés de plus longue durée. Elle en fixe les modalités.
 Après cinq années d’activité ininterrompue, les titulaires de fonction publique
 ont en principe droit à un congé non payé d’une durée maximale de 12 mois.
@@ -547,7 +563,18 @@ titulaire de fonction publique souhaite bénéficier du congé.
 Congé de
 maternité
 
-Art. 3220) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
+19)
+
+Teneur selon A du 30 mai 2012 (FO 2012 N° 22) avec effet au 1er juin 2012, A du 10 avril 2019
+(FO 2019 N° 15) avec effet au 1er mai 2019 et A du 15 décembre 2021 (FO 2021 N° 50) avec
+effet au 1er janvier 2022
+20) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+21) Teneur selon A du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
+
+7
+
+152.511
+Art. 3222) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
 inclut les jours fériés qui y sont liés.
 2
 
@@ -563,23 +590,10 @@ cas se répartir sur une période ininterrompue de 146 jours maximum.
 
 Abrogé.
 
-17)
-
-Teneur selon A du 30 mai 2012 (FO 2012 N° 22) avec effet au 1er juin 2012, A du 10 avril 2019
-(FO 2019 N° 15) avec effet au 1er mai 2019 et A du 15 décembre 2021 (FO 2021 N° 50) avec
-effet au 1er janvier 2022
-18) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-19) Teneur selon A du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
-20) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 11 mai 2022 (FO 2022 N° 19)
-avec effet au 1er mai 2022
-
-7
-
-152.511
 Congé de
 paternité
 
-Art. 32a21) 1Un congé de 20 jours, qui n’inclut pas les jours fériés, est accordé
+Art. 32a23) 1Un congé de 20 jours, qui n’inclut pas les jours fériés, est accordé
 au père à la naissance du ou des enfants.
 2
 
@@ -597,7 +611,7 @@ Ce congé est pris obligatoirement en nature et ne peut pas donner lieu à une
 rétribution en espèces s’il n’a pas pu être épuisé.
 Congé parental
 
-Art. 32b22) 1Le congé parental est fixé d’entente avec le ou la chef-fe de service
+Art. 32b24) 1Le congé parental est fixé d’entente avec le ou la chef-fe de service
 qui en définit les modalités en prenant en considération les propositions du ou
 de la titulaire de fonction publique et en veillant à ce que la bonne marche du
 service soit assurée.
@@ -611,10 +625,10 @@ d'hospitalisation
 prolongée du
 nouveau-né
 
-Art. 32c23) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
+Art. 32c25) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
 loi fédérale sur les allocations pour perte de gain en cas de service et de
 maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre
-195224), l'autorité compétente accorde à la mère dès la fin de son congé
+195226), l'autorité compétente accorde à la mère dès la fin de son congé
 maternité un congé payé d'une durée équivalente à celle de l'hospitalisation,
 mais de 4 mois au maximum.
 2
@@ -622,6 +636,20 @@ mais de 4 mois au maximum.
 Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra être
 partagé avec le père pour autant que la mère y consente et que la part de son
 propre congé soit d'au moins 8 semaines.
+
+22)
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 11 mai 2022 (FO 2022 N° 19)
+avec effet au 1er mai 2022
+23) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
+décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2022
+24) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+25) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+26) RS 834.1
+
+8
+
+152.511
 Congé pour la
 prise en charge
 d’un enfant
@@ -631,7 +659,7 @@ raison d’une
 maladie ou d’un
 accident
 
-Art. 32d25) 1Si la ou le titulaire de fonction publique a droit à une allocation de
+Art. 32d27) 1Si la ou le titulaire de fonction publique a droit à une allocation de
 prise en charge au sens des articles 16n à 16s LAPG, elle ou il a droit à un
 congé de prise en charge de 14 semaines au plus.
 2
@@ -648,18 +676,6 @@ partager à leur convenance.
 
 Le congé peut être pris en une fois ou sous forme de journées.
 
-21)
-
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
-décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2022
-22) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-23) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-24) RS 834.1
-25) Introduit par A du 21 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
-
-8
-
-152.511
 5
 
 La cheffe ou le chef de service est informé-e sans délai des modalités selon
@@ -667,7 +683,7 @@ lesquelles le congé est pris et de tout changement. Le service des ressources
 humaines reçoit communication des données y relatives.
 Congé d'adoption
 
-Art. 3326) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+Art. 3328) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 jours fériés qui y sont liés, débute dès la prise en charge effective de l'enfant.
 2
 
@@ -683,7 +699,7 @@ Autres dispositions
 Logement de
 fonction
 
-Art. 3527) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
+Art. 3529) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
 lors de la nomination ou de l'engagement, par le Département de l’économie, de
 la sécurité et de la culture.
@@ -703,10 +719,26 @@ Assistance
 juridique et
 psychologique
 
-Art. 35a28) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
+Art. 35a30) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
 infraction ou qu'il est lui-même ou qu’elle est elle-même l'objet d'une plainte, en
 raison d’un acte grave et significatif survenu dans l’exercice de ses fonctions, ilelle peut se voir octroyer, sur requête et au vu des circonstances, la prise en
 charge d’une assistance psychologique et juridique.
+
+27)
+
+Introduit par A du 21 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
+Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
+29) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
+30) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
+28)
+
+9
+
+152.511
 Le Conseil d’État charge le service des ressources humaines d'édicter les
 directives y relatives et de statuer sur la prise en charge de l'assistance.
 2
@@ -722,22 +754,8 @@ Dispositions finales
 Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 199629), est abrogé.
-26)
+publique, du 15 janvier 199631), est abrogé.
 
-Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
-28) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1er octobre 2018
-29) FO 1996 N° 5
-27)
-
-9
-
-152.511
 Entrée en vigueur
 et publication
 
@@ -748,4 +766,8 @@ Art. 38 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+31)
+
 10
+
+FO 1996 N° 5
