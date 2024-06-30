@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Verordnung vom 18. November 2015 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsverordnung, KVAV)"
 short: "KVAV"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240301-de-xml-2.xml"
+version: "2024-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20240701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>betreffend die Aufsicht über die soziale Krankenversicherung
 
 (Krankenversicherungsaufsichtsverordnung, KVAV)
 
-vom 18. November 2015 (Stand am 1. März 2024)
+vom 18. November 2015 (Stand am 1. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -556,7 +556,7 @@ Folgende Anlagen gelten nicht als riskant:
 
 <sup>1</sup> Die externe Revisionsstelle prüft den aufsichtsrechtlichen und den statutarischen Jahresabschluss sowie das gebundene Vermögen nach den Grundsätzen der ordentlichen Revision.
 
-<sup>2</sup> Die Aufsichtsbehörde beauftragt die externe Revisionsstelle, jährlich zu kontrollieren, ob das interne Kontrollsystem wirksam und der Grösse und der Komplexität des Unternehmens angepasst ist.
+<sup>2</sup> Die Aufsichtsbehörde kann die externe Revisionsstelle damit beauftragen, zu kontrollieren, ob das interne Kontrollsystem oder Teile davon wirksam und der Grösse und der Komplexität des Unternehmens angepasst sind.[^22]
 
 <sup>3</sup> Die externe Revisionsstelle kann vor Ort Zwischenrevisionen durchführen, namentlich wenn Zweifel an der ordnungsgemässen Rechnungsführung und Verwaltung bestehen.
 
@@ -566,8 +566,8 @@ Folgende Anlagen gelten nicht als riskant:
 
 Die externe Revisionsstelle erstellt jährlich:
 
-- a. einen Bericht über den Jahresabschluss nach den Bestimmungen von Swiss GAAP FER[^22];
-- b. einen umfassenden Bericht zuhanden des Verwaltungsorgans nach den Bestimmungen des OR[^23] und den Weisungen der Aufsichtsbehörde;
+- a. einen Bericht über den Jahresabschluss nach den Bestimmungen von Swiss GAAP FER[^23];
+- b. einen umfassenden Bericht zuhanden des Verwaltungsorgans nach den Bestimmungen des OR[^24] und den Weisungen der Aufsichtsbehörde;
 - c. einen Bericht über den aufsichtsrechtlichen Jahresabschluss nach den Weisungen der Aufsichtsbehörde.
 
 <sup>2</sup> Sie stellt ihre Berichte der Aufsichtsbehörde und der internen Revisionsstelle zu.
@@ -643,13 +643,13 @@ Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten, wen
 
 <sup>2</sup> Die Aufsichtsbehörde und die FINMA können ihre Aufsichtstätigkeiten auch im Rahmen eines regelmässigen Informationsaustauschs über die ihrer Aufsicht unterstellten Rechtsträger koordinieren.
 
-###### Art. 62a[^24] Daten der Versicherer
+###### Art. 62a[^25] Daten der Versicherer
 
 <sup>1</sup>
 
 Die Daten, die von den Versicherern nach Artikel 35 Absatz 2 KVAG pro versicherte Person weitergegeben werden müssen, dienen dazu:
 
-- a. die einheitliche Anwendung des KVG[^25] und des KVAG zu überwachen;
+- a. die einheitliche Anwendung des KVG[^26] und des KVAG zu überwachen;
 - b. die Gleichbehandlung der Versicherten sicherzustellen;
 - c. sicherzustellen, dass die Prämienunterschiede den kantonalen und regionalen Kostenunterschieden entsprechen und die Mittel der sozialen Krankenversicherung ausschliesslich zu deren Zwecken eingesetzt werden;
 - d. die Prämien der Versicherer zu überprüfen und sicherzustellen, dass die angewandte Prämie der genehmigten Prämie entspricht;
@@ -664,11 +664,11 @@ Die Versicherer müssen der Aufsichtsbehörde zur Erfüllung der Aufgaben nach A
   soziodemografische Angaben:
   - 1. Verbindungscode,
   - 2. Alter, Geschlecht und Wohnort,
-  - 3. Risikogruppe nach Artikel 11 der Verordnung vom 19. Oktober 2016[^26] über den Risikoausgleich (VORA) und Einteilung der versicherten Person in eine pharmazeutische Kostengruppe nach Artikel 12 VORA;
+  - 3. Risikogruppe nach Artikel 11 der Verordnung vom 19. Oktober 2016[^27] über den Risikoausgleich (VORA) und Einteilung der versicherten Person in eine pharmazeutische Kostengruppe nach Artikel 12 VORA;
 - b.
   Angaben zur Versicherungsdeckung:
   - 1. Beginn und Ende der Deckungsperiode,
-  - 2. Prämieneigenschaften, wie örtlicher Tätigkeitsbereich des Versicherers, Prämienregion, Kategorie der besonderen Versicherungsformen nach den Artikeln 93–101 KVV[^27], Versicherungsform, Modellbezeichnung und dessen Abkürzung, Zugehörigkeit der versicherten Person zu einem Haushalt mit mehreren Kindern oder jungen Erwachsenen, Prämienstufe in der Bonusversicherung, Höhe der Franchise und Unfalldeckung,
+  - 2. Prämieneigenschaften, wie örtlicher Tätigkeitsbereich des Versicherers, Prämienregion, Kategorie der besonderen Versicherungsformen nach den Artikeln 93–101 KVV[^28], Versicherungsform, Modellbezeichnung und dessen Abkürzung, Zugehörigkeit der versicherten Person zu einem Haushalt mit mehreren Kindern oder jungen Erwachsenen, Prämienstufe in der Bonusversicherung, Höhe der Franchise und Unfalldeckung,
   - 3. Höhe der Prämie, mit und ohne Beitrag des Kantons, Prämienzuschlag nach Artikel 8 KVV, Prämienermässigungen und andere Abschläge,
   - 4. Angabe, ob die Versicherungsdeckung nach Artikel 3 Absatz 4 KVG sistiert ist oder nicht,
   - 5. Angabe, ob die versicherte Person dem Risikoausgleich unterstellt ist oder nicht,
@@ -774,7 +774,7 @@ Die Änderung anderer Erlasse wird im Anhang 2 geregelt.
 
 Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Mindesthöhe nicht erreichen:
 
-- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^28] in deren Fassung vom 26. April 2006[^29] verfügen; und
+- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^29] in deren Fassung vom 26. April 2006[^30] verfügen; und
 - b. sofern bei ihnen weniger als 50 000 Personen in der obligatorischen Krankenpflegeversicherung versichert sind, über eine Rückversicherung verfügen.
 
 <sup>6</sup> Der Versicherer bringt der Aufsichtsbehörde das Anlagereglement innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung zur Kenntnis.
@@ -791,7 +791,7 @@ Anhang 1
 
 (Art. 30*a* Abs. 2)
 
-# Berechnungsformel für die Standardabweichung<sup>[^30]</sup>
+# Berechnungsformel für die Standardabweichung<sup>[^31]</sup>
 
 Anhang 2
 
@@ -801,7 +801,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^31]
+…[^32]
 
 [^1]: SR 832.12
 [^2]: SR 832.102
@@ -818,19 +818,20 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^13]: Eingefügt durch Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
 [^14]: SR 832.102
 [^15]: SR 221.229.1
-[^16]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich; www.verlagskv.ch.
+[^16]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
 [^17]: Fassung gemäss Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
 [^18]: SR 832.10
 [^19]: SR 832.102
 [^20]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
 [^21]: SR 220
-[^22]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
-[^23]: SR 220
-[^24]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
-[^25]: SR 832.10
-[^26]: SR 832.112.1
-[^27]: SR 832.102
+[^22]: Fassung gemäss Ziff. I der V vom 24. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 195).
+[^23]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^24]: SR 220
+[^25]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
+[^26]: SR 832.10
+[^27]: SR 832.112.1
 [^28]: SR 832.102
-[^29]: AS 2006 1717
-[^30]: Die Berechnungsformel für die Standardabweichung wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Sie kann unter www.bag.admin.ch > Versicherungen > Krankenversicherung eingesehen werden.
-[^31]: Die Änderungen können unter AS 2015 5165 konsultiert werden.
+[^29]: SR 832.102
+[^30]: AS 2006 1717
+[^31]: Die Berechnungsformel für die Standardabweichung wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Sie kann unter www.bag.admin.ch > Versicherungen > Krankenversicherung eingesehen werden.
+[^32]: Die Änderungen können unter AS 2015 5165 konsultiert werden.
