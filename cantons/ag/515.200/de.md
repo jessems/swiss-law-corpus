@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "515.200"
 title: "Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.200/versions/3354/show_as_json"
+version: "2024-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.200/versions/3747/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1247"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau \*
 
 (Bevölkerungsschutz- und Zivilschutzgesetz Aargau, BZG-AG)
 
-Vom 04.07.2006 (Stand 01.01.2024)
+Vom 04.07.2006 (Stand 01.07.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -100,7 +100,7 @@ beschliesst:
 
 <sup>2</sup> Es hat den Status einer kantonalen Zivilschutzorganisation und wird organisatorisch dem zuständigen Departement zugeordnet. Dieses ist für die Wahl der Kommandantin beziehungsweise des Kommandanten zuständig. \*
 
-<sup>3</sup> Die Aufwendungen für den Betrieb und den Unterhalt des KKE gehen zu Lasten des Kantons. Die Kosten der auf Gesuch Dritter geleisteten Einsätze können diesen in Rechnung gestellt werden. Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
+<sup>3</sup> Die Aufwendungen für den Betrieb und den Unterhalt des KKE gehen zu Lasten des Kantons. Die Kosten der auf Gesuch Dritter geleisteten Einsätze werden diesen in Rechnung gestellt. \*
 
 ###### § 6 Kantonales Personal
 
@@ -328,7 +328,7 @@ beschliesst:
 
 ###### § 28 Interkantonale Zusammenarbeit
 
-<sup>1</sup> Der Regierungsrat fördert die Zusammenarbeit mit anderen Kantonen. Er kann dazu interkantonale Verträge abschliessen. Die Genehmigung des Grossen Rats gemäss § 82 Abs. 1 lit. a der Kantonsverfassung entfällt.
+<sup>1</sup> Der Regierungsrat fördert die Zusammenarbeit mit anderen Kantonen. Er kann dazu interkantonale Verträge abschliessen. Die Genehmigung des Grossen Rats gemäss § 82 Abs. 1 lit. a der Kantonsverfassung entfällt. \*
 
 ## 3.4. Material
 
@@ -428,7 +428,7 @@ beschliesst:
 
 <sup>2</sup> Die für den Kulturgüterschutz zuständige kantonale Stelle erstellt die Verzeichnisse der zu schützenden Kulturgüter von nationaler und regionaler Bedeutung.
 
-<sup>3</sup> Die Eigentümerin oder der Eigentümer beziehungsweise die Besitzerin oder der Besitzer von Kulturgütern sind für deren Schutz und für die Vorsorgemassnahmen verantwortlich. Die Gemeinde stellt im Rahmen der Möglichkeiten und auf Antrag der verantwortlichen Person technische und personelle Mittel des Zivilschutzes für die Planung und Durchführung von Schutzmassnahmen zur Verfügung. Diese Dienstleistungen sind kostenlos, soweit sie im Rahmen eines ordentlichen Aufgebots des Zivilschutzes erfolgen.
+<sup>3</sup> Die Eigentümerin oder der Eigentümer beziehungsweise die Besitzerin oder der Besitzer von Kulturgütern ist für deren Schutz und für die Vorsorgemassnahmen verantwortlich. Die Gemeinde stellt im Rahmen der Möglichkeiten und auf Antrag der verantwortlichen Person technische und personelle Mittel des Zivilschutzes für die Planung und Durchführung von Schutzmassnahmen zur Verfügung. Diese Dienstleistungen sind unentgeltlich, soweit sie im Rahmen eines ordentlichen Aufgebots des Zivilschutzes erfolgen. \*
 
 <sup>4</sup> Die zuständige kantonale Stelle entscheidet über die Pflicht zur Ergreifung von baulichen und nichtbaulichen Schutzmassnahmen für unbewegliche und bewegliche Kulturgüter auf kantonaler und regionaler Ebene. \*
 
@@ -694,6 +694,9 @@ Schmid
 | 27.06.2023 | 01.01.2024 | § 51 Abs. 1 | aufgehoben | 2023/10-02 |
 | 27.06.2023 | 01.01.2024 | § 51 Abs. 2 | eingefügt | 2023/10-02 |
 | 27.06.2023 | 01.01.2024 | § 51 Abs. 3 | eingefügt | 2023/10-02 |
+| 19.09.2023 | 01.07.2024 | § 5 Abs. 3 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 28 Abs. 1 | geändert | 2024/04-01 |
+| 19.09.2023 | 01.07.2024 | § 40 Abs. 3 | geändert | 2024/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -729,6 +732,7 @@ Schmid
 | § 5 Abs. 1 | 27.06.2023 | 01.01.2024 | geändert | 2023/10-02 |
 | § 5 Abs. 2 | 27.06.2023 | 01.01.2024 | geändert | 2023/10-02 |
 | § 5 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 5 Abs. 3 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 7 Abs. 1 | 27.06.2023 | 01.01.2024 | geändert | 2023/10-02 |
 | § 9 Abs. 2, lit. a) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
 | § 9 Abs. 2, lit. e) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
@@ -784,6 +788,7 @@ Schmid
 | § 25 Abs. 4 | 27.06.2023 | 01.01.2024 | eingefügt | 2023/10-02 |
 | § 25 Abs. 5 | 27.06.2023 | 01.01.2024 | eingefügt | 2023/10-02 |
 | § 25 Abs. 6 | 27.06.2023 | 01.01.2024 | eingefügt | 2023/10-02 |
+| § 28 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 29 Abs. 2 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
 | § 29 Abs. 2 | 27.06.2023 | 01.01.2024 | geändert | 2023/10-02 |
 | § 29 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
@@ -804,6 +809,7 @@ Schmid
 | § 37 Abs. 1 | 27.06.2023 | 01.01.2024 | geändert | 2023/10-02 |
 | § 38 Abs. 4 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
 | § 39 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 40 Abs. 3 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
 | § 40 Abs. 4 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
 | Titel 5<sup>bis</sup> | 27.06.2023 | 01.01.2024 | eingefügt | 2023/10-02 |
 | § 44a | 27.06.2023 | 01.01.2024 | eingefügt | 2023/10-02 |
