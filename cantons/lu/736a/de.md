@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2024-04-16"
-source: "https://www.lexfind.ch/tolv/239024/de"
+version: "2024-07-02"
+source: "https://www.lexfind.ch/tolv/241501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 16. April 2024)
+vom 4. Juli 2017 (Stand 2. Juli 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
@@ -114,6 +114,7 @@ Schlierbach *
 Schongau *
 Beromünster *
 Mauensee *
+Hohenrain *
 
 4. März 2018
 9. März 2018
@@ -150,6 +151,7 @@ Mauensee *
 5. Juni 2023
 27. November 2022
 20. Juni 2023
+5. Mai 2023
 
 3. Juli 2018
 19. März 2019
@@ -186,6 +188,7 @@ Mauensee *
 12. Dezember 2023
 9. Januar 2024
 16. April 2024
+2. Juli 2024
 
 Nr. 736a
 
@@ -521,6 +524,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Beromünster"
 Ziff. 1 Abs. 1, Tabelle,
 "Mauensee"
+Ziff. 1 Abs. 1, Tabelle,
+"Hohenrain"
 
 Nr. 736a
 Beschlussdatum
@@ -574,6 +579,14 @@ G 2024-001
 eingefügt
 
 G 2024-014
+
+02.07.2024
+
+02.07.2024
+
+eingefügt
+
+G 2024-046
 
 Nr. 736a
 
@@ -925,6 +938,10 @@ Inkrafttreten
 
 16.04.2024
 
+02.07.2024
+
+02.07.2024
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -938,6 +955,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Beromünster"
 Ziff. 1 Abs. 1, Tabelle,
 "Mauensee"
+Ziff. 1 Abs. 1, Tabelle,
+"Hohenrain"
 
 Änderung
 eingefügt
@@ -964,3 +983,7 @@ G 2024-001
 eingefügt
 
 G 2024-014
+
+eingefügt
+
+G 2024-046
