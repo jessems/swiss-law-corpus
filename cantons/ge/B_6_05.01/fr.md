@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234528/fr"
+version: "2024-07-03"
+source: "https://www.lexfind.ch/tolv/241489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 3 juillet 2024
 
 Règlement d’application de la loi
 sur l’administration des
@@ -175,6 +175,15 @@ e) 15 000 francs pour les conseillers administratifs de la Ville de Genève.
 professionnelle et à l'assurance en cas d'accident sont applicables.
 3 Les magistrats communaux doivent faire l'objet d'une couverture d'assurance pour perte de gain en cas
 d'absence pour raison de maladie ou de grossesse.
+Art. 15B(11) Indemnités de fin de fonction
+1 En application de l'article 47A de la loi, le montant minimum des indemnités de fin de fonction allouées aux
+magistrats communaux équivaut à :
+a) 3 traitements mensuels bruts pour la première législature;
+b) 4 traitements mensuels bruts pour 2 législatures;
+c) 5 traitements mensuels bruts à compter de la troisième législature.
+2 Une législature accomplie partiellement donne lieu à une indemnité de fin de fonction entière.
+3 Le dernier traitement mensuel brut alloué sert de référence pour fixer le montant minimum des indemnités de
+fin de fonction.
 Art. 16
 Absence
 1 Le maire d’une commune de moins de 3 000 habitants informe le département s’il s’absente de sa commune
@@ -193,7 +202,9 @@ Comptes annuels
 Section 1
 
 Référentiel comptable
+Source SILGENEVE PUBLIC, 3
 
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 Art. 18
 Référentiel comptable
 1 Les comptes annuels suivent la classification fonctionnelle et la classification par nature du plan comptable du
@@ -208,9 +219,6 @@ Contenu des comptes
 Art. 19
 Contenu des comptes annuels
 1 Les comptes annuels comprennent les éléments suivants :
-Source SILGENEVE PUBLIC, 3
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 a) le bilan;
 b) le compte de résultats;
 c) le compte des investissements;
@@ -261,6 +269,10 @@ l'accroissement de sa valeur.
 2 Le compte des investissements reflète les mouvements du patrimoine administratif.
 3 Le compte des investissements présente les dépenses d'investissement en regard des recettes
 d'investissement.
+Source SILGENEVE PUBLIC, 4
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
+
 Art. 26
 Contenu du compte des investissements
 1 Le compte des investissements comprend les natures fixées par le plan comptable MCH2.
@@ -271,11 +283,7 @@ et des désinvestissements dans le tableau des flux de trésorerie.
 Art. 27
 Tableau des flux de trésorerie
 1 Le tableau des flux de trésorerie renseigne sur l'origine et l’utilisation des fonds.
-Source SILGENEVE PUBLIC, 4
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 2 Le tableau des flux de trésorerie présente par tranches détaillées le flux de trésorerie provenant des activités
-
 d’exploitation (compte de résultats), le flux de trésorerie provenant de l’activité d’investissement (compte des
 investissements) et le flux de trésorerie provenant de l’activité de financement.
 3 Le flux de trésorerie provenant des activités d'exploitation est établi selon la méthode indirecte.
@@ -325,6 +333,9 @@ h) les risques spécifiques, y compris les engagements conditionnels et engageme
 l'organisation;
 i) le bilan et le compte de résultats consolidés des derniers comptes annuels de l’organisation, avec indication
 sur les normes de présentation des comptes appliquées.
+Source SILGENEVE PUBLIC, 5
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 Art. 32
 Tableau des garanties
 1 Doivent être inscrites dans le tableau des garanties toutes les activités entraînant à l’avenir un engagement
@@ -336,9 +347,6 @@ considération en tant que provisions, tels que les peines conventionnelles, les
 2 Le tableau des garanties indique pour chaque engagement :
 a) le nom du bénéficiaire ou du cocontractant;
 b) les propriétaires ou copropriétaires les plus importants de l’unité destinataire;
-Source SILGENEVE PUBLIC, 5
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 c) la typologie du rapport juridique;
 d) les flux financiers pendant l’année de référence entre la commune et l'entité destinataire;
 e) les prestations couvertes par la garantie;
@@ -395,6 +403,9 @@ Etablissement du bilan
 valeur peut être déterminée de manière fiable.
 3 Des provisions sont constituées en vue de couvrir des engagements existants dont la date d'exécution ou le
 montant des sorties de fonds qu'ils entraînent sont incertains.
+Source SILGENEVE PUBLIC, 6
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 Art. 38
 Evaluation du patrimoine financier
 1 Les immobilisations corporelles du patrimoine financier sont évaluées au coût d'acquisition lors de l'entrée au
@@ -405,11 +416,7 @@ vénale lors de la clôture du bilan. Cette réévaluation s'effectue en appliqu
 remplacement.
 3 Les placements financiers sont réévalués systématiquement chaque année.
 4 Les autres éléments du patrimoine financier sont portés au bilan à la valeur nominale.
-Source SILGENEVE PUBLIC, 6
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 5 Si une diminution durable de la valeur est prévisible sur un poste du patrimoine financier, notamment en cas
-
 d'un crédit d'étude non suivi de réalisation ou de travaux de rénovation n'apportant pas de plus-value, la valeur
 portée au bilan est dépréciée.
 Art. 39
@@ -458,8 +465,14 @@ les durées d'amortissement prévues aux lettres a à o;
 q) les prêts et les participations permanentes du patrimoine administratif ne sont amortissables que si la
 solvabilité des débiteurs ou le rendement l’exigent.
 Art. 41
+
 Amortissements complémentaires du patrimoine administratif
-1 Des amortissements complémentaires sont possibles, à condition, soit qu’ils figurent au budget de
+Source SILGENEVE PUBLIC, 7
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
+1 Des
+
+amortissements complémentaires sont possibles, à condition, soit qu’ils figurent au budget de
 fonctionnement et soient expressément mentionnés dans la délibération du conseil municipal approuvant le
 budget, soit qu'ils soient acceptés dans une délibération ouvrant un crédit budgétaire supplémentaire votée
 avant le 31 décembre de l'année en cours.
@@ -470,9 +483,6 @@ charges extraordinaires.
 Art. 42
 Préfinancements propres du patrimoine administratif
 Des préfinancements propres sont possibles, aux conditions cumulatives suivantes :
-Source SILGENEVE PUBLIC, 7
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 a) soit ils figurent au budget de fonctionnement et sont expressément mentionnés dans la délibération du
 conseil municipal approuvant le budget, soit ils sont acceptés dans une délibération ouvrant un crédit
 budgétaire supplémentaire votée avant le 31 décembre;
@@ -530,7 +540,11 @@ Présentation du budget
 1 Le budget suit la classification fonctionnelle et la classification par nature du plan comptable MCH2.
 2 Lors du vote par le conseil municipal, le budget doit être approuvé en présentant des rubriques à 2 positions
 de fonction et 2 positions de nature, au minimum.
+Source SILGENEVE PUBLIC, 8
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 3 Le projet de budget comprend les postes du budget de l’année en cours et ceux des derniers comptes annuels;
+
 les différences importantes entre le budget en vigueur et le projet doivent être justifiées.
 Art. 47
 Contenu
@@ -543,9 +557,7 @@ changements importants par rapport à l’année précédente.
 Section 2
 
 Crédits budgétaires
-Source SILGENEVE PUBLIC, 8
 
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 Art. 48
 
 Crédit budgétaire
@@ -595,12 +607,17 @@ Transmission au département
 Le plan d’investissement est transmis au département pour information.
 
 Section 4
-
-Douzièmes provisionnels
-
 Art. 54
+
 Douzièmes provisionnels
+
+Douzièmes provisionnels
+
+Source SILGENEVE PUBLIC, 9
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 1 Lorsque le budget de fonctionnement n’est pas approuvé par le conseil municipal avant le 31 décembre, les
+
 charges de fonctionnement sont engagées sur la base et en proportion des montants figurant au budget de
 l'année précédente.
 2 L’ensemble des natures budgétaires constitue le périmètre d’application des douzièmes provisionnels, à
@@ -613,11 +630,7 @@ e) des intérêts financiers;
 f) des autres charges découlant de l’application des normes comptables.
 3 Les crédits supplémentaires de l’année précédente sont ajoutés aux crédits budgétaires de l’année pour toutes
 les natures du périmètre d’application.
-Source SILGENEVE PUBLIC, 9
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 4 Les dépassements de budgets attribués sous forme de douzièmes provisionnels doivent faire l'objet d'une
-
 autorisation du conseil municipal ou de la commission des finances.
 Art. 55
 Exécution budgétaire sous le régime des douzièmes provisionnels
@@ -667,7 +680,11 @@ Art. 60
 Crédit complémentaire
 1 Lorsqu’un crédit d’engagement est insuffisant, un crédit complémentaire doit être demandé avant de pouvoir
 engager des dépenses supplémentaires.
+Source SILGENEVE PUBLIC, 10
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 2 Selon les circonstances et l’importance du dépassement, le crédit complémentaire peut être appouvé par le
+
 conseil municipal au moment du bouclement du crédit d’engagement si une information a été faite au préalable
 au conseil municipal ou à la commission concernée.
 3 Un crédit d'engagement est considéré comme dépassé lorsque le montant brut voté de la dépense est inférieur
@@ -678,12 +695,7 @@ Bouclement
 1 Un crédit d’engagement est périmé dès que son but est atteint ou qu’il est devenu sans objet.
 2 Un crédit d’engagement doit être bouclé après l’achèvement d’un projet mais au plus tard au moment du
 bouclement des comptes.
-
-Source SILGENEVE PUBLIC, 10
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 3 Tout crédit qui n'est pas bouclé dans un délai de 5 ans à compter de son ouverture doit faire l'objet d'une
-
 justification figurant dans l'annexe aux comptes annuels.
 Art. 62
 Emprunts
@@ -741,7 +753,11 @@ Contenu du contrôle
 1 Le département est compétent pour contrôler si les charges, les dépenses et les placements du patrimoine
 financier, sous réserve de l’article 48, lettre j, de la loi, sont couverts par le budget ou par des crédits
 d’engagement votés par le conseil municipal.
+Source SILGENEVE PUBLIC, 11
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 2 Le département peut procéder à des contrôles comptables dans les communes.
+
 Art. 66
 Constat d’irrégularité
 Si le département constate une irrégularité dans la gestion ou la tenue des comptes d’une commune, il informe
@@ -751,11 +767,7 @@ Art. 67
 Délai
 Le département impartit au conseil administratif ou au maire un délai pour régulariser la situation.
 Art. 68
-
 Décision du Conseil d’Etat
-Source SILGENEVE PUBLIC, 11
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 Si, à l’échéance de ce délai, la régularisation n’est pas intervenue, le département informe le Conseil d’Etat qui
 prend les mesures légales appropriées.
 
@@ -815,6 +827,10 @@ Dispositions finales et transitoires
 Art. 76
 Clause abrogatoire
 Le règlement d’application de la loi sur l’administration des communes, du 31 octobre 1984, est abrogé.
+Source SILGENEVE PUBLIC, 12
+
+rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
+
 Art. 77
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2018.
@@ -822,10 +838,6 @@ Art. 78
 Dispositions transitoires
 1 Les dispositions du présent règlement sont applicables au budget 2018.
 2 Les dispositions du présent règlement ne sont pas applicables aux comptes annuels 2017.
-
-Source SILGENEVE PUBLIC, 12
-
-rsGE B 6 05.01: Règlement d’application de la loi sur l’administration des communes (RAC)
 
 RSG
 
@@ -846,6 +858,7 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05
 (44/1, 63/2)
 10. n.t. : 71/2
+11. n. : 15B
 
 Date
 d'adoption
@@ -880,7 +893,9 @@ vigueur
 29.08.2023
 
 20.12.2023
+26.06.2024
 
 01.01.2024
+03.07.2024
 
 Source SILGENEVE PUBLIC, 13
