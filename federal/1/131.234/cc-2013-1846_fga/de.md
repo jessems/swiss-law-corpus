@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 14. Oktober 2012 (KV-GE)"
 short: "KV-GE"
 lang: "de"
-version: "2024-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20240323/de/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20240323-de-xml-1.xml"
+version: "2024-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20240706/de/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20240706-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Verfassung <br>der Republik und des Kantons Genf
 
 (KV-GE)
 
-vom 14. Oktober 2012 (Stand am 23. März 2024)[^2]
+vom 14. Oktober 2012 (Stand am 6. Juli 2024)[^2]
 
 **Präambel**
 
@@ -1659,6 +1659,12 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 <sup>2</sup> Er erleichtert ihre Einbürgerung. Das Verfahren ist einfach und rasch. Für das Verfahren darf nur eine kostendeckende Gebühr erhoben werden.
 
+###### Art. 210A[^34] Bekämpfung von Diskriminierung und Hass
+
+<sup>1</sup> Der Staat verfolgt eine Politik der Bekämpfung von Diskriminierung und Hass.
+
+<sup>2</sup> Das Zeigen oder Tragen von Symbolen, Emblemen und allen anderen Objekten, die Ausdruck von Hass sind, insbesondere von Nazi-Objekten, ist im öffentlichen Raum verboten. Das Gesetz regelt die Ausnahmen und sieht Sanktionen vor.
+
 ###### Art. 211 Vereine und Freiwilligenarbeit
 
 <sup>1</sup> Der Staat anerkennt und unterstützt die Rolle der Vereine und der Freiwilligenarbeit im gesellschaftlichen Leben.
@@ -1701,7 +1707,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 ### 13. Abschnitt: Kultur, kulturelles Erbe und Freizeit
 
-###### Art. 216[^34] Kunst und Kultur
+###### Art. 216[^35] Kunst und Kultur
 
 <sup>1</sup> Der Staat fördert das künstlerische und das kulturelle Schaffen. Er gewährleistet deren Vielfalt, Zugänglichkeit und Unterrichtung. Er fördert den kulturellen Austausch.
 
@@ -1749,7 +1755,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 <sup>1</sup> Die externe Kontrolle des Staates wird vom Rechnungshof wahrgenommen.
 
-<sup>2</sup> Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.[^35]
+<sup>2</sup> Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.[^36]
 
 ###### Art. 223 Amtsgeheimnis
 
@@ -1793,7 +1799,7 @@ Artikel 131 gilt sinngemäss für die interne Kontrolle und Revision sowie für 
 
 <sup>2</sup> Personen, denen die politischen Rechte vor dem Inkrafttreten dieser Verfassung entzogen worden sind, bleiben bis zu einer Verfügung einer richterlichen Behörde, aber längstens während drei Jahren ohne politische Rechte. Sie können sich jederzeit an die Behörde nach dem vorangehenden Absatz oder an die im Ausführungsgesetz bestimmte richterliche Behörde wenden, die über den weiteren Entzug der politischen Rechte und gegebenenfalls dessen Umfang entscheiden wird.
 
-<sup>3</sup> Personen, denen die politischen Rechte bei Inkrafttreten des Verfassungsgesetzes vom 29. November 2020 entzogen waren, erhalten diese unverzüglich zurück.[^36]
+<sup>3</sup> Personen, denen die politischen Rechte bei Inkrafttreten des Verfassungsgesetzes vom 29. November 2020 entzogen waren, erhalten diese unverzüglich zurück.[^37]
 
 ###### Art. 229 Übergangsbestimmung zu Art. 56–64 und 71–76 <br>(Volksinitiativen)
 
@@ -2009,7 +2015,7 @@ Digitale
 - – Information 220<sup>2</sup>
 - – Souveränität 21A<sup>4</sup>
 
-Diskriminierungsverbot 15<sup>2</sup>
+Diskriminierungsverbot 15<sup>2</sup>, 210A
 
 Dringlichkeit
 
@@ -2152,6 +2158,8 @@ Grundrechte s. Rechte
 Guter Glaube 9, 17, 26
 
 Haftung s. Staat/Staatshaftung
+
+Hasssymbole im öffentlichen Raum 210A
 
 Haushaltsführung 152
 
@@ -2661,6 +2669,7 @@ Zusammenarbeit
 [^31]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
 [^32]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 8. Juli 2023. Gewährleistungsbeschluss vom 22. Sept. 2026 (BBl 2026 3035 Art. 1; 2024 1245).
 [^33]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 8. Juli 2023. Gewährleistungsbeschluss vom 22. Sept. 2026 (BBl 2026 3035 Art. 1; 2024 1245). Die Textelemente «ou d’accueil avec hébergement à caractère permanent» («und bei Aufnahme zur dauerhaften Unterbringung») und «ou accueillant» («oder aufnehmenden») werden nicht gewährleistet.
-[^34]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 15. Juni 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 5 147).
-[^35]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
-[^36]: Angenommen in der Volksabstimmung vom 29. Nov. 2020, in Kraft seit 19. Dez. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 2, 1414).
+[^34]: Angenommen in der Volksabstimmung vom 9. Juni 2024, in Kraft seit 6. Juli 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 5, 1707).
+[^35]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 15. Juni 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 5 147).
+[^36]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
+[^37]: Angenommen in der Volksabstimmung vom 29. Nov. 2020, in Kraft seit 19. Dez. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 2, 1414).
