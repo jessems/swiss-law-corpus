@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2024-02-10"
-source: "https://www.lexfind.ch/tolv/237333/de"
+version: "2024-07-06"
+source: "https://www.lexfind.ch/tolv/241509/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung zum Planungs- und Baugesetz und zur
 Interkantonalen Vereinbarung über die Harmonisierung
 der Baubegriffe * (PBV)
-vom 18. September 2012 (Stand 10. Februar 2024)
+vom 18. September 2012 (Stand 6. Juli 2024)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -587,12 +587,49 @@ PBV
 
 700.1
 
+4a. Elektronische Verfahren *
+§ 50c *
+eBau-Portal
+1 Der Kanton betreibt das eBau-Portal als elektronische Plattform für die digitale
+Abwicklung von Baugesuchen.
+2 Das Departement regelt die Nutzung durch Vereinbarungen mit den Gemeinden
+und erlässt die für den Betrieb erforderlichen Weisungen.
+§ 50d * Baugesuche
+1 Erlauben die Gemeinden Dritten die Eingabe von Baugesuchen über das eBau-Portal, gelten Gesuche als hängig, wenn die Gesuchstellerin oder der Gesuchsteller die
+erforderlichen Daten mit qualifizierter elektronischer Signatur über das eBau-Portal
+eingereicht und das eBau-Portal die Bestätigung gemäss Abs. 2 generiert hat.
+2 Nach Einreichung der Daten im eBau-Portal erhalten die Gesuchstellerin oder der
+Gesuchsteller und die Gemeindebehörde eine elektronisch generierte Bestätigung
+mit Zeitstempel und Identifikator.
+§ 50e *
+Baubewilligung
+1 Bei elektronischen Eingaben gemäss § 50d eröffnet die Gemeindebehörde den Entscheid über die Baubewilligung zusammen mit den weiteren erforderlichen Entscheiden und Stellungnahmen im eBau-Portal mit qualifizierter elektronischer Signatur.
+2 Von Abs. 1 ausgenommen sind Entscheide über Baubewilligungen, bei denen
+gleichzeitig über Einsprachen zu befinden ist. Auf Verlangen fügt die Gemeindebehörde in diesen Fällen dem Papierausdruck von qualifiziert elektronisch signierten
+Entscheiden und Stellungnahmen das Ergebnis der Signaturprüfung und eine Bestätigung gemäss § 8 der Verordnung des Regierungsrates betreffend die elektronische
+Übermittlung im Rahmen von Verwaltungs-, Zivil-, Straf- sowie Schuldbetreibungsund Konkursverfahren (VeÜ)1) bei.
+3 Als Zeitpunkt der elektronischen Eröffnung und Zustellung des Entscheids über die
+Baubewilligung gilt das Herunterladen aus dem Postfach im eBau-Portal.
+4 Am siebten Tag nach erfolgter Bereitstellung im elektronischen Postfach im eBauPortal gilt die Zustellung als erfolgt.
+
+1)
+
+RB 170.15
+
+15
+
+700.1
+
+PBV
+
 5. Baubewilligungs- und Kontrollverfahren
 § 51
 Baugesuch, Gesuchsunterlagen
 1 Das Baugesuch ist mit dem ausgefüllten kantonalen Formular unter Beilage der
 weiteren notwendigen Unterlagen mindestens dreifach, bei Gesuchen ausserhalb der
-Bauzonen vierfach bei der Gemeinde einzureichen.
+Bauzonen vierfach, bei der Gemeinde einzureichen, soweit keine elektronische Eingabe gemäss § 50d erfolgt. *
+1bis Bei elektronischen Eingaben gemäss § 50d sind erforderliche Zustimmungen von
+Dritten eingescannt und im PDF-Format einzureichen. Die von Hand unterzeichneten Originale sind der Gemeindebehörde auf Verlangen nachzureichen. *
 2 Dem Baugesuch sind folgende Unterlagen beizulegen:
 1.
 Situationsplan (Katasterplan) mit den eingetragenen Massen der Bauten und
@@ -627,28 +664,25 @@ Schutzraumeingabe
 zum Gesetz über die Energienutzung (ENV)2)
 13. provisorisches Minergiezertifikat oder U-Wert-Nachweis, sofern ein Zuschlag
 für energieeffizientes Bauen beantragt wird
-14. Objektschutznachweis nach § 21
-3 Bei einfachen Bauvorhaben kann die Gemeindebehörde die Anforderungen an die
-Unterlagen reduzieren.
-
 1)
 2)
+
+16
 
 SR 814.318.142.1
 RB 731.11
 
-15
+PBV
 
 700.1
 
-PBV
-
-In besonderen Fällen können zusätzliche Unterlagen verlangt werden, insbesondere
+14. Objektschutznachweis nach § 21
+3 Bei einfachen Bauvorhaben kann die Gemeindebehörde die Anforderungen an die
+Unterlagen reduzieren.
+4 In besonderen Fällen können zusätzliche Unterlagen verlangt werden, insbesondere
 ein Modell oder zu gegebener Zeit Farb- und Materialmuster.
 5 Bei Umbauten und bei Änderung bereits genehmigter Pläne sind die Änderungen
 farbig darzustellen (rot = neu, gelb = Abbruch, blau = zu ersetzende Bauteile).
-4
-
 § 52
 Koordination
 1 Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung
@@ -674,11 +708,11 @@ Art. 24 ff. RPG erteilt werden kann. *
 1 Das Amt für Raumentwicklung entscheidet über Zustimmungen zu Bewilligungen
 gemäss § 21 Abs. 3 PBG.
 
-16
-
-PBV
+17
 
 700.1
+
+PBV
 
 § 54
 Baukontrolle
@@ -718,14 +752,14 @@ sind. Die Hängigkeit bestimmt sich nach dem Zeitpunkt der Einreichung des Bauge
 1)
 2)
 
+18
+
 RB 631.1
 Die entsprechenden Bestimmungen sind abgedruckt in Anhang 2.
 
-17
+PBV
 
 700.1
-
-PBV
 
 § 56a * Übergangsbestimmung zur Aufhebung der Weilerzonen
 1 Für Weilerzonen gilt die Regelung des bisherigen § 6, wenn
@@ -758,9 +792,9 @@ Anhang festgelegt.
 
 1)
 
-18
-
 RB 700.3
+
+19
 
 700.1
 
@@ -807,11 +841,13 @@ Titel 2.2.4.2.
 § 45a
 § 50a
 § 50b
-§ 52 Abs. 1
-§ 52 Abs. 1bis
-§ 52 Abs. 2
-§ 52 Abs. 3
-§ 52 Abs. 4
+Titel 4a.
+§ 50c
+§ 50d
+§ 50e
+§ 51 Abs. 1
+
+20
 
 Beschluss
 18.09.2012
@@ -853,11 +889,11 @@ Beschluss
 22.04.2014
 22.04.2014
 22.04.2014
-16.05.2023
-16.05.2023
-16.05.2023
-16.05.2023
-16.05.2023
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
 
 Inkrafttreten
 01.01.2013
@@ -899,11 +935,11 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.05.2014
-27.05.2023
-27.05.2023
-27.05.2023
-27.05.2023
-27.05.2023
+06.07.2024
+06.07.2024
+06.07.2024
+06.07.2024
+06.07.2024
 
 Änderung
 Erstfassung
@@ -945,10 +981,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
 eingefügt
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 
 Amtsblatt
@@ -991,16 +1027,23 @@ Amtsblatt
 17/2014
 17/2014
 17/2014
-21/2023
-21/2023
-21/2023
-21/2023
-21/2023
-
-19
+27/2024
+27/2024
+27/2024
+27/2024
+27/2024
 
 700.1
+
+PBV
+
 Element
+§ 51 Abs. 1bis
+§ 52 Abs. 1
+§ 52 Abs. 1bis
+§ 52 Abs. 2
+§ 52 Abs. 3
+§ 52 Abs. 4
 § 53 Abs. 2
 § 53 Abs. 3
 § 53a
@@ -1013,11 +1056,13 @@ Element
 Anhang 1
 Anhang 2
 
-20
-
-PBV
-
 Beschluss
+02.07.2024
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
 16.05.2023
 16.05.2023
 22.04.2014
@@ -1031,6 +1076,12 @@ Beschluss
 22.12.2020
 
 Inkrafttreten
+06.07.2024
+27.05.2023
+27.05.2023
+27.05.2023
+27.05.2023
+27.05.2023
 27.05.2023
 27.05.2023
 01.05.2014
@@ -1044,6 +1095,12 @@ Inkrafttreten
 01.01.2021
 
 Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1057,6 +1114,12 @@ Inhalt geändert
 eingefügt
 
 Amtsblatt
+27/2024
+21/2023
+21/2023
+21/2023
+21/2023
+21/2023
 21/2023
 21/2023
 17/2014
@@ -1068,6 +1131,8 @@ Amtsblatt
 40/2022
 17/2014
 53/2020
+
+21
 
 700.1
 
