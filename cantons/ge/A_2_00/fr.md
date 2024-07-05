@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2024-03-23"
-source: "https://www.lexfind.ch/tolv/238720/fr"
+version: "2024-07-06"
+source: "https://www.lexfind.ch/tolv/246797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 mars 2024
+Dernières modifications au 6 juillet 2024
 
 Constitution de la République et
 canton de Genève
@@ -496,7 +496,7 @@ Art. 68
 Délai
 1 Les signatures à l’appui d’une demande de référendum doivent être déposées dans un délai de 40 jours dès
 la publication de l’acte.
-2 Ce délai est suspendu jusqu'au 15e jour qui suit Pâques inclus, du 15 juillet au 15 août inclus et du 23
+2 Ce délai est suspendu jusqu'au 15 e jour qui suit Pâques inclus, du 15 juillet au 15 août inclus et du 23
 décembre au 3 janvier inclus.(17)
 Art. 69
 Budget
@@ -1513,6 +1513,10 @@ Art. 210 Population étrangère
 1 L’Etat facilite l’accueil, la participation et l’intégration des personnes étrangères.
 2 Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument
 destiné à la couverture des frais.
+Art. 210A(20) Lutte contre les discriminations et la haine
+1 L’Etat met en œuvre une politique de lutte contre les discriminations et la haine.
+2 L’exhibition ou le port de symboles, d’emblèmes et de tout autre objet de haine, notamment nazi, est interdit
+dans les espaces publics. La loi règle les exceptions et prévoit des sanctions.
 Art. 211 Associations et bénévolat
 1 L’Etat reconnaît et soutient le rôle des associations et du bénévolat dans la vie collective.
 2 Il respecte l’autonomie des associations.
@@ -1527,14 +1531,14 @@ Art. 212 Principes
 2 Il encourage la prévoyance et l’entraide, combat les causes de la pauvreté et prévient les situations de
 détresse sociale.
 3 Il veille à l’intégration des personnes vulnérables.
-Art. 213 Aide sociale
-1 L’aide sociale est destinée aux personnes qui ont des difficultés ou sont dépourvues des moyens nécessaires
-pour satisfaire leurs besoins vitaux et personnels.
 Source SILGENEVE PUBLIC, 24
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-2 Elle est subsidiaire aux autres prestations sociales fédérales, cantonales ou communales et à celles des
 
+Art. 213 Aide sociale
+1 L’aide sociale est destinée aux personnes qui ont des difficultés ou sont dépourvues des moyens nécessaires
+pour satisfaire leurs besoins vitaux et personnels.
+2 Elle est subsidiaire aux autres prestations sociales fédérales, cantonales ou communales et à celles des
 assurances sociales.
 3 L’Etat met en œuvre l’action et l’aide sociales en collaboration avec les institutions publiques et privées.
 Art. 214 Hospice général
@@ -1586,12 +1590,12 @@ institutions de droit public en font de même.
 Conseil d’Etat, il définit librement ses sujets d’investigation. Ses rapports sont communiqués au Conseil d’Etat
 et aux commissions compétentes du Grand Conseil.
 3 La loi définit les communes et les institutions de droit public qui doivent instituer un tel organe.
-Art. 222 Contrôle externe et révision
-1 Le contrôle externe de l’Etat est assuré par la Cour des comptes.
-2 La révision des comptes de l’Etat est assurée par la Cour des comptes. (1)
 Source SILGENEVE PUBLIC, 25
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+Art. 222 Contrôle externe et révision
+1 Le contrôle externe de l’Etat est assuré par la Cour des comptes.
+2 La révision des comptes de l’Etat est assurée par la Cour des comptes.(1)
 Art. 223 Secret de fonction
 L’article 131 s’applique par analogie au contrôle et à l’audit internes, ainsi qu’à la révision des comptes de l’Etat.
 
@@ -1654,14 +1658,14 @@ Disposition transitoire ad art. 65 à 70 et 77 à 79
 de la présente constitution.
 2 La législation visée par l’article 67, alinéa 2, lettre b, comporte, à l’entrée en vigueur de la présente constitution,
 les lois suivantes :
+Source SILGENEVE PUBLIC, 26
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 a) la loi sur l’organisation judiciaire, du 26 septembre 2010, dans la mesure où elle concerne la commission
 de conciliation en matière de baux et loyers ou les compétences et la composition du Tribunal et de la
 chambre des baux et loyers, soit les articles 1, lettre b, chiffres 2 et 3, 83, alinéas 3 et 4, 88 à 90, 117,
 alinéa 3, 121 et 122;
 b) la loi organisant la commission de conciliation en matière de baux et loyers, du 28 novembre 2010;
-Source SILGENEVE PUBLIC, 26
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 c) la loi générale sur le logement et la protection des locataires, du 4 décembre 1977;
 d) la loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en
 faveur des locataires et de l’emploi), du 25 janvier 1996;
@@ -1718,15 +1722,8 @@ RSG
 A 2 00
 
 Intitulé
-
 Constitution de la République
 et canton de Genève
-Modifications et commentaire :
-a. ad 229/2, 231 : (autre date d’entrée en
-vigueur)
-1. n.t. : 222/2
-2. n. : 192A
-3. n.t. : 55/5
 
 Date
 d'adoption
@@ -1738,20 +1735,18 @@ vigueur
 
 01.06.2013
 
-14.10.2012
-
-14.10.2012
-
-28.02.2016
-05.06.2016
-25.09.2016
-
-30.03.2016
-02.07.2016
-22.10.2016
 Source SILGENEVE PUBLIC, 27
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+Bulletin officiel de l’Assemblée
+constituante genevoise
+(tomes I à XXVIII)
+Modifications et commentaire :
+a. ad 229/2, 231 : (autre date d’entrée en
+vigueur)
+1. n.t. : 222/2
+2. n. : 192A
+3. n.t. : 55/5
 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1
 5. n.t. : 216
 6. n. : (d. : 187/2-3 >> 187/3-4) 187/2
@@ -1771,7 +1766,15 @@ n.t. : 65
 17. n.t. : 68/2
 18. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1
 19. n. : 7A
+20. n. : 210A
 
+14.10.2012
+
+14.10.2012
+
+28.02.2016
+05.06.2016
+25.09.2016
 24.09.2017
 19.05.2019
 24.11.2019
@@ -1782,6 +1785,9 @@ n.t. : 65
 29.11.2020
 27.03.2021
 
+30.03.2016
+02.07.2016
+22.10.2016
 21.10.2017
 15.06.2019
 21.12.2019
@@ -1802,6 +1808,7 @@ n.t. : 65
 03.03.2024
 03.03.2024
 03.03.2024
+09.06.2024
 
 08.07.2023
 08.07.2023
@@ -1809,5 +1816,6 @@ n.t. : 65
 23.03.2024
 23.03.2024
 23.03.2024
+06.07.2024
 
 Source SILGENEVE PUBLIC, 28
