@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE)"
 short: "Cost.-GE"
 lang: "it"
-version: "2024-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20240323/it/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20240323-it-xml-1.xml"
+version: "2024-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20240706/it/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20240706-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Costituzione <br>della Repubblica e Cantone di Ginevra
 
 (Cost.-GE)
 
-del 14 ottobre 2012 (Stato 23 marzo 2024)[^2]
+del 14 ottobre 2012 (Stato 6 luglio 2024)[^2]
 
 **Preambolo**
 
@@ -1659,6 +1659,12 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 <sup>2</sup> Facilita la loro naturalizzazione. La procedura è semplice e rapida. Può essere richiesto un emolumento solo a copertura delle spese.
 
+###### Art. 210A[^34] Lotta contro le discriminazioni e l’odio
+
+<sup>1</sup> Lo Stato attua una politica di lotta contro le discriminazioni e l’odio.
+
+<sup>2</sup> Negli spazi pubblici è vietato esibire o indossare simboli, emblemi o altri oggetti di odio, in particolare di stampo nazionalsocialista. La legge disciplina le eccezioni e prevede sanzioni.
+
 ###### Art. 211 Associazioni e volontariato
 
 <sup>1</sup> Lo Stato riconosce e sostiene il ruolo delle associazioni e del volontariato nella vita collettiva.
@@ -1701,7 +1707,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 ### Sezione 13: Cultura, patrimonio e tempo libero
 
-###### Art. 216[^34] Arte e cultura
+###### Art. 216[^35] Arte e cultura
 
 <sup>1</sup> Lo Stato promuove la creazione artistica e le attività culturali. Ne garantisce la varietà, l’accessibilità e l’insegnamento. Incoraggia gli scambi culturali.
 
@@ -1749,7 +1755,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 <sup>1</sup> Il controllo esterno dello Stato è assicurato dalla Corte dei Conti.
 
-<sup>2</sup> La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.[^35]
+<sup>2</sup> La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.[^36]
 
 ###### Art. 223 Segreto d’ufficio
 
@@ -1793,7 +1799,7 @@ L’articolo 131 si applica per analogia al controllo e alla verifica interni ol
 
 <sup>2</sup> Le persone private dei diritti politici al momento dell’entrata in vigore della presente Costituzione restano prive di tali diritti fino alla decisione di un’autorità giudiziaria, ma al massimo per tre anni. Possono rivolgersi in qualsiasi momento all’autorità indicata nel capoverso precedente o all’autorità giudiziaria designata dalla legge di applicazione, che deciderà sulla sospensione o meno dei diritti politici e, se del caso, della sua entità.
 
-<sup>3</sup> Le persone private dei diritti politici riacquisiscono immediatamente tali diritti con l’entrata in vigore della legge costituzionale del 29 novembre 2020.[^36]
+<sup>3</sup> Le persone private dei diritti politici riacquisiscono immediatamente tali diritti con l’entrata in vigore della legge costituzionale del 29 novembre 2020.[^37]
 
 ###### Art. 229 Disposizione transitoria degli articoli 56‒64 e 71‒76<br>(Iniziative popolari)
 
@@ -2588,6 +2594,11 @@ Libertà
 - – promozione della 5
 - – ufficiale 5
 
+**Lotta**
+
+- – contro la speculazione fondiaria 178
+- – contro la le discriminazioni e l’odio 210A
+
 Maggioritario
 
 - – elezione
@@ -2934,6 +2945,7 @@ Voto
 [^31]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
 [^32]: Accettato in votazione popolare il 18 giu. 2023, in vigore dall’8 lug. 2023. Garanzia dell’AF del 22 set. 2026 (FF 2026 3035 art. 1; 2024 1245).
 [^33]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 8 lug. 2023. Garanzia dell’AF del 22 set. 2026 ( FF 2026 3035 art. 1; 2024 1245). Gli elementi di testo «ou d’accueil avec hébergement à caractère permanent» («o di affidamento residenziale permanente») e «ou accueillant» («o affidatario») non sono garantiti.
-[^34]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 15 giu. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 5 137).
-[^35]: Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
-[^36]: Accettato nella votazione popolare del 29 nov. 2020, in vigore dal 19 dic. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 2, 1414).
+[^34]: Accettato nella votazione del 9 giu. 2024, in vigore dal 6 lug. 2024. Garanzia dell’AF del 22 set. 2025 (FF 2025 2770 art. 5, 1707).
+[^35]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 15 giu. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 5 137).
+[^36]: Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
+[^37]: Accettato nella votazione popolare del 29 nov. 2020, in vigore dal 19 dic. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 5 cpv. 2, 1414).
