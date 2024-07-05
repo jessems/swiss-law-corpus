@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Constitution de la République et canton de Genève, du 14 octobre 2012 (Cst.-GE)"
 short: "Cst-GE"
 lang: "fr"
-version: "2024-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20240323/fr/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20240323-fr-xml-1.xml"
+version: "2024-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20240706/fr/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20240706-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Constitution<br>de la République et canton de Genève
 
 (Cst-GE)
 
-du 14 octobre 2012 (État le 23 mars 2024)[^1]
+du 14 octobre 2012 (État le 6 juillet 2024)[^1]
 
 **Préambule**
 
@@ -1657,6 +1657,12 @@ L’État prend en compte les exigences de la solidarité intergénérationnelle
 
 <sup>2</sup> Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
 
+###### Art. 210A[^33] Lutte contre les discriminations et la haine
+
+<sup>1</sup> L’État met en œuvre une politique de lutte contre les discriminations et la haine.
+
+<sup>2</sup> L’exhibition ou le port de symboles, d’emblèmes et de tout autre objet de haine, notamment nazi, est interdit dans les espaces publics. La loi règle les exceptions et prévoit des sanctions.
+
 ###### Art. 211 Associations et bénévolat
 
 <sup>1</sup> L’État reconnaît et soutient le rôle des associations et du bénévolat dans la vie collective.
@@ -1699,7 +1705,7 @@ L’État prend en compte les exigences de la solidarité intergénérationnelle
 
 ### Section 13 Culture, patrimoine et loisirs
 
-###### Art. 216[^33] Art et culture
+###### Art. 216[^34] Art et culture
 
 <sup>1</sup> L’État promeut la création artistique et l’activité culturelle. Il garantit leur diversité, leur accessibilité et leur enseignement. Il encourage les échanges culturels.
 
@@ -1747,7 +1753,7 @@ L’État prend en compte les exigences de la solidarité intergénérationnelle
 
 <sup>1</sup> Le contrôle externe de l’État est assuré par la Cour des comptes.
 
-<sup>2</sup> La révision des comptes de l’État est assurée par la Cour des comptes.[^34]
+<sup>2</sup> La révision des comptes de l’État est assurée par la Cour des comptes.[^35]
 
 ###### Art. 223 Secret de fonction
 
@@ -1791,7 +1797,7 @@ L’art. 131 s’applique par analogie au contrôle et à l’audit internes, ai
 
 <sup>2</sup> Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant trois ans. Elles peuvent s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur son étendue.
 
-<sup>3</sup> Les personnes privées des droits politiques à l’entrée en vigueur de la loi constitutionnelle du 29 novembre 2020 recouvrent immédiatement ces droits.[^35]
+<sup>3</sup> Les personnes privées des droits politiques à l’entrée en vigueur de la loi constitutionnelle du 29 novembre 2020 recouvrent immédiatement ces droits.[^36]
 
 ###### Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76 (initiatives populaires)
 
@@ -2082,7 +2088,10 @@ Devise 7
 
 Dignité 14<sup>1</sup>
 
-Discriminations (interdiction des) 15<sup>2</sup>
+Discriminations
+
+- – interdiction des 15<sup>2</sup>
+- – lutte contre les 210A
 
 Dispositions transitoires 224ss
 
@@ -2288,6 +2297,10 @@ Grand Conseil
 Grève (droit de) 37
 
 Groupes d’intérêts 84<sup>1</sup>, 104
+
+Haine
+
+- – lutte contre la 210A
 
 Hautes écoles spécialisées 196
 
@@ -2680,6 +2693,7 @@ Votation 45, 46, 63, 75
 [^30]: Accepté en votation populaire du 5 juin 2016, en vigueur depuis le 2 juil. 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. b, 1383).
 [^31]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 8 juil. 2023. Garantie de l’Ass. féd. du 22 sept. 2026 (FF 2026 3035 art. 1; 2024 1245).
 [^32]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 8 juil. 2023. Garantie de l’Ass. féd. du 22 sept. 2026 (FF 2026 3035 art. 1; 2024 1245). Les éléments «ou d’accueil avec hébergement à caractère permanent» et «ou accueillant» ne sont pas garantis.
-[^33]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 15 juin 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 5, 139).
-[^34]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 30 mars 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. a, 1383).
-[^35]: Accepté en votation populaire du 29 nov. 2020, en vigueur depuis le 19 déc. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 2, 1414).
+[^33]: Accepté en votation populaire du 9 juin 2024, en vigueur depuis le 6 juil. 2024. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 5, 1707).
+[^34]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 15 juin 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 5, 139).
+[^35]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 30 mars 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. a, 1383).
+[^36]: Accepté en votation populaire du 29 nov. 2020, en vigueur depuis le 19 déc. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 5 al. 2, 1414).
