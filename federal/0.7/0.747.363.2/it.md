@@ -4,22 +4,22 @@ sr: "0.747.363.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/773_790_686"
 title: "Convenzione internazionale del 23 settembre 1910 per l'unificazione di alcune regole in materia di assistenza e di salvataggio marittimi"
 lang: "it"
-version: "2012-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/773_790_686/20120321/it/xml/fedlex-data-admin-ch-eli-cc-1954-773_790_686-20120321-it-xml-2.xml"
+version: "2024-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/773_790_686/20240708/it/xml/fedlex-data-admin-ch-eli-cc-1954-773_790_686-20240708-it-xml-2.xml"
 format: "akn"
 ---
 
 0.747.363.2
 
-RU **1954** 868; FF **1953** III 781 ediz.franc. e **1953** III 749 ediz. ted.
+<sup></sup>RU **1954** 868; FF **1953** III 781 ediz.franc. e **1953** III 749 ediz. ted.
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione internazionale<br>per l’unificazione di alcune regole in materia di assistenza<br>e di salvataggio marittimi
 
-Conchiusa a Bruxelles il 23 settembre 1910<br>Approvata dall’Assemblea federale il 17 marzo 1954[^2]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 15 agosto 1954
+Conchiusa a Bruxelles il 23 settembre 1910<br>Approvata dall’Assemblea federale il 17 marzo 1954[^1]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 15 agosto 1954
 
-(Stato 21 marzo 2012)
+(Stato 8 luglio 2024)
 
 ###### Art. 1
 
@@ -146,58 +146,59 @@ Fatto a Bruxelles, in un solo esemplare, il 23 settembre 1910.
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 marzo 2012
+Campo d’applicazione l’8 luglio 2024
 
-| Stati partecipanti | Ratificazione<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 13 aprile | 1964 A | 20 luglio | 1964 |
-| Angola<sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
-| Antigua e Barbuda<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Angola <sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
+| Antigua e Barbuda <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Argentina | 28 febbraio | 1922 A | 15 aprile | 1922 |
-| Australia<sup>b</sup> | 9 settembre | 1930 A | 24 ottobre | 1930 |
-| [tab]Norfolk, Isola di<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Australia <sup>b</sup> | 9 settembre | 1930 A | 24 ottobre | 1930 |
+| [tab]Norfolk, Isola di <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Austria | 1° febbraio | 1913 | 1° marzo | 1913 |
-| Bahamas<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
-| Barbados<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Bahamas <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Barbados <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Belgio | 1° febbraio | 1913 | 1° marzo | 1913 |
-| Belize<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Belize <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Brasile | 31 dicembre | 1913 | 31 gennaio | 1914 |
-| Capo Verde<sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
+| Capo Verde <sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
 | [tab]Cina |  |  |  |  |
-| [tab]Hong Kong<sup>c</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
-| [tab]Macao<sup>d</sup> | 8 ottobre | 1999 | 20 dicembre | 1999 |
-| Cipro<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| [tab]Hong Kong <sup>c</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
+| [tab]Macao <sup>d</sup> | 8 ottobre | 1999 | 20 dicembre | 1999 |
+| Cipro <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Congo (Kinshasa) | 17 luglio | 1967 A | 17 agosto | 1967 |
+| Dominica <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Dominicana, Repubblica | 23 luglio | 1958 A | 25 settembre | 1958 |
 | Egitto | 19 novembre | 1943 A | 1° gennaio | 1944 |
-| Eritrea<sup>e</sup> | 9 novembre | 1934 A | 5 gennaio | 1935 |
+| Eritrea <sup>e</sup> | 9 novembre | 1934 A | 5 gennaio | 1935 |
 | Estonia | 15 maggio | 1929 A | 20 febbraio | 1930 |
 | Figi, Isole | 22 agosto | 1972 S | 10 ottobre | 1970 |
 | Finlandia | 17 luglio | 1923 A | 28 agosto | 1923 |
 | Francia | 1° febbraio | 1913 | 1° marzo | 1913 |
-| Gambia<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
-| Ghana<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
-| Giamaica<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Gambia <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Ghana <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Giamaica <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Giappone | 12 gennaio | 1914 | 12 febbraio | 1914 |
 | Grecia | 15 ottobre | 1913 | 15 novembre | 1913 |
-| Grenada<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
-| Guinea-Bissau<sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
-| Guyana<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Grenada <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Guinea-Bissau <sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
+| Guyana <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Haiti | 18 agosto | 1951 A | 1° novembre | 1951 |
-| India<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
-| Irlanda<sup>b</sup> | 1° febbraio | 1913 | 1° marzo | 1913 |
+| India <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Irlanda <sup>b</sup> | 1° febbraio | 1913 | 1° marzo | 1913 |
 | Italia | 2 giugno | 1913 | 2 luglio | 1913 |
-| Kenya<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
-| Kiribati<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Kenya <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Kiribati <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Lettonia | 2 agosto | 1932 A | 16 settembre | 1932 |
 | Lussemburgo | 18 febbraio | 1991 A | 22 maggio | 1991 |
 | Madagascar | 13 luglio | 1965 S | 26 giugno | 1960 |
-| Malaysia<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
-| Malta<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
-| Maurizio<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Malaysia <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Malta <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Maurizio <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Messico | 1° febbraio | 1913 | 1° marzo | 1913 |
-| Mozambico<sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
-| Nigeria<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Mozambico <sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
+| Nigeria <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Oman | 21 agosto | 1975 A | 1° ottobre | 1975 |
 | Papua Nuova Guinea | 14 ottobre | 1980 S | 16 settembre | 1975 |
 | Paraguay | 22 novembre | 1967 A | 22 dicembre | 1967 |
@@ -212,32 +213,32 @@ Campo d’applicazione il 21 marzo 2012
 | Turks e Caicos, Isole | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Romania | 1° febbraio | 1913 | 1° marzo | 1913 |
 | Russia | 10 luglio | 1936 A | 27 agosto | 1936 |
-| Saint Kitts e Nevis<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Saint Kitts e Nevis <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Saint Vincent e Grenadine | 21 settembre | 2001 S | 28 ottobre | 1979 |
 | Salomone, Isole | 17 settembre | 1981 S | 7 luglio | 1978 |
 | Santa Lucia | 21 marzo | 1990 S | 22 febbraio | 1979 |
-| São Tomé e Príncipe<sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
-| Seicelle<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| São Tomé e Príncipe <sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
+| Seicelle <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Serbia | 31 dicembre | 1931 A | 12 febbraio | 1932 |
+| Sierra Leone <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Singapore | 18 giugno | 1974 S | 9 agosto | 1965 |
 | Siria | 1° agosto | 1974 A | 1° settembre | 1974 |
 | Slovenia | 16 novembre | 1991 S | 25 giugno | 1991 |
-| Somalia<sup>b</sup> <sup>c</sup> | 9 novembre | 1934 A | 5 gennaio | 1935 |
-| Sri Lanka<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Somalia <sup>b</sup> <sup>c</sup> | 9 novembre | 1934 A | 5 gennaio | 1935 |
+| Sri Lanka <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Stati Uniti | 1° febbraio | 1913 | 1° marzo | 1913 |
 | Svizzera | 28 maggio | 1954 A | 15 agosto | 1954 |
-| Timor-Leste<sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
+| Timor-Leste <sup>a</sup> | 30 luglio | 1914 A | 30 agosto | 1914 |
 | Tonga | 13 giugno | 1978 A | 30 luglio | 1978 |
-| Trinidad e Tobago<sup>b</sup> | 3 febbraio | 1913 A | 3 marzo | 1913 |
+| Trinidad e Tobago <sup>b</sup> | 3 febbraio | 1913 A | 3 marzo | 1913 |
 | Turchia | 4 luglio | 1955 A | 16 settembre | 1955 |
-| Tuvalu<sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
+| Tuvalu <sup>b</sup> | 1° febbraio | 1913 A | 3 marzo | 1913 |
 | Ungheria | 1° febbraio | 1913 | 1° marzo | 1913 |
 | Uruguay | 21 luglio | 1915 A | 24 agosto | 1915 |
-| <sup>a</sup> | Adesione o ratifica ad opera del Portogallo. |  |  |  |
-| <sup>b</sup> | Adesione o ratifica ad opera del Regno Unito. |  |  |  |
-| <sup>c</sup> | Adesione o ratifica ad opera dell’Italia. |  |  |  |
-| <sup>d</sup> | Dal 3 mar. 1913 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. La Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |
-| <sup>e</sup> | Dal 30 ago. 1914 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 ott. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |
+| <sup>a</sup> Adesione o ratifica ad opera del Portogallo. |  |  |  |  |
+| <sup>b</sup> Adesione o ratifica ad opera del Gran Bretagna. |  |  |  |  |
+| <sup>c</sup> Adesione o ratifica ad opera dell’Italia. |  |  |  |  |
+| <sup>d</sup> Dal 3 mar. 1913 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. La Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
+| <sup>e</sup> Dal 30 ago. 1914 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 ott. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: N. 4 del DF del 17 marzo 1954 (RU 1954 663).
+[^1]: N. 4 del DF del 17 marzo 1954 (RU 1954 663).

@@ -4,8 +4,8 @@ sr: "0.747.363.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/773_790_686"
 title: "Internationales Übereinkommen vom 23. September 1910 zur einheitlichen Feststellung einzelner Regeln über die Hilfeleistung und die Bergung in Seenot"
 lang: "de"
-version: "2012-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/773_790_686/20120321/de/xml/fedlex-data-admin-ch-eli-cc-1954-773_790_686-20120321-de-xml-2.xml"
+version: "2024-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/773_790_686/20240708/de/xml/fedlex-data-admin-ch-eli-cc-1954-773_790_686-20240708-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1954** 773; BBl **1953** III 749
 
-Übersetzung*[^1]*
+Übersetzung
 
 Internationales Übereinkommen<br>zur einheitlichen Feststellung einzelner Regeln<br>über die Hilfeleistung und die Bergung in Seenot
 
-Abgeschlossen in Brüssel am 23. September 1910<br>Von der Bundesversammlung genehmigt am 17. März 1954[^2]<br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954<br>In Kraft getreten für die Schweiz am 15. August 1954
+Abgeschlossen in Brüssel am 23. September 1910<br>Von der Bundesversammlung genehmigt am 17. März 1954[^1]<br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954<br>In Kraft getreten für die Schweiz am 15. August 1954
 
-(Stand am 21. März 2012)
+(Stand am 8. Juli 2024)
 
 ###### Art. 1
 
@@ -144,56 +144,57 @@ Geschehen in Brüssel, in einer einzigen Ausfertigung, am 23. September 1910.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 21. März 2005
+Geltungsbereich am 8. Juli 2024
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 19. November | 1943 B | 1. Januar | 1944 |
 | Algerien | 13. April | 1964 B | 20. Juli | 1964 |
-| Angola<sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
-| Antigua und Barbuda<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Angola <sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
+| Antigua und Barbuda <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Argentinien | 28. Februar | 1922 B | 15. April | 1922 |
-| Australien<sup>b</sup> | 9. September | 1930 B | 24. Oktober | 1930 |
-| [tab]Norfolk-Insel<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Bahamas<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Barbados<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Australien <sup>b</sup> | 9. September | 1930 B | 24. Oktober | 1930 |
+| [tab]Norfolk-Insel <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Bahamas <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Barbados <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Belgien | 1. Februar | 1913 | 1. März | 1913 |
-| Belize<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Belize <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Brasilien | 31. Dezember | 1913 | 31. Januar | 1914 |
 | China |  |  |  |  |
-| [tab]Hongkong<sup>d</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
-| [tab]Macau<sup>e</sup> | 8. Oktober | 1999 | 20. Dezember | 1999 |
+| [tab]Hongkong <sup>d</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
+| [tab]Macau <sup>e</sup> | 8. Oktober | 1999 | 20. Dezember | 1999 |
+| Dominica <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Dominikanische Republik | 23. Juli | 1958 B | 25. September | 1958 |
-| Eritrea<sup>c</sup> | 9. November | 1934 B | 5. Januar | 1935 |
+| Eritrea <sup>c</sup> | 9. November | 1934 B | 5. Januar | 1935 |
 | Estland | 15. Mai | 1929 B | 20. Februar | 1930 |
 | Fidschi | 22. August | 1972 N | 10. Oktober | 1970 |
 | Finnland | 17. Juli | 1923 B | 28. August | 1923 |
 | Frankreich | 1. Februar | 1913 | 1. März | 1913 |
-| Gambia<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Ghana<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Grenada<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Gambia <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Ghana <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Grenada <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Griechenland | 15. Oktober | 1913 | 15. November | 1913 |
-| Guinea-Bissau<sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
-| Guyana<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Guinea-Bissau <sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
+| Guyana <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Haiti | 18. August | 1951 B | 1. November | 1951 |
-| Indien<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Irland<sup>b</sup> | 1. Februar | 1913 | 1. März | 1913 |
+| Indien <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Irland <sup>b</sup> | 1. Februar | 1913 | 1. März | 1913 |
 | Italien | 2. Juni | 1913 | 2. Juli | 1913 |
-| Jamaika<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Jamaika <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Japan | 12. Januar | 1914 | 12. Februar | 1914 |
-| Kap Verde<sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
-| Kenia<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Kiribati<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Kap Verde <sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
+| Kenia <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Kiribati <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Kongo (Kinshasa) | 17. Juli | 1967 B | 17. August | 1967 |
 | Lettland | 2. August | 1932 B | 16. September | 1932 |
 | Luxemburg | 18. Februar | 1991 B | 22. Mai | 1991 |
 | Madagaskar | 13. Juli | 1965 N | 26. Juni | 1960 |
-| Malaysia<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Malta<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Mauritius<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Malaysia <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Malta <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Mauritius <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Mexiko | 1. Februar | 1913 | 1. März | 1913 |
-| Mosambik<sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
-| Nigeria<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Mosambik <sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
+| Nigeria <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Oman | 21. August | 1975 B | 1. Oktober | 1975 |
 | Österreich | 1. Februar | 1913 | 1. März | 1913 |
 | Papua-Neuguinea | 14. Oktober | 1980 N | 16. September | 1975 |
@@ -202,25 +203,26 @@ Geltungsbereich am 21. März 2005
 | Portugal | 25. Juli | 1913 | 25. August | 1913 |
 | Rumänien | 1. Februar | 1913 | 1. März | 1913 |
 | Russland | 10. Juli | 1936 B | 27. August | 1936 |
-| St. Kitts und Nevis<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| St. Kitts und Nevis <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | St. Lucia | 21. März | 1990 N | 22. Februar | 1979 |
 | St. Vincent und die Grenadinen | 21. September | 2001 N | 28. Oktober | 1979 |
 | Salomoninseln | 17. September | 1981 N | 7. Juli | 1978 |
-| São Tomé und Príncipe<sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
+| São Tomé und Príncipe <sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
 | Schweiz | 28. Mai | 1954 B | 15. August | 1954 |
 | Serbien | 31. Dezember | 1931 B | 12. Februar | 1932 |
-| Seychellen<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Seychellen <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Sierra Leone <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Singapur | 18. Juni | 1974 N | 9. August | 1965 |
 | Slowenien | 16. November | 1991 N | 25. Juni | 1991 |
-| Somalia<sup>a</sup> <sup>c</sup> | 9. November | 1934 B | 5. Januar | 1935 |
-| Sri Lanka<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Somalia <sup>a</sup> <sup>c</sup> | 9. November | 1934 B | 5. Januar | 1935 |
+| Sri Lanka <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
 | Syrien | 1. August | 1974 B | 1. September | 1974 |
-| Timor-Leste<sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
+| Timor-Leste <sup>a</sup> | 30. Juli | 1914 B | 30. August | 1914 |
 | Tonga | 13. Juni | 1978 B | 30. Juli | 1978 |
-| Trinidad und Tobago<sup>b</sup> | 3. Februar | 1913 B | 3. März | 1913 |
+| Trinidad und Tobago <sup>b</sup> | 3. Februar | 1913 B | 3. März | 1913 |
 | Türkei | 4. Juli | 1955 B | 16. September | 1955 |
-| Tuvalu<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| Ungarn<sup>b</sup> | 1. Februar | 1913 | 1. März | 1913 |
+| Tuvalu <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| Ungarn <sup>b</sup> | 1. Februar | 1913 | 1. März | 1913 |
 | Uruguay | 21. Juli | 1915 B | 24. August | 1915 |
 | Vereinigte Staaten | 1. Februar | 1913 | 1. März | 1913 |
 | Vereinigtes Königreich |  |  |  |  |
@@ -230,12 +232,11 @@ Geltungsbereich am 21. März 2005
 | Kaimaninseln | 1. Februar | 1913 B | 3. März | 1913 |
 | [tab]St. Helena | 1. Februar | 1913 B | 3. März | 1913 |
 | [tab]Turks- und Caicosinseln | 1. Februar | 1913 B | 3. März | 1913 |
-| Zypern<sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
-| <sup>a</sup> | Ratifikation oder Beitrittserkl. durch Portugal. |  |  |  |
-| <sup>b</sup> | Ratifikation oder Beitrittserkl. durch Grossbritannien. |  |  |  |
-| <sup>c</sup> | Ratifikation oder Beitrittserkl. durch Italien. |  |  |  |
-| <sup>d</sup> | Vom 3. März 1913 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserkl. des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Das Übereink. ist seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
-| <sup>e</sup> | Vom 30. Aug. 1914 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserkl. Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erkl. vom 5. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
+| Zypern <sup>b</sup> | 1. Februar | 1913 B | 3. März | 1913 |
+| <sup>a</sup> Ratifikation oder Beitrittserklärung durch Portugal. |  |  |  |  |
+| <sup>b</sup> Ratifikation oder Beitrittserklärung durch Grossbritannien. |  |  |  |  |
+| <sup>c</sup> Ratifikation oder Beitrittserklärung durch Italien. |  |  |  |  |
+| <sup>d</sup> Vom 3. März 1913 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserkl. des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Das Übereink. ist seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| <sup>e</sup> Vom 30. Aug. 1914 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserkl. Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erkl. vom 5. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung
-[^2]: Ziff. 4 des BB vom 17. März 1954 (AS 1954 749).
+[^1]: Ziff. 4 des BB vom 17. März 1954 (AS 1954 749).
