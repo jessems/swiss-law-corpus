@@ -4,8 +4,8 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Convention du 28 août 2003 sur l'Institut européen des forêts"
 lang: "fr"
-version: "2020-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20200619/fr/xml/fedlex-data-admin-ch-eli-cc-2011-245-20200619-fr-xml-2.xml"
+version: "2024-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20240708/fr/xml/fedlex-data-admin-ch-eli-cc-2011-245-20240708-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RO **2011** 1619; FF **2010** 305
 
 Texte authentifié
 
-Convention<br>sur l’Institut européen des forêts**[^1]**
+Convention<br>sur l’Institut européen des forêts<sup>[^1]</sup>
 
 Conclue à Joensuu le 28 août 2003
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 8 mars 2011
 
 Entrée en vigueur pour la Suisse le 7 mai 2011
 
-(Etat le 19 (Etat le 19
+(État le 8 juillet 2024)
 
 Les Parties à la présente Convention,
 
@@ -205,9 +205,9 @@ Fait en langue anglaise, à Joensuu, le 28 août 2003.
 
 (Suivent les signatures)
 
-Champ d’application le 19 juin 2020
+Champ d’application le 8 juillet 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 9 mars | 2005 | 4 septembre | 2005 |
 | Autriche | 14 septembre | 2005 | 13 novembre | 2005 |
@@ -238,6 +238,7 @@ Champ d’application le 19 juin 2020
 | Suède | 19 janvier | 2005 | 4 septembre | 2005 |
 | Suisse | 8 mars | 2011 | 7 mai | 2011 |
 | Turquie | 3 octobre | 2006 | 2 décembre | 2006 |
+| Ukraine | 26 janvier | 2022 A | 27 mars | 2022 |
 | <sup>a</sup> Pas applicable aux Îles Féroé et au Groenland. |  |  |  |  |
 
 [^1]: Nouvelle teneur de la Conv. selon l’erratum publié le 23 avr. 2013 (RO 2013 1199).

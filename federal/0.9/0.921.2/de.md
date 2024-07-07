@@ -4,8 +4,8 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Übereinkommen vom 28. August 2003 über das Europäische Forstinstitut"
 lang: "de"
-version: "2020-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20200619/de/xml/fedlex-data-admin-ch-eli-cc-2011-245-20200619-de-xml-2.xml"
+version: "2024-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20240708/de/xml/fedlex-data-admin-ch-eli-cc-2011-245-20240708-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS **2011** 1619; BBl **2010** 333
 
-Authentifizierter Text*[^1]*
+Authentifizierter Text
 
 Übereinkommen <br>über das Europäische Forstinstitut
 
 Abgeschlossen in Joensuu am 28. August 2003
 
-Von der Bundesversammlung genehmigt am 1. Oktober 2010[^2]
+Von der Bundesversammlung genehmigt am 1. Oktober 2010[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 8. März 2011
 
 In Kraft getreten für die Schweiz am 7. Mai 2011
 
-(Stand am 19. Juni 2020)
+(Stand am 8. Juli 2024)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -210,7 +210,7 @@ Geschehen zu Joensuu am 28. August 2003 in englischer Sprache.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 19. Juni 2020
+Geltungsbereich am 8. Juli 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -242,8 +242,8 @@ Geltungsbereich am 19. Juni 2020
 | Spanien | 1. Juli | 2005 | 4. September | 2005 |
 | Tschechische Republik | 18. Juli | 2007 B | 16. September | 2007 |
 | Türkei | 3. Oktober | 2006 | 2. Dezember | 2006 |
+| Ukraine | 26. Januar | 2022 B | 27. März | 2022 |
 | Vereinigtes Königreich | 16. November | 2007 | 15. Januar | 2008 |
 | <sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
-[^1]: Übersetzung des englischen Originaltexts.
-[^2]: AS 2011 1617
+[^1]: AS 2011 1617

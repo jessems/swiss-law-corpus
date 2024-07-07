@@ -4,8 +4,8 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Convenzione del 28 agosto 2003 sull'Istituto forestale europeo"
 lang: "it"
-version: "2020-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20200619/it/xml/fedlex-data-admin-ch-eli-cc-2011-245-20200619-it-xml-2.xml"
+version: "2024-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20240708/it/xml/fedlex-data-admin-ch-eli-cc-2011-245-20240708-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione <br>sull’Istituto forestale europeo
 
-Conclusa a Joensuu il 28 agosto 2003
+Conclusa a Joensuu il 28 agosto 2003<br>Approvata dall’Assemblea federale il 1<sup>°</sup> ottobre 2010[^1]<br>Strumento di ratifica depositato dalla Svizzera l’8 marzo 2011<br>Entrata in vigore per la Svizzera il 7 maggio 2011
 
-Approvata dall’Assemblea federale il 1<sup>°</sup> ottobre 2010[^1]
-
-Strumento di ratifica depositato dalla Svizzera l’8 marzo 2011
-
-Entrata in vigore per la Svizzera il 7 maggio 2011
-
-(Stato 19 giugno 2020)
+(Stato 8 luglio 2024)
 
 Le Parti della Convenzione, da qui in poi indicate come Parti contraenti,
 
@@ -208,9 +202,9 @@ Fatta in lingua inglese a Joensuu, il 28 agosto 2003.
 
 (Seguono le firme)
 
-Campo d’applicazione il 19 giugno 2020
+Campo d’applicazione l’8 luglio 2024
 
-| Stati parte | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria | 14 settembre | 2005 | 13 novembre | 2005 |
 | Belgio | 24 maggio | 2017 A | 23 luglio | 2017 |
@@ -241,6 +235,7 @@ Campo d’applicazione il 19 giugno 2020
 | Svezia | 19 gennaio | 2005 | 4 settembre | 2005 |
 | Svizzera | 8 marzo | 2011 | 7 maggio | 2011 |
 | Turchia | 3 ottobre | 2006 | 2 dicembre | 2006 |
+| Ucraina | 26 gennaio | 2022 A | 27 marzo | 2022 |
 | <sup>a</sup> La Conv. non si applica alle isole Faeröer e alla Groenlandia. |  |  |  |  |
 
 [^1]: RU 2011 1617
