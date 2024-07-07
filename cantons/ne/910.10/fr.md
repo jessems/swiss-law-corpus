@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.10"
 title: "Règlement général d'exécution de la loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213425/fr"
+version: "2024-07-08"
+source: "https://www.lexfind.ch/tolv/245585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10162"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général d'exécution de la loi sur la promotion de
 l'agriculture (RELPAgr)
 
 Etat au
-1er janvier 2022
+8 juillet 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 20091);
@@ -114,7 +114,7 @@ décembre 19986).
 
 2
 
-Abrogés par A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
+Abrogés par A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1er janvier 2020
 RSN 215.111
 RS 913.1
 
@@ -195,7 +195,7 @@ leurs frais de contrôle.
 7)
 8)
 
-Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1er janvier 2020
+Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
 Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
 
 3
@@ -360,7 +360,7 @@ Art. 27 Les crédits d'investissements et l'aide aux exploitations paysannes
 sont financés par:
 11)
 
-Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1er janvier 2015 et modifié
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 er janvier 2015 et modifié
 par R du 17 août 2016 (RSN 461.13; FO 2016 N° 33) avec effet au 17 août 2016
 
 5
@@ -438,7 +438,7 @@ les stocks de vins de Neuchâtel en leur possession au 31 décembre de chaque
 
 Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
 Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
-14) Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
+14) Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1er janvier 2020
 15) Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
 13)
 
@@ -507,9 +507,9 @@ communale
 16)
 
 Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
-Teneur selon A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 er janvier 2015
+Teneur selon A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1er janvier 2015
 18) RSN 631.0
-19) Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1er janvier 2015
+19) Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 er janvier 2015
 17)
 
 7
@@ -744,7 +744,7 @@ exploitants victimes de dommages découlant de maladies épizootiques non
 
 10
 
-Abrogé par A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1 er janvier 2020
+Abrogé par A du 8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1er janvier 2020
 
 910.10
 prévisibles et d'une gravité exceptionnelle pour autant qu'aucune indemnisation
@@ -827,12 +827,12 @@ RSN 152.150.10
 11
 
 910.10
-Art. 5928) 1La contribution annuelle obligatoire perçue des propriétaires de
-vigne par l'intermédiaire des communes est de 295 francs par hectare de vigne.
+Art. 5928) 1La contribution annuelle obligatoire perçue des exploitant-e-s de
+vignes est de 400 francs par hectare de vigne.
 2
 
-La contribution annuelle obligatoire perçue de tout encaveur est de 2 francs par
-quintal de raisin.
+La contribution annuelle obligatoire perçue de tout encavage est de 2,50 francs
+par quintal de raisin.
 3
 
 La subvention versée à l'IVN et à la Fédération neuchâteloise des vignerons
@@ -896,9 +896,9 @@ Modification temporaire du 8 avril 202030)
 
 28)
 
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet au 1er février 2011, A du 3 juin
-2015 (FO 2015 N° 22) avec effet rétroactif au 1 er janvier 2015 et A du 8 avril 2020 (FO 2020
-N° 15) avec effet rétroactif au 1er janvier 2020
+Teneur selon A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 er janvier 2015, A du
+8 avril 2020 (FO 2020 N° 15) avec effet rétroactif au 1er janvier 2020 et A du 8 juillet 2024 (FO
+N°28) avec effet immédiat
 29) Introduit selon A du 16 octobre 2013 (FO 2013 N° 43) avec effet rétroactif du 1 er octobre 2013
 au 31 décembre 2015
 30) FO 2020 N° 15
