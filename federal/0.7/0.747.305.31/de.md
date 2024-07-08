@@ -4,22 +4,22 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Übereinkommen vom 9. April 1965 zur Erleichterung des internationalen Seeverkehrs (mit Anlage)"
 lang: "de"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20210428/de/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20210428-de-xml-2.xml"
+version: "2024-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20240709/de/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20240709-de-xml-6.xml"
 format: "akn"
 ---
 
 0.747.305.31
 
-AS **1968**706; BBl **1967**II 1197
+<sup></sup>AS **1968** 706; BBl **1967** II 1197
 
 Übersetzung
 
-Übereinkommen <br>zu Erleichterung des internationalen Seeverkehrs
+Übereinkommen <br>zur Erleichterung des internationalen Seeverkehrs
 
 Abgeschlossen in London am 9. April 1965 <br>Von der Bundesversammlung genehmigt am 12. März 1968[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. April 1968 <br>In Kraft getreten für die Schweiz am 22. Juni 1968
 
-(Stand am 28. April 2021)
+(Stand am 9. Juli 2024)
 
 Die Vertragsregierungen –
 
@@ -371,7 +371,7 @@ Diese Empfehlung soll die öffentlichen Behörden nicht an einer weiteren Verneh
 
 ## E. Massnahmen zur Erleichterung der Abfertigung von Ladung, <br>Fahrgästen, Besatzung und Gepäck
 
-2.12 *Empfehlun**g.*Die öffentlichen Behörden sollen mit Unterstützung der Reeder und der Hafenbehörden geeignete Massnahmen treffen, um die Liegezeit im Hafen so kurz wie möglich zu halten; sie sollen zu diesem Zweck Vorkehrungen für einen befriedigenden Ablauf des Hafenbetriebs treffen und alle Verfahren im Zusammenhang mit dem Ein- und Auslaufen von Schiffen einschliesslich der Vorkehrungen für Ein- und Ausschiffung, Laden und Löschen, Dienstleistungen und ähnliches sowie die damit verbundenen Sicherheitsmassnahmen häufig überprüfen. Sie sollen ferner dafür sorgen, dass Frachtschiffe und ihre Ladung nach Möglichkeit im Lade- und Löschbereich angemeldet und abgefertigt werden können.
+2.12 *Empfehlung.*Die öffentlichen Behörden sollen mit Unterstützung der Reeder und der Hafenbehörden geeignete Massnahmen treffen, um die Liegezeit im Hafen so kurz wie möglich zu halten; sie sollen zu diesem Zweck Vorkehrungen für einen befriedigenden Ablauf des Hafenbetriebs treffen und alle Verfahren im Zusammenhang mit dem Ein- und Auslaufen von Schiffen einschliesslich der Vorkehrungen für Ein- und Ausschiffung, Laden und Löschen, Dienstleistungen und ähnliches sowie die damit verbundenen Sicherheitsmassnahmen häufig überprüfen. Sie sollen ferner dafür sorgen, dass Frachtschiffe und ihre Ladung nach Möglichkeit im Lade- und Löschbereich angemeldet und abgefertigt werden können.
 
 2.12.1 *Empfehlung.*Die öffentlichen Behörden sollen mit Unterstützung der Reeder und der Hafenbehörden geeignete Massnahmen treffen, um einen befriedigenden Ablauf des Hafenbetriebs zu gewährleisten, damit die Umschlags- und Abfertigungsverfahren für die Ladung reibungslos und vereinfacht vonstatten gehen. Diese Vorkehrungen sollen alle Arbeitsgänge nach dem Anlegen des Schiffes am Kai zwecks Löschen und Abfertigung durch die öffentlichen Behörden und nötigenfalls zwecks Lagerung und Weiterversand der Ladung umfassen. Es soll einen geeigneten, direkten Verbindungsweg zwischen dem Lagerhaus und dem Bereich für die Abfertigung durch die öffentlichen Behörden geben, die beide in der Nähe des Kais liegen sollen, und es sollen nach Möglichkeit automatische Transportvorrichtungen vorhanden sein.
 
@@ -433,7 +433,7 @@ Dieser Abschnitt enthält die Bestimmungen über die Förmlichkeiten, welche die
 
 3.4 *Empfehlung.*Die öffentlichen Behörden sollen von den sich ein- oder ausschiffenden Fahrgästen oder den in ihrem Namen handelnden Reedern ausser den bereits in ihren Reisepässen oder amtlichen Identitätsdokumenten enthaltenen Angaben keine gleichlautenden oder zusätzlichen schriftlichen Angaben verlangen, sofern sie nicht erforderlich sind, um die in dieser Anlage vorgesehenen Dokumente auszufüllen.
 
-3.5 *Em**pfehlung.*Öffentliche Behörden, die von den sich ein- oder ausschiffenden Fahrgästen schriftliche Angaben verlangen, die über die erforderlichen Angaben zur Ausfüllung der in dieser Anlage vorgesehenen Dokumente hinausgehen, sollen die der weiteren Identifizierung der Fahrgäste dienende Befragung auf die in Empfehlung 3.6 (Ein-/Ausschiffungskarte) vorgesehenen Punkte beschränken. Die genannten Behörden sollen die von einem Fahrgast ausgefüllte Ein- oder Ausschiffungskarte anerkennen, ohne zu verlangen, dass sie vom Reeder ausgefüllt oder nachgeprüft wird. Leserliche handschriftliche Eintragungen auf der Karte in Kursivschrift sollen zulässig sein, sofern in dem Formblatt nicht Blockschrift vorgeschrieben ist. Von jedem Fahrgast soll nur eine Ausfertigung der Ein- oder Ausschiffungskarte, gegebenenfalls mit einem oder mehreren gleichzeitig angefertigten Durchdrucken, verlangt werden.
+3.5 *Empfehlung.*Öffentliche Behörden, die von den sich ein- oder ausschiffenden Fahrgästen schriftliche Angaben verlangen, die über die erforderlichen Angaben zur Ausfüllung der in dieser Anlage vorgesehenen Dokumente hinausgehen, sollen die der weiteren Identifizierung der Fahrgäste dienende Befragung auf die in Empfehlung 3.6 (Ein-/Ausschiffungskarte) vorgesehenen Punkte beschränken. Die genannten Behörden sollen die von einem Fahrgast ausgefüllte Ein- oder Ausschiffungskarte anerkennen, ohne zu verlangen, dass sie vom Reeder ausgefüllt oder nachgeprüft wird. Leserliche handschriftliche Eintragungen auf der Karte in Kursivschrift sollen zulässig sein, sofern in dem Formblatt nicht Blockschrift vorgeschrieben ist. Von jedem Fahrgast soll nur eine Ausfertigung der Ein- oder Ausschiffungskarte, gegebenenfalls mit einem oder mehreren gleichzeitig angefertigten Durchdrucken, verlangt werden.
 
 3.6 *Empfehlung.*In der Ein- oder Ausschiffungskarte sollen die öffentlichen Behörden keine anderen als die folgenden Angaben verlangen:
 
@@ -673,9 +673,9 @@ Anmerkung:
 
 Die Vertragsregierung werden aufgefordert, bei der Einsetzung eines nationalen Ausschusses zur Erleichterung des Seeverkehrs oder eines ähnlichen nationalen Koordinierungsgremiums die in FAL.5/Circ.2 enthaltenen Richtlinien zu berücksichtigen.
 
-Geltungsbereich am 28. April 2021
+Geltungsbereich am 9. Juli 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten* | 12. Februar | 1987 | 20. April | 1987 |
 | Albanien | 19. Dezember | 2005 B | 17. Februar | 2006 |
@@ -689,6 +689,7 @@ Geltungsbereich am 28. April 2021
 | Barbados | 30. September | 1982 B | 29. November | 1982 |
 | Belarus | 5. Dezember | 2016 B | 3. Februar | 2016 |
 | Belgien | 4. Januar | 1967 | 5. März | 1967 |
+| Belize | 9. Oktober | 2023 B | 8. Dezember | 2023 |
 | Benin | 2. März | 1992 B | 1. Mai | 1992 |
 | Brasilien | 22. August | 1977 | 21. Oktober | 1977 |
 | Bulgarien | 22. April | 1999 B | 21. Juni | 1999 |
@@ -714,7 +715,9 @@ Geltungsbereich am 28. April 2021
 | Georgien | 25. August | 1995 B | 24. Oktober | 1995 |
 | Ghana | 5. November | 1965 | 5. März | 1967 |
 | Griechenland | 8. Juni | 1972 | 7. August | 1972 |
+| Guatemala | 7. März | 2023 B | 6. Mai | 2023 |
 | Guinea | 19. Januar | 1981 B | 20. März | 1981 |
+| Guinea-Bissau | 12. Mai | 2022 B | 11. Juli | 2022 |
 | Guyana | 10. Dezember | 1997 B | 8. Februar | 1998 |
 | Honduras | 26. Januar | 2006 B | 25. März | 2006 |
 | Indien | 25. Mai | 1976 B | 24. Juli | 1976 |
@@ -751,6 +754,7 @@ Geltungsbereich am 28. April 2021
 | Marshallinseln | 29. November | 1994 B | 28. Januar | 1995 |
 | Mauritius | 18. Juni | 1990 B | 17. August | 1990 |
 | Mexiko | 31. Mai | 1983 B | 30. Juli | 1983 |
+| Moldau | 13. April | 2023 B | 12. Juni | 2023 |
 | Monaco | 9. April | 1965 | 5. März | 1967 |
 | Montenegro | 3. Juni | 2006 N | 3. Juni | 2006 |
 | Neuseeland | 27. Juli | 1973 B | 25. September | 1973 |
@@ -784,13 +788,14 @@ Geltungsbereich am 28. April 2021
 | Slowenien | 12. November | 1992 N | 25. Juni | 1991 |
 | Spanien | 24. August | 1973 | 23. Oktober | 1973 |
 | Sri Lanka | 6. März | 1998 B | 5. Mai | 1998 |
-| St. Kitts und Nevis | 4. Oktober | 2004 B | 6. Dezember | 2004 |
+| St. Kitts und Nevis | 7. Oktober | 2004 B | 6. Dezember | 2004 |
 | St. Lucia | 20. Mai | 2004 B | 19. Juli | 2004 |
 | St. Vincent und die Grenadinen | 2. Juli | 2020 B | 30. September | 2020 |
 | Suriname | 29. November | 1975 N | 25. November | 1975 |
 | Syrien* | 6. Februar | 1975 B | 7. April | 1975 |
 | Tansania | 23. Juli | 2008 B | 21. September | 2008 |
 | Thailand | 28. November | 1991 B | 27. Januar | 1992 |
+| Togo | 8. Juli | 2021 B | 6. September | 2021 |
 | Tonga | 18. September | 2003 B | 17. November | 2003 |
 | Trinidad und Tobago | 16. März | 1967 | 15. Mai | 1967 |
 | Tschechische Republik* | 19. Oktober | 1993 N | 1. Januar | 1993 |
@@ -812,12 +817,9 @@ Geltungsbereich am 28. April 2021
 | Vereinigtes Königreich | 24. Februar | 1966 | 5. März | 1967 |
 | Vietnam | 23. Januar | 2006 B | 24. März | 2006 |
 | Zypern | 9. März | 2004 B | 8. Mai | 2004 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| ** Einwendungen. |  |  |  |  |
-| Die Vorbehalte, Erklärungen und die Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup>Vom 5. März 1967 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem <br>1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und die Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 5. März 1967 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem <br>1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
-[^1]: Ziff. 1 Bst. a des BB vom 12. März 1968 (AS 1968 705).
+[^1]: Ziff. 1 Bst. a des BB vom 12. März 1968 (AS 1968 705)
 [^2]: Geänderte Fassung vom 19. Nov. 1973, von der BVers genehmigt am 24. Sept. 1975, in Kraft getreten für die Schweiz am 2. Juni 1984 (AS 1984 423; BBl 1975 I 929).
 [^3]: SR 0.193.501
 [^4]: SR 0.120
