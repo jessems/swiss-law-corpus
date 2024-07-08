@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/147"
 title: "Ordonnance du 10 avril 2024 instituant des mesures à l’encontre des personnes et entités qui soutiennent le Hamas ou le Djihad islamique palestinien"
 lang: "fr"
-version: "2024-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20240410/fr/xml/fedlex-data-admin-ch-eli-cc-2024-147-20240410-fr-xml-3.xml"
+version: "2024-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20240709/fr/xml/fedlex-data-admin-ch-eli-cc-2024-147-20240709-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre des personnes et entités qui soutiennent le Hamas ou le Djihad islamique palestinien
 
-du 10 avril 2024 (État le 10 avril 2024)
+du 10 avril 2024 (État le 9 juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -144,4 +144,4 @@ Annexe
 
 [^1]: RS 946.231
 [^2]: RS 142.204
-[^3]: Le contenu de la présente annexe est publié au RO et au RS uniquement sous la forme d’un renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/147 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/346 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.

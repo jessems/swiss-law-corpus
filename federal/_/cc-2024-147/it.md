@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/147"
 title: "Ordinanza del 10 aprile 2024 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni che sostengono Hamas o la Jihad islamica palestinese"
 lang: "it"
-version: "2024-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20240410/it/xml/fedlex-data-admin-ch-eli-cc-2024-147-20240410-it-xml-3.xml"
+version: "2024-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20240709/it/xml/fedlex-data-admin-ch-eli-cc-2024-147-20240709-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti delle persone e delle organizzazioni che sostengono Hamas o la Jihad islamica palestinese
 
-del 10 aprile 2024 (Stato 10 aprile 2024)
+del 10 aprile 2024 (Stato 9 luglio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -144,4 +144,4 @@ Allegato
 
 [^1]: RS 946.231
 [^2]: RS 142.204
-[^3]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/147 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^3]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/346 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
