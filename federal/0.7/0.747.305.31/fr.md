@@ -4,12 +4,14 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Convention du 9 avril 1965 visant à faciliter le trafic maritime international (avec annexe)"
 lang: "fr"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20210428/fr/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20210428-fr-xml-2.xml"
+version: "2024-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20240709/fr/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20240709-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.747.305.31
+
+<sup></sup>RO **1968** 730; FF **1967** II 1189
 
 Texte original
 
@@ -17,7 +19,7 @@ Convention<br>visant à faciliter le trafic maritime international
 
 Signée à Londres le 9 avril 1965<br>Approuvée par l’Assemblée fédérale le 12 mars 1968[^1]<br>Entrée en vigueur le 5 mars 1967<br>Entrée en vigueur pour la Suisse le 22 juin 1968
 
-(Etat le 28 avril 2021)
+(État le 9 juillet 2024)
 
 Les Gouvernements contractants,
 
@@ -33,7 +35,7 @@ Conformément aux dispositions de la présente Convention et de son Annexe, les 
 
 <sup>1.</sup> Les Gouvernements contractants s’engagent à coopérer, conformément aux dispositions de la présente Convention, pour élaborer et appliquer les mesures destinées à faciliter l’arrivée, le séjour au port et la sortie des navires. Ces mesures seront, dans toute la mesure du possible, au moins aussi favorables que celles qui sont en vigueur pour d’autres modes de transport internationaux, bien qu’elles puissent en différer selon les conditions particulières à chacun d’eux.
 
-<sup>2.</sup> Les mesures destinées faciliter le trafic maritime international, prévues dans la présente Convention et son Annexe, s’appliquent également aux navires d’Etats riverains ou non de la mer, dont les gouvernements sont parties à la présente Convention.
+<sup>2.</sup> Les mesures destinées faciliter le trafic maritime international, prévues dans la présente Convention et son Annexe, s’appliquent également aux navires d’États riverains ou non de la mer, dont les gouvernements sont parties à la présente Convention.
 
 <sup>3.</sup> Les dispositions de la présente Convention ne s’appliquent ni aux navires de guerre ni aux bateaux de plaisance.
 
@@ -97,19 +99,19 @@ Le Secrétaire générale convoque une conférence des Gouvernements contractant
 
 <sup>2.</sup>
 
-Les Gouvernements des Etats membres de l’Organisation des Nations Unies, de l’une quelconque des institutions spécialisées ou de l’Agence internationale de l’énergie atomique, ou parties au Statut de la Cour internationale de Justice[^3], peuvent devenir parties à la présente Convention par:
+Les Gouvernements des États membres de l’Organisation des Nations Unies, de l’une quelconque des institutions spécialisées ou de l’Agence internationale de l’énergie atomique, ou parties au Statut de la Cour internationale de Justice[^3], peuvent devenir parties à la présente Convention par:
 
 - a. La signature sans réserve quant à l’approbation;
-- b. La signature avec réserve quant à l’approbation, suivie d’approbation; et
+- b. La signature avec réserve quant à l’approbation, suivie d’approbation, et
 - c. L’adhésion.
 
 L’approbation ou l’adhésion s’effectueront par le dépôt d’un instrument auprès du Secrétaire général.
 
-<sup>3.</sup> Le Gouvernement de tout Etat non habilité à devenir partie à la Convention en vertu du paragraphe 2 du présent article peut en faire la demande au Secrétaire général. Il pourra être admis à devenir partie à la Convention, conformément aux dispositions du par. 2, à condition que sa demande ait été approuvée par les deux tiers des Membres de l’Organisation autres que les Membres associés.
+<sup>3.</sup> Le Gouvernement de tout État non habilité à devenir partie à la Convention en vertu du paragraphe 2 du présent article peut en faire la demande au Secrétaire général. Il pourra être admis à devenir partie à la Convention, conformément aux dispositions du par. 2, à condition que sa demande ait été approuvée par les deux tiers des Membres de l’Organisation autres que les Membres associés.
 
 ###### Art. XI
 
-La présente Convention entre en vigueur soixante jours après la date à laquelle les Gouvernements de dix Etats au moins l’auront signée sans réserve quant à l’approbation ou auront déposé leur instrument d’approbation ou d’adhésion. Elle entre en vigueur, à l’égard de tout gouvernement qui l’approuve ou y adhère ultérieurement, soixante jours après le dépôt de l’instrument d’approbation ou d’adhésion.
+La présente Convention entre en vigueur soixante jours après la date à laquelle les Gouvernements de dix États au moins l’auront signée sans réserve quant à l’approbation ou auront déposé leur instrument d’approbation ou d’adhésion. Elle entre en vigueur, à l’égard de tout gouvernement qui l’approuve ou y adhère ultérieurement, soixante jours après le dépôt de l’instrument d’approbation ou d’adhésion.
 
 ###### Art. XII
 
@@ -183,7 +185,7 @@ Pour l’application des dispositions de la présente Annexe, les significations
 
 *Poste:*Correspondance et autres objets confiés par des administrations postales et destinés à être remis à des administrations postales.
 
-*Pouvoirs publics.*Organismes ou fonctionnaires dans un Etat qui sont chargés d’appliquer ou de faire observer les lois et règlements dudit Etat se rapportant à l’un quelconque des aspects des normes et pratiques recommandées que contient la présente Annexe.
+*Pouvoirs publics.*Organismes ou fonctionnaires dans un État qui sont chargés d’appliquer ou de faire observer les lois et règlements dudit État se rapportant à l’un quelconque des aspects des normes et pratiques recommandées que contient la présente Annexe.
 
 *Provisions de bord.*Marchandises à utiliser à bord, comprenant les produits de consommation, les marchandises à vendre aux passagers et aux membres de l’équipage, le combustible et les lubrifiants, mais non compris les agrès et apparaux et les pièces de rechange du navire.
 
@@ -252,7 +254,7 @@ Les documents visés sont:
 
 2.3.1 *Pratique recommandée.* Dans la déclaration de la cargaison, les pouvoirs publics ne devraient pas exiger d’autres renseignements que les suivants:
 
-- a. A l’arrivée
+- a. À l’arrivée
   - – nom et nationalité du navire
   - – nom du capitaine
   - – port de provenance
@@ -274,7 +276,7 @@ Les documents visés sont:
 
 2.3.4 *Norme.* Les pouvoirs publics acceptent, en lieu et place de la déclaration de la cargaison, un exemplaire du manifeste du navire à la condition qu’il contienne au moins les renseignements visés à la pratique recommandée 2.3.1 et à la norme 2.3.2 et qu’il soit signé ou authentifié et daté comme prévu à la norme 2.3.3.
 
-2.3.4.1 *Pratique recommandée.* A titre de variante de la norme 2.3.4, les pouvoirs publics peuvent accepter un exemplaire du document de transport signé ou authentifié comme prévu à la norme 2.3.3 ou une copie certifiée conforme, si la variété et le nombre des marchandises énumérées le permettent et si les renseignements visés dans la pratique recommandée 2.3.1 et la norme 2.3.2 qui ne figurent pas sur lesdites copies sont fournis par ailleurs et dûment certifiés.
+2.3.4.1 *Pratique recommandée.* À titre de variante de la norme 2.3.4, les pouvoirs publics peuvent accepter un exemplaire du document de transport signé ou authentifié comme prévu à la norme 2.3.3 ou une copie certifiée conforme, si la variété et le nombre des marchandises énumérées le permettent et si les renseignements visés dans la pratique recommandée 2.3.1 et la norme 2.3.2 qui ne figurent pas sur lesdites copies sont fournis par ailleurs et dûment certifiés.
 
 2.3.5 *Pratique recommandée.* Les pouvoirs publics devraient admettre que les colis non portés au manifeste, en possession du capitaine, ne figurent pas sur la déclaration de la cargaison, à condition que les renseignements s’y rapportant leur soient fournis séparément.
 
@@ -340,13 +342,13 @@ Note:
 
 La présente recommandation ne vise pas à empêcher les pouvoirs publics de soumettre le passager clandestin à des formalités plus détaillées en vue, éventuellement, de le traduire en justice et/ou de le renvoyer. De même, aucune disposition de la présente recommandation ne devrait être interprétée comme s’opposant aux dispositions de la Convention des Nations Unies relative au statut des réfugiés, adoptée le 28 juillet 1951, qui concernent l’interdiction d’expulser ou de refouler un réfugié.
 
-2.8 *Norme.* A l’entrée comme à la sortie d’un navire, les pouvoirs publics n’exigent pas, pour la poste, de déclaration écrite autre que celle prescrite par la Convention postale universelle.
+2.8 *Norme.* À l’entrée comme à la sortie d’un navire, les pouvoirs publics n’exigent pas, pour la poste, de déclaration écrite autre que celle prescrite par la Convention postale universelle.
 
 2.9 *Norme.* La déclaration maritime de santé est le document de base qui fournit à autorité sanitaire du port les renseignements relatifs à l’état sanitaire à bord du navire au cours de la traversée et à son entrée dans le port.
 
 ## C. Documents d’entrée
 
-2.10 *Norme.* A l’entrée d’un navire dans un port, les pouvoirs publics n’exigent pas plus de:
+2.10 *Norme.* À l’entrée d’un navire dans un port, les pouvoirs publics n’exigent pas plus de:
 
 - – 5 exemplaires de la déclaration générale
 - – 4 exemplaires de la déclaration de la cargaison
@@ -382,15 +384,15 @@ La présente recommandation ne vise pas à empêcher les pouvoirs publics de sou
 
 2.12.3 *Pratique recommandée.* Les pouvoirs publics devraient encourager les propriétaires et/ou les exploitants de quais et de magasins de marchandises à prévoir des installations spéciales d’entreposage pour les marchandises pour lesquelles il existe un risque élevé de vol et à protéger les zones où ces marchandises doivent être entreposées soit temporairement, soit pour des périodes prolongées avant d’être réacheminées ou livrées localement de manière que les personnes non autorisées ne puissent y accéder.
 
-2.12.4 *Norme.* A condition que cela soit conforme à leurs législations respectives, les pouvoirs publics doivent autoriser l’importation temporaire de conteneurs et de palettes, sans exiger le paiement de droits de douane ni d’autres taxes ou redevances et faciliter leur utilisation dans le trafic maritime.
+2.12.4 *Norme.* À condition que cela soit conforme à leurs législations respectives, les pouvoirs publics doivent autoriser l’importation temporaire de conteneurs et de palettes, sans exiger le paiement de droits de douane ni d’autres taxes ou redevances et faciliter leur utilisation dans le trafic maritime.
 
-2.12.5 *Pratique recommandée.*Les pouvoirs publics devraient prévoir dans leur législation, mentionnée à la norme 2.12.4, des dispositions visant à accepter une simple déclaration selon laquelle les conteneurs et les palettes qui sont importés à titre temporaire seront réexportés dans le délai fixé par l’Etat intéressé.
+2.12.5 *Pratique recommandée.*Les pouvoirs publics devraient prévoir dans leur législation, mentionnée à la norme 2.12.4, des dispositions visant à accepter une simple déclaration selon laquelle les conteneurs et les palettes qui sont importés à titre temporaire seront réexportés dans le délai fixé par l’État intéressé.
 
-2.12.6 *Pratique recommandée.* Les pouvoirs publics devraient autoriser les conteneurs et les palettes qui entrent dans le territoire d’un Etat en vertu des dispositions de la norme 2.12.4 à quitter les limites du port d’arrivée pour permettre le dédouanement des marchandises importées et/ou le chargement des marchandises destinées à l’exportation, en simplifiant les procédures de contrôle et en réduisant au minimum les documents.
+2.12.6 *Pratique recommandée.* Les pouvoirs publics devraient autoriser les conteneurs et les palettes qui entrent dans le territoire d’un État en vertu des dispositions de la norme 2.12.4 à quitter les limites du port d’arrivée pour permettre le dédouanement des marchandises importées et/ou le chargement des marchandises destinées à l’exportation, en simplifiant les procédures de contrôle et en réduisant au minimum les documents.
 
 ## F. Escales successives dans deux ou plusieurs ports d’un même état
 
-2.13 *Pratique recommandée.* Compte tenu des formalités effectuées à l’entrée d’un navire dans le premier port d’escale sur le territoire d’un Etat, les formalités et documents exigés par les pouvoirs publics à toute escale ultérieure dans ce pays, faite sans escale intermédiaire dans un autre pays, devraient être réduits à minimum.
+2.13 *Pratique recommandée.* Compte tenu des formalités effectuées à l’entrée d’un navire dans le premier port d’escale sur le territoire d’un État, les formalités et documents exigés par les pouvoirs publics à toute escale ultérieure dans ce pays, faite sans escale intermédiaire dans un autre pays, devraient être réduits à minimum.
 
 ## G. Établissement des documents
 
@@ -522,9 +524,9 @@ Modifier comme suit la pratique recommandée 3.11.1:
 
 3.13 *Pratique recommandée.*Le ou les noms de famille devraient être inscrits en premier sur les documents relatifs aux passagers et à l’équipage; lorsqu’il est fait usage des noms du père et de la mère, le nom du père devrait être inscrit le premier. Lorsque pour les femmes mariées il est fait usage du nom du mari et du nom de la femme, le nom du mari devrait être inscrit le premier.
 
-3.14 *Norme.*Les pouvoirs publics doivent procéder, sans retard injustifié, au contrôle des passagers et de l’équipage en vue de leur admission sur le territoire de l’Etat, lorsque ce contrôle est exigé.
+3.14 *Norme.*Les pouvoirs publics doivent procéder, sans retard injustifié, au contrôle des passagers et de l’équipage en vue de leur admission sur le territoire de l’État, lorsque ce contrôle est exigé.
 
-3.15 *Norme.*Les pouvoirs publics n’infligent pas de sanctions aux armateurs lorsqu’ils jugent insuffisants les documents présentés par un passager aux fins de contrôle ou lorsqu’un passager ne peut être admis, pour ce motif, sur le territoire de l’Etat.
+3.15 *Norme.*Les pouvoirs publics n’infligent pas de sanctions aux armateurs lorsqu’ils jugent insuffisants les documents présentés par un passager aux fins de contrôle ou lorsqu’un passager ne peut être admis, pour ce motif, sur le territoire de l’État.
 
 3.15.1 *Norme.*Les pouvoirs publics doivent inviter les armateurs à prendre toutes dispositions utiles pour que les passagers soient en possession de tous documents exigés aux fins de contrôle par les Gouvernements contractants.
 
@@ -544,7 +546,7 @@ Modifier comme suit la pratique recommandée 3.11.1:
 
 Note:
 
-Aux termes de la présente pratique recommandée, tout Etat contractant peut délivrer à ce type de passagers, ou accepter d’eux, à leur arrivée, un formulaire spécifiant qu’ils ont l’autorisation d’entrer sur son territoire.
+Aux termes de la présente pratique recommandée, tout État contractant peut délivrer à ce type de passagers, ou accepter d’eux, à leur arrivée, un formulaire spécifiant qu’ils ont l’autorisation d’entrer sur son territoire.
 
 3.16.6 *Norme*. Les passagers en croisière ne doivent pas subir de retard inutile du fait de l’application de mesures de contrôle par les pouvoirs publics.
 
@@ -610,7 +612,7 @@ Port de débarquement (colonne 9)
 
 # Chapitre 4 Hygiène, services médicaux et quarantaine, services vétérinaires <br>et phytosanitaires
 
-4.1 *Norme.*Les pouvoirs publics d’un Etat qui n’est pas partie au Règlement sanitaire international doivent s’efforcer d’appliquer les dispositions de ce Règlement aux transports maritimes internationaux.
+4.1 *Norme.*Les pouvoirs publics d’un État qui n’est pas partie au Règlement sanitaire international doivent s’efforcer d’appliquer les dispositions de ce Règlement aux transports maritimes internationaux.
 
 4.2 *Pratique recommandée.*Les Gouvernements contractants ayant des intérêts communs en raison de leurs conditions sanitaires, géographiques, sociales et économiques devraient conclure des arrangements spéciaux, au titre de l’art. 98 du Règlement sanitaire international, dans le cas où de tels arrangements facilitent l’application de ce Règlement.
 
@@ -628,17 +630,17 @@ Port de débarquement (colonne 9)
 
 4.8 *Pratique recommandée.*Les pouvoirs publics devraient entretenir, dans le plus grand nombre possible de ports, des installations et services suffisants pour permettre l’application efficace des mesures sanitaires et phytosanitaires ou vétérinaires.
 
-4.9 *Norme.*Pour tous les soins médicaux à donner en cas d’urgence à l’équipage et aux passagers, des installations médicales accessibles sans difficulté doivent, autant qu’il est raisonnable et possible, être prévues dans le plus grand nombre possible de ports de chaque Etat.
+4.9 *Norme.*Pour tous les soins médicaux à donner en cas d’urgence à l’équipage et aux passagers, des installations médicales accessibles sans difficulté doivent, autant qu’il est raisonnable et possible, être prévues dans le plus grand nombre possible de ports de chaque État.
 
 4.10 *Norme.*Sauf en cas d’urgence comportant un danger grave pour la santé publique, l’autorité sanitaire d’un port ne doit pas, en raison d’une autre maladie épidémique, empêcher un navire qui n’est pas infecté ou suspect d’être infecté d’une maladie quarantenaire de décharger ou de charger des marchandises, ou de procéder à son ravitaillement, ou de prendre à bord du combustible ou des carburants et de l’eau potable.
 
-4.11 *Pratique recommandée.*Les expéditions par mer d’animaux, de matières premières animales, de produits animaux bruts, de denrées alimentaires d’origine animale et de produits végétaux quarantenaires devraient être autorisées dans des circonstances déterminées lorsqu’elles sont accompagnées d’un certificat de quarantaine établi dans la forme approuvée par les Etat intéressés.
+4.11 *Pratique recommandée.*Les expéditions par mer d’animaux, de matières premières animales, de produits animaux bruts, de denrées alimentaires d’origine animale et de produits végétaux quarantenaires devraient être autorisées dans des circonstances déterminées lorsqu’elles sont accompagnées d’un certificat de quarantaine établi dans la forme approuvée par les État intéressés.
 
 # Chapitre 5 Dispositions diverses
 
 ## A. Soumissions et autres formes de garantie
 
-5.1 *Pratique recommandée.*Lorsque les pouvoirs publics exigent des armateurs le dépôt de soumissions ou autres formes de garantie pour couvrir leurs obligations en vertu des lois et règlements relatifs aux douanes, à l’immigration, à la santé publique, à la protection phytosanitaire ou vétérinaire ou autres lois et règlements analogues de l’Etat, lesdits pouvoirs publics devraient autant que possible autoriser le dépôt d’une seule soumission globale.
+5.1 *Pratique recommandée.*Lorsque les pouvoirs publics exigent des armateurs le dépôt de soumissions ou autres formes de garantie pour couvrir leurs obligations en vertu des lois et règlements relatifs aux douanes, à l’immigration, à la santé publique, à la protection phytosanitaire ou vétérinaire ou autres lois et règlements analogues de l’État, lesdits pouvoirs publics devraient autant que possible autoriser le dépôt d’une seule soumission globale.
 
 ## B. Erreurs dans les documents: sanctions
 
@@ -652,13 +654,13 @@ Port de débarquement (colonne 9)
 
 5.4.1 *Norme.*Les Gouvernements contractants doivent adopter toutes les mesures appropriées pour organiser les services habituels des pouvoirs publics dans les ports de manière à éviter de retarder indûment les navires après leur arrivée ou lorsqu’ils sont prêts à partir, et à réduire au minimum le temps nécessaire pour remplir les formalités, à condition que l’heure d’arrivée ou de départ prévue soit notifiée aux pouvoirs publics en temps utile.
 
-5.4.2 *Norme.*L’autorité sanitaire ne perçoit aucun droit pour toute visite médicale ainsi que pour tout examen complémentaire, bactériologique ou autre, effectué à quelque moment que ce soit, de jour ou de nuit, qui peut être nécessaire pour connaître l’état de santé de la personne examiné; elle ne perçoit pas davantage de droits pour la visite et l’inspection du navire à des fins de quarantaine, sauf si l’inspection a pour objet la délivrance d’un certificat de dératisation ou d’exemption de dératisation. Il ne sera pas perçu de droits pour la vaccination d’une personne arrivant sur un navire, ni pour la délivrance d’un certificat de vaccination. Cependant, si des mesures autres que celles indiquées ci-dessus sont nécessaires à l’égard d’un navire, de ses passagers ou de son équipage et que des droits sont prélevés, ils le seront conformément à un tarif unique, uniforme sur tout le territoire de l’Etat intéressé. Ces droits sont perçus sans distinction quant à la nationalité, au domicile, ou à la résidence de la personne intéressée, ou à la nationalité, au pavillon, à l’immatriculation ou à la propriété du navire.
+5.4.2 *Norme.*L’autorité sanitaire ne perçoit aucun droit pour toute visite médicale ainsi que pour tout examen complémentaire, bactériologique ou autre, effectué à quelque moment que ce soit, de jour ou de nuit, qui peut être nécessaire pour connaître l’état de santé de la personne examiné; elle ne perçoit pas davantage de droits pour la visite et l’inspection du navire à des fins de quarantaine, sauf si l’inspection a pour objet la délivrance d’un certificat de dératisation ou d’exemption de dératisation. Il ne sera pas perçu de droits pour la vaccination d’une personne arrivant sur un navire, ni pour la délivrance d’un certificat de vaccination. Cependant, si des mesures autres que celles indiquées ci-dessus sont nécessaires à l’égard d’un navire, de ses passagers ou de son équipage et que des droits sont prélevés, ils le seront conformément à un tarif unique, uniforme sur tout le territoire de l’État intéressé. Ces droits sont perçus sans distinction quant à la nationalité, au domicile, ou à la résidence de la personne intéressée, ou à la nationalité, au pavillon, à l’immatriculation ou à la propriété du navire.
 
 5.4.3 *Pratique recommandée.*Lorsque les pouvoirs publics fournissent des services en dehors des heures régulières visées à la pratique recommandée 5.4, ils devraient le faire à des conditions raisonnables et qui n’excèdent pas le coût réel des services rendus.
 
 5.5 *Norme.*Lorsque le mouvement des navires dans un port le justifie, les pouvoirs publics doivent veiller à fournir les services nécessaires à l’accomplissement des formalités relatives à la cargaison et aux bagages, quelles que soient leur valeur et leur nature.
 
-5.6 *Pratique recommandée.*Les Gouvernements contractants devraient prendre des dispositions par lesquelles un gouvernement accorderait à un autre gouvernement certaines facilités, avant le voyage ou en cours de traversée, pour inspecter les navires, les passagers, les membres de l’équipage, les bagages, les marchandises, ainsi que les documents de douane, d’immigration, de santé publique et de protection phytosanitaire et vétérinaire, lorsque cette mesure peut faciliter l’accomplissement des formalités à l’arrivée sur le territoire du second Etat.
+5.6 *Pratique recommandée.*Les Gouvernements contractants devraient prendre des dispositions par lesquelles un gouvernement accorderait à un autre gouvernement certaines facilités, avant le voyage ou en cours de traversée, pour inspecter les navires, les passagers, les membres de l’équipage, les bagages, les marchandises, ainsi que les documents de douane, d’immigration, de santé publique et de protection phytosanitaire et vétérinaire, lorsque cette mesure peut faciliter l’accomplissement des formalités à l’arrivée sur le territoire du second État.
 
 ## D. Cargaison non déchargée dans le port de destination prévu
 
@@ -688,13 +690,13 @@ Note:
 
 Lors de la création d’une Commission nationale de simplification des formalités du transport maritime ou d’un organisme de coordination national analogue, les Gouvernements contractants sont invités à tenir compte des directives énoncées dans la circulaire FAL.5/Circ. 2.
 
-Champ d’application le 21 avril 2021
+Champ d’application le 9 juillet 2024
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 19 décembre | 2005 A | 17 février | 2006 |
 | Algérie | 28 novembre | 1983 | 27 janvier | 1984 |
-| Allemagne<sup>*</sup> | 26 juillet | 1967 | 24 septembre | 1967 |
+| Allemagne* | 26 juillet | 1967 | 24 septembre | 1967 |
 | Antigua-et-Barbuda | 24 novembre | 2015 A | 23 janvier | 2016 |
 | Arabie Saoudite | 9 mai | 2018 A | 8 juillet | 2018 |
 | Argentine | 29 janvier | 1980 | 29 mars | 1980 |
@@ -706,6 +708,7 @@ Champ d’application le 21 avril 2021
 | Barbade | 30 septembre | 1982 A | 29 novembre | 1982 |
 | Bélarus | 5 décembre | 2016 A | 3 février | 2016 |
 | Belgique | 4 janvier | 1967 | 5 mars | 1967 |
+| Belize | 9 octobre | 2023 A | 8 décembre | 2023 |
 | Bénin | 2 mars | 1992 A | 1<sup>er</sup> mai | 1992 |
 | Brésil | 22 août | 1977 | 21 octobre | 1977 |
 | Bulgarie | 22 avril | 1999 A | 21 juin | 1999 |
@@ -715,7 +718,7 @@ Champ d’application le 21 avril 2021
 | Cap-Vert | 28 avril | 1977 A | 27 juin | 1977 |
 | Chili | 14 février | 1975 A | 15 avril | 1975 |
 | Chine | 16 janvier | 1995 A | 17 mars | 1995 |
-| [tab] Hong Kong<sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Macao | 24 juin | 2005 | 24 juin | 2005 |
 | Chypre | 9 mars | 2004 A | 8 mai | 2004 |
 | Colombie | 3 juin | 1991 A | 2 août | 1991 |
@@ -723,23 +726,23 @@ Champ d’application le 21 avril 2021
 | Corée (Nord) | 24 avril | 1992 A | 23 juin | 1992 |
 | Corée (Sud) | 6 mars | 2001 | 5 mai | 2001 |
 | Costa Rica* | 12 février | 2019 A | 13 avril | 2019 |
-| Côte d'Ivoire | 16 février | 1967 | 5 mars | 1967 |
+| Côte d’Ivoire | 16 février | 1967 | 5 mars | 1967 |
 | Croatie | 27 juillet | 1992 S | 8 octobre | 1991 |
-| Cuba<sup>*</sup> | 27 novembre | 1984 A | 26 janvier | 1985 |
+| Cuba* | 27 novembre | 1984 A | 26 janvier | 1985 |
 | Danemark | 9 janvier | 1968 | 9 mars | 1968 |
 | Dominique | 31 août | 2001 A | 30 octobre | 2001 |
-| Egypte<sup>*</sup> | 19 février | 1987 | 20 avril | 1987 |
+| Égypte* | 19 février | 1987 | 20 avril | 1987 |
 | El Salvador | 21 décembre | 2006 A | 19 février | 2007 |
-| Emirats arabes unis | 10 avril | 2018 A | 9 juin | 2018 |
-| Equateur | 17 mai | 1988 | 16 juillet | 1988 |
+| Émirats arabes unis | 10 avril | 2018 A | 9 juin | 2018 |
+| Équateur | 17 mai | 1988 | 16 juillet | 1988 |
 | Espagne | 24 août | 1973 | 23 octobre | 1973 |
 | Estonie | 22 mars | 2002 A | 21 mai | 2002 |
-| Etats-Unis | 17 mars | 1967 | 16 mai | 1967 |
-| [tab]Guam | 9 septembre | 1975 A | 9 septembre | 1975 |
-| [tab]Iles Midway, Wake, Johnston | 18 mars | 1976 A | 18 mars | 1976 |
-| [tab]Iles Vierges américaines | 9 septembre | 1975 A | 9 septembre | 1975 |
-| [tab]Samoa américaines | 9 septembre | 1975 A | 9 septembre | 1975 |
-| [tab]Tous les territoires et possessions des Etats-Unis, y compris Porto Rico | 9 septembre | 1975 A | 9 septembre | 1975 |
+| États-Unis | 17 mars | 1967 | 16 mai | 1967 |
+| Guam | 9 septembre | 1975 A | 9 septembre | 1975 |
+| Îles Midway, Wake, Johnston | 18 mars | 1976 A | 18 mars | 1976 |
+| Îles Vierges américaines | 9 septembre | 1975 A | 9 septembre | 1975 |
+| Samoa américaines | 9 septembre | 1975 A | 9 septembre | 1975 |
+| Tous les territoires et possessions<br> des États-Unis, y compris<br> Porto Rico | 9 septembre | 1975 A | 9 septembre | 1975 |
 | Fidji | 29 novembre | 1972 A | 28 janvier | 1973 |
 | Finlande | 20 mars | 1967 | 19 mai | 1967 |
 | France | 29 novembre | 1967 | 28 janvier | 1968 |
@@ -748,18 +751,20 @@ Champ d’application le 21 avril 2021
 | Géorgie | 25 août | 1995 A | 24 octobre | 1995 |
 | Ghana | 5 novembre | 1965 | 5 mars | 1967 |
 | Grèce | 8 juin | 1972 | 7 août | 1972 |
+| Guatemala | 7 mars | 2023 A | 6 mai | 2023 |
 | Guinée | 19 janvier | 1981 A | 20 mars | 1981 |
+| Guinée-Bissau | 12 mai | 2022 A | 11 juillet | 2022 |
 | Guyana | 10 décembre | 1997 A | 8 février | 1998 |
 | Honduras | 26 janvier | 2006 A | 25 mars | 2006 |
-| Hongrie<sup>*</sup> | 15 décembre | 1976 | 13 février | 1977 |
-| Iles Marshall | 29 novembre | 1994 A | 28 janvier | 1995 |
+| Hongrie* | 15 décembre | 1976 | 13 février | 1977 |
+| Îles Marshall | 29 novembre | 1994 A | 28 janvier | 1995 |
 | Inde | 25 mai | 1976 A | 24 juillet | 1976 |
 | Indonésie | 4 novembre | 2002 A | 3 janvier | 2003 |
 | Iran | 27 mars | 1995 A | 26 mai | 1995 |
-| Iraq<sup>*</sup> | 15 novembre | 1976 A | 14 janvier | 1977 |
+| Iraq* | 15 novembre | 1976 A | 14 janvier | 1977 |
 | Irlande | 18 juin | 1971 | 17 août | 1971 |
 | Islande | 24 janvier | 1967 A | 5 mars | 1967 |
-| Israël <sup>**</sup> | 13 octobre | 1967 | 12 décembre | 1967 |
+| Israël** | 13 octobre | 1967 | 12 décembre | 1967 |
 | Italie | 25 septembre | 1972 | 24 novembre | 1972 |
 | Japon | 2 septembre | 2005 | 1<sup>er</sup> novembre | 2005 |
 | Jordanie | 27 mars | 1997 A | 26 mai | 1997 |
@@ -773,9 +778,10 @@ Champ d’application le 21 avril 2021
 | Madagascar | 8 juillet | 1970 | 6 septembre | 1970 |
 | Malaisie | 10 avril | 2019 | 9 avril | 2019 |
 | Mali | 12 octobre | 2004 A | 11 décembre | 2004 |
-| Malte<sup>*</sup> | 24 septembre | 2002 A | 23 novembre | 2002 |
+| Malte* | 24 septembre | 2002 A | 23 novembre | 2002 |
 | Maurice | 18 juin | 1990 A | 17 août | 1990 |
 | Mexique | 31 mai | 1983 A | 30 juillet | 1983 |
+| Moldova | 13 avril | 2023 A | 12 juin | 2023 |
 | Monaco | 9 avril | 1965 | 5 mars | 1967 |
 | Monténégro | 3 juin | 2006 S | 3 juin | 2006 |
 | Nicaragua | 4 juillet | 2007 | 2 septembre | 2007 |
@@ -785,8 +791,8 @@ Champ d’application le 21 avril 2021
 | Ouganda | 3 avril | 2019 A | 2 juin | 2019 |
 | Palaos | 29 septembre | 2011 A | 28 novembre | 2011 |
 | Panama | 1<sup>er</sup> septembre | 2008 A | 13 octobre | 2008 |
-| Pays-Bas<sup>*</sup> | 21 septembre | 1967 | 20 novembre | 1967 |
-| [tab]Aruba | 24 décembre | 1985 | 1<sup>er</sup> janvier | 1986 |
+| Pays-Bas* | 21 septembre | 1967 | 20 novembre | 1967 |
+| Aruba | 24 décembre | 1985 | 1<sup>er</sup> janvier | 1986 |
 | Curaçao | 21 septembre | 1967 | 20 novembre | 1967 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 21 septembre | 1967 | 20 novembre | 1967 |
 | Sint Maarten | 21 septembre | 1967 | 20 novembre | 1967 |
@@ -794,12 +800,12 @@ Champ d’application le 21 avril 2021
 | Pologne | 25 juillet | 1969 | 23 septembre | 1969 |
 | Portugal | 6 août | 1990 A | 6 octobre | 1990 |
 | République dominicaine | 11 juillet | 1966 | 5 mars | 1967 |
-| République tchèque<sup>*</sup> | 19 octobre | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| République tchèque* | 19 octobre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 25 avril | 2001 A | 24 juin | 2001 |
 | Royaume-Uni | 24 février | 1966 | 5 mars | 1967 |
-| Russie<sup>*</sup> | 25 octobre | 1966 | 5 mars | 1967 |
+| Russie* | 25 octobre | 1966 | 5 mars | 1967 |
 | Sainte-Lucie | 20 mai | 2004 A | 19 juillet | 2004 |
-| Saint-Kitts-et-Nevis | 4 octobre | 2004 A | 6 décembre | 2004 |
+| Saint-Kitts-et-Nevis | 7 octobre | 2004 A | 6 décembre | 2004 |
 | Saint-Vincent-et-les Grenadines | 2 juillet | 2020 A | 30 septembre | 2020 |
 | Samoa | 18 mai | 2004 A | 17 juillet | 2004 |
 | Sénégal | 17 octobre | 1980 | 16 décembre | 1980 |
@@ -807,30 +813,30 @@ Champ d’application le 21 avril 2021
 | Seychelles | 13 décembre | 1989 A | 11 février | 1990 |
 | Sierra Leone | 10 mars | 2008 A | 9 mai | 2008 |
 | Singapour | 3 avril | 1967 A | 2 juin | 1967 |
-| Slovaquie<sup>*</sup> | 30 janvier | 1995 S | 1<sup>er</sup> janvier | 1993 |
+| Slovaquie* | 30 janvier | 1995 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 12 novembre | 1992 S | 25 juin | 1991 |
 | Sri Lanka | 6 mars | 1998 A | 5 mai | 1998 |
 | Suède | 28 juillet | 1967 | 26 septembre | 1967 |
 | Suisse | 23 avril | 1968 | 22 juin | 1968 |
 | Suriname | 29 novembre | 1975 S | 25 novembre | 1975 |
-| Syrie<sup>*</sup> | 6 février | 1975 A | 7 avril | 1975 |
+| Syrie* | 6 février | 1975 A | 7 avril | 1975 |
 | Tanzanie | 23 juillet | 2008 A | 21 septembre | 2008 |
 | Thaïlande | 28 novembre | 1991 A | 27 janvier | 1992 |
+| Togo | 8 juillet | 2021 A | 6 septembre | 2021 |
 | Tonga | 18 septembre | 2003 A | 17 novembre | 2003 |
 | Trinité-et-Tobago | 16 mars | 1967 | 15 mai | 1967 |
 | Tunisie | 27 janvier | 1969 A | 28 mars | 1969 |
 | Turquie | 13 mai | 2016 A | 12 juillet | 2016 |
 | Ukraine | 25 octobre | 1993 | 24 décembre | 1993 |
-| Uruguay<sup>*</sup> | 2 décembre | 1992 A | 31 janvier | 1993 |
+| Uruguay* | 2 décembre | 1992 A | 31 janvier | 1993 |
 | Vanuatu | 13 janvier | 1989 A | 14 mars | 1989 |
 | Venezuela | 10 mai | 2002 A | 9 juillet | 2002 |
 | Vietnam | 23 janvier | 2006 A | 24 mars | 2006 |
 | Yémen | 6 mars | 1979 A | 5 mai | 1979 |
 | Zambie | 14 décembre | 1965 A | 5 mars | 1967 |
-| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI) (www.imo.org) ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org/OurWork/Facilitation ou à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Du 5 mars 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| * Réserves et déclarations. ** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 5 mars 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
-[^1]: RO 1968 730 Ch. 1 let. a de l’AF du 12 mars 1968 (RO 1968 729).
+[^1]: Ch. 1 let. a de l’AF du 12 mars 1968(RO 1968 729).
 [^2]: Nouvelle teneur adaptée le 19 nov. 1973, approuvée par l’Ass. féd. le 24 sept. 1975 et en vigueur pour la Suisse depuis le 2 juin 1984 (RO 1984 423; FF 1975 I 937).
 [^3]: RS 0.193.501
 [^4]: RS 0.120

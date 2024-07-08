@@ -4,28 +4,22 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Convenzione del 9 aprile 1965 intesa ad agevolare il traffico marittimo internazionale (con All.)"
 lang: "it"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20210428/it/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20210428-it-xml-2.xml"
+version: "2024-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20240709/it/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20240709-it-xml-6.xml"
 format: "akn"
 ---
 
 0.747.305.31
 
-RU **1968** 726; FF **1967** II 948
+<sup></sup>RU **1968** 726; FF **1967** II 948
 
 Traduzione
 
 Convenzione<br>intesa ad agevolare il traffico marittimo internazionale
 
-Firmata a Londra il 9 aprile 1965
+Firmata a Londra il 9 aprile 1965<br>Approvata dall’Assemblea federale il 12 marzo 1968[^1]<br>Strumento di ratifica depositato dalla Svizzera il 23 aprile 1968<br>Entrata in vigore il 5 marzo 1967 e, per la Svizzera, il 22 giugno 1968
 
-Approvata dall’Assemblea federale il 12 marzo 1968[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 23 aprile 1968
-
-Entrata in vigore il 5 marzo 1967 e, per la Svizzera, il 22 giugno 1968
-
-(Stato 28 aprile 2021)
+(Stato 9 luglio 2024)
 
 I Governi contraenti,
 
@@ -288,11 +282,11 @@ Tali documenti sono:
 
 2.3.5. *Raccomandazione.* I poteri pubblici dovrebbero ammettere che i colli non menzionati nel manifesto, in possesso del capitano, non siano iscritti nella dichiarazione di carico a condizione che le informazioni inerenti ad essi siano date separatamente.
 
-2.4. *N**orma.* La dichiarazione sulle provviste di bordo è il documento fondamentale su cui figurano le informazioni inerenti alle provviste di bordo chieste dai poteri pubblici all’entrata e all’uscita.
+2.4. *Norma.* La dichiarazione sulle provviste di bordo è il documento fondamentale su cui figurano le informazioni inerenti alle provviste di bordo chieste dai poteri pubblici all’entrata e all’uscita.
 
 2.4.1. *Norma.* I poteri pubblici accettano la dichiarazione sulle provviste di bordo, sia datata e firmata dal capitano o da un ufficiale di bordo debitamente autorizzato dal capitano e personalmente a conoscenza di dette provviste, sia autenticata in modo giudicato accettabile dal potere pubblico interessato.
 
-2.5. *N**orma.* La dichiarazione degli effetti e delle merci dell’equipaggio è il documento fondamentale su cui figurano le informazioni chieste in proposito dai poteri pubblici. Essa non è chiesta all’uscita.
+2.5. *Norma.* La dichiarazione degli effetti e delle merci dell’equipaggio è il documento fondamentale su cui figurano le informazioni chieste in proposito dai poteri pubblici. Essa non è chiesta all’uscita.
 
 2.5.1. *Norma.*I poteri pubblici accettano la dichiarazione degli effetti e delle merci dell’equipaggio, sia datata e firmata dal capitano della nave o da un altro ufficiale di bordo debitamente autorizzato dal capitano, sia autenticata in modo giudicato accettabile dal potere pubblico interessato. I poteri pubblici possono parimente chiedere che ciascun membro dell’equipaggio apponga la propria firma o, nell’impossibilità, il proprio contrassegno, nel punto della dichiarazione inerente ai propri effetti e merci.
 
@@ -342,7 +336,7 @@ Tali documenti sono:
 
 2.7.6. *Norma.*I poteri pubblici devono vigilare a che gli armatori gli notifichino all’arrivo la presenza di ogni passeggero clandestino scoperto a bordo.
 
-2.7.6.1. *Raccoma**ndazione.*Se un passeggero clandestino è in possesso di documenti insufficienti, i poteri pubblici dovrebbero, qualora fosse possibile e compatibile con la legislazione nazionale e le esigenze di sicurezza, redigere una lettera di accompagnamento con allegata una fotografia del clandestino e ogni altra informazione utile. Detta lettera, che autorizza il rientro del clandestino al porto di origine mediante qualsiasi mezzo di trasporto e che specifica qualsiasi altra condizione imposta dai poteri pubblici, dovrebbe essere consegnata all’armatore o al capitano della nave incaricato del trasferimento del passeggero clandestino. Essa deve inoltre contenere le informazioni sollecitate dai servizi competenti dei punti di transito e del punto d’imbarco iniziale.
+2.7.6.1. *Raccomandazione.*Se un passeggero clandestino è in possesso di documenti insufficienti, i poteri pubblici dovrebbero, qualora fosse possibile e compatibile con la legislazione nazionale e le esigenze di sicurezza, redigere una lettera di accompagnamento con allegata una fotografia del clandestino e ogni altra informazione utile. Detta lettera, che autorizza il rientro del clandestino al porto di origine mediante qualsiasi mezzo di trasporto e che specifica qualsiasi altra condizione imposta dai poteri pubblici, dovrebbe essere consegnata all’armatore o al capitano della nave incaricato del trasferimento del passeggero clandestino. Essa deve inoltre contenere le informazioni sollecitate dai servizi competenti dei punti di transito e del punto d’imbarco iniziale.
 
 *Nota:*
 
@@ -404,9 +398,9 @@ La presente raccomandazione non mira ad impedire ai poteri pubblici di sottoporr
 
 2.14. *Raccomandazione.*Per quanto sia possibile i poteri pubblici dovrebbero accettare i documenti di cui nel presente allegato salvo quelli menzionati nella norma 3.7. indipendentemente dalla lingua in cui essi sono compilati. Resta però inteso che può essere chiesta una traduzione scritta od orale in una lingua ufficiale del Paese o dell’Organizzazione, se i poteri pubblici lo ritengano necessario.
 
-2.15. *Norma**.*I poteri pubblici accettano ogni informazione comunicata in modo visibile e comprensibile, inclusi i documenti manoscritti con inchiostro o matita indelebile, oppure allestiti mediante tecniche di trattamento automatico dell’informazione.
+2.15. *Norma.*I poteri pubblici accettano ogni informazione comunicata in modo visibile e comprensibile, inclusi i documenti manoscritti con inchiostro o matita indelebile, oppure allestiti mediante tecniche di trattamento automatico dell’informazione.
 
-2.15.1. *Norma.* Se è richiesta la firma, i poteri pubblici l’accettano manoscritta, stampata in facsimile, applicata per perforazione o timbro, in forma di simbolo ovvero mediante qualsiasi altro ausilio meccanico o elettrico, se il procedimento non è incompatibile con le leggi nazionali. Il potere pubblico interessato deve giudicare accettabile l’autenticazione di informazioni fornite mediante supporti diversi dalla carta.
+2.15.1. *Norma.*Se è richiesta la firma, i poteri pubblici l’accettano manoscritta, stampata in facsimile, applicata per perforazione o timbro, in forma di simbolo ovvero mediante qualsiasi altro ausilio meccanico o elettrico, se il procedimento non è incompatibile con le leggi nazionali. Il potere pubblico interessato deve giudicare accettabile l’autenticazione di informazioni fornite mediante supporti diversi dalla carta.
 
 2.16. *Norma.*I poteri pubblici del porto d’entrata, di scarico o di transito non chiedono che uno qualsiasi dei documenti concernenti la nave, il carico, le provviste di bordo, i passeggeri o l’equipaggio, menzionati nel presente capitolo, sia legalizzato, controllato o autentificato da uno dei loro rappresentanti all’estero o debba essere dapprima sottoposto a quest’ultimo. Questa disposizione non nega loro il diritto di chiedere che il passaporto o un altro documento d’identità d’un passeggero o d’un membro dell’equipaggio debba essere presentato per il visto o altra formalità analoga.
 
@@ -694,9 +688,9 @@ Nota:
 
 Al momento dell’istituzione di una Commissione nazionale di semplificazione delle formalità di trasporto marittimo o di un organismo di coordinamento nazionale analogo, i Governi contraenti sono pregati di tenere conto delle direttive contenute nella circolare FAL. 5/Circ. 2.
 
-Campo d’applicazione il 28 aprile 2021
+Campo d’applicazione il 9 luglio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 dicembre | 2005 A | 17 febbraio | 2006 |
 | Algeria | 28 novembre | 1983 | 27 gennaio | 1984 |
@@ -710,6 +704,7 @@ Campo d’applicazione il 28 aprile 2021
 | Bangladesh | 21 settembre | 2000 A | 20 novembre | 2000 |
 | Barbados | 30 settembre | 1982 A | 29 novembre | 1982 |
 | Belgio | 4 gennaio | 1967 | 5 marzo | 1967 |
+| Belize | 9 ottobre | 2023 A | 8 dicembre | 2023 |
 | Benin | 2 marzo | 1992 A | 1° maggio | 1992 |
 | Bielorussia | 5 dicembre | 2016 A | 3 febbraio | 2016 |
 | Brasile | 22 agosto | 1977 | 21 ottobre | 1977 |
@@ -752,7 +747,9 @@ Campo d’applicazione il 28 aprile 2021
 | Giappone | 2 settembre | 2005 | 1° novembre | 2005 |
 | Giordania | 27 marzo | 1997 A | 26 maggio | 1997 |
 | Grecia | 8 giugno | 1972 | 7 agosto | 1972 |
+| Guatemala | 7 marzo | 2023 A | 6 maggio | 2023 |
 | Guinea | 19 gennaio | 1981 A | 20 marzo | 1981 |
+| Guinea-Bissau | 12 maggio | 2022 A | 11 luglio | 2022 |
 | Guyana | 10 dicembre | 1997 A | 8 febbraio | 1998 |
 | Honduras | 26 gennaio | 2006 A | 25 marzo | 2006 |
 | India | 25 maggio | 1976 A | 24 luglio | 1976 |
@@ -778,6 +775,7 @@ Campo d’applicazione il 28 aprile 2021
 | Malta<sup>*</sup> | 24 settembre | 2002 A | 23 novembre | 2002 |
 | Maurizio | 18 giugno | 1990 A | 17 agosto | 1990 |
 | Messico | 31 maggio | 1983 A | 30 luglio | 1983 |
+| Moldova | 13 aprile | 2023 A | 12 giugno | 2023 |
 | Monaco | 9 aprile | 1965 | 5 marzo | 1967 |
 | Montenegro | 3 giugno | 2006 S | 3 giugno | 2006 |
 | Nicaragua | 4 luglio | 2007 | 2 settembre | 2007 |
@@ -787,7 +785,7 @@ Campo d’applicazione il 28 aprile 2021
 | Paesi Bassi<sup>*</sup> | 21 settembre | 1967 | 20 novembre | 1967 |
 | Aruba | 24 dicembre | 1985 | 1° gennaio | 1986 |
 | Curaçao | 21 settembre | 1967 | 20 novembre | 1967 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 21 settembre | 1967 | 20 novembre | 1967 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 21 settembre | 1967 | 20 novembre | 1967 |
 | Sint Maarten | 21 settembre | 1967 | 20 novembre | 1967 |
 | Palau | 29 settembre | 2011 A | 28 novembre | 2011 |
 | Panama | 1° settembre | 2008 A | 13 ottobre | 2008 |
@@ -797,7 +795,7 @@ Campo d’applicazione il 28 aprile 2021
 | Regno Unito | 24 febbraio | 1966 | 5 marzo | 1967 |
 | Romania | 25 aprile | 2001 A | 24 giugno | 2001 |
 | Russia<sup>*</sup> | 25 ottobre | 1966 | 5 marzo | 1967 |
-| Saint Kitts e Nevis | 4 ottobre | 2004 A | 6 dicembre | 2004 |
+| Saint Kitts e Nevis | 7 ottobre | 2004 A | 6 dicembre | 2004 |
 | Saint Lucia | 20 maggio | 2004 A | 19 luglio | 2004 |
 | Saint Vincent e Grenadine | 2 luglio | 2020 A | 30 settembre | 2020 |
 | 2 luglio |  |  |  |  |
@@ -818,12 +816,13 @@ Campo d’applicazione il 28 aprile 2021
 | Isole Midway, Wake, Johnston | 18 marzo | 1976 A | 18 marzo | 1976 |
 | Isole Vergini americane | 9 settembre | 1975 A | 9 settembre | 1975 |
 | Samoa americane | 9 settembre | 1975 A | 9 settembre | 1975 |
-| Tutti i territori e possedimenti degli Stati Uniti, compreso <br> Portorico | 9 settembre | 1975 A | 9 settembre |  |
+| Tutti i territori e possedimenti<br> degli Stati Uniti, compreso <br> Portorico | 9 settembre | 1975 A | 9 settembre |  |
 | Suriname | 29 novembre | 1975 S | 25 novembre | 1975 |
 | Svezia | 28 luglio | 1967 | 26 settembre | 1967 |
 | Svizzera | 23 aprile | 1968 | 22 giugno | 1968 |
 | Tanzania | 23 luglio | 2008 A | 21 settembre | 2008 |
 | Thailandia | 28 novembre | 1991 A | 27 gennaio | 1992 |
+| Togo | 8 luglio | 2021 A | 6 settembre | 2021 |
 | Tonga | 18 settembre | 2003 A | 17 novembre | 2003 |
 | Trinidad e Tobago | 16 marzo | 1967 | 15 maggio | 1967 |
 | Tunisia | 27 gennaio | 1969 A | 28 marzo | 1969 |
@@ -837,8 +836,7 @@ Campo d’applicazione il 28 aprile 2021
 | Vietnam | 23 gennaio | 2006 A | 24 marzo | 2006 |
 | Yemen | 6 marzo | 1979 A | 5 maggio | 1979 |
 | Zambia | 14 dicembre | 1965 A | 5 marzo | 1967 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione marittima internazionale (OMI) (www.imo.org) oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] <sup>a</sup> Dal 5 mar. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione marittima internazionale (OMI) (www.imo.org) oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 5 mar. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
 [^1]: Cpv. 1 lett. a del DF del 12 mar. 1968 (RU 1968 725).
 [^2]: Nuovo testo del 19 nov. 1973, approvato dall’AF il 24 set. 1975, in vigore dal 2 lug. 1984 (RU 1984 423; FF 1975 I 929).
