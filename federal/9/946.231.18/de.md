@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber Sudan"
 lang: "de"
-version: "2024-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20240410/de/xml/fedlex-data-admin-ch-eli-cc-2005-371-20240410-de-xml-2.xml"
+version: "2024-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20240709/de/xml/fedlex-data-admin-ch-eli-cc-2005-371-20240709-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Sudan
 
-vom 25. Mai 2005 (Stand am 10. April 2024)
+vom 25. Mai 2005 (Stand am 9. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -85,7 +85,7 @@ Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourc
 - c. Wahrung schweizerischer Interessen;
 - d. Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen.[^11]
 
-<sup>5</sup> Es bewilligt Ausnahmen nach den Absätzen 4 und 4<sup>bis</sup> nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements und, falls anwendbar, in Übereinstimmung mit den massgeblichen Resolutionen des Sicherheitsrats der Vereinten Nationen.[^12] [^13]
+<sup>5</sup> Es bewilligt Ausnahmen nach den Absätzen 4 und 4<sup>bis</sup> nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements und, falls anwendbar, in Übereinstimmung mit den massgeblichen Resolutionen des Sicherheitsrats der Vereinten Nationen[^12].[^13]
 
 ###### Art. 3 Begriffsbestimmungen
 
@@ -180,7 +180,7 @@ Anhang 2
 [^10]: Eingefügt durch Ziff. I 15 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse (AS 2023 236). Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 10. April 2024 um 18.00 (AS 2024 149).
 [^11]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 10. April 2024 um 18.00 (AS 2024 149).
 [^12]: Die Resolutionen sind auf Französisch und Englisch abrufbar unter: www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
-[^13]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 10. April 2024 um 18.00 (AS 2024 149).
+[^13]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 10. April 2024 um 18.00 (AS 2024 149).
 [^14]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^15]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 10. April 2024 um 18.00 (AS 2024 149).
 [^16]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 10. April 2024 um 18.00 (AS 2024 149).
@@ -191,4 +191,4 @@ Anhang 2
 [^21]: Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [^22]: Die Liste ist auf Französisch abrufbar unter: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
 [^23]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^24]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/149 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^24]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/348 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
