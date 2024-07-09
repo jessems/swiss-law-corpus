@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuten vom 27. September 1970 der Weltorganisation für Tourismus (WTO) (mit Anhang)"
 short: "WTO"
 lang: "de"
-version: "2021-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210224/de/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210224-de-xml-2.xml"
+version: "2024-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20240710/de/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20240710-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Schweizerische Annahmeerklärung hinterlegt am 12. Januar 1976
 
 In Kraft getreten für die Schweiz am 12. Januar 1976
 
-(Stand am 24. Februar 2021)
+(Stand am 10. Juli 2024)
 
 # Gründung
 
@@ -394,7 +394,7 @@ Geschehen zu Mexiko am 27. September 1970.
 | Der Präsident der ausserordentlichen Generalversammlung und Präsident der offiziellen Fremdenverkehrsorganisationen: Georges Faddoul | Der Generalsekretär der Internationalen Union der offiziellen Fremdenverkehrsorganisationen: Robert C. Lonati |
 |---|---|
 
-Geltungsbereich am 24. Februar 2021
+Geltungsbereich am 10. Juli 2024
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -404,18 +404,20 @@ Geltungsbereich am 24. Februar 2021
 | Algerien | 5. Mai | 1976 | 5. Mai | 1976 |
 | Andorra | 21. Oktober | 1995 | 21. Oktober | 1995 |
 | Angola | 30. August | 1990 | 30. August | 1990 |
+| Antigua und Barbuda | 12. März | 2021 | 1. Januar | 2022 |
 | Äquatorialguinea | 23. August | 1995 | 21. Oktober | 1995 |
 | Argentinien | 13. Juni | 1972 | 2. Januar | 1975 |
 | Armenien | 24. September | 1997 | 24. Oktober | 1997 |
 | Aserbaidschan | 29. September | 2001 | 29. September | 2001 |
 | Äthiopien | 22. Mai | 1975 | 22. Mai | 1975 |
-| Bahamas | 24. Mai | 2005 | 24. Mai | 2005 |
+| Bahamas | 24. Mai | 2005 | 25. November | 2005 |
 | Bahrain | 29. September | 2001 | 29. September | 2001 |
 | Bangladesch | 19. Februar | 1975 | 19. Februar | 1975 |
 | Barbados | 17. September | 2015 | 17. September | 2015 |
 | Belarus | 9. Juni | 2005 | 14. Juni | 2005 |
 | [tab]Belgien |  |  |  |  |
 | Region Flandern <sup>a</sup> | 24. Oktober | 1997 | 24. Oktober | 1997 |
+| Belize | 25. Juli | 2022 | 1. Januar | 2024 |
 | Benin | 31. Dezember | 1974 | 2. Januar | 1975 |
 | Bhutan | 4. Februar | 2003 | 19. Oktober | 2003 |
 | Bolivien | 21. Mai | 1975 | 21. Mai | 1975 |
@@ -470,7 +472,7 @@ Geltungsbereich am 24. Februar 2021
 | Kenia | 24. September | 1971 | 2. Januar | 1975 |
 | Kirgisistan | 2. September | 1993 | 8. Oktober | 1993 |
 | Kolumbien | 12. Juni | 1971 | 2. Januar | 1975 |
-| Komoren | 16. September | 2017 B | 16. September | 2017 |
+| Komoren | 16. September | 2017 | 16. September | 2017 |
 | Kongo (Brazzaville) | 29. Juli | 1977 | 20. September | 1979 |
 | Kongo (Kinshasa) | 20. Januar | 1972 | 2. Januar | 1975 |
 | Korea (Nord-) | 28. August | 1987 | 1. Oktober | 1987 |
@@ -483,7 +485,7 @@ Geltungsbereich am 24. Februar 2021
 | Libanon | 18. Juni | 1974 | 2. Januar | 1975 |
 | Liberia | 14. Oktober | 2011 | 14. Oktober | 2011 |
 | Libyen | 21. April | 1977 | 21. April | 1977 |
-| Litauen | 26. September | 2003 | 6. Oktober | 2003 |
+| Litauen | 6. Oktober | 2003 | 19. Oktober | 2003 |
 | Madagaskar | 22. Mai | 1975 | 22. Mai | 1975 |
 | Malawi | 6. August | 1974 | 2. Januar | 1975 |
 | Malaysia | 19. September | 1991 | 19. September | 1991 |
@@ -493,7 +495,7 @@ Geltungsbereich am 24. Februar 2021
 | Marokko | 7. Juli | 1971 | 2. Januar | 1975 |
 | Mauretanien | 9. Juli | 1976 | 9. Juli | 1976 |
 | Mexiko | 20. November | 1970 | 2. Januar | 1975 |
-| Moldau | 2. September | 1993 | 8. Oktober | 1993 |
+| Moldau | 6. September | 1993 | 1. Januar | 2002 |
 | Monaco | 5. Mai | 2000 | 1. Januar | 2001 |
 | Mongolei | 27. März | 1990 | 27. März | 1990 |
 | Montenegro | 29. November | 2007 | 29. November | 2007 |
@@ -513,6 +515,7 @@ Geltungsbereich am 24. Februar 2021
 | Oman | 20. Januar | 2004 | 1. Juli | 2004 |
 | Österreich | 22. Dezember | 1975 | 22. Dezember | 1975 |
 | Pakistan | 2. April | 1971 | 2. Januar | 1975 |
+| Palau | 3. Juli | 2019 | 11. September | 2019 |
 | Panama | 17. Oktober | 1996 | 17. Oktober | 1996 |
 | Papua-Neuguinea | 2. Dezember | 2005 | 2. Dezember | 2005 |
 | Paraguay | 26. Juni | 1992 | 26. Juni | 1992 |
@@ -523,7 +526,6 @@ Geltungsbereich am 24. Februar 2021
 | Madeira <sup>a</sup> | 21. November | 1994 | 21. Oktober | 1995 |
 | Ruanda | 6. Juni | 1975 | 6. Juni | 1975 |
 | Rumänien | 13. September | 1974 | 2. Januar | 1975 |
-| Russland | 29. Dezember | 1975 | 29. Dezember | 1975 |
 | Sambia | 31. August | 1973 | 2. Januar | 1975 |
 | Samoa | 17. September | 2015 | 17. September | 2015 |
 | San Marino | 20. Juli | 1971 | 2. Januar | 1975 |
@@ -537,7 +539,7 @@ Geltungsbereich am 24. Februar 2021
 | Simbabwe | 30. Juni | 1981 | 17. September | 1981 |
 | Slowakei | 22. Januar | 1993 N | 1. Januar | 1993 |
 | Slowenien | 28. September | 1993 | 8. Oktober | 1993 |
-| Somalia | 16. September | 2017 B | 16. September | 2017 |
+| Somalia | 16. September | 2017 | 16. September | 2017 |
 | Spanien | 4. Juli | 1974 | 2. Januar | 1975 |
 | Sri Lanka | 5. Dezember | 1972 | 2. Januar | 1975 |
 | Südafrika | 12. April | 1994 | 12. April | 1994 |
@@ -561,15 +563,16 @@ Geltungsbereich am 24. Februar 2021
 | Usbekistan | 2. September | 1993 | 8. Oktober | 1993 |
 | Vanuatu | 8. Oktober | 2009 | 8. Oktober | 2009 |
 | Venezuela | 20. Juni | 1974 | 2. Januar | 1975 |
+| Vereinigte Arabische Emirate | 26. April | 2013 | 26. April | 2013 |
 | Vereinigte Staaten |  |  |  |  |
 | Puerto Rico <sup>a</sup> | 20. Mai | 2002 | 20. Mai | 2002 |
 | Vietnam | 26. März | 1981 | 17. September | 1981 |
 | Zentralafrikanische Republik | 29. September | 1995 | 21. Oktober | 1995 |
 | Zypern | 4. September | 1974 | 12. Januar | 1975 |
-| <sup>a</sup>Assoziiertes Mitglied nach Art. 6 Abs. 2. |  |  |  |  |
-| <sup>b</sup>Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. |  |  |  |  |
-| <sup>c</sup>Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. |  |  |  |  |
-| <sup>d</sup>Der Heilige Stuhl ist ein ständiger Beobachter und nicht ein Vertragsstaat. |  |  |  |  |
+| <sup>a</sup> Assoziiertes Mitglied nach Art. 6 Abs. 2. |  |  |  |  |
+| <sup>b</sup> Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. |  |  |  |  |
+| <sup>c</sup> Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. |  |  |  |  |
+| <sup>d</sup> Der Heilige Stuhl ist ein ständiger Beobachter und nicht ein Vertragsstaat. |  |  |  |  |
 
 [^1]: AS 1976 94
 [^2]: Eingefügt durch Beschluss der Generalversammlung vom 14. Okt. 1983, provisorisch angewendet seit 24. Okt. 1997 (AS 2017 3803) und in Kraft seit 16. Juli 2020 (AS 2020 4657).
