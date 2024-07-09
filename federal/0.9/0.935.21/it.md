@@ -5,28 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuti del 27 settembre 1970 dell'Organizzazione mondiale del turismo (OMT) (con All.)"
 short: "OMT"
 lang: "it"
-version: "2021-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210224/it/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210224-it-xml-2.xml"
+version: "2024-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20240710/it/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20240710-it-xml-2.xml"
 format: "akn"
 ---
 
 0.935.21
 
-RU **1976** 96; FF **1975**II 151
+<sup></sup>RU **1976** 96; FF **1975**II 151
 
 Traduzione
 
 Statuti<br>dell’Organizzazione mondiale del turismo (OMT)
 
-Deliberati in Messico il 27 settembre 1970
+Deliberati in Messico il 27 settembre 1970<br>Approvati dall’Assemblea federale il 18 dicembre 1975[^1]<br>Adottati dalla Svizzera con strumento depositato il 12 gennaio 1976<br>Entrati in vigore per la Svizzera il 12 gennaio 1976
 
-Approvati dall’Assemblea federale il 18 dicembre 1975[^1]
-
-Adottati dalla Svizzera con strumento depositato il 12 gennaio 1976
-
-Entrati in vigore per la Svizzera il 12 gennaio 1976
-
-(Stato 24 febbraio 2021)
+(Stato 10 luglio 2024)
 
 # Costituzione
 
@@ -400,27 +394,29 @@ Fatto a Città del Messico il 27 settembre 1970.
 | Il Presidente<br>dell’Assemblea generale straordinaria,<br>Presidente dell’Unione internazionale<br>degli organismi ufficiali del turismo: Georges Faddoul | Il Segretario generale<br>dell’Unione internazionale<br>degli organismi ufficiali <br>del turismo: Robert C. Lonati |
 |---|---|
 
-Campo d’applicazione il 24 febbraio 2021
+Campo d’applicazione il 10 luglio 2024
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 8 maggio | 1973 | 2 gennaio | 1975 |
 | Albania | 4 giugno | 1993 | 8 ottobre | 1993 |
 | Algeria | 5 maggio | 1976 | 5 maggio | 1976 |
 | Andorra | 21 ottobre | 1995 | 21 ottobre | 1995 |
 | Angola | 30 agosto | 1990 | 30 agosto | 1990 |
+| Antigua e Barbuda | 12 marzo | 2021 | 1° gennaio | 2022 |
 | Arabia Saudita | 17 giugno | 2002 | 17 giugno | 2002 |
 | Argentina | 13 giugno | 1972 | 2 gennaio | 1975 |
 | Armenia | 24 settembre | 1997 | 24 ottobre | 1997 |
 | Austria | 22 dicembre | 1975 | 22 dicembre | 1975 |
 | Azerbaigian | 29 settembre | 2001 | 29 settembre | 2001 |
-| Bahamas | 24 maggio | 2005 | 24 maggio | 2005 |
+| Bahamas | 24 maggio | 2005 | 25 novembre | 2005 |
 | Bahrein | 29 settembre | 2001 | 29 settembre | 2001 |
 | Bangladesh | 19 febbraio | 1975 | 19 febbraio | 1975 |
 | Barbados | 17 settembre | 2015 | 17 settembre | 2015 |
 | Belarus | 9 giugno | 2005 | 14 giugno | 2005 |
 | Belgio |  |  |  |  |
 | Comunità fiamminga <sup>a</sup> | 24 ottobre | 1997 | 24 ottobre | 1997 |
+| Belize | 25 luglio | 2022 | 1° gennaio | 2024 |
 | Benin | 31 dicembre | 1974 | 2 gennaio | 1975 |
 | Bhutan | 4 febbraio | 2003 | 19 ottobre | 2003 |
 | Bolivia | 21 maggio | 1975 | 21 maggio | 1975 |
@@ -443,6 +439,7 @@ Campo d’applicazione il 24 febbraio 2021
 | Cipro | 4 settembre | 1974 | 12 gennaio | 1975 |
 | Colombia | 12 giugno | 1971 | 2 gennaio | 1975 |
 | Comore | 16 settembre | 2017 A | 16 settembre | 2017 |
+| Comore | 16 settembre | 2017 | 16 settembre | 2017 |
 | Congo (Brazzaville) | 29 luglio | 1977 | 20 settembre | 1979 |
 | Congo (Kinshasa) | 20 gennaio | 1972 | 2 gennaio | 1975 |
 | Corea (Nord) | 28 agosto | 1987 | 1° ottobre | 1987 |
@@ -455,6 +452,7 @@ Campo d’applicazione il 24 febbraio 2021
 | Ecuador | 11 febbraio | 1975 | 11 febbraio | 1975 |
 | Egitto | 21 maggio | 1971 | 2 gennaio | 1975 |
 | El Salvador | 10 dicembre | 1992 | 8 ottobre | 1993 |
+| Emirati Arabi Uniti | 26 aprile | 2013 | 26 aprile | 2013 |
 | Eritrea | 14 marzo | 1995 | 21 ottobre | 1995 |
 | Eswatini |  |  | 1° ottobre | 1999 |
 | Etiopia | 22 maggio | 1975 | 22 maggio | 1975 |
@@ -492,7 +490,7 @@ Campo d’applicazione il 24 febbraio 2021
 | Libano | 18 giugno | 1974 | 2 gennaio | 1975 |
 | Liberia | 14 ottobre | 2011 | 14 ottobre | 2011 |
 | Libia | 21 aprile | 1977 | 21 aprile | 1977 |
-| Lituania | 26 settembre | 2003 | 6 ottobre | 2003 |
+| Lituania | 6 ottobre | 2003 | 19 ottobre | 2003 |
 | Macedonia del Nord | 21 ottobre | 1995 | 21 ottobre | 1995 |
 | Madagascar | 22 maggio | 1975 | 22 maggio | 1975 |
 | Malawi | 6 agosto | 1974 | 2 gennaio | 1975 |
@@ -503,12 +501,12 @@ Campo d’applicazione il 24 febbraio 2021
 | Marocco | 7 luglio | 1971 | 2 gennaio | 1975 |
 | Mauritania | 9 luglio | 1976 | 9 luglio | 1976 |
 | Messico | 20 novembre | 1970 | 2 gennaio | 1975 |
-| Myanmar | 1° giugno | 2012 | 1° giugno | 2012 |
-| Moldova | 2 settembre | 1993 | 8 ottobre | 1993 |
+| Moldova | 6 settembre | 1993 | 1° gennaio | 2002 |
 | Monaco | 5 maggio | 2000 | 1° gennaio | 2001 |
 | Mongolia | 27 marzo | 1990 | 27 marzo | 1990 |
 | Montenegro | 29 novembre | 2007 | 29 novembre | 2007 |
 | Mozambico | 21 ottobre | 1995 | 21 ottobre | 1995 |
+| Myanmar | 1° giugno | 2012 | 1° giugno | 2012 |
 | Namibia | 24 settembre | 1997 | 24 ottobre | 1997 |
 | Nepal | 14 marzo | 1972 | 2 gennaio | 1975 |
 | Nicaragua | 4 ottobre | 1991 | 4 ottobre | 1991 |
@@ -521,6 +519,7 @@ Campo d’applicazione il 24 febbraio 2021
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) <sup>a</sup> | 19 febbraio | 1979 | 5 settembre | 1979 |
 | Sint Maarten<sup>a</sup> | 19 febbraio | 1979 | 5 settembre | 1979 |
 | Pakistan | 2 aprile | 1971 | 2 gennaio | 1975 |
+| Palau | 3 luglio | 2019 | 11 settembre | 2019 |
 | Panama | 17 ottobre | 1996 | 17 ottobre | 1996 |
 | Papua Nuova Guinea | 2 dicembre | 2005 | 2 dicembre | 2005 |
 | Paraguay | 26 giugno | 1992 | 26 giugno | 1992 |
@@ -532,7 +531,6 @@ Campo d’applicazione il 24 febbraio 2021
 | Rep. Centrafricana | 29 settembre | 1995 | 21 ottobre | 1995 |
 | Romania | 13 settembre | 1974 | 2 gennaio | 1975 |
 | Ruanda | 6 giugno | 1975 | 6 giugno | 1975 |
-| Russia | 29 dicembre | 1975 | 29 dicembre | 1975 |
 | Samoa | 17 settembre | 2015 | 17 settembre | 2015 |
 | San Marino | 20 luglio | 1971 | 2 gennaio | 1975 |
 | Santa Sede <sup>d</sup> | 25 settembre | 1973 | 2 gennaio | 1975 |
@@ -544,7 +542,7 @@ Campo d’applicazione il 24 febbraio 2021
 | Siria | 11 agosto | 1971 | 2 gennaio | 1975 |
 | Slovacchia | 22 gennaio | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 28 settembre | 1993 | 8 ottobre | 1993 |
-| Somalia | 16 settembre | 2017 A | 16 settembre | 2017 |
+| Somalia | 16 settembre | 2017 | 16 settembre | 2017 |
 | Spagna | 4 luglio | 1974 | 2 gennaio | 1975 |
 | Sri Lanka | 5 dicembre | 1972 | 2 gennaio | 1975 |
 | Stati Uniti |  |  |  |  |
