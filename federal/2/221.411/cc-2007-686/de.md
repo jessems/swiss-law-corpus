@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/686"
 title: "Handelsregisterverordnung vom 17. Oktober 2007 (HRegV)"
 short: "HRegV"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2007-686-20240301-de-xml-2.xml"
+version: "2024-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20240710/de/xml/fedlex-data-admin-ch-eli-cc-2007-686-20240710-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Handelsregisterverordnung
 
 (HRegV)
 
-vom 17. Oktober 2007 (Stand am 1. März 2024)
+vom 17. Oktober 2007 (Stand am 10. Juli 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -2838,7 +2838,7 @@ Yen JPY
 [^100]: Eingefügt durch Ziff. I der V vom 6. März 2020, in Kraft seit 1. April 2020 (AS 2020 971).
 [^101]: SR 957.1
 [^102]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 114).
-[^103]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
+[^103]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114). Die Berichtigung der Bst. a und b vom 10. Juli 2024 betrifft nur den italienischen Text (AS 2024 349).
 [^104]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
 [^105]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 114).
 [^106]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 114).
