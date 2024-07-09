@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/686"
 title: "Ordonnance du 17 octobre 2007 sur le registre du commerce (ORC)"
 short: "ORC"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-686-20240301-fr-xml-2.xml"
+version: "2024-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20240710/fr/xml/fedlex-data-admin-ch-eli-cc-2007-686-20240710-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le registre du commerce
 
 (ORC)
 
-du 17 octobre 2007 (État le 1<sup>er</sup> mars 2024)
+du 17 octobre 2007 (État le 10 juillet 2024)
 
 Le Conseil fédéral suisse,
 
@@ -2839,7 +2839,7 @@ Yen japonais JPY
 [^98]: Introduite par le ch. I de l’O du 6 mars 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 971).
 [^99]: RS 957.1
 [^100]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114). L’erratum des let. a et b du 10 juil. 2024 ne concerne que le texte italien (RO 2024 349).
 [^102]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
 [^103]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 114).
 [^104]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 114).
