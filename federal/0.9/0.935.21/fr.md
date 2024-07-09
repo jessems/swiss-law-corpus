@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "2021-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210224/fr/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210224-fr-xml-2.xml"
+version: "2024-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20240710/fr/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20240710-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.935.21
 
-RO **1976** 95; FF **1975** II 158
+<sup></sup>RO **1976** 95; FF **1975** II 158
 
 Texte original
 
@@ -20,15 +20,9 @@ Statuts<br>de l’Organisation mondiale du tourisme
 
 (OMT)
 
-Établis à Mexico le 27 septembre 1970
+Établis à Mexico le 27 septembre 1970<br>Approuvés par l’Assemblée fédérale le 18 décembre 1975[^1]<br>Instrument d’adoption déposé par la Suisse le 12 janvier 1976<br>Entrés en vigueur pour la Suisse le 12 janvier 1976
 
-Approuvés par l’Assemblée fédérale le 18 décembre 1975[^1]
-
-Instrument d’adoption déposé par la Suisse le 12 janvier 1976
-
-Entrés en vigueur pour la Suisse le 12 janvier 1976
-
-(Etat le 24 février 2021)
+(État le 10 juillet 2024)
 
 # Constitution
 
@@ -404,29 +398,31 @@ Fait à Mexico le 27 septembre 1970.
 | Le Président<br>de l’Assemblée générale extraordinaire,<br>Président de l’Union internationale<br>des organismes officiels de tourisme: Georges Faddoul | Le Secrétaire général<br>de l’Union internationale<br>des organismes officiels<br>de tourisme: Robert C. Lonati |
 |---|---|
 
-Champ d’application le 24 février 2021
+Champ d’application le 10 juillet 2024
 
-| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 8 mai | 1973 | 2 janvier | 1975 |
 | Afrique du Sud | 12 avril | 1994 | 12 avril | 1994 |
 | Albanie | 4 juin | 1993 | 8 octobre | 1993 |
 | Algérie | 5 mai | 1976 | 5 mai | 1976 |
-| Allemagne<sup>*</sup> | 29 janvier | 1976 | 29 janvier | 1976 |
+| Allemagne | 29 janvier | 1976 | 29 janvier | 1976 |
 | Andorre | 21 octobre | 1995 | 21 octobre | 1995 |
 | Angola | 30 août | 1990 | 30 août | 1990 |
+| Antigua-et-Barbuda | 12 mars | 2021 | 1<sup>er</sup> janvier | 2022 |
 | Arabie Saoudite | 17 juin | 2002 | 17 juin | 2002 |
 | Argentine | 13 juin | 1972 | 2 janvier | 1975 |
 | Arménie | 24 septembre | 1997 | 24 octobre | 1997 |
 | Autriche | 22 décembre | 1975 | 22 décembre | 1975 |
 | Azerbaïdjan | 29 septembre | 2001 | 29 septembre | 2001 |
-| Bahamas | 24 mai | 2005 | 24 mai | 2005 |
+| Bahamas | 24 mai | 2005 | 25 novembre | 2005 |
 | Bahreïn | 29 septembre | 2001 | 29 septembre | 2001 |
 | Bangladesh | 19 février | 1975 | 19 février | 1975 |
 | Barbade | 17 septembre | 2015 | 17 septembre | 2015 |
 | Bélarus | 9 juin | 2005 | 14 juin | 2005 |
 | Belgique |  |  |  |  |
-| [tab] Communauté flamande<sup>a</sup> | 24 octobre | 1997 | 24 octobre | 1997 |
+| [tab] Communauté flamande <sup>a</sup> | 24 octobre | 1997 | 24 octobre | 1997 |
+| Belize | 25 juillet | 2022 | 1<sup>er</sup> janvier | 2024 |
 | Bénin | 31 décembre | 1974 | 2 janvier | 1975 |
 | Bhoutan | 4 février | 2003 | 19 octobre | 2003 |
 | Bolivie | 21 mai | 1975 | 21 mai | 1975 |
@@ -442,11 +438,11 @@ Champ d’application le 24 février 2021
 | Cap-Vert | 29 septembre | 2001 | 29 septembre | 2001 |
 | Chili | 9 avril | 1974 | 2 janvier | 1975 |
 | Chine | 22 septembre | 1983 | 5 octobre | 1983 |
-| [tab] Hong Kong <sup>a</sup> <sup>b</sup> | 17 septembre | 1999 | 1<sup>er</sup> octobre | 1999 |
-| [tab] Macao <sup>a</sup> <sup>c</sup> | 8 avril | 1980 | 17 septembre | 1981 |
+| Hong Kong <sup>a</sup> <sup>b</sup> | 17 septembre | 1999 | 1<sup>er</sup> octobre | 1999 |
+| Macao <sup>a</sup> <sup>c</sup> | 8 avril | 1980 | 17 septembre | 1981 |
 | Chypre | 4 septembre | 1974 | 12 janvier | 1975 |
 | Colombie | 12 juin | 1971 | 2 janvier | 1975 |
-| Comores | 16 septembre | 2017 A | 16 septembre | 2017 |
+| Comores | 16 septembre | 2017 | 16 septembre | 2017 |
 | Congo (Brazzaville) | 29 juillet | 1977 | 20 septembre | 1979 |
 | Congo (Kinshasa) | 20 janvier | 1972 | 2 janvier | 1975 |
 | Corée (Nord) | 28 août | 1987 | 1<sup>er</sup> octobre | 1987 |
@@ -458,12 +454,13 @@ Champ d’application le 24 février 2021
 | Djibouti | 30 mai | 1997 | 24 octobre | 1997 |
 | Égypte | 21 mai | 1971 | 2 janvier | 1975 |
 | El Salvador | 10 décembre | 1992 | 8 octobre | 1993 |
+| Émirats arabes unis | 26 avril | 2013 | 26 avril | 2013 |
 | Équateur | 11 février | 1975 | 11 février | 1975 |
 | Érythrée | 14 mars | 1995 | 21 octobre | 1995 |
 | Espagne | 4 juillet | 1974 | 2 janvier | 1975 |
 | Eswatini | 18 juin | 1999 | 1<sup>er</sup> octobre | 1999 |
 | États-Unis |  |  |  |  |
-| [tab] Porto Rico <sup>a</sup> | 20 mai | 2002 | 20 mai | 2002 |
+| Porto Rico <sup>a</sup> | 20 mai | 2002 | 20 mai | 2002 |
 | Éthiopie | 22 mai | 1975 | 22 mai | 1975 |
 | Fidji | 30 avril | 1997 | 24 octobre | 1997 |
 | France | 31 décembre | 1975 | 31 décembre | 1975 |
@@ -497,7 +494,7 @@ Champ d’application le 24 février 2021
 | Liban | 18 juin | 1974 | 2 janvier | 1975 |
 | Libéria | 14 octobre | 2011 | 14 octobre | 2011 |
 | Libye | 21 avril | 1977 | 21 avril | 1977 |
-| Lituanie | 26 septembre | 2003 | 6 octobre | 2003 |
+| Lituanie | 6 octobre | 2003 | 19 octobre | 2003 |
 | Macédoine du Nord | 21 octobre | 1995 | 21 octobre | 1995 |
 | Madagascar | 22 mai | 1975 | 22 mai | 1975 |
 | Malaisie | 19 septembre | 1991 | 19 septembre | 1991 |
@@ -508,7 +505,7 @@ Champ d’application le 24 février 2021
 | Maroc | 7 juillet | 1971 | 2 janvier | 1975 |
 | Mauritanie | 9 juillet | 1976 | 9 juillet | 1976 |
 | Mexique | 20 novembre | 1970 | 2 janvier | 1975 |
-| Moldova | 2 septembre | 1993 | 8 octobre | 1993 |
+| Moldova | 6 septembre | 1993 | 1<sup>er</sup> janvier | 2002 |
 | Monaco | 5 mai | 2000 | 1<sup>er</sup> janvier | 2001 |
 | Mongolie | 27 mars | 1990 | 27 mars | 1990 |
 | Monténégro | 29 novembre | 2007 | 29 novembre | 2007 |
@@ -523,11 +520,12 @@ Champ d’application le 24 février 2021
 | Ouganda | 12 décembre | 1974 | 2 janvier | 1975 |
 | Ouzbékistan | 2 septembre | 1993 | 8 octobre | 1993 |
 | Pakistan | 2 avril | 1971 | 2 janvier | 1975 |
+| Palaos | 3 juillet | 2019 | 11 septembre | 2019 |
 | Panama | 17 octobre | 1996 | 17 octobre | 1996 |
 | Papouasie-Nouvelle-Guinée | 2 décembre | 2005 | 2 décembre | 2005 |
 | Paraguay | 26 juin | 1992 | 26 juin | 1992 |
 | Pays-Bas | 10 mai | 1976 | 10 mai | 1976 |
-| [tab] Aruba <sup>a</sup> | 14 août | 1987 | 1<sup>er</sup> octobre | 1987 |
+| Aruba <sup>a</sup> | 14 août | 1987 | 1<sup>er</sup> octobre | 1987 |
 | Curaçao <sup>a</sup> | 19 février | 1979 | 5 septembre | 1979 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) <sup>a</sup> | 19 février | 1979 | 5 septembre | 1979 |
 | Sint Maarten <sup>a</sup> | 19 février | 1979 | 5 septembre | 1979 |
@@ -535,13 +533,12 @@ Champ d’application le 24 février 2021
 | Philippines | 23 octobre | 1991 | 23 octobre | 1991 |
 | Pologne | 10 février | 1976 | 10 février | 1976 |
 | Portugal | 11 novembre | 1976 | 11 novembre | 1976 |
-| [tab] Madère <sup>a</sup> | 21 novembre | 1994 | 21 octobre | 1995 |
+| Madère <sup>a</sup> | 21 novembre | 1994 | 21 octobre | 1995 |
 | Qatar | 1<sup>er</sup> janvier | 2002 | 1<sup>er</sup> janvier | 2002 |
 | République centrafricaine | 29 septembre | 1995 | 21 octobre | 1995 |
 | République dominicaine | 29 avril | 1975 | 29 avril | 1975 |
 | République tchèque | 8 février | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 13 septembre | 1974 | 2 janvier | 1975 |
-| Russie | 29 décembre | 1975 | 29 décembre | 1975 |
 | Rwanda | 6 juin | 1975 | 6 juin | 1975 |
 | Saint-Marin | 20 juillet | 1971 | 2 janvier | 1975 |
 | Saint-Siège <sup>d</sup> | 25 septembre | 1973 | 2 janvier | 1975 |
@@ -553,7 +550,7 @@ Champ d’application le 24 février 2021
 | Sierra Leone | 6 mai | 1974 | 2 janvier | 1975 |
 | Slovaquie | 22 janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 28 septembre | 1993 | 8 octobre | 1993 |
-| Somalie | 16 septembre | 2017 A | 16 septembre | 2017 |
+| Somalie | 16 septembre | 2017 | 16 septembre | 2017 |
 | Soudan | 18 avril | 1975 | 18 avril | 1975 |
 | Sri Lanka | 5 décembre | 1972 | 2 janvier | 1975 |
 | Suisse | 12 janvier | 1976 | 12 janvier | 1976 |
@@ -576,7 +573,7 @@ Champ d’application le 24 février 2021
 | Yémen | 9 mars | 1971 | 2 janvier | 1975 |
 | Zambie | 31 août | 1973 | 2 janvier | 1975 |
 | Zimbabwe | 30 juin | 1981 | 17 septembre | 1981 |
-| <sup>a</sup>Membre associé en application de l’art. 6, par. 2.<sup>b</sup>À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.<sup>c</sup>À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.<sup>d</sup>Membre observateur permanent et non pas un État partie au Statuts de l’Organisation mondiale du tourisme |  |  |  |  |
+| <sup>a</sup> Membre associé en application de l’art. 6, par. 2.<sup>b</sup> À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.<sup>c</sup> À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.<sup>d</sup> Membre observateur permanent et non pas un État partie au Statuts de l’Organisation mondiale du tourisme |  |  |  |  |
 
 [^1]: RO 1976 94
 [^2]: Introduit par la D de l’Assemblée générale du 14 oct. 1983, appliquée provisoirement depuis le 24 oct. 1997 (RO 2017 3803) et entrée en vigueur le 16 juil. 2020 (RO 2020 4657). Erratum du 21 mai 2019 (RO 2019 1567).
