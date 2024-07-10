@@ -4,8 +4,8 @@ sr: "0.979.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571"
 title: "Statuto del Fondo monetario internazionale, del 22 luglio 1944 (con All.)"
 lang: "it"
-version: "2019-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20191009/it/xml/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20191009-it-xml-2.xml"
+version: "2024-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20240711/it/xml/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20240711-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,17 +17,9 @@ Traduzione
 
 Statuto<br>del Fondo monetario internazionale
 
-Adottato a Bretton Woods il 22 luglio 1944
+Adottato a Bretton Woods il 22 luglio 1944<br>Modificato il 31 maggio 1968 e il 30 aprile 1976<br>Approvato dall’Assemblea federale il 4 ottobre 1991[^1]<br>Firmato e accettato dalla Svizzera il 29 maggio 1992<br>Entrato in vigore per la Svizzera il 29 maggio 1992
 
-Modificato il 31 maggio 1968 e il 30 aprile 1976
-
-Approvato dall’Assemblea federale il 4 ottobre 1991[^1]
-
-Firmato e accettato dalla Svizzera il 29 maggio 1992
-
-Entrato in vigore per la Svizzera il 29 maggio 1992
-
-(Stato 9 ottobre 2019)
+(Stato 11 luglio 2024)
 
 I governi in nome dei quali viene firmato il presente accordo,
 
@@ -1387,13 +1379,14 @@ Ciascuno Stato membro si impegna a concordare le misure necessarie per adempiere
 
 Allegati I e II
 
-Campo d’applicazione il 9 ottobre 2019
+Campo d’applicazione l’11 luglio 2024
 
-| Stati partecipanti | Accettazione [^21] Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di<br> successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 14 luglio | 1955 | 14 luglio | 1955 |
 | Albania | 15 ottobre | 1991 | 15 ottobre | 1991 |
 | Algeria | 26 settembre | 1963 | 26 settembre | 1963 |
+| Andorra | 16 ottobre | 2020 | 16 ottobre | 2020 |
 | Angola | 19 settembre | 1989 | 19 settembre | 1989 |
 | Antigua e Barbuda | 25 febbraio | 1982 | 25 febbraio | 1982 |
 | Arabia Saudita | 26 agosto | 1957 | 26 agosto | 1957 |
@@ -1426,9 +1419,6 @@ Campo d’applicazione il 9 ottobre 2019
 | Ceca, Repubblica | 1° gennaio | 1993 S | 20 settembre | 1990 |
 | Ciad | 10 luglio | 1963 | 10 luglio | 1963 |
 | Cile | 31 dicembre | 1945 | 31 dicembre | 1945 |
-
-| Stati partecipanti | Accettazione Dichiarazione di successione (S) |  | Entrata in vigore |  |
-|---|---|---|---|---|
 | Cina | 17 aprile | 1980 | 17 aprile | 1980 |
 | Hong-Kong | 18 giugno | 1997 | 1° luglio | 1997 |
 | Cipro | 21 dicembre | 1961 | 21 dicembre | 1961 |
@@ -1514,7 +1504,7 @@ Campo d’applicazione il 9 ottobre 2019
 | Mozambico | 24 settembre | 1984 | 24 settembre | 1984 |
 | Myanmar | 3 gennaio | 1952 | 3 gennaio | 1952 |
 | Namibia | 25 settembre | 1990 | 25 settembre | 1990 |
-| Nauru | 12 aprile | 2016 A | 12 aprile | 2016 |
+| Nauru | 12 aprile | 2016 | 12 aprile | 2016 |
 | Nepal | 6 settembre | 1961 | 6 settembre | 1961 |
 | Nicaragua | 14 marzo | 1946 | 14 marzo | 1946 |
 | Niger | 24 aprile | 1963 | 24 aprile | 1963 |
@@ -1605,4 +1595,3 @@ Campo d’applicazione il 9 ottobre 2019
 [^18]: Nuovo testo giusta il n. 9 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067; FF 2011 8067).
 [^19]: Nuovo testo giusta l’all. I della Ris. 66-2 del 15 dic. 2010, approvata dall’AF il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067; FF 2011 8067).
 [^20]: RU 2016 2069 2067; FF 2011 8067
-[^21]: La data d’accettazione e la data di firma coincidono.
