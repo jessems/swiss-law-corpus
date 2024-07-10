@@ -4,30 +4,22 @@ sr: "0.979.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571"
 title: "Statuts du Fonds monétaire international, du 22 juillet 1944 (avec annexes)"
 lang: "fr"
-version: "2019-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20191009/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20191009-fr-xml-2.xml"
+version: "2024-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20240711/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20240711-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.979.1
 
-RO **1992** 2571; FF **1991** II 1121
+<sup></sup>RO **1992** 2571; FF **1991** II 1121
 
 Traduction
 
 Statuts <br>du Fonds monétaire international
 
-Adoptés à Bretton Woods le 22 juillet 1944
+Adoptés à Bretton Woods le 22 juillet 1944<br>Modifiés les 31 mai 1968 et 30 avril 1976<br>Approuvés par l’Assemblée fédérale le 4 octobre 1991[^1]<br>Signés et acceptés par la Suisse le 29 mai 1992<br>Entrés en vigueur pour la Suisse le 29 mai 1992
 
-Modifiés les 31 mai 1968 et 30 avril 1976
-
-Approuvés par l’Assemblée fédérale le 4 octobre 1991[^1]
-
-Signés et acceptés par la Suisse le 29 mai 1992
-
-Entrés en vigueur pour la Suisse le 29 mai 1992
-
-(Etat le 9 octobre 2019)
+(État le 11 juillet 2024)
 
 Les gouvernements au nom desquels est signé le présent Accord,
 
@@ -404,7 +396,7 @@ Le Fonds collabore, dans le cadre des présents Statuts, avec les organisations 
 
 ## Section 1: Engagements relatifs aux relations avec les États non membres
 
-Les États membres s’engagent
+Les États membres s’engagent:
 
 - i) à ne pas effectuer et à ne permettre à aucune des institutions financières publiques visées à la section 1 de l’art. V d’effectuer, avec un État non membre ou avec des personnes sur les territoires de cet État, des transactions qui sont contraires aux dispositions des présents Statuts ou aux buts du Fonds;
 - ii) à ne pas coopérer avec un État non membre, ou avec des personnes sur les territoires de cet État, à des pratiques qui sont contraires aux dispositions des présents Statuts ou aux buts du Fonds;
@@ -1382,15 +1374,16 @@ Chaque État membre fera de son mieux pour achever ce processus d’ici l’Asse
 
 Annexes I et II
 
-Champ d’application le 9 octobre 2019
+Champ d’application le 11 juillet 2024
 
-| États parties | Acceptation[^20] Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 14 juillet | 1955 | 14 juillet | 1955 |
 | Afrique du Sud | 26 décembre | 1945 | 27 décembre | 1945 |
 | Albanie | 15 octobre | 1991 | 15 octobre | 1991 |
 | Algérie | 26 septembre | 1963 | 26 septembre | 1963 |
 | Allemagne | 14 août | 1952 | 14 août | 1952 |
+| Andorre | 16 octobre | 2020 | 16 octobre | 2020 |
 | Angola | 19 septembre | 1989 | 19 septembre | 1989 |
 | Antigua-et-Barbuda | 25 février | 1982 | 25 février | 1982 |
 | Arabie Saoudite | 26 août | 1957 | 26 août | 1957 |
@@ -1463,6 +1456,7 @@ Champ d’application le 9 octobre 2019
 | Honduras | 26 décembre | 1945 | 27 décembre | 1945 |
 | Hongrie | 6 mai | 1982 | 6 mai | 1982 |
 | Îles Marshall | 21 mai | 1992 | 21 mai | 1992 |
+| Îles Salomon | 22 septembre | 1978 | 22 septembre | 1978 |
 | Inde | 27 décembre | 1945 | 27 décembre | 1945 |
 | Indonésie | 21 février | 1967 | 21 février | 1967 |
 | Iran | 29 décembre | 1945 | 29 décembre | 1945 |
@@ -1506,7 +1500,7 @@ Champ d’application le 9 octobre 2019
 | Mozambique | 24 septembre | 1984 | 24 septembre | 1984 |
 | Myanmar | 3 janvier | 1952 | 3 janvier | 1952 |
 | Namibie | 25 septembre | 1990 | 25 septembre | 1990 |
-| Nauru | 12 avril | 2016 A | 12 avril | 2016 |
+| Nauru | 12 avril | 2016 | 12 avril | 2016 |
 | Népal | 6 septembre | 1961 | 6 septembre | 1961 |
 | Nicaragua | 14 mars | 1946 | 14 mars | 1946 |
 | Niger | 24 avril | 1963 | 24 avril | 1963 |
@@ -1538,7 +1532,6 @@ Champ d’application le 9 octobre 2019
 | Saint-Kitts-et-Nevis | 15 août | 1984 | 15 août | 1984 |
 | Saint-Marin | 23 septembre | 1992 | 23 septembre | 1992 |
 | Saint-Vincent-et-les Grenadines | 28 décembre | 1979 | 28 décembre | 1979 |
-| Salomon, Îles | 22 septembre | 1978 | 22 septembre | 1978 |
 | Samoa | 28 décembre | 1971 | 28 décembre | 1971 |
 | Sao Tomé-et-Principe | 30 septembre | 1977 | 30 septembre | 1977 |
 | Sénégal | 31 août | 1962 | 31 août | 1962 |
@@ -1596,4 +1589,3 @@ Champ d’application le 9 octobre 2019
 [^17]: Nouvelle teneur selon l’Am. du 28 juin 1990, en vigueur pour la Suisse depuis le 11 nov. 1992 (RO 1993 2351).
 [^18]: Nouvelle teneur selon le ch. 9 de l’annexe II à la Résolution 66-2 du 15 déc. 2010, approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le 26 janv. 2016 (RO 2016 2069 2067; FF 2011 8359).
 [^19]: RO 2016 2069
-[^20]: La date de l’acceptation est aussi la date de la signature.
