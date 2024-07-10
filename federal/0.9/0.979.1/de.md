@@ -4,8 +4,8 @@ sr: "0.979.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571"
 title: "Übereinkommen vom 22. Juli 1944 über den Internationalen Währungsfonds (mit Anhängen)"
 lang: "de"
-version: "2019-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20191009/de/xml/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20191009-de-xml-2.xml"
+version: "2024-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20240711/de/xml/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20240711-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 9. Oktober 2019)
+(Stand am 11. Juli 2024)
 
 Die Regierungen, in deren Namen dieses Übereinkommen unterzeichnet wird,
 
@@ -1388,14 +1388,15 @@ Anhang I
 
 und II
 
-Geltungsbereich am 9. Oktober 2019
+Geltungsbereich am 11. Juli 2024
 
-| [tab]Vertragsstaaten | [tab]Ratifikation[tab]Beitritt (B)[tab]Nachfolge-<br>erklärung (N) | [tab] | [tab]Inkrafttreten | [tab] |
+| Vertragsstaaten | Ratifikation<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 14. Juli | 1955 | 14. Juli | 1955 |
 | Ägypten | 26. Dezember | 1945 | 27. Dezember | 1945 |
 | Albanien | 15. Oktober | 1991 | 15. Oktober | 1991 |
 | Algerien | 26. September | 1963 | 26. September | 1963 |
+| Andorra | 16. Oktober | 2020 | 16. Oktober | 2020 |
 | Angola | 19. September | 1989 | 19. September | 1989 |
 | Antigua und Barbuda | 25. Februar | 1982 | 25. Februar | 1982 |
 | Äquatorialguinea | 22. Dezember | 1969 | 22. Dezember | 1969 |
@@ -1506,7 +1507,7 @@ Geltungsbereich am 9. Oktober 2019
 | Mosambik | 24. September | 1984 | 24. September | 1984 |
 | Myanmar | 3. Januar | 1952 | 3. Januar | 1952 |
 | Namibia | 25. September | 1990 | 25. September | 1990 |
-| Nauru | 12. April | 2016 B | 12. April | 2016 |
+| Nauru | 12. April | 2016 | 12. April | 2016 |
 | Nepal | 6. September | 1961 | 6. September | 1961 |
 | Neuseeland | 31. August | 1961 | 31. August | 1961 |
 | Nicaragua | 14. März | 1946 | 14. März | 1946 |
