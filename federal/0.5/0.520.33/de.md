@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2023-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20230223/de/xml/fedlex-data-admin-ch-eli-cc-2005-29-20230223-de-xml-6.xml"
+version: "2024-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20240711/de/xml/fedlex-data-admin-ch-eli-cc-2005-29-20240711-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,25 +13,19 @@ format: "akn"
 
 AS **2005**149; BBl **2003** 6091
 
-Übersetzung
+Übersetzung[^1]
 
-Zweites Protokoll <br>zum Haager Abkommen von 1954 für den Schutz <br>von Kulturgut bei bewaffneten Konflikten<sup>[^1]</sup>
+Zweites Protokoll <br>zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten<sup>[^2]</sup>
 
-Abgeschlossen in Den Haag am 26. März 1999
+Abgeschlossen in Den Haag am 26. März 1999 <br>Von der Bundesversammlung genehmigt am 19. März 2004[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004 <br>In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-Von der Bundesversammlung genehmigt am 19. März 2004[^2]
-
-Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004
-
-In Kraft getreten für die Schweiz am 9. Oktober 2004
-
-(Stand am 23. Februar 2023)
+(Stand am 11. Juli 2024)
 
 Die Vertragsparteien,
 
 im Bewusstsein der Notwendigkeit, den Schutz von Kulturgut bei bewaffneten Konflikten zu verbessern und ein verstärktes Schutzsystem für besonders bezeichnetes Kulturgut zu schaffen;
 
-in Bekräftigung der Bedeutung der Bestimmungen des am 14. Mai 1954[^3] in Den Haag beschlossenen Abkommens für den Schutz von Kulturgut bei bewaffneten Konflikten und unter Hinweis auf die Notwendigkeit, diese Bestimmungen durch Massnahmen zur verstärkten Durchführung zu ergänzen;
+in Bekräftigung der Bedeutung der Bestimmungen des am 14. Mai 1954[^4] in Den Haag beschlossenen Abkommens für den Schutz von Kulturgut bei bewaffneten Konflikten und unter Hinweis auf die Notwendigkeit, diese Bestimmungen durch Massnahmen zur verstärkten Durchführung zu ergänzen;
 
 in dem Wunsch, den Hohen Vertragsparteien des Abkommens eine Möglichkeit zu bieten, sich eingehender mit dem Schutz von Kulturgut bei bewaffneten Konflikten zu befassen, indem geeignete Verfahren geschaffen werden;
 
@@ -69,12 +63,12 @@ Dieses Protokoll ergänzt das Abkommen in den Beziehungen zwischen den Vertragsp
 
 <sup>(2)</sup> Ist eine der an einem bewaffneten Konflikt beteiligten Parteien nicht durch dieses Protokoll gebunden, so bleiben dessen Vertragsparteien in ihren gegenseitigen Beziehungen durch das Protokoll gebunden. Sie sind durch das Protokoll auch gegenüber einem an dem Konflikt beteiligten Staat gebunden, der nicht durch das Protokoll gebunden ist, sofern er dessen Bestimmungen annimmt und solange er sie anwendet.
 
-###### Art. 4 Verhältnis von Kapitel 3 zu anderen Bestimmungen <br>des Abkommens und dieses Protokolls
+###### Art. 4 Verhältnis von Kapitel 3 zu anderen Bestimmungen des Abkommens und dieses Protokolls
 
 Die Anwendung des Kapitels 3 dieses Protokolls berührt nicht:
 
-- a) die Anwendung des Kapitels I des Abkommens und des Kapitels 2 dieses Protokolls;
-- b) die Anwendung des Kapitels II des Abkommens, ausser dass zwischen den Vertragsparteien dieses Protokolls oder zwischen einer Vertragspartei und einem Staat, der dieses Protokoll nach Artikel 3 Absatz 2 annimmt und anwendet, nur die Bestimmungen über verstärkten Schutz Anwendung finden, wenn Kulturgut sowohl Sonderschutz als auch verstärkter Schutz gewährt wurde.
+- a) die Anwendung der Bestimmungen des Kapitels I des Abkommens und des Kapitels 2 dieses Protokolls;
+- b) die Anwendung der Bestimmungen des Kapitels II des Abkommens, ausser dass zwischen den Vertragsparteien dieses Protokolls oder zwischen einer Vertragspartei und einem Staat, der dieses Protokoll nach Artikel 3 Absatz 2 annimmt und anwendet, nur die Bestimmungen über verstärkten Schutz Anwendung finden, wenn Kulturgut sowohl Sonderschutz als auch verstärkter Schutz gewährt wurde.
 
 # Kapitel 2: Allgemeine Schutzbestimmungen
 
@@ -131,7 +125,7 @@ Unbeschadet der Artikel 4 und 5 des Abkommens verbietet und verhindert eine Vert
 
 Kulturgut kann unter verstärkten Schutz gestellt werden, sofern es die folgenden drei Voraussetzungen erfüllt:
 
-- a) Es handelt sich um kulturelles Erbe von höchster Bedeutung für die Menschheit;
+- a) es handelt sich um kulturelles Erbe von höchster Bedeutung für die Menschheit;
 - b) es wird durch angemessene innerstaatliche Rechts- und Verwaltungsmassnahmen geschützt, mit denen sein aussergewöhnlicher kultureller und historischer Wert anerkannt und das höchste Mass an Schutz gewährleistet wird;
 - c) es wird weder für militärische Zwecke noch für den Schutz militärischer Anlagen verwendet, und die Vertragspartei, unter deren Kontrolle sich das Kulturgut befindet, hat in einer Erklärung bestätigt, dass es nicht dafür verwendet werden wird.
 
@@ -255,7 +249,7 @@ Im Hinblick auf die Ausübung der Gerichtsbarkeit und unbeschadet des Artikels 2
 
 <sup>(2)</sup> Dieses Protokoll ist nicht so auszulegen, als enthalte es eine Verpflichtung zur Auslieferung oder Rechtshilfe, wenn die ersuchte Vertragspartei ernstliche Gründe für die Annahme hat, dass das Auslieferungsersuchen wegen der in Artikel 15 Absatz 1 Buchstaben a bis c genannten Straftaten oder das Ersuchen um Rechtshilfe in Bezug auf die in Artikel 15 genannten Straftaten gestellt worden ist, um eine Person wegen ihrer Rasse, ihrer Religion, ihrer Staatsangehörigkeit, ihrer ethnischen Herkunft oder ihrer politischen Anschauungen zu verfolgen oder zu bestrafen, oder dass die Lage dieser Person aus einem dieser Gründe erschwert werden könnte, wenn dem Ersuchen stattgegeben würde.
 
-###### Art. 21 Massnahmen bezüglich anderer Verletzungen
+###### Art. 21 Massnahmen bezüglich anderer Verstösse
 
 Unbeschadet des Artikels 28 des Abkommens trifft jede Vertragspartei die notwendigen gesetzgeberischen sowie Verwaltungs- und Disziplinarmassnahmen, um folgende Handlungen, wenn vorsätzlich verübt, zu unterbinden:
 
@@ -331,7 +325,7 @@ Die Tagung der Vertragsparteien hat folgende Aufgaben:
 Der Ausschuss hat folgende Aufgaben:
 
 - a) Erstellung von Richtlinien zur Durchführung dieses Protokolls;
-- b) Gewährung, Aussetzung oder Aufhebung des verstärkten Schutzes für Kulturgut und Erstellung, Aktualisierung und Förderung der Liste des Kulturguts unter verstärktem Schutz;
+- b) Gewährung, Aussetzung oder Aufhebung des verstärkten Schutzes für Kulturgut und Erstellung, Aktualisierung und Förderung der internationalen Liste des Kulturguts unter verstärktem Schutz;
 - c) Beobachtung und Überwachung der Durchführung dieses Protokolls und Förderung der Erfassung von Kulturgut unter verstärktem Schutz;
 - d) Prüfung der Berichte der Vertragsparteien und Stellungnahme dazu, erforderlichenfalls deren Klärung und Erstellung eines eigenen Berichts über die Durchführung dieses Protokolls für die Tagung der Vertragsparteien;
 - e) Entgegennahme und Prüfung von Anträgen auf internationale Unterstützung nach Artikel 32;
@@ -352,7 +346,7 @@ Dem Ausschuss steht das Sekretariat der UNESCO zur Seite, das die Dokumentation 
 
 Hiermit wird ein Fonds für die folgenden Zwecke errichtet:
 
-- a) Bereitstellung finanzieller oder anderer Hilfe zur Unterstützung von vorbereitenden und sonstigen Massnahmen, die in Friedenszeiten unter anderem nach Artikel 5, Artikel 10 Buchstabe b und Artikel 30 getroffen werden; und
+- a) Bereitstellung finanzieller oder anderer Hilfe zur Unterstützung von vorbereitenden oder sonstigen Massnahmen, die in Friedenszeiten unter anderem nach Artikel 5, Artikel 10 Buchstabe b und Artikel 30 getroffen werden; und
 - b) Bereitstellung finanzieller oder anderer Hilfe im Zusammenhang mit Notfallmassnahmen oder vorläufigen oder sonstigen Massnahmen, die getroffen werden, um Kulturgut während eines bewaffneten Konflikts oder während der Bergung und Sicherung unmittelbar nach Ende der Feindseligkeiten unter anderem nach Artikel 8 Buchstabe a zu schützen.
 
 <sup>(2)</sup> Der Fonds stellt ein Treuhandvermögen im Sinne der Finanzordnung der UNESCO dar.
@@ -393,7 +387,7 @@ Die militärischen oder zivilen Dienststellen, die in Zeiten eines bewaffneten K
 
 ###### Art. 31 Internationale Zusammenarbeit
 
-Die Vertragsparteien verpflichten sich, im Fall schwerer Verstösse gegen dieses Protokoll gemeinsam durch den Ausschuss oder einzeln in Zusammenarbeit mit der UNESCO und den Vereinten Nationen und im Einklang mit der Charta der Vereinten Nationen[^4] zu handeln.
+Die Vertragsparteien verpflichten sich, im Fall schwerer Verstösse gegen dieses Protokoll gemeinsam durch den Ausschuss oder einzeln in Zusammenarbeit mit der UNESCO und den Vereinten Nationen und im Einklang mit der Charta der Vereinten Nationen[^5] zu handeln.
 
 ###### Art. 32 Internationale Unterstützung
 
@@ -423,7 +417,7 @@ Dieses Protokoll wird unter Mitwirkung der Schutzmächte angewandt, die mit der 
 
 <sup>(1)</sup> Die Schutzmächte stellen ihre guten Dienste in allen Fällen zur Verfügung, in denen sie dies im Interesse des Kulturguts für angezeigt erachten, insbesondere wenn zwischen den an dem Konflikt beteiligten Vertragsparteien über die Anwendung oder Auslegung dieses Protokolls Meinungsverschiedenheiten bestehen.
 
-<sup>(2)</sup> Zu diesem Zweck kann jede der Schutzmächte entweder auf Einladung einer Vertragspartei oder des Generaldirektors oder von sich aus den an dem Konflikt beteiligten Vertragsparteien eine Zusammenkunft ihrer Vertreter und insbesondere der für den Schutz des Kulturguts verantwortlichen Behörden vorschlagen, gegebenenfalls im Hoheitsgebiet eines Staates, der nicht an dem Konflikt beteiligt ist. Die an dem Konflikt beteiligten Vertragsparteien sind gehalten, den ihnen gemachten Vorschlägen von Zusammenkünften Folge zu leisten. Die Schutzmächte schlagen den an dem Konflikt beteiligten Vertragsparteien eine Persönlichkeit, die einem Staat angehört, der nicht an dem Konflikt beteiligt ist, oder eine vom Generaldirektor bezeichnete Persönlichkeit zur Genehmigung vor; diese wird aufgefordert, an der Zusammenkunft als Vorsitzender teilzunehmen.
+<sup>(2)</sup> Zu diesem Zweck kann jede der Schutzmächte entweder auf Einladung einer Vertragspartei, des Generaldirektors oder von sich aus den an dem Konflikt beteiligten Vertragsparteien eine Zusammenkunft ihrer Vertreter und insbesondere der für den Schutz des Kulturguts verantwortlichen Behörden vorschlagen, gegebenenfalls im Hoheitsgebiet eines Staates, der nicht an dem Konflikt beteiligt ist. Die an dem Konflikt beteiligten Vertragsparteien sind gehalten, den ihnen gemachten Vorschlägen von Zusammenkünften Folge zu leisten. Die Schutzmächte schlagen den an dem Konflikt beteiligten Vertragsparteien eine Persönlichkeit, die einem Staat angehört, der nicht an dem Konflikt beteiligt ist, oder eine vom Generaldirektor bezeichnete Persönlichkeit zur Genehmigung vor; diese wird aufgefordert, an der Zusammenkunft als Vorsitzender teilzunehmen.
 
 ###### Art. 36 Schlichtung ohne Schutzmächte
 
@@ -493,11 +487,11 @@ Dieses Protokoll wird auf Ersuchen des Generaldirektors nach Artikel 102 der Cha
 
 Geschehen zu Den Haag am 26. März 1999 in einer Urschrift, die im Archiv der UNESCO hinterlegt wird; beglaubigte Abschriften werden allen Hohen Vertragsparteien übermittelt.
 
-*(Es folgen die Unterschriften)*
+(Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2023
+Geltungsbereich am 11. Juli 2024
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 12. März | 2018 B | 12. Juni | 2018 |
 | Ägypten | 3. August | 2005 | 3. November | 2005 |
@@ -517,10 +511,10 @@ Geltungsbereich am 23. Februar 2023
 | Burkina Faso | 5. Februar | 2018 B | 5. Mai | 2018 |
 | Chile | 11. September | 2008 B | 11. Dezember | 2008 |
 | Costa Rica | 9. Dezember | 2003 B | 9. März | 2004 |
-| Dänemark <sup>a</sup> | 5. September | 2018 B | 5. Dezember | 2018 |
 | Deutschland | 25. November | 2009 | 25. Februar | 2010 |
-| Dominikanische Republik | 3. März | 2009 | 3. Juni | 2009 |
+| Dominikanische Republik | 3. März | 2009 B | 3. Juni | 2009 |
 | Dschibuti | 9. April | 2018 B | 9. Juli | 2018 |
+| Dänemark <sup>a</sup> | 5. September | 2018 B | 5. Dezember | 2018 |
 | Ecuador | 2. August | 2004 | 2. November | 2004 |
 | El Salvador | 27. März | 2002 B | 9. März | 2004 |
 | Estland | 17. Januar | 2005 | 17. April | 2005 |
@@ -536,6 +530,7 @@ Geltungsbereich am 23. Februar 2023
 | Irland | 17. Mai | 2018 B | 17. August | 2018 |
 | Italien | 10. Juli | 2009 | 10. Oktober | 2009 |
 | Japan | 10. September | 2007 | 10. Dezember | 2007 |
+| Jemen | 1. Juni | 2023 | 1. September | 2023 |
 | Jordanien | 5. Mai | 2009 B | 5. August | 2009 |
 | Kambodscha | 17. September | 2013 | 17. Dezember | 2013 |
 | Kanada | 29. November | 2005 B | 28. Februar | 2006 |
@@ -550,12 +545,13 @@ Geltungsbereich am 23. Februar 2023
 | Madagaskar | 3. Juli | 2018 | 3. Oktober | 2018 |
 | Mali <sup>b</sup> | 15. November | 2012 B | 15. November | 2012 |
 | Marokko | 5. Dezember | 2013 | 5. März | 2014 |
+| Mauretanien | 7. Juli | 2023 | 7. Oktober | 2023 |
 | Mexiko | 7. Oktober | 2003 B | 9. März | 2004 |
 | Montenegro | 26. April | 2007 N | 3. Juni | 2006 |
 | Neuseeland <sup>c</sup> | 23. Oktober | 2013 B | 23. Januar | 2014 |
 | Nicaragua | 1. Juni | 2001 B | 9. März | 2004 |
 | Niederlande | 30. Januar | 2007 | 30. April | 2007 |
-| Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Januar | 2011 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Januar | 2011 |
 | Niger | 16. Juni | 2006 B | 16. September | 2006 |
 | Nigeria | 21. Oktober | 2005 | 21. Januar | 2006 |
 | Nordmazedonien | 19. April | 2002 | 9. März | 2004 |
@@ -586,9 +582,10 @@ Geltungsbereich am 23. Februar 2023
 | Uruguay | 3. Januar | 2007 B | 3. April | 2007 |
 | Vereinigtes Königreich* | 12. September | 2017 B | 12. Dezember | 2017 |
 | Zypern | 16. Mai | 2001 | 9. März | 2004 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland.<sup>b</sup> Beitritt mit sofortiger Wirkung gemäss Art. 44 des Protokolls.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der <br>Internetseite der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (UNESCO): www.unesco.org > Français > Ressources > Documents et publications <br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöerinseln und Grönland.<sup>b</sup> Beitritt mit sofortiger Wirkung gemäss Art. 44 des Protokolls.<sup>c</sup> Das Protokoll gilt nicht für Tokelau.[tab] |  |  |  |  |
 
-[^1]: Titel für Deutschland: «Zweites Protokoll zur Haager Konvention von 1954 zum Schutz von Kulturgut bei bewaffneten Konflikten».
-[^2]: AS 2005 147
-[^3]: SR 0.520.3
-[^4]: SR 0.120
+[^1]: Die französische Originalfassung des Zweiten Protokolls enthielt beim Abschluss sprachliche Abweichungen von der englischen Originalfassung. Um die sprachliche Übereinstimmung wiederherzustellen hat der Ausschuss für den Schutz von Kulturgut bei bewaffneten Konflikten Korrekturen angenommen, die am 7. September 2017 wirksam geworden sind (AS 2024 382).
+[^2]: Titel für Deutschland: «Zweites Protokoll zur Haager Konvention von 1954 zum Schutz von Kulturgut bei bewaffneten Konflikten».
+[^3]: AS 2005 147
+[^4]: SR 0.520.3
+[^5]: SR 0.120
