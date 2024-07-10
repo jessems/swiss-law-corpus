@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2023-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20230223/it/xml/fedlex-data-admin-ch-eli-cc-2005-29-20230223-it-xml-6.xml"
+version: "2024-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20240711/it/xml/fedlex-data-admin-ch-eli-cc-2005-29-20240711-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 <sup></sup>RU **2005** 149; FF **2003** 5299
 
-Traduzione
+Traduzione[^1]
 
 Secondo Protocollo<br>relativo alla Convenzione dell’Aia del 1954 per<br>la protezione dei beni culturali in caso di conflitto armato
 
-Concluso all’Aia il 26 marzo 1999<br>Approvato dall’Assemblea federale il 19 marzo 2004[^1]<br>Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004<br>Entrato in vigore per la Svizzera il 9 ottobre 2004
+Concluso all’Aia il 26 marzo 1999<br>Approvato dall’Assemblea federale il 19 marzo 2004[^2]<br>Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004<br>Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-(Stato 23 gennaio 2023)
+(Stato 11 luglio 2024)
 
 Le Parti,
 
 coscienti della necessità di migliorare la protezione dei beni culturali in caso di conflitto armato e di allestire un sistema rafforzato di protezione a favore di beni culturali specialmente designati;
 
-riaffermando l’importanza delle disposizioni della Convenzione per la protezione dei beni culturali in caso di conflitto armato adottata all’Aia il 14 maggio 1954[^2] e sottolineando la necessità di completarle con misure che ne rafforzino l’attuazione;
+riaffermando l’importanza delle disposizioni della Convenzione per la protezione dei beni culturali in caso di conflitto armato adottata all’Aia il 14 maggio 1954[^3] e sottolineando la necessità di completarle con misure che ne rafforzino l’attuazione;
 
 desiderose di offrire alle Alte Parti contraenti della Convenzione un mezzo per partecipare più strettamente alla protezione dei beni culturali in caso di conflitto armato attuando procedure adeguate;
 
@@ -68,13 +68,13 @@ Il presente Protocollo completa la Convenzione per quanto concerne le relazioni 
 L’applicazione delle disposizioni del capitolo 3 del presente Protocollo non pregiudica:
 
 - a) l’applicazione delle disposizioni del capitolo I della Convenzione e del capitolo 2 del presente Protocollo;
-- b) l’applicazione del capitolo II della Convenzione sia tra le Parti al presente Protocollo sia tra una Parte e uno Stato che accetta e applica il presente Protocollo conformemente all’articolo 3 paragrafo 2, tenendo presente che se un bene culturale è posto sia sotto la protezione speciale sia sotto la protezione rafforzata sono applicabili solo le disposizioni relative alla protezione rafforzata.
+- b) l’applicazione delle disposizioni del capitolo II della Convenzione sia tra le Parti al presente Protocollo sia tra una Parte e uno Stato che accetta e applica il presente Protocollo conformemente all’articolo 3 paragrafo 2, tenendo presente che se un bene culturale è posto sia sotto la protezione speciale sia sotto la protezione rafforzata sono applicabili solo le disposizioni relative alla protezione rafforzata.
 
 # Capitolo 2: Disposizioni generali concernenti la protezione
 
 ###### Art. 5 Tutela dei beni culturali
 
-Le misure preparatorie prese in tempo di pace per la tutela dei beni culturali contro gli effetti prevedibili di un conflitto armato, conformemente all’articolo 3 della Convenzione, comprendono, se del caso, l’allestimento di un inventario, la pianificazione di misure urgenti per garantire la protezione dei beni contro i rischi d’incendio o di crollo degli edifici, la preparazione della rimozione dei beni culturali mobili o la fornitura di una protezione *in situ*adeguata di detti beni e la designazione di autorità competenti responsabili della tutela dei beni culturali.
+Le misure preparatorie prese in tempo di pace per la tutela dei beni culturali contro gli effetti prevedibili di un conflitto armato, conformemente all’articolo 3 della Convenzione, comprendono, se del caso, la preparazione di un inventario, la pianificazione di misure urgenti per garantire la protezione dei beni contro i rischi d’incendio o di crollo degli edifici, la preparazione della rimozione dei beni culturali mobili o la fornitura di una protezione *in situ*adeguata di detti beni e la designazione di autorità competenti responsabili della tutela dei beni culturali.
 
 ###### Art. 6 Rispetto dei beni culturali
 
@@ -83,7 +83,7 @@ Allo scopo di garantire il rispetto dei beni culturali conformemente all’artic
 - a)
   può essere invocata una deroga in base a una necessità militare imperativa ai sensi dell’articolo 4 paragrafo 2 della Convenzione per dirigere un atto di ostilità contro un bene culturale solo e fintanto che:
   - i) questo bene culturale, per la sua funzione, è stato trasformato in obiettivo militare, e
-  - ii) non esiste un’alternativa possibile per ottenere un vantaggio militare equivalente a quello offerto dal fatto di dirigere un atto di ostilità contro questo obiettivo;
+  - ii) non esiste un’alternativa praticamente possibile per ottenere un vantaggio militare equivalente a quello offerto dal fatto di dirigere un atto di ostilità contro questo obiettivo;
 - b) può essere invocata una deroga in base a una necessità militare imperativa conformemente all’articolo 4 paragrafo 2 della Convenzione per utilizzare beni culturali a scopi che possono esporli alla distruzione o al deterioramento solo e fintanto che non è possibile operare una scelta tra tale utilizzazione dei beni culturali e un altro metodo praticamente possibile per ottenere un vantaggio militare equivalente;
 - c) la decisione di invocare una necessità militare imperativa è presa solo dal capo di una formazione equivalente o superiore per importanza a un battaglione o da una formazione più piccola se le circostanze non consentono di procedere diversamente;
 - d) in caso di attacco basato su una decisione presa conformemente al comma a), deve essere dato un avvertimento in tempo utile e con mezzi efficaci se le circostanze lo consentono.
@@ -94,13 +94,13 @@ Senza pregiudicare le altre precauzioni stabilite dal diritto internazionale uma
 
 - a) fare tutto il possibile per verificare che gli obiettivi da attaccare non siano beni culturali protetti dall’articolo 4 della Convenzione;
 - b) prendere tutte le precauzioni praticamente possibili per quanto riguarda la scelta dei mezzi e dei metodi di attacco al fine di evitare e in ogni caso di ridurre al minimo i danni che potrebbero essere causati incidentalmente ai beni culturali protetti in virtù dell’articolo 4 della Convenzione;
-- c) astenersi dal lanciare un attacco dal quale ci si possa attendere che provochi incidentalmente ai beni culturali protetti dall’articolo 4 della Convenzione danni che sarebbero eccessivi rispetto al vantaggio militare concreto e diretto previsto;
+- c) astenersi dal decidere di lanciare un attacco dal quale ci si possa attendere che provochi incidentalmente ai beni culturali protetti dall’articolo 4 della Convenzione danni che sarebbero eccessivi rispetto al vantaggio militare concreto e diretto previsto; e
 - d)
   annullare o interrompere un attacco se appare evidente che:
-  - i) l’obiettivo è un bene culturale protetto in virtù dell’articolo 4 della Convenzione;
+  - i) l’obiettivo è un bene culturale protetto in virtù dell’articolo 4 della Convenzione,
   - ii) si può prevedere che provochi incidentalmente ai beni culturali protetti in virtù dell’articolo 4 della Convenzione danni che sarebbero eccessivi rispetto al vantaggio militare concreto e diretto previsto.
 
-###### Art. 8 Precauzioni contro gli effetti degli attacchi
+###### Art. 8 Precauzioni contro gli effetti delle ostilità
 
 Le parti in conflitto devono per quanto possibile:
 
@@ -131,9 +131,9 @@ Un bene culturale può essere collocato sotto protezione rafforzata se soddisfa 
 
 ###### Art. 11 Concessione della protezione rafforzata
 
-<sup>(1)</sup> Ogni Parte dovrebbe sottoporre al Comitato un elenco dei beni per i quali ha intenzione di chiedere la concessione della protezione rafforzata.
+<sup>(1)</sup> Ogni Parte dovrebbe sottoporre al Comitato un elenco dei beni culturali per i quali ha intenzione di chiedere la concessione della protezione rafforzata.
 
-<sup>(2)</sup> La Parte che ha la giurisdizione o il controllo su un bene culturale può chiedere l’iscrizione di questo bene nell’Elenco che sarà allestito conformemente all’articolo 27 paragrafo 1 comma (b). La domanda deve includere tutte le informazioni necessarie relative ai criteri menzionati nell’articolo 10. Il Comitato può invitare una Parte a chiedere l’iscrizione di un bene culturale nell’Elenco.
+<sup>(2)</sup> La Parte che ha la giurisdizione o il controllo su un bene culturale può chiedere l’iscrizione di questo bene nell’Elenco che sarà allestito conformemente all’articolo 27 paragrafo 1 comma b). La domanda deve includere tutte le informazioni necessarie relative ai criteri menzionati nell’articolo 10. Il Comitato può invitare una Parte a chiedere l’iscrizione di un bene culturale nell’Elenco.
 
 <sup>(3)</sup> Altre Parti, il Comitato internazionale dello Scudo Blu e altre organizzazioni non governative che hanno una competenza adeguata possono raccomandare un bene culturale particolare al Comitato. In questi casi, il Comitato può decidere d’invitare una Parte a chiedere l’iscrizione di tale bene culturale nell’Elenco.
 
@@ -147,7 +147,7 @@ Un bene culturale può essere collocato sotto protezione rafforzata se soddisfa 
 
 <sup>(8)</sup> In casi eccezionali, se è giunto alla conclusione che la Parte che chiede l’introduzione di un bene culturale nell’Elenco non è in grado di soddisfare il criterio dell’articolo 10 comma b), il Comitato può decidere di concedere la protezione rafforzata se la Parte richiedente sottopone una domanda di assistenza internazionale conformemente all’articolo 32.
 
-<sup>(9)</sup> Dall’inizio delle ostilità, una parte al conflitto può chiedere, a causa di una situazione di emergenza, la protezione rafforzata di beni culturali posti sotto la sua giurisdizione o il suo controllo, sottoponendo la sua domanda al Comitato. Il Comitato trasmette questa domanda immediatamente a tutte le parti in conflitto. In questo caso, il Comitato esamina d’urgenza le osservazioni delle Parti interessate. La decisione di concedere la protezione rafforzata a titolo provvisorio è presa il più rapidamente possibile e, fatte salve le disposizioni dell’articolo 26, dalla maggioranza dei quattro quinti dei membri del Comitato. Il Comitato può concedere la protezione rafforzata a titolo provvisorio, aspettando l’esito della procedura normale di concessione della protezione, a condizione che siano soddisfatti i criteri di cui all’articolo 10 commi a) e c).
+<sup>(9)</sup> Dall’inizio delle ostilità, una parte al conflitto può chiedere, a causa di una situazione di emergenza, la protezione rafforzata di beni culturali posti sotto la sua giurisdizione o il suo controllo, sottoponendo la sua domanda al Comitato. Il Comitato trasmette questa domanda immediatamente a tutte le parti in conflitto. In questo caso, il Comitato esamina d’urgenza le osservazioni delle Parti interessate. La decisione di concedere la protezione rafforzata a titolo provvisorio è presa il più rapidamente possibile e, fatte salve le disposizioni dell’articolo 26, dalla maggioranza dei quattro quinti dei membri del Comitato presenti e votanti. Il Comitato può concedere la protezione rafforzata a titolo provvisorio, aspettando l’esito della procedura normale di concessione della protezione, a condizione che siano soddisfatti i criteri di cui all’articolo 10 commi a) e c).
 
 <sup>(10)</sup> La protezione rafforzata è concessa dal Comitato a un bene culturale a partire dal momento della sua iscrizione nell’Elenco.
 
@@ -155,7 +155,7 @@ Un bene culturale può essere collocato sotto protezione rafforzata se soddisfa 
 
 ###### Art. 12 Immunità dei beni culturali sotto protezione rafforzata
 
-Le parti a un conflitto garantiscono l’immunità dei beni culturali posti sotto protezione rafforzata vietando di farne oggetto di attacchi o di utilizzare questi beni o i loro immediati dintorni a sostegno di un’azione militare.
+Le parti a un conflitto garantiscono l’immunità dei beni culturali posti sotto protezione rafforzata astenendosi dal farne oggetto di attacchi o di utilizzare questi beni o i loro immediati dintorni a sostegno di un’azione militare.
 
 ###### Art. 13 Perdita della protezione rafforzata
 
@@ -174,8 +174,8 @@ Nelle circostanze previste nel paragrafo 1 comma b), tale bene può essere ogget
 - b) tutte le precauzioni praticamente possibili sono state prese riguardo alla scelta dei mezzi e dei metodi di attacco in vista di porre termine a questa utilizzazione e di evitare o, in ogni caso, di ridurre al minimo i danni causati a questo bene culturale;
 - c)
   a meno che le circostanze non lo consentano a causa delle esigenze di legittima difesa immediata:
-  - i) l’ordine di attaccare è dato al livello più alto del comando operativo;
-  - ii) è stato dato un avvertimento alle forze avverse, con mezzi efficaci, ingiungendo loro di porre fine all’utilizzazione di cui al paragrafo 1 comma b); e
+  - i) l’ordine di attaccare è dato al livello più alto del comando operativo,
+  - ii) è stato dato un avvertimento alle forze avverse, con mezzi efficaci, ingiungendo loro di porre fine all’utilizzazione di cui al paragrafo 1 comma b), e
   - iii) è concesso un termine ragionevole alle forze avverse per ripristinare la situazione.
 
 ###### Art. 14 Sospensione e annullamento della protezione rafforzata
@@ -199,8 +199,8 @@ Commette un’infrazione ai sensi del presente Protocollo chiunque, intenzionalm
 - a) fa oggetto di un attacco un bene culturale sotto protezione rafforzata;
 - b) utilizza a sostegno di un’azione militare un bene culturale sotto protezione rafforzata o i suoi immediati dintorni;
 - c) distrugge o si appropria su vasta scala dei beni culturali protetti dalla Convenzione e dal presente Protocollo;
-- d) fa oggetto di un attacco un bene culturale coperto dalla Convenzione e dal presente Protocollo;
-- e) ruba, saccheggia o sottrae beni culturali protetti dalla Convenzione e compie atti di vandalismo contro beni culturali coperti dalla Convenzione.
+- d) fa oggetto di un attacco un bene culturale protetto dalla Convenzione e dal presente Protocollo;
+- e) ruba, saccheggia o sottrae beni culturali protetti dalla Convenzione o compie atti di vandalismo contro beni culturali coperti dalla Convenzione.
 
 <sup>(2)</sup> Ogni Parte adotta le misure che potrebbero essere necessarie per punire nel suo diritto interno le infrazioni previste nel presente articolo e per reprimerle con pene adeguate. In tal modo, le Parti si conformano ai principi generali del diritto e al diritto internazionale, in particolare alle regole che estendono la responsabilità penale individuale a persone diverse dagli autori diretti dell’atto.
 
@@ -208,9 +208,9 @@ Commette un’infrazione ai sensi del presente Protocollo chiunque, intenzionalm
 
 <sup>(1)</sup>
 
-Senza pregiudicare le disposizioni del paragrafo 2, ogni Parte adotta le misure legislative necessarie per stabilire la sua competenza riguardo alle infrazioni di cui all’articolo 15, nei seguenti casi:
+Senza pregiudicare il paragrafo 2, ogni Parte adotta le misure legislative necessarie per stabilire la sua competenza riguardo alle infrazioni di cui all’articolo 15, nei seguenti casi:
 
-- a) se l’infrazione è stata commessa sul territorio di questo Stato:
+- a) se l’infrazione è stata commessa sul territorio di questo Stato;
 - b) se l’autore presunto è un cittadino di questo Stato;
 - c) riguardo alle infrazioni di cui all’articolo 15 paragrafo 1 commi a)–c), se l’autore presunto è presente sul territorio di questo Stato.
 
@@ -223,7 +223,7 @@ Per quanto concerne l’esercizio della competenza e senza pregiudicare l’arti
 
 ###### Art. 17 Perseguimento
 
-<sup>(1)</sup> La Parte sul territorio della quale è constatata la presenza dell’autore presunto di un’infrazione enunciata nell’articolo 15 commi a)–c), se non procede alla sua estradizione, sottopone il caso senza eccezioni e senza eccessivo indugio alle autorità competenti del perseguimento, secondo una procedura conforme al suo diritto interno o, se del caso, alle regole pertinenti del diritto internazionale.
+<sup>(1)</sup> La Parte sul territorio della quale è constatata la presenza dell’autore presunto di un’infrazione enunciata nell’articolo 15 paragrafo 1 commi a)–c), se non procede alla sua estradizione, sottopone il caso senza eccezioni e senza eccessivo indugio alle autorità competenti del perseguimento, secondo una procedura conforme al suo diritto interno o, se del caso, alle regole pertinenti del diritto internazionale.
 
 <sup>(2)</sup> Senza pregiudicare, se del caso, le regole pertinenti del diritto internazionale, ogni persona nei confronti della quale è avviata una procedura in virtù della Convenzione o del presente Protocollo beneficia della garanzia di un trattamento e di un procedimento equi, in tutte le fasi della procedura, conformemente al diritto interno e al diritto internazionale, e in alcun caso beneficia di garanzie meno favorevoli di quelle che le sarebbero riconosciute dal diritto internazionale.
 
@@ -249,7 +249,7 @@ Per quanto concerne l’esercizio della competenza e senza pregiudicare l’arti
 
 <sup>(2)</sup> Nessuna disposizione del presente Protocollo deve essere interpretata come implicante un obbligo di estradizione o di assistenza giudiziaria se la Parte che riceve la domanda di estradizione ha seri motivi per credere che tale domanda per le infrazioni di cui all’articolo 15 paragrafo 1 commi a)–c) o la domanda di assistenza concernente le infrazioni di cui all’articolo 15 sia stata presentata per perseguire o sanzionare una persona per motivi di razza, religione, nazionalità origine etnica o opinioni politiche e che dando seguito alla domanda si pregiudicherebbe la situazione di tale persona per una di queste considerazioni.
 
-###### Art. 21 Misure concernenti altre infrazioni
+###### Art. 21 Misure concernenti altre violazioni
 
 Senza pregiudicare l’articolo 28 della Convenzione, ogni Parte adotta le misure legislative, amministrative o disciplinari che potrebbero essere necessarie per far cessare i seguenti atti se sono commessi intenzionalmente:
 
@@ -264,7 +264,7 @@ Senza pregiudicare l’articolo 28 della Convenzione, ogni Parte adotta le misur
 
 <sup>(2)</sup> Il presente Protocollo non si applica alle situazioni di tensioni e di tumulti interni, come sommosse, atti isolati e sporadici di violenza e altri atti analoghi.
 
-<sup>(3)</sup> Nessuna disposizione del presente Protocollo è invocata per minacciare la sovranità di uno Stato o la responsabilità di un governo di mantenere o di ripristinare l’ordine pubblico nello Stato o di difendere l’unità nazionale e l’integrità territoriale dello Stato con tutti i mezzi legittimi.
+<sup>(3)</sup> Nessuna disposizione del presente Protocollo è invocata per minacciare la sovranità di uno Stato o la responsabilità del governo di mantenere o di ripristinare l’ordine pubblico nello Stato o di difendere l’unità nazionale e l’integrità territoriale dello Stato con tutti i mezzi legittimi.
 
 <sup>(4)</sup> Nessuna disposizione del presente Protocollo minaccia la priorità giurisdizionale di una Parte sul territorio della quale ha luogo un conflitto armato che non presenta un carattere internazionale per quanto concerne le violazioni di cui all’articolo 15.
 
@@ -298,7 +298,7 @@ All’Adunanza delle Parti compete:
 
 <sup>(1)</sup> È istituito un Comitato per la protezione dei beni culturali in caso di conflitto armato. Il Comitato è composto di dodici Parti che sono elette dall’Adunanza delle Parti.
 
-<sup>(2)</sup> Il Comitato si riunisce un volta all’anno in sessione ordinaria e ogni qualvolta lo ritenga necessario in sessione straordinaria.
+<sup>(2)</sup> Il Comitato si riunisce una volta all’anno in sessione ordinaria e ogni qualvolta lo ritenga necessario in sessione straordinaria.
 
 <sup>(3)</sup> Nella composizione del Comitato, le Parti badano ad assicurare un’equa rappresentanza delle diverse regioni e culture del mondo.
 
@@ -325,7 +325,7 @@ All’Adunanza delle Parti compete:
 Al Comitato compete:
 
 - a) elaborare le linee direttrici per l’applicazione del presente Protocollo;
-- b) accordare, sospendere o ritirare la protezione rafforzata a beni culturali, e stabilire, aggiornare e garantire la promozione dell’Elenco dei beni culturali sotto protezione rafforzata;
+- b) accordare, sospendere o ritirare la protezione rafforzata a beni culturali, e stabilire, aggiornare e garantire la promozione dell’Elenco internazionale dei beni culturali sotto protezione rafforzata;
 - c) seguire e controllare l’applicazione del presente Protocollo e favorire l’identificazione dei beni culturali sotto protezione rafforzata;
 - d) esaminare i rapporti delle Parti e formulare osservazioni in merito, ottenere dettagli, per quanto necessario, e redigere il proprio rapporto sull’applicazione del presente Protocollo all’indirizzo dell’Adunanza delle Parti;
 - e) ricevere ed esaminare le domande d’assistenza internazionale in virtù dell’articolo 32;
@@ -346,7 +346,7 @@ Il Comitato è assistito dal Segretariato dell’UNESCO che prepara la documenta
 
 È istituito un Fondo allo scopo di:
 
-- a) concedere un’assistenza finanziaria o di altro genere per sostenere le misure preparatorie e di altro genere da adottare in tempo di pace conformemente agli articoli 5, 10 comma b) e 30;
+- a) concedere un’assistenza finanziaria o di altro genere per sostenere le misure preparatorie o di altro genere da adottare in tempo di pace conformemente agli articoli 5, 10 comma b) e 30; e
 - b) concedere un’assistenza finanziaria o di altro genere per sostenere misure urgenti, misure provvisorie o qualsiasi altra misura di protezione dei beni culturali in periodo di conflitto armato o di ripristino immediatamente dopo la fine delle ostilità, conformemente all’articolo 8 comma a).
 
 <sup>(2)</sup> Il Fondo è costituito quale fondo di deposito, conformemente alle disposizioni del regolamento finanziario dell’UNESCO.
@@ -360,12 +360,12 @@ Le risorse del Fondo sono costituite:
 - a) da contributi volontari delle Parti;
 - b)
   da contributi, donazioni o legati provenienti da:
-  - i) altri Stati;
-  - ii) dall’UNESCO o da altre organizzazioni del sistema delle Nazioni Unite;
-  - iii) da altre organizzazioni intergovernative o non governative;
+  - i) altri Stati,
+  - ii) dall’UNESCO o da altre organizzazioni del sistema delle Nazioni Unite,
+  - iii) da altre organizzazioni intergovernative o non governative, e
   - iv) da organismi pubblici o privati o da privati;
 - c) dagli interessi maturati delle risorse del Fondo;
-- d) dal ricavato delle collette e delle manifestazioni organizzate a favore del Fondo;
+- d) dal ricavato delle collette e delle manifestazioni organizzate a favore del Fondo; e
 - e) da qualsiasi altra risorsa autorizzata dagli orientamenti applicabili del Fondo.
 
 # Capitolo 7: Diffusione dell’informazione e assistenza internazionale
@@ -387,7 +387,7 @@ Le autorità militari o civili che, in periodo di conflitto armato, assumono res
 
 ###### Art. 31 Cooperazione internazionale
 
-In caso di grave violazione del presente Protocollo, le Parti s’impegnano ad agire, sia congiuntamente, per il tramite del Comitato, sia separatamente, in cooperazione con l’UNESCO e l’Organizzazione delle Nazioni Unite e conformemente allo Statuto delle Nazioni Unite[^3].
+In caso di grave violazione del presente Protocollo, le Parti s’impegnano ad agire, sia congiuntamente, per il tramite del Comitato, sia separatamente, in cooperazione con l’UNESCO e l’Organizzazione delle Nazioni Unite e conformemente allo Statuto delle Nazioni Unite[^4].
 
 ###### Art. 32 Assistenza internazionale
 
@@ -417,7 +417,7 @@ Il presente Protocollo è applicato con l’assistenza delle Potenze protettrici
 
 <sup>(1)</sup> Le Potenze protettrici offrono i loro buoni uffici ogni qual volta lo ritengono utile nell’interesse dei beni culturali, segnatamente se vi è disaccordo fra le parti in conflitto sull’applicazione o l’interpretazione delle disposizioni del presente Protocollo.
 
-<sup>(2)</sup> A tale scopo, ciascuna delle Potenze protettrici può, su invito di una Parte o del Direttore generale o di propria iniziativa, proporre alle parti in conflitto una riunione di loro rappresentanti, e in particolare delle autorità incaricate della protezione dei beni culturali, eventualmente sul territorio di uno Stato che non è parte al conflitto. Le parti in conflitto sono tenute a dare seguito alle proposte di riunione che sono loro rivolte. Le Potenze protettrici propongono all’approvazione delle parti in conflitto una personalità di uno Stato non parte al conflitto o presentata dal Direttore generale che è invitata a partecipare a questa riunione in qualità di presidente.
+<sup>(2)</sup> A tale scopo, ciascuna delle Potenze protettrici può, su invito di una Parte, del Direttore generale o di propria iniziativa, proporre alle parti in conflitto una riunione di loro rappresentanti, e in particolare delle autorità incaricate della protezione dei beni culturali, eventualmente sul territorio di uno Stato che non è parte al conflitto. Le parti in conflitto sono tenute a dare seguito alle proposte di riunione che sono loro rivolte. Le Potenze protettrici propongono all’approvazione delle parti in conflitto una personalità di uno Stato non parte al conflitto o presentata dal Direttore generale che è invitata a partecipare a questa riunione in qualità di presidente.
 
 ###### Art. 36 Conciliazione in assenza di Potenze protettrici
 
@@ -481,7 +481,7 @@ Il Direttore generale informa tutte le Alte Parti contraenti e l’Organizzazion
 
 ###### Art. 47 Registrazione presso l’Organizzazione delle Nazioni Unite
 
-Il presente Protocollo è registrato presso il Segretariato dell’Organizzazione delle Nazioni Unite, conformemente all’articolo 102 dello Statuto delle Nazioni Unite, su richiesta del Direttore generale.
+Il presente Protocollo è registrato presso il Segretariato dell’Organizzazione delle Nazioni Unite, conformemente all’articolo 102 dello Statuto delle Nazioni Unite[^5], su richiesta del Direttore generale.
 
 *In fede di che*, i sottoscritti, debitamente autorizzati, hanno firmato il presente Protocollo.
 
@@ -489,9 +489,9 @@ Fatto all’Aia, il 26 marzo 1999, in un solo esemplare che sarà depositato nel
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 febbraio 2023
+Campo d’applicazione l’11 luglio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 12 marzo | 2018 A | 12 giugno | 2018 |
 | Arabia Saudita | 6 novembre | 2007 A | 6 febbraio | 2008 |
@@ -501,9 +501,9 @@ Campo d’applicazione il 23 febbraio 2023
 | Azerbaigian* | 17 aprile | 2001 A | 9 marzo | 2004 |
 | Bahrein | 26 agosto | 2008 A | 26 novembre | 2008 |
 | Barbados | 2 ottobre | 2008 A | 2 gennaio | 2009 |
-| Belarus | 13 dicembre | 2000 | 9 marzo | 2004 |
 | Belgio* | 13 ottobre | 2010 | 13 gennaio | 2011 |
 | Benin | 17 aprile | 2012 A | 17 luglio | 2012 |
+| Bielorussia | 13 dicembre | 2000 | 9 marzo | 2004 |
 | Bosnia ed Erzegovina | 22 maggio | 2009 A | 22 agosto | 2009 |
 | Botswana | 19 novembre | 2021 A | 19 febbraio | 2022 |
 | Brasile | 23 settembre | 2005 A | 23 dicembre | 2005 |
@@ -511,14 +511,12 @@ Campo d’applicazione il 23 febbraio 2023
 | Burkina Faso | 5 febbraio | 2018 A | 5 maggio | 2018 |
 | Cambogia | 17 settembre | 2013 | 17 dicembre | 2013 |
 | Canada | 29 novembre | 2005 A | 28 febbraio | 2006 |
-| Ceca, Repubblica | 8 giugno | 2007 A | 8 settembre | 2007 |
 | Cile | 11 settembre | 2008 A | 11 dicembre | 2008 |
 | Cipro | 16 maggio | 2001 | 9 marzo | 2004 |
 | Colombia | 24 novembre | 2010 | 24 febbraio | 2011 |
 | Costa Rica | 9 dicembre | 2003 A | 9 marzo | 2004 |
 | Croazia | 8 febbraio | 2006 | 8 maggio | 2006 |
 | Danimarca <sup>a</sup> | 5 settembre | 2018 A | 5 dicembre | 2018 |
-| Dominicana, Repubblica | 3 marzo | 2009 | 3 giugno | 2009 |
 | Ecuador | 2 agosto | 2004 | 2 novembre | 2004 |
 | Egitto | 3 agosto | 2005 | 3 novembre | 2005 |
 | El Salvador | 27 marzo | 2002 A | 9 marzo | 2004 |
@@ -548,6 +546,7 @@ Campo d’applicazione il 23 febbraio 2023
 | Madagascar | 3 luglio | 2018 | 3 ottobre | 2018 |
 | Mali <sup>b</sup> | 15 novembre | 2012 A | 15 novembre | 2012 |
 | Marocco | 5 dicembre | 2013 | 5 marzo | 2014 |
+| Mauritania | 7 luglio | 2023 | 7 ottobre | 2023 |
 | Messico | 7 ottobre | 2003 A | 9 marzo | 2004 |
 | Montenegro | 26 aprile | 2007 S | 3 giugno | 2006 |
 | Nicaragua | 1° giugno | 2001 A | 9 marzo | 2004 |
@@ -557,15 +556,17 @@ Campo d’applicazione il 23 febbraio 2023
 | Nuova Zelanda <sup>c</sup> | 23 ottobre | 2013 A | 23 gennaio | 2014 |
 | Oman | 16 maggio | 2011 | 16 agosto | 2011 |
 | Paesi Bassi | 30 gennaio | 2007 | 30 aprile | 2007 |
-| Parte caraibica <br>(Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 gennaio | 2011 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 gennaio | 2011 |
 | Palestina | 22 marzo | 2012 A | 22 giugno | 2012 |
 | Panama | 8 marzo | 2001 A | 9 marzo | 2004 |
-| Portogallo | 9 aprile | 2018 A | 9 luglio | 2018 |
 | Paraguay | 9 novembre | 2004 A | 9 febbraio | 2005 |
 | Perù | 24 maggio | 2005 | 24 agosto | 2005 |
 | Polonia | 3 gennaio | 2012 A | 3 aprile | 2012 |
+| Portogallo | 9 aprile | 2018 A | 9 luglio | 2018 |
 | Qatar | 4 settembre | 2000 | 9 marzo | 2004 |
 | Regno Unito* | 12 settembre | 2017 A | 12 dicembre | 2017 |
+| Repubblica Ceca | 8 giugno | 2007 A | 8 settembre | 2007 |
+| Repubblica Dominicana | 3 marzo | 2009 A | 3 giugno | 2009 |
 | Romania | 7 agosto | 2006 | 7 novembre | 2006 |
 | Serbia | 2 settembre | 1999 A | 9 marzo | 2004 |
 | Slovacchia | 11 febbraio | 2004 | 11 maggio | 2004 |
@@ -580,8 +581,11 @@ Campo d’applicazione il 23 febbraio 2023
 | Ucraina* <sup>b</sup> | 30 giugno | 2020 A | 30 giugno | 2020 |
 | Ungheria | 26 ottobre | 2005 | 26 gennaio | 2006 |
 | Uruguay | 3 gennaio | 2007 A | 3 aprile | 2007 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org > Français > Ressources > Documents, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica alle Isole Féroé e alla Groenlandia.<sup>b</sup> Adesione con applicazione che da effetto immediato nel senso dell’art. 44 del Prot.<sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
+| Yemen | 1° giugno | 2023 | 1° settembre | 2023 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org > Français > Ressources > Documents, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Protocollo non vale né per le Isole Féroé né per la Groenlandia.<sup>b</sup> Adesione con applicazione che dà effetto immediato nel senso dell’art. 44 del Protocollo.<sup>c</sup> Il Protocollo non vale per Tokelau. |  |  |  |  |
 
-[^1]: RU 2005 147
-[^2]: RS 0.520.3
-[^3]: RS 0.120
+[^1]: Al momento della sua conclusione, la versione originale francese del Secondo Protocollo conteneva discrepanze linguistiche con la versione originale inglese. Il Comitato per la protezione dei beni culturali in caso di conflitto armato ha adottato delle correzioni, entrate in vigore il 7 settembre 2017, per ripristinare la concordanza linguistica (RU 2024 382).
+[^2]: RU 2005 147
+[^3]: RS 0.520.3
+[^4]: RS 0.120
+[^5]: RS 0.120
