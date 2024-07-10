@@ -4,8 +4,8 @@ sr: "0.975.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/641_641_641"
 title: "Convenzione dell'11 ottobre 1985 istitutiva dell'Agenzia multilaterale per la garanzia degli investimenti (con All.)"
 lang: "it"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20160303/it/xml/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20160303-it-xml-2.xml"
+version: "2024-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20240711/it/xml/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20240711-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,13 @@ format: "akn"
 
 RU **1989** 641; FF **1987** I 120
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione <br>istitutiva dell’Agenzia multilaterale per la garanzia degli investimenti
 
-Conclusa a Seul l’11 ottobre 1985
+Conclusa a Seul l’11 ottobre 1985<br>Approvata dall’Assemblea federale il 9 ottobre 1987[^1]<br>Ratificata dalla Svizzera con strumento depositato 1’8 febbraio 1988<br>Entrata in vigore per la Svizzera il 12 aprile 1988
 
-Approvata dall’Assemblea federale il 9 ottobre 1987[^2]
-
-Ratificata dalla Svizzera con strumento depositato 1’8 febbraio 1988
-
-Entrata in vigore per la Svizzera il 12 aprile 1988
-
-(Stato 3 marzo 2016)
+(Stato 11 luglio 2024)
 
 *Preambolo*
 
@@ -135,7 +129,7 @@ c) L’equivalente delle somme rimborsate ad un membro in base al presente artic
 
 # Capitolo III Operazioni
 
-###### Art. 11[^3] Rischi coperti
+###### Art. 11[^2] Rischi coperti
 
 a) Facendo valere le disposizioni dei paragrafi b) e c) qui di seguito, l’Agenzia può garantire investimenti contro perdite risultanti dai seguenti tipi di rischio:
 
@@ -155,7 +149,7 @@ c) Non sono contemplate perdite risultanti da:
 - i) azioni od omissioni del governo ospite cui l’assicurato abbia dato il proprio consenso o di cui si sia reso responsabile; nonché
 - ii) azioni od omissioni del governo ospite o altri eventi verificatisi prima della conclusione del contratto di garanzia.
 
-###### Art. 12[^4] Investimenti aventi diritto a copertura
+###### Art. 12[^3] Investimenti aventi diritto a copertura
 
 a) Gli investimenti aventi diritto a copertura comprenderanno interessi azionari, inclusi prestiti a medio o lungo termine accesi o garantiti da azionisti di un’azienda, nonché quelle forme di investimento diretto specificate dal Consiglio di amministrazione.
 
@@ -546,7 +540,7 @@ Gli strumenti di ratifica, accettazione o approvazione della presente Convenzion
 
 ###### Art. 64 Registrazione
 
-Il depositario provvederà a registrare la presente Convenzione presso il Segretariato delle Nazioni Unite conformemente all’articolo 102 della Carta delle Nazioni Unite[^5] ed ai relativi Regolamenti adottati dall’assemblea generale.
+Il depositario provvederà a registrare la presente Convenzione presso il Segretariato delle Nazioni Unite conformemente all’articolo 102 della Carta delle Nazioni Unite[^4] ed ai relativi Regolamenti adottati dall’assemblea generale.
 
 ###### Art. 65 Notifica
 
@@ -718,7 +712,7 @@ Tabella A
 | Stati Uniti d’America | 20 519 | 205,19 |
 |  | 59 473 | 594,73 |
 
-## Categoria II[^6]
+## Categoria II[^5]
 
 | Paese | Numero di azioni | Sottoscrizione (milioni di DSP) |
 |---|---|---|
@@ -879,7 +873,7 @@ Tabella B
 
 11. Qualora non tutti i restanti Amministratori siano stati eletti dopo la seconda votazione, si terranno ulteriori votazioni in base agli stessi criteri, fino a che tutti i restanti non saranno eletti; purché, qualora rimanga da eleggere un solo Amministratore questi possa essere eletto a maggioranza semplice dei voti rimasti, e ritenersi eletto dal totale di tali voti.
 
-Campo d’applicazione il 3 marzo 2016
+Campo d’applicazione l’11 luglio 2024
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -921,7 +915,7 @@ Campo d’applicazione il 3 marzo 2016
 | Hong Kong | 4 giugno | 1997 | 1° luglio | 1997 |
 | Cipro | 11 marzo | 1987 | 12 aprile | 1988 |
 | Colombia | 8 settembre | 1995 | 30 novembre | 1995 |
-| Comore | 25 febbraio | 2013 A | 25 febbraio | 2013 |
+| Comore | 25 febbraio | 2013 | 25 febbraio | 2013 |
 | Congo (Brazzaville) | 5 luglio | 1990 | 16 ottobre | 1991 |
 | Congo (Kinshasa) | 7 febbraio | 1989 | 7 febbraio | 1989 |
 | Corea (Sud) | 24 novembre | 1987 | 12 aprile | 1988 |
@@ -937,6 +931,7 @@ Campo d’applicazione il 3 marzo 2016
 | Emirati Arabi Uniti | 20 ottobre | 1993 | 20 ottobre | 1993 |
 | Eritrea | 11 ottobre | 1995 | 10 settembre | 1996 |
 | Estonia | 24 settembre | 1992 | 24 settembre | 1992 |
+| Eswatini | 3 aprile | 1990 | 18 aprile | 1990 |
 | Etiopia | 21 febbraio | 1991 | 13 agosto | 1991 |
 | Figi | 24 maggio | 1990 | 24 settembre | 1990 |
 | Filippine | 22 novembre | 1993 | 8 febbraio | 1994 |
@@ -981,7 +976,7 @@ Campo d’applicazione il 3 marzo 2016
 | Libia | 19 febbraio | 1992 | 5 aprile | 1993 |
 | Lituania | 22 settembre | 1992 | 8 giugno | 1993 |
 | Lussemburgo | 4 giugno | 1991 | 29 agosto | 1991 |
-| Macedonia | 6 settembre | 1991 | 19 marzo | 1993 |
+| Macedonia del Nord | 6 settembre | 1991 | 19 marzo | 1993 |
 | Madagascar | 8 giugno | 1988 | 8 giugno | 1988 |
 | Malawi | 14 maggio | 1987 | 12 aprile | 1988 |
 | Malaysia | 2 agosto | 1991 | 6 dicembre | 1991 |
@@ -1030,7 +1025,7 @@ Campo d’applicazione il 3 marzo 2016
 | Saint Vincent e Grenadine | 8 giugno | 1990 | 10 settembre | 1990 |
 | Salomone, Isole | 27 ottobre | 2005 | 27 ottobre | 2005 |
 | Samoa | 17 marzo | 1987 | 12 aprile | 1988 |
-| São Tomé e Príncipe | 20 dicembre | 2012 A | 20 dicembre | 2012 |
+| São Tomé e Príncipe | 20 dicembre | 2012 | 20 dicembre | 2012 |
 | Seicelle | 20 agosto | 1992 | 15 settembre | 1992 |
 | Senegal | 10 marzo | 1987 | 12 aprile | 1988 |
 | Serbia | 6 settembre | 1991 | 19 marzo | 1993 |
@@ -1039,16 +1034,16 @@ Campo d’applicazione il 3 marzo 2016
 | Siria | 14 maggio | 2002 | 14 maggio | 2002 |
 | Slovacchia | 20 settembre | 1990 | 1° gennaio | 1993 |
 | Slovenia | 6 settembre | 1991 | 19 marzo | 1993 |
+| Somalia | 24 marzo | 2020 | 24 marzo | 2020 |
 | Spagna | 29 aprile | 1988 | 29 aprile | 1988 |
 | Sri Lanka | 27 maggio | 1988 | 27 maggio | 1988 |
 | Stati Uniti | 12 aprile | 1988 | 12 aprile | 1988 |
 | Sudafrica | 2 marzo | 1994 | 10 marzo | 1994 |
 | Sudan | 21 agosto | 1991 | 7 novembre | 1991 |
-| Sudan del Sud | 18 aprile | 2012 A | 18 aprile | 2012 |
+| Sudan del Sud | 18 aprile | 2012 | 18 aprile | 2012 |
 | Suriname | 2 luglio | 2003 | 2 luglio | 2003 |
 | Svezia | 31 dicembre | 1987 | 12 aprile | 1988 |
 | Svizzera | 8 febbraio | 1988 | 12 aprile | 1988 |
-| Swaziland | 3 aprile | 1990 | 18 aprile | 1990 |
 | Tagikistan | 26 luglio | 1993 | 9 dicembre | 2002 |
 | Tanzania | 24 gennaio | 1991 | 19 giugno | 1992 |
 | Thailandia | 20 ottobre | 2000 | 20 ottobre | 2000 |
@@ -1070,9 +1065,8 @@ Campo d’applicazione il 3 marzo 2016
 | Zambia | 6 giugno | 1988 | 6 giugno | 1988 |
 | Zimbabwe | 2 aprile | 1992 | 10 aprile | 1992 |
 
-[^1]: Dal testo originale inglese.
-[^2]: RU 1989 640
-[^3]: Nuovo testo giusta il n. I della mod. del 30 lug. 2010, in vigore dal 14 nov. 2010 (RU 2014 2045).
-[^4]: Nuovo testo giusta il n. II della mod. del 30 lug. 2010, in vigore dal 14 nov. 2010 (RU 2014 2045).
-[^5]: RS 0.120
-[^6]: I Paesi che figurano nella Categoria 2 sono Paesi membri in via di sviluppo ai fini della presente Conv.
+[^1]: RU 1989 640
+[^2]: Nuovo testo giusta il n. I della mod. del 30 lug. 2010, in vigore dal 14 nov. 2010 (RU 2014 2045).
+[^3]: Nuovo testo giusta il n. II della mod. del 30 lug. 2010, in vigore dal 14 nov. 2010 (RU 2014 2045).
+[^4]: RS 0.120
+[^5]: I Paesi che figurano nella Categoria 2 sono Paesi membri in via di sviluppo ai fini della presente Conv.
