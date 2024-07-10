@@ -4,8 +4,8 @@ sr: "0.975.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/641_641_641"
 title: "Übereinkommen vom 11. Oktober 1985 zur Schaffung der Multilateralen Investitionsgarantieagentur (mit Beilagen und Anhängen)"
 lang: "de"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20160303/de/xml/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20160303-de-xml-2.xml"
+version: "2024-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/641_641_641/20240711/de/xml/fedlex-data-admin-ch-eli-cc-1989-641_641_641-20240711-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS **1989** 641; BBl **1987** I 146
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen <br>zur Schaffung der Multilateralen Investitionsgarantieagentur
 
 Abgeschlossen in Seoul am 11. Oktober 1985
 
-Von der Bundesversammlung genehmigt am 9. Oktober 1987[^2]
+Von der Bundesversammlung genehmigt am 9. Oktober 1987[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 8. Februar 1988
 
 In Kraft getreten für die Schweiz am 12. April 1988
 
-(Stand am 3. März 2016)
+(Stand am 11. Juli 2024)
 
 *Präambel*
 
@@ -134,7 +134,7 @@ c) Die aufgrund dieses Artikels einem Mitglied zurückerstatteten Beträge werde
 
 # Kapitel III Geschäftstätigkeit
 
-###### Art. 11[^3] Risikodeckung
+###### Art. 11[^2] Risikodeckung
 
 a) Unter Vorbehalt der Absätze (b) und (c) dieses Artikels kann die Agentur versicherbare Investitionen gegen eines oder mehrere der folgenden Risiken versichern:
 
@@ -154,7 +154,7 @@ c) Nicht gedeckt werden Verluste, die zurückzuführen sind auf:
 - i) eine Massnahme oder Unterlassung der Regierung eines Empfängerlandes, mit welcher der Investor einverstanden oder für die er verantwortlich war; und
 - ii) eine Massnahme oder Unterlassung der Regierung eines Empfängerlandes oder auf ein anderes Ereignis, die vor Abschluss des Garantievertrags erfolgten.
 
-###### Art. 12[^4] Versicherbare Investitionen
+###### Art. 12[^3] Versicherbare Investitionen
 
 a) Als versicherbare Investitionen gelten Beteiligungen, einschliesslich von den Kapitalinhabern des betreffenden Unternehmens gewährte oder garantierte mittel- und langfristige Darlehen, sowie die vom Exekutivrat als versicherbar bezeichneten Formen von Direktinvestitionen.
 
@@ -545,7 +545,7 @@ Ratifikations‑, Annahme‑ oder Genehmigungsurkunden zu diesem Übereinkommen 
 
 ###### Art. 64 Registrierung
 
-Der Depositar hat dieses Übereinkommen gemäss Artikel 102 der Charta der Vereinten Nationen[^5] und den entsprechenden Vorschriften der Generalversammlung auf dem Sekretariat der Vereinten Nationen registrieren zu lassen.
+Der Depositar hat dieses Übereinkommen gemäss Artikel 102 der Charta der Vereinten Nationen[^4] und den entsprechenden Vorschriften der Generalversammlung auf dem Sekretariat der Vereinten Nationen registrieren zu lassen.
 
 ###### Art. 65 Notifikation
 
@@ -611,7 +611,7 @@ Die in diesem Übereinkommen enthaltenen Bestimmungen über die Bewertung von W�
 
 ###### Art. 5 Rückversicherung
 
-a) Die Agentur kann ein Mitglied, die Organisation eines Mitglieds, eine regionale Organisation gemäss Artikel 20 Absatz a) dieses Übereinkommens oder einen privaten Versicherer in einem Mitgliedstaat zu den in Artikel 1 dieser Beilage enthaltenen Bedingungen rückversichern. Die Bestimmungen dieser Beilage über Garantien und die Bestimmungen der Artikel 20 und 21 dieses Übereinkommens gelten *mut**a**tis mutandis* für die aufgrund dieses Absatzes gewährten Rückversicherungen.
+a) Die Agentur kann ein Mitglied, die Organisation eines Mitglieds, eine regionale Organisation gemäss Artikel 20 Absatz a) dieses Übereinkommens oder einen privaten Versicherer in einem Mitgliedstaat zu den in Artikel 1 dieser Beilage enthaltenen Bedingungen rückversichern. Die Bestimmungen dieser Beilage über Garantien und die Bestimmungen der Artikel 20 und 21 dieses Übereinkommens gelten *mutatis mutandis* für die aufgrund dieses Absatzes gewährten Rückversicherungen.
 
 b) Die Agentur kann die von ihr im Rahmen dieser Beilage garantierten Investitionen rückversichern lassen. Die Kosten für solche Rückversicherungen deckt sie aus dem Treuhandfonds. Der Exekutivrat kann entscheiden, ob und in welchem Mass die in Artikel 1 Absatz b) dieses Anhangs vorgesehene gemeinsame Haftung für Verluste der am Fonds beteiligten Mitgliedstaaten aufgrund einer Rückversicherungsdeckung herabgesetzt werden kann.
 
@@ -717,7 +717,7 @@ Anhang A
 | Vereinigte Staaten | 20 519 | 205,19 |
 |  | 59 473 | 594,73 |
 
-## Kategorie II<sup>[^6]</sup>
+## Kategorie II<sup>[^5]</sup>
 
 | Staaten | Anzahl Anteile | Zeichnung (Mio. SZR) |
 |---|---|---|
@@ -878,7 +878,7 @@ Anhang B
 
 11. Sind nach dem zweiten Wahlgang noch nicht alle Direktoren gewählt, so werden so viele Wahlgänge nach demselben Verfahren durchgeführt, wie zur Wahl aller Direktoren erforderlich sind. Bleibt nur noch ein einziger Direktor zu wählen, so kann dieser mit der Mehrheit der restlichen Stimmen gewählt werden und gilt dann als einstimmig gewählt.
 
-Geltungsbereich am 3. März 2016
+Geltungsbereich am 11. Juli 2024
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -924,6 +924,7 @@ Geltungsbereich am 3. März 2016
 | El Salvador | 17. Juni | 1991 | 20. Dezember | 1991 |
 | Eritrea | 11. Oktober | 1995 | 10. September | 1996 |
 | Estland | 24. September | 1992 | 24. September | 1992 |
+| Eswatini | 3. April | 1990 | 18. April | 1990 |
 | Fidschi | 24. Mai | 1990 | 24. September | 1990 |
 | Finnland | 28. Dezember | 1988 | 28. Dezember | 1988 |
 | Frankreich | 28. Dezember | 1989 | 28. Dezember | 1989 |
@@ -960,7 +961,7 @@ Geltungsbereich am 3. März 2016
 | Kenia | 28. November | 1988 | 28. November | 1988 |
 | Kirgisistan | 28. September | 1992 | 21. September | 1993 |
 | Kolumbien | 8. September | 1995 | 30. November | 1995 |
-| Komoren | 25. Februar | 2013 B | 25. Februar | 2013 |
+| Komoren | 25. Februar | 2013 | 25. Februar | 2013 |
 | Kongo (Brazzaville) | 5. Juli | 1990 | 16. Oktober | 1991 |
 | Kongo (Kinshasa) | 7. Februar | 1989 | 7. Februar | 1989 |
 | Korea (Süd-) | 24. November | 1987 | 12. April | 1988 |
@@ -984,7 +985,6 @@ Geltungsbereich am 3. März 2016
 | Marokko | 16. September | 1992 | 17. September | 1992 |
 | Mauretanien | 8. Oktober | 1991 | 8. September | 1992 |
 | Mauritius | 19. Oktober | 1990 | 28. Dezember | 1990 |
-| Mazedonien | 6. September | 1991 | 19. März | 1993 |
 | Mexiko | 1. Juli | 2009 | 1. Juli | 2009 |
 | Mikronesien | 11. August | 1993 | 11. August | 1993 |
 | Moldau | 22. September | 1992 | 9. Juni | 1993 |
@@ -1003,6 +1003,7 @@ Geltungsbereich am 3. März 2016
 | Sint Maarten | 9. Oktober | 1987 | 12. April | 1988 |
 | Niger | 10. Mai | 2012 | 10. Mai | 2012 |
 | Nigeria | 8. März | 1988 | 12. April | 1988 |
+| Nordmazedonien | 6. September | 1991 | 19. März | 1993 |
 | Norwegen | 3. Juli | 1989 | 9. August | 1989 |
 | Oman | 24. Januar | 1989 | 24. Januar | 1989 |
 | Österreich | 17. September | 1997 | 16. Dezember | 1997 |
@@ -1021,7 +1022,7 @@ Geltungsbereich am 3. März 2016
 | Salomoninseln | 27. Oktober | 2005 | 27. Oktober | 2005 |
 | Sambia | 6. Juni | 1988 | 6. Juni | 1988 |
 | Samoa | 17. März | 1987 | 12. April | 1988 |
-| São Tomé und Príncipe | 20. Dezember | 2012 B | 20. Dezember | 2012 |
+| São Tomé und Príncipe | 20. Dezember | 2012 | 20. Dezember | 2012 |
 | Saudi-Arabien | 6. August | 1986 | 12. April | 1988 |
 | Schweden | 31. Dezember | 1987 | 12. April | 1988 |
 | Schweiz | 8. Februar | 1988 | 12. April | 1988 |
@@ -1033,6 +1034,7 @@ Geltungsbereich am 3. März 2016
 | Singapur | 20. Juni | 1997 | 24. Februar | 1998 |
 | Slowakei | 20. September | 1990 | 1. Januar | 1993 |
 | Slowenien | 6. September | 1991 | 19. März | 1993 |
+| Somalia | 24. März | 2020 | 24. März | 2020 |
 | Spanien | 29. April | 1988 | 29. April | 1988 |
 | Sri Lanka | 27. Mai | 1988 | 27. Mai | 1988 |
 | St. Kitts und Nevis | 16. September | 1999 | 21. September | 1999 |
@@ -1040,9 +1042,8 @@ Geltungsbereich am 3. März 2016
 | St. Vincent und die Grenadinen | 8. Juni | 1990 | 10. September | 1990 |
 | Südafrika | 2. März | 1994 | 10. März | 1994 |
 | Sudan | 21. August | 1991 | 7. November | 1991 |
-| Südsudan | 18. April | 2012 B | 18. April | 2012 |
+| Südsudan | 18. April | 2012 | 18. April | 2012 |
 | Suriname | 2. Juli | 2003 | 2. Juli | 2003 |
-| Swasiland | 3. April | 1990 | 18. April | 1990 |
 | Syrien | 14. Mai | 2002 | 14. Mai | 2002 |
 | Tadschikistan | 26. Juli | 1993 | 9. Dezember | 2002 |
 | Tansania | 24. Januar | 1991 | 19. Juni | 1992 |
@@ -1069,9 +1070,8 @@ Geltungsbereich am 3. März 2016
 | Zentralafrikanische Republik | 8. September | 2000 | 8. September | 2000 |
 | Zypern | 11. März | 1987 | 12. April | 1988 |
 
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: AS 1989 640
-[^3]: Fassung gemäss Ziff. I der Änd. vom 30. Juli 2010, in Kraft seit 14. Nov. 2010 (AS 2014 2045).
-[^4]: Fassung gemäss Ziff. II der Änd. vom 30. Juli 2010, in Kraft seit 14. Nov. 2010 (AS 2014 2045).
-[^5]: SR 0.120
-[^6]: Die in Kategorie II aufgeführten Staaten werden für die Zwecke dieses Übereink. als Entwicklungsländer betrachtet.
+[^1]: AS 1989 640
+[^2]: Fassung gemäss Ziff. I der Änd. vom 30. Juli 2010, in Kraft seit 14. Nov. 2010 (AS 2014 2045).
+[^3]: Fassung gemäss Ziff. II der Änd. vom 30. Juli 2010, in Kraft seit 14. Nov. 2010 (AS 2014 2045).
+[^4]: SR 0.120
+[^5]: Die in Kategorie II aufgeführten Staaten werden für die Zwecke dieses Übereink. als Entwicklungsländer betrachtet.
