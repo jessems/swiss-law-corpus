@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2023-02-03"
-source: "https://www.lexfind.ch/tolv/226430/de"
+version: "2024-07-12"
+source: "https://www.lexfind.ch/tolv/253328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -43,14 +43,13 @@ Stadtlandschaft
 Zwischenlandschaft
 
 Massstab 1:150'000
+Regionales Zentrum
+Zentrum in Stadtlandschaft
 
 Teilkarte S 7.3: Archäologische Fundstätten
 
 NEAT
 Hirzeltunnel
-
-Regionales Zentrum
-Zentrum in Stadtlandschaft
 
 Massstab 1:150'000
 
@@ -69,24 +68,29 @@ Gewässerraum einzelfallweise festgesetzt
 
 Wildtierkorridor
 
+Teilkarte M 4.2: Langfristiges Kantonsstrassennetz
+
 Massstab 1:150'000
-
-Teilkarte V 3.8: Langfristiges Kantonsstrassennetz
-
-Einzugsgebiet Zugersee
-Wasserbezogene Schutzgebiete
 
 Massstab 1:150'000
 
 Kantonsstrasse (offene Strecke / Tunnel)
+Naherholungsgebiet
 Nationalstrasse (Informationsinhalt)
+
+Einzugsgebiet Zugersee
+Wasserbezogene Schutzgebiete
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 26. Januar 2023
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 27. Januar 2022
+Kantonsratsbeschlüsse bis: 4. Juli 2024
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 4. Juli 2024*
 
 C
+
+* ausgenommen Kapitel S. 2.1, Siedlungsbegrenzungslinie Unterägeri
+
+Linienführung NEAT
 
 D
 D
@@ -129,9 +133,9 @@ Cham
 
 19
 
-20
+Teilkarte M 4.4: Linienführung NEAT
 
-Teilkarte V 4.5: Linienführung NEAT
+20
 
 Baar
 
@@ -160,13 +164,21 @@ E
 
 1 230 000
 
+G
+
 Kanton Zug
+
+22
+
+21
 
 23
 
 2 695 000
 
 24
+
+Ausgangslage
 
 25
 
@@ -260,6 +272,10 @@ L8
 
 Renaturierung Gewässer
 
+L8
+
+Zirkulationsunterstützung
+
 L 10
 
 Zentrale Bootsstationierung
@@ -276,7 +292,7 @@ L 11
 
 Lorzenebene
 
-V2
+M 4.2
 
 Nationalstrassenanschluss/ -halbanschluss
 
@@ -288,10 +304,10 @@ J
 
 K
 
+Amt für Raum und Verkehr
+
 K
 
-1 225 000
-
 L
 
 L
@@ -303,41 +319,109 @@ M
 N
 
 N
-
-L
-
-1 225 000
-
-V 2 - V 3 National-/Kantonsstrasse (offene Strecke / Tunnel)
-V 4 - V 5 Bahnverkehr/Grob- und Mittelverteiler (offene Strecke / Tunnel)
 
 O
 
-V5
+O
 
-Bahnhof/Station / Abstellanlage
+L
 
-V6
+1 225 000
+
+1 225 000
+
+Siedlung
+
+G
+
+S
+
+F
+
+Landschaft
+
+F
+
+M 4.2/3 National-/Kantonsstrasse (offene Strecke / Tunnel)
+M 4.4/5 Bahnverkehr/Grob- und Mittelverteiler (offene Strecke / Tunnel)
+
+Mobilität
+
+1 230 000
+
+M 4.4/5 Bahnhof/Station / Abstellanlage
+
+P
 
 Busverkehr/Feinverteiler, u.a. auf Eigentrassee
 
-V6
+M 4.6
 
 Hauptstützpunkt Feinverteiler
 
-V7
+M 4.7
 
-Güterumladestation
+Freiverlad
 
-V9
+M
 
-Radstrecke
+P
 
-V 10
+M 4.6
 
-Wanderweg
+M 4.9/10 Velostrecke / Wanderweg
 
-E2
+Q
+
+R
+
+R
+
+1
+
+2
+
+3
+
+Teilkarte M 4.6: Hauptnetz des öffentlichen Feinverteilers
+Hauptnetz
+
+2 675 000
+
+4
+
+Massstab 1:150'000
+
+5
+
+6
+
+Teilkarte M 4.9: Velostreckennetz
+
+7
+
+8
+Massstab 1:150'000
+
+21
+S
+
+S
+
+Velostreckennetz
+
+22
+
+23
+
+2 695 000
+
+Teilkarte M 4.10: Wanderwegnetz
+Wanderwegnetz
+
+24
+
+25
 
 Kompostier- oder Vergäranlage
 
@@ -347,7 +431,7 @@ Reaktor- und Reststoffdeponie
 
 E3
 
-Inertstoffdeponie (Aushubmaterial/Inertstoffe)
+Inertstoffdeponie (Zwischenergebnis / Festsetzung)
 
 E4
 
@@ -363,7 +447,7 @@ Grundwasserschutzzone
 
 E 11
 
-Abbau- und Rekultivierungsgebiet
+Abbau- und Rekultivierungsgebiet (Zwischenergebnis / Festsetzung)
 
 E 13
 
@@ -377,7 +461,7 @@ E 15
 
 Raumfreihaltung Stollenportal/Muffenschacht
 
-E 13
+E 15
 
 Raumfreihaltung Erdverlegung Hochspannungsleitung (Graben)
 
@@ -385,82 +469,19 @@ E 15
 
 Raumfreihaltung Erdverlegung Hochspannungsleitung (Stollen)
 
-P
-
-P
-
-V
-
-O
-
-1 220 000
-
-1 220 000
-
-Q
-
-Q
-
-R
-
-R
-
-1
-
-2
-
-3
-
-2 675 000
-
-4
-
-Teilkarte V 6.3: Hauptnetz des leistungsfähigen öffentlichen Feinverteilers
-Hauptnetz
-
 Massstab 1:150'000
 
-5
-
-Teilkarte V 9: Radstreckennetz
-
-6
-
-7
-
-8
-Massstab 1:150'000
-
-21
-S
-
-S
-
-22
-
-Teilkarte V 10: Wanderwegnetz
-
-23
-
-2 695 000
-
-24
-
-25
-Massstab 1:150'000
-
-Wanderwegnetz
-
-Radstreckennetz
+Wanderweg geplant
 
 T
 
 T
+
 Daten der Nachbarkantone (Stand 2013): © Kantone Aargau, Luzern, Schwyz, Zürich
 Die dargestellten Inhalte der Nachbarkantone dienen zur Information und entsprechen sinngemäss etwa den Bezeichnungen
 in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen und regionalen Richtplänen der Nachbarkantone zu entnehmen. Die Richtplaninhalte der Nachbarkantone sind nicht vollständig dargestellt.
 Alle Angaben ohne Gewähr.
-Kartendaten: swisstopo; SMR25, SMR100
+Kartendaten: SMR25, SMR100; reproduziert mit Bewilligung von swisstopo (BA100134).
 Nachführungsstand der Landeskarte 1:25'000:
 
 U
@@ -499,13 +520,14 @@ Massstab 1:25'000
 V
 
 V
+
 0
 
 500
 
 1000
 
-© Amt für Raum und Verkehr | Druckdatum 17.02.2023| wa
+© Amt für Raum und Verkehr | Druckdatum 20.05.2025| wa
 
 680000
 
@@ -537,36 +559,18 @@ V
 
 20
 
-Siedlung
-
-22
-
-21
-
-Ausgangslage
-
-Amt für Raum und Verkehr
-
-S
-
-G
-
-Landschaft
-
-G
-
-Verkehr
-
-F
-
 2000
 
 3000m
 
-Ver- und Entsorgung
-
-F
-
 E
 
-1 230 000
+Q
+
+E2
+
+Ver- und Entsorgung
+
+1 220 000
+
+1 220 000
