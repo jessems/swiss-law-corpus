@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2023-07-07"
-source: "https://www.lexfind.ch/tolv/247557/de"
+version: "2024-07-12"
+source: "https://www.lexfind.ch/tolv/253327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ BGS 711.31
 Kantonaler Richtplan
 Richtplantext
 Kantonsratsbeschlüsse bis: 4. Juli 2024
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 29. Juni 2023
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 4. Juli 2024*
+* ausgenommen Kapitel S 2.1 Siedlungsbegrenzungslinie Unterägeri
 
 Amt für Raum und Verkehr
 
@@ -29,9 +30,9 @@ info.arv@zg.ch
 
 Stand der Nachführung:
 Kantonsratsbeschlüsse bis: 4. Juli 2024
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 29. Juni 2023
-
-Erstellt am 21. Oktober 2024
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 4. Juli 2024 (ausgenommen ist das
+Kapitel S 2.1 Siedlungsbegrenzungslinie Unterägeri)
+Erstellt am 20. Mai 2025
 
 Vorwort
 Im Januar 2004 beschloss der Zuger Kantonsrat den kantonalen Richtplan (Kantonsratsbeschluss
@@ -1118,88 +1119,47 @@ Die Gemeinden berücksichtigen in ihren Nutzungsplänen die Bedürfnisse der öf
 von Bund, Kanton und Gemeinden sowie raumwirksamer und im öffentlichen Interesse stehender
 Vorhaben. Folgende Vorhaben mit überkommunaler Bedeutung werden in den Richtplan aufgenommen:
 Nr.
-
-Gemeinde
-
-1
-6
 7
-
-Zug
-Zug
-Risch
-
 8
 9
-10
 12
-13
 14
 
-Vorhaben
+Gemeinde
+Risch
 
-Umnutzung altes Kantonsspital
-Erweiterung kantonale Verwaltung an der Aa
+Vorhaben
 Aufhebung Tanklager (Antrag Kanton an den
 Bund)
 Zug
 Hofstrasse, Standort Mittelschule
 Menzingen Institut Bernarda, Standort Mittelschule
 Zug
-Neubau Kunsthaus, Areal des alten Kantonsspitals
-Zug
 Lüssiweg, Standort Mittelschule
-Risch
-Suurstoffi, Standort Fachhochschule Zentralschweiz
 Risch
 Rotkreuz Bahnhof, Standort Mittelschule
 
 Stand
-
-Planquadrat
-
-Festsetzung
-Festsetzung
 Vororientierung
 
-M 10
-K 10
+Planquadrat
 O4
 
+Festsetzung
 Festsetzung
 Festsetzung
 Festsetzung
 
 M 10
 J 15
-M 10
-
-Festsetzung
-Festsetzung
-
 K 11
-O4
-
-Festsetzung
-
 O4
 
 Richtplankarte S 9
 
-19
-
-Nr.
-
-Gemeinde
-
-Vorhaben
-
-Stand
-
-Planquadrat
-
 Bei den nachfolgenden Planungen sind folgende Punkte zu vertiefen:
-a. Gemeinsame Nutzungen: Erarbeiten eines Betriebskonzepts für die Nutzung der kantonalen Mittelschule
+a. G
+ emeinsame Nutzungen: Erarbeiten eines Betriebskonzepts für die Nutzung der kantonalen Mittelschule
 und der gemeindlichen Sportanlagen;
 b. Velo: Stärken der Veloinfrastruktur im Ennetsee;
 c. Störfall: Der Kanton stellt den Einbezug der zuständigen Bundesbehörden und der SBB sicher. Sie erarbeiten gemeinsam die notwendigen, vorsorglichen Massnahmen. Kanton und Gemeinde legen in einem
@@ -1208,6 +1168,9 @@ Bebauungsplan bzw. im Rahmen der Baubewilligung diese Massnahmen grundeigentüme
 S 9.2.2
 Der Kanton optimiert in Zusammenarbeit mit den Betreibern des öffentlichen Verkehrs und den
 Schulleitungen die Erschliessung der Standorte der Mittel- und Fachhochschulen.
+
+19
+
 S 10
 
 Preisgünstiger Wohnraum
