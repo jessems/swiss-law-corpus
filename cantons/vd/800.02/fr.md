@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.02"
 title: "LOI sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2009-09-15"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fb0e6ad7-9576-4cee-a499-57786d5cc3fe/html"
+version: "2024-07-15"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/800.02?id=ac541eb6-42ea-4e7a-b72f-ee8c05661e4d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24219"
 format: "portal-html"
 ---
@@ -31,13 +31,13 @@ décrète
 
 ###### Art. 1 But[^3]
 
-<sup>1</sup> La présente loi a pour but de protéger la population contre la fumée passive et de mettre en œuvre l'interdiction de fumer dans les lieux publics.
+<sup>1</sup> La présente loi a pour but de protéger la population contre la fumée et les autres émanations liées à la consommation de produits du tabac selon l'article 66b, alinéa 1bis, de la loi sur l'exercice des activités économiques[^4] (LEAE), de cigarettes électroniques et d'autres produits assimilables selon l'article 66b, alinéa 1ter, de la LEAE, et de mettre en œuvre l'interdiction de consommer ces produits dans les lieux publics.
 
-###### Art. 2 Principe et définitions[^4]
+###### Art. 2 Principe et définitions[^5]
 
-<sup>1</sup> Il est interdit de fumer dans les lieux publics intérieurs ou fermés (ci-après : lieux publics).
+<sup>1</sup> Il est interdit de fumer des produits du tabac, d'autres produits à base de plantes, des cigarettes électroniques (avec ou sans nicotine) et des produits assimilables dans les lieux publics intérieurs ou fermés (ci-après : lieux publics).
 
-<sup>2</sup> On entend par fumer le fait de brûler tout produit dont on inhale la fumée.
+<sup>2</sup> On entend par fumer le fait de consommer les produits mentionnés à l'alinéa 1 dont on aspire la fumée ou les émanations.
 
 <sup>3</sup> Un lieu est public dès qu'il est affecté à l'accomplissement d'une tâche publique ou qu'il est accessible à tout un chacun, y compris lorsqu'il est utilisé dans un cadre privé.
 
@@ -57,7 +57,7 @@ décrète
 - f. les commerces, les centres commerciaux et les galeries marchandes ;
 - g. les établissements d'exécution des peines et des mesures ;
 - h. les bâtiments et les véhicules des transports publics et les autres transports professionnels de personnes ;
-- i. les établissements d'hôtellerie et de restauration, y compris ceux qui sont exploités au titre d'une activité accessoire non agricole au sens de la loi fédérale sur l'aménagement du territoire[^5] .
+- i. les établissements d'hôtellerie et de restauration, y compris ceux qui sont exploités au titre d'une activité accessoire non agricole au sens de la loi fédérale sur l'aménagement du territoire[^6] .
 
 # Chapitre II Exceptions
 
@@ -69,27 +69,27 @@ décrète
 - b. les chambres d'hôtels et d'autres lieux d'hébergement ;
 - c. les chambres de lieux de soins ou d'hébergement dans lesquels les patients séjournent de manière prolongée et dont ils ne peuvent aisément sortir compte tenu de leur état de santé.
 
-<sup>2</sup> L'exploitant ou le responsable fixe les modalités d'application de ces exceptions dans un règlement interne qu'il tient à disposition du public et des autorités concernées. Pour les lieux mentionnés à l'alinéa 1, lettres a) et c), ce règlement doit être conforme aux directives édictées par le département en charge de la santé (ci-après : le département)[^6] .
+<sup>2</sup> L'exploitant ou le responsable fixe les modalités d'application de ces exceptions dans un règlement interne qu'il tient à disposition du public et des autorités concernées. Pour les lieux mentionnés à l'alinéa 1, lettres a) et c), ce règlement doit être conforme aux directives édictées par le département en charge de la santé (ci-après : le département)[^7] .
 
-###### Art. 5 Fumoirs[^7]
+###### Art. 5 Fumoirs[^8]
 
-<sup>1</sup> Les établissements soumis à la loi sur les auberges et les débits de boissons (LADB)[^8] peuvent prévoir un local pour fumer (ci-après : fumoir) à condition qu'il soit fermé, sans service, désigné comme tel et conforme à la présente loi et ses dispositions d'application.
+<sup>1</sup> Les établissements soumis à la loi sur les auberges et les débits de boissons (LADB)[^9] peuvent prévoir un local pour fumer (ci-après : fumoir) à condition qu'il soit fermé, sans service, désigné comme tel et conforme à la présente loi et ses dispositions d'application.
 
-<sup>2</sup> Les fumoirs sont des locaux affectés principalement à la consommation de tabac. En particulier, la distribution automatique de produits ou prestations y est proscrite, hormis celle de cigarettes.
+<sup>2</sup> Les fumoirs sont des locaux affectés principalement à la consommation de produits du tabac, de cigarettes électroniques et d'autres produits assimilables. En particulier, la distribution automatique de produits ou prestations y est proscrite, hormis celles des cigarettes.
 
 <sup>3</sup> L'accès aux fumoirs est interdit aux mineurs et doit être signalé à l'entrée des locaux concernés.
 
-<sup>4</sup> La superficie totale du fumoir ne peut dépasser un tiers de la surface intérieure dédiée au service de l'établissement au sein duquel il est aménagé. Le règlement[^9] peut prévoir des exceptions pour les petits établissements.
+<sup>4</sup> La superficie totale du fumoir ne peut dépasser un tiers de la surface intérieure dédiée au service de l'établissement au sein duquel il est aménagé. Le règlement[^10] peut prévoir des exceptions pour les petits établissements.
 
 <sup>5</sup> Les fumoirs doivent être dotés d'un dispositif de fermeture automatique, sans possibilité d'ouverture non intentionnelle, et ne doivent pas constituer un lieu de passage.
 
-<sup>6</sup> Les fumoirs doivent disposer d'un système de ventilation conforme aux normes définies dans le règlement d'application[^9] de la présente loi.
+<sup>6</sup> Les fumoirs doivent disposer d'un système de ventilation conforme aux normes définies dans le règlement d'application[^10] de la présente loi.
 
 <sup>7</sup> Aucune tâche de nettoyage, d'entretien et de maintenance ne peut être exécutée dans un fumoir sans que l'air ait été renouvelé pendant au moins une heure après sa fermeture au public. Le règlement peut prévoir des exceptions pour de légères et rapides interventions.
 
 <sup>8</sup> L'installation d'un fumoir est soumise à l'autorisation de l'autorité compétente pour délivrer la licence conformément à la LADB.
 
-<sup>9</sup> Demeurent réservées les dispositions de la loi sur l'aménagement du territoire et les constructions[^10] ainsi que de la loi sur l'énergie[^11] .
+<sup>9</sup> Demeurent réservées les dispositions de la loi sur l'aménagement du territoire et les constructions[^11] ainsi que de la loi sur l'énergie[^12] .
 
 # Chapitre III Mise en oeuvre
 
@@ -102,7 +102,7 @@ décrète
 - c. en enjoignant aux usagers de ne pas fumer ;
 - d. en excluant, le cas échéant et sous réserve des dispositions applicables en matière scolaire et d'exécution des peines, les personnes qui ne respectent pas l'interdiction.
 
-<sup>2</sup> La protection des travailleurs et des travailleuses prévue par la législation fédérale sur le travail[^12] est réservée.
+<sup>2</sup> La protection des travailleurs et des travailleuses prévue par la législation fédérale sur le travail[^13] est réservée.
 
 # Chapitre IV Autorités compétentes et sanctions
 
@@ -112,9 +112,9 @@ décrète
 
 <sup>2</sup> La police a, en tout temps, le droit d'inspecter les lieux publics, les fumoirs et les locaux attenants.
 
-<sup>3</sup> Toute intervention de police, faisant l'objet d'un rapport, doit être signalée dans les meilleurs délais au département par l'envoi d'une copie dudit rapport. Les rapports sont en outre communiqués au département en charge[^6] de l'application de la LADB[^8] s'ils touchent aux établissements LADB.
+<sup>3</sup> Toute intervention de police, faisant l'objet d'un rapport, doit être signalée dans les meilleurs délais au département par l'envoi d'une copie dudit rapport. Les rapports sont en outre communiqués au département en charge[^7] de l'application de la LADB[^9] s'ils touchent aux établissements LADB.
 
-<sup>4</sup> Les mesures propres à assurer l'ordre, la salubrité et la tranquillité publics prises par les autorités communales en application de la loi sur les communes[^13] et des règlements communaux de police sont réservées.
+<sup>4</sup> Les mesures propres à assurer l'ordre, la salubrité et la tranquillité publics prises par les autorités communales en application de la loi sur les communes[^14] et des règlements communaux de police sont réservées.
 
 ###### Art. 8 Sanctions pénales
 
@@ -124,13 +124,13 @@ décrète
 - b. l'exploitant ou le responsable des lieux publics qui aménage des locaux fumeurs qui ne remplissent pas les conditions fixées aux articles 4 et 5 de la présente loi ;
 - c. l'exploitant ou le responsable des lieux publics qui viole ses obligations telles que définies à l'article 6 de la présente loi.
 
-<sup>2</sup> L'exploitant ou le responsable des lieux publics qui aménage des locaux fumeurs qui ne remplissent pas les conditions fixées aux articles 4 et 5 ou qui viole ses obligations telles que définies à l'article 6 de la présente loi s'expose en outre aux sanctions prévues par la LADB[^8] .
+<sup>2</sup> L'exploitant ou le responsable des lieux publics qui aménage des locaux fumeurs qui ne remplissent pas les conditions fixées aux articles 4 et 5 ou qui viole ses obligations telles que définies à l'article 6 de la présente loi s'expose en outre aux sanctions prévues par la LADB[^9] .
 
-<sup>3</sup> La poursuite et la répression ont lieu conformément à la loi sur les contraventions[^14] .
+<sup>3</sup> La poursuite et la répression ont lieu conformément à la loi sur les contraventions[^15] .
 
-<sup>4</sup> L'autorité de répression communique au département les sanctions prononcées en application de la présente loi. Cette communication s'adresse en outre au département en charge de l'application de la LADB[^6] si les sanctions visent des établissements LADB.
+<sup>4</sup> L'autorité de répression communique au département les sanctions prononcées en application de la présente loi. Cette communication s'adresse en outre au département en charge de l'application de la LADB[^7] si les sanctions visent des établissements LADB.
 
-<sup>5</sup> Les sanctions pénales prévues par la loi fédérale sur le travail[^12] sont réservées.
+<sup>5</sup> Les sanctions pénales prévues par la loi fédérale sur le travail[^13] sont réservées.
 
 ###### Art. 9 Sanction administrative
 
@@ -140,9 +140,9 @@ décrète
 
 ###### Art. 10 Disposition transitoire
 
-<sup>1</sup> Les exploitants des établissements soumis à la LADB[^8] qui ont déposé à l'autorité compétente pour délivrer la licence conformément à la LADB, dans les 4 mois à dater de l'entrée en vigueur de la présente loi, une demande d'autorisation de créer un fumoir, disposent d'un délai de 15 mois dès cette entrée en vigueur pour rendre le fumoir conforme au règlement d'application[^9] de la présente loi.
+<sup>1</sup> Les exploitants des établissements soumis à la LADB[^9] qui ont déposé à l'autorité compétente pour délivrer la licence conformément à la LADB, dans les 4 mois à dater de l'entrée en vigueur de la présente loi, une demande d'autorisation de créer un fumoir, disposent d'un délai de 15 mois dès cette entrée en vigueur pour rendre le fumoir conforme au règlement d'application[^10] de la présente loi.
 
-<sup>2</sup> En cas d'absence de responsabilité de l'exploitant pour le respect de ce délai, une prolongation peut être octroyée par l'autorité compétente. Le règlement d'application[^9] en fixe les modalités.
+<sup>2</sup> En cas d'absence de responsabilité de l'exploitant pour le respect de ce délai, une prolongation peut être octroyée par l'autorité compétente. Le règlement d'application[^10] en fixe les modalités.
 
 ###### Art. 11 Entrée en vigueur
 
@@ -151,15 +151,15 @@ décrète
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^2]: Loi fédérale du 03.10.2008 sur la protection contre le tabagisme passif (RS 818.31)
 [^3]: Historique: Modif. 1 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^4]: Historique: Modif. 1 du 21.11.2023 (Modification Al. 1-2; entrée en vigueur au 15.07.2024)
-[^5]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
-[^6]: Voir l'organigramme de l'Etat de Vaud
-[^7]: Historique: Modif. 1 du 21.11.2023 (Modification Al. 2; entrée en vigueur au 15.07.2024)
-[^8]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
-[^9]: Règlement du 01.07.2009 d'application de la loi du 23.06.2009 sur l'interdiction de fumer dans les lieux publics (BLV 800.02.1)
-[^10]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^11]: Loi du 16.05.2006 sur l'énergie (BLV 730.01)
-[^12]: Voir l'ensemble de la section RS 82
-[^13]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^14]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^15]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+[^4]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+[^5]: Historique: Modif. 1 du 21.11.2023 (Modification Al. 1-2; entrée en vigueur au 15.07.2024)
+[^6]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Historique: Modif. 1 du 21.11.2023 (Modification Al. 2; entrée en vigueur au 15.07.2024)
+[^9]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[^10]: Règlement du 01.07.2009 d'application de la loi du 23.06.2009 sur l'interdiction de fumer dans les lieux publics (BLV 800.02.1)
+[^11]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^12]: Loi du 16.05.2006 sur l'énergie (BLV 730.01)
+[^13]: Voir l'ensemble de la section RS 82
+[^14]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^15]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
