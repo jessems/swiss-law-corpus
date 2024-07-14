@@ -4,8 +4,8 @@ sr: "0.979.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680"
 title: "Abkommen vom 26. Januar 1960 über die Internationale Entwicklungsorganisation (mit Verzeichnis)"
 lang: "de"
-version: "2018-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20180712/de/xml/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20180712-de-xml-2.xml"
+version: "2024-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20240715/de/xml/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20240715-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 12. Juli 2018)
+(Stand am 15. Juli 2024)
 
 Die Regierungen, in deren Namen dieses Abkommen unterzeichnet ist,
 
@@ -456,9 +456,9 @@ Verzeichnis A
 |  | 236,93 |
 | Gesamtsumme | 1000,00 |
 
-Geltungsbereich am 12. Juli 2018
+### Geltungsbereich am 15. Juli 2024[^3]
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 2. Februar | 1961 | 2. Februar | 1961 |
 | Ägypten | 26. Oktober | 1960 | 26. Oktober | 1960 |
@@ -482,6 +482,7 @@ Geltungsbereich am 12. Juli 2018
 | Bosnien und Herzegowina | 25. Februar | 1993 N | 25. Februar | 1993 |
 | Botsuana | 24. Juli | 1968 | 24. Juli | 1968 |
 | Brasilien | 15. März | 1963 | 15. März | 1963 |
+| Bulgarien | 3. November | 2021 | 3. November | 2021 |
 | Burkina Faso | 13. Mai | 1963 | 13. Mai | 1963 |
 | Burundi | 28. September | 1963 | 28. September | 1963 |
 | Chile | 30. Dezember | 1960 | 30. Dezember | 1960 |
@@ -498,6 +499,7 @@ Geltungsbereich am 12. Juli 2018
 | El Salvador | 23. April | 1962 | 23. April | 1962 |
 | Eritrea | 6. Juli | 1994 | 6. Juli | 1994 |
 | Estland | 11. Oktober | 2008 | 11. Oktober | 2008 |
+| Eswatini | 22. September | 1969 | 22. September | 1969 |
 | Fidschi | 29. September | 1972 | 29. September | 1972 |
 | Finnland | 29. Dezember | 1960 | 29. Dezember | 1960 |
 | Frankreich | 30. Dezember | 1960 | 30. Dezember | 1960 |
@@ -557,7 +559,6 @@ Geltungsbereich am 12. Juli 2018
 | Marshallinseln | 19. Januar | 1993 | 19. Januar | 1993 |
 | Mauretanien | 10. September | 1963 | 10. September | 1963 |
 | Mauritius | 23. September | 1968 | 23. September | 1968 |
-| Mazedonien | 25. Februar | 1993 N | 25. Februar | 1993 |
 | Mexiko | 24. April | 1961 | 24. April | 1961 |
 | Mikronesien | 24. Juni | 1993 | 24. Juni | 1993 |
 | Moldau | 14. Juni | 1994 | 14. Juni | 1994 |
@@ -571,6 +572,7 @@ Geltungsbereich am 12. Juli 2018
 | Niederlande | 30. Juni | 1961 | 30. Juni | 1961 |
 | Niger | 24. April | 1963 | 24. April | 1963 |
 | Nigeria | 14. November | 1961 | 14. November | 1961 |
+| Nordmazedonien | 25. Februar | 1993 N | 25. Februar | 1993 |
 | Norwegen | 16. August | 1960 | 24. September | 1960 |
 | Oman | 20. Februar | 1973 | 20. Februar | 1973 |
 | Österreich | 28. Juni | 1961 | 28. Juni | 1961 |
@@ -584,7 +586,7 @@ Geltungsbereich am 12. Juli 2018
 | Polen | 28. Juni | 1988 | 28. Juni | 1988 |
 | Portugal | 29. Dezember | 1992 | 29. Dezember | 1992 |
 | Ruanda | 30. September | 1963 | 30. September | 1963 |
-| Rumänien | 12. April | 2015 B | 12. April | 2015 |
+| Rumänien | 12. April | 2015 | 12. April | 2015 |
 | Russland | 16. Juni | 1992 | 16. Juni | 1992 |
 | Salomoninseln | 21. Juli | 1980 | 21. Juli | 1980 |
 | Sambia | 23. September | 1965 | 23. September | 1965 |
@@ -609,7 +611,6 @@ Geltungsbereich am 12. Juli 2018
 | Südafrika | 12. Oktober | 1960 | 12. Oktober | 1960 |
 | Sudan | 25. August | 1960 | 24. September | 1960 |
 | Südsudan | 18. April | 2012 | 18. April | 2012 |
-| Swasiland | 22. September | 1969 | 22. September | 1969 |
 | Syrien | 28. Juni | 1962 | 28. Juni | 1962 |
 | Tadschikistan | 4. Juni | 1993 | 4. Juni | 1993 |
 | Tansania | 6. November | 1962 | 6. November | 1962 |
@@ -637,3 +638,4 @@ Geltungsbereich am 12. Juli 2018
 
 [^1]: AS 1992 2570
 [^2]: SR 0.120
+[^3]: AS 1992 2680, 2005 2113, 2011 1739, 2014 2393 2018 2791; 2024 365. Eine aktualisierte Fassung des Geltungsbereichs ist auf der Publikationsplattform des Bundesrechts «Fedlex» unter folgender Adresse: veröffentlicht www.fedlex.admin.ch/de/treaty.

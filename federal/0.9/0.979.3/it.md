@@ -4,8 +4,8 @@ sr: "0.979.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680"
 title: "Statuto dell'Associazione Internazionale di Sviluppo, del 26 gennaio 1960 (con All.)"
 lang: "it"
-version: "2018-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20180712/it/xml/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20180712-it-xml-2.xml"
+version: "2024-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2680_2680_2680/20240715/it/xml/fedlex-data-admin-ch-eli-cc-1992-2680_2680_2680-20240715-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Statuto<br>dell’Associazione Internazionale di Sviluppo
 
-Adottato a Washington il 26 gennaio 1960
+Adottato a Washington il 26 gennaio 1960<br>Approvato dall’Assemblea federale il 4 ottobre 1991[^1]<br>Firmato e accettato dalla Svizzera il 29 maggio 1992<br>Entrato in vigore per la Svizzera il 29 maggio 1992
 
-Approvato dall’Assemblea federale il 4 ottobre 1991[^1]
-
-Firmato e accettato dalla Svizzera il 29 maggio 1992
-
-Entrato in vigore per la Svizzera il 29 maggio 1992
-
-(Stato 12 luglio 2018)
+(Stato 15 luglio 2024)
 
 I Governi a nome dei quali è firmato il presente Accordo,
 
@@ -461,9 +455,9 @@ Allegato A
 |  | 236,93 |
 | Total | 1000,00 |
 
-Campo d’applicazione il 12 luglio 2018
+Campo d’applicazione il 15 luglio 2024
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 2 febbraio | 1961 | 2 febbraio | 1961 |
 | Albania | 15 ottobre | 1991 | 15 ottobre | 1991 |
@@ -486,6 +480,7 @@ Campo d’applicazione il 12 luglio 2018
 | Bosnia e Erzegovina | 25 febbraio | 1993 S | 25 febbraio | 1993 |
 | Botswana | 24 luglio | 1968 | 24 luglio | 1968 |
 | Brasile | 15 marzo | 1963 | 15 marzo | 1963 |
+| Bulgaria | 3 novembre | 2021 | 3 novembre | 2021 |
 | Burkina Faso | 13 maggio | 1963 | 13 maggio | 1963 |
 | Burundi | 28 settembre | 1963 | 28 settembre | 1963 |
 | Cambogia | 22 luglio | 1970 | 22 luglio | 1970 |
@@ -515,6 +510,7 @@ Campo d’applicazione il 12 luglio 2018
 | Emirati Arabi Uniti | 23 dicembre | 1981 | 23 dicembre | 1981 |
 | Eritrea | 6 luglio | 1994 | 6 luglio | 1994 |
 | Estonia | 11 ottobre | 2008 | 11 ottobre | 2008 |
+| Eswatini | 22 settembre | 1969 | 22 settembre | 1969 |
 | Etiopia | 11 aprile | 1961 | 11 aprile | 1961 |
 | Figi | 29 settembre | 1972 | 29 settembre | 1972 |
 | Filippine | 28 ottobre | 1960 | 28 ottobre | 1960 |
@@ -560,7 +556,7 @@ Campo d’applicazione il 12 luglio 2018
 | Libia | 1° agosto | 1961 | 1° agosto | 1961 |
 | Lituania | 23 settembre | 2011 | 23 settembre | 2011 |
 | Lussemburgo | 4 giugno | 1964 | 4 giugno | 1964 |
-| Macedonia | 25 febbraio | 1993 S | 25 febbraio | 1993 |
+| Macedonia del Nord | 25 febbraio | 1993 S | 25 febbraio | 1993 |
 | Madagascar | 25 settembre | 1963 | 25 settembre | 1963 |
 | Malawi | 19 luglio | 1965 | 19 luglio | 1965 |
 | Malaysia | 2 settembre | 1960 | 24 settembre | 1960 |
@@ -594,7 +590,7 @@ Campo d’applicazione il 12 luglio 2018
 | Portogallo | 29 dicembre | 1992 | 29 dicembre | 1992 |
 | Regno Unito | 14 settembre | 1960 | 24 settembre | 1960 |
 | Rep. Centrafricana | 27 agosto | 1963 | 27 agosto | 1963 |
-| Romania | 12 aprile | 2015 A | 12 aprile | 2015 |
+| Romania | 12 aprile | 2015 | 12 aprile | 2015 |
 | Ruanda | 30 settembre | 1963 | 30 settembre | 1963 |
 | Russia | 16 giugno | 1992 | 16 giugno | 1992 |
 | Saint Kitts e Nevis | 23 ottobre | 1987 | 23 ottobre | 1987 |
@@ -619,7 +615,6 @@ Campo d’applicazione il 12 luglio 2018
 | Sudan del Sud | 18 aprile | 2012 | 18 aprile | 2012 |
 | Svezia | 21 giugno | 1960 | 24 settembre | 1960 |
 | Svizzera | 29 maggio | 1992 | 29 maggio | 1992 |
-| Swaziland | 22 settembre | 1969 | 22 settembre | 1969 |
 | Tagikistan | 4 giugno | 1993 | 4 giugno | 1993 |
 | Tanzania | 6 novembre | 1962 | 6 novembre | 1962 |
 | Thailandia | 24 settembre | 1960 | 24 settembre | 1960 |
