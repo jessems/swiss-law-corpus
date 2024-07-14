@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "943.11.1"
 title: "RÈGLEMENT d'application de la loi du 6 décembre 1988 sur les procédés de réclame"
 lang: "fr"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/241725/fr"
+version: "2024-07-15"
+source: "https://www.lexfind.ch/tolv/241790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21201"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2020 jusqu'au 14.07.2024 (Actuelle)
-Document généré le : 08.07.2024
+Entrée en vigueur dès le 15.07.2024 (Actuelle)
+Document généré le : 15.07.2024
 
 RÈGLEMENT
 943.11.1
@@ -40,9 +40,11 @@ Art. 2
 
 Champ d'application de la loi
 
-Procédés non soumis à la loi
+Procédés non soumis à la loi 4
 
 1 Ne sont pas soumis à la loi [A]
+
+4
 
 :
 
@@ -60,11 +62,13 @@ Les plaques professionnelles indiquant le nom, les titres, la profession, l'éta
 d'ouverture, n'excédant pas 0,2 m² et posées sur l'immeuble où s'exerce l'activité professionnelle, ou
 à ses abords immédiats.
 
+Modifié par le règlement du 03.07.2024 entré en vigueur le 15.07.2024
+
+1
+
 c.
 
 Les plaques ne doivent pas déborder des piliers de support.
-
-1
 
 d.
 
@@ -77,7 +81,98 @@ Les affiches posées sur des bâtiments avec l'accord du propriétaire, dans le 
 droits politiques ou religieux, ou en faveur de manifestations organisées par des associations sans
 but lucratif, pour autant qu'elles soient enlevées dans la semaine qui suit la consultation ou la
 manifestation.
+
+2 Les exceptions prévues à l'alinéa 1 ne s'appliquent pas lorsque les procédés de réclame concernent
+
+des produits du tabac, des produits assimilables ainsi que des objets qui forment une unité
+fonctionnelle avec ces produits, au sens de la loi sur l'exercice des activités économiques[C] (LEAE), des
+alcools de plus de 15 pour cent volume ainsi que des boissons distillées sucrées au sens de l'article
+23bis, alinéa 2bis, de la loi fédérale sur l'alcool[D] (alcopops).
 [A] Loi du 06.12.1988 sur les procédés de réclame (BLV 943.11)
+[C] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+[D] Loi fédérale du 21.06.1932 sur l'alcool, RS 680
+
+Art. 2a
+
+Interdiction des procédés de réclame pour les produits et objets au sens de
+l'article 5a, alinéa 1, de la loi 4
+
+1 Le département en charge de la santé[B] établit, tient à jour et publie sur le site officiel du Canton de
+
+Vaud une liste exemplative des produits du tabac, des produits assimilables et des objets qui forment
+une unité fonctionnelle avec ces produits (article 5a, alinéa 1, de la loi).
+2 Les procédés de réclame pour les produits et objets au sens de l'article 5a, alinéa 1, de la loi[A] sont
+
+interdits s'ils mettent en évidence un parrainage d'événement ou une promotion de ces produits et
+objets.
+3 Par lieux privés accessibles au public (article 5a, alinéa 2, de la loi), on entend notamment les
+
+commerces, les établissements de restauration, les lieux de manifestations culturelles et sportives, les
+parkings, les transports et toutes leurs infrastructures comme leurs locaux et leurs arrêts, et les
+remontées mécaniques.
+4 Dans les commerces au bénéfice d'une autorisation de vente en détail au sens de l'article 66a de la
+
+LEAE[C], il est interdit :
+
+4
+
+a.
+
+de mettre en évidence tout produit ou objet visé par l'article 5a, alinéa 1, de la loi devant le vendeur, la
+caisse ou le comptoir ;
+
+b.
+
+de représenter une marque, un logo ou un emballage d'un tel produit ou objet sur des affiches,
+cartons, présentoirs, poubelles, cendriers ou autres supports ;
+
+c.
+
+de promouvoir un tel produit ou objet par un prix spécial, une comparaison de prix ou une indication
+de prix différente. Les indications de prix figurant directement sur l'emballage du produit ou de l'objet
+ne sont pas interdites ;
+
+d.
+
+de présenter des écrans ou affiches, rétroéclairés ou non, sur les distributeurs représentant les
+emballages, les marques ou les logos de tels produits ou objets ;
+
+Modifié par le règlement du 03.07.2024 entré en vigueur le 15.07.2024
+
+2
+
+e.
+
+d'exposer un dispositif qui met en évidence un tel produit ou objet particulier (par exemple cadre,
+couleurs, flèches, etc.).
+
+5 Dans les commerces précités, il est néanmoins autorisé :
+
+a.
+
+de présenter un tel produit ou objet au-dessus, derrière ou latéralement au vendeur, au comptoir ou à
+la caisse ;
+
+b.
+
+d'afficher le prix d'un tel produit ou objet de manière uniforme ;
+
+c.
+
+de représenter sur les distributeurs des visuels utilisant une représentation d'un tel produit ou objet
+comme bouton pour l'acheter (au maximum à taille réelle du produit) ;
+
+d.
+
+d'exposer de tels produits ou objets sans mise en évidence particulière (égalité de traitement).
+
+6 Le département en charge de la santé[B] établit, tient à jour et publie sur le site officiel du Canton de
+
+Vaud une directive présentant par des photographies ou des illustrations ce qui est interdit et autorisé
+au sens des alinéas 4 et 5.
+[A] Loi du 06.12.1988 sur les procédés de réclame (BLV 943.11)
+[B] Voir l'organigramme de l'Etat de Vaud
+[C] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
 
 Chapitre III
 Art. 3
@@ -114,6 +209,9 @@ réclame depuis la voie publique.
 
 route, et qui doivent être signalés au public, peuvent disposer d'une enseigne d'une surface maximale
 de 3 m², posée à proximité de l'endroit où se situe l'établissement.
+
+3
+
 3 La surface de cette enseigne sera déduite de la surface maximale des enseignes autorisées sur les
 
 façades de l'établissement ou de l'entreprise.
@@ -126,8 +224,6 @@ Art. 6
 1 L'autorité compétente peut autoriser notamment des procédés de réclame groupés en totem ou en
 
 panneaux, des procédés posés sur le toit, dans ou hors du gabarit, des procédés en potence.
-
-2
 
 Art. 7
 
@@ -178,6 +274,9 @@ Art. 10
 Réclame pour compte de tiers
 
 1 Les procédés de réclame pour compte de tiers sont admis en localité exclusivement.
+
+4
+
 2 Il ne peut y en avoir que deux au maximum par façade, un seul s'il y a deux ou plusieurs procédés pour
 
 compte propre sur la même façade.
@@ -189,8 +288,6 @@ Procédés groupés sur le fonds
 1 On applique aux procédés de réclame posés sur le fonds le coefficient «c» défini pour les procédés
 
 posés entre 0 et 4,99 m de hauteur sur la façade la plus proche de leur emplacement sur le fonds.
-
-3
 
 Art. 12
 
@@ -251,6 +348,8 @@ Signalisation des postes de distribution de carburants
 trois insignes de marque par sens de circulation. Leur surface, 2 m² au maximum par insigne, sera
 déduite de celle autorisée sur chaque façade orientée sur l'un ou l'autre sens de circulation.
 
+5
+
 Art. 16
 
 Indications obligatoires et informations complémentaires
@@ -262,8 +361,6 @@ jusqu'à six au total, peuvent ajouter des informations sur les autres services 
 paiement acceptés, etc. Leur surface n'est pas déduite de celle des procédés de réclame auxquels le
 garage ou la station ont droit.
 2 Chaque indication ne dépassera pas 0,4 m² de surface.
-
-4
 
 Art. 17
 
@@ -311,6 +408,8 @@ les ouvriers ou les piétons.
 2 Ces panneaux sont dispensés de l'autorisation préalable.
 3 Ils seront retirés lors du départ de l'entreprise.
 
+6
+
 Art. 21
 
 Drapeaux, oriflammes, banderoles, calicots publicitaires
@@ -326,8 +425,6 @@ commerce ou l'entreprise signalés.
 
 la municipalité peut autoriser la pose temporaire de banderoles et calicots tendus au-dessus de la
 chaussée, qui doivent être solidement amarrés.
-
-5
 
 Art. 22
 
@@ -373,16 +470,23 @@ cet effet.
 
 assimilés aux affiches. Ils ne peuvent être installés que sur les emplacements désignés par l'autorité
 compétente.
+
+1
+
+Modifié par le règlement du 22.01.1997 entré en vigueur le 22.01.1997
+
+7
+
 3 Les supports massifs pour l'affichage, assimilables à des édicules, colonnes Morris ou autres
 
 supports déplaçables exceptés, doivent être préalablement autorisés, conformément aux dispositions
-de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions [C] .
+de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions [E] .
 4 Aux abords d'une rue ou d'une route ouverte à la circulation demeurent réservées les dispositions de
 
-l'ordonnance fédérale sur la signalisation routière [D] .
+l'ordonnance fédérale sur la signalisation routière [F] .
 
-[C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[D] Ordonnance du 05.09.1979 sur la signalisation routière (RS 741.21)
+[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[F] Ordonnance du 05.09.1979 sur la signalisation routière (RS 741.21)
 
 Art. 26
 
@@ -395,14 +499,6 @@ Haut-parleurs
 1 La municipalité peut autoriser l'emploi de haut-parleurs ou d'autres procédés de réclame sonores sur
 
 son territoire, à l'occasion de manifestations d'intérêt général ou lors des campagnes politiques.
-1
-2
-
-Modifié par le règlement du 22.01.1997 entré en vigueur le 22.01.1997
-Modifié par le règlement du 30.05.2007 entré en vigueur le 01.07.2007
-
-6
-
 2 Les émissions devront être brèves et respecter le repos public.
 
 Chapitre IV
@@ -441,14 +537,19 @@ Art. 29
 
 1 La demande adressée à une autorité incompétente est transmise sans délai à l'autorité compétente.
 
+2
+1
+
+Modifié par le règlement du 30.05.2007 entré en vigueur le 01.07.2007
+Modifié par le règlement du 22.01.1997 entré en vigueur le 22.01.1997
+
+8
+
 Art. 30
 
 Demande d'autorisation
 
 1 La demande d'autorisation est accompagnée:
-
-1
-2
 
 a.
 
@@ -470,11 +571,6 @@ l'immeuble ou de l'ouvrage sur lequel le procédé de réclame figure en surchar
 d.
 
 d'un extrait du plan cadastral (format A4) ou d'une photocopie.
-
-Modifié par le règlement du 22.01.1997 entré en vigueur le 22.01.1997
-Modifié par le règlement du 30.05.2007 entré en vigueur le 01.07.2007
-
-7
 
 2 La demande mentionne en outre la distance du procédé de réclame du bord de la chaussée ou du
 
@@ -512,6 +608,12 @@ municipalité perçoivent un émolument unique de Fr. 50.- par m² de surface, m
 delà de 6 mois, les procédés de réclame sont considérés comme permanents et une nouvelle demande
 doit être adressée à l'autorité compétente.
 
+1
+
+Modifié par le règlement du 22.01.1997 entré en vigueur le 22.01.1997
+
+9
+
 Chapitre V
 Art. 34
 
@@ -545,10 +647,6 @@ d'un délégué du département.
 2 Lorsque la commission est saisie d'une question portant sur un procédé de réclame ayant un
 
 caractère potentiellement sexiste, au sens de l'article 5b de la loi, elle est composée :
-
-1
-3
-
 -
 
 d'un président, juriste,
@@ -556,10 +654,6 @@ d'un président, juriste,
 -
 
 d'un représentant du Bureau cantonal de l'égalité entre les femmes et les hommes (BEFH),
-Modifié par le règlement du 22.01.1997 entré en vigueur le 22.01.1997
-Modifié par le règlement du 29.04.2020 entré en vigueur le 01.05.2020
-
-8
 
 -
 
@@ -596,6 +690,12 @@ du département.
 
 [A] Loi du 06.12.1988 sur les procédés de réclame (BLV 943.11)
 
+3
+
+Modifié par le règlement du 29.04.2020 entré en vigueur le 01.05.2020
+
+10
+
 Art. 34b
 
 Diffusion des préavis 3
@@ -623,8 +723,6 @@ en contradiction avec les dispositions légales.
 Art. 36
 1 Sont abrogés:
 
-3
-
 -
 
 l'arrêté du 30 décembre 1970 d'application de la loi du 22 septembre 1970 sur les procédés de
@@ -633,9 +731,18 @@ réclame
 -
 
 les arrêtés du 21 février 1975 et du 15 mai 1987 modifiant l'arrêté d'application précité.
-Modifié par le règlement du 29.04.2020 entré en vigueur le 01.05.2020
 
-9
+Art. 36a
+
+Dispositions transitoires de la modification du règlement du 3 juillet 2024 4
+
+1 Les exploitants d'un commerce qui sont au bénéfice d'une autorisation de vente en détail au sens de
+
+l'article 66a de la LEAE[C], ainsi que toute personne physique ou morale soumise à la loi sur les
+procédés de réclame[A] (LPR), ont jusqu'au 31 janvier 2025 pour procéder aux adaptations nécessaires
+conformément à l'article 2a, alinéas 2, 4 et 5, du présent règlement.
+[A] Loi du 06.12.1988 sur les procédés de réclame (BLV 943.11)
+[C] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
 
 Art. 37
 
@@ -646,11 +753,17 @@ Autorité chargée de l'exécution du règlement
 présent règlement qui entre en vigueur le 1er avril 1990.
 
 Annexes
-1. pdf-943.11.1.annexe
+1. Annexe
 
-10
+3
+4
 
-pdf-943.11.1.annexe
+Modifié par le règlement du 29.04.2020 entré en vigueur le 01.05.2020
+Modifié par le règlement du 03.07.2024 entré en vigueur le 15.07.2024
+
+11
+
+Annexe
 
 PROCEDES DE RECLAME : Annexe au règlement d’application de la loi du 6.12.1988
 1.
