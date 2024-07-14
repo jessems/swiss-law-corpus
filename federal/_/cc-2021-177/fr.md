@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Règlement du 15 février 2021 de l’autorité de surveillance du Ministère public de la Confédération"
 lang: "fr"
-version: "2022-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20220215/fr/xml/fedlex-data-admin-ch-eli-cc-2021-177-20220215-fr-xml-7.xml"
+version: "2024-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20240715/fr/xml/fedlex-data-admin-ch-eli-cc-2021-177-20240715-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Règlement<br>de l’autorité de surveillance du Ministère <br>public de la Confédération
 
-du 15 février 2021 (État le 15 février 2022)
+du 15 février 2021 (État le 15 juillet 2024)
 
 L’autorité de surveillance du Ministère public de la Confédération <br>(autorité de surveillance),
 
@@ -227,11 +227,13 @@ Il est chargé notamment des tâches suivantes:
 
 <sup>2</sup> L’autorité de surveillance informe également le public, périodiquement ou suivant les besoins, de ses activités et conclusions importantes.
 
+<sup>3</sup> Elle dispose de son propre site Internet. Elle y publie les informations pertinentes sur ses activités.[^10]
+
 # Section 7 Dispositions finales
 
 ###### Art. 23 Abrogation d’un autre acte
 
-Le règlement du 4 novembre 2010 de l’autorité de surveillance du Ministère public de la Confédération[^10] est abrogé.
+Le règlement du 4 novembre 2010 de l’autorité de surveillance du Ministère public de la Confédération[^11] est abrogé.
 
 ###### Art. 24
 
@@ -246,4 +248,5 @@ Le présent règlement entre en vigueur le 15 avril 2021.
 [^7]: RS 172.220.1
 [^8]: Introduit par le ch. I de la D de l’autorité de surveillance du 22 nov. 2021, en vigueur depuis le 15 fév. 2022 (RO 2022 10).
 [^9]: RS 312.0
-[^10]: [RO 2010 5801]
+[^10]: Introduit par le ch. I de la D de l’autorité de surveillance du 15 mai 2024, en vigueur depuis le 15 juil. 2024 (RO 2024 275).
+[^11]: [RO 2010 5801]

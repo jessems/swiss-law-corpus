@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Reglement vom 15. Februar 2021 der Aufsichtsbehörde über die Bundesanwaltschaft"
 lang: "de"
-version: "2022-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20220215/de/xml/fedlex-data-admin-ch-eli-cc-2021-177-20220215-de-xml-7.xml"
+version: "2024-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20240715/de/xml/fedlex-data-admin-ch-eli-cc-2021-177-20240715-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Reglement <br>der Aufsichtsbehörde <br>über die Bundesanwaltschaft
 
-vom 15. Februar 2021 (Stand am 15. Februar 2022)
+vom 15. Februar 2021 (Stand am 15. Juli 2024)
 
 Die Aufsichtsbehörde über die Bundesanwaltschaft (Aufsichtsbehörde)
 
@@ -78,7 +78,7 @@ Für die Untersuchung von Einzelfragen kann die Aufsichtsbehörde bei der Bundes
 
 <sup>4</sup> Über Befragungen von Mitarbeitenden der Bundesanwaltschaft innerhalb einer Inspektion wird ein Wortprotokoll erstellt.
 
-<sup>5</sup> <sup>5</sup> Die Aufsichtsbehörde regelt die Einzelheiten zur Durchführung von Inspektionen in einem Leitfaden.
+<sup>5</sup> Die Aufsichtsbehörde regelt die Einzelheiten zur Durchführung von Inspektionen in einem Leitfaden.
 
 ###### Art. 7 Administrativuntersuchungen
 
@@ -227,11 +227,13 @@ Es hat insbesondere folgende Aufgaben:
 
 <sup>2</sup> Sie informiert die Öffentlichkeit zusätzlich periodisch oder nach Bedarf über wichtige Tätigkeiten und Erkenntnisse.
 
+<sup>3</sup> Sie verfügt über eine eigene Website. Sie veröffentlicht darauf alle relevanten Informationen über ihre Tätigkeit.[^10]
+
 # 7. Abschnitt: Schlussbestimmungen
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Das Reglement vom 4. November 2010[^10] der Aufsichtsbehörde über die Bundesanwaltschaft wird aufgehoben.
+Das Reglement vom 4. November 2010[^11] der Aufsichtsbehörde über die Bundesanwaltschaft wird aufgehoben.
 
 ###### Art. 24
 
@@ -246,4 +248,5 @@ Dieses Reglement tritt am 15. April 2021 in Kraft.
 [^7]: SR 172.220.1
 [^8]: Eingefügt durch Ziff. I des Beschlusses der Aufsichtsbehörde vom 22. Nov. 2021, in Kraft seit 15. Febr. 2022 (AS 2022 10).
 [^9]: SR 312.0
-[^10]: [AS 2010 5801]
+[^10]: Eingefügt durch Ziff. I des Beschlusses der Aufsichtsbehörde vom 15. Mai 2024, in Kraft seit 15. Juli 2024 (AS 2024 275).
+[^11]: [AS 2010 5801]
