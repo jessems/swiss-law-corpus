@@ -4,8 +4,8 @@ sr: "0.232.111.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/681_679_680"
 title: "Acte additionnel de Stockholm du 14 juillet 1967 à l'Arrangement de Madrid concernant la répression des indications de provenance fausses ou fallacieuses"
 lang: "fr"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/681_679_680/20160301/fr/xml/fedlex-data-admin-ch-eli-cc-1970-681_679_680-20160301-fr-xml-4.xml"
+version: "2024-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/681_679_680/20240715/fr/xml/fedlex-data-admin-ch-eli-cc-1970-681_679_680-20240715-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Acte additionnel de Stockholm<br>à l’Arrangement de Madrid concernant la rép
 
 Conclu à Stockholm le 14 juillet 1967<br>Approuvé par l’Assemblée fédérale le 2 décembre 1969[^2]<br>Instrument de ratification déposé par la Suisse le 26 janvier 1970<br>Entré en vigueur pour la Suisse le 26 avril 1970
 
-(État le 1<sup>er</sup> mars 2016)
+(État le 15 juillet 2024)
 
 ###### Art. 1 [Transfert des fonctions de dépositaire en ce qui concerne l’Arrangement de Madrid]
 
@@ -67,11 +67,7 @@ Fait à Stockholm, le 14 juillet 1967.
 
 (Suivent les signatures)
 
-Champ d’application de l’acte additionnel le 1
-
-er
-
-mars 2016
+Champ d’application le 15 juillet 2024
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -93,10 +89,11 @@ mars 2016
 | Liechtenstein | 21 février | 1972 | 25 mai | 1972 |
 | Moldova | 5 janvier | 2001 A | 5 avril | 2001 |
 | Monaco | 27 juin | 1975 | 4 octobre | 1975 |
+| Monténégro | 4 décembre | 2006 S | 3 juin | 2006 |
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Royaume-Uni | 26 février | 1969 | 26 avril | 1970 |
 | Saint-Marin | 26 mars | 1991 A | 26 juin | 1991 |
-| Serbie-et-Monténégro | 18 février | 2000 A | 18 mai | 2000 |
+| Serbie | 18 février | 2000 A | 18 mai | 2000 |
 | Slovaquie | 30 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Suède | 12 août | 1969 | 26 avril | 1970 |
 | Suisse | 26 janvier | 1970 | 26 avril | 1970 |
