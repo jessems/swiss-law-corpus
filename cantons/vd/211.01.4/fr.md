@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.01.4"
 title: "RÈGLEMENT sur les médiateurs civils agréés"
 lang: "fr"
-version: "2018-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ad0bfeb7-8e40-41d4-8626-9246624fa3cd/html"
+version: "2024-07-15"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0757b431-b9f9-4fb9-be63-3a28d5a204f9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24259"
 format: "portal-html"
 ---
@@ -27,7 +27,7 @@ arrête
 
 ###### Art. 1[^2]
 
-<sup>1</sup> Le présent règlement fixe le cadre de la procédure d'agrément et les conditions d'exercice de l'activité de médiateur agréé.
+<sup>1</sup> Le présent règlement fixe le cadre de la prise en charge financière de la médiation par l'Etat, les conditions d'exercice de l'activité de médiateur agréé et la procédure d'agrément.
 
 <sup>2</sup> Toute désignation de personnes, de statuts et de fonctions utilisée dans le présent règlement s'applique indifféremment aux hommes et aux femmes.
 
@@ -35,11 +35,21 @@ arrête
 
 <sup>1</sup> Les tribunaux tiennent à disposition des parties une liste des médiateurs civils agréés par le Tribunal cantonal qui en dresse le tableau et le tient à jour.
 
-<sup>2</sup> La liste des médiateurs civils agréés est remise aux justiciables qui en font la demande ou lorsque le tribunal conseille une médiation (art. 214, al. 1 CPC[^4] ) ; elle est publiée sur le site internet de l'ordre judiciaire.
+<sup>2</sup> La liste des médiateurs civils agréés est remise aux justiciables qui en font la demande ou lorsque le tribunal conseille ou recommande une médiation (art. 214, al. 1 et 218, al. 2 et 3 CPC) ; elle est publiée sur le site internet de l'ordre judiciaire.
 
 <sup>3</sup> La Cour administrative est compétente pour statuer sur l'inscription et la radiation d'un médiateur souhaitant figurer sur dite liste.
 
 <sup>4</sup> La Cour administrative statue sur la base d'un préavis délivré par la commission prévue aux articles 10 et suivants du présent règlement.
+
+###### Art. 2a Prise en charge des coûts de la médiation par l'Etat[^4]
+
+<sup>1</sup> La médiation à titre gratuit (art. 218 al. 2 CPC) ou sa prise en charge par l'assistance judiciaire (art. 39c CDPJ) ne peut être opérée que par un médiateur agréé.
+
+<sup>2</sup> La rémunération du médiateur dans ce cadre relève du chapitre VI du présent règlement.
+
+<sup>3</sup> L'intervention de plusieurs médiateurs simultanément sur la même situation (comédiation) doit être autorisée par le juge.
+
+<sup>4</sup> Dans les cas où une partie ne bénéficie pas de la prise en charge des coûts par l'Etat, il lui revient de payer elle-même directement au médiateur sa part des coûts.
 
 # Chapitre II Conditions d'agrément et règles déontologiques
 
@@ -47,8 +57,8 @@ arrête
 
 <sup>1</sup> Pour figurer sur la liste des médiateurs civils agréés, le requérant doit établir par pièces qu'il remplit les conditions cumulatives suivantes :
 
-- a. être au bénéfice d'une formation universitaire ou d'une formation jugée équivalente ;
-- b. être au bénéfice d'une formation de médiation attestée par une association reconnue en Suisse dans le domaine de la médiation (Chambre Suisse de Médiation Commerciale, Fédération Suisse des Associations de Médiation, Fédération Suisse des Avocats, Association Suisse pour la Médiation, notamment) ou d'un titre jugé équivalent ;
+- a. être au bénéfice d'une formation universitaire ou d'une formation jugée équivalente, ou encore d'une expérience professionnelle jugée équivalente;
+- b. être au bénéfice d'une formation de médiation attestée par une association reconnue en Suisse dans le domaine de la médiation (Fédération Suisse des Associations de Médiation, Fédération Suisse des Avocats, Chambre Suisse de Médiation Commerciale notamment) ou d'un titre jugé équivalent ;
 - c. disposer d'une expérience professionnelle d'au moins 5 ans ;
 - d. ne pas faire l'objet d'une inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l'honneur.
 
@@ -86,6 +96,8 @@ arrête
 
 <sup>1</sup> Le médiateur adresse sa requête écrite, accompagnée des pièces justificatives, à la commission de préavis qui l'examine et la transmet avec son préavis à la Cour administrative, qui statue (art. 2, al. 4 du règlement).
 
+<sup>2</sup> La requête précise d'une part les spécialisations acquises dans l'un ou l'autre domaine par une formation, et d'autre part les domaines de prédilection dans lesquels le médiateur souhaite exercer. Le médiateur peut ajouter à cette dernière mention les langues autres que le français dans lesquelles il peut exercer.
+
 ###### Art. 9 Emolument
 
 <sup>1</sup> L'inscription au tableau des médiateurs est soumise à la perception d'un émolument de 200 francs.
@@ -107,6 +119,8 @@ arrête
 <sup>2</sup> La commission s'organise elle-même. Elle peut rendre ses préavis par voie de circulation.
 
 <sup>3</sup> La Cour administrative statue en cas de demande de récusation d'un membre de la commission de préavis, les articles 9, 10 et 12 LPA-VD[^8] étant pour le surplus applicables par analogie.
+
+<sup>4</sup> Les membres médiateurs de la commission de préavis et leurs suppléants sont indemnisés par le Tribunal cantonal selon un tarif arrêté par ce dernier.
 
 # Chapitre IVbis Permanence de médiation de l'Ordre judiciaire vaudois[^9]
 
@@ -130,13 +144,23 @@ arrête
 
 <sup>4</sup> En cas de manquement aux articles 4 et 5 du présent règlement, la Cour administrative peut procéder à la radiation du médiateur du tableau, voire prononcer un avertissement si le manquement est de peu de gravité. Le médiateur est entendu. La commission de préavis peut être consultée.
 
-# Chapitre VI Tarif des médiations gratuites[^12]
+# Chapitre VI Tarif des médiations gratuites ou à charge de l'assistance judiciaire[^12]
 
-###### Art. 14 Tarif horaire[^13]
+###### Art. 14 Rémunération du médiateur[^13]
 
-<sup>1</sup> La rémunération des médiateurs dans les affaires relevant de l'article 218, alinéa 2 CPC[^4] est fixée par le juge compétent au fond sur la base d'un tarif horaire compris entre 150 et 180 francs. Si le médiateur est assujetti à la TVA, la taxe correspondante est versée en sus.
+<sup>1</sup> Lorsque l'assistance judiciaire a été octroyée en application de l'article 39c CDPJ[^1] ou que les parties ont droit à la gratuité de la médiation en application de l'art. 218 al. 2 CPC, la rémunération du médiateur est fixée selon le tarif horaire suivant:
 
-<sup>2</sup> Le médiateur peut recourir contre le montant de son indemnité selon les voies ouvertes aux conseils d'office en matière d'assistance judiciaire.
+- a. Séances de médiation avec les parties: 180 fr.
+- b. Entretiens séparés avec les parties: 180 fr.
+- c. Autres opérations: 80 fr.
+
+<sup>2</sup> Les débours sont forfaitairement compris dans le tarif horaire. L'éventuel déplacement est défrayé à hauteur de 70 centimes par kilomètre.
+
+<sup>3</sup> La décision fixant l'indemnité est une décision distincte du jugement au fond, prise par le juge délégué de l'autorité compétente au fond, à l'issue de la médiation.
+
+<sup>4</sup> La décision fixant l'indemnité indique au surplus le montant de la TVA pour autant que cette indemnité soit soumise à l'impôt et que la TVA n'ait pas déjà été prise en compte.
+
+<sup>5</sup> Le médiateur peut recourir contre le montant de son indemnité selon les voies ouvertes aux conseils d'office en matière d'assistance judiciaire.
 
 # Chapitre VII Dispositions finales
 
@@ -149,16 +173,17 @@ arrête
 <sup>1</sup> Le présent règlement entre en vigueur le 1er janvier 2011.
 
 [^1]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^2]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
-[^3]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
-[^4]: Code de procédure civile suisse du 19.12.2008 (RS 272)
-[^5]: Historique: Modif. 2 du 25.06.2024 (Introduction Art. 2a; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
-[^6]: Historique: Modif. 2 du 25.06.2024 (Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
-[^7]: Historique: Modif. 2 du 25.06.2024 (Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 4; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 3-5; entrée en vigueur au 15.07.2024; Introduction Art. 14, Al. 1, a-c; entrée en vigueur au 15.07.2024)
+[^2]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^3]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 2; entrée en vigueur au 15.07.2024)
+[^4]: Historique: Modif. 2 du 25.06.2024 (Introduction tArt; entrée en vigueur au 15.07.2024; Introduction Al. 1-4; entrée en vigueur au 15.07.2024; Introduction Art. 2a; entrée en vigueur au 15.07.2024)
+[^5]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
+[^6]: Historique: Modif. 2 du 25.06.2024 (Introduction Al. 2; entrée en vigueur au 15.07.2024)
+[^7]: Historique: Modif. 2 du 25.06.2024 (Introduction Al. 4; entrée en vigueur au 15.07.2024)
 [^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^9]: Historique: Modif. 1 du 01.05.2018 (Introduction ; entrée en vigueur au 01.05.2018) / Modif. 4 du 15.04.2026 (Abrogation ; entrée en vigueur au 01.05.2026)
 [^10]: Historique: Modif. 1 du 01.05.2018 (Introduction Art. 12a; entrée en vigueur au 01.05.2018) / Modif. 4 du 15.04.2026 (Abrogation tArt; entrée en vigueur au 01.05.2026; Abrogation Al. 1-3; entrée en vigueur au 01.05.2026)
 [^11]: Il s'agit de directives établies par le Tribunal cantonal
 [^12]: Historique: Modif. 2 du 25.06.2024 (Modification ; entrée en vigueur au 15.07.2024)
-[^13]: Historique: Modif. 2 du 25.06.2024 (Introduction Art. 2a; entrée en vigueur au 15.07.2024; Introduction Art. 8, Al. 2; entrée en vigueur au 15.07.2024; Introduction Art. 12, Al. 4; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1, a-c; entrée en vigueur au 15.07.2024; Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 3-5; entrée en vigueur au 15.07.2024) / Modif. 3 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.06.2025; Abrogation Al. 1, a-c; entrée en vigueur au 01.06.2025; Modification Al. 2; entrée en vigueur au 01.06.2025)
+[^13]: Historique: Modif. 2 du 25.06.2024 (Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1, a-c; entrée en vigueur au 15.07.2024; Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 3-5; entrée en vigueur au 15.07.2024) / Modif. 3 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.06.2025; Abrogation Al. 1, a-c; entrée en vigueur au 01.06.2025; Modification Al. 2; entrée en vigueur au 01.06.2025)
 [^14]: Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
+[^15]: Code de procédure civile suisse du 19.12.2008 (RS 272)
