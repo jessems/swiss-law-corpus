@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "930.01"
 title: "LOI sur l'exercice des activités économiques"
 lang: "fr"
-version: "2022-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/54d444a6-7c64-4372-aad3-f61b571d1416/html"
+version: "2024-07-15"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/930.01?id=abb21ed7-f7ac-4292-b82a-dab323a913fa"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20623"
 format: "portal-html"
 ---
@@ -76,7 +76,7 @@ décrète
 - i. octroi de crédit à la consommation et courtage en crédit au sens de l'article 39 de la loi fédérale sur le crédit à la consommation[^6] , ainsi que prêt sur gages et achat professionnel a réméré ;
 - j. commerce d'occasions ;
 - k. exploitation d'appareils automatiques mis à disposition du public contre finance ;
-- l. vente en détail de tabac.
+- l. vente en détail de produits du tabac (quel que soit le mode de consommation) et d'autres produits assimilables ;
 - m. transport de personnes à titre professionnel au sens du droit fédéral.
 
 ###### Art. 4a Activités soumises à annonce[^15]
@@ -604,104 +604,108 @@ décrète
 
 ###### Art. 66a Principe[^106]
 
-<sup>1</sup> La vente en détail de tabac, y compris par appareils automatiques mis à disposition du public contre finance, nécessite l'obtention préalable, auprès de la préfecture du lieu de situation du point de vente, d'une autorisation pour la vente en détail de tabac.
+<sup>1</sup> La vente en détail de produits du tabac (quel que soit le mode de consommation) et d'autres produits assimilables, y compris par appareils automatiques mis à disposition du public contre finance, nécessite l'obtention préalable, auprès de la préfecture du lieu de situation du point de vente, d'une autorisation pour la vente en détail de tabac et d'autres produits assimilables.
 
-<sup>2</sup> Cette autorisation est accordée à la personne physique responsable du commerce ou de l'établissement dans lequel se pratique la vente en détail de tabac.
+<sup>2</sup> Cette autorisation est accordée à la personne physique responsable du commerce ou de l'établissement dans lequel se pratique la vente en détail de produits du tabac et d'autres produits assimilables.
 
 <sup>3</sup> L'autorisation est personnelle et incessible.
 
 ###### Art. 66b Définition[^107]
 
-<sup>1</sup> Par vente en détail de tabac, on entend toute vente inférieure à 5'000 pièces à la fois pour les cigares et cigarettes, et à 50 kilogrammes pour le tabac à fumer, à mâcher ou à priser.
+<sup>1</sup> Par vente en détail de produits du tabac (quel que soit le mode de consommation) et d'autres produits assimilables, on entend toute vente inférieure à 5'000 pièces à la fois pour les cigares et cigarettes, à 50 kilogrammes pour le tabac et les plantes à fumer, à mâcher ou à priser, et à 200 pièces pour les cigarettes électroniques, les autres produits nicotinés et les produits assimilables ainsi que les objets qui forment une unité fonctionnelle avec ces produits.
+
+<sup>1bis</sup> Par produits du tabac, on entend tous les produits contenant cette substance, quel qu'en soit le mode de consommation.
+
+<sup>1ter</sup> Par produits assimilables, on entend notamment les autres produits à fumer à base de plantes, les cigarettes électroniques (avec ou sans nicotine), et les autres produits nicotinés (à l'exception des produits soumis à la loi fédérale sur les produits thérapeutiques[^108]).
 
 <sup>2</sup> Ne sont pas considérées comme vente en détail :
 
-- a. la vente du fabricant à un détaillant au bénéfice d'une autorisation de vente en détail de tabac ;
+- a. la vente du fabricant à un détaillant au bénéfice d'une autorisation de vente en détail de produits du tabac et d'autres produits assimilables;
 - b. la vente du tabac en feuilles non manufacturées, quelle qu'en soit la quantité.
 
-###### Art. 66c Compétence[^108]
+###### Art. 66c Compétence[^109]
 
-<sup>1</sup> La personne qui souhaite obtenir une autorisation de vente en détail de tabac dépose sa demande auprès de la municipalité du lieu de situation du point de vente.
+<sup>1</sup> La personne qui souhaite obtenir une autorisation de vente en détail de produits du tabac et d'autres produits assimilables dépose sa demande auprès de la municipalité du lieu de situation du point de vente.
 
 <sup>2</sup> La municipalité transmet la demande à la préfecture, accompagnée de son préavis.
 
-###### Art. 66d Début de la vente en détail[^109]
+###### Art. 66d Début de la vente en détail[^110]
 
-<sup>1</sup> La vente en détail de tabac ne peut débuter qu'à partir du moment où l'autorisation est délivrée à l'intéressé.
+<sup>1</sup> La vente en détail de produits du tabac et d'autres produits assimilables ne peut débuter qu'à partir du moment où l'autorisation est délivrée à l'intéressé.
 
-###### Art. 66e Responsabilité[^110]
+###### Art. 66e Responsabilité[^111]
 
-<sup>1</sup> Le titulaire de l'autorisation de vente en détail de tabac répond de la direction, en fait et en droit, du point de vente en détail de tabac pour lequel il a obtenu une autorisation.
+<sup>1</sup> Le titulaire de l'autorisation de vente en détail de produits du tabac et d'autres produits assimilables répond de la direction, en fait et en droit, de ce point de vente.
 
-###### Art. 66f Conditions à l'octroi de l'autorisation[^111]
+###### Art. 66f Conditions à l'octroi de l'autorisation[^112]
 
-<sup>1</sup> L'autorisation d'exercer l'activité de vente en détail de tabac est octroyée par la préfecture, aux conditions suivantes :
+<sup>1</sup> L'autorisation d'exercer l'activité de vente en détail de produits du tabac et d'autres produits assimilables est octroyée par la préfecture, aux conditions suivantes :
 
-- a. le requérant n'a pas fait l'objet, dans les deux ans précédant le dépôt de la demande, d'une condamnation pénale en relation avec la vente en détail de tabac ;
-- b. le requérant n'a pas donné lieu, dans les deux ans précédant le dépôt de la demande, à une sanction administrative en rapport avec la vente en détail de tabac.
+- a. le requérant n'a pas fait l'objet, dans les deux ans précédant le dépôt de la demande, d'une condamnation pénale en relation avec la vente en détail de produits du tabac et d'autres produits assimilables ;
+- b. le requérant n'a pas donné lieu, dans les deux ans précédant le dépôt de la demande, à une sanction administrative en rapport avec la vente en détail de produits du tabac et d'autres produits assimilables.
 
-###### Art. 66g Points de vente[^112]
+###### Art. 66g Points de vente[^113]
 
-<sup>1</sup> Une autorisation devra être demandée pour chaque point de vente en détail de tabac.
+<sup>1</sup> Une autorisation devra être demandée pour chaque point de vente en détail de produits du tabac et d'autres produits assimilables.
 
 <sup>2</sup> En particulier, une autorisation devra être sollicitée :
 
-- a. pour chaque local dans lequel ou à partir duquel s'effectue la vente en détail de tabac ;
-- b. pour chaque appareil automatique utilisé pour la vente en détail de tabac ;
-- c. pour la vente en détail de tabac par internet, lorsque celle-ci se fait depuis le Canton de Vaud ;
+- a. pour chaque local dans lequel ou à partir duquel s'effectue la vente en détail de produits du tabac et d'autres produits assimilables ;
+- b. pour chaque appareil automatique utilisé pour la vente en détail de produits du tabac et d'autres produits assimilables ;
+- c. pour la vente en détail de produits du tabac et d'autres produits assimilables par internet, lorsque celle-ci se fait depuis le Canton de Vaud ;
 - d. pour chaque point de vente temporaire exploité à l'occasion d'une manifestation.
 
 <sup>3</sup> Les autres dispositions de la présente loi relatives aux distributeurs automatiques sont réservées.
 
-###### Art. 66h Vente de tabac par appareils automatiques[^113]
+###### Art. 66h Vente de tabac par appareils automatiques[^114]
 
-<sup>1</sup> Est interdite la vente de tabac par le biais d'appareils automatiques aux endroits accessibles au public, à l'exception des appareils placés à l'intérieur des établissements surveillés par leur exploitant.
+<sup>1</sup> Est interdite la vente de produits du tabac et d'autres produits assimilables par le biais d'appareils automatiques aux endroits accessibles au public, à l'exception des appareils placés à l'intérieur des établissements qui nécessitent l'obtention d'une licence au sens de la législation sur les auberges et débits de boissons[^35] (LADB) surveillés par leur exploitant. La vente par le biais de ces appareils est cependant interdite aux mineurs.
 
-###### Art. 66i Interdiction de remise et de vente de tabac[^114]
+###### Art. 66i Interdiction de remise et de vente de produits du tabac, de cigarettes électroniques et de produits assimilables[^115]
 
 <sup>1</sup> Sont interdites :
 
-- a. la remise ou la vente de tabac à une personne mineure ;
-- b. la remise ou la vente de tabac à une personne majeure, s'il y a lieu de penser que celle-ci s'en procure pour une personne mineure.
+- a. la remise ou la vente à une personne mineure de produits du tabac, d'autres produits à fumer à base de plantes, de cigarettes électroniques (avec ou sans nicotine), d'autres produits nicotinés (à l'exception des produits soumis à la loi fédérale sur les produits thérapeutiques[^108]), des produits assimilables ainsi que des objets qui forment une unité fonctionnelle avec ces produits ;
+- b. la remise ou la vente de ces produits à une personne majeure, s'il y a lieu de penser que celle-ci s'en procure pour une personne mineure.
 
 <sup>2</sup> Le personnel de vente contrôle l'âge des clients et clientes. Il peut à cette fin exiger la présentation d'une pièce d'identité.
 
-###### Art. 66j Protection de la jeunesse[^115]
+###### Art. 66j Protection de la jeunesse[^116]
 
-<sup>1</sup> Le titulaire d'une autorisation de vente en détail de tabac doit apposer un avis pour la protection de la jeunesse, bien en évidence :
+<sup>1</sup> Le titulaire d'une autorisation de vente en détail de produits du tabac et d'autres produits assimilables doit apposer un avis pour la protection de la jeunesse, bien en évidence :
 
-- a. au rayon des cigarettes ;
+- a. au rayon des cigarettes et des autres produits assimilables ;
 - b. à proximité immédiate de la caisse de son point de vente ;
 - c. sur chaque appareil automatique ;
-- d. sur chaque page de son site internet dédiée à la vente de tabac.
+- d. sur chaque page de son site internet dédiée à la vente de produits du tabac et d'autres produits assimilables.
 
 <sup>2</sup> Cet avis doit rappeler que :
 
-- a. la vente de tabac aux personnes de moins de 18 ans révolus est interdite ;
-- b. la remise de tabac aux personnes de moins de 18 ans révolus est interdite ;
+- a. la vente de produits du tabac et d'autres produits assimilables aux personnes de moins de 18 ans révolus est interdite ;
+- b. la remise de produits du tabac et d'autres produits assimilables aux personnes de moins de 18 ans révolus est interdite.
 - c. les contrevenants s'exposent à des sanctions pénales.
 
-###### Art. 66k Surveillance et droit d'inspection[^116]
+###### Art. 66k Surveillance et droit d'inspection[^117]
 
-<sup>1</sup> La surveillance des points de vente en détail de tabac est exercée par la municipalité. La police peut être requise à cet effet.
+<sup>1</sup> La surveillance des points de vente en détail de produits du tabac et d'autres produits assimilables est exercée par la municipalité. La police peut être requise à cet effet.
 
-<sup>2</sup> La municipalité, la police ou les employés communaux désignés à cet effet par la municipalité ont, en tout temps, le droit d'inspecter les commerces soumis à autorisation de vente en détail de tabac et les locaux attenants.
+<sup>2</sup> La municipalité, la police ou les employés communaux désignés à cet effet par la municipalité ont, en tout temps, le droit d'inspecter les commerces soumis à autorisation de vente en détail de produits du tabac et d'autres produits assimilables et les locaux attenants.
 
 <sup>3</sup> Toute intervention faisant l'objet d'un rapport, doit être signalée dans les meilleurs délais à la préfecture, par l'envoi d'une copie dudit rapport.
 
-###### Art. 66l Emolument de délivrance de l'autorisation[^117]
+###### Art. 66l Emolument de délivrance de l'autorisation[^118]
 
-<sup>1</sup> Le Conseil d'Etat fixe par voie règlementaire le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail de l'administration occasionné par la délivrance des autorisations pour la vente en détail de tabac.
+<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail de l'administration occasionné par la délivrance des autorisations pour la vente en détail de produits du tabac et d'autres produits assimilables.
 
-###### Art. 66m Emolument de surveillance[^118]
+###### Art. 66m Emolument de surveillance[^119]
 
-<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail des administrations communales et cantonale occasionné par la surveillance ordinaire des points de vente en détail de tabac.
+<sup>1</sup> Le Conseil d'Etat fixe par voie réglementaire le tarif des émoluments destinés à couvrir les frais effectifs relatifs au travail des administrations communales et cantonale occasionné par la surveillance ordinaire des points de vente en détail de produits du tabac et d'autres produits assimilables.
 
-###### Art. 66n Interdiction temporaire de vente[^119]
+###### Art. 66n Interdiction temporaire de vente[^120]
 
-<sup>1</sup> La préfecture peut prononcer une interdiction de vendre en détail du tabac pour une durée de dix jours à six mois en cas d'infraction, grave ou réitérée, aux dispositions des législations fédérales, cantonales, et communales en rapport avec la vente en détail de tabac ou la lutte contre le tabagisme.
+<sup>1</sup> La préfecture peut prononcer une interdiction de vendre en détail des produits du tabac et d'autres produits assimilables pour une durée de dix jours à six mois en cas d'infraction, grave ou réitérée, aux dispositions des législations fédérales, cantonales, et communales en rapport avec la vente en détail de produits du tabac et d'autres produits assimilables ou la lutte contre le tabagisme.
 
-## Chapitre IV Autorisation délivrée par la commune ou l'association de communes[^120]
+## Chapitre IV Autorisation délivrée par la commune ou l'association de communes[^121]
 
 ### Section I Commerce d'occasions
 
@@ -741,7 +745,7 @@ décrète
 
 <sup>1</sup> L'exploitation de distributeurs et d'appareils automatiques de marchandises et de prestations de services, mis à disposition du public contre finance, dans un lieu accessible au public est soumise à l'obtention préalable d'une autorisation délivrée par la commune du lieu de situation.
 
-<sup>2</sup> La loi sur les auberges et les débits de boissons[^35] , la loi fédérale sur les denrées alimentaires et les objets usuels[^121] et la loi fédérale sur les jeux de hasard et les maisons de jeu[^122] sont réservées.
+<sup>2</sup> La loi sur les auberges et les débits de boissons[^35] , la loi fédérale sur les denrées alimentaires et les objets usuels[^122] et la loi fédérale sur les jeux de hasard et les maisons de jeu[^123] sont réservées.
 
 <sup>3</sup> Le règlement[^54] fixe les modalités d'application.
 
@@ -749,15 +753,15 @@ décrète
 
 <sup>1</sup> Les appareils et distributeurs automatiques de timbres-poste, de titres de transports publics ou mis gratuitement à disposition du public, les parcomètres, ne sont pas soumis à autorisation.
 
-###### Art. 73 Vente de tabac[^123]
+###### Art. 73 Vente de tabac[^124]
 
-<sup>1</sup> Les articles 66a et suivants sont applicables à la vente de tabac par le biais d'appareils automatiques.
+<sup>1</sup> Les articles 66a et suivants sont applicables à la vente de produits du tabac et d'autres produits assimilables par le biais d'appareils automatiques.
 
-###### Art. 74 …[^124]
+###### Art. 74 …[^125]
 
-### Section III TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL[^125]
+### Section III TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL[^126]
 
-###### Art. 74a Principe[^126]
+###### Art. 74a Principe[^127]
 
 <sup>1</sup> Les communes ou associations de communes définissent pour leur territoire les modalités de l'utilisation accrue du domaine public par les taxis.
 
@@ -775,27 +779,27 @@ décrète
 
 <sup>6</sup> Outre l'usage accru du domaine public, les taxis autorisés peuvent prétendre à l'utilisation de l'enseigne " taxi ". Seuls les taxis peuvent prétendre au droit de sillonner les rues à la recherche de clients et de prendre en charge ceux qui les hèlent si le règlement communal le prévoit.
 
-# Titre IIIbis Activités économiques soumises à annonce[^127]
+# Titre IIIbis Activités économiques soumises à annonce[^128]
 
-## Chapitre I Location ou sous-location d'hébergement de brève durée[^128]
+## Chapitre I Location ou sous-location d'hébergement de brève durée[^129]
 
-###### Art. 74b Définition[^129]
+###### Art. 74b Définition[^130]
 
 <sup>1</sup> Constitue une location ou une sous-location d'un hébergement, au sens de l'article 4a, alinéa 1 et du présent chapitre, la mise à disposition de tout ou partie d'un logement contre rémunération, à compter d'une nuitée au minimum.
 
 <sup>2</sup> La location ou la sous-location est de brève durée lorsqu'elle porte sur une période pour laquelle l'hôte résidant n'est pas soumis à l'obligation de déclarer son arrivée à la commune concernée en application de la législation sur le contrôle des habitants.
 
-###### Art. 74c Obligations du loueur[^130]
+###### Art. 74c Obligations du loueur[^131]
 
 <sup>1</sup> La personne physique ou morale qui met en location ou en sous-location un hébergement s'annonce au moins dix jours avant la première nuitée auprès de la commune du lieu de situation du logement et lui communique les données nécessaires à la tenue du Registre des loueurs.
 
-<sup>2</sup> En particulier, le loueur fournira l'avis donné au bailleur et prescrit par l'article 262 CO[^2], ainsi que toute information utile sur le respect du délai et des exigences posées par l'article 15, alinéa 2 RLPPL[^131].
+<sup>2</sup> En particulier, le loueur fournira l'avis donné au bailleur et prescrit par l'article 262 CO[^2], ainsi que toute information utile sur le respect du délai et des exigences posées par l'article 15, alinéa 2 RLPPPL[^132].
 
 <sup>3</sup> Le loueur tient un registre permettant le contrôle des personnes hébergées (copie d'une pièce d'identité ou d'un passeport) et mentionnant les périodes précises d'hébergement (dates d'arrivée et de départ).
 
 <sup>4</sup> Le loueur remet chaque mois une copie du registre prévu à l'alinéa 3 à l'autorité communale compétente. Pour le surplus, le règlement fixe les modalités.
 
-###### Art. 74d Registre des loueurs[^132]
+###### Art. 74d Registre des loueurs[^133]
 
 <sup>1</sup> Les communes tiennent un registre répertoriant les personnes physiques ou morales mettant en location ou en sous-location un hébergement situé sur leur territoire, sous réserve des exceptions définies à l'article 74e.
 
@@ -810,7 +814,7 @@ décrète
 
 <sup>4</sup> Les règles applicables en matière de protection des données sont réservées.
 
-###### Art. 74e Exception[^133]
+###### Art. 74e Exception[^134]
 
 <sup>1</sup> Les établissements soumis à licence en application de la législation sur les auberges et débits de boissons ne sont pas soumis aux obligations définies par les articles 74c et 74d.
 
@@ -875,7 +879,7 @@ décrète
 
 ## Section II Indication des prix
 
-###### Art. 84 Compétence cantonale[^134]
+###### Art. 84 Compétence cantonale[^135]
 
 <sup>1</sup> Le département :
 
@@ -883,7 +887,7 @@ décrète
 - b. est compétent pour dénoncer toute infraction à l'ordonnance fédérale sur l'indication des prix (ci-après : OIP[^9]) ;
 - c. adresse copie de ses décisions et rapports de dénonciation aux communes concernées.
 
-###### Art. 85 Tâches communales[^135]
+###### Art. 85 Tâches communales[^136]
 
 <sup>1</sup> Les communes sont chargées de :
 
@@ -912,9 +916,9 @@ décrète
 
 <sup>1</sup> Seules les personnes autorisées par la législation sanitaire peuvent pratiquer le magnétisme, le somnambulisme, l'hypnotisme ou d'autres techniques s'appuyant sur des capacités thérapeutiques ou de modification du psychisme d'autrui.
 
-## Section V Solariums[^136]
+## Section V Solariums[^137]
 
-###### Art. 88a Protection des mineurs[^137]
+###### Art. 88a Protection des mineurs[^138]
 
 <sup>1</sup> La mise à dispositions des mineurs d'appareils de bronzage (solariums) est interdite.
 
@@ -922,17 +926,17 @@ décrète
 
 <sup>3</sup> Celui qui met à disposition du public des appareils de bronzage (solariums) est tenu d'apposer, en nombre suffisant, à l'entrée et à proximité immédiate des appareils, un affichage rappelant que l'utilisation de tels appareils est interdite aux mineurs.
 
-###### Art. 88b Devoir d'information[^138]
+###### Art. 88b Devoir d'information[^139]
 
 <sup>1</sup> Celui qui met à disposition du public des appareils de bronzage (solariums) doit veiller à fournir, de manière appropriée et aisément compréhensible, tous les renseignements nécessaires concernant les risques liés à ces appareils et leur utilisation adéquate.
 
 <sup>2</sup> Le Conseil d'Etat précise, par voie réglementaire, le contenu et les exigences minimums des renseignements à fournir en application de l'alinéa premier du présent article.
 
-###### Art. 88c Publicité[^139]
+###### Art. 88c Publicité[^140]
 
 <sup>1</sup> Toute publicité pour des appareils de bronzage (solariums) doit rappeler les risques liés à ces appareils, ainsi que l'interdiction faite aux mineurs d'utiliser lesdits appareils.
 
-###### Art. 88d Tâches communales[^140]
+###### Art. 88d Tâches communales[^141]
 
 <sup>1</sup> Les communes sont chargées de :
 
@@ -940,9 +944,9 @@ décrète
 - b. adresser des avertissements aux contrevenants ;
 - c. dénoncer toute infraction à l'interdiction de mettre des solariums à dispositions des mineurs.
 
-# Titre IVbis Protection des données[^141]
+# Titre IVbis Protection des données[^142]
 
-###### Art. 88e Traitement des données[^142]
+###### Art. 88e Traitement des données[^143]
 
 <sup>1</sup> Pour accomplir les tâches qui leur incombent de par la présente loi, les autorités cantonales et communales compétentes peuvent traiter des données personnelles nécessaires à l'accomplissement de leurs tâches de délivrance d'autorisation ou de surveillance, y compris des données sensibles et des profils de personnalité.
 
@@ -957,7 +961,7 @@ décrète
 
 <sup>4</sup> Les autorités cantonales et communales compétentes sont autorisées à s'échanger les données collectées en application de la présente loi, y compris les données sensibles, dans le cadre de l'accomplissement de leurs tâches.
 
-###### Art. 88f Transmission des données[^143]
+###### Art. 88f Transmission des données[^144]
 
 <sup>1</sup> Les autorités chargées de l'exécution de la présente loi s'assistent mutuellement dans l'accomplissement de leurs tâches. Elles se communiquent les données personnelles, y compris sensibles, dont elles ont besoin et s'accordent, sur demande, le droit de consulter les dossiers.
 
@@ -965,7 +969,7 @@ décrète
 
 <sup>3</sup> Les autorités tierces peuvent, sur demande, se voir communiquer des données personnelles, y compris sensibles, nécessaires à l'accomplissement de leurs tâches légales.
 
-###### Art. 88g Dispositions d'exécution[^144]
+###### Art. 88g Dispositions d'exécution[^145]
 
 <sup>1</sup> Le règlement d'application[^99] de la présente loi fixe des dispositions d'exécution. Il définit en particulier :
 
@@ -980,7 +984,7 @@ décrète
 
 ## Section I En général
 
-###### Art. 89 Principe[^145]
+###### Art. 89 Principe[^146]
 
 <sup>1</sup> La police des activités économiques soumises à autorisation ou à annonce est exercée par la commune.
 
@@ -998,9 +1002,9 @@ décrète
 
 <sup>2</sup> Les communes peuvent percevoir selon leurs règlements des émoluments permettant de couvrir les frais effectifs relatifs au travail administratif engendré par la surveillance, le contrôle, les avertissements, les rapports et les dénonciations concernant les activités régies par la loi.
 
-###### Art. 92 Recours[^146]
+###### Art. 92 Recours[^147]
 
-<sup>1</sup> Les décisions cantonales et communales prises en application de la présente loi peuvent faire l'objet de recours auprès du Tribunal cantonal, conformément à la loi sur la procédure administrative[^147].
+<sup>1</sup> Les décisions cantonales et communales prises en application de la présente loi peuvent faire l'objet de recours auprès du Tribunal cantonal, conformément à la loi sur la procédure administrative[^148].
 
 <sup>2</sup> …
 
@@ -1024,25 +1028,25 @@ décrète
 
 <sup>2</sup> Elle établit un procès-verbal lors de chaque audition.
 
-###### Art. 96 …[^148]
+###### Art. 96 …[^149]
 
 ###### Art. 97 Gains illicites
 
-<sup>1</sup> Au surplus, les dispositions du Code pénal[^149] sur la confiscation sont applicables au gain illicite.
+<sup>1</sup> Au surplus, les dispositions du Code pénal[^150] sur la confiscation sont applicables au gain illicite.
 
-###### Art. 98 …[^150]
+###### Art. 98 …[^151]
 
-## Section III Achats tests[^151]
+## Section III Achats tests[^152]
 
-###### Art. 98a Principe[^152]
+###### Art. 98a Principe[^153]
 
 <sup>1</sup> Des achats tests peuvent être organisés par les autorités cantonales et communales chargées de vérifier le respect de l'âge légal de remise ou d'accès à une prestation ou un service, notamment pour :
 
-- a. le tabac ;
+- a. les produits du tabac, les autres produits à fumer à base de plantes, les cigarettes électroniques (avec ou sans nicotine), les autres produits nicotinés (à l'exception des produits soumis à la loi fédérale sur les produits thérapeutiques[^108]), les produits assimilables ainsi que les objets qui forment une unité fonctionnelle avec ces produits ;
 - b. les solariums ;
 - c. les films ou les jeux-vidéos.
 
-###### Art. 98b Utilisation des résultats[^153]
+###### Art. 98b Utilisation des résultats[^154]
 
 <sup>1</sup> Les résultats des achats tests ne peuvent être utilisés dans des procédures pénales et administratives que si :
 
@@ -1053,7 +1057,7 @@ décrète
 - e. aucune mesure n'a été prise pour dissimuler l'âge réel des adolescents ;
 - f. les achats tests ont été immédiatement protocolés et documentés.
 
-###### Art. 98c Dispositions particulières[^154]
+###### Art. 98c Dispositions particulières[^155]
 
 <sup>1</sup> Le Conseil d'Etat règle en particulier :
 
@@ -1066,7 +1070,7 @@ décrète
 
 # Titre VI Dispositions pénales et poursuite des infractions
 
-###### Art. 99 Sanction[^155]
+###### Art. 99 Sanction[^156]
 
 <sup>1</sup> Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution[^99], ainsi que les contraventions aux décisions prises et aux ordres donnés par les autorités compétentes en application de la présente loi ou de ses règlements d'exécution, sont punies de l'amende jusqu'à Fr. 20'000.-, conformément à la loi sur les contraventions.
 
@@ -1098,7 +1102,7 @@ décrète
 
 <sup>2</sup> Un délai de deux ans dès l'entrée en vigueur de la présente loi est prévu pour la mise en oeuvre des dispositions relatives aux accompagnateurs en montagne.
 
-###### Art. 101a Dispositions transitoires de la loi du 12 mars 2019[^156]
+###### Art. 101a Dispositions transitoires de la loi du 12 mars 2019[^157]
 
 <sup>1</sup> Le registre des autorisations prévu à l'article 62g est mis en oeuvre dans un délai de deux ans dès l'entrée en vigueur de la loi du 12 mars 2019.
 
@@ -1140,7 +1144,7 @@ décrète
 [^10]: Historique: Modif. 6 du 08.12.2015 (Introduction Al. 2; entrée en vigueur au 01.01.2016)
 [^11]: Historique: Modif. 9 du 15.03.2022 (Modification Al. 1; entrée en vigueur au 01.07.2022)
 [^12]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 2; entrée en vigueur au 01.11.2014) / Modif. 6 du 08.12.2015 (Abrogation Al. 2; entrée en vigueur au 01.01.2016)
-[^13]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 a,b,c; entrée en vigueur au 01.11.2014; Abrogation Al. 1 d,f; entrée en vigueur au 01.11.2014; Introduction Al. 1 l; entrée en vigueur au 01.11.2014) / Modif. 7 du 12.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Introduction Al. 1, m; entrée en vigueur au 01.01.2020) / Modif. 10 du 21.11.2023 (Modification Al. 1, l; entrée en vigueur au 15.07.2024; Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024)
+[^13]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 a,b,c; entrée en vigueur au 01.11.2014; Abrogation Al. 1 d,f; entrée en vigueur au 01.11.2014; Introduction Al. 1 l; entrée en vigueur au 01.11.2014) / Modif. 7 du 12.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Introduction Al. 1, m; entrée en vigueur au 01.01.2020) / Modif. 10 du 21.11.2023 (Modification Al. 1, l; entrée en vigueur au 15.07.2024)
 [^14]: Loi fédérale du 17.12.2010 sur les guides de montagne et les organisateurs d'autres activités à risques (RS 935.91)
 [^15]: Historique: Modif. 9 du 15.03.2022 (Introduction tArt; entrée en vigueur au 01.07.2022; Introduction Al. 1; entrée en vigueur au 01.07.2022; Introduction Art. 4a; entrée en vigueur au 01.07.2022)
 [^16]: Loi fédérale du 06.10.1995 sur le marché intérieur (RS 943.02)
@@ -1233,62 +1237,62 @@ décrète
 [^103]: Historique: Modif. 5 du 03.06.2014 (Modification ; entrée en vigueur au 01.01.2016)
 [^104]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.01.2016)
 [^105]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.01.2016)
-[^106]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66a; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024)
+[^106]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66a; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1-2; entrée en vigueur au 15.07.2024)
 [^107]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66b; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 2, a; entrée en vigueur au 15.07.2024)
-[^108]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66c; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^109]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66d; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^110]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66e; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^111]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66f; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
-[^112]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66g; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 2, a-c; entrée en vigueur au 15.07.2024)
-[^113]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66h; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^114]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66i; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
-[^115]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66j; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 1, a,d; entrée en vigueur au 15.07.2024; Modification Al. 2, a-b; entrée en vigueur au 15.07.2024)
-[^116]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66k; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024)
-[^117]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66l; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^118]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66m; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^119]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66n; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^120]: Historique: Modif. 7 du 12.03.2019 (Modification ; entrée en vigueur au 01.01.2020)
-[^121]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
-[^122]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
-[^123]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024)
-[^124]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 74; entrée en vigueur au 01.11.2014)
-[^125]: Historique: Modif. 7 du 12.03.2019 (Introduction ; entrée en vigueur au 01.01.2020)
-[^126]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 74a; entrée en vigueur au 01.01.2020)
-[^127]: Historique: Modif. 9 du 15.03.2022 (Introduction ; entrée en vigueur au 01.07.2022)
+[^108]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux, RS 812.21
+[^109]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66c; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^110]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66d; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^111]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66e; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^112]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66f; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
+[^113]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66g; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 2, a-c; entrée en vigueur au 15.07.2024)
+[^114]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66h; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^115]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66i; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
+[^116]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66j; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024; Modification Al. 1, a,d; entrée en vigueur au 15.07.2024; Modification Al. 2, a-b; entrée en vigueur au 15.07.2024)
+[^117]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66k; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1-2; entrée en vigueur au 15.07.2024)
+[^118]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66l; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^119]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66m; entrée en vigueur au 01.01.2016) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^120]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 66n; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^121]: Historique: Modif. 7 du 12.03.2019 (Modification ; entrée en vigueur au 01.01.2020)
+[^122]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
+[^123]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[^124]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^125]: Historique: Modif. 5 du 03.06.2014 (Abrogation Art. 74; entrée en vigueur au 01.11.2014)
+[^126]: Historique: Modif. 7 du 12.03.2019 (Introduction ; entrée en vigueur au 01.01.2020)
+[^127]: Historique: Modif. 7 du 12.03.2019 (Introduction Art. 74a; entrée en vigueur au 01.01.2020)
 [^128]: Historique: Modif. 9 du 15.03.2022 (Introduction ; entrée en vigueur au 01.07.2022)
-[^129]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74b; entrée en vigueur au 01.07.2022)
-[^130]: Historique: Modif. 9 du 15.03.2022 (Introduction tArt; entrée en vigueur au 01.07.2022; Introduction Al. 1-4; entrée en vigueur au 01.07.2022; Introduction Art. 74c; entrée en vigueur au 01.07.2022)
-[^131]: Règlement du 25.10.2017 d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (BLV 840.15.1)
-[^132]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74d; entrée en vigueur au 01.07.2022)
-[^133]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74e; entrée en vigueur au 01.07.2022)
-[^134]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014)
-[^135]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 b; entrée en vigueur au 01.11.2014)
-[^136]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.11.2014)
-[^137]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88a; entrée en vigueur au 01.11.2014)
-[^138]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88b; entrée en vigueur au 01.11.2014)
-[^139]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88c; entrée en vigueur au 01.11.2014)
-[^140]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88d; entrée en vigueur au 01.11.2014)
-[^141]: Historique: Modif. 8 du 11.12.2019 (Introduction ; entrée en vigueur au 01.03.2020)
-[^142]: Historique: Modif. 8 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1-4; entrée en vigueur au 01.03.2020; Introduction Art. 88e; entrée en vigueur au 01.03.2020)
-[^143]: Historique: Modif. 8 du 11.12.2019 (Introduction Art. 88f; entrée en vigueur au 01.03.2020)
-[^144]: Historique: Modif. 8 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1; entrée en vigueur au 01.03.2020; Introduction Art. 88g; entrée en vigueur au 01.03.2020)
-[^145]: Historique: Modif. 9 du 15.03.2022 (Modification Al. 1; entrée en vigueur au 01.07.2022)
-[^146]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009; Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014; Abrogation Al. 3; entrée en vigueur au 01.11.2014)
-[^147]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^148]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 96; entrée en vigueur au 01.01.2011)
-[^149]: Code pénal suisse du 21.12.1937, RS 311.0
-[^150]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 98; entrée en vigueur au 01.01.2011)
-[^151]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.11.2014)
-[^152]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98a; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Introduction Art. 66b, Al. 1bis,1ter; entrée en vigueur au 15.07.2024; Modification Al. 1, a; entrée en vigueur au 15.07.2024)
-[^153]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98b; entrée en vigueur au 01.11.2014)
-[^154]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98c; entrée en vigueur au 01.11.2014)
-[^155]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1,2; entrée en vigueur au 01.11.2014; Introduction Al. 3; entrée en vigueur au 01.11.2014)
-[^156]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-4; entrée en vigueur au 01.01.2020; Introduction Art. 101a; entrée en vigueur au 01.01.2020)
-[^157]: Loi du 01.09.2015 d'application de la législation fédérale sur la protection des animaux (BLV 922.05)
-[^158]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^159]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^160]: Voir loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (BLV 817.01)
-[^161]: Service de la statistique
-[^162]: Voir loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^163]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux, RS 812.21
+[^129]: Historique: Modif. 9 du 15.03.2022 (Introduction ; entrée en vigueur au 01.07.2022)
+[^130]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74b; entrée en vigueur au 01.07.2022)
+[^131]: Historique: Modif. 9 du 15.03.2022 (Introduction tArt; entrée en vigueur au 01.07.2022; Introduction Al. 1-4; entrée en vigueur au 01.07.2022; Introduction Art. 74c; entrée en vigueur au 01.07.2022)
+[^132]: Règlement du 25.10.2017 d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (BLV 840.15.1)
+[^133]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74d; entrée en vigueur au 01.07.2022)
+[^134]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 74e; entrée en vigueur au 01.07.2022)
+[^135]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014)
+[^136]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1 b; entrée en vigueur au 01.11.2014)
+[^137]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.11.2014)
+[^138]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88a; entrée en vigueur au 01.11.2014)
+[^139]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88b; entrée en vigueur au 01.11.2014)
+[^140]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88c; entrée en vigueur au 01.11.2014)
+[^141]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 88d; entrée en vigueur au 01.11.2014)
+[^142]: Historique: Modif. 8 du 11.12.2019 (Introduction ; entrée en vigueur au 01.03.2020)
+[^143]: Historique: Modif. 8 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1-4; entrée en vigueur au 01.03.2020; Introduction Art. 88e; entrée en vigueur au 01.03.2020)
+[^144]: Historique: Modif. 8 du 11.12.2019 (Introduction Art. 88f; entrée en vigueur au 01.03.2020)
+[^145]: Historique: Modif. 8 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.03.2020; Introduction Al. 1; entrée en vigueur au 01.03.2020; Introduction Art. 88g; entrée en vigueur au 01.03.2020)
+[^146]: Historique: Modif. 9 du 15.03.2022 (Modification Al. 1; entrée en vigueur au 01.07.2022)
+[^147]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009; Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.11.2014; Abrogation Al. 3; entrée en vigueur au 01.11.2014)
+[^148]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^149]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 96; entrée en vigueur au 01.01.2011)
+[^150]: Code pénal suisse du 21.12.1937, RS 311.0
+[^151]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 98; entrée en vigueur au 01.01.2011)
+[^152]: Historique: Modif. 5 du 03.06.2014 (Introduction ; entrée en vigueur au 01.11.2014)
+[^153]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98a; entrée en vigueur au 01.11.2014) / Modif. 10 du 21.11.2023 (Modification Al. 1, a; entrée en vigueur au 15.07.2024)
+[^154]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98b; entrée en vigueur au 01.11.2014)
+[^155]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 98c; entrée en vigueur au 01.11.2014)
+[^156]: Historique: Modif. 5 du 03.06.2014 (Modification Al. 1,2; entrée en vigueur au 01.11.2014; Introduction Al. 3; entrée en vigueur au 01.11.2014)
+[^157]: Historique: Modif. 7 du 12.03.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-4; entrée en vigueur au 01.01.2020; Introduction Art. 101a; entrée en vigueur au 01.01.2020)
+[^158]: Loi du 01.09.2015 d'application de la législation fédérale sur la protection des animaux (BLV 922.05)
+[^159]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^160]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^161]: Voir loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (BLV 817.01)
+[^162]: Service de la statistique
+[^163]: Voir loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^164]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
