@@ -4,8 +4,8 @@ sr: "0.232.111.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/681_679_680"
 title: "Stockholmer Zusatzvereinbarung vom 14. Juli 1967 zum Madrider Abkommen über die Unterdrückung falscher oder irreführender Herkunftsangaben auf Waren"
 lang: "de"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/681_679_680/20160301/de/xml/fedlex-data-admin-ch-eli-cc-1970-681_679_680-20160301-de-xml-4.xml"
+version: "2024-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/681_679_680/20240715/de/xml/fedlex-data-admin-ch-eli-cc-1970-681_679_680-20240715-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **1970** 681; BBl **1968** II 897
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Stockholmer Zusatzvereinbarung vom 14. Juli 1967
 
@@ -21,7 +21,7 @@ zum Madrider Abkommen über die Unterdrückung<br>falscher oder irreführender H
 
 Abgeschlossen in Stockholm am 14. Juli 1967<br>Von der Bundesversammlung genehmigt am 2. Dezember 1969[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970<br>In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 1. März 2016)
+(Stand am 15. Juli 2024)
 
 ###### Art. 1 [Übertragung der Aufgaben der Verwahrstelle hinsichtlich<br>des Madrider Abkommens]
 
@@ -69,7 +69,7 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich der Zusatzvereinbarung am 1. März 2016
+Geltungsbereich am 15. Juli 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -89,6 +89,7 @@ Geltungsbereich der Zusatzvereinbarung am 1. März 2016
 | Liechtenstein | 21. Februar | 1972 | 25. Mai | 1972 |
 | Moldau | 5. Januar | 2001 B | 5. April | 2001 |
 | Monaco | 27. Juni | 1975 | 4. Oktober | 1975 |
+| Montenegro | 4. Dezember | 2006 N | 3. Juni | 2006 |
 | San Marino | 26. März | 1991 B | 26. Juni | 1991 |
 | Schweden | 12. August | 1969 | 26. April | 1970 |
 | Schweiz | 26. Januar | 1970 | 26. April | 1970 |
@@ -99,7 +100,7 @@ Geltungsbereich der Zusatzvereinbarung am 1. März 2016
 | Ungarn | 18. Dezember | 1969 | 26. April | 1970 |
 | Vereinigtes Königreich | 26. Februar | 1969 | 26. April | 1970 |
 
-[^1]: Übersetzung des französischen Originaltexts. Die Artikel der vorliegenden Zusatzvereinb. wurden mit Überschriften versehen, um die Lektüre des Text zu erleichtern.
+[^1]: Die Artikel der vorliegenden Zusatzvereinb. wurden mit Überschriften versehen, um die Lektüre des Text zu erleichtern.
 [^2]: Art. 1 Ziff. 4 des BB vom 2. Dez. 1969 (AS 1970 600)
 [^3]: [AS 12 1008]
 [^4]: [BS 11 965]

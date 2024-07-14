@@ -4,8 +4,8 @@ sr: "0.232.111.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/681_679_680"
 title: "Atto aggiuntivo di Stoccolma del 14 luglio 1967 all'Accordo di Madrid sulla repressione delle false o ingannevoli indicazioni di provenienza"
 lang: "it"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/681_679_680/20160301/it/xml/fedlex-data-admin-ch-eli-cc-1970-681_679_680-20160301-it-xml-4.xml"
+version: "2024-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/681_679_680/20240715/it/xml/fedlex-data-admin-ch-eli-cc-1970-681_679_680-20240715-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Atto aggiuntivo di Stoccolma<br>del 14 luglio 1967 all’Accordo di Madrid<br>su
 
 Conchiuso a Stoccolma il 14 luglio 1967<br>Approvato dall’Assemblea federale il 2 dicembre 1969[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970<br>Entrato in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 1° marzo 2016)
+(Stato 15 luglio 2024)
 
 ###### Art. 1 [Trasferimento delle funzioni di depositario per quanto concerne l’accordo di Madrid][^2]
 
@@ -67,9 +67,9 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 (Seguono le firme)
 
-Campo d’applicazione il 1° marzo 2016
+Campo d’applicazione il 15 luglio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 24 marzo | 1972 A | 5 luglio | 1972 |
 | Bosnia ed Erzegovina | 22 marzo | 2013 A | 22 giugno | 2013 |
@@ -88,6 +88,7 @@ Campo d’applicazione il 1° marzo 2016
 | Liechtenstein | 21 febbraio | 1972 | 25 maggio | 1972 |
 | Moldova | 5 gennaio | 2001 A | 5 aprile | 2001 |
 | Monaco | 27 giugno | 1975 | 4 ottobre | 1975 |
+| Montenegro | 4 dicembre | 2006 S | 3 giugno | 2006 |
 | Regno Unito | 26 febbraio | 1969 | 26 aprile | 1970 |
 | San Marino | 26 marzo | 1991 A | 26 giugno | 1991 |
 | Serbia | 18 febbraio | 2000 A | 18 maggio | 2000 |
