@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "220.111"
 title: "Verordnung über die vorübergehende Anpassung der Zuständigkeitsordnung in Strafsachen"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230926/de"
+version: "2024-07-15"
+source: "https://www.lexfind.ch/tolv/255155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34316"
 format: "pdf-layout"
 ---
@@ -21,11 +21,11 @@ beschliesst:
 
 # I.
 
-###### § 1 Zuständigkeit des Strafgerichts
+###### § 1[^3] Zuständigkeit des Strafgerichts
 
 <sup>1</sup> Das Strafgericht beurteilt Anklagen wegen:
 
-- a) Verbrechen. Davon ausgenommen sind Art. 90 Abs. 3 und 4 des Strassenverkehrsgesetzes[^3], Art. 134, 135 Abs. 1 Satz 2, 229 Abs. 1, 230 Ziff. 1, 197 Abs. 4 Satz 2, 234 Abs. 1, 251 Ziff. 1, 253, 254, 303 Ziff. 1 und 318 Ziff. 1 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB)[^4] sowie folgende Tatbestände bei einem Deliktsbetrag von weniger als Fr. 12 000.--:
+- a) Verbrechen. Davon ausgenommen sind Art. 90 Abs. 3 und 4 des Strassenverkehrsgesetzes[^4], Art. 134, 135 Abs. 1 Satz 2, 229 Abs. 1, 230 Ziff. 1, 197 Abs. 4 Satz 2, 234 Abs. 1, 251 Ziff. 1, 253, 254, 303 Ziff. 1 und 318 Ziff. 1 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB)[^5] sowie folgende Tatbestände bei einem Deliktsbetrag von weniger als Fr. 12 000.--:
   - – Veruntreuung (Art. 138 Ziff. 1 StGB)
   - – Diebstahl (Art. 139 Ziff. 1 und Ziff. 4 StGB)
   - – Unrechtmässige Entziehung von Energie (Art. 142 Abs. 2 StGB)
@@ -48,9 +48,7 @@ beschliesst:
   - – Verfügung über mit Beschlag belegte Vermögenswerte (Art. 169 StGB)
   - – Erschleichung eines gerichtlichen Nachlassvertrages (Art. 170 StGB)
   - – Sexuelle Handlungen mit Kindern (Art. 187 Ziff. 4 StGB)
-  - – Sexuelle Handlungen mit Abhängigen (Art. 188 Ziff. 1 StGB)
-  - – Sexuelle Handlungen mit Anstaltspfleglingen, Gefangenen, Beschuldigten (Art. 192 Abs. 1 StGB)
-  - – Ausnützung der Notlage (Art. 193 Abs. 1 StGB)
+  - – Sexueller Übergriff (Art. 189 Abs. 1 StGB)
   - – Brandstiftung (Art. 221 Abs. 3 StGB)
   - – Verursachung einer Explosion (Art. 223 Ziff. 1 Abs. 2 StGB)
   - – Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht (Art. 224 Abs. 2 StGB)
@@ -74,12 +72,13 @@ beschliesst:
 
 # II.
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2023 in Kraft.[^5]
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2023 in Kraft.[^6]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 27-9.
+[^1]: GS 27-9 mit Änderungen vom 2 Juli 2024 (GS 27-42).
 [^2]: SRSZ 231.110.
-[^3]: SR 741.01.
-[^4]: SR 311.0.
-[^5]: Abl 2023 1412.
+[^3]: Abs. 1 Bst. b Spiegelstrich 14 in der Fassung vom und Spiegelstriche 15 und 16 aufgehoben am 2. Juli 2024, Spiegelstriche 17 bis 35 werden zu Spiegelstrichen 15 bis 33.
+[^4]: SR 741.01.
+[^5]: SR 311.0.
+[^6]: Abl 2023 1412; Änderungen vom 2. Juli 2024 am 15. Juli 2024 (Abl 2024 1655) in Kraft getreten.
