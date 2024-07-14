@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Regolamento du 15 février 2021 dell’autorità di vigilanza sul Ministero pubblico della Confederazione"
 lang: "it"
-version: "2022-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20220215/it/xml/fedlex-data-admin-ch-eli-cc-2021-177-20220215-it-xml-7.xml"
+version: "2024-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20240715/it/xml/fedlex-data-admin-ch-eli-cc-2021-177-20240715-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Regolamento<br>dell’autorità di vigilanza sul Ministero pubblico<br>della Confederazione
 
-del 15 febbraio 2021 (Stato 15 febbraio 2022)
+del 15 febbraio 2021 (Stato 15 luglio 2024)
 
 L’autorità di vigilanza sul Ministero pubblico della Confederazione <br>(autorità di vigilanza),
 
@@ -227,11 +227,13 @@ La segreteria adempie in particolare i seguenti compiti:
 
 <sup>2</sup> L’autorità di vigilanza informa inoltre periodicamente o quando necessario il pubblico in merito a importanti attività e risultati.
 
+<sup>3</sup> L’autorità di vigilanza ha un proprio sito Internet. Vi pubblica tutte le informazioni rilevanti in merito alle sue attività.[^10]
+
 # Sezione 7: Disposizioni finali
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-Il regolamento del 4 novembre 2010<sup>[^10]</sup> dell’autorità di vigilanza sul Ministero pubblico della Confederazione è abrogato.
+Il regolamento del 4 novembre 2010<sup>[^11]</sup> dell’autorità di vigilanza sul Ministero pubblico della Confederazione è abrogato.
 
 ###### Art. 24
 
@@ -246,4 +248,5 @@ Il presente regolamento entra in vigore il 15 aprile 2021.
 [^7]: RS 172.220.1
 [^8]: Introdotto dal n. I della dec. dell’autorità di vigilanza del 22 nov. 2021, in vigore dal 15 feb. 2022 (RU 2022 10).
 [^9]: RS 312.0
-[^10]: [RU 2010 5801]
+[^10]: Introdotto dal n. I della dec. dell’autorità di vigilanza del 15 mag. 2024, in vigore dal 15 lug. 2024 (RU 2024 275).
+[^11]: [RU 2010 5801]
