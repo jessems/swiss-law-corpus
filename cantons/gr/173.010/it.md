@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.010"
 title: "Übergangsverordnung des Obergerichts"
 lang: "it"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239657/it"
+version: "2024-07-15"
+source: "https://www.lexfind.ch/tolv/245186/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34552"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.010
 
 Ordinanza transitoria del Tribunale d'appello (OTTA)
-del 13 febbraio 2024 (stato 1 giugno 2024)
+del 13 febbraio 2024 (stato 15 luglio 2024)
 
 emanata dal Tribunale d'appello il 13 febbraio 2024
 visti l'art. 51a cpv. 3 della Costituzione cantonale1) e l'art. 40 cpv. 2 lett. a, art. 43
@@ -466,7 +466,7 @@ Nella competenza della conferenza dei presidenti rientrano in particolare i segu
 affari:
 a)
 nomina dei cinque membri della commissione amministrativa ampliata
-(art. 117 cpv. 2 della legge sull'organizzazione giudiziaria1));
+(art. 117 cpv. 2 della legge sull'organizzazione giudiziaria4));
 b)
 designazione del tribunale regionale cui è annesso dal profilo amministrativo
 l'ufficio di coordinamento per i tribunali regionali;
@@ -487,7 +487,7 @@ Per la durata rimanente del periodo di carica i membri della conferenza dei pres
 Il presidente rappresenta la conferenza dei presidenti verso l'esterno e ne dirige le
 sedute. Esso convoca una seduta non appena occorre valutare un affare o almeno tre
 membri lo richiedono, in ogni caso almeno una volta all'anno.
-1)
+4)
 
 CSC 173.000
 
@@ -512,7 +512,7 @@ membri presenti. In caso di nomine decide la maggioranza dei voti dei membri pre
 Per la decisione in procedura per circolazione degli atti è necessaria l'unanimità;
 ogni membro può richiedere che si proceda a una deliberazione a voce.
 5
-Per il resto, per la decisione fa stato per analogia l'articolo 3 capoverso 2 della legge sull'organizzazione giudiziaria1).
+Per il resto, per la decisione fa stato per analogia l'articolo 3 capoverso 2 della legge sull'organizzazione giudiziaria5).
 
 3.8. UFFICIO DI COORDINAMENTO PER I TRIBUNALI
 REGIONALI *
@@ -537,7 +537,7 @@ partecipazione alle sedute della Commissione amministrativa ampliata del Tribuna
 e)
 partecipazione alla conferenza dei tribunali regionali, compresi la stesura del
 verbale e sostegno al presidente nella preparazione e nell'attuazione degli affari trattati in occasione della conferenza;
-1)
+5)
 
 10
 
@@ -595,6 +595,8 @@ Decisione
 21.05.2024
 21.05.2024
 21.05.2024
+30.05.2024
+30.05.2024
 
 12
 
@@ -607,6 +609,8 @@ Entrata in vigore
 01.06.2024
 01.06.2024
 01.06.2024
+15.07.2024
+15.07.2024
 
 Elemento
 atto normativo
@@ -617,9 +621,13 @@ Art. 21
 Titolo 3.8.
 Art. 22
 Art. 23
+Allegato 1
+Allegato 2
 
 Cambiamento
 prima versione
+introduzione
+introduzione
 introduzione
 introduzione
 introduzione
@@ -637,6 +645,8 @@ Rimando AGS
 2024-010
 2024-010
 2024-010
+2024-022
+2024-022
 
 173.010
 
@@ -650,6 +660,8 @@ Art. 21
 Titolo 3.8.
 Art. 22
 Art. 23
+Allegato 1
+Allegato 2
 
 Decisione
 13.02.2024
@@ -660,6 +672,8 @@ Decisione
 21.05.2024
 21.05.2024
 21.05.2024
+30.05.2024
+30.05.2024
 
 Entrata in vigore
 15.02.2024
@@ -670,9 +684,13 @@ Entrata in vigore
 01.06.2024
 01.06.2024
 01.06.2024
+15.07.2024
+15.07.2024
 
 Cambiamento
 prima versione
+introduzione
+introduzione
 introduzione
 introduzione
 introduzione
@@ -690,5 +708,85 @@ Rimando AGS
 2024-010
 2024-010
 2024-010
+2024-022
+2024-022
 
 13
+
+173.010-A1
+
+Allegato 1: Attribuzione dei giudici di pace
+(stato 15 luglio 2024)
+
+La Corte plenaria,
+il 30 maggio 2024, visti l'art. 22 cpv. 1 della legge sull’organizzazione giudiziaria1 e
+l'art. 7 cpv. 2 lett. e dell'ordinanza transitoria del Tribunale d’appello,
+ha deciso:
+I giudici di pace vengono attribuiti alla classe di funzione 22 con effetto al 1° gennaio
+2025.
+
+1
+Con decisione del 30 gennaio 2024, il Governo ha anticipato l’entrata in vigore dell’art. 22
+cpv. 1 della legge sull’organizzazione giudiziaria del 14 giugno 2022 al 1° febbraio 2024
+(cfr. AGS 2024-003).
+
+1
+
+173.010-A2
+
+Allegato 2: Determinazione del volume d’impiego dei
+giudici di pace
+(stato 15 luglio 2024)
+
+La Corte plenaria,
+il 30 maggio 2024, visto l’art. 7 cpv. 2 lett. j dell’ordinanza transitoria del Tribunale
+d’appello,
+ha deciso:
+Il volume d’impiego dei giudici di pace, incluso il tempo impiegato per la loro attività
+di presidente dell’autorità di conciliazione in materia di locazione, viene fissato, per
+il periodo di carica 2025–2028, come segue:
+Regione Albula
+
+12 %
+
+Regione Bernina
+
+7%
+
+Regione Engiadina Bassa/Val Müstair
+
+12 %
+
+Regione Imboden
+
+20 %
+
+Regione Landquart
+
+25 %
+
+Regione Maloja
+
+35 %
+
+Regione Moesa
+
+20 %
+
+Regione Plessur
+
+40 %
+
+Regione Prättigau/Davos
+
+30 %
+
+Regione Surselva
+
+20 %
+
+Regione Viamala
+
+15 %
+
+1
