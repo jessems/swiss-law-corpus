@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.010"
 title: "Übergangsverordnung des Obergerichts"
 lang: "rm"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239657/rm"
+version: "2024-07-15"
+source: "https://www.lexfind.ch/tolv/245186/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34552"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.010
 
 Ordinaziun transitorica da la Dretgira superiura (OTDS)
-dals 13-02-2024 (versiun dals 01-06-2024)
+dals 13-02-2024 (versiun dals 15-07-2024)
 
 Sa basond sin l'art. 51a al. 3 da la Constituziun chantunala 1) e sin l'art. 40 al. 2 lit. a
 sco era sin l'art. 43 da la Lescha davart l'organisaziun giudiziala2)
@@ -531,11 +531,11 @@ La Conferenza presidiala è cumpetenta en spezial per las suandantas fatschentas
 a)
 eleger las tschintg commembras e commembers da la Cumissiun
 administrativa extendida (art. 117 al. 2 da la Lescha davart l'organisaziun
-giudiziala1));
+giudiziala4));
 b)
 designar la dretgira regiunala, a la quala il Post da stab per las dretgiras
 regiunalas è affilià en reguard administrativ;
-1)
+4)
 
 DG 173.000
 
@@ -585,7 +585,7 @@ En la procedura da circulaziun dovri decisiuns unanimas per prender conclus;
 mintga commembra e commember po pretender ina tractativa a bucca.
 5
 Per prender conclus vala dal rest l'artitgel 3 alinea 2 da la Lescha davart
-l'organisaziun giudiziala1) tenor il senn.
+l'organisaziun giudiziala5) tenor il senn.
 
 3.8. POST DA STAB PER LAS DRETGIRAS REGIUNALAS *
 Art. 22 *
@@ -596,7 +596,7 @@ las dretgiras regiunalas in post da stab che las sustegna en connex cun la
 surveglianza dals uffizis da mediaziun e da las autoritads da mediaziun per
 dumondas da locaziun sco er en connex cun l'adempliment da lur incumbensas da
 l'administraziun giudiziala.
-1)
+5)
 
 10
 
@@ -696,6 +696,8 @@ Conclus
 21-05-2024
 21-05-2024
 21-05-2024
+30-05-2024
+30-05-2024
 
 Entrada en vigur
 15-02-2024
@@ -706,6 +708,8 @@ Entrada en vigur
 01-06-2024
 01-06-2024
 01-06-2024
+15-07-2024
+15-07-2024
 
 Element
 relasch
@@ -716,9 +720,13 @@ Art. 21
 Titel 3.8.
 Art. 22
 Art. 23
+Agiunta 1
+Agiunta 2
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
 integraziun
 integraziun
 integraziun
@@ -736,6 +744,8 @@ Publicaziun en la CUL
 2024-010
 2024-010
 2024-010
+2024-022
+2024-022
 
 13
 
@@ -751,6 +761,8 @@ Art. 21
 Titel 3.8.
 Art. 22
 Art. 23
+Agiunta 1
+Agiunta 2
 
 14
 
@@ -763,6 +775,8 @@ Conclus
 21-05-2024
 21-05-2024
 21-05-2024
+30-05-2024
+30-05-2024
 
 Entrada en vigur
 15-02-2024
@@ -773,9 +787,13 @@ Entrada en vigur
 01-06-2024
 01-06-2024
 01-06-2024
+15-07-2024
+15-07-2024
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
 integraziun
 integraziun
 integraziun
@@ -793,3 +811,85 @@ Publicaziun en la CUL
 2024-010
 2024-010
 2024-010
+2024-022
+2024-022
+
+173.010-A1
+
+Agiunta 1: Classificaziun da las mediaturas e dals
+mediaturs
+(Versiun dals 15 da fanadur 2024)
+
+La Dretgira superiura
+ha, ils 30 da matg 2024, sa basond sin l’art. 22 al. 1 da la Lescha davart l'organisaziun
+giudiziala1 e l'art. 7 al. 2 lit. e da l'Ordinaziun transitorica da la Dretgira superiura,
+concludì:
+Las mediaturas ed ils mediaturs vegnan classifitgads en la classa da funcziun 22 cun
+vigur a partir dal 1. da schaner 2025.
+
+1
+
+Cun la decisiun dals 30 da schaner 2024 ha la Regenza decidì da metter en vigur anticipadamain
+l'art. 22 al. 1 da la Lescha davart l'organisaziun giudiziala dals 14 da zercladur 2022 per il 1. da
+favrer 2024 (cf. CUL 2024-003).
+
+1
+
+173.010-A2
+
+Agiunta 2: Fixaziun dal grad d'occupaziun da las
+mediaturas e dals mediaturs
+(Versiun dals 15 da fanadur 2024)
+
+La Dretgira superiura
+ha, ils 30 da matg 2024, sa basond sin l’art. 7 al. 2 lit. j da l'Ordinaziun transitorica da
+la Dretgira superiura,
+concludì:
+Il grad d'occupaziun da las mediaturas e dals mediaturs, inclusiv lur expensas per
+l'activitad sco parsura da l'autoritad da mediaziun per dumondas da locaziun, importa
+per la perioda d'uffizi 2025–2028:
+Regiun Alvra
+
+12 %
+
+Regiun Bernina
+
+7%
+
+Regiun Engiadina Bassa/Val Müstair
+
+12 %
+
+Regiun Plaun
+
+20 %
+
+Regiun Landquart
+
+25 %
+
+Regiun Malögia
+
+35 %
+
+Regiun Moesa
+
+20 %
+
+Regiun Plessur
+
+40 %
+
+Regiun Partenz/Tavau
+
+30 %
+
+Regiun Surselva
+
+20 %
+
+Regiun Viamala
+
+15 %
+
+1

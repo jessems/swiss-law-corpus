@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.010"
 title: "Übergangsverordnung des Obergerichts"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239657/de"
+version: "2024-07-15"
+source: "https://www.lexfind.ch/tolv/245186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34552"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.010
 
 Übergangsverordnung des Obergerichts (ÜVOG)
-Vom 13. Februar 2024 (Stand 1. Juni 2024)
+Vom 13. Februar 2024 (Stand 15. Juli 2024)
 
 Gestützt auf Art. 51a Abs. 3 der Kantonsverfassung1) und Art. 40 Abs. 2 lit. a sowie
 Art. 43 des Gerichtsorganisationsgesetzes2)
@@ -469,10 +469,10 @@ die Präsidialkonferenz der Regionalgerichte.
 In ihre Zuständigkeit fallen insbesondere folgende Geschäfte:
 a)
 Wahl der fünf Mitglieder der erweiterten Verwaltungskommission
-(Art. 117 Abs. 2 des Gerichtsorganisationsgesetzes1));
+(Art. 117 Abs. 2 des Gerichtsorganisationsgesetzes4));
 b)
 Bezeichnung des Regionalgerichts, dem die Stabsstelle für die Regionalgerichte administrativ angegliedert ist;
-1)
+4)
 
 BR 173.000
 
@@ -515,9 +515,9 @@ Die Präsidialkonferenz fasst ihre Beschlüsse mit der Mehrheit der Stimmen der 
 4
 Eine Beschlussfassung im Zirkularverfahren bedarf der Einstimmigkeit; jedes Mitglied kann eine mündliche Beratung verlangen.
 5
-Im Übrigen gilt für die Beschlussfassung Artikel 3 Absatz 2 des Gerichtsorganisationsgesetzes1) sinngemäss.
+Im Übrigen gilt für die Beschlussfassung Artikel 3 Absatz 2 des Gerichtsorganisationsgesetzes5) sinngemäss.
 
-1)
+5)
 
 10
 
@@ -602,6 +602,8 @@ Beschluss
 21.05.2024
 21.05.2024
 21.05.2024
+30.05.2024
+30.05.2024
 
 Inkrafttreten
 15.02.2024
@@ -612,6 +614,8 @@ Inkrafttreten
 01.06.2024
 01.06.2024
 01.06.2024
+15.07.2024
+15.07.2024
 
 Element
 Erlass
@@ -622,9 +626,13 @@ Art. 21
 Titel 3.8.
 Art. 22
 Art. 23
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -642,6 +650,8 @@ AGS Fundstelle
 2024-010
 2024-010
 2024-010
+2024-022
+2024-022
 
 13
 
@@ -657,6 +667,8 @@ Art. 21
 Titel 3.8.
 Art. 22
 Art. 23
+Anhang 1
+Anhang 2
 
 14
 
@@ -669,6 +681,8 @@ Beschluss
 21.05.2024
 21.05.2024
 21.05.2024
+30.05.2024
+30.05.2024
 
 Inkrafttreten
 15.02.2024
@@ -679,9 +693,13 @@ Inkrafttreten
 01.06.2024
 01.06.2024
 01.06.2024
+15.07.2024
+15.07.2024
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -699,3 +717,81 @@ AGS Fundstelle
 2024-010
 2024-010
 2024-010
+2024-022
+2024-022
+
+173.010-A1
+
+Anhang 1: Einreihung der Vermittlerinnen und Vermittler
+(Stand 15. Juli 2024)
+
+Das Gesamtgericht,
+hat am 30. Mai 2024 gestützt auf Art. 22 Abs. 1 des Gerichtsorganisationsgesetzes1
+und Art. 7 Abs. 2 lit. e der Übergangsverordnung des Obergerichts,
+beschlossen:
+Mit Wirkung ab dem 1. Januar 2025 werden die Vermittlerinnen und Vermittler in die
+Funktionsklasse 22 eingereiht.
+
+1
+Mit Beschluss vom 30. Januar 2024 hat die Regierung Art. 22 Abs. 1 des Gerichtsorganisationsgesetzes vom 14. Juni 2022 vorzeitig auf den 1. Februar 2024 in Kraft gesetzt (vgl. AGS
+2024-003).
+
+1
+
+173.010-A2
+
+Anhang 2: Festsetzung des Beschäftigungsgrads der
+Vermittlerinnen und Vermittler
+(Stand 15. Juli 2024)
+
+Das Gesamtgericht,
+hat am 30. Mai 2024 gestützt auf Art. 7 Abs. 2 lit. j der Übergangsverordnung des
+Obergerichts,
+beschlossen:
+Der Beschäftigungsgrad der Vermittlerinnen und Vermittler einschliesslich ihres Aufwands für die Tätigkeit als Vorsitzende der Schlichtungsbehörde für Mietsachen wird
+für die Amtsperiode 2025–2028 entsprechend den Ausführungen wie folgt festgesetzt:
+Region Albula
+
+12 %
+
+Region Bernina
+
+7%
+
+Region Engiadina Bassa/Val Müstair
+
+12 %
+
+Region Imboden
+
+20 %
+
+Region Landquart
+
+25 %
+
+Region Maloja
+
+35 %
+
+Region Moesa
+
+20 %
+
+Region Plessur
+
+40 %
+
+Region Prättigau/Davos
+
+30 %
+
+Region Surselva
+
+20 %
+
+Region Viamala
+
+15 %
+
+1
