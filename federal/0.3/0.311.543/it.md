@@ -4,28 +4,22 @@ sr: "0.311.543"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/94"
 title: "Convenzione del 16 maggio 2005 sulla lotta contro la tratta di esseri umani"
 lang: "it"
-version: "2019-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20190531/it/xml/fedlex-data-admin-ch-eli-cc-2013-94-20190531-it-xml-2.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20240716/it/xml/fedlex-data-admin-ch-eli-cc-2013-94-20240716-it-xml-2.xml"
 format: "akn"
 ---
 
 0.311.543
 
-RU **2013** 475; FF **2011** 1
+<sup></sup>RU **2013** 475; FF **2011** 1
 
 Traduzione
 
 Convenzione <br>sulla lotta contro la tratta di esseri umani
 
-Conclusa a Varsavia il 16 maggio 2005
+Conclusa a Varsavia il 16 maggio 2005<br>Approvata dall’Assemblea federale il 23 dicembre 2011[^1]<br>Strumento di ratificata depositato dalla Svizzera il 17 dicembre 2012<br>Entrata in vigore per la Svizzera il 1° aprile 2013
 
-Approvata dall’Assemblea federale il 23 dicembre 2011[^1]
-
-Strumento di ratificata depositato dalla Svizzera il 17 dicembre 2012
-
-Entrata in vigore per la Svizzera il 1° aprile 2013
-
-(Stato 31 maggio 2019)
+(Stato 16 luglio 2024)
 
 *Preambolo*
 
@@ -537,9 +531,9 @@ Fatto a Varsavia, il 16 maggio 2005, in inglese ed in francese, entrambi i testi
 
 (Seguono le firme)
 
-Campo d’applicazione il 31 maggio 2019
+Campo d’applicazione il 16 luglio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 febbraio | 2007 | 1° febbraio | 2008 |
 | Andorra | 23 marzo | 2011 | 1° luglio | 2011 |
@@ -562,6 +556,7 @@ Campo d’applicazione il 31 maggio 2019
 | Grecia | 11 aprile | 2014 | 1° agosto | 2014 |
 | Irlanda | 13 luglio | 2010 | 1° novembre | 2010 |
 | Islanda | 23 febbraio | 2012 | 1° giugno | 2012 |
+| Israele* | 28 maggio | 2021 A | 1° settembre | 2021 |
 | Italia | 29 novembre | 2010 | 1° marzo | 2011 |
 | Lettonia<sup>*</sup> | 6 marzo | 2008 | 1° luglio | 2008 |
 | Liechtenstein | 27 gennaio | 2016 | 1° maggio | 2016 |
@@ -574,6 +569,7 @@ Campo d’applicazione il 31 maggio 2019
 | Montenegro | 30 luglio | 2008 | 1° novembre | 2008 |
 | Norvegia | 17 gennaio | 2008 | 1° maggio | 2008 |
 | Paesi Bassi<sup>*</sup> | 22 aprile | 2010 | 1° agosto | 2010 |
+| Curaçao* | 1° marzo | 2024 | 1° marzo | 2024 |
 | Polonia<sup>*</sup> | 17 novembre | 2008 | 1° marzo | 2009 |
 | Portogallo<sup>*</sup> | 27 febbraio | 2008 | 1° giugno | 2008 |
 | Regno Unito<sup>*</sup> | 17 dicembre | 2008 | 1° aprile | 2009 |
@@ -588,7 +584,7 @@ Campo d’applicazione il 31 maggio 2019
 | Turchia<sup>*</sup> | 2 maggio | 2016 | 1° settembre | 2016 |
 | Ucraina<sup>*</sup> | 29 novembre | 2010 | 1° marzo | 2011 |
 | Ungheria | 4 aprile | 2013 | 1° agosto | 2013 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto le riserve e le dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
