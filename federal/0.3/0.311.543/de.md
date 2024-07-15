@@ -4,8 +4,8 @@ sr: "0.311.543"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/94"
 title: "Übereinkommen vom 16. Mai 2005 zur Bekämpfung des Menschenhandels"
 lang: "de"
-version: "2019-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20190531/de/xml/fedlex-data-admin-ch-eli-cc-2013-94-20190531-de-xml-2.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20240716/de/xml/fedlex-data-admin-ch-eli-cc-2013-94-20240716-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 17. Dezember 2012
 
 In Kraft getreten für die Schweiz am 1. April 2013
 
-(Stand am 31. Mai 2019)
+(Stand am 16. Juli 2024)
 
 *Präambel*
 
@@ -539,7 +539,7 @@ Geschehen zu Warschau am 16. Mai 2005 in englischer und französischer Sprache, 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 31. Mai 2019
+Geltungsbereich am 16. Juli 2024
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -560,6 +560,7 @@ Geltungsbereich am 31. Mai 2019
 | Griechenland | 11. April | 2014 | 1. August | 2014 |
 | Irland | 13. Juli | 2010 | 1. November | 2010 |
 | Island | 23. Februar | 2012 | 1. Juni | 2012 |
+| Israel* | 28. Mai | 2021 B | 1. September | 2021 |
 | Italien | 29. November | 2010 | 1. März | 2011 |
 | Kroatien | 5. September | 2007 | 1. Februar | 2008 |
 | Lettland* | 6. März | 2008 | 1. Juli | 2008 |
@@ -571,6 +572,7 @@ Geltungsbereich am 31. Mai 2019
 | Monaco* | 30. November | 2015 | 1. März | 2016 |
 | Montenegro | 30. Juli | 2008 | 1. November | 2008 |
 | Niederlande* | 22. April | 2010 | 1. August | 2010 |
+| Curaçao* | 1. März | 2024 | 1. März | 2024 |
 | Nordmazedonien* | 27. Mai | 2009 | 1. September | 2009 |
 | Norwegen | 17. Januar | 2008 | 1. Mai | 2008 |
 | Österreich | 12. Oktober | 2006 | 1. Februar | 2008 |
