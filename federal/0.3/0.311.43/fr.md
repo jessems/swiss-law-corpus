@@ -4,28 +4,22 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convention du 23 novembre 2001 sur la cybercriminalité"
 lang: "fr"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20200914/fr/xml/fedlex-data-admin-ch-eli-cc-2011-888-20200914-fr-xml-2.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20240716/fr/xml/fedlex-data-admin-ch-eli-cc-2011-888-20240716-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.311.43
 
-RO **2011**6297
+RO **2011**6297; FF **2010** 4275
 
 Texte original
 
 Convention<br>sur la cybercriminalité
 
-Conclue à Budapest le 23 novembre 2001
+Conclue à Budapest le 23 novembre 2001<br>Approuvée par l’Assemblée fédérale le 18 mars 2011[^1]<br>Instrument de ratification déposé par la Suisse le 21 septembre 2011<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2012
 
-Approuvée par l’Assemblée fédérale le 18 mars 2011[^1]
-
-Instrument de ratification déposé par la Suisse le 21 septembre 2011
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2012
-
-(Etat le 14 septembre 2020)
+(État le 16 juillet 2024)
 
 *Préambule*
 
@@ -74,7 +68,7 @@ Aux fins de la présente Convention:
 - a. l’expression *«système informatique»* désigne tout dispositif isolé ou ensemble de dispositifs interconnectés ou apparentés, qui assure ou dont un ou plusieurs éléments assurent, en exécution d’un programme, un traitement automatisé de données;
 - b. l’expression *«données informatiques»* désigne toute représentation de faits, d’informations ou de concepts sous une forme qui se prête à un traitement informatique, y compris un programme de nature à faire en sorte qu’un système informatique exécute une fonction;
 - c.
-  l’expression *«fournisseur de serv**i**ces»* désigne:
+  l’expression *«fournisseur de services»* désigne:
   - i. toute entité publique ou privée qui offre aux utilisateurs de ses services la possibilité de communiquer au moyen d’un système informatique, et
   - ii. toute autre entité traitant ou stockant des données informatiques pour ce service de communication ou ses utilisateurs;
 - d. *«données relatives au trafic»* désigne toutes données ayant trait à une communication passant par un système informatique, produites par ce dernier en tant qu’élément de la chaîne de communication, indiquant l’origine, la destination, l’itinéraire, l’heure, la date, la taille et la durée de la communication ou le type de service sous-jacent.
@@ -678,78 +672,88 @@ Fait à Budapest, le 23 novembre 2001, en français et en anglais, les deux text
 
 (Suivent les signatures)
 
-Champ d’application le 14 septembre 2020
+Champ d’application le 16 juillet 2024
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 20 juin | 2002 | 1<sup>er</sup> juillet | 2004 |
 | Allemagne* | 9 mars | 2009 | 1<sup>er</sup> juillet | 2009 |
 | Andorre* | 16 novembre | 2016 | 1<sup>er</sup> mars | 2017 |
 | Argentine* | 5 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
 | Arménie | 12 octobre | 2006 | 1<sup>er</sup> février | 2007 |
-| Australie<sup>*</sup> | 30 novembre | 2012 A | 1<sup>er</sup> mars | 2013 |
-| Autriche<sup>*</sup> | 13 juin | 2012 | 1<sup>er</sup> octobre | 2012 |
+| Australie* | 30 novembre | 2012 A | 1<sup>er</sup> mars | 2013 |
+| Autriche* | 13 juin | 2012 | 1<sup>er</sup> octobre | 2012 |
 | Azerbaïdjan* | 15 mars | 2010 | 1<sup>er</sup> juillet | 2010 |
-| Belgique<sup>*</sup> | 20 août | 2012 | 1<sup>er</sup> décembre | 2012 |
+| Belgique* | 20 août | 2012 | 1<sup>er</sup> décembre | 2012 |
+| Bénin* | 20 juin | 2024 A | 1<sup>er</sup> octobre | 2024 |
 | Bosnie et Herzégovine | 19 mai | 2006 | 1<sup>er</sup> septembre | 2006 |
+| Brésil* | 30 novembre | 2022 | 1<sup>er</sup> mars | 2023 |
 | Bulgarie* | 7 avril | 2005 | 1<sup>er</sup> août | 2005 |
-| Canada<sup>*</sup> | 8 juillet | 2015 | 1<sup>er</sup> novembre | 2015 |
+| Cameroun* | 15 décembre | 2023 | 1<sup>er</sup> avril | 2024 |
+| Canada* | 8 juillet | 2015 | 1<sup>er</sup> novembre | 2015 |
 | Cap-Vert* | 19 juin | 2108 A | 1<sup>er</sup> octobre | 2018 |
 | Chili* | 20 avril | 2017 | 1<sup>er</sup> août | 2017 |
 | Chypre | 19 janvier | 2005 | 1<sup>er</sup> mai | 2005 |
-| Colombie<sup>*</sup> | 16 mars | 2020 A | 1<sup>er</sup> juillet | 2020 |
+| Colombie* | 16 mars | 2020 A | 1<sup>er</sup> juillet | 2020 |
 | Costa Rica* | 22 septembre | 2017 A | 1<sup>er</sup> janvier | 2018 |
 | Croatie | 17 octobre | 2002 | 1<sup>er</sup> juillet | 2004 |
 | Danemark*<sup>a</sup> | 21 juin | 2005 | 1<sup>er</sup> octobre | 2005 |
 | Espagne* | 3 juin | 2010 | 1<sup>er</sup> octobre | 2010 |
 | Estonie | 12 mai | 2003 | 1<sup>er</sup> juillet | 2004 |
 | États-Unis* | 29 septembre | 2006 | 1<sup>er</sup> janvier | 2007 |
+| Fidji* | 20 juin | 2024 A | 1<sup>er</sup> octobre | 2024 |
 | Finlande* | 24 mai | 2007 | 1<sup>er</sup> septembre | 2007 |
 | France* | 10 janvier | 2006 | 1<sup>er</sup> mai | 2006 |
 | Géorgie* | 6 juin | 2012 | 1<sup>er</sup> octobre | 2012 |
 | Ghana* | 3 décembre | 2018 A | 1<sup>er</sup> avril | 2019 |
 | Grèce* | 25 janvier | 2017 | 1<sup>er</sup> mai | 2017 |
+| Grenade* | 22 avril | 2024 A | 1<sup>er</sup> août | 2024 |
 | Hongrie* | 4 décembre | 2003 | 1<sup>er</sup> juillet | 2004 |
 | Islande* | 29 janvier | 2007 | 1<sup>er</sup> mai | 2007 |
-| Israël<sup>*</sup> | 9 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
+| Israël* | 9 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
 | Italie | 5 juin | 2008 | 1<sup>er</sup> octobre | 2008 |
 | Japon* | 3 juillet | 2012 | 1<sup>er</sup> novembre | 2012 |
+| Kiribati* | 20 juin | 2024 A | 1<sup>er</sup> octobre | 2024 |
 | Lettonie* | 14 février | 2007 | 1<sup>er</sup> juin | 2007 |
-| Liechtenstein<sup>*</sup> | 27 janvier | 2016 | 1<sup>er</sup> mai | 2016 |
+| Liechtenstein* | 27 janvier | 2016 | 1<sup>er</sup> mai | 2016 |
 | Lituanie* | 18 mars | 2004 | 1<sup>er</sup> juillet | 2004 |
 | Luxembourg | 16 octobre | 2014 | 1<sup>er</sup> février | 2015 |
 | Macédoine du Nord | 15 septembre | 2004 | 1<sup>er</sup> janvier | 2005 |
-| Malte<sup>*</sup> | 12 avril | 2012 | 1<sup>er</sup> août | 2012 |
+| Malte* | 12 avril | 2012 | 1<sup>er</sup> août | 2012 |
 | Maroc* | 29 juin | 2018 A | 1<sup>er</sup> octobre | 2018 |
-| Maurice<sup>*</sup> | 15 novembre | 2013 A | 1<sup>er</sup> mars | 2014 |
+| Maurice* | 15 novembre | 2013 A | 1<sup>er</sup> mars | 2014 |
 | Moldova* | 12 mai | 2009 | 1<sup>er</sup> septembre | 2009 |
 | Monaco* | 17 mars | 2017 | 1<sup>er</sup> juillet | 2017 |
 | Monténégro* | 3 mars | 2010 | 1<sup>er</sup> juillet | 2010 |
+| Nigéria* | 6 juin | 2022 A | 1<sup>er</sup> novembre | 2022 |
 | Norvège* | 30 juin | 2006 | 1<sup>er</sup> octobre | 2006 |
-| Panama<sup>*</sup> | 5 mars | 2014 A | 1<sup>er</sup> juillet | 2014 |
+| Panama* | 5 mars | 2014 A | 1<sup>er</sup> juillet | 2014 |
 | Pays-Bas <sup>b</sup> | 16 novembre | 2006 | 1<sup>er</sup> mars | 2007 |
 | Pérou* | 26 août | 2019 A | 1<sup>er</sup> décembre | 2019 |
-| Pologne<sup>*</sup> | 20 février | 2015 | 1<sup>er</sup> juin | 2015 |
+| Pologne* | 20 février | 2015 | 1<sup>er</sup> juin | 2015 |
 | Portugal* | 24 mars | 2010 | 1<sup>er</sup> juillet | 2010 |
-| République dominicaine<sup>*</sup> | 7 février | 2013 A | 1<sup>er</sup> juin | 2013 |
-| République tchèque<sup>*</sup> | 22 août | 2013 | 1<sup>er</sup> décembre | 2013 |
+| République dominicaine* | 7 février | 2013 A | 1<sup>er</sup> juin | 2013 |
+| République tchèque* | 22 août | 2013 | 1<sup>er</sup> décembre | 2013 |
 | Roumanie | 12 mai | 2004 | 1<sup>er</sup> septembre | 2004 |
 | Royaume-Uni* | 25 mai | 2011 | 1<sup>er</sup> septembre | 2011 |
 | Saint-Marin* | 8 mars | 2019 | 1<sup>er</sup> juillet | 2019 |
 | Sénégal* | 16 décembre | 2016 | 1<sup>er</sup> avril | 2017 |
 | Serbie | 14 avril | 2009 | 1<sup>er</sup> août | 2009 |
+| Sierra Leone* | 19 avril | 2024 A | 1<sup>er</sup> août | 2024 |
 | Slovaquie* | 8 janvier | 2008 | 1<sup>er</sup> mai | 2008 |
 | Slovénie | 8 septembre | 2004 | 1<sup>er</sup> janvier | 2005 |
-| Sri Lanka<sup>*</sup> | 29 mai | 2015 A | 1<sup>er</sup> septembre | 2015 |
+| Sri Lanka* | 29 mai | 2015 A | 1<sup>er</sup> septembre | 2015 |
+| Suède* | 28 avril | 2021 | 1<sup>er</sup> août | 2021 |
 | Suisse* | 21 septembre | 2011 | 1<sup>er</sup> janvier | 2012 |
 | Tonga* | 9 mai | 2017 | 1<sup>er</sup> septembre | 2017 |
-| Turquie<sup>*</sup> | 29 septembre | 2014 | 1<sup>er</sup> janvier | 2015 |
-| Ukraine<sup>*</sup> | 10 mars | 2006 | 1<sup>er</sup> juillet | 2006 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La Convention ne s’applique pas aux Îles Féroé et au Groenland.<sup>b</sup>La Convention ne s’applique qu’au Royaume en Europe. |  |  |  |  |
+| Tunisie* | 8 mars | 2024 A | 1<sup>er</sup> juillet | 2024 |
+| Turquie* | 29 septembre | 2014 | 1<sup>er</sup> janvier | 2015 |
+| Ukraine* | 10 mars | 2006 | 1<sup>er</sup> juillet | 2006 |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Îles Féroé et au Groenland.<sup>b</sup> La Convention ne s’applique qu’au Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 
-Suisse**[^15]**
+Suisse[^15]
 
 a. déclaration relative à l’art. 2:
 

@@ -4,28 +4,22 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convenzione del 23 novembre 2001 sulla cibercriminalità"
 lang: "it"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20200914/it/xml/fedlex-data-admin-ch-eli-cc-2011-888-20200914-it-xml-2.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20240716/it/xml/fedlex-data-admin-ch-eli-cc-2011-888-20240716-it-xml-2.xml"
 format: "akn"
 ---
 
 0.311.43
 
-RU **2011** 6297; FF **2010** 4119
+<sup></sup>RU **2011** 6297; FF **2010** 4119
 
 Traduzione
 
 Convenzione<br>sulla cibercriminalità
 
-Conclusa a Budapest il 23 novembre 2001
+Conclusa a Budapest il 23 novembre 2001<br>Approvata dall’Assemblea federale il 18 marzo 2011[^1]<br>Strumento di ratifica depositato dalla Svizzera il 21 settembre 2011<br>Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-Approvata dall’Assemblea federale il 18 marzo 2011[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 21 settembre 2011
-
-Entrata in vigore per la Svizzera il 1° gennaio 2012
-
-(Stato 14 settembre 2020)
+(Stato 16 luglio 2024)
 
 Preambolo
 
@@ -675,9 +669,9 @@ Fatto a Budapest, il 23 novembre 2001, in francese e in inglese, entrambi i test
 
 (Seguono le firme)
 
-Campo d’applicazione il 14 settembre 2020
+Campo d’applicazione il 16 luglio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 giugno | 2002 | 1° luglio | 2004 |
 | Andorra* | 16 novembre | 2016 | 1° marzo | 2017 |
@@ -687,8 +681,11 @@ Campo d’applicazione il 14 settembre 2020
 | Austria* | 13 giugno | 2012 | 1° ottobre | 2012 |
 | Azerbaigian* | 15 marzo | 2010 | 1° luglio | 2010 |
 | Belgio* | 20 agosto | 2012 | 1° dicembre | 2012 |
+| Benin* | 20 giugno | 2024 A | 1° ottobre | 2024 |
 | Bosnia e Erzegovina | 19 maggio | 2006 | 1° settembre | 2006 |
+| Brasile* | 30 novembre | 2022 | 1° marzo | 2023 |
 | Bulgaria* | 7 aprile | 2005 | 1° agosto | 2005 |
+| Camerun* | 15 dicembre | 2023 | 1° aprile | 2024 |
 | Canada<sup>*</sup> | 8 luglio | 2015 | 1° novembre | 2015 |
 | Capo Verde* | 19 giugno | 2108 A | 1° ottobre | 2018 |
 | Ceca, Repubblica* | 22 agosto | 2013 | 1° dicembre | 2013 |
@@ -700,6 +697,7 @@ Campo d’applicazione il 14 settembre 2020
 | Danimarca*<sup>a</sup> | 21 giugno | 2005 | 1° ottobre | 2005 |
 | Dominicana, Repubblica* | 7 febbraio | 2013 A | 1° giugno | 2013 |
 | Estonia | 12 maggio | 2003 | 1° luglio | 2004 |
+| Figi* | 20 giugno | 2024 A | 1° ottobre | 2024 |
 | Finlandia* | 24 maggio | 2007 | 1° settembre | 2007 |
 | Francia* | 10 gennaio | 2006 | 1° maggio | 2006 |
 | Georgia* | 6 giugno | 2012 | 1° ottobre | 2012 |
@@ -707,9 +705,11 @@ Campo d’applicazione il 14 settembre 2020
 | Ghana* | 3 dicembre | 2018 A | 1° aprile | 2019 |
 | Giappone* | 3 luglio | 2012 | 1° novembre | 2012 |
 | Grecia* | 25 gennaio | 2017 | 1° maggio | 2017 |
+| Grenada* | 22 aprile | 2024 A | 1° agosto | 2024 |
 | Islanda* | 29 gennaio | 2007 | 1° maggio | 2007 |
 | Israele<sup>*</sup> | 9 maggio | 2016 | 1° settembre | 2016 |
 | Italia | 5 giugno | 2008 | 1° ottobre | 2008 |
+| Kiribati* | 20 giugno | 2024 A | 1° ottobre | 2024 |
 | Lettonia* | 14 febbraio | 2007 | 1° giugno | 2007 |
 | Liechtenstein<sup>*</sup> | 27 gennaio | 2016 | 1° maggio | 2016 |
 | Lituania* | 18 marzo | 2004 | 1° luglio | 2004 |
@@ -721,6 +721,7 @@ Campo d’applicazione il 14 settembre 2020
 | Moldova* | 12 maggio | 2009 | 1° settembre | 2009 |
 | Monaco* | 17 marzo | 2017 | 1° luglio | 2017 |
 | Montenegro* | 3 marzo | 2010 | 1° luglio | 2010 |
+| Nigeria* | 6 giugno | 2022 A | 1° novembre | 2022 |
 | Norvegia* | 30 giugno | 2006 | 1° ottobre | 2006 |
 | Paesi Bassi <sup>b</sup> | 16 novembre | 2006 | 1° marzo | 2007 |
 | Panama<sup>*</sup> | 5 marzo | 2014 A | 1° luglio | 2014 |
@@ -732,19 +733,22 @@ Campo d’applicazione il 14 settembre 2020
 | San Marino<sup>*</sup> | 8 marzo | 2019 | 1° luglio | 2019 |
 | Senegal* | 16 dicembre | 2016 | 1° aprile | 2017 |
 | Serbia | 14 aprile | 2009 | 1° agosto | 2009 |
+| Sierra Leone* | 19 aprile | 2024 A | 1° agosto | 2024 |
 | Slovacchia* | 8 gennaio | 2008 | 1° maggio | 2008 |
 | Slovenia | 8 settembre | 2004 | 1° gennaio | 2005 |
 | Spagna* | 3 giugno | 2010 | 1° ottobre | 2010 |
 | Sri Lanka<sup>*</sup> | 29 maggio | 2015 A | 1° settembre | 2015 |
 | Stati Uniti* | 29 settembre | 2006 | 1° gennaio | 2007 |
+| Svezia* | 28 aprile | 2021 | 1° agosto | 2021 |
 | Svizzera* | 21 settembre | 2011 | 1° gennaio | 2012 |
 | Tonga | 9 maggio | 2017 | 1° settembre | 2017 |
+| Tunisia* | 8 marzo | 2024 A | 1° luglio | 2024 |
 | Turchia<sup>*</sup> | 29 settembre | 2014 | 1° gennaio | 2015 |
 | Ucraina<sup>*</sup> | 10 marzo | 2006 | 1° luglio | 2006 |
 | Ungheria* | 4 dicembre | 2003 | 1° luglio | 2004 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Conv. non si applica alle Isole Feröe né alla Groenlandia. |  |  |  |  |
-| <sup>b</sup>La Conv. si applica unicamente al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> La Conv. non si applica alle Isole Feröe né alla Groenlandia. |  |  |  |  |
+| <sup>b</sup> La Conv. si applica unicamente al Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
