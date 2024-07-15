@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocole de 1973 du 2 novembre 1973 sur l'intervention en haute mer en cas de pollution par des substances autres que les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2017-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20170713/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20170713-fr-xml-4.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20240716/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20240716-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole de 1973<br>sur l’intervention en haute mer en cas de pollution<br>pa
 
 Conclu à Londres le 2 novembre 1973<br>Approuvé par l’Assemblée fédérale le 9 mars 1987[^1]<br>Instrument d’adhésion déposé par la Suisse le 15 décembre 1987<br>Entré en vigueur pour la Suisse le 14 mars 1988
 
-(État le 13 juillet 2017)
+(État le 16 juillet 2024)
 
 Les Parties au présent protocole,
 
@@ -136,7 +136,7 @@ Fait à Londres ce deux novembre mil neuf cent soixante‑treize.
 
 Annexe
 
-# Champ d’application le 13 juillet 2017[^5]
+# Champ d’application le 16 juillet 2024[^5]
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -202,14 +202,15 @@ Annexe
 | Sainte-Hélène et dépendances <br> (Ascension et Tristan da <br> Cunha) | 9 septembre | 1982 | 30 mars | 1983 |
 | Territoire antarctique britannique | 9 septembre | 1982 | 30 mars | 1983 |
 | Russie | 30 décembre | 1982 | 30 mars | 1983 |
-| Sainte-Lucie | 20 mai | 2004 A | 18 avril | 2004 |
+| Sainte-Lucie | 20 mai | 2004 A | 18 août | 2004 |
+| Saint-Marin | 19 avril | 2021 A | 18 juillet | 2021 |
 | Saint-Vincent-et-les Grenadines | 12 mai | 1999 A | 10 août | 1999 |
 | Serbie | 27 avril | 1992 S | 30 mars | 1983 |
 | Slovénie | 12 novembre | 1992 S | 25 juin | 1991 |
 | Suède | 28 juin | 1976 | 30 mars | 1983 |
 | Suisse | 15 décembre | 1987 A | 14 mars | 1988 |
 | Tanzanie | 23 novembre | 2006 A | 21 février | 2007 |
-| Togo | 10 octobre | 2016 A | 8 janvier | 2016 |
+| Togo | 10 octobre | 2016 A | 8 janvier | 2017 |
 | Tonga | 1<sup>er</sup> février | 1996 A | 1<sup>er</sup> mai | 1996 |
 | Tunisie | 4 mai | 1976 A | 30 mars | 1983 |
 | Vanuatu | 14 septembre | 1992 A | 13 décembre | 1992 |
@@ -220,4 +221,4 @@ Annexe
 [^2]: RS 0.814.289
 [^3]: Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime Internationale.»
 [^4]: RS 0.120
-[^5]: RO 1988 1498; 2003 3539; 2007 5203; 2008 4133; 2012 877; 2017 3799. Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: www.fedlex.admin.ch/fr/treaty
+[^5]: RO 1988 1498; 2003 3539; 2007 5203; 2008 4133; 2012 877; 2017 3799; 2024 373. Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: www.fedlex.admin.ch/fr/treaty

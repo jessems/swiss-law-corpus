@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protokoll von 1973 vom 2. November 1973 über Massnahmen auf Hoher See bei Fällen von Verschmutzung durch andere Stoffe als Öl (mit Anlage)"
 lang: "de"
-version: "2017-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20170713/de/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20170713-de-xml-4.xml"
+version: "2024-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20240716/de/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20240716-de-xml-11.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **1988** 1498; BBl **1986** II 717
 
 Übersetzung
 
-Protokoll von 1973 <br>über Massnahmen auf Hoher See bei Fällen von <br>Verschmutzung durch andere Stoffe als Öl
+Protokoll von 1973<br>über Massnahmen auf Hoher See bei Fällen von <br>Verschmutzung durch andere Stoffe als Öl
 
 Abgeschlossen in London am 2. November 1973
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 
 In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 13. Juli 2017)
+(Stand am 16. Juli 2024)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -33,7 +33,7 @@ als Vertragsparteien des am 29. November 1969[^2] in Brüssel beschlossenen Inte
 
 unter Berücksichtigung der von der Internationalen Juristischen Konferenz von 1969 über Meeresverschmutzungsschäden angenommenen Entschliessung über internationale Zusammenarbeit in Bezug auf andere Schmutzstoffe als Öl,
 
-sowie mit Rücksicht darauf, dass die Zwischenstaatliche beratende Seeschifffahrts‑ Organisation[^3] auf Grund der genannten Entschliessung im Zusammenwirken mit allen beteiligten internationalen Organisationen ihre Arbeit über alle Aspekte der Verschmutzung durch andere Stoffe als Öl verstärkt hat,
+sowie mit Rücksicht darauf, dass die Zwischenstaatliche beratende Seeschifffahrts‑ Organisation[^3] auf Grund der genannten Entschliessung im Zusammenwirken mit <br>allen beteiligten internationalen Organisationen ihre Arbeit über alle Aspekte der Verschmutzung durch andere Stoffe als Öl verstärkt hat,
 
 sind wie folgt übereingekommen:
 
@@ -139,7 +139,7 @@ Geschehen zu London am 2. November 1973.
 
 Anlage
 
-Geltungsbereich am 2. Februar 2012
+Geltungsbereich am 16. Juli 2024
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -190,16 +190,17 @@ Geltungsbereich am 2. Februar 2012
 | Polen | 10. Juli | 1981 | 30. März | 1983 |
 | Portugal | 8. Juli | 1987 B | 6. Oktober | 1987 |
 | Russland | 30. Dezember | 1982 | 30. März | 1983 |
+| San Marino | 19. April | 2021 B | 18. Juli | 2021 |
 | Schweden | 28. Juni | 1976 | 30. März | 1983 |
 | Schweiz | 15. Dezember | 1987 B | 14. März | 1988 |
 | Serbien | 27. April | 1992 N | 30. März | 1983 |
 | Slowenien | 12. November | 1992 N | 25. Juni | 1991 |
 | Spanien | 14. März | 1994 B | 12. Juni | 1994 |
-| St. Lucia | 20. Mai | 2004 B | 18. April | 2004 |
+| St. Lucia | 20. Mai | 2004 B | 18. August | 2004 |
 | St. Vincent und die Grenadinen | 12. Mai | 1999 B | 10. August | 1999 |
 | Südafrika | 25. September | 1997 B | 24. Dezember | 1997 |
 | Tansania | 23. November | 2006 B | 21. Februar | 2007 |
-| Togo | 10. Oktober | 2016 B | 8. Januar | 2016 |
+| Togo | 10. Oktober | 2016 B | 8. Januar | 2017 |
 | Tonga | 1. Februar | 1996 B | 1. Mai | 1996 |
 | Tunesien | 4. Mai | 1976 B | 30. März | 1983 |
 | Vanuatu | 14. September | 1992 B | 13. Dezember | 1992 |
@@ -217,9 +218,7 @@ Geltungsbereich am 2. Februar 2012
 | Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 9. September | 1982 | 30. März | 1983 |
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 9. September | 1982 | 30. März | 1983 |
 | Turks- und Caicosinseln | 9. September | 1982 | 30. März | 1983 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht publiziert. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Vom 30. März 1983 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
-| <sup>b</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 30. März 1983 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: Art. 3 Bst. b des BB vom 9. März 1987 (AS 1988 1240).
 [^2]: SR 0.814.289
